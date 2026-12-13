@@ -285,22 +285,6 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
 const LATIN_FIRST_FONT =
   "var(--font-inter), Inter, 'Shippori Mincho', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', system-ui, sans-serif";
 
-/** Singkatan yang dipakai di rumus (KB, KK, KKp, KS, KT) beserta artinya, hanya yang muncul di rumus ini. */
-function formulaAbbreviations(segments?: GrammarColorSegment[]): string[] {
-  if (!segments?.length) return [];
-  const text = segments.map((segment) => segment.text).join(" ");
-  const has = (word: string) => new RegExp("(?<![A-Za-z])" + word + "(?![A-Za-z])").test(text);
-  const out: string[] = [];
-  if (has("KB")) out.push("KB = kata benda");
-  if (has("KK")) out.push("KK = kata kerja");
-  if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
-  if (has("KKp")) out.push("KKp = pangkal kata kerja (bentuk ます tanpa ます)");
-  if (has("KS")) out.push("KS = kata sifat (adjektiva)");
-  if (/KS-/.test(text)) out.push("KS-い = adjektiva い, KS-な = adjektiva な");
-  if (has("KT")) out.push("KT = kata tanya");
-  return out;
-}
-
 const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
 // です／ます hanya membuat kalimat sopan, jadi menempel ke kata sebelumnya.
@@ -970,7 +954,7 @@ function ColorSegments({
               romaji: chunkInfo.pairRomaji ?? (JP_CHAR.test(chunkInfo.pair) ? segmentRomaji(chunkInfo.pair) : undefined),
             }
           : undefined,
-        romaji: isJapanese && !(size === "formula" && /[A-Za-z]/.test(plain)) ? (romajis[index] || undefined) : undefined,
+        romaji: isJapanese ? (romajis[index] || undefined) : undefined,
         // Blok Jepang: jelaskan isinya sendiri. Blok terjemahan: jelaskan padanan Jepangnya.
         particles:
           isJapanese
@@ -1311,8 +1295,6 @@ export default function GrammarPatternDisplay({
     ? visualExplanations.find((item) => item.role === tip.role)
     : undefined;
 
-  const formulaAbbr = useMemo(() => formulaAbbreviations(visual?.formulaSegments), [visual]);
-
   // Peran yang dipakai, urut kemunculan (rumus dulu, lalu contoh).
   const usedRoles = useMemo(() => {
     const seen: GrammarRole[] = [];
@@ -1378,11 +1360,6 @@ export default function GrammarPatternDisplay({
                   <JapaneseReading html={formatGrammarNotation(formula)} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-lg font-semibold leading-[2.3] text-[#F7F3EA] md:text-2xl [&_rt]:text-[0.55em]" />
                 )}
               </div>
-              {formulaAbbr.length > 0 && (
-                <p className="text-center text-[11px] leading-5 text-[#9AA1AD]">
-                  {formulaAbbr.join("  ·  ")}
-                </p>
-              )}
             </div>
           )}
 
