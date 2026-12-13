@@ -94,7 +94,7 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   question: "#FDBA74",
   // Penanda tanya: か di ujung kalimat Jepang dan tanda tanya di terjemahan (satu warna, blok penuh).
   qmark: "#FF4D8D",
-  modifier: "#E2E8F0",
+  modifier: "#FF7A45", // jingga bata: beda dari merah muda (objek), kuning (keterangan), dan amber (sarana)
 };
 
 const DEFAULT_GRAMMAR_ROLE_EXPLANATIONS: Record<
@@ -159,7 +159,7 @@ const DEFAULT_GRAMMAR_ROLE_EXPLANATIONS: Record<
   },
   modifier: {
     title: "Penerang",
-    text: "Memberikan keterangan tambahan atau membatasi makna kata lain yang diterangkan.",
+    text: "Kata yang menerangkan kata lain, misalnya kata sifat sebelum kata benda (新しい = “baru”, 静かな = “yang tenang”) atau kata keterangan tingkat (とても = “sangat”). Warnanya sama dengan padanannya di terjemahan.",
   },
 };
 
@@ -467,12 +467,13 @@ const PARTICLE_HELP: Record<string, string> = {
   と: "“Dan” atau “bersama”.",
   か: "Penanda pertanyaan di akhir kalimat, seperti tanda tanya (?).",
   や: "“Dan” untuk daftar contoh (tidak lengkap).",
+  な: "Menyambung な-adjektiva ke kata benda: ～な + N = “N yang …”.",
 };
 
 // Urutan penting: yang panjang dicek lebih dulu.
 const PARTICLE_KEYS = [
   "ですか", "でしたか", "ませんか", "ましたか", "ましょう", "から", "まで", "でした", "ました", "ません",
-  "です", "ます", "は", "が", "を", "に", "へ", "で", "の", "も", "と", "か", "や",
+  "です", "ます", "は", "が", "を", "に", "へ", "で", "の", "も", "と", "か", "や", "な",
 ];
 
 // Kata ber-の yang bukan partikel penyambung.
