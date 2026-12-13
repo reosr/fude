@@ -31,12 +31,30 @@ export interface LearningGrammarComparison {
   diff: string;
 }
 
+export interface LearningTeachingSection {
+  heading: string;
+  paragraphs?: string[];
+  points?: string[];
+}
+
+export interface LearningChapterIntro {
+  paragraphs: string[];
+  goals?: string[];
+}
+
+export interface LearningChapterConclusion {
+  title?: string;
+  paragraphs: string[];
+  keyPoints?: string[];
+}
+
 export interface LearningGrammarEntry {
   level?: string;
   pattern: string;
   formula?: string;
   meaning?: string;
   explanation?: string;
+  teachingSections?: LearningTeachingSection[];
   examples?: LearningExample[];
   dialogue?: LearningDialogueTurn[];
   nuance?: string;
@@ -83,6 +101,8 @@ export interface LearningBab {
   level: string;
   title: string;
   tips?: string;
+  learningIntro?: LearningChapterIntro;
+  learningConclusion?: LearningChapterConclusion;
   vocabAttribution?: string;
   grammar: LearningGrammarEntry[];
   vocab: LearningVocabEntry[];
