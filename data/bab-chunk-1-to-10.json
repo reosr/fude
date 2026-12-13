@@ -699,7 +699,7 @@
           }
         ],
         "mistakes": [
-          "Jangan menulis このは本です. この harus langsung diikuti kata benda; bentuk yang benar adalah この本はです hanya jika bagian setelah は memang predikat yang sesuai, misalnya この本は私のです.",
+          "Jangan menulis このは本です. この harus langsung diikuti kata benda, misalnya この本. Jika ingin menjadikannya topik kalimat, letakkan は setelah kata benda: この本は私のです.",
           "Jangan memilih これ・それ・あれ hanya berdasarkan terjemahan “ini/itu”. Perhatikan apakah benda dekat pembicara, dekat lawan bicara, atau jauh dari keduanya.",
           "Jangan menghilangkan は pada pola dasar ketika benda yang ditunjuk sedang dijadikan topik kalimat."
         ]
