@@ -52,6 +52,12 @@ export type GrammarPatternExample = {
   romaji?: string;
 };
 
+export type GrammarDialogueTurn = {
+  speaker: string;
+  japanese: string;
+  translation: string;
+};
+
 type GrammarPatternDisplayProps = {
   title?: string;
   intro?: ReactNode;
@@ -59,12 +65,13 @@ type GrammarPatternDisplayProps = {
   explanation?: string;
   note?: ReactNode;
   examples?: GrammarPatternExample[];
+  dialogue?: GrammarDialogueTurn[];
   visual?: GrammarPatternVisual;
   className?: string;
 };
 
 export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
-  topic: "#C084FC",
+  topic: "#8B5CF6",
   predicate: "#FDE047",
   action: "#4ADE80",
   object: "#FB4B5D",
@@ -75,10 +82,103 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   method: "#F59E0B",
   time: "#60A5FA",
   quantity: "#FACC15",
-  relation: "#E879F9",
+  relation: "#D946EF",
   question: "#F97316",
   modifier: "#CBD5E1",
 };
+
+const DEFAULT_GRAMMAR_ROLE_EXPLANATIONS: Record<
+  GrammarRole,
+  { title: string; text: string }
+> = {
+  topic: {
+    title: "Topik",
+    text: "Menandai orang atau hal yang sedang dibicarakan. Dalam banyak pola, topik diikuti partikel は.",
+  },
+  predicate: {
+    title: "Predikat atau keterangan",
+    text: "Memberikan informasi tentang topik, misalnya identitas, status, sifat, atau keadaan.",
+  },
+  action: {
+    title: "Tindakan",
+    text: "Menunjukkan kegiatan atau perbuatan yang dilakukan, biasanya dinyatakan dengan kata kerja.",
+  },
+  object: {
+    title: "Objek",
+    text: "Menunjukkan hal yang dikenai tindakan. Dalam banyak kalimat, objek langsung ditandai partikel を.",
+  },
+  subject: {
+    title: "Subjek",
+    text: "Menunjukkan pihak atau hal yang melakukan tindakan, mengalami keadaan, atau menjadi fokus suatu pernyataan.",
+  },
+  reason: {
+    title: "Alasan atau sebab",
+    text: "Menjelaskan alasan atau keadaan yang menyebabkan suatu peristiwa.",
+  },
+  destination: {
+    title: "Tujuan atau arah",
+    text: "Menunjukkan tempat atau arah yang menjadi tujuan perpindahan.",
+  },
+  location: {
+    title: "Lokasi",
+    text: "Menunjukkan tempat terjadinya kegiatan atau keberadaan sesuatu. Partikel yang dipakai bergantung pada fungsi tempat tersebut.",
+  },
+  method: {
+    title: "Alat, sarana, atau cara",
+    text: "Menunjukkan alat, kendaraan, bahasa, atau cara yang digunakan untuk melakukan sesuatu. Partikel で sering dipakai untuk fungsi ini.",
+  },
+  time: {
+    title: "Waktu",
+    text: "Menunjukkan kapan suatu kegiatan atau peristiwa berlangsung.",
+  },
+  quantity: {
+    title: "Jumlah atau kuantitas",
+    text: "Menunjukkan angka, jumlah, usia, harga, atau banyaknya sesuatu sesuai konteks.",
+  },
+  relation: {
+    title: "Hubungan",
+    text: "Menghubungkan kata atau frasa, misalnya untuk menunjukkan kepemilikan, asal, penerima, atau hubungan antarklausa.",
+  },
+  question: {
+    title: "Pertanyaan",
+    text: "Menandai bagian yang digunakan untuk menanyakan informasi, seperti kata tanya atau partikel か.",
+  },
+  modifier: {
+    title: "Penerang",
+    text: "Memberikan keterangan tambahan atau membatasi makna kata lain yang diterangkan.",
+  },
+};
+
+function getCompleteVisualExplanations(visual?: GrammarPatternVisual) {
+  if (!visual) return [];
+
+  const usedRoles = new Set<GrammarRole>();
+  visual.formulaSegments?.forEach((segment) => {
+    if (segment.role) usedRoles.add(segment.role);
+  });
+  visual.examples?.forEach((example) => {
+    example.japanese?.forEach((segment) => {
+      if (segment.role) usedRoles.add(segment.role);
+    });
+    example.translation?.forEach((segment) => {
+      if (segment.role) usedRoles.add(segment.role);
+    });
+  });
+
+  const explanations = [...(visual.explanations ?? [])];
+  const explainedRoles = new Set(explanations.map((item) => item.role));
+
+  usedRoles.forEach((role) => {
+    if (explainedRoles.has(role)) return;
+    explanations.push({
+      role,
+      ...DEFAULT_GRAMMAR_ROLE_EXPLANATIONS[role],
+    });
+    explainedRoles.add(role);
+  });
+
+  return explanations;
+}
 
 function renderGlossedSegment(value: string): string {
   return addRubyFromReadingIndex(addRubyFromParentheticalReadings(value));
@@ -208,12 +308,14 @@ export default function GrammarPatternDisplay({
   explanation,
   note,
   examples = [],
+  dialogue = [],
   visual,
   className = "",
 }: GrammarPatternDisplayProps) {
   const openingText = intro ?? explanation;
   const firstExample = examples[0];
   const additionalExamples = examples.slice(1);
+  const visualExplanations = getCompleteVisualExplanations(visual);
 
   return (
     <article className={`space-y-4 ${className}`}>
@@ -254,9 +356,10 @@ export default function GrammarPatternDisplay({
         </section>
       )}
 
-      {visual?.explanations && visual.explanations.length > 0 && (
+      {visualExplanations.length > 0 && (
         <section className="space-y-3 rounded-xl border border-white/[0.08] bg-[#1B1D22] p-4 md:p-5">
-          {visual.explanations.map((item, index) => (
+          <p className="text-xs font-bold uppercase tracking-[0.12em] text-[#C8C5BC]">Arti warna pada rumus dan contoh</p>
+          {visualExplanations.map((item, index) => (
             <div key={`${item.role}-${index}`} className="flex items-start gap-3">
               <span aria-hidden="true" className="mt-1.5 h-3.5 w-3.5 shrink-0 rounded-sm ring-1 ring-white/20" style={{ backgroundColor: GRAMMAR_ROLE_COLORS[item.role] }} />
               <div className="min-w-0 space-y-1">
@@ -273,6 +376,36 @@ export default function GrammarPatternDisplay({
           {additionalExamples.map((example, index) => (
             <GrammarExampleView key={index + 1} example={example} visual={visual?.examples?.[index + 1]} />
           ))}
+        </section>
+      )}
+
+
+      {dialogue.length > 0 && (
+        <section className="space-y-3 rounded-xl border border-white/[0.09] bg-[#1B1D22] p-4 md:p-5">
+          <h5 className="text-xs font-bold uppercase tracking-[0.12em] text-[#C8C5BC]">Percakapan singkat</h5>
+          <div className="space-y-2.5">
+            {dialogue.map((turn, index) => (
+              <div key={index} className="flex items-start gap-3 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 md:px-4">
+                <span className="mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]">
+                  {turn.speaker}
+                </span>
+                <div className="min-w-0 flex-1 space-y-1">
+                  <JapaneseReading
+                    html={turn.japanese}
+                    showKana={false}
+                    showRomaji={false}
+                    allowIndexFallback
+                    rubyDisplay="over"
+                    contentClassName="text-left font-mincho text-lg font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
+                  />
+                  <GrammarInlineText
+                    value={turn.translation}
+                    className="block text-sm leading-6 text-[#C7C1B5] md:text-base"
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
         </section>
       )}
 

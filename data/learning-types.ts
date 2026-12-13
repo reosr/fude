@@ -13,6 +13,12 @@ export interface LearningExample {
   translation?: string;
 }
 
+export interface LearningDialogueTurn {
+  speaker: string;
+  japanese: string;
+  translation: string;
+}
+
 export interface LearningGrammarTable {
   title?: string;
   headers?: string[];
@@ -32,6 +38,7 @@ export interface LearningGrammarEntry {
   meaning?: string;
   explanation?: string;
   examples?: LearningExample[];
+  dialogue?: LearningDialogueTurn[];
   nuance?: string;
   memo?: string;
   register?: string;

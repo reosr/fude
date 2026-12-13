@@ -122,7 +122,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       {
         role: "predicate",
         title: "Kuning — Identitas yang disangkal",
-        text: "Bagian hijau adalah identitas yang dinyatakan tidak benar. じゃありません dan ではありません sama-sama bentuk negatif sopan; ではありません terasa lebih formal.",
+        text: "Bagian kuning adalah identitas yang dinyatakan tidak benar. じゃありません dan ではありません sama-sama bentuk negatif sopan; ではありません terasa lebih formal.",
       },
     ],
   },
@@ -881,7 +881,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"日本語",role:"method"},{text:"で",role:"method"},{text:"手紙",role:"object"},{text:"を",role:"object"},{text:"書きます。",role:"action"}], [{"text":"Saya menulis ","role":"action"},{"text":"surat","role":"object"},{"text":" dalam bahasa Jepang.","role":"method"}]),
       example([{text:"英語",role:"method"},{text:"で",role:"method"},{text:"話します。",role:"action"}],[{text:"Saya berbicara",role:"action"},{text:" dalam bahasa Inggris.",role:"method"}]),
-      example([{"text":"日本語","role":"method"},{"text":"で","role":"method"},{"text":"メール","role":"object"},{"text":"を","role":"object"},{"text":"書きます。","role":"action"}], [{"text":"Saya menulis","role":"action"},{"text":" surel","role":"object"},{"text":" dalam bahasa Jepang.","role":"method"}]),
+      example([{"text":"日本語","role":"method"},{"text":"で","role":"method"},{"text":"メール","role":"object"},{"text":"を","role":"object"},{"text":"書きます。","role":"action"}], [{"text":"Saya menulis","role":"action"},{"text":" email","role":"object"},{"text":" dalam bahasa Jepang.","role":"method"}]),
     ],
     explanations: [{
       role:"method",title:"Amber — Penanda bahasa yang digunakan",

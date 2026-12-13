@@ -2793,7 +2793,7 @@
         "pattern": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana",
         "formula": "[Alat atau sarana] + で + [kata kerja]。<br>Jika menyatakan cara membuat/menulis: [alat] + で + 書きます／作ります。",
         "meaning": "Melakukan sesuatu dengan alat/sarana",
-        "explanation": "で menandai alat atau sarana yang dipakai untuk melakukan tindakan. Letakkan nama alat sebelum で dan kata kerja setelahnya. Ini adalah fungsi で yang berbeda dari Bab 6: Bab 6 menggunakan で untuk tempat aktivitas; Bab 7 menggunakan で untuk alat/sarana.",
+        "explanation": "で menandai alat atau sarana yang dipakai untuk melakukan tindakan. Letakkan nama alat sebelum で dan kata kerja setelahnya. Ini adalah fungsi で yang berbeda dari Bab 6: Bab 6 menggunakan で untuk tempat aktivitas; Bab 7 menggunakan で untuk alat/sarana. Alat atau sarana tidak harus berupa benda kecil yang dipegang; kendaraan seperti 車 (くるま = mobil) juga dapat diikuti で untuk menjelaskan cara bepergian.",
         "examples": [
           {
             "kanji": "はしで <ruby>食<rt>た</rt></ruby>べます。",
@@ -2806,6 +2806,23 @@
           {
             "kanji": "ペンで名前を書きます。",
             "id": "Saya menulis nama dengan pulpen."
+          }
+        ],
+        "dialogue": [
+          {
+            "speaker": "A",
+            "japanese": "<ruby>何<rt>なん</rt></ruby>でここへ<ruby>来<rt>き</rt></ruby>ましたか。",
+            "translation": "Tadi Anda datang ke sini naik apa?"
+          },
+          {
+            "speaker": "B",
+            "japanese": "<ruby>車<rt>くるま</rt></ruby>で<ruby>来<rt>き</rt></ruby>ました。",
+            "translation": "Saya datang naik mobil."
+          },
+          {
+            "speaker": "A",
+            "japanese": "そうですか。",
+            "translation": "Oh, begitu."
           }
         ]
       },
@@ -2825,7 +2842,24 @@
           },
           {
             "kanji": "日本語でメールを書きます。",
-            "id": "Saya menulis surel dalam bahasa Jepang."
+            "id": "Saya menulis email dalam bahasa Jepang."
+          }
+        ],
+        "dialogue": [
+          {
+            "speaker": "A",
+            "japanese": "メールは<ruby>何語<rt>なにご</rt></ruby>で<ruby>書<rt>か</rt></ruby>きますか。",
+            "translation": "Emailnya ditulis dalam bahasa apa?"
+          },
+          {
+            "speaker": "B",
+            "japanese": "<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>書<rt>か</rt></ruby>きます。",
+            "translation": "Saya menulisnya dalam bahasa Jepang."
+          },
+          {
+            "speaker": "A",
+            "japanese": "そうですか。ありがとうございます。",
+            "translation": "Oh, begitu. Terima kasih."
           }
         ]
       },
