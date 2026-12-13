@@ -54,8 +54,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Miller", role: "topic" },
-          { text: " adalah karyawan perusahaan.", role: "predicate" },
+          { text: "Miller adalah", role: "topic" },
+          { text: " karyawan perusahaan.", role: "predicate" },
         ],
       ),
       example(
@@ -66,8 +66,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Santos", role: "topic" },
-          { text: " adalah orang Brasil.", role: "predicate" },
+          { text: "Santos adalah", role: "topic" },
+          { text: " orang Brasil.", role: "predicate" },
         ],
       ),
     ],
@@ -204,9 +204,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Miller", role: "topic" },
-          { text: " adalah ", role: "predicate" },
-          { text: "karyawan IMC.", role: "relation" },
+          { text: "Miller adalah", role: "topic" },
+          { text: " karyawan IMC.", role: "relation" },
         ],
       ),
       example(
@@ -217,9 +216,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Wat", role: "topic" },
-          { text: " adalah ", role: "predicate" },
-          { text: "dosen di universitas.", role: "relation" },
+          { text: "Wat adalah", role: "topic" },
+          { text: " dosen di universitas.", role: "relation" },
         ],
       ),
       example(
@@ -272,8 +270,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Santos", role: "topic" },
-          { text: " adalah karyawan perusahaan. ", role: "predicate" },
+          { text: "Santos adalah", role: "topic" },
+          { text: " karyawan perusahaan. ", role: "predicate" },
           { text: "Miller juga", role: "topic" },
           { text: " karyawan perusahaan.", role: "predicate" },
         ],
@@ -302,8 +300,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Yamada", role: "topic" },
-          { text: " adalah guru. ", role: "predicate" },
+          { text: "Yamada adalah", role: "topic" },
+          { text: " guru. ", role: "predicate" },
           { text: "Kimura juga", role: "topic" },
           { text: " guru.", role: "predicate" },
         ],
@@ -425,8 +423,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Itu di sana", role: "topic" },
-          { text: " adalah sekolah.", role: "predicate" },
+          { text: "Itu di sana adalah", role: "topic" },
+          { text: " sekolah.", role: "predicate" },
         ],
       ),
     ],
@@ -1928,8 +1926,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "A: " },
-          { text: "Nara", role: "topic" },
-          { text: " adalah kota seperti apa?", role: "question" },
+          { text: "Nara adalah", role: "topic" },
+          { text: " kota seperti apa?", role: "question" },
           { text: "<br />B: " },
           { text: "Nara", role: "topic" },
           { text: " adalah kota", role: "predicate" },
@@ -2028,8 +2026,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Nara", role: "topic" },
-          { text: " adalah kota", role: "predicate" },
+          { text: "Nara adalah", role: "topic" },
+          { text: " kota", role: "predicate" },
           { text: " tua.", role: "modifier" },
           { text: " Selain itu,", role: "relation" },
           { text: " kota ini tenang.", role: "predicate" },
