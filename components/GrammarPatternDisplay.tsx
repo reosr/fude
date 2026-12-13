@@ -90,7 +90,7 @@ function escapeHtml(value: string): string {
 
 function renderInlineLearningText(value: string): string {
   const source = formatGrammarNotation(value);
-  const pattern = /([\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff々〆ヵヶー]+)\\s*[（(]([ぁ-ゖァ-ヺー]+)\\s*=\\s*([^）)]*)[）)]/gu;
+  const pattern = /([\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff々〆ヵヶー]+)\s*[（(]([ぁ-ゖァ-ヺー]+)\s*=\s*([^）)]*)[）)]/gu;
   let cursor = 0;
   let result = "";
   let match: RegExpExecArray | null;

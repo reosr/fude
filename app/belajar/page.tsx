@@ -1045,7 +1045,6 @@ const playAudio = () => {
                       translation: ex.id ?? ex.translation ?? "",
                     }))}
                     note={[g.meaning, g.reviewReason].filter(Boolean).join(" ")}
-                    visual={MINNA_GRAMMAR_VISUALS[`${g.sourceLevel === "N5" ? 1 : g.sourceLevel === "N4" ? 11 : 1}:${i}`]}
                   />
                 </div>
               ))}
@@ -1063,7 +1062,7 @@ const playAudio = () => {
               </div>
               {babData.grammar.map((g, i) => (
                 <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-5 shadow-xl">
-                  {g.n3Focus && (<div className="furigana-inline my-3 rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-3 text-sm leading-relaxed text-[#EAE6DD]"><span className="font-bold text-[#D6AD4F]">Fokus N3: </span>{g.n3Focus}</div>)}
+                  {g.n3Focus && (<div className="my-3 rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-3 text-sm leading-relaxed text-[#EAE6DD]"><span className="font-bold text-[#D6AD4F]">Fokus N3: </span><GrammarInlineText value={g.n3Focus} className="inline" /></div>)}
                   {g.table?.rows && (<div className="furigana-inline my-3 overflow-x-auto rounded-lg border border-[#44413D] bg-[#262523]"><p className="px-3 pt-3 text-xs font-bold text-[#B8860B]">{g.table.title || "POLA PEMBENTUKAN KALIMAT"}</p><table className="w-full text-left text-sm"><thead><tr>{g.table.headers?.map((h: string, hi: number) => (<th key={hi} className="border-b border-[#44413D] px-3 py-2 text-xs font-bold text-[#B8860B]">{h}</th>))}</tr></thead><tbody>{g.table.rows.map((row: string[], ri: number) => (<tr key={ri} className="border-b border-[#33312E] last:border-0">{row.map((cell: string, ci: number) => (<td key={ci} className={"px-3 py-2 font-mincho text-base leading-[2] " + (ci === 0 ? "font-bold text-[#D6AD4F]" : "text-[#EAE6DD]")}><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(cell) }} /></td>))}</tr>))}</tbody></table>{g.table.note && (<p className="px-3 pb-3 pt-1 text-xs leading-5 text-[#A3A099]">{g.table.note}</p>)}</div>)}
                   <GrammarPatternDisplay
                     title={g.pattern}
