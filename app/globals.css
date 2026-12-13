@@ -407,15 +407,10 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
 
 
 
-/* Back navigation is intentionally omitted on phones; browser/device back gestures
-   handle mobile navigation. Desktop back controls remain available. */
+/* Phones: the global back button (MobileBackButton) goes up one level in the page
+   hierarchy, unlike the device back gesture which returns to browser history.
+   Duplicate in-page back links are hidden so only one button shows. */
 @media (max-width: 767px) {
-  .fude-mobile-back-link,
-  .fude-back-action,
-  .fude-inline-back {
-    display: none !important;
-  }
-
   body:has([data-mobile-back-scope="irodori-home"]) a[href="/"]:not(.fude-mobile-back-link),
   body:has([data-mobile-back-scope="jlpt-home"]) .fude-inline-back,
   body:has([data-mobile-back-scope="practical-home"]) a[href="/"]:not(.fude-mobile-back-link) {
@@ -436,6 +431,13 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
   body:has([data-mobile-back-scope="jlpt-level"]) a[href="/"]:not(.fude-mobile-back-link) {
     display: none !important;
   }
+}
+
+
+/* If a page renders its own floating BackButton (e.g. closing a story in /baca),
+   hide the generic fallback button so two back buttons never stack. */
+body:has([data-fude-page-back]) [data-mobile-back-scope="default"] {
+  display: none;
 }
 
 

@@ -1,0 +1,49 @@
+diff --git a/app/globals.css b/app/globals.css
+index cfc861d4..ca6430d5 100644
+--- a/app/globals.css
++++ b/app/globals.css
+@@ -407,15 +407,10 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
+ 
+ 
+ 
+-/* Back navigation is intentionally omitted on phones; browser/device back gestures
+-   handle mobile navigation. Desktop back controls remain available. */
++/* Phones: the global back button (MobileBackButton) goes up one level in the page
++   hierarchy, unlike the device back gesture which returns to browser history.
++   Duplicate in-page back links are hidden so only one button shows. */
+ @media (max-width: 767px) {
+-  .fude-mobile-back-link,
+-  .fude-back-action,
+-  .fude-inline-back {
+-    display: none !important;
+-  }
+-
+   body:has([data-mobile-back-scope="irodori-home"]) a[href="/"]:not(.fude-mobile-back-link),
+   body:has([data-mobile-back-scope="jlpt-home"]) .fude-inline-back,
+   body:has([data-mobile-back-scope="practical-home"]) a[href="/"]:not(.fude-mobile-back-link) {
+@@ -439,6 +434,13 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
+ }
+ 
+ 
++/* If a page renders its own floating BackButton (e.g. closing a story in /baca),
++   hide the generic fallback button so two back buttons never stack. */
++body:has([data-fude-page-back]) [data-mobile-back-scope="default"] {
++  display: none;
++}
++
++
+ /* Fude appearance themes. Existing styling remains untouched in Default. */
+ :root {
+   --fude-page-bg: #121110;
+diff --git a/components/BackButton.tsx b/components/BackButton.tsx
+index 2fa3cd08..573dea6b 100644
+--- a/components/BackButton.tsx
++++ b/components/BackButton.tsx
+@@ -78,6 +78,7 @@ export default function BackButton({
+   return (
+     <div
+       style={{ "--fude-back-content": contentWidth } as CSSProperties}
++      data-fude-page-back
+       className="pointer-events-none fixed left-3 top-3 z-[55] 2xl:left-auto 2xl:top-6 2xl:right-[calc(50vw_+_var(--fude-back-content)_/_2_+_1rem)]"
+     >
+       <div className="pointer-events-auto">{button}</div>

@@ -78,6 +78,7 @@ export default function BackButton({
   return (
     <div
       style={{ "--fude-back-content": contentWidth } as CSSProperties}
+      data-fude-page-back
       className="pointer-events-none fixed left-3 top-3 z-[55] 2xl:left-auto 2xl:top-6 2xl:right-[calc(50vw_+_var(--fude-back-content)_/_2_+_1rem)]"
     >
       <div className="pointer-events-auto">{button}</div>
