@@ -2,11 +2,11 @@
   {
     "bab": 1,
     "level": "N5",
-    "title": "Perkenalan Diri dan Identitas",
+    "title": "Perkenalan dan Identitas",
     "tips": "Urutan materi mengikuti pelajaran: pernyataan → penyangkalan → pertanyaan → の untuk afiliasi → も → umur. <br><b>Partikel:</b> は dibaca wa sebagai penanda topik; も berarti “juga”; の menghubungkan dua kata benda. <br><b>Umur:</b> 1歳 = いっさい, 8歳 = はっさい, 10歳 = じゅっさい／じっさい, 20歳 = はたち. Untuk bertanya sopan gunakan おいくつですか.",
     "grammar": [
       {
-        "pattern": "N1 は N2 です — N1 adalah N2",
+        "pattern": "N1 は N2 です — Menyatakan identitas atau profesi",
         "formula": "[Topik/orang] + は + [identitas, profesi, negara, atau status] + です。<br>Contoh susunan: わたし + は + 学生 + です。",
         "meaning": "N1 adalah N2",
         "explanation": "Pola dasar untuk memperkenalkan atau menjelaskan identitas seseorang. N1 adalah hal yang sedang dibicarakan (topik), sedangkan N2 adalah informasi tentang topik tersebut. は ditulis は tetapi dibaca wa ketika berfungsi sebagai partikel topik. です membuat pernyataan terdengar sopan; です bukan kata kerja “adalah” yang harus diterjemahkan secara harfiah dalam setiap kalimat.",
@@ -26,7 +26,7 @@
         ]
       },
       {
-        "pattern": "N1 は N2 じゃありません／ではありません — N1 bukan N2",
+        "pattern": "N1 は N2 じゃありません／ではありません — Menyangkal identitas",
         "formula": "[Topik/orang] + は + [identitas yang disangkal] + じゃありません。<br>Versi lebih formal: [Topik] + は + [N2] + ではありません。",
         "meaning": "N1 bukan N2",
         "explanation": "Gunakan bentuk ini untuk menyangkal identitas atau status. じゃありません adalah bentuk negatif sopan yang umum dipakai dalam percakapan. ではありません terdengar lebih formal. Yang dinegasikan adalah N2, bukan topiknya. Jangan menambahkan です setelah じゃありません.",
@@ -46,7 +46,7 @@
         ]
       },
       {
-        "pattern": "N1 は N2 ですか — Apakah N1 adalah N2?",
+        "pattern": "N1 は N2 ですか — Menanyakan identitas",
         "formula": "[Topik/orang] + は + [identitas yang ditanyakan] + です + か。<br>Jawaban positif: はい、そうです。<br>Jawaban negatif: いいえ、そうじゃありません／ちがいます。",
         "meaning": "Apakah N1 adalah N2?",
         "explanation": "Tambahkan か di akhir kalimat sopan untuk membentuk pertanyaan ya/tidak. Urutan kalimat tidak berubah. は tetap menandai topik. Jawaban tidak harus mengulang seluruh kalimat: はい、そうです berarti “ya, benar”, sedangkan いいえ、そうじゃありません berarti “tidak, bukan”. Dalam tulisan Jepang, tanda tanya tidak wajib karena か sudah menandai pertanyaan.",
@@ -66,7 +66,7 @@
         ]
       },
       {
-        "pattern": "N1 は N2 の N3 です（所属） — N1 adalah N3 dari/di N2",
+        "pattern": "N1 は N2 の N3 です — Menyatakan afiliasi",
         "formula": "[Orang/topik] + は + [lembaga, perusahaan, atau kelompok] + の + [jabatan/status] + です。<br>Contoh: ミラーさん + は + IMC + の + 社員 + です。",
         "meaning": "N1 adalah N3 dari/di N2",
         "explanation": "の menghubungkan dua kata benda untuk menunjukkan afiliasi atau keanggotaan. Dalam pola ini, N2 biasanya nama perusahaan, universitas, atau organisasi; N3 adalah status atau jabatan orang tersebut. Urutannya organisasi dahulu, lalu status. Ini berbeda dari kepemilikan benda yang akan dipelajari pada Bab 2.",
@@ -86,7 +86,7 @@
         ]
       },
       {
-        "pattern": "N1 も N2 です — N1 juga N2",
+        "pattern": "N1 も N2 です — Menyatakan kesamaan",
         "formula": "[Topik pertama] は [keterangan] です。<br>[Topik kedua] + も + [keterangan yang sama] + です。<br>も menggantikan は pada topik kedua; jangan menulis はも sekaligus.",
         "meaning": "N1 juga N2",
         "explanation": "も berarti “juga”. Gunakan ketika informasi tentang topik kedua sama dengan informasi yang baru disebutkan. Partikel も menempati posisi yang biasanya ditempati は. Jika keterangannya berbeda, gunakan pola biasa dengan は.",
@@ -106,7 +106,7 @@
         ]
       },
       {
-        "pattern": "N1 は angka + 歳です／何歳ですか — N1 berumur ... tahun / Berapa umur N1?",
+        "pattern": "N1 は ～歳です／何歳ですか — Menyatakan dan menanyakan umur",
         "formula": "Pernyataan: [Orang] + は + [angka umur] + 歳（さい）+ です。<br>Pertanyaan: [Orang] + は + 何歳（なんさい）+ ですか。<br>Bentuk lebih sopan: おいくつですか。",
         "meaning": "N1 berumur ... tahun / Berapa umur N1?",
         "explanation": "歳 adalah penghitung umur dan dibaca さい. Beberapa angka memiliki bacaan khusus: 1歳 いっさい, 8歳 はっさい, 10歳 じゅっさい／じっさい, dan 20歳 はたち. Untuk menanyakan umur dengan sopan, おいくつですか lebih halus daripada 何歳ですか. Gunakan pertanyaan umur dengan mempertimbangkan kesopanan karena umur bisa menjadi informasi pribadi.",
@@ -388,11 +388,11 @@
   {
     "bab": 2,
     "level": "N5",
-    "title": "Benda, Penunjuk, dan Kepemilikan",
+    "title": "Benda dan Kepemilikan",
     "tips": "Bedakan dua kelompok kata tunjuk: <b>これ・それ・あれ</b> berdiri sendiri, sedangkan <b>この・その・あの</b> wajib diikuti kata benda. <br><b>の</b> dapat menyatakan isi/jenis atau kepemilikan; terjemahannya ditentukan hubungan kedua kata benda. <br><b>だれの</b> digunakan untuk menanyakan pemilik benda.",
     "grammar": [
       {
-        "pattern": "これ／それ／あれ は N です — Ini/itu/yang di sana adalah N",
+        "pattern": "これ／それ／あれ は N です — Menunjuk benda",
         "formula": "[Benda dekat pembicara] + は + N + です。→ これ<br>[Benda dekat lawan bicara] + は + N + です。→ それ<br>[Benda jauh dari keduanya] + は + N + です。→ あれ",
         "meaning": "Ini/itu/yang di sana adalah N",
         "explanation": "これ・それ・あれ adalah kata tunjuk benda yang dapat berdiri sendiri tanpa diikuti kata benda. これ menunjuk benda dekat pembicara; それ menunjuk benda dekat lawan bicara atau yang baru disebut lawan bicara; あれ menunjuk benda yang jauh dari keduanya. Setelah kata tunjuk, は menandai topik dan です menutup kalimat sopan.",
@@ -412,7 +412,7 @@
         ]
       },
       {
-        "pattern": "N1 ですか、N2 ですか（pertanyaan pilihan） — Apakah N1 atau N2?",
+        "pattern": "N1 ですか、N2 ですか — Menanyakan pilihan",
         "formula": "[Benda/topik] + は + [pilihan N1] + ですか、+ [pilihan N2] + ですか。<br>Jawaban: [pilihan yang benar] + です。",
         "meaning": "Apakah N1 atau N2?",
         "explanation": "Pola ini menanyakan pilihan di antara dua atau lebih kemungkinan. Ulangi ですか pada setiap pilihan, lalu jawab dengan menyebut pilihan yang benar. Ini berbeda dari pertanyaan ya/tidak yang hanya menambahkan satu か di akhir pernyataan.",
@@ -432,7 +432,7 @@
         ]
       },
       {
-        "pattern": "N1 の N2（isi／jenis） — N2 tentang/berjenis N1",
+        "pattern": "N1 の N2（jenis atau isi） — Menjelaskan jenis atau isi benda",
         "formula": "[Keterangan isi, bidang, atau jenis] + の + [benda yang diterangkan]。<br>Contoh: 日本語 + の + 本。",
         "meaning": "N2 tentang/berjenis N1",
         "explanation": "の menghubungkan dua kata benda. Pada penggunaan ini, kata benda pertama menerangkan isi, bidang, atau jenis kata benda kedua. Kata benda kedua adalah inti frasa: 日本語の本 berarti “buku bahasa Jepang”, bukan “bahasa Jepang milik buku”. Makna の ditentukan oleh hubungan kedua kata benda.",
@@ -452,7 +452,7 @@
         ]
       },
       {
-        "pattern": "N1 の N2（kepemilikan） — N2 milik N1",
+        "pattern": "N1 の N2（kepemilikan） — Menyatakan kepemilikan",
         "formula": "[Pemilik/orang] + の + [benda milik orang tersebut]。<br>Dalam kalimat: [Benda] + は + [pemilik] + の + です。",
         "meaning": "N2 milik N1",
         "explanation": "の menunjukkan hubungan kepemilikan. Nama orang atau kata ganti pemilik diletakkan sebelum の, kemudian diikuti benda. Pola ini juga dapat dipakai untuk menanyakan pemilik dengan だれの. Jangan tertukar dengan の yang menunjukkan isi atau jenis pada pola sebelumnya.",
@@ -472,7 +472,7 @@
         ]
       },
       {
-        "pattern": "N1 は N2 のです（menghilangkan kata benda yang sudah diketahui） — N1 adalah milik N2",
+        "pattern": "N1 は N2 のです — Menyebutkan kepemilikan tanpa mengulang kata benda",
         "formula": "[Benda/topik] + は + [pemilik] + の + です。<br>Gunakan ketika kata benda setelah の sudah jelas dari konteks dan tidak perlu diulang.",
         "meaning": "N1 adalah milik N2",
         "explanation": "Kata benda yang sudah disebut atau sudah diketahui dapat dihilangkan setelah の. の tetap dipakai untuk menunjukkan kepemilikan, lalu です mengakhiri kalimat. Pola ini membuat jawaban tidak berulang. Jangan menghilangkan kata benda jika pendengar belum tahu benda apa yang sedang dibicarakan.",
@@ -492,7 +492,7 @@
         ]
       },
       {
-        "pattern": "この／その／あの N は [pemilik] のです — N ini/itu adalah milik ...",
+        "pattern": "この／その／あの N は N2 のです — Menyebutkan pemilik benda",
         "formula": "[この／その／あの] + [kata benda] + は + [pemilik] + の + です。<br>Contoh: この + 本 + は + 私 + の + です。<br>Ingat: この／その／あの harus langsung diikuti kata benda.",
         "meaning": "N ini/itu adalah milik ...",
         "explanation": "この・その・あの dipakai untuk menunjuk benda dan harus langsung diikuti kata benda. Dalam pola lengkap ini, benda yang ditunjuk menjadi topik dengan は, lalu pemilik disebut sebelum の. Kata benda setelah の (misalnya 本 atau 傘) dihilangkan karena sudah jelas dari konteks. この untuk benda dekat pembicara, その dekat lawan bicara, dan あの jauh dari keduanya. Bentuk dasarnya berkaitan dengan pola NはNのです pada materi sebelumnya.",
@@ -854,11 +854,11 @@
   {
     "bab": 3,
     "level": "N5",
-    "title": "Tempat dan Arah",
+    "title": "Tempat, Asal, dan Harga",
     "tips": "<b>Kata tunjuk tempat:</b> ここ dekat pembicara, そこ dekat lawan bicara, あそこ jauh dari keduanya; こちら・そちら・あちら lebih sopan. <br><b>Jangan tertukar:</b> どこですか menanyakan lokasi; どこの + N menanyakan asal/negara/perusahaan; いくらですか menanyakan harga. <br><b>円</b> dibaca えん.",
     "grammar": [
       {
-        "pattern": "ここは [nama tempat] です — Di sini adalah ...",
+        "pattern": "ここは [nama tempat] です — Menyebutkan tempat",
         "formula": "ここ + は + [nama tempat/fasilitas] + です。<br>ここ menunjuk tempat dekat pembicara.",
         "meaning": "Di sini adalah ...",
         "explanation": "ここ adalah kata tunjuk tempat dan dapat berdiri sendiri sebagai topik. Gunakan untuk menyebut tempat yang dekat dengan pembicara. Untuk tempat dekat lawan bicara gunakan そこ; untuk tempat yang jauh dari keduanya gunakan あそこ.",
@@ -878,7 +878,7 @@
         ]
       },
       {
-        "pattern": "[Tempat/benda/orang] は ここ／そこ／あそこ です — N berada di sini/di situ/di sana; Di mana N?",
+        "pattern": "[Tempat/benda/orang] は ここ／そこ／あそこ です — Menyatakan lokasi",
         "formula": "[Tempat, benda, atau orang yang dicari] + は + ここ／そこ／あそこ + です。<br>Pertanyaan umum: [N] + は + どこですか。",
         "meaning": "N berada di sini/di situ/di sana; Di mana N?",
         "explanation": "Pola ini menempatkan hal yang sedang dicari sebagai topik, lalu menyebut lokasinya. どこ digunakan untuk menanyakan lokasi; jawaban dapat memakai ここ, そこ, あそこ, atau nama tempat. Bedakan dengan ここは学校です: kalimat pertama bertanya/menjawab lokasi suatu N, sedangkan ここは学校です menyebut jenis tempat di lokasi ini.",
@@ -898,7 +898,7 @@
         ]
       },
       {
-        "pattern": "[Tempat/benda/orang] は [nama tempat] です — N berada di [nama tempat]",
+        "pattern": "[Tempat/benda/orang] は [nama tempat] です — Menyatakan lokasi",
         "formula": "[Benda/orang/lokasi tujuan] + は + [nama tempat atau lantai] + です。",
         "meaning": "N berada di [nama tempat]",
         "explanation": "Nama tempat dapat langsung menjadi keterangan lokasi setelah は, tanpa perlu memakai に pada pola pengenalan lokasi ini. Pola ini biasa dipakai untuk memberi tahu lantai atau bagian gedung. Jika ingin memakai ungkapan lokasi yang lebih sopan atau menunjuk arah, gunakan こちら／そちら／あちら pada pola berikutnya.",
@@ -918,7 +918,7 @@
         ]
       },
       {
-        "pattern": "[Tempat/benda/orang] は こちら／そちら／あちら です — N berada di sebelah sini/situ/sana (sopan)",
+        "pattern": "[Tempat/benda/orang] は こちら／そちら／あちら です — Menyatakan lokasi secara sopan",
         "formula": "[Tempat/orang/barang yang ditunjuk] + は + こちら／そちら／あちら + です。<br>こちら = arah/tempat sisi pembicara; そちら = sisi lawan bicara; あちら = sisi jauh.",
         "meaning": "N berada di sebelah sini/situ/sana (sopan)",
         "explanation": "こちら・そちら・あちら adalah bentuk lebih sopan dari ここ・そこ・あそこ. Selain menunjukkan tempat atau arah, bentuk ini dapat menunjuk orang atau pihak, misalnya “orang ini/pihak kami”. Gunakan dalam pelayanan, kantor, atau situasi formal. どちら adalah bentuk tanya sopan untuk menanyakan arah/tempat atau pilihan pihak.",
@@ -938,7 +938,7 @@
         ]
       },
       {
-        "pattern": "どこの N ですか／N は [negara atau perusahaan] です — N berasal dari negara/perusahaan mana?",
+        "pattern": "どこの N ですか／N は [negara atau perusahaan] です — Menanyakan dan menyebutkan asal",
         "formula": "Pertanyaan: [N] + は + どこの + N ですか。<br>Jawaban: [N] + は + [negara/perusahaan] + です。<br>どこの = dari negara/perusahaan mana.",
         "meaning": "N berasal dari negara/perusahaan mana?",
         "explanation": "どこの digunakan untuk menanyakan asal negara atau perusahaan dari suatu benda/produk atau pihak. Jawab dengan nama negara/perusahaan. Pola ini berbeda dari どこですか yang menanyakan lokasi suatu tempat.",
@@ -958,7 +958,7 @@
         ]
       },
       {
-        "pattern": "N1 の N2（asal／buatan negara） — N2 dari/dibuat di N1",
+        "pattern": "N1 の N2（asal atau tempat pembuatan） — Menyebutkan asal benda",
         "formula": "[Negara/tempat asal] + の + [produk/benda]。<br>Contoh: 日本 + の + 車。",
         "meaning": "N2 dari/dibuat di N1",
         "explanation": "Pada konteks produk, の menghubungkan tempat asal dengan benda yang dibuat atau berasal dari tempat tersebut. Contoh 日本の車 berarti mobil Jepang. Makna hubungan ditentukan oleh konteks; di Bab 2 の juga digunakan untuk kepemilikan atau isi.",
@@ -978,7 +978,7 @@
         ]
       },
       {
-        "pattern": "N は angka + 円です／いくらですか — Harga N berapa?",
+        "pattern": "N は ～円です／いくらですか — Menyatakan dan menanyakan harga",
         "formula": "Pertanyaan: [Barang] + は + いくら + ですか。<br>Jawaban: [Barang] + は + [angka] + 円（えん）+ です。<br>Untuk menunjuk barang: この／その／あの + N + は + いくらですか。",
         "meaning": "Harga N berapa?",
         "explanation": "いくら menanyakan harga. 円（えん）adalah satuan yen dan diletakkan setelah angka. Perhatikan pelafalan angka tertentu saat menyebut jumlah uang. Untuk menanyakan harga barang yang ditunjuk, gunakan この／その／あの sebelum kata benda.",
@@ -1260,11 +1260,11 @@
   {
     "bab": 4,
     "level": "N5",
-    "title": "Jam, Hari, dan Rutinitas",
+    "title": "Waktu dan Rutinitas",
     "tips": "<b>【CARA MEMBACA MENIT】</b><br>Bacaan 分（ふん／ぷん）berubah mengikuti angka. Perhatikan perubahan bunyi berikut:<br>• <b>1分</b> — いっぷん (ippun)<br>• <b>2分</b> — にふん (nifun)<br>• <b>3分</b> — さんぷん (sanpun)<br>• <b>4分</b> — よんぷん (yonpun)<br>• <b>5分</b> — ごふん (gofun)<br>• <b>6分</b> — ろっぷん (roppun)<br>• <b>7分</b> — ななふん (nanafun)<br>• <b>8分</b> — はっぷん (happun)<br>• <b>9分</b> — きゅうふん (kyuufun)<br>• <b>10分</b> — じゅっぷん (juppun)<br>• <b>半</b> — はん (han) (30 menit/setengah)<br><br><b>【NAMA-NAMA HARI】</b><br>Nama hari dibentuk dengan menambahkan 曜日（ようび）pada kanji hari:<br>• <b>月曜日</b> — げつようび (getsuyoubi) — Senin<br>• <b>火曜日</b> — かようび (kayoubi) — Selasa<br>• <b>水曜日</b> — すいようび (suiyoubi) — Rabu<br>• <b>木曜日</b> — もくようび (mokuyoubi) — Kamis<br>• <b>金曜日</b> — きんようび (kinyoubi) — Jumat<br>• <b>土曜日</b> — どようび (doyoubi) — Sabtu<br>• <b>日曜日</b> — にちようび (nichiyoubi) — Minggu<br><br><b>【KETERANGAN】</b><br>• Jam operasional memakai ～から～までです。<br>• Durasi kegiatan memakai ～から～まで Vます。<br>• Nomor telepon dapat diucapkan per angka. <br><b>Hari:</b> 月曜日, 火曜日, 水曜日, 木曜日, 金曜日, 土曜日, 日曜日. <br><b>Keterangan:</b> jam operasional memakai ～から～までです; durasi kegiatan memakai ～から～まで Vます. Nomor telepon dapat diucapkan per angka.",
     "grammar": [
       {
-        "pattern": "今 ～時 ～分です — Sekarang pukul ...",
+        "pattern": "今 ～時 ～分です — Menyebutkan waktu sekarang",
         "formula": "今（いま）+ [angka jam] + 時（じ）+ [angka menit] + 分（ふん／ぷん）+ です。<br>Setengah jam: [angka jam] + 時半（じはん）+ です。<br>Pertanyaan: 今、何時ですか。",
         "meaning": "Sekarang pukul ...",
         "explanation": "時 menandai jam dan 分（ふん／ぷん）menandai menit. Bacaan 分（ふん／ぷん）berubah menurut angka, misalnya 1分 いっぷん, 2分 にふん, 3分 さんぷん, 4分 よんぷん, 5分 ごふん, 6分 ろっぷん, 7分 ななふん, 8分 はっぷん, 9分 きゅうふん, 10分 じゅっぷん. Untuk setengah jam gunakan 半（はん）setelah jam; jangan tambahkan 分（ふん／ぷん）setelah 半.",
@@ -1284,7 +1284,7 @@
         ]
       },
       {
-        "pattern": "N は [hari dalam minggu] です — N jatuh pada hari ... / Hari apa?",
+        "pattern": "N は [hari dalam minggu] です — Menyebutkan hari suatu acara",
         "formula": "[Hari/topik] + は + [nama hari] + です。<br>Pertanyaan: [hari/topik] + は + 何曜日（なんようび）+ ですか。",
         "meaning": "N jatuh pada hari ... / Hari apa?",
         "explanation": "Nama hari dibentuk dengan kanji hari + 曜日（ようび）. 何曜日 digunakan untuk bertanya hari apa. Perhatikan bahwa keterangan hari dalam kalimat dapat menjadi topik dengan は.",
@@ -1304,7 +1304,7 @@
         ]
       },
       {
-        "pattern": "N は [waktu buka/tutup] から [waktu] までです — N berlangsung/buka dari ... sampai ...",
+        "pattern": "N は [waktu mulai] から [waktu selesai] までです — Menyatakan rentang waktu",
         "formula": "[Tempat/layanan] + は + [jam mulai] + から + [jam selesai] + まで + です。<br>から = mulai dari; まで = sampai dengan.",
         "meaning": "N berlangsung/buka dari ... sampai ...",
         "explanation": "Pola ini menyebut rentang waktu operasional atau jadwal suatu tempat. から menandai titik awal, sedangkan まで menandai batas akhir. Keduanya dapat digunakan bersama; masing-masing juga dapat digunakan sendiri bila hanya awal atau akhir yang ingin ditekankan.",
@@ -1324,7 +1324,7 @@
         ]
       },
       {
-        "pattern": "[Jam] に Vます（titik waktu） — Melakukan V pada jam tertentu",
+        "pattern": "[Jam] に Vます — Menyebutkan waktu tindakan",
         "formula": "[Waktu spesifik: jam] + に + [kata kerja bentuk ます]。<br>Contoh: 六時 + に + 起きます。",
         "meaning": "Melakukan V pada jam tertentu",
         "explanation": "に menandai titik waktu yang spesifik, terutama jam. Letakkan に setelah keterangan waktu dan sebelum kata kerja. Kata waktu relatif seperti 今日, 明日, 昨日, 毎日, 毎朝 biasanya tidak memakai に. Kata 何時 yang menanyakan waktu juga dapat muncul tanpa jawaban angka terlebih dahulu.",
@@ -1344,7 +1344,7 @@
         ]
       },
       {
-        "pattern": "[Jam mulai] から [jam selesai] まで Vます — Melakukan kegiatan dari ... sampai ...",
+        "pattern": "[Jam mulai] から [jam selesai] まで Vます — Menyatakan rentang waktu kegiatan",
         "formula": "[Subjek/topik] + は + [waktu mulai] + から + [waktu selesai] + まで + [kata kerja bentuk ます]。",
         "meaning": "Melakukan kegiatan dari ... sampai ...",
         "explanation": "Gunakan pola ini saat rentang waktu menerangkan durasi kegiatan. Perbedaannya dengan pola ～は～時から～時までです adalah: pola ini diakhiri kata kerja untuk menjelaskan kegiatan yang dilakukan sepanjang rentang waktu, bukan jam operasional yang dinyatakan dengan です.",
@@ -1364,7 +1364,7 @@
         ]
       },
       {
-        "pattern": "Vます／Vません／Vました／Vませんでした — Melakukan / tidak melakukan / telah melakukan / tidak melakukan pada masa lampau",
+        "pattern": "Vます／Vません／Vました／Vませんでした — Bentuk sopan kata kerja (positif, negatif, dan lampau)",
         "formula": "Positif sekarang/kebiasaan/masa depan: [pangkal kata kerja] + ます。<br>Negatif: [pangkal kata kerja] + ません。<br>Positif lampau: [pangkal kata kerja] + ました。<br>Negatif lampau: [pangkal kata kerja] + ませんでした。",
         "meaning": "Melakukan / tidak melakukan / telah melakukan / tidak melakukan pada masa lampau",
         "explanation": "Ini empat bentuk sopan dasar kata kerja. ます dipakai untuk kebiasaan atau tindakan kini/masa depan; ません menyatakan tidak melakukan pada masa kini atau masa depan; ました menyatakan tindakan yang sudah terjadi; sedangkan ませんでした menyatakan tidak melakukan pada masa lampau. Perhatikan keterangan waktu agar maknanya jelas. Keempat bentuk memakai pangkal kata kerja yang sama: 働きます → 働きません → 働きました → 働きませんでした.",
@@ -1890,11 +1890,11 @@
   {
     "bab": 5,
     "level": "N5",
-    "title": "Perjalanan dan Transportasi",
+    "title": "Perjalanan dan Tujuan",
     "tips": "<b>Bulan:</b> 4月 = しがつ, 7月 = しちがつ, 9月 = くがつ. <br><b>Tanggal khusus:</b> 1日 ついたち; 2日 ふつか; 3日 みっか; 4日 よっか; 5日 いつか; 6日 むいか; 7日 なのか; 8日 ようか; 9日 ここのか; 10日 とおか; 14日 じゅうよっか; 20日 はつか; 24日 にじゅうよっか. Tanggal lain umumnya angka + にち. <br><b>Partikel:</b> へ (arah) dibaca e; で (kendaraan/sarana); と (orang yang menyertai); に (waktu spesifik).<br><b>Kata tanya pendukung:</b> いつ = kapan (umumnya tidak memakai に); 何で（なんで）= naik/menggunakan apa; だれと = bersama siapa. Tempat tujuan dijawab dengan frasa tempat + へ.",
     "grammar": [
       {
-        "pattern": "Tempat へ 行きます／来ます／帰ります — Pergi/datang/pulang ke tempat",
+        "pattern": "Tempat へ 行きます／来ます／帰ります — Menyatakan tujuan perjalanan",
         "formula": "[Tempat tujuan] + へ + 行きます／来ます／帰ります。<br>へ sebagai partikel arah dibaca え (e).<br>Pertanyaan: どこへ 行きますか。",
         "meaning": "Pergi/datang/pulang ke tempat",
         "explanation": "へ menandai arah atau tujuan perpindahan. Walaupun ditulis へ, sebagai partikel dibaca e. 行きます berarti pergi, 来ます berarti datang (menuju tempat pembicara atau titik acuan), dan 帰ります berarti pulang/kembali ke tempat asal. Kata kerja diletakkan di akhir kalimat.",
@@ -1914,7 +1914,7 @@
         ]
       },
       {
-        "pattern": "Kendaraan で 行きます／来ます／帰ります — Pergi/datang/pulang dengan kendaraan",
+        "pattern": "Kendaraan で 行きます／来ます／帰ります — Menyebutkan kendaraan yang digunakan",
         "formula": "[Kendaraan/alat transportasi] + で + 行きます／来ます／帰ります。<br>Untuk berjalan kaki: 歩いて（あるいて）+ V.",
         "meaning": "Pergi/datang/pulang dengan kendaraan",
         "explanation": "で menandai sarana atau kendaraan yang digunakan untuk berpindah. Letakkan nama kendaraan sebelum で, lalu kata kerja perpindahan. Untuk berjalan kaki, ungkapan umum adalah 歩いて; jangan menggunakan nama kendaraan dengan で.",
@@ -1934,7 +1934,7 @@
         ]
       },
       {
-        "pattern": "Orang と 行きます／来ます／帰ります — Pergi/datang/pulang bersama seseorang",
+        "pattern": "Orang と 行きます／来ます／帰ります — Menyebutkan teman perjalanan",
         "formula": "[Orang yang menyertai] + と + [kata kerja perpindahan]。<br>Jika sendirian: ひとりで + [kata kerja]。",
         "meaning": "Pergi/datang/pulang bersama seseorang",
         "explanation": "と berarti “bersama/dengan” ketika diletakkan setelah nama orang atau kelompok yang ikut melakukan perjalanan. Jika pergi sendiri, gunakan ひとりで. Jangan tertukar dengan と yang menghubungkan dua kata benda dengan arti “dan”.",
@@ -1954,7 +1954,7 @@
         ]
       },
       {
-        "pattern": "Waktu/tanggal に 行きます／来ます／帰ります — Pergi/datang/pulang pada waktu tertentu",
+        "pattern": "Waktu/tanggal に 行きます／来ます／帰ります — Menyatakan waktu perjalanan",
         "formula": "[Tanggal atau waktu spesifik] + に + [tujuan] + へ + [kata kerja perpindahan]。<br>Kata waktu relatif seperti 明日・来週・去年 umumnya tidak memakai に.",
         "meaning": "Pergi/datang/pulang pada waktu tertentu",
         "explanation": "に menandai waktu yang spesifik ketika perpindahan dilakukan, misalnya tanggal, hari, atau waktu yang jelas. Kata waktu relatif seperti besok, minggu depan, dan tahun lalu biasanya tidak diikuti に. Susunan umum: topik → waktu → tujuan → kata kerja.",
@@ -1974,7 +1974,7 @@
         ]
       },
       {
-        "pattern": "誕生日は ～月 ～日です — Ulang tahun adalah tanggal ... / Kapan ulang tahun ...?",
+        "pattern": "誕生日は ～月 ～日です — Menyebutkan tanggal ulang tahun",
         "formula": "Pertanyaan: [Orang] + の + <ruby>誕生日<rt>たんじょうび</rt></ruby> + は + 何月何日（なんがつなんにち）+ ですか。<br>Jawaban: [Orang] + の誕生日 + は + [bulan] + 月（がつ）+ [tanggal] + 日（にち）+ です。",
         "meaning": "Ulang tahun adalah tanggal ... / Kapan ulang tahun ...?",
         "explanation": "月（つき）menyatakan bulan dan 日（ひ）menyatakan tanggal. Bacaan bulan yang perlu diperhatikan: 4月 しがつ, 7月 しちがつ, 9月 くがつ. Tanggal memiliki banyak bacaan khusus: 1日 ついたち; 2日 ふつか; 3日 みっか; 4日 よっか; 5日 いつか; 6日 むいか; 7日 なのか; 8日 ようか; 9日 ここのか; 10日 とおか; 14日 じゅうよっか; 20日 はつか; 24日 にじゅうよっか. Sebagian besar tanggal lainnya memakai angka + にち. 何日 dibaca なんにち.",
@@ -1994,7 +1994,7 @@
         ]
       },
       {
-        "pattern": "【Ungkapan tanya Bab 5】いつ + Vますか／いつですか — Kapan ...? / Kapan waktunya ...?",
+        "pattern": "いつ + Vますか／いつですか — Menanyakan waktu",
         "formula": "Pertanyaan waktu kegiatan: いつ + [tempat/objek/keterangan] + Vますか。<br>Pertanyaan tanggal atau jadwal: [hal yang ditanyakan] + は + いつ + ですか。<br>Jawaban dapat berupa keterangan waktu relatif (来週、明日、今年) atau waktu/tanggal spesifik. <b>いつ tidak diikuti langsung oleh に</b>; tetapi jawaban berupa tanggal/jam tertentu dapat memakai に sesuai kebutuhan.",
         "meaning": "Kapan ...? / Kapan waktunya ...?",
         "explanation": "いつ adalah kata tanya untuk menanyakan waktu. Letakkan いつ pada bagian waktu yang belum diketahui. Jangan mengatakan いつに行きますか; gunakan いつ行きますか. Ketika menjawab dengan waktu spesifik, partikel に boleh dipakai setelah jawaban tersebut, misalnya 4月に行きます. Jika jawabannya berupa kata waktu relatif seperti 来週 atau 明日, に biasanya tidak digunakan. Bentuk ini dapat dipakai untuk menanyakan waktu perjalanan, kegiatan, acara, maupun ulang tahun.",
@@ -2014,7 +2014,7 @@
         ]
       },
       {
-        "pattern": "【Ungkapan tanya Bab 5】何で（なんで）Vますか／N で Vます — Dengan apa / menggunakan sarana apa ...?",
+        "pattern": "何で（なんで）Vますか／N で Vます — Menanyakan dan menyebutkan sarana",
         "formula": "Pertanyaan: [pelaku] + は + <ruby>何<rt>なん</rt></ruby>で + [tujuan] + へ + Vますか。<br>Jawaban: [kendaraan/sarana] + で + Vます。<br>Jika berjalan kaki, gunakan <ruby>歩<rt>ある</rt></ruby>いて + Vます, bukan kendaraan + で.",
         "meaning": "Dengan apa / menggunakan sarana apa ...?",
         "explanation": "何で（なんで）menanyakan alat atau sarana yang digunakan untuk melakukan perjalanan. Jawaban menyebut kendaraan atau sarana, lalu diikuti partikel で: バスで行きます (pergi dengan bus). Untuk berjalan kaki, gunakan 歩いて行きます. Perhatikan bahwa なんで juga dapat berarti “mengapa” dalam konteks lain. Dalam pelajaran transportasi ini, maknanya adalah “dengan apa”; konteks kalimat dan jawaban membantu membedakannya.",
@@ -2034,7 +2034,7 @@
         ]
       },
       {
-        "pattern": "【Ungkapan tanya Bab 5】だれと Vますか／N と Vます — Dengan siapa ...? / Melakukan kegiatan bersama seseorang",
+        "pattern": "だれと Vますか／N と Vます — Menanyakan dan menyebutkan teman kegiatan",
         "formula": "Pertanyaan: [pelaku] + は + だれと + Vますか。<br>Jawaban: [orang yang menyertai] + と + Vます。<br>Jika melakukan kegiatan sendirian: ひとりで + Vます (bukan ひとりと).",
         "meaning": "Dengan siapa ...? / Melakukan kegiatan bersama seseorang",
         "explanation": "だれと digunakan untuk menanyakan orang yang menemani atau ikut melakukan kegiatan. Dalam jawaban, nama orang atau kelompok diikuti と, lalu kata kerja. と di sini bermakna “bersama”, bukan “dan” yang menghubungkan dua benda. Bila tidak ditemani siapa pun, gunakan ひとりで.",
@@ -2352,7 +2352,7 @@
     "tips": "<b>を</b> menandai objek langsung dan dibaca o. <b>で</b> menandai tempat berlangsungnya kegiatan—bedakan dari に untuk lokasi keberadaan. <br><b>Ajakan:</b> ませんか merupakan undangan yang lebih halus; ましょう merupakan ajakan/usulan yang lebih langsung. <br><b>Urutan kegiatan:</b> それから berarti “setelah itu” dan menghubungkan kegiatan yang berurutan. <br><b>Nをします:</b> dipakai untuk kegiatan yang dinyatakan dengan kata benda, misalnya サッカーをします atau 仕事をします. <br><b>Negasi menyeluruh (ungkapan pendukung):</b> 何も + bentuk negatif; どこへも + kata kerja perpindahan negatif; だれも + いません. Jangan gunakan pola ini dengan predikat positif.",
     "grammar": [
       {
-        "pattern": "N を Vます／何をしますか — Melakukan tindakan terhadap N / Apa yang dilakukan?",
+        "pattern": "N を Vます／何をしますか — Menyebutkan objek tindakan",
         "formula": "[Objek langsung] + を + [kata kerja transitif bentuk ます]。<br>Pertanyaan: [Orang/topik] + は + 何を + しますか。<br>を ditulis を dan dibaca o sebagai partikel objek.",
         "meaning": "Melakukan tindakan terhadap N / Apa yang dilakukan?",
         "explanation": "を menandai benda atau hal yang langsung dikenai tindakan. Letaknya setelah objek dan sebelum kata kerja. Contoh: パンを食べます (makan roti), 本を読みます (membaca buku). Dalam pertanyaan 何をしますか, 何（なに）menggantikan objek yang belum diketahui. Subjek sering dihilangkan jika sudah jelas dari percakapan.",
@@ -2372,7 +2372,7 @@
         ]
       },
       {
-        "pattern": "N を します（melakukan kegiatan yang dinyatakan dengan kata benda） — Melakukan / bermain / mengadakan suatu kegiatan",
+        "pattern": "N を します — Menyebutkan kegiatan dengan kata benda",
         "formula": "[Kata benda yang menyatakan kegiatan/aktivitas] + を + します。<br>Untuk kegiatan lampau: [N] + を + しました。<br>Untuk menyatakan kegiatan bersama: [orang] + と + [N] + を + します。",
         "meaning": "Melakukan / bermain / mengadakan suatu kegiatan",
         "explanation": "します berarti “melakukan”. Kata benda yang menyatakan jenis kegiatan dapat diletakkan sebelum を, lalu diikuti します. Terjemahan bahasa Indonesianya bergantung pada kata benda: サッカーをします = bermain sepak bola; 仕事をします = bekerja; パーティーをします = mengadakan pesta. Pola ini berbeda dari kata kerja mandiri seperti 食べます atau 読みます, yang langsung mengikuti objeknya. Dalam beberapa ungkapan, kata kerja majemuk seperti 勉強します juga sangat lazim; jangan otomatis mengubah semua kata benda menjadi pola Nをします.",
@@ -2400,7 +2400,7 @@
         ]
       },
       {
-        "pattern": "Tempat で Vます — Melakukan kegiatan di suatu tempat",
+        "pattern": "Tempat で Vます — Menyebutkan tempat kegiatan",
         "formula": "[Tempat berlangsungnya aktivitas] + で + [kata kerja aktivitas]。",
         "meaning": "Melakukan kegiatan di suatu tempat",
         "explanation": "で menandai lokasi berlangsungnya suatu tindakan aktif, seperti makan, belajar, bekerja, atau menonton. Bedakan dengan に pada kalimat keberadaan: 図書館で勉強します (belajar di perpustakaan), tetapi 図書館に本があります (ada buku di perpustakaan).",
@@ -2420,7 +2420,7 @@
         ]
       },
       {
-        "pattern": "Vませんか（ajakan halus） — Maukah ...? / Bagaimana kalau ...?",
+        "pattern": "Vませんか — Mengajak dengan sopan",
         "formula": "[Kata kerja pangkal ます] + ません + か。<br>Contoh perubahan: 行きます → 行きませんか。",
         "meaning": "Maukah ...? / Bagaimana kalau ...?",
         "explanation": "Bentuk ませんか digunakan untuk mengajak lawan bicara dengan halus. Secara harfiah bentuknya negatif-pertanyaan, tetapi fungsinya adalah undangan atau ajakan, bukan bertanya apakah seseorang tidak melakukan sesuatu. Lawan bicara dapat menerima atau menolak dengan sopan.",
@@ -2440,7 +2440,7 @@
         ]
       },
       {
-        "pattern": "Vましょう（ajakan／mengusulkan kegiatan bersama） — Mari ... / Ayo ...",
+        "pattern": "Vましょう — Mengajak atau mengusulkan kegiatan bersama",
         "formula": "[Kata kerja pangkal ます] + ましょう。<br>Contoh perubahan: 食べます → 食べましょう。",
         "meaning": "Mari ... / Ayo ...",
         "explanation": "ましょう menyatakan ajakan atau usulan untuk melakukan kegiatan bersama. Dibandingkan ませんか, bentuk ましょう lebih langsung dan sering dipakai ketika pembicara mengusulkan atau menyepakati tindakan. Bentuk ini juga dapat dipakai untuk mendorong dimulainya kegiatan.",
@@ -2460,7 +2460,7 @@
         ]
       },
       {
-        "pattern": "それから（mengurutkan kegiatan） — Setelah itu / kemudian",
+        "pattern": "それから — Mengurutkan kegiatan",
         "formula": "Kalimat/kegiatan pertama。 + それから、 + kalimat/kegiatan berikutnya。<br>それから diletakkan di awal bagian kedua untuk berarti “setelah itu/kemudian”.",
         "meaning": "Setelah itu / kemudian",
         "explanation": "それから menghubungkan dua kegiatan yang dilakukan secara berurutan. Sebutkan kegiatan pertama terlebih dahulu, lalu gunakan それから sebelum kegiatan berikutnya. Kata ini bukan partikel dan tidak mengubah bentuk kata kerja; setiap kalimat tetap menggunakan bentuk yang sesuai dengan waktu dan tingkat kesopanan. Jangan tertukar dengan そして: keduanya dapat menambahkan informasi, tetapi それから lebih jelas menekankan urutan waktu.",
@@ -2480,7 +2480,7 @@
         ]
       },
       {
-        "pattern": "【Ungkapan pendukung】Kata tanya + も + predikat negatif — Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun",
+        "pattern": "Kata tanya + も + predikat negatif — Menyatakan ketiadaan atau penyangkalan menyeluruh",
         "formula": "何も + kata kerja negatif = tidak melakukan/memiliki apa pun。<br>どこへも + kata kerja perpindahan negatif = tidak pergi ke mana pun。<br>だれも + いません／いませんでした = tidak ada seorang pun。",
         "meaning": "Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun",
         "explanation": "Kata tanya yang diikuti も dapat menyatakan penyangkalan menyeluruh bila predikatnya berbentuk negatif. 何も biasanya diikuti kata kerja negatif seperti 食べません atau しません. Untuk perpindahan, gunakan どこへも行きません; untuk menyatakan tidak ada orang, gunakan だれもいません. Perhatikan bahwa bentuk setelah kata tanya harus negatif. Bagian ini merupakan ungkapan pendukung; だれもいません juga berkaitan dengan pola keberadaan pada Bab 10.",
@@ -2786,11 +2786,11 @@
   {
     "bab": 7,
     "level": "N5",
-    "title": "Alat, Bahasa, dan Memberi",
+    "title": "Sarana, Bahasa, dan Pemberian",
     "tips": "<b>で</b> pada pelajaran ini menyatakan alat/sarana atau bahasa yang dipakai. <br><b>Pemberian:</b> あげます dilihat dari pihak pemberi; もらいます dilihat dari pihak penerima. Jangan menyamakan dengan くれます, yang memiliki sudut pandang berbeda dan dipelajari pada pelajaran lain. <br><b>もう～ましたか:</b> jawaban “belum” dapat berupa いいえ、まだです.",
     "grammar": [
       {
-        "pattern": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana",
+        "pattern": "Alat/sarana で Vます — Menyebutkan alat atau cara",
         "formula": "[Alat atau sarana] + で + [kata kerja]。<br>Jika menyatakan cara membuat/menulis: [alat] + で + 書きます／作ります。",
         "meaning": "Melakukan sesuatu dengan alat/sarana",
         "explanation": "で menandai alat atau sarana yang dipakai untuk melakukan tindakan. Letakkan nama alat sebelum で dan kata kerja setelahnya. Ini adalah fungsi で yang berbeda dari Bab 6: Bab 6 menggunakan で untuk tempat aktivitas; Bab 7 menggunakan で untuk alat/sarana. Alat atau sarana tidak harus berupa benda kecil yang dipegang; kendaraan seperti 車 (くるま = mobil) juga dapat diikuti で untuk menjelaskan cara bepergian.",
@@ -2827,7 +2827,7 @@
         ]
       },
       {
-        "pattern": "Bahasa で Vます — Melakukan sesuatu dalam bahasa ...",
+        "pattern": "Bahasa で Vます — Menyebutkan bahasa yang digunakan",
         "formula": "[Bahasa yang digunakan] + で + [kata kerja komunikasi/penulisan]。<br>Contoh kata kerja: 話します (berbicara), 書きます (menulis), 読みます (membaca).",
         "meaning": "Melakukan sesuatu dalam bahasa ...",
         "explanation": "で juga menandai bahasa yang digunakan sebagai sarana komunikasi. Nama bahasa ditempatkan sebelum で. Untuk menyebut “dalam bahasa Jepang”, gunakan 日本語で; jangan gunakan partikel に untuk fungsi ini.",
@@ -2864,7 +2864,7 @@
         ]
       },
       {
-        "pattern": "N1 は [bahasa] で N2 です（terjemahan/ungkapan） — N1 dalam bahasa ... adalah N2",
+        "pattern": "N1 は [bahasa] で N2 です — Menyatakan padanan dalam bahasa lain",
         "formula": "[Kata/ungkapan] + は + [bahasa] + で + [padanan/terjemahan] + です。",
         "meaning": "N1 dalam bahasa ... adalah N2",
         "explanation": "Pola ini dipakai untuk menjelaskan padanan kata atau ungkapan dalam bahasa lain. は menandai kata yang sedang dijelaskan; で menyatakan bahasa yang menjadi sarana atau bahasa tujuan; です menghubungkan dengan padanannya. Perhatikan urutan kata yang dijelaskan lebih dahulu, baru bahasa dan terjemahannya.",
@@ -2884,7 +2884,7 @@
         ]
       },
       {
-        "pattern": "A は B に N を あげます — A memberikan N kepada B",
+        "pattern": "A は B に N を あげます — Memberikan sesuatu kepada orang lain",
         "formula": "[Pemberi] + は + [penerima] + に + [benda yang diberikan] + を + あげます。",
         "meaning": "A memberikan N kepada B",
         "explanation": "あげます digunakan ketika benda bergerak dari pembicara atau pihak ketiga kepada orang lain. は menandai pemberi, に menandai penerima, dan を menandai benda yang diberikan. Sudut pandangnya dari pihak pemberi. Untuk menyatakan “memberi kepada saya/kelompok saya”, bahasa Jepang biasanya memakai くれます, yang dipelajari pada pelajaran lain.",
@@ -2904,7 +2904,7 @@
         ]
       },
       {
-        "pattern": "A は B に／から N を もらいます — A menerima N dari B",
+        "pattern": "A は B に／から N を もらいます — Menerima sesuatu dari orang lain",
         "formula": "[Penerima] + は + [pemberi] + に／から + [benda yang diterima] + を + もらいます。",
         "meaning": "A menerima N dari B",
         "explanation": "もらいます memakai sudut pandang penerima. は menandai penerima, に atau から menandai pemberi, dan を menandai benda yang diterima. から sering dipakai untuk menekankan asal sumber, sedangkan に juga dapat menandai orang yang memberi. Pilih あげます jika fokusnya pemberi; pilih もらいます jika fokusnya penerima.",
@@ -2924,7 +2924,7 @@
         ]
       },
       {
-        "pattern": "もう Vました／まだです — Sudah ...? / Sudah. / Belum.",
+        "pattern": "もう Vました／まだです — Menyatakan sudah atau belum",
         "formula": "Pertanyaan: もう + [kata kerja bentuk ました] + か。<br>Jawaban sudah: はい、もう + [Vました]。<br>Jawaban belum: いいえ、まだです。",
         "meaning": "Sudah ...? / Sudah. / Belum.",
         "explanation": "もう berarti “sudah” dan dipakai untuk menanyakan atau menyatakan apakah suatu kegiatan telah selesai. まだです berarti “belum” sebagai jawaban singkat; bentuk ini tidak perlu mengulang kata kerja. Jika ingin menyebut kegiatan yang belum dilakukan, pola yang lebih lengkap adalah まだ + Vていません, tetapi pelajari bentuk itu sesuai babnya.",
@@ -3234,7 +3234,7 @@
     "tips": "<b>い-adjektiva:</b> umumnya berakhir dengan い; bentuk negatifnya ～くないです. <b>な-adjektiva:</b> memakai じゃありません untuk bentuk negatif, dan memakai な sebelum kata benda. <br><b>Pengecualian:</b> いい → よくないです; きれい・ゆうめい termasuk な-adjektiva. <br><b>Kata keterangan:</b> とても + positif; あまり + negatif. <br><b>Pertanyaan deskripsi:</b> どうですか menanyakan kesan; どんな + N menanyakan jenis/karakteristik. <br><b>Pilihan benda:</b> どれ berdiri sendiri (“yang mana?”), sedangkan どの wajib diikuti kata benda. <br><b>Penghubung:</b> が dapat berarti “tetapi”; そして menambahkan informasi.",
     "grammar": [
       {
-        "pattern": "N は い-adj／な-adj です（predikat positif） — N bersifat ...",
+        "pattern": "N は い-adj／な-adj です — Menyatakan sifat atau keadaan",
         "formula": "[Topik] + は + [い-adjektiva] + です。<br>[Topik] + は + [な-adjektiva] + です。<br>Contoh: 高いです／静かです。",
         "meaning": "N bersifat ...",
         "explanation": "Bab ini memperkenalkan dua kelompok kata sifat. い-adjektiva umumnya berakhir dengan い dan langsung dipakai sebelum です, misalnya 高いです. な-adjektiva tidak membutuhkan な sebelum です, misalnya 静かです. Perhatikan bahwa きれい dan ゆうめい termasuk な-adjektiva meskipun berakhir dengan bunyi い.",
@@ -3254,7 +3254,7 @@
         ]
       },
       {
-        "pattern": "い-adj くないです／な-adj じゃありません（negatif） — Tidak ...",
+        "pattern": "い-adj くないです／な-adj じゃありません — Menyangkal sifat atau keadaan",
         "formula": "い-adjektiva: [い-adj tanpa い terakhir] + くないです。<br>な-adjektiva: [な-adj] + じゃありません。<br>Pengecualian: いい → よくないです。",
         "meaning": "Tidak ...",
         "explanation": "Untuk menegatifkan い-adjektiva, buang い terakhir lalu tambahkan くないです: 高い → 高くないです. Untuk な-adjektiva, tambahkan じゃありません setelah kata sifat: 静かじゃありません. いい adalah pengecualian: bentuk negatifnya よくないです, bukan いくないです. Bentuk ではありません lebih formal daripada じゃありません.",
@@ -3274,7 +3274,7 @@
         ]
       },
       {
-        "pattern": "い-adj + N／な-adj + な + N（menerangkan kata benda） — N yang ...",
+        "pattern": "い-adj + N／な-adj + な + N — Menerangkan kata benda dengan adjektiva",
         "formula": "い-adjektiva: [い-adj] + [kata benda]。<br>な-adjektiva: [な-adj] + な + [kata benda]。<br>Kalimat: [frasa adjektiva + N] + は + ... + です。",
         "meaning": "N yang ...",
         "explanation": "Jika kata sifat menerangkan kata benda, letakkan kata sifat sebelum kata benda. い-adjektiva langsung diikuti kata benda tanpa tambahan. な-adjektiva membutuhkan な di antara kata sifat dan kata benda. Misalnya 高い車 (mobil mahal) dan 静かな町 (kota yang tenang). Jangan menulis 高いな車 atau 静か町.",
@@ -3294,7 +3294,7 @@
         ]
       },
       {
-        "pattern": "Ungkapan pendukung (bukan pola inti): とても／あまり + adj — Sangat ... / Tidak terlalu ...",
+        "pattern": "とても／あまり + adj — Menyatakan tingkat sifat",
         "formula": "Sangat: とても + [adjektiva positif] + です。<br>Tidak terlalu: あまり + [adjektiva negatif]。<br>Letakkan kata keterangan sebelum adjektiva.",
         "meaning": "Sangat ... / Tidak terlalu ...",
         "explanation": "とても memperkuat sifat menjadi “sangat”. あまり umumnya dipakai bersama bentuk negatif untuk berarti “tidak terlalu”. Dua kata ini bukan perubahan bentuk adjektiva, melainkan kata keterangan yang diletakkan di depannya. Ungkapan tanya どうですか (bagaimana?) dan どんな + N (seperti apa?) juga sering dipakai untuk meminta deskripsi dalam percakapan pelajaran ini. Pertanyaan どうですか, どんな + N, dan どれ dibahas terpisah agar pengguna dapat mempelajari bentuk pertanyaan dan jawaban secara utuh.",
@@ -3318,7 +3318,7 @@
         ]
       },
       {
-        "pattern": "N は どうですか（meminta kesan atau pendapat） — Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?",
+        "pattern": "N は どうですか — Menanyakan kesan atau pendapat",
         "formula": "[Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。<br>Jawaban: [topik] + は + [い-adjektiva／な-adjektiva] + です。",
         "meaning": "Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?",
         "explanation": "どうですか digunakan untuk menanyakan kesan, pendapat, atau keadaan mengenai sesuatu yang sudah diketahui oleh lawan bicara, pernah dialami, dikunjungi, atau dibicarakan. Jawaban biasanya berupa deskripsi menggunakan adjektiva. Jangan menyamakan どうですか dengan どんな + kata benda: どう menanyakan kesan atau penilaian secara umum, sedangkan どんな meminta jenis atau karakteristik suatu benda/orang.",
@@ -3338,7 +3338,7 @@
         ]
       },
       {
-        "pattern": "N1 は どんな N2 ですか（menanyakan jenis atau karakteristik） — N1 itu N2 yang seperti apa? / Seperti apa ...?",
+        "pattern": "N1 は どんな N2 ですか — Menanyakan jenis atau karakteristik",
         "formula": "[Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。<br>Jawaban: [topik] + は + [い-adj + N／な-adj + な + N] + です。<br>どんな harus langsung diikuti kata benda.",
         "meaning": "N1 itu N2 yang seperti apa? / Seperti apa ...?",
         "explanation": "どんな digunakan sebelum kata benda kategori untuk meminta lawan bicara menjelaskan jenis atau karakteristik sesuatu. Kata benda setelah どんな menunjukkan kategori yang sedang ditanyakan, misalnya どんな町 (kota seperti apa), どんな人 (orang seperti apa), atau どんな映画 (film seperti apa). Jawaban biasanya berupa frasa kata sifat + kata benda. Ingat aturan Bab 8: い-adjektiva langsung diikuti kata benda, sedangkan な-adjektiva membutuhkan な.",
@@ -3358,7 +3358,7 @@
         ]
       },
       {
-        "pattern": "S1 が、S2（が sebagai kata penghubung “tetapi”） — ..., tetapi ...",
+        "pattern": "S1 が、S2 — Menghubungkan pernyataan yang bertentangan",
         "formula": "[Kalimat 1 / informasi awal] + が、+ [kalimat 2 / informasi yang berlawanan atau membatasi]。<br>Untuk menghubungkan dua predikat, が diletakkan setelah predikat pertama dalam bentuk sopan: ～ですが、～。",
         "meaning": "..., tetapi ...",
         "explanation": "が dapat berfungsi sebagai kata penghubung yang berarti “tetapi/namun”. Letakkan setelah kalimat atau klausa pertama untuk memperkenalkan informasi yang berlawanan, mengejutkan, atau membatasi pernyataan pertama. Jangan tertukar dengan partikel が yang menandai subjek. Pada pola ini, が berada di antara dua klausa dan menghubungkan keduanya.",
@@ -3378,7 +3378,7 @@
         ]
       },
       {
-        "pattern": "そして（menambahkan informasi atau sifat） — Dan / selain itu / kemudian",
+        "pattern": "そして — Menambahkan informasi",
         "formula": "[Kalimat 1]。そして、[kalimat 2 yang menambahkan informasi]。<br>そして umumnya diletakkan di awal kalimat kedua; tidak mengubah bentuk predikat.",
         "meaning": "Dan / selain itu / kemudian",
         "explanation": "そして menghubungkan kalimat dengan menambahkan informasi yang sejalan atau melanjutkan deskripsi. Dalam deskripsi, そして berarti “dan/selain itu”. Untuk urutan kegiatan, それから lebih jelas berarti “setelah itu”. Jadi, そして menambahkan informasi, sedangkan それから menekankan bahwa kegiatan kedua terjadi setelah kegiatan pertama.",
@@ -3398,7 +3398,7 @@
         ]
       },
       {
-        "pattern": "どれですか／どの + N ですか（memilih benda） — Yang mana? / Kata benda yang mana?",
+        "pattern": "どれですか／どの + N ですか — Menanyakan atau memilih benda",
         "formula": "Jika kata benda tidak disebut ulang: [pemilik/topik] + の + [benda] + は + どれ + ですか。<br>Jika kata benda disebut: どの + [kata benda] + が + ... + ですか。<br><b>どれ</b> dapat berdiri sendiri; <b>どの</b> wajib diikuti kata benda.",
         "meaning": "Yang mana? / Kata benda yang mana?",
         "explanation": "どれ menanyakan pilihan satu benda di antara tiga atau lebih benda dan dapat berdiri sendiri tanpa kata benda setelahnya. どの harus langsung diikuti kata benda, misalnya どの傘 (payung yang mana). Gunakan どれ ketika bendanya sudah jelas dari konteks; gunakan どの + N ketika ingin menyebut kategori benda yang ditanyakan. Pola ini berbeda dari どちら yang biasanya membandingkan dua pilihan.",
@@ -3672,11 +3672,11 @@
   {
     "bab": 9,
     "level": "N5",
-    "title": "Kesukaan, Kemampuan, dan Alasan",
+    "title": "Kesukaan dan Kemampuan",
     "tips": "<b>が</b> dipakai untuk menandai hal yang disukai, dikuasai, dipahami, atau dimiliki pada pola pelajaran ini. <br><b>Frasa penting:</b> 好き・嫌い・上手・下手 adalah な-adjektiva. <br><b>Kata keterangan:</b> よく, だいたい, 少し, あまり, ぜんぜん. あまり dan ぜんぜん umumnya dipakai bersama bentuk negatif. <br><b>どうして</b> menanyakan alasan; jawaban dapat diakhiri から.",
     "grammar": [
       {
-        "pattern": "N が 好きです／嫌いです — Menyukai/tidak menyukai N",
+        "pattern": "N が 好きです／嫌いです — Menyatakan suka dan tidak suka",
         "formula": "[Orang/topik] + は + [hal yang disukai/tidak disukai] + が + 好き／嫌い + です。<br>Tingkat: とても／少し + 好きです; あまり + 好きじゃありません。",
         "meaning": "Menyukai/tidak menyukai N",
         "explanation": "好き dan 嫌い adalah な-adjektiva yang menyatakan perasaan suka atau tidak suka. Hal yang disukai atau tidak disukai ditandai が, bukan を. Orang yang memiliki perasaan biasanya ditandai は. 嫌い sendiri sudah bermakna “tidak suka”; untuk mengatakan “tidak terlalu suka”, gunakan あまり好きじゃありません.",
@@ -3696,7 +3696,7 @@
         ]
       },
       {
-        "pattern": "N が 上手です／下手です — Mahir/tidak mahir dalam N",
+        "pattern": "N が 上手です／下手です — Menyatakan tingkat kemahiran",
         "formula": "[Orang/topik] + は + [bidang/kegiatan] + が + 上手（じょうず）／下手（へた）+ です。",
         "meaning": "Mahir/tidak mahir dalam N",
         "explanation": "上手 dan 下手 adalah な-adjektiva. Bidang atau kegiatan yang dinilai kemampuannya ditandai が. 上手 berarti mahir/pandai, sedangkan 下手 berarti kurang mahir. Dalam percakapan, berhati-hatilah menyebut diri sendiri 上手 karena dapat terdengar menyombongkan diri; gunakan ungkapan yang lebih rendah hati bila perlu.",
@@ -3716,7 +3716,7 @@
         ]
       },
       {
-        "pattern": "N が 分かります — Memahami/mengerti N",
+        "pattern": "N が 分かります — Menyatakan pemahaman",
         "formula": "[Orang/topik] + は + [hal yang dipahami] + が + 分かります。<br>Derajat: よく／だいたい／少し + 分かります; あまり／ぜんぜん + 分かりません。",
         "meaning": "Memahami/mengerti N",
         "explanation": "分かります menyatakan bahwa seseorang memahami suatu hal, bahasa, penjelasan, atau isi. Hal yang dipahami biasanya ditandai が. よく berarti paham dengan baik; だいたい berarti secara garis besar; 少し berarti sedikit. あまり dan ぜんぜん umumnya diikuti bentuk negatif 分かりません.",
@@ -3736,7 +3736,7 @@
         ]
       },
       {
-        "pattern": "N が あります（memiliki／ada hal atau kegiatan） — Mempunyai/ada N",
+        "pattern": "N が あります — Menyatakan kepemilikan atau keberadaan",
         "formula": "[Orang/topik] + は + [benda, waktu, acara, atau hal abstrak] + が + あります。<br>Untuk orang/hewan yang dimiliki atau ada: gunakan います, bukan あります.",
         "meaning": "Mempunyai/ada N",
         "explanation": "Pada pelajaran ini, あります digunakan untuk menyebut kepemilikan atau keberadaan hal seperti waktu, uang, janji, urusan, atau acara. が menandai hal yang dimiliki/ada. Jika yang dimaksud adalah manusia atau hewan, gunakan います. Contoh: 時間があります (punya waktu), 兄弟がいます (punya saudara kandung).",
@@ -3756,7 +3756,7 @@
         ]
       },
       {
-        "pattern": "Alasan + から（理由） — Karena ..., maka ... / Mengapa ...?",
+        "pattern": "Alasan + から — Menyatakan alasan",
         "formula": "[Kalimat yang menyatakan alasan] + から、+ [akibat/keputusan/permintaan]。<br>Pertanyaan: どうして + [kalimat] + か。<br>Jawaban: [alasan] + から。",
         "meaning": "Karena ..., maka ... / Mengapa ...?",
         "explanation": "から diletakkan setelah klausa alasan. Setelah から, pembicara menyampaikan akibat, keputusan, atau permintaan. Untuk menanyakan alasan, gunakan どうして. Dalam jawaban singkat, alasan + から sudah cukup jika akibatnya sudah diketahui dari pertanyaan. Bentuk alasan dapat berupa kalimat nomina/adjektiva dengan です atau klausa kata kerja sesuai konteks.",
@@ -3982,11 +3982,11 @@
   {
     "bab": 10,
     "level": "N5",
-    "title": "Keberadaan dan Posisi",
+    "title": "Keberadaan dan Lokasi",
     "tips": "<b>あります:</b> benda mati/tumbuhan; <b>います:</b> manusia/hewan. <br><b>に</b> menandai lokasi keberadaan; <b>が</b> menandai hal yang ada. <br><b>Kata posisi:</b> 上, 下, 前, 後ろ, 中, 外, 右, 左, 隣, 近く, 間. <br><b>Pengayaan:</b> 横 dan そば juga dapat dipakai untuk menyatakan posisi samping/dekat. Untuk “di antara A dan B”: AとBの間. <br><b>や～など</b> menyebut beberapa contoh, bukan daftar lengkap.<br><b>Catatan urutan:</b> urutan inti Bab 10 adalah keberadaan benda → keberadaan orang/hewan → posisi → lokasi benda → lokasi orang/hewan. や～など dicatat setelah pola inti sebagai ungkapan pendukung yang muncul saat menyebut contoh benda.",
     "grammar": [
       {
-        "pattern": "Tempat に benda が あります — Di tempat ada benda/tumbuhan",
+        "pattern": "Tempat に benda が あります — Menyatakan keberadaan benda atau tumbuhan",
         "formula": "[Lokasi] + に + [benda/tumbuhan yang ada] + が + あります。<br>Pertanyaan: [Lokasi] + に + 何（なに）+ が + ありますか。",
         "meaning": "Di tempat ada benda/tumbuhan",
         "explanation": "あります menyatakan keberadaan benda mati, tumbuhan, atau hal yang tidak bergerak sendiri. に menandai lokasi keberadaan, sedangkan が menandai benda yang ada. Urutannya penting: lokasi + に, lalu benda + が, kemudian あります. Pola ini menjawab pertanyaan “apa yang ada di tempat itu?”.",
@@ -4006,7 +4006,7 @@
         ]
       },
       {
-        "pattern": "Tempat に orang/hewan が います — Di tempat ada orang/hewan",
+        "pattern": "Tempat に orang/hewan が います — Menyatakan keberadaan orang atau hewan",
         "formula": "[Lokasi] + に + [orang/hewan yang ada] + が + います。<br>Pertanyaan: [Lokasi] + に + 誰（だれ）／何（なに）+ が + いますか。",
         "meaning": "Di tempat ada orang/hewan",
         "explanation": "います dipakai untuk menyatakan keberadaan manusia dan hewan. Polanya sama dengan あります: lokasi + に, orang/hewan + が, lalu います. Perbedaan utamanya adalah jenis yang keberadaannya dinyatakan: benda/tumbuhan memakai あります; manusia/hewan memakai います.",
@@ -4026,7 +4026,7 @@
         ]
       },
       {
-        "pattern": "N1 の posisi に N2 が あります／います — Di [posisi] N1 ada N2",
+        "pattern": "N1 の posisi に N2 が あります／います — Menyatakan posisi benda atau makhluk hidup",
         "formula": "[Benda acuan] + の + [kata posisi] + に + [N yang berada di posisi tersebut] + が + あります／います。<br>Untuk “di antara A dan B”: A + と + B + の + 間（あいだ）+ に。",
         "meaning": "Di [posisi] N1 ada N2",
         "explanation": "Untuk menjelaskan posisi relatif, gabungkan kata benda acuan dengan kata posisi memakai の, lalu tambahkan に. Kata posisi yang umum: 上（うえ）atas, 下（した）bawah, 前（まえ）depan, 後ろ（うしろ）belakang, 中（なか）dalam, 外（そと）luar, 右（みぎ）kanan, 左（ひだり）kiri, 隣（となり）sebelah/bersebelahan, 近く（ちかく）dekat, dan 間（あいだ）di antara. 横（よこ）dan そば juga dapat dipakai untuk menyatakan sisi/dekat sebagai ungkapan tambahan. Untuk 間, sebutkan dua acuan dengan と: AとBの間. Pilih あります atau います sesuai jenis N2.",
@@ -4046,7 +4046,7 @@
         ]
       },
       {
-        "pattern": "N は [lokasi] に あります（lokasi benda/tumbuhan） — N berada di lokasi ... / Di mana N berada?",
+        "pattern": "N は [lokasi] に あります — Menyatakan lokasi benda atau tumbuhan",
         "formula": "[Benda/tumbuhan yang sudah diketahui] + は + [lokasi] + に + あります。<br>Pertanyaan: [N] + は + どこ + に + ありますか。",
         "meaning": "N berada di lokasi ... / Di mana N berada?",
         "explanation": "Gunakan pola ini ketika benda atau tumbuhan yang dibicarakan sudah diketahui, lalu pembicara menjelaskan lokasinya. は menandai benda sebagai topik, sedangkan に menandai lokasi keberadaan. Pertanyaan lokasinya memakai どこにありますか. Berbeda dari pola lokasi に N が あります yang berfokus pada apa yang ada di suatu tempat.",
@@ -4066,7 +4066,7 @@
         ]
       },
       {
-        "pattern": "N は [lokasi] に います（lokasi manusia/hewan） — N berada di lokasi ... / Di mana N berada?",
+        "pattern": "N は [lokasi] に います — Menyatakan lokasi orang atau hewan",
         "formula": "[Manusia/hewan yang sudah diketahui] + は + [lokasi] + に + います。<br>Pertanyaan: [orang/hewan] + は + どこ + に + いますか。",
         "meaning": "N berada di lokasi ... / Di mana N berada?",
         "explanation": "Gunakan pola ini ketika manusia atau hewan yang dibicarakan sudah diketahui, lalu pembicara menyebutkan lokasinya. は menandai orang/hewan sebagai topik; に menandai lokasi; います menyatakan keberadaan makhluk hidup. Jangan memakai あります untuk manusia atau hewan.",
@@ -4086,7 +4086,7 @@
         ]
       },
       {
-        "pattern": "Ungkapan pendukung (bukan pola inti): N1 や N2 など — Ada N1, N2, dan sebagainya",
+        "pattern": "N1 や N2 など — Menyebutkan beberapa contoh (ungkapan pendukung)",
         "formula": "[Contoh benda 1] + や + [contoh benda 2] + （など）+ が + あります／います。<br>や = beberapa contoh; など = dan sebagainya.",
         "meaning": "Ada N1, N2, dan sebagainya",
         "explanation": "や digunakan untuk menyebut beberapa contoh dari kelompok yang lebih luas, bukan daftar lengkap. など dapat ditambahkan untuk menegaskan makna “dan sebagainya”. Berbeda dari と yang biasanya menyebut anggota daftar secara lengkap dalam konteks kalimat. Ungkapan や sering muncul ketika menjelaskan benda-benda yang ada di suatu tempat.",

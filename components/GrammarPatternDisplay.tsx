@@ -288,36 +288,40 @@ const POLITE_TAIL = /^(ます|ました)[。．.]?$/;
 const DESUKA = /^(.*?)(でしたか|ですか)([。．.]?)$/;
 const POLITE_COPULA = /^(.*?)(でした|です)([。．.]?)$/;
 
-const isQuestionMark = (text: string) => /^[?？]$/.test(text.trim());
+// Tanda baca adalah bagian dari segmen sebelumnya, bukan blok warna tersendiri.
+const PUNCTUATION_ONLY_CHARS = new Set(
+  Array.from("、。，．！？!?.,;；:：…‥」』）】〉》〕］｝〗〙〛’”'%) ]").concat(String.fromCharCode(34)),
+);
+const isPunctuationOnly = (value: string) => {
+  const chars = Array.from(value.trim());
+  return chars.length > 0 && chars.every((character) => PUNCTUATION_ONLY_CHARS.has(character));
+};
+const LEADING_SEPARATORS = /^([、,，;；:：]+)([\s\S]+)$/u;
 
-// か penutup kalimat tanya: didahului です／ます dst. (kata tak tentu seperti どこか tidak ikut terpecah).
-const FINAL_KA = /^(.*(?:です|でした|ます|ました|ません|ませんでした|でしょう))か([。．]?)$/;
+// ですか／でしたか: pisahkan bagian tanya, tetapi pertahankan tanda baca di blok yang sama.
+const DESUKA = /^(.*?)(でしたか|ですか)([。．.!！?？]*)$/u;
+const POLITE_COPULA = /^(.*?)(でした|です)([。．.!！?？]*)$/u;
+
+// か di akhir kata kerja tetap menjadi penanda tanya; tanda baca ikut menempel pada か.
+const FINAL_KA = /^(.*(?:です|でした|ます|ました|ません|ませんでした|でしょう))か([。．.!！?？]*)$/u;
 
 /**
- * Jadikan penanda tanya blok sendiri berperan "qmark": "?" di ujung terjemahan dan か di ujung kalimat
- * Jepang. Dengan begitu keduanya satu warna dan saling dipasangkan.
+ * Pisahkan penutup tata bahasa untuk pewarnaan, tetapi jangan pernah menjadikan
+ * tanda baca sebagai segmen tersendiri.
  */
 function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] {
-  const text = segment.text;
-  const trimmed = text.trim();
-  if (isQuestionMark(trimmed)) return [{ ...segment, role: "qmark" }];
+  const trimmed = segment.text.trim();
 
-  const lone = trimmed.match(/^か([。．]?)$/);
-  if (lone) {
-    return [{ ...segment, text: "か", role: "qmark" }, ...(lone[1] ? [{ text: lone[1] }] : [])];
-  }
-
-  const mark = text.match(/^(.*\S)\s*([?？])\s*$/);
-  if (mark) {
-    return [...splitQuestionMark({ ...segment, text: mark[1] }), { text: mark[2], role: "qmark" as const }];
+  const loneKa = trimmed.match(/^か([。．.!！?？]*)$/u);
+  if (loneKa) {
+    return [{ ...segment, text: "か" + loneKa[1], role: "qmark" }];
   }
 
   const desuka = trimmed.match(DESUKA);
   if (desuka) {
     return [
       ...(desuka[1] ? [{ ...segment, text: desuka[1] }] : []),
-      { text: desuka[2], role: "qmark" as const },
-      ...(desuka[3] ? [{ text: desuka[3] }] : []),
+      { text: desuka[2] + desuka[3], role: "qmark" as const },
     ];
   }
 
@@ -325,8 +329,7 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
   if (cop && /[぀-ヿ㐀-鿿]/u.test(trimmed)) {
     return [
       ...(cop[1] ? [{ ...segment, text: cop[1] }] : []),
-      { text: cop[2], role: "polite" as const },
-      ...(cop[3] ? [{ text: cop[3] }] : []),
+      { text: cop[2] + cop[3], role: "polite" as const },
     ];
   }
 
@@ -334,33 +337,52 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
   if (ka) {
     return [
       { ...segment, text: ka[1] },
-      { text: "か", role: "qmark" as const },
-      ...(ka[2] ? [{ text: ka[2] }] : []),
+      { text: "か" + ka[2], role: "qmark" as const },
     ];
   }
+
   return [segment];
 }
 
-/** Gabungkan segmen sejenis yang bersebelahan, dan tempelkan です／ます ke kata sebelumnya. */
+/** Gabungkan segmen sejenis dan tempelkan tanda baca ke segmen sebelumnya. */
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const out: GrammarColorSegment[] = [];
-  for (const segment of segments.flatMap(splitQuestionMark)) {
+
+  for (const originalSegment of segments.flatMap(splitQuestionMark)) {
+    const segment = { ...originalSegment };
     const last = out[out.length - 1];
-    // です + か (blok terpisah) → satu blok ですか bertanda tanya.
-    if (last?.role === "polite" && segment.role === "qmark" && segment.text.trim() === "か") {
-      last.role = "qmark";
-      last.text = last.text.trim() + "か";
+
+    // Koma yang berada di awal segmen mengikuti bagian kalimat sebelumnya.
+    const leading = segment.text.match(LEADING_SEPARATORS);
+    if (last && leading) {
+      last.text += leading[1];
+      segment.text = leading[2];
+    }
+
+    // Titik, koma, tanda tanya, tanda seru, dan tanda penutup lain selalu menempel.
+    if (last && isPunctuationOnly(segment.text)) {
+      last.text += segment.text;
       continue;
     }
+
+    // です + か → satu blok penanda tanya.
+    if (last?.role === "polite" && segment.role === "qmark" && segment.text.trim().startsWith("か")) {
+      last.role = "qmark";
+      last.text = last.text.trim() + segment.text.trim();
+      continue;
+    }
+
     const sameRole = last && segment.role && last.role === segment.role && !segment.split;
-    const politeTail = last?.role && POLITE_TAIL.test(segment.text.trim());
+    const politeTail = last?.role && /^(ます|ました)[。．.!！?？]*$/u.test(segment.text.trim());
+
     if (sameRole || politeTail) {
       last.text += segment.text;
       if (segment.note && !last.note) last.note = segment.note;
     } else {
-      out.push({ ...segment });
+      out.push(segment);
     }
   }
+
   return out;
 }
 
