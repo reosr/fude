@@ -3262,7 +3262,7 @@
         ]
       },
       {
-        "pattern": "いつ + Vますか／いつですか — Menanyakan waktu",
+        "pattern": "【Ungkapan tanya Bab 5】いつ + Vますか／いつですか — Kapan ...? / Kapan waktunya ...?",
         "formula": "Pertanyaan waktu kegiatan: いつ + [tempat/objek/keterangan] + Vますか。<br>Pertanyaan tanggal atau jadwal: [hal yang ditanyakan] + は + いつ + ですか。<br>Jawaban dapat berupa keterangan waktu relatif (来週、明日、今年) atau waktu/tanggal spesifik. <b>いつ tidak diikuti langsung oleh に</b>; tetapi jawaban berupa tanggal/jam tertentu dapat memakai に sesuai kebutuhan.",
         "meaning": "Kapan ...? / Kapan waktunya ...?",
         "explanation": "いつ adalah kata tanya untuk menanyakan waktu. Letakkan いつ pada bagian waktu yang belum diketahui. Jangan mengatakan いつに行きますか; gunakan いつ行きますか. Ketika menjawab dengan waktu spesifik, partikel に boleh dipakai setelah jawaban tersebut, misalnya 4月に行きます. Jika jawabannya berupa kata waktu relatif seperti 来週 atau 明日, に biasanya tidak digunakan. Bentuk ini dapat dipakai untuk menanyakan waktu perjalanan, kegiatan, acara, maupun ulang tahun.",
@@ -3319,7 +3319,7 @@
         ]
       },
       {
-        "pattern": "何で（なんで）Vますか／N で Vます — Menanyakan dan menyebutkan sarana",
+        "pattern": "【Ungkapan tanya Bab 5】何で（なんで）Vますか／N で Vます — Dengan apa / menggunakan sarana apa ...?",
         "formula": "Pertanyaan: [pelaku] + は + <ruby>何<rt>なん</rt></ruby>で + [tujuan] + へ + Vますか。<br>Jawaban: [kendaraan/sarana] + で + Vます。<br>Jika berjalan kaki, gunakan <ruby>歩<rt>ある</rt></ruby>いて + Vます, bukan kendaraan + で.",
         "meaning": "Dengan apa / menggunakan sarana apa ...?",
         "explanation": "何で（なんで）menanyakan alat atau sarana yang digunakan untuk melakukan perjalanan. Jawaban menyebut kendaraan atau sarana, lalu diikuti partikel で: バスで行きます (pergi dengan bus). Untuk berjalan kaki, gunakan 歩いて行きます. Perhatikan bahwa なんで juga dapat berarti “mengapa” dalam konteks lain. Dalam pelajaran transportasi ini, maknanya adalah “dengan apa”; konteks kalimat dan jawaban membantu membedakannya.",
@@ -3376,7 +3376,7 @@
         ]
       },
       {
-        "pattern": "だれと Vますか／N と Vます — Menanyakan dan menyebutkan teman kegiatan",
+        "pattern": "【Ungkapan tanya Bab 5】だれと Vますか／N と Vます — Dengan siapa ...? / Melakukan kegiatan bersama seseorang",
         "formula": "Pertanyaan: [pelaku] + は + だれと + Vますか。<br>Jawaban: [orang yang menyertai] + と + Vます。<br>Jika melakukan kegiatan sendirian: ひとりで + Vます (bukan ひとりと).",
         "meaning": "Dengan siapa ...? / Melakukan kegiatan bersama seseorang",
         "explanation": "だれと digunakan untuk menanyakan orang yang menemani atau ikut melakukan kegiatan. Dalam jawaban, nama orang atau kelompok diikuti と, lalu kata kerja. と di sini bermakna “bersama”, bukan “dan” yang menghubungkan dua benda. Bila tidak ditemani siapa pun, gunakan ひとりで.",
