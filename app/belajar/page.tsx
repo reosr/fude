@@ -13,7 +13,7 @@ import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, ArrowLeft, X }
 import dynamic from "next/dynamic";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
-import GrammarPatternDisplay from "@/components/GrammarPatternDisplay";
+import GrammarPatternDisplay, { GrammarInlineText } from "@/components/GrammarPatternDisplay";
 import { MINNA_GRAMMAR_VISUALS } from "@/lib/grammar-visuals";
 import AudioButton from "@/components/AudioButton";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
@@ -884,28 +884,25 @@ const playAudio = () => {
                   <section key={lessonIndex} className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 md:p-5 space-y-4">
                     <div className="space-y-2">
                       <h5 className="font-bold text-lg md:text-xl text-[#D6AD4F]">{lesson.title}</h5>
-                      <JapaneseReading
-                        html={formatGlossedJapaneseHtml(lesson.explanation)}
-                        rubyDisplay="inline"
-                        showKana={false}
-                        showRomaji={false}
-                        allowIndexFallback
-                        contentClassName="text-base leading-7 text-[#C7C1B7]"
+                      <GrammarInlineText
+                        value={lesson.explanation}
+                        className="block text-base leading-7 text-[#C7C1B7]"
                       />
                     </div>
 
                     {Array.isArray(lesson.sentencePatterns) && lesson.sentencePatterns.length > 0 && (
-                      <div className="space-y-2">
-                        <p className="text-xs font-bold tracking-wide text-[#A3A099] uppercase">{babData.level === "N3" ? "Pola pemakaian kosakata (bukan pola tata bahasa baru)" : "Rumus pola kalimat"}</p>
+                      <div className="space-y-3">
                         {lesson.sentencePatterns.map((pattern, patternIndex) => (
-                          <div key={patternIndex} className="furigana-inline rounded-lg border border-[#44413D]/70 bg-[#262523]/70 px-3 py-3 space-y-2">
-                            {pattern.title && <p className="text-sm font-bold text-[#D6AD4F]">{pattern.title}</p>}
-                            <div className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-3">
-                              <p className="text-xs font-bold tracking-wide text-[#B8860B]">{babData.level === "N3" ? "CONTOH SUSUNAN KALIMAT UNTUK KOSAKATA" : "POLA PEMBENTUKAN KALIMAT"}</p>
-                              <JapaneseReading html={formatGlossedJapaneseHtml(pattern.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-base md:text-lg font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-1 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" />
-                            </div>
-                            {pattern.explanation && <p className="furigana-inline text-sm leading-6 text-[#C7C1B7]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(pattern.explanation) }} />}
-                          </div>
+                          <GrammarPatternDisplay
+                            key={`${pattern.title}-${patternIndex}`}
+                            title={pattern.title}
+                            formula={pattern.formula}
+                            explanation={pattern.explanation}
+                            examples={pattern.example ? [{
+                              japanese: pattern.example,
+                              translation: pattern.translation ?? "",
+                            }] : []}
+                          />
                         ))}
                       </div>
                     )}
@@ -916,21 +913,13 @@ const playAudio = () => {
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                           {lesson.usageNotes.map((note, noteIndex) => (
                             <div key={noteIndex} className="rounded-lg border border-[#44413D]/70 bg-[#121110]/50 px-3 py-3">
-                              <JapaneseReading
-                                html={formatGlossedJapaneseHtml(note.title)}
-                                rubyDisplay="inline"
-                                showKana={false}
-                                showRomaji={false}
-                                allowIndexFallback
-                                contentClassName="text-sm font-bold text-[#D6AD4F]"
+                              <GrammarInlineText
+                                value={note.title}
+                                className="block text-sm font-bold text-[#D6AD4F]"
                               />
-                              <JapaneseReading
-                                html={formatGlossedJapaneseHtml(note.text)}
-                                rubyDisplay="inline"
-                                showKana={false}
-                                showRomaji={false}
-                                allowIndexFallback
-                                contentClassName="mt-1 text-sm leading-6 text-[#C7C1B7]"
+                              <GrammarInlineText
+                                value={note.text}
+                                className="mt-1 block text-sm leading-6 text-[#C7C1B7]"
                               />
                             </div>
                           ))}
@@ -980,22 +969,12 @@ const playAudio = () => {
                     )}
 
                     {Array.isArray(lesson.examples) && lesson.examples.length > 0 && (
-                      <div className="space-y-2">
-                        <p className="text-xs font-bold tracking-wide text-[#A3A099] uppercase">Contoh kalimat dan terjemahan</p>
-                        {lesson.examples.map((example, exampleIndex) => (
-                          <div key={exampleIndex} className="rounded-lg border border-[#33312E]/70 bg-[#121110]/60 p-3 md:p-4">
-                            <JapaneseReading
-                              html={example.kanji}
-                              translation={example.translation}
-                              allowIndexFallback
-                              contentClassName="font-mincho text-lg md:text-xl leading-[2.4] text-[#EAE6DD] tracking-wide"
-                              kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]"
-                              romajiClassName="mt-1 text-sm italic tracking-wide text-[#A9A398]"
-                              translationClassName="mt-2 border-t border-[#33312E]/70 pt-2 text-base leading-7 text-[#A3A099]"
-                            />
-                          </div>
-                        ))}
-                      </div>
+                      <GrammarPatternDisplay
+                        examples={lesson.examples.map((example) => ({
+                          japanese: example.kanji,
+                          translation: example.translation,
+                        }))}
+                      />
                     )}
 
                     {Array.isArray(lesson.examples) && lesson.examples.length > 0 && (
@@ -1021,48 +1000,28 @@ const playAudio = () => {
             )}
 
           {Array.isArray(babData.sentencePatterns) && babData.sentencePatterns.length > 0 && (
-            <section className="space-y-4 mt-5">
-              <div className="space-y-1">
-                <h4 className="font-bold text-xl md:text-2xl text-[#EAE6DD]">{babData.level === "N3" ? "Pola Pemakaian Kosakata dalam Kalimat" : "Rumus Pola Kalimat"}</h4>
-                <p className="text-sm leading-6 text-[#A3A099]">{babData.level === "N3" ? "Bagian ini menunjukkan cara kosakata baru dipakai dalam konteks kalimat. Contoh susunan ini bukan daftar pola tata bahasa baru N3." : "Perhatikan susunan unsur dan partikel, lalu gunakan pola ini untuk membentuk kalimat baru."}</p>
-              </div>
-              <div className="grid grid-cols-1 gap-3">
-                {babData.sentencePatterns.map((pattern, patternIndex) => (
-                  <div key={patternIndex} className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 md:p-5 space-y-3">
-                    <h5 className="font-bold text-base md:text-lg text-[#D6AD4F]">{pattern.title}</h5>
-                    <div className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-3">
-                      <p className="text-xs font-bold tracking-wide text-[#B8860B]">{babData.level === "N3" ? "CONTOH SUSUNAN KALIMAT UNTUK KOSAKATA" : "POLA PEMBENTUKAN KALIMAT"}</p>
-                      <JapaneseReading html={formatGlossedJapaneseHtml(pattern.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm md:text-base font-mono text-[#EAE6DD] whitespace-pre-wrap leading-[2.4] pt-1 [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-sm leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]" />
-                    </div>
-                    <JapaneseReading
-                      html={formatGlossedJapaneseHtml(pattern.explanation)}
-                      showKana={false}
-                      showRomaji={false}
-                      allowIndexFallback
-                      contentClassName="text-base leading-7 text-[#C7C1B7]"
-                    />
-                    {pattern.example && (
-                      <div className="rounded-lg border border-[#33312E]/70 bg-[#121110]/60 p-3">
-                        <JapaneseReading html={pattern.example} translation={pattern.translation} allowIndexFallback contentClassName="font-mincho text-lg md:text-xl leading-[2.4] text-[#EAE6DD] tracking-wide" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic tracking-wide text-[#A9A398]" translationClassName="mt-2 border-t border-[#33312E]/70 pt-2 text-base leading-7 text-[#A3A099]" />
-                      </div>
-                    )}
-                  </div>
-                ))}
-              </div>
+            <section className="space-y-3 mt-5">
+              {babData.sentencePatterns.map((pattern, patternIndex) => (
+                <GrammarPatternDisplay
+                  key={`${pattern.title}-${patternIndex}`}
+                  title={pattern.title}
+                  formula={pattern.formula}
+                  explanation={pattern.explanation}
+                  examples={pattern.example ? [{
+                    japanese: pattern.example,
+                    translation: pattern.translation ?? "",
+                  }] : []}
+                />
+              ))}
             </section>
           )}
 
           {babData.tips && (
             <div className="bg-[#B8860B]/10 border border-[#B8860B]/30 rounded-xl p-4 shadow-sm mt-4">
               <div className="flex items-center gap-2 mb-2"><span className="text-lg">💡</span><span className="text-sm font-bold text-[#B8860B]">Tips dan Nuansa Penting</span></div>
-              <JapaneseReading
-                html={addRubyFromParentheticalReadings(formatGrammarNotation(babData.tips))}
-                showKana={false}
-                showRomaji={false}
-                allowIndexFallback
-                contentClassName="text-sm leading-relaxed text-[#EAE6DD] whitespace-pre-wrap [&_rt]:text-[0.55em] [&_rt]:text-[#D6AD4F]"
-                kanaClassName="mt-3 font-mincho text-base leading-relaxed text-[#D6AD4F]"
-                romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]"
+              <GrammarInlineText
+                value={babData.tips}
+                className="block whitespace-pre-line text-sm leading-relaxed text-[#EAE6DD]"
               />
             </div>
           )}
@@ -1072,25 +1031,22 @@ const playAudio = () => {
             <section className="space-y-3 rounded-xl border border-[#6B6250]/60 bg-[#1A1917]/70 p-4">
               <div>
                 <h4 className="font-bold text-base text-[#D6AD4F]">Penguatan dari Level Sebelumnya</h4>
-                <p className="mt-1 text-xs leading-relaxed text-[#A3A099]">Pola berikut sudah diperkenalkan di level sebelumnya. Bagian ini hanya mengingatkan dasar yang diperlukan, bukan menambah hitungan pola tata bahasa baru N3.</p>
+                <p className="mt-1 text-xs leading-relaxed text-[#A3A099]">Pola berikut sudah diperkenalkan di level sebelumnya. Bagian ini mengingatkan dasar yang diperlukan.</p>
               </div>
               {babData.reviewGrammar.map((g, i) => (
-                <div key={i} className="rounded-lg border border-[#44413D] bg-[#121110]/60 p-4 space-y-3">
+                <div key={i} className="space-y-3">
                   <span className="inline-flex rounded-md bg-[#B8860B]/15 px-2 py-1 text-[10px] font-bold text-[#D6AD4F]">Fondasi {g.sourceLevel || "sebelumnya"}</span>
-                  <JapaneseReading html={formatGrammarNotation(g.pattern)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="font-bold text-lg text-[#EAE6DD] font-mincho leading-[2] [&_rt]:text-[0.55em]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" />
-                  {g.meaning && <p className="furigana-inline text-sm leading-relaxed text-[#C7C1B7]">{g.meaning}</p>}
-                  {g.formula && <div className="rounded-lg border border-[#44413D] bg-[#262523] p-3"><p className="mb-1 text-[10px] font-bold text-[#B8860B]">PENGINGAT RUMUS</p><JapaneseReading html={formatGlossedJapaneseHtml(g.formula)} showKana={false} showRomaji={false} allowIndexFallback contentClassName="text-sm font-mono leading-[2.2] text-[#EAE6DD] [&_rt]:text-[0.75em]" kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" /></div>}
-                  {g.reviewReason && <p className="furigana-inline text-xs leading-relaxed text-[#A3A099]">{g.reviewReason}</p>}
-                  {g.explanation && <p className="furigana-inline text-sm leading-relaxed text-[#C7C1B7]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.explanation) }} />}
-                  {Array.isArray(g.examples) && g.examples.length > 0 && (
-                    <div className="space-y-2">
-                      {g.examples.map((ex, j) => (
-                        <div key={j} className="rounded-lg border border-[#33312E]/70 bg-[#1A1917] p-3">
-                          <JapaneseReading html={ex.kanji} translation={<span dangerouslySetInnerHTML={{ __html: addRubyFromReadingIndex(ex.id ?? ex.translation ?? "") }} />} contentClassName="font-mincho text-base leading-[2.4] text-[#EAE6DD] [&_rt]:text-[0.5em]" kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-xs italic text-[#A9A398]" translationClassName="mt-2 border-t border-[#33312E]/50 pt-2 text-xs leading-5 text-[#A3A099]" allowIndexFallback />
-                        </div>
-                      ))}
-                    </div>
-                  )}
+                  <GrammarPatternDisplay
+                    title={g.pattern}
+                    formula={g.formula}
+                    explanation={g.explanation}
+                    examples={(g.examples ?? []).map((ex) => ({
+                      japanese: ex.kanji,
+                      translation: ex.id ?? ex.translation ?? "",
+                    }))}
+                    note={[g.meaning, g.reviewReason].filter(Boolean).join(" ")}
+                    visual={MINNA_GRAMMAR_VISUALS[`${g.sourceLevel === "N5" ? 1 : g.sourceLevel === "N4" ? 11 : 1}:${i}`]}
+                  />
                 </div>
               ))}
             </section>
@@ -1121,14 +1077,14 @@ const playAudio = () => {
                   />
                   {(g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
                     <div className="furigana-inline my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
-                      {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.nuance) }} /></p>}
-                      {g.memo && <p><span className="font-bold text-[#D6AD4F]">Catatan: </span><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.memo) }} /></p>}
-                      {g.register && <p><span className="font-bold text-[#D6AD4F]">Konteks pemakaian: </span><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(g.register) }} /></p>}
+                      {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span><GrammarInlineText value={g.nuance} /></p>}
+                      {g.memo && <p><span className="font-bold text-[#D6AD4F]">Catatan: </span><GrammarInlineText value={g.memo} /></p>}
+                      {g.register && <p><span className="font-bold text-[#D6AD4F]">Konteks pemakaian: </span><GrammarInlineText value={g.register} /></p>}
                       {Array.isArray(g.compare) && g.compare.length > 0 && (
                         <div className="space-y-2">
                           <p className="font-bold text-[#D6AD4F]">Perbandingan dengan pola mirip</p>
                           {g.compare.map((item, compareIndex) => (
-                            <p key={compareIndex}><span className="font-semibold text-[#EAE6DD]" dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(item.with) }} />: <span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(item.diff) }} /></p>
+                            <p key={compareIndex}><GrammarInlineText value={item.with} className="inline font-semibold text-[#EAE6DD]" />: <GrammarInlineText value={item.diff} className="inline" /></p>
                           ))}
                         </div>
                       )}
@@ -1136,7 +1092,7 @@ const playAudio = () => {
                         <div>
                           <p className="mb-1 font-bold text-[#D6AD4F]">Kesalahan yang perlu dihindari</p>
                           <ul className="list-disc space-y-1 pl-5">
-                            {g.mistakes.map((mistake: string, mistakeIndex: number) => <li key={mistakeIndex}><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(mistake) }} /></li>)}
+                            {g.mistakes.map((mistake: string, mistakeIndex: number) => <li key={mistakeIndex}><GrammarInlineText value={mistake} className="inline" /></li>)}
                           </ul>
                         </div>
                       )}

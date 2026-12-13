@@ -115,7 +115,7 @@ function renderInlineLearningText(value: string): string {
   return result;
 }
 
-function InlineLearningText({
+export function GrammarInlineText({
   value,
   className = "text-sm leading-6 text-[#C7C1B5]",
 }: {
@@ -180,7 +180,7 @@ export default function GrammarPatternDisplay({
     >
       {title && (
         <h4 className="text-center font-bold text-base leading-7 text-[#EAE6DD] md:text-lg">
-          <InlineLearningText
+          <GrammarInlineText
             value={title}
             className="inline text-center font-bold text-base leading-7 text-[#EAE6DD] md:text-lg"
           />
@@ -278,7 +278,7 @@ export default function GrammarPatternDisplay({
                 >
                   {item.title}
                 </p>
-                <InlineLearningText value={item.text} />
+                <GrammarInlineText value={item.text} />
               </div>
             </div>
           ))}
@@ -287,14 +287,14 @@ export default function GrammarPatternDisplay({
 
       {explanation && (
         <div className="border-t border-white/[0.07] pt-3">
-          <InlineLearningText value={explanation} />
+          <GrammarInlineText value={explanation} />
         </div>
       )}
 
       {note && (
         <div className="border-t border-white/[0.07] pt-3 text-sm leading-6 text-[#C7C1B5]">
           {typeof note === "string" ? (
-            <InlineLearningText value={note} />
+            <GrammarInlineText value={note} />
           ) : (
             note
           )}
