@@ -295,7 +295,7 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
           formula="[Benda yang ditunjuk] + は + [bahasa yang digunakan] + で + 何と + 言いますか。"
           examples={[{
             japanese: "これは日本語で何と言いますか？",
-            translation: "Bagaimana mengatakan ini dalam bahasa Jepang?",
+            translation: "Apa bahasa Jepangnya ini?",
           }]}
           visual={IRODORI_STARTER_2_VISUAL}
           note="Ganti benda yang ditunjuk atau kata yang ingin kamu tanyakan. Dengarkan jawaban, lalu coba ucapkan kembali."
