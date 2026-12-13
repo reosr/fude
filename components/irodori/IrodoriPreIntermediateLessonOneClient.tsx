@@ -57,7 +57,7 @@ type LessonData = {
   canDos: { id: string; source: string; text: string }[];
   vocabRows: [string, string, string][];
   kanjiWords: string[][];
-  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string }[];
+  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string; translation?: ReactNode }[];
   simulations: Simulation[];
   practiceTasks: Task[];
   quizQuestions: Task[];
@@ -188,7 +188,7 @@ export default function IrodoriPreIntermediateLessonOneClient({
             key={item.title}
             title={item.title}
             formula={item.pattern}
-            examples={[{ japaneseNode: item.example, romaji: item.romaji }]}
+            examples={[{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
             note={item.note}
           />
         ))}

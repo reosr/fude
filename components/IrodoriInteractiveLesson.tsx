@@ -53,7 +53,7 @@ export type IrodoriLessonContent = {
   readingArticle?: { title: string; lead: string; paragraphs: { japanese: ReactNode; romaji?: string; translation: string }[] };
   vocabRows: [string, string, string][];
   kanjiWords: [string, string, string][];
-  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string; translation?: string; visual?: GrammarPatternVisual }[];
+  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string; translation?: ReactNode; visual?: GrammarPatternVisual }[];
   writingPractice: {
     title: string;
     instruction: string;
@@ -171,7 +171,7 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
             key={item.title}
             title={item.title}
             formula={item.pattern}
-            examples={[{ japaneseNode: item.example, translation: item.translation, romaji: item.romaji }]}
+            examples={[{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
             note={item.note}
             visual={item.visual}
           />

@@ -877,7 +877,7 @@ const playAudio = () => {
                 <div className="space-y-1">
                   <h4 className="font-bold text-xl md:text-2xl text-[#EAE6DD]">Belajar Pemakaian Kosakata</h4>
                   <p className="text-sm leading-6 text-[#A3A099]">
-                    Pelajari rumus susunan kalimat, kelompok kata berdasarkan konteks, pasangan kata yang umum, lalu baca contoh kalimat dan artinya.
+                    Pelajari susunan kalimat, kelompok kata berdasarkan konteks, dan pasangan kata yang umum.
                   </p>
                 </div>
                 {babData.vocabLessons.map((lesson, lessonIndex) => (
@@ -1058,7 +1058,7 @@ const playAudio = () => {
               <div className="rounded-lg border border-[#44413D] bg-[#262523]/70 px-4 py-3 text-xs leading-6 text-[#C7C1B5]">
                 <p><span className="font-bold text-[#D6AD4F]">Cara membaca rumus:</span> bagian di dalam [kurung siku] adalah tempat untuk memasukkan kata atau frasa yang sesuai. Tanda + berarti disambungkan, ／ berarti pilihan bentuk, dan → menunjukkan perubahan bentuk kata sebelum pola dipakai. Istilah seperti bentuk kamus, bentuk-ない, bentuk-た, dan batang bentuk-ます menunjukkan bentuk kata kerja yang harus disiapkan terlebih dahulu.</p>
                 <p className="mt-1"><span className="font-bold text-[#D6AD4F]">Cara menyusun kalimat lengkap:</span> rumus menunjukkan bagian yang langsung menempel pada pola bunpou. Setelah itu, tambahkan topik/subjek, partikel, waktu, tempat, atau objek sesuai fungsi kalimat; urutannya dapat berbeda menurut pola.</p>
-                <p className="mt-1">Contoh: [Topik] は + [Kata Benda] + の + ようだ → 田中さんは学生（がくせい／pelajar） + の + ようだ → 田中さんは学生のようだ。Artinya: “Tanaka sepertinya seorang pelajar.”</p>
+                <p className="mt-1">Susunan seperti [Topik] は + [Kata Benda] + の + ようだ dapat membentuk 田中さんは学生のようだ — Tanaka sepertinya seorang pelajar.</p>
               </div>
               {babData.grammar.map((g, i) => (
                 <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-5 shadow-xl">
