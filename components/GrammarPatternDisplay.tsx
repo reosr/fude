@@ -282,12 +282,6 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
   modifier: "Penerang",
 };
 
-// Batas terkecil saat rumus dikecilkan agar muat satu baris (0.35 = 35% ukuran asli).
-const FIT_MIN_SCALE = 0.35;
-
-const LATIN_FIRST_FONT =
-  "var(--font-inter), Inter, 'Shippori Mincho', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', system-ui, sans-serif";
-
 const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
 // です／ます hanya membuat kalimat sopan, jadi menempel ke kata sebelumnya.
@@ -818,8 +812,8 @@ function ColorSegments({
     size === "formula"
       ? "text-base md:text-xl font-semibold"
       : size === "translation"
-        ? "text-[15px] md:text-lg font-semibold"
-        : "text-lg md:text-2xl font-bold";
+        ? "text-base md:text-lg font-semibold"
+        : "text-xl md:text-2xl font-bold";
   const fontClass = size === "translation" ? "" : "font-mincho";
   const chunks = useMemo(() => mergeSegments(segments), [segments]);
   const romajis = useMemo(() => chunkRomajis(segments), [segments]);
@@ -843,13 +837,13 @@ function ColorSegments({
       if (scale >= 1) {
         setFitScale(1);
         setWrapLines(false);
-      } else if (scale >= FIT_MIN_SCALE) {
+      } else if (scale >= 0.7) {
         setFitScale(scale);
         setWrapLines(false);
       } else {
-        // Jaring pengaman: rumus super panjang yang bahkan di skala minimum tetap tidak muat
-        // baru boleh turun baris (supaya tidak meluber keluar kartu).
-        setFitScale(0.45);
+        // Terlalu panjang untuk satu baris tanpa membuat huruf terlalu kecil:
+        // pindahkan blok utuh ke baris berikutnya (blok tidak dipotong).
+        setFitScale(0.85);
         setWrapLines(true);
       }
     };
@@ -878,14 +872,8 @@ function ColorSegments({
     });
   }, [turns]);
 
-  const render = (interactive: boolean, forceNoWrap = false) => {
+  const render = (interactive: boolean) => {
     let order = 0;
-    // Mode "fit": satu baris (nowrap) selama muat. Kalau terlalu panjang (wrapLines), isi chip
-    // boleh turun baris supaya tidak meluber keluar kartu di HP. Pengukur selalu nowrap.
-    const keepOneLine = fit && (forceNoWrap || !wrapLines);
-    const chunkWrap = keepOneLine ? "whitespace-nowrap" : "whitespace-pre-wrap";
-    // Di mode fit, padding memakai em supaya ikut mengecil bersama huruf (rem tidak ikut skala).
-    const chunkPad = fit ? "px-[0.4em]" : "px-1.5";
     return turns.map(({ seg: segment }: { seg: GrammarColorSegment }, index: number) => {
       if (!segment.role && !segment.text.trim()) return null;
       const isJapanese = /[぀-ヿ㐀-鿿]/u.test(segment.text);
@@ -895,7 +883,7 @@ function ColorSegments({
         return (
           <span
             key={index}
-            className={(keepOneLine ? "whitespace-pre" : "whitespace-pre-wrap") + " text-[#C8C5BC]/80"}
+            className={(fit ? "whitespace-pre" : "whitespace-pre-wrap") + " text-[#C8C5BC]/80"}
             lang={isJapanese ? "ja" : undefined}
             dangerouslySetInnerHTML={{ __html: html }}
           />
@@ -954,7 +942,7 @@ function ColorSegments({
 
       const ring = "0 0 0 2px color-mix(in srgb, " + color + " 65%, transparent)";
       // Penanda tanya berupa blok penuh supaya langsung beda dari kata tanya (oranye).
-      const baseStyle =
+      const style =
         role === "qmark"
           ? {
               color: "#12161B",
@@ -966,26 +954,21 @@ function ColorSegments({
               background: "color-mix(in srgb, " + color + " " + (linked ? 30 : 15) + "%, transparent)",
               boxShadow: "inset 0 -2.5px 0 " + color + (linked ? ", " + ring : ""),
             };
-      // Blok yang berisi huruf Latin (mis. "[Kegiatan] + を") jangan serif: Latin dari Inter,
-      // kanji/kana otomatis jatuh ke Mincho karena Inter tidak punya glyph-nya.
-      const style = /[A-Za-z]/.test(segment.text)
-        ? { ...baseStyle, fontFamily: LATIN_FIRST_FONT }
-        : baseStyle;
 
       return (
-        <span key={index} className="inline-flex max-w-full flex-col items-center gap-0.5">
+        <span key={index} className="inline-flex flex-col items-center gap-0.5">
           {interactive ? (
             <button
               type="button"
               aria-label={ROLE_SHORT[role] + ": " + plain}
               {...tipHandlers(api, role, scope, tipInfo)}
-              className={"cursor-help rounded-lg " + chunkPad + " text-center transition-[background-color,box-shadow] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/50 " + chunkWrap}
+              className={"cursor-help rounded-lg px-1.5 text-center transition-[background-color,box-shadow] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/50 " + (fit ? "whitespace-nowrap" : "whitespace-pre-wrap")}
               style={style}
               lang={isJapanese ? "ja" : undefined}
               dangerouslySetInnerHTML={{ __html: html }}
             />
           ) : (
-            <span className={"rounded-lg " + chunkPad + " text-center " + chunkWrap} style={style} dangerouslySetInnerHTML={{ __html: html }} />
+            <span className={"rounded-lg px-1.5 text-center " + (fit ? "whitespace-nowrap" : "whitespace-pre-wrap")} style={style} dangerouslySetInnerHTML={{ __html: html }} />
           )}
           {badge !== null ? (
             <span
@@ -1046,19 +1029,19 @@ function ColorSegments({
   return (
     <span
       ref={wrapRef}
-      className={`relative flex w-full justify-center overflow-x-clip text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}
+      className={`relative flex w-full justify-center text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}
     >
       {fit && (
         <span
           ref={measureRef}
           aria-hidden="true"
-          className="pointer-events-none invisible absolute left-0 top-0 flex flex-nowrap items-start gap-x-[0.25em] whitespace-nowrap"
+          className="pointer-events-none invisible absolute left-0 top-0 flex flex-nowrap items-start gap-x-1 whitespace-nowrap"
         >
-          {render(false, true)}
+          {render(false)}
         </span>
       )}
       <span
-        className={`flex max-w-full items-start justify-center ${fit ? "gap-x-[0.25em]" : "gap-x-1"} gap-y-1 ${nowrap ? "flex-nowrap" : "flex-wrap"}`}
+        className={`flex max-w-full items-start justify-center gap-x-1 gap-y-1 ${nowrap ? "flex-nowrap" : "flex-wrap"}`}
         style={fit ? { fontSize: fitScale + "em" } : undefined}
       >
         {render(true)}
@@ -1331,11 +1314,11 @@ export default function GrammarPatternDisplay({
       )}
 
       {(formula || firstExample) && (
-        <section aria-label="Rumus dan contoh pertama" className="space-y-4 rounded-2xl border border-white/[0.14] bg-[#12161B] p-3 shadow-[0_8px_24px_rgba(0,0,0,0.22)] sm:p-4 md:p-5">
+        <section aria-label="Rumus dan contoh pertama" className="space-y-4 rounded-2xl border border-white/[0.14] bg-[#12161B] p-4 shadow-[0_8px_24px_rgba(0,0,0,0.22)] md:p-5">
           {formula && (
             <div className="space-y-2">
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
-              <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-1.5 py-3 sm:px-3 sm:py-4 md:px-5">
+              <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
                 {visual?.formulaSegments?.length ? (
                   <ColorSegments segments={visual.formulaSegments} size="formula" fit scope="formula" link={link} api={api} />
                 ) : (
