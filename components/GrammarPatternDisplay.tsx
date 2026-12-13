@@ -282,8 +282,8 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
   modifier: "Penerang",
 };
 
-// Batas terkecil saat rumus dikecilkan agar muat satu baris (0.5 = setengah ukuran asli).
-const FIT_MIN_SCALE = 0.5;
+// Batas terkecil saat rumus dikecilkan agar muat satu baris (0.35 = 35% ukuran asli).
+const FIT_MIN_SCALE = 0.35;
 
 const LATIN_FIRST_FONT =
   "var(--font-inter), Inter, 'Shippori Mincho', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', system-ui, sans-serif";
@@ -849,7 +849,7 @@ function ColorSegments({
       } else {
         // Jaring pengaman: rumus super panjang yang bahkan di skala minimum tetap tidak muat
         // baru boleh turun baris (supaya tidak meluber keluar kartu).
-        setFitScale(0.6);
+        setFitScale(0.45);
         setWrapLines(true);
       }
     };
@@ -1333,7 +1333,7 @@ export default function GrammarPatternDisplay({
           {formula && (
             <div className="space-y-2">
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
-              <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-2 py-3 sm:px-3 sm:py-4 md:px-5">
+              <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-1.5 py-3 sm:px-3 sm:py-4 md:px-5">
                 {visual?.formulaSegments?.length ? (
                   <ColorSegments segments={visual.formulaSegments} size="formula" fit scope="formula" link={link} api={api} />
                 ) : (
