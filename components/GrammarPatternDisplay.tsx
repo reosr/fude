@@ -861,10 +861,10 @@ function ColorSegments({
 }) {
   const sizeClass =
     size === "formula"
-      ? "text-base md:text-xl font-semibold [&_rt]:text-[12px]"
+      ? "text-sm md:text-xl font-semibold [&_rt]:text-[10px] md:[&_rt]:text-[12px]"
       : size === "translation"
-        ? "text-base md:text-lg font-semibold"
-        : "text-xl md:text-2xl font-bold [&_rt]:text-[12px]";
+        ? "text-sm md:text-lg font-semibold"
+        : "text-lg md:text-2xl font-bold [&_rt]:text-[10px] md:[&_rt]:text-[12px]";
   const fontClass = size === "translation" ? "" : "font-mincho";
   const chunks = useMemo(() => {
     const merged = mergeSegments(segments);
@@ -1165,20 +1165,20 @@ function GrammarExampleView({
     <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
   ) : example.japaneseNode !== undefined ? (
     <div className="text-center">
-      <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]">
+      <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-lg font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]">
         {example.japaneseNode}
       </JapaneseReading>
     </div>
   ) : example.japanese ? (
-    <JapaneseReading html={example.japanese} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]" />
+    <JapaneseReading html={example.japanese} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-lg font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]" />
   ) : null;
 
   const translationContent = hasTranslationSegments ? (
     <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={hasJapaneseSegments ? analysis.id : undefined} glossary={glossary} />
   ) : example.translationNode !== undefined ? (
-    <div className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translationNode}</div>
+    <div className="text-center text-sm leading-7 text-[#E1DDD4] md:text-lg">{example.translationNode}</div>
   ) : example.translation ? (
-    <p className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translation}</p>
+    <p className="text-center text-sm leading-7 text-[#E1DDD4] md:text-lg">{example.translation}</p>
   ) : null;
 
   return (
@@ -1408,7 +1408,7 @@ export default function GrammarPatternDisplay({
                 ) : visual?.formulaSegments?.length ? (
                   <ColorSegments segments={visual.formulaSegments} size="formula" fit scope="formula" link={link} api={api} />
                 ) : (
-                  <JapaneseReading html={formatGrammarNotation(formula)} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-lg font-semibold leading-[2.3] text-[#F7F3EA] md:text-2xl [&_rt]:text-[0.55em]" />
+                  <JapaneseReading html={formatGrammarNotation(formula)} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-base font-semibold leading-[2.3] text-[#F7F3EA] md:text-2xl [&_rt]:text-[0.55em]" />
                 )}
               </div>
               {formulaAbbr.length > 0 && (
@@ -1485,7 +1485,7 @@ export default function GrammarPatternDisplay({
                     showRomaji={false}
                     allowIndexFallback
                     rubyDisplay="over"
-                    contentClassName="text-left font-mincho text-lg font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
+                    contentClassName="text-left font-mincho text-base font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
                   />
                   <GrammarInlineText
                     value={turn.translation}
