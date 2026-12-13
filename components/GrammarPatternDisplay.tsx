@@ -25,6 +25,7 @@ export type GrammarRole =
   | "relation"
   | "question"
   | "qmark"
+  | "polite"
   | "modifier";
 
 export type GrammarColorSegment = {
@@ -32,6 +33,8 @@ export type GrammarColorSegment = {
   role?: GrammarRole;
   /** Catatan khusus blok ini, tampil di tooltip (mis. arti blok atau alasan pemilihan kata). */
   note?: string;
+  /** Jangan gabungkan dengan blok sejenis di sebelahnya (mis. “Ini adalah” + “toko”). */
+  split?: boolean;
 };
 
 export type GrammarExampleVisual = {
@@ -94,6 +97,8 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   question: "#FDBA74",
   // Penanda tanya: か di ujung kalimat Jepang dan tanda tanya di terjemahan (satu warna, blok penuh).
   qmark: "#FF4D8D",
+  // Penutup sopan です／でした: netral, sengaja tidak mencolok agar tidak dikira kata penting.
+  polite: "#A8B5C4",
   modifier: "#FF7A45", // jingga bata: beda dari merah muda (objek), kuning (keterangan), dan amber (sarana)
 };
 
@@ -155,7 +160,11 @@ const DEFAULT_GRAMMAR_ROLE_EXPLANATIONS: Record<
   },
   qmark: {
     title: "Penanda tanya",
-    text: "Partikel か di akhir kalimat berfungsi seperti tanda tanya (?). Kalimat yang diakhiri か otomatis menjadi pertanyaan.",
+    text: "ですか／か di akhir kalimat berfungsi seperti tanda tanya (?). Pola ini bertanya dengan nada sopan; di terjemahan, padanannya hanya tanda tanya.",
+  },
+  polite: {
+    title: "Penutup sopan",
+    text: "です／でした membuat kalimat terdengar sopan. Tidak menambah arti baru, jadi biasanya tidak punya padanan kata di terjemahan.",
   },
   modifier: {
     title: "Penerang",
@@ -267,13 +276,17 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
   relation: "Hubungan",
   question: "Tanya",
   qmark: "Tanda tanya",
+  polite: "Penutup sopan",
   modifier: "Penerang",
 };
 
 const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
 // です／ます hanya membuat kalimat sopan, jadi menempel ke kata sebelumnya.
-const POLITE_TAIL = /^(です|でした|ます|ました)[。．.]?$/;
+const POLITE_TAIL = /^(ます|ました)[。．.]?$/;
+// です／でした berdiri sendiri sebagai blok “penutup sopan”; ですか／でしたか menjadi satu blok tanda tanya.
+const DESUKA = /^(.*?)(でしたか|ですか)([。．.]?)$/;
+const POLITE_COPULA = /^(.*?)(でした|です)([。．.]?)$/;
 
 const isQuestionMark = (text: string) => /^[?？]$/.test(text.trim());
 
@@ -299,6 +312,24 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
     return [...splitQuestionMark({ ...segment, text: mark[1] }), { text: mark[2], role: "qmark" as const }];
   }
 
+  const desuka = trimmed.match(DESUKA);
+  if (desuka) {
+    return [
+      ...(desuka[1] ? [{ ...segment, text: desuka[1] }] : []),
+      { text: desuka[2], role: "qmark" as const },
+      ...(desuka[3] ? [{ text: desuka[3] }] : []),
+    ];
+  }
+
+  const cop = trimmed.match(POLITE_COPULA);
+  if (cop && /[぀-ヿ㐀-鿿]/u.test(trimmed)) {
+    return [
+      ...(cop[1] ? [{ ...segment, text: cop[1] }] : []),
+      { text: cop[2], role: "polite" as const },
+      ...(cop[3] ? [{ text: cop[3] }] : []),
+    ];
+  }
+
   const ka = trimmed.match(FINAL_KA);
   if (ka) {
     return [
@@ -315,7 +346,13 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const out: GrammarColorSegment[] = [];
   for (const segment of segments.flatMap(splitQuestionMark)) {
     const last = out[out.length - 1];
-    const sameRole = last && segment.role && last.role === segment.role;
+    // です + か (blok terpisah) → satu blok ですか bertanda tanya.
+    if (last?.role === "polite" && segment.role === "qmark" && segment.text.trim() === "か") {
+      last.role = "qmark";
+      last.text = last.text.trim() + "か";
+      continue;
+    }
+    const sameRole = last && segment.role && last.role === segment.role && !segment.split;
     const politeTail = last?.role && POLITE_TAIL.test(segment.text.trim());
     if (sameRole || politeTail) {
       last.text += segment.text;
@@ -769,9 +806,7 @@ function ColorSegments({
           : undefined,
         // Blok Jepang: jelaskan isinya sendiri. Blok terjemahan: jelaskan padanan Jepangnya.
         particles:
-          role === "qmark"
-            ? undefined
-            : isJapanese
+          isJapanese
               ? findParticles(plain)
               : chunkInfo?.pair
                 ? findParticles(chunkInfo.pair)
