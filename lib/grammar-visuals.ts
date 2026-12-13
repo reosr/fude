@@ -1,13 +1,13 @@
-import type { GrammarPatternVisual } from "@/components/GrammarPatternDisplay";
+import type { GrammarColorSegment, GrammarPatternVisual, GrammarRole } from "@/components/GrammarPatternDisplay";
 
-const s = (text: string, role?: GrammarPatternVisual["formulaSegments"] extends (infer T)[] | undefined ? T extends { role?: infer R } ? R : never : never) => ({
+const s = (text: string, role?: GrammarRole): GrammarColorSegment => ({
   text,
   ...(role ? { role } : {}),
 });
 
 const example = (
-  japanese: { text: string; role?: "topic" | "predicate" | "action" | "object" | "destination" | "location" | "method" | "time" | "quantity" | "relation" | "question" | "modifier" }[],
-  translation: { text: string; role?: "topic" | "predicate" | "action" | "object" | "destination" | "location" | "method" | "time" | "quantity" | "relation" | "question" | "modifier" }[],
+  japanese: GrammarColorSegment[],
+  translation: GrammarColorSegment[],
 ) => ({ japanese, translation });
 
 const TOPIC_NOTE = {

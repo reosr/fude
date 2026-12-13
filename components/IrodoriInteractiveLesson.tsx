@@ -15,7 +15,6 @@ import IrodoriConversation, {
 import JapaneseReading, { IrodoriRubyText } from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
 import GrammarPatternDisplay, { type GrammarPatternVisual } from "@/components/GrammarPatternDisplay";
-import { formatGrammarNotation } from "@/lib/japanese-text";
 import {
   completeIrodoriLesson,
   saveIrodoriSelfEvaluation,

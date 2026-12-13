@@ -79,6 +79,57 @@ function renderGlossedSegment(value: string): string {
   return addRubyFromReadingIndex(addRubyFromParentheticalReadings(value));
 }
 
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function renderInlineLearningText(value: string): string {
+  const source = formatGrammarNotation(value);
+  const pattern = /([\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff々〆ヵヶー]+)\\s*[（(]([ぁ-ゖァ-ヺー]+)\\s*=\\s*([^）)]*)[）)]/gu;
+  let cursor = 0;
+  let result = "";
+  let match: RegExpExecArray | null;
+
+  while ((match = pattern.exec(source)) !== null) {
+    const before = source.slice(cursor, match.index);
+    result += addRubyFromReadingIndex(
+      addRubyFromParentheticalReadings(escapeHtml(before))
+    );
+    result +=
+      '<span class="furigana-parenthetical-group">' +
+      '<span class="furigana-parenthetical-word">' + escapeHtml(match[1]) + '</span>' +
+      '<span class="furigana-parenthetical-reading">(' +
+      escapeHtml(match[2]) + ' = ' + escapeHtml(match[3].trim()) +
+      ')</span></span>';
+    cursor = pattern.lastIndex;
+  }
+
+  result += addRubyFromReadingIndex(
+    addRubyFromParentheticalReadings(escapeHtml(source.slice(cursor)))
+  );
+  return result;
+}
+
+function InlineLearningText({
+  value,
+  className = "text-sm leading-6 text-[#C7C1B5]",
+}: {
+  value: string;
+  className?: string;
+}) {
+  return (
+    <span
+      className={`furigana-inline ${className}`}
+      dangerouslySetInnerHTML={{ __html: renderInlineLearningText(value) }}
+    />
+  );
+}
+
 function ColorSegments({
   segments,
   size = "large",
@@ -231,14 +282,7 @@ export default function GrammarPatternDisplay({
                 >
                   {item.title}
                 </p>
-                <JapaneseReading
-                  html={formatGrammarNotation(item.text)}
-                  showKana={false}
-                  showRomaji={false}
-                  allowIndexFallback
-                  rubyDisplay="inline"
-                  contentClassName="text-sm leading-6 text-[#C7C1B5]"
-                />
+                <InlineLearningText value={item.text} />
               </div>
             </div>
           ))}
@@ -247,28 +291,14 @@ export default function GrammarPatternDisplay({
 
       {explanation && (
         <div className="border-t border-white/[0.07] pt-3">
-          <JapaneseReading
-            html={formatGrammarNotation(explanation)}
-            showKana={false}
-            showRomaji={false}
-            allowIndexFallback
-            rubyDisplay="inline"
-            contentClassName="text-sm leading-6 text-[#C7C1B5]"
-          />
+          <InlineLearningText value={explanation} />
         </div>
       )}
 
       {note && (
         <div className="border-t border-white/[0.07] pt-3 text-sm leading-6 text-[#C7C1B5]">
           {typeof note === "string" ? (
-            <JapaneseReading
-              html={formatGrammarNotation(note)}
-              showKana={false}
-              showRomaji={false}
-              allowIndexFallback
-              rubyDisplay="inline"
-              contentClassName="text-sm leading-6 text-[#C7C1B5]"
-            />
+            <InlineLearningText value={note} />
           ) : (
             note
           )}
