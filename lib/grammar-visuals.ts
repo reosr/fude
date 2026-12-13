@@ -659,11 +659,34 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "5:6": {
-    formulaSegments: [s("[Pelaku]", "topic"), s(" + は + "), s("何", "question"), s(" + で", "method"), s(" + [tujuan] + へ + [kata kerja]", "action")],
+    formulaSegments: [
+      s("[Pelaku]", "topic"), s(" + "), s("は", "topic"), s(" + "),
+      s("何", "question"), s(" + "), s("で", "method"),
+      s(" + [tujuan]", "destination"), s(" + へ + [kata kerja]", "action"),
+    ],
     examples: [
-      example([{text:"毎日",role:"time"},{text:"何",role:"question"},{text:"で",role:"method"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"}],[{text:"Setiap hari",role:"time"},{text:" Anda pergi ke sekolah dengan apa?",role:"question"}]),
-      example([{text:"バス",role:"method"},{text:"で",role:"method"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" dengan bus.",role:"method"}]),
-      example([{text:"会社",role:"destination"},{text:"へ",role:"destination"},{text:"何",role:"question"},{text:"で",role:"method"},{text:"来ますか。",role:"action"}],[{text:"Anda datang ke kantor",role:"destination"},{text:" dengan apa?",role:"question"}]),
+      example([
+        {text:"A: 毎日",role:"time"},{text:"何",role:"question"},{text:"で",role:"method"},
+        {text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"},
+        {text:"<br />B: "},{text:"バス",role:"method"},{text:"で",role:"method"},{text:"行きます。",role:"action"},
+      ],[
+        {text:"A: Setiap hari",role:"time"},{text:" Anda pergi ke sekolah dengan apa?",role:"question"},
+        {text:"<br />B: Saya pergi",role:"action"},{text:" dengan bus.",role:"method"},
+      ]),
+      example([
+        {text:"A: 会社",role:"destination"},{text:"へ",role:"destination"},{text:"何",role:"question"},{text:"で",role:"method"},{text:"来ますか。",role:"action"},
+        {text:"<br />B: "},{text:"自転車",role:"method"},{text:"で",role:"method"},{text:"来ます。",role:"action"},
+      ],[
+        {text:"A: Anda datang ke kantor dengan apa?",role:"question"},
+        {text:"<br />B: Saya datang",role:"action"},{text:" dengan sepeda.",role:"method"},
+      ]),
+      example([
+        {text:"A: 今晩",role:"time"},{text:"何",role:"question"},{text:"で",role:"method"},{text:"帰りますか。",role:"action"},
+        {text:"<br />B: "},{text:"歩いて",role:"method"},{text:"帰ります。",role:"action"},
+      ],[
+        {text:"A: Nanti malam Anda pulang dengan apa?",role:"question"},
+        {text:"<br />B: Saya pulang",role:"action"},{text:" dengan berjalan kaki.",role:"method"},
+      ]),
     ],
     explanations: [{
       role:"question",title:"Jingga — Menanyakan alat atau kendaraan",
@@ -674,11 +697,35 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "5:7": {
-    formulaSegments: [s("[Pelaku]", "topic"), s(" + は + "), s("だれ", "question"), s(" + と", "relation"), s(" + [kata kerja]", "action")],
+    formulaSegments: [
+      s("[Pelaku]", "topic"), s(" + "), s("は", "topic"), s(" + "),
+      s("だれ", "question"), s(" + "), s("と", "relation"), s(" + [kata kerja]", "action"),
+    ],
     examples: [
-      example([{text:"日曜日",role:"time"},{text:"、だれ",role:"question"},{text:"と",role:"relation"},{text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"}],[{text:"Hari Minggu",role:"time"},{text:" Anda pergi ke Tokyo bersama siapa?",role:"question"}]),
-      example([{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" bersama teman.",role:"relation"}]),
-      example([{text:"だれ",role:"question"},{text:"と",role:"relation"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"}],[{text:"Anda pergi ke sekolah",role:"destination"},{text:" bersama siapa?",role:"question"}]),
+      example([
+        {text:"A: 日曜日、",role:"time"},{text:"だれ",role:"question"},{text:"と",role:"relation"},
+        {text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"行きますか。",role:"action"},
+        {text:"<br />B: "},{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"行きます。",role:"action"},
+      ],[
+        {text:"A: Hari Minggu Anda pergi ke Tokyo bersama siapa?",role:"question"},
+        {text:"<br />B: Saya pergi",role:"action"},{text:" bersama teman.",role:"relation"},
+      ]),
+      example([
+        {text:"A: "},{text:"だれ",role:"question"},{text:"と",role:"relation"},{text:"昼ごはん",role:"object"},
+        {text:"を",role:"object"},{text:"食べますか。",role:"action"},
+        {text:"<br />B: "},{text:"家族",role:"relation"},{text:"と",role:"relation"},{text:"食べます。",role:"action"},
+      ],[
+        {text:"A: Anda makan siang bersama siapa?",role:"question"},
+        {text:"<br />B: Saya makan",role:"action"},{text:" bersama keluarga.",role:"relation"},
+      ]),
+      example([
+        {text:"A: "},{text:"だれ",role:"question"},{text:"と",role:"relation"},{text:"学校",role:"destination"},
+        {text:"へ",role:"destination"},{text:"行きますか。",role:"action"},
+        {text:"<br />B: "},{text:"ひとり",role:"method"},{text:"で",role:"method"},{text:"行きます。",role:"action"},
+      ],[
+        {text:"A: Anda pergi ke sekolah bersama siapa?",role:"question"},
+        {text:"<br />B: Saya pergi",role:"action"},{text:" sendirian.",role:"method"},
+      ]),
     ],
     explanations: [{
       role:"question",title:"Jingga — Menanyakan teman",
@@ -967,8 +1014,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "8:8": {
     formulaSegments: [s("[Pemilik/topik]", "topic"), s(" + の", "relation"), s(" + [benda]", "topic"), s(" + は", "topic"), s(" + どれ", "question"), s(" + ですか。", "question")],
     examples: [
-      example([{text:"ミラーさんの傘",role:"topic"},{text:"は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Payung Miller",role:"topic"},{text:" yang mana?",role:"question"}]),
-      example([{text:"あなたの辞書",role:"topic"},{text:"は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Kamus Anda",role:"topic"},{text:" yang mana?",role:"question"}]),
+      example([{text:"ミラーさん",role:"relation"},{text:"の",role:"relation"},{text:"傘",role:"topic"},{text:"は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Payung Miller",role:"topic"},{text:" yang mana?",role:"question"}]),
+      example([{text:"あなた",role:"relation"},{text:"の",role:"relation"},{text:"辞書",role:"topic"},{text:"は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Kamus Anda",role:"topic"},{text:" yang mana?",role:"question"}]),
       example([{text:"どの鞄",role:"question"},{text:"が",role:"subject"},{text:"田中さんのですか。",role:"question"}],[{text:"Tas yang mana",role:"question"},{text:" milik Tanaka?",role:"topic"}]),
     ],
     explanations: [{
