@@ -287,6 +287,18 @@ const POLITE_TAIL = /^(ます|ました)[。．.]?$/;
 // です／でした berdiri sendiri sebagai blok “penutup sopan”; ですか／でしたか menjadi satu blok tanda tanya.
 const DIALOGUE_LABEL = /^\s*(?:<br\s*\/?>\s*)?([AB])\s*[:：]\s*/;
 const DIALOGUE_BREAK = /^\s*<br\s*\/?>\s*/;
+/** Pecah blok jadi giliran bicara (A:/B:). Mengembalikan label tiap giliran; kosong bila bukan percakapan. */
+function dialogueTurnLabels(segments: GrammarColorSegment[] | undefined): string[] {
+  if (!segments) return [];
+  const labels: string[] = [];
+  mergeSegments(segments).forEach((raw) => {
+    const m = raw.text.match(DIALOGUE_LABEL);
+    if (m) labels.push(m[1]);
+    else if (DIALOGUE_BREAK.test(raw.text)) labels.push("");
+  });
+  return labels;
+}
+
 const DESUKA = /^(.*?)(でしたか|ですか)([。．.]?)$/;
 const POLITE_COPULA = /^(.*?)(でした|です)([。．.]?)$/;
 
@@ -688,6 +700,7 @@ function ColorSegments({
   api,
   info,
   glossary,
+  onlyTurn,
 }: {
   segments: GrammarColorSegment[];
   size?: "large" | "formula" | "translation";
@@ -706,6 +719,8 @@ function ColorSegments({
   info?: ChunkInfo[];
   /** Kamus kecil untuk menjelaskan arti kata di tooltip. */
   glossary?: GrammarGlossaryEntry[];
+  /** Tampilkan hanya giliran bicara ke-n (untuk percakapan: Jepang lalu terjemahan per giliran). */
+  onlyTurn?: number;
 }) {
   const sizeClass =
     size === "formula"
@@ -762,6 +777,13 @@ function ColorSegments({
     });
   }, [chunks]);
   const hasTurns = turns.some((t) => t.starts !== null);
+  const turnIdx = useMemo(() => {
+    let k = -1;
+    return turns.map((t) => {
+      if (t.starts !== null || k < 0) k++;
+      return k;
+    });
+  }, [turns]);
 
   const render = (interactive: boolean) => {
     let order = 0;
@@ -883,6 +905,15 @@ function ColorSegments({
 
   const nowrap = fit && !wrapLines;
 
+  if (onlyTurn !== undefined) {
+    const nodes = render(true).map((node: ReactNode, i: number) => (turnIdx[i] === onlyTurn ? node : null));
+    return (
+      <span ref={wrapRef} className={`relative flex w-full justify-start text-left leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}>
+        <span className="flex max-w-full flex-wrap items-start justify-start gap-x-1 gap-y-1">{nodes}</span>
+      </span>
+    );
+  }
+
   if (hasTurns && !fit) {
     const nodes = render(true);
     const rows: { label: string; nodes: ReactNode[] }[] = [];
@@ -952,6 +983,34 @@ function GrammarExampleView({
   const hasJapaneseSegments = Boolean(visual?.japanese?.length);
   const hasTranslationSegments = Boolean(visual?.translation?.length);
   const analysis = useMemo(() => analyzeExample(visual), [visual]);
+
+  const jpTurns = dialogueTurnLabels(visual?.japanese);
+  const idTurns = dialogueTurnLabels(visual?.translation);
+  const isDialogue = hasJapaneseSegments && hasTranslationSegments && jpTurns.length >= 2 && jpTurns.length === idTurns.length;
+
+  if (isDialogue) {
+    return (
+      <div className={first ? "space-y-3" : "space-y-3 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
+        {jpTurns.map((label, k) => (
+          <div key={k} className="flex items-start gap-3 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 md:px-4">
+            <span aria-hidden="true" className="mt-1 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]">
+              {label || (k === 0 ? "A" : "B")}
+            </span>
+            <div className="min-w-0 flex-1 space-y-1">
+              <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} onlyTurn={k} />
+              <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={analysis.id} glossary={glossary} onlyTurn={k} />
+            </div>
+          </div>
+        ))}
+        {orderNote && (
+          <p className="text-center text-xs leading-5 text-[#A9B0BC]">
+            <span aria-hidden="true">💡 </span>
+            {orderNote}
+          </p>
+        )}
+      </div>
+    );
+  }
 
   return (
     <div className={first ? "space-y-2" : "space-y-2 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
