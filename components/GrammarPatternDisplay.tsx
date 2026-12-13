@@ -4,6 +4,8 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { MouseEvent as ReactMouseEvent, PointerEvent as ReactPointerEvent, ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
+import { kanaToRomaji } from "@/lib/kana-romaji";
+import { GRAMMAR_ROMAJI_WORDS } from "@/lib/grammar-romaji-data";
 import {
   addRubyFromParentheticalReadings,
   addRubyFromReadingIndex,
@@ -400,56 +402,7 @@ function describeOrder(visual?: GrammarExampleVisual): string | null {
 /* ------------------------------------------------------------------ */
 /*  Romaji (Hepburn) untuk tooltip                                      */
 /* ------------------------------------------------------------------ */
-const KANA_BASE: Record<string, string> = {
-  あ:"a",い:"i",う:"u",え:"e",お:"o",か:"ka",き:"ki",く:"ku",け:"ke",こ:"ko",さ:"sa",し:"shi",す:"su",せ:"se",そ:"so",
-  た:"ta",ち:"chi",つ:"tsu",て:"te",と:"to",な:"na",に:"ni",ぬ:"nu",ね:"ne",の:"no",は:"ha",ひ:"hi",ふ:"fu",へ:"he",ほ:"ho",
-  ま:"ma",み:"mi",む:"mu",め:"me",も:"mo",や:"ya",ゆ:"yu",よ:"yo",ら:"ra",り:"ri",る:"ru",れ:"re",ろ:"ro",わ:"wa",を:"o",ん:"n",
-  が:"ga",ぎ:"gi",ぐ:"gu",げ:"ge",ご:"go",ざ:"za",じ:"ji",ず:"zu",ぜ:"ze",ぞ:"zo",だ:"da",ぢ:"ji",づ:"zu",で:"de",ど:"do",
-  ば:"ba",び:"bi",ぶ:"bu",べ:"be",ぼ:"bo",ぱ:"pa",ぴ:"pi",ぷ:"pu",ぺ:"pe",ぽ:"po",ゔ:"vu",
-  ぁ:"a",ぃ:"i",ぅ:"u",ぇ:"e",ぉ:"o",ゎ:"wa",
-};
-const KANA_SMALL: Record<string, string> = { ゃ: "ya", ゅ: "yu", ょ: "yo" };
-
 const JP_CHAR = /[぀-ヿ㐀-鿿]/u;
-
-function toHiragana(value: string): string {
-  return value.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
-}
-
-/** Ubah kana (hiragana/katakana) jadi romaji; karakter lain dibiarkan. は/へ di akhir blok dibaca wa/e. */
-function kanaToRomaji(value: string): string {
-  const src = toHiragana(value);
-  let out = "";
-  let geminate = false;
-  for (let i = 0; i < src.length; i++) {
-    const c = src[i];
-    if (c === "っ") { geminate = true; continue; }
-    if (c === "ー") { const last = out.match(/[aiueo]$/); if (last) out += last[0]; continue; }
-    let syl = KANA_BASE[c];
-    if (syl === undefined) { out += c; geminate = false; continue; }
-    const next = src[i + 1];
-    if (next && KANA_SMALL[next]) {
-      const y = KANA_SMALL[next];
-      const head = syl === "shi" ? "sh" : syl === "chi" ? "ch" : syl === "ji" ? "j" : syl.slice(0, -1);
-      syl = head + (head.endsWith("sh") || head.endsWith("ch") || head === "j" ? y.slice(1) : y);
-      i++;
-    } else if (next && /[ぁぃぅぇぉ]/.test(next) && /^(f|v|sh|ch|j|t|d)/.test(syl)) {
-      const v = KANA_BASE[next];
-      const head = syl === "fu" ? "f" : syl === "vu" ? "v" : syl === "shi" ? "sh" : syl === "chi" ? "ch" : syl === "ji" ? "j" : syl.slice(0, -1);
-      syl = head + v;
-      i++;
-    }
-    const atEnd = i + 1 >= src.length || !/[ぁ-ゖ]/.test(src[i + 1]);
-    if (atEnd && c === "は" && i > 0) syl = "wa";
-    if (atEnd && c === "へ" && i > 0) syl = "e";
-    if (c === "は" && src.length === 1) syl = "wa";
-    if (c === "へ" && src.length === 1) syl = "e";
-    if (geminate) { syl = (syl.startsWith("ch") ? "t" : syl[0]) + syl; geminate = false; }
-    if (c === "ん" && /^[aiueoy]/.test(KANA_BASE[src[i + 1]] ?? "")) syl = "n'";
-    out += syl;
-  }
-  return out;
-}
 
 /** Romaji dari satu blok. Kanji dibaca lewat furigana yang sudah ditempel; kanji tanpa bacaan dibiarkan. */
 const STEM_BEFORE_PARTICLE =
@@ -489,6 +442,33 @@ function segmentRomaji(rawText: string): string {
     .replace(/(でした|です|ました|ます|ません|ましょう)(か|が)/g, "$1 $2");
   kana = kana.replace(/\u0001/g, "").replace(/\u0002/g, "");
   return kanaToRomaji(kana).replace(/。|．/g, ".").replace(/、|，/g, ",").replace(/？/g, "?").replace(/\s+/g, " ").replace(/\s+([.,?])/g, "$1").trim();
+}
+
+/** Teks blok untuk pencocokan romaji: tanpa label A:/B:, tag, furigana kurung, dan spasi. */
+function romajiKeyText(text: string): string {
+  return plainText(text.replace(DIALOGUE_LABEL, "").replace(DIALOGUE_BREAK, "")).replace(/\s+/g, "");
+}
+
+/**
+ * Romaji tiap blok (setelah digabung). Utama: hasil tokenizer di GRAMMAR_ROMAJI_WORDS (dibuat oleh
+ * scripts/generate-grammar-romaji.ts dari seluruh kalimat, jadi spasi antar kata mengikuti kata, bukan tebakan).
+ * Bila kalimatnya belum ada di data, jatuh ke aturan sederhana segmentRomaji.
+ */
+function chunkRomajis(segments: GrammarColorSegment[] | undefined): string[] {
+  const chunks = mergeSegments(segments ?? []);
+  const texts = chunks.map((chunk) => romajiKeyText(chunk.text));
+  const words = GRAMMAR_ROMAJI_WORDS[texts.join("")];
+  let offset = 0;
+  return chunks.map((chunk, index) => {
+    const start = offset;
+    offset += texts[index].length;
+    if (!JP_CHAR.test(texts[index])) return "";
+    if (words) {
+      const own = words.filter(([at]) => at >= start && at < offset).map(([, romaji]) => romaji);
+      if (own.length > 0) return own.join(" ").replace(/\s+([.,?])/g, "$1");
+    }
+    return segmentRomaji(chunk.text);
+  });
 }
 
 /** Hapus tag ruby dan bacaan kana di dalam kurung, sisakan teks yang tampak. */
@@ -537,6 +517,8 @@ type ChunkInfo = {
   n: number | null;
   /** Teks padanan di baris satunya (Jepang ↔ Indonesia). */
   pair?: string;
+  /** Romaji dari padanan Jepang (dipakai di blok terjemahan). */
+  pairRomaji?: string;
 };
 
 /**
@@ -551,6 +533,7 @@ function analyzeExample(visual?: GrammarExampleVisual): {
 } {
   const jp = mergeSegments(visual?.japanese ?? []);
   const id = mergeSegments(visual?.translation ?? []);
+  const jpRomaji = chunkRomajis(visual?.japanese);
 
   const indexByRole = (chunks: GrammarColorSegment[]) => {
     const map = new Map<GrammarRole, number[]>();
@@ -581,7 +564,7 @@ function analyzeExample(visual?: GrammarExampleVisual): {
       hasUnmatched = true;
       return { n: null };
     }
-    return { n: jpNumber[match], pair: plainText(jp[match].text) };
+    return { n: jpNumber[match], pair: romajiKeyText(jp[match].text) || plainText(jp[match].text), pairRomaji: jpRomaji[match] || undefined };
   });
 
   return { jp: jpInfo, id: idInfo, hasUnmatched };
@@ -833,6 +816,7 @@ function ColorSegments({
         : "text-xl md:text-2xl font-bold";
   const fontClass = size === "translation" ? "" : "font-mincho";
   const chunks = useMemo(() => mergeSegments(segments), [segments]);
+  const romajis = useMemo(() => chunkRomajis(segments), [segments]);
 
   const wrapRef = useRef<HTMLSpanElement>(null);
   const measureRef = useRef<HTMLSpanElement>(null);
@@ -941,10 +925,10 @@ function ColorSegments({
           ? {
               label: lineLabel === "Jepang" ? "Padanan di terjemahan" : "Padanan di kalimat Jepang",
               text: chunkInfo.pair,
-              romaji: JP_CHAR.test(chunkInfo.pair) ? segmentRomaji(chunkInfo.pair) : undefined,
+              romaji: chunkInfo.pairRomaji ?? (JP_CHAR.test(chunkInfo.pair) ? segmentRomaji(chunkInfo.pair) : undefined),
             }
           : undefined,
-        romaji: isJapanese ? segmentRomaji(segment.text) : undefined,
+        romaji: isJapanese ? (romajis[index] || undefined) : undefined,
         // Blok Jepang: jelaskan isinya sendiri. Blok terjemahan: jelaskan padanan Jepangnya.
         particles:
           isJapanese
