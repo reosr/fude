@@ -14,6 +14,7 @@ import dynamic from "next/dynamic";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
 import GrammarPatternDisplay, { GrammarInlineText } from "@/components/GrammarPatternDisplay";
+import { MINNA_GRAMMAR_VISUALS } from "@/lib/grammar-visuals";
 import SentencePattern from "@/components/SentencePattern";
 import { MINNA_GRAMMAR_COLORS } from "@/lib/grammar-colors";
 import AudioButton from "@/components/AudioButton";
@@ -1082,12 +1083,13 @@ const playAudio = () => {
                   {g.table?.rows && (<div className="furigana-inline my-3 overflow-x-auto rounded-lg border border-[#44413D] bg-[#262523]"><p className="px-3 pt-3 text-xs font-bold text-[#B8860B]">{g.table.title || "POLA PEMBENTUKAN KALIMAT"}</p><table className="w-full text-left text-sm"><thead><tr>{g.table.headers?.map((h: string, hi: number) => (<th key={hi} className="border-b border-[#44413D] px-3 py-2 text-xs font-bold text-[#B8860B]">{h}</th>))}</tr></thead><tbody>{g.table.rows.map((row: string[], ri: number) => (<tr key={ri} className="border-b border-[#33312E] last:border-0">{row.map((cell: string, ci: number) => (<td key={ci} className={"px-3 py-2 font-mincho text-base leading-[2] " + (ci === 0 ? "font-bold text-[#D6AD4F]" : "text-[#EAE6DD]")}><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(cell) }} /></td>))}</tr>))}</tbody></table>{g.table.note && (<p className="px-3 pb-3 pt-1 text-xs leading-5 text-[#A3A099]">{g.table.note}</p>)}</div>)}
                   <GrammarPatternDisplay
                     title={g.pattern}
-                    formula={MINNA_GRAMMAR_COLORS[`${babData.level}:${babData.bab}:${i}`] ? undefined : g.formula}
+                    formula={g.formula}
                     explanation={g.explanation}
-                    examples={MINNA_GRAMMAR_COLORS[`${babData.level}:${babData.bab}:${i}`] ? [] : (g.examples ?? []).map((ex) => ({
+                    examples={(g.examples ?? []).map((ex) => ({
                       japanese: ex.kanji,
                       translation: ex.id ?? ex.translation ?? "",
                     }))}
+                    visual={MINNA_GRAMMAR_VISUALS[`${babData.bab}:${i}`]}
                     glossary={(babData.vocab ?? []).map((v) => ({ word: v.kanji, reading: v.kana, meaning: v.meaning }))}
                     dialogue={g.dialogue}
                   />

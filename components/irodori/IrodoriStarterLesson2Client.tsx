@@ -13,8 +13,7 @@ import IrodoriConversation from "@/components/IrodoriConversation";
 import JapaneseReading from "@/components/JapaneseReading";
 import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
 import GrammarPatternDisplay from "@/components/GrammarPatternDisplay";
-import SentencePattern from "@/components/SentencePattern";
-import { IRODORI_GRAMMAR_COLORS } from "@/lib/grammar-colors";
+import { IRODORI_STARTER_2_VISUAL } from "@/lib/grammar-visuals";
 import {
   completeIrodoriLesson,
   saveIrodoriSelfEvaluation,
@@ -294,10 +293,13 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
         <GrammarPatternDisplay
           title="Menanyakan nama suatu benda dalam bahasa Jepang"
           intro="Saat belum tahu nama sebuah benda dalam bahasa Jepang, kamu bisa bertanya dengan menyebut bahasa yang ingin digunakan dan menanyakan kata apa yang tepat."
-        />
-        <SentencePattern
-          {...IRODORI_GRAMMAR_COLORS["starter:2"]}
-          className="my-3 text-[#EAE6DD]"
+          formula="[Benda yang ditunjuk] + は + [bahasa yang digunakan] + で + 何と + 言いますか。"
+          examples={[{
+            japanese: "これは日本語で何と言いますか？",
+            translation: "Apa bahasa Jepangnya ini?",
+          }]}
+          visual={IRODORI_STARTER_2_VISUAL}
+          note="Ganti benda yang ditunjuk atau kata yang ingin kamu tanyakan. Dengarkan jawaban, lalu coba ucapkan kembali."
         />
       </section>
 
