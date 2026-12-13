@@ -884,7 +884,7 @@ function ColorSegments({
       ? "text-sm md:text-xl font-semibold [&_rt]:text-[10px] md:[&_rt]:text-[12px]"
       : size === "translation"
         ? "text-sm md:text-lg font-semibold"
-        : "text-base md:text-2xl font-bold [&_rt]:text-[9px] md:[&_rt]:text-[12px]";
+        : "text-[15px] md:text-2xl font-bold [&_rt]:text-[9px] md:[&_rt]:text-[12px]";
   const fontClass = size === "translation" ? "" : "font-mincho";
   const chunks = useMemo(() => {
     const merged = mergeSegments(segments);
@@ -1185,12 +1185,12 @@ function GrammarExampleView({
     <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
   ) : example.japaneseNode !== undefined ? (
     <div className="text-center">
-      <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-base font-semibold leading-[1.9] text-[#F1EBDD] md:text-2xl md:leading-[2.3] [&_rt]:text-[0.55em]">
+      <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-[15px] font-semibold leading-[1.85] text-[#F1EBDD] md:text-2xl md:leading-[2.3] [&_rt]:text-[0.55em]">
         {example.japaneseNode}
       </JapaneseReading>
     </div>
   ) : example.japanese ? (
-    <JapaneseReading html={example.japanese} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-base font-semibold leading-[1.9] text-[#F1EBDD] md:text-2xl md:leading-[2.3] [&_rt]:text-[0.55em]" />
+    <JapaneseReading html={example.japanese} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-[15px] font-semibold leading-[1.85] text-[#F1EBDD] md:text-2xl md:leading-[2.3] [&_rt]:text-[0.55em]" />
   ) : null;
 
   const translationContent = hasTranslationSegments ? (
