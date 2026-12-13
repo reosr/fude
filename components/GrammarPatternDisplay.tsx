@@ -13,6 +13,8 @@ export type GrammarRole =
   | "predicate"
   | "action"
   | "object"
+  | "subject"
+  | "reason"
   | "destination"
   | "location"
   | "method"
@@ -65,6 +67,8 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   predicate: "#95D5A5",
   action: "#95D5A5",
   object: "#F0A3A3",
+  subject: "#E5A7D2",
+  reason: "#E4AA84",
   destination: "#83C7F2",
   location: "#75CDBE",
   method: "#83C7F2",

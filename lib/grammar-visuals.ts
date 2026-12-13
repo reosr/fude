@@ -932,8 +932,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     formulaSegments: [s("[Kalimat alasan]", "reason"), s(" + から、", "reason"), s(" + [akibat/keputusan]", "action")],
     examples: [
       example([{text:"時間",role:"reason"},{text:"が",role:"subject"},{text:"ありません",role:"action"},{text:"から、",role:"reason"},{text:"テレビ",role:"object"},{text:"を",role:"object"},{text:"見ません。",role:"action"}],[{text:"Karena tidak punya waktu,",role:"reason"},{text:" saya tidak menonton televisi.",role:"action"}]),
-      example([{text:"どうして",role:"question"},{text:"日本語",role:"object"},{text:"を",role:"object"},{text:"勉強します",role:"action"},{text("か。", "question")}],[{text:"Mengapa",role:"question"},{text:" kamu belajar bahasa Jepang?",role:"action"}]),
-      example([{text:"日本語",role:"reason"},{text:"が",role:"subject"},{text:"好きです",role:"predicate"},{text("から。", "reason")}],[{text:"Karena saya suka bahasa Jepang.",role:"reason"}]),
+      example([{text:"どうして",role:"question"},{text:"日本語",role:"object"},{text:"を",role:"object"},{text:"勉強します",role:"action"},{text:"か。",role:"question"}],[{text:"Mengapa",role:"question"},{text:" kamu belajar bahasa Jepang?",role:"action"}]),
+      example([{text:"日本語",role:"reason"},{text:"が",role:"subject"},{text:"好きです",role:"predicate"},{text:"から。",role:"reason"}],[{text:"Karena saya suka bahasa Jepang.",role:"reason"}]),
     ],
     explanations: [{
       role:"reason",title:"Cokelat muda — Penanda alasan",
