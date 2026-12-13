@@ -735,7 +735,31 @@ const playAudio = () => {
                 <p className="text-[10px] font-black uppercase tracking-[0.18em] text-[#D6AD4F]">Sebelum mulai</p>
                 <h4 className="mt-1 text-base font-bold text-[#F1EBDD]">Mengenal materi ini</h4>
               </div>
-              <p className="text-sm leading-7 text-[#E5E1D8]">Di bab ini, kamu akan mempelajari {babData.title.toLowerCase()}. Pahami dulu kegunaan pola dan bagian-bagian kalimatnya; setelah itu, rumus akan membantu kamu menyusun kalimat sendiri.</p>
+              {babData.learningIntro?.paragraphs?.length ? (
+                <div className="space-y-2">
+                  {babData.learningIntro.paragraphs.map((paragraph, paragraphIndex) => (
+                    <GrammarInlineText
+                      key={paragraphIndex}
+                      value={paragraph}
+                      className="block text-sm leading-7 text-[#E5E1D8] md:text-base"
+                    />
+                  ))}
+                </div>
+              ) : (
+                <p className="text-sm leading-7 text-[#E5E1D8]">Di bab ini, kamu akan mempelajari {babData.title.toLowerCase()}. Pahami dulu kegunaan pola dan bagian-bagian kalimatnya; setelah itu, rumus akan membantu kamu menyusun kalimat sendiri.</p>
+              )}
+              {babData.learningIntro?.goals && babData.learningIntro.goals.length > 0 && (
+                <div className="rounded-xl border border-white/[0.07] bg-black/15 px-3 py-3">
+                  <p className="text-xs font-bold text-[#D6AD4F]">Setelah mempelajari bab ini, kamu diharapkan bisa:</p>
+                  <ul className="mt-2 list-disc space-y-1 pl-5 marker:text-[#D6AD4F]">
+                    {babData.learningIntro.goals.map((goal, goalIndex) => (
+                      <li key={goalIndex}>
+                        <GrammarInlineText value={goal} className="text-sm leading-6 text-[#C7C1B5]" />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
               {babData.tips && <GrammarInlineText value={babData.tips} className="block whitespace-pre-line text-sm leading-7 text-[#C7C1B5]" />}
               {getSubjectOmissionNote(babData.level, Number(babData.bab)) && (
                 <div className="rounded-xl border border-[#60A5FA]/25 bg-[#17212D] px-3 py-3">
@@ -1070,11 +1094,19 @@ const playAudio = () => {
             <div className="space-y-4">
               <h4 className="font-bold text-lg text-[#EAE6DD]">Pola Tata Bahasa</h4>
               {babData.level === "N3" && (<div className="rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-4 py-3 text-xs leading-6 text-[#EAE6DD]"><p className="font-bold text-[#D6AD4F]">Kenapa rumus ini termasuk N3?</p><p className="mt-1">Bentuk kamus, bentuk-て／-た／-ない, dan partikel dasar memang berasal dari fondasi N5–N4. Pada level N3, fokus belajarnya adalah fungsi pola yang menempel pada bentuk tersebut: nuansa, hubungan antarklausa, batasan, konsesi, dugaan, serta konteks formal. Jadi penggunaan bentuk dasar bukan berarti pola N3 ini mengulang pelajaran pemula.</p></div>)}
-              <div className="rounded-lg border border-[#44413D] bg-[#262523]/70 px-4 py-3 text-xs leading-6 text-[#C7C1B5]">
-                <p><span className="font-bold text-[#D6AD4F]">Cara membaca rumus:</span> bagian di dalam [kurung siku] adalah tempat untuk memasukkan kata atau frasa yang sesuai. Tanda + berarti disambungkan, ／ berarti pilihan bentuk, dan → menunjukkan perubahan bentuk kata sebelum pola dipakai. Istilah seperti bentuk kamus, bentuk-ない, bentuk-た, dan batang bentuk-ます menunjukkan bentuk kata kerja yang harus disiapkan terlebih dahulu.</p>
-                <p className="mt-1"><span className="font-bold text-[#D6AD4F]">Cara menyusun kalimat lengkap:</span> rumus menunjukkan bagian yang langsung menempel pada pola bunpou. Setelah itu, tambahkan topik/subjek, partikel, waktu, tempat, atau objek sesuai fungsi kalimat; urutannya dapat berbeda menurut pola.</p>
-                <p className="mt-1">Susunan seperti [Topik] は + [Kata Benda] + の + ようだ dapat membentuk 田中さんは学生のようだ — Tanaka sepertinya seorang pelajar.</p>
-              </div>
+              {Number(babData.bab) === 1 ? (
+                <div className="rounded-lg border border-[#44413D] bg-[#262523]/70 px-4 py-3 text-xs leading-6 text-[#C7C1B5]">
+                  <p><span className="font-bold text-[#D6AD4F]">Cara membaca rumus:</span> KB adalah singkatan dari kata benda. KB1 dan KB2 menunjukkan posisi kata benda yang akan kamu masukkan ke dalam pola.</p>
+                  <p className="mt-1"><span className="font-bold text-[#D6AD4F]">Cara menyusunnya:</span> tanda + berarti bagian-bagian rumus disusun berurutan. Bagian dalam [kurung siku] adalah petunjuk jenis kata atau informasi yang perlu dimasukkan, bukan tulisan yang harus ikut diketik.</p>
+                  <p className="mt-1">Jangan hanya menghafal rumus. Pahami fungsi setiap bagian, lalu ganti kata bendanya untuk membuat kalimat baru.</p>
+                </div>
+              ) : (
+                <div className="rounded-lg border border-[#44413D] bg-[#262523]/70 px-4 py-3 text-xs leading-6 text-[#C7C1B5]">
+                  <p><span className="font-bold text-[#D6AD4F]">Cara membaca rumus:</span> bagian di dalam [kurung siku] adalah tempat untuk memasukkan kata atau frasa yang sesuai. Tanda + berarti disambungkan, ／ berarti pilihan bentuk, dan → menunjukkan perubahan bentuk kata sebelum pola dipakai. Istilah seperti bentuk kamus, bentuk-ない, bentuk-た, dan batang bentuk-ます menunjukkan bentuk kata kerja yang harus disiapkan terlebih dahulu.</p>
+                  <p className="mt-1"><span className="font-bold text-[#D6AD4F]">Cara menyusun kalimat lengkap:</span> rumus menunjukkan bagian yang langsung menempel pada pola bunpou. Setelah itu, tambahkan topik/subjek, partikel, waktu, tempat, atau objek sesuai fungsi kalimat; urutannya dapat berbeda menurut pola.</p>
+                  <p className="mt-1">Susunan seperti [Topik] は + [Kata Benda] + の + ようだ dapat membentuk 田中さんは学生のようだ — Tanaka sepertinya seorang pelajar.</p>
+                </div>
+              )}
               {babData.grammar.map((g, i) => (
                 <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-3 shadow-xl -mx-2 sm:mx-0 sm:p-4 md:p-5">
                   {g.n3Focus && (<div className="my-3 rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-3 text-sm leading-relaxed text-[#EAE6DD]"><span className="font-bold text-[#D6AD4F]">Fokus N3: </span><GrammarInlineText value={g.n3Focus} className="inline" /></div>)}
@@ -1088,6 +1120,7 @@ const playAudio = () => {
                       translation: ex.id ?? ex.translation ?? "",
                     }))}
                     visual={MINNA_GRAMMAR_VISUALS[`${babData.bab}:${i}`]}
+                    teachingSections={g.teachingSections}
                     glossary={(babData.vocab ?? []).map((v) => ({ word: v.kanji, reading: v.kana, meaning: v.meaning }))}
                     dialogue={g.dialogue}
                   />
@@ -1126,6 +1159,30 @@ const playAudio = () => {
                 </div>
               ))}
             </div>
+          )}
+
+          {babData.learningConclusion && (
+            <section className="space-y-3 rounded-2xl border border-[#B8860B]/25 bg-[#211F1B] p-4 md:p-5">
+              <h4 className="text-base font-bold text-[#D6AD4F] md:text-lg">
+                {babData.learningConclusion.title || "Rangkuman bab"}
+              </h4>
+              {babData.learningConclusion.paragraphs.map((paragraph, paragraphIndex) => (
+                <GrammarInlineText
+                  key={paragraphIndex}
+                  value={paragraph}
+                  className="block text-sm leading-7 text-[#E5E1D8] md:text-base"
+                />
+              ))}
+              {babData.learningConclusion.keyPoints && babData.learningConclusion.keyPoints.length > 0 && (
+                <ul className="list-disc space-y-1.5 pl-5 marker:text-[#D6AD4F]">
+                  {babData.learningConclusion.keyPoints.map((point, pointIndex) => (
+                    <li key={pointIndex}>
+                      <GrammarInlineText value={point} className="text-sm leading-7 text-[#C7C1B5] md:text-base" />
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </section>
           )}
 
           <div className="pt-8 border-t border-[#33312E] mt-8">
