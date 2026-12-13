@@ -623,7 +623,7 @@ const PARTICLE_HELP: Record<string, string> = {
   と: "“Dan” atau “bersama”.",
   か: "Penanda pertanyaan di akhir kalimat, seperti tanda tanya (?).",
   や: "“Dan” untuk daftar contoh (tidak lengkap).",
-  な: "Menyambung な-adjektiva ke kata benda: ～な + N = “N yang …”.",
+  な: "Menyambung KS-な ke kata benda: ～な + N = “N yang …”.",
 };
 
 // Urutan penting: yang panjang dicek lebih dulu.
