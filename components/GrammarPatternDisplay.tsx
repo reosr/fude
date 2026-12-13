@@ -778,6 +778,22 @@ function RoleTooltip({
 /* ------------------------------------------------------------------ */
 /*  Baris berwarna                                                      */
 /* ------------------------------------------------------------------ */
+/** Pisahkan operator + dari segmen berwarna khusus pada rumus. */
+function splitFormulaPlusSeparators(segments: GrammarColorSegment[]): GrammarColorSegment[] {
+  return segments.flatMap((segment) => {
+    if (!segment.text.includes("+")) return [segment];
+
+    return segment.text
+      .split(/(\s*\+\s*)/g)
+      .filter(Boolean)
+      .map((part) =>
+        /^\s*\+\s*$/.test(part)
+          ? { text: part }
+          : { ...segment, text: part },
+      );
+  });
+}
+
 function ColorSegments({
   segments,
   size = "large",
@@ -818,8 +834,11 @@ function ColorSegments({
         ? "text-base md:text-lg font-semibold"
         : "text-xl md:text-2xl font-bold";
   const fontClass = size === "translation" ? "" : "font-mincho";
-  const chunks = useMemo(() => mergeSegments(segments), [segments]);
-  const romajis = useMemo(() => chunkRomajis(segments), [segments]);
+  const chunks = useMemo(() => {
+    const merged = mergeSegments(segments);
+    return size === "formula" ? splitFormulaPlusSeparators(merged) : merged;
+  }, [segments, size]);
+  const romajis = useMemo(() => chunkRomajis(chunks), [chunks]);
 
   const wrapRef = useRef<HTMLSpanElement>(null);
   const measureRef = useRef<HTMLSpanElement>(null);
@@ -1097,9 +1116,13 @@ function GrammarExampleView({
             <span aria-hidden="true" className="mt-1 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]">
               {label || (k === 0 ? "A" : "B")}
             </span>
-            <div className="min-w-0 flex-1 space-y-1">
-              <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} onlyTurn={k} />
-              <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={analysis.id} glossary={glossary} onlyTurn={k} />
+            <div className="min-w-0 flex-1">
+              <div className="pb-2">
+                <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} onlyTurn={k} />
+              </div>
+              <div className="border-t border-white/[0.10] pt-2">
+                <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={analysis.id} glossary={glossary} onlyTurn={k} />
+              </div>
             </div>
           </div>
         ))}
@@ -1113,27 +1136,34 @@ function GrammarExampleView({
     );
   }
 
-  return (
-    <div className={first ? "space-y-2" : "space-y-2 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
-      {hasJapaneseSegments ? (
-        <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
-      ) : example.japaneseNode !== undefined ? (
-        <div className="text-center">
-          <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]">
-            {example.japaneseNode}
-          </JapaneseReading>
-        </div>
-      ) : example.japanese ? (
-        <JapaneseReading html={example.japanese} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]" />
-      ) : null}
+  const japaneseContent = hasJapaneseSegments ? (
+    <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
+  ) : example.japaneseNode !== undefined ? (
+    <div className="text-center">
+      <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]">
+        {example.japaneseNode}
+      </JapaneseReading>
+    </div>
+  ) : example.japanese ? (
+    <JapaneseReading html={example.japanese} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]" />
+  ) : null;
 
-      {hasTranslationSegments ? (
-        <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={hasJapaneseSegments ? analysis.id : undefined} glossary={glossary} />
-      ) : example.translationNode !== undefined ? (
-        <div className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translationNode}</div>
-      ) : example.translation ? (
-        <p className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translation}</p>
-      ) : null}
+  const translationContent = hasTranslationSegments ? (
+    <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={hasJapaneseSegments ? analysis.id : undefined} glossary={glossary} />
+  ) : example.translationNode !== undefined ? (
+    <div className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translationNode}</div>
+  ) : example.translation ? (
+    <p className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translation}</p>
+  ) : null;
+
+  return (
+    <div className={first ? "space-y-3" : "space-y-3 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
+      {japaneseContent && <div className="pb-3">{japaneseContent}</div>}
+      {translationContent && (
+        <div className={japaneseContent ? "border-t border-white/[0.10] pt-3" : ""}>
+          {translationContent}
+        </div>
+      )}
 
       {orderNote && (
         <p className="text-center text-xs leading-5 text-[#A9B0BC]">
