@@ -282,6 +282,9 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
   modifier: "Penerang",
 };
 
+// Batas terkecil saat rumus dikecilkan agar muat satu baris (0.5 = setengah ukuran asli).
+const FIT_MIN_SCALE = 0.5;
+
 const LATIN_FIRST_FONT =
   "var(--font-inter), Inter, 'Shippori Mincho', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', system-ui, sans-serif";
 
@@ -815,8 +818,8 @@ function ColorSegments({
     size === "formula"
       ? "text-base md:text-xl font-semibold"
       : size === "translation"
-        ? "text-base md:text-lg font-semibold"
-        : "text-xl md:text-2xl font-bold";
+        ? "text-[15px] md:text-lg font-semibold"
+        : "text-lg md:text-2xl font-bold";
   const fontClass = size === "translation" ? "" : "font-mincho";
   const chunks = useMemo(() => mergeSegments(segments), [segments]);
   const romajis = useMemo(() => chunkRomajis(segments), [segments]);
@@ -840,13 +843,13 @@ function ColorSegments({
       if (scale >= 1) {
         setFitScale(1);
         setWrapLines(false);
-      } else if (scale >= 0.7) {
+      } else if (scale >= FIT_MIN_SCALE) {
         setFitScale(scale);
         setWrapLines(false);
       } else {
-        // Terlalu panjang untuk satu baris tanpa membuat huruf terlalu kecil:
-        // pindahkan blok utuh ke baris berikutnya (blok tidak dipotong).
-        setFitScale(0.85);
+        // Jaring pengaman: rumus super panjang yang bahkan di skala minimum tetap tidak muat
+        // baru boleh turun baris (supaya tidak meluber keluar kartu).
+        setFitScale(0.6);
         setWrapLines(true);
       }
     };
@@ -1326,11 +1329,11 @@ export default function GrammarPatternDisplay({
       )}
 
       {(formula || firstExample) && (
-        <section aria-label="Rumus dan contoh pertama" className="space-y-4 rounded-2xl border border-white/[0.14] bg-[#12161B] p-4 shadow-[0_8px_24px_rgba(0,0,0,0.22)] md:p-5">
+        <section aria-label="Rumus dan contoh pertama" className="space-y-4 rounded-2xl border border-white/[0.14] bg-[#12161B] p-3 shadow-[0_8px_24px_rgba(0,0,0,0.22)] sm:p-4 md:p-5">
           {formula && (
             <div className="space-y-2">
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
-              <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
+              <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-2 py-3 sm:px-3 sm:py-4 md:px-5">
                 {visual?.formulaSegments?.length ? (
                   <ColorSegments segments={visual.formulaSegments} size="formula" fit scope="formula" link={link} api={api} />
                 ) : (
