@@ -12,13 +12,13 @@ const example = (
 
 const TOPIC_NOTE = {
   role: "topic" as const,
-  title: "Topik — Penanda topik",
+  title: "Ungu — Penanda topik",
   text: "Partikel は digunakan sebagai penanda topik. Kata atau frasa sebelum は menunjukkan siapa atau apa yang sedang dibicarakan dalam kalimat.",
 };
 
 const PREDICATE_NOTE = {
   role: "predicate" as const,
-  title: "Predikat — Informasi tentang topik",
+  title: "Kuning — Informasi tentang topik",
   text: "Bagian ini memberikan informasi tentang topik. Pada pola ini, kata benda menjelaskan identitas atau status, sedangkan です membuat pernyataannya terdengar sopan.",
 };
 
@@ -75,7 +75,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       TOPIC_NOTE,
       {
         role: "predicate",
-        title: "Predikat — Identitas atau keterangan",
+        title: "Kuning — Identitas atau keterangan",
         text: "学生 (がくせい = pelajar), 会社員 (かいしゃいん = karyawan perusahaan), dan ブラジル人 (ブラジルじん = orang Brasil) adalah informasi tentang topik.",
       },
     ],
@@ -121,7 +121,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       TOPIC_NOTE,
       {
         role: "predicate",
-        title: "Predikat — Identitas yang disangkal",
+        title: "Kuning — Identitas yang disangkal",
         text: "Bagian kuning adalah identitas yang dinyatakan tidak benar. じゃありません dan ではありません sama-sama bentuk negatif sopan; ではありません terasa lebih formal.",
       },
     ],
@@ -177,7 +177,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       PREDICATE_NOTE,
       {
         role: "question",
-        title: "Pertanyaan — Penanda pertanyaan",
+        title: "Oranye — Penanda pertanyaan",
         text: "Partikel か di akhir kalimat mengubah pernyataan sopan menjadi pertanyaan. Urutan bagian kalimat tetap sama.",
       },
     ],
@@ -231,7 +231,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       TOPIC_NOTE,
       {
         role: "relation",
-        title: "Hubungan — Hubungan atau afiliasi",
+        title: "Magenta — Hubungan atau afiliasi",
         text: "の menghubungkan dua kata benda. Di sini, IMC atau 大学 (だいがく = universitas) adalah lembaganya, sedangkan 社員 (しゃいん = karyawan) atau 先生 (せんせい = pengajar) menjelaskan status orang tersebut.",
       },
     ],
@@ -288,7 +288,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       TOPIC_NOTE,
       {
         role: "topic",
-        title: "Topik — も berarti juga",
+        title: "Ungu — も berarti juga",
         text: "Partikel も menggantikan は ketika topik kedua memiliki keterangan yang sama dengan topik sebelumnya. Jangan menulis はも sekaligus.",
       },
     ],
@@ -351,12 +351,12 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       TOPIC_NOTE,
       {
         role: "quantity",
-        title: "Jumlah — Usia atau jumlah",
+        title: "Kuning — Usia atau jumlah",
         text: "Angka dan 歳 (さい) menunjukkan umur. Beberapa angka memiliki bacaan khusus, misalnya 1歳 (いっさい), 8歳 (はっさい), dan 20歳 (はたち).",
       },
       {
         role: "question",
-        title: "Pertanyaan — Menanyakan umur",
+        title: "Oranye — Menanyakan umur",
         text: "何歳 (なんさい) berarti berapa umur. おいくつですか adalah pilihan yang lebih halus saat bertanya dengan sopan.",
       },
     ],
@@ -368,7 +368,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     ],
     examples: [
       example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"本",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" buku.",role:"predicate"}]),
-      example([{text:"それ",role:"topic"},{text:"は",role:"topic"},{text:"田中さん",role:"relation"},{text:"の",role:"relation"},{text:"傘",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Itu",role:"topic"},{text:" payung milik Tanaka.",role:"predicate"}]),
+      example([{text:"それ",role:"topic"},{text:"は",role:"topic"},{text:"田中さんの傘です。",role:"predicate"}],[{text:"Itu",role:"topic"},{text:" payung milik Tanaka.",role:"predicate"}]),
       example([{text:"あれ",role:"topic"},{text:"は",role:"topic"},{text:"学校",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Itu di sana",role:"topic"},{text:" adalah sekolah.",role:"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, PREDICATE_NOTE],
@@ -385,67 +385,65 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"本","role":"predicate"},{"text":"ですか","role":"question"},{"text":"、新聞","role":"predicate"},{"text":"ですか。","role":"question"}], [{"text":"Ini","role":"topic"},{"text":" buku atau koran?","role":"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"question", title:"Pertanyaan — Penanda pertanyaan",
+      role:"question", title:"Oranye — Penanda pertanyaan",
       text:"ですか digunakan untuk menanyakan pilihan. Partikel か berada di akhir setiap pilihan yang ditanyakan.",
     }],
   },
   "2:2": {
     formulaSegments: [
-      s("[Isi atau bidang]", "relation"), s(" + "), s("の", "relation"), s(" + "),
-      s("[benda yang diterangkan]", "predicate"),
+      s("[Isi/bidang + の + benda yang diterangkan]", "predicate"),
     ],
     examples: [
-      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"日本語",role:"relation"},{text:"の",role:"relation"},{text:"本",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" buku bahasa Jepang.",role:"predicate"}]),
-      example([{text:"あれ",role:"topic"},{text:"は",role:"topic"},{text:"自動車",role:"relation"},{text:"の",role:"relation"},{text:"雑誌",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Itu",role:"topic"},{text:" majalah tentang mobil.",role:"predicate"}]),
-      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"料理","role":"relation"},{"text":"の","role":"relation"},{"text":"本","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Ini","role":"topic"},{"text":" buku tentang masakan.","role":"predicate"}]),
+      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"日本語の本です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" buku bahasa Jepang.",role:"predicate"}]),
+      example([{text:"あれ",role:"topic"},{text:"は",role:"topic"},{text:"自動車の雑誌です。",role:"predicate"}],[{text:"Itu",role:"topic"},{text:" majalah tentang mobil.",role:"predicate"}]),
+      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"料理の本です。","role":"predicate"}], [{"text":"Ini","role":"topic"},{"text":" buku tentang masakan.","role":"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"relation", title:"Hubungan — Hubungan kata benda",
-      text:"Partikel の menghubungkan dua kata benda. Kata sebelum の menjelaskan bidang atau isi, sedangkan kata setelah の adalah benda yang sedang dibicarakan.",
+      role:"predicate", title:"Predikat — Frasa benda",
+      text:"Gabungan kata benda + の + kata benda dipahami sebagai satu frasa. Misalnya 日本語の本 berarti buku bahasa Jepang; seluruh frasa itu menggunakan satu warna.",
     }],
   },
   "2:3": {
     formulaSegments: [
-      s("[Pemilik]", "relation"), s(" + "), s("の", "relation"), s(" + "),
-      s("[benda milik pemilik]", "predicate"),
+      s("[Pemilik + の + benda milik pemilik]", "predicate"),
     ],
     examples: [
-      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"私",role:"relation"},{text:"の",role:"relation"},{text:"辞書",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" kamus saya.",role:"predicate"}]),
-      example([{text:"それ",role:"topic"},{text:"は",role:"topic"},{text:"誰",role:"question"},{text:"の",role:"relation"},{text:"傘",role:"predicate"},{text:"ですか。",role:"question"}],[{text:"Itu",role:"topic"},{text:" payung milik siapa?",role:"question"}]),
-      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"母","role":"relation"},{"text":"の","role":"relation"},{"text":"時計","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Ini","role":"topic"},{"text":" jam","role":"predicate"},{"text":" milik ibu saya.","role":"relation"}]),
+      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"私の辞書です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" kamus saya.",role:"predicate"}]),
+      example([{text:"それ",role:"topic"},{text:"は",role:"topic"},{text:"誰の傘ですか。",role:"question"}],[{text:"Itu",role:"topic"},{text:" payung milik siapa?",role:"question"}]),
+      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"母の時計です。","role":"predicate"}], [{"text":"Ini","role":"topic"},{"text":" jam","role":"predicate"},{"text":" milik ibu saya.","role":"relation"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"relation", title:"Hubungan — Penanda kepemilikan",
-      text:"Dalam pola ini, の menghubungkan pemilik dengan barang miliknya. 私の辞書 berarti kamus milik saya.",
+      role:"predicate", title:"Predikat — Frasa kepemilikan",
+      text:"Pemilik + の + benda membentuk satu frasa kepemilikan. Misalnya 私の辞書 berarti kamus saya; seluruh frasa itu menggunakan satu warna.",
     }],
   },
   "2:4": {
     formulaSegments: [
       s("[Benda/topik]", "topic"), s(" + "), s("は", "topic"), s(" + "),
-      s("[pemilik]", "relation"), s(" + "), s("の", "relation"), s(" + です。", "predicate"),
+      s("[pemilik + の]", "predicate"), s(" + です。", "predicate"),
     ],
     examples: [
-      example([{text:"この本",role:"topic"},{text:"は",role:"topic"},{text:"私",role:"relation"},{text:"の",role:"relation"},{text:"です。",role:"predicate"}],[{text:"Buku ini",role:"topic"},{text:" milik saya.",role:"predicate"}]),
-      example([{text:"その時計",role:"topic"},{text:"は",role:"topic"},{text:"田中さん",role:"relation"},{text:"の",role:"relation"},{text:"です。",role:"predicate"}],[{text:"Jam itu",role:"topic"},{text:" milik Tanaka.",role:"predicate"}]),
-      example([{"text":"その傘","role":"topic"},{"text":"は","role":"topic"},{"text":"ミラーさん","role":"relation"},{"text":"の","role":"relation"},{"text":"です。","role":"predicate"}], [{"text":"Payung itu","role":"topic"},{"text":" milik Miller.","role":"relation"}]),
+      example([{text:"この本",role:"topic"},{text:"は",role:"topic"},{text:"私のです。",role:"predicate"}],[{text:"Buku ini",role:"topic"},{text:" milik saya.",role:"predicate"}]),
+      example([{text:"その時計",role:"topic"},{text:"は",role:"topic"},{text:"田中さんのです。",role:"predicate"}],[{text:"Jam itu",role:"topic"},{text:" milik Tanaka.",role:"predicate"}]),
+      example([{"text":"その傘","role":"topic"},{"text":"は","role":"topic"},{"text":"ミラーさんのです。","role":"predicate"}], [{"text":"Payung itu","role":"topic"},{"text":" milik Miller.","role":"relation"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"relation", title:"Hubungan — Penanda kepemilikan",
-      text:"の menunjukkan siapa pemilik benda. Kata bendanya tidak perlu diulang karena sudah diketahui dari percakapan.",
+      role:"predicate", title:"Predikat — Ungkapan kepemilikan",
+      text:"私のです berarti milik saya. Pemilik + の + です merupakan satu ungkapan kepemilikan; kata bendanya dapat dihilangkan jika sudah diketahui dari percakapan.",
     }],
   },
   "2:5": {
     formulaSegments: [
       s("[この／その／あの]", "modifier"), s(" + "), s("[kata benda]", "topic"),
-      s(" + は", "topic"), s(" + "), s("[pemilik]", "relation"), s(" + の", "relation"), s(" + です。", "predicate"),
+      s(" + は", "topic"), s(" + "), s("[pemilik + の]", "predicate"), s(" + です。", "predicate"),
     ],
     examples: [
-      example([{text:"この本",role:"topic"},{text:"は",role:"topic"},{text:"私",role:"relation"},{text:"の",role:"relation"},{text:"です。",role:"predicate"}],[{text:"Buku ini",role:"topic"},{text:" milik saya.",role:"predicate"}]),
-      example([{text:"その鞄",role:"topic"},{text:"は",role:"topic"},{text:"誰",role:"question"},{text:"の",role:"relation"},{text:"ですか。",role:"question"}],[{text:"Tas itu",role:"topic"},{text:" milik siapa?",role:"question"}]),
-      example([{text:"あの時計",role:"topic"},{text:"は",role:"topic"},{text:"田中さん",role:"relation"},{text:"の",role:"relation"},{text:"です。",role:"predicate"}],[{text:"Jam yang di sana itu",role:"topic"},{text:" milik Tanaka.",role:"predicate"}]),
+      example([{text:"この本",role:"topic"},{text:"は",role:"topic"},{text:"私のです。",role:"predicate"}],[{text:"Buku ini",role:"topic"},{text:" milik saya.",role:"predicate"}]),
+      example([{text:"その鞄",role:"topic"},{text:"は",role:"topic"},{text:"誰のですか。",role:"question"}],[{text:"Tas itu",role:"topic"},{text:" milik siapa?",role:"question"}]),
+      example([{text:"あの時計",role:"topic"},{text:"は",role:"topic"},{text:"田中さんのです。",role:"predicate"}],[{text:"Jam yang di sana itu",role:"topic"},{text:" milik Tanaka.",role:"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"modifier", title:"Penerang — Kata penunjuk",
+      role:"modifier", title:"Abu-abu — Kata penunjuk",
       text:"この, その, dan あの harus langsung diikuti kata benda. Setelah kata benda itu, は menandai topik kalimat.",
     }],
   },
@@ -466,7 +464,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"郵便局","role":"topic"},{"text":"は","role":"topic"},{"text":"あそこ","role":"location"},{"text":"です。","role":"predicate"}], [{"text":"Kantor pos","role":"topic"},{"text":" ada di sana.","role":"location"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"location", title:"Lokasi — Penunjuk lokasi",
+      role:"location", title:"Toska — Penunjuk lokasi",
       text:"ここ, そこ, dan あそこ menunjukkan lokasi. Pilihannya bergantung pada jarak tempat dari pembicara dan lawan bicara.",
     }],
   },
@@ -478,7 +476,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"エレベーター","role":"topic"},{"text":"は","role":"topic"},{"text":"三階","role":"location"},{"text":"です。","role":"predicate"}], [{"text":"Lift","role":"topic"},{"text":" ada di lantai tiga.","role":"location"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"location", title:"Lokasi — Keterangan lokasi",
+      role:"location", title:"Toska — Keterangan lokasi",
       text:"Bagian berwarna toska menunjukkan tempat benda atau orang berada.",
     }],
   },
@@ -490,35 +488,32 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"出口","role":"topic"},{"text":"は","role":"topic"},{"text":"こちら","role":"location"},{"text":"です。","role":"predicate"}], [{"text":"Pintu keluar","role":"topic"},{"text":" ada di sebelah sini.","role":"location"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"location", title:"Lokasi — Penunjuk tempat yang sopan",
+      role:"location", title:"Toska — Penunjuk tempat yang sopan",
       text:"こちら, そちら, dan あちら menunjukkan arah atau tempat dengan cara yang lebih sopan daripada ここ, そこ, dan あそこ.",
     }],
   },
   "3:4": {
-    formulaSegments: [s("[Benda]", "topic"), s(" + は", "topic"), s(" + どこの", "question"), s(" + [negara/perusahaan]", "relation"), s(" + ですか。", "question")],
+    formulaSegments: [s("[Benda]", "topic"), s(" + は", "topic"), s(" + どこの + [benda yang ditanyakan]", "question"), s(" + ですか。", "question")],
     examples: [
-      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"どこの",role:"question"},{text:"時計",role:"predicate"},{text:"ですか。",role:"question"}],[{text:"Jam ini",role:"topic"},{text:" berasal dari negara mana?",role:"question"}]),
-      example([{text:"日本",role:"relation"},{text:"の",role:"relation"},{text:"時計",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Jam",role:"predicate"},{text:" buatan Jepang.",role:"relation"}]),
-      example([{"text":"この車","role":"topic"},{"text":"は","role":"topic"},{"text":"どこの","role":"question"},{"text":"車","role":"predicate"},{"text":"ですか。","role":"question"}], [{"text":"Mobil ini","role":"topic"},{"text":" buatan negara mana?","role":"question"}]),
+      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"どこの時計ですか。",role:"question"}],[{text:"Jam ini",role:"topic"},{text:" berasal dari negara mana?",role:"question"}]),
+      example([{text:"日本の時計です。",role:"predicate"}],[{text:"Jam",role:"predicate"},{text:" buatan Jepang.",role:"relation"}]),
+      example([{"text":"この車","role":"topic"},{"text":"は","role":"topic"},{"text":"どこの車ですか。","role":"question"}], [{"text":"Mobil ini","role":"topic"},{"text":" buatan negara mana?","role":"question"}]),
     ],
     explanations: [{
-      role:"question", title:"Pertanyaan — Kata tanya",
+      role:"question", title:"Oranye — Kata tanya",
       text:"どこの menanyakan negara atau perusahaan asal suatu benda.",
-    }, {
-      role:"relation", title:"Hubungan — Hubungan asal",
-      text:"の menghubungkan negara atau tempat asal dengan benda yang berasal dari sana.",
     }],
   },
   "3:5": {
-    formulaSegments: [s("[Negara/tempat asal]", "relation"), s(" + の", "relation"), s(" + [produk/benda]", "predicate")],
+    formulaSegments: [s("[Negara/tempat asal + の + produk/benda]", "predicate")],
     examples: [
-      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"日本",role:"relation"},{text:"の",role:"relation"},{text:"車",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" mobil Jepang.",role:"predicate"}]),
-      example([{text:"あれ",role:"topic"},{text:"は",role:"topic"},{text:"韓国",role:"relation"},{text:"の",role:"relation"},{text:"カメラ",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Itu",role:"topic"},{text:" kamera Korea.",role:"predicate"}]),
-      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"イタリア","role":"relation"},{"text":"の","role":"relation"},{"text":"靴","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Ini","role":"topic"},{"text":" sepatu","role":"predicate"},{"text":" dari Italia.","role":"relation"}]),
+      example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"日本の車です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" mobil Jepang.",role:"predicate"}]),
+      example([{text:"あれ",role:"topic"},{text:"は",role:"topic"},{text:"韓国のカメラです。",role:"predicate"}],[{text:"Itu",role:"topic"},{text:" kamera Korea.",role:"predicate"}]),
+      example([{"text":"これ","role":"topic"},{"text":"は","role":"topic"},{"text":"イタリアの靴です。","role":"predicate"}], [{"text":"Ini","role":"topic"},{"text":" sepatu","role":"predicate"},{"text":" dari Italia.","role":"relation"}]),
     ],
     explanations: [{
-      role:"relation", title:"Hubungan — Penanda asal",
-      text:"の menghubungkan negara atau tempat asal dengan produk. 日本の車 berarti mobil yang berasal dari Jepang atau mobil Jepang.",
+      role:"predicate", title:"Predikat — Frasa asal benda",
+      text:"Negara/tempat asal + の + benda membentuk satu frasa, misalnya 日本の車 berarti mobil Jepang. Seluruh frasa itu diberi satu warna.",
     }],
   },
   "3:6": {
@@ -529,61 +524,61 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"その時計",role:"topic"},{text:"は",role:"topic"},{text:"二万円",role:"quantity"},{text:"です。",role:"predicate"}],[{text:"Jam itu",role:"topic"},{text:" harganya 20.000 yen.",role:"quantity"}]),
     ],
     explanations: [{
-      role:"question", title:"Pertanyaan — Pertanyaan harga",
+      role:"question", title:"Oranye — Pertanyaan harga",
       text:"いくら menanyakan harga suatu barang.",
     }, {
-      role:"quantity", title:"Jumlah — Jumlah uang",
+      role:"quantity", title:"Kuning — Jumlah uang",
       text:"Angka yang diikuti 円 (えん) menunjukkan harga dalam yen.",
     }],
   },
   "5:0": {
     formulaSegments: [s("[Tempat tujuan]", "destination"), s(" + "), s("へ", "destination"), s(" + "), s("行きます／来ます／帰ります", "action")],
     examples: [
-      example([{text:"毎日",role:"time"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Setiap hari",role:"time"},{text:" saya pergi ke sekolah.",role:"destination"}]),
-      example([{text:"去年",role:"time"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ました。",role:"action"}],[{text:"Tahun lalu",role:"time"},{text:" saya datang ke Jepang.",role:"destination"}]),
-      example([{text:"七時",role:"time"},{text:"に",role:"time"},{text:"家",role:"destination"},{text:"へ",role:"destination"},{text:"帰ります。",role:"action"}],[{text:"Pukul tujuh",role:"time"},{text:" saya pulang ke rumah.",role:"destination"}]),
+      example([{text:"毎日",role:"time"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Setiap hari",role:"time"},{text:" saya pergi",role:"action"},{text:" ke sekolah.",role:"destination"}]),
+      example([{text:"去年",role:"time"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ました。",role:"action"}],[{text:"Tahun lalu",role:"time"},{text:" saya datang",role:"action"},{text:" ke Jepang.",role:"destination"}]),
+      example([{text:"七時",role:"time"},{text:"に",role:"time"},{text:"家",role:"destination"},{text:"へ",role:"destination"},{text:"帰ります。",role:"action"}],[{text:"Pukul tujuh",role:"time"},{text:" saya pulang",role:"action"},{text:" ke rumah.",role:"destination"}]),
     ],
     explanations: [{
-      role:"destination", title:"Tujuan — Penanda arah atau tujuan",
+      role:"destination", title:"Biru — Penanda arah atau tujuan",
       text:"Partikel へ mengikuti nama tempat untuk menunjukkan arah atau tujuan perpindahan. Saat menjadi partikel, へ dibaca え.",
     }, {
-      role:"action", title:"Tindakan — Kata kerja perpindahan",
+      role:"action", title:"Hijau — Kata kerja perpindahan",
       text:"行きます berarti pergi, 来ます berarti datang, dan 帰ります berarti pulang.",
     }],
   },
   "5:1": {
     formulaSegments: [s("[Kendaraan/alat transportasi]", "method"), s(" + "), s("で", "method"), s(" + "), s("[kata kerja perpindahan]", "action")],
     examples: [
-      example([{text:"バス",role:"method"},{text:"で",role:"method"},{text:"会社",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi ke kantor",role:"destination"},{text:" naik bus.",role:"method"}]),
-      example([{text:"電車",role:"method"},{text:"で",role:"method"},{text:"京都",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi ke Kyoto",role:"destination"},{text:" naik kereta.",role:"method"}]),
-      example([{text:"歩いて",role:"method"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi ke sekolah",role:"destination"},{text:" dengan berjalan kaki.",role:"method"}]),
+      example([{text:"バス",role:"method"},{text:"で",role:"method"},{text:"会社",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" ke kantor",role:"destination"},{text:" naik bus.",role:"method"}]),
+      example([{text:"電車",role:"method"},{text:"で",role:"method"},{text:"京都",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" ke Kyoto",role:"destination"},{text:" naik kereta.",role:"method"}]),
+      example([{text:"歩いて",role:"method"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" ke sekolah",role:"destination"},{text:" dengan berjalan kaki.",role:"method"}]),
     ],
     explanations: [{
-      role:"method", title:"Alat/sarana — Penanda kendaraan atau cara",
+      role:"method", title:"Amber — Penanda kendaraan atau cara",
       text:"Partikel で menunjukkan kendaraan atau cara yang digunakan untuk pergi. 歩いて adalah bentuk kata kerja 歩く (あるく = berjalan), jadi tidak memakai で.",
     }],
   },
   "5:2": {
     formulaSegments: [s("[Orang yang menyertai]", "relation"), s(" + と", "relation"), s(" + [tempat tujuan]", "destination"), s(" + へ + [kata kerja]", "action")],
     examples: [
-      example([{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi ke Tokyo",role:"destination"},{text:" bersama teman.",role:"relation"}]),
-      example([{text:"一人",role:"method"},{text:"で",role:"method"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ました。",role:"action"}],[{text:"Saya datang ke Jepang",role:"destination"},{text:" sendirian.",role:"method"}]),
+      example([{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" ke Tokyo",role:"destination"},{text:" bersama teman.",role:"relation"}]),
+      example([{text:"一人",role:"method"},{text:"で",role:"method"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ました。",role:"action"}],[{text:"Saya datang",role:"action"},{text:" ke Jepang",role:"destination"},{text:" sendirian.",role:"method"}]),
       example([{"text":"家族","role":"relation"},{"text":"と","role":"relation"},{"text":"大阪","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きます。","role":"action"}], [{"text":"Saya pergi","role":"action"},{"text":" ke Osaka","role":"destination"},{"text":" bersama keluarga.","role":"relation"}]),
     ],
     explanations: [{
-      role:"relation", title:"Hubungan — Penanda teman perjalanan",
+      role:"relation", title:"Magenta — Penanda teman perjalanan",
       text:"Partikel と menunjukkan orang yang melakukan perjalanan bersama pembicara. 一人で berarti sendirian dan memakai で.",
     }],
   },
   "5:3": {
     formulaSegments: [s("[Tanggal/waktu spesifik]", "time"), s(" + に", "time"), s(" + [tempat tujuan]", "destination"), s(" + へ + [kata kerja]", "action")],
     examples: [
-      example([{text:"日曜日",role:"time"},{text:"に",role:"time"},{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"大阪",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Hari Minggu",role:"time"},{text:" saya pergi ke Osaka bersama teman.",role:"destination"}]),
-      example([{text:"七月十五日",role:"time"},{text:"に",role:"time"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ます。",role:"action"}],[{text:"Saya datang ke Jepang",role:"destination"},{text:" pada tanggal 15 Juli.",role:"time"}]),
+      example([{text:"日曜日",role:"time"},{text:"に",role:"time"},{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"大阪",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Hari Minggu",role:"time"},{text:" saya pergi",role:"action"},{text:" ke Osaka",role:"destination"},{text:" bersama teman.",role:"relation"}]),
+      example([{text:"七月十五日",role:"time"},{text:"に",role:"time"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ます。",role:"action"}],[{text:"Saya datang",role:"action"},{text:" ke Jepang",role:"destination"},{text:" pada tanggal 15 Juli.",role:"time"}]),
       example([{"text":"三月十日","role":"time"},{"text":"に","role":"time"},{"text":"京都","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きます。","role":"action"}], [{"text":"Saya pergi","role":"action"},{"text":" ke Kyoto","role":"destination"},{"text":" pada tanggal 10 Maret.","role":"time"}]),
     ],
     explanations: [{
-      role:"time", title:"Waktu — Penanda waktu",
+      role:"time", title:"Biru — Penanda waktu",
       text:"Partikel に mengikuti waktu atau tanggal yang spesifik untuk menunjukkan kapan kegiatan berlangsung. Kata waktu relatif seperti 明日 (あした = besok) umumnya tidak memakai に.",
     }],
   },
@@ -595,10 +590,10 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"映画",role:"object"},{text:"を",role:"object"},{text:"見ます。",role:"action"}],[{text:"Saya menonton",role:"action"},{text:" film.",role:"object"}]),
     ],
     explanations: [{
-      role:"object", title:"Objek — Penanda objek langsung",
+      role:"object", title:"Merah — Penanda objek langsung",
       text:"Partikel を mengikuti benda yang dikenai tindakan. Pada 朝ごはんを食べます, 朝ごはん adalah hal yang dimakan.",
     }, {
-      role:"action", title:"Tindakan — Kata kerja",
+      role:"action", title:"Hijau — Kata kerja",
       text:"Kata kerja menjelaskan tindakan yang dilakukan, misalnya 食べます (たべます = makan) dan 見ます (みます = menonton).",
     }],
   },
@@ -612,7 +607,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"昨日",role:"time"},{text:"、サッカー",role:"object"},{text:"を",role:"object"},{text:"しました。",role:"action"}], [{"text":"Kemarin ","role":"time"},{"text":"saya bermain ","role":"action"},{"text":"sepak bola.","role":"object"}]),
     ],
     explanations: [{
-      role:"object", title:"Objek — Penanda kegiatan sebagai objek",
+      role:"object", title:"Merah — Penanda kegiatan sebagai objek",
       text:"Partikel を menandai kegiatan yang dilakukan bersama kata kerja します, misalnya サッカーをします (bermain sepak bola).",
     }],
   },
@@ -624,7 +619,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"公園","role":"location"},{"text":"で","role":"location"},{"text":"友達","role":"relation"},{"text":"と","role":"relation"},{"text":"サッカー","role":"object"},{"text":"を","role":"object"},{"text":"します。","role":"action"}], [{"text":"Saya bermain","role":"action"},{"text":" sepak bola","role":"object"},{"text":" bersama teman","role":"relation"},{"text":" di taman.","role":"location"}]),
     ],
     explanations: [{
-      role:"location", title:"Lokasi — Penanda tempat aktivitas",
+      role:"location", title:"Toska — Penanda tempat aktivitas",
       text:"Partikel で menunjukkan tempat suatu kegiatan dilakukan. Ini berbeda dari に yang juga dapat menunjukkan lokasi keberadaan benda atau orang.",
     }],
   },
@@ -636,26 +631,26 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"いっしょに","role":"relation"},{"text":"公園","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きません","role":"action"},{"text":"か。","role":"question"}], [{"text":"Maukah kamu pergi","role":"action"},{"text":" ke taman","role":"destination"},{"text":" bersama?","role":"relation"}]),
     ],
     explanations: [{
-      role:"question", title:"Pertanyaan — Ajakan dalam bentuk pertanyaan",
+      role:"question", title:"Oranye — Ajakan dalam bentuk pertanyaan",
       text:"ませんか membentuk ajakan yang halus. Partikel か menandai pertanyaan, sedangkan bentuk kata kerja menyampaikan kegiatan yang diajak.",
     }],
   },
   "5:4": {
     formulaSegments: [
-      s("[Orang]", "topic"), s(" + の", "relation"), s(" + 誕生日", "topic"), s(" + は", "topic"),
+      s("[Orang + の + 誕生日 + は]", "topic"),
       s(" + [bulan/tanggal]", "time"), s(" + です。", "predicate"),
       s("  ／  "), s("何月何日", "question"), s(" + ですか。", "question"),
     ],
     examples: [
       example([{text:"誕生日",role:"topic"},{text:"は",role:"topic"},{text:"五月五日",role:"time"},{text:"です。",role:"predicate"}],[{text:"Ulang tahun saya",role:"topic"},{text:" tanggal 5 Mei.",role:"time"}]),
-      example([{text:"田中さん",role:"relation"},{text:"の",role:"relation"},{text:"誕生日",role:"topic"},{text:"は",role:"topic"},{text:"何月何日",role:"question"},{text:"ですか。",role:"question"}],[{text:"Kapan",role:"question"},{text:" ulang tahun Tanaka?",role:"topic"}]),
+      example([{text:"田中さんの誕生日は",role:"topic"},{text:"何月何日",role:"question"},{text:"ですか。",role:"question"}],[{text:"Kapan",role:"question"},{text:" ulang tahun Tanaka?",role:"topic"}]),
       example([{text:"三月二十日",role:"time"},{text:"です。",role:"predicate"}],[{text:"Tanggal 20 Maret.",role:"time"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"time",title:"Waktu — Tanggal",
+      role:"time",title:"Biru — Tanggal",
       text:"Tanggal ditunjukkan dengan nama bulan + 月 (がつ) dan tanggal + 日 (にち).",
     }, {
-      role:"question",title:"Pertanyaan — Pertanyaan tanggal",
+      role:"question",title:"Oranye — Pertanyaan tanggal",
       text:"何月何日 (なんがつなんにち) digunakan untuk bertanya tanggal berapa.",
     }],
   },
@@ -667,10 +662,10 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"いつ",role:"question"},{text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"帰りますか。",role:"action"}],[{text:"Kapan",role:"question"},{text:" Anda pulang ke Tokyo?",role:"destination"}]),
     ],
     explanations: [{
-      role:"question",title:"Pertanyaan — Kata tanya waktu",
+      role:"question",title:"Oranye — Kata tanya waktu",
       text:"いつ digunakan untuk menanyakan kapan suatu kegiatan dilakukan. Kata ini tidak diikuti langsung oleh に.",
     }, {
-      role:"time",title:"Waktu — Jawaban waktu",
+      role:"time",title:"Biru — Jawaban waktu",
       text:"Jawaban dapat berupa kata waktu seperti 来週 (らいしゅう = minggu depan).",
     }],
   },
@@ -705,10 +700,10 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       ]),
     ],
     explanations: [{
-      role:"question",title:"Pertanyaan — Menanyakan alat atau kendaraan",
+      role:"question",title:"Oranye — Menanyakan alat atau kendaraan",
       text:"何 (なん) menanyakan alat atau kendaraan apa yang digunakan.",
     }, {
-      role:"method",title:"Alat/sarana — Penanda sarana",
+      role:"method",title:"Amber — Penanda sarana",
       text:"Partikel で mengikuti kendaraan atau sarana yang digunakan, misalnya バスで (dengan bus) dan 自転車で (dengan sepeda).",
     }],
   },
@@ -744,10 +739,10 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       ]),
     ],
     explanations: [{
-      role:"question",title:"Pertanyaan — Menanyakan teman",
+      role:"question",title:"Oranye — Menanyakan teman",
       text:"だれ menanyakan orang siapa yang ikut melakukan kegiatan bersama pembicara.",
     }, {
-      role:"relation",title:"Hubungan — Penanda orang yang menyertai",
+      role:"relation",title:"Magenta — Penanda orang yang menyertai",
       text:"Partikel と mengikuti orang yang menemani kegiatan. Untuk mengatakan sendirian, gunakan ひとりで, bukan ひとりと.",
     }],
   },
@@ -759,7 +754,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"店",role:"location"},{text:"で",role:"location"},{text:"パン",role:"object"},{text:"を",role:"object"},{text:"買いました。",role:"action"},{text:"それから、",role:"relation"},{text:"コーヒー",role:"object"},{text:"を",role:"object"},{text:"飲みました。",role:"action"}], [{"text":"Saya membeli ","role":"action"},{"text":"roti","role":"object"},{"text":" di toko. ","role":"location"},{"text":"Setelah itu,","role":"relation"},{"text":" saya minum ","role":"action"},{"text":"kopi.","role":"object"}]),
     ],
     explanations: [{
-      role:"relation",title:"Hubungan — Penghubung urutan kegiatan",
+      role:"relation",title:"Magenta — Penghubung urutan kegiatan",
       text:"それから menghubungkan kegiatan pertama dengan kegiatan berikutnya, artinya setelah itu atau kemudian.",
     }],
   },
@@ -769,14 +764,14 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"今朝",role:"time"},{text:"は",role:"topic"},{text:"何",role:"question"},{text:"も",role:"relation"},{text:"食べませんでした。",role:"action"}],[{text:"Pagi ini",role:"time"},{text:" saya tidak makan apa pun.",role:"action"}]),
       example([{text:"日曜日",role:"time"},{text:"は",role:"topic"},{text:"何",role:"question"},{text:"も",role:"relation"},{text:"しませんでした。",role:"action"}],[{text:"Hari Minggu",role:"time"},{text:" saya tidak melakukan apa pun.",role:"action"}]),
       example([{text:"昨日",role:"time"},{text:"は",role:"topic"},{text:"どこ",role:"question"},{text:"へ",role:"destination"},{text:"も",role:"relation"},{text:"行きませんでした。",role:"action"}],[{text:"Kemarin",role:"time"},{text:" saya tidak pergi ke mana pun.",role:"action"}]),
-      example([{text:"その部屋",role:"topic"},{text:"に",role:"location"},{text:"は",role:"topic"},{text:"だれ",role:"question"},{text:"も",role:"relation"},{text:"いません。",role:"action"}],[{text:"Di kamar itu",role:"location"},{text:" tidak ada seorang pun.",role:"action"}]),
+      example([{text:"その部屋には",role:"location"},{text:"だれ",role:"question"},{text:"も",role:"relation"},{text:"いません。",role:"action"}],[{text:"Di kamar itu",role:"location"},{text:" tidak ada seorang pun.",role:"action"}]),
       example([{text:"冷蔵庫",role:"topic"},{text:"に",role:"location"},{text:"は",role:"topic"},{text:"何",role:"question"},{text:"も",role:"relation"},{text:"ありません。",role:"action"}],[{text:"Di dalam kulkas",role:"location"},{text:" tidak ada apa-apa.",role:"action"}]),
     ],
     explanations: [{
-      role:"question",title:"Pertanyaan — Kata tanya",
+      role:"question",title:"Oranye — Kata tanya",
       text:"何, どこ, dan だれ adalah kata tanya untuk apa, di mana, dan siapa.",
     }, {
-      role:"relation",title:"Hubungan — も dalam kalimat negatif",
+      role:"relation",title:"Magenta — も dalam kalimat negatif",
       text:"Ketika mengikuti kata tanya dan dipakai bersama predikat negatif, も memberi arti tidak ... apa pun, tidak ke mana pun, atau tidak ada seorang pun.",
     }],
   },
@@ -789,7 +784,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"ここ","role":"location"},{"text":"で","role":"location"},{"text":"少し","role":"modifier"},{"text":"休みましょう。","role":"action"}], [{"text":"Ayo istirahat","role":"action"},{"text":" sebentar","role":"modifier"},{"text":" di sini.","role":"location"}]),
     ],
     explanations: [{
-      role:"action", title:"Tindakan — Ajakan melakukan kegiatan bersama",
+      role:"action", title:"Hijau — Ajakan melakukan kegiatan bersama",
       text:"ましょう menambahkan makna ajakan atau usulan untuk melakukan suatu kegiatan bersama.",
     }],
   },
@@ -801,8 +796,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"今",role:"time"},{text:"何時",role:"question"},{text:"ですか。",role:"question"}],[{text:"Sekarang jam berapa?",role:"question"}]),
     ],
     explanations: [
-      {role:"time",title:"Waktu — Keterangan waktu",text:"今 (いま = sekarang) menunjukkan waktu saat ini."},
-      {role:"quantity",title:"Jumlah — Angka jam dan menit",text:"時 (じ) digunakan untuk menyatakan jam, sedangkan 分 (ふん／ぷん) untuk menit."},
+      {role:"time",title:"Biru — Keterangan waktu",text:"今 (いま = sekarang) menunjukkan waktu saat ini."},
+      {role:"quantity",title:"Kuning muda — Angka jam dan menit",text:"時 (じ) digunakan untuk menyatakan jam, sedangkan 分 (ふん／ぷん) untuk menit."},
     ],
   },
   "4:1": {
@@ -813,7 +808,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"会議","role":"topic"},{"text":"は","role":"topic"},{"text":"水曜日","role":"time"},{"text":"です。","role":"predicate"}], [{"text":"Rapatnya","role":"topic"},{"text":" hari Rabu.","role":"time"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"time",title:"Waktu — Keterangan hari",text:"Nama hari menunjukkan kapan suatu kegiatan atau acara berlangsung.",
+      role:"time",title:"Biru — Keterangan hari",text:"Nama hari menunjukkan kapan suatu kegiatan atau acara berlangsung.",
     }],
   },
   "4:2": {
@@ -824,7 +819,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"店","role":"topic"},{"text":"は","role":"topic"},{"text":"十時","role":"time"},{"text":"から","role":"time"},{"text":"八時","role":"time"},{"text":"まで","role":"time"},{"text":"です。","role":"predicate"}], [{"text":"Toko","role":"topic"},{"text":" buka dari pukul sepuluh sampai pukul delapan.","role":"time"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"time",title:"Waktu — Penanda rentang waktu",text:"から menunjukkan titik awal, sedangkan まで menunjukkan batas akhir. Keduanya dapat dipakai bersama atau sendiri-sendiri.",
+      role:"time",title:"Biru — Penanda rentang waktu",text:"から menunjukkan titik awal, sedangkan まで menunjukkan batas akhir. Keduanya dapat dipakai bersama atau sendiri-sendiri.",
     }],
   },
   "4:3": {
@@ -835,9 +830,9 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"毎晩","role":"time"},{"text":"十時","role":"time"},{"text":"に","role":"time"},{"text":"寝ます。","role":"action"}], [{"text":"Setiap malam","role":"time"},{"text":" saya tidur","role":"action"},{"text":" pukul sepuluh.","role":"time"}]),
     ],
     explanations: [{
-      role:"time",title:"Waktu — Penanda waktu",text:"Partikel に mengikuti jam atau waktu yang spesifik untuk menunjukkan kapan kegiatan dilakukan.",
+      role:"time",title:"Biru — Penanda waktu",text:"Partikel に mengikuti jam atau waktu yang spesifik untuk menunjukkan kapan kegiatan dilakukan.",
     }, {
-      role:"action",title:"Tindakan — Kata kerja",text:"Kata kerja menjelaskan kegiatan yang dilakukan, seperti 起きます (おきます = bangun) dan 寝ます (ねます = tidur).",
+      role:"action",title:"Hijau — Kata kerja",text:"Kata kerja menjelaskan kegiatan yang dilakukan, seperti 起きます (おきます = bangun) dan 寝ます (ねます = tidur).",
     }],
   },
   "4:4": {
@@ -848,7 +843,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"私たち","role":"topic"},{"text":"は","role":"topic"},{"text":"午前九時","role":"time"},{"text":"から","role":"time"},{"text":"午後六時","role":"time"},{"text":"まで","role":"time"},{"text":"働きます。","role":"action"}], [{"text":"Kami","role":"topic"},{"text":" bekerja","role":"action"},{"text":" dari pukul sembilan pagi sampai pukul enam sore.","role":"time"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"time",title:"Waktu — Waktu mulai dan selesai",text:"から menandai awal kegiatan dan まで menandai akhir kegiatan.",
+      role:"time",title:"Biru — Waktu mulai dan selesai",text:"から menandai awal kegiatan dan まで menandai akhir kegiatan.",
     }],
   },
   "4:5": {
@@ -860,7 +855,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"昨日",role:"time"},{text:"は",role:"topic"},{text:"勉強しませんでした。",role:"action"}],[{text:"Kemarin",role:"time"},{text:" saya tidak belajar.",role:"action"}]),
     ],
     explanations: [{
-      role:"action",title:"Tindakan — Bentuk kata kerja",
+      role:"action",title:"Hijau — Bentuk kata kerja",
       text:"ます menyatakan kegiatan secara sopan; ません bentuk negatif; ました bentuk lampau; ませんでした bentuk negatif lampau.",
     }],
   },
@@ -872,7 +867,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"ペン","role":"method"},{"text":"で","role":"method"},{"text":"名前","role":"object"},{"text":"を","role":"object"},{"text":"書きます。","role":"action"}], [{"text":"Saya menulis","role":"action"},{"text":" nama","role":"object"},{"text":" dengan pulpen.","role":"method"}]),
     ],
     explanations: [{
-      role:"method",title:"Alat/sarana — Penanda alat atau sarana",
+      role:"method",title:"Amber — Penanda alat atau sarana",
       text:"Partikel で mengikuti alat yang dipakai untuk melakukan kegiatan. Contohnya, はしで berarti menggunakan sumpit.",
     }],
   },
@@ -884,7 +879,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"日本語","role":"method"},{"text":"で","role":"method"},{"text":"メール","role":"object"},{"text":"を","role":"object"},{"text":"書きます。","role":"action"}], [{"text":"Saya menulis","role":"action"},{"text":" email","role":"object"},{"text":" dalam bahasa Jepang.","role":"method"}]),
     ],
     explanations: [{
-      role:"method",title:"Alat/sarana — Penanda bahasa yang digunakan",
+      role:"method",title:"Amber — Penanda bahasa yang digunakan",
       text:"Partikel で mengikuti nama bahasa untuk menunjukkan bahasa yang dipakai saat berbicara, membaca, atau menulis.",
     }],
   },
@@ -896,7 +891,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"「先生」","role":"topic"},{"text":"は","role":"topic"},{"text":"英語","role":"method"},{"text":"で","role":"method"},{"text":"「teacher」","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"“先生”","role":"topic"},{"text":" dalam bahasa Inggris","role":"method"},{"text":" adalah “teacher”.","role":"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"method",title:"Alat/sarana — Bahasa yang digunakan",text:"Partikel で menunjukkan bahasa yang dipakai untuk menyebutkan padanan atau terjemahan suatu ungkapan.",
+      role:"method",title:"Amber — Bahasa yang digunakan",text:"Partikel で menunjukkan bahasa yang dipakai untuk menyebutkan padanan atau terjemahan suatu ungkapan.",
     }],
   },
   "7:3": {
@@ -907,10 +902,10 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"木村さん","role":"topic"},{"text":"は","role":"topic"},{"text":"妹","role":"relation"},{"text":"に","role":"relation"},{"text":"花","role":"object"},{"text":"を","role":"object"},{"text":"あげました。","role":"action"}], [{"text":"Kimura","role":"topic"},{"text":" memberikan","role":"action"},{"text":" bunga","role":"object"},{"text":" kepada adik perempuannya.","role":"relation"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"relation",title:"Hubungan — Penanda penerima",
+      role:"relation",title:"Magenta — Penanda penerima",
       text:"Partikel に mengikuti orang yang menerima pemberian. Penerima berbeda dari pemberi yang ditandai sebagai topik dengan は.",
     }, {
-      role:"object",title:"Objek — Penanda benda yang diberikan",
+      role:"object",title:"Merah — Penanda benda yang diberikan",
       text:"Partikel を mengikuti benda yang diberikan kepada orang lain.",
     }],
   },
@@ -922,10 +917,10 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"弟","role":"topic"},{"text":"は","role":"topic"},{"text":"友達","role":"relation"},{"text":"から","role":"relation"},{"text":"手紙","role":"object"},{"text":"を","role":"object"},{"text":"もらいました。","role":"action"}], [{"text":"Adik laki-laki","role":"topic"},{"text":" menerima","role":"action"},{"text":" surat","role":"object"},{"text":" dari temannya.","role":"relation"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"relation",title:"Hubungan — Penanda asal pemberian",
+      role:"relation",title:"Magenta — Penanda asal pemberian",
       text:"に atau から mengikuti orang yang memberi sesuatu. Keduanya dapat digunakan dalam pola menerima もらいます.",
     }, {
-      role:"object",title:"Objek — Penanda benda yang diterima",
+      role:"object",title:"Merah — Penanda benda yang diterima",
       text:"Partikel を mengikuti benda yang diterima oleh topik kalimat.",
     }],
   },
@@ -937,10 +932,10 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"いいえ、",role:"question"},{text:"まだです。",role:"question"}],[{text:"Tidak, belum.",role:"question"}]),
     ],
     explanations: [{
-      role:"time",title:"Waktu — Penanda sudah atau belum",
+      role:"time",title:"Biru — Penanda sudah atau belum",
       text:"もう menunjukkan bahwa sesuatu sudah dilakukan. まだ dipakai untuk menyatakan bahwa sesuatu belum dilakukan.",
     }, {
-      role:"question",title:"Pertanyaan — Pertanyaan",
+      role:"question",title:"Oranye — Pertanyaan",
       text:"Partikel か di akhir kalimat mengubahnya menjadi pertanyaan.",
     }],
   },
@@ -961,7 +956,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"この辞書",role:"topic"},{text:"は",role:"topic"},{text:"よくない",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Kamus ini",role:"topic"},{text:" tidak bagus.",role:"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"predicate",title:"Predikat — Bentuk negatif sifat",
+      role:"predicate",title:"Kuning — Bentuk negatif sifat",
       text:"い-adjektiva mengubah akhiran い menjadi くないです. な-adjektiva memakai じゃありません.",
     }],
   },
@@ -973,7 +968,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"有名な",role:"modifier"},{text:"店",role:"topic"},{text:"です。",role:"predicate"}],[{text:"Ini",role:"topic"},{text:" toko yang terkenal.",role:"modifier"}]),
     ],
     explanations: [{
-      role:"modifier",title:"Penerang — Kata yang menerangkan benda",
+      role:"modifier",title:"Abu-abu — Kata yang menerangkan benda",
       text:"Adjektiva menerangkan kata benda setelahnya. な-adjektiva memakai な sebelum kata benda, sedangkan い-adjektiva langsung diikuti kata benda.",
     }],
   },
@@ -986,7 +981,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"この映画",role:"topic"},{text:"は",role:"topic"},{text:"あまり",role:"modifier"},{text:"おもしろくない",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Film ini",role:"topic"},{text:" tidak terlalu menarik.",role:"predicate"}]),
     ],
     explanations: [{
-      role:"modifier",title:"Penerang — Kata keterangan tingkat",
+      role:"modifier",title:"Abu-abu — Kata keterangan tingkat",
       text:"とても berarti sangat dan dipakai untuk memperkuat sifat positif. あまり dipakai bersama bentuk negatif untuk berarti tidak terlalu.",
     }],
   },
@@ -998,7 +993,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"新しい仕事",role:"topic"},{text:"は",role:"topic"},{text:"どう",role:"question"},{text:"ですか。",role:"question"}],[{text:"Bagaimana",role:"question"},{text:" pekerjaan baru Anda?",role:"topic"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"question",title:"Pertanyaan — Menanyakan kesan atau pendapat",
+      role:"question",title:"Oranye — Menanyakan kesan atau pendapat",
       text:"どう digunakan untuk menanyakan keadaan, kesan, atau pendapat tentang sesuatu.",
     }],
   },
@@ -1010,7 +1005,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"どんな",role:"question"},{text:"映画",role:"predicate"},{text:"ですか。",role:"question"}],[{text:"Ini",role:"topic"},{text:" film seperti apa?",role:"question"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"question",title:"Pertanyaan — Menanyakan jenis atau karakteristik",
+      role:"question",title:"Oranye — Menanyakan jenis atau karakteristik",
       text:"どんな digunakan untuk menanyakan jenis atau sifat, dan harus langsung diikuti kata benda.",
     }],
   },
@@ -1022,7 +1017,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"日本語",role:"topic"},{text:"は",role:"topic"},{text:"難しい",role:"predicate"},{text:"ですが、",role:"relation"},{text:"おもしろい",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Bahasa Jepang",role:"topic"},{text:" sulit, tetapi menarik.",role:"predicate"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"relation",title:"Hubungan — Penghubung yang menyatakan pertentangan",
+      role:"relation",title:"Magenta — Penghubung yang menyatakan pertentangan",
       text:"ですが menghubungkan dua informasi yang memiliki perbedaan atau pertentangan, seperti enak tetapi mahal.",
     }],
   },
@@ -1034,19 +1029,19 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"この料理",role:"topic"},{text:"は",role:"topic"},{text:"安い",role:"predicate"},{text:"です。そして、",role:"relation"},{text:"おいしい",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Masakan ini murah. ",role:"predicate"},{text:"Selain itu,",role:"relation"},{text:" rasanya enak.",role:"predicate"}]),
     ],
     explanations: [{
-      role:"relation",title:"Hubungan — Penghubung informasi tambahan",
+      role:"relation",title:"Magenta — Penghubung informasi tambahan",
       text:"そして menghubungkan kalimat dengan informasi tambahan, seperti dan atau selain itu.",
     }],
   },
   "8:8": {
-    formulaSegments: [s("[Pemilik/topik]", "topic"), s(" + の", "relation"), s(" + [benda]", "topic"), s(" + は", "topic"), s(" + どれ", "question"), s(" + ですか。", "question")],
+    formulaSegments: [s("[Pemilik + の + benda + は]", "topic"), s(" + どれ", "question"), s(" + ですか。", "question")],
     examples: [
-      example([{text:"ミラーさん",role:"relation"},{text:"の",role:"relation"},{text:"傘",role:"topic"},{text:"は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Payung Miller",role:"topic"},{text:" yang mana?",role:"question"}]),
-      example([{text:"あなた",role:"relation"},{text:"の",role:"relation"},{text:"辞書",role:"topic"},{text:"は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Kamus Anda",role:"topic"},{text:" yang mana?",role:"question"}]),
-      example([{text:"どの鞄",role:"question"},{text:"が",role:"subject"},{text:"田中さんのですか。",role:"question"}],[{text:"Tas yang mana",role:"question"},{text:" milik Tanaka?",role:"topic"}]),
+      example([{text:"ミラーさんの傘は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Payung Miller",role:"topic"},{text:" yang mana?",role:"question"}]),
+      example([{text:"あなたの辞書は",role:"topic"},{text:"どれ",role:"question"},{text:"ですか。",role:"question"}],[{text:"Kamus Anda",role:"topic"},{text:" yang mana?",role:"question"}]),
+      example([{text:"どの鞄が田中さんのですか。",role:"question"}],[{text:"Tas yang mana milik Tanaka?",role:"question"}]),
     ],
     explanations: [{
-      role:"question",title:"Pertanyaan — Kata tanya pilihan",
+      role:"question",title:"Oranye — Kata tanya pilihan",
       text:"どれ menanyakan benda yang mana dan dapat berdiri sendiri. どの harus diikuti kata benda, misalnya どの鞄 (tas yang mana).",
     }],
   },
@@ -1058,7 +1053,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"魚",role:"subject"},{text:"は",role:"topic"},{text:"あまり",role:"modifier"},{text:"好きじゃありません。",role:"predicate"}],[{text:"Saya",role:"topic"},{text:" tidak terlalu suka",role:"predicate"},{text:" ikan.",role:"subject"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"subject",title:"Subjek — Hal yang menjadi fokus dengan が",
+      role:"subject",title:"Merah muda — Hal yang menjadi fokus dengan が",
       text:"Dalam pola 好き／嫌い, benda yang disukai atau tidak disukai diikuti partikel が. Ini berbeda dari topik kalimat yang ditandai oleh は.",
     }],
   },
@@ -1070,7 +1065,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"田中さん","role":"topic"},{"text":"は","role":"topic"},{"text":"料理","role":"subject"},{"text":"が","role":"subject"},{"text":"上手","role":"predicate"},{"text":"です。","role":"predicate"}], [{"text":"Tanaka","role":"topic"},{"text":" mahir","role":"predicate"},{"text":" memasak.","role":"subject"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"subject",title:"Subjek — Bidang yang dinilai",
+      role:"subject",title:"Merah muda — Bidang yang dinilai",
       text:"Bidang atau kegiatan yang dinilai kemampuannya diikuti が, misalnya 日本語が上手 berarti mahir bahasa Jepang.",
     }],
   },
@@ -1082,7 +1077,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"弟","role":"topic"},{"text":"は","role":"topic"},{"text":"漢字","role":"subject"},{"text":"が","role":"subject"},{"text":"よく","role":"modifier"},{"text":"分かります。","role":"action"}], [{"text":"Adik laki-laki saya","role":"topic"},{"text":" memahami","role":"action"},{"text":" kanji","role":"subject"},{"text":" dengan baik.","role":"modifier"}]),
     ],
     explanations: [{
-      role:"subject",title:"Subjek — Hal yang dipahami",
+      role:"subject",title:"Merah muda — Hal yang dipahami",
       text:"Hal yang dimengerti atau tidak dimengerti diikuti partikel が. Ungkapan よく, 少し, dan あまり menunjukkan tingkat pemahaman.",
     }],
   },
@@ -1094,7 +1089,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{text:"兄弟",role:"subject"},{text:"が",role:"subject"},{text:"います。",role:"action"}], [{"text":"Saya","role":"topic"},{"text":" punya ","role":"action"},{"text":"saudara kandung.","role":"subject"}]),
     ],
     explanations: [{
-      role:"subject",title:"Subjek — Hal yang ada atau dimiliki",
+      role:"subject",title:"Merah muda — Hal yang ada atau dimiliki",
       text:"Partikel が mengikuti benda, waktu, atau acara yang ada/dimiliki. Untuk keberadaan orang dan hewan, gunakan います.",
     }],
   },
@@ -1106,89 +1101,86 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       example([{"text":"日本語","role":"subject"},{"text":"が","role":"subject"},{"text":"好きです","role":"predicate"},{"text":"から。","role":"reason"}], [{"text":"Karena ","role":"reason"},{"text":"saya suka ","role":"predicate"},{"text":"bahasa Jepang.","role":"subject"}]),
     ],
     explanations: [{
-      role:"reason",title:"Alasan — Penanda alasan",
+      role:"reason",title:"Cokelat — Penanda alasan",
       text:"から diletakkan setelah bagian yang menjelaskan alasan. Bagian setelahnya menyampaikan akibat, keputusan, atau jawaban.",
     }],
   },
   "10:0": {
-    formulaSegments: [s("[Lokasi]", "location"), s(" + に", "location"), s(" + [benda/tumbuhan]", "subject"), s(" + が", "subject"), s(" + あります。", "action")],
+    formulaSegments: [s("[Lokasi + に]", "location"), s(" + [benda/tumbuhan]", "subject"), s(" + が", "subject"), s(" + あります。", "action")],
     examples: [
-      example([{text:"机の上",role:"location"},{text:"に",role:"location"},{text:"本",role:"subject"},{text:"が",role:"subject"},{text:"あります。",role:"action"}], [{"text":"Di atas meja ","role":"location"},{"text":"ada ","role":"action"},{"text":"buku.","role":"subject"}]),
-      example([{text:"部屋",role:"location"},{text:"に",role:"location"},{text:"テレビ",role:"subject"},{text:"が",role:"subject"},{text:"あります。",role:"action"}], [{"text":"Di kamar ","role":"location"},{"text":"ada ","role":"action"},{"text":"televisi.","role":"subject"}]),
-      example([{text:"冷蔵庫",role:"location"},{text:"に",role:"location"},{text:"何",role:"question"},{text:"が",role:"subject"},{text:"ありますか。",role:"question"}], [{"text":"Apa ","role":"question"},{"text":"yang ada ","role":"action"},{"text":"di kulkas?","role":"location"}]),
+      example([{text:"机の上に",role:"location"},{text:"本",role:"subject"},{text:"が",role:"subject"},{text:"あります。",role:"action"}], [{"text":"Di atas meja ","role":"location"},{"text":"ada ","role":"action"},{"text":"buku.","role":"subject"}]),
+      example([{text:"部屋に",role:"location"},{text:"テレビ",role:"subject"},{text:"が",role:"subject"},{text:"あります。",role:"action"}], [{"text":"Di kamar ","role":"location"},{"text":"ada ","role":"action"},{"text":"televisi.","role":"subject"}]),
+      example([{text:"冷蔵庫に",role:"location"},{text:"何が",role:"question"},{text:"あります",role:"action"},{text:"か。",role:"question"}], [{"text":"Apa ","role":"question"},{"text":"yang ada ","role":"action"},{"text":"di kulkas?","role":"location"}]),
     ],
     explanations: [{
-      role:"location",title:"Lokasi — Penanda lokasi keberadaan",
+      role:"location",title:"Toska — Penanda lokasi keberadaan",
       text:"Partikel に menunjukkan tempat sesuatu berada. Di sini, 机の上に berarti di atas meja.",
     }, {
-      role:"subject",title:"Subjek — Benda yang ada",
+      role:"subject",title:"Merah muda — Benda yang ada",
       text:"Partikel が mengikuti benda atau tumbuhan yang keberadaannya sedang diinformasikan.",
     }],
   },
   "10:1": {
-    formulaSegments: [s("[Lokasi]", "location"), s(" + に", "location"), s(" + [orang/hewan]", "subject"), s(" + が", "subject"), s(" + います。", "action")],
+    formulaSegments: [s("[Lokasi + に]", "location"), s(" + [orang/hewan]", "subject"), s(" + が", "subject"), s(" + います。", "action")],
     examples: [
-      example([{text:"部屋",role:"location"},{text:"に",role:"location"},{text:"猫",role:"subject"},{text:"が",role:"subject"},{text:"います。",role:"action"}], [{"text":"Di kamar ","role":"location"},{"text":"ada ","role":"action"},{"text":"kucing.","role":"subject"}]),
-      example([{text:"教室",role:"location"},{text:"に",role:"location"},{text:"学生",role:"subject"},{text:"が",role:"subject"},{text:"います。",role:"action"}], [{"text":"Di kelas ","role":"location"},{"text":"ada ","role":"action"},{"text":"pelajar.","role":"subject"}]),
-      example([{text:"公園",role:"location"},{text:"に",role:"location"},{text:"誰",role:"question"},{text:"が",role:"subject"},{text:"いますか。",role:"question"}], [{"text":"Siapa ","role":"question"},{"text":"yang ada ","role":"action"},{"text":"di taman?","role":"location"}]),
+      example([{text:"部屋に",role:"location"},{text:"猫",role:"subject"},{text:"が",role:"subject"},{text:"います。",role:"action"}], [{"text":"Di kamar ","role":"location"},{"text":"ada ","role":"action"},{"text":"kucing.","role":"subject"}]),
+      example([{text:"教室に",role:"location"},{text:"学生",role:"subject"},{text:"が",role:"subject"},{text:"います。",role:"action"}], [{"text":"Di kelas ","role":"location"},{"text":"ada ","role":"action"},{"text":"pelajar.","role":"subject"}]),
+      example([{text:"公園に",role:"location"},{text:"誰が",role:"question"},{text:"います",role:"action"},{text:"か。",role:"question"}], [{"text":"Siapa ","role":"question"},{"text":"yang ada ","role":"action"},{"text":"di taman?","role":"location"}]),
     ],
     explanations: [{
-      role:"location",title:"Lokasi — Penanda lokasi keberadaan",
+      role:"location",title:"Toska — Penanda lokasi keberadaan",
       text:"Partikel に menunjukkan tempat orang atau hewan berada.",
     }, {
-      role:"subject",title:"Subjek — Orang atau hewan yang ada",
+      role:"subject",title:"Merah muda — Orang atau hewan yang ada",
       text:"Partikel が mengikuti orang atau hewan yang keberadaannya sedang diinformasikan. Untuk orang/hewan, kata kerja yang dipakai adalah います.",
     }],
   },
   "10:2": {
-    formulaSegments: [s("[Benda acuan]", "relation"), s(" + の", "relation"), s(" + [posisi]", "location"), s(" + に", "location"), s(" + [benda/orang]", "subject"), s(" + が", "subject"), s(" + あります／います。", "action")],
+    formulaSegments: [s("[Benda acuan + の + posisi + に]", "location"), s(" + [benda/orang] + が", "subject"), s(" + あります／います。", "action")],
     examples: [
-      example([{text:"駅",role:"relation"},{text:"の",role:"relation"},{text:"前",role:"location"},{text:"に",role:"location"},{text:"銀行",role:"subject"},{text:"が",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di depan stasiun",role:"location"},{text:" ada bank.",role:"action"}]),
-      example([{text:"机",role:"relation"},{text:"の",role:"relation"},{text:"下",role:"location"},{text:"に",role:"location"},{text:"猫",role:"subject"},{text:"が",role:"subject"},{text:"います。",role:"action"}],[{text:"Di bawah meja",role:"location"},{text:" ada kucing.",role:"action"}]),
-      example([{text:"郵便局",role:"topic"},{text:"は",role:"topic"},{text:"銀行",role:"relation"},{text:"と",role:"relation"},{text:"病院",role:"relation"},{text:"の",role:"relation"},{text:"間",role:"location"},{text:"に",role:"location"},{text:"あります。",role:"action"}],[{text:"Kantor pos",role:"topic"},{text:" ada di antara bank dan rumah sakit.",role:"location"}]),
+      example([{text:"駅の前に",role:"location"},{text:"銀行が",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di depan stasiun",role:"location"},{text:" ada ",role:"action"},{text:"bank.",role:"subject"}]),
+      example([{text:"机の下に",role:"location"},{text:"猫が",role:"subject"},{text:"います。",role:"action"}],[{text:"Di bawah meja",role:"location"},{text:" ada ",role:"action"},{text:"kucing.",role:"subject"}]),
+      example([{text:"郵便局",role:"topic"},{text:"は",role:"topic"},{text:"銀行と病院の間に",role:"location"},{text:"あります。",role:"action"}],[{text:"Kantor pos",role:"topic"},{text:" berada ",role:"action"},{text:"di antara bank dan rumah sakit.",role:"location"}]),
     ],
     explanations: [{
-      role:"relation",title:"Hubungan — Hubungan posisi",
-      text:"の menghubungkan benda acuan dengan kata posisi, seperti 駅の前 (di depan stasiun). と menghubungkan dua tempat dalam ungkapan di antara A dan B.",
-    }, {
-      role:"location",title:"Lokasi — Posisi atau lokasi",
-      text:"Kata posisi diikuti に untuk menunjukkan lokasi tempat benda atau orang berada.",
+      role:"location",title:"Lokasi — Frasa posisi",
+      text:"Gabungan benda acuan + の + kata posisi + に membentuk satu frasa lokasi, misalnya 机の上に = di atas meja. Seluruh frasa ini memakai satu warna. と dapat menghubungkan dua tempat dalam ungkapan di antara A dan B.",
     }],
   },
   "10:3": {
-    formulaSegments: [s("[Benda yang sudah diketahui]", "topic"), s(" + は", "topic"), s(" + [lokasi]", "location"), s(" + に", "location"), s(" + あります。", "action")],
+    formulaSegments: [s("[Benda yang sudah diketahui]", "topic"), s(" + は", "topic"), s(" + [benda acuan + の + posisi + に]", "location"), s(" + あります。", "action")],
     examples: [
-      example([{text:"本",role:"topic"},{text:"は",role:"topic"},{text:"机",role:"relation"},{text:"の",role:"relation"},{text:"上",role:"location"},{text:"に",role:"location"},{text:"あります。",role:"action"}],[{text:"Buku",role:"topic"},{text:" berada di atas meja.",role:"location"}]),
-      example([{text:"銀行",role:"topic"},{text:"は",role:"topic"},{text:"駅",role:"relation"},{text:"の",role:"relation"},{text:"前",role:"location"},{text:"に",role:"location"},{text:"あります。",role:"action"}],[{text:"Bank",role:"topic"},{text:" berada di depan stasiun.",role:"location"}]),
-      example([{text:"トイレ",role:"topic"},{text:"は",role:"topic"},{text:"どこ",role:"question"},{text:"に",role:"location"},{text:"ありますか。",role:"question"}],[{text:"Toilet",role:"topic"},{text:" berada di mana?",role:"question"}]),
+      example([{text:"本",role:"topic"},{text:"は",role:"topic"},{text:"机の上に",role:"location"},{text:"あります。",role:"action"}],[{text:"Buku",role:"topic"},{text:" berada di atas meja.",role:"location"}]),
+      example([{text:"銀行",role:"topic"},{text:"は",role:"topic"},{text:"駅の前に",role:"location"},{text:"あります。",role:"action"}],[{text:"Bank",role:"topic"},{text:" berada di depan stasiun.",role:"location"}]),
+      example([{text:"トイレ",role:"topic"},{text:"は",role:"topic"},{text:"どこに",role:"question"},{text:"あります",role:"action"},{text:"か。",role:"question"}],[{text:"Toilet",role:"topic"},{text:" berada ",role:"action"},{text:"di mana?",role:"question"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"location",title:"Lokasi — Penanda lokasi",
+      role:"location",title:"Toska — Penanda lokasi",
       text:"に menunjukkan lokasi tempat benda berada. Ini merupakan penggunaan に untuk lokasi keberadaan, bukan untuk waktu.",
     }],
   },
   "10:4": {
-    formulaSegments: [s("[Orang/hewan]", "topic"), s(" + は", "topic"), s(" + [lokasi]", "location"), s(" + に", "location"), s(" + います。", "action")],
+    formulaSegments: [s("[Orang/hewan]", "topic"), s(" + は", "topic"), s(" + [lokasi + に]", "location"), s(" + います。", "action")],
     examples: [
-      example([{text:"田中さん",role:"topic"},{text:"は",role:"topic"},{text:"事務所",role:"location"},{text:"に",role:"location"},{text:"います。",role:"action"}],[{text:"Tanaka",role:"topic"},{text:" berada di kantor.",role:"location"}]),
-      example([{text:"猫",role:"topic"},{text:"は",role:"topic"},{text:"部屋",role:"location"},{text:"に",role:"location"},{text:"います。",role:"action"}],[{text:"Kucing",role:"topic"},{text:" berada di kamar.",role:"location"}]),
-      example([{text:"子供たち",role:"topic"},{text:"は",role:"topic"},{text:"どこ",role:"question"},{text:"に",role:"location"},{text:"いますか。",role:"question"}],[{text:"Anak-anak",role:"topic"},{text:" berada di mana?",role:"question"}]),
+      example([{text:"田中さん",role:"topic"},{text:"は",role:"topic"},{text:"事務所に",role:"location"},{text:"います。",role:"action"}],[{text:"Tanaka",role:"topic"},{text:" berada ",role:"action"},{text:"di kantor.",role:"location"}]),
+      example([{text:"猫",role:"topic"},{text:"は",role:"topic"},{text:"部屋に",role:"location"},{text:"います。",role:"action"}],[{text:"Kucing",role:"topic"},{text:" berada ",role:"action"},{text:"di kamar.",role:"location"}]),
+      example([{text:"子供たち",role:"topic"},{text:"は",role:"topic"},{text:"どこに",role:"question"},{text:"います",role:"action"},{text:"か。",role:"question"}],[{text:"Anak-anak",role:"topic"},{text:" berada ",role:"action"},{text:"di mana?",role:"question"}]),
     ],
     explanations: [TOPIC_NOTE, {
-      role:"location",title:"Lokasi — Lokasi orang atau hewan",
+      role:"location",title:"Toska — Lokasi orang atau hewan",
       text:"に menunjukkan lokasi tempat manusia atau hewan berada. Untuk keberadaan manusia/hewan, gunakan います.",
     }],
   },
   "10:5": {
-    formulaSegments: [s("[Contoh benda 1]", "subject"), s(" + や", "relation"), s(" + [contoh benda 2]", "subject"), s(" + など", "relation"), s(" + が", "subject"), s(" + あります／います。", "action")],
+    formulaSegments: [s("[Contoh benda 1 + や + contoh benda 2 + など + が]", "subject"), s(" + あります／います。", "action")],
     examples: [
-      example([{text:"部屋",role:"location"},{text:"に",role:"location"},{text:"机",role:"subject"},{text:"や",role:"relation"},{text:"ベッド",role:"subject"},{text:"など",role:"relation"},{text:"が",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di kamar",role:"location"},{text:" ada meja, tempat tidur, dan sebagainya.",role:"subject"}]),
-      example([{text:"公園",role:"location"},{text:"に",role:"location"},{text:"木",role:"subject"},{text:"や",role:"relation"},{text:"花",role:"subject"},{text:"など",role:"relation"},{text:"が",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di taman",role:"location"},{text:" ada pohon, bunga, dan sebagainya.",role:"subject"}]),
-      example([{"text":"教室","role":"location"},{"text":"に","role":"location"},{"text":"机","role":"subject"},{"text":"や","role":"relation"},{"text":"椅子","role":"subject"},{"text":"など","role":"relation"},{"text":"が","role":"subject"},{"text":"あります。","role":"action"}], [{"text":"Di kelas","role":"location"},{"text":" ada","role":"action"},{"text":" meja","role":"subject"},{"text":", kursi","role":"subject"},{"text":", dan sebagainya.","role":"relation"}]),
+      example([{text:"部屋",role:"location"},{text:"に",role:"location"},{text:"机やベッドなどが",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di kamar",role:"location"},{text:" ada ",role:"action"},{text:"meja, tempat tidur, dan sebagainya.",role:"subject"}]),
+      example([{text:"公園",role:"location"},{text:"に",role:"location"},{text:"木や花などが",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di taman",role:"location"},{text:" ada ",role:"action"},{text:"pohon, bunga, dan sebagainya.",role:"subject"}]),
+      example([{"text":"教室","role":"location"},{"text":"に","role":"location"},{"text":"机や椅子などが","role":"subject"},{"text":"あります。","role":"action"}], [{"text":"Di kelas","role":"location"},{"text":" ada ","role":"action"},{"text":" meja, kursi, dan sebagainya.","role":"subject"}]),
     ],
     explanations: [{
-      role:"relation",title:"Hubungan — Penghubung daftar contoh",
-      text:"や menghubungkan beberapa contoh benda dan など berarti dan sebagainya. Daftar ini menunjukkan contoh, bukan semua benda yang ada.",
+      role:"subject",title:"Subjek — Daftar benda",
+      text:"Gabungan benda + や + benda + など + が membentuk satu kelompok benda yang disebutkan sebagai contoh. Dalam bahasa Indonesia, padanannya juga satu kelompok seperti “meja, tempat tidur, dan sebagainya”.",
     }],
   },
 };
@@ -1227,7 +1219,7 @@ export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
     ],
     explanations: [
       TOPIC_NOTE,
-      {role:"question",title:"Pertanyaan — Memastikan kembali informasi",
+      {role:"question",title:"Oranye — Memastikan kembali informasi",
         text:"でしたっけ？ dipakai ketika kita pernah mendengar atau mengetahui sesuatu, tetapi ingin mengingat atau memastikan kembali informasinya."},
     ],
   },
@@ -1263,12 +1255,12 @@ export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
       ),
     ],
     explanations: [
-      {role:"time",title:"Waktu — Keterangan waktu",
+      {role:"time",title:"Biru — Keterangan waktu",
         text:"来月 (らいげつ = bulan depan) menunjukkan kapan rencana itu akan dilakukan."},
       TOPIC_NOTE,
-      {role:"relation",title:"Hubungan — Keterangan alasan atau hubungan",
+      {role:"relation",title:"Magenta — Keterangan alasan atau hubungan",
         text:"雨のため berarti karena hujan. Bagian ini menjelaskan alasan di balik keputusan."},
-      {role:"action",title:"Tindakan — Keputusan atau rencana",
+      {role:"action",title:"Hijau — Keputusan atau rencana",
         text:"V-ることになりました menyampaikan bahwa sesuatu sudah diputuskan akan dilakukan. V-ないことになりました menyatakan keputusan untuk tidak melakukannya."},
     ],
   },
@@ -1300,9 +1292,9 @@ export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
       ),
     ],
     explanations: [
-      {role:"action",title:"Tindakan — Tindakan yang diminta",
+      {role:"action",title:"Hijau — Tindakan yang diminta",
         text:"Kata kerja bentuk て menunjukkan tindakan yang kita minta dilakukan oleh orang lain."},
-      {role:"question",title:"Pertanyaan — Permintaan sopan",
+      {role:"question",title:"Oranye — Permintaan sopan",
         text:"くれませんか？ membuat permintaan terdengar sopan, dengan makna apakah lawan bicara bersedia membantu atau melakukan sesuatu untuk kita."},
     ],
   },
@@ -1343,22 +1335,22 @@ export const IRODORI_STARTER_2_VISUAL: GrammarPatternVisual = {
   explanations: [
     {
       role: "topic",
-      title: "Topik — Penanda topik",
+      title: "Ungu — Penanda topik",
       text: "Partikel は menunjukkan bahwa これ (ini), yaitu benda yang sedang ditunjuk, menjadi topik pembicaraan.",
     },
     {
       role: "method",
-      title: "Alat/sarana — Bahasa atau cara yang digunakan",
+      title: "Amber — Bahasa atau cara yang digunakan",
       text: "日本語 (にほんご = bahasa Jepang) + で menunjukkan bahasa yang dipakai untuk menyebut sesuatu. Dalam pola ini, で berfungsi sebagai penanda cara atau sarana.",
     },
     {
       role: "question",
-      title: "Pertanyaan — Kata tanya",
+      title: "Oranye — Kata tanya",
       text: "何と (なんと) menanyakan kata atau ungkapan apa yang digunakan.",
     },
     {
       role: "action",
-      title: "Tindakan — Kegiatan mengatakan",
+      title: "Hijau — Kegiatan mengatakan",
       text: "言いますか (いいますか) berasal dari kata kerja 言う (いう = mengatakan) dalam bentuk sopan untuk bertanya.",
     },
   ],

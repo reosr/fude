@@ -77,13 +77,13 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   object: "#FB4B5D",
   subject: "#F472B6",
   reason: "#D4A373",
-  destination: "#E879F9",
-  location: "#22D3EE",
-  method: "#A1A1AA",
+  destination: "#38BDF8",
+  location: "#2DD4BF",
+  method: "#F59E0B",
   time: "#60A5FA",
-  quantity: "#A3E635",
-  relation: "#38BDF8",
-  question: "#FB923C",
+  quantity: "#FACC15",
+  relation: "#D946EF",
+  question: "#F97316",
   modifier: "#CBD5E1",
 };
 
@@ -235,13 +235,6 @@ export function GrammarInlineText({
   );
 }
 
-function colorWithAlpha(hex: string, alpha: number): string {
-  const red = Number.parseInt(hex.slice(1, 3), 16);
-  const green = Number.parseInt(hex.slice(3, 5), 16);
-  const blue = Number.parseInt(hex.slice(5, 7), 16);
-  return `rgba(${red}, ${green}, ${blue}, ${alpha})`;
-}
-
 function ColorSegments({
   segments,
   size = "large",
@@ -256,35 +249,17 @@ function ColorSegments({
         ? "text-base md:text-lg font-semibold"
         : "text-xl md:text-2xl font-bold";
 
-  const groupedSegments = segments.reduce<GrammarColorSegment[]>((result, segment) => {
-    const previous = result[result.length - 1];
-    if (previous && previous.role === segment.role) {
-      previous.text += segment.text;
-    } else {
-      result.push({ ...segment });
-    }
-    return result;
-  }, []);
-
   return (
-    <span className={`flex flex-wrap items-baseline justify-center gap-x-1.5 gap-y-1.5 text-center font-mincho leading-[2.1] tracking-wide ${sizeClass}`}>
-      {groupedSegments.map((segment, index) => {
-        const roleColor = segment.role ? GRAMMAR_ROLE_COLORS[segment.role] : undefined;
-        return (
-          <span
-            key={`${segment.role ?? "plain"}-${segment.text}-${index}`}
-            className="whitespace-pre-wrap rounded-[0.2em] px-[0.10em] pb-[1px]"
-            style={{
-              color: roleColor ?? "inherit",
-              backgroundColor: roleColor ? colorWithAlpha(roleColor, 0.12) : "transparent",
-              borderBottom: roleColor ? `1.5px solid ${roleColor}` : undefined,
-              boxDecorationBreak: "clone",
-            }}
-            lang={/[\\u3040-\\u30ff\\u3400-\\u9fff]/u.test(segment.text) ? "ja" : undefined}
-            dangerouslySetInnerHTML={{ __html: renderGlossedSegment(segment.text) }}
-          />
-        );
-      })}
+    <span className={`flex flex-wrap items-baseline justify-center gap-x-0.5 text-center font-mincho leading-[2.1] tracking-wide ${sizeClass}`}>
+      {segments.map((segment, index) => (
+        <span
+          key={`${segment.text}-${index}`}
+          className="whitespace-pre-wrap"
+          style={{ color: segment.role ? GRAMMAR_ROLE_COLORS[segment.role] : "inherit" }}
+          lang={/[\\u3040-\\u30ff\\u3400-\\u9fff]/u.test(segment.text) ? "ja" : undefined}
+          dangerouslySetInnerHTML={{ __html: renderGlossedSegment(segment.text) }}
+        />
+      ))}
     </span>
   );
 }
