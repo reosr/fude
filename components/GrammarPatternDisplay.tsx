@@ -468,10 +468,13 @@ function segmentRomaji(rawText: string): string {
     // な-adjektiva: 有名な → yuumei na, きれいな → kirei na (kecuali どんな／こんな／おおきな dst.)
     .replace(/([\u0002ァ-ヺー])な(?![ぁ-ゖ])/g, "$1 な")
     .replace(/([ぁ-ゖ\u0002]{2,})な$/, (m, w) => (/^(どん|こん|そん|あん|おおき|ちいさ|おかし|いろんな?)$/.test(w) || /(どん|こん|そん|あん|おおき|ちいさ)$/.test(w) ? m : w + " な"))
-    .replace(/(.)(でしたか|ですか|ですが|でした|です|ましたか|ますか|ました|ます|ません)([。、．，.,?？]*)$/, "$1 $2$3");
+    .replace(/(.)(でしたか|ですか|ですが|でした|です)([。、．，.,?？]*)$/, "$1 $2$3")
+    // ます／ません tetap menempel pada kata kerja (imasu, arimasu); hanya か, でした, じゃ／では yang dipisah
+    .replace(/(ません)(でした)/g, "$1 $2")
+    .replace(/(?<=.)(じゃ|では)(?=あり|ない)/g, " $1 ");
   kana = kana
     .replace(/(どんな|こんな|そんな|あんな|この|その|あの|どの)(?=\u0001)/g, "$1 ")
-    .replace(/(でしたか|ですか|ですが|ましたか|ますか)/g, (m) => m.slice(0, -1) + " " + m.slice(-1));
+    .replace(/(でした|です|ました|ます|ません|ましょう)(か|が)/g, "$1 $2");
   kana = kana.replace(/\u0001/g, "").replace(/\u0002/g, "");
   return kanaToRomaji(kana).replace(/。|．/g, ".").replace(/、|，/g, ",").replace(/？/g, "?").replace(/\s+/g, " ").replace(/\s+([.,?])/g, "$1").trim();
 }
