@@ -2359,11 +2359,11 @@
         "examples": [
           {
             "kanji": "<ruby>朝<rt>あさ</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べます。",
-            "id": "Saya sarapan."
+            "id": "Saya menyantap sarapan."
           },
           {
             "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>、<ruby>何<rt>なに</rt></ruby>を しますか。",
-            "id": "Hari Minggu, apa yang akan kamu lakukan?"
+            "id": "Hari Minggu, kamu melakukan apa?"
           },
           {
             "kanji": "<ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ます。",
@@ -2391,7 +2391,7 @@
           },
           {
             "kanji": "<ruby>毎日<rt>まいにち</rt></ruby> <ruby>仕事<rt>しごと</rt></ruby>を します。",
-            "id": "Saya bekerja setiap hari."
+            "id": "Saya melakukan pekerjaan setiap hari."
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>、サッカーを しました。",
@@ -2411,7 +2411,7 @@
           },
           {
             "kanji": "<ruby>食堂<rt>しょくどう</rt></ruby>で <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べます。",
-            "id": "Saya makan siang di kantin."
+            "id": "Saya menyantap hidangan siang di kantin."
           },
           {
             "kanji": "公園で友達とサッカーをします。",
@@ -2427,11 +2427,11 @@
         "examples": [
           {
             "kanji": "いっしょに <ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ませんか。",
-            "id": "Maukah menonton film bersama?"
+            "id": "Maukah kamu menonton film bersama?"
           },
           {
             "kanji": "<ruby>土曜日<rt>どようび</rt></ruby>に テニスを しませんか。",
-            "id": "Maukah bermain tenis pada hari Sabtu?"
+            "id": "Maukah kamu bermain tenis pada hari Sabtu?"
           },
           {
             "kanji": "いっしょに公園へ行きませんか。",
@@ -2451,7 +2451,7 @@
           },
           {
             "kanji": "いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べましょう。",
-            "id": "Ayo makan siang bersama."
+            "id": "Ayo menyantap hidangan siang bersama."
           },
           {
             "kanji": "ここで少し休みましょう。",
@@ -2467,7 +2467,7 @@
         "examples": [
           {
             "kanji": "<ruby>朝<rt>あさ</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べます。それから、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
-            "id": "Saya sarapan. Setelah itu, saya pergi ke sekolah."
+            "id": "Saya menyantap sarapan. Setelah itu, saya pergi ke sekolah."
           },
           {
             "kanji": "<ruby>図書館<rt>としょかん</rt></ruby>で <ruby>勉強<rt>べんきょう</rt></ruby>します。それから、うちへ <ruby>帰<rt>かえ</rt></ruby>ります。",
@@ -3729,7 +3729,7 @@
         "examples": [
           {
             "kanji": "<ruby>時間<rt>じかん</rt></ruby>が ありませんから、テレビを <ruby>見<rt>み</rt></ruby>ません。",
-            "id": "Karena tidak punya waktu, saya tidak menonton televisi."
+            "id": "Karena saya tidak punya waktu, saya tidak menonton televisi."
           },
           {
             "kanji": "どうして <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>しますか。",

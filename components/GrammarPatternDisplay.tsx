@@ -69,7 +69,7 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   action: "#4ADE80",
   object: "#FB4B5D",
   subject: "#F472B6",
-  reason: "#FB923C",
+  reason: "#D4A373",
   destination: "#38BDF8",
   location: "#2DD4BF",
   method: "#F59E0B",
