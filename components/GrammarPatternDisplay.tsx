@@ -50,6 +50,12 @@ export type GrammarPatternVisual = {
     label: string;
     segments: GrammarColorSegment[];
   }[];
+  /** Rumus dengan satu bagian yang sama dan dua bentuk alternatif di sekelilingnya. */
+  formulaChoice?: {
+    prefix: GrammarColorSegment[];
+    shared: GrammarColorSegment[];
+    alternatives: GrammarColorSegment[][];
+  };
   examples?: GrammarExampleVisual[];
   explanations?: {
     role: GrammarRole;
@@ -197,6 +203,17 @@ function getCompleteVisualExplanations(visual?: GrammarPatternVisual) {
       if (segment.role) usedRoles.add(segment.role);
     });
   });
+  if (visual.formulaChoice) {
+    [
+      visual.formulaChoice.prefix,
+      visual.formulaChoice.shared,
+      ...visual.formulaChoice.alternatives,
+    ].forEach((segments) => {
+      mergeSegments(segments).forEach((segment) => {
+        if (segment.role) usedRoles.add(segment.role);
+      });
+    });
+  }
   visual.examples?.forEach((example) => {
     mergeSegments(example.japanese ?? []).forEach((segment) => {
       if (segment.role) usedRoles.add(segment.role);
@@ -838,6 +855,7 @@ function ColorSegments({
   info,
   glossary,
   onlyTurn,
+  compact = false,
 }: {
   segments: GrammarColorSegment[];
   size?: "large" | "formula" | "translation";
@@ -858,6 +876,8 @@ function ColorSegments({
   glossary?: GrammarGlossaryEntry[];
   /** Tampilkan hanya giliran bicara ke-n (untuk percakapan: Jepang lalu terjemahan per giliran). */
   onlyTurn?: number;
+  /** Tata letak ringkas untuk label yang berada di antara garis pemisah rumus. */
+  compact?: boolean;
 }) {
   const sizeClass =
     size === "formula"
@@ -1085,7 +1105,7 @@ function ColorSegments({
   return (
     <span
       ref={wrapRef}
-      className={`relative flex w-full justify-center overflow-x-clip text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}
+      className={`relative flex ${compact ? "w-fit max-w-full" : "w-full"} justify-center overflow-x-clip text-center ${compact ? "leading-[1.35] tracking-normal" : "leading-[2.1] tracking-wide"} ${fontClass} ${sizeClass}`}
     >
       {fit && (
         <span
@@ -1332,6 +1352,9 @@ export default function GrammarPatternDisplay({
     () => formulaAbbreviations([
       ...(visual?.formulaSegments ?? []),
       ...(visual?.formulaRows?.flatMap((row) => row.segments) ?? []),
+      ...(visual?.formulaChoice?.prefix ?? []),
+      ...(visual?.formulaChoice?.shared ?? []),
+      ...(visual?.formulaChoice?.alternatives?.flat() ?? []),
     ]),
     [visual],
   );
@@ -1345,6 +1368,11 @@ export default function GrammarPatternDisplay({
       });
     add(visual?.formulaSegments);
     visual?.formulaRows?.forEach((row) => add(row.segments));
+    if (visual?.formulaChoice) {
+      add(visual.formulaChoice.prefix);
+      add(visual.formulaChoice.shared);
+      visual.formulaChoice.alternatives.forEach(add);
+    }
     visual?.examples?.forEach((example) => {
       add(example.japanese);
       add(example.translation);
@@ -1396,7 +1424,48 @@ export default function GrammarPatternDisplay({
             <div className="space-y-2">
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
               <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
-                {visual?.formulaRows?.length ? (
+                {visual?.formulaChoice ? (
+                  <div className="flex flex-col items-center gap-0.5 py-1">
+                    <ColorSegments
+                      segments={visual.formulaChoice.prefix}
+                      size="formula"
+                      compact
+                      scope="formula-choice-prefix"
+                      link={link}
+                      api={api}
+                    />
+                    <div className="flex w-full max-w-[14rem] flex-col items-center gap-0">
+                      <ColorSegments
+                        segments={visual.formulaChoice.alternatives[0] ?? []}
+                        size="formula"
+                        compact
+                        scope="formula-choice-first"
+                        link={link}
+                        api={api}
+                      />
+                      <div className="flex w-full items-center gap-2 py-0.5">
+                        <span aria-hidden="true" className="h-px flex-1 bg-white/[0.24]" />
+                        <ColorSegments
+                          segments={visual.formulaChoice.shared}
+                          size="formula"
+                          compact
+                          scope="formula-choice-shared"
+                          link={link}
+                          api={api}
+                        />
+                        <span aria-hidden="true" className="h-px flex-1 bg-white/[0.24]" />
+                      </div>
+                      <ColorSegments
+                        segments={visual.formulaChoice.alternatives[1] ?? []}
+                        size="formula"
+                        compact
+                        scope="formula-choice-second"
+                        link={link}
+                        api={api}
+                      />
+                    </div>
+                  </div>
+                ) : visual?.formulaRows?.length ? (
                   <div className="space-y-4">
                     {visual.formulaRows.map((row, rowIndex) => (
                       <div key={rowIndex} className="space-y-2">
