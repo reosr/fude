@@ -1653,7 +1653,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           s(" + "),
           s("[angka menit]", "quantity"),
           s(" + "),
-          s("分（ふん／ぷん）", "quantity"),
+          s("<ruby>分<rt>ふん／ぷん</rt></ruby>", "quantity"),
           s(" + "),
           s("です。", "predicate"),
         ],
