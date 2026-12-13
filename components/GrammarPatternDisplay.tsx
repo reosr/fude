@@ -289,9 +289,13 @@ const DESUKA = /^(.*?)(でしたか|ですか)([。．.]?)$/;
 const POLITE_COPULA = /^(.*?)(でした|です)([。．.]?)$/;
 
 // Tanda baca adalah bagian dari segmen sebelumnya, bukan blok warna tersendiri.
-const PUNCTUATION_ONLY_CHARS = new Set(
-  Array.from("、。，．！？!?.,;；:：…‥」』）】〉》〕］｝〗〙〛’”'%) ]").concat(String.fromCharCode(34)),
-);
+const PUNCTUATION_ONLY_CHARS = new Set([
+  ...Array.from("、。，．！？!?.,;；:：…‥」』）〉》〕］｝〗〙〛’”'%)"),
+  "】",
+  "]",
+  "}",
+  String.fromCharCode(34),
+]);
 const isPunctuationOnly = (value: string) => {
   const chars = Array.from(value.trim());
   return chars.length > 0 && chars.every((character) => PUNCTUATION_ONLY_CHARS.has(character));
