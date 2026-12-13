@@ -2083,7 +2083,7 @@
             "id": "Pukul tiga."
           },
           {
-            "kanji": "<ruby>午前<rt>ごぜん</rt></ruby>九時です。",
+            "kanji": "<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>です。",
             "id": "Pukul sembilan pagi."
           },
           {
@@ -2110,6 +2110,46 @@
             "kanji": "<ruby>授業<rt>じゅぎょう</rt></ruby>は <ruby>午前<rt>ごぜん</rt></ruby><ruby>八時半<rt>はちじはん</rt></ruby>です。",
             "id": "Pelajaran pukul 8.30 pagi."
           }
+        ],
+        "displayPattern": "～時です／～時～分です — Menyebutkan jam dan menit",
+        "teachingSections": [
+          {
+            "heading": "Bagaimana menyebutkan jam?",
+            "paragraphs": [
+              "Untuk menyebut jam, letakkan angka di depan 時（じ）. Misalnya, 三時 berarti pukul tiga dan 九時 berarti pukul sembilan. Jika ingin menanyakan waktu sekarang, gunakan 今、何時ですか。",
+              "Beberapa angka mempunyai bacaan khusus ketika dipakai untuk jam. Perhatikan terutama 四時（よじ）, 七時（しちじ）, dan 九時（くじ）. Jangan selalu membaca angka jam dengan cara yang sama seperti ketika angka itu berdiri sendiri."
+            ],
+            "points": [
+              "三時です。 = Pukul tiga.",
+              "午前九時です。 = Pukul sembilan pagi.",
+              "午後二時です。 = Pukul dua siang."
+            ]
+          },
+          {
+            "heading": "Bagaimana menambahkan menit?",
+            "paragraphs": [
+              "Jika ingin menyebut menit, letakkan angka menit setelah 時, lalu tambahkan 分（ふん／ぷん）. Bacaan 分 berubah mengikuti angka di depannya; karena itu, perhatikan daftar bacaan menit pada catatan bab.",
+              "Untuk menyebut waktu setengah jam, gunakan 半（はん）setelah jam. Contohnya, 七時半 berarti pukul tujuh lewat tiga puluh menit. Jangan menambahkan 分 setelah 半."
+            ],
+            "points": [
+              "三時十五分 = pukul 3 lewat 15 menit.",
+              "七時半 = pukul 7.30.",
+              "何時（なんじ）ですか = pukul berapa?"
+            ]
+          },
+          {
+            "heading": "Membedakan 午前 dan 午後",
+            "paragraphs": [
+              "午前（ごぜん）diletakkan sebelum jam untuk menunjukkan waktu sebelum tengah hari, sedangkan 午後（ごご）menunjukkan waktu setelah tengah hari. Keduanya membantu menghindari kebingungan ketika angka jamnya sama.",
+              "Contohnya, 午前七時 adalah pukul tujuh pagi, sedangkan 午後七時 adalah pukul tujuh malam. Jadi, 午後七時 bukan pukul tujuh pagi; konteks makan malam pada jam tersebut juga cocok dengan arti pukul tujuh malam."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan membaca 四時 sebagai よんじ. Bacaan jam empat adalah よじ.",
+          "Jangan menganggap semua angka + 分 memakai bacaan ふん. Beberapa berubah menjadi ぷん, seperti 一分（いっぷん）dan 三分（さんぷん）.",
+          "Jangan menambahkan 分 setelah 半. 七時半 sudah berarti pukul 7.30.",
+          "Jangan tertukar antara 午前 dan 午後. 午前九時 adalah pukul sembilan pagi, sedangkan 午後九時 adalah pukul sembilan malam."
         ]
       },
       {
@@ -2127,13 +2167,46 @@
             "id": "Besok hari apa?"
           },
           {
-            "kanji": "会議は水曜日です。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>水曜日<rt>すいようび</rt></ruby>です。",
             "id": "Rapatnya hari Rabu."
           },
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>火曜日<rt>かようび</rt></ruby>です。",
             "id": "Besok hari Selasa."
           }
+        ],
+        "displayPattern": "N は ～曜日です — Menyebutkan hari suatu acara",
+        "teachingSections": [
+          {
+            "heading": "Bagaimana nama hari dibentuk?",
+            "paragraphs": [
+              "Nama hari dalam bahasa Jepang dibentuk dengan nama unsur hari yang diikuti 曜日（ようび）. Setiap hari mempunyai kanji dan bacaan sendiri, sehingga sebaiknya dipelajari sebagai satu kosakata utuh.",
+              "Contohnya, 月曜日（げつようび）adalah Senin, 火曜日（かようび）adalah Selasa, dan 日曜日（にちようび）adalah Minggu. Daftar lengkap tujuh hari tersedia pada catatan bab."
+            ]
+          },
+          {
+            "heading": "Bagaimana menanyakan hari?",
+            "paragraphs": [
+              "Untuk menanyakan hari, gunakan 何曜日（なんようび）. Letakkan kata yang ingin ditanyakan sebagai topik, kemudian tambahkan 何曜日ですか.",
+              "Misalnya, あしたは何曜日ですか berarti “Besok hari apa?”. Jawab dengan menyebut nama hari, seperti 火曜日です."
+            ],
+            "points": [
+              "今日は月曜日です。 = Hari ini hari Senin.",
+              "会議は水曜日です。 = Rapatnya hari Rabu."
+            ]
+          },
+          {
+            "heading": "Apa fungsi は pada pola ini?",
+            "paragraphs": [
+              "Hari atau acara yang sedang dibicarakan diletakkan sebelum は sebagai topik. Nama hari setelahnya memberi tahu kapan acara itu berlangsung.",
+              "Jika hanya menyebutkan hari suatu acara, gunakan susunan topik + は + nama hari + です. Jika ingin menjelaskan kegiatan yang dilakukan pada hari itu, kamu akan menggunakan bentuk kalimat kegiatan dan dapat menambahkan に setelah hari yang spesifik."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan tertukar antara 何時（なんじ）dan 何曜日（なんようび）. 何時 menanyakan jam, sedangkan 何曜日 menanyakan hari.",
+          "Jangan menghilangkan 曜日 ketika menyebut nama hari secara lengkap.",
+          "Jangan menyamakan 今日 (hari ini) dengan 今日は: は adalah partikel yang menandai 今日 sebagai topik kalimat."
         ]
       },
       {
@@ -2151,13 +2224,47 @@
             "id": "Perpustakaan buka sampai pukul lima."
           },
           {
-            "kanji": "店は十時から八時までです。",
+            "kanji": "<ruby>店<rt>みせ</rt></ruby>は<ruby>十時<rt>じゅうじ</rt></ruby>から<ruby>八時<rt>はちじ</rt></ruby>までです。",
             "id": "Toko buka dari pukul sepuluh sampai pukul delapan."
           },
           {
-            "kanji": "スーパーは <ruby>朝<rt>あさ</rt></ruby>九時から <ruby>夜<rt>よる</rt></ruby>九時までです。",
+            "kanji": "スーパーは <ruby>朝<rt>あさ</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から <ruby>夜<rt>よる</rt></ruby><ruby>九時<rt>くじ</rt></ruby>までです。",
             "id": "Supermarket buka dari pukul sembilan pagi sampai pukul sembilan malam."
           }
+        ],
+        "displayPattern": "N は ～時から～時までです — Menyatakan jam operasional",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi から dan まで?",
+            "paragraphs": [
+              "から menunjukkan titik awal suatu rentang, artinya “mulai dari”. まで menunjukkan titik akhir, artinya “sampai”. Jika dipakai bersama, urutannya adalah waktu mulai + から + waktu selesai + まで.",
+              "Pola ini dapat digunakan untuk memberi tahu jam buka bank, perpustakaan, toko, atau layanan lainnya. Nama tempat atau layanan diletakkan sebagai topik, kemudian rentang waktunya dijelaskan setelah は."
+            ],
+            "points": [
+              "九時から = mulai pukul sembilan.",
+              "三時まで = sampai pukul tiga.",
+              "九時から三時まで = dari pukul sembilan sampai pukul tiga."
+            ]
+          },
+          {
+            "heading": "Mengapa bagian akhirnya memakai です?",
+            "paragraphs": [
+              "Ketika kamu hanya menjelaskan jadwal atau jam operasional suatu tempat, kalimat dapat diakhiri dengan です. Kalimat ini menyatakan rentang waktu tempat tersebut buka atau beroperasi.",
+              "Contohnya, 銀行は九時から三時までです berarti bank buka dari pukul sembilan sampai pukul tiga."
+            ]
+          },
+          {
+            "heading": "Bolehkah hanya memakai から atau まで?",
+            "paragraphs": [
+              "Boleh. Jika yang ingin dijelaskan hanya waktu mulai, gunakan から. Jika hanya ingin menyebut batas akhir, gunakan まで. Pasangan lengkap dipakai ketika awal dan akhir rentangnya sama-sama perlu diberi tahu.",
+              "Perhatikan bahwa から harus muncul sebelum まで. Urutan ini menunjukkan perjalanan waktu dari titik awal menuju titik akhir."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan membalik urutannya. Bentuk yang benar adalah 九時から三時まで, bukan 三時まで九時から.",
+          "Jangan mengira から selalu berarti “karena”. Pada pola rentang waktu ini, から berarti “mulai dari”.",
+          "Jangan menambahkan kata kerja kegiatan jika yang sedang dijelaskan hanya jam operasional. Pola jadwal tempat ini diakhiri です."
         ]
       },
       {
@@ -2175,13 +2282,46 @@
             "id": "Saya tidur pukul sebelas."
           },
           {
-            "kanji": "毎晩十時に寝ます。",
+            "kanji": "<ruby>毎晩<rt>まいばん</rt></ruby><ruby>十時<rt>じゅうじ</rt></ruby>に<ruby>寝</ruby><rt>ね</rt></ruby>。",
             "id": "Setiap malam saya tidur pukul sepuluh."
           },
           {
             "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>七時<rt>しちじ</rt></ruby>に <ruby>朝<rt>あさ</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べます。",
             "id": "Setiap pagi saya makan sarapan pukul tujuh."
           }
+        ],
+        "displayPattern": "Waktu spesifik に KKます — Menyebutkan kapan kegiatan dilakukan",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi partikel に?",
+            "paragraphs": [
+              "に digunakan setelah waktu tertentu untuk menunjukkan kapan suatu kegiatan berlangsung. Pada pola dasar ini, waktu biasanya berupa jam yang jelas, lalu diikuti に dan kata kerja.",
+              "Contohnya, 六時に起きます berarti bangun pukul enam. Partikel に menandai pukul enam sebagai titik waktu terjadinya kegiatan bangun."
+            ],
+            "points": [
+              "六時に起きます。 = Bangun pukul enam.",
+              "十一時に寝ます。 = Tidur pukul sebelas."
+            ]
+          },
+          {
+            "heading": "Kata waktu mana yang biasanya tidak memakai に?",
+            "paragraphs": [
+              "Kata waktu relatif seperti 今日 (hari ini), 明日 (besok), 昨日 (kemarin), 毎日 (setiap hari), dan 毎朝 (setiap pagi) biasanya langsung diikuti informasi kegiatan tanpa に.",
+              "Jika satu kalimat memakai kata waktu relatif sekaligus jam tertentu, に tetap mengikuti jamnya. Contohnya, 毎朝七時に朝ごはんを食べます: 毎朝 tidak memakai に, tetapi 七時 memakainya."
+            ]
+          },
+          {
+            "heading": "Di mana posisi に dalam kalimat?",
+            "paragraphs": [
+              "Susun waktu spesifik terlebih dahulu, lalu に, kemudian kegiatan yang dilakukan. Kata kerja tetap berada di akhir bagian kalimat.",
+              "Keterangan waktu dapat diletakkan setelah topik atau di awal kalimat ketika topiknya sudah jelas. Yang penting, に tetap melekat pada waktu spesifik yang ditandainya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai で untuk menggantikan に saat menyebut jam. Untuk “pukul enam”, gunakan 六時に.",
+          "Jangan menambahkan に secara otomatis setelah setiap kata waktu. 今日 dan 毎日 biasanya tidak memerlukan に.",
+          "Jangan meletakkan に setelah kata kerja. Partikel ini mengikuti keterangan waktu dan muncul sebelum kegiatan."
         ]
       },
       {
@@ -2199,13 +2339,42 @@
             "id": "Setiap hari saya belajar dari pukul satu sampai pukul dua."
           },
           {
-            "kanji": "私たちは午前九時から午後六時まで働きます。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>たちは<ruby>午前<rt>ごぜん</rt></ruby><ruby>九時<rt>くじ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>まで<ruby>働</ruby><rt>はたら</rt></ruby>。",
             "id": "Kami bekerja dari pukul sembilan pagi sampai pukul enam sore."
           },
           {
             "kanji": "<ruby>学校<rt>がっこう</rt></ruby>で <ruby>毎日<rt>まいにち</rt></ruby> <ruby>八時<rt>はちじ</rt></ruby>から <ruby>三時<rt>さんじ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。",
             "id": "Saya belajar di sekolah setiap hari dari pukul delapan sampai tiga."
           }
+        ],
+        "displayPattern": "Waktu mulai から waktu selesai まで KKます — Menyatakan durasi kegiatan",
+        "teachingSections": [
+          {
+            "heading": "Bagaimana menjelaskan kegiatan yang berlangsung selama rentang waktu?",
+            "paragraphs": [
+              "Pola ini memakai から dan まで untuk menunjukkan kapan suatu kegiatan dimulai dan kapan berakhir. Bedanya dengan pola jam operasional, bagian akhir kalimat sekarang berupa kata kerja yang menjelaskan apa yang dilakukan.",
+              "Misalnya, 九時から五時まで働きます berarti bekerja dari pukul sembilan sampai pukul lima. Kata kerja 働きます menjelaskan kegiatan yang berlangsung sepanjang rentang tersebut."
+            ]
+          },
+          {
+            "heading": "Apa perbedaan pola ini dengan jam operasional?",
+            "paragraphs": [
+              "Jika kamu mengatakan 銀行は九時から三時までです, kamu sedang menjelaskan jadwal operasional bank. Jika mengatakan 私は九時から五時まで働きます, kamu menjelaskan kegiatan bekerja yang dilakukan selama rentang waktu.",
+              "Jadi, lihat bagian akhir kalimat: です dipakai untuk menyatakan jadwal atau rentang suatu layanan, sedangkan kata kerja menyatakan kegiatan yang dilakukan."
+            ]
+          },
+          {
+            "heading": "Bisakah hanya menyebutkan waktu mulai atau selesai?",
+            "paragraphs": [
+              "Bisa. から dapat digunakan untuk menyebutkan kapan kegiatan dimulai, sedangkan まで dapat digunakan untuk menyebutkan kapan kegiatan berakhir. Jika keduanya digunakan, urutannya tetap dari waktu awal ke waktu akhir.",
+              "Keterangan waktu lain seperti 毎日 atau 午前 dapat ditambahkan untuk memperjelas kapan kegiatan tersebut dilakukan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengakhiri pola kegiatan dengan です jika yang ingin disampaikan adalah tindakan yang dilakukan. Gunakan kata kerja seperti 働きます atau 勉強します.",
+          "Jangan membalik urutan waktu mulai dan selesai.",
+          "Jangan menambahkan に setelah seluruh rentang から～まで tanpa alasan. Pasangan から dan まで sudah menandai rentangnya."
         ]
       },
       {
@@ -2230,6 +2399,42 @@
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>勉強<rt>べんきょう</rt></ruby>しませんでした。",
             "id": "Kemarin saya tidak belajar. (Vませんでした: negatif lampau)"
           }
+        ],
+        "displayPattern": "KKます／KKません／KKました／KKませんでした — Empat bentuk sopan kata kerja",
+        "teachingSections": [
+          {
+            "heading": "Apa yang dimaksud bentuk ます?",
+            "paragraphs": [
+              "ます adalah akhiran sopan yang dipakai pada kata kerja. Bentuk ini dapat menyatakan kebiasaan, kegiatan pada masa sekarang, atau rencana pada masa mendatang. Bahasa Jepang tidak memakai akhiran ます khusus untuk membedakan masa sekarang dan masa depan; keterangan waktu serta konteks membantu menjelaskannya.",
+              "Contohnya, 毎日勉強します berarti belajar setiap hari, sedangkan 明日働きます berarti akan bekerja besok."
+            ]
+          },
+          {
+            "heading": "Bagaimana membuat bentuk negatif?",
+            "paragraphs": [
+              "Untuk menyatakan tidak melakukan sesuatu pada masa sekarang atau masa mendatang, gunakan ません. Bagian kata kerja sebelum akhiran tetap sama; yang berubah adalah akhiran sopannya.",
+              "Contohnya, 働きます berubah menjadi 働きません. Jika diberi keterangan 明日, kalimat 明日は働きません berarti besok tidak bekerja."
+            ]
+          },
+          {
+            "heading": "Bagaimana menyatakan kejadian lampau?",
+            "paragraphs": [
+              "Gunakan ました untuk menyatakan kegiatan yang sudah terjadi. Untuk mengatakan bahwa kegiatan tidak dilakukan pada masa lampau, gunakan ませんでした.",
+              "Perhatikan empat bentuk pada satu kata kerja yang sama: 働きます (bekerja), 働きません (tidak bekerja), 働きました (telah bekerja), dan 働きませんでした (tidak bekerja pada masa lampau)."
+            ],
+            "points": [
+              "毎日勉強します。 = Belajar setiap hari.",
+              "明日は働きません。 = Besok tidak bekerja.",
+              "昨日働きました。 = Kemarin bekerja.",
+              "昨日は勉強しませんでした。 = Kemarin tidak belajar."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap ます selalu berarti kegiatan sedang berlangsung saat ini. Bentuk ini juga digunakan untuk kebiasaan dan rencana masa depan.",
+          "Jangan memakai ました untuk kejadian yang belum terjadi. Untuk rencana besok, gunakan bentuk nonlampau seperti 働きます.",
+          "Jangan tertukar antara ません dan ませんでした. Yang pertama negatif nonlampau, yang kedua negatif lampau.",
+          "Jangan menambahkan です setelah ます, ません, ました, atau ませんでした. Akhiran tersebut sudah membentuk predikat sopan."
         ]
       }
     ],
@@ -2730,7 +2935,40 @@
         "imageQuery": "next",
         "imageUrl": "https://loremflickr.com/400/300/next"
       }
-    ]
+    ],
+    "learningIntro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar menyebutkan waktu dan menjelaskan kapan kegiatan berlangsung. Kamu akan mengenali cara membaca jam dan menit, menyebutkan nama hari, serta menjelaskan jadwal suatu tempat atau kegiatan.",
+        "Bahasa Jepang menggunakan penanda khusus untuk jam dan menit. 時（じ）menandai jam, sedangkan 分（ふん／ぷん）menandai menit. Saat menyebut waktu, kamu juga perlu membedakan 午前（ごぜん）untuk waktu sebelum tengah hari dan 午後（ごご）untuk waktu setelah tengah hari.",
+        "Kamu juga akan belajar partikel に untuk menandai waktu tertentu, serta から dan まで untuk menyebutkan awal dan akhir suatu rentang. Walaupun sama-sama berkaitan dengan waktu, pola untuk menyebut jam operasional dan pola untuk menjelaskan kegiatan memiliki susunan akhir kalimat yang berbeda.",
+        "Di bagian akhir, kamu akan mempelajari empat bentuk sopan kata kerja: bentuk positif, negatif, lampau positif, dan lampau negatif. Perhatikan keterangan waktu agar kamu dapat mengetahui apakah kalimat membicarakan kebiasaan, rencana, atau kejadian yang sudah berlalu."
+      ],
+      "goals": [
+        "Menyebutkan jam dan menit serta menanyakan waktu.",
+        "Mengenali nama hari dan menanyakan hari suatu acara.",
+        "Menjelaskan jam buka atau rentang waktu suatu layanan.",
+        "Menggunakan に untuk menandai waktu tertentu.",
+        "Membedakan rentang jam operasional dan rentang waktu kegiatan.",
+        "Menggunakan ます, ません, ました, dan ませんでした dengan benar."
+      ]
+    },
+    "learningConclusion": {
+      "title": "Rangkuman Bab 4",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar menyebutkan waktu, hari, jadwal, dan kegiatan sehari-hari. Untuk membaca jam, 時 menandai jam dan 分 menandai menit. 午前 dan 午後 membantu menjelaskan apakah waktu berada sebelum atau sesudah tengah hari.",
+        "Untuk menjelaskan kapan sesuatu terjadi, に mengikuti waktu yang spesifik. Untuk menyebut rentang, から menandai awal dan まで menandai akhir. Perhatikan apakah kalimat sedang menjelaskan jam operasional dengan です atau kegiatan yang dilakukan dengan kata kerja.",
+        "Empat akhiran kata kerja juga membantu menunjukkan sikap pembicara terhadap waktu: kebiasaan atau nonlampau positif, nonlampau negatif, lampau positif, dan lampau negatif."
+      ],
+      "keyPoints": [
+        "時（じ）menandai jam, 分（ふん／ぷん）menandai menit, dan 半（はん）berarti setengah jam atau 30 menit.",
+        "午前（ごぜん）menunjukkan waktu sebelum tengah hari; 午後（ごご）menunjukkan waktu setelah tengah hari.",
+        "何曜日（なんようび）digunakan untuk menanyakan hari dalam seminggu.",
+        "から menandai awal rentang, sedangkan まで menandai akhir rentang.",
+        "に menandai waktu tertentu, seperti pukul enam; kata waktu relatif seperti 今日 dan 毎日 biasanya tidak memerlukan に.",
+        "Jam operasional dapat diakhiri です, sedangkan kegiatan menggunakan kata kerja.",
+        "ます, ません, ました, dan ませんでした membedakan bentuk nonlampau/lampau serta positif/negatif."
+      ]
+    }
   },
   {
     "bab": 5,
@@ -2760,6 +2998,40 @@
             "kanji": "<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>土曜日<rt>どようび</rt></ruby>に <ruby>友達<rt>ともだち</rt></ruby>の <ruby>家<rt>いえ</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Setiap hari Sabtu saya pergi ke rumah teman."
           }
+        ],
+        "displayPattern": "Tempat へ 行きます／来ます／帰ります — Menyebutkan tujuan perjalanan",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi partikel へ?",
+            "paragraphs": [
+              "へ diletakkan setelah nama tempat untuk menunjukkan arah atau tujuan perpindahan. Dalam fungsi sebagai partikel, tulisannya tetap へ tetapi dibaca え, bukan he.",
+              "Setelah nama tempat + へ, letakkan kata kerja perpindahan seperti 行きます, 来ます, atau 帰ります. Kata kerjanya berada di akhir kalimat."
+            ],
+            "points": [
+              "学校へ行きます。 = Pergi ke sekolah.",
+              "日本へ来ました。 = Datang ke Jepang.",
+              "家へ帰ります。 = Pulang ke rumah."
+            ]
+          },
+          {
+            "heading": "Apa perbedaan 行きます, 来ます, dan 帰ります?",
+            "paragraphs": [
+              "行きます berarti pergi dari posisi pembicara menuju tempat lain. 来ます berarti datang menuju tempat pembicara atau titik acuan yang sedang dibicarakan. 帰ります berarti pulang atau kembali ke tempat asal, rumah, atau tempat yang dianggap sebagai tempat kembali.",
+              "Pilihan kata kerja bergantung pada sudut pandang. Peristiwa yang sama dapat disebut 来ます oleh orang yang berada di tempat tujuan, tetapi disebut 行きます oleh orang yang berangkat dari tempat lain."
+            ]
+          },
+          {
+            "heading": "Bagaimana menanyakan tujuan?",
+            "paragraphs": [
+              "どこへ行きますか digunakan untuk menanyakan ke mana seseorang pergi. Ganti nama tempat dengan どこ, lalu pertahankan partikel へ dan kata kerja.",
+              "Keterangan waktu dapat diletakkan sebelum tujuan, misalnya 毎日学校へ行きます. Susun informasi tambahan terlebih dahulu, lalu akhiri dengan kata kerja perpindahan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan membaca partikel へ sebagai he. Ketika menunjukkan arah atau tujuan, bacaannya adalah え.",
+          "Jangan menganggap 来ます dan 行きます selalu dapat saling menggantikan. Perhatikan titik acuan atau sudut pandang pembicara.",
+          "Jangan tertukar antara 帰ります dan 行きます. 帰ります menekankan kembali ke tempat asal atau tempat yang dianggap sebagai rumah."
         ]
       },
       {
@@ -2784,6 +3056,40 @@
             "kanji": "タクシーで <ruby>駅<rt>えき</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Saya pergi ke stasiun naik taksi."
           }
+        ],
+        "displayPattern": "Kendaraan／sarana で 行きます／来ます／帰ります — Menyebutkan cara bepergian",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi で pada kalimat perjalanan?",
+            "paragraphs": [
+              "で diletakkan setelah kendaraan atau sarana untuk menjelaskan bagaimana seseorang berpindah tempat. Setelah kendaraan + で, sebutkan tujuan dengan へ, lalu akhiri dengan kata kerja perpindahan.",
+              "Contohnya, バスで会社へ行きます berarti pergi ke kantor dengan bus. Bus adalah sarana yang digunakan, sedangkan kantor adalah tujuan perjalanan."
+            ],
+            "points": [
+              "バスで = dengan bus.",
+              "電車で = dengan kereta.",
+              "タクシーで = dengan taksi."
+            ]
+          },
+          {
+            "heading": "Bagaimana mengatakan berjalan kaki?",
+            "paragraphs": [
+              "Untuk berjalan kaki, ungkapan yang digunakan adalah 歩いて（あるいて）. Bentuk ini berasal dari kata kerja 歩く dan langsung diikuti kata kerja perpindahan.",
+              "Karena 歩いて sudah menyatakan cara berjalan, jangan menambahkan で setelahnya. Contohnya, 歩いて学校へ行きます berarti pergi ke sekolah dengan berjalan kaki."
+            ]
+          },
+          {
+            "heading": "Apa bedanya で dan へ?",
+            "paragraphs": [
+              "で menjawab pertanyaan “menggunakan apa atau dengan cara apa?”, sedangkan へ menjawab “ke mana?”. Keduanya dapat muncul dalam satu kalimat karena tugasnya berbeda.",
+              "Pada 電車で京都へ行きます, 電車で menjelaskan kendaraan yang digunakan dan 京都へ menunjukkan tujuan perjalanan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai へ setelah nama kendaraan untuk menyatakan kendaraan. Gunakan バスで; へ digunakan setelah tempat tujuan.",
+          "Jangan menambahkan で setelah 歩いて. Gunakan 歩いて行きます.",
+          "Jangan tertukar antara kendaraan sebagai sarana dan tempat tujuan; letakkan partikel sesuai fungsi masing-masing."
         ]
       },
       {
@@ -2801,13 +3107,42 @@
             "id": "Saya datang ke Jepang sendirian."
           },
           {
-            "kanji": "家族と大阪へ行きます。",
+            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>と<ruby>大阪<rt>おおさか</rt></ruby>へ<ruby>行</ruby><rt>い</rt></ruby>。",
             "id": "Saya pergi ke Osaka bersama keluarga."
           },
           {
             "kanji": "<ruby>兄<rt>あに</rt></ruby>と <ruby>日本<rt>にほん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Saya pergi ke Jepang bersama kakak laki-laki."
           }
+        ],
+        "displayPattern": "Orang と 行きます／来ます／帰ります — Menyebutkan teman perjalanan",
+        "teachingSections": [
+          {
+            "heading": "Apa arti と pada pola ini?",
+            "paragraphs": [
+              "と diletakkan setelah nama orang atau kelompok yang ikut melakukan kegiatan bersama pembicara. Dalam kalimat perjalanan, maknanya adalah “bersama” atau “dengan”.",
+              "Contohnya, 友達と東京へ行きます berarti pergi ke Tokyo bersama teman. Nama teman disebutkan sebelum と, lalu tujuan dan kata kerja diletakkan setelahnya."
+            ]
+          },
+          {
+            "heading": "Bagaimana mengatakan pergi sendirian?",
+            "paragraphs": [
+              "Jika melakukan perjalanan tanpa teman, gunakan ひとりで atau 一人で. Bentuk ini berarti sendirian dan memakai で, bukan と.",
+              "Contohnya, 一人で日本へ来ました berarti datang ke Jepang sendirian. Tidak ada orang lain yang menyertai perjalanan tersebut."
+            ]
+          },
+          {
+            "heading": "Bedakan と yang berarti “bersama” dan “dan”",
+            "paragraphs": [
+              "と dapat menghubungkan dua kata benda dengan arti “dan”, misalnya パンと水. Pada pola ini, と mengikuti nama orang untuk menunjukkan orang yang menyertai kegiatan.",
+              "Lihat kata-kata di sekitarnya. Jika setelah frasa orang + と muncul kata kerja perjalanan atau kegiatan, maknanya sering kali “bersama orang tersebut”."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai ひとりと untuk menyatakan sendirian. Bentuk yang benar adalah ひとりで.",
+          "Jangan mengartikan setiap と sebagai “dan”. Setelah nama orang pada pola perjalanan, と dapat berarti “bersama”.",
+          "Jangan meletakkan と setelah nama tempat jika maksudnya tujuan. Nama tempat sebagai tujuan memakai へ."
         ]
       },
       {
@@ -2825,13 +3160,47 @@
             "id": "Saya datang ke Jepang pada tanggal 15 Juli."
           },
           {
-            "kanji": "三月十日に京都へ行きます。",
+            "kanji": "<ruby>三月<rt>さんがつ</rt></ruby><ruby>十日<rt>とおか</rt></ruby>に<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行</ruby><rt>い</rt></ruby>。",
             "id": "Saya pergi ke Kyoto pada tanggal 10 Maret."
           },
           {
             "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby>の <ruby>月曜日<rt>げつようび</rt></ruby>に <ruby>東京<rt>とうきょう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Saya pergi ke Tokyo pada hari Senin depan."
           }
+        ],
+        "displayPattern": "Tanggal／waktu spesifik に — Menyebutkan kapan perjalanan dilakukan",
+        "teachingSections": [
+          {
+            "heading": "Kapan に digunakan untuk waktu perjalanan?",
+            "paragraphs": [
+              "に diletakkan setelah tanggal atau waktu yang spesifik untuk menandai kapan perjalanan dilakukan. Contohnya adalah hari tertentu, tanggal tertentu, atau bulan tertentu ketika kegiatan berlangsung.",
+              "Susun keterangan waktu + に, lalu sebutkan teman perjalanan atau tujuan, dan akhiri dengan kata kerja perpindahan."
+            ],
+            "points": [
+              "日曜日に = pada hari Minggu.",
+              "七月十五日に = pada tanggal 15 Juli.",
+              "三月十日に = pada tanggal 10 Maret."
+            ]
+          },
+          {
+            "heading": "Kata waktu mana yang biasanya tidak memakai に?",
+            "paragraphs": [
+              "Kata waktu relatif seperti 明日 (besok), 来週 (minggu depan), 去年 (tahun lalu), dan 毎日 (setiap hari) biasanya tidak memakai に. Kata-kata ini dapat langsung diletakkan sebelum kegiatan.",
+              "Bandingkan 明日日本へ行きます dengan 七月十五日に日本へ行きます. Yang pertama memakai kata waktu relatif, sedangkan yang kedua menyebut tanggal yang jelas."
+            ]
+          },
+          {
+            "heading": "Bagaimana susunan kalimatnya?",
+            "paragraphs": [
+              "Keterangan waktu biasanya diletakkan sebelum tujuan perjalanan. Setelah itu, tujuan diikuti へ dan kata kerja perpindahan.",
+              "Jika kalimat sudah jelas topiknya, subjek tidak harus selalu disebutkan. Pendengar dapat memahami siapa yang pergi dari konteks percakapan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan に secara otomatis setelah 明日, 来週, atau 去年. Kata waktu relatif tersebut biasanya berdiri tanpa に.",
+          "Jangan menghilangkan に setelah tanggal spesifik ketika sedang menyebutkan kapan kegiatan berlangsung.",
+          "Jangan meletakkan に setelah tujuan tempat jika maksudnya menunjukkan arah perjalanan pada pola ini; tempat tujuan menggunakan へ."
         ]
       },
       {
@@ -2856,6 +3225,40 @@
             "kanji": "<ruby>母<rt>はは</rt></ruby>の <ruby>誕生日<rt>たんじょうび</rt></ruby>は <ruby>十二月十日<rt>じゅうにがつとおか</rt></ruby>です。",
             "id": "Ulang tahun ibu saya tanggal 10 Desember."
           }
+        ],
+        "displayPattern": "～月～日です — Menyebutkan tanggal dan ulang tahun",
+        "teachingSections": [
+          {
+            "heading": "Bagaimana menyebutkan bulan?",
+            "paragraphs": [
+              "Untuk menyebutkan bulan, letakkan angka di depan 月（がつ）. Contohnya, 五月 berarti bulan Mei dan 十二月 berarti bulan Desember.",
+              "Ada beberapa bulan yang mempunyai bacaan khusus dan perlu diingat: 四月 dibaca しがつ, 七月 dibaca しちがつ, dan 九月 dibaca くがつ. Jangan membaca semuanya dengan pola angka biasa."
+            ]
+          },
+          {
+            "heading": "Bagaimana menyebutkan tanggal?",
+            "paragraphs": [
+              "Tanggal dibentuk dari angka yang diikuti 日, tetapi banyak tanggal mempunyai bacaan khusus. Contohnya, 一日 dibaca ついたち, 二日 dibaca ふつか, 五日 dibaca いつか, 十日 dibaca とおか, dan 二十日 dibaca はつか.",
+              "Sebagian besar tanggal lain menggunakan angka + にち. Karena itu, bacaan tanggal sebaiknya dipelajari dari daftar, bukan ditebak hanya dari bentuk kanjinya."
+            ],
+            "points": [
+              "五月五日（ごがついつか） = tanggal 5 Mei.",
+              "三月二十日（さんがつはつか） = tanggal 20 Maret.",
+              "何月何日（なんがつなんにち） = tanggal berapa?"
+            ]
+          },
+          {
+            "heading": "Bagaimana menanyakan tanggal ulang tahun?",
+            "paragraphs": [
+              "誕生日（たんじょうび）berarti ulang tahun. Untuk menanyakan tanggal ulang tahun seseorang, gunakan pola nama orang + の + 誕生日 + は + 何月何日ですか.",
+              "Jawab dengan menyebutkan bulan dan tanggal, kemudian akhiri dengan です. Nama orang dapat tidak disebutkan jika sudah jelas dari percakapan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan membaca 四月 sebagai よんがつ. Bacaan yang digunakan adalah しがつ.",
+          "Jangan membaca 七月 sebagai なながつ ketika menyebut bulan. Bacaan bakunya adalah しちがつ.",
+          "Jangan menganggap semua tanggal memakai angka + にち. Tanggal seperti 一日, 二日, 五日, 十日, dan 二十日 mempunyai bacaan khusus."
         ]
       },
       {
@@ -2880,6 +3283,39 @@
             "kanji": "いつ <ruby>家<rt>いえ</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>りますか。",
             "id": "Kapan kamu pulang ke rumah?"
           }
+        ],
+        "displayPattern": "いつ + KKますか／いつですか — Menanyakan waktu",
+        "teachingSections": [
+          {
+            "heading": "Apa arti dan fungsi いつ?",
+            "paragraphs": [
+              "いつ adalah kata tanya yang berarti “kapan”. Gunakan kata ini untuk menanyakan waktu suatu kegiatan, perjalanan, atau acara tanpa harus menyebutkan jam atau tanggal tertentu.",
+              "Letakkan いつ pada bagian kalimat yang menanyakan waktu. Kata kerja atau です tetap berada di akhir sesuai bentuk pertanyaannya."
+            ],
+            "points": [
+              "いつ日本へ行きますか。 = Kapan pergi ke Jepang?",
+              "誕生日はいつですか。 = Kapan ulang tahun?"
+            ]
+          },
+          {
+            "heading": "Mengapa いつ tidak langsung diikuti に?",
+            "paragraphs": [
+              "Dalam pola dasar ini, いつ sudah berfungsi sebagai kata tanya waktu, sehingga tidak perlu diberi に secara langsung. Gunakan いつ行きますか, bukan いつに行きますか.",
+              "Namun, ketika menjawab dengan tanggal atau waktu yang spesifik, に dapat digunakan setelah jawaban tersebut. Misalnya, 日曜日に帰ります berarti pulang pada hari Minggu."
+            ]
+          },
+          {
+            "heading": "Bagaimana menjawab pertanyaan いつ?",
+            "paragraphs": [
+              "Jawaban dapat berupa kata waktu relatif seperti 来週 (minggu depan), 明日 (besok), atau nama hari. Jawaban juga dapat berupa tanggal yang spesifik, seperti 五月五日.",
+              "Pilih bentuk partikel berdasarkan jenis jawaban. Kata waktu relatif biasanya tidak memerlukan に, sedangkan waktu atau tanggal spesifik dapat memakai に jika menandai kapan kegiatan berlangsung."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan に langsung setelah いつ. Gunakan いつ行きますか.",
+          "Jangan mengira jawaban selalu harus berupa jam. いつ dapat dijawab dengan besok, minggu depan, nama hari, atau tanggal.",
+          "Jangan lupa membedakan bentuk pertanyaan いつですか untuk jadwal/acara dan いつ + kata kerja untuk menanyakan waktu tindakan."
         ]
       },
       {
@@ -2904,6 +3340,39 @@
             "kanji": "<ruby>何<rt>なん</rt></ruby>で <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>書<rt>か</rt></ruby>きますか。",
             "id": "Dengan apa kamu menulis bahasa Jepang?"
           }
+        ],
+        "displayPattern": "何で（なんで）／N で — Menanyakan dan menyebutkan sarana",
+        "teachingSections": [
+          {
+            "heading": "Apa yang ditanyakan oleh 何で?",
+            "paragraphs": [
+              "Dalam konteks perjalanan pada bab ini, 何で（なんで）menanyakan kendaraan atau sarana yang digunakan. Pertanyaan ini meminta jawaban seperti bus, kereta, taksi, sepeda, atau berjalan kaki.",
+              "何で ditempatkan sebelum bagian kegiatan, lalu pertanyaan diakhiri dengan kata kerja bentuk ますか. Dalam konteks lain, なんで juga dapat berarti “mengapa”, sehingga maksudnya perlu dilihat dari kalimat dan percakapan."
+            ]
+          },
+          {
+            "heading": "Bagaimana menjawab dengan で?",
+            "paragraphs": [
+              "Untuk menjawab, sebutkan kendaraan atau sarana, kemudian tambahkan で sebelum kata kerja. Misalnya, バスで行きます berarti pergi dengan bus dan 自転車で来ます berarti datang dengan sepeda.",
+              "Partikel で menempel setelah nama sarana, bukan setelah nama tujuan. Tujuan tetap menggunakan へ jika ingin disebutkan."
+            ],
+            "points": [
+              "バスで行きます。 = Pergi dengan bus.",
+              "自転車で来ます。 = Datang dengan sepeda."
+            ]
+          },
+          {
+            "heading": "Bagaimana mengatakan berjalan kaki?",
+            "paragraphs": [
+              "Untuk berjalan kaki, gunakan 歩いて（あるいて）. Bentuk ini berasal dari kata kerja 歩く dan langsung mengikuti kata kerja perpindahan.",
+              "Contohnya, 歩いて帰ります berarti pulang dengan berjalan kaki. Jangan mengatakan 歩いてで帰ります karena で tidak ditambahkan setelah bentuk 歩いて."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan 何で sebagai “mengapa” secara otomatis pada pertanyaan tentang kendaraan. Perhatikan bahwa jawaban kendaraan menunjukkan makna “dengan apa”.",
+          "Jangan menambahkan で setelah tujuan perjalanan. Partikel で mengikuti kendaraan atau sarana.",
+          "Jangan memakai で setelah 歩いて. Gunakan 歩いて行きます atau 歩いて帰ります."
         ]
       },
       {
@@ -2928,6 +3397,40 @@
             "kanji": "だれと <ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ますか。",
             "id": "Dengan siapa kamu menonton film?"
           }
+        ],
+        "displayPattern": "だれと／Orang と KKます — Menanyakan teman kegiatan",
+        "teachingSections": [
+          {
+            "heading": "Bagaimana menanyakan “dengan siapa”?",
+            "paragraphs": [
+              "だれ berarti “siapa”. Ketika diikuti と, bentuk だれと digunakan untuk menanyakan orang yang menemani atau ikut melakukan suatu kegiatan.",
+              "Letakkan だれと sebelum kata kerja. Misalnya, だれと東京へ行きますか menanyakan dengan siapa seseorang pergi ke Tokyo."
+            ]
+          },
+          {
+            "heading": "Bagaimana menjawabnya?",
+            "paragraphs": [
+              "Sebutkan nama orang atau kelompok yang menemani kegiatan, lalu tambahkan と sebelum kata kerja. Contohnya, 友達と行きます berarti pergi bersama teman dan 家族と食べます berarti makan bersama keluarga.",
+              "Jika kegiatan dilakukan tanpa teman, gunakan ひとりで atau 一人で. Bentuk ini berarti sendirian dan memakai で, bukan と."
+            ],
+            "points": [
+              "友達と行きます。 = Pergi bersama teman.",
+              "家族と食べます。 = Makan bersama keluarga.",
+              "一人で行きます。 = Pergi sendirian."
+            ]
+          },
+          {
+            "heading": "Bedakan と yang berarti “bersama” dan “dan”",
+            "paragraphs": [
+              "と juga dapat dipakai untuk menghubungkan dua kata benda dengan arti “dan”, misalnya 友達と家族 jika ingin menyebut teman dan keluarga. Pada pola ini, と mengikuti orang yang menemani suatu kegiatan.",
+              "Perhatikan bagian setelah と. Jika sesudahnya terdapat kata kerja kegiatan atau perjalanan, と sering menunjukkan teman yang ikut melakukan kegiatan tersebut."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai ひとりと untuk menyatakan sendirian. Gunakan 一人で.",
+          "Jangan menaruh と setelah kata kerja untuk menyatakan teman kegiatan. Letakkan と setelah nama orang yang menyertai.",
+          "Jangan menganggap と selalu berarti “dan”. Pada pola だれと, artinya adalah “bersama siapa”."
         ]
       }
     ],
@@ -3220,7 +3723,40 @@
         "imageQuery": "who",
         "imageUrl": "https://loremflickr.com/400/300/who"
       }
-    ]
+    ],
+    "learningIntro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar menceritakan perjalanan: ke mana seseorang pergi, kendaraan apa yang digunakan, bersama siapa ia pergi, dan kapan perjalanan itu dilakukan. Kamu juga akan belajar menyebutkan tanggal ulang tahun dan menanyakan waktu suatu kegiatan.",
+        "Partikel へ menunjukkan arah atau tujuan perpindahan. Partikel で dapat menunjukkan kendaraan atau sarana yang digunakan, sedangkan と dapat menunjukkan orang yang menyertai kegiatan. Walaupun semuanya muncul dalam kalimat perjalanan, setiap partikel memiliki fungsi yang berbeda.",
+        "Kamu juga akan mengenali berbagai cara menyebutkan tanggal. Nama bulan memakai 月（がつ）, sedangkan tanggal memakai 日（にち）dengan sejumlah bacaan khusus yang perlu dihafal. Kata tanya いつ digunakan untuk menanyakan kapan suatu kegiatan dilakukan.",
+        "Di bagian akhir, kamu akan belajar menanyakan sarana dengan 何で（なんで）dan menanyakan teman kegiatan dengan だれと. Perhatikan konteks ketika memilih kata tanya, serta bedakan ungkapan pergi bersama orang lain dengan ungkapan pergi sendirian."
+      ],
+      "goals": [
+        "Menyebutkan tujuan dengan へ bersama 行きます, 来ます, dan 帰ります.",
+        "Menyebutkan kendaraan atau sarana dengan で.",
+        "Menyebutkan orang yang menemani kegiatan dengan と.",
+        "Menggunakan に untuk tanggal atau waktu yang spesifik.",
+        "Menyebutkan dan menanyakan tanggal ulang tahun.",
+        "Menanyakan waktu kegiatan dengan いつ.",
+        "Menanyakan sarana dengan 何で dan teman kegiatan dengan だれと."
+      ]
+    },
+    "learningConclusion": {
+      "title": "Rangkuman Bab 5",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar menceritakan tujuan perjalanan, sarana yang digunakan, teman perjalanan, serta waktu dan tanggal kegiatan. Urutan umum kalimat perjalanan adalah informasi waktu atau teman, tujuan, lalu kata kerja di akhir kalimat.",
+        "Ingat bahwa setiap partikel memiliki tugasnya sendiri: へ menunjukkan tujuan, で menunjukkan kendaraan atau sarana, と menunjukkan orang yang menyertai, dan に menandai waktu tertentu. Kata tanya いつ, 何で, dan だれと membantu menanyakan bagian yang belum diketahui."
+      ],
+      "keyPoints": [
+        "へ mengikuti nama tempat untuk menunjukkan arah atau tujuan; sebagai partikel, へ dibaca え.",
+        "行きます berarti pergi, 来ます berarti datang, dan 帰ります berarti pulang atau kembali.",
+        "Kendaraan atau sarana diikuti で; untuk berjalan kaki gunakan 歩いて.",
+        "Orang yang menyertai kegiatan diikuti と; untuk sendirian gunakan ひとりで.",
+        "Tanggal dan waktu spesifik dapat memakai に, sedangkan kata waktu relatif seperti 明日 atau 来週 biasanya tidak.",
+        "Tanggal ulang tahun dijawab dengan bulan + 月 dan tanggal + 日; beberapa tanggal memiliki bacaan khusus.",
+        "いつ menanyakan kapan, 何で menanyakan sarana dalam konteks perjalanan, dan だれと menanyakan teman kegiatan."
+      ]
+    }
   },
   {
     "bab": 6,
@@ -3247,9 +3783,43 @@
             "id": "Saya menonton film."
           },
           {
-            "kanji": "<ruby>休<rt>やす</rt></ruby>みの日に <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みます。",
+            "kanji": "<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>に <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みます。",
             "id": "Pada hari libur saya membaca buku."
           }
+        ],
+        "displayPattern": "KB を KKます — Menyebutkan objek tindakan",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi partikel を?",
+            "paragraphs": [
+              "を mengikuti benda atau hal yang langsung dikenai tindakan. Bagian ini disebut objek. Setelah objek + を, letakkan kata kerja yang menjelaskan tindakan terhadap objek tersebut.",
+              "Contohnya, パンを食べます berarti makan roti. パン adalah benda yang dimakan, sehingga を diletakkan setelah パン dan sebelum 食べます."
+            ],
+            "points": [
+              "本を読みます。 = Membaca buku.",
+              "映画を見ます。 = Menonton film.",
+              "朝ごはんを食べます。 = Makan sarapan."
+            ]
+          },
+          {
+            "heading": "Bagaimana menanyakan objek yang belum diketahui?",
+            "paragraphs": [
+              "Gunakan 何をしますか untuk menanyakan apa yang dilakukan. 何（なに）menggantikan nama benda atau kegiatan yang menjadi objek, sementara を tetap berada setelahnya.",
+              "Contohnya, 日曜日、何をしますか berarti “Hari Minggu, kamu melakukan apa?”. Jawaban menyebutkan kegiatan atau objek yang dilakukan."
+            ]
+          },
+          {
+            "heading": "Mengapa を dibaca お?",
+            "paragraphs": [
+              "Dalam penulisan, partikel objek ini menggunakan hiragana を. Ketika berfungsi sebagai partikel, bacaannya adalah お.",
+              "Jangan tertukar dengan お yang memang merupakan hiragana biasa di dalam kata lain. Pada pola ini, を selalu mengikuti objek sebelum kata kerja."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan meletakkan を setelah kata kerja. Partikel ini mengikuti objek dan muncul sebelum kata kerja.",
+          "Jangan tertukar antara を dan は. を menandai objek tindakan, sedangkan は menandai topik pembicaraan.",
+          "Jangan membaca partikel を sebagai wo dalam pelafalan modern standar. Sebagai partikel, bacaannya adalah お."
         ]
       },
       {
@@ -3278,6 +3848,40 @@
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>、サッカーを しました。",
             "id": "Kemarin saya bermain sepak bola."
           }
+        ],
+        "displayPattern": "KB kegiatan を します — Menyebutkan kegiatan dengan kata benda",
+        "teachingSections": [
+          {
+            "heading": "Mengapa kata benda bisa diikuti します?",
+            "paragraphs": [
+              "します berarti melakukan. Jika sebuah kata benda menyatakan kegiatan atau aktivitas, kata benda itu dapat diikuti をします untuk menyebutkan kegiatan tersebut.",
+              "Contohnya, サッカーをします berarti bermain sepak bola, テニスをします berarti bermain tenis, dan 仕事をします berarti melakukan pekerjaan atau bekerja."
+            ],
+            "points": [
+              "サッカーをします。 = Bermain sepak bola.",
+              "パーティーをします。 = Mengadakan pesta.",
+              "仕事をします。 = Melakukan pekerjaan."
+            ]
+          },
+          {
+            "heading": "Bagaimana menyebutkan siapa yang ikut?",
+            "paragraphs": [
+              "Jika kegiatan dilakukan bersama seseorang, letakkan nama orang + と sebelum kata benda kegiatan. Setelah kata benda kegiatan, gunakan をします.",
+              "Contohnya, 友達とテニスをします berarti bermain tenis bersama teman. 友達と menyebutkan orang yang menyertai, sedangkan テニスを menyebutkan kegiatan yang dilakukan."
+            ]
+          },
+          {
+            "heading": "Jangan samakan semua kata benda dengan kata kerja します",
+            "paragraphs": [
+              "Pola ini digunakan untuk kata benda yang dapat menyatakan aktivitas. Namun, ada juga kata kerja majemuk yang langsung memakai します, seperti 勉強します. Bentuk 勉強します sangat umum; bentuk 勉強をします juga dapat digunakan dalam konteks yang sesuai.",
+              "Terjemahan bahasa Indonesia tidak selalu berupa “melakukan”. Misalnya, サッカーをします lebih alami diterjemahkan “bermain sepak bola”, sedangkan パーティーをします berarti “mengadakan pesta”."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menghilangkan を pada pola kegiatan yang memang memakai kata benda + をします.",
+          "Jangan menerjemahkan semua pola secara kaku menjadi “melakukan”. Pilih kata kerja bahasa Indonesia yang alami sesuai jenis kegiatannya.",
+          "Jangan menganggap setiap kata benda dapat langsung diikuti をします. Pastikan kata benda tersebut menyatakan kegiatan atau aktivitas yang cocok."
         ]
       },
       {
@@ -3295,13 +3899,47 @@
             "id": "Saya menyantap hidangan siang di kantin."
           },
           {
-            "kanji": "公園で友達とサッカーをします。",
+            "kanji": "<ruby>公園<rt>こうえん</rt></ruby>で<ruby>友達<rt>ともだち</rt></ruby>とサッカーをします。",
             "id": "Saya bermain sepak bola bersama teman di taman."
           },
           {
             "kanji": "<ruby>学校<rt>がっこう</rt></ruby>で <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>します。",
             "id": "Saya belajar bahasa Jepang di sekolah."
           }
+        ],
+        "displayPattern": "Tempat で KKます — Menyebutkan tempat berlangsungnya kegiatan",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi で pada pola tempat kegiatan?",
+            "paragraphs": [
+              "で mengikuti nama tempat untuk menunjukkan lokasi berlangsungnya sebuah aktivitas. Setelah tempat + で, sebutkan kegiatan yang dilakukan di lokasi tersebut.",
+              "Contohnya, 図書館で勉強します berarti belajar di perpustakaan. Perpustakaan adalah tempat kegiatan belajar berlangsung."
+            ],
+            "points": [
+              "学校で日本語を勉強します。 = Belajar bahasa Jepang di sekolah.",
+              "食堂で昼ごはんを食べます。 = Makan siang di kantin.",
+              "公園でサッカーをします。 = Bermain sepak bola di taman."
+            ]
+          },
+          {
+            "heading": "Mengapa tidak menggunakan に?",
+            "paragraphs": [
+              "Pada pola ini, yang dibicarakan adalah kegiatan aktif yang dilakukan di suatu tempat, sehingga partikel yang dipakai adalah で. Misalnya, 勉強します (belajar), 食べます (makan), dan 見ます (menonton) dapat menunjukkan aktivitas yang berlangsung di lokasi tersebut.",
+              "に digunakan pada pola lain, misalnya untuk menunjukkan tempat keberadaan seseorang atau benda bersama います dan あります. Perbedaan utamanya: で menunjukkan tempat aktivitas, sedangkan に dapat menunjukkan tempat sesuatu berada."
+            ]
+          },
+          {
+            "heading": "Bisakah beberapa informasi digabung?",
+            "paragraphs": [
+              "Bisa. Dalam satu kalimat, kamu dapat menyebutkan waktu, teman kegiatan, tempat, objek, dan kata kerja. Setiap bagian memakai partikel yang sesuai dengan fungsinya.",
+              "Misalnya, 日曜日に友達と公園でサッカーをします menggabungkan waktu, teman, tempat kegiatan, objek kegiatan, dan kata kerja."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai に untuk menggantikan で ketika menjelaskan tempat berlangsungnya aktivitas seperti belajar atau makan.",
+          "Jangan tertukar antara tempat kegiatan dan tempat keberadaan. Aktivitas memakai で; keberadaan dengan います／あります memakai に.",
+          "Jangan meletakkan で setelah objek kegiatan. Partikel objek tetap を, sedangkan で mengikuti nama tempat."
         ]
       },
       {
@@ -3319,13 +3957,46 @@
             "id": "Maukah kamu bermain tenis pada hari Sabtu?"
           },
           {
-            "kanji": "いっしょに公園へ行きませんか。",
+            "kanji": "いっしょに<ruby>公園<rt>こうえん</rt></ruby>へ<ruby>行</ruby><rt>い</rt>ませんか</ruby>。",
             "id": "Maukah kamu pergi ke taman bersama?"
           },
           {
             "kanji": "いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べませんか。",
             "id": "Maukah kamu makan siang bersama?"
           }
+        ],
+        "displayPattern": "KKませんか — Mengajak dengan lebih halus",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi ませんか dalam percakapan?",
+            "paragraphs": [
+              "ませんか digunakan untuk mengajak atau mengundang lawan bicara melakukan suatu kegiatan. Walaupun bentuknya terlihat seperti pertanyaan negatif, fungsinya dalam konteks ini bukan bertanya apakah seseorang tidak melakukan sesuatu.",
+              "Dalam bahasa Indonesia, bentuk ini dapat diterjemahkan “Maukah ...?” atau “Bagaimana kalau ...?”. Bentuk tersebut memberi ruang kepada lawan bicara untuk menerima atau menolak ajakan."
+            ],
+            "points": [
+              "映画を見ませんか。 = Maukah menonton film?",
+              "いっしょに行きませんか。 = Maukah pergi bersama?"
+            ]
+          },
+          {
+            "heading": "Bagaimana membentuknya?",
+            "paragraphs": [
+              "Ambil bentuk sopan kata kerja yang berakhiran ます, lalu ubah menjadi ませんか. Misalnya, 見ます menjadi 見ませんか dan 行きます menjadi 行きませんか.",
+              "Keterangan waktu, tempat, dan kegiatan lain dapat ditambahkan sebelum kata kerja. Bentuk ませんか tetap berada di bagian akhir sebagai penanda ajakan berbentuk pertanyaan."
+            ]
+          },
+          {
+            "heading": "Bagaimana menanggapi ajakan?",
+            "paragraphs": [
+              "Jika menerima, kamu dapat menyatakan persetujuan dengan ungkapan seperti ええ、いいですね (Ya, bagus juga). Jika tidak dapat ikut, jawab dengan sopan dan berikan alasan bila diperlukan.",
+              "Ingat bahwa tujuan utama bentuk ini adalah mengajak lawan bicara, bukan menyampaikan penolakan terhadap tindakan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan ませんか sebagai larangan atau pernyataan “tidak”. Pada konteks ajakan, bentuk ini berarti mengundang lawan bicara.",
+          "Jangan lupa か di akhir. Bentuk ajakan ini disampaikan sebagai pertanyaan.",
+          "Jangan mengubah kata kerja secara acak. 見ます menjadi 見ませんか, sedangkan 行きます menjadi 行きませんか."
         ]
       },
       {
@@ -3343,13 +4014,46 @@
             "id": "Ayo menyantap hidangan siang bersama."
           },
           {
-            "kanji": "ここで少し休みましょう。",
+            "kanji": "ここで<ruby>少</ruby><rt>すこ</rt>し</ruby><ruby>休</ruby><rt>やす</rt>みましょう</ruby>。",
             "id": "Ayo istirahat sebentar di sini."
           },
           {
             "kanji": "いっしょに <ruby>図書館<rt>としょかん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きましょう。",
             "id": "Ayo pergi ke perpustakaan bersama-sama."
           }
+        ],
+        "displayPattern": "KKましょう — Mengajak atau mengusulkan kegiatan",
+        "teachingSections": [
+          {
+            "heading": "Apa arti ましょう?",
+            "paragraphs": [
+              "ましょう digunakan untuk mengajak atau mengusulkan agar suatu kegiatan dilakukan bersama. Dalam bahasa Indonesia, bentuk ini sering diterjemahkan “Mari ...” atau “Ayo ...”.",
+              "Bentuk ini terdengar lebih langsung sebagai usulan dibandingkan ませんか yang memberi undangan dalam bentuk pertanyaan. Gunakan sesuai situasi dan hubungan dengan lawan bicara."
+            ],
+            "points": [
+              "休みましょう。 = Mari istirahat.",
+              "いっしょに食べましょう。 = Ayo makan bersama."
+            ]
+          },
+          {
+            "heading": "Bagaimana membentuk ましょう?",
+            "paragraphs": [
+              "Ubah akhiran ます pada kata kerja sopan menjadi ましょう. Contohnya, 食べます menjadi 食べましょう, 行きます menjadi 行きましょう, dan 休みます menjadi 休みましょう.",
+              "Kata kerja hasil perubahan tetap berada di akhir kalimat. Keterangan seperti tempat, waktu, atau kegiatan lain dapat diletakkan sebelumnya."
+            ]
+          },
+          {
+            "heading": "Kapan memakai ましょう?",
+            "paragraphs": [
+              "Gunakan ましょう ketika pembicara mengusulkan kegiatan bersama atau mengajak kelompok memulai suatu aktivitas. Bentuk ini juga dapat dipakai ketika pembicara dan lawan bicara sudah sepakat melakukan kegiatan tersebut.",
+              "Pilih ませんか jika ingin menyampaikan undangan dengan bentuk pertanyaan yang lebih halus. Pilih ましょう jika ingin mengusulkan “mari kita lakukan” secara lebih langsung."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mempertahankan akhiran ます sekaligus menambahkan ましょう. 食べます berubah menjadi 食べましょう, bukan 食べますましょう.",
+          "Jangan menganggap ましょう sama persis dengan ませんか. Keduanya sama-sama dapat mengajak, tetapi nuansa penyampaiannya berbeda.",
+          "Jangan menambahkan か setelah ましょう jika maksudnya adalah ajakan biasa, bukan pertanyaan lain."
         ]
       },
       {
@@ -3374,6 +4078,39 @@
             "kanji": "<ruby>晩<rt>ばん</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べます。それから、<ruby>宿題<rt>しゅくだい</rt></ruby>を します。",
             "id": "Saya makan malam. Setelah itu, saya mengerjakan PR."
           }
+        ],
+        "displayPattern": "それから — Mengurutkan kegiatan",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi それから?",
+            "paragraphs": [
+              "それから berarti “setelah itu” atau “kemudian”. Gunakan kata ini untuk menghubungkan kegiatan pertama dengan kegiatan berikutnya yang dilakukan setelahnya.",
+              "Biasanya kegiatan pertama disampaikan sebagai satu kalimat terlebih dahulu. Setelah itu, それから diletakkan di awal bagian berikutnya, lalu kegiatan kedua disebutkan."
+            ],
+            "points": [
+              "朝ごはんを食べます。それから、学校へ行きます。 = Sarapan. Setelah itu, pergi ke sekolah.",
+              "勉強します。それから、うちへ帰ります。 = Belajar. Setelah itu, pulang."
+            ]
+          },
+          {
+            "heading": "Apakah それから mengubah bentuk kata kerja?",
+            "paragraphs": [
+              "Tidak. それから adalah kata penghubung, bukan akhiran kata kerja atau partikel. Bentuk kata kerja pada setiap kegiatan tetap mengikuti waktu dan tingkat kesopanan yang ingin digunakan.",
+              "Kegiatan pertama dan kedua masing-masing dapat memakai bentuk ます atau bentuk lain yang sudah dipelajari. それから hanya menunjukkan urutan di antara kedua kegiatan."
+            ]
+          },
+          {
+            "heading": "Apa bedanya dengan sekadar menambahkan informasi?",
+            "paragraphs": [
+              "それから menekankan bahwa kegiatan kedua berlangsung setelah kegiatan pertama. Karena itu, kata ini sangat berguna ketika menceritakan rutinitas atau urutan kegiatan sehari-hari.",
+              "Jika hanya ingin menambahkan informasi tanpa menekankan urutan waktu, penghubung lain dapat digunakan sesuai materi yang sudah dipelajari. Untuk bab ini, fokuskan それから pada arti “setelah itu”."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menempatkan それから di tengah kata kerja. Gunakan sebagai penghubung sebelum kegiatan berikutnya.",
+          "Jangan menganggap それから sebagai akhiran yang mengubah bentuk kata kerja. Kata kerja tetap memakai bentuk yang sesuai.",
+          "Jangan memakai それから untuk menyatakan dua kegiatan yang berlangsung bersamaan jika maksudnya adalah urutan “setelah itu”."
         ]
       },
       {
@@ -3402,6 +4139,40 @@
             "kanji": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>には <ruby>何<rt>なに</rt></ruby>も ありません。",
             "id": "Di dalam kulkas tidak ada apa-apa."
           }
+        ],
+        "displayPattern": "Kata tanya + も + predikat negatif — Menyatakan penyangkalan menyeluruh",
+        "teachingSections": [
+          {
+            "heading": "Mengapa kata tanya dapat diikuti も?",
+            "paragraphs": [
+              "Kata tanya seperti 何, どこ, dan だれ dapat diikuti も untuk membentuk ungkapan yang mencakup seluruh kemungkinan. Jika bentuk ini diikuti predikat negatif, maknanya menjadi “tidak ... apa pun”, “tidak ke mana pun”, atau “tidak seorang pun”.",
+              "Perhatikan bahwa makna menyeluruh ini muncul bersama predikat negatif. Tanpa bentuk negatif, maksud kalimatnya dapat berubah."
+            ],
+            "points": [
+              "何も食べません = tidak makan apa pun.",
+              "どこへも行きません = tidak pergi ke mana pun.",
+              "だれも来ません = tidak seorang pun datang."
+            ]
+          },
+          {
+            "heading": "Bagaimana memilih bentuk sesuai kata tanya?",
+            "paragraphs": [
+              "何も dipakai untuk menyatakan tidak melakukan atau tidak memiliki sesuatu, misalnya 何も食べませんでした (tidak makan apa pun). どこへも dipakai bersama kata kerja perpindahan negatif, misalnya どこへも行きませんでした (tidak pergi ke mana pun).",
+              "だれも dapat dipakai dengan predikat negatif untuk menyatakan tidak ada seorang pun yang melakukan sesuatu. Dalam kalimat keberadaan, bentuk seperti だれもいません berarti tidak ada seorang pun."
+            ]
+          },
+          {
+            "heading": "Hubungannya dengan あります dan います",
+            "paragraphs": [
+              "Ungkapan seperti 何もありません dan だれもいません menggunakan kata kerja keberadaan. Pola keberadaan あります／います akan dipelajari lebih lengkap pada bab berikutnya, jadi pada bagian ini fokuskan perhatian pada hubungan kata tanya + も dengan predikat negatif.",
+              "Yang terpenting, jangan menghilangkan bentuk negatifnya. Pola ini bukan hanya menambahkan も setelah kata tanya; predikat negatiflah yang membuat maknanya menjadi penyangkalan menyeluruh."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai predikat positif jika maksudnya “tidak apa pun” atau “tidak seorang pun”. Bentuk ini membutuhkan predikat negatif.",
+          "Jangan menukar 何も dan どこへも. 何も berkaitan dengan sesuatu/apa pun, sedangkan どこへも berkaitan dengan arah atau tujuan perpindahan.",
+          "Jangan lupa bahwa だれもいません menggunakan kata kerja keberadaan います, bukan kata kerja tindakan."
         ]
       }
     ],
@@ -3678,7 +4449,41 @@
         "imageQuery": "later",
         "imageUrl": "https://loremflickr.com/400/300/later"
       }
-    ]
+    ],
+    "learningIntro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar membicarakan kegiatan sehari-hari: apa yang dilakukan, benda apa yang dikenai tindakan, dan di mana kegiatan itu berlangsung. Kamu juga akan berlatih mengajak orang lain melakukan sesuatu serta menyusun beberapa kegiatan secara berurutan.",
+        "Partikel を menandai objek langsung, yaitu benda atau hal yang dikenai tindakan. Partikel で pada bab ini menunjukkan tempat berlangsungnya kegiatan. Keduanya memiliki fungsi berbeda, sehingga penting untuk melihat bagian mana yang ditandai oleh setiap partikel.",
+        "Selain kata kerja yang langsung menyatakan tindakan, bahasa Jepang juga dapat memakai kata benda kegiatan yang diikuti します. Contohnya adalah サッカーをします (bermain sepak bola) atau 仕事をします (melakukan pekerjaan).",
+        "Di bagian akhir, kamu akan mempelajari bentuk ajakan ませんか dan ましょう, penghubung それから, serta ungkapan penyangkalan menyeluruh dengan kata tanya + も + predikat negatif. Perhatikan bentuk kalimatnya karena beberapa ungkapan hanya benar jika diikuti predikat negatif."
+      ],
+      "goals": [
+        "Menandai objek langsung dengan を.",
+        "Menggunakan kata benda kegiatan bersama をします.",
+        "Menyebutkan tempat berlangsungnya kegiatan dengan で.",
+        "Mengajak orang lain secara halus menggunakan ませんか.",
+        "Mengusulkan kegiatan bersama menggunakan ましょう.",
+        "Mengurutkan kegiatan menggunakan それから.",
+        "Memahami ungkapan kata tanya + も bersama predikat negatif."
+      ]
+    },
+    "learningConclusion": {
+      "title": "Rangkuman Bab 6",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar menyebutkan objek suatu tindakan, kegiatan yang dilakukan, dan tempat berlangsungnya kegiatan. を mengikuti objek langsung, sedangkan で mengikuti tempat terjadinya aktivitas.",
+        "Kamu juga belajar mengajak orang lain dengan dua bentuk yang berbeda: ませんか untuk undangan yang lebih halus dan ましょう untuk ajakan atau usulan yang lebih langsung. それから menghubungkan kegiatan pertama dengan kegiatan berikutnya.",
+        "Kata tanya + も dapat membentuk makna penyangkalan menyeluruh ketika diikuti predikat negatif. Perhatikan bentuk negatifnya agar kalimat seperti “tidak melakukan apa pun” atau “tidak pergi ke mana pun” tersampaikan dengan benar."
+      ],
+      "keyPoints": [
+        "を mengikuti objek langsung dan dibaca お sebagai partikel.",
+        "Kata benda yang menyatakan kegiatan dapat diikuti をします.",
+        "で menunjukkan tempat suatu aktivitas berlangsung; jangan tertukar dengan に pada pola keberadaan.",
+        "ませんか digunakan untuk mengajak atau mengundang secara lebih halus.",
+        "ましょう digunakan untuk mengusulkan atau mengajak melakukan kegiatan bersama.",
+        "それから menghubungkan dua kegiatan secara berurutan.",
+        "何も, どこへも, dan だれも bersama predikat negatif dapat menyatakan penyangkalan menyeluruh."
+      ]
+    }
   },
   {
     "bab": 7,
