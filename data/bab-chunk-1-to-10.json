@@ -3,17 +3,17 @@
     "bab": 1,
     "level": "N5",
     "title": "Perkenalan dan Identitas",
-    "tips": "Urutan materi mengikuti pelajaran: pernyataan → penyangkalan → pertanyaan → の untuk afiliasi → も → umur. <br><b>Partikel:</b> は dibaca wa sebagai penanda topik; も berarti “juga”; の menghubungkan dua kata benda. <br><b>Umur:</b> 1歳 = いっさい, 8歳 = はっさい, 10歳 = じゅっさい／じっさい, 20歳 = はたち. Untuk bertanya sopan gunakan おいくつですか.",
+    "tips": "Alur belajar: mulai dari pernyataan, lalu bentuk negatif dan pertanyaan. Setelah itu, pelajari の untuk afiliasi, も untuk menyatakan “juga”, dan cara menyebutkan atau menanyakan umur.",
     "grammar": [
       {
-        "pattern": "N1 は N2 です — Menyatakan identitas atau profesi",
-        "formula": "[Topik/orang] + は + [identitas, profesi, negara, atau status] + です。<br>Contoh susunan: わたし + は + 学生 + です。",
+        "pattern": "KB1 は KB2 です — Menyatakan identitas atau profesi",
+        "formula": "[Topik (KB1)] + は + [identitas atau keterangan (KB2)] + です。",
         "meaning": "N1 adalah N2",
-        "explanation": "Pola dasar untuk memperkenalkan atau menjelaskan identitas seseorang. N1 adalah hal yang sedang dibicarakan (topik), sedangkan N2 adalah informasi tentang topik tersebut. は ditulis は tetapi dibaca wa ketika berfungsi sebagai partikel topik. です membuat pernyataan terdengar sopan; です bukan kata kerja “adalah” yang harus diterjemahkan secara harfiah dalam setiap kalimat.",
+        "explanation": "Pola ini digunakan untuk menyampaikan informasi tentang seseorang atau sesuatu. KB1 adalah topik yang sedang dibicarakan, sedangkan KB2 berisi informasi tentang topik itu. は menandai topik, dan です menutup pernyataan dalam bentuk sopan.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>学生<rt>がくせい</rt></ruby>です。",
-            "id": "Saya pelajar."
+            "id": "Saya adalah pelajar."
           },
           {
             "kanji": "ミラーさんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
@@ -27,13 +27,52 @@
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>医者<rt>いしゃ</rt></ruby>です。",
             "id": "Tanaka adalah dokter."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi pola ini?",
+            "paragraphs": [
+              "Pola ini dipakai ketika kamu ingin memberi tahu siapa seseorang atau menjelaskan identitasnya. Informasinya bisa berupa pekerjaan, status sebagai pelajar, kebangsaan, atau peran seseorang.",
+              "Dalam bahasa Indonesia, kita sering memakai kata “adalah” untuk menghubungkan orang dengan identitasnya. Karena itu, 私は学生です dapat diterjemahkan menjadi “Saya adalah pelajar.” Namun, bahasa Jepang tidak memakai satu kata terpisah yang selalu berarti “adalah” pada pola ini."
+            ]
+          },
+          {
+            "heading": "Memahami setiap bagian",
+            "points": [
+              "KB1 (kata benda pertama) adalah orang atau hal yang sedang dibicarakan. Contohnya 私（わたし） = saya atau ミラーさん = Miller.",
+              "は adalah partikel penanda topik. Bentuk tulisnya は, tetapi dibaca wa ketika berfungsi sebagai partikel. Partikel ini memberi tahu pendengar bahwa sekarang kita sedang membicarakan hal tersebut.",
+              "KB2 (kata benda kedua) berisi informasi tentang KB1, misalnya 学生（がくせい） = pelajar, 先生（せんせい） = guru, atau 会社員（かいしゃいん） = karyawan perusahaan.",
+              "です mengakhiri pernyataan nominal dengan sopan. Fungsinya bukan menerjemahkan kata “adalah” secara harfiah, melainkan membuat kalimat terdengar sopan."
+            ]
+          },
+          {
+            "heading": "Mengapa terjemahannya bisa memakai kata “adalah”?",
+            "paragraphs": [
+              "Perhatikan 私は学生です. Bagian 私は menunjukkan bahwa topik pembicaraannya adalah “saya”, sedangkan 学生です memberi informasi bahwa orang tersebut adalah pelajar. Saat diterjemahkan ke bahasa Indonesia, kata “adalah” dapat ditambahkan agar hubungan kedua bagian terdengar alami.",
+              "Jadi, jangan menghafal は sebagai kata yang selalu berarti “adalah”. Fungsi utamanya adalah menandai topik. Makna terjemahan akhirnya mengikuti hubungan bagian-bagian dalam kalimat."
+            ]
+          },
+          {
+            "heading": "Cara menyusun kalimat sendiri",
+            "points": [
+              "Tentukan siapa atau apa yang ingin kamu bicarakan, lalu letakkan di posisi KB1.",
+              "Tambahkan は setelah topik tersebut.",
+              "Pilih kata benda yang menjelaskan topik itu untuk mengisi posisi KB2.",
+              "Akhiri dengan です agar menjadi pernyataan sopan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap は selalu memiliki arti langsung “adalah”. は menandai topik; kata “adalah” bisa muncul saat kalimat diterjemahkan ke bahasa Indonesia.",
+          "Jangan meletakkan です sebelum informasi KB2. Dalam pola ini, informasi datang lebih dahulu dan です berada di akhir.",
+          "Jangan mengira KB2 hanya bisa berisi pekerjaan. KB2 juga dapat menyatakan status atau kebangsaan."
         ]
       },
       {
-        "pattern": "N1 は N2 じゃありません／ではありません — Menyangkal identitas",
-        "formula": "[Topik/orang] + は + [identitas yang disangkal] + じゃありません。<br>Versi lebih formal: [Topik] + は + [N2] + ではありません。",
+        "pattern": "KB1 は KB2 じゃありません／ではありません — Menyangkal identitas",
+        "formula": "[Topik (KB1)] + は + [identitas yang disangkal (KB2)] + じゃありません。<br>Versi lebih formal: [Topik (KB1)] + は + [KB2] + ではありません。",
         "meaning": "N1 bukan N2",
-        "explanation": "Gunakan bentuk ini untuk menyangkal identitas atau status. じゃありません adalah bentuk negatif sopan yang umum dipakai dalam percakapan. ではありません terdengar lebih formal. Yang dinegasikan adalah N2, bukan topiknya. Jangan menambahkan です setelah じゃありません.",
+        "explanation": "Pola ini digunakan untuk menyatakan bahwa informasi tentang topik tidak benar. じゃありません adalah bentuk negatif sopan yang umum digunakan dalam percakapan, sedangkan ではありません terasa lebih formal.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>じゃありません。",
@@ -51,13 +90,42 @@
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>会社員<rt>かいしゃいん</rt></ruby>じゃありません。",
             "id": "Saya bukan karyawan perusahaan."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Apa yang membuat kalimat menjadi negatif?",
+            "paragraphs": [
+              "Kalimat positif memberi tahu bahwa suatu identitas benar. Kalimat negatif digunakan ketika kamu ingin mengatakan bahwa identitas atau keterangan tersebut bukanlah informasi yang tepat.",
+              "Perhatikan bahwa topiknya tetap sama. Yang berubah adalah bagian yang menyampaikan identitas: setelah KB2, bentuk akhir kalimat memakai じゃありません atau ではありません."
+            ]
+          },
+          {
+            "heading": "Memahami じゃありません dan ではありません",
+            "points": [
+              "じゃありません adalah bentuk negatif sopan yang umum terdengar dalam percakapan sehari-hari.",
+              "ではありません memiliki makna dasar yang sama, tetapi kesannya lebih formal atau resmi.",
+              "Keduanya digunakan untuk menyangkal keterangan berupa kata benda atau identitas dalam pola ini."
+            ]
+          },
+          {
+            "heading": "Bandingkan bentuk positif dan negatif",
+            "paragraphs": [
+              "私（わたし）は先生（せんせい）です berarti “Saya adalah guru.” Jika identitas itu ingin disangkal, ubah bagian akhirnya menjadi 私は先生じゃありません, artinya “Saya bukan guru.”",
+              "Perhatikan bahwa kamu tidak perlu menambahkan です setelah じゃありません. Bentuk じゃありません sendiri sudah menjadi penutup negatif yang sopan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menulis じゃありませんです. じゃありません sudah menjadi bentuk akhir kalimat yang lengkap.",
+          "Jangan mengubah topik secara tidak sengaja. Yang disangkal adalah informasi setelah は, bukan orang atau hal yang menjadi topik.",
+          "Jangan menganggap じゃありません dan ではありません memiliki arti yang berbeda; perbedaannya terutama pada tingkat formalitas."
         ]
       },
       {
-        "pattern": "N1 は N2 ですか — Menanyakan identitas",
-        "formula": "[Topik/orang] + は + [identitas yang ditanyakan] + です + か。<br>Jawaban positif: はい、そうです。<br>Jawaban negatif: いいえ、そうじゃありません／ちがいます。",
+        "pattern": "KB1 は KB2 ですか — Menanyakan identitas",
+        "formula": "[Topik (KB1)] + は + [identitas yang ditanyakan (KB2)] + ですか。<br>Jawaban: はい、そうです。／いいえ、そうじゃありません。",
         "meaning": "Apakah N1 adalah N2?",
-        "explanation": "Tambahkan か di akhir kalimat sopan untuk membentuk pertanyaan ya/tidak. Urutan kalimat tidak berubah. は tetap menandai topik. Jawaban tidak harus mengulang seluruh kalimat: はい、そうです berarti “ya, benar”, sedangkan いいえ、そうじゃありません berarti “tidak, bukan”. Dalam tulisan Jepang, tanda tanya tidak wajib karena か sudah menandai pertanyaan.",
+        "explanation": "Tambahkan partikel か setelah penutup sopan です untuk mengubah pernyataan menjadi pertanyaan ya/tidak. Susunan bagian kalimat tidak berubah; か menandai bahwa kamu sedang meminta konfirmasi.",
         "examples": [
           {
             "kanji": "ミラーさんは <ruby>会社員<rt>かいしゃいん</rt></ruby>ですか。",
@@ -75,13 +143,42 @@
             "kanji": "<ruby>山田<rt>やまだ</rt></ruby>さんは <ruby>学生<rt>がくせい</rt></ruby>ですか。",
             "id": "Apakah Yamada pelajar?"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Bagaimana mengubah pernyataan menjadi pertanyaan?",
+            "paragraphs": [
+              "Jika kamu sudah bisa mengatakan “Miller adalah karyawan perusahaan”, kamu juga bisa menanyakan apakah informasi itu benar. Caranya sederhana: pertahankan susunan kalimatnya, lalu tambahkan か setelah です.",
+              "Partikel か berada di akhir kalimat dan memberi tanda bahwa kalimat tersebut merupakan pertanyaan. Karena itu, kamu tidak perlu mengubah posisi topik dan keterangannya."
+            ]
+          },
+          {
+            "heading": "Cara menjawab pertanyaan",
+            "points": [
+              "はい、そうです。 digunakan untuk menjawab “Ya, benar.”",
+              "いいえ、そうじゃありません。 digunakan untuk menjawab “Tidak, bukan begitu.”",
+              "Kamu juga bisa menjawab dengan menyebutkan informasi yang benar, misalnya いいえ、学生です (Tidak, saya pelajar)."
+            ]
+          },
+          {
+            "heading": "Jangan tertukar dengan kalimat pernyataan",
+            "paragraphs": [
+              "ミラーさんは会社員です adalah pernyataan: “Miller adalah karyawan perusahaan.” Sementara itu, ミラーさんは会社員ですか adalah pertanyaan: “Apakah Miller karyawan perusahaan?”",
+              "Perbedaan utamanya adalah か. Dalam tulisan Jepang, kalimat pertanyaan tetap sering diakhiri tanda 。; tanda ？ juga bisa ditemukan dalam tulisan yang lebih santai."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan meletakkan か di tengah kalimat. Untuk pertanyaan ya/tidak pada pola ini, か berada di akhir.",
+          "Jangan menambahkan か dua kali. ですか sudah cukup untuk menandai pertanyaan.",
+          "Jangan mengira は berubah menjadi か. は tetap menandai topik, sedangkan か menandai pertanyaan."
         ]
       },
       {
-        "pattern": "N1 は N2 の N3 です — Menyatakan afiliasi",
-        "formula": "[Orang/topik] + は + [lembaga, perusahaan, atau kelompok] + の + [jabatan/status] + です。<br>Contoh: ミラーさん + は + IMC + の + 社員 + です。",
+        "pattern": "KB1 は KB2 の KB3 です — Menyatakan afiliasi",
+        "formula": "[Topik/orang (KB1)] + は + [organisasi atau lembaga (KB2)] + の + [jabatan/status (KB3)] + です。",
         "meaning": "N1 adalah N3 dari/di N2",
-        "explanation": "の menghubungkan dua kata benda untuk menunjukkan afiliasi atau keanggotaan. Dalam pola ini, N2 biasanya nama perusahaan, universitas, atau organisasi; N3 adalah status atau jabatan orang tersebut. Urutannya organisasi dahulu, lalu status. Ini berbeda dari kepemilikan benda yang akan dipelajari pada Bab 2.",
+        "explanation": "Pola ini menjelaskan hubungan seseorang dengan perusahaan, universitas, atau organisasi. の menghubungkan nama lembaga dengan jabatan atau status orang tersebut: lembaga disebut lebih dahulu, lalu statusnya.",
         "examples": [
           {
             "kanji": "ミラーさんは IMC の <ruby>社員<rt>しゃいん</rt></ruby>です。",
@@ -99,13 +196,41 @@
             "kanji": "<ruby>木村<rt>きむら</rt></ruby>さんは <ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>社員<rt>しゃいん</rt></ruby>です。",
             "id": "Kimura adalah karyawan bank."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi の pada pola ini?",
+            "paragraphs": [
+              "の adalah partikel yang menghubungkan dua kata benda. Kata benda sebelum の menerangkan atau menunjukkan hubungannya dengan kata benda setelah の.",
+              "Pada pola Bab 1 ini, の digunakan untuk menunjukkan afiliasi atau keanggotaan. Artinya, kita sedang menjelaskan seseorang bekerja, belajar, atau memiliki status di suatu organisasi atau lembaga."
+            ]
+          },
+          {
+            "heading": "Mengapa urutannya organisasi dahulu?",
+            "paragraphs": [
+              "Perhatikan IMC の社員. IMC adalah nama perusahaan, sedangkan 社員（しゃいん） berarti karyawan. Karena itu, seluruh frasa tersebut berarti “karyawan IMC”.",
+              "Susunannya dalam bahasa Jepang adalah nama organisasi + の + status. Saat diterjemahkan ke bahasa Indonesia, urutannya terasa seperti dibalik: status + nama organisasi."
+            ]
+          },
+          {
+            "heading": "Jangan langsung mengartikan の sebagai kepemilikan",
+            "paragraphs": [
+              "の memang bisa menunjukkan kepemilikan dalam konteks lain, tetapi maknanya tidak selalu “milik”. Pada pola ini, の menunjukkan hubungan atau afiliasi dengan lembaga.",
+              "Contohnya, 大学（だいがく）の先生（せんせい） berarti pengajar atau dosen di universitas. Bukan berarti “guru milik universitas”. Makna の harus dilihat dari hubungan kedua kata benda."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan membalik urutan kata saat menyusun bahasa Jepang. Nama lembaga ditempatkan sebelum の, lalu jabatan atau status setelahnya.",
+          "Jangan menerjemahkan の sebagai “milik” secara otomatis. Periksa apakah hubungan yang dimaksud adalah afiliasi, kepemilikan, asal, atau jenis.",
+          "Jangan lupa bahwa seluruh bagian KB2 の KB3 menjelaskan afiliasi KB1."
         ]
       },
       {
-        "pattern": "N1 も N2 です — Menyatakan kesamaan",
-        "formula": "[Topik pertama] は [keterangan] です。<br>[Topik kedua] + も + [keterangan yang sama] + です。<br>も menggantikan は pada topik kedua; jangan menulis はも sekaligus.",
+        "pattern": "KB1 も KB2 です — Menyatakan kesamaan dengan “juga”",
+        "formula": "Kalimat pertama: [KB1] + は + [KB2] + です。<br>Kalimat berikutnya: [KB1 lain] + も + [KB2 yang sama] + です。",
         "meaning": "N1 juga N2",
-        "explanation": "も berarti “juga”. Gunakan ketika informasi tentang topik kedua sama dengan informasi yang baru disebutkan. Partikel も menempati posisi yang biasanya ditempati は. Jika keterangannya berbeda, gunakan pola biasa dengan は.",
+        "explanation": "も berarti “juga”. Gunakan ketika topik lain memiliki keterangan yang sama dengan informasi sebelumnya. Dalam fungsi ini, も menggantikan は pada topik kedua, bukan ditambahkan setelah は.",
         "examples": [
           {
             "kanji": "サントスさんは <ruby>会社員<rt>かいしゃいん</rt></ruby>です。ミラーさんも <ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
@@ -123,13 +248,41 @@
             "kanji": "<ruby>木村<rt>きむら</rt></ruby>さんも <ruby>日本人<rt>にほんじん</rt></ruby>です。",
             "id": "Kimura juga orang Jepang."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Apa arti も?",
+            "paragraphs": [
+              "Partikel も digunakan untuk menyatakan bahwa informasi yang sama juga berlaku pada orang atau hal lain. Dalam bahasa Indonesia, も biasanya diterjemahkan sebagai “juga”.",
+              "Kamu memakai pola ini ketika seseorang sudah disebut memiliki suatu identitas, lalu ingin mengatakan bahwa orang lain memiliki identitas yang sama."
+            ]
+          },
+          {
+            "heading": "Mengapa も menggantikan は?",
+            "paragraphs": [
+              "Misalnya, kalimat pertama menyatakan サントスさんは会社員です (Santos adalah karyawan perusahaan). Ketika ingin mengatakan bahwa Miller juga karyawan perusahaan, gunakan ミラーさんも会社員です.",
+              "Pada topik kedua, も mengambil fungsi penanda yang sebelumnya diisi oleh は. Karena itu, bentuk はも tidak digunakan dalam pola ini."
+            ]
+          },
+          {
+            "heading": "Kapan sebaiknya memakai は lagi?",
+            "paragraphs": [
+              "Gunakan も ketika keterangan yang ingin disampaikan sama dengan informasi sebelumnya. Jika informasi tentang orang berikutnya berbeda, gunakan は seperti biasa.",
+              "Jadi, pilihan antara は dan も bergantung pada hubungan informasi dalam percakapan: apakah hanya menyampaikan keterangan baru, atau menegaskan bahwa keterangan yang sama juga berlaku."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menulis はも sekaligus pada topik yang sama. Dalam penggunaan ini, も menggantikan は.",
+          "Jangan memakai も hanya karena sedang membicarakan orang kedua. Pastikan ada informasi sebelumnya yang sama dan ingin ditambahkan.",
+          "Jika keterangannya berbeda, gunakan は; も bukan pengganti universal untuk semua kalimat."
         ]
       },
       {
-        "pattern": "N1 は ～歳です／何歳ですか — Menyatakan dan menanyakan umur",
-        "formula": "Pernyataan: [Orang] + は + [angka umur] + 歳（さい）+ です。<br>Pertanyaan: [Orang] + は + 何歳（なんさい）+ ですか。<br>Bentuk lebih sopan: おいくつですか。",
+        "pattern": "KB1 は ～歳です／何歳ですか — Menyatakan dan menanyakan umur",
+        "formula": "Pernyataan: [Orang] + は + [angka umur] + 歳（さい）+ です。<br>Pertanyaan: [Orang] + は + 何歳（なんさい）+ ですか。<br>Ungkapan lebih halus: おいくつですか。",
         "meaning": "N1 berumur ... tahun / Berapa umur N1?",
-        "explanation": "歳 adalah penghitung umur dan dibaca さい. Beberapa angka memiliki bacaan khusus: 1歳 いっさい, 8歳 はっさい, 10歳 じゅっさい／じっさい, dan 20歳 はたち. Untuk menanyakan umur dengan sopan, おいくつですか lebih halus daripada 何歳ですか. Gunakan pertanyaan umur dengan mempertimbangkan kesopanan karena umur bisa menjadi informasi pribadi.",
+        "explanation": "歳 adalah penghitung umur dan dibaca さい, tetapi beberapa angka memiliki bacaan khusus. 何歳 digunakan untuk menanyakan umur, sedangkan おいくつ merupakan ungkapan yang lebih halus ketika bertanya dengan sopan.",
         "examples": [
           {
             "kanji": "<ruby>妹<rt>いもうと</rt></ruby>は <ruby>十歳<rt>じゅっさい</rt></ruby>です。",
@@ -147,6 +300,43 @@
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>二十五歳<rt>にじゅうごさい</rt></ruby>です。",
             "id": "Tanaka berumur 25 tahun."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Bagaimana menyebutkan umur?",
+            "paragraphs": [
+              "Untuk menyebutkan umur, letakkan angka diikuti 歳, lalu akhiri dengan です. 歳 berfungsi sebagai penghitung umur, mirip dengan kata “tahun” pada ungkapan “berumur sepuluh tahun”.",
+              "Contohnya, 十歳（じゅっさい）です berarti “berumur sepuluh tahun”. Jika ingin menyebutkan siapa yang memiliki umur tersebut, letakkan orangnya di awal kalimat dan tandai dengan は."
+            ]
+          },
+          {
+            "heading": "Beberapa bacaan umur perlu diingat",
+            "points": [
+              "1歳（いっさい） dibaca issai.",
+              "8歳（はっさい） dibaca hassai.",
+              "10歳（じゅっさい／じっさい） dapat dibaca jussai atau jissai.",
+              "20歳（はたち） dibaca hatachi. Ini bacaan khusus yang perlu dihafalkan."
+            ]
+          },
+          {
+            "heading": "Bagaimana cara menanyakan umur?",
+            "paragraphs": [
+              "何歳（なんさい）ですか berarti “Berapa umur?”. Letakkan nama orang atau kata yang merujuk kepada orang tersebut sebelum は, kemudian gunakan 何歳ですか.",
+              "おいくつですか adalah pilihan yang lebih halus dan sopan. Gunakan ungkapan ini ketika berbicara dengan orang yang belum akrab, orang yang lebih tua, atau ketika situasinya menuntut kesopanan."
+            ]
+          },
+          {
+            "heading": "Perhatikan kesopanan saat bertanya",
+            "paragraphs": [
+              "Umur termasuk informasi pribadi bagi sebagian orang. Walaupun bentuk kalimatnya benar, pertimbangkan hubungan dengan lawan bicara dan situasi sebelum menanyakan umur.",
+              "Jika kamu belum yakin bentuk mana yang sesuai, おいくつですか merupakan pilihan yang lebih berhati-hati daripada langsung menggunakan 何歳ですか."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan melupakan 歳 setelah angka umur. Angka saja belum menyatakan bahwa jumlah tersebut adalah umur.",
+          "Ingat bacaan khusus 1歳, 8歳, 10歳, dan 20歳; jangan selalu membaca semua angka dengan cara yang sama.",
+          "何歳 dan おいくつ sama-sama menanyakan umur, tetapi おいくつ terdengar lebih halus."
         ]
       }
     ],
@@ -407,7 +597,37 @@
         "imageQuery": "sorry",
         "imageUrl": "https://loremflickr.com/400/300/sorry"
       }
-    ]
+    ],
+    "learningIntro": {
+      "paragraphs": [
+        "Saat bertemu seseorang untuk pertama kali, kita biasanya ingin mengenalkan diri atau mengetahui informasi sederhana tentang orang lain. Misalnya, siapa namanya, apa pekerjaannya, dari negara mana ia berasal, atau apakah ia seorang pelajar.",
+        "Dalam bahasa Jepang, informasi seperti itu dapat disampaikan dengan pola kalimat yang menempatkan topik pembicaraan terlebih dahulu, kemudian memberikan keterangan tentang topik tersebut. Dari pola dasar ini, kita akan belajar membuat pernyataan, menyangkal informasi, mengajukan pertanyaan, menjelaskan afiliasi, menyatakan bahwa seseorang juga memiliki identitas yang sama, serta menyebutkan umur.",
+        "Kamu tidak perlu menghafal setiap contoh sebagai kalimat yang berdiri sendiri. Yang lebih penting adalah memahami fungsi setiap bagian. Setelah memahami polanya, kamu bisa mengganti kata bendanya dan membuat kalimat baru."
+      ],
+      "goals": [
+        "Memperkenalkan identitas, pekerjaan, dan kebangsaan seseorang.",
+        "Mengatakan bahwa suatu informasi benar atau tidak benar.",
+        "Menanyakan dan menjawab pertanyaan sederhana tentang identitas.",
+        "Menjelaskan hubungan seseorang dengan perusahaan atau lembaga.",
+        "Mengatakan bahwa orang lain juga memiliki keterangan yang sama.",
+        "Menyebutkan dan menanyakan umur dengan pilihan ungkapan yang sesuai."
+      ]
+    },
+    "learningConclusion": {
+      "title": "Rangkuman Bab 1",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar bahwa kalimat sederhana bahasa Jepang dapat dibentuk dengan menyebutkan topik, lalu memberikan informasi tentang topik tersebut. Setelah menguasai susunan dasarnya, kamu bisa mengubah bagian akhir kalimat atau mengganti partikelnya sesuai maksud yang ingin disampaikan.",
+        "Kunci utamanya bukan menghafal satu kalimat tertentu, melainkan mengenali fungsi partikel dan informasi yang mengikutinya. Dengan begitu, satu pola bisa digunakan untuk membuat banyak kalimat."
+      ],
+      "keyPoints": [
+        "は menandai topik yang sedang dibicarakan.",
+        "です menutup pernyataan nominal dengan sopan; じゃありません menyatakan bentuk negatif.",
+        "か di akhir kalimat menandai pertanyaan ya/tidak.",
+        "の menghubungkan dua kata benda untuk menunjukkan afiliasi pada pola bab ini.",
+        "も berarti “juga” dan menggantikan は ketika keterangannya sama.",
+        "歳 digunakan untuk menyebutkan umur; 何歳 dan おいくつ digunakan untuk menanyakannya."
+      ]
+    }
   },
   {
     "bab": 2,
