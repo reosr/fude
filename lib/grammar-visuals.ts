@@ -33,7 +33,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "です。", role: "predicate" },
         ],
         [
-          { text: "Saya", role: "topic" },
+          { text: "Saya adalah", role: "topic" },
           { text: " pelajar.", role: "predicate" },
         ],
       ),
