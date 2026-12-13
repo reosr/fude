@@ -1362,6 +1362,10 @@
             "id": "Pukul 2.15 siang."
           },
           {
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>は <ruby>何時<rt>なんじ</rt></ruby>ですか。",
+            "id": "Rapatnya pukul berapa?"
+          },
+          {
             "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>は <ruby>午後<rt>ごご</rt></ruby><ruby>三時半<rt>さんじはん</rt></ruby>です。",
             "id": "Rapat pukul 3.30 sore."
           },
