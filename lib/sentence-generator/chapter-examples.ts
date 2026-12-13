@@ -42,6 +42,36 @@ function splitDialogueSegments(value: string): string[] {
     .filter(Boolean);
 }
 
+/**
+ * Beberapa terjemahan contoh memiliki catatan tata bahasa di dalam tanda kurung.
+ * Catatan itu berguna sebagai anotasi materi, tetapi menjadi bocoran ketika contoh
+ * yang sama dipakai sebagai soal terjemahan. Hapus anotasi tata bahasa saja dan
+ * pertahankan keterangan makna yang memang dibutuhkan, seperti "(malam)" atau
+ * "(secara harfiah: ...)".
+ */
+function isExerciseGrammarHint(note: string): boolean {
+  const normalized = note.normalize("NFKC").trim();
+
+  if (!normalized || /^secara harfiah\\s*:/iu.test(normalized)) {
+    return false;
+  }
+
+  if (normalized.includes(":") || /[→⇒⇢↔]/u.test(normalized)) {
+    return true;
+  }
+
+  return /(?:\\b(?:v|n)\\s*(?:ます|ません|ました|ませんでした|て|た|ない|形|辞書形|[がのをにでへは])|kata\\s+(?:kerja|benda|sifat)|verba|adjektiva|kelompok\\s*(?:i|ii|iii|1|2|3)|(?:non)?lampau|positif|negatif|bentuk\\s+(?:kamus|negatif|positif|biasa|hormat|sopan|potensial|lampau|て)|sangat\\s+sopan|rendah\\s+hati|kutipan\\s+(?:langsung|tidak\\s+langsung)|pengingat|keadaan\\s+hasil|tujuan\\s+berupa\\s+kata\\s+benda|jawaban\\s+(?:dengan|penjelasan)|nada\\s+akrab|pertanyaan|tidak\\s+menyebut\\s+pelaku|arti\\s+berbeda|kesempatan\\/kemampuan|kemungkinan\\/ketersediaan|penerima\\s+memakai|menghormati\\s+pemberi|urutan\\s+waktu|saran(?:\\s+(?:positif|negatif|yang\\s+dilembutkan))?|meminta\\s+penjelasan|setuju|percakapan|keputusan\\s+pembicara|ungkapan\\s+kondisi\\s+waktu|variasi\\s+tertulis|perjalanan\\s+datang|durasi\\s*\\+\\s*前に|menandai\\s+sumber\\s+bantuan|benda\\s+(?:umum|datar|panjang)|orang|kendaraan\\/mesin|hewan\\s+kecil|buku\\/jilid)/iu.test(normalized);
+}
+
+function stripExercisePromptHints(prompt: string): string {
+  return prompt
+    .replace(/\\s*\\(([^()]*)\\)/gu, (parenthetical, note: string) =>
+      isExerciseGrammarHint(note) ? "" : parenthetical,
+    )
+    .replace(/\\s{2,}/gu, " ")
+    .trim();
+}
+
 function makeExercise(
   grammarIndex: number,
   id: string,
@@ -53,7 +83,7 @@ function makeExercise(
   const reading = extractKanaFromRubyHtml(answerHtml, true);
 
   const answer = stripRubyAndHtml(answerHtml);
-  const cleanPrompt = stripRubyAndHtml(prompt);
+  const cleanPrompt = stripExercisePromptHints(stripRubyAndHtml(prompt));
   if ((!reading?.kana && !allowExactJapaneseOnly) || answer.length < 2 || cleanPrompt.length < 2) return null;
 
   return {
