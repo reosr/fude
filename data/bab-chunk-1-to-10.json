@@ -84,7 +84,7 @@
             "id": "Miller bukan dokter."
           },
           {
-            "kanji": "サントスさんは医者じゃありません。",
+            "kanji": "サントスさんは<ruby>医者<rt>いしゃ</rt></ruby>じゃありません。",
             "id": "Santos bukan dokter."
           },
           {
@@ -192,7 +192,7 @@
             "id": "Wat adalah dosen di universitas."
           },
           {
-            "kanji": "私は東京大学の学生です。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>です。",
             "id": "Saya mahasiswa Universitas Tokyo."
           },
           {
@@ -245,7 +245,7 @@
             "id": "Saya juga orang Indonesia."
           },
           {
-            "kanji": "山田さんは先生です。木村さんも先生です。",
+            "kanji": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>です。<ruby>木村<rt>きむら</rt></ruby>さんも<ruby>先生<rt>せんせい</rt></ruby>です。",
             "id": "Yamada adalah guru. Kimura juga guru."
           },
           {
