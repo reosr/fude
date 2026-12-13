@@ -13,7 +13,7 @@ import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, ArrowLeft, X }
 import dynamic from "next/dynamic";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
-// import GrammarPatternDisplay, { GrammarInlineText } from "@/components/GrammarPatternDisplay";
+import GrammarPatternDisplay, { GrammarInlineText } from "@/components/GrammarPatternDisplay";
 import { MINNA_GRAMMAR_VISUALS } from "@/lib/grammar-visuals";
 import SentencePattern from "@/components/SentencePattern";
 import { MINNA_GRAMMAR_COLORS } from "@/lib/grammar-colors";
