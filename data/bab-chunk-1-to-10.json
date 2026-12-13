@@ -2069,7 +2069,7 @@
     "tips": "<b>【CARA MEMBACA MENIT】</b><br>Bacaan <ruby>分<rt>ふん／ぷん</rt></ruby> berubah mengikuti angka. Perhatikan daftar berikut:<span style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1rem;row-gap:0.35rem;margin:0.45rem 0 0.65rem;\"><span><b><span class=\"furigana-parenthetical-word\">1分</span></b> — いっぷん (ippun)</span><span><b><span class=\"furigana-parenthetical-word\">2分</span></b> — にふん (nifun)</span><span><b><span class=\"furigana-parenthetical-word\">3分</span></b> — さんぷん (sanpun)</span><span><b><span class=\"furigana-parenthetical-word\">4分</span></b> — よんぷん (yonpun)</span><span><b><span class=\"furigana-parenthetical-word\">5分</span></b> — ごふん (gofun)</span><span><b><span class=\"furigana-parenthetical-word\">6分</span></b> — ろっぷん (roppun)</span><span><b><span class=\"furigana-parenthetical-word\">7分</span></b> — ななふん (nanafun)</span><span><b><span class=\"furigana-parenthetical-word\">8分</span></b> — はっぷん (happun)</span><span><b><span class=\"furigana-parenthetical-word\">9分</span></b> — きゅうふん (kyuufun)</span><span><b><span class=\"furigana-parenthetical-word\">10分</span></b> — じゅっぷん (juppun)</span></span><br><b>半（はん）</b> berarti 30 menit atau setengah jam. Contoh: 七時半（しちじはん）。<br><br><b>【NAMA-NAMA HARI】</b><br>Nama hari dibentuk dengan menambahkan 曜日（ようび）pada kanji hari:<br>• <b>月曜日</b> — げつようび (getsuyoubi) — Senin<br>• <b>火曜日</b> — かようび (kayoubi) — Selasa<br>• <b>水曜日</b> — すいようび (suiyoubi) — Rabu<br>• <b>木曜日</b> — もくようび (mokuyoubi) — Kamis<br>• <b>金曜日</b> — きんようび (kinyoubi) — Jumat<br>• <b>土曜日</b> — どようび (doyoubi) — Sabtu<br>• <b>日曜日</b> — にちようび (nichiyoubi) — Minggu<br><br><b>【KETERANGAN】</b><br>• Jam operasional memakai ～から～までです。<br>• Durasi kegiatan memakai ～から～まで Vます。<br>• Nomor telepon dapat diucapkan per angka. <br><b>Hari:</b> 月曜日, 火曜日, 水曜日, 木曜日, 金曜日, 土曜日, 日曜日. <br><b>Keterangan:</b> jam operasional memakai ～から～までです; durasi kegiatan memakai ～から～まで Vます. Nomor telepon dapat diucapkan per angka.",
     "grammar": [
       {
-        "pattern": "～時です／～時～分です — Menyebutkan jam dan menit",
+        "pattern": "今 ～時 ～分です — Sekarang pukul ...",
         "formula": "<b>1. Menyebutkan jam tanpa menit</b><br>[angka jam] + 時（じ）+ です。<br><br><b>2. Menyebutkan jam beserta menit</b><br>[angka jam] + 時（じ）+ [angka menit] + 分（ふん／ぷん）+ です。",
         "meaning": "Pukul ... / Menyebutkan waktu suatu kegiatan",
         "explanation": "Pola ini digunakan untuk menyebutkan jam, baik waktu sekarang maupun jadwal suatu kegiatan. 時（じ）menandai jam, sedangkan <ruby>分<rt>ふん／ぷん</rt></ruby> menandai menit. Menit boleh tidak disebutkan jika tidak diperlukan. Untuk waktu sekarang, tambahkan 今（いま）di awal kalimat. Jika yang disebut adalah jadwal kegiatan, letakkan nama kegiatan sebagai topik dengan は. Untuk 30 menit gunakan 半（はん）setelah jam, misalnya 七時半です; jangan menambahkan 分 setelah 半. Pertanyaan “pukul berapa?” menggunakan 何時（なんじ）ですか。",
@@ -2153,7 +2153,7 @@
         ]
       },
       {
-        "pattern": "N は [hari dalam minggu] です — Menyebutkan hari suatu acara",
+        "pattern": "N は [hari dalam minggu] です — N jatuh pada hari ... / Hari apa?",
         "formula": "[Hari/topik] + は + [nama hari] + です。<br>Pertanyaan: [hari/topik] + は + 何曜日（なんようび）+ ですか。",
         "meaning": "N jatuh pada hari ... / Hari apa?",
         "explanation": "Nama hari dibentuk dengan kanji hari + 曜日（ようび）. 何曜日 digunakan untuk bertanya hari apa. Perhatikan bahwa keterangan hari dalam kalimat dapat menjadi topik dengan は.",
@@ -2210,7 +2210,7 @@
         ]
       },
       {
-        "pattern": "N は [waktu mulai] から [waktu selesai] までです — Menyatakan rentang waktu",
+        "pattern": "N は [waktu buka/tutup] から [waktu] までです — N berlangsung/buka dari ... sampai ...",
         "formula": "[Tempat/layanan] + は + [jam mulai] + から + [jam selesai] + まで + です。<br>から = mulai dari; まで = sampai dengan.",
         "meaning": "N berlangsung/buka dari ... sampai ...",
         "explanation": "Pola ini menyebut rentang waktu operasional atau jadwal suatu tempat. から menandai titik awal, sedangkan まで menandai batas akhir. Keduanya dapat digunakan bersama; masing-masing juga dapat digunakan sendiri bila hanya awal atau akhir yang ingin ditekankan.",
@@ -2268,7 +2268,7 @@
         ]
       },
       {
-        "pattern": "[Jam] に Vます — Menyebutkan waktu tindakan",
+        "pattern": "[Jam] に Vます（titik waktu） — Melakukan V pada jam tertentu",
         "formula": "[Waktu spesifik: jam] + に + [kata kerja bentuk ます]。<br>Contoh: 六時 + に + 起きます。",
         "meaning": "Melakukan V pada jam tertentu",
         "explanation": "に menandai titik waktu yang spesifik, terutama jam. Letakkan に setelah keterangan waktu dan sebelum kata kerja. Kata waktu relatif seperti 今日, 明日, 昨日, 毎日, 毎朝 biasanya tidak memakai に. Kata 何時 yang menanyakan waktu juga dapat muncul tanpa jawaban angka terlebih dahulu.",
@@ -2325,7 +2325,7 @@
         ]
       },
       {
-        "pattern": "[Jam mulai] から [jam selesai] まで Vます — Menyatakan rentang waktu kegiatan",
+        "pattern": "[Jam mulai] から [jam selesai] まで Vます — Melakukan kegiatan dari ... sampai ...",
         "formula": "[Subjek/topik] + は + [waktu mulai] + から + [waktu selesai] + まで + [kata kerja bentuk ます]。",
         "meaning": "Melakukan kegiatan dari ... sampai ...",
         "explanation": "Gunakan pola ini saat rentang waktu menerangkan durasi kegiatan. Perbedaannya dengan pola ～は～時から～時までです adalah: pola ini diakhiri kata kerja untuk menjelaskan kegiatan yang dilakukan sepanjang rentang waktu, bukan jam operasional yang dinyatakan dengan です.",
@@ -2378,7 +2378,7 @@
         ]
       },
       {
-        "pattern": "Vます／Vません／Vました／Vませんでした — Bentuk sopan kata kerja (positif, negatif, dan lampau)",
+        "pattern": "Vます／Vません／Vました／Vませんでした — Melakukan / tidak melakukan / telah melakukan / tidak melakukan pada masa lampau",
         "formula": "Positif sekarang/kebiasaan/masa depan: [pangkal kata kerja] + ます。<br>Negatif: [pangkal kata kerja] + ません。<br>Positif lampau: [pangkal kata kerja] + ました。<br>Negatif lampau: [pangkal kata kerja] + ませんでした。",
         "meaning": "Melakukan / tidak melakukan / telah melakukan / tidak melakukan pada masa lampau",
         "explanation": "Ini empat bentuk sopan dasar kata kerja. ます dipakai untuk kebiasaan atau tindakan kini/masa depan; ません menyatakan tidak melakukan pada masa kini atau masa depan; ました menyatakan tindakan yang sudah terjadi; sedangkan ませんでした menyatakan tidak melakukan pada masa lampau. Perhatikan keterangan waktu agar maknanya jelas. Keempat bentuk memakai pangkal kata kerja yang sama: 働きます → 働きません → 働きました → 働きませんでした.",
@@ -2977,7 +2977,7 @@
     "tips": "<b>Bulan:</b> 4月 = しがつ, 7月 = しちがつ, 9月 = くがつ. <br><b>Tanggal khusus:</b> 1日 ついたち; 2日 ふつか; 3日 みっか; 4日 よっか; 5日 いつか; 6日 むいか; 7日 なのか; 8日 ようか; 9日 ここのか; 10日 とおか; 14日 じゅうよっか; 20日 はつか; 24日 にじゅうよっか. Tanggal lain umumnya angka + にち. <br><b>Partikel:</b> へ (arah) dibaca e; で (kendaraan/sarana); と (orang yang menyertai); に (waktu spesifik).<br><b>Kata tanya pendukung:</b> いつ = kapan (umumnya tidak memakai に); 何で（なんで）= naik/menggunakan apa; だれと = bersama siapa. Tempat tujuan dijawab dengan frasa tempat + へ.",
     "grammar": [
       {
-        "pattern": "Tempat へ 行きます／来ます／帰ります — Menyatakan tujuan perjalanan",
+        "pattern": "Tempat へ 行きます／来ます／帰ります — Pergi/datang/pulang ke tempat",
         "formula": "[Tempat tujuan] + へ + 行きます／来ます／帰ります。<br>へ sebagai partikel arah dibaca え (e).<br>Pertanyaan: どこへ 行きますか。",
         "meaning": "Pergi/datang/pulang ke tempat",
         "explanation": "へ menandai arah atau tujuan perpindahan. Walaupun ditulis へ, sebagai partikel dibaca e. 行きます berarti pergi, 来ます berarti datang (menuju tempat pembicara atau titik acuan), dan 帰ります berarti pulang/kembali ke tempat asal. Kata kerja diletakkan di akhir kalimat.",
@@ -3035,7 +3035,7 @@
         ]
       },
       {
-        "pattern": "Kendaraan で 行きます／来ます／帰ります — Menyebutkan kendaraan yang digunakan",
+        "pattern": "Kendaraan で 行きます／来ます／帰ります — Pergi/datang/pulang dengan kendaraan",
         "formula": "[Kendaraan/alat transportasi] + で + 行きます／来ます／帰ります。<br>Untuk berjalan kaki: 歩いて（あるいて）+ V.",
         "meaning": "Pergi/datang/pulang dengan kendaraan",
         "explanation": "で menandai sarana atau kendaraan yang digunakan untuk berpindah. Letakkan nama kendaraan sebelum で, lalu kata kerja perpindahan. Untuk berjalan kaki, ungkapan umum adalah 歩いて; jangan menggunakan nama kendaraan dengan で.",
@@ -3093,7 +3093,7 @@
         ]
       },
       {
-        "pattern": "Orang と 行きます／来ます／帰ります — Menyebutkan teman perjalanan",
+        "pattern": "Orang と 行きます／来ます／帰ります — Pergi/datang/pulang bersama seseorang",
         "formula": "[Orang yang menyertai] + と + [kata kerja perpindahan]。<br>Jika sendirian: ひとりで + [kata kerja]。",
         "meaning": "Pergi/datang/pulang bersama seseorang",
         "explanation": "と berarti “bersama/dengan” ketika diletakkan setelah nama orang atau kelompok yang ikut melakukan perjalanan. Jika pergi sendiri, gunakan ひとりで. Jangan tertukar dengan と yang menghubungkan dua kata benda dengan arti “dan”.",
@@ -3146,7 +3146,7 @@
         ]
       },
       {
-        "pattern": "Waktu/tanggal に 行きます／来ます／帰ります — Menyatakan waktu perjalanan",
+        "pattern": "Waktu/tanggal に 行きます／来ます／帰ります — Pergi/datang/pulang pada waktu tertentu",
         "formula": "[Tanggal atau waktu spesifik] + に + [tujuan] + へ + [kata kerja perpindahan]。<br>Kata waktu relatif seperti 明日・来週・去年 umumnya tidak memakai に.",
         "meaning": "Pergi/datang/pulang pada waktu tertentu",
         "explanation": "に menandai waktu yang spesifik ketika perpindahan dilakukan, misalnya tanggal, hari, atau waktu yang jelas. Kata waktu relatif seperti besok, minggu depan, dan tahun lalu biasanya tidak diikuti に. Susunan umum: topik → waktu → tujuan → kata kerja.",
@@ -3204,7 +3204,7 @@
         ]
       },
       {
-        "pattern": "誕生日は ～月 ～日です — Menyebutkan tanggal ulang tahun",
+        "pattern": "誕生日は ～月 ～日です — Ulang tahun adalah tanggal ... / Kapan ulang tahun ...?",
         "formula": "Pertanyaan: [Orang] + の + <ruby>誕生日<rt>たんじょうび</rt></ruby> + は + 何月何日（なんがつなんにち）+ ですか。<br>Jawaban: [Orang] + の誕生日 + は + [bulan] + 月（がつ）+ [tanggal] + 日（にち）+ です。",
         "meaning": "Ulang tahun adalah tanggal ... / Kapan ulang tahun ...?",
         "explanation": "月（つき）menyatakan bulan dan 日（ひ）menyatakan tanggal. Bacaan bulan yang perlu diperhatikan: 4月 しがつ, 7月 しちがつ, 9月 くがつ. Tanggal memiliki banyak bacaan khusus: 1日 ついたち; 2日 ふつか; 3日 みっか; 4日 よっか; 5日 いつか; 6日 むいか; 7日 なのか; 8日 ようか; 9日 ここのか; 10日 とおか; 14日 じゅうよっか; 20日 はつか; 24日 にじゅうよっか. Sebagian besar tanggal lainnya memakai angka + にち. 何日 dibaca なんにち.",
@@ -3765,7 +3765,7 @@
     "tips": "<b>を</b> menandai objek langsung dan dibaca o. <b>で</b> menandai tempat berlangsungnya kegiatan—bedakan dari に untuk lokasi keberadaan. <br><b>Ajakan:</b> ませんか merupakan undangan yang lebih halus; ましょう merupakan ajakan/usulan yang lebih langsung. <br><b>Urutan kegiatan:</b> それから berarti “setelah itu” dan menghubungkan kegiatan yang berurutan. <br><b>Nをします:</b> dipakai untuk kegiatan yang dinyatakan dengan kata benda, misalnya サッカーをします atau 仕事をします. <br><b>Negasi menyeluruh (ungkapan pendukung):</b> 何も + bentuk negatif; どこへも + kata kerja perpindahan negatif; だれも + いません. Jangan gunakan pola ini dengan predikat positif.",
     "grammar": [
       {
-        "pattern": "N を Vます／何をしますか — Menyebutkan objek tindakan",
+        "pattern": "N を Vます／何をしますか — Melakukan tindakan terhadap N / Apa yang dilakukan?",
         "formula": "[Objek langsung] + を + [kata kerja transitif bentuk ます]。<br>Pertanyaan: [Orang/topik] + は + 何を + しますか。<br>を ditulis を dan dibaca o sebagai partikel objek.",
         "meaning": "Melakukan tindakan terhadap N / Apa yang dilakukan?",
         "explanation": "を menandai benda atau hal yang langsung dikenai tindakan. Letaknya setelah objek dan sebelum kata kerja. Contoh: パンを食べます (makan roti), 本を読みます (membaca buku). Dalam pertanyaan 何をしますか, 何（なに）menggantikan objek yang belum diketahui. Subjek sering dihilangkan jika sudah jelas dari percakapan.",
@@ -3823,7 +3823,7 @@
         ]
       },
       {
-        "pattern": "N を します — Menyebutkan kegiatan dengan kata benda",
+        "pattern": "N を します（melakukan kegiatan yang dinyatakan dengan kata benda） — Melakukan / bermain / mengadakan suatu kegiatan",
         "formula": "[Kata benda yang menyatakan kegiatan/aktivitas] + を + します。<br>Untuk kegiatan lampau: [N] + を + しました。<br>Untuk menyatakan kegiatan bersama: [orang] + と + [N] + を + します。",
         "meaning": "Melakukan / bermain / mengadakan suatu kegiatan",
         "explanation": "します berarti “melakukan”. Kata benda yang menyatakan jenis kegiatan dapat diletakkan sebelum を, lalu diikuti します. Terjemahan bahasa Indonesianya bergantung pada kata benda: サッカーをします = bermain sepak bola; 仕事をします = bekerja; パーティーをします = mengadakan pesta. Pola ini berbeda dari kata kerja mandiri seperti 食べます atau 読みます, yang langsung mengikuti objeknya. Dalam beberapa ungkapan, kata kerja majemuk seperti 勉強します juga sangat lazim; jangan otomatis mengubah semua kata benda menjadi pola Nをします.",
@@ -3885,7 +3885,7 @@
         ]
       },
       {
-        "pattern": "Tempat で Vます — Menyebutkan tempat kegiatan",
+        "pattern": "Tempat で Vます — Melakukan kegiatan di suatu tempat",
         "formula": "[Tempat berlangsungnya aktivitas] + で + [kata kerja aktivitas]。",
         "meaning": "Melakukan kegiatan di suatu tempat",
         "explanation": "で menandai lokasi berlangsungnya suatu tindakan aktif, seperti makan, belajar, bekerja, atau menonton. Bedakan dengan に pada kalimat keberadaan: 図書館で勉強します (belajar di perpustakaan), tetapi 図書館に本があります (ada buku di perpustakaan).",
@@ -3943,7 +3943,7 @@
         ]
       },
       {
-        "pattern": "Vませんか — Mengajak dengan sopan",
+        "pattern": "Vませんか（ajakan halus） — Maukah ...? / Bagaimana kalau ...?",
         "formula": "[Kata kerja pangkal ます] + ません + か。<br>Contoh perubahan: 行きます → 行きませんか。",
         "meaning": "Maukah ...? / Bagaimana kalau ...?",
         "explanation": "Bentuk ませんか digunakan untuk mengajak lawan bicara dengan halus. Secara harfiah bentuknya negatif-pertanyaan, tetapi fungsinya adalah undangan atau ajakan, bukan bertanya apakah seseorang tidak melakukan sesuatu. Lawan bicara dapat menerima atau menolak dengan sopan.",
@@ -4000,7 +4000,7 @@
         ]
       },
       {
-        "pattern": "Vましょう — Mengajak atau mengusulkan kegiatan bersama",
+        "pattern": "Vましょう（ajakan／mengusulkan kegiatan bersama） — Mari ... / Ayo ...",
         "formula": "[Kata kerja pangkal ます] + ましょう。<br>Contoh perubahan: 食べます → 食べましょう。",
         "meaning": "Mari ... / Ayo ...",
         "explanation": "ましょう menyatakan ajakan atau usulan untuk melakukan kegiatan bersama. Dibandingkan ませんか, bentuk ましょう lebih langsung dan sering dipakai ketika pembicara mengusulkan atau menyepakati tindakan. Bentuk ini juga dapat dipakai untuk mendorong dimulainya kegiatan.",
@@ -4057,7 +4057,7 @@
         ]
       },
       {
-        "pattern": "それから — Mengurutkan kegiatan",
+        "pattern": "それから（mengurutkan kegiatan） — Setelah itu / kemudian",
         "formula": "Kalimat/kegiatan pertama。 + それから、 + kalimat/kegiatan berikutnya。<br>それから diletakkan di awal bagian kedua untuk berarti “setelah itu/kemudian”.",
         "meaning": "Setelah itu / kemudian",
         "explanation": "それから menghubungkan dua kegiatan yang dilakukan secara berurutan. Sebutkan kegiatan pertama terlebih dahulu, lalu gunakan それから sebelum kegiatan berikutnya. Kata ini bukan partikel dan tidak mengubah bentuk kata kerja; setiap kalimat tetap menggunakan bentuk yang sesuai dengan waktu dan tingkat kesopanan. Jangan tertukar dengan そして: keduanya dapat menambahkan informasi, tetapi それから lebih jelas menekankan urutan waktu.",
@@ -4114,7 +4114,7 @@
         ]
       },
       {
-        "pattern": "Kata tanya + も + predikat negatif — Menyatakan ketiadaan atau penyangkalan menyeluruh",
+        "pattern": "【Ungkapan pendukung】Kata tanya + も + predikat negatif — Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun",
         "formula": "何も + kata kerja negatif = tidak melakukan/memiliki apa pun。<br>どこへも + kata kerja perpindahan negatif = tidak pergi ke mana pun。<br>だれも + いません／いませんでした = tidak ada seorang pun。",
         "meaning": "Tidak ... apa pun / tidak ke mana pun / tidak ada siapa pun",
         "explanation": "Kata tanya yang diikuti も dapat menyatakan penyangkalan menyeluruh bila predikatnya berbentuk negatif. 何も biasanya diikuti kata kerja negatif seperti 食べません atau しません. Untuk perpindahan, gunakan どこへも行きません; untuk menyatakan tidak ada orang, gunakan だれもいません. Perhatikan bahwa bentuk setelah kata tanya harus negatif. Bagian ini merupakan ungkapan pendukung; だれもいません juga berkaitan dengan pola keberadaan pada Bab 10.",
