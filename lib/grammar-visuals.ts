@@ -1698,8 +1698,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           s("です。", "predicate"),
         ],
         [
-          s("Pukul ", "time"),
-          s("2.15", "quantity"),
+          s("Pukul 2.15", "quantity"),
           s(" siang.", "time"),
         ],
       ),
@@ -1723,7 +1722,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           s("Rapat", "topic"),
-          s(" pukul 3.30 sore.", "time"),
+          s(" pukul 3.30", "quantity"),
+          s(" sore.", "time"),
         ],
       ),
       example(
@@ -1734,7 +1734,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           s("Sarapan", "topic"),
-          s(" pukul tujuh.", "time"),
+          s(" pukul tujuh.", "quantity"),
         ],
       ),
       example(
@@ -1746,7 +1746,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           s("Makan malam", "topic"),
-          s(" pukul tujuh.", "time"),
+          s(" pukul tujuh", "quantity"),
+          s(" (malam).", "time"),
         ],
       ),
       example(
@@ -1758,12 +1759,13 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           s("Pelajaran", "topic"),
-          s(" pukul 8.30 pagi.", "time"),
+          s(" pukul 8.30", "quantity"),
+          s(" pagi.", "time"),
         ],
       ),
     ],
     explanations: [
-      {role:"time",title:"Biru — Keterangan waktu",text:"今, 午前, dan 午後 menunjukkan waktu atau bagian hari."},
+      {role:"time",title:"Biru — Keterangan waktu",text:"午前 menunjukkan waktu sebelum tengah hari (AM; biasanya diterjemahkan “pagi”). 午後 menunjukkan waktu setelah tengah hari (PM); terjemahannya mengikuti jam, misalnya “siang”, “sore”, atau “malam”."},
       {role:"quantity",title:"Kuning muda — Angka jam dan menit",text:"時 digunakan untuk menyatakan jam, sedangkan 分 digunakan untuk menit. 半 menyatakan setengah jam."},
       {role:"topic",title:"Ungu — Topik kalimat",text:"Nama kegiatan atau acara diikuti は untuk menunjukkan hal yang sedang dibicarakan."},
       {role:"question",title:"Oranye — Kata tanya",text:"何時 digunakan untuk menanyakan pukul berapa."},
