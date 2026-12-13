@@ -12,6 +12,8 @@ import {
 import IrodoriConversation from "@/components/IrodoriConversation";
 import JapaneseReading from "@/components/JapaneseReading";
 import IrodoriVocabularyAudioButton from "@/components/IrodoriVocabularyAudioButton";
+import GrammarPatternDisplay from "@/components/GrammarPatternDisplay";
+import { IRODORI_STARTER_2_VISUAL } from "@/lib/grammar-visuals";
 import {
   completeIrodoriLesson,
   saveIrodoriSelfEvaluation,
@@ -288,21 +290,16 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
           speakers={yuiAndSota}
           utterances={wordingConversation}
         />
-        <div className="rounded-xl border border-[#B8860B]/20 bg-gradient-to-br from-[#2B2118] to-[#191817] p-4">
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">
-            POLA KALIMAT
-          </p>
-          <p className="mt-2 font-mincho text-xl leading-[2] text-[#F1EBDD]">
-            これは<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか？
-          </p>
-          <p className="mt-1 text-xs text-[#B6B0A5]">
-            Bagaimana mengatakan ini dalam bahasa Jepang?
-          </p>
-          <p className="mt-3 text-xs leading-6 text-[#A9A398]">
-            Ganti benda yang ditunjuk atau kata yang ingin kamu tanyakan.
-            Dengarkan jawaban, lalu coba ucapkan kembali.
-          </p>
-        </div>
+        <GrammarPatternDisplay
+          title="Menanyakan nama suatu benda dalam bahasa Jepang"
+          formula="[Benda yang ditunjuk] + は + [bahasa yang digunakan] + で + 何と + 言いますか。"
+          examples={[{
+            japanese: "これは日本語で何と言いますか？",
+            translation: "Bagaimana mengatakan ini dalam bahasa Jepang?",
+          }]}
+          visual={IRODORI_STARTER_2_VISUAL}
+          note="Ganti benda yang ditunjuk atau kata yang ingin kamu tanyakan. Dengarkan jawaban, lalu coba ucapkan kembali."
+        />
       </section>
 
       <section className="space-y-4">

@@ -14,6 +14,7 @@ import IrodoriConversation, {
 } from "@/components/IrodoriConversation";
 import JapaneseReading, { IrodoriRubyText } from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
+import GrammarPatternDisplay, { type GrammarPatternVisual } from "@/components/GrammarPatternDisplay";
 import { formatGrammarNotation } from "@/lib/japanese-text";
 import {
   completeIrodoriLesson,
@@ -53,7 +54,7 @@ export type IrodoriLessonContent = {
   readingArticle?: { title: string; lead: string; paragraphs: { japanese: ReactNode; romaji?: string; translation: string }[] };
   vocabRows: [string, string, string][];
   kanjiWords: [string, string, string][];
-  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string }[];
+  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string; translation?: string; visual?: GrammarPatternVisual }[];
   writingPractice: {
     title: string;
     instruction: string;
@@ -166,7 +167,16 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">POLA TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Pola penting dalam pelajaran ini</h2></div>
-        {content.grammarNotes.map((item) => <article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-sm font-bold tracking-[0.02em] text-[#C8A9EA]"><IrodoriRubyText>{item.title}</IrodoriRubyText></p><p className="mt-2 whitespace-pre-line font-mincho text-sm leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p><p className="mt-2 font-mincho text-base leading-8 text-[#D6C2EC]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p><p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p></article>)}
+        {content.grammarNotes.map((item) => (
+          <GrammarPatternDisplay
+            key={item.title}
+            title={item.title}
+            formula={item.pattern}
+            examples={[{ japaneseNode: item.example, translation: item.translation, romaji: item.romaji }]}
+            note={item.note}
+            visual={item.visual}
+          />
+        ))}
       </section>
 
       <section className="space-y-4 rounded-2xl border border-[#80619B]/25 bg-[#2A2333]/60 p-4 md:p-5">
