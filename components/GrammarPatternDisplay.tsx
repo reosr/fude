@@ -452,28 +452,35 @@ function kanaToRomaji(value: string): string {
 }
 
 /** Romaji dari satu blok. Kanji dibaca lewat furigana yang sudah ditempel; kanji tanpa bacaan dibiarkan. */
+const STEM_BEFORE_PARTICLE =
+  "これ|それ|あれ|どれ|ここ|そこ|あそこ|どこ|こちら|そちら|あちら|どちら|だれ|なに|なん|わたし|あなた|あのひと|あのかた|みなさん|いま|きょう|あした|きのう|まいにち|ともだち|せんせい|がくせい|かいしゃいん|ひと|みせ|やすみ|ミラー|いっしょ";
+const NA_ADJ_STEM = "きれい|げんき|ひま|すき|きらい|にぎやか|しんせつ|たいへん|いや|まじめ|ていねい|じょうず|へた|べんり|ゆうめい|しずか";
+
 function segmentRomaji(rawText: string): string {
   const html = renderGlossedSegment(rawText.trim());
   let kana = html
     .replace(/<ruby>[^<]*<rt>([^<]*)<\/rt><\/ruby>/g, "\u0001$1\u0002")
     .replace(/<[^>]+>/g, "")
     .replace(/&[a-z#0-9]+;/g, "")
-    .replace(/[（(][ぁ-ゖァ-ヺー]+[）)]/g, "");
-  // Pisahkan kata seperti di kamus app: partikel setelah kanji/katakana/さん, lalu penutup です／ます di akhir.
+    .replace(/[（(][ぁ-ゖァ-ヺー]+[）)]/g, "")
+    .replace(/[〜～]/g, "~");
+  // Partikel setelah kata benda (kanji／katakana／さん／kata dasar umum); kata utuh seperti えいが, さかな, とても tidak dipecah.
   kana = kana
-    .replace(/([\u0002ァ-ヺー]|さん)([はがをのにでとも])(?![ぁ-ゖ])/g, "$1 $2 ")
-    .replace(/([\u0002ァ-ヺー]|さん)(の)/g, "$1 $2 ")
-    .replace(/([ぁ-ゖ\u0002ァ-ヺー]{2,}?)(は|が|を|も|に|で|と|へ)$/, "$1 $2")
-    .replace(/(?<!どん|こん|そん|あん)(?<=[\u0002ァ-ヺーぁ-ゖ])な(?=\u0001)/g, " な ")
-    // な-adjektiva: 有名な → yuumei na, きれいな → kirei na (kecuali どんな／こんな／おおきな dst.)
-    .replace(/([\u0002ァ-ヺー])な(?![ぁ-ゖ])/g, "$1 な")
-    .replace(/([ぁ-ゖ\u0002]{2,})な$/, (m, w) => (/^(どん|こん|そん|あん|おおき|ちいさ|おかし|いろんな?)$/.test(w) || /(どん|こん|そん|あん|おおき|ちいさ)$/.test(w) ? m : w + " な"))
+    .replace(/([\u0002ァ-ヺー]|さん|ちゃん|くん)([はがをのにでとも])(?![ぁ-ゖ])/g, "$1 $2 ")
+    .replace(new RegExp("(^|\\s)(" + STEM_BEFORE_PARTICLE + ")(は|が|を|も|に|で|と|へ|の)(?![ぁ-ゖ])", "g"), "$1$2 $3 ")
     .replace(/(.)(でしたか|ですか|ですが|でした|です)([。、．，.,?？]*)$/, "$1 $2$3")
     // ます／ません tetap menempel pada kata kerja (imasu, arimasu); hanya か, でした, じゃ／では yang dipisah
     .replace(/(ません)(でした)/g, "$1 $2")
-    .replace(/(?<=.)(じゃ|では)(?=あり|ない)/g, " $1 ");
-  kana = kana
-    .replace(/(どんな|こんな|そんな|あんな|この|その|あの|どの)(?=\u0001)/g, "$1 ")
+    .replace(/(?<=.)(じゃ|では)(?=あり|ない)/g, " $1 ")
+    // な-adjektiva: 有名な → yuumei na, きれいな → kirei na (bukan さかな, どんな, おおきな)
+    .replace(/([\u0002ァ-ヺー])な(?![ぁ-ゖ])/g, "$1 な")
+    .replace(/(\u0002[ぁ-ゖ]{0,2}か)な$/, "$1 な")
+    .replace(new RegExp("(" + NA_ADJ_STEM + ")な$"), "$1 な")
+    .replace(/(?<!どん|こん|そん|あん)(?<=[\u0002ァ-ヺーぁ-ゖ])な(?=\u0001)/g, " な ")
+    // Frasa tetap
+    .replace(/(どんな|こんな|そんな|あんな|この|その|あの|どの)(?=\u0001|ひと|かた)/g, "$1 ")
+    .replace(/(?<=.)(ございます)/g, " $1")
+    .replace(/(どうぞ|ありがとう)(?=.)/g, (m, w, off, str) => (str.slice(off + w.length).startsWith("ござい") ? m : w + " "))
     .replace(/(でした|です|ました|ます|ません|ましょう)(か|が)/g, "$1 $2");
   kana = kana.replace(/\u0001/g, "").replace(/\u0002/g, "");
   return kanaToRomaji(kana).replace(/。|．/g, ".").replace(/、|，/g, ",").replace(/？/g, "?").replace(/\s+/g, " ").replace(/\s+([.,?])/g, "$1").trim();
