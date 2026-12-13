@@ -1,8 +1,62 @@
 // DIHASILKAN otomatis dari anotasi peran kata. Kunci: "LEVEL:bab:indeks-pola" (sama seperti MINNA_GRAMMAR_VISUALS).
 // Format teks: [peran:teks]  peran = n1 n2 n3 v adj adv time place q. Teks di luar tag = partikel/pelengkap.
 import type { ColoredGrammarData } from "@/components/SentencePattern";
+import type { GrammarPatternVisual, GrammarColorSegment } from "@/components/GrammarPatternDisplay";
+import { MINNA_GRAMMAR_VISUALS } from "@/lib/grammar-visuals";
 
-export const MINNA_GRAMMAR_COLORS: Record<string, ColoredGrammarData> = {
+const LEGACY_ROLE_TO_CLAUDE_ROLE = {
+  topic: "n1",
+  predicate: "n2",
+  action: "v",
+  object: "n2",
+  subject: "n2",
+  reason: "adv",
+  destination: "place",
+  location: "place",
+  method: "n3",
+  time: "time",
+  quantity: "adv",
+  relation: "adv",
+  question: "q",
+  qmark: "q",
+  polite: "p",
+  modifier: "adv",
+} as const;
+
+function toClaudeTaggedSegment(segment: GrammarColorSegment): string {
+  const text = segment.text
+    .replace(/<br\\s*\\/?\\s*>/gi, "\\n")
+    .replace(/\\[/g, "［")
+    .replace(/\\]/g, "］");
+  const role = segment.role
+    ? LEGACY_ROLE_TO_CLAUDE_ROLE[segment.role]
+    : undefined;
+  return role ? `[${role}:${text}]` : text;
+}
+
+/**
+ * Memindahkan anotasi visual lama ke format SentencePattern/Claude.
+ * Teks, urutan, dan batas potongan dipertahankan; yang diganti hanya renderer/paletnya.
+ */
+export function grammarVisualToColoredData(
+  visual: GrammarPatternVisual,
+  fallbackFormula = "",
+): ColoredGrammarData {
+  const formula = visual.formulaSegments?.length
+    ? visual.formulaSegments.map(toClaudeTaggedSegment).join("")
+    : fallbackFormula;
+
+  return {
+    formula,
+    examples: (visual.examples ?? []).map((example) => ({
+      jp: (example.japanese ?? []).map(toClaudeTaggedSegment).join(""),
+      id: (example.translation ?? []).map(toClaudeTaggedSegment).join(""),
+    })),
+    note: visual.explanations?.map((item) => item.text).filter(Boolean).join("\\n"),
+  };
+}
+
+const CLAUDE_MINNA_GRAMMAR_COLORS: Record<string, ColoredGrammarData> = {
   "N5:1:0": {
     "formula": "[n1:N1]は[n2:N2]です",
     "formulaId": "[n1:N1] adalah [n2:N2]",
@@ -245,6 +299,20 @@ export const MINNA_GRAMMAR_COLORS: Record<string, ColoredGrammarData> = {
       }
     ]
   }
+};
+
+// Anotasi Minna sebelumnya tetap dipakai sebagai fallback yang sudah dikonversi ke gaya Claude.
+// Jika suatu pola memiliki anotasi Claude yang lebih baru, data Claude akan menimpanya.
+const LEGACY_MINNA_GRAMMAR_COLORS = Object.fromEntries(
+  Object.entries(MINNA_GRAMMAR_VISUALS).map(([key, visual]) => [
+    `N5:${key}`,
+    grammarVisualToColoredData(visual),
+  ]),
+) as Record<string, ColoredGrammarData>;
+
+export const MINNA_GRAMMAR_COLORS: Record<string, ColoredGrammarData> = {
+  ...LEGACY_MINNA_GRAMMAR_COLORS,
+  ...CLAUDE_MINNA_GRAMMAR_COLORS,
 };
 
 // Irodori: anotasi memakai parser, palet, dan komponen SentencePattern yang sama.

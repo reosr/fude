@@ -16,6 +16,8 @@ import JapaneseReading, { IrodoriRubyText } from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
 import GrammarPatternDisplay from "@/components/GrammarPatternDisplay";
 import SentencePattern, { type ColoredGrammarData } from "@/components/SentencePattern";
+import type { GrammarPatternVisual } from "@/components/GrammarPatternDisplay";
+import { grammarVisualToColoredData } from "@/lib/grammar-colors";
 import {
   completeIrodoriLesson,
   saveIrodoriSelfEvaluation,
@@ -54,7 +56,7 @@ export type IrodoriLessonContent = {
   readingArticle?: { title: string; lead: string; paragraphs: { japanese: ReactNode; romaji?: string; translation: string }[] };
   vocabRows: [string, string, string][];
   kanjiWords: [string, string, string][];
-  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string; translation?: ReactNode; colored?: ColoredGrammarData }[];
+  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string; translation?: ReactNode; colored?: ColoredGrammarData; visual?: GrammarPatternVisual }[];
   writingPractice: {
     title: string;
     instruction: string;
@@ -167,22 +169,28 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">POLA TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Pola penting dalam pelajaran ini</h2></div>
-        {content.grammarNotes.map((item) => (
-          <div key={item.title} className="space-y-3">
-            <GrammarPatternDisplay
-              title={item.title}
-              formula={item.colored ? undefined : item.pattern}
-              examples={item.colored ? [] : [{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
-              intro={item.note}
-            />
-            {item.colored && (
-              <SentencePattern
-                {...item.colored}
-                className="my-3 text-[#EAE6DD]"
+        {content.grammarNotes.map((item) => {
+          const colored =
+            item.colored ??
+            (item.visual ? grammarVisualToColoredData(item.visual, item.pattern) : undefined);
+
+          return (
+            <div key={item.title} className="space-y-3">
+              <GrammarPatternDisplay
+                title={item.title}
+                formula={colored ? undefined : item.pattern}
+                examples={colored ? [] : [{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
+                intro={item.note}
               />
-            )}
-          </div>
-        ))}
+              {colored && (
+                <SentencePattern
+                  {...colored}
+                  className="my-3 text-[#EAE6DD]"
+                />
+              )}
+            </div>
+          );
+        })}
       </section>
 
       <section className="space-y-4 rounded-2xl border border-[#80619B]/25 bg-[#2A2333]/60 p-4 md:p-5">
