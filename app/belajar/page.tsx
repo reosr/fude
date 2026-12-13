@@ -15,8 +15,6 @@ import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
 import GrammarPatternDisplay, { GrammarInlineText } from "@/components/GrammarPatternDisplay";
 import { MINNA_GRAMMAR_VISUALS } from "@/lib/grammar-visuals";
-import SentencePattern from "@/components/SentencePattern";
-import { MINNA_GRAMMAR_COLORS } from "@/lib/grammar-colors";
 import AudioButton from "@/components/AudioButton";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import SentencePractice from "@/components/SentencePractice";
@@ -1093,12 +1091,6 @@ const playAudio = () => {
                     glossary={(babData.vocab ?? []).map((v) => ({ word: v.kanji, reading: v.kana, meaning: v.meaning }))}
                     dialogue={g.dialogue}
                   />
-                  {MINNA_GRAMMAR_COLORS[`${babData.level}:${babData.bab}:${i}`] && (
-                    <SentencePattern
-                      {...MINNA_GRAMMAR_COLORS[`${babData.level}:${babData.bab}:${i}`]}
-                      className="my-3 text-[#EAE6DD]"
-                    />
-                  )}
                   {(g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
                     <div className="furigana-inline my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
                       {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span><GrammarInlineText value={g.nuance} /></p>}
