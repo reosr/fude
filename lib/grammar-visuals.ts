@@ -488,7 +488,17 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     formulaSegments: [s("[Benda]", "topic"), s(" + は", "topic"), s(" + どこの + [benda yang ditanyakan]", "question"), s(" + ですか。", "question")],
     examples: [
       example([{text:"これ",role:"topic"},{text:"は",role:"topic"},{text:"どこの時計ですか。",role:"question"}],[{text:"Jam ini",role:"topic"},{text:" berasal dari negara mana?",role:"question"}]),
-      example([{text:"日本の時計です。",role:"predicate"}],[{text:"Jam buatan Jepang.",role:"predicate"}]),
+      example(
+        [
+          { text: "日本の", role: "relation", note: "の menyambung 日本 ke 時計: jam yang berasal dari Jepang. Bagian sebelum の menerangkan bagian sesudahnya." },
+          { text: "時計", role: "predicate" },
+          { text: "です。", role: "predicate" },
+        ],
+        [
+          { text: "Jam", role: "predicate" },
+          { text: " buatan Jepang.", role: "relation" },
+        ],
+      ),
       example([{"text":"この車","role":"topic"},{"text":"は","role":"topic"},{"text":"どこの車ですか。","role":"question"}], [{"text":"Mobil ini","role":"topic"},{"text":" buatan negara mana?","role":"question"}]),
     ],
     explanations: [{
