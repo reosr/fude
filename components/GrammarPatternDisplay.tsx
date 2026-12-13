@@ -24,6 +24,7 @@ export type GrammarRole =
   | "quantity"
   | "relation"
   | "question"
+  | "qmark"
   | "modifier";
 
 export type GrammarColorSegment = {
@@ -71,6 +72,8 @@ type GrammarPatternDisplayProps = {
   examples?: GrammarPatternExample[];
   dialogue?: GrammarDialogueTurn[];
   visual?: GrammarPatternVisual;
+  /** Kamus kecil (mis. kosakata bab) agar tooltip bisa menjelaskan arti kata yang di-hover. */
+  glossary?: GrammarGlossaryEntry[];
   className?: string;
 };
 
@@ -89,6 +92,8 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   quantity: "#C7F36B",
   relation: "#F0ABFC",
   question: "#FDBA74",
+  // Penanda tanya: か di ujung kalimat Jepang dan tanda tanya di terjemahan (satu warna, blok penuh).
+  qmark: "#FF4D8D",
   modifier: "#E2E8F0",
 };
 
@@ -148,6 +153,10 @@ const DEFAULT_GRAMMAR_ROLE_EXPLANATIONS: Record<
     title: "Pertanyaan",
     text: "Menandai bagian yang digunakan untuk menanyakan informasi, seperti kata tanya atau partikel か.",
   },
+  qmark: {
+    title: "Penanda tanya",
+    text: "Partikel か di akhir kalimat berfungsi seperti tanda tanya (?). Kalimat yang diakhiri か otomatis menjadi pertanyaan.",
+  },
   modifier: {
     title: "Penerang",
     text: "Memberikan keterangan tambahan atau membatasi makna kata lain yang diterangkan.",
@@ -158,14 +167,14 @@ function getCompleteVisualExplanations(visual?: GrammarPatternVisual) {
   if (!visual) return [];
 
   const usedRoles = new Set<GrammarRole>();
-  visual.formulaSegments?.forEach((segment) => {
+  mergeSegments(visual.formulaSegments ?? []).forEach((segment) => {
     if (segment.role) usedRoles.add(segment.role);
   });
   visual.examples?.forEach((example) => {
-    example.japanese?.forEach((segment) => {
+    mergeSegments(example.japanese ?? []).forEach((segment) => {
       if (segment.role) usedRoles.add(segment.role);
     });
-    example.translation?.forEach((segment) => {
+    mergeSegments(example.translation ?? []).forEach((segment) => {
       if (segment.role) usedRoles.add(segment.role);
     });
   });
@@ -257,6 +266,7 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
   quantity: "Jumlah",
   relation: "Hubungan",
   question: "Tanya",
+  qmark: "Tanda tanya",
   modifier: "Penerang",
 };
 
@@ -267,15 +277,37 @@ const POLITE_TAIL = /^(です|でした|ます|ました)[。．.]?$/;
 
 const isQuestionMark = (text: string) => /^[?？]$/.test(text.trim());
 
-// Tanda tanya di ujung blok pertanyaan dijadikan blok sendiri, supaya sepadan dengan か／ですか di kalimat Jepang.
+// か penutup kalimat tanya: didahului です／ます dst. (kata tak tentu seperti どこか tidak ikut terpecah).
+const FINAL_KA = /^(.*(?:です|でした|ます|ました|ません|ませんでした|でしょう))か([。．]?)$/;
+
+/**
+ * Jadikan penanda tanya blok sendiri berperan "qmark": "?" di ujung terjemahan dan か di ujung kalimat
+ * Jepang. Dengan begitu keduanya satu warna dan saling dipasangkan.
+ */
 function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] {
-  if (segment.role !== "question" || isQuestionMark(segment.text)) return [segment];
-  const match = segment.text.match(/^(.*\S)\s*([?？])\s*$/);
-  if (!match) return [segment];
-  return [
-    { ...segment, text: match[1] },
-    { text: match[2], role: "question" },
-  ];
+  const text = segment.text;
+  const trimmed = text.trim();
+  if (isQuestionMark(trimmed)) return [{ ...segment, role: "qmark" }];
+
+  const lone = trimmed.match(/^か([。．]?)$/);
+  if (lone) {
+    return [{ ...segment, text: "か", role: "qmark" }, ...(lone[1] ? [{ text: lone[1] }] : [])];
+  }
+
+  const mark = text.match(/^(.*\S)\s*([?？])\s*$/);
+  if (mark) {
+    return [...splitQuestionMark({ ...segment, text: mark[1] }), { text: mark[2], role: "qmark" as const }];
+  }
+
+  const ka = trimmed.match(FINAL_KA);
+  if (ka) {
+    return [
+      { ...segment, text: ka[1] },
+      { text: "か", role: "qmark" as const },
+      ...(ka[2] ? [{ text: ka[2] }] : []),
+    ];
+  }
+  return [segment];
 }
 
 /** Gabungkan segmen sejenis yang bersebelahan, dan tempelkan です／ます ke kata sebelumnya. */
@@ -283,11 +315,7 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const out: GrammarColorSegment[] = [];
   for (const segment of segments.flatMap(splitQuestionMark)) {
     const last = out[out.length - 1];
-    const sameRole =
-      last &&
-      segment.role &&
-      last.role === segment.role &&
-      isQuestionMark(last.text) === isQuestionMark(segment.text);
+    const sameRole = last && segment.role && last.role === segment.role;
     const politeTail = last?.role && POLITE_TAIL.test(segment.text.trim());
     if (sameRole || politeTail) {
       last.text += segment.text;
@@ -325,6 +353,38 @@ function plainText(value: string): string {
     .replace(/<[^>]+>/g, "")
     .replace(/[（(][ぁ-ゖァ-ヺー]+[）)]/g, "")
     .trim();
+}
+
+/** Entri kamus kecil untuk tooltip (mis. dari kosakata bab). */
+export type GrammarGlossaryEntry = { word: string; reading?: string; meaning: string };
+
+/** Cari kata di dalam teks blok yang ada di glosarium: utamakan yang terpanjang, tanpa tumpang tindih. */
+function lookupWords(text: string, glossary?: GrammarGlossaryEntry[]): GrammarGlossaryEntry[] {
+  if (!glossary?.length || !text) return [];
+  const clean = text.replace(/[。．、？?！!\s]/g, "");
+  const hits: { start: number; end: number; entry: GrammarGlossaryEntry }[] = [];
+  for (const entry of glossary) {
+    const forms = [entry.word, entry.reading]
+      .filter((value): value is string => Boolean(value))
+      .flatMap((value) => value.split(/[／/]/))
+      .map((value) => value.replace(/[〜～]/g, "").trim())
+      .filter(Boolean);
+    for (const form of forms) {
+      if (form.length < 2 && /^[\u3040-\u309f]$/.test(form)) continue; // satu huruf hiragana terlalu ambigu
+      const at = clean.indexOf(form);
+      if (at >= 0) hits.push({ start: at, end: at + form.length, entry });
+    }
+  }
+  hits.sort((x, y) => y.end - y.start - (x.end - x.start) || x.start - y.start);
+  const taken: typeof hits = [];
+  for (const hit of hits) {
+    const overlaps = taken.some((t) => hit.start < t.end && t.start < hit.end);
+    if (!overlaps && !taken.some((t) => t.entry === hit.entry)) taken.push(hit);
+  }
+  return taken
+    .sort((x, y) => x.start - y.start)
+    .slice(0, 4)
+    .map((hit) => hit.entry);
 }
 
 type ChunkInfo = {
@@ -387,6 +447,8 @@ const PARTICLE_HELP: Record<string, string> = {
   ですか: "です = penutup sopan, か = penanda pertanyaan (padanan tanda tanya di terjemahan).",
   でしたか: "でした = penutup sopan bentuk lampau, か = penanda pertanyaan.",
   ませんか: "Ajakan atau pertanyaan sopan, mis. “maukah Anda…?”.",
+  ましょう: "Ajakan: “mari…” atau “ayo…”.",
+  ません: "Bentuk negatif sopan: “tidak…”.",
   ましたか: "Pertanyaan sopan bentuk lampau, mis. “sudahkah…?”.",
   から: "“Dari” (titik awal) atau “karena” (alasan).",
   まで: "“Sampai” (titik akhir waktu atau tempat).",
@@ -403,13 +465,13 @@ const PARTICLE_HELP: Record<string, string> = {
   の: "Menyambung dua kata benda (milik, asal, atau jenis). Bagian sebelum の menerangkan bagian sesudahnya.",
   も: "“Juga”: menggantikan は, が, atau を untuk hal yang sama.",
   と: "“Dan” atau “bersama”.",
-  か: "Penanda pertanyaan di akhir kalimat.",
+  か: "Penanda pertanyaan di akhir kalimat, seperti tanda tanya (?).",
   や: "“Dan” untuk daftar contoh (tidak lengkap).",
 };
 
 // Urutan penting: yang panjang dicek lebih dulu.
 const PARTICLE_KEYS = [
-  "ですか", "でしたか", "ませんか", "ましたか", "から", "まで", "でした", "ました",
+  "ですか", "でしたか", "ませんか", "ましたか", "ましょう", "から", "まで", "でした", "ました", "ません",
   "です", "ます", "は", "が", "を", "に", "へ", "で", "の", "も", "と", "か", "や",
 ];
 
@@ -440,6 +502,8 @@ type TipInfo = {
   /** Padanan di baris satunya. */
   pair?: { label: string; text: string };
   particles?: string[];
+  /** Arti kata dari glosarium. */
+  words?: GrammarGlossaryEntry[];
   /** Catatan khusus blok dari data. */
   note?: string;
 };
@@ -540,6 +604,21 @@ function RoleTooltip({
           <p className="mt-0.5 text-sm font-semibold text-[#F1EBDD]">{info.pair.text}</p>
         </div>
       )}
+      {info.words && info.words.length > 0 && (
+        <div className="mt-2 space-y-0.5">
+          <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#9AA1AD]">Arti kata</p>
+          {info.words.map((entry) => (
+            <p key={entry.word} className="text-xs leading-5 text-[#E5E1D8]">
+              <span className="font-mincho font-bold" style={{ color }}>{entry.word}</span>
+              {entry.reading && entry.reading !== entry.word && (
+                <span className="text-[#9AA1AD]"> ({entry.reading})</span>
+              )}
+              {" = "}
+              {entry.meaning}
+            </p>
+          ))}
+        </div>
+      )}
       {info.particles && info.particles.length > 0 && (
         <ul className="mt-2 space-y-1 border-t border-white/10 pt-2">
           {info.particles.map((key) => (
@@ -568,6 +647,7 @@ function ColorSegments({
   link,
   api,
   info,
+  glossary,
 }: {
   segments: GrammarColorSegment[];
   size?: "large" | "formula" | "translation";
@@ -584,6 +664,8 @@ function ColorSegments({
    * Dengan ini nomor mengikuti kalimat Jepang. Tanpa ini nomor berurutan 1, 2, 3.
    */
   info?: ChunkInfo[];
+  /** Kamus kecil untuk menjelaskan arti kata di tooltip. */
+  glossary?: GrammarGlossaryEntry[];
 }) {
   const sizeClass =
     size === "formula"
@@ -684,16 +766,33 @@ function ColorSegments({
               text: chunkInfo.pair,
             }
           : undefined,
-        particles: isJapanese ? findParticles(plain) : undefined,
+        // Blok Jepang: jelaskan isinya sendiri. Blok terjemahan: jelaskan padanan Jepangnya.
+        particles:
+          role === "qmark"
+            ? undefined
+            : isJapanese
+              ? findParticles(plain)
+              : chunkInfo?.pair
+                ? findParticles(chunkInfo.pair)
+                : undefined,
+        words: lookupWords(isJapanese ? plain : (chunkInfo?.pair ?? ""), glossary),
         note: segment.note,
       };
 
-      const style = {
-        color,
-        background: "color-mix(in srgb, " + color + " " + (linked ? 30 : 15) + "%, transparent)",
-        boxShadow:
-          "inset 0 -2.5px 0 " + color + (linked ? ", 0 0 0 2px color-mix(in srgb, " + color + " 65%, transparent)" : ""),
-      };
+      const ring = "0 0 0 2px color-mix(in srgb, " + color + " 65%, transparent)";
+      // Penanda tanya berupa blok penuh supaya langsung beda dari kata tanya (oranye).
+      const style =
+        role === "qmark"
+          ? {
+              color: "#12161B",
+              background: color,
+              boxShadow: linked ? ring : "inset 0 -2.5px 0 rgba(0,0,0,0.25)",
+            }
+          : {
+              color,
+              background: "color-mix(in srgb, " + color + " " + (linked ? 30 : 15) + "%, transparent)",
+              boxShadow: "inset 0 -2.5px 0 " + color + (linked ? ", " + ring : ""),
+            };
 
       return (
         <span key={index} className="inline-flex flex-col items-center gap-0.5">
@@ -766,7 +865,9 @@ function GrammarExampleView({
   link,
   api,
   first = false,
+  glossary,
 }: {
+  glossary?: GrammarGlossaryEntry[];
   example: GrammarPatternExample;
   visual?: GrammarExampleVisual;
   orderNote?: string | null;
@@ -782,7 +883,7 @@ function GrammarExampleView({
   return (
     <div className={first ? "space-y-2" : "space-y-2 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
       {hasJapaneseSegments ? (
-        <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} />
+        <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
       ) : example.japaneseNode !== undefined ? (
         <div className="text-center">
           <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]">
@@ -794,7 +895,7 @@ function GrammarExampleView({
       ) : null}
 
       {hasTranslationSegments ? (
-        <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={hasJapaneseSegments ? analysis.id : undefined} />
+        <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={hasJapaneseSegments ? analysis.id : undefined} glossary={glossary} />
       ) : example.translationNode !== undefined ? (
         <div className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translationNode}</div>
       ) : example.translation ? (
@@ -887,6 +988,7 @@ export default function GrammarPatternDisplay({
   examples = [],
   dialogue = [],
   visual,
+  glossary,
   className = "",
 }: GrammarPatternDisplayProps) {
   const openingText = intro ?? explanation;
@@ -941,7 +1043,7 @@ export default function GrammarPatternDisplay({
   const usedRoles = useMemo(() => {
     const seen: GrammarRole[] = [];
     const add = (segments?: GrammarColorSegment[]) =>
-      segments?.forEach((segment) => {
+      mergeSegments(segments ?? []).forEach((segment) => {
         if (segment.role && !seen.includes(segment.role)) seen.push(segment.role);
       });
     add(visual?.formulaSegments);
@@ -1007,7 +1109,7 @@ export default function GrammarPatternDisplay({
 
           {firstExample && (
             <div className={formula ? "border-t border-white/[0.12] pt-4" : ""}>
-              <GrammarExampleView example={firstExample} visual={visual?.examples?.[0]} orderNote={orderNotes[0]} scope="ex0" link={link} api={api} first />
+              <GrammarExampleView example={firstExample} visual={visual?.examples?.[0]} orderNote={orderNotes[0]} scope="ex0" link={link} api={api} first glossary={glossary} />
             </div>
           )}
         </section>
@@ -1020,7 +1122,7 @@ export default function GrammarPatternDisplay({
       {additionalExamples.length > 0 && (
         <section className="space-y-3">
           {additionalExamples.map((example, index) => (
-            <GrammarExampleView key={index + 1} example={example} visual={visual?.examples?.[index + 1]} orderNote={orderNotes[index + 1]} scope={"ex" + (index + 1)} link={link} api={api} />
+            <GrammarExampleView key={index + 1} example={example} visual={visual?.examples?.[index + 1]} orderNote={orderNotes[index + 1]} scope={"ex" + (index + 1)} link={link} api={api} glossary={glossary} />
           ))}
         </section>
       )}
