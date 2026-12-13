@@ -717,7 +717,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Jam", role: "subject" },
-          { text: " buatan Jepang.", role: "relation" },
+          { text: " Jepang.", role: "relation" },
         ],
       ),
       example(
@@ -1403,7 +1403,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"少し",role:"modifier"},{text:"休みましょう。",role:"action"}],[{text:"Ayo istirahat",role:"action"},{text:" sebentar.",role:"modifier"}]),
       example([{text:"いっしょに",role:"relation"},{text:"昼ごはん",role:"object"},{text:"を",role:"object"},{text:"食べましょう。",role:"action"}], [{"text":"Ayo menyantap","role":"action"},{"text":" hidangan siang","role":"object"},{"text":" bersama.","role":"relation"}]),
-      example([{"text":"ここ","role":"location"},{"text":"で","role":"location"},{"text":"少し","role":"modifier"},{"text":"休みましょう。","role":"action"}], [{"text":"Ayo istirahat","role":"action"},{"text":" sebentar","role":"modifier"},{"text":" di sini.","role":"location"}]),
+      example([{"text":"ここ","role":"location"},{"text":"で","role":"location"},{"text":"少し","role":"modifier"},{"text":"休みましょう。","role":"action"}], [{"text":"Mari istirahat","role":"action"},{"text":" sebentar","role":"modifier"},{"text":" di sini.","role":"location"}]),
     ],
     explanations: [{
       role:"action", title:"Hijau — Ajakan melakukan kegiatan bersama",
@@ -1738,7 +1738,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "8:2": {
-    formulaSegments: [s("[い-adjektiva]", "modifier"), s(" + [N]", "topic"), s("  ／  "), s("[な-adjektiva]", "modifier"), s(" + な + [N]", "topic")],
+    formulaSegments: [s("[い-adjektiva]", "modifier"), s(" + [N]", "predicate"), s("  ／  "), s("[な-adjektiva]", "modifier"), s(" + な + [N]", "predicate")],
     examples: [
       example(
         [
