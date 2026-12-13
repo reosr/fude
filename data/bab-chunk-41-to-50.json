@@ -300,6 +300,10 @@
           {
             "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>に <ruby>遅<rt>おく</rt></ruby>れないように、<ruby>早<rt>はや</rt></ruby>く <ruby>家<rt>いえ</rt></ruby>を <ruby>出<rt>で</rt></ruby>ます。",
             "id": "Saya berangkat dari rumah lebih awal agar tidak terlambat naik kereta."
+          },
+          {
+            "kanji": "<ruby>忘<rt>わす</rt></ruby>れ<ruby>物<rt>もの</rt></ruby>をしないように、<ruby>出<rt>で</rt></ruby>かける <ruby>前<rt>まえ</rt></ruby>に かばんを <ruby>確認<rt>かくにん</rt></ruby>します。",
+            "id": "Saya memeriksa tas sebelum pergi agar tidak ada barang yang tertinggal."
           }
         ]
       },
@@ -888,6 +892,10 @@
           {
             "kanji": "もう <ruby>少<rt>すこ</rt></ruby>し <ruby>短<rt>みじか</rt></ruby>くして、この <ruby>写真<rt>しゃしん</rt></ruby>のように してください。",
             "id": "Tolong pendekkan sedikit lagi dan buat seperti foto ini."
+          },
+          {
+            "kanji": "<ruby>見本<rt>みほん</rt></ruby>みたいに <ruby>書<rt>か</rt></ruby>いてください。",
+            "id": "Tolong tulis seperti contoh."
           }
         ]
       }
@@ -1082,6 +1090,10 @@
           {
             "kanji": "<ruby>道<rt>みち</rt></ruby>が <ruby>分<rt>わ</rt></ruby>からないんですが、だれに <ruby>聞<rt>き</rt></ruby>いたら いいですか。",
             "id": "Saya tidak tahu jalan. Kepada siapa sebaiknya saya bertanya?"
+          },
+          {
+            "kanji": "パソコンが <ruby>動<rt>うご</rt></ruby>かないんですが、どうしたら いいですか。",
+            "id": "Komputer saya tidak berfungsi. Apa yang sebaiknya saya lakukan?"
           }
         ]
       },
@@ -1102,6 +1114,10 @@
           {
             "kanji": "<ruby>約束<rt>やくそく</rt></ruby>の <ruby>時間<rt>じかん</rt></ruby>に <ruby>遅<rt>おく</rt></ruby>れてしまいました。",
             "id": "Saya terlambat dari waktu yang sudah dijanjikan."
+          },
+          {
+            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>に <ruby>傘<rt>かさ</rt></ruby>を <ruby>忘<rt>わす</rt></ruby>れてしまいました。",
+            "id": "Saya tidak sengaja meninggalkan payung di kereta."
           }
         ]
       }

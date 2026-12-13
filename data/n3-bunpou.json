@@ -1091,6 +1091,10 @@
           {
             "kanji": "この<ruby>店<rt>みせ</rt></ruby>では、<ruby>珍<rt>めずら</rt></ruby>しい<ruby>魚<rt>さかな</rt></ruby>が<ruby>売<rt>う</rt></ruby>られていることもあります。",
             "id": "Di toko ini, ada kalanya ikan yang tidak biasa juga dijual."
+          },
+          {
+            "kanji": "<ruby>忙<rt>いそが</rt></ruby>しい<ruby>日<rt>ひ</rt></ruby>は、<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べないこともあります。",
+            "id": "Pada hari-hari sibuk, ada kalanya saya tidak makan siang."
           }
         ]
       },
@@ -1129,6 +1133,10 @@
           {
             "kanji": "<ruby>五<rt>ご</rt></ruby>メートルおきに<ruby>木<rt>き</rt></ruby>を<ruby>植<rt>う</rt></ruby>えました。",
             "id": "Pohon ditanam dengan jarak setiap lima meter."
+          },
+          {
+            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>は <ruby>十分<rt>じゅっぷん</rt></ruby>おきに <ruby>来<rt>き</rt></ruby>ます。",
+            "id": "Kereta datang setiap sepuluh menit."
           }
         ]
       },
@@ -1287,6 +1295,10 @@
           {
             "kanji": "<ruby>交通<rt>こうつう</rt></ruby>の<ruby>便<rt>べん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなり、<ruby>生活<rt>せいかつ</rt></ruby>は<ruby>不便<rt>ふべん</rt></ruby>になる<ruby>一方<rt>いっぽう</rt></ruby>です。",
             "id": "Akses transportasi semakin memburuk dan kehidupan semakin tidak praktis."
+          },
+          {
+            "kanji": "<ruby>町<rt>まち</rt></ruby>の <ruby>人口<rt>じんこう</rt></ruby>は <ruby>減<rt>へ</rt></ruby>る <ruby>一方<rt>いっぽう</rt></ruby>です。",
+            "id": "Jumlah penduduk kota itu terus menurun."
           }
         ]
       },
@@ -2752,6 +2764,10 @@
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>と<ruby>兄<rt>あに</rt></ruby>は、<ruby>野菜<rt>やさい</rt></ruby>が<ruby>嫌<rt>きら</rt></ruby>いだという<ruby>点<rt>てん</rt></ruby>でよく<ruby>似<rt>に</rt></ruby>ています。",
             "id": "Saya dan kakak laki-laki saya mirip dalam hal sama-sama tidak menyukai sayuran."
+          },
+          {
+            "kanji": "この <ruby>学校<rt>がっこう</rt></ruby>は、<ruby>留学生<rt>りゅうがくせい</rt></ruby>への <ruby>支援<rt>しえん</rt></ruby>が <ruby>充実<rt>じゅうじつ</rt></ruby>しているという <ruby>点<rt>てん</rt></ruby>で <ruby>評価<rt>ひょうか</rt></ruby>されています。",
+            "id": "Sekolah ini dinilai baik dari segi dukungan yang lengkap bagi pelajar asing."
           }
         ]
       },
@@ -4375,6 +4391,10 @@
           {
             "kanji": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しくて、すぐには<ruby>解<rt>と</rt></ruby>けそうにありません。",
             "id": "Soal ini sulit, sepertinya tidak akan bisa diselesaikan dengan cepat."
+          },
+          {
+            "kanji": "バスが <ruby>遅<rt>おく</rt></ruby>れているので、<ruby>会議<rt>かいぎ</rt></ruby>には <ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>いそうにありません。",
+            "id": "Karena bus terlambat, sepertinya saya tidak akan tiba tepat waktu untuk rapat."
           }
         ]
       },
@@ -4608,6 +4628,10 @@
           {
             "kanji": "<ruby>前回<rt>ぜんかい</rt></ruby>お<ruby>会<rt>あ</rt></ruby>いした<ruby>際<rt>さい</rt></ruby>に、<ruby>資料<rt>しりょう</rt></ruby>をいただきました。",
             "id": "Pada kesempatan kita bertemu sebelumnya, saya menerima dokumen."
+          },
+          {
+            "kanji": "ホテルにチェックインする <ruby>際<rt>さい</rt></ruby>に、パスポートを <ruby>見<rt>み</rt></ruby>せてください。",
+            "id": "Saat check-in di hotel, silakan tunjukkan paspor."
           }
         ]
       },
@@ -5546,6 +5570,10 @@
           {
             "kanji": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>では、すしとかてんぷらとかが<ruby>好<rt>す</rt></ruby>きです。",
             "id": "Untuk masakan Jepang, saya menyukai hidangan seperti sushi dan tempura."
+          },
+          {
+            "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>は、<ruby>料理<rt>りょうり</rt></ruby>をするとか、<ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>るとかして <ruby>過<rt>す</rt></ruby>ごします。",
+            "id": "Pada akhir pekan, saya menghabiskan waktu dengan kegiatan seperti memasak atau menonton film."
           }
         ]
       },
@@ -5670,6 +5698,10 @@
           {
             "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>には<ruby>社員<rt>しゃいん</rt></ruby>のほかに、<ruby>取引先<rt>とりひきさき</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>も<ruby>参加<rt>さんか</rt></ruby>しました。",
             "id": "Selain para karyawan, beberapa orang dari perusahaan mitra juga ikut menghadiri rapat."
+          },
+          {
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>には、<ruby>田中<rt>たなか</rt></ruby>さんのほかに、<ruby>山田<rt>やまだ</rt></ruby>さんも <ruby>参加<rt>さんか</rt></ruby>します。",
+            "id": "Selain Tanaka, Yamada juga ikut serta dalam rapat."
           }
         ]
       },
@@ -6555,6 +6587,10 @@
           {
             "kanji": "どんなに<ruby>難<rt>むずか</rt></ruby>しくても、<ruby>最後<rt>さいご</rt></ruby>までやり<ruby>遂<rt>と</rt></ruby>げてみせます。",
             "id": "Sesulit apa pun, saya akan menyelesaikannya sampai akhir."
+          },
+          {
+            "kanji": "<ruby>必<rt>かなら</rt></ruby>ず <ruby>自分<rt>じぶん</rt></ruby>で <ruby>最後<rt>さいご</rt></ruby>まで やってみせます。",
+            "id": "Saya pasti akan melakukannya sendiri sampai selesai untuk membuktikannya."
           }
         ]
       },
@@ -7490,6 +7526,10 @@
           {
             "kanji": "<ruby>困<rt>こま</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>黙<rt>だま</rt></ruby>ってはいられなかった。",
             "id": "Melihat orang yang sedang kesulitan, saya tidak bisa tinggal diam."
+          },
+          {
+            "kanji": "<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りが <ruby>近<rt>ちか</rt></ruby>いので、<ruby>休<rt>やす</rt></ruby>んではいられません。",
+            "id": "Karena tenggat waktunya sudah dekat, saya tidak bisa terus beristirahat."
           }
         ]
       },

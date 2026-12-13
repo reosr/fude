@@ -22,6 +22,10 @@
           {
             "kanji": "サントスさんは ブラジル<ruby>人<rt>じん</rt></ruby>です。",
             "id": "Santos adalah orang Brasil."
+          },
+          {
+            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>医者<rt>いしゃ</rt></ruby>です。",
+            "id": "Tanaka adalah dokter."
           }
         ]
       },
@@ -42,6 +46,10 @@
           {
             "kanji": "サントスさんは医者じゃありません。",
             "id": "Santos bukan dokter."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>会社員<rt>かいしゃいん</rt></ruby>じゃありません。",
+            "id": "Saya bukan karyawan perusahaan."
           }
         ]
       },
@@ -62,6 +70,10 @@
           {
             "kanji": "いいえ、<ruby>会社員<rt>かいしゃいん</rt></ruby>じゃありません。",
             "id": "Tidak, Miller bukan karyawan perusahaan."
+          },
+          {
+            "kanji": "<ruby>山田<rt>やまだ</rt></ruby>さんは <ruby>学生<rt>がくせい</rt></ruby>ですか。",
+            "id": "Apakah Yamada pelajar?"
           }
         ]
       },
@@ -82,6 +94,10 @@
           {
             "kanji": "私は東京大学の学生です。",
             "id": "Saya mahasiswa Universitas Tokyo."
+          },
+          {
+            "kanji": "<ruby>木村<rt>きむら</rt></ruby>さんは <ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>社員<rt>しゃいん</rt></ruby>です。",
+            "id": "Kimura adalah karyawan bank."
           }
         ]
       },
@@ -102,6 +118,10 @@
           {
             "kanji": "山田さんは先生です。木村さんも先生です。",
             "id": "Yamada adalah guru. Kimura juga guru."
+          },
+          {
+            "kanji": "<ruby>木村<rt>きむら</rt></ruby>さんも <ruby>日本人<rt>にほんじん</rt></ruby>です。",
+            "id": "Kimura juga orang Jepang."
           }
         ]
       },
@@ -122,6 +142,10 @@
           {
             "kanji": "<ruby>二十歳<rt>はたち</rt></ruby>です。",
             "id": "Berumur dua puluh tahun."
+          },
+          {
+            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>二十五歳<rt>にじゅうごさい</rt></ruby>です。",
+            "id": "Tanaka berumur 25 tahun."
           }
         ]
       }
@@ -408,6 +432,10 @@
           {
             "kanji": "あれは <ruby>学校<rt>がっこう</rt></ruby>です。",
             "id": "Itu di sana adalah sekolah."
+          },
+          {
+            "kanji": "これは <ruby>鞄<rt>かばん</rt></ruby>です。",
+            "id": "Ini tas."
           }
         ]
       },
@@ -428,6 +456,10 @@
           {
             "kanji": "これは本ですか、新聞ですか。",
             "id": "Ini buku atau koran?"
+          },
+          {
+            "kanji": "それは <ruby>辞書<rt>じしょ</rt></ruby>ですか、ノートですか。",
+            "id": "Itu kamus atau buku catatan?"
           }
         ]
       },
@@ -448,6 +480,10 @@
           {
             "kanji": "これは料理の本です。",
             "id": "Ini buku tentang masakan."
+          },
+          {
+            "kanji": "あれは <ruby>英語<rt>えいご</rt></ruby>の <ruby>辞書<rt>じしょ</rt></ruby>です。",
+            "id": "Itu kamus bahasa Inggris."
           }
         ]
       },
@@ -468,6 +504,10 @@
           {
             "kanji": "これは母の時計です。",
             "id": "Ini jam milik ibu saya."
+          },
+          {
+            "kanji": "あれは <ruby>山田<rt>やまだ</rt></ruby>さんの <ruby>自転車<rt>じてんしゃ</rt></ruby>です。",
+            "id": "Itu sepeda milik Yamada."
           }
         ]
       },
@@ -488,6 +528,10 @@
           {
             "kanji": "その傘はミラーさんのです。",
             "id": "Payung itu milik Miller."
+          },
+          {
+            "kanji": "この <ruby>辞書<rt>じしょ</rt></ruby>は <ruby>田中<rt>たなか</rt></ruby>さんのです。",
+            "id": "Kamus ini milik Tanaka."
           }
         ]
       },
@@ -508,6 +552,10 @@
           {
             "kanji": "あの <ruby>時計<rt>とけい</rt></ruby>は <ruby>田中<rt>たなか</rt></ruby>さんのです。",
             "id": "Jam yang di sana itu milik Tanaka."
+          },
+          {
+            "kanji": "あの <ruby>本<rt>ほん</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>のです。",
+            "id": "Buku yang di sana itu milik guru."
           }
         ]
       }
@@ -874,6 +922,10 @@
           {
             "kanji": "あそこは <ruby>図書館<rt>としょかん</rt></ruby>です。",
             "id": "Di sana perpustakaan."
+          },
+          {
+            "kanji": "ここは <ruby>日本語<rt>にほんご</rt></ruby>の <ruby>教室<rt>きょうしつ</rt></ruby>です。",
+            "id": "Di sini ruang kelas bahasa Jepang."
           }
         ]
       },
@@ -894,6 +946,10 @@
           {
             "kanji": "郵便局はあそこです。",
             "id": "Kantor pos ada di sana."
+          },
+          {
+            "kanji": "エレベーターはどこですか。",
+            "id": "Di mana lift?"
           }
         ]
       },
@@ -914,6 +970,10 @@
           {
             "kanji": "エレベーターは三階です。",
             "id": "Lift ada di lantai tiga."
+          },
+          {
+            "kanji": "<ruby>事務所<rt>じむしょ</rt></ruby>は <ruby>二階<rt>にかい</rt></ruby>です。",
+            "id": "Kantor ada di lantai dua."
           }
         ]
       },
@@ -934,6 +994,10 @@
           {
             "kanji": "出口はこちらです。",
             "id": "Pintu keluar ada di sebelah sini."
+          },
+          {
+            "kanji": "<ruby>銀行<rt>ぎんこう</rt></ruby>はこちらです。",
+            "id": "Bank ada di sebelah sini."
           }
         ]
       },
@@ -954,6 +1018,10 @@
           {
             "kanji": "この車はどこの車ですか。",
             "id": "Mobil ini buatan negara mana?"
+          },
+          {
+            "kanji": "あのカメラはどこのカメラですか。",
+            "id": "Kamera itu buatan negara mana?"
           }
         ]
       },
@@ -974,6 +1042,10 @@
           {
             "kanji": "これはイタリアの靴です。",
             "id": "Ini sepatu dari Italia."
+          },
+          {
+            "kanji": "これは <ruby>中国<rt>ちゅうごく</rt></ruby>の <ruby>時計<rt>とけい</rt></ruby>です。",
+            "id": "Ini jam buatan Tiongkok."
           }
         ]
       },
@@ -994,6 +1066,10 @@
           {
             "kanji": "その <ruby>時計<rt>とけい</rt></ruby>は <ruby>二万円<rt>にまんえん</rt></ruby>です。",
             "id": "Jam itu harganya 20.000 yen."
+          },
+          {
+            "kanji": "この <ruby>傘<rt>かさ</rt></ruby>は <ruby>五千円<rt>ごせんえん</rt></ruby>です。",
+            "id": "Payung ini harganya 5.000 yen."
           }
         ]
       }
@@ -1280,6 +1356,10 @@
           {
             "kanji": "<ruby>今<rt>いま</rt></ruby> <ruby>何時<rt>なんじ</rt></ruby>ですか。",
             "id": "Sekarang jam berapa?"
+          },
+          {
+            "kanji": "<ruby>今<rt>いま</rt></ruby>、<ruby>八時<rt>はちじ</rt></ruby>です。",
+            "id": "Sekarang pukul delapan."
           }
         ]
       },
@@ -1300,6 +1380,10 @@
           {
             "kanji": "会議は水曜日です。",
             "id": "Rapatnya hari Rabu."
+          },
+          {
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>火曜日<rt>かようび</rt></ruby>です。",
+            "id": "Besok hari Selasa."
           }
         ]
       },
@@ -1320,6 +1404,10 @@
           {
             "kanji": "店は十時から八時までです。",
             "id": "Toko buka dari pukul sepuluh sampai pukul delapan."
+          },
+          {
+            "kanji": "スーパーは <ruby>朝<rt>あさ</rt></ruby>九時から <ruby>夜<rt>よる</rt></ruby>九時までです。",
+            "id": "Supermarket buka dari pukul sembilan pagi sampai pukul sembilan malam."
           }
         ]
       },
@@ -1340,6 +1428,10 @@
           {
             "kanji": "毎晩十時に寝ます。",
             "id": "Setiap malam saya tidur pukul sepuluh."
+          },
+          {
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>七時<rt>しちじ</rt></ruby>に <ruby>朝<rt>あさ</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べます。",
+            "id": "Setiap pagi saya makan sarapan pukul tujuh."
           }
         ]
       },
@@ -1360,6 +1452,10 @@
           {
             "kanji": "私たちは午前九時から午後六時まで働きます。",
             "id": "Kami bekerja dari pukul sembilan pagi sampai pukul enam sore."
+          },
+          {
+            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>で <ruby>毎日<rt>まいにち</rt></ruby> <ruby>八時<rt>はちじ</rt></ruby>から <ruby>三時<rt>さんじ</rt></ruby>まで <ruby>勉強<rt>べんきょう</rt></ruby>します。",
+            "id": "Saya belajar di sekolah setiap hari dari pukul delapan sampai tiga."
           }
         ]
       },
@@ -1910,6 +2006,10 @@
           {
             "kanji": "<ruby>七時<rt>しちじ</rt></ruby>に <ruby>家<rt>いえ</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>ります。",
             "id": "Saya pulang ke rumah pukul tujuh."
+          },
+          {
+            "kanji": "<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>土曜日<rt>どようび</rt></ruby>に <ruby>友達<rt>ともだち</rt></ruby>の <ruby>家<rt>いえ</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Setiap hari Sabtu saya pergi ke rumah teman."
           }
         ]
       },
@@ -1930,6 +2030,10 @@
           {
             "kanji": "<ruby>歩<rt>ある</rt></ruby>いて <ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Saya pergi ke sekolah dengan berjalan kaki."
+          },
+          {
+            "kanji": "タクシーで <ruby>駅<rt>えき</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Saya pergi ke stasiun naik taksi."
           }
         ]
       },
@@ -1950,6 +2054,10 @@
           {
             "kanji": "家族と大阪へ行きます。",
             "id": "Saya pergi ke Osaka bersama keluarga."
+          },
+          {
+            "kanji": "<ruby>兄<rt>あに</rt></ruby>と <ruby>日本<rt>にほん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Saya pergi ke Jepang bersama kakak laki-laki."
           }
         ]
       },
@@ -1970,6 +2078,10 @@
           {
             "kanji": "三月十日に京都へ行きます。",
             "id": "Saya pergi ke Kyoto pada tanggal 10 Maret."
+          },
+          {
+            "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby>の <ruby>月曜日<rt>げつようび</rt></ruby>に <ruby>東京<rt>とうきょう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Saya pergi ke Tokyo pada hari Senin depan."
           }
         ]
       },
@@ -1990,6 +2102,10 @@
           {
             "kanji": "<ruby>三月二十日<rt>さんがつはつか</rt></ruby>です。",
             "id": "Tanggal 20 Maret."
+          },
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>の <ruby>誕生日<rt>たんじょうび</rt></ruby>は <ruby>十二月十日<rt>じゅうにがつとおか</rt></ruby>です。",
+            "id": "Ulang tahun ibu saya tanggal 10 Desember."
           }
         ]
       },
@@ -2010,6 +2126,10 @@
           {
             "kanji": "A: いつ <ruby>東京<rt>とうきょう</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>りますか。<br>B: <ruby>日曜日<rt>にちようび</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>ります。",
             "id": "A: Kapan Anda pulang ke Tokyo?<br>B: Saya pulang pada hari Minggu."
+          },
+          {
+            "kanji": "いつ <ruby>家<rt>いえ</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>りますか。",
+            "id": "Kapan kamu pulang ke rumah?"
           }
         ]
       },
@@ -2030,6 +2150,10 @@
           {
             "kanji": "A: <ruby>今晩<rt>こんばん</rt></ruby> <ruby>何<rt>なん</rt></ruby>で <ruby>帰<rt>かえ</rt></ruby>りますか。<br>B: <ruby>歩<rt>ある</rt></ruby>いて <ruby>帰<rt>かえ</rt></ruby>ります。",
             "id": "A: Nanti malam Anda pulang dengan apa?<br>B: Saya pulang dengan berjalan kaki."
+          },
+          {
+            "kanji": "<ruby>何<rt>なん</rt></ruby>で <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>書<rt>か</rt></ruby>きますか。",
+            "id": "Dengan apa kamu menulis bahasa Jepang?"
           }
         ]
       },
@@ -2050,6 +2174,10 @@
           {
             "kanji": "A: だれと <ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きますか。<br>B: ひとりで <ruby>行<rt>い</rt></ruby>きます。",
             "id": "A: Dengan siapa Anda pergi ke sekolah?<br>B: Saya pergi sendirian."
+          },
+          {
+            "kanji": "だれと <ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ますか。",
+            "id": "Dengan siapa kamu menonton film?"
           }
         ]
       }
@@ -2368,6 +2496,10 @@
           {
             "kanji": "<ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ます。",
             "id": "Saya menonton film."
+          },
+          {
+            "kanji": "<ruby>休<rt>やす</rt></ruby>みの日に <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みます。",
+            "id": "Pada hari libur saya membaca buku."
           }
         ]
       },
@@ -2416,6 +2548,10 @@
           {
             "kanji": "公園で友達とサッカーをします。",
             "id": "Saya bermain sepak bola bersama teman di taman."
+          },
+          {
+            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>で <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>します。",
+            "id": "Saya belajar bahasa Jepang di sekolah."
           }
         ]
       },
@@ -2436,6 +2572,10 @@
           {
             "kanji": "いっしょに公園へ行きませんか。",
             "id": "Maukah kamu pergi ke taman bersama?"
+          },
+          {
+            "kanji": "いっしょに <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べませんか。",
+            "id": "Maukah kamu makan siang bersama?"
           }
         ]
       },
@@ -2456,6 +2596,10 @@
           {
             "kanji": "ここで少し休みましょう。",
             "id": "Ayo istirahat sebentar di sini."
+          },
+          {
+            "kanji": "いっしょに <ruby>図書館<rt>としょかん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きましょう。",
+            "id": "Ayo pergi ke perpustakaan bersama-sama."
           }
         ]
       },
@@ -2476,6 +2620,10 @@
           {
             "kanji": "<ruby>店<rt>みせ</rt></ruby>で パンを <ruby>買<rt>か</rt></ruby>いました。それから、コーヒーを <ruby>飲<rt>の</rt></ruby>みました。",
             "id": "Saya membeli roti di toko. Setelah itu, saya minum kopi."
+          },
+          {
+            "kanji": "<ruby>晩<rt>ばん</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べます。それから、<ruby>宿題<rt>しゅくだい</rt></ruby>を します。",
+            "id": "Saya makan malam. Setelah itu, saya mengerjakan PR."
           }
         ]
       },
@@ -2806,6 +2954,10 @@
           {
             "kanji": "ペンで名前を書きます。",
             "id": "Saya menulis nama dengan pulpen."
+          },
+          {
+            "kanji": "スプーンで スープを <ruby>飲<rt>の</rt></ruby>みます。",
+            "id": "Saya minum sup dengan sendok."
           }
         ],
         "dialogue": [
@@ -2843,6 +2995,10 @@
           {
             "kanji": "日本語でメールを書きます。",
             "id": "Saya menulis email dalam bahasa Jepang."
+          },
+          {
+            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>で <ruby>質問<rt>しつもん</rt></ruby>します。",
+            "id": "Saya bertanya dalam bahasa Jepang."
           }
         ],
         "dialogue": [
@@ -2880,6 +3036,10 @@
           {
             "kanji": "「先生」は英語で「teacher」です。",
             "id": "「先生」 dalam bahasa Inggris adalah “teacher”."
+          },
+          {
+            "kanji": "「おはよう」は <ruby>英語<rt>えいご</rt></ruby>で「Good morning」です。",
+            "id": "“Ohayou” dalam bahasa Inggris adalah “Good morning”."
           }
         ]
       },
@@ -2900,6 +3060,10 @@
           {
             "kanji": "木村さんは妹に花をあげました。",
             "id": "Kimura memberikan bunga kepada adik perempuannya."
+          },
+          {
+            "kanji": "<ruby>父<rt>ちち</rt></ruby>は <ruby>母<rt>はは</rt></ruby>に <ruby>花<rt>はな</rt></ruby>を あげました。",
+            "id": "Ayah memberikan bunga kepada ibu."
           }
         ]
       },
@@ -2920,6 +3084,10 @@
           {
             "kanji": "弟は友達から手紙をもらいました。",
             "id": "Adik laki-laki menerima surat dari temannya."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>から <ruby>手紙<rt>てがみ</rt></ruby>を もらいました。",
+            "id": "Saya menerima surat dari teman."
           }
         ]
       },
@@ -2940,6 +3108,10 @@
           {
             "kanji": "いいえ、まだです。",
             "id": "Tidak, belum."
+          },
+          {
+            "kanji": "もう <ruby>宿題<rt>しゅくだい</rt></ruby>を しましたか。",
+            "id": "Apakah kamu sudah mengerjakan PR?"
           }
         ]
       }
@@ -3250,6 +3422,10 @@
           {
             "kanji": "この町は静かです。",
             "id": "Kota ini tenang."
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は きれいです。",
+            "id": "Toko ini bersih."
           }
         ]
       },
@@ -3270,6 +3446,10 @@
           {
             "kanji": "この <ruby>辞書<rt>じしょ</rt></ruby>は よくないです。",
             "id": "Kamus ini tidak bagus."
+          },
+          {
+            "kanji": "この <ruby>町<rt>まち</rt></ruby>は にぎやかじゃありません。",
+            "id": "Kota ini tidak ramai."
           }
         ]
       },
@@ -3290,6 +3470,10 @@
           {
             "kanji": "これは <ruby>有名<rt>ゆうめい</rt></ruby>な <ruby>店<rt>みせ</rt></ruby>です。",
             "id": "Ini toko yang terkenal."
+          },
+          {
+            "kanji": "これは <ruby>小<rt>ちい</rt></ruby>さい <ruby>部屋<rt>へや</rt></ruby>です。",
+            "id": "Ini kamar kecil."
           }
         ]
       },
@@ -3334,6 +3518,10 @@
           {
             "kanji": "A: <ruby>新<rt>あたら</rt></ruby>しい <ruby>仕事<rt>しごと</rt></ruby>は どうですか。<br>B: <ruby>忙<rt>いそが</rt></ruby>しいですが、おもしろいです。",
             "id": "A: Bagaimana pekerjaan baru Anda?<br>B: Sibuk, tetapi menarik."
+          },
+          {
+            "kanji": "この <ruby>学校<rt>がっこう</rt></ruby>は どうですか。<ruby>静<rt>しず</rt></ruby>かで、きれいです。",
+            "id": "Bagaimana sekolah ini? Tenang dan bersih."
           }
         ]
       },
@@ -3354,6 +3542,10 @@
           {
             "kanji": "A: これは どんな <ruby>映画<rt>えいが</rt></ruby>ですか。<br>B: とても おもしろい <ruby>映画<rt>えいが</rt></ruby>です。",
             "id": "A: Ini film seperti apa?<br>B: Ini film yang sangat menarik."
+          },
+          {
+            "kanji": "この <ruby>町<rt>まち</rt></ruby>は どんな <ruby>町<rt>まち</rt></ruby>ですか。にぎやかな <ruby>町<rt>まち</rt></ruby>です。",
+            "id": "Kota ini seperti apa? Kota yang ramai."
           }
         ]
       },
@@ -3374,6 +3566,10 @@
           {
             "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>は <ruby>難<rt>むずか</rt></ruby>しいですが、おもしろいです。",
             "id": "Bahasa Jepang sulit, tetapi menarik."
+          },
+          {
+            "kanji": "このレストランは <ruby>安<rt>やす</rt></ruby>いですが、おいしいです。",
+            "id": "Restoran ini murah, tetapi makanannya enak."
           }
         ]
       },
@@ -3394,6 +3590,10 @@
           {
             "kanji": "この <ruby>料理<rt>りょうり</rt></ruby>は <ruby>安<rt>やす</rt></ruby>いです。そして、おいしいです。",
             "id": "Masakan ini murah. Selain itu, rasanya enak."
+          },
+          {
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>暑<rt>あつ</rt></ruby>いです。そして、<ruby>天気<rt>てんき</rt></ruby>がいいです。",
+            "id": "Hari ini panas. Selain itu, cuacanya bagus."
           }
         ]
       },
@@ -3414,6 +3614,10 @@
           {
             "kanji": "A: どの <ruby>鞄<rt>かばん</rt></ruby>が <ruby>田中<rt>たなか</rt></ruby>さんのですか。<br>B: <ruby>黒<rt>くろ</rt></ruby>い <ruby>鞄<rt>かばん</rt></ruby>です。",
             "id": "A: Tas yang mana milik Tanaka?<br>B: Tas yang hitam."
+          },
+          {
+            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんの <ruby>車<rt>くるま</rt></ruby>は どれですか。あの <ruby>白<rt>しろ</rt></ruby>い <ruby>車<rt>くるま</rt></ruby>です。",
+            "id": "Mobil Tanaka yang mana? Mobil putih yang di sana."
           }
         ]
       }
@@ -3692,6 +3896,10 @@
           {
             "kanji": "<ruby>魚<rt>さかな</rt></ruby>は あまり <ruby>好<rt>す</rt></ruby>きじゃありません。",
             "id": "Saya tidak terlalu suka ikan."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は コーヒーが <ruby>好<rt>す</rt></ruby>きです。",
+            "id": "Saya suka kopi."
           }
         ]
       },
@@ -3712,6 +3920,10 @@
           {
             "kanji": "田中さんは料理が上手です。",
             "id": "Tanaka mahir memasak."
+          },
+          {
+            "kanji": "<ruby>妹<rt>いもうと</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>が <ruby>上手<rt>じょうず</rt></ruby>です。",
+            "id": "Adik perempuan saya pandai memasak."
           }
         ]
       },
@@ -3732,6 +3944,10 @@
           {
             "kanji": "弟は漢字がよく分かります。",
             "id": "Adik laki-laki saya memahami kanji dengan baik."
+          },
+          {
+            "kanji": "<ruby>漢字<rt>かんじ</rt></ruby>が <ruby>少<rt>すこ</rt></ruby>し <ruby>分<rt>わ</rt></ruby>かります。",
+            "id": "Saya sedikit mengerti kanji."
           }
         ]
       },
@@ -3752,6 +3968,10 @@
           {
             "kanji": "<ruby>兄弟<rt>きょうだい</rt></ruby>が います。",
             "id": "Saya punya saudara kandung."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>車<rt>くるま</rt></ruby>があります。",
+            "id": "Saya punya mobil."
           }
         ]
       },
@@ -3772,6 +3992,10 @@
           {
             "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>が <ruby>好<rt>す</rt></ruby>きですから。",
             "id": "Karena saya suka bahasa Jepang."
+          },
+          {
+            "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいですから、<ruby>今日<rt>きょう</rt></ruby>は <ruby>行<rt>い</rt></ruby>きません。",
+            "id": "Karena sibuk, hari ini saya tidak pergi."
           }
         ]
       }
@@ -4002,6 +4226,10 @@
           {
             "kanji": "<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>に <ruby>何<rt>なに</rt></ruby>が ありますか。",
             "id": "Apa yang ada di kulkas?"
+          },
+          {
+            "kanji": "<ruby>庭<rt>にわ</rt></ruby>に <ruby>木<rt>き</rt></ruby>があります。",
+            "id": "Di taman ada pohon."
           }
         ]
       },
@@ -4022,6 +4250,10 @@
           {
             "kanji": "<ruby>公園<rt>こうえん</rt></ruby>に <ruby>誰<rt>だれ</rt></ruby>が いますか。",
             "id": "Siapa yang ada di taman?"
+          },
+          {
+            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>に <ruby>先生<rt>せんせい</rt></ruby>がいます。",
+            "id": "Di sekolah ada guru."
           }
         ]
       },
@@ -4042,6 +4274,10 @@
           {
             "kanji": "<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>は <ruby>銀行<rt>ぎんこう</rt></ruby>と <ruby>病院<rt>びょういん</rt></ruby>の <ruby>間<rt>あいだ</rt></ruby>に あります。",
             "id": "Kantor pos ada di antara bank dan rumah sakit."
+          },
+          {
+            "kanji": "<ruby>銀行<rt>ぎんこう</rt></ruby>の <ruby>隣<rt>となり</rt></ruby>に <ruby>郵便局<rt>ゆうびんきょく</rt></ruby>があります。",
+            "id": "Di sebelah bank ada kantor pos."
           }
         ]
       },
@@ -4062,6 +4298,10 @@
           {
             "kanji": "トイレは どこに ありますか。",
             "id": "Toilet berada di mana?"
+          },
+          {
+            "kanji": "かぎは <ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>にあります。",
+            "id": "Kunci berada di atas meja."
           }
         ]
       },
@@ -4082,6 +4322,10 @@
           {
             "kanji": "<ruby>子供<rt>こども</rt></ruby>たちは どこに いますか。",
             "id": "Anak-anak berada di mana?"
+          },
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は <ruby>教室<rt>きょうしつ</rt></ruby>にいます。",
+            "id": "Guru berada di kelas."
           }
         ]
       },
@@ -4102,6 +4346,10 @@
           {
             "kanji": "教室には机や椅子などがあります。",
             "id": "Di kelas ada meja, kursi, dan sebagainya."
+          },
+          {
+            "kanji": "スーパーには <ruby>野菜<rt>やさい</rt></ruby>や <ruby>果物<rt>くだもの</rt></ruby>などがあります。",
+            "id": "Di supermarket ada sayuran, buah-buahan, dan sebagainya."
           }
         ]
       }
