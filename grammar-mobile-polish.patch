@@ -1,0 +1,105 @@
+diff --git a/app/belajar/page.tsx b/app/belajar/page.tsx
+index ff36d2a..a72dc5b 100644
+--- a/app/belajar/page.tsx
++++ b/app/belajar/page.tsx
+@@ -905,7 +905,7 @@ const playAudio = () => {
+                   </p>
+                 </div>
+                 {babData.vocabLessons.map((lesson, lessonIndex) => (
+-                  <section key={lessonIndex} className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 md:p-5 space-y-4">
++                  <section key={lessonIndex} className="-mx-2 rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-3 space-y-4 sm:mx-0 sm:p-4 md:p-5">
+                     <div className="space-y-2">
+                       <h5 className="font-bold text-lg md:text-xl text-[#D6AD4F]">{lesson.title}</h5>
+                       <GrammarInlineText
+diff --git a/components/GrammarPatternDisplay.tsx b/components/GrammarPatternDisplay.tsx
+index 16d6f29..baf3205 100644
+--- a/components/GrammarPatternDisplay.tsx
++++ b/components/GrammarPatternDisplay.tsx
+@@ -738,7 +738,7 @@ function RoleTooltip({
+       <div className="flex items-center gap-2">
+         <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: color }} />
+         <span className="text-sm font-bold" style={{ color }}>{ROLE_SHORT[tip.role]}</span>
+-        {info.meta && <span className="ml-auto text-[11px] text-[#9AA1AD]">{info.meta}</span>}
++        {info.meta && <span className="ml-auto text-[11px] text-[#B3BAC6]">{info.meta}</span>}
+       </div>
+       {title && <p className="mt-1 text-xs font-semibold text-[#E5E1D8]">{title}</p>}
+       {info.note ? (
+@@ -750,25 +750,25 @@ function RoleTooltip({
+       )}
+       {info.romaji && (
+         <div className="mt-2">
+-          <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#9AA1AD]">Cara baca</p>
++          <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#B3BAC6]">Cara baca</p>
+           <p className="mt-0.5 text-base font-bold italic" style={{ color }}>{info.romaji}</p>
+         </div>
+       )}
+       {info.pair && (
+         <div className="mt-2 rounded-lg bg-white/[0.05] px-2.5 py-1.5">
+-          <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#9AA1AD]">{info.pair.label}</p>
++          <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#B3BAC6]">{info.pair.label}</p>
+           <p className="mt-0.5 text-sm font-semibold text-[#F1EBDD]">{info.pair.text}</p>
+           {info.pair.romaji && <p className="mt-0.5 text-sm font-bold italic" style={{ color }}>{info.pair.romaji}</p>}
+         </div>
+       )}
+       {info.words && info.words.length > 0 && (
+         <div className="mt-2 space-y-0.5">
+-          <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#9AA1AD]">Arti kata</p>
++          <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#B3BAC6]">Arti kata</p>
+           {info.words.map((entry) => (
+             <p key={entry.word} className="text-xs leading-5 text-[#E5E1D8]">
+               <span className="font-mincho font-bold" style={{ color }}>{entry.word}</span>
+               {entry.reading && entry.reading !== entry.word && (
+-                <span className="text-[#9AA1AD]"> ({entry.reading})</span>
++                <span className="text-[#B3BAC6]"> ({entry.reading})</span>
+               )}
+               {" = "}
+               {entry.meaning}
+@@ -845,10 +845,10 @@ function ColorSegments({
+ }) {
+   const sizeClass =
+     size === "formula"
+-      ? "text-base md:text-xl font-semibold"
++      ? "text-base md:text-xl font-semibold [&_rt]:text-[12px]"
+       : size === "translation"
+         ? "text-base md:text-lg font-semibold"
+-        : "text-xl md:text-2xl font-bold";
++        : "text-xl md:text-2xl font-bold [&_rt]:text-[12px]";
+   const fontClass = size === "translation" ? "" : "font-mincho";
+   const chunks = useMemo(() => {
+     const merged = mergeSegments(segments);
+@@ -1055,7 +1055,7 @@ function ColorSegments({
+         {rows.map((row, r) => (
+           <span key={r} className="flex max-w-full items-start justify-center gap-x-1 gap-y-1 flex-wrap">
+             {row.label && (
+-              <span aria-hidden="true" className="w-7 shrink-0 pt-0.5 text-right font-sans text-[0.8em] font-black text-[#9AA1AD]">
++              <span aria-hidden="true" className="w-7 shrink-0 pt-0.5 text-right font-sans text-[0.8em] font-black text-[#B3BAC6]">
+                 {row.label}:
+               </span>
+             )}
+@@ -1199,7 +1199,7 @@ function RoleLegend({
+     <section className="space-y-3 rounded-xl border border-white/[0.08] bg-[#1B1D22] p-4 md:p-5">
+       <div className="flex flex-wrap items-center justify-between gap-2">
+         <p className="text-xs font-bold uppercase tracking-[0.12em] text-[#C8C5BC]">Arti warna</p>
+-        <p className="text-[11px] text-[#9AA1AD]">Arahkan kursor atau ketuk warna untuk melihat artinya</p>
++        <p className="text-xs text-[#B3BAC6]">Arahkan kursor atau ketuk warna untuk melihat artinya</p>
+       </div>
+ 
+       <div className="flex flex-wrap gap-2">
+@@ -1224,7 +1224,7 @@ function RoleLegend({
+         })}
+       </div>
+ 
+-      <p className="text-[11px] leading-5 text-[#9AA1AD]">
++      <p className="text-xs leading-5 text-[#B3BAC6]">
+         Angka di bawah blok mengikuti urutan kalimat Jepang. Di terjemahan, angka yang sama menunjukkan padanannya, jadi urutannya bisa terlihat terbalik.
+         {hasUnmatched && " Tanda – berarti bagian itu tidak ada di kalimat Jepang."}
+       </p>
+@@ -1379,7 +1379,7 @@ export default function GrammarPatternDisplay({
+                 )}
+               </div>
+               {formulaAbbr.length > 0 && (
+-                <p className="text-center text-[11px] leading-5 text-[#9AA1AD]">
++                <p className="text-center text-[11px] leading-5 text-[#B3BAC6]">
+                   {formulaAbbr.join("  ·  ")}
+                 </p>
+               )}

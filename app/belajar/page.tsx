@@ -905,7 +905,7 @@ const playAudio = () => {
                   </p>
                 </div>
                 {babData.vocabLessons.map((lesson, lessonIndex) => (
-                  <section key={lessonIndex} className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 md:p-5 space-y-4">
+                  <section key={lessonIndex} className="-mx-2 rounded-xl border border-[#33312E] bg-[#1E1D1B]/80 p-3 space-y-4 sm:mx-0 sm:p-4 md:p-5">
                     <div className="space-y-2">
                       <h5 className="font-bold text-lg md:text-xl text-[#D6AD4F]">{lesson.title}</h5>
                       <GrammarInlineText
