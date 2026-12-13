@@ -574,7 +574,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "6:0": {
-    formulaSegments: [s("[Orang/topik]", "topic"), s(" + は + "), s("[objek langsung]", "object"), s(" + を", "object"), s(" + [kata kerja transitif]", "action")],
+    formulaSegments: [s("[Orang/topik]", "topic"), s(" + "), s("は", "topic"), s(" + "), s("[objek langsung]", "object"), s(" + "), s("を", "object"), s(" + [kata kerja transitif]", "action")],
     examples: [
       example([{text:"朝ごはん",role:"object"},{text:"を",role:"object"},{text:"食べます。",role:"action"}],[{text:"Saya",role:"topic"},{text:" sarapan.",role:"action"}]),
       example([{text:"日曜日",role:"time"},{text:"、何",role:"question"},{text:"を",role:"object"},{text:"しますか。",role:"action"}],[{text:"Hari Minggu",role:"time"},{text:" kamu melakukan apa?",role:"question"}]),
@@ -636,6 +636,121 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
 };
+
+export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
+  {
+    formulaSegments: [
+      s("[Hal yang ingin diingat]", "topic"),
+      s(" + でしたっけ？", "question"),
+      s("  ／  "),
+      s("[Kalimat bentuk biasa]", "topic"),
+      s(" + んでしたっけ？", "question"),
+    ],
+    examples: [
+      example(
+        [
+          {text:"フットサル",role:"topic"},
+          {text:"って",role:"topic"},
+          {text:"、何",role:"question"},
+          {text:"でしたっけ？",role:"question"},
+          {text:"<br />"},
+          {text:"イベント",role:"topic"},
+          {text:"は",role:"topic"},
+          {text:"、日曜日",role:"time"},
+          {text:"でしたっけ？",role:"question"},
+        ],
+        [
+          {text:"Futsal",role:"topic"},
+          {text:" itu apa, ya?",role:"question"},
+          {text:"<br />"},
+          {text:"Acaranya",role:"topic"},
+          {text:" hari Minggu",role:"time"},
+          {text:", ya?",role:"question"},
+        ],
+      ),
+    ],
+    explanations: [
+      TOPIC_NOTE,
+      {role:"question",title:"Jingga — Memastikan kembali informasi",
+        text:"でしたっけ？ dipakai ketika kita pernah mendengar atau mengetahui sesuatu, tetapi ingin mengingat atau memastikan kembali informasinya."},
+    ],
+  },
+  {
+    formulaSegments: [
+      s("[Kata kerja bentuk kamus]", "action"),
+      s(" + ことに + なりました。", "action"),
+      s("  ／  "),
+      s("[Kata kerja bentuk ない]", "action"),
+      s(" + ことに + なりました。", "action"),
+    ],
+    examples: [
+      example(
+        [
+          {text:"来月",role:"time"},
+          {text:"、学校のイベント",role:"relation"},
+          {text:"に",role:"relation"},
+          {text:"参加することになりました。",role:"action"},
+          {text:"<br />"},
+          {text:"雨のため、",role:"relation"},
+          {text:"試合",role:"topic"},
+          {text:"は",role:"topic"},
+          {text:"行わないことになりました。",role:"action"},
+        ],
+        [
+          {text:"Bulan depan",role:"time"},
+          {text:" saya jadi ikut acara sekolah.",role:"action"},
+          {text:"<br />"},
+          {text:"Karena hujan,",role:"relation"},
+          {text:" pertandingan",role:"topic"},
+          {text:" diputuskan tidak diadakan.",role:"action"},
+        ],
+      ),
+    ],
+    explanations: [
+      {role:"time",title:"Kuning — Keterangan waktu",
+        text:"来月 (らいげつ = bulan depan) menunjukkan kapan rencana itu akan dilakukan."},
+      TOPIC_NOTE,
+      {role:"relation",title:"Merah muda — Keterangan alasan atau hubungan",
+        text:"雨のため berarti karena hujan. Bagian ini menjelaskan alasan di balik keputusan."},
+      {role:"action",title:"Hijau — Keputusan atau rencana",
+        text:"V-ることになりました menyampaikan bahwa sesuatu sudah diputuskan akan dilakukan. V-ないことになりました menyatakan keputusan untuk tidak melakukannya."},
+    ],
+  },
+  {
+    formulaSegments: [
+      s("[Kata kerja bentuk て]", "action"),
+      s(" + くれませんか？", "question"),
+    ],
+    examples: [
+      example(
+        [
+          {text:"よかったら、",role:"modifier"},
+          {text:"いっしょに",role:"relation"},
+          {text:"見に来て",role:"action"},
+          {text:"くれませんか？",role:"question"},
+          {text:"<br />"},
+          {text:"イベントの時間",role:"relation"},
+          {text:"を",role:"object"},
+          {text:"教えて",role:"action"},
+          {text:"くれませんか？",role:"question"},
+        ],
+        [
+          {text:"Kalau berkenan,",role:"modifier"},
+          {text:" maukah kamu datang menonton bersama saya?",role:"question"},
+          {text:"<br />"},
+          {text:"Bisakah kamu memberi tahu saya",role:"action"},
+          {text:" waktu acaranya?",role:"object"},
+        ],
+      ),
+    ],
+    explanations: [
+      {role:"action",title:"Hijau — Tindakan yang diminta",
+        text:"Kata kerja bentuk て menunjukkan tindakan yang kita minta dilakukan oleh orang lain."},
+      {role:"question",title:"Jingga — Permintaan sopan",
+        text:"くれませんか？ membuat permintaan terdengar sopan, dengan makna apakah lawan bicara bersedia membantu atau melakukan sesuatu untuk kita."},
+    ],
+  },
+];
 
 export const IRODORI_STARTER_2_VISUAL: GrammarPatternVisual = {
   formulaSegments: [

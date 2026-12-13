@@ -17,6 +17,7 @@ import IrodoriConversation, {
 import JapaneseReading from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
 import GrammarPatternDisplay from "@/components/GrammarPatternDisplay";
+import { IRODORI_PREINTERMEDIATE_1_VISUALS } from "@/lib/grammar-visuals";
 import {
   completeIrodoriLesson,
   saveIrodoriSelfEvaluation,
@@ -183,13 +184,14 @@ export default function IrodoriPreIntermediateLessonOneClient({
 
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">POLA TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Tiga pola untuk memastikan informasi, menyampaikan keputusan, dan mengundang</h2></div>
-        {grammarNotes.map((item) => (
+        {grammarNotes.map((item, index) => (
           <GrammarPatternDisplay
             key={item.title}
             title={item.title}
             formula={item.pattern}
             examples={[{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
             note={item.note}
+            visual={IRODORI_PREINTERMEDIATE_1_VISUALS[index]}
           />
         ))}
       </section>
