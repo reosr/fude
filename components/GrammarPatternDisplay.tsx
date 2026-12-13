@@ -97,8 +97,8 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   quantity: "#C7F36B",
   relation: "#F0ABFC",
   question: "#FDBA74",
-  // Satu warna untuk semua penanda pertanyaan: kata tanya, か, ですか, dan tanda tanya.
-  qmark: "#FDBA74",
+  // Penanda pertanyaan: か／ですか dan tanda tanya memakai pink yang sama.
+  qmark: "#FF4D8D",
   // Penutup sopan です／でした: netral, sengaja tidak mencolok agar tidak dikira kata penting.
   polite: "#A8B5C4",
   modifier: "#FF7A45", // jingga bata: beda dari merah muda (objek), kuning (keterangan), dan amber (sarana)
@@ -968,18 +968,11 @@ function ColorSegments({
 
       const ring = "0 0 0 2px color-mix(in srgb, " + color + " 65%, transparent)";
       // Penanda tanya berupa blok penuh supaya langsung beda dari kata tanya (oranye).
-      const baseStyle =
-        role === "qmark"
-          ? {
-              color: "#12161B",
-              background: color,
-              boxShadow: linked ? ring : "inset 0 -2.5px 0 rgba(0,0,0,0.25)",
-            }
-          : {
-              color,
-              background: "color-mix(in srgb, " + color + " " + (linked ? 30 : 15) + "%, transparent)",
-              boxShadow: "inset 0 -2.5px 0 " + color + (linked ? ", " + ring : ""),
-            };
+      const baseStyle = {
+        color,
+        background: "color-mix(in srgb, " + color + " " + (linked ? 30 : 15) + "%, transparent)",
+        boxShadow: "inset 0 -2.5px 0 " + color + (linked ? ", " + ring : ""),
+      };
       // Blok yang berisi huruf Latin (mis. "[Kegiatan] + を") jangan serif: Latin dari Inter,
       // kanji/kana otomatis jatuh ke Mincho karena Inter tidak punya glyph-nya.
       const style = /[A-Za-z]/.test(segment.text)
