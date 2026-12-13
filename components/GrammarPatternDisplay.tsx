@@ -29,6 +29,8 @@ export type GrammarRole =
 export type GrammarColorSegment = {
   text: string;
   role?: GrammarRole;
+  /** Catatan khusus blok ini, tampil di tooltip (mis. arti blok atau alasan pemilihan kata). */
+  note?: string;
 };
 
 export type GrammarExampleVisual = {
@@ -263,15 +265,33 @@ const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : use
 // です／ます hanya membuat kalimat sopan, jadi menempel ke kata sebelumnya.
 const POLITE_TAIL = /^(です|でした|ます|ました)[。．.]?$/;
 
+const isQuestionMark = (text: string) => /^[?？]$/.test(text.trim());
+
+// Tanda tanya di ujung blok pertanyaan dijadikan blok sendiri, supaya sepadan dengan か／ですか di kalimat Jepang.
+function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] {
+  if (segment.role !== "question" || isQuestionMark(segment.text)) return [segment];
+  const match = segment.text.match(/^(.*\S)\s*([?？])\s*$/);
+  if (!match) return [segment];
+  return [
+    { ...segment, text: match[1] },
+    { text: match[2], role: "question" },
+  ];
+}
+
 /** Gabungkan segmen sejenis yang bersebelahan, dan tempelkan です／ます ke kata sebelumnya. */
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const out: GrammarColorSegment[] = [];
-  for (const segment of segments) {
+  for (const segment of segments.flatMap(splitQuestionMark)) {
     const last = out[out.length - 1];
-    const sameRole = last && segment.role && last.role === segment.role;
+    const sameRole =
+      last &&
+      segment.role &&
+      last.role === segment.role &&
+      isQuestionMark(last.text) === isQuestionMark(segment.text);
     const politeTail = last?.role && POLITE_TAIL.test(segment.text.trim());
     if (sameRole || politeTail) {
       last.text += segment.text;
+      if (segment.note && !last.note) last.note = segment.note;
     } else {
       out.push({ ...segment });
     }
@@ -298,31 +318,157 @@ function describeOrder(visual?: GrammarExampleVisual): string | null {
     : "Urutan beda. Jepang: " + names(jpCommon) + ". Indonesia: " + names(idCommon) + ".";
 }
 
+/** Hapus tag ruby dan bacaan kana di dalam kurung, sisakan teks yang tampak. */
+function plainText(value: string): string {
+  return value
+    .replace(/<rt>[^<]*<\/rt>/g, "")
+    .replace(/<[^>]+>/g, "")
+    .replace(/[（(][ぁ-ゖァ-ヺー]+[）)]/g, "")
+    .trim();
+}
+
+type ChunkInfo = {
+  /** Nomor blok mengikuti urutan kalimat Jepang. null = tidak punya padanan di kalimat Jepang. */
+  n: number | null;
+  /** Teks padanan di baris satunya (Jepang ↔ Indonesia). */
+  pair?: string;
+};
+
+/**
+ * Cocokkan blok Jepang dengan blok terjemahan berdasarkan peran (blok ke-k berperan X di Jepang
+ * dipasangkan dengan blok ke-k berperan X di terjemahan). Nomor terjemahan mengikuti nomor Jepang,
+ * jadi terjemahan boleh tampil 2, 1 atau 1, 3, 2.
+ */
+function analyzeExample(visual?: GrammarExampleVisual): {
+  jp: ChunkInfo[];
+  id: ChunkInfo[];
+  hasUnmatched: boolean;
+} {
+  const jp = mergeSegments(visual?.japanese ?? []);
+  const id = mergeSegments(visual?.translation ?? []);
+
+  const indexByRole = (chunks: GrammarColorSegment[]) => {
+    const map = new Map<GrammarRole, number[]>();
+    chunks.forEach((chunk, index) => {
+      if (chunk.role) map.set(chunk.role, [...(map.get(chunk.role) ?? []), index]);
+    });
+    return map;
+  };
+  const jpByRole = indexByRole(jp);
+  const idByRole = indexByRole(id);
+
+  let order = 0;
+  const jpNumber = jp.map((chunk) => (chunk.role ? ++order : null));
+
+  const jpInfo: ChunkInfo[] = jp.map((chunk, index) => {
+    if (!chunk.role) return { n: null };
+    const nth = (jpByRole.get(chunk.role) ?? []).indexOf(index);
+    const match = idByRole.get(chunk.role)?.[nth];
+    return { n: jpNumber[index], pair: match === undefined ? undefined : plainText(id[match].text) };
+  });
+
+  let hasUnmatched = false;
+  const idInfo: ChunkInfo[] = id.map((chunk, index) => {
+    if (!chunk.role) return { n: null };
+    const nth = (idByRole.get(chunk.role) ?? []).indexOf(index);
+    const match = jpByRole.get(chunk.role)?.[nth];
+    if (match === undefined) {
+      hasUnmatched = true;
+      return { n: null };
+    }
+    return { n: jpNumber[match], pair: plainText(jp[match].text) };
+  });
+
+  return { jp: jpInfo, id: idInfo, hasUnmatched };
+}
+
+/* Penjelasan partikel yang otomatis muncul di tooltip blok Jepang. */
+const PARTICLE_HELP: Record<string, string> = {
+  ですか: "です = penutup sopan, か = penanda pertanyaan (padanan tanda tanya di terjemahan).",
+  でしたか: "でした = penutup sopan bentuk lampau, か = penanda pertanyaan.",
+  ませんか: "Ajakan atau pertanyaan sopan, mis. “maukah Anda…?”.",
+  ましたか: "Pertanyaan sopan bentuk lampau, mis. “sudahkah…?”.",
+  から: "“Dari” (titik awal) atau “karena” (alasan).",
+  まで: "“Sampai” (titik akhir waktu atau tempat).",
+  です: "Penutup sopan. Tidak menambah arti, hanya membuat kalimat jadi sopan.",
+  でした: "Penutup sopan untuk bentuk lampau.",
+  ます: "Akhiran kata kerja sopan.",
+  ました: "Akhiran kata kerja sopan bentuk lampau.",
+  は: "Penanda topik: hal yang sedang dibicarakan.",
+  が: "Penanda subjek: menegaskan siapa atau apa yang melakukan atau mengalami.",
+  を: "Penanda objek: hal yang dikenai tindakan.",
+  に: "Menunjukkan tujuan, waktu tertentu, atau penerima.",
+  へ: "Menunjukkan arah tujuan.",
+  で: "Menunjukkan tempat kegiatan, atau alat dan cara.",
+  の: "Menyambung dua kata benda (milik, asal, atau jenis). Bagian sebelum の menerangkan bagian sesudahnya.",
+  も: "“Juga”: menggantikan は, が, atau を untuk hal yang sama.",
+  と: "“Dan” atau “bersama”.",
+  か: "Penanda pertanyaan di akhir kalimat.",
+  や: "“Dan” untuk daftar contoh (tidak lengkap).",
+};
+
+// Urutan penting: yang panjang dicek lebih dulu.
+const PARTICLE_KEYS = [
+  "ですか", "でしたか", "ませんか", "ましたか", "から", "まで", "でした", "ました",
+  "です", "ます", "は", "が", "を", "に", "へ", "で", "の", "も", "と", "か", "や",
+];
+
+// Kata ber-の yang bukan partikel penyambung.
+const NOT_PARTICLE = new Set(["この", "その", "あの", "どの"]);
+
+/** Partikel yang menempel di blok Jepang (di ujung blok, atau の di dalam frasa). */
+function findParticles(text: string): string[] {
+  const clean = text.replace(/[\s。．、，.,!?！？「」]+$/g, "").trim();
+  if (!clean || NOT_PARTICLE.has(clean)) return [];
+  const found: string[] = [];
+  const tail = PARTICLE_KEYS.find(
+    (key) => clean.endsWith(key) && (clean.length > key.length || clean === key),
+  );
+  if (tail !== "の" && /[\u4e00-\u9fff々ァ-ヺー]の[\u3040-\u30ff\u4e00-\u9fff]/.test(clean)) {
+    found.push("の");
+  }
+  if (tail) found.push(tail);
+  return found;
+}
+
+type TipInfo = {
+  /** Keterangan kecil di kanan judul tooltip, mis. "Blok 2 di kalimat Jepang". */
+  meta?: string;
+  /** undefined = sorot semua blok seperan; angka = sorot blok bernomor sama; null = hanya blok ini. */
+  n?: number | null;
+  uid?: string;
+  /** Padanan di baris satunya. */
+  pair?: { label: string; text: string };
+  particles?: string[];
+  /** Catatan khusus blok dari data. */
+  note?: string;
+};
+
 type TipState = {
   el: HTMLElement;
   rect: DOMRect;
   role: GrammarRole;
   scope: string;
-  meta?: string;
+  info: TipInfo;
 };
 
 type TipApi = {
-  show: (el: HTMLElement, role: GrammarRole, scope: string, meta?: string) => void;
+  show: (el: HTMLElement, role: GrammarRole, scope: string, info?: TipInfo) => void;
   hide: () => void;
-  toggle: (el: HTMLElement, role: GrammarRole, scope: string, meta?: string) => void;
+  toggle: (el: HTMLElement, role: GrammarRole, scope: string, info?: TipInfo) => void;
 };
 
-type Link = { role: GrammarRole; scope: string } | null;
+type Link = { role: GrammarRole; scope: string; n?: number | null; uid?: string } | null;
 
 /**
  * Mouse: tooltip muncul saat hover. Sentuh/keyboard: ketuk untuk buka/tutup.
  * Tooltip dirender melayang (portal) sehingga tidak menggeser tata letak.
  */
-function tipHandlers(api: TipApi, role: GrammarRole, scope: string, meta?: string) {
+function tipHandlers(api: TipApi, role: GrammarRole, scope: string, info?: TipInfo) {
   return {
     "data-tip-source": "",
     onPointerEnter: (event: ReactPointerEvent<HTMLElement>) => {
-      if (event.pointerType === "mouse") api.show(event.currentTarget, role, scope, meta);
+      if (event.pointerType === "mouse") api.show(event.currentTarget, role, scope, info);
     },
     onPointerLeave: (event: ReactPointerEvent<HTMLElement>) => {
       if (event.pointerType === "mouse") api.hide();
@@ -330,7 +476,7 @@ function tipHandlers(api: TipApi, role: GrammarRole, scope: string, meta?: strin
     onClick: (event: ReactMouseEvent<HTMLElement>) => {
       const pointerType = (event.nativeEvent as PointerEvent).pointerType;
       if (pointerType === "mouse") return;
-      api.toggle(event.currentTarget, role, scope, meta);
+      api.toggle(event.currentTarget, role, scope, info);
     },
   };
 }
@@ -343,6 +489,7 @@ function RoleTooltip({
   explanation?: { title: string; text: string };
 }) {
   const color = GRAMMAR_ROLE_COLORS[tip.role];
+  const { info } = tip;
   const vw = window.innerWidth;
   const vh = window.innerHeight;
   const width = Math.min(320, vw - 16);
@@ -351,6 +498,7 @@ function RoleTooltip({
   const arrowLeft = Math.max(16, Math.min(center - left, width - 16));
   const above = tip.rect.top > 170 || tip.rect.top > vh - tip.rect.bottom;
   const title = (explanation?.title ?? "").replace(/^[^—]*—\s*/, "");
+  const edge = "1px solid color-mix(in srgb, " + color + " 60%, transparent)";
 
   return createPortal(
     <div
@@ -360,7 +508,7 @@ function RoleTooltip({
         left,
         width,
         ...(above ? { bottom: vh - tip.rect.top + 10 } : { top: tip.rect.bottom + 10 }),
-        border: "1px solid color-mix(in srgb, " + color + " 60%, transparent)",
+        border: edge,
       }}
     >
       <span
@@ -369,18 +517,38 @@ function RoleTooltip({
         style={{
           left: arrowLeft - 5,
           ...(above
-            ? { bottom: -6, borderRight: "1px solid color-mix(in srgb, " + color + " 60%, transparent)", borderBottom: "1px solid color-mix(in srgb, " + color + " 60%, transparent)" }
-            : { top: -6, borderLeft: "1px solid color-mix(in srgb, " + color + " 60%, transparent)", borderTop: "1px solid color-mix(in srgb, " + color + " 60%, transparent)" }),
+            ? { bottom: -6, borderRight: edge, borderBottom: edge }
+            : { top: -6, borderLeft: edge, borderTop: edge }),
         }}
       />
       <div className="flex items-center gap-2">
         <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: color }} />
         <span className="text-sm font-bold" style={{ color }}>{ROLE_SHORT[tip.role]}</span>
-        {tip.meta && <span className="ml-auto text-[11px] text-[#9AA1AD]">{tip.meta}</span>}
+        {info.meta && <span className="ml-auto text-[11px] text-[#9AA1AD]">{info.meta}</span>}
       </div>
       {title && <p className="mt-1 text-xs font-semibold text-[#E5E1D8]">{title}</p>}
-      {explanation && (
-        <GrammarInlineText value={explanation.text} className="mt-1 block text-xs leading-5 text-[#C7C1B5]" />
+      {info.note ? (
+        <p className="mt-1 text-xs leading-5 text-[#E5E1D8]">{info.note}</p>
+      ) : (
+        explanation && (
+          <GrammarInlineText value={explanation.text} className="mt-1 block text-xs leading-5 text-[#C7C1B5]" />
+        )
+      )}
+      {info.pair && (
+        <div className="mt-2 rounded-lg bg-white/[0.05] px-2.5 py-1.5">
+          <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#9AA1AD]">{info.pair.label}</p>
+          <p className="mt-0.5 text-sm font-semibold text-[#F1EBDD]">{info.pair.text}</p>
+        </div>
+      )}
+      {info.particles && info.particles.length > 0 && (
+        <ul className="mt-2 space-y-1 border-t border-white/10 pt-2">
+          {info.particles.map((key) => (
+            <li key={key} className="text-xs leading-5 text-[#C7C1B5]">
+              <span className="mr-1.5 font-mincho font-bold" style={{ color }}>{key}</span>
+              {PARTICLE_HELP[key]}
+            </li>
+          ))}
+        </ul>
       )}
     </div>,
     document.body,
@@ -399,10 +567,11 @@ function ColorSegments({
   lineLabel,
   link,
   api,
+  info,
 }: {
   segments: GrammarColorSegment[];
   size?: "large" | "formula" | "translation";
-  /** Beri nomor urutan di bawah tiap blok berwarna. */
+  /** Beri nomor di bawah tiap blok berwarna. */
   numbered?: boolean;
   /** Kecilkan huruf otomatis agar satu baris tidak turun ke bawah. */
   fit?: boolean;
@@ -410,6 +579,11 @@ function ColorSegments({
   lineLabel?: string;
   link: Link;
   api: TipApi;
+  /**
+   * Pasangan Jepang ↔ terjemahan (hasil analyzeExample), sejajar dengan blok setelah digabung.
+   * Dengan ini nomor mengikuti kalimat Jepang. Tanpa ini nomor berurutan 1, 2, 3.
+   */
+  info?: ChunkInfo[];
 }) {
   const sizeClass =
     size === "formula"
@@ -475,9 +649,45 @@ function ColorSegments({
 
       const role = segment.role;
       const color = GRAMMAR_ROLE_COLORS[role];
-      const badge = numbered ? ++order : null;
-      const linked = Boolean(link && link.role === role && (link.scope === scope || link.scope === "*"));
-      const meta = badge !== null && lineLabel ? "Ke-" + badge + " di kalimat " + lineLabel : undefined;
+      const chunkInfo = info?.[index];
+      const badge = numbered ? (info ? (chunkInfo?.n ?? null) : ++order) : null;
+      const unmatched = numbered && Boolean(info) && badge === null;
+      const uid = scope + ":" + (lineLabel ?? "rumus") + ":" + index;
+      const plain = plainText(segment.text);
+
+      // Sorot: lewat nomor (blok pasangannya di baris satunya) atau, bila tanpa nomor, lewat peran.
+      let linked = false;
+      if (link && (link.scope === scope || link.scope === "*")) {
+        if (link.n === undefined) linked = link.role === role;
+        else if (link.n === null) linked = link.uid === uid;
+        else linked = link.scope === scope && badge === link.n;
+      }
+
+      let meta: string | undefined;
+      if (numbered && lineLabel) {
+        if (!info) {
+          meta = badge !== null ? "Blok " + badge + (lineLabel === "Jepang" ? " di kalimat Jepang" : " di terjemahan") : undefined;
+        } else if (lineLabel === "Jepang") {
+          meta = "Blok " + badge + " di kalimat Jepang";
+        } else {
+          meta = badge !== null ? "Padanan blok " + badge + " Jepang" : "Tidak ada di kalimat Jepang";
+        }
+      }
+
+      const tipInfo: TipInfo = {
+        meta,
+        n: numbered && info ? badge : undefined,
+        uid,
+        pair: chunkInfo?.pair
+          ? {
+              label: lineLabel === "Jepang" ? "Padanan di terjemahan" : "Padanan di kalimat Jepang",
+              text: chunkInfo.pair,
+            }
+          : undefined,
+        particles: isJapanese ? findParticles(plain) : undefined,
+        note: segment.note,
+      };
+
       const style = {
         color,
         background: "color-mix(in srgb, " + color + " " + (linked ? 30 : 15) + "%, transparent)",
@@ -490,8 +700,8 @@ function ColorSegments({
           {interactive ? (
             <button
               type="button"
-              aria-label={ROLE_SHORT[role]}
-              {...tipHandlers(api, role, scope, meta)}
+              aria-label={ROLE_SHORT[role] + ": " + plain}
+              {...tipHandlers(api, role, scope, tipInfo)}
               className={"cursor-help rounded-lg px-1.5 text-center transition-[background-color,box-shadow] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/50 " + (fit ? "whitespace-nowrap" : "whitespace-pre-wrap")}
               style={style}
               lang={isJapanese ? "ja" : undefined}
@@ -500,7 +710,7 @@ function ColorSegments({
           ) : (
             <span className={"rounded-lg px-1.5 text-center " + (fit ? "whitespace-nowrap" : "whitespace-pre-wrap")} style={style} dangerouslySetInnerHTML={{ __html: html }} />
           )}
-          {badge !== null && (
+          {badge !== null ? (
             <span
               aria-hidden="true"
               className="grid h-4 w-4 place-items-center rounded-full font-sans text-[10px] font-black leading-none text-[#12161B]"
@@ -508,7 +718,15 @@ function ColorSegments({
             >
               {badge}
             </span>
-          )}
+          ) : unmatched ? (
+            <span
+              aria-hidden="true"
+              className="grid h-4 w-4 place-items-center rounded-full font-sans text-[10px] font-black leading-none"
+              style={{ border: "1.5px dashed " + color, color }}
+            >
+              –
+            </span>
+          ) : null}
         </span>
       );
     });
@@ -559,11 +777,12 @@ function GrammarExampleView({
 }) {
   const hasJapaneseSegments = Boolean(visual?.japanese?.length);
   const hasTranslationSegments = Boolean(visual?.translation?.length);
+  const analysis = useMemo(() => analyzeExample(visual), [visual]);
 
   return (
     <div className={first ? "space-y-2" : "space-y-2 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
       {hasJapaneseSegments ? (
-        <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} />
+        <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} />
       ) : example.japaneseNode !== undefined ? (
         <div className="text-center">
           <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]">
@@ -575,7 +794,7 @@ function GrammarExampleView({
       ) : null}
 
       {hasTranslationSegments ? (
-        <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} />
+        <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={hasJapaneseSegments ? analysis.id : undefined} />
       ) : example.translationNode !== undefined ? (
         <div className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translationNode}</div>
       ) : example.translation ? (
@@ -596,10 +815,12 @@ function RoleLegend({
   roles,
   explanations,
   api,
+  hasUnmatched = false,
 }: {
   roles: GrammarRole[];
   explanations: ReturnType<typeof getCompleteVisualExplanations>;
   api: TipApi;
+  hasUnmatched?: boolean;
 }) {
   return (
     <section className="space-y-3 rounded-xl border border-white/[0.08] bg-[#1B1D22] p-4 md:p-5">
@@ -629,6 +850,11 @@ function RoleLegend({
           );
         })}
       </div>
+
+      <p className="text-[11px] leading-5 text-[#9AA1AD]">
+        Angka di bawah blok mengikuti urutan kalimat Jepang. Di terjemahan, angka yang sama menunjukkan padanannya, jadi urutannya bisa terlihat terbalik.
+        {hasUnmatched && " Tanda – berarti bagian itu tidak ada di kalimat Jepang."}
+      </p>
 
       {explanations.length > 0 && (
         <details>
@@ -671,18 +897,18 @@ export default function GrammarPatternDisplay({
   const [tip, setTip] = useState<TipState | null>(null);
   const api = useMemo<TipApi>(
     () => ({
-      show: (el, role, scope, meta) => setTip({ el, rect: el.getBoundingClientRect(), role, scope, meta }),
+      show: (el, role, scope, info = {}) => setTip({ el, rect: el.getBoundingClientRect(), role, scope, info }),
       hide: () => setTip(null),
-      toggle: (el, role, scope, meta) =>
+      toggle: (el, role, scope, info = {}) =>
         setTip((current) =>
           current && current.el === el
             ? null
-            : { el, rect: el.getBoundingClientRect(), role, scope, meta },
+            : { el, rect: el.getBoundingClientRect(), role, scope, info },
         ),
     }),
     [],
   );
-  const link: Link = tip ? { role: tip.role, scope: tip.scope } : null;
+  const link: Link = tip ? { role: tip.role, scope: tip.scope, n: tip.info.n, uid: tip.info.uid } : null;
 
   useEffect(() => {
     if (!tip) return;
@@ -725,6 +951,17 @@ export default function GrammarPatternDisplay({
     });
     return seen;
   }, [visual]);
+
+  // Ada blok terjemahan yang tidak punya padanan di kalimat Jepang? (untuk keterangan tanda –)
+  const hasUnmatched = useMemo(
+    () =>
+      (visual?.examples ?? []).some(
+        (example) =>
+          Boolean(example.japanese?.length && example.translation?.length) &&
+          analyzeExample(example).hasUnmatched,
+      ),
+    [visual],
+  );
 
   // Catatan urutan yang sama cukup ditampilkan sekali per pola.
   const orderNotes = useMemo(() => {
@@ -777,7 +1014,7 @@ export default function GrammarPatternDisplay({
       )}
 
       {usedRoles.length > 0 && (
-        <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} />
+        <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} hasUnmatched={hasUnmatched} />
       )}
 
       {additionalExamples.length > 0 && (
