@@ -4492,7 +4492,7 @@
     "tips": "<b>で</b> pada pelajaran ini menyatakan alat/sarana atau bahasa yang dipakai. <br><b>Pemberian:</b> あげます dilihat dari pihak pemberi; もらいます dilihat dari pihak penerima. Jangan menyamakan dengan くれます, yang memiliki sudut pandang berbeda dan dipelajari pada pelajaran lain. <br><b>もう～ましたか:</b> jawaban “belum” dapat berupa いいえ、まだです.",
     "grammar": [
       {
-        "pattern": "Alat/sarana で Vます — Menyebutkan alat atau cara",
+        "pattern": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana",
         "formula": "[Alat atau sarana] + で + [kata kerja]。<br>Jika menyatakan cara membuat/menulis: [alat] + で + 書きます／作ります。",
         "meaning": "Melakukan sesuatu dengan alat/sarana",
         "explanation": "で menandai alat atau sarana yang dipakai untuk melakukan tindakan. Letakkan nama alat sebelum で dan kata kerja setelahnya. Ini adalah fungsi で yang berbeda dari Bab 6: Bab 6 menggunakan で untuk tempat aktivitas; Bab 7 menggunakan で untuk alat/sarana. Alat atau sarana tidak harus berupa benda kecil yang dipegang; kendaraan seperti 車 (くるま = mobil) juga dapat diikuti で untuk menjelaskan cara bepergian.",
@@ -4506,7 +4506,7 @@
             "id": "Saya memotong daging dengan pisau."
           },
           {
-            "kanji": "ペンで名前を書きます。",
+            "kanji": "ペンで<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きます。",
             "id": "Saya menulis nama dengan pulpen."
           },
           {
@@ -4530,10 +4530,43 @@
             "japanese": "そうですか。",
             "translation": "Oh, begitu."
           }
+        ],
+        "displayPattern": "Alat/sarana + で + KKます — Melakukan sesuatu dengan alat",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi で pada pola ini?",
+            "paragraphs": [
+              "Partikel で diletakkan setelah nama alat atau sarana untuk menjelaskan apa yang digunakan ketika melakukan tindakan. Setelah bagian alat + で, kalimat menyebutkan tindakan yang dilakukan.",
+              "Contohnya, はしで食べます berarti makan menggunakan sumpit. はし adalah alatnya, で menghubungkannya dengan tindakan, dan 食べます adalah kegiatan yang dilakukan."
+            ],
+            "points": [
+              "ナイフで切ります = memotong dengan pisau.",
+              "ペンで書きます = menulis dengan pulpen."
+            ]
+          },
+          {
+            "heading": "Bagaimana membedakan alat dan objek?",
+            "paragraphs": [
+              "Alat menjelaskan dengan apa tindakan dilakukan, sedangkan objek menjelaskan benda apa yang dikenai tindakan. Keduanya dapat muncul dalam satu kalimat.",
+              "Pada ナイフで肉を切ります, ナイフで berarti menggunakan pisau dan 肉を berarti daging yang dipotong. Jadi, で mengikuti alat, sedangkan を mengikuti objek tindakan."
+            ]
+          },
+          {
+            "heading": "Apakah で selalu berarti alat?",
+            "paragraphs": [
+              "Tidak. Di Bab 6 kamu sudah belajar で untuk menunjukkan tempat berlangsungnya kegiatan. Di bab ini, fungsi yang sedang dipelajari adalah alat atau sarana.",
+              "Perhatikan kata yang berada sebelum で. Jika berupa tempat seperti 図書館, maknanya dapat menunjukkan lokasi kegiatan. Jika berupa benda yang digunakan untuk bertindak seperti ナイフ atau ペン, maknanya adalah alat."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai を setelah nama alat. Alat diikuti で, misalnya ペンで書きます.",
+          "Jangan tertukar antara alat dan benda yang menjadi objek. Pada ナイフで肉を切ります, pisau adalah alat dan daging adalah objek.",
+          "Jangan menganggap semua で berarti alat. Periksa apakah kata sebelumnya merupakan tempat, alat, atau sarana lain."
         ]
       },
       {
-        "pattern": "Bahasa で Vます — Menyebutkan bahasa yang digunakan",
+        "pattern": "Bahasa で Vます — Melakukan sesuatu dalam bahasa ...",
         "formula": "[Bahasa yang digunakan] + で + [kata kerja komunikasi/penulisan]。<br>Contoh kata kerja: 話します (berbicara), 書きます (menulis), 読みます (membaca).",
         "meaning": "Melakukan sesuatu dalam bahasa ...",
         "explanation": "で juga menandai bahasa yang digunakan sebagai sarana komunikasi. Nama bahasa ditempatkan sebelum で. Untuk menyebut “dalam bahasa Jepang”, gunakan 日本語で; jangan gunakan partikel に untuk fungsi ini.",
@@ -4547,7 +4580,7 @@
             "id": "Saya berbicara dalam bahasa Inggris."
           },
           {
-            "kanji": "日本語でメールを書きます。",
+            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>でメールを<ruby>書<rt>か</rt></ruby>きます。",
             "id": "Saya menulis email dalam bahasa Jepang."
           },
           {
@@ -4571,10 +4604,43 @@
             "japanese": "そうですか。ありがとうございます。",
             "translation": "Oh, begitu. Terima kasih."
           }
+        ],
+        "displayPattern": "Bahasa + で + KKます — Menggunakan bahasa saat berkomunikasi",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi で setelah nama bahasa?",
+            "paragraphs": [
+              "Nama bahasa yang diikuti で menunjukkan bahasa yang digunakan untuk melakukan kegiatan komunikasi atau menulis. Misalnya, 日本語で berarti dalam bahasa Jepang dan 英語で berarti dalam bahasa Inggris.",
+              "Setelah nama bahasa + で, letakkan tindakan yang dilakukan, seperti 話します (berbicara), 書きます (menulis), atau 読みます (membaca)."
+            ],
+            "points": [
+              "日本語で手紙を書きます = menulis surat dalam bahasa Jepang.",
+              "英語で話します = berbicara dalam bahasa Inggris."
+            ]
+          },
+          {
+            "heading": "Mengapa menggunakan で, bukan に?",
+            "paragraphs": [
+              "Pada pola ini, nama bahasa berfungsi sebagai sarana yang dipakai untuk menyampaikan pesan. Karena itu, partikel yang digunakan adalah で.",
+              "Ingat bahwa satu partikel bisa memiliki beberapa fungsi. Jangan memilih partikel hanya karena terjemahannya terdengar mirip dalam bahasa Indonesia; perhatikan fungsi yang dijelaskan dalam kalimat."
+            ]
+          },
+          {
+            "heading": "Bisakah digabung dengan objek?",
+            "paragraphs": [
+              "Bisa. Kalimat dapat menyebutkan bahasa yang digunakan sekaligus benda atau pesan yang ditulis atau dibaca.",
+              "Misalnya, 日本語で手紙を書きます: 日本語で menunjukkan bahasa yang digunakan, 手紙を menunjukkan objek yang ditulis, dan 書きます menyatakan tindakannya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan に untuk menyatakan bahasa yang dipakai. Pada pola ini gunakan 日本語で atau 英語で.",
+          "Jangan tertukar antara bahasa dan objek tulisan. 日本語で adalah bahasa, sedangkan 手紙を adalah surat yang ditulis.",
+          "Jangan menghilangkan で setelah nama bahasa ketika ingin menyatakan “dalam bahasa ...”."
         ]
       },
       {
-        "pattern": "N1 は [bahasa] で N2 です — Menyatakan padanan dalam bahasa lain",
+        "pattern": "N1 は [bahasa] で N2 です（terjemahan/ungkapan） — N1 dalam bahasa ... adalah N2",
         "formula": "[Kata/ungkapan] + は + [bahasa] + で + [padanan/terjemahan] + です。",
         "meaning": "N1 dalam bahasa ... adalah N2",
         "explanation": "Pola ini dipakai untuk menjelaskan padanan kata atau ungkapan dalam bahasa lain. は menandai kata yang sedang dijelaskan; で menyatakan bahasa yang menjadi sarana atau bahasa tujuan; です menghubungkan dengan padanannya. Perhatikan urutan kata yang dijelaskan lebih dahulu, baru bahasa dan terjemahannya.",
@@ -4588,17 +4654,50 @@
             "id": "“Sayounara” dalam bahasa Inggris adalah “Goodbye”."
           },
           {
-            "kanji": "「先生」は英語で「teacher」です。",
+            "kanji": "「<ruby>先生<rt>せんせい</rt></ruby>」は<ruby>英語<rt>えいご</rt></ruby>で「teacher」です。",
             "id": "「先生」 dalam bahasa Inggris adalah “teacher”."
           },
           {
             "kanji": "「おはよう」は <ruby>英語<rt>えいご</rt></ruby>で「Good morning」です。",
             "id": "“Ohayou” dalam bahasa Inggris adalah “Good morning”."
           }
+        ],
+        "displayPattern": "Ungkapan は bahasa で padanan です — Menyebutkan terjemahan",
+        "teachingSections": [
+          {
+            "heading": "Apa yang dijelaskan oleh pola ini?",
+            "paragraphs": [
+              "Pola ini digunakan ketika kamu ingin menjelaskan bagaimana sebuah kata atau ungkapan disebut dalam bahasa lain. Kata atau ungkapan yang sedang diterjemahkan diletakkan di awal sebagai topik, lalu bahasa tujuan disebutkan dengan で.",
+              "Setelah bahasa, sebutkan padanannya dan akhiri dengan です. Misalnya, 「ありがとう」は英語で「Thank you」です berarti “ありがとう dalam bahasa Inggris adalah Thank you”."
+            ]
+          },
+          {
+            "heading": "Bagaimana memahami susunannya?",
+            "paragraphs": [
+              "Bagian pertama menyebutkan kata yang sedang dibahas. は menandai kata itu sebagai topik. Bagian bahasa + で menjelaskan bahasa yang digunakan untuk mencari padanannya, dan bagian terakhir menyebutkan terjemahannya.",
+              "Tanda kutip dapat dipakai untuk memperjelas kata atau ungkapan yang sedang diterangkan, terutama ketika kalimat memuat dua bahasa."
+            ],
+            "points": [
+              "「さようなら」は英語で「Goodbye」です。",
+              "「先生」は英語で「teacher」です。"
+            ]
+          },
+          {
+            "heading": "Apa bedanya dengan pola bahasa + で + kata kerja?",
+            "paragraphs": [
+              "Pada pola sebelumnya, bahasa + で menerangkan bahasa yang dipakai untuk melakukan tindakan, misalnya menulis atau berbicara. Pada pola ini, bahasa + で menerangkan bahasa tempat padanan kata dijelaskan.",
+              "Jadi, lihat bagian akhir kalimat. Jika diakhiri kata kerja seperti 書きます atau 話します, kalimat menyebut kegiatan. Jika diakhiri padanan + です, kalimat menjelaskan terjemahan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan membalik kata yang sedang diterjemahkan dan padanannya. Topik yang dibahas disebutkan lebih dahulu.",
+          "Jangan menghilangkan で setelah bahasa tujuan. Bentuknya seperti 英語で atau 日本語で.",
+          "Jangan menganggap pola ini sedang menyatakan kemampuan berbicara bahasa. Pola ini menjelaskan padanan kata atau ungkapan."
         ]
       },
       {
-        "pattern": "A は B に N を あげます — Memberikan sesuatu kepada orang lain",
+        "pattern": "A は B に N を あげます — A memberikan N kepada B",
         "formula": "[Pemberi] + は + [penerima] + に + [benda yang diberikan] + を + あげます。",
         "meaning": "A memberikan N kepada B",
         "explanation": "あげます digunakan ketika benda bergerak dari pembicara atau pihak ketiga kepada orang lain. は menandai pemberi, に menandai penerima, dan を menandai benda yang diberikan. Sudut pandangnya dari pihak pemberi. Untuk menyatakan “memberi kepada saya/kelompok saya”, bahasa Jepang biasanya memakai くれます, yang dipelajari pada pelajaran lain.",
@@ -4612,17 +4711,50 @@
             "id": "Miller memberikan buku kepada adik perempuannya."
           },
           {
-            "kanji": "木村さんは妹に花をあげました。",
+            "kanji": "<ruby>木村<rt>きむら</rt></ruby>さんは<ruby>妹<rt>いもうと</rt></ruby>に<ruby>花<rt>はな</rt></ruby>をあげました。",
             "id": "Kimura memberikan bunga kepada adik perempuannya."
           },
           {
             "kanji": "<ruby>父<rt>ちち</rt></ruby>は <ruby>母<rt>はは</rt></ruby>に <ruby>花<rt>はな</rt></ruby>を あげました。",
             "id": "Ayah memberikan bunga kepada ibu."
           }
+        ],
+        "displayPattern": "Pemberi は penerima に benda を あげます — Memberikan sesuatu",
+        "teachingSections": [
+          {
+            "heading": "Apa arti あげます?",
+            "paragraphs": [
+              "あげます berarti memberikan sesuatu kepada orang lain. Pada pola ini, kalimat dilihat dari sudut pandang pihak yang memberi, sehingga pemberi menjadi topik dan diletakkan sebelum は.",
+              "Penerima ditandai に, sedangkan benda yang diberikan ditandai を. Kata kerja あげます berada di akhir kalimat."
+            ],
+            "points": [
+              "私 は 友達 に 花 を あげました = saya memberikan bunga kepada teman.",
+              "ミラーさん は 妹 に 本 を あげます = Miller memberikan buku kepada adik perempuannya."
+            ]
+          },
+          {
+            "heading": "Bagaimana membaca peran setiap bagian?",
+            "paragraphs": [
+              "Bayangkan kalimat sebagai tiga informasi: siapa yang memberi, kepada siapa benda diberikan, dan benda apa yang diberikan. Urutannya adalah pemberi + は + penerima + に + benda + を + あげます.",
+              "Jika waktunya sudah lampau, あげます berubah menjadi あげました. Perubahan ini menunjukkan bahwa pemberian sudah terjadi."
+            ]
+          },
+          {
+            "heading": "Mengapa sudut pandang penting?",
+            "paragraphs": [
+              "あげます dipakai ketika pembicara menjelaskan pemberian dari pihak pemberi kepada orang lain. Bahasa Jepang memiliki kata kerja pemberian lain untuk sudut pandang berbeda; pada bab ini, fokuslah pada pola pemberi + あげます.",
+              "Jangan memilih あげます atau もらいます hanya dari arti Indonesia “memberi/menerima”. Tentukan dulu siapa yang dijadikan topik kalimat."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menaruh penerima sebelum は jika maksud kalimatnya adalah menjadikan pemberi sebagai topik pola あげます.",
+          "Jangan menukar に dan を. Penerima diikuti に, sedangkan benda yang diberikan diikuti を.",
+          "Jangan menggunakan あげます sebagai pola penerima. Jika penerima yang menjadi topik, pelajari pola もらいます."
         ]
       },
       {
-        "pattern": "A は B に／から N を もらいます — Menerima sesuatu dari orang lain",
+        "pattern": "A は B に／から N を もらいます — A menerima N dari B",
         "formula": "[Penerima] + は + [pemberi] + に／から + [benda yang diterima] + を + もらいます。",
         "meaning": "A menerima N dari B",
         "explanation": "もらいます memakai sudut pandang penerima. は menandai penerima, に atau から menandai pemberi, dan を menandai benda yang diterima. から sering dipakai untuk menekankan asal sumber, sedangkan に juga dapat menandai orang yang memberi. Pilih あげます jika fokusnya pemberi; pilih もらいます jika fokusnya penerima.",
@@ -4636,17 +4768,50 @@
             "id": "Ibu menerima bunga dari guru."
           },
           {
-            "kanji": "弟は友達から手紙をもらいました。",
+            "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>から<ruby>手紙<rt>てがみ</rt></ruby>をもらいました。",
             "id": "Adik laki-laki menerima surat dari temannya."
           },
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>から <ruby>手紙<rt>てがみ</rt></ruby>を もらいました。",
             "id": "Saya menerima surat dari teman."
           }
+        ],
+        "displayPattern": "Penerima は pemberi に／から benda を もらいます — Menerima sesuatu",
+        "teachingSections": [
+          {
+            "heading": "Apa arti もらいます?",
+            "paragraphs": [
+              "もらいます berarti menerima sesuatu dari orang lain. Pada pola ini, kalimat dilihat dari sudut pandang penerima, sehingga penerima menjadi topik dan diletakkan sebelum は.",
+              "Orang yang memberi ditandai に atau から, sedangkan benda yang diterima ditandai を. Kata kerja もらいます diletakkan di akhir kalimat."
+            ],
+            "points": [
+              "私は友達に本をもらいました = saya menerima buku dari teman.",
+              "母は先生から花をもらいました = ibu menerima bunga dari guru."
+            ]
+          },
+          {
+            "heading": "Apa perbedaan に dan から?",
+            "paragraphs": [
+              "Keduanya dapat digunakan untuk menyebutkan orang yang memberi. に menandai pihak pemberi dalam hubungan menerima, sedangkan から lebih jelas menyoroti sumber atau asal benda tersebut.",
+              "Contohnya, 友達に本をもらいました dan 友達から本をもらいました sama-sama menyatakan menerima buku dari teman. から sering terasa lebih jelas ketika ingin menekankan sumbernya."
+            ]
+          },
+          {
+            "heading": "Bagaimana membedakan もらいます dan あげます?",
+            "paragraphs": [
+              "Pada あげます, pemberi menjadi topik: 私は友達に花をあげました. Pada もらいます, penerima menjadi topik: 私は友達に本をもらいました.",
+              "Peristiwa memberi dan menerima bisa menggambarkan pertukaran yang sama dari dua sisi. Yang berubah adalah siapa yang dijadikan topik serta kata kerja yang dipilih."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menjadikan pemberi sebagai topik ketika ingin memakai pola penerima + もらいます. Pada pola ini, penerima berada sebelum は.",
+          "Jangan memakai を setelah nama pemberi. Pemberi diikuti に／から, sedangkan benda yang diterima diikuti を.",
+          "Jangan tertukar dengan あげます. もらいます berarti menerima dan memakai sudut pandang penerima."
         ]
       },
       {
-        "pattern": "もう Vました／まだです — Menyatakan sudah atau belum",
+        "pattern": "もう Vました／まだです — Sudah ...? / Sudah. / Belum.",
         "formula": "Pertanyaan: もう + [kata kerja bentuk ました] + か。<br>Jawaban sudah: はい、もう + [Vました]。<br>Jawaban belum: いいえ、まだです。",
         "meaning": "Sudah ...? / Sudah. / Belum.",
         "explanation": "もう berarti “sudah” dan dipakai untuk menanyakan atau menyatakan apakah suatu kegiatan telah selesai. まだです berarti “belum” sebagai jawaban singkat; bentuk ini tidak perlu mengulang kata kerja. Jika ingin menyebut kegiatan yang belum dilakukan, pola yang lebih lengkap adalah まだ + Vていません, tetapi pelajari bentuk itu sesuai babnya.",
@@ -4667,6 +4832,40 @@
             "kanji": "もう <ruby>宿題<rt>しゅくだい</rt></ruby>を しましたか。",
             "id": "Apakah kamu sudah mengerjakan PR?"
           }
+        ],
+        "displayPattern": "もう KKましたか／まだです — Menanyakan sudah atau belum",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi もう?",
+            "paragraphs": [
+              "もう berarti “sudah” ketika menanyakan apakah suatu kegiatan telah dilakukan atau menyatakan bahwa kegiatan itu sudah selesai. Letakkan もう sebelum bagian kegiatan, lalu gunakan kata kerja bentuk lampau sopan ました.",
+              "Contohnya, もう昼ごはんを食べましたか berarti “Apakah kamu sudah makan siang?”."
+            ]
+          },
+          {
+            "heading": "Bagaimana menjawab sudah?",
+            "paragraphs": [
+              "Jika kegiatan sudah dilakukan, jawab dengan はい dan bentuk もう + kata kerja ました. Kamu dapat mengulang kata kerja dari pertanyaan atau menyesuaikannya dengan tindakan yang sudah dilakukan.",
+              "Contoh: はい、もう食べました berarti “Ya, saya sudah makan”."
+            ],
+            "points": [
+              "Pertanyaan: もう宿題をしましたか。",
+              "Jawaban sudah: はい、もうしました。",
+              "Jawaban belum: いいえ、まだです。"
+            ]
+          },
+          {
+            "heading": "Mengapa jawaban belum memakai まだです?",
+            "paragraphs": [
+              "まだ berarti “belum” dalam pola jawaban singkat ini. Jika ditanya apakah kegiatan sudah selesai, いいえ、まだです berarti “Tidak, belum”. Kata kerja tidak perlu diulang karena kegiatan yang dimaksud sudah jelas dari pertanyaan.",
+              "Dalam materi ini, hafalkan jawaban singkat まだです. Bentuk lebih lengkap untuk menyatakan kegiatan yang belum dilakukan akan dipelajari melalui pola lain."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk ます untuk jawaban “sudah”. Pola ini memakai bentuk lampau ました.",
+          "Jangan menganggap まだです berarti “sudah”. まだです berarti “belum” dalam jawaban singkat.",
+          "Jangan merasa harus mengulang kata kerja setelah まだです. Jika konteksnya jelas, いいえ、まだです sudah merupakan jawaban yang tepat."
         ]
       }
     ],
@@ -4951,7 +5150,38 @@
         "imageQuery": "please",
         "imageUrl": "https://loremflickr.com/400/300/please"
       }
-    ]
+    ],
+    "learningIntro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar menjelaskan alat atau sarana yang dipakai untuk melakukan sesuatu, serta bahasa yang digunakan ketika berbicara atau menulis. Kedua fungsi ini memakai partikel で, tetapi informasi yang dijelaskannya berbeda: bisa berupa alat, bisa juga berupa bahasa.",
+        "Kamu juga akan mempelajari dua pola untuk menjelaskan pemberian dan penerimaan. あげます melihat peristiwa dari pihak yang memberi, sedangkan もらいます melihatnya dari pihak yang menerima. Karena sudut pandangnya berbeda, susunan orang yang menjadi topik kalimat juga berubah.",
+        "Di bagian akhir, kamu akan belajar menanyakan apakah suatu kegiatan sudah selesai menggunakan もう～ましたか. Jawaban “belum” dapat disampaikan singkat dengan いいえ、まだです. Perhatikan bahwa pola ini membicarakan apakah suatu tindakan sudah terjadi atau belum."
+      ],
+      "goals": [
+        "Menggunakan で untuk menyebutkan alat atau sarana suatu tindakan.",
+        "Menggunakan で untuk menyebutkan bahasa yang dipakai saat berbicara atau menulis.",
+        "Menjelaskan padanan kata dalam bahasa lain.",
+        "Membedakan sudut pandang pemberi dengan あげます dan penerima dengan もらいます.",
+        "Menanyakan dan menjawab apakah suatu kegiatan sudah dilakukan."
+      ]
+    },
+    "learningConclusion": {
+      "title": "Rangkuman Bab 7",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar bahwa で dapat menunjukkan alat/sarana maupun bahasa yang digunakan. Perhatikan kata sebelum で: jika berupa alat, kalimat menjelaskan sarana tindakan; jika berupa nama bahasa, kalimat menjelaskan bahasa yang dipakai.",
+        "Untuk pemberian, あげます menempatkan pemberi sebagai topik, sedangkan もらいます menempatkan penerima sebagai topik. Perbedaan sudut pandang ini menentukan susunan orang dan benda dalam kalimat.",
+        "もう～ましたか digunakan untuk menanyakan apakah tindakan sudah dilakukan. Jawaban belum dapat disampaikan dengan いいえ、まだです."
+      ],
+      "keyPoints": [
+        "Alat atau sarana + で menunjukkan alat yang dipakai untuk melakukan tindakan.",
+        "Nama bahasa + で menunjukkan bahasa yang digunakan untuk berbicara, membaca, atau menulis.",
+        "Pola は bahasa で padanan です menjelaskan arti sebuah kata atau ungkapan dalam bahasa lain.",
+        "あげます memakai pemberi sebagai topik; penerima ditandai に dan benda yang diberikan ditandai を.",
+        "もらいます memakai penerima sebagai topik; pemberi ditandai に／から dan benda yang diterima ditandai を.",
+        "もう berarti sudah; もう～ましたか menanyakan apakah kegiatan telah dilakukan.",
+        "いいえ、まだです berarti tidak, belum; jawaban singkat ini tidak perlu mengulang kata kerja."
+      ]
+    }
   },
   {
     "bab": 8,
@@ -4960,7 +5190,7 @@
     "tips": "<b>Mulai dari dasar: apa itu kata sifat?</b><br>Kata sifat adalah kata yang menjelaskan ciri, kualitas, atau keadaan seseorang, benda, tempat, maupun pengalaman. Dalam bahasa Indonesia, contohnya <b>besar</b>, <b>kecil</b>, <b>baru</b>, <b>mahal</b>, <b>enak</b>, dan <b>tenang</b>. Dalam bahasa Jepang, kata sifat dapat menjelaskan sesuatu secara langsung atau diletakkan sebelum kata benda untuk menerangkan benda itu.<br><br><b>1. Dua kelompok kata sifat dalam bahasa Jepang</b><br>• <b>KS-い:</b> umumnya berakhir dengan bunyi い. Contoh: 高い（たかい）= tinggi/mahal, 新しい（あたらしい）= baru, おいしい = enak. Sebelum kata benda, kelompok ini langsung diikuti kata benda: 高い車（たかいくるま）= mobil mahal.<br>• <b>KS-な:</b> contohnya 静か（しずか）= tenang, 便利（べんり）= praktis, dan きれい = bersih/cantik. Sebelum kata benda, kelompok ini membutuhkan な: 静かな町（しずかなまち）= kota yang tenang.<br><b>Pengecualian penting:</b> きれい dan ゆうめい berakhir dengan bunyi い, tetapi termasuk KS-な. Jadi, jangan menentukan kelompok hanya dari huruf terakhir; hafalkan kata-kata pengecualian yang umum.<br><br><b>2. Saat kata sifat berada di akhir kalimat</b><br>Jika menyatakan sifat suatu hal, gunakan pola [topik] は [kata sifat] です. Pada posisi ini, KS-い langsung diikuti です, sedangkan KS-な juga langsung diikuti です tanpa な: 高いです dan 静かです. です membuat kalimat terdengar sopan; tidak perlu menerjemahkannya sebagai kata “adalah” secara terpisah setiap kali.<br><br><b>3. Saat kata sifat menerangkan kata benda</b><br>KS-い langsung diikuti kata benda, sedangkan KS-な memakai な di antaranya: 高い車 = mobil mahal; 静かな町 = kota yang tenang. Perhatikan perbedaannya: 町は静かです (kotanya tenang), tetapi 静かな町 (kota yang tenang).<br><br><b>4. Pola lain dalam bab ini</b><br>• Untuk menyangkal sifat, KS-い berubah menjadi ～くないです; KS-な memakai ～じゃありません.<br>• とても berarti “sangat”. あまり biasanya dipakai bersama bentuk negatif dan berarti “tidak terlalu”.<br>• どうですか menanyakan kesan atau keadaan; どんな + kata benda menanyakan jenis atau karakteristik.<br>• どれ dapat berdiri sendiri untuk menanyakan “yang mana?”, sedangkan どの harus diikuti kata benda.<br>• が dapat menghubungkan dua pernyataan dengan arti “tetapi”; そして menambahkan informasi yang sejalan.",
     "grammar": [
       {
-        "pattern": "Kata sifat (KS) dalam bahasa Jepang — Menyatakan sifat atau keadaan",
+        "pattern": "N は い-adj／な-adj です（predikat positif） — N bersifat ...",
         "formula": "[Topik] + は + [KS-い] + です。<br>[Topik] + は + [KS-な] + です。<br>Contoh: 高いです／静かです。",
         "meaning": "Topik memiliki sifat atau keadaan tertentu.",
         "explanation": "Sebelum mempelajari pola ini, kenali dulu arti kata sifat. Kata sifat adalah kata yang menjelaskan ciri, kualitas, atau keadaan seseorang, benda, tempat, maupun pengalaman. Dalam bahasa Indonesia, contohnya besar, kecil, baru, mahal, enak, dan tenang. Dalam bahasa Jepang, kata sifat dapat digunakan untuk memberi keterangan langsung tentang topik yang sedang dibicarakan. Contohnya, 富士山（ふじさん）は高い（たかい）です berarti “Gunung Fuji tinggi”. Bagian 富士山（ふじさん）は menunjukkan hal yang dibicarakan, sedangkan 高い（たかい） menjelaskan sifatnya.<br><br><b>Dua kelompok kata sifat:</b><br><b>1. KS-い:</b> umumnya berakhir dengan bunyi い, misalnya 高い（たかい）= tinggi/mahal, 新しい（あたらしい）= baru, dan おいしい = enak.<br><b>2. KS-な:</b> misalnya 静か（しずか）= tenang, 便利（べんり）= praktis, dan きれい = bersih/cantik. Kelompok ini disebut KS-な karena memakai な saat menerangkan kata benda.<br><br><b>Hal penting:</b> ketika kata sifat berada di akhir kalimat sebelum です, kedua kelompok tidak memakai な. Karena itu kita mengatakan 静かです, bukan 静かなです. Contoh lainnya, 奈良（なら）は静か（しずか）です berarti “Nara tenang”.<br><br><b>Pengecualian:</b> きれい dan ゆうめい memang berakhir dengan bunyi い, tetapi termasuk KS-な. Jadi, bentuknya きれいな店（みせ） saat menerangkan kata benda, tetapi 店（みせ）はきれいです saat menjelaskan keadaan toko.",
@@ -4974,17 +5204,50 @@
             "id": "Nara tenang."
           },
           {
-            "kanji": "この町は静かです。",
+            "kanji": "この<ruby>町<rt>まち</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かです。",
             "id": "Kota ini tenang."
           },
           {
             "kanji": "この <ruby>店<rt>みせ</rt></ruby>は きれいです。",
             "id": "Toko ini bersih."
           }
+        ],
+        "displayPattern": "KB は KS-い／KS-な です — Menyatakan sifat atau keadaan",
+        "teachingSections": [
+          {
+            "heading": "Apa yang dimaksud kata sifat?",
+            "paragraphs": [
+              "Kata sifat adalah kata yang menjelaskan ciri, kualitas, atau keadaan seseorang, benda, tempat, maupun pengalaman. Dalam bahasa Indonesia contohnya besar, kecil, baru, mahal, enak, dan tenang.",
+              "Dalam bahasa Jepang, kata sifat dapat dipakai untuk menjelaskan topik secara langsung. Misalnya, 富士山は高いです berarti “Gunung Fuji tinggi”. Bagian 富士山は menunjukkan apa yang dibicarakan, sedangkan 高い menjelaskan sifatnya."
+            ]
+          },
+          {
+            "heading": "Apa perbedaan KS-い dan KS-な?",
+            "paragraphs": [
+              "KS-い umumnya berakhir dengan bunyi い, misalnya 高い, 新しい, dan おいしい. KS-な mencakup kata seperti 静か, 便利, dan きれい. Nama kelompok ini membantu mengingat aturan penggunaannya.",
+              "Jangan hanya melihat huruf terakhir untuk menentukan kelompok. きれい berakhir dengan bunyi い, tetapi termasuk KS-な. Kata seperti ゆうめい juga termasuk KS-な."
+            ],
+            "points": [
+              "KS-い: 高いです, 新しいです.",
+              "KS-な: 静かです, 便利です, きれいです."
+            ]
+          },
+          {
+            "heading": "Bagaimana jika kata sifat berada sebelum です?",
+            "paragraphs": [
+              "Ketika kata sifat menjadi penjelas di akhir kalimat, kedua kelompok langsung diikuti です. KS-い tidak perlu diubah, dan KS-な tidak memakai な pada posisi ini.",
+              "Karena itu, bentuk yang benar adalah 静かです, bukan 静かなです. な hanya diperlukan ketika KS-な menerangkan kata benda secara langsung."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap semua kata yang berakhir dengan い termasuk KS-い. きれい dan ゆうめい termasuk KS-な.",
+          "Jangan menambahkan な sebelum です. Gunakan 静かです, bukan 静かなです.",
+          "Jangan mengira KS-な harus selalu memakai な. な dipakai ketika kata sifat itu berada tepat sebelum kata benda."
         ]
       },
       {
-        "pattern": "KS-い くないです／KS-な じゃありません — Menyangkal sifat atau keadaan",
+        "pattern": "い-adj くないです／な-adj じゃありません（negatif） — Tidak ...",
         "formula": "KS-い: [KS-い tanpa い terakhir] + くないです。<br>KS-な: [KS-な] + じゃありません。<br>Pengecualian: いい → よくないです。",
         "meaning": "Tidak ...",
         "explanation": "Kalimat negatif digunakan ketika kita ingin mengatakan bahwa suatu benda atau tempat <b>tidak memiliki sifat tertentu</b>. Cara mengubahnya berbeda menurut kelompok kata sifat.<br><br><b>1. KS-い:</b> lepaskan huruf い paling akhir, lalu tambahkan くないです. Contohnya 高い（たかい） → 高くないです（たかくないです）= tidak mahal/tidak tinggi. Contoh lain, おいしい → おいしくないです = tidak enak. Jangan menambahkan じゃありません langsung setelah KS-い.<br><br><b>2. KS-な:</b> bentuk katanya tidak perlu diubah. Tambahkan じゃありません setelah kata sifat: 静か（しずか） → 静かじゃありません（しずかじゃありません）= tidak tenang. Bentuk ではありません memiliki arti yang sama, tetapi terdengar lebih formal daripada じゃありません.<br><br><b>Pengecualian yang perlu diingat:</b> いい (bagus/baik) berubah menjadi よくないです, bukan *いくないです. Perubahan ini tidak mengikuti rumus KS-い biasa, jadi sebaiknya hafalkan sebagai bentuk khusus.<br><br>Perhatikan bahwa yang dibuat negatif adalah sifatnya. Topik kalimat tetap sama: この本（ほん）は高くないです berarti “Buku ini tidak mahal”, bukan “bukan buku ini”.",
@@ -5005,10 +5268,43 @@
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は にぎやかじゃありません。",
             "id": "Kota ini tidak ramai."
           }
+        ],
+        "displayPattern": "KS-い くないです／KS-な じゃありません — Menyangkal sifat",
+        "teachingSections": [
+          {
+            "heading": "Bagaimana membuat KS-い menjadi negatif?",
+            "paragraphs": [
+              "Untuk menyatakan “tidak ...” dengan KS-い, lepaskan huruf い yang paling akhir lalu tambahkan くないです. Jadi, 高い berubah menjadi 高くないです, yang berarti tidak mahal atau tidak tinggi sesuai konteks.",
+              "Bagian yang diubah adalah akhiran kata sifatnya, bukan kata benda atau topik di awal kalimat. Contohnya, この本は高くないです berarti buku ini tidak mahal."
+            ],
+            "points": [
+              "高い → 高くないです.",
+              "おいしい → おいしくないです."
+            ]
+          },
+          {
+            "heading": "Bagaimana membuat KS-な menjadi negatif?",
+            "paragraphs": [
+              "KS-な tidak mengubah bentuk katanya untuk menjadi negatif. Letakkan じゃありません setelah kata sifat, misalnya 静かじゃありません berarti tidak tenang.",
+              "Bentuk ではありません memiliki arti yang sama dan terdengar lebih formal. Pada pola dasar ini, kamu dapat mengenali keduanya sebagai bentuk negatif dari KS-な."
+            ]
+          },
+          {
+            "heading": "Apa pengecualian pada kata いい?",
+            "paragraphs": [
+              "いい berarti baik atau bagus, tetapi bentuk negatifnya tidak mengikuti rumus biasa. Bentuk yang benar adalah よくないです, bukan いくないです.",
+              "Hafalkan perubahan ini sebagai bentuk khusus. Contohnya, この辞書はよくないです berarti kamus ini tidak bagus."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan じゃありません langsung setelah KS-い. 高い berubah menjadi 高くないです.",
+          "Jangan mengubah KS-な dengan cara KS-い. 静か menjadi 静かじゃありません, bukan 静かくないです.",
+          "Jangan menulis いくないです untuk kata いい. Bentuk negatifnya adalah よくないです."
         ]
       },
       {
-        "pattern": "KS-い + N／KS-な + な + N — Menerangkan kata benda dengan kata sifat",
+        "pattern": "い-adj + N／な-adj + な + N（menerangkan kata benda） — N yang ...",
         "formula": "KS-い: [KS-い] + [kata benda]。<br>KS-な: [KS-な] + な + [kata benda]。<br>Kalimat: [frasa kata sifat + N] + は + ... + です。",
         "meaning": "N yang ...",
         "explanation": "Kata sifat dapat diletakkan sebelum kata benda untuk menjelaskan benda yang dimaksud. Dalam bahasa Indonesia, kita mengatakan “mobil mahal”, “kota yang tenang”, atau “toko terkenal”. Dalam bahasa Jepang, kata sifat diletakkan <b>sebelum</b> kata benda, tetapi cara menyambungkannya berbeda menurut kelompoknya.<br><br><b>1. KS-い + kata benda:</b> letakkan kata sifat langsung di depan kata benda. Tidak perlu menambahkan な atau partikel lain. Contoh: 高い車（たかいくるま）= mobil mahal; 新しい本（あたらしいほん）= buku baru.<br><br><b>2. KS-な + な + kata benda:</b> tambahkan な di antara kata sifat dan kata benda. Contoh: 静かな町（しずかなまち）= kota yang tenang; きれいな店（みせ）= toko yang bersih; 有名（ゆうめい）な人（ひと）= orang terkenal.<br><br><b>Jangan tertukar dengan pola di akhir kalimat:</b> な hanya diperlukan ketika KS-な menerangkan kata benda. Bandingkan 静かな町です (kota yang tenang) dengan 町は静かです (kotanya tenang). Karena 静か berada sebelum kata benda 町 pada contoh pertama, な diperlukan. Pada contoh kedua, 静か berada sebelum です, jadi tidak memakai な.",
@@ -5029,10 +5325,43 @@
             "kanji": "これは <ruby>小<rt>ちい</rt></ruby>さい <ruby>部屋<rt>へや</rt></ruby>です。",
             "id": "Ini kamar kecil."
           }
+        ],
+        "displayPattern": "KS-い + KB／KS-な + な + KB — Menerangkan kata benda",
+        "teachingSections": [
+          {
+            "heading": "Bagaimana kata sifat menerangkan kata benda?",
+            "paragraphs": [
+              "Kata sifat dapat diletakkan tepat sebelum kata benda untuk menjelaskan benda seperti apa yang dimaksud. Dalam bahasa Indonesia, kita mengatakan mobil baru, kota tenang, atau toko terkenal.",
+              "Bahasa Jepang juga meletakkan kata sifat sebelum kata benda, tetapi penyambungnya berbeda menurut kelompok kata sifat."
+            ]
+          },
+          {
+            "heading": "Bagaimana aturan KS-い?",
+            "paragraphs": [
+              "KS-い langsung diikuti kata benda tanpa tambahan apa pun. Contohnya, 新しい車 berarti mobil baru dan 高い本 berarti buku mahal.",
+              "Jangan menambahkan な setelah KS-い. Bentuk yang benar adalah 新しい車, bukan 新しいな車."
+            ],
+            "points": [
+              "新しい車 = mobil baru.",
+              "小さい部屋 = kamar kecil."
+            ]
+          },
+          {
+            "heading": "Bagaimana aturan KS-な?",
+            "paragraphs": [
+              "KS-な membutuhkan な sebelum kata benda. Contohnya, 静かな町 berarti kota yang tenang, 便利な店 berarti toko yang praktis, dan きれいな店 berarti toko yang bersih.",
+              "Bandingkan dua posisi: 静かな町 (kota yang tenang) memakai な karena 静か menerangkan kata benda 町. Namun, 町は静かです tidak memakai な karena 静か berada di akhir kalimat sebelum です."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan な setelah KS-い. Gunakan 小さい部屋.",
+          "Jangan menghilangkan な ketika KS-な menerangkan kata benda. Gunakan 静かな町.",
+          "Jangan membawa aturan な sebelum kata benda ke akhir kalimat. 静かです adalah bentuk predikat yang benar."
         ]
       },
       {
-        "pattern": "とても／あまり + adj — Menyatakan tingkat sifat",
+        "pattern": "Ungkapan pendukung (bukan pola inti): とても／あまり + adj — Sangat ... / Tidak terlalu ...",
         "formula": "Sangat: とても + [kata sifat positif] + です。<br>Tidak terlalu: あまり + [kata sifat negatif]。<br>Letakkan kata keterangan sebelum kata sifat.",
         "meaning": "Sangat ... / Tidak terlalu ...",
         "explanation": "とても dan あまり adalah kata keterangan. Keduanya diletakkan <b>sebelum kata sifat</b> untuk menunjukkan seberapa kuat suatu sifat atau keadaan.<br><br><b>とても = sangat.</b> Gunakan untuk memperkuat sifat. Contoh: 日本（にほん）はとても便利（べんり）です = Jepang sangat praktis/nyaman. Kata sifatnya tetap dalam bentuk biasa; とても tidak mengubah bentuk kata sifat.<br><br><b>あまり = tidak terlalu.</b> Pada pola dasar di bab ini, あまり biasanya dipasangkan dengan kata sifat bentuk negatif. Contoh: この部屋（へや）はあまり広（ひろ）くないです = kamar ini tidak terlalu luas. Jadi, jangan hanya mengingat あまり sebagai “sangat sedikit”; pahami juga bahwa bentuk negatif setelahnya membuat arti keseluruhan menjadi “tidak terlalu ...”.<br><br>Ringkasnya, とても + kata sifat positif menyatakan tingkat yang tinggi, sedangkan あまり + kata sifat negatif menyatakan tingkat yang tidak terlalu tinggi.",
@@ -5053,10 +5382,43 @@
             "kanji": "この <ruby>映画<rt>えいが</rt></ruby>は あまり おもしろくないです。",
             "id": "Film ini tidak terlalu menarik."
           }
+        ],
+        "displayPattern": "とても／あまり + KS — Menunjukkan tingkat sifat",
+        "teachingSections": [
+          {
+            "heading": "Apa arti とても?",
+            "paragraphs": [
+              "とても berarti “sangat” dan diletakkan sebelum kata sifat untuk memperkuat sifat atau keadaan. Kata sifatnya tetap memakai bentuk positif.",
+              "Contohnya, 日本はとても便利です berarti Jepang sangat praktis atau nyaman. とても menjelaskan tingkat sifat 便利."
+            ]
+          },
+          {
+            "heading": "Apa arti あまり?",
+            "paragraphs": [
+              "Pada pola dasar di bab ini, あまり berarti “tidak terlalu” dan biasanya dipasangkan dengan kata sifat bentuk negatif. Contohnya, この部屋はあまり広くないです berarti kamar ini tidak terlalu luas.",
+              "Perhatikan bahwa makna “tidak terlalu” muncul dari gabungan あまり dan bentuk negatif. Jadi, jangan memakai pola positif jika maksudnya mengikuti pola dasar bab ini."
+            ],
+            "points": [
+              "とても + KS positif = sangat ...",
+              "あまり + KS negatif = tidak terlalu ..."
+            ]
+          },
+          {
+            "heading": "Di mana posisi kata keterangan?",
+            "paragraphs": [
+              "とても dan あまり diletakkan sebelum kata sifat yang diterangkan. Keduanya tidak ditempatkan setelah kata sifat.",
+              "Kata sifat tetap mengikuti aturan kelompoknya. Misalnya, とても便利です memakai KS-な tanpa な sebelum です, sedangkan あまり広くないです memakai bentuk negatif KS-い."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan meletakkan とても setelah kata sifat. Bentuk yang benar adalah とても便利です.",
+          "Jangan melupakan bentuk negatif setelah あまり pada pola dasar ini. Gunakan あまり広くないです.",
+          "Jangan menambahkan な sebelum です pada KS-な. Bentuknya とても静かです."
         ]
       },
       {
-        "pattern": "N は どうですか — Menanyakan kesan atau pendapat",
+        "pattern": "N は どうですか（meminta kesan atau pendapat） — Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?",
         "formula": "[Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。<br>Jawaban: [topik] + は + [KS-い／KS-な] + です。",
         "meaning": "Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?",
         "explanation": "Pola どうですか digunakan untuk meminta kesan, pendapat, atau penilaian tentang sesuatu yang sudah diketahui, pernah dialami, dikunjungi, atau sedang dibicarakan. Dalam bahasa Indonesia, maknanya dapat berupa “Bagaimana ...?” atau “Bagaimana menurutmu tentang ...?”.<br><br><b>Susunan:</b> sebutkan hal yang ingin ditanyakan, tambahkan は, lalu どうですか. Contoh: 日本（にほん）の生活（せいかつ）はどうですか = Bagaimana kehidupan di Jepang? Lawan bicara dapat menjawab dengan kata sifat: とても楽（たの）しいです = sangat menyenangkan.<br><br><b>Bedakan dengan どんな + kata benda:</b> どうですか meminta kesan atau penilaian secara umum. Sementara itu, どんな町（まち）ですか meminta penjelasan tentang jenis atau karakteristik kota. Jadi, pertanyaan tentang pengalaman cocok memakai どうですか, sedangkan pertanyaan yang meminta gambaran ciri-ciri cocok memakai どんな + kata benda.",
@@ -5077,10 +5439,39 @@
             "kanji": "この <ruby>学校<rt>がっこう</rt></ruby>は どうですか。<ruby>静<rt>しず</rt></ruby>かで、きれいです。",
             "id": "Bagaimana sekolah ini? Tenang dan bersih."
           }
+        ],
+        "displayPattern": "KB は どうですか — Menanyakan kesan atau pendapat",
+        "teachingSections": [
+          {
+            "heading": "Apa yang ditanyakan dengan どうですか?",
+            "paragraphs": [
+              "どうですか digunakan untuk menanyakan bagaimana keadaan, kesan, atau pendapat tentang sesuatu yang sudah diketahui dari konteks. Dalam bahasa Indonesia, pertanyaannya dapat diterjemahkan “Bagaimana ...?” atau “Bagaimana kesanmu tentang ...?”.",
+              "Letakkan hal yang ingin ditanyakan sebelum は, lalu gunakan どうですか. Contohnya, 日本の生活はどうですか menanyakan bagaimana kehidupan di Jepang."
+            ]
+          },
+          {
+            "heading": "Bagaimana menjawab pertanyaan ini?",
+            "paragraphs": [
+              "Jawaban dapat berisi kata sifat yang menggambarkan pengalaman atau keadaan. Kamu dapat menyebut satu sifat atau memberi lebih dari satu keterangan jika diperlukan.",
+              "Misalnya, とても楽しいです berarti sangat menyenangkan. Jawaban 静かで、便利です memberikan dua kesan tentang kota tersebut."
+            ]
+          },
+          {
+            "heading": "Apa bedanya dengan どんな?",
+            "paragraphs": [
+              "どうですか menanyakan kesan atau penilaian secara umum. どんな + kata benda menanyakan jenis atau karakteristik sesuatu.",
+              "Bandingkan この町はどうですか (Bagaimana kota ini?) dengan この町はどんな町ですか (Kota ini kota yang seperti apa?). Bentuk kedua secara khusus meminta gambaran jenis atau ciri kota."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap どうですか menanyakan nama atau jenis benda. Bentuk ini meminta kesan atau pendapat.",
+          "Jangan menukar どうですか dengan どんな. どんな harus diikuti kata benda.",
+          "Jangan lupa bahwa topik yang ditanyakan biasanya diikuti は sebelum どうですか."
         ]
       },
       {
-        "pattern": "N1 は どんな N2 ですか — Menanyakan jenis atau karakteristik",
+        "pattern": "N1 は どんな N2 ですか（menanyakan jenis atau karakteristik） — N1 itu N2 yang seperti apa? / Seperti apa ...?",
         "formula": "[Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。<br>Jawaban: [topik] + は + [KS-い + N／KS-な + な + N] + です。<br>どんな harus langsung diikuti kata benda.",
         "meaning": "N1 itu N2 yang seperti apa? / Seperti apa ...?",
         "explanation": "どんな digunakan untuk menanyakan <b>jenis, sifat, atau karakteristik</b> dari seseorang atau sesuatu. Polanya adalah どんな + kata benda. Kata benda setelah どんな menunjukkan kategori yang sedang ditanyakan, misalnya どんな町（まち） = kota seperti apa, どんな人（ひと） = orang seperti apa, dan どんな映画（えいが） = film seperti apa.<br><br><b>Cara menjawab:</b> jelaskan kategori tersebut menggunakan kata sifat dan kata benda. Contoh: 奈良（なら）はどんな町（まち）ですか = Nara kota seperti apa? Jawabannya 古い町（ふるいまち）です = kota tua. Jika memakai KS-な, ingat untuk menambahkan な sebelum kata benda: 親切（しんせつ）な人（ひと）です = orang yang baik hati.<br><br><b>Jangan tertukar:</b> どんな harus diikuti kata benda. Untuk menanyakan kesan secara umum tanpa menyebut kategori benda, gunakan どうですか. Misalnya, この町はどうですか = Bagaimana kota ini?",
@@ -5101,10 +5492,43 @@
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は どんな <ruby>町<rt>まち</rt></ruby>ですか。にぎやかな <ruby>町<rt>まち</rt></ruby>です。",
             "id": "Kota ini seperti apa? Kota yang ramai."
           }
+        ],
+        "displayPattern": "KB は どんな KB ですか — Menanyakan jenis atau karakteristik",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi どんな?",
+            "paragraphs": [
+              "どんな digunakan untuk menanyakan seperti apa jenis atau karakteristik seseorang, benda, tempat, maupun pengalaman. Setelah どんな, harus langsung ada kata benda yang menjadi kategori.",
+              "Contohnya, どんな町ですか menanyakan kota yang seperti apa. Kata 町 wajib mengikuti どんな karena どんな tidak dapat berdiri sendiri."
+            ]
+          },
+          {
+            "heading": "Bagaimana menyusun jawaban?",
+            "paragraphs": [
+              "Jawaban biasanya menyebutkan kata sifat yang menerangkan kata benda tersebut. Jika menggunakan KS-い, letakkan langsung sebelum kata benda; jika menggunakan KS-な, tambahkan な.",
+              "Contohnya, 古い町です berarti kota tua, sedangkan 親切な人です berarti orang yang baik hati."
+            ],
+            "points": [
+              "どんな町ですか → 古い町です。",
+              "どんな人ですか → 親切な人です。"
+            ]
+          },
+          {
+            "heading": "Bagaimana membedakan どんな dan どの?",
+            "paragraphs": [
+              "どんな menanyakan sifat, jenis, atau karakteristik: “seperti apa?”. どの menanyakan pilihan di antara beberapa benda tertentu: “yang mana” dan harus diikuti kata benda.",
+              "Jadi, どんな映画ですか meminta deskripsi film, sedangkan どの映画ですか meminta pemilihan film tertentu."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai どんな sendirian tanpa kata benda. Gunakan どんな人 atau どんな町.",
+          "Jangan menjawab pertanyaan どんな hanya dengan nama benda jika yang diminta adalah ciri atau jenisnya.",
+          "Jangan tertukar antara どんな dan どの. どんな meminta deskripsi, sedangkan どの meminta pilihan."
         ]
       },
       {
-        "pattern": "S1 が、S2 — Menghubungkan pernyataan yang bertentangan",
+        "pattern": "S1 が、S2（が sebagai kata penghubung “tetapi”） — ..., tetapi ...",
         "formula": "[Kalimat 1 / informasi awal] + が、+ [kalimat 2 / informasi yang berlawanan atau membatasi]。<br>Untuk menghubungkan dua predikat, が diletakkan setelah predikat pertama dalam bentuk sopan: ～ですが、～。",
         "meaning": "..., tetapi ...",
         "explanation": "Pada pola ini, が berfungsi sebagai <b>kata penghubung yang berarti “tetapi/namun”</b>. Letakkan が setelah pernyataan pertama untuk menyambungkannya dengan informasi kedua yang berlawanan, membatasi, atau memberi sudut pandang tambahan.<br><br>Contoh: 日本語（にほんご）は難（むずか）しいですが、おもしろいです = Bahasa Jepang sulit, tetapi menarik. Bagian pertama menyatakan satu sifat, lalu bagian kedua memberikan informasi yang berlawanan. Dalam bentuk sopan, kata sifat atau kalimat pertama diikuti ですが sebelum pernyataan kedua.<br><br><b>Bedakan dengan partikel が:</b> pada kalimat 犬（いぬ）がいます, が menandai subjek (anjing yang ada). Pada kalimat 日本語は難しいですが、おもしろいです, が berada di antara dua bagian kalimat dan berarti “tetapi”. Lihat letaknya dan hubungan antarkalimat untuk mengetahui fungsinya.",
@@ -5125,10 +5549,39 @@
             "kanji": "このレストランは <ruby>安<rt>やす</rt></ruby>いですが、おいしいです。",
             "id": "Restoran ini murah, tetapi makanannya enak."
           }
+        ],
+        "displayPattern": "Kalimat 1 が、kalimat 2 — Menghubungkan pernyataan dengan arti 'tetapi'",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi が pada pola ini?",
+            "paragraphs": [
+              "Pada pola ini, が berfungsi sebagai kata penghubung yang berarti “tetapi” atau “namun”. が diletakkan setelah pernyataan pertama untuk menghubungkannya dengan informasi kedua yang berlawanan atau membatasi.",
+              "Contohnya, 日本語は難しいですが、おもしろいです berarti bahasa Jepang sulit, tetapi menarik. Bagian kedua memberi informasi yang kontras dengan bagian pertama."
+            ]
+          },
+          {
+            "heading": "Bagaimana bentuk kalimatnya?",
+            "paragraphs": [
+              "Dalam bentuk sopan, pernyataan pertama dapat diakhiri dengan です／ます lalu disambung が sebelum pernyataan kedua. Misalnya, 静かですが、便利です dan 行きますが、時間がありません.",
+              "Untuk kata sifat KS-い, bentuknya juga dapat diikuti ですが, seperti おいしいですが、高いです. Perhatikan bahwa が di sini berada di antara dua pernyataan."
+            ]
+          },
+          {
+            "heading": "Bagaimana membedakan dari partikel が?",
+            "paragraphs": [
+              "Partikel が dapat menandai subjek atau hal yang menjadi fokus, misalnya 犬がいます. Namun pada pola ini, が menyambungkan dua pernyataan dan artinya “tetapi”.",
+              "Lihat posisi dan fungsi kata tersebut. Jika が berada di antara dua bagian kalimat yang saling berlawanan, kemungkinan besar fungsinya adalah penghubung."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengartikan が sebagai “tetapi” pada semua kalimat. Pada 犬がいます, が adalah partikel yang menandai subjek.",
+          "Jangan menggunakan が penghubung tanpa pernyataan kedua. Pola ini menghubungkan informasi pertama dan informasi berikutnya.",
+          "Jangan tertukar antara hubungan berlawanan dengan penambahan informasi. Untuk menambahkan informasi sejalan, gunakan そして."
         ]
       },
       {
-        "pattern": "そして — Menambahkan informasi",
+        "pattern": "そして（menambahkan informasi atau sifat） — Dan / selain itu / kemudian",
         "formula": "[Kalimat 1]。そして、[kalimat 2 yang menambahkan informasi]。<br>そして umumnya diletakkan di awal kalimat kedua; tidak mengubah bentuk predikat.",
         "meaning": "Dan / selain itu / kemudian",
         "explanation": "そして digunakan untuk menyambungkan informasi dengan menambahkan keterangan lain yang masih sejalan dengan informasi sebelumnya. Maknanya dapat berupa “dan”, “selain itu”, atau “kemudian”, tergantung konteks. そして biasanya diletakkan di awal kalimat berikutnya, sehingga kalimat pertama tetap diakhiri terlebih dahulu.<br><br>Contoh: ミラーさんはハンサムです。そして、親切（しんせつ）です = Miller tampan. Selain itu, dia baik hati. Informasi kedua tidak menyangkal informasi pertama; informasi kedua hanya menambahkan sifat lain.<br><br><b>Bedakan dengan が:</b> が berarti “tetapi” dan menghubungkan informasi yang berlawanan atau membatasi. そして menambahkan informasi yang sejalan. Untuk menjelaskan kegiatan yang terjadi setelah kegiatan pertama, それから sering lebih jelas karena menekankan urutan waktu.",
@@ -5149,10 +5602,39 @@
             "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>暑<rt>あつ</rt></ruby>いです。そして、<ruby>天気<rt>てんき</rt></ruby>がいいです。",
             "id": "Hari ini panas. Selain itu, cuacanya bagus."
           }
+        ],
+        "displayPattern": "そして — Menambahkan informasi",
+        "teachingSections": [
+          {
+            "heading": "Apa arti そして?",
+            "paragraphs": [
+              "そして digunakan untuk menambahkan informasi yang masih sejalan dengan pernyataan sebelumnya. Dalam bahasa Indonesia, maknanya dapat berupa “dan”, “selain itu”, atau “kemudian”, bergantung konteks.",
+              "Biasanya satu kalimat diselesaikan lebih dahulu, lalu そして diletakkan di awal kalimat berikutnya untuk memperkenalkan keterangan tambahan."
+            ]
+          },
+          {
+            "heading": "Informasi seperti apa yang dapat ditambahkan?",
+            "paragraphs": [
+              "Kamu dapat menambahkan sifat lain dari orang atau tempat, atau informasi lain yang tidak menyangkal pernyataan pertama.",
+              "Misalnya, ミラーさんはハンサムです。そして、親切です berarti Miller tampan. Selain itu, dia baik hati. Kedua sifat tersebut sama-sama menjelaskan Miller."
+            ]
+          },
+          {
+            "heading": "Apa bedanya dengan が dan それから?",
+            "paragraphs": [
+              "が pada pola sebelumnya menunjukkan pertentangan atau pembatasan, sedangkan そして menambahkan informasi yang sejalan. それから lebih jelas menekankan bahwa kegiatan kedua terjadi setelah kegiatan pertama.",
+              "Pilih penghubung berdasarkan hubungan maknanya, bukan hanya karena semuanya dapat diterjemahkan dengan kata “dan” dalam bahasa Indonesia."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai そして untuk menyatakan pertentangan yang jelas jika maksudnya “tetapi”. Gunakan pola が.",
+          "Jangan menganggap そして sebagai penanda urutan waktu yang selalu sama dengan それから.",
+          "Jangan meletakkan そして di dalam kata atau mengubah bentuk kata kerja dengannya. Gunakan di awal bagian kalimat yang menambahkan informasi."
         ]
       },
       {
-        "pattern": "どれですか／どの + N ですか — Menanyakan atau memilih benda",
+        "pattern": "どれですか／どの + N ですか（memilih benda） — Yang mana? / Kata benda yang mana?",
         "formula": "Jika kata benda tidak disebut ulang: [pemilik/topik] + の + [benda] + は + どれ + ですか。<br>Jika kata benda disebut: どの + [kata benda] + が + ... + ですか。<br><b>どれ</b> dapat berdiri sendiri; <b>どの</b> wajib diikuti kata benda.",
         "meaning": "Yang mana? / Kata benda yang mana?",
         "explanation": "どれ dan どの sama-sama digunakan untuk menanyakan “yang mana?”, tetapi susunan kalimatnya berbeda.<br><br><b>どれ:</b> dapat berdiri sendiri sebagai pengganti nama benda. Gunakan ketika kategori bendanya sudah jelas dari percakapan atau situasi. Contoh: あなたの辞書（じしょ）はどれですか = Kamus Anda yang mana? Kata benda 辞書 sudah disebut, jadi tidak perlu mengulangnya setelah どれ.<br><br><b>どの + kata benda:</b> どの tidak dapat berdiri sendiri; harus langsung diikuti kata benda yang sedang dipilih. Contoh: どの鞄（かばん）が田中（たなか）さんのですか = Tas yang mana milik Tanaka? Kata 鞄 menjelaskan kategori benda yang ditanyakan.<br><br><b>Cara mengingat:</b> どれ = “yang mana?” (tanpa kata benda setelahnya); どの + kata benda = “kata benda yang mana?”. Biasanya pola ini dipakai ketika memilih satu benda di antara beberapa pilihan yang tersedia.",
@@ -5173,6 +5655,39 @@
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんの <ruby>車<rt>くるま</rt></ruby>は どれですか。あの <ruby>白<rt>しろ</rt></ruby>い <ruby>車<rt>くるま</rt></ruby>です。",
             "id": "Mobil Tanaka yang mana? Mobil putih yang di sana."
           }
+        ],
+        "displayPattern": "どれですか／どの + KB ですか — Memilih benda",
+        "teachingSections": [
+          {
+            "heading": "Apa perbedaan どれ dan どの?",
+            "paragraphs": [
+              "どれ dan どの sama-sama berarti “yang mana”, tetapi susunan penggunaannya berbeda. どれ dapat berdiri sendiri sebagai pengganti nama benda yang sudah diketahui dari konteks.",
+              "どの tidak dapat berdiri sendiri. Kata ini harus langsung diikuti kata benda yang sedang dipilih, misalnya どの鞄 (tas yang mana) atau どの映画 (film yang mana)."
+            ],
+            "points": [
+              "あなたの辞書はどれですか = Kamus Anda yang mana?",
+              "どの鞄が田中さんのですか = Tas yang mana milik Tanaka?"
+            ]
+          },
+          {
+            "heading": "Kapan menggunakan どれ?",
+            "paragraphs": [
+              "Gunakan どれ ketika kategori bendanya sudah diketahui sehingga nama benda tidak perlu disebut lagi setelah kata tanya. Misalnya, jika sedang membicarakan kamus, kamu dapat bertanya あなたの辞書はどれですか.",
+              "Jawab dengan menunjuk atau menyebut benda yang dipilih, misalnya これです (yang ini) atau あの青い傘です (payung biru yang di sana)."
+            ]
+          },
+          {
+            "heading": "Kapan menggunakan どの + kata benda?",
+            "paragraphs": [
+              "Gunakan どの ketika kata benda perlu disebutkan setelah kata tanya. Contohnya, どの鞄が田中さんのですか menanyakan tas yang mana milik Tanaka.",
+              "Cara mengingatnya sederhana: どれ berdiri sendiri, sedangkan どの selalu menempel pada kata benda. Jangan menulis どのです jika tidak ada kata benda yang mengikutinya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan kata benda setelah どれ jika kata benda itu tidak diperlukan; どれ dapat berdiri sendiri.",
+          "Jangan memakai どの sendirian. Selalu ikuti dengan kata benda, misalnya どの鞄.",
+          "Jangan tertukar antara “yang mana” dan “seperti apa”. どれ／どの memilih benda, sedangkan どんな meminta deskripsi."
         ]
       }
     ],
@@ -5425,7 +5940,44 @@
         "imageQuery": "and",
         "imageUrl": "https://loremflickr.com/400/300/and"
       }
-    ]
+    ],
+    "learningIntro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar menjelaskan sifat dan keadaan seseorang, benda, tempat, atau pengalaman. Kata sifat adalah kata yang menerangkan ciri atau kondisi, misalnya besar, kecil, mahal, enak, baru, tenang, dan praktis.",
+        "Dalam bahasa Jepang, kata sifat dasar dibagi menjadi dua kelompok: KS-い dan KS-な. Keduanya dapat digunakan untuk menjelaskan topik di akhir kalimat, tetapi cara mengubah bentuk negatif dan cara menempatkannya sebelum kata benda berbeda.",
+        "Kamu juga akan belajar memperkuat atau membatasi sifat dengan とても dan あまり, menanyakan kesan dengan どうですか, serta menanyakan jenis atau karakteristik dengan どんな. Di bagian lain, kamu akan menghubungkan pernyataan yang berlawanan dengan が dan menambahkan informasi dengan そして.",
+        "Terakhir, kamu akan membedakan どれ dan どの ketika memilih benda. Kedua kata ini sama-sama berarti “yang mana”, tetapi どれ dapat berdiri sendiri, sedangkan どの harus langsung diikuti kata benda."
+      ],
+      "goals": [
+        "Memahami fungsi kata sifat dalam menjelaskan ciri dan keadaan.",
+        "Membedakan KS-い dan KS-な ketika menjadi predikat.",
+        "Membentuk kalimat negatif untuk kedua kelompok kata sifat.",
+        "Menggunakan kata sifat untuk menerangkan kata benda.",
+        "Menggunakan とても dan あまり untuk menjelaskan tingkat sifat.",
+        "Menanyakan kesan dengan どうですか dan karakteristik dengan どんな.",
+        "Membedakan が sebagai penghubung “tetapi” dari partikel が.",
+        "Menggunakan そして serta membedakan どれ dan どの."
+      ]
+    },
+    "learningConclusion": {
+      "title": "Rangkuman Bab 8",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar bahwa kata sifat menjelaskan ciri atau keadaan. KS-い dan KS-な memiliki aturan berbeda ketika menjadi predikat, dibuat negatif, atau diletakkan sebelum kata benda.",
+        "とても memperkuat sifat, sedangkan あまり pada pola dasar bab ini biasanya diikuti bentuk negatif untuk menyatakan “tidak terlalu”. どうですか menanyakan kesan, sedangkan どんな harus diikuti kata benda untuk menanyakan jenis atau karakteristik.",
+        "Untuk menghubungkan informasi, が dapat berarti “tetapi” ketika menyambungkan dua pernyataan, sedangkan そして menambahkan informasi yang sejalan. Untuk memilih benda, gunakan どれ jika berdiri sendiri atau どの + kata benda."
+      ],
+      "keyPoints": [
+        "Kata sifat menjelaskan ciri, kualitas, atau keadaan seseorang, benda, tempat, atau pengalaman.",
+        "KS-い di akhir kalimat diikuti です; KS-な di akhir kalimat juga langsung diikuti です tanpa な.",
+        "KS-い negatif dibentuk dengan mengganti い terakhir menjadi くないです; KS-な memakai じゃありません.",
+        "いい merupakan pengecualian: bentuk negatifnya よくないです.",
+        "Sebelum kata benda, KS-い langsung diikuti kata benda, sedangkan KS-な membutuhkan な.",
+        "とても berarti sangat; あまり pada pola dasar ini biasanya dipakai dengan bentuk negatif.",
+        "どうですか menanyakan kesan; どんな harus diikuti kata benda dan menanyakan jenis atau karakteristik.",
+        "が dapat menghubungkan pernyataan dengan arti tetapi; そして menambahkan informasi sejalan.",
+        "どれ dapat berdiri sendiri, sedangkan どの wajib diikuti kata benda."
+      ]
+    }
   },
   {
     "bab": 9,
@@ -5434,7 +5986,7 @@
     "tips": "<b>が</b> dipakai untuk menandai hal yang disukai, dikuasai, dipahami, atau dimiliki pada pola pelajaran ini. <br><b>Frasa penting:</b> 好き・嫌い・上手・下手 adalah KS-な. <br><b>Kata keterangan:</b> よく, だいたい, 少し, あまり, ぜんぜん. あまり dan ぜんぜん umumnya dipakai bersama bentuk negatif. <br><b>どうして</b> menanyakan alasan; jawaban dapat diakhiri から.",
     "grammar": [
       {
-        "pattern": "N が 好きです／嫌いです — Menyatakan suka dan tidak suka",
+        "pattern": "N が 好きです／嫌いです — Menyukai/tidak menyukai N",
         "formula": "[Orang/topik] + は + [hal yang disukai/tidak disukai] + が + 好き／嫌い + です。<br>Tingkat: とても／少し + 好きです; あまり + 好きじゃありません。",
         "meaning": "Menyukai/tidak menyukai N",
         "explanation": "好き dan 嫌い adalah KS-な yang menyatakan perasaan suka atau tidak suka. Hal yang disukai atau tidak disukai ditandai が, bukan を. Orang yang memiliki perasaan biasanya ditandai は. 嫌い sendiri sudah bermakna “tidak suka”; untuk mengatakan “tidak terlalu suka”, gunakan あまり好きじゃありません.",
@@ -5455,10 +6007,44 @@
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は コーヒーが <ruby>好<rt>す</rt></ruby>きです。",
             "id": "Saya suka kopi."
           }
+        ],
+        "displayPattern": "KB が 好きです／嫌いです — Menyatakan suka dan tidak suka",
+        "teachingSections": [
+          {
+            "heading": "Mengapa memakai が setelah hal yang disukai?",
+            "paragraphs": [
+              "好き (suka) dan 嫌い (tidak suka) adalah KS-な yang menyatakan perasaan. Hal yang disukai atau tidak disukai diletakkan sebelum が, sedangkan orang yang memiliki perasaan biasanya menjadi topik dengan は.",
+              "Contohnya, 私は音楽が好きです berarti saya suka musik. 私は menunjukkan orang yang memiliki perasaan, sedangkan 音楽が menunjukkan hal yang disukai."
+            ]
+          },
+          {
+            "heading": "Bagaimana menyatakan tingkat suka?",
+            "paragraphs": [
+              "Kamu dapat menambahkan とても atau 少し sebelum 好き untuk menunjukkan tingkat kesukaan. Untuk menyatakan tidak terlalu suka, gunakan あまり sebelum bentuk negatif.",
+              "Contohnya, あまり好きじゃありません berarti tidak terlalu suka. 嫌いです sendiri berarti tidak suka, sehingga tidak perlu menambahkan bentuk negatif lagi untuk menyampaikan arti tersebut."
+            ],
+            "points": [
+              "とても好きです = sangat suka.",
+              "少し好きです = sedikit suka.",
+              "あまり好きじゃありません = tidak terlalu suka."
+            ]
+          },
+          {
+            "heading": "Mengapa bukan を?",
+            "paragraphs": [
+              "Pada pola ini, 好き dan 嫌い bukan kata kerja tindakan seperti 食べます. Keduanya adalah kata sifat yang menyatakan perasaan, sehingga hal yang menjadi sasaran perasaan ditandai dengan が.",
+              "Karena itu, bentuk yang dipelajari adalah 音楽が好きです, bukan 音楽を好きです. Biasakan mengingat pasangan ungkapan 好き／嫌い + が."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai を untuk hal yang disukai pada pola ini. Gunakan 音楽が好きです.",
+          "Jangan menganggap 好きです berarti “suka” sebagai kata kerja; 好き adalah KS-な yang diikuti です.",
+          "Jangan membuat 嫌いです menjadi negatif lagi jika maksudnya hanya “tidak suka”. 嫌い sudah memiliki arti tidak suka."
         ]
       },
       {
-        "pattern": "N が 上手です／下手です — Menyatakan tingkat kemahiran",
+        "pattern": "N が 上手です／下手です — Mahir/tidak mahir dalam N",
         "formula": "[Orang/topik] + は + [bidang/kegiatan] + が + 上手（じょうず）／下手（へた）+ です。",
         "meaning": "Mahir/tidak mahir dalam N",
         "explanation": "上手 dan 下手 adalah KS-な. Bidang atau kegiatan yang dinilai kemampuannya ditandai が. 上手 berarti mahir/pandai, sedangkan 下手 berarti kurang mahir. Dalam percakapan, berhati-hatilah menyebut diri sendiri 上手 karena dapat terdengar menyombongkan diri; gunakan ungkapan yang lebih rendah hati bila perlu.",
@@ -5472,17 +6058,50 @@
             "id": "Saya kurang pandai menyanyi."
           },
           {
-            "kanji": "田中さんは料理が上手です。",
+            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>料理<rt>りょうり</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>です。",
             "id": "Tanaka mahir memasak."
           },
           {
             "kanji": "<ruby>妹<rt>いもうと</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>が <ruby>上手<rt>じょうず</rt></ruby>です。",
             "id": "Adik perempuan saya pandai memasak."
           }
+        ],
+        "displayPattern": "KB が 上手です／下手です — Menyatakan kemahiran",
+        "teachingSections": [
+          {
+            "heading": "Apa arti 上手 dan 下手?",
+            "paragraphs": [
+              "上手 (じょうず) berarti mahir atau pandai dalam suatu bidang, sedangkan 下手 (へた) berarti kurang mahir. Keduanya termasuk KS-な dan digunakan untuk menilai kemampuan seseorang dalam suatu kegiatan atau bidang.",
+              "Orang yang dinilai biasanya menjadi topik dengan は, sementara bidang atau kegiatan yang dinilai kemampuannya ditandai が. Contohnya, ミラーさんは日本語が上手です."
+            ]
+          },
+          {
+            "heading": "Bagaimana menyusun kalimatnya?",
+            "paragraphs": [
+              "Letakkan orang yang sedang dibicarakan sebelum は. Setelah itu, sebutkan bidang atau kegiatan + が, lalu gunakan 上手です atau 下手です.",
+              "Contohnya, 田中さんは料理が上手です berarti Tanaka mahir memasak. 料理 adalah bidang yang dinilai, bukan benda yang sedang dimasak dalam kalimat ini."
+            ],
+            "points": [
+              "日本語が上手です = mahir bahasa Jepang.",
+              "歌が下手です = kurang pandai menyanyi."
+            ]
+          },
+          {
+            "heading": "Apa yang perlu diperhatikan saat berbicara tentang diri sendiri?",
+            "paragraphs": [
+              "Dalam percakapan, mengatakan diri sendiri 上手 dapat terdengar seperti memuji kemampuan sendiri. Karena itu, perhatikan situasi dan hubungan dengan lawan bicara.",
+              "Untuk pemula, penting mengenali arti dan pola kalimatnya terlebih dahulu. Saat berbicara tentang kemampuan sendiri, gunakan ungkapan yang sesuai dengan konteks dan kesopanan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menukar 上手 dan 下手. 上手 berarti mahir, sedangkan 下手 berarti kurang mahir.",
+          "Jangan menggunakan を setelah bidang kemampuan pada pola ini. Gunakan 日本語が上手です.",
+          "Jangan lupa bahwa 上手 dan 下手 termasuk KS-な; dalam posisi predikat bentuknya 上手です／下手です, tanpa な."
         ]
       },
       {
-        "pattern": "N が 分かります — Menyatakan pemahaman",
+        "pattern": "N が 分かります — Memahami/mengerti N",
         "formula": "[Orang/topik] + は + [hal yang dipahami] + が + 分かります。<br>Derajat: よく／だいたい／少し + 分かります; あまり／ぜんぜん + 分かりません。",
         "meaning": "Memahami/mengerti N",
         "explanation": "分かります menyatakan bahwa seseorang memahami suatu hal, bahasa, penjelasan, atau isi. Hal yang dipahami biasanya ditandai が. よく berarti paham dengan baik; だいたい berarti secara garis besar; 少し berarti sedikit. あまり dan ぜんぜん umumnya diikuti bentuk negatif 分かりません.",
@@ -5496,17 +6115,52 @@
             "id": "Saya tidak begitu mengerti kanji ini."
           },
           {
-            "kanji": "弟は漢字がよく分かります。",
+            "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>漢字<rt>かんじ</rt></ruby>がよく<ruby>分<rt>わ</rt></ruby>かります。",
             "id": "Adik laki-laki saya memahami kanji dengan baik."
           },
           {
             "kanji": "<ruby>漢字<rt>かんじ</rt></ruby>が <ruby>少<rt>すこ</rt></ruby>し <ruby>分<rt>わ</rt></ruby>かります。",
             "id": "Saya sedikit mengerti kanji."
           }
+        ],
+        "displayPattern": "KB が 分かります — Menyatakan pemahaman",
+        "teachingSections": [
+          {
+            "heading": "Apa arti 分かります?",
+            "paragraphs": [
+              "分かります berarti mengerti atau memahami. Kata ini digunakan untuk menyatakan bahwa seseorang memahami bahasa, kata, penjelasan, informasi, atau hal lain.",
+              "Hal yang dipahami ditandai dengan が. Contohnya, 私は日本語が少し分かります berarti saya sedikit mengerti bahasa Jepang."
+            ]
+          },
+          {
+            "heading": "Bagaimana menyatakan tingkat pemahaman?",
+            "paragraphs": [
+              "よく分かります berarti memahami dengan baik. だいたい分かります berarti memahami secara garis besar, sedangkan 少し分かります berarti sedikit mengerti.",
+              "Untuk menyatakan kurang atau sama sekali tidak mengerti, gunakan あまり atau ぜんぜん bersama bentuk negatif 分かりません."
+            ],
+            "points": [
+              "よく分かります = mengerti dengan baik.",
+              "だいたい分かります = mengerti secara garis besar.",
+              "少し分かります = sedikit mengerti.",
+              "あまり分かりません = tidak begitu mengerti."
+            ]
+          },
+          {
+            "heading": "Mengapa hal yang dipahami memakai が?",
+            "paragraphs": [
+              "Pada ungkapan 分かります dalam pola ini, hal yang dipahami ditandai が. Polanya mirip dengan 好きです dan 上手です dalam hal penggunaan が, tetapi makna dan jenis predikatnya berbeda.",
+              "Ingat pasangan yang sering muncul: 日本語が分かります, 漢字が分かります, dan この言葉が分かります."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan otomatis memakai を seperti pada kata kerja membaca atau memakan. Pada pola 分かります, hal yang dipahami ditandai が.",
+          "Jangan menggunakan あまり dengan bentuk positif untuk maksud “tidak begitu mengerti” pada pola dasar ini. Gunakan あまり分かりません.",
+          "Jangan tertukar antara よく dan ぜんぜん. よく分かります berarti mengerti dengan baik; ぜんぜん分かりません berarti sama sekali tidak mengerti."
         ]
       },
       {
-        "pattern": "N が あります — Menyatakan kepemilikan atau keberadaan",
+        "pattern": "N が あります（memiliki／ada hal atau kegiatan） — Mempunyai/ada N",
         "formula": "[Orang/topik] + は + [benda, waktu, acara, atau hal abstrak] + が + あります。<br>Untuk orang/hewan yang dimiliki atau ada: gunakan います, bukan あります.",
         "meaning": "Mempunyai/ada N",
         "explanation": "Pada pelajaran ini, あります digunakan untuk menyebut kepemilikan atau keberadaan hal seperti waktu, uang, janji, urusan, atau acara. が menandai hal yang dimiliki/ada. Jika yang dimaksud adalah manusia atau hewan, gunakan います. Contoh: 時間があります (punya waktu), 兄弟がいます (punya saudara kandung).",
@@ -5527,10 +6181,44 @@
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>車<rt>くるま</rt></ruby>があります。",
             "id": "Saya punya mobil."
           }
+        ],
+        "displayPattern": "KB が あります — Menyatakan kepemilikan atau sesuatu yang ada",
+        "teachingSections": [
+          {
+            "heading": "Apa arti あります pada bab ini?",
+            "paragraphs": [
+              "あります dapat digunakan untuk menyatakan bahwa seseorang mempunyai sesuatu, atau bahwa suatu hal ada/akan berlangsung. Hal yang dimiliki atau ada ditandai dengan が.",
+              "Contohnya, 私は時間があります berarti saya punya waktu. 明日会議があります berarti besok ada rapat. Jadi, あります tidak hanya digunakan untuk benda yang dapat dipegang; waktu dan acara juga dapat menggunakannya."
+            ],
+            "points": [
+              "時間があります = punya waktu.",
+              "車があります = punya mobil.",
+              "明日会議があります = besok ada rapat."
+            ]
+          },
+          {
+            "heading": "Apa perbedaan あります dan います?",
+            "paragraphs": [
+              "あります digunakan untuk benda dan berbagai hal nonmanusia seperti waktu, acara, janji, atau urusan. います digunakan untuk keberadaan manusia dan hewan.",
+              "Contohnya, 兄弟がいます berarti punya saudara kandung. Walaupun artinya dalam bahasa Indonesia memakai kata “punya”, bahasa Jepang memakai います karena saudara adalah manusia."
+            ]
+          },
+          {
+            "heading": "Bagaimana membentuk kalimat kepemilikan?",
+            "paragraphs": [
+              "Jika ingin menyatakan bahwa kamu mempunyai sesuatu, letakkan pemilik sebagai topik dengan は, lalu benda atau hal yang dimiliki + が, kemudian あります.",
+              "Pada pola ini, fokusnya adalah memiliki atau adanya sesuatu. Pola untuk menjelaskan lokasi benda secara khusus akan dipelajari terpisah; jangan mencampuradukkan fungsi bab ini dengan pola lokasi."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai あります untuk manusia atau hewan. Gunakan います, misalnya 兄弟がいます.",
+          "Jangan menandai benda yang dimiliki dengan を pada pola ini. Gunakan 車があります.",
+          "Jangan membatasi あります hanya untuk benda yang terlihat. Waktu dan acara juga dapat dinyatakan dengan あります."
         ]
       },
       {
-        "pattern": "Alasan + から — Menyatakan alasan",
+        "pattern": "Alasan + から（理由） — Karena ..., maka ... / Mengapa ...?",
         "formula": "[Kalimat yang menyatakan alasan] + から、+ [akibat/keputusan/permintaan]。<br>Pertanyaan: どうして + [kalimat] + か。<br>Jawaban: [alasan] + から。",
         "meaning": "Karena ..., maka ... / Mengapa ...?",
         "explanation": "から diletakkan setelah klausa alasan. Setelah から, pembicara menyampaikan akibat, keputusan, atau permintaan. Untuk menanyakan alasan, gunakan どうして. Dalam jawaban singkat, alasan + から sudah cukup jika akibatnya sudah diketahui dari pertanyaan. Bentuk alasan dapat berupa kalimat nomina/kata sifat dengan です atau klausa kata kerja sesuai konteks.",
@@ -5551,6 +6239,39 @@
             "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいですから、<ruby>今日<rt>きょう</rt></ruby>は <ruby>行<rt>い</rt></ruby>きません。",
             "id": "Karena sibuk, hari ini saya tidak pergi."
           }
+        ],
+        "displayPattern": "Alasan + から — Menjelaskan alasan",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi から pada pola alasan?",
+            "paragraphs": [
+              "から diletakkan setelah pernyataan yang menjadi alasan. Setelah から, pembicara menyampaikan akibat, keputusan, atau tindakan yang terjadi karena alasan tersebut.",
+              "Contohnya, 時間がありませんから、テレビを見ません berarti karena tidak punya waktu, saya tidak menonton televisi. Bagian sebelum から adalah alasan; bagian sesudahnya adalah akibat atau keputusan."
+            ]
+          },
+          {
+            "heading": "Bagaimana menanyakan alasan dengan どうして?",
+            "paragraphs": [
+              "どうして berarti “mengapa” dan digunakan untuk menanyakan alasan suatu tindakan atau keadaan. Jawaban dapat menyebutkan alasan lalu mengakhirinya dengan から.",
+              "Contohnya, どうして日本語を勉強しますか menanyakan mengapa seseorang belajar bahasa Jepang. Jawabannya dapat berupa 日本語が好きですから (karena saya suka bahasa Jepang)."
+            ],
+            "points": [
+              "Pertanyaan: どうして行きませんか。",
+              "Jawaban: 忙しいですから。"
+            ]
+          },
+          {
+            "heading": "Bagaimana bentuk alasan yang diikuti から?",
+            "paragraphs": [
+              "Untuk pemula, perhatikan bentuk yang muncul dalam kalimat. Kata kerja dapat diikuti から, kata sifat KS-い dapat diikuti から, sedangkan KS-な dan kata benda pada bentuk sopan biasanya memakai ですから.",
+              "Contohnya, 忙しいですから dan 日本語が好きですから. Bentuk ini menyampaikan alasan secara sopan. から juga dapat berarti “dari” pada pelajaran lain, jadi lihat hubungan makna dalam kalimat."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan meletakkan から sebelum alasan. Pada pola ini, alasan disebutkan lebih dahulu dan から diletakkan setelahnya.",
+          "Jangan tertukar antara どうして dan から. どうして menanyakan alasan; から menandai alasan dalam jawaban atau pernyataan.",
+          "Jangan menganggap から selalu berarti “karena”. Pada konteks lain, から juga dapat berarti “dari”; tentukan maknanya dari susunan kalimat."
         ]
       }
     ],
@@ -5755,7 +6476,39 @@
         "imageQuery": "because",
         "imageUrl": "https://loremflickr.com/400/300/because"
       }
-    ]
+    ],
+    "learningIntro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar mengungkapkan hal yang disukai atau tidak disukai, menjelaskan kemampuan, serta mengatakan apakah kamu memahami sesuatu. Bahasa Jepang menggunakan partikel が pada pola-pola ini untuk menandai hal yang menjadi sasaran perasaan, kemampuan, atau pemahaman.",
+        "Kamu juga akan belajar menggunakan あります untuk menyatakan bahwa kamu mempunyai sesuatu atau bahwa ada suatu hal, waktu, maupun acara. Perhatikan perbedaan antara あります untuk benda atau hal nonmanusia dan います untuk orang atau hewan.",
+        "Di bagian akhir, kamu akan mempelajari から untuk menyampaikan alasan. Kamu dapat memberikan alasan setelah ditanya dengan どうして, atau menggabungkan alasan dan akibat dalam satu kalimat."
+      ],
+      "goals": [
+        "Mengungkapkan suka dan tidak suka dengan 好き／嫌い dan partikel が.",
+        "Menyatakan tingkat kemahiran dengan 上手／下手.",
+        "Menyatakan pemahaman dengan 分かります.",
+        "Menggunakan あります untuk menyatakan kepemilikan atau keberadaan suatu hal.",
+        "Membedakan あります dan います.",
+        "Menanyakan alasan dengan どうして dan menjawab menggunakan から."
+      ]
+    },
+    "learningConclusion": {
+      "title": "Rangkuman Bab 9",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar bahwa hal yang disukai, bidang yang dikuasai, dan hal yang dipahami umumnya ditandai dengan が. Ungkapan 好き, 嫌い, 上手, dan 下手 berperilaku seperti KS-な, sedangkan 分かります merupakan kata kerja.",
+        "あります digunakan untuk menyatakan memiliki atau adanya benda, waktu, janji, dan acara. Untuk orang atau hewan, gunakan います. Terakhir, から menghubungkan alasan dengan akibat, sedangkan どうして digunakan untuk menanyakan alasan."
+      ],
+      "keyPoints": [
+        "好き dan 嫌い adalah KS-な; hal yang disukai atau tidak disukai ditandai が.",
+        "上手 dan 下手 juga termasuk KS-な; bidang atau kegiatan yang dinilai ditandai が.",
+        "分かります menyatakan pemahaman; hal yang dipahami ditandai が.",
+        "よく／だいたい／少し dapat menjelaskan tingkat pemahaman; あまり／ぜんぜん biasanya diikuti bentuk negatif.",
+        "あります dapat menyatakan memiliki atau adanya benda, waktu, janji, urusan, dan acara.",
+        "Untuk manusia dan hewan, gunakan います, bukan あります.",
+        "から diletakkan setelah alasan; akibat, keputusan, atau permintaan dapat disampaikan setelahnya.",
+        "どうして menanyakan alasan; jawaban singkat dapat berupa alasan + から."
+      ]
+    }
   },
   {
     "bab": 10,
