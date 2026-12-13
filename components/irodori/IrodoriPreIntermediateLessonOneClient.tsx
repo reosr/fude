@@ -17,7 +17,8 @@ import IrodoriConversation, {
 import JapaneseReading from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
 import GrammarPatternDisplay from "@/components/GrammarPatternDisplay";
-import { IRODORI_PREINTERMEDIATE_1_VISUALS } from "@/lib/grammar-visuals";
+import SentencePattern from "@/components/SentencePattern";
+import { IRODORI_GRAMMAR_COLORS } from "@/lib/grammar-colors";
 import {
   completeIrodoriLesson,
   saveIrodoriSelfEvaluation,
@@ -185,14 +186,16 @@ export default function IrodoriPreIntermediateLessonOneClient({
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">POLA TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Tiga pola untuk memastikan informasi, menyampaikan keputusan, dan mengundang</h2></div>
         {grammarNotes.map((item, index) => (
-          <GrammarPatternDisplay
-            key={item.title}
-            title={item.title}
-            formula={item.pattern}
-            examples={[{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
-            intro={item.note}
-            visual={IRODORI_PREINTERMEDIATE_1_VISUALS[index]}
-          />
+          <div key={item.title} className="space-y-3">
+            <GrammarPatternDisplay
+              title={item.title}
+              intro={item.note}
+            />
+            <SentencePattern
+              {...IRODORI_GRAMMAR_COLORS[`pre-intermediate:1:${index}`]}
+              className="my-3 text-[#EAE6DD]"
+            />
+          </div>
         ))}
       </section>
 

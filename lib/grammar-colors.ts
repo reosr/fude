@@ -246,3 +246,60 @@ export const MINNA_GRAMMAR_COLORS: Record<string, ColoredGrammarData> = {
     ]
   }
 };
+
+// Irodori: anotasi memakai parser, palet, dan komponen SentencePattern yang sama.
+export const IRODORI_GRAMMAR_COLORS: Record<string, ColoredGrammarData> = {
+  "starter:2": {
+    formula: "[n1:Benda yang ditunjuk]は[n2:bahasa yang digunakan]で[q:何と][v:言いますか]。",
+    formulaId: "[n1:Benda yang ditunjuk] [v:disebut] [q:apa] [n2:dalam bahasa yang digunakan]?",
+    examples: [
+      {
+        jp: "[n1:これ]は[n2:<ruby>日本語<rt>にほんご</rt></ruby>]で[q:何と][v:<ruby>言<rt>い</rt></ruby>いますか]？",
+        id: "[n1:Ini] [v:disebut] [q:apa] [n2:dalam bahasa Jepang]?",
+      },
+    ],
+    note: "Ganti benda yang ditunjuk atau kata yang ingin kamu tanyakan. Dengarkan jawaban, lalu coba ucapkan kembali.",
+  },
+  "pre-intermediate:1:0": {
+    formula: "[n1:Hal yang ingin diingat] + [q:でしたっけ？] ／ [n1:Kalimat bentuk biasa] + [q:んでしたっけ？]",
+    formulaId: "[n1:Hal yang ingin diingat] [q:apa, ya?]",
+    examples: [
+      {
+        jp: "[n1:フットサル]って、[q:何でしたっけ]？",
+        id: "[n1:Futsal] [q:itu apa, ya?]",
+      },
+      {
+        jp: "[n1:イベント]は、[time:<ruby>日曜日<rt>にちようび</rt></ruby>][q:でしたっけ]？",
+        id: "[n1:Acaranya] [time:hari Minggu] [q:ya?]",
+      },
+    ],
+  },
+  "pre-intermediate:1:1": {
+    formula: "[v:Kata kerja bentuk kamus] + [v:ことに なりました] ／ [v:Kata kerja bentuk ない] + [v:ことに なりました]",
+    formulaId: "[v:Diputuskan untuk melakukan sesuatu] ／ [v:Diputuskan untuk tidak melakukan sesuatu]",
+    examples: [
+      {
+        jp: "[time:<ruby>来月<rt>らいげつ</rt></ruby>]、[n2:<ruby>学校<rt>がっこう</rt></ruby>のイベント]に[v:<ruby>参加<rt>さんか</rt></ruby>することになりました]。",
+        id: "[time:Bulan depan,] [n1:saya] [v:jadi ikut] [n2:acara sekolah.]",
+      },
+      {
+        jp: "[adv:<ruby>雨<rt>あめ</rt></ruby>のため、][n1:<ruby>試合<rt>しあい</rt></ruby>]は[v:<ruby>行<rt>おこな</rt></ruby>わないことになりました]。",
+        id: "[adv:Karena hujan,] [n1:pertandingan] [v:diputuskan tidak diadakan.]",
+      },
+    ],
+  },
+  "pre-intermediate:1:2": {
+    formula: "[v:Kata kerja bentuk て] + [q:くれませんか？]",
+    formulaId: "[q:Maukah kamu] [v:melakukan sesuatu untuk saya?]",
+    examples: [
+      {
+        jp: "[adv:よかったら、][adv:いっしょに][v:<ruby>見<rt>み</rt></ruby>に<ruby>来<rt>き</rt></ruby>て][q:くれませんか]？",
+        id: "[adv:Kalau berkenan,] [q:maukah kamu] [v:datang menonton bersama saya?]",
+      },
+      {
+        jp: "[n2:イベントの<ruby>時間<rt>じかん</rt></ruby>]を[v:<ruby>教<rt>おし</rt></ruby>えて][q:くれませんか]？",
+        id: "[q:Bisakah kamu] [v:memberi tahu saya] [n2:waktu acaranya?]",
+      },
+    ],
+  },
+};

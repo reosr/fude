@@ -14,7 +14,8 @@ import IrodoriConversation, {
 } from "@/components/IrodoriConversation";
 import JapaneseReading, { IrodoriRubyText } from "@/components/JapaneseReading";
 import JapaneseVocabularyReading from "@/components/JapaneseVocabularyReading";
-import GrammarPatternDisplay, { type GrammarPatternVisual } from "@/components/GrammarPatternDisplay";
+import GrammarPatternDisplay from "@/components/GrammarPatternDisplay";
+import SentencePattern, { type ColoredGrammarData } from "@/components/SentencePattern";
 import {
   completeIrodoriLesson,
   saveIrodoriSelfEvaluation,
@@ -53,7 +54,7 @@ export type IrodoriLessonContent = {
   readingArticle?: { title: string; lead: string; paragraphs: { japanese: ReactNode; romaji?: string; translation: string }[] };
   vocabRows: [string, string, string][];
   kanjiWords: [string, string, string][];
-  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string; translation?: ReactNode; visual?: GrammarPatternVisual }[];
+  grammarNotes: { title: string; pattern: string; example: ReactNode; romaji?: string; note: string; translation?: ReactNode; colored?: ColoredGrammarData }[];
   writingPractice: {
     title: string;
     instruction: string;
@@ -167,14 +168,20 @@ export default function IrodoriInteractiveLesson({ content }: { content: Irodori
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">POLA TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Pola penting dalam pelajaran ini</h2></div>
         {content.grammarNotes.map((item) => (
-          <GrammarPatternDisplay
-            key={item.title}
-            title={item.title}
-            formula={item.pattern}
-            examples={[{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
-            intro={item.note}
-            visual={item.visual}
-          />
+          <div key={item.title} className="space-y-3">
+            <GrammarPatternDisplay
+              title={item.title}
+              formula={item.colored ? undefined : item.pattern}
+              examples={item.colored ? [] : [{ japaneseNode: item.example, translationNode: item.translation, romaji: item.romaji }]}
+              intro={item.note}
+            />
+            {item.colored && (
+              <SentencePattern
+                {...item.colored}
+                className="my-3 text-[#EAE6DD]"
+              />
+            )}
+          </div>
         ))}
       </section>
 
