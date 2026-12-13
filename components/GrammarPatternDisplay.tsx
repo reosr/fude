@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import type { ReactNode } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import type { MouseEvent as ReactMouseEvent, PointerEvent as ReactPointerEvent, ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
 import {
   addRubyFromParentheticalReadings,
@@ -71,21 +72,22 @@ type GrammarPatternDisplayProps = {
   className?: string;
 };
 
+// Palet terang agar kontras di latar gelap (±7:1 atau lebih).
 export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
-  topic: "#8B5CF6",
+  topic: "#B8A5FF",
   predicate: "#FDE047",
-  action: "#4ADE80",
-  object: "#FB4B5D",
-  subject: "#F472B6",
-  reason: "#D4A373",
-  destination: "#38BDF8",
-  location: "#2DD4BF",
-  method: "#F59E0B",
-  time: "#60A5FA",
-  quantity: "#FACC15",
-  relation: "#D946EF",
-  question: "#F97316",
-  modifier: "#CBD5E1",
+  action: "#6EE7A8",
+  object: "#FF8C9A",
+  subject: "#F9A8D4",
+  reason: "#E8C39A",
+  destination: "#7DD3FC",
+  location: "#5EEAD4",
+  method: "#FBBF5C",
+  time: "#A5C8FF",
+  quantity: "#C7F36B",
+  relation: "#F0ABFC",
+  question: "#FDBA74",
+  modifier: "#E2E8F0",
 };
 
 const DEFAULT_GRAMMAR_ROLE_EXPLANATIONS: Record<
@@ -237,7 +239,7 @@ export function GrammarInlineText({
 }
 
 /* ------------------------------------------------------------------ */
-/*  Nama pendek tiap peran + utilitas segmen                            */
+/*  Nama pendek peran, utilitas segmen, tooltip                         */
 /* ------------------------------------------------------------------ */
 const ROLE_SHORT: Record<GrammarRole, string> = {
   topic: "Topik",
@@ -256,14 +258,19 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
   modifier: "Penerang",
 };
 
-type ActiveRole = GrammarRole | null;
+const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
-/** Gabungkan segmen bersebelahan yang perannya sama (mis. 私 + は → satu blok). */
+// です／ます hanya membuat kalimat sopan, jadi menempel ke kata sebelumnya.
+const POLITE_TAIL = /^(です|でした|ます|ました)[。．.]?$/;
+
+/** Gabungkan segmen sejenis yang bersebelahan, dan tempelkan です／ます ke kata sebelumnya. */
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const out: GrammarColorSegment[] = [];
   for (const segment of segments) {
     const last = out[out.length - 1];
-    if (last && segment.role && last.role === segment.role) {
+    const sameRole = last && segment.role && last.role === segment.role;
+    const politeTail = last?.role && POLITE_TAIL.test(segment.text.trim());
+    if (sameRole || politeTail) {
       last.text += segment.text;
     } else {
       out.push({ ...segment });
@@ -282,98 +289,253 @@ function rolesInOrder(segments?: GrammarColorSegment[]): GrammarRole[] {
 function describeOrder(visual?: GrammarExampleVisual): string | null {
   const jp = rolesInOrder(visual?.japanese);
   const id = rolesInOrder(visual?.translation);
-  const common = jp.filter((role) => id.includes(role));
-  if (common.length < 2) return null;
-
-  const jpCommon = common;
+  const jpCommon = jp.filter((role) => id.includes(role));
   const idCommon = id.filter((role) => jp.includes(role));
+  if (jpCommon.length < 2) return null;
   const names = (roles: GrammarRole[]) => roles.map((role) => ROLE_SHORT[role]).join(" → ");
-
   return jpCommon.join(">") === idCommon.join(">")
     ? "Urutannya sama dengan bahasa Indonesia: " + names(jpCommon) + "."
     : "Urutan beda. Jepang: " + names(jpCommon) + ". Indonesia: " + names(idCommon) + ".";
 }
 
+type TipState = {
+  el: HTMLElement;
+  rect: DOMRect;
+  role: GrammarRole;
+  scope: string;
+  meta?: string;
+};
+
+type TipApi = {
+  show: (el: HTMLElement, role: GrammarRole, scope: string, meta?: string) => void;
+  hide: () => void;
+  toggle: (el: HTMLElement, role: GrammarRole, scope: string, meta?: string) => void;
+};
+
+type Link = { role: GrammarRole; scope: string } | null;
+
+/**
+ * Mouse: tooltip muncul saat hover. Sentuh/keyboard: ketuk untuk buka/tutup.
+ * Tooltip dirender melayang (portal) sehingga tidak menggeser tata letak.
+ */
+function tipHandlers(api: TipApi, role: GrammarRole, scope: string, meta?: string) {
+  return {
+    "data-tip-source": "",
+    onPointerEnter: (event: ReactPointerEvent<HTMLElement>) => {
+      if (event.pointerType === "mouse") api.show(event.currentTarget, role, scope, meta);
+    },
+    onPointerLeave: (event: ReactPointerEvent<HTMLElement>) => {
+      if (event.pointerType === "mouse") api.hide();
+    },
+    onClick: (event: ReactMouseEvent<HTMLElement>) => {
+      const pointerType = (event.nativeEvent as PointerEvent).pointerType;
+      if (pointerType === "mouse") return;
+      api.toggle(event.currentTarget, role, scope, meta);
+    },
+  };
+}
+
+function RoleTooltip({
+  tip,
+  explanation,
+}: {
+  tip: TipState;
+  explanation?: { title: string; text: string };
+}) {
+  const color = GRAMMAR_ROLE_COLORS[tip.role];
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  const width = Math.min(320, vw - 16);
+  const center = tip.rect.left + tip.rect.width / 2;
+  const left = Math.max(8, Math.min(center - width / 2, vw - width - 8));
+  const arrowLeft = Math.max(16, Math.min(center - left, width - 16));
+  const above = tip.rect.top > 170 || tip.rect.top > vh - tip.rect.bottom;
+  const title = (explanation?.title ?? "").replace(/^[^—]*—\s*/, "");
+
+  return createPortal(
+    <div
+      role="tooltip"
+      className="pointer-events-none fixed z-[1000] rounded-xl bg-[#0D1014] px-3.5 py-3 shadow-[0_12px_32px_rgba(0,0,0,0.55)]"
+      style={{
+        left,
+        width,
+        ...(above ? { bottom: vh - tip.rect.top + 10 } : { top: tip.rect.bottom + 10 }),
+        border: "1px solid color-mix(in srgb, " + color + " 60%, transparent)",
+      }}
+    >
+      <span
+        aria-hidden="true"
+        className="absolute h-2.5 w-2.5 rotate-45 bg-[#0D1014]"
+        style={{
+          left: arrowLeft - 5,
+          ...(above
+            ? { bottom: -6, borderRight: "1px solid color-mix(in srgb, " + color + " 60%, transparent)", borderBottom: "1px solid color-mix(in srgb, " + color + " 60%, transparent)" }
+            : { top: -6, borderLeft: "1px solid color-mix(in srgb, " + color + " 60%, transparent)", borderTop: "1px solid color-mix(in srgb, " + color + " 60%, transparent)" }),
+        }}
+      />
+      <div className="flex items-center gap-2">
+        <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: color }} />
+        <span className="text-sm font-bold" style={{ color }}>{ROLE_SHORT[tip.role]}</span>
+        {tip.meta && <span className="ml-auto text-[11px] text-[#9AA1AD]">{tip.meta}</span>}
+      </div>
+      {title && <p className="mt-1 text-xs font-semibold text-[#E5E1D8]">{title}</p>}
+      {explanation && (
+        <GrammarInlineText value={explanation.text} className="mt-1 block text-xs leading-5 text-[#C7C1B5]" />
+      )}
+    </div>,
+    document.body,
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/*  Baris berwarna                                                      */
+/* ------------------------------------------------------------------ */
 function ColorSegments({
   segments,
   size = "large",
   numbered = false,
-  active,
-  onActive,
+  fit = false,
+  scope,
+  lineLabel,
+  link,
+  api,
 }: {
   segments: GrammarColorSegment[];
   size?: "large" | "formula" | "translation";
   /** Beri nomor urutan di bawah tiap blok berwarna. */
   numbered?: boolean;
-  active: ActiveRole;
-  onActive: (role: ActiveRole) => void;
+  /** Kecilkan huruf otomatis agar satu baris tidak turun ke bawah. */
+  fit?: boolean;
+  scope: string;
+  lineLabel?: string;
+  link: Link;
+  api: TipApi;
 }) {
   const sizeClass =
     size === "formula"
-      ? "text-lg md:text-2xl font-semibold"
+      ? "text-base md:text-xl font-semibold"
       : size === "translation"
         ? "text-base md:text-lg font-semibold"
         : "text-xl md:text-2xl font-bold";
   const fontClass = size === "translation" ? "" : "font-mincho";
-  const chunks = mergeSegments(segments);
-  let order = 0;
+  const chunks = useMemo(() => mergeSegments(segments), [segments]);
 
-  return (
-    <span className={`flex flex-wrap items-start justify-center gap-x-1 gap-y-1 text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}>
-      {chunks.map((segment, index) => {
-        const isJapanese = /[぀-ヿ㐀-鿿]/u.test(segment.text);
+  const wrapRef = useRef<HTMLSpanElement>(null);
+  const measureRef = useRef<HTMLSpanElement>(null);
+  const [fitScale, setFitScale] = useState(1);
+  const [wrapLines, setWrapLines] = useState(false);
 
-        if (!segment.role) {
-          return (
-            <span
-              key={index}
-              className="whitespace-pre-wrap text-[#C8C5BC]/80"
-              lang={isJapanese ? "ja" : undefined}
-              dangerouslySetInnerHTML={{ __html: renderGlossedSegment(segment.text) }}
-            />
-          );
-        }
+  useIsoLayoutEffect(() => {
+    if (!fit) return;
+    const wrap = wrapRef.current;
+    const measurer = measureRef.current;
+    if (!wrap || !measurer) return;
 
-        const role = segment.role;
-        const color = GRAMMAR_ROLE_COLORS[role];
-        const isActive = active === role;
-        const isDimmed = active !== null && !isActive;
-        const badge = numbered ? ++order : null;
+    const measure = () => {
+      const available = wrap.clientWidth;
+      const needed = measurer.offsetWidth;
+      if (!available || !needed) return;
+      const scale = (available / needed) * 0.97;
+      if (scale >= 1) {
+        setFitScale(1);
+        setWrapLines(false);
+      } else if (scale >= 0.7) {
+        setFitScale(scale);
+        setWrapLines(false);
+      } else {
+        // Terlalu panjang untuk satu baris tanpa membuat huruf terlalu kecil:
+        // pindahkan blok utuh ke baris berikutnya (blok tidak dipotong).
+        setFitScale(0.85);
+        setWrapLines(true);
+      }
+    };
 
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(wrap);
+    return () => observer.disconnect();
+  }, [fit, chunks]);
+
+  const render = (interactive: boolean) => {
+    let order = 0;
+    return chunks.map((segment, index) => {
+      const isJapanese = /[぀-ヿ㐀-鿿]/u.test(segment.text);
+      const html = renderGlossedSegment(segment.role ? segment.text.trim() : segment.text);
+
+      if (!segment.role) {
         return (
-          <span key={index} className="inline-flex flex-col items-center gap-0.5">
+          <span
+            key={index}
+            className={(fit ? "whitespace-pre" : "whitespace-pre-wrap") + " text-[#C8C5BC]/80"}
+            lang={isJapanese ? "ja" : undefined}
+            dangerouslySetInnerHTML={{ __html: html }}
+          />
+        );
+      }
+
+      const role = segment.role;
+      const color = GRAMMAR_ROLE_COLORS[role];
+      const badge = numbered ? ++order : null;
+      const linked = Boolean(link && link.role === role && (link.scope === scope || link.scope === "*"));
+      const meta = badge !== null && lineLabel ? "Ke-" + badge + " di kalimat " + lineLabel : undefined;
+      const style = {
+        color,
+        background: "color-mix(in srgb, " + color + " " + (linked ? 30 : 15) + "%, transparent)",
+        boxShadow:
+          "inset 0 -2.5px 0 " + color + (linked ? ", 0 0 0 2px color-mix(in srgb, " + color + " 65%, transparent)" : ""),
+      };
+
+      return (
+        <span key={index} className="inline-flex flex-col items-center gap-0.5">
+          {interactive ? (
             <button
               type="button"
-              aria-pressed={isActive}
               aria-label={ROLE_SHORT[role]}
-              onMouseEnter={() => onActive(role)}
-              onMouseLeave={() => onActive(null)}
-              onFocus={() => onActive(role)}
-              onBlur={() => onActive(null)}
-              onClick={() => onActive(isActive ? null : role)}
-              className="cursor-pointer whitespace-pre-wrap rounded-lg px-1.5 text-center transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/40"
-              style={{
-                color,
-                background: "color-mix(in srgb, " + color + " " + (isActive ? 30 : 13) + "%, transparent)",
-                boxShadow: "inset 0 -2.5px 0 " + color,
-                opacity: isDimmed ? 0.38 : 1,
-                transform: isActive ? "translateY(-1px)" : undefined,
-              }}
+              {...tipHandlers(api, role, scope, meta)}
+              className={"cursor-help rounded-lg px-1.5 text-center transition-[background-color,box-shadow] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/50 " + (fit ? "whitespace-nowrap" : "whitespace-pre-wrap")}
+              style={style}
               lang={isJapanese ? "ja" : undefined}
-              dangerouslySetInnerHTML={{ __html: renderGlossedSegment(segment.text.trim()) }}
+              dangerouslySetInnerHTML={{ __html: html }}
             />
-            {badge !== null && (
-              <span
-                aria-hidden="true"
-                className="grid h-4 w-4 place-items-center rounded-full font-sans text-[10px] font-black leading-none text-[#12161B] transition-opacity duration-200"
-                style={{ backgroundColor: color, opacity: isDimmed ? 0.38 : 1 }}
-              >
-                {badge}
-              </span>
-            )}
-          </span>
-        );
-      })}
+          ) : (
+            <span className={"rounded-lg px-1.5 text-center " + (fit ? "whitespace-nowrap" : "whitespace-pre-wrap")} style={style} dangerouslySetInnerHTML={{ __html: html }} />
+          )}
+          {badge !== null && (
+            <span
+              aria-hidden="true"
+              className="grid h-4 w-4 place-items-center rounded-full font-sans text-[10px] font-black leading-none text-[#12161B]"
+              style={{ backgroundColor: color }}
+            >
+              {badge}
+            </span>
+          )}
+        </span>
+      );
+    });
+  };
+
+  const nowrap = fit && !wrapLines;
+
+  return (
+    <span
+      ref={wrapRef}
+      className={`relative flex w-full justify-center text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}
+    >
+      {fit && (
+        <span
+          ref={measureRef}
+          aria-hidden="true"
+          className="pointer-events-none invisible absolute left-0 top-0 flex flex-nowrap items-start gap-x-1 whitespace-nowrap"
+        >
+          {render(false)}
+        </span>
+      )}
+      <span
+        className={`flex max-w-full items-start justify-center gap-x-1 gap-y-1 ${nowrap ? "flex-nowrap" : "flex-wrap"}`}
+        style={fit ? { fontSize: fitScale + "em" } : undefined}
+      >
+        {render(true)}
+      </span>
     </span>
   );
 }
@@ -382,15 +544,17 @@ function GrammarExampleView({
   example,
   visual,
   orderNote,
-  active,
-  onActive,
+  scope,
+  link,
+  api,
   first = false,
 }: {
   example: GrammarPatternExample;
   visual?: GrammarExampleVisual;
   orderNote?: string | null;
-  active: ActiveRole;
-  onActive: (role: ActiveRole) => void;
+  scope: string;
+  link: Link;
+  api: TipApi;
   first?: boolean;
 }) {
   const hasJapaneseSegments = Boolean(visual?.japanese?.length);
@@ -399,7 +563,7 @@ function GrammarExampleView({
   return (
     <div className={first ? "space-y-2" : "space-y-2 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
       {hasJapaneseSegments ? (
-        <ColorSegments segments={visual!.japanese!} numbered active={active} onActive={onActive} />
+        <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} />
       ) : example.japaneseNode !== undefined ? (
         <div className="text-center">
           <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-xl font-semibold leading-[2.3] text-[#F1EBDD] md:text-2xl [&_rt]:text-[0.55em]">
@@ -411,7 +575,7 @@ function GrammarExampleView({
       ) : null}
 
       {hasTranslationSegments ? (
-        <ColorSegments segments={visual!.translation!} size="translation" numbered active={active} onActive={onActive} />
+        <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} />
       ) : example.translationNode !== undefined ? (
         <div className="text-center text-base leading-7 text-[#E1DDD4] md:text-lg">{example.translationNode}</div>
       ) : example.translation ? (
@@ -431,41 +595,31 @@ function GrammarExampleView({
 function RoleLegend({
   roles,
   explanations,
-  active,
-  onActive,
+  api,
 }: {
   roles: GrammarRole[];
   explanations: ReturnType<typeof getCompleteVisualExplanations>;
-  active: ActiveRole;
-  onActive: (role: ActiveRole) => void;
+  api: TipApi;
 }) {
-  const activeExplanation = active
-    ? explanations.find((item) => item.role === active)
-    : undefined;
-
   return (
     <section className="space-y-3 rounded-xl border border-white/[0.08] bg-[#1B1D22] p-4 md:p-5">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <p className="text-xs font-bold uppercase tracking-[0.12em] text-[#C8C5BC]">Arti warna</p>
-        <p className="text-[11px] text-[#9AA1AD]">Arahkan atau ketuk warna untuk menyorot bagian yang sama</p>
+        <p className="text-[11px] text-[#9AA1AD]">Arahkan kursor atau ketuk warna untuk melihat artinya</p>
       </div>
 
       <div className="flex flex-wrap gap-2">
         {roles.map((role) => {
           const color = GRAMMAR_ROLE_COLORS[role];
-          const isActive = active === role;
           return (
             <button
               key={role}
               type="button"
-              aria-pressed={isActive}
-              onMouseEnter={() => onActive(role)}
-              onMouseLeave={() => onActive(null)}
-              onClick={() => onActive(isActive ? null : role)}
-              className="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-bold transition-colors"
+              {...tipHandlers(api, role, "*")}
+              className="inline-flex cursor-help items-center gap-2 rounded-full px-3 py-1.5 text-xs font-bold"
               style={{
                 color,
-                background: "color-mix(in srgb, " + color + " " + (isActive ? 28 : 12) + "%, transparent)",
+                background: "color-mix(in srgb, " + color + " 14%, transparent)",
                 border: "1px solid color-mix(in srgb, " + color + " 55%, transparent)",
               }}
             >
@@ -476,21 +630,8 @@ function RoleLegend({
         })}
       </div>
 
-      {activeExplanation && (
-        <div
-          className="rounded-lg px-3 py-2.5"
-          style={{
-            background: "color-mix(in srgb, " + GRAMMAR_ROLE_COLORS[activeExplanation.role] + " 10%, transparent)",
-            borderLeft: "3px solid " + GRAMMAR_ROLE_COLORS[activeExplanation.role],
-          }}
-        >
-          <p className="text-sm font-bold" style={{ color: GRAMMAR_ROLE_COLORS[activeExplanation.role] }}>{activeExplanation.title}</p>
-          <GrammarInlineText value={activeExplanation.text} />
-        </div>
-      )}
-
       {explanations.length > 0 && (
-        <details className="group">
+        <details>
           <summary className="cursor-pointer select-none text-xs font-semibold text-[#C8C5BC] hover:text-white">
             Lihat penjelasan semua warna
           </summary>
@@ -526,7 +667,49 @@ export default function GrammarPatternDisplay({
   const firstExample = examples[0];
   const additionalExamples = examples.slice(1);
   const visualExplanations = getCompleteVisualExplanations(visual);
-  const [activeRole, setActiveRole] = useState<ActiveRole>(null);
+
+  const [tip, setTip] = useState<TipState | null>(null);
+  const api = useMemo<TipApi>(
+    () => ({
+      show: (el, role, scope, meta) => setTip({ el, rect: el.getBoundingClientRect(), role, scope, meta }),
+      hide: () => setTip(null),
+      toggle: (el, role, scope, meta) =>
+        setTip((current) =>
+          current && current.el === el
+            ? null
+            : { el, rect: el.getBoundingClientRect(), role, scope, meta },
+        ),
+    }),
+    [],
+  );
+  const link: Link = tip ? { role: tip.role, scope: tip.scope } : null;
+
+  useEffect(() => {
+    if (!tip) return;
+    const close = () => setTip(null);
+    const onPointerDown = (event: PointerEvent) => {
+      const target = event.target as HTMLElement | null;
+      if (target?.closest("[data-tip-source]")) return;
+      close();
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") close();
+    };
+    window.addEventListener("scroll", close, true);
+    window.addEventListener("resize", close);
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("scroll", close, true);
+      window.removeEventListener("resize", close);
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [tip]);
+
+  const tipExplanation = tip
+    ? visualExplanations.find((item) => item.role === tip.role)
+    : undefined;
 
   // Peran yang dipakai, urut kemunculan (rumus dulu, lalu contoh).
   const usedRoles = useMemo(() => {
@@ -577,7 +760,7 @@ export default function GrammarPatternDisplay({
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
               <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
                 {visual?.formulaSegments?.length ? (
-                  <ColorSegments segments={visual.formulaSegments} size="formula" active={activeRole} onActive={setActiveRole} />
+                  <ColorSegments segments={visual.formulaSegments} size="formula" fit scope="formula" link={link} api={api} />
                 ) : (
                   <JapaneseReading html={formatGrammarNotation(formula)} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-lg font-semibold leading-[2.3] text-[#F7F3EA] md:text-2xl [&_rt]:text-[0.55em]" />
                 )}
@@ -587,20 +770,20 @@ export default function GrammarPatternDisplay({
 
           {firstExample && (
             <div className={formula ? "border-t border-white/[0.12] pt-4" : ""}>
-              <GrammarExampleView example={firstExample} visual={visual?.examples?.[0]} orderNote={orderNotes[0]} active={activeRole} onActive={setActiveRole} first />
+              <GrammarExampleView example={firstExample} visual={visual?.examples?.[0]} orderNote={orderNotes[0]} scope="ex0" link={link} api={api} first />
             </div>
           )}
         </section>
       )}
 
       {usedRoles.length > 0 && (
-        <RoleLegend roles={usedRoles} explanations={visualExplanations} active={activeRole} onActive={setActiveRole} />
+        <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} />
       )}
 
       {additionalExamples.length > 0 && (
         <section className="space-y-3">
           {additionalExamples.map((example, index) => (
-            <GrammarExampleView key={index + 1} example={example} visual={visual?.examples?.[index + 1]} orderNote={orderNotes[index + 1]} active={activeRole} onActive={setActiveRole} />
+            <GrammarExampleView key={index + 1} example={example} visual={visual?.examples?.[index + 1]} orderNote={orderNotes[index + 1]} scope={"ex" + (index + 1)} link={link} api={api} />
           ))}
         </section>
       )}
@@ -639,6 +822,9 @@ export default function GrammarPatternDisplay({
         <div className="rounded-xl border border-white/[0.08] bg-black/15 px-4 py-3 text-sm leading-6 text-[#C7C1B5]">
           {typeof note === "string" ? <GrammarInlineText value={note} /> : note}
         </div>
+      )}
+      {tip && typeof document !== "undefined" && (
+        <RoleTooltip tip={tip} explanation={tipExplanation} />
       )}
     </article>
   );
