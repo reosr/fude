@@ -8,7 +8,7 @@
       {
         "level": "N3",
         "pattern": "Partikel akhir ～っけ — apa tadi?; ... ya? (mengingat kembali)",
-        "formula": "<b>Kata Kerja:</b> [bentuk biasa] + っけ。<br><b>Kata Sifat-い:</b> [bentuk biasa] + っけ。<br><b>Kata Sifat-な／Kata Benda:</b> [bentuk biasa + だ] + っけ。<br><b>Bentuk sopan:</b> ～でしたっけ／～ましたっけ。",
+        "formula": "<b>Kata Kerja:</b> [bentuk biasa] + っけ。<br><b>Kata Sifat-い:</b> [bentuk biasa] + っけ。<br><b>KS-な／Kata Benda:</b> [bentuk biasa + だ] + っけ。<br><b>Bentuk sopan:</b> ～でしたっけ／～ましたっけ。",
         "meaning": "apa tadi?; ... ya? (mengulang informasi yang pernah diketahui sambil mencoba mengingat atau memastikan)",
         "explanation": "～っけ dipakai ketika pembicara sedang <b>mengingat kembali informasi yang pernah diketahui</b> atau memastikan ingatannya kepada lawan bicara. Pola ini bukan pertanyaan untuk mencari informasi yang benar-benar baru. Dalam percakapan akrab, bentuk biasa seperti <ruby>何時<rt>なんじ</rt></ruby>からだっけ sering dipakai. Saat berbicara lebih sopan, gunakan でしたっけ／ましたっけ.",
         "nuance": "Ada kesan sedang mengingat atau mengecek memori: “tadi ... apa, ya?” Bukan sekadar partikel tanya biasa.",
@@ -26,7 +26,7 @@
         ],
         "mistakes": [
           "Jangan gunakan ～っけ seolah-olah pembicara sama sekali belum pernah mengetahui jawabannya; pola ini biasanya mengandung unsur mengingat kembali.",
-          "Untuk kata benda atau kata sifat-な, bentuk biasa umumnya memakai だっけ; untuk keadaan lampau gunakan だったっけ."
+          "Untuk kata benda atau KS-な, bentuk biasa umumnya memakai だっけ; untuk keadaan lampau gunakan だったっけ."
         ],
         "examples": [
           {
@@ -50,7 +50,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + ことは～が — memang ..., tetapi ...",
-        "formula": "<b>Kata Kerja:</b> [bentuk biasa] + ことは + [kata kerja yang sama] + が。<br><b>Kata Sifat-い:</b> [bentuk biasa] + ことは + [kata sifat yang sama] + が。<br><b>Kata Sifat-な:</b> [bentuk な] + ことは + [bentuk だ] + が。<br><b>Kata Benda:</b> [である] + ことは + [bentuk である] + が。",
+        "formula": "<b>Kata Kerja:</b> [bentuk biasa] + ことは + [kata kerja yang sama] + が。<br><b>Kata Sifat-い:</b> [bentuk biasa] + ことは + [kata sifat yang sama] + が。<br><b>KS-な:</b> [bentuk な] + ことは + [bentuk だ] + が。<br><b>Kata Benda:</b> [である] + ことは + [bentuk である] + が。",
         "meaning": "memang ... tetapi ...; ... memang benar, hanya saja ...",
         "explanation": "Pola ～ことは～が mengakui bahwa hal pertama memang benar, lalu menambahkan batasan, kekurangan, atau fakta lain yang berlawanan. Kata kerja atau kata sifat biasanya diulang agar pembicara menegaskan bahwa ia tidak menyangkal hal pertama, tetapi ingin memberikan penilaian yang lebih seimbang.",
         "nuance": "“Memang iya, tetapi ...”. Bagian setelah が sering berisi catatan, pengecualian, atau hal yang membatasi penilaian pertama.",
@@ -92,7 +92,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa／Kata Benda の + ため（に） — karena ...; akibat ... (sebab)",
-        "formula": "<b>Kata Kerja／Kata Sifat-い:</b> [bentuk biasa] + ため（に）、[akibat]。<br><b>Kata Sifat-な:</b> [bentuk biasa + な] + ため（に）、[akibat]。<br><b>Kata Benda:</b> [Kata Benda] + の + ため（に）、[akibat]。",
+        "formula": "<b>Kata Kerja／Kata Sifat-い:</b> [bentuk biasa] + ため（に）、[akibat]。<br><b>KS-な:</b> [bentuk biasa + な] + ため（に）、[akibat]。<br><b>Kata Benda:</b> [Kata Benda] + の + ため（に）、[akibat]。",
         "meaning": "karena ...; akibat ... (menjelaskan sebab dengan gaya lebih formal dan objektif)",
         "explanation": "Pada materi N3 ini, ～ため（に）difokuskan pada <b>makna sebab</b>. Pola ini menjelaskan alasan atau keadaan yang menyebabkan suatu akibat, dan sering digunakan dalam laporan, pemberitahuan, serta tulisan informatif. Sebabnya dapat berupa peristiwa, kondisi, atau keadaan yang berdampak pada hal lain. Dalam percakapan sehari-hari, ～から／～ので sering terasa lebih alami.",
         "nuance": "Cenderung formal dan objektif. Sering dipakai untuk menjelaskan gangguan, perubahan jadwal, kondisi, atau sebab suatu keadaan.",
@@ -181,7 +181,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat biasa + ような気がする — rasanya seperti ...; saya merasa ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + ような気がする（きがする／merasa; punya kesan bahwa ...）。<br>[Kata Sifat-な] + な + ような気がする（きがする／merasa; punya kesan bahwa ...）。<br>[Kata Benda] + の + ような気がする（きがする／merasa; punya kesan bahwa ...）。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + ような気がする（きがする／merasa; punya kesan bahwa ...）。<br>[KS-な] + な + ような気がする（きがする／merasa; punya kesan bahwa ...）。<br>[Kata Benda] + の + ような気がする（きがする／merasa; punya kesan bahwa ...）。",
         "meaning": "rasanya seperti ...; saya merasa sepertinya ...",
         "explanation": "Dipakai untuk menyatakan kesan atau perasaan yang belum tentu dapat dijelaskan dengan bukti kuat. Pembicara menyampaikan dugaan secara lebih lunak daripada pernyataan langsung. Dapat dipakai untuk ingatan, firasat, atau penilaian yang masih samar.",
         "nuance": "Subjektif dan tidak tegas; pembicara tidak mengklaim bahwa kesannya pasti benar.",
@@ -198,7 +198,7 @@
           }
         ],
         "mistakes": [
-          "Kata sifat-な memerlukan な dan kata benda memerlukan の.",
+          "KS-な memerlukan な dan kata benda memerlukan の.",
           "Jangan menerjemahkan sebagai kepastian; pola ini justru menunjukkan kesan yang masih samar."
         ],
         "examples": [
@@ -223,7 +223,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat biasa + ということだ — artinya ...; kabarnya ...",
-        "formula": "[Kalimat bentuk biasa] + ということだ。<br>[Kata Benda／Kata Sifat-な] + だ + ということだ。<br>Penggunaan: (1) menyimpulkan/menjelaskan arti; (2) menyampaikan kabar yang didengar.",
+        "formula": "[Kalimat bentuk biasa] + ということだ。<br>[Kata Benda／KS-な] + だ + ということだ。<br>Penggunaan: (1) menyimpulkan/menjelaskan arti; (2) menyampaikan kabar yang didengar.",
         "meaning": "(1) artinya ...; dengan kata lain ... (2) kabarnya ...; saya dengar ...",
         "explanation": "Pola ini memiliki dua fungsi. Pertama, merangkum atau menjelaskan kesimpulan dari informasi sebelumnya (“jadi, artinya ...”). Kedua, menyampaikan kabar yang berasal dari sumber lain (“kabarnya ...”). Konteks dan kata pengantar menentukan fungsi yang dimaksud.",
         "nuance": "Dapat menjadi kesimpulan logis atau laporan kabar; jangan mencampur dua fungsi tersebut.",
@@ -241,7 +241,7 @@
         ],
         "mistakes": [
           "Periksa apakah konteksnya kabar dari pihak lain atau kesimpulan dari informasi yang ada.",
-          "Untuk kata benda dan kata sifat-な, klausa yang dilaporkan dapat memakai だ sebelum ということだ."
+          "Untuk kata benda dan KS-な, klausa yang dilaporkan dapat memakai だ sebelum ということだ."
         ],
         "examples": [
           {
@@ -265,7 +265,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk-ば + のに — padahal kalau ..., hasilnya ...",
-        "formula": "[Kata Kerja bentuk-ば／Kata Sifat-い bentuk-ければ] + [klausa hasil] + のに。<br>[Kata Benda／Kata Sifat-な] + なら + [klausa hasil] + のに。",
+        "formula": "[Kata Kerja bentuk-ば／Kata Sifat-い bentuk-ければ] + [klausa hasil] + のに。<br>[Kata Benda／KS-な] + なら + [klausa hasil] + のに。",
         "meaning": "padahal kalau ...; andai saja ...; seharusnya ...",
         "explanation": "Pola ini menyatakan bahwa hasil yang diharapkan tidak terjadi, padahal syarat tertentu seandainya terpenuhi akan menghasilkan keadaan yang berbeda. Kalimat sering berisi rasa kecewa, penyesalan, atau keluhan. Bagian akibat dapat disebutkan setelah のに atau dihilangkan karena sudah dipahami dari konteks.",
         "nuance": "Menunjukkan jarak antara kenyataan dan hasil yang diharapkan.",
@@ -307,7 +307,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ば／Kata Sifat-い bentuk-ければ + いいのに — seandainya ...; sayang sekali kalau ...",
-        "formula": "[Kata Kerja bentuk-ば] + いいのに。<br>[Kata Sifat-い bentuk-ければ] + いいのに。<br>[Kata Sifat-な／Kata Benda] + なら + いいのに。",
+        "formula": "[Kata Kerja bentuk-ば] + いいのに。<br>[Kata Sifat-い bentuk-ければ] + いいのに。<br>[KS-な／Kata Benda] + なら + いいのに。",
         "meaning": "seandainya ...; akan lebih baik kalau ...; mengungkapkan harapan yang tidak sesuai kenyataan",
         "explanation": "～ばいいのに menyatakan keinginan agar keadaan berbeda dari kenyataan. Pembicara merasa bahwa sesuatu akan lebih baik jika kondisi atau tindakan tertentu terjadi. Ketika ditujukan kepada orang lain, pola ini dapat terdengar seperti kritik atau keluhan, sehingga perlu memperhatikan hubungan dan konteks.",
         "nuance": "Berbeda dari ～ばいい yang memberi saran, ～ばいいのに mengungkapkan harapan, penyesalan, atau keluhan tentang keadaan yang tidak terjadi.",
@@ -856,7 +856,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + せいで／せいか — gara-gara ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + せいで／せいか／せいだ。<br>[Kata Sifat-な] + な + せいで。<br>[Kata Benda] + の + せいで。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + せいで／せいか／せいだ。<br>[KS-な] + な + せいで。<br>[Kata Benda] + の + せいで。",
         "meaning": "gara-gara ... (sebab yang membawa hasil buruk); せいか = mungkin karena ...",
         "explanation": "せい berarti ‘kesalahan’ atau ‘penyebab’. せいで dipakai untuk menyebut <b>penyebab dari hasil yang tidak diinginkan</b>, dan biasanya ada nada menyalahkan. せいか berarti ‘mungkin karena ..., entah kenapa’, dipakai ketika penyebabnya tidak pasti. ～せいだ = ‘itu gara-gara ...’.",
         "nuance": "Menyalahkan penyebab; hasilnya buruk atau merugikan.",
@@ -874,7 +874,7 @@
         ],
         "mistakes": [
           "Tidak dipakai untuk hasil yang baik: ✕ 先生（せんせい／guru）のせいで合格（ごうかく／kelulusan / lulus ujian）した → ◯ 先生のおかげで合格した。",
-          "Pada Kata Benda dan Kata Sifat-な: ingat の／な sebelum せい."
+          "Pada Kata Benda dan KS-な: ingat の／な sebelum せい."
         ],
         "examples": [
           {
@@ -898,7 +898,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + おかげで／おかげだ — berkat ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + おかげで／おかげだ。<br>[Kata Sifat-な] + な + おかげで。<br>[Kata Benda] + の + おかげで。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + おかげで／おかげだ。<br>[KS-な] + な + おかげで。<br>[Kata Benda] + の + おかげで。",
         "meaning": "berkat ... (sebab yang membawa hasil baik, dengan rasa terima kasih)",
         "explanation": "おかげ berarti ‘jasa’ atau ‘bantuan’. おかげで dipakai ketika <b>hasilnya baik</b> dan pembicara merasa berterima kasih kepada orang atau hal yang menjadi sebabnya. おかげさまで juga dipakai sebagai sapaan sopan yang berarti ‘berkat Anda (dan doa Anda), saya baik-baik saja’. Dalam konteks sinis, おかげで bisa dipakai untuk hasil buruk, tetapi itu sindiran.",
         "nuance": "Rasa syukur atau terima kasih atas hasil yang baik.",
@@ -974,7 +974,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja／Kata Sifat + うちに／Kata Kerja bentuk-ない + うちに — selagi masih ...; sebelum ... terjadi",
-        "formula": "[Kata Kerja bentuk kamus／bentuk-ている／bentuk-ない] + うちに。<br>[Kata Sifat-い] + うちに。<br>[Kata Sifat-な] + な + うちに。<br>[Kata Benda] + の + うちに。<br><b>Nuansa khusus:</b> Vない + うちに = lakukan sesuatu sebelum V terjadi.",
+        "formula": "[Kata Kerja bentuk kamus／bentuk-ている／bentuk-ない] + うちに。<br>[Kata Sifat-い] + うちに。<br>[KS-な] + な + うちに。<br>[Kata Benda] + の + うちに。<br><b>Nuansa khusus:</b> Vない + うちに = lakukan sesuatu sebelum V terjadi.",
         "meaning": "(1) selagi keadaan masih berlangsung (2) tanpa terasa, selama suatu kegiatan (3) sebelum keadaan yang tidak diinginkan terjadi",
         "explanation": "<b>Fungsi 1 — selagi keadaan masih berlangsung:</b> melakukan sesuatu sebelum keadaan berubah, misalnya selagi masih muda atau selagi makanan masih hangat.<br><br><b>Fungsi 2 — perubahan tanpa terasa:</b> selama suatu kegiatan berlangsung, keadaan lain berubah secara alami, misalnya tanpa terasa mulai menyukai Jepang setelah belajar bahasanya.<br><br><b>Fungsi 3 — sebelum sesuatu terjadi:</b> bentuk Vない + うちに berarti melakukan sesuatu sebelum peristiwa yang disebutkan terjadi. Misalnya 忘れないうちにメモする = mencatat sebelum lupa; 暗くならないうちに帰る = pulang sebelum gelap.<br><br><b>Perbedaan dengan 間に:</b> うちに sering menekankan kesempatan atau perubahan keadaan yang perlu diperhatikan sebelum terlambat; 間に lebih netral menunjukkan bahwa tindakan terjadi dalam rentang waktu tertentu.",
         "nuance": "Ada rasa ‘kalau tidak sekarang, nanti keburu berubah’.",
@@ -987,7 +987,7 @@
           }
         ],
         "mistakes": [
-          "Jangan lupa sambungan: Kata Sifat-な + な, Kata Benda + の.",
+          "Jangan lupa sambungan: KS-な + な, Kata Benda + の.",
           "Dengan bentuk-ない, artinya ‘sebelum terjadi’: 忘れない（わすれない／tidak lupa）うちに = sebelum lupa."
         ],
         "examples": [
@@ -1262,7 +1262,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk kamus (verba perubahan) + 一方だ — terus semakin ...; makin lama makin ...",
-        "formula": "<b>Verba perubahan:</b> [Kata Kerja bentuk kamus] + 一方だ。<br><b>Adjektiva-い:</b> [bentuk くなる] + 一方だ。<br><b>Adjektiva-な／Kata Benda:</b> [になる] + 一方だ。<br>Contoh: 増える一方だ／高くなる一方だ／不便になる一方だ。",
+        "formula": "<b>Verba perubahan:</b> [Kata Kerja bentuk kamus] + 一方だ。<br><b>kata sifat-い:</b> [bentuk くなる] + 一方だ。<br><b>kata sifat-な／Kata Benda:</b> [になる] + 一方だ。<br>Contoh: 増える一方だ／高くなる一方だ／不便になる一方だ。",
         "meaning": "terus semakin ...; makin lama makin ...; terus bergerak ke satu arah",
         "explanation": "～一方だ menyatakan bahwa suatu perubahan terus berlangsung ke satu arah dan semakin berkembang tanpa tanda akan berhenti atau berbalik. Biasanya digunakan dengan verba yang menunjukkan perubahan, seperti 増える、減る、上がる、下がる、悪くなる, atau dengan bentuk くなる／になる.",
         "nuance": "Menyoroti tren yang berlanjut dan semakin kuat. Sering digunakan saat menjelaskan perubahan jumlah, harga, keadaan, atau kondisi sosial.",
@@ -1343,7 +1343,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat biasa + ことから — karena fakta bahwa ...; berdasarkan ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + ことから。<br>[Kata Sifat-な] + なことから。<br>[Kata Benda] + であることから。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + ことから。<br>[KS-な] + なことから。<br>[Kata Benda] + であることから。",
         "meaning": "karena fakta bahwa ...; berdasarkan kenyataan bahwa ...; dari hal itu ...",
         "explanation": "Dipakai untuk menyatakan alasan atau dasar kesimpulan yang berangkat dari suatu fakta. Pola ini sering menjelaskan asal nama, alasan suatu penilaian, atau bagaimana suatu kesimpulan dibuat. Nuansanya lebih objektif dan tertata daripada alasan percakapan biasa seperti から atau ので.",
         "nuance": "Menunjukkan fakta yang menjadi dasar kesimpulan atau penjelasan.",
@@ -1360,7 +1360,7 @@
           }
         ],
         "mistakes": [
-          "Kata sifat-な memerlukan な; kata benda umumnya memakai である sebelum ことから.",
+          "KS-な memerlukan な; kata benda umumnya memakai である sebelum ことから.",
           "Jangan gunakan sebagai pengganti から untuk semua alasan percakapan sehari-hari."
         ],
         "examples": [
@@ -1385,11 +1385,11 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + のは + alasan + からだ／からです — alasan ... adalah karena ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + のは、[alasan] + からだ／からです。<br>[Kata Sifat-な／Kata Benda] + なのは、[alasan] + からだ／からです。<br>Contoh: 毎日勉強するのは、日本語が好きだからです。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + のは、[alasan] + からだ／からです。<br>[KS-な／Kata Benda] + なのは、[alasan] + からだ／からです。<br>Contoh: 毎日勉強するのは、日本語が好きだからです。",
         "meaning": "alasan ... adalah karena ...; yang menyebabkan ... adalah ...",
         "explanation": "Pola ～のは～からだ menempatkan tindakan atau keadaan sebagai topik, lalu menjelaskan alasan utamanya pada bagian setelah のは. Pembicara menekankan 'mengapa hal itu dilakukan/terjadi' dengan menyebutkan penyebab secara langsung di akhir kalimat. Bentuk sopan biasanya menggunakan ～からです.",
         "nuance": "Fokus kalimat ada pada tindakan atau keadaan yang sedang dijelaskan, sedangkan alasan ditempatkan sebagai jawaban yang ditekankan. Susunannya dapat diterjemahkan sebagai 'Alasan saya melakukan A adalah karena B.'",
-        "memo": "日本語を勉強しているのは、日本で働きたいからです = alasan saya belajar bahasa Jepang adalah karena ingin bekerja di Jepang. Untuk kata sifat-な dan kata benda, bentuk sebelum のは adalah なのは: この町が好きなのは、静かだからです.",
+        "memo": "日本語を勉強しているのは、日本で働きたいからです = alasan saya belajar bahasa Jepang adalah karena ingin bekerja di Jepang. Untuk KS-な dan kata benda, bentuk sebelum のは adalah なのは: この町が好きなのは、静かだからです.",
         "register": "Netral; ～からだ cocok untuk tulisan atau penjelasan, sedangkan ～からです lebih sopan.",
         "compare": [
           {
@@ -1407,7 +1407,7 @@
         ],
         "mistakes": [
           "Gunakan のは setelah klausa yang sedang dijelaskan; alasan ditempatkan sesudahnya dan diakhiri からだ／からです.",
-          "Untuk kata sifat-な dan kata benda, gunakan なのは: 静かなのは／学生なのは.",
+          "Untuk KS-な dan kata benda, gunakan なのは: 静かなのは／学生なのは.",
           "Jangan menukar urutannya menjadi alasan + のは; hal yang dijelaskan diletakkan terlebih dahulu."
         ],
         "examples": [
@@ -1474,7 +1474,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat biasa／Kata Benda の + わりに — meskipun ...; untuk ukuran ..., ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + わりに。<br>[Kata Sifat-な] + な + わりに。<br>[Kata Benda] + の + わりに。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + わりに。<br>[KS-な] + な + わりに。<br>[Kata Benda] + の + わりに。",
         "meaning": "meskipun ...; untuk ukuran ..., ternyata ...; tidak sesuai perkiraan ...",
         "explanation": "Dipakai ketika hasil atau keadaan tidak sesuai dengan perkiraan berdasarkan kondisi awal. Sering diterjemahkan “untuk ukuran ...”. Bagian setelah わりに biasanya berisi hal yang terasa lebih baik, lebih buruk, lebih tinggi, atau lebih rendah daripada dugaan.",
         "nuance": "Ada perbandingan dengan standar yang diharapkan, lalu hasilnya terasa tidak biasa.",
@@ -1491,7 +1491,7 @@
           }
         ],
         "mistakes": [
-          "Kata sifat-な memakai な, kata benda memakai の.",
+          "KS-な memakai な, kata benda memakai の.",
           "Jangan menerjemahkan わりに sebagai “karena”; pola ini bukan alasan, melainkan ketidaksesuaian dengan perkiraan."
         ],
         "examples": [
@@ -1558,7 +1558,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja／Kata Benda／Kata Sifat + あまり（に） — terlalu ... sehingga ...",
-        "formula": "<b>Kata Kerja:</b> [bentuk kamus／bentuk-た] + あまり（に）。<br><b>Kata Benda:</b> [Kata Benda] + の + あまり（に）。<br><b>Kata Sifat-な:</b> [Kata Sifat-な] + な + あまり（に）。<br><b>Kata Sifat-い:</b> [bentuk-さ] + の + あまり（に）／あまりの + [bentuk-さ] + に。",
+        "formula": "<b>Kata Kerja:</b> [bentuk kamus／bentuk-た] + あまり（に）。<br><b>Kata Benda:</b> [Kata Benda] + の + あまり（に）。<br><b>KS-な:</b> [KS-な] + な + あまり（に）。<br><b>Kata Sifat-い:</b> [bentuk-さ] + の + あまり（に）／あまりの + [bentuk-さ] + に。",
         "meaning": "karena terlalu ...; akibat keadaan atau perasaan yang berlebihan",
         "explanation": "～あまり（に）menyatakan bahwa perasaan, tindakan, atau keadaan mencapai tingkat yang sangat kuat sehingga menimbulkan akibat tertentu. Bentuk ini dapat mengikuti kata kerja, kata benda, dan kata sifat. Akibatnya sering tidak disengaja, di luar perkiraan, atau menjadi sesuatu yang sulit dikendalikan. Ungkapan ini lebih menekankan <b>tingkat yang berlebihan sebagai penyebab</b> daripada sekadar menyatakan bahwa sesuatu “terlalu” banyak.",
         "nuance": "Sering digunakan dengan emosi atau kondisi yang intens, seperti kekhawatiran, kegembiraan, ketegangan, atau kesibukan. Akibat yang muncul biasanya tidak direncanakan.",
@@ -1579,7 +1579,7 @@
           }
         ],
         "mistakes": [
-          "Untuk kata benda, gunakan の sebelum あまり; untuk kata sifat-な gunakan な.",
+          "Untuk kata benda, gunakan の sebelum あまり; untuk KS-な gunakan な.",
           "Jangan memakai あまり（に）hanya sebagai pengganti すぎる. Pola ini biasanya diikuti akibat dari keadaan yang sangat kuat."
         ],
         "examples": [
@@ -1604,7 +1604,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat biasa + ものだから — karena ... (memberi alasan/penjelasan)",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + ものだから。<br>[Kata Sifat-な／Kata Benda] + な／だった + ものだから。<br>Bentuk sopan: ～ものですから。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + ものだから。<br>[KS-な／Kata Benda] + な／だった + ものだから。<br>Bentuk sopan: ～ものですから。",
         "meaning": "karena ...; soalnya ... (alasan atau penjelasan, sering sebagai pembelaan)",
         "explanation": "Dipakai untuk menjelaskan alasan suatu tindakan atau keadaan, sering ketika pembicara ingin meminta pengertian atau menjelaskan keterlambatan/kesalahan. Nuansanya bisa terdengar seperti pembelaan diri, sehingga tidak selalu cocok untuk laporan yang sepenuhnya objektif.",
         "nuance": "Memberi alasan dengan sedikit nuansa “maklum, soalnya ...”.",
@@ -1622,7 +1622,7 @@
         ],
         "mistakes": [
           "Jangan gunakan ものだから untuk membuat kesan bahwa alasan itu membenarkan semua tindakan.",
-          "Kata sifat-な dan kata benda perlu bentuk な／だった sesuai konteks."
+          "KS-な dan kata benda perlu bentuk な／だった sesuai konteks."
         ],
         "examples": [
           {
@@ -1646,7 +1646,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat biasa + としたら／とすれば — kalau seandainya ...; jika diasumsikan ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + としたら／とすれば。<br>[Kata Sifat-な／Kata Benda] + だ + としたら／とすれば。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + としたら／とすれば。<br>[KS-な／Kata Benda] + だ + としたら／とすれば。",
         "meaning": "kalau seandainya ...; jika diasumsikan ...; andaikata ...",
         "explanation": "Dipakai untuk membuat asumsi atau membayangkan suatu kondisi, lalu membahas akibat atau keputusan yang akan muncul dari asumsi tersebut. Tidak selalu berarti kondisi itu benar-benar terjadi; pembicara hanya menggunakannya sebagai dasar berpikir.",
         "nuance": "Membuat hipotesis untuk mempertimbangkan kemungkinan atau mengambil keputusan.",
@@ -1663,7 +1663,7 @@
           }
         ],
         "mistakes": [
-          "Kata benda dan kata sifat-な memakai だ sebelum pola.",
+          "Kata benda dan KS-な memakai だ sebelum pola.",
           "Jangan menganggap asumsi dalam klausa pertama sebagai fakta yang sudah terbukti."
         ],
         "examples": [
@@ -1772,7 +1772,7 @@
       {
         "level": "N3",
         "pattern": "どんなに + Kalimat bentuk-て + も — seberapa pun ...; bagaimanapun ...",
-        "formula": "どんなに + Kata Sifat-い／Kata Kerja bentuk-て + も。<br>Kata Sifat-な: どんなに + Kata Sifat-な + でも。<br>Contoh: どんなに<ruby>忙<rt>いそが</rt></ruby>しくても、<ruby>諦<rt>あきら</rt></ruby>めない。",
+        "formula": "どんなに + Kata Sifat-い／Kata Kerja bentuk-て + も。<br>KS-な: どんなに + KS-な + でも。<br>Contoh: どんなに<ruby>忙<rt>いそが</rt></ruby>しくても、<ruby>諦<rt>あきら</rt></ruby>めない。",
         "meaning": "seberapa pun ...; betapapun ...; bagaimanapun ...",
         "explanation": "Pola ini menegaskan bahwa hasil atau sikap pada klausa utama tidak berubah, meskipun tingkat atau keadaan pada bagian awal berubah sangat jauh. Dapat dipakai dengan kata sifat dan kata kerja. Sering digunakan untuk menekankan keteguhan, kesulitan, atau batas kemampuan.",
         "nuance": "Menekankan bahwa tingkat yang sangat tinggi sekalipun tidak mengubah hasil.",
@@ -1790,7 +1790,7 @@
         ],
         "mistakes": [
           "Kata Sifat-い memakai bentuk-くても: 高い（たかい／tinggi） → 高くても.",
-          "Kata Sifat-な memakai でも: 静か（しずか／tenang atau sunyi） → 静かでも."
+          "KS-な memakai でも: 静か（しずか／tenang atau sunyi） → 静かでも."
         ],
         "examples": [
           {
@@ -2365,7 +2365,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + くせに — padahal ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + くせに。<br>[Kata Sifat-な] + な + くせに。<br>[Kata Benda] + の + くせに。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + くせに。<br>[KS-な] + な + くせに。<br>[Kata Benda] + の + くせに。",
         "meaning": "padahal ...; sudah ... tetapi masih ... (celaan atau kekesalan)",
         "explanation": "Dipakai untuk <b>mencela</b> atau mengungkapkan kekesalan: ‘padahal begitu, kok malah ...’. Nadanya selalu negatif, jadi cocok untuk menyindir atau protes. Jangan dipakai untuk menggambarkan hal netral atau untuk orang yang harus dihormati.",
         "nuance": "Celaan, kekesalan, atau sindiran.",
@@ -2403,7 +2403,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + にちがいない — pasti ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + に<ruby>違<rt>ちが</rt></ruby>いない。<br>[Kata Sifat-な／Kata Benda] (tanpa だ) + に<ruby>違<rt>ちが</rt></ruby>いない。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + に<ruby>違<rt>ちが</rt></ruby>いない。<br>[KS-な／Kata Benda] (tanpa だ) + に<ruby>違<rt>ちが</rt></ruby>いない。",
         "meaning": "pasti ...; tidak diragukan lagi ... (keyakinan kuat pembicara)",
         "explanation": "Menyatakan <b>keyakinan kuat</b> berdasarkan bukti, tanda-tanda, atau intuisi pembicara. Nadanya subjektif: ‘menurut saya pasti begitu’. Dipakai untuk menyimpulkan hal yang belum dipastikan secara langsung.",
         "nuance": "Keyakinan kuat yang bersifat subjektif.",
@@ -2420,7 +2420,7 @@
           }
         ],
         "mistakes": [
-          "Kata Sifat-な dan Kata Benda: buang だ. ✕ 犯人だに違いない（ちがいない／pasti; tidak diragukan lagi） → ◯ 犯人に違い（ちがい／perbedaan）ない。",
+          "KS-な dan Kata Benda: buang だ. ✕ 犯人だに違いない（ちがいない／pasti; tidak diragukan lagi） → ◯ 犯人に違い（ちがい／perbedaan）ない。",
           "Tidak dipakai untuk hal yang sudah diketahui pasti dari fakta; ini hanya untuk dugaan yang sangat yakin."
         ],
         "examples": [
@@ -2542,7 +2542,7 @@
           }
         ],
         "mistakes": [
-          "Pada arti ‘sedangkan’, bentuknya: Kalimat bentuk biasa + のに対して; untuk Kata Sifat-な dan Kata Benda: ～なのに対して／～であるのに対して。"
+          "Pada arti ‘sedangkan’, bentuknya: Kalimat bentuk biasa + のに対して; untuk KS-な dan Kata Benda: ～なのに対して／～であるのに対して。"
         ],
         "examples": [
           {
@@ -2727,7 +2727,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa／Kata Benda + という点で（というてんで） — dalam hal ...; dari segi ...; dalam aspek bahwa ...",
-        "formula": "<b>Kata Kerja／Kata Sifat-い／Kata Sifat-な:</b> [kalimat bentuk biasa] + という点で。<br><b>Kata Benda:</b> [Kata Benda] + という点で。<br>Contoh: 値段が安いという点で／安全だという点で／費用という点で。",
+        "formula": "<b>Kata Kerja／Kata Sifat-い／KS-な:</b> [kalimat bentuk biasa] + という点で。<br><b>Kata Benda:</b> [Kata Benda] + という点で。<br>Contoh: 値段が安いという点で／安全だという点で／費用という点で。",
         "meaning": "dalam hal ...; dari segi ...; dalam aspek bahwa ...",
         "explanation": "～という点で digunakan untuk menilai, membandingkan, atau menjelaskan sesuatu dengan menyoroti satu aspek atau kriteria tertentu. Bagian sebelum pola ini menyebutkan aspek yang diperhatikan, sedangkan bagian setelahnya memberikan penilaian, kesimpulan, atau perbandingan berdasarkan aspek tersebut.",
         "nuance": "Membatasi penilaian pada satu sudut pandang tertentu. Pola ini tidak selalu berarti 'karena'; fokus utamanya adalah aspek atau kriteria yang sedang dipertimbangkan.",
@@ -2813,7 +2813,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat biasa + 反面 — di sisi lain ...; sementara ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + 反面（はんめん／sisi lain; sebaliknya）。<br>[Kata Sifat-な] + な + 反面（はんめん／sisi lain; sebaliknya）。<br>[Kata Benda] + である + 反面（はんめん／sisi lain; sebaliknya）。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + 反面（はんめん／sisi lain; sebaliknya）。<br>[KS-な] + な + 反面（はんめん／sisi lain; sebaliknya）。<br>[Kata Benda] + である + 反面（はんめん／sisi lain; sebaliknya）。",
         "meaning": "di sisi lain ...; sebaliknya ...; memiliki sisi ...",
         "explanation": "Dipakai untuk menunjukkan sisi lain dari orang, benda, keadaan, atau tindakan yang sama. Sering memperlihatkan dua karakteristik yang berlawanan: ada kelebihan sekaligus kekurangan. Tidak selalu berarti pertentangan langsung; bisa juga menampilkan dua aspek yang hidup berdampingan.",
         "nuance": "Menyoroti dua sisi dari satu hal yang sama.",
@@ -2830,7 +2830,7 @@
           }
         ],
         "mistakes": [
-          "Kata sifat-な memakai な dan kata benda biasanya memakai である.",
+          "KS-な memakai な dan kata benda biasanya memakai である.",
           "Lebih alami jika kedua sisi membahas subjek atau keadaan yang sama."
         ],
         "examples": [
@@ -2855,7 +2855,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat biasa／Kata Benda + といっても — meskipun dikatakan ...; walaupun ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + といっても。<br>[Kata Sifat-な] + だといっても／といっても (bergantung konstruksi).<br>[Kata Benda] + といっても。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + といっても。<br>[KS-な] + だといっても／といっても (bergantung konstruksi).<br>[Kata Benda] + といっても。",
         "meaning": "meskipun dikatakan ...; walaupun ...; kalau dibilang ..., sebenarnya ...",
         "explanation": "Dipakai untuk membatasi atau meluruskan bayangan lawan bicara terhadap sesuatu yang baru saja disebut. Pembicara mengakui istilah atau kategori tersebut, tetapi menjelaskan bahwa kenyataannya tidak sebesar atau tidak seperti dugaan orang.",
         "nuance": "Mengurangi ekspektasi atau memperjelas bahwa suatu label tidak boleh dipahami terlalu luas.",
@@ -2897,7 +2897,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat biasa + からといって — hanya karena ... bukan berarti ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + からといって。<br>[Kata Sifat-な／Kata Benda] + だからといって。<br>Sering diikuti ～わけではない／～とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）／～てはいけない. ",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + からといって。<br>[KS-な／Kata Benda] + だからといって。<br>Sering diikuti ～わけではない／～とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）／～てはいけない. ",
         "meaning": "hanya karena ... bukan berarti ...; jangan menganggap ... hanya karena ...",
         "explanation": "Dipakai untuk menolak kesimpulan yang dibuat hanya berdasarkan satu alasan atau fakta. Klausa setelah pola biasanya menyatakan bahwa kesimpulan tersebut tidak otomatis benar, tidak selalu berlaku, atau tidak boleh dijadikan alasan untuk bertindak.",
         "nuance": "Menolak generalisasi atau kesimpulan yang terlalu cepat.",
@@ -2914,7 +2914,7 @@
           }
         ],
         "mistakes": [
-          "Kata sifat-な dan kata benda memerlukan だからといって.",
+          "KS-な dan kata benda memerlukan だからといって.",
           "Biasanya klausa setelahnya menyangkal kesimpulan otomatis; jangan berhenti pada alasan pertama saja."
         ],
         "examples": [
@@ -3235,7 +3235,7 @@
       {
         "level": "N3",
         "pattern": "少しも／ちっとも + kalimat bentuk negatif — sama sekali tidak ...; tidak sedikit pun ...",
-        "formula": "<b>Kata Kerja:</b> 少しも／ちっとも + [V bentuk-ない]。<br><b>Kata Sifat-い:</b> 少しも／ちっとも + [A bentuk-くない]。<br><b>Kata Sifat-な／Kata Benda:</b> 少しも／ちっとも + [A／N bentuk-ではない]。<br>Contoh: 分かる → 少しも分からない／ちっとも分からない。",
+        "formula": "<b>Kata Kerja:</b> 少しも／ちっとも + [V bentuk-ない]。<br><b>Kata Sifat-い:</b> 少しも／ちっとも + [A bentuk-くない]。<br><b>KS-な／Kata Benda:</b> 少しも／ちっとも + [A／N bentuk-ではない]。<br>Contoh: 分かる → 少しも分からない／ちっとも分からない。",
         "meaning": "sama sekali tidak ...; tidak sedikit pun ...; benar-benar tidak ...",
         "explanation": "少しも dan ちっとも digunakan sebelum predikat negatif untuk menyangkal sesuatu secara menyeluruh, bahkan dalam jumlah atau tingkat yang paling kecil sekalipun. 少しも lebih netral dan dapat digunakan dalam percakapan maupun tulisan. ちっとも lebih santai dan sering terdengar dalam percakapan, kadang-kadang dengan nuansa keluhan atau rasa heran.",
         "nuance": "Pola ini menegaskan bahwa sesuatu tidak terjadi atau tidak ada bahkan sedikit pun. Keduanya bukan penanda frekuensi 'jarang', tetapi penyangkalan yang kuat.",
@@ -3418,7 +3418,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + 一方で（いっぽうで） — di sisi lain; sementara itu",
-        "formula": "［Kata Kerja／Kata Sifat-い bentuk biasa］+ 一方で。<br>［Kata Sifat-な］+ な一方で。<br>［Kata Benda］+ である一方で。",
+        "formula": "［Kata Kerja／Kata Sifat-い bentuk biasa］+ 一方で。<br>［KS-な］+ な一方で。<br>［Kata Benda］+ である一方で。",
         "meaning": "di sisi lain ...; sementara itu ...; memiliki dua sisi atau keadaan yang berbeda",
         "explanation": "～一方で menghubungkan dua sisi, sifat, atau keadaan yang berbeda dari satu orang, benda, atau situasi. Pola ini sering dipakai untuk menunjukkan kontras yang berjalan bersamaan. Berbeda dari ～一方だ yang menyatakan perubahan satu arah seperti terus meningkat atau memburuk.",
         "nuance": "Menampilkan dua sisi yang berdampingan; tidak selalu bermakna pertentangan keras.",
@@ -3502,7 +3502,7 @@
       {
         "level": "N3",
         "pattern": "別に（べつに）+ kalimat negatif — tidak terlalu; tidak khusus",
-        "formula": "別に + [Kalimat bentuk negatif]。<br>Untuk kata benda atau kata sifat-な, bentuk yang lazim adalah 別に + N／な-adj + ではない。",
+        "formula": "別に + [Kalimat bentuk negatif]。<br>Untuk kata benda atau KS-な, bentuk yang lazim adalah 別に + N／KS-な + ではない。",
         "meaning": "tidak terlalu ...; tidak khusus ...; tidak ada hal tertentu yang ...",
         "explanation": "別に～ない digunakan untuk menyatakan bahwa sesuatu bukan hal khusus, bukan sesuatu yang sangat diinginkan, atau tidak terlalu menjadi masalah. Maknanya bergantung pada konteks dan intonasi.",
         "nuance": "Dalam percakapan santai, jawaban 別に bisa terdengar datar atau agak dingin. Dalam tulisan atau penjelasan, maknanya lebih netral.",
@@ -3586,7 +3586,7 @@
       {
         "level": "N3",
         "pattern": "Kata Sifat／Kata Kerja yang menyatakan reaksi + ことに — yang ..., ...; untungnya ...; sayangnya ...; mengejutkannya ...",
-        "formula": "<b>Kata Kerja reaksi bentuk-た:</b> [Vた] + ことに、[fakta]。<br><b>Kata Sifat-い:</b> [Aい] + ことに、[fakta]。<br><b>Kata Sifat-な:</b> [Aな] + ことに、[fakta]。<br>Contoh: 驚いたことに、嬉しいことに、残念なことに。",
+        "formula": "<b>Kata Kerja reaksi bentuk-た:</b> [Vた] + ことに、[fakta]。<br><b>Kata Sifat-い:</b> [Aい] + ことに、[fakta]。<br><b>KS-な:</b> [Aな] + ことに、[fakta]。<br>Contoh: 驚いたことに、嬉しいことに、残念なことに。",
         "meaning": "yang mengejutkan ..., yang menggembirakan ..., sayangnya ..., untungnya ...",
         "explanation": "～ことに digunakan di awal kalimat untuk menyampaikan reaksi atau penilaian emosional pembicara terhadap fakta yang akan dijelaskan. Bagian sebelum ことに menyatakan perasaan atau reaksi, sedangkan bagian setelah koma menjelaskan kejadian sebenarnya. Pola ini sering muncul bersama ungkapan seperti 驚いた、困った、嬉しい、ありがたい、残念な, dan 不思議な.",
         "nuance": "Pembicara memberi tahu terlebih dahulu bagaimana sebuah fakta dirasakan: mengejutkan, menyenangkan, disayangkan, atau patut disyukuri. Pola ini bukan sekadar penghubung sebab-akibat.",
@@ -3604,7 +3604,7 @@
         ],
         "mistakes": [
           "Jangan menukar fungsi ～ことに dengan ～ことから; yang pertama menyatakan reaksi, sedangkan yang kedua menjelaskan alasan atau dasar.",
-          "Untuk kata sifat-な, gunakan な sebelum ことに: 残念なことに.",
+          "Untuk KS-な, gunakan な sebelum ことに: 残念なことに.",
           "Sesudah ～ことに biasanya diikuti koma dan fakta yang menjadi objek reaksi."
         ],
         "examples": [
@@ -3629,7 +3629,7 @@
       {
         "level": "N3",
         "pattern": "Kata Tanya derajat／frekuensi + kalimat bentuk biasa + ことか — betapa ...!; entah sudah berapa kali ...!",
-        "formula": "<b>Derajat:</b> どんなに／どれほど／どれだけ + [kalimat bentuk biasa] + ことか。<br><b>Frekuensi:</b> 何度／何回 + [kalimat bentuk biasa] + ことか。<br><b>Kata Sifat-な:</b> gunakan bentuk な sebelum ことか, misalnya どんなに静かなことか。",
+        "formula": "<b>Derajat:</b> どんなに／どれほど／どれだけ + [kalimat bentuk biasa] + ことか。<br><b>Frekuensi:</b> 何度／何回 + [kalimat bentuk biasa] + ことか。<br><b>KS-な:</b> gunakan bentuk な sebelum ことか, misalnya どんなに静かなことか。",
         "meaning": "betapa ...!; alangkah ...!; entah sudah berapa kali ...!",
         "explanation": "～ことか digunakan di akhir kalimat untuk menegaskan betapa besar suatu perasaan, tingkat keadaan, atau frekuensi kejadian. Pola ini hampir selalu didahului kata tanya yang menunjukkan derajat atau jumlah, seperti どんなに、どれほど、どれだけ、何度, atau 何回. Walaupun bentuknya tampak seperti pertanyaan karena memiliki か, kalimat ini sebenarnya merupakan seruan emosional dan tidak meminta jawaban.",
         "nuance": "Bernada ekspresif dan sering terasa agak tertulis atau sastra. Pembicara sedang menekankan perasaan yang sangat kuat atau pengalaman yang berulang, bukan menanyakan angka atau informasi secara literal.",
@@ -3648,7 +3648,7 @@
         "mistakes": [
           "Jangan menganggap ～ことか sebagai pertanyaan biasa yang membutuhkan jawaban; fungsinya adalah seruan.",
           "Biasanya sertakan kata penunjuk derajat atau frekuensi seperti どんなに、どれほど、何度, atau 何回.",
-          "Untuk kata sifat-な, gunakan な sebelum ことか: どんなに静かなことか."
+          "Untuk KS-な, gunakan な sebelum ことか: どんなに静かなことか."
         ],
         "examples": [
           {
@@ -4227,7 +4227,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + わけだ — pantaslah ...; berarti ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + わけだ。<br>[Kata Sifat-な／Kata Benda] + な + わけだ。<br>Bentuk untuk mengonfirmasi kesimpulan: ～わけですね／～というわけですね。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + わけだ。<br>[KS-な／Kata Benda] + な + わけだ。<br>Bentuk untuk mengonfirmasi kesimpulan: ～わけですね／～というわけですね。",
         "meaning": "pantaslah ...; tidak heran ...; jadi, berarti ... (kesimpulan yang masuk akal dari informasi yang diketahui)",
         "explanation": "わけだ dipakai ketika pembicara memahami alasan atau menarik kesimpulan dari keadaan yang sudah diketahui. Terjemahan alaminya sering berupa “pantaslah”, “tidak heran”, atau “jadi begitu rupanya”. Pola ini bukan sekadar dugaan tentang masa depan; pembicara menghubungkan informasi yang ada dengan kesimpulan yang terasa wajar.",
         "nuance": "Menunjukkan bahwa suatu keadaan sekarang terasa masuk akal setelah alasannya diketahui.",
@@ -4244,7 +4244,7 @@
           }
         ],
         "mistakes": [
-          "Kata Sifat-な dan Kata Benda memakai な sebelum わけだ: 静か（しずか／tenang atau sunyi）なわけだ、休み（やすみ／libur / istirahat）なわけだ。",
+          "KS-な dan Kata Benda memakai な sebelum わけだ: 静か（しずか／tenang atau sunyi）なわけだ、休み（やすみ／libur / istirahat）なわけだ。",
           "Jangan selalu menerjemahkan わけ sebagai “alasan”; dalam pola ini, terjemahan “pantaslah” atau “berarti” sering lebih alami."
         ],
         "examples": [
@@ -4269,7 +4269,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + わけがない — tidak mungkin ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + わけがない。<br>[Kata Sifat-な] + な + わけがない。<br>[Kata Benda] + の + わけがない。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + わけがない。<br>[KS-な] + な + わけがない。<br>[Kata Benda] + の + わけがない。",
         "meaning": "tidak mungkin ...; mustahil ... (penyangkalan yang sangat kuat karena dianggap tidak masuk akal)",
         "explanation": "わけがない dipakai untuk menyatakan bahwa pembicara benar-benar tidak percaya suatu hal mungkin terjadi. Biasanya ada alasan kuat yang membuat kemungkinan itu ditolak. Pola ini lebih tegas daripada sekadar “mungkin tidak”.",
         "nuance": "Penolakan kuat: menurut pembicara, hal itu sama sekali tidak masuk akal.",
@@ -4287,7 +4287,7 @@
         ],
         "mistakes": [
           "Jangan tertukar dengan わけではない. わけがない berarti “tidak mungkin”, sedangkan わけではない berarti “bukan berarti ...”.",
-          "Kata Sifat-な memakai な dan Kata Benda memakai の: 簡単（かんたん／mudah/sederhana）なわけがない、犯人のわけがない。"
+          "KS-な memakai な dan Kata Benda memakai の: 簡単（かんたん／mudah/sederhana）なわけがない、犯人のわけがない。"
         ],
         "examples": [
           {
@@ -4311,7 +4311,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-て／Kata Sifat bentuk-くて／Kata Benda + でも + おかしくない／不思議ではない — tidak mengherankan jika ...; wajar saja bila ...",
-        "formula": "<b>Kata Kerja:</b> [Vて] + も + おかしくない／不思議ではない。<br><b>Kata Sifat-い:</b> [Aくて] + も + おかしくない。<br><b>Kata Benda／Kata Sifat-な:</b> [N／Aな] + でも + おかしくない。<br>Contoh: 怒る → 怒ってもおかしくない。",
+        "formula": "<b>Kata Kerja:</b> [Vて] + も + おかしくない／不思議ではない。<br><b>Kata Sifat-い:</b> [Aくて] + も + おかしくない。<br><b>Kata Benda／KS-な:</b> [N／Aな] + でも + おかしくない。<br>Contoh: 怒る → 怒ってもおかしくない。",
         "meaning": "tidak mengherankan jika ...; wajar saja bila ...; ada alasan kuat mengapa ... dapat terjadi",
         "explanation": "～てもおかしくない／～ても不思議ではない menyatakan bahwa suatu kejadian atau reaksi sangat mungkin terjadi sehingga tidak akan mengejutkan bila hal itu benar-benar terjadi. Biasanya digunakan setelah menjelaskan keadaan atau alasan yang membuat hasil tersebut masuk akal. Bentuk 不思議ではない sedikit lebih formal daripada おかしくない.",
         "nuance": "Lebih kuat daripada sekadar kemungkinan acak: pembicara menilai bahwa keadaan yang ada cukup masuk akal untuk membuat kejadian itu terjadi. Pola ini tidak menyatakan kepastian bahwa kejadian tersebut benar-benar terjadi.",
@@ -4439,7 +4439,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない） — belum tentu ...; tidak selalu ...",
-        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）。<br>[Kata Sifat-な／Kata Benda] + だ + とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）。<br>Penekanan: 必ずしも（かならずしも／tidak selalu; belum tentu (biasanya dengan bentuk negatif)）～とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）。",
+        "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）。<br>[KS-な／Kata Benda] + だ + とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）。<br>Penekanan: 必ずしも（かならずしも／tidak selalu; belum tentu (biasanya dengan bentuk negatif)）～とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）。",
         "meaning": "belum tentu ...; tidak selalu ...; tidak bisa dipastikan bahwa ...",
         "explanation": "Pola ini digunakan untuk menyatakan bahwa suatu anggapan atau aturan umum tidak selalu benar. Pembicara tidak mengatakan bahwa anggapan tersebut pasti salah; hanya saja ada kemungkinan pengecualian. Bentuk 必ずしも（かならずしも／tidak selalu; belum tentu (biasanya dengan bentuk negatif)）～とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu） menekankan bahwa sesuatu tidak selalu berlaku.",
         "nuance": "Mengingatkan bahwa ada pengecualian; tidak membuat generalisasi mutlak.",
@@ -4453,7 +4453,7 @@
         ],
         "mistakes": [
           "Tidak berarti hal tersebut pasti salah; maksudnya hanya “belum tentu”.",
-          "Untuk Kata Sifat-な dan Kata Benda yang memakai bentuk predikat, gunakan だ sebelum とは限らない: 便利（べんり／praktis; memudahkan）だとは限らない、学生（がくせい／pelajar; mahasiswa）だとは限らない。"
+          "Untuk KS-な dan Kata Benda yang memakai bentuk predikat, gunakan だ sebelum とは限らない: 便利（べんり／praktis; memudahkan）だとは限らない、学生（がくせい／pelajar; mahasiswa）だとは限らない。"
         ],
         "examples": [
           {
@@ -4805,7 +4805,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ない／Kata Benda + ない限り — selama tidak ...; kecuali jika ...",
-        "formula": "[Kata Kerja bentuk-ない] + 限り（かぎり／selama atau selama tidak）。<br>[Kata Benda／Kata Sifat-な] + でない限り（でないかぎり／selama bukan）。<br>Bentuk positif: [Kata Kerja bentuk kamus] + 限り（かぎり／selama） = sepanjang kondisi berlaku。",
+        "formula": "[Kata Kerja bentuk-ない] + 限り（かぎり／selama atau selama tidak）。<br>[Kata Benda／KS-な] + でない限り（でないかぎり／selama bukan）。<br>Bentuk positif: [Kata Kerja bentuk kamus] + 限り（かぎり／selama） = sepanjang kondisi berlaku。",
         "meaning": "selama tidak ...; kecuali jika ...; jika ... tidak terjadi, ...",
         "explanation": "Dalam bentuk negatif, pola ini menyatakan bahwa suatu hasil tidak akan berubah kecuali syarat tertentu terpenuhi. Bagian sesudahnya sering menyatakan hal yang tidak mungkin, tidak dapat berubah, atau tidak akan dilakukan. Perlu dibedakan dari bentuk positif ～<ruby>限<rt>かぎ</rt></ruby>り（かぎり／selama atau sejauh） yang berarti “selama/sejauh”.",
         "nuance": "Menetapkan batas atau syarat yang harus dipenuhi agar sesuatu berubah.",
@@ -4822,7 +4822,7 @@
           }
         ],
         "mistakes": [
-          "Kata benda dan kata sifat-な memakai でない限り.",
+          "Kata benda dan KS-な memakai でない限り.",
           "Jangan tertukar dengan bentuk positif ～限り yang berarti “selama/sejauh”."
         ],
         "examples": [
@@ -4974,7 +4974,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + わけではない — bukan berarti ...; tidak selalu ...",
-        "formula": "［Kata Kerja／Kata Sifat-い bentuk biasa］+ わけではない。<br>［Kata Sifat-な］+ なわけではない。<br>［Kata Benda］+ なわけではない／であるわけではない。<br>Bentuk pengantar: ～というわけではない。",
+        "formula": "［Kata Kerja／Kata Sifat-い bentuk biasa］+ わけではない。<br>［KS-な］+ なわけではない。<br>［Kata Benda］+ なわけではない／であるわけではない。<br>Bentuk pengantar: ～というわけではない。",
         "meaning": "bukan berarti ...; tidak selalu ...; bukan berarti bahwa ...",
         "explanation": "～わけではない menyangkal kesimpulan atau anggapan yang mungkin ditarik dari informasi sebelumnya. Pembicara tidak selalu menyangkal seluruh fakta; sering kali ia hanya menjelaskan bahwa kesimpulan tersebut tidak sepenuhnya benar.",
         "nuance": "Lebih halus daripada penolakan langsung. Dapat digunakan untuk membatasi atau memperjelas pernyataan sebelumnya.",
@@ -4992,7 +4992,7 @@
         ],
         "mistakes": [
           "Jangan mengartikan わけではない sebagai 'tidak mungkin'; itu adalah わけがない.",
-          "Perhatikan bentuk な sebelum わけではない untuk kata sifat-な dan kata benda."
+          "Perhatikan bentuk な sebelum わけではない untuk KS-な dan kata benda."
         ],
         "examples": [
           {
@@ -5455,7 +5455,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa + からこそ — justru karena ...",
-        "formula": "[Kata Kerja/Kata Sifat-い bentuk biasa] + からこそ。<br>[Kata Benda/Kata Sifat-な] + だからこそ。",
+        "formula": "[Kata Kerja/Kata Sifat-い bentuk biasa] + からこそ。<br>[Kata Benda/KS-な] + だからこそ。",
         "meaning": "justru karena ...; tepat karena alasan itulah ...",
         "explanation": "からこそ menegaskan bahwa alasan yang disebut sebelumnya merupakan alasan khusus atau sangat penting bagi hasil berikutnya. Pola ini lebih kuat daripada から biasa karena pembicara ingin menonjolkan hubungan sebab tersebut.",
         "nuance": "Menekankan alasan yang dianggap paling menentukan, sering untuk memberi dorongan atau menjelaskan pilihan.",
@@ -5469,7 +5469,7 @@
         ],
         "mistakes": [
           "Jangan gunakan からこそ jika hubungan sebab-akibatnya tidak jelas.",
-          "Untuk kata benda dan kata sifat-な, gunakan だからこそ."
+          "Untuk kata benda dan KS-な, gunakan だからこそ."
         ],
         "examples": [
           {
@@ -5494,7 +5494,7 @@
       {
         "level": "N3",
         "pattern": "Kalimat bentuk biasa／Kata Benda + だけでなく／ばかりでなく — bukan hanya ..., tetapi juga ...",
-        "formula": "<b>Kata Kerja/Kata Sifat-い bentuk biasa:</b> [bentuk biasa] + だけでなく／ばかりでなく。<br><b>Kata Sifat-な:</b> [bentuk な] + だけでなく／ばかりでなく。<br><b>Kata Benda:</b> [Kata Benda] + だけでなく／ばかりでなく。<br>Bagian kedua sering diikuti も atau まで.",
+        "formula": "<b>Kata Kerja/Kata Sifat-い bentuk biasa:</b> [bentuk biasa] + だけでなく／ばかりでなく。<br><b>KS-な:</b> [bentuk な] + だけでなく／ばかりでなく。<br><b>Kata Benda:</b> [Kata Benda] + だけでなく／ばかりでなく。<br>Bagian kedua sering diikuti も atau まで.",
         "meaning": "bukan hanya ... tetapi juga ...; tidak saja ..., bahkan ...",
         "explanation": "Kedua pola mengakui satu fakta atau sifat, lalu menambahkan fakta lain yang juga berlaku. だけでなく bersifat netral dan lebih umum digunakan dalam percakapan maupun tulisan. ばかりでなく memiliki arti yang hampir sama, tetapi sedikit lebih formal dan lebih sering muncul dalam penjelasan tertulis. Bagian kedua biasanya memakai も atau まで.",
         "nuance": "だけでなく adalah pilihan yang paling netral. ばかりでなく memberi kesan sedikit lebih formal; keduanya menambahkan informasi dan tidak selalu menyatakan kejutan.",
@@ -5512,7 +5512,7 @@
         ],
         "mistakes": [
           "Bagian kedua biasanya diikuti も atau まで untuk memperjelas unsur tambahan.",
-          "Untuk kata sifat-な, gunakan な sebelum pola: 静かなだけでなく／静かなばかりでなく.",
+          "Untuk KS-な, gunakan な sebelum pola: 静かなだけでなく／静かなばかりでなく.",
           "Jangan menganggap だけでなく dan ばかりでなく selalu memiliki tingkat formalitas yang sama; ばかりでなく sedikit lebih formal."
         ],
         "examples": [
@@ -6385,7 +6385,7 @@
       {
         "level": "N3",
         "pattern": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い + ながらも — meskipun ...",
-        "formula": "[Kata Kerja bentuk-ます tanpa ます] + ながらも。<br>[Kata Sifat-い] + ながらも。<br>[Kata Benda／Kata Sifat-な] + でありながらも。",
+        "formula": "[Kata Kerja bentuk-ます tanpa ます] + ながらも。<br>[Kata Sifat-い] + ながらも。<br>[Kata Benda／KS-な] + でありながらも。",
         "meaning": "meskipun ...; walaupun ...; kendati ...",
         "explanation": "Pada materi ini, ～ながらも digunakan untuk <b>menghubungkan dua keadaan yang bertentangan</b>: keadaan pertama biasanya membuat tindakan berikutnya terasa tidak mudah dilakukan, tetapi tindakan atau keadaan kedua tetap terjadi. Fokus N3 adalah makna konsesif 'meskipun ...'. Jangan mencampurnya dengan ～ながら (N4) yang menyatakan dua kegiatan dilakukan bersamaan.",
         "nuance": "Menekankan bahwa sesuatu tetap terjadi walaupun ada keadaan yang berlawanan.",
@@ -6670,8 +6670,8 @@
       },
       {
         "level": "N3",
-        "pattern": "Kalimat bentuk biasa／Kata Benda・Kata Sifat-な + としても — sekalipun ...; bahkan seandainya ...",
-        "formula": "<b>Kata Kerja／Kata Sifat-い:</b> [bentuk biasa] + としても。<br><b>Kata Benda／Kata Sifat-な:</b> [bentuk だ] + としても。<br><b>Penekanan:</b> たとえ／仮に + [kalimat] + としても。",
+        "pattern": "Kalimat bentuk biasa／Kata Benda・KS-な + としても — sekalipun ...; bahkan seandainya ...",
+        "formula": "<b>Kata Kerja／Kata Sifat-い:</b> [bentuk biasa] + としても。<br><b>Kata Benda／KS-な:</b> [bentuk だ] + としても。<br><b>Penekanan:</b> たとえ／仮に + [kalimat] + としても。",
         "meaning": "sekalipun ...; bahkan seandainya ...; andaipun ...",
         "explanation": "～としても mengajukan suatu keadaan sebagai asumsi atau kemungkinan, lalu menyatakan bahwa kesimpulan atau tindakan pada bagian berikutnya tetap berlaku. Pola ini menekankan sifat hipotetis: pembicara belum tentu menganggap keadaan pertama benar-benar terjadi, tetapi tetap memikirkan apa yang akan berlaku andaipun hal tersebut terjadi.",
         "nuance": "Lebih menonjolkan 'anggap saja jika...' dibanding ～にしても yang sering menerima keadaan atau alasan yang sudah disebutkan sebagai benar atau cukup mungkin.",
@@ -6692,7 +6692,7 @@
           }
         ],
         "mistakes": [
-          "Gunakan bentuk biasa sebelum としても; untuk kata benda dan kata sifat-な, sertakan だ: 学生だとしても／静かだとしても.",
+          "Gunakan bentuk biasa sebelum としても; untuk kata benda dan KS-な, sertakan だ: 学生だとしても／静かだとしても.",
           "Jangan tertukar dengan として yang berarti 'sebagai' atau 'dalam kapasitas sebagai'.",
           "Gunakan たとえ／仮に bila ingin menegaskan bahwa kondisi pertama hanya berupa asumsi."
         ],
@@ -7810,8 +7810,8 @@
       },
       {
         "level": "N3",
-        "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／Kata Sifat-な atau Kata Benda + で + しょうがない／しかたがない／たまらない — sangat ...; tidak tertahankan",
-        "formula": "<b>Kata Kerja bentuk-て:</b> [Vて] + しょうがない／しかたがない／たまらない。<br><b>Kata Sifat-い:</b> [Aくて] + ...。<br><b>Kata Sifat-な／Kata Benda:</b> [Aで／Nで] + ...。<br>Contoh: 会いたい → 会いたくてしょうがない; 痛い → 痛くてたまらない; 心配だ → 心配でしかたがない。",
+        "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／KS-な atau Kata Benda + で + しょうがない／しかたがない／たまらない — sangat ...; tidak tertahankan",
+        "formula": "<b>Kata Kerja bentuk-て:</b> [Vて] + しょうがない／しかたがない／たまらない。<br><b>Kata Sifat-い:</b> [Aくて] + ...。<br><b>KS-な／Kata Benda:</b> [Aで／Nで] + ...。<br>Contoh: 会いたい → 会いたくてしょうがない; 痛い → 痛くてたまらない; 心配だ → 心配でしかたがない。",
         "meaning": "sangat ...; ... sekali sampai tidak tertahankan; tidak bisa menahan perasaan ...",
         "explanation": "～てしょうがない／～てしかたがない／～てたまらない menyatakan perasaan, keinginan, atau sensasi fisik yang begitu kuat sehingga sulit dikendalikan atau ditahan. Pola ini lazim dipakai dengan kata yang menunjukkan perasaan atau keadaan tubuh, seperti 会いたい、心配だ、眠い、痛い、気になる, dan 楽しみだ. ～しょうがない lebih sering terdengar dalam percakapan, sedangkan ～しかたがない terasa sedikit lebih lengkap/formal; ～たまらない menekankan intensitas yang sangat kuat.",
         "nuance": "Menunjukkan perasaan atau sensasi yang meluap dari dalam diri pembicara. Pola ini tidak menyatakan bahwa suatu tindakan sia-sia; fungsi tersebut dimiliki ～てもしょうがない.",
@@ -7830,7 +7830,7 @@
         "mistakes": [
           "Perhatikan ada atau tidaknya も: 痛くてしょうがない berarti sangat sakit, sedangkan 痛くてもしょうがない berarti tidak ada gunanya meskipun sakit (makna bergantung konteks).",
           "Untuk kata sifat-い, gunakan bentuk くて: 眠い → 眠くてしょうがない.",
-          "Untuk kata sifat-な atau kata benda, gunakan で: 心配だ → 心配でしかたがない.",
+          "Untuk KS-な atau kata benda, gunakan で: 心配だ → 心配でしかたがない.",
           "Pola ini biasanya menyatakan perasaan pembicara sendiri; untuk melaporkan perasaan orang lain, konteks atau bentuk seperti ～ようだ／～らしい dapat diperlukan."
         ],
         "examples": [
@@ -8053,9 +8053,9 @@
       {
         "level": "N3",
         "pattern": "いくら + bentuk ても／でも — sebanyak atau sekeras apa pun ..., tetap ...",
-        "formula": "いくら + [Kata Kerja bentuk-て] + も。<br>いくら + [Kata Sifat-い bentuk-く] + ても。<br>いくら + [Kata Sifat-な／Kata Benda] + でも。<br>Contoh: <ruby>いくら忙しくても<rt>いそがしくても</rt></ruby>（sesibuk apa pun）、<ruby>毎朝<rt>まいあさ</rt></ruby>（setiap pagi）<ruby>朝ごはん<rt>あさごはん</rt></ruby>（sarapan）<ruby>を食べます<rt>たべます</rt></ruby>（makan）。",
+        "formula": "いくら + [Kata Kerja bentuk-て] + も。<br>いくら + [Kata Sifat-い bentuk-く] + ても。<br>いくら + [KS-な／Kata Benda] + でも。<br>Contoh: <ruby>いくら忙しくても<rt>いそがしくても</rt></ruby>（sesibuk apa pun）、<ruby>毎朝<rt>まいあさ</rt></ruby>（setiap pagi）<ruby>朝ごはん<rt>あさごはん</rt></ruby>（sarapan）<ruby>を食べます<rt>たべます</rt></ruby>（makan）。",
         "meaning": "betapapun; seberapa banyak/sekeras apa pun ...",
-        "explanation": "Pola ini menyatakan bahwa hasil atau keputusan tidak berubah meskipun jumlah, frekuensi, tingkat, atau usaha ditingkatkan. Kata kerja memakai bentuk-て + も; kata sifat-い berubah menjadi ～くても; kata sifat-な dan kata benda memakai ～でも.",
+        "explanation": "Pola ini menyatakan bahwa hasil atau keputusan tidak berubah meskipun jumlah, frekuensi, tingkat, atau usaha ditingkatkan. Kata kerja memakai bentuk-て + も; kata sifat-い berubah menjadi ～くても; KS-な dan kata benda memakai ～でも.",
         "nuance": "いくら sering menekankan jumlah atau usaha, sedangkan bagian setelah ても／でも menyatakan hasil yang tetap.",
         "memo": "Kata sifat juga dapat digunakan: いくら<ruby>高くても<rt>たかくても</rt></ruby><ruby>買いません<rt>かいません</rt></ruby>。",
         "register": "Netral.",
@@ -8090,9 +8090,9 @@
       {
         "level": "N3",
         "pattern": "たとえ + bentuk ても／でも — sekalipun ...; walaupun seandainya ...",
-        "formula": "たとえ + [Kata Kerja bentuk-て] + も。<br>たとえ + [Kata Sifat-い bentuk-く] + ても。<br>たとえ + [Kata Sifat-な／Kata Benda] + でも。<br>Contoh: <ruby>たとえ雨<rt>あめ</rt></ruby>（hujan）<ruby>が降っても<rt>ふっても</rt></ruby>（meskipun turun）、<ruby>出かけます<rt>でかけます</rt></ruby>（pergi keluar）。",
+        "formula": "たとえ + [Kata Kerja bentuk-て] + も。<br>たとえ + [Kata Sifat-い bentuk-く] + ても。<br>たとえ + [KS-な／Kata Benda] + でも。<br>Contoh: <ruby>たとえ雨<rt>あめ</rt></ruby>（hujan）<ruby>が降っても<rt>ふっても</rt></ruby>（meskipun turun）、<ruby>出かけます<rt>でかけます</rt></ruby>（pergi keluar）。",
         "meaning": "sekalipun; walaupun seandainya",
-        "explanation": "Pola ini menyatakan bahwa hasil, keputusan, atau sikap tidak berubah meskipun kondisi tertentu terjadi. Kata kerja memakai bentuk-て + も; kata sifat-い memakai ～くても; kata sifat-な dan kata benda memakai ～でも. たとえ menegaskan bahwa kondisi tersebut hanya dianggap sebagai kemungkinan atau keadaan ekstrem.",
+        "explanation": "Pola ini menyatakan bahwa hasil, keputusan, atau sikap tidak berubah meskipun kondisi tertentu terjadi. Kata kerja memakai bentuk-て + も; kata sifat-い memakai ～くても; KS-な dan kata benda memakai ～でも. たとえ menegaskan bahwa kondisi tersebut hanya dianggap sebagai kemungkinan atau keadaan ekstrem.",
         "nuance": "たとえ memberi penekanan pada kondisi hipotetis; kalimat utama menyatakan sikap atau hasil yang tetap.",
         "memo": "Dapat dipakai bersama たとえ～ても atau たとえ～でも.",
         "register": "Netral sampai tulisan.",
@@ -12634,7 +12634,7 @@
           {
             "title": "Menyatakan jumlah waktu yang cukup besar",
             "formula": "相当（そうとう／cukup besar atau cukup banyak）な + 時間（じかん／waktu）。",
-            "explanation": "相当（そうとう／cukup besar atau cukup banyak） merupakan kata sifat-な. Saat menerangkan kata benda, tambahkan な sebelum kata benda: 相当な時間（そうとうなじかん／waktu yang cukup lama atau banyak）。",
+            "explanation": "相当（そうとう／cukup besar atau cukup banyak） merupakan KS-な. Saat menerangkan kata benda, tambahkan な sebelum kata benda: 相当な時間（そうとうなじかん／waktu yang cukup lama atau banyak）。",
             "sourcePhrase": "相当な時間"
           }
         ]
@@ -13791,7 +13791,7 @@
       },
       {
         "title": "Jumlah, ukuran, dan perbandingan",
-        "explanation": "幅（はば／lebar; luas bentang） menunjukkan ukuran dari satu sisi ke sisi lain. 莫大（ばくだい／sangat besar; luar biasa banyak） merupakan kata sifat-な untuk jumlah, biaya, atau skala yang sangat besar. 平均する（へいきんする／merata-ratakan; menghitung rata-rata） berarti menghitung nilai rata-rata dari sejumlah data.",
+        "explanation": "幅（はば／lebar; luas bentang） menunjukkan ukuran dari satu sisi ke sisi lain. 莫大（ばくだい／sangat besar; luar biasa banyak） merupakan KS-な untuk jumlah, biaya, atau skala yang sangat besar. 平均する（へいきんする／merata-ratakan; menghitung rata-rata） berarti menghitung nilai rata-rata dari sejumlah data.",
         "focusWords": [
           "幅",
           "莫大",
@@ -13848,7 +13848,7 @@
         "usageNotes": [
           {
             "title": "莫大",
-            "text": "莫大（ばくだい） adalah kata sifat-な yang menekankan jumlah atau skala yang sangat besar, misalnya 莫大な費用（ばくだいなひよう／biaya yang sangat besar）."
+            "text": "莫大（ばくだい） adalah KS-な yang menekankan jumlah atau skala yang sangat besar, misalnya 莫大な費用（ばくだいなひよう／biaya yang sangat besar）."
           },
           {
             "title": "平均する",
@@ -13931,7 +13931,7 @@
           {
             "title": "Menyatakan situasi yang penting",
             "formula": "大切（たいせつ／penting）な + 場面（ばめん／situasi atau adegan）。",
-            "explanation": "大切（たいせつ／penting） adalah kata sifat-な. Saat menerangkan kata benda, tambahkan な: 大切な場面（たいせつなばめん／situasi atau adegan yang penting）。",
+            "explanation": "大切（たいせつ／penting） adalah KS-な. Saat menerangkan kata benda, tambahkan な: 大切な場面（たいせつなばめん／situasi atau adegan yang penting）。",
             "sourcePhrase": "大切な場面"
           }
         ]
@@ -14752,7 +14752,7 @@
           {
             "title": "Menyatakan alam yang melimpah",
             "formula": "[Topik] は + 自然（しぜん／alam）が + 豊か（ゆたか／melimpah atau kaya）だ。",
-            "explanation": "は memperkenalkan topik. が menandai hal yang memiliki sifat tersebut. 豊か adalah kata sifat-な; saat menjadi predikat, bentuknya diikuti だ.",
+            "explanation": "は memperkenalkan topik. が menandai hal yang memiliki sifat tersebut. 豊か adalah KS-な; saat menjadi predikat, bentuknya diikuti だ.",
             "sourcePhrase": "自然が豊か"
           }
         ]
@@ -15463,7 +15463,7 @@
           },
           {
             "title": "Menyatakan 'sekalipun ...', dengan pola たとえ〜ても",
-            "formula": "たとえ + [Kata kerja bentuk-て] も / [Kata sifat-い tanpa い] くても / [Kata sifat-な + でも]、+ [Hasil yang tetap berlaku]。",
+            "formula": "たとえ + [Kata kerja bentuk-て] も / [Kata sifat-い tanpa い] くても / [KS-な + でも]、+ [Hasil yang tetap berlaku]。",
             "explanation": "たとえ memperkenalkan kondisi andaian. Bentuk ても menunjukkan bahwa hasil pada bagian utama tetap berlaku meskipun kondisi tersebut terjadi. Contoh: たとえ難しくても、続けます（たとえむずかしくても、つづけます／sekalipun sulit, saya akan terus melanjutkan）.",
             "sourcePhrase": "たとえ難しくても"
           }
@@ -19127,7 +19127,7 @@
           {
             "title": "Menyatakan komunikasi menjadi tidak stabil",
             "formula": "通信（つうしん／komunikasi）が + 不安定（ふあんてい／tidak stabil）に + なる（menjadi）。",
-            "explanation": "が menandai komunikasi yang mengalami perubahan. 不安定（ふあんてい／tidak stabil） adalah kata sifat-な; sebelum なる digunakan bentuk 不安定に（ふあんていに／menjadi tidak stabil）. Pola [Kata Benda] が + [Kata Sifat-な] に + なる menyatakan perubahan keadaan.",
+            "explanation": "が menandai komunikasi yang mengalami perubahan. 不安定（ふあんてい／tidak stabil） adalah KS-な; sebelum なる digunakan bentuk 不安定に（ふあんていに／menjadi tidak stabil）. Pola [Kata Benda] が + [KS-な] に + なる menyatakan perubahan keadaan.",
             "sourcePhrase": "通信が不安定になる"
           }
         ]
@@ -20748,7 +20748,7 @@
           {
             "title": "Menyatakan perikanan berkembang pesat",
             "formula": "漁業（ぎょぎょう／perikanan）が + 盛ん（さかん／aktif atau berkembang pesat）だ。",
-            "explanation": "が menandai bidang yang memiliki keadaan tersebut. 盛ん adalah kata sifat-な; dalam pola ini digunakan sebagai predikat dengan だ.",
+            "explanation": "が menandai bidang yang memiliki keadaan tersebut. 盛ん adalah KS-な; dalam pola ini digunakan sebagai predikat dengan だ.",
             "sourcePhrase": "漁業が盛んだ"
           },
           {

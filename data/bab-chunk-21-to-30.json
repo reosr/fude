@@ -3,13 +3,13 @@
     "bab": 21,
     "level": "N5",
     "title": "Pendapat, Dugaan, dan Kutipan",
-    "tips": "<b>Urutan inti pelajaran:</b><br>1) 普通形 + と思います untuk dugaan; 2) 普通形 + と思います untuk pendapat; 3) 「kalimat」／普通形 + と言います untuk mengutip ucapan; 4) 普通形 + でしょう？ untuk meminta persetujuan.<br><br><b>Perhatikan bentuk sebelum と:</b> kata kerja dan い-adjektiva memakai bentuk biasa; な-adjektiva dan kata benda memakai だ sebelum と思います／と言います. Namun sebelum でしょう？, だ tidak dipakai: 便利でしょう？／休みでしょう？.<br><br><b>Catatan penempatan:</b> かもしれません bukan pola inti Bab 21; pola kemungkinan ini diperkenalkan pada Bab 32. Karena itu tidak dicampur ke urutan utama Bab 21.",
+    "tips": "<b>Urutan inti pelajaran:</b><br>1) 普通形 + と思います untuk dugaan; 2) 普通形 + と思います untuk pendapat; 3) 「kalimat」／普通形 + と言います untuk mengutip ucapan; 4) 普通形 + でしょう？ untuk meminta persetujuan.<br><br><b>Perhatikan bentuk sebelum と:</b> kata kerja dan KS-い memakai bentuk biasa; KS-な dan kata benda memakai だ sebelum と思います／と言います. Namun sebelum でしょう？, だ tidak dipakai: 便利でしょう？／休みでしょう？.<br><br><b>Catatan penempatan:</b> かもしれません bukan pola inti Bab 21; pola kemungkinan ini diperkenalkan pada Bab 32. Karena itu tidak dicampur ke urutan utama Bab 21.",
     "grammar": [
       {
         "pattern": "〈普通形〉と 思います（dugaan／perkiraan） — Saya pikir/sepertinya ..., menurut perkiraan saya ...",
-        "formula": "Kalimat bentuk biasa + と + 思います。<br><br>• Kata kerja: 行く／行かない／行った／行かなかった + と思います。<br>• い-adjektiva: 高い／高くない／高かった／高くなかった + と思います。<br>• な-adjektiva: 便利<strong>だ</strong>／便利<strong>じゃない</strong>／便利<strong>だった</strong>／便利<strong>じゃなかった</strong> + と思います。<br>• Kata benda: 学生<strong>だ</strong>／学生<strong>じゃない</strong>／学生<strong>だった</strong>／学生<strong>じゃなかった</strong> + と思います。<br>Bentuk sopan di akhir tetap 思います; bagian sebelum と harus bentuk biasa.",
+        "formula": "Kalimat bentuk biasa + と + 思います。<br><br>• Kata kerja: 行く／行かない／行った／行かなかった + と思います。<br>• KS-い: 高い／高くない／高かった／高くなかった + と思います。<br>• KS-な: 便利<strong>だ</strong>／便利<strong>じゃない</strong>／便利<strong>だった</strong>／便利<strong>じゃなかった</strong> + と思います。<br>• Kata benda: 学生<strong>だ</strong>／学生<strong>じゃない</strong>／学生<strong>だった</strong>／学生<strong>じゃなかった</strong> + と思います。<br>Bentuk sopan di akhir tetap 思います; bagian sebelum と harus bentuk biasa.",
         "meaning": "Saya pikir/sepertinya ..., menurut perkiraan saya ...",
-        "explanation": "<b>Fungsi:</b> menyampaikan perkiraan ketika pembicara belum mengetahui fakta dengan pasti. Isi perkiraan diletakkan sebelum と, lalu 思います menjadi kata kerja utama yang menyatakan “saya pikir”.<br><br><b>Cara menyusun:</b><br>1. Tentukan informasi yang ingin diperkirakan.<br>2. Ubah informasi itu ke bentuk biasa (普通形).<br>3. Tambahkan と 思います.<br><br><b>Bedakan:</b> 雨が降ると思います = saya memperkirakan hujan akan turun. Ini bukan fakta yang dipastikan. Untuk kata benda dan な-adjektiva, だ tetap diperlukan sebelum と: 休みだと思います、便利だと思います. Jangan menulis *休みですと思います atau *便利ですと思います.",
+        "explanation": "<b>Fungsi:</b> menyampaikan perkiraan ketika pembicara belum mengetahui fakta dengan pasti. Isi perkiraan diletakkan sebelum と, lalu 思います menjadi kata kerja utama yang menyatakan “saya pikir”.<br><br><b>Cara menyusun:</b><br>1. Tentukan informasi yang ingin diperkirakan.<br>2. Ubah informasi itu ke bentuk biasa (普通形).<br>3. Tambahkan と 思います.<br><br><b>Bedakan:</b> 雨が降ると思います = saya memperkirakan hujan akan turun. Ini bukan fakta yang dipastikan. Untuk kata benda dan KS-な, だ tetap diperlukan sebelum と: 休みだと思います、便利だと思います. Jangan menulis *休みですと思います atau *便利ですと思います.",
         "examples": [
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>ると <ruby>思<rt>おも</rt></ruby>います。",
@@ -21,19 +21,19 @@
           },
           {
             "kanji": "この <ruby>料理<rt>りょうり</rt></ruby>は おいしいと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Saya pikir masakan ini enak. (い-adjektiva)"
+            "id": "Saya pikir masakan ini enak. (KS-い)"
           },
           {
             "kanji": "この <ruby>問題<rt>もんだい</rt></ruby>は <ruby>難<rt>むずか</rt></ruby>しくないと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Saya rasa soal ini tidak sulit. (い-adjektiva negatif)"
+            "id": "Saya rasa soal ini tidak sulit. (KS-い negatif)"
           },
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>元気<rt>げんき</rt></ruby>だと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Saya pikir Tanaka sehat/bersemangat. (な-adjektiva + だ)"
+            "id": "Saya pikir Tanaka sehat/bersemangat. (KS-な + だ)"
           },
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かじゃないと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Saya rasa kota ini tidak tenang. (な-adjektiva negatif)"
+            "id": "Saya rasa kota ini tidak tenang. (KS-な negatif)"
           },
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みだと <ruby>思<rt>おも</rt></ruby>います。",
@@ -53,19 +53,19 @@
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>暑<rt>あつ</rt></ruby>かったと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Saya pikir kemarin panas. (い-adjektiva lampau)"
+            "id": "Saya pikir kemarin panas. (KS-い lampau)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>寒<rt>さむ</rt></ruby>くなかったと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Saya rasa kemarin tidak dingin. (い-adjektiva negatif lampau)"
+            "id": "Saya rasa kemarin tidak dingin. (KS-い negatif lampau)"
           },
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>昔<rt>むかし</rt></ruby>、<ruby>静<rt>しず</rt></ruby>かだったと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Saya pikir dahulu kota ini tenang. (な-adjektiva lampau)"
+            "id": "Saya pikir dahulu kota ini tenang. (KS-な lampau)"
           },
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>昔<rt>むかし</rt></ruby>、<ruby>便利<rt>べんり</rt></ruby>じゃなかったと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Saya rasa dahulu kota ini tidak praktis/nyaman. (な-adjektiva negatif lampau)"
+            "id": "Saya rasa dahulu kota ini tidak praktis/nyaman. (KS-な negatif lampau)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みだったと <ruby>思<rt>おも</rt></ruby>います。",
@@ -89,7 +89,7 @@
           },
           {
             "kanji": "<ruby>便利<rt>べんり</rt></ruby>だと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Saya pikir (itu) praktis. (jawaban dengan な-adjektiva)"
+            "id": "Saya pikir (itu) praktis. (jawaban dengan KS-な)"
           },
           {
             "kanji": "この <ruby>映画<rt>えいが</rt></ruby>は おもしろいと <ruby>思<rt>おも</rt></ruby>います。",
@@ -133,11 +133,11 @@
           },
           {
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は この <ruby>漢字<rt>かんじ</rt></ruby>は <ruby>難<rt>むずか</rt></ruby>しいと <ruby>言<rt>い</rt></ruby>いました。",
-            "id": "Guru berkata bahwa kanji ini sulit. (い-adjektiva)"
+            "id": "Guru berkata bahwa kanji ini sulit. (KS-い)"
           },
           {
             "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>父<rt>ちち</rt></ruby>が <ruby>元気<rt>げんき</rt></ruby>だと <ruby>言<rt>い</rt></ruby>いました。",
-            "id": "Ibu berkata bahwa ayah sehat. (な-adjektiva + だ)"
+            "id": "Ibu berkata bahwa ayah sehat. (KS-な + だ)"
           },
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>明日<rt>あした</rt></ruby>が <ruby>休<rt>やす</rt></ruby>みだと <ruby>言<rt>い</rt></ruby>いました。",
@@ -155,9 +155,9 @@
       },
       {
         "pattern": "〈普通形〉でしょう？（meminta persetujuan） — ..., bukan? / ..., kan?",
-        "formula": "Kata kerja bentuk biasa + でしょう？<br>い-adjektiva bentuk biasa + でしょう？<br>な-adjektiva + でしょう？（tanpa だ）<br>Kata benda + でしょう？（tanpa だ）<br>Biasanya diucapkan dengan intonasi naik di akhir.<br><br>Contoh bentuk lampau yang juga dapat dipakai: Vた／Vなかった + でしょう？; い-adj かった／くなかった + でしょう？; な-adj／N だった／じゃなかった + でしょう？.",
+        "formula": "Kata kerja bentuk biasa + でしょう？<br>KS-い bentuk biasa + でしょう？<br>KS-な + でしょう？（tanpa だ）<br>Kata benda + でしょう？（tanpa だ）<br>Biasanya diucapkan dengan intonasi naik di akhir.<br><br>Contoh bentuk lampau yang juga dapat dipakai: Vた／Vなかった + でしょう？; KS-い かった／くなかった + でしょう？; KS-な／N だった／じゃなかった + でしょう？.",
         "meaning": "..., bukan? / ..., kan?",
-        "explanation": "Pola ini digunakan ketika pembicara memperkirakan lawan bicara akan setuju atau mengonfirmasi sesuatu yang dianggap sama-sama diketahui. Ini bukan でしょう yang digunakan untuk menyatakan dugaan cuaca/ramalan secara netral di pelajaran lain.<br><br>Perhatikan bentuk sambungannya: い-adjektiva tetap memakai い (おいしいでしょう？); な-adjektiva langsung diikuti でしょう (便利でしょう？), bukan 便利だでしょう; kata benda juga langsung diikuti でしょう (休みでしょう？).",
+        "explanation": "Pola ini digunakan ketika pembicara memperkirakan lawan bicara akan setuju atau mengonfirmasi sesuatu yang dianggap sama-sama diketahui. Ini bukan でしょう yang digunakan untuk menyatakan dugaan cuaca/ramalan secara netral di pelajaran lain.<br><br>Perhatikan bentuk sambungannya: KS-い tetap memakai い (おいしいでしょう？); KS-な langsung diikuti でしょう (便利でしょう？), bukan 便利だでしょう; kata benda juga langsung diikuti でしょう (休みでしょう？).",
         "examples": [
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みでしょう？",
@@ -165,11 +165,11 @@
           },
           {
             "kanji": "この <ruby>料理<rt>りょうり</rt></ruby>は おいしいでしょう？",
-            "id": "Masakan ini enak, kan? (い-adjektiva)"
+            "id": "Masakan ini enak, kan? (KS-い)"
           },
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かでしょう？",
-            "id": "Kota ini tenang, kan? (な-adjektiva)"
+            "id": "Kota ini tenang, kan? (KS-な)"
           },
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>来<rt>く</rt></ruby>るでしょう？",
@@ -185,7 +185,7 @@
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>寒<rt>さむ</rt></ruby>かったでしょう？",
-            "id": "Kemarin dingin, kan? (い-adjektiva lampau)"
+            "id": "Kemarin dingin, kan? (KS-い lampau)"
           },
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>来<rt>こ</rt></ruby>なかったでしょう？",
@@ -197,7 +197,7 @@
           },
           {
             "kanji": "あの <ruby>店<rt>みせ</rt></ruby>は <ruby>便利<rt>べんり</rt></ruby>じゃなかったでしょう？",
-            "id": "Toko itu dulu tidak praktis, kan? (な-adjektiva negatif lampau)"
+            "id": "Toko itu dulu tidak praktis, kan? (KS-な negatif lampau)"
           }
         ]
       },
@@ -227,7 +227,7 @@
       },
       {
         "pattern": "【Ulasan pelajaran sebelumnya】N1 は N2 が Adj／V — Untuk N1, bagian N2 bersifat ... / Untuk N1, N2 ...",
-        "formula": "Topik + は + bagian／hal yang dijelaskan + が + adjektiva／kata kerja。<br>は menandai topik keseluruhan; が menandai bagian atau hal yang diberi keterangan.",
+        "formula": "Topik + は + bagian／hal yang dijelaskan + が + kata sifat／kata kerja。<br>は menandai topik keseluruhan; が menandai bagian atau hal yang diberi keterangan.",
         "meaning": "Untuk N1, bagian N2 bersifat ... / Untuk N1, N2 ...",
         "explanation": "Pola ini sudah diperkenalkan pada pelajaran sebelumnya dan ditampilkan di sini hanya sebagai ulasan karena ada di JSON awal. Ini bukan pola inti Bab 21. Gunakan untuk menjelaskan ciri bagian tubuh, karakteristik, atau keadaan yang dimiliki suatu topik.",
         "examples": [
@@ -665,13 +665,13 @@
     "bab": 22,
     "level": "N5",
     "title": "Klausa Penerang Kata Benda",
-    "tips": "Klausa penerang diletakkan tepat di depan kata benda yang diterangkan, tanpa kata penghubung seperti “yang”. Kata kerja/adjektiva pada klausa memakai bentuk biasa meskipun kalimat utama memakai です／ます. Subjek di dalam klausa penerang biasanya ditandai が, bukan は. Pastikan kata benda inti (orang/benda/tempat) berada setelah klausa.",
+    "tips": "Klausa penerang diletakkan tepat di depan kata benda yang diterangkan, tanpa kata penghubung seperti “yang”. Kata kerja/kata sifat pada klausa memakai bentuk biasa meskipun kalimat utama memakai です／ます. Subjek di dalam klausa penerang biasanya ditandai が, bukan は. Pastikan kata benda inti (orang/benda/tempat) berada setelah klausa.",
     "grammar": [
       {
         "pattern": "～は［文（普通形）+ N］です — N adalah ... yang ...",
-        "formula": "Topik + は + [klausa bentuk biasa + kata benda inti] + です。<br><br>Klausa penerang: <br>• Kata kerja: 買う／買った／買わない／買わなかった + N。<br>• い-adjektiva: 高い／高くない／高かった／高くなかった + N。<br>• な-adjektiva: 静かな／静かじゃない／静かだった／静かじゃなかった + N。<br>• Kata benda: 学生の／学生じゃない／学生だった／学生じゃなかった + N。<br>Klausa penerang ditempelkan langsung di depan N; tidak memakai の atau こと setelah seluruh klausa.",
+        "formula": "Topik + は + [klausa bentuk biasa + kata benda inti] + です。<br><br>Klausa penerang: <br>• Kata kerja: 買う／買った／買わない／買わなかった + N。<br>• KS-い: 高い／高くない／高かった／高くなかった + N。<br>• KS-な: 静かな／静かじゃない／静かだった／静かじゃなかった + N。<br>• Kata benda: 学生の／学生じゃない／学生だった／学生じゃなかった + N。<br>Klausa penerang ditempelkan langsung di depan N; tidak memakai の atau こと setelah seluruh klausa.",
         "meaning": "N adalah ... yang ...",
-        "explanation": "Pola ini memakai klausa penerang sebagai pelengkap atau identitas topik. Kata benda yang diterangkan berada tepat sesudah klausa, kemudian seluruh frasa menjadi informasi tentang topik kalimat utama. Kalimat utama tetap boleh menggunakan です／ます, tetapi klausa penerangnya tetap bentuk biasa.<br><br>Bila subjek klausa penerang adalah orang/benda yang melakukan tindakan, gunakan が di dalam klausa. は di luar klausa menandai topik keseluruhan.<br><br><b>Catatan bentuk:</b> bentuk kata kerja/adjektiva di dalam klausa mengikuti kala dan polaritas. Untuk kata benda positif nonlampau, hubungan “N yang merupakan ...” dapat memakai の (misalnya 日本人の友達). Klausa penerang tidak memakai です／ます walaupun kalimat utama sopan.",
+        "explanation": "Pola ini memakai klausa penerang sebagai pelengkap atau identitas topik. Kata benda yang diterangkan berada tepat sesudah klausa, kemudian seluruh frasa menjadi informasi tentang topik kalimat utama. Kalimat utama tetap boleh menggunakan です／ます, tetapi klausa penerangnya tetap bentuk biasa.<br><br>Bila subjek klausa penerang adalah orang/benda yang melakukan tindakan, gunakan が di dalam klausa. は di luar klausa menandai topik keseluruhan.<br><br><b>Catatan bentuk:</b> bentuk kata kerja/kata sifat di dalam klausa mengikuti kala dan polaritas. Untuk kata benda positif nonlampau, hubungan “N yang merupakan ...” dapat memakai の (misalnya 日本人の友達). Klausa penerang tidak memakai です／ます walaupun kalimat utama sopan.",
         "examples": [
           {
             "kanji": "わたしが <ruby>住<rt>す</rt></ruby>んでいる <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かです。",
@@ -711,27 +711,27 @@
           },
           {
             "kanji": "<ruby>面白<rt>おもしろ</rt></ruby>かった <ruby>映画<rt>えいが</rt></ruby>を もう <ruby>一度<rt>いちど</rt></ruby> <ruby>見<rt>み</rt></ruby>たいです。",
-            "id": "Saya ingin menonton sekali lagi film yang dahulu menarik. (い-adjektiva lampau)"
+            "id": "Saya ingin menonton sekali lagi film yang dahulu menarik. (KS-い lampau)"
           },
           {
             "kanji": "<ruby>高<rt>たか</rt></ruby>くなかった <ruby>服<rt>ふく</rt></ruby>を <ruby>買<rt>か</rt></ruby>いました。",
-            "id": "Saya membeli pakaian yang tidak mahal. (い-adjektiva negatif lampau)"
+            "id": "Saya membeli pakaian yang tidak mahal. (KS-い negatif lampau)"
           },
           {
             "kanji": "<ruby>静<rt>しず</rt></ruby>かな <ruby>町<rt>まち</rt></ruby>に <ruby>住<rt>す</rt></ruby>みたいです。",
-            "id": "Saya ingin tinggal di kota yang tenang. (な-adjektiva positif)"
+            "id": "Saya ingin tinggal di kota yang tenang. (KS-な positif)"
           },
           {
             "kanji": "<ruby>便利<rt>べんり</rt></ruby>じゃない <ruby>店<rt>みせ</rt></ruby>では <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>しません。",
-            "id": "Saya tidak berbelanja di toko yang tidak praktis. (な-adjektiva negatif)"
+            "id": "Saya tidak berbelanja di toko yang tidak praktis. (KS-な negatif)"
           },
           {
             "kanji": "<ruby>昔<rt>むかし</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かだった <ruby>町<rt>まち</rt></ruby>に <ruby>新<rt>あたら</rt></ruby>しい <ruby>駅<rt>えき</rt></ruby>が できました。",
-            "id": "Stasiun baru dibangun di kota yang dahulu tenang. (な-adjektiva lampau)"
+            "id": "Stasiun baru dibangun di kota yang dahulu tenang. (KS-な lampau)"
           },
           {
             "kanji": "<ruby>昔<rt>むかし</rt></ruby>は <ruby>便利<rt>べんり</rt></ruby>じゃなかった <ruby>場所<rt>ばしょ</rt></ruby>に <ruby>大<rt>おお</rt></ruby>きな <ruby>病院<rt>びょういん</rt></ruby>が できました。",
-            "id": "Rumah sakit besar dibangun di tempat yang dahulu tidak praktis. (な-adjektiva negatif lampau)"
+            "id": "Rumah sakit besar dibangun di tempat yang dahulu tidak praktis. (KS-な negatif lampau)"
           },
           {
             "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>の <ruby>先生<rt>せんせい</rt></ruby>は とても <ruby>親切<rt>しんせつ</rt></ruby>です。",
@@ -801,9 +801,9 @@
       },
       {
         "pattern": "【Pola inti】［文（普通形）+ N］が Aです／Vます — N yang ... bersifat ... / N yang ... melakukan ...",
-        "formula": "[Klausa penerang + kata benda] + が + adjektiva／kata kerja。<br>が menandai kata benda inti sebagai subjek atau fokus informasi.",
+        "formula": "[Klausa penerang + kata benda] + が + kata sifat／kata kerja。<br>が menandai kata benda inti sebagai subjek atau fokus informasi.",
         "meaning": "N yang ... bersifat ... / N yang ... melakukan ...",
-        "explanation": "Frasa yang sudah diperluas oleh klausa penerang dapat menjadi subjek kalimat. が menandai frasa tersebut sebagai informasi yang dijelaskan atau ditemukan. Adjektiva/kata kerja utama mengikuti bentuk kalimat utama.",
+        "explanation": "Frasa yang sudah diperluas oleh klausa penerang dapat menjadi subjek kalimat. が menandai frasa tersebut sebagai informasi yang dijelaskan atau ditemukan. kata sifat/kata kerja utama mengikuti bentuk kalimat utama.",
         "examples": [
           {
             "kanji": "わたしが <ruby>住<rt>す</rt></ruby>んでいる <ruby>町<rt>まち</rt></ruby>が <ruby>好<rt>す</rt></ruby>きです。",
@@ -1262,10 +1262,10 @@
         ]
       },
       {
-        "pattern": "N のとき／な-adj なとき／い-adj とき — Ketika N / ketika berada dalam keadaan ...",
-        "formula": "Kata benda + のとき。<br>な-adjektiva + なとき。<br>い-adjektiva + とき。<br>Bentuk lampau: N／な-adj + だったとき; い-adj + かったとき.",
+        "pattern": "N のとき／KS-な なとき／KS-い とき — Ketika N / ketika berada dalam keadaan ...",
+        "formula": "Kata benda + のとき。<br>KS-な + なとき。<br>KS-い + とき。<br>Bentuk lampau: N／KS-な + だったとき; KS-い + かったとき.",
         "meaning": "Ketika N / ketika berada dalam keadaan ...",
-        "explanation": "Selain kata kerja, kata benda dan adjektiva juga bisa menerangkan とき. Kata benda memakai の; な-adjektiva memakai な; い-adjektiva langsung diikuti とき. Jika membicarakan keadaan masa lampau, gunakan bentuk lampau sebelum とき.",
+        "explanation": "Selain kata kerja, kata benda dan kata sifat juga bisa menerangkan とき. Kata benda memakai の; KS-な memakai な; KS-い langsung diikuti とき. Jika membicarakan keadaan masa lampau, gunakan bentuk lampau sebelum とき.",
         "examples": [
           {
             "kanji": "<ruby>子供<rt>こども</rt></ruby>のとき、よく <ruby>川<rt>かわ</rt></ruby>で <ruby>泳<rt>およ</rt></ruby>ぎました。",
@@ -2018,26 +2018,26 @@
         ]
       },
       {
-        "pattern": "い-adj／な-adj／N + たら — Kalau ... (sifat atau keadaan)",
-        "formula": "い-adjektiva: hilangkan い + かったら（安い → 安かったら）。<br>な-adjektiva: + だったら（静か → 静かだったら）。<br>Kata benda: + だったら（雨 → 雨だったら）。<br>Bentuk negatif: くなかったら／じゃなかったら.",
+        "pattern": "KS-い／KS-な／N + たら — Kalau ... (sifat atau keadaan)",
+        "formula": "KS-い: hilangkan い + かったら（安い → 安かったら）。<br>KS-な: + だったら（静か → 静かだったら）。<br>Kata benda: + だったら（雨 → 雨だったら）。<br>Bentuk negatif: くなかったら／じゃなかったら.",
         "meaning": "Kalau ... (sifat atau keadaan)",
-        "explanation": "Untuk membentuk たら pada adjektiva dan kata benda, gunakan bentuk lampau biasa lalu tambahkan ら. Pada い-adjektiva, い berubah menjadi かった; pada な-adjektiva dan kata benda, gunakan だった. Bentuk negatifnya masing-masing くなかったら dan じゃなかったら.",
+        "explanation": "Untuk membentuk たら pada kata sifat dan kata benda, gunakan bentuk lampau biasa lalu tambahkan ら. Pada KS-い, い berubah menjadi かった; pada KS-な dan kata benda, gunakan だった. Bentuk negatifnya masing-masing くなかったら dan じゃなかったら.",
         "examples": [
           {
             "kanji": "<ruby>安<rt>やす</rt></ruby>かったら、これを <ruby>買<rt>か</rt></ruby>います。",
-            "id": "Kalau murah, saya akan membeli ini. (い-adjektiva)"
+            "id": "Kalau murah, saya akan membeli ini. (KS-い)"
           },
           {
             "kanji": "<ruby>高<rt>たか</rt></ruby>くなかったら、<ruby>買<rt>か</rt></ruby>いたいです。",
-            "id": "Kalau tidak mahal, saya ingin membelinya. (negatif い-adjektiva)"
+            "id": "Kalau tidak mahal, saya ingin membelinya. (negatif KS-い)"
           },
           {
             "kanji": "<ruby>静<rt>しず</rt></ruby>かだったら、ここに <ruby>住<rt>す</rt></ruby>みたいです。",
-            "id": "Kalau tenang, saya ingin tinggal di sini. (な-adjektiva)"
+            "id": "Kalau tenang, saya ingin tinggal di sini. (KS-な)"
           },
           {
             "kanji": "<ruby>便利<rt>べんり</rt></ruby>じゃなかったら、<ruby>使<rt>つか</rt></ruby>いません。",
-            "id": "Kalau tidak praktis, saya tidak akan menggunakannya. (negatif な-adjektiva)"
+            "id": "Kalau tidak praktis, saya tidak akan menggunakannya. (negatif KS-な)"
           },
           {
             "kanji": "<ruby>雨<rt>あめ</rt></ruby>だったら、<ruby>家<rt>いえ</rt></ruby>に います。",
@@ -2053,7 +2053,7 @@
         "pattern": "【Ungkapan pendukung】もし + たら（menekankan pengandaian） — Seandainya / kalau misalnya ...",
         "formula": "もし + [kata kerja bentuk た + ら]、+ klausa utama。<br>もし bersifat opsional; たら tetap menjadi penanda syarat.",
         "meaning": "Seandainya / kalau misalnya ...",
-        "explanation": "もし diletakkan di awal kondisi untuk menekankan bahwa pembicara sedang membayangkan suatu keadaan yang belum tentu terjadi. もし tidak mengubah aturan konjugasi: kata kerja, adjektiva, atau kata benda tetap harus dibentuk menjadi たら sesuai golongannya. Ini merupakan penekanan tambahan pada pola たら, bukan pola inti baru yang terpisah.",
+        "explanation": "もし diletakkan di awal kondisi untuk menekankan bahwa pembicara sedang membayangkan suatu keadaan yang belum tentu terjadi. もし tidak mengubah aturan konjugasi: kata kerja, kata sifat, atau kata benda tetap harus dibentuk menjadi たら sesuai golongannya. Ini merupakan penekanan tambahan pada pola たら, bukan pola inti baru yang terpisah.",
         "examples": [
           {
             "kanji": "もし <ruby>時間<rt>じかん</rt></ruby>が あったら、<ruby>旅行<rt>りょこう</rt></ruby>したいです。",
@@ -2102,26 +2102,26 @@
         ]
       },
       {
-        "pattern": "い-adj／な-adj／N + ても — Walaupun ... (sifat atau keadaan)",
-        "formula": "い-adjektiva: hilangkan い + くても（高い → 高くても）。<br>な-adjektiva: + でも（静か → 静かでも）。<br>Kata benda: + でも（雨 → 雨でも）。<br>Negatif: くなくても／じゃなくても.",
+        "pattern": "KS-い／KS-な／N + ても — Walaupun ... (sifat atau keadaan)",
+        "formula": "KS-い: hilangkan い + くても（高い → 高くても）。<br>KS-な: + でも（静か → 静かでも）。<br>Kata benda: + でも（雨 → 雨でも）。<br>Negatif: くなくても／じゃなくても.",
         "meaning": "Walaupun ... (sifat atau keadaan)",
-        "explanation": "Bentuk ても untuk sifat dan kata benda berbeda dari kata kerja. い-adjektiva menjadi くても; な-adjektiva dan kata benda memakai でも. Untuk makna “meskipun tidak ...”, gunakan くなくても atau じゃなくても.",
+        "explanation": "Bentuk ても untuk sifat dan kata benda berbeda dari kata kerja. KS-い menjadi くても; KS-な dan kata benda memakai でも. Untuk makna “meskipun tidak ...”, gunakan くなくても atau じゃなくても.",
         "examples": [
           {
             "kanji": "<ruby>高<rt>たか</rt></ruby>くても、<ruby>買<rt>か</rt></ruby>います。",
-            "id": "Meskipun mahal, saya akan membelinya. (い-adjektiva)"
+            "id": "Meskipun mahal, saya akan membelinya. (KS-い)"
           },
           {
             "kanji": "<ruby>安<rt>やす</rt></ruby>くなくても、<ruby>必要<rt>ひつよう</rt></ruby>なら <ruby>買<rt>か</rt></ruby>います。",
-            "id": "Walaupun tidak murah, kalau perlu saya akan membelinya. (negatif い-adjektiva)"
+            "id": "Walaupun tidak murah, kalau perlu saya akan membelinya. (negatif KS-い)"
           },
           {
             "kanji": "<ruby>便利<rt>べんり</rt></ruby>でも、<ruby>使<rt>つか</rt></ruby>いません。",
-            "id": "Walaupun praktis, saya tidak menggunakannya. (な-adjektiva)"
+            "id": "Walaupun praktis, saya tidak menggunakannya. (KS-な)"
           },
           {
             "kanji": "<ruby>静<rt>しず</rt></ruby>かじゃなくても、ここで <ruby>勉強<rt>べんきょう</rt></ruby>できます。",
-            "id": "Meskipun tidak tenang, saya bisa belajar di sini. (negatif な-adjektiva)"
+            "id": "Meskipun tidak tenang, saya bisa belajar di sini. (negatif KS-な)"
           },
           {
             "kanji": "<ruby>雨<rt>あめ</rt></ruby>でも、<ruby>出<rt>で</rt></ruby>かけます。",
@@ -2389,17 +2389,17 @@
     "bab": 26,
     "level": "N4",
     "title": "Penjelasan dengan Nです／んです",
-    "tips": "んです／のです dipakai untuk meminta atau memberi penjelasan, latar belakang, dan alasan berdasarkan konteks. Bentuk ini bukan sekadar hiasan untuk setiap kalimat. Perhatikan sambungannya: verba dan い-adjektiva langsung + んです; な-adjektiva dan kata benda memakai な + んです.",
+    "tips": "んです／のです dipakai untuk meminta atau memberi penjelasan, latar belakang, dan alasan berdasarkan konteks. Bentuk ini bukan sekadar hiasan untuk setiap kalimat. Perhatikan sambungannya: verba dan KS-い langsung + んです; KS-な dan kata benda memakai な + んです.",
     "grammar": [
       {
-        "pattern": "普通形 + んです（kata kerja dan い-adjektiva） — Sebenarnya ... / soalnya ... / memang ...",
-        "formula": "Kata kerja bentuk biasa + んです。<br>• 行くんです／行かないんです／行ったんです／行かなかったんです。<br>い-adjektiva + んです。<br>• 忙しいんです／忙しくないんです／忙しかったんです／忙しくなかったんです。<br>んです adalah bentuk percakapan dari のです; dalam tulisan/formal dapat dijumpai のです.",
+        "pattern": "普通形 + んです（kata kerja dan KS-い） — Sebenarnya ... / soalnya ... / memang ...",
+        "formula": "Kata kerja bentuk biasa + んです。<br>• 行くんです／行かないんです／行ったんです／行かなかったんです。<br>KS-い + んです。<br>• 忙しいんです／忙しくないんです／忙しかったんです／忙しくなかったんです。<br>んです adalah bentuk percakapan dari のです; dalam tulisan/formal dapat dijumpai のです.",
         "meaning": "Sebenarnya ... / soalnya ... / memang ...",
-        "explanation": "んです memberi penjelasan atau latar belakang yang relevan dengan situasi. Bisa dipakai saat menjawab “mengapa?”, menjelaskan keadaan yang terlihat, atau meminta penjelasan lebih jauh. Isi sebelum んです harus berbentuk biasa, bukan です／ます.<br><br>Pada verba dan い-adjektiva, bentuk positif, negatif, lampau, dan negatif lampau langsung disambung ke んです tanpa partikel tambahan.",
+        "explanation": "んです memberi penjelasan atau latar belakang yang relevan dengan situasi. Bisa dipakai saat menjawab “mengapa?”, menjelaskan keadaan yang terlihat, atau meminta penjelasan lebih jauh. Isi sebelum んです harus berbentuk biasa, bukan です／ます.<br><br>Pada verba dan KS-い, bentuk positif, negatif, lampau, dan negatif lampau langsung disambung ke んです tanpa partikel tambahan.",
         "examples": [
           {
             "kanji": "<ruby>頭<rt>あたま</rt></ruby>が <ruby>痛<rt>いた</rt></ruby>いんです。",
-            "id": "Soalnya kepala saya sakit. (い-adjektiva positif)"
+            "id": "Soalnya kepala saya sakit. (KS-い positif)"
           },
           {
             "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>行<rt>い</rt></ruby>かないんです。",
@@ -2407,7 +2407,7 @@
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>忙<rt>いそが</rt></ruby>しかったんです。",
-            "id": "Soalnya kemarin saya sibuk. (lampau い-adjektiva)"
+            "id": "Soalnya kemarin saya sibuk. (lampau KS-い)"
           },
           {
             "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>来<rt>こ</rt></ruby>なかったんです。",
@@ -2431,7 +2431,7 @@
           },
           {
             "kanji": "この <ruby>本<rt>ほん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>くなかったんです。",
-            "id": "Sebenarnya buku ini tidak mahal. (い-adjektiva negatif lampau)"
+            "id": "Sebenarnya buku ini tidak mahal. (KS-い negatif lampau)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>全然<rt>ぜんぜん</rt></ruby> <ruby>寝<rt>ね</rt></ruby>られなかったんです。",
@@ -2440,26 +2440,26 @@
         ]
       },
       {
-        "pattern": "な-adj／N + なんです — Sebenarnya ... / soalnya ... (keadaan atau identitas)",
-        "formula": "な-adjektiva: positif 便利<strong>なんです</strong>／negatif 便利<strong>じゃないんです</strong>／lampau 便利<strong>だったんです</strong>／negatif lampau 便利<strong>じゃなかったんです</strong>。<br>Kata benda: 学生<strong>なんです</strong>／学生<strong>じゃないんです</strong>／学生<strong>だったんです</strong>／学生<strong>じゃなかったんです</strong>。<br>Bentuk positif nonlampau memakai な sebelum んです; jangan memakai だんです.",
+        "pattern": "KS-な／N + なんです — Sebenarnya ... / soalnya ... (keadaan atau identitas)",
+        "formula": "KS-な: positif 便利<strong>なんです</strong>／negatif 便利<strong>じゃないんです</strong>／lampau 便利<strong>だったんです</strong>／negatif lampau 便利<strong>じゃなかったんです</strong>。<br>Kata benda: 学生<strong>なんです</strong>／学生<strong>じゃないんです</strong>／学生<strong>だったんです</strong>／学生<strong>じゃなかったんです</strong>。<br>Bentuk positif nonlampau memakai な sebelum んです; jangan memakai だんです.",
         "meaning": "Sebenarnya ... / soalnya ... (keadaan atau identitas)",
-        "explanation": "な-adjektiva dan kata benda membutuhkan な pada bentuk positif nonlampau sebelum んです: 静かなんです、学生なんです. Bentuk negatif dan lampau memakai akhiran biasa masing-masing: じゃないんです、だったんです、じゃなかったんです.<br><br>Inilah bagian yang sering salah: jangan menulis *静かだんです atau *学生だんです. Untuk pola ini, gunakan なんです pada bentuk positif nonlampau.",
+        "explanation": "KS-な dan kata benda membutuhkan な pada bentuk positif nonlampau sebelum んです: 静かなんです、学生なんです. Bentuk negatif dan lampau memakai akhiran biasa masing-masing: じゃないんです、だったんです、じゃなかったんです.<br><br>Inilah bagian yang sering salah: jangan menulis *静かだんです atau *学生だんです. Untuk pola ini, gunakan なんです pada bentuk positif nonlampau.",
         "examples": [
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かなんです。",
-            "id": "Sebenarnya kota ini tenang. (な-adjektiva positif)"
+            "id": "Sebenarnya kota ini tenang. (KS-な positif)"
           },
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かじゃないんです。",
-            "id": "Sebenarnya kota ini tidak tenang. (な-adjektiva negatif)"
+            "id": "Sebenarnya kota ini tidak tenang. (KS-な negatif)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>暇<rt>ひま</rt></ruby>だったんです。",
-            "id": "Soalnya kemarin saya senggang. (な-adjektiva lampau)"
+            "id": "Soalnya kemarin saya senggang. (KS-な lampau)"
           },
           {
             "kanji": "<ruby>昔<rt>むかし</rt></ruby>は <ruby>便利<rt>べんり</rt></ruby>じゃなかったんです。",
-            "id": "Dahulu sebenarnya tidak praktis. (な-adjektiva negatif lampau)"
+            "id": "Dahulu sebenarnya tidak praktis. (KS-な negatif lampau)"
           },
           {
             "kanji": "わたしは <ruby>学生<rt>がくせい</rt></ruby>なんです。",
@@ -2505,7 +2505,7 @@
       },
       {
         "pattern": "どうしたんですか（menanyakan keadaan／alasan） — Ada apa? / Apa yang terjadi?",
-        "formula": "どうした + んです + か。<br>Jawaban dapat memakai 普通形 + んです atau N／な-adj + なんです.",
+        "formula": "どうした + んです + か。<br>Jawaban dapat memakai 普通形 + んです atau N／KS-な + なんです.",
         "meaning": "Ada apa? / Apa yang terjadi?",
         "explanation": "Ungkapan ini digunakan ketika pembicara melihat keadaan yang tidak biasa—misalnya wajah seseorang pucat atau tampak sedih—lalu meminta penjelasan. どうした adalah bentuk lampau biasa dari どうします dalam ungkapan tetap ini. Jawaban biasanya memakai んです untuk memberikan alasan atau latar belakang.",
         "examples": [
@@ -3121,9 +3121,9 @@
       },
       {
         "pattern": "普通形 + し、普通形 + し（menyebut beberapa alasan／ciri） — Selain ..., juga ... / karena ... dan ...",
-        "formula": "Kata kerja bentuk biasa + し。<br>い-adjektiva bentuk biasa + し。<br>な-adjektiva + だ + し。<br>Kata benda + だ + し。<br>Beberapa alasan/ciri dapat disusun: Aし、Bし、(kesimpulan).",
+        "formula": "Kata kerja bentuk biasa + し。<br>KS-い bentuk biasa + し。<br>KS-な + だ + し。<br>Kata benda + だ + し。<br>Beberapa alasan/ciri dapat disusun: Aし、Bし、(kesimpulan).",
         "meaning": "Selain ..., juga ... / karena ... dan ...",
-        "explanation": "し dipakai untuk menyebut lebih dari satu alasan, keadaan, atau ciri. Daftarnya terasa terbuka—pembicara dapat menyebut dua alasan tanpa menyatakan bahwa hanya ada dua. Sering diakhiri kesimpulan atau pendapat. し juga dapat digunakan satu kali bila satu alasan ingin ditekankan dan alasan lain tersirat.<br><br>Perhatikan bentuk sambungan: kata kerja dan い-adjektiva memakai bentuk biasa; な-adjektiva dan kata benda memerlukan だ sebelum し pada bentuk biasa. Jangan menambahkan です langsung sebelum し pada pola dasar ini.",
+        "explanation": "し dipakai untuk menyebut lebih dari satu alasan, keadaan, atau ciri. Daftarnya terasa terbuka—pembicara dapat menyebut dua alasan tanpa menyatakan bahwa hanya ada dua. Sering diakhiri kesimpulan atau pendapat. し juga dapat digunakan satu kali bila satu alasan ingin ditekankan dan alasan lain tersirat.<br><br>Perhatikan bentuk sambungan: kata kerja dan KS-い memakai bentuk biasa; KS-な dan kata benda memerlukan だ sebelum し pada bentuk biasa. Jangan menambahkan です langsung sebelum し pada pola dasar ini.",
         "examples": [
           {
             "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>安<rt>やす</rt></ruby>いし、おいしいし、よく <ruby>行<rt>い</rt></ruby>きます。",
@@ -3153,9 +3153,9 @@
       },
       {
         "pattern": "【Pengayaan／bukan pola inti Bab 28】普通形 + のに、～ — Padahal / meskipun ..., ternyata ...",
-        "formula": "Kata kerja／い-adjektiva bentuk biasa + のに。<br>な-adjektiva + な + のに。<br>Kata benda + な + のに。<br>Klausa kedua menyatakan hasil yang bertentangan dengan harapan.",
+        "formula": "Kata kerja／KS-い bentuk biasa + のに。<br>KS-な + な + のに。<br>Kata benda + な + のに。<br>Klausa kedua menyatakan hasil yang bertentangan dengan harapan.",
         "meaning": "Padahal / meskipun ..., ternyata ...",
-        "explanation": "Pola のに dipertahankan sebagai pengayaan dari file sumber, tetapi bukan bagian dari urutan inti Bab 28 Minna no Nihongo. Pola ini menunjukkan bahwa hasil bertentangan dengan dugaan atau harapan pembicara dan sering mengandung rasa heran, kecewa, atau penyesalan.<br><br>Sambungan untuk な-adjektiva dan kata benda menggunakan な: 静かなのに／休みなのに. Ini berbeda dari し yang menyusun alasan atau ciri, bukan pertentangan hasil.",
+        "explanation": "Pola のに dipertahankan sebagai pengayaan dari file sumber, tetapi bukan bagian dari urutan inti Bab 28 Minna no Nihongo. Pola ini menunjukkan bahwa hasil bertentangan dengan dugaan atau harapan pembicara dan sering mengandung rasa heran, kecewa, atau penyesalan.<br><br>Sambungan untuk KS-な dan kata benda menggunakan な: 静かなのに／休みなのに. Ini berbeda dari し yang menyusun alasan atau ciri, bukan pertentangan hasil.",
         "examples": [
           {
             "kanji": "たくさん <ruby>勉強<rt>べんきょう</rt></ruby>したのに、<ruby>試験<rt>しけん</rt></ruby>に <ruby>落<rt>お</rt></ruby>ちました。",

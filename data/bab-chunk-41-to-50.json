@@ -523,7 +523,7 @@
     "bab": 43,
     "level": "N4",
     "title": "Dugaan dari Pengamatan dan Pergi Melakukan Sesuatu",
-    "tips": "<b>そうです memiliki dua pola yang tidak boleh tertukar:</b><br>• Pangkal ます／adjektiva + そうです = tampaknya (berdasarkan pengamatan).<br>• Bentuk biasa + そうです = katanya (informasi dari sumber lain; Bab 47).<br><br><b>Vて来ます</b> berarti pergi melakukan sesuatu lalu kembali ke titik acuan pembicara.",
+    "tips": "<b>そうです memiliki dua pola yang tidak boleh tertukar:</b><br>• Pangkal ます／kata sifat + そうです = tampaknya (berdasarkan pengamatan).<br>• Bentuk biasa + そうです = katanya (informasi dari sumber lain; Bab 47).<br><br><b>Vて来ます</b> berarti pergi melakukan sesuatu lalu kembali ke titik acuan pembicara.",
     "grammar": [
       {
         "pattern": "Vます-stem + そうです（tanda-tanda akan terjadi） — Sepertinya akan segera terjadi V",
@@ -554,10 +554,10 @@
         ]
       },
       {
-        "pattern": "い-adj／な-adj + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat ...",
-        "formula": "<b>い-adjektiva:</b> hilangkan い terakhir + そうです。例: おいしい → おいしそうです。<br><b>な-adjektiva:</b> langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。<br><b>Pengecualian:</b> いい → よさそうです; ない → なさそうです。",
+        "pattern": "KS-い／KS-な + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat ...",
+        "formula": "<b>KS-い:</b> hilangkan い terakhir + そうです。例: おいしい → おいしそうです。<br><b>KS-な:</b> langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。<br><b>Pengecualian:</b> いい → よさそうです; ない → なさそうです。",
         "meaning": "Kelihatannya/sepertinya bersifat ...",
-        "explanation": "<b>Fungsi:</b> Menggambarkan kesan berdasarkan penampilan atau tanda yang dapat diamati, bukan menyampaikan kabar. Kesan dapat menyangkut rasa, kondisi fisik, cuaca, atau keadaan seseorang.<br><br><b>Langkah pembentukan:</b><br>1. Untuk い-adjektiva, buang い: おいしい → おいしそう; 高い → 高そう.<br>2. Untuk な-adjektiva, hilangkan な yang hanya dipakai sebelum kata benda, lalu tambahkan そう: 元気な → 元気そう; 暇な → 暇そう.<br>3. Ingat pengecualian いい → よさそう dan ない → なさそう.<br><br><b>Bentuk negatif yang sering dipakai:</b> い-adjektiva dapat menjadi ～くなさそう (おいしくなさそう); な-adjektiva dapat menjadi ～じゃなさそう (元気じゃなさそう). Ini menyatakan sesuatu tidak tampak memiliki sifat tersebut.<br><br><b>Konjugasi:</b> そう menjadi kata sifat-na, misalnya おいしそうなケーキ (kue yang kelihatannya enak), おいしそうに食べます (makan dengan tampak lahap).",
+        "explanation": "<b>Fungsi:</b> Menggambarkan kesan berdasarkan penampilan atau tanda yang dapat diamati, bukan menyampaikan kabar. Kesan dapat menyangkut rasa, kondisi fisik, cuaca, atau keadaan seseorang.<br><br><b>Langkah pembentukan:</b><br>1. Untuk KS-い, buang い: おいしい → おいしそう; 高い → 高そう.<br>2. Untuk KS-な, hilangkan な yang hanya dipakai sebelum kata benda, lalu tambahkan そう: 元気な → 元気そう; 暇な → 暇そう.<br>3. Ingat pengecualian いい → よさそう dan ない → なさそう.<br><br><b>Bentuk negatif yang sering dipakai:</b> KS-い dapat menjadi ～くなさそう (おいしくなさそう); KS-な dapat menjadi ～じゃなさそう (元気じゃなさそう). Ini menyatakan sesuatu tidak tampak memiliki sifat tersebut.<br><br><b>Konjugasi:</b> そう menjadi kata sifat-na, misalnya おいしそうなケーキ (kue yang kelihatannya enak), おいしそうに食べます (makan dengan tampak lahap).",
         "examples": [
           {
             "kanji": "この ケーキは とても おいしそうです。",
@@ -737,13 +737,13 @@
     "bab": 44,
     "level": "N4",
     "title": "Terlalu, Mudah atau Sulit, dan Mengubah Keadaan",
-    "tips": "<b>すぎます</b> menyatakan sesuatu melewati batas wajar. <b>やすい／にくい</b> melekat pada pangkal ます dan hasilnya berubah seperti い-adjektiva. <b>Adjく／Adjにします</b> berarti membuat keadaan berubah, sedangkan <b>Nにします</b> berarti memilih N.",
+    "tips": "<b>すぎます</b> menyatakan sesuatu melewati batas wajar. <b>やすい／にくい</b> melekat pada pangkal ます dan hasilnya berubah seperti KS-い. <b>Adjく／Adjにします</b> berarti membuat keadaan berubah, sedangkan <b>Nにします</b> berarti memilih N.",
     "grammar": [
       {
-        "pattern": "Vます-stem／い-adj／な-adj + すぎます — Terlalu banyak/terlalu ...",
-        "formula": "<b>Kata kerja:</b> Vます → hilangkan ます + すぎます。<br><b>い-adjektiva:</b> hilangkan い + すぎます。例: 高い → 高すぎます。<br><b>な-adjektiva:</b> tambahkan すぎます langsung pada kata sifat.例: 静か → 静かすぎます。<br><b>Pengecualian:</b> いい → よすぎます (bentuk dasar よい).",
+        "pattern": "Vます-stem／KS-い／KS-な + すぎます — Terlalu banyak/terlalu ...",
+        "formula": "<b>Kata kerja:</b> Vます → hilangkan ます + すぎます。<br><b>KS-い:</b> hilangkan い + すぎます。例: 高い → 高すぎます。<br><b>KS-な:</b> tambahkan すぎます langsung pada kata sifat.例: 静か → 静かすぎます。<br><b>Pengecualian:</b> いい → よすぎます (bentuk dasar よい).",
         "meaning": "Terlalu banyak/terlalu ...",
-        "explanation": "<b>Fungsi:</b> Menyatakan bahwa tindakan, jumlah, atau tingkat sifat melampaui batas yang dianggap wajar. Sering bernuansa berlebihan atau menimbulkan masalah, tetapi penilaian akhirnya bergantung konteks.<br><br><b>Tiga jenis perubahan:</b><br>• Kata kerja: 食べます → 食べすぎます (terlalu banyak makan).<br>• い-adjektiva: 高い → 高すぎます (terlalu mahal/tinggi).<br>• な-adjektiva: 静か → 静かすぎます (terlalu sepi).<br><br><b>Konjugasi:</b> すぎる adalah kata kerja kelompok II, sehingga dapat berubah menjadi すぎます, すぎました, すぎません, すぎない, dan seterusnya. Contoh: 食べすぎました (terlalu banyak makan kemarin).<br><br><b>Jangan menambahkan な sebelum すぎます:</b> 静かすぎます, bukan 静かなすぎます.",
+        "explanation": "<b>Fungsi:</b> Menyatakan bahwa tindakan, jumlah, atau tingkat sifat melampaui batas yang dianggap wajar. Sering bernuansa berlebihan atau menimbulkan masalah, tetapi penilaian akhirnya bergantung konteks.<br><br><b>Tiga jenis perubahan:</b><br>• Kata kerja: 食べます → 食べすぎます (terlalu banyak makan).<br>• KS-い: 高い → 高すぎます (terlalu mahal/tinggi).<br>• KS-な: 静か → 静かすぎます (terlalu sepi).<br><br><b>Konjugasi:</b> すぎる adalah kata kerja kelompok II, sehingga dapat berubah menjadi すぎます, すぎました, すぎません, すぎない, dan seterusnya. Contoh: 食べすぎました (terlalu banyak makan kemarin).<br><br><b>Jangan menambahkan な sebelum すぎます:</b> 静かすぎます, bukan 静かなすぎます.",
         "examples": [
           {
             "kanji": "ゆうべ お<ruby>酒<rt>さけ</rt></ruby>を <ruby>飲<rt>の</rt></ruby>みすぎました。",
@@ -773,9 +773,9 @@
       },
       {
         "pattern": "Vます-stem + やすい／にくい — Mudah/sulit untuk dilakukan; mudah/sulit digunakan",
-        "formula": "Kata kerja bentuk ます → hilangkan ます + やすい／にくい。<br>例: 読みます → 読みやすい／読みます → 読みにくい。<br>Hasil gabungan berubah seperti い-adjektiva: 読みやすくない／読みやすかった／読みやすくて。",
+        "formula": "Kata kerja bentuk ます → hilangkan ます + やすい／にくい。<br>例: 読みます → 読みやすい／読みます → 読みにくい。<br>Hasil gabungan berubah seperti KS-い: 読みやすくない／読みやすかった／読みやすくて。",
         "meaning": "Mudah/sulit untuk dilakukan; mudah/sulit digunakan",
-        "explanation": "<b>Fungsi:</b> Menyatakan bahwa suatu tindakan mudah atau sulit dilakukan karena sifat benda, kondisi, atau cara kerjanya.<br><br><b>やすい:</b> mudah dilakukan. <b>にくい:</b> sulit dilakukan. Keduanya melekat pada pangkal ます, bukan bentuk kamus penuh.<br><br><b>Perubahan kata:</b> setelah terbentuk, 読みやすい／読みやすくない／読みやすかった berperilaku seperti い-adjektiva. Bentuk ini biasanya menggambarkan sifat atau kecenderungan umum, bukan hanya kemampuan seseorang sesaat.<br><br><b>Perbedaan dari ことができます:</b> 読みやすい berarti teksnya mudah dibaca; 読めます berarti seseorang bisa membaca. Fokusnya berbeda.",
+        "explanation": "<b>Fungsi:</b> Menyatakan bahwa suatu tindakan mudah atau sulit dilakukan karena sifat benda, kondisi, atau cara kerjanya.<br><br><b>やすい:</b> mudah dilakukan. <b>にくい:</b> sulit dilakukan. Keduanya melekat pada pangkal ます, bukan bentuk kamus penuh.<br><br><b>Perubahan kata:</b> setelah terbentuk, 読みやすい／読みやすくない／読みやすかった berperilaku seperti KS-い. Bentuk ini biasanya menggambarkan sifat atau kecenderungan umum, bukan hanya kemampuan seseorang sesaat.<br><br><b>Perbedaan dari ことができます:</b> 読みやすい berarti teksnya mudah dibaca; 読めます berarti seseorang bisa membaca. Fokusnya berbeda.",
         "examples": [
           {
             "kanji": "この ペンは <ruby>書<rt>か</rt></ruby>きやすいです。",
@@ -812,10 +812,10 @@
         ]
       },
       {
-        "pattern": "い-adj く／な-adj に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi ...",
-        "formula": "<b>い-adjektiva:</b> hilangkan い + くします。例: 小さい → 小さくします。<br><b>な-adjektiva:</b> hilangkan な, tambahkan にします。例: 静かな → 静かにします。<br>Objek yang diubah dapat ditandai を: 音を小さくします／部屋をきれいにします。",
+        "pattern": "KS-い く／KS-な に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi ...",
+        "formula": "<b>KS-い:</b> hilangkan い + くします。例: 小さい → 小さくします。<br><b>KS-な:</b> hilangkan な, tambahkan にします。例: 静かな → 静かにします。<br>Objek yang diubah dapat ditandai を: 音を小さくします／部屋をきれいにします。",
         "meaning": "Membuat atau mengubah sesuatu menjadi ...",
-        "explanation": "<b>Fungsi:</b> Menyatakan bahwa seseorang sengaja mengubah keadaan benda, tempat, atau situasi. Ada pelaku yang melakukan perubahan.<br><br><b>Perbandingan します dan なります:</b><br>• Adjく／にします: seseorang membuat sesuatu menjadi keadaan tertentu (perubahan disengaja).<br>• Adjく／になります: sesuatu menjadi keadaan tertentu; fokus pada perubahan yang terjadi, bukan pelaku yang mengubahnya.<br><br><b>Partikel:</b> benda yang diubah umumnya memakai を. Bila yang diubah adalah volume, suhu, ukuran, warna, atau kondisi, gunakan bentuk adjektiva yang sesuai.<br><br><b>Jangan tertukar:</b> 高くします = membuatnya lebih tinggi/mahal; 高くなります = menjadi lebih tinggi/mahal.",
+        "explanation": "<b>Fungsi:</b> Menyatakan bahwa seseorang sengaja mengubah keadaan benda, tempat, atau situasi. Ada pelaku yang melakukan perubahan.<br><br><b>Perbandingan します dan なります:</b><br>• Adjく／にします: seseorang membuat sesuatu menjadi keadaan tertentu (perubahan disengaja).<br>• Adjく／になります: sesuatu menjadi keadaan tertentu; fokus pada perubahan yang terjadi, bukan pelaku yang mengubahnya.<br><br><b>Partikel:</b> benda yang diubah umumnya memakai を. Bila yang diubah adalah volume, suhu, ukuran, warna, atau kondisi, gunakan bentuk kata sifat yang sesuai.<br><br><b>Jangan tertukar:</b> 高くします = membuatnya lebih tinggi/mahal; 高くなります = menjadi lebih tinggi/mahal.",
         "examples": [
           {
             "kanji": "<ruby>部屋<rt>へや</rt></ruby>を きれいに します。",
@@ -929,7 +929,7 @@
         "kanji": "くします",
         "kana": "くします",
         "romaji": "kushimasu",
-        "meaning": "membuat (i-adj)",
+        "meaning": "membuat (KS-い)",
         "imageQuery": "make",
         "imageUrl": "https://loremflickr.com/400/300/make"
       },
@@ -937,7 +937,7 @@
         "kanji": "にします",
         "kana": "にします",
         "romaji": "nishimasu",
-        "meaning": "membuat/memilih (na-adj/N)",
+        "meaning": "membuat/memilih (KS-な/N)",
         "imageQuery": "make",
         "imageUrl": "https://loremflickr.com/400/300/make"
       },
@@ -1006,10 +1006,10 @@
     "tips": "<b>場合は</b> menyoroti “dalam kasus/keadaan tertentu” dan banyak dipakai pada aturan atau prosedur. <b>のに</b> menghubungkan keadaan dengan hasil yang bertentangan dengan harapan. Jangan tertukar dengan のに untuk kegunaan pada Bab 42. <b>Vてしまいます</b> sudah dipelajari di Bab 29, bukan pola inti baru Bab 45.",
     "grammar": [
       {
-        "pattern": "V普通形／い-adj／な-adj／N + 場合は — Jika/dalam keadaan ...",
-        "formula": "<b>Kata kerja:</b> bentuk biasa (Vる／Vない／Vた／Vなかった) + 場合は。<br><b>い-adjektiva:</b> bentuk biasa + 場合は。<br><b>な-adjektiva:</b> な + 場合は。<br><b>Kata benda:</b> の + 場合は。<br>Setelah klausa kondisi, lanjutkan dengan petunjuk, keputusan, atau tindakan yang dilakukan dalam keadaan tersebut.",
+        "pattern": "V普通形／KS-い／KS-な／N + 場合は — Jika/dalam keadaan ...",
+        "formula": "<b>Kata kerja:</b> bentuk biasa (Vる／Vない／Vた／Vなかった) + 場合は。<br><b>KS-い:</b> bentuk biasa + 場合は。<br><b>KS-な:</b> な + 場合は。<br><b>Kata benda:</b> の + 場合は。<br>Setelah klausa kondisi, lanjutkan dengan petunjuk, keputusan, atau tindakan yang dilakukan dalam keadaan tersebut.",
         "meaning": "Jika/dalam keadaan ...",
-        "explanation": "<b>Fungsi:</b> 場合は menyatakan keadaan atau kondisi yang menjadi dasar tindakan berikutnya. Sering digunakan dalam petunjuk, aturan, prosedur, layanan, keadaan darurat, dan penjelasan yang lebih objektif/formal.<br><br><b>Cara memilih bentuk sebelum 場合:</b><br>• Kata kerja: 忘れた場合 (jika lupa), 行けない場合 (jika tidak bisa pergi).<br>• い-adjektiva: 忙しい場合 (jika sibuk).<br>• な-adjektiva: 病気な場合／不便な場合 (jika sakit/tidak praktis).<br>• Kata benda: 雨の場合／事故の場合 (jika hujan/jika terjadi kecelakaan).<br><br><b>Waktu:</b> bentuk た dapat menandai keadaan yang sudah terjadi sebelum kondisi dipertimbangkan (カードをなくした場合 = jika kartu sudah hilang). Bentuk negatif dipakai untuk kondisi tidak terjadi/tidak tersedia.<br><br><b>Perbedaan dengan たら／ば:</b> ketiganya dapat menyatakan kondisi, tetapi 場合は menekankan “dalam kasus/keadaan tertentu” dan lazim untuk aturan atau prosedur. たら lebih fleksibel dalam percakapan, sementara ば memiliki pola kondisional tersendiri.",
+        "explanation": "<b>Fungsi:</b> 場合は menyatakan keadaan atau kondisi yang menjadi dasar tindakan berikutnya. Sering digunakan dalam petunjuk, aturan, prosedur, layanan, keadaan darurat, dan penjelasan yang lebih objektif/formal.<br><br><b>Cara memilih bentuk sebelum 場合:</b><br>• Kata kerja: 忘れた場合 (jika lupa), 行けない場合 (jika tidak bisa pergi).<br>• KS-い: 忙しい場合 (jika sibuk).<br>• KS-な: 病気な場合／不便な場合 (jika sakit/tidak praktis).<br>• Kata benda: 雨の場合／事故の場合 (jika hujan/jika terjadi kecelakaan).<br><br><b>Waktu:</b> bentuk た dapat menandai keadaan yang sudah terjadi sebelum kondisi dipertimbangkan (カードをなくした場合 = jika kartu sudah hilang). Bentuk negatif dipakai untuk kondisi tidak terjadi/tidak tersedia.<br><br><b>Perbedaan dengan たら／ば:</b> ketiganya dapat menyatakan kondisi, tetapi 場合は menekankan “dalam kasus/keadaan tertentu” dan lazim untuk aturan atau prosedur. たら lebih fleksibel dalam percakapan, sementara ば memiliki pola kondisional tersendiri.",
         "examples": [
           {
             "kanji": "カードを <ruby>無<rt>な</rt></ruby>くした <ruby>場合<rt>ばあい</rt></ruby>は、すぐ <ruby>会社<rt>かいしゃ</rt></ruby>に <ruby>連絡<rt>れんらく</rt></ruby>して ください。",
@@ -1042,10 +1042,10 @@
         ]
       },
       {
-        "pattern": "V普通形／い-adj／な-adj／N + のに（pertentangan） — Padahal/meskipun ...",
-        "formula": "<b>Kata kerja:</b> bentuk biasa + のに。<br><b>い-adjektiva:</b> bentuk biasa + のに。<br><b>な-adjektiva:</b> kata sifat + な + のに。<br><b>Kata benda:</b> kata benda + な + のに。<br>Klausa sesudah のに berisi hasil yang berlawanan dengan harapan.",
+        "pattern": "V普通形／KS-い／KS-な／N + のに（pertentangan） — Padahal/meskipun ...",
+        "formula": "<b>Kata kerja:</b> bentuk biasa + のに。<br><b>KS-い:</b> bentuk biasa + のに。<br><b>KS-な:</b> kata sifat + な + のに。<br><b>Kata benda:</b> kata benda + な + のに。<br>Klausa sesudah のに berisi hasil yang berlawanan dengan harapan.",
         "meaning": "Padahal/meskipun ...",
-        "explanation": "<b>Fungsi:</b> Menyatakan pertentangan antara keadaan yang diketahui dan hasil yang benar-benar terjadi. Pembicara sering menunjukkan rasa heran, kecewa, kesal, atau tidak menyangka.<br><br><b>Susunan:</b> klausa pertama memberikan keadaan/harapan, lalu のに menghubungkannya dengan hasil yang berlawanan. Subjek atau topik boleh sama atau berbeda.<br><br><b>Perubahan bentuk:</b><br>• Kata kerja: 勉強したのに (padahal sudah belajar).<br>• い-adjektiva: 高いのに (padahal mahal).<br>• な-adjektiva: 元気なのに (padahal sehat/bersemangat).<br>• Kata benda: 休みなのに (padahal hari libur).<br><br><b>Jangan tertukar dengan Bab 42:</b> Vるのに使います／便利です menyatakan kegunaan; sedangkan bentuk Bab 45 ini berarti “padahal/meskipun” dan menunjukkan hasil tak terduga.<br><br><b>Nuansa:</b> のに biasanya lebih kuat menunjukkan ketidaksesuaian dibanding けど／が. Karena itu, hindari menggunakannya untuk menyampaikan pertentangan netral ketika tidak ada rasa heran atau harapan yang dilanggar.",
+        "explanation": "<b>Fungsi:</b> Menyatakan pertentangan antara keadaan yang diketahui dan hasil yang benar-benar terjadi. Pembicara sering menunjukkan rasa heran, kecewa, kesal, atau tidak menyangka.<br><br><b>Susunan:</b> klausa pertama memberikan keadaan/harapan, lalu のに menghubungkannya dengan hasil yang berlawanan. Subjek atau topik boleh sama atau berbeda.<br><br><b>Perubahan bentuk:</b><br>• Kata kerja: 勉強したのに (padahal sudah belajar).<br>• KS-い: 高いのに (padahal mahal).<br>• KS-な: 元気なのに (padahal sehat/bersemangat).<br>• Kata benda: 休みなのに (padahal hari libur).<br><br><b>Jangan tertukar dengan Bab 42:</b> Vるのに使います／便利です menyatakan kegunaan; sedangkan bentuk Bab 45 ini berarti “padahal/meskipun” dan menunjukkan hasil tak terduga.<br><br><b>Nuansa:</b> のに biasanya lebih kuat menunjukkan ketidaksesuaian dibanding けど／が. Karena itu, hindari menggunakannya untuk menyampaikan pertentangan netral ketika tidak ada rasa heran atau harapan yang dilanggar.",
         "examples": [
           {
             "kanji": "たくさん <ruby>勉強<rt>べんきょう</rt></ruby>したのに、<ruby>試験<rt>しけん</rt></ruby>に <ruby>落<rt>お</rt></ruby>ちました。",
@@ -1273,9 +1273,9 @@
       },
       {
         "pattern": "普通形 + はずです（dugaan yang diyakini beralasan） — Seharusnya/pasti menurut informasi atau alasan yang ada",
-        "formula": "<b>Kata kerja:</b> bentuk biasa + はずです。<br><b>い-adjektiva:</b> bentuk biasa + はずです。<br><b>な-adjektiva:</b> bentuk biasa + な + はずです。<br><b>Kata benda:</b> kata benda + の + はずです。<br><b>Negatif:</b> Vないはず／Adjくないはず／Na-adjではないはず／Nではないはず。",
+        "formula": "<b>Kata kerja:</b> bentuk biasa + はずです。<br><b>KS-い:</b> bentuk biasa + はずです。<br><b>KS-な:</b> bentuk biasa + な + はずです。<br><b>Kata benda:</b> kata benda + の + はずです。<br><b>Negatif:</b> Vないはず／Adjくないはず／KS-なではないはず／Nではないはず。",
         "meaning": "Seharusnya/pasti menurut informasi atau alasan yang ada",
-        "explanation": "<b>Fungsi:</b> Menyatakan perkiraan atau kesimpulan kuat yang didasarkan pada bukti, jadwal, pengetahuan, atau informasi. Pembicara menganggap kesimpulannya masuk akal, tetapi tetap tidak selalu sama dengan kepastian faktual mutlak.<br><br><b>Konjugasi berdasarkan jenis kata:</b><br>• Kata kerja: 来るはずです (seharusnya datang).<br>• い-adjektiva: 高いはずです (seharusnya mahal).<br>• な-adjektiva: 静かなはずです (seharusnya tenang).<br>• Kata benda: 休みのはずです (seharusnya libur).<br><br><b>Negatif:</b> bentuk negatif disisipkan sebelum はず: 来ないはず, 高くないはず, 静かではないはず, 休みではないはず. Untuk な-adjektiva/kata benda, partikel/penyambung な／の harus diperhatikan pada bentuk positif; bentuk negatif memakai ではない／じゃない.<br><br><b>Perbedaan dengan でしょう:</b> でしょう menyampaikan perkiraan secara lebih umum; はず menekankan bahwa pembicara mempunyai alasan/bukti yang membuat hasil itu semestinya demikian.",
+        "explanation": "<b>Fungsi:</b> Menyatakan perkiraan atau kesimpulan kuat yang didasarkan pada bukti, jadwal, pengetahuan, atau informasi. Pembicara menganggap kesimpulannya masuk akal, tetapi tetap tidak selalu sama dengan kepastian faktual mutlak.<br><br><b>Konjugasi berdasarkan jenis kata:</b><br>• Kata kerja: 来るはずです (seharusnya datang).<br>• KS-い: 高いはずです (seharusnya mahal).<br>• KS-な: 静かなはずです (seharusnya tenang).<br>• Kata benda: 休みのはずです (seharusnya libur).<br><br><b>Negatif:</b> bentuk negatif disisipkan sebelum はず: 来ないはず, 高くないはず, 静かではないはず, 休みではないはず. Untuk KS-な/kata benda, partikel/penyambung な／の harus diperhatikan pada bentuk positif; bentuk negatif memakai ではない／じゃない.<br><br><b>Perbedaan dengan でしょう:</b> でしょう menyampaikan perkiraan secara lebih umum; はず menekankan bahwa pembicara mempunyai alasan/bukti yang membuat hasil itu semestinya demikian.",
         "examples": [
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは もう <ruby>家<rt>いえ</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>った はずです。",
@@ -1313,9 +1313,9 @@
       },
       {
         "pattern": "普通形 + はずがありません（menyangkal dugaan） — Tidak mungkin ...",
-        "formula": "<b>Kata kerja:</b> bentuk biasa + はずがありません。<br><b>い-adjektiva:</b> bentuk biasa + はずがありません。<br><b>な-adjektiva:</b> な + はずがありません。<br><b>Kata benda:</b> の + はずがありません。<br>Susunan ini memakai bentuk penghubung yang sama dengan はずです; makna menjadi “tidak mungkin”.",
+        "formula": "<b>Kata kerja:</b> bentuk biasa + はずがありません。<br><b>KS-い:</b> bentuk biasa + はずがありません。<br><b>KS-な:</b> な + はずがありません。<br><b>Kata benda:</b> の + はずがありません。<br>Susunan ini memakai bentuk penghubung yang sama dengan はずです; makna menjadi “tidak mungkin”.",
         "meaning": "Tidak mungkin ...",
-        "explanation": "<b>Fungsi:</b> Menyatakan bahwa pembicara sangat yakin suatu hal tidak mungkin benar/terjadi berdasarkan bukti atau pengetahuan yang dimiliki.<br><br><b>Perhatikan:</b> はずがありません bukan sekadar tidak tahu atau tidak yakin. Ini adalah penolakan kuat terhadap kemungkinan tersebut.<br><br><b>Bentuk jenis kata:</b> うそをつくはずがありません (kata kerja); 高いはずがありません (い-adjektiva); 元気なはずがありません (な-adjektiva); 学生のはずがありません (kata benda). Bentuk negatif dari isi klausa juga mungkin digunakan, misalnya 来ないはずがありません, tetapi maknanya berbeda dan perlu konteks.<br><br><b>Bedakan dengan はずではありません:</b> bentuk yang lazim untuk “tidak mungkin” pada pola ini adalah はずがありません.",
+        "explanation": "<b>Fungsi:</b> Menyatakan bahwa pembicara sangat yakin suatu hal tidak mungkin benar/terjadi berdasarkan bukti atau pengetahuan yang dimiliki.<br><br><b>Perhatikan:</b> はずがありません bukan sekadar tidak tahu atau tidak yakin. Ini adalah penolakan kuat terhadap kemungkinan tersebut.<br><br><b>Bentuk jenis kata:</b> うそをつくはずがありません (kata kerja); 高いはずがありません (KS-い); 元気なはずがありません (KS-な); 学生のはずがありません (kata benda). Bentuk negatif dari isi klausa juga mungkin digunakan, misalnya 来ないはずがありません, tetapi maknanya berbeda dan perlu konteks.<br><br><b>Bedakan dengan はずではありません:</b> bentuk yang lazim untuk “tidak mungkin” pada pola ini adalah はずがありません.",
         "examples": [
           {
             "kanji": "<ruby>真面目<rt>まじめ</rt></ruby>な <ruby>彼<rt>かれ</rt></ruby>が うそを <ruby>言<rt>い</rt></ruby>う はずが ありません。",
@@ -1345,7 +1345,7 @@
       },
       {
         "pattern": "普通形 + わけです／わけではありません（pengayaan） — Pantaslah ... / bukan berarti ...",
-        "formula": "<b>Kesimpulan:</b> V／い-adj bentuk biasa + わけです; な-adj + なわけです; kata benda + なわけです dalam ragam percakapan tertentu. <br><b>Penyangkalan sebagian:</b> bentuk biasa + わけではありません; untuk な-adj/kata benda gunakan なわけではありません／というわけではありません sesuai susunan.",
+        "formula": "<b>Kesimpulan:</b> V／KS-い bentuk biasa + わけです; KS-な + なわけです; kata benda + なわけです dalam ragam percakapan tertentu. <br><b>Penyangkalan sebagian:</b> bentuk biasa + わけではありません; untuk KS-な/kata benda gunakan なわけではありません／というわけではありません sesuai susunan.",
         "meaning": "Pantaslah ... / bukan berarti ...",
         "explanation": "<b>Status materi:</b> Pengayaan untuk memperluas ungkapan kesimpulan dan penyangkalan. Pola わけです bukan salah satu pola utama Bab 46 yang tercantum pada daftar pelajaran resmi; materi inti tetap ところ, ばかり, dan はず.<br><br><b>わけです:</b> dipakai saat penjelasan baru membuat suatu keadaan menjadi masuk akal, kira-kira “pantas saja/berarti begitu”.<br><b>わけではありません:</b> menyangkal kesimpulan secara keseluruhan atau memperjelas bahwa suatu hal tidak otomatis berarti hal lain. Artinya sering “bukan berarti…”, bukan “sama sekali tidak…”.<br><br><b>Nuansa:</b> gunakan setelah memberikan konteks/alasan yang membantu lawan bicara memahami kesimpulan. Hindari menyamakan わけではありません dengan ではありません karena yang pertama menyangkal hubungan/kesimpulan, bukan hanya identitas.",
         "examples": [
@@ -1467,9 +1467,9 @@
     "grammar": [
       {
         "pattern": "普通形 + そうです（伝聞／kabar yang didengar） — Katanya ... / menurut informasi ...",
-        "formula": "<b>Kata kerja:</b> bentuk biasa + そうです。<br><b>い-adjektiva:</b> bentuk biasa + そうです。<br><b>な-adjektiva:</b> bentuk biasa dengan だ + そうです。<br><b>Kata benda:</b> Nだ + そうです。<br>Bisa didahului sumber informasi: ～によると／～の話では。",
+        "formula": "<b>Kata kerja:</b> bentuk biasa + そうです。<br><b>KS-い:</b> bentuk biasa + そうです。<br><b>KS-な:</b> bentuk biasa dengan だ + そうです。<br><b>Kata benda:</b> Nだ + そうです。<br>Bisa didahului sumber informasi: ～によると／～の話では。",
         "meaning": "Katanya ... / menurut informasi ...",
-        "explanation": "<b>Fungsi:</b> Menyampaikan informasi yang didengar dari orang lain, media, pengumuman, atau sumber lain. Pembicara tidak menyatakan bahwa ia menyimpulkan sendiri dari penampilan; ia meneruskan kabar yang diterima.<br><br><b>Perubahan sebelum そうです:</b><br>• V／い-adj: bentuk biasa, termasuk lampau dan negatif: 降るそうです, 降ったそうです, 降らないそうです; 高いそうです, 高くないそうです.<br>• な-adj／kata benda: bentuk biasa + だ: 元気だそうです, 学生だそうです; bentuk lampau: 元気だったそうです／学生だったそうです.<br><br><b>Sumber informasi:</b> sering memakai ～によると (menurut…) atau ～そうです saja jika konteks sumber sudah jelas.<br><br><b>Jangan tertukar dengan Bab 43:</b> おいしそうです = kelihatannya enak (pengamatan); おいしいそうです = katanya enak (kabar). Perbedaan ada pada bentuk yang diletakkan sebelum そうです.",
+        "explanation": "<b>Fungsi:</b> Menyampaikan informasi yang didengar dari orang lain, media, pengumuman, atau sumber lain. Pembicara tidak menyatakan bahwa ia menyimpulkan sendiri dari penampilan; ia meneruskan kabar yang diterima.<br><br><b>Perubahan sebelum そうです:</b><br>• V／KS-い: bentuk biasa, termasuk lampau dan negatif: 降るそうです, 降ったそうです, 降らないそうです; 高いそうです, 高くないそうです.<br>• KS-な／kata benda: bentuk biasa + だ: 元気だそうです, 学生だそうです; bentuk lampau: 元気だったそうです／学生だったそうです.<br><br><b>Sumber informasi:</b> sering memakai ～によると (menurut…) atau ～そうです saja jika konteks sumber sudah jelas.<br><br><b>Jangan tertukar dengan Bab 43:</b> おいしそうです = kelihatannya enak (pengamatan); おいしいそうです = katanya enak (kabar). Perbedaan ada pada bentuk yang diletakkan sebelum そうです.",
         "examples": [
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>雪<rt>ゆき</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るそうです。",
@@ -1515,9 +1515,9 @@
       },
       {
         "pattern": "普通形 + ようです（dugaan berdasarkan bukti/keadaan） — Tampaknya/sepertinya ... berdasarkan tanda atau keadaan",
-        "formula": "<b>Kata kerja:</b> bentuk biasa + ようです。<br><b>い-adjektiva:</b> bentuk biasa + ようです。<br><b>な-adjektiva:</b> な + ようです。<br><b>Kata benda:</b> の + ようです。<br>Negatif dan lampau mengikuti bentuk biasa: 来ないようです／来たようです／静かではないようです／休みのようです。",
+        "formula": "<b>Kata kerja:</b> bentuk biasa + ようです。<br><b>KS-い:</b> bentuk biasa + ようです。<br><b>KS-な:</b> な + ようです。<br><b>Kata benda:</b> の + ようです。<br>Negatif dan lampau mengikuti bentuk biasa: 来ないようです／来たようです／静かではないようです／休みのようです。",
         "meaning": "Tampaknya/sepertinya ... berdasarkan tanda atau keadaan",
-        "explanation": "<b>Fungsi:</b> Menyatakan kesimpulan atau dugaan pembicara berdasarkan bukti yang diamati, tanda-tanda, atau keadaan yang mengarah pada kesimpulan itu. Pembicara tidak selalu melihat kejadian secara langsung, tetapi mengumpulkan petunjuk.<br><br><b>Cara memilih sambungan:</b><br>• V dan い-adj: bentuk biasa + ようです.<br>• な-adj: tambahkan な sebelum ようです.<br>• Kata benda: tambahkan の sebelum ようです.<br><br><b>Contoh penalaran:</b> lampu rumah mati dan tidak ada suara → だれもいないようです (sepertinya tidak ada siapa pun). Suara batuk terdengar dari kamar → 風邪をひいたようです.<br><br><b>Perbedaan dari kabar そうです:</b> そうです kabar mengutip informasi dari pihak lain; ようです mengungkapkan kesimpulan pembicara dari bukti/keadaan. みたいです adalah bentuk lebih kasual yang mirip ようです dan diletakkan pada materi pengayaan.",
+        "explanation": "<b>Fungsi:</b> Menyatakan kesimpulan atau dugaan pembicara berdasarkan bukti yang diamati, tanda-tanda, atau keadaan yang mengarah pada kesimpulan itu. Pembicara tidak selalu melihat kejadian secara langsung, tetapi mengumpulkan petunjuk.<br><br><b>Cara memilih sambungan:</b><br>• V dan KS-い: bentuk biasa + ようです.<br>• KS-な: tambahkan な sebelum ようです.<br>• Kata benda: tambahkan の sebelum ようです.<br><br><b>Contoh penalaran:</b> lampu rumah mati dan tidak ada suara → だれもいないようです (sepertinya tidak ada siapa pun). Suara batuk terdengar dari kamar → 風邪をひいたようです.<br><br><b>Perbedaan dari kabar そうです:</b> そうです kabar mengutip informasi dari pihak lain; ようです mengungkapkan kesimpulan pembicara dari bukti/keadaan. みたいです adalah bentuk lebih kasual yang mirip ようです dan diletakkan pada materi pengayaan.",
         "examples": [
           {
             "kanji": "<ruby>隣<rt>となり</rt></ruby>の <ruby>部屋<rt>へや</rt></ruby>に だれか いるようです。",
@@ -1587,7 +1587,7 @@
       },
       {
         "pattern": "N／普通形 + らしいです（pengayaan） — Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui)",
-        "formula": "<b>Kata benda:</b> N + らしいです。<br><b>Kata kerja/い-adj:</b> bentuk biasa + らしいです。<br><b>な-adj:</b> な-adj + らしいです (bentuk sambungan dapat berbeda menurut konteks; contoh umum: 元気らしいです).",
+        "formula": "<b>Kata benda:</b> N + らしいです。<br><b>Kata kerja/KS-い:</b> bentuk biasa + らしいです。<br><b>KS-な:</b> KS-な + らしいです (bentuk sambungan dapat berbeda menurut konteks; contoh umum: 元気らしいです).",
         "meaning": "Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui)",
         "explanation": "<b>Status:</b> Pengayaan, bukan pola utama dalam susunan pelajaran Bab 47 edisi Minna no Nihongo II yang dipakai di sini. Pola ini dipertahankan karena ada dalam JSON asli dan berguna untuk memperluas pemahaman dugaan/kabar.<br><br><b>Fungsi:</b> らしい dapat menunjukkan kabar atau dugaan yang diperoleh dari informasi tidak langsung, serta dapat menyatakan bahwa sesuatu memiliki ciri khas yang sesuai dengan suatu kategori (子どもらしい = kekanak-kanakan/layaknya anak).<br><br><b>Perbedaan ringkas:</b> そうです (kabar) secara jelas meneruskan informasi; ようです menyimpulkan dari tanda; らしい sering memberi kesan informasi tidak langsung atau dugaan yang punya dasar. Jangan menerjemahkan ketiganya selalu sama; perhatikan sumber informasi dan nuansa kalimat.",
         "examples": [
@@ -1611,7 +1611,7 @@
       },
       {
         "pattern": "N／普通形 + みたいです（pengayaan/percakapan） — Seperti ... / tampaknya ... (kasual)",
-        "formula": "<b>Kata benda:</b> N + みたいです。<br><b>Kata kerja/い-adj:</b> bentuk biasa + みたいです。<br><b>な-adj:</b> な-adj + みたいです (atau みたいだ dalam bentuk biasa).<br>Untuk kemiripan sebagai keterangan: N + みたいに + V／Adj.",
+        "formula": "<b>Kata benda:</b> N + みたいです。<br><b>Kata kerja/KS-い:</b> bentuk biasa + みたいです。<br><b>KS-な:</b> KS-な + みたいです (atau みたいだ dalam bentuk biasa).<br>Untuk kemiripan sebagai keterangan: N + みたいに + V／Adj.",
         "meaning": "Seperti ... / tampaknya ... (kasual)",
         "explanation": "<b>Status:</b> Pengayaan percakapan. Bentuk ini tidak termasuk daftar inti 文型 Bab 47 pada buku yang digunakan, tetapi sangat berguna untuk komunikasi informal dan perbandingan.<br><br><b>Dua kegunaan:</b><br>1. <b>Kemiripan:</b> Nみたいです = seperti N (misalnya 雲が羊みたいです).<br>2. <b>Dugaan:</b> klausa biasa + みたいです = sepertinya… berdasarkan keadaan (雨が降っているみたいです).<br><br><b>Perbandingan dengan ようです:</b> maknanya sering mirip, tetapi ようです lebih formal/netral untuk tulisan atau situasi sopan, sedangkan みたいです terasa percakapan. Sebagai adverbia, Nみたいに dapat menerangkan cara: 子どもみたいに笑う (tertawa seperti anak kecil).",
         "examples": [

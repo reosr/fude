@@ -3423,13 +3423,13 @@
     "bab": 8,
     "level": "N5",
     "title": "Sifat dan Deskripsi",
-    "tips": "<b>い-adjektiva:</b> umumnya berakhir dengan い; bentuk negatifnya ～くないです. <b>な-adjektiva:</b> memakai じゃありません untuk bentuk negatif, dan memakai な sebelum kata benda. <br><b>Pengecualian:</b> いい → よくないです; きれい・ゆうめい termasuk な-adjektiva. <br><b>Kata keterangan:</b> とても + positif; あまり + negatif. <br><b>Pertanyaan deskripsi:</b> どうですか menanyakan kesan; どんな + N menanyakan jenis/karakteristik. <br><b>Pilihan benda:</b> どれ berdiri sendiri (“yang mana?”), sedangkan どの wajib diikuti kata benda. <br><b>Penghubung:</b> が dapat berarti “tetapi”; そして menambahkan informasi.",
+    "tips": "<b>KS-い:</b> umumnya berakhir dengan い; bentuk negatifnya ～くないです. <b>KS-な:</b> memakai じゃありません untuk bentuk negatif, dan memakai な sebelum kata benda. <br><b>Pengecualian:</b> いい → よくないです; きれい・ゆうめい termasuk KS-な. <br><b>Kata keterangan:</b> とても + positif; あまり + negatif. <br><b>Pertanyaan deskripsi:</b> どうですか menanyakan kesan; どんな + N menanyakan jenis/karakteristik. <br><b>Pilihan benda:</b> どれ berdiri sendiri (“yang mana?”), sedangkan どの wajib diikuti kata benda. <br><b>Penghubung:</b> が dapat berarti “tetapi”; そして menambahkan informasi.",
     "grammar": [
       {
-        "pattern": "N は い-adj／な-adj です — Menyatakan sifat atau keadaan",
-        "formula": "[Topik] + は + [い-adjektiva] + です。<br>[Topik] + は + [な-adjektiva] + です。<br>Contoh: 高いです／静かです。",
+        "pattern": "N は KS-い／KS-な です — Menyatakan sifat atau keadaan",
+        "formula": "[Topik] + は + [KS-い] + です。<br>[Topik] + は + [KS-な] + です。<br>Contoh: 高いです／静かです。",
         "meaning": "N bersifat ...",
-        "explanation": "Bab ini memperkenalkan dua kelompok kata sifat. い-adjektiva umumnya berakhir dengan い dan langsung dipakai sebelum です, misalnya 高いです. な-adjektiva tidak membutuhkan な sebelum です, misalnya 静かです. Perhatikan bahwa きれい dan ゆうめい termasuk な-adjektiva meskipun berakhir dengan bunyi い.",
+        "explanation": "Bab ini memperkenalkan dua kelompok kata sifat. KS-い umumnya berakhir dengan い dan langsung dipakai sebelum です, misalnya 高いです. KS-な tidak membutuhkan な sebelum です, misalnya 静かです. Perhatikan bahwa きれい dan ゆうめい termasuk KS-な meskipun berakhir dengan bunyi い.",
         "examples": [
           {
             "kanji": "<ruby>富士山<rt>ふじさん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>いです。",
@@ -3450,10 +3450,10 @@
         ]
       },
       {
-        "pattern": "い-adj くないです／な-adj じゃありません — Menyangkal sifat atau keadaan",
-        "formula": "い-adjektiva: [い-adj tanpa い terakhir] + くないです。<br>な-adjektiva: [な-adj] + じゃありません。<br>Pengecualian: いい → よくないです。",
+        "pattern": "KS-い くないです／KS-な じゃありません — Menyangkal sifat atau keadaan",
+        "formula": "KS-い: [KS-い tanpa い terakhir] + くないです。<br>KS-な: [KS-な] + じゃありません。<br>Pengecualian: いい → よくないです。",
         "meaning": "Tidak ...",
-        "explanation": "Untuk menegatifkan い-adjektiva, buang い terakhir lalu tambahkan くないです: 高い → 高くないです. Untuk な-adjektiva, tambahkan じゃありません setelah kata sifat: 静かじゃありません. いい adalah pengecualian: bentuk negatifnya よくないです, bukan いくないです. Bentuk ではありません lebih formal daripada じゃありません.",
+        "explanation": "Untuk menegatifkan KS-い, buang い terakhir lalu tambahkan くないです: 高い → 高くないです. Untuk KS-な, tambahkan じゃありません setelah kata sifat: 静かじゃありません. いい adalah pengecualian: bentuk negatifnya よくないです, bukan いくないです. Bentuk ではありません lebih formal daripada じゃありません.",
         "examples": [
           {
             "kanji": "この <ruby>本<rt>ほん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>くないです。",
@@ -3474,10 +3474,10 @@
         ]
       },
       {
-        "pattern": "い-adj + N／な-adj + な + N — Menerangkan kata benda dengan adjektiva",
-        "formula": "い-adjektiva: [い-adj] + [kata benda]。<br>な-adjektiva: [な-adj] + な + [kata benda]。<br>Kalimat: [frasa adjektiva + N] + は + ... + です。",
+        "pattern": "KS-い + N／KS-な + な + N — Menerangkan kata benda dengan kata sifat",
+        "formula": "KS-い: [KS-い] + [kata benda]。<br>KS-な: [KS-な] + な + [kata benda]。<br>Kalimat: [frasa kata sifat + N] + は + ... + です。",
         "meaning": "N yang ...",
-        "explanation": "Jika kata sifat menerangkan kata benda, letakkan kata sifat sebelum kata benda. い-adjektiva langsung diikuti kata benda tanpa tambahan. な-adjektiva membutuhkan な di antara kata sifat dan kata benda. Misalnya 高い車 (mobil mahal) dan 静かな町 (kota yang tenang). Jangan menulis 高いな車 atau 静か町.",
+        "explanation": "Jika kata sifat menerangkan kata benda, letakkan kata sifat sebelum kata benda. KS-い langsung diikuti kata benda tanpa tambahan. KS-な membutuhkan な di antara kata sifat dan kata benda. Misalnya 高い車 (mobil mahal) dan 静かな町 (kota yang tenang). Jangan menulis 高いな車 atau 静か町.",
         "examples": [
           {
             "kanji": "<ruby>新<rt>あたら</rt></ruby>しい <ruby>車<rt>くるま</rt></ruby>です。",
@@ -3499,9 +3499,9 @@
       },
       {
         "pattern": "とても／あまり + adj — Menyatakan tingkat sifat",
-        "formula": "Sangat: とても + [adjektiva positif] + です。<br>Tidak terlalu: あまり + [adjektiva negatif]。<br>Letakkan kata keterangan sebelum adjektiva.",
+        "formula": "Sangat: とても + [kata sifat positif] + です。<br>Tidak terlalu: あまり + [kata sifat negatif]。<br>Letakkan kata keterangan sebelum kata sifat.",
         "meaning": "Sangat ... / Tidak terlalu ...",
-        "explanation": "とても memperkuat sifat menjadi “sangat”. あまり umumnya dipakai bersama bentuk negatif untuk berarti “tidak terlalu”. Dua kata ini bukan perubahan bentuk adjektiva, melainkan kata keterangan yang diletakkan di depannya. Ungkapan tanya どうですか (bagaimana?) dan どんな + N (seperti apa?) juga sering dipakai untuk meminta deskripsi dalam percakapan pelajaran ini. Pertanyaan どうですか, どんな + N, dan どれ dibahas terpisah agar pengguna dapat mempelajari bentuk pertanyaan dan jawaban secara utuh.",
+        "explanation": "とても memperkuat sifat menjadi “sangat”. あまり umumnya dipakai bersama bentuk negatif untuk berarti “tidak terlalu”. Dua kata ini bukan perubahan bentuk kata sifat, melainkan kata keterangan yang diletakkan di depannya. Ungkapan tanya どうですか (bagaimana?) dan どんな + N (seperti apa?) juga sering dipakai untuk meminta deskripsi dalam percakapan pelajaran ini. Pertanyaan どうですか, どんな + N, dan どれ dibahas terpisah agar pengguna dapat mempelajari bentuk pertanyaan dan jawaban secara utuh.",
         "examples": [
           {
             "kanji": "<ruby>日本<rt>にほん</rt></ruby>は とても <ruby>便利<rt>べんり</rt></ruby>です。",
@@ -3523,9 +3523,9 @@
       },
       {
         "pattern": "N は どうですか — Menanyakan kesan atau pendapat",
-        "formula": "[Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。<br>Jawaban: [topik] + は + [い-adjektiva／な-adjektiva] + です。",
+        "formula": "[Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。<br>Jawaban: [topik] + は + [KS-い／KS-な] + です。",
         "meaning": "Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?",
-        "explanation": "どうですか digunakan untuk menanyakan kesan, pendapat, atau keadaan mengenai sesuatu yang sudah diketahui oleh lawan bicara, pernah dialami, dikunjungi, atau dibicarakan. Jawaban biasanya berupa deskripsi menggunakan adjektiva. Jangan menyamakan どうですか dengan どんな + kata benda: どう menanyakan kesan atau penilaian secara umum, sedangkan どんな meminta jenis atau karakteristik suatu benda/orang.",
+        "explanation": "どうですか digunakan untuk menanyakan kesan, pendapat, atau keadaan mengenai sesuatu yang sudah diketahui oleh lawan bicara, pernah dialami, dikunjungi, atau dibicarakan. Jawaban biasanya berupa deskripsi menggunakan kata sifat. Jangan menyamakan どうですか dengan どんな + kata benda: どう menanyakan kesan atau penilaian secara umum, sedangkan どんな meminta jenis atau karakteristik suatu benda/orang.",
         "examples": [
           {
             "kanji": "A: <ruby>日本<rt>にほん</rt></ruby>の <ruby>生活<rt>せいかつ</rt></ruby>は どうですか。<br>B: とても <ruby>楽<rt>たの</rt></ruby>しいです。",
@@ -3547,9 +3547,9 @@
       },
       {
         "pattern": "N1 は どんな N2 ですか — Menanyakan jenis atau karakteristik",
-        "formula": "[Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。<br>Jawaban: [topik] + は + [い-adj + N／な-adj + な + N] + です。<br>どんな harus langsung diikuti kata benda.",
+        "formula": "[Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。<br>Jawaban: [topik] + は + [KS-い + N／KS-な + な + N] + です。<br>どんな harus langsung diikuti kata benda.",
         "meaning": "N1 itu N2 yang seperti apa? / Seperti apa ...?",
-        "explanation": "どんな digunakan sebelum kata benda kategori untuk meminta lawan bicara menjelaskan jenis atau karakteristik sesuatu. Kata benda setelah どんな menunjukkan kategori yang sedang ditanyakan, misalnya どんな町 (kota seperti apa), どんな人 (orang seperti apa), atau どんな映画 (film seperti apa). Jawaban biasanya berupa frasa kata sifat + kata benda. Ingat aturan Bab 8: い-adjektiva langsung diikuti kata benda, sedangkan な-adjektiva membutuhkan な.",
+        "explanation": "どんな digunakan sebelum kata benda kategori untuk meminta lawan bicara menjelaskan jenis atau karakteristik sesuatu. Kata benda setelah どんな menunjukkan kategori yang sedang ditanyakan, misalnya どんな町 (kota seperti apa), どんな人 (orang seperti apa), atau どんな映画 (film seperti apa). Jawaban biasanya berupa frasa kata sifat + kata benda. Ingat aturan Bab 8: KS-い langsung diikuti kata benda, sedangkan KS-な membutuhkan な.",
         "examples": [
           {
             "kanji": "A: <ruby>奈良<rt>なら</rt></ruby>は どんな <ruby>町<rt>まち</rt></ruby>ですか。<br>B: <ruby>古<rt>ふる</rt></ruby>い <ruby>町<rt>まち</rt></ruby>です。",
@@ -3897,13 +3897,13 @@
     "bab": 9,
     "level": "N5",
     "title": "Kesukaan dan Kemampuan",
-    "tips": "<b>が</b> dipakai untuk menandai hal yang disukai, dikuasai, dipahami, atau dimiliki pada pola pelajaran ini. <br><b>Frasa penting:</b> 好き・嫌い・上手・下手 adalah な-adjektiva. <br><b>Kata keterangan:</b> よく, だいたい, 少し, あまり, ぜんぜん. あまり dan ぜんぜん umumnya dipakai bersama bentuk negatif. <br><b>どうして</b> menanyakan alasan; jawaban dapat diakhiri から.",
+    "tips": "<b>が</b> dipakai untuk menandai hal yang disukai, dikuasai, dipahami, atau dimiliki pada pola pelajaran ini. <br><b>Frasa penting:</b> 好き・嫌い・上手・下手 adalah KS-な. <br><b>Kata keterangan:</b> よく, だいたい, 少し, あまり, ぜんぜん. あまり dan ぜんぜん umumnya dipakai bersama bentuk negatif. <br><b>どうして</b> menanyakan alasan; jawaban dapat diakhiri から.",
     "grammar": [
       {
         "pattern": "N が 好きです／嫌いです — Menyatakan suka dan tidak suka",
         "formula": "[Orang/topik] + は + [hal yang disukai/tidak disukai] + が + 好き／嫌い + です。<br>Tingkat: とても／少し + 好きです; あまり + 好きじゃありません。",
         "meaning": "Menyukai/tidak menyukai N",
-        "explanation": "好き dan 嫌い adalah な-adjektiva yang menyatakan perasaan suka atau tidak suka. Hal yang disukai atau tidak disukai ditandai が, bukan を. Orang yang memiliki perasaan biasanya ditandai は. 嫌い sendiri sudah bermakna “tidak suka”; untuk mengatakan “tidak terlalu suka”, gunakan あまり好きじゃありません.",
+        "explanation": "好き dan 嫌い adalah KS-な yang menyatakan perasaan suka atau tidak suka. Hal yang disukai atau tidak disukai ditandai が, bukan を. Orang yang memiliki perasaan biasanya ditandai は. 嫌い sendiri sudah bermakna “tidak suka”; untuk mengatakan “tidak terlalu suka”, gunakan あまり好きじゃありません.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>音楽<rt>おんがく</rt></ruby>が <ruby>好<rt>す</rt></ruby>きです。",
@@ -3927,7 +3927,7 @@
         "pattern": "N が 上手です／下手です — Menyatakan tingkat kemahiran",
         "formula": "[Orang/topik] + は + [bidang/kegiatan] + が + 上手（じょうず）／下手（へた）+ です。",
         "meaning": "Mahir/tidak mahir dalam N",
-        "explanation": "上手 dan 下手 adalah な-adjektiva. Bidang atau kegiatan yang dinilai kemampuannya ditandai が. 上手 berarti mahir/pandai, sedangkan 下手 berarti kurang mahir. Dalam percakapan, berhati-hatilah menyebut diri sendiri 上手 karena dapat terdengar menyombongkan diri; gunakan ungkapan yang lebih rendah hati bila perlu.",
+        "explanation": "上手 dan 下手 adalah KS-な. Bidang atau kegiatan yang dinilai kemampuannya ditandai が. 上手 berarti mahir/pandai, sedangkan 下手 berarti kurang mahir. Dalam percakapan, berhati-hatilah menyebut diri sendiri 上手 karena dapat terdengar menyombongkan diri; gunakan ungkapan yang lebih rendah hati bila perlu.",
         "examples": [
           {
             "kanji": "ミラーさんは <ruby>日本語<rt>にほんご</rt></ruby>が <ruby>上手<rt>じょうず</rt></ruby>です。",
@@ -3999,7 +3999,7 @@
         "pattern": "Alasan + から — Menyatakan alasan",
         "formula": "[Kalimat yang menyatakan alasan] + から、+ [akibat/keputusan/permintaan]。<br>Pertanyaan: どうして + [kalimat] + か。<br>Jawaban: [alasan] + から。",
         "meaning": "Karena ..., maka ... / Mengapa ...?",
-        "explanation": "から diletakkan setelah klausa alasan. Setelah から, pembicara menyampaikan akibat, keputusan, atau permintaan. Untuk menanyakan alasan, gunakan どうして. Dalam jawaban singkat, alasan + から sudah cukup jika akibatnya sudah diketahui dari pertanyaan. Bentuk alasan dapat berupa kalimat nomina/adjektiva dengan です atau klausa kata kerja sesuai konteks.",
+        "explanation": "から diletakkan setelah klausa alasan. Setelah から, pembicara menyampaikan akibat, keputusan, atau permintaan. Untuk menanyakan alasan, gunakan どうして. Dalam jawaban singkat, alasan + から sudah cukup jika akibatnya sudah diketahui dari pertanyaan. Bentuk alasan dapat berupa kalimat nomina/kata sifat dengan です atau klausa kata kerja sesuai konteks.",
         "examples": [
           {
             "kanji": "<ruby>時間<rt>じかん</rt></ruby>が ありませんから、テレビを <ruby>見<rt>み</rt></ruby>ません。",
