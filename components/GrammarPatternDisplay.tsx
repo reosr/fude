@@ -72,11 +72,18 @@ export type GrammarDialogueTurn = {
   translation: string;
 };
 
+type GrammarTeachingSection = {
+  heading: string;
+  paragraphs?: string[];
+  points?: string[];
+};
+
 type GrammarPatternDisplayProps = {
   title?: string;
   intro?: ReactNode;
   formula?: string;
   explanation?: string;
+  teachingSections?: GrammarTeachingSection[];
   note?: ReactNode;
   examples?: GrammarPatternExample[];
   dialogue?: GrammarDialogueTurn[];
@@ -1265,6 +1272,7 @@ export default function GrammarPatternDisplay({
   intro,
   formula,
   explanation,
+  teachingSections = [],
   note,
   examples = [],
   dialogue = [],
@@ -1380,6 +1388,35 @@ export default function GrammarPatternDisplay({
             <GrammarInlineText value={openingText} className="block text-sm leading-7 text-[#E5E1D8] md:text-base" />
           ) : openingText}
         </div>
+      )}
+
+      {teachingSections.length > 0 && (
+        <section className="space-y-4 rounded-xl border border-white/[0.08] bg-[#1B1D22] p-4 md:p-5">
+          {teachingSections.map((section, index) => (
+            <div
+              key={`${section.heading}-${index}`}
+              className={index > 0 ? "space-y-2 border-t border-white/[0.09] pt-4" : "space-y-2"}
+            >
+              <h5 className="text-sm font-bold leading-6 text-[#D6AD4F] md:text-base">{section.heading}</h5>
+              {section.paragraphs?.map((paragraph, paragraphIndex) => (
+                <GrammarInlineText
+                  key={paragraphIndex}
+                  value={paragraph}
+                  className="block text-sm leading-7 text-[#C7C1B5] md:text-base"
+                />
+              ))}
+              {section.points && section.points.length > 0 && (
+                <ul className="list-disc space-y-1.5 pl-5 marker:text-[#D6AD4F]">
+                  {section.points.map((point, pointIndex) => (
+                    <li key={pointIndex}>
+                      <GrammarInlineText value={point} className="text-sm leading-7 text-[#C7C1B5] md:text-base" />
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          ))}
+        </section>
       )}
 
       {(formula || firstExample) && (
