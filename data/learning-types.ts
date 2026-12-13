@@ -51,6 +51,7 @@ export interface LearningChapterConclusion {
 export interface LearningGrammarEntry {
   level?: string;
   pattern: string;
+  displayPattern?: string;
   formula?: string;
   meaning?: string;
   explanation?: string;
