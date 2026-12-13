@@ -1010,7 +1010,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "10:5": {
-    formulaSegments: [s("[Contoh benda 1]", "subject"), s(" + や", "relation"), s(" + [contoh benda 2]", "subject"), s(" + など + が", "subject"), s(" + あります／います。", "action")],
+    formulaSegments: [s("[Contoh benda 1]", "subject"), s(" + や", "relation"), s(" + [contoh benda 2]", "subject"), s(" + など", "relation"), s(" + が", "subject"), s(" + あります／います。", "action")],
     examples: [
       example([{text:"部屋",role:"location"},{text:"に",role:"location"},{text:"机",role:"subject"},{text:"や",role:"relation"},{text:"ベッド",role:"subject"},{text:"など",role:"relation"},{text:"が",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di kamar",role:"location"},{text:" ada meja, tempat tidur, dan sebagainya.",role:"subject"}]),
       example([{text:"公園",role:"location"},{text:"に",role:"location"},{text:"木",role:"subject"},{text:"や",role:"relation"},{text:"花",role:"subject"},{text:"など",role:"relation"},{text:"が",role:"subject"},{text:"あります。",role:"action"}],[{text:"Di taman",role:"location"},{text:" ada pohon, bunga, dan sebagainya.",role:"subject"}]),
