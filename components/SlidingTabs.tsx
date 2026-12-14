@@ -32,6 +32,12 @@ export default function SlidingTabs<T extends string>({
         width: active.offsetWidth,
         height: active.offsetHeight,
       };
+      if (container.scrollWidth > container.clientWidth + 1) {
+        container.scrollTo({
+          left: Math.max(0, next.left - (container.clientWidth - next.width) / 2),
+          behavior: "smooth",
+        });
+      }
       setBox((prev) =>
         prev && prev.left === next.left && prev.top === next.top && prev.width === next.width && prev.height === next.height
           ? prev
@@ -49,10 +55,10 @@ export default function SlidingTabs<T extends string>({
   return (
     <div
       ref={containerRef}
-      className={`relative flex ${
+      className={`relative flex max-w-full min-w-0 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${
         solid
           ? "p-1 rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/50 backdrop-blur-xl"
-          : "flex-wrap gap-2"
+          : "flex-nowrap gap-1.5 sm:gap-2"
       } ${className}`}
     >
       {box && (
@@ -75,8 +81,8 @@ export default function SlidingTabs<T extends string>({
             data-active={active}
             aria-pressed={active}
             onClick={() => onChange(option.key)}
-            className={`relative z-10 whitespace-nowrap text-xs transition-colors duration-300 motion-reduce:transition-none ${
-              solid ? "flex-1 rounded-full px-3 py-2.5 font-bold" : "shrink-0 rounded-full border px-3 py-1.5 font-semibold"
+            className={`relative z-10 whitespace-nowrap text-[11px] sm:text-xs transition-colors duration-300 motion-reduce:transition-none ${
+              solid ? "flex-1 rounded-full px-2.5 py-2.5 font-bold sm:px-3" : "shrink-0 rounded-full border px-2.5 py-1.5 font-semibold sm:px-3"
             } ${
               solid
                 ? active
@@ -89,7 +95,7 @@ export default function SlidingTabs<T extends string>({
           >
             {option.label}
             {option.count !== undefined && (
-              <span className="ml-1.5 text-[10px] font-medium tabular-nums opacity-60">{option.count}</span>
+              <span className={`ml-1 text-[10px] font-medium tabular-nums opacity-60 sm:ml-1.5 ${solid ? "max-sm:hidden" : ""}`}>{option.count}</span>
             )}
           </button>
         );
