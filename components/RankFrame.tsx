@@ -148,7 +148,7 @@ const WISP_POSITIONS: [number, number][] = [
   [70, 72], [50, 78], [4, 10], [96, 10], [40, 76],
 ];
 
-function AuraLayers({ aura, compact }: { aura: Aura; compact: boolean }) {
+function AuraLayers({ aura, compact, fullEffects }: { aura: Aura; compact: boolean; fullEffects: boolean }) {
   const [c1, c2, c3] = aura.colors;
   const size = (compact ? 0.22 : 0.26) * (0.7 + aura.strength * 0.3);
   const blur = (compact ? 5 : 12) * (0.8 + aura.strength * 0.2);
@@ -159,7 +159,7 @@ function AuraLayers({ aura, compact }: { aura: Aura; compact: boolean }) {
   const swirlA = `conic-gradient(from 0deg, rgba(${c1},0.95), rgba(${c1},0) 22%, rgba(${c2},0.9) 38%, rgba(${c2},0) 58%, rgba(${c3},0.9) 76%, rgba(${c1},0.95))`;
   const swirlB = `conic-gradient(from 120deg, rgba(${c3},0.85), rgba(${c3},0) 25%, rgba(${c1},0.9) 45%, rgba(${c1},0) 65%, rgba(${c2},0.85) 85%, rgba(${c3},0.85))`;
 
-  const wispCount = compact ? Math.min(aura.wisps, 6) : aura.wisps;
+  const wispCount = fullEffects ? aura.wisps : compact ? Math.min(aura.wisps, 6) : aura.wisps;
   const wispWidth = compact ? "17%" : "14%";
   const wispHeight = compact ? "34%" : "42%";
 
@@ -245,7 +245,7 @@ const RANK_FRAME_CSS = `
 @keyframes rf-rise {
   0% { transform: translate(-50%, 0) scale(0.5); opacity: 0; }
   15% { opacity: 1; }
-  100% { transform: translate(-50%, -72px) scale(1); opacity: 0; }
+  100% { transform: translate(-50%, var(--rf-rise-distance, -72px)) scale(1); opacity: 0; }
 }
 @keyframes rf-float {
   0%, 100% { transform: translate(-50%, 0); }
@@ -898,6 +898,7 @@ function DarkFrame({
   tierIndex,
   className,
   compact,
+  fullEffects,
   innerBackground,
   overlay,
   stars,
@@ -907,12 +908,14 @@ function DarkFrame({
   tierIndex: number;
   className: string;
   compact: boolean;
+  fullEffects: boolean;
   innerBackground: string;
   overlay?: ReactNode;
   stars: number;
   still: boolean;
   children: ReactNode;
 }) {
+  const showFullEffects = !compact || fullEffects;
   const look = DARK_LOOKS[tierIndex];
   const c = look.color;
   const a = look.accent;
@@ -921,14 +924,14 @@ function DarkFrame({
   const k = look.corona;
   const thickness = compact ? look.thickness[0] : look.thickness[1];
   const ringBase = tierIndex === 0 ? "linear-gradient(135deg,#4a4a55,#15151a)" : obsidian(c, a);
-  const boltCount = compact ? 0 : look.bolts;
-  const shardCount = compact ? Math.min(look.shards, 4) : look.shards;
+  const boltCount = showFullEffects ? look.bolts : 0;
+  const shardCount = showFullEffects ? look.shards : Math.min(look.shards, 4);
 
   const tones: Record<Tone, string> = { c, a, h: hot, k: "0,0,0" };
 
   // Lapisan: warna dulu, asap hitam di atasnya, urat cahaya paling atas. Dock hanya 3 lapisan.
   const layers = useMemo(() => {
-    const picked = compact ? look.layers.slice(0, 3) : look.layers;
+    const picked = showFullEffects ? look.layers : look.layers.slice(0, 3);
     return picked
       .map((layer, index) => ({ layer, index }))
       .sort((p, q) => TONE_ORDER[p.layer.tone] - TONE_ORDER[q.layer.tone] || p.index - q.index)
@@ -936,10 +939,10 @@ function DarkFrame({
         layer,
         image: noiseImage(layer.tone === "c" ? c : layer.tone === "a" ? a : layer.tone === "h" ? hot : "0,0,0", layer.fx, layer.fy, layer.seed),
       }));
-  }, [look, compact, c, a, hot]);
+  }, [look, showFullEffects, c, a, hot]);
 
-  const particles = useMemo(() => (compact ? [] : buildParticles(look, tierIndex)), [look, tierIndex, compact]);
-  const arcs = useMemo(() => (compact ? [] : buildArcs(look.arcs, tierIndex)), [look.arcs, tierIndex, compact]);
+  const particles = useMemo(() => (showFullEffects ? buildParticles(look, tierIndex) : []), [look, tierIndex, showFullEffects]);
+  const arcs = useMemo(() => (showFullEffects ? buildArcs(look.arcs, tierIndex) : []), [look.arcs, tierIndex, showFullEffects]);
 
   const rootStyle = {
     "--rf-c": c,
@@ -986,7 +989,7 @@ function DarkFrame({
         )}
 
         {/* Lingkaran sihir di belakang foto: bintang berputar, dan cincin ganda yang berputar berlawanan */}
-        {!compact && look.sigil && (
+        {showFullEffects && look.sigil && (
           <>
             <svg
               aria-hidden
@@ -1028,7 +1031,7 @@ function DarkFrame({
         )}
 
         {/* Pita aksara kanji yang berputar pelan di antara dua cincin sihir */}
-        {!compact && look.glyphs > 0 && (
+        {showFullEffects && look.glyphs > 0 && (
           <span className="rf-a-spin absolute" style={{ inset: "-17%", animationDuration: "120s" }}>
             {Array.from({ length: look.glyphs }, (_, i) => {
               const deg = (360 / look.glyphs) * i;
@@ -1043,11 +1046,11 @@ function DarkFrame({
                     transform: `translate(-50%, -50%) rotate(${90 - deg}deg)`,
                     fontStyle: "normal",
                     fontFamily: "serif",
-                    fontSize: 12,
+                    fontSize: compact ? 7 : 12,
                     fontWeight: 700,
                     lineHeight: 1,
                     color: `rgb(${hot})`,
-                    textShadow: `0 0 6px rgba(${c},1), 0 0 12px rgba(${c},0.6)`,
+                    textShadow: `0 0 ${compact ? 3 : 6}px rgba(${c},1), 0 0 ${compact ? 6 : 12}px rgba(${c},0.6)`,
                   }}
                 >
                   {GLYPHS[i % GLYPHS.length]}
@@ -1071,12 +1074,12 @@ function DarkFrame({
         )}
 
         {/* Sayap bayangan (rank atas) */}
-        {!compact && look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2 | 3} />}
+        {showFullEffects && look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2 | 3} />}
 
         {/* Lapisan aura yang bergulir naik */}
         {layers.map(({ layer, image }, i) => {
           const shape = SHAPES[layer.shape];
-          const reach = compact ? 0.8 : look.reach > 1 ? 1 + (look.reach - 1) * 0.4 : look.reach;
+          const reach = showFullEffects ? (look.reach > 1 ? 1 + (look.reach - 1) * 0.4 : look.reach) : 0.8;
           return (
             <span
               key={i}
@@ -1116,7 +1119,7 @@ function DarkFrame({
         })}
 
         {/* Tanduk (rank atas) */}
-        {!compact && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} />}
+        {showFullEffects && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} />}
 
         {/* Garis cahaya tipis dan bara yang terbang naik */}
         {particles.map((p, i) => (
@@ -1365,7 +1368,7 @@ function DarkFrame({
         <SpiritOrbs
           kind="dark"
           tierIndex={tierIndex}
-          count={Math.min(look.orbs, compact ? 4 : 10)}
+          count={Math.min(look.orbs, showFullEffects ? 10 : 4)}
           color={c}
           accent={a}
           hot={hot}
@@ -1605,8 +1608,10 @@ type RankFrameProps = {
   level: number;
   /** Ukuran bingkai: beri lewat className (mis. "h-full w-full" atau "h-[164px] w-[164px]"). */
   className?: string;
-  /** true untuk dock (cincin lebih tipis, efek lebih kecil, tanpa bara naik). */
+  /** true untuk dock (ukuran/cincin tetap ringkas). */
   compact?: boolean;
+  /** Aktifkan seluruh lapisan efek tanpa mengubah ukuran ringkas. */
+  fullEffects?: boolean;
   /** "ring" = cincin dengan orbit dan kilau, "aura" = energi berpendar. Bawaan: DEFAULT_VARIANT. */
   variant?: RankFrameVariant;
   /** Paksa sisi tertentu. Bawaan: pilihan pemain (useRankSide). */
@@ -1769,7 +1774,7 @@ function LightWingPair({
   );
 }
 
-function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }) {
+function LightExtras({ tierIndex, crown, compact }: { tierIndex: number; crown: boolean; compact: boolean }) {
   const uid = useId().replace(/:/g, "");
   const x = LIGHT_EXTRAS[tierIndex] ?? LIGHT_EXTRAS[LIGHT_EXTRAS.length - 1];
   if (!x.wings && !x.halo && !x.pillar && !x.motes && !x.feathers && !x.sigil && !x.glyphs) return null;
@@ -1873,7 +1878,8 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
             top: "58%",
             animationDelay: `${i * 0.55}s`,
             animationDuration: `${3.2 + (i % 3) * 0.5}s`,
-          }}
+            "--rf-rise-distance": compact ? "-28px" : "-72px",
+          } as CSSProperties}
         />
       ))}
 
@@ -1911,6 +1917,7 @@ export default function RankFrame({
   level,
   className = "",
   compact = false,
+  fullEffects = false,
   variant,
   side,
   tier: forcedTier,
@@ -1941,12 +1948,14 @@ export default function RankFrame({
   const activeVariant: RankFrameVariant =
     IS_DEV && styleOverride ? styleOverride : variant ?? storedVariant;
   const storedSide = useRankSide();
+  const showFullEffects = !compact || fullEffects;
   if ((side ?? storedSide) === "dark") {
     return (
       <DarkFrame
         tierIndex={tierIndex}
         className={className}
         compact={compact}
+        fullEffects={fullEffects}
         innerBackground={innerBackground}
         overlay={overlay}
         stars={stars}
@@ -1990,13 +1999,13 @@ export default function RankFrame({
     <div className={"relative " + className + (still ? " rf-still" : "")} style={rootStyle} data-rank-tier={tierIndex}>
       <style>{RANK_FRAME_CSS}</style>
 
-      {!compact && <LightExtras tierIndex={tierIndex} crown={tier.crown !== null} />}
+      {showFullEffects && <LightExtras tierIndex={tierIndex} crown={tier.crown !== null} compact={compact} />}
 
       {/* Dekorasi di belakang avatar (ikut berganti warna di Tenkaichi) */}
       <div
         aria-hidden
         className={"rf-fx pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}      >
-        {isAura && aura && <AuraLayers aura={aura} compact={compact} />}
+        {isAura && aura && <AuraLayers aura={aura} compact={compact} fullEffects={fullEffects} />}
 
         {tier.rays > 0 && (
           <span
@@ -2125,7 +2134,7 @@ export default function RankFrame({
         <SpiritOrbs
           kind="light"
           tierIndex={tierIndex}
-          count={Math.min(tier.orbits.reduce((sum, orbit) => sum + orbit.count, 0), compact ? 4 : 8)}
+          count={Math.min(tier.orbits.reduce((sum, orbit) => sum + orbit.count, 0), showFullEffects ? 8 : 4)}
           color={tier.color}
           accent="255,255,255"
           hot="255,255,255"
@@ -2157,7 +2166,7 @@ export default function RankFrame({
       })}
 
       {/* Bara/percikan naik, hanya di tampilan penuh (profil) */}
-      {!compact && !isAura &&
+      {showFullEffects && !isAura &&
         Array.from({ length: tier.rise }, (_, index) => (
           <span
             key={index}
@@ -2168,7 +2177,8 @@ export default function RankFrame({
               top: "58%",
               animationDelay: `${index * 0.55}s`,
               animationDuration: `${3.2 + (index % 3) * 0.5}s`,
-            }}
+              "--rf-rise-distance": compact ? "-28px" : "-72px",
+            } as CSSProperties}
           />
         ))}
 
