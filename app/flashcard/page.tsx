@@ -249,7 +249,7 @@ useEffect(() => {
   if (!trackReady) return;
   let active = true;
   const loadData = async () => {
-    setIsLoaded(false);
+    // Keep Flashcard mounted so SlidingTabs can animate between tracks.
     try {
       const result = await getUnlockedVocab(isAdmin ? 50 : getProgress(), {
         track: sourceFilter,
