@@ -3205,15 +3205,6 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   },
 };
 
-function stripMinnaRuby(value: string): string {
-  return value
-    .replace(/<ruby>([\s\S]*?)<rt>[\s\S]*?<\/rt><\/ruby>/g, "$1")
-    .replace(/<br\s*\/?>/gi, " ")
-    .replace(/<[^>]+>/g, "")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
 function inferMinnaExampleRole(bab: number, pattern: string): GrammarRole {
   const text = pattern.toLowerCase();
   if (/(jumlah|penghitung|frekuensi|durasi|waktu tempuh|ぐらい|だけ)/i.test(text)) return "quantity";
@@ -3242,7 +3233,8 @@ export function getMinnaGrammarVisual(
   const config = MINNA_ADDITIONAL_VISUALS[key];
   const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
   const visualExamples = examples.map((item) => {
-    const japanese = stripMinnaRuby(item.kanji ?? "");
+    // Preserve the source ruby tags; ColorSegments renders them inside the color span.
+    const japanese = (item.kanji ?? "").trim();
     const translation = (item.id ?? item.translation ?? "").trim();
     return example(
       japanese ? [s(japanese, role)] : [],
