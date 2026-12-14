@@ -922,5 +922,77 @@
  "20:4:6": {
   "jp": "-:A：|time:きのう、|question:どこへ|action:行った？|-:B：|relation:友達と|destination:デパートへ|action:行った。",
   "id": "-:A: |time:Kemarin|action: pergi|question: ke mana?|-: B: |action:Pergi|destination: ke department store|relation: bersama teman."
+ },
+ "20:0:0": {
+  "jp": "time:毎日|destination:学校へ|action:行く。",
+  "id": "subject:Saya|action: pergi|destination: ke sekolah|time: setiap hari."
+ },
+ "20:0:2": {
+  "jp": "time:昨日|object:映画を|action:見た。",
+  "id": "time:Kemarin|subject: saya|action: menonton|object: film."
+ },
+ "20:0:4": {
+  "jp": "time:明日|relation:友達と|action:会う。",
+  "id": "time:Besok|subject: saya|action: bertemu|relation: teman."
+ },
+ "20:0:6": {
+  "jp": "topic:母は|time:毎朝、|object:コーヒーを|action:飲む。",
+  "id": "topic:Ibu|action: minum|object: kopi|time: setiap pagi."
+ },
+ "20:1:0": {
+  "jp": "topic:この本は|predicate:高い。",
+  "id": "topic:Buku ini|predicate: mahal."
+ },
+ "20:2:0": {
+  "jp": "topic:この町は|predicate:静かだ。",
+  "id": "topic:Kota ini|predicate: tenang."
+ },
+ "20:2:4": {
+  "jp": "topic:この町は|predicate:にぎやかだ。",
+  "id": "topic:Kota ini|predicate: ramai."
+ },
+ "20:3:0": {
+  "jp": "topic:わたしは|predicate:学生だ。",
+  "id": "topic:Saya|predicate: pelajar."
+ },
+ "20:3:4": {
+  "jp": "topic:田中さんは|predicate:会社員だ。",
+  "id": "topic:Tanaka|predicate: adalah karyawan perusahaan."
+ },
+ "21:4:3": {
+  "jp": "topic:この商品は、|method:使いやすいという点で|predicate:人気があります。",
+  "id": "topic:Produk ini|predicate: populer|method: dari segi|object: kemudahan penggunaannya."
+ },
+ "22:0:6": {
+  "jp": "modifier:日本語の|subject:先生が|action:来ました。",
+  "id": "subject:Guru|modifier: bahasa Jepang itu|action: datang."
+ },
+ "22:0:9": {
+  "jp": "modifier:面白かった|object:映画を|time:もう一度|action:見たいです。",
+  "id": "subject:Saya|action: ingin menonton|time: sekali lagi|object: film yang dahulu menarik."
+ },
+ "22:0:10": {
+  "jp": "modifier:高くなかった|object:服を|action:買いました。",
+  "id": "subject:Saya|action: membeli|object: pakaian yang tidak mahal."
+ },
+ "22:0:11": {
+  "jp": "modifier:静かな|location:町に|action:住みたいです。",
+  "id": "subject:Saya|action: ingin tinggal|location: di kota yang tenang."
+ },
+ "22:0:16": {
+  "jp": "modifier:医者じゃない|subject:人も|location:病院で|action:働いています。",
+  "id": "subject:Orang|modifier: yang bukan dokter|relation: juga|action: bekerja|location: di rumah sakit."
+ },
+ "22:3:2": {
+  "jp": "location:あそこで|modifier:歌っている|topic:人は|predicate:田中さんです。",
+  "id": "topic:Orang|modifier: yang sedang bernyanyi|location: di sana|predicate: adalah Tanaka."
+ },
+ "46:4:3": {
+  "jp": "subject:彼が|object:このことを|action:知らない|predicate:はずがありません。",
+  "id": "predicate:Tidak mungkin|subject: dia|action: tidak mengetahui|object: hal ini."
+ },
+ "50:2:8": {
+  "jp": "relation:では、|object:お茶を|action:いただきます。",
+  "id": "relation:Kalau begitu,|subject: saya akan|action: minum|object: teh."
  }
 }
