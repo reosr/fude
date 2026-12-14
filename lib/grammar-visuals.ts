@@ -3737,16 +3737,6 @@ const MINNA_VERB_SOU_TABLE = formulaTable(
   "Jangan samakan dengan bentuk そうです untuk kabar/伝聞; bentuk kabar memakai kalimat bentuk biasa + そうです.",
 );
 
-const MINNA_VERB_SUFFIX_TABLE = formulaTable(
-  "Tabel membentuk ～すぎます、～やすい、dan ～にくい",
-  ["Pola", "Langkah perubahan", "Contoh"],
-  [
-    ["KK + すぎます", "Hilangkan ます dari bentuk ます, lalu tambahkan すぎます.", "読みます → 読み → 読みすぎます"],
-    ["KK + やすい", "Hilangkan ます, lalu tambahkan やすい.", "読みます → 読み → 読みやすい"],
-    ["KK + にくい", "Hilangkan ます, lalu tambahkan にくい.", "読みます → 読み → 読みにくい"],
-  ],
-  "Hasil gabungan ～やすい／～にくい berubah seperti KS-い: 読みやすい → 読みやすくない／読みやすかった.",
-);
 
 const MINNA_MASU_STEM_TABLE = formulaTable(
   "Cara mendapatkan pangkal kata kerja bentuk ます",
@@ -3789,7 +3779,7 @@ const MINNA_HONORIFIC_REQUEST_TABLE = formulaTable(
   [
     ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu ください.", "待ちます → 待ち → お待ちください\n読みます → 読み → お読みください"],
     ["Kata benda verbal", "Gunakan ご + kata benda verbal + ください untuk ungkapan yang lazim.", "確認します → ご確認ください\n記入します → ご記入ください"],
-    ["Bentuk khusus", "Gunakan ungkapan hormat yang sudah tetap.", "見る → ご覧ください\n行く／来る／いる → いらっしゃいませ／いらっしゃいます"],
+    ["Bentuk khusus", "Gunakan ungkapan hormat yang sudah tetap.", "見る → ご覧ください"],
   ],
   "Pola ini digunakan untuk meminta atau mempersilakan lawan bicara melakukan sesuatu. Jangan digunakan untuk tindakan diri sendiri.",
 );
