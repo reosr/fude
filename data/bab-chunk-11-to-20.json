@@ -1739,7 +1739,7 @@
         "examples": [
           {
             "kanji": "<ruby>新<rt>あたら</rt></ruby>しい <ruby>自転車<rt>じてんしゃ</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しいです。",
-            "id": "Saya ingin sepeda baru. (positif)"
+            "id": "Saya ingin memiliki sepeda baru. (positif)"
           },
           {
             "kanji": "<ruby>今<rt>いま</rt></ruby>は <ruby>車<rt>くるま</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しくないです。",
@@ -1757,6 +1757,37 @@
             "kanji": "<ruby>何<rt>なに</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しいですか。",
             "id": "Kamu ingin apa? (pertanyaan)"
           }
+        ],
+        "displayPattern": "ほしいです — Mengungkapkan keinginan terhadap benda",
+        "teachingSections": [
+          {
+            "heading": "Apa yang disampaikan oleh ほしいです?",
+            "paragraphs": [
+              "Gunakan ほしいです ketika kamu menginginkan suatu benda atau ingin memilikinya. Yang dibicarakan adalah benda yang kamu inginkan, bukan tindakan yang akan kamu lakukan.",
+              "Contohnya, <ruby>新<rt>あたら</rt></ruby>しい <ruby>自転車<rt>じてんしゃ</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しいです berarti “Saya ingin memiliki sepeda baru”. Kalimat ini menyatakan keinginan terhadap sepeda itu sendiri."
+            ]
+          },
+          {
+            "heading": "Mengapa benda yang diinginkan memakai が?",
+            "points": [
+              "Pola dasarnya adalah orang/topik + は + benda yang diinginkan + が + ほしいです. は memperkenalkan siapa atau apa yang sedang dibicarakan, sedangkan が menandai benda yang diinginkan.",
+              "Contoh: <ruby>私<rt>わたし</rt></ruby>は <ruby>車<rt>くるま</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しいです. Artinya “Saya ingin mobil”. Benda yang diinginkan bukan objek tindakan membeli, jadi gunakan が dalam pola dasar ini.",
+              "Untuk bertanya kepada lawan bicara, kamu dapat memakai 何がほしいですか (kamu ingin apa?). Dalam penggunaan dasar, ほしい terutama menyatakan keinginan pembicara; jangan langsung menganggap bentuk ini sebagai cara standar untuk menyatakan keinginan orang ketiga."
+            ]
+          },
+          {
+            "heading": "Mengubah ほしい menjadi negatif dan lampau",
+            "points": [
+              "ほしい termasuk KS-い, sehingga perubahan akhirnya mengikuti pola KS-い. Positif: ほしいです (ingin); negatif: ほしくないです (tidak ingin).",
+              "Untuk lampau positif, ubah い menjadi かった: ほしかったです (dahulu ingin). Untuk lampau negatif, gunakan ほしくなかったです (dahulu tidak ingin).",
+              "Perhatikan bahwa yang berubah adalah kata ほしい, bukan kata benda sebelumnya. Contohnya, <ruby>去年<rt>きょねん</rt></ruby>は <ruby>車<rt>くるま</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しかったです berarti “Tahun lalu saya ingin mobil”."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai を untuk benda yang diinginkan dalam pola dasar ほしいです. Gunakan が: 車がほしいです.",
+          "Jangan menyamakan ほしいです dengan ～たいです. ほしい untuk benda yang diinginkan, sedangkan ～たい untuk tindakan yang ingin dilakukan.",
+          "Jangan otomatis memakai ほしいです untuk menyimpulkan keinginan orang ketiga. Pada tingkat dasar, pola ini terutama menyatakan keinginan pembicara atau digunakan dalam pertanyaan langsung kepada lawan bicara."
         ]
       },
       {
@@ -1785,6 +1816,36 @@
             "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>何<rt>なに</rt></ruby>を したいですか。",
             "id": "Apa yang ingin kamu lakukan pada akhir pekan? (pertanyaan)"
           }
+        ],
+        "displayPattern": "～たいです — Ingin melakukan suatu tindakan",
+        "teachingSections": [
+          {
+            "heading": "Kapan menggunakan ～たいです?",
+            "paragraphs": [
+              "Gunakan ～たいです ketika kamu ingin melakukan suatu kegiatan atau tindakan. Berbeda dari ほしいです yang menyatakan keinginan terhadap benda, ～たい menjelaskan tindakan yang ingin dilakukan.",
+              "Contoh: <ruby>日本<rt>にほん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きたいです berarti “Saya ingin pergi ke Jepang”. Yang diinginkan adalah kegiatan pergi, bukan benda bernama Jepang."
+            ]
+          },
+          {
+            "heading": "Cara membentuk ～たいです",
+            "points": [
+              "Mulailah dari kata kerja bentuk ます. Hilangkan bagian ます, kemudian tambahkan たいです. Contoh: <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べたいです; <ruby>飲<rt>の</rt></ruby>みます → <ruby>飲<rt>の</rt></ruby>みたいです.",
+              "Untuk kata kerja tidak beraturan, bentuknya juga mengikuti pangkalnya: します → したいです dan <ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>き</rt></ruby>たいです (きたいです).",
+              "～たい berubah seperti KS-い. Bentuk negatifnya ～たくないです, lampau positifnya ～たかったです, dan lampau negatifnya ～たくなかったです. Misalnya、<ruby>食<rt>た</rt></ruby>べたい → <ruby>食<rt>た</rt></ruby>べたくない."
+            ]
+          },
+          {
+            "heading": "Partikel dan orang yang menyatakan keinginan",
+            "paragraphs": [
+              "Jika tindakan memiliki objek, partikel objek biasanya tetap digunakan. Contoh: <ruby>野菜<rt>やさい</rt></ruby>を <ruby>食<rt>た</rt></ruby>べたいです berarti “Saya ingin makan sayur”. Dalam konteks tertentu, が juga dapat muncul sebagai penanda hal yang diinginkan, tetapi untuk pola dasar, pertahankan を seperti pada contoh.",
+              "Pola ini terutama dipakai untuk menyatakan keinginan pembicara atau menanyakan keinginan lawan bicara secara langsung, misalnya 週末、何をしたいですか (apa yang ingin kamu lakukan pada akhir pekan?)."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan たい langsung setelah bentuk lengkap ます. Hilangkan ます terlebih dahulu: 食べます → 食べたいです, bukan 食べますたいです.",
+          "Jangan mengubah ～たい dengan aturan kata kerja biasa. ～たい berperilaku seperti KS-い: たくない, たかった, dan たくなかった.",
+          "Jangan tertukar antara benda yang diinginkan dan tindakan yang ingin dilakukan. “Ingin sepeda” memakai Nがほしい; “ingin membeli sepeda” memakai 自転車を買いたい."
         ]
       },
       {
@@ -1809,6 +1870,36 @@
             "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>に <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Hari Minggu saya pergi berbelanja. (tujuan berupa kata benda)"
           }
+        ],
+        "displayPattern": "Tempat + tujuan tindakan + kata kerja perpindahan",
+        "teachingSections": [
+          {
+            "heading": "Menyebutkan tempat sekaligus tujuan pergi",
+            "paragraphs": [
+              "Kadang-kadang kamu tidak hanya ingin mengatakan ke mana seseorang pergi, tetapi juga untuk apa ia pergi ke sana. Pola ini menggabungkan tujuan tempat dengan tujuan tindakan.",
+              "Contoh: <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>花<rt>はな</rt></ruby>を <ruby>見<rt>み</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます berarti “Saya pergi ke Kyoto untuk melihat bunga”. Kyoto adalah tujuan tempat, sedangkan melihat bunga adalah tujuan kegiatannya."
+            ]
+          },
+          {
+            "heading": "Membentuk tujuan dari kata kerja atau kata benda",
+            "points": [
+              "Jika tujuan berupa tindakan, ambil pangkal kata kerja bentuk ます dengan menghilangkan ます, lalu tambahkan に. Contoh: <ruby>見<rt>み</rt></ruby>ます → <ruby>見<rt>み</rt></ruby>に; <ruby>買<rt>か</rt></ruby>います → <ruby>買<rt>か</rt></ruby>いに.",
+              "Susunannya menjadi tempat + へ／に + (objek tindakan) + pangkal Vます + に + 行きます／来ます／帰ります. Misalnya, スーパーへ <ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>を <ruby>買<rt>か</rt></ruby>いに <ruby>行<rt>い</rt></ruby>きます.",
+              "Jika tujuan berupa kata benda kegiatan, kata benda itu langsung diikuti に tanpa diubah menjadi pangkal kata kerja. Contohnya, <ruby>日曜日<rt>にちようび</rt></ruby>に <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます (hari Minggu pergi berbelanja)."
+            ]
+          },
+          {
+            "heading": "Memilih へ atau に dan kata kerja perpindahan",
+            "paragraphs": [
+              "へ dan に dapat menandai tujuan tempat. Keduanya menjawab pertanyaan “ke mana?”. Partikel に yang muncul setelah pangkal kata kerja atau kata benda memiliki tugas berbeda: menunjukkan “untuk melakukan apa?”. Jadi, dalam satu kalimat bisa ada dua に/へ dengan fungsi yang berbeda.",
+              "Pilih kata kerja perpindahan sesuai arah geraknya: 行きます untuk pergi, 来ます untuk datang menuju tempat pembicara atau titik acuan, dan 帰ります untuk pulang/kembali ke tempat asal atau tempat yang dianggap rumah."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mempertahankan ます sebelum に. Ubah dahulu ke pangkal: 買います → 買いに行きます, bukan 買いますに行きます.",
+          "Jangan menghilangkan に setelah tujuan tindakan. Partikel ini menandai alasan atau tujuan kegiatan sebelum 行きます／来ます／帰ります.",
+          "Jangan menganggap dua partikel pada pola ini memiliki fungsi yang sama. へ／に setelah tempat menunjukkan tujuan lokasi, sedangkan に setelah pangkal kata kerja atau kata benda menunjukkan tujuan tindakan."
         ]
       },
       {
@@ -1823,16 +1914,46 @@
           },
           {
             "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>、どこかへ <ruby>遊<rt>あそ</rt></ruby>びに <ruby>行<rt>い</rt></ruby>きませんか。",
-            "id": "Maukah pergi bermain ke suatu tempat pada akhir pekan?"
+            "id": "Mau pergi bermain ke suatu tempat saat akhir pekan?"
           },
           {
             "kanji": "だれか <ruby>来<rt>き</rt></ruby>ましたか。",
-            "id": "Apakah ada seseorang yang datang?"
+            "id": "Apakah ada orang yang datang?"
           },
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>で だれかに <ruby>会<rt>あ</rt></ruby>いました。",
             "id": "Saya bertemu seseorang di stasiun."
           }
+        ],
+        "displayPattern": "Kata tanya + か — Sesuatu, suatu tempat, atau seseorang",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi か setelah kata tanya?",
+            "paragraphs": [
+              "Ketika か diletakkan setelah kata tanya, maknanya berubah menjadi tidak spesifik. Kamu tidak sedang meminta orang lain menyebutkan jawaban tertentu, melainkan merujuk pada sesuatu atau seseorang yang belum disebutkan secara jelas.",
+              "Bandingkan 何 (apa?) dengan 何か (sesuatu). 何 meminta informasi tentang benda atau hal tertentu, sedangkan 何か berarti ada suatu hal tetapi kita tidak menyebutkan secara khusus benda apa."
+            ]
+          },
+          {
+            "heading": "Mengenal tiga bentuk yang sering dipakai",
+            "points": [
+              "何か（なにか） berarti sesuatu. Contoh: <ruby>何<rt>なに</rt></ruby>か <ruby>食<rt>た</rt></ruby>べたいです (saya ingin makan sesuatu).",
+              "どこか berarti suatu tempat atau entah di mana. Contoh: どこかへ <ruby>遊<rt>あそ</rt></ruby>びに <ruby>行<rt>い</rt></ruby>きます (pergi bermain ke suatu tempat).",
+              "だれか berarti seseorang. Contoh: だれか <ruby>来<rt>き</rt></ruby>ました (seseorang datang). Bentuk ini dapat dipakai dalam kalimat tanya seperti だれか来ましたか (apakah ada orang yang datang?)."
+            ]
+          },
+          {
+            "heading": "Partikel setelah kata tak tentu",
+            "paragraphs": [
+              "何か, どこか, dan だれか tetap dapat diikuti partikel sesuai fungsi kata tersebut dalam kalimat. Misalnya 何かを食べます (memakan sesuatu), どこかへ行きます (pergi ke suatu tempat), dan だれかに会います (bertemu seseorang).",
+              "Jangan mencampuradukkan kata tak tentu ini dengan pertanyaan biasa. Arti tepatnya tetap bergantung pada kalimat dan konteks, tetapi tambahan か memberi nuansa “sesuatu/suatu tempat/seseorang”, bukan meminta nama atau jawaban tertentu."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengartikan 何か sebagai pertanyaan “apa?”. 何か berarti “sesuatu”, sedangkan 何 saja berarti “apa?”.",
+          "Jangan menghilangkan か jika maksudnya adalah sesuatu/suatu tempat/seseorang yang tidak ditentukan. Tanpa か, maknanya kembali menjadi kata tanya biasa.",
+          "Jangan menganggap kata tak tentu tidak bisa memakai partikel. Tambahkan partikel sesuai fungsinya: 何かを, どこかへ, atau だれかに."
         ]
       }
     ],
@@ -2181,7 +2302,39 @@
         "imageQuery": "drink water",
         "imageUrl": "https://loremflickr.com/400/300/water"
       }
-    ]
+    ],
+    "intro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar menyampaikan keinginan. Ada dua hal yang perlu dibedakan: benda yang ingin kamu miliki dan tindakan yang ingin kamu lakukan. Bahasa Jepang memakai pola yang berbeda untuk keduanya.",
+        "Kamu juga akan belajar menjelaskan tujuan ketika pergi, datang, atau pulang ke suatu tempat. Kalimatnya tidak hanya menyebutkan tujuan tempat, tetapi juga kegiatan yang ingin dilakukan di sana.",
+        "Di bagian akhir, kamu akan mengenal 何か, どこか, dan だれか untuk menyebut sesuatu, suatu tempat, atau seseorang tanpa menyebutkan secara khusus apa atau siapa yang dimaksud."
+      ],
+      "goals": [
+        "Membedakan keinginan memiliki benda dengan keinginan melakukan tindakan.",
+        "Menggunakan が untuk menandai benda yang diinginkan dengan ほしいです.",
+        "Membentuk ～たいです dari pangkal kata kerja bentuk ます serta mengubahnya ke bentuk negatif dan lampau.",
+        "Menjelaskan tujuan pergi, datang, atau pulang dengan Vます-stem + に atau kata benda kegiatan + に.",
+        "Membedakan partikel tujuan tempat へ／に dan partikel に yang menandai tujuan tindakan.",
+        "Menggunakan 何か, どこか, dan だれか untuk menyebut sesuatu, suatu tempat, atau seseorang secara tidak spesifik."
+      ]
+    },
+    "conclusion": {
+      "title": "Rangkuman Bab 13",
+      "paragraphs": [
+        "Untuk menyatakan ingin memiliki benda, gunakan N が ほしいです. Benda yang diinginkan ditandai dengan が. Karena ほしい termasuk KS-い, bentuknya dapat berubah menjadi ほしくない, ほしかった, dan ほしくなかった.",
+        "Untuk menyatakan ingin melakukan tindakan, gunakan pangkal kata kerja bentuk ます + たいです. Bentuk ～たい juga berubah seperti KS-い. Ingat bahwa ほしい berbicara tentang benda yang diinginkan, sedangkan ～たい berbicara tentang tindakan yang ingin dilakukan.",
+        "Untuk menyebutkan tujuan perpindahan, gunakan tempat + へ／に, lalu tujuan tindakan + に, kemudian 行きます／来ます／帰ります. Sementara itu, kata tanya + か membentuk kata tak tentu seperti 何か (sesuatu), どこか (suatu tempat), dan だれか (seseorang)."
+      ],
+      "keyPoints": [
+        "ほしいです: ingin memiliki atau mendapatkan benda; benda yang diinginkan memakai が.",
+        "たいです: ingin melakukan tindakan; dibentuk dari pangkal Vます + たいです.",
+        "ほしい dan たい berubah seperti KS-い: ～くない, ～かった, ～くなかった.",
+        "Tujuan tindakan: pangkal Vます + に + 行きます／来ます／帰ります.",
+        "Kata benda kegiatan juga dapat diikuti に, misalnya 買い物に行きます.",
+        "へ／に menandai tujuan tempat; に setelah Vます-stem atau kata benda menandai tujuan tindakan.",
+        "Kata tanya + か membentuk ungkapan tidak spesifik: 何か, どこか, だれか."
+      ]
+    }
   },
   {
     "bab": 14,
@@ -2325,6 +2478,37 @@
             "kanji": "<ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>き</rt></ruby> → <ruby>来<rt>き</rt></ruby>て",
             "id": "Kelompok III: 来ます dibaca きます dan berubah menjadi 来て, dibaca きて."
           }
+        ],
+        "displayPattern": "Membentuk kata kerja bentuk て — Kelompok I, II, dan III",
+        "teachingSections": [
+          {
+            "heading": "Mengapa perlu mempelajari bentuk て?",
+            "paragraphs": [
+              "Bentuk て adalah bentuk sambung dari kata kerja. Bentuk ini dipakai sebagai dasar untuk beberapa pola, misalnya meminta seseorang melakukan sesuatu dengan てください, menyatakan kegiatan yang sedang berlangsung dengan ています, dan menyatakan izin dengan てもいいです.",
+              "Untuk membuatnya, jangan langsung menambahkan て pada semua kata kerja. Kenali dahulu kelompok kata kerjanya, lalu ubah bagian akhir sesuai aturan kelompok tersebut."
+            ]
+          },
+          {
+            "heading": "Aturan perubahan Kelompok I",
+            "points": [
+              "Kelompok I berubah berdasarkan kana terakhir pada pangkal setelah ます dihilangkan: い・ち・り menjadi って; み・び・に menjadi んで.",
+              "Jika pangkal berakhir dengan き, ubah menjadi いて; jika berakhir dengan ぎ, ubah menjadi いで; jika berakhir dengan し, ubah menjadi して. Contoh: <ruby>書<rt>か</rt></ruby>きます → <ruby>書<rt>か</rt></ruby>いて, <ruby>泳<rt>およ</rt></ruby>ぎます → <ruby>泳<rt>およ</rt></ruby>いで, dan <ruby>話<rt>はな</rt></ruby>します → <ruby>話<rt>はな</rt></ruby>して.",
+              "Ada satu pengecualian yang sangat penting: <ruby>行<rt>い</rt></ruby>きます berubah menjadi <ruby>行<rt>い</rt></ruby>って, bukan 行いて. Perhatikan bahwa perubahan ini khusus untuk 行きます."
+            ]
+          },
+          {
+            "heading": "Aturan Kelompok II, Kelompok III, dan cara mengenali kelompok",
+            "paragraphs": [
+              "Kelompok II lebih sederhana: hilangkan ます, lalu tambahkan て pada pangkalnya. Contohnya, <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べて, <ruby>見<rt>み</rt></ruby>ます → <ruby>見<rt>み</rt></ruby>て, dan <ruby>起<rt>お</rt></ruby>きます → <ruby>起<rt>お</rt></ruby>きて.",
+              "Kelompok III memiliki bentuk khusus yang perlu diingat: します menjadi して dan <ruby>来<rt>き</rt></ruby>ます menjadi <ruby>来<rt>き</rt></ruby>て (きて). Kata benda yang diikuti します juga mengikuti perubahan yang sama, misalnya <ruby>勉強<rt>べんきょう</rt></ruby>します → <ruby>勉強<rt>べんきょう</rt></ruby>して.",
+              "Jangan menentukan kelompok hanya dari bunyi akhir pangkal bentuk ます. Misalnya, 見ます termasuk Kelompok II, sedangkan 帰ります termasuk Kelompok I. Kelompok II umumnya memiliki bentuk kamus berakhiran る dengan bunyi i/e sebelumnya, tetapi ada kata kerja pengecualian yang harus dihafalkan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengubah semua kata kerja dengan cara menghilangkan ます lalu menambahkan て. Cara itu hanya berlaku langsung untuk Kelompok II; Kelompok I memiliki perubahan bunyi.",
+          "Jangan mengubah 行きます menjadi 行いて. Bentuk て yang benar adalah 行って.",
+          "Jangan menentukan Kelompok II hanya karena pangkalnya berakhir dengan bunyi い atau bentuk kamusnya berakhir dengan る. Periksa kelompok kata kerja; 帰ります, misalnya, termasuk Kelompok I."
         ]
       },
       {
@@ -2385,6 +2569,36 @@
             "kanji": "<ruby>駅<rt>えき</rt></ruby>へ <ruby>行<rt>い</rt></ruby>ってください。",
             "id": "Tolong pergi ke stasiun. (行く→行って, pengecualian)"
           }
+        ],
+        "displayPattern": "Vてください — Meminta seseorang melakukan sesuatu",
+        "teachingSections": [
+          {
+            "heading": "Apa arti Vてください?",
+            "paragraphs": [
+              "Gunakan Vてください ketika kamu meminta seseorang melakukan sesuatu atau memberi instruksi dengan sopan. Dalam bahasa Indonesia, pola ini sering diterjemahkan sebagai “tolong ...”.",
+              "Contoh: ここに <ruby>名前<rt>なまえ</rt></ruby>を <ruby>書<rt>か</rt></ruby>いてください berarti “Tolong tulis nama di sini”. Pembicara meminta lawan bicara melakukan tindakan menulis."
+            ]
+          },
+          {
+            "heading": "Cara membentuk permintaan",
+            "points": [
+              "Pertama, ubah kata kerja ke bentuk て sesuai kelompoknya. Setelah bentuk て siap, tambahkan ください. Contoh: <ruby>待<rt>ま</rt></ruby>ちます → <ruby>待<rt>ま</rt></ruby>って → <ruby>待<rt>ま</rt></ruby>ってください.",
+              "Contoh lain: <ruby>読<rt>よ</rt></ruby>みます → <ruby>読<rt>よ</rt></ruby>んでください; <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べてください; します → してください.",
+              "Kata benda atau objek tetap memakai partikel yang sesuai. Misalnya, <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>んでください: を tetap menandai buku sebagai objek yang dibaca."
+            ]
+          },
+          {
+            "heading": "Kapan pola ini digunakan?",
+            "paragraphs": [
+              "Pola ini cocok untuk permintaan sehari-hari, petunjuk, atau instruksi yang disampaikan dengan sopan. Namun, meskipun sopan, bentuk ini tetap cukup langsung karena pembicara meminta tindakan tertentu.",
+              "Jika situasinya sangat formal atau kamu ingin meminta bantuan dengan lebih halus, ungkapan lain seperti Vてくださいませんか dapat dipakai. Ungkapan tambahan itu diperkenalkan pada bagian pengayaan bab ini."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengubah Vます dengan sekadar mengganti ます menjadi て. Bentuk て harus dibentuk sesuai kelompok kata kerja.",
+          "Jangan lupa menambahkan ください setelah bentuk て. Bentuk 食べて saja belum menjadi permintaan sopan seperti 食べてください.",
+          "Jangan menghilangkan partikel objek atau tempat dari kalimat. Misalnya を tetap dipakai pada 本を読んでください."
         ]
       },
       {
@@ -2395,20 +2609,50 @@
         "examples": [
           {
             "kanji": "<ruby>荷物<rt>にもつ</rt></ruby>を <ruby>持<rt>も</rt></ruby>ちましょうか。",
-            "id": "Bolehkah saya membawakan barang bawaan Anda?"
+            "id": "Mau saya bawakan barang bawaan Anda?"
           },
           {
             "kanji": "ドアを <ruby>開<rt>あ</rt></ruby>けましょうか。",
-            "id": "Perlukah saya membukakan pintu?"
+            "id": "Mau saya bukakan pintu?"
           },
           {
             "kanji": "<ruby>窓<rt>まど</rt></ruby>を <ruby>閉<rt>し</rt></ruby>めましょうか。",
-            "id": "Perlukah saya menutup jendela?"
+            "id": "Mau saya tutup jendelanya?"
           },
           {
             "kanji": "<ruby>荷物<rt>にもつ</rt></ruby>を <ruby>運<rt>はこ</rt></ruby>びましょうか。",
-            "id": "Perlukah saya membawakan barang bawaan Anda?"
+            "id": "Mau saya bawakan barang bawaan Anda?"
           }
+        ],
+        "displayPattern": "Vます-stem + ましょうか — Menawarkan bantuan",
+        "teachingSections": [
+          {
+            "heading": "Apa maksud ましょうか dalam pola ini?",
+            "paragraphs": [
+              "Pada pola ini, pembicara menawarkan diri untuk melakukan sesuatu demi membantu lawan bicara. Dalam bahasa Indonesia, maknanya sering terasa seperti “Mau saya ...?” atau “Perlukah saya ...?”.",
+              "Contoh: <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>持<rt>も</rt></ruby>ちましょうか berarti “Mau saya bawakan barang bawaan Anda?”. Pembicara menawarkan bantuannya, bukan meminta lawan bicara membawa barang."
+            ]
+          },
+          {
+            "heading": "Cara membentuk tawaran",
+            "points": [
+              "Ambil kata kerja bentuk ます, hilangkan ます, lalu tambahkan ましょうか. Contoh: <ruby>持<rt>も</rt></ruby>ちます → <ruby>持<rt>も</rt></ruby>ちましょうか; <ruby>開<rt>あ</rt></ruby>けます → <ruby>開<rt>あ</rt></ruby>けましょうか.",
+              "Objek tindakan tetap bisa disebutkan sebelum kata kerja, misalnya ドアを開けましょうか (mau saya bukakan pintu?).",
+              "Lawan bicara dapat menerima tawaran dengan はい、お願いします (ya, tolong) atau menolaknya dengan いいえ、大丈夫です／けっこうです (tidak, tidak apa-apa/tidak perlu)."
+            ]
+          },
+          {
+            "heading": "Bedakan tawaran bantuan dari ajakan",
+            "paragraphs": [
+              "ましょうか pada bab ini digunakan untuk menawarkan tindakan yang akan dilakukan oleh pembicara demi membantu lawan bicara. Perhatikan siapa yang akan melakukan kegiatan tersebut.",
+              "Jangan tertukar dengan ませんか yang biasa digunakan untuk mengajak lawan bicara melakukan kegiatan bersama. ましょうか: “Mau saya bawakan?”; ませんか: “Maukah kita pergi bersama?”."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk lengkap Vます sebelum ましょうか. Hilangkan ます terlebih dahulu: 持ちます → 持ちましょうか.",
+          "Jangan mengartikan ましょうか pada pola ini sebagai ajakan agar lawan bicara melakukan tindakan. Fungsinya adalah menawarkan bantuan dari pembicara.",
+          "Jangan menyamakan ましょうか dengan ませんか. Yang pertama menawarkan bantuan, sedangkan yang kedua umumnya mengajak melakukan kegiatan bersama."
         ]
       },
       {
@@ -2433,6 +2677,36 @@
             "kanji": "<ruby>今<rt>いま</rt></ruby>、<ruby>何<rt>なに</rt></ruby>を していますか。",
             "id": "Sekarang sedang melakukan apa?"
           }
+        ],
+        "displayPattern": "Vています — Tindakan yang sedang berlangsung",
+        "teachingSections": [
+          {
+            "heading": "Menjelaskan kegiatan yang sedang terjadi",
+            "paragraphs": [
+              "Pada Bab 14, Vています digunakan terutama untuk menjelaskan tindakan yang sedang berlangsung ketika pembicara berbicara. Dalam bahasa Indonesia, maknanya sering diterjemahkan dengan kata “sedang”.",
+              "Contoh: <ruby>今<rt>いま</rt></ruby> <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>んでいます berarti “Saya sedang membaca buku sekarang”. Tindakan membaca sedang berlangsung pada waktu yang dibicarakan."
+            ]
+          },
+          {
+            "heading": "Membentuk kalimat positif, tanya, dan negatif",
+            "points": [
+              "Bentuk dasarnya adalah kata kerja bentuk て + います. Contoh: <ruby>読<rt>よ</rt></ruby>みます → <ruby>読<rt>よ</rt></ruby>んで → <ruby>読<rt>よ</rt></ruby>んでいます.",
+              "Untuk bertanya, tambahkan か di akhir: <ruby>何<rt>なに</rt></ruby>をしていますか (sedang melakukan apa?). Untuk jawaban negatif, gunakan Vていません, misalnya 読んでいません (tidak sedang membaca).",
+              "Bagian ています menyambung pada bentuk て, bukan langsung pada bentuk ます. Jadi, bentuknya 読んでいます, bukan 読みますています."
+            ]
+          },
+          {
+            "heading": "Memahami makna melalui konteks",
+            "paragraphs": [
+              "Keterangan seperti 今 (sekarang) atau situasi percakapan membantu menunjukkan bahwa tindakan sedang berlangsung. Namun, kamu tetap perlu memperhatikan jenis kata kerja karena ています dapat memiliki makna lain.",
+              "Pada bab berikutnya, kamu akan mempelajari bahwa ています juga dapat menyatakan keadaan hasil atau pekerjaan/kegiatan rutin. Untuk Bab 14, fokus utamanya adalah tindakan yang sedang terjadi."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan ています langsung setelah bentuk ます. Ubah kata kerja ke bentuk て terlebih dahulu.",
+          "Jangan menganggap ています selalu berarti “sedang”. Makna keadaan hasil dan kebiasaan akan dipelajari pada Bab 15.",
+          "Jangan lupa bahwa bentuk negatifnya adalah Vていません. Bagian awal tetap memakai bentuk て."
         ]
       },
       {
@@ -2457,6 +2731,36 @@
             "kanji": "このアプリの <ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を <ruby>知<rt>し</rt></ruby>っていますか。",
             "id": "Apakah kamu tahu cara menggunakan aplikasi ini?"
           }
+        ],
+        "displayPattern": "Vます-stem + 方（かた） — Menyebutkan cara melakukan sesuatu (pengayaan)",
+        "teachingSections": [
+          {
+            "heading": "Membentuk kata yang berarti “cara melakukan ...”",
+            "paragraphs": [
+              "Ungkapan 方（かた） dapat ditempelkan pada pangkal kata kerja bentuk ます untuk membentuk kata benda yang berarti “cara melakukan sesuatu”. Ungkapan ini berguna ketika kamu ingin menanyakan atau menjelaskan cara menggunakan, membaca, atau membuat sesuatu.",
+              "Contoh: <ruby>読<rt>よ</rt></ruby>みます menjadi <ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby> (cara membaca), sedangkan 使います menjadi 使い方 (cara menggunakan)."
+            ]
+          },
+          {
+            "heading": "Cara menyusun ungkapannya",
+            "points": [
+              "Hilangkan ます dari kata kerja bentuk ます, kemudian tambahkan 方（かた）. Jangan menambahkan 方 setelah kata kerja bentuk lengkap ます.",
+              "Kata benda baru ini dapat diikuti partikel seperti の, を, atau が sesuai fungsi kalimat. Contoh: この <ruby>漢字<rt>かんじ</rt></ruby>の <ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby> berarti “cara membaca kanji ini”.",
+              "Dalam kalimat, ungkapan ini dipakai seperti kata benda. Misalnya, 読み方を教えてください berarti “Tolong ajari saya cara membacanya”."
+            ]
+          },
+          {
+            "heading": "Perhatikan bunyi 方（かた）",
+            "paragraphs": [
+              "Dalam pola ini, 方 dibaca かた dan berarti “cara”. Jangan tertukar dengan 方 yang dalam ungkapan lain dapat dibaca ほう dan bermakna “arah/sisi” atau “pilihan yang lebih ...”.",
+              "Bagian ini merupakan pengayaan. Pahami bahwa pangkal kata kerja + 方 membentuk kata benda, lalu pelajari contoh penggunaannya tanpa harus menghafal semua bentuk sekaligus."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menempelkan 方 setelah bentuk lengkap Vます. Hilangkan ます terlebih dahulu: 読みます → 読み方.",
+          "Jangan membaca 方 pada ～方 sebagai ほう. Dalam arti “cara melakukan”, bacaannya adalah かた.",
+          "Jangan menganggap ～方 masih merupakan kata kerja. Setelah ditambahkan 方, keseluruhan bentuk berfungsi sebagai kata benda."
         ]
       },
       {
@@ -2481,6 +2785,36 @@
             "kanji": "もう <ruby>少<rt>すこ</rt></ruby>し ゆっくり <ruby>話<rt>はな</rt></ruby>してくださいませんか。",
             "id": "Bisakah Anda berbicara sedikit lebih pelan?"
           }
+        ],
+        "displayPattern": "Vてくださいませんか — Meminta bantuan dengan lebih halus (pengayaan)",
+        "teachingSections": [
+          {
+            "heading": "Permintaan yang lebih halus daripada てください",
+            "paragraphs": [
+              "Vてください digunakan untuk meminta seseorang melakukan sesuatu dengan sopan, tetapi bentuknya cukup langsung. Jika kamu ingin meminta kesediaan lawan bicara dengan lebih halus, kamu dapat menggunakan Vてくださいませんか.",
+              "Contoh: ちょっと <ruby>手伝<rt>てつだ</rt></ruby>ってくださいませんか berarti “Bisakah Anda membantu saya sebentar?”. Pembicara meminta bantuan dengan memberi ruang bagi lawan bicara untuk menyatakan kesediaan."
+            ]
+          },
+          {
+            "heading": "Cara membentuk ungkapan ini",
+            "points": [
+              "Mulailah dengan kata kerja bentuk て, lalu tambahkan くださいませんか. Contoh: <ruby>手伝<rt>てつだ</rt></ruby>います → <ruby>手伝<rt>てつだ</rt></ruby>って → 手伝ってくださいませんか.",
+              "Bagian くださいませんか merupakan ungkapan permintaan yang lebih halus. Jangan menguraikannya sebagai larangan atau menganggap bentuk ini berarti lawan bicara tidak boleh melakukan tindakan tersebut.",
+              "Partikel yang sudah ada pada kalimat tetap dipertahankan. Misalnya, この漢字を説明してくださいませんか: を tetap menandai kanji sebagai hal yang diminta untuk dijelaskan."
+            ]
+          },
+          {
+            "heading": "Kapan memakai bentuk yang lebih halus?",
+            "paragraphs": [
+              "Bentuk ini sesuai ketika berbicara kepada orang yang belum akrab, meminta bantuan, atau ingin terdengar lebih santun. Bentuk てください tetap berguna untuk instruksi sehari-hari, sedangkan てくださいませんか lebih menonjolkan permintaan kesediaan.",
+              "Ungkapan ini merupakan pengayaan pada bab ini. Kuasai bentuk て dan てください terlebih dahulu karena keduanya menjadi dasar pembentukannya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menempelkan くださいませんか pada bentuk ます. Gunakan bentuk て terlebih dahulu.",
+          "Jangan mengartikan くださいませんか sebagai larangan. Ini adalah pertanyaan permintaan yang lebih halus.",
+          "Jangan menghilangkan partikel objek seperti を ketika mengubah kalimat menjadi bentuk permintaan. Partikel tetap menandai fungsi kata benda."
         ]
       }
     ],
@@ -2933,7 +3267,40 @@
         "imageQuery": "change",
         "imageUrl": "https://loremflickr.com/400/300/change"
       }
-    ]
+    ],
+    "intro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan mempelajari bentuk て. Bentuk ini sangat penting karena dapat disambungkan dengan berbagai ungkapan untuk meminta seseorang melakukan sesuatu, menawarkan bantuan, meminta izin, menyatakan larangan, dan menjelaskan kegiatan yang sedang berlangsung.",
+        "Sebelum memakai pola-pola tersebut, kamu harus memahami cara mengubah kata kerja bentuk ます menjadi bentuk て. Perubahannya bergantung pada golongan kata kerja, jadi jangan menganggap semua kata kerja cukup mengganti ます menjadi て.",
+        "Setelah memahami pembentukannya, kamu akan menggunakan てください untuk meminta sesuatu, ましょうか untuk menawarkan bantuan, dan ています untuk menjelaskan tindakan yang sedang berlangsung. Ada pula dua ungkapan tambahan yang berguna dalam percakapan: ～方 untuk menyebut cara melakukan sesuatu dan ～てくださいませんか untuk meminta bantuan dengan lebih halus."
+      ],
+      "goals": [
+        "Mengenali Kelompok I, II, dan III sebelum mengubah kata kerja menjadi bentuk て.",
+        "Mengubah kata kerja bentuk ます menjadi bentuk て sesuai aturan setiap kelompok dan pengecualiannya.",
+        "Menggunakan Vてください untuk meminta seseorang melakukan sesuatu.",
+        "Menggunakan Vます-stem + ましょうか untuk menawarkan bantuan kepada lawan bicara.",
+        "Membentuk Vています untuk menyatakan tindakan yang sedang berlangsung.",
+        "Mengenali ungkapan tambahan Vます-stem + 方 dan Vてくださいませんか."
+      ]
+    },
+    "conclusion": {
+      "title": "Rangkuman Bab 14",
+      "paragraphs": [
+        "Bentuk て harus dibentuk sesuai kelompok kata kerja. Kelompok I mengalami perubahan bunyi pada akhir pangkal, Kelompok II menambahkan て setelah pangkal, sedangkan Kelompok III memiliki bentuk khusus. Ingat pengecualian 行きます → 行って.",
+        "Setelah bentuk て terbentuk, tambahkan ungkapan yang sesuai dengan maksud kalimat. Vてください meminta seseorang melakukan sesuatu, sedangkan Vています menyatakan tindakan yang sedang berlangsung. Untuk menawarkan bantuan dari diri sendiri, gunakan pangkal Vます + ましょうか.",
+        "Sebagai tambahan, pangkal Vます + 方 membentuk kata yang berarti “cara melakukan sesuatu”, sedangkan Vてくださいませんか menyampaikan permintaan yang lebih halus daripada Vてください. Bentuk て menjadi dasar bagi banyak pola yang akan dipelajari pada bab berikutnya."
+      ],
+      "keyPoints": [
+        "Kenali kelompok kata kerja sebelum mengubah bentuknya: Kelompok I, II, atau III.",
+        "Kelompok I: い・ち・り → って; み・び・に → んで; き → いて; ぎ → いで; し → して.",
+        "Pengecualian penting: 行きます berubah menjadi 行って, bukan 行いて.",
+        "Kelompok II: hilangkan ます, lalu tambahkan て. Kelompok III: します → して dan 来ます → 来て.",
+        "Vてください digunakan untuk meminta orang lain melakukan sesuatu.",
+        "Vます-stem + ましょうか digunakan untuk menawarkan bantuan.",
+        "Vています pada bab ini terutama menyatakan tindakan yang sedang berlangsung.",
+        "Pengayaan: Vます-stem + 方 berarti cara melakukan sesuatu; Vてくださいませんか adalah permintaan yang lebih halus."
+      ]
+    }
   },
   {
     "bab": 15,
@@ -2963,6 +3330,36 @@
             "kanji": "ここで <ruby>水<rt>みず</rt></ruby>を <ruby>飲<rt>の</rt></ruby>んでも いいですか。— はい、いいですよ。",
             "id": "Bolehkah saya minum air di sini? — Ya, boleh."
           }
+        ],
+        "displayPattern": "Vてもいいですか／Vてもいいです — Meminta dan memberi izin",
+        "teachingSections": [
+          {
+            "heading": "Meminta izin dengan てもいいですか",
+            "paragraphs": [
+              "Gunakan Vてもいいですか ketika ingin bertanya apakah suatu tindakan diperbolehkan. Dalam bahasa Indonesia, maknanya “Bolehkah saya ...?” atau “Apakah boleh ...?”.",
+              "Contoh: ここで <ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>ってもいいですか berarti “Bolehkah saya mengambil foto di sini?”. Pembicara sedang meminta izin, bukan menyatakan bahwa tindakan itu pasti boleh."
+            ]
+          },
+          {
+            "heading": "Cara membentuk dan memberi izin",
+            "points": [
+              "Ubah kata kerja ke bentuk て, kemudian tambahkan もいいですか. Contoh: <ruby>借<rt>か</rt></ruby>ります → <ruby>借<rt>か</rt></ruby>りて → 借りてもいいですか.",
+              "Untuk memberi izin, gunakan Vてもいいです atau Vてもいいですよ. Contoh jawaban: はい、いいですよ (ya, boleh) atau ええ、どうぞ (ya, silakan).",
+              "Jika tidak mengizinkan, penutur sering menolak dengan halus, misalnya すみません、ちょっと……. Ungkapan ini terdengar lebih lembut daripada sekadar mengatakan tidak."
+            ]
+          },
+          {
+            "heading": "Bedakan izin dari larangan",
+            "paragraphs": [
+              "てもいいですか adalah pertanyaan tentang izin. Jika seseorang menjawab いいですよ, berarti tindakan itu diperbolehkan.",
+              "Jangan tertukar dengan てはいけません yang menyatakan larangan. てもいいです berarti boleh dilakukan, sedangkan てはいけません berarti tidak boleh dilakukan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan もいいですか pada bentuk ます. Ubah kata kerja ke bentuk て terlebih dahulu.",
+          "Jangan mengartikan てもいいですか sebagai ajakan. Ini adalah permintaan izin untuk melakukan tindakan.",
+          "Jangan menyamakan てもいいです dengan てはいけません. Yang pertama memberi izin, sedangkan yang kedua menyatakan larangan."
         ]
       },
       {
@@ -2987,6 +3384,36 @@
             "kanji": "<ruby>図書館<rt>としょかん</rt></ruby>で <ruby>大<rt>おお</rt></ruby>きな <ruby>声<rt>こえ</rt></ruby>で <ruby>話<rt>はな</rt></ruby>しては いけません。",
             "id": "Tidak boleh berbicara dengan suara keras di perpustakaan."
           }
+        ],
+        "displayPattern": "Vてはいけません — Menyatakan larangan",
+        "teachingSections": [
+          {
+            "heading": "Apa arti てはいけません?",
+            "paragraphs": [
+              "Gunakan Vてはいけません untuk menyatakan bahwa suatu tindakan dilarang atau tidak diperbolehkan. Pola ini sering ditemukan pada aturan tempat umum, sekolah, kantor, dan petunjuk keselamatan.",
+              "Contoh: ここで たばこを <ruby>吸<rt>す</rt></ruby>ってはいけません berarti “Tidak boleh merokok di sini”. Kalimat ini menyampaikan aturan, bukan sekadar keinginan pribadi."
+            ]
+          },
+          {
+            "heading": "Cara membentuk larangan",
+            "points": [
+              "Mulailah dengan bentuk て dari kata kerja, tambahkan は, lalu いけません. Rumusnya: Vて + は + いけません.",
+              "Contoh: <ruby>入<rt>はい</rt></ruby>ります → <ruby>入<rt>はい</rt></ruby>って → 入ってはいけません (tidak boleh masuk).",
+              "Dalam percakapan yang lebih kasual, ては sering dipendekkan menjadi ちゃ, sedangkan では menjadi じゃ. Bentuk lengkap てはいけません tetap menjadi bentuk yang perlu dikuasai untuk materi ini."
+            ]
+          },
+          {
+            "heading": "Memahami kekuatan larangan",
+            "paragraphs": [
+              "Pola ini menyampaikan larangan atau aturan yang harus dipatuhi. Karena itu, pola ini lebih kuat daripada sekadar meminta seseorang tidak melakukan sesuatu.",
+              "Ingat bahwa bagian kata kerja tetap mengikuti aturan bentuk て. Yang berubah hanya ungkapan setelahnya: bentuk て diikuti はいけません."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan bentuk ます sebelum はいけません. Kata kerja harus diubah ke bentuk て terlebih dahulu.",
+          "Jangan menghilangkan は pada bentuk lengkap pola ini. Susunannya adalah Vてはいけません.",
+          "Jangan mengartikan てはいけません sebagai “tidak perlu”. Maknanya adalah “tidak boleh”, yaitu larangan."
         ]
       },
       {
@@ -3011,6 +3438,36 @@
             "kanji": "ドアが <ruby>閉<rt>し</rt></ruby>まっています。",
             "id": "Pintunya dalam keadaan tertutup."
           }
+        ],
+        "displayPattern": "Vています — Keadaan hasil yang masih berlaku",
+        "teachingSections": [
+          {
+            "heading": "Ketika ています tidak berarti “sedang”",
+            "paragraphs": [
+              "Pada Bab 14, ています digunakan untuk tindakan yang sedang berlangsung, seperti sedang membaca atau sedang berbicara. Namun, pada Bab 15 kamu akan mempelajari penggunaan lain: ています dapat menjelaskan keadaan yang masih berlaku sebagai hasil dari suatu perubahan atau kejadian.",
+              "Contoh: <ruby>私<rt>わたし</rt></ruby>はジャカルタに <ruby>住<rt>す</rt></ruby>んでいます berarti “Saya tinggal di Jakarta”. Kalimat ini menjelaskan keadaan tempat tinggal, bukan berarti pembicara sedang melakukan tindakan tinggal pada detik itu."
+            ]
+          },
+          {
+            "heading": "Memahami keadaan yang merupakan hasil perubahan",
+            "points": [
+              "Beberapa kata kerja menggambarkan perubahan yang menghasilkan keadaan baru. Jika keadaan hasilnya masih berlaku, bentuk ています dapat dipakai untuk menjelaskannya.",
+              "<ruby>山田<rt>やまだ</rt></ruby>さんは <ruby>結婚<rt>けっこん</rt></ruby>しています berarti “Yamada sudah menikah”. Pernikahan merupakan peristiwa/perubahan, sedangkan ています menyatakan status yang masih berlaku sekarang.",
+              "<ruby>窓<rt>まど</rt></ruby>が <ruby>開<rt>あ</rt></ruby>いています berarti “Jendelanya dalam keadaan terbuka”; ドアが <ruby>閉<rt>し</rt></ruby>まっています berarti “Pintunya dalam keadaan tertutup”. Fokusnya adalah keadaan jendela atau pintu saat ini."
+            ]
+          },
+          {
+            "heading": "Tidak semua kata kerja memiliki makna ini",
+            "paragraphs": [
+              "Makna keadaan hasil tidak otomatis berlaku untuk semua kata kerja. Kamu perlu mengenali kata kerja yang lazim dipakai untuk menjelaskan keadaan yang tersisa setelah perubahan, lalu melihat konteks kalimatnya.",
+              "Karena itu, jangan menerjemahkan setiap Vています dengan kata “sedang”. Pada contoh 住んでいます, 結婚しています, 開いています, dan 閉まっています, terjemahan yang alami adalah keadaan yang masih berlangsung."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan semua Vています sebagai “sedang ...”. Pada pola ini, bentuk tersebut menyatakan keadaan hasil yang masih berlaku.",
+          "Jangan mengira bentuk ini hanya bisa dipakai untuk orang. Contohnya, 窓が開いています dan ドアが閉まっています menjelaskan keadaan benda.",
+          "Jangan menyimpulkan bahwa semua kata kerja bentuk て + います berarti keadaan hasil. Maknanya bergantung pada kata kerja dan konteks."
         ]
       },
       {
@@ -3035,6 +3492,36 @@
             "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>病院<rt>びょういん</rt></ruby>で <ruby>働<rt>はたら</rt></ruby>いています。",
             "id": "Ibu saya bekerja di rumah sakit."
           }
+        ],
+        "displayPattern": "Vています — Pekerjaan dan kegiatan rutin",
+        "teachingSections": [
+          {
+            "heading": "Menyatakan pekerjaan atau kegiatan yang rutin",
+            "paragraphs": [
+              "ています juga dapat digunakan untuk menyatakan pekerjaan atau kegiatan yang dilakukan secara rutin. Dalam keadaan seperti ini, kalimat menjelaskan aktivitas yang menjadi pekerjaan atau kebiasaan seseorang, bukan hanya tindakan yang sedang terjadi saat ini.",
+              "Contoh: <ruby>父<rt>ちち</rt></ruby>は <ruby>銀行<rt>ぎんこう</rt></ruby>で <ruby>働<rt>はたら</rt></ruby>いています berarti “Ayah bekerja di bank”. Kalimat ini menjelaskan pekerjaan ayah, bukan berarti ayah sedang bekerja tepat pada detik ketika kalimat diucapkan."
+            ]
+          },
+          {
+            "heading": "Menambahkan tempat atau jenis kegiatan",
+            "points": [
+              "Pola dasarnya adalah orang/topik + は + tempat (で) + kata kerja bentuk て + います. Partikel で menunjukkan tempat berlangsungnya pekerjaan atau kegiatan.",
+              "Contoh: ミラーさんは IMCで働いています berarti “Miller bekerja di IMC”. IMC adalah tempat/organisasi tempat ia bekerja.",
+              "Pola ini juga dapat dipakai untuk kegiatan rutin lain. Misalnya, <ruby>姉<rt>あね</rt></ruby>は <ruby>大学<rt>だいがく</rt></ruby>で <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えています berarti “Kakak perempuan saya mengajar bahasa Jepang di universitas”."
+            ]
+          },
+          {
+            "heading": "Membedakan pekerjaan, kebiasaan, dan tindakan saat ini",
+            "paragraphs": [
+              "Gunakan konteks untuk menentukan makna ています. Jika kalimat membicarakan tempat kerja atau profesi seseorang, maknanya biasanya pekerjaan. Jika membicarakan kegiatan berulang, maknanya dapat berupa kebiasaan atau rutinitas.",
+              "Jika ada penanda waktu seperti 今 dan konteksnya menunjukkan tindakan yang sedang terjadi, maknanya dapat berupa tindakan yang sedang berlangsung seperti pada Bab 14. Bentuknya sama, tetapi jenis kata kerja dan konteks membantu menentukan terjemahannya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan selalu menerjemahkan 働いています sebagai “sedang bekerja”. Jika konteksnya pekerjaan seseorang, artinya “bekerja”.",
+          "Jangan menggunakan に untuk menandai lokasi pekerjaan pada pola dasar ini. Tempat berlangsungnya pekerjaan ditandai dengan で.",
+          "Jangan menganggap ています hanya dipakai untuk pekerjaan. Pola ini juga dapat menjelaskan rutinitas dan tindakan yang sedang berlangsung, sesuai konteks."
         ]
       },
       {
@@ -3059,6 +3546,36 @@
             "kanji": "この <ruby>歌<rt>うた</rt></ruby>を <ruby>知<rt>し</rt></ruby>っていますか。",
             "id": "Apakah kamu tahu lagu ini?"
           }
+        ],
+        "displayPattern": "Nを知っています／知りません — Tahu atau mengenal",
+        "teachingSections": [
+          {
+            "heading": "Menyatakan tahu atau mengenal sesuatu",
+            "paragraphs": [
+              "Gunakan 知っています ketika kamu sudah mengetahui suatu informasi atau mengenal seseorang maupun sesuatu. Dalam bahasa Indonesia, artinya dapat berupa “tahu” atau “mengenal”, tergantung kata benda yang mengikutinya.",
+              "Contoh: <ruby>山田<rt>やまだ</rt></ruby>さんを <ruby>知<rt>し</rt></ruby>っていますか berarti “Apakah kamu mengenal Yamada?”. Kata yang diketahui atau dikenal ditandai dengan を."
+            ]
+          },
+          {
+            "heading": "Menggunakan bentuk positif, pertanyaan, dan negatif",
+            "points": [
+              "Pola dasarnya adalah N + を + 知っています. Untuk bertanya, tambahkan か di akhir: Nを知っていますか.",
+              "Bentuk positifnya 知っています (tahu/mengenal), sedangkan bentuk negatif yang lazim untuk menyatakan tidak tahu adalah 知りません.",
+              "Perhatikan bentuk negatifnya: jangan otomatis mengubahnya menjadi 知っていません. Untuk menyatakan “saya tidak tahu”, ungkapan dasar yang digunakan adalah 知りません."
+            ]
+          },
+          {
+            "heading": "Bedakan 知っています dan 分かります",
+            "paragraphs": [
+              "知っています menekankan bahwa informasi atau orang tersebut sudah diketahui. Misalnya, kamu tahu nomor telepon seseorang atau mengenal orang yang disebutkan.",
+              "分かります lebih menekankan pemahaman terhadap sesuatu, misalnya memahami arti kata, pertanyaan, atau penjelasan. Jadi, “tahu siapa orangnya” dan “mengerti maksudnya” dapat memakai kata kerja yang berbeda."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menghilangkan を pada pola dasar ini. Kata yang diketahui atau dikenal ditandai dengan を: 人を知っています.",
+          "Jangan memakai 知っていません sebagai bentuk negatif dasar untuk “tidak tahu”. Gunakan 知りません.",
+          "Jangan selalu menyamakan 知っています dengan 分かります. 知っています berarti sudah mengetahui/mengenal, sedangkan 分かります berarti memahami."
         ]
       }
     ],
@@ -3351,7 +3868,39 @@
         "imageQuery": "public servant",
         "imageUrl": "https://loremflickr.com/400/300/office"
       }
-    ]
+    ],
+    "intro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan menggunakan bentuk て yang sudah dipelajari sebelumnya untuk meminta izin dan menyatakan larangan. Kamu juga akan belajar bagaimana menjelaskan keadaan yang masih berlangsung setelah suatu perubahan terjadi.",
+        "Salah satu hal terpenting dalam bab ini adalah memahami bahwa Vています tidak selalu berarti “sedang melakukan”. Pada Bab 14, pola itu digunakan untuk tindakan yang sedang berlangsung. Di bab ini, kamu akan melihat pemakaian lain, seperti menyatakan tempat tinggal, status pernikahan, atau keadaan pintu dan jendela.",
+        "Kamu juga akan mempelajari Vています untuk menjelaskan pekerjaan atau kegiatan rutin, serta ungkapan 知っています／知りません untuk menyatakan tahu atau tidak tahu. Perhatikan jenis kata kerja dan konteksnya agar kamu tidak menerjemahkan semua bentuk ています dengan cara yang sama."
+      ],
+      "goals": [
+        "Meminta izin melakukan sesuatu dengan Vてもいいですか.",
+        "Memberi izin dengan Vてもいいです dan mengenali jawaban penolakan yang halus.",
+        "Menyatakan larangan menggunakan Vてはいけません.",
+        "Membedakan Vています yang menyatakan keadaan hasil dari Vています yang menyatakan tindakan sedang berlangsung.",
+        "Menggunakan Vています untuk menjelaskan pekerjaan atau kegiatan rutin.",
+        "Menggunakan を知っています untuk menyatakan tahu/mengenal dan 知りません untuk menyatakan tidak tahu."
+      ]
+    },
+    "conclusion": {
+      "title": "Rangkuman Bab 15",
+      "paragraphs": [
+        "Vてもいいですか digunakan untuk meminta izin, sedangkan Vてもいいです／いいですよ dapat digunakan untuk memberi izin. Vてはいけません menyatakan larangan atau aturan bahwa suatu tindakan tidak boleh dilakukan.",
+        "Vています memiliki beberapa makna. Selain tindakan yang sedang berlangsung seperti pada Bab 14, pola ini dapat menunjukkan keadaan hasil yang masih berlaku, misalnya tinggal di suatu tempat, sudah menikah, atau pintu yang berada dalam keadaan tertutup. Pola yang sama juga dapat menyatakan pekerjaan atau kegiatan rutin.",
+        "Untuk menyatakan tahu atau mengenal seseorang maupun sesuatu, gunakan N を知っています. Bentuk negatif yang lazim untuk menyatakan tidak tahu adalah 知りません. Bedakan 知っています yang berarti sudah mengetahui dari 分かります yang lebih menekankan pemahaman."
+      ],
+      "keyPoints": [
+        "Vてもいいですか: meminta izin melakukan sesuatu.",
+        "Vてもいいです／いいですよ: menyatakan bahwa sesuatu diperbolehkan.",
+        "Vてはいけません: melarang suatu tindakan.",
+        "Vています dapat menyatakan keadaan hasil yang masih berlaku; maknanya bergantung pada kata kerja dan konteks.",
+        "Vています juga dapat menyatakan pekerjaan atau kegiatan rutin, bukan hanya tindakan saat ini.",
+        "知っています berarti tahu/mengenal; bentuk negatif yang lazim adalah 知りません.",
+        "知っています berfokus pada informasi atau orang yang sudah diketahui, sedangkan 分かります berfokus pada pemahaman."
+      ]
+    }
   },
   {
     "bab": 16,
