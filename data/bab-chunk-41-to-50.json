@@ -1193,31 +1193,31 @@
         "examples": [
           {
             "kanji": "ちょっと <ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を <ruby>買<rt>か</rt></ruby>って <ruby>来<rt>き</rt></ruby>ます。",
-            "id": "Saya pergi membeli minuman sebentar lalu kembali."
+            "id": "Saya beli minuman sebentar, ya."
           },
           {
             "kanji": "コンビニで <ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>買<rt>か</rt></ruby>って <ruby>来<rt>き</rt></ruby>ました。",
-            "id": "Saya tadi membeli koran di minimarket lalu kembali."
+            "id": "Tadi saya beli koran di minimarket."
           },
           {
             "kanji": "ちょっと <ruby>手<rt>て</rt></ruby>を <ruby>洗<rt>あら</rt></ruby>って <ruby>来<rt>き</rt></ruby>ます。",
-            "id": "Saya pergi mencuci tangan sebentar lalu kembali."
+            "id": "Saya cuci tangan sebentar, ya."
           },
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>まで <ruby>友達<rt>ともだち</rt></ruby>を <ruby>迎<rt>むか</rt></ruby>えに <ruby>行<rt>い</rt></ruby>って <ruby>来<rt>き</rt></ruby>ます。",
-            "id": "Saya pergi menjemput teman di stasiun lalu kembali."
+            "id": "Saya jemput teman ke stasiun dulu, ya."
           },
           {
             "kanji": "コピーを <ruby>取<rt>と</rt></ruby>って <ruby>来<rt>き</rt></ruby>て ください。",
-            "id": "Tolong pergi memfotokopi ini lalu kembali."
+            "id": "Tolong buatkan fotokopinya."
           },
           {
             "kanji": "ちょっと <ruby>郵便局<rt>ゆうびんきょく</rt></ruby>へ <ruby>行<rt>い</rt></ruby>って <ruby>来<rt>き</rt></ruby>ます。",
-            "id": "Saya pergi ke kantor pos sebentar lalu kembali."
+            "id": "Saya pergi ke kantor pos sebentar, ya."
           },
           {
             "kanji": "<ruby>図書館<rt>としょかん</rt></ruby>で <ruby>本<rt>ほん</rt></ruby>を <ruby>借<rt>か</rt></ruby>りて <ruby>来<rt>き</rt></ruby>ました。",
-            "id": "Saya tadi pergi meminjam buku di perpustakaan lalu kembali."
+            "id": "Tadi saya pinjam buku di perpustakaan."
           }
         ],
         "teachingSections": [

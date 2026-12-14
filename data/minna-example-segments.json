@@ -2393,31 +2393,31 @@
  },
  "43:2:0": {
   "jp": "modifier:ちょっと|object:飲み物を|action:買って|destination:来ます。",
-  "id": "-:Saya pergi|action: membeli|object: minuman|modifier: sebentar|destination: lalu kembali."
+  "id": "-:Saya|action: beli|object: minuman|modifier: sebentar,|-: ya."
  },
  "43:2:1": {
   "jp": "location:コンビニで|object:新聞を|action:買って|destination:来ました。",
-  "id": "-:Saya tadi|action: membeli|object: koran|location: di minimarket|destination: lalu kembali."
+  "id": "-:Tadi saya|action: beli|object: koran|location: di minimarket."
  },
  "43:2:2": {
   "jp": "modifier:ちょっと|object:手を|action:洗って|destination:来ます。",
-  "id": "-:Saya pergi|action: mencuci|object: tangan|modifier: sebentar|destination: lalu kembali."
+  "id": "-:Saya|action: cuci|object: tangan|modifier: sebentar,|-: ya."
  },
  "43:2:3": {
   "jp": "destination:駅まで|object:友達を|action:迎えに行って|destination:来ます。",
-  "id": "-:Saya pergi|action: menjemput|object: teman|destination: di stasiun|destination: lalu kembali."
+  "id": "-:Saya|action: jemput|object: teman|destination: ke stasiun|-: dulu, ya."
  },
  "43:2:4": {
   "jp": "object:コピーを|action:取って|destination:来て|polite:ください。",
-  "id": "polite:Tolong|-: pergi|action: memfotokopi|object: ini|destination: lalu kembali."
+  "id": "polite:Tolong|action: buatkan|object: fotokopinya."
  },
  "43:2:5": {
   "jp": "modifier:ちょっと|destination:郵便局へ|action:行って|destination:来ます。",
-  "id": "-:Saya|action: pergi|destination: ke kantor pos|modifier: sebentar|destination: lalu kembali."
+  "id": "-:Saya|action: pergi|destination: ke kantor pos|modifier: sebentar,|-: ya."
  },
  "43:2:6": {
   "jp": "location:図書館で|object:本を|action:借りて|destination:来ました。",
-  "id": "-:Saya tadi pergi|action: meminjam|object: buku|location: di perpustakaan|destination: lalu kembali."
+  "id": "-:Tadi saya|action: pinjam|object: buku|location: di perpustakaan."
  },
  "45:1:0": {
   "jp": "reason:たくさん勉強したのに、|subject:試験に|action:落ちました。",
