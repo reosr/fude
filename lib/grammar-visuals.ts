@@ -3277,6 +3277,37 @@ const INDONESIAN_MEANING_STOPWORDS = new Set([
   "antara", "adalah", "menjadi", "berupa", "maupun", "bisa", "dapat", "misalnya",
 ]);
 
+function stripFormulaHtml(value: string): string {
+  return value
+    .replace(/<br\\s*\\/?\\s*>/gi, " ")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&amp;/gi, "&")
+    .trim();
+}
+
+function makeMinnaFormulaRows(
+  formula: string,
+  targets: MinnaHighlightTarget[],
+): { label: string; segments: GrammarColorSegment[] }[] {
+  const lines = formula
+    .split(/<br\\s*\\/?\\s*>/gi)
+    .map((line) => line.trim())
+    .filter(Boolean);
+
+  return lines.map((line) => {
+    const labelMatch = line.match(/^\\s*<(?:b|strong)\\b[^>]*>([\\s\\S]*?)<\\/(?:b|strong)>\\s*[:：]?\\s*([\\s\\S]*)$/i);
+    if (labelMatch) {
+      const label = stripFormulaHtml(labelMatch[1]).replace(/[:：]\\s*$/, "").trim();
+      const content = labelMatch[2].trim();
+      if (label && content) {
+        return { label, segments: highlightHtmlWithTargets(content, targets) };
+      }
+    }
+    return { label: "", segments: highlightHtmlWithTargets(line, targets) };
+  });
+}
+
 function getIndonesianMeaningTargets(pattern: string, role: GrammarRole): MinnaHighlightTarget[] {
   const divider = pattern.lastIndexOf("—");
   if (divider < 0) return [];
@@ -4853,10 +4884,9 @@ export function getMinnaGrammarVisual(
 
   const visualConfig: GrammarPatternVisual = {};
   if (config && formula.trim()) {
-    // Keep the complete teaching formula from the chapter data. The mapping supplies
-    // semantic colors, while the source formula supplies the actual explanation.
-    visualConfig.formulaSegments = highlightHtmlWithTargets(formula, targets);
-    visualConfig.formulaAlign = "start";
+    // Keep every line and explanation from the chapter data, but split it into
+    // tidy rows so explicit <br> breaks remain reliable in the visual layout.
+    visualConfig.formulaRows = makeMinnaFormulaRows(formula, targets);
   } else if (config?.formulaSegments) {
     visualConfig.formulaSegments = config.formulaSegments;
   } else if (!config && formula.trim()) {
