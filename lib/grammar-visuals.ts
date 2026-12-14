@@ -3865,6 +3865,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("KS-な dan kata benda positif", [s("KS-な／KB", "subject"), s("でした", "predicate")]),
       formulaRow("KS-な dan kata benda negatif", [s("KS-な／KB", "subject"), s("じゃありませんでした", "predicate")]),
     ],
+    formulaTables: [MINNA_ADJECTIVE_PAST_TABLE],
   },
   "12:1": {
     exampleRole: "relation",
@@ -3907,6 +3908,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Bentuk negatif", [s("pangkal Vます", "action"), s("たくないです", "predicate")]),
       formulaRow("Bentuk lampau", [s("pangkal Vます", "action"), s("たかったです／たくなかったです", "predicate")]),
     ],
+    formulaTables: [MINNA_TAI_FORM_TABLE],
   },
   "13:2": {
     exampleRole: "destination",
@@ -3928,6 +3930,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kelompok II", [s("pangkal Vます + て", "action")]),
       formulaRow("Kelompok III", [s("します → して", "action"), s("／ 来ます → 来て", "action")]),
     ],
+    formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "14:1": {
     exampleRole: "action",
@@ -4003,6 +4006,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("KS-な", [s("KS-な (hilangkan な)", "modifier"), s(" + で", "relation")]),
       formulaRow("Kata benda", [s("KB", "subject"), s(" + で", "relation")]),
     ],
+    formulaTables: [MINNA_ADJECTIVE_CONNECTIVE_TABLE],
   },
   "16:3": {
     exampleRole: "modifier",
@@ -4024,6 +4028,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     formulaRows: [
       formulaRow("Larangan dalam bentuk permintaan sopan", [s("V bentuk ない", "action"), s(" + でください", "polite")]),
     ],
+    formulaTables: [MINNA_NAI_FORM_TABLE],
   },
   "17:1": {
     exampleRole: "action",
@@ -4065,6 +4070,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kemampuan berupa kata benda", [s("N + ができます", "action")]),
       formulaRow("Kemampuan melakukan tindakan", [s("V bentuk kamus + ことができます", "action")]),
     ],
+    formulaTables: [MINNA_DICTIONARY_FORM_TABLE],
   },
   "18:1": {
     exampleRole: "action",
@@ -4097,6 +4103,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kelompok II", [s("る → た", "action")]),
       formulaRow("Kelompok III", [s("する → した ／ 来る → 来た", "action")]),
     ],
+    formulaTables: [MINNA_TA_FORM_TABLE],
   },
   "19:1": {
     exampleRole: "action",
@@ -4130,6 +4137,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Lampau positif", [s("bentuk た", "action")]),
       formulaRow("Lampau negatif", [s("bentuk なかった", "action")]),
     ],
+    formulaTables: [MINNA_PLAIN_VERB_TABLE],
   },
   "20:1": {
     exampleRole: "modifier",
@@ -4330,6 +4338,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Hasil, tindakan, atau urutan berikutnya", [s("klausa utama", "action")]),
       formulaRow("Bentuk negatif", [s("V bentuk なかった + ら", "reason")]),
     ],
+    formulaTables: [MINNA_TA_FORM_TABLE],
   },
   "25:1": {
     exampleRole: "reason",
@@ -4354,6 +4363,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Hasil yang tetap terjadi", [s("klausa utama", "predicate")]),
       formulaRow("Bentuk negatif", [s("Vなくても", "relation")]),
     ],
+    formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "25:4": {
     exampleRole: "relation",
@@ -4400,6 +4410,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Tindakan yang diminta", [s("V bentuk て", "action")]),
       formulaRow("Permintaan sangat sopan", [s("いただけませんか", "polite")]),
     ],
+    formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "26:5": {
     exampleRole: "question",
@@ -4408,6 +4419,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Tindakan yang disarankan", [s("V bentuk た + ら", "action")]),
       formulaRow("Meminta saran", [s("いいですか", "question")]),
     ],
+    formulaTables: [MINNA_TA_FORM_TABLE],
   },
   "27:0": {
     exampleRole: "action",
@@ -4417,6 +4429,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kelompok III", [s("する → できる ／ 来る → 来られる", "action")]),
       formulaRow("Bentuk sopan", [s("bentuk potensial + ます", "predicate")]),
     ],
+    formulaTables: [MINNA_POTENTIAL_FORM_TABLE],
   },
   "27:1": {
     exampleRole: "subject",
@@ -4562,13 +4575,29 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kelompok III", [s("する → しよう ／ 来る → 来よう", "action")]),
       formulaRow("Penggunaan", [s("ajakan／keputusan spontan", "predicate")]),
     ],
+    formulaTables: [MINNA_VOLITIONAL_FORM_TABLE],
   },
   "31:1": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Niat/rencana", [s("V bentuk volisional", "action")]),
-      formulaRow("Penanda isi pikiran", [s("と", "relation")]),
-      formulaRow("Niat yang sedang dipikirkan", [s("思っています", "predicate")]),
+      formulaRow("Rumus inti", [
+        s("KK bentuk volisional", "action"),
+        s(" + と + ", "relation"),
+        s("思っています", "predicate"),
+      ]),
+    ],
+    formulaTables: [
+      formulaTable(
+        "Cara menyusun kalimat ～と思っています",
+        ["Langkah", "Bagian", "Hasil susunan"],
+        [
+          ["1. Ubah kata kerja ke bentuk volisional", "行きます → 行こう", "行こう"],
+          ["2. Tambahkan と setelah bentuk volisional", "と", "行こう + と"],
+          ["3. Tambahkan 思っています setelah と", "思っています", "行こう + と + 思っています"],
+          ["Contoh kalimat lengkap", "日本へ + 行こう + と + 思っています", "日本へ行こうと思っています。"],
+        ],
+        "Urutannya harus menyatu: [keterangan/tempat] + KK bentuk volisional + と + 思っています. Partikel と menandai isi pikiran atau niat. Jangan menaruh と dan 思っています sebagai rumus yang berdiri sendiri; keduanya harus mengikuti bentuk volisional.",
+      ),
     ],
   },
   "31:2": {
@@ -4578,6 +4607,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Tindakan yang belum dilakukan", [s("V bentuk て", "action")]),
       formulaRow("Keadaan belum terlaksana", [s("いません", "predicate")]),
     ],
+    formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "31:3": {
     exampleRole: "action",
@@ -4714,6 +4744,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Hasil/keputusan", [s("klausa utama", "predicate")]),
       formulaRow("Kelompok kata kerja", [s("I・II・III", "modifier")]),
     ],
+    formulaTables: [MINNA_BA_FORM_TABLE],
   },
   "35:1": {
     exampleRole: "reason",
@@ -4782,6 +4813,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Pelaku tindakan", [s("N2 + に", "subject")]),
       formulaRow("Kata kerja pasif", [s("V受身", "action")]),
     ],
+    formulaTables: [MINNA_PASSIVE_FORM_TABLE],
   },
   "37:1": {
     exampleRole: "reason",
@@ -5021,6 +5053,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kesan akan terjadi", [s("そうです", "predicate")]),
       formulaRow("Dugaan dari tanda yang terlihat", [s("今にも／もうすぐ など", "time")]),
     ],
+    formulaTables: [MINNA_VERB_SOU_TABLE],
   },
   "43:1": {
     exampleRole: "predicate",
@@ -5030,6 +5063,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kesan penampilan", [s(" + そうです", "predicate")]),
       formulaRow("Pengecualian", [s("いい → よさそう／ない → なさそう", "relation")]),
     ],
+    formulaTables: [MINNA_ADJECTIVE_SOUGGESTION_TABLE],
   },
   "43:2": {
     exampleRole: "action",
@@ -5047,6 +5081,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("KS-な", [s("KS-な", "modifier")]),
       formulaRow("Makna berlebihan", [s(" + すぎます", "predicate")]),
     ],
+    formulaTables: [MINNA_VERB_SUFFIX_TABLE],
   },
   "44:1": {
     exampleRole: "predicate",
@@ -5064,6 +5099,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Tindakan mengubah", [s("します", "action")]),
       formulaRow("Objek yang diubah", [s("N を", "object")]),
     ],
+    formulaTables: [MINNA_ADJECTIVE_CHANGE_TABLE],
   },
   "44:3": {
     exampleRole: "predicate",
@@ -5201,6 +5237,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kelompok III", [s("する → させる ／ 来る → 来させる", "action")]),
       formulaRow("Makna", [s("menyuruh／mengizinkan", "relation")]),
     ],
+    formulaTables: [MINNA_CAUSATIVE_FORM_TABLE],
   },
   "48:1": {
     exampleRole: "polite",
@@ -5218,6 +5255,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kelompok III", [s("する／来る + させられる", "action")]),
       formulaRow("Makna", [s("terpaksa melakukan V", "reason")]),
     ],
+    formulaTables: [MINNA_CAUSATIVE_PASSIVE_FORM_TABLE],
   },
   "49:0": {
     exampleRole: "polite",
@@ -5236,6 +5274,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kelompok III", [s("する → される ／ 来る → 来られる", "action")]),
       formulaRow("Tindakan orang yang dihormati", [s("Vれる／られる", "polite")]),
     ],
+    formulaTables: [MINNA_PASSIVE_FORM_TABLE],
   },
   "49:2": {
     exampleRole: "polite",
@@ -5244,6 +5283,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kata kerja Sino-Jepang", [s("ご + N verbal", "action")]),
       formulaRow("Bentuk hormat", [s(" + になります", "polite")]),
     ],
+    formulaTables: [MINNA_HONORIFIC_FORM_TABLE],
   },
   "49:3": {
     exampleRole: "polite",
@@ -5253,6 +5293,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Berkata／melihat／melakukan", [s("おっしゃいます／ご覧になります／なさいます", "polite")]),
       formulaRow("Mengetahui／tidur", [s("ご存じです／お休みになります", "polite")]),
     ],
+    formulaTables: [MINNA_SPECIAL_HONORIFIC_TABLE],
   },
   "49:4": {
     exampleRole: "polite",
@@ -5277,6 +5318,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kata benda turunan kata kerja", [s("ご + N verbal", "action")]),
       formulaRow("Tindakan pembicara", [s(" + します", "polite")]),
     ],
+    formulaTables: [MINNA_HUMBLE_FORM_TABLE],
   },
   "50:2": {
     exampleRole: "polite",
@@ -5286,6 +5328,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Bertemu／melakukan", [s("お目にかかります／いたします", "polite")]),
       formulaRow("Mengetahui", [s("存じております", "polite")]),
     ],
+    formulaTables: [MINNA_SPECIAL_HUMBLE_TABLE],
   },
   "50:3": {
     exampleRole: "polite",
@@ -5302,6 +5345,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kata benda turunan kata kerja", [s("ご + N verbal", "action")]),
       formulaRow("Bentuk rendah hati sangat formal", [s(" + いたします", "polite")]),
     ],
+    formulaTables: [MINNA_HUMBLE_FORM_TABLE],
   },
 };
 
