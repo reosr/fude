@@ -46,6 +46,8 @@ export type GrammarExampleVisual = {
 
 export type GrammarPatternVisual = {
   formulaSegments?: GrammarColorSegment[];
+  /** Perataan rumus lengkap yang berasal dari materi bab. */
+  formulaAlign?: "start" | "center";
   formulaRows?: {
     label: string;
     segments: GrammarColorSegment[];
@@ -856,8 +858,10 @@ function ColorSegments({
   glossary,
   onlyTurn,
   compact = false,
+  align = "center",
 }: {
   segments: GrammarColorSegment[];
+  align?: "start" | "center";
   size?: "large" | "formula" | "translation";
   /** Beri nomor di bawah tiap blok berwarna. */
   numbered?: boolean;
@@ -1038,13 +1042,13 @@ function ColorSegments({
               type="button"
               aria-label={ROLE_SHORT[role] + ": " + plain}
               {...tipHandlers(api, role, scope, tipInfo)}
-              className={"cursor-help rounded-lg px-1.5 text-center transition-[background-color,box-shadow] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/50 " + chunkWrap}
+              className={"cursor-help rounded-lg px-1.5 " + (align === "start" ? "text-left " : "text-center ") + "transition-[background-color,box-shadow] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/50 " + chunkWrap}
               style={style}
               lang={isJapanese ? "ja" : undefined}
               dangerouslySetInnerHTML={{ __html: html }}
             />
           ) : (
-            <span className={"rounded-lg px-1.5 text-center " + chunkWrap} style={style} dangerouslySetInnerHTML={{ __html: html }} />
+            <span className={"rounded-lg px-1.5 " + (align === "start" ? "text-left " : "text-center ") + chunkWrap} style={style} dangerouslySetInnerHTML={{ __html: html }} />
           )}
           {badge !== null ? (
             <span
@@ -1105,7 +1109,7 @@ function ColorSegments({
   return (
     <span
       ref={wrapRef}
-      className={`relative flex ${compact ? "w-fit max-w-full" : "w-full"} justify-center overflow-x-clip text-center ${compact ? "leading-[1.35] tracking-normal" : size === "large" ? "leading-[1.85] md:leading-[2.1] tracking-wide" : "leading-[2.1] tracking-wide"} ${fontClass} ${sizeClass}`}
+      className={`relative flex ${compact ? "w-fit max-w-full" : "w-full"} ${align === "start" ? "justify-start text-left" : "justify-center text-center"} overflow-x-clip ${compact ? "leading-[1.45] tracking-normal" : size === "large" ? "leading-[1.85] md:leading-[2.1] tracking-wide" : "leading-[1.85] md:leading-[2] tracking-wide"} ${fontClass} ${sizeClass}`}
     >
       {fit && (
         <span
@@ -1458,18 +1462,42 @@ export default function GrammarPatternDisplay({
                     </div>
                   </div>
                 ) : visual?.formulaRows?.length ? (
-                  <div className="space-y-4">
+                  <div className="space-y-0">
                     {visual.formulaRows.map((row, rowIndex) => (
-                      <div key={rowIndex} className="space-y-2">
-                        <p className="text-left text-xs font-bold text-[#B3BAC6] md:text-sm">{row.label}</p>
-                        <ColorSegments segments={row.segments} size="formula" fit scope={"formula-" + rowIndex} link={link} api={api} />
+                      <div
+                        key={rowIndex}
+                        className="grid min-w-0 grid-cols-1 gap-x-3 gap-y-1.5 border-b border-white/[0.07] py-3 first:pt-0 last:border-b-0 last:pb-0 sm:grid-cols-[minmax(112px,0.27fr)_minmax(0,1fr)] sm:items-start"
+                      >
+                        <div className="min-w-0 sm:pt-1">
+                          <span className="inline-flex max-w-full rounded-md bg-white/[0.045] px-2 py-1 text-[11px] font-semibold leading-5 text-[#B8C0CC] sm:text-xs">
+                            {row.label}
+                          </span>
+                        </div>
+                        <div className="min-w-0">
+                          <ColorSegments segments={row.segments} size="formula" align="start" scope={"formula-" + rowIndex} link={link} api={api} />
+                        </div>
                       </div>
                     ))}
                   </div>
                 ) : visual?.formulaSegments?.length ? (
-                  <ColorSegments segments={visual.formulaSegments} size="formula" fit scope="formula" link={link} api={api} />
+                  <ColorSegments
+                    segments={visual.formulaSegments}
+                    size="formula"
+                    fit={visual.formulaAlign !== "start"}
+                    align={visual.formulaAlign ?? "center"}
+                    scope="formula"
+                    link={link}
+                    api={api}
+                  />
                 ) : (
-                  <JapaneseReading html={formatGrammarNotation(formula)} showKana={false} showRomaji={false} allowIndexFallback rubyDisplay="over" contentClassName="text-center font-mincho text-base font-semibold leading-[2.3] text-[#F7F3EA] md:text-2xl [&_rt]:text-[0.55em]" />
+                  <JapaneseReading
+                    html={formatGrammarNotation(formula)}
+                    showKana={false}
+                    showRomaji={false}
+                    allowIndexFallback
+                    rubyDisplay="over"
+                    contentClassName="block text-left text-sm font-medium leading-7 text-[#F7F3EA] md:text-base md:leading-8 [&_rt]:text-[0.55em]"
+                  />
                 )}
               </div>
               {formulaAbbr.length > 0 && (
