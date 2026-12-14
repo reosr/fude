@@ -929,7 +929,7 @@ function DarkFrame({
 
   const tones: Record<Tone, string> = { c, a, h: hot, k: "0,0,0" };
 
-  // Lapisan: warna dulu, asap hitam di atasnya, urat cahaya paling atas. Dock hanya 3 lapisan.
+  // Lapisan: warna dulu, asap hitam di atasnya, urat cahaya paling atas. Mode ringkas default dibatasi 3 lapisan.
   const layers = useMemo(() => {
     const picked = showFullEffects ? look.layers : look.layers.slice(0, 3);
     return picked
@@ -1631,7 +1631,7 @@ type RankFrameProps = {
 // ---------------------------------------------------------------------------
 // SISI LIGHT: pelengkap yang memberi "volume" di luar cincin (padanan sayap, lingkaran sihir,
 // dan kabut energi di sisi gelap). Gayanya sengaja tenang: cahaya, bulu, dan emas.
-// Hanya tampilan penuh (profil); mode ringkas (dock) tidak memakainya.
+// Dipakai pada tampilan penuh, atau pada dock jika `fullEffects` diaktifkan.
 // ---------------------------------------------------------------------------
 type LightExtra = {
   wings: 0 | 1 | 2 | 3;
