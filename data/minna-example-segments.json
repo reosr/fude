@@ -313,7 +313,7 @@
  },
  "32:3:3": {
   "jp": "quantity:三人で|destination:旅行に|action:行きます。",
-  "id": "quantity:Kami bertiga|action: pergi|destination: berwisata."
+  "id": "quantity:Kami bertiga|action: pergi|action: berwisata."
  },
  "32:3:4": {
   "jp": "topic:この本は|quantity:一日で|action:読めます。",
@@ -325,7 +325,7 @@
  },
  "32:3:6": {
   "jp": "quantity:家族四人で|destination:旅行に|action:行きます。",
-  "id": "quantity:Kami sekeluarga berempat|action: pergi|destination: berwisata."
+  "id": "quantity:Kami sekeluarga berempat|action: pergi|action: berwisata."
  },
  "33:0:0": {
   "jp": "modifier:危ない！|action:逃げろ！",
@@ -669,7 +669,7 @@
  },
  "35:2:0": {
   "jp": "subject:天気が|modifier:よ|reason:ければ、|destination:散歩に|predicate:行きます。",
-  "id": "reason:Jika|subject: cuacanya|modifier: bagus,|subject: saya|predicate: akan|destination: berjalan-jalan."
+  "id": "reason:Jika|subject: cuacanya|modifier: bagus,|subject: saya|action: akan berjalan-jalan."
  },
  "35:2:1": {
   "jp": "modifier:安|reason:ければ、|object:この靴を|predicate:買います。",
