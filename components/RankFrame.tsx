@@ -926,7 +926,7 @@ function DarkFrame({
 
   const tones: Record<Tone, string> = { c, a, h: hot, k: "0,0,0" };
 
-  // Lapisan: warna dulu, asap hitam di atasnya, urat cahaya paling atas. Mode ringkas default dibatasi 3 lapisan.
+  // Lapisan: warna dulu, asap hitam di atasnya, urat cahaya paling atas. Dock hanya 3 lapisan.
   const layers = useMemo(() => {
     const picked = compact ? look.layers.slice(0, 3) : look.layers;
     return picked
