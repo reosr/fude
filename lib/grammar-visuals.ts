@@ -3054,7 +3054,7 @@ const MINNA_HIGHLIGHT_STOPWORDS = new Set([
 ]);
 
 const MINNA_COUNTERS = new Set(["つ", "人", "枚", "台", "本", "冊", "匹", "回", "階", "歳", "円"]);
-const MINNA_PARTICLES = new Set(["は", "が", "を", "に", "で", "と", "へ", "も", "の", "か"]);
+const MINNA_PARTICLES = new Set(["は", "が", "を", "に", "で", "と", "へ", "も", "の", "か", "て", "し"]);
 
 const MINNA_INFLECTION_VARIANTS: Record<string, string[]> = {
   "いただきます": ["いただきました", "いただきません", "いただく", "いただいた", "いただいて"],
@@ -3076,6 +3076,9 @@ const MINNA_INFLECTION_VARIANTS: Record<string, string[]> = {
   "います": ["いました", "いません", "いませんでした"],
   "あります": ["ありました", "ありません", "ありませんでした"],
   "られます": ["られました", "られる", "られた", "まれます", "まれました", "まれる", "まれた", "かれます", "かれました", "かれる", "われます", "われました", "われる", "されます", "されました"],
+  "られる": ["られます", "られました", "られた", "える", "えます", "ける", "けます", "げる", "げます", "せる", "せます", "てる", "てます", "ねる", "ねます", "べる", "べます", "める", "めます", "れる", "れます", "できる", "できます"],
+  "かた": ["方"],
+  "て": ["で"],
   "させる": ["させます", "させました", "させて", "させた", "かせる", "かせます", "かせました", "かせて", "ませる", "ませます", "ませました", "ませて", "たせる", "たせます", "たせました", "たせて", "ばせる", "ばせます", "ばせました", "ばせて", "がせる", "がせます", "がせました", "がせて"],
   "させられる": ["させられます", "させられました", "させられた", "かされる", "かされました", "かされて", "まされる", "まされました", "まされて", "たされる", "たされました", "たされて", "ばされる", "ばされました", "ばされて", "がされる", "がされました", "がされて"],
   "せられる": ["せられます", "せられました", "せられた"],
@@ -5530,7 +5533,9 @@ export function getMinnaGrammarVisual(
   const config = MINNA_ADDITIONAL_VISUALS[key];
   const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
   const targets = config ? getMinnaHighlightTargets(pattern, config) : [];
-  const exampleTargets = targets.filter((target) => !target.formulaOnly);
+  // Partikel dan penanda bentuk tunggal yang menyusun pola (は／が／を／て／し)
+  // tetap perlu disorot pada contoh, bukan hanya pada tampilan rumus.
+  const exampleTargets = targets;
   // Warna utama terjemahan ditentukan oleh peran pola, bukan token pertama
   // yang kebetulan muncul di contoh (misalnya あります dapat mengalahkan pola jumlah).
   const primaryRole = role;
