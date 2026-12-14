@@ -4926,7 +4926,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "polite",
     formulaRows: [
       formulaRow("Kata kerja Jepang", [s("お + Vます-stem", "action")]),
-      formulaRow("Kata benda verbal", [s("ご + N verbal", "action")]),
+      formulaRow("Kata benda turunan kata kerja", [s("ご + N verbal", "action")]),
       formulaRow("Permintaan hormat", [s(" + ください", "polite")]),
     ],
   },
@@ -4942,7 +4942,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "action",
     formulaRows: [
       formulaRow("Kata kerja Jepang", [s("お + Vます-stem", "action")]),
-      formulaRow("Kata benda verbal", [s("ご + N verbal", "action")]),
+      formulaRow("Kata benda turunan kata kerja", [s("ご + N verbal", "action")]),
       formulaRow("Tindakan pembicara", [s(" + します", "polite")]),
     ],
   },
@@ -4967,7 +4967,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "polite",
     formulaRows: [
       formulaRow("Kata kerja Jepang", [s("お + Vます-stem", "action")]),
-      formulaRow("Kata benda verbal", [s("ご + N verbal", "action")]),
+      formulaRow("Kata benda turunan kata kerja", [s("ご + N verbal", "action")]),
       formulaRow("Bentuk rendah hati sangat formal", [s(" + いたします", "polite")]),
     ],
   },
