@@ -3534,6 +3534,284 @@ function getIndonesianMeaningTargets(pattern: string, role: GrammarRole): MinnaH
     .sort((a, b) => b.priority - a.priority || b.text.length - a.text.length);
 }
 
+const formulaTable = (
+  title: string,
+  columns: string[],
+  rows: string[][],
+  note?: string,
+) => ({
+  title,
+  columns,
+  rows,
+  ...(note ? { note } : {}),
+});
+
+const MINNA_TE_FORM_TABLE = formulaTable(
+  "Tabel perubahan kata kerja bentuk ます menjadi bentuk て",
+  ["Kelompok / bunyi akhir pangkal", "Cara mengubah", "Contoh"],
+  [
+    ["Kelompok I: い・ち・り", "Ganti menjadi って", "買います → 買い → 買って\n待ちます → 待ち → 待って\n帰ります → 帰り → 帰って"],
+    ["Kelompok I: み・び・に", "Ganti menjadi んで", "飲みます → 飲み → 飲んで\n遊びます → 遊び → 遊んで\n死にます → 死に → 死んで"],
+    ["Kelompok I: き", "Ganti menjadi いて", "書きます → 書き → 書いて"],
+    ["Kelompok I: ぎ", "Ganti menjadi いで", "泳ぎます → 泳ぎ → 泳いで"],
+    ["Kelompok I: し", "Ganti menjadi して", "話します → 話し → 話して"],
+    ["Pengecualian: 行きます", "Berubah menjadi 行って, bukan 行いて", "行きます → 行き → 行って"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan て", "食べます → 食べ → 食べて\n見ます → 見 → 見て"],
+    ["Kelompok III", "Gunakan bentuk khusus", "します → して\n来ます（きます）→ 来て（きて）"],
+  ],
+  "Mulai dengan mengenali kelompok kata kerja. Untuk Kelompok I, hilangkan ます lalu perhatikan bunyi kana terakhir pada pangkalnya. Kelompok II cukup mengganti ます dengan て; Kelompok III perlu menghafal dua bentuk khusus.",
+);
+
+const MINNA_NAI_FORM_TABLE = formulaTable(
+  "Tabel perubahan kata kerja menjadi bentuk ない",
+  ["Kelompok", "Cara mengubah dari bentuk ます", "Contoh"],
+  [
+    ["Kelompok I", "Hilangkan ます, ubah bunyi akhir pangkal dari baris い ke baris あ, lalu tambahkan ない. Khusus う berubah menjadi わ.", "書きます → 書き → 書かない\n飲みます → 飲み → 飲まない\n買います → 買い → 買わない"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan ない.", "食べます → 食べ → 食べない\n見ます → 見 → 見ない"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "します → しない\n来ます（きます）→ 来ない（こない）"],
+  ],
+  "Setelah bentuk ない terbentuk, pola lain dapat menempel di belakangnya. Contohnya: 行かない + でください、行かなければなりません、行かなくてもいいです.",
+);
+
+const MINNA_DICTIONARY_FORM_TABLE = formulaTable(
+  "Tabel perubahan kata kerja bentuk ます menjadi bentuk kamus",
+  ["Kelompok", "Cara mengubah", "Contoh"],
+  [
+    ["Kelompok I", "Hilangkan ます, lalu ubah bunyi akhir pangkal dari baris い ke baris う.", "書きます → 書き → 書く\n飲みます → 飲み → 飲む\n買います → 買い → 買う\n話します → 話し → 話す"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan る.", "食べます → 食べ → 食べる\n見ます → 見 → 見る"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "します → する\n来ます（きます）→ 来る（くる）"],
+  ],
+  "Bentuk kamus adalah bentuk dasar kata kerja yang biasa dipakai dalam kamus. Bentuk ini juga menjadi dasar beberapa pola, misalnya ～ことができます、～前に、dan ～つもりです.",
+);
+
+const MINNA_TA_FORM_TABLE = formulaTable(
+  "Tabel perubahan kata kerja menjadi bentuk た",
+  ["Kelompok / bunyi akhir bentuk kamus", "Cara mengubah", "Contoh"],
+  [
+    ["Kelompok I: う・つ・る", "Ganti menjadi った", "買う → 買った\n待つ → 待った\n帰る → 帰った"],
+    ["Kelompok I: む・ぶ・ぬ", "Ganti menjadi んだ", "飲む → 飲んだ\n遊ぶ → 遊んだ\n死ぬ → 死んだ"],
+    ["Kelompok I: く", "Ganti menjadi いた", "書く → 書いた"],
+    ["Pengecualian: 行く", "Berubah menjadi 行った", "行く → 行った (bukan 行いた)"],
+    ["Kelompok I: ぐ", "Ganti menjadi いだ", "泳ぐ → 泳いだ"],
+    ["Kelompok I: す", "Ganti menjadi した", "話す → 話した"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan た", "食べる → 食べた\n見る → 見た"],
+    ["Kelompok III", "Gunakan bentuk khusus", "する → した\n来る（くる）→ 来た（きた）"],
+  ],
+  "Perhatikan pasangan bentuk て dan た: akhiran って／んで／いて／いで／して pada bentuk て menjadi った／んだ／いた／いだ／した pada bentuk た.",
+);
+
+const MINNA_VOLITIONAL_FORM_TABLE = formulaTable(
+  "Tabel perubahan kata kerja menjadi bentuk volisional（～よう／～おう）",
+  ["Kelompok", "Cara mengubah dari bentuk ます", "Contoh"],
+  [
+    ["Kelompok I", "Hilangkan ます. Ubah bunyi akhir pangkal dari baris い ke baris お, lalu tambahkan う.", "書きます → 書き → 書こう\n飲みます → 飲み → 飲もう\n買います → 買い → 買おう\n話します → 話し → 話そう"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan よう.", "食べます → 食べ → 食べよう\n見ます → 見 → 見よう"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "します → しよう\n来ます（きます）→ 来よう（こよう）"],
+  ],
+  "Bentuk volisional ～よう／～おう dipakai untuk ajakan akrab (“Ayo ...”) atau keputusan yang dibuat saat berbicara (“Saya akan ...”). Bentuk ini tidak diikuti ます.",
+);
+
+const MINNA_BA_FORM_TABLE = formulaTable(
+  "Tabel perubahan kata kerja menjadi bentuk syarat ば",
+  ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
+  [
+    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris え, lalu tambahkan ば.", "書く → 書けば\n飲む → 飲めば\n話す → 話せば\n待つ → 待てば\n買う → 買えば"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan れば.", "食べる → 食べれば\n見る → 見れば"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "する → すれば\n来る（くる）→ 来れば（くれば）"],
+  ],
+  "Bentuk ば dibuat dari bentuk kamus, bukan dengan mengganti ます langsung menjadi ば. Setelah klausa syarat, tambahkan klausa yang menyatakan hasilnya.",
+);
+
+const MINNA_POTENTIAL_FORM_TABLE = formulaTable(
+  "Tabel perubahan kata kerja menjadi bentuk potensial（bisa / dapat）",
+  ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
+  [
+    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris え, lalu tambahkan る.", "書く → 書ける\n泳ぐ → 泳げる\n話す → 話せる\n待つ → 待てる\n飲む → 飲める\n遊ぶ → 遊べる\n買う → 買える"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan られる.", "食べる → 食べられる\n見る → 見られる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "する → できる\n来る（くる）→ 来られる（こられる）"],
+  ],
+  "Pada bentuk potensial, kata yang dapat dilakukan biasanya ditandai が. Contoh: 日本語が話せます (bisa berbicara bahasa Jepang).",
+);
+
+const MINNA_PASSIVE_FORM_TABLE = formulaTable(
+  "Tabel perubahan kata kerja menjadi bentuk pasif（受身形）",
+  ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
+  [
+    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris あ, lalu tambahkan れる. Khusus う berubah menjadi われる.", "書く → 書かれる\n読む → 読まれる\n話す → 話される\n買う → 買われる"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan られる.", "食べる → 食べられる\n見る → 見られる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "する → される\n来る（くる）→ 来られる（こられる）"],
+  ],
+  "Bentuk pasif menempatkan pihak yang menerima tindakan sebagai fokus kalimat. Bentuk Vれる／られる juga dapat dipakai sebagai sonkeigo; maknanya ditentukan oleh subjek dan konteks.",
+);
+
+const MINNA_CAUSATIVE_FORM_TABLE = formulaTable(
+  "Tabel perubahan kata kerja menjadi bentuk kausatif（使役形）",
+  ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
+  [
+    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris あ, lalu tambahkan せる. Khusus う berubah menjadi わせる.", "書く → 書かせる\n読む → 読ませる\n話す → 話させる\n買う → 買わせる"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan させる.", "食べる → 食べさせる\n見る → 見させる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "する → させる\n来る（くる）→ 来させる（こさせる）"],
+  ],
+  "Bentuk kausatif dapat berarti menyuruh seseorang melakukan sesuatu atau memberi izin kepada seseorang untuk melakukannya. Makna ditentukan oleh konteks.",
+);
+
+const MINNA_CAUSATIVE_PASSIVE_FORM_TABLE = formulaTable(
+  "Tabel perubahan kata kerja menjadi bentuk kausatif-pasif（使役受身形）",
+  ["Kelompok", "Cara mengubah", "Contoh"],
+  [
+    ["Kelompok I", "Ubah akhiran ke baris あ, lalu tambahkan せられる. Banyak kata kerja juga memakai bentuk singkat される.", "書く → 書かせられる／書かされる\n読む → 読ませられる／読まされる"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan させられる.", "食べる → 食べさせられる\n見る → 見させられる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "する → させられる\n来る（くる）→ 来させられる（こさせられる）"],
+  ],
+  "Bentuk ini berarti subjek terpaksa melakukan tindakan karena pihak lain menyuruh atau memaksanya. Pelajari bentuk kausatif biasa terlebih dahulu.",
+);
+
+const MINNA_ADJECTIVE_PAST_TABLE = formulaTable(
+  "Tabel perubahan kata sifat dan kata benda ke bentuk lampau",
+  ["Jenis kata", "Positif lampau", "Negatif lampau", "Contoh"],
+  [
+    ["KS-い", "Hilangkan い + かったです", "Hilangkan い + くなかったです", "高い → 高かったです\n高い → 高くなかったです"],
+    ["KS-な", "Tambahkan でした", "Tambahkan じゃありませんでした／ではありませんでした", "静か → 静かでした\n静か → 静かじゃありませんでした"],
+    ["Kata benda", "Tambahkan でした", "Tambahkan じゃありませんでした／ではありませんでした", "学生 → 学生でした\n学生 → 学生じゃありませんでした"],
+    ["Pengecualian いい", "Berubah menjadi よかったです", "Berubah menjadi よくなかったです", "いい → よかったです\nいい → よくなかったです"],
+  ],
+  "KS-い berbeda dari KS-な dan kata benda. Untuk KS-い, perubahan terjadi pada akhiran い; KS-な dan kata benda memakai でした／じゃありませんでした.",
+);
+
+const MINNA_TAI_FORM_TABLE = formulaTable(
+  "Tabel membentuk ～たいです dari kata kerja bentuk ます",
+  ["Langkah", "Cara mengubah", "Contoh"],
+  [
+    ["1. Ambil bentuk ます", "Gunakan kata kerja bentuk sopan.", "読みます"],
+    ["2. Hilangkan ます", "Sisakan pangkal bentuk ます.", "読みます → 読み"],
+    ["3. Tambahkan たいです", "Pangkal + たいです menyatakan ingin melakukan tindakan.", "読み + たいです → 読みたいです"],
+    ["Bentuk negatif", "Pangkal + たくないです.", "読みたくないです"],
+    ["Bentuk lampau", "Pangkal + たかったです.", "読みたかったです"],
+  ],
+  "Bentuk ～たい berubah seperti KS-い. Karena itu bentuk negatif dan lampaunya memakai ～たくない dan ～たかった.",
+);
+
+const MINNA_ADJECTIVE_CONNECTIVE_TABLE = formulaTable(
+  "Tabel menghubungkan kata sifat dan kata benda",
+  ["Jenis kata", "Langkah perubahan", "Contoh"],
+  [
+    ["KS-い", "Hilangkan い, lalu tambahkan くて.", "高い → 高くて"],
+    ["KS-な", "Hilangkan な, lalu tambahkan で.", "静かな → 静かで"],
+    ["Kata benda", "Tambahkan で.", "学生 → 学生で"],
+  ],
+  "Bentuk sambung ini menghubungkan deskripsi atau informasi sebelum klausa berikutnya. Kata kerja tidak menggunakan aturan ini; kata kerja memakai bentuk て.",
+);
+
+const MINNA_PLAIN_VERB_TABLE = formulaTable(
+  "Tabel perubahan kata kerja sopan menjadi bentuk biasa（普通形）",
+  ["Bentuk", "Kelompok I", "Kelompok II", "Kelompok III"],
+  [
+    ["Nonlampau positif", "書きます → 書く", "食べます → 食べる", "します → する\n来ます → 来る"],
+    ["Nonlampau negatif", "書きません → 書かない", "食べません → 食べない", "しません → しない\n来ません → 来ない"],
+    ["Lampau positif", "書きました → 書いた", "食べました → 食べた", "しました → した\n来ました → 来た"],
+    ["Lampau negatif", "書きませんでした → 書かなかった", "食べませんでした → 食べなかった", "しませんでした → しなかった\n来ませんでした → 来なかった"],
+  ],
+  "Untuk bentuk lampau kelompok I, gunakan aturan perubahan bentuk た (Bab 19). Bentuk biasa dipakai dalam percakapan akrab dan menjadi bentuk penghubung pada banyak pola tata bahasa.",
+);
+
+const MINNA_ADJECTIVE_SOUGGESTION_TABLE = formulaTable(
+  "Tabel membentuk ～そうです dari kata sifat",
+  ["Jenis kata", "Langkah perubahan", "Contoh"],
+  [
+    ["KS-い", "Hilangkan い terakhir, lalu tambahkan そうです.", "おいしい → おいしそうです"],
+    ["KS-な", "Hilangkan な (jika tertulis), lalu tambahkan そうです.", "元気な → 元気そうです"],
+    ["Pengecualian いい", "Gunakan bentuk khusus よさそうです.", "いい → よさそうです"],
+    ["Pengecualian ない", "Gunakan bentuk khusus なさそうです.", "ない → なさそうです"],
+  ],
+  "Pola ini menyatakan kesan berdasarkan penampilan atau tanda yang terlihat, bukan kabar yang didengar.",
+);
+
+const MINNA_VERB_SOU_TABLE = formulaTable(
+  "Tabel membentuk ～そうです dari kata kerja",
+  ["Langkah", "Cara mengubah", "Contoh"],
+  [
+    ["1. Ambil bentuk ます", "Gunakan kata kerja bentuk sopan.", "降ります"],
+    ["2. Hilangkan ます", "Sisakan pangkal bentuk ます.", "降ります → 降り"],
+    ["3. Tambahkan そうです", "Pangkal + そうです menyatakan tanda-tanda bahwa tindakan akan terjadi.", "降り + そうです → 降りそうです"],
+  ],
+  "Jangan samakan dengan bentuk そうです untuk kabar/伝聞; bentuk kabar memakai kalimat bentuk biasa + そうです.",
+);
+
+const MINNA_VERB_SUFFIX_TABLE = formulaTable(
+  "Tabel membentuk ～すぎます、～やすい、dan ～にくい",
+  ["Pola", "Langkah perubahan", "Contoh"],
+  [
+    ["KK + すぎます", "Hilangkan ます dari bentuk ます, lalu tambahkan すぎます.", "読みます → 読み → 読みすぎます"],
+    ["KK + やすい", "Hilangkan ます, lalu tambahkan やすい.", "読みます → 読み → 読みやすい"],
+    ["KK + にくい", "Hilangkan ます, lalu tambahkan にくい.", "読みます → 読み → 読みにくい"],
+  ],
+  "Hasil gabungan ～やすい／～にくい berubah seperti KS-い: 読みやすい → 読みやすくない／読みやすかった.",
+);
+
+const MINNA_ADJECTIVE_CHANGE_TABLE = formulaTable(
+  "Tabel membentuk ～く／～にします untuk mengubah keadaan",
+  ["Jenis kata", "Langkah perubahan", "Contoh"],
+  [
+    ["KS-い", "Hilangkan い, lalu tambahkan くします.", "小さい → 小さくします"],
+    ["KS-な", "Hilangkan な, lalu tambahkan にします.", "静かな → 静かにします"],
+  ],
+  "Pola ini menyatakan bahwa seseorang sengaja membuat atau mengubah sesuatu menjadi keadaan tertentu. Benda yang diubah biasanya ditandai を: 音を小さくします.",
+);
+
+const MINNA_HONORIFIC_FORM_TABLE = formulaTable(
+  "Tabel membentuk bahasa hormat お／ご～になります",
+  ["Jenis kata kerja", "Langkah membentuk", "Contoh"],
+  [
+    ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu になります.", "読みます → 読み → お読みになります\n帰ります → 帰り → お帰りになります"],
+    ["Kata kerja berbasis kata benda + します", "Gunakan ご + kata benda verbal + になります jika ungkapannya lazim.", "利用します → ご利用になります"],
+    ["Kata kerja khusus", "Gunakan bentuk hormat khusus; jangan dipaksakan ke pola produktif.", "行く／来る → いらっしゃいます\n食べる／飲む → 召し上がいます"],
+  ],
+  "Tidak semua kata kerja cocok dengan pola お／ご～になります. Kata kerja khusus seperti いらっしゃいます dan 召し上がいます harus dipelajari sebagai bentuk tersendiri.",
+);
+
+const MINNA_HUMBLE_FORM_TABLE = formulaTable(
+  "Tabel membentuk bahasa rendah hati お／ご～します",
+  ["Jenis kata", "Langkah membentuk", "Contoh"],
+  [
+    ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu します.", "持ちます → 持ち → お持ちします\n調べます → 調べ → お調べします"],
+    ["Kata benda verbal", "Gunakan ご + kata benda verbal + します jika ungkapannya lazim.", "案内します → ご案内します\n連絡します → ご連絡します"],
+    ["Bentuk lebih formal", "Ganti します dengan いたします pada ungkapan yang sesuai.", "お送りします → お送りいたします\nご説明します → ご説明いたします"],
+  ],
+  "Gunakan pola ini untuk tindakan pembicara atau kelompok pembicara sendiri saat berhubungan dengan pihak yang dihormati. Untuk kata kerja tertentu, bentuk rendah hati khusus lebih alami.",
+);
+
+const MINNA_SPECIAL_HONORIFIC_TABLE = formulaTable(
+  "Daftar kata kerja sonkeigo khusus",
+  ["Bentuk biasa", "Bentuk hormat", "Arti"],
+  [
+    ["行く／来る／いる", "いらっしゃいます", "pergi／datang／berada"],
+    ["食べる／飲む", "召し上がいます", "makan／minum"],
+    ["言う", "おっしゃいます", "berkata"],
+    ["見る", "ご覧になります", "melihat"],
+    ["する", "なさいます", "melakukan"],
+    ["知っている", "ご存じです", "mengetahui"],
+    ["寝る", "お休みになります", "tidur"],
+  ],
+  "Bentuk ini menggantikan kata kerja biasa, bukan dibuat dengan menambahkan akhiran. Gunakan untuk tindakan orang yang dihormati.",
+);
+
+const MINNA_SPECIAL_HUMBLE_TABLE = formulaTable(
+  "Daftar kata kerja kenjougo khusus",
+  ["Bentuk biasa", "Bentuk rendah hati", "Arti"],
+  [
+    ["行く／来る", "参ります", "pergi／datang"],
+    ["いる", "おります", "berada"],
+    ["言う", "申します／申し上げます", "berkata／menyampaikan"],
+    ["見る", "拝見します", "melihat"],
+    ["聞く／尋ねる／訪問する", "伺います", "mendengar／bertanya／berkunjung"],
+    ["会う", "お目にかかります", "bertemu"],
+    ["する", "いたします", "melakukan"],
+    ["食べる／飲む／もらう", "いただきます", "makan／minum／menerima"],
+    ["知っている", "存じています／存じております", "mengetahui"],
+  ],
+  "Bentuk ini digunakan untuk tindakan pembicara atau kelompoknya sendiri. Beberapa kata kerja memiliki lebih dari satu makna; pilih arti berdasarkan konteks kalimat.",
+);
+
 const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "11:0": {
     exampleRole: "quantity",
