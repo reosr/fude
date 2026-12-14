@@ -43,23 +43,14 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const rankStyle = useRankStyle(levelInfo.level);
-  const [heroBg, setHeroBg] = useState(
-    "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=1200&auto=format&fit=crop"
-  );
+  const heroBg = "/images/themes/japanese-folklore/Kitsune Shrine Beneath a Dragon Sky.png";
 
   useEffect(() => {
-    const heroImages = [
-      "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=1200&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=1200&auto=format&fit=crop",
-    ];
-
     let outer = 0;
     let inner = 0;
 
     const hydrationTimeout = window.setTimeout(() => {
       setCurrentBab(getProgress());
-      setHeroBg(heroImages[Math.floor(Math.random() * heroImages.length)]);
       setReady(true);
 
       // Dua frame supaya bar sempat tampil kosong, lalu terisi dengan animasi.
@@ -139,7 +130,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
             alt="Latar pemandangan Jepang"
             fill
             sizes="100vw"
-            unoptimized
+            quality={75}
             className="fude-home-hero-image w-full h-full object-cover opacity-40"
           />
           <div className="fude-home-hero-overlay absolute inset-0 bg-gradient-to-r from-[#121110] via-[#121110]/80 to-transparent"></div>
