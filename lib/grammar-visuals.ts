@@ -3748,6 +3748,29 @@ const MINNA_VERB_SUFFIX_TABLE = formulaTable(
   "Hasil gabungan ～やすい／～にくい berubah seperti KS-い: 読みやすい → 読みやすくない／読みやすかった.",
 );
 
+const MINNA_MASU_STEM_TABLE = formulaTable(
+  "Cara mendapatkan pangkal kata kerja bentuk ます",
+  ["Kelompok", "Langkah", "Contoh"],
+  [
+    ["Kelompok I", "Hilangkan ます; sisakan bunyi akhir pangkal pada baris い.", "読みます → 読み\n書きます → 書き"],
+    ["Kelompok II", "Hilangkan ます; sisakan pangkal sebelum ます.", "食べます → 食べ\n見ます → 見"],
+    ["Kelompok III", "Gunakan pangkal khusus.", "します → し\n来ます（きます）→ 来（き）"],
+  ],
+  "Pangkal ini dipakai sebelum akhiran tertentu, misalnya ～たいです、～ながら、～方、～そうです、～やすい、dan ～にくい. Jangan menambahkan ます lagi setelah pangkal.",
+);
+
+const MINNA_OVERDO_TABLE = formulaTable(
+  "Tabel membentuk ～すぎます (terlalu ...)",
+  ["Jenis kata", "Langkah perubahan", "Contoh"],
+  [
+    ["Kata kerja", "Ambil pangkal bentuk ます, lalu tambahkan すぎます.", "食べます → 食べ → 食べすぎます"],
+    ["KS-い", "Hilangkan い terakhir, lalu tambahkan すぎます.", "高い → 高すぎます"],
+    ["KS-な", "Hilangkan な (jika tertulis), lalu tambahkan すぎます.", "静かな → 静かすぎます"],
+    ["Pengecualian いい", "Gunakan bentuk よすぎます.", "いい → よすぎます"],
+  ],
+  "Pola ini menyatakan bahwa tindakan atau sifat melewati batas yang wajar: terlalu banyak, terlalu tinggi, terlalu mahal, dan sebagainya.",
+);
+
 const MINNA_EASY_DIFFICULT_TABLE = formulaTable(
   "Tabel membentuk ～やすい dan ～にくい",
   ["Langkah", "Cara mengubah", "Contoh"],
@@ -3775,7 +3798,7 @@ const MINNA_CAUSATIVE_REQUEST_TABLE = formulaTable(
   "Cara menyusun permintaan izin dengan bentuk kausatif",
   ["Langkah", "Proses", "Hasil"],
   [
-    ["1. Ubah ke bentuk kausatif", "休みます → hilangkan ます, lalu bentuk kausatif kelompok II", "休ませます"],
+    ["1. Bentuk kausatif", "休む (Kelompok I): ubah bunyi akhir む menjadi ま + せる, lalu bentuk sopan", "休む → 休ませる → 休ませます"],
     ["2. Ubah bentuk kausatif ke bentuk て", "休ませます → hilangkan ます + て", "休ませて"],
     ["3. Tambahkan ungkapan permintaan", "休ませて + いただけませんか／ください", "休ませていただけませんか\n休ませてください"],
     ["Contoh dalam kalimat", "明日 + 休ませて + いただけませんか", "明日休ませていただけませんか。"],
