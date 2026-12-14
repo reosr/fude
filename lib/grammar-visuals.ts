@@ -1,6 +1,5 @@
 import type { GrammarColorSegment, GrammarPatternVisual, GrammarRole } from "@/components/GrammarPatternDisplay";
-import { MINNA_EXAMPLE_SEGMENTS } from "@/lib/minna-example-segments";
-import { getMinnaExampleColors } from "@/lib/minna-example-colors";
+import minnaExampleSegments from "@/data/minna-example-segments.json";
 
 const s = (text: string, role?: GrammarRole): GrammarColorSegment => ({
   text,
@@ -3280,6 +3279,110 @@ function highlightHtmlWithTargets(
   return result.length ? result : fallbackRole ? [{ text: raw, role: fallbackRole }] : [{ text: raw }];
 }
 
+const MANUAL_SEGMENT_ROLES = new Set<string>([
+  "topic", "predicate", "action", "object", "subject", "reason", "destination", "location",
+  "method", "time", "quantity", "relation", "question", "qmark", "polite", "modifier",
+]);
+
+/**
+ * Segmentasi manual contoh kalimat (data/minna-example-segments.json).
+ * Format: "role:teks|role:teks", role "-" berarti tanpa warna. Spasi diabaikan saat
+ * mencocokkan teks, sehingga tag ruby/furigana pada sumber tetap utuh.
+ * - Kalimat Jepang harus cocok seluruhnya dengan teks sumber.
+ * - Terjemahan boleh hanya mencakup awal kalimat; sisanya (mis. catatan dalam
+ *   tanda kurung) dibiarkan tanpa warna.
+ * Jika tidak cocok, fungsi mengembalikan null agar pewarnaan otomatis dipakai.
+ */
+function applyManualSegments(
+  raw: string,
+  dsl: string | undefined,
+  mode: "full" | "prefix",
+): GrammarColorSegment[] | null {
+  if (!raw || !dsl) return null;
+  const authored = dsl.split("|").map((chunk) => {
+    const colon = chunk.indexOf(":");
+    const roleName = colon < 0 ? "-" : chunk.slice(0, colon);
+    const text = (colon < 0 ? chunk : chunk.slice(colon + 1)).replace(/\s+/gu, "").normalize("NFC");
+    return { role: MANUAL_SEGMENT_ROLES.has(roleName) ? (roleName as GrammarRole) : undefined, text };
+  });
+  const authoredText = authored.map((item) => item.text).join("");
+
+  // Pecah sumber menjadi atom: unit ruby utuh, satu karakter teks, atau tag lain.
+  type Atom = { raw: string; visible: string; kind: "visible" | "space" | "tag" };
+  const atoms: Atom[] = [];
+  for (const part of raw.match(/<ruby\b[\s\S]*?<\/ruby>|<[^>]+>|[^<]+/giu) ?? [raw]) {
+    if (/^<ruby\b/i.test(part)) {
+      atoms.push({ raw: part, visible: getVisibleHtmlPart(part).replace(/\s+/gu, ""), kind: "visible" });
+    } else if (/^<[^>]+>$/.test(part)) {
+      atoms.push({ raw: part, visible: "", kind: "tag" });
+    } else {
+      for (const character of part) {
+        atoms.push(
+          /\s/u.test(character)
+            ? { raw: character, visible: "", kind: "space" }
+            : { raw: character, visible: character, kind: "visible" },
+        );
+      }
+    }
+  }
+
+  const sourceText = atoms.map((atom) => atom.visible).join("").normalize("NFC");
+  if (mode === "full" ? sourceText !== authoredText : !sourceText.startsWith(authoredText)) return null;
+
+  // Batas karakter tiap segmen yang ditulis manual.
+  const ends: number[] = [];
+  let total = 0;
+  for (const item of authored) {
+    total += item.text.length;
+    ends.push(total);
+  }
+  const segmentAt = (position: number) => {
+    const index = ends.findIndex((end) => position < end);
+    return index; // -1 = melewati bagian yang ditulis (tanpa warna)
+  };
+
+  const result: GrammarColorSegment[] = [];
+  let lastSegment: number | undefined;
+  const push = (text: string, segmentIndex: number) => {
+    const role = segmentIndex >= 0 ? authored[segmentIndex].role : undefined;
+    const previous = result[result.length - 1];
+    if (previous && lastSegment === segmentIndex) {
+      previous.text += text;
+    } else if (previous && !previous.role && !role) {
+      previous.text += text;
+    } else {
+      result.push({ text, ...(role ? { role } : {}), ...(role && previous?.role === role ? { split: true } : {}) });
+    }
+    lastSegment = segmentIndex;
+  };
+
+  let position = 0;
+  let pendingSpace = "";
+  for (const atom of atoms) {
+    if (atom.kind === "space") {
+      pendingSpace += atom.raw;
+      continue;
+    }
+    if (atom.kind === "tag") {
+      // Tag format menempel pada teks sebelumnya.
+      if (result.length) result[result.length - 1].text += atom.raw;
+      else pendingSpace += atom.raw;
+      continue;
+    }
+    const segmentIndex = segmentAt(position);
+    position += atom.visible.length;
+    push(pendingSpace + atom.raw, segmentIndex);
+    pendingSpace = "";
+  }
+  if (pendingSpace) {
+    if (result.length) result[result.length - 1].text += pendingSpace;
+    else result.push({ text: pendingSpace });
+  }
+  return result;
+}
+
+const MANUAL_EXAMPLE_SEGMENTS = minnaExampleSegments as Record<string, { jp?: string; id?: string }>;
+
 const INDONESIAN_MEANING_STOPWORDS = new Set([
   "atau", "dan", "dari", "yang", "dengan", "oleh", "pada", "dalam", "sebagai", "hal",
   "sesuatu", "orang", "benda", "kata", "kerja", "sifat", "suatu", "untuk", "melakukan",
@@ -4849,11 +4952,6 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   },
 };
 
-/** Teks contoh tanpa furigana, tag, dan spasi — dipakai mencocokkan pemecahan kalimat tersimpan. */
-function visibleExampleText(html: string): string {
-  return html.replace(/<rt>.*?<\/rt>/g, "").replace(/<[^>]+>/g, "").replace(/\s+/g, "");
-}
-
 function inferMinnaExampleRole(bab: number, pattern: string): GrammarRole {
   const text = pattern.toLowerCase();
   if (/(jumlah|penghitung|frekuensi|durasi|waktu tempuh|ぐらい|だけ)/i.test(text)) return "quantity";
@@ -4892,17 +4990,15 @@ export function getMinnaGrammarVisual(
     // Sorot penanda pola pada kalimat Jepang dan padanan maknanya di bahasa Indonesia.
     const japanese = (item.kanji ?? "").trim();
     const translation = (item.id ?? item.translation ?? "").trim();
-    const annotated = getMinnaExampleColors(key, japanese, translation);
-    if (annotated) return annotated;
+    // Segmentasi manual (jika ada) diprioritaskan agar kalimat dan terjemahan
+    // terpecah per peran seperti di Bab 1–10; selain itu pakai pewarnaan otomatis.
+    const manual = MANUAL_EXAMPLE_SEGMENTS[`${key}:${exampleIndex}`];
+    const manualJapanese = applyManualSegments(japanese, manual?.jp, "full");
+    const manualTranslation = applyManualSegments(translation, manual?.id, "prefix");
     return example(
       // Jangan mewarnai seluruh kalimat sebagai fallback ketika token pola tidak ditemukan.
-      // Bab yang sudah dipecah per bagian kalimat memakai pemecahan tersimpan selama teks contoh tidak berubah.
-      (() => {
-        const stored = MINNA_EXAMPLE_SEGMENTS[key]?.[exampleIndex];
-        if (stored && stored.src === visibleExampleText(japanese)) return stored.segs;
-        return japanese ? highlightHtmlWithTargets(japanese, exampleTargets) : [];
-      })(),
-      translation ? highlightHtmlWithTargets(translation, meaningTargets) : [],
+      manualJapanese ?? (japanese ? highlightHtmlWithTargets(japanese, exampleTargets) : []),
+      manualTranslation ?? (translation ? highlightHtmlWithTargets(translation, meaningTargets) : []),
     );
   });
 
