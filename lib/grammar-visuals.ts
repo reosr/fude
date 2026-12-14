@@ -4520,6 +4520,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kegiatan utama", [s("kata kerja utama", "action")]),
       formulaRow("Subjek", [s("umumnya sama untuk kedua kegiatan", "topic")]),
     ],
+    formulaTables: [MINNA_MASU_STEM_TABLE],
   },
   "28:1": {
     exampleRole: "action",
@@ -5139,7 +5140,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("KS-な", [s("KS-な", "modifier")]),
       formulaRow("Makna berlebihan", [s(" + すぎます", "predicate")]),
     ],
-    formulaTables: [MINNA_VERB_SUFFIX_TABLE],
+    formulaTables: [MINNA_OVERDO_TABLE],
   },
   "44:1": {
     exampleRole: "predicate",
