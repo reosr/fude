@@ -5217,6 +5217,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "42:5": {
     exampleRole: "quantity",
     formulaRows: [
+      formulaRow("Kegiatan yang memerlukan jumlah itu", [s("V bentuk kamus + のに", "action")]),
       formulaRow("Jumlah yang ditekankan", [s("数量 + は", "quantity")]),
       formulaRow("Jumlah yang terasa besar", [s("数量 + も", "quantity")]),
       formulaRow("Predikat", [s("かかります／集まります など", "predicate")]),
