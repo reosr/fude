@@ -3050,7 +3050,6 @@ const MINNA_HIGHLIGHT_STOPWORDS = new Set([
   "動詞", "名詞", "形容詞", "内容", "表現", "例", "場合", "こと", "もの",
 ]);
 
-const MINNA_PARTICLES = new Set(["は", "が", "を", "に", "で", "と", "へ", "も", "の", "か"]);
 const MINNA_COUNTERS = new Set(["つ", "人", "枚", "台", "本", "冊", "匹", "回", "階", "歳", "円"]);
 
 const MINNA_INFLECTION_VARIANTS: Record<string, string[]> = {
@@ -3083,10 +3082,9 @@ const MINNA_INFLECTION_VARIANTS: Record<string, string[]> = {
   "伺います": ["伺いました"],
   "拝見します": ["拝見しました"],
   "ございます": ["ございました", "ございません"],
-  "ほしいです": ["欲しいです", "ほしくないです", "欲しくないです", "ほしかったです", "欲しかったです"],
   "でございます": ["でございました"],
   "くなります": ["くなりました", "くなって"],
-  "になります": ["になりました", "になって"],
+  "ほしいです": ["欲しいです", "ほしくないです", "欲しくないです", "ほしかったです", "欲しかったです"],
 };
 
 function getMinnaConfigSegments(config: MinnaAutoVisualConfig): GrammarColorSegment[] {
