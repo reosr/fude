@@ -3403,6 +3403,28 @@ function stripFormulaHtml(value: string): string {
     .trim();
 }
 
+function normalizeMinnaFormulaNotation(value: string): string {
+  return value
+    // Bentuk khusus ditangani sebelum penggantian V/N umum.
+    .replace(/\\bV\\s*ます-stem\\b/giu, "KKp")
+    .replace(/\\bN\\s+verbal\\b/giu, "KB turunan kata kerja")
+    .replace(/\\bV\\s*受身\\b/giu, "KK bentuk pasif")
+    .replace(/\\bV\\s*kausatif\\b/giu, "KK bentuk kausatif")
+    .replace(/\\bV([1-3])\\b/gu, "KK$1")
+    .replace(/\\bN([1-3])\\b/gu, "KB$1")
+    .replace(/\\bV(ます|て|た|ない)/gu, "KK bentuk $1")
+    .replace(/\\bV\\b/gu, "KK")
+    .replace(/\\bN\\b/gu, "KB")
+    .replace(/\\ba-row\\b/giu, "baris あ");
+}
+
+function normalizeMinnaFormulaSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
+  return segments.map((segment) => ({
+    ...segment,
+    text: normalizeMinnaFormulaNotation(segment.text),
+  }));
+}
+
 function makeMinnaFormulaRows(
   formula: string,
   targets: MinnaHighlightTarget[],
@@ -5020,20 +5042,30 @@ export function getMinnaGrammarVisual(
   if (!config && visualExamples.length === 0 && !formula.trim()) return undefined;
 
   const visualConfig: GrammarPatternVisual = {};
-  // Utamakan rumus visual yang sudah dirapikan per pola. Rumus mentah dari
-  // data bab sering berupa paragraf panjang berisi penjelasan, contoh, dan
-  // beberapa susunan sekaligus; memaksanya menjadi baris visual membuat
-  // tampilan padat dan tidak konsisten.
+  // Gunakan notasi Indonesia yang sama dengan Bab 1–10:
+  // N → KB (kata benda), V → KK (kata kerja).
   if (config?.formulaRows?.length) {
-    visualConfig.formulaRows = config.formulaRows;
+    visualConfig.formulaRows = config.formulaRows.map((row) => ({
+      ...row,
+      label: normalizeMinnaFormulaNotation(row.label),
+      segments: normalizeMinnaFormulaSegments(row.segments),
+    }));
   } else if (config?.formulaChoice) {
-    visualConfig.formulaChoice = config.formulaChoice;
+    visualConfig.formulaChoice = {
+      prefix: normalizeMinnaFormulaSegments(config.formulaChoice.prefix),
+      shared: normalizeMinnaFormulaSegments(config.formulaChoice.shared),
+      alternatives: config.formulaChoice.alternatives.map(normalizeMinnaFormulaSegments),
+    };
   } else if (config?.formulaSegments?.length) {
-    visualConfig.formulaSegments = config.formulaSegments;
+    visualConfig.formulaSegments = normalizeMinnaFormulaSegments(config.formulaSegments);
     visualConfig.formulaAlign = config.formulaAlign ?? "start";
   } else if (formula.trim()) {
-    // Fallback untuk pola yang belum memiliki rumus visual khusus.
-    visualConfig.formulaRows = makeMinnaFormulaRows(formula, targets, role);
+    // Fallback juga memakai notasi Indonesia agar konsisten dengan rumus manual.
+    visualConfig.formulaRows = makeMinnaFormulaRows(formula, targets, role).map((row) => ({
+      ...row,
+      label: normalizeMinnaFormulaNotation(row.label),
+      segments: normalizeMinnaFormulaSegments(row.segments),
+    }));
   }
   if (config?.explanations) visualConfig.explanations = config.explanations;
   return {
