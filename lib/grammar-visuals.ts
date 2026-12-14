@@ -251,7 +251,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     ],
   },
   "1:4": {
-    formulaSegments: [s(" KB1", "topic"), s(" は", "topic"), s(" KB2", "predicate"), s("です。", "predicate"), s(" KB3", "topic"), s(" も", "topic"), s(" KB2", "predicate"), s("です。")],
+    formulaSegments: [s(" KB1", "topic"), s(" は", "topic"), s(" KB2", "predicate"), s("です。", "predicate"), s(" KB3", "topic"), s(" も", "topic"), s(" KB2", "predicate"), s("です。", "predicate")],
     examples: [
       example(
         [
