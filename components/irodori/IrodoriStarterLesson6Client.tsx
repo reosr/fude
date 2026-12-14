@@ -429,7 +429,7 @@ export default function IrodoriPemulaLessonSixClient({ data }: { data: IrodoriSt
             <button
               type="button"
               onClick={() => setOrderConfirmed(true)}
-              className="rounded-lg bg-[#C93438] px-4 py-2.5 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E]"
+              className="fude-btn px-4 py-2.5 text-xs font-bold"
             >
               Tampilkan pesanan
             </button>
@@ -955,7 +955,7 @@ export default function IrodoriPemulaLessonSixClient({ data }: { data: IrodoriSt
               type="button"
               onClick={() => setQuizSubmitted(true)}
               disabled={answeredCount !== quizQuestions.length}
-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
+              className="fude-btn px-4 py-2 text-xs font-bold"
             >
               Periksa jawaban
             </button>
@@ -1032,7 +1032,7 @@ export default function IrodoriPemulaLessonSixClient({ data }: { data: IrodoriSt
               type="button"
               onClick={() => completeIrodoriLesson("starter-06")}
               disabled={!quizSubmitted || !orderConfirmed || !canDosRated}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
+              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
             >
               <CheckCircle2 size={15} />
               Tandai pelajaran selesai

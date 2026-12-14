@@ -57,7 +57,7 @@ export default function HomeQuiz() {
         </p>
         <button
           onClick={resetQuiz}
-          className="flex items-center gap-2 mx-auto bg-[#C93438] text-white px-6 py-3 rounded-xl hover:bg-[#B02A2E] transition-colors font-bold"
+          className="fude-btn flex items-center gap-2 mx-auto px-6 py-3 font-bold"
         >
           <RotateCcw size={20} /> Ulangi Kuis
         </button>
@@ -126,7 +126,7 @@ export default function HomeQuiz() {
       {isAnswered && (
         <button
           onClick={handleNext}
-          className="w-full flex items-center justify-center gap-2 bg-[#C93438] text-white font-bold py-4 rounded-xl hover:bg-[#B02A2E] transition-all relative z-10 animate-in fade-in slide-in-from-bottom-2"
+          className="fude-btn w-full flex items-center justify-center gap-2 font-bold py-4 relative z-10 animate-in fade-in slide-in-from-bottom-2"
         >
           {currentIndex === questions.length - 1 ? "Lihat Hasil" : "Soal Selanjutnya"}
           <ChevronRight size={20} />

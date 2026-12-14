@@ -247,7 +247,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
 
           <Link
             href={CONTINUE_HREF}
-            className="fude-home-progress-action group inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#C93438] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-[#C93438]/20 transition-all hover:bg-[#B02A2E] active:scale-[0.98]"
+            className="fude-btn fude-home-progress-action group shrink-0 px-6 py-3 text-sm"
           >
             {allDone ? "Buka materi" : "Lanjut belajar"}
             <ArrowRight

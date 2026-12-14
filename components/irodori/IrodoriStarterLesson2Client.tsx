@@ -418,7 +418,7 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
               type="button"
               onClick={() => setQuizSubmitted(true)}
               disabled={answeredCount !== situationQuestions.length}
-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
+              className="fude-btn px-4 py-2 text-xs font-bold"
             >
               Periksa jawaban
             </button>
@@ -592,7 +592,7 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
                 !quizSubmitted ||
                 canDos.some((canDo) => !ratings[canDo.id])
               }
-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
+              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
             >
               <CheckCircle2 size={15} />
               Tandai pelajaran selesai

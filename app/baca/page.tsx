@@ -254,10 +254,10 @@ setSelectedStory(story);
           <div className="flex items-center gap-3 shrink-0">
             <button
               onClick={playAll}
-              className={`flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-bold transition-all shadow-lg whitespace-nowrap ${
-                isPlaying 
-                  ? "bg-[#33312E] text-[#EAE6DD] shadow-none" 
-                  : "bg-[#C93438] text-white hover:bg-[#B02A2E] shadow-[#C93438]/20"
+              className={`px-6 py-3 font-bold whitespace-nowrap ${
+                isPlaying
+                  ? "flex items-center justify-center gap-2 rounded-full bg-[#33312E] text-[#EAE6DD]"
+                  : "fude-btn"
               }`}
             >
               {isPlaying ? <Square size={18} fill="currentColor" /> : <Play size={18} fill="currentColor" />}

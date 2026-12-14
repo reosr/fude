@@ -328,7 +328,7 @@ export default function Quiz({
 
             <button
               onClick={onPass}
-              className="w-full bg-[#C93438] text-white font-bold py-3 rounded-xl hover:bg-[#B02A2E] transition-colors"
+              className="fude-btn w-full font-bold py-3"
             >
               Lanjut
             </button>
@@ -455,7 +455,7 @@ export default function Quiz({
           <div className="flex justify-end">
             <button
               onClick={nextQuestion}
-              className="bg-[#C93438] text-white font-bold px-6 py-2 rounded-lg hover:bg-[#B02A2E] whitespace-nowrap"
+              className="fude-btn font-bold px-6 py-2 whitespace-nowrap"
             >
               {currentIndex === questions.length - 1
                 ? "Lihat Hasil"

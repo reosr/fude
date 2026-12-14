@@ -121,7 +121,7 @@ export default function FudeAudioPlayer({
             disabled={!isReady || playbackLocked}
             aria-label={isPlaying ? "Audio sedang diputar" : playbackLocked ? "Audio sudah diputar" : "Putar audio"}
             title={isPlaying ? "Audio sedang diputar" : playbackLocked ? "Audio sudah diputar" : "Putar audio"}
-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#C93438] text-white shadow-md shadow-[#C93438]/25 transition-all hover:bg-[#B02A2E] active:scale-95 disabled:cursor-wait disabled:opacity-50"
+            className="fude-btn flex h-11 w-11 shrink-0 items-center justify-center disabled:opacity-50"
           >
             {isPlaying
               ? <Pause size={18} fill="currentColor" />

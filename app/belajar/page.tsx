@@ -1199,7 +1199,7 @@ const playAudio = () => {
                 <button onClick={() => { selectBab(selectedBab - 1); window.scrollTo(0, 0); }} className="flex shrink-0 items-center gap-1.5 px-3 py-2 text-xs sm:gap-2 sm:px-5 sm:py-3 sm:text-sm rounded-xl font-bold transition-all bg-[#1E1D1B] text-[#EAE6DD] border border-[#33312E] hover:bg-[#262523]"><ChevronLeft size={17} /> Sebelumnya</button>
               ) : <div></div>}
               {!isKanaBab && (
-                <button onClick={() => setShowQuiz(true)} className="flex shrink-0 items-center justify-center gap-1 px-1.5 py-2 text-xs sm:gap-2 sm:px-6 sm:py-3 sm:text-sm rounded-xl font-bold transition-all bg-[#C93438] text-white hover:bg-[#B02A2E] shadow-lg shadow-[#C93438]/20 active:scale-95"><CheckCircle2 size={17} className="shrink-0" /><span className="sm:hidden">Kuis &amp; Lanjut</span><span className="hidden sm:inline">Ikuti Kuis untuk Lanjut</span><ChevronRight size={17} className="shrink-0" /></button>
+                <button onClick={() => setShowQuiz(true)} className="fude-btn flex shrink-0 items-center justify-center gap-1 px-1.5 py-2 text-xs sm:gap-2 sm:px-6 sm:py-3 sm:text-sm font-bold"><CheckCircle2 size={17} className="shrink-0" /><span className="sm:hidden">Kuis &amp; Lanjut</span><span className="hidden sm:inline">Ikuti Kuis untuk Lanjut</span><ChevronRight size={17} className="shrink-0" /></button>
               )}
             </div>
             {isKanaBab && babData && (

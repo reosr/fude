@@ -36,7 +36,7 @@ export default function AudioButton({
     const idle =
       tone === "gold"
         ? "bg-[#B8860B] text-white shadow-lg shadow-[#B8860B]/20 hover:bg-[#9A7009]"
-        : "bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20 hover:bg-[#B02A2E]";
+        : "fude-btn";
     const active = "bg-[#33312E] text-[#EAE6DD] shadow-none";
 
     return (

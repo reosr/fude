@@ -2263,11 +2263,8 @@ export default function JLPTQuiz({
                     levelSetIds
                   );
                 }}
-                className={`flex-1 font-bold py-3 rounded-xl transition-colors shadow-lg ${
-                  cannotFinish
-                    ? "bg-[#33312E] text-[#817A73] cursor-not-allowed shadow-none"
-                    : "bg-[#C93438] text-white hover:bg-[#B02A2E] shadow-[#C93438]/20"
-                }`}
+                aria-disabled={cannotFinish || undefined}
+                className={`fude-btn flex-1 py-3 font-bold ${cannotFinish ? "pointer-events-none" : ""}`}
               >
                 {isFinalTimedBlockExpired ? "Kirim Hasil" : "Ya, Selesaikan"}
               </button>
