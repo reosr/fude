@@ -1688,6 +1688,10 @@
           {
             "kanji": "<ruby>休<rt>やす</rt></ruby>まないで <ruby>働<rt>はたら</rt></ruby>くと、<ruby>体<rt>からだ</rt></ruby>に よくないです。",
             "id": "Kalau bekerja tanpa beristirahat, itu tidak baik bagi tubuh."
+          },
+          {
+            "kanji": "<ruby>辞書<rt>じしょ</rt></ruby>を <ruby>使<rt>つか</rt></ruby>わないで、この <ruby>文章<rt>ぶんしょう</rt></ruby>を <ruby>読<rt>よ</rt></ruby>んでみました。",
+            "id": "Saya mencoba membaca kalimat ini tanpa menggunakan kamus."
           }
         ],
         "teachingSections": [
