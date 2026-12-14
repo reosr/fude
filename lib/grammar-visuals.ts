@@ -3113,15 +3113,16 @@ function getMinnaHighlightTargets(
     }
   };
 
-  // Judul pola biasanya memuat bentuk tata bahasa yang sedang diajarkan.
-  const title = pattern.split(/[—–]/, 1)[0] ?? pattern;
-  add(title, config.exampleRole, 100, false);
-
-  // Segmen rumus menentukan warna per bagian. Token yang sama di contoh memakai warna yang sama.
+  // Segmen rumus adalah sumber utama warna: token yang sama pada rumus dan contoh
+  // harus memiliki peran/warna yang sama.
   for (const segment of getMinnaConfigSegments(config)) {
     if (!segment.role) continue;
-    add(segment.text, segment.role, 80, true);
+    add(segment.text, segment.role, 100, true);
   }
+
+  // Judul pola melengkapi token yang tidak tertulis eksplisit pada peta warna.
+  const title = pattern.split(/[—–]/, 1)[0] ?? pattern;
+  add(title, config.exampleRole, 80, false);
 
   const expanded = new Map<string, MinnaHighlightTarget>();
   for (const target of targets.values()) {
@@ -3182,7 +3183,6 @@ function highlightHtmlWithTargets(
   if (!raw) return [];
   const parts = raw.match(/<ruby\b[\s\S]*?<\/ruby>|<[^>]+>|[^<]+/giu) ?? [raw];
   const visibleByPart = parts.map(getVisibleHtmlPart);
-  const normalized = "";
   const charMap: { part: number; offset: number }[] = [];
   let searchText = "";
 
@@ -4817,14 +4817,20 @@ export function getMinnaGrammarVisual(
   const config = MINNA_ADDITIONAL_VISUALS[key];
   const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
   const targets = config ? getMinnaGrammarHighlightTargets(pattern, config) : [];
-  const meaningTargets = getIndonesianMeaningTargets(pattern, role);
+  const primaryTarget = targets.find((target) =>
+    examples.some((item) =>
+      highlightHtmlWithTargets((item.kanji ?? "").trim(), [target]).some((segment) => Boolean(segment.role)),
+    ),
+  );
+  const primaryRole = primaryTarget?.role ?? role;
+  const meaningTargets = getIndonesianMeaningTargets(pattern, primaryRole);
   const visualExamples = examples.map((item) => {
-    // Sorot penanda pola pada kalimat Jepang, bukan mewarnai seluruh kalimat dengan satu warna.
+    // Sorot penanda pola pada kalimat Jepang dan padanan maknanya di bahasa Indonesia.
     const japanese = (item.kanji ?? "").trim();
     const translation = (item.id ?? item.translation ?? "").trim();
     return example(
-      japanese ? highlightHtmlWithTargets(japanese, targets, role) : [],
-      translation ? highlightHtmlWithTargets(translation, meaningTargets, role) : [],
+      japanese ? highlightHtmlWithTargets(japanese, targets, primaryRole) : [],
+      translation ? highlightHtmlWithTargets(translation, meaningTargets, primaryRole) : [],
     );
   });
 
