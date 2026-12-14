@@ -3289,6 +3289,8 @@ const INDONESIAN_MEANING_STOPWORDS = new Set([
 
 function stripFormulaHtml(value: string): string {
   return value
+    .replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "")
+    .replace(/<rp\b[^>]*>[\s\S]*?<\/rp>/gi, "")
     .replace(/<br\s*\/?\s*>/gi, " ")
     .replace(/<[^>]+>/g, "")
     .replace(/&nbsp;/gi, " ")
