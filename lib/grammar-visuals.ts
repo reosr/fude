@@ -3294,18 +3294,33 @@ function makeMinnaFormulaRows(
     .split(/<br\s*\/?\s*>/gi)
     .map((line) => line.trim())
     .filter(Boolean);
+  const rows: { label: string; segments: GrammarColorSegment[] }[] = [];
+  let pendingLabel = "";
 
-  return lines.map((line) => {
+  for (const line of lines) {
     const labelMatch = line.match(/^\s*<(?:b|strong)\b[^>]*>([\s\S]*?)<\/(?:b|strong)>\s*[:：]?\s*([\s\S]*)$/i);
     if (labelMatch) {
       const label = stripFormulaHtml(labelMatch[1]).replace(/[:：]\s*$/, "").trim();
       const content = labelMatch[2].trim();
       if (label && content) {
-        return { label, segments: highlightHtmlWithTargets(content, targets) };
+        rows.push({ label, segments: highlightHtmlWithTargets(content, targets) });
+        pendingLabel = "";
+      } else if (label) {
+        // Heading bold-only on its own line; attach it to the next explanation line.
+        pendingLabel = label;
       }
+      continue;
     }
-    return { label: "", segments: highlightHtmlWithTargets(line, targets) };
-  });
+
+    rows.push({
+      label: pendingLabel,
+      segments: highlightHtmlWithTargets(line, targets),
+    });
+    pendingLabel = "";
+  }
+
+  if (pendingLabel) rows.push({ label: pendingLabel, segments: [] });
+  return rows;
 }
 
 function getIndonesianMeaningTargets(pattern: string, role: GrammarRole): MinnaHighlightTarget[] {
