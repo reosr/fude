@@ -613,6 +613,8 @@ const VerbCard = memo(function VerbCard({
   onSelect: (verb: ConjugatedVerb) => void;
 }) {
   const matchingForm = query ? findMatchingConjugation(v, query) : undefined;
+  // Di kartu sempit (HP) nama panjang menutupi badge level, jadi cukup nomor kelompoknya.
+  const shortTypeLabel = ({ Godan: "Kelompok I", Ichidan: "Kelompok II", Irregular: "Kelompok III" } as Record<string, string>)[v.type];
 
   return (
     <button
@@ -620,16 +622,21 @@ const VerbCard = memo(function VerbCard({
           onClick={() => onSelect(v)}
       style={{ height }}
       aria-label={`Lihat konjugasi ${v.kanji} (${v.meaning})`}
-      className="fude-akari-photo-card relative bg-[#1E1D1B] text-inherit border border-[#33312E] rounded-xl overflow-hidden px-3 sm:px-4 pt-10 pb-5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#C93438]/60 hover:-translate-y-0.5 transition-all min-w-0 group shadow-xl"
+      className="fude-akari-photo-card @container relative bg-[#1E1D1B] text-inherit border border-[#33312E] rounded-xl overflow-hidden px-3 sm:px-4 pt-10 pb-5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#C93438]/60 hover:-translate-y-0.5 transition-all min-w-0 group shadow-xl"
     >
       <Image src={cardImage} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized aria-hidden="true" className="fude-akari-photo-card__image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500" />
       <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/80 to-transparent"></div>
       <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(18,17,16,0.7)_0%,rgba(18,17,16,0.4)_45%,transparent_75%)]"></div>
-      <span className="fude-akari-photo-card__label absolute top-3 left-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border border-[#B8860B]/40 bg-[#121110]/70 text-[#E7C46A] backdrop-blur-sm">
+      <span className="fude-akari-photo-card__label absolute top-3 left-2 @min-[220px]:left-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border border-[#B8860B]/40 bg-[#121110]/70 text-[#E7C46A] backdrop-blur-sm">
         {v.jlptLevel}
       </span>
-      <span className={`fude-akari-type-badge absolute top-3 right-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-sm uppercase tracking-wider ${typeBadgeClass(v.type)}`}>
-        {verbTypeLabel(v.type)}
+      <span className={`fude-akari-type-badge absolute top-3 right-2 @min-[220px]:right-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-sm uppercase @min-[220px]:tracking-wider ${typeBadgeClass(v.type)}`}>
+        {shortTypeLabel ? (
+          <>
+            <span className={v.type === "Irregular" ? "@min-[290px]:hidden" : "@min-[220px]:hidden"}>{shortTypeLabel}</span>
+            <span className={v.type === "Irregular" ? "hidden @min-[290px]:inline" : "hidden @min-[220px]:inline"}>{verbTypeLabel(v.type)}</span>
+          </>
+        ) : verbTypeLabel(v.type)}
       </span>
       <div className="relative z-10 flex flex-col items-center justify-center w-full [&>span:first-child]:w-full">
         <JapaneseReading
