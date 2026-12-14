@@ -4289,7 +4289,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     ],
   },
   "44:3": {
-    exampleRole: "choice",
+    exampleRole: "predicate",
     formulaRows: [
       formulaRow("Pilihan", [s("N", "object")]),
       formulaRow("Menentukan pilihan", [s("にします", "predicate")]),
@@ -4394,7 +4394,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     ],
   },
   "47:2": {
-    exampleRole: "sense",
+    exampleRole: "predicate",
     formulaRows: [
       formulaRow("Sumber (opsional)", [s("tempat／benda + から", "subject")]),
       formulaRow("Suara／bau／rasa／sensasi", [s("N", "object")]),
