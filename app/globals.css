@@ -2330,3 +2330,16 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
   .fude-btn { transition: none; }
   .fude-btn:active:not(:disabled) { transform: none; }
 }
+
+/* Baris modul di beranda: sorotan hover mengikuti warna sekunder tema. */
+.fude-journey-row {
+  transition: background-color 200ms ease;
+}
+.fude-journey-row:hover,
+.fude-journey-row:focus-visible {
+  background-color: color-mix(in srgb, var(--fude-secondary, #D9B66D) 9%, transparent);
+  outline: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fude-journey-row { transition: none; }
+}
