@@ -477,7 +477,7 @@ const playVocab = (kana: string, audioUrl?: string) => {
   const selectedVerbType = selectedWord?.verbType;
 
   return (
-    <div className="space-y-6 pb-10 relative">
+    <div className="space-y-6 pb-10 relative max-w-full overflow-x-clip">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h2 className="text-3xl font-bold text-[#EAE6DD]">Daftar Kosakata</h2>
