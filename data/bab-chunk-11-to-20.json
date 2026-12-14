@@ -1729,7 +1729,7 @@
     "bab": 13,
     "level": "N5",
     "title": "Keinginan dan Tujuan",
-    "tips": "<b>URUTAN MATERI INTI BAB 13</b><br>Pelajari keinginan terhadap benda, keinginan melakukan tindakan, lalu tujuan pergi/datang/pulang ke suatu tempat.<br><br><b>Perbedaan utama:</b> ほしいです dipakai untuk benda yang ingin dimiliki; ～たいです dipakai untuk tindakan yang ingin dilakukan. Keduanya berubah seperti KS-い: positif, negatif, lampau, dan negatif lampau.<br><b>Tujuan perpindahan:</b> Vます形 tanpa ます + に + 行きます／来ます／帰ります. Kata benda kegiatan seperti 買い物 juga dapat diikuti に.",
+    "tips": "<b>URUTAN MATERI INTI BAB 13</b><br>Pelajari keinginan terhadap benda, keinginan melakukan tindakan, lalu tujuan pergi/datang/pulang ke suatu tempat.<br><br><b>Perbedaan utama:</b> ほしいです dipakai untuk benda yang ingin dimiliki; ～たいです dipakai untuk tindakan yang ingin dilakukan. Keduanya berubah seperti KS-い: positif, negatif, lampau, dan negatif lampau.<br><b>Tujuan perpindahan:</b> Vます<ruby>形<rt>けい</rt></ruby> tanpa ます + に + <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります. Kata benda kegiatan seperti <ruby>買い物<rt>かいもの</rt></ruby> juga dapat diikuti に.",
     "grammar": [
       {
         "pattern": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda",
@@ -1792,7 +1792,7 @@
       },
       {
         "pattern": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan",
-        "formula": "ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。<br>食べます → 食べたいです。<br>Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。",
+        "formula": "ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。<br><ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べたいです。<br>Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。",
         "meaning": "Ingin melakukan suatu tindakan",
         "explanation": "Untuk membentuk ～たい, ambil pangkal kata kerja bentuk ます lalu tambahkan たいです. Misalnya 飲みます → 飲みたいです. Bentuk ～たい berkonjugasi seperti KS-い, sehingga dapat menjadi ～たくない, ～たかった, dan ～たくなかった. Objek tindakan biasanya tetap memakai を, meskipun が dapat muncul dalam konteks tertentu. Bentuk ini terutama digunakan untuk keinginan pembicara atau pertanyaan langsung kepada lawan bicara.",
         "examples": [
@@ -1850,7 +1850,7 @@
       },
       {
         "pattern": "〈Tempat〉へ〈Vます-stem／N〉に 行きます・来ます・帰ります — Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu",
-        "formula": "tempat + へ／に + (objek +) pangkal Vます + に + 行きます／来ます／帰ります。<br>Untuk kata benda kegiatan: tempat + へ／に + N + に + 行きます／来ます／帰ります。",
+        "formula": "tempat + へ／に + (objek +) pangkal Vます + に + <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります。<br>Untuk kata benda kegiatan: tempat + へ／に + N + に + <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります。",
         "meaning": "Pergi, datang, atau pulang ke suatu tempat untuk tujuan tertentu",
         "explanation": "Pola ini menggabungkan tujuan tempat dan tujuan tindakan. Hilangkan ます dari kata kerja, lalu tambahkan に untuk menunjukkan tujuan: 買います → 買いに行きます. Jika tujuan berupa kata benda kegiatan, kata benda itu langsung diikuti に, misalnya 買い物に行きます. 行きます berarti bergerak pergi, 来ます berarti datang menuju tempat pembicara/rujukan, dan 帰ります berarti pulang. へ atau に dapat menandai tujuan tempat.",
         "examples": [
@@ -1904,7 +1904,7 @@
       },
       {
         "pattern": "Ungkapan pendukung: 何か／どこか／だれか — Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik",
-        "formula": "kata tanya + か。<br>何か = sesuatu; どこか = suatu tempat; だれか = seseorang.",
+        "formula": "kata tanya + か。<br><ruby>何<rt>なに</rt></ruby>か = sesuatu; どこか = suatu tempat; だれか = seseorang.",
         "meaning": "Menyatakan sesuatu, suatu tempat, atau seseorang tanpa menyebut secara spesifik",
         "explanation": "Partikel か setelah kata tanya membentuk kata tak tentu. Bentuk ini berbeda dari kata tanya biasa yang meminta jawaban spesifik. Partikel lain dapat mengikuti sesuai fungsi kalimat, misalnya どこかへ (ke suatu tempat) dan 何かを (sesuatu sebagai objek).",
         "examples": [
@@ -2340,11 +2340,11 @@
     "bab": 14,
     "level": "N5",
     "title": "Bentuk Te: Permintaan dan Bantuan",
-    "tips": "<b>URUTAN MATERI INTI BAB 14</b><br>Materi inti menurut urutan buku: pembentukan kata kerja bentuk て, bentuk て + ください, bentuk ます + ましょうか, lalu bentuk て + います untuk kegiatan yang sedang berlangsung.<br><br><b>RINGKASAN PERUBAHAN DARI Vます KE Vて</b><br>Kelompok I: pangkal berakhir い・ち・り → って; み・び・に → んで; き → いて (kecuali 行きます→行って); ぎ → いで; し → して.<br>Kelompok II: hilangkan ます lalu tambahkan て (食べます→食べて).<br>Kelompok III: します→して、来ます→来て.<br><br><b>Penting:</b> Kelompok I dan II tidak selalu bisa dibedakan hanya dari bunyi pangkal ます; hafalkan golongan kata kerja dan pengecualiannya. Bab 14 memakai ています untuk tindakan yang sedang berlangsung. Penggunaan untuk keadaan hasil seperti 住んでいます dibahas pada Bab 15.",
+    "tips": "<b>URUTAN MATERI INTI BAB 14</b><br>Materi inti menurut urutan buku: pembentukan kata kerja bentuk て, bentuk て + ください, bentuk ます + ましょうか, lalu bentuk て + います untuk kegiatan yang sedang berlangsung.<br><br><b>RINGKASAN PERUBAHAN DARI Vます KE Vて</b><br>Kelompok I: pangkal berakhir い・ち・り → って; み・び・に → んで; き → いて (kecuali <ruby>行<rt>い</rt></ruby>きます→<ruby>行<rt>い</rt></ruby>って); ぎ → いで; し → して.<br>Kelompok II: hilangkan ます lalu tambahkan て (<ruby>食<rt>た</rt></ruby>べます→<ruby>食<rt>た</rt></ruby>べて).<br>Kelompok III: します→して、<ruby>来<rt>き</rt></ruby>ます→<ruby>来<rt>き</rt></ruby>て.<br><br><b>Penting:</b> Kelompok I dan II tidak selalu bisa dibedakan hanya dari bunyi pangkal ます; hafalkan golongan kata kerja dan pengecualiannya. Bab 14 memakai ています untuk tindakan yang sedang berlangsung. Penggunaan untuk keadaan hasil seperti <ruby>住<rt>す</rt></ruby>んでいます dibahas pada Bab 15.",
     "grammar": [
       {
         "pattern": "Cara mengubah Vます menjadi bentuk て (3 golongan) — Panduan mengubah kata kerja bentuk sopan ます menjadi bentuk sambung て.",
-        "formula": "<b>Langkah awal:</b> Kenali golongan kata kerjanya, lalu hilangkan ます untuk mendapatkan pangkal bentuk ます. Setelah itu, ikuti aturan golongannya berikut ini.<br><br><b>1. Kelompok I（五段動詞／godan）</b><br>Perhatikan kana terakhir pada pangkal setelah ます dihilangkan:<br>• い・ち・り → って：買います → 買い → 買って／待ちます → 待ち → 待って／帰ります → 帰り → 帰って。<br>• み・び・に → んで：飲みます → 飲み → 飲んで／遊びます → 遊び → 遊んで／死にます → 死に → 死んで。<br>• き → いて：書きます → 書き → 書いて。<br>• ぎ → いで：泳ぎます → 泳ぎ → 泳いで。<br>• し → して：話します → 話し → 話して。<br><b>Pengecualian penting:</b> 行きます → 行き → 行って (bukan <ruby>行<rt>い</rt></ruby>いて).<br><br><b>2. Kelompok II（一段動詞／ichidan）</b><br>Hilangkan ます, lalu tambahkan て pada pangkalnya. Contoh: 食べます → 食べ → 食べて; 見ます → 見 → 見て。<br><br><b>3. Kelompok III（不規則動詞／tidak beraturan）</b><br>Bentuknya khusus dan perlu dihafalkan:<br>• します → して。<br>• 来ます（きます）→ 来て（きて）。<br>• Kata benda + します mengikuti aturan yang sama: 勉強します → 勉強して。<br><br><b>Catatan mengenali golongan:</b> Kelompok II umumnya memiliki bentuk kamus berakhiran る dengan bunyi い／え sebelum る, tetapi ada pengecualian yang termasuk Kelompok I, misalnya 帰ります、入ります、走ります、知ります、切ります、要ります. Karena itu, pastikan golongan kata kerja diketahui; jangan menentukannya hanya dari bunyi pangkal bentuk ます.",
+        "formula": "<b>Langkah awal:</b> Kenali golongan kata kerjanya, lalu hilangkan ます untuk mendapatkan pangkal bentuk ます. Setelah itu, ikuti aturan golongannya berikut ini.<br><br><b>1. Kelompok I（<ruby>五段動詞<rt>ごだんどうし</rt></ruby>／godan）</b><br>Perhatikan kana terakhir pada pangkal setelah ます dihilangkan:<br>• い・ち・り → って：<ruby>買<rt>か</rt></ruby>います → <ruby>買<rt>か</rt></ruby>い → <ruby>買<rt>か</rt></ruby>って／<ruby>待<rt>ま</rt></ruby>ちます → <ruby>待<rt>ま</rt></ruby>ち → <ruby>待<rt>ま</rt></ruby>って／<ruby>帰<rt>かえ</rt></ruby>ります → <ruby>帰<rt>かえ</rt></ruby>り → <ruby>帰<rt>かえ</rt></ruby>って。<br>• み・び・に → んで：<ruby>飲<rt>の</rt></ruby>みます → <ruby>飲<rt>の</rt></ruby>み → <ruby>飲<rt>の</rt></ruby>んで／<ruby>遊<rt>あそ</rt></ruby>びます → <ruby>遊<rt>あそ</rt></ruby>び → <ruby>遊<rt>あそ</rt></ruby>んで／<ruby>死<rt>し</rt></ruby>にます → <ruby>死<rt>し</rt></ruby>に → <ruby>死<rt>し</rt></ruby>んで。<br>• き → いて：<ruby>書<rt>か</rt></ruby>きます → <ruby>書<rt>か</rt></ruby>き → <ruby>書<rt>か</rt></ruby>いて。<br>• ぎ → いで：<ruby>泳<rt>およ</rt></ruby>ぎます → <ruby>泳<rt>およ</rt></ruby>ぎ → <ruby>泳<rt>およ</rt></ruby>いで。<br>• し → して：<ruby>話<rt>はな</rt></ruby>します → <ruby>話<rt>はな</rt></ruby>し → <ruby>話<rt>はな</rt></ruby>して。<br><b>Pengecualian penting:</b> <ruby>行<rt>い</rt></ruby>きます → <ruby>行<rt>い</rt></ruby>き → <ruby>行<rt>い</rt></ruby>って (bukan <ruby>行<rt>い</rt></ruby>いて).<br><br><b>2. Kelompok II（<ruby>一段動詞<rt>いちだんどうし</rt></ruby>／ichidan）</b><br>Hilangkan ます, lalu tambahkan て pada pangkalnya. Contoh: <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べ → <ruby>食<rt>た</rt></ruby>べて; <ruby>見<rt>み</rt></ruby>ます → <ruby>見<rt>み</rt></ruby> → <ruby>見<rt>み</rt></ruby>て。<br><br><b>3. Kelompok III（<ruby>不規則動詞<rt>ふきそくどうし</rt></ruby>／tidak beraturan）</b><br>Bentuknya khusus dan perlu dihafalkan:<br>• します → して。<br>• <ruby>来<rt>き</rt></ruby>ます（きます）→ <ruby>来<rt>き</rt></ruby>て（きて）。<br>• Kata benda + します mengikuti aturan yang sama: <ruby>勉強<rt>べんきょう</rt></ruby>します → <ruby>勉強<rt>べんきょう</rt></ruby>して。<br><br><b>Catatan mengenali golongan:</b> Kelompok II umumnya memiliki bentuk kamus berakhiran る dengan bunyi い／え sebelum る, tetapi ada pengecualian yang termasuk Kelompok I, misalnya <ruby>帰<rt>かえ</rt></ruby>ります、<ruby>入<rt>はい</rt></ruby>ります、<ruby>走<rt>はし</rt></ruby>ります、<ruby>知<rt>し</rt></ruby>ります、<ruby>切<rt>き</rt></ruby>ります、<ruby>要<rt>い</rt></ruby>ります. Karena itu, pastikan golongan kata kerja diketahui; jangan menentukannya hanya dari bunyi pangkal bentuk ます.",
         "table": {
           "title": "TABEL PERUBAHAN KE BENTUK て",
           "headers": [
@@ -2386,7 +2386,7 @@
             ],
             [
               "I (pengecualian)",
-              "き (khusus 行きます)",
+              "き (khusus <ruby>行<rt>い</rt></ruby>きます)",
               "<b>って</b>",
               "<ruby>行<rt>い</rt></ruby>きます → <ruby>行<rt>い</rt></ruby>って<br>(bukan <ruby>行<rt>い</rt></ruby>いて)"
             ],
@@ -2603,7 +2603,7 @@
       },
       {
         "pattern": "Vます-stem + ましょうか — Bolehkah saya ...? / Perlukah saya ...? (menawarkan bantuan)",
-        "formula": "kata kerja bentuk ます → hilangkan ます → tambahkan ましょうか。<br>Contoh: 持ちます → 持ちましょうか。",
+        "formula": "kata kerja bentuk ます → hilangkan ます → tambahkan ましょうか。<br>Contoh: <ruby>持<rt>も</rt></ruby>ちます → <ruby>持<rt>も</rt></ruby>ちましょうか。",
         "meaning": "Bolehkah saya ...? / Perlukah saya ...? (menawarkan bantuan)",
         "explanation": "Pola ini lazim dipakai ketika pembicara menawarkan diri untuk melakukan sesuatu demi membantu lawan bicara. Bentuknya menggunakan pangkal kata kerja bentuk ます lalu ditambah ましょうか. Lawan bicara biasanya menjawab dengan はい、お願いします (ya, tolong) atau いいえ、けっこうです／大丈夫です (tidak, tidak perlu). Jangan tertukar dengan ませんか yang digunakan untuk mengajak lawan bicara melakukan kegiatan bersama.",
         "examples": [
@@ -2711,7 +2711,7 @@
       },
       {
         "pattern": "Pengayaan: Vます-stem + 方（かた） — Cara melakukan sesuatu",
-        "formula": "kata kerja bentuk ます → hilangkan ます + 方（かた）。<br>読みます → 読み方; 使います → 使い方.",
+        "formula": "kata kerja bentuk ます → hilangkan ます + <ruby>方<rt>かた</rt></ruby>。<br><ruby>読<rt>よ</rt></ruby>みます → <ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>; <ruby>使<rt>つか</rt></ruby>います → <ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>.",
         "meaning": "Cara melakukan sesuatu",
         "explanation": "Pola ini membentuk kata benda yang berarti “cara melakukan ...”. Pangkal kata kerja bentuk ます diikuti 方（かた）. Ungkapan seperti 読み方 dan 使い方 berguna saat bertanya tentang cara membaca atau menggunakan sesuatu. Ini merupakan ungkapan tambahan, bukan salah satu pola inti Bab 14 dalam daftar silabus 3A Network.",
         "examples": [
@@ -3306,7 +3306,7 @@
     "bab": 15,
     "level": "N5",
     "title": "Izin, Larangan, dan Keadaan",
-    "tips": "<b>URUTAN MATERI INTI BAB 15</b><br>Setelah bentuk て dipelajari pada Bab 14, Bab 15 menggunakannya untuk meminta izin, menyatakan larangan, dan menjelaskan keadaan yang berlanjut.<br><br><b>Bedakan dua makna ています:</b><br>Bab 14: tindakan yang sedang berlangsung sekarang, misalnya 読んでいます (sedang membaca).<br>Bab 15: keadaan hasil atau kondisi yang masih berlaku, misalnya 住んでいます (tinggal), 結婚しています (sudah menikah), serta kebiasaan/pekerjaan seperti 働いています (bekerja).<br><br><b>Ungkapan khusus:</b> 知っています berarti tahu/mengenal; bentuk negatif yang lazim adalah 知りません, bukan 知っていません.",
+    "tips": "<b>URUTAN MATERI INTI BAB 15</b><br>Setelah bentuk て dipelajari pada Bab 14, Bab 15 menggunakannya untuk meminta izin, menyatakan larangan, dan menjelaskan keadaan yang berlanjut.<br><br><b>Bedakan dua makna ています:</b><br>Bab 14: tindakan yang sedang berlangsung sekarang, misalnya <ruby>読<rt>よ</rt></ruby>んでいます (sedang membaca).<br>Bab 15: keadaan hasil atau kondisi yang masih berlaku, misalnya <ruby>住<rt>す</rt></ruby>んでいます (tinggal), <ruby>結婚<rt>けっこん</rt></ruby>しています (sudah menikah), serta kebiasaan/pekerjaan seperti <ruby>働<rt>はたら</rt></ruby>いています (bekerja).<br><br><b>Ungkapan khusus:</b> <ruby>知<rt>し</rt></ruby>っています berarti tahu/mengenal; bentuk negatif yang lazim adalah <ruby>知<rt>し</rt></ruby>りません, bukan <ruby>知<rt>し</rt></ruby>っていません.",
     "grammar": [
       {
         "pattern": "Vてもいいですか／Vてもいいです（izin） — Bolehkah melakukan V? / Boleh melakukan V",
@@ -3364,7 +3364,7 @@
       },
       {
         "pattern": "Vてはいけません（larangan） — Tidak boleh melakukan V",
-        "formula": "kata kerja bentuk て + は + いけません。<br>Dalam percakapan: ては → ちゃ; では → じゃ (misalnya 食べてはいけない → 食べちゃいけない).",
+        "formula": "kata kerja bentuk て + は + いけません。<br>Dalam percakapan: ては → ちゃ; では → じゃ (misalnya <ruby>食<rt>た</rt></ruby>べてはいけない → <ruby>食<rt>た</rt></ruby>べちゃいけない).",
         "meaning": "Tidak boleh melakukan V",
         "explanation": "Pola ini menyatakan larangan atau aturan bahwa suatu tindakan tidak diperbolehkan. Letakkan は setelah bentuk て, kemudian tambahkan いけません. Bentuk percakapan ちゃ／じゃ lebih kasual; untuk materi dasar dan situasi sopan, kuasai bentuk lengkap てはいけません terlebih dahulu.",
         "examples": [
@@ -3526,7 +3526,7 @@
       },
       {
         "pattern": "N を知っています／知りません — Tahu atau mengenal seseorang/sesuatu",
-        "formula": "pertanyaan: N + を + <ruby>知<rt>し</rt></ruby>っていますか。<br>jawaban positif: はい、知っています。<br>jawaban negatif: いいえ、知りません。",
+        "formula": "pertanyaan: N + を + <ruby>知<rt>し</rt></ruby>っていますか。<br>jawaban positif: はい、<ruby>知<rt>し</rt></ruby>っています。<br>jawaban negatif: いいえ、<ruby>知<rt>し</rt></ruby>りません。",
         "meaning": "Tahu atau mengenal seseorang/sesuatu",
         "explanation": "Gunakan 知っています untuk menyatakan bahwa informasi atau orang tersebut sudah diketahui. Bentuk negatif yang umum dipakai adalah 知りません, bukan 知っていません. Kata yang diketahui biasanya ditandai を. Pertanyaan dibentuk dengan menambahkan か di akhir 知っていますか.",
         "examples": [
