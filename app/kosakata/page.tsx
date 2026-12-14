@@ -55,7 +55,8 @@ const bgImages = [
   "https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?q=75&w=400&auto=format&fit=crop"
 ];
 
-const VOCAB_PAGE_SIZE = 36;
+const VOCAB_ROW_HEIGHT = 148;
+const VOCAB_OVERSCAN_ROWS = 3;
 
 function getVocabCardImage(kanji: string, kana: string): string {
   const key = `${kanji}-${kana}`;
@@ -83,10 +84,11 @@ export default function Kosakata() {
   const [selectedWord, setSelectedWord] = useState<VocabItem | null>(null);
   const [memorized, setMemorized] = useState<string[]>([]);
   const [memFilter, setMemFilter] = useState<"all" | "belum" | "sudah">("all");
-  const [currentPage, setCurrentPage] = useState(1);
+  const [virtualRange, setVirtualRange] = useState({ startRow: 0, endRow: 12, columns: 1 });
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const vocabGridRef = useRef<HTMLDivElement | null>(null);
   const skipNextProfileRefreshRef = useRef(false);
   const [isPlayingVocab, setIsPlayingVocab] = useState(false);
 
@@ -248,15 +250,86 @@ const playVocab = (kana: string, audioUrl?: string) => {
   );
 
   useEffect(() => {
-    setCurrentPage(1);
-  }, [search, memFilter, sourceFilter, categoryFilter]);
+    const grid = vocabGridRef.current;
+    if (!grid) return;
 
-  const pageCount = Math.max(1, Math.ceil(filteredVocab.length / VOCAB_PAGE_SIZE));
-  const safePage = Math.min(currentPage, pageCount);
-  const visibleVocab = filteredVocab.slice(
-    (safePage - 1) * VOCAB_PAGE_SIZE,
-    safePage * VOCAB_PAGE_SIZE
-  );
+    let animationFrame = 0;
+
+    const updateVirtualRange = () => {
+      if (animationFrame) window.cancelAnimationFrame(animationFrame);
+
+      animationFrame = window.requestAnimationFrame(() => {
+        const columns = Math.max(
+          1,
+          window.getComputedStyle(grid).gridTemplateColumns.trim().split(/\\s+/).length
+        );
+        const totalRows = Math.ceil(filteredVocab.length / columns);
+        const gridTop = grid.getBoundingClientRect().top + window.scrollY;
+        const totalGridHeight = Math.max(0, totalRows * VOCAB_ROW_HEIGHT - 16);
+
+        // Keep the last results in view if a filter makes the list much shorter.
+        const maxListScroll = gridTop + totalGridHeight - window.innerHeight + 48;
+        if (totalRows > 0 && window.scrollY > maxListScroll) {
+          window.scrollTo({ top: Math.max(0, maxListScroll), behavior: "auto" });
+        }
+
+        const viewportTop = Math.max(0, window.scrollY - gridTop);
+        const viewportBottom = Math.max(
+          0,
+          window.scrollY + window.innerHeight - gridTop
+        );
+        const firstVisibleRow = Math.floor(viewportTop / VOCAB_ROW_HEIGHT);
+        const lastVisibleRow = Math.ceil(viewportBottom / VOCAB_ROW_HEIGHT);
+
+        const startRow = Math.max(0, Math.min(
+          totalRows,
+          firstVisibleRow - VOCAB_OVERSCAN_ROWS
+        ));
+        const endRow = Math.max(startRow, Math.min(
+          totalRows,
+          lastVisibleRow + VOCAB_OVERSCAN_ROWS
+        ));
+
+        setVirtualRange((current) => (
+          current.startRow === startRow &&
+          current.endRow === endRow &&
+          current.columns === columns
+            ? current
+            : { startRow, endRow, columns }
+        ));
+      });
+    };
+
+    updateVirtualRange();
+    window.addEventListener("scroll", updateVirtualRange, { passive: true });
+    window.addEventListener("resize", updateVirtualRange);
+
+    const resizeObserver = typeof ResizeObserver !== "undefined"
+      ? new ResizeObserver(updateVirtualRange)
+      : null;
+    resizeObserver?.observe(grid);
+
+    return () => {
+      if (animationFrame) window.cancelAnimationFrame(animationFrame);
+      window.removeEventListener("scroll", updateVirtualRange);
+      window.removeEventListener("resize", updateVirtualRange);
+      resizeObserver?.disconnect();
+    };
+  }, [filteredVocab.length]);
+
+  const totalRows = Math.ceil(filteredVocab.length / virtualRange.columns);
+  const startRow = Math.min(virtualRange.startRow, totalRows);
+  const endRow = Math.min(Math.max(startRow, virtualRange.endRow), totalRows);
+  const startIndex = startRow * virtualRange.columns;
+  const endIndex = Math.min(filteredVocab.length, endRow * virtualRange.columns);
+  const visibleVocab = filteredVocab.slice(startIndex, endIndex);
+  const topSpacerHeight = startRow > 0
+    ? startRow * VOCAB_ROW_HEIGHT - 16
+    : 0;
+  const remainingRows = Math.max(0, totalRows - endRow);
+  const bottomSpacerHeight = remainingRows > 0
+    ? remainingRows * VOCAB_ROW_HEIGHT - 16
+    : 0;
 
   if (!isLoaded) return null;
 
@@ -375,40 +448,17 @@ const playVocab = (kana: string, audioUrl?: string) => {
         ))}
       </div>
 
-      {filteredVocab.length > VOCAB_PAGE_SIZE && (
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-3 rounded-xl border border-[#33312E] bg-[#1E1D1B]/70 px-4 py-3">
-          <p className="text-xs text-[#A3A099]">
-            Menampilkan{" "}
-            <span className="font-bold text-[#EAE6DD]">
-              {(safePage - 1) * VOCAB_PAGE_SIZE + 1}–{Math.min(safePage * VOCAB_PAGE_SIZE, filteredVocab.length)}
-            </span>{" "}
-            dari {filteredVocab.length.toLocaleString("id-ID")} kosakata
-          </p>
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              disabled={safePage <= 1}
-              onClick={() => setCurrentPage(safePage - 1)}
-              className="rounded-lg border border-[#3A3732] px-3 py-2 text-xs font-bold text-[#EAE6DD] transition-colors hover:border-[#D6AD4F]/60 disabled:cursor-not-allowed disabled:opacity-35"
-            >
-              Sebelumnya
-            </button>
-            <span className="min-w-[92px] text-center text-xs text-[#A3A099]">
-              {safePage} / {pageCount}
-            </span>
-            <button
-              type="button"
-              disabled={safePage >= pageCount}
-              onClick={() => setCurrentPage(safePage + 1)}
-              className="rounded-lg border border-[#3A3732] px-3 py-2 text-xs font-bold text-[#EAE6DD] transition-colors hover:border-[#D6AD4F]/60 disabled:cursor-not-allowed disabled:opacity-35"
-            >
-              Berikutnya
-            </button>
-          </div>
-        </div>
-      )}
-
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div
+        ref={vocabGridRef}
+        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+      >
+        {topSpacerHeight > 0 && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none"
+            style={{ height: `${topSpacerHeight}px`, gridColumn: "1 / -1" }}
+          />
+        )}
         {visibleVocab.map((v) => {
           // Lebar kolom kiri dibuat tetap agar garis pemisah sejajar di semua card.
           const kanjiColWidth = "w-[38%]";
@@ -483,6 +533,13 @@ const playVocab = (kana: string, audioUrl?: string) => {
           <div className="col-span-full text-center py-10 text-[#A3A099]">
             Tidak ada kosakata yang cocok dengan pencarian &quot;{search}&quot;.
           </div>
+        )}
+        {bottomSpacerHeight > 0 && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none"
+            style={{ height: `${bottomSpacerHeight}px`, gridColumn: "1 / -1" }}
+          />
         )}
       </div>
 
