@@ -3437,6 +3437,39 @@
             "kanji": "こちらの <ruby>資料<rt>しりょう</rt></ruby>を ご<ruby>確認<rt>かくにん</rt></ruby>ください。",
             "id": "Silakan periksa dokumen ini."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Tujuan sonkeigo",
+            "paragraphs": [
+              "尊敬語 (sonkeigo) digunakan untuk meninggikan tindakan atau keadaan orang yang dihormati, misalnya guru, atasan, pelanggan, atau tamu. Yang ditinggikan adalah orang yang melakukan tindakan, bukan pembicara."
+            ],
+            "points": [
+              "Bentuk pasif hormat: Vれる／られる.",
+              "Bentuk お／ご + pangkal ます + になります.",
+              "Kata kerja hormat khusus seperti いらっしゃいます dan 召し上がります.",
+              "Permintaan hormat: お／ご + pangkal ます + ください."
+            ]
+          },
+          {
+            "heading": "Memilih cara yang tepat",
+            "paragraphs": [
+              "Tidak semua kata kerja harus dibentuk dengan cara yang sama. Ada kata kerja yang dapat memakai bentuk pasif hormat atau お／ご～になります, tetapi kata kerja tertentu lebih alami memakai bentuk khusus yang sudah tetap."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Jangan meninggikan tindakan sendiri",
+            "paragraphs": [
+              "Sonkeigo digunakan untuk tindakan orang lain yang dihormati. Untuk tindakan pembicara atau kelompok pembicara sendiri, gunakan kenjougo bila perlu merendahkan diri demi menghormati lawan bicara."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Sonkeigo meninggikan tindakan orang yang dihormati; jangan gunakan untuk tindakan sendiri.",
+          "Pilih bentuk sesuai kata kerja; beberapa kata kerja memiliki bentuk khusus.",
+          "Jangan mencampur sonkeigo dengan kenjougo dalam satu predikat tanpa alasan."
         ]
       },
       {
@@ -3473,6 +3506,39 @@
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は もう <ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べられました。",
             "id": "Guru sudah makan siang. (bentuk hormat; 食べる adalah kelompok II)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Bentuk pasif sebagai sonkeigo",
+            "paragraphs": [
+              "Bentuk Vれる／られる selain berfungsi sebagai pasif juga dapat digunakan sebagai bentuk hormat. Dalam pemakaian ini, subjeknya adalah orang yang dihormati dan kata kerja menyatakan tindakan orang tersebut."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Membentuk tiap kelompok",
+            "paragraphs": [
+              "Kelompok I: bunyi akhir bentuk kamus berubah ke baris あ + れる; う berubah menjadi われる. Kelompok II: hilangkan る + られる. Kelompok III: する → される; 来る → 来られる (こられる)."
+            ],
+            "points": [
+              "書く → 書かれる.",
+              "読む → 読まれる.",
+              "食べる → 食べられる.",
+              "来る → 来られる."
+            ]
+          },
+          {
+            "heading": "Membedakan pasif dan hormat",
+            "paragraphs": [
+              "Bentuknya sama dengan pasif, sehingga konteks dan subjek sangat penting. 先生は本を読まれました berarti guru membaca buku dengan bentuk hormat; 私は先生に本を読まれました berarti saya bukunya dibaca guru (pasif)."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Bentuk Vれる／られる dapat berarti pasif atau hormat; tentukan subjek dan konteks.",
+          "Untuk kelompok I, う berubah menjadi われる.",
+          "Jangan mengira setiap bentuk pasif dalam kalimat otomatis merupakan sonkeigo."
         ]
       },
       {
@@ -3509,6 +3575,38 @@
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は この <ruby>資料<rt>しりょう</rt></ruby>を お<ruby>読<rt>よ</rt></ruby>みになります。",
             "id": "Guru membaca dokumen ini. (bentuk hormat)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Bentuk hormat お／ご～になります",
+            "paragraphs": [
+              "お／ご + pangkal ます + になります digunakan untuk meninggikan tindakan orang yang dihormati. Bentuk ini sering digunakan dalam bahasa layanan dan situasi profesional."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara membentuk",
+            "paragraphs": [
+              "Untuk banyak kata kerja Jepang, gunakan お + pangkal ます + になります: 読みます → お読みになります. Untuk banyak kata kerja Sino-Jepang berbasis する, gunakan ご + kata benda verbal + になります: 利用します → ご利用になります."
+            ],
+            "points": [
+              "Kelompok I/II: お + pangkal ます + になります.",
+              "Kata kerja Sino-Jepang: ご + kata benda verbal + になります.",
+              "Bentuk lampau: お読みになりました／ご利用になりました."
+            ]
+          },
+          {
+            "heading": "Perhatikan kata kerja khusus",
+            "paragraphs": [
+              "Beberapa kata kerja memiliki bentuk sonkeigo khusus yang lebih lazim, seperti いらっしゃいます, 召し上がります, dan おっしゃいます. Jangan mengganti bentuk khusus tersebut dengan gabungan お／ご secara sembarangan."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Gunakan お untuk banyak kata kerja Jepang dan ご untuk banyak kata kerja Sino-Jepang, tetapi ada pengecualian.",
+          "Jangan memakai お／ご～になります untuk semua kata kerja; bentuk khusus sering lebih alami.",
+          "Ingat bahwa になります harus mengikuti gabungan bentuk hormat secara tepat."
         ]
       },
       {
@@ -3545,6 +3643,37 @@
             "kanji": "<ruby>社長<rt>しゃちょう</rt></ruby>は もう お<ruby>休<rt>やす</rt></ruby>みになりました。",
             "id": "Direktur sudah beristirahat/tidur. (bentuk hormat)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Kata kerja hormat khusus",
+            "paragraphs": [
+              "Beberapa kata kerja memiliki bentuk sonkeigo khusus yang harus dihafal. Bentuk ini meninggikan tindakan orang yang dihormati, dan tidak dibuat dengan sekadar menambahkan お atau ご."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Daftar bentuk yang sering digunakan",
+            "paragraphs": [
+              "行く／来る／いる → いらっしゃいます. 食べる／飲む → 召し上がいます. 言う → おっしゃいます. 見る → ご覧になります. する → なさいます. 知っている → ご存じです. 寝る → お休みになります."
+            ],
+            "points": [
+              "Perhatikan bahwa bentuk-bentuk ini menggantikan kata kerja biasa secara langsung.",
+              "Untuk bentuk lampau atau negatif, konjugasikan kata kerja hormatnya: いらっしゃいました／召し上がりません."
+            ]
+          },
+          {
+            "heading": "Gunakan untuk tindakan orang lain",
+            "paragraphs": [
+              "Kata kerja hormat khusus dipakai untuk guru, atasan, pelanggan, tamu, atau orang yang dihormati. Untuk tindakan diri sendiri, jangan gunakan bentuk-bentuk tersebut sebagai kenjougo; pilih ungkapan rendah hati yang sesuai."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Kata kerja khusus ini digunakan untuk tindakan orang yang dihormati, bukan pembicara.",
+          "Hafalkan pasangan kata kerja dan bentuk hormat yang tepat; jangan membentuknya sendiri secara bebas.",
+          "Jangan tertukar antara 召し上がります dan いただきます: arah penghormatannya berbeda."
         ]
       },
       {
@@ -3581,6 +3710,39 @@
             "kanji": "こちらの <ruby>申込書<rt>もうしこみしょ</rt></ruby>に <ruby>必要<rt>ひつよう</rt></ruby>なことを ご<ruby>記入<rt>きにゅう</rt></ruby>ください。",
             "id": "Silakan isi informasi yang diperlukan pada formulir pendaftaran ini."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Permintaan hormat dengan お／ご～ください",
+            "paragraphs": [
+              "お／ご + pangkal ます + ください digunakan untuk mengundang atau meminta lawan bicara melakukan sesuatu dengan sopan. Maknanya “silakan ...”."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara membentuk kata kerja dan kata benda verbal",
+            "paragraphs": [
+              "Untuk banyak kata kerja Jepang, gunakan お + pangkal ます + ください: 待ちます → お待ちください. Untuk banyak kata benda verbal, gunakan ご + N + ください: 確認 → ご確認ください."
+            ],
+            "points": [
+              "お待ちください: silakan tunggu.",
+              "ご確認ください: silakan periksa.",
+              "ご記入ください: silakan isi.",
+              "Beberapa ungkapan memiliki bentuk khusus dan perlu dipelajari sebagai satu kesatuan."
+            ]
+          },
+          {
+            "heading": "Bukan permintaan untuk tindakan diri sendiri",
+            "paragraphs": [
+              "Pola ini meminta orang lain melakukan sesuatu, biasanya orang yang dihormati atau pelanggan. Untuk menyampaikan tindakan pembicara sendiri, gunakan bentuk kenjougo, bukan お／ご～ください."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "お／ご～ください meminta lawan bicara melakukan tindakan; jangan gunakan untuk tindakan diri sendiri.",
+          "Gunakan お atau ご sesuai jenis kata dan ungkapan yang lazim.",
+          "Beberapa kata kerja mempunyai permintaan khusus; jangan memaksakan pola produktif."
         ]
       }
     ],
@@ -3691,6 +3853,39 @@
             "kanji": "ご<ruby>不明<rt>ふめい</rt></ruby>な <ruby>点<rt>てん</rt></ruby>が あれば、わたくしから ご<ruby>説明<rt>せつめい</rt></ruby>します。",
             "id": "Apabila ada hal yang belum jelas, saya akan menjelaskannya."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Tujuan kenjougo",
+            "paragraphs": [
+              "謙譲語 (kenjougo) digunakan ketika pembicara merendahkan tindakan diri sendiri atau kelompoknya untuk menunjukkan rasa hormat kepada lawan bicara atau pihak yang terkait."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara umum membentuk",
+            "paragraphs": [
+              [
+                "お + pangkal ます + します／いたします untuk banyak kata kerja Jepang.",
+                "ご + kata benda verbal + します／いたします untuk banyak kata kerja Sino-Jepang.",
+                "Gunakan kata kerja kenjougo khusus seperti 参ります, 伺います, dan 拝見します.",
+                "Bentuk yang dipilih bergantung pada kata kerja dan kebiasaan ungkapannya."
+              ]
+            ],
+            "points": []
+          },
+          {
+            "heading": "Menentukan siapa yang melakukan tindakan",
+            "paragraphs": [
+              "Kenjougo hanya digunakan untuk tindakan pembicara atau kelompok sendiri. Jika tindakan dilakukan guru, atasan, atau pelanggan, gunakan sonkeigo untuk meninggikan orang tersebut."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Kenjougo merendahkan tindakan diri sendiri/kelompok sendiri, bukan tindakan orang lain.",
+          "Jangan gunakan kenjougo untuk meninggikan tindakan pelanggan atau atasan; pilih sonkeigo.",
+          "Tidak semua kata kerja dapat diberi お／ご secara bebas."
         ]
       },
       {
@@ -3727,6 +3922,39 @@
             "kanji": "お<ruby>客様<rt>きゃくさま</rt></ruby>を <ruby>駅<rt>えき</rt></ruby>まで お<ruby>迎<rt>むか</rt></ruby>えします。",
             "id": "Saya akan menjemput tamu sampai stasiun."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Pola お／ご～します",
+            "paragraphs": [
+              "Pola ini digunakan ketika pembicara melakukan tindakan bagi pihak yang dihormati atau melakukan tindakan yang berkaitan dengan layanan kepada orang tersebut. Bentuknya menunjukkan kerendahan hati pembicara."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara membentuk",
+            "paragraphs": [
+              [
+                "Banyak kata kerja Jepang: お + pangkal ます + します.",
+                "Banyak kata kerja Sino-Jepang: ご + kata benda verbal + します.",
+                "Contoh: 持ちます → お持ちします; 案内します → ご案内します.",
+                "Sebagian ungkapan menggunakan bentuk tetap; jangan menambahkan お／ご pada semua kata kerja tanpa memeriksa kelazimannya."
+              ]
+            ],
+            "points": []
+          },
+          {
+            "heading": "Bedakan dengan sonkeigo",
+            "paragraphs": [
+              "お持ちします berarti saya yang akan membawakan untuk Anda. お持ちになります berarti orang yang dihormati yang membawa. Bentuknya mirip, tetapi pelaku dan arah penghormatannya berbeda."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "お／ご～します biasanya digunakan untuk tindakan pembicara yang berkaitan dengan pihak yang dihormati.",
+          "Jangan tertukar dengan お／ご～になります yang meninggikan tindakan orang lain.",
+          "Gunakan bentuk yang sudah lazim; jangan menambah awalan kehormatan pada semua kata kerja secara otomatis."
         ]
       },
       {
@@ -3771,6 +3999,44 @@
             "kanji": "では、お<ruby>茶<rt>ちゃ</rt></ruby>を いただきます。",
             "id": "Kalau begitu, saya akan minum teh. (いただく = minum dengan rendah hati)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Kata kerja rendah hati khusus",
+            "paragraphs": [
+              "Beberapa kata kerja memiliki bentuk kenjougo khusus yang menggantikan kata kerja biasa. Bentuk ini digunakan untuk tindakan pembicara atau kelompoknya ketika berhubungan dengan orang yang dihormati."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Daftar bentuk penting",
+            "paragraphs": [
+              [
+                "行く／来る → 参ります.",
+                "いる → おります.",
+                "言う → 申します／申し上げます.",
+                "見る → 拝見します.",
+                "聞く／尋ねる／訪問する → 伺います.",
+                "会う → お目にかかります.",
+                "する → いたします.",
+                "食べる／飲む／もらう → いただきます.",
+                "知っている → 存じています／存じております."
+              ]
+            ],
+            "points": []
+          },
+          {
+            "heading": "Makna ditentukan oleh konteks",
+            "paragraphs": [
+              "いただきます dapat berarti menerima sesuatu atau makan/minum dengan rendah hati. 伺います dapat berarti bertanya, mendengar, atau berkunjung. Perhatikan objek dan konteks kalimat agar maknanya tepat."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Kata kerja khusus ini digunakan untuk tindakan pembicara sendiri/kelompok sendiri.",
+          "伺います memiliki beberapa makna; perhatikan konteks bertanya, mendengar, atau berkunjung.",
+          "いただきます dapat berarti menerima atau makan/minum dengan rendah hati; jangan memilih arti tanpa melihat objek."
         ]
       },
       {
@@ -3807,6 +4073,39 @@
             "kanji": "<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。",
             "id": "Saya sungguh minta maaf. (ungkapan sangat sopan yang memakai ございません)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Bahasa sopan dengan ございます",
+            "paragraphs": [
+              "ございます adalah bentuk sangat sopan dari あります, sedangkan でございます adalah bentuk sangat sopan dari です. Keduanya termasuk 丁寧語 (teineigo), yaitu bahasa yang membuat ujaran terdengar sopan."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara memakai",
+            "paragraphs": [
+              [
+                "Nがございます／場所にございます: menyatakan benda atau informasi tersedia/berada.",
+                "Nでございます: memperkenalkan identitas atau menyatakan sesuatu secara formal.",
+                "ございます juga muncul dalam ungkapan tetap seperti ありがとうございます dan 申し訳ございません.",
+                "Untuk meminta konfirmasi, ～でよろしいでしょうか sering terdengar lebih halus."
+              ]
+            ],
+            "points": []
+          },
+          {
+            "heading": "Bedakan dari kenjougo dan sonkeigo",
+            "paragraphs": [
+              "ございます tidak otomatis merendahkan pembicara atau meninggikan tindakan orang lain. Fungsinya membuat seluruh ujaran terdengar sopan. Karena itu, pola ini berbeda dari kenjougo dan sonkeigo."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "ございます adalah teineigo, bukan otomatis kenjougo atau sonkeigo.",
+          "Gunakan ございます untuk keberadaan/ketersediaan dan でございます untuk identitas/pernyataan formal.",
+          "Jangan memakai ragam sangat formal dalam percakapan santai yang tidak memerlukannya."
         ]
       },
       {
@@ -3843,6 +4142,39 @@
             "kanji": "<ruby>後<rt>のち</rt></ruby>ほど <ruby>書類<rt>しょるい</rt></ruby>を お<ruby>送<rt>おく</rt></ruby>りいたします。",
             "id": "Nanti kami akan mengirimkan dokumen tersebut."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Bentuk rendah hati yang lebih formal dengan いたします",
+            "paragraphs": [
+              "お／ご + pangkal kata kerja + いたします digunakan untuk menyampaikan tindakan pembicara dengan tingkat kerendahan hati dan formalitas yang tinggi. Bentuk ini sering dipakai dalam layanan pelanggan dan komunikasi bisnis."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara membentuk",
+            "paragraphs": [
+              "Untuk banyak kata kerja Jepang, gunakan お + pangkal ます + いたします: 送ります → お送りいたします. Untuk kata benda verbal, gunakan ご + N + いたします bila ungkapannya lazim: ご説明いたします."
+            ],
+            "points": [
+              "お送りいたします: saya/kami akan mengirimkan.",
+              "ご説明いたします: izinkan saya/kami menjelaskan.",
+              "ご案内いたします: saya/kami akan mengantar atau memandu.",
+              "Bentuk lampau dan negatif mengikuti いたします sebagai kata kerja."
+            ]
+          },
+          {
+            "heading": "Hubungan dengan お／ご～します",
+            "paragraphs": [
+              "～いたします lebih formal/rendah hati daripada ～します, tetapi keduanya tidak boleh ditumpuk secara tidak perlu. Beberapa kata kerja juga memiliki bentuk kenjougo khusus yang lebih alami, misalnya 伺います atau 拝見します."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "いたします adalah bentuk rendah hati untuk tindakan pembicara; jangan gunakan untuk meninggikan tindakan orang lain.",
+          "Jangan menumpuk します dan いたします secara berlebihan.",
+          "Beberapa kata kerja memiliki bentuk kenjougo khusus yang lebih alami daripada pola お／ご～いたします."
         ]
       }
     ],
