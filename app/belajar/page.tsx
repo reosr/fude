@@ -14,7 +14,7 @@ import dynamic from "next/dynamic";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
 import GrammarPatternDisplay, { GrammarInlineText } from "@/components/GrammarPatternDisplay";
-import { MINNA_GRAMMAR_VISUALS } from "@/lib/grammar-visuals";
+import { getMinnaGrammarVisual } from "@/lib/grammar-visuals";
 import AudioButton from "@/components/AudioButton";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import SentencePractice from "@/components/SentencePractice";
@@ -1120,7 +1120,7 @@ const playAudio = () => {
                       japanese: ex.kanji,
                       translation: ex.id ?? ex.translation ?? "",
                     }))}
-                    visual={MINNA_GRAMMAR_VISUALS[`${babData.bab}:${i}`]}
+                    visual={getMinnaGrammarVisual(babData.bab, i, g.examples, g.displayPattern ?? g.pattern)}
                     teachingSections={g.teachingSections}
                     glossary={(babData.vocab ?? []).map((v) => ({ word: v.kanji, reading: v.kana, meaning: v.meaning }))}
                     dialogue={g.dialogue}
