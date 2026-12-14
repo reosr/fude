@@ -57,8 +57,10 @@ export default function JlptLevelCard({ level, image, featured = false, delay = 
         src={image}
         alt=""
         fill
-        sizes="(max-width: 768px) 50vw, 20vw"
-        unoptimized
+        sizes={featured
+          ? "(max-width: 767px) 100vw, 20vw"
+          : "(max-width: 767px) 50vw, 20vw"}
+        quality={75}
         aria-hidden="true"
         className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-70 transition-all duration-500 group-hover:scale-110 group-hover:opacity-100"
       />
