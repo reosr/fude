@@ -75,6 +75,36 @@
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みじゃなかったと <ruby>思<rt>おも</rt></ruby>います。",
             "id": "Saya rasa kemarin bukan hari libur. (kata benda negatif lampau)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi bentuk biasa + と + 思います?",
+            "paragraphs": [
+              "Pola ini dipakai ketika kamu menyampaikan perkiraan atau pikiran tentang sesuatu. Isi yang kamu pikirkan diletakkan lebih dulu, lalu と menandai isi pikiran tersebut. 思います menjadi kata kerja utama yang berarti “berpikir” atau “berpendapat”.",
+              "Contohnya, 雨が降ると思います berarti “Saya pikir hujan akan turun”. Pembicara belum menyampaikan bahwa hujan pasti turun; ia sedang memberi perkiraan."
+            ]
+          },
+          {
+            "heading": "Cara menyusun kalimat",
+            "points": [
+              "Tentukan hal yang ingin kamu sampaikan sebagai isi pikiran.",
+              "Ubah bagian itu ke bentuk biasa (普通形), bukan bentuk sopan です／ます.",
+              "Tambahkan と 思います di belakangnya. Bentuk akhir 思います tetap sopan, meskipun bagian sebelumnya menggunakan bentuk biasa.",
+              "Untuk KS-な dan kata benda positif nonlampau, gunakan だ sebelum と: 元気だと思います／休みだと思います."
+            ]
+          },
+          {
+            "heading": "Perhatikan bentuk sebelum と",
+            "paragraphs": [
+              "Kata kerja dan KS-い memakai bentuk biasanya secara langsung. KS-な dan kata benda juga mengikuti bentuk biasa, sehingga bentuk positif nonlampau memakai だ. Bentuk negatif atau lampau mengikuti perubahan bentuk masing-masing.",
+              "Pola ini menyampaikan penilaian pembicara. Bila kamu hanya ingin mengutip ucapan orang lain, gunakan pola と言います pada bagian berikutnya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk sopan です／ます sebelum と pada kutipan pikiran. Gunakan bentuk biasa: 休みだと思います, bukan *休みですと思います.",
+          "Jangan menganggap 思います selalu menyatakan fakta pasti. Pola ini menunjukkan pandangan atau perkiraan pembicara.",
+          "Jangan melupakan だ sebelum と pada KS-な dan kata benda positif nonlampau."
         ]
       },
       {
@@ -106,7 +136,41 @@
           {
             "kanji": "<ruby>車<rt>くるま</rt></ruby>より <ruby>電車<rt>でんしゃ</rt></ruby>の ほうが <ruby>便利<rt>べんり</rt></ruby>だと <ruby>思<rt>おも</rt></ruby>います。",
             "id": "Saya pikir kereta lebih praktis daripada mobil."
+          },
+          {
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>の <ruby>食文化<rt>しょくぶんか</rt></ruby>は おもしろいと <ruby>思<rt>おも</rt></ruby>います。",
+            "id": "Saya berpendapat budaya makanan Jepang menarik."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menanyakan pendapat orang lain",
+            "paragraphs": [
+              "Gunakan Nについてどう思いますか untuk bertanya “Bagaimana pendapatmu tentang N?”. について menunjukkan topik yang sedang dibicarakan, sedangkan どう menanyakan bagaimana penilaian atau pandangan lawan bicara.",
+              "Pertanyaan ini meminta pendapat pribadi, bukan menanyakan fakta atau menguji apakah seseorang mengetahui sesuatu."
+            ]
+          },
+          {
+            "heading": "Menyampaikan pendapat dan tanggapan",
+            "points": [
+              "Sampaikan penilaian dalam bentuk biasa, lalu tambahkan と 思います: おもしろいと思います.",
+              "Untuk menyetujui pendapat sebelumnya, gunakan わたしもそう思います (Saya juga berpikir begitu).",
+              "Untuk tidak setuju, gunakan わたしはそう思いません atau そうは思いません.",
+              "そう menggantikan isi pendapat yang sudah disebutkan sehingga kamu tidak perlu mengulang seluruh kalimat."
+            ]
+          },
+          {
+            "heading": "Bedakan pendapat dengan perkiraan",
+            "paragraphs": [
+              "Bentuk dasarnya sama dengan pola perkiraan pada nomor sebelumnya, tetapi konteksnya berbeda. Kalau topiknya adalah penilaian terhadap kehidupan, film, atau kebiasaan, kalimat tersebut menyampaikan opini. Kalau topiknya adalah sesuatu yang belum diketahui hasilnya, kalimat itu dapat menjadi perkiraan.",
+              "Saat berbicara, konteks percakapan membantu pendengar memahami apakah 思います berarti “saya berpendapat” atau “saya memperkirakan”."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mencampuradukkan pertanyaan fakta dengan pertanyaan opini. どう思いますか meminta pendapat, bukan sekadar informasi.",
+          "Jangan menjawab そうです jika maksudnya “saya juga berpendapat begitu”; gunakan そう思います.",
+          "Jangan mengulang seluruh pendapat jika そう sudah cukup menggantikannya."
         ]
       },
       {
@@ -151,6 +215,36 @@
             "kanji": "<ruby>母<rt>はは</rt></ruby>は わたしに「<ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>ってください」と <ruby>言<rt>い</rt></ruby>いました。",
             "id": "Ibu berkata kepada saya, “Pulanglah lebih awal.”"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Apa yang ditandai oleh と?",
+            "paragraphs": [
+              "と dapat menandai isi ucapan yang dilaporkan. Bagian sebelum と adalah sesuatu yang dikatakan, sedangkan 言います／言いました menyatakan tindakan berbicara.",
+              "Ada dua cara mengutip ucapan: kutipan langsung yang mempertahankan kata-kata aslinya, dan kutipan tidak langsung yang menyampaikan isi ucapan dengan kalimat bentuk biasa."
+            ]
+          },
+          {
+            "heading": "Kutipan langsung dan tidak langsung",
+            "points": [
+              "Kutipan langsung ditulis di antara tanda 「 」. Bentuk kalimat di dalamnya dipertahankan sesuai ucapan aslinya, termasuk です／ます bila memang penuturnya berbicara sopan.",
+              "Kutipan tidak langsung tidak menggunakan tanda 「 」. Sampaikan inti ucapannya dalam bentuk biasa sebelum と.",
+              "言いました dipakai ketika ucapan sudah disampaikan.言います dapat dipakai untuk ucapan yang dilakukan sekarang, kebiasaan, atau pernyataan umum.",
+              "Jika penerima ucapan disebutkan, letakkan orang tersebut dengan partikel に: 母はわたしに…と言いました."
+            ]
+          },
+          {
+            "heading": "Bentuk kata di dalam kutipan tidak langsung",
+            "paragraphs": [
+              "Kata kerja, KS-い, KS-な, dan kata benda mengikuti aturan bentuk biasa. Ingat bahwa KS-な dan kata benda positif nonlampau memerlukan だ sebelum と, misalnya 元気だと言いました atau 休みだと言いました.",
+              "Jangan mengubah kalimat utama 言いました menjadi bentuk biasa hanya karena kutipannya berbentuk biasa. Yang diubah adalah bagian isi ucapan sebelum と."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai です／ます dalam kutipan tidak langsung sebelum と. Ubah klausa kutipan ke bentuk biasa.",
+          "Jangan mengubah bentuk di dalam kutipan langsung jika penutur memang mengucapkannya demikian.",
+          "Jangan melupakan に ketika ingin menyebutkan orang yang menerima ucapan."
         ]
       },
       {
@@ -199,6 +293,37 @@
             "kanji": "あの <ruby>店<rt>みせ</rt></ruby>は <ruby>便利<rt>べんり</rt></ruby>じゃなかったでしょう？",
             "id": "Toko itu dulu tidak praktis, kan? (KS-な negatif lampau)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Kapan memakai でしょう？",
+            "paragraphs": [
+              "でしょう？ dipakai untuk meminta persetujuan atau memastikan bahwa lawan bicara memiliki pemahaman yang sama. Dalam bahasa Indonesia, maknanya sering seperti “..., kan?” atau “..., bukan?”.",
+              "Biasanya pembicara sudah menduga jawabannya dan mengharapkan lawan bicara membenarkan atau mengonfirmasi. Intonasi naik pada bagian akhir membantu menunjukkan bahwa ini pertanyaan konfirmasi."
+            ]
+          },
+          {
+            "heading": "Cara menyambungkan berbagai jenis kata",
+            "points": [
+              "Kata kerja memakai bentuk biasa sebelum でしょう: 来るでしょう？",
+              "KS-い tetap dalam bentuk biasa: おいしいでしょう？. Jangan menghilangkan い.",
+              "KS-な langsung diikuti でしょう tanpa だ: 静かでしょう？.",
+              "Kata benda juga langsung diikuti でしょう tanpa だ: 休みでしょう？.",
+              "Bentuk lampau dapat digunakan bila yang dikonfirmasi adalah keadaan atau kejadian yang sudah lewat, misalnya 休みだったでしょう？."
+            ]
+          },
+          {
+            "heading": "Jangan tertukar dengan dugaan netral",
+            "paragraphs": [
+              "でしょう？ pada pola ini mengajak lawan bicara mengonfirmasi sesuatu. Ini berbeda dari でしょう yang diucapkan sebagai dugaan atau prediksi tanpa meminta persetujuan secara langsung.",
+              "Perhatikan konteks dan intonasi. Tanda tanya dan nada naik membuat maksud konfirmasi lebih jelas."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan だ sebelum でしょう pada KS-な atau kata benda: 静かでしょう／休みでしょう.",
+          "Jangan menghilangkan い pada KS-い: おいしいでしょう.",
+          "Jangan menyamakan pertanyaan konfirmasi でしょう？ dengan dugaan netral tanpa memperhatikan intonasi dan konteks."
         ]
       },
       {
@@ -222,7 +347,47 @@
           {
             "kanji": "この <ruby>商品<rt>しょうひん</rt></ruby>は、<ruby>使<rt>つか</rt></ruby>いやすいという <ruby>点<rt>てん</rt></ruby>で <ruby>人気<rt>にんき</rt></ruby>があります。",
             "id": "Produk ini populer dari segi kemudahan penggunaannya."
+          },
+          {
+            "kanji": "<ruby>環境問題<rt>かんきょうもんだい</rt></ruby>について <ruby>話<rt>はな</rt></ruby>しました。",
+            "id": "Saya berbicara mengenai masalah lingkungan."
+          },
+          {
+            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>の <ruby>勉強方法<rt>べんきょうほうほう</rt></ruby>について <ruby>考<rt>かんが</rt></ruby>えています。",
+            "id": "Saya sedang memikirkan cara belajar bahasa Jepang."
+          },
+          {
+            "kanji": "この <ruby>町<rt>まち</rt></ruby>について <ruby>何<rt>なに</rt></ruby>を <ruby>知<rt>し</rt></ruby>っていますか。",
+            "id": "Apa yang kamu ketahui tentang kota ini?"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Fungsi について",
+            "paragraphs": [
+              "について berarti “tentang” atau “mengenai”. Kata ini menunjukkan topik yang dibicarakan, dipelajari, diteliti, atau dipikirkan.",
+              "Kata benda diletakkan langsung sebelum について, misalnya 日本の文化について. Setelah について, kamu dapat melanjutkan dengan kata kerja seperti 話します, 調べます, atau 考えます."
+            ]
+          },
+          {
+            "heading": "Membuat pertanyaan tentang suatu topik",
+            "points": [
+              "Untuk meminta pendapat, gunakan Nについてどう思いますか.",
+              "Untuk menanyakan informasi yang diketahui, kamu dapat menggunakan Nについて何を知っていますか.",
+              "Jangan menambahkan の di antara kata benda dan について. Bentuknya 日本について, bukan 日本のについて."
+            ]
+          },
+          {
+            "heading": "Ungkapan pendukung",
+            "paragraphs": [
+              "Pada bab ini, について membantu membentuk pertanyaan opini. Anggap pola ini sebagai ungkapan pendukung yang sering dipakai bersama 思います, bukan sebagai pengganti pola utama bab tersebut."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan の sebelum について. Bentuknya 日本について.",
+          "Jangan menganggap について sebagai kata kerja; pola ini perlu diikuti topik atau kata kerja yang sesuai.",
+          "Jangan tertukar antara Nについてどう思いますか dan Nについて何を知っていますか; yang pertama menanyakan pendapat, yang kedua menanyakan pengetahuan."
         ]
       },
       {
@@ -246,7 +411,48 @@
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>店<rt>みせ</rt></ruby>が <ruby>多<rt>おお</rt></ruby>いです。",
             "id": "Di kota ini ada banyak toko."
+          },
+          {
+            "kanji": "<ruby>象<rt>ぞう</rt></ruby>は <ruby>耳<rt>みみ</rt></ruby>が <ruby>大<rt>おお</rt></ruby>きいです。",
+            "id": "Gajah memiliki telinga yang besar."
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>が おいしいです。",
+            "id": "Restoran ini makanannya enak."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>日本語<rt>にほんご</rt></ruby>が <ruby>少<rt>すこ</rt></ruby>し <ruby>分<rt>わ</rt></ruby>かります。",
+            "id": "Saya sedikit memahami bahasa Jepang."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Memahami hubungan は dan が",
+            "paragraphs": [
+              "Pola N1はN2がAdj／V digunakan ketika kamu ingin membicarakan satu hal secara umum, lalu menjelaskan bagian, ciri, atau keadaan tertentu yang berkaitan dengannya.",
+              "N1 + は memperkenalkan topik besar. N2 + が menunjukkan bagian atau hal yang menjadi fokus keterangan. Kata sifat atau kata kerja setelahnya menjelaskan N2."
+            ]
+          },
+          {
+            "heading": "Membaca contoh kalimat",
+            "points": [
+              "ぞうは鼻が長いです: topiknya gajah, sedangkan bagian yang dijelaskan adalah belalainya.",
+              "東京は人が多いです: topiknya Tokyo, dan hal yang dinyatakan banyak adalah orang/penduduknya.",
+              "私は目が悪いです: topiknya saya, dan bagian yang dijelaskan adalah mata atau penglihatan saya."
+            ]
+          },
+          {
+            "heading": "Ini merupakan materi ulasan",
+            "paragraphs": [
+              "Pola ini sudah dipelajari sebelumnya dan muncul di sini sebagai pengingat. Jangan menganggapnya sebagai tata bahasa baru utama Bab 21.",
+              "Ketika membuat kalimat sendiri, tentukan dahulu topik besarnya, kemudian pilih bagian atau ciri yang benar-benar ingin dijelaskan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap は dan が memiliki fungsi yang sama. は menandai topik besar, sedangkan が menandai bagian yang dijelaskan.",
+          "Jangan menukar N1 dan N2 tanpa memperhatikan bagian mana yang memiliki sifat atau keadaan.",
+          "Ingat bahwa pola ini merupakan ulasan dari bab sebelumnya, bukan pola inti baru Bab 21."
         ]
       }
     ],
@@ -749,6 +955,36 @@
             "kanji": "<ruby>昔<rt>むかし</rt></ruby>は <ruby>学生<rt>がくせい</rt></ruby>じゃなかった <ruby>人<rt>ひと</rt></ruby>が、<ruby>今<rt>いま</rt></ruby>は <ruby>大学<rt>だいがく</rt></ruby>で <ruby>勉強<rt>べんきょう</rt></ruby>しています。",
             "id": "Orang yang dahulu bukan pelajar sekarang belajar di universitas. (kata benda negatif lampau)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Apa itu klausa penerang kata benda?",
+            "paragraphs": [
+              "Klausa penerang adalah bagian kalimat yang menjelaskan kata benda, mirip dengan kata “yang” dalam bahasa Indonesia. Contohnya, “buku yang saya beli kemarin”. Dalam bahasa Jepang, bagian “saya beli kemarin” diletakkan tepat sebelum kata benda 本.",
+              "Berbeda dari bahasa Indonesia yang memakai kata “yang”, bahasa Jepang tidak membutuhkan kata khusus di antara klausa dan kata benda. Klausa bentuk biasa langsung menempel di depan kata benda yang diterangkan."
+            ]
+          },
+          {
+            "heading": "Cara membentuk klausa penerang",
+            "points": [
+              "Gunakan bentuk biasa pada kata kerja, KS-い, KS-な, atau kata benda.",
+              "Letakkan kata benda yang diterangkan tepat setelah klausa: 昨日買った本 (buku yang dibeli kemarin).",
+              "Di dalam klausa, が dapat menandai subjek yang melakukan tindakan. は di luar klausa menandai topik kalimat utama.",
+              "Kalimat utama tetap boleh memakai です／ます, walaupun klausa penerangnya menggunakan bentuk biasa."
+            ]
+          },
+          {
+            "heading": "Perhatikan KS-な dan kata benda",
+            "paragraphs": [
+              "KS-な memakai な ketika menerangkan kata benda dalam bentuk positif nonlampau: 静かな町 (kota yang tenang). Kata benda positif nonlampau biasanya memakai の: 日本人の友達 (teman yang merupakan orang Jepang).",
+              "Bentuk negatif dan lampau memiliki bentuknya sendiri, misalnya 静かじゃない町 atau 学生だった人. Jangan menambahkan です／ます di dalam klausa penerang."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan です／ます di dalam klausa penerang; gunakan bentuk biasa sebelum kata benda.",
+          "Jangan meletakkan kata benda inti sebelum klausa yang menerangkannya. Klausa penerang harus langsung berada di depan kata benda.",
+          "Jangan menghilangkan な pada KS-な positif atau の pada kata benda positif nonlampau ketika diperlukan, misalnya 静かな町／日本人の友達."
         ]
       },
       {
@@ -772,7 +1008,49 @@
           {
             "kanji": "<ruby>父<rt>ちち</rt></ruby>が <ruby>働<rt>はたら</rt></ruby>いている <ruby>会社<rt>かいしゃ</rt></ruby>は <ruby>大<rt>おお</rt></ruby>きいです。",
             "id": "Perusahaan tempat ayah bekerja besar."
+          },
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>が <ruby>作<rt>つく</rt></ruby>った ケーキは とても おいしかったです。",
+            "id": "Kue yang dibuat ibu sangat enak."
+          },
+          {
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>に ある <ruby>店<rt>みせ</rt></ruby>は <ruby>有名<rt>ゆうめい</rt></ruby>です。",
+            "id": "Toko yang berada di depan stasiun itu terkenal."
+          },
+          {
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby> <ruby>会<rt>あ</rt></ruby>った <ruby>人<rt>ひと</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>の <ruby>先生<rt>せんせい</rt></ruby>です。",
+            "id": "Orang yang saya temui kemarin adalah guru saya."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Seluruh frasa menjadi topik kalimat",
+            "paragraphs": [
+              "Pada pola ini, klausa penerang dan kata benda yang diterangkan disusun lebih dahulu. Setelah kata benda inti, tambahkan は untuk menjadikan seluruh frasa sebagai topik kalimat.",
+              "Contoh: 昨日買った本は面白いです. Yang menjadi topik bukan hanya 本 (buku), melainkan “buku yang saya beli kemarin”."
+            ]
+          },
+          {
+            "heading": "Urutan penyusunan",
+            "points": [
+              "Tentukan kata benda yang ingin dijelaskan.",
+              "Buat klausa bentuk biasa yang menjelaskan kata benda itu, lalu letakkan tepat di depannya.",
+              "Setelah kata benda inti, tambahkan は.",
+              "Lanjutkan dengan informasi utama tentang benda tersebut, misalnya sifat, identitas, atau keadaannya."
+            ]
+          },
+          {
+            "heading": "Bedakan dari pola sebelumnya",
+            "paragraphs": [
+              "Pola sebelumnya menempatkan topik terlebih dahulu, baru klausa penerang. Pada pola ini, frasa [klausa + kata benda] langsung menjadi topik dan diikuti は.",
+              "Dua susunan itu sama-sama benar. Pilih berdasarkan bagian mana yang ingin dijadikan topik utama kalimat."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan は sebelum kata benda inti; partikel は mengikuti seluruh frasa [klausa + N].",
+          "Jangan memakai bentuk sopan di dalam klausa penerang meskipun kalimat utamanya memakai です.",
+          "Jangan menganggap hanya kata kerja yang dapat menerangkan kata benda; KS dan kata benda juga dapat melakukannya."
         ]
       },
       {
@@ -796,7 +1074,42 @@
           {
             "kanji": "<ruby>友達<rt>ともだち</rt></ruby>が <ruby>貸<rt>か</rt></ruby>してくれた <ruby>辞書<rt>じしょ</rt></ruby>を <ruby>使<rt>つか</rt></ruby>っています。",
             "id": "Saya sedang menggunakan kamus yang dipinjamkan teman."
+          },
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>が <ruby>作<rt>つく</rt></ruby>った ケーキを <ruby>食<rt>た</rt></ruby>べました。",
+            "id": "Saya memakan kue yang dibuat ibu."
+          },
+          {
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>で <ruby>買<rt>か</rt></ruby>った パンを <ruby>食<rt>た</rt></ruby>べます。",
+            "id": "Saya memakan roti yang dibeli di stasiun."
+          },
+          {
+            "kanji": "<ruby>姉<rt>あね</rt></ruby>が <ruby>書<rt>か</rt></ruby>いた <ruby>手紙<rt>てがみ</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みました。",
+            "id": "Saya membaca surat yang ditulis kakak perempuan."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Klausa penerang sebagai objek",
+            "paragraphs": [
+              "Klausa penerang tidak hanya dapat menjelaskan topik. Frasa yang sudah diterangkan juga dapat menjadi objek tindakan dalam kalimat utama.",
+              "Letakkan partikel を setelah kata benda inti, bukan di antara klausa penerang dan kata benda. Kata kerja utama kemudian menjelaskan apa yang dilakukan terhadap benda tersebut."
+            ]
+          },
+          {
+            "heading": "Cara menyusun kalimat",
+            "points": [
+              "Tentukan benda yang menjadi objek, misalnya 本 atau 写真.",
+              "Jelaskan benda itu dengan klausa bentuk biasa di depannya: 日本で撮った写真.",
+              "Tambahkan を setelah kata benda inti: 日本で撮った写真を.",
+              "Akhiri dengan kata kerja utama, misalnya 見せてください atau 見ました."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan meletakkan を sebelum kata benda inti. Partikel を mengikuti seluruh frasa benda yang sudah diterangkan.",
+          "Jangan mengubah klausa penerang menjadi bentuk です／ます.",
+          "Perhatikan agar を dalam klausa utama tidak tertukar dengan partikel yang memang diperlukan di dalam klausa penerang."
         ]
       },
       {
@@ -820,7 +1133,41 @@
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>の <ruby>近<rt>ちか</rt></ruby>くに <ruby>住<rt>す</rt></ruby>んでいる <ruby>人<rt>ひと</rt></ruby>が <ruby>多<rt>おお</rt></ruby>いです。",
             "id": "Banyak orang yang tinggal dekat stasiun."
+          },
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>が <ruby>作<rt>つく</rt></ruby>った ケーキが テーブルに あります。",
+            "id": "Kue yang dibuat ibu ada di atas meja."
+          },
+          {
+            "kanji": "<ruby>窓<rt>まど</rt></ruby>の <ruby>近<rt>ちか</rt></ruby>くに <ruby>置<rt>お</rt></ruby>いた <ruby>花<rt>はな</rt></ruby>が きれいです。",
+            "id": "Bunga yang diletakkan dekat jendela itu indah."
+          },
+          {
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby> <ruby>買<rt>か</rt></ruby>った <ruby>靴<rt>くつ</rt></ruby>が とても <ruby>便利<rt>べんり</rt></ruby>です。",
+            "id": "Sepatu yang saya beli kemarin sangat nyaman/praktis."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Klausa penerang sebagai subjek",
+            "paragraphs": [
+              "Frasa [klausa penerang + kata benda] dapat menjadi subjek kalimat utama. Pada susunan ini, partikel が diletakkan setelah kata benda inti.",
+              "Contohnya, 駅の近くに住んでいる人が多いです berarti banyak orang yang tinggal dekat stasiun. Bagian yang banyak adalah orang yang dijelaskan oleh klausa tersebut."
+            ]
+          },
+          {
+            "heading": "Bedakan fungsi が dan は",
+            "points": [
+              "が menandai frasa yang menjadi subjek atau fokus informasi di dalam kalimat utama.",
+              "は menandai topik pembicaraan. Jika seluruh frasa penerang ingin dijadikan topik, gunakan susunan [klausa + N] は.",
+              "Jangan menempatkan が sebelum kata benda inti; partikel tersebut mengikuti kata benda yang diterangkan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan が di antara klausa penerang dan kata benda. Letakkan が setelah kata benda inti.",
+          "Jangan menyamakan が dengan は; pilih sesuai apakah frasa itu menjadi subjek/fokus atau topik.",
+          "Pastikan kata sifat atau kata kerja setelah が merupakan predikat kalimat utama, bukan bagian dari klausa penerang."
         ]
       },
       {
@@ -844,7 +1191,42 @@
           {
             "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby>は <ruby>病院<rt>びょういん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>く <ruby>予定<rt>よてい</rt></ruby>があります。",
             "id": "Minggu depan saya punya rencana pergi ke rumah sakit."
+          },
+          {
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>する <ruby>時間<rt>じかん</rt></ruby>が あります。",
+            "id": "Besok saya punya waktu untuk belajar bahasa Jepang."
+          },
+          {
+            "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby>は <ruby>京都<rt>きょうと</rt></ruby>へ <ruby>旅行<rt>りょこう</rt></ruby>する <ruby>予定<rt>よてい</rt></ruby>が あります。",
+            "id": "Minggu depan saya punya rencana bepergian ke Kyoto."
+          },
+          {
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>と <ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>る <ruby>約束<rt>やくそく</rt></ruby>が あります。",
+            "id": "Saya punya janji untuk menonton film bersama teman."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Kata kerja menerangkan jenis waktu atau urusan",
+            "paragraphs": [
+              "Kata kerja bentuk kamus dapat diletakkan sebelum kata benda seperti 時間 (waktu), 約束 (janji), 予定 (rencana), atau 用事 (urusan). Kata kerja itu menjelaskan kegiatan apa yang berkaitan dengan waktu atau janji tersebut.",
+              "Contohnya, 日本語を勉強する時間 berarti “waktu untuk belajar bahasa Jepang”. Kata kerja 勉強する menerangkan jenis waktu yang dimaksud."
+            ]
+          },
+          {
+            "heading": "Menggunakan あります",
+            "points": [
+              "Susun kata kerja bentuk kamus + kata benda: 買い物をする時間.",
+              "Tambahkan が setelah frasa tersebut, lalu gunakan あります／ありません.",
+              "Pola ini dapat menyatakan bahwa ada atau tidak ada waktu, janji, kesempatan, maupun urusan untuk melakukan sesuatu.",
+              "Jangan menggunakan bentuk ます sebelum kata benda: yang benar adalah 会う約束, bukan *会います約束."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan bentuk ます sebelum kata benda: gunakan 会う約束, bukan *会います約束.",
+          "Jangan mengira pola ini berarti “ada kata kerja”. Kata benda seperti 時間 atau 約束 tetap menjadi inti frasa.",
+          "Jangan lupa が sebelum あります／ありません pada susunan dasar."
         ]
       }
     ],
@@ -1230,7 +1612,49 @@
           {
             "kanji": "<ruby>使<rt>つか</rt></ruby>わないときは、ドアを <ruby>閉<rt>し</rt></ruby>めてください。",
             "id": "Ketika tidak digunakan, tolong tutup pintunya."
+          },
+          {
+            "kanji": "<ruby>家<rt>いえ</rt></ruby>を <ruby>出<rt>で</rt></ruby>るとき、<ruby>鍵<rt>かぎ</rt></ruby>を <ruby>確認<rt>かくにん</rt></ruby>します。",
+            "id": "Ketika akan keluar rumah, saya memeriksa kunci."
+          },
+          {
+            "kanji": "この <ruby>機械<rt>きかい</rt></ruby>を <ruby>使<rt>つか</rt></ruby>わないときは、<ruby>電源<rt>でんげん</rt></ruby>を <ruby>切<rt>き</rt></ruby>ってください。",
+            "id": "Ketika mesin ini tidak digunakan, tolong matikan dayanya."
+          },
+          {
+            "kanji": "<ruby>勉強<rt>べんきょう</rt></ruby>しないときは、<ruby>音楽<rt>おんがく</rt></ruby>を <ruby>聞<rt>き</rt></ruby>きます。",
+            "id": "Ketika tidak belajar, saya mendengarkan musik."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menggunakan とき untuk waktu kejadian",
+            "paragraphs": [
+              "とき berarti “ketika” atau “pada saat”. Kata kerja bentuk kamus yang diletakkan sebelum とき sering menunjukkan waktu ketika tindakan akan dilakukan atau belum selesai.",
+              "Bentuk ない + とき menjelaskan keadaan ketika tindakan tersebut tidak dilakukan. Makna tepatnya dibaca dari konteks kalimat utama."
+            ]
+          },
+          {
+            "heading": "Cara menyusun Vるとき dan Vないとき",
+            "points": [
+              "Untuk menyatakan ketika akan/melakukan V, letakkan bentuk kamus sebelum とき: 出かけるとき.",
+              "Untuk menyatakan ketika tidak melakukan V, gunakan bentuk ない sebelum とき: 使わないとき.",
+              "Setelah とき, koma dapat digunakan untuk memisahkan keterangan waktu dari kalimat utama.",
+              "Klausa utama dapat menjelaskan tindakan yang dilakukan pada waktu tersebut."
+            ]
+          },
+          {
+            "heading": "Perhatikan waktu tindakan",
+            "paragraphs": [
+              "Vるとき tidak selalu berarti tindakan sudah selesai; sering kali konteksnya adalah sebelum atau saat melakukan kegiatan. Misalnya, 家を出るとき鍵を確認します berarti memeriksa kunci ketika akan keluar rumah.",
+              "Jangan langsung menerjemahkan semua とき sebagai “setelah”. Untuk urutan setelah tindakan selesai, bandingkan dengan Vたとき pada pola berikutnya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap Vるとき selalu berarti setelah V selesai. Bentuk kamus sering menunjukkan waktu sebelum atau saat tindakan berlangsung.",
+          "Untuk menyatakan waktu saat tidak melakukan V, gunakan bentuk ない + とき.",
+          "Jangan menempatkan とき setelah bentuk ます jika pola yang dipelajari membutuhkan bentuk biasa."
         ]
       },
       {
@@ -1258,7 +1682,44 @@
           {
             "kanji": "<ruby>仕事<rt>しごと</rt></ruby>が <ruby>終<rt>お</rt></ruby>わったとき、<ruby>同僚<rt>どうりょう</rt></ruby>と <ruby>食事<rt>しょくじ</rt></ruby>しました。",
             "id": "Ketika pekerjaan selesai, saya makan bersama rekan kerja."
+          },
+          {
+            "kanji": "<ruby>家<rt>いえ</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>るとき、パンを <ruby>買<rt>か</rt></ruby>います。",
+            "id": "Ketika dalam perjalanan pulang, saya membeli roti."
+          },
+          {
+            "kanji": "<ruby>家<rt>いえ</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>ったとき、<ruby>母<rt>はは</rt></ruby>が いました。",
+            "id": "Ketika sudah sampai rumah, ibu ada di sana."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Perbedaan bentuk kamus dan bentuk た",
+            "paragraphs": [
+              "Sebelum とき, bentuk kata kerja dapat mengubah cara kita melihat urutan waktu. Vるとき memandang tindakan sebagai sesuatu yang belum selesai atau akan dilakukan. Vたとき memandang tindakan sebagai sesuatu yang sudah terjadi pada titik waktu tersebut.",
+              "Bandingkan: 日本へ来るとき dapat berarti ketika dalam perjalanan datang ke Jepang, sedangkan 日本へ来たとき berarti ketika sudah tiba/dat ang ke Jepang, tergantung konteks."
+            ]
+          },
+          {
+            "heading": "Cara mengenali urutan waktunya",
+            "points": [
+              "Vる + とき: tindakan masih akan dilakukan atau menjadi latar waktu sebelum/selama pelaksanaan tindakan.",
+              "Vた + とき: tindakan sudah terjadi sebelum atau pada titik waktu yang sedang diceritakan.",
+              "Perhatikan juga kata kerja di kalimat utama. Gabungan kedua klausa membantu menentukan apakah maknanya “ketika akan”, “selama”, atau “ketika sudah”."
+            ]
+          },
+          {
+            "heading": "Jangan menerjemahkan secara kaku",
+            "paragraphs": [
+              "Vたとき sering diterjemahkan “ketika sudah ...”, tetapi tidak selalu perlu memakai kata “setelah” dalam bahasa Indonesia. Yang penting adalah tindakan pertama sudah terjadi pada titik waktu yang dibicarakan.",
+              "Bacalah konteks keseluruhan, bukan hanya bentuk kata kerja sebelum とき."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menyamakan Vるとき dan Vたとき. Bentuk kamus memandang tindakan belum selesai/akan dilakukan; bentuk た memandangnya sudah terjadi.",
+          "Jangan menerjemahkan semua Vたとき secara kaku sebagai “setelah”. Perhatikan konteks waktu.",
+          "Pastikan bentuk た dibentuk sesuai kelompok kata kerja, bukan sekadar menambahkan た pada semua kata kerja."
         ]
       },
       {
@@ -1286,7 +1747,38 @@
           {
             "kanji": "<ruby>学生<rt>がくせい</rt></ruby>のとき、<ruby>東京<rt>とうきょう</rt></ruby>に <ruby>住<rt>す</rt></ruby>んでいました。",
             "id": "Ketika masih menjadi mahasiswa, saya tinggal di Tokyo."
+          },
+          {
+            "kanji": "<ruby>元気<rt>げんき</rt></ruby>なとき、よく <ruby>友達<rt>ともだち</rt></ruby>と <ruby>出<rt>で</rt></ruby>かけます。",
+            "id": "Ketika sedang bersemangat/sehat, saya sering pergi bersama teman."
+          },
+          {
+            "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいとき、<ruby>昼<rt>ひる</rt></ruby>ご飯を <ruby>食<rt>た</rt></ruby>べません。",
+            "id": "Ketika sibuk, saya tidak makan siang."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Kata benda dan kata sifat sebelum とき",
+            "paragraphs": [
+              "とき juga dapat didahului kata benda atau kata sifat. Bentuk penghubungnya berbeda menurut jenis kata: kata benda memakai の, KS-な memakai な, sedangkan KS-い langsung diikuti とき.",
+              "Contohnya, 子供のとき (ketika masih kecil), 暇なとき (ketika senggang), dan 若いとき (ketika masih muda)."
+            ]
+          },
+          {
+            "heading": "Membicarakan keadaan lampau",
+            "points": [
+              "Kata benda menggunakan bentuk Nだった + とき, misalnya 学生だったとき.",
+              "KS-な menggunakan bentuk KS-なだった + とき, misalnya 病気だったとき.",
+              "KS-い menggunakan bentuk lampau かった + とき, misalnya 若かったとき.",
+              "Perhatikan bahwa bentuk positif nonlampau KS-な memakai な sebelum とき, bukan だなとき."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai のとき untuk semua jenis kata. KS-な memakai なとき dan KS-い langsung diikuti とき.",
+          "Jangan menulis 静かのとき untuk KS-な positif nonlampau; bentuk yang benar 静かなとき.",
+          "Jika keadaan lampau, sesuaikan bentuknya: 病気だったとき atau 若かったとき."
         ]
       },
       {
@@ -1314,7 +1806,45 @@
           {
             "kanji": "ここを <ruby>右<rt>みぎ</rt></ruby>に <ruby>曲<rt>ま</rt></ruby>がると、<ruby>駅<rt>えき</rt></ruby>が あります。",
             "id": "Jika berbelok ke kanan di sini, ada stasiun."
+          },
+          {
+            "kanji": "この <ruby>道<rt>みち</rt></ruby>を まっすぐ <ruby>行<rt>い</rt></ruby>くと、<ruby>右<rt>みぎ</rt></ruby>に <ruby>郵便局<rt>ゆうびんきょく</rt></ruby>が あります。",
+            "id": "Jika mengikuti jalan ini lurus, kantor pos ada di sebelah kanan."
+          },
+          {
+            "kanji": "<ruby>春<rt>はる</rt></ruby>に なると、<ruby>暖<rt>あたた</rt></ruby>かく なります。",
+            "id": "Ketika musim semi tiba, cuaca menjadi hangat."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Kondisi yang menghasilkan akibat otomatis",
+            "paragraphs": [
+              "Kata kerja bentuk kamus + と digunakan untuk menjelaskan bahwa ketika suatu kondisi terjadi, hasil tertentu muncul secara otomatis, wajar, atau berulang.",
+              "Pola ini sering dipakai untuk menjelaskan cara kerja alat, petunjuk arah, kebiasaan, dan fenomena alam. Misalnya, tombol ditekan lalu pintu terbuka."
+            ]
+          },
+          {
+            "heading": "Cara menyusun pola Vると",
+            "points": [
+              "Tentukan kondisi atau tindakan yang menjadi pemicu.",
+              "Gunakan kata kerja bentuk kamus, lalu tambahkan と.",
+              "Sampaikan hasil yang biasanya atau otomatis terjadi setelah kondisi itu.",
+              "Kalimat utama sering memakai bentuk sekarang untuk menyatakan fakta umum, kebiasaan, atau mekanisme."
+            ]
+          },
+          {
+            "heading": "Batas penggunaan",
+            "paragraphs": [
+              "Klausa setelah と pada pola kondisi umum biasanya tidak berisi perintah, ajakan, permintaan, atau keinginan pembicara. Pola ini menggambarkan hubungan kondisi dan hasil yang cenderung tetap.",
+              "Untuk mengajak, meminta, atau menyatakan keinginan setelah suatu syarat, gunakan pola lain seperti たら yang lebih fleksibel."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk た atau ない sebelum と untuk pola kondisi otomatis ini; pola inti menggunakan bentuk kamus.",
+          "Jangan menaruh perintah, ajakan, atau keinginan langsung setelah と ketika maksudnya meminta sesuatu. Gunakan pola yang lebih sesuai seperti たら.",
+          "Jangan menerjemahkan と sebagai “kalau” tanpa melihat bahwa hasilnya biasanya otomatis, alami, atau berlaku umum."
         ]
       }
     ],
@@ -1616,7 +2146,38 @@
           {
             "kanji": "<ruby>誕生日<rt>たんじょうび</rt></ruby>に <ruby>友達<rt>ともだち</rt></ruby>が わたしに プレゼントを くれます。",
             "id": "Saat ulang tahun, teman akan memberi saya hadiah. (nonlampau くれます)"
+          },
+          {
+            "kanji": "<ruby>姉<rt>あね</rt></ruby>は わたしに <ruby>手袋<rt>てぶくろ</rt></ruby>を くれました。",
+            "id": "Kakak perempuan memberi saya sarung tangan."
+          },
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が わたしに <ruby>辞書<rt>じしょ</rt></ruby>を くださいました。",
+            "id": "Guru berkenan memberi saya kamus. (bentuk hormat)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Arah pemberian dengan くれます",
+            "paragraphs": [
+              "くれます digunakan ketika seseorang memberikan sesuatu kepada pembicara atau orang yang termasuk lingkaran dekat pembicara, misalnya keluarga. Cara pandangnya bergerak menuju “saya” atau kelompok saya.",
+              "Pemberi menjadi subjek kalimat, penerima biasanya ditandai に, sedangkan benda yang diberikan ditandai を."
+            ]
+          },
+          {
+            "heading": "Menyusun kalimat pemberian",
+            "points": [
+              "Tentukan siapa yang memberi; letakkan sebagai topik/subjek dengan は atau が.",
+              "Sebutkan penerima dengan に bila perlu. Jika sudah jelas dari konteks, penerima boleh tidak disebutkan.",
+              "Sebutkan benda yang diberikan + を.",
+              "Akhiri dengan くれます untuk nonlampau atau くれました untuk lampau."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai くれます untuk pemberian kepada orang yang tidak termasuk sudut pandang pembicara/kelompok dekatnya.",
+          "Jangan menukar penerima dan pemberi: pemberi menjadi subjek, penerima biasanya ditandai に.",
+          "Jangan melupakan を setelah benda yang diberikan."
         ]
       },
       {
@@ -1644,7 +2205,38 @@
           {
             "kanji": "わたしは <ruby>友達<rt>ともだち</rt></ruby>から <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてもらいました。",
             "id": "Saya mendapat bantuan belajar bahasa Jepang dari teman. (から menandai sumber bantuan)"
+          },
+          {
+            "kanji": "わたしは <ruby>友達<rt>ともだち</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>の <ruby>発音<rt>はつおん</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてもらいました。",
+            "id": "Saya mendapat bantuan teman untuk belajar pelafalan bahasa Jepang."
+          },
+          {
+            "kanji": "わたしは <ruby>父<rt>ちち</rt></ruby>に <ruby>駅<rt>えき</rt></ruby>まで <ruby>車<rt>くるま</rt></ruby>で <ruby>送<rt>おく</rt></ruby>ってもらいました。",
+            "id": "Saya diantar ayah ke stasiun dengan mobil."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Sudut pandang penerima dengan てもらいます",
+            "paragraphs": [
+              "てもらいます menyatakan bahwa subjek menerima manfaat karena orang lain melakukan suatu tindakan untuknya. Kalimat berfokus pada pihak yang menerima bantuan, bukan pada pihak yang melakukan tindakan.",
+              "Orang yang membantu biasanya ditandai に. Partikel から juga dapat dipakai ketika sumber bantuan ingin ditonjolkan."
+            ]
+          },
+          {
+            "heading": "Cara membentuk kalimat",
+            "points": [
+              "Penerima bantuan menjadi topik/subjek, sering dengan は.",
+              "Sebutkan orang yang melakukan tindakan dengan に atau から.",
+              "Ubah kata kerja tindakan menjadi bentuk て, lalu tambahkan もらいます／もらいました.",
+              "Terjemahan alami dalam bahasa Indonesia dapat berbentuk “dibantu ...”, “mendapat bantuan ...”, atau “meminta ... melakukan ... untuk saya”."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menjadikan orang yang membantu sebagai fokus utama bila ingin menonjolkan manfaat yang diterima; pola ini berfokus pada penerima.",
+          "Jangan menggunakan bentuk kamus sebelum もらいます; tindakan harus memakai bentuk て.",
+          "Jangan menghilangkan partikel に／から jika sumber bantuan perlu dijelaskan."
         ]
       },
       {
@@ -1668,7 +2260,41 @@
           {
             "kanji": "<ruby>姉<rt>あね</rt></ruby>が <ruby>料理<rt>りょうり</rt></ruby>を <ruby>作<rt>つく</rt></ruby>ってくれました。",
             "id": "Kakak perempuan membuatkan masakan untuk saya."
+          },
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>が <ruby>駅<rt>えき</rt></ruby>まで <ruby>迎<rt>むか</rt></ruby>えに <ruby>来<rt>き</rt></ruby>てくれました。",
+            "id": "Ibu datang menjemput saya di stasiun."
+          },
+          {
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>が <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>持<rt>も</rt></ruby>ってくれました。",
+            "id": "Teman membawakan barang untuk saya."
+          },
+          {
+            "kanji": "<ruby>兄<rt>あに</rt></ruby>が <ruby>新<rt>あたら</rt></ruby>しい パソコンを <ruby>選<rt>えら</rt></ruby>んでくれました。",
+            "id": "Kakak laki-laki membantu memilihkan komputer baru untuk saya."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Orang lain melakukan sesuatu untuk saya",
+            "paragraphs": [
+              "てくれます menyoroti tindakan orang lain yang memberi manfaat kepada pembicara atau kelompok dekatnya. Pelaku bantuan menjadi subjek, sedangkan tindakan yang dilakukan dinyatakan dengan bentuk て + くれます.",
+              "Penerima sering tidak disebutkan karena sudah dipahami sebagai pembicara. Jika ingin memperjelas, penerima dapat disebutkan dengan に."
+            ]
+          },
+          {
+            "heading": "Perbedaan てくれます dan てもらいます",
+            "points": [
+              "てくれます: kalimat berfokus pada orang yang melakukan bantuan.",
+              "てもらいます: kalimat berfokus pada orang yang menerima bantuan.",
+              "Keduanya bisa menggambarkan kejadian yang sama, tetapi sudut pandang dan susunan subjeknya berbeda."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan tertukar: pada てくれます, pelaku bantuan menjadi subjek; pada てもらいます, penerima bantuan menjadi subjek.",
+          "Jangan memakai てくれます untuk tindakan yang tidak memberi manfaat kepada pembicara atau kelompok dekatnya.",
+          "Jangan lupa mengubah kata kerja ke bentuk て sebelum くれます."
         ]
       },
       {
@@ -1692,7 +2318,49 @@
           {
             "kanji": "<ruby>妹<rt>いもうと</rt></ruby>に <ruby>写真<rt>しゃしん</rt></ruby>を <ruby>撮<rt>と</rt></ruby>ってあげます。",
             "id": "Saya akan memotretkan foto untuk adik perempuan."
+          },
+          {
+            "kanji": "わたしは <ruby>友達<rt>ともだち</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>の <ruby>本<rt>ほん</rt></ruby>を <ruby>貸<rt>か</rt></ruby>してあげました。",
+            "id": "Saya meminjamkan buku bahasa Jepang kepada teman."
+          },
+          {
+            "kanji": "<ruby>弟<rt>おとうと</rt></ruby>に <ruby>自転車<rt>じてんしゃ</rt></ruby>の <ruby>乗<rt>の</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてあげました。",
+            "id": "Saya mengajari adik laki-laki cara mengendarai sepeda."
+          },
+          {
+            "kanji": "<ruby>妹<rt>いもうと</rt></ruby>に <ruby>宿題<rt>しゅくだい</rt></ruby>を <ruby>手伝<rt>てつだ</rt></ruby>ってあげました。",
+            "id": "Saya membantu adik perempuan mengerjakan PR."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Melakukan sesuatu untuk orang lain",
+            "paragraphs": [
+              "てあげます menyatakan bahwa pembicara atau subjek melakukan tindakan untuk memberi manfaat kepada orang lain. Penerima bantuan biasanya ditandai dengan に.",
+              "Pola ini menunjukkan sudut pandang pemberi bantuan. Karena itu, gunakan secara wajar kepada teman, keluarga, atau orang yang hubungannya setara."
+            ]
+          },
+          {
+            "heading": "Cara membentuk kalimat",
+            "points": [
+              "Letakkan pihak yang melakukan tindakan sebagai topik/subjek.",
+              "Sebutkan penerima bantuan + に.",
+              "Ubah kata kerja menjadi bentuk て, lalu tambahkan あげます／あげました.",
+              "Terjemahkan sesuai konteks: mengajari, membawakan, membantu, meminjamkan, dan sebagainya."
+            ]
+          },
+          {
+            "heading": "Perhatikan kesopanan",
+            "paragraphs": [
+              "てあげます bisa terdengar seperti pembicara sedang menonjolkan kebaikan yang ia lakukan. Karena itu, hindari menggunakannya sembarangan kepada atasan, guru, atau orang yang perlu dihormati.",
+              "Dalam situasi tersebut, pilih ungkapan yang lebih sesuai dengan hubungan sosial dan tingkat kesopanan. Jangan menganggap あげます selalu cocok hanya karena artinya “memberi”."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan てあげます secara sembarangan kepada orang yang lebih tinggi statusnya karena dapat terdengar merendahkan atau menonjolkan jasa.",
+          "Jangan menukar pihak yang melakukan tindakan dengan pihak yang menerima manfaat.",
+          "Jangan menggunakan bentuk kamus sebelum あげます; gunakan bentuk て."
         ]
       },
       {
@@ -1716,7 +2384,48 @@
           {
             "kanji": "<ruby>社長<rt>しゃちょう</rt></ruby>が <ruby>資料<rt>しりょう</rt></ruby>を <ruby>見<rt>み</rt></ruby>てくださいました。",
             "id": "Direktur berkenan memeriksa dokumen."
+          },
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えていただきました。",
+            "id": "Saya mendapat pelajaran bahasa Jepang dari guru. (rendah hati)"
+          },
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が <ruby>推薦状<rt>すいせんじょう</rt></ruby>を <ruby>書<rt>か</rt></ruby>いてくださいました。",
+            "id": "Guru berkenan menuliskan surat rekomendasi. (menghormati pemberi)"
+          },
+          {
+            "kanji": "<ruby>部長<rt>ぶちょう</rt></ruby>に <ruby>資料<rt>しりょう</rt></ruby>を <ruby>確認<rt>かくにん</rt></ruby>していただきました。",
+            "id": "Saya menerima bantuan kepala bagian untuk memeriksa dokumen. (rendah hati)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Bentuk rendah hati dan bentuk hormat",
+            "paragraphs": [
+              "いただきます dan くださいます berkaitan dengan pola memberi dan menerima bantuan, tetapi dipakai untuk menjaga hubungan sopan dengan orang yang dihormati.",
+              "Vていただきます menempatkan penerima bantuan sebagai pihak yang berbicara dengan rendah hati. Vてくださいます menghormati orang yang melakukan tindakan bagi pembicara."
+            ]
+          },
+          {
+            "heading": "Membedakan sudut pandangnya",
+            "points": [
+              "Vていただきます: saya menerima bantuan dari seseorang yang dihormati; orang tersebut biasanya ditandai に.",
+              "Vてくださいます: orang yang dihormati melakukan sesuatu untuk saya; orang tersebut menjadi subjek dengan が／は.",
+              "Keduanya lebih sopan daripada ungkapan biasa, tetapi bukan sekadar mengganti kata kerja dengan bentuk sopan biasa."
+            ]
+          },
+          {
+            "heading": "Catatan tingkat materi",
+            "paragraphs": [
+              "Bagian ini merupakan pengayaan dan pengantar bentuk hormat/rendah hati. Kuasai dahulu perbedaan てもらいます dan てくれます sebelum menghafal ungkapan yang lebih sopan.",
+              "Pemilihan bentuk harus mempertimbangkan siapa yang berbicara, siapa yang melakukan tindakan, dan siapa yang menerima manfaat."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap いただきます dan くださいます memiliki sudut pandang yang sama; yang satu merendahkan posisi penerima, yang lain menghormati pemberi.",
+          "Jangan menggunakan bentuk ini tanpa mempertimbangkan hubungan sosial dan tingkat kesopanan.",
+          "Jangan menganggap bentuk pengayaan ini harus menggantikan semua penggunaan てもらいます／てくれます."
         ]
       }
     ],
@@ -2014,7 +2723,41 @@
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>に <ruby>着<rt>つ</rt></ruby>いたら、<ruby>連絡<rt>れんらく</rt></ruby>してください。",
             "id": "Setelah tiba di stasiun, tolong hubungi saya."
+          },
+          {
+            "kanji": "<ruby>仕事<rt>しごと</rt></ruby>が <ruby>終<rt>お</rt></ruby>わったら、<ruby>一緒<rt>いっしょ</rt></ruby>に <ruby>食事<rt>しょくじ</rt></ruby>しましょう。",
+            "id": "Kalau pekerjaan sudah selesai, mari makan bersama."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Dua penggunaan utama たら",
+            "paragraphs": [
+              "たら dibentuk dari kata kerja bentuk た lalu ditambah ら. Pola ini dapat menyatakan syarat “kalau ...” atau urutan waktu “setelah ... selesai”.",
+              "Maknanya bergantung pada konteks. Jika kalimat utama menyatakan sesuatu yang akan dilakukan bila kondisi terpenuhi, maknanya adalah syarat. Jika kalimat utama menyusul setelah tindakan selesai, maknanya dapat berupa urutan waktu."
+            ]
+          },
+          {
+            "heading": "Cara membentuk kata kerja + たら",
+            "points": [
+              "Ubah kata kerja ke bentuk た terlebih dahulu.",
+              "Tambahkan ら setelah bentuk た: 行った → 行ったら, 食べた → 食べたら.",
+              "Untuk bentuk negatif, gunakan bentuk なかった + ら: 行かなかったら.",
+              "Setelah klausa たら, kamu dapat menyampaikan rencana, keinginan, ajakan, perintah, atau permintaan."
+            ]
+          },
+          {
+            "heading": "Bedakan dari と",
+            "paragraphs": [
+              "と pada Bab 23 cenderung menjelaskan akibat otomatis atau hubungan umum. たら lebih fleksibel karena klausa utamanya dapat memuat ajakan, perintah, atau keinginan pembicara.",
+              "Karena itu, ketika kamu ingin mengatakan “kalau sudah sampai, tolong telepon”, bentuk たら cocok digunakan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan membentuk たら langsung dari bentuk ます. Ubah ke bentuk た terlebih dahulu, lalu tambahkan ら.",
+          "Jangan mengira たら hanya berarti “kalau”; dalam konteks tertentu, pola ini juga menyatakan urutan setelah tindakan selesai.",
+          "Jangan lupa bentuk negatifnya adalah Vなかったら."
         ]
       },
       {
@@ -2046,7 +2789,34 @@
           {
             "kanji": "<ruby>休<rt>やす</rt></ruby>みじゃなかったら、<ruby>仕事<rt>しごと</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Kalau bukan hari libur, saya pergi bekerja. (negatif kata benda)"
+          },
+          {
+            "kanji": "<ruby>天気<rt>てんき</rt></ruby>が よかったら、<ruby>公園<rt>こうえん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Kalau cuacanya bagus, saya akan pergi ke taman."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Membentuk たら dari kata sifat dan kata benda",
+            "paragraphs": [
+              "たら tidak hanya dipakai pada kata kerja. Kata sifat dan kata benda juga dapat menyatakan syarat dengan memakai bentuk lampau biasa lalu ditambah ら.",
+              "KS-い berubah menjadi かったら; KS-な dan kata benda menggunakan だったら. Bentuk negatif mengikuti perubahan negatif masing-masing."
+            ]
+          },
+          {
+            "heading": "Rumus untuk setiap jenis kata",
+            "points": [
+              "KS-い: 安い → 安かったら; negatif 安くない → 安くなかったら.",
+              "KS-な: 静か → 静かだったら; negatif 静かじゃない → 静かじゃなかったら.",
+              "Kata benda: 雨 → 雨だったら; negatif 休みじゃない → 休みじゃなかったら.",
+              "Setelah syarat tersebut, lanjutkan dengan hasil, keputusan, keinginan, atau ajakan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai かったら untuk KS-な atau kata benda; gunakan だったら.",
+          "Jangan mempertahankan akhiran い pada KS-い: 安い menjadi 安かったら.",
+          "Jangan lupa bentuk negatif mengikuti jenis katanya: くなかったら atau じゃなかったら."
         ]
       },
       {
@@ -2070,7 +2840,49 @@
           {
             "kanji": "もし <ruby>道<rt>みち</rt></ruby>が <ruby>分<rt>わ</rt></ruby>からなかったら、<ruby>駅<rt>えき</rt></ruby>で <ruby>聞<rt>き</rt></ruby>いてください。",
             "id": "Kalau seandainya tidak tahu jalan, silakan bertanya di stasiun."
+          },
+          {
+            "kanji": "もし <ruby>時間<rt>じかん</rt></ruby>が なかったら、<ruby>明日<rt>あした</rt></ruby>に しましょう。",
+            "id": "Kalau seandainya tidak ada waktu, mari kita lakukan besok."
+          },
+          {
+            "kanji": "もし <ruby>安<rt>やす</rt></ruby>かったら、この <ruby>靴<rt>くつ</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。",
+            "id": "Kalau seandainya murah, saya akan membeli sepatu ini."
+          },
+          {
+            "kanji": "もし <ruby>休<rt>やす</rt></ruby>みだったら、<ruby>家族<rt>かぞく</rt></ruby>と <ruby>旅行<rt>りょこう</rt></ruby>したいです。",
+            "id": "Kalau seandainya libur, saya ingin bepergian bersama keluarga."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Fungsi もし",
+            "paragraphs": [
+              "もし diletakkan di awal klausa syarat untuk menekankan bahwa pembicara sedang membayangkan suatu kemungkinan. Dalam bahasa Indonesia, nuansanya dapat diterjemahkan “kalau seandainya” atau “kalau misalnya”.",
+              "もし bersifat opsional. Penanda syarat yang utama tetap たら, sehingga aturan pembentukan kata kerja, kata sifat, dan kata benda tidak berubah."
+            ]
+          },
+          {
+            "heading": "Menyusun kalimat dengan もし",
+            "points": [
+              "Letakkan もし sebelum kondisi yang ingin dibayangkan.",
+              "Bentuk kondisi itu menjadi たら sesuai jenis katanya.",
+              "Tambahkan klausa hasil setelahnya.",
+              "Tidak perlu memakai もし pada setiap kalimat たら. Gunakan saat ingin memberi penekanan pada kemungkinan atau pengandaian."
+            ]
+          },
+          {
+            "heading": "Jangan menganggap もし sebagai akhiran",
+            "paragraphs": [
+              "もし tidak ditempelkan ke kata kerja dan tidak menggantikan たら. Bentuknya adalah もし + klausa syarat たら.",
+              "Misalnya, もし時間があったら. Bukan *時間もしあったら."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap もし menggantikan たら. もし hanya memberi penekanan, sedangkan たら tetap menjadi penanda kondisi.",
+          "Jangan menempelkan もし langsung di tengah kata benda atau kata kerja.",
+          "Jangan memakai もし pada setiap kalimat bersyarat; gunakan ketika ingin menegaskan pengandaian."
         ]
       },
       {
@@ -2098,7 +2910,44 @@
           {
             "kanji": "<ruby>説明<rt>せつめい</rt></ruby>を <ruby>聞<rt>き</rt></ruby>かなくても、できます。",
             "id": "Meskipun tidak mendengar penjelasan, saya bisa melakukannya."
+          },
+          {
+            "kanji": "<ruby>疲<rt>つか</rt></ruby>れていても、<ruby>宿題<rt>しゅくだい</rt></ruby>を します。",
+            "id": "Walaupun lelah, saya tetap mengerjakan PR."
+          },
+          {
+            "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>でも、<ruby>銀行<rt>ぎんこう</rt></ruby>は <ruby>開<rt>あ</rt></ruby>いていません。",
+            "id": "Walaupun hari Minggu, bank tidak buka."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyatakan hasil yang tetap meskipun kondisi terjadi",
+            "paragraphs": [
+              "ても menyatakan bahwa hasil pada klausa utama tidak berubah walaupun tindakan atau kondisi pada klausa pertama terjadi. Karena itu, maknanya adalah “walaupun” atau “meskipun”.",
+              "Pola ini berbeda dari syarat biasa. Pada syarat, hasil bergantung pada apakah kondisi terjadi; pada ても, hasil tetap berlaku meskipun kondisi tersebut terjadi."
+            ]
+          },
+          {
+            "heading": "Cara membentuk kata kerja + ても",
+            "points": [
+              "Ubah kata kerja ke bentuk て, lalu tambahkan も: 降って → 降っても.",
+              "Jika menyatakan meskipun tidak melakukan sesuatu, gunakan bentuk ない + くても: 行かない → 行かなくても.",
+              "Lanjutkan dengan klausa utama yang menunjukkan hasil atau keadaan yang tetap terjadi."
+            ]
+          },
+          {
+            "heading": "Bedakan dengan たら",
+            "paragraphs": [
+              "たら menyampaikan “kalau” atau “setelah”, sedangkan ても menyampaikan “walaupun”. Perhatikan hubungan makna antara dua bagian kalimat sebelum memilih bentuknya.",
+              "Contohnya, 雨が降ったら出かけません berarti kalau hujan saya tidak keluar. 雨が降っても出かけます berarti walaupun hujan saya tetap keluar."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengartikan ても sebagai syarat biasa “kalau”; pola ini berarti “walaupun/meskipun”.",
+          "Jangan memakai bentuk kamus sebelum ても; gunakan bentuk て + も.",
+          "Untuk “meskipun tidak V”, gunakan bentuk ない + くても."
         ]
       },
       {
@@ -2130,7 +2979,34 @@
           {
             "kanji": "<ruby>休<rt>やす</rt></ruby>みじゃなくても、<ruby>家族<rt>かぞく</rt></ruby>に <ruby>会<rt>あ</rt></ruby>いに <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Meskipun bukan hari libur, saya tetap pergi menemui keluarga. (negatif kata benda)"
+          },
+          {
+            "kanji": "<ruby>有名<rt>ゆうめい</rt></ruby>でも、<ruby>行<rt>い</rt></ruby>きたくないです。",
+            "id": "Walaupun terkenal, saya tidak ingin pergi."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Bentuk ても untuk KS dan kata benda",
+            "paragraphs": [
+              "Jika klausa pertama berisi kata sifat atau kata benda, bentuknya berbeda dari kata kerja. KS-い berubah menjadi くても, sedangkan KS-な dan kata benda menggunakan でも.",
+              "Bentuk ini menyatakan bahwa suatu sifat atau keadaan tidak menghalangi hasil pada klausa utama."
+            ]
+          },
+          {
+            "heading": "Cara membentuk bentuk positif dan negatif",
+            "points": [
+              "KS-い: 高い → 高くても; 高くない → 高くなくても.",
+              "KS-な: 便利 → 便利でも; 便利じゃない → 便利じゃなくても.",
+              "Kata benda: 雨 → 雨でも; 休みじゃない → 休みじゃなくても.",
+              "Setelah bentuk tersebut, lanjutkan dengan keadaan atau tindakan yang tetap berlaku."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai くても untuk KS-な atau kata benda; keduanya memakai でも.",
+          "Jangan mempertahankan い pada KS-い sebelum ても: 高い menjadi 高くても.",
+          "Untuk bentuk negatif, gunakan くなくても atau じゃなくても sesuai jenis katanya."
         ]
       }
     ],
