@@ -1474,5 +1474,237 @@
  "23:3:6": {
   "jp": "time:春になると、|predicate:暖かくなります。",
   "id": "time:Ketika musim semi tiba,|predicate: cuaca menjadi hangat."
+ },
+ "28:2:0": {
+  "jp": "topic:この店は|reason:安いし、|reason:おいしいし、|action:よく行きます。",
+  "id": "topic:Toko ini|reason: murah dan makanannya enak,|action: jadi saya sering pergi."
+ },
+ "28:2:1": {
+  "jp": "topic:部屋は|reason:広いし、|reason:静かだし、|predicate:とてもいいです。",
+  "id": "topic:Kamarnya|reason: luas dan tenang,|predicate: jadi sangat bagus."
+ },
+ "28:2:2": {
+  "jp": "topic:田中さんは|reason:親切だし、|reason:日本語も上手だし、|predicate:すごいです。",
+  "id": "topic:Tanaka|reason: baik hati dan bahasa Jepangnya juga bagus;|predicate: hebat sekali."
+ },
+ "28:2:3": {
+  "jp": "time:日曜日だし、|reason:天気もいいし、|action:出かけましょう。",
+  "id": "reason:Karena hari Minggu dan cuacanya juga bagus,|action: ayo pergi keluar."
+ },
+ "28:2:4": {
+  "jp": "topic:この店は|reason:近いし、|predicate:便利です。",
+  "id": "topic:Toko ini|reason: dekat|relation: dan|predicate: praktis."
+ },
+ "28:2:5": {
+  "jp": "topic:日本語は|reason:難しいし、|topic:漢字も|predicate:多いです。",
+  "id": "topic:Bahasa Jepang|predicate: sulit,|topic: dan kanjinya|predicate: juga banyak."
+ },
+ "28:2:6": {
+  "jp": "topic:この町は|reason:静かだし、|reason:駅も近いし、|predicate:住みやすいです。",
+  "id": "topic:Kota ini|reason: tenang dan stasiunnya juga dekat,|predicate: jadi nyaman untuk ditinggali."
+ },
+ "28:3:0": {
+  "jp": "reason:たくさん勉強したのに、|subject:試験に|predicate:落ちました。",
+  "id": "reason:Padahal sudah banyak belajar,|subject: saya|predicate: gagal ujian."
+ },
+ "28:3:1": {
+  "jp": "reason:薬を飲んだのに、|time:まだ|subject:頭が|predicate:痛いです。",
+  "id": "reason:Padahal sudah minum obat,|time: kepala masih|predicate: sakit."
+ },
+ "28:3:2": {
+  "jp": "topic:この部屋は|reason:静かなのに、|predicate:よく眠れません。",
+  "id": "reason:Padahal kamar ini tenang,|subject: saya|predicate: tidak bisa tidur nyenyak."
+ },
+ "28:3:3": {
+  "jp": "time:日曜日なのに、|destination:会社へ|action:行かなければなりません。",
+  "id": "reason:Padahal hari Minggu,|subject: saya|predicate: harus pergi|destination: ke kantor."
+ },
+ "28:3:4": {
+  "jp": "reason:雨が降っているのに、|subject:子供たちは|location:外で|action:遊んでいます。",
+  "id": "reason:Padahal hujan sedang turun,|subject: anak-anak|action: bermain|location: di luar."
+ },
+ "28:3:5": {
+  "jp": "reason:薬を飲んだのに、|time:熱が|predicate:下がりません。",
+  "id": "reason:Padahal sudah minum obat,|subject: demamnya|predicate: tidak turun."
+ },
+ "28:3:6": {
+  "jp": "topic:彼は|reason:若いのに、|subject:経験が|predicate:豊富です。",
+  "id": "reason:Padahal masih muda,|subject: pengalamannya|predicate: banyak."
+ },
+ "39:1:0": {
+  "jp": "subject:道が|reason:狭くて、|subject:車が|action:通れません。",
+  "id": "reason:Karena jalannya sempit,|subject: mobil|action: tidak bisa lewat."
+ },
+ "39:1:1": {
+  "jp": "subject:説明が|reason:難しくて、|modifier:よく|action:わかりませんでした。",
+  "id": "reason:Karena penjelasannya sulit,|subject: saya|modifier: tidak begitu|action: mengerti."
+ },
+ "39:1:2": {
+  "jp": "topic:この町は|reason:静かで、|time:毎日|modifier:よく|action:眠れます。",
+  "id": "reason:Karena kota ini tenang,|subject: saya|action: bisa tidur|modifier: nyenyak|time: setiap hari."
+ },
+ "39:1:3": {
+  "jp": "topic:この部屋は|reason:不便で、|modifier:あまり|action:使っていません。",
+  "id": "reason:Karena kamar ini kurang praktis,|subject: saya|modifier: jarang|action: menggunakannya."
+ },
+ "39:1:4": {
+  "jp": "reason:地震で|subject:ビルが|action:倒れました。",
+  "id": "subject:Gedung|action: roboh|reason: akibat gempa."
+ },
+ "39:1:5": {
+  "jp": "reason:病気で、|subject:学校を|action:休みました。",
+  "id": "subject:Saya|action: tidak masuk sekolah|reason: karena sakit."
+ },
+ "39:1:6": {
+  "jp": "reason:事故で|subject:電車が|predicate:遅れています。",
+  "id": "subject:Kereta|predicate: mengalami keterlambatan|reason: akibat kecelakaan."
+ },
+ "39:2:0": {
+  "jp": "reason:体の調子が悪いので、|destination:病院へ|action:行きます。",
+  "id": "reason:Karena kondisi badan saya kurang baik,|subject: saya|action: pergi|destination: ke rumah sakit."
+ },
+ "39:2:1": {
+  "jp": "reason:雨が降っているので、|method:タクシーで|action:帰ります。",
+  "id": "reason:Karena sedang hujan,|subject: saya|action: pulang|method: naik taksi."
+ },
+ "39:2:2": {
+  "jp": "reason:忙しいので、|time:あとで|action:電話します。",
+  "id": "action:Karena sedang sibuk, saya akan menelepon nanti. (KS-い)"
+ },
+ "39:2:3": {
+  "jp": "topic:この店は|reason:静かなので、|action:よく勉強できます。",
+  "id": "reason:Karena toko/kafe ini tenang,|subject: saya|action: bisa belajar dengan baik."
+ },
+ "39:2:4": {
+  "jp": "time:今日は|reason:日曜日なので、|topic:銀行は|predicate:休みです。",
+  "id": "reason:Karena hari ini hari Minggu,|topic: bank|predicate: tutup."
+ },
+ "39:2:5": {
+  "jp": "time:昨日は|reason:雨だったので、|action:出かけませんでした。",
+  "id": "reason:Karena kemarin hujan,|subject: saya|action: tidak pergi keluar."
+ },
+ "39:2:6": {
+  "jp": "reason:電車が来なかったので、|method:タクシーに|action:乗りました。",
+  "id": "reason:Karena kereta tidak datang,|subject: saya|action: naik|method: taksi."
+ },
+ "39:2:7": {
+  "jp": "topic:部屋が|reason:便利ではないので、|action:引っ越したいです。",
+  "id": "reason:Karena kamar ini tidak praktis,|subject: saya|action: ingin pindah."
+ },
+ "39:3:0": {
+  "jp": "reason:約束したのに、|topic:彼は|action:来ませんでした。",
+  "id": "reason:Padahal sudah berjanji,|subject: dia|action: tidak datang."
+ },
+ "39:3:1": {
+  "jp": "reason:たくさん勉強したのに、|subject:試験に|action:落ちました。",
+  "id": "reason:Padahal sudah banyak belajar,|subject: saya|action: gagal ujian."
+ },
+ "39:3:2": {
+  "jp": "time:日曜日なのに、|object:仕事を|action:しています。",
+  "id": "reason:Padahal hari Minggu,|subject: saya|action: sedang bekerja."
+ },
+ "39:3:3": {
+  "jp": "topic:この部屋は|reason:便利なのに、|subject:だれも|action:使いません。",
+  "id": "action:Padahal kamar ini praktis, tidak ada yang menggunakannya."
+ },
+ "39:3:4": {
+  "jp": "reason:急いでいるのに、|topic:バスが|modifier:なかなか|action:来ません。",
+  "id": "reason:Padahal sedang terburu-buru,|subject: bus|action: tidak kunjung datang."
+ },
+ "39:3:5": {
+  "jp": "topic:この店は|reason:安いのに、|subject:あまり人が|action:来ません。",
+  "id": "reason:Padahal toko ini murah,|subject: tidak banyak orang|action: yang datang."
+ },
+ "39:3:6": {
+  "jp": "time:日曜日なのに、|subject:銀行が|predicate:開いています。",
+  "id": "reason:Padahal hari Minggu,|subject: bank|predicate: buka."
+ },
+ "40:0:0": {
+  "jp": "location:試験に|question:どんな問題が出るか、|predicate:わかりません。",
+  "id": "subject:Saya|predicate: tidak tahu|question: soal seperti apa yang akan keluar di ujian."
+ },
+ "40:0:1": {
+  "jp": "subject:駅が|question:どこにあるか、|action:教えてください。",
+  "id": "action:Tolong beri tahu|question: di mana letak stasiun."
+ },
+ "40:0:2": {
+  "jp": "subject:会議が|question:何時に始まるか、|action:調べます。",
+  "id": "subject:Saya|action: akan mencari tahu|question: rapat dimulai pukul berapa."
+ },
+ "40:0:3": {
+  "jp": "question:だれが来るか、|time:まだ|predicate:知りません。",
+  "id": "subject:Saya|time: belum|predicate: tahu|question: siapa yang akan datang."
+ },
+ "40:0:4": {
+  "jp": "question:どちらの店が安いか、|action:比べてください。",
+  "id": "action:Tolong bandingkan|question: toko mana yang lebih murah."
+ },
+ "40:0:5": {
+  "jp": "question:どちらの部屋が便利か、|action:調べてみます。",
+  "id": "subject:Saya|action: akan mencari tahu|question: kamar mana yang lebih praktis."
+ },
+ "40:0:6": {
+  "jp": "subject:会議が|question:何曜日か、|action:確認してください。",
+  "id": "action:Tolong pastikan|question: rapatnya hari apa."
+ },
+ "40:0:7": {
+  "jp": "question:どうして|subject:電車が|predicate:遅れているか、|subject:駅員に|action:聞きました。",
+  "id": "subject:Saya|action: bertanya kepada petugas stasiun|question: mengapa kereta terlambat."
+ },
+ "45:1:0": {
+  "jp": "reason:たくさん勉強したのに、|subject:試験に|action:落ちました。",
+  "id": "reason:Padahal sudah banyak belajar,|subject: saya|action: gagal ujian."
+ },
+ "45:1:1": {
+  "jp": "reason:約束したのに、|subject:彼は|action:来ませんでした。",
+  "id": "reason:Padahal sudah berjanji,|subject: dia|action: tidak datang."
+ },
+ "45:1:2": {
+  "jp": "topic:この店は|reason:高いのに、|subject:客が|predicate:多いです。",
+  "id": "reason:Padahal toko ini mahal,|subject: pelanggannya|predicate: banyak."
+ },
+ "45:1:3": {
+  "jp": "topic:田中さんは|reason:元気なのに、|time:今日は|action:休みました。",
+  "id": "reason:Padahal Tanaka sehat,|time: hari ini|action: dia izin tidak masuk."
+ },
+ "45:1:4": {
+  "jp": "time:日曜日なのに、|destination:会社へ|action:行かなければなりません。",
+  "id": "reason:Padahal hari Minggu,|subject: saya|predicate: harus pergi|destination: ke kantor."
+ },
+ "45:1:5": {
+  "jp": "time:まだ時間があるのに、|question:もう帰るんですか。",
+  "id": "reason:Padahal masih ada waktu,|question: apakah kamu sudah mau pulang?"
+ },
+ "45:1:6": {
+  "jp": "time:毎日|reason:練習しているのに、|modifier:なかなか|predicate:上手になりません。",
+  "id": "reason:Padahal berlatih setiap hari,|subject: saya|predicate: tidak kunjung menjadi mahir."
+ },
+ "48:2:0": {
+  "jp": "topic:わたしは|time:子どものとき、|time:毎日|object:野菜を|action:食べさせられました。",
+  "id": "time:Waktu kecil,|topic: saya|action: dipaksa makan|object: sayur|time: setiap hari."
+ },
+ "48:2:1": {
+  "jp": "topic:わたしは|subject:上司に|time:遅くまで|action:働かされました。",
+  "id": "topic:Saya|action: dipaksa bekerja|time: sampai larut|subject: oleh atasan."
+ },
+ "48:2:2": {
+  "jp": "topic:学生は|subject:先生に|object:作文を|action:書かされました。",
+  "id": "topic:Murid|action: dipaksa menulis|object: karangan|subject: oleh guru."
+ },
+ "48:2:3": {
+  "jp": "topic:弟は|subject:母に|object:部屋を|action:掃除させられました。",
+  "id": "topic:Adik laki-laki|action: dipaksa membersihkan|object: kamar|subject: oleh ibu."
+ },
+ "48:2:4": {
+  "jp": "topic:わたしは|subject:先生に|object:日本語のスピーチを|action:させられました。",
+  "id": "topic:Saya|action: dipaksa berpidato|method: dalam bahasa Jepang|subject: oleh guru."
+ },
+ "48:2:5": {
+  "jp": "topic:わたしは|subject:母に|time:毎日|object:部屋を|action:掃除させられました。",
+  "id": "topic:Saya|action: dipaksa ibu membersihkan|object: kamar|time: setiap hari."
+ },
+ "48:2:6": {
+  "jp": "topic:学生は|subject:先生に|object:漢字を|modifier:何度も|action:書かされました。",
+  "id": "topic:Murid|action: dipaksa guru menulis|object: kanji|modifier: berkali-kali."
  }
 }
