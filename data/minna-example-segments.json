@@ -894,5 +894,33 @@
  "29:4:6": {
   "jp": "subject:だれかが|object:電気を|action:つけました。|subject:電気が|action:つきました。",
   "id": "subject:Seseorang|action: menyalakan|object: lampu.|subject: Lampunya|action: menyala."
+ },
+ "20:4:0": {
+  "jp": "-:A：|time:週末、|question:何をする？|-:B：|relation:友達と|object:映画|action:を見る。",
+  "id": "-:A: |time:Akhir pekan|question: mau melakukan apa?|-: B: |action:Menonton|object: film|relation: bersama teman."
+ },
+ "20:4:1": {
+  "jp": "-:A：|time:明日、|destination:学校へ|action:行く？|-:B：|question:ううん、|action:行かない。",
+  "id": "-:A: |time:Besok|action: pergi|destination: ke sekolah?|-: B: |question:Tidak,|action: tidak pergi."
+ },
+ "20:4:2": {
+  "jp": "-:A：|topic:この店、|predicate:静か？|-:B：|question:うん、|modifier:とても|predicate:静かだよ。",
+  "id": "-:A: |topic:Toko ini|predicate: tenang?|-: B: |question:Ya,|modifier: sangat|predicate: tenang."
+ },
+ "20:4:3": {
+  "jp": "-:A：|time:昨日は|predicate:休みだった？|-:B：|question:ううん、|predicate:仕事だった。",
+  "id": "-:A: |time:Kemarin|predicate: libur?|-: B: |question:Tidak,|time: kemarin|predicate: bekerja."
+ },
+ "20:4:4": {
+  "jp": "-:A：|time:週末、|question:何をする？|-:B：|location:家で|object:本を|action:読む。",
+  "id": "-:A: |time:Akhir pekan|question: mau melakukan apa?|-: B: |action:Membaca|object: buku|location: di rumah."
+ },
+ "20:4:5": {
+  "jp": "-:A：|topic:この映画、|predicate:おもしろい？|-:B：|question:うん、|predicate:おもしろいよ。",
+  "id": "-:A: |topic:Film ini|predicate: menarik?|-: B: |question:Ya,|predicate: menarik."
+ },
+ "20:4:6": {
+  "jp": "-:A：|time:きのう、|question:どこへ|action:行った？|-:B：|relation:友達と|destination:デパートへ|action:行った。",
+  "id": "-:A: |time:Kemarin|action: pergi|question: ke mana?|-: B: |action:Pergi|destination: ke department store|relation: bersama teman."
  }
 }
