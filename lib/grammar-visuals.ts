@@ -3035,6 +3035,266 @@ const formulaRow = (label: string, segments: GrammarColorSegment[]) => ({
   segments,
 });
 
+type MinnaHighlightTarget = {
+  text: string;
+  role: GrammarRole;
+  priority: number;
+};
+
+const MINNA_HIGHLIGHT_STOPWORDS = new Set([
+  "助数詞", "数量詞", "数量", "期間", "普通形", "普通体", "丁寧体", "文型", "形",
+  "文", "使役形", "使役受身形", "尊敬語", "謙譲語", "丁寧語", "受身", "可能形",
+  "辞書形", "意向形", "命令形", "条件形", "疑問詞", "取り立て", "対比",
+  "しえきけい", "しえきうけみけい", "そんけいご", "けんじょうご", "ていねいご",
+  "する", "来る", "行く", "いる", "ある", "です", "ます", "言葉", "意味", "方法",
+  "動詞", "名詞", "形容詞", "内容", "表現", "例", "場合", "こと", "もの",
+]);
+
+const MINNA_PARTICLES = new Set(["は", "が", "を", "に", "で", "と", "へ", "も", "の", "か"]);
+const MINNA_COUNTERS = new Set(["つ", "人", "枚", "台", "本", "冊", "匹", "回", "階", "歳", "円"]);
+
+const MINNA_INFLECTION_VARIANTS: Record<string, string[]> = {
+  "いただきます": ["いただきました", "いただきません", "いただく", "いただいた", "いただいて"],
+  "くださいます": ["くださいました", "くださる", "くださった", "くださって"],
+  "あげます": ["あげました", "あげる", "あげた", "あげて"],
+  "やります": ["やりました", "やる", "やった", "やって"],
+  "もらいます": ["もらいました", "もらう", "もらった", "もらって"],
+  "てしまいます": ["てしまいました", "てしまう", "てしまった", "てしまって"],
+  "しまいます": ["しまいました", "しまう", "しまった", "しまって"],
+  "すぎます": ["すぎました", "すぎる", "すぎた", "すぎて"],
+  "なります": ["なりました", "なる", "なった", "なって"],
+  "になります": ["になりました", "になる", "になった", "になって", "になっています"],
+  "そうです": ["そうでした"],
+  "ようです": ["ようでした"],
+  "みたいです": ["みたいでした", "みたい"],
+  "ください": ["くださいませんか", "くださいました", "くださいません"],
+  "ましょうか": ["ましょう"],
+  "ですか": ["でしたか"],
+  "います": ["いました", "いません", "いませんでした"],
+  "あります": ["ありました", "ありません", "ありませんでした"],
+  "られます": ["られました", "られる", "られた"],
+  "させる": ["させます", "させました", "させて", "させた"],
+  "させられる": ["させられます", "させられました", "させられた"],
+  "せられる": ["せられます", "せられました", "せられた"],
+  "される": ["されます", "されました", "された"],
+  "いたします": ["いたしました", "いたして", "いたす"],
+  "参ります": ["参りました"],
+  "申します": ["申しました"],
+  "伺います": ["伺いました"],
+  "拝見します": ["拝見しました"],
+  "ございます": ["ございました", "ございません"],
+  "でございます": ["でございました"],
+  "くなります": ["くなりました", "くなって"],
+  "になります": ["になりました", "になって"],
+};
+
+function getMinnaConfigSegments(config: MinnaAutoVisualConfig): GrammarColorSegment[] {
+  return [
+    ...(config.formulaSegments ?? []),
+    ...(config.formulaRows?.flatMap((row) => row.segments) ?? []),
+    ...(config.formulaChoice?.prefix ?? []),
+    ...(config.formulaChoice?.shared ?? []),
+    ...(config.formulaChoice?.alternatives.flat() ?? []),
+  ];
+}
+
+function getMinnaHighlightTargets(
+  pattern: string,
+  config: MinnaAutoVisualConfig,
+): MinnaHighlightTarget[] {
+  const targets = new Map<string, MinnaHighlightTarget>();
+  const add = (rawText: string, role: GrammarRole, priority: number, allowParticles = false) => {
+    const matches = rawText.match(/[ぁ-ゖァ-ヺー一-龯々]+/gu) ?? [];
+    for (const text of matches) {
+      if (MINNA_HIGHLIGHT_STOPWORDS.has(text)) continue;
+      if (text.length === 1 && !MINNA_COUNTERS.has(text) && !(allowParticles && MINNA_PARTICLES.has(text))) continue;
+      const existing = targets.get(text);
+      if (!existing || priority > existing.priority) targets.set(text, { text, role, priority });
+    }
+  };
+
+  // Judul pola biasanya memuat bentuk tata bahasa yang sedang diajarkan.
+  const title = pattern.split(/[—–]/, 1)[0] ?? pattern;
+  add(title, config.exampleRole, 100, false);
+
+  // Segmen rumus menentukan warna per bagian. Token yang sama di contoh memakai warna yang sama.
+  for (const segment of getMinnaConfigSegments(config)) {
+    if (!segment.role) continue;
+    add(segment.text, segment.role, 80, true);
+  }
+
+  const expanded = new Map<string, MinnaHighlightTarget>();
+  for (const target of targets.values()) {
+    const addVariant = (text: string, priority: number) => {
+      const existing = expanded.get(text);
+      if (!existing || priority > existing.priority) {
+        expanded.set(text, { text, role: target.role, priority });
+      }
+    };
+    addVariant(target.text, target.priority);
+    for (const variant of MINNA_INFLECTION_VARIANTS[target.text] ?? []) {
+      addVariant(variant, target.priority - 1);
+    }
+  }
+
+  return [...expanded.values()].sort(
+    (a, b) => b.priority - a.priority || b.text.length - a.text.length,
+  );
+}
+
+function normalizeHighlightText(value: string): string {
+  return value.replace(/\s+/gu, "").normalize("NFC");
+}
+
+function appendGrammarSegment(
+  segments: GrammarColorSegment[],
+  text: string,
+  role?: GrammarRole,
+): void {
+  if (!text) return;
+  const previous = segments[segments.length - 1];
+  if (previous && previous.role === role && !previous.split) {
+    previous.text += text;
+  } else {
+    segments.push(role ? { text, role } : { text });
+  }
+}
+
+function getVisibleHtmlPart(raw: string): string {
+  if (/^<ruby\b/i.test(raw)) {
+    const match = raw.match(/^<ruby\b[^>]*>([\s\S]*?)(?:<rt\b|<\/ruby>)/i);
+    return match?.[1] ?? raw.replace(/<[^>]+>/g, "");
+  }
+  if (/^<br\b/i.test(raw)) return "\u0000";
+  if (/^<[^>]+>$/.test(raw)) return "";
+  return raw;
+}
+
+/**
+ * Menyorot token tata bahasa di dalam teks/HTML tanpa merusak tag ruby dan format.
+ * Jika token terdapat di dalam ruby, seluruh unit ruby diberi warna agar tag tetap utuh.
+ */
+function highlightHtmlWithTargets(
+  raw: string,
+  targets: MinnaHighlightTarget[],
+  fallbackRole?: GrammarRole,
+): GrammarColorSegment[] {
+  if (!raw) return [];
+  const parts = raw.match(/<ruby\b[\s\S]*?<\/ruby>|<[^>]+>|[^<]+/giu) ?? [raw];
+  const visibleByPart = parts.map(getVisibleHtmlPart);
+  const normalized = "";
+  const charMap: { part: number; offset: number }[] = [];
+  let searchText = "";
+
+  visibleByPart.forEach((visible, partIndex) => {
+    if (visible === "\u0000") {
+      searchText += "\u0000";
+      charMap.push({ part: partIndex, offset: -1 });
+      return;
+    }
+    for (let offset = 0; offset < visible.length; offset++) {
+      const character = visible[offset];
+      if (/\s/u.test(character)) continue;
+      searchText += character;
+      charMap.push({ part: partIndex, offset });
+    }
+  });
+
+  const rolesByPart = new Map<number, Map<number, GrammarRole>>();
+  let matchedAny = false;
+  const occupied = new Set<number>();
+  const normalizedSearch = normalizeHighlightText(searchText);
+
+  for (const target of targets) {
+    const needle = normalizeHighlightText(target.text);
+    if (!needle) continue;
+    let position = 0;
+    while ((position = normalizedSearch.indexOf(needle, position)) !== -1) {
+      const indexes = Array.from({ length: needle.length }, (_, index) => position + index);
+      const valid = indexes.every((index) => {
+        const mapped = charMap[index];
+        return mapped && mapped.offset >= 0 && !occupied.has(index);
+      });
+      if (valid) {
+        matchedAny = true;
+        for (const index of indexes) {
+          occupied.add(index);
+          const mapped = charMap[index];
+          const partRoles = rolesByPart.get(mapped.part) ?? new Map<number, GrammarRole>();
+          partRoles.set(mapped.offset, target.role);
+          rolesByPart.set(mapped.part, partRoles);
+        }
+      }
+      position += needle.length;
+    }
+  }
+
+  if (!matchedAny) return fallbackRole ? [{ text: raw, role: fallbackRole }] : [{ text: raw }];
+
+  const result: GrammarColorSegment[] = [];
+  parts.forEach((part, partIndex) => {
+    if (/^<ruby\b/i.test(part)) {
+      const roles = [...(rolesByPart.get(partIndex)?.values() ?? [])];
+      appendGrammarSegment(result, part, roles[0]);
+      return;
+    }
+    if (/^<br\b/i.test(part)) {
+      appendGrammarSegment(result, part);
+      return;
+    }
+    if (/^<[^>]+>$/.test(part)) {
+      // Keep formatting tags attached to the previous run where possible.
+      const previousRole = result[result.length - 1]?.role;
+      appendGrammarSegment(result, part, previousRole);
+      return;
+    }
+
+    const roleMap = rolesByPart.get(partIndex);
+    let run = "";
+    let runRole: GrammarRole | undefined;
+    const flush = () => {
+      appendGrammarSegment(result, run, runRole);
+      run = "";
+    };
+    for (let offset = 0; offset < part.length; offset++) {
+      const role = roleMap?.get(offset);
+      if (run && role !== runRole) flush();
+      runRole = role;
+      run += part[offset];
+    }
+    flush();
+  });
+
+  return result.length ? result : fallbackRole ? [{ text: raw, role: fallbackRole }] : [{ text: raw }];
+}
+
+const INDONESIAN_MEANING_STOPWORDS = new Set([
+  "atau", "dan", "dari", "yang", "dengan", "oleh", "pada", "dalam", "sebagai", "hal",
+  "sesuatu", "orang", "benda", "kata", "kerja", "sifat", "suatu", "untuk", "melakukan",
+  "menyatakan", "menjelaskan", "menggunakan", "menerangkan", "menyebutkan", "menanyakan",
+  "berbagai", "tertentu", "terhadap", "secara", "lebih", "bentuk", "pola", "ungkapan",
+  "kegiatan", "keadaan", "peristiwa", "seseorang", "salah", "satu", "sampai", "serta",
+  "antara", "adalah", "menjadi", "berupa", "maupun", "bisa", "dapat", "misalnya",
+]);
+
+function getIndonesianMeaningTargets(pattern: string, role: GrammarRole): MinnaHighlightTarget[] {
+  const divider = pattern.lastIndexOf("—");
+  if (divider < 0) return [];
+  const meaning = pattern.slice(divider + 1);
+  const words = meaning.match(/[A-Za-zÀ-ÿ]+(?:[ -][A-Za-zÀ-ÿ]+)?/gu) ?? [];
+  const unique = [...new Set(words.map((word) => word.trim()).filter(Boolean))];
+  const priorityWords = new Set([
+    "menerima", "memberi", "memberikan", "memilih", "mengubah", "menyuruh", "mengizinkan",
+    "dipaksa", "terpaksa", "terlalu", "mudah", "sulit", "agar", "supaya", "demi", "katanya",
+    "sepertinya", "tampaknya", "padahal", "jika", "pantas", "seharusnya", "tidak mungkin",
+    "bukan berarti", "baru saja", "sedang", "untuk", "pernah", "belum pernah", "tanpa",
+  ]);
+  return unique
+    .filter((word) => !INDONESIAN_MEANING_STOPWORDS.has(word.toLowerCase()))
+    .map((word) => ({ text: word, role, priority: priorityWords.has(word.toLowerCase()) ? 100 : 50 }))
+    .sort((a, b) => b.priority - a.priority || b.text.length - a.text.length);
+}
+
 const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "11:0": {
     exampleRole: "quantity",
@@ -4556,13 +4816,15 @@ export function getMinnaGrammarVisual(
   const existing = MINNA_GRAMMAR_VISUALS[key];
   const config = MINNA_ADDITIONAL_VISUALS[key];
   const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
+  const targets = config ? getMinnaGrammarHighlightTargets(pattern, config) : [];
+  const meaningTargets = getIndonesianMeaningTargets(pattern, role);
   const visualExamples = examples.map((item) => {
-    // Preserve the source ruby tags; ColorSegments renders them inside the color span.
+    // Sorot penanda pola pada kalimat Jepang, bukan mewarnai seluruh kalimat dengan satu warna.
     const japanese = (item.kanji ?? "").trim();
     const translation = (item.id ?? item.translation ?? "").trim();
     return example(
-      japanese ? [s(japanese, role)] : [],
-      translation ? [s(translation, role)] : [],
+      japanese ? highlightHtmlWithTargets(japanese, targets, role) : [],
+      translation ? highlightHtmlWithTargets(translation, meaningTargets, role) : [],
     );
   });
 
@@ -4584,14 +4846,17 @@ export function getMinnaGrammarVisual(
   if (!config && visualExamples.length === 0 && !formula.trim()) return undefined;
 
   const visualConfig: GrammarPatternVisual = {};
-  if (config?.formulaSegments) visualConfig.formulaSegments = config.formulaSegments;
-  if (config?.formulaRows) visualConfig.formulaRows = config.formulaRows;
-  if (config?.formulaChoice) visualConfig.formulaChoice = config.formulaChoice;
-  if (config?.explanations) visualConfig.explanations = config.explanations;
-  if (!config && formula.trim()) {
-    // Fallback for future Minna chapters: keep the formula color-coded too.
+  if (config && formula.trim()) {
+    // Keep the complete teaching formula from the chapter data. The mapping supplies
+    // semantic colors, while the source formula supplies the actual explanation.
+    visualConfig.formulaSegments = highlightHtmlWithTargets(formula, targets);
+    visualConfig.formulaAlign = "start";
+  } else if (config?.formulaSegments) {
+    visualConfig.formulaSegments = config.formulaSegments;
+  } else if (!config && formula.trim()) {
     visualConfig.formulaSegments = [s(formula, role)];
   }
+  if (config?.explanations) visualConfig.explanations = config.explanations;
   return {
     ...visualConfig,
     examples: visualExamples,
