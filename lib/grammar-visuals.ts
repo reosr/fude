@@ -3748,6 +3748,41 @@ const MINNA_VERB_SUFFIX_TABLE = formulaTable(
   "Hasil gabungan ～やすい／～にくい berubah seperti KS-い: 読みやすい → 読みやすくない／読みやすかった.",
 );
 
+const MINNA_EASY_DIFFICULT_TABLE = formulaTable(
+  "Tabel membentuk ～やすい dan ～にくい",
+  ["Langkah", "Cara mengubah", "Contoh"],
+  [
+    ["Ambil bentuk ます", "Gunakan kata kerja bentuk sopan.", "読みます"],
+    ["Hilangkan ます", "Sisakan pangkal bentuk ます.", "読みます → 読み"],
+    ["Mudah dilakukan", "Pangkal + やすい.", "読み + やすい → 読みやすい"],
+    ["Sulit dilakukan", "Pangkal + にくい.", "読み + にくい → 読みにくい"],
+  ],
+  "Hasil gabungan menjadi kata sifat KS-い. Contohnya: 読みやすい → 読みやすくない／読みやすかった.",
+);
+
+const MINNA_HONORIFIC_REQUEST_TABLE = formulaTable(
+  "Tabel membentuk permintaan hormat お／ご～ください",
+  ["Jenis kata", "Langkah membentuk", "Contoh"],
+  [
+    ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu ください.", "待ちます → 待ち → お待ちください\n読みます → 読み → お読みください"],
+    ["Kata benda verbal", "Gunakan ご + kata benda verbal + ください untuk ungkapan yang lazim.", "確認します → ご確認ください\n記入します → ご記入ください"],
+    ["Bentuk khusus", "Gunakan ungkapan hormat yang sudah tetap.", "見る → ご覧ください\n行く／来る／いる → いらっしゃいませ／いらっしゃいます"],
+  ],
+  "Pola ini digunakan untuk meminta atau mempersilakan lawan bicara melakukan sesuatu. Jangan digunakan untuk tindakan diri sendiri.",
+);
+
+const MINNA_CAUSATIVE_REQUEST_TABLE = formulaTable(
+  "Cara menyusun permintaan izin dengan bentuk kausatif",
+  ["Langkah", "Proses", "Hasil"],
+  [
+    ["1. Ubah ke bentuk kausatif", "休みます → hilangkan ます, lalu bentuk kausatif kelompok II", "休ませます"],
+    ["2. Ubah bentuk kausatif ke bentuk て", "休ませます → hilangkan ます + て", "休ませて"],
+    ["3. Tambahkan ungkapan permintaan", "休ませて + いただけませんか／ください", "休ませていただけませんか\n休ませてください"],
+    ["Contoh dalam kalimat", "明日 + 休ませて + いただけませんか", "明日休ませていただけませんか。"],
+  ],
+  "Urutannya harus dua tahap: bentuk kausatif dahulu, baru bentuk て. Setelah itu tambahkan いただけませんか (lebih halus) atau ください (lebih langsung).",
+);
+
 const MINNA_ADJECTIVE_CHANGE_TABLE = formulaTable(
   "Tabel membentuk ～く／～にします untuk mengubah keadaan",
   ["Jenis kata", "Langkah perubahan", "Contoh"],
