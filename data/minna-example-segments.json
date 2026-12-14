@@ -750,5 +750,149 @@
  "35:4:6": {
   "jp": "topic:この町は|reason:便利であれば|relation:あるほど、|subject:人気が|predicate:高くなります。",
   "id": "relation:Semakin|reason: praktis|topic: kota ini,|relation: semakin|predicate: tinggi|subject: popularitasnya."
+ },
+ "29:0:0": {
+  "jp": "subject:窓が|action:開いて|predicate:います。",
+  "id": "subject:Jendelanya|predicate: terbuka."
+ },
+ "29:0:1": {
+  "jp": "subject:ドアが|action:閉まって|predicate:います。",
+  "id": "subject:Pintunya|predicate: tertutup."
+ },
+ "29:0:2": {
+  "jp": "subject:電気が|action:消えて|predicate:います。",
+  "id": "subject:Lampunya|predicate: padam."
+ },
+ "29:0:3": {
+  "jp": "topic:このいすは|action:壊れて|predicate:います。",
+  "id": "topic:Kursi ini|predicate: rusak."
+ },
+ "29:0:4": {
+  "jp": "location:壁に|modifier:大きい|subject:絵が|action:掛かって|predicate:います。",
+  "id": "subject:Sebuah lukisan besar|predicate: tergantung|location: di dinding."
+ },
+ "29:0:5": {
+  "jp": "location:道に|subject:車が|action:止まって|predicate:います。",
+  "id": "subject:Sebuah mobil|predicate: sedang berhenti|location: di jalan."
+ },
+ "29:0:6": {
+  "jp": "topic:田中さんは|time:もう|action:結婚して|predicate:います。",
+  "id": "topic:Tanaka|time: sudah|predicate: menikah."
+ },
+ "29:1:0": {
+  "jp": "topic:窓は|action:開いて|predicate:います。",
+  "id": "topic:Kalau jendelanya,|time: sekarang|predicate: terbuka."
+ },
+ "29:1:1": {
+  "jp": "topic:この時計は|action:壊れて|predicate:います。",
+  "id": "topic:Jam ini|predicate: dalam keadaan rusak."
+ },
+ "29:1:2": {
+  "jp": "topic:ドアは|action:閉まって|predicate:います|relation:が、|topic:窓は|action:開いて|predicate:います。",
+  "id": "topic:Pintunya|predicate: tertutup,|relation: tetapi|topic: jendelanya|predicate: terbuka."
+ },
+ "29:1:3": {
+  "jp": "topic:電気は|action:消えて|predicate:います。|topic:テレビは|action:ついて|predicate:います。",
+  "id": "topic:Lampunya|predicate: mati.|topic: Televisinya|predicate: menyala."
+ },
+ "29:1:4": {
+  "jp": "topic:この店は|action:閉まって|predicate:います|relation:が、|topic:隣の店は|action:開いて|predicate:います。",
+  "id": "topic:Toko ini|predicate: tutup,|relation: tetapi|topic: toko sebelah|predicate: buka."
+ },
+ "29:1:5": {
+  "jp": "topic:電車は|action:止まって|predicate:います。|topic:バスは|action:動いて|predicate:います。",
+  "id": "topic:Kereta|predicate: sedang berhenti.|topic: Bus|predicate: sedang berjalan."
+ },
+ "29:1:6": {
+  "jp": "topic:このドアは|action:閉まって|predicate:います。|topic:あの窓は|action:開いて|predicate:います。",
+  "id": "topic:Pintu ini|predicate: tertutup.|topic: Jendela itu|predicate: terbuka."
+ },
+ "29:2:0": {
+  "jp": "object:宿題を|modifier:全部|action:して|predicate:しまいました。",
+  "id": "subject:Saya|time: sudah|action: menyelesaikan|object: seluruh PR."
+ },
+ "29:2:1": {
+  "jp": "topic:この本は|time:今日|action:読んで|predicate:しまいます。",
+  "id": "subject:Saya|time: akan|action: menuntaskan membaca|object: buku ini|time: hari ini."
+ },
+ "29:2:2": {
+  "jp": "object:ご飯を|modifier:全部|action:食べて|predicate:しまいました。",
+  "id": "subject:Saya|time: sudah|action: menghabiskan|object: seluruh makanan."
+ },
+ "29:2:3": {
+  "jp": "object:レポートを|time:今晩|action:書いて|predicate:しまいます。",
+  "id": "subject:Saya|time: akan|action: menyelesaikan menulis|object: laporan|time: malam ini."
+ },
+ "29:2:4": {
+  "jp": "object:仕事を|time:早く|action:終わらせて|predicate:しまいました。",
+  "id": "subject:Saya|time: sudah|action: menyelesaikan|object: pekerjaan|time: lebih awal."
+ },
+ "29:2:5": {
+  "jp": "object:レポートを|time:今日中に|action:書いて|predicate:しまいます。",
+  "id": "subject:Saya|time: akan|action: menyelesaikan|object: laporan|time: hari ini."
+ },
+ "29:2:6": {
+  "jp": "object:部屋を|modifier:きれいに|action:掃除して|predicate:しまいました。",
+  "id": "subject:Saya|time: sudah|action: menyelesaikan bersih-bersih|object: kamar."
+ },
+ "29:3:0": {
+  "jp": "object:財布を|action:忘れて|reason:しまいました。",
+  "id": "subject:Saya|action: lupa membawa|object: dompet."
+ },
+ "29:3:1": {
+  "jp": "modifier:大切な|object:メールを|action:消して|reason:しまいました。",
+  "id": "subject:Saya|reason: tidak sengaja|action: menghapus|object: email penting."
+ },
+ "29:3:2": {
+  "jp": "location:電車に|object:傘を|action:忘れて|reason:しまいました。",
+  "id": "subject:Saya|action: tertinggal|object: payung|location: di kereta."
+ },
+ "29:3:3": {
+  "jp": "time:約束の時間に|action:遅れて|reason:しまいました。",
+  "id": "reason:Sayangnya|subject: saya|action: terlambat|time: dari waktu janji."
+ },
+ "29:3:4": {
+  "jp": "object:ケーキを|action:落として|reason:しまいました。",
+  "id": "subject:Saya|reason: tidak sengaja|action: menjatuhkan|object: kue."
+ },
+ "29:3:5": {
+  "jp": "object:鍵を|action:なくしちゃった。",
+  "id": "subject:Aku|action: kehilangan|object: kunci."
+ },
+ "29:3:6": {
+  "jp": "object:ケーキを|modifier:全部|action:食べちゃった。",
+  "id": "subject:Aku|reason: terlanjur|action: menghabiskan|object: seluruh kue."
+ },
+ "29:3:7": {
+  "jp": "object:ジュースを|modifier:全部|action:飲んじゃった。",
+  "id": "subject:Aku|reason: terlanjur|action: menghabiskan|object: semua jus."
+ },
+ "29:4:0": {
+  "jp": "subject:わたしが|object:ドアを|action:開けました。|subject:ドアが|action:開きました。",
+  "id": "subject:Saya|action: membuka|object: pintu.|subject: Pintunya|action: terbuka."
+ },
+ "29:4:1": {
+  "jp": "subject:母が|object:電気を|action:消しました。|subject:電気が|action:消えました。",
+  "id": "subject:Ibu|action: mematikan|object: lampu.|subject: Lampunya|action: padam."
+ },
+ "29:4:2": {
+  "jp": "subject:子供が|object:コップを|action:壊しました。|subject:コップが|action:壊れました。",
+  "id": "subject:Anak itu|action: merusak|object: gelas.|subject: Gelasnya|predicate: rusak."
+ },
+ "29:4:3": {
+  "jp": "reason:風で|subject:ドアが|action:開きました。",
+  "id": "subject:Pintu|action: terbuka|reason: karena angin."
+ },
+ "29:4:4": {
+  "jp": "subject:誰かが|object:窓を|action:閉めました。|subject:窓が|action:閉まりました。",
+  "id": "subject:Seseorang|action: menutup|object: jendela.|subject: Jendelanya|action: tertutup."
+ },
+ "29:4:5": {
+  "jp": "subject:母が|object:ドアを|action:閉めました。|subject:ドアが|action:閉まりました。",
+  "id": "subject:Ibu|action: menutup|object: pintu.|subject: Pintunya|action: tertutup."
+ },
+ "29:4:6": {
+  "jp": "subject:だれかが|object:電気を|action:つけました。|subject:電気が|action:つきました。",
+  "id": "subject:Seseorang|action: menyalakan|object: lampu.|subject: Lampunya|action: menyala."
  }
 }
