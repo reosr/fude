@@ -3227,6 +3227,7 @@ export function getMinnaGrammarVisual(
   patternIndex: number,
   examples: MinnaVisualExampleSource[] = [],
   pattern = "",
+  formula = "",
 ): GrammarPatternVisual | undefined {
   const key = `${bab}:${patternIndex}`;
   const existing = MINNA_GRAMMAR_VISUALS[key];
@@ -3257,13 +3258,17 @@ export function getMinnaGrammarVisual(
   }
 
   if (bab <= 10) return undefined;
-  if (!config && visualExamples.length === 0) return undefined;
+  if (!config && visualExamples.length === 0 && !formula.trim()) return undefined;
 
   const visualConfig: GrammarPatternVisual = {};
   if (config?.formulaSegments) visualConfig.formulaSegments = config.formulaSegments;
   if (config?.formulaRows) visualConfig.formulaRows = config.formulaRows;
   if (config?.formulaChoice) visualConfig.formulaChoice = config.formulaChoice;
   if (config?.explanations) visualConfig.explanations = config.explanations;
+  if (!config && formula.trim()) {
+    // Fallback for future Minna chapters: keep the formula color-coded too.
+    visualConfig.formulaSegments = [s(formula, role)];
+  }
   return {
     ...visualConfig,
     examples: visualExamples,
