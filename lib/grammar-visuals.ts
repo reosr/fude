@@ -3403,27 +3403,79 @@ function stripFormulaHtml(value: string): string {
     .trim();
 }
 
-function normalizeMinnaFormulaNotation(value: string): string {
+function normalizeMinnaFormulaLabel(value: string): string {
   return value
-    // Bentuk khusus ditangani sebelum penggantian V/N umum.
     .replace(/\bV\s*ます-stem\b/giu, "KKp")
-    .replace(/\bN\s+verbal\b/giu, "KB turunan kata kerja")
-    .replace(/\bV\s*受身/gu, "KK bentuk pasif")
-    .replace(/\bV\s*kausatif\b/giu, "KK bentuk kausatif")
     .replace(/\bV([1-3])\b/gu, "KK$1")
     .replace(/\bN([1-3])\b/gu, "KB$1")
-    .replace(/\bV(ます|て|た|ない)/gu, "KK bentuk $1")
     .replace(/\bV\b/gu, "KK")
     .replace(/\bN\b/gu, "KB")
     .replace(/\ba-row\b/giu, "baris あ");
 }
+
+/**
+ * Ubah uraian bebas pada mapping menjadi notasi rumus yang konsisten:
+ * variabel/slot ditulis sebagai KB, KK, KKp, atau keterangan dalam [kurung].
+ * Partikel dan bentuk tata bahasa Jepang tetap ditulis eksplisit.
+ */
+function normalizeMinnaFormulaNotation(value: string): string {
+  return value
+    // Slot yang memiliki fungsi khusus ditangani lebih dahulu.
+    .replace(/\b(?:orang\/topik|subjek\/topik|topik\/subjek|topik\/orang)\s*\+\s*は/giu, "[KB1 (topik)] + は")
+    .replace(/\bbenda\/orang\s*\+\s*が/giu, "[KB (benda/orang)] + が")
+    .replace(/\bobjek\s*\+\s*を/giu, "[KB (objek)] + を")
+    .replace(/\btempat\s*\+\s*に/giu, "[KB (tempat)] + に")
+    .replace(/\btitik awal\s*\+\s*から/giu, "[KB1 (titik awal)] + から")
+    .replace(/\btitik akhir\s*\+\s*まで/giu, "[KB2 (titik akhir)] + まで")
+    .replace(/\bkendaraan(?:\/alat)?\s*\+\s*で/giu, "[KB (kendaraan/alat)] + で")
+    .replace(/\bperiode waktu\s*\+\s*に/giu, "[keterangan waktu] + に")
+    .replace(/\bjumlah\s*\+\s*の\s*\+\s*kata benda/giu, "[jumlah] + の + [KB]")
+    .replace(/\bkata benda kegiatan\s*\+\s*に/giu, "[KB (kegiatan)] + に")
+    // Istilah pembentukan kata kerja.
+    .replace(/\bpangkal\s+Vます\b/giu, "KKp")
+    .replace(/\bV\s*ます-stem\b/giu, "KKp")
+    .replace(/\bV([1-3])\s+bentuk\s+(kamus|ます|て|た|ない)/giu, "[KK$1 bentuk $2]")
+    .replace(/\bV\s+bentuk\s+(kamus|ます|て|た|ない)/giu, "[KK bentuk $1]")
+    .replace(/\bV\s*受身\b/gu, "[KK bentuk pasif]")
+    .replace(/\bV\s*kausatif\b/giu, "[KK bentuk kausatif]")
+    .replace(/\bV([1-3])\b/gu, "KK$1")
+    .replace(/\bN([1-3])\b/gu, "KB$1")
+    .replace(/\bV(ます|て|た|ない)/gu, "[KK bentuk $1]")
+    .replace(/\bV\b/gu, "[KK]")
+    .replace(/\bN\b/gu, "[KB]")
+    .replace(/\bN\s+verbal\b/giu, "[KB turunan dari KK]")
+    .replace(/\bkata kerja bentuk (kamus|ます|て|た|ない)\b/giu, "[KK bentuk $1]")
+    .replace(/\bbentuk kamus\b/giu, "[KK bentuk kamus]")
+    .replace(/\bbentuk potensial\b/giu, "[KK bentuk potensial]")
+    // Slot umum untuk unsur kalimat.
+    .replace(/\bkata benda\b/giu, "[KB]")
+    .replace(/\bkata kerja\b/giu, "[KK]")
+    .replace(/\bkata tanya\b/giu, "[KT]")
+    .replace(/\bperiode waktu\b/giu, "[keterangan waktu]")
+    .replace(/\blama waktu\b/giu, "[durasi]")
+    .replace(/\bbenda\/orang\b/giu, "[KB (benda/orang)]")
+    .replace(/\bobjek\b/giu, "[KB (objek)]")
+    .replace(/\btempat\b/giu, "[KB (tempat)]")
+    .replace(/\btitik awal\b/giu, "[KB1 (titik awal)]")
+    .replace(/\btitik akhir\b/giu, "[KB2 (titik akhir)]")
+    .replace(/\bpelaku\b/giu, "[KB (pelaku)]")
+    .replace(/\bpenerima\b/giu, "[KB (penerima)]")
+    .replace(/\bpemberi\b/giu, "[KB (pemberi)]")
+    .replace(/\borang\b/giu, "[KB (orang)]")
+    .replace(/\bsubjek\b/giu, "[KB (subjek)]")
+    .replace(/\btopik\b/giu, "[KB1 (topik)]")
+    .replace(/\bangka\b/giu, "[angka]")
+    .replace(/\bjumlah\b/giu, "[jumlah]")
+    .replace(/\bkelompok\b/giu, "[kelompok]")
+    .replace(/\ba-row\b/giu, "baris あ");
+}
+
 function normalizeMinnaFormulaSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   return segments.map((segment) => ({
     ...segment,
     text: normalizeMinnaFormulaNotation(segment.text),
   }));
 }
-
 function makeMinnaFormulaRows(
   formula: string,
   targets: MinnaHighlightTarget[],
@@ -5046,7 +5098,7 @@ export function getMinnaGrammarVisual(
   if (config?.formulaRows?.length) {
     visualConfig.formulaRows = config.formulaRows.map((row) => ({
       ...row,
-      label: normalizeMinnaFormulaNotation(row.label),
+      label: normalizeMinnaFormulaLabel(row.label),
       segments: normalizeMinnaFormulaSegments(row.segments),
     }));
   } else if (config?.formulaChoice) {
@@ -5062,7 +5114,7 @@ export function getMinnaGrammarVisual(
     // Fallback juga memakai notasi Indonesia agar konsisten dengan rumus manual.
     visualConfig.formulaRows = makeMinnaFormulaRows(formula, targets, role).map((row) => ({
       ...row,
-      label: normalizeMinnaFormulaNotation(row.label),
+      label: normalizeMinnaFormulaLabel(row.label),
       segments: normalizeMinnaFormulaSegments(row.segments),
     }));
   }
