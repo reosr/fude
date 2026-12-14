@@ -3905,7 +3905,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kata benda", [s("N → でも", "subject")]),
       formulaRow("Bentuk negatif", [s("くなくても／じゃなくても", "relation")]),
     ],
-
+  },
   "26:0": {
     exampleRole: "predicate",
     formulaRows: [
