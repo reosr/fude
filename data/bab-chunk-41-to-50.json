@@ -2319,7 +2319,7 @@
             "paragraphs": [
               "Vたところです biasanya terasa sangat dekat dengan waktu sekarang, seolah tindakan baru saja selesai. Vたばかりです lebih subjektif; pembicara merasa peristiwa itu masih baru."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Menerangkan kata benda",
@@ -2440,8 +2440,8 @@
             "id": "Tidak mungkin orang itu adalah guru."
           },
           {
-            "kanji": "こんなに <ruby>忙<rt>いそが</rt></ruby>しいのに、<ruby>休<rt>やす</rt></ruby>めない はずが ありません。",
-            "id": "Tidak mungkin sesibuk ini tetapi tidak bisa beristirahat."
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>毎日<rt>まいにち</rt></ruby> この <ruby>道<rt>みち</rt></ruby>を <ruby>通<rt>とお</rt></ruby>っていますから、<ruby>道<rt>みち</rt></ruby>を <ruby>知<rt>し</rt></ruby>らない はずが ありません。",
+            "id": "Dia melewati jalan ini setiap hari, jadi tidak mungkin dia tidak mengenal jalan ini."
           }
         ],
         "teachingSections": [
@@ -2710,7 +2710,7 @@
             "paragraphs": [
               "Sumber kabar dapat disebutkan dengan ～によると atau ～の話では. Ungkapan ini membantu menjelaskan dari mana informasi diperoleh."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Bedakan dari そうです Bab 43",
@@ -2771,7 +2771,7 @@
             "paragraphs": [
               "普通形 + ようです digunakan ketika pembicara menyimpulkan sesuatu berdasarkan tanda, bukti, atau keadaan yang diamati. Maknanya “sepertinya” atau “tampaknya”, dengan dasar yang dapat dijelaskan."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara menyambungkan jenis kata",
@@ -2840,7 +2840,7 @@
             "paragraphs": [
               "Nがします digunakan untuk menyampaikan sesuatu yang tertangkap oleh pancaindra. Maknanya dapat berupa “terdengar suara ...”, “tercium bau ...”, “terasa rasa ...”, atau “ada sensasi ...”."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Kata benda yang sering dipakai",
@@ -2908,7 +2908,7 @@
             "paragraphs": [
               "らしいです dapat menyampaikan dugaan atau kabar berdasarkan informasi yang didengar/dikumpulkan. Dalam contoh pengayaan ini, maknanya dapat berupa “katanya ...” atau “sepertinya ...”."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara menyambungkan",
@@ -2976,7 +2976,7 @@
             "paragraphs": [
               "みたいです digunakan dalam percakapan untuk menyatakan kemiripan atau dugaan. Maknanya bergantung pada konteks: “seperti ...” atau “sepertinya ...”. Bentuk ini terasa lebih kasual daripada ようです."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara menyambungkan",
@@ -3158,7 +3158,7 @@
             "paragraphs": [
               "使役形 (bentuk kausatif) digunakan ketika seseorang membuat orang lain melakukan sesuatu. Maknanya dapat berupa “menyuruh”, “membiarkan”, atau “mengizinkan”, tergantung hubungan sosial dan konteks."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Membentuk tiga kelompok kata kerja",
@@ -3226,7 +3226,7 @@
             "paragraphs": [
               "V kausatif + ていただけませんか digunakan untuk meminta izin dengan sangat sopan: “Bisakah Anda mengizinkan saya ...?”. V kausatif + てください meminta izin secara lebih langsung."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara menyusun permintaan",
@@ -3294,7 +3294,7 @@
             "paragraphs": [
               "使役受身形 menyatakan bahwa seseorang dipaksa atau terpaksa melakukan suatu tindakan oleh pihak lain. Bentuk ini menggabungkan makna kausatif dan pasif."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara membentuk",
@@ -3456,7 +3456,7 @@
             "paragraphs": [
               "Tidak semua kata kerja harus dibentuk dengan cara yang sama. Ada kata kerja yang dapat memakai bentuk pasif hormat atau お／ご～になります, tetapi kata kerja tertentu lebih alami memakai bentuk khusus yang sudah tetap."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Jangan meninggikan tindakan sendiri",
@@ -3513,7 +3513,7 @@
             "paragraphs": [
               "Bentuk Vれる／られる selain berfungsi sebagai pasif juga dapat digunakan sebagai bentuk hormat. Dalam pemakaian ini, subjeknya adalah orang yang dihormati dan kata kerja menyatakan tindakan orang tersebut."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Membentuk tiap kelompok",
@@ -3582,7 +3582,7 @@
             "paragraphs": [
               "お／ご + pangkal ます + になります digunakan untuk meninggikan tindakan orang yang dihormati. Bentuk ini sering digunakan dalam bahasa layanan dan situasi profesional."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara membentuk",
@@ -3650,7 +3650,7 @@
             "paragraphs": [
               "Beberapa kata kerja memiliki bentuk sonkeigo khusus yang harus dihafal. Bentuk ini meninggikan tindakan orang yang dihormati, dan tidak dibuat dengan sekadar menambahkan お atau ご."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Daftar bentuk yang sering digunakan",
@@ -3717,7 +3717,7 @@
             "paragraphs": [
               "お／ご + pangkal ます + ください digunakan untuk mengundang atau meminta lawan bicara melakukan sesuatu dengan sopan. Maknanya “silakan ...”."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara membentuk kata kerja dan kata benda verbal",
@@ -3860,7 +3860,7 @@
             "paragraphs": [
               "謙譲語 (kenjougo) digunakan ketika pembicara merendahkan tindakan diri sendiri atau kelompoknya untuk menunjukkan rasa hormat kepada lawan bicara atau pihak yang terkait."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara umum membentuk",
@@ -3929,7 +3929,7 @@
             "paragraphs": [
               "Pola ini digunakan ketika pembicara melakukan tindakan bagi pihak yang dihormati atau melakukan tindakan yang berkaitan dengan layanan kepada orang tersebut. Bentuknya menunjukkan kerendahan hati pembicara."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara membentuk",
@@ -4006,7 +4006,7 @@
             "paragraphs": [
               "Beberapa kata kerja memiliki bentuk kenjougo khusus yang menggantikan kata kerja biasa. Bentuk ini digunakan untuk tindakan pembicara atau kelompoknya ketika berhubungan dengan orang yang dihormati."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Daftar bentuk penting",
@@ -4080,7 +4080,7 @@
             "paragraphs": [
               "ございます adalah bentuk sangat sopan dari あります, sedangkan でございます adalah bentuk sangat sopan dari です. Keduanya termasuk 丁寧語 (teineigo), yaitu bahasa yang membuat ujaran terdengar sopan."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara memakai",
@@ -4149,7 +4149,7 @@
             "paragraphs": [
               "お／ご + pangkal kata kerja + いたします digunakan untuk menyampaikan tindakan pembicara dengan tingkat kerendahan hati dan formalitas yang tinggi. Bentuk ini sering dipakai dalam layanan pelanggan dan komunikasi bisnis."
             ],
-            "points": ""
+            "points": []
           },
           {
             "heading": "Cara membentuk",
