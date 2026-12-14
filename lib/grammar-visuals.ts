@@ -3238,7 +3238,52 @@ function highlightHtmlWithTargets(
     if (!needle) continue;
     let position = 0;
     while ((position = normalizedSearch.indexOf(needle, position)) !== -1) {
-      const indexes = Array.from({ length: needle.length }, (_, index) => position + index);
+      // ています／ていました／ていませんは、直前の動詞と一続きの形として着色する。
+      const teIruTarget =
+        /^(?:て|で)?い(?:ます|ました|ません|ませんでした|る|た|ない|なかった)$/u.test(target.text);
+      let matchStart = position;
+
+      if (teIruTarget) {
+        const teIndex =
+          normalizedSearch[position] === "て" || normalizedSearch[position] === "で"
+            ? position
+            : position > 0 &&
+                (normalizedSearch[position - 1] === "て" || normalizedSearch[position - 1] === "で")
+              ? position - 1
+              : -1;
+
+        if (teIndex >= 0) {
+          matchStart = teIndex;
+          while (matchStart > 0) {
+            const previousIndex = matchStart - 1;
+            const previousCharacter = normalizedSearch[previousIndex];
+            if (/[、。！？,.!?;:はがをにへともでの]/u.test(previousCharacter)) break;
+
+            const previous = charMap[previousIndex];
+            const current = charMap[matchStart];
+            if (previous && current) {
+              let hasWhitespace = false;
+              for (let partIndex = previous.part; partIndex <= current.part; partIndex++) {
+                const partText = visibleByPart[partIndex] ?? "";
+                const startOffset = partIndex === previous.part ? previous.offset + 1 : 0;
+                const endOffset = partIndex === current.part ? current.offset : partText.length;
+                if (/\s/u.test(partText.slice(startOffset, endOffset))) {
+                  hasWhitespace = true;
+                  break;
+                }
+              }
+              if (hasWhitespace) break;
+            }
+
+            matchStart = previousIndex;
+          }
+        }
+      }
+
+      const indexes = Array.from(
+        { length: position + needle.length - matchStart },
+        (_, index) => matchStart + index,
+      );
       const valid = indexes.every((index) => {
         const mapped = charMap[index];
         return mapped && mapped.offset >= 0 && !occupied.has(index);
@@ -4008,9 +4053,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "14:3": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Positif", [s("Vて", "action"), s(" + います", "predicate")]),
-      formulaRow("Pertanyaan", [s("Vて", "action"), s(" + いますか", "question")]),
-      formulaRow("Negatif", [s("Vて", "action"), s(" + いません", "predicate")]),
+      formulaRow("Positif", [s("Vて", "action"), s(" + います", "action")]),
+      formulaRow("Pertanyaan", [s("Vて", "action"), s(" + います", "action"), s("か", "question")]),
+      formulaRow("Negatif", [s("Vて", "action"), s(" + いません", "action")]),
     ],
   },
   "14:4": {
@@ -4034,8 +4079,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     formulaSegments: [s("Vて", "action"), s(" + は", "relation"), s(" いけません", "predicate")],
   },
   "15:2": {
-    exampleRole: "subject",
-    formulaSegments: [s("topik/subjek + は", "topic"), s("keterangan", "location"), s("Vて + います", "subject")],
+    exampleRole: "action",
+    formulaSegments: [s("topik/subjek + は", "topic"), s("keterangan", "location"), s("Vて + います", "action")],
   },
   "15:3": {
     exampleRole: "action",
@@ -4546,9 +4591,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "28:1": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Kebiasaan/pekerjaan", [s("V bentuk て", "action"), s(" + います", "predicate")]),
-      formulaRow("Negatif", [s("Vて + いません", "predicate")]),
-      formulaRow("Lampau", [s("Vて + いました／いませんでした", "predicate")]),
+      formulaRow("Kebiasaan/pekerjaan", [s("V bentuk て", "action"), s(" + います", "action")]),
+      formulaRow("Negatif", [s("Vて + いません", "action")]),
+      formulaRow("Lampau", [s("Vて + いました／いませんでした", "action")]),
     ],
   },
   "28:2": {
@@ -4568,23 +4613,23 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     ],
   },
   "29:0": {
-    exampleRole: "predicate",
+    exampleRole: "action",
     formulaRows: [
       formulaRow("Rumus inti", [
         s("KB + が", "subject"),
         s(" + KK bentuk て + ", "action"),
-        s("います", "predicate"),
+        s("います", "action"),
       ]),
     ],
     formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "29:1": {
-    exampleRole: "predicate",
+    exampleRole: "action",
     formulaRows: [
       formulaRow("Rumus inti", [
         s("KB + は", "topic"),
         s(" + KK bentuk て + ", "action"),
-        s("います", "predicate"),
+        s("います", "action"),
       ]),
     ],
   },
@@ -4691,7 +4736,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Rumus inti", [
         s("まだ + ", "time"),
         s("KK bentuk て", "action"),
-        s(" + いません", "predicate"),
+        s(" + いません", "action"),
       ]),
     ],
     formulaTables: [MINNA_TE_FORM_TABLE],
