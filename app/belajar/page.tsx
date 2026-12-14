@@ -1127,7 +1127,7 @@ const playAudio = () => {
                       japanese: ex.kanji,
                       translation: ex.id ?? ex.translation ?? "",
                     }))}
-                    visual={getMinnaGrammarVisual(babData.bab, i, g.examples, g.displayPattern ?? g.pattern, g.formula)}
+                    visual={getMinnaGrammarVisual(babData.bab, i, g.examples, g.pattern, g.formula)}
                     teachingSections={g.teachingSections}
                     glossary={(babData.vocab ?? []).map((v) => ({ word: v.kanji, reading: v.kana, meaning: v.meaning }))}
                     dialogue={g.dialogue}
