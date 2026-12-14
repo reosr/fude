@@ -2762,6 +2762,10 @@
           {
             "kanji": "この <ruby>計画<rt>けいかく</rt></ruby>は <ruby>危険<rt>きけん</rt></ruby>な <ruby>感<rt>かん</rt></ruby>じが します。",
             "id": "Rencana ini terasa berbahaya."
+          },
+          {
+            "kanji": "<ruby>海<rt>うみ</rt></ruby>の <ruby>近<rt>ちか</rt></ruby>くで <ruby>潮<rt>しお</rt></ruby>の においが します。",
+            "id": "Tercium bau air laut di dekat pantai."
           }
         ]
       },
@@ -2786,6 +2790,18 @@
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>元気<rt>げんき</rt></ruby>らしいです。",
             "id": "Katanya Tanaka sehat."
+          },
+          {
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>雨<rt>あめ</rt></ruby>らしいです。",
+            "id": "Katanya besok akan hujan."
+          },
+          {
+            "kanji": "あの <ruby>店<rt>みせ</rt></ruby>は <ruby>今日<rt>きょう</rt></ruby> <ruby>休<rt>やす</rt></ruby>みらしいです。",
+            "id": "Katanya toko itu tutup hari ini."
+          },
+          {
+            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは まだ <ruby>学生<rt>がくせい</rt></ruby>らしいです。",
+            "id": "Sepertinya Tanaka masih seorang pelajar."
           }
         ]
       },
@@ -2818,6 +2834,10 @@
           {
             "kanji": "この <ruby>料理<rt>りょうり</rt></ruby>は おいしいみたいです。",
             "id": "Masakan ini sepertinya enak."
+          },
+          {
+            "kanji": "あの <ruby>雲<rt>くも</rt></ruby>は わたあめみたいです。",
+            "id": "Awan itu seperti gulali kapas."
           }
         ]
       }
@@ -2996,6 +3016,14 @@
           {
             "kanji": "<ruby>先<rt>さき</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>らせて ください。",
             "id": "Tolong izinkan saya pulang lebih dahulu."
+          },
+          {
+            "kanji": "すみませんが、<ruby>少<rt>すこ</rt></ruby>し <ruby>意見<rt>いけん</rt></ruby>を <ruby>言<rt>い</rt></ruby>わせて いただけませんか。",
+            "id": "Maaf, bisakah Anda mengizinkan saya menyampaikan pendapat sebentar?"
+          },
+          {
+            "kanji": "この <ruby>部分<rt>ぶぶん</rt></ruby>を <ruby>確認<rt>かくにん</rt></ruby>させて ください。",
+            "id": "Tolong izinkan saya memeriksa bagian ini."
           }
         ]
       },
@@ -3024,6 +3052,14 @@
           {
             "kanji": "わたしは <ruby>先生<rt>せんせい</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>の スピーチを させられました。",
             "id": "Saya dipaksa berpidato dalam bahasa Jepang oleh guru. (Kelompok III: する → させられる)"
+          },
+          {
+            "kanji": "わたしは <ruby>母<rt>はは</rt></ruby>に <ruby>毎日<rt>まいにち</rt></ruby> <ruby>部屋<rt>へや</rt></ruby>を <ruby>掃除<rt>そうじ</rt></ruby>させられました。",
+            "id": "Saya dipaksa ibu membersihkan kamar setiap hari."
+          },
+          {
+            "kanji": "<ruby>学生<rt>がくせい</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>に <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>何度<rt>なんど</rt></ruby>も <ruby>書<rt>か</rt></ruby>かされました。",
+            "id": "Murid dipaksa guru menulis kanji berkali-kali."
           }
         ]
       }
@@ -3206,6 +3242,14 @@
           {
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は こちらの <ruby>資料<rt>しりょう</rt></ruby>を お<ruby>使<rt>つか</rt></ruby>いになりますか。",
             "id": "Apakah guru akan menggunakan dokumen ini? (bentuk hormat)"
+          },
+          {
+            "kanji": "<ruby>お客様<rt>おきゃくさま</rt></ruby>は <ruby>何時<rt>なんじ</rt></ruby>ごろ お<ruby>帰<rt>かえ</rt></ruby>りになりますか。",
+            "id": "Kira-kira pukul berapa tamu akan pulang? (bentuk hormat)"
+          },
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は この <ruby>資料<rt>しりょう</rt></ruby>を お<ruby>読<rt>よ</rt></ruby>みになります。",
+            "id": "Guru membaca dokumen ini. (bentuk hormat)"
           }
         ]
       },
@@ -3270,6 +3314,14 @@
           {
             "kanji": "お<ruby>荷物<rt>にもつ</rt></ruby>は こちらに お<ruby>置<rt>お</rt></ruby>きください。",
             "id": "Silakan letakkan barang bawaan Anda di sini."
+          },
+          {
+            "kanji": "お<ruby>手元<rt>てもと</rt></ruby>の <ruby>資料<rt>しりょう</rt></ruby>を ご<ruby>確認<rt>かくにん</rt></ruby>ください。",
+            "id": "Silakan periksa dokumen yang ada di tangan Anda."
+          },
+          {
+            "kanji": "こちらの <ruby>申込書<rt>もうしこみしょ</rt></ruby>に <ruby>必要<rt>ひつよう</rt></ruby>なことを ご<ruby>記入<rt>きにゅう</rt></ruby>ください。",
+            "id": "Silakan isi informasi yang diperlukan pada formulir pendaftaran ini."
           }
         ]
       }
@@ -3376,6 +3428,10 @@
           {
             "kanji": "わたくしが <ruby>担当<rt>たんとう</rt></ruby>します。",
             "id": "Saya yang akan bertanggung jawab menanganinya."
+          },
+          {
+            "kanji": "ご<ruby>不明<rt>ふめい</rt></ruby>な <ruby>点<rt>てん</rt></ruby>が あれば、わたくしから ご<ruby>説明<rt>せつめい</rt></ruby>します。",
+            "id": "Apabila ada hal yang belum jelas, saya akan menjelaskannya."
           }
         ]
       },
@@ -3408,6 +3464,10 @@
           {
             "kanji": "わたしから ご<ruby>説明<rt>せつめい</rt></ruby>いたします。",
             "id": "Izinkan saya menjelaskannya."
+          },
+          {
+            "kanji": "お<ruby>客様<rt>きゃくさま</rt></ruby>を <ruby>駅<rt>えき</rt></ruby>まで お<ruby>迎<rt>むか</rt></ruby>えします。",
+            "id": "Saya akan menjemput tamu sampai stasiun."
           }
         ]
       },
@@ -3512,6 +3572,18 @@
           {
             "kanji": "<ruby>会場<rt>かいじょう</rt></ruby>まで ご<ruby>案内<rt>あんない</rt></ruby>いたします。",
             "id": "Saya akan mengantar Anda sampai tempat acara."
+          },
+          {
+            "kanji": "お<ruby>荷物<rt>にもつ</rt></ruby>を お<ruby>預<rt>あず</rt></ruby>かりいたします。",
+            "id": "Izinkan saya menyimpan barang bawaan Anda."
+          },
+          {
+            "kanji": "こちらから お<ruby>電話<rt>でんわ</rt></ruby>いたします。",
+            "id": "Kami akan menelepon Anda dari sini."
+          },
+          {
+            "kanji": "<ruby>後<rt>のち</rt></ruby>ほど <ruby>書類<rt>しょるい</rt></ruby>を お<ruby>送<rt>おく</rt></ruby>りいたします。",
+            "id": "Nanti kami akan mengirimkan dokumen tersebut."
           }
         ]
       }
