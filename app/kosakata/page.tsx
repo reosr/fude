@@ -3,7 +3,7 @@
 import Image from "next/image";
 
 import { getUnlockedVocab, getVocabSourceLabel, type VocabItem } from "../../lib/vocab";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useMemo } from "react";
 import { getProgress, getN3Progress } from "../../lib/progress";
 import { getMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
@@ -55,6 +55,18 @@ const bgImages = [
   "https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?q=75&w=400&auto=format&fit=crop"
 ];
 
+const VOCAB_PAGE_SIZE = 36;
+
+function getVocabCardImage(kanji: string, kana: string): string {
+  const key = `${kanji}-${kana}`;
+  let hash = 0;
+
+  for (let index = 0; index < key.length; index += 1) {
+    hash = (Math.imul(hash, 31) + key.charCodeAt(index)) >>> 0;
+  }
+
+  return bgImages[hash % bgImages.length];
+}
 
 export default function Kosakata() {
   const { speed } = useAudioSpeed();
@@ -71,9 +83,9 @@ export default function Kosakata() {
   const [selectedWord, setSelectedWord] = useState<VocabItem | null>(null);
   const [memorized, setMemorized] = useState<string[]>([]);
   const [memFilter, setMemFilter] = useState<"all" | "belum" | "sudah">("all");
+  const [currentPage, setCurrentPage] = useState(1);
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
-  const [imageMap, setImageMap] = useState<Record<string, string>>({});
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const skipNextProfileRefreshRef = useRef(false);
   const [isPlayingVocab, setIsPlayingVocab] = useState(false);
@@ -109,19 +121,6 @@ export default function Kosakata() {
         setVocabCounts(data.counts);
         setIrodoriCourseLabel(data.irodoriLabel);
         setMemorized(await getMemorizedVocabKeys(data.items));
-
-        const stableOrder = [...data.items].sort((a, b) => a.kanji.localeCompare(b.kanji));
-        let currentPool = [...bgImages].sort(() => Math.random() - 0.5);
-        let poolIndex = 0;
-        const newMap: Record<string, string> = {};
-        stableOrder.forEach((v) => {
-          if (poolIndex >= currentPool.length) {
-            currentPool = [...bgImages].sort(() => Math.random() - 0.5);
-            poolIndex = 0;
-          }
-          newMap[`${v.kanji}-${v.kana}`] = currentPool[poolIndex++];
-        });
-        setImageMap(newMap);
       } catch (error) {
         console.error("Gagal memuat kosakata:", error);
       } finally {
@@ -218,38 +217,54 @@ const playVocab = (kana: string, audioUrl?: string) => {
     });
   };
 
+  // API sudah mengembalikan item untuk sumber yang dipilih.
+  const sourceFilteredVocab = allVocab;
+  const memorizedKeySet = useMemo(() => new Set(memorized), [memorized]);
+  const memorizedCount = useMemo(
+    () => sourceFilteredVocab.reduce(
+      (count, item) => count + (memorizedKeySet.has(getMemorizedVocabKey(item)) ? 1 : 0),
+      0
+    ),
+    [sourceFilteredVocab, memorizedKeySet]
+  );
+  const notMemorizedCount = sourceFilteredVocab.length - memorizedCount;
+
+  const searchTerm = search.trim();
+  const normalizedSearch = searchTerm.toLocaleLowerCase();
+  const filteredVocab = useMemo(
+    () => sourceFilteredVocab.filter((item) => {
+      const isMemorized = memorizedKeySet.has(getMemorizedVocabKey(item));
+      const matchesMemorizedFilter = memFilter === "all" ||
+        (memFilter === "sudah" ? isMemorized : !isMemorized);
+      const matchesSearch = !searchTerm ||
+        item.kanji.includes(searchTerm) ||
+        item.kana.includes(searchTerm) ||
+        item.romaji.toLocaleLowerCase().includes(normalizedSearch) ||
+        item.meaning.toLocaleLowerCase().includes(normalizedSearch);
+
+      return matchesMemorizedFilter && matchesSearch;
+    }),
+    [sourceFilteredVocab, memorizedKeySet, memFilter, searchTerm, normalizedSearch]
+  );
+
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [search, memFilter, sourceFilter, categoryFilter]);
+
+  const pageCount = Math.max(1, Math.ceil(filteredVocab.length / VOCAB_PAGE_SIZE));
+  const safePage = Math.min(currentPage, pageCount);
+  const visibleVocab = filteredVocab.slice(
+    (safePage - 1) * VOCAB_PAGE_SIZE,
+    safePage * VOCAB_PAGE_SIZE
+  );
+
   if (!isLoaded) return null;
 
-
   const selectedPracticalCategory = practicalVocabData.find((category) => category.id === categoryFilter);
-  const hasSource = (item: VocabItem, sourceType: "minna" | "n3" | "irodori" | "practical") =>
-    item.sources?.some((source) => source.type === sourceType) ?? false;
   const minnaCount = vocabCounts.minna;
   const n3Count = vocabCounts.n3;
   const irodoriCount = vocabCounts.irodori;
   const selectedIrodoriLabel = irodoriCourseLabel;
-    const sourceFilteredVocab = sourceFilter === "minna"
-    ? allVocab.filter((item) => hasSource(item, "minna"))
-    : sourceFilter === "n3"
-      ? allVocab.filter((item) => hasSource(item, "n3"))
-      : sourceFilter === "irodori"
-        ? allVocab.filter((item) => hasSource(item, "irodori"))
-        : allVocab.filter((item) => hasSource(item, "practical") && (!categoryFilter || item.sources?.some(
-            (source) => source.type === "practical" && source.categoryId === categoryFilter
-          )));
-  const memorizedCount = sourceFilteredVocab.filter((v) => memorized.includes(getMemorizedVocabKey(v))).length;
-  const notMemorizedCount = sourceFilteredVocab.length - memorizedCount;
-
-  const filteredVocab = sourceFilteredVocab.filter(
-    (v) =>
-      (memFilter === "all" ||
-        (memFilter === "sudah" ? memorized.includes(getMemorizedVocabKey(v)) : !memorized.includes(getMemorizedVocabKey(v)))) &&
-      (v.kanji.includes(search) ||
-        v.kana.includes(search) ||
-        v.romaji.toLowerCase().includes(search.toLowerCase()) ||
-        v.meaning.toLowerCase().includes(search.toLowerCase()))
-  );
-
   const selectedVerbType = selectedWord?.verbType;
 
   return (
@@ -360,11 +375,44 @@ const playVocab = (kana: string, audioUrl?: string) => {
         ))}
       </div>
 
+      {filteredVocab.length > VOCAB_PAGE_SIZE && (
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-3 rounded-xl border border-[#33312E] bg-[#1E1D1B]/70 px-4 py-3">
+          <p className="text-xs text-[#A3A099]">
+            Menampilkan{" "}
+            <span className="font-bold text-[#EAE6DD]">
+              {(safePage - 1) * VOCAB_PAGE_SIZE + 1}–{Math.min(safePage * VOCAB_PAGE_SIZE, filteredVocab.length)}
+            </span>{" "}
+            dari {filteredVocab.length.toLocaleString("id-ID")} kosakata
+          </p>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              disabled={safePage <= 1}
+              onClick={() => setCurrentPage(safePage - 1)}
+              className="rounded-lg border border-[#3A3732] px-3 py-2 text-xs font-bold text-[#EAE6DD] transition-colors hover:border-[#D6AD4F]/60 disabled:cursor-not-allowed disabled:opacity-35"
+            >
+              Sebelumnya
+            </button>
+            <span className="min-w-[92px] text-center text-xs text-[#A3A099]">
+              {safePage} / {pageCount}
+            </span>
+            <button
+              type="button"
+              disabled={safePage >= pageCount}
+              onClick={() => setCurrentPage(safePage + 1)}
+              className="rounded-lg border border-[#3A3732] px-3 py-2 text-xs font-bold text-[#EAE6DD] transition-colors hover:border-[#D6AD4F]/60 disabled:cursor-not-allowed disabled:opacity-35"
+            >
+              Berikutnya
+            </button>
+          </div>
+        </div>
+      )}
+
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-        {filteredVocab.map((v) => {
+        {visibleVocab.map((v) => {
           // Lebar kolom kiri dibuat tetap agar garis pemisah sejajar di semua card.
           const kanjiColWidth = "w-[38%]";
-          const cardImage = imageMap[`${v.kanji}-${v.kana}`] || bgImages[0];
+          const cardImage = getVocabCardImage(v.kanji, v.kana);
           const verbType = v.verbType;
 
           return (
@@ -471,7 +519,7 @@ const playVocab = (kana: string, audioUrl?: string) => {
               
               <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
                 <Image
-                  src={imageMap[`${selectedWord.kanji}-${selectedWord.kana}`] || bgImages[0]}
+                  src={getVocabCardImage(selectedWord.kanji, selectedWord.kana)}
                   alt=""
                   fill
                   sizes="100vw"
