@@ -2,10 +2,11 @@
 
 import Image from "next/image";
 
-import { useState, useEffect, useRef, useMemo } from "react"; 
+import { memo, useState, useEffect, useRef, useMemo, useDeferredValue } from "react";
 import { Search, X } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
+import SlidingTabs from "../../components/SlidingTabs";
 import { typeBadgeClass, typeAccentClass } from "../../components/verbType";
 import JapaneseReading from "@/components/JapaneseReading";
 import { formatGrammarNotation } from "@/lib/japanese-text";
@@ -563,6 +564,102 @@ function conjugate(verb: VerbData): ConjugatedForm[] {
   }));
 }
 
+function verbTypeLabel(type: string): string {
+  if (type === "Godan") return "Godan · Kelompok I";
+  if (type === "Ichidan") return "Ichidan · Kelompok II";
+  if (type === "Irregular") return "Tidak beraturan · Kelompok III";
+  return type || "Belum diklasifikasikan";
+}
+
+function getTransitivity(verb: VerbData): string {
+  if (verb.transitivityAuditStatus === "pending_manual_review") return "unreviewed";
+  const value = (verb.transitivity || "unreviewed").toLowerCase();
+  return ["transitive", "intransitive", "both"].includes(value) ? value : "unreviewed";
+}
+
+function transitivityLabel(verb: VerbData): string {
+  const value = getTransitivity(verb);
+  if (value === "transitive") return "Transitif";
+  if (value === "intransitive") return "Intransitif";
+  if (value === "both") return "Keduanya";
+  return "Belum diverifikasi";
+}
+
+function transitivityClass(verb: VerbData): string {
+  const value = getTransitivity(verb);
+  if (value === "transitive") return "border-sky-400/30 bg-sky-400/10 text-sky-300";
+  if (value === "intransitive") return "border-emerald-400/30 bg-emerald-400/10 text-emerald-300";
+  if (value === "both") return "border-violet-400/30 bg-violet-400/10 text-violet-300";
+  return "border-[#817A73]/30 bg-[#817A73]/10 text-[#A3A099]";
+}
+
+// Tinggi kartu dibuat tetap supaya posisi tiap baris bisa dihitung saat virtualisasi.
+const CARD_HEIGHT = 280;
+const CARD_HEIGHT_SEARCH = 336; // ada tambahan teks "Bentuk cocok"
+const OVERSCAN_ROWS = 3;
+
+// memo: saat scroll hanya kartu baru yang dirender.
+const VerbCard = memo(function VerbCard({
+  verb: v,
+  height,
+  cardImage,
+  query,
+  onSelect,
+}: {
+  verb: ConjugatedVerb;
+  height: number;
+  cardImage: string;
+  query: string;
+  onSelect: (verb: ConjugatedVerb) => void;
+}) {
+  const matchingForm = query ? findMatchingConjugation(v, query) : undefined;
+
+  return (
+    <button
+      type="button"
+          onClick={() => onSelect(v)}
+      style={{ height }}
+      aria-label={`Lihat konjugasi ${v.kanji} (${v.meaning})`}
+      className="fude-akari-photo-card relative bg-[#1E1D1B] text-inherit border border-[#33312E] rounded-xl overflow-hidden px-3 sm:px-4 pt-10 pb-5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#C93438]/60 hover:-translate-y-0.5 transition-all min-w-0 group shadow-xl"
+    >
+      <Image src={cardImage} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized aria-hidden="true" className="fude-akari-photo-card__image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500" />
+      <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/80 to-transparent"></div>
+      <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(18,17,16,0.7)_0%,rgba(18,17,16,0.4)_45%,transparent_75%)]"></div>
+      <span className="fude-akari-photo-card__label absolute top-3 left-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border border-[#B8860B]/40 bg-[#121110]/70 text-[#E7C46A] backdrop-blur-sm">
+        {v.jlptLevel}
+      </span>
+      <span className={`fude-akari-type-badge absolute top-3 right-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-sm uppercase tracking-wider ${typeBadgeClass(v.type)}`}>
+        {verbTypeLabel(v.type)}
+      </span>
+      <div className="relative z-10 flex flex-col items-center justify-center w-full [&>span:first-child]:w-full">
+        <JapaneseReading
+          allowIndexFallback
+          kana={v.kana}
+          romaji={v.romaji}
+          translation={v.meaning}
+          contentClassName="block w-full text-center"
+          kanaClassName="fude-akari-photo-card__copy mt-1 font-mincho text-sm text-[#EAE6DD] truncate"
+          romajiClassName="fude-akari-photo-card__muted mt-1 text-xs text-[#A3A099] truncate"
+          translationClassName="fude-akari-photo-card__copy mt-2 text-sm font-bold text-[#EAE6DD] leading-snug line-clamp-2!"
+        >
+          <FitText maxSize={44} minSize={18} className="fude-akari-photo-card__title font-mincho text-[#EAE6DD] font-bold group-hover:text-[#C93438] transition-colors">
+            {v.kanji}
+          </FitText>
+        </JapaneseReading>
+        <span className={`mt-2 text-[10px] font-bold px-2 py-1 rounded-md border ${transitivityClass(v)}`}>
+          {transitivityLabel(v)}
+        </span>
+        {matchingForm && (
+          <p className="fude-akari-photo-card__accent mt-2 text-xs text-[#E7C46A] leading-relaxed line-clamp-2">
+            Bentuk cocok: <span className="furigana-inline font-mincho text-sm [&_rt]:text-[0.7em] [&_rt]:text-[#D6AD4F]" dangerouslySetInnerHTML={{ __html: matchingForm.ruby }} />
+            <span className="text-[#A3A099]"> · {matchingForm.name}</span>
+          </p>
+        )}
+      </div>
+    </button>
+  );
+});
+
 export default function Konjugasi() {
   const [search, setSearch] = useState("");
   const [selectedVerb, setSelectedVerb] = useState<ConjugatedVerb | null>(null);
@@ -573,6 +670,8 @@ export default function Konjugasi() {
   const [dragging, setDragging] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const gridRef = useRef<HTMLDivElement | null>(null);
+  const [virtualRange, setVirtualRange] = useState({ startRow: 0, endRow: 6, columns: 2, gap: 12 });
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
 
   const [verbsData, setVerbsData] = useState<VerbData[]>([]);
@@ -696,35 +795,6 @@ useEffect(() => {
 
   const verbTypes = Array.from(new Set(conjugationsData.map((v: ConjugatedVerb) => v.type)));
 
-  const verbTypeLabel = (type: string): string => {
-    if (type === "Godan") return "Godan · Kelompok I";
-    if (type === "Ichidan") return "Ichidan · Kelompok II";
-    if (type === "Irregular") return "Tidak beraturan · Kelompok III";
-    return type || "Belum diklasifikasikan";
-  };
-
-  const getTransitivity = (verb: VerbData): string => {
-    if (verb.transitivityAuditStatus === "pending_manual_review") return "unreviewed";
-    const value = (verb.transitivity || "unreviewed").toLowerCase();
-    return ["transitive", "intransitive", "both"].includes(value) ? value : "unreviewed";
-  };
-
-  const transitivityLabel = (verb: VerbData): string => {
-    const value = getTransitivity(verb);
-    if (value === "transitive") return "Transitif";
-    if (value === "intransitive") return "Intransitif";
-    if (value === "both") return "Keduanya";
-    return "Belum diverifikasi";
-  };
-
-  const transitivityClass = (verb: VerbData): string => {
-    const value = getTransitivity(verb);
-    if (value === "transitive") return "border-sky-400/30 bg-sky-400/10 text-sky-300";
-    if (value === "intransitive") return "border-emerald-400/30 bg-emerald-400/10 text-emerald-300";
-    if (value === "both") return "border-violet-400/30 bg-violet-400/10 text-violet-300";
-    return "border-[#817A73]/30 bg-[#817A73]/10 text-[#A3A099]";
-  };
-
   const transitivityFilters: { id: TransitivityFilter; label: string }[] = [
     { id: "all", label: "Semua" },
     { id: "transitive", label: "Transitif" },
@@ -743,23 +813,127 @@ useEffect(() => {
     [conjugationsData]
   );
 
-  const searchVariants = createSearchVariants(search);
-  const filteredVerbs = searchableVerbs
-    .filter(({ verb, entries }) =>
-      (typeFilter === "all" || verb.type === typeFilter) &&
-      (levelFilter === "all" || verb.jlptLevel === levelFilter) &&
-      (transitivityFilter === "all" || getTransitivity(verb) === transitivityFilter) &&
-      (!searchVariants.length || entries.some((entry) => searchEntryMatches(entry, searchVariants)))
-    )
-    .map(({ verb }) => verb);
+  // Input dan filter langsung merespons; daftar kartu menyusul di prioritas rendah.
+  const deferredSearch = useDeferredValue(search);
+  const deferredLevel = useDeferredValue(levelFilter);
+  const deferredType = useDeferredValue(typeFilter);
+  const deferredTransitivity = useDeferredValue(transitivityFilter);
+  const query = deferredSearch.trim();
+  const isFilterPending =
+    deferredSearch !== search ||
+    deferredLevel !== levelFilter ||
+    deferredType !== typeFilter ||
+    deferredTransitivity !== transitivityFilter;
 
-  const transitivityCounts = {
-    all: conjugationsData.length,
-    transitive: conjugationsData.filter((v: ConjugatedVerb) => getTransitivity(v) === "transitive").length,
-    intransitive: conjugationsData.filter((v: ConjugatedVerb) => getTransitivity(v) === "intransitive").length,
-    both: conjugationsData.filter((v: ConjugatedVerb) => getTransitivity(v) === "both").length,
-    unreviewed: conjugationsData.filter((v: ConjugatedVerb) => getTransitivity(v) === "unreviewed").length,
-  };
+  const filteredVerbs = useMemo(() => {
+    const variants = query ? createSearchVariants(query) : [];
+    return searchableVerbs
+      .filter(({ verb, entries }) =>
+        (deferredType === "all" || verb.type === deferredType) &&
+        (deferredLevel === "all" || verb.jlptLevel === deferredLevel) &&
+        (deferredTransitivity === "all" || getTransitivity(verb) === deferredTransitivity) &&
+        (!variants.length || entries.some((entry) => searchEntryMatches(entry, variants)))
+      )
+      .map(({ verb }) => verb);
+  }, [searchableVerbs, query, deferredType, deferredLevel, deferredTransitivity]);
+
+  const counts = useMemo(() => {
+    const result: Record<string, number> = {};
+    const add = (key: string) => { result[key] = (result[key] || 0) + 1; };
+    conjugationsData.forEach((v) => {
+      add(`level:${v.jlptLevel}`);
+      add(`type:${v.type}`);
+      add(`trans:${getTransitivity(v)}`);
+    });
+    return result;
+  }, [conjugationsData]);
+
+  const cardHeight = query ? CARD_HEIGHT_SEARCH : CARD_HEIGHT;
+
+  useEffect(() => {
+    const grid = gridRef.current;
+    if (!grid) return;
+
+    let animationFrame = 0;
+    // Layout hanya diukur saat resize atau jumlah item berubah, bukan tiap scroll.
+    let columns = 1;
+    let gap = 0;
+    let gridTop = 0;
+
+    const measure = () => {
+      const style = window.getComputedStyle(grid);
+      columns = Math.max(1, style.gridTemplateColumns.trim().split(/\s+/).length);
+      gap = parseFloat(style.rowGap) || 0;
+      gridTop = grid.getBoundingClientRect().top + window.scrollY;
+    };
+
+    const computeRange = () => {
+      const rowStep = cardHeight + gap;
+      const totalRows = Math.ceil(filteredVerbs.length / columns);
+
+      const viewportTop = Math.max(0, window.scrollY - gridTop);
+      const viewportBottom = Math.max(0, window.scrollY + window.innerHeight - gridTop);
+      const startRow = Math.max(0, Math.min(totalRows, Math.floor(viewportTop / rowStep) - OVERSCAN_ROWS));
+      const endRow = Math.max(startRow, Math.min(totalRows, Math.ceil(viewportBottom / rowStep) + OVERSCAN_ROWS));
+
+      setVirtualRange((current) =>
+        current.startRow === startRow &&
+        current.endRow === endRow &&
+        current.columns === columns &&
+        current.gap === gap
+          ? current
+          : { startRow, endRow, columns, gap }
+      );
+    };
+
+    const schedule = (remeasure: boolean) => {
+      if (animationFrame) window.cancelAnimationFrame(animationFrame);
+      animationFrame = window.requestAnimationFrame(() => {
+        if (remeasure) measure();
+        computeRange();
+      });
+    };
+
+    const onScroll = () => schedule(false);
+    const onResize = () => schedule(true);
+
+    measure();
+    computeRange();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onResize);
+    const resizeObserver = typeof ResizeObserver !== "undefined" ? new ResizeObserver(onResize) : null;
+    resizeObserver?.observe(grid);
+
+    return () => {
+      if (animationFrame) window.cancelAnimationFrame(animationFrame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onResize);
+      resizeObserver?.disconnect();
+    };
+  }, [filteredVerbs.length, cardHeight, isLoadingKamus]);
+
+  // Animasi kartu masuk saat filter berganti, sama seperti halaman Kosakata.
+  const enterSignature = `${deferredLevel}|${deferredType}|${deferredTransitivity}|${conjugationsData.length}`;
+  const [seenSignature, setSeenSignature] = useState(enterSignature);
+  const [enter, setEnter] = useState({ phase: 0, active: false });
+  if (seenSignature !== enterSignature) {
+    setSeenSignature(enterSignature);
+    setEnter((current) => ({ phase: current.phase + 1, active: true }));
+  }
+  useEffect(() => {
+    if (!enter.active) return;
+    const timer = window.setTimeout(() => setEnter((current) => ({ ...current, active: false })), 560);
+    return () => window.clearTimeout(timer);
+  }, [enter]);
+
+  const totalRows = Math.ceil(filteredVerbs.length / virtualRange.columns);
+  const startRow = Math.min(virtualRange.startRow, totalRows);
+  const endRow = Math.min(Math.max(startRow, virtualRange.endRow), totalRows);
+  const visibleVerbs = filteredVerbs.slice(startRow * virtualRange.columns, endRow * virtualRange.columns);
+  const rowStep = cardHeight + virtualRange.gap;
+  const topSpacerHeight = startRow > 0 ? startRow * rowStep - virtualRange.gap : 0;
+  const remainingRows = Math.max(0, totalRows - endRow);
+  const bottomSpacerHeight = remainingRows > 0 ? remainingRows * rowStep - virtualRange.gap : 0;
 
   const selectedPair: ConjugatedVerb | undefined = selectedVerb?.transitivityPairId
     ? conjugationsData.find((v: ConjugatedVerb) =>
@@ -822,125 +996,69 @@ return (
         )}
       </div>
 
-      <div className="flex flex-wrap gap-2">
-        <button
-          onClick={() => setLevelFilter("all")}
-          className={`text-xs font-bold px-3 py-1.5 rounded-lg border transition-colors ${
-            levelFilter === "all" ? "bg-[#C93438] border-[#C93438] text-white" : "bg-[#1E1D1B]/80 border-[#33312E] text-[#A3A099] hover:text-[#EAE6DD]"
-          }`}
-        >
-          Semua Level ({conjugationsData.length})
-        </button>
-        {levelFilters.map((level: string) => (
-          <button
-            key={level}
-            onClick={() => setLevelFilter(level)}
-            className={`text-xs font-bold px-3 py-1.5 rounded-lg border transition-colors ${
-              levelFilter === level ? "bg-[#B8860B]/20 border-[#B8860B]/60 text-[#E7C46A]" : "bg-[#1E1D1B]/80 border-[#33312E] text-[#A3A099] hover:text-[#EAE6DD]"
-            }`}
-          >
-            {level} ({conjugationsData.filter((v: ConjugatedVerb) => v.jlptLevel === level).length})
-          </button>
+      <SlidingTabs
+        variant="solid"
+        className="w-full max-w-xl"
+        options={[
+          { key: "all", label: "Semua", count: conjugationsData.length },
+          ...levelFilters.map((level) => ({ key: level, label: level, count: counts[`level:${level}`] || 0 })),
+        ]}
+        value={levelFilter}
+        onChange={setLevelFilter}
+      />
+
+      <SlidingTabs
+        variant="tonal"
+        options={[
+          { key: "all", label: "Semua kelompok", count: conjugationsData.length },
+          ...verbTypes.map((type) => ({ key: type, label: verbTypeLabel(type), count: counts[`type:${type}`] || 0 })),
+        ]}
+        value={typeFilter}
+        onChange={setTypeFilter}
+      />
+
+      <SlidingTabs
+        variant="tonal"
+        options={transitivityFilters.map((filter) => ({
+          key: filter.id,
+          label: filter.id === "all" ? "Semua transitivitas" : filter.label,
+          count: filter.id === "all" ? conjugationsData.length : counts[`trans:${filter.id}`] || 0,
+        }))}
+        value={transitivityFilter}
+        onChange={setTransitivityFilter}
+      />
+
+      {(query || filteredVerbs.length !== conjugationsData.length) && (
+        <p className="text-xs text-[#A3A099] tabular-nums" aria-live="polite">
+          Menampilkan <b className="font-bold text-[#EAE6DD]">{filteredVerbs.length}</b> dari {conjugationsData.length} kata kerja
+        </p>
+      )}
+
+      <div
+        ref={gridRef}
+        data-enter={enter.active ? (enter.phase % 2 ? "a" : "b") : "off"}
+        className={`fude-vocab-grid grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4 transition-opacity duration-150 ${
+          isFilterPending ? "opacity-60" : "opacity-100"
+        }`}
+      >
+        {topSpacerHeight > 0 && (
+          <div aria-hidden="true" className="pointer-events-none" style={{ height: topSpacerHeight, gridColumn: "1 / -1" }} />
+        )}
+        {visibleVerbs.map((v) => (
+          <VerbCard
+            key={`${v.kanji}-${v.kana}`}
+            verb={v}
+            height={cardHeight}
+            cardImage={imageMap[v.kanji] || bgImages[0]}
+            query={query}
+            onSelect={setSelectedVerb}
+          />
         ))}
-      </div>
-
-      <div className="flex flex-wrap gap-2">
-        <button
-          onClick={() => setTypeFilter("all")}
-          className={`text-xs font-bold px-3 py-1.5 rounded-lg border transition-colors ${
-            typeFilter === "all" ? "bg-[#C93438] border-[#C93438] text-white" : "bg-[#1E1D1B]/80 border-[#33312E] text-[#A3A099] hover:text-[#EAE6DD]"
-          }`}
-        >
-          Semua ({conjugationsData.length})
-        </button>
-        {verbTypes.map((t: string) => (
-          <button
-            key={t}
-            onClick={() => setTypeFilter(t)}
-            className={`text-xs font-bold px-3 py-1.5 rounded-lg border uppercase tracking-wider transition-colors ${
-              typeFilter === t ? `${typeBadgeClass(t)} ring-1 ring-current` : "bg-[#1E1D1B]/80 border-[#33312E] text-[#A3A099] hover:text-[#EAE6DD]"
-            }`}
-          >
-            {verbTypeLabel(t)} ({conjugationsData.filter((v: ConjugatedVerb) => v.type === t).length})
-          </button>
-        ))}
-      </div>
-
-      <div className="space-y-2">
-        <p className="text-[11px] font-bold uppercase tracking-wider text-[#817A73]">Transitivitas</p>
-        <div className="flex flex-wrap gap-2">
-          {transitivityFilters.map((filter: { id: TransitivityFilter; label: string }) => (
-            <button
-              key={filter.id}
-              type="button"
-              onClick={() => setTransitivityFilter(filter.id)}
-              className={`text-xs font-bold px-3 py-1.5 rounded-lg border transition-colors ${
-                transitivityFilter === filter.id
-                  ? filter.id === "transitive"
-                    ? "border-sky-400/60 bg-sky-400/15 text-sky-300"
-                    : filter.id === "intransitive"
-                      ? "border-emerald-400/60 bg-emerald-400/15 text-emerald-300"
-                      : "bg-[#C93438] border-[#C93438] text-white"
-                  : "bg-[#1E1D1B]/80 border-[#33312E] text-[#A3A099] hover:text-[#EAE6DD]"
-              }`}
-            >
-              {filter.label} ({transitivityCounts[filter.id as keyof typeof transitivityCounts]})
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
-        {filteredVerbs.map((v: ConjugatedVerb) => {
-          const cardImage = imageMap[v.kanji] || bgImages[0];
-          const matchingForm = search.trim() ? findMatchingConjugation(v, search) : undefined;
-          return (
-            <button
-              type="button"
-              key={`${v.kanji}-${v.kana}`}
-              onClick={() => setSelectedVerb(v)}
-              aria-label={`Lihat konjugasi ${v.kanji} (${v.meaning})`}
-              className="fude-akari-photo-card relative bg-[#1E1D1B] text-inherit border border-[#33312E] rounded-xl overflow-hidden px-3 sm:px-4 pt-10 pb-5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#C93438]/60 hover:-translate-y-0.5 transition-all h-full min-h-[190px] group shadow-xl"
-            >
-              <Image src={cardImage} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized aria-hidden="true" className="fude-akari-photo-card__image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500" />
-              <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/80 to-transparent"></div>
-              <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(18,17,16,0.7)_0%,rgba(18,17,16,0.4)_45%,transparent_75%)]"></div>
-              <span className="fude-akari-photo-card__label absolute top-3 left-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border border-[#B8860B]/40 bg-[#121110]/70 text-[#E7C46A] backdrop-blur-sm">
-                {v.jlptLevel}
-              </span>
-              <span className={`fude-akari-type-badge absolute top-3 right-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-sm uppercase tracking-wider ${typeBadgeClass(v.type)}`}>
-                {verbTypeLabel(v.type)}
-              </span>
-              <div className="relative z-10 flex flex-col items-center justify-center w-full">
-                <JapaneseReading
-                  allowIndexFallback
-                  kana={v.kana}
-                  romaji={v.romaji}
-                  translation={v.meaning}
-                  contentClassName="block w-full text-center"
-                  kanaClassName="fude-akari-photo-card__copy mt-1 font-mincho text-sm text-[#EAE6DD] truncate"
-                  romajiClassName="fude-akari-photo-card__muted mt-1 text-xs text-[#A3A099] truncate"
-                  translationClassName="fude-akari-photo-card__copy mt-2 text-sm font-bold text-[#EAE6DD] leading-snug line-clamp-2"
-                >
-                  <FitText maxSize={44} minSize={18} className="fude-akari-photo-card__title font-mincho text-[#EAE6DD] font-bold group-hover:text-[#C93438] transition-colors">
-                    {v.kanji}
-                  </FitText>
-                </JapaneseReading>
-                <span className={`mt-2 text-[10px] font-bold px-2 py-1 rounded-md border ${transitivityClass(v)}`}>
-                  {transitivityLabel(v)}
-                </span>
-                {matchingForm && (
-                  <p className="fude-akari-photo-card__accent mt-2 text-xs text-[#E7C46A] leading-relaxed">
-                    Bentuk cocok: <span className="furigana-inline font-mincho text-sm [&_rt]:text-[0.7em] [&_rt]:text-[#D6AD4F]" dangerouslySetInnerHTML={{ __html: matchingForm.ruby }} />
-                    <span className="text-[#A3A099]"> · {matchingForm.name}</span>
-                  </p>
-                )}
-              </div>
-            </button>
-          );
-        })}
         {filteredVerbs.length === 0 && (
           <div className="col-span-full text-center py-10 text-[#A3A099]">Tidak ada kata kerja yang cocok dengan filter atau pencarian saat ini.</div>
+        )}
+        {bottomSpacerHeight > 0 && (
+          <div aria-hidden="true" className="pointer-events-none" style={{ height: bottomSpacerHeight, gridColumn: "1 / -1" }} />
         )}
       </div>
 
