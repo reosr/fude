@@ -50,19 +50,26 @@ function MobileLearningBackControl({
   href,
   onClick,
   desktopFixed = false,
+  showOnDesktop = false,
 }: {
   label: string;
   href?: string;
   onClick?: () => void;
   desktopFixed?: boolean;
+  showOnDesktop?: boolean;
 }) {
   const className = "fude-back-action fude-mobile-back-link pointer-events-auto";
 
   return (
     <div
       data-mobile-back-scope={desktopFixed ? "minna-lesson" : undefined}
+      data-desktop-back={showOnDesktop ? "true" : undefined}
       className={`pointer-events-none fixed left-5 top-5 z-[55] ${
-        desktopFixed ? "md:left-[18rem] md:top-6" : "md:hidden"
+        desktopFixed
+          ? "md:left-[18rem] md:top-6"
+          : showOnDesktop
+            ? "md:left-[max(2rem,calc((100vw-72rem)/2+2rem))] md:top-6"
+            : "md:hidden"
       }`}
     >
       {href ? (
@@ -587,7 +594,7 @@ const playAudio = () => {
   if (viewMode === "level-select") {
     return (
       <>
-      <MobileLearningBackControl label="Beranda" href="/" />
+      <MobileLearningBackControl label="Beranda" href="/" showOnDesktop />
       <div className="space-y-8 pb-10 max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6">
           <div>
