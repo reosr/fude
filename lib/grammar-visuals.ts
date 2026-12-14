@@ -4875,7 +4875,7 @@ export function getMinnaGrammarVisual(
   const existing = MINNA_GRAMMAR_VISUALS[key];
   const config = MINNA_ADDITIONAL_VISUALS[key];
   const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
-  const targets = config ? getMinnaGrammarHighlightTargets(pattern, config) : [];
+  const targets = config ? getMinnaHighlightTargets(pattern, config) : [];
   const exampleTargets = targets.filter((target) => !target.formulaOnly);
   const primaryTarget = exampleTargets.find((target) =>
     examples.some((item) =>
