@@ -2260,3 +2260,26 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card .fude-akari-photo-card__muted
 html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card__title {
   color: var(--fude-primary-text) !important;
 }
+
+/* Kosakata: kartu masuk bertahap saat sumber/filter berganti (hanya opacity + transform). */
+@keyframes fude-vocab-in-a {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+}
+@keyframes fude-vocab-in-b {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+}
+.fude-vocab-grid[data-enter="a"] > button { animation: fude-vocab-in-a 420ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.fude-vocab-grid[data-enter="b"] > button { animation: fude-vocab-in-b 420ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.fude-vocab-grid[data-enter] > button:nth-of-type(1)  { animation-delay: 0ms; }
+.fude-vocab-grid[data-enter] > button:nth-of-type(2)  { animation-delay: 30ms; }
+.fude-vocab-grid[data-enter] > button:nth-of-type(3)  { animation-delay: 60ms; }
+.fude-vocab-grid[data-enter] > button:nth-of-type(4)  { animation-delay: 90ms; }
+.fude-vocab-grid[data-enter] > button:nth-of-type(5)  { animation-delay: 120ms; }
+.fude-vocab-grid[data-enter] > button:nth-of-type(6)  { animation-delay: 150ms; }
+.fude-vocab-grid[data-enter] > button:nth-of-type(7)  { animation-delay: 180ms; }
+.fude-vocab-grid[data-enter] > button:nth-of-type(8)  { animation-delay: 210ms; }
+.fude-vocab-grid[data-enter] > button:nth-of-type(9)  { animation-delay: 240ms; }
+.fude-vocab-grid[data-enter] > button:nth-of-type(n+10) { animation-delay: 270ms; }
+@media (prefers-reduced-motion: reduce) {
+  .fude-vocab-grid > button { animation: none !important; }
+}
