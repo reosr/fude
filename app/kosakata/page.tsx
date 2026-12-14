@@ -10,6 +10,7 @@ import { getMemorizedVocabKey } from "../../lib/vocab-identity";
 import { Search, X } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
+import SlidingTabs from "../../components/SlidingTabs";
 import JapaneseReading from "../../components/JapaneseReading";
 import practicalVocabData from "@/data/practical-vocab-index.json";
 import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } from "@/lib/vocab-preferences";
@@ -434,6 +435,24 @@ const playVocab = (kana: string, audioUrl?: string) => {
     };
   }, [filteredVocab.length]);
 
+  // Animasi kartu masuk saat sumber / filter hafalan / isi daftar berganti.
+  // Hanya berlaku ~0,5 detik, jadi kartu yang muncul karena scroll tidak ikut beranimasi.
+  const enterSignature = `${sourceFilter}|${deferredMemFilter}|${allVocab.length}`;
+  const [seenSignature, setSeenSignature] = useState(enterSignature);
+  const [enter, setEnter] = useState({ phase: 0, active: false });
+  if (seenSignature !== enterSignature) {
+    setSeenSignature(enterSignature);
+    setEnter((current) => ({ phase: current.phase + 1, active: true }));
+  }
+  useEffect(() => {
+    if (!enter.active) return;
+    const timer = window.setTimeout(
+      () => setEnter((current) => ({ ...current, active: false })),
+      560
+    );
+    return () => window.clearTimeout(timer);
+  }, [enter]);
+
   const totalRows = Math.ceil(filteredVocab.length / virtualRange.columns);
   const startRow = Math.min(virtualRange.startRow, totalRows);
   const endRow = Math.min(Math.max(startRow, virtualRange.endRow), totalRows);
@@ -511,63 +530,52 @@ const playVocab = (kana: string, audioUrl?: string) => {
       </div>
 
       {!categoryFilter && (
-        <div className="flex flex-wrap gap-2">
-          {([
+        <SlidingTabs
+          variant="solid"
+          className="w-full max-w-xl"
+          options={[
             { key: "minna", label: "Minna no Nihongo", count: minnaCount },
             { key: "n3", label: "N3", count: n3Count },
             { key: "irodori", label: selectedIrodoriLabel, count: irodoriCount },
-          ] as const).map((tab) => (
-            <button
-              key={tab.key}
-              type="button"
-              onClick={() => {
-                if (sourceFilter === tab.key) return;
-                setSourceFilter(tab.key);
-                setMemFilter("all");
-                // saveFudeProfile dispatches this event synchronously.
-                skipNextProfileRefreshRef.current = true;
-                try {
-                  setActiveVocabularyTrack(tab.key);
-                } finally {
-                  skipNextProfileRefreshRef.current = false;
-                }
-              }}
-              className={`rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
-                sourceFilter === tab.key
-                  ? "border-[#C93438] bg-[#C93438] text-white"
-                  : "border-[#33312E] bg-[#1E1D1B]/80 text-[#A3A099] hover:text-[#EAE6DD]"
-              }`}
-            >
-              {tab.label} ({tab.count})
-            </button>
-          ))}
-        </div>
+          ] as const}
+          value={sourceFilter}
+          onChange={(key) => {
+            if (sourceFilter === key) return;
+            setSourceFilter(key);
+            setMemFilter("all");
+            // saveFudeProfile dispatches this event synchronously.
+            skipNextProfileRefreshRef.current = true;
+            try {
+              setActiveVocabularyTrack(key);
+            } finally {
+              skipNextProfileRefreshRef.current = false;
+            }
+          }}
+        />
       )}
 
       {/* FILTER HAFALAN */}
-      <div className="flex flex-wrap gap-2">
-        {([
+      <SlidingTabs
+        variant="tonal"
+        options={[
           { key: "all", label: "Semua", count: sourceFilteredVocab.length },
           { key: "belum", label: "Belum hafal", count: notMemorizedCount },
           { key: "sudah", label: "Sudah hafal", count: memorizedCount },
-        ] as const).map((f) => (
-          <button
-            key={f.key}
-            onClick={() => setMemFilter(f.key)}
-            className={`text-xs font-bold px-3 py-1.5 rounded-lg border transition-colors ${
-              memFilter === f.key
-                ? "bg-[#C93438] border-[#C93438] text-white"
-                : "bg-[#1E1D1B]/80 border-[#33312E] text-[#A3A099] hover:text-[#EAE6DD]"
-            }`}
-          >
-            {f.label} ({f.count})
-          </button>
-        ))}
-      </div>
+        ] as const}
+        value={memFilter}
+        onChange={setMemFilter}
+      />
+
+      {(searchTerm || deferredMemFilter !== "all") && (
+        <p className="text-xs text-[#A3A099] tabular-nums" aria-live="polite">
+          Menampilkan <b className="font-bold text-[#EAE6DD]">{filteredVocab.length}</b> dari {sourceFilteredVocab.length} kosakata
+        </p>
+      )}
 
       <div
         ref={vocabGridRef}
-        className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 transition-opacity duration-150 ${
+        data-enter={enter.active ? (enter.phase % 2 ? "a" : "b") : "off"}
+        className={`fude-vocab-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 transition-opacity duration-150 ${
           isFilterPending ? "opacity-60" : "opacity-100"
         }`}
       >
