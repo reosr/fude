@@ -5576,7 +5576,9 @@ export function getMinnaGrammarVisual(
   const existing = MINNA_GRAMMAR_VISUALS[key];
   const config = MINNA_ADDITIONAL_VISUALS[key];
   const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
-  const targets = config\n    ? [...getMinnaHighlightTargets(pattern, config), ...getMinnaSupplementalExampleTargets(key, examples)]\n    : [];
+  const targets = config
+    ? [...getMinnaHighlightTargets(pattern, config), ...getMinnaSupplementalExampleTargets(key, examples)]
+    : [];
   // Partikel dan penanda bentuk tunggal yang menyusun pola (は／が／を／て／し)
   // tetap perlu disorot pada contoh, bukan hanya pada tampilan rumus.
   const exampleTargets = targets;
