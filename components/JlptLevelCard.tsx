@@ -64,7 +64,7 @@ export default function JlptLevelCard({ level, image, featured = false, delay = 
         aria-hidden="true"
         className={`fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-70 transition-all duration-500 group-hover:opacity-100 ${
           (image.includes("03_gerbang_torii") || ["N2", "N1"].includes(level))
-            ? "scale-[1.35] group-hover:scale-[1.45]"
+            ? "scale-[1.4] group-hover:scale-[1.5]"
             : "group-hover:scale-110"
         }`}
       />
