@@ -3256,7 +3256,11 @@ export function getMinnaGrammarVisual(
 
   if (!config && visualExamples.length === 0) return undefined;
 
-  const { exampleRole: _exampleRole, ...visualConfig } = config ?? { exampleRole: role };
+  const visualConfig: GrammarPatternVisual = {};
+  if (config?.formulaSegments) visualConfig.formulaSegments = config.formulaSegments;
+  if (config?.formulaRows) visualConfig.formulaRows = config.formulaRows;
+  if (config?.formulaChoice) visualConfig.formulaChoice = config.formulaChoice;
+  if (config?.explanations) visualConfig.explanations = config.explanations;
   return {
     ...visualConfig,
     examples: visualExamples,
