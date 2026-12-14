@@ -1298,5 +1298,181 @@
  "37:4:6": {
   "jp": "topic:この建物は|time:去年|action:建てられました。",
   "id": "topic:Gedung ini|action: dibangun|time: tahun lalu."
+ },
+ "11:0:0": {
+  "jp": "subject:りんごが|quantity:三つ|predicate:あります。",
+  "id": "predicate:Ada|quantity: tiga buah apel."
+ },
+ "11:0:1": {
+  "jp": "subject:子どもが|quantity:二人|predicate:います。",
+  "id": "predicate:Ada|quantity: dua orang anak."
+ },
+ "11:0:2": {
+  "jp": "location:教室に|subject:学生が|question:何人|predicate:いますか。",
+  "id": "predicate:Ada|question: berapa orang pelajar|location: di kelas?"
+ },
+ "11:0:3": {
+  "jp": "object:切手を|quantity:五枚|action:買いました。",
+  "id": "subject:Saya|action: membeli|quantity: lima lembar perangko."
+ },
+ "11:0:4": {
+  "jp": "location:駐車場に|subject:車が|quantity:二台|predicate:あります。",
+  "id": "predicate:Ada|quantity: dua mobil|location: di tempat parkir."
+ },
+ "11:0:5": {
+  "jp": "object:ジュースを|quantity:一本|action:ください。",
+  "id": "action:Tolong beri|subject: saya|quantity: satu botol jus."
+ },
+ "11:0:6": {
+  "jp": "subject:猫が|quantity:三匹|predicate:います。",
+  "id": "predicate:Ada|quantity: tiga ekor kucing."
+ },
+ "11:0:7": {
+  "jp": "object:本を|quantity:一冊|action:読みました。",
+  "id": "subject:Saya|action: membaca|quantity: satu buku."
+ },
+ "14:4:0": {
+  "jp": "modifier:この漢字の|method:読み方を|action:教えてください。",
+  "id": "action:Tolong ajari saya|method: cara membaca kanji ini."
+ },
+ "14:4:1": {
+  "jp": "modifier:パソコンの|method:使い方が|predicate:分かりません。",
+  "id": "subject:Saya|predicate: tidak mengerti|method: cara menggunakan komputer."
+ },
+ "14:4:2": {
+  "jp": "modifier:この料理の|method:作り方を|question:知っていますか。",
+  "id": "question:Apakah kamu tahu|method: cara membuat masakan ini?"
+ },
+ "14:4:3": {
+  "jp": "modifier:このアプリの|method:使い方を|question:知っていますか。",
+  "id": "question:Apakah kamu tahu|method: cara menggunakan aplikasi ini?"
+ },
+ "14:4:4": {
+  "jp": "modifier:この漢字の|method:書き方が|predicate:分かりません。",
+  "id": "subject:Saya|predicate: tidak tahu|method: cara menulis kanji ini."
+ },
+ "14:4:5": {
+  "jp": "modifier:駅への|method:行き方を|question:知っていますか。",
+  "id": "question:Apakah kamu tahu|method: cara menuju stasiun?"
+ },
+ "14:4:6": {
+  "jp": "modifier:この言葉の|object:意味と|method:使い方を|action:教えてください。",
+  "id": "action:Tolong ajari saya|object: arti|method: dan cara menggunakan kata ini."
+ },
+ "14:4:7": {
+  "jp": "modifier:日本語の勉強の|method:仕方を|action:教えてください。",
+  "id": "action:Tolong ajari saya|method: cara belajar bahasa Jepang."
+ },
+ "16:0:0": {
+  "jp": "object:朝ご飯を|action:食べて、|object:歯を|action:磨いて、|destination:学校へ|action:行きます。",
+  "id": "subject:Saya|action: sarapan, menyikat gigi, lalu pergi|destination: ke sekolah."
+ },
+ "16:0:1": {
+  "jp": "time:昨日|destination:デパートへ|action:行って、|object:服を|action:買って、|relation:友達に|action:会いました。",
+  "id": "time:Kemarin|subject: saya|action: pergi|destination: ke department store,|action: membeli|object: pakaian,|action: lalu bertemu|subject: teman."
+ },
+ "16:0:2": {
+  "jp": "time:毎朝|action:起きて、|object:シャワーを|action:浴びて、|object:コーヒーを|action:飲みます。",
+  "id": "time:Setiap pagi|subject: saya|action: bangun, mandi, lalu minum|object: kopi."
+ },
+ "16:0:3": {
+  "jp": "location:家へ|action:帰って、|object:晩ごはんを|action:食べて、|action:寝ます。",
+  "id": "subject:Saya|action: pulang|location: ke rumah,|action: makan malam, lalu tidur."
+ },
+ "16:0:4": {
+  "jp": "time:毎朝、|object:顔を|action:洗って、|object:朝ご飯を|action:食べて、|destination:学校へ|action:行きます。",
+  "id": "time:Setiap pagi|subject: saya|action: mencuci muka, sarapan, lalu pergi|destination: ke sekolah."
+ },
+ "16:0:5": {
+  "jp": "time:日曜日、|destination:図書館へ|action:行って、|object:本を|action:借りて、|location:家で|action:読みました。",
+  "id": "time:Hari Minggu|subject: saya|action: pergi|destination: ke perpustakaan,|action: meminjam|object: buku,|action: lalu membacanya|location: di rumah."
+ },
+ "16:0:6": {
+  "jp": "location:家へ|action:帰って、|object:手を|action:洗って、|object:晩ご飯を|action:食べました。",
+  "id": "subject:Saya|action: pulang|location: ke rumah,|action: mencuci tangan, lalu makan|object: malam."
+ },
+ "16:4:0": {
+  "jp": "reason:ニュースを聞いて、|predicate:びっくりしました。",
+  "id": "subject:Saya|predicate: terkejut|reason: setelah mendengar berita itu."
+ },
+ "16:4:1": {
+  "jp": "reason:風邪をひいて、|action:学校を休みました。",
+  "id": "subject:Saya|action: tidak masuk sekolah|reason: karena terkena flu."
+ },
+ "16:4:2": {
+  "jp": "reason:友達に会えて、|predicate:うれしかったです。",
+  "id": "subject:Saya|predicate: senang|reason: bisa bertemu teman."
+ },
+ "16:4:3": {
+  "jp": "reason:雨が降って、|subject:道が|predicate:ぬれました。",
+  "id": "reason:Karena hujan turun,|subject: jalan|predicate: menjadi basah."
+ },
+ "16:4:4": {
+  "jp": "reason:プレゼントをもらって、|predicate:うれしかったです。",
+  "id": "subject:Saya|predicate: senang|reason: setelah menerima hadiah itu."
+ },
+ "16:4:5": {
+  "jp": "reason:大きな音を聞いて、|predicate:びっくりしました。",
+  "id": "subject:Saya|predicate: terkejut|reason: setelah mendengar suara keras."
+ },
+ "16:4:6": {
+  "jp": "reason:たくさん歩いて、|predicate:疲れました。",
+  "id": "subject:Saya|predicate: lelah|reason: karena banyak berjalan."
+ },
+ "17:3:0": {
+  "jp": "topic:日曜日は|action:働きません。",
+  "id": "topic:Kalau hari Minggu,|action: saya tidak bekerja."
+ },
+ "17:3:1": {
+  "jp": "topic:コーヒーは|action:飲みません。|topic:お茶は|action:飲みます。",
+  "id": "topic:Kalau kopi,|action: saya tidak minum.|topic: Kalau teh,|action: saya minum."
+ },
+ "17:3:2": {
+  "jp": "topic:レポートは|time:明日|action:出します。",
+  "id": "topic:Untuk laporan,|action: saya akan mengumpulkannya|time: besok."
+ },
+ "17:3:3": {
+  "jp": "topic:魚は|action:食べます|relation:が、|topic:肉は|action:食べません。",
+  "id": "topic:Kalau ikan,|action: saya makan,|relation: tetapi|topic: kalau daging,|action: saya tidak."
+ },
+ "17:3:4": {
+  "jp": "topic:私はコーヒーは|action:飲みます|relation:が、|topic:紅茶は|action:飲みません。",
+  "id": "topic:Kalau kopi,|action: saya minum,|relation: tetapi|topic: kalau teh hitam,|action: saya tidak."
+ },
+ "17:3:5": {
+  "jp": "topic:朝ご飯は|action:食べました|relation:が、|topic:昼ご飯は|time:まだです。",
+  "id": "topic:Sarapan|action: sudah saya makan,|relation: tetapi|topic: makan siang|time: belum."
+ },
+ "17:3:6": {
+  "jp": "topic:この店は|predicate:安いです|relation:が、|topic:あの店は|predicate:高いです。",
+  "id": "topic:Toko ini|predicate: murah,|relation: tetapi|topic: toko itu|predicate: mahal."
+ },
+ "23:3:0": {
+  "jp": "reason:このボタンを押すと、|subject:ドアが|action:開きます。",
+  "id": "reason:Jika tombol ini ditekan,|subject: pintu|action: akan terbuka."
+ },
+ "23:3:1": {
+  "jp": "time:春になると、|subject:桜が|action:咲きます。",
+  "id": "time:Ketika musim semi tiba,|subject: bunga sakura|action: bermekaran."
+ },
+ "23:3:2": {
+  "jp": "reason:この道をまっすぐ行くと、|location:右に|subject:銀行が|predicate:あります。",
+  "id": "reason:Jika mengikuti jalan ini lurus,|location: di sebelah kanan|subject: ada bank."
+ },
+ "23:3:3": {
+  "jp": "time:夜になると、|subject:気温が|action:下がります。",
+  "id": "time:Ketika malam tiba,|subject: suhu|action: menurun."
+ },
+ "23:3:4": {
+  "jp": "reason:ここを右に曲がると、|subject:駅が|predicate:あります。",
+  "id": "reason:Jika berbelok ke kanan di sini,|predicate: ada stasiun."
+ },
+ "23:3:5": {
+  "jp": "reason:この道をまっすぐ行くと、|location:右に|subject:郵便局が|predicate:あります。",
+  "id": "reason:Jika mengikuti jalan ini lurus,|subject: kantor pos|location: ada di sebelah kanan."
+ },
+ "23:3:6": {
+  "jp": "time:春になると、|predicate:暖かくなります。",
+  "id": "time:Ketika musim semi tiba,|predicate: cuaca menjadi hangat."
  }
 }
