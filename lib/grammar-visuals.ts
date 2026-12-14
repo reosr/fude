@@ -5504,6 +5504,36 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   },
 };
 
+function getMinnaSupplementalExampleTargets(
+  key: string,
+  examples: MinnaVisualExampleSource[],
+): MinnaHighlightTarget[] {
+  // Bab 11 pola durasi memakai istilah <periode> dalam rumus, bukan kata Jepang
+  // yang bisa dicocokkan langsung. Ambil penanda durasi dari contoh aslinya.
+  if (key !== "11:3") return [];
+
+  const targets = new Map<string, MinnaHighlightTarget>();
+  const durationPattern =
+    /(?:どのくらい|どれくらい|何時間|何分|何週間|何か月|[一二三四五六七八九十百0-9]+(?:時間|分|秒|週間|週|か月|ヶ月|ヵ月|日間|年間|年|日))/gu;
+
+  for (const example of examples) {
+    const visible = (example.kanji ?? "")
+      .replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/giu, "")
+      .replace(/<[^>]*>/gu, "")
+      .replace(/\\s+/gu, "")
+      .normalize("NFC");
+    for (const match of visible.matchAll(durationPattern)) {
+      const text = match[0];
+      const role: GrammarRole = /^(?:どのくらい|どれくらい|何)/u.test(text)
+        ? "question"
+        : "time";
+      targets.set(text, { text, role, priority: 120 });
+    }
+  }
+
+  return [...targets.values()].sort((a, b) => b.text.length - a.text.length);
+}
+
 function inferMinnaExampleRole(bab: number, pattern: string): GrammarRole {
   const text = pattern.toLowerCase();
   if (/(jumlah|penghitung|frekuensi|durasi|waktu tempuh|ぐらい|だけ)/i.test(text)) return "quantity";
@@ -5532,7 +5562,7 @@ export function getMinnaGrammarVisual(
   const existing = MINNA_GRAMMAR_VISUALS[key];
   const config = MINNA_ADDITIONAL_VISUALS[key];
   const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
-  const targets = config ? getMinnaHighlightTargets(pattern, config) : [];
+  const targets = config\n    ? [...getMinnaHighlightTargets(pattern, config), ...getMinnaSupplementalExampleTargets(key, examples)]\n    : [];
   // Partikel dan penanda bentuk tunggal yang menyusun pola (は／が／を／て／し)
   // tetap perlu disorot pada contoh, bukan hanya pada tampilan rumus.
   const exampleTargets = targets;
