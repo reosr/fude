@@ -3,7 +3,7 @@
 import Image from "next/image";
 
 import { getUnlockedVocab, getVocabSourceLabel, type VocabItem } from "../../lib/vocab";
-import { useState, useEffect, useRef, useMemo } from "react";
+import { memo, useState, useEffect, useRef, useMemo, useDeferredValue } from "react";
 import { getProgress, getN3Progress } from "../../lib/progress";
 import { getMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
@@ -68,6 +68,84 @@ function getVocabCardImage(kanji: string, kana: string): string {
 
   return bgImages[hash % bgImages.length];
 }
+
+// Kartu dibungkus memo: saat scroll hanya baris baru yang dirender,
+// kartu yang sudah tampil tidak dihitung ulang.
+const VocabCard = memo(function VocabCard({
+  v,
+  onSelect,
+}: {
+  v: VocabItem;
+  onSelect: (item: VocabItem) => void;
+}) {
+  // Lebar kolom kiri dibuat tetap agar garis pemisah sejajar di semua card.
+  const kanjiColWidth = "w-[38%]";
+  const cardImage = getVocabCardImage(v.kanji, v.kana);
+  const verbType = v.verbType;
+
+  return (
+    <button
+      key={`${v.kanji}-${v.kana}`}
+      type="button"
+      onClick={() => onSelect(v)}
+      aria-label={`Lihat detail kosakata ${v.kanji}, ${v.meaning}`}
+      className="fude-akari-photo-card group relative flex h-[132px] w-full overflow-hidden rounded-2xl border border-[#3A3732] bg-[#1E1D1B] text-left shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#D6AD4F]/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#171615]"
+    >
+      <Image
+        src={cardImage}
+        alt=""
+        fill
+        sizes="(max-width: 768px) 100vw, 33vw"
+        unoptimized
+        aria-hidden="true"
+        className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-30 transition-all duration-500 group-hover:scale-105 group-hover:opacity-40"
+      />
+
+      <div className="fude-akari-photo-card__wash fude-akari-photo-card__wash--horizontal absolute inset-0 bg-gradient-to-r from-[#171615]/20 via-[#1E1D1B]/85 to-[#171615]/95" />
+      <div className="fude-akari-photo-card__edge absolute inset-y-0 left-0 w-[36%] bg-gradient-to-r from-transparent to-[#1E1D1B]/60" />
+
+      <div className="relative z-10 flex h-full w-full min-w-0 items-stretch">
+        <div className={`fude-akari-photo-card__rail ${kanjiColWidth} relative flex shrink-0 flex-col items-center justify-center gap-2 overflow-hidden border-r border-white/10 px-3 py-3`}>
+          <span className="absolute left-3 top-3 h-1 w-6 rounded-full bg-[#D6AD4F]/80" />
+          <FitText
+            maxSize={36}
+            minSize={12}
+            className="fude-akari-photo-card__title font-mincho font-bold text-[#F2EDE3] transition-colors group-hover:text-[#F0D38A]"
+          >
+            {v.kanji}
+          </FitText>
+          {verbType && (
+            <span className={`fude-akari-type-badge rounded-md border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md ${typeBadgeClass(verbType)}`}>
+              {verbType}
+            </span>
+          )}
+        </div>
+
+        <div className="flex min-w-0 flex-1 flex-col justify-center gap-2 px-3 py-2.5">
+          <div className="flex min-w-0 items-center justify-end">
+            <span
+              title={getVocabSourceLabel(v)}
+              className="fude-akari-photo-card__label inline-flex max-w-full items-center truncate rounded-md border border-[#D6AD4F]/20 bg-[#26231F]/85 px-2 py-1 text-[9px] font-bold leading-none text-[#D8C79E] shadow-sm backdrop-blur-md"
+            >
+              {getVocabSourceLabel(v)}
+            </span>
+          </div>
+
+          <JapaneseReading
+            allowIndexFallback
+            showOriginal={false}
+            kana={v.kana}
+            romaji={v.romaji}
+            translation={v.meaning}
+            kanaClassName="fude-akari-photo-card__copy font-mincho text-[13px] leading-snug text-[#F0EDE6]"
+            romajiClassName="fude-akari-photo-card__muted mt-0.5 truncate text-[11px] italic leading-snug text-[#D9B66D]"
+            translationClassName="fude-akari-photo-card__copy mt-1 line-clamp-2 text-[13px] font-semibold leading-snug text-[#F3F0E9]"
+          />
+        </div>
+      </div>
+    </button>
+  );
+});
 
 export default function Kosakata() {
   const { speed } = useAudioSpeed();
@@ -222,97 +300,136 @@ const playVocab = (kana: string, audioUrl?: string) => {
   // API sudah mengembalikan item untuk sumber yang dipilih.
   const sourceFilteredVocab = allVocab;
   const memorizedKeySet = useMemo(() => new Set(memorized), [memorized]);
+
+  // Dihitung sekali per daftar kosakata: kunci hafalan (normalisasi NFKC) dan teks
+  // pencarian huruf kecil. Sebelumnya ini dihitung ulang untuk setiap kartu
+  // di setiap ketukan keyboard / klik filter.
+  const indexedVocab = useMemo(
+    () => sourceFilteredVocab.map((item) => ({
+      item,
+      memKey: getMemorizedVocabKey(item),
+      haystack: `${item.romaji}\n${item.meaning}`.toLocaleLowerCase(),
+    })),
+    [sourceFilteredVocab]
+  );
+
   const memorizedCount = useMemo(
-    () => sourceFilteredVocab.reduce(
-      (count, item) => count + (memorizedKeySet.has(getMemorizedVocabKey(item)) ? 1 : 0),
+    () => indexedVocab.reduce(
+      (count, entry) => count + (memorizedKeySet.has(entry.memKey) ? 1 : 0),
       0
     ),
-    [sourceFilteredVocab, memorizedKeySet]
+    [indexedVocab, memorizedKeySet]
   );
   const notMemorizedCount = sourceFilteredVocab.length - memorizedCount;
 
-  const searchTerm = search.trim();
-  const normalizedSearch = searchTerm.toLocaleLowerCase();
-  const filteredVocab = useMemo(
-    () => sourceFilteredVocab.filter((item) => {
-      const isMemorized = memorizedKeySet.has(getMemorizedVocabKey(item));
-      const matchesMemorizedFilter = memFilter === "all" ||
-        (memFilter === "sudah" ? isMemorized : !isMemorized);
-      const matchesSearch = !searchTerm ||
-        item.kanji.includes(searchTerm) ||
-        item.kana.includes(searchTerm) ||
-        item.romaji.toLocaleLowerCase().includes(normalizedSearch) ||
-        item.meaning.toLocaleLowerCase().includes(normalizedSearch);
+  // Input dan tombol filter langsung merespons; daftar kartu menyusul
+  // di prioritas rendah sehingga mengetik tidak tersendat.
+  const deferredSearch = useDeferredValue(search);
+  const deferredMemFilter = useDeferredValue(memFilter);
+  const isFilterPending = deferredSearch !== search || deferredMemFilter !== memFilter;
 
-      return matchesMemorizedFilter && matchesSearch;
-    }),
-    [sourceFilteredVocab, memorizedKeySet, memFilter, searchTerm, normalizedSearch]
-  );
+  const searchTerm = deferredSearch.trim();
+  const normalizedSearch = searchTerm.toLocaleLowerCase();
+  const filteredVocab = useMemo(() => {
+    if (deferredMemFilter === "all" && !searchTerm) return sourceFilteredVocab;
+
+    const result: VocabItem[] = [];
+    for (const { item, memKey, haystack } of indexedVocab) {
+      if (deferredMemFilter !== "all") {
+        const isMemorized = memorizedKeySet.has(memKey);
+        if ((deferredMemFilter === "sudah") !== isMemorized) continue;
+      }
+      if (
+        searchTerm &&
+        !item.kanji.includes(searchTerm) &&
+        !item.kana.includes(searchTerm) &&
+        !haystack.includes(normalizedSearch)
+      ) continue;
+      result.push(item);
+    }
+    return result;
+  }, [sourceFilteredVocab, indexedVocab, memorizedKeySet, deferredMemFilter, searchTerm, normalizedSearch]);
 
   useEffect(() => {
     const grid = vocabGridRef.current;
     if (!grid) return;
 
     let animationFrame = 0;
+    // Pengukuran layout (getComputedStyle / getBoundingClientRect) memaksa browser
+    // menghitung ulang layout, jadi hanya dilakukan saat resize atau jumlah item
+    // berubah, bukan di setiap frame scroll.
+    let columns = 1;
+    let gridTop = 0;
 
-    const updateVirtualRange = () => {
+    const measure = () => {
+      columns = Math.max(
+        1,
+        window.getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length
+      );
+      gridTop = grid.getBoundingClientRect().top + window.scrollY;
+    };
+
+    const computeRange = () => {
+      const totalRows = Math.ceil(filteredVocab.length / columns);
+      const totalGridHeight = Math.max(0, totalRows * VOCAB_ROW_HEIGHT - 16);
+
+      // Keep the last results in view if a filter makes the list much shorter.
+      const maxListScroll = gridTop + totalGridHeight - window.innerHeight + 48;
+      if (totalRows > 0 && window.scrollY > maxListScroll) {
+        window.scrollTo({ top: Math.max(0, maxListScroll), behavior: "auto" });
+      }
+
+      const viewportTop = Math.max(0, window.scrollY - gridTop);
+      const viewportBottom = Math.max(
+        0,
+        window.scrollY + window.innerHeight - gridTop
+      );
+      const firstVisibleRow = Math.floor(viewportTop / VOCAB_ROW_HEIGHT);
+      const lastVisibleRow = Math.ceil(viewportBottom / VOCAB_ROW_HEIGHT);
+
+      const startRow = Math.max(0, Math.min(
+        totalRows,
+        firstVisibleRow - VOCAB_OVERSCAN_ROWS
+      ));
+      const endRow = Math.max(startRow, Math.min(
+        totalRows,
+        lastVisibleRow + VOCAB_OVERSCAN_ROWS
+      ));
+
+      setVirtualRange((current) => (
+        current.startRow === startRow &&
+        current.endRow === endRow &&
+        current.columns === columns
+          ? current
+          : { startRow, endRow, columns }
+      ));
+    };
+
+    const schedule = (remeasure: boolean) => {
       if (animationFrame) window.cancelAnimationFrame(animationFrame);
-
       animationFrame = window.requestAnimationFrame(() => {
-        const columns = Math.max(
-          1,
-          window.getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length
-        );
-        const totalRows = Math.ceil(filteredVocab.length / columns);
-        const gridTop = grid.getBoundingClientRect().top + window.scrollY;
-        const totalGridHeight = Math.max(0, totalRows * VOCAB_ROW_HEIGHT - 16);
-
-        // Keep the last results in view if a filter makes the list much shorter.
-        const maxListScroll = gridTop + totalGridHeight - window.innerHeight + 48;
-        if (totalRows > 0 && window.scrollY > maxListScroll) {
-          window.scrollTo({ top: Math.max(0, maxListScroll), behavior: "auto" });
-        }
-
-        const viewportTop = Math.max(0, window.scrollY - gridTop);
-        const viewportBottom = Math.max(
-          0,
-          window.scrollY + window.innerHeight - gridTop
-        );
-        const firstVisibleRow = Math.floor(viewportTop / VOCAB_ROW_HEIGHT);
-        const lastVisibleRow = Math.ceil(viewportBottom / VOCAB_ROW_HEIGHT);
-
-        const startRow = Math.max(0, Math.min(
-          totalRows,
-          firstVisibleRow - VOCAB_OVERSCAN_ROWS
-        ));
-        const endRow = Math.max(startRow, Math.min(
-          totalRows,
-          lastVisibleRow + VOCAB_OVERSCAN_ROWS
-        ));
-
-        setVirtualRange((current) => (
-          current.startRow === startRow &&
-          current.endRow === endRow &&
-          current.columns === columns
-            ? current
-            : { startRow, endRow, columns }
-        ));
+        if (remeasure) measure();
+        computeRange();
       });
     };
 
-    updateVirtualRange();
-    window.addEventListener("scroll", updateVirtualRange, { passive: true });
-    window.addEventListener("resize", updateVirtualRange);
+    const onScroll = () => schedule(false);
+    const onResize = () => schedule(true);
+
+    measure();
+    computeRange();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onResize);
 
     const resizeObserver = typeof ResizeObserver !== "undefined"
-      ? new ResizeObserver(updateVirtualRange)
+      ? new ResizeObserver(onResize)
       : null;
     resizeObserver?.observe(grid);
 
     return () => {
       if (animationFrame) window.cancelAnimationFrame(animationFrame);
-      window.removeEventListener("scroll", updateVirtualRange);
-      window.removeEventListener("resize", updateVirtualRange);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onResize);
       resizeObserver?.disconnect();
     };
   }, [filteredVocab.length]);
@@ -450,7 +567,9 @@ const playVocab = (kana: string, audioUrl?: string) => {
 
       <div
         ref={vocabGridRef}
-        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+        className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 transition-opacity duration-150 ${
+          isFilterPending ? "opacity-60" : "opacity-100"
+        }`}
       >
         {topSpacerHeight > 0 && (
           <div
@@ -459,75 +578,9 @@ const playVocab = (kana: string, audioUrl?: string) => {
             style={{ height: `${topSpacerHeight}px`, gridColumn: "1 / -1" }}
           />
         )}
-        {visibleVocab.map((v) => {
-          // Lebar kolom kiri dibuat tetap agar garis pemisah sejajar di semua card.
-          const kanjiColWidth = "w-[38%]";
-          const cardImage = getVocabCardImage(v.kanji, v.kana);
-          const verbType = v.verbType;
-
-          return (
-            <button
-              key={`${v.kanji}-${v.kana}`}
-              type="button"
-              onClick={() => setSelectedWord(v)}
-              aria-label={`Lihat detail kosakata ${v.kanji}, ${v.meaning}`}
-              className="fude-akari-photo-card group relative flex h-[132px] w-full overflow-hidden rounded-2xl border border-[#3A3732] bg-[#1E1D1B] text-left shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#D6AD4F]/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#171615]"
-            >
-              <Image
-                src={cardImage}
-                alt=""
-                fill
-                sizes="(max-width: 768px) 100vw, 33vw"
-                unoptimized
-                aria-hidden="true"
-                className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-30 transition-all duration-500 group-hover:scale-105 group-hover:opacity-40"
-              />
-
-              <div className="fude-akari-photo-card__wash fude-akari-photo-card__wash--horizontal absolute inset-0 bg-gradient-to-r from-[#171615]/20 via-[#1E1D1B]/85 to-[#171615]/95" />
-              <div className="fude-akari-photo-card__edge absolute inset-y-0 left-0 w-[36%] bg-gradient-to-r from-transparent to-[#1E1D1B]/60" />
-
-              <div className="relative z-10 flex h-full w-full min-w-0 items-stretch">
-                <div className={`fude-akari-photo-card__rail ${kanjiColWidth} relative flex shrink-0 flex-col items-center justify-center gap-2 overflow-hidden border-r border-white/10 px-3 py-3`}>
-                  <span className="absolute left-3 top-3 h-1 w-6 rounded-full bg-[#D6AD4F]/80" />
-                  <FitText
-                    maxSize={36}
-                    minSize={12}
-                    className="fude-akari-photo-card__title font-mincho font-bold text-[#F2EDE3] transition-colors group-hover:text-[#F0D38A]"
-                  >
-                    {v.kanji}
-                  </FitText>
-                  {verbType && (
-                    <span className={`fude-akari-type-badge rounded-md border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md ${typeBadgeClass(verbType)}`}>
-                      {verbType}
-                    </span>
-                  )}
-                </div>
-
-                <div className="flex min-w-0 flex-1 flex-col justify-center gap-2 px-3 py-2.5">
-                  <div className="flex min-w-0 items-center justify-end">
-                    <span
-                      title={getVocabSourceLabel(v)}
-                      className="fude-akari-photo-card__label inline-flex max-w-full items-center truncate rounded-md border border-[#D6AD4F]/20 bg-[#26231F]/85 px-2 py-1 text-[9px] font-bold leading-none text-[#D8C79E] shadow-sm backdrop-blur-md"
-                    >
-                      {getVocabSourceLabel(v)}
-                    </span>
-                  </div>
-
-                  <JapaneseReading
-                    allowIndexFallback
-                    showOriginal={false}
-                    kana={v.kana}
-                    romaji={v.romaji}
-                    translation={v.meaning}
-                    kanaClassName="fude-akari-photo-card__copy font-mincho text-[13px] leading-snug text-[#F0EDE6]"
-                    romajiClassName="fude-akari-photo-card__muted mt-0.5 truncate text-[11px] italic leading-snug text-[#D9B66D]"
-                    translationClassName="fude-akari-photo-card__copy mt-1 line-clamp-2 text-[13px] font-semibold leading-snug text-[#F3F0E9]"
-                  />
-                </div>
-              </div>
-            </button>
-          );
-        })}
+        {visibleVocab.map((v) => (
+          <VocabCard key={`${v.kanji}-${v.kana}`} v={v} onSelect={setSelectedWord} />
+        ))}
 
         {filteredVocab.length === 0 && (
           <div className="col-span-full text-center py-10 text-[#A3A099]">
