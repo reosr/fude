@@ -498,7 +498,12 @@ useEffect(() => {
   };
 
   const mobileBackControl = (
-    <div className="pointer-events-none fixed left-3 top-3 z-[55] md:hidden">
+    <div
+      data-desktop-back={categoryFilter ? undefined : "true"}
+      className={`pointer-events-none fixed left-3 top-3 z-[55] ${
+        categoryFilter ? "md:hidden" : "md:left-[max(2rem,calc((100vw-72rem)/2+2rem))] md:top-6"
+      }`}
+    >
       {categoryFilter ? (
         <button
           type="button"
