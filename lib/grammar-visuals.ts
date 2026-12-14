@@ -3202,7 +3202,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Tahu/mengenal", [s("N + を", "object"), s("知っています", "subject")]),
       formulaRow("Tidak tahu", [s("N + を", "object"), s("知りません", "subject")]),
     ],
-  },,
+  },
 
   "16:0": {
     exampleRole: "action",
