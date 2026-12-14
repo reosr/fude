@@ -62,7 +62,11 @@ export default function JlptLevelCard({ level, image, featured = false, delay = 
           : "(max-width: 767px) 50vw, 20vw"}
         quality={75}
         aria-hidden="true"
-        className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-70 transition-all duration-500 group-hover:scale-110 group-hover:opacity-100"
+        className={`fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-70 transition-all duration-500 group-hover:opacity-100 ${
+          ["N3", "N2", "N1"].includes(level)
+            ? "scale-[1.15] group-hover:scale-[1.2]"
+            : "group-hover:scale-110"
+        }`}
       />
       <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
 
