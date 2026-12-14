@@ -9,7 +9,7 @@
         "pattern": "助数詞（〜つ・〜人・〜枚・〜台） — Menghitung benda, orang, dan mesin dengan penghitung yang sesuai",
         "formula": "<b>Benda umum:</b> angka + 〜つ（ひとつ〜とお）; pertanyaan: いくつ。<br><b>Orang:</b> angka + 〜人; pertanyaan: 何人（なんにん）。1 orang = ひとり、2 orang = ふたり。<br><b>Benda tipis/datar:</b> angka + 〜枚（まい）; pertanyaan: 何枚（なんまい）。<br><b>Mesin/kendaraan:</b> angka + 〜台（だい）; pertanyaan: 何台（なんだい）。<br><b>Pengayaan:</b> 〜本（benda panjang/botol), 〜冊（buku/jilid), 〜匹（hewan kecil).",
         "meaning": "Menghitung benda, orang, dan mesin dengan penghitung yang sesuai",
-        "explanation": "Bahasa Jepang tidak memakai satu kata hitung untuk semua benda. Pilih penghitung berdasarkan jenis benda yang dihitung. 〜つ adalah penghitung umum untuk benda dan dipakai dari satu sampai sepuluh. Untuk orang, ひとり dan ふたり merupakan bacaan khusus; mulai tiga orang, gunakan angka + にん. 〜枚 dipakai untuk benda tipis atau datar seperti kertas, tiket, dan foto. 〜台 dipakai untuk kendaraan dan mesin. Kata tanya juga harus mengikuti penghitungnya: いくつ, 何人, 何枚, atau 何台.",
+        "explanation": "Bahasa Jepang memilih kata bantu bilangan berdasarkan jenis yang dihitung. 〜つ adalah penghitung umum untuk benda, 〜人 untuk orang, 〜枚 untuk benda tipis atau datar, dan 〜台 untuk kendaraan atau mesin. Setiap penghitung memiliki bacaan angka yang perlu dipelajari.",
         "examples": [
           {
             "kanji": "りんごが <ruby>三つ<rt>みっつ</rt></ruby> あります。",
@@ -43,13 +43,45 @@
             "kanji": "<ruby>本<rt>ほん</rt></ruby>を <ruby>一冊<rt>いっさつ</rt></ruby> <ruby>読<rt>よ</rt></ruby>みました。",
             "id": "Saya membaca satu buku. (buku/jilid)"
           }
+        ],
+        "displayPattern": "Penghitung — Memilih cara menghitung benda, orang, dan mesin",
+        "teachingSections": [
+          {
+            "heading": "Mengapa bahasa Jepang memakai penghitung yang berbeda?",
+            "paragraphs": [
+              "Dalam bahasa Indonesia, kita dapat memakai kata “buah”, “orang”, “lembar”, atau “unit” untuk membantu menjelaskan jumlah. Bahasa Jepang juga memakai kata bantu bilangan seperti itu, yang disebut 助数詞（じょすうし）.",
+              "Penghitung dipilih berdasarkan jenis benda atau makhluk yang dihitung. Karena itu, angka saja belum cukup: kamu perlu memasangkan angka dengan penghitung yang sesuai."
+            ]
+          },
+          {
+            "heading": "Mengenal empat penghitung utama",
+            "points": [
+              "〜つ adalah penghitung umum untuk benda. Bentuk dasarnya dari satu sampai sepuluh memiliki bacaan khusus: ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお. Kata tanyanya いくつ.",
+              "〜人（にん） digunakan untuk menghitung orang. Satu orang dibaca ひとり dan dua orang dibaca ふたり. Mulai tiga orang, gunakan angka + にん, misalnya さんにん. Kata tanyanya 何人（なんにん）.",
+              "〜枚（まい） digunakan untuk benda tipis atau datar, seperti kertas, perangko, tiket, dan foto. Kata tanyanya 何枚（なんまい）.",
+              "〜台（だい） digunakan untuk kendaraan dan mesin, misalnya mobil, sepeda motor, komputer, atau mesin. Kata tanyanya 何台（なんだい）."
+            ]
+          },
+          {
+            "heading": "Penghitung tambahan dan cara memilihnya",
+            "paragraphs": [
+              "Materi juga memperkenalkan beberapa penghitung yang sering ditemui: 〜本（ほん） untuk benda panjang atau berbentuk tabung seperti botol dan pensil; 〜冊（さつ） untuk buku atau jilid; serta 〜匹（ひき） untuk hewan kecil.",
+              "Sebagian angka mengalami perubahan bunyi ketika digabungkan dengan penghitung. Contohnya 一本 dibaca いっぽん, 三本 dibaca さんぼん, dan 六本 dibaca ろっぽん. Pada 〜匹 juga ada perubahan seperti 一匹（いっぴき） dan 三匹（さんびき）.",
+              "Kamu tidak harus menghafal semua penghitung sekaligus. Mulailah dengan mengenali jenis benda, lalu pelajari pasangan angka dan bacaannya yang paling sering digunakan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan 〜人 untuk semua benda atau 〜枚 untuk kendaraan. Pilih penghitung berdasarkan jenis yang dihitung.",
+          "Jangan membaca 1 orang dan 2 orang secara biasa sebagai いちにん dan ににん. Bentuk khususnya adalah ひとり dan ふたり.",
+          "Jangan menganggap semua angka + penghitung selalu dibaca dengan pola bunyi yang sama. Beberapa pasangan memiliki perubahan bunyi seperti いっぽん atau さんびき."
         ]
       },
       {
         "pattern": "数量詞の位置：N + 助詞 + 数量詞 + V — Menempatkan jumlah atau penghitung pada posisi yang benar",
         "formula": "<b>Keberadaan:</b> tempat + に + benda/orang + が + jumlah + あります／います。<br><b>Tindakan:</b> objek + を + jumlah + kata kerja。<br><b>Jumlah yang menerangkan kata benda:</b> jumlah + の + kata benda (misalnya 80円の切手を1枚).",
         "meaning": "Menempatkan jumlah atau penghitung pada posisi yang benar",
-        "explanation": "Kata jumlah yang menerangkan berapa banyak suatu benda biasanya diletakkan setelah partikel yang menandai benda tersebut dan sebelum kata kerja. Dalam kalimat keberadaan, jumlah berada sebelum あります／います. Jika jumlah menjadi keterangan langsung sebelum kata benda, gunakan の: angka/harga + penghitung + の + kata benda. Jangan menaruh penghitung secara acak di akhir kalimat.",
+        "explanation": "Kata jumlah biasanya diletakkan setelah partikel yang menandai benda atau orang yang dihitung, kemudian sebelum kata kerja. Jika jumlah digunakan untuk menerangkan kata benda secara langsung, susun jumlah + の + kata benda.",
         "examples": [
           {
             "kanji": "<ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>本<rt>ほん</rt></ruby>が <ruby>三冊<rt>さんさつ</rt></ruby> あります。",
@@ -67,13 +99,44 @@
             "kanji": "<ruby>会議室<rt>かいぎしつ</rt></ruby>に <ruby>何人<rt>なんにん</rt></ruby> いますか。",
             "id": "Ada berapa orang di ruang rapat?"
           }
+        ],
+        "displayPattern": "Posisi kata jumlah — Menempatkan penghitung dalam kalimat",
+        "teachingSections": [
+          {
+            "heading": "Di mana kata jumlah diletakkan?",
+            "paragraphs": [
+              "Setelah memilih penghitung yang tepat, kamu perlu meletakkannya pada posisi yang sesuai. Dalam pola dasar, kata jumlah biasanya muncul setelah partikel seperti が atau を, lalu sebelum kata kerja.",
+              "Contohnya, 切手を五枚買いました berarti “Saya membeli lima lembar perangko.” を menandai perangko sebagai objek, 五枚 menyatakan jumlahnya, dan 買いました menyatakan tindakannya."
+            ]
+          },
+          {
+            "heading": "Perhatikan pola keberadaan dan pola tindakan",
+            "points": [
+              "Untuk keberadaan: tempat + に + benda/orang + が + jumlah + あります／います. Contohnya, 机の上に本が三冊あります.",
+              "Untuk tindakan: objek + を + jumlah + kata kerja. Contohnya, 切手を五枚買いました.",
+              "Dalam pertanyaan jumlah orang, bentuk seperti 会議室に何人いますか juga dapat digunakan. Kata jumlah berada sebelum kata kerja meskipun susunannya tidak selalu menampilkan が secara terpisah."
+            ]
+          },
+          {
+            "heading": "Ketika jumlah menerangkan kata benda",
+            "paragraphs": [
+              "Ada susunan lain ketika kamu ingin menyebutkan jenis atau harga benda terlebih dahulu, lalu menghitung bendanya. Gunakan jumlah/keterangan + の + kata benda, misalnya 80円の切手を一枚ください.",
+              "Bagian 80円の切手 berarti “perangko seharga 80 yen”, sedangkan 一枚 menyebutkan bahwa jumlah perangko yang diminta adalah satu lembar.",
+              "Jadi, jangan menaruh penghitung secara acak. Lihat dulu apakah kamu sedang menghitung benda dalam kalimat, atau sedang menerangkan kata benda dengan informasi jumlah/harga."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan otomatis meletakkan kata jumlah di akhir kalimat. Pada pola dasar, letakkan setelah partikel benda/orang dan sebelum kata kerja.",
+          "Jangan menghilangkan partikel yang menandai fungsi benda atau orang. Contohnya, objek tindakan tetap memakai を sebelum jumlah.",
+          "Jangan mencampuradukkan jumlah yang menghitung benda dengan keterangan yang menerangkan benda. Pada susunan seperti 80円の切手, の menghubungkan keterangan harga dengan kata benda."
         ]
       },
       {
         "pattern": "〈期間〉に〈angka + 回〉V — Melakukan sesuatu sebanyak ... kali dalam satu periode",
         "formula": "periode waktu + に + angka + <ruby>回<rt>かい</rt></ruby> + kata kerja。<br>Untuk bertanya: periode waktu + に + 何回（なんかい） + Vますか。",
         "meaning": "Melakukan sesuatu sebanyak ... kali dalam satu periode",
-        "explanation": "Partikel に menandai periode atau rentang waktu yang dijadikan dasar penghitungan. 回 adalah penghitung frekuensi, bukan penghitung benda. Letakkan angka + 回 sebelum kata kerja. Bacaan beberapa jumlah mengalami perubahan bunyi, misalnya 1回 いっかい, 6回 ろっかい, dan 10回 じゅっかい.",
+        "explanation": "Pola ini menyatakan frekuensi kegiatan. Partikel に menandai periode yang dijadikan dasar penghitungan, sedangkan angka + 回 menyebutkan berapa kali kegiatan dilakukan dalam periode tersebut.",
         "examples": [
           {
             "kanji": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に <ruby>一回<rt>いっかい</rt></ruby> テニスを します。",
@@ -91,13 +154,45 @@
             "kanji": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に <ruby>何回<rt>なんかい</rt></ruby> <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
             "id": "Berapa kali seminggu kamu belajar bahasa Jepang?"
           }
+        ],
+        "displayPattern": "Frekuensi — Berapa kali dalam satu periode",
+        "teachingSections": [
+          {
+            "heading": "Apa yang dimaksud frekuensi?",
+            "paragraphs": [
+              "Frekuensi menjawab pertanyaan “berapa kali?”. Pola ini digunakan ketika kamu ingin mengatakan seberapa sering suatu kegiatan dilakukan dalam satu hari, satu minggu, satu bulan, atau periode waktu lain.",
+              "Contohnya, 一週間に一回テニスをします berarti “Saya bermain tenis satu kali seminggu.” Informasinya bukan berapa lama bermain, melainkan berapa kali kegiatan itu dilakukan."
+            ]
+          },
+          {
+            "heading": "Memahami に dan 回",
+            "points": [
+              "Bagian awal menyebutkan periode, misalnya 一週間 (satu minggu), 一か月 (satu bulan), atau 一日 (satu hari).",
+              "に menandai periode tersebut sebagai dasar penghitungan frekuensi. Dalam contoh 一週間に一回, maknanya adalah “dalam setiap satu minggu”.",
+              "回（かい） adalah penghitung berapa kali suatu kegiatan terjadi. Letakkan angka + 回 sebelum kata kerja, misalnya 一回, 二回, atau 三回.",
+              "Untuk menanyakan jumlah kejadian, gunakan 何回（なんかい）: 一週間に何回日本語を勉強しますか。"
+            ]
+          },
+          {
+            "heading": "Membedakan frekuensi dari durasi",
+            "paragraphs": [
+              "Perhatikan perbedaan ini: 一週間に一回 berarti satu kali dalam seminggu, sedangkan 一週間勉強しました berarti belajar selama satu minggu.",
+              "Kalimat pertama memakai に dan 回 untuk menghitung kejadian. Kalimat kedua menyebutkan lamanya kegiatan tanpa memakai 回.",
+              "Bacaan beberapa angka dengan 回 juga mengalami perubahan bunyi, misalnya 一回（いっかい）, 六回（ろっかい）, dan 十回（じゅっかい）."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan 一週間に一回 sebagai “selama satu minggu”. Pola ini menyatakan frekuensi: satu kali setiap minggu.",
+          "Jangan menghilangkan 回 ketika ingin menghitung berapa kali suatu kegiatan terjadi.",
+          "Jangan membaca 何回 sebagai なんかい saja tanpa memperhatikan perubahan bunyi pada angka lain; pelajari bacaan khusus yang sering muncul seperti いっかい dan ろっかい."
         ]
       },
       {
         "pattern": "〈期間〉 + Vます（durasi kegiatan） — Melakukan kegiatan selama ...",
         "formula": "subjek/topik + keterangan tempat (opsional) + lama waktu + kata kerja。<br>Contoh satuan durasi: 3時間、2週間、5か月、1年間。",
         "meaning": "Melakukan kegiatan selama ...",
-        "explanation": "Durasi menjawab pertanyaan “berapa lama”, bukan “berapa kali”. Karena yang disebut adalah lamanya kegiatan, periode waktu dapat langsung ditempatkan sebelum kata kerja tanpa に. Bedakan dengan pola frekuensi pada materi sebelumnya: 一週間に一回 berarti satu kali setiap minggu, sedangkan 一週間勉強しました berarti belajar selama satu minggu.",
+        "explanation": "Pola ini menyebutkan lamanya suatu kegiatan berlangsung. Keterangan durasi seperti 三時間 atau 三か月 biasanya langsung diletakkan sebelum kata kerja tanpa に.",
         "examples": [
           {
             "kanji": "<ruby>日本<rt>にほん</rt></ruby>で <ruby>三<rt>さん</rt></ruby>か<ruby>月<rt>げつ</rt></ruby> <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>しました。",
@@ -115,13 +210,45 @@
             "kanji": "<ruby>夏休<rt>なつやす</rt></ruby>みに <ruby>二週間<rt>にしゅうかん</rt></ruby> <ruby>国<rt>くに</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>りました。",
             "id": "Saya pulang ke negara asal selama dua minggu saat liburan musim panas."
           }
+        ],
+        "displayPattern": "Durasi kegiatan — Menyebutkan berapa lama",
+        "teachingSections": [
+          {
+            "heading": "Apa yang dimaksud durasi?",
+            "paragraphs": [
+              "Durasi menjawab pertanyaan “berapa lama?”. Kamu menggunakannya ketika ingin memberi tahu berapa lama belajar, bekerja, tinggal, membaca, atau melakukan kegiatan lain.",
+              "Contohnya, 三か月日本語を勉強しました berarti “Saya belajar bahasa Jepang selama tiga bulan.” Tiga bulan adalah lamanya kegiatan belajar."
+            ]
+          },
+          {
+            "heading": "Menyebutkan satuan waktu",
+            "points": [
+              "時間（じかん） digunakan untuk jam, misalnya 二時間 = dua jam.",
+              "日（にち） atau 一日（いちにち） dapat digunakan untuk hari; 週間（しゅうかん） untuk minggu, misalnya 二週間 = dua minggu.",
+              "か月（かげつ） digunakan untuk bulan sebagai durasi, misalnya 三か月 = tiga bulan; 年間（ねんかん） dapat digunakan untuk durasi tahun.",
+              "Keterangan durasi diletakkan sebelum kata kerja. Kamu tidak perlu menambahkan に hanya karena ada satuan waktu."
+            ]
+          },
+          {
+            "heading": "Bedakan dari frekuensi dan waktu kejadian",
+            "paragraphs": [
+              "Bandingkan 一週間に一回勉強します (belajar satu kali setiap minggu) dengan 一週間勉強します (belajar selama satu minggu). Adanya 回 menunjukkan hitungan kejadian; tanpa 回, rentang waktu di depan kata kerja dapat menunjukkan durasi.",
+              "Partikel に dapat muncul pada keterangan waktu lain dalam kalimat, misalnya 毎日二時間勉強します. Namun, jumlah durasi 二時間 sendiri tidak membutuhkan に.",
+              "Untuk menanyakan lamanya kegiatan, gunakan どのくらい atau どれくらい, misalnya 毎日どのくらい勉強しますか."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menambahkan に setelah setiap durasi. Pada pola dasar 三時間勉強します, 三時間 langsung mendahului kata kerja.",
+          "Jangan menyamakan durasi dengan frekuensi. 回 menghitung berapa kali; satuan seperti 時間 atau 週間 tanpa 回 dapat menyatakan lamanya.",
+          "Jangan tertukar antara か月 untuk durasi bulan dengan 一か月に一回 untuk frekuensi satu kali setiap bulan."
         ]
       },
       {
         "pattern": "〈A〉から〈B〉まで〈waktu tempuh〉かかります — Memerlukan waktu ... dari A sampai B",
         "formula": "titik awal + から + titik akhir + まで + (kendaraan/alat で) + lama waktu + かかります。<br>Pertanyaan durasi: どのくらい／どれくらい + かかりますか。",
         "meaning": "Memerlukan waktu ... dari A sampai B",
-        "explanation": "から menandai titik awal, まで menandai titik akhir, dan かかります menyatakan waktu atau biaya yang diperlukan. Untuk perjalanan, kendaraan dapat ditandai dengan で. どのくらい／どれくらい menanyakan durasi yang diperlukan. Jika yang ditanya hanya waktu tempuh, どのくらいかかりますか adalah bentuk yang lazim.",
+        "explanation": "から menandai titik awal perjalanan, まで menandai titik akhir, dan かかります menyatakan waktu yang diperlukan. Kendaraan atau sarana perjalanan dapat disebutkan dengan で.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>の <ruby>国<rt>くに</rt></ruby>から <ruby>日本<rt>にほん</rt></ruby>まで <ruby>飛行機<rt>ひこうき</rt></ruby>で <ruby>七時間<rt>ななじかん</rt></ruby> かかります。",
@@ -139,13 +266,45 @@
             "kanji": "<ruby>空港<rt>くうこう</rt></ruby>から <ruby>町<rt>まち</rt></ruby>まで タクシーで <ruby>四十分<rt>よんじゅっぷん</rt></ruby> かかります。",
             "id": "Dari bandara ke kota memerlukan waktu 40 menit dengan taksi."
           }
+        ],
+        "displayPattern": "Waktu tempuh — Berapa lama dari tempat A ke B",
+        "teachingSections": [
+          {
+            "heading": "Kapan pola ini dipakai?",
+            "paragraphs": [
+              "Gunakan pola ini ketika ingin menjelaskan berapa lama waktu yang dibutuhkan untuk pergi dari satu tempat ke tempat lain. Misalnya, dari rumah ke sekolah perlu dua puluh menit.",
+              "Fokusnya adalah waktu yang diperlukan untuk mencapai tujuan, bukan lamanya kamu melakukan kegiatan di tempat tujuan."
+            ]
+          },
+          {
+            "heading": "Memahami から, まで, dan で",
+            "points": [
+              "から menandai titik awal atau tempat keberangkatan. Misalnya, 駅から = dari stasiun.",
+              "まで menandai titik akhir atau tujuan. Misalnya, 会社まで = sampai ke kantor.",
+              "で dapat menyebutkan kendaraan atau sarana yang digunakan, misalnya バスで (dengan bus) atau 飛行機で (dengan pesawat).",
+              "Keterangan lama waktu diletakkan sebelum かかります. Kata kerja かかります pada pola ini berarti memerlukan atau membutuhkan waktu."
+            ]
+          },
+          {
+            "heading": "Menanyakan waktu yang diperlukan",
+            "paragraphs": [
+              "Untuk menanyakan berapa lama, gunakan どのくらい atau どれくらい sebelum かかりますか. Contohnya, 家から学校までどのくらいかかりますか.",
+              "Jawaban dapat menyebutkan kendaraan dan durasi: 駅から会社までバスで三十分かかります = “Dari stasiun ke kantor memerlukan waktu 30 menit dengan bus.”",
+              "Dalam konteks lain, かかります juga bisa menyatakan biaya yang diperlukan. Pada pola Bab 11 ini, perhatikan contoh-contoh yang membahas waktu tempuh."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menukar から dan まで. から menunjukkan titik awal; まで menunjukkan titik akhir.",
+          "Jangan menggunakan に untuk menggantikan で ketika menyebutkan kendaraan. Pada contoh perjalanan, バスで berarti dengan bus.",
+          "Jangan meletakkan かかります sebelum durasi. Jumlah waktu muncul terlebih dahulu, lalu かかります."
         ]
       },
       {
         "pattern": "〈数量詞・durasi〉 + ぐらい — Kira-kira/sekitar ...",
         "formula": "angka + penghitung atau satuan waktu + ぐらい。<br>Contoh: <ruby>十分<rt>じゅっぷん</rt></ruby>ぐらい、<ruby>一時間<rt>いちじかん</rt></ruby>ぐらい。<br>Untuk frekuensi: periode waktu + に + jumlah + 回 + ぐらい。",
         "meaning": "Kira-kira; sekitar jumlah atau durasi tertentu",
-        "explanation": "ぐらい diletakkan setelah angka, penghitung, atau durasi untuk menyatakan perkiraan, bukan jumlah yang pasti. Pola ini sering dipakai untuk waktu tempuh, lama kegiatan, atau frekuensi. Bedakan dengan どのくらい yang digunakan untuk menanyakan perkiraan jumlah atau durasi.",
+        "explanation": "ぐらい diletakkan setelah jumlah atau durasi untuk menunjukkan perkiraan, bukan angka yang benar-benar pasti. Maknanya kurang lebih “sekitar” atau “kira-kira”.",
         "examples": [
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>まで <ruby>十分<rt>じゅっぷん</rt></ruby>ぐらい かかります。",
@@ -163,13 +322,45 @@
             "kanji": "<ruby>毎晩<rt>まいばん</rt></ruby> <ruby>三十分<rt>さんじゅっぷん</rt></ruby>ぐらい <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みます。",
             "id": "Setiap malam saya membaca buku sekitar tiga puluh menit."
           }
+        ],
+        "displayPattern": "ぐらい — Menyatakan jumlah atau durasi perkiraan",
+        "teachingSections": [
+          {
+            "heading": "Apa arti ぐらい?",
+            "paragraphs": [
+              "ぐらい digunakan ketika jumlah, frekuensi, atau durasi yang disebutkan hanya perkiraan. Misalnya, 十分ぐらい berarti “sekitar sepuluh menit”, bukan harus tepat sepuluh menit.",
+              "Ungkapan ini dapat dipakai ketika menyebutkan waktu tempuh, lamanya kegiatan, atau jumlah kejadian dalam satu periode."
+            ]
+          },
+          {
+            "heading": "Letak ぐらい dalam kalimat",
+            "points": [
+              "Letakkan ぐらい setelah jumlah atau satuan waktu: 十分ぐらい (sekitar sepuluh menit), 一時間ぐらい (sekitar satu jam).",
+              "Untuk waktu tempuh, 駅まで十分ぐらいかかります berarti “Ke stasiun memerlukan waktu sekitar sepuluh menit”.",
+              "Untuk durasi kegiatan, 毎日一時間ぐらい勉強します berarti “Setiap hari saya belajar sekitar satu jam”.",
+              "Untuk frekuensi, 期間 + に + angka + 回 + ぐらい dapat menyatakan kira-kira berapa kali dalam periode tersebut."
+            ]
+          },
+          {
+            "heading": "Bedakan ぐらい dengan どのくらい",
+            "paragraphs": [
+              "ぐらい menempel setelah jumlah yang diperkirakan, sedangkan どのくらい atau どれくらい digunakan untuk menanyakan jumlah atau durasi yang belum diketahui.",
+              "Contoh: 十分ぐらいかかります = memerlukan waktu sekitar sepuluh menit. どのくらいかかりますか = memerlukan waktu berapa lama?",
+              "Keduanya saling berhubungan, tetapi fungsinya berbeda: satu menyatakan perkiraan jawaban, yang lain mengajukan pertanyaan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menempatkan ぐらい sebelum angka. Dalam pola ini, angka atau durasi disebutkan lebih dahulu.",
+          "Jangan menganggap ぐらい berarti jumlah yang pasti. Maknanya justru menunjukkan perkiraan.",
+          "Jangan tertukar antara ぐらい dan どのくらい. Yang pertama mengikuti jumlah, sedangkan yang kedua menanyakan jumlah atau durasi."
         ]
       },
       {
         "pattern": "N／数量詞 + だけ — Hanya ...",
         "formula": "kata benda atau jumlah + だけ。<br>Contoh: <ruby>三つ<rt>みっつ</rt></ruby>だけ、<ruby>一時間<rt>いちじかん</rt></ruby>だけ。",
         "meaning": "Hanya; sebatas jumlah atau hal yang disebutkan",
-        "explanation": "だけ diletakkan setelah kata benda atau jumlah untuk membatasi makna menjadi “hanya itu”. Jika mengikuti penghitung, だけ menegaskan bahwa jumlahnya terbatas pada angka tersebut. Letaknya berbeda dari ぐらい: ぐらい menyatakan perkiraan, sedangkan だけ menyatakan batas.",
+        "explanation": "だけ diletakkan setelah kata benda atau jumlah untuk membatasi makna menjadi “hanya” atau “sebatas itu”. Jika mengikuti penghitung, だけ menegaskan bahwa jumlahnya terbatas pada angka tersebut.",
         "examples": [
           {
             "kanji": "りんごを <ruby>三つ<rt>みっつ</rt></ruby>だけ <ruby>買<rt>か</rt></ruby>いました。",
@@ -187,6 +378,37 @@
             "kanji": "りんごを <ruby>一つ<rt>ひとつ</rt></ruby>だけ <ruby>食<rt>た</rt></ruby>べました。",
             "id": "Saya hanya makan satu buah apel."
           }
+        ],
+        "displayPattern": "だけ — Membatasi arti menjadi “hanya”",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi だけ?",
+            "paragraphs": [
+              "だけ digunakan ketika kamu ingin membatasi informasi: bukan banyak atau semua, melainkan hanya hal atau jumlah yang disebutkan. Misalnya, “Saya hanya membeli tiga apel.”",
+              "Dalam kalimat Jepang, だけ diletakkan tepat setelah kata benda atau jumlah yang ingin dibatasi."
+            ]
+          },
+          {
+            "heading": "Menggunakan だけ setelah jumlah",
+            "points": [
+              "りんごを三つだけ買いました berarti “Saya hanya membeli tiga buah apel”. 三つ menunjukkan jumlah tiga, lalu だけ menegaskan bahwa jumlah yang dibeli hanya tiga.",
+              "一時間だけ勉強します berarti “Saya belajar hanya satu jam”. Batas yang ditekankan adalah durasi satu jam.",
+              "Kata benda juga dapat langsung diikuti だけ untuk membatasi benda yang dimaksud, misalnya 水だけ (hanya air)."
+            ]
+          },
+          {
+            "heading": "Bedakan だけ dengan ぐらい",
+            "paragraphs": [
+              "ぐらい menyatakan perkiraan, sedangkan だけ menyatakan batas. 十分ぐらい berarti sekitar sepuluh menit; 十分だけ berarti hanya sepuluh menit.",
+              "Dengan demikian, ぐらい tidak membatasi jumlah, sedangkan だけ membuat pendengar memahami bahwa jumlah atau hal itu saja yang dimaksud.",
+              "Perhatikan posisi partikel: だけ mengikuti bagian yang dibatasi, bukan diletakkan sembarangan di awal atau akhir kalimat."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan だけ sebagai “sekitar”. Makna perkiraan adalah ぐらい; だけ berarti “hanya”.",
+          "Jangan menempatkan だけ sebelum jumlah yang dibatasi. Bentuknya 三つだけ, bukan だけ三つ.",
+          "Jangan lupa bahwa だけ membatasi kata atau jumlah yang tepat berada sebelumnya. Pastikan bagian yang ingin diberi makna “hanya” sudah jelas."
         ]
       }
     ],
@@ -607,7 +829,40 @@
         "imageQuery": "four things",
         "imageUrl": "https://loremflickr.com/400/300/four-things"
       }
-    ]
+    ],
+    "intro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar menyebutkan jumlah benda, orang, dan kendaraan, lalu menempatkan informasi jumlah itu pada posisi yang tepat di dalam kalimat. Bahasa Jepang memakai kata bantu bilangan yang berbeda sesuai jenis benda atau makhluk yang dihitung.",
+        "Selain menghitung jumlah, kamu akan belajar membicarakan frekuensi kegiatan, misalnya berapa kali dalam seminggu kamu belajar. Kamu juga akan membedakan frekuensi dari durasi, yaitu berapa lama suatu kegiatan berlangsung.",
+        "Bagian berikutnya membahas waktu tempuh dari satu tempat ke tempat lain. Setelah itu, kamu akan mengenal ぐらい untuk menyatakan perkiraan dan だけ untuk membatasi makna menjadi “hanya”. Kedua ungkapan ini memiliki fungsi yang berbeda, jadi perhatikan konteks dan posisi masing-masing."
+      ],
+      "goals": [
+        "Memilih penghitung dasar untuk benda umum, orang, benda tipis/datar, dan kendaraan/mesin.",
+        "Mengenali penghitung tambahan seperti 本, 冊, dan 匹.",
+        "Menempatkan kata jumlah pada posisi yang sesuai sebelum kata kerja.",
+        "Menyatakan frekuensi kegiatan menggunakan periode waktu + に + angka + 回.",
+        "Menyatakan durasi kegiatan tanpa menambahkan に setelah jumlah durasi.",
+        "Menanyakan dan menjelaskan waktu tempuh dengan から, まで, で, dan かかります.",
+        "Menggunakan ぐらい untuk perkiraan dan だけ untuk menyatakan batas."
+      ]
+    },
+    "conclusion": {
+      "title": "Rangkuman Bab 11",
+      "paragraphs": [
+        "Pada bab ini, kamu belajar bahwa penghitung bahasa Jepang dipilih berdasarkan jenis yang dihitung. 〜つ digunakan untuk benda umum, 〜人 untuk orang, 〜枚 untuk benda tipis atau datar, dan 〜台 untuk mesin atau kendaraan. Ada pula penghitung seperti 〜本, 〜冊, dan 〜匹.",
+        "Kata jumlah biasanya diletakkan setelah partikel yang menandai benda atau orang dan sebelum kata kerja. Untuk waktu, bedakan frekuensi yang memakai に + angka + 回 dari durasi yang langsung menyebutkan lama kegiatan.",
+        "Kamu juga belajar menyebutkan waktu tempuh dari titik awal sampai tujuan, serta membedakan ぐらい yang menyatakan perkiraan dari だけ yang menyatakan batas atau “hanya”."
+      ],
+      "keyPoints": [
+        "Pilih penghitung berdasarkan jenisnya: 〜つ, 〜人, 〜枚, atau 〜台.",
+        "Bacaan khusus orang: ひとり untuk satu orang dan ふたり untuk dua orang.",
+        "Penghitung tambahan: 〜本 untuk benda panjang, 〜冊 untuk buku/jilid, dan 〜匹 untuk hewan kecil.",
+        "Kata jumlah biasanya berada setelah partikel benda/orang dan sebelum kata kerja.",
+        "Periode waktu + に + angka + 回 menyatakan frekuensi; satuan waktu + kata kerja dapat menyatakan durasi.",
+        "から menunjukkan titik awal, まで titik akhir, dan で kendaraan atau sarana perjalanan.",
+        "ぐらい berarti sekitar/kira-kira; だけ berarti hanya/sebatas."
+      ]
+    }
   },
   {
     "bab": 12,
@@ -616,7 +871,7 @@
     "tips": "<b>URUTAN MATERI INTI BAB 12</b><br>Mulai dengan bentuk lampau kata sifat dan kata benda, lalu pelajari perbandingan dua hal dan hal yang paling dalam satu kelompok.<br><br><b>Perubahan lampau:</b><br>KS-い: ～い → ～かったです; negatif: ～くなかったです.<br>KS-な/kata benda: ～です → ～でした; negatif: ～じゃありませんでした (lebih formal: ～ではありませんでした).<br><br><b>Perbandingan:</b> より menandai pembanding; どちらが memilih di antara dua hal; ほうが menandai pilihan yang lebih; いちばん menunjukkan tingkat tertinggi dalam kelompok. Bentuk どちらも berarti “keduanya” dan merupakan ungkapan pendukung.",
     "grammar": [
       {
-        "pattern": "KS-い／KS-な／N：bentuk lampau positif dan negatif — Menyatakan keadaan atau identitas pada masa lampau",
+        "pattern": "い-adjektiva／な-adjektiva／N：bentuk lampau positif dan negatif — Menyatakan keadaan atau identitas pada masa lampau",
         "formula": "<b>KS-い:</b> ～い → ～かったです (lampau positif); ～い → ～くなかったです (lampau negatif).<br><b>KS-な:</b> ～でした; negatif ～じゃありませんでした／～ではありませんでした.<br><b>Kata benda:</b> N + でした; negatif N + じゃありませんでした／ではありませんでした.<br><b>Pengecualian:</b> いい berubah menjadi よかったです (positif lampau) dan よくなかったです (negatif lampau), bukan いかったです.",
         "table": {
           "title": "RUMUS / PERUBAHAN",
@@ -650,7 +905,7 @@
           "note": "Jangan menambahkan でした setelah KS-い: yang salah 寒いでした, yang benar 寒かったです."
         },
         "meaning": "Menyatakan keadaan atau identitas pada masa lampau",
-        "explanation": "Untuk mengatakan keadaan di masa lalu, bentuk akhir kata sifat dan kata benda berubah. KS-い mengubah い menjadi かった; bentuk negatif lampau mengubah い menjadi くなかった. KS-な dan kata benda menggunakan でした untuk positif lampau, serta じゃありませんでした atau bentuk lebih formal ではありませんでした untuk negatif lampau. Jangan menambahkan です setelah かった atau くなかった. Kata sifat いい merupakan pengecualian: bentuk lampaunya よかったです dan bentuk negatif lampaunya よくなかったです.",
+        "explanation": "Untuk menceritakan keadaan atau identitas pada masa lalu, bentuk akhir KS-い, KS-な, dan kata benda berubah. KS-い memakai perubahan かった／くなかった, sedangkan KS-な dan kata benda memakai でした atau bentuk negatif じゃありませんでした／ではありませんでした.",
         "examples": [
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>寒<rt>さむ</rt></ruby>かったです。",
@@ -684,13 +939,45 @@
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>の <ruby>天気<rt>てんき</rt></ruby>は よくなかったです。",
             "id": "Cuaca kemarin tidak bagus. (いい→よくなかったです)"
           }
+        ],
+        "displayPattern": "KS-い, KS-な, dan kata benda — Bentuk lampau positif dan negatif",
+        "teachingSections": [
+          {
+            "heading": "Apa yang dimaksud bentuk lampau?",
+            "paragraphs": [
+              "Bentuk lampau digunakan ketika kamu ingin menceritakan keadaan atau identitas yang berlaku pada waktu sebelumnya. Misalnya, “Kemarin dingin”, “Kyoto dahulu tenang”, atau “Kemarin adalah hari libur”.",
+              "Bahasa Jepang mengubah bagian akhir kalimat sesuai jenis katanya. Karena itu, sebelum membentuk kalimat lampau, kenali dulu apakah kata yang digunakan termasuk KS-い, KS-な, atau kata benda."
+            ]
+          },
+          {
+            "heading": "Mengubah KS-い menjadi lampau",
+            "points": [
+              "Untuk bentuk positif lampau, buang い paling akhir lalu tambahkan かったです. Contoh: 寒い menjadi 寒かったです (dingin → dahulu/kemarin dingin).",
+              "Untuk bentuk negatif lampau, ubah い terakhir menjadi くなかったです. Contoh: 寒い menjadi 寒くなかったです (tidak dingin pada waktu itu).",
+              "Jangan menambahkan です lagi setelah かった atau くなかった. Bentuk 寒かったです dan 寒くなかったです sudah lengkap dan sopan.",
+              "いい merupakan pengecualian. Bentuk lampaunya bukan いかった, melainkan よかったです; bentuk negatif lampaunya よくなかったです."
+            ]
+          },
+          {
+            "heading": "Mengubah KS-な dan kata benda",
+            "paragraphs": [
+              "Untuk KS-な, gunakan KS-な + でした dalam bentuk positif lampau. Contoh: 静かでした (dahulu/kemarin tenang). Untuk bentuk negatif, gunakan 静かじゃありませんでした atau bentuk lebih formal 静かではありませんでした.",
+              "Kata benda juga memakai でした untuk positif lampau: 休みでした (kemarin adalah hari libur). Bentuk negatifnya 休みじゃありませんでした atau 休みではありませんでした.",
+              "Perhatikan perbedaannya: KS-な dan kata benda tidak mengubah bagian akhir menjadi かった. Keduanya menggunakan でした atau bentuk negatif じゃありませんでした／ではありませんでした."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengubah KS-な menjadi bentuk かった. Perubahan かった／くなかった digunakan untuk KS-い.",
+          "Jangan menambahkan です setelah かった atau くなかった. Bentuk sopannya sudah lengkap.",
+          "Jangan menulis いかったです untuk いい. Bentuk lampau yang benar adalah よかったです, sedangkan negatif lampaunya よくなかったです."
         ]
       },
       {
         "pattern": "N1 は N2 より A です — N1 lebih ... daripada N2",
         "formula": "hal yang dibandingkan + は + standar pembanding + より + kata sifat + です。<br>N1 は N2 より + KS-い／KS-な + です。",
         "meaning": "N1 lebih ... daripada N2",
-        "explanation": "より diletakkan setelah hal yang menjadi standar pembanding. Topik yang dibandingkan diletakkan sebelum は, sedangkan sifat yang dibandingkan muncul setelah より. Jika kalimat berbunyi A は B より高いです, artinya A lebih tinggi/mahal daripada B. Makna kata sifat menentukan terjemahan yang tepat.",
+        "explanation": "Pola ini membandingkan dua hal. KB1 adalah hal yang sedang dinilai, sedangkan KB2 adalah standar pembanding yang diikuti より. Kata sifat setelahnya menjelaskan sifat yang dimiliki KB1 dibandingkan KB2.",
         "examples": [
           {
             "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>は バスより <ruby>速<rt>はや</rt></ruby>いです。",
@@ -708,13 +995,45 @@
             "kanji": "<ruby>飛行機<rt>ひこうき</rt></ruby>は <ruby>船<rt>ふね</rt></ruby>より <ruby>速<rt>はや</rt></ruby>いです。",
             "id": "Pesawat lebih cepat daripada kapal."
           }
+        ],
+        "displayPattern": "KB1 は KB2 より KS です — Membandingkan dua hal",
+        "teachingSections": [
+          {
+            "heading": "Kapan menggunakan より?",
+            "paragraphs": [
+              "より digunakan ketika kamu ingin mengatakan bahwa satu hal memiliki sifat lebih kuat dibandingkan hal lain. Misalnya, kereta lebih cepat daripada bus atau musim panas lebih panas daripada musim dingin.",
+              "Pola dasarnya adalah hal yang dibandingkan + は + standar pembanding + より + kata sifat + です. Dalam bahasa Indonesia, hasilnya dapat diterjemahkan dengan “lebih ... daripada ...”."
+            ]
+          },
+          {
+            "heading": "Memahami fungsi setiap bagian",
+            "points": [
+              "KB1 adalah hal yang ingin kamu nilai atau bandingkan. Bagian ini ditandai dengan は sebagai topik.",
+              "KB2 adalah standar pembanding. より diletakkan setelah KB2 dan menunjukkan bahwa sifat KB1 dinilai relatif terhadap KB2.",
+              "KS setelah より menjelaskan sifat yang dibandingkan, misalnya 速い (cepat), 暑い (panas), atau 小さい (kecil).",
+              "です menutup kalimat dengan sopan. Kata sifat tetap mengikuti aturan bentuk yang sudah dipelajari."
+            ]
+          },
+          {
+            "heading": "Membaca urutan perbandingan",
+            "paragraphs": [
+              "電車はバスより速いです berarti “Kereta lebih cepat daripada bus”. 電車 adalah hal yang dibandingkan; バス adalah standar pembanding; 速い adalah sifat yang dibandingkan.",
+              "Kamu tidak perlu menambahkan kata “lebih” secara terpisah dalam bahasa Jepang. Hubungan perbandingan sudah ditandai oleh より.",
+              "Jika ingin membandingkan hal lain, pertahankan susunannya lalu ganti kata benda dan kata sifat sesuai maksudmu."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan meletakkan より setelah hal yang ingin dinilai. より mengikuti standar pembanding, yaitu KB2.",
+          "Jangan membalik KB1 dan KB2 karena akan mengubah arah perbandingan.",
+          "Jangan mengira より berarti “paling”. より membandingkan dua hal; ungkapan “paling” dipelajari dengan いちばん."
         ]
       },
       {
         "pattern": "【Pengayaan perbandingan】N1 は N2 ほど Aくないです／Aじゃありません — N1 tidak se-... N2 / N1 tidak se-A seperti N2",
         "formula": "Untuk KS-い: [N1] + は + [N2] + ほど + [KS-い tanpa い] + くないです。<br>Untuk KS-な: [N1] + は + [N2] + ほど + [KS-な] + じゃありません。<br>Lebih formal: KS-な + ではありません。",
         "meaning": "N1 tidak se-... N2 / N1 tidak se-A seperti N2",
-        "explanation": "ほど dipakai bersama predikat negatif untuk menyatakan bahwa tingkat sifat N1 tidak mencapai tingkat sifat N2. Untuk KS-い, ubah い menjadi くないです: 速い → 速くないです. Untuk KS-な, gunakan じゃありません atau ではありません. Kalimat “バスは新幹線ほど速くないです” berarti bus tidak secepat Shinkansen; tidak harus berarti bus lambat secara mutlak. Pola ini melengkapi pola より yang menyatakan “lebih ... daripada ...”. Bagian ini diberi label pengayaan perbandingan agar pengguna dapat membedakannya dari urutan pola inti pelajaran.",
+        "explanation": "ほど digunakan bersama predikat negatif untuk menyatakan bahwa tingkat sifat suatu hal tidak mencapai tingkat hal pembanding. Pola ini melengkapi より, tetapi tetap merupakan bagian pengayaan agar tidak tertukar dengan pola perbandingan inti.",
         "examples": [
           {
             "kanji": "バスは <ruby>新幹線<rt>しんかんせん</rt></ruby>ほど <ruby>速<rt>はや</rt></ruby>くないです。",
@@ -736,13 +1055,44 @@
             "kanji": "きょうは <ruby>昨日<rt>きのう</rt></ruby>ほど <ruby>寒<rt>さむ</rt></ruby>くないです。",
             "id": "Hari ini tidak sedingin kemarin."
           }
+        ],
+        "displayPattern": "Pengayaan: ほど + bentuk negatif — Menyatakan “tidak se-...”",
+        "teachingSections": [
+          {
+            "heading": "Apa arti ほど dalam pola ini?",
+            "paragraphs": [
+              "Pola ほど + bentuk negatif digunakan untuk mengatakan bahwa sesuatu tidak se-tingkat dengan hal pembanding. Misalnya, “Bus tidak secepat Shinkansen”.",
+              "Kalimat ini tidak berarti bus sama sekali tidak cepat. Artinya hanya bahwa kecepatannya tidak mencapai tingkat Shinkansen."
+            ]
+          },
+          {
+            "heading": "Cara membentuknya dengan KS-い dan KS-な",
+            "points": [
+              "Untuk KS-い, letakkan ほど setelah pembanding, lalu ubah kata sifat menjadi bentuk negatif くないです. Contoh: 速い menjadi 速くないです.",
+              "Untuk KS-な, letakkan KS-な setelah ほど lalu gunakan じゃありません atau bentuk lebih formal ではありません. Contoh: 便利じゃありません.",
+              "Pada pola ini, jangan menambahkan な sebelum じゃありません. Bentuknya 便利じゃありません, bukan 便利なじゃありません."
+            ]
+          },
+          {
+            "heading": "Hubungannya dengan より",
+            "paragraphs": [
+              "N1 は N2 より速いです berarti N1 lebih cepat daripada N2. Sebaliknya, N1 は N2 ほど速くないです berarti N1 tidak secepat N2.",
+              "Keduanya membandingkan tingkat sifat, tetapi sudut penyampaiannya berbeda: より menyatakan “lebih ... daripada ...”, sedangkan ほど dengan bentuk negatif menyatakan “tidak se-...”.",
+              "Bagian ini adalah pengayaan perbandingan. Kuasai dahulu pola より, lalu gunakan ほど untuk memahami cara menyatakan perbandingan negatif."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk positif setelah ほど pada pola ini. Predikatnya harus berbentuk negatif.",
+          "Jangan lupa mengubah KS-い menjadi くないです. Bentuk seperti ほど速いです tidak menyampaikan arti “tidak secepat”.",
+          "Jangan menambahkan な sebelum bentuk negatif KS-な. Gunakan 便利じゃありません atau 便利ではありません."
         ]
       },
       {
         "pattern": "N1 と N2 と どちらが A ですか。— N1 のほうが A です — Menanyakan dan menjawab mana yang lebih ... di antara dua pilihan",
         "formula": "Pertanyaan: N1 + と + N2 + と + どちら + が + A + ですか。<br>Jawaban: N1 + の + ほうが + A + です。<br>Jika keduanya sama-sama berlaku: どちらも + A + です。",
         "meaning": "Menanyakan dan menjawab mana yang lebih ... di antara dua pilihan",
-        "explanation": "どちら digunakan ketika pilihan yang dibandingkan berjumlah dua. Partikel と menandai dua pilihan, lalu どちらが menanyakan pihak yang memiliki sifat tersebut. Jawaban umum memakai N のほうが untuk menyebut pihak yang lebih. Jika keduanya sama-sama disukai atau memiliki sifat yang dimaksud, gunakan どちらも. Untuk lebih dari dua pilihan, jangan memakai どちら; gunakan どれ atau bentuk tanya lain yang sesuai.",
+        "explanation": "どちら digunakan untuk menanyakan pilihan yang lebih memiliki suatu sifat di antara dua hal. と menandai kedua pilihan, sedangkan jawaban biasanya memakai N のほうが untuk menyebutkan pilihan yang lebih.",
         "examples": [
           {
             "kanji": "コーヒーと <ruby>紅茶<rt>こうちゃ</rt></ruby>と どちらが <ruby>好<rt>す</rt></ruby>きですか。— コーヒーの ほうが <ruby>好<rt>す</rt></ruby>きです。",
@@ -760,13 +1110,44 @@
             "kanji": "コーヒーと <ruby>紅茶<rt>こうちゃ</rt></ruby>と どちらが <ruby>好<rt>す</rt></ruby>きですか。— どちらも <ruby>好<rt>す</rt></ruby>きじゃありません。",
             "id": "Mana yang lebih kamu sukai, kopi atau teh? — Saya tidak suka keduanya."
           }
+        ],
+        "displayPattern": "KB1 と KB2 と どちらが KS ですか — Memilih di antara dua hal",
+        "teachingSections": [
+          {
+            "heading": "Kapan memakai どちら?",
+            "paragraphs": [
+              "Gunakan どちら ketika pilihan yang dibandingkan ada dua. Misalnya, kamu ingin menanyakan mana yang lebih disukai antara kopi dan teh, atau mana yang lebih panas antara Jepang dan Indonesia.",
+              "Pola pertanyaannya adalah N1 と N2 と どちらが + sifat + ですか. Dua partikel と menandai dua pilihan yang sedang dibandingkan."
+            ]
+          },
+          {
+            "heading": "Memahami どちら dan のほうが",
+            "points": [
+              "どちら berarti “yang mana di antara dua pilihan?”. Kata ini meminta lawan bicara menentukan salah satu dari dua hal.",
+              "のほうが digunakan dalam jawaban untuk menunjukkan pilihan yang lebih memiliki sifat tersebut. Misalnya, コーヒーのほうが好きです berarti “Saya lebih suka kopi”.",
+              "Bagian のほうが menyebutkan sisi/pilihan yang lebih sesuai. Setelahnya, gunakan sifat yang sedang dibandingkan, seperti 好きです atau 暑いです."
+            ]
+          },
+          {
+            "heading": "Jika keduanya sama atau pilihannya lebih dari dua",
+            "paragraphs": [
+              "Jika kedua pilihan sama-sama memiliki sifat yang ditanyakan, kamu dapat menjawab どちらも + sifat. Contohnya, どちらも好きです = “Saya suka keduanya”.",
+              "Jika sama-sama tidak disukai, どちらも好きじゃありません berarti “Saya tidak suka keduanya”. Perhatikan bentuk negatifnya agar makna jawaban tidak terbalik.",
+              "Untuk memilih di antara lebih dari dua benda, どちら tidak cocok karena kata ini digunakan untuk dua pilihan. Gunakan どれ atau どの + kata benda sesuai susunannya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai どちら ketika pilihan yang dibandingkan lebih dari dua. Gunakan どれ atau bentuk pertanyaan lain yang sesuai.",
+          "Jangan menghilangkan と setelah pilihan dalam pola pertanyaan dasar. Kedua benda ditandai sebagai pilihan dengan と.",
+          "Jangan tertukar antara どちらも dan のほうが. どちらも berarti keduanya; のほうが menunjuk salah satu yang lebih."
         ]
       },
       {
         "pattern": "N1 で N2 が いちばん A です — N2 paling ... di antara kelompok N1",
         "formula": "kelompok + で + hal yang paling + が + いちばん + kata sifat + です。<br>Pertanyaan: kelompok + で + 何／どれ／だれ + が + いちばん + A + ですか。",
         "meaning": "N2 paling ... di antara kelompok N1",
-        "explanation": "で membatasi kelompok yang sedang dibandingkan, misalnya olahraga, buah, atau musim. いちばん berarti “paling”. Setelah kelompok dengan で, sebutkan hal yang paling menonjol menggunakan が. Gunakan 何 untuk menanyakan benda/hal, どれ untuk memilih benda tertentu, dan だれ untuk orang.",
+        "explanation": "で menunjukkan kelompok yang menjadi lingkup perbandingan, sedangkan いちばん berarti “paling”. Hal yang paling memiliki sifat tersebut ditandai dengan が.",
         "examples": [
           {
             "kanji": "<ruby>果物<rt>くだもの</rt></ruby>で マンゴーが いちばん <ruby>好<rt>す</rt></ruby>きです。",
@@ -784,13 +1165,44 @@
             "kanji": "<ruby>果物<rt>くだもの</rt></ruby>の <ruby>中<rt>なか</rt></ruby>で、ぶどうが いちばん <ruby>好<rt>す</rt></ruby>きです。",
             "id": "Di antara buah-buahan, saya paling suka anggur."
           }
+        ],
+        "displayPattern": "KB1 で KB2 が いちばん KS です — Menyatakan yang paling",
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi いちばん?",
+            "paragraphs": [
+              "いちばん berarti “paling”. Gunakan pola ini ketika ingin menyebutkan satu hal yang memiliki tingkat sifat tertinggi di antara anggota suatu kelompok.",
+              "Misalnya, “Di antara buah-buahan, saya paling suka mangga” atau “Di antara olahraga, sepak bola paling menarik”."
+            ]
+          },
+          {
+            "heading": "Memahami で, が, dan いちばん",
+            "points": [
+              "Kelompok + で menunjukkan lingkup yang sedang dibandingkan. Contohnya, 果物で berarti “di antara buah-buahan”, sedangkan クラスで berarti “di kelas”.",
+              "Hal yang paling menonjol disebutkan setelah kelompok dan ditandai dengan が. Bagian ini menjawab “yang mana” atau “siapa” dalam kelompok tersebut.",
+              "いちばん diletakkan sebelum kata sifat untuk menyatakan tingkat paling tinggi, misalnya いちばん好き (paling disukai) atau いちばんおもしろい (paling menarik)."
+            ]
+          },
+          {
+            "heading": "Mengajukan pertanyaan tentang yang paling",
+            "paragraphs": [
+              "Untuk menanyakan benda atau hal yang paling, gunakan 何 atau どれ sesuai konteks. Untuk menanyakan orang, gunakan だれ. Contohnya, クラスでだれがいちばん背が高いですか.",
+              "Jawaban menyebutkan kelompok yang dibandingkan, hal yang paling menonjol, lalu sifatnya. Kamu juga dapat memakai の中で untuk menegaskan makna “di dalam kelompok”.",
+              "Jangan tertukar dengan より. より membandingkan satu hal dengan standar pembanding; いちばん memilih yang paling di antara suatu kelompok."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai で untuk menunjukkan kelompok lalu melupakan が pada hal yang dipilih sebagai yang paling dalam pola dasar.",
+          "Jangan menerjemahkan いちばん sebagai “lebih”. Maknanya “paling”, yaitu tingkat tertinggi dalam kelompok.",
+          "Jangan menggunakan どちら untuk kelompok yang berisi lebih dari dua pilihan. Gunakan 何, どれ, atau だれ sesuai hal yang ditanyakan."
         ]
       },
       {
         "pattern": "Ungkapan pendukung: まだ（masih／belum） — Menyatakan keadaan yang masih berlangsung atau sesuatu yang belum terjadi",
         "formula": "まだ + kalimat positif = masih ...。<br>まだ + kalimat negatif = belum ...。",
         "meaning": "Menyatakan keadaan yang masih berlangsung atau sesuatu yang belum terjadi",
-        "explanation": "まだ bukan pola perbandingan. Kata ini dipakai sebagai keterangan waktu/aspek. Dengan predikat positif, まだ berarti “masih”. Dengan predikat negatif, artinya “belum”. Perhatikan bentuk predikat setelah まだ agar maknanya tidak tertukar.",
+        "explanation": "まだ adalah keterangan yang maknanya bergantung pada bentuk setelahnya. Dengan kalimat positif, まだ biasanya berarti “masih”; dengan kalimat negatif, まだ berarti “belum”. Ungkapan ini merupakan pendukung, bukan pola perbandingan utama.",
         "examples": [
           {
             "kanji": "まだ <ruby>寒<rt>さむ</rt></ruby>いです。",
@@ -808,6 +1220,37 @@
             "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は まだ <ruby>宿題<rt>しゅくだい</rt></ruby>を していません。",
             "id": "Adik laki-laki saya belum mengerjakan PR."
           }
+        ],
+        "displayPattern": "Ungkapan pendukung: まだ — Menyatakan “masih” atau “belum”",
+        "teachingSections": [
+          {
+            "heading": "Mengapa まだ bisa berarti “masih” dan “belum”?",
+            "paragraphs": [
+              "まだ menunjukkan bahwa suatu keadaan atau situasi berlanjut sampai saat pembicaraan. Jika setelahnya kalimat positif, maknanya biasanya “masih”.",
+              "Jika setelahnya kalimat negatif, まだ biasanya bermakna “belum”. Karena itu, jangan menerjemahkan まだ hanya dengan satu arti tanpa melihat bentuk kalimat setelahnya."
+            ]
+          },
+          {
+            "heading": "Membaca まだ dengan kalimat positif dan negatif",
+            "points": [
+              "まだ寒いです berarti “Masih dingin”. Keadaan dingin masih berlangsung sampai sekarang.",
+              "まだ暑くないです berarti “Masih belum panas” atau “Belum panas”. Bentuk negatif menunjukkan bahwa keadaan panas belum terjadi.",
+              "Dalam contoh tindakan, まだ帰っていません berarti “Belum pulang”. Bentuk 帰っていません merupakan bentuk kata kerja yang akan dipelajari lebih lanjut; pada bagian ini, fokuslah pada fungsi まだ yang menyatakan “belum”."
+            ]
+          },
+          {
+            "heading": "Hubungannya dengan もう",
+            "paragraphs": [
+              "もう sering digunakan untuk menyatakan bahwa sesuatu sudah terjadi atau sudah selesai. Sebaliknya, まだ dengan bentuk negatif menyampaikan bahwa hal itu belum terjadi.",
+              "Contoh sederhananya: もう食べました berarti “Sudah makan”, sedangkan まだ食べていません berarti “Belum makan”. Bentuk kata kerja pada contoh kedua merupakan pengayaan; inti yang perlu diingat adalah perbedaan makna もう dan まだ.",
+              "Bagian まだ ditempatkan sebelum informasi yang diterangkan. Perhatikan bentuk positif atau negatif setelahnya agar terjemahannya tepat."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menerjemahkan まだ selalu sebagai “masih”. Jika diikuti kalimat negatif, maknanya sering “belum”.",
+          "Jangan mengabaikan bentuk setelah まだ. Bentuk positif dan negatif menghasilkan terjemahan yang berbeda.",
+          "Jangan menyamakan まだ dengan もう. もう biasanya berarti sudah, sedangkan まだ dapat berarti masih atau belum."
         ]
       }
     ],
@@ -1244,7 +1687,43 @@
         "imageQuery": "first time",
         "imageUrl": "https://loremflickr.com/400/300/first-time"
       }
-    ]
+    ],
+    "intro": {
+      "paragraphs": [
+        "Pada bab ini, kamu akan belajar menceritakan keadaan atau identitas pada masa lalu, lalu membandingkan dua hal atau lebih. Misalnya, kamu ingin mengatakan bahwa kemarin cuacanya dingin, suatu tempat dahulu tenang, kereta lebih cepat daripada bus, atau satu buah paling kamu sukai.",
+        "Untuk bentuk lampau, bahasa Jepang memiliki aturan yang berbeda antara KS-い, KS-な, dan kata benda. Kamu akan mempelajari bentuk positif dan negatifnya, termasuk perubahan khusus pada kata いい.",
+        "Setelah itu, kamu akan belajar menyatakan perbandingan dengan より, menanyakan mana yang lebih di antara dua pilihan dengan どちら, serta menyatakan yang paling dalam suatu kelompok dengan いちばん. Ada pula ungkapan pendukung ほど dan まだ; keduanya diberi penjelasan terpisah agar tidak tertukar dengan pola inti.",
+        "Kunci bab ini adalah mengenali jenis kata dan jumlah pilihan yang sedang dibicarakan. Dengan begitu, kamu bisa memilih bentuk lampau, pembanding, atau kata tanya yang tepat."
+      ],
+      "goals": [
+        "Membentuk KS-い dalam bentuk lampau positif dan negatif.",
+        "Membentuk KS-な dan kata benda dalam bentuk lampau positif dan negatif.",
+        "Mengingat pengecualian perubahan いい menjadi よかった／よくなかった.",
+        "Membandingkan dua hal dengan より.",
+        "Memahami ungkapan pengayaan ほど + bentuk negatif.",
+        "Menanyakan dan menjawab pilihan yang lebih ... di antara dua hal dengan どちら.",
+        "Menyatakan hal yang paling ... dalam sebuah kelompok dengan いちばん.",
+        "Membedakan makna まだ “masih/belum” berdasarkan bentuk kalimat setelahnya."
+      ]
+    },
+    "conclusion": {
+      "title": "Rangkuman Bab 12",
+      "paragraphs": [
+        "Untuk bentuk lampau, KS-い mengubah い menjadi かった atau くなかった. KS-な dan kata benda memakai でした untuk bentuk positif, serta じゃありませんでした／ではありませんでした untuk bentuk negatif. Kata いい memiliki bentuk khusus: よかった dan よくなかった.",
+        "Dalam perbandingan, より menunjukkan standar pembanding sehingga pola N1 は N2 より A です berarti N1 lebih A daripada N2. Untuk dua pilihan, gunakan どちら dan jawab dengan のほうが; untuk memilih yang paling dalam suatu kelompok, gunakan で dan いちばん.",
+        "Ungkapan pendukung ほど + bentuk negatif menyatakan “tidak se-...”, sedangkan まだ dapat berarti “masih” atau “belum” tergantung bentuk setelahnya. Pelajari keduanya sebagai pelengkap setelah memahami pola inti."
+      ],
+      "keyPoints": [
+        "KS-い lampau positif: ～かったです; lampau negatif: ～くなかったです.",
+        "KS-な dan kata benda lampau positif: ～でした; lampau negatif: ～じゃありませんでした／～ではありませんでした.",
+        "いい berubah menjadi よかったです dan よくなかったです.",
+        "より mengikuti standar pembanding: N1 は N2 より A です.",
+        "ほど dengan predikat negatif berarti “tidak se-...”.",
+        "どちら digunakan untuk dua pilihan; のほうが menyebutkan pilihan yang lebih.",
+        "で membatasi kelompok perbandingan; いちばん berarti paling.",
+        "まだ + kalimat positif biasanya berarti masih; まだ + kalimat negatif biasanya berarti belum."
+      ]
+    }
   },
   {
     "bab": 13,
