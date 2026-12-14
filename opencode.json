@@ -1,0 +1,39 @@
+﻿{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama Local",
+      "options": {
+        "baseURL": "http://localhost:11434/v1"
+      },
+      "models": {
+        "qwen2.5-coder-16k": {
+          "name": "Qwen 2.5 Coder 7B (16k)",
+          "tools": true,
+          "reasoning": false
+        },
+        "qwen3-8b-16k": {
+          "name": "Qwen 3 8B (16k)",
+          "tools": true,
+          "reasoning": false
+        },
+        "qwen3-8b-8k": {
+          "name": "Qwen 3 8B (8k)",
+          "tools": true,
+          "reasoning": false
+        }
+      }
+    }
+  },
+  "mcp": {
+    "duckduckgo": {
+      "type": "local",
+      "command": ["uvx", "duckduckgo-mcp-server"],
+      "enabled": true
+    }
+  },
+  "tools": {
+  "tinyfish*": false
+}
+}
