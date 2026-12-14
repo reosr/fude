@@ -2691,6 +2691,39 @@
             "kanji": "あの <ruby>人<rt>ひと</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>ではないそうです。",
             "id": "Katanya orang itu bukan guru."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Kabar yang didengar dengan そうです",
+            "paragraphs": [
+              "普通形 + そうです digunakan untuk meneruskan informasi yang didengar dari orang lain, berita, pengumuman, atau sumber tertentu. Maknanya “katanya ...” atau “menurut informasi ...”. Pembicara tidak menyatakan bahwa ia melihat sendiri peristiwanya."
+            ],
+            "points": [
+              "Kata kerja: bentuk biasa + そうです.",
+              "KS-い: bentuk biasa + そうです.",
+              "KS-な dan kata benda positif: tambahkan だ sebelum そうです.",
+              "Negatif dan lampau mengikuti bentuk biasa, misalnya 来ないそうです／休みだったそうです."
+            ]
+          },
+          {
+            "heading": "Menyebutkan sumber informasi",
+            "paragraphs": [
+              "Sumber kabar dapat disebutkan dengan ～によると atau ～の話では. Ungkapan ini membantu menjelaskan dari mana informasi diperoleh."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Bedakan dari そうです Bab 43",
+            "paragraphs": [
+              "Bab 43 memakai pangkal ます + そうです untuk dugaan berdasarkan penampilan: 雨が降りそうです (kelihatannya akan hujan). Bab 47 memakai bentuk biasa + そうです untuk kabar: 雨が降るそうです (katanya akan hujan)."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Untuk kabar, gunakan bentuk biasa + そうです; jangan memakai pangkal ます seperti dugaan Bab 43.",
+          "KS-な dan kata benda positif membutuhkan だ sebelum そうです.",
+          "Jangan menyimpulkan bahwa pembicara melihat sendiri peristiwa; pola ini meneruskan informasi."
         ]
       },
       {
@@ -2731,6 +2764,39 @@
             "kanji": "この <ruby>料理<rt>りょうり</rt></ruby>は <ruby>辛<rt>から</rt></ruby>い ようです。",
             "id": "Masakan ini tampaknya pedas."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Dugaan berdasarkan bukti dengan ようです",
+            "paragraphs": [
+              "普通形 + ようです digunakan ketika pembicara menyimpulkan sesuatu berdasarkan tanda, bukti, atau keadaan yang diamati. Maknanya “sepertinya” atau “tampaknya”, dengan dasar yang dapat dijelaskan."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara menyambungkan jenis kata",
+            "paragraphs": [
+              "Kata kerja dan KS-い memakai bentuk biasa + ようです. KS-な memakai な sebelum ようです, sedangkan kata benda memakai の: 静かなようです／休みのようです."
+            ],
+            "points": [
+              "Kata kerja: 来たようです.",
+              "KS-い: 寒いようです.",
+              "KS-な: 静かなようです.",
+              "Kata benda: 休みのようです."
+            ]
+          },
+          {
+            "heading": "Bedakan dari kabar そうです",
+            "paragraphs": [
+              "そうです menyampaikan informasi dari sumber lain, sedangkan ようです menunjukkan kesimpulan pembicara berdasarkan keadaan atau bukti. Pilih bentuk sesuai cara informasi itu diperoleh."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "ようです membutuhkan な untuk KS-な dan の untuk kata benda.",
+          "Jangan menyamakan bukti yang diamati dengan kabar yang didengar.",
+          "Gunakan bentuk biasa sebelum ようです."
         ]
       },
       {
@@ -2767,6 +2833,38 @@
             "kanji": "<ruby>海<rt>うみ</rt></ruby>の <ruby>近<rt>ちか</rt></ruby>くで <ruby>潮<rt>しお</rt></ruby>の においが します。",
             "id": "Tercium bau air laut di dekat pantai."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyatakan suara, bau, rasa, atau sensasi dengan がします",
+            "paragraphs": [
+              "Nがします digunakan untuk menyampaikan sesuatu yang tertangkap oleh pancaindra. Maknanya dapat berupa “terdengar suara ...”, “tercium bau ...”, “terasa rasa ...”, atau “ada sensasi ...”."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Kata benda yang sering dipakai",
+            "paragraphs": [
+              "Pola ini sering menggunakan 音 (suara), 声 (suara manusia), におい／匂い (bau), 味 (rasa), atau 感じ (kesan/sensasi)."
+            ],
+            "points": [
+              "隣の部屋から音がします: terdengar suara dari kamar sebelah.",
+              "花のいい匂いがします: tercium aroma bunga yang harum.",
+              "薬は苦い味がします: obat terasa pahit."
+            ]
+          },
+          {
+            "heading": "Menggunakan から untuk sumber",
+            "paragraphs": [
+              "Jika menyebutkan tempat atau sumber suara/bau, から dapat menandai asalnya: 隣の部屋から音がします. Benda atau topik yang memiliki sensasi juga dapat diletakkan sebelum は."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Gunakan kata benda indra seperti 音, 声, におい, 味, atau 感じ.",
+          "Jangan mengira がします selalu berarti “membuat”; pada pola ini ia menandai sensasi yang tertangkap.",
+          "Jika menyebut sumber suara/bau, gunakan から sesuai susunan."
         ]
       },
       {
@@ -2803,6 +2901,38 @@
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは まだ <ruby>学生<rt>がくせい</rt></ruby>らしいです。",
             "id": "Sepertinya Tanaka masih seorang pelajar."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Mengungkapkan kesan dengan らしいです",
+            "paragraphs": [
+              "らしいです dapat menyampaikan dugaan atau kabar berdasarkan informasi yang didengar/dikumpulkan. Dalam contoh pengayaan ini, maknanya dapat berupa “katanya ...” atau “sepertinya ...”."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara menyambungkan",
+            "paragraphs": [
+              "Kata benda + らしいです. Kata kerja dan KS-い bentuk biasa + らしいです. KS-な dapat langsung memakai らしいです pada bentuk seperti 元気らしいです. Contoh: 明日は雨らしいです."
+            ],
+            "points": [
+              "N + らしいです.",
+              "Klausa biasa + らしいです.",
+              "Perhatikan konteks untuk mengetahui apakah maknanya kabar atau kesimpulan dari ciri."
+            ]
+          },
+          {
+            "heading": "Status sebagai pengayaan",
+            "paragraphs": [
+              "らしい memiliki beberapa penggunaan dan nuansa. Pada bagian ini, fokusnya adalah kesan atau informasi yang didapat secara tidak langsung. Jangan mencampurnya dengan ～らしい yang berarti “khas/berciri seperti ...” pada konteks lain."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Jangan mencampur らしい (dugaan/kabar) dengan makna “khas” tanpa melihat konteks.",
+          "Perhatikan bentuk yang mendahului らしいです.",
+          "Bagian ini pengayaan; jangan menganggap semua makna らしい dibahas di sini."
         ]
       },
       {
@@ -2839,6 +2969,38 @@
             "kanji": "あの <ruby>雲<rt>くも</rt></ruby>は わたあめみたいです。",
             "id": "Awan itu seperti gulali kapas."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Ungkapan percakapan dengan みたいです",
+            "paragraphs": [
+              "みたいです digunakan dalam percakapan untuk menyatakan kemiripan atau dugaan. Maknanya bergantung pada konteks: “seperti ...” atau “sepertinya ...”. Bentuk ini terasa lebih kasual daripada ようです."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara menyambungkan",
+            "paragraphs": [
+              "Kata benda + みたいです. Kata kerja dan KS-い bentuk biasa + みたいです. KS-な langsung diikuti みたいです: 静かみたいです. Sebagai keterangan cara, gunakan みたいに: 子どもみたいに笑います."
+            ],
+            "points": [
+              "N + みたいです: seperti N.",
+              "Klausa biasa + みたいです: sepertinya ...",
+              "N + みたいに + V: melakukan seperti N."
+            ]
+          },
+          {
+            "heading": "Perbedaan みたいです dan ようです",
+            "paragraphs": [
+              "Keduanya dapat menyatakan dugaan, tetapi みたいです lebih sering digunakan dalam percakapan santai. ようです terasa lebih netral atau lebih formal. Untuk tulisan resmi, ようです biasanya lebih sesuai."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "みたいです lebih kasual daripada ようです; jangan memilihnya untuk semua tulisan formal.",
+          "Untuk KS-な, gunakan bentuk dasar + みたいです tanpa な.",
+          "みたいに menerangkan cara, sedangkan みたいです menyatakan kemiripan atau dugaan."
         ]
       }
     ],
@@ -2989,6 +3151,38 @@
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は <ruby>留学生<rt>りゅうがくせい</rt></ruby>を <ruby>教室<rt>きょうしつ</rt></ruby>へ <ruby>来<rt>こ</rt></ruby>させました。",
             "id": "Guru menyuruh mahasiswa asing datang ke kelas. (Kelompok III: 来る → 来させる)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyatakan kausatif: menyuruh atau mengizinkan",
+            "paragraphs": [
+              "使役形 (bentuk kausatif) digunakan ketika seseorang membuat orang lain melakukan sesuatu. Maknanya dapat berupa “menyuruh”, “membiarkan”, atau “mengizinkan”, tergantung hubungan sosial dan konteks."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Membentuk tiga kelompok kata kerja",
+            "paragraphs": [
+              "Kelompok I mengubah bunyi akhir ke baris あ + せる; khusus kata kerja berakhiran う berubah menjadi わせる. Kelompok II menghilangkan る + させる. Kelompok III: する → させる dan 来る → 来させる (こさせる)."
+            ],
+            "points": [
+              "書く → 書かせる; 読む → 読ませる; 買う → 買わせる.",
+              "食べる → 食べさせる; 見る → 見させる.",
+              "する → させる; 来る → 来させる."
+            ]
+          },
+          {
+            "heading": "Menentukan makna dari konteks",
+            "paragraphs": [
+              "Kausatif tidak selalu berarti memaksa. Guru dapat menyuruh murid membaca, sedangkan orang tua dapat mengizinkan anak bermain. Perhatikan siapa yang memberi izin/perintah dan apakah tindakan itu diwajibkan atau diperbolehkan."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Kelompok kata kerja menentukan perubahan kausatif; jangan memakai satu rumus untuk semuanya.",
+          "Kata kerja berakhiran う menjadi わせる, bukan あせる.",
+          "Kausatif dapat berarti menyuruh atau mengizinkan; periksa konteks."
         ]
       },
       {
@@ -3025,6 +3219,38 @@
             "kanji": "この <ruby>部分<rt>ぶぶん</rt></ruby>を <ruby>確認<rt>かくにん</rt></ruby>させて ください。",
             "id": "Tolong izinkan saya memeriksa bagian ini."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Meminta izin dengan bentuk kausatif",
+            "paragraphs": [
+              "V kausatif + ていただけませんか digunakan untuk meminta izin dengan sangat sopan: “Bisakah Anda mengizinkan saya ...?”. V kausatif + てください meminta izin secara lebih langsung."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara menyusun permintaan",
+            "paragraphs": [
+              "Bentuk kata kerja ke kausatif. Ubah bentuk kausatif ke bentuk て. Tambahkan いただけませんか atau ください. Contoh: 休ませます → 休ませていただけませんか."
+            ],
+            "points": [
+              "帰らせていただけませんか: bisakah saya diizinkan pulang?",
+              "説明させてください: izinkan saya menjelaskan.",
+              "Gunakan pembuka seperti すみませんが untuk melembutkan permintaan."
+            ]
+          },
+          {
+            "heading": "Menentukan siapa yang melakukan tindakan",
+            "paragraphs": [
+              "Pada pola ini, pembicara meminta izin untuk dirinya sendiri melakukan tindakan. Jangan tertukar dengan kausatif biasa yang menyatakan bahwa pembicara menyuruh atau mengizinkan orang lain melakukan sesuatu."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Buat bentuk kausatif terlebih dahulu, baru ubah ke bentuk て.",
+          "Pola ini meminta izin pembicara untuk melakukan tindakan; jangan membacanya sebagai perintah kepada lawan bicara.",
+          "ください lebih langsung, sedangkan いただけませんか lebih halus."
         ]
       },
       {
@@ -3061,6 +3287,38 @@
             "kanji": "<ruby>学生<rt>がくせい</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>に <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>何度<rt>なんど</rt></ruby>も <ruby>書<rt>か</rt></ruby>かされました。",
             "id": "Murid dipaksa guru menulis kanji berkali-kali."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Makna kausatif-pasif",
+            "paragraphs": [
+              "使役受身形 menyatakan bahwa seseorang dipaksa atau terpaksa melakukan suatu tindakan oleh pihak lain. Bentuk ini menggabungkan makna kausatif dan pasif."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Cara membentuk",
+            "paragraphs": [
+              "Kelompok I: bentuk a-row + せられる; bentuk pendek a-row + される juga umum pada banyak kata kerja. Kelompok II: hilangkan る + させられる. Kelompok III: する → させられる; 来る → 来させられる."
+            ],
+            "points": [
+              "書く → 書かせられる／書かされる.",
+              "食べる → 食べさせられる.",
+              "する → させられる."
+            ]
+          },
+          {
+            "heading": "Nuansa terpaksa",
+            "paragraphs": [
+              "Pola ini menyoroti orang yang harus melakukan tindakan karena perintah atau tekanan pihak lain. Karena bentuknya panjang, kuasai kausatif biasa terlebih dahulu sebelum mempelajari kausatif-pasif."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Kausatif-pasif menyatakan pihak yang terpaksa melakukan tindakan; jangan menyamakan dengan kausatif biasa.",
+          "Kelompok I memiliki bentuk panjang dan bentuk pendek yang lazim; pastikan bentuknya sesuai kata kerja.",
+          "Pelajari bentuk kausatif biasa terlebih dahulu sebelum membentuk kausatif-pasif."
         ]
       }
     ],
