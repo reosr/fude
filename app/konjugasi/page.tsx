@@ -1105,11 +1105,11 @@ return (
                     romaji={selectedVerb.romaji}
                     translation={selectedVerb.meaning}
                     contentClassName="block w-full text-center"
-                    kanaClassName="mt-1 font-mincho text-xl sm:text-2xl md:text-3xl text-[#D6AD4F] leading-relaxed break-words"
+                    kanaClassName="mt-1 font-mincho text-base sm:text-xl md:text-2xl text-[#D6AD4F] leading-relaxed break-words"
                     romajiClassName="mt-1 text-sm md:text-lg text-[#A3A099] break-words"
                     translationClassName="mt-2 text-sm md:text-base text-[#A3A099] leading-relaxed break-words"
                   >
-                    <FitText maxSize={88} minSize={28} className="font-mincho text-[#EAE6DD]">{selectedVerb.kanji}</FitText>
+                    <FitText maxSize={60} minSize={28} className="font-mincho text-[#EAE6DD]">{selectedVerb.kanji}</FitText>
                   </JapaneseReading>
                 </div>
                 <div
