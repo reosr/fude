@@ -1,4 +1,6 @@
 import type { GrammarColorSegment, GrammarPatternVisual, GrammarRole } from "@/components/GrammarPatternDisplay";
+import { MINNA_EXAMPLE_SEGMENTS } from "@/lib/minna-example-segments";
+import { getMinnaExampleColors } from "@/lib/minna-example-colors";
 
 const s = (text: string, role?: GrammarRole): GrammarColorSegment => ({
   text,
@@ -4847,6 +4849,11 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   },
 };
 
+/** Teks contoh tanpa furigana, tag, dan spasi — dipakai mencocokkan pemecahan kalimat tersimpan. */
+function visibleExampleText(html: string): string {
+  return html.replace(/<rt>.*?<\/rt>/g, "").replace(/<[^>]+>/g, "").replace(/\s+/g, "");
+}
+
 function inferMinnaExampleRole(bab: number, pattern: string): GrammarRole {
   const text = pattern.toLowerCase();
   if (/(jumlah|penghitung|frekuensi|durasi|waktu tempuh|ぐらい|だけ)/i.test(text)) return "quantity";
@@ -4881,13 +4888,20 @@ export function getMinnaGrammarVisual(
   // yang kebetulan muncul di contoh (misalnya あります dapat mengalahkan pola jumlah).
   const primaryRole = role;
   const meaningTargets = getIndonesianMeaningTargets(pattern, primaryRole);
-  const visualExamples = examples.map((item) => {
+  const visualExamples = examples.map((item, exampleIndex) => {
     // Sorot penanda pola pada kalimat Jepang dan padanan maknanya di bahasa Indonesia.
     const japanese = (item.kanji ?? "").trim();
     const translation = (item.id ?? item.translation ?? "").trim();
+    const annotated = getMinnaExampleColors(key, japanese, translation);
+    if (annotated) return annotated;
     return example(
       // Jangan mewarnai seluruh kalimat sebagai fallback ketika token pola tidak ditemukan.
-      japanese ? highlightHtmlWithTargets(japanese, exampleTargets) : [],
+      // Bab yang sudah dipecah per bagian kalimat memakai pemecahan tersimpan selama teks contoh tidak berubah.
+      (() => {
+        const stored = MINNA_EXAMPLE_SEGMENTS[key]?.[exampleIndex];
+        if (stored && stored.src === visibleExampleText(japanese)) return stored.segs;
+        return japanese ? highlightHtmlWithTargets(japanese, exampleTargets) : [];
+      })(),
       translation ? highlightHtmlWithTargets(translation, meaningTargets) : [],
     );
   });

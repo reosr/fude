@@ -1,0 +1,3401 @@
+import type { GrammarColorSegment, GrammarRole } from "@/components/GrammarPatternDisplay";
+
+// Pemecahan warna per bagian kalimat untuk contoh Minna bab 11+. Format: [kode:teks].
+// Spasi dan furigana diambil dari data bab; di sini cukup teks polosnya.
+const ROLES: Record<string, GrammarRole> = {
+  t: "topic", s: "subject", o: "object", a: "action", p: "predicate", l: "location",
+  d: "destination", m: "method", w: "time", n: "quantity", r: "relation",
+  q: "question", x: "modifier", y: "reason", e: "polite",
+};
+
+export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
+  "11:0": [
+    [
+      "[s:りんごが][n:三つ][a:あります]。",
+      "[a:Ada] [n:tiga buah] [s:apel]. (benda umum)"
+    ],
+    [
+      "[s:子どもが][n:二人][a:います]。",
+      "[a:Ada] [n:dua orang] [s:anak]. (orang)"
+    ],
+    [
+      "[l:教室に][s:学生が][q:何人][a:いますか]。",
+      "[a:Ada] [q:berapa orang] [s:pelajar] [l:di kelas]? (pertanyaan orang)"
+    ],
+    [
+      "[o:切手を][n:五枚][a:買いました]。",
+      "[t:Saya] [a:membeli] [n:lima lembar] [o:perangko]. (benda datar)"
+    ],
+    [
+      "[l:駐車場に][s:車が][n:二台][a:あります]。",
+      "[a:Ada] [n:dua] [s:mobil] [l:di tempat parkir]. (kendaraan/mesin)"
+    ],
+    [
+      "[o:ジュースを][n:一本][a:ください]。",
+      "[a:Tolong beri saya] [n:satu botol] [o:jus]. (benda panjang/wadah)"
+    ],
+    [
+      "[s:猫が][n:三匹][a:います]。",
+      "[a:Ada] [n:tiga ekor] [s:kucing]. (hewan kecil)"
+    ],
+    [
+      "[o:本を][n:一冊][a:読みました]。",
+      "[t:Saya] [a:membaca] [n:satu] [o:buku]. (buku/jilid)"
+    ]
+  ],
+  "11:1": [
+    [
+      "[l:机の上に][s:本が][n:三冊][a:あります]。",
+      "[a:Ada] [n:tiga] [s:buku] [l:di atas meja]."
+    ],
+    [
+      "[o:切手を][n:五枚][a:買いました]。",
+      "[t:Saya] [a:membeli] [n:lima lembar] [o:perangko]."
+    ],
+    [
+      "[x:80円の][o:切手を][n:一枚][a:ください]。",
+      "[a:Tolong beri saya] [n:satu lembar] [o:perangko] [x:seharga 80 yen]."
+    ],
+    [
+      "[l:会議室に][q:何人][a:いますか]。",
+      "[a:Ada] [q:berapa orang] [l:di ruang rapat]?"
+    ],
+    [
+      "[l:机の上に][s:花瓶が][n:二つ][a:あります]。",
+      "[a:Ada] [n:dua] [s:vas bunga] [l:di atas meja]."
+    ],
+    [
+      "[l:スーパーで][o:卵を][n:六つ][a:買いました]。",
+      "[t:Saya] [a:membeli] [n:enam butir] [o:telur] [l:di supermarket]."
+    ],
+    [
+      "[l:会議室に][s:先生が][n:三人][a:います]。",
+      "[a:Ada] [n:tiga orang] [s:guru] [l:di ruang rapat]."
+    ]
+  ],
+  "11:2": [
+    [
+      "[w:一週間に][n:一回][o:テニスを][a:します]。",
+      "[t:Saya] [a:bermain] [o:tenis] [n:satu kali] [w:seminggu]."
+    ],
+    [
+      "[w:一か月に][n:二回][o:映画を][a:見ます]。",
+      "[t:Saya] [a:menonton] [o:film] [n:dua kali] [w:sebulan]."
+    ],
+    [
+      "[w:一日に][n:三回][o:薬を][a:飲みます]。",
+      "[t:Saya] [a:minum] [o:obat] [n:tiga kali] [w:sehari]."
+    ],
+    [
+      "[w:一週間に][q:何回][o:日本語を][a:勉強しますか]。",
+      "[q:Berapa kali] [w:seminggu] [t:kamu] [a:belajar] [o:bahasa Jepang]?"
+    ],
+    [
+      "[w:一週間に][n:三回][o:サッカーを][a:します]。",
+      "[t:Saya] [a:bermain] [o:sepak bola] [n:tiga kali] [w:seminggu]."
+    ],
+    [
+      "[w:一か月に][n:一回][d:歯医者へ][a:行きます]。",
+      "[t:Saya] [a:pergi] [d:ke dokter gigi] [n:satu kali] [w:sebulan]."
+    ],
+    [
+      "[w:一年に][n:二回][d:国へ][a:帰ります]。",
+      "[t:Saya] [a:pulang] [d:ke negara asal] [n:dua kali] [w:setahun]."
+    ]
+  ],
+  "11:3": [
+    [
+      "[l:日本で][w:三か月][o:日本語を][a:勉強しました]。",
+      "[t:Saya] [a:belajar] [o:bahasa Jepang] [w:selama tiga bulan] [l:di Jepang]."
+    ],
+    [
+      "[w:毎日][w:二時間][o:日本語を][a:勉強します]。",
+      "[t:Saya] [a:belajar] [o:bahasa Jepang] [w:selama dua jam] [w:setiap hari]."
+    ],
+    [
+      "[w:毎日][q:どのくらい][o:日本語を][a:勉強しますか]。",
+      "[q:Berapa lama] [t:kamu] [a:belajar] [o:bahasa Jepang] [w:setiap hari]?"
+    ],
+    [
+      "[w:夏休みに][w:二週間][d:国へ][a:帰りました]。",
+      "[t:Saya] [a:pulang] [d:ke negara asal] [w:selama dua minggu] [w:saat liburan musim panas]."
+    ],
+    [
+      "[w:毎朝][w:三十分][a:歩きます]。",
+      "[t:Saya] [a:berjalan kaki] [w:selama tiga puluh menit] [w:setiap pagi]."
+    ],
+    [
+      "[w:きのう][w:三時間][o:本を][a:読みました]。",
+      "[w:Kemarin] [t:saya] [a:membaca] [o:buku] [w:selama tiga jam]."
+    ],
+    [
+      "[l:日本で][w:二年間][a:働きました]。",
+      "[t:Saya] [a:bekerja] [l:di Jepang] [w:selama dua tahun]."
+    ]
+  ],
+  "11:4": [
+    [
+      "[l:私の国から][d:日本まで][m:飛行機で][w:七時間][a:かかります]。",
+      "[l:Dari negara saya] [d:ke Jepang] [a:memerlukan waktu] [w:tujuh jam] [m:dengan pesawat]."
+    ],
+    [
+      "[l:駅から][d:会社まで][m:バスで][w:三十分][a:かかります]。",
+      "[l:Dari stasiun] [d:ke kantor] [a:memerlukan waktu] [w:30 menit] [m:dengan bus]."
+    ],
+    [
+      "[l:家から][d:学校まで][q:どのくらい][a:かかりますか]。",
+      "[q:Berapa lama] [a:waktu yang diperlukan] [l:dari rumah] [d:ke sekolah]?"
+    ],
+    [
+      "[l:空港から][d:町まで][m:タクシーで][w:四十分][a:かかります]。",
+      "[l:Dari bandara] [d:ke kota] [a:memerlukan waktu] [w:40 menit] [m:dengan taksi]."
+    ],
+    [
+      "[l:家から][d:駅まで][w:十五分][a:かかります]。",
+      "[l:Dari rumah] [d:ke stasiun] [a:perlu waktu] [w:lima belas menit]."
+    ],
+    [
+      "[l:学校から][d:家まで][m:自転車で][w:二十分][a:かかります]。",
+      "[l:Dari sekolah] [d:ke rumah] [a:perlu waktu] [w:dua puluh menit] [m:dengan sepeda]."
+    ],
+    [
+      "[l:ここから][d:空港まで][m:車で][w:一時間][a:かかります]。",
+      "[l:Dari sini] [d:ke bandara] [a:perlu waktu] [w:satu jam] [m:dengan mobil]."
+    ]
+  ],
+  "11:5": [
+    [
+      "[d:駅まで][w:十分ぐらい][a:かかります]。",
+      "[d:Ke stasiun] [a:memerlukan waktu] [w:sekitar sepuluh menit]."
+    ],
+    [
+      "[w:毎日][w:一時間ぐらい][o:日本語を][a:勉強します]。",
+      "[t:Saya] [a:belajar] [o:bahasa Jepang] [w:sekitar satu jam] [w:setiap hari]."
+    ],
+    [
+      "[l:駅から][d:学校まで][w:二十分ぐらい][a:かかります]。",
+      "[l:Dari stasiun] [d:ke sekolah] [a:perlu waktu] [w:sekitar dua puluh menit]."
+    ],
+    [
+      "[w:毎晩][w:三十分ぐらい][o:本を][a:読みます]。",
+      "[w:Setiap malam] [t:saya] [a:membaca] [o:buku] [w:sekitar tiga puluh menit]."
+    ],
+    [
+      "[w:毎日][w:二時間ぐらい][o:本を][a:読みます]。",
+      "[t:Saya] [a:membaca] [o:buku] [w:sekitar dua jam] [w:setiap hari]."
+    ],
+    [
+      "[w:今日は][s:友達が][n:五人ぐらい][a:来ます]。",
+      "[w:Hari ini] [n:sekitar lima orang] [s:teman] [a:akan datang]."
+    ],
+    [
+      "[w:一週間に][n:二回ぐらい][o:映画を][a:見ます]。",
+      "[t:Saya] [a:menonton] [o:film] [n:sekitar dua kali] [w:seminggu]."
+    ]
+  ],
+  "11:6": [
+    [
+      "[o:りんごを][n:三つだけ][a:買いました]。",
+      "[t:Saya] [n:hanya] [a:membeli] [n:tiga buah] [o:apel]."
+    ],
+    [
+      "[w:毎日][w:二時間だけ][a:勉強します]。",
+      "[t:Saya] [a:belajar] [w:hanya dua jam] [w:setiap hari]."
+    ],
+    [
+      "[w:今日は][o:水を][n:一杯だけ][a:飲みました]。",
+      "[w:Hari ini] [t:saya] [n:hanya] [a:minum] [n:segelas] [o:air]."
+    ],
+    [
+      "[o:りんごを][n:一つだけ][a:食べました]。",
+      "[t:Saya] [n:hanya] [a:makan] [n:satu buah] [o:apel]."
+    ],
+    [
+      "[o:水だけ][a:飲みます]。",
+      "[t:Saya] [n:hanya] [a:minum] [o:air]."
+    ],
+    [
+      "[w:今日は][o:パンを][n:一つだけ][a:食べました]。",
+      "[w:Hari ini] [t:saya] [n:hanya] [a:makan] [n:satu] [o:roti]."
+    ],
+    [
+      "[t:休みは][p:日曜日だけ][e:です]。",
+      "[t:Hari libur saya] [p:hanya hari Minggu]."
+    ]
+  ],
+  "12:0": [
+    [
+      "[w:昨日は][p:寒かったです]。",
+      "[w:Kemarin] [p:dingin]. (KS-い, lampau positif)"
+    ],
+    [
+      "[w:昨日は][p:寒くなかったです]。",
+      "[w:Kemarin] [p:tidak dingin]. (KS-い, lampau negatif)"
+    ],
+    [
+      "[t:京都は][p:静か][e:でした]。",
+      "[t:Kyoto] [e:dahulu/kemarin] [p:tenang]. (KS-な, lampau positif)"
+    ],
+    [
+      "[t:京都は][p:静かじゃありませんでした]。",
+      "[t:Kyoto] dahulu/kemarin [p:tidak tenang]. (KS-な, lampau negatif)"
+    ],
+    [
+      "[w:昨日は][p:休み][e:でした]。",
+      "[w:Kemarin] adalah [p:hari libur]. (kata benda, lampau positif)"
+    ],
+    [
+      "[w:昨日は][p:休みではありませんでした]。",
+      "[w:Kemarin] [p:bukan hari libur]. (kata benda, lampau negatif)"
+    ],
+    [
+      "[t:昨日の天気は][p:よかったです]。",
+      "[t:Cuaca kemarin] [p:bagus]. (いい→よかったです)"
+    ],
+    [
+      "[t:昨日の天気は][p:よくなかったです]。",
+      "[t:Cuaca kemarin] [p:tidak bagus]. (いい→よくなかったです)"
+    ]
+  ],
+  "12:1": [
+    [
+      "[t:電車は][r:バスより][p:速いです]。",
+      "[t:Kereta] [p:lebih cepat] [r:daripada bus]."
+    ],
+    [
+      "[t:夏は][r:冬より][p:暑いです]。",
+      "[t:Musim panas] [p:lebih panas] [r:daripada musim dingin]."
+    ],
+    [
+      "[t:大阪は][r:東京より][p:小さいです]。",
+      "[t:Osaka] [p:lebih kecil] [r:daripada Tokyo]."
+    ],
+    [
+      "[t:飛行機は][r:船より][p:速いです]。",
+      "[t:Pesawat] [p:lebih cepat] [r:daripada kapal]."
+    ],
+    [
+      "[t:山は][r:海より][p:涼しいです]。",
+      "[t:Pegunungan] [p:lebih sejuk] [r:daripada laut]."
+    ],
+    [
+      "[t:新幹線は][r:バスより][p:速いです]。",
+      "[t:Shinkansen] [p:lebih cepat] [r:daripada bus]."
+    ],
+    [
+      "[t:今日は][r:昨日より][p:暖かいです]。",
+      "[t:Hari ini] [p:lebih hangat] [r:daripada kemarin]."
+    ]
+  ],
+  "12:2": [
+    [
+      "[t:バスは][r:新幹線ほど][p:速くないです]。",
+      "[t:Bus] [p:tidak secepat] [r:Shinkansen]."
+    ],
+    [
+      "[t:この店は][r:あの店ほど][p:高くないです]。",
+      "[t:Toko ini] [p:tidak semahal] [r:toko itu]."
+    ],
+    [
+      "[t:私の町は][r:東京ほど][p:にぎやかじゃありません]。",
+      "[t:Kota saya] [p:tidak seramai] [r:Tokyo]."
+    ],
+    [
+      "[t:このホテルは][r:あのホテルほど][p:便利じゃありません]。",
+      "[t:Hotel ini] [p:tidak sepraktis] [r:hotel itu]."
+    ],
+    [
+      "[t:きょうは][r:昨日ほど][p:寒くないです]。",
+      "[t:Hari ini] [p:tidak sedingin] [r:kemarin]."
+    ],
+    [
+      "[t:この店は][r:あの店ほど][p:静かじゃありません]。",
+      "[t:Toko ini] [p:tidak setenang] [r:toko itu]."
+    ],
+    [
+      "[t:今週は][r:先週ほど][p:忙しくないです]。",
+      "[t:Minggu ini] [p:tidak sesibuk] [r:minggu lalu]."
+    ]
+  ],
+  "12:3": [
+    [
+      "[s:コーヒーと紅茶と][q:どちらが][p:好きですか]。— [s:コーヒーのほうが][p:好きです]。",
+      "[q:Mana yang] [p:lebih kamu sukai], [s:kopi atau teh]? — [t:Saya] [p:lebih suka] [s:kopi]."
+    ],
+    [
+      "[s:日本とインドネシアと][q:どちらが][p:暑いですか]。— [s:インドネシアのほうが][p:暑いです]。",
+      "[q:Mana yang] [p:lebih panas], [s:Jepang atau Indonesia]? — [s:Indonesia] [p:lebih panas]."
+    ],
+    [
+      "[s:りんごとバナナと][q:どちらが][p:好きですか]。— [s:どちらも][p:好きです]。",
+      "[q:Mana yang] [p:lebih kamu sukai], [s:apel atau pisang]? — [t:Saya] [p:suka] [s:keduanya]."
+    ],
+    [
+      "[s:コーヒーと紅茶と][q:どちらが][p:好きですか]。— [s:どちらも][p:好きじゃありません]。",
+      "[q:Mana yang] [p:lebih kamu sukai], [s:kopi atau teh]? — [t:Saya] [p:tidak suka] [s:keduanya]."
+    ],
+    [
+      "[s:夏と冬と][q:どちらが][p:好きですか]。— [s:夏のほうが][p:好きです]。",
+      "[t:Kamu] [p:lebih suka] [s:musim panas atau musim dingin]? — [t:Saya] [p:lebih suka] [s:musim panas]."
+    ],
+    [
+      "[s:電車とバスと][q:どちらが][p:便利ですか]。— [s:電車のほうが][p:便利です]。",
+      "[q:Mana yang] [p:lebih praktis], [s:kereta atau bus]? — [s:Kereta] [p:lebih praktis]."
+    ],
+    [
+      "[s:りんごとみかんと][q:どちらが][p:安いですか]。— [s:みかんのほうが][p:安いです]。",
+      "[q:Mana yang] [p:lebih murah], [s:apel atau jeruk mandarin]? — [s:Jeruk mandarin] [p:lebih murah]."
+    ]
+  ],
+  "12:4": [
+    [
+      "[l:果物で][s:マンゴーが][r:いちばん][p:好きです]。",
+      "[l:Di antara buah-buahan], [t:saya] [r:paling] [p:suka] [s:mangga]."
+    ],
+    [
+      "[l:スポーツで][s:サッカーが][r:いちばん][p:おもしろいです]。",
+      "[l:Di antara olahraga], [s:sepak bola] [r:paling] [p:menarik]."
+    ],
+    [
+      "[l:クラスで][q:だれが][r:いちばん][p:背が高いですか]。",
+      "[q:Siapa yang] [r:paling] [p:tinggi] [l:di kelas]?"
+    ],
+    [
+      "[l:果物の中で]、[s:ぶどうが][r:いちばん][p:好きです]。",
+      "[l:Di antara buah-buahan], [t:saya] [r:paling] [p:suka] [s:anggur]."
+    ],
+    [
+      "[w:一年で][q:いつが][r:いちばん][p:暑いですか]。— [s:八月が][r:いちばん][p:暑いです]。",
+      "[w:Dalam setahun], [q:kapan yang] [r:paling] [p:panas]? — [s:Bulan Agustus] [r:paling] [p:panas]."
+    ],
+    [
+      "[l:家族で][q:だれが][r:いちばん][w:早く][a:起きますか]。— [s:母が][r:いちばん][w:早く][a:起きます]。",
+      "[l:Di keluarga], [q:siapa yang] [a:bangun] [r:paling] [w:awal]? — [s:Ibu] [a:bangun] [r:paling] [w:awal]."
+    ],
+    [
+      "[l:日本料理で][q:何が][r:いちばん][p:好きですか]。— [s:すしが][r:いちばん][p:好きです]。",
+      "[l:Di antara masakan Jepang], [q:apa yang] [r:paling] [p:kamu sukai]? — [t:Saya] [r:paling] [p:suka] [s:sushi]."
+    ]
+  ],
+  "12:5": [
+    [
+      "[r:まだ][p:寒いです]。",
+      "[r:Masih] [p:dingin]."
+    ],
+    [
+      "[r:まだ][p:暑くないです]。",
+      "Udara [r:masih] [p:belum panas]."
+    ],
+    [
+      "[t:兄は][r:まだ][a:帰っていません]。",
+      "[t:Kakak laki-laki saya] [r:belum] [a:pulang]."
+    ],
+    [
+      "[t:弟は][r:まだ][o:宿題を][a:していません]。",
+      "[t:Adik laki-laki saya] [r:belum] [a:mengerjakan] [o:PR]."
+    ],
+    [
+      "[r:まだ][p:学生][e:です]。",
+      "[t:Saya] [r:masih] [p:pelajar]."
+    ],
+    [
+      "[r:まだ][s:時間が][a:あります]。",
+      "[r:Masih] [a:ada] [s:waktu]."
+    ],
+    [
+      "[t:電車は][r:まだ][a:来ません]。",
+      "[t:Kereta] [r:belum] [a:datang]."
+    ],
+    [
+      "[t:山田さんは][r:まだ][a:来ません]。",
+      "[t:Yamada] [r:belum] [a:datang]."
+    ]
+  ],
+  "13:0": [
+    [
+      "[x:新しい][o:自転車が][p:欲しいです]。",
+      "[t:Saya] [p:ingin memiliki] [o:sepeda] [x:baru]. (positif)"
+    ],
+    [
+      "[w:今は][o:車が][p:欲しくないです]。",
+      "[w:Sekarang] [t:saya] [p:tidak ingin] [o:mobil]. (negatif)"
+    ],
+    [
+      "[w:去年は][x:新しい][o:自転車が][p:欲しかったです]。",
+      "[w:Tahun lalu] [t:saya] [p:ingin] [o:sepeda] [x:baru]. (lampau positif)"
+    ],
+    [
+      "[w:去年は][x:新しい][o:パソコンが][p:欲しくなかったです]。",
+      "[w:Tahun lalu] [t:saya] [p:tidak ingin] [o:komputer] [x:baru]. (lampau negatif)"
+    ],
+    [
+      "[q:何が][p:欲しいですか]。",
+      "[t:Kamu] [p:ingin] [q:apa]? (pertanyaan)"
+    ],
+    [
+      "[w:誕生日に][x:新しい][o:時計が][p:欲しいです]。",
+      "[t:Saya] [p:ingin] [o:jam tangan] [x:baru] [w:untuk ulang tahun]."
+    ],
+    [
+      "[w:今は][x:冷たい][o:水が][p:欲しいです]。",
+      "[w:Sekarang] [t:saya] [p:ingin] [o:air] [x:dingin]."
+    ]
+  ],
+  "13:1": [
+    [
+      "[d:日本へ][a:行きたいです]。",
+      "[t:Saya] [a:ingin pergi] [d:ke Jepang]. (positif)"
+    ],
+    [
+      "[w:今日は][a:働きたくないです]。",
+      "[w:Hari ini] [t:saya] [a:tidak ingin bekerja]. (negatif)"
+    ],
+    [
+      "[w:昨日は][o:友達に][a:会いたかったです]。",
+      "[w:Kemarin] [t:saya] [a:ingin bertemu] [o:teman]. (lampau positif)"
+    ],
+    [
+      "[w:昨日は][o:野菜を][a:食べたくなかったです]。",
+      "[w:Kemarin] [t:saya] [a:tidak ingin makan] [o:sayur]. (lampau negatif)"
+    ],
+    [
+      "[w:週末]、[q:何を][a:したいですか]。",
+      "[q:Apa] yang [a:ingin kamu lakukan] [w:pada akhir pekan]? (pertanyaan)"
+    ],
+    [
+      "[w:来月]、[d:京都へ][a:旅行したいです]。",
+      "[w:Bulan depan] [t:saya] [a:ingin berwisata] [d:ke Kyoto]."
+    ],
+    [
+      "[w:今晩]、[r:友達と][o:映画を][a:見たいです]。",
+      "[w:Malam ini] [t:saya] [a:ingin menonton] [o:film] [r:bersama teman]."
+    ],
+    [
+      "[w:休みの日は]、[l:海で][a:泳ぎたいです]。",
+      "[w:Pada hari libur], [t:saya] [a:ingin berenang] [l:di laut]."
+    ]
+  ],
+  "13:2": [
+    [
+      "[d:京都へ][y:花を見に][a:行きます]。",
+      "[t:Saya] [a:pergi] [d:ke Kyoto] [y:untuk melihat bunga]."
+    ],
+    [
+      "[d:スーパーへ][y:牛乳を買いに][a:行きます]。",
+      "[t:Saya] [a:pergi] [d:ke supermarket] [y:untuk membeli susu]."
+    ],
+    [
+      "[s:友達が][d:うちへ][y:遊びに][a:来ます]。",
+      "[s:Teman] [a:datang] [d:ke rumah] [y:untuk bermain]."
+    ],
+    [
+      "[w:日曜日に][y:買い物に][a:行きます]。",
+      "[w:Hari Minggu] [t:saya] [a:pergi] [y:berbelanja]. (tujuan berupa kata benda)"
+    ],
+    [
+      "[w:明日]、[d:図書館へ][y:本を借りに][a:行きます]。",
+      "[w:Besok] [t:saya] [a:pergi] [d:ke perpustakaan] [y:untuk meminjam buku]."
+    ],
+    [
+      "[r:友達と][y:映画を見に][a:行きます]。",
+      "[t:Saya] [a:pergi] [r:bersama teman] [y:untuk menonton film]."
+    ],
+    [
+      "[t:母は][d:スーパーへ][y:野菜を買いに][a:行きます]。",
+      "[t:Ibu] [a:pergi] [d:ke supermarket] [y:untuk membeli sayur]."
+    ],
+    [
+      "[w:夏休みに][d:日本へ][y:旅行に][a:行きます]。",
+      "[t:Saya] [a:pergi] [y:berwisata] [d:ke Jepang] [w:saat liburan musim panas]."
+    ]
+  ],
+  "13:3": [
+    [
+      "[o:何か][a:食べたいです]。",
+      "[t:Saya] [a:ingin makan] [o:sesuatu]."
+    ],
+    [
+      "[w:週末]、[d:どこかへ][y:遊びに][a:行きませんか]。",
+      "[a:Mau pergi] [y:bermain] [d:ke suatu tempat] [w:saat akhir pekan]?"
+    ],
+    [
+      "[s:だれか][a:来ましたか]。",
+      "[a:Apakah ada] [s:orang] [a:yang datang]?"
+    ],
+    [
+      "[l:駅で][o:だれかに][a:会いました]。",
+      "[t:Saya] [a:bertemu] [o:seseorang] [l:di stasiun]."
+    ],
+    [
+      "[o:何か][a:飲みませんか]。",
+      "[a:Mau minum] [o:sesuatu]?"
+    ],
+    [
+      "[l:どこかで][o:昼ごはんを][a:食べたいです]。",
+      "[t:Saya] [a:ingin makan] [o:siang] [l:di suatu tempat]."
+    ],
+    [
+      "[o:だれかに][o:電話を][a:かけます]。",
+      "[t:Saya] [a:akan menelepon] [o:seseorang]."
+    ],
+    [
+      "[l:どこかに][a:座りたいです]。",
+      "[t:Saya] [a:ingin duduk] [l:di suatu tempat]."
+    ]
+  ],
+  "14:0": [
+    [
+      "[a:買います → 買い → 買って]",
+      "Kelompok I: pangkal berakhir dengan い berubah menjadi って."
+    ],
+    [
+      "[a:待ちます → 待ち → 待って]",
+      "Kelompok I: pangkal berakhir dengan ち berubah menjadi って."
+    ],
+    [
+      "[a:帰ります → 帰り → 帰って]",
+      "Kelompok I: pangkal berakhir dengan り berubah menjadi って. 帰ります termasuk Kelompok I meskipun bentuk kamusnya berakhir dengan る."
+    ],
+    [
+      "[a:飲みます → 飲み → 飲んで]",
+      "Kelompok I: pangkal berakhir dengan み berubah menjadi んで."
+    ],
+    [
+      "[a:遊びます → 遊び → 遊んで]",
+      "Kelompok I: pangkal berakhir dengan び berubah menjadi んで."
+    ],
+    [
+      "[a:死にます → 死に → 死んで]",
+      "Kelompok I: pangkal berakhir dengan に berubah menjadi んで. Ini contoh perubahan bentuk; kata kerjanya digunakan sesuai konteks."
+    ],
+    [
+      "[a:書きます → 書き → 書いて]",
+      "Kelompok I: pangkal berakhir dengan き berubah menjadi いて."
+    ],
+    [
+      "[a:泳ぎます → 泳ぎ → 泳いで]",
+      "Kelompok I: pangkal berakhir dengan ぎ berubah menjadi いで."
+    ],
+    [
+      "[a:話します → 話し → 話して]",
+      "Kelompok I: pangkal berakhir dengan し berubah menjadi して."
+    ],
+    [
+      "[a:行きます → 行き → 行って]",
+      "Pengecualian Kelompok I: き biasanya menjadi いて, tetapi 行きます berubah menjadi 行って."
+    ],
+    [
+      "[a:食べます → 食べ → 食べて]",
+      "Kelompok II: hilangkan ます, lalu tambahkan て."
+    ],
+    [
+      "[a:見ます → 見 → 見て]",
+      "Kelompok II: hilangkan ます, lalu tambahkan て. Contoh ini menunjukkan bahwa pangkal yang berakhir dengan bunyi い juga dapat termasuk Kelompok II."
+    ],
+    [
+      "[a:起きます → 起き → 起きて]",
+      "Kelompok II: hilangkan ます, lalu tambahkan て."
+    ],
+    [
+      "[a:します → し → して]",
+      "Kelompok III: します berubah secara khusus menjadi して."
+    ],
+    [
+      "[a:勉強します → 勉強し → 勉強して]",
+      "Kelompok III: kata benda + します juga berubah menjadi kata benda + して."
+    ],
+    [
+      "[a:来ます → 来 → 来て]",
+      "Kelompok III: 来ます dibaca きます dan berubah menjadi 来て, dibaca きて."
+    ]
+  ],
+  "14:1": [
+    [
+      "[l:ここに][o:名前を][a:書いてください]。",
+      "[a:Tolong tulis] [o:nama] [l:di sini]. (く→いて)"
+    ],
+    [
+      "[x:ちょっと][a:待ってください]。",
+      "[a:Tolong tunggu] [x:sebentar]. (つ→って)"
+    ],
+    [
+      "[o:このパンを][a:買ってください]。",
+      "[a:Tolong beli] [o:roti ini]. (う→って)"
+    ],
+    [
+      "[w:早く][a:帰ってください]。",
+      "[a:Tolong pulang] [w:lebih awal]. (る→って)"
+    ],
+    [
+      "[o:本を][a:読んでください]。",
+      "[a:Tolong baca] [o:buku]. (む→んで)"
+    ],
+    [
+      "[l:公園で][a:遊んでください]。",
+      "[a:Tolong bermain] [l:di taman]. (ぶ→んで)"
+    ],
+    [
+      "[m:ゆっくり][a:話してください]。",
+      "[a:Tolong bicara] [m:pelan-pelan]. (す→して)"
+    ],
+    [
+      "[d:ここまで][a:歩いてください]。",
+      "[a:Tolong berjalan] [d:sampai sini]. (く→いて)"
+    ],
+    [
+      "[m:日本語で][a:答えてください]。",
+      "[a:Tolong jawab] [m:dalam bahasa Jepang]. (kelompok II: る→て)"
+    ],
+    [
+      "[m:ゆっくり][a:泳いでください]。",
+      "[a:Tolong berenang] [m:pelan-pelan]. (ぐ→いで)"
+    ],
+    [
+      "[d:ここへ][a:来てください]。",
+      "[a:Tolong datang] [d:ke sini]. (来る→来て)"
+    ],
+    [
+      "[o:宿題を][a:してください]。",
+      "[a:Tolong kerjakan] [o:PR]. (する→して)"
+    ],
+    [
+      "[d:駅へ][a:行ってください]。",
+      "[a:Tolong pergi] [d:ke stasiun]. (行く→行って, pengecualian)"
+    ]
+  ],
+  "14:2": [
+    [
+      "[o:荷物を][a:持ちましょうか]。",
+      "[a:Mau saya bawakan] [o:barang bawaan Anda]?"
+    ],
+    [
+      "[o:ドアを][a:開けましょうか]。",
+      "[a:Mau saya bukakan] [o:pintu]?"
+    ],
+    [
+      "[o:窓を][a:閉めましょうか]。",
+      "[a:Mau saya tutup] [o:jendelanya]?"
+    ],
+    [
+      "[o:荷物を][a:運びましょうか]。",
+      "[a:Mau saya angkatkan] [o:barang bawaan Anda]?"
+    ],
+    [
+      "[o:電気を][a:つけましょうか]。",
+      "[a:Mau saya nyalakan] [o:lampu]?"
+    ],
+    [
+      "[o:この箱を][a:運びましょうか]。",
+      "[a:Mau saya bawakan] [o:kotak ini]?"
+    ],
+    [
+      "[o:コーヒーを][a:入れましょうか]。",
+      "[a:Mau saya buatkan] [o:kopi]?"
+    ],
+    [
+      "[d:ここまで][a:案内しましょうか]。",
+      "[a:Mau saya antar] [d:sampai sini]?"
+    ]
+  ],
+  "14:3": [
+    [
+      "[w:今][o:本を][a:読んでいます]。",
+      "[t:Saya] [a:sedang membaca] [o:buku] [w:sekarang]."
+    ],
+    [
+      "[t:田中さんは][m:電話で][a:話しています]。",
+      "[t:Tanaka] [a:sedang berbicara] [m:melalui telepon]."
+    ],
+    [
+      "[t:子どもたちは][l:公園で][a:遊んでいます]。",
+      "[t:Anak-anak] [a:sedang bermain] [l:di taman]."
+    ],
+    [
+      "[w:今]、[q:何を][a:していますか]。",
+      "[w:Sekarang] [a:sedang melakukan] [q:apa]?"
+    ],
+    [
+      "[t:母は][w:今]、[o:料理を][a:作っています]。",
+      "[t:Ibu] [a:sedang memasak] [w:sekarang]."
+    ],
+    [
+      "[t:兄は][o:テレビを][a:見ています]。",
+      "[t:Kakak laki-laki saya] [a:sedang menonton] [o:televisi]."
+    ],
+    [
+      "[s:雨が][a:降っています]。",
+      "[a:Sedang] [s:hujan]."
+    ],
+    [
+      "[t:先生は][l:教室で][a:話しています]。",
+      "[t:Guru] [a:sedang berbicara] [l:di kelas]."
+    ]
+  ],
+  "14:4": [
+    [
+      "[o:この漢字の読み方を][a:教えてください]。",
+      "[a:Tolong ajari saya] [o:cara membaca kanji ini]."
+    ],
+    [
+      "[s:パソコンの使い方が][p:分かりません]。",
+      "[t:Saya] [p:tidak mengerti] [s:cara menggunakan komputer]."
+    ],
+    [
+      "[o:この料理の作り方を][a:知っていますか]。",
+      "[a:Apakah kamu tahu] [o:cara membuat masakan ini]?"
+    ],
+    [
+      "[o:このアプリの使い方を][a:知っていますか]。",
+      "[a:Apakah kamu tahu] [o:cara menggunakan aplikasi ini]?"
+    ],
+    [
+      "[s:この漢字の書き方が][p:分かりません]。",
+      "[t:Saya] [p:tidak tahu] [s:cara menulis kanji ini]."
+    ],
+    [
+      "[o:駅への行き方を][a:知っていますか]。",
+      "[a:Apakah kamu tahu] [o:cara menuju stasiun]?"
+    ],
+    [
+      "[o:この言葉の意味と使い方を][a:教えてください]。",
+      "[a:Tolong ajari saya] [o:arti dan cara menggunakan kata ini]."
+    ],
+    [
+      "[o:日本語の勉強の仕方を][a:教えてください]。",
+      "[a:Tolong ajari saya] [o:cara belajar bahasa Jepang]."
+    ]
+  ],
+  "14:5": [
+    [
+      "すみません、[o:この漢字を][a:説明してくださいませんか]。",
+      "Permisi, [a:bisakah Anda menjelaskan] [o:kanji ini]?"
+    ],
+    [
+      "[x:ちょっと][a:手伝ってくださいませんか]。",
+      "[a:Bisakah Anda] [x:sedikit] [a:membantu saya]?"
+    ],
+    [
+      "[r:もう一度][m:ゆっくり][a:言ってくださいませんか]。",
+      "[a:Bisakah Anda mengatakannya] [r:sekali lagi] [m:dengan pelan]?"
+    ],
+    [
+      "[m:もう少しゆっくり][a:話してくださいませんか]。",
+      "[a:Bisakah Anda berbicara] [m:sedikit lebih pelan]?"
+    ],
+    [
+      "[o:この荷物を][a:運んでくださいませんか]。",
+      "[a:Bisakah Anda membawakan] [o:barang ini]?"
+    ],
+    [
+      "[o:窓を][a:閉めてくださいませんか]。",
+      "[a:Bisakah Anda menutup] [o:jendela]?"
+    ],
+    [
+      "[l:ここで][x:少し][a:待ってくださいませんか]。",
+      "[a:Bisakah Anda menunggu] [x:sebentar] [l:di sini]?"
+    ],
+    [
+      "[o:この写真を][a:見てくださいませんか]。",
+      "[a:Bisakah Anda melihat] [o:foto ini]?"
+    ]
+  ],
+  "15:0": [
+    [
+      "[l:ここで][o:写真を][a:撮っても][p:いいですか]。— はい、[p:いいですよ]。",
+      "[p:Bolehkah] [t:saya] [a:mengambil] [o:foto] [l:di sini]? — Ya, [p:boleh]."
+    ],
+    [
+      "[o:この本を][a:借りても][p:いいですか]。— ええ、どうぞ。",
+      "[p:Bolehkah] [t:saya] [a:meminjam] [o:buku ini]? — Ya, silakan."
+    ],
+    [
+      "[l:ここで][a:食べても][p:いいですか]。— すみません、ちょっと……。",
+      "[p:Bolehkah] [t:saya] [a:makan] [l:di sini]? — Maaf, sepertinya tidak bisa."
+    ],
+    [
+      "[l:ここで][o:水を][a:飲んでも][p:いいですか]。— はい、[p:いいですよ]。",
+      "[p:Bolehkah] [t:saya] [a:minum] [o:air] [l:di sini]? — Ya, [p:boleh]."
+    ],
+    [
+      "[l:ここに][a:座っても][p:いいですか]。— はい、[p:いいですよ]。",
+      "[p:Bolehkah] [t:saya] [a:duduk] [l:di sini]? — Ya, [p:boleh]."
+    ],
+    [
+      "[o:このペンを][a:使っても][p:いいですか]。— ええ、どうぞ。",
+      "[p:Bolehkah] [t:saya] [a:memakai] [o:pena ini]? — Ya, silakan."
+    ],
+    [
+      "[w:明日]、[a:休んでも][p:いいですか]。— はい、[p:大丈夫です]。",
+      "[p:Bolehkah] [t:saya] [a:libur] [w:besok]? — Ya, [p:tidak apa-apa]."
+    ],
+    [
+      "[l:ここで][a:電話しても][p:いいですか]。— すみません、ちょっと……。",
+      "[p:Bolehkah] [t:saya] [a:menelepon] [l:di sini]? — Maaf, sepertinya tidak bisa."
+    ]
+  ],
+  "15:1": [
+    [
+      "[l:ここで][o:たばこを][a:吸っては][p:いけません]。",
+      "[p:Tidak boleh] [a:merokok] [l:di sini]."
+    ],
+    [
+      "[w:授業中に][a:話しては][p:いけません]。",
+      "[p:Tidak boleh] [a:berbicara] [w:saat pelajaran berlangsung]."
+    ],
+    [
+      "[d:この部屋に][a:入っては][p:いけません]。",
+      "[p:Tidak boleh] [a:masuk] [d:ke ruangan ini]."
+    ],
+    [
+      "[l:図書館で][m:大きな声で][a:話しては][p:いけません]。",
+      "[p:Tidak boleh] [a:berbicara] [m:dengan suara keras] [l:di perpustakaan]."
+    ],
+    [
+      "[l:ここに][o:車を][a:止めては][p:いけません]。",
+      "[p:Tidak boleh] [a:memarkir] [o:mobil] [l:di sini]."
+    ],
+    [
+      "[w:試験中に][o:辞書を][a:使っては][p:いけません]。",
+      "[p:Tidak boleh] [a:menggunakan] [o:kamus] [w:saat ujian]."
+    ],
+    [
+      "[l:この川で][a:泳いでは][p:いけません]。",
+      "[p:Tidak boleh] [a:berenang] [l:di sungai ini]."
+    ],
+    [
+      "[w:夜遅く][o:大きな音を][a:出しては][p:いけません]。",
+      "[p:Tidak boleh] [a:membuat] [o:suara keras] [w:larut malam]."
+    ]
+  ],
+  "15:2": [
+    [
+      "[t:私は][l:ジャカルタに][a:住んでいます]。",
+      "[t:Saya] [a:tinggal] [l:di Jakarta]."
+    ],
+    [
+      "[t:山田さんは][p:結婚しています]。",
+      "[t:Yamada] [p:sudah menikah]."
+    ],
+    [
+      "[s:窓が][p:開いています]。",
+      "[s:Jendelanya] [p:dalam keadaan terbuka]."
+    ],
+    [
+      "[s:ドアが][p:閉まっています]。",
+      "[s:Pintunya] [p:dalam keadaan tertutup]."
+    ],
+    [
+      "[s:エアコンが][p:ついています]。",
+      "[s:AC] [p:dalam keadaan menyala]."
+    ],
+    [
+      "[t:その店は][p:閉まっています]。",
+      "[t:Toko itu] [p:sedang tutup]."
+    ],
+    [
+      "[s:電気が][p:消えています]。",
+      "[s:Lampu] [p:dalam keadaan mati]."
+    ],
+    [
+      "[s:椅子が][p:並んでいます]。",
+      "[s:Kursi-kursi] [p:sudah tersusun berjajar]."
+    ]
+  ],
+  "15:3": [
+    [
+      "[t:父は][l:銀行で][a:働いています]。",
+      "[t:Ayah] [a:bekerja] [l:di bank]."
+    ],
+    [
+      "[t:ミラーさんは][l:IMCで][a:働いています]。",
+      "[t:Miller] [a:bekerja] [l:di IMC]."
+    ],
+    [
+      "[t:姉は][l:大学で][o:日本語を][a:教えています]。",
+      "[t:Kakak perempuan saya] [a:mengajar] [o:bahasa Jepang] [l:di universitas]."
+    ],
+    [
+      "[t:母は][l:病院で][a:働いています]。",
+      "[t:Ibu saya] [a:bekerja] [l:di rumah sakit]."
+    ],
+    [
+      "[t:山田さんは][l:病院で][a:働いています]。",
+      "[t:Yamada] [a:bekerja] [l:di rumah sakit]."
+    ],
+    [
+      "[t:母は][w:毎朝][w:六時に][a:起きています]。",
+      "[t:Ibu] [a:bangun] [w:pukul enam] [w:setiap pagi]."
+    ],
+    [
+      "[t:私は][w:毎晩][o:日本語を][a:勉強しています]。",
+      "[t:Saya] [a:belajar] [o:bahasa Jepang] [w:setiap malam]."
+    ],
+    [
+      "[t:先生は][w:毎週土曜日に][o:日本語を][a:教えています]。",
+      "[t:Guru] [a:mengajar] [o:bahasa Jepang] [w:setiap hari Sabtu]."
+    ]
+  ],
+  "15:4": [
+    [
+      "[o:山田さんを][a:知っていますか]。— はい、[a:知っています]。",
+      "[a:Apakah kamu mengenal] [o:Yamada]? — Ya, [t:saya] [a:mengenalnya]."
+    ],
+    [
+      "[o:あの店を][a:知っていますか]。— いいえ、[a:知りません]。",
+      "[a:Apakah kamu tahu] [o:toko itu]? — Tidak, [t:saya] [a:tidak tahu]."
+    ],
+    [
+      "[o:田中さんの電話番号を][a:知っています]。",
+      "[t:Saya] [a:tahu] [o:nomor telepon Tanaka]."
+    ],
+    [
+      "[o:この歌を][a:知っていますか]。",
+      "[a:Apakah kamu tahu] [o:lagu ini]?"
+    ],
+    [
+      "[o:あの人を][a:知っていますか]。",
+      "[a:Apakah kamu mengenal] [o:orang itu]?"
+    ],
+    [
+      "[o:この言葉の意味を][a:知っていますか]。",
+      "[a:Apakah kamu tahu] [o:arti kata ini]?"
+    ],
+    [
+      "[t:私は][o:彼の住所を][a:知りません]。",
+      "[t:Saya] [a:tidak tahu] [o:alamatnya]."
+    ],
+    [
+      "[t:田中さんは][o:私の電話番号を][a:知っています]。",
+      "[t:Tanaka] [a:tahu] [o:nomor telepon saya]."
+    ]
+  ],
+  "16:0": [
+    [
+      "[o:朝ご飯を][a:食べて]、[o:歯を][a:磨いて]、[d:学校へ][a:行きます]。",
+      "[t:Saya] [a:sarapan], [a:menyikat] [o:gigi], lalu [a:pergi] [d:ke sekolah]."
+    ],
+    [
+      "[w:昨日][d:デパートへ][a:行って]、[o:服を][a:買って]、[o:友達に][a:会いました]。",
+      "[w:Kemarin] [t:saya] [a:pergi] [d:ke department store], [a:membeli] [o:pakaian], lalu [a:bertemu] [o:teman]."
+    ],
+    [
+      "[w:毎朝][a:起きて]、[o:シャワーを][a:浴びて]、[o:コーヒーを][a:飲みます]。",
+      "[w:Setiap pagi] [t:saya] [a:bangun], [a:mandi], lalu [a:minum] [o:kopi]."
+    ],
+    [
+      "[d:家へ][a:帰って]、[o:晩ごはんを][a:食べて]、[a:寝ます]。",
+      "[t:Saya] [a:pulang] [d:ke rumah], [a:makan] [o:malam], lalu [a:tidur]."
+    ],
+    [
+      "[w:毎朝]、[o:顔を][a:洗って]、[o:朝ご飯を][a:食べて]、[d:学校へ][a:行きます]。",
+      "[w:Setiap pagi] [t:saya] [a:mencuci] [o:muka], [a:sarapan], lalu [a:pergi] [d:ke sekolah]."
+    ],
+    [
+      "[w:日曜日]、[d:図書館へ][a:行って]、[o:本を][a:借りて]、[l:家で][a:読みました]。",
+      "[w:Hari Minggu] [t:saya] [a:pergi] [d:ke perpustakaan], [a:meminjam] [o:buku], lalu [a:membacanya] [l:di rumah]."
+    ],
+    [
+      "[d:家へ][a:帰って]、[o:手を][a:洗って]、[o:晩ご飯を][a:食べました]。",
+      "[t:Saya] [a:pulang] [d:ke rumah], [a:mencuci] [o:tangan], lalu [a:makan] [o:malam]."
+    ]
+  ],
+  "16:1": [
+    [
+      "[o:宿題を][a:してから][o:テレビを][a:見ます]。",
+      "[t:Saya] [a:menonton] [o:televisi] [a:setelah mengerjakan] [o:PR]."
+    ],
+    [
+      "[s:仕事が][a:終わってから]、[a:飲みに行きます]。",
+      "[a:Setelah] [s:pekerjaan] [a:selesai], [t:saya] [a:pergi minum]."
+    ],
+    [
+      "[o:手を][a:洗ってから]、[o:ご飯を][a:食べます]。",
+      "[t:Saya] [a:mencuci] [o:tangan] [a:terlebih dahulu], baru [a:makan]."
+    ],
+    [
+      "[o:シャワーを][a:浴びてから]、[a:寝ます]。",
+      "[t:Saya] [a:tidur] [a:setelah mandi]."
+    ],
+    [
+      "[o:朝ご飯を][a:食べてから]、[d:学校へ][a:行きます]。",
+      "[t:Saya] [a:pergi] [d:ke sekolah] [a:setelah sarapan]."
+    ],
+    [
+      "[d:駅に][a:着いてから]、[o:友達に][a:電話します]。",
+      "[a:Setelah tiba] [d:di stasiun], [t:saya] [a:menelepon] [o:teman]."
+    ],
+    [
+      "[o:日本語を][a:勉強してから]、[o:テレビを][a:見ます]。",
+      "[t:Saya] [a:menonton] [o:televisi] [a:setelah belajar] [o:bahasa Jepang]."
+    ]
+  ],
+  "16:2": [
+    [
+      "[t:この町は][p:静かで]、[p:きれいです]。",
+      "[t:Kota ini] [p:tenang] dan [p:indah]. (KS-な)"
+    ],
+    [
+      "[t:あの店は][p:安くて]、[p:おいしいです]。",
+      "[t:Toko itu] [p:murah] dan [p:makanannya enak]. (KS-い)"
+    ],
+    [
+      "[t:山田さんは][p:親切で]、[p:元気です]。",
+      "[t:Yamada] [p:baik hati] dan [p:bersemangat]. (KS-な)"
+    ],
+    [
+      "[t:父は][p:会社員で]、[t:母は][p:先生です]。",
+      "[t:Ayah saya] [p:karyawan perusahaan] dan [t:ibu saya] [p:guru]. (kata benda; dua klausa)"
+    ],
+    [
+      "[t:この公園は][p:広くて]、[p:きれいです]。",
+      "[t:Taman ini] [p:luas] dan [p:indah]. (KS-い)"
+    ],
+    [
+      "[t:あの人は][p:親切で]、[p:明るいです]。",
+      "[t:Orang itu] [p:baik hati] dan [p:ceria]. (KS-な dan KS-い)"
+    ],
+    [
+      "[t:田中さんは][p:医者で]、[t:奥さんは][p:先生です]。",
+      "[t:Tanaka] adalah [p:dokter] dan [t:istrinya] adalah [p:guru]. (kata benda; dua klausa)"
+    ]
+  ],
+  "16:3": [
+    [
+      "[t:カリナさんは][s:背が][p:高いです]。",
+      "[t:Karina] [p:berbadan tinggi]."
+    ],
+    [
+      "[t:ミラーさんは][s:髪が][p:黒いです]。",
+      "[s:Rambut] [t:Miller] [p:berwarna hitam]."
+    ],
+    [
+      "[t:東京は][s:人が][p:多いです]。",
+      "[s:Penduduk] [t:Tokyo] [p:banyak]."
+    ],
+    [
+      "[t:この店は][s:料理が][p:おいしいです]。",
+      "[s:Masakan] [t:di toko ini] [p:enak]."
+    ],
+    [
+      "[t:田中さんは][s:目が][p:大きいです]。",
+      "[s:Mata] [t:Tanaka] [p:besar]."
+    ],
+    [
+      "[t:あの人は][s:声が][p:大きいです]。",
+      "[s:Suara] [t:orang itu] [p:keras]."
+    ],
+    [
+      "[t:私の姉は][s:髪が][p:長いです]。",
+      "[t:Kakak perempuan saya] [s:rambutnya] [p:panjang]."
+    ]
+  ],
+  "16:4": [
+    [
+      "[y:ニュースを聞いて]、[p:びっくりしました]。",
+      "[t:Saya] [p:terkejut] [y:setelah mendengar berita itu]."
+    ],
+    [
+      "[y:風邪をひいて]、[o:学校を][a:休みました]。",
+      "[t:Saya] [a:tidak masuk] [o:sekolah] [y:karena terkena flu]."
+    ],
+    [
+      "[y:友達に会えて]、[p:うれしかったです]。",
+      "[t:Saya] [p:senang] [y:bisa bertemu teman]."
+    ],
+    [
+      "[y:雨が降って]、[s:道が][p:ぬれました]。",
+      "[y:Karena hujan turun], [s:jalan] [p:menjadi basah]."
+    ],
+    [
+      "[y:プレゼントをもらって]、[p:うれしかったです]。",
+      "[t:Saya] [p:senang] [y:setelah menerima hadiah itu]."
+    ],
+    [
+      "[y:大きな音を聞いて]、[p:びっくりしました]。",
+      "[t:Saya] [p:terkejut] [y:setelah mendengar suara keras]."
+    ],
+    [
+      "[y:たくさん歩いて]、[p:疲れました]。",
+      "[t:Saya] [p:lelah] [y:karena banyak berjalan]."
+    ]
+  ],
+  "17:0": [
+    [
+      "[l:ここで][o:たばこを][a:吸わないでください]。",
+      "[a:Tolong jangan merokok] [l:di sini]. (吸う→吸わない)"
+    ],
+    [
+      "[o:パスポートを][a:忘れないでください]。",
+      "[a:Tolong jangan lupa] [o:paspor]. (忘れる→忘れない)"
+    ],
+    [
+      "[l:教室で][o:写真を][a:撮らないでください]。",
+      "[a:Tolong jangan mengambil] [o:foto] [l:di kelas]. (撮る→撮らない)"
+    ],
+    [
+      "[o:宿題を][a:しないでください]。",
+      "[a:Tolong jangan mengerjakan] [o:PR]. (する→しない)"
+    ],
+    [
+      "[d:ここへ][a:来ないでください]。",
+      "[a:Tolong jangan datang] [d:ke sini]. (来る→こない)"
+    ],
+    [
+      "[l:ここに][o:車を][a:止めないでください]。",
+      "[a:Tolong jangan memarkir] [o:mobil] [l:di sini]."
+    ],
+    [
+      "[d:この部屋に][a:入らないでください]。",
+      "[a:Tolong jangan masuk] [d:ke ruangan ini]."
+    ]
+  ],
+  "17:1": [
+    [
+      "[w:今日][o:薬を][a:飲まなければなりません]。",
+      "[w:Hari ini] [t:saya] [a:harus minum] [o:obat]."
+    ],
+    [
+      "[w:明日までに][o:レポートを][a:出さなければなりません]。",
+      "[t:Saya] [a:harus mengumpulkan] [o:laporan] [w:paling lambat besok]."
+    ],
+    [
+      "[w:毎日][o:日本語を][a:勉強しなければなりません]。",
+      "[t:Saya] [a:harus belajar] [o:bahasa Jepang] [w:setiap hari]."
+    ],
+    [
+      "[w:明日]、[d:病院へ][a:行かなければなりません]。",
+      "[w:Besok] [t:saya] [a:harus pergi] [d:ke rumah sakit]."
+    ],
+    [
+      "[w:毎朝][w:六時に][a:起きなければなりません]。",
+      "[t:Saya] [a:harus bangun] [w:pukul enam] [w:setiap pagi]."
+    ],
+    [
+      "[w:今日は][o:部屋を][a:掃除しなければなりません]。",
+      "[w:Hari ini] [t:saya] [a:harus membersihkan] [o:kamar]."
+    ],
+    [
+      "[w:明日までに][o:この本を][a:返さなければなりません]。",
+      "[t:Saya] [a:harus mengembalikan] [o:buku ini] [w:paling lambat besok]."
+    ]
+  ],
+  "17:2": [
+    [
+      "[w:明日は][w:早く][a:来なくても][p:いいです]。",
+      "[w:Besok] [p:tidak perlu] [a:datang] [w:lebih awal]."
+    ],
+    [
+      "[n:全部][a:食べなくても][p:いいですよ]。",
+      "[p:Tidak perlu] [a:makan] [n:semuanya]."
+    ],
+    [
+      "[o:名前を][a:書かなくても][p:いいです]。",
+      "[p:Tidak perlu] [a:menulis] [o:nama]."
+    ],
+    [
+      "[w:今日は][d:学校へ][a:行かなくても][p:いいです]。",
+      "[w:Hari ini] [t:saya] [p:tidak perlu] [a:pergi] [d:ke sekolah]."
+    ],
+    [
+      "[w:今日は][o:制服を][a:着なくても][p:いいです]。",
+      "[w:Hari ini] [p:tidak perlu] [a:memakai] [o:seragam]."
+    ],
+    [
+      "[w:休みの日は][d:会社へ][a:行かなくても][p:いいです]。",
+      "[w:Pada hari libur], [t:saya] [p:tidak perlu] [a:pergi] [d:ke kantor]."
+    ],
+    [
+      "[w:明日は][w:早く][a:起きなくても][p:いいです]。",
+      "[w:Besok] [p:tidak perlu] [a:bangun] [w:pagi]."
+    ]
+  ],
+  "17:3": [
+    [
+      "[w:日曜日は][a:働きません]。",
+      "[w:Kalau hari Minggu], [t:saya] [a:tidak bekerja]."
+    ],
+    [
+      "[t:コーヒーは][a:飲みません]。[t:お茶は][a:飲みます]。",
+      "[t:Kalau kopi], [t:saya] [a:tidak minum]. [t:Kalau teh], [t:saya] [a:minum]."
+    ],
+    [
+      "[t:レポートは][w:明日][a:出します]。",
+      "[t:Untuk laporan], [t:saya] [a:akan mengumpulkannya] [w:besok]."
+    ],
+    [
+      "[t:魚は][a:食べます]が、[t:肉は][a:食べません]。",
+      "[t:Kalau ikan], [t:saya] [a:makan], tetapi [t:kalau daging], [t:saya] [a:tidak]."
+    ],
+    [
+      "[t:私は][t:コーヒーは][a:飲みます]が、[t:紅茶は][a:飲みません]。",
+      "[t:Kalau kopi], [t:saya] [a:minum], tetapi [t:kalau teh hitam], [t:saya] [a:tidak]."
+    ],
+    [
+      "[t:朝ご飯は][a:食べました]が、[t:昼ご飯は][r:まだ][e:です]。",
+      "[t:Sarapan] [a:sudah saya makan], tetapi [t:makan siang] [r:belum]."
+    ],
+    [
+      "[t:この店は][p:安いです]が、[t:あの店は][p:高いです]。",
+      "[t:Toko ini] [p:murah], tetapi [t:toko itu] [p:mahal]."
+    ]
+  ],
+  "17:4": [
+    [
+      "[w:金曜日までに][o:レポートを][a:出してください]。",
+      "[a:Tolong kumpulkan] [o:laporan] [w:paling lambat hari Jumat]."
+    ],
+    [
+      "[w:八時までに][d:学校へ][a:来てください]。",
+      "[a:Tolong datang] [d:ke sekolah] [w:sebelum/paling lambat pukul delapan]."
+    ],
+    [
+      "[w:明日の朝までに]、[o:メールを][a:送ってください]。",
+      "[a:Tolong kirim] [o:email] [w:paling lambat besok pagi]."
+    ],
+    [
+      "[o:この本を][w:月曜日までに][a:返してください]。",
+      "[a:Tolong kembalikan] [o:buku ini] [w:paling lambat hari Senin]."
+    ],
+    [
+      "[w:今夜八時までに][d:家へ][a:帰ってください]。",
+      "[a:Tolong pulang] [d:ke rumah] [w:paling lambat pukul delapan malam ini]."
+    ],
+    [
+      "[w:来週の月曜日までに][o:レポートを][a:出してください]。",
+      "[a:Tolong kumpulkan] [o:laporan] [w:paling lambat hari Senin minggu depan]."
+    ],
+    [
+      "[w:午前九時までに][d:学校へ][a:来てください]。",
+      "[a:Tolong datang] [d:ke sekolah] [w:paling lambat pukul sembilan pagi]."
+    ]
+  ],
+  "17:5": [
+    [
+      "[m:朝ご飯を食べないで]、[d:学校へ][a:行きました]。",
+      "[t:Saya] [a:pergi] [d:ke sekolah] [m:tanpa sarapan]."
+    ],
+    [
+      "[m:辞書を使わないで]、[o:日本語の新聞を][a:読みました]。",
+      "[t:Saya] [a:membaca] [o:koran bahasa Jepang] [m:tanpa menggunakan kamus]."
+    ],
+    [
+      "[m:電気を消さないで]、[o:部屋を][a:出ました]。",
+      "[t:Saya] [a:keluar] [o:kamar] [m:tanpa mematikan lampu]."
+    ],
+    [
+      "[m:朝ごはんを食べないで][o:家を][a:出ました]。",
+      "[t:Saya] [a:keluar] [o:rumah] [m:tanpa sarapan]."
+    ],
+    [
+      "[m:音楽を聞かないで]、[a:勉強しました]。",
+      "[t:Saya] [a:belajar] [m:tanpa mendengarkan musik]."
+    ],
+    [
+      "[m:自動車を使わないで]、[d:駅まで][a:歩きました]。",
+      "[t:Saya] [a:berjalan kaki] [d:sampai stasiun] [m:tanpa menggunakan mobil]."
+    ],
+    [
+      "[m:何も食べないで]、[a:出かけました]。",
+      "[t:Saya] [a:pergi keluar] [m:tanpa makan apa pun]."
+    ]
+  ],
+  "18:0": [
+    [
+      "[t:私は][s:日本語が][p:できます]。",
+      "[t:Saya] [p:bisa] [s:berbahasa Jepang]. (Nができます)"
+    ],
+    [
+      "[s:料理が][p:できます]。",
+      "[t:Saya] [p:bisa] [s:memasak]. (Nができます)"
+    ],
+    [
+      "[s:ひらがなを読むことが][p:できます]。",
+      "[t:Saya] [p:bisa] [s:membaca hiragana]. (V bentuk kamus + ことができます)"
+    ],
+    [
+      "[s:漢字を書くことが][p:できます]。",
+      "[t:Saya] [p:bisa] [s:menulis kanji]. (V bentuk kamus + ことができます)"
+    ],
+    [
+      "[t:私は][s:英語を話すことが][p:できます]。",
+      "[t:Saya] [p:bisa] [s:berbicara bahasa Inggris]."
+    ],
+    [
+      "[t:山田さんは][s:ピアノを弾くことが][p:できます]。",
+      "[t:Yamada] [p:bisa] [s:bermain piano]."
+    ],
+    [
+      "[t:田中さんは][s:漢字を書くことが][p:できます]。",
+      "[t:Tanaka] [p:bisa] [s:menulis kanji]."
+    ]
+  ],
+  "18:1": [
+    [
+      "[l:ここで][s:コピーをすることが][p:できます]。",
+      "[l:Di sini] [t:kita] [p:bisa] [s:memfotokopi]."
+    ],
+    [
+      "[l:この図書館で][s:本を借りることが][p:できます]。",
+      "[l:Di perpustakaan ini], [t:kita] [p:bisa] [s:meminjam buku]."
+    ],
+    [
+      "[l:この部屋で][s:食べることは][p:できません]。",
+      "[l:Di ruangan ini] [t:kita] [p:tidak boleh/tidak bisa] [s:makan]."
+    ],
+    [
+      "[l:この店では][s:カードで払うことが][p:できます]。",
+      "[l:Di toko ini], [t:kita] [p:bisa] [s:membayar dengan kartu]."
+    ],
+    [
+      "[l:このホテルで][s:インターネットを使うことが][p:できます]。",
+      "[l:Di hotel ini], [t:kita] [p:bisa] [s:menggunakan internet]."
+    ],
+    [
+      "[l:駅で][s:切符を買うことが][p:できます]。",
+      "[l:Di stasiun], [t:kita] [p:bisa] [s:membeli tiket]."
+    ],
+    [
+      "[l:この図書館で][s:新聞を読むことが][p:できます]。",
+      "[l:Di perpustakaan ini], [t:kita] [p:bisa] [s:membaca koran]."
+    ]
+  ],
+  "18:2": [
+    [
+      "[t:趣味は][p:写真][e:です]。",
+      "[t:Hobi saya] adalah [p:fotografi]. (kata benda)"
+    ],
+    [
+      "[t:私の趣味は][p:写真を撮ること][e:です]。",
+      "[t:Hobi saya] adalah [p:memotret]. (kata kerja bentuk kamus)"
+    ],
+    [
+      "[t:趣味は][p:音楽を聞くこと][e:です]。",
+      "[t:Hobi saya] adalah [p:mendengarkan musik]."
+    ],
+    [
+      "[t:私の趣味は][p:料理をすること][e:です]。",
+      "[t:Hobi saya] adalah [p:memasak]."
+    ],
+    [
+      "[t:兄の趣味は][p:切手を集めること][e:です]。",
+      "[t:Hobi kakak laki-laki saya] adalah [p:mengoleksi perangko]."
+    ],
+    [
+      "[t:趣味は][p:旅行][e:です]。",
+      "[t:Hobi saya] adalah [p:bepergian]."
+    ]
+  ],
+  "18:3": [
+    [
+      "[w:寝る前に]、[o:歯を][a:磨きます]。",
+      "[t:Saya] [a:menyikat] [o:gigi] [w:sebelum tidur]. (V bentuk kamus)"
+    ],
+    [
+      "[w:食事の前に]、[o:手を][a:洗います]。",
+      "[t:Saya] [a:mencuci] [o:tangan] [w:sebelum makan]. (Nの前に)"
+    ],
+    [
+      "[w:会議の前に]、[o:資料を][a:読みます]。",
+      "[t:Saya] [a:membaca] [o:bahan rapat] [w:sebelum rapat]."
+    ],
+    [
+      "[w:三時間前に][o:家を][a:出ました]。",
+      "[t:Saya] [a:berangkat] [o:dari rumah] [w:tiga jam yang lalu]. (durasi + 前に)"
+    ],
+    [
+      "[w:出かける前に]、[o:窓を][a:閉めます]。",
+      "[t:Saya] [a:menutup] [o:jendela] [w:sebelum pergi keluar]."
+    ],
+    [
+      "[w:授業の前に]、[o:宿題を][a:します]。",
+      "[t:Saya] [a:mengerjakan] [o:PR] [w:sebelum pelajaran dimulai]."
+    ],
+    [
+      "[w:三十分前に]、[o:家を][a:出ました]。",
+      "[t:Saya] [a:berangkat] [o:dari rumah] [w:tiga puluh menit yang lalu]."
+    ]
+  ],
+  "19:0": [
+    [
+      "[w:昨日]、[o:パンを][a:買った]。",
+      "[w:Kemarin] [t:saya] [a:membeli] [o:roti]. (買う→買った, う→った)"
+    ],
+    [
+      "[w:昨日]、[l:駅で][o:友達を][a:待った]。",
+      "[w:Kemarin] [t:saya] [a:menunggu] [o:teman] [l:di stasiun]. (待つ→待った, つ→った)"
+    ],
+    [
+      "[w:昨日]、[d:家に][a:帰った]。",
+      "[w:Kemarin] [t:saya] [a:pulang] [d:ke rumah]. (帰る→帰った, る→った)"
+    ],
+    [
+      "[w:昼ご飯に][o:水を][a:飲んだ]。",
+      "[t:Saya] [a:minum] [o:air] [w:saat makan siang]. (飲む→飲んだ, む→んだ)"
+    ],
+    [
+      "[w:日曜日に][l:公園で][a:遊んだ]。",
+      "[w:Hari Minggu] [t:saya] [a:bermain] [l:di taman]. (遊ぶ→遊んだ, ぶ→んだ)"
+    ],
+    [
+      "[s:魚が][a:死んだ]。",
+      "[s:Ikannya] [a:mati]. (死ぬ→死んだ, ぬ→んだ)"
+    ],
+    [
+      "[o:名前を][a:書いた]。",
+      "[t:Saya] [a:menulis] [o:nama]. (書く→書いた, く→いた)"
+    ],
+    [
+      "[w:昨日]、[d:学校へ][a:行った]。",
+      "[w:Kemarin] [t:saya] [a:pergi] [d:ke sekolah]. (行く→行った, pengecualian く)"
+    ],
+    [
+      "[l:海で][a:泳いだ]。",
+      "[t:Saya] [a:berenang] [l:di laut]. (泳ぐ→泳いだ, ぐ→いだ)"
+    ],
+    [
+      "[r:先生と][a:話した]。",
+      "[t:Saya] [a:berbicara] [r:dengan guru]. (話す→話した, す→した)"
+    ],
+    [
+      "[w:昨日]、[o:映画を][a:見た]。",
+      "[w:Kemarin] [t:saya] [a:menonton] [o:film]. (見る→見た, kelompok II)"
+    ],
+    [
+      "[w:昨日]、[o:宿題を][a:した]。",
+      "[w:Kemarin] [t:saya] [a:mengerjakan] [o:PR]. (する→した, kelompok III)"
+    ],
+    [
+      "[s:友達が][d:うちへ][a:来た]。",
+      "[s:Teman] [a:datang] [d:ke rumah]. (来る→来た, kelompok III)"
+    ]
+  ],
+  "19:1": [
+    [
+      "[d:富士山に][a:登ったことがあります]。",
+      "[t:Saya] [a:pernah mendaki] [d:Gunung Fuji]."
+    ],
+    [
+      "[d:日本へ][a:行ったことがあります]。",
+      "[t:Saya] [a:pernah pergi] [d:ke Jepang]."
+    ],
+    [
+      "[t:わたしは][o:馬に][a:乗ったことがありません]。",
+      "[t:Saya] [a:belum pernah menunggang] [o:kuda]."
+    ],
+    [
+      "[n:一度も][d:海外へ][a:行ったことがありません]。",
+      "[t:Saya] [n:sama sekali] [a:belum pernah pergi] [d:ke luar negeri]."
+    ],
+    [
+      "[o:お寿司を][a:食べたことがありますか]。",
+      "[a:Apakah kamu pernah makan] [o:sushi]?"
+    ],
+    [
+      "[t:私は][n:一度][d:富士山に][a:登ったことがあります]。",
+      "[t:Saya] [a:pernah mendaki] [d:Gunung Fuji] [n:satu kali]."
+    ],
+    [
+      "[o:納豆を][a:食べたことがありません]。",
+      "[t:Saya] [a:belum pernah makan] [o:natto]."
+    ]
+  ],
+  "19:2": [
+    [
+      "[w:休みの日は][o:映画を][a:見たり]、[o:本を][a:読んだりします]。",
+      "[w:Saat libur], [t:saya] melakukan hal-hal seperti [a:menonton] [o:film] dan [a:membaca] [o:buku]."
+    ],
+    [
+      "[w:日曜日は][a:掃除をしたり]、[a:洗濯をしたりします]。",
+      "[w:Pada hari Minggu], [t:saya] melakukan hal-hal seperti [a:bersih-bersih] dan [a:mencuci]."
+    ],
+    [
+      "[w:昨日は][a:買い物をしたり]、[o:友達に][a:会ったりしました]。",
+      "[w:Kemarin] [t:saya] melakukan hal-hal seperti [a:berbelanja] dan [a:bertemu] [o:teman]."
+    ],
+    [
+      "[o:音楽を][a:聞いたり]、[a:散歩したりしました]。",
+      "[t:Saya] melakukan hal-hal seperti [a:mendengarkan] [o:musik] dan [a:berjalan-jalan]."
+    ],
+    [
+      "[w:日曜日は][a:掃除したり]、[a:洗濯したりします]。",
+      "[w:Pada hari Minggu] [t:saya] melakukan hal-hal seperti [a:bersih-bersih] dan [a:mencuci pakaian]."
+    ],
+    [
+      "[w:夏休みに][l:海で][a:泳いだり]、[d:山に][a:登ったりしました]。",
+      "[w:Saat liburan musim panas], [t:saya] melakukan hal-hal seperti [a:berenang] [l:di laut] dan [a:mendaki] [d:gunung]."
+    ],
+    [
+      "[w:休みの日は][o:本を][a:読んだり]、[o:音楽を][a:聞いたりします]。",
+      "[w:Pada hari libur] [t:saya] melakukan hal-hal seperti [a:membaca] [o:buku] dan [a:mendengarkan] [o:musik]."
+    ]
+  ],
+  "19:3": [
+    [
+      "[p:寒く][a:なりました]。",
+      "Cuaca [a:menjadi] [p:dingin]."
+    ],
+    [
+      "[s:日本語が][p:上手に][a:なりました]。",
+      "[s:Kemampuan bahasa Jepang saya] [a:menjadi] [p:lebih baik]."
+    ],
+    [
+      "[t:息子は][p:医者に][a:なりました]。",
+      "[t:Anak laki-laki saya] [a:menjadi] [p:dokter]."
+    ],
+    [
+      "[m:だんだん][p:暖かく][a:なります]。",
+      "Cuaca [m:berangsur-angsur] [a:menjadi] [p:hangat]."
+    ],
+    [
+      "[w:最近]、[s:日が][p:長く][a:なりました]。",
+      "[w:Akhir-akhir ini], [s:siang hari] [a:menjadi] [p:lebih panjang]."
+    ],
+    [
+      "[s:子どもが][p:大きく][a:なりました]。",
+      "[s:Anak itu] [a:sudah bertambah] [p:besar]."
+    ],
+    [
+      "[t:この町は][p:きれいに][a:なりました]。",
+      "[t:Kota ini] [a:menjadi] [p:bersih/indah]."
+    ]
+  ],
+  "20:0": [
+    [
+      "[w:毎日][d:学校へ][a:行く]。",
+      "[t:Saya] [a:pergi] [d:ke sekolah] [w:setiap hari]. (nonlampau positif: 行きます→行く)"
+    ],
+    [
+      "[w:日曜日は][a:働かない]。",
+      "[t:Saya] [a:tidak bekerja] [w:pada hari Minggu]. (nonlampau negatif: 働きません→働かない)"
+    ],
+    [
+      "[w:昨日][o:映画を][a:見た]。",
+      "[w:Kemarin] [t:saya] [a:menonton] [o:film]. (lampau positif: 見ました→見た)"
+    ],
+    [
+      "[w:先週は][a:勉強しなかった]。",
+      "[w:Minggu lalu] [t:saya] [a:tidak belajar]. (lampau negatif: 勉強しませんでした→勉強しなかった)"
+    ],
+    [
+      "[w:明日][r:友達と][a:会う]。",
+      "[w:Besok] [t:saya] [a:bertemu] [r:teman]. (bentuk kamus dari 会います)"
+    ],
+    [
+      "[w:昨日は][o:何も][a:食べなかった]。",
+      "[w:Kemarin] [t:saya] [a:tidak makan] [o:apa pun]. (たべませんでした→たべなかった)"
+    ],
+    [
+      "[t:母は][w:毎朝]、[o:コーヒーを][a:飲む]。",
+      "[t:Ibu] [a:minum] [o:kopi] [w:setiap pagi]. (nonlampau positif, bentuk biasa)"
+    ]
+  ],
+  "20:1": [
+    [
+      "[t:この本は][p:高い]。",
+      "[t:Buku ini] [p:mahal]. (nonlampau positif)"
+    ],
+    [
+      "[t:この本は][p:高くない]。",
+      "[t:Buku ini] [p:tidak mahal]. (nonlampau negatif)"
+    ],
+    [
+      "[t:この本は][p:高かった]。",
+      "[t:Buku ini] [w:dahulu] [p:mahal]. (lampau positif)"
+    ],
+    [
+      "[t:この本は][p:高くなかった]。",
+      "[t:Buku ini] [w:dahulu] [p:tidak mahal]. (lampau negatif)"
+    ],
+    [
+      "[t:この店は][p:よくない]。",
+      "[t:Toko ini] [p:tidak bagus]. (いい→よくない)"
+    ],
+    [
+      "[t:昨日の天気は][p:よかった]。",
+      "[t:Cuaca kemarin] [p:bagus]. (いい→よかった)"
+    ],
+    [
+      "[t:昨日の天気は][p:よくなかった]。",
+      "[t:Cuaca kemarin] [p:tidak bagus]. (いい→よくなかった)"
+    ]
+  ],
+  "20:2": [
+    [
+      "[t:この町は][p:静かだ]。",
+      "[t:Kota ini] [p:tenang]. (nonlampau positif)"
+    ],
+    [
+      "[t:この町は][p:静かじゃない]。",
+      "[t:Kota ini] [p:tidak tenang]. (nonlampau negatif)"
+    ],
+    [
+      "[t:昨日の試験は][p:簡単だった]。",
+      "[t:Ujian kemarin] [p:mudah]. (lampau positif)"
+    ],
+    [
+      "[t:昨日の試験は][p:簡単じゃなかった]。",
+      "[t:Ujian kemarin] [p:tidak mudah]. (lampau negatif)"
+    ],
+    [
+      "[t:この町は][p:にぎやかだ]。",
+      "[t:Kota ini] [p:ramai]. (nonlampau positif)"
+    ],
+    [
+      "[w:今日は][p:暇じゃない]。",
+      "[w:Hari ini] [p:tidak senggang]. (nonlampau negatif)"
+    ],
+    [
+      "[t:あのホテルは][p:静かだった]。",
+      "[t:Hotel itu] [w:dahulu] [p:tenang]. (lampau positif)"
+    ]
+  ],
+  "20:3": [
+    [
+      "[t:わたしは][p:学生だ]。",
+      "[t:Saya] [p:pelajar]. (nonlampau positif)"
+    ],
+    [
+      "[t:わたしは][p:先生じゃない]。",
+      "[t:Saya] [p:bukan guru]. (nonlampau negatif)"
+    ],
+    [
+      "[w:昨日は][p:休みだった]。",
+      "[w:Kemarin] adalah [p:hari libur]. (lampau positif)"
+    ],
+    [
+      "[w:昨日は][p:休みじゃなかった]。",
+      "[w:Kemarin] [p:bukan hari libur]. (lampau negatif)"
+    ],
+    [
+      "[t:田中さんは][p:会社員だ]。",
+      "[t:Tanaka] adalah [p:karyawan perusahaan]. (nonlampau positif)"
+    ],
+    [
+      "[w:明日は][p:休みじゃない]。",
+      "[w:Besok] [p:bukan hari libur]. (nonlampau negatif)"
+    ],
+    [
+      "[w:去年]、[t:私は][p:学生だった]。",
+      "[w:Tahun lalu] [t:saya] adalah [p:pelajar]. (lampau positif)"
+    ]
+  ],
+  "20:4": [
+    [
+      "A：[w:週末]、[q:何を][a:する]？B：[r:友達と][o:映画を][a:見る]。",
+      "A: [w:Akhir pekan] mau [a:melakukan] [q:apa]? B: [a:Menonton] [o:film] [r:bersama teman]."
+    ],
+    [
+      "A：[w:明日]、[d:学校へ][a:行く]？B：ううん、[a:行かない]。",
+      "A: [w:Besok] [a:pergi] [d:ke sekolah]? B: Tidak, [a:tidak pergi]."
+    ],
+    [
+      "A：[t:この店]、[p:静か]？B：うん、[m:とても][p:静かだよ]。",
+      "A: [t:Toko ini] [p:tenang]? B: Ya, [m:sangat] [p:tenang]."
+    ],
+    [
+      "A：[w:昨日は][p:休みだった]？B：ううん、[p:仕事だった]。",
+      "A: [w:Kemarin] [p:libur]? B: Tidak, [w:kemarin] [p:bekerja]."
+    ],
+    [
+      "A：[w:週末]、[q:何を][a:する]？B：[l:家で][o:本を][a:読む]。",
+      "A: [w:Akhir pekan] mau [a:melakukan] [q:apa]? B: [a:Membaca] [o:buku] [l:di rumah]."
+    ],
+    [
+      "A：[t:この映画]、[p:おもしろい]？B：うん、[p:おもしろいよ]。",
+      "A: [t:Film ini] [p:menarik]? B: Ya, [p:menarik]."
+    ],
+    [
+      "A：[w:きのう]、[q:どこへ][a:行った]？B：[r:友達と][d:デパートへ][a:行った]。",
+      "A: [w:Kemarin] [a:pergi] [q:ke mana]? B: [a:Pergi] [d:ke department store] [r:bersama teman]."
+    ]
+  ],
+  "21:0": [
+    [
+      "[w:明日は][s:雨が][a:降ると][r:思います]。",
+      "[t:Saya] [r:pikir] [w:besok] [a:akan turun] [s:hujan]. (kata kerja bentuk kamus)"
+    ],
+    [
+      "[t:田中さんは][a:来ないと][r:思います]。",
+      "[t:Saya] [r:rasa] [t:Tanaka] [a:tidak akan datang]. (kata kerja negatif)"
+    ],
+    [
+      "[t:この料理は][p:おいしいと][r:思います]。",
+      "[t:Saya] [r:pikir] [t:masakan ini] [p:enak]. (KS-い)"
+    ],
+    [
+      "[t:この問題は][p:難しくないと][r:思います]。",
+      "[t:Saya] [r:rasa] [t:soal ini] [p:tidak sulit]. (KS-い negatif)"
+    ],
+    [
+      "[t:田中さんは][p:元気だと][r:思います]。",
+      "[t:Saya] [r:pikir] [t:Tanaka] [p:sehat/bersemangat]. (KS-な + だ)"
+    ],
+    [
+      "[t:この町は][p:静かじゃないと][r:思います]。",
+      "[t:Saya] [r:rasa] [t:kota ini] [p:tidak tenang]. (KS-な negatif)"
+    ],
+    [
+      "[w:明日は][p:休みだと][r:思います]。",
+      "[t:Saya] [r:pikir] [w:besok] [p:hari libur]. (kata benda + だ)"
+    ],
+    [
+      "[t:彼は][p:学生じゃなかったと][r:思います]。",
+      "[t:Saya] [r:rasa] [t:dia] [w:dahulu] [p:bukan pelajar]. (kata benda negatif lampau)"
+    ],
+    [
+      "[w:昨日は][s:雨が][a:降ったと][r:思います]。",
+      "[t:Saya] [r:pikir] [w:kemarin] [a:turun] [s:hujan]. (kata kerja lampau)"
+    ],
+    [
+      "[w:昨日は][s:雨が][a:降らなかったと][r:思います]。",
+      "[t:Saya] [r:rasa] [w:kemarin] [a:tidak turun] [s:hujan]. (kata kerja negatif lampau)"
+    ],
+    [
+      "[w:昨日は][p:暑かったと][r:思います]。",
+      "[t:Saya] [r:pikir] [w:kemarin] [p:panas]. (KS-い lampau)"
+    ],
+    [
+      "[w:昨日は][p:寒くなかったと][r:思います]。",
+      "[t:Saya] [r:rasa] [w:kemarin] [p:tidak dingin]. (KS-い negatif lampau)"
+    ],
+    [
+      "[t:この町は][w:昔]、[p:静かだったと][r:思います]。",
+      "[t:Saya] [r:pikir] [w:dahulu] [t:kota ini] [p:tenang]. (KS-な lampau)"
+    ],
+    [
+      "[t:この町は][w:昔]、[p:便利じゃなかったと][r:思います]。",
+      "[t:Saya] [r:rasa] [w:dahulu] [t:kota ini] [p:tidak praktis/nyaman]. (KS-な negatif lampau)"
+    ],
+    [
+      "[w:昨日は][p:休みだったと][r:思います]。",
+      "[t:Saya] [r:pikir] [w:kemarin] adalah [p:hari libur]. (kata benda lampau)"
+    ],
+    [
+      "[w:昨日は][p:休みじゃなかったと][r:思います]。",
+      "[t:Saya] [r:rasa] [w:kemarin] [p:bukan hari libur]. (kata benda negatif lampau)"
+    ]
+  ],
+  "21:1": [
+    [
+      "[t:日本の生活について][q:どう][r:思いますか]。",
+      "[q:Bagaimana] [r:pendapat Anda] [t:tentang kehidupan di Jepang]? (pertanyaan)"
+    ],
+    [
+      "[p:便利だと][r:思います]。",
+      "[t:Saya] [r:pikir] (itu) [p:praktis]. (jawaban dengan KS-な)"
+    ],
+    [
+      "[t:この映画は][p:おもしろいと][r:思います]。",
+      "[t:Saya] [r:berpendapat] [t:film ini] [p:menarik]."
+    ],
+    [
+      "[t:わたしも][p:そう][r:思います]。",
+      "[t:Saya juga] [r:berpikir] [p:begitu]. (setuju)"
+    ],
+    [
+      "[t:わたしは][p:そうは][r:思いません]。",
+      "[t:Saya] [r:tidak berpendapat] [p:demikian]. (tidak setuju)"
+    ],
+    [
+      "[r:車より][s:電車のほうが][p:便利だと][r:思います]。",
+      "[t:Saya] [r:pikir] [s:kereta] [p:lebih praktis] [r:daripada mobil]."
+    ],
+    [
+      "[t:日本の食文化は][p:おもしろいと][r:思います]。",
+      "[t:Saya] [r:berpendapat] [t:budaya makanan Jepang] [p:menarik]."
+    ]
+  ],
+  "21:2": [
+    [
+      "[t:田中さんは]「[w:明日][a:休みます]」と[r:言いました]。",
+      "[t:Tanaka] [r:berkata], “[w:Besok] [t:saya] [a:libur].” (kutipan langsung)"
+    ],
+    [
+      "[t:田中さんは][w:明日][a:休むと][r:言いました]。",
+      "[t:Tanaka] [r:berkata] bahwa [w:besok] dia [a:libur]. (kutipan tidak langsung)"
+    ],
+    [
+      "[t:先生は]「[o:宿題を][a:してください]」と[r:言いました]。",
+      "[t:Guru] [r:berkata], “[a:Tolong kerjakan] [o:PR].” (kutipan langsung)"
+    ],
+    [
+      "[t:田中さんは][w:明日][a:来ないと][r:言いました]。",
+      "[t:Tanaka] [r:berkata] bahwa [w:besok] dia [a:tidak datang]. (kata kerja negatif)"
+    ],
+    [
+      "[t:先生は][s:この漢字は][p:難しいと][r:言いました]。",
+      "[t:Guru] [r:berkata] bahwa [s:kanji ini] [p:sulit]. (KS-い)"
+    ],
+    [
+      "[t:母は][s:父が][p:元気だと][r:言いました]。",
+      "[t:Ibu] [r:berkata] bahwa [s:ayah] [p:sehat]. (KS-な + だ)"
+    ],
+    [
+      "[t:田中さんは][s:明日が][p:休みだと][r:言いました]。",
+      "[t:Tanaka] [r:berkata] bahwa [s:besok] [p:hari libur]. (kata benda + だ)"
+    ],
+    [
+      "[t:山田さんは][q:何と][r:言いましたか]。",
+      "[q:Apa] yang [r:dikatakan] [t:Yamada]?"
+    ],
+    [
+      "[t:母は][r:わたしに]「[w:早く][a:帰ってください]」と[r:言いました]。",
+      "[t:Ibu] [r:berkata] [r:kepada saya], “[a:Pulanglah] [w:lebih awal].”"
+    ]
+  ],
+  "21:3": [
+    [
+      "[w:明日は][p:休みでしょう]？",
+      "[w:Besok] [p:libur], kan? (kata benda)"
+    ],
+    [
+      "[t:この料理は][p:おいしいでしょう]？",
+      "[t:Masakan ini] [p:enak], kan? (KS-い)"
+    ],
+    [
+      "[t:この町は][p:静かでしょう]？",
+      "[t:Kota ini] [p:tenang], kan? (KS-な)"
+    ],
+    [
+      "[t:田中さんは][a:来るでしょう]？",
+      "[t:Tanaka] [a:akan datang], kan? (kata kerja)"
+    ],
+    [
+      "[t:あの映画は][p:有名でしょう]？",
+      "[t:Film itu] [p:terkenal], bukan?"
+    ],
+    [
+      "[w:今日は][p:暑いでしょう]？",
+      "[w:Hari ini] [p:panas], kan?"
+    ],
+    [
+      "[w:昨日は][p:寒かったでしょう]？",
+      "[w:Kemarin] [p:dingin], kan? (KS-い lampau)"
+    ],
+    [
+      "[t:田中さんは][a:来なかったでしょう]？",
+      "[t:Tanaka] [a:tidak datang], kan? (kata kerja negatif lampau)"
+    ],
+    [
+      "[w:昨日は][p:休みだったでしょう]？",
+      "[w:Kemarin] [p:hari libur], kan? (kata benda lampau)"
+    ],
+    [
+      "[t:あの店は][p:便利じゃなかったでしょう]？",
+      "[t:Toko itu] [w:dulu] [p:tidak praktis], kan? (KS-な negatif lampau)"
+    ]
+  ],
+  "21:4": [
+    [
+      "[t:日本の文化について][a:調べます]。",
+      "[t:Saya] [a:meneliti] [t:tentang budaya Jepang]."
+    ],
+    [
+      "[t:その問題について][a:話しましょう]。",
+      "[a:Mari kita berbicara] [t:mengenai masalah itu]."
+    ],
+    [
+      "[t:将来について][q:どう][r:思いますか]。",
+      "[q:Bagaimana] [r:pendapatmu] [t:tentang masa depan]?"
+    ],
+    [
+      "[t:この商品は]、[y:使いやすいという点で][s:人気が][p:あります]。",
+      "[t:Produk ini] [p:populer] [y:dari segi kemudahan penggunaannya]."
+    ],
+    [
+      "[t:環境問題について][a:話しました]。",
+      "[t:Saya] [a:berbicara] [t:mengenai masalah lingkungan]."
+    ],
+    [
+      "[t:日本語の勉強方法について][a:考えています]。",
+      "[t:Saya] [a:sedang memikirkan] [t:cara belajar bahasa Jepang]."
+    ],
+    [
+      "[t:この町について][q:何を][a:知っていますか]。",
+      "[q:Apa] yang [a:kamu ketahui] [t:tentang kota ini]?"
+    ]
+  ],
+  "21:5": [
+    [
+      "[t:ぞうは][s:鼻が][p:長いです]。",
+      "[t:Gajah] memiliki [s:belalai] yang [p:panjang]."
+    ],
+    [
+      "[t:東京は][s:人が][p:多いです]。",
+      "[t:Tokyo] memiliki [p:banyak] [s:penduduk]."
+    ],
+    [
+      "[t:私は][s:目が][p:悪いです]。",
+      "[s:Penglihatan] [t:saya] [p:buruk]."
+    ],
+    [
+      "[t:この町は][s:店が][p:多いです]。",
+      "[t:Di kota ini] ada [p:banyak] [s:toko]."
+    ],
+    [
+      "[t:象は][s:耳が][p:大きいです]。",
+      "[t:Gajah] memiliki [s:telinga] yang [p:besar]."
+    ],
+    [
+      "[t:この店は][s:料理が][p:おいしいです]。",
+      "[t:Restoran ini] [s:makanannya] [p:enak]."
+    ],
+    [
+      "[t:私は][o:日本語が][m:少し][a:分かります]。",
+      "[t:Saya] [m:sedikit] [a:memahami] [o:bahasa Jepang]."
+    ]
+  ],
+  "22:0": [
+    [
+      "[x:わたしが住んでいる][t:町は][p:静かです]。",
+      "[t:Kota] [x:tempat saya tinggal] [p:tenang]."
+    ],
+    [
+      "[x:父が働いている][t:会社は][p:大きいです]。",
+      "[t:Perusahaan] [x:tempat ayah bekerja] [p:besar]."
+    ],
+    [
+      "[x:わたしが昨日会った][t:人は][p:田中さん][e:です]。",
+      "[t:Orang] [x:yang saya temui kemarin] adalah [p:Tanaka]."
+    ],
+    [
+      "[x:母が作った][t:料理は][p:おいしいです]。",
+      "[t:Masakan] [x:yang dibuat ibu] [p:enak]."
+    ],
+    [
+      "[x:高くない][t:時計は][p:兄の][e:です]。",
+      "[t:Jam] [x:yang tidak mahal] itu [p:milik kakak laki-laki saya]."
+    ],
+    [
+      "[x:昨日来なかった][t:学生は][q:誰ですか]。",
+      "[q:Siapa] [t:pelajar] [x:yang kemarin tidak datang]?"
+    ],
+    [
+      "[x:日本語の][s:先生が][a:来ました]。",
+      "[s:Guru] [x:bahasa Jepang] itu [a:datang]. (kata benda + の)"
+    ],
+    [
+      "[t:これは][x:わたしが明日読む][p:本][e:です]。",
+      "[t:Ini] [p:buku] [x:yang akan saya baca besok]. (kata kerja bentuk kamus)"
+    ],
+    [
+      "[t:わたしは][x:肉を食べない][p:人][e:です]。",
+      "[t:Saya] [p:orang] [x:yang tidak makan daging]. (kata kerja bentuk negatif)"
+    ],
+    [
+      "[x:面白かった][o:映画を][r:もう一度][a:見たいです]。",
+      "[t:Saya] [a:ingin menonton] [r:sekali lagi] [o:film] [x:yang dahulu menarik]. (KS-い lampau)"
+    ],
+    [
+      "[x:高くなかった][o:服を][a:買いました]。",
+      "[t:Saya] [a:membeli] [o:pakaian] [x:yang tidak mahal]. (KS-い negatif lampau)"
+    ],
+    [
+      "[x:静かな][d:町に][a:住みたいです]。",
+      "[t:Saya] [a:ingin tinggal] [d:di kota] [x:yang tenang]. (KS-な positif)"
+    ],
+    [
+      "[x:便利じゃない][l:店では][a:買い物しません]。",
+      "[t:Saya] [a:tidak berbelanja] [l:di toko] [x:yang tidak praktis]. (KS-な negatif)"
+    ],
+    [
+      "[x:昔は静かだった][l:町に][x:新しい][s:駅が][a:できました]。",
+      "[s:Stasiun] [x:baru] [a:dibangun] [l:di kota] [x:yang dahulu tenang]. (KS-な lampau)"
+    ],
+    [
+      "[x:昔は便利じゃなかった][l:場所に][x:大きな][s:病院が][a:できました]。",
+      "[s:Rumah sakit] [x:besar] [a:dibangun] [l:di tempat] [x:yang dahulu tidak praktis]. (KS-な negatif lampau)"
+    ],
+    [
+      "[x:日本語の][t:先生は][m:とても][p:親切です]。",
+      "[t:Guru] [x:bahasa Jepang] itu [m:sangat] [p:baik hati]. (kata benda + の)"
+    ],
+    [
+      "[x:医者じゃない][t:人も][l:病院で][a:働いています]。",
+      "[t:Orang] [x:yang bukan dokter] [t:juga] [a:bekerja] [l:di rumah sakit]. (kata benda negatif)"
+    ],
+    [
+      "[x:学生だった][s:人が][w:今は][p:先生です]。",
+      "[s:Orang] [x:yang dahulu pelajar] [w:sekarang] [p:menjadi guru]. (kata benda lampau)"
+    ],
+    [
+      "[x:昔は学生じゃなかった][s:人が]、[w:今は][l:大学で][a:勉強しています]。",
+      "[s:Orang] [x:yang dahulu bukan pelajar] [w:sekarang] [a:belajar] [l:di universitas]. (kata benda negatif lampau)"
+    ]
+  ],
+  "22:1": [
+    [
+      "[x:昨日買った][t:本は][p:面白いです]。",
+      "[t:Buku] [x:yang saya beli kemarin] [p:menarik]."
+    ],
+    [
+      "[x:私が住んでいる][t:町は][p:静かです]。",
+      "[t:Kota] [x:tempat saya tinggal] [p:tenang]."
+    ],
+    [
+      "[x:あそこで話している][t:人は][p:田中さん][e:です]。",
+      "[t:Orang] [x:yang sedang berbicara di sana] adalah [p:Tanaka]."
+    ],
+    [
+      "[x:父が働いている][t:会社は][p:大きいです]。",
+      "[t:Perusahaan] [x:tempat ayah bekerja] [p:besar]."
+    ],
+    [
+      "[x:母が作った][t:ケーキは][m:とても][p:おいしかったです]。",
+      "[t:Kue] [x:yang dibuat ibu] [m:sangat] [p:enak]."
+    ],
+    [
+      "[x:駅の前にある][t:店は][p:有名です]。",
+      "[t:Toko] [x:yang berada di depan stasiun itu] [p:terkenal]."
+    ],
+    [
+      "[x:昨日会った][t:人は][p:私の先生][e:です]。",
+      "[t:Orang] [x:yang saya temui kemarin] adalah [p:guru saya]."
+    ]
+  ],
+  "22:2": [
+    [
+      "[x:わたしが作った][o:ケーキを][a:食べてください]。",
+      "[a:Tolong makan] [o:kue] [x:yang saya buat]."
+    ],
+    [
+      "[x:昨日買った][o:本を][a:読みました]。",
+      "[t:Saya] [a:membaca] [o:buku] [x:yang saya beli kemarin]."
+    ],
+    [
+      "[x:日本で撮った][o:写真を][a:見せてください]。",
+      "[a:Tolong perlihatkan] [o:foto] [x:yang diambil di Jepang]."
+    ],
+    [
+      "[x:友達が貸してくれた][o:辞書を][a:使っています]。",
+      "[t:Saya] [a:sedang menggunakan] [o:kamus] [x:yang dipinjamkan teman]."
+    ],
+    [
+      "[x:母が作った][o:ケーキを][a:食べました]。",
+      "[t:Saya] [a:memakan] [o:kue] [x:yang dibuat ibu]."
+    ],
+    [
+      "[x:駅で買った][o:パンを][a:食べます]。",
+      "[t:Saya] [a:memakan] [o:roti] [x:yang dibeli di stasiun]."
+    ],
+    [
+      "[x:姉が書いた][o:手紙を][a:読みました]。",
+      "[t:Saya] [a:membaca] [o:surat] [x:yang ditulis kakak perempuan]."
+    ]
+  ],
+  "22:3": [
+    [
+      "[x:わたしが住んでいる][s:町が][p:好きです]。",
+      "[t:Saya] [p:suka] [s:kota] [x:tempat saya tinggal]."
+    ],
+    [
+      "[x:田中さんが作った][s:料理が][p:おいしいです]。",
+      "[s:Masakan] [x:yang dibuat Tanaka] [p:enak]."
+    ],
+    [
+      "[x:あそこで歌っている][t:人は][p:田中さん][e:です]。",
+      "[t:Orang] [x:yang sedang bernyanyi di sana] adalah [p:Tanaka]."
+    ],
+    [
+      "[x:駅の近くに住んでいる][s:人が][p:多いです]。",
+      "[p:Banyak] [s:orang] [x:yang tinggal dekat stasiun]."
+    ],
+    [
+      "[x:母が作った][s:ケーキが][l:テーブルに][a:あります]。",
+      "[s:Kue] [x:yang dibuat ibu] [a:ada] [l:di atas meja]."
+    ],
+    [
+      "[x:窓の近くに置いた][s:花が][p:きれいです]。",
+      "[s:Bunga] [x:yang diletakkan dekat jendela itu] [p:indah]."
+    ],
+    [
+      "[x:昨日買った][s:靴が][m:とても][p:便利です]。",
+      "[s:Sepatu] [x:yang saya beli kemarin] [m:sangat] [p:nyaman/praktis]."
+    ]
+  ],
+  "22:4": [
+    [
+      "[w:今日は][x:買い物をする][s:時間が][p:ありません]。",
+      "[w:Hari ini] [t:saya] [p:tidak punya] [s:waktu] [x:untuk berbelanja]."
+    ],
+    [
+      "[w:明日は][x:友達に会う][s:約束が][p:あります]。",
+      "[w:Besok] [t:saya] [p:punya] [s:janji] [x:untuk bertemu teman]."
+    ],
+    [
+      "[x:日本語を勉強する][s:時間が][p:ほしいです]。",
+      "[t:Saya] [p:ingin memiliki] [s:waktu] [x:untuk belajar bahasa Jepang]."
+    ],
+    [
+      "[w:来週は][x:病院へ行く][s:予定が][p:あります]。",
+      "[w:Minggu depan] [t:saya] [p:punya] [s:rencana] [x:pergi ke rumah sakit]."
+    ],
+    [
+      "[w:明日は][x:日本語を勉強する][s:時間が][p:あります]。",
+      "[w:Besok] [t:saya] [p:punya] [s:waktu] [x:untuk belajar bahasa Jepang]."
+    ],
+    [
+      "[w:来週は][x:京都へ旅行する][s:予定が][p:あります]。",
+      "[w:Minggu depan] [t:saya] [p:punya] [s:rencana] [x:bepergian ke Kyoto]."
+    ],
+    [
+      "[x:友達と映画を見る][s:約束が][p:あります]。",
+      "[t:Saya] [p:punya] [s:janji] [x:untuk menonton film bersama teman]."
+    ]
+  ],
+  "23:0": [
+    [
+      "[w:日本へ行くとき]、[o:パスポートを][a:確認します]。",
+      "[w:Ketika akan pergi ke Jepang], [t:saya] [a:memeriksa] [o:paspor]."
+    ],
+    [
+      "[w:寝るとき]、[o:電気を][a:消します]。",
+      "[w:Ketika akan tidur], [t:saya] [a:mematikan] [o:lampu]."
+    ],
+    [
+      "[w:車を運転しないときは]、[m:バスで][a:行きます]。",
+      "[w:Ketika tidak mengemudikan mobil], [t:saya] [a:pergi] [m:naik bus]."
+    ],
+    [
+      "[w:使わないときは]、[o:ドアを][a:閉めてください]。",
+      "[w:Ketika tidak digunakan], [a:tolong tutup] [o:pintunya]."
+    ],
+    [
+      "[w:家を出るとき]、[o:鍵を][a:確認します]。",
+      "[w:Ketika akan keluar rumah], [t:saya] [a:memeriksa] [o:kunci]."
+    ],
+    [
+      "[w:この機械を使わないときは]、[o:電源を][a:切ってください]。",
+      "[w:Ketika mesin ini tidak digunakan], [a:tolong matikan] [o:dayanya]."
+    ],
+    [
+      "[w:勉強しないときは]、[o:音楽を][a:聞きます]。",
+      "[w:Ketika tidak belajar], [t:saya] [a:mendengarkan] [o:musik]."
+    ]
+  ],
+  "23:1": [
+    [
+      "[w:国へ帰るとき]、[o:友達に][a:電話します]。",
+      "[w:Ketika akan pulang ke negara asal], [t:saya] [a:menelepon] [o:teman]."
+    ],
+    [
+      "[w:国へ帰ったとき]、[o:家族に][a:会いました]。",
+      "[w:Ketika sudah pulang ke negara asal], [t:saya] [a:bertemu] [o:keluarga]."
+    ],
+    [
+      "[w:日本へ来るとき]、[m:飛行機で][a:来ました]。",
+      "[w:Saat datang ke Jepang], [t:saya] [a:datang] [m:dengan pesawat]. (perjalanan datang)"
+    ],
+    [
+      "[w:日本へ来たとき]、[s:雪が][a:降っていました]。",
+      "[w:Ketika saya tiba di Jepang], [a:sedang turun] [s:salju]."
+    ],
+    [
+      "[w:仕事が終わったとき]、[r:同僚と][a:食事しました]。",
+      "[w:Ketika pekerjaan selesai], [t:saya] [a:makan] [r:bersama rekan kerja]."
+    ],
+    [
+      "[w:家へ帰るとき]、[o:パンを][a:買います]。",
+      "[w:Ketika dalam perjalanan pulang], [t:saya] [a:membeli] [o:roti]."
+    ],
+    [
+      "[w:家へ帰ったとき]、[s:母が][a:いました]。",
+      "[w:Ketika sudah sampai rumah], [s:ibu] [a:ada di sana]."
+    ]
+  ],
+  "23:2": [
+    [
+      "[w:子供のとき]、[m:よく][l:川で][a:泳ぎました]。",
+      "[w:Ketika kecil], [t:saya] [m:sering] [a:berenang] [l:di sungai]."
+    ],
+    [
+      "[w:暇なとき]、[o:本を][a:読みます]。",
+      "[w:Ketika senggang], [t:saya] [a:membaca] [o:buku]."
+    ],
+    [
+      "[w:若いとき]、[m:よく][a:旅行しました]。",
+      "[w:Ketika masih muda], [t:saya] [m:sering] [a:bepergian]."
+    ],
+    [
+      "[w:病気だったとき]、[t:母は][w:毎日][a:来ました]。",
+      "[w:Saat saya sakit], [t:ibu] [a:datang] [w:setiap hari]."
+    ],
+    [
+      "[w:学生のとき]、[l:東京に][a:住んでいました]。",
+      "[w:Ketika masih menjadi mahasiswa], [t:saya] [a:tinggal] [l:di Tokyo]."
+    ],
+    [
+      "[w:元気なとき]、[m:よく][r:友達と][a:出かけます]。",
+      "[w:Ketika sedang bersemangat/sehat], [t:saya] [m:sering] [a:pergi] [r:bersama teman]."
+    ],
+    [
+      "[w:忙しいとき]、[o:昼ご飯を][a:食べません]。",
+      "[w:Ketika sibuk], [t:saya] [a:tidak makan] [o:siang]."
+    ]
+  ],
+  "23:3": [
+    [
+      "[y:このボタンを押すと]、[s:ドアが][a:開きます]。",
+      "[y:Jika tombol ini ditekan], [s:pintu] [a:akan terbuka]."
+    ],
+    [
+      "[y:春になると]、[s:桜が][a:咲きます]。",
+      "[y:Ketika musim semi tiba], [s:bunga sakura] [a:bermekaran]."
+    ],
+    [
+      "[y:この道をまっすぐ行くと]、[l:右に][s:銀行が][a:あります]。",
+      "[y:Jika mengikuti jalan ini lurus], [l:di sebelah kanan] [a:ada] [s:bank]."
+    ],
+    [
+      "[y:夜になると]、[s:気温が][a:下がります]。",
+      "[y:Ketika malam tiba], [s:suhu] [a:menurun]."
+    ],
+    [
+      "[y:ここを右に曲がると]、[s:駅が][a:あります]。",
+      "[y:Jika berbelok ke kanan di sini], [a:ada] [s:stasiun]."
+    ],
+    [
+      "[y:この道をまっすぐ行くと]、[l:右に][s:郵便局が][a:あります]。",
+      "[y:Jika mengikuti jalan ini lurus], [s:kantor pos] [a:ada] [l:di sebelah kanan]."
+    ],
+    [
+      "[y:春になると]、[p:暖かく][a:なります]。",
+      "[y:Ketika musim semi tiba], cuaca [a:menjadi] [p:hangat]."
+    ]
+  ],
+  "24:0": [
+    [
+      "[t:友達は][r:わたしに][o:花を][a:くれました]。",
+      "[t:Teman] [a:memberi] [r:saya] [o:bunga]."
+    ],
+    [
+      "[t:先生は][r:妹に][o:本を][a:くれました]。",
+      "[t:Guru] [a:memberi] [r:adik perempuan saya] [o:buku]."
+    ],
+    [
+      "[t:父は][r:わたしに][o:時計を][a:くれました]。",
+      "[t:Ayah] [a:memberi] [r:saya] [o:jam]."
+    ],
+    [
+      "[s:隣の人が][r:私たちに][o:野菜を][a:くれました]。",
+      "[s:Tetangga] [a:memberi] [r:kami] [o:sayuran]."
+    ],
+    [
+      "[w:誕生日に][s:友達が][r:わたしに][o:プレゼントを][a:くれます]。",
+      "[w:Saat ulang tahun], [s:teman] [a:akan memberi] [r:saya] [o:hadiah]. (nonlampau くれます)"
+    ],
+    [
+      "[t:姉は][r:わたしに][o:手袋を][a:くれました]。",
+      "[t:Kakak perempuan] [a:memberi] [r:saya] [o:sarung tangan]."
+    ],
+    [
+      "[t:友達は][r:わたしに][o:辞書を][a:くれました]。",
+      "[t:Teman] [a:memberi] [r:saya] [o:kamus]."
+    ]
+  ],
+  "24:1": [
+    [
+      "[t:わたしは][r:先生に][o:作文を][a:直してもらいました]。",
+      "[t:Saya] [a:mendapat bantuan koreksi] [o:karangan] [r:dari guru]."
+    ],
+    [
+      "[r:友達に][d:駅まで][a:送ってもらいました]。",
+      "[t:Saya] [a:diantar] [r:teman] [d:sampai stasiun]."
+    ],
+    [
+      "[t:わたしは][r:兄に][o:自転車を][a:修理してもらいます]。",
+      "[t:Saya] [a:meminta] [r:kakak laki-laki] [a:memperbaiki] [o:sepeda] untuk [t:saya]."
+    ],
+    [
+      "[r:母に][d:病院へ][a:連れて行ってもらいました]。",
+      "[t:Saya] [a:diantar] [r:ibu] [d:ke rumah sakit]."
+    ],
+    [
+      "[t:わたしは][r:友達から][o:日本語を][a:教えてもらいました]。",
+      "[t:Saya] [a:mendapat bantuan belajar] [o:bahasa Jepang] [r:dari teman]. (から menandai sumber bantuan)"
+    ],
+    [
+      "[t:わたしは][r:友達に][o:日本語の発音を][a:教えてもらいました]。",
+      "[t:Saya] [a:mendapat bantuan] [r:teman] [a:untuk belajar] [o:pelafalan bahasa Jepang]."
+    ],
+    [
+      "[t:わたしは][r:父に][d:駅まで][m:車で][a:送ってもらいました]。",
+      "[t:Saya] [a:diantar] [r:ayah] [d:ke stasiun] [m:dengan mobil]."
+    ]
+  ],
+  "24:2": [
+    [
+      "[s:友達が][r:わたしに][o:日本語を][a:教えてくれました]。",
+      "[s:Teman] [a:mengajari] [r:saya] [o:bahasa Jepang]."
+    ],
+    [
+      "[s:父が][m:車で][d:駅まで][a:送ってくれました]。",
+      "[s:Ayah] [a:mengantar] [t:saya] [d:ke stasiun] [m:dengan mobil]."
+    ],
+    [
+      "[s:先生が][o:漢字の読み方を][a:説明してくれます]。",
+      "[s:Guru] [a:menjelaskan] [o:cara membaca kanji] kepada [t:saya]."
+    ],
+    [
+      "[s:姉が][o:料理を][a:作ってくれました]。",
+      "[s:Kakak perempuan] [a:membuatkan] [o:masakan] untuk [t:saya]."
+    ],
+    [
+      "[s:母が][d:駅まで][y:迎えに][a:来てくれました]。",
+      "[s:Ibu] [a:datang] [y:menjemput] [t:saya] [d:di stasiun]."
+    ],
+    [
+      "[s:友達が][o:荷物を][a:持ってくれました]。",
+      "[s:Teman] [a:membawakan] [o:barang] untuk [t:saya]."
+    ],
+    [
+      "[s:兄が][x:新しい][o:パソコンを][a:選んでくれました]。",
+      "[s:Kakak laki-laki] [a:membantu memilihkan] [o:komputer] [x:baru] untuk [t:saya]."
+    ]
+  ],
+  "24:3": [
+    [
+      "[t:わたしは][r:母に][o:パソコンの使い方を][a:教えてあげました]。",
+      "[t:Saya] [a:mengajari] [r:ibu] [o:cara menggunakan komputer]."
+    ],
+    [
+      "[r:弟に][o:日本語の宿題を][a:手伝ってあげます]。",
+      "[t:Saya] [a:membantu] [r:adik laki-laki] [a:mengerjakan] [o:PR bahasa Jepang]."
+    ],
+    [
+      "[r:友達に][o:荷物を][a:持ってあげました]。",
+      "[t:Saya] [a:membawakan] [o:barang] [r:untuk teman]. (penerima memakai に)"
+    ],
+    [
+      "[r:妹に][o:写真を][a:撮ってあげます]。",
+      "[t:Saya] [a:akan memotretkan] [o:foto] [r:untuk adik perempuan]."
+    ],
+    [
+      "[t:わたしは][r:友達に][o:日本語の本を][a:貸してあげました]。",
+      "[t:Saya] [a:meminjamkan] [o:buku bahasa Jepang] [r:kepada teman]."
+    ],
+    [
+      "[r:弟に][o:自転車の乗り方を][a:教えてあげました]。",
+      "[t:Saya] [a:mengajari] [r:adik laki-laki] [o:cara mengendarai sepeda]."
+    ],
+    [
+      "[r:妹に][o:宿題を][a:手伝ってあげました]。",
+      "[t:Saya] [a:membantu] [r:adik perempuan] [a:mengerjakan] [o:PR]."
+    ]
+  ],
+  "24:4": [
+    [
+      "[r:先生に][o:作文を][a:直していただきました]。",
+      "[t:Saya] [a:menerima bantuan koreksi] [o:karangan] [r:dari guru]. (rendah hati)"
+    ],
+    [
+      "[s:先生が][a:説明してくださいました]。",
+      "[s:Guru] [a:berkenan menjelaskan]. (menghormati pemberi)"
+    ],
+    [
+      "[r:部長に][d:駅まで][a:送っていただきました]。",
+      "[t:Saya] [a:mendapat bantuan diantar] [d:sampai stasiun] [r:oleh kepala bagian]."
+    ],
+    [
+      "[s:社長が][o:資料を][a:見てくださいました]。",
+      "[s:Direktur] [a:berkenan memeriksa] [o:dokumen]."
+    ],
+    [
+      "[r:先生に][o:日本語を][a:教えていただきました]。",
+      "[t:Saya] [a:mendapat pelajaran] [o:bahasa Jepang] [r:dari guru]. (rendah hati)"
+    ],
+    [
+      "[s:先生が][o:推薦状を][a:書いてくださいました]。",
+      "[s:Guru] [a:berkenan menuliskan] [o:surat rekomendasi]. (menghormati pemberi)"
+    ],
+    [
+      "[r:部長に][o:資料を][a:確認していただきました]。",
+      "[t:Saya] [a:menerima bantuan] [r:kepala bagian] [a:untuk memeriksa] [o:dokumen]. (rendah hati)"
+    ]
+  ],
+  "25:0": [
+    [
+      "[y:家に帰ったら]、[a:電話してください]。",
+      "[y:Kalau sudah sampai rumah], [a:tolong telepon]. (urutan waktu)"
+    ],
+    [
+      "[y:薬を飲んだら]、[a:寝てください]。",
+      "[y:Setelah minum obat], [a:tolong tidur]."
+    ],
+    [
+      "[y:時間があったら]、[o:映画を][a:見ます]。",
+      "[y:Kalau ada waktu], [t:saya] [a:akan menonton] [o:film]."
+    ],
+    [
+      "[y:雨が降ったら]、[a:出かけません]。",
+      "[y:Kalau hujan], [t:saya] [a:tidak akan keluar]."
+    ],
+    [
+      "[y:時間がなかったら]、[w:明日][a:します]。",
+      "[y:Kalau tidak ada waktu], [t:saya] [a:akan mengerjakannya] [w:besok]."
+    ],
+    [
+      "[y:駅に着いたら]、[a:連絡してください]。",
+      "[y:Setelah tiba di stasiun], [a:tolong hubungi] [t:saya]."
+    ],
+    [
+      "[y:仕事が終わったら]、[r:一緒に][a:食事しましょう]。",
+      "[y:Kalau pekerjaan sudah selesai], [a:mari makan] [r:bersama]."
+    ]
+  ],
+  "25:1": [
+    [
+      "[y:安かったら]、[o:これを][a:買います]。",
+      "[y:Kalau murah], [t:saya] [a:akan membeli] [o:ini]. (KS-い)"
+    ],
+    [
+      "[y:高くなかったら]、[a:買いたいです]。",
+      "[y:Kalau tidak mahal], [t:saya] [a:ingin membelinya]. (negatif KS-い)"
+    ],
+    [
+      "[y:静かだったら]、[l:ここに][a:住みたいです]。",
+      "[y:Kalau tenang], [t:saya] [a:ingin tinggal] [l:di sini]. (KS-な)"
+    ],
+    [
+      "[y:便利じゃなかったら]、[a:使いません]。",
+      "[y:Kalau tidak praktis], [t:saya] [a:tidak akan menggunakannya]. (negatif KS-な)"
+    ],
+    [
+      "[y:雨だったら]、[l:家に][a:います]。",
+      "[y:Kalau hujan], [t:saya] [a:akan berada] [l:di rumah]. (kata benda)"
+    ],
+    [
+      "[y:休みじゃなかったら]、[d:仕事へ][a:行きます]。",
+      "[y:Kalau bukan hari libur], [t:saya] [a:pergi] [d:bekerja]. (negatif kata benda)"
+    ],
+    [
+      "[y:天気がよかったら]、[d:公園へ][a:行きます]。",
+      "[y:Kalau cuacanya bagus], [t:saya] [a:akan pergi] [d:ke taman]."
+    ]
+  ],
+  "25:2": [
+    [
+      "[r:もし][y:時間があったら]、[a:旅行したいです]。",
+      "[r:Kalau seandainya] [y:ada waktu], [t:saya] [a:ingin bepergian]."
+    ],
+    [
+      "[r:もし][y:雨だったら]、[s:試合は][p:ありません]。",
+      "[r:Kalau seandainya] [y:hujan], [s:pertandingan] [p:tidak diadakan]."
+    ],
+    [
+      "[r:もし][y:日本へ行ったら]、[o:京都を][a:見たいです]。",
+      "[r:Kalau seandainya] [y:pergi ke Jepang], [t:saya] [a:ingin mengunjungi] [o:Kyoto]."
+    ],
+    [
+      "[r:もし][y:道が分からなかったら]、[l:駅で][a:聞いてください]。",
+      "[r:Kalau seandainya] [y:tidak tahu jalan], [a:silakan bertanya] [l:di stasiun]."
+    ],
+    [
+      "[r:もし][y:時間がなかったら]、[w:明日に][a:しましょう]。",
+      "[r:Kalau seandainya] [y:tidak ada waktu], [a:mari kita lakukan] [w:besok]."
+    ],
+    [
+      "[r:もし][y:安かったら]、[o:この靴を][a:買います]。",
+      "[r:Kalau seandainya] [y:murah], [t:saya] [a:akan membeli] [o:sepatu ini]."
+    ],
+    [
+      "[r:もし][y:休みだったら]、[r:家族と][a:旅行したいです]。",
+      "[r:Kalau seandainya] [y:libur], [t:saya] [a:ingin bepergian] [r:bersama keluarga]."
+    ]
+  ],
+  "25:3": [
+    [
+      "[y:雨が降っても]、[o:試合を][a:します]。",
+      "[y:Walaupun hujan], [o:pertandingan] [a:tetap berlangsung]."
+    ],
+    [
+      "[y:忙しくても]、[w:毎日][a:勉強します]。",
+      "[y:Walaupun sibuk], [t:saya] [a:tetap belajar] [w:setiap hari]."
+    ],
+    [
+      "[y:薬を飲んでも]、[r:まだ][p:痛いです]。",
+      "[y:Walaupun sudah minum obat], [r:masih] [p:terasa sakit]."
+    ],
+    [
+      "[y:急がなくても]、[p:大丈夫です]。",
+      "[y:Walaupun tidak buru-buru], [p:tidak apa-apa]."
+    ],
+    [
+      "[y:説明を聞かなくても]、[a:できます]。",
+      "[y:Meskipun tidak mendengar penjelasan], [t:saya] [a:bisa melakukannya]."
+    ],
+    [
+      "[y:疲れていても]、[o:宿題を][a:します]。",
+      "[y:Walaupun lelah], [t:saya] [a:tetap mengerjakan] [o:PR]."
+    ],
+    [
+      "[y:日曜日でも]、[t:銀行は][p:開いていません]。",
+      "[y:Walaupun hari Minggu], [t:bank] [p:tidak buka]."
+    ]
+  ],
+  "25:4": [
+    [
+      "[y:高くても]、[a:買います]。",
+      "[y:Meskipun mahal], [t:saya] [a:akan membelinya]. (KS-い)"
+    ],
+    [
+      "[y:安くなくても]、[y:必要なら][a:買います]。",
+      "[y:Walaupun tidak murah], [y:kalau perlu] [t:saya] [a:akan membelinya]. (negatif KS-い)"
+    ],
+    [
+      "[y:便利でも]、[a:使いません]。",
+      "[y:Walaupun praktis], [t:saya] [a:tidak menggunakannya]. (KS-な)"
+    ],
+    [
+      "[y:静かじゃなくても]、[l:ここで][a:勉強できます]。",
+      "[y:Meskipun tidak tenang], [t:saya] [a:bisa belajar] [l:di sini]. (negatif KS-な)"
+    ],
+    [
+      "[y:雨でも]、[a:出かけます]。",
+      "[y:Walaupun hujan], [t:saya] [a:tetap pergi keluar]. (kata benda)"
+    ],
+    [
+      "[y:休みじゃなくても]、[o:家族に][a:会いに行きます]。",
+      "[y:Meskipun bukan hari libur], [t:saya] [a:tetap pergi menemui] [o:keluarga]. (negatif kata benda)"
+    ],
+    [
+      "[y:有名でも]、[a:行きたくないです]。",
+      "[y:Walaupun terkenal], [t:saya] [a:tidak ingin pergi]."
+    ]
+  ],
+  "26:0": [
+    [
+      "[s:頭が][p:痛いんです]。",
+      "[y:Soalnya] [s:kepala saya] [p:sakit]. (KS-い positif)"
+    ],
+    [
+      "[w:今日は][a:行かないんです]。",
+      "[y:Sebenarnya] [w:hari ini] [t:saya] [a:tidak pergi]. (verba negatif)"
+    ],
+    [
+      "[w:昨日は][p:忙しかったんです]。",
+      "[y:Soalnya] [w:kemarin] [t:saya] [p:sibuk]. (lampau KS-い)"
+    ],
+    [
+      "[s:電車が][a:来なかったんです]。",
+      "[y:Soalnya] [s:keretanya] [a:tidak datang]. (negatif lampau verba)"
+    ],
+    [
+      "[q:どうして][a:遅れたんですか]。",
+      "[q:Mengapa] [t:kamu] [a:terlambat]? (meminta penjelasan)"
+    ],
+    [
+      "[q:どうして][a:食べないんですか]。",
+      "[q:Mengapa] [t:kamu] [a:tidak makan]?"
+    ],
+    [
+      "[w:明日は][d:会社へ][a:行くんです]。",
+      "[y:Sebenarnya] [w:besok] [t:saya] [a:pergi] [d:ke kantor]. (verba positif nonlampau)"
+    ],
+    [
+      "[w:昨日は][d:会社へ][a:行ったんです]。",
+      "[y:Sebenarnya] [w:kemarin] [t:saya] [a:pergi] [d:ke kantor]. (verba lampau positif)"
+    ],
+    [
+      "[t:この本は][p:高くなかったんです]。",
+      "[y:Sebenarnya] [t:buku ini] [p:tidak mahal]. (KS-い negatif lampau)"
+    ],
+    [
+      "[w:昨日は][m:全然][a:寝られなかったんです]。",
+      "[y:Soalnya] [w:kemarin] [t:saya] [m:sama sekali] [a:tidak bisa tidur]. (verba negatif lampau)"
+    ]
+  ],
+  "26:1": [
+    [
+      "[t:この町は][p:静かなんです]。",
+      "[y:Sebenarnya] [t:kota ini] [p:tenang]. (KS-な positif)"
+    ],
+    [
+      "[t:この町は][p:静かじゃないんです]。",
+      "[y:Sebenarnya] [t:kota ini] [p:tidak tenang]. (KS-な negatif)"
+    ],
+    [
+      "[w:昨日は][p:暇だったんです]。",
+      "[y:Soalnya] [w:kemarin] [t:saya] [p:senggang]. (KS-な lampau)"
+    ],
+    [
+      "[w:昔は][p:便利じゃなかったんです]。",
+      "[w:Dahulu] [y:sebenarnya] [p:tidak praktis]. (KS-な negatif lampau)"
+    ],
+    [
+      "[t:わたしは][p:学生なんです]。",
+      "[y:Sebenarnya] [t:saya] [p:pelajar]. (kata benda positif)"
+    ],
+    [
+      "[t:あの人は][p:先生じゃないんです]。",
+      "[y:Sebenarnya] [t:orang itu] [p:bukan guru]. (kata benda negatif)"
+    ],
+    [
+      "[t:父は][p:会社員だったんです]。",
+      "[w:Dahulu] [t:ayah] adalah [p:karyawan perusahaan]. (kata benda lampau)"
+    ],
+    [
+      "[t:ここは][p:病院じゃなかったんです]。",
+      "[y:Sebenarnya] [t:tempat ini] [w:dahulu] [p:bukan rumah sakit]. (kata benda negatif lampau)"
+    ]
+  ],
+  "26:2": [
+    [
+      "[s:パソコンが][p:動かないんですが]、[a:見ていただけませんか]。",
+      "[s:Komputer saya] [p:tidak berfungsi]; [a:bisakah Anda memeriksanya]?"
+    ],
+    [
+      "[d:日本へ][a:旅行したいんですが]、[x:いい][s:季節は][q:いつですか]。",
+      "[t:Saya] [a:ingin berwisata] [d:ke Jepang]; [s:musim] [x:yang bagus] [q:kapan]?"
+    ],
+    [
+      "[d:道に][a:迷ったんですが]、[s:駅は][q:どちらですか]。",
+      "[t:Saya] [a:tersesat]; [s:stasiun] [q:ada di arah mana]?"
+    ],
+    [
+      "[x:ちょっと][a:お聞きしたいんですが]……。",
+      "Sebenarnya ada yang [a:ingin saya tanyakan]..."
+    ],
+    [
+      "[x:ちょっと][s:お願いがあるんですが]、[a:手伝っていただけませんか]。",
+      "[s:Sebenarnya ada permintaan] [x:kecil]; [a:bisakah Anda membantu] [t:saya]?"
+    ],
+    [
+      "[t:明日の会議について][a:聞きたいんですが]、[w:今][s:お時間が][p:ありますか]。",
+      "[t:Saya] [a:ingin bertanya] [t:tentang rapat besok]; [p:apakah Anda punya] [s:waktu] [w:sekarang]?"
+    ],
+    [
+      "[d:駅へ][a:行きたいんですが]、[o:道を][a:教えてください]。",
+      "[t:Saya] [a:ingin pergi] [d:ke stasiun]; [a:tolong tunjukkan] [o:jalannya]."
+    ]
+  ],
+  "26:3": [
+    [
+      "[s:顔色が][p:悪いですね]。[q:どうしたんですか]。",
+      "[s:Wajahmu] [p:terlihat pucat]. [q:Ada apa]?"
+    ],
+    [
+      "[q:どうしたんですか]。[s:おなかが][p:痛いんですか]。",
+      "[q:Ada apa]? Apakah [s:perutmu] [p:sakit]?"
+    ],
+    [
+      "[s:頭が][p:痛いんです]。",
+      "[s:Kepala saya] [p:sakit]. (jawaban penjelasan)"
+    ],
+    [
+      "[x:ちょっと][s:気分が][p:悪いんです]。",
+      "[t:Saya] [p:merasa] [x:agak] [p:tidak enak badan]."
+    ],
+    [
+      "A：[q:どうしたんですか]。B：[o:財布を][a:なくしたんです]。",
+      "A: [q:Ada apa]? B: [t:Saya] [a:kehilangan] [o:dompet]."
+    ],
+    [
+      "A：[s:顔色が][p:悪いですね]。[q:どうしたんですか]。B：[x:ちょっと][s:熱が][p:あるんです]。",
+      "A: [s:Wajahmu] [p:terlihat pucat]. [q:Ada apa]? B: [t:Saya] [x:agak] [s:demam]."
+    ],
+    [
+      "A：[q:どうしたんですか]。B：[o:約束の時間を][a:間違えたんです]。",
+      "A: [q:Ada apa]? B: [t:Saya] [a:salah mengira] [o:waktu janji]."
+    ]
+  ],
+  "26:4": [
+    [
+      "すみません、[o:駅までの道を][a:教えていただけませんか]。",
+      "Permisi, [a:bisakah Anda menunjukkan] [o:jalan ke stasiun]?"
+    ],
+    [
+      "[o:この漢字の読み方を][a:教えていただけませんか]。",
+      "[a:Bisakah Anda mengajari] [t:saya] [o:cara membaca kanji ini]?"
+    ],
+    [
+      "[r:もう一度][a:説明していただけませんか]。",
+      "[a:Bisakah Anda menjelaskannya] [r:sekali lagi]?"
+    ],
+    [
+      "[l:ここに][o:名前を][a:書いていただけませんか]。",
+      "[a:Bisakah Anda menuliskan] [o:nama] [l:di sini]?"
+    ],
+    [
+      "すみません、[o:窓を][a:開けていただけませんか]。",
+      "Permisi, [a:bisakah Anda membuka] [o:jendela]?"
+    ],
+    [
+      "[m:もう少しゆっくり][a:話していただけませんか]。",
+      "[a:Bisakah Anda berbicara] [m:sedikit lebih pelan]?"
+    ],
+    [
+      "[o:この書類を][a:見ていただけませんか]。",
+      "[a:Bisakah Anda memeriksa] [o:dokumen ini]?"
+    ]
+  ],
+  "26:5": [
+    [
+      "[o:この薬は][q:いつ][a:飲んだら][p:いいですか]。",
+      "[q:Kapan] [p:sebaiknya] [t:saya] [a:minum] [o:obat ini]?"
+    ],
+    [
+      "[d:駅へは][q:どう][a:行ったら][p:いいですか]。",
+      "[q:Bagaimana] [p:sebaiknya] [t:saya] [a:pergi] [d:ke stasiun]?"
+    ],
+    [
+      "[q:どこで][o:切符を][a:買ったら][p:いいですか]。",
+      "[q:Di mana] [p:sebaiknya] [t:saya] [a:membeli] [o:tiket]?"
+    ],
+    [
+      "[r:先生に][q:何と][a:言ったら][p:いいですか]。",
+      "[q:Apa] yang [p:sebaiknya] [t:saya] [a:katakan] [r:kepada guru]?"
+    ],
+    [
+      "[q:どの電車に][a:乗ったら][p:いいですか]。",
+      "[p:Sebaiknya] [t:saya] [a:naik] [q:kereta yang mana]?"
+    ],
+    [
+      "[o:この言葉は][q:どう][a:読んだら][p:いいですか]。",
+      "[q:Bagaimana] [p:sebaiknya] [t:saya] [a:membaca] [o:kata ini]?"
+    ],
+    [
+      "[w:週末は][q:何を][a:したら][p:いいですか]。",
+      "[q:Apa] yang [p:sebaiknya] [t:saya] [a:lakukan] [w:pada akhir pekan]?"
+    ]
+  ],
+  "27:0": [
+    [
+      "[t:私は][o:日本語が][a:話せます]。",
+      "[t:Saya] [a:bisa berbicara] [o:bahasa Jepang]. (Kelompok I: 話す → 話せる)"
+    ],
+    [
+      "[l:ここで][o:写真が][a:撮れます]。",
+      "[l:Di sini] [a:bisa mengambil] [o:foto]. (Kelompok I: 撮る → 撮れる)"
+    ],
+    [
+      "[o:魚が][a:食べられます]。",
+      "[t:Saya] [a:bisa makan] [o:ikan]. (Kelompok II: 食べる → 食べられる)"
+    ],
+    [
+      "[t:わたしは][o:漢字が][a:読めます]。",
+      "[t:Saya] [a:bisa membaca] [o:kanji]. (Kelompok I: 読む → 読める)"
+    ],
+    [
+      "[w:日曜日は][a:来られますか]。",
+      "[a:Apakah kamu bisa datang] [w:pada hari Minggu]? (Kelompok III: 来る → 来られる)"
+    ],
+    [
+      "[l:この店で][s:クレジットカードが][a:使えます]。",
+      "[s:Kartu kredit] [a:bisa digunakan] [l:di toko ini]. (kemungkinan/ketersediaan)"
+    ],
+    [
+      "[t:わたしは][o:ピアノが][a:弾けません]。",
+      "[t:Saya] [a:tidak bisa bermain] [o:piano]. (bentuk negatif)"
+    ],
+    [
+      "[w:子供のとき]、[a:泳げました]。",
+      "[w:Ketika kecil], [t:saya] [a:bisa berenang]. (bentuk lampau potensial)"
+    ],
+    [
+      "[o:漢字が][a:書けます]。",
+      "[t:Saya] [a:bisa menulis] [o:kanji]. (Kelompok I: 書く → 書ける; く → け)"
+    ],
+    [
+      "[s:魚が][a:泳げます]。",
+      "[s:Ikan] [a:bisa berenang]."
+    ],
+    [
+      "[l:ここで][o:日本語が][a:話せます]。",
+      "[l:Di sini] [t:saya] [a:bisa berbicara] [o:bahasa Jepang]. (Kelompok I: 話す → 話せる; す → せ)"
+    ],
+    [
+      "[l:ここで][x:少し][a:待てます]。",
+      "[l:Di sini] [t:saya] [a:bisa menunggu] [x:sebentar]. (Kelompok I: 待つ → 待てる; つ → て)"
+    ],
+    [
+      "[t:この水は][a:飲めます]。",
+      "[t:Air ini] [a:bisa diminum]. (Kelompok I: 飲む → 飲める; む → め)"
+    ],
+    [
+      "[t:子供は][l:外で][a:遊べます]。",
+      "[t:Anak-anak] [a:bisa bermain] [l:di luar]. (Kelompok I: 遊ぶ → 遊べる; ぶ → べ)"
+    ],
+    [
+      "[w:今日は][w:早く][a:帰れます]。",
+      "[w:Hari ini] [t:saya] [a:bisa pulang] [w:lebih awal]. (Kelompok I: 帰る → 帰れる; る → れ)"
+    ],
+    [
+      "[s:映画が][a:見られます]。",
+      "[s:Filmnya] [a:bisa ditonton]. (Kelompok II: 見る → 見られる)"
+    ],
+    [
+      "[o:料理が][a:作れます]。",
+      "[t:Saya] [a:bisa membuat] [o:masakan]. (Kelompok I: 作る → 作れる)"
+    ],
+    [
+      "[o:日本語が][a:勉強できます]。",
+      "[t:Saya] [a:bisa belajar] [o:bahasa Jepang]. (Kelompok III: 勉強する → 勉強できる)"
+    ],
+    [
+      "[w:昨日は][a:泳げませんでした]。",
+      "[w:Kemarin] [t:saya] [a:tidak bisa berenang]. (negatif lampau potensial)"
+    ]
+  ],
+  "27:1": [
+    [
+      "[l:窓から][s:海が][a:見えます]。",
+      "[s:Laut] [a:terlihat] [l:dari jendela]."
+    ],
+    [
+      "[l:隣の部屋から][s:音が][a:聞こえます]。",
+      "[s:Suara] [a:terdengar] [l:dari kamar sebelah]."
+    ],
+    [
+      "[l:ここから][s:富士山が][a:見えます]。",
+      "[l:Dari sini] [s:Gunung Fuji] [a:terlihat]."
+    ],
+    [
+      "[l:外で][s:子供の声が][a:聞こえます]。",
+      "[s:Suara anak-anak] [a:terdengar] [l:di luar]."
+    ],
+    [
+      "[l:映画館で][s:日本語の映画が][a:見られます]。",
+      "[l:Di bioskop], [s:film berbahasa Jepang] [a:dapat ditonton]. (kesempatan/kemampuan: 見られる)"
+    ],
+    [
+      "[l:この図書館で][s:CDが][a:聞けます]。",
+      "[l:Di perpustakaan ini] [s:CD] [a:dapat didengarkan]. (kesempatan/kemampuan: 聞ける)"
+    ],
+    [
+      "[l:山の上から][s:町の明かりが][a:見えます]。",
+      "[l:Dari atas gunung], [s:lampu-lampu kota] [a:terlihat]."
+    ]
+  ],
+  "27:2": [
+    [
+      "[l:駅の前に][s:大きいスーパーが][a:できました]。",
+      "[s:Sebuah supermarket besar] [a:telah dibangun] [l:di depan stasiun]."
+    ],
+    [
+      "[l:学校の近くに][s:新しい病院が][a:できます]。",
+      "[s:Rumah sakit baru] [a:akan dibangun] [l:di dekat sekolah]."
+    ],
+    [
+      "[l:この町に][s:大きい公園が][a:できました]。",
+      "[s:Sebuah taman besar] [a:telah dibangun] [l:di kota ini]."
+    ],
+    [
+      "[l:駅の近くに][s:新しい店が][a:できました]。",
+      "[s:Toko baru] [a:telah dibuka] [l:di dekat stasiun]."
+    ],
+    [
+      "[t:わたしは][o:日本語が][p:できます]。",
+      "[t:Saya] [p:bisa] [o:berbahasa Jepang]. (arti berbeda: memiliki kemampuan)"
+    ],
+    [
+      "[l:大学の近くに][s:大きな図書館が][a:できました]。",
+      "[s:Sebuah perpustakaan besar] [a:telah dibangun] [l:di dekat universitas]."
+    ],
+    [
+      "[l:この駅の前に][s:新しいカフェが][a:できます]。",
+      "[s:Sebuah kafe baru] [a:akan dibuka] [l:di depan stasiun ini]."
+    ]
+  ],
+  "27:3": [
+    [
+      "[w:今日は][n:百円しか][a:ありません]。",
+      "[w:Hari ini] [t:saya] [n:hanya] [a:punya] [n:seratus yen]."
+    ],
+    [
+      "[l:教室に][s:学生が][n:一人しか][a:いません]。",
+      "[l:Di kelas] [n:hanya] [a:ada] [n:satu] [s:pelajar]."
+    ],
+    [
+      "[t:わたしは][o:日本語しか][a:話せません]。",
+      "[t:Saya] [n:hanya] [a:bisa berbicara] [o:bahasa Jepang]."
+    ],
+    [
+      "[w:日曜日しか][a:休めません]。",
+      "[t:Saya] [n:hanya] [a:bisa libur] [w:pada hari Minggu]."
+    ],
+    [
+      "[o:漢字は][n:百ぐらいしか][a:読めません]。",
+      "[t:Saya] [n:hanya] [a:bisa membaca] [n:sekitar seratus] [o:kanji]."
+    ],
+    [
+      "[l:財布には][n:五百円しか][a:ありません]。",
+      "[l:Di dompet] [n:hanya] [a:ada] [n:500 yen]."
+    ],
+    [
+      "[w:今日は][o:水しか][a:飲みませんでした]。",
+      "[w:Hari ini] [t:saya] [n:hanya] [a:minum] [o:air]."
+    ]
+  ],
+  "28:0": [
+    [
+      "[m:音楽を聞きながら][a:勉強します]。",
+      "[t:Saya] [a:belajar] [m:sambil mendengarkan musik]."
+    ],
+    [
+      "[m:コーヒーを飲みながら]、[a:話しましょう]。",
+      "[a:Mari berbicara] [m:sambil minum kopi]."
+    ],
+    [
+      "[m:テレビを見ながら]、[o:ご飯を][a:食べます]。",
+      "[t:Saya] [a:makan] [m:sambil menonton televisi]."
+    ],
+    [
+      "[m:歩きながら]、[m:電話で][a:話さないでください]。",
+      "[a:Tolong jangan berbicara] [m:lewat telepon] [m:sambil berjalan]."
+    ],
+    [
+      "[m:働きながら]、[l:大学で][a:勉強しています]。",
+      "[t:Saya] [a:kuliah] [m:sambil bekerja]."
+    ],
+    [
+      "[m:新聞を読みながら]、[o:朝ご飯を][a:食べます]。",
+      "[t:Saya] [a:sarapan] [m:sambil membaca koran]."
+    ],
+    [
+      "[m:音楽を聞きながら]、[o:部屋を][a:掃除します]。",
+      "[t:Saya] [a:membersihkan] [o:kamar] [m:sambil mendengarkan musik]."
+    ]
+  ],
+  "28:1": [
+    [
+      "[w:毎朝][a:ジョギングをしています]。",
+      "[t:Saya] [a:rutin berjoging] [w:setiap pagi]."
+    ],
+    [
+      "[t:父は][l:旅行社で][a:働いています]。",
+      "[t:Ayah] [a:bekerja] [l:di perusahaan perjalanan]."
+    ],
+    [
+      "[t:姉は][w:毎週][a:テニスをしています]。",
+      "[t:Kakak perempuan] [a:rutin bermain tenis] [w:setiap minggu]."
+    ],
+    [
+      "[w:最近]、[m:あまり][a:運動していません]。",
+      "[w:Akhir-akhir ini] [t:saya] [m:tidak terlalu] [a:rutin berolahraga]."
+    ],
+    [
+      "[w:去年は][l:大阪で][a:働いていました]。",
+      "[w:Tahun lalu] [t:saya] [a:bekerja] [l:di Osaka]."
+    ],
+    [
+      "[w:学生のとき]、[w:毎日][l:図書館で][a:勉強していました]。",
+      "[w:Ketika masih menjadi mahasiswa], [t:saya] [a:belajar] [l:di perpustakaan] [w:setiap hari]."
+    ],
+    [
+      "[w:去年は][m:あまり][a:運動していませんでした]。",
+      "[w:Tahun lalu] [t:saya] [m:tidak terlalu] [a:rutin berolahraga]. (negatif lampau ていませんでした)"
+    ]
+  ],
+  "28:2": [
+    [
+      "[t:この店は][p:安いし]、[p:おいしいし]、[m:よく][a:行きます]。",
+      "[t:Toko ini] [p:murah] dan [p:makanannya enak], jadi [t:saya] [m:sering] [a:pergi]."
+    ],
+    [
+      "[t:部屋は][p:広いし]、[p:静かだし]、[m:とても][p:いいです]。",
+      "[t:Kamarnya] [p:luas] dan [p:tenang], jadi [m:sangat] [p:bagus]."
+    ],
+    [
+      "[t:田中さんは][p:親切だし]、[s:日本語も][p:上手だし]、[p:すごいです]。",
+      "[t:Tanaka] [p:baik hati] dan [s:bahasa Jepangnya juga] [p:bagus]; [p:hebat sekali]."
+    ],
+    [
+      "[y:日曜日だし]、[y:天気もいいし]、[a:出かけましょう]。",
+      "[y:Karena hari Minggu] dan [y:cuacanya juga bagus], [a:ayo pergi keluar]."
+    ],
+    [
+      "[t:この店は][p:近いし]、[p:便利です]。",
+      "[t:Toko ini] [p:dekat] dan [p:praktis]."
+    ],
+    [
+      "[t:日本語は][p:難しいし]、[s:漢字も][p:多いです]。",
+      "[t:Bahasa Jepang] [p:sulit], dan [s:kanjinya juga] [p:banyak]."
+    ],
+    [
+      "[t:この町は][p:静かだし]、[s:駅も][p:近いし]、[p:住みやすいです]。",
+      "[t:Kota ini] [p:tenang] dan [s:stasiunnya juga] [p:dekat], jadi [p:nyaman untuk ditinggali]."
+    ]
+  ],
+  "28:3": [
+    [
+      "[y:たくさん勉強したのに]、[o:試験に][a:落ちました]。",
+      "[y:Padahal sudah banyak belajar], [t:saya] [a:gagal] [o:ujian]."
+    ],
+    [
+      "[y:薬を飲んだのに]、[r:まだ][s:頭が][p:痛いです]。",
+      "[y:Padahal sudah minum obat], [s:kepala] [r:masih] [p:sakit]."
+    ],
+    [
+      "[y:この部屋は静かなのに]、[m:よく][a:眠れません]。",
+      "[y:Padahal kamar ini tenang], [t:saya] [a:tidak bisa tidur] [m:nyenyak]."
+    ],
+    [
+      "[y:日曜日なのに]、[d:会社へ][a:行かなければなりません]。",
+      "[y:Padahal hari Minggu], [t:saya] [a:harus pergi] [d:ke kantor]."
+    ],
+    [
+      "[y:雨が降っているのに]、[t:子供たちは][l:外で][a:遊んでいます]。",
+      "[y:Padahal hujan sedang turun], [t:anak-anak] [a:bermain] [l:di luar]."
+    ],
+    [
+      "[y:薬を飲んだのに]、[s:熱が][a:下がりません]。",
+      "[y:Padahal sudah minum obat], [s:demamnya] [a:tidak turun]."
+    ],
+    [
+      "[t:彼は][y:若いのに]、[s:経験が][p:豊富です]。",
+      "[y:Padahal masih muda], [s:pengalamannya] [p:banyak]."
+    ]
+  ],
+  "29:0": [
+    [
+      "[s:窓が][p:開いています]。",
+      "[s:Jendelanya] [p:terbuka]. (keadaan hasil)"
+    ],
+    [
+      "[s:ドアが][p:閉まっています]。",
+      "[s:Pintunya] [p:tertutup]."
+    ],
+    [
+      "[s:電気が][p:消えています]。",
+      "[s:Lampunya] [p:padam]."
+    ],
+    [
+      "[t:このいすは][p:壊れています]。",
+      "[t:Kursi ini] [p:rusak]."
+    ],
+    [
+      "[l:壁に][s:大きい絵が][p:掛かっています]。",
+      "[s:Sebuah lukisan besar] [p:tergantung] [l:di dinding]."
+    ],
+    [
+      "[l:道に][s:車が][p:止まっています]。",
+      "[s:Sebuah mobil] [p:sedang berhenti] [l:di jalan]."
+    ],
+    [
+      "[t:田中さんは][r:もう][p:結婚しています]。",
+      "[t:Tanaka] [r:sudah] [p:menikah]. (keadaan hasil)"
+    ]
+  ],
+  "29:1": [
+    [
+      "[t:窓は][p:開いています]。",
+      "[t:Kalau jendelanya], [w:sekarang] [p:terbuka]."
+    ],
+    [
+      "[t:この時計は][p:壊れています]。",
+      "[t:Jam ini] [p:dalam keadaan rusak]."
+    ],
+    [
+      "[t:ドアは][p:閉まっています]が、[t:窓は][p:開いています]。",
+      "[t:Pintunya] [p:tertutup], tetapi [t:jendelanya] [p:terbuka]."
+    ],
+    [
+      "[t:電気は][p:消えています]。[t:テレビは][p:ついています]。",
+      "[t:Lampunya] [p:mati]. [t:Televisinya] [p:menyala]."
+    ],
+    [
+      "[t:この店は][p:閉まっています]が、[t:隣の店は][p:開いています]。",
+      "[t:Toko ini] [p:tutup], tetapi [t:toko sebelah] [p:buka]."
+    ],
+    [
+      "[t:電車は][p:止まっています]。[t:バスは][p:動いています]。",
+      "[t:Kereta] [p:sedang berhenti]. [t:Bus] [p:sedang berjalan]."
+    ],
+    [
+      "[t:このドアは][p:閉まっています]。[t:あの窓は][p:開いています]。",
+      "[t:Pintu ini] [p:tertutup]. [t:Jendela itu] [p:terbuka]."
+    ]
+  ],
+  "29:2": [
+    [
+      "[o:宿題を][n:全部][a:してしまいました]。",
+      "[t:Saya] [a:sudah menyelesaikan] [n:seluruh] [o:PR]."
+    ],
+    [
+      "[o:この本は][w:今日][a:読んでしまいます]。",
+      "[t:Saya] [a:akan menuntaskan membaca] [o:buku ini] [w:hari ini]."
+    ],
+    [
+      "[o:ご飯を][n:全部][a:食べてしまいました]。",
+      "[t:Saya] [a:sudah menghabiskan] [n:seluruh] [o:makanan]."
+    ],
+    [
+      "[o:レポートを][w:今晩][a:書いてしまいます]。",
+      "[t:Saya] [a:akan menyelesaikan menulis] [o:laporan] [w:malam ini]."
+    ],
+    [
+      "[o:仕事を][w:早く][a:終わらせてしまいました]。",
+      "[t:Saya] [a:sudah menyelesaikan] [o:pekerjaan] [w:lebih awal]."
+    ],
+    [
+      "[o:レポートを][w:今日中に][a:書いてしまいます]。",
+      "[t:Saya] [a:akan menyelesaikan] [o:laporan] [w:hari ini]."
+    ],
+    [
+      "[o:部屋を][m:きれいに][a:掃除してしまいました]。",
+      "[t:Saya] [a:sudah menyelesaikan bersih-bersih] [o:kamar]."
+    ]
+  ],
+  "29:3": [
+    [
+      "[o:財布を][a:忘れてしまいました]。",
+      "[t:Saya] [a:lupa membawa] [o:dompet]."
+    ],
+    [
+      "[o:大切なメールを][a:消してしまいました]。",
+      "[t:Saya] [a:tidak sengaja menghapus] [o:email penting]."
+    ],
+    [
+      "[l:電車に][o:傘を][a:忘れてしまいました]。",
+      "[t:Saya] [a:tertinggal] [o:payung] [l:di kereta]."
+    ],
+    [
+      "[r:約束の時間に][a:遅れてしまいました]。",
+      "Sayangnya [t:saya] [a:terlambat] [r:dari waktu janji]."
+    ],
+    [
+      "[o:ケーキを][a:落としてしまいました]。",
+      "[t:Saya] [a:tidak sengaja menjatuhkan] [o:kue]."
+    ],
+    [
+      "[o:鍵を][a:なくしちゃった]。",
+      "[t:Aku] [a:kehilangan] [o:kunci]. (percakapan akrab; なくしてしまった → なくしちゃった)"
+    ],
+    [
+      "[o:ケーキを][n:全部][a:食べちゃった]。",
+      "[t:Aku] [a:terlanjur menghabiskan] [n:seluruh] [o:kue]. (percakapan akrab; 食べてしまった → 食べちゃった)"
+    ],
+    [
+      "[o:ジュースを][n:全部][a:飲んじゃった]。",
+      "[t:Aku] [a:terlanjur menghabiskan] [n:semua] [o:jus]. (percakapan akrab; 飲んでしまった → 飲んじゃった)"
+    ]
+  ],
+  "29:4": [
+    [
+      "[t:わたしが][o:ドアを][a:開けました]。[s:ドアが][a:開きました]。",
+      "[t:Saya] [a:membuka] [o:pintu]. [s:Pintunya] [a:terbuka]. (開ける／開く)"
+    ],
+    [
+      "[s:母が][o:電気を][a:消しました]。[s:電気が][a:消えました]。",
+      "[s:Ibu] [a:mematikan] [o:lampu]. [s:Lampunya] [a:padam]. (消す／消える)"
+    ],
+    [
+      "[s:子供が][o:コップを][a:壊しました]。[s:コップが][a:壊れました]。",
+      "[s:Anak itu] [a:merusak] [o:gelas]. [s:Gelasnya] [a:rusak]. (壊す／壊れる)"
+    ],
+    [
+      "[y:風で][s:ドアが][a:開きました]。",
+      "[s:Pintu] [a:terbuka] [y:karena angin]. (tidak menyebut pelaku)"
+    ],
+    [
+      "[s:誰かが][o:窓を][a:閉めました]。[s:窓が][a:閉まりました]。",
+      "[s:Seseorang] [a:menutup] [o:jendela]. [s:Jendelanya] [a:tertutup]. (閉める／閉まる)"
+    ],
+    [
+      "[s:母が][o:ドアを][a:閉めました]。[s:ドアが][a:閉まりました]。",
+      "[s:Ibu] [a:menutup] [o:pintu]. [s:Pintunya] [a:tertutup]. (閉める／閉まる)"
+    ],
+    [
+      "[s:だれかが][o:電気を][a:つけました]。[s:電気が][a:つきました]。",
+      "[s:Seseorang] [a:menyalakan] [o:lampu]. [s:Lampunya] [a:menyala]. (つける／つく)"
+    ]
+  ],
+  "30:0": [
+    [
+      "[l:交番に][s:町の地図が][p:貼ってあります]。",
+      "[s:Peta kota] [p:sudah ditempel] [l:di pos polisi]."
+    ],
+    [
+      "[l:テーブルの上に][s:花が][p:置いてあります]。",
+      "[s:Bunga] [p:sudah diletakkan] [l:di atas meja]."
+    ],
+    [
+      "[l:壁に][s:予定が][p:書いてあります]。",
+      "[s:Jadwal] [p:sudah tertulis] [l:di dinding]."
+    ],
+    [
+      "[l:会議室に][s:椅子が][p:並べてあります]。",
+      "[s:Kursi-kursi] [p:sudah disusun] [l:di ruang rapat]."
+    ],
+    [
+      "[l:玄関に][s:傘が][p:用意してあります]。",
+      "[s:Payung] [p:sudah disiapkan] [l:di pintu masuk]."
+    ],
+    [
+      "[l:黒板に][s:今日の予定が][p:書いてあります]。",
+      "[s:Jadwal hari ini] [p:sudah tertulis] [l:di papan tulis]."
+    ],
+    [
+      "[l:机の上に][s:会議の資料が][p:置いてあります]。",
+      "[s:Dokumen rapat] [p:sudah diletakkan] [l:di atas meja]."
+    ]
+  ],
+  "30:1": [
+    [
+      "[t:地図は][l:壁に][p:貼ってあります]。",
+      "[t:Petanya] [p:sudah ditempel] [l:di dinding]."
+    ],
+    [
+      "[t:資料は][l:テーブルの上に][p:置いてあります]。",
+      "[t:Dokumennya] [p:sudah diletakkan] [l:di atas meja]."
+    ],
+    [
+      "[t:会議室の椅子は][r:もう][p:並べてあります]。",
+      "[t:Kursi-kursi ruang rapat] [r:sudah] [p:disusun]."
+    ],
+    [
+      "[t:名前は][l:ここに][p:書いてあります]。",
+      "[t:Namanya] [p:sudah tertulis] [l:di sini]."
+    ],
+    [
+      "[t:部屋の電気は][p:消してあります]。",
+      "[t:Lampu kamar] [p:sudah dimatikan]."
+    ],
+    [
+      "[t:会議の資料は][r:もう][p:印刷してあります]。",
+      "[t:Dokumen rapat] [r:sudah] [p:dicetak]."
+    ],
+    [
+      "[l:入口に][s:案内が][p:貼ってあります]。",
+      "[s:Petunjuk] [p:sudah ditempel] [l:di pintu masuk]."
+    ]
+  ],
+  "30:2": [
+    [
+      "[w:旅行の前に][o:ホテルを][a:予約しておきます]。",
+      "[t:Saya] [a:akan memesan] [o:hotel] terlebih dahulu [w:sebelum perjalanan]."
+    ],
+    [
+      "[o:会議の資料を][a:コピーしておきます]。",
+      "[t:Saya] [a:akan memfotokopi] [o:dokumen rapat] sebagai persiapan."
+    ],
+    [
+      "[w:出張の前に][o:切符を][a:買っておきました]。",
+      "[t:Saya] [a:sudah membeli] [o:tiket] [w:sebelum perjalanan dinas]."
+    ],
+    [
+      "[x:明日食べる][o:食べ物を][a:用意しておきます]。",
+      "[t:Saya] [a:menyiapkan] [o:makanan] [x:yang akan dimakan besok] terlebih dahulu."
+    ],
+    [
+      "[y:この書類はまだ使わないから]、[a:コピーしないでおきます]。",
+      "[y:Karena dokumen ini belum akan digunakan], [t:saya] [a:memilih untuk tidak memfotokopinya] dulu."
+    ],
+    [
+      "[x:明日使う][o:資料を][a:コピーしときます]。",
+      "[t:Saya] [a:akan menyalin] [o:dokumen] [x:yang akan dipakai besok] terlebih dahulu. (percakapan; コピーしておきます → コピーしときます)"
+    ],
+    [
+      "[w:出かける前に][o:薬を][a:飲んどきます]。",
+      "[w:Sebelum pergi], [t:saya] [a:akan minum] [o:obat] terlebih dahulu. (percakapan; 飲んでおきます → 飲んどきます)"
+    ],
+    [
+      "[m:そのままに][a:しといてください]。",
+      "[a:Tolong biarkan] [m:seperti itu]. (percakapan; そのままにしておいてください → そのままにしといてください)"
+    ]
+  ],
+  "30:3": [
+    [
+      "[o:窓を][a:開けておいてください]。",
+      "[a:Tolong biarkan] [o:jendelanya] [a:tetap terbuka]."
+    ],
+    [
+      "[o:その荷物は][l:そこに][a:置いておいてください]。",
+      "[a:Tolong biarkan] [o:barang itu] [a:tetap diletakkan] [l:di sana]."
+    ],
+    [
+      "[y:会議の後で使いますから]、[l:机の上に][a:出しておきます]。",
+      "[y:Karena akan digunakan setelah rapat], [t:saya] [a:biarkan benda itu tetap dikeluarkan] [l:di atas meja]."
+    ],
+    [
+      "[y:まだ使いますから]、[o:ドアを][a:閉めないでおいてください]。",
+      "[y:Karena masih akan digunakan], [a:tolong jangan tutup] [o:pintunya]."
+    ],
+    [
+      "[o:電気は][a:つけておいても][p:いいですか]。",
+      "[p:Bolehkah] [o:lampunya] [a:dibiarkan menyala]?"
+    ],
+    [
+      "[o:窓は][a:開けておいてください]。",
+      "[a:Tolong biarkan] [o:jendelanya] [a:tetap terbuka]."
+    ],
+    [
+      "[y:この箱は後で使いますから]、[m:そのままに][a:しておいてください]。",
+      "[y:Kotak ini akan dipakai nanti], jadi [a:tolong biarkan] [m:seperti itu]."
+    ]
+  ],
+  "30:4": [
+    [
+      "[r:まだ][s:時間が][a:あります]。",
+      "[r:Masih] [a:ada] [s:waktu]."
+    ],
+    [
+      "[s:雨は][r:まだ][a:降っています]。",
+      "[s:Hujan] [r:masih] [a:turun]."
+    ],
+    [
+      "[t:宿題は][r:まだ][a:終わっていません]。",
+      "[t:PR-nya] [r:belum] [a:selesai]."
+    ],
+    [
+      "[t:田中さんは][r:まだ][a:来ていません]。",
+      "[t:Tanaka] [r:belum] [a:datang]."
+    ],
+    [
+      "[t:電車は][r:まだ][a:来ていません]。",
+      "[t:Kereta] [r:belum] [a:datang]."
+    ],
+    [
+      "[w:今日は][r:まだ][o:昼ご飯を][a:食べていません]。",
+      "[w:Hari ini] [t:saya] [r:belum] [a:makan] [o:siang]."
+    ],
+    [
+      "[t:仕事は][r:まだ][a:終わっていません]。",
+      "[t:Pekerjaan] [r:masih belum] [a:selesai]."
+    ]
+  ]
+};
+
+/** Menempelkan anotasi ke teks asli (termasuk <ruby>). undefined bila teksnya tidak cocok. */
+function apply(source: string, tagged: string): GrammarColorSegment[] | undefined {
+  let plain = "";
+  const roles: (GrammarRole | undefined)[] = [];
+  const blocks: number[] = []; // nomor blok anotasi per huruf
+  for (const m of tagged.matchAll(/\[(\w):([^\]]+)\]|([^\[]+)/g)) {
+    for (const char of (m[2] ?? m[3]).replace(/\s/g, "")) {
+      plain += char;
+      roles.push(m[1] ? ROLES[m[1]] : undefined);
+      blocks.push(m.index);
+    }
+  }
+
+  const out: GrammarColorSegment[] = [];
+  let at = 0;
+  let block: number | undefined;
+  for (const [unit] of source.matchAll(/<ruby>[\s\S]*?<\/ruby>|<[^>]+>|[\s\S]/g)) {
+    const visible = unit.startsWith("<ruby>")
+      ? unit.replace(/<rt>[\s\S]*?<\/rt>|<[^>]+>/g, "")
+      : unit.startsWith("<") && unit.length > 1 ? "" : unit.trim();
+    // Spasi/tag di tengah satu blok ikut blok itu, supaya frasanya tidak terpecah per kata.
+    const inside = !visible && at > 0 && blocks[at - 1] === blocks[at];
+    const role = visible || inside ? roles[at] : undefined;
+    const id = visible || inside ? blocks[at] : undefined;
+    if (!plain.startsWith(visible, at)) return undefined;
+    at += visible.length;
+    const last = out[out.length - 1];
+    if (last && last.role === role && (block === id || !role)) last.text += unit;
+    else out.push(role ? { text: unit, role, split: true } : { text: unit });
+    block = id;
+  }
+  return at === plain.length ? out : undefined;
+}
+
+export function getMinnaExampleColors(key: string, japanese: string, translation: string) {
+  for (const [jp, id] of MINNA_EXAMPLE_COLORS[key] ?? []) {
+    const coloredJp = apply(japanese, jp);
+    const coloredId = coloredJp && apply(translation, id);
+    if (coloredJp && coloredId) return { japanese: coloredJp, translation: coloredId };
+  }
+  return undefined;
+}

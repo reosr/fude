@@ -1,0 +1,294 @@
+diff --git a/lib/grammar-visuals.ts b/lib/grammar-visuals.ts
+index aa29cd7f7..64b1357d5 100644
+--- a/lib/grammar-visuals.ts
++++ b/lib/grammar-visuals.ts
+@@ -1,4 +1,5 @@
+ import type { GrammarColorSegment, GrammarPatternVisual, GrammarRole } from "@/components/GrammarPatternDisplay";
++import { getMinnaExampleColors } from "@/lib/minna-example-colors";
+ 
+ const s = (text: string, role?: GrammarRole): GrammarColorSegment => ({
+   text,
+@@ -4885,6 +4886,8 @@ export function getMinnaGrammarVisual(
+     // Sorot penanda pola pada kalimat Jepang dan padanan maknanya di bahasa Indonesia.
+     const japanese = (item.kanji ?? "").trim();
+     const translation = (item.id ?? item.translation ?? "").trim();
++    const annotated = getMinnaExampleColors(key, japanese, translation);
++    if (annotated) return annotated;
+     return example(
+       // Jangan mewarnai seluruh kalimat sebagai fallback ketika token pola tidak ditemukan.
+       japanese ? highlightHtmlWithTargets(japanese, exampleTargets) : [],
+diff --git a/lib/minna-example-colors.ts b/lib/minna-example-colors.ts
+new file mode 100644
+index 000000000..3454868ca
+--- /dev/null
++++ b/lib/minna-example-colors.ts
+@@ -0,0 +1,269 @@
++import type { GrammarColorSegment, GrammarRole } from "@/components/GrammarPatternDisplay";
++
++// Pemecahan warna per bagian kalimat untuk contoh Minna bab 11+. Format: [kode:teks].
++// Spasi dan furigana diambil dari data bab; di sini cukup teks polosnya.
++const ROLES: Record<string, GrammarRole> = {
++  t: "topic", s: "subject", o: "object", a: "action", p: "predicate", l: "location",
++  d: "destination", m: "method", w: "time", n: "quantity", r: "relation",
++  q: "question", x: "modifier", y: "reason", e: "polite",
++};
++
++export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
++  "11:0": [
++    [
++      "[s:りんごが][n:三つ][a:あります]。",
++      "[a:Ada] [n:tiga buah] [s:apel]. (benda umum)"
++    ],
++    [
++      "[s:子どもが][n:二人][a:います]。",
++      "[a:Ada] [n:dua orang] [s:anak]. (orang)"
++    ],
++    [
++      "[l:教室に][s:学生が][q:何人][a:いますか]。",
++      "[a:Ada] [q:berapa orang] [s:pelajar] [l:di kelas]? (pertanyaan orang)"
++    ],
++    [
++      "[o:切手を][n:五枚][a:買いました]。",
++      "Saya [a:membeli] [n:lima lembar] [o:perangko]. (benda datar)"
++    ],
++    [
++      "[l:駐車場に][s:車が][n:二台][a:あります]。",
++      "[a:Ada] [n:dua] [s:mobil] [l:di tempat parkir]. (kendaraan/mesin)"
++    ],
++    [
++      "[o:ジュースを][n:一本][a:ください]。",
++      "[a:Tolong beri saya] [n:satu botol] [o:jus]. (benda panjang/wadah)"
++    ],
++    [
++      "[s:猫が][n:三匹][a:います]。",
++      "[a:Ada] [n:tiga ekor] [s:kucing]. (hewan kecil)"
++    ],
++    [
++      "[o:本を][n:一冊][a:読みました]。",
++      "Saya [a:membaca] [n:satu] [o:buku]. (buku/jilid)"
++    ]
++  ],
++  "11:1": [
++    [
++      "[l:机の上に][s:本が][n:三冊][a:あります]。",
++      "[a:Ada] [n:tiga] [s:buku] [l:di atas meja]."
++    ],
++    [
++      "[o:切手を][n:五枚][a:買いました]。",
++      "Saya [a:membeli] [n:lima lembar] [o:perangko]."
++    ],
++    [
++      "[x:80円の][o:切手を][n:一枚][a:ください]。",
++      "[a:Tolong beri saya] [n:satu lembar] [o:perangko] [x:seharga 80 yen]."
++    ],
++    [
++      "[l:会議室に][q:何人][a:いますか]。",
++      "[a:Ada] [q:berapa orang] [l:di ruang rapat]?"
++    ],
++    [
++      "[l:机の上に][s:花瓶が][n:二つ][a:あります]。",
++      "[a:Ada] [n:dua] [s:vas bunga] [l:di atas meja]."
++    ],
++    [
++      "[l:スーパーで][o:卵を][n:六つ][a:買いました]。",
++      "Saya [a:membeli] [n:enam butir] [o:telur] [l:di supermarket]."
++    ],
++    [
++      "[l:会議室に][s:先生が][n:三人][a:います]。",
++      "[a:Ada] [n:tiga orang] [s:guru] [l:di ruang rapat]."
++    ]
++  ],
++  "11:2": [
++    [
++      "[w:一週間に][n:一回][o:テニスを][a:します]。",
++      "Saya [a:bermain] [o:tenis] [n:satu kali] [w:seminggu]."
++    ],
++    [
++      "[w:一か月に][n:二回][o:映画を][a:見ます]。",
++      "Saya [a:menonton] [o:film] [n:dua kali] [w:sebulan]."
++    ],
++    [
++      "[w:一日に][n:三回][o:薬を][a:飲みます]。",
++      "Saya [a:minum] [o:obat] [n:tiga kali] [w:sehari]."
++    ],
++    [
++      "[w:一週間に][q:何回][o:日本語を][a:勉強しますか]。",
++      "[q:Berapa kali] [w:seminggu] kamu [a:belajar] [o:bahasa Jepang]?"
++    ],
++    [
++      "[w:一週間に][n:三回][o:サッカーを][a:します]。",
++      "Saya [a:bermain] [o:sepak bola] [n:tiga kali] [w:seminggu]."
++    ],
++    [
++      "[w:一か月に][n:一回][d:歯医者へ][a:行きます]。",
++      "Saya [a:pergi] [d:ke dokter gigi] [n:satu kali] [w:sebulan]."
++    ],
++    [
++      "[w:一年に][n:二回][d:国へ][a:帰ります]。",
++      "Saya [a:pulang] [d:ke negara asal] [n:dua kali] [w:setahun]."
++    ]
++  ],
++  "11:3": [
++    [
++      "[l:日本で][w:三か月][o:日本語を][a:勉強しました]。",
++      "Saya [a:belajar] [o:bahasa Jepang] [w:selama tiga bulan] [l:di Jepang]."
++    ],
++    [
++      "[w:毎日][w:二時間][o:日本語を][a:勉強します]。",
++      "Saya [a:belajar] [o:bahasa Jepang] [w:selama dua jam] [w:setiap hari]."
++    ],
++    [
++      "[w:毎日][q:どのくらい][o:日本語を][a:勉強しますか]。",
++      "[q:Berapa lama] kamu [a:belajar] [o:bahasa Jepang] [w:setiap hari]?"
++    ],
++    [
++      "[w:夏休みに][w:二週間][d:国へ][a:帰りました]。",
++      "Saya [a:pulang] [d:ke negara asal] [w:selama dua minggu] [w:saat liburan musim panas]."
++    ],
++    [
++      "[w:毎朝][w:三十分][a:歩きます]。",
++      "Saya [a:berjalan kaki] [w:selama tiga puluh menit] [w:setiap pagi]."
++    ],
++    [
++      "[w:きのう][w:三時間][o:本を][a:読みました]。",
++      "[w:Kemarin] saya [a:membaca] [o:buku] [w:selama tiga jam]."
++    ],
++    [
++      "[l:日本で][w:二年間][a:働きました]。",
++      "Saya [a:bekerja] [l:di Jepang] [w:selama dua tahun]."
++    ]
++  ],
++  "11:4": [
++    [
++      "[l:私の国から][d:日本まで][m:飛行機で][w:七時間][a:かかります]。",
++      "[l:Dari negara saya] [d:ke Jepang] [a:memerlukan waktu] [w:tujuh jam] [m:dengan pesawat]."
++    ],
++    [
++      "[l:駅から][d:会社まで][m:バスで][w:三十分][a:かかります]。",
++      "[l:Dari stasiun] [d:ke kantor] [a:memerlukan waktu] [w:30 menit] [m:dengan bus]."
++    ],
++    [
++      "[l:家から][d:学校まで][q:どのくらい][a:かかりますか]。",
++      "[q:Berapa lama] [a:waktu yang diperlukan] [l:dari rumah] [d:ke sekolah]?"
++    ],
++    [
++      "[l:空港から][d:町まで][m:タクシーで][w:四十分][a:かかります]。",
++      "[l:Dari bandara] [d:ke kota] [a:memerlukan waktu] [w:40 menit] [m:dengan taksi]."
++    ],
++    [
++      "[l:家から][d:駅まで][w:十五分][a:かかります]。",
++      "[l:Dari rumah] [d:ke stasiun] [a:perlu waktu] [w:lima belas menit] [m:berjalan kaki]."
++    ],
++    [
++      "[l:学校から][d:家まで][m:自転車で][w:二十分][a:かかります]。",
++      "[l:Dari sekolah] [d:ke rumah] [a:perlu waktu] [w:dua puluh menit] [m:dengan sepeda]."
++    ],
++    [
++      "[l:ここから][d:空港まで][m:車で][w:一時間][a:かかります]。",
++      "[l:Dari sini] [d:ke bandara] [a:perlu waktu] [w:satu jam] [m:dengan mobil]."
++    ]
++  ],
++  "11:5": [
++    [
++      "[d:駅まで][w:十分ぐらい][a:かかります]。",
++      "[d:Ke stasiun] [a:memerlukan waktu] [w:sekitar sepuluh menit]."
++    ],
++    [
++      "[w:毎日][w:一時間ぐらい][o:日本語を][a:勉強します]。",
++      "Saya [a:belajar] [o:bahasa Jepang] [w:sekitar satu jam] [w:setiap hari]."
++    ],
++    [
++      "[l:駅から][d:学校まで][w:二十分ぐらい][a:かかります]。",
++      "[l:Dari stasiun] [d:ke sekolah] [a:perlu waktu] [w:sekitar dua puluh menit]."
++    ],
++    [
++      "[w:毎晩][w:三十分ぐらい][o:本を][a:読みます]。",
++      "[w:Setiap malam] saya [a:membaca] [o:buku] [w:sekitar tiga puluh menit]."
++    ],
++    [
++      "[w:毎日][w:二時間ぐらい][o:本を][a:読みます]。",
++      "Saya [a:membaca] [o:buku] [w:sekitar dua jam] [w:setiap hari]."
++    ],
++    [
++      "[w:今日は][s:友達が][n:五人ぐらい][a:来ます]。",
++      "[w:Hari ini] [n:sekitar lima orang] [s:teman] [a:akan datang]."
++    ],
++    [
++      "[w:一週間に][n:二回ぐらい][o:映画を][a:見ます]。",
++      "Saya [a:menonton] [o:film] [n:sekitar dua kali] [w:seminggu]."
++    ]
++  ],
++  "11:6": [
++    [
++      "[o:りんごを][n:三つだけ][a:買いました]。",
++      "Saya [n:hanya] [a:membeli] [n:tiga buah] [o:apel]."
++    ],
++    [
++      "[w:毎日][w:二時間だけ][a:勉強します]。",
++      "Saya [a:belajar] [w:hanya dua jam] [w:setiap hari]."
++    ],
++    [
++      "[w:今日は][o:水を][n:一杯だけ][a:飲みました]。",
++      "[w:Hari ini] saya [n:hanya] [a:minum] [n:segelas] [o:air]."
++    ],
++    [
++      "[o:りんごを][n:一つだけ][a:食べました]。",
++      "Saya [n:hanya] [a:makan] [n:satu buah] [o:apel]."
++    ],
++    [
++      "[o:水だけ][a:飲みます]。",
++      "Saya [n:hanya] [a:minum] [o:air]."
++    ],
++    [
++      "[w:今日は][o:パンを][n:一つだけ][a:食べました]。",
++      "[w:Hari ini] saya [n:hanya] [a:makan] [n:satu] [o:roti]."
++    ],
++    [
++      "[t:休みは][p:日曜日だけ][e:です]。",
++      "[t:Hari libur saya] [p:hanya hari Minggu]."
++    ]
++  ]
++};
++
++/** Menempelkan anotasi ke teks asli (termasuk <ruby>). undefined bila teksnya tidak cocok. */
++function apply(source: string, tagged: string): GrammarColorSegment[] | undefined {
++  let plain = "";
++  const roles: (GrammarRole | undefined)[] = [];
++  const blocks: number[] = []; // nomor blok anotasi per huruf
++  for (const m of tagged.matchAll(/\[(\w):([^\]]+)\]|([^\[]+)/g)) {
++    for (const char of (m[2] ?? m[3]).replace(/\s/g, "")) {
++      plain += char;
++      roles.push(m[1] ? ROLES[m[1]] : undefined);
++      blocks.push(m.index);
++    }
++  }
++
++  const out: GrammarColorSegment[] = [];
++  let at = 0;
++  let block: number | undefined;
++  for (const [unit] of source.matchAll(/<ruby>[\s\S]*?<\/ruby>|<[^>]+>|[\s\S]/g)) {
++    const visible = unit.startsWith("<ruby>")
++      ? unit.replace(/<rt>[\s\S]*?<\/rt>|<[^>]+>/g, "")
++      : unit.startsWith("<") && unit.length > 1 ? "" : unit.trim();
++    // Spasi/tag di tengah satu blok ikut blok itu, supaya frasanya tidak terpecah per kata.
++    const inside = !visible && at > 0 && blocks[at - 1] === blocks[at];
++    const role = visible || inside ? roles[at] : undefined;
++    const id = visible || inside ? blocks[at] : undefined;
++    if (!plain.startsWith(visible, at)) return undefined;
++    at += visible.length;
++    const last = out[out.length - 1];
++    if (last && last.role === role && (block === id || !role)) last.text += unit;
++    else out.push(role ? { text: unit, role, split: true } : { text: unit });
++    block = id;
++  }
++  return at === plain.length ? out : undefined;
++}
++
++export function getMinnaExampleColors(key: string, japanese: string, translation: string) {
++  for (const [jp, id] of MINNA_EXAMPLE_COLORS[key] ?? []) {
++    const coloredJp = apply(japanese, jp);
++    const coloredId = coloredJp && apply(translation, id);
++    if (coloredJp && coloredId) return { japanese: coloredJp, translation: coloredId };
++  }
++  return undefined;
++}
