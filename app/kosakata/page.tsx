@@ -317,10 +317,15 @@ const playVocab = (kana: string, audioUrl?: string) => {
               type="button"
               onClick={() => {
                 if (sourceFilter === tab.key) return;
-                skipNextProfileRefreshRef.current = true;
                 setSourceFilter(tab.key);
-                setActiveVocabularyTrack(tab.key);
                 setMemFilter("all");
+                // saveFudeProfile dispatches this event synchronously.
+                skipNextProfileRefreshRef.current = true;
+                try {
+                  setActiveVocabularyTrack(tab.key);
+                } finally {
+                  skipNextProfileRefreshRef.current = false;
+                }
               }}
               className={`rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
                 sourceFilter === tab.key
