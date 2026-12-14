@@ -1569,7 +1569,7 @@
  },
  "39:2:2": {
   "jp": "reason:忙しいので、|time:あとで|action:電話します。",
-  "id": "action:Karena sedang sibuk, saya akan menelepon nanti. (KS-い)"
+  "id": "reason:Karena sedang sibuk,|subject: saya|action: akan menelepon|time: nanti."
  },
  "39:2:3": {
   "jp": "topic:この店は|reason:静かなので、|action:よく勉強できます。",
@@ -1605,7 +1605,7 @@
  },
  "39:3:3": {
   "jp": "topic:この部屋は|reason:便利なのに、|subject:だれも|action:使いません。",
-  "id": "action:Padahal kamar ini praktis, tidak ada yang menggunakannya."
+  "id": "reason:Padahal kamar ini praktis,|subject: tidak ada yang|action: menggunakannya."
  },
  "39:3:4": {
   "jp": "reason:急いでいるのに、|topic:バスが|modifier:なかなか|action:来ません。",
