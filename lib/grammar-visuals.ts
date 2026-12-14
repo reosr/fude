@@ -2266,12 +2266,14 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           example(
         [
           { text: "これは", role: "topic" },
-          { text: "小さい部屋", role: "predicate" },
+          { text: "小さい", role: "modifier" },
+          { text: "部屋", role: "predicate" },
           { text: "です。", role: "predicate" },
         ],
         [
           { text: "Ini adalah", role: "topic" },
-          { text: " kamar yang kecil.", role: "predicate" },
+          { text: " kamar", role: "predicate" },
+          { text: " yang kecil.", role: "modifier" },
         ],
       ),
 ],
