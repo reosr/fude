@@ -2,6 +2,12 @@
 
 import { useState, useRef, useLayoutEffect } from "react";
 
+// Ukuran terakhir per teks. Kartu yang dirender ulang saat scroll/filter langsung
+// memakai ukuran ini (lalu dikoreksi sebelum paint bila lebarnya beda),
+// jadi tidak perlu render dua kali.
+const fitSizeCache = new Map<string, number>();
+const FIT_CACHE_LIMIT = 6000;
+
 // Teks 1 baris yang otomatis mengecil biar muat di lebar kontainernya
 export default function FitText({
   children,
@@ -16,7 +22,8 @@ export default function FitText({
 }) {
   const boxRef = useRef<HTMLDivElement>(null);
   const textRef = useRef<HTMLSpanElement>(null);
-  const [size, setSize] = useState(maxSize);
+  const cacheKey = `${maxSize}|${minSize}|${children}`;
+  const [size, setSize] = useState(() => fitSizeCache.get(cacheKey) ?? maxSize);
 
   useLayoutEffect(() => {
     const box = boxRef.current;
@@ -31,6 +38,8 @@ export default function FitText({
       const widthPerPx = currentWidth / size;
       const ideal = Math.floor(available / widthPerPx);
       const next = Math.max(minSize, Math.min(maxSize, ideal));
+      if (fitSizeCache.size >= FIT_CACHE_LIMIT) fitSizeCache.clear();
+      fitSizeCache.set(cacheKey, next);
       if (next !== size) setSize(next);
     };
 
@@ -40,7 +49,7 @@ export default function FitText({
     // font mincho bisa telat load -> ukur ulang setelah siap
     if (document.fonts?.ready) document.fonts.ready.then(fit);
     return () => ro.disconnect();
-  }, [children, size, maxSize, minSize]);
+  }, [children, size, maxSize, minSize, cacheKey]);
 
   return (
     <div ref={boxRef} className="w-full text-center overflow-hidden">
