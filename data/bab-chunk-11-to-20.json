@@ -98,6 +98,18 @@
           {
             "kanji": "<ruby>会議室<rt>かいぎしつ</rt></ruby>に <ruby>何人<rt>なんにん</rt></ruby> いますか。",
             "id": "Ada berapa orang di ruang rapat?"
+          },
+          {
+            "kanji": "<ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>花瓶<rt>かびん</rt></ruby>が <ruby>二つ<rt>ふたつ</rt></ruby> あります。",
+            "id": "Ada dua vas bunga di atas meja."
+          },
+          {
+            "kanji": "スーパーで <ruby>卵<rt>たまご</rt></ruby>を <ruby>六つ<rt>むっつ</rt></ruby> <ruby>買<rt>か</rt></ruby>いました。",
+            "id": "Saya membeli enam butir telur di supermarket."
+          },
+          {
+            "kanji": "<ruby>会議室<rt>かいぎしつ</rt></ruby>に <ruby>先生<rt>せんせい</rt></ruby>が <ruby>三人<rt>さんにん</rt></ruby> います。",
+            "id": "Ada tiga orang guru di ruang rapat."
           }
         ],
         "displayPattern": "Posisi kata jumlah — Menempatkan penghitung dalam kalimat",
@@ -153,6 +165,18 @@
           {
             "kanji": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に <ruby>何回<rt>なんかい</rt></ruby> <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
             "id": "Berapa kali seminggu kamu belajar bahasa Jepang?"
+          },
+          {
+            "kanji": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に <ruby>三回<rt>さんかい</rt></ruby> サッカーを します。",
+            "id": "Saya bermain sepak bola tiga kali seminggu."
+          },
+          {
+            "kanji": "<ruby>一か月<rt>いっかげつ</rt></ruby>に <ruby>一回<rt>いっかい</rt></ruby> <ruby>歯医者<rt>はいしゃ</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Saya pergi ke dokter gigi satu kali sebulan."
+          },
+          {
+            "kanji": "<ruby>一年<rt>いちねん</rt></ruby>に <ruby>二回<rt>にかい</rt></ruby> <ruby>国<rt>くに</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>ります。",
+            "id": "Saya pulang ke negara asal dua kali setahun."
           }
         ],
         "displayPattern": "Frekuensi — Berapa kali dalam satu periode",
@@ -209,6 +233,18 @@
           {
             "kanji": "<ruby>夏休<rt>なつやす</rt></ruby>みに <ruby>二週間<rt>にしゅうかん</rt></ruby> <ruby>国<rt>くに</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>りました。",
             "id": "Saya pulang ke negara asal selama dua minggu saat liburan musim panas."
+          },
+          {
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>三十分<rt>さんじゅっぷん</rt></ruby> <ruby>歩<rt>ある</rt></ruby>きます。",
+            "id": "Saya berjalan kaki selama tiga puluh menit setiap pagi."
+          },
+          {
+            "kanji": "きのう <ruby>三時間<rt>さんじかん</rt></ruby> <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みました。",
+            "id": "Kemarin saya membaca buku selama tiga jam."
+          },
+          {
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>で <ruby>二年間<rt>にねんかん</rt></ruby> <ruby>働<rt>はたら</rt></ruby>きました。",
+            "id": "Saya bekerja di Jepang selama dua tahun."
           }
         ],
         "displayPattern": "Durasi kegiatan — Menyebutkan berapa lama",
@@ -265,6 +301,18 @@
           {
             "kanji": "<ruby>空港<rt>くうこう</rt></ruby>から <ruby>町<rt>まち</rt></ruby>まで タクシーで <ruby>四十分<rt>よんじゅっぷん</rt></ruby> かかります。",
             "id": "Dari bandara ke kota memerlukan waktu 40 menit dengan taksi."
+          },
+          {
+            "kanji": "<ruby>家<rt>いえ</rt></ruby>から <ruby>駅<rt>えき</rt></ruby>まで <ruby>歩<rt>ある</rt></ruby>いて <ruby>十五分<rt>じゅうごふん</rt></ruby> かかります。",
+            "id": "Dari rumah ke stasiun perlu waktu lima belas menit berjalan kaki."
+          },
+          {
+            "kanji": "<ruby>学校<rt>がっこう</rt></ruby>から <ruby>家<rt>いえ</rt></ruby>まで <ruby>自転車<rt>じてんしゃ</rt></ruby>で <ruby>二十分<rt>にじゅっぷん</rt></ruby> かかります。",
+            "id": "Dari sekolah ke rumah perlu waktu dua puluh menit dengan sepeda."
+          },
+          {
+            "kanji": "ここから <ruby>空港<rt>くうこう</rt></ruby>まで <ruby>車<rt>くるま</rt></ruby>で <ruby>一時間<rt>いちじかん</rt></ruby> かかります。",
+            "id": "Dari sini ke bandara perlu waktu satu jam dengan mobil."
           }
         ],
         "displayPattern": "Waktu tempuh — Berapa lama dari tempat A ke B",
@@ -321,6 +369,18 @@
           {
             "kanji": "<ruby>毎晩<rt>まいばん</rt></ruby> <ruby>三十分<rt>さんじゅっぷん</rt></ruby>ぐらい <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みます。",
             "id": "Setiap malam saya membaca buku sekitar tiga puluh menit."
+          },
+          {
+            "kanji": "<ruby>毎日<rt>まいにち</rt></ruby> <ruby>二時間<rt>にじかん</rt></ruby>ぐらい <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みます。",
+            "id": "Saya membaca buku sekitar dua jam setiap hari."
+          },
+          {
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>が <ruby>五人<rt>ごにん</rt></ruby>ぐらい <ruby>来<rt>き</rt></ruby>ます。",
+            "id": "Hari ini sekitar lima orang teman akan datang."
+          },
+          {
+            "kanji": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に <ruby>二回<rt>にかい</rt></ruby>ぐらい <ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>ます。",
+            "id": "Saya menonton film sekitar dua kali seminggu."
           }
         ],
         "displayPattern": "ぐらい — Menyatakan jumlah atau durasi perkiraan",
@@ -377,6 +437,18 @@
           {
             "kanji": "りんごを <ruby>一つ<rt>ひとつ</rt></ruby>だけ <ruby>食<rt>た</rt></ruby>べました。",
             "id": "Saya hanya makan satu buah apel."
+          },
+          {
+            "kanji": "<ruby>水<rt>みず</rt></ruby>だけ <ruby>飲<rt>の</rt></ruby>みます。",
+            "id": "Saya hanya minum air."
+          },
+          {
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は パンを <ruby>一つ<rt>ひとつ</rt></ruby>だけ <ruby>食<rt>た</rt></ruby>べました。",
+            "id": "Hari ini saya hanya makan satu roti."
+          },
+          {
+            "kanji": "<ruby>休<rt>やす</rt></ruby>みは <ruby>日曜日<rt>にちようび</rt></ruby>だけです。",
+            "id": "Hari libur saya hanya hari Minggu."
           }
         ],
         "displayPattern": "だけ — Membatasi arti menjadi “hanya”",
@@ -994,6 +1066,18 @@
           {
             "kanji": "<ruby>飛行機<rt>ひこうき</rt></ruby>は <ruby>船<rt>ふね</rt></ruby>より <ruby>速<rt>はや</rt></ruby>いです。",
             "id": "Pesawat lebih cepat daripada kapal."
+          },
+          {
+            "kanji": "<ruby>山<rt>やま</rt></ruby>は <ruby>海<rt>うみ</rt></ruby>より <ruby>涼<rt>すず</rt></ruby>しいです。",
+            "id": "Pegunungan lebih sejuk daripada laut."
+          },
+          {
+            "kanji": "<ruby>新幹線<rt>しんかんせん</rt></ruby>は バスより <ruby>速<rt>はや</rt></ruby>いです。",
+            "id": "Shinkansen lebih cepat daripada bus."
+          },
+          {
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>昨日<rt>きのう</rt></ruby>より <ruby>暖<rt>あたた</rt></ruby>かいです。",
+            "id": "Hari ini lebih hangat daripada kemarin."
           }
         ],
         "displayPattern": "KB1 は KB2 より KS です — Membandingkan dua hal",
@@ -1054,6 +1138,14 @@
           {
             "kanji": "きょうは <ruby>昨日<rt>きのう</rt></ruby>ほど <ruby>寒<rt>さむ</rt></ruby>くないです。",
             "id": "Hari ini tidak sedingin kemarin."
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は あの <ruby>店<rt>みせ</rt></ruby>ほど <ruby>静<rt>しず</rt></ruby>かじゃありません。",
+            "id": "Toko ini tidak setenang toko itu."
+          },
+          {
+            "kanji": "<ruby>今週<rt>こんしゅう</rt></ruby>は <ruby>先週<rt>せんしゅう</rt></ruby>ほど <ruby>忙<rt>いそが</rt></ruby>しくないです。",
+            "id": "Minggu ini tidak sesibuk minggu lalu."
           }
         ],
         "displayPattern": "Pengayaan: ほど + bentuk negatif — Menyatakan “tidak se-...”",
@@ -1109,6 +1201,18 @@
           {
             "kanji": "コーヒーと <ruby>紅茶<rt>こうちゃ</rt></ruby>と どちらが <ruby>好<rt>す</rt></ruby>きですか。— どちらも <ruby>好<rt>す</rt></ruby>きじゃありません。",
             "id": "Mana yang lebih kamu sukai, kopi atau teh? — Saya tidak suka keduanya."
+          },
+          {
+            "kanji": "<ruby>夏<rt>なつ</rt></ruby>と <ruby>冬<rt>ふゆ</rt></ruby>と どちらが <ruby>好<rt>す</rt></ruby>きですか。— <ruby>夏<rt>なつ</rt></ruby>の ほうが <ruby>好<rt>す</rt></ruby>きです。",
+            "id": "Kamu lebih suka musim panas atau musim dingin? — Saya lebih suka musim panas."
+          },
+          {
+            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>と バスと どちらが <ruby>便利<rt>べんり</rt></ruby>ですか。— <ruby>電車<rt>でんしゃ</rt></ruby>の ほうが <ruby>便利<rt>べんり</rt></ruby>です。",
+            "id": "Mana yang lebih praktis, kereta atau bus? — Kereta lebih praktis."
+          },
+          {
+            "kanji": "りんごと みかんと どちらが <ruby>安<rt>やす</rt></ruby>いですか。— みかんの ほうが <ruby>安<rt>やす</rt></ruby>いです。",
+            "id": "Mana yang lebih murah, apel atau jeruk mandarin? — Jeruk mandarin lebih murah."
           }
         ],
         "displayPattern": "KB1 と KB2 と どちらが KS ですか — Memilih di antara dua hal",
@@ -1164,6 +1268,18 @@
           {
             "kanji": "<ruby>果物<rt>くだもの</rt></ruby>の <ruby>中<rt>なか</rt></ruby>で、ぶどうが いちばん <ruby>好<rt>す</rt></ruby>きです。",
             "id": "Di antara buah-buahan, saya paling suka anggur."
+          },
+          {
+            "kanji": "<ruby>一年<rt>いちねん</rt></ruby>で いつが いちばん <ruby>暑<rt>あつ</rt></ruby>いですか。— <ruby>八月<rt>はちがつ</rt></ruby>が いちばん <ruby>暑<rt>あつ</rt></ruby>いです。",
+            "id": "Dalam setahun, kapan yang paling panas? — Bulan Agustus paling panas."
+          },
+          {
+            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>で だれが いちばん <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きますか。— <ruby>母<rt>はは</rt></ruby>が いちばん <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きます。",
+            "id": "Di keluarga, siapa yang bangun paling awal? — Ibu bangun paling awal."
+          },
+          {
+            "kanji": "<ruby>日本料理<rt>にほんりょうり</rt></ruby>で <ruby>何<rt>なに</rt></ruby>が いちばん <ruby>好<rt>す</rt></ruby>きですか。— すしが いちばん <ruby>好<rt>す</rt></ruby>きです。",
+            "id": "Di antara masakan Jepang, apa yang paling kamu sukai? — Saya paling suka sushi."
           }
         ],
         "displayPattern": "KB1 で KB2 が いちばん KS です — Menyatakan yang paling",
@@ -1219,6 +1335,22 @@
           {
             "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は まだ <ruby>宿題<rt>しゅくだい</rt></ruby>を していません。",
             "id": "Adik laki-laki saya belum mengerjakan PR."
+          },
+          {
+            "kanji": "まだ <ruby>学生<rt>がくせい</rt></ruby>です。",
+            "id": "Saya masih pelajar."
+          },
+          {
+            "kanji": "まだ <ruby>時間<rt>じかん</rt></ruby>が あります。",
+            "id": "Masih ada waktu."
+          },
+          {
+            "kanji": "<ruby>宿題<rt>しゅくだい</rt></ruby>は まだ <ruby>終<rt>お</rt></ruby>わりません。",
+            "id": "PR-nya belum selesai."
+          },
+          {
+            "kanji": "<ruby>山田<rt>やまだ</rt></ruby>さんは まだ <ruby>来<rt>き</rt></ruby>ません。",
+            "id": "Yamada belum datang."
           }
         ],
         "displayPattern": "Ungkapan pendukung: まだ — Menyatakan “masih” atau “belum”",
