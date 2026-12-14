@@ -5125,6 +5125,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Mudah dilakukan", [s(" + やすい", "predicate")]),
       formulaRow("Sulit dilakukan", [s(" + にくい", "predicate")]),
     ],
+    formulaTables: [MINNA_EASY_DIFFICULT_TABLE],
   },
   "44:2": {
     exampleRole: "action",
@@ -5281,6 +5282,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Permintaan sangat sopan", [s("いただけませんか", "polite")]),
       formulaRow("Permintaan langsung", [s("ください", "question")]),
     ],
+    formulaTables: [MINNA_CAUSATIVE_REQUEST_TABLE],
   },
   "48:2": {
     exampleRole: "reason",
@@ -5337,6 +5339,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kata benda turunan kata kerja", [s("ご + N verbal", "action")]),
       formulaRow("Permintaan hormat", [s(" + ください", "polite")]),
     ],
+    formulaTables: [MINNA_HONORIFIC_REQUEST_TABLE],
   },
   "50:0": {
     exampleRole: "polite",
