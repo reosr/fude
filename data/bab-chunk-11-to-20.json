@@ -1756,6 +1756,14 @@
           {
             "kanji": "<ruby>何<rt>なに</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しいですか。",
             "id": "Kamu ingin apa? (pertanyaan)"
+          },
+          {
+            "kanji": "<ruby>誕生日<rt>たんじょうび</rt></ruby>に <ruby>新<rt>あたら</rt></ruby>しい <ruby>時計<rt>とけい</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しいです。",
+            "id": "Saya ingin jam tangan baru untuk ulang tahun."
+          },
+          {
+            "kanji": "<ruby>今<rt>いま</rt></ruby>は <ruby>冷<rt>つめ</rt></ruby>たい <ruby>水<rt>みず</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しいです。",
+            "id": "Sekarang saya ingin air dingin."
           }
         ],
         "displayPattern": "ほしいです — Mengungkapkan keinginan terhadap benda",
@@ -1815,6 +1823,18 @@
           {
             "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>何<rt>なに</rt></ruby>を したいですか。",
             "id": "Apa yang ingin kamu lakukan pada akhir pekan? (pertanyaan)"
+          },
+          {
+            "kanji": "<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>京都<rt>きょうと</rt></ruby>へ <ruby>旅行<rt>りょこう</rt></ruby>したいです。",
+            "id": "Bulan depan saya ingin berwisata ke Kyoto."
+          },
+          {
+            "kanji": "<ruby>今晩<rt>こんばん</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>と <ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>たいです。",
+            "id": "Malam ini saya ingin menonton film bersama teman."
+          },
+          {
+            "kanji": "<ruby>休<rt>やす</rt></ruby>みの <ruby>日<rt>ひ</rt></ruby>は、<ruby>海<rt>うみ</rt></ruby>で <ruby>泳<rt>およ</rt></ruby>ぎたいです。",
+            "id": "Pada hari libur, saya ingin berenang di laut."
           }
         ],
         "displayPattern": "～たいです — Ingin melakukan suatu tindakan",
@@ -1869,6 +1889,22 @@
           {
             "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>に <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Hari Minggu saya pergi berbelanja. (tujuan berupa kata benda)"
+          },
+          {
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>、<ruby>図書館<rt>としょかん</rt></ruby>へ <ruby>本<rt>ほん</rt></ruby>を <ruby>借<rt>か</rt></ruby>りに <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Besok saya pergi ke perpustakaan untuk meminjam buku."
+          },
+          {
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>と <ruby>映画<rt>えいが</rt></ruby>を <ruby>見<rt>み</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Saya pergi bersama teman untuk menonton film."
+          },
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>は スーパーへ <ruby>野菜<rt>やさい</rt></ruby>を <ruby>買<rt>か</rt></ruby>いに <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Ibu pergi ke supermarket untuk membeli sayur."
+          },
+          {
+            "kanji": "<ruby>夏休<rt>なつやす</rt></ruby>みに <ruby>日本<rt>にほん</rt></ruby>へ <ruby>旅行<rt>りょこう</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます。",
+            "id": "Saya pergi berwisata ke Jepang saat liburan musim panas."
           }
         ],
         "displayPattern": "Tempat + tujuan tindakan + kata kerja perpindahan",
@@ -1923,6 +1959,22 @@
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>で だれかに <ruby>会<rt>あ</rt></ruby>いました。",
             "id": "Saya bertemu seseorang di stasiun."
+          },
+          {
+            "kanji": "<ruby>何<rt>なに</rt></ruby>か <ruby>飲<rt>の</rt></ruby>みませんか。",
+            "id": "Mau minum sesuatu?"
+          },
+          {
+            "kanji": "どこかで <ruby>昼<rt>ひる</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べたいです。",
+            "id": "Saya ingin makan siang di suatu tempat."
+          },
+          {
+            "kanji": "だれかに <ruby>電話<rt>でんわ</rt></ruby>を かけます。",
+            "id": "Saya akan menelepon seseorang."
+          },
+          {
+            "kanji": "どこかに <ruby>座<rt>すわ</rt></ruby>りたいです。",
+            "id": "Saya ingin duduk di suatu tempat."
           }
         ],
         "displayPattern": "Kata tanya + か — Sesuatu, suatu tempat, atau seseorang",
@@ -2622,6 +2674,22 @@
           {
             "kanji": "<ruby>荷物<rt>にもつ</rt></ruby>を <ruby>運<rt>はこ</rt></ruby>びましょうか。",
             "id": "Mau saya bawakan barang bawaan Anda?"
+          },
+          {
+            "kanji": "<ruby>電気<rt>でんき</rt></ruby>を つけましょうか。",
+            "id": "Mau saya nyalakan lampu?"
+          },
+          {
+            "kanji": "この <ruby>箱<rt>はこ</rt></ruby>を <ruby>運<rt>はこ</rt></ruby>びましょうか。",
+            "id": "Mau saya bawakan kotak ini?"
+          },
+          {
+            "kanji": "コーヒーを <ruby>入<rt>い</rt></ruby>れましょうか。",
+            "id": "Mau saya buatkan kopi?"
+          },
+          {
+            "kanji": "ここまで <ruby>案内<rt>あんない</rt></ruby>しましょうか。",
+            "id": "Mau saya antar sampai sini?"
           }
         ],
         "displayPattern": "Vます-stem + ましょうか — Menawarkan bantuan",
@@ -2676,6 +2744,22 @@
           {
             "kanji": "<ruby>今<rt>いま</rt></ruby>、<ruby>何<rt>なに</rt></ruby>を していますか。",
             "id": "Sekarang sedang melakukan apa?"
+          },
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>今<rt>いま</rt></ruby>、<ruby>料理<rt>りょうり</rt></ruby>を <ruby>作<rt>つく</rt></ruby>っています。",
+            "id": "Ibu sedang memasak sekarang."
+          },
+          {
+            "kanji": "<ruby>兄<rt>あに</rt></ruby>は テレビを <ruby>見<rt>み</rt></ruby>ています。",
+            "id": "Kakak laki-laki saya sedang menonton televisi."
+          },
+          {
+            "kanji": "<ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>っています。",
+            "id": "Sedang hujan."
+          },
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は <ruby>教室<rt>きょうしつ</rt></ruby>で <ruby>話<rt>はな</rt></ruby>しています。",
+            "id": "Guru sedang berbicara di kelas."
           }
         ],
         "displayPattern": "Vています — Tindakan yang sedang berlangsung",
@@ -2730,6 +2814,22 @@
           {
             "kanji": "このアプリの <ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を <ruby>知<rt>し</rt></ruby>っていますか。",
             "id": "Apakah kamu tahu cara menggunakan aplikasi ini?"
+          },
+          {
+            "kanji": "この <ruby>漢字<rt>かんじ</rt></ruby>の <ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>が <ruby>分<rt>わ</rt></ruby>かりません。",
+            "id": "Saya tidak tahu cara menulis kanji ini."
+          },
+          {
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>への <ruby>行<rt>い</rt></ruby>き<ruby>方<rt>かた</rt></ruby>を <ruby>知<rt>し</rt></ruby>っていますか。",
+            "id": "Apakah kamu tahu cara menuju stasiun?"
+          },
+          {
+            "kanji": "この <ruby>言葉<rt>ことば</rt></ruby>の <ruby>意味<rt>いみ</rt></ruby>と <ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてください。",
+            "id": "Tolong ajari saya arti dan cara menggunakan kata ini."
+          },
+          {
+            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>の <ruby>勉強<rt>べんきょう</rt></ruby>の <ruby>仕<rt>し</rt></ruby><ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてください。",
+            "id": "Tolong ajari saya cara belajar bahasa Jepang."
           }
         ],
         "displayPattern": "Vます-stem + <ruby>方<rt>かた</rt></ruby> — Menyebutkan cara melakukan sesuatu (pengayaan)",
@@ -2784,6 +2884,22 @@
           {
             "kanji": "もう <ruby>少<rt>すこ</rt></ruby>し ゆっくり <ruby>話<rt>はな</rt></ruby>してくださいませんか。",
             "id": "Bisakah Anda berbicara sedikit lebih pelan?"
+          },
+          {
+            "kanji": "この <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>運<rt>はこ</rt></ruby>んでくださいませんか。",
+            "id": "Bisakah Anda membawakan barang ini?"
+          },
+          {
+            "kanji": "<ruby>窓<rt>まど</rt></ruby>を <ruby>閉<rt>し</rt></ruby>めてくださいませんか。",
+            "id": "Bisakah Anda menutup jendela?"
+          },
+          {
+            "kanji": "ここで <ruby>少<rt>すこ</rt></ruby>し <ruby>待<rt>ま</rt></ruby>ってくださいませんか。",
+            "id": "Bisakah Anda menunggu sebentar di sini?"
+          },
+          {
+            "kanji": "この <ruby>写真<rt>しゃしん</rt></ruby>を <ruby>見<rt>み</rt></ruby>てくださいませんか。",
+            "id": "Bisakah Anda melihat foto ini?"
           }
         ],
         "displayPattern": "Vてくださいませんか — Meminta bantuan dengan lebih halus (pengayaan)",
@@ -3329,6 +3445,22 @@
           {
             "kanji": "ここで <ruby>水<rt>みず</rt></ruby>を <ruby>飲<rt>の</rt></ruby>んでも いいですか。— はい、いいですよ。",
             "id": "Bolehkah saya minum air di sini? — Ya, boleh."
+          },
+          {
+            "kanji": "ここに <ruby>座<rt>すわ</rt></ruby>っても いいですか。— はい、いいですよ。",
+            "id": "Bolehkah saya duduk di sini? — Ya, boleh."
+          },
+          {
+            "kanji": "この ペンを <ruby>使<rt>つか</rt></ruby>っても いいですか。— ええ、どうぞ。",
+            "id": "Bolehkah saya memakai pena ini? — Ya, silakan."
+          },
+          {
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>、<ruby>休<rt>やす</rt></ruby>んでも いいですか。— はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。",
+            "id": "Bolehkah saya libur besok? — Ya, tidak apa-apa."
+          },
+          {
+            "kanji": "ここで <ruby>電話<rt>でんわ</rt></ruby>しても いいですか。— すみません、ちょっと……。",
+            "id": "Bolehkah saya menelepon di sini? — Maaf, sepertinya tidak bisa."
           }
         ],
         "displayPattern": "Vてもいいですか／Vてもいいです — Meminta dan memberi izin",
@@ -3383,6 +3515,22 @@
           {
             "kanji": "<ruby>図書館<rt>としょかん</rt></ruby>で <ruby>大<rt>おお</rt></ruby>きな <ruby>声<rt>こえ</rt></ruby>で <ruby>話<rt>はな</rt></ruby>しては いけません。",
             "id": "Tidak boleh berbicara dengan suara keras di perpustakaan."
+          },
+          {
+            "kanji": "ここに <ruby>車<rt>くるま</rt></ruby>を <ruby>止<rt>と</rt></ruby>めては いけません。",
+            "id": "Tidak boleh memarkir mobil di sini."
+          },
+          {
+            "kanji": "<ruby>試験中<rt>しけんちゅう</rt></ruby>に <ruby>辞書<rt>じしょ</rt></ruby>を <ruby>使<rt>つか</rt></ruby>っては いけません。",
+            "id": "Tidak boleh menggunakan kamus saat ujian."
+          },
+          {
+            "kanji": "この <ruby>川<rt>かわ</rt></ruby>で <ruby>泳<rt>およ</rt></ruby>いでは いけません。",
+            "id": "Tidak boleh berenang di sungai ini."
+          },
+          {
+            "kanji": "<ruby>夜<rt>よる</rt></ruby><ruby>遅<rt>おそ</rt></ruby>く <ruby>大<rt>おお</rt></ruby>きな <ruby>音<rt>おと</rt></ruby>を <ruby>出<rt>だ</rt></ruby>しては いけません。",
+            "id": "Tidak boleh membuat suara keras larut malam."
           }
         ],
         "displayPattern": "Vてはいけません — Menyatakan larangan",
@@ -3437,6 +3585,22 @@
           {
             "kanji": "ドアが <ruby>閉<rt>し</rt></ruby>まっています。",
             "id": "Pintunya dalam keadaan tertutup."
+          },
+          {
+            "kanji": "エアコンが ついています。",
+            "id": "AC dalam keadaan menyala."
+          },
+          {
+            "kanji": "その <ruby>店<rt>みせ</rt></ruby>は <ruby>閉<rt>し</rt></ruby>まっています。",
+            "id": "Toko itu sedang tutup."
+          },
+          {
+            "kanji": "<ruby>電気<rt>でんき</rt></ruby>が <ruby>消<rt>き</rt></ruby>えています。",
+            "id": "Lampu dalam keadaan mati."
+          },
+          {
+            "kanji": "<ruby>椅子<rt>いす</rt></ruby>が <ruby>並<rt>なら</rt></ruby>んでいます。",
+            "id": "Kursi-kursi sudah tersusun berjajar."
           }
         ],
         "displayPattern": "Vています — Keadaan hasil yang masih berlaku",
@@ -3491,6 +3655,22 @@
           {
             "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>病院<rt>びょういん</rt></ruby>で <ruby>働<rt>はたら</rt></ruby>いています。",
             "id": "Ibu saya bekerja di rumah sakit."
+          },
+          {
+            "kanji": "<ruby>山田<rt>やまだ</rt></ruby>さんは <ruby>病院<rt>びょういん</rt></ruby>で <ruby>働<rt>はたら</rt></ruby>いています。",
+            "id": "Yamada bekerja di rumah sakit."
+          },
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>六時<rt>ろくじ</rt></ruby>に <ruby>起<rt>お</rt></ruby>きています。",
+            "id": "Ibu bangun pukul enam setiap pagi."
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>毎晩<rt>まいばん</rt></ruby> <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>しています。",
+            "id": "Saya belajar bahasa Jepang setiap malam."
+          },
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は <ruby>毎週<rt>まいしゅう</rt></ruby><ruby>土曜日<rt>どようび</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えています。",
+            "id": "Guru mengajar bahasa Jepang setiap hari Sabtu."
           }
         ],
         "displayPattern": "Vています — Pekerjaan dan kegiatan rutin",
@@ -3545,6 +3725,22 @@
           {
             "kanji": "この <ruby>歌<rt>うた</rt></ruby>を <ruby>知<rt>し</rt></ruby>っていますか。",
             "id": "Apakah kamu tahu lagu ini?"
+          },
+          {
+            "kanji": "あの <ruby>人<rt>ひと</rt></ruby>を <ruby>知<rt>し</rt></ruby>っていますか。",
+            "id": "Apakah kamu mengenal orang itu?"
+          },
+          {
+            "kanji": "この <ruby>言葉<rt>ことば</rt></ruby>の <ruby>意味<rt>いみ</rt></ruby>を <ruby>知<rt>し</rt></ruby>っていますか。",
+            "id": "Apakah kamu tahu arti kata ini?"
+          },
+          {
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>彼<rt>かれ</rt></ruby>の <ruby>住所<rt>じゅうしょ</rt></ruby>を <ruby>知<rt>し</rt></ruby>りません。",
+            "id": "Saya tidak tahu alamatnya."
+          },
+          {
+            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>私<rt>わたし</rt></ruby>の <ruby>電話番号<rt>でんわばんごう</rt></ruby>を <ruby>知<rt>し</rt></ruby>っています。",
+            "id": "Tanaka tahu nomor telepon saya."
           }
         ],
         "displayPattern": "Nを<ruby>知<rt>し</rt></ruby>っています／<ruby>知<rt>し</rt></ruby>りません — Tahu atau mengenal",
