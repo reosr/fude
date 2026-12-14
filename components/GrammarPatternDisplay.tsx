@@ -331,9 +331,11 @@ const LATIN_FIRST_FONT =
   "var(--font-inter), Inter, 'Shippori Mincho', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', system-ui, sans-serif";
 
 /** Singkatan yang dipakai di rumus (KB, KK, KKp, KS, KT) beserta artinya, hanya yang muncul di rumus ini. */
-function formulaAbbreviations(segments?: GrammarColorSegment[]): string[] {
+function formulaAbbreviations(segments?: Array<GrammarColorSegment | string>): string[] {
   if (!segments?.length) return [];
-  const text = segments.map((segment) => segment.text).join(" ");
+  const text = segments
+    .map((segment) => (typeof segment === "string" ? segment : segment.text))
+    .join(" ");
   const has = (word: string) => new RegExp("(?<![A-Za-z])" + word + "(?![A-Za-z])").test(text);
   const out: string[] = [];
   if (has("KB")) out.push("KB = kata benda");
