@@ -1,0 +1,994 @@
+diff --git a/app/baca/page.tsx b/app/baca/page.tsx
+index 91efeb62..d3afa7b3 100644
+--- a/app/baca/page.tsx
++++ b/app/baca/page.tsx
+@@ -254,10 +254,10 @@ setSelectedStory(story);
+           <div className="flex items-center gap-3 shrink-0">
+             <button
+               onClick={playAll}
+-              className={`flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-bold transition-all shadow-lg whitespace-nowrap ${
+-                isPlaying 
+-                  ? "bg-[#33312E] text-[#EAE6DD] shadow-none" 
+-                  : "bg-[#C93438] text-white hover:bg-[#B02A2E] shadow-[#C93438]/20"
++              className={`px-6 py-3 font-bold whitespace-nowrap ${
++                isPlaying
++                  ? "flex items-center justify-center gap-2 rounded-full bg-[#33312E] text-[#EAE6DD]"
++                  : "fude-btn"
+               }`}
+             >
+               {isPlaying ? <Square size={18} fill="currentColor" /> : <Play size={18} fill="currentColor" />}
+diff --git a/app/belajar/page.tsx b/app/belajar/page.tsx
+index f9f2b8d3..919c9aa1 100644
+--- a/app/belajar/page.tsx
++++ b/app/belajar/page.tsx
+@@ -1199,7 +1199,7 @@ const playAudio = () => {
+                 <button onClick={() => { selectBab(selectedBab - 1); window.scrollTo(0, 0); }} className="flex shrink-0 items-center gap-1.5 px-3 py-2 text-xs sm:gap-2 sm:px-5 sm:py-3 sm:text-sm rounded-xl font-bold transition-all bg-[#1E1D1B] text-[#EAE6DD] border border-[#33312E] hover:bg-[#262523]"><ChevronLeft size={17} /> Sebelumnya</button>
+               ) : <div></div>}
+               {!isKanaBab && (
+-                <button onClick={() => setShowQuiz(true)} className="flex shrink-0 items-center justify-center gap-1 px-1.5 py-2 text-xs sm:gap-2 sm:px-6 sm:py-3 sm:text-sm rounded-xl font-bold transition-all bg-[#C93438] text-white hover:bg-[#B02A2E] shadow-lg shadow-[#C93438]/20 active:scale-95"><CheckCircle2 size={17} className="shrink-0" /><span className="sm:hidden">Kuis &amp; Lanjut</span><span className="hidden sm:inline">Ikuti Kuis untuk Lanjut</span><ChevronRight size={17} className="shrink-0" /></button>
++                <button onClick={() => setShowQuiz(true)} className="fude-btn flex shrink-0 items-center justify-center gap-1 px-1.5 py-2 text-xs sm:gap-2 sm:px-6 sm:py-3 sm:text-sm font-bold"><CheckCircle2 size={17} className="shrink-0" /><span className="sm:hidden">Kuis &amp; Lanjut</span><span className="hidden sm:inline">Ikuti Kuis untuk Lanjut</span><ChevronRight size={17} className="shrink-0" /></button>
+               )}
+             </div>
+             {isKanaBab && babData && (
+diff --git a/app/globals.css b/app/globals.css
+index 19bec9db..b968b29a 100644
+--- a/app/globals.css
++++ b/app/globals.css
+@@ -2293,4 +2293,40 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
+   body:has([data-fude-page-back]) .fude-main-inner {
+     padding-top: 2rem;
+   }
+-}
+\ No newline at end of file
++}
++/* Tombol aksi (CTA) bergaya pill tonal, sama seperti tombol filter di Kosakata/Flashcard.
++   Warna mengikuti tema lewat --fude-secondary, jadi tidak perlu override per tema. */
++.fude-btn {
++  display: inline-flex;
++  align-items: center;
++  justify-content: center;
++  gap: 0.5rem;
++  border: 1px solid color-mix(in srgb, var(--fude-secondary, #D9B66D) 60%, transparent);
++  border-radius: 9999px;
++  background-color: color-mix(in srgb, var(--fude-secondary, #D9B66D) 15%, transparent);
++  color: var(--fude-secondary-text, var(--fude-secondary, #D9B66D));
++  font-weight: 700;
++  transition: background-color 200ms ease, border-color 200ms ease, transform 120ms ease, color 200ms ease;
++}
++.fude-btn:hover:not(:disabled):not([aria-disabled="true"]) {
++  background-color: color-mix(in srgb, var(--fude-secondary, #D9B66D) 26%, transparent);
++  border-color: color-mix(in srgb, var(--fude-secondary, #D9B66D) 85%, transparent);
++}
++.fude-btn:active:not(:disabled):not([aria-disabled="true"]) {
++  transform: scale(0.97);
++}
++.fude-btn:focus-visible {
++  outline: 2px solid var(--fude-secondary, #D9B66D);
++  outline-offset: 2px;
++}
++.fude-btn:disabled,
++.fude-btn[aria-disabled="true"] {
++  cursor: not-allowed;
++  border-color: transparent;
++  background-color: color-mix(in srgb, var(--fude-text-muted, #A3A099) 16%, transparent);
++  color: var(--fude-text-subtle, #817A73);
++}
++@media (prefers-reduced-motion: reduce) {
++  .fude-btn { transition: none; }
++  .fude-btn:active:not(:disabled) { transform: none; }
++}
+diff --git a/components/AudioButton.tsx b/components/AudioButton.tsx
+index 24bb9c98..7fb701a4 100644
+--- a/components/AudioButton.tsx
++++ b/components/AudioButton.tsx
+@@ -36,7 +36,7 @@ export default function AudioButton({
+     const idle =
+       tone === "gold"
+         ? "bg-[#B8860B] text-white shadow-lg shadow-[#B8860B]/20 hover:bg-[#9A7009]"
+-        : "bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20 hover:bg-[#B02A2E]";
++        : "fude-btn";
+     const active = "bg-[#33312E] text-[#EAE6DD] shadow-none";
+ 
+     return (
+diff --git a/components/FudeAudioPlayer.tsx b/components/FudeAudioPlayer.tsx
+index 2b065439..d5604610 100644
+--- a/components/FudeAudioPlayer.tsx
++++ b/components/FudeAudioPlayer.tsx
+@@ -121,7 +121,7 @@ export default function FudeAudioPlayer({
+             disabled={!isReady || playbackLocked}
+             aria-label={isPlaying ? "Audio sedang diputar" : playbackLocked ? "Audio sudah diputar" : "Putar audio"}
+             title={isPlaying ? "Audio sedang diputar" : playbackLocked ? "Audio sudah diputar" : "Putar audio"}
+-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#C93438] text-white shadow-md shadow-[#C93438]/25 transition-all hover:bg-[#B02A2E] active:scale-95 disabled:cursor-wait disabled:opacity-50"
++            className="fude-btn flex h-11 w-11 shrink-0 items-center justify-center disabled:opacity-50"
+           >
+             {isPlaying
+               ? <Pause size={18} fill="currentColor" />
+diff --git a/components/HomeOverview.tsx b/components/HomeOverview.tsx
+index 28df8be3..88dee055 100644
+--- a/components/HomeOverview.tsx
++++ b/components/HomeOverview.tsx
+@@ -247,7 +247,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
+ 
+           <Link
+             href={CONTINUE_HREF}
+-            className="fude-home-progress-action group inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#C93438] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-[#C93438]/20 transition-all hover:bg-[#B02A2E] active:scale-[0.98]"
++            className="fude-btn fude-home-progress-action group shrink-0 px-6 py-3 text-sm"
+           >
+             {allDone ? "Buka materi" : "Lanjut belajar"}
+             <ArrowRight
+diff --git a/components/HomeQuiz.tsx b/components/HomeQuiz.tsx
+index cdaa9f13..683c98f8 100644
+--- a/components/HomeQuiz.tsx
++++ b/components/HomeQuiz.tsx
+@@ -57,7 +57,7 @@ export default function HomeQuiz() {
+         </p>
+         <button
+           onClick={resetQuiz}
+-          className="flex items-center gap-2 mx-auto bg-[#C93438] text-white px-6 py-3 rounded-xl hover:bg-[#B02A2E] transition-colors font-bold"
++          className="fude-btn flex items-center gap-2 mx-auto px-6 py-3 font-bold"
+         >
+           <RotateCcw size={20} /> Ulangi Kuis
+         </button>
+@@ -126,7 +126,7 @@ export default function HomeQuiz() {
+       {isAnswered && (
+         <button
+           onClick={handleNext}
+-          className="w-full flex items-center justify-center gap-2 bg-[#C93438] text-white font-bold py-4 rounded-xl hover:bg-[#B02A2E] transition-all relative z-10 animate-in fade-in slide-in-from-bottom-2"
++          className="fude-btn w-full flex items-center justify-center gap-2 font-bold py-4 relative z-10 animate-in fade-in slide-in-from-bottom-2"
+         >
+           {currentIndex === questions.length - 1 ? "Lihat Hasil" : "Soal Selanjutnya"}
+           <ChevronRight size={20} />
+diff --git a/components/JLPTQuiz.tsx b/components/JLPTQuiz.tsx
+index ebd05d6b..3c010a58 100644
+--- a/components/JLPTQuiz.tsx
++++ b/components/JLPTQuiz.tsx
+@@ -2263,11 +2263,8 @@ export default function JLPTQuiz({
+                     levelSetIds
+                   );
+                 }}
+-                className={`flex-1 font-bold py-3 rounded-xl transition-colors shadow-lg ${
+-                  cannotFinish
+-                    ? "bg-[#33312E] text-[#817A73] cursor-not-allowed shadow-none"
+-                    : "bg-[#C93438] text-white hover:bg-[#B02A2E] shadow-[#C93438]/20"
+-                }`}
++                aria-disabled={cannotFinish || undefined}
++                className={`fude-btn flex-1 py-3 font-bold ${cannotFinish ? "pointer-events-none" : ""}`}
+               >
+                 {isFinalTimedBlockExpired ? "Kirim Hasil" : "Ya, Selesaikan"}
+               </button>
+diff --git a/components/Quiz.tsx b/components/Quiz.tsx
+index 98e7a33f..7de09bf9 100644
+--- a/components/Quiz.tsx
++++ b/components/Quiz.tsx
+@@ -328,7 +328,7 @@ export default function Quiz({
+ 
+             <button
+               onClick={onPass}
+-              className="w-full bg-[#C93438] text-white font-bold py-3 rounded-xl hover:bg-[#B02A2E] transition-colors"
++              className="fude-btn w-full font-bold py-3"
+             >
+               Lanjut
+             </button>
+@@ -455,7 +455,7 @@ export default function Quiz({
+           <div className="flex justify-end">
+             <button
+               onClick={nextQuestion}
+-              className="bg-[#C93438] text-white font-bold px-6 py-2 rounded-lg hover:bg-[#B02A2E] whitespace-nowrap"
++              className="fude-btn font-bold px-6 py-2 whitespace-nowrap"
+             >
+               {currentIndex === questions.length - 1
+                 ? "Lihat Hasil"
+diff --git a/components/irodori/IrodoriStarterLesson10Client.tsx b/components/irodori/IrodoriStarterLesson10Client.tsx
+index 70a6d014..902950de 100644
+--- a/components/irodori/IrodoriStarterLesson10Client.tsx
++++ b/components/irodori/IrodoriStarterLesson10Client.tsx
+@@ -50,9 +50,9 @@ return <main className="mx-auto max-w-5xl space-y-7 pb-12">
+ <section className="space-y-3"><div><p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">MEMO SIMULASI</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Apa yang harus dilakukan?</h2></div><article className="mx-auto max-w-md rotate-[-1deg] border border-[#D9D0B9] bg-[#F1EBDD] p-5 text-[#28251F] shadow-xl"><p className="text-right text-[10px]">11月22日 · ミナ</p><p className="mt-4 font-mincho text-lg">ユイさんへ</p><p className="mt-3 font-mincho text-base leading-8">すぐに<ruby>第<rt>だい</rt></ruby>2<ruby>会議室<rt>かいぎしつ</rt></ruby>に<ruby>来<rt>き</rt></ruby>てください。<br/>コピーを20<ruby>部<rt>ぶ</rt></ruby>お願いします。</p><p className="mt-5 text-right font-mincho text-sm">ミナ</p></article><div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-xs font-semibold text-[#EAE6DD]">Pilih inti instruksi memo:</p><div className="mt-3 grid gap-2 sm:grid-cols-3">{[{key:"a",label:"Segera datang ke ruang rapat 2 dan fotokopi 20 salinan."},{key:"b",label:"Menunggu di ruang rapat sampai besok."},{key:"c",label:"Membeli 20 stapler."}].map(x=><button key={x.key} type="button" onClick={()=>setMemoChoice(x.key)} className={"rounded-lg border p-3 text-left text-xs leading-5 "+(memoChoice===x.key?"border-[#B8860B]/60 bg-[#B8860B]/10 text-[#F1EBDD]":"border-white/[0.07] bg-black/15 text-[#A9A398]")}>{x.label}</button>)}</div><p className="mt-3 text-[10px] text-[#A9A398]">{memoChoice==="a"?"Tepat. すぐに berarti segera, 第2会議室 adalah ruang rapat nomor dua, dan 20部 berarti 20 salinan.":"Perhatikan すぐに (segera), 来てください (tolong datang), dan 20部 (20 salinan)."}</p></div></section>
+ <section className="space-y-3"><div><p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">CHECKLIST PERLENGKAPAN</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Pastikan barang sudah tersedia</h2></div><div className="grid gap-2 sm:grid-cols-2">{[{id:"stapler",jp:"ホチキス",meaning:"Stapler"},{id:"scissors",jp:"はさみ",meaning:"Gunting"},{id:"cutter",jp:"カッター",meaning:"Cutter"},{id:"glue",jp:"のり",meaning:"Lem"},{id:"pen",jp:"ペン",meaning:"Pena"}].map(x=><label key={x.id} className="flex cursor-pointer items-center justify-between rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3"><span><span className="font-mincho text-base text-[#F1EBDD]">{x.jp}</span><span className="ml-2 text-xs text-[#A9A398]">{x.meaning}</span></span><input type="checkbox" checked={checklist[x.id]??false} onChange={e=>setChecklist(c=>({...c,[x.id]:e.target.checked}))} className="h-4 w-4 accent-[#D6AD4F]"/></label>)}</div><p className="text-xs text-[#A9A398]">Tersedia {Object.values(checklist).filter(Boolean).length} dari 5 jenis perlengkapan.</p></section>
+ <section className="space-y-3"><div><p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Instruksi, konfirmasi, dan izin</h2></div>{[{title:"Meminta seseorang melakukan sesuatu",pattern:"Vてください",example:<>ちょっと<ruby>手伝<rt>てつだ</rt></ruby>ってください。</>,note:"Bentuk て + ください dipakai untuk meminta bantuan atau memberi instruksi dengan sopan."},{title:"Instruksi singkat dan akrab",pattern:"Vて",example:<>そこのドライバー、<ruby>取<rt>と</rt></ruby>って。</>,note:"Bentuk て tanpa ください dapat dipakai dalam instruksi singkat di antara orang yang akrab."},{title:"Memastikan informasi",pattern:"Nですね",example:<>はい、30<ruby>枚<rt>まい</rt></ruby>ですね。</>,note:"Mengulang jumlah atau waktu dengan ですね membantu memastikan informasi yang didengar."},{title:"Meminjam barang",pattern:"N、貸してください / 借りてもいいですか",example:<>ホチキス、<ruby>貸<rt>か</rt></ruby>してください。</>,note:"貸す berarti meminjamkan kepada orang lain; 借りる berarti menerima pinjaman."}].map(x=><article key={x.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-[9px] font-black tracking-[0.15em] text-[#B8860B]">{x.title}</p><p className="mt-2 font-mincho text-lg text-[#F1EBDD]">{x.pattern}</p><p className="mt-2 font-mincho text-base text-[#D9B66D]">{x.example}</p><p className="mt-2 text-xs leading-6 text-[#A9A398]">{x.note}</p></article>)}</section>
+-<section className="space-y-4"><div><p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">LATIHAN PRAKTIK</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Cek pemahaman dari dialog</h2></div><div className="space-y-3">{practice.map((q,i)=>{const selected=practiceAnswers[i];return <article key={i} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-[9px] font-black text-[#B8860B]">LATIHAN {String(i+1).padStart(2,"0")}</p><h3 className="mt-2 text-sm font-semibold leading-6 text-[#EAE6DD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{q.prompt}</JapaneseReading></h3><div className="mt-3 grid gap-2 sm:grid-cols-3">{q.options.map(o=><button key={o.key} type="button" disabled={practiceSubmitted} onClick={()=>setPracticeAnswers(a=>({...a,[i]:o.key}))} className={"rounded-lg border px-3 py-2.5 text-left text-xs "+(practiceSubmitted&&o.key===q.answer?"border-emerald-500/50 bg-emerald-500/10 text-emerald-200":practiceSubmitted&&selected===o.key?"border-red-400/50 bg-red-400/10 text-red-200":selected===o.key?"border-[#B8860B]/60 bg-[#B8860B]/10 text-[#F1EBDD]":"border-white/[0.07] bg-black/15 text-[#A9A398]")}><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{o.label}</JapaneseReading></button>)}</div>{practiceSubmitted&&<p className="mt-3 text-[10px] leading-5 text-[#A9A398]">{selected===q.answer?"Benar. ":"Belum tepat. "}<JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{q.explanation}</JapaneseReading></p>}</article>})}</div><div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-xs text-[#A9A398]">{practiceSubmitted?"Hasil: "+practiceScore+" dari "+practice.length+" benar.":Object.keys(practiceAnswers).length+" dari "+practice.length+" dijawab."}</p>{practiceSubmitted?<button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button>:<button type="button" onClick={()=>setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length!==practice.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa praktik</button>}</div></section>
+-<section className="space-y-4"><div><p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">KUIS</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">10 pertanyaan pemahaman</h2></div><div className="space-y-3">{quiz.map((q,i)=>{const selected=answers[i];return <article key={i} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-[9px] font-black text-[#B8860B]">SOAL {String(i+1).padStart(2,"0")}</p><h3 className="mt-2 text-sm font-semibold leading-6 text-[#EAE6DD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{q.prompt}</JapaneseReading></h3><div className="mt-3 grid gap-2 sm:grid-cols-3">{q.options.map(o=><button key={o.key} type="button" disabled={quizSubmitted} onClick={()=>setAnswers(a=>({...a,[i]:o.key}))} className={"rounded-lg border px-3 py-2.5 text-left text-xs "+(quizSubmitted&&o.key===q.answer?"border-emerald-500/50 bg-emerald-500/10 text-emerald-200":quizSubmitted&&selected===o.key?"border-red-400/50 bg-red-400/10 text-red-200":selected===o.key?"border-[#B8860B]/60 bg-[#B8860B]/10 text-[#F1EBDD]":"border-white/[0.07] bg-black/15 text-[#A9A398]")}><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{o.label}</JapaneseReading></button>)}</div>{quizSubmitted&&<p className="mt-3 text-[10px] leading-5 text-[#A9A398]">{selected===q.answer?"Benar. ":"Belum tepat. "}<JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{q.explanation}</JapaneseReading></p>}</article>})}</div><div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-xs text-[#A9A398]">{quizSubmitted?"Nilai: "+score+" dari "+quiz.length+" benar.":Object.keys(answers).length+" dari "+quiz.length+" dijawab."}</p>{quizSubmitted?<button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button>:<button type="button" onClick={()=>setQuizSubmitted(true)} disabled={Object.keys(answers).length!==quiz.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}</div></section>
+-<section className="rounded-2xl border border-[#B8860B]/25 bg-gradient-to-br from-[#2B2118] to-[#191817] p-5 md:p-6"><div className="flex items-center gap-2"><CheckCircle2 size={18} className="text-[#D9B66D]"/><p className="text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">CEK TARGET KOMUNIKASI</p></div><h2 className="mt-2 text-lg font-black text-[#F1EBDD]">Nilai kemampuanmu</h2><p className="mt-2 text-xs leading-6 text-[#B6B0A5]">Pilih penilaian untuk setiap target. </p><div className="mt-4 space-y-3">{canDos.map((x,i)=><div key={x.id} className="rounded-xl border border-white/[0.07] bg-black/15 p-3"><p className="text-xs font-semibold leading-5 text-[#EAE6DD]"><span className="mr-2 text-[#D9B66D]">0{i+1}</span>{x.text}</p><div className="mt-3 flex flex-wrap gap-2">{ratingOptions.map(o=><button key={o.value} type="button" aria-pressed={ratings[x.id]===o.value} onClick={()=>{const next={...ratings,[x.id]:o.value};setRatings(next);saveIrodoriSelfEvaluation("starter-10",next);}} className={"rounded-lg border px-3 py-2 text-[10px] font-semibold "+(ratings[x.id]===o.value?"border-[#D6AD4F]/60 bg-[#B8860B]/15 text-[#F0D99F]":"border-white/[0.08] bg-[#24221F] text-[#A3A099]")}><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{o.label}</JapaneseReading></button>)}</div></div>)}</div><div className="mt-5 flex flex-wrap items-center justify-between gap-3">{completed?<span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span>:<button type="button" onClick={()=>completeIrodoriLesson("starter-10")} disabled={!quizSubmitted||!practiceCorrect||!rated} className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}<Link href="/irodori/starter" className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5]">Daftar pelajaran <ArrowLeft size={15} className="rotate-180"/></Link></div>{(!quizSubmitted||!practiceCorrect||!rated)&&<p className="mt-2 text-[10px] leading-5 text-[#817A73]">Selesaikan kuis, jawab benar semua lima soal praktik, lalu isi kelima penilaian target komunikasi.</p>}</section>
++<section className="space-y-4"><div><p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">LATIHAN PRAKTIK</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Cek pemahaman dari dialog</h2></div><div className="space-y-3">{practice.map((q,i)=>{const selected=practiceAnswers[i];return <article key={i} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-[9px] font-black text-[#B8860B]">LATIHAN {String(i+1).padStart(2,"0")}</p><h3 className="mt-2 text-sm font-semibold leading-6 text-[#EAE6DD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{q.prompt}</JapaneseReading></h3><div className="mt-3 grid gap-2 sm:grid-cols-3">{q.options.map(o=><button key={o.key} type="button" disabled={practiceSubmitted} onClick={()=>setPracticeAnswers(a=>({...a,[i]:o.key}))} className={"rounded-lg border px-3 py-2.5 text-left text-xs "+(practiceSubmitted&&o.key===q.answer?"border-emerald-500/50 bg-emerald-500/10 text-emerald-200":practiceSubmitted&&selected===o.key?"border-red-400/50 bg-red-400/10 text-red-200":selected===o.key?"border-[#B8860B]/60 bg-[#B8860B]/10 text-[#F1EBDD]":"border-white/[0.07] bg-black/15 text-[#A9A398]")}><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{o.label}</JapaneseReading></button>)}</div>{practiceSubmitted&&<p className="mt-3 text-[10px] leading-5 text-[#A9A398]">{selected===q.answer?"Benar. ":"Belum tepat. "}<JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{q.explanation}</JapaneseReading></p>}</article>})}</div><div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-xs text-[#A9A398]">{practiceSubmitted?"Hasil: "+practiceScore+" dari "+practice.length+" benar.":Object.keys(practiceAnswers).length+" dari "+practice.length+" dijawab."}</p>{practiceSubmitted?<button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button>:<button type="button" onClick={()=>setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length!==practice.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa praktik</button>}</div></section>
++<section className="space-y-4"><div><p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">KUIS</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">10 pertanyaan pemahaman</h2></div><div className="space-y-3">{quiz.map((q,i)=>{const selected=answers[i];return <article key={i} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-[9px] font-black text-[#B8860B]">SOAL {String(i+1).padStart(2,"0")}</p><h3 className="mt-2 text-sm font-semibold leading-6 text-[#EAE6DD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{q.prompt}</JapaneseReading></h3><div className="mt-3 grid gap-2 sm:grid-cols-3">{q.options.map(o=><button key={o.key} type="button" disabled={quizSubmitted} onClick={()=>setAnswers(a=>({...a,[i]:o.key}))} className={"rounded-lg border px-3 py-2.5 text-left text-xs "+(quizSubmitted&&o.key===q.answer?"border-emerald-500/50 bg-emerald-500/10 text-emerald-200":quizSubmitted&&selected===o.key?"border-red-400/50 bg-red-400/10 text-red-200":selected===o.key?"border-[#B8860B]/60 bg-[#B8860B]/10 text-[#F1EBDD]":"border-white/[0.07] bg-black/15 text-[#A9A398]")}><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{o.label}</JapaneseReading></button>)}</div>{quizSubmitted&&<p className="mt-3 text-[10px] leading-5 text-[#A9A398]">{selected===q.answer?"Benar. ":"Belum tepat. "}<JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{q.explanation}</JapaneseReading></p>}</article>})}</div><div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-xs text-[#A9A398]">{quizSubmitted?"Nilai: "+score+" dari "+quiz.length+" benar.":Object.keys(answers).length+" dari "+quiz.length+" dijawab."}</p>{quizSubmitted?<button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button>:<button type="button" onClick={()=>setQuizSubmitted(true)} disabled={Object.keys(answers).length!==quiz.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}</div></section>
++<section className="rounded-2xl border border-[#B8860B]/25 bg-gradient-to-br from-[#2B2118] to-[#191817] p-5 md:p-6"><div className="flex items-center gap-2"><CheckCircle2 size={18} className="text-[#D9B66D]"/><p className="text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">CEK TARGET KOMUNIKASI</p></div><h2 className="mt-2 text-lg font-black text-[#F1EBDD]">Nilai kemampuanmu</h2><p className="mt-2 text-xs leading-6 text-[#B6B0A5]">Pilih penilaian untuk setiap target. </p><div className="mt-4 space-y-3">{canDos.map((x,i)=><div key={x.id} className="rounded-xl border border-white/[0.07] bg-black/15 p-3"><p className="text-xs font-semibold leading-5 text-[#EAE6DD]"><span className="mr-2 text-[#D9B66D]">0{i+1}</span>{x.text}</p><div className="mt-3 flex flex-wrap gap-2">{ratingOptions.map(o=><button key={o.value} type="button" aria-pressed={ratings[x.id]===o.value} onClick={()=>{const next={...ratings,[x.id]:o.value};setRatings(next);saveIrodoriSelfEvaluation("starter-10",next);}} className={"rounded-lg border px-3 py-2 text-[10px] font-semibold "+(ratings[x.id]===o.value?"border-[#D6AD4F]/60 bg-[#B8860B]/15 text-[#F0D99F]":"border-white/[0.08] bg-[#24221F] text-[#A3A099]")}><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{o.label}</JapaneseReading></button>)}</div></div>)}</div><div className="mt-5 flex flex-wrap items-center justify-between gap-3">{completed?<span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span>:<button type="button" onClick={()=>completeIrodoriLesson("starter-10")} disabled={!quizSubmitted||!practiceCorrect||!rated} className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}<Link href="/irodori/starter" className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5]">Daftar pelajaran <ArrowLeft size={15} className="rotate-180"/></Link></div>{(!quizSubmitted||!practiceCorrect||!rated)&&<p className="mt-2 text-[10px] leading-5 text-[#817A73]">Selesaikan kuis, jawab benar semua lima soal praktik, lalu isi kelima penilaian target komunikasi.</p>}</section>
+ <p className="text-center text-[10px] leading-5 text-[#746F65]">Dialog, memo, daftar perlengkapan, dan latihan disusun orisinal oleh Fude. Nama tokoh dan situasi kerja bersifat fiktif.</p>
+ </main>;
+ 
+diff --git a/components/irodori/IrodoriStarterLesson11Client.tsx b/components/irodori/IrodoriStarterLesson11Client.tsx
+index 9223fdae..fc996499 100644
+--- a/components/irodori/IrodoriStarterLesson11Client.tsx
++++ b/components/irodori/IrodoriStarterLesson11Client.tsx
+@@ -270,7 +270,7 @@ export default function IrodoriPemulaLessonElevenClient({ data }: { data: Irodor
+                 <RefreshCw size={12} /> Ulangi
+               </button>
+             ) : (
+-              <button type="button" onClick={() => setProfileSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-[10px] font-bold text-white">
++              <button type="button" onClick={() => setProfileSubmitted(true)} className="fude-btn px-4 py-2 text-[10px] font-bold">
+                 Periksa profil
+               </button>
+             )}
+@@ -405,7 +405,7 @@ export default function IrodoriPemulaLessonElevenClient({ data }: { data: Irodor
+               type="button"
+               onClick={() => setPracticeSubmitted(true)}
+               disabled={Object.keys(practiceAnswers).length !== practiceTasks.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa praktik
+             </button>
+@@ -476,7 +476,7 @@ export default function IrodoriPemulaLessonElevenClient({ data }: { data: Irodor
+               type="button"
+               onClick={() => setQuizSubmitted(true)}
+               disabled={Object.keys(answers).length !== quizQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -533,7 +533,7 @@ export default function IrodoriPemulaLessonElevenClient({ data }: { data: Irodor
+               type="button"
+               onClick={() => completeIrodoriLesson("starter-11")}
+               disabled={!quizSubmitted || !practiceIsCorrect || !profileIsCorrect || !canDosRated}
+-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
+             >
+               <CheckCircle2 size={15} /> Tandai pelajaran selesai
+             </button>
+diff --git a/components/irodori/IrodoriStarterLesson12Client.tsx b/components/irodori/IrodoriStarterLesson12Client.tsx
+index aa528ebe..138a9868 100644
+--- a/components/irodori/IrodoriStarterLesson12Client.tsx
++++ b/components/irodori/IrodoriStarterLesson12Client.tsx
+@@ -166,7 +166,7 @@ export default function IrodoriPemulaLessonTwelveClient({ data }: { data: Irodor
+             {noticeSubmitted ? (
+               <button type="button" onClick={() => { setNoticeChoice("book"); setNoticeSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button>
+             ) : (
+-              <button type="button" onClick={() => setNoticeSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-[10px] font-bold text-white">Periksa pengumuman</button>
++              <button type="button" onClick={() => setNoticeSubmitted(true)} className="fude-btn px-4 py-2 text-[10px] font-bold">Periksa pengumuman</button>
+             )}
+           </div>
+         </article>
+@@ -293,7 +293,7 @@ export default function IrodoriPemulaLessonTwelveClient({ data }: { data: Irodor
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{practiceSubmitted ? "Hasil praktik: " + practiceScore + " dari " + practiceTasks.length + " benar." : Object.keys(practiceAnswers).length + " dari " + practiceTasks.length + " pertanyaan dijawab."}</p>
+-          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa praktik</button>}
++          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa praktik</button>}
+         </div>
+       </section>
+ 
+@@ -326,7 +326,7 @@ export default function IrodoriPemulaLessonTwelveClient({ data }: { data: Irodor
+           </div>
+           <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/[0.07] pt-3">
+             <p className="text-[10px] text-[#A9A398]">{replySubmitted ? "Balasan sudah dipilih. Kedua pilihan merupakan respons yang wajar: menerima atau menolak dengan halus." : "Kedua pilihan dapat digunakan sesuai ketersediaan waktumu."}</p>
+-            {replySubmitted ? <button type="button" onClick={() => setReplySubmitted(false)} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" onClick={() => setReplySubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-[10px] font-bold text-white">Kirim balasan</button>}
++            {replySubmitted ? <button type="button" onClick={() => setReplySubmitted(false)} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" onClick={() => setReplySubmitted(true)} className="fude-btn px-4 py-2 text-[10px] font-bold">Kirim balasan</button>}
+           </div>
+         </div>
+       </section>
+@@ -353,7 +353,7 @@ export default function IrodoriPemulaLessonTwelveClient({ data }: { data: Irodor
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{quizSubmitted ? "Nilai latihan: " + score + " dari " + quizQuestions.length + " benar." : Object.keys(answers).length + " dari " + quizQuestions.length + " pertanyaan dijawab."}</p>
+-          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}
++          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}
+         </div>
+       </section>
+ 
+@@ -365,7 +365,7 @@ export default function IrodoriPemulaLessonTwelveClient({ data }: { data: Irodor
+           {canDos.map((item,index)=><div key={item.id} className="rounded-xl border border-white/[0.07] bg-black/15 p-3"><p className="text-xs font-semibold leading-5 text-[#EAE6DD]"><span className="mr-2 text-[#D9B66D]">0{index+1}</span>{item.text}</p><div className="mt-3 flex flex-wrap gap-2">{ratingOptions.map((option)=><button key={option.value} type="button" aria-pressed={ratings[item.id]===option.value} onClick={()=>{const next={...ratings,[item.id]:option.value};setRatings(next);saveIrodoriSelfEvaluation("starter-12",next);}} className={"rounded-lg border px-3 py-2 text-[10px] font-semibold transition-colors "+(ratings[item.id]===option.value?"border-[#D6AD4F]/60 bg-[#B8860B]/15 text-[#F0D99F]":"border-white/[0.08] bg-[#24221F] text-[#A3A099]")}><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{option.label}</JapaneseReading></button>)}</div></div>)}
+         </div>
+         <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+-          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={()=>completeIrodoriLesson("starter-12")} disabled={!quizSubmitted||!practiceIsCorrect||!noticeIsCorrect||!replySubmitted||!canDosRated} className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
++          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={()=>completeIrodoriLesson("starter-12")} disabled={!quizSubmitted||!practiceIsCorrect||!noticeIsCorrect||!replySubmitted||!canDosRated} className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
+           <Link href="/irodori/starter" className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]">Daftar pelajaran <ArrowLeft size={15} className="rotate-180"/></Link>
+         </div>
+         {(!quizSubmitted||!practiceIsCorrect||!noticeIsCorrect||!replySubmitted||!canDosRated)&&<p className="mt-2 text-[10px] leading-5 text-[#817A73]">Selesaikan kuis, jawab benar seluruh enam soal praktik, periksa satu pengumuman dengan tepat, kirim balasan undangan, lalu isi keempat penilaian target komunikasi.</p>}
+diff --git a/components/irodori/IrodoriStarterLesson13Client.tsx b/components/irodori/IrodoriStarterLesson13Client.tsx
+index c580d8a0..95e9c868 100644
+--- a/components/irodori/IrodoriStarterLesson13Client.tsx
++++ b/components/irodori/IrodoriStarterLesson13Client.tsx
+@@ -266,7 +266,7 @@ export default function IrodoriPemulaLessonThirteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{destinationSubmitted ? destinationIsCorrect ? "Benar. Bus nomor 23 menuju akuarium." : "Belum tepat. Perhatikan kembali informasi halte." : "Pilih satu nomor bus."}</p>
+-          {destinationSubmitted ? <button type="button" onClick={() => { setDestinationChoice(""); setDestinationSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!destinationChoice} onClick={() => setDestinationSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa</button>}
++          {destinationSubmitted ? <button type="button" onClick={() => { setDestinationChoice(""); setDestinationSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!destinationChoice} onClick={() => setDestinationSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa</button>}
+         </div>
+       </section>
+ 
+@@ -292,7 +292,7 @@ export default function IrodoriPemulaLessonThirteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{stationSubmitted ? stationIsCorrect ? "Benar. ここは digunakan untuk memastikan tempat saat ini." : "Belum tepat. Bedakan lokasi saat ini dengan pemberhentian berikutnya." : "Pilih ungkapan yang tepat."}</p>
+-          {stationSubmitted ? <button type="button" onClick={() => { setStationChoice(""); setStationSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!stationChoice} onClick={() => setStationSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa</button>}
++          {stationSubmitted ? <button type="button" onClick={() => { setStationChoice(""); setStationSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!stationChoice} onClick={() => setStationSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa</button>}
+         </div>
+       </section>
+ 
+@@ -322,7 +322,7 @@ export default function IrodoriPemulaLessonThirteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{routeSubmitted ? routeIsCorrect ? "Benar. Naik bus 7, turun di depan Stasiun Chuo, lalu berjalan kaki." : "Belum tepat. Cocokkan nomor bus dan tempat turun dengan petunjuk." : "Pilih satu rute."}</p>
+-          {routeSubmitted ? <button type="button" onClick={() => { setRouteChoice(""); setRouteSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!routeChoice} onClick={() => setRouteSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa rute</button>}
++          {routeSubmitted ? <button type="button" onClick={() => { setRouteChoice(""); setRouteSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!routeChoice} onClick={() => setRouteSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa rute</button>}
+         </div>
+       </section>
+ 
+@@ -352,7 +352,7 @@ export default function IrodoriPemulaLessonThirteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{signSubmitted ? signIsCorrect ? "Benar. 東口 berarti pintu keluar timur." : "Belum tepat. Ingat, 東 berarti timur." : "Pilih papan petunjuk."}</p>
+-          {signSubmitted ? <button type="button" onClick={() => { setSignChoice(""); setSignSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!signChoice} onClick={() => setSignSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa tanda</button>}
++          {signSubmitted ? <button type="button" onClick={() => { setSignChoice(""); setSignSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!signChoice} onClick={() => setSignSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa tanda</button>}
+         </div>
+       </section>
+ 
+@@ -378,7 +378,7 @@ export default function IrodoriPemulaLessonThirteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{practiceSubmitted ? "Hasil praktik: " + practiceScore + " dari " + practiceTasks.length + " benar." : Object.keys(practiceAnswers).length + " dari " + practiceTasks.length + " pertanyaan dijawab."}</p>
+-          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa praktik</button>}
++          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa praktik</button>}
+         </div>
+       </section>
+ 
+@@ -404,7 +404,7 @@ export default function IrodoriPemulaLessonThirteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{quizSubmitted ? "Nilai latihan: " + score + " dari " + quizQuestions.length + " benar." : Object.keys(answers).length + " dari " + quizQuestions.length + " pertanyaan dijawab."}</p>
+-          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}
++          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}
+         </div>
+       </section>
+ 
+@@ -425,7 +425,7 @@ export default function IrodoriPemulaLessonThirteenClient({ data }: { data: Irod
+           ))}
+         </div>
+         <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+-          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-13")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
++          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-13")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
+           <Link href="/irodori/starter" className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]">Daftar pelajaran <ArrowLeft size={15} className="rotate-180"/></Link>
+         </div>
+         {(!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated) && <p className="mt-2 text-[10px] leading-5 text-[#817A73]">Selesaikan kuis, jawab benar seluruh enam soal praktik, selesaikan keempat simulasi dengan tepat, lalu isi kelima penilaian target komunikasi.</p>}
+diff --git a/components/irodori/IrodoriStarterLesson14Client.tsx b/components/irodori/IrodoriStarterLesson14Client.tsx
+index 926b6fa1..c9b87d29 100644
+--- a/components/irodori/IrodoriStarterLesson14Client.tsx
++++ b/components/irodori/IrodoriStarterLesson14Client.tsx
+@@ -254,7 +254,7 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{facilitySubmitted ? facilityIsCorrect ? "Benar. Gunakan pola この近くに～はありますか untuk menanyakan keberadaan fasilitas." : "Belum tepat. Pilih pertanyaan tentang keberadaan fasilitas." : "Pilih satu pertanyaan."}</p>
+-          {facilitySubmitted ? <button type="button" onClick={() => { setFacilityChoice(""); setFacilitySubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!facilityChoice} onClick={() => setFacilitySubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa</button>}
++          {facilitySubmitted ? <button type="button" onClick={() => { setFacilityChoice(""); setFacilitySubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!facilityChoice} onClick={() => setFacilitySubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa</button>}
+         </div>
+       </section>
+ 
+@@ -278,7 +278,7 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{locationSubmitted ? locationIsCorrect ? "Benar. Nの中にいます berarti berada di dalam N." : "Belum tepat. Cocokkan kalimat dengan posisi yang ditunjukkan." : "Pilih kalimat yang sesuai."}</p>
+-          {locationSubmitted ? <button type="button" onClick={() => { setLocationChoice(""); setLocationSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!locationChoice} onClick={() => setLocationSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa lokasi</button>}
++          {locationSubmitted ? <button type="button" onClick={() => { setLocationChoice(""); setLocationSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!locationChoice} onClick={() => setLocationSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa lokasi</button>}
+         </div>
+       </section>
+ 
+@@ -302,7 +302,7 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{impressionSubmitted ? impressionIsCorrect ? "Benar. 静かな公園 memakai KS-な + な sebelum kata benda." : "Belum tepat. Pilih komentar yang menggambarkan taman yang tenang." : "Pilih satu komentar."}</p>
+-          {impressionSubmitted ? <button type="button" onClick={() => { setImpressionChoice(""); setImpressionSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!impressionChoice} onClick={() => setImpressionSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa komentar</button>}
++          {impressionSubmitted ? <button type="button" onClick={() => { setImpressionChoice(""); setImpressionSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!impressionChoice} onClick={() => setImpressionSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa komentar</button>}
+         </div>
+       </section>
+ 
+@@ -326,7 +326,7 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{signSubmitted ? signIsCorrect ? "Benar. Aoba Market masih buka sampai pukul 21.00 dan tidak libur pada hari Senin." : "Belum tepat. Perhatikan jam tutup serta hari libur setiap tempat." : "Pilih tempat yang masih buka."}</p>
+-          {signSubmitted ? <button type="button" onClick={() => { setSignChoice(""); setSignSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!signChoice} onClick={() => setSignSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jam buka</button>}
++          {signSubmitted ? <button type="button" onClick={() => { setSignChoice(""); setSignSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!signChoice} onClick={() => setSignSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jam buka</button>}
+         </div>
+       </section>
+ 
+@@ -352,7 +352,7 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{practiceSubmitted ? "Hasil praktik: " + practiceScore + " dari " + practiceTasks.length + " benar." : Object.keys(practiceAnswers).length + " dari " + practiceTasks.length + " pertanyaan dijawab."}</p>
+-          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa praktik</button>}
++          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa praktik</button>}
+         </div>
+       </section>
+ 
+@@ -378,7 +378,7 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{quizSubmitted ? "Nilai latihan: " + score + " dari " + quizQuestions.length + " benar." : Object.keys(answers).length + " dari " + quizQuestions.length + " pertanyaan dijawab."}</p>
+-          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}
++          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}
+         </div>
+       </section>
+ 
+@@ -399,7 +399,7 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
+           ))}
+         </div>
+         <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+-          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-14")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
++          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-14")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
+           <Link href="/irodori/starter" className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]">Daftar pelajaran <ArrowLeft size={15} className="rotate-180"/></Link>
+         </div>
+         {(!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated) && <p className="mt-2 text-[10px] leading-5 text-[#817A73]">Selesaikan kuis, jawab benar seluruh enam soal praktik, selesaikan keempat simulasi dengan tepat, lalu isi keempat penilaian target komunikasi.</p>}
+diff --git a/components/irodori/IrodoriStarterLesson15Client.tsx b/components/irodori/IrodoriStarterLesson15Client.tsx
+index 124fe3b9..90cf3144 100644
+--- a/components/irodori/IrodoriStarterLesson15Client.tsx
++++ b/components/irodori/IrodoriStarterLesson15Client.tsx
+@@ -298,7 +298,7 @@ export default function IrodoriPemulaLessonFifteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{storeSubmitted ? storeIsCorrect ? "Benar. Baterai tersedia di Sakura Konbini." : "Belum tepat. Periksa barang yang tersedia di setiap toko." : "Pilih salah satu toko."}</p>
+-          {storeSubmitted ? <button type="button" onClick={() => { setStoreChoice(""); setStoreSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!storeChoice} onClick={() => setStoreSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa toko</button>}
++          {storeSubmitted ? <button type="button" onClick={() => { setStoreChoice(""); setStoreSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!storeChoice} onClick={() => setStoreSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa toko</button>}
+         </div>
+       </section>
+ 
+@@ -324,7 +324,7 @@ export default function IrodoriPemulaLessonFifteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{floorSubmitted ? floorIsCorrect ? "Benar. Buku catatan ada di lantai tiga." : "Belum tepat. Cari 文房具 di panduan lantai." : "Pilih lantai."}</p>
+-          {floorSubmitted ? <button type="button" onClick={() => { setFloorChoice(""); setFloorSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!floorChoice} onClick={() => setFloorSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa lantai</button>}
++          {floorSubmitted ? <button type="button" onClick={() => { setFloorChoice(""); setFloorSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!floorChoice} onClick={() => setFloorSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa lantai</button>}
+         </div>
+       </section>
+ 
+@@ -348,7 +348,7 @@ export default function IrodoriPemulaLessonFifteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{staffSubmitted ? staffIsCorrect ? "Benar. 何階ですか menanyakan lantai." : "Belum tepat. 何階 menanyakan lantai, bukan waktu atau jumlah orang." : "Pilih pertanyaan kepada staf."}</p>
+-          {staffSubmitted ? <button type="button" onClick={() => { setStaffChoice(""); setStaffSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!staffChoice} onClick={() => setStaffSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa pertanyaan</button>}
++          {staffSubmitted ? <button type="button" onClick={() => { setStaffChoice(""); setStaffSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!staffChoice} onClick={() => setStaffSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa pertanyaan</button>}
+         </div>
+       </section>
+ 
+@@ -373,7 +373,7 @@ export default function IrodoriPemulaLessonFifteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{commentSubmitted ? commentIsCorrect ? "Benar. かっこいい menyatakan kesan keren." : "Belum tepat. Pilih komentar yang sesuai dengan desain produk." : "Pilih satu komentar."}</p>
+-          {commentSubmitted ? <button type="button" onClick={() => { setCommentChoice(""); setCommentSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!commentChoice} onClick={() => setCommentSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa komentar</button>}
++          {commentSubmitted ? <button type="button" onClick={() => { setCommentChoice(""); setCommentSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!commentChoice} onClick={() => setCommentSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa komentar</button>}
+         </div>
+       </section>
+ 
+@@ -398,7 +398,7 @@ export default function IrodoriPemulaLessonFifteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{signSubmitted ? signIsCorrect ? "Benar. 引く berarti tarik. 押す berarti dorong." : "Belum tepat. Bedakan 押す (dorong) dan 引く (tarik)." : "Pilih tanda yang tepat."}</p>
+-          {signSubmitted ? <button type="button" onClick={() => { setSignChoice(""); setSignSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!signChoice} onClick={() => setSignSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa tanda</button>}
++          {signSubmitted ? <button type="button" onClick={() => { setSignChoice(""); setSignSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!signChoice} onClick={() => setSignSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa tanda</button>}
+         </div>
+       </section>
+ 
+@@ -424,7 +424,7 @@ export default function IrodoriPemulaLessonFifteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{practiceSubmitted ? "Hasil praktik: " + practiceScore + " dari " + practiceTasks.length + " benar." : Object.keys(practiceAnswers).length + " dari " + practiceTasks.length + " pertanyaan dijawab."}</p>
+-          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa praktik</button>}
++          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa praktik</button>}
+         </div>
+       </section>
+ 
+@@ -450,7 +450,7 @@ export default function IrodoriPemulaLessonFifteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{quizSubmitted ? "Nilai latihan: " + score + " dari " + quizQuestions.length + " benar." : Object.keys(answers).length + " dari " + quizQuestions.length + " pertanyaan dijawab."}</p>
+-          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}
++          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}
+         </div>
+       </section>
+ 
+@@ -471,7 +471,7 @@ export default function IrodoriPemulaLessonFifteenClient({ data }: { data: Irodo
+           ))}
+         </div>
+         <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+-          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-15")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
++          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-15")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
+           <Link href="/irodori/starter" className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]">Daftar pelajaran <ArrowLeft size={15} className="rotate-180"/></Link>
+         </div>
+         {(!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated) && <p className="mt-2 text-[10px] leading-5 text-[#817A73]">Selesaikan kuis, jawab benar seluruh enam soal praktik, selesaikan kelima simulasi dengan tepat, lalu isi kelima penilaian target komunikasi.</p>}
+diff --git a/components/irodori/IrodoriStarterLesson16Client.tsx b/components/irodori/IrodoriStarterLesson16Client.tsx
+index 1b174406..b417bdc9 100644
+--- a/components/irodori/IrodoriStarterLesson16Client.tsx
++++ b/components/irodori/IrodoriStarterLesson16Client.tsx
+@@ -303,7 +303,7 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{priceSubmitted ? priceIsCorrect ? "Benar. これ menunjuk benda yang dekat dengan pembicara." : "Belum tepat. Pilih kata tunjuk untuk benda yang sedang kamu pegang." : "Pilih ungkapan yang tepat."}</p>
+-          {priceSubmitted ? <button type="button" onClick={() => { setPriceChoice(""); setPriceSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!priceChoice} onClick={() => setPriceSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa</button>}
++          {priceSubmitted ? <button type="button" onClick={() => { setPriceChoice(""); setPriceSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!priceChoice} onClick={() => setPriceSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa</button>}
+         </div>
+       </section>
+ 
+@@ -326,7 +326,7 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{quantitySubmitted ? quantityIsCorrect ? "Benar. 2個ずつ berarti dua untuk setiap jenis." : "Belum tepat. Perhatikan arti ずつ." : "Pilih cara memesan."}</p>
+-          {quantitySubmitted ? <button type="button" onClick={() => { setQuantityChoice(""); setQuantitySubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!quantityChoice} onClick={() => setQuantitySubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa pesanan</button>}
++          {quantitySubmitted ? <button type="button" onClick={() => { setQuantityChoice(""); setQuantitySubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!quantityChoice} onClick={() => setQuantitySubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa pesanan</button>}
+         </div>
+       </section>
+ 
+@@ -350,7 +350,7 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{checkoutSubmitted ? checkoutIsCorrect ? "Benar. だいじょうぶです dapat menolak tawaran dengan sopan." : "Belum tepat. Pilih ungkapan untuk menyampaikan bahwa kantong tidak diperlukan." : "Pilih jawaban kepada kasir."}</p>
+-          {checkoutSubmitted ? <button type="button" onClick={() => { setCheckoutChoice(""); setCheckoutSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!checkoutChoice} onClick={() => setCheckoutSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}
++          {checkoutSubmitted ? <button type="button" onClick={() => { setCheckoutChoice(""); setCheckoutSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!checkoutChoice} onClick={() => setCheckoutSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}
+         </div>
+       </section>
+ 
+@@ -372,7 +372,7 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{discountSubmitted ? discountIsCorrect ? "Benar. Diskon 20% dari 500 yen adalah 100 yen; harga akhirnya 400 yen." : "Belum tepat. Hitung 20% dari harga awal, lalu kurangi." : "Pilih harga setelah diskon."}</p>
+-          {discountSubmitted ? <button type="button" onClick={() => { setDiscountChoice(""); setDiscountSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!discountChoice} onClick={() => setDiscountSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa harga</button>}
++          {discountSubmitted ? <button type="button" onClick={() => { setDiscountChoice(""); setDiscountSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!discountChoice} onClick={() => setDiscountSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa harga</button>}
+         </div>
+       </section>
+ 
+@@ -397,7 +397,7 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{demonstrativeSubmitted ? demonstrativeIsCorrect ? "Benar. その dan そのN menunjuk benda yang dekat dengan lawan bicara." : "Belum tepat. Pilih kata tunjuk untuk benda yang dekat dengan lawan bicara." : "Pilih kata tunjuk."}</p>
+-          {demonstrativeSubmitted ? <button type="button" onClick={() => { setDemonstrativeChoice(""); setDemonstrativeSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!demonstrativeChoice} onClick={() => setDemonstrativeSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa kalimat</button>}
++          {demonstrativeSubmitted ? <button type="button" onClick={() => { setDemonstrativeChoice(""); setDemonstrativeSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!demonstrativeChoice} onClick={() => setDemonstrativeSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa kalimat</button>}
+         </div>
+       </section>
+ 
+@@ -423,7 +423,7 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{practiceSubmitted ? "Hasil praktik: " + practiceScore + " dari " + practiceTasks.length + " benar." : Object.keys(practiceAnswers).length + " dari " + practiceTasks.length + " pertanyaan dijawab."}</p>
+-          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa praktik</button>}
++          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa praktik</button>}
+         </div>
+       </section>
+ 
+@@ -449,7 +449,7 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{quizSubmitted ? "Nilai latihan: " + score + " dari " + quizQuestions.length + " benar." : Object.keys(answers).length + " dari " + quizQuestions.length + " pertanyaan dijawab."}</p>
+-          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}
++          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}
+         </div>
+       </section>
+ 
+@@ -470,7 +470,7 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
+           ))}
+         </div>
+         <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+-          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-16")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
++          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-16")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
+           <Link href="/irodori/starter" className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]">Daftar pelajaran <ArrowLeft size={15} className="rotate-180"/></Link>
+         </div>
+         {(!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated) && <p className="mt-2 text-[10px] leading-5 text-[#817A73]">Selesaikan kuis, jawab benar seluruh enam soal praktik, selesaikan kelima simulasi dengan tepat, lalu isi kelima penilaian target komunikasi.</p>}
+diff --git a/components/irodori/IrodoriStarterLesson17Client.tsx b/components/irodori/IrodoriStarterLesson17Client.tsx
+index 30ae3ed2..f3486959 100644
+--- a/components/irodori/IrodoriStarterLesson17Client.tsx
++++ b/components/irodori/IrodoriStarterLesson17Client.tsx
+@@ -343,7 +343,7 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{activitySubmitted ? activityIsCorrect ? "Benar. Jawaban memakai bentuk lampau 見ました." : "Belum tepat. Pilih jawaban yang cocok dengan petunjuk dan gunakan bentuk lampau." : "Pilih jawaban yang sesuai."}</p>
+-          {activitySubmitted ? <button type="button" onClick={() => { setActivityChoice(""); setActivitySubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!activityChoice} onClick={() => setActivitySubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}
++          {activitySubmitted ? <button type="button" onClick={() => { setActivityChoice(""); setActivitySubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!activityChoice} onClick={() => setActivitySubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}
+         </div>
+       </section>
+ 
+@@ -366,7 +366,7 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{impressionSubmitted ? impressionIsCorrect ? "Benar. 楽しい berubah menjadi 楽しかったです." : "Belum tepat. Pilih kesan yang sesuai dengan petunjuk." : "Pilih satu jawaban."}</p>
+-          {impressionSubmitted ? <button type="button" onClick={() => { setImpressionChoice(""); setImpressionSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!impressionChoice} onClick={() => setImpressionSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa kesan</button>}
++          {impressionSubmitted ? <button type="button" onClick={() => { setImpressionChoice(""); setImpressionSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!impressionChoice} onClick={() => setImpressionSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa kesan</button>}
+         </div>
+       </section>
+ 
+@@ -394,7 +394,7 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{postSubmitted ? postIsCorrect ? "Benar. Unggahan menyebut 水族館 dan foto mendukung petunjuk tersebut." : "Belum tepat. Perhatikan kata 水族館 dan gambar hewan laut." : "Pilih tempat yang dikunjungi."}</p>
+-          {postSubmitted ? <button type="button" onClick={() => { setPostChoice(""); setPostSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!postChoice} onClick={() => setPostSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa unggahan</button>}
++          {postSubmitted ? <button type="button" onClick={() => { setPostChoice(""); setPostSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!postChoice} onClick={() => setPostSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa unggahan</button>}
+         </div>
+       </section>
+ 
+@@ -425,7 +425,7 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{feeSubmitted ? feeIsCorrect ? "Benar. 800 + 500 + 300 = 1.600 yen." : "Belum tepat. Jumlahkan ketiga harga berdasarkan kategori." : "Pilih jumlah yang benar."}</p>
+-          {feeSubmitted ? <button type="button" onClick={() => { setFeeChoice(""); setFeeSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!feeChoice} onClick={() => setFeeSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa total</button>}
++          {feeSubmitted ? <button type="button" onClick={() => { setFeeChoice(""); setFeeSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!feeChoice} onClick={() => setFeeSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa total</button>}
+         </div>
+       </section>
+ 
+@@ -452,7 +452,7 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{messageSubmitted ? messageIsCorrect ? "Benar. Pesan berisi terima kasih dan kesan setelah kegiatan bersama." : "Belum tepat. Pilih pesan yang menyampaikan terima kasih dan kesan." : "Pilih balasan yang tepat."}</p>
+-          {messageSubmitted ? <button type="button" onClick={() => { setMessageChoice(""); setMessageSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!messageChoice} onClick={() => setMessageSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa pesan</button>}
++          {messageSubmitted ? <button type="button" onClick={() => { setMessageChoice(""); setMessageSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!messageChoice} onClick={() => setMessageSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa pesan</button>}
+         </div>
+       </section>
+ 
+@@ -478,7 +478,7 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{practiceSubmitted ? "Hasil praktik: " + practiceScore + " dari " + practiceTasks.length + " benar." : Object.keys(practiceAnswers).length + " dari " + practiceTasks.length + " pertanyaan dijawab."}</p>
+-          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa praktik</button>}
++          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa praktik</button>}
+         </div>
+       </section>
+ 
+@@ -504,7 +504,7 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{quizSubmitted ? "Nilai latihan: " + score + " dari " + quizQuestions.length + " benar." : Object.keys(answers).length + " dari " + quizQuestions.length + " pertanyaan dijawab."}</p>
+-          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}
++          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}
+         </div>
+       </section>
+ 
+@@ -525,7 +525,7 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
+           ))}
+         </div>
+         <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+-          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-17")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
++          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-17")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
+           <Link href="/irodori/starter" className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]">Daftar pelajaran <ArrowLeft size={15} className="rotate-180"/></Link>
+         </div>
+         {(!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated) && <p className="mt-2 text-[10px] leading-5 text-[#817A73]">Selesaikan kuis, jawab benar seluruh enam soal praktik, selesaikan kelima simulasi dengan tepat, lalu isi kelima penilaian target komunikasi.</p>}
+diff --git a/components/irodori/IrodoriStarterLesson18Client.tsx b/components/irodori/IrodoriStarterLesson18Client.tsx
+index cbe42c79..ae37870a 100644
+--- a/components/irodori/IrodoriStarterLesson18Client.tsx
++++ b/components/irodori/IrodoriStarterLesson18Client.tsx
+@@ -251,7 +251,7 @@ export default function IrodoriPemulaLessonEighteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{planSubmitted ? planIsCorrect ? "Benar. Jawaban menyampaikan keinginan dengan ～たいです." : "Belum tepat. Pilih kalimat yang sesuai dengan rencana Kenji." : "Pilih jawaban yang sesuai."}</p>
+-          {planSubmitted ? <button type="button" onClick={() => { setPlanChoice(""); setPlanSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!planChoice} onClick={() => setPlanSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}
++          {planSubmitted ? <button type="button" onClick={() => { setPlanChoice(""); setPlanSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!planChoice} onClick={() => setPlanSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}
+         </div>
+       </section>
+ 
+@@ -274,7 +274,7 @@ export default function IrodoriPemulaLessonEighteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{wishSubmitted ? wishIsCorrect ? "Benar. 入ります berubah menjadi 入りたいです." : "Belum tepat. Pilih bentuk yang menyatakan keinginan." : "Pilih satu jawaban."}</p>
+-          {wishSubmitted ? <button type="button" onClick={() => { setWishChoice(""); setWishSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!wishChoice} onClick={() => setWishSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa keinginan</button>}
++          {wishSubmitted ? <button type="button" onClick={() => { setWishChoice(""); setWishSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!wishChoice} onClick={() => setWishSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa keinginan</button>}
+         </div>
+       </section>
+ 
+@@ -297,7 +297,7 @@ export default function IrodoriPemulaLessonEighteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{sequenceSubmitted ? sequenceIsCorrect ? "Benar. それから menandai urutan waktu." : "Belum tepat. Pilih kata yang menunjukkan kejadian berikutnya." : "Pilih kata penghubung."}</p>
+-          {sequenceSubmitted ? <button type="button" onClick={() => { setSequenceChoice(""); setSequenceSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!sequenceChoice} onClick={() => setSequenceSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa penghubung</button>}
++          {sequenceSubmitted ? <button type="button" onClick={() => { setSequenceChoice(""); setSequenceSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!sequenceChoice} onClick={() => setSequenceSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa penghubung</button>}
+         </div>
+       </section>
+ 
+@@ -331,7 +331,7 @@ export default function IrodoriPemulaLessonEighteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{postSubmitted ? postIsCorrect ? "Benar. Unggahan memuat tempat, kegiatan, kesan, dan keinginan berikutnya." : "Belum tepat. Periksa kembali isi unggahan dari awal sampai akhir." : "Pilih informasi yang ditemukan."}</p>
+-          {postSubmitted ? <button type="button" onClick={() => { setPostChoice(""); setPostSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!postChoice} onClick={() => setPostSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa unggahan</button>}
++          {postSubmitted ? <button type="button" onClick={() => { setPostChoice(""); setPostSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!postChoice} onClick={() => setPostSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa unggahan</button>}
+         </div>
+       </section>
+ 
+@@ -355,7 +355,7 @@ export default function IrodoriPemulaLessonEighteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3">
+           <p role="status" aria-live="polite" className="text-[10px] text-[#A9A398]">{invitationSubmitted ? invitationIsCorrect ? "Benar. いいですね menerima ajakan, lalu いっしょに行きましょう menunjukkan persetujuan." : "Belum tepat. Pilih ungkapan yang menerima ajakan." : "Pilih tanggapan."}</p>
+-          {invitationSubmitted ? <button type="button" onClick={() => { setInvitationChoice(""); setInvitationSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!invitationChoice} onClick={() => setInvitationSubmitted(true)} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa tanggapan</button>}
++          {invitationSubmitted ? <button type="button" onClick={() => { setInvitationChoice(""); setInvitationSubmitted(false); }} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]"><RefreshCw size={12}/>Ulangi</button> : <button type="button" disabled={!invitationChoice} onClick={() => setInvitationSubmitted(true)} className="fude-btn px-4 py-2 text-xs font-bold">Periksa tanggapan</button>}
+         </div>
+       </section>
+ 
+@@ -381,7 +381,7 @@ export default function IrodoriPemulaLessonEighteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{practiceSubmitted ? "Hasil praktik: " + practiceScore + " dari " + practiceTasks.length + " benar." : Object.keys(practiceAnswers).length + " dari " + practiceTasks.length + " pertanyaan dijawab."}</p>
+-          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa praktik</button>}
++          {practiceSubmitted ? <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi praktik</button> : <button type="button" onClick={() => setPracticeSubmitted(true)} disabled={Object.keys(practiceAnswers).length !== practiceTasks.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa praktik</button>}
+         </div>
+       </section>
+ 
+@@ -407,7 +407,7 @@ export default function IrodoriPemulaLessonEighteenClient({ data }: { data: Irod
+         </div>
+         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
+           <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">{quizSubmitted ? "Nilai latihan: " + score + " dari " + quizQuestions.length + " benar." : Object.keys(answers).length + " dari " + quizQuestions.length + " pertanyaan dijawab."}</p>
+-          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]">Periksa jawaban</button>}
++          {quizSubmitted ? <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1]"><RefreshCw size={13}/>Ulangi kuis</button> : <button type="button" onClick={() => setQuizSubmitted(true)} disabled={Object.keys(answers).length !== quizQuestions.length} className="fude-btn px-4 py-2 text-xs font-bold">Periksa jawaban</button>}
+         </div>
+       </section>
+ 
+@@ -428,7 +428,7 @@ export default function IrodoriPemulaLessonEighteenClient({ data }: { data: Irod
+           ))}
+         </div>
+         <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+-          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-18")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
++          {isCompleted ? <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-4 py-3 text-xs font-bold text-emerald-200"><CheckCircle2 size={15}/>Pelajaran selesai</span> : <button type="button" onClick={() => completeIrodoriLesson("starter-18")} disabled={!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated} className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"><CheckCircle2 size={15}/>Tandai pelajaran selesai</button>}
+           <Link href="/irodori/starter" className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]">Daftar pelajaran <ArrowLeft size={15} className="rotate-180"/></Link>
+         </div>
+         {(!quizSubmitted || !practiceIsCorrect || !activitiesComplete || !canDosRated) && <p className="mt-2 text-[10px] leading-5 text-[#817A73]">Selesaikan kuis, jawab benar seluruh enam soal praktik, selesaikan kelima simulasi dengan tepat, lalu isi kelima penilaian target komunikasi.</p>}
+diff --git a/components/irodori/IrodoriStarterLesson2Client.tsx b/components/irodori/IrodoriStarterLesson2Client.tsx
+index 7c0beadf..1100dd46 100644
+--- a/components/irodori/IrodoriStarterLesson2Client.tsx
++++ b/components/irodori/IrodoriStarterLesson2Client.tsx
+@@ -418,7 +418,7 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
+               type="button"
+               onClick={() => setQuizSubmitted(true)}
+               disabled={answeredCount !== situationQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -592,7 +592,7 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
+                 !quizSubmitted ||
+                 canDos.some((canDo) => !ratings[canDo.id])
+               }
+-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
+             >
+               <CheckCircle2 size={15} />
+               Tandai pelajaran selesai
+diff --git a/components/irodori/IrodoriStarterLesson3Client.tsx b/components/irodori/IrodoriStarterLesson3Client.tsx
+index 5e503a4e..082ef867 100644
+--- a/components/irodori/IrodoriStarterLesson3Client.tsx
++++ b/components/irodori/IrodoriStarterLesson3Client.tsx
+@@ -375,7 +375,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
+                 type="button"
+                 onClick={() => setNameTagSubmitted(true)}
+                 disabled={!canCheckNameTag}
+-                className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++                className="fude-btn px-4 py-2 text-xs font-bold"
+               >
+                 Periksa kartu nama
+               </button>
+@@ -616,7 +616,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
+                 type="button"
+                 onClick={() => setFormSubmitted(true)}
+                 disabled={!canCheckForm}
+-                className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++                className="fude-btn px-4 py-2 text-xs font-bold"
+               >
+                 Periksa isian
+               </button>
+@@ -726,7 +726,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
+               type="button"
+               onClick={() => setQuizSubmitted(true)}
+               disabled={answeredCount !== quizQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -883,7 +883,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
+                 !formSubmitted ||
+                 canDos.some((canDo) => !ratings[canDo.id])
+               }
+-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
+             >
+               <CheckCircle2 size={15} />
+               Tandai pelajaran selesai
+diff --git a/components/irodori/IrodoriStarterLesson4Client.tsx b/components/irodori/IrodoriStarterLesson4Client.tsx
+index f7201fae..ea717a27 100644
+--- a/components/irodori/IrodoriStarterLesson4Client.tsx
++++ b/components/irodori/IrodoriStarterLesson4Client.tsx
+@@ -595,7 +595,7 @@ export default function IrodoriPemulaLessonFourClient({ data }: { data: IrodoriS
+               type="button"
+               onClick={() => setQuizSubmitted(true)}
+               disabled={answeredCount !== quizQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -756,7 +756,7 @@ export default function IrodoriPemulaLessonFourClient({ data }: { data: IrodoriS
+                 !quizSubmitted ||
+                 canDos.some((canDo) => !ratings[canDo.id])
+               }
+-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
+             >
+               <CheckCircle2 size={15} />
+               Tandai pelajaran selesai
+diff --git a/components/irodori/IrodoriStarterLesson5Client.tsx b/components/irodori/IrodoriStarterLesson5Client.tsx
+index 5935026b..e3bc87fc 100644
+--- a/components/irodori/IrodoriStarterLesson5Client.tsx
++++ b/components/irodori/IrodoriStarterLesson5Client.tsx
+@@ -547,7 +547,7 @@ export default function IrodoriPemulaLessonFiveClient({ data }: { data: IrodoriS
+               type="button"
+               onClick={() => setPreviewCaption(postCaption.trim())}
+               disabled={!postCaption.trim()}
+-              className="inline-flex items-center gap-2 rounded-lg bg-[#C93438] px-4 py-2.5 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-2.5 text-xs font-bold"
+             >
+               <Send size={13} />
+               Buat pratinjau
+@@ -860,7 +860,7 @@ export default function IrodoriPemulaLessonFiveClient({ data }: { data: IrodoriS
+               type="button"
+               onClick={() => setQuizSubmitted(true)}
+               disabled={answeredCount !== quizQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -936,7 +936,7 @@ export default function IrodoriPemulaLessonFiveClient({ data }: { data: IrodoriS
+               type="button"
+               onClick={() => completeIrodoriLesson("starter-05")}
+               disabled={!quizSubmitted || !postSubmitted || !canDosRated}
+-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
+             >
+               <CheckCircle2 size={15} />
+               Tandai pelajaran selesai
+diff --git a/components/irodori/IrodoriStarterLesson6Client.tsx b/components/irodori/IrodoriStarterLesson6Client.tsx
+index 32acd18f..7aed9d84 100644
+--- a/components/irodori/IrodoriStarterLesson6Client.tsx
++++ b/components/irodori/IrodoriStarterLesson6Client.tsx
+@@ -429,7 +429,7 @@ export default function IrodoriPemulaLessonSixClient({ data }: { data: IrodoriSt
+             <button
+               type="button"
+               onClick={() => setOrderConfirmed(true)}
+-              className="rounded-lg bg-[#C93438] px-4 py-2.5 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E]"
++              className="fude-btn px-4 py-2.5 text-xs font-bold"
+             >
+               Tampilkan pesanan
+             </button>
+@@ -955,7 +955,7 @@ export default function IrodoriPemulaLessonSixClient({ data }: { data: IrodoriSt
+               type="button"
+               onClick={() => setQuizSubmitted(true)}
+               disabled={answeredCount !== quizQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -1032,7 +1032,7 @@ export default function IrodoriPemulaLessonSixClient({ data }: { data: IrodoriSt
+               type="button"
+               onClick={() => completeIrodoriLesson("starter-06")}
+               disabled={!quizSubmitted || !orderConfirmed || !canDosRated}
+-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
+             >
+               <CheckCircle2 size={15} />
+               Tandai pelajaran selesai
+diff --git a/components/irodori/IrodoriStarterLesson7Client.tsx b/components/irodori/IrodoriStarterLesson7Client.tsx
+index e2ad693c..b83720ce 100644
+--- a/components/irodori/IrodoriStarterLesson7Client.tsx
++++ b/components/irodori/IrodoriStarterLesson7Client.tsx
+@@ -683,7 +683,7 @@ export default function IrodoriPemulaLessonSevenClient({ data }: { data: Irodori
+             <button
+               type="button"
+               onClick={() => setAppliancePracticeSubmitted(true)}
+-              className="rounded-lg bg-[#C93438] px-4 py-2.5 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E]"
++              className="fude-btn px-4 py-2.5 text-xs font-bold"
+             >
+               Periksa pilihan
+             </button>
+@@ -1022,7 +1022,7 @@ export default function IrodoriPemulaLessonSevenClient({ data }: { data: Irodori
+               type="button"
+               onClick={() => setQuizSubmitted(true)}
+               disabled={answeredCount !== quizQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -1099,7 +1099,7 @@ export default function IrodoriPemulaLessonSevenClient({ data }: { data: Irodori
+               type="button"
+               onClick={() => completeIrodoriLesson("starter-07")}
+               disabled={!quizSubmitted || !appliancePracticeSubmitted || !appliancePracticeCorrect || !canDosRated}
+-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
+             >
+               <CheckCircle2 size={15} />
+               Tandai pelajaran selesai
+diff --git a/components/irodori/IrodoriStarterLesson8Client.tsx b/components/irodori/IrodoriStarterLesson8Client.tsx
+index 96e5c9ea..896d9272 100644
+--- a/components/irodori/IrodoriStarterLesson8Client.tsx
++++ b/components/irodori/IrodoriStarterLesson8Client.tsx
+@@ -720,7 +720,7 @@ export default function IrodoriPemulaLessonEightClient({ data }: { data: Irodori
+               type="button"
+               onClick={() => setPracticeSubmitted(true)}
+               disabled={practiceAnsweredCount !== practiceTasks.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa praktik
+             </button>
+@@ -833,7 +833,7 @@ export default function IrodoriPemulaLessonEightClient({ data }: { data: Irodori
+               type="button"
+               onClick={() => setQuizSubmitted(true)}
+               disabled={answeredCount !== quizQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -910,7 +910,7 @@ export default function IrodoriPemulaLessonEightClient({ data }: { data: Irodori
+               type="button"
+               onClick={() => completeIrodoriLesson("starter-08")}
+               disabled={!quizSubmitted || !practiceIsCorrect || !canDosRated}
+-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
+             >
+               <CheckCircle2 size={15} />
+               Tandai pelajaran selesai
+diff --git a/components/irodori/IrodoriStarterLesson9Client.tsx b/components/irodori/IrodoriStarterLesson9Client.tsx
+index e81209fb..f98e3816 100644
+--- a/components/irodori/IrodoriStarterLesson9Client.tsx
++++ b/components/irodori/IrodoriStarterLesson9Client.tsx
+@@ -805,7 +805,7 @@ export default function IrodoriPemulaLessonNineClient({ data }: { data: IrodoriS
+               type="button"
+               onClick={() => setPracticeSubmitted(true)}
+               disabled={practiceAnsweredCount !== practiceTasks.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa praktik
+             </button>
+@@ -918,7 +918,7 @@ export default function IrodoriPemulaLessonNineClient({ data }: { data: IrodoriS
+               type="button"
+               onClick={() => setQuizSubmitted(true)}
+               disabled={answeredCount !== quizQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -995,7 +995,7 @@ export default function IrodoriPemulaLessonNineClient({ data }: { data: IrodoriS
+               type="button"
+               onClick={() => completeIrodoriLesson("starter-09")}
+               disabled={!quizSubmitted || !practiceIsCorrect || !canDosRated}
+-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
+             >
+               <CheckCircle2 size={15} />
+               Tandai pelajaran selesai
+diff --git a/components/irodori/IrodoriStarterLessonOneClient.tsx b/components/irodori/IrodoriStarterLessonOneClient.tsx
+index b9453937..dff2d104 100644
+--- a/components/irodori/IrodoriStarterLessonOneClient.tsx
++++ b/components/irodori/IrodoriStarterLessonOneClient.tsx
+@@ -420,7 +420,7 @@ export default function IrodoriPemulaLessonOneClient({ data }: { data: IrodoriSt
+               type="button"
+               onClick={() => setQuizSubmitted(true)}
+               disabled={answeredCount !== stickerQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -531,7 +531,7 @@ export default function IrodoriPemulaLessonOneClient({ data }: { data: IrodoriSt
+               type="button"
+               onClick={() => setSituationQuizSubmitted(true)}
+               disabled={situationAnsweredCount !== situationQuestions.length}
+-              className="rounded-lg bg-[#C93438] px-4 py-2 text-xs font-bold text-white hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn px-4 py-2 text-xs font-bold"
+             >
+               Periksa jawaban
+             </button>
+@@ -723,7 +723,7 @@ export default function IrodoriPemulaLessonOneClient({ data }: { data: IrodoriSt
+                 !situationQuizSubmitted ||
+                 canDos.some((canDo) => !canDoRatings[canDo.id])
+               }
+-              className="inline-flex items-center gap-2 rounded-xl bg-[#C93438] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#B02A2E] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
++              className="fude-btn inline-flex items-center gap-2 px-4 py-3 text-xs font-bold"
+             >
+               <CheckCircle2 size={15} />
+               Tandai pelajaran selesai
