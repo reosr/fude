@@ -44,6 +44,14 @@ export type GrammarExampleVisual = {
   translation?: GrammarColorSegment[];
 };
 
+export type GrammarFormulaTable = {
+  title: string;
+  description?: string;
+  columns: string[];
+  rows: string[][];
+  note?: string;
+};
+
 export type GrammarPatternVisual = {
   formulaSegments?: GrammarColorSegment[];
   /** Perataan rumus lengkap yang berasal dari materi bab. */
@@ -58,6 +66,8 @@ export type GrammarPatternVisual = {
     shared: GrammarColorSegment[];
     alternatives: GrammarColorSegment[][];
   };
+  /** Tabel langkah perubahan bentuk kata atau susunan pola. */
+  formulaTables?: GrammarFormulaTable[];
   examples?: GrammarExampleVisual[];
   explanations?: {
     role: GrammarRole;
@@ -1361,6 +1371,7 @@ export default function GrammarPatternDisplay({
       ...(visual?.formulaChoice?.prefix ?? []),
       ...(visual?.formulaChoice?.shared ?? []),
       ...(visual?.formulaChoice?.alternatives?.flat() ?? []),
+      ...(visual?.formulaTables?.flatMap((table) => table.rows.flat()) ?? []),
     ]),
     [visual],
   );
@@ -1507,6 +1518,65 @@ export default function GrammarPatternDisplay({
                     contentClassName="block text-left text-sm font-medium leading-7 text-[#F7F3EA] md:text-base md:leading-8 [&_rt]:text-[0.55em]"
                   />
                 )}
+                {visual?.formulaTables?.map((table, tableIndex) => (
+                  <section
+                    key={table.title + "-" + tableIndex}
+                    className="mt-4 overflow-hidden rounded-xl border border-white/[0.10] bg-[#171C22]"
+                  >
+                    <div className="border-b border-white/[0.08] px-3 py-3 md:px-4">
+                      <h5 className="text-xs font-bold leading-5 text-[#D6AD4F] md:text-sm">
+                        {table.title}
+                      </h5>
+                      {table.description && (
+                        <GrammarInlineText
+                          value={table.description}
+                          className="mt-1 block text-xs leading-6 text-[#BFC5CE] md:text-sm"
+                        />
+                      )}
+                    </div>
+                    <div className="overflow-x-auto">
+                      <table className="w-full min-w-[520px] border-collapse text-left">
+                        <thead>
+                          <tr className="bg-white/[0.035]">
+                            {table.columns.map((column, columnIndex) => (
+                              <th
+                                key={columnIndex}
+                                className="border-b border-white/[0.08] px-3 py-2.5 text-[10px] font-bold leading-5 text-[#AEB8C5] md:px-4 md:text-xs"
+                              >
+                                {column}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {table.rows.map((row, rowIndex) => (
+                            <tr key={rowIndex} className="border-b border-white/[0.06] last:border-0">
+                              {table.columns.map((_, cellIndex) => (
+                                <td
+                                  key={cellIndex}
+                                  className="px-3 py-2.5 align-top text-xs leading-6 text-[#E5E1D8] md:px-4 md:py-3 md:text-sm"
+                                >
+                                  <GrammarInlineText
+                                    value={row[cellIndex] ?? "—"}
+                                    className="whitespace-pre-line text-xs leading-6 text-[#E5E1D8] md:text-sm"
+                                  />
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                    {table.note && (
+                      <div className="border-t border-white/[0.08] px-3 py-3 md:px-4">
+                        <GrammarInlineText
+                          value={table.note}
+                          className="block text-xs leading-6 text-[#BFC5CE] md:text-sm"
+                        />
+                      </div>
+                    )}
+                  </section>
+                ))}
               </div>
               {formulaAbbr.length > 0 && (
                 <p className="text-center text-[11px] leading-5 text-[#B3BAC6]">
