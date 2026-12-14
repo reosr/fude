@@ -3279,7 +3279,7 @@ const INDONESIAN_MEANING_STOPWORDS = new Set([
 
 function stripFormulaHtml(value: string): string {
   return value
-    .replace(/<br\\s*\\/?\\s*>/gi, " ")
+    .replace(/<br\s*\/?\s*>/gi, " ")
     .replace(/<[^>]+>/g, "")
     .replace(/&nbsp;/gi, " ")
     .replace(/&amp;/gi, "&")
@@ -3291,14 +3291,14 @@ function makeMinnaFormulaRows(
   targets: MinnaHighlightTarget[],
 ): { label: string; segments: GrammarColorSegment[] }[] {
   const lines = formula
-    .split(/<br\\s*\\/?\\s*>/gi)
+    .split(/<br\s*\/?\s*>/gi)
     .map((line) => line.trim())
     .filter(Boolean);
 
   return lines.map((line) => {
-    const labelMatch = line.match(/^\\s*<(?:b|strong)\\b[^>]*>([\\s\\S]*?)<\\/(?:b|strong)>\\s*[:：]?\\s*([\\s\\S]*)$/i);
+    const labelMatch = line.match(/^\s*<(?:b|strong)\b[^>]*>([\s\S]*?)<\/(?:b|strong)>\s*[:：]?\s*([\s\S]*)$/i);
     if (labelMatch) {
-      const label = stripFormulaHtml(labelMatch[1]).replace(/[:：]\\s*$/, "").trim();
+      const label = stripFormulaHtml(labelMatch[1]).replace(/[:：]\s*$/, "").trim();
       const content = labelMatch[2].trim();
       if (label && content) {
         return { label, segments: highlightHtmlWithTargets(content, targets) };
