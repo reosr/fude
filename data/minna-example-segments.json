@@ -1706,5 +1706,521 @@
  "48:2:6": {
   "jp": "topic:学生は|subject:先生に|object:漢字を|modifier:何度も|action:書かされました。",
   "id": "topic:Murid|action: dipaksa guru menulis|object: kanji|modifier: berkali-kali."
+ },
+ "36:0:0": {
+  "jp": "subject:日本語が|reason:話せるように、|time:毎日|action:練習します。",
+  "id": "topic:Saya|action: berlatih|time: setiap hari|reason: agar bisa berbicara bahasa Jepang."
+ },
+ "36:0:1": {
+  "jp": "reason:忘れないように、|location:手帳に|action:書いておきます。",
+  "id": "topic:Saya|action: menulisnya|location: di agenda|reason: agar tidak lupa."
+ },
+ "36:0:2": {
+  "jp": "subject:後ろの人にも|reason:聞こえるように、|method:大きい声で|action:話してください。",
+  "id": "action:Tolong berbicara|method: dengan suara keras|reason: agar orang di belakang juga bisa mendengar."
+ },
+ "36:0:3": {
+  "jp": "reason:試験に合格できるように、|time:毎晩|action:勉強しています。",
+  "id": "topic:Saya|action: belajar|time: setiap malam|reason: agar bisa lulus ujian."
+ },
+ "36:0:4": {
+  "jp": "reason:道に迷わないように、|object:地図を|action:持って行きます。",
+  "id": "topic:Saya|action: membawa|object: peta|reason: agar tidak tersesat."
+ },
+ "36:0:5": {
+  "jp": "reason:誰でも読めるように、|method:ひらがなで|action:書きます。",
+  "id": "topic:Saya|action: menulis|method: dengan hiragana|reason: agar siapa pun dapat membacanya."
+ },
+ "36:0:6": {
+  "jp": "reason:忘れないように、|object:予定を|location:ノートに|action:書きます。",
+  "id": "reason:Agar tidak lupa,|topic: saya|action: menulis|object: jadwal|location: di buku catatan."
+ },
+ "36:1:0": {
+  "jp": "subject:ひらがなが|action:読める|predicate:ようになりました。",
+  "id": "time:Sekarang|topic: saya|predicate: sudah bisa|action: membaca|subject: hiragana."
+ },
+ "36:1:1": {
+  "jp": "method:日本語で|modifier:簡単な|subject:会話が|action:できる|predicate:ようになりました。",
+  "id": "time:Sekarang|topic: saya|predicate: sudah bisa|action: melakukan|subject: percakapan sederhana|method: dalam bahasa Jepang."
+ },
+ "36:1:2": {
+  "jp": "time:最近、|modifier:早く|action:起きる|predicate:ようになりました。",
+  "id": "time:Akhir-akhir ini|topic: saya|predicate: mulai|action: bangun|modifier: lebih pagi."
+ },
+ "36:1:3": {
+  "jp": "object:甘い物を|modifier:あまり|action:食べない|predicate:ようになりました。",
+  "id": "time:Sekarang|topic: saya|predicate: jadi|modifier: tidak terlalu sering|action: makan|object: makanan manis."
+ },
+ "36:1:4": {
+  "jp": "quantity:一人で|destination:買い物に|action:行ける|predicate:ようになりました。",
+  "id": "time:Sekarang|topic: saya|predicate: sudah bisa|action: pergi|destination: berbelanja|quantity: sendiri."
+ },
+ "36:1:5": {
+  "jp": "time:毎日|object:新聞を|action:読む|predicate:ようになりました。",
+  "id": "time:Sekarang|topic: saya|predicate: menjadi terbiasa|action: membaca|object: koran|time: setiap hari."
+ },
+ "36:1:6": {
+  "jp": "time:毎日|method:練習して、|subject:日本語が|action:話せる|predicate:ようになりました。",
+  "id": "method:Setelah berlatih|time: setiap hari,|topic: saya|predicate: menjadi bisa|action: berbicara|subject: bahasa Jepang."
+ },
+ "36:2:0": {
+  "jp": "time:毎日|method:歩いて、|object:健康を|action:保つ|predicate:ようにしています。",
+  "id": "topic:Saya|predicate: berusaha|action: menjaga|object: kesehatan|method: dengan berjalan kaki|time: setiap hari."
+ },
+ "36:2:1": {
+  "jp": "relation:寝る前に、|object:スマートフォンを|action:見ない|predicate:ようにしています。",
+  "id": "relation:Sebelum tidur,|topic: saya|predicate: berusaha|action: tidak melihat|object: ponsel."
+ },
+ "36:2:2": {
+  "jp": "modifier:できるだけ|object:野菜を|action:食べる|predicate:ようにしています。",
+  "id": "topic:Saya|predicate: berusaha|action: makan|object: sayuran|modifier: sebisa mungkin."
+ },
+ "36:2:3": {
+  "jp": "time:毎朝、|object:水を|quantity:一杯|action:飲む|predicate:ようにしています。",
+  "id": "topic:Saya|predicate: berusaha|action: minum|quantity: segelas|object: air|time: setiap pagi."
+ },
+ "36:2:4": {
+  "jp": "reason:遅刻しないように、|modifier:早く|object:家を|action:出る|predicate:ようにしています。",
+  "id": "reason:Agar tidak terlambat,|topic: saya|predicate: berusaha|action: berangkat|object: dari rumah|modifier: lebih awal."
+ },
+ "36:2:5": {
+  "jp": "relation:仕事の後は、|object:甘い物を|action:食べすぎない|predicate:ようにしています。",
+  "id": "relation:Setelah bekerja,|topic: saya|predicate: berusaha|action: tidak makan|object: makanan manis|modifier: berlebihan."
+ },
+ "36:2:6": {
+  "jp": "reason:健康のために、|time:毎朝|action:歩く|predicate:ようにしています。",
+  "id": "reason:Demi kesehatan,|topic: saya|predicate: berusaha membiasakan diri|action: berjalan|time: setiap pagi."
+ },
+ "36:3:0": {
+  "jp": "time:毎日、|object:漢字を|action:復習する|predicate:ようにしてください。",
+  "id": "predicate:Tolong usahakan untuk|action: mengulang|object: kanji|time: setiap hari."
+ },
+ "36:3:1": {
+  "jp": "topic:薬は|action:忘れない|predicate:ようにしてください。",
+  "id": "predicate:Tolong jangan sampai|action: lupa minum|topic: obat."
+ },
+ "36:3:2": {
+  "jp": "topic:授業には|action:遅れない|predicate:ようにしてください。",
+  "id": "predicate:Tolong usahakan agar|action: tidak terlambat|topic: mengikuti kelas."
+ },
+ "36:3:3": {
+  "jp": "reason:分からないことがあったら、|destination:先生に|action:聞く|predicate:ようにしてください。",
+  "id": "reason:Kalau ada hal yang tidak dimengerti,|predicate: tolong biasakan|action: bertanya|destination: kepada guru."
+ },
+ "36:3:4": {
+  "jp": "topic:夜は|time:遅くまで|action:起きていない|predicate:ようにしてください。",
+  "id": "predicate:Tolong usahakan untuk|action: tidak begadang."
+ },
+ "36:3:5": {
+  "jp": "topic:書類は|time:金曜日までに|action:出す|predicate:ようにしてください。",
+  "id": "predicate:Tolong pastikan|topic: dokumennya|action: diserahkan|time: paling lambat hari Jumat."
+ },
+ "36:3:6": {
+  "jp": "relation:出かける前に、|object:電気を|action:消す|predicate:ようにしてください。",
+  "id": "relation:Sebelum keluar,|predicate: tolong usahakan untuk|action: mematikan|object: lampu."
+ },
+ "38:0:0": {
+  "jp": "quantity:一人で|topic:料理するのは|predicate:楽しいです。",
+  "id": "topic:Memasak|quantity: sendirian|predicate: itu menyenangkan."
+ },
+ "38:0:1": {
+  "jp": "object:日本語を|topic:話すのは|modifier:まだ|predicate:難しいです。",
+  "id": "topic:Berbicara|object: bahasa Jepang|modifier: masih|predicate: sulit."
+ },
+ "38:0:2": {
+  "jp": "time:朝早く|topic:起きるのは|predicate:大変です。",
+  "id": "topic:Bangun|time: pagi-pagi|predicate: itu berat."
+ },
+ "38:0:3": {
+  "jp": "method:自転車で|destination:学校へ|topic:行くのは|predicate:簡単です。",
+  "id": "topic:Pergi|destination: ke sekolah|method: dengan sepeda|predicate: itu mudah."
+ },
+ "38:0:4": {
+  "jp": "time:夜|quantity:一人で|topic:歩くのは|predicate:危険です。",
+  "id": "topic:Berjalan|quantity: sendirian|time: pada malam hari|predicate: itu berbahaya."
+ },
+ "38:0:5": {
+  "jp": "object:外国語を|topic:勉強するのは|predicate:面白いです。",
+  "id": "topic:Belajar|object: bahasa asing|predicate: itu menarik."
+ },
+ "38:0:6": {
+  "jp": "modifier:新しい|object:言葉を|topic:覚えるのは|predicate:楽しいです。",
+  "id": "topic:Mempelajari|object: kata baru|predicate: itu menyenangkan."
+ },
+ "38:1:0": {
+  "jp": "topic:私は|object:本を|subject:読むのが|predicate:好きです。",
+  "id": "topic:Saya|predicate: suka|subject: membaca|object: buku."
+ },
+ "38:1:1": {
+  "jp": "location:カラオケで|subject:歌うのが|predicate:嫌いです。",
+  "id": "topic:Saya|predicate: tidak suka|subject: bernyanyi|location: di karaoke."
+ },
+ "38:1:2": {
+  "jp": "topic:妹は|object:絵を|subject:描くのが|predicate:上手です。",
+  "id": "topic:Adik perempuan saya|predicate: pandai|subject: menggambar."
+ },
+ "38:1:3": {
+  "jp": "topic:私は|object:料理を|subject:作るのが|predicate:下手です。",
+  "id": "topic:Saya|predicate: kurang pandai|subject: memasak."
+ },
+ "38:1:4": {
+  "jp": "topic:子供は|location:外で|subject:遊ぶのが|predicate:好きです。",
+  "id": "topic:Anak-anak|predicate: suka|subject: bermain|location: di luar."
+ },
+ "38:1:5": {
+  "jp": "topic:母は|destination:人に|subject:教えるのが|predicate:上手です。",
+  "id": "topic:Ibu|predicate: pandai|subject: mengajar|destination: orang."
+ },
+ "38:1:6": {
+  "jp": "topic:私は|object:音楽を|subject:聞くのが|predicate:好きです。",
+  "id": "topic:Saya|predicate: suka|subject: mendengarkan|object: musik."
+ },
+ "38:2:0": {
+  "jp": "object:電気を|action:消す|-:のを|predicate:忘れました。",
+  "id": "topic:Saya|predicate: lupa|action: mematikan|object: lampu."
+ },
+ "38:2:1": {
+  "jp": "object:財布を|action:持って来る|-:のを|predicate:忘れました。",
+  "id": "topic:Saya|predicate: lupa|action: membawa|object: dompet."
+ },
+ "38:2:2": {
+  "jp": "destination:先生に|action:電話する|-:のを|predicate:忘れました。",
+  "id": "topic:Saya|predicate: lupa|action: menelepon|destination: guru."
+ },
+ "38:2:3": {
+  "jp": "object:宿題を|action:出す|-:のを|predicate:忘れました。",
+  "id": "topic:Saya|predicate: lupa|action: mengumpulkan|object: PR."
+ },
+ "38:2:4": {
+  "jp": "object:鍵を|action:閉める|-:のを|predicate:忘れないでください。",
+  "id": "predicate:Tolong jangan lupa|action: mengunci|object: pintunya."
+ },
+ "38:2:5": {
+  "jp": "object:薬を|action:飲む|-:のを|predicate:忘れて、|destination:学校へ|action:行きました。",
+  "id": "topic:Saya|predicate: lupa|action: minum|object: obat|-: lalu|action: pergi|destination: ke sekolah."
+ },
+ "38:2:6": {
+  "jp": "object:窓を|action:閉める|-:のを|predicate:忘れました。",
+  "id": "topic:Saya|predicate: lupa|action: menutup|object: jendela."
+ },
+ "38:3:0": {
+  "jp": "time:明日|subject:田中さんが|action:来る|-:のを|predicate:知っていますか。",
+  "id": "predicate:Apakah kamu tahu|-: bahwa|subject: Tanaka|action: akan datang|time: besok?"
+ },
+ "38:3:1": {
+  "jp": "subject:彼が|action:結婚した|-:のを|predicate:知っていますか。",
+  "id": "predicate:Apakah kamu tahu|-: bahwa|subject: dia|action: sudah menikah?"
+ },
+ "38:3:2": {
+  "jp": "subject:田中さんが|object:会社を|action:辞めた|-:のを|predicate:知りませんでした。",
+  "id": "topic:Saya|predicate: tidak tahu|-: bahwa|subject: Tanaka|action: sudah berhenti|object: dari perusahaan."
+ },
+ "38:3:3": {
+  "jp": "time:来週|subject:試験が|action:ある|-:のを|predicate:知っています。",
+  "id": "topic:Saya|predicate: tahu|-: bahwa|time: minggu depan|action: ada|subject: ujian."
+ },
+ "38:3:4": {
+  "jp": "subject:部長が|time:今日|action:休みな|-:のを|predicate:知っていますか。",
+  "id": "predicate:Apakah kamu tahu|-: bahwa|subject: kepala bagian|action: libur|time: hari ini?"
+ },
+ "38:3:5": {
+  "jp": "modifier:あの|subject:店が|action:有名な|-:のを|predicate:知っています。",
+  "id": "topic:Saya|predicate: tahu|-: bahwa|subject: toko itu|action: terkenal."
+ },
+ "38:3:6": {
+  "jp": "subject:田中さんが|action:結婚した|-:のを|predicate:知っていますか。",
+  "id": "predicate:Apakah kamu tahu|-: bahwa|subject: Tanaka|action: sudah menikah?"
+ },
+ "38:4:0": {
+  "jp": "subject:私が|destination:日本へ|topic:来たのは|predicate:去年の三月です。",
+  "id": "subject:Saya|topic: datang|destination: ke Jepang|predicate: pada bulan Maret tahun lalu."
+ },
+ "38:4:1": {
+  "jp": "subject:父が|topic:生まれたのは|predicate:北海道の小さな村です。",
+  "id": "topic:Tempat|subject: ayah saya|topic: lahir|predicate: adalah sebuah desa kecil di Hokkaido."
+ },
+ "38:4:2": {
+  "jp": "subject:わたしが|modifier:初めて|object:日本語を|topic:勉強したのは|predicate:高校のときです。",
+  "id": "subject:Saya|modifier: pertama kali|topic: belajar|object: bahasa Jepang|predicate: ketika SMA."
+ },
+ "38:4:3": {
+  "jp": "subject:会議が|topic:始まるのは|predicate:午後二時です。",
+  "id": "subject:Rapat|topic: dimulai|predicate: pukul dua siang."
+ },
+ "38:4:4": {
+  "jp": "subject:私が|topic:買ったのは|predicate:この赤い鞄です。",
+  "id": "subject:Yang saya|topic: beli|predicate: adalah tas merah ini."
+ },
+ "38:4:5": {
+  "jp": "subject:彼が|topic:働いているのは|predicate:東京の病院です。",
+  "id": "topic:Tempat|subject: dia|topic: bekerja|predicate: adalah rumah sakit di Tokyo."
+ },
+ "38:4:6": {
+  "jp": "subject:私が|object:日本語を|topic:勉強し始めたのは|predicate:去年です。",
+  "id": "subject:Saya|topic: mulai belajar|object: bahasa Jepang|predicate: tahun lalu."
+ },
+ "39:0:0": {
+  "jp": "object:ニュースを|reason:聞いて、|action:安心しました。",
+  "id": "reason:Karena mendengar|object: berita itu,|topic: saya|action: merasa lega."
+ },
+ "39:0:1": {
+  "jp": "destination:友達に|reason:会って、|modifier:とても|predicate:嬉しかったです。",
+  "id": "topic:Saya|modifier: sangat|predicate: senang|reason: karena bertemu|destination: teman."
+ },
+ "39:0:2": {
+  "jp": "subject:道が|reason:わからなくて、|action:困りました。",
+  "id": "topic:Saya|action: kesulitan|reason: karena tidak tahu|subject: jalan."
+ },
+ "39:0:3": {
+  "jp": "subject:お金が|reason:なくて、|destination:旅行に|action:行けません。",
+  "id": "reason:Karena tidak punya|subject: uang,|topic: saya|action: tidak bisa pergi|destination: berwisata."
+ },
+ "39:0:4": {
+  "jp": "subject:漢字が|reason:読めなくて、|subject:意味が|action:わかりませんでした。",
+  "id": "reason:Karena tidak bisa membaca|subject: kanji,|topic: saya|action: tidak memahami|subject: artinya."
+ },
+ "39:0:5": {
+  "jp": "subject:電車が|reason:来なくて、|action:遅刻しました。",
+  "id": "reason:Karena|subject: kereta|reason: tidak datang,|topic: saya|action: terlambat."
+ },
+ "39:0:6": {
+  "jp": "object:電話を|reason:忘れて、|destination:家に|action:戻りました。",
+  "id": "reason:Karena lupa|object: telepon,|topic: saya|action: kembali|destination: ke rumah."
+ },
+ "39:4:0": {
+  "jp": "reason:家族のために、|modifier:一生懸命|action:働きます。",
+  "id": "topic:Saya|action: bekerja|modifier: keras|reason: demi keluarga."
+ },
+ "39:4:1": {
+  "jp": "reason:日本へ留学するために、|object:お金を|action:貯めています。",
+  "id": "topic:Saya|action: menabung|reason: untuk belajar di Jepang."
+ },
+ "39:4:2": {
+  "jp": "reason:健康のために、|time:毎日|action:運動します。",
+  "id": "topic:Saya|action: berolahraga|time: setiap hari|reason: demi kesehatan."
+ },
+ "39:4:3": {
+  "jp": "reason:家を買うために、|action:貯金しています。",
+  "id": "topic:Saya|action: menabung|reason: untuk membeli rumah."
+ },
+ "39:4:4": {
+  "jp": "reason:家族のために、|time:毎日|object:料理を|action:します。",
+  "id": "topic:Saya|action: memasak|time: setiap hari|reason: demi keluarga."
+ },
+ "39:4:5": {
+  "jp": "reason:日本語が上手になるために、|object:会話を|action:練習します。",
+  "id": "topic:Saya|action: berlatih|object: percakapan|reason: agar menjadi mahir berbahasa Jepang."
+ },
+ "39:4:6": {
+  "jp": "reason:試験に合格するために、|time:毎晩|action:勉強しています。",
+  "id": "topic:Saya|action: belajar|time: setiap malam|reason: untuk lulus ujian."
+ },
+ "40:1:0": {
+  "jp": "subject:会議室が|question:使えるかどうか、|action:確認してください。",
+  "id": "action:Tolong pastikan|question: apakah|subject: ruang rapat|question: bisa digunakan atau tidak."
+ },
+ "40:1:1": {
+  "jp": "subject:ミラーさんが|question:来るかどうか、|modifier:まだ|action:わかりません。",
+  "id": "topic:Saya|modifier: belum|action: tahu|question: apakah|subject: Miller|question: akan datang atau tidak."
+ },
+ "40:1:2": {
+  "jp": "modifier:この|subject:料理が|question:辛いかどうか、|action:食べてみます。",
+  "id": "topic:Saya|action: akan mencobanya|-: untuk mengetahui|question: apakah|subject: masakan ini|question: pedas atau tidak."
+ },
+ "40:1:3": {
+  "jp": "subject:田中さんが|question:学生かどうか、|action:知っていますか。",
+  "id": "action:Apakah kamu tahu|question: apakah|subject: Tanaka|question: seorang pelajar atau bukan?"
+ },
+ "40:1:4": {
+  "jp": "modifier:この|subject:部屋が|question:静かかどうか、|action:見に行きます。",
+  "id": "topic:Saya|action: akan pergi melihat|question: apakah|subject: kamar ini|question: tenang atau tidak."
+ },
+ "40:1:5": {
+  "jp": "time:明日|subject:雨が|question:降るかどうか、|object:天気予報を|action:見ます。",
+  "id": "topic:Saya|action: akan melihat|object: prakiraan cuaca|-: untuk mengetahui|question: apakah|time: besok|question: akan hujan atau tidak."
+ },
+ "40:1:6": {
+  "jp": "subject:予約が|question:必要かどうか、|method:電話で|action:聞きます。",
+  "id": "topic:Saya|method: akan menelepon|-: untuk|action: bertanya|question: apakah|subject: reservasi|question: diperlukan atau tidak."
+ },
+ "40:1:7": {
+  "jp": "time:昨日|subject:店が|question:休みだったかどうか、|action:覚えていません。",
+  "id": "topic:Saya|action: tidak ingat|question: apakah|subject: toko itu|question: libur|time: kemarin|question: atau tidak."
+ },
+ "40:2:0": {
+  "jp": "modifier:この|object:靴を|action:履いて|predicate:みます。",
+  "id": "topic:Saya|predicate: akan mencoba|action: memakai|object: sepatu ini."
+ },
+ "40:2:1": {
+  "jp": "modifier:この|object:料理を|action:食べて|predicate:みたいです。",
+  "id": "topic:Saya|predicate: ingin mencoba|object: makanan ini."
+ },
+ "40:2:2": {
+  "jp": "reason:わからない言葉があったら、|method:辞書で|action:調べて|predicate:みてください。",
+  "id": "reason:Kalau ada kata yang tidak dimengerti,|predicate: cobalah|action: mencarinya|method: di kamus."
+ },
+ "40:2:3": {
+  "jp": "modifier:新しい|object:アプリを|action:使って|predicate:みました。",
+  "id": "topic:Saya|predicate: sudah mencoba|action: menggunakan|object: aplikasi baru."
+ },
+ "40:2:4": {
+  "jp": "modifier:この|object:漢字を|action:書いて|predicate:みてください。",
+  "id": "predicate:Cobalah|action: menulis|object: kanji ini."
+ },
+ "40:2:5": {
+  "jp": "object:日本の納豆を|action:食べて|predicate:みましたが、|modifier:まだ|action:好きになれません。",
+  "id": "topic:Saya|predicate: sudah mencoba|action: makan|object: natto Jepang,|-: tetapi|modifier: masih|action: belum bisa menyukainya."
+ },
+ "40:2:6": {
+  "jp": "modifier:一度|quantity:一人で|action:旅行して|predicate:みたいです。",
+  "id": "topic:Saya|predicate: ingin mencoba|action: bepergian|quantity: sendirian|modifier: sekali."
+ },
+ "40:2:7": {
+  "jp": "method:新しい方法で|action:説明して|predicate:みます。",
+  "id": "topic:Saya|predicate: akan mencoba|action: menjelaskannya|method: dengan cara baru."
+ },
+ "41:0:0": {
+  "jp": "topic:わたしは|subject:田中さんに|object:本を|action:いただきました。",
+  "id": "topic:Saya|action: menerima|object: buku|subject: dari Tanaka."
+ },
+ "41:0:1": {
+  "jp": "topic:わたしは|subject:先生から|object:辞書を|action:いただきました。",
+  "id": "topic:Saya|action: menerima|object: kamus|subject: dari guru."
+ },
+ "41:0:2": {
+  "jp": "topic:この時計は|subject:社長に|predicate:いただいたものです。",
+  "id": "topic:Jam ini|predicate: adalah barang yang saya terima|subject: dari direktur."
+ },
+ "41:0:3": {
+  "jp": "topic:わたしは|subject:部長に|object:お土産を|action:いただきませんでした。",
+  "id": "topic:Saya|action: tidak menerima|object: oleh-oleh|subject: dari kepala bagian."
+ },
+ "41:0:4": {
+  "jp": "topic:わたしは|subject:校長先生から|object:推薦状を|action:いただきました。",
+  "id": "topic:Saya|action: menerima|object: surat rekomendasi|subject: dari kepala sekolah."
+ },
+ "41:0:5": {
+  "jp": "time:誕生日に、|subject:先生から|object:万年筆を|action:いただきました。",
+  "id": "time:Pada hari ulang tahun,|topic: saya|action: menerima|object: pena fountain|subject: dari guru."
+ },
+ "41:0:6": {
+  "jp": "topic:わたしは|subject:お客様から|object:名刺を|action:いただきました。",
+  "id": "topic:Saya|action: menerima|object: kartu nama|subject: dari pelanggan."
+ },
+ "41:1:0": {
+  "jp": "subject:先生が|destination:わたしに|object:辞書を|action:くださいました。",
+  "id": "subject:Guru|action: berkenan memberikan|object: kamus|destination: kepada saya."
+ },
+ "41:1:1": {
+  "jp": "topic:社長は|destination:わたしに|object:時計を|action:くださいます。",
+  "id": "topic:Direktur|action: memberikan|object: jam|destination: kepada saya."
+ },
+ "41:1:2": {
+  "jp": "subject:部長が|destination:妹に|object:お土産を|action:くださいました。",
+  "id": "subject:Kepala bagian|action: memberikan|object: oleh-oleh|destination: kepada adik perempuan saya."
+ },
+ "41:1:3": {
+  "jp": "topic:先生は|destination:わたしに|question:何も|action:くださいませんでした。",
+  "id": "topic:Guru|action: tidak memberikan|question: apa pun|destination: kepada saya."
+ },
+ "41:1:4": {
+  "jp": "subject:社長が|destination:わたしたちに|modifier:新しい|object:資料を|action:くださいました。",
+  "id": "subject:Direktur|action: berkenan memberikan|object: bahan|modifier: baru|destination: kepada kami."
+ },
+ "41:1:5": {
+  "jp": "subject:先生が|destination:妹に|object:本を|action:くださいました。",
+  "id": "subject:Guru|action: berkenan memberikan|object: buku|destination: kepada adik perempuan saya."
+ },
+ "41:1:6": {
+  "jp": "subject:お客様が|destination:わたしに|object:お菓子を|action:くださいました。",
+  "id": "subject:Pelanggan|action: berkenan memberikan|object: kue|destination: kepada saya."
+ },
+ "41:2:0": {
+  "jp": "topic:わたしは|destination:子どもに|object:絵本を|action:やりました。",
+  "id": "topic:Saya|action: memberikan|object: buku bergambar|destination: kepada anak kecil."
+ },
+ "41:2:1": {
+  "jp": "topic:わたしは|destination:犬に|object:餌を|action:やります。",
+  "id": "topic:Saya|action: memberi makan|destination: anjing."
+ },
+ "41:2:2": {
+  "jp": "destination:花に|object:水を|action:やりました。",
+  "id": "topic:Saya|action: menyiram|destination: bunga."
+ },
+ "41:2:3": {
+  "jp": "topic:わたしは|destination:息子に|object:紙飛行機を|action:作ってやりました。",
+  "id": "topic:Saya|action: membuatkan|object: pesawat kertas|destination: untuk anak laki-laki saya."
+ },
+ "41:2:4": {
+  "jp": "topic:わたしは|destination:友達に|object:写真を|action:送ってあげました。",
+  "id": "topic:Saya|action: mengirimkan|object: foto|destination: kepada teman."
+ },
+ "41:2:5": {
+  "jp": "topic:わたしは|destination:妹に|object:花を|action:あげました。",
+  "id": "topic:Saya|action: memberikan|object: bunga|destination: kepada adik perempuan saya."
+ },
+ "41:2:6": {
+  "jp": "modifier:庭の|destination:木に|time:毎朝|object:水を|action:やります。",
+  "id": "topic:Saya|action: menyiram|destination: pohon|modifier: di taman|time: setiap pagi."
+ },
+ "41:3:0": {
+  "jp": "topic:わたしは|subject:先生に|object:作文を|action:直して|predicate:いただきました。",
+  "id": "topic:Saya|predicate: mendapat bantuan|subject: guru|-: untuk|action: mengoreksi|object: karangan saya."
+ },
+ "41:3:1": {
+  "jp": "subject:部長が|destination:わたしに|object:日本語を|action:教えて|predicate:くださいました。",
+  "id": "subject:Kepala bagian|predicate: berkenan|action: mengajari|destination: saya|object: bahasa Jepang."
+ },
+ "41:3:2": {
+  "jp": "subject:先生が|modifier:わたしの|destination:弟に|object:漢字を|action:説明して|predicate:くださいました。",
+  "id": "subject:Guru|predicate: berkenan|action: menjelaskan|object: kanji|destination: kepada adik laki-laki saya."
+ },
+ "41:3:3": {
+  "jp": "topic:わたしは|destination:娘に|object:自転車の乗り方を|action:教えて|predicate:やりました。",
+  "id": "topic:Saya|action: mengajari|destination: anak perempuan saya|object: cara mengendarai sepeda."
+ },
+ "41:3:4": {
+  "jp": "topic:わたしは|object:犬を|destination:散歩に|action:連れて行って|predicate:やりました。",
+  "id": "topic:Saya|action: mengajak|object: anjing|destination: berjalan-jalan."
+ },
+ "41:3:5": {
+  "jp": "subject:先生に|modifier:もう一度|action:説明して|predicate:いただきました。",
+  "id": "subject:Guru|predicate: berkenan|action: menjelaskannya|modifier: sekali lagi|destination: kepada saya."
+ },
+ "41:3:6": {
+  "jp": "topic:わたしは|destination:友達に|object:荷物を|action:持って|predicate:あげました。",
+  "id": "topic:Saya|action: membawakan|object: barang|destination: untuk teman."
+ },
+ "41:3:7": {
+  "jp": "topic:わたしは|object:子どもの宿題を|action:見て|predicate:やりました。",
+  "id": "topic:Saya|predicate: membantu|action: memeriksa|object: PR anak."
+ },
+ "41:4:0": {
+  "jp": "polite:すみませんが、|modifier:もう一度|action:説明して|predicate:くださいませんか。",
+  "id": "polite:Maaf,|predicate: bisakah Anda|action: menjelaskannya|modifier: sekali lagi?"
+ },
+ "41:4:1": {
+  "jp": "object:この漢字の読み方を|action:教えて|predicate:くださいませんか。",
+  "id": "predicate:Bisakah Anda|action: mengajari saya|object: cara membaca kanji ini?"
+ },
+ "41:4:2": {
+  "jp": "modifier:ちょっと|object:窓を|action:開けて|predicate:くださいませんか。",
+  "id": "predicate:Bisakah Anda|action: membuka|object: jendela|modifier: sebentar?"
+ },
+ "41:4:3": {
+  "jp": "time:あしたまでに|object:この書類を|action:確認して|predicate:くださいませんか。",
+  "id": "predicate:Bisakah Anda|action: memeriksa|object: dokumen ini|time: sebelum besok?"
+ },
+ "41:4:4": {
+  "jp": "polite:すみませんが、|modifier:もう少しゆっくり|action:話して|predicate:くださいませんか。",
+  "id": "polite:Maaf,|predicate: bisakah Anda|action: berbicara|modifier: sedikit lebih pelan?"
+ },
+ "41:4:5": {
+  "jp": "object:この書類の書き方を|action:説明して|predicate:くださいませんか。",
+  "id": "predicate:Bisakah Anda|action: menjelaskan|object: cara mengisi dokumen ini?"
+ },
+ "41:4:6": {
+  "jp": "object:駅までの道を|action:教えて|predicate:くださいませんか。",
+  "id": "predicate:Bisakah Anda|action: memberi tahu|object: jalan menuju stasiun?"
  }
 }
