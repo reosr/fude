@@ -3419,55 +3419,57 @@ function normalizeMinnaFormulaLabel(value: string): string {
  * Partikel dan bentuk tata bahasa Jepang tetap ditulis eksplisit.
  */
 function normalizeMinnaFormulaNotation(value: string): string {
-  return value
-    // Slot yang memiliki fungsi khusus ditangani lebih dahulu.
-    .replace(/\b(?:orang\/topik|subjek\/topik|topik\/subjek|topik\/orang)\s*\+\s*は/giu, "[KB1 (topik)] + は")
-    .replace(/\bbenda\/orang\s*\+\s*が/giu, "[KB (benda/orang)] + が")
-    .replace(/\bobjek\s*\+\s*を/giu, "[KB (objek)] + を")
-    .replace(/\btempat\s*\+\s*に/giu, "[KB (tempat)] + に")
-    .replace(/\btitik awal\s*\+\s*から/giu, "[KB1 (titik awal)] + から")
-    .replace(/\btitik akhir\s*\+\s*まで/giu, "[KB2 (titik akhir)] + まで")
-    .replace(/\bkendaraan(?:\/alat)?\s*\+\s*で/giu, "[KB (kendaraan/alat)] + で")
-    .replace(/\bperiode waktu\s*\+\s*に/giu, "[keterangan waktu] + に")
-    .replace(/\bjumlah\s*\+\s*の\s*\+\s*kata benda/giu, "[jumlah] + の + [KB]")
-    .replace(/\bkata benda kegiatan\s*\+\s*に/giu, "[KB (kegiatan)] + に")
-    // Istilah pembentukan kata kerja.
-    .replace(/\bpangkal\s+Vます\b/giu, "KKp")
-    .replace(/\bV\s*ます-stem\b/giu, "KKp")
-    .replace(/\bV([1-3])\s+bentuk\s+(kamus|ます|て|た|ない)/giu, "[KK$1 bentuk $2]")
-    .replace(/\bV\s+bentuk\s+(kamus|ます|て|た|ない)/giu, "[KK bentuk $1]")
-    .replace(/\bV\s*受身\b/gu, "[KK bentuk pasif]")
-    .replace(/\bV\s*kausatif\b/giu, "[KK bentuk kausatif]")
-    .replace(/\bV([1-3])\b/gu, "KK$1")
-    .replace(/\bN([1-3])\b/gu, "KB$1")
-    .replace(/\bV(ます|て|た|ない)/gu, "[KK bentuk $1]")
-    .replace(/\bV\b/gu, "[KK]")
-    .replace(/\bN\b/gu, "[KB]")
-    .replace(/\bN\s+verbal\b/giu, "[KB turunan dari KK]")
-    .replace(/\bkata kerja bentuk (kamus|ます|て|た|ない)\b/giu, "[KK bentuk $1]")
-    .replace(/\bbentuk kamus\b/giu, "[KK bentuk kamus]")
-    .replace(/\bbentuk potensial\b/giu, "[KK bentuk potensial]")
-    // Slot umum untuk unsur kalimat.
-    .replace(/\bkata benda\b/giu, "[KB]")
-    .replace(/\bkata kerja\b/giu, "[KK]")
-    .replace(/\bkata tanya\b/giu, "[KT]")
-    .replace(/\bperiode waktu\b/giu, "[keterangan waktu]")
-    .replace(/\blama waktu\b/giu, "[durasi]")
-    .replace(/\bbenda\/orang\b/giu, "[KB (benda/orang)]")
-    .replace(/\bobjek\b/giu, "[KB (objek)]")
-    .replace(/\btempat\b/giu, "[KB (tempat)]")
-    .replace(/\btitik awal\b/giu, "[KB1 (titik awal)]")
-    .replace(/\btitik akhir\b/giu, "[KB2 (titik akhir)]")
-    .replace(/\bpelaku\b/giu, "[KB (pelaku)]")
-    .replace(/\bpenerima\b/giu, "[KB (penerima)]")
-    .replace(/\bpemberi\b/giu, "[KB (pemberi)]")
-    .replace(/\borang\b/giu, "[KB (orang)]")
-    .replace(/\bsubjek\b/giu, "[KB (subjek)]")
-    .replace(/\btopik\b/giu, "[KB1 (topik)]")
-    .replace(/\bangka\b/giu, "[angka]")
-    .replace(/\bjumlah\b/giu, "[jumlah]")
-    .replace(/\bkelompok\b/giu, "[kelompok]")
-    .replace(/\ba-row\b/giu, "baris あ");
+  const protectedValues: string[] = [];
+  const protect = (text: string) => "\uE000" + (protectedValues.push(text) - 1) + "\uE001";
+
+  let result = value
+    // Slot majemuk: lindungi hasilnya agar tidak terkena penggantian istilah berikutnya.
+    .replace(/\b(?:orang\/topik|subjek\/topik|topik\/subjek|topik\/orang)\s*\+\s*は/giu, () => protect("[KB1 (topik)] + は"))
+    .replace(/\bbenda\/orang\s*\+\s*が/giu, () => protect("[KB (benda/orang)] + が"))
+    .replace(/\bobjek\s*\+\s*を/giu, () => protect("[KB (objek)] + を"))
+    .replace(/\btempat\s*\+\s*に/giu, () => protect("[KB (tempat)] + に"))
+    .replace(/\btitik awal\s*\+\s*から/giu, () => protect("[KB1 (titik awal)] + から"))
+    .replace(/\btitik akhir\s*\+\s*まで/giu, () => protect("[KB2 (titik akhir)] + まで"))
+    .replace(/\bkendaraan(?:\/alat)?\s*\+\s*で/giu, () => protect("[KB (kendaraan/alat)] + で"))
+    .replace(/\bperiode waktu\s*\+\s*に/giu, () => protect("[keterangan waktu] + に"))
+    .replace(/\bjumlah\s*\+\s*の\s*\+\s*kata benda/giu, () => protect("[jumlah] + の + [KB]"))
+    .replace(/\bkata benda kegiatan\s*\+\s*に/giu, () => protect("[KB (kegiatan)] + に"))
+    // Bentuk kata kerja dan singkatan N/V.
+    .replace(/\bpangkal\s+Vます/giu, () => protect("KKp"))
+    .replace(/\bV\s*ます-stem\b/giu, () => protect("KKp"))
+    .replace(/\bN\s+verbal\b/giu, () => protect("[KB turunan dari KK]"))
+    .replace(/\bV([1-3])\s+bentuk\s+(kamus|ます|て|た|ない)/giu, (_match, group, form) => protect("[KK" + group + " bentuk " + form + "]"))
+    .replace(/\bV\s+bentuk\s+(kamus|ます|て|た|ない)/giu, (_match, form) => protect("[KK bentuk " + form + "]"))
+    .replace(/\bV\s*受身/gu, () => protect("[KK bentuk pasif]"))
+    .replace(/\bV\s*kausatif\b/giu, () => protect("[KK bentuk kausatif]"))
+    .replace(/\bV([1-3])\b/gu, (_match, group) => protect("KK" + group))
+    .replace(/\bN([1-3])\b/gu, (_match, group) => protect("KB" + group))
+    .replace(/\bV(ます|て|た|ない)/gu, (_match, form) => protect("[KK bentuk " + form + "]"))
+    .replace(/\bV\b/gu, () => protect("[KK]"))
+    .replace(/\bN\b/gu, () => protect("[KB]"))
+    // Placeholder dan istilah fungsi kalimat.
+    .replace(/\bkata benda\b/giu, () => protect("[KB]"))
+    .replace(/\bkata kerja\b/giu, () => protect("[KK]"))
+    .replace(/\bkata tanya\b/giu, () => protect("[KT]"))
+    .replace(/\bperiode waktu\b/giu, () => protect("[keterangan waktu]"))
+    .replace(/\blama waktu\b/giu, () => protect("[durasi]"))
+    .replace(/\bbenda\/orang\b/giu, () => protect("[KB (benda/orang)]"))
+    .replace(/\bobjek\b/giu, () => protect("[KB (objek)]"))
+    .replace(/\btempat\b/giu, () => protect("[KB (tempat)]"))
+    .replace(/\btitik awal\b/giu, () => protect("[KB1 (titik awal)]"))
+    .replace(/\btitik akhir\b/giu, () => protect("[KB2 (titik akhir)]"))
+    .replace(/\bpelaku\b/giu, () => protect("[KB (pelaku)]"))
+    .replace(/\bpenerima\b/giu, () => protect("[KB (penerima)]"))
+    .replace(/\bpemberi\b/giu, () => protect("[KB (pemberi)]"))
+    .replace(/\borang\b/giu, () => protect("[KB (orang)]"))
+    .replace(/\bsubjek\b/giu, () => protect("[KB (subjek)]"))
+    .replace(/\btopik\b/giu, () => protect("[KB1 (topik)]"))
+    .replace(/\bangka\b/giu, () => protect("[angka]"))
+    .replace(/\bjumlah\b/giu, () => protect("[jumlah]"))
+    .replace(/\bkelompok\b/giu, () => protect("[kelompok]"))
+    .replace(/\ba-row\b/giu, () => protect("baris あ"));
+
+  return result.replace(/\uE000(\d+)\uE001/gu, (_match, index) => protectedValues[Number(index)] ?? "");
 }
 
 function normalizeMinnaFormulaSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
@@ -3475,8 +3477,7 @@ function normalizeMinnaFormulaSegments(segments: GrammarColorSegment[]): Grammar
     ...segment,
     text: normalizeMinnaFormulaNotation(segment.text),
   }));
-}
-function makeMinnaFormulaRows(
+}function makeMinnaFormulaRows(
   formula: string,
   targets: MinnaHighlightTarget[],
   fallbackRole: GrammarRole,
