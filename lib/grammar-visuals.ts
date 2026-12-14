@@ -5518,9 +5518,9 @@ function getMinnaSupplementalExampleTargets(
 
   for (const example of examples) {
     const visible = (example.kanji ?? "")
-      .replace(/<rt\\b[^>]*>[\\s\\S]*?<\\/rt>/giu, "")
+      .replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/giu, "")
       .replace(/<[^>]*>/gu, "")
-      .replace(/\\s+/gu, "")
+      .replace(/\s+/gu, "")
       .normalize("NFC");
     for (const match of visible.matchAll(durationPattern)) {
       const text = match[0];
