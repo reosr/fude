@@ -49,7 +49,7 @@ export default function JlptLevelCard({ level, image, featured = false, delay = 
     <SpotlightLink
       href={`/jlpt/${level}`}
       style={{ animationDelay: `${delay}ms` }}
-      className={`fude-home-jlpt-card fude-akari-photo-card fude-rise group relative flex w-full aspect-video h-auto flex-col items-center justify-center overflow-hidden rounded-xl border border-[#33312E] bg-[#1E1D1B] p-2 text-center transition-all hover:-translate-y-1 hover:border-[#B8860B] hover:shadow-xl hover:shadow-black/40 motion-reduce:transform-none motion-reduce:transition-none ${
+      className={`fude-home-jlpt-card fude-akari-photo-card fude-rise group relative flex h-36 flex-col items-center justify-center overflow-hidden rounded-xl border border-[#33312E] bg-[#1E1D1B] p-4 text-center transition-all hover:-translate-y-1 hover:border-[#B8860B] hover:shadow-xl hover:shadow-black/40 motion-reduce:transform-none motion-reduce:transition-none ${
         featured ? "col-span-2 md:col-span-1" : ""
       }`}
     >
@@ -57,16 +57,14 @@ export default function JlptLevelCard({ level, image, featured = false, delay = 
         src={image}
         alt=""
         fill
-        sizes={featured
-          ? "(max-width: 767px) 100vw, 20vw"
-          : "(max-width: 767px) 50vw, 20vw"}
-        quality={75}
+        sizes="(max-width: 768px) 50vw, 20vw"
+        unoptimized
         aria-hidden="true"
         className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-70 transition-all duration-500 group-hover:scale-110 group-hover:opacity-100"
       />
       <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
 
-      <span className="fude-akari-photo-card__title relative z-10 text-3xl font-black text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] transition-colors group-hover:text-[#B8860B]">
+      <span className="fude-akari-photo-card__title relative z-10 text-4xl font-black text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] transition-colors group-hover:text-[#B8860B]">
         {level}
       </span>
       <span className="fude-akari-photo-card__muted relative z-10 mt-1 text-[10px] font-bold uppercase tracking-widest text-white/80 drop-shadow-md">
@@ -74,7 +72,7 @@ export default function JlptLevelCard({ level, image, featured = false, delay = 
       </span>
 
       {done > 0 && (
-        <span className="fude-akari-photo-card__label absolute bottom-2 right-2 z-10 inline-flex items-center gap-1 rounded-full border border-[#B8860B]/50 bg-black/55 px-2 py-0.5 text-[9px] font-bold text-[#D9A82B] backdrop-blur-sm">
+        <span className="fude-akari-photo-card__label relative z-10 mt-2 inline-flex items-center gap-1 rounded-full border border-[#B8860B]/50 bg-black/55 px-2 py-0.5 text-[10px] font-bold text-[#D9A82B] backdrop-blur-sm">
           <Check size={10} aria-hidden="true" />
           {done} set selesai
         </span>
