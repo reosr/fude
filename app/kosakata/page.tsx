@@ -261,7 +261,7 @@ const playVocab = (kana: string, audioUrl?: string) => {
       animationFrame = window.requestAnimationFrame(() => {
         const columns = Math.max(
           1,
-          window.getComputedStyle(grid).gridTemplateColumns.trim().split(/\\s+/).length
+          window.getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length
         );
         const totalRows = Math.ceil(filteredVocab.length / columns);
         const gridTop = grid.getBoundingClientRect().top + window.scrollY;
