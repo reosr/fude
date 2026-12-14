@@ -4877,20 +4877,18 @@ export function getMinnaGrammarVisual(
   const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
   const targets = config ? getMinnaHighlightTargets(pattern, config) : [];
   const exampleTargets = targets.filter((target) => !target.formulaOnly);
-  const primaryTarget = exampleTargets.find((target) =>
-    examples.some((item) =>
-      highlightHtmlWithTargets((item.kanji ?? "").trim(), [target]).some((segment) => Boolean(segment.role)),
-    ),
-  );
-  const primaryRole = primaryTarget?.role ?? role;
+  // Warna utama terjemahan ditentukan oleh peran pola, bukan token pertama
+  // yang kebetulan muncul di contoh (misalnya あります dapat mengalahkan pola jumlah).
+  const primaryRole = role;
   const meaningTargets = getIndonesianMeaningTargets(pattern, primaryRole);
   const visualExamples = examples.map((item) => {
     // Sorot penanda pola pada kalimat Jepang dan padanan maknanya di bahasa Indonesia.
     const japanese = (item.kanji ?? "").trim();
     const translation = (item.id ?? item.translation ?? "").trim();
     return example(
-      japanese ? highlightHtmlWithTargets(japanese, exampleTargets, primaryRole) : [],
-      translation ? highlightHtmlWithTargets(translation, meaningTargets, primaryRole) : [],
+      // Jangan mewarnai seluruh kalimat sebagai fallback ketika token pola tidak ditemukan.
+      japanese ? highlightHtmlWithTargets(japanese, exampleTargets) : [],
+      translation ? highlightHtmlWithTargets(translation, meaningTargets) : [],
     );
   });
 
