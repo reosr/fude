@@ -3039,6 +3039,8 @@ type MinnaHighlightTarget = {
   text: string;
   role: GrammarRole;
   priority: number;
+  /** Partikel umum diwarnai pada rumus, tetapi tidak menentukan warna utama contoh. */
+  formulaOnly?: boolean;
 };
 
 const MINNA_HIGHLIGHT_STOPWORDS = new Set([
@@ -3051,6 +3053,7 @@ const MINNA_HIGHLIGHT_STOPWORDS = new Set([
 ]);
 
 const MINNA_COUNTERS = new Set(["つ", "人", "枚", "台", "本", "冊", "匹", "回", "階", "歳", "円"]);
+const MINNA_PARTICLES = new Set(["は", "が", "を", "に", "で", "と", "へ", "も", "の", "か"]);
 
 const MINNA_INFLECTION_VARIANTS: Record<string, string[]> = {
   "いただきます": ["いただきました", "いただきません", "いただく", "いただいた", "いただいて"],
@@ -3106,11 +3109,12 @@ function getMinnaHighlightTargets(
     const matches = rawText.match(/[ぁ-ゖァ-ヺー一-龯々]+/gu) ?? [];
     for (const text of matches) {
       if (MINNA_HIGHLIGHT_STOPWORDS.has(text)) continue;
-      // Partikel tunggal terlalu umum sebagai penanda pola; jangan sampai
-      // は／が／を mengambil alih warna utama contoh yang sedang dipelajari.
-      if (text.length === 1 && !MINNA_COUNTERS.has(text)) continue;
+      const formulaOnly = text.length === 1 && MINNA_PARTICLES.has(text);
+      if (text.length === 1 && !MINNA_COUNTERS.has(text) && !formulaOnly) continue;
       const existing = targets.get(text);
-      if (!existing || priority > existing.priority) targets.set(text, { text, role, priority });
+      if (!existing || priority > existing.priority) {
+        targets.set(text, { text, role, priority, ...(formulaOnly ? { formulaOnly: true } : {}) });
+      }
     }
   };
 
@@ -3130,7 +3134,12 @@ function getMinnaHighlightTargets(
     const addVariant = (text: string, priority: number) => {
       const existing = expanded.get(text);
       if (!existing || priority > existing.priority) {
-        expanded.set(text, { text, role: target.role, priority });
+        expanded.set(text, {
+          text,
+          role: target.role,
+          priority,
+          ...(target.formulaOnly ? { formulaOnly: true } : {}),
+        });
       }
     };
     addVariant(target.text, target.priority);
@@ -4865,7 +4874,8 @@ export function getMinnaGrammarVisual(
   const config = MINNA_ADDITIONAL_VISUALS[key];
   const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
   const targets = config ? getMinnaGrammarHighlightTargets(pattern, config) : [];
-  const primaryTarget = targets.find((target) =>
+  const exampleTargets = targets.filter((target) => !target.formulaOnly);
+  const primaryTarget = exampleTargets.find((target) =>
     examples.some((item) =>
       highlightHtmlWithTargets((item.kanji ?? "").trim(), [target]).some((segment) => Boolean(segment.role)),
     ),
@@ -4877,7 +4887,7 @@ export function getMinnaGrammarVisual(
     const japanese = (item.kanji ?? "").trim();
     const translation = (item.id ?? item.translation ?? "").trim();
     return example(
-      japanese ? highlightHtmlWithTargets(japanese, targets, primaryRole) : [],
+      japanese ? highlightHtmlWithTargets(japanese, exampleTargets, primaryRole) : [],
       translation ? highlightHtmlWithTargets(translation, meaningTargets, primaryRole) : [],
     );
   });
