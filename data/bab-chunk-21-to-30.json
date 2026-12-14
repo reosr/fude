@@ -3313,6 +3313,35 @@
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>全然<rt>ぜんぜん</rt></ruby> <ruby>寝<rt>ね</rt></ruby>られなかったんです。",
             "id": "Soalnya kemarin saya sama sekali tidak bisa tidur. (verba negatif lampau)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Apa fungsi んです?",
+            "paragraphs": [
+              "んです dipakai untuk memberikan penjelasan atau latar belakang yang dianggap penting dalam percakapan. Ungkapan ini sering muncul ketika seseorang menjawab pertanyaan “mengapa?”, menjelaskan alasan suatu keadaan, atau menyampaikan informasi yang membantu lawan bicara memahami situasi.",
+              "Bandingkan 行きません (saya tidak pergi) dengan 行かないんです (sebenarnya saya tidak pergi / soalnya saya tidak pergi). Bentuk kedua terasa seperti sedang memberi penjelasan, bukan hanya menyampaikan fakta."
+            ]
+          },
+          {
+            "heading": "Cara menyambungkan kata kerja dan KS-い",
+            "points": [
+              "Kata kerja bentuk biasa langsung diikuti んです: 行くんです、行かないんです、行ったんです、行かなかったんです.",
+              "KS-い juga langsung diikuti んです: 忙しいんです、忙しくないんです、忙しかったんです.",
+              "Jangan memakai bentuk sopan ます／です tepat sebelum んです. Ubah bagian tersebut ke bentuk biasa terlebih dahulu."
+            ]
+          },
+          {
+            "heading": "Hubungannya dengan のです",
+            "paragraphs": [
+              "んです merupakan bentuk percakapan yang umum dari のです. Dalam percakapan sehari-hari, んです terdengar alami; dalam tulisan atau situasi yang lebih formal, kamu dapat menjumpai のです.",
+              "Nuansanya bergantung pada konteks dan intonasi. んです bukan kata yang harus selalu diterjemahkan secara harfiah sebagai “sebenarnya” atau “soalnya”; pilih terjemahan yang paling alami."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk sopan です／ます langsung sebelum んです. Ubah kata kerja atau KS-い ke bentuk biasa.",
+          "Jangan menerjemahkan んです secara kaku pada setiap kalimat; nuansanya bergantung konteks.",
+          "Jangan menyamakan semua penggunaan んです dengan pertanyaan. Pola ini juga dipakai untuk memberi penjelasan."
         ]
       },
       {
@@ -3353,6 +3382,36 @@
             "kanji": "ここは <ruby>病院<rt>びょういん</rt></ruby>じゃなかったんです。",
             "id": "Sebenarnya tempat ini dahulu bukan rumah sakit. (kata benda negatif lampau)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Mengapa memakai なんです?",
+            "paragraphs": [
+              "KS-な dan kata benda membutuhkan bentuk khusus sebelum んです. Pada bentuk positif nonlampau, tambahkan な sehingga menjadi なんです: 静かなんです, 学生なんです.",
+              "Untuk bentuk negatif atau lampau, gunakan bentuk biasa yang sesuai lalu tambahkan んです: 静かじゃないんです, 静かだったんです, 学生じゃなかったんです."
+            ]
+          },
+          {
+            "heading": "Empat bentuk yang perlu dikenali",
+            "points": [
+              "KS-な positif: 静かなんです (sebenarnya tenang).",
+              "KS-な negatif: 静かじゃないんです (sebenarnya tidak tenang).",
+              "Kata benda positif: 学生なんです (sebenarnya pelajar).",
+              "Kata benda negatif/lampau: 学生じゃないんです／学生だったんです／学生じゃなかったんです."
+            ]
+          },
+          {
+            "heading": "Kesalahan yang sering terjadi",
+            "paragraphs": [
+              "Jangan menulis *静かだんです atau *学生だんです. Pada bentuk positif nonlampau, だ berubah menjadi な sebelum んです.",
+              "Perhatikan bahwa pola ini berbeda dari bentuk biasa di akhir kalimat. Kalimat biasa dapat memakai 静かだ atau 学生だ, tetapi sebelum んです gunakan 静かなんです dan 学生なんです."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menulis *静かだんです atau *学生だんです. Bentuk positif nonlampau memakai なんです.",
+          "Jangan menghilangkan んです ketika ingin memberikan penjelasan/latar belakang yang dimaksud oleh pola ini.",
+          "Bentuk negatif dan lampau mengikuti bentuk biasa masing-masing sebelum んです."
         ]
       },
       {
@@ -3376,7 +3435,49 @@
           {
             "kanji": "ちょっと お<ruby>聞<rt>き</rt></ruby>きしたいんですが……。",
             "id": "Sebenarnya ada yang ingin saya tanyakan..."
+          },
+          {
+            "kanji": "ちょっと お願いが あるんですが、手伝っていただけませんか。",
+            "id": "Sebenarnya ada permintaan kecil; bisakah Anda membantu saya?"
+          },
+          {
+            "kanji": "明日の会議について 聞きたいんですが、今 お時間が ありますか。",
+            "id": "Saya ingin bertanya tentang rapat besok; apakah Anda punya waktu sekarang?"
+          },
+          {
+            "kanji": "駅へ 行きたいんですが、道を 教えてください。",
+            "id": "Saya ingin pergi ke stasiun; tolong tunjukkan jalannya."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Membuka percakapan dengan んですが",
+            "paragraphs": [
+              "んですが digunakan untuk menjelaskan latar belakang singkat sebelum menyampaikan pertanyaan, permintaan, atau meminta saran. Dengan memberi konteks lebih dulu, maksud utama terdengar lebih halus dan tidak terlalu mendadak.",
+              "Contohnya, パソコンが動かないんですが、見ていただけませんか berarti “Komputer saya tidak berfungsi; bisakah Anda memeriksanya?”. Bagian pertama menjelaskan masalah, sedangkan bagian kedua menyampaikan permintaan."
+            ]
+          },
+          {
+            "heading": "Susunan kalimat",
+            "points": [
+              "Mulai dengan keadaan atau masalah dalam bentuk biasa + んです.",
+              "Tambahkan が sebagai penghubung yang melembutkan peralihan.",
+              "Lanjutkan dengan pertanyaan, permintaan, atau permintaan saran.",
+              "Dalam percakapan, kalimat dapat dibiarkan menggantung dengan … ketika pembicara berharap lawan bicara memahami maksud lanjutannya."
+            ]
+          },
+          {
+            "heading": "Apakah が selalu berarti tetapi?",
+            "paragraphs": [
+              "Tidak. Pada pola ini, が tidak selalu menunjukkan pertentangan yang kuat seperti “tetapi”. Fungsinya sering hanya menghubungkan latar belakang dengan maksud berikutnya secara halus.",
+              "Karena itu, terjemahan Indonesia bisa memakai titik koma, koma, atau bahkan tidak menerjemahkan が secara khusus."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap が pada んですが selalu berarti pertentangan yang kuat “tetapi”.",
+          "Jangan menyampaikan permintaan mendadak tanpa konteks jika maksudmu ingin melunakkannya; jelaskan latar belakang lebih dulu.",
+          "Jangan menggunakan bentuk sopan です／ます sebelum んですが untuk pola dasar ini."
         ]
       },
       {
@@ -3400,7 +3501,48 @@
           {
             "kanji": "ちょっと <ruby>気分<rt>きぶん</rt></ruby>が <ruby>悪<rt>わる</rt></ruby>いんです。",
             "id": "Saya merasa agak tidak enak badan."
+          },
+          {
+            "kanji": "A：どうしたんですか。<br>B：財布を なくしたんです。",
+            "id": "A: Ada apa? B: Saya kehilangan dompet."
+          },
+          {
+            "kanji": "A：顔色が 悪いですね。どうしたんですか。<br>B：ちょっと 熱が あるんです。",
+            "id": "A: Wajahmu terlihat pucat. Ada apa? B: Saya agak demam."
+          },
+          {
+            "kanji": "A：どうしたんですか。<br>B：約束の 時間を 間違えたんです。",
+            "id": "A: Ada apa? B: Saya salah mengira waktu janji."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Kapan bertanya どうしたんですか?",
+            "paragraphs": [
+              "Gunakan どうしたんですか ketika melihat seseorang atau suatu keadaan tampak tidak biasa dan kamu ingin mengetahui apa yang terjadi. Misalnya, seseorang tampak pucat, sedih, atau sedang kesulitan.",
+              "Ungkapan ini dapat diterjemahkan “Ada apa?” atau “Apa yang terjadi?”. Bentuk どうした merupakan bagian dari ungkapan tetap yang lazim dipakai untuk menanyakan keadaan."
+            ]
+          },
+          {
+            "heading": "Memahami jawaban dengan んです",
+            "points": [
+              "Jawaban biasanya menjelaskan alasan atau keadaan: 頭が痛いんです (Kepala saya sakit).",
+              "Untuk KS-な dan kata benda, gunakan bentuk なんです pada positif nonlampau: 気分が悪いんです.",
+              "Pertanyaan lanjutan dapat memperjelas keadaan, misalnya おなかが痛いんですか (Apakah perutmu sakit?)."
+            ]
+          },
+          {
+            "heading": "Perhatikan nada bicara",
+            "paragraphs": [
+              "Ungkapan ini biasanya menunjukkan perhatian atau keinginan memahami keadaan lawan bicara. Nada bicara yang lembut akan terdengar lebih peduli daripada nada yang terlalu tajam.",
+              "Jangan menganggap どうしたんですか sebagai pertanyaan yang selalu menuduh. Maknanya bergantung pada situasi dan cara mengucapkannya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap どうしたんですか hanya menanyakan tindakan; ungkapan ini menanyakan apa yang terjadi atau keadaan seseorang.",
+          "Jangan menjawab dengan informasi yang tidak menjelaskan keadaan yang ditanyakan.",
+          "Perhatikan nada bicara agar pertanyaan terdengar menunjukkan perhatian, bukan menginterogasi."
         ]
       },
       {
@@ -3424,7 +3566,49 @@
           {
             "kanji": "ここに <ruby>名前<rt>なまえ</rt></ruby>を <ruby>書<rt>か</rt></ruby>いていただけませんか。",
             "id": "Bisakah Anda menuliskan nama di sini?"
+          },
+          {
+            "kanji": "すみません、窓を 開けていただけませんか。",
+            "id": "Permisi, bisakah Anda membuka jendela?"
+          },
+          {
+            "kanji": "もう少し ゆっくり 話していただけませんか。",
+            "id": "Bisakah Anda berbicara sedikit lebih pelan?"
+          },
+          {
+            "kanji": "この 書類を 見ていただけませんか。",
+            "id": "Bisakah Anda memeriksa dokumen ini?"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Meminta bantuan dengan sangat sopan",
+            "paragraphs": [
+              "Vていただけませんか digunakan ketika ingin meminta seseorang melakukan sesuatu dengan sopan dan tidak memaksa. Ungkapan ini cocok kepada orang yang belum akrab, guru, senior, atau orang yang ingin dihormati.",
+              "いただく adalah bentuk rendah hati dari もらう. Dengan bentuk pertanyaan negatif いただけませんか, permintaan terasa seperti “Apakah Anda berkenan ...?”."
+            ]
+          },
+          {
+            "heading": "Cara membentuk permintaan",
+            "points": [
+              "Tentukan tindakan yang ingin diminta.",
+              "Ubah kata kerja ke bentuk て: 書きます → 書いて, 説明します → 説明して.",
+              "Tambahkan いただけませんか: 書いていただけませんか.",
+              "Pembuka seperti すみません membuat permintaan lebih alami, terutama ketika menyapa orang yang belum dikenal."
+            ]
+          },
+          {
+            "heading": "Bandingkan dengan てください",
+            "paragraphs": [
+              "Vてください berarti “tolong lakukan ...” dan merupakan permintaan sopan biasa. Vていただけませんか lebih halus karena menanyakan kesediaan lawan bicara untuk membantu.",
+              "Gunakan bentuk ini ketika ingin menjaga kesopanan. Namun, jangan mengira bentuk yang lebih panjang selalu wajib; pilih sesuai hubungan dan situasi."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan bentuk kamus langsung sebelum いただけませんか; kata kerja harus diubah ke bentuk て.",
+          "Jangan menganggap いただけませんか sama tingkat kesopanannya dengan てください; bentuk ini lebih halus.",
+          "Jangan melupakan pembuka seperti すみません ketika meminta bantuan kepada orang yang belum akrab."
         ]
       },
       {
@@ -3448,7 +3632,49 @@
           {
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>に <ruby>何<rt>なん</rt></ruby>と <ruby>言<rt>い</rt></ruby>ったらいいですか。",
             "id": "Apa yang sebaiknya saya katakan kepada guru?"
+          },
+          {
+            "kanji": "どの 電車に 乗ったらいいですか。",
+            "id": "Sebaiknya saya naik kereta yang mana?"
+          },
+          {
+            "kanji": "この 言葉は どう 読んだらいいですか。",
+            "id": "Bagaimana sebaiknya saya membaca kata ini?"
+          },
+          {
+            "kanji": "週末は 何を したらいいですか。",
+            "id": "Apa yang sebaiknya saya lakukan pada akhir pekan?"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Meminta saran dengan たらいいですか",
+            "paragraphs": [
+              "Kata tanya + Vたらいいですか digunakan ketika kamu tidak tahu tindakan apa yang sebaiknya dilakukan dan ingin meminta saran. Dalam bahasa Indonesia, maknanya “Sebaiknya saya ... bagaimana?” atau “Apa yang sebaiknya saya lakukan?”.",
+              "Kata tanya menunjukkan informasi yang ingin diketahui, sedangkan たらいいですか meminta rekomendasi atau petunjuk."
+            ]
+          },
+          {
+            "heading": "Cara membentuknya",
+            "points": [
+              "Ubah kata kerja ke bentuk た: 行きます → 行った, 飲みます → 飲んだ.",
+              "Tambahkan らいいですか: 行ったらいいですか.",
+              "Letakkan kata tanya di bagian yang ingin ditanyakan: どこで買ったらいいですか (Sebaiknya membeli di mana?).",
+              "Kata tanya yang umum dipakai antara lain 何, どこ, いつ, だれに, dan どう."
+            ]
+          },
+          {
+            "heading": "Membedakan saran dan izin",
+            "paragraphs": [
+              "Pola ini meminta saran tentang tindakan yang sebaiknya dilakukan, bukan meminta izin. Untuk meminta izin, gunakan pola seperti Vてもいいですか.",
+              "Jawaban dapat berupa saran langsung, misalnya 駅で買ったらいいですよ (Sebaiknya beli di stasiun)."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk kamus + たら tanpa mengubah kata kerja ke bentuk た lebih dahulu.",
+          "Jangan tertukar antara meminta saran (たらいいですか) dan meminta izin (てもいいですか).",
+          "Pastikan kata tanya ditempatkan pada bagian yang memang belum diketahui, misalnya どこで, いつ, atau 何を."
         ]
       }
     ],
@@ -3687,6 +3913,36 @@
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>泳<rt>およ</rt></ruby>げませんでした。",
             "id": "Kemarin saya tidak bisa berenang. (negatif lampau potensial)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Apa itu bentuk potensial?",
+            "paragraphs": [
+              "Bentuk potensial menyatakan kemampuan atau kemungkinan melakukan suatu tindakan. Dalam bahasa Indonesia, artinya dapat berupa “bisa” atau “dapat”. Contohnya 話せます berarti “bisa berbicara”.",
+              "Bentuk ini dibuat dari kata kerja, dan cara perubahannya berbeda menurut kelompok kata kerja. Karena itu, langkah pertama adalah mengenali apakah kata kerja termasuk Kelompok I, II, atau III."
+            ]
+          },
+          {
+            "heading": "Cara membentuk tiga kelompok",
+            "points": [
+              "Kelompok I: ubah bunyi akhir ke baris え lalu tambahkan る. Contoh: 書く → 書ける, 飲む → 飲める, 話す → 話せる.",
+              "Kelompok II: hilangkan る lalu tambahkan られる. Contoh: 食べる → 食べられる, 見る → 見られる.",
+              "Kelompok III: bentuk khusus する → できる dan 来る → 来られる (こられる).",
+              "Setelah menjadi bentuk potensial, bentuk sopannya dibuat seperti kata kerja Kelompok II: 書けます, 食べられます, できます."
+            ]
+          },
+          {
+            "heading": "Partikel pada kalimat potensial",
+            "paragraphs": [
+              "Dalam pola dasar, hal yang dapat dilakukan sering ditandai が: 日本語が話せます. Pada kata kerja asal, objek biasanya memakai を, tetapi dalam kalimat potensial が sering digunakan untuk menandai hal yang mampu dilakukan.",
+              "Jangan menganggap semua kata kerja bisa diubah hanya dengan menambahkan られる. Perhatikan kelompok dan bentuk khususnya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan membentuk semua kata kerja dengan aturan yang sama; kenali Kelompok I, II, dan III terlebih dahulu.",
+          "Jangan menambahkan られる pada semua kata kerja. Kelompok I memakai perubahan ke baris え + る.",
+          "Pada pola dasar, hal yang mampu dilakukan sering ditandai が, bukan otomatis を seperti kalimat tindakan biasa."
         ]
       },
       {
@@ -3718,7 +3974,42 @@
           {
             "kanji": "この <ruby>図書館<rt>としょかん</rt></ruby>で CDが <ruby>聞<rt>き</rt></ruby>けます。",
             "id": "Di perpustakaan ini CD dapat didengarkan. (kesempatan/kemampuan: 聞ける)"
+          },
+          {
+            "kanji": "山の 上から 町の 明かりが 見えます。",
+            "id": "Dari atas gunung, lampu-lampu kota terlihat."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Melihat dan mendengar tanpa disengaja",
+            "paragraphs": [
+              "見えます dan 聞こえます menyatakan bahwa sesuatu tertangkap oleh indra secara alami: objek terlihat oleh mata atau suara terdengar oleh telinga. Pola ini tidak menekankan usaha sengaja untuk melihat atau mendengar.",
+              "Contohnya, 窓から海が見えます berarti laut terlihat dari jendela. 隣の部屋から音が聞こえます berarti suara terdengar dari kamar sebelah."
+            ]
+          },
+          {
+            "heading": "Perbedaan dengan bentuk potensial",
+            "points": [
+              "見えます: sesuatu terlihat atau masuk ke dalam pandangan.",
+              "見られます: seseorang bisa/mendapat kesempatan untuk melihat sesuatu.",
+              "聞こえます: suara terdengar dengan sendirinya.",
+              "聞けます: seseorang bisa atau mendapat kesempatan untuk mendengarkan sesuatu.",
+              "Gunakan が untuk benda atau suara yang terlihat/terdengar. Sumber atau arah dapat ditandai dengan から."
+            ]
+          },
+          {
+            "heading": "Perhatikan sumber dan keadaan",
+            "paragraphs": [
+              "Pola ini sering dipakai untuk pemandangan, suara orang, musik yang terdengar dari ruangan lain, atau hal yang terlihat dari suatu tempat.",
+              "Jangan tertukar antara sesuatu yang terdengar tanpa usaha khusus dan kegiatan mendengarkan secara sengaja."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menyamakan 見えます dengan 見られます. Yang pertama berarti terlihat, yang kedua berarti bisa/mendapat kesempatan melihat.",
+          "Jangan menyamakan 聞こえます dengan 聞けます. Yang pertama berarti terdengar, yang kedua berarti bisa/mendapat kesempatan mendengar.",
+          "Jangan memakai を untuk hal yang tertangkap indra pada pola dasar ini; gunakan が."
         ]
       },
       {
@@ -3746,7 +4037,44 @@
           {
             "kanji": "わたしは <ruby>日本語<rt>にほんご</rt></ruby>が できます。",
             "id": "Saya bisa berbahasa Jepang. (arti berbeda: memiliki kemampuan)"
+          },
+          {
+            "kanji": "大学の 近くに 大きな 図書館が できました。",
+            "id": "Sebuah perpustakaan besar telah dibangun di dekat universitas."
+          },
+          {
+            "kanji": "この 駅の 前に 新しい カフェが できます。",
+            "id": "Sebuah kafe baru akan dibuka di depan stasiun ini."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Arti できます pada pola ini",
+            "paragraphs": [
+              "できます memiliki beberapa arti. Dalam pola ini, kata tersebut menyatakan bahwa sesuatu telah selesai dibuat, dibentuk, dibangun, atau mulai tersedia. Contohnya, 駅の前にスーパーができました berarti sebuah supermarket telah dibangun/dibuka di depan stasiun.",
+              "Tempat kemunculan atau pembangunan biasanya ditandai に, sedangkan benda atau fasilitas yang terbentuk ditandai が."
+            ]
+          },
+          {
+            "heading": "Membedakan dua arti できます",
+            "points": [
+              "駅の前に店ができます: sebuah toko akan dibangun/dibuka di depan stasiun.",
+              "日本語ができます: saya bisa berbahasa Jepang.",
+              "Pada arti “terbentuk/dibangun”, yang menjadi subjek adalah benda atau fasilitas baru. Pada arti kemampuan, yang disebut adalah keterampilan atau hal yang dapat dilakukan."
+            ]
+          },
+          {
+            "heading": "Bentuk waktu",
+            "paragraphs": [
+              "できます dapat menyatakan sesuatu yang akan ada atau tersedia. できました menyatakan sesuatu sudah selesai dibangun atau terbentuk.",
+              "Perhatikan konteks dan kata benda yang mengikutinya supaya tidak tertukar dengan arti kemampuan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan tertukar antara できます yang berarti “terbentuk/dibangun” dan できます yang berarti “mampu melakukan”.",
+          "Jangan menempatkan lokasi dengan partikel yang tidak sesuai; lokasi kemunculan biasanya ditandai に.",
+          "Perhatikan bentuk waktunya: できます dapat menyatakan akan tersedia/dibangun, sedangkan できました berarti sudah terbentuk."
         ]
       },
       {
@@ -3774,7 +4102,45 @@
           {
             "kanji": "<ruby>漢字<rt>かんじ</rt></ruby>は <ruby>百<rt>ひゃく</rt></ruby>ぐらいしか <ruby>読<rt>よ</rt></ruby>めません。",
             "id": "Saya hanya bisa membaca sekitar seratus kanji."
+          },
+          {
+            "kanji": "財布には 五百円しか ありません。",
+            "id": "Di dompet hanya ada 500 yen."
+          },
+          {
+            "kanji": "今日は 水しか 飲みませんでした。",
+            "id": "Hari ini saya hanya minum air."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Fungsi しか",
+            "paragraphs": [
+              "しか membatasi jumlah atau pilihan dan menekankan bahwa hanya hal yang disebutkan itulah yang ada, tersedia, atau dapat dilakukan. Dalam bahasa Indonesia, biasanya diterjemahkan “hanya”.",
+              "Ciri pentingnya adalah しか harus dipasangkan dengan predikat negatif. Walaupun bentuk Jepang negatif, terjemahan Indonesianya bisa positif: 百円しかありません berarti “Hanya ada seratus yen”."
+            ]
+          },
+          {
+            "heading": "Cara menyusun kalimat",
+            "points": [
+              "Letakkan benda, orang, atau jumlah yang dibatasi sebelum しか.",
+              "Gunakan predikat negatif setelahnya, misalnya ありません, いません, 話せません, atau 分かりません.",
+              "Contoh: 一人しかいません (hanya ada satu orang), 水しか飲みません (hanya minum air).",
+              "Bila ingin menyatakan “hanya” dengan kalimat positif, だけ dapat digunakan dalam konteks yang sesuai."
+            ]
+          },
+          {
+            "heading": "Bedakan dengan だけ",
+            "paragraphs": [
+              "だけ cenderung lebih netral dan dapat dipakai dengan predikat positif maupun negatif. しか memberi penekanan bahwa pilihan lain tidak ada atau tidak dilakukan, sehingga predikatnya berbentuk negatif.",
+              "Jangan menerjemahkan bentuk negatif しか secara kata per kata. Perhatikan makna keseluruhannya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai predikat positif setelah しか. Gunakan bentuk negatif seperti ありません, いません, atau 話せません.",
+          "Jangan menerjemahkan kalimat Jepang secara kata per kata hingga hasil Indonesianya terdengar negatif; makna keseluruhan sering “hanya”.",
+          "Jangan menyamakan しか dan だけ. しか membutuhkan predikat negatif dan memberi penekanan lebih kuat."
         ]
       }
     ],
@@ -3956,7 +4322,45 @@
           {
             "kanji": "<ruby>働<rt>はたら</rt></ruby>きながら、<ruby>大学<rt>だいがく</rt></ruby>で <ruby>勉強<rt>べんきょう</rt></ruby>しています。",
             "id": "Saya kuliah sambil bekerja."
+          },
+          {
+            "kanji": "新聞を 読みながら、朝ご飯を 食べます。",
+            "id": "Saya sarapan sambil membaca koran."
+          },
+          {
+            "kanji": "音楽を 聞きながら、部屋を 掃除します。",
+            "id": "Saya membersihkan kamar sambil mendengarkan musik."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Dua kegiatan yang berlangsung bersamaan",
+            "paragraphs": [
+              "ながら digunakan untuk menggabungkan dua kegiatan yang dilakukan pada waktu yang sama oleh subjek yang sama. Kegiatan sebelum ながら menjadi kegiatan pendamping, sedangkan kata kerja di akhir kalimat menunjukkan kegiatan utama.",
+              "Contohnya, 音楽を聞きながら勉強します berarti “Saya belajar sambil mendengarkan musik”. Kegiatan utamanya adalah belajar."
+            ]
+          },
+          {
+            "heading": "Cara membentuk Vます-stem + ながら",
+            "points": [
+              "Ambil kata kerja bentuk ます.",
+              "Hilangkan ます untuk mendapatkan pangkalnya.",
+              "Tambahkan ながら: 聞きます → 聞きながら, 飲みます → 飲みながら, 見ます → 見ながら.",
+              "Letakkan kegiatan utama setelah ながら dan gunakan bentuk waktu/sopan yang sesuai pada kata kerja terakhir."
+            ]
+          },
+          {
+            "heading": "Subjek kedua kegiatan",
+            "paragraphs": [
+              "Dalam penggunaan dasar, kedua kegiatan dilakukan oleh orang atau subjek yang sama. Karena itu, jangan menggunakan ながら untuk dua tindakan yang dilakukan oleh dua orang berbeda.",
+              "Ingat bahwa ながら tidak dibentuk dari bentuk て. 読みます menjadi 読みながら, bukan *読んでながら."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai bentuk て sebelum ながら. Gunakan pangkal bentuk ます + ながら.",
+          "Jangan lupa bahwa kedua kegiatan pada pola dasar ini dilakukan oleh subjek yang sama.",
+          "Kegiatan utama berada setelah ながら; jangan membalik fokus tanpa memahami susunannya."
         ]
       },
       {
@@ -3993,6 +4397,36 @@
             "kanji": "<ruby>去年<rt>きょねん</rt></ruby>は あまり <ruby>運動<rt>うんどう</rt></ruby>していませんでした。",
             "id": "Tahun lalu saya tidak terlalu rutin berolahraga. (negatif lampau ていませんでした)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "ています sebagai kebiasaan atau pekerjaan",
+            "paragraphs": [
+              "Pada pola ini, ています menggambarkan kegiatan yang dilakukan berulang, pekerjaan yang sedang dijalani, atau aktivitas yang berlangsung dalam suatu periode. Ini berbeda dari arti “sedang melakukan sekarang” yang dipelajari sebelumnya.",
+              "Contohnya, 毎朝ジョギングをしています berarti “Saya rutin berjoging setiap pagi”. Keterangan seperti 毎朝, 毎週, 最近, atau nama tempat kerja membantu menunjukkan makna kebiasaan atau pekerjaan."
+            ]
+          },
+          {
+            "heading": "Bentuk positif, negatif, dan lampau",
+            "points": [
+              "Positif: Vて + います, misalnya 働いています (bekerja).",
+              "Negatif: Vて + いません, misalnya 運動していません (tidak rutin berolahraga).",
+              "Lampau: Vて + いました, misalnya 大阪で働いていました (dahulu bekerja di Osaka).",
+              "Negatif lampau: Vて + いませんでした, misalnya 運動していませんでした (dahulu tidak rutin berolahraga)."
+            ]
+          },
+          {
+            "heading": "Membaca konteks dengan benar",
+            "paragraphs": [
+              "Jika kalimat menyebut kebiasaan atau pekerjaan, ています tidak harus berarti tindakan sedang terjadi tepat saat ini. Ayah bekerja di perusahaan perjalanan dapat dinyatakan dengan 旅行社で働いています meskipun ayah sedang libur hari ini.",
+              "Gunakan keterangan waktu dan konteks untuk menentukan apakah ています berarti kebiasaan, pekerjaan, tindakan yang sedang berlangsung, atau keadaan hasil."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan selalu menerjemahkan ています sebagai kegiatan yang sedang terjadi tepat saat ini. Pada bab ini, maknanya kebiasaan atau pekerjaan.",
+          "Jangan mengabaikan keterangan waktu seperti 毎朝／毎週 yang memberi petunjuk makna kebiasaan.",
+          "Ingat bentuk lampau dan negatifnya: ていました／ていませんでした."
         ]
       },
       {
@@ -4024,7 +4458,42 @@
           {
             "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>は <ruby>難<rt>むずか</rt></ruby>しいし、<ruby>漢字<rt>かんじ</rt></ruby>も <ruby>多<rt>おお</rt></ruby>いです。",
             "id": "Bahasa Jepang sulit, dan kanjinya juga banyak."
+          },
+          {
+            "kanji": "この 町は 静かだし、駅も 近いし、住みやすいです。",
+            "id": "Kota ini tenang dan stasiunnya juga dekat, jadi nyaman untuk ditinggali."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyebut beberapa alasan atau ciri dengan し",
+            "paragraphs": [
+              "し digunakan untuk menyebut lebih dari satu alasan, keadaan, atau ciri. Dengan menyebut beberapa hal, pembicara menunjukkan alasan yang mendukung kesimpulan atau pendapatnya.",
+              "Contohnya, 安いし、おいしいし、よく行きます berarti “Murah dan enak, jadi saya sering pergi”. Dua alasan mendukung tindakan pada bagian akhir."
+            ]
+          },
+          {
+            "heading": "Cara menyambungkan tiap jenis kata",
+            "points": [
+              "Kata kerja memakai bentuk biasa + し: 行くし, 行かないし.",
+              "KS-い memakai bentuk biasa + し: 安いし, 高かったし.",
+              "KS-な memakai だ + し pada bentuk positif: 静かだし.",
+              "Kata benda memakai だ + し pada bentuk positif: 日曜日だし.",
+              "Setelah satu atau beberapa klausa + し, kamu dapat menambahkan kesimpulan."
+            ]
+          },
+          {
+            "heading": "Nuansa daftar yang terbuka",
+            "paragraphs": [
+              "し sering memberi kesan bahwa alasan yang disebutkan bukan satu-satunya alasan. Pembicara bisa menyebut dua hal yang paling penting tanpa harus membuat daftar lengkap.",
+              "Pola ini juga dapat dipakai satu kali untuk memberi satu alasan yang kuat, sementara alasan lain dipahami dari konteks."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai です／ます sebelum し pada pola bentuk biasa ini.",
+          "Jangan lupa だ sebelum し pada KS-な dan kata benda positif: 静かだし／学生だし.",
+          "Jangan menganggap し hanya berarti “dan”; ia sering menyusun alasan atau ciri yang mendukung kesimpulan."
         ]
       },
       {
@@ -4048,7 +4517,49 @@
           {
             "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>なのに、<ruby>会社<rt>かいしゃ</rt></ruby>へ <ruby>行<rt>い</rt></ruby>かなければなりません。",
             "id": "Padahal hari Minggu, saya harus pergi ke kantor."
+          },
+          {
+            "kanji": "雨が 降っているのに、子供たちは 外で 遊んでいます。",
+            "id": "Padahal hujan sedang turun, anak-anak bermain di luar."
+          },
+          {
+            "kanji": "薬を 飲んだのに、熱が 下がりません。",
+            "id": "Padahal sudah minum obat, demamnya tidak turun."
+          },
+          {
+            "kanji": "彼は 若いのに、経験が 豊富です。",
+            "id": "Padahal masih muda, pengalamannya banyak."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyatakan hasil yang berlawanan dengan harapan",
+            "paragraphs": [
+              "のに digunakan ketika kenyataan pada bagian kedua bertentangan dengan dugaan, harapan, atau keadaan yang diperkirakan dari bagian pertama. Terjemahannya sering “padahal” atau “meskipun ..., ternyata ...”.",
+              "Pola ini dapat membawa nuansa heran, kecewa, atau tidak puas, bergantung pada konteks. Bagian ini adalah pengayaan, bukan pola inti Bab 28."
+            ]
+          },
+          {
+            "heading": "Cara menyambungkan jenis kata",
+            "points": [
+              "Kata kerja dan KS-い memakai bentuk biasa + のに: 勉強したのに, 高いのに.",
+              "KS-な memakai な + のに: 静かなのに.",
+              "Kata benda memakai な + のに: 日曜日なのに.",
+              "Klausa kedua menyatakan hasil atau kenyataan yang tidak sesuai dengan harapan."
+            ]
+          },
+          {
+            "heading": "Bedakan dari し",
+            "paragraphs": [
+              "し digunakan untuk menambahkan alasan atau ciri yang mendukung kesimpulan. のに justru menandai adanya pertentangan antara harapan dan kenyataan.",
+              "Jangan menyamakan keduanya hanya karena sama-sama menghubungkan dua klausa."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan のに untuk menambahkan alasan seperti し; のに menyatakan pertentangan antara harapan dan kenyataan.",
+          "Jangan lupa な sebelum のに untuk KS-な dan kata benda: 静かなのに／日曜日なのに.",
+          "Ingat bahwa のに pada bagian ini adalah pengayaan, bukan pola inti Bab 28."
         ]
       }
     ],
@@ -4223,6 +4734,35 @@
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは もう <ruby>結婚<rt>けっこん</rt></ruby>しています。",
             "id": "Tanaka sudah menikah. (keadaan hasil)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Keadaan sekarang sebagai hasil perubahan",
+            "paragraphs": [
+              "Pola ini menggunakan kata kerja intransitif (自動詞) bentuk て + います untuk menggambarkan keadaan yang masih terlihat sekarang sebagai hasil dari perubahan sebelumnya.",
+              "Contohnya, 窓が開いています berarti “Jendelanya terbuka”. Kalimat ini menjelaskan keadaan jendela sekarang, bukan tindakan seseorang yang sedang membuka jendela."
+            ]
+          },
+          {
+            "heading": "Mengenali kata kerja intransitif",
+            "points": [
+              "Kata kerja intransitif menyatakan perubahan atau keadaan pada subjek. Contohnya 開く (terbuka), 閉まる (tertutup), 消える (padam), dan 壊れる (rusak).",
+              "Benda yang mengalami perubahan biasanya ditandai が.",
+              "Bentuk て + います menjelaskan hasil yang masih berlangsung: 電気が消えています (lampu dalam keadaan padam)."
+            ]
+          },
+          {
+            "heading": "Bedakan dari tindakan yang sedang berlangsung",
+            "paragraphs": [
+              "Pada bentuk hasil, fokusnya adalah keadaan benda. Pada tindakan yang sedang berlangsung, fokusnya adalah kegiatan yang sedang dilakukan pelaku.",
+              "Bandingkan ドアが開いています (pintu terbuka) dengan ドアを開けています (seseorang sedang membuka/menahan pintu terbuka), sesuai konteks."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan kata kerja transitif untuk pola dasar keadaan hasil ini; gunakan kata kerja intransitif.",
+          "Jangan menafsirkan setiap ています sebagai tindakan yang sedang dilakukan. Di sini maknanya keadaan hasil.",
+          "Benda yang mengalami perubahan biasanya ditandai が."
         ]
       },
       {
@@ -4246,7 +4786,48 @@
           {
             "kanji": "<ruby>電気<rt>でんき</rt></ruby>は <ruby>消<rt>き</rt></ruby>えています。テレビは ついています。",
             "id": "Lampunya mati. Televisinya menyala."
+          },
+          {
+            "kanji": "この 店は 閉まっていますが、隣の 店は 開いています。",
+            "id": "Toko ini tutup, tetapi toko sebelah buka."
+          },
+          {
+            "kanji": "電車は 止まっています。バスは 動いています。",
+            "id": "Kereta sedang berhenti. Bus sedang berjalan."
+          },
+          {
+            "kanji": "この ドアは 閉まっています。あの 窓は 開いています。",
+            "id": "Pintu ini tertutup. Jendela itu terbuka."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menjadikan benda sebagai topik dengan は",
+            "paragraphs": [
+              "Pola dasarnya sama dengan が + Vている pada keadaan hasil. Perbedaannya, は digunakan ketika benda yang dibicarakan sudah diketahui atau ingin dibandingkan dengan benda lain.",
+              "Contohnya, 窓は開いています berarti “Kalau jendelanya, terbuka”. Pembicara sedang menyoroti jendela sebagai topik, bukan memperkenalkan keadaan baru."
+            ]
+          },
+          {
+            "heading": "Perbedaan は dan が",
+            "points": [
+              "が sering digunakan untuk memperkenalkan benda atau keadaan sebagai informasi baru: 窓が開いています.",
+              "は menyoroti benda yang sedang dibicarakan atau membandingkannya: 窓は開いていますが、ドアは閉まっています.",
+              "Kata kerjanya tetap intransitif; yang berubah adalah fokus kalimat dan cara menyajikan informasi."
+            ]
+          },
+          {
+            "heading": "Membaca kalimat perbandingan",
+            "paragraphs": [
+              "Kalimat seperti ドアは閉まっていますが、窓は開いています membandingkan dua keadaan: pintu tertutup, sedangkan jendela terbuka.",
+              "Jangan menganggap は mengganti jenis kata kerja. Benda tetap berada dalam keadaan hasil dari perubahan sebelumnya."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap は mengubah kata kerja menjadi transitif; kata kerjanya tetap intransitif.",
+          "Jangan memakai が dan は sekaligus pada satu benda tanpa alasan struktur yang jelas.",
+          "Gunakan は saat benda sudah menjadi topik atau dibandingkan; が sering memperkenalkan informasi baru."
         ]
       },
       {
@@ -4274,7 +4855,45 @@
           {
             "kanji": "<ruby>仕事<rt>しごと</rt></ruby>を <ruby>早<rt>はや</rt></ruby>く <ruby>終<rt>お</rt></ruby>わらせてしまいました。",
             "id": "Saya sudah menyelesaikan pekerjaan lebih awal."
+          },
+          {
+            "kanji": "レポートを 今日中に 書いてしまいます。",
+            "id": "Saya akan menyelesaikan laporan hari ini."
+          },
+          {
+            "kanji": "部屋を きれいに 掃除してしまいました。",
+            "id": "Saya sudah menyelesaikan bersih-bersih kamar."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menekankan tindakan sampai selesai",
+            "paragraphs": [
+              "てしまいます／てしまいました dapat menekankan bahwa suatu pekerjaan atau tindakan diselesaikan sepenuhnya. Pada penggunaan ini, nuansanya dapat netral dan tidak harus menunjukkan penyesalan.",
+              "Contohnya, 宿題を全部してしまいました berarti “Saya sudah menyelesaikan seluruh PR”. Fokusnya adalah pekerjaan sudah tuntas."
+            ]
+          },
+          {
+            "heading": "Bentuk sekarang dan lampau",
+            "points": [
+              "Vて + しまいます dapat menyatakan bahwa tindakan akan dituntaskan atau diselesaikan.",
+              "Vて + しまいました menyatakan tindakan sudah selesai.",
+              "Dalam percakapan akrab, てしまう sering menjadi ちゃう dan でしまう menjadi じゃう.",
+              "Perhatikan kata kerja sebelum しまう: 食べてしまう → 食べちゃう; 飲んでしまう → 飲んじゃう."
+            ]
+          },
+          {
+            "heading": "Makna ditentukan konteks",
+            "paragraphs": [
+              "Kalimat yang sama dapat terdengar netral jika tindakan memang sengaja diselesaikan, atau bernuansa penyesalan jika hasilnya tidak diinginkan.",
+              "Jangan langsung menerjemahkan semua てしまいました sebagai “sayangnya”. Perhatikan situasi dan perasaan pembicara."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap てしまいました selalu berarti penyesalan. Pola ini juga dapat menekankan bahwa pekerjaan selesai sepenuhnya.",
+          "Jangan lupa bentuk て sebelum しまいます／しまいました.",
+          "Bentuk percakapan ちゃう／じゃう bersifat akrab dan tidak cocok untuk situasi formal."
         ]
       },
       {
@@ -4315,6 +4934,35 @@
             "kanji": "ジュースを <ruby>全部<rt>ぜんぶ</rt></ruby> <ruby>飲<rt>の</rt></ruby>んじゃった。",
             "id": "Aku terlanjur menghabiskan semua jus. (percakapan akrab; 飲んでしまった → 飲んじゃった)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Nuansa tidak sengaja atau menyesal",
+            "paragraphs": [
+              "てしまいました juga dapat menyatakan bahwa sesuatu terjadi di luar keinginan pembicara atau menimbulkan penyesalan. Contohnya kehilangan dompet, lupa membawa barang, menghapus pesan penting, atau datang terlambat.",
+              "Pola ini sama dengan penggunaan untuk tindakan yang tuntas. Nuansa penyesalan muncul dari konteks kejadian, bukan dari bentuk しまいました saja."
+            ]
+          },
+          {
+            "heading": "Bentuk percakapan akrab",
+            "points": [
+              "～てしまった dapat disingkat menjadi ～ちゃった: 食べてしまった → 食べちゃった.",
+              "～でしまった dapat disingkat menjadi ～じゃった: 飲んでしまった → 飲んじゃった.",
+              "Bentuk pendek ini sangat akrab/kasual dan tidak cocok untuk situasi resmi atau kepada orang yang perlu dihormati."
+            ]
+          },
+          {
+            "heading": "Menyampaikan kesalahan dengan jelas",
+            "paragraphs": [
+              "Keterangan seperti うっかり (tanpa sadar/lalai) atau 間違えて (karena keliru) dapat memperjelas bahwa kejadian tidak disengaja.",
+              "Terjemahkan sesuai situasi: “terlanjur”, “tidak sengaja”, “sayangnya”, atau cukup bentuk lampau biasa bila tidak ada nuansa khusus."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menganggap しまいました selalu menandakan kejadian buruk; konteks yang menimbulkan nuansa menyesal.",
+          "Jangan memakai bentuk kasual ちゃった／じゃった kepada orang yang perlu dihormati atau dalam situasi resmi.",
+          "Jangan tertukar dengan makna tuntas yang netral; lihat apakah tindakan memang selesai sesuai rencana atau justru tidak diinginkan."
         ]
       },
       {
@@ -4342,7 +4990,44 @@
           {
             "kanji": "<ruby>誰<rt>だれ</rt></ruby>かが <ruby>窓<rt>まど</rt></ruby>を <ruby>閉<rt>し</rt></ruby>めました。<ruby>窓<rt>まど</rt></ruby>が <ruby>閉<rt>し</rt></ruby>まりました。",
             "id": "Seseorang menutup jendela. Jendelanya tertutup. (閉める／閉まる)"
+          },
+          {
+            "kanji": "母が ドアを 閉めました。ドアが 閉まりました。",
+            "id": "Ibu menutup pintu. Pintunya tertutup. (閉める／閉まる)"
+          },
+          {
+            "kanji": "だれかが 電気を つけました。電気が つきました。",
+            "id": "Seseorang menyalakan lampu. Lampunya menyala. (つける／つく)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Apa bedanya transitif dan intransitif?",
+            "paragraphs": [
+              "Kata kerja transitif (他動詞) menyatakan tindakan yang dilakukan seseorang terhadap suatu objek. Kata kerja intransitif (自動詞) menyatakan perubahan atau keadaan yang terjadi pada subjek tanpa objek langsung.",
+              "Contohnya, 開ける berarti membuka sesuatu, sedangkan 開く berarti terbuka. Perhatikan siapa yang melakukan tindakan dan benda mana yang mengalami perubahan."
+            ]
+          },
+          {
+            "heading": "Partikel yang sering dipakai",
+            "points": [
+              "Pada kalimat transitif, pelaku/topik sering memakai は dan benda yang dikenai tindakan memakai を: 母が電気を消しました.",
+              "Pada kalimat intransitif, benda yang berubah sering memakai が: 電気が消えました.",
+              "Pasangan kata kerja harus dipelajari sebagai pasangan. Tidak ada satu aturan akhiran yang dapat menebak semua pasangan secara pasti."
+            ]
+          },
+          {
+            "heading": "Hubungannya dengan ています",
+            "paragraphs": [
+              "Perbedaan ini membantu memahami Bab 29. Keadaan hasil biasanya menggunakan kata kerja intransitif: 窓が開いています.",
+              "Jika ingin menyebut tindakan yang sengaja dilakukan seseorang sebagai persiapan, bentuk transitif dan pola てあります pada Bab 30 memiliki fungsi yang berbeda."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menukar fungsi transitif dan intransitif. Transitif memiliki pelaku yang melakukan tindakan pada objek; intransitif menjelaskan perubahan pada subjek.",
+          "Perhatikan partikel: objek transitif biasanya memakai を, sedangkan benda yang berubah pada intransitif sering memakai が.",
+          "Jangan mengira semua pasangan memiliki pola akhiran yang sama; pelajari pasangan kata kerja sebagai kosakata."
         ]
       }
     ],
@@ -4524,7 +5209,45 @@
           {
             "kanji": "<ruby>玄関<rt>げんかん</rt></ruby>に <ruby>傘<rt>かさ</rt></ruby>が <ruby>用意<rt>ようい</rt></ruby>してあります。",
             "id": "Payung sudah disiapkan di pintu masuk."
+          },
+          {
+            "kanji": "黒板に 今日の 予定が 書いてあります。",
+            "id": "Jadwal hari ini sudah tertulis di papan tulis."
+          },
+          {
+            "kanji": "机の 上に 会議の 資料が 置いてあります。",
+            "id": "Dokumen rapat sudah diletakkan di atas meja."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Hasil tindakan yang sengaja dilakukan",
+            "paragraphs": [
+              "てあります menyatakan bahwa seseorang telah melakukan tindakan dengan sengaja dan hasilnya masih berada dalam keadaan sekarang. Fokus kalimat adalah benda yang sudah disiapkan atau hasil tindakannya, bukan siapa pelakunya.",
+              "Contohnya, テーブルの上に花が置いてあります berarti “Bunga sudah diletakkan di atas meja”. Biasanya ada tujuan atau alasan mengapa benda itu disiapkan."
+            ]
+          },
+          {
+            "heading": "Susunan dasar dan kata kerja",
+            "points": [
+              "Tempat + に menunjukkan lokasi benda.",
+              "Benda + が menjadi hal yang berada dalam keadaan hasil.",
+              "Gunakan kata kerja transitif (他動詞) bentuk て + あります: 置く → 置いてあります, 書く → 書いてあります, 貼る → 貼ってあります.",
+              "Pelaku biasanya tidak disebutkan karena fokusnya adalah hasil persiapan."
+            ]
+          },
+          {
+            "heading": "Bedakan dari keadaan hasil pada Bab 29",
+            "paragraphs": [
+              "Bab 29 memakai kata kerja intransitif untuk menjelaskan keadaan yang muncul sebagai hasil perubahan: 窓が開いています (jendela terbuka).",
+              "Bab 30 memakai kata kerja transitif untuk menekankan bahwa seseorang sengaja menyiapkan atau melakukan tindakan: 窓が開けてあります (jendela sengaja dibiarkan terbuka sebagai persiapan)."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan kata kerja intransitif untuk pola dasar てあります; gunakan kata kerja transitif.",
+          "Jangan melupakan tempat + に dan benda + が pada susunan dasar.",
+          "Jangan menyamakan てあります dengan ています pada Bab 29; てあります menekankan hasil tindakan yang sengaja disiapkan."
         ]
       },
       {
@@ -4548,7 +5271,48 @@
           {
             "kanji": "<ruby>名前<rt>なまえ</rt></ruby>は ここに <ruby>書<rt>か</rt></ruby>いてあります。",
             "id": "Namanya sudah tertulis di sini."
+          },
+          {
+            "kanji": "部屋の 電気は 消してあります。",
+            "id": "Lampu kamar sudah dimatikan."
+          },
+          {
+            "kanji": "会議の 資料は もう 印刷してあります。",
+            "id": "Dokumen rapat sudah dicetak."
+          },
+          {
+            "kanji": "入口に 案内が 貼ってあります。",
+            "id": "Petunjuk sudah ditempel di pintu masuk."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Benda sebagai topik dengan は",
+            "paragraphs": [
+              "Pada pola ini, struktur てあります tetap sama, tetapi benda yang sudah disiapkan dijadikan topik menggunakan は. Pembicara biasanya sudah mengetahui benda yang dibicarakan atau ingin membedakannya dari benda lain.",
+              "Contohnya, 地図は壁に貼ってあります berarti “Petanya sudah ditempel di dinding”. Fokusnya berada pada peta yang sedang dibicarakan."
+            ]
+          },
+          {
+            "heading": "Memilih が atau は",
+            "points": [
+              "が memperkenalkan benda atau hasil persiapan sebagai informasi baru: 壁に地図が貼ってあります.",
+              "は digunakan ketika benda sudah menjadi topik: 地図は壁に貼ってあります.",
+              "Kata kerja tetap transitif bentuk て + あります. Perbedaan ini tidak mengubah makna dasar tindakan persiapannya."
+            ]
+          },
+          {
+            "heading": "Menyusun keterangan tempat",
+            "paragraphs": [
+              "Keterangan lokasi dapat diletakkan sebelum atau sesudah topik sesuai fokus kalimat. Yang penting, hubungan antara benda dan keadaan hasilnya tetap jelas.",
+              "Jangan menggunakan bentuk intransitif jika kamu ingin menekankan bahwa hasil tersebut sengaja disiapkan oleh seseorang."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengira は mengubah pola てあります. Kata kerja tetap transitif bentuk て + あります.",
+          "Jangan menaruh partikel は sebelum seluruh frasa yang menjadi topik; partikel mengikuti benda yang dibicarakan.",
+          "Gunakan が untuk memperkenalkan hasil baru dan は ketika benda sudah menjadi topik atau sedang dibandingkan."
         ]
       },
       {
@@ -4589,6 +5353,36 @@
             "kanji": "そのままに しといてください。",
             "id": "Tolong biarkan seperti itu. (percakapan; そのままにしておいてください → そのままにしといてください)"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Melakukan persiapan lebih awal",
+            "paragraphs": [
+              "ておきます digunakan ketika seseorang melakukan sesuatu terlebih dahulu agar siap untuk kegiatan atau keadaan berikutnya. Kegiatan ini biasanya punya tujuan praktis, seperti memesan hotel, menyiapkan dokumen, atau membeli tiket sebelum bepergian.",
+              "Terjemahan alaminya dapat berupa “menyiapkan”, “memastikan”, atau “mengurus sebelumnya”, tidak harus selalu “terlebih dahulu”."
+            ]
+          },
+          {
+            "heading": "Bentuk dasar dan variasinya",
+            "points": [
+              "Positif: Vて + おきます, misalnya 予約しておきます (akan memesan sebagai persiapan).",
+              "Lampau: Vて + おきました, misalnya 買っておきました (sudah membeli sebelumnya).",
+              "Negatif: Vないで + おきます, misalnya コピーしないでおきます (memilih untuk tidak memfotokopi dulu).",
+              "Dalam percakapan akrab, ～ておく sering disingkat ～とく dan ～でおく menjadi ～どく."
+            ]
+          },
+          {
+            "heading": "Menentukan tujuan persiapan",
+            "paragraphs": [
+              "Perhatikan konteks waktu dan tujuan. Biasanya ada sesuatu yang akan terjadi atau dibutuhkan kemudian, sehingga pembicara mengambil langkah lebih awal.",
+              "Jangan mencampuradukkan persiapan ておく dengan keadaan hasil てある. ておく menyoroti tindakan yang dilakukan sebagai persiapan; てある menyoroti keadaan benda setelah sengaja disiapkan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan menggunakan bentuk kamus sebelum おきます; kata kerja harus berbentuk て.",
+          "Jangan menyamakan persiapan ておく dengan keadaan hasil てある.",
+          "Perhatikan bentuk lampau dan negatif: ておきました dan ないでおきます."
         ]
       },
       {
@@ -4616,7 +5410,45 @@
           {
             "kanji": "<ruby>電気<rt>でんき</rt></ruby>は つけておいても いいですか。",
             "id": "Bolehkah lampunya dibiarkan menyala?"
+          },
+          {
+            "kanji": "窓は 開けておいてください。",
+            "id": "Tolong biarkan jendelanya tetap terbuka."
+          },
+          {
+            "kanji": "この 箱は 後で 使いますから、そのままに しておいてください。",
+            "id": "Kotak ini akan dipakai nanti, jadi tolong biarkan seperti itu."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Membiarkan keadaan tetap seperti itu",
+            "paragraphs": [
+              "ておきます juga dapat digunakan untuk menyatakan bahwa seseorang sengaja membiarkan sesuatu dalam keadaan tertentu atau mempertahankannya untuk sementara.",
+              "Contohnya, 窓を開けておいてください berarti “Tolong biarkan jendelanya tetap terbuka”. Pembicara meminta agar keadaan terbuka itu dipertahankan."
+            ]
+          },
+          {
+            "heading": "Cara menggunakan pola",
+            "points": [
+              "Tentukan keadaan yang ingin dipertahankan, misalnya pintu terbuka atau barang tetap di tempatnya.",
+              "Gunakan kata kerja bentuk て + おく／おいてください.",
+              "Untuk menyatakan jangan mengubah keadaan, gunakan bentuk negatif seperti 閉めないでおいてください (tolong jangan menutupnya).",
+              "Ungkapan そのままにしておく berarti membiarkan seperti itu."
+            ]
+          },
+          {
+            "heading": "Bedakan dengan てあります",
+            "paragraphs": [
+              "てあります menjelaskan keadaan hasil dari tindakan yang sengaja dilakukan. ておきます pada penggunaan ini menekankan keputusan untuk membiarkan atau mempertahankan keadaan tersebut.",
+              "Perhatikan apakah kalimat sedang melaporkan hasil persiapan atau meminta seseorang agar tidak mengubah keadaan."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengira ておく pada pola ini selalu berarti mempersiapkan; bisa juga berarti membiarkan keadaan tetap seperti itu.",
+          "Jangan menggunakan bentuk kamus langsung sebelum おいてください; gunakan bentuk て.",
+          "Untuk meminta agar keadaan tidak diubah, gunakan bentuk negatif seperti 閉めないでおいてください."
         ]
       },
       {
@@ -4640,7 +5472,48 @@
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは まだ <ruby>来<rt>き</rt></ruby>ていません。",
             "id": "Tanaka belum datang."
+          },
+          {
+            "kanji": "電車は まだ 来ていません。",
+            "id": "Kereta belum datang."
+          },
+          {
+            "kanji": "今日は まだ 昼ご飯を 食べていません。",
+            "id": "Hari ini saya belum makan siang."
+          },
+          {
+            "kanji": "仕事は まだ 終わっていません。",
+            "id": "Pekerjaan masih belum selesai."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Dua arti まだ",
+            "paragraphs": [
+              "まだ dapat berarti “masih” ketika digunakan dengan predikat positif, dan “belum” ketika digunakan dengan predikat negatif. Karena itu, arti まだ ditentukan oleh bentuk predikat yang mengikutinya.",
+              "Contohnya, まだ時間があります berarti “Masih ada waktu”, sedangkan まだ終わっていません berarti “Belum selesai”."
+            ]
+          },
+          {
+            "heading": "Membaca bentuk positif dan negatif",
+            "points": [
+              "まだ + predikat positif: menunjukkan keadaan atau kegiatan masih berlangsung.",
+              "まだ + predikat negatif: menunjukkan sesuatu belum terjadi atau belum selesai.",
+              "Perhatikan bahwa まだ hanya memberi keterangan waktu/keadaan; bentuk kata kerja dan partikel tetap mengikuti pola kalimatnya."
+            ]
+          },
+          {
+            "heading": "Catatan bahwa ini ungkapan pendukung",
+            "paragraphs": [
+              "Dalam data Bab 30, まだ dicantumkan sebagai ungkapan pendukung, bukan pola inti baru. Bentuk seperti まだ来ていません akan dipelajari lebih lanjut pada materi berikutnya.",
+              "Untuk saat ini, cukup kenali perbedaan “masih” dan “belum” berdasarkan bentuk positif atau negatif."
+            ]
+          }
+        ],
+        "mistakes": [
+          "Jangan mengartikan まだ selalu “belum”. Dengan predikat positif, まだ biasanya berarti “masih”.",
+          "Jangan lupa bahwa bentuk negatif setelah まだ dapat menghasilkan arti “belum”.",
+          "Ingat bahwa まだ pada bagian ini adalah ungkapan pendukung; pelajari pola tata bahasa lengkapnya pada bab yang membahasnya."
         ]
       }
     ],
