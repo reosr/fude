@@ -3072,9 +3072,9 @@ const MINNA_INFLECTION_VARIANTS: Record<string, string[]> = {
   "ですか": ["でしたか"],
   "います": ["いました", "いません", "いませんでした"],
   "あります": ["ありました", "ありません", "ありませんでした"],
-  "られます": ["られました", "られる", "られた"],
-  "させる": ["させます", "させました", "させて", "させた"],
-  "させられる": ["させられます", "させられました", "させられた"],
+  "られます": ["られました", "られる", "られた", "まれます", "まれました", "まれる", "まれた", "かれます", "かれました", "かれる", "われます", "われました", "われる", "されます", "されました"],
+  "させる": ["させます", "させました", "させて", "させた", "かせる", "かせます", "かせました", "かせて", "ませる", "ませます", "ませました", "ませて", "たせる", "たせます", "たせました", "たせて", "ばせる", "ばせます", "ばせました", "ばせて", "がせる", "がせます", "がせました", "がせて"],
+  "させられる": ["させられます", "させられました", "させられた", "かされる", "かされました", "かされて", "まされる", "まされました", "まされて", "たされる", "たされました", "たされて", "ばされる", "ばされました", "ばされて", "がされる", "がされました", "がされて"],
   "せられる": ["せられます", "せられました", "せられた"],
   "される": ["されます", "されました", "された"],
   "いたします": ["いたしました", "いたして", "いたす"],
@@ -3083,6 +3083,7 @@ const MINNA_INFLECTION_VARIANTS: Record<string, string[]> = {
   "伺います": ["伺いました"],
   "拝見します": ["拝見しました"],
   "ございます": ["ございました", "ございません"],
+  "ほしいです": ["欲しいです", "ほしくないです", "欲しくないです", "ほしかったです", "欲しかったです"],
   "でございます": ["でございました"],
   "くなります": ["くなりました", "くなって"],
   "になります": ["になりました", "になって"],
@@ -3103,11 +3104,13 @@ function getMinnaHighlightTargets(
   config: MinnaAutoVisualConfig,
 ): MinnaHighlightTarget[] {
   const targets = new Map<string, MinnaHighlightTarget>();
-  const add = (rawText: string, role: GrammarRole, priority: number, allowParticles = false) => {
+  const add = (rawText: string, role: GrammarRole, priority: number) => {
     const matches = rawText.match(/[ぁ-ゖァ-ヺー一-龯々]+/gu) ?? [];
     for (const text of matches) {
       if (MINNA_HIGHLIGHT_STOPWORDS.has(text)) continue;
-      if (text.length === 1 && !MINNA_COUNTERS.has(text) && !(allowParticles && MINNA_PARTICLES.has(text))) continue;
+      // Partikel tunggal terlalu umum sebagai penanda pola; jangan sampai
+      // は／が／を mengambil alih warna utama contoh yang sedang dipelajari.
+      if (text.length === 1 && !MINNA_COUNTERS.has(text)) continue;
       const existing = targets.get(text);
       if (!existing || priority > existing.priority) targets.set(text, { text, role, priority });
     }
@@ -3117,12 +3120,12 @@ function getMinnaHighlightTargets(
   // harus memiliki peran/warna yang sama.
   for (const segment of getMinnaConfigSegments(config)) {
     if (!segment.role) continue;
-    add(segment.text, segment.role, 100, true);
+    add(segment.text, segment.role, 100);
   }
 
   // Judul pola melengkapi token yang tidak tertulis eksplisit pada peta warna.
   const title = pattern.split(/[—–]/, 1)[0] ?? pattern;
-  add(title, config.exampleRole, 80, false);
+  add(title, config.exampleRole, 80);
 
   const expanded = new Map<string, MinnaHighlightTarget>();
   for (const target of targets.values()) {
@@ -3289,6 +3292,7 @@ function stripFormulaHtml(value: string): string {
 function makeMinnaFormulaRows(
   formula: string,
   targets: MinnaHighlightTarget[],
+  fallbackRole: GrammarRole,
 ): { label: string; segments: GrammarColorSegment[] }[] {
   const lines = formula
     .split(/<br\s*\/?\s*>/gi)
@@ -3303,7 +3307,7 @@ function makeMinnaFormulaRows(
       const label = stripFormulaHtml(labelMatch[1]).replace(/[:：]\s*$/, "").trim();
       const content = labelMatch[2].trim();
       if (label && content) {
-        rows.push({ label, segments: highlightHtmlWithTargets(content, targets) });
+        rows.push({ label, segments: highlightHtmlWithTargets(content, targets, fallbackRole) });
         pendingLabel = "";
       } else if (label) {
         // Heading bold-only on its own line; attach it to the next explanation line.
@@ -3314,7 +3318,7 @@ function makeMinnaFormulaRows(
 
     rows.push({
       label: pendingLabel,
-      segments: highlightHtmlWithTargets(line, targets),
+      segments: highlightHtmlWithTargets(line, targets, fallbackRole),
     });
     pendingLabel = "";
   }
@@ -4901,7 +4905,7 @@ export function getMinnaGrammarVisual(
   if (config && formula.trim()) {
     // Keep every line and explanation from the chapter data, but split it into
     // tidy rows so explicit <br> breaks remain reliable in the visual layout.
-    visualConfig.formulaRows = makeMinnaFormulaRows(formula, targets);
+    visualConfig.formulaRows = makeMinnaFormulaRows(formula, targets, role);
   } else if (config?.formulaSegments) {
     visualConfig.formulaSegments = config.formulaSegments;
   } else if (!config && formula.trim()) {
