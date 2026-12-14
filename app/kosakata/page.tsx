@@ -75,6 +75,7 @@ export default function Kosakata() {
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const skipNextProfileRefreshRef = useRef(false);
   const [isPlayingVocab, setIsPlayingVocab] = useState(false);
 
   useEffect(() => {
@@ -96,7 +97,7 @@ export default function Kosakata() {
       const progress = getProgress();
       setCurrentBab(isAdmin ? 50 : progress);
       setCurrentN3Bab(getN3Progress());
-      setIsLoaded(false);
+      // Keep the existing page mounted while the selected vocabulary track reloads.
       try {
         const data = await getUnlockedVocab(isAdmin ? 50 : progress, {
           track: sourceFilter,
@@ -133,6 +134,13 @@ export default function Kosakata() {
 
   useEffect(() => {
     const refreshVocabularyTrack = () => {
+      // A track selection already triggers the loader through sourceFilter.
+      // Its own profile event must not start a second, redundant load.
+      if (skipNextProfileRefreshRef.current) {
+        skipNextProfileRefreshRef.current = false;
+        return;
+      }
+
       const requestedCategory = new URLSearchParams(
         window.location.search
       ).get("category");
@@ -308,6 +316,8 @@ const playVocab = (kana: string, audioUrl?: string) => {
               key={tab.key}
               type="button"
               onClick={() => {
+                if (sourceFilter === tab.key) return;
+                skipNextProfileRefreshRef.current = true;
                 setSourceFilter(tab.key);
                 setActiveVocabularyTrack(tab.key);
                 setMemFilter("all");
