@@ -2890,8 +2890,8 @@
             "id": "Saya tidak bisa tidur karena tetangga berisik sampai larut malam."
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>隣<rt>となり</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>に <ruby>夜遅<rt>よるおそ</rt></ruby>くまで <ruby>話<rt>はな</rt></ruby>されて、<ruby>眠<rt>ねむ</rt></ruby>れませんでした。",
-            "id": "Saya terdampak karena tetangga berbicara sampai larut malam sehingga saya tidak bisa tidur."
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>隣<rt>となり</rt></ruby>の <ruby>人<rt>ひと</rt></ruby>に <ruby>夜遅<rt>よるおそ</rt></ruby>くまで <ruby>騒<rt>さわ</rt></ruby>がれて、<ruby>眠<rt>ねむ</rt></ruby>れませんでした。",
+            "id": "Saya tidak bisa tidur karena tetangga membuat gaduh sampai larut malam."
           },
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>子供<rt>こども</rt></ruby>に <ruby>泣<rt>な</rt></ruby>かれて、<ruby>困<rt>こま</rt></ruby>りました。",
@@ -3460,7 +3460,7 @@
           },
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>し<ruby>始<rt>はじ</rt></ruby>めたのは <ruby>去年<rt>きょねん</rt></ruby>です。",
-            "id": "Yang membuat saya mulai belajar bahasa Jepang adalah tahun lalu."
+            "id": "Saya mulai belajar bahasa Jepang tahun lalu."
           }
         ],
         "teachingSections": [
