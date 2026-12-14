@@ -328,8 +328,8 @@ function formulaAbbreviations(segments?: GrammarColorSegment[]): string[] {
   const out: string[] = [];
   if (has("KB")) out.push("KB = kata benda");
   if (has("KK")) out.push("KK = kata kerja");
-  if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
   if (has("KKp")) out.push("KKp = pangkal kata kerja (bentuk ます tanpa ます)");
+  if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
   if (has("KS")) out.push("KS = kata sifat");
   if (/KS-/.test(text)) out.push("KS-い = kata sifat berakhiran い; KS-な = kata sifat yang memakai な sebelum kata benda");
   if (has("KT")) out.push("KT = kata tanya");
