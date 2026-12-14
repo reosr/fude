@@ -1400,6 +1400,10 @@
           {
             "kanji": "その <ruby>冗談<rt>じょうだん</rt></ruby>は <ruby>面白<rt>おもしろ</rt></ruby>すぎて、<ruby>笑<rt>わら</rt></ruby>ってしまいました。",
             "id": "Lelucon itu terlalu lucu sampai saya tertawa."
+          },
+          {
+            "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は <ruby>夜遅<rt>よるおそ</rt></ruby>くまで ゲームを しすぎました。",
+            "id": "Adik laki-laki bermain gim terlalu lama sampai larut malam."
           }
         ]
       },
@@ -1472,6 +1476,10 @@
           {
             "kanji": "<ruby>生活<rt>せいかつ</rt></ruby>を <ruby>便利<rt>べんり</rt></ruby>に したいです。",
             "id": "Saya ingin membuat kehidupan menjadi lebih praktis."
+          },
+          {
+            "kanji": "<ruby>部屋<rt>へや</rt></ruby>を <ruby>明<rt>あか</rt></ruby>るく しました。",
+            "id": "Saya membuat kamar menjadi lebih terang."
           }
         ]
       },
@@ -1504,6 +1512,10 @@
           {
             "kanji": "ホテルは <ruby>駅<rt>えき</rt></ruby>の <ruby>近<rt>ちか</rt></ruby>くに します。",
             "id": "Saya memilih hotel yang dekat stasiun."
+          },
+          {
+            "kanji": "お<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>は <ruby>水<rt>みず</rt></ruby>に します。",
+            "id": "Saya pilih air putih untuk minum."
           }
         ]
       },
@@ -1528,6 +1540,18 @@
           {
             "kanji": "<ruby>見本<rt>みほん</rt></ruby>みたいに <ruby>書<rt>か</rt></ruby>いてください。",
             "id": "Tolong tulis seperti contoh."
+          },
+          {
+            "kanji": "この <ruby>見本<rt>みほん</rt></ruby>みたいに <ruby>作<rt>つく</rt></ruby>って ください。",
+            "id": "Tolong buat seperti contoh ini."
+          },
+          {
+            "kanji": "<ruby>前<rt>まえ</rt></ruby>の <ruby>写真<rt>しゃしん</rt></ruby>みたいに <ruby>髪<rt>かみ</rt></ruby>を <ruby>切<rt>き</rt></ruby>ってください。",
+            "id": "Tolong potong rambut seperti foto sebelumnya."
+          },
+          {
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>みたいに <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>話<rt>はな</rt></ruby>したいです。",
+            "id": "Saya ingin berbicara bahasa Jepang seperti guru."
           }
         ]
       }
@@ -1702,6 +1726,10 @@
           {
             "kanji": "まだ <ruby>時間<rt>じかん</rt></ruby>が あるのに、もう <ruby>帰<rt>かえ</rt></ruby>るんですか。",
             "id": "Padahal masih ada waktu, apakah kamu sudah mau pulang?"
+          },
+          {
+            "kanji": "<ruby>毎日<rt>まいにち</rt></ruby> <ruby>練習<rt>れんしゅう</rt></ruby>しているのに、なかなか <ruby>上手<rt>じょうず</rt></ruby>に なりません。",
+            "id": "Padahal berlatih setiap hari, saya tidak kunjung menjadi mahir."
           }
         ]
       },
@@ -1726,6 +1754,18 @@
           {
             "kanji": "パソコンが <ruby>動<rt>うご</rt></ruby>かないんですが、どうしたら いいですか。",
             "id": "Komputer saya tidak berfungsi. Apa yang sebaiknya saya lakukan?"
+          },
+          {
+            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>に <ruby>乗<rt>の</rt></ruby>り<ruby>遅<rt>おく</rt></ruby>れたんですが、どうしたら いいですか。",
+            "id": "Saya ketinggalan kereta. Apa yang sebaiknya saya lakukan?"
+          },
+          {
+            "kanji": "この <ruby>言葉<rt>ことば</rt></ruby>の <ruby>意味<rt>いみ</rt></ruby>が <ruby>分<rt>わ</rt></ruby>からないんですが、どうしたら いいですか。",
+            "id": "Saya tidak memahami arti kata ini. Apa yang sebaiknya saya lakukan?"
+          },
+          {
+            "kanji": "<ruby>道<rt>みち</rt></ruby>に <ruby>迷<rt>まよ</rt></ruby>ったんですが、どうしたら いいですか。",
+            "id": "Saya tersesat. Apa yang sebaiknya saya lakukan?"
           }
         ]
       },
@@ -1750,6 +1790,18 @@
           {
             "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>に <ruby>傘<rt>かさ</rt></ruby>を <ruby>忘<rt>わす</rt></ruby>れてしまいました。",
             "id": "Saya tidak sengaja meninggalkan payung di kereta."
+          },
+          {
+            "kanji": "<ruby>財布<rt>さいふ</rt></ruby>を <ruby>家<rt>いえ</rt></ruby>に <ruby>忘<rt>わす</rt></ruby>れてしまいました。",
+            "id": "Saya tidak sengaja meninggalkan dompet di rumah."
+          },
+          {
+            "kanji": "<ruby>電気<rt>でんき</rt></ruby>を <ruby>消<rt>け</rt></ruby>すのを <ruby>忘<rt>わす</rt></ruby>れてしまいました。",
+            "id": "Saya lupa mematikan lampu."
+          },
+          {
+            "kanji": "<ruby>約束<rt>やくそく</rt></ruby>を <ruby>忘<rt>わす</rt></ruby>れてしまって、すみません。",
+            "id": "Maaf, saya sampai lupa janji."
           }
         ]
       }
@@ -1872,6 +1924,10 @@
           {
             "kanji": "たった<ruby>今<rt>いま</rt></ruby>、<ruby>仕事<rt>しごと</rt></ruby>が <ruby>終<rt>おわ</rt></ruby>ったところです。",
             "id": "Pekerjaan baru saja selesai."
+          },
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>は ちょうど <ruby>料理<rt>りょうり</rt></ruby>を <ruby>作<rt>つく</rt></ruby>っているところです。",
+            "id": "Ibu sedang memasak sekarang."
           }
         ]
       },
@@ -1900,6 +1956,14 @@
           {
             "kanji": "<ruby>結婚<rt>けっこん</rt></ruby>したばかりなのに、もう <ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>すそうです。",
             "id": "Padahal baru saja menikah, katanya mereka sudah akan pindah."
+          },
+          {
+            "kanji": "<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べたばかりなので、まだ おなかが いっぱいです。",
+            "id": "Karena baru saja makan siang, saya masih kenyang."
+          },
+          {
+            "kanji": "<ruby>買<rt>か</rt></ruby>ったばかりの <ruby>自転車<rt>じてんしゃ</rt></ruby>を <ruby>大切<rt>たいせつ</rt></ruby>に 使っています。",
+            "id": "Saya menggunakan sepeda yang baru saja dibeli dengan hati-hati."
           }
         ]
       },
@@ -1972,6 +2036,10 @@
           {
             "kanji": "あの <ruby>人<rt>ひと</rt></ruby>が <ruby>先生<rt>せんせい</rt></ruby>の はずが ありません。",
             "id": "Tidak mungkin orang itu adalah guru."
+          },
+          {
+            "kanji": "こんなに <ruby>忙<rt>いそが</rt></ruby>しいのに、<ruby>休<rt>やす</rt></ruby>めない はずが ありません。",
+            "id": "Tidak mungkin sesibuk ini tetapi tidak bisa beristirahat."
           }
         ]
       },
@@ -1996,6 +2064,18 @@
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>が このことを <ruby>知<rt>し</rt></ruby>らないはずが ありません。",
             "id": "Tidak mungkin dia tidak mengetahui hal ini."
+          },
+          {
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>走<rt>はし</rt></ruby>っているんですね。<ruby>元気<rt>げんき</rt></ruby>な わけです。",
+            "id": "Oh, kamu berlari setiap pagi. Pantas saja kamu bugar."
+          },
+          {
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>に <ruby>十年<rt>じゅうねん</rt></ruby>も <ruby>住<rt>す</rt></ruby>んでいるから、<ruby>日本語<rt>にほんご</rt></ruby>が <ruby>上手<rt>じょうず</rt></ruby>な わけです。",
+            "id": "Karena sudah tinggal di Jepang selama sepuluh tahun, pantas saja bahasa Jepangnya mahir."
+          },
+          {
+            "kanji": "<ruby>高<rt>たか</rt></ruby>い <ruby>物<rt>もの</rt></ruby>が いつも いい わけでは ありません。",
+            "id": "Bukan berarti barang yang mahal selalu bagus."
           }
         ]
       }
