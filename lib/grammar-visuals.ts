@@ -5020,14 +5020,20 @@ export function getMinnaGrammarVisual(
   if (!config && visualExamples.length === 0 && !formula.trim()) return undefined;
 
   const visualConfig: GrammarPatternVisual = {};
-  if (config && formula.trim()) {
-    // Keep every line and explanation from the chapter data, but split it into
-    // tidy rows so explicit <br> breaks remain reliable in the visual layout.
-    visualConfig.formulaRows = makeMinnaFormulaRows(formula, targets, role);
-  } else if (config?.formulaSegments) {
+  // Utamakan rumus visual yang sudah dirapikan per pola. Rumus mentah dari
+  // data bab sering berupa paragraf panjang berisi penjelasan, contoh, dan
+  // beberapa susunan sekaligus; memaksanya menjadi baris visual membuat
+  // tampilan padat dan tidak konsisten.
+  if (config?.formulaRows?.length) {
+    visualConfig.formulaRows = config.formulaRows;
+  } else if (config?.formulaChoice) {
+    visualConfig.formulaChoice = config.formulaChoice;
+  } else if (config?.formulaSegments?.length) {
     visualConfig.formulaSegments = config.formulaSegments;
-  } else if (!config && formula.trim()) {
-    visualConfig.formulaSegments = [s(formula, role)];
+    visualConfig.formulaAlign = config.formulaAlign ?? "start";
+  } else if (formula.trim()) {
+    // Fallback untuk pola yang belum memiliki rumus visual khusus.
+    visualConfig.formulaRows = makeMinnaFormulaRows(formula, targets, role);
   }
   if (config?.explanations) visualConfig.explanations = config.explanations;
   return {
