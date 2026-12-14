@@ -3707,7 +3707,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Gaya biasa", [s("普通体：bentuk biasa kata kerja, KS, dan kata benda", "action")]),
       formulaRow("Pertanyaan akrab", [s("kalimat biasa + intonasi naik", "question")]),
     ],
-
+  },
   "21:0": {
     exampleRole: "predicate",
     formulaRows: [
