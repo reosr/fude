@@ -327,7 +327,9 @@ function formulaAbbreviations(segments?: GrammarColorSegment[]): string[] {
   const has = (word: string) => new RegExp("(?<![A-Za-z])" + word + "(?![A-Za-z])").test(text);
   const out: string[] = [];
   if (has("KB")) out.push("KB = kata benda");
+  if (/\bKB[1-9]\b/.test(text)) out.push("KB1, KB2, dst. = kata benda pertama, kedua, dan seterusnya");
   if (has("KK") || has("KKp")) out.push("KK = kata kerja");
+  if (/\bKK[1-3]\b/.test(text)) out.push("KK1, KK2, KK3 = kelompok kata kerja I, II, dan III");
   if (has("KKp")) out.push("KKp = pangkal kata kerja (bentuk ます tanpa ます)");
   if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
   if (has("KS")) out.push("KS = kata sifat");
