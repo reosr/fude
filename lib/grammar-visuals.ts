@@ -3207,7 +3207,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
 
 function stripMinnaRuby(value: string): string {
   return value
-    .replace(/<ruby>([\\s\\S]*?)<rt>[\\s\\S]*?<\\/rt><\\/ruby>/g, "$1")
+    .replace(/<ruby>([\\s\\S]*?)<rt>[\s\S]*?<\/rt><\/ruby>/g, "$1")
     .replace(/<br\\s*\\/?>/gi, " ")
     .replace(/<[^>]+>/g, "")
     .replace(/\\s+/g, " ")
@@ -3256,8 +3256,9 @@ export function getMinnaGrammarVisual(
 
   if (!config && visualExamples.length === 0) return undefined;
 
+  const { exampleRole: _exampleRole, ...visualConfig } = config ?? { exampleRole: role };
   return {
-    ...(config ?? {}),
+    ...visualConfig,
     examples: visualExamples,
   };
 }
