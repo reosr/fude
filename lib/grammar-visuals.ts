@@ -4662,9 +4662,11 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "31:2": {
     exampleRole: "time",
     formulaRows: [
-      formulaRow("Belum sampai saat ini", [s("まだ", "time")]),
-      formulaRow("Tindakan yang belum dilakukan", [s("V bentuk て", "action")]),
-      formulaRow("Keadaan belum terlaksana", [s("いません", "predicate")]),
+      formulaRow("Rumus inti", [
+        s("まだ + ", "time"),
+        s("KK bentuk て", "action"),
+        s(" + いません", "predicate"),
+      ]),
     ],
     formulaTables: [MINNA_TE_FORM_TABLE],
   },
@@ -4799,9 +4801,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "35:0": {
     exampleRole: "reason",
     formulaRows: [
-      formulaRow("Kondisi", [s("V bentuk ば", "reason")]),
-      formulaRow("Hasil/keputusan", [s("klausa utama", "predicate")]),
-      formulaRow("Kelompok kata kerja", [s("I・II・III", "modifier")]),
+      formulaRow("Rumus inti", [
+        s("KK bentuk ば", "reason"),
+        s(" + klausa utama", "predicate"),
+      ]),
     ],
     formulaTables: [MINNA_BA_FORM_TABLE],
   },
@@ -4840,8 +4843,11 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "36:0": {
     exampleRole: "reason",
     formulaRows: [
-      formulaRow("Tujuan/keadaan yang diharapkan", [s("V bentuk kamus／ない", "action"), s(" + ように", "reason")]),
-      formulaRow("Usaha untuk mencapainya", [s("klausa utama", "action")]),
+      formulaRow("Rumus inti", [
+        s("KK bentuk kamus／ない", "action"),
+        s(" + ように + ", "reason"),
+        s("klausa utama", "predicate"),
+      ]),
     ],
   },
   "36:1": {
@@ -4868,9 +4874,11 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "37:0": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Pihak yang dikenai tindakan", [s("N1 + は", "topic")]),
-      formulaRow("Pelaku tindakan", [s("N2 + に", "subject")]),
-      formulaRow("Kata kerja pasif", [s("V受身", "action")]),
+      formulaRow("Rumus inti", [
+        s("KB1 は", "topic"),
+        s(" + KB2 に", "subject"),
+        s(" + KK bentuk pasif", "action"),
+      ]),
     ],
     formulaTables: [MINNA_PASSIVE_FORM_TABLE],
   },
@@ -5302,19 +5310,22 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "48:1": {
     exampleRole: "polite",
     formulaRows: [
-      formulaRow("Kausatif bentuk て", [s("V kausatif + て", "action")]),
-      formulaRow("Permintaan sangat sopan", [s("いただけませんか", "polite")]),
-      formulaRow("Permintaan langsung", [s("ください", "question")]),
+      formulaRow("Rumus inti", [
+        s("KK bentuk kausatif", "action"),
+        s(" + て + ", "relation"),
+        s("いただけませんか／ください", "polite"),
+      ]),
     ],
     formulaTables: [MINNA_CAUSATIVE_REQUEST_TABLE],
   },
   "48:2": {
-    exampleRole: "reason",
+    exampleRole: "action",
     formulaRows: [
-      formulaRow("Kelompok I", [s("a-row + せられる／される", "action")]),
-      formulaRow("Kelompok II", [s("hilangkan る + させられる", "action")]),
-      formulaRow("Kelompok III", [s("する／来る + させられる", "action")]),
-      formulaRow("Makna", [s("terpaksa melakukan V", "reason")]),
+      formulaRow("Rumus inti", [
+        s("KB1 は", "topic"),
+        s(" + KB2 に", "subject"),
+        s(" + KK bentuk kausatif-pasif", "action"),
+      ]),
     ],
     formulaTables: [MINNA_CAUSATIVE_PASSIVE_FORM_TABLE],
   },
