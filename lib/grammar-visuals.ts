@@ -5170,9 +5170,14 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "42:0": {
     exampleRole: "destination",
     formulaRows: [
-      formulaRow("Tujuan berupa kata benda", [s("N + のために", "destination")]),
-      formulaRow("Tujuan berupa tindakan", [s("V bentuk kamus + ために", "destination")]),
-      formulaRow("Tindakan untuk mencapainya", [s("klausa utama", "action")]),
+      formulaRow("Tujuan berupa kata benda", [
+        s("N + のために", "destination"),
+        s(" + klausa utama", "action"),
+      ]),
+      formulaRow("Tujuan berupa tindakan", [
+        s("V bentuk kamus + ために", "destination"),
+        s(" + klausa utama", "action"),
+      ]),
     ],
   },
   "42:1": {
@@ -5193,34 +5198,66 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "42:2": {
     exampleRole: "method",
     formulaRows: [
-      formulaRow("Kegunaan berupa benda", [s("N に", "object")]),
-      formulaRow("Kegunaan berupa tindakan", [s("V bentuk kamus + のに", "method")]),
-      formulaRow("Menjelaskan fungsi", [s("使います", "action")]),
+      formulaRow("Kegunaan berupa benda", [
+        s("N1 は", "topic"),
+        s(" + N2 に", "object"),
+        s(" + 使います", "action"),
+      ]),
+      formulaRow("Kegunaan berupa tindakan", [
+        s("N1 は", "topic"),
+        s(" + V bentuk kamus + のに", "method"),
+        s(" + 使います", "action"),
+      ]),
     ],
   },
   "42:3": {
     exampleRole: "predicate",
     formulaRows: [
-      formulaRow("Tujuan berupa benda", [s("N に", "object")]),
-      formulaRow("Tujuan berupa kegiatan", [s("V bentuk kamus + のに", "method")]),
-      formulaRow("Penilaian kegunaan", [s("いい／便利です", "predicate")]),
+      formulaRow("Penilaian untuk benda", [
+        s("N1 は", "topic"),
+        s(" + N2 に", "object"),
+        s(" + いい／便利です", "predicate"),
+      ]),
+      formulaRow("Penilaian untuk kegiatan", [
+        s("N1 は", "topic"),
+        s(" + V bentuk kamus + のに", "method"),
+        s(" + いい／便利です", "predicate"),
+      ]),
     ],
   },
   "42:4": {
     exampleRole: "quantity",
     formulaRows: [
-      formulaRow("Kegiatan", [s("V bentuk kamus + のに", "action")]),
-      formulaRow("Durasi atau biaya", [s("jumlah waktu／uang", "quantity")]),
-      formulaRow("Jumlah yang diperlukan", [s("かかります", "predicate")]),
+      formulaRow("Rumus inti", [
+        s("V bentuk kamus + のに", "action"),
+        s(" + waktu／biaya", "quantity"),
+        s(" + かかります", "predicate"),
+      ]),
+      formulaRow("Menanyakan waktu／biaya", [
+        s("V bentuk kamus + のに", "action"),
+        s(" + いくら／どのくらい", "quantity"),
+        s(" + かかりますか", "predicate"),
+      ]),
     ],
   },
   "42:5": {
     exampleRole: "quantity",
     formulaRows: [
-      formulaRow("Kegiatan yang memerlukan jumlah itu", [s("V bentuk kamus + のに", "action")]),
-      formulaRow("Jumlah yang ditekankan", [s("数量 + は", "quantity")]),
-      formulaRow("Jumlah yang terasa besar", [s("数量 + も", "quantity")]),
-      formulaRow("Predikat", [s("かかります／集まります など", "predicate")]),
+      formulaRow("Setidaknya (は)", [
+        s("V bentuk kamus + のに", "action"),
+        s(" + jumlah + は", "quantity"),
+        s(" + かかります", "predicate"),
+      ]),
+      formulaRow("Sebanyak itu (も)", [
+        s("V bentuk kamus + のに", "action"),
+        s(" + jumlah + も", "quantity"),
+        s(" + かかります", "predicate"),
+      ]),
+      formulaRow("Tanpa のに", [
+        s("tempat + には", "location"),
+        s(" + jumlah + も", "quantity"),
+        s(" + 集まります など", "predicate"),
+      ]),
     ],
   },
   "43:0": {
@@ -5240,19 +5277,41 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "43:1": {
     exampleRole: "predicate",
     formulaRows: [
-      formulaRow("KS-い", [s("KS-い − い", "modifier")]),
-      formulaRow("KS-な", [s("KS-な tanpa な", "modifier")]),
-      formulaRow("Kesan penampilan", [s(" + そうです", "predicate")]),
-      formulaRow("Pengecualian", [s("いい → よさそう／ない → なさそう", "relation")]),
+      formulaRow("KS-い", [
+        s("KS-い (buang い)", "modifier"),
+        s(" + そうです", "predicate"),
+      ]),
+      formulaRow("KS-な", [
+        s("KS-な (buang な)", "modifier"),
+        s(" + そうです", "predicate"),
+      ]),
+      formulaRow("Pengecualian いい", [
+        s("いい → よさ", "relation"),
+        s(" + そうです", "predicate"),
+      ]),
+      formulaRow("Pengecualian ない", [
+        s("ない → なさ", "relation"),
+        s(" + そうです", "predicate"),
+      ]),
     ],
     formulaTables: [MINNA_ADJECTIVE_SOUGGESTION_TABLE],
   },
   "43:2": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Tindakan yang dilakukan", [s("V bentuk て", "action")]),
-      formulaRow("Pergi dan kembali", [s("来ます", "destination")]),
-      formulaRow("Makna lengkap", [s("pergi melakukan V lalu kembali", "relation")]),
+      formulaRow("Rumus inti", [
+        s("V bentuk て", "action"),
+        s(" + 来ます", "destination"),
+      ]),
+      formulaRow("Dengan tempat", [
+        s("tempat + へ／で", "location"),
+        s(" + V bentuk て", "action"),
+        s(" + 来ます", "destination"),
+      ]),
+      formulaRow("Lampau", [
+        s("V bentuk て", "action"),
+        s(" + 来ました", "destination"),
+      ]),
     ],
   },
   "44:0": {
