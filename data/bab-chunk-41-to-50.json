@@ -39,6 +39,40 @@
             "kanji": "わたしは <ruby>お客様<rt>おきゃくさま</rt></ruby>から <ruby>名刺<rt>めいし</rt></ruby>を いただきました。",
             "id": "Saya menerima kartu nama dari pelanggan."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menerima sesuatu dari orang yang dihormati",
+            "paragraphs": [
+              "いただきます adalah bentuk rendah hati dari もらいます. Pola ini dipakai ketika pembicara menerima benda dari orang yang dihormati, misalnya guru atau atasan. Fokus kalimat adalah penerima, yaitu pembicara atau kelompoknya."
+            ],
+            "points": [
+              "Penerima + は.",
+              "Pemberi + に／から.",
+              "Benda yang diterima + を + いただきます.",
+              "Bentuk lampau: いただきました."
+            ]
+          },
+          {
+            "heading": "Memahami に dan から",
+            "paragraphs": [
+              "に dan から sama-sama dapat menandai pihak yang memberi. から lebih jelas menunjukkan sumber, sedangkan に juga lazim digunakan dalam pola menerima ini.",
+              "Contoh: 先生に本をいただきました dan 先生から本をいただきました sama-sama berarti menerima buku dari guru."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Mengapa memakai いただきます?",
+            "paragraphs": [
+              "いただきます menunjukkan sikap rendah hati dari pihak penerima. Kata ini bukan sekadar pengganti もらいます di semua situasi; hubungan sosial dengan pemberi menjadi pertimbangan utama."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Jangan memakai いただきます jika sudut pandang kalimat adalah orang yang dihormati sebagai pemberi; untuk itu gunakan くださいます.",
+          "Pemberi ditandai に／から, bukan penerima.",
+          "いただきます adalah bentuk rendah hati dari もらいます, bukan bentuk hormat untuk memberi."
         ]
       },
       {
@@ -75,6 +109,41 @@
             "kanji": "<ruby>お客様<rt>おきゃくさま</rt></ruby>が わたしに お<ruby>菓子<rt>かし</rt></ruby>を くださいました。",
             "id": "Pelanggan berkenan memberikan kue kepada saya."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Orang yang dihormati sebagai pemberi",
+            "paragraphs": [
+              "くださいます adalah bentuk hormat dari くれます. Pola ini digunakan ketika orang yang dihormati memberikan sesuatu kepada pembicara atau kelompok pembicara.",
+              "Maknanya “beliau berkenan memberikan ... kepada saya/kami”. Sudut pandangnya adalah tindakan si pemberi."
+            ],
+            "points": [
+              "Pemberi yang dihormati + が／は.",
+              "Penerima (私に) boleh disebutkan, tetapi sering dihilangkan.",
+              "Benda yang diberikan + を + くださいます.",
+              "Bentuk lampau yang benar: くださいました."
+            ]
+          },
+          {
+            "heading": "Membedakan くださいます dan いただきます",
+            "paragraphs": [
+              "先生が本をくださいました berfokus pada guru yang memberi. 私は先生に本をいただきました berfokus pada saya yang menerima.",
+              "Kedua kalimat dapat menggambarkan peristiwa yang sama, tetapi sudut pandangnya berbeda."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Memastikan arah pemberian",
+            "paragraphs": [
+              "Sebelum memilih kata kerja, tentukan siapa yang memberi dan siapa yang menerima. Jika orang yang dihormati adalah pemberi kepada kita, くださいます sesuai. Jika kita berbicara dari sudut pandang penerima, いただきます sesuai."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "くださいます dipakai saat orang yang dihormati memberi kepada pembicara/kelompoknya; pastikan arah pemberiannya benar.",
+          "Bentuk lampau yang benar adalah くださいました.",
+          "Jangan menganggap 私に harus selalu disebutkan; penerima dapat dihilangkan jika sudah jelas."
         ]
       },
       {
@@ -111,6 +180,41 @@
             "kanji": "<ruby>庭<rt>にわ</rt></ruby>の <ruby>木<rt>き</rt></ruby>に <ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>水<rt>みず</rt></ruby>を やります。",
             "id": "Saya menyiram pohon di taman setiap pagi."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Memberi kepada orang yang setara atau lebih muda",
+            "paragraphs": [
+              "あげます digunakan ketika pembicara atau orang lain memberikan sesuatu kepada teman, orang setara, atau pihak yang tidak perlu ditinggikan dalam konteks tersebut.",
+              "やります juga berarti memberi, tetapi pemakaiannya terutama untuk anak yang lebih muda, hewan, atau tanaman. Dalam percakapan modern, あげます sering dipilih untuk menghindari kesan merendahkan orang."
+            ],
+            "points": [
+              "Pemberi + は.",
+              "Penerima + に.",
+              "Benda + を + あげます／やります.",
+              "Untuk melakukan sesuatu bagi penerima: Vて + あげます／やります."
+            ]
+          },
+          {
+            "heading": "Memilih antara あげます dan やります",
+            "paragraphs": [
+              "Gunakan あげます untuk teman atau orang yang setara. やります lazim untuk memberi makan hewan, menyiram tanaman, atau memberi sesuatu kepada anak yang lebih muda.",
+              "Jangan memakai やります kepada orang dewasa yang perlu dihormati."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Menjaga arah pemberian",
+            "paragraphs": [
+              "Pola ini dilihat dari sisi orang yang memberi. Jika pembicara menerima sesuatu dari orang yang dihormati, jangan gunakan あげます; pilih pola menerima yang sesuai seperti いただきます."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "やります terutama untuk anak yang lebih muda, hewan, atau tanaman; jangan sembarangan menggunakannya kepada orang dewasa.",
+          "Untuk teman atau orang setara, あげます lebih sesuai.",
+          "Bantuan berupa tindakan memakai Vて sebelum あげます／やります."
         ]
       },
       {
@@ -151,6 +255,42 @@
             "kanji": "わたしは <ruby>子<rt>こ</rt></ruby>どもの <ruby>宿題<rt>しゅくだい</rt></ruby>を <ruby>見<rt>み</rt></ruby>て やりました。",
             "id": "Saya membantu memeriksa PR anak."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyatakan menerima bantuan",
+            "paragraphs": [
+              "Vていただきます menyatakan bahwa pembicara menerima bantuan atau kebaikan dari seseorang. Tindakan orang lain dipandang sebagai sesuatu yang diterima oleh pembicara.",
+              "Vてくださいます menyoroti orang yang dihormati dan menunjukkan rasa hormat atas tindakan yang dilakukannya."
+            ],
+            "points": [
+              "私は先生に教えていただきました: saya menerima bantuan guru.",
+              "先生が教えてくださいました: guru berkenan mengajari saya.",
+              "私は子どもに教えてやりました: saya mengajari anak.",
+              "Gunakan bentuk て sebelum いただきます／くださいます／あげます／やります."
+            ]
+          },
+          {
+            "heading": "Tiga sudut pandang yang berbeda",
+            "paragraphs": [
+              "Pilih pola berdasarkan siapa yang menjadi fokus kalimat. いただきます menonjolkan penerima, くださいます menghormati pemberi, sedangkan あげます／やります menonjolkan tindakan yang pembicara lakukan bagi penerima.",
+              "Partikel dan subjek membantu menunjukkan arah bantuan tersebut."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Memilih bentuk yang sopan",
+            "paragraphs": [
+              "Jangan menempatkan orang yang dihormati sebagai penerima やります. Untuk bantuan dari orang yang dihormati, gunakan いただきます atau くださいます sesuai sudut pandang.",
+              "Ungkapan ini juga berguna untuk mengucapkan terima kasih secara tidak langsung karena menyebut bantuan yang diterima."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Jangan mencampur sudut pandang いただきます (penerima) dan くださいます (pemberi yang dihormati).",
+          "Jangan menjadikan orang yang dihormati sebagai penerima やります.",
+          "Pastikan partikel に dan subjek sesuai siapa yang memberi atau menerima tindakan."
         ]
       },
       {
@@ -187,6 +327,42 @@
             "kanji": "<ruby>駅<rt>えき</rt></ruby>までの <ruby>道<rt>みち</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えて くださいませんか。",
             "id": "Bisakah Anda memberi tahu jalan menuju stasiun?"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Meminta bantuan dengan sopan",
+            "paragraphs": [
+              "Vてくださいませんか adalah permintaan halus yang menanyakan kesediaan lawan bicara. Maknanya “Bisakah Anda berkenan ...?” atau “Maukah Anda ...?”.",
+              "Bentuk ini lebih lembut daripada Vてください karena tidak terdengar seperti instruksi langsung."
+            ],
+            "points": [
+              "Ubah kata kerja ke bentuk て.",
+              "Tambahkan くださいませんか.",
+              "Contoh: もう一度説明してくださいませんか.",
+              "Pembuka seperti すみませんが dapat membuat permintaan terdengar lebih alami."
+            ]
+          },
+          {
+            "heading": "Nuansa kesopanan",
+            "paragraphs": [
+              "Pola ini cocok ketika meminta bantuan kepada orang yang belum terlalu akrab, guru, staf, atau orang yang ingin dihormati.",
+              "Meski sopan, kalimat tetap perlu disesuaikan dengan situasi. Dalam keadaan sangat formal, pilihan kata yang lebih resmi dapat digunakan."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Menanggapi permintaan",
+            "paragraphs": [
+              "Penerimaan dapat dijawab dengan はい、いいですよ atau わかりました. Penolakan sebaiknya disampaikan dengan alasan secara halus.",
+              "Jangan mengubah pola ini menjadi perintah; tujuan utamanya adalah meminta kesediaan."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Ubah kata kerja ke bentuk て sebelum くださいませんか.",
+          "Ini permintaan sopan, bukan perintah langsung.",
+          "Jangan lupa kata pembuka yang halus jika situasi membutuhkannya."
         ]
       }
     ],
@@ -337,6 +513,42 @@
             "kanji": "<ruby>子供<rt>こども</rt></ruby>のために、<ruby>毎朝<rt>まいあさ</rt></ruby> お<ruby>弁当<rt>べんとう</rt></ruby>を <ruby>作<rt>つく</rt></ruby>ります。",
             "id": "Saya membuat bekal setiap pagi demi anak."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyatakan tujuan dengan ために",
+            "paragraphs": [
+              "ために menyatakan tujuan atau kepentingan yang ingin dicapai melalui suatu tindakan. Kata benda diikuti のために, sedangkan kata kerja memakai bentuk kamus + ために.",
+              "Contoh: 日本で働くために日本語を勉強しています berarti belajar bahasa Jepang dengan tujuan bekerja di Jepang."
+            ],
+            "points": [
+              "N + のために: 家族のために.",
+              "V bentuk kamus + ために: 日本へ行くために.",
+              "Setelah ために, jelaskan tindakan untuk mencapai tujuan.",
+              "Bentuk negatif dapat muncul pada konteks tertentu, tetapi pola dasar berfokus pada tujuan tindakan."
+            ]
+          },
+          {
+            "heading": "Memahami hubungan tujuan dan tindakan",
+            "paragraphs": [
+              "Tindakan setelah ために dilakukan demi mencapai tujuan yang disebutkan sebelumnya. Tujuannya biasanya cukup jelas dan dapat direncanakan oleh pelaku.",
+              "Jika yang ingin ditekankan adalah kemampuan atau keadaan yang diharapkan, pola ように sering lebih sesuai."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Bedakan dengan ように",
+            "paragraphs": [
+              "ために cenderung digunakan untuk tujuan yang disengaja, seperti menabung untuk membeli rumah. ように lebih sering menyatakan hasil atau keadaan, seperti agar bisa membaca kanji atau agar tidak lupa.",
+              "Jangan memilih hanya berdasarkan terjemahan “untuk”; perhatikan jenis tujuan dalam kalimat."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Kata benda memakai のために; kata kerja memakai bentuk kamus + ために.",
+          "Jangan gunakan bentuk ます sebelum ために.",
+          "Jangan tertukar dengan ように ketika yang dimaksud adalah kemampuan atau keadaan."
         ]
       },
       {
@@ -373,6 +585,42 @@
             "kanji": "<ruby>大事<rt>だいじ</rt></ruby>なことを <ruby>忘<rt>わす</rt></ruby>れないように、メモします。",
             "id": "Saya membuat catatan agar tidak melupakan hal penting."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Tujuan berupa kemampuan atau keadaan",
+            "paragraphs": [
+              "ように digunakan ketika tujuan yang diharapkan berupa kemampuan, kemungkinan, atau keadaan tertentu. Pola ini kerap memakai kata kerja potensial atau bentuk negatif.",
+              "日本語が話せるように練習します berarti berlatih agar bisa berbicara bahasa Jepang."
+            ],
+            "points": [
+              "Kemampuan: kata kerja bentuk potensial + ように.",
+              "Keadaan yang ingin dicegah: kata kerja bentuk ない + ように.",
+              "Setelah ように, letakkan tindakan atau usaha untuk mencapai keadaan tersebut.",
+              "Contoh: 忘れないようにメモします."
+            ]
+          },
+          {
+            "heading": "Mengapa memakai bentuk potensial?",
+            "paragraphs": [
+              "Bentuk potensial menunjukkan kemampuan yang ingin dicapai, misalnya 読める (bisa membaca) atau 話せる (bisa berbicara). Karena tujuan berupa kemampuan, ように menghubungkannya dengan usaha yang dilakukan.",
+              "Bentuk negatif menjelaskan keadaan yang ingin dicegah, seperti tidak terlambat atau tidak lupa."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Bandingkan dengan ために",
+            "paragraphs": [
+              "ために lebih langsung menyatakan tujuan tindakan yang disengaja. ように menekankan keadaan atau hasil yang diharapkan.",
+              "Kedua pola berdekatan maknanya, tetapi tidak selalu dapat saling menggantikan."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Tujuan kemampuan memakai bentuk potensial + ように.",
+          "Tujuan mencegah sesuatu memakai Vない + ように.",
+          "Jangan menyamakan pola ini dengan ために; lihat jenis hasil yang diharapkan."
         ]
       },
       {
@@ -409,6 +657,42 @@
             "kanji": "この <ruby>箱<rt>はこ</rt></ruby>は <ruby>本<rt>ほん</rt></ruby>を <ruby>入<rt>い</rt></ruby>れるのに <ruby>使<rt>つか</rt></ruby>います。",
             "id": "Kotak ini digunakan untuk menyimpan buku."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menjelaskan kegunaan benda",
+            "paragraphs": [
+              "Pola ini menjelaskan fungsi alat atau benda. Jika kegunaan berupa kata benda, gunakan Nに使います. Jika berupa kegiatan, gunakan kata kerja bentuk kamus + のに使います.",
+              "Contoh: はさみは紙を切るのに使います berarti gunting digunakan untuk memotong kertas."
+            ],
+            "points": [
+              "Kata benda: Nに使います.",
+              "Kegiatan: V bentuk kamus + のに使います.",
+              "Topik/benda yang dibahas sering ditandai は.",
+              "Untuk bertanya: 何に使いますか."
+            ]
+          },
+          {
+            "heading": "Peran のに pada pola kegunaan",
+            "paragraphs": [
+              "の mengubah kegiatan menjadi frasa yang dapat dihubungkan dengan に. Karena itu, bentuk sebelum の harus berupa kata kerja bentuk kamus.",
+              "Perhatikan predikat setelahnya. 使います menjelaskan kegunaan atau fungsi benda."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Jangan tertukar dengan のに 'padahal'",
+            "paragraphs": [
+              "のに dalam pola ini diikuti 使います dan berarti “untuk melakukan”. Dalam pola pertentangan, のに menghubungkan dua klausa dan berarti “padahal”.",
+              "Predikat dan susunan kalimat menjadi petunjuk untuk membedakan keduanya."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Kegunaan berupa benda memakai に; kegunaan berupa tindakan memakai V kamus + のに.",
+          "Jangan menghilangkan の sebelum に ketika menyebut kegiatan.",
+          "Jangan tertukar dengan のに yang berarti padahal; lihat predikat sesudahnya."
         ]
       },
       {
@@ -445,6 +729,42 @@
             "kanji": "この <ruby>大<rt>おお</rt></ruby>きな <ruby>鍋<rt>なべ</rt></ruby>は スープを <ruby>作<rt>つく</rt></ruby>るのに いいです。",
             "id": "Panci besar ini bagus untuk membuat sup."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menilai kegunaan atau kecocokan",
+            "paragraphs": [
+              "Nにいいです／便利です dan V辞書形のにいいです／便利です digunakan untuk menilai apakah suatu benda cocok atau praktis untuk tujuan tertentu.",
+              "Kata benda tujuan langsung diikuti に, sedangkan kegiatan menggunakan bentuk kamus + のに."
+            ],
+            "points": [
+              "Nにいい／便利です: cocok atau praktis untuk N.",
+              "V bentuk kamus + のにいい／便利です: cocok atau praktis untuk melakukan V.",
+              "不便です menyatakan tidak praktis.",
+              "Letakkan benda yang dinilai sebagai topik dengan は."
+            ]
+          },
+          {
+            "heading": "Membedakan penilaian dan fungsi",
+            "paragraphs": [
+              "使います menjelaskan apa yang dilakukan dengan benda tersebut. 便利です menilai bahwa benda itu praktis untuk tujuan tertentu.",
+              "Misalnya, alat dapat digunakan untuk membuka botol; alat lain mungkin praktis untuk dibawa saat bepergian."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Memilih bentuk yang tepat",
+            "paragraphs": [
+              "Gunakan bentuk kata benda jika tujuan disebut sebagai benda/kegiatan nominal, atau bentuk kata kerja + のに jika yang disebut adalah kegiatan.",
+              "Jangan memakai bentuk ます sebelum のに. Gunakan bentuk kamus, misalnya 読むのに便利です."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Kegiatan sebelum のに harus berupa bentuk kamus.",
+          "使います menjelaskan fungsi, sedangkan 便利です menilai kepraktisan; jangan tukar maknanya.",
+          "Kata benda tujuan langsung diikuti に."
         ]
       },
       {
@@ -481,6 +801,42 @@
             "kanji": "<ruby>空港<rt>くうこう</rt></ruby>まで <ruby>行<rt>い</rt></ruby>くのに、バスで <ruby>四十分<rt>よんじゅっぷん</rt></ruby> かかります。",
             "id": "Dibutuhkan empat puluh menit untuk pergi ke bandara dengan bus."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyatakan waktu atau biaya yang dibutuhkan",
+            "paragraphs": [
+              "V辞書形 + のに + jumlah waktu/biaya + かかります digunakan untuk menjelaskan berapa lama atau berapa biaya yang diperlukan untuk melakukan sesuatu.",
+              "Contoh: 駅まで歩くのに十分かかります berarti diperlukan sepuluh menit untuk berjalan ke stasiun."
+            ],
+            "points": [
+              "Kegiatan: V bentuk kamus + のに.",
+              "Tambahkan durasi atau jumlah biaya.",
+              "Akhiri dengan かかります／かかりました.",
+              "どのくらいかかりますか menanyakan waktu; いくらかかりますか menanyakan biaya."
+            ]
+          },
+          {
+            "heading": "Memahami jumlah waktu dan biaya",
+            "paragraphs": [
+              "Bagian のに menjelaskan kegiatan yang membutuhkan sumber daya. Angka sebelum かかります menunjukkan durasi atau jumlah uang yang diperlukan.",
+              "Subjek kalimat dapat berupa waktu atau biaya, tetapi dalam bentuk jumlah langsung, partikel sebelum かかります sering tidak digunakan."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Bedakan dengan のに pertentangan",
+            "paragraphs": [
+              "Di sini のに berarti “untuk melakukan ... diperlukan ...” dan biasanya diikuti jumlah lalu かかります. Makna “padahal” muncul dalam pola lain yang menghubungkan dua klausa.",
+              "Lihat predikat akhir untuk memahami fungsi のに."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Gunakan bentuk kamus sebelum のに.",
+          "Jumlah waktu atau biaya dinyatakan sebelum かかります.",
+          "Jangan mengira のに selalu bermakna padahal; pada pola ini ia menyatakan kegiatan yang membutuhkan waktu/biaya."
         ]
       },
       {
@@ -517,6 +873,42 @@
             "kanji": "<ruby>会場<rt>かいじょう</rt></ruby>には <ruby>五百人<rt>ごひゃくにん</rt></ruby>も <ruby>来<rt>き</rt></ruby>ました。",
             "id": "Sampai lima ratus orang datang ke tempat acara."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menekankan jumlah dengan は dan も",
+            "paragraphs": [
+              "は dan も dapat digunakan setelah angka/jumlah untuk memberi penekanan. は sering menunjukkan batas atau jumlah yang perlu diperhitungkan, sedangkan も menonjolkan jumlah yang terasa besar atau mengejutkan.",
+              "三十分はかかります berarti setidaknya sekitar tiga puluh menit; 五百人も来ました menonjolkan banyaknya orang yang datang."
+            ],
+            "points": [
+              "Jumlah + は: memberi batas atau menekankan jumlah yang diperlukan.",
+              "Jumlah + も: menonjolkan jumlah yang besar atau mengejutkan.",
+              "Dapat digunakan pada durasi, uang, jumlah orang, atau benda.",
+              "Makna tepat dibaca dari konteks."
+            ]
+          },
+          {
+            "heading": "Memilih partikel berdasarkan maksud",
+            "paragraphs": [
+              "Jika ingin memberi perkiraan minimum atau batas yang perlu disiapkan, は dapat digunakan. Jika jumlah terasa sangat banyak, も dapat memberikan penekanan.",
+              "Keduanya tidak sekadar menunjukkan hitungan; ada sikap pembicara terhadap besarnya jumlah."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Jangan menerjemahkan secara kaku",
+            "paragraphs": [
+              "も tidak selalu perlu diterjemahkan “juga”. Dalam konteks jumlah, terjemahan “sampai ...” atau “sebanyak ...” dapat lebih alami.",
+              "は pada pola ini juga tidak selalu perlu diterjemahkan sebagai “adapun”; ia dapat memberi kesan “setidaknya”."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "は menekankan batas/jumlah yang diperlukan; も menonjolkan jumlah besar.",
+          "Jangan menerjemahkan も selalu sebagai juga pada konteks jumlah.",
+          "Perhatikan konteks angka apakah merujuk pada waktu, biaya, orang, atau barang."
         ]
       }
     ],
@@ -675,6 +1067,42 @@
             "kanji": "<ruby>風<rt>かぜ</rt></ruby>が <ruby>強<rt>つよ</rt></ruby>いので、<ruby>看板<rt>かんばん</rt></ruby>が <ruby>落<rt>お</rt></ruby>ちそうです。",
             "id": "Karena anginnya kencang, papan itu sepertinya akan jatuh."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Dugaan dari tanda yang terlihat",
+            "paragraphs": [
+              "Vます-stem + そうです digunakan untuk memperkirakan bahwa tindakan atau peristiwa akan segera terjadi berdasarkan tanda yang terlihat.",
+              "雨が降りそうです berarti hujan tampaknya akan turun. Pembicara membuat dugaan dari keadaan yang diamati, bukan menyampaikan kabar yang didengar."
+            ],
+            "points": [
+              "Ambil kata kerja bentuk ます.",
+              "Hilangkan ます: 降ります → 降り.",
+              "Tambahkan そうです: 降りそうです.",
+              "Bentuk lampau dapat memakai そうでした."
+            ]
+          },
+          {
+            "heading": "Apa yang menjadi dasar dugaan?",
+            "paragraphs": [
+              "Pola ini sering dipakai ketika sesuatu tampak akan terjadi, misalnya gelas hampir jatuh, anak tampak akan menangis, atau langit terlihat akan turun hujan.",
+              "Kesan pembicara berasal dari tanda yang bisa diamati saat itu."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Bedakan dari そうです kabar",
+            "paragraphs": [
+              "降りそうです berarti kelihatannya akan turun berdasarkan tanda. 降るそうです berarti katanya akan turun berdasarkan informasi yang didengar.",
+              "Perhatikan bentuk sebelum そうです: pangkal ます untuk kesan pengamatan; bentuk biasa untuk kabar pada Bab 47."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Gunakan pangkal ます + そうです untuk dugaan berdasarkan pengamatan.",
+          "Hilangkan ます terlebih dahulu; jangan menambahkan そうです pada bentuk ます lengkap.",
+          "Jangan tertukar dengan bentuk biasa + そうです yang melaporkan kabar."
         ]
       },
       {
@@ -719,6 +1147,42 @@
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>元気<rt>げんき</rt></ruby>じゃなさそうです。",
             "id": "Tanaka kelihatannya sedang tidak sehat/kurang bersemangat."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Kesan dari penampilan",
+            "paragraphs": [
+              "KS-い／KS-な + そうです menyatakan kesan tentang keadaan atau sifat berdasarkan apa yang terlihat. Maknanya “kelihatannya ...” atau “tampaknya ...”.",
+              "Pola ini menunjukkan kesan pembicara, bukan kepastian tentang keadaan sebenarnya."
+            ],
+            "points": [
+              "KS-い: hilangkan い + そうです: おいしい → おいしそうです.",
+              "KS-な: hilangkan な + そうです: 元気 → 元気そうです.",
+              "Pengecualian: いい → よさそうです; ない → なさそうです.",
+              "Bentuk negatif dapat berupa おいしくなさそうです atau 元気じゃなさそうです."
+            ]
+          },
+          {
+            "heading": "Kesan bukan fakta yang sudah dipastikan",
+            "paragraphs": [
+              "おいしそうです berarti makanan tampak enak. おいしいです berarti pembicara menyatakan makanan itu enak.",
+              "Jika pembicara menyampaikan kabar bahwa makanan itu enak, bentuk kabar そうです dari Bab 47 yang digunakan."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Mengingat pengecualian",
+            "paragraphs": [
+              "Kata いい berubah menjadi よさそう, bukan *いそう. Kata ない berubah menjadi なさそう.",
+              "Pengecualian ini penting karena jika bentuk dasarnya diubah secara biasa, hasilnya tidak alami."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "KS-い kehilangan い; jangan menulis おいしいそうです untuk kesan penampilan.",
+          "KS-な langsung memakai そうです tanpa な.",
+          "Ingat pengecualian いい → よさそう dan ない → なさそう."
         ]
       },
       {
@@ -755,6 +1219,42 @@
             "kanji": "<ruby>図書館<rt>としょかん</rt></ruby>で <ruby>本<rt>ほん</rt></ruby>を <ruby>借<rt>か</rt></ruby>りて <ruby>来<rt>き</rt></ruby>ました。",
             "id": "Saya tadi pergi meminjam buku di perpustakaan lalu kembali."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Pergi melakukan sesuatu lalu kembali",
+            "paragraphs": [
+              "Vて来ます digunakan ketika pembicara pergi dari tempat sekarang, melakukan kegiatan di tempat lain, lalu kembali ke tempat semula.",
+              "Ungkapan ini sering dipakai saat memberi tahu orang lain bahwa pembicara akan keluar sebentar untuk membeli sesuatu, mencuci tangan, atau mengambil barang."
+            ],
+            "points": [
+              "Ubah kata kerja ke bentuk て.",
+              "Tambahkan 来ます (きます): 買って来ます, 洗って来ます.",
+              "Tempat tujuan dapat disebutkan dengan へ／に.",
+              "Lampau: Vて来ました."
+            ]
+          },
+          {
+            "heading": "Membayangkan arah gerak",
+            "paragraphs": [
+              "Bayangkan pembicara sedang berada di satu tempat. Ia pergi, melakukan suatu kegiatan, kemudian kembali ke tempat awal. Seluruh alur itu terkandung dalam て来ます.",
+              "Karena kembali ke titik awal tersirat di dalam pola, ungkapan ini cocok untuk kegiatan singkat."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Bedakan dengan て行きます",
+            "paragraphs": [
+              "Vて来ます menekankan pergi dan kembali ke titik asal. Vて行きます menggambarkan bergerak pergi atau melanjutkan sesuatu menjauhi titik pandang sekarang.",
+              "Perhatikan posisi pembicara dan arah gerak untuk memilih 来ます atau 行きます."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Vて来ます mengandung makna pergi melakukan sesuatu lalu kembali ke titik awal.",
+          "Jangan menghilangkan bentuk て sebelum 来ます.",
+          "Jangan tertukar dengan Vて行きます yang tidak menyatakan kembali ke tempat asal."
         ]
       }
     ],
