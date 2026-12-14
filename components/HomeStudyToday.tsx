@@ -7,6 +7,9 @@ import AudioButton from "./AudioButton";
 import { useAudioSpeed } from "./AudioSpeedProvider";
 import { getProgress } from "../lib/progress";
 import { getUnlockedVocab, type VocabItem } from "../lib/vocab";
+import { getActiveVocabularyTrack } from "../lib/vocab-preferences";
+import { PROFILE_UPDATED_EVENT } from "../lib/gamification";
+import { useAdminAccess } from "./AdminAccessProvider";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../lib/memorized";
 import { getMemorizedVocabKey } from "../lib/vocab-identity";
 
@@ -38,15 +41,29 @@ const INITIAL: State = { ready: false, word: null, wordMemorized: false, memoriz
 
 export default function HomeStudyToday() {
   const { speed } = useAudioSpeed();
+  const { isAdmin, isLoading: adminLoading } = useAdminAccess();
   const [state, setState] = useState<State>(INITIAL);
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const tokenRef = useRef(0);
 
+  const loadItems = useCallback(
+    async () =>
+      (
+        await getUnlockedVocab(isAdmin ? 50 : getProgress(), {
+          track: getActiveVocabularyTrack(),
+          includeLocked: isAdmin,
+        })
+      ).items,
+    [isAdmin]
+  );
+
   const refresh = useCallback(async () => {
+    // Tunggu status akses selesai dicek, supaya hitungannya sama dengan halaman Flashcard.
+    if (adminLoading) return;
     try {
-      const items = (await getUnlockedVocab(getProgress())).items;
+      const items = await loadItems();
       const available = new Set(items.map(getMemorizedVocabKey));
       const memorizedKeys = new Set(
         (await getMemorizedVocabKeys(items)).filter((key) => available.has(key))
@@ -65,7 +82,7 @@ export default function HomeStudyToday() {
       setFailed(true);
       setState((prev) => ({ ...prev, ready: true }));
     }
-  }, []);
+  }, [adminLoading, loadItems]);
 
   useEffect(() => {
     const run = () => void refresh();
@@ -73,10 +90,12 @@ export default function HomeStudyToday() {
     window.addEventListener("focus", run);
     window.addEventListener("storage", run);
     window.addEventListener("fude:local-data-changed", run);
+    window.addEventListener(PROFILE_UPDATED_EVENT, run);
     return () => {
       window.removeEventListener("focus", run);
       window.removeEventListener("storage", run);
       window.removeEventListener("fude:local-data-changed", run);
+      window.removeEventListener(PROFILE_UPDATED_EVENT, run);
     };
   }, [refresh]);
 
@@ -149,7 +168,7 @@ export default function HomeStudyToday() {
   const memorize = useCallback(async () => {
     if (!word) return;
     try {
-      const items = (await getUnlockedVocab(getProgress())).items;
+      const items = await loadItems();
       const keys = await getMemorizedVocabKeys(items);
       const key = getMemorizedVocabKey(word);
       if (!keys.includes(key)) saveMemorizedVocabKeys([...keys, key]);
@@ -157,7 +176,7 @@ export default function HomeStudyToday() {
     } catch (error) {
       console.error("Gagal menyimpan hafalan:", error);
     }
-  }, [word, refresh]);
+  }, [word, refresh, loadItems]);
 
   const pending = state.ready ? Math.max(0, state.available - state.memorized) : 0;
   const allDone = state.ready && state.available > 0 && pending === 0;

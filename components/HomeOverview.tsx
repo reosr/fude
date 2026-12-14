@@ -39,6 +39,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const [ready, setReady] = useState(false);
   const [barOn, setBarOn] = useState(false);
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
+  const [profileReady, setProfileReady] = useState(false);
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const rankStyle = useRankStyle(levelInfo.level);
@@ -92,6 +93,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
     };
     const refreshProfile = () => {
       setProfile(getFudeProfile());
+      setProfileReady(true);
       void refreshPhoto();
     };
     const refreshXp = () => setLevelInfo(getLevelInfo(getFudeXp()));
@@ -188,7 +190,15 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
               おかえりなさい
             </h2>
             <p className="fude-home-hero-subtitle text-xs sm:text-sm md:text-lg text-[#A3A099]">
-              Selamat datang kembali, Pejuang N1.
+              Selamat datang kembali,{" "}
+              <span
+                className={`font-semibold break-words transition-opacity duration-300 motion-reduce:transition-none ${
+                  profileReady ? "opacity-100" : "opacity-0"
+                }`}
+              >
+                {profile.name.trim() || DEFAULT_PROFILE.name}
+              </span>
+              .
             </p>
           </div>
 

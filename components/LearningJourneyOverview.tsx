@@ -14,6 +14,9 @@ import storyIndex from "@/data/story-index.json";
 import practicalVocabData from "@/data/practical-vocab.json";
 import { getProgress } from "@/lib/progress";
 import { getUnlockedVocab } from "@/lib/vocab";
+import { getActiveVocabularyTrack } from "@/lib/vocab-preferences";
+import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { getMemorizedVocabKeys } from "@/lib/memorized";
 import { getMemorizedVocabKey } from "@/lib/vocab-identity";
 import { useIrodoriProgress } from "@/lib/irodori-progress";
@@ -38,6 +41,7 @@ const JLPT_TOTAL_SETS = jlptData.reduce(
 
 export default function LearningJourneyOverview() {
   const irodoriProgress = useIrodoriProgress();
+  const { isAdmin, isLoading: adminLoading } = useAdminAccess();
   const studyProgress = useStudyProgress();
   const [completedBab, setCompletedBab] = useState(0);
   const [completedJlpt, setCompletedJlpt] = useState(0);
@@ -61,8 +65,16 @@ export default function LearningJourneyOverview() {
       refreshLocalProgress();
       setLocalReady(true);
 
+      // Tunggu status akses selesai dicek, supaya hitungannya sama dengan halaman Flashcard.
+      if (adminLoading) return;
+
       try {
-        const vocab = (await getUnlockedVocab(getProgress())).items;
+        const vocab = (
+          await getUnlockedVocab(isAdmin ? 50 : getProgress(), {
+            track: getActiveVocabularyTrack(),
+            includeLocked: isAdmin,
+          })
+        ).items;
         if (!active) return;
 
         const availableKeys = new Set(vocab.map(getMemorizedVocabKey));
@@ -90,6 +102,7 @@ export default function LearningJourneyOverview() {
     window.addEventListener("focus", handleRefresh);
     window.addEventListener("fude:local-data-changed", handleRefresh);
     window.addEventListener("fude:irodori-progress-updated", handleRefresh);
+    window.addEventListener(PROFILE_UPDATED_EVENT, handleRefresh);
 
     return () => {
       active = false;
@@ -97,8 +110,9 @@ export default function LearningJourneyOverview() {
       window.removeEventListener("focus", handleRefresh);
       window.removeEventListener("fude:local-data-changed", handleRefresh);
       window.removeEventListener("fude:irodori-progress-updated", handleRefresh);
+      window.removeEventListener(PROFILE_UPDATED_EVENT, handleRefresh);
     };
-  }, [refreshLocalProgress]);
+  }, [refreshLocalProgress, isAdmin, adminLoading]);
 
   const validPracticalIds = new Set(practicalVocabData.map((category) => category.id));
   const completedPractical = new Set(
