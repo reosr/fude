@@ -178,19 +178,9 @@ export default function JLPTPage() {
                   sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
                   quality={75}
                   aria-hidden="true"
-                  className={`absolute inset-0 h-full w-full object-cover transition-all duration-500 ${
-                    ["N3", "N2", "N1"].includes(summary.level)
-                      ? "scale-[1.18] opacity-65 group-hover:scale-[1.24] group-hover:opacity-75"
-                      : "opacity-45 group-hover:scale-105 group-hover:opacity-60"
-                  }`}
+                  className="absolute inset-0 h-full w-full object-cover opacity-45 transition-all duration-500 group-hover:scale-105 group-hover:opacity-60"
                 />
-                <div
-                  className={`absolute inset-0 ${
-                    ["N3", "N2", "N1"].includes(summary.level)
-                      ? "bg-gradient-to-t from-[#121110]/85 via-[#121110]/55 to-[#121110]/15"
-                      : "bg-gradient-to-t from-[#121110] via-[#121110]/75 to-[#121110]/25"
-                  }`}
-                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/75 to-[#121110]/25" />
 
                 <div className="relative z-10 flex items-start justify-between gap-3">
                   <div>
