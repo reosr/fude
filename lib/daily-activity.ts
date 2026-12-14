@@ -10,7 +10,7 @@ const KEY = "fude-daily-activity-v1";
 export const DAILY_ACTIVITY_EVENT = "fude-daily-activity-updated";
 
 /** Target XP per hari. */
-export const DAILY_XP_GOAL = 100;
+export const DAILY_XP_GOAL = 500;
 
 type Stored = {
   /** Total XP saat sinkron terakhir; null = belum pernah (dasar hitungan, bukan hitungan hari ini). */
