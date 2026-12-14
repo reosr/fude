@@ -3586,6 +3586,195 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Kata benda", [s("N → でも", "subject")]),
       formulaRow("Bentuk negatif", [s("くなくても／じゃなくても", "relation")]),
     ],
+
+  "26:0": {
+    exampleRole: "predicate",
+    formulaRows: [
+      formulaRow("Kata kerja", [s("V bentuk biasa", "action"), s(" + んです", "predicate")]),
+      formulaRow("KS-い", [s("KS-い bentuk biasa", "modifier"), s(" + んです", "predicate")]),
+    ],
+  },
+  "26:1": {
+    exampleRole: "predicate",
+    formulaRows: [
+      formulaRow("KS-な positif nonlampau", [s("KS-な + な", "modifier"), s(" + んです", "predicate")]),
+      formulaRow("Kata benda positif nonlampau", [s("KB + な", "subject"), s(" + んです", "predicate")]),
+      formulaRow("Negatif/lampau", [s("bentuk biasa", "predicate"), s(" + んです", "predicate")]),
+    ],
+  },
+  "26:2": {
+    exampleRole: "relation",
+    formulaRows: [
+      formulaRow("Latar belakang/kondisi", [s("kalimat bentuk biasa", "predicate"), s(" + んですが", "relation")]),
+      formulaRow("Maksud utama", [s("pertanyaan／permintaan／saran", "action")]),
+    ],
+  },
+  "26:3": {
+    exampleRole: "question",
+    formulaRows: [
+      formulaRow("Menanyakan keadaan", [s("どうしたんですか", "question")]),
+      formulaRow("Memberi penjelasan", [s("普通形 + んです", "predicate")]),
+      formulaRow("KS-な/kata benda positif", [s("KS-な／KB + なんです", "predicate")]),
+    ],
+  },
+  "26:4": {
+    exampleRole: "polite",
+    formulaRows: [
+      formulaRow("Tindakan yang diminta", [s("V bentuk て", "action")]),
+      formulaRow("Permintaan sangat sopan", [s("いただけませんか", "polite")]),
+    ],
+  },
+  "26:5": {
+    exampleRole: "question",
+    formulaRows: [
+      formulaRow("Hal yang ingin ditanyakan", [s("kata tanya", "question")]),
+      formulaRow("Tindakan yang disarankan", [s("V bentuk た + ら", "action")]),
+      formulaRow("Meminta saran", [s("いいですか", "question")]),
+    ],
+  },
+  "27:0": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Kelompok I", [s("bunyi akhir baris う → baris え + る", "action")]),
+      formulaRow("Kelompok II", [s("hilangkan る + られる", "action")]),
+      formulaRow("Kelompok III", [s("する → できる ／ 来る → 来られる", "action")]),
+      formulaRow("Bentuk sopan", [s("bentuk potensial + ます", "predicate")]),
+    ],
+  },
+  "27:1": {
+    exampleRole: "subject",
+    formulaRows: [
+      formulaRow("Sumber atau arah", [s("tempat + から", "location")]),
+      formulaRow("Hal yang terlihat", [s("N + が + 見えます", "subject")]),
+      formulaRow("Suara yang terdengar", [s("N + が + 聞こえます", "subject")]),
+    ],
+  },
+  "27:2": {
+    exampleRole: "subject",
+    formulaRows: [
+      formulaRow("Tempat terbentuk/tersedia", [s("tempat + に", "location")]),
+      formulaRow("Benda atau fasilitas baru", [s("N + が", "subject")]),
+      formulaRow("Terbentuk/dibangun", [s("できます／できました", "action")]),
+    ],
+  },
+  "27:3": {
+    exampleRole: "quantity",
+    formulaRows: [
+      formulaRow("Hal yang dibatasi", [s("N／jumlah", "quantity")]),
+      formulaRow("Penanda pembatasan", [s("しか", "relation")]),
+      formulaRow("Predikat wajib negatif", [s("bentuk negatif", "predicate")]),
+    ],
+  },
+  "28:0": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Kegiatan pendamping", [s("pangkal Vます", "action"), s(" + ながら", "relation")]),
+      formulaRow("Kegiatan utama", [s("kata kerja utama", "action")]),
+      formulaRow("Subjek", [s("umumnya sama untuk kedua kegiatan", "topic")]),
+    ],
+  },
+  "28:1": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Kebiasaan/pekerjaan", [s("V bentuk て", "action"), s(" + います", "predicate")]),
+      formulaRow("Negatif", [s("Vて + いません", "predicate")]),
+      formulaRow("Lampau", [s("Vて + いました／いませんでした", "predicate")]),
+    ],
+  },
+  "28:2": {
+    exampleRole: "reason",
+    formulaRows: [
+      formulaRow("Alasan/ciri pertama", [s("bentuk biasa + し", "reason")]),
+      formulaRow("Alasan/ciri berikutnya", [s("bentuk biasa + し", "reason")]),
+      formulaRow("Kesimpulan", [s("pendapat／hasil／keputusan", "predicate")]),
+    ],
+  },
+  "28:3": {
+    exampleRole: "relation",
+    formulaRows: [
+      formulaRow("Harapan/kondisi awal", [s("bentuk biasa", "predicate")]),
+      formulaRow("Penanda pertentangan", [s("のに", "relation")]),
+      formulaRow("Kenyataan yang berlawanan", [s("hasil tidak sesuai harapan", "predicate")]),
+    ],
+  },
+  "29:0": {
+    exampleRole: "subject",
+    formulaRows: [
+      formulaRow("Benda yang mengalami perubahan", [s("N + が", "subject")]),
+      formulaRow("Kata kerja intransitif", [s("V bentuk て", "action")]),
+      formulaRow("Keadaan hasil sekarang", [s("います", "predicate")]),
+    ],
+  },
+  "29:1": {
+    exampleRole: "topic",
+    formulaRows: [
+      formulaRow("Benda yang menjadi topik", [s("N + は", "topic")]),
+      formulaRow("Kata kerja intransitif", [s("V bentuk て", "action")]),
+      formulaRow("Keadaan hasil sekarang", [s("います", "predicate")]),
+    ],
+  },
+  "29:2": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Tindakan yang dituntaskan", [s("V bentuk て", "action")]),
+      formulaRow("Penekanan ketuntasan", [s("しまいます／しまいました", "predicate")]),
+      formulaRow("Nuansa percakapan", [s("ちゃう／じゃう", "relation")]),
+    ],
+  },
+  "29:3": {
+    exampleRole: "reason",
+    formulaRows: [
+      formulaRow("Tindakan/kejadian", [s("V bentuk て", "action")]),
+      formulaRow("Hasil yang tidak diinginkan", [s("しまいました", "reason")]),
+      formulaRow("Bentuk akrab", [s("ちゃった／じゃった", "relation")]),
+    ],
+  },
+  "29:4": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Transitif: pelaku + objek", [s("pelaku + は", "topic"), s("benda + を", "object")]),
+      formulaRow("Tindakan pada objek", [s("verba transitif", "action")]),
+      formulaRow("Intransitif: benda yang berubah", [s("benda + が + verba intransitif", "subject")]),
+    ],
+  },
+  "30:0": {
+    exampleRole: "subject",
+    formulaRows: [
+      formulaRow("Tempat", [s("tempat + に", "location")]),
+      formulaRow("Benda yang disiapkan", [s("N + が", "subject")]),
+      formulaRow("Hasil tindakan sengaja", [s("verba transitif bentuk て + あります", "action")]),
+    ],
+  },
+  "30:1": {
+    exampleRole: "topic",
+    formulaRows: [
+      formulaRow("Benda yang menjadi topik", [s("N + は", "topic")]),
+      formulaRow("Lokasi/keterangan", [s("tempat／keterangan", "location")]),
+      formulaRow("Keadaan hasil yang disiapkan", [s("verba transitif bentuk て + あります", "action")]),
+    ],
+  },
+  "30:2": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Tindakan persiapan", [s("V bentuk て", "action")]),
+      formulaRow("Menyiapkan sebelumnya", [s(" + おきます", "predicate")]),
+      formulaRow("Lampau/negatif", [s("Vておきました／Vないでおきます", "predicate")]),
+    ],
+  },
+  "30:3": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Keadaan yang ingin dipertahankan", [s("V bentuk て", "action")]),
+      formulaRow("Membiarkan/menjaga tetap", [s(" + おきます／おいてください", "predicate")]),
+      formulaRow("Tidak mengubah keadaan", [s("Vないでおいてください", "predicate")]),
+    ],
+  },
+  "30:4": {
+    exampleRole: "time",
+    formulaRows: [
+      formulaRow("Masih/hingga sekarang", [s("まだ + predikat positif", "time")]),
+      formulaRow("Belum terjadi/selesai", [s("まだ + predikat negatif", "time")]),
+    ],
   },
 };
 
