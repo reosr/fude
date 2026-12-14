@@ -658,6 +658,7 @@ export default function BottomNav() {
                         <RankFrame
               level={levelInfo.level}
               compact
+              fullEffects
               className="h-full w-full"
               overlay={
                 !open ? (
