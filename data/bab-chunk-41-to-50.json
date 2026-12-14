@@ -2231,6 +2231,39 @@
             "kanji": "<ruby>母<rt>はは</rt></ruby>は ちょうど <ruby>料理<rt>りょうり</rt></ruby>を <ruby>作<rt>つく</rt></ruby>っているところです。",
             "id": "Ibu sedang memasak sekarang."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menjelaskan tahap tindakan dengan ところです",
+            "paragraphs": [
+              "ところです menunjukkan tahap suatu kegiatan pada waktu tertentu. Bentuk kata kerja sebelum ところ menentukan apakah tindakan akan dimulai, sedang berlangsung, atau baru selesai."
+            ],
+            "points": [
+              "V bentuk kamus + ところです: tepat akan mulai.",
+              "Vている + ところです: sedang berlangsung.",
+              "Vた + ところです: baru saja selesai.",
+              "Keterangan 今／これから／ちょうど membantu memperjelas waktu."
+            ]
+          },
+          {
+            "heading": "Tiga tahap yang berbeda",
+            "paragraphs": [
+              "食べるところです berarti baru akan makan. 食べているところです berarti sedang makan. 食べたところです berarti baru saja selesai makan. Perubahan bentuk kata kerja mengubah tahap waktunya."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Gunakan konteks waktu",
+            "paragraphs": [
+              "ところです sering dipakai untuk menjelaskan keadaan tepat pada saat percakapan. Keterangan waktu membantu memperjelas tahap kegiatan. Jangan menukar bentuk kamus, ている, dan た."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Pilih bentuk kata kerja sesuai tahap: kamus, ている, atau た.",
+          "Jangan menganggap ketiga bentuk ところです memiliki makna waktu yang sama.",
+          "Keterangan waktu membantu memperjelas tahap kegiatan."
         ]
       },
       {
@@ -2267,6 +2300,39 @@
             "kanji": "<ruby>買<rt>か</rt></ruby>ったばかりの <ruby>自転車<rt>じてんしゃ</rt></ruby>を <ruby>大切<rt>たいせつ</rt></ruby>に 使っています。",
             "id": "Saya menggunakan sepeda yang baru saja dibeli dengan hati-hati."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyatakan baru saja dengan ばかりです",
+            "paragraphs": [
+              "Vた + ばかりです menyatakan tindakan yang baru selesai menurut perasaan atau sudut pandang pembicara. Rentang waktunya tidak harus beberapa detik; suatu peristiwa beberapa hari atau bulan lalu masih dapat terasa baru dalam konteks tertentu."
+            ],
+            "points": [
+              "Ubah kata kerja ke bentuk た.",
+              "Tambahkan ばかりです.",
+              "Untuk menerangkan kata benda: Vたばかりの + N.",
+              "来たばかりの人 berarti orang yang baru datang."
+            ]
+          },
+          {
+            "heading": "Bandingkan dengan Vたところです",
+            "paragraphs": [
+              "Vたところです biasanya terasa sangat dekat dengan waktu sekarang, seolah tindakan baru saja selesai. Vたばかりです lebih subjektif; pembicara merasa peristiwa itu masih baru."
+            ],
+            "points": ""
+          },
+          {
+            "heading": "Menerangkan kata benda",
+            "paragraphs": [
+              "ばかりの dapat langsung menerangkan kata benda: 買ったばかりの自転車 (sepeda yang baru saja dibeli). Sebelum ばかり, gunakan bentuk た, bukan bentuk kamus."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "ばかりです memakai bentuk た, bukan bentuk kamus.",
+          "Jangan selalu mengartikan ばかり sebagai beberapa detik lalu; nuansanya bisa subjektif.",
+          "Untuk menerangkan kata benda, gunakan Vたばかりの + N."
         ]
       },
       {
@@ -2307,6 +2373,40 @@
             "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みではない はずです。",
             "id": "Hari ini seharusnya bukan hari libur."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Dugaan beralasan dengan はずです",
+            "paragraphs": [
+              "はずです menyatakan bahwa pembicara memiliki alasan atau informasi yang membuatnya yakin sesuatu seharusnya benar. Maknanya “seharusnya”, “mestinya”, atau “pasti menurut informasi yang ada”."
+            ],
+            "points": [
+              "Kata kerja: bentuk biasa + はずです.",
+              "KS-い: bentuk biasa + はずです.",
+              "KS-な: bentuk dasar + な + はずです.",
+              "Kata benda: tambah の sebelum はずです.",
+              "Negatif: 来ないはずです／休みではないはずです."
+            ]
+          },
+          {
+            "heading": "Memilih bentuk penghubung",
+            "paragraphs": [
+              "Kata kerja dan KS-い langsung diikuti はずです. KS-な memakai な: 安全なはずです. Kata benda memakai の: 休みのはずです. Bentuk negatif mengikuti aturan bentuk biasa."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Apa dasar keyakinannya?",
+            "paragraphs": [
+              "Pembicara biasanya mendasarkan dugaan pada jadwal, pengetahuan, aturan, atau informasi yang telah diketahui. Jika tidak ada dasar dan pembicara hanya menyampaikan kemungkinan, かもしれません dapat lebih sesuai."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "KS-な memakai な sebelum はずです.",
+          "Kata benda positif memakai の: 休みのはずです.",
+          "はずです biasanya didasarkan pada alasan atau informasi, bukan tebakan tanpa dasar."
         ]
       },
       {
@@ -2343,6 +2443,39 @@
             "kanji": "こんなに <ruby>忙<rt>いそが</rt></ruby>しいのに、<ruby>休<rt>やす</rt></ruby>めない はずが ありません。",
             "id": "Tidak mungkin sesibuk ini tetapi tidak bisa beristirahat."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyangkal kemungkinan dengan はずがありません",
+            "paragraphs": [
+              "はずがありません menyatakan keyakinan bahwa sesuatu tidak mungkin benar berdasarkan alasan atau informasi yang dimiliki. Maknanya “tidak mungkin ...”. Pola ini merupakan sisi penyangkalan dari はずです."
+            ],
+            "points": [
+              "Kata kerja: bentuk biasa + はずがありません.",
+              "KS-い: bentuk biasa + はずがありません.",
+              "KS-な: tambah な sebelum はずがありません.",
+              "Kata benda: tambah の sebelum はずがありません."
+            ]
+          },
+          {
+            "heading": "Aturan penyambungan",
+            "paragraphs": [
+              "Aturan sebelum はず sama seperti はずです. Kata benda positif memakai の, sedangkan KS-な memakai な. Bentuk negatif mengikuti pola negatif biasa."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Nuansa keyakinan",
+            "paragraphs": [
+              "はずがありません terdengar cukup kuat karena pembicara menolak kemungkinan berdasarkan alasan yang ada. Jika maksudnya hanya “mungkin tidak”, ないかもしれません lebih sesuai."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "KS-な memakai な dan kata benda memakai の sebelum はずがありません.",
+          "Jangan menyamakan はずがありません dengan kemungkinan negatif yang lemah.",
+          "Pastikan maksudnya adalah keyakinan bahwa sesuatu tidak mungkin."
         ]
       },
       {
@@ -2379,6 +2512,39 @@
             "kanji": "<ruby>高<rt>たか</rt></ruby>い <ruby>物<rt>もの</rt></ruby>が いつも いい わけでは ありません。",
             "id": "Bukan berarti barang yang mahal selalu bagus."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menarik kesimpulan dengan わけです",
+            "paragraphs": [
+              "わけです digunakan ketika pembicara memahami alasan atau latar belakang, lalu menarik kesimpulan. Maknanya dapat berupa “pantaslah ...”, “jadi begitu”, atau “berarti ...”. わけではありません menyangkal atau membatasi suatu kesimpulan: “bukan berarti ...”."
+            ],
+            "points": [
+              "Kata kerja／KS-い bentuk biasa + わけです.",
+              "KS-な + なわけです.",
+              "Kata benda + なわけです dalam pola dasar ini.",
+              "Penyangkalan: bentuk biasa + わけではありません."
+            ]
+          },
+          {
+            "heading": "Memahami わけではありません",
+            "paragraphs": [
+              "Pola ini sering memperjelas bahwa suatu pernyataan tidak boleh dipahami terlalu luas. 高ければいいわけではありません berarti bukan berarti semakin mahal semakin baik. Yang disangkal adalah kesimpulan tertentu, bukan selalu seluruh fakta."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Status sebagai pengayaan",
+            "paragraphs": [
+              "わけです／わけではありません ditampilkan sebagai pengayaan, bukan pengganti pola inti Bab 46. Perhatikan bentuk penghubung, terutama pada KS-な dan kata benda."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "KS-な dan kata benda positif memakai な sebelum わけです／わけではありません pada pola ini.",
+          "わけではありません sering membatasi atau menyangkal suatu kesimpulan, bukan selalu seluruh fakta.",
+          "Ingat bahwa bagian ini pengayaan."
         ]
       }
     ],
