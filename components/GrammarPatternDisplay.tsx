@@ -1121,7 +1121,7 @@ function ColorSegments({
         </span>
       )}
       <span
-        className={`flex max-w-full items-start justify-center gap-x-1 gap-y-1 ${nowrap ? "flex-nowrap" : "flex-wrap"}`}
+        className={`flex max-w-full items-start ${align === "start" ? "justify-start gap-x-0" : "justify-center gap-x-1"} gap-y-1 ${nowrap ? "flex-nowrap" : "flex-wrap"}`}
         style={fit ? { fontSize: fitScale + "em" } : undefined}
       >
         {render(true)}
