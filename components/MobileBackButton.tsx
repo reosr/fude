@@ -80,11 +80,20 @@ export default function MobileBackButton() {
     "practical-category",
   ].includes(navigation.scope);
 
+  // Halaman tingkat atas (kosakata, konjugasi, profil, dst.) juga memakai tombol ini di desktop,
+  // sejajar dengan tepi kiri konten. Halaman lain sudah punya tautan kembali sendiri di desktop.
+  const showOnDesktopAtContentEdge = navigation.scope === "default";
+
   return (
     <div
       data-mobile-back-scope={navigation.scope}
+      data-desktop-back={showOnDesktopAtContentEdge ? "true" : undefined}
       className={`pointer-events-none fixed left-5 top-5 z-[55] ${
-        useDesktopFixedPosition ? "md:left-[18rem] md:top-6" : "md:hidden"
+        useDesktopFixedPosition
+          ? "md:left-[18rem] md:top-6"
+          : showOnDesktopAtContentEdge
+            ? "md:left-[max(2rem,calc((100vw-72rem)/2+2rem))] md:top-6"
+            : "md:hidden"
       }`}
     >
       <Link
