@@ -33,31 +33,31 @@
  },
  "31:1:0": {
   "jp": "time:来年、|destination:日本へ|action:留学しよう|relation:と|predicate:思っています。",
-  "id": "predicate:Saya sedang berencana|action: belajar|destination: di Jepang|time: tahun depan."
+  "id": "subject:Saya|predicate: sedang berencana|action: belajar|destination: di Jepang|time: tahun depan."
  },
  "31:1:1": {
   "jp": "time:将来、|object:自分の会社を|action:作ろう|relation:と|predicate:思っています。",
-  "id": "predicate:Saya berniat|action: mendirikan|object: perusahaan sendiri|time: pada masa depan."
+  "id": "subject:Saya|predicate: berniat|action: mendirikan|object: perusahaan sendiri|time: pada masa depan."
  },
  "31:1:2": {
   "jp": "object:日本語を|modifier:もっと|action:勉強しよう|relation:と|predicate:思っています。",
-  "id": "predicate:Saya sedang berencana|action: belajar|object: bahasa Jepang|modifier: lebih giat."
+  "id": "subject:Saya|predicate: sedang berencana|action: belajar|object: bahasa Jepang|modifier: lebih giat."
  },
  "31:1:3": {
   "jp": "time:来月から毎朝|action:走ろう|relation:と|predicate:思っています。",
-  "id": "predicate:Saya berniat|action: mulai berlari|time: setiap pagi bulan depan."
+  "id": "subject:Saya|predicate: berniat|action: mulai berlari|time: setiap pagi bulan depan."
  },
  "31:1:4": {
   "jp": "time:週末は|object:部屋を|action:片づけよう|relation:と|predicate:思っています。",
-  "id": "predicate:Saya berencana|action: membereskan|object: kamar|time: pada akhir pekan."
+  "id": "subject:Saya|predicate: berencana|action: membereskan|object: kamar|time: pada akhir pekan."
  },
  "31:1:5": {
   "jp": "time:来年、|relation:家族と|action:旅行しよう|relation:と|predicate:思っています。",
-  "id": "predicate:Saya berencana|action: berwisata|relation: bersama keluarga|time: tahun depan."
+  "id": "subject:Saya|predicate: berencana|action: berwisata|relation: bersama keluarga|time: tahun depan."
  },
  "31:1:6": {
   "jp": "time:来月から毎日|object:漢字を|action:練習しよう|relation:と|predicate:思っています。",
-  "id": "time:Mulai bulan depan,|predicate: saya berniat|action: berlatih|object: kanji|time: setiap hari."
+  "id": "time:Mulai bulan depan,|subject: saya|predicate: berniat|action: berlatih|object: kanji|time: setiap hari."
  },
  "31:2:0": {
   "jp": "topic:レポートは|time:もう|action:出しました|question:か。|-:—|question:いいえ、|time:まだ|action:出して|predicate:いません。",
@@ -89,35 +89,35 @@
  },
  "31:3:0": {
   "jp": "time:来年、|destination:大学に|action:入る|predicate:つもりです。",
-  "id": "predicate:Saya berniat|action: masuk|destination: universitas|time: tahun depan."
+  "id": "subject:Saya|predicate: berniat|action: masuk|destination: universitas|time: tahun depan."
  },
  "31:3:1": {
   "jp": "time:今年は|object:車を|action:買わない|predicate:つもりです。",
-  "id": "time:Tahun ini|predicate: saya berniat|action: tidak membeli|object: mobil."
+  "id": "time:Tahun ini|subject: saya|predicate: berniat|action: tidak membeli|object: mobil."
  },
  "31:3:2": {
   "jp": "time:週末は|location:家で|modifier:ゆっくり|action:休む|predicate:つもりです。",
-  "id": "time:Akhir pekan ini|predicate: saya berniat|action: beristirahat|modifier: santai|location: di rumah."
+  "id": "time:Akhir pekan ini|subject: saya|predicate: berniat|action: beristirahat|modifier: santai|location: di rumah."
  },
  "31:3:3": {
   "jp": "time:もう|object:お酒は|action:飲まない|predicate:つもりです。",
-  "id": "predicate:Saya berniat|action: tidak minum|object: alkohol|time: lagi."
+  "id": "subject:Saya|predicate: berniat|action: tidak minum|object: alkohol|time: lagi."
  },
  "31:3:4": {
   "jp": "reason:卒業したら、|location:日本で|action:働く|predicate:つもりです。",
-  "id": "reason:Setelah lulus,|predicate: saya berniat|action: bekerja|location: di Jepang."
+  "id": "reason:Setelah lulus,|subject: saya|predicate: berniat|action: bekerja|location: di Jepang."
  },
  "31:3:5": {
   "jp": "time:今日は|action:残業しない|predicate:つもりです。",
-  "id": "time:Hari ini|predicate: saya berniat|action: tidak lembur."
+  "id": "time:Hari ini|subject: saya|predicate: berniat|action: tidak lembur."
  },
  "31:3:6": {
   "jp": "time:今年は|object:新しいパソコンを|action:買わない|predicate:つもりです。",
-  "id": "time:Tahun ini|predicate: saya berniat|action: tidak membeli|object: komputer baru."
+  "id": "time:Tahun ini|subject: saya|predicate: berniat|action: tidak membeli|object: komputer baru."
  },
  "31:4:0": {
   "jp": "time:来月、|destination:大阪へ|action:出張する|predicate:予定です。",
-  "id": "time:Bulan depan|predicate: saya dijadwalkan|action: melakukan perjalanan dinas|destination: ke Osaka."
+  "id": "time:Bulan depan|subject: saya|predicate: dijadwalkan|action: melakukan perjalanan dinas|destination: ke Osaka."
  },
  "31:4:1": {
   "jp": "topic:会議は|subject:三時の|predicate:予定です。",
@@ -289,7 +289,7 @@
  },
  "32:2:7": {
   "jp": "reason:バスが遅れていますから、|destination:会議に|predicate:間に合わない|relation:かもしれません。",
-  "id": "reason:Karena bus terlambat,|relation: mungkin|predicate: saya tidak akan sempat tiba|destination: untuk rapat."
+  "id": "reason:Karena bus terlambat,|relation: mungkin|subject: saya|predicate: tidak akan sempat tiba|destination: untuk rapat."
  },
  "32:2:8": {
   "jp": "topic:この店は|predicate:便利|relation:かもしれません。",
@@ -445,11 +445,11 @@
  },
  "33:4:0": {
   "jp": "topic:田中さんは|time:明日|predicate:休む|relation:と|action:言っていました。",
-  "id": "topic:Tanaka|action: mengatakan|relation: bahwa|time: besok|predicate: dia libur."
+  "id": "topic:Tanaka|action: mengatakan|relation: bahwa|time: besok|subject: dia|predicate: libur."
  },
  "33:4:1": {
   "jp": "topic:山田さんは|time:来週|destination:大阪へ|predicate:出張する|relation:と|action:言っていました。",
-  "id": "topic:Yamada|action: mengatakan|relation: bahwa|time: minggu depan|predicate: dia akan dinas|destination: ke Osaka."
+  "id": "topic:Yamada|action: mengatakan|relation: bahwa|time: minggu depan|subject: dia|predicate: akan dinas|destination: ke Osaka."
  },
  "33:4:2": {
   "jp": "topic:先生は|subject:試験は|predicate:難しい|relation:と|action:言っていました。",
@@ -457,19 +457,19 @@
  },
  "33:4:3": {
   "jp": "topic:母は|time:今日は|predicate:忙しい|relation:と|action:言っていました。",
-  "id": "topic:Ibu|action: mengatakan|relation: bahwa|time: hari ini|predicate: beliau sibuk."
+  "id": "topic:Ibu|action: mengatakan|relation: bahwa|time: hari ini|subject: beliau|predicate: sibuk."
  },
  "33:4:4": {
   "jp": "destination:田中さんに、|quantity:十分ほど|predicate:遅れる|relation:と|polite:伝えていただけませんか。",
-  "id": "polite:Bisakah Anda menyampaikan|destination: kepada Tanaka|relation: bahwa|predicate: saya akan terlambat|quantity: sekitar sepuluh menit?"
+  "id": "polite:Bisakah Anda menyampaikan|destination: kepada Tanaka|relation: bahwa|subject: saya|predicate: akan terlambat|quantity: sekitar sepuluh menit?"
  },
  "33:4:5": {
   "jp": "destination:部長に、|predicate:会議に出席できない|relation:と|polite:伝えていただけませんか。",
-  "id": "polite:Bisakah Anda menyampaikan|destination: kepada kepala bagian|relation: bahwa|predicate: saya tidak bisa menghadiri rapat?"
+  "id": "polite:Bisakah Anda menyampaikan|destination: kepada kepala bagian|relation: bahwa|subject: saya|predicate: tidak bisa menghadiri rapat?"
  },
  "33:4:6": {
   "jp": "topic:鈴木さんは|time:来月|predicate:結婚する|relation:と|action:言っていました。",
-  "id": "topic:Suzuki|action: mengatakan|relation: bahwa|time: bulan depan|predicate: dia akan menikah."
+  "id": "topic:Suzuki|action: mengatakan|relation: bahwa|time: bulan depan|subject: dia|predicate: akan menikah."
  },
  "34:0:0": {
   "jp": "subject:先生が|action:言った|relation:とおりに、|action:書いてください。",
@@ -613,7 +613,7 @@
  },
  "35:0:0": {
   "jp": "reason:時間があれば、|object:映画を|predicate:見ます。",
-  "id": "reason:Jika ada waktu,|predicate: saya akan menonton|object: film."
+  "id": "reason:Jika ada waktu,|subject: saya|predicate: akan menonton|object: film."
  },
  "35:0:1": {
   "jp": "reason:春になれば、|subject:桜が|predicate:咲きます。",
@@ -641,15 +641,15 @@
  },
  "35:1:0": {
   "jp": "reason:六時に起きなければ、|destination:会社に|predicate:遅れます。",
-  "id": "reason:Jika tidak bangun pukul enam,|predicate: saya akan terlambat|destination: ke kantor."
+  "id": "reason:Jika tidak bangun pukul enam,|subject: saya|predicate: akan terlambat|destination: ke kantor."
  },
  "35:1:1": {
   "jp": "reason:急がなければ、|object:電車に|predicate:間に合いません。",
-  "id": "reason:Jika tidak bergegas,|predicate: saya tidak akan sempat|object: naik kereta."
+  "id": "reason:Jika tidak bergegas,|subject: saya|predicate: tidak akan sempat|object: naik kereta."
  },
  "35:1:2": {
   "jp": "reason:勉強しなければ、|object:試験に|predicate:合格できません。",
-  "id": "reason:Jika tidak belajar,|predicate: saya tidak bisa lulus|object: ujian."
+  "id": "reason:Jika tidak belajar,|subject: saya|predicate: tidak bisa lulus|object: ujian."
  },
  "35:1:3": {
   "jp": "reason:薬を飲まなければ、|predicate:よくなりません。",
@@ -661,19 +661,19 @@
  },
  "35:1:5": {
   "jp": "reason:早く出なければ、|object:バスに|predicate:乗れません。",
-  "id": "reason:Jika tidak berangkat lebih awal,|predicate: saya tidak bisa naik|object: bus."
+  "id": "reason:Jika tidak berangkat lebih awal,|subject: saya|predicate: tidak bisa naik|object: bus."
  },
  "35:1:6": {
   "jp": "reason:時間がなければ、|time:明日|object:続きを|predicate:します。",
-  "id": "reason:Kalau tidak ada waktu,|predicate: saya akan melanjutkannya|time: besok."
+  "id": "reason:Kalau tidak ada waktu,|subject: saya|predicate: akan melanjutkannya|time: besok."
  },
  "35:2:0": {
   "jp": "subject:天気が|modifier:よ|reason:ければ、|destination:散歩に|predicate:行きます。",
-  "id": "reason:Jika|subject: cuacanya|modifier: bagus,|predicate: saya akan|destination: berjalan-jalan."
+  "id": "reason:Jika|subject: cuacanya|modifier: bagus,|subject: saya|predicate: akan|destination: berjalan-jalan."
  },
  "35:2:1": {
   "jp": "modifier:安|reason:ければ、|object:この靴を|predicate:買います。",
-  "id": "reason:Jika|modifier: murah,|predicate: saya akan membeli|object: sepatu ini."
+  "id": "reason:Jika|modifier: murah,|subject: saya|predicate: akan membeli|object: sepatu ini."
  },
  "35:2:2": {
   "jp": "subject:都合が|modifier:よ|reason:ければ、|time:明日|predicate:会いましょう。",
@@ -681,7 +681,7 @@
  },
  "35:2:3": {
   "jp": "modifier:静か|reason:なら、|object:この部屋を|predicate:借りたいです。",
-  "id": "reason:Jika|modifier: tenang,|predicate: saya ingin menyewa|object: kamar ini."
+  "id": "reason:Jika|modifier: tenang,|subject: saya|predicate: ingin menyewa|object: kamar ini."
  },
  "35:2:4": {
   "jp": "modifier:便利|reason:なら、|method:電車で|predicate:行きましょう。",
@@ -689,11 +689,11 @@
  },
  "35:2:5": {
   "jp": "subject:日曜日|reason:なら、|object:時間が|predicate:あります。",
-  "id": "reason:Kalau|subject: hari Minggu,|predicate: saya punya|object: waktu."
+  "id": "reason:Kalau|subject: hari Minggu,|subject: saya|predicate: punya|object: waktu."
  },
  "35:2:6": {
   "jp": "-:A: |destination:北海道へ|predicate:行きたいです。|-:B: |subject:北海道|reason:なら、|time:冬が|predicate:いいですよ。",
-  "id": "-:A: |predicate:Saya ingin pergi|destination: ke Hokkaido.|-: B: |reason:Kalau|subject: Hokkaido,|time: musim dingin|predicate: bagus, lho."
+  "id": "-:A: |subject:Saya|predicate: ingin pergi|destination: ke Hokkaido.|-: B: |reason:Kalau|subject: Hokkaido,|time: musim dingin|predicate: bagus, lho."
  },
  "35:3:0": {
   "jp": "destination:東京スカイツリーに|reason:上りたいんですが、|question:どう|action:すれば|question:いいですか。",
@@ -1117,7 +1117,7 @@
  },
  "22:3:3": {
   "jp": "location:駅の近くに|modifier:住んでいる|subject:人が|predicate:多いです。",
-  "id": "predicate:Banyak orang|modifier: yang tinggal|location: dekat stasiun."
+  "id": "subject:Banyak orang|modifier: yang tinggal|location: dekat stasiun."
  },
  "22:3:4": {
   "jp": "modifier:母が作った|subject:ケーキが|location:テーブルに|action:あります。",
@@ -1241,7 +1241,7 @@
  },
  "37:2:6": {
   "jp": "topic:私は|reason:雨に|action:降られて、|subject:服が|predicate:ぬれました。",
-  "id": "topic:Saya|predicate: kehujanan|reason: sehingga|subject: pakaian|predicate: saya basah."
+  "id": "topic:Saya|action: kehujanan|relation: sehingga|subject: pakaian saya|predicate: basah."
  },
  "37:3:0": {
   "jp": "topic:金閣寺は|time:十四世紀に|action:建てられました。",
