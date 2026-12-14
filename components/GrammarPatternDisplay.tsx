@@ -1466,13 +1466,19 @@ export default function GrammarPatternDisplay({
                     {visual.formulaRows.map((row, rowIndex) => (
                       <div
                         key={rowIndex}
-                        className="grid min-w-0 grid-cols-1 gap-x-3 gap-y-1.5 border-b border-white/[0.07] py-3 first:pt-0 last:border-b-0 last:pb-0 sm:grid-cols-[minmax(112px,0.27fr)_minmax(0,1fr)] sm:items-start"
+                        className={
+                          row.label.trim()
+                            ? "grid min-w-0 grid-cols-1 gap-x-3 gap-y-1.5 border-b border-white/[0.07] py-3 first:pt-0 last:border-b-0 last:pb-0 sm:grid-cols-[minmax(112px,0.27fr)_minmax(0,1fr)] sm:items-start"
+                            : "min-w-0 border-b border-white/[0.07] py-2 last:border-b-0"
+                        }
                       >
-                        <div className="min-w-0 sm:pt-1">
-                          <span className="inline-flex max-w-full rounded-md bg-white/[0.045] px-2 py-1 text-[11px] font-semibold leading-5 text-[#B8C0CC] sm:text-xs">
-                            {row.label}
-                          </span>
-                        </div>
+                        {row.label.trim() && (
+                          <div className="min-w-0 sm:pt-1">
+                            <span className="inline-flex max-w-full rounded-md bg-white/[0.045] px-2 py-1 text-[11px] font-semibold leading-5 text-[#B8C0CC] sm:text-xs">
+                              {row.label}
+                            </span>
+                          </div>
+                        )}
                         <div className="min-w-0">
                           <ColorSegments segments={row.segments} size="formula" align="start" scope={"formula-" + rowIndex} link={link} api={api} />
                         </div>
