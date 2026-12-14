@@ -3019,6 +3019,249 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   },
 };
 
+
+type MinnaVisualExampleSource = {
+  kanji?: string;
+  id?: string;
+  translation?: string;
+};
+
+type MinnaAutoVisualConfig = GrammarPatternVisual & {
+  exampleRole: GrammarRole;
+};
+
+const formulaRow = (label: string, segments: GrammarColorSegment[]) => ({
+  label,
+  segments,
+});
+
+const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
+  "11:0": {
+    exampleRole: "quantity",
+    formulaRows: [
+      formulaRow("Benda umum", [s("angka + 〜つ", "quantity")]),
+      formulaRow("Orang", [s("angka + 〜人", "quantity")]),
+      formulaRow("Benda tipis atau datar", [s("angka + 〜枚", "quantity")]),
+      formulaRow("Kendaraan atau mesin", [s("angka + 〜台", "quantity")]),
+      formulaRow("Penghitung tambahan", [s("〜本 ／ 〜冊 ／ 〜匹", "quantity")]),
+    ],
+  },
+  "11:1": {
+    exampleRole: "quantity",
+    formulaRows: [
+      formulaRow("Keberadaan", [s("tempat + に", "location"), s("benda/orang + が", "subject"), s("jumlah", "quantity"), s("あります／います", "action")]),
+      formulaRow("Tindakan", [s("objek + を", "object"), s("jumlah", "quantity"), s("kata kerja", "action")]),
+      formulaRow("Jumlah yang menerangkan benda", [s("jumlah + の + kata benda", "quantity")]),
+    ],
+  },
+  "11:2": {
+    exampleRole: "quantity",
+    formulaRows: [
+      formulaRow("Frekuensi", [s("periode waktu", "time"), s("に", "relation"), s("angka + 回", "quantity"), s("kata kerja", "action")]),
+      formulaRow("Pertanyaan", [s("periode waktu + に + 何回", "question"), s("kata kerja", "action")]),
+    ],
+  },
+  "11:3": {
+    exampleRole: "time",
+    formulaSegments: [s("topik (opsional)", "topic"), s("tempat (opsional)", "location"), s("lama waktu", "time"), s("kata kerja", "action")],
+  },
+  "11:4": {
+    exampleRole: "time",
+    formulaRows: [
+      formulaRow("Rute dan waktu tempuh", [s("titik awal + から", "location"), s("titik akhir + まで", "destination"), s("kendaraan + で", "method"), s("lama waktu", "time"), s("かかります", "action")]),
+      formulaRow("Menanyakan waktu tempuh", [s("どのくらい／どれくらい", "question"), s("かかりますか", "action")]),
+    ],
+  },
+  "11:5": {
+    exampleRole: "quantity",
+    formulaSegments: [s("angka atau durasi", "quantity"), s("ぐらい", "relation"), s("kata kerja/keterangan", "action")],
+  },
+  "11:6": {
+    exampleRole: "quantity",
+    formulaSegments: [s("kata benda atau jumlah", "object"), s("だけ", "relation"), s("kata kerja", "action")],
+  },
+  "12:0": {
+    exampleRole: "predicate",
+    formulaRows: [
+      formulaRow("KS-い positif lampau", [s("KS-い", "modifier"), s("い → かったです", "predicate")]),
+      formulaRow("KS-い negatif lampau", [s("KS-い", "modifier"), s("い → くなかったです", "predicate")]),
+      formulaRow("KS-な dan kata benda positif", [s("KS-な／KB", "subject"), s("でした", "predicate")]),
+      formulaRow("KS-な dan kata benda negatif", [s("KS-な／KB", "subject"), s("じゃありませんでした", "predicate")]),
+    ],
+  },
+  "12:1": {
+    exampleRole: "relation",
+    formulaSegments: [s("KB1", "topic"), s(" は ", "topic"), s("KB2", "subject"), s(" より ", "relation"), s("KS", "modifier"), s(" です。", "polite")],
+  },
+  "12:2": {
+    exampleRole: "relation",
+    formulaRows: [
+      formulaRow("KS-い", [s("KB1 は KB2 ほど", "relation"), s("KS-くないです", "predicate")]),
+      formulaRow("KS-な", [s("KB1 は KB2 ほど", "relation"), s("KS-な + じゃありません", "predicate")]),
+    ],
+  },
+  "12:3": {
+    exampleRole: "question",
+    formulaRows: [
+      formulaRow("Pertanyaan", [s("KB1 と KB2 と", "subject"), s("どちらが", "question"), s("KS ですか", "predicate")]),
+      formulaRow("Jawaban pilihan", [s("KB1 のほうが", "relation"), s("KS です", "predicate")]),
+      formulaRow("Jawaban keduanya", [s("どちらも", "relation"), s("KS です", "predicate")]),
+    ],
+  },
+  "12:4": {
+    exampleRole: "relation",
+    formulaSegments: [s("kelompok + で", "location"), s("hal yang paling + が", "subject"), s("いちばん", "relation"), s("KS + です", "predicate")],
+  },
+  "12:5": {
+    exampleRole: "relation",
+    formulaRows: [
+      formulaRow("Masih", [s("まだ", "relation"), s("kalimat positif", "predicate")]),
+      formulaRow("Belum", [s("まだ", "relation"), s("kalimat negatif", "predicate")]),
+    ],
+  },
+  "13:0": {
+    exampleRole: "object",
+    formulaSegments: [s("orang/topik + は", "topic"), s("benda yang diinginkan + が", "object"), s("ほしいです", "predicate")],
+  },
+  "13:1": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Bentuk positif", [s("pangkal Vます", "action"), s("たいです", "predicate")]),
+      formulaRow("Bentuk negatif", [s("pangkal Vます", "action"), s("たくないです", "predicate")]),
+      formulaRow("Bentuk lampau", [s("pangkal Vます", "action"), s("たかったです／たくなかったです", "predicate")]),
+    ],
+  },
+  "13:2": {
+    exampleRole: "destination",
+    formulaRows: [
+      formulaRow("Tujuan berupa tindakan", [s("tempat + へ／に", "destination"), s("objek (opsional)", "object"), s("pangkal Vます + に", "action"), s("行きます／来ます／帰ります", "action")]),
+      formulaRow("Tujuan berupa kata benda", [s("tempat + へ／に", "destination"), s("kata benda kegiatan + に", "action"), s("行きます／来ます／帰ります", "action")]),
+    ],
+  },
+  "13:3": {
+    exampleRole: "question",
+    formulaSegments: [s("kata tanya", "question"), s(" + か", "relation"), s(" = sesuatu／suatu tempat／seseorang", "subject")],
+  },
+  "14:0": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Kelompok I", [s("い・ち・り → って", "action"), s("／ み・び・に → んで", "action")]),
+      formulaRow("Kelompok I", [s("き → いて", "action"), s("／ ぎ → いで", "action"), s("／ し → して", "action")]),
+      formulaRow("Pengecualian", [s("行きます → 行って", "action")]),
+      formulaRow("Kelompok II", [s("pangkal Vます + て", "action")]),
+      formulaRow("Kelompok III", [s("します → して", "action"), s("／ 来ます → 来て", "action")]),
+    ],
+  },
+  "14:1": {
+    exampleRole: "action",
+    formulaSegments: [s("Vて", "action"), s(" + ください", "polite")],
+  },
+  "14:2": {
+    exampleRole: "action",
+    formulaSegments: [s("pangkal Vます", "action"), s(" + ましょうか", "question")],
+  },
+  "14:3": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Positif", [s("Vて", "action"), s(" + います", "predicate")]),
+      formulaRow("Pertanyaan", [s("Vて", "action"), s(" + いますか", "question")]),
+      formulaRow("Negatif", [s("Vて", "action"), s(" + いません", "predicate")]),
+    ],
+  },
+  "14:4": {
+    exampleRole: "modifier",
+    formulaSegments: [s("pangkal Vます", "action"), s(" + 方（かた）", "modifier"), s(" = cara melakukan", "relation")],
+  },
+  "14:5": {
+    exampleRole: "polite",
+    formulaSegments: [s("Vて", "action"), s(" + くださいませんか", "polite")],
+  },
+  "15:0": {
+    exampleRole: "action",
+    formulaRows: [
+      formulaRow("Meminta izin", [s("Vて", "action"), s(" + もいいですか", "question")]),
+      formulaRow("Memberi izin", [s("Vて", "action"), s(" + もいいです", "predicate")]),
+      formulaRow("Menolak dengan halus", [s("すみません、ちょっと……", "polite")]),
+    ],
+  },
+  "15:1": {
+    exampleRole: "action",
+    formulaSegments: [s("Vて", "action"), s(" + は", "relation"), s(" いけません", "predicate")],
+  },
+  "15:2": {
+    exampleRole: "subject",
+    formulaSegments: [s("topik/subjek + は", "topic"), s("keterangan", "location"), s("Vて + います", "subject")],
+  },
+  "15:3": {
+    exampleRole: "action",
+    formulaSegments: [s("orang/topik + は", "topic"), s("tempat + で", "location"), s("Vて + います", "action")],
+  },
+  "15:4": {
+    exampleRole: "subject",
+    formulaRows: [
+      formulaRow("Tahu/mengenal", [s("N + を", "object"), s("知っています", "subject")]),
+      formulaRow("Tidak tahu", [s("N + を", "object"), s("知りません", "subject")]),
+    ],
+  },
+};
+
+function stripMinnaRuby(value: string): string {
+  return value
+    .replace(/<ruby>([\\s\\S]*?)<rt>[\\s\\S]*?<\\/rt><\\/ruby>/g, "$1")
+    .replace(/<br\\s*\\/?>/gi, " ")
+    .replace(/<[^>]+>/g, "")
+    .replace(/\\s+/g, " ")
+    .trim();
+}
+
+function inferMinnaExampleRole(bab: number, pattern: string): GrammarRole {
+  const text = pattern.toLowerCase();
+  if (/(jumlah|penghitung|frekuensi|durasi|waktu tempuh|ぐらい|だけ)/i.test(text)) return "quantity";
+  if (/(perband|ほど|より|どちら|いちばん)/i.test(text)) return "relation";
+  if (/(tujuan|pergi|datang|pulang)/i.test(text)) return "destination";
+  if (/(izin|larangan|permintaan|bentuk te|てください)/i.test(text)) return "action";
+  if (/(keinginan|ingin|ほしい|たい)/i.test(text)) return "object";
+  if (/(sifat|deskripsi|modifier)/i.test(text)) return "modifier";
+  return bab >= 15 ? "subject" : "action";
+}
+
+/**
+ * Visual untuk pola Minna no Nihongo. Bab 1–10 memakai pemetaan detail yang
+ * sudah disusun manual. Bab 11+ memiliki rumus berwarna dan contoh yang
+ * diwarnai langsung dari data bab, sehingga penambahan contoh tidak perlu
+ * disalin lagi ke file visual.
+ */
+export function getMinnaGrammarVisual(
+  bab: number,
+  patternIndex: number,
+  examples: MinnaVisualExampleSource[] = [],
+  pattern = "",
+): GrammarPatternVisual | undefined {
+  const key = `${bab}:${patternIndex}`;
+  const existing = MINNA_GRAMMAR_VISUALS[key];
+  if (existing) return existing;
+
+  if (bab <= 10) return undefined;
+
+  const config = MINNA_ADDITIONAL_VISUALS[key];
+  const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
+  const visualExamples = examples.map((item) => {
+    const japanese = stripMinnaRuby(item.kanji ?? "");
+    const translation = (item.id ?? item.translation ?? "").trim();
+    return example(
+      japanese ? [s(japanese, role)] : [],
+      translation ? [s(translation, role)] : [],
+    );
+  });
+
+  if (!config && visualExamples.length === 0) return undefined;
+
+  return {
+    ...(config ?? {}),
+    examples: visualExamples,
+  };
+}
+
 export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
   {
     formulaSegments: [s(" KB", "topic"), s(" でしたっけ？", "question"), s(" ／ "), s(" Kalimat biasa", "topic"), s(" んでしたっけ？", "question")],
