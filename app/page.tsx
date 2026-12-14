@@ -22,9 +22,9 @@ export const viewport: Viewport = {
 // di dalam <body>: <PwaRegister />
 
 const JLPT_LEVELS = [
-  { level: "N5", image: "/images/themes/japanese-folklore/01_kitsune_16x9.png" },
+  { level: "N5", image: "/images/themes/japanese-folklore/03_gerbang_torii_16x9.png" },
   { level: "N4", image: "/images/themes/japanese-folklore/02_perempuan_berpayung_16x9.png" },
-  { level: "N3", image: "/images/themes/japanese-folklore/03_gerbang_torii_16x9.png" },
+  { level: "N3", image: "/images/themes/japanese-folklore/01_kitsune_16x9.png" },
   { level: "N2", image: "/images/themes/japanese-folklore/04_tengu_16x9.png" },
   { level: "N1", image: "/images/themes/japanese-folklore/05_naga_16x9.png" },
 ];
