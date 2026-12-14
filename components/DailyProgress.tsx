@@ -10,7 +10,7 @@ import {
   type DailyStatus,
 } from "../lib/daily-activity";
 
-const INITIAL: DailyStatus = { streak: 0, best: 0, studiedToday: false, xpToday: 0, goal: 100 };
+const INITIAL: DailyStatus = { streak: 0, best: 0, studiedToday: false, xpToday: 0, goal: 500 };
 
 /** Streak belajar dan target XP harian, satu baris ringkas di Beranda. */
 export default function DailyProgress() {
