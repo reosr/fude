@@ -1876,60 +1876,60 @@
   "id": "topic:Saya|predicate: suka|subject: mendengarkan|object: musik."
  },
  "38:2:0": {
-  "jp": "object:電気を|action:消す|-:のを|predicate:忘れました。",
+  "jp": "object:電気を|action:消す|nominalizer:のを|predicate:忘れました。",
   "id": "topic:Saya|predicate: lupa|action: mematikan|object: lampu."
  },
  "38:2:1": {
-  "jp": "object:財布を|action:持って来る|-:のを|predicate:忘れました。",
+  "jp": "object:財布を|action:持って来る|nominalizer:のを|predicate:忘れました。",
   "id": "topic:Saya|predicate: lupa|action: membawa|object: dompet."
  },
  "38:2:2": {
-  "jp": "destination:先生に|action:電話する|-:のを|predicate:忘れました。",
+  "jp": "destination:先生に|action:電話する|nominalizer:のを|predicate:忘れました。",
   "id": "topic:Saya|predicate: lupa|action: menelepon|destination: guru."
  },
  "38:2:3": {
-  "jp": "object:宿題を|action:出す|-:のを|predicate:忘れました。",
+  "jp": "object:宿題を|action:出す|nominalizer:のを|predicate:忘れました。",
   "id": "topic:Saya|predicate: lupa|action: mengumpulkan|object: PR."
  },
  "38:2:4": {
-  "jp": "object:鍵を|action:閉める|-:のを|predicate:忘れないでください。",
+  "jp": "object:鍵を|action:閉める|nominalizer:のを|predicate:忘れないでください。",
   "id": "predicate:Tolong jangan lupa|action: mengunci|object: pintunya."
  },
  "38:2:5": {
-  "jp": "object:薬を|action:飲む|-:のを|predicate:忘れて、|destination:学校へ|action:行きました。",
+  "jp": "object:薬を|action:飲む|nominalizer:のを|predicate:忘れて、|destination:学校へ|action:行きました。",
   "id": "topic:Saya|predicate: lupa|action: minum|object: obat|-: lalu|action: pergi|destination: ke sekolah."
  },
  "38:2:6": {
-  "jp": "object:窓を|action:閉める|-:のを|predicate:忘れました。",
+  "jp": "object:窓を|action:閉める|nominalizer:のを|predicate:忘れました。",
   "id": "topic:Saya|predicate: lupa|action: menutup|object: jendela."
  },
  "38:3:0": {
-  "jp": "time:明日|subject:田中さんが|action:来る|-:のを|predicate:知っていますか。",
-  "id": "predicate:Apakah kamu tahu|-: bahwa|subject: Tanaka|action: akan datang|time: besok?"
+  "jp": "time:明日|subject:田中さんが|action:来る|nominalizer:のを|predicate:知っていますか。",
+  "id": "predicate:Apakah kamu tahu|nominalizer: bahwa|subject: Tanaka|action: akan datang|time: besok?"
  },
  "38:3:1": {
-  "jp": "subject:彼が|action:結婚した|-:のを|predicate:知っていますか。",
-  "id": "predicate:Apakah kamu tahu|-: bahwa|subject: dia|action: sudah menikah?"
+  "jp": "subject:彼が|action:結婚した|nominalizer:のを|predicate:知っていますか。",
+  "id": "predicate:Apakah kamu tahu|nominalizer: bahwa|subject: dia|action: sudah menikah?"
  },
  "38:3:2": {
-  "jp": "subject:田中さんが|object:会社を|action:辞めた|-:のを|predicate:知りませんでした。",
-  "id": "topic:Saya|predicate: tidak tahu|-: bahwa|subject: Tanaka|action: sudah berhenti|object: dari perusahaan."
+  "jp": "subject:田中さんが|object:会社を|action:辞めた|nominalizer:のを|predicate:知りませんでした。",
+  "id": "topic:Saya|predicate: tidak tahu|nominalizer: bahwa|subject: Tanaka|action: sudah berhenti|object: dari perusahaan."
  },
  "38:3:3": {
-  "jp": "time:来週|subject:試験が|action:ある|-:のを|predicate:知っています。",
-  "id": "topic:Saya|predicate: tahu|-: bahwa|time: minggu depan|action: ada|subject: ujian."
+  "jp": "time:来週|subject:試験が|action:ある|nominalizer:のを|predicate:知っています。",
+  "id": "topic:Saya|predicate: tahu|nominalizer: bahwa|time: minggu depan|action: ada|subject: ujian."
  },
  "38:3:4": {
-  "jp": "subject:部長が|time:今日|action:休みな|-:のを|predicate:知っていますか。",
-  "id": "predicate:Apakah kamu tahu|-: bahwa|subject: kepala bagian|action: libur|time: hari ini?"
+  "jp": "subject:部長が|time:今日|action:休みな|nominalizer:のを|predicate:知っていますか。",
+  "id": "predicate:Apakah kamu tahu|nominalizer: bahwa|subject: kepala bagian|action: libur|time: hari ini?"
  },
  "38:3:5": {
-  "jp": "modifier:あの|subject:店が|action:有名な|-:のを|predicate:知っています。",
-  "id": "topic:Saya|predicate: tahu|-: bahwa|subject: toko itu|action: terkenal."
+  "jp": "modifier:あの|subject:店が|action:有名な|nominalizer:のを|predicate:知っています。",
+  "id": "topic:Saya|predicate: tahu|nominalizer: bahwa|subject: toko itu|action: terkenal."
  },
  "38:3:6": {
-  "jp": "subject:田中さんが|action:結婚した|-:のを|predicate:知っていますか。",
-  "id": "predicate:Apakah kamu tahu|-: bahwa|subject: Tanaka|action: sudah menikah?"
+  "jp": "subject:田中さんが|action:結婚した|nominalizer:のを|predicate:知っていますか。",
+  "id": "predicate:Apakah kamu tahu|nominalizer: bahwa|subject: Tanaka|action: sudah menikah?"
  },
  "38:4:0": {
   "jp": "subject:私が|destination:日本へ|topic:来たのは|predicate:去年の三月です。",
