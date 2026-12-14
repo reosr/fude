@@ -19,23 +19,23 @@ const LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 const LEVEL_DETAILS: Record<string, { subtitle: string; image: string }> = {
   N5: {
     subtitle: "Level dasar · Mulai dari fondasi bahasa Jepang",
-    image: "/images/themes/japanese-folklore/01_kitsune_16x9.png",
+    image: "https://images.unsplash.com/photo-1517842645767-c639042777db?q=80&w=900&auto=format&fit=crop",
   },
   N4: {
     subtitle: "Dasar lanjutan · Perluas pemahaman bahasa Jepang",
-    image: "/images/themes/japanese-folklore/02_perempuan_berpayung_16x9.png",
+    image: "https://images.unsplash.com/photo-1533050487297-09b450131914?q=80&w=900&auto=format&fit=crop",
   },
   N3: {
     subtitle: "Menengah · Gunakan bahasa Jepang lebih mandiri",
-    image: "/images/themes/japanese-folklore/03_gerbang_torii_16x9.png",
+    image: "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=900&auto=format&fit=crop",
   },
   N2: {
     subtitle: "Menengah atas · Pahami bahasa Jepang yang lebih kompleks",
-    image: "/images/themes/japanese-folklore/04_tengu_16x9.png",
+    image: "https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?q=80&w=900&auto=format&fit=crop",
   },
   N1: {
     subtitle: "Mahir · Tantang kemampuan bahasa Jepang tingkat tinggi",
-    image: "/images/themes/japanese-folklore/05_naga_16x9.png",
+    image: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=900&auto=format&fit=crop",
   },
 };
 
@@ -175,8 +175,8 @@ export default function JLPTPage() {
                   src={details.image}
                   alt=""
                   fill
-                  sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
-                  quality={75}
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  unoptimized
                   aria-hidden="true"
                   className="absolute inset-0 h-full w-full object-cover opacity-45 transition-all duration-500 group-hover:scale-105 group-hover:opacity-60"
                 />
