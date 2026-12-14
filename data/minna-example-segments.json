@@ -1158,5 +1158,145 @@
  "22:4:6": {
   "jp": "relation:友達と|object:映画を|modifier:見る|subject:約束が|predicate:あります。",
   "id": "subject:Saya punya janji|action: untuk menonton|object: film|relation: bersama teman."
+ },
+ "37:0:0": {
+  "jp": "topic:私は|subject:先生に|action:褒められました。",
+  "id": "topic:Saya|action: dipuji|subject: oleh guru."
+ },
+ "37:0:1": {
+  "jp": "topic:弟は|subject:母に|action:叱られました。",
+  "id": "topic:Adik laki-laki|action: dimarahi|subject: oleh ibu."
+ },
+ "37:0:2": {
+  "jp": "topic:私は|subject:友達に|action:招待されました。",
+  "id": "topic:Saya|action: diundang|subject: oleh teman."
+ },
+ "37:0:3": {
+  "jp": "topic:この歌は|subject:多くの人に|action:愛されています。",
+  "id": "topic:Lagu ini|action: dicintai|subject: oleh banyak orang."
+ },
+ "37:0:4": {
+  "jp": "topic:私は|subject:社長に|action:呼ばれました。",
+  "id": "topic:Saya|action: dipanggil|subject: oleh direktur."
+ },
+ "37:0:5": {
+  "jp": "topic:彼は|subject:医者に|action:診られました。",
+  "id": "topic:Dia|action: diperiksa|subject: oleh dokter."
+ },
+ "37:0:6": {
+  "jp": "topic:この手紙は|subject:母に|action:書かれました。",
+  "id": "topic:Surat ini|action: ditulis|subject: oleh ibu."
+ },
+ "37:1:0": {
+  "jp": "topic:私は|subject:弟に|object:ケーキを|action:食べられました。",
+  "id": "object:Kue saya|action: dimakan|subject: adik laki-laki."
+ },
+ "37:1:1": {
+  "jp": "topic:私は|subject:だれかに|object:財布を|action:盗まれました。",
+  "id": "object:Dompet saya|action: dicuri|subject: seseorang."
+ },
+ "37:1:2": {
+  "jp": "topic:田中さんは|subject:子どもに|object:眼鏡を|action:壊されました。",
+  "id": "object:Kacamata Tanaka|action: dirusak|subject: oleh anaknya."
+ },
+ "37:1:3": {
+  "jp": "topic:私は|subject:友達に|object:秘密を|action:話されました。",
+  "id": "object:Rahasia saya|action: dibocorkan|subject: oleh teman."
+ },
+ "37:1:4": {
+  "jp": "topic:母は|subject:犬に|object:手を|action:噛まれました。",
+  "id": "topic:Ibu|action: digigit|object: tangannya|subject: oleh anjing."
+ },
+ "37:1:5": {
+  "jp": "topic:私は|subject:隣の人に|object:車を|action:傷つけられました。",
+  "id": "object:Mobil saya|action: dirusak|subject: oleh tetangga."
+ },
+ "37:1:6": {
+  "jp": "topic:私は|subject:犬に|object:手を|action:かまれました。",
+  "id": "object:Tangan saya|action: digigit|subject: anjing."
+ },
+ "37:2:0": {
+  "jp": "topic:私は|reason:雨に|action:降られました。",
+  "id": "topic:Saya|predicate: kehujanan"
+ },
+ "37:2:1": {
+  "jp": "subject:赤ちゃんに|action:泣かれて、|modifier:よく|action:眠れませんでした。",
+  "id": "reason:Saya terganggu karena|subject: bayi|action: menangis,|reason: sehingga|action: tidak bisa tidur|modifier: nyenyak."
+ },
+ "37:2:2": {
+  "jp": "subject:友達に|action:帰られて、|predicate:ひとりになりました。",
+  "id": "topic:Teman saya|action: pulang,|reason: sehingga saya ditinggal sendirian."
+ },
+ "37:2:3": {
+  "jp": "subject:隣の人に|time:夜遅くまで|action:騒がれて、|action:眠れませんでした。",
+  "id": "topic:Saya|action: tidak bisa tidur|reason: karena tetangga berisik|time: sampai larut malam."
+ },
+ "37:2:4": {
+  "jp": "topic:私は|subject:隣の人に|time:夜遅くまで|action:騒がれて、|action:眠れませんでした。",
+  "id": "topic:Saya|action: tidak bisa tidur|reason: karena tetangga membuat gaduh|time: sampai larut malam."
+ },
+ "37:2:5": {
+  "jp": "topic:私は|subject:子供に|action:泣かれて、|predicate:困りました。",
+  "id": "topic:Saya|predicate: kerepotan|reason: karena anak itu menangis."
+ },
+ "37:2:6": {
+  "jp": "topic:私は|reason:雨に|action:降られて、|subject:服が|predicate:ぬれました。",
+  "id": "topic:Saya|predicate: kehujanan|reason: sehingga|subject: pakaian|predicate: saya basah."
+ },
+ "37:3:0": {
+  "jp": "topic:金閣寺は|time:十四世紀に|action:建てられました。",
+  "id": "topic:Kinkakuji|action: dibangun|time: pada abad ke-14."
+ },
+ "37:3:1": {
+  "jp": "topic:この美術館は|time:来月|action:改装されます。",
+  "id": "topic:Museum ini|action: akan direnovasi|time: bulan depan."
+ },
+ "37:3:2": {
+  "jp": "modifier:新しい|subject:駅が|action:建てられました。",
+  "id": "subject:Stasiun baru|action: telah dibangun."
+ },
+ "37:3:3": {
+  "jp": "topic:この絵は|subject:ピカソに|action:描かれました。",
+  "id": "topic:Lukisan ini|action: dilukis|subject: oleh Picasso."
+ },
+ "37:3:4": {
+  "jp": "topic:この機械は|location:日本で|action:作られました。",
+  "id": "topic:Mesin ini|action: dibuat|location: di Jepang."
+ },
+ "37:3:5": {
+  "jp": "topic:会議は|time:来週|action:行われます。",
+  "id": "topic:Rapat|action: akan dilaksanakan|time: minggu depan."
+ },
+ "37:3:6": {
+  "jp": "topic:この発明は|location:世界中で|action:知られています。",
+  "id": "topic:Penemuan ini|action: dikenal|location: di seluruh dunia."
+ },
+ "37:4:0": {
+  "jp": "topic:日本の車は|location:世界中へ|action:輸出されています。",
+  "id": "topic:Mobil Jepang|action: diekspor|location: ke seluruh dunia."
+ },
+ "37:4:1": {
+  "jp": "topic:この建物は|subject:多くの人に|action:利用されています。",
+  "id": "topic:Gedung ini|action: digunakan|subject: oleh banyak orang."
+ },
+ "37:4:2": {
+  "jp": "topic:この歌は|location:世界中で|action:歌われています。",
+  "id": "topic:Lagu ini|action: dinyanyikan|location: di seluruh dunia."
+ },
+ "37:4:3": {
+  "jp": "topic:この祭りは|time:毎年|subject:多くの人に|action:楽しまれています。",
+  "id": "topic:Festival ini|action: dinikmati|subject: banyak orang|time: setiap tahun."
+ },
+ "37:4:4": {
+  "jp": "topic:この言葉は|location:日本で|modifier:よく|action:使われています。",
+  "id": "topic:Kata ini|modifier: sering|action: digunakan|location: di Jepang."
+ },
+ "37:4:5": {
+  "jp": "topic:この小説は|subject:多くの国で|action:読まれています。",
+  "id": "topic:Novel ini|action: dibaca|location: di banyak negara."
+ },
+ "37:4:6": {
+  "jp": "topic:この建物は|time:去年|action:建てられました。",
+  "id": "topic:Gedung ini|action: dibangun|time: tahun lalu."
  }
 }
