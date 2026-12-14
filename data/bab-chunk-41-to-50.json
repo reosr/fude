@@ -1865,6 +1865,39 @@
             "kanji": "<ruby>予約<rt>よやく</rt></ruby>に <ruby>間<rt>ま</rt></ruby>に <ruby>合<rt>あ</rt></ruby>わなかった <ruby>場合<rt>ばあい</rt></ruby>は、<ruby>受付<rt>うけつけ</rt></ruby>に <ruby>連絡<rt>れんらく</rt></ruby>してください。",
             "id": "Jika tidak bisa datang tepat waktu sesuai reservasi, hubungi resepsionis."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Syarat atau keadaan dengan 場合は",
+            "paragraphs": [
+              "場合は berarti “jika/dalam keadaan ...”. Pola ini menjelaskan tindakan, petunjuk, atau keputusan yang berlaku dalam situasi tertentu. Pola ini sering dipakai pada instruksi, peraturan, dan prosedur."
+            ],
+            "points": [
+              "Kata kerja: bentuk biasa + 場合は.",
+              "KS-い: bentuk biasa + 場合は.",
+              "KS-な: tambah な sebelum 場合は.",
+              "Kata benda: tambah の sebelum 場合は."
+            ]
+          },
+          {
+            "heading": "Menyesuaikan bentuk sebelum 場合",
+            "paragraphs": [
+              "Kata kerja dapat memakai bentuk positif, negatif, lampau, dan negatif lampau sesuai keadaan. Contohnya 忘れた場合は (jika lupa) atau 持っていない場合は (jika tidak membawa). KS-な memakai な, sedangkan kata benda memakai の."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Nuansa 場合は",
+            "paragraphs": [
+              "場合は sering menggambarkan suatu skenario dan tindakan yang berlaku dalam keadaan tersebut. Nuansanya dapat terasa lebih resmi daripada たら. Jangan gunakan だ setelah kata benda: 雨の場合は, bukan *雨だ場合は."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Kata benda memakai の場合, bukan *だ場合.",
+          "KS-な memakai な場合.",
+          "Pastikan klausa setelah 場合は berisi tindakan atau petunjuk untuk situasi tersebut."
         ]
       },
       {
@@ -1901,6 +1934,39 @@
             "kanji": "<ruby>毎日<rt>まいにち</rt></ruby> <ruby>練習<rt>れんしゅう</rt></ruby>しているのに、なかなか <ruby>上手<rt>じょうず</rt></ruby>に なりません。",
             "id": "Padahal berlatih setiap hari, saya tidak kunjung menjadi mahir."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Menyatakan pertentangan dengan のに",
+            "paragraphs": [
+              "のに menghubungkan keadaan atau fakta dengan hasil yang tidak sesuai dugaan. Maknanya “padahal” atau “meskipun ..., ternyata ...”. Pola ini dapat menunjukkan rasa heran, kecewa, atau tidak puas."
+            ],
+            "points": [
+              "Kata kerja: bentuk biasa + のに.",
+              "KS-い: bentuk biasa + のに.",
+              "KS-な: tambah な sebelum のに.",
+              "Kata benda: tambah な sebelum のに."
+            ]
+          },
+          {
+            "heading": "Membentuk sambungan yang benar",
+            "paragraphs": [
+              "Kata kerja dan KS-い langsung memakai bentuk biasa + のに. KS-な dan kata benda positif nonlampau memerlukan な: 元気なのに dan 日曜日なのに. Bentuk negatif dan lampau mengikuti aturan bentuk biasa."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Bedakan dengan ので",
+            "paragraphs": [
+              "ので menjelaskan alasan yang mendukung tindakan atau keputusan. のに menunjukkan hasil yang justru bertentangan dengan harapan. 雨なので出かけません berbeda dari 雨なのに出かけます."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "KS-な dan kata benda memakai なのに, bukan *だのに.",
+          "のに menunjukkan pertentangan, bukan alasan seperti ので.",
+          "Klausa kedua harus berlawanan dengan harapan dari bagian pertama."
         ]
       },
       {
@@ -1937,6 +2003,39 @@
             "kanji": "<ruby>道<rt>みち</rt></ruby>に <ruby>迷<rt>まよ</rt></ruby>ったんですが、どうしたら いいですか。",
             "id": "Saya tersesat. Apa yang sebaiknya saya lakukan?"
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Meminta saran dengan どうしたらいいですか",
+            "paragraphs": [
+              "どうしたらいいですか digunakan ketika pembicara menghadapi masalah dan ingin mengetahui tindakan yang sebaiknya dilakukan. Maknanya “Apa yang sebaiknya saya lakukan?” atau “Bagaimana sebaiknya ...?”."
+            ],
+            "points": [
+              "どう berarti bagaimana.",
+              "したら adalah bentuk た + ら dari する.",
+              "いいですか menanyakan tindakan yang sebaiknya dilakukan.",
+              "Bentuk lain: 何をしたらいいですか／どこへ行ったらいいですか."
+            ]
+          },
+          {
+            "heading": "Membuka pertanyaan secara alami",
+            "paragraphs": [
+              "Sering kali penutur lebih dahulu menjelaskan situasi: パスポートをなくしたんですが、どうしたらいいですか. んですが memberi latar belakang sebelum penutur meminta saran."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Bedakan dari meminta izin",
+            "paragraphs": [
+              "どうしたらいいですか meminta saran tentang tindakan yang tepat. Vてもいいですか meminta izin untuk melakukan sesuatu. Perhatikan kata kerja dan konteks pertanyaannya."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "どうしたらいいですか meminta saran, bukan izin.",
+          "Jangan menghilangkan konteks masalah jika percakapan membutuhkan penjelasan awal.",
+          "たら berasal dari bentuk た + ら; jangan menggunakan bentuk kamus secara langsung."
         ]
       },
       {
@@ -1973,6 +2072,39 @@
             "kanji": "<ruby>約束<rt>やくそく</rt></ruby>を <ruby>忘<rt>わす</rt></ruby>れてしまって、すみません。",
             "id": "Maaf, saya sampai lupa janji."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Pengingat pola Vてしまいます",
+            "paragraphs": [
+              "Pola Vてしまいます sebenarnya sudah dipelajari pada Bab 29. Di bab ini, bagian tersebut dipertahankan sebagai pengingat silang, bukan tata bahasa baru. Pola ini memiliki dua fungsi: menyelesaikan tindakan sampai tuntas atau menyatakan penyesalan/kejadian tidak diinginkan."
+            ],
+            "points": [
+              "Vてしまいます: bentuk sopan nonlampau.",
+              "Vてしまいました: bentuk sopan lampau.",
+              "Percakapan: Vちゃいます／Vじゃいます.",
+              "Makna tuntas atau penyesalan ditentukan oleh konteks."
+            ]
+          },
+          {
+            "heading": "Membedakan selesai dan penyesalan",
+            "paragraphs": [
+              "宿題を全部してしまいました berarti PR sudah diselesaikan seluruhnya. 財布をなくしてしまいました menyatakan dompet hilang dan pembicara menyesal atau merasa kejadian itu tidak diinginkan."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Menghubungkan kembali ke Bab 29",
+            "paragraphs": [
+              "Jangan mempelajari ulang bentuk ini seolah-olah pola baru di Bab 45. Gunakan bagian ini untuk mengingat cara pembentukan dan dua nuansa maknanya. Periksa apakah kalimat menggambarkan penyelesaian atau kejadian yang tidak diharapkan."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Ini pengingat pola Bab 29, bukan tata bahasa baru Bab 45.",
+          "Jangan menyamakan semua konteks てしまう; maknanya dapat tuntas atau menyesal.",
+          "Gunakan bentuk て sebelum しまいます."
         ]
       }
     ],
