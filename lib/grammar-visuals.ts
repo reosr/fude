@@ -2270,8 +2270,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "部屋です。", role: "predicate" },
         ],
         [
-          { text: "Ini", role: "topic" },
-          { text: " kamar", role: "predicate" },
+          { text: "Ini adalah", role: "topic" },
+          { text: " kamar yang", role: "predicate" },
           { text: " kecil.", role: "modifier" },
         ],
       ),
