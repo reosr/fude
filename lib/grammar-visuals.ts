@@ -3239,10 +3239,6 @@ export function getMinnaGrammarVisual(
 ): GrammarPatternVisual | undefined {
   const key = `${bab}:${patternIndex}`;
   const existing = MINNA_GRAMMAR_VISUALS[key];
-  if (existing) return existing;
-
-  if (bab <= 10) return undefined;
-
   const config = MINNA_ADDITIONAL_VISUALS[key];
   const role = config?.exampleRole ?? inferMinnaExampleRole(bab, pattern);
   const visualExamples = examples.map((item) => {
@@ -3254,6 +3250,21 @@ export function getMinnaGrammarVisual(
     );
   });
 
+  // Preserve manually segmented visuals, then automatically color any
+  // additional examples appended to an existing Bab 1–10 pattern.
+  if (existing) {
+    const manualExamples = existing.examples ?? [];
+    if (manualExamples.length >= visualExamples.length) return existing;
+    return {
+      ...existing,
+      examples: [
+        ...manualExamples,
+        ...visualExamples.slice(manualExamples.length),
+      ],
+    };
+  }
+
+  if (bab <= 10) return undefined;
   if (!config && visualExamples.length === 0) return undefined;
 
   const visualConfig: GrammarPatternVisual = {};
