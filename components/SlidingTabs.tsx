@@ -58,7 +58,7 @@ export default function SlidingTabs<T extends string>({
       className={`relative flex max-w-full min-w-0 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${
         solid
           ? "p-1 rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/50 backdrop-blur-xl"
-          : "flex-nowrap gap-1.5 sm:gap-2 -mx-1 -my-1.5 px-1 py-1.5"
+          : "flex-nowrap gap-1.5 sm:gap-2"
       } ${className}`}
     >
       {box && (
