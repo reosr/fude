@@ -3207,10 +3207,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
 
 function stripMinnaRuby(value: string): string {
   return value
-    .replace(/<ruby>([\\s\\S]*?)<rt>[\s\S]*?<\/rt><\/ruby>/g, "$1")
-    .replace(/<br\\s*\\/?>/gi, " ")
+    .replace(/<ruby>([\s\S]*?)<rt>[\s\S]*?<\/rt><\/ruby>/g, "$1")
+    .replace(/<br\s*\/?>/gi, " ")
     .replace(/<[^>]+>/g, "")
-    .replace(/\\s+/g, " ")
+    .replace(/\s+/g, " ")
     .trim();
 }
 
