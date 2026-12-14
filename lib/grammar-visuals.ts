@@ -3406,18 +3406,17 @@ function stripFormulaHtml(value: string): string {
 function normalizeMinnaFormulaNotation(value: string): string {
   return value
     // Bentuk khusus ditangani sebelum penggantian V/N umum.
-    .replace(/\\bV\\s*ます-stem\\b/giu, "KKp")
-    .replace(/\\bN\\s+verbal\\b/giu, "KB turunan kata kerja")
-    .replace(/\\bV\\s*受身\\b/giu, "KK bentuk pasif")
-    .replace(/\\bV\\s*kausatif\\b/giu, "KK bentuk kausatif")
-    .replace(/\\bV([1-3])\\b/gu, "KK$1")
-    .replace(/\\bN([1-3])\\b/gu, "KB$1")
-    .replace(/\\bV(ます|て|た|ない)/gu, "KK bentuk $1")
-    .replace(/\\bV\\b/gu, "KK")
-    .replace(/\\bN\\b/gu, "KB")
-    .replace(/\\ba-row\\b/giu, "baris あ");
+    .replace(/\bV\s*ます-stem\b/giu, "KKp")
+    .replace(/\bN\s+verbal\b/giu, "KB turunan kata kerja")
+    .replace(/\bV\s*受身/gu, "KK bentuk pasif")
+    .replace(/\bV\s*kausatif\b/giu, "KK bentuk kausatif")
+    .replace(/\bV([1-3])\b/gu, "KK$1")
+    .replace(/\bN([1-3])\b/gu, "KB$1")
+    .replace(/\bV(ます|て|た|ない)/gu, "KK bentuk $1")
+    .replace(/\bV\b/gu, "KK")
+    .replace(/\bN\b/gu, "KB")
+    .replace(/\ba-row\b/giu, "baris あ");
 }
-
 function normalizeMinnaFormulaSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   return segments.map((segment) => ({
     ...segment,
