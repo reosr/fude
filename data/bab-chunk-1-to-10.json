@@ -5323,7 +5323,7 @@
           },
           {
             "kanji": "これは <ruby>小<rt>ちい</rt></ruby>さい <ruby>部屋<rt>へや</rt></ruby>です。",
-            "id": "Ini kamar kecil."
+            "id": "Ini adalah kamar yang kecil."
           }
         ],
         "displayPattern": "KS-い + KB／KS-な + な + KB — Menerangkan kata benda",
@@ -5339,11 +5339,12 @@
             "heading": "Bagaimana aturan KS-い?",
             "paragraphs": [
               "KS-い langsung diikuti kata benda tanpa tambahan apa pun. Contohnya, 新しい車 berarti mobil baru dan 高い本 berarti buku mahal.",
-              "Jangan menambahkan な setelah KS-い. Bentuk yang benar adalah 新しい車, bukan 新しいな車."
+              "Jangan menambahkan な setelah KS-い. Bentuk yang benar adalah 新しい車, bukan 新しいな車.",
+              "Untuk menerjemahkan 小さい部屋, gunakan “kamar yang kecil” atau “kamar berukuran kecil”. Hindari terjemahan “kamar kecil” tanpa kata “yang”, karena dalam bahasa Indonesia ungkapan itu juga sering berarti toilet. Kata 小さい menerangkan ukuran kamar, bukan mengubah jenis tempatnya menjadi toilet."
             ],
             "points": [
               "新しい車 = mobil baru.",
-              "小さい部屋 = kamar kecil."
+              "小さい部屋 = kamar yang kecil."
             ]
           },
           {
