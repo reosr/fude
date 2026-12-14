@@ -1405,6 +1405,42 @@
             "kanji": "<ruby>弟<rt>おとうと</rt></ruby>は <ruby>夜遅<rt>よるおそ</rt></ruby>くまで ゲームを しすぎました。",
             "id": "Adik laki-laki bermain gim terlalu lama sampai larut malam."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Makna すぎます",
+            "paragraphs": [
+              "すぎます menyatakan bahwa tindakan, jumlah, atau sifat melewati batas yang dianggap wajar. Maknanya “terlalu ...”."
+            ],
+            "points": [
+              "Kata kerja: pangkal ます + すぎます.",
+              "KS-い: hilangkan い + すぎます: 高い → 高すぎます.",
+              "KS-な: tambahkan すぎます langsung: 静か → 静かすぎます."
+            ]
+          },
+          {
+            "heading": "Penggunaan dalam kalimat",
+            "paragraphs": [
+              "Pola ini dapat menjelaskan tindakan berlebihan seperti bekerja terlalu lama atau sifat yang melampaui batas seperti terlalu mahal. Jika dilanjutkan dengan akibat, bentuknya menjadi ～すぎて."
+            ],
+            "points": [
+              "働きすぎます: bekerja terlalu banyak.",
+              "高すぎます: terlalu mahal.",
+              "静かすぎて怖いです: terlalu sepi sehingga menakutkan."
+            ]
+          },
+          {
+            "heading": "Pengecualian",
+            "paragraphs": [
+              "Kata いい berubah menjadi よすぎます. Untuk kata sifat-i, jangan mempertahankan い sebelum すぎます."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Jangan mempertahankan い pada KS-い: 高い → 高すぎます.",
+          "KS-な tidak memakai な sebelum すぎます: 静かすぎます.",
+          "Ingat pengecualian いい → よすぎます."
         ]
       },
       {
@@ -1445,6 +1481,41 @@
             "kanji": "この <ruby>本<rt>ほん</rt></ruby>は <ruby>読<rt>よ</rt></ruby>みやすかったです。",
             "id": "Buku ini mudah dibaca."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Makna やすい dan にくい",
+            "paragraphs": [
+              "Pangkal kata kerja bentuk ます + やすい／にくい menjelaskan tindakan yang mudah atau sulit dilakukan. 読みやすい berarti mudah dibaca; 覚えにくい berarti sulit diingat."
+            ],
+            "points": [
+              "Ambil kata kerja bentuk ます.",
+              "Hilangkan ます.",
+              "Tambahkan やすい (mudah) atau にくい (sulit)."
+            ]
+          },
+          {
+            "heading": "Penilaian suatu benda atau tindakan",
+            "paragraphs": [
+              "Pola ini sering menilai apakah benda atau keadaan memudahkan suatu tindakan. Misalnya, buku bertulisan besar mudah dibaca atau jalan licin mudah membuat orang terpeleset."
+            ],
+            "points": [
+              "この本は読みやすいです: buku ini mudah dibaca.",
+              "この道は滑りやすいです: jalan ini mudah membuat orang terpeleset."
+            ]
+          },
+          {
+            "heading": "Perubahan seperti kata sifat-i",
+            "paragraphs": [
+              "Hasil gabungan berubah seperti KS-い: 読みやすくない (tidak mudah dibaca), 読みやすかった (mudah dibaca dahulu), 読みやすくて (karena mudah dibaca)."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "Gunakan pangkal ます, bukan bentuk kamus atau bentuk ます lengkap.",
+          "やすい berarti mudah; にくい berarti sulit.",
+          "Hasil gabungan berubah seperti KS-い: 読みやすかった, bukan 読みやすいでした."
         ]
       },
       {
@@ -1481,6 +1552,41 @@
             "kanji": "<ruby>部屋<rt>へや</rt></ruby>を <ruby>明<rt>あか</rt></ruby>るく しました。",
             "id": "Saya membuat kamar menjadi lebih terang."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Mengubah keadaan dengan くします／にします",
+            "paragraphs": [
+              "Pola ini menyatakan tindakan membuat sesuatu menjadi sifat atau keadaan tertentu. KS-い berubah menjadi く, sedangkan KS-な berubah menjadi に."
+            ],
+            "points": [
+              "KS-い: 小さい → 小さくします.",
+              "KS-な: 静か → 静かにします.",
+              "Objek yang diubah biasanya ditandai を."
+            ]
+          },
+          {
+            "heading": "Tindakan yang sengaja dilakukan",
+            "paragraphs": [
+              "音を小さくしてください berarti meminta seseorang mengecilkan suara. 部屋をきれいにします menyatakan tindakan membuat kamar bersih."
+            ],
+            "points": [
+              "Benda + を + KS-いく + します.",
+              "Benda + を + KS-なに + します."
+            ]
+          },
+          {
+            "heading": "Bedakan dengan perubahan alami",
+            "paragraphs": [
+              "くします／にします menonjolkan orang yang membuat perubahan. くなります／になります menjelaskan bahwa keadaan berubah atau menjadi demikian."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "KS-い menjadi く, KS-な menjadi に; jangan menukar keduanya.",
+          "Pola します menyatakan tindakan mengubah sesuatu; jangan tertukar dengan くなります／になります.",
+          "Objek yang diubah biasanya memakai を."
         ]
       },
       {
@@ -1517,6 +1623,38 @@
             "kanji": "お<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>は <ruby>水<rt>みず</rt></ruby>に します。",
             "id": "Saya pilih air putih untuk minum."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Memilih sesuatu dengan Nにします",
+            "paragraphs": [
+              "Nにします menyatakan pilihan atau keputusan pembicara. Maknanya “Saya pilih ...” atau “Saya memutuskan ...”."
+            ],
+            "points": [
+              "コーヒーにします: saya pilih kopi.",
+              "何にしますか: mau pilih apa?",
+              "Bentuk lampau: カレーにしました."
+            ]
+          },
+          {
+            "heading": "Konteks pemakaian",
+            "paragraphs": [
+              "Pola ini sering digunakan saat memesan makanan dan minuman, menentukan ukuran, atau memilih jenis kamar. N yang dipilih diikuti partikel に."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Bedakan dengan になります",
+            "paragraphs": [
+              "Nにします menunjukkan keputusan memilih. Nになります sering menyatakan sesuatu menjadi atau berubah menjadi keadaan tertentu. Perhatikan apakah pembicara sedang memilih secara aktif."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "にします menyatakan pilihan yang dibuat; jangan otomatis mengartikannya sebagai perubahan keadaan.",
+          "Jangan tertukar dengan になります.",
+          "Gunakan に sebelum します untuk menandai pilihan."
         ]
       },
       {
@@ -1553,6 +1691,38 @@
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>みたいに <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>話<rt>はな</rt></ruby>したいです。",
             "id": "Saya ingin berbicara bahasa Jepang seperti guru."
           }
+        ],
+        "teachingSections": [
+          {
+            "heading": "Membuat seperti contoh dengan みたいに",
+            "paragraphs": [
+              "みたいに berarti “seperti ...” dan digunakan sebagai keterangan cara. みたいにしてください meminta seseorang membuat atau melakukan sesuatu dengan meniru acuan."
+            ],
+            "points": [
+              "Acuan + みたいに + tindakan.",
+              "この写真みたいに切ってください: potong seperti foto ini.",
+              "Bentuk formal: Nのようにしてください."
+            ]
+          },
+          {
+            "heading": "Menentukan acuan",
+            "paragraphs": [
+              "Acuan dapat berupa foto, gambar, contoh tulisan, atau seseorang. Bagian setelah みたいに menjelaskan tindakan yang mengikuti acuan tersebut."
+            ],
+            "points": []
+          },
+          {
+            "heading": "Tingkat kesopanan",
+            "paragraphs": [
+              "みたいに bersifat percakapan dan lebih kasual daripada ように. Dalam situasi resmi, Nのようにしてください terdengar lebih sesuai."
+            ],
+            "points": []
+          }
+        ],
+        "mistakes": [
+          "みたいに berfungsi sebagai keterangan cara; jangan tertukar dengan みたいです sebagai dugaan.",
+          "Untuk bentuk formal, pilih Nのように.",
+          "Letakkan acuan sebelum みたいに."
         ]
       }
     ],
