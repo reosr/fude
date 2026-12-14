@@ -1697,7 +1697,7 @@
             "heading": "Perbedaan bentuk kamus dan bentuk た",
             "paragraphs": [
               "Sebelum とき, bentuk kata kerja dapat mengubah cara kita melihat urutan waktu. Vるとき memandang tindakan sebagai sesuatu yang belum selesai atau akan dilakukan. Vたとき memandang tindakan sebagai sesuatu yang sudah terjadi pada titik waktu tersebut.",
-              "Bandingkan: 日本へ来るとき dapat berarti ketika dalam perjalanan datang ke Jepang, sedangkan 日本へ来たとき berarti ketika sudah tiba/dat ang ke Jepang, tergantung konteks."
+              "Bandingkan: 日本へ来るとき dapat berarti ketika dalam perjalanan datang ke Jepang, sedangkan 日本へ来たとき berarti ketika sudah tiba/datang ke Jepang, tergantung konteks."
             ]
           },
           {
@@ -2152,8 +2152,8 @@
             "id": "Kakak perempuan memberi saya sarung tangan."
           },
           {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が わたしに <ruby>辞書<rt>じしょ</rt></ruby>を くださいました。",
-            "id": "Guru berkenan memberi saya kamus. (bentuk hormat)"
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>は わたしに <ruby>辞書<rt>じしょ</rt></ruby>を くれました。",
+            "id": "Teman memberi saya kamus."
           }
         ],
         "teachingSections": [
