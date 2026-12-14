@@ -10,6 +10,16 @@ import { buildUnlockedVocab, type VocabItem } from "@/lib/vocab-core";
 import { buildVerbTypeMap, getVerbType, type VerbEntry } from "@/components/verbType";
 
 const verbTypeMap = buildVerbTypeMap(verbDictionary as VerbEntry[]);
+
+type MergedVocabCacheEntry = {
+  items: VocabItem[];
+  counts: { minna: number; n3: number; irodori: number };
+  irodoriLabel: string;
+};
+
+const MAX_MERGED_VOCAB_CACHE_ENTRIES = 6;
+const mergedVocabCache = new Map<string, MergedVocabCacheEntry>();
+
 const VALID_TRACKS = new Set(["minna", "n3", "irodori", "practical"]);
 const VALID_COURSES = new Set(["starter", "elementary-1", "elementary-2", "pre-intermediate"]);
 
@@ -67,38 +77,66 @@ export async function GET(request: Request) {
       ))].slice(0, 200)
     : [];
 
-  const mergedVocab = buildUnlockedVocab(
-    minnaVocab as Parameters<typeof buildUnlockedVocab>[0],
-    n3Source as Parameters<typeof buildUnlockedVocab>[1],
-    irodoriVocab as Parameters<typeof buildUnlockedVocab>[2],
-    practicalVocab as Parameters<typeof buildUnlockedVocab>[3],
-    {
-      currentBab,
-      n3Chapter,
-      activeCourseId: validCourse,
-      completedLessons,
-      includeLocked,
-      practicalCategoryId: categoryId,
+  const cacheKey = JSON.stringify({
+    currentBab,
+    n3Chapter,
+    activeCourseId: validCourse,
+    completedLessons: [...completedLessons].sort(),
+    includeLocked,
+    practicalCategoryId: categoryId,
+  });
+
+  let cachedBuild = mergedVocabCache.get(cacheKey);
+  if (cachedBuild) {
+    mergedVocabCache.delete(cacheKey);
+    mergedVocabCache.set(cacheKey, cachedBuild);
+  } else {
+    const mergedVocab = buildUnlockedVocab(
+      minnaVocab as Parameters<typeof buildUnlockedVocab>[0],
+      n3Source as Parameters<typeof buildUnlockedVocab>[1],
+      irodoriVocab as Parameters<typeof buildUnlockedVocab>[2],
+      practicalVocab as Parameters<typeof buildUnlockedVocab>[3],
+      {
+        currentBab,
+        n3Chapter,
+        activeCourseId: validCourse,
+        completedLessons,
+        includeLocked,
+        practicalCategoryId: categoryId,
+      }
+    );
+
+    const countFor = (sourceType: "minna" | "n3" | "irodori") =>
+      mergedVocab.filter((item) => item.sources?.some((source) => source.type === sourceType)).length;
+    const irodoriSource = mergedVocab.flatMap((item) => item.sources ?? []).find((source) => source.type === "irodori");
+
+    cachedBuild = {
+      items: mergedVocab,
+      counts: {
+        minna: countFor("minna"),
+        n3: countFor("n3"),
+        irodori: countFor("irodori"),
+      },
+      irodoriLabel: irodoriSource?.type === "irodori" ? irodoriSource.courseLabel : "Irodori",
+    };
+
+    mergedVocabCache.set(cacheKey, cachedBuild);
+    while (mergedVocabCache.size > MAX_MERGED_VOCAB_CACHE_ENTRIES) {
+      const oldestKey = mergedVocabCache.keys().next().value;
+      if (!oldestKey) break;
+      mergedVocabCache.delete(oldestKey);
     }
-  );
+  }
 
-  const countFor = (sourceType: "minna" | "n3" | "irodori") =>
-    mergedVocab.filter((item) => item.sources?.some((source) => source.type === sourceType)).length;
-  const irodoriSource = mergedVocab.flatMap((item) => item.sources ?? []).find((source) => source.type === "irodori");
-
-  const items = mergedVocab.filter((item) => hasSource(item, track, categoryId)).map((item) => {
+  const items = cachedBuild.items.filter((item) => hasSource(item, track, categoryId)).map((item) => {
     const type = getVerbType(verbTypeMap, item.kanji, item.kana, item.romaji);
     return type ? { ...item, verbType: type } : item;
   });
 
   return NextResponse.json({
     items,
-    counts: {
-      minna: countFor("minna"),
-      n3: countFor("n3"),
-      irodori: countFor("irodori"),
-    },
-    irodoriLabel: irodoriSource?.type === "irodori" ? irodoriSource.courseLabel : "Irodori",
+    counts: cachedBuild.counts,
+    irodoriLabel: cachedBuild.irodoriLabel,
   }, {
     headers: {
       "Cache-Control": "private, no-store",
