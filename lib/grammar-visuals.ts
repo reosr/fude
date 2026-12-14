@@ -3764,9 +3764,9 @@ const MINNA_HONORIFIC_FORM_TABLE = formulaTable(
   [
     ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu になります.", "読みます → 読み → お読みになります\n帰ります → 帰り → お帰りになります"],
     ["Kata kerja berbasis kata benda + します", "Gunakan ご + kata benda verbal + になります jika ungkapannya lazim.", "利用します → ご利用になります"],
-    ["Kata kerja khusus", "Gunakan bentuk hormat khusus; jangan dipaksakan ke pola produktif.", "行く／来る → いらっしゃいます\n食べる／飲む → 召し上がいます"],
+    ["Kata kerja khusus", "Gunakan bentuk hormat khusus; jangan dipaksakan ke pola produktif.", "行く／来る → いらっしゃいます\n食べる／飲む → 召し上がります"],
   ],
-  "Tidak semua kata kerja cocok dengan pola お／ご～になります. Kata kerja khusus seperti いらっしゃいます dan 召し上がいます harus dipelajari sebagai bentuk tersendiri.",
+  "Tidak semua kata kerja cocok dengan pola お／ご～になります. Kata kerja khusus seperti いらっしゃいます dan 召し上がります harus dipelajari sebagai bentuk tersendiri.",
 );
 
 const MINNA_HUMBLE_FORM_TABLE = formulaTable(
@@ -3785,7 +3785,7 @@ const MINNA_SPECIAL_HONORIFIC_TABLE = formulaTable(
   ["Bentuk biasa", "Bentuk hormat", "Arti"],
   [
     ["行く／来る／いる", "いらっしゃいます", "pergi／datang／berada"],
-    ["食べる／飲む", "召し上がいます", "makan／minum"],
+    ["食べる／飲む", "召し上がります", "makan／minum"],
     ["言う", "おっしゃいます", "berkata"],
     ["見る", "ご覧になります", "melihat"],
     ["する", "なさいます", "melakukan"],
@@ -5442,6 +5442,7 @@ export function getMinnaGrammarVisual(
       segments: normalizeMinnaFormulaSegments(row.segments),
     }));
   }
+  if (config?.formulaTables?.length) visualConfig.formulaTables = config.formulaTables;
   if (config?.explanations) visualConfig.explanations = config.explanations;
   return {
     ...visualConfig,
