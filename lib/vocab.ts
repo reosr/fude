@@ -16,6 +16,10 @@ export interface VocabLoadResult {
   irodoriLabel: string;
 }
 
+const MAX_CACHED_VOCAB_RESPONSES = 6;
+const vocabResponseCache = new Map<string, VocabLoadResult>();
+const pendingVocabRequests = new Map<string, Promise<VocabLoadResult>>();
+
 export async function getUnlockedVocab(
   currentBab: number,
   options: { track?: VocabTrackKey; practicalCategoryId?: string | null; includeLocked?: boolean } = {}
@@ -31,16 +35,46 @@ export async function getUnlockedVocab(
   });
   if (options.practicalCategoryId) query.set("category", options.practicalCategoryId);
 
-  const response = await fetch(`/api/vocabulary?${query.toString()}`, {
-    method: "GET",
-    headers: { Accept: "application/json" },
-    cache: "no-store",
-  });
-  if (!response.ok) throw new Error(`Gagal memuat kosakata: HTTP ${response.status}`);
-
-  const result = (await response.json()) as VocabLoadResult;
-  if (!result || !Array.isArray(result.items) || !result.counts) {
-    throw new Error("Format data kosakata dari server tidak valid.");
+  const cacheKey = query.toString();
+  const cached = vocabResponseCache.get(cacheKey);
+  if (cached) {
+    vocabResponseCache.delete(cacheKey);
+    vocabResponseCache.set(cacheKey, cached);
+    return cached;
   }
-  return result;
+
+  const pending = pendingVocabRequests.get(cacheKey);
+  if (pending) return pending;
+
+  const request = (async (): Promise<VocabLoadResult> => {
+    const response = await fetch(`/api/vocabulary?${cacheKey}`, {
+      method: "GET",
+      headers: { Accept: "application/json" },
+      cache: "no-store",
+    });
+    if (!response.ok) throw new Error(`Gagal memuat kosakata: HTTP ${response.status}`);
+
+    const result = (await response.json()) as VocabLoadResult;
+    if (!result || !Array.isArray(result.items) || !result.counts) {
+      throw new Error("Format data kosakata dari server tidak valid.");
+    }
+    return result;
+  })();
+
+  pendingVocabRequests.set(cacheKey, request);
+
+  try {
+    const result = await request;
+    vocabResponseCache.set(cacheKey, result);
+
+    while (vocabResponseCache.size > MAX_CACHED_VOCAB_RESPONSES) {
+      const oldestKey = vocabResponseCache.keys().next().value;
+      if (!oldestKey) break;
+      vocabResponseCache.delete(oldestKey);
+    }
+
+    return result;
+  } finally {
+    pendingVocabRequests.delete(cacheKey);
+  }
 }
