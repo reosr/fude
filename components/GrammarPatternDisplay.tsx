@@ -429,10 +429,17 @@ function formulaAbbreviations(segments?: Array<GrammarColorSegment | string>): s
   if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
   const hasKsI = /KS-い/u.test(text);
   const hasKsNa = /KS-な/u.test(text);
-  if (hasKsI) out.push("Kata sifat -い = kelompok kata sifat yang umumnya berakhiran い");
-  if (hasKsNa) out.push("Kata sifat -な = kelompok yang memakai な saat menerangkan kata benda");
-  if (has("KS") && !hasKsI && !hasKsNa) out.push("Kata sifat (adjektiva)");
+  if (hasKsI && hasKsNa) out.push("KS-い / KS-な = kata sifat (KS); KS-い umumnya berakhiran い, KS-な memakai な saat menerangkan kata benda");
+  else if (hasKsI) out.push("KS-い = kata sifat yang umumnya berakhiran い");
+  else if (hasKsNa) out.push("KS-な = kata sifat yang memakai な saat menerangkan kata benda");
+  if (has("KS") && !hasKsI && !hasKsNa) out.push("KS = kata sifat (adjektiva)");
+  if (/KK～て/u.test(text)) out.push("KK～て = kata kerja bentuk て");
   if (has("KT")) out.push("KT = kata tanya");
+  if (has("Tmp") || /Tempat/u.test(text)) out.push("Tmp = tempat");
+  if (has("Wkt") || /Waktu/u.test(text)) out.push("Wkt = keterangan waktu");
+  if (has("Srn") || /Sarana/u.test(text)) out.push("Srn = sarana/alat");
+  if (has("Jml") || /Jumlah/u.test(text)) out.push("Jml = jumlah");
+  if (has("Kls") || /Klausa/u.test(text)) out.push("Kls = klausa (anak kalimat)");
   return out;
 }
 
@@ -2501,6 +2508,8 @@ export default function GrammarPatternDisplay({
         ...(visual?.formulaChoice?.alternatives?.flat() ?? []),
       ]),
       ...(visual?.formulaTables?.flatMap((table) => table.rows.flat()) ?? []),
+      // Singkatan pada rumus susunan kalimat (KB, KK～て, KS-い, Tmp, dst.) ikut dijelaskan.
+      ...(visual?.sentenceBuild?.steps?.flatMap((step) => step.formulaSegments ?? []) ?? []),
     ]),
     [visual],
   );

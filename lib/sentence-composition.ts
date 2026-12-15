@@ -343,7 +343,7 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
     if (core.endsWith(ending) && core.length > ending.length) {
       const stem = core.slice(0, -ending.length);
       if (ending === "そうです") {
-        const slot = /(いそう|なさそう|よさそう)$/u.test(stem) ? "KS" : "Klausa";
+        const slot = /(いそう|なさそう|よさそう)$/u.test(stem) ? "KS" : "Kls";
         return `[${slot}] そうです`;
       }
       if (ending === "ようです" || ending === "らしいです" || ending === "みたいです" || ending === "はずです" || ending === "わけです") {
@@ -615,7 +615,7 @@ function abstractSegment(text: string, role: GrammarRole | undefined, adjectiveC
         }
         return "[Tmp]" + punctuation;
       }
-      return abstractNominal(core, "Tempat") + punctuation;
+      return abstractNominal(core, "Tmp") + punctuation;
     }
     case "time":
       if (/^(です|だ|でした|だった)$/u.test(core)) return core + punctuation;
