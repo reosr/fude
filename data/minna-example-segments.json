@@ -2136,8 +2136,8 @@
     "id": "topic:Saya|predicate: membantu|action: memeriksa|object: PR anak."
   },
   "41:4:0": {
-    "jp": "polite:すみませんが、|modifier:もう一度|action:説明して|predicate:くださいませんか。",
-    "id": "polite:Maaf,|predicate: bisakah Anda|action: menjelaskannya|modifier: sekali lagi?"
+    "jp": "relation:すみませんが、|modifier:もう一度|action:説明して|predicate:くださいませんか。",
+    "id": "relation:Maaf,|predicate: bisakah Anda|action: menjelaskannya|modifier: sekali lagi?"
   },
   "41:4:1": {
     "jp": "object:この漢字の読み方を|action:教えて|predicate:くださいませんか。",
@@ -2152,8 +2152,8 @@
     "id": "predicate:Bisakah Anda|action: memeriksa|object: dokumen ini|time: sebelum besok?"
   },
   "41:4:4": {
-    "jp": "polite:すみませんが、|modifier:もう少しゆっくり|action:話して|predicate:くださいませんか。",
-    "id": "polite:Maaf,|predicate: bisakah Anda|action: berbicara|modifier: sedikit lebih pelan?"
+    "jp": "relation:すみませんが、|modifier:もう少しゆっくり|action:話して|predicate:くださいませんか。",
+    "id": "relation:Maaf,|predicate: bisakah Anda|action: berbicara|modifier: sedikit lebih pelan?"
   },
   "41:4:5": {
     "jp": "object:この書類の書き方を|action:説明して|predicate:くださいませんか。",
@@ -2492,8 +2492,8 @@
     "id": "topic:Guru|action: menyuruh|object: mahasiswa asing|action: datang|destination: ke kelas."
   },
   "48:1:0": {
-    "jp": "polite:すみませんが、|time:今日は|modifier:早く|action:帰らせて|polite:いただけませんか。",
-    "id": "polite:Maaf,|polite: bisakah Anda mengizinkan saya|action: pulang|modifier: lebih awal|time: hari ini?"
+    "jp": "relation:すみませんが、|time:今日は|modifier:早く|action:帰らせて|polite:いただけませんか。",
+    "id": "relation:Maaf,|polite: bisakah Anda mengizinkan saya|action: pulang|modifier: lebih awal|time: hari ini?"
   },
   "48:1:1": {
     "jp": "time:あした、|action:休ませて|polite:いただけませんか。",
@@ -2512,8 +2512,8 @@
     "id": "polite:Tolong izinkan saya|action: pulang|modifier: lebih dahulu."
   },
   "48:1:5": {
-    "jp": "polite:すみませんが、|modifier:少し|object:意見を|action:言わせて|polite:いただけませんか。",
-    "id": "polite:Maaf,|polite: bisakah Anda mengizinkan saya|action: menyampaikan|object: pendapat|modifier: sebentar?"
+    "jp": "relation:すみませんが、|modifier:少し|object:意見を|action:言わせて|polite:いただけませんか。",
+    "id": "relation:Maaf,|polite: bisakah Anda mengizinkan saya|action: menyampaikan|object: pendapat|modifier: sebentar?"
   },
   "48:1:6": {
     "jp": "modifier:この|object:部分を|action:確認させて|polite:ください。",
