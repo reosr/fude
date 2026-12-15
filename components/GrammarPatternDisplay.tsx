@@ -1401,16 +1401,17 @@ function ColorSegments({
         ? "text-sm md:text-lg font-semibold"
         : "text-[clamp(15px,calc(4.5vw_-_1.875px),24px)] font-bold [&_rt]:text-[clamp(9px,calc(0.5vw_+_8px),12px)]";
   const fontClass = size === "translation" ? "" : "font-mincho";
-  const preparedSegments = useMemo(
-    () => size === "formula" ? splitFormulaPlusSeparators(segments) : segments,
-    [segments, size],
-  );
-  const mergedSegments = useMemo(() => mergeSegments(preparedSegments), [preparedSegments]);
+  const mergedSegments = useMemo(() => mergeSegments(segments), [segments]);
   const formulaAlternatives = useMemo(
     () => size === "formula" ? splitFormulaAlternativeRows(mergedSegments) : [mergedSegments],
     [mergedSegments, size],
   );
-  const chunks = mergedSegments;
+  const chunks = useMemo(
+    () => size === "formula"
+      ? mergeSegments(splitFormulaPlusSeparators(segments))
+      : mergedSegments,
+    [segments, size, mergedSegments],
+  );
   const romajis = useMemo(() => chunkRomajis(chunks), [chunks]);
   const reserveFormulaRomajiSlot = size === "formula" && romajis.some(Boolean);
 
