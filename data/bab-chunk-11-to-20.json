@@ -2529,72 +2529,6 @@
       {
         "pattern": "Bentuk て（て形） — Fungsi dan pembentukan",
         "formula": "",
-        "table": {
-          "title": "TABEL PERUBAHAN KE BENTUK て",
-          "headers": [
-            "Kelompok",
-            "Akhir pangkal ます",
-            "Menjadi",
-            "Contoh"
-          ],
-          "rows": [
-            [
-              "I",
-              "い／ち／り",
-              "<b>って</b>",
-              "<ruby>買<rt>か</rt></ruby>います → <ruby>買<rt>か</rt></ruby>って<br><ruby>待<rt>ま</rt></ruby>ちます → <ruby>待<rt>ま</rt></ruby>って<br><ruby>帰<rt>かえ</rt></ruby>ります → <ruby>帰<rt>かえ</rt></ruby>って"
-            ],
-            [
-              "I",
-              "み／び／に",
-              "<b>んで</b>",
-              "<ruby>飲<rt>の</rt></ruby>みます → <ruby>飲<rt>の</rt></ruby>んで<br><ruby>遊<rt>あそ</rt></ruby>びます → <ruby>遊<rt>あそ</rt></ruby>んで<br><ruby>死<rt>し</rt></ruby>にます → <ruby>死<rt>し</rt></ruby>んで"
-            ],
-            [
-              "I",
-              "き",
-              "<b>いて</b>",
-              "<ruby>書<rt>か</rt></ruby>きます → <ruby>書<rt>か</rt></ruby>いて"
-            ],
-            [
-              "I",
-              "ぎ",
-              "<b>いで</b>",
-              "<ruby>泳<rt>およ</rt></ruby>ぎます → <ruby>泳<rt>およ</rt></ruby>いで"
-            ],
-            [
-              "I",
-              "し",
-              "<b>して</b>",
-              "<ruby>話<rt>はな</rt></ruby>します → <ruby>話<rt>はな</rt></ruby>して"
-            ],
-            [
-              "I (pengecualian)",
-              "き (khusus <ruby>行<rt>い</rt></ruby>きます)",
-              "<b>って</b>",
-              "<ruby>行<rt>い</rt></ruby>きます → <ruby>行<rt>い</rt></ruby>って<br>(bukan <ruby>行<rt>い</rt></ruby>いて)"
-            ],
-            [
-              "II",
-              "ます dihilangkan",
-              "<b>+ て</b>",
-              "<ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べて<br><ruby>見<rt>み</rt></ruby>ます → <ruby>見<rt>み</rt></ruby>て<br><ruby>起<rt>お</rt></ruby>きます → <ruby>起<rt>お</rt></ruby>きて"
-            ],
-            [
-              "III",
-              "します",
-              "<b>して</b>",
-              "します → して<br><ruby>勉強<rt>べんきょう</rt></ruby>します → <ruby>勉強<rt>べんきょう</rt></ruby>して"
-            ],
-            [
-              "III",
-              "<ruby>来<rt>き</rt></ruby>ます",
-              "<b><ruby>来<rt>き</rt></ruby>て</b>",
-              "<ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>き</rt></ruby>て"
-            ]
-          ],
-          "note": "Langkah: kenali golongan kata kerja, hilangkan ます, lalu ikuti aturan di tabel. Kelompok I = godan, Kelompok II = ichidan, Kelompok III = tidak beraturan (します dan きます). Hati-hati: かえります, はいります, はしります, しります, きります, dan いります termasuk Kelompok I walau berakhiran る. Jangan menentukan golongan hanya dari bunyi pangkal ます."
-        },
         "meaning": "Panduan mengubah kata kerja bentuk sopan ます menjadi bentuk sambung て.",
         "displayPattern": "Membentuk kata kerja bentuk て — Kelompok I, II, dan III",
         "mistakes": [
@@ -2982,7 +2916,7 @@
           },
           {
             "kanji": "ちょっと <ruby>手伝<rt>てつだ</rt></ruby>ってくださいませんか。",
-            "id": "Bisakah Anda sedikit membantu saya?"
+            "id": "Bisakah membantu saya sebentar?"
           },
           {
             "kanji": "もう <ruby>一度<rt>いちど</rt></ruby> ゆっくり <ruby>言<rt>い</rt></ruby>ってくださいませんか。",
@@ -3533,7 +3467,7 @@
     "grammar": [
       {
         "pattern": "Vてもいいですか／Vてもいいです（izin） — Bolehkah melakukan V? / Boleh melakukan V",
-        "formula": "meminta izin: kata kerja bentuk て + も + いいですか。<br>memberi izin: kata kerja bentuk て + も + いいです／いいですよ。<br>menolak dengan halus: すみません、ちょっと……。",
+        "formula": "meminta izin: kata kerja bentuk て + も + いいですか。<br>memberi izin: kata kerja bentuk て + も + いいです／いいですよ。<br>menolak dengan halus: すみません、ちょっと...。",
         "meaning": "Bolehkah melakukan V? / Boleh melakukan V",
         "explanation": "Gunakan bentuk て + もいいですか untuk meminta izin. Jika mengizinkan, jawab ええ、いいですよ atau はい、どうぞ. Jika tidak mengizinkan, jawaban sering dibuat halus dengan すみません、ちょっと…… sebelum menjelaskan alasan. Pola ini menyatakan izin, bukan kewajiban atau larangan.",
         "examples": [
