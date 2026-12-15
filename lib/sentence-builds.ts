@@ -671,13 +671,13 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
         label: "Langkah 2 · Tambah benda yang dicari",
         reuse: ["Bab 1"],
         japanese: [j("トイレは", "topic"), j("ここ", "location"), j("です。", "location")],
-        translation: [j("Toilet", "topic"), j("nya", "complement"), j(" di sini.", "location")],
+        translation: [j("Toilet", "topic"), j(" ada", "complement"), j(" di sini.", "location")],
       },
       {
         label: "Langkah 3 · Tanyakan lokasinya",
         hint: "Ganti ここ dengan どこ.",
         japanese: [j("トイレは", "topic"), j("どこ", "question"), j("ですか。", "qmark")],
-        translation: [j("Toilet", "topic"), j("nya", "complement"), j(" di mana?", "question")],
+        translation: [j("Toilet", "topic"), j(" ada", "complement"), j(" di mana?", "question")],
       },
       {
         label: "Langkah 4 · Perjelas bendanya",
@@ -707,7 +707,7 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
         label: "Langkah 3 · Tanyakan lokasinya",
         reuse: ["Bab 3"],
         japanese: [j("食堂は", "topic"), j("どこ", "question"), j("ですか。", "qmark")],
-        translation: [j("Kantin", "topic"), j("nya", "complement"), j(" di mana?", "question")],
+        translation: [j("Kantin", "topic"), j(" ada", "complement"), j(" di mana?", "question")],
       },
       {
         label: "Langkah 4 · Perjelas dengan の",
@@ -737,7 +737,7 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
       {
         label: "Langkah 3 · Tanya dengan どちら",
         japanese: [j("受付は", "topic"), j("どちら", "question"), j("ですか。", "qmark")],
-        translation: [j("Resepsionis", "topic"), j("nya", "complement"), j(" di sebelah mana?", "question")],
+        translation: [j("Resepsionis", "topic"), j(" ada", "complement"), j(" di sebelah mana?", "question")],
       },
     ],
   },
@@ -763,7 +763,7 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
         label: "Langkah 3 · Tanyakan asalnya",
         hint: "Ganti negara dengan どこの.",
         japanese: [j("これは", "topic"), j("どこの", "question"), j("車", "predicate"), j("ですか。", "qmark")],
-        translation: [j("Mobil ini", "topic"), j(" berasal", "complement"), j(" dari mana?", "question")],
+        translation: [j("Mobil ini", "topic"), j(" buatan", "complement"), j(" mana?", "question")],
       },
     ],
   },
