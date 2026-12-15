@@ -112,11 +112,6 @@ function pickRandom<T>(items: T[], count: number, seed: number): T[] {
 const NOMINAL_ROLES = new Set<GrammarRole>([
   "topic", "subject", "object", "destination", "location", "time", "modifier", "quantity",
 ]);
-const PARTICLE_TOKENS = new Set([
-  "から", "まで", "より", "ほど", "だけ", "ぐらい", "くらい", "しか",
-  "の", "は", "が", "を", "に", "へ", "で", "と", "も", "や",
-]);
-
 function stripRubyTags(text: string): string {
   return text.replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "").replace(/<[^>]+>/g, "");
 }
@@ -126,23 +121,38 @@ function splitIntoWords(part: string, role?: GrammarRole): { text: string; role?
   let tokens: { text: string; role?: GrammarRole }[] = [{ text: part, role }];
 
   if (nominal) {
-    // Partikel menjadi kartu sendiri: 田中さんの傘は -> 田中さん | の | 傘 | は
-    tokens = tokens.flatMap((token) =>
-      token.text
-        .split(/(から|まで|より|ほど|だけ|ぐらい|くらい|しか|の|は|が|を|に|へ|で|と|も|や)/u)
-        .filter(Boolean)
-        .map((piece) => ({
-          text: piece,
-          role: PARTICLE_TOKENS.has(piece) ? ("relation" as GrammarRole) : token.role,
-        })),
-    );
-    return tokens;
+    // Partikel menjadi kartu sendiri hanya bila ada kata di depannya:
+    // 田中さんの傘は -> 田中さん | の | 傘 | は, tetapi できるだけ tidak terpotong di で.
+    const particles = ["から", "まで", "より", "ほど", "だけ", "ぐらい", "くらい", "しか", "の", "は", "が", "を", "に", "へ", "で", "と", "も", "や"];
+    const out: { text: string; role?: GrammarRole }[] = [];
+    let start = 0;
+    let i = 0;
+    while (i < part.length) {
+      const matched = i > start ? particles.find((particle) => part.startsWith(particle, i)) : undefined;
+      if (matched) {
+        out.push({ text: part.slice(start, i), role });
+        out.push({ text: matched, role: "relation" });
+        i += matched.length;
+        start = i;
+      } else {
+        i++;
+      }
+    }
+    if (start < part.length) out.push({ text: part.slice(start), role });
+    return out.length ? out : [{ text: part, role }];
   }
 
   // Kata kerja/keterangan/predikat: pisahkan に tujuan, verba bantu sesudah
   // bentuk-て (行って|来ます), dan akhiran sopan dari batangnya (食べ|ます).
   tokens = tokens.flatMap((token) => {
     const text = token.text;
+    // に di ujung frasa verba (迎えに) juga kartu tersendiri.
+    if (text.length >= 3 && text.endsWith("に")) {
+      return [
+        { text: text.slice(0, -1), role: token.role },
+        { text: "に", role: "relation" as GrammarRole },
+      ];
+    }
     const niIndex = text.indexOf("に", 2);
     if (niIndex >= 2 && /(来|行|帰|買|見|食|飲|遊|働|勉強|仕事|投|送|持)/u.test(text.slice(niIndex + 1))) {
       return [
