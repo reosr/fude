@@ -172,15 +172,19 @@ export default function Kosakata() {
   const [isPlayingVocab, setIsPlayingVocab] = useState(false);
 
   useEffect(() => {
-    const requestedCategory = new URLSearchParams(window.location.search).get("category");
-    const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
-    if (practicalCategory) {
-      setCategoryFilter(practicalCategory.id);
-      setSourceFilter("practical");
-    } else {
-      setSourceFilter(getActiveVocabularyTrack());
-    }
-    setTrackReady(true);
+    const frame = window.requestAnimationFrame(() => {
+      const requestedCategory = new URLSearchParams(window.location.search).get("category");
+      const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
+      if (practicalCategory) {
+        setCategoryFilter(practicalCategory.id);
+        setSourceFilter("practical");
+      } else {
+        setSourceFilter(getActiveVocabularyTrack());
+      }
+      setTrackReady(true);
+    });
+
+    return () => window.cancelAnimationFrame(frame);
   }, []);
 
   useEffect(() => {
