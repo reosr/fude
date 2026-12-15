@@ -265,6 +265,114 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[c:Saya] [a:makan malam]. [r:Setelah itu], [c:saya] [a:mengerjakan] [o:PR]."
     ]
   ],
+  "7:0": [
+    [
+      "[m:はしで][a:食べます]。",
+      "[c:Saya] [a:makan] [m:dengan sumpit]."
+    ],
+    [
+      "[m:ナイフで][o:肉を][a:切ります]。",
+      "[c:Saya] [a:memotong] [o:daging] [m:dengan pisau]."
+    ],
+    [
+      "[m:ペンで][o:名前を][a:書きます]。",
+      "[c:Saya] [a:menulis] [o:nama] [m:dengan pulpen]."
+    ],
+    [
+      "[m:スプーンで][o:スープを][a:飲みます]。",
+      "[c:Saya] [a:minum] [o:sup] [m:dengan sendok]."
+    ]
+  ],
+  "7:1": [
+    [
+      "[m:日本語で][o:手紙を][a:書きます]。",
+      "[c:Saya] [a:menulis] [o:surat] [m:dalam bahasa Jepang]."
+    ],
+    [
+      "[m:英語で][a:話します]。",
+      "[c:Saya] [a:berbicara] [m:dalam bahasa Inggris]."
+    ],
+    [
+      "[m:日本語で][o:メールを][a:書きます]。",
+      "[c:Saya] [a:menulis] [o:email] [m:dalam bahasa Jepang]."
+    ],
+    [
+      "[m:日本語で][a:質問します]。",
+      "[c:Saya] [a:bertanya] [m:dalam bahasa Jepang]."
+    ]
+  ],
+  "7:2": [
+    [
+      "[t:「ありがとう」は][m:英語で][p:「Thank you」][e:です]。",
+      "[t:“Arigatou”] [m:dalam bahasa Inggris] [e:adalah] [p:“Thank you”.]"
+    ],
+    [
+      "[t:「さようなら」は][m:英語で][p:「Goodbye」][e:です]。",
+      "[t:“Sayounara”] [m:dalam bahasa Inggris] [e:adalah] [p:“Goodbye”.]"
+    ],
+    [
+      "[t:「先生」は][m:英語で][p:「teacher」][e:です]。",
+      "[t:「先生」] [m:dalam bahasa Inggris] [e:adalah] [p:“teacher”.]"
+    ],
+    [
+      "[t:「おはよう」は][m:英語で][p:「Good morning」][e:です]。",
+      "[t:“Ohayou”] [m:dalam bahasa Inggris] [e:adalah] [p:“Good morning”.]"
+    ]
+  ],
+  "7:3": [
+    [
+      "[t:私は][d:友達に][o:花を][a:あげました]。",
+      "[t:Saya] [a:memberikan] [o:bunga] [d:kepada teman]."
+    ],
+    [
+      "[t:ミラーさんは][d:妹に][o:本を][a:あげます]。",
+      "[t:Miller] [a:memberikan] [o:buku] [d:kepada adik perempuannya]."
+    ],
+    [
+      "[t:木村さんは][d:妹に][o:花を][a:あげました]。",
+      "[t:Kimura] [a:memberikan] [o:bunga] [d:kepada adik perempuannya]."
+    ],
+    [
+      "[t:父は][d:母に][o:花を][a:あげました]。",
+      "[t:Ayah] [a:memberikan] [o:bunga] [d:kepada ibu]."
+    ]
+  ],
+  "7:4": [
+    [
+      "[t:私は][r:友達に][o:本を][a:もらいました]。",
+      "[t:Saya] [a:menerima] [o:buku] [r:dari teman]."
+    ],
+    [
+      "[t:母は][r:先生から][o:花を][a:もらいました]。",
+      "[t:Ibu] [a:menerima] [o:bunga] [r:dari guru]."
+    ],
+    [
+      "[t:弟は][r:友達から][o:手紙を][a:もらいました]。",
+      "[t:Adik laki-laki] [a:menerima] [o:surat] [r:dari temannya]."
+    ],
+    [
+      "[t:私は][r:友達から][o:手紙を][a:もらいました]。",
+      "[t:Saya] [a:menerima] [o:surat] [r:dari teman]."
+    ]
+  ],
+  "7:5": [
+    [
+      "[w:もう][o:昼ごはんを][a:食べました][q:か]。",
+      "[c:Apakah kamu] [w:sudah] [a:makan] [o:siang] [q:?]"
+    ],
+    [
+      "[q:はい、][w:もう][a:食べました]。",
+      "[q:Ya,] [c:saya] [w:sudah] [a:makan]."
+    ],
+    [
+      "[q:いいえ、][w:まだ][e:です]。",
+      "[q:Tidak,] [w:belum]."
+    ],
+    [
+      "[w:もう][o:宿題を][a:しました][q:か]。",
+      "[c:Apakah kamu] [w:sudah] [a:mengerjakan] [o:PR] [q:?]"
+    ]
+  ],
   "11:0": [
     [
       "[s:りんごが][n:三つ][a:あります]。",
