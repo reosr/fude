@@ -2527,8 +2527,8 @@
     "tips": "<b>URUTAN MATERI INTI BAB 14</b><br>Materi inti menurut urutan buku: pembentukan kata kerja bentuk て, bentuk て + ください, bentuk ます + ましょうか, lalu bentuk て + います untuk kegiatan yang sedang berlangsung.<br><br><b>RINGKASAN PERUBAHAN DARI Vます KE Vて</b><br>Kelompok I: pangkal berakhir い・ち・り → って; み・び・に → んで; き → いて (kecuali <ruby>行<rt>い</rt></ruby>きます→<ruby>行<rt>い</rt></ruby>って); ぎ → いで; し → して.<br>Kelompok II: hilangkan ます lalu tambahkan て (<ruby>食<rt>た</rt></ruby>べます→<ruby>食<rt>た</rt></ruby>べて).<br>Kelompok III: します→して、<ruby>来<rt>き</rt></ruby>ます→<ruby>来<rt>き</rt></ruby>て.<br><br><b>Penting:</b> Kelompok I dan II tidak selalu bisa dibedakan hanya dari bunyi pangkal ます; hafalkan golongan kata kerja dan pengecualiannya. Bab 14 memakai ています untuk tindakan yang sedang berlangsung. Penggunaan untuk keadaan hasil seperti <ruby>住<rt>す</rt></ruby>んでいます dibahas pada Bab 15.",
     "grammar": [
       {
-        "pattern": "Cara mengubah kata kerja bentuk ます menjadi bentuk て",
-        "formula": "Bentuk ます → pangkal kata kerja → bentuk て",
+        "pattern": "Bentuk て（て形） — Fungsi dan pembentukan",
+        "formula": "",
         "table": {
           "title": "TABEL PERUBAHAN KE BENTUK て",
           "headers": [
@@ -2667,7 +2667,8 @@
             "kanji": "<ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>き</rt></ruby> → <ruby>来<rt>き</rt></ruby>て",
             "id": "Kelompok III: 来ます dibaca きます dan berubah menjadi 来て, dibaca きて."
           }
-        ]
+        ],
+        "explanation": "Bentuk て adalah bentuk sambung kata kerja. Fungsinya menghubungkan kata kerja dengan ungkapan atau tindakan berikutnya, sehingga satu kata kerja dapat digunakan dalam beberapa pola tata bahasa. Pada Bab 14, bentuk ini dipakai untuk meminta seseorang melakukan sesuatu melalui pola Vてください dan menyatakan tindakan yang sedang berlangsung melalui pola Vています. Pada bab berikutnya, bentuk て juga menjadi dasar untuk meminta izin, menyatakan larangan, dan menghubungkan beberapa tindakan secara berurutan. Bentuk て sendiri tidak menunjukkan waktu; makna kalimat ditentukan oleh pola yang mengikutinya."
       },
       {
         "pattern": "Vてください — Tolong lakukan ...",
