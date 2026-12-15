@@ -5933,7 +5933,7 @@
     "grammar": [
       {
         "pattern": "N ができます／V bentuk kamus + ことができます（kemampuan） — Bisa melakukan atau menguasai sesuatu",
-        "formula": "<b>Jika kemampuan dinyatakan dengan kata benda:</b> N + が + できます。<br><b>Jika kemampuan dinyatakan dengan tindakan:</b> kata kerja bentuk kamus + ことができます。<br><b>Mengubah ます形 ke bentuk kamus:</b> kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.<br>ます形 tidak diletakkan langsung sebelum ことができます.",
+        "formula": "<b>Kemampuan berupa kata benda:</b> (orang/topik, jika disebut) は + N (bidang kemampuan) + が + できます。<br><b>Kemampuan berupa tindakan:</b> (orang/topik, jika disebut) は + (objek, jika ada) を + kata kerja bentuk kamus + ことができます。<br><b>Contoh susunan:</b> 私は + 日本語が + できます。／私は + ひらがなを + 読むことが + できます。<br><b>Mengubah ます形 ke bentuk kamus:</b> kelompok I ubah bunyi akhir pangkal ます ke baris う (書きます→書く、飲みます→飲む); kelompok II tambahkan る pada pangkal ます (食べます→食べる); kelompok III します→する、来ます→来る.<br>ます形 tidak diletakkan langsung sebelum ことができます.",
         "meaning": "Bisa melakukan atau menguasai sesuatu",
         "explanation": "できる menyatakan kemampuan. Jika yang disebut adalah bidang atau kemampuan umum berupa kata benda, gunakan Nができます, misalnya 日本語ができます. Jika yang disebut suatu tindakan, ubah kata kerja ke bentuk kamus lalu tambahkan ことができます. Untuk membentuk kata kerja bentuk kamus dari bentuk ます, kelompok I mengubah bunyi akhir pangkal ます ke baris う, kelompok II menambahkan る, dan kelompok III memakai bentuk khusus する／来る. こと mengubah tindakan menjadi frasa benda, sehingga pola lengkapnya berarti “bisa melakukan kegiatan tersebut”.",
         "examples": [
@@ -5999,7 +5999,7 @@
       },
       {
         "pattern": "V bentuk kamus + ことができます（kemungkinan situasional） — Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu",
-        "formula": "tempat/situasi + で + objek (を) + kata kerja bentuk kamus + ことができます。<br>Negatif: V bentuk kamus + ことができません。",
+        "formula": "<b>Kalimat positif:</b> tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができます。<br><b>Kalimat negatif:</b> tempat/situasi + で + (objek, jika ada) + を + kata kerja bentuk kamus + ことができません。<br>Contoh susunan: この図書館で + 本を + 借りることが + できます。",
         "meaning": "Suatu kegiatan bisa dilakukan atau tersedia dalam situasi/tempat tertentu",
         "explanation": "Bentuk ことができます tidak hanya menyatakan kemampuan pribadi; sesuai konteks, pola yang sama dapat menyatakan bahwa suatu kegiatan dimungkinkan atau tersedia di tempat tertentu. Perhatikan keterangan tempat atau fasilitas dalam kalimat. Contoh “di sini bisa memfotokopi” bukan berarti pembicara memiliki kemampuan memfotokopi, melainkan fasilitas tersebut tersedia. Bentuk negatif ことができません menyatakan bahwa kegiatan itu tidak dapat dilakukan dalam situasi tersebut.",
         "examples": [
@@ -6064,7 +6064,7 @@
       },
       {
         "pattern": "趣味は N／V bentuk kamus + ことです — Hobi saya adalah ...",
-        "formula": "趣味は + kata benda + です。<br>趣味は + kata kerja bentuk kamus + ことです。<br>Kata kerja bentuk kamus + こと mengubah aktivitas menjadi hal/kegiatan yang dapat disebut sebagai hobi.",
+        "formula": "<b>Hobi berupa kata benda:</b> (pemilik, jika disebut) + の + 趣味は + kata benda + です。<br><b>Hobi berupa kegiatan:</b> (pemilik, jika disebut) + の + 趣味は + (objek, jika ada) + を + kata kerja bentuk kamus + ことです。<br>Contoh susunan: 私の趣味は + 音楽を + 聞くこと + です。 こと mengubah tindakan menjadi nama kegiatan/hobi.",
         "meaning": "Hobi saya adalah ...",
         "explanation": "Jika hobi dapat disebut dengan kata benda, letakkan langsung setelah 趣味は, misalnya 趣味は音楽です. Jika hobi berupa tindakan, ubah kata kerja ke bentuk kamus lalu tambahkan ことです. Jangan memakai bentuk ます tepat sebelum ことです; gunakan bentuk kamus, misalnya 撮ります → 撮ることです.",
         "examples": [
@@ -6130,7 +6130,7 @@
       },
       {
         "pattern": "V bentuk kamus + 前に／N の 前に／durasi + 前に — Sebelum melakukan V/sebelum N; ... waktu yang lalu",
-        "formula": "<b>Kata kerja:</b> V bentuk kamus + 前に + tindakan utama。<br><b>Kata benda:</b> N + の + 前に + tindakan utama。<br><b>Durasi + 前に:</b> jumlah waktu + 前に = ... yang lalu (dihitung mundur dari sekarang).",
+        "formula": "<b>Sebelum melakukan kata kerja:</b> kata kerja bentuk kamus + 前に、+ (orang/topik, jika perlu) は + (objek, jika ada) + を + tindakan utama。<br><b>Sebelum kata benda/peristiwa:</b> kata benda + の + 前に、+ tindakan utama。<br><b>Waktu yang lalu:</b> jumlah waktu + 前に + tindakan lampau。<br>Contoh susunan: 寝る前に、+ 歯を + 磨きます。／食事の前に、+ 手を + 洗います。",
         "meaning": "Sebelum melakukan V/sebelum N; ... waktu yang lalu",
         "explanation": "Jika sebelum 前に adalah kata kerja, gunakan bentuk kamus, bukan bentuk ます atau bentuk て. Jika berupa kata benda, tambahkan の. Ungkapan jumlah waktu + 前に memiliki makna berbeda: 3時間前に berarti tiga jam yang lalu. Perhatikan apakah sebelumnya ada kata kerja, kata benda, atau jumlah waktu agar terjemahannya tepat.",
         "examples": [
