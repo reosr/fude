@@ -4079,14 +4079,14 @@ const MINNA_VERB_SOU_TABLE = formulaTable(
 
 
 const MINNA_MASU_STEM_TABLE = formulaTable(
-  "Tabel membentuk pangkal kata kerja bentuk ます（ます-stem）",
-  ["Kelompok", "Cara membentuk", "Contoh"],
+  "Tabel membentuk ～ながら dari bentuk ます",
+  ["Kelompok", "Cara membentuk", "Contoh lengkap ～ながら"],
   [
-    ["Kelompok I", "Hilangkan ます. Pangkal berakhir pada bunyi baris い.", "読みます → 読み\n書きます → 書き\n待ちます → 待ち\n帰ります → 帰り"],
-    ["Kelompok II", "Hilangkan ます. Bagian yang tersisa menjadi pangkal.", "食べます → 食べ\n見ます → 見\n起きます → 起き\n寝ます → 寝"],
-    ["Kelompok III", "Hilangkan ます dari bentuk khusus atau kata kerja verbal.", "します → し\n来ます（きます）→ 来（き）\n勉強します → 勉強し\n運転します → 運転し"],
+    ["Kelompok I", "Hilangkan ます, lalu langsung tambahkan ながら.", "読みます → 読みながら\n書きます → 書きながら\n待ちます → 待ちながら\n帰ります → 帰りながら"],
+    ["Kelompok II", "Hilangkan ます, lalu langsung tambahkan ながら.", "食べます → 食べながら\n見ます → 見ながら\n起きます → 起きながら\n寝ます → 寝ながら"],
+    ["Kelompok III", "Hilangkan ます dari bentuk khusus, lalu tambahkan ながら.", "します → しながら\n来ます（きます）→ 来ながら（きながら）\n勉強します → 勉強しながら\n運転します → 運転しながら"],
   ],
-  "Pangkal bentuk ます digunakan untuk pola seperti ～たい, ～やすい, ～にくい, dan bentuk 連用形. Ingat: bentuk ini berbeda dari bentuk kamus.",
+  "Pangkal ます saja belum dipakai berdiri sendiri dalam pola ini: 読み → 読みながら. Kegiatan utama diletakkan setelah ながら, misalnya 音楽を 聞きながら 勉強します。 Perhatikan bahwa ながら menempel pada pangkal ます, bukan pada bentuk て.",
 );
 
 const MINNA_OVERDO_TABLE = formulaTable(
