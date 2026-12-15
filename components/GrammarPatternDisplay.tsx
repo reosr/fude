@@ -40,6 +40,8 @@ export type GrammarColorSegment = {
   pairId?: string;
   /** Catatan khusus blok ini, tampil di tooltip (mis. arti blok atau alasan pemilihan kata). */
   note?: string;
+  /** Warna visual khusus untuk chip, misalnya warna kelompok konjugasi. */
+  visualColor?: string;
   /** Jangan gabungkan dengan blok sejenis di sebelahnya (mis. “Ini adalah” + “toko”). */
   split?: boolean;
 };
@@ -55,6 +57,8 @@ export type GrammarFormulaTable = {
   columns: string[];
   rows: string[][];
   note?: string;
+  /** Tata letak khusus untuk satu tabel konjugasi bentuk て yang dikelompokkan berdasarkan warna. */
+  layout?: "te-form";
 };
 
 export type GrammarPatternVisual = {
@@ -1547,14 +1551,15 @@ function ColorSegments({
       const role = chunkInfo?.role ?? segment.role;
       // Penutup sopan, penanda tanya, dan pelengkap memakai warna fungsi khusus,
       // bukan warna pairId kata.
-      const color =
+      const color = segment.visualColor ?? (
         role === "polite" || role === "qmark" || role === "complement"
           ? GRAMMAR_ROLE_COLORS[role]
           : segment.pairId
             ? getWordPairColor(segment.pairId)
             : chunkInfo?.pairColorId
               ? getWordPairColor(chunkInfo.pairColorId)
-              : GRAMMAR_ROLE_COLORS[role];
+              : GRAMMAR_ROLE_COLORS[role]
+      );
       const badge = numbered ? (info ? (chunkInfo?.n ?? null) : ++order) : null;
       const unmatched = numbered && Boolean(info) && badge === null;
       const uid = scope + ":" + (lineLabel ?? "rumus") + ":" + index;
@@ -1980,33 +1985,52 @@ function getTransformationGroupColor(label: string, index = 0): string {
 function TransformationExampleLine({
   value,
   color,
+  link,
+  api,
+  scope,
 }: {
   value: string;
   color: string;
+  link: Link;
+  api: TipApi;
+  scope: string;
 }) {
   const steps = value.split(/\s*→\s*/u).map((step) => step.trim()).filter(Boolean);
 
   if (steps.length < 2) {
     return (
       <div className="rounded-lg bg-black/[0.16] px-3 py-2.5 text-center">
-        <GrammarInlineText value={value} className="block text-sm font-semibold leading-7 md:text-base" />
+        <ColorSegments
+          segments={[{ text: value, role: "action", visualColor: color }]}
+          size="formula"
+          scope={scope}
+          link={link}
+          api={api}
+        />
       </div>
     );
   }
 
   return (
-    <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 rounded-lg bg-black/[0.16] px-3 py-3 md:gap-x-5 md:px-4">
+    <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-x-1.5 rounded-lg bg-black/[0.16] px-2 py-3 sm:gap-x-3 sm:px-3">
       {steps.map((step, index) => (
-        <span key={index} className="contents">
+        <React.Fragment key={index}>
           {index > 0 && (
-            <span aria-hidden="true" className="shrink-0 text-sm font-semibold text-[#8D98A7] md:text-base">
+            <span aria-hidden="true" className="shrink-0 text-xs font-semibold text-[#8D98A7] sm:text-sm">
               →
             </span>
           )}
-          <span className="min-w-[72px] flex-1 text-center" style={{ color }}>
-            <GrammarInlineText value={step} className="block text-sm font-semibold leading-8 md:text-base" />
+          <span className="min-w-0 text-center">
+            <ColorSegments
+              segments={[{ text: step, role: "action", visualColor: color }]}
+              size="formula"
+              fit
+              scope={scope + "-" + index}
+              link={link}
+              api={api}
+            />
           </span>
-        </span>
+        </React.Fragment>
       ))}
     </div>
   );
@@ -2016,10 +2040,14 @@ function TransformationTableRow({
   row,
   columns,
   rowIndex,
+  link,
+  api,
 }: {
   row: string[];
   columns: string[];
   rowIndex: number;
+  link: Link;
+  api: TipApi;
 }) {
   const label = row[0] ?? "";
   const matrixByVerbGroup =
@@ -2045,7 +2073,7 @@ function TransformationTableRow({
                 </p>
                 <div className="space-y-2">
                   {value.split(/\r?\n/u).map((line, lineIndex) => (
-                    <TransformationExampleLine key={lineIndex} value={line} color={color} />
+                    <TransformationExampleLine key={lineIndex} value={line} color={color} link={link} api={api} scope={"verb-table-" + rowIndex + "-" + index + "-" + lineIndex} />
                   ))}
                 </div>
               </div>
@@ -2082,11 +2110,123 @@ function TransformationTableRow({
       {examples.length > 0 && (
         <div className="space-y-2.5">
           {examples.map((example, index) => (
-            <TransformationExampleLine key={index} value={example} color={color} />
+            <TransformationExampleLine key={index} value={example} color={color} link={link} api={api} scope={"verb-table-" + rowIndex + "-" + index} />
           ))}
         </div>
       )}
     </section>
+  );
+}
+
+function TeFormTransformationTable({
+  table,
+  link,
+  api,
+}: {
+  table: GrammarFormulaTable;
+  link: Link;
+  api: TipApi;
+}) {
+  const groups = [
+    {
+      id: "godan",
+      title: "Kelompok I (Godan)",
+      color: "#58D2EE",
+      rows: table.rows.filter((row) => row[0]?.startsWith("Kelompok I") || row[0]?.startsWith("Pengecualian Kelompok I")),
+    },
+    {
+      id: "ichidan",
+      title: "Kelompok II (Ichidan)",
+      color: "#78DDA6",
+      rows: table.rows.filter((row) => row[0]?.startsWith("Kelompok II")),
+    },
+    {
+      id: "irregular",
+      title: "Kelompok III (tidak beraturan)",
+      color: "#C3A6FF",
+      rows: table.rows.filter((row) => row[0]?.startsWith("Kelompok III")),
+    },
+  ];
+
+  return (
+    <div className="space-y-3 p-3 md:p-4">
+      {table.description && (
+        <p className="rounded-lg border border-white/[0.07] bg-black/[0.12] px-3 py-3 text-xs leading-6 text-[#C7CED8] md:text-sm">
+          <GrammarInlineText value={table.description} className="text-xs leading-6 text-[#D5D9E0] md:text-sm" />
+        </p>
+      )}
+
+      {groups.filter((group) => group.rows.length > 0).map((group) => (
+        <section
+          key={group.id}
+          className="space-y-3 rounded-xl border p-3 md:p-4"
+          style={{ borderColor: group.color + "70", backgroundColor: group.color + "0B" }}
+        >
+          <h6
+            className="text-sm font-bold leading-6 md:text-base"
+            style={{ color: group.color }}
+          >
+            {group.title}
+          </h6>
+
+          <div className="space-y-3">
+            {group.rows.map((row, rowIndex) => {
+              const label = row[0]?.replace(/^Kelompok I:\\s*/u, "Akhiran pangkal: ") ?? "";
+              const isException = label.startsWith("Pengecualian");
+              const examples = (row[2] ?? "")
+                .split(/\\r?\\n/u)
+                .map((example) => example.trim())
+                .filter(Boolean);
+
+              return (
+                <div
+                  key={row[0] + "-" + rowIndex}
+                  className="space-y-2.5 border-t border-white/[0.08] pt-3 first:border-t-0 first:pt-0"
+                >
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span
+                      className="rounded-md px-2 py-1 text-xs font-bold leading-5"
+                      style={{
+                        color: isException ? "#F5B477" : group.color,
+                        backgroundColor: (isException ? "#F5B477" : group.color) + "18",
+                      }}
+                    >
+                      {label}
+                    </span>
+                  </div>
+
+                  {row[1] && (
+                    <p className="text-xs leading-6 text-[#C7CED8] md:text-sm">
+                      <span className="font-semibold text-[#E5E1D8]">Cara mengubah: </span>
+                      <GrammarInlineText value={row[1]} className="inline text-xs leading-6 text-[#C7CED8] md:text-sm" />
+                    </p>
+                  )}
+
+                  <div className="space-y-2.5">
+                    {examples.map((example, exampleIndex) => (
+                      <TransformationExampleLine
+                        key={exampleIndex}
+                        value={example}
+                        color={group.color}
+                        link={link}
+                        api={api}
+                        scope={"te-form-" + group.id + "-" + rowIndex + "-" + exampleIndex}
+                      />
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      ))}
+
+      {table.note && (
+        <p className="rounded-lg border border-white/[0.07] bg-black/[0.12] px-3 py-3 text-xs leading-6 text-[#C7CED8] md:text-sm">
+          <GrammarInlineText value={table.note} className="text-xs leading-6 text-[#C7CED8] md:text-sm" />
+        </p>
+      )}
+    </div>
   );
 }
 
@@ -2361,7 +2501,9 @@ export default function GrammarPatternDisplay({
                         />
                       )}
                     </div>
-                    {isTransformationFormulaTable(table) ? (
+                    {table.layout === "te-form" ? (
+                      <TeFormTransformationTable table={table} link={link} api={api} />
+                    ) : isTransformationFormulaTable(table) ? (
                       <div className="space-y-3 p-3 md:p-4">
                         {table.rows.map((row, rowIndex) => (
                           <TransformationTableRow
@@ -2369,6 +2511,8 @@ export default function GrammarPatternDisplay({
                             row={row}
                             columns={table.columns}
                             rowIndex={rowIndex}
+                            link={link}
+                            api={api}
                           />
                         ))}
                       </div>
