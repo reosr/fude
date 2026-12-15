@@ -153,31 +153,31 @@ type GrammarPatternDisplayProps = {
 // Palet terang agar kontras di latar gelap (±7:1 atau lebih).
 export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   topic: "#D946EF",
-  predicate: "#FDE047",
+  predicate: "#FACC15",
   action: "#4ADE80",
-  object: "#FF8C9A",
+  object: "#F87171",
   subject: "#F9A8D4",
-  reason: "#E8C39A",
+  reason: "#D9A45B",
   destination: "#7DD3FC",
-  location: "#5EEAD4",
-  method: "#FBBF5C",
+  location: "#2DD4BF",
+  method: "#FB923C",
   time: "#60A5FA",
-  quantity: "#C7F36B",
-  relation: "#F0ABFC",
-  question: "#FDBA74",
+  quantity: "#A3E635",
+  relation: "#C4B5FD",
+  question: "#FBBF5C",
   // Penanda pertanyaan: か／ですか memakai pink raspberry yang konsisten.
   qmark: "#FF4D8D",
   // Penutup sopan です／でした memakai abu-abu terang agar jelas berbeda dari warna topik.
   polite: "#E2E8F0",
-  modifier: "#FF7A45", // jingga bata: beda dari merah muda (objek), kuning (keterangan), dan amber (sarana)
-  complement: "#C084FC", // ungu vivid: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
+  modifier: "#FF6B35", // jingga bata vivid: beda dari merah (objek), kuning (keterangan), dan oranye (sarana)
+  complement: "#818CF8", // indigo vivid: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
 };
 
 /** Warna kartu per langkah pada "Cara menyusun kalimat"; tiap langkah terlihat berbeda. */
 const SENTENCE_BUILD_STEP_THEMES = [
   { card: "border-[#4ADE80]/40 bg-[#4ADE80]/[0.05]", label: "bg-[#4ADE80]/15 text-[#4ADE80]" },
   { card: "border-[#7DD3FC]/40 bg-[#7DD3FC]/[0.05]", label: "bg-[#7DD3FC]/15 text-[#7DD3FC]" },
-  { card: "border-[#FBBF5C]/40 bg-[#FBBF5C]/[0.05]", label: "bg-[#FBBF5C]/15 text-[#FBBF5C]" },
+  { card: "border-[#FB923C]/40 bg-[#FB923C]/[0.05]", label: "bg-[#FB923C]/15 text-[#FB923C]" },
   { card: "border-[#D946EF]/40 bg-[#D946EF]/[0.05]", label: "bg-[#D946EF]/15 text-[#D946EF]" },
   { card: "border-[#F9A8D4]/40 bg-[#F9A8D4]/[0.05]", label: "bg-[#F9A8D4]/15 text-[#F9A8D4]" },
 ] as const;
