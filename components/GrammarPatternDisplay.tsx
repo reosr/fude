@@ -2393,16 +2393,30 @@ export default function GrammarPatternDisplay({
   className = "",
 }: GrammarPatternDisplayProps) {
   const openingText = intro ?? explanation;
-  // Contoh dari langkah penyusunan (bila ada) ikut ditampilkan sebagai contoh kalimat.
-  const extraVisualExamples = hideExamples
+  // Contoh dari langkah penyusunan ditambahkan ke visual.examples; tampilkan juga
+  // sebagai contoh kalimat bila jumlahnya melebihi daftar contoh dari data bab.
+  const appendedVisualExamples = hideExamples ? [] : (visual?.examples ?? []).slice(examples.length);
+  const appendedExamples = appendedVisualExamples.map((item) => ({
+    japanese: (item.japanese ?? []).map((segment) => segment.text).join(""),
+    translation: (item.translation ?? []).map((segment) => segment.text).join(""),
+  }));
+  const firstExample = hideExamples ? undefined : examples[0];
+  const additionalExampleEntries = hideExamples
     ? []
-    : (visual?.examples ?? []).slice(examples.length).map(() => ({
-        japanese: "",
-        translation: "",
-      }));
-  const allExamples = hideExamples ? [] : [...examples, ...extraVisualExamples];
-  const firstExample = allExamples[0];
-  const additionalExamples = allExamples.slice(1);
+    : [
+        ...examples.slice(1).map((example, index) => ({
+          example,
+          visual: visual?.examples?.[index + 1],
+          orderNote: orderNotes[index + 1],
+          scope: "ex" + (index + 1),
+        })),
+        ...appendedExamples.map((example, index) => ({
+          example,
+          visual: appendedVisualExamples[index],
+          orderNote: orderNotes[examples.length + index],
+          scope: "ex" + (examples.length + index),
+        })),
+      ];
   const hasFormulaContent = Boolean(
     formula?.trim() ||
     visual?.formulaGuide?.length ||
@@ -2861,10 +2875,10 @@ export default function GrammarPatternDisplay({
         </section>
       )}
 
-      {additionalExamples.length > 0 && (
+      {additionalExampleEntries.length > 0 && (
         <section className="space-y-3">
-          {additionalExamples.map((example, index) => (
-            <GrammarExampleView key={index + 1} example={example} visual={visual?.examples?.[index + 1]} orderNote={orderNotes[index + 1]} scope={"ex" + (index + 1)} link={link} api={api} glossary={glossary} />
+          {additionalExampleEntries.map((entry) => (
+            <GrammarExampleView key={entry.scope} example={entry.example} visual={entry.visual} orderNote={entry.orderNote} scope={entry.scope} link={link} api={api} glossary={glossary} />
           ))}
         </section>
       )}
