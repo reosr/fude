@@ -3531,8 +3531,152 @@
     "jp": "destination:こちらの申込書に|object:必要なことを|action:ご記入ください。",
     "id": "action:Silakan isi|object: informasi yang diperlukan|destination: pada formulir pendaftaran ini."
   },
+  "50:0:0": {
+    "jp": "topic:わたしが|object:資料を|action:お持ちします。",
+    "id": "complement:Biar saya|action: yang membawakan|object: dokumennya."
+  },
+  "50:0:1": {
+    "jp": "time:あとで|location:こちらから|action:ご連絡します。",
+    "id": "time:Nanti|subject: kami|action: akan menghubungi|object: Anda|location: dari sini."
+  },
+  "50:0:2": {
+    "jp": "topic:わたしが|destination:会場まで|action:ご案内します。",
+    "id": "complement:Saya|action: akan mengantar|object: Anda|destination: sampai tempat acara."
+  },
+  "50:0:3": {
+    "jp": "topic:わたしが|destination:社長に|action:説明いたします。",
+    "id": "complement:Saya|action: akan menjelaskan|object: hal itu|destination: kepada direktur."
+  },
+  "50:0:4": {
+    "jp": "object:この書類を|action:確認いたします。",
+    "id": "complement:Saya|action: akan memeriksa|object: dokumen ini."
+  },
+  "50:0:5": {
+    "jp": "topic:わたくしが|action:担当します。",
+    "id": "complement:Saya|action: yang akan bertanggung jawab|action: menanganinya."
+  },
+  "50:0:6": {
+    "jp": "predicate:ご不明な点が|action:あれば、|location:わたくしから|action:ご説明します。",
+    "id": "reason:Apabila|predicate: ada|subject: hal yang belum jelas,|complement: saya|action: akan menjelaskannya."
+  },
+  "50:1:0": {
+    "jp": "topic:わたしが|object:お荷物を|action:お持ちします。",
+    "id": "complement:Biar saya|action: yang membawakan|object: barang bawaan Anda."
+  },
+  "50:1:1": {
+    "jp": "time:あとで|location:担当者から|action:ご連絡します。",
+    "id": "time:Nanti|subject: petugas penanggung jawab|action: akan menghubungi|object: Anda."
+  },
+  "50:1:2": {
+    "jp": "topic:わたしが|destination:受付まで|action:ご案内します。",
+    "id": "complement:Saya|action: akan mengantar|object: Anda|destination: sampai resepsionis."
+  },
+  "50:1:3": {
+    "jp": "object:この資料を|action:お調べします。",
+    "id": "complement:Saya|action: akan memeriksa|object: dokumen ini|method: untuk Anda."
+  },
+  "50:1:4": {
+    "jp": "time:すぐに|destination:担当者に|action:お伝えします。",
+    "id": "complement:Saya|action: akan segera menyampaikannya|destination: kepada petugas penanggung jawab."
+  },
+  "50:1:5": {
+    "jp": "location:わたしから|action:ご説明いたします。",
+    "id": "complement:Izinkan saya|action: menjelaskannya."
+  },
+  "50:1:6": {
+    "jp": "object:お客様を|destination:駅まで|action:お迎えします。",
+    "id": "complement:Saya|action: akan menjemput|object: tamu|destination: sampai stasiun."
+  },
+  "50:2:0": {
+    "jp": "topic:わたくしは|predicate:田中と申します。",
+    "id": "topic:Nama saya|predicate: Tanaka."
+  },
+  "50:2:1": {
+    "jp": "time:明日|destination:そちらへ|action:参ります。",
+    "id": "time:Besok|complement: saya|action: akan datang|destination: ke tempat Anda."
+  },
+  "50:2:2": {
+    "jp": "object:こちらの資料を|action:拝見します。",
+    "id": "complement:Saya|action: akan melihat|object: dokumen ini."
+  },
+  "50:2:3": {
+    "jp": "modifier:詳しいことは|destination:担当者に|action:伺います。",
+    "id": "complement:Saya|action: akan menanyakan|object: detailnya|destination: kepada petugas penanggung jawab."
+  },
+  "50:2:4": {
+    "jp": "time:先日、|destination:先生に|action:お目にかかりました。",
+    "id": "time:Beberapa hari lalu|complement: saya|action: bertemu|object: guru."
+  },
+  "50:2:5": {
+    "jp": "topic:この件は|topic:わたしが|action:対応いたします。",
+    "id": "topic:Urusan ini|complement: akan saya|action: tangani."
+  },
+  "50:2:6": {
+    "jp": "topic:わたくしは|destination:日本から|action:参りました。",
+    "id": "complement:Saya|action: datang|destination: dari Jepang."
+  },
+  "50:2:7": {
+    "jp": "topic:そのことは|time:よく|action:存じております。",
+    "id": "complement:Saya|action: mengetahui|object: hal itu|modifier: dengan baik."
+  },
   "50:2:8": {
     "jp": "relation:では、|object:お茶を|action:いただきます。",
     "id": "relation:Kalau begitu,|complement: saya|subject: akan|action: minum|object: teh."
+  },
+  "50:3:0": {
+    "jp": "topic:お手洗いは|location:あちらに|predicate:ございます。",
+    "id": "subject:Toilet|predicate: berada|location: di sebelah sana."
+  },
+  "50:3:1": {
+    "jp": "location:こちらに|subject:資料が|predicate:ございます。",
+    "id": "subject:Dokumen|predicate: tersedia|location: di sini."
+  },
+  "50:3:2": {
+    "jp": "topic:わたくしは|predicate:受付の田中でございます。",
+    "id": "topic:Saya|predicate: Tanaka|relation: dari|destination: bagian resepsionis."
+  },
+  "50:3:3": {
+    "jp": "topic:こちらが|predicate:本日の会場でございます。",
+    "id": "topic:Inilah|predicate: tempat acara|time: hari ini."
+  },
+  "50:3:4": {
+    "jp": "topic:お名前は|location:こちらで|predicate:よろしいでしょうか。",
+    "id": "question:Apakah|topic: nama Anda|predicate: yang ini|predicate: sudah benar?"
+  },
+  "50:3:5": {
+    "jp": "topic:お支払いは|method:現金で|predicate:よろしいでしょうか。",
+    "id": "question:Apakah|subject: pembayarannya|method: dengan uang tunai?"
+  },
+  "50:3:6": {
+    "jp": "predicate:申し訳ございません。",
+    "id": "predicate:Saya sungguh minta maaf."
+  },
+  "50:4:0": {
+    "jp": "time:後ほど|location:担当者から|action:ご連絡いたします。",
+    "id": "time:Nanti|subject: petugas penanggung jawab|action: akan menghubungi|object: Anda."
+  },
+  "50:4:1": {
+    "jp": "location:わたくしから|modifier:詳しく|action:ご説明いたします。",
+    "id": "complement:Izinkan saya|action: menjelaskannya|modifier: secara terperinci."
+  },
+  "50:4:2": {
+    "jp": "topic:お荷物は|topic:わたしが|action:お送りいたします。",
+    "id": "complement:Saya|action: yang akan mengirim|object: barang bawaan Anda."
+  },
+  "50:4:3": {
+    "jp": "destination:会場まで|action:ご案内いたします。",
+    "id": "complement:Saya|action: akan mengantar|object: Anda|destination: sampai tempat acara."
+  },
+  "50:4:4": {
+    "jp": "object:お荷物を|action:お預かりいたします。",
+    "id": "complement:Izinkan saya|action: menyimpan|object: barang bawaan Anda."
+  },
+  "50:4:5": {
+    "jp": "location:こちらから|action:お電話いたします。",
+    "id": "subject:Kami|action: akan menelepon|object: Anda|location: dari sini."
+  },
+  "50:4:6": {
+    "jp": "time:後ほど|object:書類を|action:お送りいたします。",
+    "id": "time:Nanti|subject: kami|action: akan mengirimkan|object: dokumen tersebut."
   }
 }
