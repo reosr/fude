@@ -1,0 +1,139 @@
+diff --git a/lib/minna-example-colors.ts b/lib/minna-example-colors.ts
+index 3008865..59e9ad3 100644
+--- a/lib/minna-example-colors.ts
++++ b/lib/minna-example-colors.ts
+@@ -3672,6 +3672,134 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
+       "[t:かぎは][r:机の][l:上に][a:あります]。",
+       "[t:Kunci] [a:berada] [l:di atas] [r:meja]."
+     ]
++  ],
++  "4:0": [
++    [
++      "[w:今]、[q:何時ですか]。",
++      "[w:Sekarang] [q:jam berapa]?"
++    ],
++    [
++      "[w:三時][e:です]。",
++      "[w:Pukul tiga]."
++    ],
++    [
++      "[x:午前][w:九時][e:です]。",
++      "[w:Pukul sembilan] [x:pagi]."
++    ],
++    [
++      "[x:午後][w:二時十五分][e:です]。",
++      "[w:Pukul 2.15] [x:siang]."
++    ],
++    [
++      "[t:会議は] [q:何時ですか]。",
++      "[t:Rapatnya] [q:pukul berapa]?"
++    ],
++    [
++      "[t:会議は] [x:午後][w:三時半][e:です]。",
++      "[t:Rapat] [w:pukul 3.30] [x:sore]."
++    ],
++    [
++      "[t:朝ごはんは] [w:七時][e:です]。",
++      "[t:Sarapan] [w:pukul tujuh]."
++    ],
++    [
++      "[t:ばんごはんは] [x:午後][w:七時][e:です]。",
++      "[t:Makan malam] [w:pukul tujuh] ([x:malam])."
++    ],
++    [
++      "[t:授業は] [x:午前][w:八時半][e:です]。",
++      "[t:Pelajaran] [w:pukul 8.30] [x:pagi]."
++    ]
++  ],
++  "4:1": [
++    [
++      "[t:今日は] [p:月曜日][e:です]。",
++      "[t:Hari ini] [p:hari Senin]."
++    ],
++    [
++      "[t:あしたは] [q:何曜日ですか]。",
++      "[t:Besok] [q:hari apa]?"
++    ],
++    [
++      "[t:会議は][p:水曜日][e:です]。",
++      "[t:Rapatnya] [p:hari Rabu]."
++    ],
++    [
++      "[t:明日は] [p:火曜日][e:です]。",
++      "[t:Besok] [p:hari Selasa]."
++    ]
++  ],
++  "4:2": [
++    [
++      "[t:銀行は] [w:九時から] [w:三時まで][e:です]。",
++      "[t:Bank] [p:buka] [w:dari pukul sembilan] [w:sampai pukul tiga]."
++    ],
++    [
++      "[t:図書館は] [w:五時まで][e:です]。",
++      "[t:Perpustakaan] [p:buka] [w:sampai pukul lima]."
++    ],
++    [
++      "[t:店は][w:十時から][w:八時まで][e:です]。",
++      "[t:Toko] [p:buka] [w:dari pukul sepuluh] [w:sampai pukul delapan]."
++    ],
++    [
++      "[t:スーパーは] [x:朝][w:九時から] [x:夜][w:九時まで][e:です]。",
++      "[t:Supermarket] [p:buka] [w:dari pukul sembilan] [x:pagi] [w:sampai pukul sembilan] [x:malam]."
++    ]
++  ],
++  "4:3": [
++    [
++      "[w:毎朝] [w:六時に] [a:起きます]。",
++      "[w:Setiap pagi] [t:saya] [a:bangun] [w:pukul enam]."
++    ],
++    [
++      "[w:十一時に] [a:寝ます]。",
++      "[t:Saya] [a:tidur] [w:pukul sebelas]."
++    ],
++    [
++      "[w:毎晩][w:十時に][a:寝ます]。",
++      "[w:Setiap malam] [t:saya] [a:tidur] [w:pukul sepuluh]."
++    ],
++    [
++      "[w:毎朝] [w:七時に] [o:朝ごはんを] [a:食べます]。",
++      "[w:Setiap pagi] [t:saya] [a:makan] [o:sarapan] [w:pukul tujuh]."
++    ]
++  ],
++  "4:4": [
++    [
++      "[t:私は] [w:九時から] [w:五時まで] [a:働きます]。",
++      "[t:Saya] [a:bekerja] [w:dari pukul sembilan] [w:sampai pukul lima]."
++    ],
++    [
++      "[w:毎日] [w:一時から] [w:二時まで] [a:勉強します]。",
++      "[w:Setiap hari] [t:saya] [a:belajar] [w:dari pukul satu] [w:sampai pukul dua]."
++    ],
++    [
++      "[t:私たちは][x:午前][w:九時から][x:午後][w:六時まで][a:働きます]。",
++      "[t:Kami] [a:bekerja] [w:dari pukul sembilan] [x:pagi] [w:sampai pukul enam] [x:sore]."
++    ],
++    [
++      "[l:学校で] [w:毎日] [w:八時から] [w:三時まで] [a:勉強します]。",
++      "[t:Saya] [a:belajar] [l:di sekolah] [w:setiap hari] [w:dari pukul delapan] [w:sampai tiga]."
++    ]
++  ],
++  "4:5": [
++    [
++      "[w:毎日] [a:勉強します]。",
++      "[t:Saya] [a:belajar] [w:setiap hari]. (Vます: kebiasaan positif)"
++    ],
++    [
++      "[t:明日は] [a:働きません]。",
++      "[t:Besok] [t:saya] [a:tidak bekerja]. (Vません: negatif kini/masa depan)"
++    ],
++    [
++      "[w:昨日] [a:働きました]。",
++      "[w:Kemarin] [t:saya] [a:bekerja]. (Vました: positif lampau)"
++    ],
++    [
++      "[t:昨日は] [a:勉強しませんでした]。",
++      "[t:Kemarin] [t:saya] [a:tidak belajar]. (Vませんでした: negatif lampau)"
++    ]
+   ]
+ };
+ 
