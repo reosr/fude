@@ -1227,7 +1227,18 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "5:4": {
-    formulaSegments: [s(" KB1 の 誕生日 は", "topic"), s(" KB2", "time"), s(" です。", "predicate"), s(" ／ "), s(" 何月何日", "question"), s(" ですか。", "question")],
+    formulaRows: [
+      formulaRow("Pernyataan", [
+        s("KB1 の 誕生日 は", "topic"),
+        s(" + KB2", "time"),
+        s(" + です。", "predicate"),
+      ]),
+      formulaRow("Pertanyaan", [
+        s("KB1 の 誕生日 は", "topic"),
+        s(" + 何月何日", "question"),
+        s(" + ですか。", "question"),
+      ]),
+    ],
     examples: [
       example([{text:"誕生日は",role:"topic"},{text:"五月五日",role:"time"},{text:"です。",role:"predicate"}],[{text:"Ulang tahun saya",role:"topic"},{text:" tanggal 5 Mei.",role:"time"}]),
       example([{text:"田中さんの誕生日は",role:"topic"},{text:"何月何日",role:"question"},{text:"ですか。",role:"question"}],[{text:"Kapan",role:"question"},{text:" ulang tahun Tanaka?",role:"topic"}]),
@@ -1991,7 +2002,12 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "4:5": {
-    formulaSegments: [s(" KKp", "action"), s(" ます／ません／ました／ませんでした。", "action")],
+    formulaRows: [
+      formulaRow("Positif nonlampau", [s("KKp + ます", "action")]),
+      formulaRow("Negatif nonlampau", [s("KKp + ません", "action")]),
+      formulaRow("Positif lampau", [s("KKp + ました", "action")]),
+      formulaRow("Negatif lampau", [s("KKp + ませんでした", "action")]),
+    ],
     examples: [
       example([{text:"毎日",role:"time"},{text:"勉強します。",role:"action"}],[{text:"Saya belajar",role:"action"},{text:" setiap hari.",role:"time"}]),
       example([{text:"明日は",role:"time"},{text:"働きません。",role:"action"}],[{text:"Besok",role:"time"},{text:" saya tidak bekerja.",role:"action"}]),
@@ -2102,7 +2118,20 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "7:4": {
-    formulaSegments: [s(" KB1", "topic"), s(" は", "topic"), s(" KB2", "relation"), s(" に／から", "relation"), s(" KB3", "object"), s(" を", "object"), s(" もらいます。", "action")],
+    formulaRows: [
+      formulaRow("Penerima bertanda に", [
+        s("KB1 は", "topic"),
+        s(" + KB2 に", "relation"),
+        s(" + KB3 を", "object"),
+        s(" + もらいます。", "action"),
+      ]),
+      formulaRow("Asal bertanda から", [
+        s("KB1 は", "topic"),
+        s(" + KB2 から", "relation"),
+        s(" + KB3 を", "object"),
+        s(" + もらいます。", "action"),
+      ]),
+    ],
     examples: [
       example([{text:"私は",role:"topic"},{text:"友達",role:"relation"},{text:"に",role:"relation"},{text:"本",role:"object"},{text:"を",role:"object"},{text:"もらいました。",role:"action"}], [{"text":"Saya","role":"topic"},{"text":" menerima ","role":"action"},{"text":"buku","role":"object"},{"text":" dari teman.","role":"relation"}]),
       example([{text:"母は",role:"topic"},{text:"先生",role:"relation"},{text:"から",role:"relation"},{text:"花",role:"object"},{text:"を",role:"object"},{text:"もらいました。",role:"action"}], [{"text":"Ibu","role":"topic"},{"text":" menerima ","role":"action"},{"text":"bunga","role":"object"},{"text":" dari guru.","role":"relation"}]),
@@ -2131,7 +2160,14 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "7:5": {
-    formulaSegments: [s(" もう", "time"), s(" KK-ました", "action"), s(" か。", "question"), s(" ／まだです。", "question")],
+    formulaRows: [
+      formulaRow("Menanyakan apakah sudah", [
+        s("もう + KK-ました + か。", "question"),
+      ]),
+      formulaRow("Menjawab belum", [
+        s("まだです。", "question"),
+      ]),
+    ],
     examples: [
       example(
         [
@@ -2211,7 +2247,14 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     explanations: [TOPIC_NOTE, PREDICATE_NOTE],
   },
   "8:1": {
-    formulaSegments: [s(" KB", "topic"), s(" は", "topic"), s(" KS-い くないです／KS-な じゃありません。", "predicate")],
+    formulaChoice: {
+      prefix: [s("KB", "topic"), s(" は", "topic")],
+      shared: [],
+      alternatives: [
+        [s("KS-い くないです。", "predicate")],
+        [s("KS-な じゃありません。", "predicate")],
+      ],
+    },
     examples: [
       example([{text:"この本は",role:"topic"},{text:"高くない",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Buku ini",role:"topic"},{text:" tidak mahal.",role:"predicate"}]),
       example([{text:"この町は",role:"topic"},{text:"静かじゃありません。",role:"predicate"}],[{text:"Kota ini",role:"topic"},{text:" tidak tenang.",role:"predicate"}]),
@@ -2233,7 +2276,16 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "8:2": {
-    formulaSegments: [s(" KS-い", "modifier"), s(" KB", "predicate"), s(" ／ "), s(" KS-な", "modifier"), s(" な KB", "predicate")],
+    formulaRows: [
+      formulaRow("Menggunakan い-adjektiva", [
+        s("KS-い", "modifier"),
+        s(" + KB", "predicate"),
+      ]),
+      formulaRow("Menggunakan な-adjektiva", [
+        s("KS-な", "modifier"),
+        s(" + な + KB", "predicate"),
+      ]),
+    ],
     examples: [
       example(
         [
@@ -2686,7 +2738,18 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "9:0": {
-    formulaSegments: [s(" KB1", "topic"), s(" は", "topic"), s(" KB2", "subject"), s(" が", "subject"), s(" 好き／嫌い", "predicate"), s(" です。", "predicate")],
+    formulaRows: [
+      formulaRow("Menyukai", [
+        s("KB1 は", "topic"),
+        s(" + KB2 が", "subject"),
+        s(" + 好きです。", "predicate"),
+      ]),
+      formulaRow("Tidak menyukai", [
+        s("KB1 は", "topic"),
+        s(" + KB2 が", "subject"),
+        s(" + 嫌いです。", "predicate"),
+      ]),
+    ],
     examples: [
       example([{text:"私は",role:"topic"},{text:"音楽",role:"subject"},{text:"が",role:"subject"},{text:"好き",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Saya",role:"topic"},{text:" suka",role:"predicate"},{text:" musik.",role:"subject"}]),
       example([{text:"弟は",role:"topic"},{text:"野菜",role:"subject"},{text:"が",role:"subject"},{text:"嫌い",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Adik laki-laki saya",role:"topic"},{text:" tidak suka",role:"predicate"},{text:" sayuran.",role:"subject"}]),
@@ -2710,7 +2773,18 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "9:1": {
-    formulaSegments: [s(" KB1", "topic"), s(" は", "topic"), s(" KB2", "subject"), s(" が", "subject"), s(" 上手／下手", "predicate"), s(" です。", "predicate")],
+    formulaRows: [
+      formulaRow("Mahir", [
+        s("KB1 は", "topic"),
+        s(" + KB2 が", "subject"),
+        s(" + 上手です。", "predicate"),
+      ]),
+      formulaRow("Kurang mahir", [
+        s("KB1 は", "topic"),
+        s(" + KB2 が", "subject"),
+        s(" + 下手です。", "predicate"),
+      ]),
+    ],
     examples: [
       example([{text:"ミラーさんは",role:"topic"},{text:"日本語",role:"subject"},{text:"が",role:"subject"},{text:"上手",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Miller",role:"topic"},{text:" mahir",role:"predicate"},{text:" bahasa Jepang.",role:"subject"}]),
       example([{text:"私は",role:"topic"},{text:"歌",role:"subject"},{text:"が",role:"subject"},{text:"下手",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Saya",role:"topic"},{text:" kurang pandai",role:"predicate"},{text:" menyanyi.",role:"subject"}]),
@@ -2860,7 +2934,17 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "10:2": {
-    formulaSegments: [s(" KB1 の KB2 に", "location"), s(" KB3 が", "subject"), s(" あります／います。", "action")],
+    formulaChoice: {
+      prefix: [
+        s("KB1 の KB2 に", "location"),
+        s(" KB3 が", "subject"),
+      ],
+      shared: [],
+      alternatives: [
+        [s("あります。", "action")],
+        [s("います。", "action")],
+      ],
+    },
     examples: [
       example(
         [
@@ -2965,7 +3049,14 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "10:5": {
-    formulaSegments: [s(" KB1 や KB2 など が", "subject"), s(" あります／います。", "action")],
+    formulaChoice: {
+      prefix: [s("KB1 や KB2 など が", "subject")],
+      shared: [],
+      alternatives: [
+        [s("あります。", "action")],
+        [s("います。", "action")],
+      ],
+    },
     examples: [
       example(
         [
