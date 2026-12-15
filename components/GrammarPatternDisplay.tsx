@@ -371,9 +371,8 @@ function formulaAbbreviations(segments?: Array<GrammarColorSegment | string>): s
   const out: string[] = [];
   if (has("KB")) out.push("KB = kata benda");
   if (/\bKB[1-9]\b/.test(text)) out.push("KB1, KB2, dst. = kata benda pertama, kedua, dan seterusnya");
-  if (has("KK") || has("KKp")) out.push("KK = kata kerja");
+  if (has("KK")) out.push("KK = kata kerja");
   if (/\bKK[1-3]\b/.test(text)) out.push("KK1, KK2, KK3 = kelompok kata kerja I, II, dan III");
-  if (has("KKp")) out.push("KKp = pangkal kata kerja (bentuk ます tanpa ます)");
   if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
   if (has("KS")) out.push("KS = kata sifat");
   if (/KS-/.test(text)) out.push("KS-い = kata sifat berakhiran い; KS-な = kata sifat yang memakai な sebelum kata benda");
@@ -524,9 +523,11 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
 
   const desuka = trimmed.match(DESUKA);
   if (desuka) {
+    const copula = desuka[2].slice(0, -1);
     return [
       ...(desuka[1] ? [{ ...segment, text: desuka[1] }] : []),
-      { text: desuka[2], role: "qmark" as const },
+      { text: copula, role: "polite" as const, split: true },
+      { text: "か", role: "qmark" as const, split: true },
       ...(desuka[3] ? [{ text: desuka[3] }] : []),
     ];
   }
@@ -591,16 +592,24 @@ function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegme
   if (!match || match.index === undefined) return [segment];
 
   const prefixText = text.slice(0, match.index);
-  const ending = match[0];
-  const role: GrammarRole = /か/.test(match[1]) ? "qmark" : "polite";
+  const hasQuestionParticle = /か/u.test(match[1]);
+  const copula = hasQuestionParticle ? match[1].slice(0, -1) : match[1];
+  const punctuation = match[2] ?? "";
+
+  const endingSegments: GrammarColorSegment[] = hasQuestionParticle
+    ? [
+        { text: copula, role: "polite", whole: true, split: true, ...(segment.note ? { note: segment.note } : {}) },
+        { text: "か" + punctuation, role: "qmark", whole: true, split: true },
+      ]
+    : [{ text: copula + punctuation, role: "polite", whole: true, split: true, ...(segment.note ? { note: segment.note } : {}) }];
 
   if (!prefixText) {
-    return [{ ...segment, text: ending, role, whole: true }];
+    return endingSegments.map((ending) => ({ ...segment, ...ending }));
   }
 
   return [
     { ...segment, text: prefixText, whole: true },
-    { text: ending, role, whole: true, split: true, ...(segment.note ? { note: segment.note } : {}) },
+    ...endingSegments,
   ];
 }
 
@@ -608,11 +617,56 @@ function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegme
 const AMARI_NEGATIVE_PREDICATE =
   /(?:ませんでした|じゃありませんでした|ではありませんでした|じゃありません|ではありません|じゃなかった|ではなかった|じゃない|ではない|なかった|くなかった|くない|なさそう|ません|ない|なくて|なく|ず|ぬ)/u;
 
+const ATTACHED_PARTICLE_SUFFIXES = [
+  "から", "まで", "より", "だけ", "しか",
+  "は", "が", "を", "に", "へ", "で", "と", "も", "の", "や",
+] as const;
+
+const NOT_TRAILING_PARTICLE_WORDS = new Set([
+  "この", "その", "あの", "どの", "とても", "いつも", "もの", "こと",
+  "なに", "何", "あと", "なんと", "ずっと", "ちょっと", "もっと",
+  "きっと", "ちゃんと", "いや",
+]);
+
+/** Pisahkan partikel yang menempel di akhir blok agar romaji kata dan partikel tidak menyatu. */
+function splitAttachedParticle(
+  segment: GrammarColorSegment,
+  depth = 0,
+): GrammarColorSegment[] {
+  if (depth >= 3) return [segment];
+
+  const match = segment.text.match(/^([\s\S]*?)(から|まで|より|だけ|しか|は|が|を|に|へ|で|と|も|の|や)([。．、，,.!?！？]*)$/u);
+  if (!match) return [segment];
+
+  const [, prefix, particle, punctuation] = match;
+  const cleanWhole = segment.text.replace(/[。．、，,.!?！？]+$/u, "").trim();
+  const cleanPrefix = prefix.trim();
+
+  if (
+    !cleanPrefix ||
+    NOT_TRAILING_PARTICLE_WORDS.has(cleanWhole) ||
+    /^(?:で|に|と|の|へ|は|が|を|も|や)$/u.test(cleanPrefix)
+  ) {
+    return [segment];
+  }
+
+  const particleSegment: GrammarColorSegment = {
+    ...segment,
+    text: particle + punctuation,
+    split: true,
+  };
+  return [
+    ...splitAttachedParticle({ ...segment, text: prefix }, depth + 1),
+    particleSegment,
+  ];
+}
+
 /** Gabungkan segmen sejenis tanpa menempelkan penutup sopan ke kata sebelumnya. */
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
-  const normalized = segments.flatMap((segment) =>
-    segment.whole ? splitWholeCopulaEnding(segment) : splitQuestionMark(segment),
-  );
+  const normalized = segments.flatMap((segment) => {
+    const endings = segment.whole ? splitWholeCopulaEnding(segment) : splitQuestionMark(segment);
+    return endings.flatMap((ending) => splitAttachedParticle(ending));
+  });
   const out: GrammarColorSegment[] = [];
 
   for (let i = 0; i < normalized.length; i += 1) {
@@ -710,13 +764,6 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
       continue;
     }
 
-    // です + か (dua segmen) → satu blok ですか bertanda tanya.
-    if (last?.role === "polite" && segment.role === "qmark" && /^か[。．.]*$/u.test(segment.text.trim())) {
-      last.role = "qmark";
-      delete last.pairId;
-      last.text = last.text.trim().replace(/[。．.]*$/u, "") + segment.text.trim();
-      continue;
-    }
     const sameRole = last && segment.role && last.role === segment.role && !segment.split && !last.pairId && !segment.pairId;
     const politeTail = last?.role && POLITE_TAIL.test(segment.text.trim()) && !segment.pairId;
     if (sameRole || politeTail) {
@@ -1162,19 +1209,13 @@ function RoleTooltip({
 /* ------------------------------------------------------------------ */
 /*  Baris berwarna                                                      */
 /* ------------------------------------------------------------------ */
-/** Pisahkan operator + dari segmen berwarna khusus pada rumus. */
+/** Hilangkan tanda + dari rumus dan ganti KKp dengan istilah yang langsung dipahami pemula. */
 function splitFormulaPlusSeparators(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   return segments.flatMap((segment) => {
-    if (!segment.text.includes("+")) return [segment];
-
-    return segment.text
-      .split(/(\s*\+\s*)/g)
-      .filter(Boolean)
-      .map((part) =>
-        /^\s*\+\s*$/.test(part)
-          ? { text: part }
-          : { ...segment, text: part },
-      );
+    const text = segment.text
+      .replace(/\bKKp\b/gu, "pangkal kata kerja")
+      .replace(/\s*\+\s*/gu, " ");
+    return text.trim() ? [{ ...segment, text }] : [];
   });
 }
 
@@ -1921,6 +1962,142 @@ function RoleLegend({
   );
 }
 
+function formatTransformationGroupLabel(label: string): string {
+  return label
+    .replace(/^Kelompok I\b/u, "Kelompok I (Godan)")
+    .replace(/^Kelompok II\b/u, "Kelompok II (Ichidan)")
+    .replace(/^Kelompok III\b/u, "Kelompok III (tidak beraturan)");
+}
+
+function getTransformationGroupColor(label: string, index = 0): string {
+  if (/Kelompok I\b|Godan/iu.test(label)) return "#68D4F2";
+  if (/Kelompok II\b|Ichidan/iu.test(label)) return "#83DDA8";
+  if (/Kelompok III\b/iu.test(label)) return "#C3A6FF";
+  if (/Pengecualian|Khusus/iu.test(label)) return "#F5B477";
+  if (/KS-い/u.test(label)) return "#F3A5BB";
+  if (/KS-な/u.test(label)) return "#C5A8FA";
+  if (/kata benda/iu.test(label)) return "#E8CC78";
+  const fallback = ["#A8C5F0", "#91D5C7", "#D2B1E8", "#E6B79C"];
+  return fallback[index % fallback.length];
+}
+
+function TransformationExampleLine({
+  value,
+  color,
+}: {
+  value: string;
+  color: string;
+}) {
+  const steps = value.split(/\s*→\s*/u).map((step) => step.trim()).filter(Boolean);
+
+  if (steps.length < 2) {
+    return (
+      <div className="rounded-lg bg-black/[0.16] px-3 py-2.5 text-center">
+        <GrammarInlineText value={value} className="block text-sm font-semibold leading-7 md:text-base" />
+      </div>
+    );
+  }
+
+  return (
+    <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 rounded-lg bg-black/[0.16] px-3 py-3 md:gap-x-5 md:px-4">
+      {steps.map((step, index) => (
+        <span key={index} className="contents">
+          {index > 0 && (
+            <span aria-hidden="true" className="shrink-0 text-sm font-semibold text-[#8D98A7] md:text-base">
+              →
+            </span>
+          )}
+          <span className="min-w-[72px] flex-1 text-center" style={{ color }}>
+            <GrammarInlineText value={step} className="block text-sm font-semibold leading-8 md:text-base" />
+          </span>
+        </span>
+      ))}
+    </div>
+  );
+}
+
+function TransformationTableRow({
+  row,
+  columns,
+  rowIndex,
+}: {
+  row: string[];
+  columns: string[];
+  rowIndex: number;
+}) {
+  const label = row[0] ?? "";
+  const matrixByVerbGroup =
+    /^bentuk$/iu.test((columns[0] ?? "").trim()) &&
+    columns.slice(1).some((column) => /kelompok/iu.test(column));
+
+  if (matrixByVerbGroup) {
+    return (
+      <section className="space-y-3 rounded-xl border border-white/[0.08] bg-white/[0.018] p-3 md:p-4">
+        <h6 className="text-sm font-bold leading-6 text-[#E5E1D8]">{label}</h6>
+        <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
+          {columns.slice(1).map((column, index) => {
+            const color = getTransformationGroupColor(column, index);
+            const value = row[index + 1] ?? "";
+            return (
+              <div
+                key={column}
+                className="min-w-0 space-y-2 rounded-lg border p-2.5"
+                style={{ borderColor: color + "55", backgroundColor: color + "0A" }}
+              >
+                <p className="text-xs font-bold leading-5" style={{ color }}>
+                  {formatTransformationGroupLabel(column)}
+                </p>
+                <div className="space-y-2">
+                  {value.split(/\r?\n/u).map((line, lineIndex) => (
+                    <TransformationExampleLine key={lineIndex} value={line} color={color} />
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+    );
+  }
+
+  const color = getTransformationGroupColor(label, rowIndex);
+  const instructions = row.slice(1, -1).map((value, index) => ({
+    value,
+    label: columns[index + 1] ?? "Cara mengubah",
+  }));
+  const examples = (row[row.length - 1] ?? "").split(/\r?\n/u).map((line) => line.trim()).filter(Boolean);
+
+  return (
+    <section
+      className="space-y-3 rounded-xl border p-3 md:p-4"
+      style={{ borderColor: color + "55", backgroundColor: color + "0A" }}
+    >
+      <h6 className="text-sm font-bold leading-6 md:text-base" style={{ color }}>
+        {formatTransformationGroupLabel(label)}
+      </h6>
+
+      {instructions.filter((item) => item.value.trim()).map((item, index) => (
+        <p key={index} className="text-xs leading-6 text-[#C7CED8] md:text-sm">
+          <span className="font-semibold text-[#E5E1D8]">{item.label}: </span>
+          <GrammarInlineText value={item.value} className="inline text-xs leading-6 md:text-sm" />
+        </p>
+      ))}
+
+      {examples.length > 0 && (
+        <div className="space-y-2.5">
+          {examples.map((example, index) => (
+            <TransformationExampleLine key={index} value={example} color={color} />
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
+function isTransformationFormulaTable(table: GrammarFormulaTable): boolean {
+  return table.rows.some((row) => row.some((cell) => /→/u.test(cell)));
+}
+
 export default function GrammarPatternDisplay({
   title,
   intro,
@@ -2184,39 +2361,52 @@ export default function GrammarPatternDisplay({
                         />
                       )}
                     </div>
-                    <div className="overflow-x-auto">
-                      <table className="w-full min-w-[520px] border-collapse text-left">
-                        <thead>
-                          <tr className="bg-white/[0.035]">
-                            {table.columns.map((column, columnIndex) => (
-                              <th
-                                key={columnIndex}
-                                className="border-b border-white/[0.08] px-3 py-2.5 text-[10px] font-bold leading-5 text-[#AEB8C5] md:px-4 md:text-xs"
-                              >
-                                {column}
-                              </th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {table.rows.map((row, rowIndex) => (
-                            <tr key={rowIndex} className="border-b border-white/[0.06] last:border-0">
-                              {table.columns.map((_, cellIndex) => (
-                                <td
-                                  key={cellIndex}
-                                  className="px-3 py-2.5 align-top text-xs leading-6 text-[#E5E1D8] md:px-4 md:py-3 md:text-sm"
+                    {isTransformationFormulaTable(table) ? (
+                      <div className="space-y-3 p-3 md:p-4">
+                        {table.rows.map((row, rowIndex) => (
+                          <TransformationTableRow
+                            key={rowIndex}
+                            row={row}
+                            columns={table.columns}
+                            rowIndex={rowIndex}
+                          />
+                        ))}
+                      </div>
+                    ) : (
+                      <div className="overflow-x-auto">
+                        <table className="w-full min-w-[520px] border-collapse text-left">
+                          <thead>
+                            <tr className="bg-white/[0.035]">
+                              {table.columns.map((column, columnIndex) => (
+                                <th
+                                  key={columnIndex}
+                                  className="border-b border-white/[0.08] px-3 py-2.5 text-[10px] font-bold leading-5 text-[#AEB8C5] md:px-4 md:text-xs"
                                 >
-                                  <GrammarInlineText
-                                    value={row[cellIndex] ?? "—"}
-                                    className="whitespace-pre-line text-xs leading-6 text-[#E5E1D8] md:text-sm"
-                                  />
-                                </td>
+                                  {column}
+                                </th>
                               ))}
                             </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
+                          </thead>
+                          <tbody>
+                            {table.rows.map((row, rowIndex) => (
+                              <tr key={rowIndex} className="border-b border-white/[0.06] last:border-0">
+                                {table.columns.map((_, cellIndex) => (
+                                  <td
+                                    key={cellIndex}
+                                    className="px-3 py-2.5 align-top text-xs leading-6 text-[#E5E1D8] md:px-4 md:py-3 md:text-sm"
+                                  >
+                                    <GrammarInlineText
+                                      value={row[cellIndex] ?? "—"}
+                                      className="whitespace-pre-line text-xs leading-6 text-[#E5E1D8] md:text-sm"
+                                    />
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    )}
                     {table.note && (
                       <div className="border-t border-white/[0.08] px-3 py-3 md:px-4">
                         <GrammarInlineText
