@@ -3160,8 +3160,8 @@
     "id": "complement:Katanya|topic: Suzuki|predicate: sehat."
   },
   "47:0:4": {
-    "jp": "topic:新しい先生は|predicate:日本人だそうです。",
-    "id": "complement:Katanya|topic: guru baru itu|predicate: orang Jepang."
+    "jp": "modifier:新しい|topic:先生は|predicate:日本人だそうです。",
+    "id": "complement: Katanya|topic: guru|modifier: baru|complement: itu|predicate: orang Jepang."
   },
   "47:0:5": {
     "jp": "time:昨日、|subject:事故が|action:あったそうです。",
@@ -3184,8 +3184,8 @@
     "id": "predicate:Katanya|topic: orang itu|predicate: bukan guru."
   },
   "47:1:0": {
-    "jp": "location:隣の部屋に|subject:だれか|action:いるようです。",
-    "id": "complement:Sepertinya|action: ada|subject: seseorang|location: di kamar sebelah."
+    "jp": "relation:隣の|location:部屋に|subject:だれか|action:いる|predicate:ようです。",
+    "id": "predicate: Sepertinya|action: ada|subject: seseorang|location: di kamar|relation: sebelah."
   },
   "47:1:1": {
     "jp": "-:外は|predicate:静かなようです。",
@@ -3196,8 +3196,8 @@
     "id": "complement:Sepertinya|topic: Tanaka|action: terkena flu."
   },
   "47:1:3": {
-    "jp": "topic:この道は|predicate:安全ではないようです。",
-    "id": "topic:Jalan ini|predicate: tampaknya tidak aman."
+    "jp": "modifier:この|topic:道は|predicate:安全ではないようです。",
+    "id": "topic: Jalan|modifier: ini|predicate: tampaknya tidak aman."
   },
   "47:1:4": {
     "jp": "subject:電気が|action:消えています|reason:から、|topic:店は|predicate:休みのようです。",
@@ -3208,16 +3208,16 @@
     "id": "subject:Tidak ada yang|action: menjawab.|complement: Sepertinya|subject: semua orang|action: sedang keluar."
   },
   "47:1:6": {
-    "jp": "topic:この石は|predicate:宝石のようです。",
-    "id": "topic:Batu ini|predicate: tampaknya seperti batu permata."
+    "jp": "modifier:この|topic:石は|predicate:宝石のようです。",
+    "id": "topic: Batu|modifier: ini|predicate: tampaknya seperti batu permata."
   },
   "47:1:7": {
-    "jp": "topic:この料理は|predicate:辛いようです。",
-    "id": "topic:Masakan ini|predicate: tampaknya pedas."
+    "jp": "modifier:この|topic:料理は|predicate:辛いようです。",
+    "id": "topic: Masakan|modifier: ini|predicate: tampaknya pedas."
   },
   "47:2:0": {
-    "jp": "location:隣の部屋から|-:大きな音が|action:します。",
-    "id": "action:Terdengar|complement: suara keras|location: dari kamar sebelah."
+    "jp": "relation:隣の|location:部屋から|modifier:大きな|subject:音が|action:します。",
+    "id": "action: Terdengar|subject: suara|modifier: keras|location: dari kamar|relation: sebelah."
   },
   "47:2:1": {
     "jp": "topic:この花は|-:いい匂いが|action:します。",
@@ -3232,24 +3232,24 @@
     "id": "action:Terdengar|complement: suara seseorang."
   },
   "47:2:4": {
-    "jp": "location:この部屋に|-:変な匂いが|action:します。",
-    "id": "action:Ada|complement: bau aneh|location: di ruangan ini."
+    "jp": "location:この部屋に|modifier:変な|subject:匂いが|action:します。",
+    "id": "action: Ada|subject: bau|modifier: aneh|location: di ruangan ini."
   },
   "47:2:5": {
     "jp": "topic:この計画は|-:危険な感じが|action:します。",
     "id": "topic:Rencana ini|action: terasa|complement: berbahaya."
   },
   "47:2:6": {
-    "jp": "location:海の近くで|-:潮のにおいが|action:します。",
-    "id": "action:Tercium|complement: bau air laut|location: di dekat pantai."
+    "jp": "location:海の近くで|modifier:潮の|subject:においが|action:します。",
+    "id": "action: Tercium|subject: bau|modifier: air laut|location: di dekat pantai."
   },
   "47:3:0": {
     "jp": "topic:田中さんは|time:来月|action:結婚するらしいです。",
     "id": "complement:Katanya|topic: Tanaka|action: akan menikah|time: bulan depan."
   },
   "47:3:1": {
-    "jp": "topic:あの店は|-:料理が|predicate:おいしいらしいです。",
-    "id": "complement:Katanya|topic: masakan toko itu|predicate: enak."
+    "jp": "modifier:あの|topic:店は|subject:料理が|predicate:おいしいらしいです。",
+    "id": "complement: Katanya|topic: masakan|modifier: toko itu|predicate: enak."
   },
   "47:3:2": {
     "jp": "topic:彼は|modifier:子どもらしい|object:考え方を|action:します。",
@@ -3265,39 +3265,39 @@
   },
   "47:3:5": {
     "jp": "topic:あの店は|time:今日|predicate:休みらしいです。",
-    "id": "complement:Katanya|topic: toko itu|predicate: tutup|time: hari ini."
+    "id": "complement: Katanya|topic: toko itu|predicate: tutup|time: hari ini."
   },
   "47:3:6": {
     "jp": "topic:田中さんは|time:まだ|predicate:学生らしいです。",
     "id": "complement:Sepertinya|topic: Tanaka|time: masih|predicate: seorang pelajar."
   },
   "47:4:0": {
-    "jp": "topic:この雲は|predicate:羊みたいです。",
-    "id": "topic:Awan ini|predicate: seperti domba."
+    "jp": "modifier:この|topic:雲は|predicate:羊みたいです。",
+    "id": "topic: Awan|modifier: ini|predicate: seperti domba."
   },
   "47:4:1": {
     "jp": "-:雨が|action:降っているみたいです。",
     "id": "complement:Sepertinya|action: sedang hujan."
   },
   "47:4:2": {
-    "jp": "topic:あの人は|predicate:先生みたいです。",
-    "id": "topic:Orang itu|predicate: sepertinya guru."
+    "jp": "modifier:あの|topic:人は|predicate:先生みたいです。",
+    "id": "topic: Orang|modifier: itu|predicate: sepertinya guru."
   },
   "47:4:3": {
     "jp": "modifier:子どもみたいに|action:笑わないでください。",
     "id": "action:Tolong jangan tertawa|modifier: seperti anak kecil."
   },
   "47:4:4": {
-    "jp": "topic:この店は|predicate:静かみたいです。",
-    "id": "topic:Toko ini|predicate: sepertinya tenang."
+    "jp": "modifier:この|topic:店は|predicate:静かみたいです。",
+    "id": "topic: Toko|modifier: ini|predicate: sepertinya tenang."
   },
   "47:4:5": {
-    "jp": "topic:この料理は|predicate:おいしいみたいです。",
-    "id": "topic:Masakan ini|predicate: sepertinya enak."
+    "jp": "modifier:この|topic:料理は|predicate:おいしいみたいです。",
+    "id": "topic: Masakan|modifier: ini|predicate: sepertinya enak."
   },
   "47:4:6": {
-    "jp": "topic:あの雲は|predicate:わたあめみたいです。",
-    "id": "topic:Awan itu|predicate: seperti gulali kapas."
+    "jp": "modifier:あの|topic:雲は|predicate:わたあめみたいです。",
+    "id": "topic: Awan|modifier: itu|predicate: seperti gulali kapas."
   },
   "48:0:0": {
     "jp": "topic:先生は|relation:学生に|object:本を|action:読ませました。",
