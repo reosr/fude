@@ -5773,16 +5773,16 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     formulaRows: [
       formulaRow("Rumus inti", [
         s("V bentuk て", "action"),
-        s(" + 来ます", "destination"),
+        s(" + 来ます", "action"),
       ]),
       formulaRow("Dengan tempat", [
         s("tempat + へ／で", "location"),
         s(" + V bentuk て", "action"),
-        s(" + 来ます", "destination"),
+        s(" + 来ます", "action"),
       ]),
       formulaRow("Lampau", [
         s("V bentuk て", "action"),
-        s(" + 来ました", "destination"),
+        s(" + 来ました", "action"),
       ]),
     ],
   },
