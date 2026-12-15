@@ -259,6 +259,24 @@ type ProcessedRomajiRubySpan = RomajiRubySpan & { atomic: boolean };
 // UniDic/Intl.Segmenter can split some established Fude vocabulary across
 // adjacent word segments even though the full reading is one lexical unit.
 const ROMAJI_FORCED_COMPOUND_SURFACES = [
+  // 来るは不規則動詞。漢字の語幹と送り仮名を一つの活用語として扱う。
+  "来させられる",
+  "来ませんでした",
+  "来なかった",
+  "来なければ",
+  "来られます",
+  "来られる",
+  "来させる",
+  "来ません",
+  "来ました",
+  "来ます",
+  "来ない",
+  "来よう",
+  "来れば",
+  "来て",
+  "来た",
+  "来い",
+  "来る",
   "何階",
   "何曜日",
   "今日中",
