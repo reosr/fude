@@ -423,7 +423,29 @@ function splitEveryQuestionMark(segment: GrammarColorSegment): GrammarColorSegme
   );
 }
 
+function splitCopulaConjunctionGa(segment: GrammarColorSegment): GrammarColorSegment[] | null {
+  const match = segment.text.match(/^(.*?)(でした|です)(が)([、，,]?)([。．.]?)$/u);
+  if (!match) return null;
+
+  const [, prefix, copula, particle, comma, ending] = match;
+  const parts: GrammarColorSegment[] = [];
+  if (prefix) {
+    parts.push({
+      ...segment,
+      text: prefix,
+      role: segment.role === "relation" ? "predicate" : segment.role,
+    });
+  }
+  parts.push({ text: copula, role: "polite", split: true });
+  parts.push({ text: particle + comma, role: "relation", split: true });
+  if (ending) parts.push({ text: ending });
+  return parts;
+}
+
 function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] {
+  const conjunction = splitCopulaConjunctionGa(segment);
+  if (conjunction) return conjunction;
+
   const marked = splitEveryQuestionMark(segment);
   if (marked) {
     return marked.flatMap((part) =>
@@ -490,11 +512,21 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
 }
 /** Pisahkan tanda tanya, です／でした, dan ですか dari kata sebelumnya. */
 function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegment[] {
+  const conjunction = splitCopulaConjunctionGa(segment);
+  if (conjunction) return conjunction;
+
+  const marked = splitEveryQuestionMark(segment);
+  if (marked) {
+    return marked.flatMap((part) =>
+      part.role === "qmark" ? [part] : splitWholeCopulaEnding(part),
+    );
+  }
+
   const text = segment.text;
 
   // Pecah tanda tanya terjemahan supaya menjadi pasangan ですか／か Jepang.
   const mark = text.match(/^(.*\S)\s*([?？])\s*$/u);
-  if (mark && !/[぀-ヿ㐀-鿿]/u.test(text)) {
+  if (mark) {
     const prefix = { ...segment, text: mark[1], whole: true };
     return [
       ...splitQuestionMark(prefix),
