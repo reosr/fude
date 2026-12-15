@@ -254,51 +254,129 @@ export default function Kosakata() {
     }
   }, [speed]);
 
+  const vocabPlaybackIdRef = useRef(0);
+  const [vocabAudioError, setVocabAudioError] = useState(false);
+
   const stopVocab = () => {
-  audioRef.current?.pause();
-  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-  setIsPlayingVocab(false);
-};
+    vocabPlaybackIdRef.current += 1;
+    audioRef.current?.pause();
+    if (audioRef.current) {
+      audioRef.current.currentTime = 0;
+      audioRef.current = null;
+    }
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    setIsPlayingVocab(false);
+  };
 
-const playVocab = (kana: string, audioUrl?: string) => {
-  // Klik lagi saat sedang memutar = berhenti.
-  if (isPlayingVocab) {
+  // Item Irodori tanpa audioUrl dicari dari indeks rekaman kosakata Irodori
+  // berdasarkan bacaan kanji+kana yang unik, bukan menebak file /audio/vocab.
+  const resolveIrodoriAudioUrl = async (kanji: string, kana: string): Promise<string | undefined> => {
+    try {
+      const mod = await import("@/data/irodori-vocab-audio-index.json");
+      const index = mod.default as Record<string, Record<string, string>>;
+      const exactKey = JSON.stringify([kanji, kana]);
+      const exactUrls = [...new Set(
+        Object.values(index).map((entries) => entries[exactKey]).filter(Boolean),
+      )];
+      if (exactUrls.length === 1) return exactUrls[0];
+      const kanaUrls = [...new Set(
+        Object.values(index).flatMap((entries) =>
+          Object.entries(entries)
+            .filter(([key]) => {
+              try {
+                const [, entryKana] = JSON.parse(key) as [string, string];
+                return entryKana === kana;
+              } catch {
+                return false;
+              }
+            })
+            .map(([, url]) => url),
+        ),
+      )];
+      return kanaUrls.length === 1 ? kanaUrls[0] : undefined;
+    } catch {
+      return undefined;
+    }
+  };
+
+  const playVocab = async (kana: string, audioUrl?: string, kanji?: string) => {
+    // Klik lagi saat sedang memutar = berhenti.
+    if (isPlayingVocab) {
+      stopVocab();
+      return;
+    }
+
     stopVocab();
-    return;
-  }
+    const playbackId = vocabPlaybackIdRef.current + 1;
+    vocabPlaybackIdRef.current = playbackId;
+    setVocabAudioError(false);
+    const isCurrent = () => vocabPlaybackIdRef.current === playbackId;
 
-  if (audioRef.current) {
-    audioRef.current.pause();
-    audioRef.current.currentTime = 0;
-  }
-  const audio = new Audio(audioUrl || `/audio/vocab/${encodeURIComponent(kana)}.mp3`);
-  audio.playbackRate = speed;
-  audio.preservesPitch = true;
-  audioRef.current = audio;
+    let src = audioUrl;
+    if (!src && sourceFilter === "irodori" && kanji) {
+      src = await resolveIrodoriAudioUrl(kanji, kana);
+      if (!isCurrent()) return;
+    }
+    if (!src) src = `/audio/vocab/${encodeURIComponent(kana)}.mp3`;
 
-  let usedSpeechFallback = false;
-  const speakFallback = () => {
-    if (usedSpeechFallback || !("speechSynthesis" in window)) return;
-    usedSpeechFallback = true;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(kana);
-    utterance.lang = "ja-JP";
-    utterance.rate = speed;
-    utterance.onstart = () => setIsPlayingVocab(true);
-    utterance.onend = () => setIsPlayingVocab(false);
-    utterance.onerror = (event) => {
-      if (event.error !== "canceled" && event.error !== "interrupted") {
-        setIsPlayingVocab(false);
+    const finishPlayback = () => {
+      if (!isCurrent()) return;
+      audioRef.current = null;
+      setIsPlayingVocab(false);
+    };
+
+    let usedSpeechFallback = false;
+    const speakFallback = () => {
+      if (usedSpeechFallback || !isCurrent()) return;
+      usedSpeechFallback = true;
+      if (!kana || typeof window === "undefined" || !("speechSynthesis" in window)) {
+        setVocabAudioError(true);
+        finishPlayback();
+        return;
+      }
+
+      // Jangan cancel() tepat sebelum speak(): di Chrome utterance bisa hilang
+      // tanpa error/end. stopVocab() di awal klik sudah membatalkan yang lama.
+      let spoken = false;
+      const doSpeak = () => {
+        if (spoken || !isCurrent()) return;
+        spoken = true;
+        const voices = window.speechSynthesis.getVoices();
+        const utterance = new SpeechSynthesisUtterance(kana);
+        utterance.lang = "ja-JP";
+        const japaneseVoice = voices.find((voice) => voice.lang?.toLowerCase().startsWith("ja"));
+        if (japaneseVoice) utterance.voice = japaneseVoice;
+        utterance.rate = speed;
+        utterance.onstart = () => { if (isCurrent()) setIsPlayingVocab(true); };
+        utterance.onend = finishPlayback;
+        utterance.onerror = (event) => {
+          if (event.error !== "canceled" && event.error !== "interrupted") {
+            setVocabAudioError(true);
+          }
+          finishPlayback();
+        };
+        window.speechSynthesis.speak(utterance);
+      };
+
+      if (window.speechSynthesis.getVoices().length === 0 && "onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.addEventListener("voiceschanged", doSpeak, { once: true });
+        window.setTimeout(doSpeak, 600);
+      } else {
+        doSpeak();
       }
     };
-    window.speechSynthesis.speak(utterance);
-    };
 
-    audio.addEventListener("playing", () => setIsPlayingVocab(true));
-    audio.addEventListener("ended", () => setIsPlayingVocab(false));
+    const audio = new Audio(src);
+    audio.playbackRate = speed;
+    audio.preservesPitch = true;
+    audioRef.current = audio;
+    audio.addEventListener("playing", () => { if (isCurrent()) setIsPlayingVocab(true); });
+    audio.addEventListener("ended", finishPlayback, { once: true });
     audio.addEventListener("error", speakFallback, { once: true });
     audio.play().catch(() => {
-      if (audio.error) speakFallback();
+      // Penolakan play() (mis. NotAllowedError) tidak selalu mengisi audio.error;
+      // tetap jatuh ke TTS supaya tidak diam tanpa pesan.
+      speakFallback();
     });
   };
 
@@ -681,9 +759,15 @@ const playVocab = (kana: string, audioUrl?: string) => {
                       selectedWord.kana,
                       sourceFilter === "irodori"
                         ? selectedWord.audioUrl
-                        : selectedWord.minnaAudioUrl
+                        : selectedWord.minnaAudioUrl,
+                      selectedWord.kanji,
                     )}
                   />
+                  {vocabAudioError && (
+                    <p role="status" className="text-center text-[11px] text-[#E7A1A1]">
+                      Audio tidak dapat diputar.
+                    </p>
+                  )}
                 </div>
               </div>
             </div>
