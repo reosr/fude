@@ -125,6 +125,46 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
     audioSrc = getUniqueAudio(matchingUrls);
   }
 
+  // Kata dari server (payload Flight) sering tiba tanpa teks yang bisa dibaca di
+  // klien, jadi wordText bisa kosong. Cari rekaman lewat bacaan yang unik:
+  // pertama romaji dari prop reading, lalu kana yang dinormalisasi ke hiragana.
+  const targetRomajiKey = kana
+    ? romajiKey(kana)
+    : /^[A-Za-zāīūēō\s-]+$/.test(readingHead)
+      ? romajiKey(readingHead)
+      : "";
+  if (!audioSrc && targetRomajiKey) {
+    audioSrc = getUniqueAudio(
+      Object.entries(lessonEntries)
+        .filter(([key]) => entryRomajiKey(key) === targetRomajiKey)
+        .map(([, url]) => url),
+    );
+  }
+  if (!audioSrc && targetRomajiKey) {
+    audioSrc = getUniqueAudio(
+      Object.values(audioIndex).flatMap((entries) =>
+        Object.entries(entries)
+          .filter(([key]) => entryRomajiKey(key) === targetRomajiKey)
+          .map(([, url]) => url),
+      ),
+    );
+  }
+  if (!audioSrc && kana) {
+    const targetKana = toHiragana(kana);
+    audioSrc = getUniqueAudio(
+      Object.entries(lessonEntries)
+        .filter(([key]) => {
+          try {
+            const [, entryKana] = JSON.parse(key) as [string, string];
+            return entryKana ? toHiragana(entryKana) === targetKana : false;
+          } catch {
+            return false;
+          }
+        })
+        .map(([, url]) => url),
+    );
+  }
+
   useEffect(() => {
     return () => {
       playbackIdRef.current += 1;
@@ -191,22 +231,40 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
         return;
       }
 
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(fallbackText);
-      utterance.lang = "ja-JP";
-      utterance.rate = speed;
-      utterance.onstart = () => {
-        if (playbackIdRef.current === playbackId) setIsPlaying(true);
+      // Jangan cancel() tepat sebelum speak(): di Chrome utterance bisa hilang
+      // tanpa error/end. stopPlayback() di awal klik sudah membatalkan yang lama.
+      const doSpeak = () => {
+        if (playbackIdRef.current !== playbackId) return;
+        const voices = window.speechSynthesis.getVoices();
+        const utterance = new SpeechSynthesisUtterance(fallbackText);
+        utterance.lang = "ja-JP";
+        const japaneseVoice = voices.find((voice) => voice.lang?.toLowerCase().startsWith("ja"));
+        if (japaneseVoice) utterance.voice = japaneseVoice;
+        utterance.rate = speed;
+        utterance.onstart = () => {
+          if (playbackIdRef.current === playbackId) setIsPlaying(true);
+        };
+        utterance.onend = finishPlayback;
+        utterance.onerror = (event) => {
+          if (event.error !== "canceled" && event.error !== "interrupted") {
+            setAudioError(true);
+          }
+          finishPlayback();
+        };
+        utteranceRef.current = utterance;
+        window.speechSynthesis.speak(utterance);
       };
-      utterance.onend = finishPlayback;
-      utterance.onerror = (event) => {
-        if (event.error !== "canceled" && event.error !== "interrupted") {
-          setAudioError(true);
-        }
-        finishPlayback();
-      };
-      utteranceRef.current = utterance;
-      window.speechSynthesis.speak(utterance);
+
+      // Voice bisa belum termuat saat klik pertama; tunggu voiceschanged (dengan
+      // batas waktu) supaya utterance tidak hilang diam-diam.
+      if (window.speechSynthesis.getVoices().length === 0 && "onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.addEventListener("voiceschanged", doSpeak, { once: true });
+        window.setTimeout(() => {
+          if (playbackIdRef.current === playbackId && !utteranceRef.current) doSpeak();
+        }, 600);
+      } else {
+        doSpeak();
+      }
     };
 
     if (!audioSrc) {
@@ -230,7 +288,7 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
         <AudioButton
           onClick={handlePlayback}
           playing={isPlaying}
-          ariaLabel={isPlaying ? "Hentikan audio" : `Dengarkan ${wordText || "kosakata Jepang"}`}
+          ariaLabel={isPlaying ? "Hentikan audio" : `Dengarkan ${wordText || kana || readingHead || "kosakata Jepang"}`}
           variant="icon"
         />
         {audioError && (
