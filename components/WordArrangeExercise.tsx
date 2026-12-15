@@ -84,7 +84,7 @@ function ArrangeOne({
   const [answer, setAnswer] = useState<number[]>([]);
   const [status, setStatus] = useState<"idle" | "wrong" | "correct">("idle");
   const [attempts, setAttempts] = useState(0);
-  const [hintUsed, setHintUsed] = useState(!hideTranslation);
+  const [hintUsed, setHintUsed] = useState(false);
   const [translationVisible, setTranslationVisible] = useState(!hideTranslation);
   const dragRef = useRef<{ from: "tray" | "answer"; id: number } | null>(null);
   const justDraggedRef = useRef(false);
