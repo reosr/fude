@@ -2527,8 +2527,8 @@
     "tips": "<b>URUTAN MATERI INTI BAB 14</b><br>Materi inti menurut urutan buku: pembentukan kata kerja bentuk て, bentuk て + ください, bentuk ます + ましょうか, lalu bentuk て + います untuk kegiatan yang sedang berlangsung.<br><br><b>RINGKASAN PERUBAHAN DARI Vます KE Vて</b><br>Kelompok I: pangkal berakhir い・ち・り → って; み・び・に → んで; き → いて (kecuali <ruby>行<rt>い</rt></ruby>きます→<ruby>行<rt>い</rt></ruby>って); ぎ → いで; し → して.<br>Kelompok II: hilangkan ます lalu tambahkan て (<ruby>食<rt>た</rt></ruby>べます→<ruby>食<rt>た</rt></ruby>べて).<br>Kelompok III: します→して、<ruby>来<rt>き</rt></ruby>ます→<ruby>来<rt>き</rt></ruby>て.<br><br><b>Penting:</b> Kelompok I dan II tidak selalu bisa dibedakan hanya dari bunyi pangkal ます; hafalkan golongan kata kerja dan pengecualiannya. Bab 14 memakai ています untuk tindakan yang sedang berlangsung. Penggunaan untuk keadaan hasil seperti <ruby>住<rt>す</rt></ruby>んでいます dibahas pada Bab 15.",
     "grammar": [
       {
-        "pattern": "Cara mengubah Vます menjadi bentuk て (3 golongan) — Panduan mengubah kata kerja bentuk sopan ます menjadi bentuk sambung て.",
-        "formula": "<b>Langkah awal:</b> Kenali golongan kata kerjanya, lalu hilangkan ます untuk mendapatkan pangkal bentuk ます. Setelah itu, ikuti aturan golongannya berikut ini.<br><br><b>1. Kelompok I（<ruby>五段動詞<rt>ごだんどうし</rt></ruby>／godan）</b><br>Perhatikan kana terakhir pada pangkal setelah ます dihilangkan:<br>• い・ち・り → って：<ruby>買<rt>か</rt></ruby>います → <ruby>買<rt>か</rt></ruby>い → <ruby>買<rt>か</rt></ruby>って／<ruby>待<rt>ま</rt></ruby>ちます → <ruby>待<rt>ま</rt></ruby>ち → <ruby>待<rt>ま</rt></ruby>って／<ruby>帰<rt>かえ</rt></ruby>ります → <ruby>帰<rt>かえ</rt></ruby>り → <ruby>帰<rt>かえ</rt></ruby>って。<br>• み・び・に → んで：<ruby>飲<rt>の</rt></ruby>みます → <ruby>飲<rt>の</rt></ruby>み → <ruby>飲<rt>の</rt></ruby>んで／<ruby>遊<rt>あそ</rt></ruby>びます → <ruby>遊<rt>あそ</rt></ruby>び → <ruby>遊<rt>あそ</rt></ruby>んで／<ruby>死<rt>し</rt></ruby>にます → <ruby>死<rt>し</rt></ruby>に → <ruby>死<rt>し</rt></ruby>んで。<br>• き → いて：<ruby>書<rt>か</rt></ruby>きます → <ruby>書<rt>か</rt></ruby>き → <ruby>書<rt>か</rt></ruby>いて。<br>• ぎ → いで：<ruby>泳<rt>およ</rt></ruby>ぎます → <ruby>泳<rt>およ</rt></ruby>ぎ → <ruby>泳<rt>およ</rt></ruby>いで。<br>• し → して：<ruby>話<rt>はな</rt></ruby>します → <ruby>話<rt>はな</rt></ruby>し → <ruby>話<rt>はな</rt></ruby>して。<br><b>Pengecualian penting:</b> <ruby>行<rt>い</rt></ruby>きます → <ruby>行<rt>い</rt></ruby>き → <ruby>行<rt>い</rt></ruby>って (bukan <ruby>行<rt>い</rt></ruby>いて).<br><br><b>2. Kelompok II（<ruby>一段動詞<rt>いちだんどうし</rt></ruby>／ichidan）</b><br>Hilangkan ます, lalu tambahkan て pada pangkalnya. Contoh: <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べ → <ruby>食<rt>た</rt></ruby>べて; <ruby>見<rt>み</rt></ruby>ます → <ruby>見<rt>み</rt></ruby> → <ruby>見<rt>み</rt></ruby>て。<br><br><b>3. Kelompok III（<ruby>不規則動詞<rt>ふきそくどうし</rt></ruby>／tidak beraturan）</b><br>Bentuknya khusus dan perlu dihafalkan:<br>• します → して。<br>• <ruby>来<rt>き</rt></ruby>ます（きます）→ <ruby>来<rt>き</rt></ruby>て（きて）。<br>• Kata benda + します mengikuti aturan yang sama: <ruby>勉強<rt>べんきょう</rt></ruby>します → <ruby>勉強<rt>べんきょう</rt></ruby>して。<br><br><b>Catatan mengenali golongan:</b> Kelompok II umumnya memiliki bentuk kamus berakhiran る dengan bunyi い／え sebelum る, tetapi ada pengecualian yang termasuk Kelompok I, misalnya <ruby>帰<rt>かえ</rt></ruby>ります、<ruby>入<rt>はい</rt></ruby>ります、<ruby>走<rt>はし</rt></ruby>ります、<ruby>知<rt>し</rt></ruby>ります、<ruby>切<rt>き</rt></ruby>ります、<ruby>要<rt>い</rt></ruby>ります. Karena itu, pastikan golongan kata kerja diketahui; jangan menentukannya hanya dari bunyi pangkal bentuk ます.",
+        "pattern": "Cara mengubah kata kerja bentuk ます menjadi bentuk て",
+        "formula": "Bentuk ます → pangkal kata kerja → bentuk て",
         "table": {
           "title": "TABEL PERUBAHAN KE BENTUK て",
           "headers": [
@@ -2596,99 +2596,7 @@
           "note": "Langkah: kenali golongan kata kerja, hilangkan ます, lalu ikuti aturan di tabel. Kelompok I = godan, Kelompok II = ichidan, Kelompok III = tidak beraturan (します dan きます). Hati-hati: かえります, はいります, はしります, しります, きります, dan いります termasuk Kelompok I walau berakhiran る. Jangan menentukan golongan hanya dari bunyi pangkal ます."
         },
         "meaning": "Panduan mengubah kata kerja bentuk sopan ます menjadi bentuk sambung て.",
-        "explanation": "Bentuk て bukan dibentuk dengan sekadar mengganti ます menjadi て untuk semua kata kerja. Pertama, tentukan apakah kata kerja termasuk Kelompok I, II, atau III. Pada Kelompok I, bunyi akhir pangkal bentuk ます menentukan perubahan: ada yang menjadi って, んで, いて, いで, atau して. Kelompok II lebih sederhana karena pangkalnya langsung diikuti て. Kelompok III memiliki perubahan khusus. Bentuk て ini kemudian dipakai dalam pola seperti てください, てもいいです, てはいけません, dan ています. Pelajari tabel perubahan terlebih dahulu sebelum menerapkan pola-pola tersebut.",
-        "examples": [
-          {
-            "kanji": "<ruby>買<rt>か</rt></ruby>います → <ruby>買<rt>か</rt></ruby>い → <ruby>買<rt>か</rt></ruby>って",
-            "id": "Kelompok I: pangkal berakhir dengan い berubah menjadi って."
-          },
-          {
-            "kanji": "<ruby>待<rt>ま</rt></ruby>ちます → <ruby>待<rt>ま</rt></ruby>ち → <ruby>待<rt>ま</rt></ruby>って",
-            "id": "Kelompok I: pangkal berakhir dengan ち berubah menjadi って."
-          },
-          {
-            "kanji": "<ruby>帰<rt>かえ</rt></ruby>ります → <ruby>帰<rt>かえ</rt></ruby>り → <ruby>帰<rt>かえ</rt></ruby>って",
-            "id": "Kelompok I: pangkal berakhir dengan り berubah menjadi って. 帰ります termasuk Kelompok I meskipun bentuk kamusnya berakhir dengan る."
-          },
-          {
-            "kanji": "<ruby>飲<rt>の</rt></ruby>みます → <ruby>飲<rt>の</rt></ruby>み → <ruby>飲<rt>の</rt></ruby>んで",
-            "id": "Kelompok I: pangkal berakhir dengan み berubah menjadi んで."
-          },
-          {
-            "kanji": "<ruby>遊<rt>あそ</rt></ruby>びます → <ruby>遊<rt>あそ</rt></ruby>び → <ruby>遊<rt>あそ</rt></ruby>んで",
-            "id": "Kelompok I: pangkal berakhir dengan び berubah menjadi んで."
-          },
-          {
-            "kanji": "<ruby>死<rt>し</rt></ruby>にます → <ruby>死<rt>し</rt></ruby>に → <ruby>死<rt>し</rt></ruby>んで",
-            "id": "Kelompok I: pangkal berakhir dengan に berubah menjadi んで. Ini contoh perubahan bentuk; kata kerjanya digunakan sesuai konteks."
-          },
-          {
-            "kanji": "<ruby>書<rt>か</rt></ruby>きます → <ruby>書<rt>か</rt></ruby>き → <ruby>書<rt>か</rt></ruby>いて",
-            "id": "Kelompok I: pangkal berakhir dengan き berubah menjadi いて."
-          },
-          {
-            "kanji": "<ruby>泳<rt>およ</rt></ruby>ぎます → <ruby>泳<rt>およ</rt></ruby>ぎ → <ruby>泳<rt>およ</rt></ruby>いで",
-            "id": "Kelompok I: pangkal berakhir dengan ぎ berubah menjadi いで."
-          },
-          {
-            "kanji": "<ruby>話<rt>はな</rt></ruby>します → <ruby>話<rt>はな</rt></ruby>し → <ruby>話<rt>はな</rt></ruby>して",
-            "id": "Kelompok I: pangkal berakhir dengan し berubah menjadi して."
-          },
-          {
-            "kanji": "<ruby>行<rt>い</rt></ruby>きます → <ruby>行<rt>い</rt></ruby>き → <ruby>行<rt>い</rt></ruby>って",
-            "id": "Pengecualian Kelompok I: き biasanya menjadi いて, tetapi 行きます berubah menjadi 行って."
-          },
-          {
-            "kanji": "<ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べ → <ruby>食<rt>た</rt></ruby>べて",
-            "id": "Kelompok II: hilangkan ます, lalu tambahkan て."
-          },
-          {
-            "kanji": "<ruby>見<rt>み</rt></ruby>ます → <ruby>見<rt>み</rt></ruby> → <ruby>見<rt>み</rt></ruby>て",
-            "id": "Kelompok II: hilangkan ます, lalu tambahkan て. Contoh ini menunjukkan bahwa pangkal yang berakhir dengan bunyi い juga dapat termasuk Kelompok II."
-          },
-          {
-            "kanji": "<ruby>起<rt>お</rt></ruby>きます → <ruby>起<rt>お</rt></ruby>き → <ruby>起<rt>お</rt></ruby>きて",
-            "id": "Kelompok II: hilangkan ます, lalu tambahkan て."
-          },
-          {
-            "kanji": "します → し → して",
-            "id": "Kelompok III: します berubah secara khusus menjadi して."
-          },
-          {
-            "kanji": "<ruby>勉強<rt>べんきょう</rt></ruby>します → <ruby>勉強<rt>べんきょう</rt></ruby>し → <ruby>勉強<rt>べんきょう</rt></ruby>して",
-            "id": "Kelompok III: kata benda + します juga berubah menjadi kata benda + して."
-          },
-          {
-            "kanji": "<ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>き</rt></ruby> → <ruby>来<rt>き</rt></ruby>て",
-            "id": "Kelompok III: 来ます dibaca きます dan berubah menjadi 来て, dibaca きて."
-          }
-        ],
         "displayPattern": "Membentuk kata kerja bentuk て — Kelompok I, II, dan III",
-        "teachingSections": [
-          {
-            "heading": "Mengapa perlu mempelajari bentuk て?",
-            "paragraphs": [
-              "Bentuk て adalah bentuk sambung dari kata kerja. Bentuk ini dipakai sebagai dasar untuk beberapa pola, misalnya meminta seseorang melakukan sesuatu dengan てください, menyatakan kegiatan yang sedang berlangsung dengan ています, dan menyatakan izin dengan てもいいです.",
-              "Untuk membuatnya, jangan langsung menambahkan て pada semua kata kerja. Kenali dahulu kelompok kata kerjanya, lalu ubah bagian akhir sesuai aturan kelompok tersebut."
-            ]
-          },
-          {
-            "heading": "Aturan perubahan Kelompok I",
-            "points": [
-              "Kelompok I berubah berdasarkan kana terakhir pada pangkal setelah ます dihilangkan: い・ち・り menjadi って; み・び・に menjadi んで.",
-              "Jika pangkal berakhir dengan き, ubah menjadi いて; jika berakhir dengan ぎ, ubah menjadi いで; jika berakhir dengan し, ubah menjadi して. Contoh: <ruby>書<rt>か</rt></ruby>きます → <ruby>書<rt>か</rt></ruby>いて, <ruby>泳<rt>およ</rt></ruby>ぎます → <ruby>泳<rt>およ</rt></ruby>いで, dan <ruby>話<rt>はな</rt></ruby>します → <ruby>話<rt>はな</rt></ruby>して.",
-              "Ada satu pengecualian yang sangat penting: <ruby>行<rt>い</rt></ruby>きます berubah menjadi <ruby>行<rt>い</rt></ruby>って, bukan <ruby>行<rt>い</rt></ruby>いて. Perhatikan bahwa perubahan ini khusus untuk <ruby>行<rt>い</rt></ruby>きます."
-            ]
-          },
-          {
-            "heading": "Aturan Kelompok II, Kelompok III, dan cara mengenali kelompok",
-            "paragraphs": [
-              "Kelompok II lebih sederhana: hilangkan ます, lalu tambahkan て pada pangkalnya. Contohnya, <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べて, <ruby>見<rt>み</rt></ruby>ます → <ruby>見<rt>み</rt></ruby>て, dan <ruby>起<rt>お</rt></ruby>きます → <ruby>起<rt>お</rt></ruby>きて.",
-              "Kelompok III memiliki bentuk khusus yang perlu diingat: します menjadi して dan <ruby>来<rt>き</rt></ruby>ます menjadi <ruby>来<rt>き</rt></ruby>て (きて). Kata benda yang diikuti します juga mengikuti perubahan yang sama, misalnya <ruby>勉強<rt>べんきょう</rt></ruby>します → <ruby>勉強<rt>べんきょう</rt></ruby>して.",
-              "Jangan menentukan kelompok hanya dari bunyi akhir pangkal bentuk ます. Misalnya, <ruby>見<rt>み</rt></ruby>ます termasuk Kelompok II, sedangkan <ruby>帰<rt>かえ</rt></ruby>ります termasuk Kelompok I. Kelompok II umumnya memiliki bentuk kamus berakhiran る dengan bunyi i/e sebelumnya, tetapi ada kata kerja pengecualian yang harus dihafalkan."
-            ]
-          }
-        ],
         "mistakes": [
           "Jangan mengubah semua kata kerja dengan cara menghilangkan ます lalu menambahkan て. Cara itu hanya berlaku langsung untuk Kelompok II; Kelompok I memiliki perubahan bunyi.",
           "Jangan mengubah <ruby>行<rt>い</rt></ruby>きます menjadi <ruby>行<rt>い</rt></ruby>いて. Bentuk て yang benar adalah <ruby>行<rt>い</rt></ruby>って.",
@@ -2697,61 +2605,61 @@
       },
       {
         "pattern": "Vてください — Tolong lakukan ...",
-        "formula": "Kata kerja bentuk ます → ubah dahulu menjadi bentuk て sesuai Kelompok I, II, atau III (lihat materi pertama Bab 14: Cara mengubah Vます menjadi bentuk て) + ください。",
+        "formula": "Kata kerja bentuk て + ください。",
         "meaning": "Tolong lakukan ...",
-        "explanation": "Gunakan bentuk て lalu tambahkan ください untuk meminta seseorang melakukan sesuatu atau memberi instruksi dengan sopan. Bentuk て harus dibentuk sesuai golongan kata kerja, bukan dengan sekadar mengganti ます menjadi て. Kelompok I mengalami perubahan bunyi (misalnya 書きます→書いて、飲みます→飲んで、待ちます→待って), Kelompok II memakai pangkal + て (食べます→食べて), sedangkan Kelompok III memiliki bentuk khusus (します→して、来ます→来て). Perhatikan pengecualian 行きます→行って. Setelah bentuk て terbentuk, tambahkan ください. Permintaan ini sopan untuk situasi sehari-hari, tetapi dapat terasa terlalu langsung dalam situasi yang sangat formal.",
+        "explanation": "Gunakan bentuk て lalu tambahkan ください untuk meminta seseorang melakukan sesuatu atau memberi instruksi dengan sopan. Cara mengubah kata kerja ke bentuk て mengikuti kelompok kata kerja dan dijelaskan pada materi pertama Bab 14. Bentuk てください sopan untuk situasi sehari-hari, tetapi dapat terasa cukup langsung dalam situasi yang sangat formal.",
         "examples": [
           {
             "kanji": "ここに <ruby>名前<rt>なまえ</rt></ruby>を <ruby>書<rt>か</rt></ruby>いてください。",
-            "id": "Tolong tulis nama di sini. (く→いて)"
+            "id": "Tolong tulis nama di sini."
           },
           {
             "kanji": "ちょっと <ruby>待<rt>ま</rt></ruby>ってください。",
-            "id": "Tolong tunggu sebentar. (つ→って)"
+            "id": "Tolong tunggu sebentar."
           },
           {
             "kanji": "この パンを <ruby>買<rt>か</rt></ruby>ってください。",
-            "id": "Tolong beli roti ini. (う→って)"
+            "id": "Tolong beli roti ini."
           },
           {
             "kanji": "<ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>ってください。",
-            "id": "Tolong pulang lebih awal. (る→って)"
+            "id": "Tolong pulang lebih awal."
           },
           {
             "kanji": "<ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>んでください。",
-            "id": "Tolong baca buku. (む→んで)"
+            "id": "Tolong baca buku."
           },
           {
             "kanji": "<ruby>公園<rt>こうえん</rt></ruby>で <ruby>遊<rt>あそ</rt></ruby>んでください。",
-            "id": "Tolong bermain di taman. (ぶ→んで)"
+            "id": "Tolong bermain di taman."
           },
           {
             "kanji": "ゆっくり <ruby>話<rt>はな</rt></ruby>してください。",
-            "id": "Tolong bicara pelan-pelan. (す→して)"
+            "id": "Tolong bicara pelan-pelan."
           },
           {
             "kanji": "ここまで <ruby>歩<rt>ある</rt></ruby>いてください。",
-            "id": "Tolong berjalan sampai sini. (く→いて)"
+            "id": "Tolong berjalan sampai sini."
           },
           {
             "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>で <ruby>答<rt>こた</rt></ruby>えてください。",
-            "id": "Tolong jawab dalam bahasa Jepang. (kelompok II: る→て)"
+            "id": "Tolong jawab dalam bahasa Jepang."
           },
           {
             "kanji": "ゆっくり <ruby>泳<rt>およ</rt></ruby>いでください。",
-            "id": "Tolong berenang pelan-pelan. (ぐ→いで)"
+            "id": "Tolong berenang pelan-pelan."
           },
           {
             "kanji": "ここへ <ruby>来<rt>き</rt></ruby>てください。",
-            "id": "Tolong datang ke sini. (来る→来て)"
+            "id": "Tolong datang ke sini."
           },
           {
             "kanji": "<ruby>宿題<rt>しゅくだい</rt></ruby>を してください。",
-            "id": "Tolong kerjakan PR. (する→して)"
+            "id": "Tolong kerjakan PR."
           },
           {
             "kanji": "<ruby>駅<rt>えき</rt></ruby>へ <ruby>行<rt>い</rt></ruby>ってください。",
-            "id": "Tolong pergi ke stasiun. (行く→行って, pengecualian)"
+            "id": "Tolong pergi ke stasiun."
           }
         ],
         "displayPattern": "Vてください — Meminta seseorang melakukan sesuatu",
