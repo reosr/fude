@@ -2956,44 +2956,42 @@ export default function GrammarPatternDisplay({
 
       {dialogue.length > 0 && (
         <section className="space-y-3 rounded-xl border border-white/[0.09] bg-[#1B1D22] p-4 md:p-5">
-          <h5 className="text-xs font-bold uppercase tracking-[0.12em] text-[#C8C5BC]">Percakapan singkat</h5>
+          <h5 className="text-center text-xs font-bold uppercase tracking-[0.12em] text-[#C8C5BC]">Percakapan singkat</h5>
           <div className="space-y-2.5">
             {dialogue.map((turn, index) => {
               const turnVisual = visual?.dialogue?.[index];
               const turnAnalysis = analyzeExample(turnVisual);
               const turnScope = "short-dialogue-" + (title ?? "pattern") + "-" + index;
               return (
-                <div key={index} className="w-full min-w-0 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 md:px-4">
-                  <div className="flex min-w-0 items-start gap-2">
-                    <span className="shrink-0 pt-1 text-sm font-bold text-[#A9B0BC]">
-                      - {turn.speaker}:
-                    </span>
-                    <div className="min-w-0 flex-1">
-                      {turnVisual?.japanese?.length ? (
-                        <ColorSegments
-                          segments={turnVisual.japanese}
-                          numbered
-                          scope={turnScope}
-                          lineLabel="Jepang"
-                          link={link}
-                          api={api}
-                          info={turnAnalysis.jp}
-                          glossary={glossary}
-                          align="start"
-                        />
-                      ) : (
-                        <JapaneseReading
-                          html={turn.japanese}
-                          showKana={false}
-                          showRomaji={false}
-                          allowIndexFallback
-                          rubyDisplay="over"
-                          contentClassName="text-left font-mincho text-base font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
-                        />
-                      )}
-                    </div>
+                <div key={index} className="flex w-full min-w-0 flex-col items-center rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 text-center md:px-4">
+                  <span className="mb-2 shrink-0 rounded-md bg-white/[0.06] px-2 py-0.5 text-sm font-bold text-[#A9B0BC]">
+                    - {turn.speaker}:
+                  </span>
+                  <div className="w-full min-w-0">
+                    {turnVisual?.japanese?.length ? (
+                      <ColorSegments
+                        segments={turnVisual.japanese}
+                        numbered
+                        scope={turnScope}
+                        lineLabel="Jepang"
+                        link={link}
+                        api={api}
+                        info={turnAnalysis.jp}
+                        glossary={glossary}
+                        align="center"
+                      />
+                    ) : (
+                      <JapaneseReading
+                        html={turn.japanese}
+                        showKana={false}
+                        showRomaji={false}
+                        allowIndexFallback
+                        rubyDisplay="over"
+                        contentClassName="text-center font-mincho text-base font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
+                      />
+                    )}
                   </div>
-                  <div className="ml-5 mt-2 border-l border-white/[0.08] pl-3">
+                  <div className="mt-2 w-full min-w-0">
                     {turnVisual?.translation?.length ? (
                       <ColorSegments
                         segments={turnVisual.translation}
@@ -3005,12 +3003,12 @@ export default function GrammarPatternDisplay({
                         api={api}
                         info={turnAnalysis.id}
                         glossary={glossary}
-                        align="start"
+                        align="center"
                       />
                     ) : (
                       <GrammarInlineText
                         value={turn.translation}
-                        className="block text-left text-sm leading-6 text-[#C7C1B5] md:text-base"
+                        className="block text-center text-sm leading-6 text-[#C7C1B5] md:text-base"
                       />
                     )}
                   </div>
