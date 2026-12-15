@@ -620,7 +620,8 @@ const AMARI_NEGATIVE_PREDICATE =
 const NOT_TRAILING_PARTICLE_WORDS = new Set([
   "この", "その", "あの", "どの", "とても", "いつも", "もの", "こと",
   "なに", "何", "あと", "なんと", "ずっと", "ちょっと", "もっと",
-  "きっと", "ちゃんと", "いや",
+  "きっと", "ちゃんと", "いや", "こども", "子ども", "まんが", "さすが",
+  "ひと", "ひも", "くも", "おと",
 ]);
 
 /** Pisahkan partikel yang menempel di akhir blok agar romaji kata dan partikel tidak menyatu. */
