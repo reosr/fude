@@ -422,7 +422,7 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
   // Tanda tanya dipisah dari kata sebelumnya. Kata bantu tanya yang ikut
   // memakai role qmark akan dinormalisasi menjadi Pelengkap pada rekursi ini.
   const mark = text.match(/^(.*\S)\s*([?？])\s*$/u);
-  if (mark) {
+  if (mark && !/[぀-ヿ㐀-鿿]/u.test(text)) {
     return [...splitQuestionMark({ ...segment, text: mark[1] }), { text: mark[2], role: "qmark" as const }];
   }
 
@@ -469,7 +469,7 @@ function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegme
 
   // Pecah tanda tanya terjemahan supaya menjadi pasangan ですか／か Jepang.
   const mark = text.match(/^(.*\S)\s*([?？])\s*$/u);
-  if (mark) {
+  if (mark && !/[぀-ヿ㐀-鿿]/u.test(text)) {
     const prefix = { ...segment, text: mark[1], whole: true };
     return [
       ...splitQuestionMark(prefix),
