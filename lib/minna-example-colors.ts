@@ -391,6 +391,78 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[t:Ini] [e:adalah] [p:kamar] [x:yang kecil]."
     ]
   ],
+  "9:0": [
+    [
+      "[t:私は][s:音楽が][p:好き][e:です]。",
+      "[t:Saya] [p:suka] [s:musik]."
+    ],
+    [
+      "[t:弟は][s:野菜が][p:嫌い][e:です]。",
+      "[t:Adik laki-laki] [c:saya] [p:tidak suka] [s:sayuran]."
+    ],
+    [
+      "[t:魚は][p:あまり好きじゃありません]。",
+      "[c:Saya] [p:tidak terlalu suka] [t:ikan]."
+    ],
+    [
+      "[t:私は][s:コーヒーが][p:好き][e:です]。",
+      "[t:Saya] [p:suka] [s:kopi]."
+    ]
+  ],
+  "9:1": [
+    [
+      "[t:ミラーさんは][s:日本語が][p:上手][e:です]。",
+      "[t:Miller] [p:mahir] [s:bahasa Jepang]."
+    ],
+    [
+      "[t:私は][s:歌が][p:下手][e:です]。",
+      "[t:Saya] [p:kurang pandai] [s:menyanyi]."
+    ],
+    [
+      "[t:田中さんは][s:料理が][p:上手][e:です]。",
+      "[t:Tanaka] [p:mahir] [s:memasak]."
+    ],
+    [
+      "[t:妹は][s:料理が][p:上手][e:です]。",
+      "[t:Adik perempuan] [c:saya] [p:pandai] [s:memasak]."
+    ]
+  ],
+  "9:3": [
+    [
+      "[t:私は][s:時間が][a:あります]。",
+      "[t:Saya] [a:punya] [s:waktu]."
+    ],
+    [
+      "[w:明日][s:会議が][a:あります]。",
+      "[w:Besok] [a:ada] [s:rapat]."
+    ],
+    [
+      "[s:兄弟が][a:います]。",
+      "[c:Saya] [a:punya] [s:saudara kandung]."
+    ],
+    [
+      "[t:私は][s:車が][a:あります]。",
+      "[t:Saya] [a:punya] [s:mobil]."
+    ]
+  ],
+  "9:4": [
+    [
+      "[s:時間が][a:ありません][y:から]、[o:テレビを][a:見ません]。",
+      "[y:Karena] [c:saya] [a:tidak punya] [s:waktu], [c:saya] [a:tidak menonton] [o:televisi]."
+    ],
+    [
+      "[q:どうして][o:日本語を][a:勉強しますか]。",
+      "[q:Mengapa] [c:kamu] [a:belajar] [o:bahasa Jepang]?"
+    ],
+    [
+      "[s:日本語が][p:好き][e:です][y:から]。",
+      "[y:Karena] [c:saya] [p:suka] [s:bahasa Jepang]."
+    ],
+    [
+      "[p:忙しい][e:です][y:から]、[w:今日は][a:行きません]。",
+      "[y:Karena] [p:sibuk], [w:hari ini] [c:saya] [a:tidak pergi]."
+    ]
+  ],
   "11:0": [
     [
       "[s:りんごが][n:三つ][a:あります]。",
@@ -4157,8 +4229,20 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "9:2": [
     [
+      "[t:私は][s:日本語が][x:少し][a:分かります]。",
+      "[t:Saya] [x:sedikit] [a:mengerti] [s:bahasa Jepang]."
+    ],
+    [
       "[x:この][s:漢字が][a:よく分かりません]。",
       "[c:Saya] [a:tidak begitu mengerti] [s:kanji] [x:ini]."
+    ],
+    [
+      "[t:弟は][s:漢字が][x:よく][a:分かります]。",
+      "[t:Adik laki-laki] [c:saya] [a:memahami] [s:kanji] [x:dengan baik]."
+    ],
+    [
+      "[s:漢字が][x:少し][a:分かります]。",
+      "[c:Saya] [x:sedikit] [a:mengerti] [s:kanji]."
     ]
   ],
   "10:0": [
