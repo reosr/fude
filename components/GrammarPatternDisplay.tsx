@@ -5,6 +5,7 @@ import { createPortal } from "react-dom";
 import type { MouseEvent as ReactMouseEvent, PointerEvent as ReactPointerEvent, ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { kanaToRomaji } from "@/lib/kana-romaji";
+import { romanizeJapaneseSource } from "@/lib/japanese-romaji";
 import { GRAMMAR_ROMAJI_WORDS } from "@/lib/grammar-romaji-data";
 import {
   addRubyFromParentheticalReadings,
@@ -773,6 +774,43 @@ function describeOrder(visual?: GrammarExampleVisual): string | null {
 /* ------------------------------------------------------------------ */
 const JP_CHAR = /[぀-ヿ㐀-鿿]/u;
 
+/** Ubah HTML ruby yang sudah diperkaya indeks bacaan menjadi sumber romanisasi berbasis batas kata. */
+function romanizeRenderedJapanese(value: string): string {
+  const html = renderGlossedSegment(value.trim());
+  const parts = html.match(/<ruby\b[\s\S]*?<\/ruby>|<[^>]+>|[^<]+/giu) ?? [html];
+  let surface = "";
+  const rubySpans: { start: number; end: number; reading: string }[] = [];
+
+  for (const part of parts) {
+    if (/^<ruby\b/iu.test(part)) {
+      const base = part.match(/^<ruby\b[^>]*>([\s\S]*?)(?=<rt\b|<\/ruby>)/iu)?.[1]
+        ?.replace(/<[^>]+>/gu, "") ?? "";
+      const reading = part.match(/<rt\b[^>]*>([\s\S]*?)<\/rt>/iu)?.[1]
+        ?.replace(/<[^>]+>/gu, "");
+      const start = surface.length;
+      surface += base;
+      if (base && reading) rubySpans.push({ start, end: surface.length, reading });
+      continue;
+    }
+    if (/^<br\b/iu.test(part)) {
+      surface += " ";
+      continue;
+    }
+    if (/^<[^>]+>$/u.test(part)) continue;
+    surface += part
+      .replace(/&nbsp;/giu, " ")
+      .replace(/&amp;/giu, "&")
+      .replace(/&lt;/giu, "<")
+      .replace(/&gt;/giu, ">");
+  }
+
+  try {
+    return romanizeJapaneseSource({ surface, rubySpans }) ?? "";
+  } catch {
+    return "";
+  }
+}
+
 /** Romaji dari satu blok. Kanji dibaca lewat furigana yang sudah ditempel; kanji tanpa bacaan dibiarkan. */
 const STEM_BEFORE_PARTICLE =
   "これ|それ|あれ|どれ|ここ|そこ|あそこ|どこ|こちら|そちら|あちら|どちら|だれ|なに|なん|わたし|あなた|あのひと|あのかた|みなさん|いま|きょう|あした|きのう|まいにち|ともだち|せんせい|がくせい|かいしゃいん|ひと|みせ|やすみ|ミラー|いっしょ";
@@ -836,6 +874,13 @@ function chunkRomajis(segments: GrammarColorSegment[] | undefined): string[] {
     const start = offset;
     offset += texts[index].length;
     if (!JP_CHAR.test(texts[index])) return "";
+
+    // Gunakan pembacaan berbasis ruby dan batas kata terlebih dahulu.
+    // Ini mencegah へ menempel sebagai "he" dan は pada 母は berubah menjadi "wa" di dalam "haha".
+    const contextual = romanizeRenderedJapanese(chunk.text);
+    if (contextual) return contextual;
+
+    // Data romaji terkurasi menjadi fallback saat teks tidak punya furigana yang cukup.
     if (words) {
       const own = words.filter(([at]) => at >= start && at < offset).map(([, romaji]) => romaji);
       if (own.length > 0) return own.join(" ").replace(/\s+([.,?])/g, "$1");
