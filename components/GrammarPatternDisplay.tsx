@@ -2724,21 +2724,6 @@ export default function GrammarPatternDisplay({
                     />
                   </div>
                 ) : null}
-                {(visual?.formulaGuide?.length ||
-                  visual?.formulaChoice ||
-                  visual?.formulaRows?.length ||
-                  visual?.formulaSegments?.length) &&
-                  formula?.trim() && (
-                    <div className="mt-4 border-t border-white/[0.09] pt-4">
-                      <p className="mb-2 text-xs font-bold text-[#B8C0CC]">
-                        Cara menyusun dan memakai pola
-                      </p>
-                      <GrammarInlineText
-                        value={formula}
-                        className="block text-sm leading-7 text-[#D1D5DB] md:text-base"
-                      />
-                    </div>
-                  )}
                 {visual?.formulaTables?.map((table, tableIndex) => (
                   table.layout === "te-form" ? (
                     <TeFormTransformationTable

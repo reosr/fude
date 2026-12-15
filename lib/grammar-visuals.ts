@@ -4602,30 +4602,57 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "20:1": {
     exampleRole: "modifier",
     formulaRows: [
-      formulaRow("Kalimat positif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KS-い。", "modifier")]),
-      formulaRow("Kalimat negatif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KS-くない。", "modifier")]),
-      formulaRow("Kalimat positif lampau", [s("KB1 は", "topic"), s(" + "), s("KS-かった。", "modifier")]),
-      formulaRow("Kalimat negatif lampau", [s("KB1 は", "topic"), s(" + "), s("KS-くなかった。", "modifier")]),
+      formulaRow("KS-い · Positif nonlampau (tetap 〜い)", [
+        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → 高い。", "predicate"),
+      ]),
+      formulaRow("KS-い · Negatif nonlampau (い → くない)", [
+        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → 高くない。", "predicate"),
+      ]),
+      formulaRow("KS-い · Positif lampau (い → かった)", [
+        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → 高かった。", "predicate"),
+      ]),
+      formulaRow("KS-い · Negatif lampau (い → くなかった)", [
+        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → 高くなかった。", "predicate"),
+      ]),
+      formulaRow("Pengecualian: いい (dasar よく-)", [
+        s("KB1 は", "topic"), s(" + "), s("いい", "modifier"), s(" → よくない／よかった／よくなかった。", "predicate"),
+      ]),
     ],
     formulaTables: [MINNA_PLAIN_I_ADJECTIVE_TABLE],
   },
   "20:2": {
     exampleRole: "modifier",
     formulaRows: [
-      formulaRow("Kalimat positif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KS-な + だ。", "predicate")]),
-      formulaRow("Kalimat negatif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KS-な + じゃない。", "predicate")]),
-      formulaRow("Kalimat positif lampau", [s("KB1 は", "topic"), s(" + "), s("KS-な + だった。", "predicate")]),
-      formulaRow("Kalimat negatif lampau", [s("KB1 は", "topic"), s(" + "), s("KS-な + じゃなかった。", "predicate")]),
+      formulaRow("KS-な · Positif nonlampau (+ だ)", [
+        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → 静かだ。", "predicate"),
+      ]),
+      formulaRow("KS-な · Negatif nonlampau (+ じゃない)", [
+        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → 静かじゃない。", "predicate"),
+      ]),
+      formulaRow("KS-な · Positif lampau (+ だった)", [
+        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → 静かだった。", "predicate"),
+      ]),
+      formulaRow("KS-な · Negatif lampau (+ じゃなかった)", [
+        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → 静かじゃなかった。", "predicate"),
+      ]),
     ],
     formulaTables: [MINNA_PLAIN_NA_ADJECTIVE_TABLE],
   },
   "20:3": {
     exampleRole: "subject",
     formulaRows: [
-      formulaRow("Kalimat positif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KB2 + だ。", "predicate")]),
-      formulaRow("Kalimat negatif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KB2 + じゃない。", "predicate")]),
-      formulaRow("Kalimat positif lampau", [s("KB1 は", "topic"), s(" + "), s("KB2 + だった。", "predicate")]),
-      formulaRow("Kalimat negatif lampau", [s("KB1 は", "topic"), s(" + "), s("KB2 + じゃなかった。", "predicate")]),
+      formulaRow("KB · Positif nonlampau (+ だ)", [
+        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → 学生だ。", "predicate"),
+      ]),
+      formulaRow("KB · Negatif nonlampau (+ じゃない)", [
+        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → 学生じゃない。", "predicate"),
+      ]),
+      formulaRow("KB · Positif lampau (+ だった)", [
+        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → 学生だった。", "predicate"),
+      ]),
+      formulaRow("KB · Negatif lampau (+ じゃなかった)", [
+        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → 学生じゃなかった。", "predicate"),
+      ]),
     ],
     formulaTables: [MINNA_PLAIN_NOUN_TABLE],
   },
