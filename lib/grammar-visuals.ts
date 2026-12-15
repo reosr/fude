@@ -3879,16 +3879,16 @@ const MINNA_TA_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk た",
   ["Kelompok / bunyi akhir bentuk kamus", "Cara mengubah", "Contoh"],
   [
-    ["Kelompok I: う・つ・る", "Ganti menjadi った", "買う → 買った\n待つ → 待った\n帰る → 帰った"],
-    ["Kelompok I: む・ぶ・ぬ", "Ganti menjadi んだ", "飲む → 飲んだ\n遊ぶ → 遊んだ\n死ぬ → 死んだ"],
-    ["Kelompok I: く", "Ganti menjadi いた", "書く → 書いた"],
-    ["Pengecualian: 行く", "Berubah menjadi 行った", "行く → 行った (bukan 行いた)"],
-    ["Kelompok I: ぐ", "Ganti menjadi いだ", "泳ぐ → 泳いだ"],
-    ["Kelompok I: す", "Ganti menjadi した", "話す → 話した"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan た", "食べる → 食べた\n見る → 見た"],
-    ["Kelompok III", "Gunakan bentuk khusus", "する → した\n来る（くる）→ 来た（きた）"],
+    ["Kelompok I: う・つ・る", "Ganti menjadi った", "買う → 買った\n待つ → 待った\n帰る → 帰った\n会う → 会った"],
+    ["Kelompok I: む・ぶ・ぬ", "Ganti menjadi んだ", "飲む → 飲んだ\n遊ぶ → 遊んだ\n死ぬ → 死んだ\n読む → 読んだ"],
+    ["Kelompok I: く", "Ganti menjadi いた", "書く → 書いた\n聞く → 聞いた\n働く → 働いた"],
+    ["Pengecualian: 行く", "Berubah menjadi 行った, bukan 行いた.", "行く → 行った"],
+    ["Kelompok I: ぐ", "Ganti menjadi いだ", "泳ぐ → 泳いだ\n急ぐ → 急いだ\n脱ぐ → 脱いだ"],
+    ["Kelompok I: す", "Ganti menjadi した", "話す → 話した\n貸す → 貸した\n消す → 消した"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan た", "食べる → 食べた\n見る → 見た\n起きる → 起きた"],
+    ["Kelompok III", "Gunakan bentuk khusus", "する → した\n来る（くる）→ 来た（きた）\n勉強する → 勉強した"],
   ],
-  "Perhatikan pasangan bentuk て dan た: akhiran って／んで／いて／いで／して pada bentuk て menjadi った／んだ／いた／いだ／した pada bentuk た.",
+  "Perhatikan pasangan bentuk て dan た: akhiran って／んで／いて／いで／して pada bentuk て menjadi った／んだ／いた／いだ／した.",
 );
 
 const MINNA_VOLITIONAL_FORM_TABLE = formulaTable(
@@ -4068,9 +4068,9 @@ const MINNA_VERB_SOU_TABLE = formulaTable(
   "Tabel membentuk ～そうです dari kata kerja",
   ["Langkah", "Cara mengubah", "Contoh"],
   [
-    ["1. Ambil bentuk ます", "Gunakan kata kerja bentuk sopan.", "降ります"],
-    ["2. Hilangkan ます", "Sisakan pangkal bentuk ます.", "降ります → 降り"],
-    ["3. Tambahkan そうです", "Pangkal + そうです menyatakan tanda-tanda bahwa tindakan akan terjadi.", "降り + そうです → 降りそうです"],
+    ["1. Ambil bentuk ます", "Pilih kata kerja yang menunjukkan kejadian yang tampak akan terjadi.", "降ります\n曇ります\n落ちます\n壊れます"],
+    ["2. Hilangkan ます", "Sisakan pangkal bentuk ます.", "降ります → 降り\n曇ります → 曇り\n落ちます → 落ち\n壊れます → 壊れ"],
+    ["3. Tambahkan そうです", "Pangkal + そうです menyatakan tanda-tanda bahwa tindakan/kejadian akan terjadi.", "雨が降りそうです。\n空が曇りそうです。\n荷物が落ちそうです。\n機械が壊れそうです。"],
   ],
   "Jangan samakan dengan bentuk そうです untuk kabar/伝聞; bentuk kabar memakai kalimat bentuk biasa + そうです.",
 );
@@ -4113,9 +4113,9 @@ const MINNA_HONORIFIC_REQUEST_TABLE = formulaTable(
   "Tabel membentuk permintaan hormat お／ご～ください",
   ["Jenis kata", "Langkah membentuk", "Contoh"],
   [
-    ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu ください.", "待ちます → 待ち → お待ちください\n読みます → 読み → お読みください"],
-    ["Kata benda verbal", "Gunakan ご + kata benda verbal + ください untuk ungkapan yang lazim.", "確認します → ご確認ください\n記入します → ご記入ください"],
-    ["Bentuk khusus", "Gunakan ungkapan hormat yang sudah tetap.", "見る → ご覧ください"],
+    ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu ください.", "待ちます → 待ち → お待ちください\n読みます → 読み → お読みください\n書きます → 書き → お書きください\n座ります → 座り → お座りください"],
+    ["Kata benda verbal", "Gunakan ご + kata benda verbal + ください untuk ungkapan yang lazim.", "確認します → ご確認ください\n記入します → ご記入ください\n説明します → ご説明ください"],
+    ["Bentuk khusus", "Gunakan ungkapan hormat yang sudah tetap.", "見る → ご覧ください\n来ます → お越しください\n座ります → お掛けください"],
   ],
   "Pola ini digunakan untuk meminta atau mempersilakan lawan bicara melakukan sesuatu. Jangan digunakan untuk tindakan diri sendiri.",
 );
