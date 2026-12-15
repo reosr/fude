@@ -260,6 +260,9 @@ function getCompleteVisualExplanations(visual?: GrammarPatternVisual) {
     mergeSegments(example.translation ?? []).forEach((segment) => {
       if (segment.role) usedRoles.add(segment.role);
     });
+    if (analyzeExample(example).id.some((item) => item.role === "complement")) {
+      usedRoles.add("complement");
+    }
   });
 
   const explanations = [...(visual.explanations ?? [])];
@@ -666,6 +669,8 @@ function lookupWords(text: string, glossary?: GrammarGlossaryEntry[]): GrammarGl
 type ChunkInfo = {
   /** Nomor blok mengikuti urutan kalimat Jepang. null = tidak punya padanan di kalimat Jepang. */
   n: number | null;
+  /** Role visual dapat berubah menjadi Pelengkap jika tidak ada padanan kata Jepang. */
+  role?: GrammarRole;
   /** Teks padanan di baris satunya (Jepang ↔ Indonesia). */
   pair?: string;
   /** Romaji dari padanan Jepang (dipakai di blok terjemahan). */
@@ -729,7 +734,10 @@ function analyzeExample(visual?: GrammarExampleVisual): {
         jpByRole.get(chunk.role)?.[nth];
     if (match === undefined) {
       hasUnmatched = true;
-      return { n: null };
+      return {
+        n: null,
+        ...(chunk.role === "question" ? { role: "complement" as const } : {}),
+      };
     }
     return {
       n: jpNumber[match],
@@ -1094,11 +1102,11 @@ function ColorSegments({
         );
       }
 
-      const role = segment.role;
-      // Penutup sopan dan penanda tanya memakai warna fungsi yang konsisten,
-      // meskipun tiap kemunculan memiliki pairId berbeda.
+      const role = chunkInfo?.role ?? segment.role;
+      // Penutup sopan, penanda tanya, dan pelengkap memakai warna fungsi khusus,
+      // bukan warna pairId kata.
       const color =
-        role === "polite" || role === "qmark"
+        role === "polite" || role === "qmark" || role === "complement"
           ? GRAMMAR_ROLE_COLORS[role]
           : segment.pairId
             ? getWordPairColor(segment.pairId)
@@ -1557,6 +1565,12 @@ export default function GrammarPatternDisplay({
     visual?.examples?.forEach((example) => {
       add(example.japanese);
       add(example.translation);
+      if (
+        analyzeExample(example).id.some((item) => item.role === "complement") &&
+        !seen.includes("complement")
+      ) {
+        seen.push("complement");
+      }
     });
     return seen;
   }, [visual]);
