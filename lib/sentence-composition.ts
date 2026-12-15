@@ -80,6 +80,17 @@ const DEMONSTRATIVE_STEMS = new Set([
   "ここ", "そこ", "あそこ", "どこ", "こちら", "そちら", "あちら", "どちら",
 ]);
 
+const PRESERVED_PREDICATES = new Set([
+  "思います", "思いました", "思っています", "思っていました",
+  "言います", "言いました", "見えます", "聞こえます", "できます", "できません",
+]);
+
+const NA_ADJECTIVE_STEMS = new Set([
+  "きれい", "嫌い", "きらい", "上手", "下手", "静か", "便利", "不便", "元気",
+  "大丈夫", "有名", "親切", "簡単", "暇", "賑やか", "にぎやか", "好き", "すき",
+  "大切", "大事", "必要", "十分", "じょうず", "へた", "しずか", "べんり", "ゆうめい",
+]);
+
 const KEEP_AS_IS = new Set([
   "です", "だ", "でした", "だった", "じゃありません", "ではありません", "ですか", "か",
   "でしょうか", "でしょう", "ます", "ました", "ません", "ませんでした", "そう", "→",
@@ -206,6 +217,12 @@ const VERB_ENDINGS: Array<[string, string]> = [
 
 function abstractVerbPhrase(core: string): string {
   if (KEEP_AS_IS.has(core)) return core;
+  if (PRESERVED_PREDICATES.has(core)) return core;
+  for (const ending of ["なくてもいいですか", "なくてもいいです", "なくてもいい", "なくていいです"]) {
+    if (core.endsWith(ending) && core.length > ending.length) {
+      return `[KK] ${ending}`;
+    }
+  }
   // Klausa kata kerja + んです／のです: 行かないんです → [KK] ないんです.
   for (const ending of ["んです", "のです"]) {
     if (core.endsWith(ending) && core.length > ending.length) {
@@ -263,14 +280,11 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
     if (isVerbLikeCore(before)) return `${abstractVerbPhrase(before)} と`;
     return "[Klausa] と";
   }
-  if (core.endsWith("に") && core.length > 1 && !isVerbLikeCore(core)) {
+  if (core.endsWith("に") && core.length > 1) {
     return adjectiveContext ? "[KS-な] に" : "[KB] に";
   }
-  if (core.endsWith("く") && core.length > 1 && !isVerbLikeCore(core)) {
+  if (core.endsWith("く") && core.length > 1) {
     return "[KS-い] く";
-  }
-  if (isVerbLikeCore(core) && !/(です|だ)$/u.test(core)) {
-    return abstractVerbPhrase(core);
   }
 
   const copulaNegatives = ["じゃありませんでした", "ではありませんでした", "じゃありません", "ではありません", "じゃなかった", "じゃないです", "じゃない", "ではない"];
@@ -296,6 +310,10 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
     if (core.endsWith(ending) && core.length > ending.length) {
       return `[KS-い] ${ending}`;
     }
+  }
+
+  if (isVerbLikeCore(core) && !/(です|だ)$/u.test(core)) {
+    return abstractVerbPhrase(core);
   }
 
   const conjectureEndings = [
@@ -334,7 +352,9 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
   if (core.endsWith("です") && core.length > 2) {
     const stem = core.slice(0, -2);
     if (isVerbLikeCore(stem)) return `${abstractVerbPhrase(stem)} です`;
-    if (adjectiveContext || /い$/u.test(stem)) return "[KS] です";
+    if (/い$/u.test(stem) && !NA_ADJECTIVE_STEMS.has(stem)) return "[KS-い] です";
+    if (NA_ADJECTIVE_STEMS.has(stem) || adjectiveContext) return "[KS-な] です";
+    if (/い$/u.test(stem)) return "[KS-い] です";
     return "[KB] です";
   }
 
@@ -361,6 +381,9 @@ function abstractModifier(core: string): string {
 function abstractRelation(core: string): string {
   if (KEEP_AS_IS.has(core)) return core;
   if (core.includes("ながら")) return "[KK] ながら";
+  for (const exact of ["場合は", "ときは", "ときに", "とき", "ために", "ように"]) {
+    if (core === exact) return exact;
+  }
   if (/^[「『"].*[」』"]$/u.test(core)) return core;
   if (/[、。！？]$/u.test(core)) return core;
 
@@ -629,6 +652,9 @@ function buildStepFormula(step: GrammarSentenceBuildStep, adjectiveContext: bool
     .replace(/\s+([。、！？!?])/gu, "$1")
     .replace(/([（「『])\s+/gu, "$1")
     .replace(/\s+([）」』])/gu, "$1")
+    .replace(/\s+んです/gu, "んです")
+    .replace(/\s+のです/gu, "のです")
+    .replace(/\s+か(?=[。？?]|$)/gu, "か")
     .replace(/\s+/gu, " ")
     .trim();
   return colorizeFormula(formula || "[KB]");
