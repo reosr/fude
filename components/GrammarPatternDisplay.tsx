@@ -1413,198 +1413,6 @@ function splitFormulaAlternativeRows(
   return rows;
 }
 
-function splitFormulaSegmentsByWord(
-  segments: GrammarColorSegment[],
-): GrammarColorSegment[] {
-  const Segmenter = (Intl as unknown as {
-    Segmenter?: new (
-      locales: string | string[],
-      options: { granularity: "word" },
-    ) => { segment: (input: string) => Iterable<{ segment: string }> };
-  }).Segmenter;
-  const segmenter = Segmenter ? new Segmenter("ja", { granularity: "word" }) : null;
-  const result: GrammarColorSegment[] = [];
-
-  const append = (text: string, original: GrammarColorSegment) => {
-    if (!text) return;
-    if (/^\s+$/u.test(text)) {
-      if (result.length) result[result.length - 1].text += text;
-      return;
-    }
-    if (/^[、。．,.;:：!?！？）】」』]+$/u.test(text) && result.length) {
-      result[result.length - 1].text += text;
-      return;
-    }
-    result.push({ ...original, text, split: Boolean(original.role) || original.split });
-  };
-
-  for (const original of segments) {
-    const parts = original.text.match(/<ruby\b[\s\S]*?<\/ruby>|<[^>]+>|[^<]+/giu) ?? [original.text];
-    for (const part of parts) {
-      if (/^<ruby\b/iu.test(part)) {
-        append(part, original);
-        continue;
-      }
-      if (/^<[^>]+>$/u.test(part)) {
-        if (result.length) result[result.length - 1].text += part;
-        else append(part, original);
-        continue;
-      }
-
-      const tokens = segmenter
-        ? Array.from(segmenter.segment(part), (item) => item.segment)
-        : part.match(/\s+|[A-Za-z0-9_-]+|[ぁ-ゖァ-ヺー]+|[㐀-䶿一-鿿々〆ヵヶ]+|[、。．,.;:：!?！？（）()［］\[\]{}「」『』]|./gu) ?? [part];
-      tokens.forEach((token) => append(token, original));
-    }
-  }
-  return result;
-}
-
-type FormulaSourceRow = {
-  label: string;
-  segments: GrammarColorSegment[];
-};
-
-function inferFormulaTokenRole(
-  token: string,
-  nextToken: string,
-  rowLabel: string,
-  fallbackRole: GrammarRole,
-): GrammarRole | undefined {
-  const clean = plainText(token).replace(/^[\[（(「『]+|[\]）)」』。．、,;:：!?！？]+$/gu, "").trim();
-  if (!clean || /^[+＋→＝=／/・〜～…—–]+$/u.test(clean)) return undefined;
-
-  const next = plainText(nextToken).trim();
-  const line = rowLabel.toLowerCase();
-  const nounFollowingParticle = () => {
-    if (next === "は") return "topic" as const;
-    if (next === "が") return "subject" as const;
-    if (next === "を") return "object" as const;
-    if (next === "へ") return "destination" as const;
-    if (next === "で") return /alat|sarana|kendaraan|bahasa/u.test(line) ? "method" as const : "location" as const;
-    if (next === "に") return /waktu|jam|tanggal|frekuensi|periode/u.test(line) ? "time" as const : "relation" as const;
-    if (next === "の") return "relation" as const;
-    return undefined;
-  };
-
-  if (/^(?:は|が|を)$/u.test(clean)) {
-    return clean === "は" ? "topic" : clean === "が" ? "subject" : "object";
-  }
-  if (clean === "へ") return "destination";
-  if (clean === "で") return /alat|sarana|kendaraan|bahasa/u.test(line) ? "method" : "location";
-  if (clean === "に") return /waktu|jam|tanggal|frekuensi|periode/u.test(line) ? "time" : "relation";
-  if (/^(?:の|と|から|まで|より|や|も|だけ|しか)$/u.test(clean)) return "relation";
-
-  if (/^(?:KB\d*|N\d*)$/iu.test(clean) || /kata benda|nomina|nama orang|nama benda/iu.test(clean)) {
-    return nounFollowingParticle() ?? (/pemilik|topik|orang|subjek/u.test(line) ? "topic" : "subject");
-  }
-  if (/^(?:KK\d*|V\d*|KKp|V|kata kerja|verba|tindakan utama)$/iu.test(clean)) return "action";
-  if (/^(?:KS(?:-[いな])?|A|adjektiva|kata sifat)$/iu.test(clean)) return "modifier";
-  if (/^(?:KT|kata tanya|pertanyaan)$/iu.test(clean)) return "question";
-  if (/topik|pemilik|orang\/topik/u.test(clean)) return "topic";
-  if (/objek/u.test(clean)) return "object";
-  if (/subjek|pelaku/u.test(clean)) return "subject";
-  if (/pelengkap/u.test(clean)) return "complement";
-  if (/tujuan|arah/u.test(clean)) return "destination";
-  if (/tempat|lokasi/u.test(clean)) return "location";
-  if (/alat|sarana|bahasa yang digunakan/u.test(clean)) return "method";
-  if (/waktu|durasi|periode|tanggal|jam|hari|bulan|tahun/u.test(clean)) return "time";
-  if (/jumlah|angka|frekuensi|kuantitas/u.test(clean)) return "quantity";
-  if (/pertanyaan|kata tanya|memastikan/u.test(clean)) return "question";
-
-  if (/^(?:です|だ|だった|じゃない|じゃなかった|ではない|ではなかった)$/u.test(clean)) return "predicate";
-  if (/^(?:ます|ません|ました|ませんでした|て|で|ない|なかった|る|た|する|できる)$/u.test(clean)) {
-    return /pertanyaan|tanya/u.test(line) ? "question" : "action";
-  }
-  if (/^(?:何|誰|だれ|どこ|どちら|どれ|いつ|いくら|どう|何人|何回|何枚|何台)$/u.test(clean)) return "question";
-  if (/^(?:毎日|今日|明日|昨日|先週|来週|今週|毎朝|毎晩|午前|午後|時|分|月|曜日)$/u.test(clean)) return "time";
-  if (/[㐀-䶿一-鿿ぁ-ゖァ-ヺ]/u.test(clean)) {
-    const byParticle = nounFollowingParticle();
-    if (byParticle) return byParticle;
-    if (/^(?:行き|来|帰り|食べ|飲み|読み|書き|見|話し|働き|勉強し|します|でき|あります|います)/u.test(clean) ||
-        /(?:ます|ません|ました|ませんでした|る|ない|なかった|た|て|できる|する)$/u.test(clean)) {
-      return "action";
-    }
-    if (/(?:い|くない|かった|くなかった|そう|すぎる)$/u.test(clean)) return "modifier";
-    if (/静か|便利|元気|きれい|有名|親切|暇/u.test(clean)) return "modifier";
-    if (/どんな|どう/u.test(clean)) return "question";
-    return fallbackRole;
-  }
-
-  if (/bentuk|nonlampau|lampau|positif|negatif|sopan|biasa|contoh|kelompok|langkah|perubahan|akhiran|rumus|aturan|hilangkan|tambahkan|gunakan|ikuti|pola|kalimat|utama|berikutnya|pilihan|jika|setelah|sebelum|dengan|tanpa|untuk|menjadi|berarti|artinya|menyatakan|menanyakan|susunan|terjemahan/u.test(clean.toLowerCase())) {
-    return undefined;
-  }
-
-  return undefined;
-}
-
-function buildFormulaSourceRows(
-  formula: string | undefined,
-  fallbackRole: GrammarRole,
-): FormulaSourceRow[] {
-  if (!formula?.trim()) return [];
-  const lines = formula
-    .split(/<br\s*\/?>/giu)
-    .map((line) => line.trim())
-    .filter(Boolean);
-  const rows: FormulaSourceRow[] = [];
-
-  for (const line of lines) {
-    let label = "";
-    let body = line;
-    const boldLabel = line.match(/^\s*<(?:b|strong)\b[^>]*>([\s\S]*?)<\/(?:b|strong)>\s*[:：]?\s*([\s\S]*)$/iu);
-    if (boldLabel) {
-      label = plainText(boldLabel[1]).replace(/[:：]\s*$/u, "").trim();
-      body = boldLabel[2].trim();
-    } else {
-      const colonLabel = line.match(/^\s*([^:：]{1,36})[:：]\s+([\s\S]+)$/u);
-      if (colonLabel && !/[。．！？?]/u.test(colonLabel[1])) {
-        label = plainText(colonLabel[1]).trim();
-        body = colonLabel[2].trim();
-      }
-    }
-    if (!body) continue;
-
-    const rawSegments: GrammarColorSegment[] = [];
-    const parts = body.match(/<ruby\b[\s\S]*?<\/ruby>|<[^>]+>|[^<]+/giu) ?? [body];
-    for (const part of parts) {
-      if (/^<[^>]+>$/u.test(part) && !/^<ruby\b/iu.test(part)) {
-        if (rawSegments.length) rawSegments[rawSegments.length - 1].text += part;
-        else rawSegments.push({ text: part });
-        continue;
-      }
-      if (/^<ruby\b/iu.test(part)) {
-        rawSegments.push({ text: part, role: inferFormulaTokenRole(part, "", label, fallbackRole), whole: true });
-        continue;
-      }
-
-      const Segmenter = (Intl as unknown as {
-        Segmenter?: new (
-          locales: string | string[],
-          options: { granularity: "word" },
-        ) => { segment: (input: string) => Iterable<{ segment: string }> };
-      }).Segmenter;
-      const tokens = Segmenter
-        ? Array.from(new Segmenter("ja", { granularity: "word" }).segment(part), (item) => item.segment)
-        : part.match(/\s+|[A-Za-z0-9_-]+|[ぁ-ゖァ-ヺー]+|[㐀-䶿一-鿿々〆ヵヶ]+|./gu) ?? [part];
-      const visibleTokens = tokens.filter((token) => !/^\s+$/u.test(token));
-      let visibleIndex = 0;
-      for (const token of tokens) {
-        if (/^\s+$/u.test(token)) {
-          if (rawSegments.length) rawSegments[rawSegments.length - 1].text += token;
-          continue;
-        }
-        const next = visibleTokens[visibleIndex + 1] ?? "";
-        const role = inferFormulaTokenRole(token, next, label, fallbackRole);
-        rawSegments.push({ text: token, ...(role ? { role } : {}), split: Boolean(role) });
-        visibleIndex += 1;
-      }
-    }
-    rows.push({ label, segments: rawSegments });
-  }
-  return rows;
-}
-
 function ColorSegments({
   segments,
   size = "large",
@@ -1653,20 +1461,16 @@ function ColorSegments({
         ? "text-sm md:text-lg font-semibold"
         : "text-[clamp(15px,calc(4.5vw_-_1.875px),24px)] font-bold [&_rt]:text-[clamp(9px,calc(0.5vw_+_8px),12px)]";
   const fontClass = size === "translation" ? "" : "font-mincho";
-  const preparedSegments = useMemo(
-    () => size === "formula" ? splitFormulaSegmentsByWord(segments) : segments,
-    [segments, size],
-  );
-  const mergedSegments = useMemo(() => mergeSegments(preparedSegments), [preparedSegments]);
+  const mergedSegments = useMemo(() => mergeSegments(segments), [segments]);
   const formulaAlternatives = useMemo(
     () => size === "formula" ? splitFormulaAlternativeRows(mergedSegments) : [mergedSegments],
     [mergedSegments, size],
   );
   const chunks = useMemo(
     () => size === "formula"
-      ? mergeSegments(splitFormulaPlusSeparators(preparedSegments))
+      ? mergeSegments(splitFormulaPlusSeparators(segments))
       : mergedSegments,
-    [preparedSegments, size, mergedSegments],
+    [segments, size, mergedSegments],
   );
   const romajis = useMemo(() => chunkRomajis(chunks), [chunks]);
   const reserveFormulaRomajiSlot = size === "formula" && romajis.some(Boolean);
@@ -2303,23 +2107,25 @@ function TransformationExampleLine({
   }
 
   return (
-    <div className="flex flex-col items-stretch gap-1.5 rounded-lg bg-black/[0.16] px-3 py-3">
+    <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-x-1.5 rounded-lg bg-black/[0.16] px-2 py-3 sm:gap-x-3 sm:px-3">
       {steps.map((step, index) => (
-        <div key={index} className="flex min-w-0 flex-col items-center gap-1.5">
-          <div className="w-full rounded-lg bg-white/[0.025] px-2 py-2 text-center">
+        <span className="contents" key={index}>
+          {index > 0 && (
+            <span aria-hidden="true" className="shrink-0 text-xs font-semibold text-[#8D98A7] sm:text-sm">
+              →
+            </span>
+          )}
+          <span className="min-w-0 text-center">
             <ColorSegments
               segments={[{ text: step, role: "action", visualColor: color }]}
               size="formula"
+              fit
               scope={scope + "-" + index}
               link={link}
               api={api}
-              align="center"
             />
-          </div>
-          {index < steps.length - 1 && (
-            <span aria-hidden="true" className="text-xs font-semibold text-[#8D98A7]">↓</span>
-          )}
-        </div>
+          </span>
+        </span>
       ))}
     </div>
   );
@@ -2347,7 +2153,7 @@ function TransformationTableRow({
     return (
       <section className="space-y-3 rounded-xl border border-white/[0.08] bg-white/[0.018] p-3 md:p-4">
         <h6 className="text-sm font-bold leading-6 text-[#E5E1D8]">{label}</h6>
-        <div className="flex flex-col gap-3">
+        <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
           {columns.slice(1).map((column, index) => {
             const color = getTransformationGroupColor(column, index);
             const value = row[index + 1] ?? "";
@@ -2551,10 +2357,6 @@ export default function GrammarPatternDisplay({
     visual?.formulaTables?.length
   );
   const visualExplanations = getCompleteVisualExplanations(visual);
-  const formulaSourceRows = useMemo(
-    () => buildFormulaSourceRows(formula, visual?.examples?.length ? "predicate" : "action"),
-    [formula, visual],
-  );
   const hasWordPairs = (visual?.examples ?? []).some((item) => {
     const hasExplicitPairs = [...(item.japanese ?? []), ...(item.translation ?? [])]
       .some((segment) => Boolean(segment.pairId));
@@ -2618,9 +2420,8 @@ export default function GrammarPatternDisplay({
         ...(visual?.formulaChoice?.alternatives?.flat() ?? []),
       ]),
       ...(visual?.formulaTables?.flatMap((table) => table.rows.flat()) ?? []),
-      ...formulaSourceRows.flatMap((row) => row.segments),
     ]),
-    [visual, formulaSourceRows],
+    [visual],
   );
 
   // Peran yang dipakai, urut kemunculan (rumus dulu, lalu contoh).
@@ -2638,7 +2439,6 @@ export default function GrammarPatternDisplay({
       });
     add(visual?.formulaSegments);
     visual?.formulaRows?.forEach((row) => add(row.segments));
-    formulaSourceRows.forEach((row) => add(row.segments));
     if (visual?.formulaChoice) {
       add(visual.formulaChoice.prefix);
       add(visual.formulaChoice.shared);
@@ -2655,7 +2455,7 @@ export default function GrammarPatternDisplay({
       }
     });
     return seen;
-  }, [visual, formulaSourceRows]);
+  }, [visual]);
 
   // Ada blok terjemahan yang tidak punya padanan di kalimat Jepang? (untuk keterangan tanda –)
   const hasUnmatched = useMemo(
@@ -2777,29 +2577,6 @@ export default function GrammarPatternDisplay({
                     link={link}
                     api={api}
                   />
-                ) : formulaSourceRows.length ? (
-                  <div className="flex w-full flex-col gap-2.5">
-                    {formulaSourceRows.map((row, rowIndex) => (
-                      <div
-                        key={rowIndex}
-                        className="space-y-2 rounded-xl border border-white/[0.07] bg-black/[0.12] px-3 py-3"
-                      >
-                        {row.label && (
-                          <p className="text-xs font-semibold leading-5 text-[#D6AD4F]">
-                            {row.label}
-                          </p>
-                        )}
-                        <ColorSegments
-                          segments={row.segments}
-                          size="formula"
-                          scope={"formula-primary-" + rowIndex}
-                          link={link}
-                          api={api}
-                          align="start"
-                        />
-                      </div>
-                    ))}
-                  </div>
                 ) : formula?.trim() ? (
                   <div className="flex w-full justify-center text-center">
                     <JapaneseReading
@@ -2822,31 +2599,13 @@ export default function GrammarPatternDisplay({
                   visual?.formulaSegments?.length) &&
                   formula?.trim() && (
                     <div className="mt-4 border-t border-white/[0.09] pt-4">
-                      <p className="mb-3 text-xs font-bold text-[#B8C0CC]">
-                        Susunan pola dan cara menggunakannya
+                      <p className="mb-2 text-xs font-bold text-[#B8C0CC]">
+                        Cara menyusun dan memakai pola
                       </p>
-                      <div className="space-y-2.5">
-                        {formulaSourceRows.map((row, rowIndex) => (
-                          <div
-                            key={rowIndex}
-                            className="space-y-2 rounded-xl border border-white/[0.07] bg-black/[0.12] px-3 py-3"
-                          >
-                            {row.label && (
-                              <p className="text-xs font-semibold leading-5 text-[#D6AD4F]">
-                                {row.label}
-                              </p>
-                            )}
-                            <ColorSegments
-                              segments={row.segments}
-                              size="formula"
-                              scope={"formula-source-" + rowIndex}
-                              link={link}
-                              api={api}
-                              align="start"
-                            />
-                          </div>
-                        ))}
-                      </div>
+                      <GrammarInlineText
+                        value={formula}
+                        className="block text-sm leading-7 text-[#D1D5DB] md:text-base"
+                      />
                     </div>
                   )}
                 {visual?.formulaTables?.map((table, tableIndex) => (
