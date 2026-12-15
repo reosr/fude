@@ -17,12 +17,16 @@
    "id": "Tanaka adalah dokter."
   },
   {
-   "jp": "topic:私は|predicate:学生|predicate:です。",
-   "id": "Saya adalah pelajar."
+   "jp": "topic:山田さんは|predicate:先生|polite:です。",
+   "id": "Yamada adalah guru."
   },
   {
-   "jp": "topic:ミラーさんは|predicate:会社員|predicate:です。",
-   "id": "Miller adalah karyawan perusahaan."
+   "jp": "topic:私は|predicate:大学生|polite:です。",
+   "id": "Saya adalah mahasiswa."
+  },
+  {
+   "jp": "topic:彼女は|predicate:看護師|polite:です。",
+   "id": "Dia adalah perawat."
   }
  ],
  "1:1": [
@@ -139,10 +143,6 @@
    "id": "Tanaka berumur 25 tahun."
   },
   {
-   "jp": "topic:妹は|predicate:十歳|predicate:です。",
-   "id": "Adik perempuan saya berumur sepuluh tahun."
-  },
-  {
    "jp": "topic:お兄さんは|question:何歳|question:ですか。",
    "id": "Berapa umur kakak laki-laki Anda?"
   },
@@ -247,10 +247,6 @@
   {
    "jp": "modifier:日本語の|predicate:本|predicate:です。",
    "id": "Buku bahasa Jepang."
-  },
-  {
-   "jp": "topic:これは|modifier:日本語の|predicate:本|predicate:です。",
-   "id": "Ini adalah sebuah buku bahasa Jepang."
   }
  ],
  "2:3": [
@@ -553,8 +549,16 @@
    "id": "Hari ini hari apa?"
   },
   {
-   "jp": "topic:今日は|time:月曜日|time:です。",
-   "id": "Hari ini Senin."
+   "jp": "time:明日は|question:何曜日|qmark:ですか。",
+   "id": "Besok hari apa?"
+  },
+  {
+   "jp": "topic:会議は|predicate:木曜日|polite:です。",
+   "id": "Rapatnya hari Kamis."
+  },
+  {
+   "jp": "topic:試験は|predicate:金曜日|polite:です。",
+   "id": "Ujiannya hari Jumat."
   }
  ],
  "4:2": [
@@ -601,8 +605,16 @@
    "id": "Saya bangun jam enam setiap pagi."
   },
   {
-   "jp": "time:毎朝|time:六時に|action:起きます。",
-   "id": "Setiap pagi saya bangun jam enam."
+   "jp": "topic:私は|time:七時に|action:起きます。",
+   "id": "Saya bangun pukul tujuh."
+  },
+  {
+   "jp": "topic:妹は|time:十時に|action:寝ます。",
+   "id": "Adik perempuan saya tidur pukul sepuluh."
+  },
+  {
+   "jp": "topic:田中さんは|time:六時に|destination:会社へ|action:行きます。",
+   "id": "Tanaka pergi ke kantor pukul enam."
   }
  ],
  "4:4": [
@@ -673,10 +685,6 @@
   {
    "jp": "topic:私は|time:毎朝|time:八時に|destination:学校へ|action:行きます。",
    "id": "Saya pergi ke sekolah setiap pagi jam 8."
-  },
-  {
-   "jp": "time:毎日|destination:学校へ|action:行きます。",
-   "id": "Setiap hari saya pergi ke sekolah."
   }
  ],
  "5:1": [
@@ -699,10 +707,6 @@
   {
    "jp": "topic:私は|time:毎日|method:バスで|destination:会社へ|action:行きます。",
    "id": "Saya pergi ke kantor naik bus setiap hari."
-  },
-  {
-   "jp": "method:バスで|destination:会社へ|action:行きます。",
-   "id": "Saya pergi ke kantor naik bus."
   }
  ],
  "5:2": [
@@ -971,10 +975,6 @@
   {
    "jp": "time:日曜日に|relation:いっしょに|object:映画を|qmark:見ませんか。",
    "id": "Maukah kita menonton film hari Minggu?"
-  },
-  {
-   "jp": "relation:いっしょに|object:映画を|qmark:見ませんか。",
-   "id": "Maukah kita menonton film?"
   }
  ],
  "6:4": [
@@ -1199,8 +1199,12 @@
    "id": "Apakah kamu sudah mengerjakan PR?"
   },
   {
-   "jp": "time:もう|object:昼ごはんを|action:食べました|qmark:か。",
-   "id": "Apakah kamu sudah makan siang?"
+   "jp": "quantity:もう|object:映画を|action:見ました|qmark:か。",
+   "id": "Sudah menonton film?"
+  },
+  {
+   "jp": "relation:はい、|quantity:もう|action:見ました。",
+   "id": "Ya, sudah menonton."
   }
  ],
  "8:0": [
@@ -1407,10 +1411,6 @@
   {
    "jp": "topic:日本の食べ物は|relation:おいしいですが、|quantity:とても|predicate:高いです。",
    "id": "Makanan Jepang enak, tetapi harganya sangat mahal."
-  },
-  {
-   "jp": "topic:日本の食べ物は|relation:おいしいですが、|predicate:高いです。",
-   "id": "Makanan Jepang enak, tetapi harganya mahal."
   }
  ],
  "8:7": [
@@ -1433,10 +1433,6 @@
   {
    "jp": "topic:ミラーさんは|predicate:ハンサムです。|relation:そして、|quantity:とても|predicate:親切です。",
    "id": "Miller tampan. Dan dia sangat baik hati."
-  },
-  {
-   "jp": "topic:ミラーさんは|predicate:ハンサムです。|relation:そして、|predicate:親切です。",
-   "id": "Miller tampan. Dan dia baik hati."
   }
  ],
  "8:8": [
@@ -1515,10 +1511,6 @@
   {
    "jp": "topic:田中さんは|object:料理が|modifier:とても|predicate:上手です。",
    "id": "Tanaka sangat mahir memasak."
-  },
-  {
-   "jp": "topic:田中さんは|object:料理が|predicate:上手です。",
-   "id": "Tanaka mahir memasak."
   }
  ],
  "9:2": [
@@ -1541,10 +1533,6 @@
   {
    "jp": "topic:私は|object:日本語が|action:分かります。",
    "id": "Saya mengerti bahasa Jepang."
-  },
-  {
-   "jp": "topic:私は|object:日本語が|modifier:少し|action:分かります。",
-   "id": "Saya sedikit mengerti bahasa Jepang."
   }
  ],
  "9:3": [
@@ -1985,10 +1973,6 @@
   {
    "jp": "昨日は 寒|predicate:くなかった|predicate:です|。",
    "id": "Kemarin tidak dingin."
-  },
-  {
-   "jp": "京都は|predicate:静か|predicate:でした|。",
-   "id": "Kyoto tenang."
   }
  ],
  "12:1": [
@@ -2241,8 +2225,16 @@
    "id": "Saya akan menelepon seseorang."
   },
   {
-   "jp": "time:週末、|destination:どこかへ|relation:遊びに|qmark:行きませんか。",
-   "id": "Akhir pekan, mau pergi bermain ke suatu tempat?"
+   "jp": "question:何か|action:食べます|qmark:か。",
+   "id": "Mau makan sesuatu?"
+  },
+  {
+   "jp": "question:どこかへ|action:行きます|qmark:か。",
+   "id": "Mau pergi ke suatu tempat?"
+  },
+  {
+   "jp": "question:だれか|action:来ます|qmark:か。",
+   "id": "Apakah ada seseorang yang datang?"
   }
  ],
  "14:0": [
@@ -2286,10 +2278,6 @@
  "14:1": [
   {
    "jp": "location:ここに|object:<ruby>名前<rt>なまえ</rt></ruby>を|action:<ruby>書<rt>か</rt></ruby>いてください|。",
-   "id": "Tolong tulis nama di sini."
-  },
-  {
-   "jp": "location:ここに|object:名前を|action:書いてください。",
    "id": "Tolong tulis nama di sini."
   },
   {
@@ -2520,10 +2508,6 @@
  "15:2": [
   {
    "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|location:ジャカルタに|action:<ruby>住<rt>す</rt></ruby>んでいます|。",
-   "id": "Saya tinggal di Jakarta."
-  },
-  {
-   "jp": "topic:私は|location:ジャカルタに|action:住んでいます。",
    "id": "Saya tinggal di Jakarta."
   },
   {
@@ -2775,12 +2759,16 @@
    "id": "Tolong jangan memarkir mobil di sini."
   },
   {
-   "jp": "location:ここで|object:たばこを|action:吸わないでください。",
-   "id": "Tolong jangan merokok di sini."
+   "jp": "location:ここで|object:電話を|action:かけないでください。",
+   "id": "Tolong jangan menelepon di sini."
   },
   {
-   "jp": "location:教室で|object:写真を|action:撮らないでください。",
-   "id": "Tolong jangan mengambil foto di kelas."
+   "jp": "location:教室で|object:話を|action:しないでください。",
+   "id": "Tolong jangan berbicara di ruang kelas."
+  },
+  {
+   "jp": "location:ここに|object:自転車を|action:止めないでください。",
+   "id": "Tolong jangan memarkir sepeda di sini."
   }
  ],
  "17:1": [
@@ -3287,12 +3275,16 @@
    "id": "Ya, sangat tenang."
   },
   {
-   "jp": "time:週末、|question:何を|qmark:する？",
-   "id": "Akhir pekan, kamu mau melakukan apa?"
+   "jp": "relation:うん、|predicate:おもしろい|predicate:よ。",
+   "id": "Ya, menarik lho."
   },
   {
-   "jp": "object:友達と|object:映画を|action:見る。",
-   "id": "Menonton film bersama teman."
+   "jp": "time:昨日は|predicate:休みだった|qmark:？",
+   "id": "Kemarin libur?"
+  },
+  {
+   "jp": "relation:ううん、|predicate:仕事|action:だった。",
+   "id": "Tidak, kemarin bekerja."
   }
  ],
  "21:0": [
@@ -3459,10 +3451,6 @@
   {
    "jp": "modifier:その|relation:問題について|action:話しましょう。",
    "id": "Mari kita bicara mengenai masalah itu."
-  },
-  {
-   "jp": "relation:将来について|question:どう|qmark:思いますか。",
-   "id": "Bagaimana pendapatmu tentang masa depan?"
   }
  ],
  "21:5": [
@@ -4177,16 +4165,16 @@
    "id": "Saya merasa agak tidak enak badan."
   },
   {
-   "jp": "subject:顔色が|predicate:悪いですね。|qmark:どうしたんですか。",
-   "id": "Wajahmu terlihat pucat. Ada apa?"
+   "jp": "predicate:大丈夫|qmark:ですか。|question:どうしたんですか。",
+   "id": "Anda tidak apa-apa? Ada apa?"
   },
   {
-   "jp": "qmark:どうしたんですか。|subject:おなかが|qmark:痛いんですか。",
-   "id": "Ada apa? Apakah perutmu sakit?"
+   "jp": "subject:頭が|predicate:痛い|qmark:んですか。",
+   "id": "Kepala Anda sakit? Ada apa?"
   },
   {
-   "jp": "subject:顔色が|predicate:悪いですね。|qmark:どうしたんですか。",
-   "id": "Wajahmu terlihat pucat. Ada apa?"
+   "jp": "question:何が|action:あった|qmark:んですか。",
+   "id": "Ada apa sebenarnya?"
   }
  ],
  "26:4": [
@@ -4265,10 +4253,6 @@
   {
    "jp": "topic:わたしは|object:ピアノが|action:<ruby>弾<rt>ひ</rt></ruby>けません|。",
    "id": "Saya tidak bisa bermain piano."
-  },
-  {
-   "jp": "topic:私は|object:日本語が|action:話せます。",
-   "id": "Saya bisa berbicara bahasa Jepang."
   }
  ],
  "27:1": [
@@ -4577,10 +4561,6 @@
    "id": "Saya tidak sengaja menghapus email penting."
   },
   {
-   "jp": "location:電車に|object:傘を|action:忘れてしまいました。",
-   "id": "Saya tertinggal payung di kereta."
-  },
-  {
    "jp": "time:約束の|time:時間に|action:遅れてしまいました。",
    "id": "Sayangnya saya terlambat dari waktu janji."
   }
@@ -4771,12 +4751,16 @@
    "id": "Saya akan pulang lebih dahulu."
   },
   {
-   "jp": "relation:いっしょに|object:昼ご飯を|action:食べよう。",
-   "id": "Ayo kita makan siang bersama."
+   "jp": "relation:一緒に|object:映画を|action:見よう。",
+   "id": "Mari menonton film bersama."
   },
   {
-   "jp": "time:今日は|subject:わたしが|action:料理しよう。",
-   "id": "Hari ini biar saya yang memasak."
+   "jp": "time:明日は|modifier:早く|action:起きよう。",
+   "id": "Besok saya akan bangun lebih awal."
+  },
+  {
+   "jp": "time:週末は|relation:友達と|object:サッカーを|action:しよう。",
+   "id": "Akhir pekan mari bermain sepak bola bersama teman."
   }
  ],
  "31:1": [
