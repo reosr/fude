@@ -3857,22 +3857,22 @@ const MINNA_NAI_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk ない",
   ["Kelompok", "Cara mengubah dari bentuk ます", "Contoh"],
   [
-    ["Kelompok I", "Hilangkan ます, ubah bunyi akhir pangkal dari baris い ke baris あ, lalu tambahkan ない. Khusus う berubah menjadi わ.", "書きます → 書き → 書かない\n飲みます → 飲み → 飲まない\n買います → 買い → 買わない"],
-    ["Kelompok II", "Hilangkan ます, lalu tambahkan ない.", "食べます → 食べ → 食べない\n見ます → 見 → 見ない"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "します → しない\n来ます（きます）→ 来ない（こない）"],
+    ["Kelompok I", "Hilangkan ます, ubah bunyi akhir pangkal dari baris い ke baris あ, lalu tambahkan ない. Khusus う menjadi わない.", "書きます → 書き → 書かない\n飲みます → 飲み → 飲まない\n買います → 買い → 買わない\n話します → 話し → 話さない"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan ない.", "食べます → 食べ → 食べない\n見ます → 見 → 見ない\n起きます → 起き → 起きない\n寝ます → 寝 → 寝ない"],
+    ["Kelompok III", "Gunakan perubahan khusus.", "します → しない\n来ます（きます）→ 来ない（こない）\n勉強します → 勉強しない\n運転します → 運転しない"],
   ],
-  "Setelah bentuk ない terbentuk, pola lain dapat menempel di belakangnya. Contohnya: 行かない + でください、行かなければなりません、行かなくてもいいです.",
+  "Kenali kelompok kata kerja terlebih dahulu. Kelompok I mengubah bunyi akhir pangkal ke baris あ; kelompok II menambahkan ない pada pangkal; kelompok III memiliki bentuk khusus. Bentuk ない menjadi dasar bagi beberapa pola lain seperti ないでください dan なければなりません.",
 );
 
 const MINNA_DICTIONARY_FORM_TABLE = formulaTable(
-  "Tabel perubahan kata kerja bentuk ます menjadi bentuk kamus",
-  ["Kelompok", "Cara mengubah", "Contoh"],
+  "Cara mengubah kata kerja bentuk ます menjadi bentuk kamus（辞書形）",
+  ["Kelompok", "Aturan dari bentuk ます", "Contoh bertahap"],
   [
-    ["Kelompok I", "Hilangkan ます, lalu ubah bunyi akhir pangkal dari baris い ke baris う.", "書きます → 書き → 書く\n飲みます → 飲み → 飲む\n買います → 買い → 買う\n話します → 話し → 話す"],
-    ["Kelompok II", "Hilangkan ます, lalu tambahkan る.", "食べます → 食べ → 食べる\n見ます → 見 → 見る"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "します → する\n来ます（きます）→ 来る（くる）"],
+    ["Kelompok I (Godan)", "Hilangkan ます, lalu ubah bunyi akhir pangkal dari baris い ke baris う.", "書きます → 書き → 書く\n飲みます → 飲み → 飲む\n買います → 買い → 買う\n話します → 話し → 話す\n待ちます → 待ち → 待つ"],
+    ["Kelompok II (Ichidan)", "Hilangkan ます dari bentuk sopan, lalu tambahkan る pada pangkal.", "食べます → 食べ → 食べる\n見ます → 見 → 見る\n起きます → 起き → 起きる\n寝ます → 寝 → 寝る"],
+    ["Kelompok III (tidak beraturan)", "Gunakan perubahan khusus; jangan pakai aturan kelompok I/II.", "します → する\n来ます（きます）→ 来る（くる）\n勉強します → 勉強する\n運転します → 運転する"],
   ],
-  "Bentuk kamus adalah bentuk dasar kata kerja yang biasa dipakai dalam kamus. Bentuk ini juga menjadi dasar beberapa pola, misalnya ～ことができます、～前に、dan ～つもりです.",
+  "Bentuk kamus menjadi dasar bagi banyak pola, misalnya Vることができます, Vる前に, dan 普通形. Perhatikan bahwa bentuk kamus bukan bentuk ます yang hanya dihilangkan ます untuk semua kelompok; kelompok I juga harus mengubah bunyi akhirnya.",
 );
 
 const MINNA_TA_FORM_TABLE = formulaTable(
@@ -3895,9 +3895,9 @@ const MINNA_VOLITIONAL_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk volisional（～よう／～おう）",
   ["Kelompok", "Cara mengubah dari bentuk ます", "Contoh"],
   [
-    ["Kelompok I", "Hilangkan ます. Ubah bunyi akhir pangkal dari baris い ke baris お, lalu tambahkan う.", "書きます → 書き → 書こう\n飲みます → 飲み → 飲もう\n買います → 買い → 買おう\n話します → 話し → 話そう"],
-    ["Kelompok II", "Hilangkan ます, lalu tambahkan よう.", "食べます → 食べ → 食べよう\n見ます → 見 → 見よう"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "します → しよう\n来ます（きます）→ 来よう（こよう）"],
+    ["Kelompok I", "Hilangkan ます. Ubah bunyi akhir pangkal dari baris い ke baris お, lalu tambahkan う.", "書きます → 書き → 書こう\n飲みます → 飲み → 飲もう\n買います → 買い → 買おう\n話します → 話し → 話そう\n待ちます → 待ち → 待とう"],
+    ["Kelompok II", "Hilangkan ます, lalu tambahkan よう.", "食べます → 食べ → 食べよう\n見ます → 見 → 見よう\n起きます → 起き → 起きよう\n寝ます → 寝 → 寝よう"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "します → しよう\n来ます（きます）→ 来よう（こよう）\n勉強します → 勉強しよう\n運転します → 運転しよう"],
   ],
   "Bentuk volisional ～よう／～おう dipakai untuk ajakan akrab (“Ayo ...”) atau keputusan yang dibuat saat berbicara (“Saya akan ...”). Bentuk ini tidak diikuti ます.",
 );
@@ -3907,8 +3907,8 @@ const MINNA_BA_FORM_TABLE = formulaTable(
   ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
   [
     ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris え, lalu tambahkan ば.", "書く → 書けば\n飲む → 飲めば\n話す → 話せば\n待つ → 待てば\n買う → 買えば"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan れば.", "食べる → 食べれば\n見る → 見れば"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "する → すれば\n来る（くる）→ 来れば（くれば）"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan れば.", "食べる → 食べれば\n見る → 見れば\n起きる → 起きれば\n寝る → 寝れば"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "する → すれば\n来る（くる）→ 来れば（くれば）\n勉強する → 勉強すれば\n運転する → 運転すれば"],
   ],
   "Bentuk ば dibuat dari bentuk kamus, bukan dengan mengganti ます langsung menjadi ば. Setelah klausa syarat, tambahkan klausa yang menyatakan hasilnya.",
 );
@@ -3918,8 +3918,8 @@ const MINNA_POTENTIAL_FORM_TABLE = formulaTable(
   ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
   [
     ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris え, lalu tambahkan る.", "書く → 書ける\n泳ぐ → 泳げる\n話す → 話せる\n待つ → 待てる\n飲む → 飲める\n遊ぶ → 遊べる\n買う → 買える"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan られる.", "食べる → 食べられる\n見る → 見られる"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "する → できる\n来る（くる）→ 来られる（こられる）"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan られる.", "食べる → 食べられる\n見る → 見られる\n起きる → 起きられる\n寝る → 寝られる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "する → できる\n来る（くる）→ 来られる（こられる）\n勉強する → 勉強できる\n運転する → 運転できる"],
   ],
   "Pada bentuk potensial, kata yang dapat dilakukan biasanya ditandai が. Contoh: 日本語が話せます (bisa berbicara bahasa Jepang).",
 );
@@ -3928,9 +3928,9 @@ const MINNA_PASSIVE_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk pasif（受身形）",
   ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
   [
-    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris あ, lalu tambahkan れる. Khusus う berubah menjadi われる.", "書く → 書かれる\n読む → 読まれる\n話す → 話される\n買う → 買われる"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan られる.", "食べる → 食べられる\n見る → 見られる"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "する → される\n来る（くる）→ 来られる（こられる）"],
+    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris あ, lalu tambahkan れる. Khusus う berubah menjadi われる.", "書く → 書かれる\n読む → 読まれる\n話す → 話される\n買う → 買われる\n待つ → 待たれる"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan られる.", "食べる → 食べられる\n見る → 見られる\n起きる → 起きられる\n寝る → 寝られる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "する → される\n来る（くる）→ 来られる（こられる）\n勉強する → 勉強される\n運転する → 運転される"],
   ],
   "Bentuk pasif menempatkan pihak yang menerima tindakan sebagai fokus kalimat. Bentuk Vれる／られる juga dapat dipakai sebagai sonkeigo; maknanya ditentukan oleh subjek dan konteks.",
 );
@@ -3939,9 +3939,9 @@ const MINNA_CAUSATIVE_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk kausatif（使役形）",
   ["Kelompok", "Cara mengubah dari bentuk kamus", "Contoh"],
   [
-    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris あ, lalu tambahkan せる. Khusus う berubah menjadi わせる.", "書く → 書かせる\n読む → 読ませる\n話す → 話させる\n買う → 買わせる"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan させる.", "食べる → 食べさせる\n見る → 見させる"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "する → させる\n来る（くる）→ 来させる（こさせる）"],
+    ["Kelompok I", "Ubah bunyi akhir dari baris う ke baris あ, lalu tambahkan せる. Khusus う berubah menjadi わせる.", "書く → 書かせる\n読む → 読ませる\n話す → 話させる\n買う → 買わせる\n待つ → 待たせる"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan させる.", "食べる → 食べさせる\n見る → 見させる\n起きる → 起きさせる\n寝る → 寝させる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "する → させる\n来る（くる）→ 来させる（こさせる）\n勉強する → 勉強させる\n運転する → 運転させる"],
   ],
   "Bentuk kausatif dapat berarti menyuruh seseorang melakukan sesuatu atau memberi izin kepada seseorang untuk melakukannya. Makna ditentukan oleh konteks.",
 );
@@ -3950,9 +3950,9 @@ const MINNA_CAUSATIVE_PASSIVE_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk kausatif-pasif（使役受身形）",
   ["Kelompok", "Cara mengubah", "Contoh"],
   [
-    ["Kelompok I", "Ubah akhiran ke baris あ, lalu tambahkan せられる. Banyak kata kerja juga memakai bentuk singkat される.", "書く → 書かせられる／書かされる\n読む → 読ませられる／読まされる"],
-    ["Kelompok II", "Hilangkan る, lalu tambahkan させられる.", "食べる → 食べさせられる\n見る → 見させられる"],
-    ["Kelompok III", "Gunakan bentuk khusus.", "する → させられる\n来る（くる）→ 来させられる（こさせられる）"],
+    ["Kelompok I", "Ubah akhiran ke baris あ, lalu tambahkan せられる. Banyak kata kerja juga memakai bentuk singkat される.", "書く → 書かせられる／書かされる\n読む → 読ませられる／読まされる\n買う → 買わせられる／買わされる"],
+    ["Kelompok II", "Hilangkan る, lalu tambahkan させられる.", "食べる → 食べさせられる\n見る → 見させられる\n起きる → 起きさせられる\n寝る → 寝させられる"],
+    ["Kelompok III", "Gunakan bentuk khusus.", "する → させられる\n来る（くる）→ 来させられる（こさせられる）\n勉強する → 勉強させられる\n運転する → 運転させられる"],
   ],
   "Bentuk ini berarti subjek terpaksa melakukan tindakan karena pihak lain menyuruh atau memaksanya. Pelajari bentuk kausatif biasa terlebih dahulu.",
 );
@@ -4077,14 +4077,14 @@ const MINNA_VERB_SOU_TABLE = formulaTable(
 
 
 const MINNA_MASU_STEM_TABLE = formulaTable(
-  "Cara mendapatkan pangkal kata kerja bentuk ます",
-  ["Kelompok", "Langkah", "Contoh"],
+  "Tabel membentuk pangkal kata kerja bentuk ます（ます-stem）",
+  ["Kelompok", "Cara membentuk", "Contoh"],
   [
-    ["Kelompok I", "Hilangkan ます; sisakan bunyi akhir pangkal pada baris い.", "読みます → 読み\n書きます → 書き"],
-    ["Kelompok II", "Hilangkan ます; sisakan pangkal sebelum ます.", "食べます → 食べ\n見ます → 見"],
-    ["Kelompok III", "Gunakan pangkal khusus.", "します → し\n来ます（きます）→ 来（き）"],
+    ["Kelompok I", "Hilangkan ます. Pangkal berakhir pada bunyi baris い.", "読みます → 読み\n書きます → 書き\n待ちます → 待ち\n帰ります → 帰り"],
+    ["Kelompok II", "Hilangkan ます. Bagian yang tersisa menjadi pangkal.", "食べます → 食べ\n見ます → 見\n起きます → 起き\n寝ます → 寝"],
+    ["Kelompok III", "Hilangkan ます dari bentuk khusus atau kata kerja verbal.", "します → し\n来ます（きます）→ 来（き）\n勉強します → 勉強し\n運転します → 運転し"],
   ],
-  "Pangkal ini dipakai sebelum akhiran tertentu, misalnya ～たいです、～ながら、～方、～そうです、～やすい、dan ～にくい. Jangan menambahkan ます lagi setelah pangkal.",
+  "Pangkal bentuk ます digunakan untuk pola seperti ～たい, ～やすい, ～にくい, dan bentuk 連用形. Ingat: bentuk ini berbeda dari bentuk kamus.",
 );
 
 const MINNA_OVERDO_TABLE = formulaTable(
