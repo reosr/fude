@@ -15,6 +15,14 @@
   {
    "jp": "topic:<ruby>田中<rt>たなか</rt></ruby>さんは|predicate:<ruby>医者<rt>いしゃ</rt></ruby>|polite:です。",
    "id": "Tanaka adalah dokter."
+  },
+  {
+   "jp": "topic:私は|predicate:学生|predicate:です。",
+   "id": "Saya adalah pelajar."
+  },
+  {
+   "jp": "topic:ミラーさんは|predicate:会社員|predicate:です。",
+   "id": "Miller adalah karyawan perusahaan."
   }
  ],
  "1:1": [
@@ -33,6 +41,14 @@
   {
    "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|predicate:<ruby>会社員<rt>かいしゃいん</rt></ruby>|predicate:じゃありません。",
    "id": "Saya bukan karyawan perusahaan."
+  },
+  {
+   "jp": "topic:私は|predicate:学生|predicate:です。",
+   "id": "Saya adalah pelajar."
+  },
+  {
+   "jp": "topic:私は|predicate:学生|qmark:じゃありません。",
+   "id": "Saya bukan seorang pelajar."
   }
  ],
  "1:2": [
@@ -51,6 +67,14 @@
   {
    "jp": "topic:<ruby>山田<rt>やまだ</rt></ruby>さんは|predicate:<ruby>学生<rt>がくせい</rt></ruby>|qmark:ですか。",
    "id": "Apakah Yamada pelajar?"
+  },
+  {
+   "jp": "topic:ミラーさんは|predicate:会社員|predicate:です。",
+   "id": "Miller adalah karyawan perusahaan."
+  },
+  {
+   "jp": "relation:はい、|predicate:会社員|predicate:です。",
+   "id": "Ya, dia karyawan perusahaan."
   }
  ],
  "1:3": [
@@ -69,6 +93,14 @@
   {
    "jp": "topic:<ruby>木村<rt>きむら</rt></ruby>さんは|relation:<ruby>銀行<rt>ぎんこう</rt></ruby>の|predicate:<ruby>社員<rt>しゃいん</rt></ruby>|polite:です。",
    "id": "Kimura adalah karyawan bank."
+  },
+  {
+   "jp": "topic:ミラーさんは|predicate:社員|predicate:です。",
+   "id": "Miller adalah seorang karyawan."
+  },
+  {
+   "jp": "topic:ミラーさんは|modifier:IMCの|predicate:社員|qmark:ですか。",
+   "id": "Apakah Miller karyawan IMC?"
   }
  ],
  "1:4": [
@@ -87,6 +119,14 @@
   {
    "jp": "topic:<ruby>木村<rt>きむら</rt></ruby>さんも|predicate:<ruby>日本人<rt>にほんじん</rt></ruby>|polite:です。",
    "id": "Kimura juga orang Jepang."
+  },
+  {
+   "jp": "topic:サントスさんは|predicate:社員|predicate:です。",
+   "id": "Santos adalah karyawan."
+  },
+  {
+   "jp": "topic:ミラーさんも|predicate:社員|predicate:です。",
+   "id": "Miller juga karyawan."
   }
  ],
  "1:5": [
@@ -161,6 +201,14 @@
   {
    "jp": "topic:それは|predicate:<ruby>辞書<rt>じしょ</rt></ruby>|question:ですか|、|predicate:ノート|question:ですか|。",
    "id": "Itu kamus atau buku catatan?"
+  },
+  {
+   "jp": "topic:これは|predicate:本|qmark:ですか。",
+   "id": "Apakah ini buku?"
+  },
+  {
+   "jp": "topic:これは|predicate:本|qmark:ですか、|predicate:ノート|qmark:ですか。",
+   "id": "Apakah ini buku atau buku catatan?"
   }
  ],
  "2:2": [
@@ -179,6 +227,14 @@
   {
    "jp": "topic:あれは|relation:<ruby>英語<rt>えいご</rt></ruby>の|predicate:<ruby>辞書<rt>じしょ</rt></ruby>です|。",
    "id": "Itu kamus bahasa Inggris."
+  },
+  {
+   "jp": "modifier:日本語の|predicate:本|predicate:です。",
+   "id": "Buku bahasa Jepang."
+  },
+  {
+   "jp": "topic:これは|modifier:日本語の|predicate:本|predicate:です。",
+   "id": "Ini adalah sebuah buku bahasa Jepang."
   }
  ],
  "2:3": [
@@ -197,6 +253,14 @@
   {
    "jp": "topic:あれは|relation:<ruby>山田<rt>やまだ</rt></ruby>さんの|predicate:<ruby>自転車<rt>じてんしゃ</rt></ruby>です|。",
    "id": "Itu sepeda milik Yamada."
+  },
+  {
+   "jp": "modifier:私の|predicate:かばん|predicate:です。",
+   "id": "Tas saya."
+  },
+  {
+   "jp": "topic:これは|modifier:私の|predicate:かばん|predicate:です。",
+   "id": "Ini adalah tas milik saya."
   }
  ],
  "2:4": [
@@ -215,6 +279,14 @@
   {
    "jp": "modifier:この|topic:<ruby>辞書<rt>じしょ</rt></ruby>は|predicate:<ruby>田中<rt>たなか</rt></ruby>さんのです|。",
    "id": "Kamus ini milik Tanaka."
+  },
+  {
+   "jp": "topic:これは|modifier:私の|predicate:かばん|predicate:です。",
+   "id": "Ini adalah tas milik saya."
+  },
+  {
+   "jp": "topic:これは|modifier:私の|modifier:です。",
+   "id": "Ini adalah milik saya."
   }
  ],
  "2:5": [
@@ -233,6 +305,14 @@
   {
    "jp": "modifier:あの|topic:<ruby>本<rt>ほん</rt></ruby>は|predicate:<ruby>先生<rt>せんせい</rt></ruby>のです|。",
    "id": "Buku yang di sana itu milik guru."
+  },
+  {
+   "jp": "topic:本は|modifier:私の|modifier:です。",
+   "id": "Buku itu milik saya."
+  },
+  {
+   "jp": "topic:この傘は|question:だれの|qmark:ですか。",
+   "id": "Payung ini milik siapa?"
   }
  ],
  "3:0": [
@@ -251,6 +331,14 @@
   {
    "jp": "location:ここは|relation:<ruby>日本語<rt>にほんご</rt></ruby>の|predicate:<ruby>教室<rt>きょうしつ</rt></ruby>|polite:です|。",
    "id": "Di sini ruang kelas bahasa Jepang."
+  },
+  {
+   "jp": "topic:ここは|predicate:食堂|predicate:です。",
+   "id": "Ini adalah sebuah kantin."
+  },
+  {
+   "jp": "topic:ここは|modifier:会社の|predicate:食堂|predicate:です。",
+   "id": "Ini adalah sebuah kantin perusahaan."
   }
  ],
  "3:1": [
@@ -269,6 +357,14 @@
   {
    "jp": "topic:エレベーターは|question:どこですか|。",
    "id": "Di mana lift?"
+  },
+  {
+   "jp": "topic:トイレは|location:ここ|location:です。",
+   "id": "Toilet ada di sini."
+  },
+  {
+   "jp": "topic:トイレは|question:どこ|qmark:ですか。",
+   "id": "Toilet ada di mana?"
   }
  ],
  "3:2": [
@@ -287,6 +383,14 @@
   {
    "jp": "topic:<ruby>事務所<rt>じむしょ</rt></ruby>は|location:<ruby>二階<rt>にかい</rt></ruby>|polite:です|。",
    "id": "Kantor ada di lantai dua."
+  },
+  {
+   "jp": "topic:食堂は|location:一階|location:です。",
+   "id": "Kantin ada di lantai satu."
+  },
+  {
+   "jp": "topic:食堂は|question:どこ|qmark:ですか。",
+   "id": "Kantin ada di mana?"
   }
  ],
  "3:3": [
@@ -305,6 +409,14 @@
   {
    "jp": "topic:<ruby>銀行<rt>ぎんこう</rt></ruby>は|location:こちら|polite:です|。",
    "id": "Bank ada di sebelah sini."
+  },
+  {
+   "jp": "topic:受付は|location:あそこ|location:です。",
+   "id": "Resepsionis ada di sana."
+  },
+  {
+   "jp": "topic:受付は|location:あちら|location:です。",
+   "id": "Resepsionis ada di sebelah sana."
   }
  ],
  "3:4": [
@@ -323,6 +435,14 @@
   {
    "jp": "modifier:あの|topic:カメラは|question:どこのカメラですか|。",
    "id": "Kamera itu buatan negara mana?"
+  },
+  {
+   "jp": "topic:これは|predicate:車|predicate:です。",
+   "id": "Ini adalah mobil."
+  },
+  {
+   "jp": "topic:これは|modifier:日本の|predicate:車|predicate:です。",
+   "id": "Ini adalah mobil buatan Jepang."
   }
  ],
  "3:5": [
@@ -341,6 +461,14 @@
   {
    "jp": "topic:これは|relation:<ruby>中国<rt>ちゅうごく</rt></ruby>の|predicate:<ruby>時計<rt>とけい</rt></ruby>です|。",
    "id": "Ini jam buatan Tiongkok."
+  },
+  {
+   "jp": "modifier:スイスの|predicate:時計|predicate:です。",
+   "id": "Jam buatan Swiss."
+  },
+  {
+   "jp": "topic:これは|modifier:スイスの|predicate:時計|predicate:です。",
+   "id": "Ini adalah jam buatan Swiss."
   }
  ],
  "3:6": [
@@ -359,6 +487,14 @@
   {
    "jp": "modifier:この|topic:<ruby>傘<rt>かさ</rt></ruby>は|quantity:<ruby>五千円<rt>ごせんえん</rt></ruby>|polite:です|。",
    "id": "Payung ini harganya 5.000 yen."
+  },
+  {
+   "jp": "topic:これは|predicate:千円|predicate:です。",
+   "id": "Ini seribu yen."
+  },
+  {
+   "jp": "topic:これは|question:いくら|qmark:ですか。",
+   "id": "Ini berapa harganya?"
   }
  ],
  "4:0": [
@@ -415,6 +551,14 @@
   {
    "jp": "topic:<ruby>明日<rt>あした</rt></ruby>は|predicate:<ruby>火曜日<rt>かようび</rt></ruby>|polite:です|。",
    "id": "Besok hari Selasa."
+  },
+  {
+   "jp": "topic:今日は|question:何曜日|question:ですか。",
+   "id": "Hari ini hari apa?"
+  },
+  {
+   "jp": "topic:今日は|time:月曜日|time:です。",
+   "id": "Hari ini Senin."
   }
  ],
  "4:2": [
@@ -433,6 +577,14 @@
   {
    "jp": "topic:スーパーは|modifier:<ruby>朝<rt>あさ</rt></ruby>|time:<ruby>九時<rt>くじ</rt></ruby>から|modifier:<ruby>夜<rt>よる</rt></ruby>|time:<ruby>九時<rt>くじ</rt></ruby>まで|polite:です|。",
    "id": "Supermarket buka dari pukul sembilan pagi sampai pukul sembilan malam."
+  },
+  {
+   "jp": "time:九時から|time:五時まで|time:です。",
+   "id": "Buka dari jam sembilan sampai jam lima."
+  },
+  {
+   "jp": "topic:銀行は|question:何時から|question:何時まで|question:ですか。",
+   "id": "Bank buka dari jam berapa sampai jam berapa?"
   }
  ],
  "4:3": [
@@ -451,6 +603,14 @@
   {
    "jp": "time:<ruby>毎朝<rt>まいあさ</rt></ruby>|time:<ruby>七時<rt>しちじ</rt></ruby>に|object:<ruby>朝<rt>あさ</rt></ruby>ごはんを|action:<ruby>食<rt>た</rt></ruby>べます|。",
    "id": "Setiap pagi saya makan sarapan pukul tujuh."
+  },
+  {
+   "jp": "topic:私は|time:毎朝|time:六時に|action:起きます。",
+   "id": "Saya bangun jam enam setiap pagi."
+  },
+  {
+   "jp": "time:毎朝|time:六時に|action:起きます。",
+   "id": "Setiap pagi saya bangun jam enam."
   }
  ],
  "4:4": [
@@ -469,6 +629,14 @@
   {
    "jp": "location:<ruby>学校<rt>がっこう</rt></ruby>で|time:<ruby>毎日<rt>まいにち</rt></ruby>|time:<ruby>八時<rt>はちじ</rt></ruby>から|time:<ruby>三時<rt>さんじ</rt></ruby>まで|action:<ruby>勉強<rt>べんきょう</rt></ruby>します|。",
    "id": "Saya belajar di sekolah setiap hari dari pukul delapan sampai tiga."
+  },
+  {
+   "jp": "time:九時から|time:五時まで|action:働きます。",
+   "id": "Saya bekerja dari jam 9 sampai jam 5."
+  },
+  {
+   "jp": "time:毎日|time:九時から|time:五時まで|action:働きます。",
+   "id": "Setiap hari saya bekerja dari jam 9 sampai jam 5."
   }
  ],
  "4:5": [
@@ -487,6 +655,10 @@
   {
    "jp": "topic:<ruby>昨日<rt>きのう</rt></ruby>は|action:<ruby>勉強<rt>べんきょう</rt></ruby>しませんでした|。",
    "id": "Kemarin saya tidak belajar."
+  },
+  {
+   "jp": "topic:私は|time:昨日|action:働きませんでした。",
+   "id": "Saya tidak bekerja kemarin."
   }
  ],
  "5:0": [
@@ -505,6 +677,14 @@
   {
    "jp": "time:<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>土曜日<rt>どようび</rt></ruby>に|relation:<ruby>友達<rt>ともだち</rt></ruby>の|destination:<ruby>家<rt>いえ</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きます|。",
    "id": "Setiap hari Sabtu saya pergi ke rumah teman."
+  },
+  {
+   "jp": "topic:私は|time:毎朝|time:八時に|destination:学校へ|action:行きます。",
+   "id": "Saya pergi ke sekolah setiap pagi jam 8."
+  },
+  {
+   "jp": "time:毎日|destination:学校へ|action:行きます。",
+   "id": "Setiap hari saya pergi ke sekolah."
   }
  ],
  "5:1": [
@@ -523,6 +703,14 @@
   {
    "jp": "method:タクシーで|destination:<ruby>駅<rt>えき</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きます|。",
    "id": "Saya pergi ke stasiun naik taksi."
+  },
+  {
+   "jp": "topic:私は|time:毎日|method:バスで|destination:会社へ|action:行きます。",
+   "id": "Saya pergi ke kantor naik bus setiap hari."
+  },
+  {
+   "jp": "method:バスで|destination:会社へ|action:行きます。",
+   "id": "Saya pergi ke kantor naik bus."
   }
  ],
  "5:2": [
@@ -541,6 +729,14 @@
   {
    "jp": "relation:<ruby>兄<rt>あに</rt></ruby>と|destination:<ruby>日本<rt>にほん</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きます|。",
    "id": "Saya pergi ke Jepang bersama kakak laki-laki."
+  },
+  {
+   "jp": "relation:友達と|destination:日本へ|action:来ました。",
+   "id": "Saya datang ke Jepang bersama teman."
+  },
+  {
+   "jp": "topic:私は|time:去年|relation:友達と|destination:日本へ|action:来ました。",
+   "id": "Saya datang ke Jepang bersama teman tahun lalu."
   }
  ],
  "5:3": [
@@ -559,6 +755,14 @@
   {
    "jp": "modifier:<ruby>来週<rt>らいしゅう</rt></ruby>の|time:<ruby>月曜日<rt>げつようび</rt></ruby>に|destination:<ruby>東京<rt>とうきょう</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きます|。",
    "id": "Saya pergi ke Tokyo pada hari Senin depan."
+  },
+  {
+   "jp": "time:七月に|destination:日本へ|action:来ます。",
+   "id": "Saya datang ke Jepang bulan Juli."
+  },
+  {
+   "jp": "topic:私は|time:七月十五日に|relation:家族と|destination:日本へ|action:来ます。",
+   "id": "Saya datang ke Jepang bersama keluarga tanggal 15 Juli."
   }
  ],
  "5:4": [
@@ -577,6 +781,14 @@
   {
    "jp": "relation:<ruby>母<rt>はは</rt></ruby>の|topic:<ruby>誕生日<rt>たんじょうび</rt></ruby>は|time:<ruby>十二月十日<rt>じゅうにがつとおか</rt></ruby>|polite:です|。",
    "id": "Ulang tahun ibu saya tanggal 10 Desember."
+  },
+  {
+   "jp": "modifier:私の|topic:誕生日は|time:三月|time:です。",
+   "id": "Ulang tahun saya bulan Maret."
+  },
+  {
+   "jp": "modifier:私の|topic:誕生日は|time:三月二十日|time:です。",
+   "id": "Ulang tahun saya tanggal 20 Maret."
   }
  ],
  "5:5": [
@@ -637,6 +849,14 @@
   {
    "jp": "relation:<ruby>休<rt>やす</rt></ruby>みの|time:<ruby>日<rt>ひ</rt></ruby>に|object:<ruby>本<rt>ほん</rt></ruby>を|action:<ruby>読<rt>よ</rt></ruby>みます|。",
    "id": "Pada hari libur saya membaca buku."
+  },
+  {
+   "jp": "time:毎朝|object:パンを|action:食べます。",
+   "id": "Setiap pagi saya makan roti."
+  },
+  {
+   "jp": "topic:私は|time:毎朝|relation:友達と|object:パンを|action:食べます。",
+   "id": "Saya makan roti bersama teman setiap pagi."
   }
  ],
  "6:1": [
@@ -659,6 +879,10 @@
   {
    "jp": "time:<ruby>昨日<rt>きのう</rt></ruby>|、|object:サッカーを|action:しました|。",
    "id": "Kemarin saya bermain sepak bola."
+  },
+  {
+   "jp": "time:日曜日に|object:テニスを|action:します。",
+   "id": "Saya bermain tenis hari Minggu."
   }
  ],
  "6:2": [
@@ -677,6 +901,14 @@
   {
    "jp": "location:<ruby>学校<rt>がっこう</rt></ruby>で|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>勉強<rt>べんきょう</rt></ruby>します|。",
    "id": "Saya belajar bahasa Jepang di sekolah."
+  },
+  {
+   "jp": "location:食堂で|object:パンを|action:食べます。",
+   "id": "Saya makan roti di kantin."
+  },
+  {
+   "jp": "time:毎朝|location:食堂で|object:パンを|action:食べます。",
+   "id": "Setiap pagi saya makan roti di kantin."
   }
  ],
  "6:3": [
@@ -695,6 +927,14 @@
   {
    "jp": "modifier:いっしょに|object:<ruby>昼<rt>ひる</rt></ruby>ごはんを|action:<ruby>食<rt>た</rt></ruby>べ|question:ませんか|。",
    "id": "Maukah kamu makan siang bersama?"
+  },
+  {
+   "jp": "time:日曜日に|relation:いっしょに|object:映画を|qmark:見ませんか。",
+   "id": "Maukah kita menonton film hari Minggu?"
+  },
+  {
+   "jp": "relation:いっしょに|object:映画を|qmark:見ませんか。",
+   "id": "Maukah kita menonton film?"
   }
  ],
  "6:4": [
@@ -713,6 +953,14 @@
   {
    "jp": "modifier:いっしょに|destination:<ruby>図書館<rt>としょかん</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きましょう|。",
    "id": "Ayo pergi ke perpustakaan bersama-sama."
+  },
+  {
+   "jp": "object:昼ごはんを|action:食べ|qmark:ましょう。",
+   "id": "Ayo makan siang."
+  },
+  {
+   "jp": "location:食堂で|relation:いっしょに|object:昼ごはんを|action:食べ|qmark:ましょう。",
+   "id": "Ayo makan siang di kantin bersama-sama."
   }
  ],
  "6:5": [
@@ -731,6 +979,14 @@
   {
    "jp": "action:<ruby>晩<rt>ばん</rt></ruby>ごはんを <ruby>食<rt>た</rt></ruby>べます|。|relation:それから|、|object:<ruby>宿題<rt>しゅくだい</rt></ruby>を|action:します|。",
    "id": "Saya makan malam. Setelah itu, saya mengerjakan PR."
+  },
+  {
+   "jp": "object:朝ごはんを|action:食べます。|relation:それから、|object:新聞を|action:読みます。",
+   "id": "Saya makan sarapan, setelah itu, membaca koran."
+  },
+  {
+   "jp": "topic:私は|time:毎朝|object:朝ごはんを|action:食べます。|relation:それから、|object:新聞を|action:読みます。",
+   "id": "Saya setiap pagi makan sarapan, setelah itu, saya membaca koran."
   }
  ],
  "6:6": [
@@ -753,6 +1009,10 @@
   {
    "jp": "location:<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>には|question:<ruby>何<rt>なに</rt></ruby>も|action:ありません|。",
    "id": "Di dalam kulkas tidak ada apa-apa."
+  },
+  {
+   "jp": "time:今日は|object:何も|action:食べません。",
+   "id": "Hari ini saya tidak makan apa pun."
   }
  ],
  "7:0": [
@@ -771,6 +1031,14 @@
   {
    "jp": "method:スプーンで|object:スープを|action:<ruby>飲<rt>の</rt></ruby>みます|。",
    "id": "Saya minum sup dengan sendok."
+  },
+  {
+   "jp": "method:ペンで|object:手紙を|action:書きます。",
+   "id": "Saya menulis surat dengan pena."
+  },
+  {
+   "jp": "topic:私は|time:毎日|method:ペンで|object:手紙を|action:書きます。",
+   "id": "Saya menulis surat dengan pena setiap hari."
   }
  ],
  "7:1": [
@@ -789,6 +1057,14 @@
   {
    "jp": "method:<ruby>日本語<rt>にほんご</rt></ruby>で|action:<ruby>質問<rt>しつもん</rt></ruby>します|。",
    "id": "Saya bertanya dalam bahasa Jepang."
+  },
+  {
+   "jp": "relation:友達と|method:日本語で|action:話します。",
+   "id": "Saya berbicara dalam bahasa Jepang bersama teman."
+  },
+  {
+   "jp": "topic:私は|location:会社で|relation:友達と|method:日本語で|action:話します。",
+   "id": "Saya berbicara dalam bahasa Jepang bersama teman di kantor."
   }
  ],
  "7:2": [
@@ -807,6 +1083,14 @@
   {
    "jp": "topic:「おはよう」は|method:<ruby>英語<rt>えいご</rt></ruby>で|predicate:「Good morning」|polite:です|。",
    "id": "“Ohayou” dalam bahasa Inggris adalah “Good morning”."
+  },
+  {
+   "jp": "topic:「ありがとう」は|predicate:「Thank you」|predicate:です。",
+   "id": "“Arigatou” adalah “Thank you”."
+  },
+  {
+   "jp": "topic:「ありがとう」は|method:英語で|question:何|qmark:ですか。",
+   "id": "“Arigatou” dalam bahasa Inggris disebut apa?"
   }
  ],
  "7:3": [
@@ -825,6 +1109,14 @@
   {
    "jp": "topic:<ruby>父<rt>ちち</rt></ruby>は|destination:<ruby>母<rt>はは</rt></ruby>に|object:<ruby>花<rt>はな</rt></ruby>を|action:あげました|。",
    "id": "Ayah memberikan bunga kepada ibu."
+  },
+  {
+   "jp": "destination:母に|object:花を|action:あげます。",
+   "id": "Saya memberikan bunga kepada ibu."
+  },
+  {
+   "jp": "topic:私は|destination:母に|object:花を|action:あげます。",
+   "id": "Saya memberikan bunga kepada ibu."
   }
  ],
  "7:4": [
@@ -843,6 +1135,14 @@
   {
    "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|relation:<ruby>友達<rt>ともだち</rt></ruby>から|object:<ruby>手紙<rt>てがみ</rt></ruby>を|action:もらいました|。",
    "id": "Saya menerima surat dari teman."
+  },
+  {
+   "jp": "relation:友達に|object:花を|action:もらいます。",
+   "id": "Saya menerima bunga dari teman."
+  },
+  {
+   "jp": "topic:私は|relation:友達に|object:花を|action:もらいます。",
+   "id": "Saya menerima bunga dari teman."
   }
  ],
  "7:5": [
@@ -861,6 +1161,10 @@
   {
    "jp": "time:もう|object:<ruby>宿題<rt>しゅくだい</rt></ruby>を|action:しました|question:か|。",
    "id": "Apakah kamu sudah mengerjakan PR?"
+  },
+  {
+   "jp": "time:もう|object:昼ごはんを|action:食べました|qmark:か。",
+   "id": "Apakah kamu sudah makan siang?"
   }
  ],
  "8:0": [
@@ -915,6 +1219,10 @@
   {
    "jp": "topic:これは|modifier:<ruby>小<rt>ちい</rt></ruby>さい|predicate:<ruby>部屋<rt>へや</rt></ruby>|polite:です|。",
    "id": "Ini adalah kamar yang kecil."
+  },
+  {
+   "jp": "topic:これは|modifier:高い|predicate:本です。",
+   "id": "Ini adalah buku yang mahal."
   }
  ],
  "8:3": [
@@ -933,6 +1241,10 @@
   {
    "jp": "modifier:この|topic:<ruby>映画<rt>えいが</rt></ruby>は|predicate:あまり おもしろくない|polite:です|。",
    "id": "Film ini tidak terlalu menarik."
+  },
+  {
+   "jp": "topic:この車は|modifier:あまり|predicate:高くないです。",
+   "id": "Mobil ini tidak terlalu mahal."
   }
  ],
  "8:4": [
@@ -983,6 +1295,14 @@
   {
    "jp": "modifier:この|topic:レストランは|predicate:<ruby>安<rt>やす</rt></ruby>い|polite:です|relation:が、|predicate:おいしい|polite:です|。",
    "id": "Restoran ini murah, tetapi makanannya enak."
+  },
+  {
+   "jp": "topic:日本の食べ物は|relation:おいしいですが、|quantity:とても|predicate:高いです。",
+   "id": "Makanan Jepang enak, tetapi harganya sangat mahal."
+  },
+  {
+   "jp": "topic:日本の食べ物は|relation:おいしいですが、|predicate:高いです。",
+   "id": "Makanan Jepang enak, tetapi harganya mahal."
   }
  ],
  "8:7": [
@@ -1001,6 +1321,14 @@
   {
    "jp": "time:<ruby>今日<rt>きょう</rt></ruby>は|predicate:<ruby>暑<rt>あつ</rt></ruby>い|polite:です|。|relation:そして、|topic:<ruby>天気<rt>てんき</rt></ruby>が|predicate:いい|polite:です|。",
    "id": "Hari ini panas. Selain itu, cuacanya bagus."
+  },
+  {
+   "jp": "topic:ミラーさんは|predicate:ハンサムです。|relation:そして、|quantity:とても|predicate:親切です。",
+   "id": "Miller tampan. Dan dia sangat baik hati."
+  },
+  {
+   "jp": "topic:ミラーさんは|predicate:ハンサムです。|relation:そして、|predicate:親切です。",
+   "id": "Miller tampan. Dan dia baik hati."
   }
  ],
  "8:8": [
@@ -1033,6 +1361,14 @@
   {
    "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:コーヒーが|predicate:<ruby>好<rt>す</rt></ruby>き|polite:です|。",
    "id": "Saya suka kopi."
+  },
+  {
+   "jp": "topic:私は|object:りんごが|predicate:好きです。",
+   "id": "Saya suka apel."
+  },
+  {
+   "jp": "topic:私は|object:りんごが|modifier:とても|predicate:好きです。",
+   "id": "Saya sangat suka apel."
   }
  ],
  "9:1": [
@@ -1051,6 +1387,14 @@
   {
    "jp": "topic:<ruby>妹<rt>いもうと</rt></ruby>は|subject:<ruby>料理<rt>りょうり</rt></ruby>が|predicate:<ruby>上手<rt>じょうず</rt></ruby>|polite:です|。",
    "id": "Adik perempuan saya pandai memasak."
+  },
+  {
+   "jp": "topic:田中さんは|object:料理が|modifier:とても|predicate:上手です。",
+   "id": "Tanaka sangat mahir memasak."
+  },
+  {
+   "jp": "topic:田中さんは|object:料理が|predicate:上手です。",
+   "id": "Tanaka mahir memasak."
   }
  ],
  "9:2": [
@@ -1069,6 +1413,14 @@
   {
    "jp": "subject:<ruby>漢字<rt>かんじ</rt></ruby>が|modifier:<ruby>少<rt>すこ</rt></ruby>し|action:<ruby>分<rt>わ</rt></ruby>かります|。",
    "id": "Saya sedikit mengerti kanji."
+  },
+  {
+   "jp": "topic:私は|object:日本語が|action:分かります。",
+   "id": "Saya mengerti bahasa Jepang."
+  },
+  {
+   "jp": "topic:私は|object:日本語が|modifier:少し|action:分かります。",
+   "id": "Saya sedikit mengerti bahasa Jepang."
   }
  ],
  "9:3": [
@@ -1087,6 +1439,14 @@
   {
    "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>車<rt>くるま</rt></ruby>が|action:あります|。",
    "id": "Saya punya mobil."
+  },
+  {
+   "jp": "topic:私は|time:今日|object:時間が|action:あります。",
+   "id": "Saya punya waktu hari ini."
+  },
+  {
+   "jp": "topic:私は|time:日曜日に|object:約束が|action:あります。",
+   "id": "Saya punya janji pada hari Minggu."
   }
  ],
  "9:4": [
@@ -1105,6 +1465,10 @@
   {
    "jp": "predicate:<ruby>忙<rt>いそが</rt></ruby>しい|polite:です|reason:から|、|time:<ruby>今日<rt>きょう</rt></ruby>は|action:<ruby>行<rt>い</rt></ruby>きません|。",
    "id": "Karena sibuk, hari ini saya tidak pergi."
+  },
+  {
+   "jp": "time:今日は|predicate:忙しい|reason:ですから、|action:行きません。",
+   "id": "Hari ini saya sibuk, karena itu saya tidak pergi."
   }
  ],
  "10:0": [
@@ -1123,6 +1487,14 @@
   {
    "jp": "location:<ruby>庭<rt>にわ</rt></ruby>に|subject:<ruby>木<rt>き</rt></ruby>が|action:あります|。",
    "id": "Di taman ada pohon."
+  },
+  {
+   "jp": "location:部屋に|object:机が|action:あります。",
+   "id": "Di kamar ada sebuah meja."
+  },
+  {
+   "jp": "location:部屋に|modifier:大きい|object:机が|action:あります。",
+   "id": "Di kamar ada sebuah meja besar."
   }
  ],
  "10:1": [
@@ -1141,6 +1513,14 @@
   {
    "jp": "location:<ruby>学校<rt>がっこう</rt></ruby>に|subject:<ruby>先生<rt>せんせい</rt></ruby>が|action:います|。",
    "id": "Di sekolah ada guru."
+  },
+  {
+   "jp": "location:庭に|object:犬が|action:います。",
+   "id": "Di halaman ada seekor anjing."
+  },
+  {
+   "jp": "location:庭に|modifier:小さい|object:犬が|action:います。",
+   "id": "Di halaman ada seekor anjing kecil."
   }
  ],
  "10:2": [
@@ -1159,6 +1539,14 @@
   {
    "jp": "relation:<ruby>銀行<rt>ぎんこう</rt></ruby>の|location:<ruby>隣<rt>となり</rt></ruby>に|subject:<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>が|action:あります|。",
    "id": "Di sebelah bank ada kantor pos."
+  },
+  {
+   "jp": "location:部屋に|object:机が|action:あります。",
+   "id": "Di kamar ada sebuah meja."
+  },
+  {
+   "jp": "location:机の上に|object:本が|action:あります。",
+   "id": "Di atas meja ada sebuah buku."
   }
  ],
  "10:3": [
@@ -1177,6 +1565,14 @@
   {
    "jp": "topic:かぎは|relation:<ruby>机<rt>つくえ</rt></ruby>の|location:<ruby>上<rt>うえ</rt></ruby>に|action:あります|。",
    "id": "Kunci berada di atas meja."
+  },
+  {
+   "jp": "location:机の上に|object:本が|action:あります。",
+   "id": "Di atas meja ada sebuah buku."
+  },
+  {
+   "jp": "topic:本は|question:どこに|qmark:ありますか。",
+   "id": "Buku itu ada di mana?"
   }
  ],
  "10:4": [
@@ -1195,6 +1591,14 @@
   {
    "jp": "topic:<ruby>先生<rt>せんせい</rt></ruby>は|location:<ruby>教室<rt>きょうしつ</rt></ruby>に|action:います|。",
    "id": "Guru berada di kelas."
+  },
+  {
+   "jp": "location:会社に|object:田中さんが|action:います。",
+   "id": "Di kantor ada Tanaka."
+  },
+  {
+   "jp": "topic:田中さんは|location:会社に|action:います。",
+   "id": "Tanaka ada di kantor."
   }
  ],
  "10:5": [
@@ -1213,6 +1617,10 @@
   {
    "jp": "location:スーパーには|subject:<ruby>野菜<rt>やさい</rt></ruby>や|subject:<ruby>果物<rt>くだもの</rt></ruby>などが|action:あります|。",
    "id": "Di supermarket ada sayuran, buah-buahan, dan sebagainya."
+  },
+  {
+   "jp": "location:部屋に|object:机や椅子などが|action:あります。",
+   "id": "Di kamar ada beberapa meja, kursi, dan sebagainya."
   }
  ],
  "11:0": [
@@ -3723,6 +4131,14 @@
   {
    "jp": "modifier:ちょっと|subject:<ruby>気分<rt>きぶん</rt></ruby>が|predicate:<ruby>悪<rt>わる</rt></ruby>いんです|。",
    "id": "Saya merasa agak tidak enak badan."
+  },
+  {
+   "jp": "subject:顔色が|predicate:悪いですね。|qmark:どうしたんですか。",
+   "id": "Wajahmu terlihat pucat. Ada apa?"
+  },
+  {
+   "jp": "qmark:どうしたんですか。|subject:おなかが|qmark:痛いんですか。",
+   "id": "Ada apa? Apakah perutmu sakit?"
   }
  ],
  "26:4": [
@@ -4357,6 +4773,14 @@
   {
    "jp": "topic:わたしは|modifier:<ruby>先<rt>さき</rt></ruby>に|action:<ruby>帰<rt>かえ</rt></ruby>ろう。",
    "id": "Saya akan pulang lebih dahulu."
+  },
+  {
+   "jp": "relation:いっしょに|object:昼ご飯を|action:食べよう。",
+   "id": "Ayo kita makan siang bersama."
+  },
+  {
+   "jp": "time:今日は|subject:わたしが|action:料理しよう。",
+   "id": "Hari ini biar saya yang memasak."
   }
  ],
  "31:1": [
@@ -4839,6 +5263,10 @@
   {
    "jp": "method:<ruby>辞書<rt>じしょ</rt></ruby>を <ruby>使<rt>つか</rt></ruby>って、|object:<ruby>新<rt>あたら</rt></ruby>しい <ruby>言葉<rt>ことば</rt></ruby>を|action:<ruby>調<rt>しら</rt></ruby>べます。",
    "id": "Saya mencari kata baru dengan menggunakan kamus."
+  },
+  {
+   "jp": "object:はしを|method:使って、|object:ご飯を|action:食べます。",
+   "id": "Saya makan nasi dengan menggunakan sumpit."
   }
  ],
  "34:3": [
