@@ -640,7 +640,7 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
       {
         label: "Langkah 1 · Inti kalimat",
         hint: "ここ = tempat dekat pembicara.",
-        japanese: [j("ここ", "topic"), j("です。", "topic")],
+        japanese: [j("ここ", "topic"), j("です。", "polite")],
         translation: [j("Di sini.", "topic")],
       },
       {
