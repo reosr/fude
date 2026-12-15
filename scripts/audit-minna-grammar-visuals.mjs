@@ -125,7 +125,7 @@ function visibleTaggedText(value) {
 
 function taggedRoleCounts(value) {
   const counts = new Map();
-  for (const match of String(value ?? "").matchAll(/\\[(\\w):([^\\]]+)\\]/gu)) {
+  for (const match of String(value ?? "").matchAll(/\[(\w):([^\]]+)\]/gu)) {
     counts.set(match[1], (counts.get(match[1]) ?? 0) + 1);
   }
   return counts;
