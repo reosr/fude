@@ -453,20 +453,32 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
   return [segment];
 }
 
-/** Gabungkan segmen sejenis yang bersebelahan, dan tempelkan です／ます ke kata sebelumnya. */
-function normalizeWholeSegment(segment: GrammarColorSegment): GrammarColorSegment {
-  const clean = plainText(segment.text).replace(/[。．、，!?！？\s]/g, "");
-  if (/^(?:です|でした)$/.test(clean)) return { ...segment, role: "polite" };
-  if (/^(?:ですか|でしたか|ますか|ましたか|ませんか|ませんでしたか|でしょうか|か)$/.test(clean)) {
-    return { ...segment, role: "qmark" };
+/** Pisahkan です／でした dari kata sebelumnya, dan ですか／でしたか sebagai penanda tanya sendiri. */
+function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegment[] {
+  const match = segment.text.match(/(ですか|でしたか|です|でした)([。．.]*)$/u);
+  if (!match || match.index === undefined) return [segment];
+
+  const prefix = segment.text.slice(0, match.index);
+  const ending = match[0];
+  const role: GrammarRole = /か/.test(match[1]) ? "qmark" : "polite";
+
+  // Jika segmen hanya berisi penutup, pairId tetap dipakai untuk mencocokkan
+  // padanan terjemahannya. Jika ada kata sebelumnya, pairId tetap pada kata itu.
+  if (!prefix) {
+    return [{ ...segment, text: ending, role, whole: true }];
   }
-  return segment;
+
+  return [
+    { ...segment, text: prefix, whole: true },
+    { text: ending, role, whole: true, ...(segment.note ? { note: segment.note } : {}) },
+  ];
 }
 
+/** Gabungkan segmen sejenis tanpa menempelkan penutup sopan ke kata sebelumnya. */
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const out: GrammarColorSegment[] = [];
   for (const segment of segments.flatMap((segment) =>
-    segment.whole ? [normalizeWholeSegment(segment)] : splitQuestionMark(segment),
+    segment.whole ? splitWholeCopulaEnding(segment) : splitQuestionMark(segment),
   )) {
     const last = out[out.length - 1];
     // です + か (blok terpisah) → satu blok ですか bertanda tanya.
