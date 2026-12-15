@@ -3087,16 +3087,16 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[t:Jam ini] [p:dalam keadaan rusak]."
     ],
     [
-      "[t:ドアは][p:閉まっています]が、[t:窓は][p:開いています]。",
-      "[t:Pintunya] [p:tertutup], tetapi [t:jendelanya] [p:terbuka]."
+      "[t:ドアは][p:閉まっています][r:が、][t:窓は][p:開いています]。",
+      "[t:Pintunya] [p:tertutup], [r:tetapi] [t:jendelanya] [p:terbuka]."
     ],
     [
       "[t:電気は][p:消えています]。[t:テレビは][p:ついています]。",
       "[t:Lampunya] [p:mati]. [t:Televisinya] [p:menyala]."
     ],
     [
-      "[t:この店は][p:閉まっています]が、[t:隣の店は][p:開いています]。",
-      "[t:Toko ini] [p:tutup], tetapi [t:toko sebelah] [p:buka]."
+      "[t:この店は][p:閉まっています][r:が、][t:隣の店は][p:開いています]。",
+      "[t:Toko ini] [p:tutup], [r:tetapi] [t:toko sebelah] [p:buka]."
     ],
     [
       "[t:電車は][p:止まっています]。[t:バスは][p:動いています]。",
