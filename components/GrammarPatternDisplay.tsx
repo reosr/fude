@@ -790,6 +790,8 @@ function segmentRomaji(rawText: string): string {
   // Partikel setelah kata benda (kanji／katakana／さん／kata dasar umum); kata utuh seperti えいが, さかな, とても tidak dipecah.
   kana = kana
     .replace(/([\u0002ァ-ヺー]|さん|ちゃん|くん)([はがをのにでとも])(?![ぁ-ゖ])/g, "$1 $2 ")
+    // Anak-anak: furigana 子（こ） diikuti kana ども; pisahkan partikel setelah seluruh kata.
+    .replace(/(\u0002ども)([はがをもにでとへ])(?![ぁ-ゖ])/g, "$1 $2 ")
     .replace(new RegExp("(^|\\s)(" + STEM_BEFORE_PARTICLE + ")(は|が|を|も|に|で|と|へ|の)(?![ぁ-ゖ])", "g"), "$1$2 $3 ")
     // Waktu makan: 朝／昼／晩 + ご飯 → asa gohan, hiru gohan, ban gohan
     .replace(/(あさ|ひる|ばん)(\u0002)?(?=\u0001?ご)/g, "$1$2 ")
