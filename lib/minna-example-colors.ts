@@ -5,7 +5,7 @@ import type { GrammarColorSegment, GrammarRole } from "@/components/GrammarPatte
 const ROLES: Record<string, GrammarRole> = {
   t: "topic", s: "subject", o: "object", a: "action", p: "predicate", l: "location",
   d: "destination", m: "method", w: "time", n: "quantity", r: "relation",
-  q: "question", x: "modifier", y: "reason", e: "polite",
+  q: "question", x: "modifier", y: "reason", e: "polite", c: "complement",
 };
 
 export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
@@ -3463,12 +3463,12 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[p:Jam] [t:ini] [q:berasal dari negara mana]?"
     ],
     [
-      "[x:この][t:車は][q:どこの][p:車ですか]。",
-      "[p:Mobil] [x:ini] [q:buatan negara mana]?"
+      "[x:この][t:車は][q:どこの車ですか]。",
+      "[t:Mobil] [x:ini] [q:buatan negara mana]?"
     ],
     [
-      "[x:あの][t:カメラは][q:どこの][p:カメラですか]。",
-      "[p:Kamera] [x:itu] [q:buatan negara mana]?"
+      "[x:あの][t:カメラは][q:どこのカメラですか]。",
+      "[t:Kamera] [x:itu] [q:buatan negara mana]?"
     ]
   ],
   "3:5": [
@@ -3506,13 +3506,13 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "5:0": [
     [
       "[w:毎週土曜日に][r:友達の][d:家へ][a:行きます]。",
-      "[w:Setiap hari Sabtu] [t:saya] [a:pergi] [d:ke rumah] [r:teman]."
+      "[w:Setiap hari Sabtu] [c:saya] [a:pergi] [d:ke rumah] [r:teman]."
     ]
   ],
   "5:3": [
     [
       "[x:来週の][w:月曜日に][d:東京へ][a:行きます]。",
-      "[t:Saya] [a:pergi] [d:ke Tokyo] pada [w:hari Senin] [x:depan]."
+      "[c:Saya] [a:pergi] [d:ke Tokyo] pada [w:hari Senin] [x:depan]."
     ]
   ],
   "5:4": [
@@ -3528,7 +3528,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "6:0": [
     [
       "[r:休みの][w:日に][o:本を][a:読みます]。",
-      "Pada [w:hari] [r:libur] [t:saya] [a:membaca] [o:buku]."
+      "Pada [w:hari] [r:libur] [c:saya] [a:membaca] [o:buku]."
     ]
   ],
   "6:6": [
@@ -3591,7 +3591,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "8:5": [
     [
-      "[x:この][t:町は][q:どんな][p:町ですか]。[x:にぎやかな][p:町です]。",
+      "[x:この][t:町は][q:どんな町ですか]。[x:にぎやかな][p:町です]。",
       "[t:Kota] [x:ini] [q:seperti apa]? [p:Kota] [x:yang ramai]."
     ]
   ],
@@ -3631,8 +3631,8 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "9:2": [
     [
-      "[x:この][s:漢字が][m:よく][a:分かりません]。",
-      "[t:Saya] [a:tidak] [m:begitu] [a:mengerti] [s:kanji] [x:ini]."
+      "[x:この][s:漢字が][a:よく分かりません]。",
+      "[c:Saya] [a:tidak begitu mengerti] [s:kanji] [x:ini]."
     ]
   ],
   "10:0": [
@@ -3732,37 +3732,37 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "4:2": [
     [
       "[t:銀行は] [w:九時から] [w:三時まで][e:です]。",
-      "[t:Bank] [p:buka] [w:dari pukul sembilan] [w:sampai pukul tiga]."
+      "[t:Bank] [c:buka] [w:dari pukul sembilan] [w:sampai pukul tiga]."
     ],
     [
       "[t:図書館は] [w:五時まで][e:です]。",
-      "[t:Perpustakaan] [p:buka] [w:sampai pukul lima]."
+      "[t:Perpustakaan] [c:buka] [w:sampai pukul lima]."
     ],
     [
       "[t:店は][w:十時から][w:八時まで][e:です]。",
-      "[t:Toko] [p:buka] [w:dari pukul sepuluh] [w:sampai pukul delapan]."
+      "[t:Toko] [c:buka] [w:dari pukul sepuluh] [w:sampai pukul delapan]."
     ],
     [
       "[t:スーパーは] [x:朝][w:九時から] [x:夜][w:九時まで][e:です]。",
-      "[t:Supermarket] [p:buka] [w:dari pukul sembilan] [x:pagi] [w:sampai pukul sembilan] [x:malam]."
+      "[t:Supermarket] [c:buka] [w:dari pukul sembilan] [x:pagi] [w:sampai pukul sembilan] [x:malam]."
     ]
   ],
   "4:3": [
     [
       "[w:毎朝] [w:六時に] [a:起きます]。",
-      "[w:Setiap pagi] [t:saya] [a:bangun] [w:pukul enam]."
+      "[w:Setiap pagi] [c:saya] [a:bangun] [w:pukul enam]."
     ],
     [
       "[w:十一時に] [a:寝ます]。",
-      "[t:Saya] [a:tidur] [w:pukul sebelas]."
+      "[c:Saya] [a:tidur] [w:pukul sebelas]."
     ],
     [
       "[w:毎晩][w:十時に][a:寝ます]。",
-      "[w:Setiap malam] [t:saya] [a:tidur] [w:pukul sepuluh]."
+      "[w:Setiap malam] [c:saya] [a:tidur] [w:pukul sepuluh]."
     ],
     [
       "[w:毎朝] [w:七時に] [o:朝ごはんを] [a:食べます]。",
-      "[w:Setiap pagi] [t:saya] [a:makan] [o:sarapan] [w:pukul tujuh]."
+      "[w:Setiap pagi] [c:saya] [a:makan] [o:sarapan] [w:pukul tujuh]."
     ]
   ],
   "4:4": [
@@ -3772,7 +3772,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:毎日] [w:一時から] [w:二時まで] [a:勉強します]。",
-      "[w:Setiap hari] [t:saya] [a:belajar] [w:dari pukul satu] [w:sampai pukul dua]."
+      "[w:Setiap hari] [c:saya] [a:belajar] [w:dari pukul satu] [w:sampai pukul dua]."
     ],
     [
       "[t:私たちは][x:午前][w:九時から][x:午後][w:六時まで][a:働きます]。",
@@ -3780,25 +3780,25 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[l:学校で] [w:毎日] [w:八時から] [w:三時まで] [a:勉強します]。",
-      "[t:Saya] [a:belajar] [l:di sekolah] [w:setiap hari] [w:dari pukul delapan] [w:sampai tiga]."
+      "[c:Saya] [a:belajar] [l:di sekolah] [w:setiap hari] [w:dari pukul delapan] [w:sampai tiga]."
     ]
   ],
   "4:5": [
     [
       "[w:毎日] [a:勉強します]。",
-      "[t:Saya] [a:belajar] [w:setiap hari]. (Vます: kebiasaan positif)"
+      "[c:Saya] [a:belajar] [w:setiap hari]. (Vます: kebiasaan positif)"
     ],
     [
       "[t:明日は] [a:働きません]。",
-      "[t:Besok] [t:saya] [a:tidak bekerja]. (Vません: negatif kini/masa depan)"
+      "[t:Besok] [c:saya] [a:tidak bekerja]. (Vません: negatif kini/masa depan)"
     ],
     [
       "[w:昨日] [a:働きました]。",
-      "[w:Kemarin] [t:saya] [a:bekerja]. (Vました: positif lampau)"
+      "[w:Kemarin] [c:saya] [a:bekerja]. (Vました: positif lampau)"
     ],
     [
       "[t:昨日は] [a:勉強しませんでした]。",
-      "[t:Kemarin] [t:saya] [a:tidak belajar]. (Vませんでした: negatif lampau)"
+      "[t:Kemarin] [c:saya] [a:tidak belajar]. (Vませんでした: negatif lampau)"
     ]
   ]
 };

@@ -123,6 +123,14 @@ function visibleTaggedText(value) {
     .normalize("NFC");
 }
 
+function taggedRoleCounts(value) {
+  const counts = new Map();
+  for (const match of String(value ?? "").matchAll(/\\[(\\w):([^\\]]+)\\]/gu)) {
+    counts.set(match[1], (counts.get(match[1]) ?? 0) + 1);
+  }
+  return counts;
+}
+
 const base = extractObjectKeys(visualSource, "export const MINNA_GRAMMAR_VISUALS", "const MINNA_ADDITIONAL_VISUALS");
 const additional = extractObjectKeys(visualSource, "const MINNA_ADDITIONAL_VISUALS", "const MINNA_WORD_LEVEL_VISUALS");
 const wordLevel = extractObjectKeys(visualSource, "const MINNA_WORD_LEVEL_VISUALS", "export function getMinnaGrammarVisual");
@@ -156,6 +164,7 @@ const staleGuides = sorted([...formulaGuideKeys].filter((key) => !allPatternKeys
 const staleColorConfigs = sorted([...colorKeys].filter((key) => !allPatternKeys.has(key)));
 const colorMappings = parseColorMappings(colorSource);
 const invalidColorMappings = [];
+const roleAlignmentErrors = [];
 let totalColorMapEntries = 0;
 for (const [key, entries] of Object.entries(colorMappings)) {
   const pattern = patternByKey.get(key);
@@ -169,6 +178,23 @@ for (const [key, entries] of Object.entries(colorMappings)) {
       visibleHtml(item.id ?? item.translation ?? "") === visibleTaggedText(translationTag),
     );
     if (!matchesSource) invalidColorMappings.push({ key, entryIndex });
+
+    // Pemeriksaan pasangan per peran diberlakukan pada fondasi Bab 1–10.
+    // Penutup sopan です (e) dan terjemahan tambahan (c) memang tidak selalu
+    // punya blok pasangan Jepang satu-banding-satu.
+    if (Number(key.split(":")[0]) <= 10) {
+      const japaneseRoles = taggedRoleCounts(japaneseTag);
+      const translationRoles = taggedRoleCounts(translationTag);
+      const roles = new Set([...japaneseRoles.keys(), ...translationRoles.keys()]);
+      for (const role of roles) {
+        if (role === "e" || role === "c") continue;
+        const japaneseCount = japaneseRoles.get(role) ?? 0;
+        const translationCount = translationRoles.get(role) ?? 0;
+        if (japaneseCount !== translationCount) {
+          roleAlignmentErrors.push({ key, entryIndex, role, japaneseCount, translationCount });
+        }
+      }
+    }
   }
 }
 
@@ -231,6 +257,7 @@ const report = {
     colorConfigKeys: colorKeys.size,
     colorMapEntries: totalColorMapEntries,
     invalidColorMapEntries: invalidColorMappings.length,
+    roleAlignmentErrors: roleAlignmentErrors.length,
     manualExampleSegments: segmentRefs.length,
     explicitPairWordCalls: pairWordCalls,
   },
@@ -240,6 +267,7 @@ const report = {
     staleFormulaGuides: staleGuides,
     staleColorConfigs,
     invalidColorMapEntries: invalidColorMappings,
+    roleAlignmentErrors,
     invalidExampleSegmentRefs: badSegmentRefs,
     exampleSegmentTextMismatches: segmentTextMismatches,
   },
@@ -252,7 +280,7 @@ if (asJson) {
   console.log("AUDIT VISUAL GRAMMAR MINNA NO NIHONGO");
   console.log("Bab: " + report.summary.chapters + " | Pola: " + totalPatterns + " | Contoh: " + totalExamples);
   console.log("Konfigurasi visual: " + allVisualKeys.size + " | Tanpa konfigurasi khusus: " + missingVisuals.length + " | Konfigurasi usang: " + staleVisuals.length);
-  console.log("Peta warna: " + totalColorMapEntries + " entri (" + invalidColorMappings.length + " tidak cocok) | Segmentasi manual: " + segmentRefs.length + " | pairWord eksplisit: " + pairWordCalls);
+  console.log("Peta warna: " + totalColorMapEntries + " entri (" + invalidColorMappings.length + " tidak cocok) | pasangan peran Bab 1–10: " + roleAlignmentErrors.length + " selisih | Segmentasi manual: " + segmentRefs.length);
   console.log("\nBab | Pola | Visual | Fallback | Contoh | Segmentasi manual");
   for (const row of chapterRows) {
     console.log(
@@ -272,7 +300,7 @@ if (asJson) {
   if (segmentTextMismatches.length) console.log("Teks segmentasi tidak cocok: " + segmentTextMismatches.length);
 }
 
-const structuralErrors = base.duplicates.length + additional.duplicates.length + wordLevel.duplicates.length + badSegmentRefs.length + invalidColorMappings.length;
+const structuralErrors = base.duplicates.length + additional.duplicates.length + wordLevel.duplicates.length + badSegmentRefs.length + invalidColorMappings.length + roleAlignmentErrors.length;
 if (checkStructure && structuralErrors > 0) {
   console.error("Audit struktur gagal: " + structuralErrors + " masalah referensi/duplikasi.");
   process.exitCode = 1;
