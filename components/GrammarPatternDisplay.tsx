@@ -1608,7 +1608,9 @@ function ColorSegments({
     );
   }
 
-  if (hasTurns && !fit) {
+  // Setiap giliran percakapan harus punya baris sendiri, termasuk mode fit.
+  // Sebelumnya mode fit melewati cabang ini sehingga A dan B kembali sejajar.
+  if (hasTurns) {
     const nodes = render(true);
     const rows: { label: string; nodes: ReactNode[] }[] = [];
     turns.forEach((t, i) => {
