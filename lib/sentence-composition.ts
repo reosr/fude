@@ -719,10 +719,14 @@ function standaloneRoleFor(token: string, previous?: GrammarColorSegment): Gramm
   return undefined;
 }
 
-function roleForSlotWithOriginal(inner: string, originalRole?: GrammarRole): GrammarRole | undefined {
+function roleForSlotWithOriginal(inner: string, originalRole?: GrammarRole, tailToken?: string): GrammarRole | undefined {
   // Slot generik [KB] mengikuti peran asli segmennya: hanya segmen bertanda は
   // yang berwarna topik; objek を, penerima に, penerang の, dst. warnanya sendiri.
   if (inner.startsWith("KB")) {
+    const tail = tailToken?.replace(/[。、！？!?]*$/u, "");
+    if (tail === "は") return "topic";
+    if (tail === "が") return "subject";
+    if (tail === "を") return "object";
     return originalRole && originalRole !== "complement" ? originalRole : "topic";
   }
   if (/^Tempat/u.test(inner)) {
@@ -740,12 +744,22 @@ function colorizeFormula(pieces: FormulaPiece[]): GrammarColorSegment[] {
   const segments: GrammarColorSegment[] = [];
   for (const piece of pieces) {
     const tokens = piece.text.match(/\[[^\]]+\]|[^\s\[\]]+|\s+/gu) ?? [];
-    for (const token of tokens) {
+    for (let tokenIndex = 0; tokenIndex < tokens.length; tokenIndex++) {
+      const token = tokens[tokenIndex];
       if (!token || !token.trim()) continue;
 
       if (token.startsWith("[") && token.endsWith("]")) {
         const inner = token.slice(1, -1);
-        const role = roleForSlotWithOriginal(inner, piece.role);
+        // Partikel ekor pertama setelah slot ini menentukan warna slot generik [KB].
+        let tailToken: string | undefined;
+        for (let look = tokenIndex + 1; look < tokens.length; look++) {
+          const peek = tokens[look];
+          if (!peek?.trim()) continue;
+          if (peek.startsWith("[")) break;
+          tailToken = peek;
+          break;
+        }
+        const role = roleForSlotWithOriginal(inner, piece.role, tailToken);
         segments.push({ text: token, ...(role ? { role } : {}), split: true });
         continue;
       }
