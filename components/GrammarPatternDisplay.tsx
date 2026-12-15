@@ -157,22 +157,22 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   predicate: "#FACC15",
   action: "#4ADE80",
   object: "#F87171",
-  subject: "#F9A8D4",
-  reason: "#D9A45B",
+  subject: "#FDA4AF",
+  reason: "#C2703D",
   destination: "#7DD3FC",
   location: "#F472B6",
   method: "#FB923C",
   time: "#60A5FA",
   quantity: "#A3E635",
-  adverb: "#34D399",
-  relation: "#C4B5FD",
+  adverb: "#22D3EE",
+  relation: "#F0ABFC",
   question: "#FBBF5C",
   // Penanda pertanyaan: か／ですか memakai pink raspberry yang konsisten.
-  qmark: "#FF4D8D",
+  qmark: "#E11D63",
   // Penutup sopan です／でした memakai abu-abu terang agar jelas berbeda dari warna topik.
   polite: "#E2E8F0",
-  modifier: "#FF6B35", // jingga bata vivid: beda dari merah (objek), kuning (keterangan), dan oranye (sarana)
-  complement: "#818CF8", // indigo vivid: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
+  modifier: "#EA580C", // jingga bata pekat: beda dari merah (objek), kuning (keterangan), dan oranye (sarana)
+  complement: "#C084FC", // ungu vivid: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
 };
 
 /** Warna kartu per langkah pada "Cara menyusun kalimat"; tiap langkah terlihat berbeda. */
