@@ -5,7 +5,7 @@ import {
   type GrammarRole,
 } from "@/components/GrammarPatternDisplay";
 
-type RawPracticeItem = { jp: string; id: string };
+type RawPracticeItem = { jp: string; id: string; distractors?: string[] };
 
 const PRACTICE_BANK = bank as Record<string, RawPracticeItem[]>;
 
@@ -29,8 +29,12 @@ function parseSegments(raw: string): GrammarColorSegment[] {
 export function getPracticeSentences(
   bab: number,
   patternIndex: number,
-): { segments: GrammarColorSegment[]; translation: string }[] | undefined {
+): { segments: GrammarColorSegment[]; translation: string; distractors?: string[] }[] | undefined {
   const items = PRACTICE_BANK[`${bab}:${patternIndex}`];
   if (!items?.length) return undefined;
-  return items.map((item) => ({ segments: parseSegments(item.jp), translation: item.id }));
+  return items.map((item) => ({
+    segments: parseSegments(item.jp),
+    translation: item.id,
+    ...(item.distractors?.length ? { distractors: item.distractors } : {}),
+  }));
 }

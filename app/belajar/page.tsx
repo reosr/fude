@@ -1183,7 +1183,7 @@ const playAudio = () => {
                     </div>
                   )}
                   {exerciseSentences.length > 0 && (
-                    <WordArrangeExercise sentences={exerciseSentences} />
+                    <WordArrangeExercise sentences={exerciseSentences} bab={babData.bab} />
                   )}
                   <SentencePractice
                     key={`${babData.level}-${babData.chapterNumber ?? babData.bab}-${i}`}

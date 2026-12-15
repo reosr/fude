@@ -114,11 +114,16 @@ function toTiles(segments: GrammarColorSegment[]): Tile[] {
   for (const segment of segments) {
     const text = segment.text.trim();
     if (!text) continue;
-    if (/^[。、！？!?.,]+$/u.test(text) && tiles.length) {
-      tiles[tiles.length - 1] = { ...tiles[tiles.length - 1], text: tiles[tiles.length - 1].text + text };
-      continue;
+    // Satu segmen frasa dapat berisi beberapa kartu (spasi/koma pemisah):
+    // pecah supaya jumlah kartu mengikuti panjang kalimatnya, bukan jumlah segmennya.
+    const parts = text.split(/(?<=[\s、])/u).map((part) => part.trim()).filter(Boolean);
+    for (const part of parts) {
+      if (/^[。、！？!?.,]+$/u.test(part) && tiles.length) {
+        tiles[tiles.length - 1] = { ...tiles[tiles.length - 1], text: tiles[tiles.length - 1].text + part };
+        continue;
+      }
+      tiles.push({ id: tiles.length, text: part, role: segment.role });
     }
-    tiles.push({ id: tiles.length, text, role: segment.role });
   }
   return tiles;
 }
@@ -691,10 +696,13 @@ function ArrangeOne({
 export default function WordArrangeExercise({
   sentences,
   questionCount = 5,
+  bab,
 }: {
   sentences: ArrangeSentence[];
   /** Jumlah soal per sesi. Jika bank soal lebih banyak, yang tampil dipilih acak. */
   questionCount?: number;
+  /** Nomor bab sumber soal; bab lebih tinggi memilih soal yang lebih panjang. */
+  bab?: number;
 }) {
   const fullPool = useMemo(() => {
     const seen = new Set<string>();
@@ -716,10 +724,20 @@ export default function WordArrangeExercise({
   const [seed] = useState(() => Math.floor(Math.random() * 2147483647) + 1);
 
   // Soal dipilih acak dari bank; hasilnya stabil untuk seed dan putaran yang sama.
-  const pool = useMemo(
-    () => pickRandom(fullPool, questionCount, seed + cycle * 7919),
-    [fullPool, questionCount, seed, cycle],
-  );
+  // Bab yang lebih tinggi memprioritaskan soal dengan kartu lebih banyak (kalimat
+  // lebih panjang), dari separuh bank terpanjang agar tetap bervariasi.
+  const pool = useMemo(() => {
+    const targetTiles = bab === undefined ? 3 : bab >= 36 ? 6 : bab >= 21 ? 5 : bab >= 11 ? 4 : 3;
+    let source = fullPool;
+    if (targetTiles > 3 && fullPool.length > questionCount) {
+      const byLength = [...fullPool].sort(
+        (a, b) => toTiles(b.segments).length - toTiles(a.segments).length,
+      );
+      const preferred = byLength.filter((sentence) => toTiles(sentence.segments).length >= targetTiles);
+      source = preferred.length >= 3 ? preferred : byLength.slice(0, Math.max(questionCount, Math.ceil(byLength.length / 2)));
+    }
+    return pickRandom(source, questionCount, seed + cycle * 7919);
+  }, [fullPool, questionCount, seed, cycle, bab]);
 
   if (!pool.length) return null;
 
