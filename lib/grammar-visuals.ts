@@ -4626,6 +4626,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("KK · Negatif lampau (bentuk なかった)", [
         s("KB1 は", "topic"), s(" + "), s("行きませんでした", "action"), s(" → "), s("行かなかった。", "predicate"),
       ]),
+      formulaRow("Contoh lain: 食べる", [
+        s("KB1 は", "topic"), s(" + "), s("食べます", "action"), s(" → "), s("食べる／食べない／食べた／食べなかった。", "predicate"),
+      ]),
     ],
     formulaTables: [MINNA_PLAIN_VERB_TABLE],
   },
@@ -4647,6 +4650,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Pengecualian: いい (dasar よく-)", [
         s("KB1 は", "topic"), s(" + "), s("いい", "modifier"), s(" → "), s("よくない／よかった／よくなかった。", "predicate"),
       ]),
+      formulaRow("Contoh lain: 安い", [
+        s("KB1 は", "topic"), s(" + "), s("安い", "modifier"), s(" → "), s("安い／安くない／安かった／安くなかった。", "predicate"),
+      ]),
     ],
     formulaTables: [MINNA_PLAIN_I_ADJECTIVE_TABLE],
   },
@@ -4665,6 +4671,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("KS-な · Negatif lampau (+ じゃなかった)", [
         s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → "), s("静かじゃなかった。", "predicate"),
       ]),
+      formulaRow("Contoh lain: 便利", [
+        s("KB1 は", "topic"), s(" + "), s("便利", "modifier"), s(" → "), s("便利だ／便利じゃない／便利だった／便利じゃなかった。", "predicate"),
+      ]),
     ],
     formulaTables: [MINNA_PLAIN_NA_ADJECTIVE_TABLE],
   },
@@ -4682,6 +4691,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       ]),
       formulaRow("KB · Negatif lampau (+ じゃなかった)", [
         s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → "), s("学生じゃなかった。", "predicate"),
+      ]),
+      formulaRow("Contoh lain: 先生", [
+        s("KB1 は", "topic"), s(" + "), s("先生", "subject"), s(" → "), s("先生だ／先生じゃない／先生だった／先生じゃなかった。", "predicate"),
       ]),
     ],
     formulaTables: [MINNA_PLAIN_NOUN_TABLE],
