@@ -435,11 +435,6 @@ function formulaAbbreviations(segments?: Array<GrammarColorSegment | string>): s
   if (has("KS") && !hasKsI && !hasKsNa) out.push("KS = kata sifat (adjektiva)");
   if (/KK～て/u.test(text)) out.push("KK～て = kata kerja bentuk て");
   if (has("KT")) out.push("KT = kata tanya");
-  if (has("Tmp") || /Tempat/u.test(text)) out.push("Tmp = tempat");
-  if (has("Wkt") || /Waktu/u.test(text)) out.push("Wkt = keterangan waktu");
-  if (has("Srn") || /Sarana/u.test(text)) out.push("Srn = sarana/alat");
-  if (has("Jml") || /Jumlah/u.test(text)) out.push("Jml = jumlah");
-  if (has("Kls") || /Klausa/u.test(text)) out.push("Kls = klausa (anak kalimat)");
   return out;
 }
 
@@ -692,10 +687,28 @@ const AMARI_NEGATIVE_PREDICATE =
   /(?:ませんでした|じゃありませんでした|ではありませんでした|じゃありません|ではありません|じゃなかった|ではなかった|じゃない|ではない|なかった|くなかった|くない|なさそう|ません|ない|なくて|なく|ず|ぬ)/u;
 
 /** Gabungkan segmen sejenis tanpa menempelkan penutup sopan ke kata sebelumnya. */
+/** Anak panah perubahan selalu berdiri sendiri di luar warna blok (berlaku di semua rumus). */
+function splitArrowSegments(segment: GrammarColorSegment): GrammarColorSegment[] {
+  if (!segment.text.includes("→")) return [segment];
+  const parts = segment.text.split(/(→)/g);
+  if (parts.length <= 1) return [segment];
+  const out: GrammarColorSegment[] = [];
+  for (const part of parts) {
+    if (part === "→") {
+      out.push({ text: " → ", split: true });
+    } else if (part.trim()) {
+      out.push({ ...segment, text: part.trim(), split: true });
+    }
+  }
+  return out.length ? out : [segment];
+}
+
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
-  const normalized = segments.flatMap((segment) =>
-    segment.whole ? splitWholeCopulaEnding(segment) : splitQuestionMark(segment),
-  );
+  const normalized = segments
+    .flatMap((segment) =>
+      segment.whole ? splitWholeCopulaEnding(segment) : splitQuestionMark(segment),
+    )
+    .flatMap(splitArrowSegments);
   const out: GrammarColorSegment[] = [];
 
   for (let i = 0; i < normalized.length; i += 1) {

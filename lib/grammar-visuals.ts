@@ -4408,6 +4408,18 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "action",
     formulaRows: [
       formulaRow("Larangan dalam bentuk permintaan sopan", [s("V bentuk ない", "action"), s(" + でください", "polite")]),
+      formulaRow("Contoh pembentukan: 行く", [
+        s("行く", "action"), s(" → "), s("行かない", "action"), s(" → "), s("行かないでください。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: 食べる", [
+        s("食べる", "action"), s(" → "), s("食べない", "action"), s(" → "), s("食べないでください。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: 来る", [
+        s("来る", "action"), s(" → "), s("来ない", "action"), s(" → "), s("来ないでください。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: 寝る", [
+        s("寝る", "action"), s(" → "), s("寝ない", "action"), s(" → "), s("寝ないでください。", "predicate"),
+      ]),
     ],
     formulaTables: [MINNA_NAI_FORM_TABLE],
   },
@@ -4415,6 +4427,24 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "action",
     formulaRows: [
       formulaRow("Menyatakan kewajiban", [s("V bentuk ない", "action"), s(" → hilangkan い + ければなりません", "predicate")]),
+      formulaRow("Contoh pembentukan: 行く", [
+        s("行く", "action"), s(" → "), s("行かない", "action"), s(" → "), s("行かなければなりません。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: 飲む", [
+        s("飲む", "action"), s(" → "), s("飲まない", "action"), s(" → "), s("飲まなければなりません。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: 食べる", [
+        s("食べる", "action"), s(" → "), s("食べない", "action"), s(" → "), s("食べなければなりません。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: 来る", [
+        s("来る", "action"), s(" → "), s("来ない", "action"), s(" → "), s("来なければなりません。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: 寝る", [
+        s("寝る", "action"), s(" → "), s("寝ない", "action"), s(" → "), s("寝なければなりません。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: する", [
+        s("する", "action"), s(" → "), s("しない", "action"), s(" → "), s("しなければなりません。", "predicate"),
+      ]),
       formulaRow("Bentuk alternatif", [s("Vなければいけません", "predicate")]),
     ],
   },
@@ -4422,6 +4452,18 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "action",
     formulaRows: [
       formulaRow("Menyatakan tidak wajib", [s("V bentuk ない", "action"), s(" → hilangkan い + くてもいいです", "predicate")]),
+      formulaRow("Contoh pembentukan: 行く", [
+        s("行く", "action"), s(" → "), s("行かない", "action"), s(" → "), s("行かなくてもいいです。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: 食べる", [
+        s("食べる", "action"), s(" → "), s("食べない", "action"), s(" → "), s("食べなくてもいいです。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: 来る", [
+        s("来る", "action"), s(" → "), s("来ない", "action"), s(" → "), s("来なくてもいいです。", "predicate"),
+      ]),
+      formulaRow("Contoh pembentukan: 寝る", [
+        s("寝る", "action"), s(" → "), s("寝ない", "action"), s(" → "), s("寝なくてもいいです。", "predicate"),
+      ]),
     ],
   },
   "17:3": {
