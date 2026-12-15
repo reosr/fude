@@ -62,7 +62,28 @@ export type GrammarFormulaTable = {
   layout?: "te-form";
 };
 
+export type GrammarSentenceBuildStep = {
+  /** Judul langkah, mis. "Langkah 1 · Inti kalimat". */
+  label: string;
+  /** Penjelasan singkat apa yang ditambahkan; boleh menyebut pola dari bab sebelumnya. */
+  hint?: string;
+  /** Penanda pola dari bab lain yang dipakai ulang di langkah ini, mis. "Bab 5". */
+  reuse?: string[];
+  japanese: GrammarColorSegment[];
+  translation: GrammarColorSegment[];
+};
+
+export type GrammarSentenceBuild = {
+  /** Kalimat pengantar singkat di atas langkah-langkah. */
+  intro?: string;
+  steps: GrammarSentenceBuildStep[];
+  /** Catatan penutup, mis. urutan yang boleh berubah. */
+  note?: string;
+};
+
 export type GrammarPatternVisual = {
+  /** Cara menyusun kalimat bertahap, dari inti kalimat sampai kalimat panjang. */
+  sentenceBuild?: GrammarSentenceBuild;
   /** Rumus versi pemula: pola Jepang dan artinya, dengan warna yang berpasangan. */
   formulaGuide?: (GrammarExampleVisual & { label: string })[];
   formulaSegments?: GrammarColorSegment[];
@@ -2361,7 +2382,8 @@ export default function GrammarPatternDisplay({
     visual?.formulaChoice ||
     visual?.formulaRows?.length ||
     visual?.formulaSegments?.length ||
-    visual?.formulaTables?.length
+    visual?.formulaTables?.length ||
+    visual?.sentenceBuild?.steps?.length
   );
   const visualExplanations = getCompleteVisualExplanations(visual);
   const hasWordPairs = (visual?.examples ?? []).some((item) => {
@@ -2706,6 +2728,51 @@ export default function GrammarPatternDisplay({
               )}
             </div>
           )}
+
+          {visual?.sentenceBuild?.steps?.length ? (
+            <div className="space-y-2 border-t border-white/[0.12] pt-4">
+              <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Cara menyusun kalimat</p>
+              {visual.sentenceBuild.intro && (
+                <p className="text-center text-xs leading-6 text-[#C7CED8] md:text-sm">
+                  <GrammarInlineText value={visual.sentenceBuild.intro} className="inline text-xs leading-6 md:text-sm" />
+                </p>
+              )}
+              <ol className="space-y-3">
+                {visual.sentenceBuild.steps.map((step, stepIndex, all) => {
+                  const isLast = stepIndex === all.length - 1;
+                  const analysis = analyzeExample(step);
+                  const scope = "sentence-build-" + stepIndex;
+                  return (
+                    <li
+                      key={stepIndex}
+                      className={"rounded-xl border px-3 py-3 md:px-4 " + (isLast ? "border-[#6EE7A8]/40 bg-[#6EE7A8]/[0.05]" : "border-white/[0.10] bg-[#1D2229]")}
+                    >
+                      <div className="mb-2 flex flex-wrap items-center gap-2">
+                        <span className={"rounded-md px-2 py-1 text-xs font-bold leading-5 " + (isLast ? "bg-[#6EE7A8]/15 text-[#6EE7A8]" : "bg-white/[0.06] text-[#B8C0CC]")}>{step.label}</span>
+                        {step.reuse?.map((tag) => (
+                          <span key={tag} className="rounded-md bg-[#B8860B]/15 px-2 py-1 text-[10px] font-bold leading-4 text-[#D6AD4F]">Pola {tag}</span>
+                        ))}
+                      </div>
+                      {step.hint && (
+                        <p className="mb-2 text-xs leading-6 text-[#C7CED8] md:text-sm">
+                          <GrammarInlineText value={step.hint} className="inline text-xs leading-6 md:text-sm" />
+                        </p>
+                      )}
+                      <div className="space-y-2">
+                        <ColorSegments segments={step.japanese} size="formula" numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} />
+                        <ColorSegments segments={step.translation} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={analysis.id} />
+                      </div>
+                    </li>
+                  );
+                })}
+              </ol>
+              {visual.sentenceBuild.note && (
+                <p className="text-center text-[11px] leading-5 text-[#B3BAC6]">
+                  <GrammarInlineText value={visual.sentenceBuild.note} className="inline text-[11px] leading-5" />
+                </p>
+              )}
+            </div>
+          ) : null}
 
           {firstExample && (
             <div className={formula ? "border-t border-white/[0.12] pt-4" : ""}>
