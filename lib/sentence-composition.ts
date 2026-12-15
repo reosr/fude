@@ -21,7 +21,7 @@ const SLOT_BY_ROLE: Partial<Record<GrammarRole, string>> = {
   location: "Tempat",
   time: "Waktu",
   method: "Sarana",
-  quantity: "Keterangan",
+  quantity: "Jumlah",
   reason: "Klausa",
   question: "KT",
   predicate: "KS",
@@ -709,7 +709,8 @@ const ROLE_BY_SLOT: Array<[RegExp, GrammarRole]> = [
   [/^(Tmp|Tempat)/u, "destination"],
   [/^(Wkt|Waktu)/u, "time"],
   [/^(Srn|Sarana)/u, "method"],
-  [/^(Jml|Jumlah|Keterangan)/u, "quantity"],
+  [/^(Jml|Jumlah)/u, "quantity"],
+  [/^Keterangan/u, "adverb"],
   [/^(Kls|Klausa)/u, "reason"],
   [/^Kata tanya/u, "question"],
 ];

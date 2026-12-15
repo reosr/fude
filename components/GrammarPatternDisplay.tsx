@@ -25,6 +25,7 @@ export type GrammarRole =
   | "method"
   | "time"
   | "quantity"
+  | "adverb"
   | "relation"
   | "question"
   | "qmark"
@@ -163,6 +164,7 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   method: "#FB923C",
   time: "#60A5FA",
   quantity: "#A3E635",
+  adverb: "#34D399",
   relation: "#C4B5FD",
   question: "#FBBF5C",
   // Penanda pertanyaan: か／ですか memakai pink raspberry yang konsisten.
@@ -244,6 +246,10 @@ const DEFAULT_GRAMMAR_ROLE_EXPLANATIONS: Record<
   quantity: {
     title: "Jumlah atau kuantitas",
     text: "Menunjukkan angka, jumlah, usia, harga, atau banyaknya sesuatu sesuai konteks.",
+  },
+  adverb: {
+    title: "Keterangan",
+    text: "Menjelaskan derajat, cara, atau keadaan tambahan dari suatu tindakan atau sifat, misalnya とても (sangat), もっと (lebih), atau あまり (tidak terlalu).",
   },
   relation: {
     title: "Hubungan",
@@ -391,7 +397,7 @@ export function GrammarInlineText({
 /* ------------------------------------------------------------------ */
 const ROLE_SHORT: Record<GrammarRole, string> = {
   topic: "Topik",
-  predicate: "Keterangan",
+  predicate: "Predikat",
   action: "Tindakan",
   object: "Objek",
   subject: "Subjek",
@@ -401,6 +407,7 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
   method: "Sarana",
   time: "Waktu",
   quantity: "Jumlah",
+  adverb: "Keterangan",
   relation: "Hubungan",
   question: "Tanya",
   qmark: "Tanda tanya",
