@@ -49,7 +49,7 @@ jobs:
         run: npm run audit:sentences -- --json sentence-practice-audit.json
       - name: Upload audit report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: sentence-practice-audit-report
           path: sentence-practice-audit.json
