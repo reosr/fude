@@ -670,15 +670,13 @@ function ArrangeOne({
         >
           <RotateCcw size={15} /> Acak ulang
         </button>
-        {status === "correct" && (
-          <button
-            type="button"
-            onClick={() => speak(sentenceSpeech)}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-white/[0.06] px-3 py-2 text-sm font-bold text-[#7DD3FC] transition-colors hover:bg-white/[0.12]"
-          >
-            <Volume2 size={15} /> Dengarkan
-          </button>
-        )}
+        <button
+          type="button"
+          onClick={() => speak(sentenceSpeech)}
+          className="inline-flex items-center gap-1.5 rounded-lg bg-white/[0.06] px-3 py-2 text-sm font-bold text-[#7DD3FC] transition-colors hover:bg-white/[0.12]"
+        >
+          <Volume2 size={15} /> Dengarkan
+        </button>
       </div>
 
       <div role="status" aria-live="polite" className="mt-2 min-h-[1.5rem]">
@@ -748,11 +746,26 @@ export default function WordArrangeExercise({
   const speak = useCallback(
     (text: string) => {
       if (typeof window === "undefined" || !("speechSynthesis" in window) || !text) return;
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(text);
-      utterance.lang = "ja-JP";
-      utterance.rate = speed;
-      window.speechSynthesis.speak(utterance);
+      // Jangan cancel() tepat sebelum speak(): di Chrome utterance bisa hilang
+      // tanpa error/end. Pemanggilan sebelumnya cukup dibatalkan di unmount.
+      let spoken = false;
+      const doSpeak = () => {
+        if (spoken) return;
+        spoken = true;
+        const voices = window.speechSynthesis.getVoices();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = "ja-JP";
+        const japaneseVoice = voices.find((voice) => voice.lang?.toLowerCase().startsWith("ja"));
+        if (japaneseVoice) utterance.voice = japaneseVoice;
+        utterance.rate = speed;
+        window.speechSynthesis.speak(utterance);
+      };
+      if (window.speechSynthesis.getVoices().length === 0 && "onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.addEventListener("voiceschanged", doSpeak, { once: true });
+        window.setTimeout(doSpeak, 600);
+      } else {
+        doSpeak();
+      }
     },
     [speed],
   );
