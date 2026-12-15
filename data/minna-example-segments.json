@@ -3248,8 +3248,8 @@
     "id": "complement:Katanya|topic: Tanaka|action: akan menikah|time: bulan depan."
   },
   "47:3:1": {
-    "jp": "modifier:あの|topic:店は|subject:料理が|predicate:おいしいらしいです。",
-    "id": "complement: Katanya|topic: masakan|modifier: toko itu|predicate: enak."
+    "jp": "topic:あの店は|predicate:料理がおいしいらしいです。",
+    "id": "complement: Katanya|topic: masakan|complement: toko itu|predicate: enak."
   },
   "47:3:2": {
     "jp": "topic:彼は|modifier:子どもらしい|object:考え方を|action:します。",
