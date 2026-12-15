@@ -10,7 +10,8 @@
     "audit:sentences": "node scripts/audit-sentence-practice.mjs",
     "validate:jlpt": "node scripts/validate-jlpt.mjs",
     "generate:jlpt-splits": "node scripts/split-jlpt-data.mjs",
-    "prebuild": "node scripts/split-jlpt-data.mjs"
+    "prebuild": "node scripts/split-jlpt-data.mjs",
+    "audit:minna-grammar": "node scripts/audit-minna-grammar-visuals.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

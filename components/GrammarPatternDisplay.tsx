@@ -873,6 +873,8 @@ type ChunkInfo = {
   pair?: string;
   /** Romaji dari padanan Jepang (dipakai di blok terjemahan). */
   pairRomaji?: string;
+  /** ID warna pasangan kata, dibuat dari pasangan eksplisit atau kecocokan urutan per peran. */
+  pairColorId?: string;
 };
 
 /**
@@ -919,6 +921,10 @@ function analyzeExample(visual?: GrammarExampleVisual): {
     return {
       n: jpNumber[index],
       pair: match === undefined ? undefined : plainText(id[match].text),
+      pairColorId:
+        match === undefined
+          ? undefined
+          : chunk.pairId ?? id[match].pairId ?? "auto-word-" + (jpNumber[index] ?? index + 1),
     };
   });
 
@@ -941,6 +947,8 @@ function analyzeExample(visual?: GrammarExampleVisual): {
       n: jpNumber[match],
       pair: romajiKeyText(jp[match].text) || plainText(jp[match].text),
       pairRomaji: jpRomaji[match] || undefined,
+      pairColorId:
+        jp[match].pairId ?? chunk.pairId ?? "auto-word-" + (jpNumber[match] ?? match + 1),
     };
   });
 
@@ -1507,7 +1515,9 @@ function ColorSegments({
           ? GRAMMAR_ROLE_COLORS[role]
           : segment.pairId
             ? getWordPairColor(segment.pairId)
-            : GRAMMAR_ROLE_COLORS[role];
+            : chunkInfo?.pairColorId
+              ? getWordPairColor(chunkInfo.pairColorId)
+              : GRAMMAR_ROLE_COLORS[role];
       const badge = numbered ? (info ? (chunkInfo?.n ?? null) : ++order) : null;
       const unmatched = numbered && Boolean(info) && badge === null;
       const uid = scope + ":" + (lineLabel ?? "rumus") + ":" + index;
@@ -1928,9 +1938,14 @@ export default function GrammarPatternDisplay({
   const firstExample = examples[0];
   const additionalExamples = examples.slice(1);
   const visualExplanations = getCompleteVisualExplanations(visual);
-  const hasWordPairs = (visual?.examples ?? []).some((item) =>
-    [...(item.japanese ?? []), ...(item.translation ?? [])].some((segment) => Boolean(segment.pairId)),
-  );
+  const hasWordPairs = (visual?.examples ?? []).some((item) => {
+    const hasExplicitPairs = [...(item.japanese ?? []), ...(item.translation ?? [])]
+      .some((segment) => Boolean(segment.pairId));
+    if (hasExplicitPairs) return true;
+    const analysis = analyzeExample(item);
+    return analysis.jp.some((chunk) => Boolean(chunk.pairColorId)) ||
+      analysis.id.some((chunk) => Boolean(chunk.pairColorId));
+  });
 
   const [tip, setTip] = useState<TipState | null>(null);
   const api = useMemo<TipApi>(

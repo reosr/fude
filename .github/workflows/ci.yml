@@ -30,6 +30,9 @@ jobs:
         # The app uses browser-side ONNX Runtime; CI does not need the Linux CUDA provider.
         run: npm ci --onnxruntime-node-install-cuda=skip
 
+      - name: Audit Minna grammar visual data
+        run: node scripts/audit-minna-grammar-visuals.mjs --check-structure
+
       - name: Lint changed feature files
         run: >-
           npx eslint
