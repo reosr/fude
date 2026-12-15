@@ -412,7 +412,9 @@ function splitDialogueSegments(
 
   const rows: ParsedDialogueTurn[] = [];
   let current: ParsedDialogueTurn | null = null;
-  const marker = /(?:^|<br\s*\/?>\s*|(?<=[.!?。！？])\s+)([AB])\s*[:：]\s*/gu;
+  // Pisahkan tanda em dash/en dash, atau label A:/B: yang dipakai pada dialog manual.
+  // Tanda pisah boleh berada di segmen warna tersendiri (mis. segmentasi Bab 31 dan 33).
+  const marker = /([—–])|(?:^|<br\s*\/?>\s*|(?<=[.!?。！？])\s+)\s*([AB])\s*[:：]\s*/gu;
 
   for (const segment of segments) {
     const raw = segment.text;
@@ -424,28 +426,37 @@ function splitDialogueSegments(
 
     while ((match = marker.exec(raw)) !== null) {
       const before = raw.slice(cursor, match.index);
-      if (before && current) current.segments.push({ ...segment, text: before });
+      if (before) {
+        if (!current) {
+          current = { label: "", segments: [] };
+          rows.push(current);
+        }
+        current.segments.push({ ...segment, text: before });
+      }
 
-      current = { label: match[1], segments: [] };
+      current = { label: match[2] ?? "", segments: [] };
       rows.push(current);
       cursor = match.index + match[0].length;
     }
 
     const remainder = raw.slice(cursor);
-    if (remainder && current) {
+    if (remainder) {
+      if (!current) {
+        current = { label: "", segments: [] };
+        rows.push(current);
+      }
       current.segments.push({ ...segment, text: remainder });
-    } else if (remainder.trim()) {
-      // Ada isi sebelum label pertama: bukan format percakapan yang didukung.
-      return [];
     }
   }
 
-  return rows.length >= 2
-    ? rows.map((row) => ({
-        ...row,
-        segments: row.segments.filter((segment) => segment.text.length > 0),
-      }))
-    : [];
+  const parsed = rows
+    .map((row) => ({
+      ...row,
+      segments: row.segments.filter((segment) => segment.text.length > 0),
+    }))
+    .filter((row) => row.segments.some((segment) => segment.text.trim().length > 0));
+
+  return parsed.length >= 2 ? parsed : [];
 }
 
 const DESUKA = /^(.*?)(でしたか|ですか)([。．.]?)$/;
@@ -1808,7 +1819,7 @@ function GrammarExampleView({
 
   if (isDialogue) {
     return (
-      <div className={first ? "space-y-3" : "space-y-3 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
+      <div className={first ? "space-y-4" : "space-y-4 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
         {jpTurns.map((turn, k) => {
           const translationTurn = idTurns[k];
           const turnAnalysis = analyzeExample({
@@ -1817,18 +1828,12 @@ function GrammarExampleView({
           });
           const turnScope = scope + "-dialogue-" + k;
           return (
-            <div
-              key={k}
-              className="flex w-full min-w-0 flex-col items-center gap-2 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 text-center md:px-4"
-            >
-              <span
-                aria-hidden="true"
-                className="inline-flex h-7 min-w-7 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]"
-              >
-                {turn.label}
-              </span>
-              <div className="w-full min-w-0 space-y-2">
-                <div className="w-full pb-2">
+            <div key={k} className="space-y-2">
+              <div className="flex min-w-0 items-start gap-2">
+                <span className="shrink-0 pt-1 text-sm font-bold text-[#A9B0BC]">
+                  -{turn.label ? " " + turn.label + ":" : ""}
+                </span>
+                <div className="min-w-0 flex-1">
                   <ColorSegments
                     segments={turn.segments}
                     numbered
@@ -1838,24 +1843,25 @@ function GrammarExampleView({
                     api={api}
                     info={turnAnalysis.jp}
                     glossary={glossary}
-                    align="center"
-                  />
-                </div>
-                <div className="w-full border-t border-white/[0.10] pt-2">
-                  <ColorSegments
-                    segments={translationTurn.segments}
-                    size="translation"
-                    numbered
-                    scope={turnScope}
-                    lineLabel="Indonesia"
-                    link={link}
-                    api={api}
-                    info={turnAnalysis.id}
-                    glossary={glossary}
-                    align="center"
+                    align="start"
                   />
                 </div>
               </div>
+              <div className="ml-5 border-l border-white/[0.08] pl-3">
+                <ColorSegments
+                  segments={translationTurn.segments}
+                  size="translation"
+                  numbered
+                  scope={turnScope}
+                  lineLabel="Indonesia"
+                  link={link}
+                  api={api}
+                  info={turnAnalysis.id}
+                  glossary={glossary}
+                  align="start"
+                />
+              </div>
+              {k < jpTurns.length - 1 && <div className="border-b border-white/[0.08] pt-2" />}
             </div>
           );
         })}
@@ -2672,33 +2678,37 @@ export default function GrammarPatternDisplay({
               const turnAnalysis = analyzeExample(turnVisual);
               const turnScope = "short-dialogue-" + (title ?? "pattern") + "-" + index;
               return (
-                <div key={index} className="flex w-full flex-col items-center gap-2 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 text-center md:px-4">
-                  <span className="inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]">
-                    {turn.speaker}
-                  </span>
-                  <div className="w-full min-w-0 space-y-1 text-center">
-                    {turnVisual?.japanese?.length ? (
-                      <ColorSegments
-                        segments={turnVisual.japanese}
-                        numbered
-                        scope={turnScope}
-                        lineLabel="Jepang"
-                        link={link}
-                        api={api}
-                        info={turnAnalysis.jp}
-                        glossary={glossary}
-                        align="center"
-                      />
-                    ) : (
-                      <JapaneseReading
-                        html={turn.japanese}
-                        showKana={false}
-                        showRomaji={false}
-                        allowIndexFallback
-                        rubyDisplay="over"
-                        contentClassName="text-center font-mincho text-base font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
-                      />
-                    )}
+                <div key={index} className="w-full min-w-0 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 md:px-4">
+                  <div className="flex min-w-0 items-start gap-2">
+                    <span className="shrink-0 pt-1 text-sm font-bold text-[#A9B0BC]">
+                      - {turn.speaker}:
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      {turnVisual?.japanese?.length ? (
+                        <ColorSegments
+                          segments={turnVisual.japanese}
+                          numbered
+                          scope={turnScope}
+                          lineLabel="Jepang"
+                          link={link}
+                          api={api}
+                          info={turnAnalysis.jp}
+                          glossary={glossary}
+                          align="start"
+                        />
+                      ) : (
+                        <JapaneseReading
+                          html={turn.japanese}
+                          showKana={false}
+                          showRomaji={false}
+                          allowIndexFallback
+                          rubyDisplay="over"
+                          contentClassName="text-left font-mincho text-base font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
+                        />
+                      )}
+                    </div>
+                  </div>
+                  <div className="ml-5 mt-2 border-l border-white/[0.08] pl-3">
                     {turnVisual?.translation?.length ? (
                       <ColorSegments
                         segments={turnVisual.translation}
@@ -2710,12 +2720,12 @@ export default function GrammarPatternDisplay({
                         api={api}
                         info={turnAnalysis.id}
                         glossary={glossary}
-                        align="center"
+                        align="start"
                       />
                     ) : (
                       <GrammarInlineText
                         value={turn.translation}
-                        className="block text-center text-sm leading-6 text-[#C7C1B5] md:text-base"
+                        className="block text-left text-sm leading-6 text-[#C7C1B5] md:text-base"
                       />
                     )}
                   </div>
