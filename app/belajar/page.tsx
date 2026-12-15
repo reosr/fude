@@ -20,6 +20,7 @@ import AudioButton from "@/components/AudioButton";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import SentencePractice from "@/components/SentencePractice";
 import WordArrangeExercise from "@/components/WordArrangeExercise";
+import { getPracticeSentences } from "@/lib/sentence-practice";
 import KanaPractice from "@/components/KanaPractice"; 
 import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
@@ -1110,7 +1111,7 @@ const playAudio = () => {
               )}
               {babData.grammar.map((g, i) => {
                 const patternVisual = getMinnaGrammarVisual(babData.bab, i, g.examples, g.pattern, g.formula);
-                                const exerciseSentences = (() => {
+                const exerciseSentences = getPracticeSentences(babData.bab, i) ?? (() => {
                   const pool = new Map<string, { segments: GrammarColorSegment[]; translation: string }>();
                   const add = (japanese: GrammarColorSegment[] | undefined, translation: string) => {
                     const segments = japanese ?? [];
