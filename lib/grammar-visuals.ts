@@ -5698,10 +5698,11 @@ const translationComplement = (text: string, note: string): GrammarColorSegment 
   note,
 });
 
-const formulaToken = (text: string, role: GrammarRole): GrammarColorSegment => ({
+const formulaToken = (text: string, role: GrammarRole, pairId?: number): GrammarColorSegment => ({
   text,
   role,
   whole: true,
+  ...(pairId ? { pairId: `word-${pairId}` } : {}),
 });
 
 const FORMULA_PLUS: GrammarColorSegment = { text: " + " };
@@ -5710,11 +5711,11 @@ const FORMULA_ALTERNATIVE: GrammarColorSegment = { text: " ／ " };
 const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
   "1:0": {
     formulaSegments: [
-      formulaToken("KB1 は", "topic"),
+      formulaToken("KB1 は", "topic", 1),
       FORMULA_PLUS,
-      formulaToken("KB2", "predicate"),
+      formulaToken("KB2", "predicate", 2),
       FORMULA_PLUS,
-      formulaToken("です。", "polite"),
+      formulaToken("です。", "polite", 3),
     ],
     formulaAlign: "start",
     examples: [
@@ -5770,11 +5771,11 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
   },
   "1:1": {
     formulaSegments: [
-      formulaToken("KB1 は", "topic"),
+      formulaToken("KB1 は", "topic", 1),
       FORMULA_PLUS,
-      formulaToken("KB2", "predicate"),
+      formulaToken("KB2", "predicate", 2),
       FORMULA_PLUS,
-      formulaToken("じゃありません。／ではありません。", "predicate"),
+      formulaToken("じゃありません。／ではありません。", "predicate", 3),
     ],
     formulaAlign: "start",
     examples: [
@@ -5830,11 +5831,11 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
   },
   "1:2": {
     formulaSegments: [
-      formulaToken("KB1 は", "topic"),
+      formulaToken("KB1 は", "topic", 1),
       FORMULA_PLUS,
-      formulaToken("KB2", "predicate"),
+      formulaToken("KB2", "predicate", 2),
       FORMULA_PLUS,
-      formulaToken("ですか。", "qmark"),
+      formulaToken("ですか。", "qmark", 3),
     ],
     formulaAlign: "start",
     examples: [
@@ -5898,13 +5899,13 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
   },
   "1:3": {
     formulaSegments: [
-      formulaToken("KB1 は", "topic"),
+      formulaToken("KB1 は", "topic", 1),
       FORMULA_PLUS,
       formulaToken("KB2 の", "relation"),
       FORMULA_PLUS,
-      formulaToken("KB3", "predicate"),
+      formulaToken("KB3", "predicate", 3),
       FORMULA_PLUS,
-      formulaToken("です。", "polite"),
+      formulaToken("です。", "polite", 4),
     ],
     formulaAlign: "start",
     examples: [
@@ -5967,17 +5968,17 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
   },
   "1:4": {
     formulaSegments: [
-      formulaToken("KB1 は", "topic"),
+      formulaToken("KB1 は", "topic", 1),
       FORMULA_PLUS,
-      formulaToken("KB2", "predicate"),
+      formulaToken("KB2", "predicate", 2),
       FORMULA_PLUS,
-      formulaToken("です。", "polite"),
+      formulaToken("です。", "polite", 3),
       FORMULA_ALTERNATIVE,
-      formulaToken("KB3 も", "topic"),
+      formulaToken("KB3 も", "topic", 4),
       FORMULA_PLUS,
-      formulaToken("KB2", "predicate"),
+      formulaToken("KB2", "predicate", 5),
       FORMULA_PLUS,
-      formulaToken("です。", "polite"),
+      formulaToken("です。", "polite", 6),
     ],
     formulaAlign: "start",
     examples: [
@@ -6044,17 +6045,23 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
   "1:5": {
     formulaSegments: [
       { text: "Pernyataan: " },
-      formulaToken("KB は", "topic"),
+      formulaToken("KB は", "topic", 1),
       FORMULA_PLUS,
-      formulaToken("angka歳です。", "quantity"),
+      formulaToken("angka歳", "quantity", 2),
+      FORMULA_PLUS,
+      formulaToken("です。", "polite", 3),
       FORMULA_ALTERNATIVE,
       { text: "Pertanyaan: " },
-      formulaToken("KB は", "topic"),
+      formulaToken("KB は", "topic", 1),
       FORMULA_PLUS,
-      formulaToken("何歳ですか。", "question"),
+      formulaToken("何歳", "question", 2),
+      FORMULA_PLUS,
+      formulaToken("ですか。", "qmark", 3),
       FORMULA_ALTERNATIVE,
       { text: "Lebih halus: " },
-      formulaToken("おいくつですか。", "question"),
+      formulaToken("おいくつ", "question", 2),
+      FORMULA_PLUS,
+      formulaToken("ですか。", "qmark", 3),
     ],
     formulaAlign: "start",
     examples: [
