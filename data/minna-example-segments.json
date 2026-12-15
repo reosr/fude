@@ -411,6 +411,66 @@
     "jp": "-:A：|time:きのう、|question:どこへ|action:行った？| -:B：|relation:友達と|destination:デパートへ|action:行った。",
     "id": "-:A:|time:Kemarin|question:pergi ke mana?| -:B:|action:Pergi|destination:ke department store|relation:bersama teman."
   },
+  "21:0:2": {
+    "jp": "topic:この料理は|predicate:おいしい|relation:と|action:思います。",
+    "id": "complement:Saya|action: pikir|topic: masakan ini|predicate: enak."
+  },
+  "21:0:3": {
+    "jp": "topic:この問題は|predicate:難しくない|relation:と|action:思います。",
+    "id": "complement:Saya|action: rasa|topic: soal ini|predicate: tidak sulit."
+  },
+  "21:0:4": {
+    "jp": "topic:田中さんは|predicate:元気だ|relation:と|action:思います。",
+    "id": "complement:Saya|action: pikir|topic: Tanaka|predicate: sehat/bersemangat."
+  },
+  "21:0:5": {
+    "jp": "topic:この町は|predicate:静かじゃない|relation:と|action:思います。",
+    "id": "complement:Saya|action: rasa|topic: kota ini|predicate: tidak tenang."
+  },
+  "21:0:10": {
+    "jp": "time:昨日は|predicate:暑かった|relation:と|action:思います。",
+    "id": "complement:Saya|action: pikir|time: kemarin|predicate: panas."
+  },
+  "21:0:11": {
+    "jp": "time:昨日は|predicate:寒くなかった|relation:と|action:思います。",
+    "id": "complement:Saya|action: rasa|time: kemarin|predicate: tidak dingin."
+  },
+  "21:0:12": {
+    "jp": "topic:この町は|time:昔、|predicate:静かだった|relation:と|action:思います。",
+    "id": "complement:Saya|action: pikir|time: dahulu|topic: kota ini|predicate: tenang."
+  },
+  "21:0:13": {
+    "jp": "topic:この町は|time:昔、|predicate:便利じゃなかった|relation:と|action:思います。",
+    "id": "complement:Saya|action: rasa|time: dahulu|topic: kota ini|predicate: tidak praktis/nyaman."
+  },
+  "21:1:1": {
+    "jp": "predicate:便利だ|relation:と|action:思います。",
+    "id": "complement:Saya|action: pikir|predicate: (itu) praktis."
+  },
+  "21:2:4": {
+    "jp": "topic:先生は|topic:この漢字は|predicate:難しい|relation:と|action:言いました。",
+    "id": "subject:Guru|action: berkata|relation: bahwa|topic: kanji ini|predicate: sulit."
+  },
+  "21:2:5": {
+    "jp": "topic:母は|topic:父が|predicate:元気だ|relation:と|action:言いました。",
+    "id": "subject:Ibu|action: berkata|relation: bahwa|topic: ayah|predicate: sehat."
+  },
+  "21:3:1": {
+    "jp": "topic:この料理は|predicate:おいしい|question:でしょう？",
+    "id": "topic:Masakan ini|predicate: enak,|question: kan?"
+  },
+  "21:3:2": {
+    "jp": "topic:この町は|predicate:静か|question:でしょう？",
+    "id": "topic:Kota ini|predicate: tenang,|question: kan?"
+  },
+  "21:3:6": {
+    "jp": "time:昨日は|predicate:寒かった|question:でしょう？",
+    "id": "time:Kemarin|predicate: dingin,|question: kan?"
+  },
+  "21:3:9": {
+    "jp": "topic:あの店は|predicate:便利じゃなかった|question:でしょう？",
+    "id": "topic:Toko itu|predicate: dulu tidak praktis,|question: kan?"
+  },
   "21:4:3": {
     "jp": "topic:この商品は、|method:使いやすいという点で|predicate:人気があります。",
     "id": "topic:Produk ini|predicate: populer|method: dari segi|object: kemudahan penggunaannya."
@@ -634,6 +694,66 @@
   "23:3:6": {
     "jp": "time:春になると、|predicate:暖かくなります。",
     "id": "time:Ketika musim semi tiba,|predicate: cuaca menjadi hangat."
+  },
+  "25:1:0": {
+    "jp": "predicate:安かったら、|object:これを|action:買います。",
+    "id": "reason:Kalau murah,|topic: saya|action: akan membeli|object: ini."
+  },
+  "25:1:1": {
+    "jp": "predicate:高くなかったら、|action:買いたいです。",
+    "id": "reason:Kalau tidak mahal,|topic: saya|action: ingin membelinya."
+  },
+  "25:1:2": {
+    "jp": "predicate:静かだったら、|location:ここに|action:住みたいです。",
+    "id": "reason:Kalau tenang,|topic: saya|action: ingin tinggal|location: di sini."
+  },
+  "25:1:3": {
+    "jp": "predicate:便利じゃなかったら、|action:使いません。",
+    "id": "reason:Kalau tidak praktis,|topic: saya|action: tidak akan menggunakannya."
+  },
+  "25:4:0": {
+    "jp": "predicate:高くても、|action:買います。",
+    "id": "reason:Meskipun mahal,|topic: saya|action: akan membelinya."
+  },
+  "25:4:1": {
+    "jp": "predicate:安くなくても、|predicate:必要なら|action:買います。",
+    "id": "reason:Walaupun tidak murah,|reason: kalau perlu|topic: saya|action: akan membelinya."
+  },
+  "25:4:2": {
+    "jp": "predicate:便利でも、|action:使いません。",
+    "id": "reason:Walaupun praktis,|topic: saya|action: tidak menggunakannya."
+  },
+  "25:4:3": {
+    "jp": "predicate:静かじゃなくても、|location:ここで|action:勉強できます。",
+    "id": "reason:Meskipun tidak tenang,|topic: saya|action: bisa belajar|location: di sini."
+  },
+  "26:0:0": {
+    "jp": "subject:頭が|predicate:痛いんです。",
+    "id": "reason:Soalnya|topic: kepala saya|predicate: sakit."
+  },
+  "26:0:2": {
+    "jp": "time:昨日は|predicate:忙しかったんです。",
+    "id": "reason:Soalnya|time: kemarin|topic: saya|predicate: sibuk."
+  },
+  "26:0:8": {
+    "jp": "topic:この本は|predicate:高くなかったんです。",
+    "id": "reason:Sebenarnya|topic: buku ini|predicate: tidak mahal."
+  },
+  "26:1:0": {
+    "jp": "topic:この町は|predicate:静かなんです。",
+    "id": "reason:Sebenarnya|topic: kota ini|predicate: tenang."
+  },
+  "26:1:1": {
+    "jp": "topic:この町は|predicate:静かじゃないんです。",
+    "id": "reason:Sebenarnya|topic: kota ini|predicate: tidak tenang."
+  },
+  "26:1:2": {
+    "jp": "time:昨日は|predicate:暇だったんです。",
+    "id": "reason:Soalnya|time: kemarin|topic: saya|predicate: senggang."
+  },
+  "26:1:3": {
+    "jp": "time:昔は|predicate:便利じゃなかったんです。",
+    "id": "time:Dahulu|reason: sebenarnya|predicate: tidak praktis."
   },
   "28:2:0": {
     "jp": "topic:この店は|reason:安いし、|reason:おいしいし、|action:よく行きます。",
