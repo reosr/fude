@@ -528,6 +528,47 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   for (let i = 0; i < normalized.length; i += 1) {
     let segment = normalized[i];
 
+    // Terjemahan "tidak terlalu" harus menyatu dengan predikat sesudahnya.
+    // Misalnya: "tidak terlalu" + "luas" → "tidak terlalu luas".
+    // Penggabungan berhenti sebelum subjek, objek, atau keterangan kalimat.
+    if (/^tidak\\s+terlalu$/iu.test(plainText(segment.text).trim())) {
+      let phraseEnd = -1;
+      let finalPredicateIndex = -1;
+
+      for (let j = i + 1; j < normalized.length; j += 1) {
+        const candidate = plainText(normalized[j].text).trim();
+        if (!candidate) {
+          phraseEnd = j;
+          continue;
+        }
+
+        const role = normalized[j].role;
+        const isPredicatePart = role === "modifier" || role === "predicate" || role === "action";
+        if (!isPredicatePart) {
+          if (/^[.!?。．？！]+$/u.test(candidate)) phraseEnd = j;
+          break;
+        }
+
+        phraseEnd = j;
+        if (role === "predicate" || role === "action") finalPredicateIndex = j;
+        if (/[.!?。．？！]/u.test(candidate)) break;
+      }
+
+      if (phraseEnd > i && finalPredicateIndex > i) {
+        const parts = normalized.slice(i, phraseEnd + 1);
+        const finalPredicate = normalized[finalPredicateIndex];
+        segment = {
+          ...segment,
+          text: parts.map((part) => part.text).join(""),
+          role: finalPredicate.role ?? segment.role,
+          pairId: finalPredicate.pairId ?? segment.pairId,
+          note: parts.find((part) => part.note)?.note ?? segment.note,
+          whole: false,
+        };
+        i = phraseEnd;
+      }
+    }
+
     // あまり + predikat negatif adalah satu frasa makna, bukan dua blok warna.
     // Cari sampai bagian negatif pertama agar tetap bekerja ketika predikatnya
     // tersusun dari beberapa segmen, misalnya あまり + 分かり + ません.
