@@ -1146,10 +1146,18 @@ function analyzeExample(visual?: GrammarExampleVisual): {
   const idInfo: ChunkInfo[] = id.map((chunk, index) => {
     if (!chunk.role) return { n: null };
     const nth = (idByRole.get(chunk.role) ?? []).indexOf(index);
+    // Kata kerja terjemahan yang terpisah oleh kata lain (mis. "dipaksa ibu membersihkan")
+    // memakai blok tindakan Jepang yang sama, jadi warna dan nomornya tetap satu.
+    const jpSameRole = jpByRole.get(chunk.role) ?? [];
+    const spillover =
+      (chunk.role === "action" || chunk.role === "predicate") && nth >= jpSameRole.length
+        ? jpSameRole[jpSameRole.length - 1]
+        : undefined;
     const match = chunk.role === "complement"
       ? undefined
       : (chunk.pairId ? jpByPairId.get(chunk.pairId) : undefined) ??
-        jpByRole.get(chunk.role)?.[nth];
+        jpSameRole[nth] ??
+        spillover;
     if (match === undefined) {
       hasUnmatched = true;
       return {
