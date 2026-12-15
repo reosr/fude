@@ -2014,7 +2014,7 @@ function TransformationExampleLine({
   return (
     <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-x-1.5 rounded-lg bg-black/[0.16] px-2 py-3 sm:gap-x-3 sm:px-3">
       {steps.map((step, index) => (
-        <React.Fragment key={index}>
+        <span className="contents" key={index}>
           {index > 0 && (
             <span aria-hidden="true" className="shrink-0 text-xs font-semibold text-[#8D98A7] sm:text-sm">
               →
@@ -2030,7 +2030,7 @@ function TransformationExampleLine({
               api={api}
             />
           </span>
-        </React.Fragment>
+        </span>
       ))}
     </div>
   );
@@ -2171,10 +2171,10 @@ function TeFormTransformationTable({
 
           <div className="space-y-3">
             {group.rows.map((row, rowIndex) => {
-              const label = row[0]?.replace(/^Kelompok I:\\s*/u, "Akhiran pangkal: ") ?? "";
+              const label = row[0]?.replace(/^Kelompok I:\s*/u, "Akhiran pangkal: ") ?? "";
               const isException = label.startsWith("Pengecualian");
               const examples = (row[2] ?? "")
-                .split(/\\r?\\n/u)
+                .split(/\r?\n/u)
                 .map((example) => example.trim())
                 .filter(Boolean);
 
