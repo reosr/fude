@@ -1658,15 +1658,17 @@ function ColorSegments({
       rows[rows.length - 1].nodes.push(nodes[i]);
     });
     return (
-      <span ref={wrapRef} className={`relative flex w-full flex-col gap-2 text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}>
+      <span ref={wrapRef} className={`relative flex w-full flex-col gap-3 text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}>
         {rows.map((row, r) => (
-          <span key={r} className="flex max-w-full items-end justify-center gap-x-1 gap-y-1 flex-wrap">
+          <span key={r} className="flex w-full max-w-full flex-col items-center gap-1.5">
             {row.label && (
-              <span aria-hidden="true" className="w-7 shrink-0 pt-0.5 text-right font-sans text-[0.8em] font-black text-[#B3BAC6]">
+              <span aria-hidden="true" className="inline-flex items-center justify-center font-sans text-[0.8em] font-black leading-none text-[#B3BAC6]">
                 {row.label}:
               </span>
             )}
-            {row.nodes}
+            <span className="flex max-w-full flex-wrap items-end justify-center gap-x-1 gap-y-1">
+              {row.nodes}
+            </span>
           </span>
         ))}
       </span>
@@ -1742,16 +1744,16 @@ function GrammarExampleView({
           return (
             <div
               key={k}
-              className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-3 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 md:grid-cols-[2.25rem_minmax(0,1fr)] md:px-4"
+              className="flex w-full min-w-0 flex-col items-center gap-2 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 text-center md:px-4"
             >
               <span
                 aria-hidden="true"
-                className="mt-1 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] text-xs font-bold text-[#D8C6FF]"
+                className="inline-flex h-7 min-w-7 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]"
               >
                 {turn.label}
               </span>
-              <div className="min-w-0">
-                <div className="pb-2">
+              <div className="w-full min-w-0 space-y-2">
+                <div className="w-full pb-2">
                   <ColorSegments
                     segments={turn.segments}
                     numbered
@@ -1761,10 +1763,10 @@ function GrammarExampleView({
                     api={api}
                     info={turnAnalysis.jp}
                     glossary={glossary}
-                    align="start"
+                    align="center"
                   />
                 </div>
-                <div className="border-t border-white/[0.10] pt-2">
+                <div className="w-full border-t border-white/[0.10] pt-2">
                   <ColorSegments
                     segments={translationTurn.segments}
                     size="translation"
@@ -1775,7 +1777,7 @@ function GrammarExampleView({
                     api={api}
                     info={turnAnalysis.id}
                     glossary={glossary}
-                    align="start"
+                    align="center"
                   />
                 </div>
               </div>
@@ -2274,22 +2276,22 @@ export default function GrammarPatternDisplay({
           <h5 className="text-xs font-bold uppercase tracking-[0.12em] text-[#C8C5BC]">Percakapan singkat</h5>
           <div className="space-y-2.5">
             {dialogue.map((turn, index) => (
-              <div key={index} className="flex items-start gap-3 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 md:px-4">
-                <span className="mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]">
+              <div key={index} className="flex w-full flex-col items-center gap-2 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 text-center md:px-4">
+                <span className="inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]">
                   {turn.speaker}
                 </span>
-                <div className="min-w-0 flex-1 space-y-1">
+                <div className="w-full min-w-0 space-y-1 text-center">
                   <JapaneseReading
                     html={turn.japanese}
                     showKana={false}
                     showRomaji={false}
                     allowIndexFallback
                     rubyDisplay="over"
-                    contentClassName="text-left font-mincho text-base font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
+                    contentClassName="text-center font-mincho text-base font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
                   />
                   <GrammarInlineText
                     value={turn.translation}
-                    className="block text-sm leading-6 text-[#C7C1B5] md:text-base"
+                    className="block text-center text-sm leading-6 text-[#C7C1B5] md:text-base"
                   />
                 </div>
               </div>
