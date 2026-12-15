@@ -2287,8 +2287,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   },
   "8:3": {
     formulaRows: [
-      formulaRow("Bentuk positif", [s("とても + KS positif", "predicate")]),
-      formulaRow("Bentuk negatif", [s("あまり + KS negatif", "predicate")]),
+      { label: "Bentuk positif", segments: [s("とても + KS positif", "predicate")] },
+      { label: "Bentuk negatif", segments: [s("あまり + KS negatif", "predicate")] },
     ],
     examples: [
       example(
