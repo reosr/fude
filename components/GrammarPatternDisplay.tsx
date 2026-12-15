@@ -379,8 +379,10 @@ function formulaAbbreviations(segments?: Array<GrammarColorSegment | string>): s
   const has = (word: string) => new RegExp("(?<![A-Za-z])" + word + "(?![A-Za-z])").test(text);
   const out: string[] = [];
   if (has("KB")) out.push("KB = kata benda (N / nomina)");
+  if (has("N")) out.push("N = kata benda (nomina)");
   if (/\bKB[1-9]\b/.test(text)) out.push("KB1, KB2, dst. = slot kata benda yang mengisi peran berbeda dalam kalimat");
   if (has("KK")) out.push("KK = kata kerja (V / verba)");
+  if (has("V")) out.push("V = kata kerja (verba)");
   if (/\bKK[1-3]\b/.test(text)) out.push("KK1, KK2, KK3 = kelompok kata kerja I, II, dan III");
   if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
   if (has("KS")) out.push("KS = kata sifat (adjektiva)");
@@ -1921,7 +1923,7 @@ function GrammarExampleView({
         })}
         {annotationParts.note && (
           <p className="text-center text-xs leading-5 text-[#A9B0BC]">
-            <span className="font-semibold text-[#D6AD4F]" >Keterangan:</span>{" "}<GrammarInlineText value={annotationParts.note} className="inline text-xs leading-5 text-[#A9B0BC]" />
+            <span className="font-semibold text-[#D6AD4F]">Keterangan:</span>{" "}<GrammarInlineText value={annotationParts.note} className="inline text-xs leading-5 text-[#A9B0BC]" />
           </p>
         )}
         {orderNote && (
