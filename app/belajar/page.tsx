@@ -1119,11 +1119,16 @@ const playAudio = () => {
                       pool.set(key, { segments, translation });
                     }
                   };
-                  for (const step of patternVisual?.sentenceBuild?.steps ?? []) {
-                    add(step.japanese, step.translation.map((segment) => segment.text).join(""));
-                  }
+                                    // Contoh kalimat pola ini diprioritaskan karena paling sesuai materi.
                   for (const example of patternVisual?.examples ?? []) {
                     add(example.japanese, (example.translation ?? []).map((segment) => segment.text).join(""));
+                  }
+                  // Langkah penyusunan (sering memakai pola bab lain) hanya jadi cadangan
+                  // kalau contoh kalimatnya kurang dari 3 soal.
+                  if (pool.size < 3) {
+                    for (const step of patternVisual?.sentenceBuild?.steps ?? []) {
+                      add(step.japanese, step.translation.map((segment) => segment.text).join(""));
+                    }
                   }
                   return [...pool.values()];
                 })();
