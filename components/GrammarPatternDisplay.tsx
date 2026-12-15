@@ -2777,6 +2777,29 @@ export default function GrammarPatternDisplay({
                     link={link}
                     api={api}
                   />
+                ) : formulaSourceRows.length ? (
+                  <div className="flex w-full flex-col gap-2.5">
+                    {formulaSourceRows.map((row, rowIndex) => (
+                      <div
+                        key={rowIndex}
+                        className="space-y-2 rounded-xl border border-white/[0.07] bg-black/[0.12] px-3 py-3"
+                      >
+                        {row.label && (
+                          <p className="text-xs font-semibold leading-5 text-[#D6AD4F]">
+                            {row.label}
+                          </p>
+                        )}
+                        <ColorSegments
+                          segments={row.segments}
+                          size="formula"
+                          scope={"formula-primary-" + rowIndex}
+                          link={link}
+                          api={api}
+                          align="start"
+                        />
+                      </div>
+                    ))}
+                  </div>
                 ) : formula?.trim() ? (
                   <div className="flex w-full justify-center text-center">
                     <JapaneseReading
