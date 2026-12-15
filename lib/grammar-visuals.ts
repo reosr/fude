@@ -2038,6 +2038,37 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
       ),
 ],
+    dialogue: [
+      example(
+        [
+          { text: "何で", role: "question" },
+          { text: "ここへ", role: "destination" },
+          { text: "来ましたか。", role: "action" },
+        ],
+        [
+          { text: "Tadi", role: "time" },
+          { text: " Anda", role: "complement" },
+          { text: " datang", role: "action" },
+          { text: " ke sini", role: "destination" },
+          { text: " naik apa?", role: "question" },
+        ],
+      ),
+      example(
+        [
+          { text: "車で", role: "method" },
+          { text: "来ました。", role: "action" },
+        ],
+        [
+          { text: "Saya", role: "complement" },
+          { text: " datang", role: "action" },
+          { text: " naik mobil.", role: "method" },
+        ],
+      ),
+      example(
+        [{ text: "そうですか。", role: "question" }],
+        [{ text: "Oh, begitu.", role: "question" }],
+      ),
+    ],
     explanations: [{
       role:"method",title:"Amber — Penanda alat atau sarana",
       text:"Partikel で mengikuti alat yang dipakai untuk melakukan kegiatan. Contohnya, はしで berarti menggunakan sumpit.",
@@ -2060,6 +2091,41 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
       ),
 ],
+    dialogue: [
+      example(
+        [
+          { text: "メールは", role: "topic" },
+          { text: "何語で", role: "question" },
+          { text: "書きますか。", role: "action" },
+        ],
+        [
+          { text: "Emailnya", role: "topic" },
+          { text: " ditulis", role: "action" },
+          { text: " dalam bahasa apa?", role: "question" },
+        ],
+      ),
+      example(
+        [
+          { text: "日本語で", role: "method" },
+          { text: "書きます。", role: "action" },
+        ],
+        [
+          { text: "Saya", role: "complement" },
+          { text: " menulisnya", role: "action" },
+          { text: " dalam bahasa Jepang.", role: "method" },
+        ],
+      ),
+      example(
+        [
+          { text: "そうですか。", role: "question" },
+          { text: "ありがとうございます。", role: "polite" },
+        ],
+        [
+          { text: "Oh, begitu.", role: "question" },
+          { text: " Terima kasih.", role: "polite" },
+        ],
+      ),
+    ],
     explanations: [{
       role:"method",title:"Amber — Penanda bahasa yang digunakan",
       text:"Partikel で mengikuti nama bahasa untuk menunjukkan bahasa yang dipakai saat berbicara, membaca, atau menulis.",
