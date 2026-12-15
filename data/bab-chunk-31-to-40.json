@@ -603,9 +603,9 @@
       },
       {
         "pattern": "【文型2】普通形 + でしょう — Mungkin/sepertinya akan ...; diperkirakan ...",
-        "formula": "Kata kerja bentuk biasa + でしょう。<br>KS-い bentuk biasa + でしょう。<br>KS-な + でしょう（tanpa だ pada bentuk nonlampau positif）。<br>Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。<br><br>Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。",
+        "formula": "Kata kerja bentuk biasa + でしょう。<br>[KS]-i bentuk biasa + でしょう。<br>[KS]-na + でしょう（tanpa だ pada bentuk nonlampau positif）。<br>Kata benda + でしょう（tanpa だ pada bentuk nonlampau positif）。<br><br>Contoh: 降るでしょう／高いでしょう／元気でしょう／雨でしょう。 Bentuk negatif/lampau tetap mengikuti bentuk biasa: 来ないでしょう、元気ではなかったでしょう、雨だったでしょう。",
         "meaning": "Mungkin/sepertinya akan ...; diperkirakan ...",
-        "explanation": "<b>Fungsi:</b> menyatakan perkiraan pembicara mengenai keadaan atau peristiwa. Umumnya digunakan saat pembicara memperkirakan sesuatu berdasarkan informasi, tanda, atau keadaan yang diketahui.<br><br><b>Cara membuat:</b> ubah isi perkiraan ke bentuk biasa, lalu tambahkan でしょう. Untuk KS-なektiva dan kata benda pada bentuk nonlampau positif, jangan menyisipkan だ: 元気でしょう／雨でしょう.<br><br><b>Jangan hafalkan persentase mutlak.</b> でしょう biasanya terdengar lebih yakin daripada かもしれません, tetapi kekuatan dugaan dipengaruhi konteks dan intonasi. でしょう？ dengan intonasi naik dapat meminta persetujuan; di sini fokusnya perkiraan.",
+        "explanation": "<b>Fungsi:</b> menyatakan perkiraan pembicara mengenai keadaan atau peristiwa. Umumnya digunakan saat pembicara memperkirakan sesuatu berdasarkan informasi, tanda, atau keadaan yang diketahui.<br><br><b>Cara membuat:</b> ubah isi perkiraan ke bentuk biasa, lalu tambahkan でしょう. Untuk [KS]-naektiva dan kata benda pada bentuk nonlampau positif, jangan menyisipkan だ: 元気でしょう／雨でしょう.<br><br><b>Jangan hafalkan persentase mutlak.</b> でしょう biasanya terdengar lebih yakin daripada かもしれません, tetapi kekuatan dugaan dipengaruhi konteks dan intonasi. でしょう？ dengan intonasi naik dapat meminta persetujuan; di sini fokusnya perkiraan.",
         "examples": [
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>雪<rt>ゆき</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るでしょう。",
@@ -617,19 +617,19 @@
           },
           {
             "kanji": "この <ruby>問題<rt>もんだい</rt></ruby>は <ruby>難<rt>むずか</rt></ruby>しいでしょう。",
-            "id": "Soal ini sepertinya sulit. (KS-い)"
+            "id": "Soal ini sepertinya sulit. ([KS]-i)"
           },
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>暑<rt>あつ</rt></ruby>くないでしょう。",
-            "id": "Besok sepertinya tidak panas. (KS-い negatif)"
+            "id": "Besok sepertinya tidak panas. ([KS]-i negatif)"
           },
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>元気<rt>げんき</rt></ruby>でしょう。",
-            "id": "Dia sepertinya sehat/bersemangat. (KS-な; tanpa だ)"
+            "id": "Dia sepertinya sehat/bersemangat. ([KS]-na; tanpa だ)"
           },
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かではないでしょう。",
-            "id": "Kota ini sepertinya tidak tenang. (KS-な negatif)"
+            "id": "Kota ini sepertinya tidak tenang. ([KS]-na negatif)"
           },
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みでしょう。",
@@ -637,7 +637,7 @@
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>の <ruby>試験<rt>しけん</rt></ruby>は <ruby>簡単<rt>かんたん</rt></ruby>だったでしょう。",
-            "id": "Ujian kemarin sepertinya mudah. (KS-な lampau)"
+            "id": "Ujian kemarin sepertinya mudah. ([KS]-na lampau)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>雪<rt>ゆき</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>ったでしょう。",
@@ -649,19 +649,19 @@
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>寒<rt>さむ</rt></ruby>かったでしょう。",
-            "id": "Kemarin sepertinya dingin. (KS-い lampau positif)"
+            "id": "Kemarin sepertinya dingin. ([KS]-i lampau positif)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は あまり <ruby>寒<rt>さむ</rt></ruby>くなかったでしょう。",
-            "id": "Kemarin sepertinya tidak terlalu dingin. (KS-い lampau negatif)"
+            "id": "Kemarin sepertinya tidak terlalu dingin. ([KS]-i lampau negatif)"
           },
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>昨日<rt>きのう</rt></ruby> <ruby>元気<rt>げんき</rt></ruby>だったでしょう。",
-            "id": "Dia sepertinya sehat/bersemangat kemarin. (KS-な lampau positif)"
+            "id": "Dia sepertinya sehat/bersemangat kemarin. ([KS]-na lampau positif)"
           },
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>昨日<rt>きのう</rt></ruby> <ruby>元気<rt>げんき</rt></ruby>ではなかったでしょう。",
-            "id": "Dia sepertinya tidak sehat kemarin. (KS-な lampau negatif)"
+            "id": "Dia sepertinya tidak sehat kemarin. ([KS]-na lampau negatif)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みではなかったでしょう。",
@@ -680,8 +680,8 @@
             "heading": "Cara menyambungkan jenis kata",
             "points": [
               "Kata kerja memakai bentuk biasa + でしょう: 来るでしょう／来ないでしょう.",
-              "KS-い memakai bentuk biasa + でしょう: 高いでしょう／高くないでしょう.",
-              "KS-な dan kata benda positif nonlampau langsung diikuti でしょう tanpa だ: 元気でしょう／雨でしょう.",
+              "[KS]-i memakai bentuk biasa + でしょう: 高いでしょう／高くないでしょう.",
+              "[KS]-na dan kata benda positif nonlampau langsung diikuti でしょう tanpa だ: 元気でしょう／雨でしょう.",
               "Bentuk negatif dan lampau mengikuti perubahan bentuk biasa: 休みだったでしょう."
             ]
           },
@@ -694,16 +694,16 @@
           }
         ],
         "mistakes": [
-          "Jangan menambahkan だ sebelum でしょう pada KS-な dan kata benda positif nonlampau.",
+          "Jangan menambahkan だ sebelum でしょう pada [KS]-na dan kata benda positif nonlampau.",
           "Jangan menyamakan でしょう？ untuk meminta persetujuan dengan でしょう untuk menyampaikan perkiraan.",
           "Jangan menghafal tingkat kepastian sebagai persentase mutlak; konteks dan intonasi berpengaruh."
         ]
       },
       {
         "pattern": "【文型3】普通形 + かもしれません — Mungkin ... / ada kemungkinan ...",
-        "formula": "Kata kerja bentuk biasa + かもしれません。<br>KS-い bentuk biasa + かもしれません。<br>KS-な + かもしれません（bentuk positif nonlampau: tanpa だ）。<br>Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。<br><br>Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。",
+        "formula": "Kata kerja bentuk biasa + かもしれません。<br>[KS]-i bentuk biasa + かもしれません。<br>[KS]-na + かもしれません（bentuk positif nonlampau: tanpa だ）。<br>Kata benda + かもしれません（bentuk positif nonlampau: tanpa だ）。<br><br>Contoh: 来るかもしれません／高いかもしれません／便利かもしれません／雨かもしれません。 Bentuk negatif dan lampau juga dapat dipakai: 来なかったかもしれません、休みだったかもしれません。",
         "meaning": "Mungkin ... / ada kemungkinan ...",
-        "explanation": "<b>Fungsi:</b> menyatakan kemungkinan bahwa sesuatu benar atau akan terjadi, tanpa memastikan bahwa perkiraan itu akan terwujud.<br><br><b>Langkah:</b> gunakan bentuk biasa sebelum かもしれません. Untuk KS-なektiva dan kata benda positif nonlampau, だ tidak digunakan: 便利かもしれません／学生かもしれません.<br><br><b>Perbedaan dengan でしょう:</b> かもしれません menandai bahwa alternatif itu mungkin terjadi; pembicara tidak menyatakan keyakinan kuat. Tidak ada angka peluang yang wajib dihafalkan. Bentuk ini dapat digunakan untuk masa kini, lampau, maupun masa depan.",
+        "explanation": "<b>Fungsi:</b> menyatakan kemungkinan bahwa sesuatu benar atau akan terjadi, tanpa memastikan bahwa perkiraan itu akan terwujud.<br><br><b>Langkah:</b> gunakan bentuk biasa sebelum かもしれません. Untuk [KS]-naektiva dan kata benda positif nonlampau, だ tidak digunakan: 便利かもしれません／学生かもしれません.<br><br><b>Perbedaan dengan でしょう:</b> かもしれません menandai bahwa alternatif itu mungkin terjadi; pembicara tidak menyatakan keyakinan kuat. Tidak ada angka peluang yang wajib dihafalkan. Bentuk ini dapat digunakan untuk masa kini, lampau, maupun masa depan.",
         "examples": [
           {
             "kanji": "<ruby>午後<rt>ごご</rt></ruby>から <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>るかもしれません。",
@@ -715,11 +715,11 @@
           },
           {
             "kanji": "この <ruby>薬<rt>くすり</rt></ruby>は <ruby>高<rt>たか</rt></ruby>いかもしれません。",
-            "id": "Obat ini mungkin mahal. (KS-い)"
+            "id": "Obat ini mungkin mahal. ([KS]-i)"
           },
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby>は あまり <ruby>寒<rt>さむ</rt></ruby>くないかもしれません。",
-            "id": "Besok mungkin tidak terlalu dingin. (KS-い negatif)"
+            "id": "Besok mungkin tidak terlalu dingin. ([KS]-i negatif)"
           },
           {
             "kanji": "あの <ruby>人<rt>ひと</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>かもしれません。",
@@ -727,7 +727,7 @@
           },
           {
             "kanji": "この <ruby>道<rt>みち</rt></ruby>は <ruby>安全<rt>あんぜん</rt></ruby>ではないかもしれません。",
-            "id": "Jalan ini mungkin tidak aman. (KS-な negatif)"
+            "id": "Jalan ini mungkin tidak aman. ([KS]-na negatif)"
           },
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>昨日<rt>きのう</rt></ruby> <ruby>病気<rt>びょうき</rt></ruby>だったかもしれません。",
@@ -739,7 +739,7 @@
           },
           {
             "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>便利<rt>べんり</rt></ruby>かもしれません。",
-            "id": "Toko ini mungkin praktis/mudah dijangkau. (KS-な positif; tanpa だ)"
+            "id": "Toko ini mungkin praktis/mudah dijangkau. ([KS]-na positif; tanpa だ)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みではなかったかもしれません。",
@@ -758,8 +758,8 @@
             "heading": "Cara menyambungkan kata",
             "points": [
               "Kata kerja memakai bentuk biasa + かもしれません: 来るかもしれません.",
-              "KS-い memakai bentuk biasa + かもしれません: 高いかもしれません.",
-              "KS-な dan kata benda positif nonlampau tidak memakai だ: 便利かもしれません／雨かもしれません.",
+              "[KS]-i memakai bentuk biasa + かもしれません: 高いかもしれません.",
+              "[KS]-na dan kata benda positif nonlampau tidak memakai だ: 便利かもしれません／雨かもしれません.",
               "Bentuk negatif dan lampau tetap mengikuti bentuk biasa: 来なかったかもしれません."
             ]
           },
@@ -772,7 +772,7 @@
           }
         ],
         "mistakes": [
-          "Jangan menambahkan だ sebelum かもしれません pada KS-な atau kata benda positif nonlampau.",
+          "Jangan menambahkan だ sebelum かもしれません pada [KS]-na atau kata benda positif nonlampau.",
           "Jangan lupa bahwa bentuk negatif/lampau juga mengikuti bentuk biasa.",
           "Jangan menyamakan かもしれません dengan でしょう; かもしれません biasanya menyatakan kemungkinan yang lebih terbuka."
         ]
@@ -1259,7 +1259,7 @@
       },
       {
         "pattern": "【文型5】普通形 + と言っていました／と伝えていただけませんか — Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?",
-        "formula": "Melaporkan ucapan: [orang] + は + [isi ucapan bentuk biasa] + と + 言っていました。<br>Meminta tolong menyampaikan pesan: [penerima pesan] + に + [isi pesan bentuk biasa] + と + 伝えていただけませんか。<br><br>Untuk kata benda/KS-な dalam kutipan tidak langsung, gunakan bentuk biasa yang sesuai, misalnya 休みだと言っていました／便利だと言っていました.",
+        "formula": "Melaporkan ucapan: [orang] + は + [isi ucapan bentuk biasa] + と + 言っていました。<br>Meminta tolong menyampaikan pesan: [penerima pesan] + に + [isi pesan bentuk biasa] + と + 伝えていただけませんか。<br><br>Untuk kata benda/[KS]-na dalam kutipan tidak langsung, gunakan bentuk biasa yang sesuai, misalnya 休みだと言っていました／便利だと言っていました.",
         "meaning": "Mengatakan bahwa ... / Bisakah Anda menyampaikan bahwa ...?",
         "explanation": "<b>と言っていました:</b> melaporkan ucapan orang lain yang pernah didengar. Isi yang dilaporkan diletakkan sebelum と dalam bentuk biasa. Kata いました menunjukkan bahwa pembicara sedang melaporkan ucapan tersebut.<br><br><b>と伝えていただけませんか:</b> permintaan sopan agar lawan bicara menyampaikan pesan kepada orang ketiga. Penerima pesan ditandai に; isi pesan ditandai と.<br><br><b>Langkah:</b><br>1. Tentukan siapa yang berbicara atau siapa penerima pesan.<br>2. Bentuk isi ucapan/pesan sebagai kalimat biasa.<br>3. Tambahkan と言っていました atau と伝えていただけませんか sesuai tujuan.",
         "examples": [
@@ -1305,7 +1305,7 @@
             "points": [
               "Untuk melaporkan ucapan, susun [orang] + は + [isi bentuk biasa] + と言っていました.",
               "Untuk meminta seseorang menyampaikan pesan, gunakan penerima + に + isi pesan + と伝えていただけませんか.",
-              "Isi pesan tidak langsung memakai bentuk biasa. Untuk kata benda dan KS-な positif nonlampau, gunakan だ sebelum と: 休みだと言っていました.",
+              "Isi pesan tidak langsung memakai bentuk biasa. Untuk kata benda dan [KS]-na positif nonlampau, gunakan だ sebelum と: 休みだと言っていました.",
               "伝えていただけませんか adalah permintaan sopan kepada lawan bicara agar meneruskan pesan."
             ]
           },
@@ -2045,18 +2045,18 @@
         ]
       },
       {
-        "pattern": "【文型3】KS-い ければ／KS-な なら／N なら — Jika ... / kalau ...",
-        "formula": "KS-い: hilangkan い + ければ。<br>安い → 安ければ; いい → よければ (pengecualian).<br><br>KS-な: bentuk dasar + なら。<br>静か → 静かなら; 便利 → 便利なら。<br><br>Kata benda: N + なら。<br>雨 → 雨なら; 日曜日 → 日曜日なら。<br><br>Bentuk ini diikuti akibat, keputusan, atau saran yang sesuai.",
+        "pattern": "【文型3】[KS]-i ければ／[KS]-na なら／N なら — Jika ... / kalau ...",
+        "formula": "[KS]-i: hilangkan い + ければ。<br>安い → 安ければ; いい → よければ (pengecualian).<br><br>[KS]-na: bentuk dasar + なら。<br>静か → 静かなら; 便利 → 便利なら。<br><br>Kata benda: N + なら。<br>雨 → 雨なら; 日曜日 → 日曜日なら。<br><br>Bentuk ini diikuti akibat, keputusan, atau saran yang sesuai.",
         "meaning": "Jika ... / kalau ...",
-        "explanation": "<b>Fungsi:</b> membentuk syarat dari kata sifat dan kata benda. KS-い menggunakan ～ければ, sedangkan KS-な dan kata benda menggunakan ～なら dalam pola yang dipelajari.<br><br><b>Pengecualian penting:</b> いい berubah menjadi よければ, bukan *いければ.<br><br><b>Nuansa なら:</b> sering digunakan sebagai tanggapan terhadap topik atau pilihan yang diajukan lawan bicara. Pembicara membatasi saran/informasi pada topik tersebut.",
+        "explanation": "<b>Fungsi:</b> membentuk syarat dari kata sifat dan kata benda. [KS]-i menggunakan ～ければ, sedangkan [KS]-na dan kata benda menggunakan ～なら dalam pola yang dipelajari.<br><br><b>Pengecualian penting:</b> いい berubah menjadi よければ, bukan *いければ.<br><br><b>Nuansa なら:</b> sering digunakan sebagai tanggapan terhadap topik atau pilihan yang diajukan lawan bicara. Pembicara membatasi saran/informasi pada topik tersebut.",
         "examples": [
           {
             "kanji": "<ruby>天気<rt>てんき</rt></ruby>が よければ、<ruby>散歩<rt>さんぽ</rt></ruby>に <ruby>行<rt>い</rt></ruby>きます。",
-            "id": "Jika cuacanya bagus, saya akan berjalan-jalan. (KS-い)"
+            "id": "Jika cuacanya bagus, saya akan berjalan-jalan. ([KS]-i)"
           },
           {
             "kanji": "<ruby>安<rt>やす</rt></ruby>ければ、この <ruby>靴<rt>くつ</rt></ruby>を <ruby>買<rt>か</rt></ruby>います。",
-            "id": "Jika murah, saya akan membeli sepatu ini. (KS-い)"
+            "id": "Jika murah, saya akan membeli sepatu ini. ([KS]-i)"
           },
           {
             "kanji": "<ruby>都合<rt>つごう</rt></ruby>が よければ、<ruby>明日<rt>あした</rt></ruby> <ruby>会<rt>あ</rt></ruby>いましょう。",
@@ -2064,11 +2064,11 @@
           },
           {
             "kanji": "<ruby>静<rt>しず</rt></ruby>かなら、この <ruby>部屋<rt>へや</rt></ruby>を <ruby>借<rt>か</rt></ruby>りたいです。",
-            "id": "Jika tenang, saya ingin menyewa kamar ini. (KS-な)"
+            "id": "Jika tenang, saya ingin menyewa kamar ini. ([KS]-na)"
           },
           {
             "kanji": "<ruby>便利<rt>べんり</rt></ruby>なら、<ruby>電車<rt>でんしゃ</rt></ruby>で <ruby>行<rt>い</rt></ruby>きましょう。",
-            "id": "Kalau praktis, mari pergi naik kereta. (KS-な)"
+            "id": "Kalau praktis, mari pergi naik kereta. ([KS]-na)"
           },
           {
             "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>なら、<ruby>時間<rt>じかん</rt></ruby>が あります。",
@@ -2084,14 +2084,14 @@
             "heading": "Syarat dengan kata sifat dan kata benda",
             "paragraphs": [
               "Syarat tidak hanya dapat dibentuk dari kata kerja. Kata sifat dan kata benda juga dapat diikuti bentuk kondisional, tetapi perubahan bentuknya berbeda.",
-              "KS-い memakai ければ, sedangkan KS-な dan kata benda memakai なら."
+              "[KS]-i memakai ければ, sedangkan [KS]-na dan kata benda memakai なら."
             ]
           },
           {
             "heading": "Cara membentuk",
             "points": [
-              "KS-い: hilangkan い + ければ: 安い → 安ければ. Pengecualian: いい → よければ.",
-              "KS-な: bentuk dasar + なら: 静か → 静かなら.",
+              "[KS]-i: hilangkan い + ければ: 安い → 安ければ. Pengecualian: いい → よければ.",
+              "[KS]-na: bentuk dasar + なら: 静か → 静かなら.",
               "Kata benda: N + なら: 日曜日 → 日曜日なら.",
               "Setelah kondisi, lanjutkan dengan hasil, keputusan, atau saran yang sesuai."
             ]
@@ -2105,9 +2105,9 @@
           }
         ],
         "mistakes": [
-          "Jangan menggunakan ければ untuk KS-な atau kata benda; gunakan なら.",
+          "Jangan menggunakan ければ untuk [KS]-na atau kata benda; gunakan なら.",
           "Jangan lupa pengecualian いい → よければ.",
-          "Jangan menambahkan だ sebelum なら pada bentuk dasar KS-な/kata benda."
+          "Jangan menambahkan だ sebelum なら pada bentuk dasar [KS]-na/kata benda."
         ]
       },
       {
@@ -2178,7 +2178,7 @@
       },
       {
         "pattern": "【Pengayaan】～ば～ほど（semakin ..., semakin ...） — Semakin ..., semakin ...",
-        "formula": "Kata kerja: Vば + V bentuk kamus + ほど。<br>KS-い: Aければ + Aい + ほど。<br>KS-な: Aなら + Aな + ほど (variasi bentuk; gunakan sesuai konteks).<br><br>Contoh inti: 練習すればするほど、上手になります。",
+        "formula": "Kata kerja: Vば + V bentuk kamus + ほど。<br>[KS]-i: Aければ + Aい + ほど。<br>[KS]-na: Aなら + Aな + ほど (variasi bentuk; gunakan sesuai konteks).<br><br>Contoh inti: 練習すればするほど、上手になります。",
         "meaning": "Semakin ..., semakin ...",
         "explanation": "<b>Status materi:</b> pola ini ada pada JSON awal, tetapi bukan salah satu pola inti yang tercantum dalam daftar pembelajaran resmi Bab 35 yang dipakai sebagai acuan audit. Karena itu pola tetap disertakan sebagai pengayaan, bukan urutan utama Minna no Nihongo.<br><br>Pola ini menunjukkan dua hal berubah searah: semakin tinggi/sering A, semakin besar/kuat B. Bentuk pertama memakai syarat ば, lalu kata yang sama diulang sebelum ほど.",
         "examples": [
@@ -2223,8 +2223,8 @@
             "heading": "Cara membentuk kata kerja dan kata sifat",
             "points": [
               "Kata kerja: bentuk ば + kata kerja bentuk kamus + ほど: 読めば読むほど.",
-              "KS-い: bentuk ければ + kata sifat bentuk dasar + ほど: 安ければ安いほど.",
-              "KS-な dapat menggunakan bentuk seperti 便利であればあるほど atau 便利なら便利なほど sesuai konteks.",
+              "[KS]-i: bentuk ければ + kata sifat bentuk dasar + ほど: 安ければ安いほど.",
+              "[KS]-na dapat menggunakan bentuk seperti 便利であればあるほど atau 便利なら便利なほど sesuai konteks.",
               "Sesudah pola tersebut, jelaskan perubahan yang semakin kuat atau semakin besar."
             ]
           },
@@ -2238,7 +2238,7 @@
         ],
         "mistakes": [
           "Jangan hanya menulis satu bentuk ば tanpa mengulang unsur yang dibandingkan bila pola membutuhkan ～ば～ほど.",
-          "Perhatikan bentuk KS-な: variasi seperti 便利であればあるほど perlu disusun dengan benar.",
+          "Perhatikan bentuk [KS]-na: variasi seperti 便利であればあるほど perlu disusun dengan benar.",
           "Jangan menerjemahkan ほど sebagai “sangat”; pola ini menunjukkan hubungan “semakin ..., semakin ...”."
         ]
       }
@@ -3364,9 +3364,9 @@
       },
       {
         "pattern": "【文型4】V普通形 + のを 知っていますか — Apakah tahu bahwa ...? / mengetahui bahwa ...",
-        "formula": "Kata kerja / KS-い bentuk biasa + の + を + 知っていますか。<br>KS-な / kata benda positif nonlampau + な + の + を: 元気なのを／休みなのを。<br>Bentuk lampau/negatif memakai bentuk biasa yang sesuai + のを: 結婚したのを／学生ではなかったのを。<br><br>Contoh: 田中さんが来るのを知っていますか。<br>Klausa informasi + のを + 知っています／知りませんでした。",
+        "formula": "Kata kerja / [KS]-i bentuk biasa + の + を + 知っていますか。<br>[KS]-na / kata benda positif nonlampau + な + の + を: 元気なのを／休みなのを。<br>Bentuk lampau/negatif memakai bentuk biasa yang sesuai + のを: 結婚したのを／学生ではなかったのを。<br><br>Contoh: 田中さんが来るのを知っていますか。<br>Klausa informasi + のを + 知っています／知りませんでした。",
         "meaning": "Apakah tahu bahwa ...? / mengetahui bahwa ...",
-        "explanation": "<b>Fungsi:</b> menanyakan atau menyatakan pengetahuan tentang suatu fakta, kejadian, atau informasi. の mengubah klausa menjadi hal/informasi yang diketahui; を menjadi penanda objek dari 知っています.<br><br><b>Perhatikan:</b> seluruh klausa sebelum の menggunakan bentuk biasa. Untuk kata benda dan KS-な bentuk positif nonlampau, gunakan な sebelum の: 学生なのを知っています／元気なのを知っています (bukan *学生だのを／*元気だのを). Untuk bentuk negatif atau lampau, gunakan bentuk biasa yang sesuai, misalnya 学生ではなかったのを知っています.<br><br>Jika yang disisipkan adalah pertanyaan tidak langsung seperti “di mana dia tinggal”, gunakan pola Bab 40: どこに住んでいるか知っていますか.",
+        "explanation": "<b>Fungsi:</b> menanyakan atau menyatakan pengetahuan tentang suatu fakta, kejadian, atau informasi. の mengubah klausa menjadi hal/informasi yang diketahui; を menjadi penanda objek dari 知っています.<br><br><b>Perhatikan:</b> seluruh klausa sebelum の menggunakan bentuk biasa. Untuk kata benda dan [KS]-na bentuk positif nonlampau, gunakan な sebelum の: 学生なのを知っています／元気なのを知っています (bukan *学生だのを／*元気だのを). Untuk bentuk negatif atau lampau, gunakan bentuk biasa yang sesuai, misalnya 学生ではなかったのを知っています.<br><br>Jika yang disisipkan adalah pertanyaan tidak langsung seperti “di mana dia tinggal”, gunakan pola Bab 40: どこに住んでいるか知っていますか.",
         "examples": [
           {
             "kanji": "<ruby>明日<rt>あした</rt></ruby> <ruby>田中<rt>たなか</rt></ruby>さんが <ruby>来<rt>く</rt></ruby>るのを <ruby>知<rt>し</rt></ruby>っていますか。",
@@ -3408,8 +3408,8 @@
           {
             "heading": "Cara menyambungkan jenis kata",
             "points": [
-              "Kata kerja dan KS-い memakai bentuk biasa + のを.",
-              "KS-な dan kata benda positif nonlampau memakai な sebelum の: 元気なのを, 休みなのを.",
+              "Kata kerja dan [KS]-i memakai bentuk biasa + のを.",
+              "[KS]-na dan kata benda positif nonlampau memakai な sebelum の: 元気なのを, 休みなのを.",
               "Bentuk negatif dan lampau mengikuti bentuk biasa yang sesuai.",
               "Setelah klausa + のを, gunakan 知っていますか／知っています／知りませんでした sesuai maksud."
             ]
@@ -3423,7 +3423,7 @@
           }
         ],
         "mistakes": [
-          "KS-な dan kata benda positif nonlampau memakai な sebelum の: 元気なのを／学生なのを.",
+          "[KS]-na dan kata benda positif nonlampau memakai な sebelum の: 元気なのを／学生なのを.",
           "Jangan memakai bentuk sopan です／ます di dalam klausa informasi sebelum のを pada pola dasar.",
           "Pola ini menanyakan pengetahuan tentang suatu fakta, bukan pertanyaan langsung."
         ]
@@ -3606,7 +3606,7 @@
     "bab": 39,
     "level": "N4",
     "title": "Alasan dan Pertentangan",
-    "tips": "<b>Urutan materi inti:</b> bentuk て／なくて untuk sebab yang berkaitan dengan tindakan atau keadaan; KS-い くて／KS-な で／Nで untuk sebab; kemudian ので untuk menjelaskan alasan dengan halus.<br><br><b>Catatan audit:</b> pola のに dan ために yang ada pada JSON awal dipertahankan sebagai pengayaan dan bukan dipindahkan diam-diam menjadi grammar inti Bab 39.",
+    "tips": "<b>Urutan materi inti:</b> bentuk て／なくて untuk sebab yang berkaitan dengan tindakan atau keadaan; [KS]-i くて／[KS]-na で／Nで untuk sebab; kemudian ので untuk menjelaskan alasan dengan halus.<br><br><b>Catatan audit:</b> pola のに dan ために yang ada pada JSON awal dipertahankan sebagai pengayaan dan bukan dipindahkan diam-diam menjadi grammar inti Bab 39.",
     "grammar": [
       {
         "pattern": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, ...",
@@ -3675,18 +3675,18 @@
         ]
       },
       {
-        "pattern": "【文型2】KS-い くて／KS-な で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), ...",
-        "formula": "KS-い: hilangkan い + くて。<br>高い → 高くて; 忙しい → 忙しくて。<br><br>KS-な: bentuk dasar + で。<br>静か → 静かで; 便利 → 便利で。<br><br>Kata benda: N + で。<br>病気 → 病気で; 事故 → 事故で。<br><br>Letakkan sebab terlebih dahulu, lalu akibat/reaksi.",
+        "pattern": "【文型2】[KS]-i くて／[KS]-na で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), ...",
+        "formula": "[KS]-i: hilangkan い + くて。<br>高い → 高くて; 忙しい → 忙しくて。<br><br>[KS]-na: bentuk dasar + で。<br>静か → 静かで; 便利 → 便利で。<br><br>Kata benda: N + で。<br>病気 → 病気で; 事故 → 事故で。<br><br>Letakkan sebab terlebih dahulu, lalu akibat/reaksi.",
         "meaning": "Karena ... (sifat/keadaan/sebuah peristiwa), ...",
-        "explanation": "<b>Fungsi:</b> menyatakan bahwa sifat, keadaan, atau peristiwa menjadi penyebab reaksi atau akibat. Bentuk sambungannya berbeda sesuai jenis kata.<br><br><b>Langkah:</b><br>1. Jika KS-い, ganti い menjadi くて.<br>2. Jika KS-な, tambahkan で.<br>3. Jika kata benda, tambahkan で.<br>4. Lanjutkan dengan akibat atau reaksi.<br><br><b>Perhatian:</b> bentuk くて／で juga dapat menghubungkan sifat dalam konteks lain; makna sebab/akibat dibaca dari hubungan kedua klausa. Jangan memakai *高いで atau *静かくて.",
+        "explanation": "<b>Fungsi:</b> menyatakan bahwa sifat, keadaan, atau peristiwa menjadi penyebab reaksi atau akibat. Bentuk sambungannya berbeda sesuai jenis kata.<br><br><b>Langkah:</b><br>1. Jika [KS]-i, ganti い menjadi くて.<br>2. Jika [KS]-na, tambahkan で.<br>3. Jika kata benda, tambahkan で.<br>4. Lanjutkan dengan akibat atau reaksi.<br><br><b>Perhatian:</b> bentuk くて／で juga dapat menghubungkan sifat dalam konteks lain; makna sebab/akibat dibaca dari hubungan kedua klausa. Jangan memakai *高いで atau *静かくて.",
         "examples": [
           {
             "kanji": "<ruby>道<rt>みち</rt></ruby>が <ruby>狭<rt>せま</rt></ruby>くて、<ruby>車<rt>くるま</rt></ruby>が <ruby>通<rt>とお</rt></ruby>れません。",
-            "id": "Karena jalannya sempit, mobil tidak bisa lewat. (KS-い)"
+            "id": "Karena jalannya sempit, mobil tidak bisa lewat. ([KS]-i)"
           },
           {
             "kanji": "<ruby>説明<rt>せつめい</rt></ruby>が <ruby>難<rt>むずか</rt></ruby>しくて、よく わかりませんでした。",
-            "id": "Karena penjelasannya sulit, saya tidak begitu mengerti. (KS-い)"
+            "id": "Karena penjelasannya sulit, saya tidak begitu mengerti. ([KS]-i)"
           },
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かで、<ruby>毎日<rt>まいにち</rt></ruby> よく <ruby>眠<rt>ねむ</rt></ruby>れます。",
@@ -3694,7 +3694,7 @@
           },
           {
             "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>不便<rt>ふべん</rt></ruby>で、あまり <ruby>使<rt>つか</rt></ruby>っていません。",
-            "id": "Karena kamar ini kurang praktis, saya jarang menggunakannya. (KS-な)"
+            "id": "Karena kamar ini kurang praktis, saya jarang menggunakannya. ([KS]-na)"
           },
           {
             "kanji": "<ruby>地震<rt>じしん</rt></ruby>で ビルが <ruby>倒<rt>たお</rt></ruby>れました。",
@@ -3713,15 +3713,15 @@
           {
             "heading": "Sebab dari sifat, keadaan, atau peristiwa",
             "paragraphs": [
-              "Kata sifat dan kata benda juga dapat menjadi sebab. Bentuk sambungannya berbeda sesuai jenis kata: KS-い menjadi くて, KS-な menjadi で, dan kata benda ditambah で.",
+              "Kata sifat dan kata benda juga dapat menjadi sebab. Bentuk sambungannya berbeda sesuai jenis kata: [KS]-i menjadi くて, [KS]-na menjadi で, dan kata benda ditambah で.",
               "病気で学校を休みました berarti “Saya tidak masuk sekolah karena sakit”."
             ]
           },
           {
             "heading": "Cara membentuk",
             "points": [
-              "KS-い: hilangkan い + くて, misalnya 忙しい → 忙しくて.",
-              "KS-な: tambahkan で, misalnya 静か → 静かで.",
+              "[KS]-i: hilangkan い + くて, misalnya 忙しい → 忙しくて.",
+              "[KS]-na: tambahkan で, misalnya 静か → 静かで.",
               "Kata benda: tambahkan で, misalnya 事故 → 事故で.",
               "Letakkan sebab lebih dahulu, kemudian nyatakan akibat atau reaksi."
             ]
@@ -3735,20 +3735,20 @@
           }
         ],
         "mistakes": [
-          "KS-い menjadi くて; jangan menambahkan で.",
-          "KS-な dan kata benda memakai で, bukan くて.",
+          "[KS]-i menjadi くて; jangan menambahkan で.",
+          "[KS]-na dan kata benda memakai で, bukan くて.",
           "Perhatikan konteks sebab-akibat karena くて／で juga dapat menghubungkan sifat."
         ]
       },
       {
         "pattern": "【文型3】普通形 + ので、～ — Karena ... / oleh karena ...",
-        "formula": "Kata kerja bentuk biasa + ので。<br>KS-い bentuk biasa + ので。<br>KS-な + な + ので。<br>Kata benda + な + ので。<br><br>Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。<br>Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。",
+        "formula": "Kata kerja bentuk biasa + ので。<br>[KS]-i bentuk biasa + ので。<br>[KS]-na + な + ので。<br>Kata benda + な + ので。<br><br>Contoh: 雨が降っているので; 忙しいので; 静かなので; 病気なので。<br>Bentuk lampau/negatif juga mengikuti bentuk biasa: 行かなかったので、便利ではなかったので。",
         "meaning": "Karena ... / oleh karena ...",
-        "explanation": "<b>Fungsi:</b> menjelaskan alasan atau keadaan yang menjadi dasar tindakan/keputusan. ので sering terdengar lebih halus atau lebih objektif daripada から, sehingga cocok untuk menjelaskan keadaan, meminta izin, atau menyampaikan alasan dengan sopan.<br><br><b>Aturan sambungan:</b><br>• V dan KS-い: bentuk biasa + ので.<br>• KS-な dan kata benda: tambahkan な sebelum ので (静かなので／病気なので).<br>• Jangan menulis 静かだので atau 病気だので dalam pola ini.<br><br><b>Perbedaan dengan から:</b> から dapat terdengar lebih langsung dan mudah dipakai bersama ajakan/kehendak pembicara. ので memberi kesan penjelasan yang lebih lembut. Perbedaan ini berupa nuansa, bukan larangan mutlak.",
+        "explanation": "<b>Fungsi:</b> menjelaskan alasan atau keadaan yang menjadi dasar tindakan/keputusan. ので sering terdengar lebih halus atau lebih objektif daripada から, sehingga cocok untuk menjelaskan keadaan, meminta izin, atau menyampaikan alasan dengan sopan.<br><br><b>Aturan sambungan:</b><br>• V dan [KS]-i: bentuk biasa + ので.<br>• [KS]-na dan kata benda: tambahkan な sebelum ので (静かなので／病気なので).<br>• Jangan menulis 静かだので atau 病気だので dalam pola ini.<br><br><b>Perbedaan dengan から:</b> から dapat terdengar lebih langsung dan mudah dipakai bersama ajakan/kehendak pembicara. ので memberi kesan penjelasan yang lebih lembut. Perbedaan ini berupa nuansa, bukan larangan mutlak.",
         "examples": [
           {
             "kanji": "<ruby>体<rt>からだ</rt></ruby>の <ruby>調子<rt>ちょうし</rt></ruby>が <ruby>悪<rt>わる</rt></ruby>いので、<ruby>病院<rt>びょういん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
-            "id": "Karena kondisi badan saya kurang baik, saya pergi ke rumah sakit. (KS-い)"
+            "id": "Karena kondisi badan saya kurang baik, saya pergi ke rumah sakit. ([KS]-i)"
           },
           {
             "kanji": "<ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>っているので、タクシーで <ruby>帰<rt>かえ</rt></ruby>ります。",
@@ -3756,11 +3756,11 @@
           },
           {
             "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいので、あとで <ruby>電話<rt>でんわ</rt></ruby>します。",
-            "id": "Karena sedang sibuk, saya akan menelepon nanti. (KS-い)"
+            "id": "Karena sedang sibuk, saya akan menelepon nanti. ([KS]-i)"
           },
           {
             "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かなので、よく <ruby>勉強<rt>べんきょう</rt></ruby>できます。",
-            "id": "Karena toko/kafe ini tenang, saya bisa belajar dengan baik. (KS-な)"
+            "id": "Karena toko/kafe ini tenang, saya bisa belajar dengan baik. ([KS]-na)"
           },
           {
             "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>日曜日<rt>にちようび</rt></ruby>なので、<ruby>銀行<rt>ぎんこう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みです。",
@@ -3776,7 +3776,7 @@
           },
           {
             "kanji": "<ruby>部屋<rt>へや</rt></ruby>が <ruby>便利<rt>べんり</rt></ruby>ではないので、<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>したいです。",
-            "id": "Karena kamar ini tidak praktis, saya ingin pindah. (KS-な negatif)"
+            "id": "Karena kamar ini tidak praktis, saya ingin pindah. ([KS]-na negatif)"
           }
         ],
         "teachingSections": [
@@ -3791,8 +3791,8 @@
             "heading": "Cara menyambungkan setiap jenis kata",
             "points": [
               "Kata kerja: bentuk biasa + ので.",
-              "KS-い: bentuk biasa + ので.",
-              "KS-な: tambahkan な sebelum ので: 静かなので.",
+              "[KS]-i: bentuk biasa + ので.",
+              "[KS]-na: tambahkan な sebelum ので: 静かなので.",
               "Kata benda: tambahkan な sebelum ので: 病気なので.",
               "Bentuk negatif dan lampau mengikuti bentuk biasa."
             ]
@@ -3806,16 +3806,16 @@
           }
         ],
         "mistakes": [
-          "KS-な dan kata benda positif nonlampau memakai な sebelum ので: 静かなので／病気なので.",
+          "[KS]-na dan kata benda positif nonlampau memakai な sebelum ので: 静かなので／病気なので.",
           "Jangan menulis *静かだので.",
           "Pilih ので untuk alasan yang disampaikan lebih halus; jangan menganggapnya selalu identik dengan から."
         ]
       },
       {
         "pattern": "【Pengayaan】普通形 + のに（pertentangan／hasil berlawanan harapan） — Padahal ... / walaupun ..., ternyata ...",
-        "formula": "Kata kerja/KS-い bentuk biasa + のに。<br>KS-な + なのに。<br>Kata benda + なのに。<br><br>Contoh: 約束したのに来ませんでした／日曜日なのに働いています。",
+        "formula": "Kata kerja/[KS]-i bentuk biasa + のに。<br>[KS]-na + なのに。<br>Kata benda + なのに。<br><br>Contoh: 約束したのに来ませんでした／日曜日なのに働いています。",
         "meaning": "Padahal ... / walaupun ..., ternyata ...",
-        "explanation": "<b>Status materi:</b> pola ini ada pada JSON awal, tetapi bukan pola inti Bab 39 dalam daftar 文型 penerbit yang dijadikan acuan audit. Pertahankan sebagai pengayaan agar tidak disalahartikan sebagai urutan utama Bab 39.<br><br><b>Fungsi:</b> menunjukkan bahwa kenyataan pada klausa kedua berlawanan dengan harapan yang timbul dari klausa pertama. Sering mengandung rasa heran, kecewa, atau penyesalan.<br><br>Untuk KS-なektiva dan kata benda, gunakan なのに; untuk kata kerja dan KS-い, langsung tambahkan のに pada bentuk biasa.",
+        "explanation": "<b>Status materi:</b> pola ini ada pada JSON awal, tetapi bukan pola inti Bab 39 dalam daftar 文型 penerbit yang dijadikan acuan audit. Pertahankan sebagai pengayaan agar tidak disalahartikan sebagai urutan utama Bab 39.<br><br><b>Fungsi:</b> menunjukkan bahwa kenyataan pada klausa kedua berlawanan dengan harapan yang timbul dari klausa pertama. Sering mengandung rasa heran, kecewa, atau penyesalan.<br><br>Untuk [KS]-naektiva dan kata benda, gunakan なのに; untuk kata kerja dan [KS]-i, langsung tambahkan のに pada bentuk biasa.",
         "examples": [
           {
             "kanji": "<ruby>約束<rt>やくそく</rt></ruby>したのに、<ruby>彼<rt>かれ</rt></ruby>は <ruby>来<rt>こ</rt></ruby>ませんでした。",
@@ -3857,8 +3857,8 @@
           {
             "heading": "Cara menyambungkan jenis kata",
             "points": [
-              "Kata kerja dan KS-い: bentuk biasa + のに.",
-              "KS-な: bentuk dasar + なのに.",
+              "Kata kerja dan [KS]-i: bentuk biasa + のに.",
+              "[KS]-na: bentuk dasar + なのに.",
               "Kata benda: N + なのに.",
               "Bagian kedua menyampaikan kenyataan yang tidak sesuai harapan."
             ]
@@ -3872,7 +3872,7 @@
           }
         ],
         "mistakes": [
-          "KS-な dan kata benda memakai なのに, bukan だのに.",
+          "[KS]-na dan kata benda memakai なのに, bukan だのに.",
           "のに menunjukkan pertentangan, bukan alasan seperti ので.",
           "Pola ini pengayaan pada Bab 39, bukan pola inti."
         ]
@@ -4031,13 +4031,13 @@
     "bab": 40,
     "level": "N4",
     "title": "Kutipan Tidak Langsung dan Mencoba",
-    "tips": "<b>Materi inti:</b> pertanyaan tidak langsung dengan kata tanya + 普通形 + か; pertanyaan ya/tidak dengan ～かどうか; dan Vてみます untuk mencoba melakukan sesuatu.<br><br>Dalam pertanyaan tidak langsung, tanda tanya tidak diletakkan di tengah kalimat. Untuk kata benda dan KS-な sebelum か／かどうか, bentuk yang umum adalah tanpa だ: 学生かどうか／元気かどうか.",
+    "tips": "<b>Materi inti:</b> pertanyaan tidak langsung dengan kata tanya + 普通形 + か; pertanyaan ya/tidak dengan ～かどうか; dan Vてみます untuk mencoba melakukan sesuatu.<br><br>Dalam pertanyaan tidak langsung, tanda tanya tidak diletakkan di tengah kalimat. Untuk kata benda dan [KS]-na sebelum か／かどうか, bentuk yang umum adalah tanpa だ: 学生かどうか／元気かどうか.",
     "grammar": [
       {
         "pattern": "【文型1】疑問詞 + 普通形 + か、～（pertanyaan tidak langsung） — Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat",
-        "formula": "Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。<br><br>• Kata kerja: どこへ行くか。<br>• KS-い: どちらが安いか。<br>• KS-な: どちらが便利か（tanpa だ）。<br>• Kata benda: 何曜日か（tanpa だ）。<br><br>Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか.",
+        "formula": "Kata tanya (何／どこ／だれ／いつ／どんな／どうして, dll.) + klausa bentuk biasa + か + kata kerja/ungkapan utama。<br><br>• Kata kerja: どこへ行くか。<br>• [KS]-i: どちらが安いか。<br>• [KS]-na: どちらが便利か（tanpa だ）。<br>• Kata benda: 何曜日か（tanpa だ）。<br><br>Letakkan klausa tanya sebagai satu bagian dari kalimat yang lebih besar: わかりません／教えてください／調べます／知っていますか.",
         "meaning": "Di mana/siapa/kapan/apa ...; pertanyaan yang disisipkan ke dalam kalimat",
-        "explanation": "<b>Fungsi:</b> menyisipkan pertanyaan yang mengandung kata tanya ke dalam kalimat lain. Pertanyaan tersebut bukan pertanyaan langsung yang berdiri sendiri, melainkan informasi yang ingin diketahui, dijelaskan, atau diperiksa.<br><br><b>Cara menyusun:</b><br>1. Tentukan kata tanya yang diperlukan.<br>2. Susun klausa pertanyaannya menggunakan bentuk biasa.<br>3. Letakkan か di akhir klausa tanya.<br>4. Tambahkan kata kerja/ungkapan utama, misalnya 分かりません, 教えてください, 調べます.<br><br><b>Perhatikan bentuk KS-な dan kata benda:</b> sebelum か pada pertanyaan tidak langsung umumnya tidak memakai だ: どちらが便利か、何曜日か. Jangan menaruh tanda tanya Jepang di tengah klausa; kalimat utama yang menentukan bentuk akhirnya.",
+        "explanation": "<b>Fungsi:</b> menyisipkan pertanyaan yang mengandung kata tanya ke dalam kalimat lain. Pertanyaan tersebut bukan pertanyaan langsung yang berdiri sendiri, melainkan informasi yang ingin diketahui, dijelaskan, atau diperiksa.<br><br><b>Cara menyusun:</b><br>1. Tentukan kata tanya yang diperlukan.<br>2. Susun klausa pertanyaannya menggunakan bentuk biasa.<br>3. Letakkan か di akhir klausa tanya.<br>4. Tambahkan kata kerja/ungkapan utama, misalnya 分かりません, 教えてください, 調べます.<br><br><b>Perhatikan bentuk [KS]-na dan kata benda:</b> sebelum か pada pertanyaan tidak langsung umumnya tidak memakai だ: どちらが便利か、何曜日か. Jangan menaruh tanda tanya Jepang di tengah klausa; kalimat utama yang menentukan bentuk akhirnya.",
         "examples": [
           {
             "kanji": "<ruby>試験<rt>しけん</rt></ruby>に どんな <ruby>問題<rt>もんだい</rt></ruby>が <ruby>出<rt>で</rt></ruby>るか、わかりません。",
@@ -4087,7 +4087,7 @@
               "Susun klausa pertanyaan menggunakan bentuk biasa.",
               "Tambahkan か di akhir klausa pertanyaan tidak langsung.",
               "Lanjutkan dengan kata kerja utama seperti 分かりません, 教えてください, 確認します, atau 調べます.",
-              "KS-な dan kata benda positif nonlampau biasanya tidak memakai だ sebelum か: 便利か, 何曜日か."
+              "[KS]-na dan kata benda positif nonlampau biasanya tidak memakai だ sebelum か: 便利か, 何曜日か."
             ]
           },
           {
@@ -4100,13 +4100,13 @@
         ],
         "mistakes": [
           "Pertanyaan tidak langsung dengan kata tanya memerlukan kata tanya + klausa + か.",
-          "KS-な dan kata benda positif nonlampau biasanya tidak memakai だ sebelum か.",
+          "[KS]-na dan kata benda positif nonlampau biasanya tidak memakai だ sebelum か.",
           "Jangan memakai かどうか jika pertanyaan memerlukan jawaban spesifik seperti tempat atau waktu."
         ]
       },
       {
         "pattern": "【文型2】普通形 + かどうか、～（apakah ... atau tidak） — Apakah ... atau tidak",
-        "formula": "Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。<br><br>Contoh: 来るかどうか分かりません／使えるかどうか確認します。<br>Untuk KS-なektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).<br>Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか.",
+        "formula": "Klausa ya/tidak dalam bentuk biasa + かどうか + kata kerja/ungkapan utama。<br><br>Contoh: 来るかどうか分かりません／使えるかどうか確認します。<br>Untuk [KS]-naektiva dan kata benda bentuk positif: 元気かどうか／学生かどうか (tanpa だ).<br>Untuk bentuk lampau/negatif, gunakan bentuk biasa yang sesuai: 行かなかったかどうか、休みだったかどうか.",
         "meaning": "Apakah ... atau tidak",
         "explanation": "<b>Fungsi:</b> menyatakan ketidakpastian atau memeriksa apakah suatu keadaan benar atau tidak. Pola ini cocok untuk pertanyaan yang jawabannya dapat berupa “ya” atau “tidak”.<br><br><b>Langkah:</b><br>1. Susun pernyataan yang akan diperiksa.<br>2. Ubah ke bentuk biasa.<br>3. Tambahkan かどうか.<br>4. Lanjutkan dengan kata kerja seperti 分かりません, 確認します, 聞きます, 心配です.<br><br><b>Perbedaan dengan 文型1:</b> jika pertanyaan memiliki kata tanya (どこ, だれ, いつ, 何), gunakan kata tanya + klausa + か. Jika hanya menanyakan benar/tidaknya suatu pernyataan, gunakan かどうか.<br><br>Jika pertanyaan langsung sudah mengandung kata tanya, jangan menggantinya dengan かどうか. Contoh: どこへ行くか (ke mana pergi), bukan どこへ行くかどうか.",
         "examples": [
@@ -4157,7 +4157,7 @@
               "Susun pernyataan yang ingin diperiksa dalam bentuk biasa.",
               "Tambahkan かどうか setelah pernyataan.",
               "Lanjutkan dengan kata kerja atau ungkapan utama.",
-              "KS-な dan kata benda positif nonlampau tidak memakai だ sebelum かどうか: 元気かどうか／学生かどうか."
+              "[KS]-na dan kata benda positif nonlampau tidak memakai だ sebelum かどうか: 元気かどうか／学生かどうか."
             ]
           },
           {
@@ -4171,7 +4171,7 @@
         "mistakes": [
           "Gunakan かどうか untuk pertanyaan yang jawabannya ya/tidak.",
           "Jika ada kata tanya seperti どこ atau だれ, gunakan kata tanya + か, bukan かどうか.",
-          "KS-な dan kata benda positif nonlampau tidak memakai だ sebelum かどうか."
+          "[KS]-na dan kata benda positif nonlampau tidak memakai だ sebelum かどうか."
         ]
       },
       {

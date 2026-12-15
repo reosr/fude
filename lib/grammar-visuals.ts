@@ -2348,8 +2348,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       prefix: [s("KB", "topic"), s(" は", "topic")],
       shared: [],
       alternatives: [
-        [s("KS-い くないです。", "predicate")],
-        [s("KS-な じゃありません。", "predicate")],
+        [s("[KS]-i くないです。", "predicate")],
+        [s("[KS]-na じゃありません。", "predicate")],
       ],
     },
     examples: [
@@ -2375,11 +2375,11 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "8:2": {
     formulaRows: [
       formulaRow("Menggunakan い-adjektiva", [
-        s("KS-い", "modifier"),
+        s("[KS]-i", "modifier"),
         s(" + KB", "predicate"),
       ]),
       formulaRow("Menggunakan な-adjektiva", [
-        s("KS-な", "modifier"),
+        s("[KS]-na", "modifier"),
         s(" + な", "relation"),
         s(" + KB", "predicate"),
       ]),
@@ -3963,12 +3963,12 @@ const MINNA_ADJECTIVE_PAST_TABLE = formulaTable(
   "Tabel perubahan kata sifat dan kata benda ke bentuk lampau",
   ["Jenis kata", "Positif lampau", "Negatif lampau", "Contoh"],
   [
-    ["KS-い", "Hilangkan い + かったです", "Hilangkan い + くなかったです", "高い → 高かったです\n安い → 安かったです\nおもしろい → おもしろかったです\n高い → 高くなかったです\n安い → 安くなかったです"],
-    ["KS-な", "Tambahkan でした", "Tambahkan じゃありませんでした／ではありませんでした", "静か → 静かでした\n便利 → 便利でした\n元気 → 元気でした\n静か → 静かじゃありませんでした\n便利 → 便利じゃありませんでした"],
+    ["[KS]-i", "Hilangkan い + かったです", "Hilangkan い + くなかったです", "高い → 高かったです\n安い → 安かったです\nおもしろい → おもしろかったです\n高い → 高くなかったです\n安い → 安くなかったです"],
+    ["[KS]-na", "Tambahkan でした", "Tambahkan じゃありませんでした／ではありませんでした", "静か → 静かでした\n便利 → 便利でした\n元気 → 元気でした\n静か → 静かじゃありませんでした\n便利 → 便利じゃありませんでした"],
     ["Kata benda", "Tambahkan でした", "Tambahkan じゃありませんでした／ではありませんでした", "学生 → 学生でした\n先生 → 先生でした\n休み → 休みでした\n学生 → 学生じゃありませんでした\n休み → 休みじゃありませんでした"],
     ["Pengecualian いい", "Berubah menjadi よかったです", "Berubah menjadi よくなかったです", "いい → よかったです\n天気がよかったです。\nいい → よくなかったです\n試験はよくなかったです。"],
   ],
-  "KS-い berbeda dari KS-な dan kata benda. Untuk KS-い, perubahan terjadi pada akhiran い; KS-な dan kata benda memakai でした／じゃありませんでした.",
+  "[KS]-i berbeda dari [KS]-na dan kata benda. Untuk [KS]-i, perubahan terjadi pada akhiran い; [KS]-na dan kata benda memakai でした／じゃありませんでした.",
 );
 
 const MINNA_TAI_FORM_TABLE = formulaTable(
@@ -3980,15 +3980,15 @@ const MINNA_TAI_FORM_TABLE = formulaTable(
     ["Positif lampau", "Pangkal bentuk ます + たかったです.", "読みます → 読みたかったです\n食べます → 食べたかったです\n行きます → 行きたかったです\n勉強します → 勉強したかったです"],
     ["Negatif lampau", "Pangkal bentuk ます + たくなかったです.", "読みます → 読みたくなかったです\n食べます → 食べたくなかったです\n行きます → 行きたくなかったです\n勉強します → 勉強したくなかったです"],
   ],
-  "Bentuk ～たい berubah seperti KS-い. Karena itu bentuk negatif dan lampaunya memakai ～たくない dan ～たかった. Subjek yang menginginkan tindakan biasanya pembicara; untuk keinginan orang lain, bentuk lain lebih wajar.",
+  "Bentuk ～たい berubah seperti [KS]-i. Karena itu bentuk negatif dan lampaunya memakai ～たくない dan ～たかった. Subjek yang menginginkan tindakan biasanya pembicara; untuk keinginan orang lain, bentuk lain lebih wajar.",
 );
 
 const MINNA_ADJECTIVE_CONNECTIVE_TABLE = formulaTable(
   "Tabel menghubungkan kata sifat dan kata benda",
   ["Jenis kata", "Langkah perubahan", "Contoh"],
   [
-    ["KS-い", "Hilangkan い, lalu tambahkan くて.", "高い → 高くて\n安い → 安くて\nおもしろい → おもしろくて\n新しい → 新しくて"],
-    ["KS-な", "Hilangkan な (jika ditulis), lalu tambahkan で.", "静かな → 静かで\n便利な → 便利で\n元気な → 元気で\nきれいな → きれいで"],
+    ["[KS]-i", "Hilangkan い, lalu tambahkan くて.", "高い → 高くて\n安い → 安くて\nおもしろい → おもしろくて\n新しい → 新しくて"],
+    ["[KS]-na", "Hilangkan な (jika ditulis), lalu tambahkan で.", "静かな → 静かで\n便利な → 便利で\n元気な → 元気で\nきれいな → きれいで"],
     ["Kata benda", "Tambahkan で setelah kata benda.", "学生 → 学生で\n休み → 休みで\n先生 → 先生で\n病気 → 病気で"],
   ],
   "Bentuk sambung ini menghubungkan deskripsi atau informasi sebelum klausa berikutnya. Kata kerja tidak menggunakan aturan ini; kata kerja memakai bentuk て.",
@@ -4018,7 +4018,7 @@ const MINNA_PLAIN_VERB_TABLE = formulaTable(
 );
 
 const MINNA_PLAIN_I_ADJECTIVE_TABLE = formulaTable(
-  "Empat bentuk biasa kata sifat -い（い形容詞）",
+  "Empat bentuk biasa [KS]-i（い形容詞）",
   ["Bentuk kalimat", "Aturan", "Contoh perubahan"],
   [
     ["Positif nonlampau", "Pertahankan bentuk -い. Tidak perlu menambahkan だ.", "高いです → 高い\n新しいです → 新しい\nおもしろいです → おもしろい\n安いです → 安い"],
@@ -4027,19 +4027,19 @@ const MINNA_PLAIN_I_ADJECTIVE_TABLE = formulaTable(
     ["Negatif lampau", "Ganti い terakhir menjadi くなかった.", "高くなかったです → 高くなかった\n新しくなかったです → 新しくなかった\nおもしろくなかったです → おもしろくなかった\n安くなかったです → 安くなかった"],
     ["Pengecualian: いい", "Gunakan dasar よく-, bukan い-.", "いいです → いい\nよくないです → よくない\nよかったです → よかった\nよくなかったです → よくなかった"],
   ],
-  "KS-い sudah dapat menjadi predikat dalam bentuk biasa tanpa だ: この本は高い。 Untuk gaya sopan, bentuk -い diikuti です. Ingat pengecualian いい yang berubah memakai dasar よく-.",
+  "[KS]-i sudah dapat menjadi predikat dalam bentuk biasa tanpa だ: この本は高い。 Untuk gaya sopan, bentuk -い diikuti です. Ingat pengecualian いい yang berubah memakai dasar よく-.",
 );
 
 const MINNA_PLAIN_NA_ADJECTIVE_TABLE = formulaTable(
-  "Empat bentuk biasa kata sifat -な（な形容詞）",
+  "Empat bentuk biasa [KS]-na（な形容詞）",
   ["Bentuk kalimat", "Aturan", "Contoh perubahan"],
   [
-    ["Positif nonlampau", "Tambahkan だ setelah bentuk dasar KS-な.", "静かです → 静かだ\n便利です → 便利だ\n元気です → 元気だ\nきれいです → きれいだ"],
+    ["Positif nonlampau", "Tambahkan だ setelah bentuk dasar [KS]-na.", "静かです → 静かだ\n便利です → 便利だ\n元気です → 元気だ\nきれいです → きれいだ"],
     ["Negatif nonlampau", "Gunakan じゃない. Bentuk lebih formal: ではない.", "静かじゃありません → 静かじゃない\n便利じゃありません → 便利じゃない\n元気じゃありません → 元気じゃない\nきれいじゃありません → きれいじゃない"],
     ["Positif lampau", "Tambahkan だった setelah bentuk dasar.", "静かでした → 静かだった\n便利でした → 便利だった\n元気でした → 元気だった\nきれいでした → きれいだった"],
     ["Negatif lampau", "Gunakan じゃなかった. Bentuk lebih formal: ではなかった.", "静かじゃありませんでした → 静かじゃなかった\n便利じゃありませんでした → 便利じゃなかった\n元気じゃありませんでした → 元気じゃなかった\nきれいじゃありませんでした → きれいじゃなかった"],
   ],
-  "Saat menjadi predikat di akhir kalimat biasa, KS-な memakai だ／じゃない／だった／じゃなかった. Saat menerangkan kata benda, gunakan な: 静かな町. Jangan mencampur dua fungsi ini.",
+  "Saat menjadi predikat di akhir kalimat biasa, [KS]-na memakai だ／じゃない／だった／じゃなかった. Saat menerangkan kata benda, gunakan な: 静かな町. Jangan mencampur dua fungsi ini.",
 );
 
 const MINNA_PLAIN_NOUN_TABLE = formulaTable(
@@ -4051,15 +4051,15 @@ const MINNA_PLAIN_NOUN_TABLE = formulaTable(
     ["Positif lampau", "Tambahkan だった setelah kata benda.", "学生でした → 学生だった\n先生でした → 先生だった\n休みでした → 休みだった\n雨でした → 雨だった"],
     ["Negatif lampau", "Gunakan じゃなかった. Bentuk lebih formal: ではなかった.", "学生じゃありませんでした → 学生じゃなかった\n先生じゃありませんでした → 先生じゃなかった\n休みじゃありませんでした → 休みじゃなかった\n雨じゃありませんでした → 雨じゃなかった"],
   ],
-  "Kata benda dan KS-な memiliki bentuk predikat biasa yang mirip. Kata kerja tidak memakai だ, sedangkan KS-い juga tidak memakai だ pada positif nonlampau: 行く／高い, bukan 行くだ／高いだ.",
+  "Kata benda dan [KS]-na memiliki bentuk predikat biasa yang mirip. Kata kerja tidak memakai だ, sedangkan [KS]-i juga tidak memakai だ pada positif nonlampau: 行く／高い, bukan 行くだ／高いだ.",
 );
 
 const MINNA_ADJECTIVE_SOUGGESTION_TABLE = formulaTable(
   "Tabel membentuk ～そうです dari kata sifat",
   ["Jenis kata", "Langkah perubahan", "Contoh"],
   [
-    ["KS-い", "Hilangkan い terakhir, lalu tambahkan そうです.", "おいしい → おいしそうです\n高い → 高そうです\n安い → 安そうです\n楽しい → 楽しそうです"],
-    ["KS-な", "Hilangkan な (jika tertulis), lalu tambahkan そうです.", "元気な → 元気そうです\n便利な → 便利そうです\n静かな → 静かそうです\n簡単な → 簡単そうです"],
+    ["[KS]-i", "Hilangkan い terakhir, lalu tambahkan そうです.", "おいしい → おいしそうです\n高い → 高そうです\n安い → 安そうです\n楽しい → 楽しそうです"],
+    ["[KS]-na", "Hilangkan な (jika tertulis), lalu tambahkan そうです.", "元気な → 元気そうです\n便利な → 便利そうです\n静かな → 静かそうです\n簡単な → 簡単そうです"],
     ["Pengecualian いい", "Gunakan bentuk khusus よさそうです.", "いい → よさそうです\nこの本はよさそうです。"],
     ["Pengecualian ない", "Gunakan bentuk khusus なさそうです.", "ない → なさそうです\n時間がなさそうです。"],
   ],
@@ -4094,8 +4094,8 @@ const MINNA_OVERDO_TABLE = formulaTable(
   ["Jenis kata", "Langkah perubahan", "Contoh"],
   [
     ["Kata kerja", "Ambil pangkal bentuk ます, lalu tambahkan すぎます.", "食べます → 食べ → 食べすぎます\n飲みます → 飲み → 飲みすぎます\n働きます → 働き → 働きすぎます\n買います → 買い → 買いすぎます"],
-    ["KS-い", "Hilangkan い terakhir, lalu tambahkan すぎます.", "高い → 高すぎます\n安い → 安すぎます\n大きい → 大きすぎます\nおいしい → おいしすぎます"],
-    ["KS-な", "Hilangkan な (jika tertulis), lalu tambahkan すぎます.", "静かな → 静かすぎます\n便利な → 便利すぎます\n元気な → 元気すぎます\n簡単な → 簡単すぎます"],
+    ["[KS]-i", "Hilangkan い terakhir, lalu tambahkan すぎます.", "高い → 高すぎます\n安い → 安すぎます\n大きい → 大きすぎます\nおいしい → おいしすぎます"],
+    ["[KS]-na", "Hilangkan な (jika tertulis), lalu tambahkan すぎます.", "静かな → 静かすぎます\n便利な → 便利すぎます\n元気な → 元気すぎます\n簡単な → 簡単すぎます"],
     ["Pengecualian いい", "Gunakan bentuk よすぎます.", "いい → よすぎます\nこの店はサービスがよすぎます。"],
   ],
   "Pola ini menyatakan bahwa tindakan atau sifat melewati batas yang wajar: terlalu banyak, terlalu tinggi, terlalu mahal, dan sebagainya.",
@@ -4108,7 +4108,7 @@ const MINNA_EASY_DIFFICULT_TABLE = formulaTable(
     ["Mudah dilakukan", "Ambil pangkal bentuk ます, lalu tambahkan やすい.", "読みます → 読み → 読みやすい\n書きます → 書き → 書きやすい\n使います → 使い → 使いやすい\n覚えます → 覚え → 覚えやすい"],
     ["Sulit dilakukan", "Ambil pangkal bentuk ます, lalu tambahkan にくい.", "読みます → 読み → 読みにくい\n書きます → 書き → 書きにくい\n使います → 使い → 使いにくい\n覚えます → 覚え → 覚えにくい"],
   ],
-  "Hasil gabungan menjadi kata sifat KS-い. Contohnya: 読みやすい → 読みやすくない／読みやすかった. Bentuk ～やすい dan ～にくい menempel pada pangkal ます, bukan pada bentuk ます lengkap.",
+  "Hasil gabungan menjadi kata sifat [KS]-i. Contohnya: 読みやすい → 読みやすくない／読みやすかった. Bentuk ～やすい dan ～にくい menempel pada pangkal ます, bukan pada bentuk ます lengkap.",
 );
 
 const MINNA_HONORIFIC_REQUEST_TABLE = formulaTable(
@@ -4138,8 +4138,8 @@ const MINNA_ADJECTIVE_CHANGE_TABLE = formulaTable(
   "Tabel membentuk ～く／～にします untuk mengubah keadaan",
   ["Jenis kata", "Langkah perubahan", "Contoh"],
   [
-    ["KS-い", "Hilangkan い, lalu tambahkan くします.", "小さい → 小さくします\n大きい → 大きくします\n明るい → 明るくします\n音を小さくします。"],
-    ["KS-な", "Hilangkan な, lalu tambahkan にします.", "静かな → 静かにします\nきれいな → きれいにします\n便利な → 便利にします\n部屋をきれいにします。"],
+    ["[KS]-i", "Hilangkan い, lalu tambahkan くします.", "小さい → 小さくします\n大きい → 大きくします\n明るい → 明るくします\n音を小さくします。"],
+    ["[KS]-na", "Hilangkan な, lalu tambahkan にします.", "静かな → 静かにします\nきれいな → きれいにします\n便利な → 便利にします\n部屋をきれいにします。"],
   ],
   "Pola ini menyatakan bahwa seseorang sengaja membuat atau mengubah sesuatu menjadi keadaan tertentu. Benda yang diubah biasanya ditandai を: 音を小さくします.",
 );
@@ -4246,11 +4246,11 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "12:0": {
     exampleRole: "predicate",
     formulaRows: [
-      formulaRow("KS-い positif lampau", [s("KS-い", "modifier"), s("い → かったです", "predicate")]),
-      formulaRow("KS-い negatif lampau", [s("KS-い", "modifier"), s("い → くなかったです", "predicate")]),
-      formulaRow("KS-な positif lampau", [s("KS-な", "modifier"), s(" + でした", "predicate")]),
+      formulaRow("[KS]-i positif lampau", [s("[KS]-i", "modifier"), s("い → かったです", "predicate")]),
+      formulaRow("[KS]-i negatif lampau", [s("[KS]-i", "modifier"), s("い → くなかったです", "predicate")]),
+      formulaRow("[KS]-na positif lampau", [s("[KS]-na", "modifier"), s(" + でした", "predicate")]),
       formulaRow("Kata benda positif lampau", [s("KB", "subject"), s(" + でした", "predicate")]),
-      formulaRow("KS-な negatif lampau", [s("KS-な", "modifier"), s(" + じゃありませんでした", "predicate")]),
+      formulaRow("[KS]-na negatif lampau", [s("[KS]-na", "modifier"), s(" + じゃありませんでした", "predicate")]),
       formulaRow("Kata benda negatif lampau", [s("KB", "subject"), s(" + じゃありませんでした", "predicate")]),
     ],
     formulaTables: [MINNA_ADJECTIVE_PAST_TABLE],
@@ -4262,8 +4262,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "12:2": {
     exampleRole: "relation",
     formulaRows: [
-      formulaRow("KS-い", [s("KB1 は KB2 ほど", "relation"), s("KS-くないです", "predicate")]),
-      formulaRow("KS-な", [s("KB1 は KB2 ほど", "relation"), s("KS-な + じゃありません", "predicate")]),
+      formulaRow("[KS]-i", [s("KB1 は KB2 ほど", "relation"), s("KS-くないです", "predicate")]),
+      formulaRow("[KS]-na", [s("KB1 は KB2 ほど", "relation"), s("[KS]-na + じゃありません", "predicate")]),
     ],
   },
   "12:3": {
@@ -4383,8 +4383,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "16:2": {
     exampleRole: "modifier",
     formulaRows: [
-      formulaRow("KS-い", [s("KS-い (hilangkan い)", "modifier"), s(" + くて", "relation")]),
-      formulaRow("KS-な", [s("KS-な (hilangkan な)", "modifier"), s(" + で", "relation")]),
+      formulaRow("[KS]-i", [s("[KS]-i (hilangkan い)", "modifier"), s(" + くて", "relation")]),
+      formulaRow("[KS]-na", [s("[KS]-na (hilangkan な)", "modifier"), s(" + で", "relation")]),
       formulaRow("Kata benda", [s("KB", "subject"), s(" + で", "relation")]),
     ],
     formulaTables: [MINNA_ADJECTIVE_CONNECTIVE_TABLE],
@@ -4606,8 +4606,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "19:3": {
     exampleRole: "predicate",
     formulaRows: [
-      formulaRow("KS-い", [s("KS-い (hilangkan い)", "modifier"), s(" + くなります", "predicate")]),
-      formulaRow("KS-な", [s("KS-な", "modifier"), s(" + になります", "predicate")]),
+      formulaRow("[KS]-i", [s("[KS]-i (hilangkan い)", "modifier"), s(" + くなります", "predicate")]),
+      formulaRow("[KS]-na", [s("[KS]-na", "modifier"), s(" + になります", "predicate")]),
       formulaRow("Kata benda", [s("KB", "subject"), s(" + になります", "predicate")]),
     ],
   },
@@ -4635,16 +4635,16 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "20:1": {
     exampleRole: "modifier",
     formulaRows: [
-      formulaRow("KS-い · Positif nonlampau (tetap 〜い)", [
+      formulaRow("[KS]-i · Positif nonlampau (tetap 〜い)", [
         s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → "), s("高い。", "predicate"),
       ]),
-      formulaRow("KS-い · Negatif nonlampau (い → くない)", [
+      formulaRow("[KS]-i · Negatif nonlampau (い → くない)", [
         s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → "), s("高くない。", "predicate"),
       ]),
-      formulaRow("KS-い · Positif lampau (い → かった)", [
+      formulaRow("[KS]-i · Positif lampau (い → かった)", [
         s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → "), s("高かった。", "predicate"),
       ]),
-      formulaRow("KS-い · Negatif lampau (い → くなかった)", [
+      formulaRow("[KS]-i · Negatif lampau (い → くなかった)", [
         s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → "), s("高くなかった。", "predicate"),
       ]),
       formulaRow("Pengecualian: いい (dasar よく-)", [
@@ -4659,16 +4659,16 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "20:2": {
     exampleRole: "modifier",
     formulaRows: [
-      formulaRow("KS-な · Positif nonlampau (+ だ)", [
+      formulaRow("[KS]-na · Positif nonlampau (+ だ)", [
         s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → "), s("静かだ。", "predicate"),
       ]),
-      formulaRow("KS-な · Negatif nonlampau (+ じゃない)", [
+      formulaRow("[KS]-na · Negatif nonlampau (+ じゃない)", [
         s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → "), s("静かじゃない。", "predicate"),
       ]),
-      formulaRow("KS-な · Positif lampau (+ だった)", [
+      formulaRow("[KS]-na · Positif lampau (+ だった)", [
         s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → "), s("静かだった。", "predicate"),
       ]),
-      formulaRow("KS-な · Negatif lampau (+ じゃなかった)", [
+      formulaRow("[KS]-na · Negatif lampau (+ じゃなかった)", [
         s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → "), s("静かじゃなかった。", "predicate"),
       ]),
       formulaRow("Contoh lain: 便利", [
@@ -4703,8 +4703,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     formulaRows: [
       formulaRow("Gaya sopan（丁寧体）", [s("KB1 は + KKます／KKません／KKました。", "action")]),
       formulaRow("Gaya biasa untuk kata kerja", [s("KB1 は + KK bentuk kamus／ない／た／なかった。", "action")]),
-      formulaRow("Gaya biasa untuk KS-い", [s("KB1 は + KS-い／くない／かった／くなかった。", "modifier")]),
-      formulaRow("Gaya biasa untuk KS-な dan kata benda", [s("KB1 は + KS-な／KB + だ／じゃない／だった／じゃなかった。", "predicate")]),
+      formulaRow("Gaya biasa untuk [KS]-i", [s("KB1 は + [KS]-i／くない／かった／くなかった。", "modifier")]),
+      formulaRow("Gaya biasa untuk [KS]-na dan kata benda", [s("KB1 は + [KS]-na／KB + だ／じゃない／だった／じゃなかった。", "predicate")]),
       formulaRow("Pertanyaan akrab", [s("Kalimat bentuk biasa + intonasi naik（？）", "question")]),
     ],
   },
@@ -4826,8 +4826,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "time",
     formulaRows: [
       formulaRow("Kata benda", [s("N + のとき", "time")]),
-      formulaRow("KS-な", [s("KS-な + なとき", "time")]),
-      formulaRow("KS-い", [s("KS-い + とき", "time")]),
+      formulaRow("[KS]-na", [s("[KS]-na + なとき", "time")]),
+      formulaRow("[KS]-i", [s("[KS]-i + とき", "time")]),
     ],
   },
   "23:3": {
@@ -4891,8 +4891,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "25:1": {
     exampleRole: "reason",
     formulaRows: [
-      formulaRow("KS-い", [s("KS-い → かったら", "modifier")]),
-      formulaRow("KS-な", [s("KS-な → だったら", "modifier")]),
+      formulaRow("[KS]-i", [s("[KS]-i → かったら", "modifier")]),
+      formulaRow("[KS]-na", [s("[KS]-na → だったら", "modifier")]),
       formulaRow("Kata benda", [s("N → だったら", "subject")]),
     ],
   },
@@ -4915,8 +4915,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "25:4": {
     exampleRole: "relation",
     formulaRows: [
-      formulaRow("KS-い", [s("KS-い → くても", "modifier")]),
-      formulaRow("KS-な", [s("KS-な → でも", "modifier")]),
+      formulaRow("[KS]-i", [s("[KS]-i → くても", "modifier")]),
+      formulaRow("[KS]-na", [s("[KS]-na → でも", "modifier")]),
       formulaRow("Kata benda", [s("N → でも", "subject")]),
       formulaRow("Bentuk negatif", [s("くなくても／じゃなくても", "relation")]),
     ],
@@ -4925,13 +4925,13 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "predicate",
     formulaRows: [
       formulaRow("Kata kerja", [s("V bentuk biasa", "action"), s(" + んです", "predicate")]),
-      formulaRow("KS-い", [s("KS-い bentuk biasa", "modifier"), s(" + んです", "predicate")]),
+      formulaRow("[KS]-i", [s("[KS]-i bentuk biasa", "modifier"), s(" + んです", "predicate")]),
     ],
   },
   "26:1": {
     exampleRole: "predicate",
     formulaRows: [
-      formulaRow("KS-な positif nonlampau", [s("KS-な + な", "modifier"), s(" + んです", "predicate")]),
+      formulaRow("[KS]-na positif nonlampau", [s("[KS]-na + な", "modifier"), s(" + んです", "predicate")]),
       formulaRow("Kata benda positif nonlampau", [s("KB + な", "subject"), s(" + んです", "predicate")]),
       formulaRow("Negatif/lampau", [s("bentuk biasa", "predicate"), s(" + んです", "predicate")]),
     ],
@@ -4948,7 +4948,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     formulaRows: [
       formulaRow("Menanyakan keadaan", [s("どうしたんですか", "question")]),
       formulaRow("Memberi penjelasan", [s("普通形 + んです", "predicate")]),
-      formulaRow("KS-な positif", [s("KS-な", "modifier"), s(" + なんです", "predicate")]),
+      formulaRow("[KS]-na positif", [s("[KS]-na", "modifier"), s(" + なんです", "predicate")]),
       formulaRow("Kata benda positif", [s("KB", "subject"), s(" + なんです", "predicate")]),
     ],
   },
@@ -5323,8 +5323,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "35:2": {
     exampleRole: "reason",
     formulaRows: [
-      formulaRow("KS-い", [s("KS-い → ければ", "modifier")]),
-      formulaRow("KS-な", [s("KS-な + なら", "modifier")]),
+      formulaRow("[KS]-i", [s("[KS]-i → ければ", "modifier")]),
+      formulaRow("[KS]-na", [s("[KS]-na + なら", "modifier")]),
       formulaRow("Kata benda", [s("N + なら", "subject")]),
       formulaRow("Hasil atau saran", [s("klausa utama", "predicate")]),
     ],
@@ -5481,8 +5481,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "39:1": {
     exampleRole: "reason",
     formulaRows: [
-      formulaRow("KS-い", [s("KS-い → くて", "modifier")]),
-      formulaRow("KS-な", [s("KS-な + で", "modifier")]),
+      formulaRow("[KS]-i", [s("[KS]-i → くて", "modifier")]),
+      formulaRow("[KS]-na", [s("[KS]-na + で", "modifier")]),
       formulaRow("Kata benda", [s("N + で", "subject")]),
       formulaRow("Akibat/reaksi", [s("klausa utama", "predicate")]),
     ],
@@ -5698,12 +5698,12 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "43:1": {
     exampleRole: "predicate",
     formulaRows: [
-      formulaRow("KS-い", [
-        s("KS-い (buang い)", "modifier"),
+      formulaRow("[KS]-i", [
+        s("[KS]-i (buang い)", "modifier"),
         s(" + そうです", "predicate"),
       ]),
-      formulaRow("KS-な", [
-        s("KS-な (buang な)", "modifier"),
+      formulaRow("[KS]-na", [
+        s("[KS]-na (buang な)", "modifier"),
         s(" + そうです", "predicate"),
       ]),
       formulaRow("Pengecualian いい", [
@@ -5739,8 +5739,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "modifier",
     formulaRows: [
       formulaRow("Kata kerja", [s("Vます-stem", "action")]),
-      formulaRow("KS-い", [s("KS-い − い", "modifier")]),
-      formulaRow("KS-な", [s("KS-な", "modifier")]),
+      formulaRow("[KS]-i", [s("[KS]-i − い", "modifier")]),
+      formulaRow("[KS]-na", [s("[KS]-na", "modifier")]),
       formulaRow("Makna berlebihan", [s(" + すぎます", "predicate")]),
     ],
     formulaTables: [MINNA_OVERDO_TABLE],
@@ -5758,12 +5758,12 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "44:2": {
     exampleRole: "modifier",
     formulaRows: [
-      formulaRow("Mengubah KS-い", [
-        s("KB + を + KS-い (hilangkan い)", "object"),
+      formulaRow("Mengubah [KS]-i", [
+        s("KB + を + [KS]-i (hilangkan い)", "object"),
         s(" + く + します", "predicate"),
       ]),
-      formulaRow("Mengubah KS-な", [
-        s("KB + を + KS-な (hilangkan な)", "object"),
+      formulaRow("Mengubah [KS]-na", [
+        s("KB + を + [KS]-na (hilangkan な)", "object"),
         s(" + に + します", "predicate"),
       ]),
     ],
@@ -5793,8 +5793,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "45:0": {
     exampleRole: "reason",
     formulaRows: [
-      formulaRow("Kata kerja／KS-い", [s("bentuk biasa", "predicate")]),
-      formulaRow("KS-な", [s("KS-な + な", "modifier")]),
+      formulaRow("Kata kerja／[KS]-i", [s("bentuk biasa", "predicate")]),
+      formulaRow("[KS]-na", [s("[KS]-na + な", "modifier")]),
       formulaRow("Kata benda", [s("N + の", "subject")]),
       formulaRow("Situasi atau kondisi", [s(" + 場合は", "reason")]),
     ],
@@ -5803,7 +5803,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "relation",
     formulaRows: [
       formulaRow("Keadaan/harapan awal", [s("bentuk biasa", "predicate")]),
-      formulaRow("KS-な", [s("KS-な", "modifier"), s(" + な", "modifier")]),
+      formulaRow("[KS]-na", [s("[KS]-na", "modifier"), s(" + な", "modifier")]),
       formulaRow("Kata benda", [s("KB", "subject"), s(" + な", "modifier")]),
       formulaRow("Pertentangan", [s(" + のに", "relation")]),
       formulaRow("Kenyataan yang berlawanan", [s("klausa utama", "predicate")]),
@@ -5844,8 +5844,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "46:2": {
     exampleRole: "predicate",
     formulaRows: [
-      formulaRow("Kata kerja／KS-い", [s("bentuk biasa", "predicate")]),
-      formulaRow("KS-な", [s("KS-な + な", "modifier")]),
+      formulaRow("Kata kerja／[KS]-i", [s("bentuk biasa", "predicate")]),
+      formulaRow("[KS]-na", [s("[KS]-na + な", "modifier")]),
       formulaRow("Kata benda", [s("KB + の", "subject")]),
       formulaRow("Dugaan beralasan", [s("はずです", "predicate")]),
     ],
@@ -5853,8 +5853,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "46:3": {
     exampleRole: "question",
     formulaRows: [
-      formulaRow("Kata kerja／KS-い", [s("bentuk biasa", "predicate")]),
-      formulaRow("KS-な", [s("KS-な + な", "modifier")]),
+      formulaRow("Kata kerja／[KS]-i", [s("bentuk biasa", "predicate")]),
+      formulaRow("[KS]-na", [s("[KS]-na + な", "modifier")]),
       formulaRow("Kata benda", [s("KB + の", "subject")]),
       formulaRow("Menyangkal kemungkinan", [s("はずがありません", "question")]),
     ],
@@ -5864,19 +5864,19 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     formulaRows: [
       formulaRow("Kesimpulan", [s("bentuk biasa + わけです", "predicate")]),
       formulaRow("Penyangkalan sebagian", [s("わけではありません", "relation")]),
-      formulaRow("KS-な", [s("KS-な + なわけです", "predicate")]),
+      formulaRow("[KS]-na", [s("[KS]-na + なわけです", "predicate")]),
       formulaRow("Kata benda", [s("KB + なわけです", "predicate")]),
     ],
   },
   "47:0": {
     exampleRole: "predicate",
     formulaRows: [
-      formulaRow("Kata kerja／KS-い", [
+      formulaRow("Kata kerja／[KS]-i", [
         s("bentuk biasa", "subject"),
         s(" + そうです", "predicate"),
       ]),
-      formulaRow("KS-な", [
-        s("KS-な + だ", "subject"),
+      formulaRow("[KS]-na", [
+        s("[KS]-na + だ", "subject"),
         s(" + そうです", "predicate"),
       ]),
       formulaRow("Kata benda", [
@@ -5892,7 +5892,7 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "reason",
     formulaRows: [
       formulaRow("Bukti/keadaan", [s("bentuk biasa", "predicate")]),
-      formulaRow("KS-な", [s("KS-な + な", "modifier")]),
+      formulaRow("[KS]-na", [s("[KS]-na + な", "modifier")]),
       formulaRow("Kata benda", [s("KB + の", "subject")]),
       formulaRow("Dugaan berdasarkan bukti", [s("ようです", "relation")]),
     ],

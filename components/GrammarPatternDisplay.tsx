@@ -427,11 +427,11 @@ function formulaAbbreviations(segments?: Array<GrammarColorSegment | string>): s
   if (has("V")) out.push("V = kata kerja (verba)");
   if (/\bKK[1-3]\b/.test(text)) out.push("KK1, KK2, KK3 = kelompok kata kerja I, II, dan III");
   if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
-  const hasKsI = /KS-い/u.test(text);
-  const hasKsNa = /KS-な/u.test(text);
-  if (hasKsI && hasKsNa) out.push("KS-い / KS-な = kata sifat (KS); KS-い umumnya berakhiran い, KS-な memakai な saat menerangkan kata benda");
-  else if (hasKsI) out.push("KS-い = kata sifat yang umumnya berakhiran い");
-  else if (hasKsNa) out.push("KS-な = kata sifat yang memakai な saat menerangkan kata benda");
+  const hasKsI = /\[KS\]-i|KS-い/u.test(text);
+  const hasKsNa = /\[KS\]-na|KS-な/u.test(text);
+  if (hasKsI && hasKsNa) out.push("KS = kata sifat; [KS]-i umumnya berakhiran い, [KS]-na memakai な saat menerangkan kata benda");
+  else if (hasKsI) out.push("[KS]-i = kata sifat yang umumnya berakhiran い");
+  else if (hasKsNa) out.push("[KS]-na = kata sifat yang memakai な saat menerangkan kata benda");
   if (has("KS") && !hasKsI && !hasKsNa) out.push("KS = kata sifat (adjektiva)");
   if (/KK～て/u.test(text)) out.push("KK～て = kata kerja bentuk て");
   if (has("KT")) out.push("KT = kata tanya");
@@ -703,12 +703,29 @@ function splitArrowSegments(segment: GrammarColorSegment): GrammarColorSegment[]
   return out.length ? out : [segment];
 }
 
+/** Partikel の di ujung blok bukan penanda topik: pisahkan sebagai blok hubungan sendiri. */
+const NO_DEMONSTRATIVE_STEMS = new Set(["この", "その", "あの", "どの", "こ", "そ", "あ", "ど"]);
+function splitTrailingNo(segment: GrammarColorSegment): GrammarColorSegment[] {
+  if (!segment.role || segment.whole) return [segment];
+  const trimmed = segment.text.trim();
+  const match = trimmed.match(/^(.+?)(の)([。、！？!?]*)$/u);
+  if (!match) return [segment];
+  const stem = match[1].trim();
+  if (!stem || NO_DEMONSTRATIVE_STEMS.has(stem) || /[\[\]]/u.test(stem)) return [segment];
+  if (!/[\u3040-\u30ff\u3400-\u9fff]/u.test(stem)) return [segment];
+  return [
+    { ...segment, text: stem + (segment.text.startsWith(" ") ? " " : "") },
+    { text: "の" + match[3], role: "relation", split: true },
+  ];
+}
+
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const normalized = segments
     .flatMap((segment) =>
       segment.whole ? splitWholeCopulaEnding(segment) : splitQuestionMark(segment),
     )
-    .flatMap(splitArrowSegments);
+    .flatMap(splitArrowSegments)
+    .flatMap(splitTrailingNo);
   const out: GrammarColorSegment[] = [];
 
   for (let i = 0; i < normalized.length; i += 1) {
