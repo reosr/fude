@@ -2537,15 +2537,15 @@
   },
   "48:2:4": {
     "jp": "topic:わたしは|subject:先生に|object:日本語のスピーチを|action:させられました。",
-    "id": "topic:Saya|action: dipaksa berpidato|method: dalam bahasa Jepang|subject: oleh guru."
+    "id": "topic:Saya|action: dipaksa|object: berpidato dalam bahasa Jepang|subject: oleh guru."
   },
   "48:2:5": {
     "jp": "topic:わたしは|subject:母に|time:毎日|object:部屋を|action:掃除させられました。",
-    "id": "topic:Saya|action: dipaksa ibu membersihkan|object: kamar|time: setiap hari."
+    "id": "topic:Saya|action: dipaksa|subject: ibu|action: membersihkan|object: kamar|time: setiap hari."
   },
   "48:2:6": {
     "jp": "topic:学生は|subject:先生に|object:漢字を|modifier:何度も|action:書かされました。",
-    "id": "topic:Murid|action: dipaksa guru menulis|object: kanji|modifier: berkali-kali."
+    "id": "topic:Murid|action: dipaksa|subject: guru|action: menulis|object: kanji|modifier: berkali-kali."
   },
   "50:2:8": {
     "jp": "relation:では、|object:お茶を|action:いただきます。",
