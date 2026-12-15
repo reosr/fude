@@ -378,12 +378,12 @@ function formulaAbbreviations(segments?: Array<GrammarColorSegment | string>): s
     .join(" ");
   const has = (word: string) => new RegExp("(?<![A-Za-z])" + word + "(?![A-Za-z])").test(text);
   const out: string[] = [];
-  if (has("KB")) out.push("KB = kata benda");
-  if (/\bKB[1-9]\b/.test(text)) out.push("KB1, KB2, dst. = kata benda pertama, kedua, dan seterusnya");
-  if (has("KK")) out.push("KK = kata kerja");
+  if (has("KB")) out.push("KB = kata benda (N / nomina)");
+  if (/\bKB[1-9]\b/.test(text)) out.push("KB1, KB2, dst. = slot kata benda yang mengisi peran berbeda dalam kalimat");
+  if (has("KK")) out.push("KK = kata kerja (V / verba)");
   if (/\bKK[1-3]\b/.test(text)) out.push("KK1, KK2, KK3 = kelompok kata kerja I, II, dan III");
   if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
-  if (has("KS")) out.push("KS = kata sifat");
+  if (has("KS")) out.push("KS = kata sifat (adjektiva)");
   if (/KS-/.test(text)) out.push("KS-い = kata sifat berakhiran い; KS-な = kata sifat yang memakai な sebelum kata benda");
   if (has("KT")) out.push("KT = kata tanya");
   return out;
@@ -1785,6 +1785,47 @@ function ColorSegments({
   );
 }
 
+function splitTrailingExampleAnnotation(value: string | undefined): {
+  text: string;
+  suffix?: string;
+  note?: string;
+} {
+  if (!value) return { text: value ?? "" };
+
+  // Catatan instruksional di akhir terjemahan (mis. "(Nができます)") dipindah
+  // ke bawah contoh agar tidak ikut memanjangkan baris terjemahan/romaji.
+  const match = value.match(/((?:\s*(?:\([^()\n]*\)|（[^（）\n]*）))+\s*)$/u);
+  if (!match || match.index === undefined) return { text: value };
+
+  return {
+    text: value.slice(0, match.index).trimEnd(),
+    suffix: match[1],
+    note: match[1].trim(),
+  };
+}
+
+function removeTrailingAnnotationSegments(
+  segments: GrammarColorSegment[] | undefined,
+  suffix: string | undefined,
+): GrammarColorSegment[] | undefined {
+  if (!segments?.length || !suffix) return segments;
+
+  const joined = segments.map((segment) => segment.text).join("");
+  if (!joined.endsWith(suffix)) return segments;
+
+  let remaining = suffix.length;
+  const result = segments.map((segment) => ({ ...segment }));
+
+  for (let index = result.length - 1; index >= 0 && remaining > 0; index -= 1) {
+    const segment = result[index];
+    const removeCount = Math.min(segment.text.length, remaining);
+    segment.text = segment.text.slice(0, segment.text.length - removeCount);
+    remaining -= removeCount;
+  }
+
+  return result.filter((segment) => segment.text.length > 0);
+}
+
 function GrammarExampleView({
   example,
   visual,
@@ -1804,13 +1845,26 @@ function GrammarExampleView({
   api: TipApi;
   first?: boolean;
 }) {
-  const hasJapaneseSegments = Boolean(visual?.japanese?.length);
-  const hasTranslationSegments = Boolean(visual?.translation?.length);
-  const analysis = useMemo(() => analyzeExample(visual), [visual]);
+  const annotationParts = useMemo(
+    () => splitTrailingExampleAnnotation(example.translation),
+    [example.translation],
+  );
+  const exampleTranslation = annotationParts.text;
+  const displayVisual = useMemo(() => {
+    if (!visual || !annotationParts.suffix || !visual.translation) return visual;
+    return {
+      ...visual,
+      translation: removeTrailingAnnotationSegments(visual.translation, annotationParts.suffix),
+    };
+  }, [visual, annotationParts.suffix]);
+
+  const hasJapaneseSegments = Boolean(displayVisual?.japanese?.length);
+  const hasTranslationSegments = Boolean(displayVisual?.translation?.length);
+  const analysis = useMemo(() => analyzeExample(displayVisual), [displayVisual]);
 
   // Deteksi dan pecah giliran dari segmen mentah; jangan bergantung pada mergeSegments.
-  const jpTurns = splitDialogueSegments(visual?.japanese);
-  const idTurns = splitDialogueSegments(visual?.translation);
+  const jpTurns = splitDialogueSegments(displayVisual?.japanese);
+  const idTurns = splitDialogueSegments(displayVisual?.translation);
   const isDialogue =
     hasJapaneseSegments &&
     hasTranslationSegments &&
@@ -1865,6 +1919,11 @@ function GrammarExampleView({
             </div>
           );
         })}
+        {annotationParts.note && (
+          <p className="text-center text-xs leading-5 text-[#A9B0BC]">
+            <span className="font-semibold text-[#D6AD4F]">Pola:</span>{" "}{annotationParts.note}
+          </p>
+        )}
         {orderNote && (
           <p className="text-center text-xs leading-5 text-[#A9B0BC]">
             <span aria-hidden="true">💡 </span>
@@ -1876,7 +1935,7 @@ function GrammarExampleView({
   }
 
   const japaneseContent = hasJapaneseSegments ? (
-    <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
+    <ColorSegments segments={displayVisual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
   ) : example.japaneseNode !== undefined ? (
     <div className="text-center">
       <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-[clamp(15px,calc(4.5vw_-_1.875px),24px)] font-semibold leading-[1.85] text-[#F1EBDD] md:leading-[2.3] [&_rt]:text-[0.55em]">
@@ -1888,11 +1947,11 @@ function GrammarExampleView({
   ) : null;
 
   const translationContent = hasTranslationSegments ? (
-    <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={hasJapaneseSegments ? analysis.id : undefined} glossary={glossary} />
+    <ColorSegments segments={displayVisual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={hasJapaneseSegments ? analysis.id : undefined} glossary={glossary} />
   ) : example.translationNode !== undefined ? (
     <div className="text-center text-sm leading-7 text-[#E1DDD4] md:text-lg">{example.translationNode}</div>
-  ) : example.translation ? (
-    <p className="text-center text-sm leading-7 text-[#E1DDD4] md:text-lg">{example.translation}</p>
+  ) : exampleTranslation ? (
+    <p className="text-center text-sm leading-7 text-[#E1DDD4] md:text-lg">{exampleTranslation}</p>
   ) : null;
 
   return (
@@ -1902,6 +1961,11 @@ function GrammarExampleView({
         <div className={japaneseContent ? "border-t border-white/[0.10] pt-3" : ""}>
           {translationContent}
         </div>
+      )}
+      {annotationParts.note && (
+        <p className="text-center text-xs leading-5 text-[#A9B0BC]">
+          <span className="font-semibold text-[#D6AD4F]">Pola:</span>{" "}{annotationParts.note}
+        </p>
       )}
 
       {orderNote && (
