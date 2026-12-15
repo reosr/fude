@@ -3746,12 +3746,12 @@ const MINNA_TE_FORM_TABLE = {
       [
         "Kelompok II: Ichidan",
         "Hilangkan ます untuk mendapatkan pangkal kata kerja, lalu tambahkan て.",
-        "食べます → 食べ → 食べて\n見ます → 見 → 見て\n起きます → 起き → 起きて",
+        "食べます → 食べ → 食べて\n見ます → 見 → 見て\n<ruby>起<rt>お</rt></ruby>きます → <ruby>起<rt>お</rt></ruby>き → <ruby>起<rt>お</rt></ruby>きて",
       ],
       [
         "Kelompok III: tidak beraturan",
         "Gunakan perubahan khusus untuk します dan 来ます.",
-        "します → し → して\n勉強します → 勉強し → 勉強して\n来ます（きます）→ 来（き）→ 来て（きて）",
+        "します → し → して\n勉強します → 勉強し → 勉強して\n<ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>き</rt></ruby> → <ruby>来<rt>き</rt></ruby>て",
       ],
     ],
     "Urutannya selalu: kenali kelompok kata kerja → hilangkan ます untuk mendapatkan pangkal → ubah bagian akhir sesuai aturan kelompoknya. Perhatikan bunyi terakhir pangkal, bukan hanya huruf terakhir bentuk kamus. Kelompok I memiliki lima pola akhiran dan satu pengecualian; Kelompok II cukup menambahkan て pada pangkal; Kelompok III perlu mengingat dua perubahan khusus.",
