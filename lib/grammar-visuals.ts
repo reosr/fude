@@ -3971,48 +3971,95 @@ const MINNA_ADJECTIVE_PAST_TABLE = formulaTable(
 
 const MINNA_TAI_FORM_TABLE = formulaTable(
   "Tabel membentuk ～たいです dari kata kerja bentuk ます",
-  ["Langkah", "Cara mengubah", "Contoh"],
+  ["Bentuk", "Aturan", "Contoh"],
   [
-    ["1. Ambil bentuk ます", "Gunakan kata kerja bentuk sopan.", "読みます"],
-    ["2. Hilangkan ます", "Sisakan pangkal bentuk ます.", "読みます → 読み"],
-    ["3. Tambahkan たいです", "Pangkal + たいです menyatakan ingin melakukan tindakan.", "読み + たいです → 読みたいです"],
-    ["Bentuk negatif", "Pangkal + たくないです.", "読みたくないです"],
-    ["Bentuk lampau", "Pangkal + たかったです.", "読みたかったです"],
+    ["Positif nonlampau", "Pangkal bentuk ます + たいです.", "読みます → 読みたいです\n食べます → 食べたいです\n行きます → 行きたいです\n勉強します → 勉強したいです"],
+    ["Negatif nonlampau", "Pangkal bentuk ます + たくないです.", "読みます → 読みたくないです\n食べます → 食べたくないです\n行きます → 行きたくないです\n勉強します → 勉強したくないです"],
+    ["Positif lampau", "Pangkal bentuk ます + たかったです.", "読みます → 読みたかったです\n食べます → 食べたかったです\n行きます → 行きたかったです\n勉強します → 勉強したかったです"],
+    ["Negatif lampau", "Pangkal bentuk ます + たくなかったです.", "読みます → 読みたくなかったです\n食べます → 食べたくなかったです\n行きます → 行きたくなかったです\n勉強します → 勉強したくなかったです"],
   ],
-  "Bentuk ～たい berubah seperti KS-い. Karena itu bentuk negatif dan lampaunya memakai ～たくない dan ～たかった.",
+  "Bentuk ～たい berubah seperti KS-い. Karena itu bentuk negatif dan lampaunya memakai ～たくない dan ～たかった. Subjek yang menginginkan tindakan biasanya pembicara; untuk keinginan orang lain, bentuk lain lebih wajar.",
 );
 
 const MINNA_ADJECTIVE_CONNECTIVE_TABLE = formulaTable(
   "Tabel menghubungkan kata sifat dan kata benda",
   ["Jenis kata", "Langkah perubahan", "Contoh"],
   [
-    ["KS-い", "Hilangkan い, lalu tambahkan くて.", "高い → 高くて"],
-    ["KS-な", "Hilangkan な, lalu tambahkan で.", "静かな → 静かで"],
-    ["Kata benda", "Tambahkan で.", "学生 → 学生で"],
+    ["KS-い", "Hilangkan い, lalu tambahkan くて.", "高い → 高くて\n安い → 安くて\nおもしろい → おもしろくて\n新しい → 新しくて"],
+    ["KS-な", "Hilangkan な (jika ditulis), lalu tambahkan で.", "静かな → 静かで\n便利な → 便利で\n元気な → 元気で\nきれいな → きれいで"],
+    ["Kata benda", "Tambahkan で setelah kata benda.", "学生 → 学生で\n休み → 休みで\n先生 → 先生で\n病気 → 病気で"],
   ],
   "Bentuk sambung ini menghubungkan deskripsi atau informasi sebelum klausa berikutnya. Kata kerja tidak menggunakan aturan ini; kata kerja memakai bentuk て.",
 );
 
 const MINNA_PLAIN_VERB_TABLE = formulaTable(
-  "Tabel perubahan kata kerja sopan menjadi bentuk biasa（普通形）",
-  ["Bentuk", "Kelompok I", "Kelompok II", "Kelompok III"],
+  "Perubahan kata kerja sopan menjadi bentuk biasa（普通形）",
+  ["Kelompok kata kerja", "Cara membentuk", "Contoh perubahan lengkap"],
   [
-    ["Nonlampau positif", "書きます → 書く", "食べます → 食べる", "します → する\n来ます → 来る"],
-    ["Nonlampau negatif", "書きません → 書かない", "食べません → 食べない", "しません → しない\n来ません → 来ない"],
-    ["Lampau positif", "書きました → 書いた", "食べました → 食べた", "しました → した\n来ました → 来た"],
-    ["Lampau negatif", "書きませんでした → 書かなかった", "食べませんでした → 食べなかった", "しませんでした → しなかった\n来ませんでした → 来なかった"],
+    [
+      "Kelompok I (Godan)",
+      "Hilangkan ます. Ubah bunyi akhir pangkal dari baris い ke baris う. Bentuk lampau mengikuti aturan bentuk た di Bab 19.",
+      "行きます → 行く\n行きません → 行かない\n行きました → 行った\n行きませんでした → 行かなかった\n\n書きます → 書く\n書きません → 書かない\n書きました → 書いた\n書きませんでした → 書かなかった\n\n飲みます → 飲む\n飲みません → 飲まない\n飲みました → 飲んだ\n飲みませんでした → 飲まなかった\n\n買います → 買う\n買いません → 買わない\n買いました → 買った\n買いませんでした → 買わなかった\n\n話します → 話す\n話しません → 話さない\n話しました → 話した\n話しませんでした → 話さなかった",
+    ],
+    [
+      "Kelompok II (Ichidan)",
+      "Hilangkan ます untuk mendapatkan pangkal, lalu tambahkan る untuk bentuk kamus. Bentuk negatif, lampau, dan negatif lampau memakai ない／た／なかった.",
+      "食べます → 食べる\n食べません → 食べない\n食べました → 食べた\n食べませんでした → 食べなかった\n\n見ます → 見る\n見ません → 見ない\n見ました → 見た\n見ませんでした → 見なかった\n\n起きます → 起きる\n起きません → 起きない\n起きました → 起きた\n起きませんでした → 起きなかった",
+    ],
+    [
+      "Kelompok III (tidak beraturan)",
+      "Gunakan perubahan khusus. Jangan menerapkan aturan kelompok I atau II pada します dan 来ます.",
+      "します → する\nしません → しない\nしました → した\nしませんでした → しなかった\n\n来ます（きます）→ 来る（くる）\n来ません（きません）→ 来ない（こない）\n来ました（きました）→ 来た（きた）\n来ませんでした（きませんでした）→ 来なかった（こなかった）\n\n勉強します → 勉強する\n勉強しません → 勉強しない",
+    ],
   ],
-  "Untuk bentuk lampau kelompok I, gunakan aturan perubahan bentuk た (Bab 19). Bentuk biasa dipakai dalam percakapan akrab dan menjadi bentuk penghubung pada banyak pola tata bahasa.",
+  "Tentukan dulu kelompok kata kerja, lalu ubah bentuk ます. Empat hasil yang perlu dikuasai ialah bentuk kamus (positif nonlampau), ない (negatif nonlampau), た (positif lampau), dan なかった (negatif lampau). Bentuk biasa tidak otomatis kasar; tingkat kesopanan ditentukan oleh konteks dan lawan bicara.",
+);
+
+const MINNA_PLAIN_I_ADJECTIVE_TABLE = formulaTable(
+  "Empat bentuk biasa kata sifat -い（い形容詞）",
+  ["Bentuk kalimat", "Aturan", "Contoh perubahan"],
+  [
+    ["Positif nonlampau", "Pertahankan bentuk -い. Tidak perlu menambahkan だ.", "高いです → 高い\n新しいです → 新しい\nおもしろいです → おもしろい\n安いです → 安い"],
+    ["Negatif nonlampau", "Ganti い terakhir menjadi くない.", "高くないです → 高くない\n新しくないです → 新しくない\nおもしろくないです → おもしろくない\n安くないです → 安くない"],
+    ["Positif lampau", "Ganti い terakhir menjadi かった.", "高かったです → 高かった\n新しかったです → 新しかった\nおもしろかったです → おもしろかった\n安かったです → 安かった"],
+    ["Negatif lampau", "Ganti い terakhir menjadi くなかった.", "高くなかったです → 高くなかった\n新しくなかったです → 新しくなかった\nおもしろくなかったです → おもしろくなかった\n安くなかったです → 安くなかった"],
+    ["Pengecualian: いい", "Gunakan dasar よく-, bukan い-.", "いいです → いい\nよくないです → よくない\nよかったです → よかった\nよくなかったです → よくなかった"],
+  ],
+  "KS-い sudah dapat menjadi predikat dalam bentuk biasa tanpa だ: この本は高い。 Untuk gaya sopan, bentuk -い diikuti です. Ingat pengecualian いい yang berubah memakai dasar よく-.",
+);
+
+const MINNA_PLAIN_NA_ADJECTIVE_TABLE = formulaTable(
+  "Empat bentuk biasa kata sifat -な（な形容詞）",
+  ["Bentuk kalimat", "Aturan", "Contoh perubahan"],
+  [
+    ["Positif nonlampau", "Tambahkan だ setelah bentuk dasar KS-な.", "静かです → 静かだ\n便利です → 便利だ\n元気です → 元気だ\nきれいです → きれいだ"],
+    ["Negatif nonlampau", "Gunakan じゃない. Bentuk lebih formal: ではない.", "静かじゃありません → 静かじゃない\n便利じゃありません → 便利じゃない\n元気じゃありません → 元気じゃない\nきれいじゃありません → きれいじゃない"],
+    ["Positif lampau", "Tambahkan だった setelah bentuk dasar.", "静かでした → 静かだった\n便利でした → 便利だった\n元気でした → 元気だった\nきれいでした → きれいだった"],
+    ["Negatif lampau", "Gunakan じゃなかった. Bentuk lebih formal: ではなかった.", "静かじゃありませんでした → 静かじゃなかった\n便利じゃありませんでした → 便利じゃなかった\n元気じゃありませんでした → 元気じゃなかった\nきれいじゃありませんでした → きれいじゃなかった"],
+  ],
+  "Saat menjadi predikat di akhir kalimat biasa, KS-な memakai だ／じゃない／だった／じゃなかった. Saat menerangkan kata benda, gunakan な: 静かな町. Jangan mencampur dua fungsi ini.",
+);
+
+const MINNA_PLAIN_NOUN_TABLE = formulaTable(
+  "Empat bentuk biasa kata benda（名詞）",
+  ["Bentuk kalimat", "Aturan", "Contoh perubahan"],
+  [
+    ["Positif nonlampau", "Tambahkan だ setelah kata benda.", "学生です → 学生だ\n先生です → 先生だ\n休みです → 休みだ\n雨です → 雨だ"],
+    ["Negatif nonlampau", "Gunakan じゃない. Bentuk lebih formal: ではない.", "学生じゃありません → 学生じゃない\n先生じゃありません → 先生じゃない\n休みじゃありません → 休みじゃない\n雨じゃありません → 雨じゃない"],
+    ["Positif lampau", "Tambahkan だった setelah kata benda.", "学生でした → 学生だった\n先生でした → 先生だった\n休みでした → 休みだった\n雨でした → 雨だった"],
+    ["Negatif lampau", "Gunakan じゃなかった. Bentuk lebih formal: ではなかった.", "学生じゃありませんでした → 学生じゃなかった\n先生じゃありませんでした → 先生じゃなかった\n休みじゃありませんでした → 休みじゃなかった\n雨じゃありませんでした → 雨じゃなかった"],
+  ],
+  "Kata benda dan KS-な memiliki bentuk predikat biasa yang mirip. Kata kerja tidak memakai だ, sedangkan KS-い juga tidak memakai だ pada positif nonlampau: 行く／高い, bukan 行くだ／高いだ.",
 );
 
 const MINNA_ADJECTIVE_SOUGGESTION_TABLE = formulaTable(
   "Tabel membentuk ～そうです dari kata sifat",
   ["Jenis kata", "Langkah perubahan", "Contoh"],
   [
-    ["KS-い", "Hilangkan い terakhir, lalu tambahkan そうです.", "おいしい → おいしそうです"],
-    ["KS-な", "Hilangkan な (jika tertulis), lalu tambahkan そうです.", "元気な → 元気そうです"],
-    ["Pengecualian いい", "Gunakan bentuk khusus よさそうです.", "いい → よさそうです"],
-    ["Pengecualian ない", "Gunakan bentuk khusus なさそうです.", "ない → なさそうです"],
+    ["KS-い", "Hilangkan い terakhir, lalu tambahkan そうです.", "おいしい → おいしそうです\n高い → 高そうです\n安い → 安そうです\n楽しい → 楽しそうです"],
+    ["KS-な", "Hilangkan な (jika tertulis), lalu tambahkan そうです.", "元気な → 元気そうです\n便利な → 便利そうです\n静かな → 静かそうです\n簡単な → 簡単そうです"],
+    ["Pengecualian いい", "Gunakan bentuk khusus よさそうです.", "いい → よさそうです\nこの本はよさそうです。"],
+    ["Pengecualian ない", "Gunakan bentuk khusus なさそうです.", "ない → なさそうです\n時間がなさそうです。"],
   ],
   "Pola ini menyatakan kesan berdasarkan penampilan atau tanda yang terlihat, bukan kabar yang didengar.",
 );
@@ -4044,24 +4091,22 @@ const MINNA_OVERDO_TABLE = formulaTable(
   "Tabel membentuk ～すぎます (terlalu ...)",
   ["Jenis kata", "Langkah perubahan", "Contoh"],
   [
-    ["Kata kerja", "Ambil pangkal bentuk ます, lalu tambahkan すぎます.", "食べます → 食べ → 食べすぎます"],
-    ["KS-い", "Hilangkan い terakhir, lalu tambahkan すぎます.", "高い → 高すぎます"],
-    ["KS-な", "Hilangkan な (jika tertulis), lalu tambahkan すぎます.", "静かな → 静かすぎます"],
-    ["Pengecualian いい", "Gunakan bentuk よすぎます.", "いい → よすぎます"],
+    ["Kata kerja", "Ambil pangkal bentuk ます, lalu tambahkan すぎます.", "食べます → 食べ → 食べすぎます\n飲みます → 飲み → 飲みすぎます\n働きます → 働き → 働きすぎます\n買います → 買い → 買いすぎます"],
+    ["KS-い", "Hilangkan い terakhir, lalu tambahkan すぎます.", "高い → 高すぎます\n安い → 安すぎます\n大きい → 大きすぎます\nおいしい → おいしすぎます"],
+    ["KS-な", "Hilangkan な (jika tertulis), lalu tambahkan すぎます.", "静かな → 静かすぎます\n便利な → 便利すぎます\n元気な → 元気すぎます\n簡単な → 簡単すぎます"],
+    ["Pengecualian いい", "Gunakan bentuk よすぎます.", "いい → よすぎます\nこの店はサービスがよすぎます。"],
   ],
   "Pola ini menyatakan bahwa tindakan atau sifat melewati batas yang wajar: terlalu banyak, terlalu tinggi, terlalu mahal, dan sebagainya.",
 );
 
 const MINNA_EASY_DIFFICULT_TABLE = formulaTable(
   "Tabel membentuk ～やすい dan ～にくい",
-  ["Langkah", "Cara mengubah", "Contoh"],
+  ["Bentuk", "Cara mengubah", "Contoh"],
   [
-    ["Ambil bentuk ます", "Gunakan kata kerja bentuk sopan.", "読みます"],
-    ["Hilangkan ます", "Sisakan pangkal bentuk ます.", "読みます → 読み"],
-    ["Mudah dilakukan", "Pangkal + やすい.", "読み + やすい → 読みやすい"],
-    ["Sulit dilakukan", "Pangkal + にくい.", "読み + にくい → 読みにくい"],
+    ["Mudah dilakukan", "Ambil pangkal bentuk ます, lalu tambahkan やすい.", "読みます → 読み → 読みやすい\n書きます → 書き → 書きやすい\n使います → 使い → 使いやすい\n覚えます → 覚え → 覚えやすい"],
+    ["Sulit dilakukan", "Ambil pangkal bentuk ます, lalu tambahkan にくい.", "読みます → 読み → 読みにくい\n書きます → 書き → 書きにくい\n使います → 使い → 使いにくい\n覚えます → 覚え → 覚えにくい"],
   ],
-  "Hasil gabungan menjadi kata sifat KS-い. Contohnya: 読みやすい → 読みやすくない／読みやすかった.",
+  "Hasil gabungan menjadi kata sifat KS-い. Contohnya: 読みやすい → 読みやすくない／読みやすかった. Bentuk ～やすい dan ～にくい menempel pada pangkal ます, bukan pada bentuk ます lengkap.",
 );
 
 const MINNA_HONORIFIC_REQUEST_TABLE = formulaTable(
@@ -4091,8 +4136,8 @@ const MINNA_ADJECTIVE_CHANGE_TABLE = formulaTable(
   "Tabel membentuk ～く／～にします untuk mengubah keadaan",
   ["Jenis kata", "Langkah perubahan", "Contoh"],
   [
-    ["KS-い", "Hilangkan い, lalu tambahkan くします.", "小さい → 小さくします"],
-    ["KS-な", "Hilangkan な, lalu tambahkan にします.", "静かな → 静かにします"],
+    ["KS-い", "Hilangkan い, lalu tambahkan くします.", "小さい → 小さくします\n大きい → 大きくします\n明るい → 明るくします\n音を小さくします。"],
+    ["KS-な", "Hilangkan な, lalu tambahkan にします.", "静かな → 静かにします\nきれいな → きれいにします\n便利な → 便利にします\n部屋をきれいにします。"],
   ],
   "Pola ini menyatakan bahwa seseorang sengaja membuat atau mengubah sesuatu menjadi keadaan tertentu. Benda yang diubah biasanya ditandai を: 音を小さくします.",
 );
