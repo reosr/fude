@@ -454,9 +454,20 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
 }
 
 /** Gabungkan segmen sejenis yang bersebelahan, dan tempelkan です／ます ke kata sebelumnya. */
+function normalizeWholeSegment(segment: GrammarColorSegment): GrammarColorSegment {
+  const clean = plainText(segment.text).replace(/[。．、，!?！？\s]/g, "");
+  if (/^(?:です|でした)$/.test(clean)) return { ...segment, role: "polite" };
+  if (/^(?:ですか|でしたか|ますか|ましたか|ませんか|ませんでしたか|でしょうか|か)$/.test(clean)) {
+    return { ...segment, role: "qmark" };
+  }
+  return segment;
+}
+
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const out: GrammarColorSegment[] = [];
-  for (const segment of segments.flatMap((segment) => (segment.whole ? [segment] : splitQuestionMark(segment)))) {
+  for (const segment of segments.flatMap((segment) =>
+    segment.whole ? [normalizeWholeSegment(segment)] : splitQuestionMark(segment),
+  )) {
     const last = out[out.length - 1];
     // です + か (blok terpisah) → satu blok ですか bertanda tanya.
     if (last?.role === "polite" && segment.role === "qmark" && segment.text.trim() === "か") {
@@ -1039,7 +1050,14 @@ function ColorSegments({
       }
 
       const role = segment.role;
-      const color = segment.pairId ? getWordPairColor(segment.pairId) : GRAMMAR_ROLE_COLORS[role];
+      // Penutup sopan dan penanda tanya memakai warna fungsi yang konsisten,
+      // meskipun tiap kemunculan memiliki pairId berbeda.
+      const color =
+        role === "polite" || role === "qmark"
+          ? GRAMMAR_ROLE_COLORS[role]
+          : segment.pairId
+            ? getWordPairColor(segment.pairId)
+            : GRAMMAR_ROLE_COLORS[role];
       const chunkInfo = info?.[index];
       const badge = numbered ? (info ? (chunkInfo?.n ?? null) : ++order) : null;
       const unmatched = numbered && Boolean(info) && badge === null;
@@ -1064,6 +1082,11 @@ function ColorSegments({
           meta = badge !== null ? "Padanan blok " + badge + " Jepang" : "Tidak ada di kalimat Jepang";
         }
       }
+
+      const showRomaji =
+        isJapanese &&
+        !(size === "formula" && /[A-Za-z]/.test(plain)) &&
+        Boolean(romajis[index]);
 
       const tipInfo: TipInfo = {
         color,
@@ -1116,6 +1139,15 @@ function ColorSegments({
             />
           ) : (
             <span className={"rounded-lg px-1.5 " + (align === "start" ? "text-left " : "text-center ") + chunkWrap} style={style} dangerouslySetInnerHTML={{ __html: html }} />
+          )}
+          {showRomaji && (
+            <span
+              lang="ja-Latn"
+              className="font-sans text-[10px] font-medium italic leading-tight sm:text-[11px] md:text-xs"
+              style={{ color, opacity: 0.9 }}
+            >
+              {romajis[index]}
+            </span>
           )}
           {badge !== null ? (
             <span
@@ -1305,7 +1337,9 @@ function RoleLegend({
   hasWordPairs?: boolean;
 }) {
   const legendExplanations = hasWordPairs
-    ? explanations.filter((item) => item.role === "complement")
+    ? explanations.filter((item) =>
+        item.role === "complement" || item.role === "polite" || item.role === "qmark",
+      )
     : explanations;
 
   return (
@@ -1341,7 +1375,7 @@ function RoleLegend({
 
       <p className="text-xs leading-5 text-[#B3BAC6]">
         Angka di bawah blok mengikuti urutan kalimat Jepang. Di terjemahan, angka yang sama menunjukkan padanannya, jadi urutannya bisa terlihat terbalik.
-        {hasWordPairs && " Pada contoh, setiap warna menghubungkan satu kata/frasa Jepang dengan padanan Indonesianya; partikel tetap menempel pada kata sebelumnya."}
+        {hasWordPairs && " Pada contoh, setiap warna menghubungkan satu kata/frasa Jepang dengan padanan Indonesianya; partikel tetap menempel pada kata sebelumnya. Penutup sopan (です) dan penanda tanya (ですか／か／?) memakai warna fungsi yang konsisten."}
         {hasUnmatched && " Tanda – menandai pelengkap terjemahan yang tidak ditulis langsung dalam kalimat Jepang."}
       </p>
 
@@ -1451,7 +1485,13 @@ export default function GrammarPatternDisplay({
     const seen: GrammarRole[] = [];
     const add = (segments?: GrammarColorSegment[]) =>
       mergeSegments(segments ?? []).forEach((segment) => {
-        if (segment.role && !segment.pairId && !seen.includes(segment.role)) seen.push(segment.role);
+        if (
+          segment.role &&
+          (!segment.pairId || segment.role === "polite" || segment.role === "qmark") &&
+          !seen.includes(segment.role)
+        ) {
+          seen.push(segment.role);
+        }
       });
     add(visual?.formulaSegments);
     visual?.formulaRows?.forEach((row) => add(row.segments));
@@ -1540,12 +1580,11 @@ export default function GrammarPatternDisplay({
                       link={link}
                       api={api}
                     />
-                    <div className="flex w-max shrink-0 flex-col items-center gap-0">
+                    <div className="flex w-max shrink-0 flex-col items-center gap-1.5">
                       {visual.formulaChoice.alternatives.map((alternative, alternativeIndex) => (
                         <div key={alternativeIndex} className="flex w-full flex-col items-center">
                           {alternativeIndex > 0 && (
-                            <span aria-hidden="true" className="my-0.5 h-px w-4/5 bg-white/[0.32]" />
-                          )}
+                            <span aria-hidden="true" className="my-1.5 h-px w-4/5 bg-white/[0.32]" />)
                           <ColorSegments
                             segments={alternative}
                             size="formula"
