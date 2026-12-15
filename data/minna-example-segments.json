@@ -89,11 +89,11 @@
   },
   "8:7:0": {
     "jp": "topic:ミラーさんは|predicate:ハンサムです。|relation:そして、|predicate:親切です。",
-    "id": "topic:Miller|predicate: tampan.|relation: Selain itu,|-: dia|predicate: baik hati."
+    "id": "topic:Miller|predicate: tampan.|relation: Selain itu,|complement: dia|predicate: baik hati."
   },
   "8:7:1": {
     "jp": "topic:奈良は|predicate:古い町です。|relation:そして、|predicate:静かな町です。",
-    "id": "topic:Nara|predicate: adalah kota tua.|relation: Selain itu,|-: kota ini|predicate: tenang."
+    "id": "topic:Nara|predicate: adalah kota tua.|relation: Selain itu,|complement: kota ini|predicate: tenang."
   },
   "8:7:2": {
     "jp": "topic:この料理は|predicate:安いです。|relation:そして、|predicate:おいしいです。",
@@ -101,23 +101,23 @@
   },
   "8:7:3": {
     "jp": "topic:今日は|predicate:暑いです。|relation:そして、|-:天気が|predicate:いいです。",
-    "id": "-:Hari ini|predicate: panas.|relation: Selain itu,|topic: cuacanya|predicate: bagus."
+    "id": "complement:Hari ini|predicate: panas.|relation: Selain itu,|topic: cuacanya|predicate: bagus."
   },
   "10:5:0": {
     "jp": "location:部屋に|-:机やベッドなどが|predicate:あります。",
-    "id": "location:Di kamar|predicate: ada|-: meja, tempat tidur, dan sebagainya."
+    "id": "location:Di kamar|predicate: ada|complement: meja, tempat tidur, dan sebagainya."
   },
   "10:5:1": {
     "jp": "location:公園に|-:木や花などが|predicate:あります。",
-    "id": "location:Di taman|predicate: ada|-: pohon, bunga, dan sebagainya."
+    "id": "location:Di taman|predicate: ada|complement: pohon, bunga, dan sebagainya."
   },
   "10:5:2": {
     "jp": "location:教室には|-:机や椅子などが|predicate:あります。",
-    "id": "location:Di kelas|predicate: ada|-: meja, kursi, dan sebagainya."
+    "id": "location:Di kelas|predicate: ada|complement: meja, kursi, dan sebagainya."
   },
   "10:5:3": {
     "jp": "location:スーパーには|-:野菜や果物などが|predicate:あります。",
-    "id": "location:Di supermarket|predicate: ada|-: sayuran, buah-buahan, dan sebagainya."
+    "id": "location:Di supermarket|predicate: ada|complement: sayuran, buah-buahan, dan sebagainya."
   },
   "11:0:0": {
     "jp": "subject:りんごが|quantity:三つ|predicate:あります。",
@@ -204,11 +204,11 @@
     "id": "complement:Bisakah|action:membantu saya sebentar?"
   },
   "15:0:0": {
-    "jp": "location:ここで|complement:写真を|action:撮っても|question:いいですか。|-:—|complement:はい、|predicate:いいですよ。",
+    "jp": "location:ここで|-:写真を|action:撮っても|question:いいですか。|-:—|complement:はい、|predicate:いいですよ。",
     "id": "question:Bolehkah|complement: saya|action: mengambil foto|location: di sini?|-: —|complement: Ya,|predicate: boleh."
   },
   "15:0:1": {
-    "jp": "complement:この本を|action:借りても|question:いいですか。|-:—|complement:ええ、|predicate:どうぞ。",
+    "jp": "-:この本を|action:借りても|question:いいですか。|-:—|complement:ええ、|predicate:どうぞ。",
     "id": "question:Bolehkah|complement: saya|action: meminjam buku ini?|-: —|complement: Ya,|predicate: silakan."
   },
   "15:0:2": {
@@ -216,7 +216,7 @@
     "id": "complement:Bolehkah|complement: saya|action: makan|location: di sini?|-: —|predicate: Maaf,|modifier: sepertinya tidak bisa."
   },
   "15:0:3": {
-    "jp": "location:ここで|complement:水を|action:飲んでも|question:いいですか。|-:—|complement:はい、|predicate:いいですよ。",
+    "jp": "location:ここで|-:水を|action:飲んでも|question:いいですか。|-:—|complement:はい、|predicate:いいですよ。",
     "id": "question:Bolehkah|complement: saya|action: minum air|location: di sini?|-: —|complement: Ya,|predicate: boleh."
   },
   "15:0:4": {
@@ -224,7 +224,7 @@
     "id": "question:Bolehkah|complement: saya|action: duduk|location: di sini?|-: —|complement: Ya,|predicate: boleh."
   },
   "15:0:5": {
-    "jp": "complement:このペンを|action:使っても|question:いいですか。|-:—|complement:ええ、|predicate:どうぞ。",
+    "jp": "-:このペンを|action:使っても|question:いいですか。|-:—|complement:ええ、|predicate:どうぞ。",
     "id": "question:Bolehkah|complement: saya|action: memakai pena ini?|-: —|complement: Ya,|predicate: silakan."
   },
   "15:0:6": {
@@ -273,23 +273,23 @@
   },
   "16:2:0": {
     "jp": "topic:この町は|predicate:静かで、|predicate:きれいです。",
-    "id": "topic:Kota ini|predicate: tenang|-: dan|predicate: indah."
+    "id": "topic:Kota ini|predicate: tenang|complement: dan|predicate: indah."
   },
   "16:2:1": {
     "jp": "topic:あの店は|predicate:安くて、|predicate:おいしいです。",
-    "id": "topic:Toko itu|predicate: murah|-: dan|predicate: makanannya enak."
+    "id": "topic:Toko itu|predicate: murah|complement: dan|predicate: makanannya enak."
   },
   "16:2:2": {
     "jp": "topic:山田さんは|predicate:親切で、|predicate:元気です。",
-    "id": "topic:Yamada|predicate: baik hati|-: dan|predicate: bersemangat."
+    "id": "topic:Yamada|predicate: baik hati|complement: dan|predicate: bersemangat."
   },
   "16:2:4": {
     "jp": "topic:この公園は|predicate:広くて、|predicate:きれいです。",
-    "id": "topic:Taman ini|predicate: luas|-: dan|predicate: indah."
+    "id": "topic:Taman ini|predicate: luas|complement: dan|predicate: indah."
   },
   "16:2:5": {
     "jp": "topic:あの人は|predicate:親切で、|predicate:明るいです。",
-    "id": "topic:Orang itu|predicate: baik hati|-: dan|predicate: ceria."
+    "id": "topic:Orang itu|predicate: baik hati|complement: dan|predicate: ceria."
   },
   "16:4:0": {
     "jp": "reason:ニュースを聞いて、|predicate:びっくりしました。",
@@ -412,39 +412,39 @@
     "id": "-:A:|time:Kemarin|question:pergi ke mana?| -:B:|action:Pergi|destination:ke department store|relation:bersama teman."
   },
   "21:0:2": {
-    "jp": "topic:この料理は|predicate:おいしい|complement:と|action:思います。",
+    "jp": "topic:この料理は|predicate:おいしい|-:と|action:思います。",
     "id": "complement:Saya|action: pikir|topic: masakan ini|predicate: enak."
   },
   "21:0:3": {
-    "jp": "topic:この問題は|predicate:難しくない|complement:と|action:思います。",
+    "jp": "topic:この問題は|predicate:難しくない|-:と|action:思います。",
     "id": "complement:Saya|action: rasa|topic: soal ini|predicate: tidak sulit."
   },
   "21:0:4": {
-    "jp": "topic:田中さんは|predicate:元気だ|complement:と|action:思います。",
+    "jp": "topic:田中さんは|predicate:元気だ|-:と|action:思います。",
     "id": "complement:Saya|action: pikir|topic: Tanaka|predicate: sehat/bersemangat."
   },
   "21:0:5": {
-    "jp": "topic:この町は|predicate:静かじゃない|complement:と|action:思います。",
+    "jp": "topic:この町は|predicate:静かじゃない|-:と|action:思います。",
     "id": "complement:Saya|action: rasa|topic: kota ini|predicate: tidak tenang."
   },
   "21:0:10": {
-    "jp": "time:昨日は|predicate:暑かった|complement:と|action:思います。",
+    "jp": "time:昨日は|predicate:暑かった|-:と|action:思います。",
     "id": "complement:Saya|action: pikir|time: kemarin|predicate: panas."
   },
   "21:0:11": {
-    "jp": "time:昨日は|predicate:寒くなかった|complement:と|action:思います。",
+    "jp": "time:昨日は|predicate:寒くなかった|-:と|action:思います。",
     "id": "complement:Saya|action: rasa|time: kemarin|predicate: tidak dingin."
   },
   "21:0:12": {
-    "jp": "topic:この町は|time:昔、|predicate:静かだった|complement:と|action:思います。",
+    "jp": "topic:この町は|time:昔、|predicate:静かだった|-:と|action:思います。",
     "id": "complement:Saya|action: pikir|time: dahulu|topic: kota ini|predicate: tenang."
   },
   "21:0:13": {
-    "jp": "topic:この町は|time:昔、|predicate:便利じゃなかった|complement:と|action:思います。",
+    "jp": "topic:この町は|time:昔、|predicate:便利じゃなかった|-:と|action:思います。",
     "id": "complement:Saya|action: rasa|time: dahulu|topic: kota ini|predicate: tidak praktis/nyaman."
   },
   "21:1:1": {
-    "jp": "predicate:便利だ|complement:と|action:思います。",
+    "jp": "predicate:便利だ|-:と|action:思います。",
     "id": "complement:Saya|action: pikir|predicate: (itu) praktis."
   },
   "21:2:4": {
@@ -697,63 +697,63 @@
   },
   "25:1:0": {
     "jp": "-:安かったら、|object:これを|action:買います。",
-    "id": "-:Kalau murah,|-: saya|action: akan membeli|object: ini."
+    "id": "complement:Kalau murah,|complement: saya|action: akan membeli|object: ini."
   },
   "25:1:1": {
     "jp": "-:高くなかったら、|action:買いたいです。",
-    "id": "-:Kalau tidak mahal,|-: saya|action: ingin membelinya."
+    "id": "complement:Kalau tidak mahal,|complement: saya|action: ingin membelinya."
   },
   "25:1:2": {
     "jp": "-:静かだったら、|location:ここに|action:住みたいです。",
-    "id": "-:Kalau tenang,|-: saya|action: ingin tinggal|location: di sini."
+    "id": "complement:Kalau tenang,|complement: saya|action: ingin tinggal|location: di sini."
   },
   "25:1:3": {
     "jp": "-:便利じゃなかったら、|action:使いません。",
-    "id": "-:Kalau tidak praktis,|-: saya|action: tidak akan menggunakannya."
+    "id": "complement:Kalau tidak praktis,|complement: saya|action: tidak akan menggunakannya."
   },
   "25:4:0": {
     "jp": "-:高くても、|action:買います。",
-    "id": "-:Meskipun mahal,|-: saya|action: akan membelinya."
+    "id": "complement:Meskipun mahal,|complement: saya|action: akan membelinya."
   },
   "25:4:1": {
     "jp": "-:安くなくても、|-:必要なら|action:買います。",
-    "id": "-:Walaupun tidak murah,|-: kalau perlu|-: saya|action: akan membelinya."
+    "id": "complement:Walaupun tidak murah,|complement: kalau perlu|complement: saya|action: akan membelinya."
   },
   "25:4:2": {
     "jp": "-:便利でも、|action:使いません。",
-    "id": "-:Walaupun praktis,|-: saya|action: tidak menggunakannya."
+    "id": "complement:Walaupun praktis,|complement: saya|action: tidak menggunakannya."
   },
   "25:4:3": {
     "jp": "-:静かじゃなくても、|location:ここで|action:勉強できます。",
-    "id": "-:Meskipun tidak tenang,|-: saya|action: bisa belajar|location: di sini."
+    "id": "complement:Meskipun tidak tenang,|complement: saya|action: bisa belajar|location: di sini."
   },
   "26:0:0": {
     "jp": "topic:頭が|predicate:痛いんです。",
-    "id": "-:Soalnya|topic: kepala saya|predicate: sakit."
+    "id": "complement:Soalnya|topic: kepala saya|predicate: sakit."
   },
   "26:0:2": {
     "jp": "time:昨日は|predicate:忙しかったんです。",
-    "id": "-:Soalnya|time: kemarin|-: saya|predicate: sibuk."
+    "id": "complement:Soalnya|time: kemarin|complement: saya|predicate: sibuk."
   },
   "26:0:8": {
     "jp": "topic:この本は|predicate:高くなかったんです。",
-    "id": "-:Sebenarnya|topic: buku ini|predicate: tidak mahal."
+    "id": "complement:Sebenarnya|topic: buku ini|predicate: tidak mahal."
   },
   "26:1:0": {
     "jp": "topic:この町は|predicate:静かなんです。",
-    "id": "-:Sebenarnya|topic: kota ini|predicate: tenang."
+    "id": "complement:Sebenarnya|topic: kota ini|predicate: tenang."
   },
   "26:1:1": {
     "jp": "topic:この町は|predicate:静かじゃないんです。",
-    "id": "-:Sebenarnya|topic: kota ini|predicate: tidak tenang."
+    "id": "complement:Sebenarnya|topic: kota ini|predicate: tidak tenang."
   },
   "26:1:2": {
     "jp": "time:昨日は|predicate:暇だったんです。",
-    "id": "-:Soalnya|time: kemarin|-: saya|predicate: senggang."
+    "id": "complement:Soalnya|time: kemarin|complement: saya|predicate: senggang."
   },
   "26:1:3": {
     "jp": "time:昔は|predicate:便利じゃなかったんです。",
-    "id": "time:Dahulu|-: sebenarnya|predicate: tidak praktis."
+    "id": "time:Dahulu|complement: sebenarnya|predicate: tidak praktis."
   },
   "28:2:0": {
     "jp": "topic:この店は|reason:安いし、|reason:おいしいし、|action:よく行きます。",
@@ -2745,7 +2745,7 @@
   },
   "44:0:0": {
     "jp": "time:ゆうべ|-:お酒を|action:飲みすぎました。",
-    "id": "time:Tadi malam|-: saya|action: minum alkohol|-: terlalu banyak."
+    "id": "time:Tadi malam|complement: saya|action: minum alkohol|complement: terlalu banyak."
   },
   "44:0:1": {
     "jp": "topic:この鞄は|predicate:高すぎます。",
@@ -2753,11 +2753,11 @@
   },
   "44:0:2": {
     "jp": "topic:この部屋は|predicate:静かすぎて、|predicate:少し怖いです。",
-    "id": "topic:Ruangan ini|predicate: terlalu sepi|-: sehingga|predicate: agak menakutkan."
+    "id": "topic:Ruangan ini|predicate: terlalu sepi|complement: sehingga|predicate: agak menakutkan."
   },
   "44:0:3": {
     "jp": "time:きのうは|action:働きすぎて、|predicate:疲れました。",
-    "id": "time:Kemarin|-: saya|action: bekerja terlalu banyak|-: sehingga|predicate: kelelahan."
+    "id": "time:Kemarin|complement: saya|action: bekerja terlalu banyak|complement: sehingga|predicate: kelelahan."
   },
   "44:0:4": {
     "jp": "topic:この説明は|predicate:簡単すぎます。",
@@ -2765,7 +2765,7 @@
   },
   "44:0:5": {
     "jp": "topic:その冗談は|predicate:面白すぎて、|action:笑ってしまいました。",
-    "id": "topic:Lelucon itu|predicate: terlalu lucu|-: sampai|-: saya|action: tertawa."
+    "id": "topic:Lelucon itu|predicate: terlalu lucu|complement: sampai|complement: saya|action: tertawa."
   },
   "44:0:6": {
     "jp": "topic:弟は|time:夜遅くまで|object:ゲームを|action:しすぎました。",
@@ -2773,15 +2773,15 @@
   },
   "44:1:0": {
     "jp": "topic:このペンは|predicate:書きやすいです。",
-    "id": "topic:Pena ini|predicate: mudah digunakan|-: untuk menulis."
+    "id": "topic:Pena ini|predicate: mudah digunakan|complement: untuk menulis."
   },
   "44:1:1": {
     "jp": "topic:この漢字は|predicate:複雑で、|predicate:覚えにくいです。",
-    "id": "topic:Kanji ini|predicate: rumit|-: dan|predicate: sulit diingat."
+    "id": "topic:Kanji ini|predicate: rumit|complement: dan|predicate: sulit diingat."
   },
   "44:1:2": {
     "jp": "topic:この本は|subject:字が|predicate:大きくて、|predicate:読みやすいです。",
-    "id": "topic:Buku ini|predicate: mudah dibaca|-: karena|subject: hurufnya|predicate: besar."
+    "id": "topic:Buku ini|predicate: mudah dibaca|complement: karena|subject: hurufnya|predicate: besar."
   },
   "44:1:3": {
     "jp": "topic:この道は|predicate:滑りやすいです|reason:から、|action:気をつけてください。",
@@ -2809,7 +2809,7 @@
   },
   "44:2:1": {
     "jp": "object:音を|-:小さく|action:してください。",
-    "id": "action:Tolong|object: kecilkan|-: volumenya."
+    "id": "action:Tolong|object: kecilkan|complement: volumenya."
   },
   "44:2:2": {
     "jp": "object:髪を|predicate:短く|action:しました。",
@@ -2817,10 +2817,10 @@
   },
   "44:2:3": {
     "jp": "object:教室を|predicate:静かに|action:してください。",
-    "id": "action:Tolong|predicate: buat|object: ruang kelas|-: tenang."
+    "id": "action:Tolong|predicate: buat|object: ruang kelas|complement: tenang."
   },
   "44:2:4": {
-    "jp": "object:温度を|complement:低く|action:します。",
+    "jp": "object:温度を|-:低く|action:します。",
     "id": "complement:Saya|action: menurunkan|object: suhu."
   },
   "44:2:5": {
@@ -2841,7 +2841,7 @@
   },
   "44:3:2": {
     "jp": "topic:昼ご飯は|object:カレーに|action:しました。",
-    "id": "topic:Saya|action: memilih|object: kari|-: untuk makan siang."
+    "id": "topic:Saya|action: memilih|object: kari|complement: untuk makan siang."
   },
   "44:3:3": {
     "jp": "topic:ホテルの部屋は|object:禁煙室に|action:します。",
@@ -2853,11 +2853,11 @@
   },
   "44:3:5": {
     "jp": "topic:ホテルは|-:駅の近くに|action:します。",
-    "id": "topic:Saya|action: memilih|-: hotel|-: yang dekat stasiun."
+    "id": "topic:Saya|action: memilih|complement: hotel|complement: yang dekat stasiun."
   },
   "44:3:6": {
     "jp": "topic:お飲み物は|object:水に|action:します。",
-    "id": "topic:Saya|action: pilih|object: air putih|-: untuk minum."
+    "id": "topic:Saya|action: pilih|object: air putih|complement: untuk minum."
   },
   "44:4:0": {
     "jp": "modifier:この写真みたいに|action:切ってください。",
@@ -2869,7 +2869,7 @@
   },
   "44:4:2": {
     "jp": "quantity:もう少し|predicate:短くして、|method:この写真のように|action:してください。",
-    "id": "action:Tolong|predicate: pendekkan|quantity: sedikit lagi|-: dan|-: buat|method: seperti foto ini."
+    "id": "action:Tolong|predicate: pendekkan|quantity: sedikit lagi|complement: dan|complement: buat|method: seperti foto ini."
   },
   "44:4:3": {
     "jp": "modifier:見本みたいに|action:書いてください。",
@@ -2885,35 +2885,35 @@
   },
   "44:4:6": {
     "jp": "modifier:先生みたいに|object:日本語を|action:話したいです。",
-    "id": "-:Saya|action: ingin berbicara|object: bahasa Jepang|modifier: seperti guru."
+    "id": "complement:Saya|action: ingin berbicara|object: bahasa Jepang|modifier: seperti guru."
   },
   "45:0:0": {
     "jp": "-:カードを|action:無くした|-:場合は、|time:すぐ|destination:会社に|action:連絡してください。",
-    "id": "-:Jika|-: kartu|action: hilang,|time: segera|action: hubungi|destination: perusahaan."
+    "id": "complement:Jika|complement: kartu|action: hilang,|time: segera|action: hubungi|destination: perusahaan."
   },
   "45:0:1": {
     "jp": "topic:地震の場合は、|object:エレベーターを|action:使わないでください。",
-    "id": "-:Jika terjadi|topic: gempa,|action: jangan gunakan|object: lift."
+    "id": "complement:Jika terjadi|topic: gempa,|action: jangan gunakan|object: lift."
   },
   "45:0:2": {
     "jp": "subject:熱が|predicate:高い|-:場合は、|destination:病院へ|action:行ってください。",
-    "id": "-:Jika|subject: demamnya|predicate: tinggi,|action: pergilah|destination: ke rumah sakit."
+    "id": "complement:Jika|subject: demamnya|predicate: tinggi,|action: pergilah|destination: ke rumah sakit."
   },
   "45:0:3": {
     "jp": "predicate:病気な|-:場合は、|object:無理を|action:しないでください。",
-    "id": "-:Jika|predicate: sedang sakit,|action: jangan memaksakan|object: diri."
+    "id": "complement:Jika|predicate: sedang sakit,|action: jangan memaksakan|object: diri."
   },
   "45:0:4": {
     "jp": "-:雨の場合は、|object:試合を|action:中止します。",
-    "id": "-:Jika hujan,|object: pertandingan|action: akan dibatalkan."
+    "id": "complement:Jika hujan,|object: pertandingan|action: akan dibatalkan."
   },
   "45:0:5": {
     "jp": "object:パスポートを|action:持っていない|-:場合は、|action:入れません。",
-    "id": "-:Jika|action: tidak membawa|object: paspor,|-: Anda|action: tidak bisa masuk."
+    "id": "complement:Jika|action: tidak membawa|object: paspor,|complement: Anda|action: tidak bisa masuk."
   },
   "45:0:6": {
     "jp": "relation:予約に|action:間に合わなかった|-:場合は、|destination:受付に|action:連絡してください。",
-    "id": "-:Jika|action: tidak bisa datang tepat waktu|relation: sesuai reservasi,|action: hubungi|destination: resepsionis."
+    "id": "complement:Jika|action: tidak bisa datang tepat waktu|relation: sesuai reservasi,|action: hubungi|destination: resepsionis."
   },
   "45:1:0": {
     "jp": "reason:たくさん勉強したのに、|subject:試験に|action:落ちました。",
@@ -2945,7 +2945,7 @@
   },
   "45:2:0": {
     "jp": "-:パスポートを|action:無くしたんですが、|question:どうしたらいいですか。",
-    "id": "-:Paspor saya|action: hilang.|question: Apa yang sebaiknya saya lakukan?"
+    "id": "complement:Paspor saya|action: hilang.|question: Apa yang sebaiknya saya lakukan?"
   },
   "45:2:1": {
     "jp": "topic:熱が|action:下がらないんですが、|question:どうしたらいいですか。",
@@ -2965,38 +2965,38 @@
   },
   "45:2:5": {
     "jp": "topic:この言葉の意味が|action:分からないんですが、|question:どうしたらいいですか。",
-    "id": "topic:Saya|action: tidak memahami|-: arti kata ini.|question: Apa yang sebaiknya saya lakukan?"
+    "id": "topic:Saya|action: tidak memahami|complement: arti kata ini.|question: Apa yang sebaiknya saya lakukan?"
   },
   "45:2:6": {
     "jp": "-:道に|action:迷ったんですが、|question:どうしたらいいですか。",
-    "id": "-:Saya|action: tersesat.|question: Apa yang sebaiknya saya lakukan?"
+    "id": "complement:Saya|action: tersesat.|question: Apa yang sebaiknya saya lakukan?"
   },
   "45:3:0": {
     "jp": "object:宿題を|quantity:全部|action:してしまいました。",
-    "id": "-:Saya|-: sudah|action: menyelesaikan|quantity: seluruh|object: PR."
+    "id": "complement:Saya|complement: sudah|action: menyelesaikan|quantity: seluruh|object: PR."
   },
   "45:3:1": {
     "jp": "-:大切な|object:写真を|action:消してしまいました。",
-    "id": "-:Saya|action: tidak sengaja menghapus|object: foto penting."
+    "id": "complement:Saya|action: tidak sengaja menghapus|object: foto penting."
   },
   "45:3:2": {
     "jp": "-:約束の|time:時間に|action:遅れてしまいました。",
-    "id": "-:Saya|action: terlambat|time: dari waktu yang sudah dijanjikan."
+    "id": "complement:Saya|action: terlambat|time: dari waktu yang sudah dijanjikan."
   },
   "45:3:3": {
     "jp": "location:電車に|object:傘を|action:忘れてしまいました。",
-    "id": "-:Saya|action: tidak sengaja meninggalkan|object: payung|location: di kereta."
+    "id": "complement:Saya|action: tidak sengaja meninggalkan|object: payung|location: di kereta."
   },
   "45:3:4": {
     "jp": "object:財布を|location:家に|action:忘れてしまいました。",
-    "id": "-:Saya|action: tidak sengaja meninggalkan|object: dompet|location: di rumah."
+    "id": "complement:Saya|action: tidak sengaja meninggalkan|object: dompet|location: di rumah."
   },
   "45:3:5": {
     "jp": "object:電気を消すのを|action:忘れてしまいました。",
-    "id": "-:Saya|action: lupa|object: mematikan lampu."
+    "id": "complement:Saya|action: lupa|object: mematikan lampu."
   },
   "45:3:6": {
-    "jp": "complement:約束を|action:忘れてしまって、|complement:すみません。",
+    "jp": "-:約束を|action:忘れてしまって、|complement:すみません。",
     "id": "complement:Maaf,|complement: saya|complement: sampai|action: lupa janji."
   },
   "46:0:0": {
@@ -3005,15 +3005,15 @@
   },
   "46:0:1": {
     "jp": "time:ちょうど|-:昼ご飯を|action:食べているところです。",
-    "id": "-:Saya|action: sedang makan siang|time: sekarang."
+    "id": "complement:Saya|action: sedang makan siang|time: sekarang."
   },
   "46:0:2": {
     "jp": "time:今、|location:駅に|action:着いたところです。",
-    "id": "-:Saya|time: baru saja|action: tiba|location: di stasiun."
+    "id": "complement:Saya|time: baru saja|action: tiba|location: di stasiun."
   },
   "46:0:3": {
     "jp": "time:今から|action:出かけるところです。",
-    "id": "-:Saya|time: baru akan|action: berangkat|-: sekarang."
+    "id": "complement:Saya|time: baru akan|action: berangkat|complement: sekarang."
   },
   "46:0:4": {
     "jp": "complement:すみません。|time:今、|method:電話で|action:話しているところです。",
@@ -3029,31 +3029,31 @@
   },
   "46:1:0": {
     "jp": "time:先月|destination:日本へ|action:来たばかりです。",
-    "id": "-:Saya|action: baru datang|destination: ke Jepang|time: bulan lalu."
+    "id": "complement:Saya|action: baru datang|destination: ke Jepang|time: bulan lalu."
   },
   "46:1:1": {
     "jp": "destination:この会社に|action:入ったばかりなので、|time:まだ|topic:仕事が|action:よく分かりません。",
-    "id": "-:Karena|action: baru masuk|destination: perusahaan ini,|topic: saya|time: masih|action: belum begitu memahami|-: pekerjaan."
+    "id": "complement:Karena|action: baru masuk|destination: perusahaan ini,|topic: saya|time: masih|action: belum begitu memahami|complement: pekerjaan."
   },
   "46:1:2": {
     "jp": "-:昼ご飯を|action:食べたばかりですから、|subject:おなかが|predicate:すいていません。",
-    "id": "-:Karena|-: baru saja|action: makan siang,|subject: saya|predicate: belum lapar."
+    "id": "complement:Karena|complement: baru saja|action: makan siang,|subject: saya|predicate: belum lapar."
   },
   "46:1:3": {
     "jp": "modifier:日本へ来たばかりの|object:学生に|-:道を|action:教えました。",
-    "id": "-:Saya|action: menunjukkan|object: jalan|-: kepada siswa|modifier: yang baru datang ke Jepang."
+    "id": "complement:Saya|action: menunjukkan|object: jalan|complement: kepada siswa|modifier: yang baru datang ke Jepang."
   },
   "46:1:4": {
     "jp": "action:結婚したばかりなのに、|time:もう|action:引っ越すそうです。",
-    "id": "-:Padahal|action: baru saja menikah,|-: katanya|-: mereka|time: sudah akan|action: pindah."
+    "id": "complement:Padahal|action: baru saja menikah,|complement: katanya|complement: mereka|time: sudah akan|action: pindah."
   },
   "46:1:5": {
     "jp": "-:昼ご飯を|action:食べたばかりなので、|time:まだ|subject:おなかが|predicate:いっぱいです。",
-    "id": "-:Karena|time: baru saja|action: makan siang,|subject: saya|-: masih|predicate: kenyang."
+    "id": "complement:Karena|time: baru saja|action: makan siang,|subject: saya|complement: masih|predicate: kenyang."
   },
   "46:1:6": {
     "jp": "modifier:買ったばかりの|object:自転車を|modifier:大切に|action:使っています。",
-    "id": "-:Saya|action: menggunakan|object: sepeda|modifier: yang baru saja dibeli|modifier: dengan hati-hati."
+    "id": "complement:Saya|action: menggunakan|object: sepeda|modifier: yang baru saja dibeli|modifier: dengan hati-hati."
   },
   "46:2:0": {
     "jp": "topic:田中さんは|time:もう|destination:家に|action:帰った|predicate:はずです。",
@@ -3069,11 +3069,11 @@
   },
   "46:2:3": {
     "jp": "-:彼は|subject:日本語が|predicate:上手なはずです。",
-    "id": "subject:Dia|predicate: seharusnya mahir|-: bahasa Jepang."
+    "id": "subject:Dia|predicate: seharusnya mahir|complement: bahasa Jepang."
   },
   "46:2:4": {
     "jp": "topic:会議は|time:まだ|action:始まらないはずです。",
-    "id": "topic:Rapat|-: seharusnya|time: belum|action: dimulai."
+    "id": "topic:Rapat|complement: seharusnya|time: belum|action: dimulai."
   },
   "46:2:5": {
     "jp": "topic:この店は|predicate:高くないはずです。",
@@ -3085,7 +3085,7 @@
   },
   "46:2:7": {
     "jp": "-:今日は|predicate:休みではないはずです。",
-    "id": "-:Hari ini|predicate: seharusnya bukan hari libur."
+    "id": "complement:Hari ini|predicate: seharusnya bukan hari libur."
   },
   "46:3:0": {
     "jp": "subject:真面目な彼が|-:うそを|action:言う|predicate:はずがありません。",
@@ -3113,19 +3113,19 @@
   },
   "46:3:6": {
     "jp": "topic:彼は|time:毎日|object:この道を|action:通っています|reason:から、|object:道を|action:知らない|predicate:はずがありません。",
-    "id": "topic:Dia|action: melewati|object: jalan ini|time: setiap hari,|reason: jadi|predicate: tidak mungkin|-: dia|action: tidak mengenal|object: jalan ini."
+    "id": "topic:Dia|action: melewati|object: jalan ini|time: setiap hari,|reason: jadi|predicate: tidak mungkin|complement: dia|action: tidak mengenal|object: jalan ini."
   },
   "46:4:0": {
     "jp": "action:毎日練習しているんですね。|predicate:上手なわけです。",
-    "id": "action:Kamu berlatih|-: setiap hari,|complement: ya.|predicate: Pantas saja|-: kamu|-: mahir."
+    "id": "action:Kamu berlatih|complement: setiap hari,|complement: ya.|predicate: Pantas saja|complement: kamu|complement: mahir."
   },
   "46:4:1": {
     "jp": "action:電車が止まっていたんですね。|predicate:遅れたわけですね。",
-    "id": "complement:Oh,|predicate: ternyata|-: keretanya|action: berhenti.|-: Pantas|-: kamu|-: terlambat."
+    "id": "complement:Oh,|predicate: ternyata|complement: keretanya|action: berhenti.|complement: Pantas|complement: kamu|complement: terlambat."
   },
   "46:4:2": {
     "jp": "predicate:高ければ|predicate:いい|-:わけではありません。",
-    "id": "predicate:Bukan berarti|-: semakin mahal|predicate: semakin bagus."
+    "id": "predicate:Bukan berarti|complement: semakin mahal|predicate: semakin bagus."
   },
   "46:4:3": {
     "jp": "subject:彼が|object:このことを|action:知らない|predicate:はずがありません。",
@@ -3133,7 +3133,7 @@
   },
   "46:4:4": {
     "jp": "action:毎朝走っているんですね。|predicate:元気なわけです。",
-    "id": "complement:Oh,|-: kamu|action: berlari|-: setiap pagi.|predicate: Pantas saja|-: kamu|-: bugar."
+    "id": "complement:Oh,|complement: kamu|action: berlari|complement: setiap pagi.|predicate: Pantas saja|complement: kamu|complement: bugar."
   },
   "46:4:5": {
     "jp": "destination:日本に|quantity:十年も|action:住んでいるから、|subject:日本語が|predicate:上手な|predicate:わけです。",
@@ -3145,35 +3145,35 @@
   },
   "47:0:0": {
     "jp": "time:明日は|subject:雪が|action:降るそうです。",
-    "id": "-:Katanya,|time: besok|action: akan turun|subject: salju."
+    "id": "complement:Katanya,|time: besok|action: akan turun|subject: salju."
   },
   "47:0:1": {
     "jp": "topic:田中さんは|time:来月|action:結婚するそうです。",
-    "id": "-:Katanya|topic: Tanaka|action: akan menikah|time: bulan depan."
+    "id": "complement:Katanya|topic: Tanaka|action: akan menikah|time: bulan depan."
   },
   "47:0:2": {
     "jp": "topic:あの店の料理は|predicate:おいしいそうです。",
-    "id": "-:Katanya|topic: masakan restoran itu|predicate: enak."
+    "id": "complement:Katanya|topic: masakan restoran itu|predicate: enak."
   },
   "47:0:3": {
     "jp": "topic:鈴木さんは|predicate:元気だそうです。",
-    "id": "-:Katanya|topic: Suzuki|predicate: sehat."
+    "id": "complement:Katanya|topic: Suzuki|predicate: sehat."
   },
   "47:0:4": {
     "jp": "topic:新しい先生は|predicate:日本人だそうです。",
-    "id": "-:Katanya|topic: guru baru itu|predicate: orang Jepang."
+    "id": "complement:Katanya|topic: guru baru itu|predicate: orang Jepang."
   },
   "47:0:5": {
     "jp": "time:昨日、|subject:事故が|action:あったそうです。",
-    "id": "-:Katanya,|time: kemarin|action: terjadi|subject: kecelakaan."
+    "id": "complement:Katanya,|time: kemarin|action: terjadi|subject: kecelakaan."
   },
   "47:0:6": {
     "jp": "topic:その映画は|-:あまり|predicate:おもしろくなかったそうです。",
-    "id": "-:Katanya|topic: film itu|predicate: tidak terlalu menarik."
+    "id": "complement:Katanya|topic: film itu|predicate: tidak terlalu menarik."
   },
   "47:0:7": {
     "jp": "topic:会議は|predicate:中止だったそうです。",
-    "id": "-:Katanya|topic: rapat itu|predicate: dibatalkan."
+    "id": "complement:Katanya|topic: rapat itu|predicate: dibatalkan."
   },
   "47:0:8": {
     "jp": "topic:この町は|modifier:あまり|predicate:便利ではない|predicate:そうです。",
@@ -3185,15 +3185,15 @@
   },
   "47:1:0": {
     "jp": "location:隣の部屋に|subject:だれか|action:いるようです。",
-    "id": "-:Sepertinya|action: ada|subject: seseorang|location: di kamar sebelah."
+    "id": "complement:Sepertinya|action: ada|subject: seseorang|location: di kamar sebelah."
   },
   "47:1:1": {
     "jp": "-:外は|predicate:静かなようです。",
-    "id": "-:Di luar|predicate: tampaknya tenang."
+    "id": "complement:Di luar|predicate: tampaknya tenang."
   },
   "47:1:2": {
     "jp": "topic:田中さんは|-:風邪を|action:引いたようです。",
-    "id": "-:Sepertinya|topic: Tanaka|action: terkena flu."
+    "id": "complement:Sepertinya|topic: Tanaka|action: terkena flu."
   },
   "47:1:3": {
     "jp": "topic:この道は|predicate:安全ではないようです。",
@@ -3201,11 +3201,11 @@
   },
   "47:1:4": {
     "jp": "subject:電気が|action:消えています|reason:から、|topic:店は|predicate:休みのようです。",
-    "id": "subject:Lampunya|action: mati,|reason: jadi|-: sepertinya|topic: toko|predicate: sedang tutup."
+    "id": "subject:Lampunya|action: mati,|reason: jadi|complement: sepertinya|topic: toko|predicate: sedang tutup."
   },
   "47:1:5": {
     "jp": "subject:誰も|-:返事を|action:しません。|subject:みんな|action:出かけたようです。",
-    "id": "subject:Tidak ada yang|action: menjawab.|-: Sepertinya|subject: semua orang|action: sedang keluar."
+    "id": "subject:Tidak ada yang|action: menjawab.|complement: Sepertinya|subject: semua orang|action: sedang keluar."
   },
   "47:1:6": {
     "jp": "topic:この石は|predicate:宝石のようです。",
@@ -3217,39 +3217,39 @@
   },
   "47:2:0": {
     "jp": "location:隣の部屋から|-:大きな音が|action:します。",
-    "id": "action:Terdengar|-: suara keras|location: dari kamar sebelah."
+    "id": "action:Terdengar|complement: suara keras|location: dari kamar sebelah."
   },
   "47:2:1": {
     "jp": "topic:この花は|-:いい匂いが|action:します。",
-    "id": "topic:Bunga ini|action: beraroma|-: harum."
+    "id": "topic:Bunga ini|action: beraroma|complement: harum."
   },
   "47:2:2": {
     "jp": "topic:この薬は|-:苦い味が|action:します。",
-    "id": "topic:Obat ini|action: terasa|-: pahit."
+    "id": "topic:Obat ini|action: terasa|complement: pahit."
   },
   "47:2:3": {
     "jp": "-:だれかの声が|action:します。",
-    "id": "action:Terdengar|-: suara seseorang."
+    "id": "action:Terdengar|complement: suara seseorang."
   },
   "47:2:4": {
     "jp": "location:この部屋に|-:変な匂いが|action:します。",
-    "id": "action:Ada|-: bau aneh|location: di ruangan ini."
+    "id": "action:Ada|complement: bau aneh|location: di ruangan ini."
   },
   "47:2:5": {
     "jp": "topic:この計画は|-:危険な感じが|action:します。",
-    "id": "topic:Rencana ini|action: terasa|-: berbahaya."
+    "id": "topic:Rencana ini|action: terasa|complement: berbahaya."
   },
   "47:2:6": {
     "jp": "location:海の近くで|-:潮のにおいが|action:します。",
-    "id": "action:Tercium|-: bau air laut|location: di dekat pantai."
+    "id": "action:Tercium|complement: bau air laut|location: di dekat pantai."
   },
   "47:3:0": {
     "jp": "topic:田中さんは|time:来月|action:結婚するらしいです。",
-    "id": "-:Katanya|topic: Tanaka|action: akan menikah|time: bulan depan."
+    "id": "complement:Katanya|topic: Tanaka|action: akan menikah|time: bulan depan."
   },
   "47:3:1": {
     "jp": "topic:あの店は|-:料理が|predicate:おいしいらしいです。",
-    "id": "-:Katanya|topic: masakan toko itu|predicate: enak."
+    "id": "complement:Katanya|topic: masakan toko itu|predicate: enak."
   },
   "47:3:2": {
     "jp": "topic:彼は|modifier:子どもらしい|object:考え方を|action:します。",
@@ -3257,19 +3257,19 @@
   },
   "47:3:3": {
     "jp": "topic:田中さんは|predicate:元気らしいです。",
-    "id": "-:Katanya|topic: Tanaka|predicate: sehat."
+    "id": "complement:Katanya|topic: Tanaka|predicate: sehat."
   },
   "47:3:4": {
     "jp": "time:明日は|predicate:雨らしいです。",
-    "id": "-:Katanya|time: besok|predicate: akan hujan."
+    "id": "complement:Katanya|time: besok|predicate: akan hujan."
   },
   "47:3:5": {
     "jp": "topic:あの店は|time:今日|predicate:休みらしいです。",
-    "id": "-:Katanya|topic: toko itu|predicate: tutup|time: hari ini."
+    "id": "complement:Katanya|topic: toko itu|predicate: tutup|time: hari ini."
   },
   "47:3:6": {
     "jp": "topic:田中さんは|time:まだ|predicate:学生らしいです。",
-    "id": "-:Sepertinya|topic: Tanaka|time: masih|predicate: seorang pelajar."
+    "id": "complement:Sepertinya|topic: Tanaka|time: masih|predicate: seorang pelajar."
   },
   "47:4:0": {
     "jp": "topic:この雲は|predicate:羊みたいです。",
@@ -3277,7 +3277,7 @@
   },
   "47:4:1": {
     "jp": "-:雨が|action:降っているみたいです。",
-    "id": "-:Sepertinya|action: sedang hujan."
+    "id": "complement:Sepertinya|action: sedang hujan."
   },
   "47:4:2": {
     "jp": "topic:あの人は|predicate:先生みたいです。",
@@ -3465,7 +3465,7 @@
   },
   "49:2:4": {
     "jp": "topic:先生は|object:こちらの資料を|action:お使いになりますか。",
-    "id": "-:Apakah|topic: guru|action: akan menggunakan|object: dokumen ini?"
+    "id": "complement:Apakah|topic: guru|action: akan menggunakan|object: dokumen ini?"
   },
   "49:2:5": {
     "jp": "topic:お客様は|question:何時ごろ|action:お帰りになりますか。",
@@ -3497,7 +3497,7 @@
   },
   "49:3:5": {
     "jp": "topic:先生は|object:新しい学生を|action:ご存じですか。",
-    "id": "-:Apakah|topic: guru|action: mengenal|object: siswa baru itu?"
+    "id": "complement:Apakah|topic: guru|action: mengenal|object: siswa baru itu?"
   },
   "49:3:6": {
     "jp": "topic:社長は|time:もう|action:お休みになりました。",
@@ -3520,8 +3520,8 @@
     "id": "complement:Silakan|action: kembali|destination: ke tempat duduk Anda."
   },
   "49:4:4": {
-    "jp": "complement:お荷物は|location:こちらに|action:お置きください。",
-    "id": "complement:Silakan|action: letakkan|-: barang bawaan Anda|location: di sini."
+    "jp": "-:お荷物は|location:こちらに|action:お置きください。",
+    "id": "complement:Silakan|action: letakkan|complement: barang bawaan Anda|location: di sini."
   },
   "49:4:5": {
     "jp": "object:お手元の資料を|action:ご確認ください。",
@@ -3532,55 +3532,55 @@
     "id": "action:Silakan isi|object: informasi yang diperlukan|destination: pada formulir pendaftaran ini."
   },
   "50:0:0": {
-    "jp": "complement:わたしが|object:資料を|action:お持ちします。",
+    "jp": "-:わたしが|object:資料を|action:お持ちします。",
     "id": "complement:Biar saya|action: yang membawakan|object: dokumennya."
   },
   "50:0:1": {
     "jp": "time:あとで|location:こちらから|action:ご連絡します。",
-    "id": "time:Nanti|-: kami|action: akan menghubungi|-: Anda|location: dari sini."
+    "id": "time:Nanti|complement: kami|action: akan menghubungi|complement: Anda|location: dari sini."
   },
   "50:0:2": {
-    "jp": "complement:わたしが|destination:会場まで|action:ご案内します。",
-    "id": "complement:Saya|action: akan mengantar|-: Anda|destination: sampai tempat acara."
+    "jp": "-:わたしが|destination:会場まで|action:ご案内します。",
+    "id": "complement:Saya|action: akan mengantar|complement: Anda|destination: sampai tempat acara."
   },
   "50:0:3": {
-    "jp": "complement:わたしが|destination:社長に|action:説明いたします。",
-    "id": "complement:Saya|action: akan menjelaskan|-: hal itu|destination: kepada direktur."
+    "jp": "-:わたしが|destination:社長に|action:説明いたします。",
+    "id": "complement:Saya|action: akan menjelaskan|complement: hal itu|destination: kepada direktur."
   },
   "50:0:4": {
     "jp": "object:この書類を|action:確認いたします。",
     "id": "complement:Saya|action: akan memeriksa|object: dokumen ini."
   },
   "50:0:5": {
-    "jp": "complement:わたくしが|action:担当します。",
-    "id": "complement:Saya|action: yang akan bertanggung jawab|-: menanganinya."
+    "jp": "-:わたくしが|action:担当します。",
+    "id": "complement:Saya|action: yang akan bertanggung jawab|complement: menanganinya."
   },
   "50:0:6": {
-    "jp": "predicate:ご不明な点が|action:あれば、|complement:わたくしから|complement:ご説明します。",
-    "id": "-:Apabila|predicate: ada|-: hal yang belum jelas,|complement: saya|action: akan menjelaskannya."
+    "jp": "predicate:ご不明な点が|action:あれば、|-:わたくしから|-:ご説明します。",
+    "id": "complement:Apabila|predicate: ada|complement: hal yang belum jelas,|complement: saya|action: akan menjelaskannya."
   },
   "50:1:0": {
-    "jp": "complement:わたしが|object:お荷物を|action:お持ちします。",
+    "jp": "-:わたしが|object:お荷物を|action:お持ちします。",
     "id": "complement:Biar saya|action: yang membawakan|object: barang bawaan Anda."
   },
   "50:1:1": {
     "jp": "time:あとで|-:担当者から|action:ご連絡します。",
-    "id": "time:Nanti|-: petugas penanggung jawab|action: akan menghubungi|-: Anda."
+    "id": "time:Nanti|complement: petugas penanggung jawab|action: akan menghubungi|complement: Anda."
   },
   "50:1:2": {
-    "jp": "complement:わたしが|destination:受付まで|action:ご案内します。",
-    "id": "complement:Saya|action: akan mengantar|-: Anda|destination: sampai resepsionis."
+    "jp": "-:わたしが|destination:受付まで|action:ご案内します。",
+    "id": "complement:Saya|action: akan mengantar|complement: Anda|destination: sampai resepsionis."
   },
   "50:1:3": {
     "jp": "object:この資料を|action:お調べします。",
-    "id": "complement:Saya|action: akan memeriksa|object: dokumen ini|-: untuk Anda."
+    "id": "complement:Saya|action: akan memeriksa|object: dokumen ini|complement: untuk Anda."
   },
   "50:1:4": {
-    "jp": "complement:すぐに|destination:担当者に|action:お伝えします。",
+    "jp": "-:すぐに|destination:担当者に|action:お伝えします。",
     "id": "complement:Saya|action: akan segera menyampaikannya|destination: kepada petugas penanggung jawab."
   },
   "50:1:5": {
-    "jp": "complement:わたしから|action:ご説明いたします。",
+    "jp": "-:わたしから|action:ご説明いたします。",
     "id": "complement:Izinkan saya|action: menjelaskannya."
   },
   "50:1:6": {
@@ -3600,24 +3600,24 @@
     "id": "complement:Saya|action: akan melihat|object: dokumen ini."
   },
   "50:2:3": {
-    "jp": "complement:詳しいことは|destination:担当者に|action:伺います。",
-    "id": "complement:Saya|action: akan menanyakan|-: detailnya|destination: kepada petugas penanggung jawab."
+    "jp": "-:詳しいことは|destination:担当者に|action:伺います。",
+    "id": "complement:Saya|action: akan menanyakan|complement: detailnya|destination: kepada petugas penanggung jawab."
   },
   "50:2:4": {
-    "jp": "time:先日、|complement:先生に|action:お目にかかりました。",
-    "id": "time:Beberapa hari lalu|complement: saya|action: bertemu|-: guru."
+    "jp": "time:先日、|-:先生に|action:お目にかかりました。",
+    "id": "time:Beberapa hari lalu|complement: saya|action: bertemu|complement: guru."
   },
   "50:2:5": {
-    "jp": "topic:この件は|complement:わたしが|action:対応いたします。",
+    "jp": "topic:この件は|-:わたしが|action:対応いたします。",
     "id": "topic:Urusan ini|complement: akan saya|action: tangani."
   },
   "50:2:6": {
-    "jp": "complement:わたくしは|destination:日本から|action:参りました。",
+    "jp": "-:わたくしは|destination:日本から|action:参りました。",
     "id": "complement:Saya|action: datang|destination: dari Jepang."
   },
   "50:2:7": {
-    "jp": "complement:そのことは|complement:よく|action:存じております。",
-    "id": "complement:Saya|action: mengetahui|-: hal itu|-: dengan baik."
+    "jp": "-:そのことは|-:よく|action:存じております。",
+    "id": "complement:Saya|action: mengetahui|complement: hal itu|complement: dengan baik."
   },
   "50:2:8": {
     "jp": "relation:では、|object:お茶を|action:いただきます。",
@@ -3633,15 +3633,15 @@
   },
   "50:3:2": {
     "jp": "topic:わたくしは|predicate:受付の田中でございます。",
-    "id": "topic:Saya|predicate: Tanaka|-: dari|-: bagian resepsionis."
+    "id": "topic:Saya|predicate: Tanaka|complement: dari|complement: bagian resepsionis."
   },
   "50:3:3": {
     "jp": "topic:こちらが|predicate:本日の会場でございます。",
-    "id": "topic:Inilah|predicate: tempat acara|-: hari ini."
+    "id": "topic:Inilah|predicate: tempat acara|complement: hari ini."
   },
   "50:3:4": {
     "jp": "topic:お名前は|-:こちらで|predicate:よろしいでしょうか。",
-    "id": "-:Apakah|topic: nama Anda|predicate: yang ini|-: sudah benar?"
+    "id": "complement:Apakah|topic: nama Anda|predicate: yang ini|complement: sudah benar?"
   },
   "50:3:5": {
     "jp": "topic:お支払いは|method:現金で|question:よろしいでしょうか。",
@@ -3653,19 +3653,19 @@
   },
   "50:4:0": {
     "jp": "time:後ほど|-:担当者から|action:ご連絡いたします。",
-    "id": "time:Nanti|-: petugas penanggung jawab|action: akan menghubungi|-: Anda."
+    "id": "time:Nanti|complement: petugas penanggung jawab|action: akan menghubungi|complement: Anda."
   },
   "50:4:1": {
-    "jp": "complement:わたくしから|modifier:詳しく|action:ご説明いたします。",
+    "jp": "-:わたくしから|modifier:詳しく|action:ご説明いたします。",
     "id": "complement:Izinkan saya|action: menjelaskannya|modifier: secara terperinci."
   },
   "50:4:2": {
-    "jp": "complement:お荷物は|complement:わたしが|action:お送りいたします。",
-    "id": "complement:Saya|action: yang akan mengirim|-: barang bawaan Anda."
+    "jp": "-:お荷物は|-:わたしが|action:お送りいたします。",
+    "id": "complement:Saya|action: yang akan mengirim|complement: barang bawaan Anda."
   },
   "50:4:3": {
     "jp": "destination:会場まで|action:ご案内いたします。",
-    "id": "complement:Saya|action: akan mengantar|-: Anda|destination: sampai tempat acara."
+    "id": "complement:Saya|action: akan mengantar|complement: Anda|destination: sampai tempat acara."
   },
   "50:4:4": {
     "jp": "object:お荷物を|action:お預かりいたします。",
@@ -3673,10 +3673,10 @@
   },
   "50:4:5": {
     "jp": "location:こちらから|action:お電話いたします。",
-    "id": "-:Kami|action: akan menelepon|-: Anda|location: dari sini."
+    "id": "complement:Kami|action: akan menelepon|complement: Anda|location: dari sini."
   },
   "50:4:6": {
     "jp": "time:後ほど|object:書類を|action:お送りいたします。",
-    "id": "time:Nanti|-: kami|action: akan mengirimkan|object: dokumen tersebut."
+    "id": "time:Nanti|complement: kami|action: akan mengirimkan|object: dokumen tersebut."
   }
 }
