@@ -2673,7 +2673,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[w:Ketika akan keluar rumah], [c:saya] [a:memeriksa] [o:kunci]."
     ],
     [
-      "[w:この機械を使わないときは]、[o:電源を][a:切ってください]。",
+      "[o:この機械を][w:使わないときは]、[o:電源を][a:切ってください]。",
       "[w:Ketika mesin ini tidak digunakan], [a:tolong matikan] [o:dayanya]."
     ],
     [
