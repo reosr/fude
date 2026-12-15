@@ -1,4 +1,124 @@
 {
+  "1:0:0": {
+    "jp": "topic:私は|predicate:学生です。",
+    "id": "topic:Saya|predicate: adalah pelajar."
+  },
+  "1:0:1": {
+    "jp": "topic:ミラーさんは|predicate:会社員です。",
+    "id": "topic:Miller|predicate: adalah karyawan perusahaan."
+  },
+  "1:0:2": {
+    "jp": "topic:サントスさんは|predicate:ブラジル人です。",
+    "id": "topic:Santos|predicate: adalah orang Brasil."
+  },
+  "1:0:3": {
+    "jp": "topic:田中さんは|predicate:医者です。",
+    "id": "topic:Tanaka|predicate: adalah dokter."
+  },
+  "1:1:0": {
+    "jp": "topic:私は|predicate:先生じゃありません。",
+    "id": "topic:Saya|predicate: bukan guru."
+  },
+  "1:1:1": {
+    "jp": "topic:ミラーさんは|predicate:医者ではありません。",
+    "id": "topic:Miller|predicate: bukan dokter."
+  },
+  "1:1:2": {
+    "jp": "topic:サントスさんは|predicate:医者じゃありません。",
+    "id": "topic:Santos|predicate: bukan dokter."
+  },
+  "1:1:3": {
+    "jp": "topic:私は|predicate:会社員じゃありません。",
+    "id": "topic:Saya|predicate: bukan karyawan perusahaan."
+  },
+  "1:2:0": {
+    "jp": "topic:ミラーさんは|predicate:会社員|question:ですか。",
+    "id": "question:Apakah|topic: Miller|predicate: karyawan perusahaan?"
+  },
+  "1:2:1": {
+    "jp": "complement:はい、|predicate:そうです。",
+    "id": "complement:Ya,|predicate: benar."
+  },
+  "1:2:2": {
+    "jp": "complement:いいえ、|predicate:会社員じゃありません。",
+    "id": "complement:Tidak,|topic: Miller|predicate: bukan karyawan perusahaan."
+  },
+  "1:2:3": {
+    "jp": "topic:山田さんは|predicate:学生|question:ですか。",
+    "id": "question:Apakah|topic: Yamada|predicate: pelajar?"
+  },
+  "1:4:0": {
+    "jp": "topic:サントスさんは|predicate:会社員です。|topic:ミラーさんも|predicate:会社員です。",
+    "id": "topic:Santos|predicate: adalah karyawan perusahaan.|topic: Miller|predicate: juga karyawan perusahaan."
+  },
+  "1:4:1": {
+    "jp": "topic:私も|predicate:インドネシア人です。",
+    "id": "topic:Saya juga|predicate: orang Indonesia."
+  },
+  "1:4:2": {
+    "jp": "topic:山田さんは|predicate:先生です。|topic:木村さんも|predicate:先生です。",
+    "id": "topic:Yamada|predicate: adalah guru.|topic: Kimura|predicate: juga guru."
+  },
+  "1:4:3": {
+    "jp": "topic:木村さんも|predicate:日本人です。",
+    "id": "topic:Kimura juga|predicate: orang Jepang."
+  },
+  "1:5:0": {
+    "jp": "topic:妹は|predicate:十歳です。",
+    "id": "topic:Adik perempuan saya|predicate: berumur sepuluh tahun."
+  },
+  "1:5:1": {
+    "jp": "topic:お兄さんは|question:何歳ですか。",
+    "id": "question:Berapa umur|topic: kakak laki-laki Anda?"
+  },
+  "1:5:2": {
+    "jp": "predicate:二十歳です。",
+    "id": "predicate:Berumur dua puluh tahun."
+  },
+  "1:5:3": {
+    "jp": "topic:田中さんは|predicate:二十五歳です。",
+    "id": "topic:Tanaka|predicate: berumur 25 tahun."
+  },
+  "7:5:1": {
+    "jp": "complement:はい、|time:もう|action:食べました。",
+    "id": "complement:Ya,|topic: saya|time: sudah|action: makan."
+  },
+  "7:5:2": {
+    "jp": "complement:いいえ、|predicate:まだです。",
+    "id": "complement:Tidak,|predicate: belum."
+  },
+  "8:7:0": {
+    "jp": "topic:ミラーさんは|predicate:ハンサムです。|relation:そして、|predicate:親切です。",
+    "id": "topic:Miller|predicate: tampan.|relation: Selain itu,|topic: dia|predicate: baik hati."
+  },
+  "8:7:1": {
+    "jp": "topic:奈良は|predicate:古い町です。|relation:そして、|predicate:静かな町です。",
+    "id": "topic:Nara|predicate: adalah kota tua.|relation: Selain itu,|topic: kota ini|predicate: tenang."
+  },
+  "8:7:2": {
+    "jp": "topic:この料理は|predicate:安いです。|relation:そして、|predicate:おいしいです。",
+    "id": "topic:Masakan ini|predicate: murah.|relation: Selain itu,|predicate: rasanya enak."
+  },
+  "8:7:3": {
+    "jp": "topic:今日は|predicate:暑いです。|relation:そして、|subject:天気が|predicate:いいです。",
+    "id": "time:Hari ini|predicate: panas.|relation: Selain itu,|topic: cuacanya|predicate: bagus."
+  },
+  "10:5:0": {
+    "jp": "location:部屋に|subject:机やベッドなどが|predicate:あります。",
+    "id": "location:Di kamar|predicate: ada|object: meja, tempat tidur, dan sebagainya."
+  },
+  "10:5:1": {
+    "jp": "location:公園に|subject:木や花などが|predicate:あります。",
+    "id": "location:Di taman|predicate: ada|object: pohon, bunga, dan sebagainya."
+  },
+  "10:5:2": {
+    "jp": "location:教室には|subject:机や椅子などが|predicate:あります。",
+    "id": "location:Di kelas|predicate: ada|object: meja, kursi, dan sebagainya."
+  },
+  "10:5:3": {
+    "jp": "location:スーパーには|subject:野菜や果物などが|predicate:あります。",
+    "id": "location:Di supermarket|predicate: ada|object: sayuran, buah-buahan, dan sebagainya."
+  },
   "11:0:0": {
     "jp": "subject:りんごが|quantity:三つ|predicate:あります。",
     "id": "predicate:Ada|quantity: tiga buah apel."
