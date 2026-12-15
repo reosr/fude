@@ -7442,5 +7442,16 @@
   "寝なさい": "ねなさい",
   "寝なかったら": "ねなかったら",
   "寝なくなる": "ねなくなる",
-  "寝ちゃう": "ねちゃう"
+  "寝ちゃう": "ねちゃう",
+  "来なくてもいいです": "konakute mo ii desu",
+  "寝なくてもいいです": "nenakute mo ii desu",
+  "来ないと": "konai to",
+  "寝ないと": "nenai to",
+  "来たい": "kitai",
+  "寝たい": "netai",
+  "来たら": "kitara",
+  "寝たら": "netara",
+  "来ろ": "koi",
+  "来なければならない": "konakereba naranai",
+  "寝なければならない": "nenakereba naranai"
 }
