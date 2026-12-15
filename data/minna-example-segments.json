@@ -664,8 +664,8 @@
     "id": "complement:Saya|subject: punya janji|predicate: untuk menonton|object: film|relation: bersama teman."
   },
   "23:0:5": {
-    "jp": "object:この機械を|-:使わないときは、|action:電源を切ってください。",
-    "id": "complement:Ketika mesin ini tidak digunakan,|action: tolong matikan|object: dayanya."
+    "jp": "time:この機械を使わないときは、|object:電源を|action:切ってください。",
+    "id": "time:Ketika mesin ini tidak digunakan,|action: tolong matikan|object: dayanya."
   },
   "23:3:0": {
     "jp": "reason:このボタンを押すと、|subject:ドアが|action:開きます。",
@@ -708,16 +708,16 @@
     "id": "complement:Kalau tenang,|complement: saya|action: ingin tinggal|location: di sini."
   },
   "25:1:3": {
-    "jp": "-:便利じゃなかったら、|action:使いません。",
-    "id": "complement:Kalau tidak praktis,|complement: saya|action: tidak akan menggunakannya."
+    "jp": "reason:便利じゃなかったら、|action:使いません。",
+    "id": "reason:Kalau tidak praktis,|complement: saya|action: tidak akan menggunakannya."
   },
   "25:4:0": {
     "jp": "-:高くても、|action:買います。",
     "id": "complement:Meskipun mahal,|complement: saya|action: akan membelinya."
   },
   "25:4:1": {
-    "jp": "-:安くなくても、|-:必要なら|action:買います。",
-    "id": "complement:Walaupun tidak murah,|complement: kalau perlu|complement: saya|action: akan membelinya."
+    "jp": "reason:安くなくても、|reason:必要なら|action:買います。",
+    "id": "reason:Walaupun tidak murah,|reason: kalau perlu|complement: saya|action: akan membelinya."
   },
   "25:4:2": {
     "jp": "-:便利でも、|action:使いません。",
@@ -2936,8 +2936,8 @@
     "id": "complement:Padahal hari Minggu,|complement: saya|action: harus pergi|destination: ke kantor."
   },
   "45:1:5": {
-    "jp": "-:まだ時間が|-:あるのに、|question:もう|-:帰るんですか。",
-    "id": "complement:Padahal masih ada waktu,|question: apakah kamu sudah mau pulang?"
+    "jp": "reason:まだ時間があるのに、|question:もう帰るんですか。",
+    "id": "reason:Padahal masih ada waktu,|question: apakah kamu sudah mau pulang?"
   },
   "45:1:6": {
     "jp": "-:毎日|reason:練習しているのに、|-:なかなか|predicate:上手になりません。",
@@ -3136,8 +3136,8 @@
     "id": "complement:Oh,|complement: kamu|action: berlari|complement: setiap pagi.|predicate: Pantas saja|complement: kamu|complement: bugar."
   },
   "46:4:5": {
-    "jp": "-:日本に|-:十年も|-:住んでいるから、|subject:日本語が|predicate:上手な|predicate:わけです。",
-    "id": "complement:Karena sudah tinggal di Jepang selama sepuluh tahun,|predicate: pantas saja|subject: bahasa Jepangnya|predicate: mahir."
+    "jp": "reason:日本に十年も住んでいるから、|subject:日本語が|predicate:上手なわけです。",
+    "id": "reason:Karena sudah tinggal di Jepang selama sepuluh tahun,|complement: pantas saja|subject: bahasa Jepangnya|predicate: mahir."
   },
   "46:4:6": {
     "jp": "subject:高い物が|time:いつも|predicate:いい|predicate:わけではありません。",
