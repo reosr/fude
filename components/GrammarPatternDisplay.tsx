@@ -590,7 +590,7 @@ function segmentRomaji(rawText: string): string {
     .replace(/(.)(でしたか|ですか|ですが|でした|です)([。、．，.,?？]*)$/, "$1 $2$3")
     // ます／ません tetap menempel pada kata kerja (imasu, arimasu); hanya か, でした, じゃ／では yang dipisah
     .replace(/(ません)(でした)/g, "$1 $2")
-    .replace(/(?<=.)(じゃ|では)(?=あり|ない)/g, " $1 ")
+    .replace(/(^|(?<=.))(じゃ|では)(?=あり|ない)/g, "$1 $2 ")
     // な-adjektiva: 有名な → yuumei na, きれいな → kirei na (bukan さかな, どんな, おおきな)
     .replace(/([\u0002ァ-ヺー])な(?![ぁ-ゖ])/g, "$1 な")
     .replace(/(\u0002[ぁ-ゖ]{0,2}か)な$/, "$1 な")
