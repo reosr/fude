@@ -290,7 +290,9 @@ function getCompleteVisualExplanations(visual?: GrammarPatternVisual) {
 }
 
 function renderGlossedSegment(value: string): string {
-  return addRubyFromReadingIndex(addRubyFromParentheticalReadings(value));
+  return addRubyFromReadingIndex(
+    addRubyFromParentheticalReadings(formatGrammarNotation(value))
+  );
 }
 
 function escapeHtml(value: string): string {
@@ -385,8 +387,11 @@ function formulaAbbreviations(segments?: Array<GrammarColorSegment | string>): s
   if (has("V")) out.push("V = kata kerja (verba)");
   if (/\bKK[1-3]\b/.test(text)) out.push("KK1, KK2, KK3 = kelompok kata kerja I, II, dan III");
   if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
-  if (has("KS")) out.push("KS = kata sifat (adjektiva)");
-  if (/KS-/.test(text)) out.push("KS-い = kata sifat berakhiran い; KS-な = kata sifat yang memakai な sebelum kata benda");
+  const hasKsI = /KS-い/u.test(text);
+  const hasKsNa = /KS-な/u.test(text);
+  if (hasKsI) out.push("Kata sifat -い = kelompok kata sifat yang umumnya berakhiran い");
+  if (hasKsNa) out.push("Kata sifat -な = kelompok yang memakai な saat menerangkan kata benda");
+  if (has("KS") && !hasKsI && !hasKsNa) out.push("Kata sifat (adjektiva)");
   if (has("KT")) out.push("KT = kata tanya");
   return out;
 }
@@ -2255,10 +2260,12 @@ function RoleLegend({
 }
 
 function formatTransformationGroupLabel(label: string): string {
-  return label
-    .replace(/^Kelompok I\b/u, "Kelompok I (Godan)")
-    .replace(/^Kelompok II\b/u, "Kelompok II (Ichidan)")
-    .replace(/^Kelompok III\b/u, "Kelompok III (tidak beraturan)");
+  return formatGrammarNotation(
+    label
+      .replace(/^Kelompok I\b/u, "Kelompok I (Godan)")
+      .replace(/^Kelompok II\b/u, "Kelompok II (Ichidan)")
+      .replace(/^Kelompok III\b/u, "Kelompok III (tidak beraturan)")
+  );
 }
 
 function getTransformationGroupColor(label: string, index = 0): string {
@@ -2290,7 +2297,7 @@ function TransformationExampleLine({
 
   if (steps.length < 2) {
     return (
-      <div className="rounded-lg bg-black/[0.16] px-3 py-2.5 text-center">
+      <div className="mx-auto w-full max-w-xl rounded-lg bg-black/[0.16] px-3 py-2.5 text-center">
         <ColorSegments
           segments={[{ text: value, role: "action", visualColor: color }]}
           size="formula"
@@ -2303,7 +2310,7 @@ function TransformationExampleLine({
   }
 
   return (
-    <div className="flex flex-col items-stretch gap-1.5 rounded-lg bg-black/[0.16] px-3 py-3">
+    <div className="mx-auto flex w-full max-w-xl flex-col items-center gap-1.5 rounded-lg bg-black/[0.16] px-3 py-3">
       {steps.map((step, index) => (
         <div key={index} className="flex min-w-0 flex-col items-center gap-1.5">
           <div className="w-full rounded-lg bg-white/[0.025] px-2 py-2 text-center">
@@ -2345,8 +2352,8 @@ function TransformationTableRow({
 
   if (matrixByVerbGroup) {
     return (
-      <section className="space-y-3 rounded-xl border border-white/[0.08] bg-white/[0.018] p-3 md:p-4">
-        <h6 className="text-sm font-bold leading-6 text-[#E5E1D8]">{label}</h6>
+      <section className="mx-auto w-full max-w-2xl space-y-3 rounded-xl border border-white/[0.08] bg-white/[0.018] p-3 md:p-4">
+        <h6 className="text-center text-sm font-bold leading-6 text-[#E5E1D8]">{label}</h6>
         <div className="flex flex-col gap-3">
           {columns.slice(1).map((column, index) => {
             const color = getTransformationGroupColor(column, index);
@@ -2382,10 +2389,10 @@ function TransformationTableRow({
 
   return (
     <section
-      className="space-y-3 rounded-xl border p-3 md:p-4"
+      className="mx-auto w-full max-w-2xl space-y-3 rounded-xl border p-3 md:p-4"
       style={{ borderColor: color + "55", backgroundColor: color + "0A" }}
     >
-      <h6 className="text-sm font-bold leading-6 md:text-base" style={{ color }}>
+      <h6 className="text-center text-sm font-bold leading-6 md:text-base" style={{ color }}>
         {formatTransformationGroupLabel(label)}
       </h6>
 
@@ -2438,7 +2445,7 @@ function TeFormTransformationTable({
   ];
 
   return (
-    <div className="space-y-3 p-3 md:p-4">
+    <div className="mx-auto w-full max-w-3xl space-y-3 p-3 md:p-4">
       {table.description && (
         <p className="rounded-lg border border-white/[0.07] bg-black/[0.12] px-3 py-3 text-xs leading-6 text-[#C7CED8] md:text-sm">
           <GrammarInlineText value={table.description} className="text-xs leading-6 text-[#D5D9E0] md:text-sm" />
@@ -2448,11 +2455,11 @@ function TeFormTransformationTable({
       {groups.filter((group) => group.rows.length > 0).map((group) => (
         <section
           key={group.id}
-          className="space-y-3 rounded-xl border p-3 md:p-4"
+          className="mx-auto w-full max-w-2xl space-y-3 rounded-xl border p-3 md:p-4"
           style={{ borderColor: group.color + "70", backgroundColor: group.color + "0B" }}
         >
           <h6
-            className="text-sm font-bold leading-6 md:text-base"
+            className="text-center text-sm font-bold leading-6 md:text-base"
             style={{ color: group.color }}
           >
             {group.title}
@@ -2860,7 +2867,7 @@ export default function GrammarPatternDisplay({
                   ) : (
                     <section
                       key={table.title + "-" + tableIndex}
-                      className="mt-4 overflow-hidden rounded-xl border border-white/[0.10] bg-[#171C22]"
+                      className="mx-auto mt-4 w-full max-w-3xl overflow-hidden rounded-xl border border-white/[0.10] bg-[#171C22]"
                     >
                       <div className="border-b border-white/[0.08] px-3 py-3 md:px-4">
                         <h5 className="text-xs font-bold leading-5 text-[#D6AD4F] md:text-sm">
@@ -2874,7 +2881,7 @@ export default function GrammarPatternDisplay({
                         )}
                       </div>
                       {isTransformationFormulaTable(table) ? (
-                        <div className="space-y-3 p-3 md:p-4">
+                        <div className="mx-auto w-full max-w-2xl space-y-3 p-3 md:p-4">
                           {table.rows.map((row, rowIndex) => (
                             <TransformationTableRow
                               key={rowIndex}

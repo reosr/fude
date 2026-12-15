@@ -172,7 +172,7 @@ type Token = {
 
 const ATTACH_AUX_EXCLUDE = new Set(["です", "でし", "だ", "だっ", "な", "に"]);
 const ATTACH_PARTICLE = new Set(["て", "で", "ながら"]);
-const PUNCT: Record<string, string> = { "。": ".", "．": ".", "、": ",", "，": ",", "？": "?", "?": "?", "！": "!", "!": "!" };
+const PUNCT: Record<string, string> = { "。": ".", "．": ".", "、": ",", "，": ",", "？": "?", "?": "?", "！": "!", "!": "!", "→": "→" };
 
 function romajiOf(t: Token): string {
   if (t.romajiOverride) return t.romajiOverride;
@@ -183,7 +183,7 @@ function romajiOf(t: Token): string {
 }
 
 function toWords(tokens: Token[], offsets: number[]): [number, string][] {
-  const words: { at: number; romaji: string; last: Token }[] = [];
+  const words: { at: number; end: number; romaji: string; last: Token }[] = [];
   let pendingPrefix = false;
   tokens.forEach((t, i) => {
     const at = offsets[i];
@@ -191,12 +191,24 @@ function toWords(tokens: Token[], offsets: number[]): [number, string][] {
     const romaji = romajiOf(t);
     if (t.pos === "記号") {
       const mark = PUNCT[t.surface_form] ?? "";
-      if (mark && prev) prev.romaji += mark;
+      if (mark && prev && prev.end === at) {
+        prev.romaji += mark;
+        prev.end = at + t.surface_form.length;
+        prev.last = t;
+      } else if (mark) {
+        words.push({ at, end: at + t.surface_form.length, romaji: mark, last: t });
+      } else if (prev) {
+        // Simbol yang tidak ditranskripsikan tetap memutus sambungan morfologi.
+        prev.end = at + t.surface_form.length;
+        prev.last = t;
+      }
+      pendingPrefix = false;
       return;
     }
+    const adjacent = Boolean(prev && prev.end === at);
     let attach = false;
-    if (prev && pendingPrefix) attach = true; // sesudah awalan お／ご
-    else if (prev) {
+    if (prev && adjacent && pendingPrefix) attach = true; // sesudah awalan お／ご
+    else if (prev && adjacent) {
       const p = prev.last;
       const verbal = p.pos === "動詞" || p.pos === "形容詞" || p.pos === "助動詞";
       if (t.pos === "助動詞" && verbal && !ATTACH_AUX_EXCLUDE.has(t.surface_form)) attach = true;
@@ -209,8 +221,9 @@ function toWords(tokens: Token[], offsets: number[]): [number, string][] {
     if (attach && prev) {
       prev.romaji += romaji;
       prev.last = t;
+      prev.end = at + t.surface_form.length;
     } else {
-      words.push({ at, romaji, last: t });
+      words.push({ at, end: at + t.surface_form.length, romaji, last: t });
     }
     if (t.pos === "接頭詞") pendingPrefix = true;
   });

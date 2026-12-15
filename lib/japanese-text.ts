@@ -793,6 +793,18 @@ export function formatGrammarNotation(value: string): string {
     /(^|[^A-Za-z0-9])di-V-kan(?=$|[^A-Za-z0-9])/g,
     (_match, prefix: string) => prefix + "dikenai tindakan"
   );
+  // KS adalah singkatan "kata sifat". Tampilkan istilah lengkap agar rumus
+  // dapat dipahami tanpa harus menebak arti singkatannya.
+  formatted = formatted.replace(
+    /(^|[^A-Za-z0-9])KS-(い|な)/gu,
+    (_match, prefix: string, suffix: string) =>
+      prefix + (suffix === "い" ? "kata sifat -い" : "kata sifat -な")
+  );
+  formatted = formatted.replace(
+    /(^|[^A-Za-z0-9])KS(?=$|[^A-Za-z0-9])/gu,
+    (_match, prefix: string) => prefix + "kata sifat"
+  );
+
   formatted = formatted.replace(
     VERB_NOTATION_PATTERN,
     (match, prefix: string, number: string, suffix: string) => {
