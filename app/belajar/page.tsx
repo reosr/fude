@@ -19,6 +19,7 @@ import { getMinnaGrammarVisual } from "@/lib/grammar-visuals";
 import AudioButton from "@/components/AudioButton";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import SentencePractice from "@/components/SentencePractice";
+import WordArrangeExercise from "@/components/WordArrangeExercise";
 import KanaPractice from "@/components/KanaPractice"; 
 import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
@@ -1107,7 +1108,15 @@ const playAudio = () => {
                   <p className="mt-1">Susunan seperti [Topik] は + [Kata Benda] + の + ようだ dapat membentuk 田中さんは学生のようだ — Tanaka sepertinya seorang pelajar.</p>
                 </div>
               )}
-              {babData.grammar.map((g, i) => (
+              {babData.grammar.map((g, i) => {
+                const patternVisual = getMinnaGrammarVisual(babData.bab, i, g.examples, g.pattern, g.formula);
+                const exerciseStep = [...(patternVisual?.sentenceBuild?.steps ?? [])]
+                  .reverse()
+                  .find((step) => step.japanese.length >= 3);
+                const exerciseExample =
+                  exerciseStep ??
+                  patternVisual?.examples?.find((ex) => (ex.japanese?.length ?? 0) >= 3);
+                return (
                 <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-3 shadow-xl -mx-2 sm:mx-0 sm:p-4 md:p-5">
                   {g.n3Focus && (<div className="my-3 rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-3 text-sm leading-relaxed text-[#EAE6DD]"><span className="font-bold text-[#D6AD4F]">Fokus N3: </span><GrammarInlineText value={g.n3Focus} className="inline" /></div>)}
                   {g.table?.rows && (<div className="furigana-inline my-3 overflow-x-auto rounded-lg border border-[#44413D] bg-[#262523]"><p className="px-3 pt-3 text-xs font-bold text-[#B8860B]">{g.table.title || "POLA PEMBENTUKAN KALIMAT"}</p><table className="w-full text-left text-sm"><thead><tr>{g.table.headers?.map((h: string, hi: number) => (<th key={hi} className="border-b border-[#44413D] px-3 py-2 text-xs font-bold text-[#B8860B]">{h}</th>))}</tr></thead><tbody>{g.table.rows.map((row: string[], ri: number) => (<tr key={ri} className="border-b border-[#33312E] last:border-0">{row.map((cell: string, ci: number) => (<td key={ci} className={"px-3 py-2 font-mincho text-base leading-[2] " + (ci === 0 ? "font-bold text-[#D6AD4F]" : "text-[#EAE6DD]")}><span dangerouslySetInnerHTML={{ __html: formatGlossedJapaneseHtml(cell) }} /></td>))}</tr>))}</tbody></table>{g.table.note && (<p className="px-3 pb-3 pt-1 text-xs leading-5 text-[#A3A099]">{g.table.note}</p>)}</div>)}
@@ -1121,7 +1130,7 @@ const playAudio = () => {
                       translation: ex.id ?? ex.translation ?? "",
                     }))}
                     hideExamples={babData.bab === 14 && i === 0}
-                    visual={getMinnaGrammarVisual(babData.bab, i, g.examples, g.pattern, g.formula)}
+                    visual={patternVisual}
                     teachingSections={g.teachingSections}
                     glossary={(babData.vocab ?? []).map((v) => ({ word: v.kanji, reading: v.kana, meaning: v.meaning }))}
                     dialogue={g.dialogue}
@@ -1149,6 +1158,12 @@ const playAudio = () => {
                       )}
                     </div>
                   )}
+                  {exerciseExample && (
+                    <WordArrangeExercise
+                      segments={exerciseExample.japanese ?? []}
+                      translation={(exerciseExample.translation ?? []).map((segment) => segment.text).join("")}
+                    />
+                  )}
                   <SentencePractice
                     key={`${babData.level}-${babData.chapterNumber ?? babData.bab}-${i}`}
                     grammarIndex={i}
@@ -1159,7 +1174,8 @@ const playAudio = () => {
                     bab={babData.chapterNumber ?? babData.bab}
                   />
                 </div>
-              ))}
+                );
+              })}
             </div>
           )}
 
