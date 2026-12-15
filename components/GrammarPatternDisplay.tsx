@@ -2670,7 +2670,7 @@ export default function GrammarPatternDisplay({
             {dialogue.map((turn, index) => {
               const turnVisual = visual?.dialogue?.[index];
               const turnAnalysis = analyzeExample(turnVisual);
-              const turnScope = scope + "-short-dialogue-" + index;
+              const turnScope = "short-dialogue-" + (title ?? "pattern") + "-" + index;
               return (
                 <div key={index} className="flex w-full flex-col items-center gap-2 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 text-center md:px-4">
                   <span className="inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]">
