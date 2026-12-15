@@ -2114,7 +2114,7 @@ function TransformationExampleLine({
   }
 
   return (
-    <div className={`grid ${steps.length === 2 ? "grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]" : "grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)]"} items-center gap-x-2 rounded-lg bg-black/[0.16] px-2 py-4 sm:gap-x-4 sm:px-4 sm:py-5`}>
+    <div style={{ gridTemplateColumns: Array.from({ length: steps.length }, () => "minmax(0,1fr)").join(" auto ") }} className="grid items-center gap-x-2 rounded-lg bg-black/[0.16] px-2 py-4 sm:gap-x-4 sm:px-4 sm:py-5">
       {steps.map((step, index) => (
         <span className="contents" key={index}>
           {index > 0 && (
