@@ -4572,29 +4572,17 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "20:0": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Kalimat positif nonlampau", [
-        s("（KB1 は）", "topic"), s(" + "),
-        s("（keterangan waktu/tempat, jika ada）", "time"), s(" + "),
-        s("（KB2 を）", "object"), s(" + "),
-        s("KK bentuk kamus。", "action"),
+      formulaRow("KK · Positif nonlampau (bentuk kamus)", [
+        s("KB1 は", "topic"), s(" + "), s("行きます", "action"), s(" → 行く。", "predicate"),
       ]),
-      formulaRow("Kalimat negatif nonlampau", [
-        s("（KB1 は）", "topic"), s(" + "),
-        s("（keterangan, jika ada）", "time"), s(" + "),
-        s("（KB2 を）", "object"), s(" + "),
-        s("KK bentuk ない。", "action"),
+      formulaRow("KK · Negatif nonlampau (bentuk ない)", [
+        s("KB1 は", "topic"), s(" + "), s("行きません", "action"), s(" → 行かない。", "predicate"),
       ]),
-      formulaRow("Kalimat positif lampau", [
-        s("（KB1 は）", "topic"), s(" + "),
-        s("（keterangan waktu, jika ada）", "time"), s(" + "),
-        s("（KB2 を）", "object"), s(" + "),
-        s("KK bentuk た。", "action"),
+      formulaRow("KK · Positif lampau (bentuk た)", [
+        s("KB1 は", "topic"), s(" + "), s("行きました", "action"), s(" → 行った。", "predicate"),
       ]),
-      formulaRow("Kalimat negatif lampau", [
-        s("（KB1 は）", "topic"), s(" + "),
-        s("（keterangan waktu, jika ada）", "time"), s(" + "),
-        s("（KB2 を）", "object"), s(" + "),
-        s("KK bentuk なかった。", "action"),
+      formulaRow("KK · Negatif lampau (bentuk なかった)", [
+        s("KB1 は", "topic"), s(" + "), s("行きませんでした", "action"), s(" → 行かなかった。", "predicate"),
       ]),
     ],
     formulaTables: [MINNA_PLAIN_VERB_TABLE],
