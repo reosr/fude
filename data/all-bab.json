@@ -1476,11 +1476,11 @@
           },
           {
             "kanji": "<ruby>京都<rt>きょうと</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かでした。",
-            "id": "Kyoto dahulu/kemarin tenang. (な-adjektiva, lampau positif)"
+            "id": "Kyoto tenang. (な-adjektiva, lampau positif)"
           },
           {
             "kanji": "<ruby>京都<rt>きょうと</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かじゃありませんでした。",
-            "id": "Kyoto dahulu/kemarin tidak tenang. (な-adjektiva, lampau negatif)"
+            "id": "Kyoto tidak tenang. (な-adjektiva, lampau negatif)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みでした。",
@@ -2576,11 +2576,11 @@
           },
           {
             "kanji": "この <ruby>本<rt>ほん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>かった。",
-            "id": "Buku ini dahulu mahal. (lampau positif)"
+            "id": "Buku ini mahal. (lampau positif)"
           },
           {
             "kanji": "この <ruby>本<rt>ほん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>くなかった。",
-            "id": "Buku ini dahulu tidak mahal. (lampau negatif)"
+            "id": "Buku ini tidak mahal. (lampau negatif)"
           },
           {
             "kanji": "この <ruby>店<rt>みせ</rt></ruby>は よくない。",
@@ -2713,7 +2713,7 @@
           },
           {
             "kanji": "<ruby>彼<rt>かれ</rt></ruby>は <ruby>学生<rt>がくせい</rt></ruby>じゃなかったと <ruby>思<rt>おも</rt></ruby>います。",
-            "id": "Saya rasa dia dahulu bukan pelajar. (kata benda negatif lampau)"
+            "id": "Saya rasa dia bukan pelajar. (kata benda negatif lampau)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>ったと <ruby>思<rt>おも</rt></ruby>います。",
@@ -2966,7 +2966,7 @@
           },
           {
             "kanji": "<ruby>面白<rt>おもしろ</rt></ruby>かった <ruby>映画<rt>えいが</rt></ruby>を もう <ruby>一度<rt>いちど</rt></ruby> <ruby>見<rt>み</rt></ruby>たいです。",
-            "id": "Saya ingin menonton sekali lagi film yang dahulu menarik. (い-adjektiva lampau)"
+            "id": "Saya ingin menonton sekali lagi film yang menarik. (い-adjektiva lampau)"
           },
           {
             "kanji": "<ruby>高<rt>たか</rt></ruby>くなかった <ruby>服<rt>ふく</rt></ruby>を <ruby>買<rt>か</rt></ruby>いました。",
@@ -2998,7 +2998,7 @@
           },
           {
             "kanji": "<ruby>学生<rt>がくせい</rt></ruby>だった <ruby>人<rt>ひと</rt></ruby>が <ruby>今<rt>いま</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>です。",
-            "id": "Orang yang dahulu pelajar sekarang menjadi guru. (kata benda lampau)"
+            "id": "Orang yang pelajar sekarang menjadi guru. (kata benda lampau)"
           },
           {
             "kanji": "<ruby>昔<rt>むかし</rt></ruby>は <ruby>学生<rt>がくせい</rt></ruby>じゃなかった <ruby>人<rt>ひと</rt></ruby>が、<ruby>今<rt>いま</rt></ruby>は <ruby>大学<rt>だいがく</rt></ruby>で <ruby>勉強<rt>べんきょう</rt></ruby>しています。",
@@ -3602,7 +3602,7 @@
           },
           {
             "kanji": "ここは <ruby>病院<rt>びょういん</rt></ruby>じゃなかったんです。",
-            "id": "Sebenarnya tempat ini dahulu bukan rumah sakit. (kata benda negatif lampau)"
+            "id": "Sebenarnya tempat ini bukan rumah sakit. (kata benda negatif lampau)"
           }
         ]
       },

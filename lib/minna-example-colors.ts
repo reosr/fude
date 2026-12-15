@@ -742,11 +742,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[t:京都は][p:静か][e:でした]。",
-      "[t:Kyoto] [e:dahulu/kemarin] [p:tenang]. (KS-な, lampau positif)"
+      "[t:Kyoto] [p:tenang]. (KS-な, lampau positif)"
     ],
     [
       "[t:京都は][p:静かじゃありませんでした]。",
-      "[t:Kyoto] dahulu/kemarin [p:tidak tenang]. (KS-な, lampau negatif)"
+      "[t:Kyoto] [p:tidak tenang]. (KS-な, lampau negatif)"
     ],
     [
       "[w:昨日は][p:休み][e:でした]。",
@@ -2108,11 +2108,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[t:この本は][p:高かった]。",
-      "[t:Buku ini] [w:dahulu] [p:mahal]. (lampau positif)"
+      "[t:Buku ini] [p:mahal]. (lampau positif)"
     ],
     [
       "[t:この本は][p:高くなかった]。",
-      "[t:Buku ini] [w:dahulu] [p:tidak mahal]. (lampau negatif)"
+      "[t:Buku ini] [p:tidak mahal]. (lampau negatif)"
     ],
     [
       "[t:この店は][p:よくない]。",
@@ -2154,7 +2154,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[t:あのホテルは][p:静かだった]。",
-      "[t:Hotel itu] [w:dahulu] [p:tenang]. (lampau positif)"
+      "[t:Hotel itu] [p:tenang]. (lampau positif)"
     ]
   ],
   "20:3": [
@@ -2248,7 +2248,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[t:彼は][p:学生じゃなかったと][r:思います]。",
-      "[c:Saya] [r:rasa] [t:dia] [w:dahulu] [p:bukan pelajar]. (kata benda negatif lampau)"
+      "[c:Saya] [r:rasa] [t:dia] [p:bukan pelajar]. (kata benda negatif lampau)"
     ],
     [
       "[w:昨日は][s:雨が][a:降ったと][r:思います]。",
@@ -2492,7 +2492,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[x:面白かった][o:映画を][r:もう一度][a:見たいです]。",
-      "[c:Saya] [a:ingin menonton] [r:sekali lagi] [o:film] [x:yang dahulu menarik]. (KS-い lampau)"
+      "[c:Saya] [a:ingin menonton] [r:sekali lagi] [o:film] [x:yang menarik]. (KS-い lampau)"
     ],
     [
       "[x:高くなかった][o:服を][a:買いました]。",
@@ -2524,7 +2524,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[x:学生だった][s:人が][w:今は][p:先生です]。",
-      "[s:Orang] [x:yang dahulu pelajar] [w:sekarang] [p:menjadi guru]. (kata benda lampau)"
+      "[s:Orang] [x:yang pelajar] [w:sekarang] [p:menjadi guru]. (kata benda lampau)"
     ],
     [
       "[x:昔は学生じゃなかった][s:人が]、[w:今は][l:大学で][a:勉強しています]。",
@@ -3144,7 +3144,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[t:ここは][p:病院じゃなかったんです]。",
-      "[y:Sebenarnya] [t:tempat ini] [w:dahulu] [p:bukan rumah sakit]. (kata benda negatif lampau)"
+      "[y:Sebenarnya] [t:tempat ini] [p:bukan rumah sakit]. (kata benda negatif lampau)"
     ]
   ],
   "26:2": [

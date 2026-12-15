@@ -258,7 +258,7 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
   },
   "22:0:9": {
     "jp": "modifier:面白かった|object:映画を|time:もう一度|action:見たいです。",
-    "id": "subject:Saya|action: ingin menonton|time: sekali lagi|object: film yang dahulu menarik."
+    "id": "subject:Saya|action: ingin menonton|time: sekali lagi|object: film yang menarik."
   },
   "22:0:10": {
     "jp": "modifier:高くなかった|object:服を|action:買いました。",
@@ -290,7 +290,7 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
   },
   "22:0:17": {
     "jp": "modifier:学生だった|subject:人が|time:今は|predicate:先生です。",
-    "id": "subject:Orang|modifier: yang dahulu pelajar|time: sekarang|predicate: menjadi guru."
+    "id": "subject:Orang|modifier: yang pelajar|time: sekarang|predicate: menjadi guru."
   },
   "22:0:18": {
     "jp": "time:昔は|modifier:学生じゃなかった|subject:人が、|time:今は|location:大学で|action:勉強しています。",

@@ -4573,16 +4573,16 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "action",
     formulaRows: [
       formulaRow("KK · Positif nonlampau (bentuk kamus)", [
-        s("KB1 は", "topic"), s(" + "), s("行きます", "action"), s(" → 行く。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("行きます", "action"), s(" → "), s("行く。", "predicate"),
       ]),
       formulaRow("KK · Negatif nonlampau (bentuk ない)", [
-        s("KB1 は", "topic"), s(" + "), s("行きません", "action"), s(" → 行かない。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("行きません", "action"), s(" → "), s("行かない。", "predicate"),
       ]),
       formulaRow("KK · Positif lampau (bentuk た)", [
-        s("KB1 は", "topic"), s(" + "), s("行きました", "action"), s(" → 行った。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("行きました", "action"), s(" → "), s("行った。", "predicate"),
       ]),
       formulaRow("KK · Negatif lampau (bentuk なかった)", [
-        s("KB1 は", "topic"), s(" + "), s("行きませんでした", "action"), s(" → 行かなかった。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("行きませんでした", "action"), s(" → "), s("行かなかった。", "predicate"),
       ]),
     ],
     formulaTables: [MINNA_PLAIN_VERB_TABLE],
@@ -4591,19 +4591,19 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "modifier",
     formulaRows: [
       formulaRow("KS-い · Positif nonlampau (tetap 〜い)", [
-        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → 高い。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → "), s("高い。", "predicate"),
       ]),
       formulaRow("KS-い · Negatif nonlampau (い → くない)", [
-        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → 高くない。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → "), s("高くない。", "predicate"),
       ]),
       formulaRow("KS-い · Positif lampau (い → かった)", [
-        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → 高かった。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → "), s("高かった。", "predicate"),
       ]),
       formulaRow("KS-い · Negatif lampau (い → くなかった)", [
-        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → 高くなかった。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("高い", "modifier"), s(" → "), s("高くなかった。", "predicate"),
       ]),
       formulaRow("Pengecualian: いい (dasar よく-)", [
-        s("KB1 は", "topic"), s(" + "), s("いい", "modifier"), s(" → よくない／よかった／よくなかった。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("いい", "modifier"), s(" → "), s("よくない／よかった／よくなかった。", "predicate"),
       ]),
     ],
     formulaTables: [MINNA_PLAIN_I_ADJECTIVE_TABLE],
@@ -4612,16 +4612,16 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "modifier",
     formulaRows: [
       formulaRow("KS-な · Positif nonlampau (+ だ)", [
-        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → 静かだ。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → "), s("静かだ。", "predicate"),
       ]),
       formulaRow("KS-な · Negatif nonlampau (+ じゃない)", [
-        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → 静かじゃない。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → "), s("静かじゃない。", "predicate"),
       ]),
       formulaRow("KS-な · Positif lampau (+ だった)", [
-        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → 静かだった。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → "), s("静かだった。", "predicate"),
       ]),
       formulaRow("KS-な · Negatif lampau (+ じゃなかった)", [
-        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → 静かじゃなかった。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("静か", "modifier"), s(" → "), s("静かじゃなかった。", "predicate"),
       ]),
     ],
     formulaTables: [MINNA_PLAIN_NA_ADJECTIVE_TABLE],
@@ -4630,16 +4630,16 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "subject",
     formulaRows: [
       formulaRow("KB · Positif nonlampau (+ だ)", [
-        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → 学生だ。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → "), s("学生だ。", "predicate"),
       ]),
       formulaRow("KB · Negatif nonlampau (+ じゃない)", [
-        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → 学生じゃない。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → "), s("学生じゃない。", "predicate"),
       ]),
       formulaRow("KB · Positif lampau (+ だった)", [
-        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → 学生だった。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → "), s("学生だった。", "predicate"),
       ]),
       formulaRow("KB · Negatif lampau (+ じゃなかった)", [
-        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → 学生じゃなかった。", "predicate"),
+        s("KB1 は", "topic"), s(" + "), s("学生", "subject"), s(" → "), s("学生じゃなかった。", "predicate"),
       ]),
     ],
     formulaTables: [MINNA_PLAIN_NOUN_TABLE],

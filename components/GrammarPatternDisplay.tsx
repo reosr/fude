@@ -810,7 +810,9 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
     // Tanda baca/keterangan akhir menempel pada blok sebelumnya.
     if (!segment.role && !segment.pairId) {
       const trimmedPlain = plainText(segment.text).trim();
-      if (trimmedPlain) {
+      // Anak panah perubahan rumus berdiri sendiri di luar warna blok, tidak menempel.
+      const isArrowOnly = trimmedPlain === "→";
+      if (trimmedPlain && !isArrowOnly) {
         const isJapaneseSegment = /[\u3040-\u30ff\u3400-\u9fff]/u.test(segment.text);
         if (isJapaneseSegment) {
           if (last?.role) {

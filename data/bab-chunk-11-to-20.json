@@ -989,11 +989,11 @@
           },
           {
             "kanji": "<ruby>京都<rt>きょうと</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かでした。",
-            "id": "Kyoto dahulu/kemarin tenang. (KS-な, lampau positif)"
+            "id": "Kyoto tenang. (KS-な, lampau positif)"
           },
           {
             "kanji": "<ruby>京都<rt>きょうと</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かじゃありませんでした。",
-            "id": "Kyoto dahulu/kemarin tidak tenang. (KS-な, lampau negatif)"
+            "id": "Kyoto tidak tenang. (KS-な, lampau negatif)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みでした。",
@@ -7406,11 +7406,11 @@
           },
           {
             "kanji": "この <ruby>本<rt>ほん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>かった。",
-            "id": "Buku ini dahulu mahal. (lampau positif)"
+            "id": "Buku ini mahal. (lampau positif)"
           },
           {
             "kanji": "この <ruby>本<rt>ほん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>くなかった。",
-            "id": "Buku ini dahulu tidak mahal. (lampau negatif)"
+            "id": "Buku ini tidak mahal. (lampau negatif)"
           },
           {
             "kanji": "この <ruby>店<rt>みせ</rt></ruby>は よくない。",
@@ -7488,7 +7488,7 @@
           },
           {
             "kanji": "あの ホテルは <ruby>静<rt>しず</rt></ruby>かだった。",
-            "id": "Hotel itu dahulu tenang. (lampau positif)"
+            "id": "Hotel itu tenang. (lampau positif)"
           }
         ],
         "teachingSections": [
