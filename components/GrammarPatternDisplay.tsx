@@ -1599,7 +1599,9 @@ function ColorSegments({
     [segments, size, mergedSegments],
   );
   const romajis = useMemo(() => chunkRomajis(chunks), [chunks]);
-  const reserveFormulaRomajiSlot = size === "formula" && romajis.some(Boolean);
+  // Cadangkan satu baris romaji untuk chip tanpa romaji bila baris ini punya romaji,
+  // supaya semua chip sejajar dan kata tanpa romaji tidak turun ke garis romaji.
+  const reserveRomajiSlot = romajis.some(Boolean);
 
   const wrapRef = useRef<HTMLSpanElement>(null);
   const measureRef = useRef<HTMLSpanElement>(null);
@@ -1799,7 +1801,7 @@ function ColorSegments({
               >
                 {romajis[index]}
               </span>
-            ) : reserveFormulaRomajiSlot ? (
+            ) : reserveRomajiSlot ? (
               <span aria-hidden="true" className="font-sans text-[10px] leading-tight sm:text-[11px] md:text-xs">&nbsp;</span>
             ) : null
           )}
@@ -1825,7 +1827,7 @@ function ColorSegments({
               >
                 {romajis[index]}
               </span>
-            ) : reserveFormulaRomajiSlot ? (
+            ) : reserveRomajiSlot ? (
               <span aria-hidden="true" className="font-sans text-[10px] leading-tight sm:text-[11px] md:text-xs">&nbsp;</span>
             ) : null
           )}
