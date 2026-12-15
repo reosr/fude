@@ -637,19 +637,19 @@
    "id": "Saya tidak bekerja kemarin."
   },
   {
-   "jp": "time:毎日まいに|time:ち|action:勉強べんきょうします|。",
+   "jp": "time:毎日|action:勉強し|action:ます|。",
    "id": "Saya belajar setiap hari."
   },
   {
-   "jp": "topic:明日あしたは|action:働はたらき|action:ません|。",
+   "jp": "topic:明日は|action:働き|action:ません|。",
    "id": "Besok saya tidak bekerja."
   },
   {
-   "jp": "time:昨日きのう|action:働はたらき|action:ました|。",
+   "jp": "time:昨日|action:働き|action:ました|。",
    "id": "Kemarin saya bekerja."
   },
   {
-   "jp": "topic:昨日きのうは|action:勉強べんきょうし|action:ませんでした|。",
+   "jp": "topic:昨日は|action:勉強し|action:ませんでした|。",
    "id": "Kemarin saya tidak belajar."
   }
  ],
@@ -891,8 +891,12 @@
    "id": "Saya makan roti."
   },
   {
-   "jp": "object:朝あさごは|object:んを|action:食たべます|。",
+   "jp": "object:朝ごは|object:んを|action:食べます|。",
    "id": "Saya menyantap sarapan."
+  },
+  {
+   "jp": "object:映画を|action:見|action:ます|。",
+   "id": "Saya menonton film."
   }
  ],
  "6:1": [
@@ -1091,8 +1095,12 @@
    "id": "Saya berbicara dalam bahasa Jepang."
   },
   {
-   "jp": "method:英語えいごで|action:話はなし|action:ます|。",
+   "jp": "method:英語で|action:話し|action:ます|。",
    "id": "Saya berbicara dalam bahasa Inggris."
+  },
+  {
+   "jp": "method:日本語で|action:質問し|action:ます|。",
+   "id": "Saya bertanya dalam bahasa Jepang."
   }
  ],
  "7:2": [
@@ -1969,6 +1977,18 @@
   {
    "jp": "topic:京都は|predicate:静か|predicate:でした。",
    "id": "Kyoto dulu tenang."
+  },
+  {
+   "jp": "昨日は 寒|predicate:かった|predicate:です|。",
+   "id": "Kemarin dingin."
+  },
+  {
+   "jp": "昨日は 寒|predicate:くなかった|predicate:です|。",
+   "id": "Kemarin tidak dingin."
+  },
+  {
+   "jp": "京都は|predicate:静か|predicate:でした|。",
+   "id": "Kyoto tenang."
   }
  ],
  "12:1": [
@@ -2277,16 +2297,28 @@
    "id": "Tolong beli roti ini."
   },
   {
-   "jp": "location:ここに|object:名前を|action:書いてください。",
-   "id": "Tolong tulis nama di sini."
-  },
-  {
    "jp": "time:ちょっと|action:待っ|action:てください。",
    "id": "Tolong tunggu sebentar."
   },
   {
-   "jp": "modifier:この|object:パンを|action:買ってください。",
+   "jp": "object:この パンを|action:買っ|action:てください|。",
    "id": "Tolong beli roti ini."
+  },
+  {
+   "jp": "time:早く|action:帰っ|action:てください|。",
+   "id": "Tolong pulang lebih awal."
+  },
+  {
+   "jp": "object:本を|action:読んで|action:ください|。",
+   "id": "Tolong baca buku."
+  },
+  {
+   "jp": "location:公園で|action:遊んで|action:ください|。",
+   "id": "Tolong bermain di taman."
+  },
+  {
+   "jp": "method:ゆっくり|action:話し|action:てください|。",
+   "id": "Tolong bicara pelan-pelan."
   }
  ],
  "14:2": [
@@ -2303,16 +2335,24 @@
    "id": "Mau saya tutup jendelanya?"
   },
   {
-   "jp": "object:荷物に|object:もつを|action:持もちましょうか|。",
-   "id": "Mau saya bawakan barang bawaan Anda?"
+   "jp": "object:荷物を|action:運び|action:ましょうか|。",
+   "id": "Mau saya angkatkan barang bawaan Anda?"
   },
   {
-   "jp": "object:ドアを|action:開あけ|action:ましょうか|。",
-   "id": "Mau saya bukakan pintu?"
+   "jp": "object:電気を|action:つけ|action:ましょうか|。",
+   "id": "Mau saya nyalakan lampu?"
   },
   {
-   "jp": "object:窓まどを|action:閉しめ|action:ましょうか|。",
-   "id": "Mau saya tutup jendelanya?"
+   "jp": "object:この 箱を|action:運び|action:ましょうか|。",
+   "id": "Mau saya bawakan kotak ini?"
+  },
+  {
+   "jp": "object:コーヒーを|action:入れ|action:ましょうか|。",
+   "id": "Mau saya buatkan kopi?"
+  },
+  {
+   "jp": "destination:ここまで|action:案内し|action:ましょうか|。",
+   "id": "Mau saya antar sampai sini?"
   }
  ],
  "14:3": [
@@ -2363,12 +2403,24 @@
    "id": "Tolong ajari saya cara membaca."
   },
   {
-   "jp": "modifier:この|modifier:漢字の|object:読み方を|action:教えてください。",
+   "jp": "object:この 漢字の 読み方を|action:教え|action:てください|。",
    "id": "Tolong ajari saya cara membaca kanji ini."
   },
   {
-   "jp": "modifier:パソコンの|topic:使い方が|predicate:分かりません。",
+   "jp": "subject:パソコンの 使い方が|predicate:分かり|predicate:ません|。",
    "id": "Saya tidak mengerti cara menggunakan komputer."
+  },
+  {
+   "jp": "object:この 料理の 作り方を|action:知ってい|action:ますか|。",
+   "id": "Apakah kamu tahu cara membuat masakan ini?"
+  },
+  {
+   "jp": "object:このアプリの 使い方を|action:知ってい|action:ますか|。",
+   "id": "Apakah kamu tahu cara menggunakan aplikasi ini?"
+  },
+  {
+   "jp": "subject:この 漢字の 書き方が|predicate:分かり|predicate:ません|。",
+   "id": "Saya tidak tahu cara menulis kanji ini."
   }
  ],
  "14:5": [
@@ -2479,16 +2531,28 @@
    "id": "Saya tinggal di Jakarta."
   },
   {
-   "jp": "topic:私は|location:ジャカルタに|action:住んでいます。",
-   "id": "Saya tinggal di Jakarta."
-  },
-  {
    "jp": "topic:山田さんは|predicate:結婚してい|predicate:ます。",
    "id": "Yamada sudah menikah."
   },
   {
    "jp": "subject:窓が|predicate:開いてい|predicate:ます。",
    "id": "Jendelanya terbuka."
+  },
+  {
+   "jp": "subject:ドアが|predicate:閉まってい|predicate:ます|。",
+   "id": "Pintunya dalam keadaan tertutup."
+  },
+  {
+   "jp": "subject:エアコンが|predicate:ついてい|predicate:ます|。",
+   "id": "AC dalam keadaan menyala."
+  },
+  {
+   "jp": "topic:その 店は|predicate:閉まってい|predicate:ます|。",
+   "id": "Toko itu sedang tutup."
+  },
+  {
+   "jp": "subject:電気が|predicate:消えてい|predicate:ます|。",
+   "id": "Lampu dalam keadaan mati."
   }
  ],
  "15:3": [
@@ -3125,12 +3189,20 @@
    "id": "Buku ini tidak mahal."
   },
   {
-   "jp": "modifier:この|topic:本は|predicate:高い。",
-   "id": "Buku ini mahal."
+   "jp": "topic:この 本は|predicate:高く|predicate:ない|。",
+   "id": "Buku ini tidak mahal."
   },
   {
-   "jp": "modifier:この|topic:本は|predicate:高くない。",
+   "jp": "topic:この 本は|predicate:高く|predicate:なかった|。",
    "id": "Buku ini tidak mahal."
+  },
+  {
+   "jp": "topic:この 店は|predicate:よく|predicate:ない|。",
+   "id": "Toko ini tidak bagus."
+  },
+  {
+   "jp": "topic:昨日の 天気は|predicate:よく|predicate:なかった|。",
+   "id": "Cuaca kemarin tidak bagus."
   }
  ],
  "20:2": [
@@ -3151,12 +3223,24 @@
    "id": "Ujian kemarin tidak mudah."
   },
   {
-   "jp": "modifier:この|topic:町は|predicate:静かだ。",
-   "id": "Kota ini tenang."
+   "jp": "topic:この 町は|predicate:静かじゃ|predicate:ない|。",
+   "id": "Kota ini tidak tenang."
   },
   {
-   "jp": "modifier:この|topic:町は|predicate:静かじゃない。",
-   "id": "Kota ini tidak tenang."
+   "jp": "topic:昨日の 試験は|predicate:簡単|predicate:だった|。",
+   "id": "Ujian kemarin mudah."
+  },
+  {
+   "jp": "topic:昨日の 試験は|predicate:簡単じゃ|predicate:なかった|。",
+   "id": "Ujian kemarin tidak mudah."
+  },
+  {
+   "jp": "time:今日は|predicate:暇じゃ|predicate:ない|。",
+   "id": "Hari ini tidak senggang."
+  },
+  {
+   "jp": "topic:あの ホテルは|predicate:静か|predicate:だった|。",
+   "id": "Hotel itu tenang."
   }
  ],
  "20:3": [
@@ -3177,12 +3261,12 @@
    "id": "Kemarin adalah hari libur."
   },
   {
-   "jp": "topic:わたしは|predicate:学生が|predicate:くせいだ|。",
-   "id": "Saya pelajar."
+   "jp": "time:昨日は|predicate:休みじゃ|predicate:なかった|。",
+   "id": "Kemarin bukan hari libur."
   },
   {
-   "jp": "topic:わたしは|predicate:先生せんせいじゃ|predicate:ない|。",
-   "id": "Saya bukan guru."
+   "jp": "time:明日は|predicate:休みじゃ|predicate:ない|。",
+   "id": "Besok bukan hari libur."
   }
  ],
  "20:4": [
@@ -3331,16 +3415,28 @@
    "id": "Besok libur, kan?"
   },
   {
-   "jp": "modifier:この|topic:料理は|qmark:おいしいでしょう？",
-   "id": "Masakan ini enak, kan?"
-  },
-  {
-   "jp": "modifier:この|topic:町は|qmark:静かでしょう？",
-   "id": "Kota ini tenang, kan?"
-  },
-  {
    "jp": "topic:田中さんは|qmark:来るで|qmark:しょう？",
    "id": "Tanaka akan datang, kan?"
+  },
+  {
+   "jp": "topic:あの 映画は|predicate:有名で|predicate:しょう|？",
+   "id": "Film itu terkenal, bukan?"
+  },
+  {
+   "jp": "time:今日は|predicate:暑いで|predicate:しょう|？",
+   "id": "Hari ini panas, kan?"
+  },
+  {
+   "jp": "topic:田中さんは|action:来なかったで|action:しょう|？",
+   "id": "Tanaka tidak datang, kan?"
+  },
+  {
+   "jp": "time:昨日は|predicate:休みだったで|predicate:しょう|？",
+   "id": "Kemarin hari libur, kan?"
+  },
+  {
+   "jp": "あの 店は 便利じゃ|なかった|question:でしょう|？",
+   "id": "Toko itu dulu tidak praktis, kan?"
   }
  ],
  "21:4": [
@@ -3971,6 +4067,10 @@
    "id": "Sebenarnya kemarin saya pergi ke kantor."
   },
   {
+   "jp": "time:<ruby>昨日<rt>きのう</rt></ruby>は|method:<ruby>全然<rt>ぜんぜん</rt></ruby>|action:<ruby>寝<rt>ね</rt></ruby>られなかったんです|。",
+   "id": "Soalnya kemarin saya sama sekali tidak bisa tidur."
+  },
+  {
    "jp": "subject:頭が|predicate:痛いん|predicate:です。",
    "id": "Soalnya kepala saya sakit."
   },
@@ -3985,17 +4085,17 @@
   {
    "jp": "subject:電車が|action:来なかったん|action:です。",
    "id": "Soalnya keretanya tidak datang."
+  },
+  {
+   "jp": "頭が 痛い|predicate:ん|predicate:です|。",
+   "id": "Soalnya kepala saya sakit."
+  },
+  {
+   "jp": "昨日は 忙しかった|predicate:ん|predicate:です|。",
+   "id": "Soalnya kemarin saya sibuk."
   }
  ],
  "26:1": [
-  {
-   "jp": "modifier:この|topic:町は|predicate:静かなんです。",
-   "id": "Sebenarnya kota ini tenang."
-  },
-  {
-   "jp": "modifier:この|topic:町は|predicate:静かじゃないんです。",
-   "id": "Sebenarnya kota ini tidak tenang."
-  },
   {
    "jp": "modifier:この|topic:町は|predicate:静かなんです。",
    "id": "Sebenarnya kota ini tenang."
@@ -4011,6 +4111,26 @@
   {
    "jp": "time:昔は|predicate:便利じゃなかったん|predicate:です。",
    "id": "Dahulu sebenarnya tidak praktis."
+  },
+  {
+   "jp": "昨日は 暇|だった|predicate:んです|。",
+   "id": "Soalnya kemarin saya senggang."
+  },
+  {
+   "jp": "昔は 便利じゃ|なかった|predicate:んです|。",
+   "id": "Dahulu sebenarnya tidak praktis."
+  },
+  {
+   "jp": "topic:わたしは|predicate:学生なん|predicate:です|。",
+   "id": "Sebenarnya saya pelajar."
+  },
+  {
+   "jp": "topic:あの 人は|predicate:先生じゃないん|predicate:です|。",
+   "id": "Sebenarnya orang itu bukan guru."
+  },
+  {
+   "jp": "topic:父は|predicate:会社員だったん|predicate:です|。",
+   "id": "Dahulu ayah adalah karyawan perusahaan."
   }
  ],
  "26:2": [
@@ -4373,6 +4493,14 @@
   {
    "jp": "subject:ドアが|action:閉まってい|action:ます。",
    "id": "Pintunya tertutup."
+  },
+  {
+   "jp": "subject:電気が|action:消えてい|action:ます。",
+   "id": "Lampunya padam."
+  },
+  {
+   "jp": "topic:この いすは|predicate:壊れてい|predicate:ます|。",
+   "id": "Kursi ini rusak."
   }
  ],
  "29:1": [
@@ -6877,16 +7005,28 @@
    "id": "Katanya masakan restoran itu enak."
   },
   {
-   "jp": "time:明日は|subject:雪が|predicate:降るそうです。",
-   "id": "Katanya, besok akan turun salju."
+   "jp": "topic:鈴木さんは|predicate:元気だそう|predicate:です。",
+   "id": "Katanya Suzuki sehat."
   },
   {
-   "jp": "topic:田中さんは|time:来月|predicate:結婚するそうです。",
-   "id": "Katanya Tanaka akan menikah bulan depan."
+   "jp": "鈴木さんは 元気だ|predicate:そう|predicate:です|。",
+   "id": "Katanya Suzuki sehat."
   },
   {
-   "jp": "modifier:あの|modifier:店の|topic:料理は|predicate:おいしいそうです。",
-   "id": "Katanya masakan restoran itu enak."
+   "jp": "新しい 先生は 日本人だ|predicate:そう|predicate:です|。",
+   "id": "Katanya guru baru itu orang Jepang."
+  },
+  {
+   "jp": "昨日、事故が あった|predicate:そう|predicate:です|。",
+   "id": "Katanya, kemarin terjadi kecelakaan."
+  },
+  {
+   "jp": "その 映画は あまり おもしろく|なかった|predicate:そうです|。",
+   "id": "Katanya film itu tidak terlalu menarik."
+  },
+  {
+   "jp": "会議は 中止|だった|predicate:そうです|。",
+   "id": "Katanya rapat itu dibatalkan."
   }
  ],
  "47:1": [
@@ -6959,16 +7099,24 @@
    "id": "Katanya masakan restoran itu enak."
   },
   {
-   "jp": "topic:彼は|modifier:子どもらしい|object:考え方を|action:します。",
-   "id": "Dia berpikir dengan cara yang kekanak-kanakan."
+   "jp": "topic:田中さんは|predicate:元気らしい|predicate:です。",
+   "id": "Katanya Tanaka sehat."
   },
   {
-   "jp": "topic:田中さんは|time:来月|predicate:結婚するらしいです。",
-   "id": "Katanya Tanaka akan menikah bulan depan."
+   "jp": "田中さんは 元気|relation:らしい|relation:です|。",
+   "id": "Katanya Tanaka sehat."
   },
   {
-   "jp": "modifier:あの|topic:店は|subject:料理が|predicate:おいしいらしいです。",
-   "id": "Katanya masakan restoran itu enak."
+   "jp": "明日は 雨|relation:らしい|relation:です|。",
+   "id": "Katanya besok akan hujan."
+  },
+  {
+   "jp": "あの 店は 今日 休み|relation:らしい|relation:です|。",
+   "id": "Katanya toko itu tutup hari ini."
+  },
+  {
+   "jp": "田中さんは まだ 学生|relation:らしい|relation:です|。",
+   "id": "Sepertinya Tanaka masih seorang pelajar."
   }
  ],
  "47:4": [
@@ -6985,16 +7133,24 @@
    "id": "Orang itu sepertinya guru."
   },
   {
-   "jp": "relation:子どもみたいに|action:笑わないで|polite:ください。",
-   "id": "Tolong jangan tertawa seperti anak kecil."
-  },
-  {
-   "jp": "modifier:この|topic:雲は|predicate:羊みたいです。",
-   "id": "Awan ini seperti domba."
-  },
-  {
    "jp": "subject:雨が|predicate:降っているみ|predicate:たいです。",
    "id": "Sepertinya sedang hujan."
+  },
+  {
+   "jp": "雨が 降っている|relation:み|relation:たいです|。",
+   "id": "Seperti nya sedang hujan."
+  },
+  {
+   "jp": "この 店は 静か|relation:み|relation:たいです|。",
+   "id": "Toko ini sepertinya tenang."
+  },
+  {
+   "jp": "この 料理は おいしい|relation:み|relation:たいです|。",
+   "id": "Masakan ini sepertinya enak."
+  },
+  {
+   "jp": "あの 雲は わたあめ|relation:み|relation:たいです|。",
+   "id": "Awan itu seperti gulali kapas."
   }
  ],
  "48:0": [
@@ -7015,12 +7171,24 @@
    "id": "Ibu menyuruh anak perempuannya belajar piano."
   },
   {
-   "jp": "subject:先生は|object:学生に|object:本を|action:読ませました。",
-   "id": "Guru menyuruh murid membaca buku."
+   "jp": "先生は 学生を 立|action:たせ|action:ました|。",
+   "id": "Guru menyuruh murid berdiri."
   },
   {
-   "jp": "subject:母は|object:子どもを|location:外で|action:遊ばせました。",
-   "id": "Ibu membiarkan anak bermain di luar."
+   "jp": "父は 弟に 部屋を 掃除|action:させ|action:ました|。",
+   "id": "Ayah menyuruh adik laki-laki membersihkan kamar."
+  },
+  {
+   "jp": "社長は 社員を 休|action:ませ|action:ました|。",
+   "id": "Direktur mengizinkan karyawan beristirahat."
+  },
+  {
+   "jp": "母は 子ども|に 野菜を 食べ|action:させました|。",
+   "id": "Ibu menyuruh/membiarkan anak makan sayur."
+  },
+  {
+   "jp": "先生は 留学生を 教室へ 来|action:させ|action:ました|。",
+   "id": "Guru menyuruh mahasiswa asing datang ke kelas."
   }
  ],
  "48:1": [
@@ -7193,16 +7361,8 @@
    "id": "Silakan isi nama dan nomor telepon Anda."
   },
   {
-   "jp": "location:こちらで|quantity:少々|action:お待ちください。",
-   "id": "Silakan tunggu sebentar di sini."
-  },
-  {
-   "jp": "modifier:この|object:資料を|action:ご覧ください。",
-   "id": "Silakan lihat dokumen ini."
-  },
-  {
-   "jp": "object:お名前と|object:電話番号を|action:ご記入ください。",
-   "id": "Silakan isi nama dan nomor telepon Anda."
+   "jp": "こちらの 申込書に 必要なこと|を ご記入|polite:ください|。",
+   "id": "Silakan isi informasi yang diperlukan pada formulir pendaftaran ini."
   }
  ],
  "50:0": [
@@ -7223,12 +7383,16 @@
    "id": "Saya akan menjelaskan hal itu kepada direktur."
   },
   {
-   "jp": "subject:わたしが|object:資料を|action:お持ちします。",
-   "id": "Biar saya yang membawakan dokumennya."
+   "jp": "この 書類を 確認|action:いたし|action:ます|。",
+   "id": "Saya akan memeriksa dokumen ini."
   },
   {
-   "jp": "time:あとで|subject:こちらから|action:ご連絡します。",
-   "id": "Nanti kami akan menghubungi Anda dari sini."
+   "jp": "わたくしが 担当|action:し|action:ます|。",
+   "id": "Saya yang akan bertanggung jawab menanganinya."
+  },
+  {
+   "jp": "ご不明な 点が あれば、わたくしから ご説明|action:し|action:ます|。",
+   "id": "Apabila ada hal yang belum jelas, saya akan menjelaskannya."
   }
  ],
  "50:1": [
@@ -7249,12 +7413,16 @@
    "id": "Saya akan memeriksa dokumen ini untuk Anda."
   },
   {
-   "jp": "subject:わたしが|object:お荷物を|action:お持ちします。",
-   "id": "Biar saya yang membawakan barang bawaan Anda."
+   "jp": "すぐに 担当者に お伝え|polite:し|polite:ます|。",
+   "id": "Saya akan segera menyampaikannya kepada petugas penanggung jawab."
   },
   {
-   "jp": "time:あとで|subject:担当者から|action:ご連絡します。",
-   "id": "Nanti petugas penanggung jawab akan menghubungi Anda."
+   "jp": "わたしから ご説明いた|polite:し|polite:ます|。",
+   "id": "Izinkan saya menjelaskannya."
+  },
+  {
+   "jp": "お客様を 駅まで お迎え|polite:し|polite:ます|。",
+   "id": "Saya akan menjemput tamu sampai stasiun."
   }
  ],
  "50:2": [
@@ -7323,16 +7491,24 @@
    "id": "Barang bawaan Anda akan saya kirim."
   },
   {
-   "jp": "time:後ほど|subject:担当者から|action:ご連絡いたします。",
-   "id": "Nanti petugas penanggung jawab akan menghubungi Anda."
+   "jp": "destination:会場まで|action:ご案内いたし|action:ます。",
+   "id": "Saya akan mengantar Anda sampai tempat acara."
   },
   {
-   "jp": "subject:わたくしから|method:詳しく|action:ご説明いたします。",
-   "id": "Izinkan saya menjelaskannya secara terperinci."
+   "jp": "会場まで ご案内|polite:いたし|polite:ます|。",
+   "id": "Saya akan mengantar Anda sampai tempat acara."
   },
   {
-   "jp": "topic:お荷物は|subject:わたしが|action:お送りいたします。",
-   "id": "Barang bawaan Anda akan saya kirim."
+   "jp": "お荷物を お預かり|polite:いたし|polite:ます|。",
+   "id": "Izinkan saya menyimpan barang bawaan Anda."
+  },
+  {
+   "jp": "こちらから お電話|polite:いたし|polite:ます|。",
+   "id": "Kami akan menelepon Anda dari sini."
+  },
+  {
+   "jp": "後ほど 書類を お送り|polite:いたし|polite:ます|。",
+   "id": "Nanti kami akan mengirimkan dokumen tersebut."
   }
  ]
 }
