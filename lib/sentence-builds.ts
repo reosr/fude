@@ -6760,24 +6760,24 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
       {
         label: "Langkah 1 · Beli minuman sebentar",
         reuse: ["Bab 14"],
-        japanese: [j("ちょっと", "quantity"), j(" 飲み物を", "object"), j(" 買って", "action"), j(" 来ます。", "action")],
+        japanese: [j("ちょっと", "quantity"), j(" 飲み物を", "object"), j(" 買って来ます。", "action")],
         translation: [j("Saya", "complement"), j(" beli", "action"), j(" minuman", "object"), j(" sebentar,", "quantity"), j(" ya.", "relation")],
       },
       {
         label: "Langkah 2 · Beli koran di minimarket",
         reuse: ["Bab 5"],
-        japanese: [j("コンビニで", "location"), j(" 新聞を", "object"), j(" 買って", "action"), j(" 来ました。", "action")],
+        japanese: [j("コンビニで", "location"), j(" 新聞を", "object"), j(" 買って来ました。", "action")],
         translation: [j("Tadi", "time"), j(" saya", "complement"), j(" beli", "action"), j(" koran", "object"), j(" di minimarket.", "location")],
       },
       {
         label: "Langkah 3 · Cuci tangan sebentar",
-        japanese: [j("ちょっと", "quantity"), j(" 手を", "object"), j(" 洗って", "action"), j(" 来ます。", "action")],
+        japanese: [j("ちょっと", "quantity"), j(" 手を", "object"), j(" 洗って来ます。", "action")],
         translation: [j("Saya", "complement"), j(" cuci", "action"), j(" tangan", "object"), j(" sebentar,", "quantity"), j(" ya.", "relation")],
       },
       {
         label: "Langkah 4 · Jemput teman ke stasiun",
         reuse: ["Bab 13"],
-        japanese: [j("駅まで", "destination"), j(" 友達を", "object"), j(" 迎えに", "relation"), j(" 行って", "action"), j(" 来ます。", "action")],
+        japanese: [j("駅まで", "destination"), j(" 友達を", "object"), j(" 迎えに", "relation"), j(" 行って来ます。", "action")],
         translation: [j("Saya", "complement"), j(" jemput", "action"), j(" teman", "object"), j(" ke stasiun", "destination"), j(" dulu,", "relation"), j(" ya.", "relation")],
       },
     ],
