@@ -5187,13 +5187,13 @@
     "bab": 8,
     "level": "N5",
     "title": "Sifat dan Deskripsi",
-    "tips": "<b>Mulai dari dasar: apa itu kata sifat?</b><br>Kata sifat adalah kata yang menjelaskan ciri, kualitas, atau keadaan seseorang, benda, tempat, maupun pengalaman. Dalam bahasa Indonesia, contohnya <b>besar</b>, <b>kecil</b>, <b>baru</b>, <b>mahal</b>, <b>enak</b>, dan <b>tenang</b>. Dalam bahasa Jepang, kata sifat dapat menjelaskan sesuatu secara langsung atau diletakkan sebelum kata benda untuk menerangkan benda itu.<br><br><b>1. Dua kelompok kata sifat dalam bahasa Jepang</b><br>• <b>[KS]-i:</b> umumnya berakhir dengan bunyi い. Contoh: 高い（たかい）= tinggi/mahal, 新しい（あたらしい）= baru, おいしい = enak. Sebelum kata benda, kelompok ini langsung diikuti kata benda: 高い車（たかいくるま）= mobil mahal.<br>• <b>[KS]-na:</b> contohnya 静か（しずか）= tenang, 便利（べんり）= praktis, dan きれい = bersih/cantik. Sebelum kata benda, kelompok ini membutuhkan な: 静かな町（しずかなまち）= kota yang tenang.<br><b>Pengecualian penting:</b> きれい dan ゆうめい berakhir dengan bunyi い, tetapi termasuk [KS]-na. Jadi, jangan menentukan kelompok hanya dari huruf terakhir; hafalkan kata-kata pengecualian yang umum.<br><br><b>2. Saat kata sifat berada di akhir kalimat</b><br>Jika menyatakan sifat suatu hal, gunakan pola [topik] は [kata sifat] です. Pada posisi ini, [KS]-i langsung diikuti です, sedangkan [KS]-na juga langsung diikuti です tanpa な: 高いです dan 静かです. です membuat kalimat terdengar sopan; tidak perlu menerjemahkannya sebagai kata “adalah” secara terpisah setiap kali.<br><br><b>3. Saat kata sifat menerangkan kata benda</b><br>[KS]-i langsung diikuti kata benda, sedangkan [KS]-na memakai な di antaranya: 高い車 = mobil mahal; 静かな町 = kota yang tenang. Perhatikan perbedaannya: 町は静かです (kotanya tenang), tetapi 静かな町 (kota yang tenang).<br><br><b>4. Pola lain dalam bab ini</b><br>• Untuk menyangkal sifat, [KS]-i berubah menjadi ～くないです; [KS]-na memakai ～じゃありません.<br>• とても berarti “sangat”. あまり biasanya dipakai bersama bentuk negatif dan berarti “tidak terlalu”.<br>• どうですか menanyakan kesan atau keadaan; どんな + kata benda menanyakan jenis atau karakteristik.<br>• どれ dapat berdiri sendiri untuk menanyakan “yang mana?”, sedangkan どの harus diikuti kata benda.<br>• が dapat menghubungkan dua pernyataan dengan arti “tetapi”; そして menambahkan informasi yang sejalan.",
+    "tips": "<b>Mulai dari dasar: apa itu kata sifat?</b><br>Kata sifat adalah kata yang menjelaskan ciri, kualitas, atau keadaan seseorang, benda, tempat, maupun pengalaman. Dalam bahasa Indonesia, contohnya <b>besar</b>, <b>kecil</b>, <b>baru</b>, <b>mahal</b>, <b>enak</b>, dan <b>tenang</b>. Dalam bahasa Jepang, kata sifat dapat menjelaskan sesuatu secara langsung atau diletakkan sebelum kata benda untuk menerangkan benda itu.<br><br><b>1. Dua kelompok kata sifat dalam bahasa Jepang</b><br>• <b>[KS-i]:</b> umumnya berakhir dengan bunyi い. Contoh: 高い（たかい）= tinggi/mahal, 新しい（あたらしい）= baru, おいしい = enak. Sebelum kata benda, kelompok ini langsung diikuti kata benda: 高い車（たかいくるま）= mobil mahal.<br>• <b>[KS-na]:</b> contohnya 静か（しずか）= tenang, 便利（べんり）= praktis, dan きれい = bersih/cantik. Sebelum kata benda, kelompok ini membutuhkan な: 静かな町（しずかなまち）= kota yang tenang.<br><b>Pengecualian penting:</b> きれい dan ゆうめい berakhir dengan bunyi い, tetapi termasuk [KS-na]. Jadi, jangan menentukan kelompok hanya dari huruf terakhir; hafalkan kata-kata pengecualian yang umum.<br><br><b>2. Saat kata sifat berada di akhir kalimat</b><br>Jika menyatakan sifat suatu hal, gunakan pola [topik] は [kata sifat] です. Pada posisi ini, [KS-i] langsung diikuti です, sedangkan [KS-na] juga langsung diikuti です tanpa な: 高いです dan 静かです. です membuat kalimat terdengar sopan; tidak perlu menerjemahkannya sebagai kata “adalah” secara terpisah setiap kali.<br><br><b>3. Saat kata sifat menerangkan kata benda</b><br>[KS-i] langsung diikuti kata benda, sedangkan [KS-na] memakai な di antaranya: 高い車 = mobil mahal; 静かな町 = kota yang tenang. Perhatikan perbedaannya: 町は静かです (kotanya tenang), tetapi 静かな町 (kota yang tenang).<br><br><b>4. Pola lain dalam bab ini</b><br>• Untuk menyangkal sifat, [KS-i] berubah menjadi ～くないです; [KS-na] memakai ～じゃありません.<br>• とても berarti “sangat”. あまり biasanya dipakai bersama bentuk negatif dan berarti “tidak terlalu”.<br>• どうですか menanyakan kesan atau keadaan; どんな + kata benda menanyakan jenis atau karakteristik.<br>• どれ dapat berdiri sendiri untuk menanyakan “yang mana?”, sedangkan どの harus diikuti kata benda.<br>• が dapat menghubungkan dua pernyataan dengan arti “tetapi”; そして menambahkan informasi yang sejalan.",
     "grammar": [
       {
         "pattern": "N は い-adj／な-adj です（predikat positif） — N bersifat ...",
-        "formula": "[Topik] + は + [[KS]-i] + です。<br>[Topik] + は + [[KS]-na] + です。<br>Contoh: 高いです／静かです。",
+        "formula": "[Topik] + は + [[KS-i]] + です。<br>[Topik] + は + [[KS-na]] + です。<br>Contoh: 高いです／静かです。",
         "meaning": "Topik memiliki sifat atau keadaan tertentu.",
-        "explanation": "Sebelum mempelajari pola ini, kenali dulu arti kata sifat. Kata sifat adalah kata yang menjelaskan ciri, kualitas, atau keadaan seseorang, benda, tempat, maupun pengalaman. Dalam bahasa Indonesia, contohnya besar, kecil, baru, mahal, enak, dan tenang. Dalam bahasa Jepang, kata sifat dapat digunakan untuk memberi keterangan langsung tentang topik yang sedang dibicarakan. Contohnya, 富士山（ふじさん）は高い（たかい）です berarti “Gunung Fuji tinggi”. Bagian 富士山（ふじさん）は menunjukkan hal yang dibicarakan, sedangkan 高い（たかい） menjelaskan sifatnya.<br><br><b>Dua kelompok kata sifat:</b><br><b>1. [KS]-i:</b> umumnya berakhir dengan bunyi い, misalnya 高い（たかい）= tinggi/mahal, 新しい（あたらしい）= baru, dan おいしい = enak.<br><b>2. [KS]-na:</b> misalnya 静か（しずか）= tenang, 便利（べんり）= praktis, dan きれい = bersih/cantik. Kelompok ini disebut [KS]-na karena memakai な saat menerangkan kata benda.<br><br><b>Hal penting:</b> ketika kata sifat berada di akhir kalimat sebelum です, kedua kelompok tidak memakai な. Karena itu kita mengatakan 静かです, bukan 静かなです. Contoh lainnya, 奈良（なら）は静か（しずか）です berarti “Nara tenang”.<br><br><b>Pengecualian:</b> きれい dan ゆうめい memang berakhir dengan bunyi い, tetapi termasuk [KS]-na. Jadi, bentuknya きれいな店（みせ） saat menerangkan kata benda, tetapi 店（みせ）はきれいです saat menjelaskan keadaan toko.",
+        "explanation": "Sebelum mempelajari pola ini, kenali dulu arti kata sifat. Kata sifat adalah kata yang menjelaskan ciri, kualitas, atau keadaan seseorang, benda, tempat, maupun pengalaman. Dalam bahasa Indonesia, contohnya besar, kecil, baru, mahal, enak, dan tenang. Dalam bahasa Jepang, kata sifat dapat digunakan untuk memberi keterangan langsung tentang topik yang sedang dibicarakan. Contohnya, 富士山（ふじさん）は高い（たかい）です berarti “Gunung Fuji tinggi”. Bagian 富士山（ふじさん）は menunjukkan hal yang dibicarakan, sedangkan 高い（たかい） menjelaskan sifatnya.<br><br><b>Dua kelompok kata sifat:</b><br><b>1. [KS-i]:</b> umumnya berakhir dengan bunyi い, misalnya 高い（たかい）= tinggi/mahal, 新しい（あたらしい）= baru, dan おいしい = enak.<br><b>2. [KS-na]:</b> misalnya 静か（しずか）= tenang, 便利（べんり）= praktis, dan きれい = bersih/cantik. Kelompok ini disebut [KS-na] karena memakai な saat menerangkan kata benda.<br><br><b>Hal penting:</b> ketika kata sifat berada di akhir kalimat sebelum です, kedua kelompok tidak memakai な. Karena itu kita mengatakan 静かです, bukan 静かなです. Contoh lainnya, 奈良（なら）は静か（しずか）です berarti “Nara tenang”.<br><br><b>Pengecualian:</b> きれい dan ゆうめい memang berakhir dengan bunyi い, tetapi termasuk [KS-na]. Jadi, bentuknya きれいな店（みせ） saat menerangkan kata benda, tetapi 店（みせ）はきれいです saat menjelaskan keadaan toko.",
         "examples": [
           {
             "kanji": "<ruby>富士山<rt>ふじさん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>いです。",
@@ -5212,7 +5212,7 @@
             "id": "Toko ini bersih."
           }
         ],
-        "displayPattern": "KB は [KS]-i／[KS]-na です — Menyatakan sifat atau keadaan",
+        "displayPattern": "KB は [KS-i]／[KS-na] です — Menyatakan sifat atau keadaan",
         "teachingSections": [
           {
             "heading": "Apa yang dimaksud kata sifat?",
@@ -5222,35 +5222,35 @@
             ]
           },
           {
-            "heading": "Apa perbedaan [KS]-i dan [KS]-na?",
+            "heading": "Apa perbedaan [KS-i] dan [KS-na]?",
             "paragraphs": [
-              "[KS]-i umumnya berakhir dengan bunyi い, misalnya 高い, 新しい, dan おいしい. [KS]-na mencakup kata seperti 静か, 便利, dan きれい. Nama kelompok ini membantu mengingat aturan penggunaannya.",
-              "Jangan hanya melihat huruf terakhir untuk menentukan kelompok. きれい berakhir dengan bunyi い, tetapi termasuk [KS]-na. Kata seperti ゆうめい juga termasuk [KS]-na."
+              "[KS-i] umumnya berakhir dengan bunyi い, misalnya 高い, 新しい, dan おいしい. [KS-na] mencakup kata seperti 静か, 便利, dan きれい. Nama kelompok ini membantu mengingat aturan penggunaannya.",
+              "Jangan hanya melihat huruf terakhir untuk menentukan kelompok. きれい berakhir dengan bunyi い, tetapi termasuk [KS-na]. Kata seperti ゆうめい juga termasuk [KS-na]."
             ],
             "points": [
-              "[KS]-i: 高いです, 新しいです.",
-              "[KS]-na: 静かです, 便利です, きれいです."
+              "[KS-i]: 高いです, 新しいです.",
+              "[KS-na]: 静かです, 便利です, きれいです."
             ]
           },
           {
             "heading": "Bagaimana jika kata sifat berada sebelum です?",
             "paragraphs": [
-              "Ketika kata sifat menjadi penjelas di akhir kalimat, kedua kelompok langsung diikuti です. [KS]-i tidak perlu diubah, dan [KS]-na tidak memakai な pada posisi ini.",
-              "Karena itu, bentuk yang benar adalah 静かです, bukan 静かなです. な hanya diperlukan ketika [KS]-na menerangkan kata benda secara langsung."
+              "Ketika kata sifat menjadi penjelas di akhir kalimat, kedua kelompok langsung diikuti です. [KS-i] tidak perlu diubah, dan [KS-na] tidak memakai な pada posisi ini.",
+              "Karena itu, bentuk yang benar adalah 静かです, bukan 静かなです. な hanya diperlukan ketika [KS-na] menerangkan kata benda secara langsung."
             ]
           }
         ],
         "mistakes": [
-          "Jangan menganggap semua kata yang berakhir dengan い termasuk [KS]-i. きれい dan ゆうめい termasuk [KS]-na.",
+          "Jangan menganggap semua kata yang berakhir dengan い termasuk [KS-i]. きれい dan ゆうめい termasuk [KS-na].",
           "Jangan menambahkan な sebelum です. Gunakan 静かです, bukan 静かなです.",
-          "Jangan mengira [KS]-na harus selalu memakai な. な dipakai ketika kata sifat itu berada tepat sebelum kata benda."
+          "Jangan mengira [KS-na] harus selalu memakai な. な dipakai ketika kata sifat itu berada tepat sebelum kata benda."
         ]
       },
       {
         "pattern": "い-adj くないです／な-adj じゃありません（negatif） — Tidak ...",
-        "formula": "[KS]-i: [[KS]-i tanpa い terakhir] + くないです。<br>[KS]-na: [[KS]-na] + じゃありません。<br>Pengecualian: いい → よくないです。",
+        "formula": "[KS-i]: [[KS-i] tanpa い terakhir] + くないです。<br>[KS-na]: [[KS-na]] + じゃありません。<br>Pengecualian: いい → よくないです。",
         "meaning": "Tidak ...",
-        "explanation": "Kalimat negatif digunakan ketika kita ingin mengatakan bahwa suatu benda atau tempat <b>tidak memiliki sifat tertentu</b>. Cara mengubahnya berbeda menurut kelompok kata sifat.<br><br><b>1. [KS]-i:</b> lepaskan huruf い paling akhir, lalu tambahkan くないです. Contohnya 高い（たかい） → 高くないです（たかくないです）= tidak mahal/tidak tinggi. Contoh lain, おいしい → おいしくないです = tidak enak. Jangan menambahkan じゃありません langsung setelah [KS]-i.<br><br><b>2. [KS]-na:</b> bentuk katanya tidak perlu diubah. Tambahkan じゃありません setelah kata sifat: 静か（しずか） → 静かじゃありません（しずかじゃありません）= tidak tenang. Bentuk ではありません memiliki arti yang sama, tetapi terdengar lebih formal daripada じゃありません.<br><br><b>Pengecualian yang perlu diingat:</b> いい (bagus/baik) berubah menjadi よくないです, bukan *いくないです. Perubahan ini tidak mengikuti rumus [KS]-i biasa, jadi sebaiknya hafalkan sebagai bentuk khusus.<br><br>Perhatikan bahwa yang dibuat negatif adalah sifatnya. Topik kalimat tetap sama: この本（ほん）は高くないです berarti “Buku ini tidak mahal”, bukan “bukan buku ini”.",
+        "explanation": "Kalimat negatif digunakan ketika kita ingin mengatakan bahwa suatu benda atau tempat <b>tidak memiliki sifat tertentu</b>. Cara mengubahnya berbeda menurut kelompok kata sifat.<br><br><b>1. [KS-i]:</b> lepaskan huruf い paling akhir, lalu tambahkan くないです. Contohnya 高い（たかい） → 高くないです（たかくないです）= tidak mahal/tidak tinggi. Contoh lain, おいしい → おいしくないです = tidak enak. Jangan menambahkan じゃありません langsung setelah [KS-i].<br><br><b>2. [KS-na]:</b> bentuk katanya tidak perlu diubah. Tambahkan じゃありません setelah kata sifat: 静か（しずか） → 静かじゃありません（しずかじゃありません）= tidak tenang. Bentuk ではありません memiliki arti yang sama, tetapi terdengar lebih formal daripada じゃありません.<br><br><b>Pengecualian yang perlu diingat:</b> いい (bagus/baik) berubah menjadi よくないです, bukan *いくないです. Perubahan ini tidak mengikuti rumus [KS-i] biasa, jadi sebaiknya hafalkan sebagai bentuk khusus.<br><br>Perhatikan bahwa yang dibuat negatif adalah sifatnya. Topik kalimat tetap sama: この本（ほん）は高くないです berarti “Buku ini tidak mahal”, bukan “bukan buku ini”.",
         "examples": [
           {
             "kanji": "この <ruby>本<rt>ほん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>くないです。",
@@ -5269,12 +5269,12 @@
             "id": "Kota ini tidak ramai."
           }
         ],
-        "displayPattern": "[KS]-i くないです／[KS]-na じゃありません — Menyangkal sifat",
+        "displayPattern": "[KS-i] くないです／[KS-na] じゃありません — Menyangkal sifat",
         "teachingSections": [
           {
-            "heading": "Bagaimana membuat [KS]-i menjadi negatif?",
+            "heading": "Bagaimana membuat [KS-i] menjadi negatif?",
             "paragraphs": [
-              "Untuk menyatakan “tidak ...” dengan [KS]-i, lepaskan huruf い yang paling akhir lalu tambahkan くないです. Jadi, 高い berubah menjadi 高くないです, yang berarti tidak mahal atau tidak tinggi sesuai konteks.",
+              "Untuk menyatakan “tidak ...” dengan [KS-i], lepaskan huruf い yang paling akhir lalu tambahkan くないです. Jadi, 高い berubah menjadi 高くないです, yang berarti tidak mahal atau tidak tinggi sesuai konteks.",
               "Bagian yang diubah adalah akhiran kata sifatnya, bukan kata benda atau topik di awal kalimat. Contohnya, この本は高くないです berarti buku ini tidak mahal."
             ],
             "points": [
@@ -5283,10 +5283,10 @@
             ]
           },
           {
-            "heading": "Bagaimana membuat [KS]-na menjadi negatif?",
+            "heading": "Bagaimana membuat [KS-na] menjadi negatif?",
             "paragraphs": [
-              "[KS]-na tidak mengubah bentuk katanya untuk menjadi negatif. Letakkan じゃありません setelah kata sifat, misalnya 静かじゃありません berarti tidak tenang.",
-              "Bentuk ではありません memiliki arti yang sama dan terdengar lebih formal. Pada pola dasar ini, kamu dapat mengenali keduanya sebagai bentuk negatif dari [KS]-na."
+              "[KS-na] tidak mengubah bentuk katanya untuk menjadi negatif. Letakkan じゃありません setelah kata sifat, misalnya 静かじゃありません berarti tidak tenang.",
+              "Bentuk ではありません memiliki arti yang sama dan terdengar lebih formal. Pada pola dasar ini, kamu dapat mengenali keduanya sebagai bentuk negatif dari [KS-na]."
             ]
           },
           {
@@ -5298,16 +5298,16 @@
           }
         ],
         "mistakes": [
-          "Jangan menambahkan じゃありません langsung setelah [KS]-i. 高い berubah menjadi 高くないです.",
-          "Jangan mengubah [KS]-na dengan cara [KS]-i. 静か menjadi 静かじゃありません, bukan 静かくないです.",
+          "Jangan menambahkan じゃありません langsung setelah [KS-i]. 高い berubah menjadi 高くないです.",
+          "Jangan mengubah [KS-na] dengan cara [KS-i]. 静か menjadi 静かじゃありません, bukan 静かくないです.",
           "Jangan menulis いくないです untuk kata いい. Bentuk negatifnya adalah よくないです."
         ]
       },
       {
         "pattern": "い-adj + N／な-adj + な + N（menerangkan kata benda） — N yang ...",
-        "formula": "[KS]-i: [[KS]-i] + [kata benda]。<br>[KS]-na: [[KS]-na] + な + [kata benda]。<br>Kalimat: [frasa kata sifat + N] + は + ... + です。",
+        "formula": "[KS-i]: [[KS-i]] + [kata benda]。<br>[KS-na]: [[KS-na]] + な + [kata benda]。<br>Kalimat: [frasa kata sifat + N] + は + ... + です。",
         "meaning": "N yang ...",
-        "explanation": "Kata sifat dapat diletakkan sebelum kata benda untuk menjelaskan benda yang dimaksud. Dalam bahasa Indonesia, kita mengatakan “mobil mahal”, “kota yang tenang”, atau “toko terkenal”. Dalam bahasa Jepang, kata sifat diletakkan <b>sebelum</b> kata benda, tetapi cara menyambungkannya berbeda menurut kelompoknya.<br><br><b>1. [KS]-i + kata benda:</b> letakkan kata sifat langsung di depan kata benda. Tidak perlu menambahkan な atau partikel lain. Contoh: 高い車（たかいくるま）= mobil mahal; 新しい本（あたらしいほん）= buku baru.<br><br><b>2. [KS]-na + な + kata benda:</b> tambahkan な di antara kata sifat dan kata benda. Contoh: 静かな町（しずかなまち）= kota yang tenang; きれいな店（みせ）= toko yang bersih; 有名（ゆうめい）な人（ひと）= orang terkenal.<br><br><b>Jangan tertukar dengan pola di akhir kalimat:</b> な hanya diperlukan ketika [KS]-na menerangkan kata benda. Bandingkan 静かな町です (kota yang tenang) dengan 町は静かです (kotanya tenang). Karena 静か berada sebelum kata benda 町 pada contoh pertama, な diperlukan. Pada contoh kedua, 静か berada sebelum です, jadi tidak memakai な.",
+        "explanation": "Kata sifat dapat diletakkan sebelum kata benda untuk menjelaskan benda yang dimaksud. Dalam bahasa Indonesia, kita mengatakan “mobil mahal”, “kota yang tenang”, atau “toko terkenal”. Dalam bahasa Jepang, kata sifat diletakkan <b>sebelum</b> kata benda, tetapi cara menyambungkannya berbeda menurut kelompoknya.<br><br><b>1. [KS-i] + kata benda:</b> letakkan kata sifat langsung di depan kata benda. Tidak perlu menambahkan な atau partikel lain. Contoh: 高い車（たかいくるま）= mobil mahal; 新しい本（あたらしいほん）= buku baru.<br><br><b>2. [KS-na] + な + kata benda:</b> tambahkan な di antara kata sifat dan kata benda. Contoh: 静かな町（しずかなまち）= kota yang tenang; きれいな店（みせ）= toko yang bersih; 有名（ゆうめい）な人（ひと）= orang terkenal.<br><br><b>Jangan tertukar dengan pola di akhir kalimat:</b> な hanya diperlukan ketika [KS-na] menerangkan kata benda. Bandingkan 静かな町です (kota yang tenang) dengan 町は静かです (kotanya tenang). Karena 静か berada sebelum kata benda 町 pada contoh pertama, な diperlukan. Pada contoh kedua, 静か berada sebelum です, jadi tidak memakai な.",
         "examples": [
           {
             "kanji": "<ruby>新<rt>あたら</rt></ruby>しい <ruby>車<rt>くるま</rt></ruby>です。",
@@ -5326,7 +5326,7 @@
             "id": "Ini adalah kamar yang kecil."
           }
         ],
-        "displayPattern": "[KS]-i + KB／[KS]-na + な + KB — Menerangkan kata benda",
+        "displayPattern": "[KS-i] + KB／[KS-na] + な + KB — Menerangkan kata benda",
         "teachingSections": [
           {
             "heading": "Bagaimana kata sifat menerangkan kata benda?",
@@ -5336,10 +5336,10 @@
             ]
           },
           {
-            "heading": "Bagaimana aturan [KS]-i?",
+            "heading": "Bagaimana aturan [KS-i]?",
             "paragraphs": [
-              "[KS]-i langsung diikuti kata benda tanpa tambahan apa pun. Contohnya, 新しい車 berarti mobil baru dan 高い本 berarti buku mahal.",
-              "Jangan menambahkan な setelah [KS]-i. Bentuk yang benar adalah 新しい車, bukan 新しいな車.",
+              "[KS-i] langsung diikuti kata benda tanpa tambahan apa pun. Contohnya, 新しい車 berarti mobil baru dan 高い本 berarti buku mahal.",
+              "Jangan menambahkan な setelah [KS-i]. Bentuk yang benar adalah 新しい車, bukan 新しいな車.",
               "Untuk menerjemahkan 小さい部屋, gunakan “kamar yang kecil” atau “kamar berukuran kecil”. Hindari terjemahan “kamar kecil” tanpa kata “yang”, karena dalam bahasa Indonesia ungkapan itu juga sering berarti toilet. Kata 小さい menerangkan ukuran kamar, bukan mengubah jenis tempatnya menjadi toilet."
             ],
             "points": [
@@ -5348,16 +5348,16 @@
             ]
           },
           {
-            "heading": "Bagaimana aturan [KS]-na?",
+            "heading": "Bagaimana aturan [KS-na]?",
             "paragraphs": [
-              "[KS]-na membutuhkan な sebelum kata benda. Contohnya, 静かな町 berarti kota yang tenang, 便利な店 berarti toko yang praktis, dan きれいな店 berarti toko yang bersih.",
+              "[KS-na] membutuhkan な sebelum kata benda. Contohnya, 静かな町 berarti kota yang tenang, 便利な店 berarti toko yang praktis, dan きれいな店 berarti toko yang bersih.",
               "Bandingkan dua posisi: 静かな町 (kota yang tenang) memakai な karena 静か menerangkan kata benda 町. Namun, 町は静かです tidak memakai な karena 静か berada di akhir kalimat sebelum です."
             ]
           }
         ],
         "mistakes": [
-          "Jangan menambahkan な setelah [KS]-i. Gunakan 小さい部屋.",
-          "Jangan menghilangkan な ketika [KS]-na menerangkan kata benda. Gunakan 静かな町.",
+          "Jangan menambahkan な setelah [KS-i]. Gunakan 小さい部屋.",
+          "Jangan menghilangkan な ketika [KS-na] menerangkan kata benda. Gunakan 静かな町.",
           "Jangan membawa aturan な sebelum kata benda ke akhir kalimat. 静かです adalah bentuk predikat yang benar."
         ]
       },
@@ -5408,19 +5408,19 @@
             "heading": "Di mana posisi kata keterangan?",
             "paragraphs": [
               "とても dan あまり diletakkan sebelum kata sifat yang diterangkan. Keduanya tidak ditempatkan setelah kata sifat.",
-              "Kata sifat tetap mengikuti aturan kelompoknya. Misalnya, とても便利です memakai [KS]-na tanpa な sebelum です, sedangkan あまり広くないです memakai bentuk negatif [KS]-i."
+              "Kata sifat tetap mengikuti aturan kelompoknya. Misalnya, とても便利です memakai [KS-na] tanpa な sebelum です, sedangkan あまり広くないです memakai bentuk negatif [KS-i]."
             ]
           }
         ],
         "mistakes": [
           "Jangan meletakkan とても setelah kata sifat. Bentuk yang benar adalah とても便利です.",
           "Jangan melupakan bentuk negatif setelah あまり pada pola dasar ini. Gunakan あまり広くないです.",
-          "Jangan menambahkan な sebelum です pada [KS]-na. Bentuknya とても静かです."
+          "Jangan menambahkan な sebelum です pada [KS-na]. Bentuknya とても静かです."
         ]
       },
       {
         "pattern": "N は どうですか（meminta kesan atau pendapat） — Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?",
-        "formula": "[Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。<br>Jawaban: [topik] + は + [[KS]-i／[KS]-na] + です。",
+        "formula": "[Benda/tempat/pengalaman yang sudah diketahui] + は + どうですか。<br>Jawaban: [topik] + は + [[KS-i]／[KS-na]] + です。",
         "meaning": "Bagaimana ...? / Bagaimana kesan atau pendapat tentang ...?",
         "explanation": "Pola どうですか digunakan untuk meminta kesan, pendapat, atau penilaian tentang sesuatu yang sudah diketahui, pernah dialami, dikunjungi, atau sedang dibicarakan. Dalam bahasa Indonesia, maknanya dapat berupa “Bagaimana ...?” atau “Bagaimana menurutmu tentang ...?”.<br><br><b>Susunan:</b> sebutkan hal yang ingin ditanyakan, tambahkan は, lalu どうですか. Contoh: 日本（にほん）の生活（せいかつ）はどうですか = Bagaimana kehidupan di Jepang? Lawan bicara dapat menjawab dengan kata sifat: とても楽（たの）しいです = sangat menyenangkan.<br><br><b>Bedakan dengan どんな + kata benda:</b> どうですか meminta kesan atau penilaian secara umum. Sementara itu, どんな町（まち）ですか meminta penjelasan tentang jenis atau karakteristik kota. Jadi, pertanyaan tentang pengalaman cocok memakai どうですか, sedangkan pertanyaan yang meminta gambaran ciri-ciri cocok memakai どんな + kata benda.",
         "examples": [
@@ -5473,9 +5473,9 @@
       },
       {
         "pattern": "N1 は どんな N2 ですか（menanyakan jenis atau karakteristik） — N1 itu N2 yang seperti apa? / Seperti apa ...?",
-        "formula": "[Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。<br>Jawaban: [topik] + は + [[KS]-i + N／[KS]-na + な + N] + です。<br>どんな harus langsung diikuti kata benda.",
+        "formula": "[Topik yang ingin dijelaskan] + は + どんな + [kategori kata benda] + ですか。<br>Jawaban: [topik] + は + [[KS-i] + N／[KS-na] + な + N] + です。<br>どんな harus langsung diikuti kata benda.",
         "meaning": "N1 itu N2 yang seperti apa? / Seperti apa ...?",
-        "explanation": "どんな digunakan untuk menanyakan <b>jenis, sifat, atau karakteristik</b> dari seseorang atau sesuatu. Polanya adalah どんな + kata benda. Kata benda setelah どんな menunjukkan kategori yang sedang ditanyakan, misalnya どんな町（まち） = kota seperti apa, どんな人（ひと） = orang seperti apa, dan どんな映画（えいが） = film seperti apa.<br><br><b>Cara menjawab:</b> jelaskan kategori tersebut menggunakan kata sifat dan kata benda. Contoh: 奈良（なら）はどんな町（まち）ですか = Nara kota seperti apa? Jawabannya 古い町（ふるいまち）です = kota tua. Jika memakai [KS]-na, ingat untuk menambahkan な sebelum kata benda: 親切（しんせつ）な人（ひと）です = orang yang baik hati.<br><br><b>Jangan tertukar:</b> どんな harus diikuti kata benda. Untuk menanyakan kesan secara umum tanpa menyebut kategori benda, gunakan どうですか. Misalnya, この町はどうですか = Bagaimana kota ini?",
+        "explanation": "どんな digunakan untuk menanyakan <b>jenis, sifat, atau karakteristik</b> dari seseorang atau sesuatu. Polanya adalah どんな + kata benda. Kata benda setelah どんな menunjukkan kategori yang sedang ditanyakan, misalnya どんな町（まち） = kota seperti apa, どんな人（ひと） = orang seperti apa, dan どんな映画（えいが） = film seperti apa.<br><br><b>Cara menjawab:</b> jelaskan kategori tersebut menggunakan kata sifat dan kata benda. Contoh: 奈良（なら）はどんな町（まち）ですか = Nara kota seperti apa? Jawabannya 古い町（ふるいまち）です = kota tua. Jika memakai [KS-na], ingat untuk menambahkan な sebelum kata benda: 親切（しんせつ）な人（ひと）です = orang yang baik hati.<br><br><b>Jangan tertukar:</b> どんな harus diikuti kata benda. Untuk menanyakan kesan secara umum tanpa menyebut kategori benda, gunakan どうですか. Misalnya, この町はどうですか = Bagaimana kota ini?",
         "examples": [
           {
             "kanji": "A: <ruby>奈良<rt>なら</rt></ruby>は どんな <ruby>町<rt>まち</rt></ruby>ですか。<br>B: <ruby>古<rt>ふる</rt></ruby>い <ruby>町<rt>まち</rt></ruby>です。",
@@ -5506,7 +5506,7 @@
           {
             "heading": "Bagaimana menyusun jawaban?",
             "paragraphs": [
-              "Jawaban biasanya menyebutkan kata sifat yang menerangkan kata benda tersebut. Jika menggunakan [KS]-i, letakkan langsung sebelum kata benda; jika menggunakan [KS]-na, tambahkan な.",
+              "Jawaban biasanya menyebutkan kata sifat yang menerangkan kata benda tersebut. Jika menggunakan [KS-i], letakkan langsung sebelum kata benda; jika menggunakan [KS-na], tambahkan な.",
               "Contohnya, 古い町です berarti kota tua, sedangkan 親切な人です berarti orang yang baik hati."
             ],
             "points": [
@@ -5564,7 +5564,7 @@
             "heading": "Bagaimana bentuk kalimatnya?",
             "paragraphs": [
               "Dalam bentuk sopan, pernyataan pertama dapat diakhiri dengan です／ます lalu disambung が sebelum pernyataan kedua. Misalnya, 静かですが、便利です dan 行きますが、時間がありません.",
-              "Untuk kata sifat [KS]-i, bentuknya juga dapat diikuti ですが, seperti おいしいですが、高いです. Perhatikan bahwa が di sini berada di antara dua pernyataan."
+              "Untuk kata sifat [KS-i], bentuknya juga dapat diikuti ですが, seperti おいしいですが、高いです. Perhatikan bahwa が di sini berada di antara dua pernyataan."
             ]
           },
           {
@@ -5945,13 +5945,13 @@
     "learningIntro": {
       "paragraphs": [
         "Pada bab ini, kamu akan belajar menjelaskan sifat dan keadaan seseorang, benda, tempat, atau pengalaman. Kata sifat adalah kata yang menerangkan ciri atau kondisi, misalnya besar, kecil, mahal, enak, baru, tenang, dan praktis.",
-        "Dalam bahasa Jepang, kata sifat dasar dibagi menjadi dua kelompok: [KS]-i dan [KS]-na. Keduanya dapat digunakan untuk menjelaskan topik di akhir kalimat, tetapi cara mengubah bentuk negatif dan cara menempatkannya sebelum kata benda berbeda.",
+        "Dalam bahasa Jepang, kata sifat dasar dibagi menjadi dua kelompok: [KS-i] dan [KS-na]. Keduanya dapat digunakan untuk menjelaskan topik di akhir kalimat, tetapi cara mengubah bentuk negatif dan cara menempatkannya sebelum kata benda berbeda.",
         "Kamu juga akan belajar memperkuat atau membatasi sifat dengan とても dan あまり, menanyakan kesan dengan どうですか, serta menanyakan jenis atau karakteristik dengan どんな. Di bagian lain, kamu akan menghubungkan pernyataan yang berlawanan dengan が dan menambahkan informasi dengan そして.",
         "Terakhir, kamu akan membedakan どれ dan どの ketika memilih benda. Kedua kata ini sama-sama berarti “yang mana”, tetapi どれ dapat berdiri sendiri, sedangkan どの harus langsung diikuti kata benda."
       ],
       "goals": [
         "Memahami fungsi kata sifat dalam menjelaskan ciri dan keadaan.",
-        "Membedakan [KS]-i dan [KS]-na ketika menjadi predikat.",
+        "Membedakan [KS-i] dan [KS-na] ketika menjadi predikat.",
         "Membentuk kalimat negatif untuk kedua kelompok kata sifat.",
         "Menggunakan kata sifat untuk menerangkan kata benda.",
         "Menggunakan とても dan あまり untuk menjelaskan tingkat sifat.",
@@ -5963,16 +5963,16 @@
     "learningConclusion": {
       "title": "Rangkuman Bab 8",
       "paragraphs": [
-        "Pada bab ini, kamu belajar bahwa kata sifat menjelaskan ciri atau keadaan. [KS]-i dan [KS]-na memiliki aturan berbeda ketika menjadi predikat, dibuat negatif, atau diletakkan sebelum kata benda.",
+        "Pada bab ini, kamu belajar bahwa kata sifat menjelaskan ciri atau keadaan. [KS-i] dan [KS-na] memiliki aturan berbeda ketika menjadi predikat, dibuat negatif, atau diletakkan sebelum kata benda.",
         "とても memperkuat sifat, sedangkan あまり pada pola dasar bab ini biasanya diikuti bentuk negatif untuk menyatakan “tidak terlalu”. どうですか menanyakan kesan, sedangkan どんな harus diikuti kata benda untuk menanyakan jenis atau karakteristik.",
         "Untuk menghubungkan informasi, が dapat berarti “tetapi” ketika menyambungkan dua pernyataan, sedangkan そして menambahkan informasi yang sejalan. Untuk memilih benda, gunakan どれ jika berdiri sendiri atau どの + kata benda."
       ],
       "keyPoints": [
         "Kata sifat menjelaskan ciri, kualitas, atau keadaan seseorang, benda, tempat, atau pengalaman.",
-        "[KS]-i di akhir kalimat diikuti です; [KS]-na di akhir kalimat juga langsung diikuti です tanpa な.",
-        "[KS]-i negatif dibentuk dengan mengganti い terakhir menjadi くないです; [KS]-na memakai じゃありません.",
+        "[KS-i] di akhir kalimat diikuti です; [KS-na] di akhir kalimat juga langsung diikuti です tanpa な.",
+        "[KS-i] negatif dibentuk dengan mengganti い terakhir menjadi くないです; [KS-na] memakai じゃありません.",
         "いい merupakan pengecualian: bentuk negatifnya よくないです.",
-        "Sebelum kata benda, [KS]-i langsung diikuti kata benda, sedangkan [KS]-na membutuhkan な.",
+        "Sebelum kata benda, [KS-i] langsung diikuti kata benda, sedangkan [KS-na] membutuhkan な.",
         "とても berarti sangat; あまり pada pola dasar ini biasanya dipakai dengan bentuk negatif.",
         "どうですか menanyakan kesan; どんな harus diikuti kata benda dan menanyakan jenis atau karakteristik.",
         "が dapat menghubungkan pernyataan dengan arti tetapi; そして menambahkan informasi sejalan.",
@@ -5984,13 +5984,13 @@
     "bab": 9,
     "level": "N5",
     "title": "Kesukaan dan Kemampuan",
-    "tips": "<b>が</b> dipakai untuk menandai hal yang disukai, dikuasai, dipahami, atau dimiliki pada pola pelajaran ini. <br><b>Frasa penting:</b> 好き・嫌い・上手・下手 adalah [KS]-na. <br><b>Kata keterangan:</b> よく, だいたい, 少し, あまり, ぜんぜん. あまり dan ぜんぜん umumnya dipakai bersama bentuk negatif. <br><b>どうして</b> menanyakan alasan; jawaban dapat diakhiri から.",
+    "tips": "<b>が</b> dipakai untuk menandai hal yang disukai, dikuasai, dipahami, atau dimiliki pada pola pelajaran ini. <br><b>Frasa penting:</b> 好き・嫌い・上手・下手 adalah [KS-na]. <br><b>Kata keterangan:</b> よく, だいたい, 少し, あまり, ぜんぜん. あまり dan ぜんぜん umumnya dipakai bersama bentuk negatif. <br><b>どうして</b> menanyakan alasan; jawaban dapat diakhiri から.",
     "grammar": [
       {
         "pattern": "N が 好きです／嫌いです — Menyukai/tidak menyukai N",
         "formula": "[Orang/topik] + は + [hal yang disukai/tidak disukai] + が + 好き／嫌い + です。<br>Tingkat: とても／少し + 好きです; あまり + 好きじゃありません。",
         "meaning": "Menyukai/tidak menyukai N",
-        "explanation": "好き dan 嫌い adalah [KS]-na yang menyatakan perasaan suka atau tidak suka. Hal yang disukai atau tidak disukai ditandai が, bukan を. Orang yang memiliki perasaan biasanya ditandai は. 嫌い sendiri sudah bermakna “tidak suka”; untuk mengatakan “tidak terlalu suka”, gunakan あまり好きじゃありません.",
+        "explanation": "好き dan 嫌い adalah [KS-na] yang menyatakan perasaan suka atau tidak suka. Hal yang disukai atau tidak disukai ditandai が, bukan を. Orang yang memiliki perasaan biasanya ditandai は. 嫌い sendiri sudah bermakna “tidak suka”; untuk mengatakan “tidak terlalu suka”, gunakan あまり好きじゃありません.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>音楽<rt>おんがく</rt></ruby>が <ruby>好<rt>す</rt></ruby>きです。",
@@ -6014,7 +6014,7 @@
           {
             "heading": "Mengapa memakai が setelah hal yang disukai?",
             "paragraphs": [
-              "好き (suka) dan 嫌い (tidak suka) adalah [KS]-na yang menyatakan perasaan. Hal yang disukai atau tidak disukai diletakkan sebelum が, sedangkan orang yang memiliki perasaan biasanya menjadi topik dengan は.",
+              "好き (suka) dan 嫌い (tidak suka) adalah [KS-na] yang menyatakan perasaan. Hal yang disukai atau tidak disukai diletakkan sebelum が, sedangkan orang yang memiliki perasaan biasanya menjadi topik dengan は.",
               "Contohnya, 私は音楽が好きです berarti saya suka musik. 私は menunjukkan orang yang memiliki perasaan, sedangkan 音楽が menunjukkan hal yang disukai."
             ]
           },
@@ -6040,7 +6040,7 @@
         ],
         "mistakes": [
           "Jangan memakai を untuk hal yang disukai pada pola ini. Gunakan 音楽が好きです.",
-          "Jangan menganggap 好きです berarti “suka” sebagai kata kerja; 好き adalah [KS]-na yang diikuti です.",
+          "Jangan menganggap 好きです berarti “suka” sebagai kata kerja; 好き adalah [KS-na] yang diikuti です.",
           "Jangan membuat 嫌いです menjadi negatif lagi jika maksudnya hanya “tidak suka”. 嫌い sudah memiliki arti tidak suka."
         ]
       },
@@ -6048,7 +6048,7 @@
         "pattern": "N が 上手です／下手です — Mahir/tidak mahir dalam N",
         "formula": "[Orang/topik] + は + [bidang/kegiatan] + が + 上手（じょうず）／下手（へた）+ です。",
         "meaning": "Mahir/tidak mahir dalam N",
-        "explanation": "上手 dan 下手 adalah [KS]-na. Bidang atau kegiatan yang dinilai kemampuannya ditandai が. 上手 berarti mahir/pandai, sedangkan 下手 berarti kurang mahir. Dalam percakapan, berhati-hatilah menyebut diri sendiri 上手 karena dapat terdengar menyombongkan diri; gunakan ungkapan yang lebih rendah hati bila perlu.",
+        "explanation": "上手 dan 下手 adalah [KS-na]. Bidang atau kegiatan yang dinilai kemampuannya ditandai が. 上手 berarti mahir/pandai, sedangkan 下手 berarti kurang mahir. Dalam percakapan, berhati-hatilah menyebut diri sendiri 上手 karena dapat terdengar menyombongkan diri; gunakan ungkapan yang lebih rendah hati bila perlu.",
         "examples": [
           {
             "kanji": "ミラーさんは <ruby>日本語<rt>にほんご</rt></ruby>が <ruby>上手<rt>じょうず</rt></ruby>です。",
@@ -6072,7 +6072,7 @@
           {
             "heading": "Apa arti 上手 dan 下手?",
             "paragraphs": [
-              "上手 (じょうず) berarti mahir atau pandai dalam suatu bidang, sedangkan 下手 (へた) berarti kurang mahir. Keduanya termasuk [KS]-na dan digunakan untuk menilai kemampuan seseorang dalam suatu kegiatan atau bidang.",
+              "上手 (じょうず) berarti mahir atau pandai dalam suatu bidang, sedangkan 下手 (へた) berarti kurang mahir. Keduanya termasuk [KS-na] dan digunakan untuk menilai kemampuan seseorang dalam suatu kegiatan atau bidang.",
               "Orang yang dinilai biasanya menjadi topik dengan は, sementara bidang atau kegiatan yang dinilai kemampuannya ditandai が. Contohnya, ミラーさんは日本語が上手です."
             ]
           },
@@ -6098,7 +6098,7 @@
         "mistakes": [
           "Jangan menukar 上手 dan 下手. 上手 berarti mahir, sedangkan 下手 berarti kurang mahir.",
           "Jangan menggunakan を setelah bidang kemampuan pada pola ini. Gunakan 日本語が上手です.",
-          "Jangan lupa bahwa 上手 dan 下手 termasuk [KS]-na; dalam posisi predikat bentuknya 上手です／下手です, tanpa な."
+          "Jangan lupa bahwa 上手 dan 下手 termasuk [KS-na]; dalam posisi predikat bentuknya 上手です／下手です, tanpa な."
         ]
       },
       {
@@ -6264,7 +6264,7 @@
           {
             "heading": "Bagaimana bentuk alasan yang diikuti から?",
             "paragraphs": [
-              "Untuk pemula, perhatikan bentuk yang muncul dalam kalimat. Kata kerja dapat diikuti から, kata sifat [KS]-i dapat diikuti から, sedangkan [KS]-na dan kata benda pada bentuk sopan biasanya memakai ですから.",
+              "Untuk pemula, perhatikan bentuk yang muncul dalam kalimat. Kata kerja dapat diikuti から, kata sifat [KS-i] dapat diikuti から, sedangkan [KS-na] dan kata benda pada bentuk sopan biasanya memakai ですから.",
               "Contohnya, 忙しいですから dan 日本語が好きですから. Bentuk ini menyampaikan alasan secara sopan. から juga dapat berarti “dari” pada pelajaran lain, jadi lihat hubungan makna dalam kalimat."
             ]
           }
@@ -6496,12 +6496,12 @@
     "learningConclusion": {
       "title": "Rangkuman Bab 9",
       "paragraphs": [
-        "Pada bab ini, kamu belajar bahwa hal yang disukai, bidang yang dikuasai, dan hal yang dipahami umumnya ditandai dengan が. Ungkapan 好き, 嫌い, 上手, dan 下手 berperilaku seperti [KS]-na, sedangkan 分かります merupakan kata kerja.",
+        "Pada bab ini, kamu belajar bahwa hal yang disukai, bidang yang dikuasai, dan hal yang dipahami umumnya ditandai dengan が. Ungkapan 好き, 嫌い, 上手, dan 下手 berperilaku seperti [KS-na], sedangkan 分かります merupakan kata kerja.",
         "あります digunakan untuk menyatakan memiliki atau adanya benda, waktu, janji, dan acara. Untuk orang atau hewan, gunakan います. Terakhir, から menghubungkan alasan dengan akibat, sedangkan どうして digunakan untuk menanyakan alasan."
       ],
       "keyPoints": [
-        "好き dan 嫌い adalah [KS]-na; hal yang disukai atau tidak disukai ditandai が.",
-        "上手 dan 下手 juga termasuk [KS]-na; bidang atau kegiatan yang dinilai ditandai が.",
+        "好き dan 嫌い adalah [KS-na]; hal yang disukai atau tidak disukai ditandai が.",
+        "上手 dan 下手 juga termasuk [KS-na]; bidang atau kegiatan yang dinilai ditandai が.",
         "分かります menyatakan pemahaman; hal yang dipahami ditandai が.",
         "よく／だいたい／少し dapat menjelaskan tingkat pemahaman; あまり／ぜんぜん biasanya diikuti bentuk negatif.",
         "あります dapat menyatakan memiliki atau adanya benda, waktu, janji, urusan, dan acara.",

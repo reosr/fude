@@ -291,16 +291,16 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
   }
   if (core.endsWith("と") && core.length > 1) {
     const before = core.slice(0, -1);
-    if (/(い|くない|くなかった|かった)$/u.test(before)) return "[KS]-i と";
-    if (/(な|だ|だった|じゃない|ではない)$/u.test(before)) return "[KS]-na と";
+    if (/(い|くない|くなかった|かった)$/u.test(before)) return "[KS-i] と";
+    if (/(な|だ|だった|じゃない|ではない)$/u.test(before)) return "[KS-na] と";
     if (isVerbLikeCore(before)) return `${abstractVerbPhrase(before)} と`;
     return "[Klausa] と";
   }
   if (core.endsWith("に") && core.length > 1) {
-    return adjectiveContext ? "[KS]-na に" : "[KB] に";
+    return adjectiveContext ? "[KS-na] に" : "[KB] に";
   }
   if (core.endsWith("く") && core.length > 1) {
-    return "[KS]-i く";
+    return "[KS-i] く";
   }
 
   const copulaNegatives = ["じゃありませんでした", "ではありませんでした", "じゃありません", "ではありません", "じゃなかった", "じゃないです", "じゃない", "ではない"];
@@ -327,7 +327,7 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
   const adjectiveEndings = ["くなかったです", "くないです", "かったです", "くて", "くない", "かった"];
   for (const ending of adjectiveEndings) {
     if (core.endsWith(ending) && core.length > ending.length) {
-      return `[KS]-i ${ending}`;
+      return `[KS-i] ${ending}`;
     }
   }
 
@@ -342,17 +342,17 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
   for (const ending of conjectureEndings) {
     if (core.endsWith(ending) && core.length > ending.length) {
       const stem = core.slice(0, -ending.length);
-      // Kata sifat + そうです／ようです／らしいです／みたいです memakai slot [KS]-i／[KS]-na,
+      // Kata sifat + そうです／ようです／らしいです／みたいです memakai slot [KS-i]／[KS-na],
       // bukan [Klausa] generik, supaya jelas bentuk apa yang menempel pada pola itu.
       const adjectiveSlotFor = (stemCore: string): string | null => {
         const base = stemCore.endsWith("な") ? stemCore.slice(0, -1) : stemCore;
-        if (NA_ADJECTIVE_STEMS.has(base) || NA_ADJECTIVE_STEMS.has(stemCore)) return "[KS]-na";
-        if (/い$/u.test(base)) return "[KS]-i";
+        if (NA_ADJECTIVE_STEMS.has(base) || NA_ADJECTIVE_STEMS.has(stemCore)) return "[KS-na]";
+        if (/い$/u.test(base)) return "[KS-i]";
         return null;
       };
       if (ending === "そうです") {
         const adjectiveSlot =
-          adjectiveSlotFor(stem) ?? (adjectiveContext ? "[KS]-i" : null);
+          adjectiveSlotFor(stem) ?? (adjectiveContext ? "[KS-i]" : null);
         if (adjectiveSlot) return `${adjectiveSlot} そうです`;
         const slot = /(いそう|なさそう|よさそう)$/u.test(stem) ? "KS" : "Klausa";
         return `[${slot}] そうです`;
@@ -366,10 +366,10 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
       }
       if (ending === "んです" || ending === "のです") {
         for (const suffix of ["くなかった", "かった", "くない"]) {
-          if (stem.endsWith(suffix)) return `[KS]-i ${suffix} ${ending}`;
+          if (stem.endsWith(suffix)) return `[KS-i] ${suffix} ${ending}`;
         }
-        if (/い$/u.test(stem)) return `[KS]-i ${ending}`;
-        if (/な$|だ$|だった$|じゃない$|ではない$/u.test(stem)) return `[KS]-na ${ending.replace(/^ん/, "なん")}`;
+        if (/い$/u.test(stem)) return `[KS-i] ${ending}`;
+        if (/な$|だ$|だった$|じゃない$|ではない$/u.test(stem)) return `[KS-na] ${ending.replace(/^ん/, "なん")}`;
         if (isVerbLikeCore(stem)) {
           const verb = abstractVerbPhrase(stem);
           return `${verb} ${ending}`;
@@ -383,14 +383,14 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
   if (core.endsWith("です") && core.length > 2) {
     const stem = core.slice(0, -2);
     if (isVerbLikeCore(stem)) return `${abstractVerbPhrase(stem)} です`;
-    if (/い$/u.test(stem) && !NA_ADJECTIVE_STEMS.has(stem)) return "[KS]-i です";
-    if (NA_ADJECTIVE_STEMS.has(stem) || adjectiveContext) return "[KS]-na です";
-    if (/い$/u.test(stem)) return "[KS]-i です";
+    if (/い$/u.test(stem) && !NA_ADJECTIVE_STEMS.has(stem)) return "[KS-i] です";
+    if (NA_ADJECTIVE_STEMS.has(stem) || adjectiveContext) return "[KS-na] です";
+    if (/い$/u.test(stem)) return "[KS-i] です";
     return "[KB] です";
   }
 
   if (adjectiveContext) return "[KS]";
-  if (/い$/u.test(core)) return "[KS]-i";
+  if (/い$/u.test(core)) return "[KS-i]";
   return "[KB]";
 }
 
@@ -403,8 +403,8 @@ function abstractModifier(core: string): string {
     const suffix = core.endsWith("の") ? "の" : "";
     return `[KB] ${suffix}`.trim();
   }
-  if (/な$/u.test(core) && core.length > 1) return "[KS]-na";
-  if (/[い]$/u.test(core) && core.length > 1) return "[KS]-i";
+  if (/な$/u.test(core) && core.length > 1) return "[KS-na]";
+  if (/[い]$/u.test(core) && core.length > 1) return "[KS-i]";
   if (isVerbLikeCore(core)) return abstractVerbPhrase(core);
   return "[KB]";
 }
@@ -441,7 +441,7 @@ function abstractRelation(core: string): string {
       const adjectiveBefore = isAdjectiveLike(before);
       if (ending === "から") {
         if (/(て|で)$/u.test(before)) return "[KK～て] から";
-        if (adjectiveBefore) return `[KS]-i から`;
+        if (adjectiveBefore) return `[KS-i] から`;
         if (/(です|ます)$/u.test(before) || before.length <= 4 && !isVerbLikeCore(before)) return "[KB] から";
         if (isVerbLikeCore(before)) return `[KK] から`;
         return "[KB] から";
@@ -451,16 +451,16 @@ function abstractRelation(core: string): string {
         return `[KB] の ${ending}`;
       }
       if (ending === "場合は" || ending === "ときは" || ending === "とき") {
-        if (adjectiveBefore) return `[KS]-i ${ending}`;
+        if (adjectiveBefore) return `[KS-i] ${ending}`;
         if (isVerbLikeCore(before)) return `[KK] ${ending}`;
         return `[KB] の ${ending}`;
       }
       if (ending === "たら" || ending === "れば" || ending === "ば" || ending === "なら" || ending === "ても" || ending === "でも" || ending === "ながら") {
-        if (adjectiveBefore) return `[KS]-i ${ending}`;
+        if (adjectiveBefore) return `[KS-i] ${ending}`;
         return `[KK] ${ending}`;
       }
       if (ending === "ので" || ending === "のに") {
-        if (adjectiveBefore) return `[KS]-i ${ending}`;
+        if (adjectiveBefore) return `[KS-i] ${ending}`;
         if (isVerbLikeCore(before)) return `[KK] ${ending}`;
         return `[Klausa] ${ending}`;
       }
@@ -503,10 +503,10 @@ function abstractReason(core: string): string {
       const stem = core.slice(0, -ending.length);
       if (isVerbLikeCore(stem) || /(たい|たくない|たかった|たくなかった)$/.test(stem)) return `[KK] ${ending}`;
       for (const suffix of ["くなかった", "かった", "くない"]) {
-        if (stem.endsWith(suffix)) return `[KS]-i ${suffix}${ending}`;
+        if (stem.endsWith(suffix)) return `[KS-i] ${suffix}${ending}`;
       }
-      if (/い$/u.test(stem)) return `[KS]-i ${ending}`;
-      if (NA_ADJECTIVE_STEMS.has(stem)) return `[KS]-na なん${ending.slice(1)}`;
+      if (/い$/u.test(stem)) return `[KS-i] ${ending}`;
+      if (NA_ADJECTIVE_STEMS.has(stem)) return `[KS-na] なん${ending.slice(1)}`;
       return `[KK] ${ending}`;
     }
   }
@@ -514,20 +514,20 @@ function abstractReason(core: string): string {
     if (core.endsWith(ending) && core.length > ending.length) {
       const before = core.slice(0, -ending.length);
       if (ending === "て" || ending === "で") {
-        if (before.endsWith("く")) return "[KS]-i くて";
+        if (before.endsWith("く")) return "[KS-i] くて";
         return "[KK～て]";
       }
       if (ending === "し") {
-        if (isAdjectiveLike(before)) return "[KS]-i し";
+        if (isAdjectiveLike(before)) return "[KS-i] し";
         if (before.endsWith("だ")) {
           const stem = before.slice(0, -1);
-          if (NA_ADJECTIVE_STEMS.has(stem)) return "[KS]-na し";
+          if (NA_ADJECTIVE_STEMS.has(stem)) return "[KS-na] し";
           return "[KB] し";
         }
         return "[KK] し";
       }
       if (ending === "から" || ending === "ので" || ending === "のに" || ending === "たら" || ending === "れば" || ending === "ば" || ending === "なら" || ending === "ても" || ending === "でも") {
-        if (isAdjectiveLike(before)) return `[KS]-i ${ending}`;
+        if (isAdjectiveLike(before)) return `[KS-i] ${ending}`;
         if (isVerbLikeCore(before)) return `[KK] ${ending}`;
         return `[Klausa] ${ending}`;
       }
@@ -551,9 +551,9 @@ function abstractTime(core: string): string {
     const index = core.indexOf("とき");
     const before = core.slice(0, index);
     const after = core.slice(index);
-    if (NA_ADJECTIVE_STEMS.has(before.replace(/な$/u, ""))) return `[KS]-na ${after}`;
+    if (NA_ADJECTIVE_STEMS.has(before.replace(/な$/u, ""))) return `[KS-na] ${after}`;
     if (before && isVerbLikeCore(before)) return `${abstractVerbPhrase(before)} ${after}`;
-    if (isAdjectiveLike(before)) return `[KS]-i ${after}`;
+    if (isAdjectiveLike(before)) return `[KS-i] ${after}`;
     if (before) return `[KB] の ${after}`;
     return after;
   }

@@ -940,11 +940,11 @@
     "bab": 12,
     "level": "N5",
     "title": "Perbandingan dan Cuaca",
-    "tips": "<b>URUTAN MATERI INTI BAB 12</b><br>Mulai dengan bentuk lampau kata sifat dan kata benda, lalu pelajari perbandingan dua hal dan hal yang paling dalam satu kelompok.<br><br><b>Perubahan lampau:</b><br>[KS]-i: ～い → ～かったです; negatif: ～くなかったです.<br>[KS]-na/kata benda: ～です → ～でした; negatif: ～じゃありませんでした (lebih formal: ～ではありませんでした).<br><br><b>Perbandingan:</b> より menandai pembanding; どちらが memilih di antara dua hal; ほうが menandai pilihan yang lebih; いちばん menunjukkan tingkat tertinggi dalam kelompok. Bentuk どちらも berarti “keduanya” dan merupakan ungkapan pendukung.",
+    "tips": "<b>URUTAN MATERI INTI BAB 12</b><br>Mulai dengan bentuk lampau kata sifat dan kata benda, lalu pelajari perbandingan dua hal dan hal yang paling dalam satu kelompok.<br><br><b>Perubahan lampau:</b><br>[KS-i]: ～い → ～かったです; negatif: ～くなかったです.<br>[KS-na]/kata benda: ～です → ～でした; negatif: ～じゃありませんでした (lebih formal: ～ではありませんでした).<br><br><b>Perbandingan:</b> より menandai pembanding; どちらが memilih di antara dua hal; ほうが menandai pilihan yang lebih; いちばん menunjukkan tingkat tertinggi dalam kelompok. Bentuk どちらも berarti “keduanya” dan merupakan ungkapan pendukung.",
     "grammar": [
       {
         "pattern": "い-adjektiva／な-adjektiva／N：bentuk lampau positif dan negatif — Menyatakan keadaan atau identitas pada masa lampau",
-        "formula": "<b>[KS]-i:</b> ～い → ～かったです (lampau positif); ～い → ～くなかったです (lampau negatif).<br><b>[KS]-na:</b> ～でした; negatif ～じゃありませんでした／～ではありませんでした.<br><b>Kata benda:</b> N + でした; negatif N + じゃありませんでした／ではありませんでした.<br><b>Pengecualian:</b> いい berubah menjadi よかったです (positif lampau) dan よくなかったです (negatif lampau), bukan いかったです.",
+        "formula": "<b>[KS-i]:</b> ～い → ～かったです (lampau positif); ～い → ～くなかったです (lampau negatif).<br><b>[KS-na]:</b> ～でした; negatif ～じゃありませんでした／～ではありませんでした.<br><b>Kata benda:</b> N + でした; negatif N + じゃありませんでした／ではありませんでした.<br><b>Pengecualian:</b> いい berubah menjadi よかったです (positif lampau) dan よくなかったです (negatif lampau), bukan いかったです.",
         "table": {
           "title": "RUMUS / PERUBAHAN",
           "headers": [
@@ -954,12 +954,12 @@
           ],
           "rows": [
             [
-              "[KS]-i",
+              "[KS-i]",
               "～い → <b>～かったです</b><br>Contoh: <ruby>寒<rt>さむ</rt></ruby>い → <ruby>寒<rt>さむ</rt></ruby>かったです",
               "～い → <b>～くなかったです</b><br>Contoh: <ruby>寒<rt>さむ</rt></ruby>い → <ruby>寒<rt>さむ</rt></ruby>くなかったです"
             ],
             [
-              "[KS]-na",
+              "[KS-na]",
               "～<b>でした</b><br>Contoh: <ruby>静<rt>しず</rt></ruby>か → <ruby>静<rt>しず</rt></ruby>かでした",
               "～<b>じゃありませんでした</b><br>Lebih formal: ～ではありませんでした<br>Contoh: <ruby>静<rt>しず</rt></ruby>か → <ruby>静<rt>しず</rt></ruby>かじゃありませんでした"
             ],
@@ -974,26 +974,26 @@
               "いい → <b>よくなかったです</b>"
             ]
           ],
-          "note": "Jangan menambahkan でした setelah [KS]-i: yang salah 寒いでした, yang benar 寒かったです."
+          "note": "Jangan menambahkan でした setelah [KS-i]: yang salah 寒いでした, yang benar 寒かったです."
         },
         "meaning": "Menyatakan keadaan atau identitas pada masa lampau",
-        "explanation": "Untuk menceritakan keadaan atau identitas pada masa lalu, bentuk akhir [KS]-i, [KS]-na, dan kata benda berubah. [KS]-i memakai perubahan かった／くなかった, sedangkan [KS]-na dan kata benda memakai でした atau bentuk negatif じゃありませんでした／ではありませんでした.",
+        "explanation": "Untuk menceritakan keadaan atau identitas pada masa lalu, bentuk akhir [KS-i], [KS-na], dan kata benda berubah. [KS-i] memakai perubahan かった／くなかった, sedangkan [KS-na] dan kata benda memakai でした atau bentuk negatif じゃありませんでした／ではありませんでした.",
         "examples": [
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>寒<rt>さむ</rt></ruby>かったです。",
-            "id": "Kemarin dingin. ([KS]-i, lampau positif)"
+            "id": "Kemarin dingin. ([KS-i], lampau positif)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>寒<rt>さむ</rt></ruby>くなかったです。",
-            "id": "Kemarin tidak dingin. ([KS]-i, lampau negatif)"
+            "id": "Kemarin tidak dingin. ([KS-i], lampau negatif)"
           },
           {
             "kanji": "<ruby>京都<rt>きょうと</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かでした。",
-            "id": "Kyoto tenang. ([KS]-na, lampau positif)"
+            "id": "Kyoto tenang. ([KS-na], lampau positif)"
           },
           {
             "kanji": "<ruby>京都<rt>きょうと</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かじゃありませんでした。",
-            "id": "Kyoto tidak tenang. ([KS]-na, lampau negatif)"
+            "id": "Kyoto tidak tenang. ([KS-na], lampau negatif)"
           },
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みでした。",
@@ -1012,17 +1012,17 @@
             "id": "Cuaca kemarin tidak bagus. (いい→よくなかったです)"
           }
         ],
-        "displayPattern": "[KS]-i, [KS]-na, dan kata benda — Bentuk lampau positif dan negatif",
+        "displayPattern": "[KS-i], [KS-na], dan kata benda — Bentuk lampau positif dan negatif",
         "teachingSections": [
           {
             "heading": "Apa yang dimaksud bentuk lampau?",
             "paragraphs": [
               "Bentuk lampau digunakan ketika kamu ingin menceritakan keadaan atau identitas yang berlaku pada waktu sebelumnya. Misalnya, “Kemarin dingin”, “Kyoto dahulu tenang”, atau “Kemarin adalah hari libur”.",
-              "Bahasa Jepang mengubah bagian akhir kalimat sesuai jenis katanya. Karena itu, sebelum membentuk kalimat lampau, kenali dulu apakah kata yang digunakan termasuk [KS]-i, [KS]-na, atau kata benda."
+              "Bahasa Jepang mengubah bagian akhir kalimat sesuai jenis katanya. Karena itu, sebelum membentuk kalimat lampau, kenali dulu apakah kata yang digunakan termasuk [KS-i], [KS-na], atau kata benda."
             ]
           },
           {
-            "heading": "Mengubah [KS]-i menjadi lampau",
+            "heading": "Mengubah [KS-i] menjadi lampau",
             "points": [
               "Untuk bentuk positif lampau, buang い paling akhir lalu tambahkan かったです. Contoh: 寒い menjadi 寒かったです (dingin → dahulu/kemarin dingin).",
               "Untuk bentuk negatif lampau, ubah い terakhir menjadi くなかったです. Contoh: 寒い menjadi 寒くなかったです (tidak dingin pada waktu itu).",
@@ -1031,23 +1031,23 @@
             ]
           },
           {
-            "heading": "Mengubah [KS]-na dan kata benda",
+            "heading": "Mengubah [KS-na] dan kata benda",
             "paragraphs": [
-              "Untuk [KS]-na, gunakan [KS]-na + でした dalam bentuk positif lampau. Contoh: 静かでした (dahulu/kemarin tenang). Untuk bentuk negatif, gunakan 静かじゃありませんでした atau bentuk lebih formal 静かではありませんでした.",
+              "Untuk [KS-na], gunakan [KS-na] + でした dalam bentuk positif lampau. Contoh: 静かでした (dahulu/kemarin tenang). Untuk bentuk negatif, gunakan 静かじゃありませんでした atau bentuk lebih formal 静かではありませんでした.",
               "Kata benda juga memakai でした untuk positif lampau: 休みでした (kemarin adalah hari libur). Bentuk negatifnya 休みじゃありませんでした atau 休みではありませんでした.",
-              "Perhatikan perbedaannya: [KS]-na dan kata benda tidak mengubah bagian akhir menjadi かった. Keduanya menggunakan でした atau bentuk negatif じゃありませんでした／ではありませんでした."
+              "Perhatikan perbedaannya: [KS-na] dan kata benda tidak mengubah bagian akhir menjadi かった. Keduanya menggunakan でした atau bentuk negatif じゃありませんでした／ではありませんでした."
             ]
           }
         ],
         "mistakes": [
-          "Jangan mengubah [KS]-na menjadi bentuk かった. Perubahan かった／くなかった digunakan untuk [KS]-i.",
+          "Jangan mengubah [KS-na] menjadi bentuk かった. Perubahan かった／くなかった digunakan untuk [KS-i].",
           "Jangan menambahkan です setelah かった atau くなかった. Bentuk sopannya sudah lengkap.",
           "Jangan menulis いかったです untuk いい. Bentuk lampau yang benar adalah よかったです, sedangkan negatif lampaunya よくなかったです."
         ]
       },
       {
         "pattern": "N1 は N2 より A です — N1 lebih ... daripada N2",
-        "formula": "hal yang dibandingkan + は + standar pembanding + より + kata sifat + です。<br>N1 は N2 より + [KS]-i／[KS]-na + です。",
+        "formula": "hal yang dibandingkan + は + standar pembanding + より + kata sifat + です。<br>N1 は N2 より + [KS-i]／[KS-na] + です。",
         "meaning": "N1 lebih ... daripada N2",
         "explanation": "Pola ini membandingkan dua hal. KB1 adalah hal yang sedang dinilai, sedangkan KB2 adalah standar pembanding yang diikuti より. Kata sifat setelahnya menjelaskan sifat yang dimiliki KB1 dibandingkan KB2.",
         "examples": [
@@ -1115,7 +1115,7 @@
       },
       {
         "pattern": "【Pengayaan perbandingan】N1 は N2 ほど Aくないです／Aじゃありません — N1 tidak se-... N2 / N1 tidak se-A seperti N2",
-        "formula": "Untuk [KS]-i: [N1] + は + [N2] + ほど + [[KS]-i tanpa い] + くないです。<br>Untuk [KS]-na: [N1] + は + [N2] + ほど + [[KS]-na] + じゃありません。<br>Lebih formal: [KS]-na + ではありません。",
+        "formula": "Untuk [KS-i]: [N1] + は + [N2] + ほど + [[KS-i] tanpa い] + くないです。<br>Untuk [KS-na]: [N1] + は + [N2] + ほど + [[KS-na]] + じゃありません。<br>Lebih formal: [KS-na] + ではありません。",
         "meaning": "N1 tidak se-... N2 / N1 tidak se-A seperti N2",
         "explanation": "ほど digunakan bersama predikat negatif untuk menyatakan bahwa tingkat sifat suatu hal tidak mencapai tingkat hal pembanding. Pola ini melengkapi より, tetapi tetap merupakan bagian pengayaan agar tidak tertukar dengan pola perbandingan inti.",
         "examples": [
@@ -1158,10 +1158,10 @@
             ]
           },
           {
-            "heading": "Cara membentuknya dengan [KS]-i dan [KS]-na",
+            "heading": "Cara membentuknya dengan [KS-i] dan [KS-na]",
             "points": [
-              "Untuk [KS]-i, letakkan ほど setelah pembanding, lalu ubah kata sifat menjadi bentuk negatif くないです. Contoh: 速い menjadi 速くないです.",
-              "Untuk [KS]-na, letakkan [KS]-na setelah ほど lalu gunakan じゃありません atau bentuk lebih formal ではありません. Contoh: 便利じゃありません.",
+              "Untuk [KS-i], letakkan ほど setelah pembanding, lalu ubah kata sifat menjadi bentuk negatif くないです. Contoh: 速い menjadi 速くないです.",
+              "Untuk [KS-na], letakkan [KS-na] setelah ほど lalu gunakan じゃありません atau bentuk lebih formal ではありません. Contoh: 便利じゃありません.",
               "Pada pola ini, jangan menambahkan な sebelum じゃありません. Bentuknya 便利じゃありません, bukan 便利なじゃありません."
             ]
           },
@@ -1176,8 +1176,8 @@
         ],
         "mistakes": [
           "Jangan memakai bentuk positif setelah ほど pada pola ini. Predikatnya harus berbentuk negatif.",
-          "Jangan lupa mengubah [KS]-i menjadi くないです. Bentuk seperti ほど速いです tidak menyampaikan arti “tidak secepat”.",
-          "Jangan menambahkan な sebelum bentuk negatif [KS]-na. Gunakan 便利じゃありません atau 便利ではありません."
+          "Jangan lupa mengubah [KS-i] menjadi くないです. Bentuk seperti ほど速いです tidak menyampaikan arti “tidak secepat”.",
+          "Jangan menambahkan な sebelum bentuk negatif [KS-na]. Gunakan 便利じゃありません atau 便利ではありません."
         ]
       },
       {
@@ -1823,13 +1823,13 @@
     "intro": {
       "paragraphs": [
         "Pada bab ini, kamu akan belajar menceritakan keadaan atau identitas pada masa lalu, lalu membandingkan dua hal atau lebih. Misalnya, kamu ingin mengatakan bahwa kemarin cuacanya dingin, suatu tempat dahulu tenang, kereta lebih cepat daripada bus, atau satu buah paling kamu sukai.",
-        "Untuk bentuk lampau, bahasa Jepang memiliki aturan yang berbeda antara [KS]-i, [KS]-na, dan kata benda. Kamu akan mempelajari bentuk positif dan negatifnya, termasuk perubahan khusus pada kata いい.",
+        "Untuk bentuk lampau, bahasa Jepang memiliki aturan yang berbeda antara [KS-i], [KS-na], dan kata benda. Kamu akan mempelajari bentuk positif dan negatifnya, termasuk perubahan khusus pada kata いい.",
         "Setelah itu, kamu akan belajar menyatakan perbandingan dengan より, menanyakan mana yang lebih di antara dua pilihan dengan どちら, serta menyatakan yang paling dalam suatu kelompok dengan いちばん. Ada pula ungkapan pendukung ほど dan まだ; keduanya diberi penjelasan terpisah agar tidak tertukar dengan pola inti.",
         "Kunci bab ini adalah mengenali jenis kata dan jumlah pilihan yang sedang dibicarakan. Dengan begitu, kamu bisa memilih bentuk lampau, pembanding, atau kata tanya yang tepat."
       ],
       "goals": [
-        "Membentuk [KS]-i dalam bentuk lampau positif dan negatif.",
-        "Membentuk [KS]-na dan kata benda dalam bentuk lampau positif dan negatif.",
+        "Membentuk [KS-i] dalam bentuk lampau positif dan negatif.",
+        "Membentuk [KS-na] dan kata benda dalam bentuk lampau positif dan negatif.",
         "Mengingat pengecualian perubahan いい menjadi よかった／よくなかった.",
         "Membandingkan dua hal dengan より.",
         "Memahami ungkapan pengayaan ほど + bentuk negatif.",
@@ -1841,13 +1841,13 @@
     "conclusion": {
       "title": "Rangkuman Bab 12",
       "paragraphs": [
-        "Untuk bentuk lampau, [KS]-i mengubah い menjadi かった atau くなかった. [KS]-na dan kata benda memakai でした untuk bentuk positif, serta じゃありませんでした／ではありませんでした untuk bentuk negatif. Kata いい memiliki bentuk khusus: よかった dan よくなかった.",
+        "Untuk bentuk lampau, [KS-i] mengubah い menjadi かった atau くなかった. [KS-na] dan kata benda memakai でした untuk bentuk positif, serta じゃありませんでした／ではありませんでした untuk bentuk negatif. Kata いい memiliki bentuk khusus: よかった dan よくなかった.",
         "Dalam perbandingan, より menunjukkan standar pembanding sehingga pola N1 は N2 より A です berarti N1 lebih A daripada N2. Untuk dua pilihan, gunakan どちら dan jawab dengan のほうが; untuk memilih yang paling dalam suatu kelompok, gunakan で dan いちばん.",
         "Ungkapan pendukung ほど + bentuk negatif menyatakan “tidak se-...”, sedangkan まだ dapat berarti “masih” atau “belum” tergantung bentuk setelahnya. Pelajari keduanya sebagai pelengkap setelah memahami pola inti."
       ],
       "keyPoints": [
-        "[KS]-i lampau positif: ～かったです; lampau negatif: ～くなかったです.",
-        "[KS]-na dan kata benda lampau positif: ～でした; lampau negatif: ～じゃありませんでした／～ではありませんでした.",
+        "[KS-i] lampau positif: ～かったです; lampau negatif: ～くなかったです.",
+        "[KS-na] dan kata benda lampau positif: ～でした; lampau negatif: ～じゃありませんでした／～ではありませんでした.",
         "いい berubah menjadi よかったです dan よくなかったです.",
         "より mengikuti standar pembanding: N1 は N2 より A です.",
         "ほど dengan predikat negatif berarti “tidak se-...”.",
@@ -1861,13 +1861,13 @@
     "bab": 13,
     "level": "N5",
     "title": "Keinginan dan Tujuan",
-    "tips": "<b>URUTAN MATERI INTI BAB 13</b><br>Pelajari keinginan terhadap benda, keinginan melakukan tindakan, lalu tujuan pergi/datang/pulang ke suatu tempat.<br><br><b>Perbedaan utama:</b> ほしいです dipakai untuk benda yang ingin dimiliki; ～たいです dipakai untuk tindakan yang ingin dilakukan. Keduanya berubah seperti [KS]-i: positif, negatif, lampau, dan negatif lampau.<br><b>Tujuan perpindahan:</b> Vます<ruby>形<rt>けい</rt></ruby> tanpa ます + に + <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります. Kata benda kegiatan seperti <ruby>買い物<rt>かいもの</rt></ruby> juga dapat diikuti に.",
+    "tips": "<b>URUTAN MATERI INTI BAB 13</b><br>Pelajari keinginan terhadap benda, keinginan melakukan tindakan, lalu tujuan pergi/datang/pulang ke suatu tempat.<br><br><b>Perbedaan utama:</b> ほしいです dipakai untuk benda yang ingin dimiliki; ～たいです dipakai untuk tindakan yang ingin dilakukan. Keduanya berubah seperti [KS-i]: positif, negatif, lampau, dan negatif lampau.<br><b>Tujuan perpindahan:</b> Vます<ruby>形<rt>けい</rt></ruby> tanpa ます + に + <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります. Kata benda kegiatan seperti <ruby>買い物<rt>かいもの</rt></ruby> juga dapat diikuti に.",
     "grammar": [
       {
         "pattern": "N が ほしいです（keinginan terhadap benda） — Ingin memiliki atau mendapatkan suatu benda",
         "formula": "orang/topik + は + benda yang diinginkan + が + ほしいです。<br>Negatif: Nがほしくないです。 Lampau: Nがほしかったです。 Negatif lampau: Nがほしくなかったです。",
         "meaning": "Ingin memiliki atau mendapatkan suatu benda",
-        "explanation": "ほしい adalah [KS]-i yang menyatakan keinginan terhadap benda. Benda yang diinginkan ditandai dengan が, bukan を. Bentuknya berubah seperti [KS]-i: ほしい → ほしくない → ほしかった → ほしくなかった. Pola ini terutama menyatakan keinginan pembicara; untuk menyimpulkan keinginan orang ketiga, bahasa Jepang biasanya memakai bentuk lain yang dipelajari kemudian.",
+        "explanation": "ほしい adalah [KS-i] yang menyatakan keinginan terhadap benda. Benda yang diinginkan ditandai dengan が, bukan を. Bentuknya berubah seperti [KS-i]: ほしい → ほしくない → ほしかった → ほしくなかった. Pola ini terutama menyatakan keinginan pembicara; untuk menyimpulkan keinginan orang ketiga, bahasa Jepang biasanya memakai bentuk lain yang dipelajari kemudian.",
         "examples": [
           {
             "kanji": "<ruby>新<rt>あたら</rt></ruby>しい <ruby>自転車<rt>じてんしゃ</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しいです。",
@@ -1918,7 +1918,7 @@
           {
             "heading": "Mengubah ほしい menjadi negatif dan lampau",
             "points": [
-              "ほしい termasuk [KS]-i, sehingga perubahan akhirnya mengikuti pola [KS]-i. Positif: ほしいです (ingin); negatif: ほしくないです (tidak ingin).",
+              "ほしい termasuk [KS-i], sehingga perubahan akhirnya mengikuti pola [KS-i]. Positif: ほしいです (ingin); negatif: ほしくないです (tidak ingin).",
               "Untuk lampau positif, ubah い menjadi かった: ほしかったです (dahulu ingin). Untuk lampau negatif, gunakan ほしくなかったです (dahulu tidak ingin).",
               "Perhatikan bahwa yang berubah adalah kata ほしい, bukan kata benda sebelumnya. Contohnya, <ruby>去年<rt>きょねん</rt></ruby>は <ruby>車<rt>くるま</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しかったです berarti “Tahun lalu saya ingin mobil”."
             ]
@@ -1934,7 +1934,7 @@
         "pattern": "Vます-stem + たいです（keinginan melakukan tindakan） — Ingin melakukan suatu tindakan",
         "formula": "ambil kata kerja bentuk ます → hilangkan ます → tambahkan たいです。<br><ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べたいです。<br>Negatif: Vます-stem + たくないです。 Lampau: Vます-stem + たかったです。 Negatif lampau: Vます-stem + たくなかったです。",
         "meaning": "Ingin melakukan suatu tindakan",
-        "explanation": "Untuk membentuk ～たい, ambil pangkal kata kerja bentuk ます lalu tambahkan たいです. Misalnya 飲みます → 飲みたいです. Bentuk ～たい berkonjugasi seperti [KS]-i, sehingga dapat menjadi ～たくない, ～たかった, dan ～たくなかった. Objek tindakan biasanya tetap memakai を, meskipun が dapat muncul dalam konteks tertentu. Bentuk ini terutama digunakan untuk keinginan pembicara atau pertanyaan langsung kepada lawan bicara.",
+        "explanation": "Untuk membentuk ～たい, ambil pangkal kata kerja bentuk ます lalu tambahkan たいです. Misalnya 飲みます → 飲みたいです. Bentuk ～たい berkonjugasi seperti [KS-i], sehingga dapat menjadi ～たくない, ～たかった, dan ～たくなかった. Objek tindakan biasanya tetap memakai を, meskipun が dapat muncul dalam konteks tertentu. Bentuk ini terutama digunakan untuk keinginan pembicara atau pertanyaan langsung kepada lawan bicara.",
         "examples": [
           {
             "kanji": "<ruby>日本<rt>にほん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きたいです。",
@@ -1983,7 +1983,7 @@
             "points": [
               "Mulailah dari kata kerja bentuk ます. Hilangkan bagian ます, kemudian tambahkan たいです. Contoh: <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べたいです; <ruby>飲<rt>の</rt></ruby>みます → <ruby>飲<rt>の</rt></ruby>みたいです.",
               "Untuk kata kerja tidak beraturan, bentuknya juga mengikuti pangkalnya: します → したいです dan <ruby>来<rt>き</rt></ruby>ます → <ruby>来<rt>き</rt></ruby>たいです (きたいです).",
-              "～たい berubah seperti [KS]-i. Bentuk negatifnya ～たくないです, lampau positifnya ～たかったです, dan lampau negatifnya ～たくなかったです. Misalnya、<ruby>食<rt>た</rt></ruby>べたい → <ruby>食<rt>た</rt></ruby>べたくない."
+              "～たい berubah seperti [KS-i]. Bentuk negatifnya ～たくないです, lampau positifnya ～たかったです, dan lampau negatifnya ～たくなかったです. Misalnya、<ruby>食<rt>た</rt></ruby>べたい → <ruby>食<rt>た</rt></ruby>べたくない."
             ]
           },
           {
@@ -1996,7 +1996,7 @@
         ],
         "mistakes": [
           "Jangan menambahkan たい langsung setelah bentuk lengkap ます. Hilangkan ます terlebih dahulu: <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べたいです, bukan <ruby>食<rt>た</rt></ruby>べますたいです.",
-          "Jangan mengubah ～たい dengan aturan kata kerja biasa. ～たい berperilaku seperti [KS]-i: たくない, たかった, dan たくなかった.",
+          "Jangan mengubah ～たい dengan aturan kata kerja biasa. ～たい berperilaku seperti [KS-i]: たくない, たかった, dan たくなかった.",
           "Jangan tertukar antara benda yang diinginkan dan tindakan yang ingin dilakukan. “Ingin sepeda” memakai Nがほしい; “ingin membeli sepeda” memakai <ruby>自転車<rt>じてんしゃ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いたい."
         ]
       },
@@ -2505,14 +2505,14 @@
     "conclusion": {
       "title": "Rangkuman Bab 13",
       "paragraphs": [
-        "Untuk menyatakan ingin memiliki benda, gunakan N が ほしいです. Benda yang diinginkan ditandai dengan が. Karena ほしい termasuk [KS]-i, bentuknya dapat berubah menjadi ほしくない, ほしかった, dan ほしくなかった.",
-        "Untuk menyatakan ingin melakukan tindakan, gunakan pangkal kata kerja bentuk ます + たいです. Bentuk ～たい juga berubah seperti [KS]-i. Ingat bahwa ほしい berbicara tentang benda yang diinginkan, sedangkan ～たい berbicara tentang tindakan yang ingin dilakukan.",
+        "Untuk menyatakan ingin memiliki benda, gunakan N が ほしいです. Benda yang diinginkan ditandai dengan が. Karena ほしい termasuk [KS-i], bentuknya dapat berubah menjadi ほしくない, ほしかった, dan ほしくなかった.",
+        "Untuk menyatakan ingin melakukan tindakan, gunakan pangkal kata kerja bentuk ます + たいです. Bentuk ～たい juga berubah seperti [KS-i]. Ingat bahwa ほしい berbicara tentang benda yang diinginkan, sedangkan ～たい berbicara tentang tindakan yang ingin dilakukan.",
         "Untuk menyebutkan tujuan perpindahan, gunakan tempat + へ／に, lalu tujuan tindakan + に, kemudian <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります. Sementara itu, kata tanya + か membentuk kata tak tentu seperti <ruby>何<rt>なに</rt></ruby>か (sesuatu), どこか (suatu tempat), dan だれか (seseorang)."
       ],
       "keyPoints": [
         "ほしいです: ingin memiliki atau mendapatkan benda; benda yang diinginkan memakai が.",
         "たいです: ingin melakukan tindakan; dibentuk dari pangkal Vます + たいです.",
-        "ほしい dan たい berubah seperti [KS]-i: ～くない, ～かった, ～くなかった.",
+        "ほしい dan たい berubah seperti [KS-i]: ～くない, ～かった, ～くなかった.",
         "Tujuan tindakan: pangkal Vます + に + <ruby>行<rt>い</rt></ruby>きます／<ruby>来<rt>き</rt></ruby>ます／<ruby>帰<rt>かえ</rt></ruby>ります.",
         "Kata benda kegiatan juga dapat diikuti に, misalnya <ruby>買い物<rt>かいもの</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます.",
         "へ／に menandai tujuan tempat; に setelah Vます-stem atau kata benda menandai tujuan tindakan.",
@@ -4143,7 +4143,7 @@
     "bab": 16,
     "level": "N5",
     "title": "Urutan Kegiatan dan Penghubung",
-    "tips": "<b>URUTAN MATERI INTI BAB 16</b><br>Bab ini menggabungkan bentuk て untuk menyusun urutan kegiatan, menjelaskan tindakan yang dilakukan setelah tindakan lain, dan menghubungkan deskripsi.<br><br><b>Perubahan untuk menyambungkan sifat:</b><br>[KS]-i: ～い → ～くて。<br>[KS]-na: tambahkan で (tanpa な).<br>Kata benda: tambahkan で.<br><br><b>Perbedaan:</b> Vて、Vて menyambungkan beberapa langkah; Vてから menegaskan tindakan pertama selesai dahulu sebelum tindakan kedua. Penggunaan Vて untuk menyatakan alasan merupakan pengayaan, bukan pola inti dalam daftar silabus Bab 16.",
+    "tips": "<b>URUTAN MATERI INTI BAB 16</b><br>Bab ini menggabungkan bentuk て untuk menyusun urutan kegiatan, menjelaskan tindakan yang dilakukan setelah tindakan lain, dan menghubungkan deskripsi.<br><br><b>Perubahan untuk menyambungkan sifat:</b><br>[KS-i]: ～い → ～くて。<br>[KS-na]: tambahkan で (tanpa な).<br>Kata benda: tambahkan で.<br><br><b>Perbedaan:</b> Vて、Vて menyambungkan beberapa langkah; Vてから menegaskan tindakan pertama selesai dahulu sebelum tindakan kedua. Penggunaan Vて untuk menyatakan alasan merupakan pengayaan, bukan pola inti dalam daftar silabus Bab 16.",
     "grammar": [
       {
         "pattern": "Vて、Vて、～（rangkaian kegiatan） — Melakukan V1, lalu V2, kemudian V3",
@@ -4278,22 +4278,22 @@
         ]
       },
       {
-        "pattern": "[KS]-i くて／[KS]-na で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan ...",
-        "formula": "<b>[KS]-i:</b> hilangkan い + くて (高い→高くて)。<br><b>[KS]-na:</b> hilangkan な + で (静かな→静かで)。<br><b>Kata benda:</b> N + で。<br>Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya.",
+        "pattern": "[KS-i] くて／[KS-na] で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan ...",
+        "formula": "<b>[KS-i]:</b> hilangkan い + くて (高い→高くて)。<br><b>[KS-na]:</b> hilangkan な + で (静かな→静かで)。<br><b>Kata benda:</b> N + で。<br>Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya.",
         "meaning": "Menghubungkan dua sifat atau keterangan: ... dan ...",
-        "explanation": "Gunakan くて untuk menghubungkan dua keterangan dari [KS]-i. Untuk [KS]-na, gunakan で tanpa な; untuk kata benda, tambahkan で. Bentuk ini menggabungkan keterangan tentang subjek yang sama. Jangan memakai くて setelah [KS]-na atau menambahkan な sebelum で.",
+        "explanation": "Gunakan くて untuk menghubungkan dua keterangan dari [KS-i]. Untuk [KS-na], gunakan で tanpa な; untuk kata benda, tambahkan で. Bentuk ini menggabungkan keterangan tentang subjek yang sama. Jangan memakai くて setelah [KS-na] atau menambahkan な sebelum で.",
         "examples": [
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かで、きれいです。",
-            "id": "Kota ini tenang dan indah. ([KS]-na)"
+            "id": "Kota ini tenang dan indah. ([KS-na])"
           },
           {
             "kanji": "あの <ruby>店<rt>みせ</rt></ruby>は <ruby>安<rt>やす</rt></ruby>くて、おいしいです。",
-            "id": "Toko itu murah dan makanannya enak. ([KS]-i)"
+            "id": "Toko itu murah dan makanannya enak. ([KS-i])"
           },
           {
             "kanji": "<ruby>山田<rt>やまだ</rt></ruby>さんは <ruby>親切<rt>しんせつ</rt></ruby>で、<ruby>元気<rt>げんき</rt></ruby>です。",
-            "id": "Yamada baik hati dan bersemangat. ([KS]-na)"
+            "id": "Yamada baik hati dan bersemangat. ([KS-na])"
           },
           {
             "kanji": "<ruby>父<rt>ちち</rt></ruby>は <ruby>会社員<rt>かいしゃいん</rt></ruby>で、<ruby>母<rt>はは</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>です。",
@@ -4301,11 +4301,11 @@
           },
           {
             "kanji": "この <ruby>公園<rt>こうえん</rt></ruby>は <ruby>広<rt>ひろ</rt></ruby>くて、きれいです。",
-            "id": "Taman ini luas dan indah. ([KS]-i)"
+            "id": "Taman ini luas dan indah. ([KS-i])"
           },
           {
             "kanji": "あの <ruby>人<rt>ひと</rt></ruby>は <ruby>親切<rt>しんせつ</rt></ruby>で、<ruby>明<rt>あか</rt></ruby>るいです。",
-            "id": "Orang itu baik hati dan ceria. ([KS]-na dan [KS]-i)"
+            "id": "Orang itu baik hati dan ceria. ([KS-na] dan [KS-i])"
           },
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>医者<rt>いしゃ</rt></ruby>で、<ruby>奥<rt>おく</rt></ruby>さんは <ruby>先生<rt>せんせい</rt></ruby>です。",
@@ -4317,21 +4317,21 @@
             "heading": "Mengapa kata sifat dan kata benda perlu diubah bentuknya?",
             "paragraphs": [
               "Ketika ingin menyampaikan dua keterangan dalam satu kalimat, bahasa Jepang tidak selalu mengulang です setelah setiap keterangan. Bentuk akhir kata sifat atau kata benda perlu diubah agar bisa disambungkan dengan bagian berikutnya.",
-              "Cara menyambungkannya berbeda menurut jenis kata. [KS]-i memakai くて, sedangkan [KS]-na dan kata benda memakai で."
+              "Cara menyambungkannya berbeda menurut jenis kata. [KS-i] memakai くて, sedangkan [KS-na] dan kata benda memakai で."
             ]
           },
           {
-            "heading": "Cara menghubungkan [KS]-i",
+            "heading": "Cara menghubungkan [KS-i]",
             "points": [
-              "Untuk [KS]-i, hilangkan い pada bentuk dasarnya lalu tambahkan くて. Contoh: 安い → 安くて, 高い → 高くて, おいしい → おいしくて.",
+              "Untuk [KS-i], hilangkan い pada bentuk dasarnya lalu tambahkan くて. Contoh: 安い → 安くて, 高い → 高くて, おいしい → おいしくて.",
               "Ada bentuk khusus yang perlu diingat: いい berubah menjadi よくて, bukan *いくて.",
               "Setelah bentuk くて, lanjutkan dengan keterangan berikutnya. Contoh: あの店は安くて、おいしいです berarti toko itu murah dan makanannya enak."
             ]
           },
           {
-            "heading": "Cara menghubungkan [KS]-na dan kata benda",
+            "heading": "Cara menghubungkan [KS-na] dan kata benda",
             "points": [
-              "Untuk [KS]-na, hilangkan な yang biasanya dipakai sebelum kata benda, lalu tambahkan で. Contoh: 静かな → 静かで dan 親切な → 親切で.",
+              "Untuk [KS-na], hilangkan な yang biasanya dipakai sebelum kata benda, lalu tambahkan で. Contoh: 静かな → 静かで dan 親切な → 親切で.",
               "Untuk kata benda, langsung tambahkan で. Contoh: 会社員 → 会社員で.",
               "Bentuk で dapat menghubungkan dua keterangan tentang satu hal, seperti 静かで、きれいです, atau menyambungkan dua klausa, seperti 父は会社員で、母は先生です."
             ]
@@ -4340,19 +4340,19 @@
             "heading": "Apa bedanya bentuk sambung ini dengan bentuk biasa?",
             "paragraphs": [
               "くて dan で di sini berfungsi menyambungkan keterangan atau klausa. Bentuk tersebut bukan berarti semua kalimat setelahnya harus memakai kata sifat; bagian berikutnya bisa berupa keterangan lain atau klausa baru.",
-              "Perhatikan jenis katanya sebelum mengubah bentuk. Jangan memakai くて untuk [KS]-na atau menambahkan な sebelum で."
+              "Perhatikan jenis katanya sebelum mengubah bentuk. Jangan memakai くて untuk [KS-na] atau menambahkan な sebelum で."
             ]
           }
         ],
         "mistakes": [
-          "Jangan mempertahankan い pada [KS]-i sebelum menambahkan くて. 安い menjadi 安くて, bukan *安いくて.",
+          "Jangan mempertahankan い pada [KS-i] sebelum menambahkan くて. 安い menjadi 安くて, bukan *安いくて.",
           "Jangan memakai な sebelum で. 静かな menjadi 静かで, bukan *静かなで.",
           "Jangan memakai くて untuk kata benda. Kata benda disambungkan dengan で."
         ]
       },
       {
         "pattern": "N1 は N2 が A です — Kalau mengenai N1, N2-nya bersifat ...",
-        "formula": "topik + は + bagian/ciri yang dibicarakan + が + kata sifat + です。<br>N1 は N2 が + [KS]-i／[KS]-na + です。",
+        "formula": "topik + は + bagian/ciri yang dibicarakan + が + kata sifat + です。<br>N1 は N2 が + [KS-i]／[KS-na] + です。",
         "meaning": "Kalau mengenai N1, N2-nya bersifat ...",
         "explanation": "N1 menandai topik besar yang sedang dibicarakan, sedangkan N2 + が menandai bagian, ciri, atau hal yang dimiliki N1 dan dijelaskan oleh kata sifat. Pola ini sering dipakai untuk menjelaskan anggota tubuh, tinggi badan, jumlah orang, atau karakteristik suatu tempat. Jangan menganggap N2 sebagai objek langsung; pada pola ini が menandai hal yang memiliki sifat tersebut.",
         "examples": [
@@ -4406,7 +4406,7 @@
             "points": [
               "Tentukan orang atau hal yang ingin dibicarakan, lalu letakkan sebagai N1 dan tambahkan は.",
               "Tentukan bagian, ciri, atau hal yang ingin dijelaskan, lalu letakkan sebagai N2 dan tambahkan が.",
-              "Pilih kata sifat yang sesuai dengan N2. Gunakan bentuk sopan ～いです untuk [KS]-i atau ～です setelah [KS]-na.",
+              "Pilih kata sifat yang sesuai dengan N2. Gunakan bentuk sopan ～いです untuk [KS-i] atau ～です setelah [KS-na].",
               "Bacalah kembali kalimatnya sebagai “Kalau mengenai N1, N2-nya ...” agar hubungan topik dan bagian yang dijelaskan lebih mudah dipahami."
             ]
           }
@@ -6817,10 +6817,10 @@
         ]
       },
       {
-        "pattern": "[KS]-i くなります／[KS]-na・N になります — Menjadi ... / mengalami perubahan keadaan",
-        "formula": "<b>[KS]-i:</b> hilangkan い + く + なります (寒い→寒くなります)。<br><b>[KS]-na:</b> kata sifat + に + なります (元気→元気になります)。<br><b>Kata benda:</b> N + に + なります (医者→医者になります)。",
+        "pattern": "[KS-i] くなります／[KS-na]・N になります — Menjadi ... / mengalami perubahan keadaan",
+        "formula": "<b>[KS-i]:</b> hilangkan い + く + なります (寒い→寒くなります)。<br><b>[KS-na]:</b> kata sifat + に + なります (元気→元気になります)。<br><b>Kata benda:</b> N + に + なります (医者→医者になります)。",
         "meaning": "Menjadi ... / mengalami perubahan keadaan",
-        "explanation": "なります menyatakan bahwa suatu keadaan berubah. Untuk [KS]-i, ubah い menjadi く lalu tambahkan なります. Untuk [KS]-na dan kata benda, tambahkan に sebelum なります. Bentuk waktu kata kerja なります dapat berubah sesuai konteks: なります (sekarang/masa depan), なりました (sudah menjadi), なりません (tidak menjadi).",
+        "explanation": "なります menyatakan bahwa suatu keadaan berubah. Untuk [KS-i], ubah い menjadi く lalu tambahkan なります. Untuk [KS-na] dan kata benda, tambahkan に sebelum なります. Bentuk waktu kata kerja なります dapat berubah sesuai konteks: なります (sekarang/masa depan), なりました (sudah menjadi), なりません (tidak menjadi).",
         "examples": [
           {
             "kanji": "<ruby>寒<rt>さむ</rt></ruby>く なりました。",
@@ -6856,21 +6856,21 @@
             "heading": "Menyatakan perubahan keadaan",
             "paragraphs": [
               "なります berarti “menjadi” atau menunjukkan bahwa suatu keadaan berubah. Pola ini dipakai ketika ingin menjelaskan perubahan sifat, keadaan, atau status seseorang maupun sesuatu.",
-              "Cara membentuknya bergantung pada jenis kata yang mendahuluinya. [KS]-i memakai bentuk く, sedangkan [KS]-na dan kata benda memakai に."
+              "Cara membentuknya bergantung pada jenis kata yang mendahuluinya. [KS-i] memakai bentuk く, sedangkan [KS-na] dan kata benda memakai に."
             ]
           },
           {
-            "heading": "Perubahan dari [KS]-i",
+            "heading": "Perubahan dari [KS-i]",
             "points": [
-              "Hilangkan い pada [KS]-i, lalu tambahkan くなります.",
+              "Hilangkan い pada [KS-i], lalu tambahkan くなります.",
               "Contoh: 寒い → 寒くなります, 暖かい → 暖かくなります, dan 高い → 高くなります.",
               "Jika ingin menceritakan perubahan yang sudah terjadi, ubah なります menjadi なりました, misalnya 寒くなりました."
             ]
           },
           {
-            "heading": "Perubahan dari [KS]-na dan kata benda",
+            "heading": "Perubahan dari [KS-na] dan kata benda",
             "points": [
-              "Untuk [KS]-na, tambahkan に sebelum なります. Contoh: 元気 → 元気になります dan 上手 → 上手になります.",
+              "Untuk [KS-na], tambahkan に sebelum なります. Contoh: 元気 → 元気になります dan 上手 → 上手になります.",
               "Untuk kata benda, gunakan pola N + に + なります. Contoh: 医者 → 医者になります.",
               "Bentuk lampau dibentuk pada kata kerja なります, bukan pada kata sifat atau kata benda di depannya: 医者になりました berarti sudah menjadi dokter."
             ]
@@ -6878,14 +6878,14 @@
           {
             "heading": "Bandingkan tiga jenis perubahan",
             "paragraphs": [
-              "[KS]-i: 寒い → 寒くなります. [KS]-na: 元気 → 元気になります. Kata benda: 医者 → 医者になります.",
+              "[KS-i]: 寒い → 寒くなります. [KS-na]: 元気 → 元気になります. Kata benda: 医者 → 医者になります.",
               "Ketiganya sama-sama menunjukkan perubahan, tetapi penghubungnya berbeda. Pastikan kamu mengenali jenis kata sebelum memilih く atau に."
             ]
           }
         ],
         "mistakes": [
-          "Jangan menambahkan に setelah [KS]-i. Bentuk yang benar adalah 寒くなります.",
-          "Jangan mengubah [KS]-na menjadi く. Bentuk yang benar adalah 元気になります.",
+          "Jangan menambahkan に setelah [KS-i]. Bentuk yang benar adalah 寒くなります.",
+          "Jangan mengubah [KS-na] menjadi く. Bentuk yang benar adalah 元気になります.",
           "Jangan menambahkan な setelah kata benda sebelum に. Gunakan 医者になります."
         ]
       }
@@ -7321,7 +7321,7 @@
     "bab": 20,
     "level": "N5",
     "title": "Gaya Biasa dalam Percakapan",
-    "tips": "<b>URUTAN MATERI INTI BAB 20</b><br>Bab 20 berfokus pada pembentukan 普通形 (bentuk biasa) dan perbedaan 丁寧体 (gaya sopan です／ます) dengan 普通体 (gaya biasa untuk hubungan akrab).<br><br><b>Ingat:</b> bentuk biasa bukan hanya kata kerja. [KS]-i, [KS]-na, dan kata benda juga memiliki bentuk biasa positif/negatif serta nonlampau/lampau. Pada [KS]-na dan kata benda, bentuk positif nonlampau menggunakan だ dalam klausa biasa; だ tidak dipakai setelah [KS]-i atau kata kerja.<br><br><b>Batas materi:</b> pola 普通形 + と思います, と言います, dan でしょう adalah materi Bab 21, bukan Bab 20. Pola tersebut tidak dicantumkan sebagai grammar inti bab ini.",
+    "tips": "<b>URUTAN MATERI INTI BAB 20</b><br>Bab 20 berfokus pada pembentukan 普通形 (bentuk biasa) dan perbedaan 丁寧体 (gaya sopan です／ます) dengan 普通体 (gaya biasa untuk hubungan akrab).<br><br><b>Ingat:</b> bentuk biasa bukan hanya kata kerja. [KS-i], [KS-na], dan kata benda juga memiliki bentuk biasa positif/negatif serta nonlampau/lampau. Pada [KS-na] dan kata benda, bentuk positif nonlampau menggunakan だ dalam klausa biasa; だ tidak dipakai setelah [KS-i] atau kata kerja.<br><br><b>Batas materi:</b> pola 普通形 + と思います, と言います, dan でしょう adalah materi Bab 21, bukan Bab 20. Pola tersebut tidak dicantumkan sebagai grammar inti bab ini.",
     "grammar": [
       {
         "pattern": "Kata kerja 普通形（bentuk biasa） — Mengubah kata kerja sopan ます menjadi bentuk biasa",
@@ -7391,10 +7391,10 @@
         ]
       },
       {
-        "pattern": "[KS]-i 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa",
+        "pattern": "[KS-i] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa",
         "formula": "<b>Nonlampau positif:</b> ～い (高い)。<br><b>Nonlampau negatif:</b> ～くない (高くない)。<br><b>Lampau positif:</b> ～かった (高かった)。<br><b>Lampau negatif:</b> ～くなかった (高くなかった)。<br><b>Pengecualian:</b> いい → よくない／よかった／よくなかった.",
         "meaning": "Menyatakan sifat dengan gaya biasa",
-        "explanation": "[KS]-i tidak memakai だ pada bentuk biasa positif nonlampau. Untuk negatif, ubah い menjadi くない; untuk lampau positif ubah menjadi かった; untuk lampau negatif menjadi くなかった. Bentuk sopan dapat memakai です setelah い／くない／かった／くなかった, tetapi dalam bentuk biasa です dihilangkan. Kata sifat いい merupakan pengecualian: bentuk lainnya memakai よく-, yaitu よくない、よかった、よくなかった.",
+        "explanation": "[KS-i] tidak memakai だ pada bentuk biasa positif nonlampau. Untuk negatif, ubah い menjadi くない; untuk lampau positif ubah menjadi かった; untuk lampau negatif menjadi くなかった. Bentuk sopan dapat memakai です setelah い／くない／かった／くなかった, tetapi dalam bentuk biasa です dihilangkan. Kata sifat いい merupakan pengecualian: bentuk lainnya memakai よく-, yaitu よくない、よかった、よくなかった.",
         "examples": [
           {
             "kanji": "この <ruby>本<rt>ほん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>い。",
@@ -7427,19 +7427,19 @@
         ],
         "teachingSections": [
           {
-            "heading": "Empat bentuk biasa [KS]-i",
+            "heading": "Empat bentuk biasa [KS-i]",
             "points": [
-              "Positif nonlampau: pertahankan bentuk [KS]-i, misalnya 高い.",
+              "Positif nonlampau: pertahankan bentuk [KS-i], misalnya 高い.",
               "Negatif nonlampau: ubah い menjadi くない, misalnya 高くない.",
               "Positif lampau: ubah い menjadi かった, misalnya 高かった.",
               "Negatif lampau: ubah い menjadi くなかった, misalnya 高くなかった."
             ]
           },
           {
-            "heading": "Mengapa [KS]-i tidak memakai だ?",
+            "heading": "Mengapa [KS-i] tidak memakai だ?",
             "paragraphs": [
-              "[KS]-i sudah dapat menjadi predikat dalam bentuk biasa tanpa tambahan だ. Karena itu, この本は高い sudah merupakan kalimat lengkap yang berarti “Buku ini mahal”.",
-              "Jika ingin memakai gaya sopan, tambahkan です setelah bentuk [KS]-i: 高いです, 高くないです, 高かったです, atau 高くなかったです. Namun, dalam bentuk biasa, です dihilangkan."
+              "[KS-i] sudah dapat menjadi predikat dalam bentuk biasa tanpa tambahan だ. Karena itu, この本は高い sudah merupakan kalimat lengkap yang berarti “Buku ini mahal”.",
+              "Jika ingin memakai gaya sopan, tambahkan です setelah bentuk [KS-i]: 高いです, 高くないです, 高かったです, atau 高くなかったです. Namun, dalam bentuk biasa, です dihilangkan."
             ]
           },
           {
@@ -7451,16 +7451,16 @@
           }
         ],
         "mistakes": [
-          "Jangan menambahkan だ setelah [KS]-i. Bentuk biasa positifnya cukup 高い.",
-          "Jangan mengubah [KS]-i negatif dengan menambahkan ない langsung. Ubah い menjadi くない.",
+          "Jangan menambahkan だ setelah [KS-i]. Bentuk biasa positifnya cukup 高い.",
+          "Jangan mengubah [KS-i] negatif dengan menambahkan ない langsung. Ubah い menjadi くない.",
           "Jangan lupa perubahan khusus いい → よくない／よかった／よくなかった."
         ]
       },
       {
-        "pattern": "[KS]-na 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa",
+        "pattern": "[KS-na] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa",
         "formula": "<b>Nonlampau positif:</b> ～だ (静かだ)。<br><b>Nonlampau negatif:</b> ～じゃない (静かじゃない)。<br><b>Lampau positif:</b> ～だった (静かだった)。<br><b>Lampau negatif:</b> ～じゃなかった (静かじゃなかった)。<br>Bentuk lebih formal/tertulis untuk negatif: ～ではない／～ではなかった。",
         "meaning": "Menyatakan sifat dengan gaya biasa",
-        "explanation": "[KS]-na berbeda dari [KS]-i: bentuk positif nonlampau membutuhkan だ jika menjadi predikat dalam kalimat biasa. Bentuk negatifnya じゃない, lampau positif だった, dan lampau negatif じゃなかった. Jangan menggunakan な sebelum だ ketika kata sifat menjadi predikat; な hanya dipakai ketika menerangkan kata benda, misalnya 静かな町.",
+        "explanation": "[KS-na] berbeda dari [KS-i]: bentuk positif nonlampau membutuhkan だ jika menjadi predikat dalam kalimat biasa. Bentuk negatifnya じゃない, lampau positif だった, dan lampau negatif じゃなかった. Jangan menggunakan な sebelum だ ketika kata sifat menjadi predikat; な hanya dipakai ketika menerangkan kata benda, misalnya 静かな町.",
         "examples": [
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かだ。",
@@ -7493,7 +7493,7 @@
         ],
         "teachingSections": [
           {
-            "heading": "Empat bentuk biasa [KS]-na",
+            "heading": "Empat bentuk biasa [KS-na]",
             "points": [
               "Positif nonlampau: tambahkan だ, misalnya 静かだ.",
               "Negatif nonlampau: gunakan じゃない, misalnya 静かじゃない.",
@@ -7502,22 +7502,22 @@
             ]
           },
           {
-            "heading": "Mengapa [KS]-na menggunakan だ?",
+            "heading": "Mengapa [KS-na] menggunakan だ?",
             "paragraphs": [
-              "Berbeda dari [KS]-i, [KS]-na membutuhkan だ ketika menjadi predikat positif nonlampau dalam bentuk biasa. Jadi, この町は静かだ adalah kalimat lengkap yang berarti “Kota ini tenang”.",
+              "Berbeda dari [KS-i], [KS-na] membutuhkan だ ketika menjadi predikat positif nonlampau dalam bentuk biasa. Jadi, この町は静かだ adalah kalimat lengkap yang berarti “Kota ini tenang”.",
               "Dalam gaya sopan, bentuk-bentuk ini berpadanan dengan 静かです, 静かじゃありません, 静かでした, dan 静かじゃありませんでした. Bentuk formal tertulis untuk negatif juga dapat memakai ではない atau ではなかった."
             ]
           },
           {
             "heading": "Bedakan だ sebagai predikat dengan な sebelum kata benda",
             "paragraphs": [
-              "Ketika [KS]-na menjadi predikat di akhir kalimat biasa, gunakan だ: 静かだ. Ketika [KS]-na menerangkan kata benda, gunakan な di antara keduanya: 静かな町.",
+              "Ketika [KS-na] menjadi predikat di akhir kalimat biasa, gunakan だ: 静かだ. Ketika [KS-na] menerangkan kata benda, gunakan な di antara keduanya: 静かな町.",
               "Jadi, jangan menggunakan な sebelum だ ketika kata sifat menjadi predikat. Pilih bentuk berdasarkan apakah kata tersebut menerangkan kata benda atau menjadi predikat kalimat."
             ]
           }
         ],
         "mistakes": [
-          "Jangan menghilangkan だ pada bentuk positif nonlampau [KS]-na jika kalimat menggunakan bentuk biasa.",
+          "Jangan menghilangkan だ pada bentuk positif nonlampau [KS-na] jika kalimat menggunakan bentuk biasa.",
           "Jangan menulis 静かなだ untuk predikat. Bentuk yang benar adalah 静かだ.",
           "Jangan tertukar antara 静かだ (predikat) dan 静かな町 (menerangkan kata benda)."
         ]
@@ -7526,7 +7526,7 @@
         "pattern": "Kata benda 普通形（ふつうけい／bentuk biasa） — Menyatakan identitas atau status dengan gaya biasa",
         "formula": "<b>Nonlampau positif:</b> N + だ。<br><b>Nonlampau negatif:</b> N + じゃない。<br><b>Lampau positif:</b> N + だった。<br><b>Lampau negatif:</b> N + じゃなかった。<br>Bentuk lebih formal/tertulis untuk negatif: N + ではない／ではなかった.",
         "meaning": "Menyatakan identitas atau status dengan gaya biasa",
-        "explanation": "Kata benda memakai pola akhir yang sama dengan [KS]-na. Pada kalimat biasa, positif nonlampau menggunakan だ; negatif menggunakan じゃない; lampau positif だった; dan lampau negatif じゃなかった. Dalam gaya sopan, bentuk-bentuk itu berpadanan dengan です／じゃありません／でした／じゃありませんでした. Jangan menambahkan だ setelah kata kerja atau [KS]-i.",
+        "explanation": "Kata benda memakai pola akhir yang sama dengan [KS-na]. Pada kalimat biasa, positif nonlampau menggunakan だ; negatif menggunakan じゃない; lampau positif だった; dan lampau negatif じゃなかった. Dalam gaya sopan, bentuk-bentuk itu berpadanan dengan です／じゃありません／でした／じゃありませんでした. Jangan menambahkan だ setelah kata kerja atau [KS-i].",
         "examples": [
           {
             "kanji": "わたしは <ruby>学生<rt>がくせい</rt></ruby>だ。",
@@ -7568,29 +7568,29 @@
             ]
           },
           {
-            "heading": "Hubungannya dengan [KS]-na",
+            "heading": "Hubungannya dengan [KS-na]",
             "paragraphs": [
-              "Kata benda memiliki pola akhir yang sama dengan [KS]-na ketika menjadi predikat dalam bentuk biasa. Karena itu, kamu dapat mengingat keduanya bersama-sama: 学生だ dan 静かだ; 学生じゃない dan 静かじゃない.",
+              "Kata benda memiliki pola akhir yang sama dengan [KS-na] ketika menjadi predikat dalam bentuk biasa. Karena itu, kamu dapat mengingat keduanya bersama-sama: 学生だ dan 静かだ; 学生じゃない dan 静かじゃない.",
               "Dalam gaya sopan, bentuk-bentuk kata benda berpadanan dengan 学生です, 学生じゃありません, 学生でした, dan 学生じゃありませんでした."
             ]
           },
           {
             "heading": "Jangan menambahkan だ pada semua jenis kata",
             "paragraphs": [
-              "Pola ini hanya dipakai untuk kata benda ketika menjadi predikat dan [KS]-na. Kata kerja tidak membutuhkan だ, dan [KS]-i juga tidak memakai だ pada bentuk biasa positif nonlampau.",
-              "Bandingkan: 学生だ (kata benda), 静かだ ([KS]-na), tetapi 高い ([KS]-i) dan 行く (kata kerja)."
+              "Pola ini hanya dipakai untuk kata benda ketika menjadi predikat dan [KS-na]. Kata kerja tidak membutuhkan だ, dan [KS-i] juga tidak memakai だ pada bentuk biasa positif nonlampau.",
+              "Bandingkan: 学生だ (kata benda), 静かだ ([KS-na]), tetapi 高い ([KS-i]) dan 行く (kata kerja)."
             ]
           }
         ],
         "mistakes": [
           "Jangan menghilangkan だ pada bentuk positif nonlampau kata benda jika kalimat menggunakan bentuk biasa.",
-          "Jangan menambahkan だ setelah kata kerja atau [KS]-i, misalnya *行くだ atau *高いだ.",
+          "Jangan menambahkan だ setelah kata kerja atau [KS-i], misalnya *行くだ atau *高いだ.",
           "Jangan menyamakan bentuk biasa kata benda dengan bentuk sopan です. Pilih bentuk sesuai gaya kalimat."
         ]
       },
       {
         "pattern": "普通体（ふつうたい） dalam percakapan akrab（perbedaan dengan 丁寧体（ていねいたい）） — Berbicara dengan gaya biasa kepada teman atau orang yang akrab",
-        "formula": "<b>丁寧体:</b> ～です／～ます。<br><b>普通体:</b> gunakan bentuk biasa dari kata kerja, [KS]-i, [KS]-na, dan kata benda. Dalam pertanyaan akrab, か sering dihilangkan dan intonasi naik dipakai.<br>Pilih gaya berdasarkan hubungan dengan lawan bicara; gunakan 丁寧体 kepada orang yang belum akrab atau dalam situasi formal.",
+        "formula": "<b>丁寧体:</b> ～です／～ます。<br><b>普通体:</b> gunakan bentuk biasa dari kata kerja, [KS-i], [KS-na], dan kata benda. Dalam pertanyaan akrab, か sering dihilangkan dan intonasi naik dipakai.<br>Pilih gaya berdasarkan hubungan dengan lawan bicara; gunakan 丁寧体 kepada orang yang belum akrab atau dalam situasi formal.",
         "meaning": "Berbicara dengan gaya biasa kepada teman atau orang yang akrab",
         "explanation": "普通体 adalah gaya kalimat yang menggunakan bentuk biasa. Gaya ini lazim dipakai dengan teman dekat, keluarga, atau orang yang sudah akrab. 丁寧体 dengan です／ます lebih aman untuk situasi sopan. Dalam pertanyaan percakapan akrab, partikel か sering tidak diucapkan; intonasi naik membantu menunjukkan bahwa kalimat tersebut pertanyaan. Jangan memakai 普通体 kepada semua orang tanpa mempertimbangkan hubungan sosial.",
         "examples": [
@@ -7627,7 +7627,7 @@
           {
             "heading": "Apa perbedaan 丁寧体 dan 普通体?",
             "paragraphs": [
-              "丁寧体（ていねいたい） adalah gaya sopan yang memakai です dan ます. 普通体（ふつうたい） adalah gaya biasa yang memakai bentuk biasa kata kerja, [KS]-i, [KS]-na, dan kata benda.",
+              "丁寧体（ていねいたい） adalah gaya sopan yang memakai です dan ます. 普通体（ふつうたい） adalah gaya biasa yang memakai bentuk biasa kata kerja, [KS-i], [KS-na], dan kata benda.",
               "丁寧体 biasanya lebih aman ketika berbicara dengan orang yang belum akrab, orang yang perlu dihormati, atau dalam situasi resmi. 普通体 lazim dipakai dalam percakapan akrab, misalnya dengan teman dekat atau keluarga."
             ]
           },
@@ -7650,7 +7650,7 @@
             "heading": "Memilih gaya sesuai lawan bicara",
             "paragraphs": [
               "Saat belum yakin gaya apa yang cocok, 丁寧体 merupakan pilihan yang lebih aman. Beralih ke 普通体 biasanya mengikuti kedekatan hubungan dan kebiasaan lawan bicara.",
-              "Perhatikan bahwa mengubah 丁寧体 menjadi 普通体 bukan hanya menghapus です atau ます. Kata kerjanya, [KS]-i, [KS]-na, dan kata bendanya juga harus menggunakan bentuk biasa yang sesuai."
+              "Perhatikan bahwa mengubah 丁寧体 menjadi 普通体 bukan hanya menghapus です atau ます. Kata kerjanya, [KS-i], [KS-na], dan kata bendanya juga harus menggunakan bentuk biasa yang sesuai."
             ]
           }
         ],

@@ -427,11 +427,11 @@ function formulaAbbreviations(segments?: Array<GrammarColorSegment | string>): s
   if (has("V")) out.push("V = kata kerja (verba)");
   if (/\bKK[1-3]\b/.test(text)) out.push("KK1, KK2, KK3 = kelompok kata kerja I, II, dan III");
   if (/KK-/.test(text)) out.push("KK-ます, KK-て, dst. = kata kerja dalam bentuk itu");
-  const hasKsI = /\[KS\]-i|KS-い/u.test(text);
-  const hasKsNa = /\[KS\]-na|KS-な/u.test(text);
-  if (hasKsI && hasKsNa) out.push("KS = kata sifat; [KS]-i umumnya berakhiran い, [KS]-na memakai な saat menerangkan kata benda");
-  else if (hasKsI) out.push("[KS]-i = kata sifat yang umumnya berakhiran い");
-  else if (hasKsNa) out.push("[KS]-na = kata sifat yang memakai な saat menerangkan kata benda");
+  const hasKsI = /\[KS-i\]|KS-い/u.test(text);
+  const hasKsNa = /\[KS-na\]|KS-な/u.test(text);
+  if (hasKsI && hasKsNa) out.push("KS = kata sifat; [KS-i] umumnya berakhiran い, [KS-na] memakai な saat menerangkan kata benda");
+  else if (hasKsI) out.push("[KS-i] = kata sifat yang umumnya berakhiran い");
+  else if (hasKsNa) out.push("[KS-na] = kata sifat yang memakai な saat menerangkan kata benda");
   if (has("KS") && !hasKsI && !hasKsNa) out.push("KS = kata sifat (adjektiva)");
   if (/KK～て/u.test(text)) out.push("KK～て = kata kerja bentuk て");
   if (has("KT")) out.push("KT = kata tanya");
