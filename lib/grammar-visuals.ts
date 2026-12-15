@@ -906,7 +906,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Setiap hari", role: "time" },
-          { text: " saya pergi", role: "action" },
+          { text: " saya", role: "complement" }, { text: " pergi", role: "action" },
           { text: " ke sekolah.", role: "destination" },
         ],
       ),
@@ -919,7 +919,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Tahun lalu", role: "time" },
-          { text: " saya datang", role: "action" },
+          { text: " saya", role: "complement" }, { text: " datang", role: "action" },
           { text: " ke Jepang.", role: "destination" },
         ],
       ),
@@ -932,7 +932,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "帰ります。", role: "action" },
         ],
         [
-          { text: "Saya pulang", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " pulang", role: "action" },
           { text: " ke rumah", role: "destination" },
           { text: " pukul tujuh.", role: "time" },
         ],
@@ -945,7 +945,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Setiap hari Sabtu", role: "time" },
-          { text: " saya pergi ke rumah teman.", role: "destination" },
+          { text: " saya", role: "complement" }, { text: " pergi ke rumah teman.", role: "destination" },
         ],
       ),
 ],
@@ -960,9 +960,9 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "5:1": {
     formulaSegments: [s(" KB", "method"), s(" で", "method"), s(" KK", "action")],
     examples: [
-      example([{text:"バス",role:"method"},{text:"で",role:"method"},{text:"会社",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" ke kantor",role:"destination"},{text:" naik bus.",role:"method"}]),
-      example([{text:"電車",role:"method"},{text:"で",role:"method"},{text:"京都",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" ke Kyoto",role:"destination"},{text:" naik kereta.",role:"method"}]),
-      example([{text:"歩いて",role:"method"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" ke sekolah",role:"destination"},{text:" dengan berjalan kaki.",role:"method"}]),
+      example([{text:"バス",role:"method"},{text:"で",role:"method"},{text:"会社",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " pergi", role: "action" },{text:" ke kantor",role:"destination"},{text:" naik bus.",role:"method"}]),
+      example([{text:"電車",role:"method"},{text:"で",role:"method"},{text:"京都",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " pergi", role: "action" },{text:" ke Kyoto",role:"destination"},{text:" naik kereta.",role:"method"}]),
+      example([{text:"歩いて",role:"method"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " pergi", role: "action" },{text:" ke sekolah",role:"destination"},{text:" dengan berjalan kaki.",role:"method"}]),
           example(
         [
           { text: "タクシーで", role: "method" },
@@ -970,7 +970,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "行きます。", role: "action" },
         ],
         [
-          { text: "Saya pergi", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " pergi", role: "action" },
           { text: " ke stasiun", role: "destination" },
           { text: " naik taksi.", role: "method" },
         ],
@@ -984,9 +984,9 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "5:2": {
     formulaSegments: [s(" KB1", "relation"), s(" と", "relation"), s(" KB2", "destination"), s(" へ KK", "action")],
     examples: [
-      example([{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Saya pergi",role:"action"},{text:" ke Tokyo",role:"destination"},{text:" bersama teman.",role:"relation"}]),
-      example([{text:"一人",role:"method"},{text:"で",role:"method"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ました。",role:"action"}],[{text:"Saya datang",role:"action"},{text:" ke Jepang",role:"destination"},{text:" sendirian.",role:"method"}]),
-      example([{"text":"家族","role":"relation"},{"text":"と","role":"relation"},{"text":"大阪","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きます。","role":"action"}], [{"text":"Saya pergi","role":"action"},{"text":" ke Osaka","role":"destination"},{"text":" bersama keluarga.","role":"relation"}]),
+      example([{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"東京",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " pergi", role: "action" },{text:" ke Tokyo",role:"destination"},{text:" bersama teman.",role:"relation"}]),
+      example([{text:"一人",role:"method"},{text:"で",role:"method"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ました。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " datang", role: "action" },{text:" ke Jepang",role:"destination"},{text:" sendirian.",role:"method"}]),
+      example([{"text":"家族","role":"relation"},{"text":"と","role":"relation"},{"text":"大阪","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きます。","role":"action"}], [{"text":"Saya","role":"complement"}, {"text":" pergi","role":"action"},{"text":" ke Osaka","role":"destination"},{"text":" bersama keluarga.","role":"relation"}]),
           example(
         [
           { text: "兄と", role: "relation" },
@@ -994,7 +994,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "行きます。", role: "action" },
         ],
         [
-          { text: "Saya pergi", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " pergi", role: "action" },
           { text: " ke Jepang", role: "destination" },
           { text: " bersama kakak laki-laki.", role: "relation" },
         ],
@@ -1008,9 +1008,9 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "5:3": {
     formulaSegments: [s(" KB1", "time"), s(" に", "time"), s(" KB2", "destination"), s(" へ KK", "action")],
     examples: [
-      example([{text:"日曜日",role:"time"},{text:"に",role:"time"},{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"大阪",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Hari Minggu",role:"time"},{text:" saya pergi",role:"action"},{text:" ke Osaka",role:"destination"},{text:" bersama teman.",role:"relation"}]),
-      example([{text:"七月十五日",role:"time"},{text:"に",role:"time"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ます。",role:"action"}],[{text:"Saya datang",role:"action"},{text:" ke Jepang",role:"destination"},{text:" pada tanggal 15 Juli.",role:"time"}]),
-      example([{"text":"三月十日","role":"time"},{"text":"に","role":"time"},{"text":"京都","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きます。","role":"action"}], [{"text":"Saya pergi","role":"action"},{"text":" ke Kyoto","role":"destination"},{"text":" pada tanggal 10 Maret.","role":"time"}]),
+      example([{text:"日曜日",role:"time"},{text:"に",role:"time"},{text:"友達",role:"relation"},{text:"と",role:"relation"},{text:"大阪",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}],[{text:"Hari Minggu",role:"time"},{ text: " saya", role: "complement" }, { text: " pergi", role: "action" },{text:" ke Osaka",role:"destination"},{text:" bersama teman.",role:"relation"}]),
+      example([{text:"七月十五日",role:"time"},{text:"に",role:"time"},{text:"日本",role:"destination"},{text:"へ",role:"destination"},{text:"来ます。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " datang", role: "action" },{text:" ke Jepang",role:"destination"},{text:" pada tanggal 15 Juli.",role:"time"}]),
+      example([{"text":"三月十日","role":"time"},{"text":"に","role":"time"},{"text":"京都","role":"destination"},{"text":"へ","role":"destination"},{"text":"行きます。","role":"action"}], [{"text":"Saya","role":"complement"}, {"text":" pergi","role":"action"},{"text":" ke Kyoto","role":"destination"},{"text":" pada tanggal 10 Maret.","role":"time"}]),
           example(
         [
           { text: "来週の月曜日に", role: "time" },
@@ -1018,7 +1018,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "行きます。", role: "action" },
         ],
         [
-          { text: "Saya pergi", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " pergi", role: "action" },
           { text: " ke Tokyo", role: "destination" },
           { text: " pada hari Senin depan.", role: "time" },
         ],
@@ -1033,8 +1033,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     formulaSegments: [s(" KB1", "topic"), s(" は", "topic"), s(" KB2", "object"), s(" を", "object"), s(" KK", "action")],
     examples: [
       example([{"text":"朝ごはん","role":"object"},{"text":"を","role":"object"},{"text":"食べます。","role":"action"}], [{"text":"Saya","role":"topic"},{"text":" menyantap ","role":"action"},{"text":"sarapan.","role":"object"}]),
-      example([{"text":"日曜日","role":"time"},{"text":"、"},{"text":"何","role":"object"},{"text":"を","role":"object"},{"text":"します","role":"action"},{"text":"か。","role":"question"}], [{"text":"Hari Minggu, ","role":"time"},{"text":"kamu melakukan ","role":"action"},{"text":"apa?","role":"object"}]),
-      example([{text:"映画",role:"object"},{text:"を",role:"object"},{text:"見ます。",role:"action"}],[{text:"Saya menonton",role:"action"},{text:" film.",role:"object"}]),
+      example([{"text":"日曜日","role":"time"},{"text":"、"},{"text":"何","role":"object"},{"text":"を","role":"object"},{"text":"します","role":"action"},{"text":"か。","role":"question"}], [{"text":"Hari Minggu, ","role":"time"},{"text":"kamu","role":"complement"}, {"text":" melakukan ","role":"action"},{"text":"apa?","role":"object"}]),
+      example([{text:"映画",role:"object"},{text:"を",role:"object"},{text:"見ます。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " menonton", role: "action" },{text:" film.",role:"object"}]),
           example(
         [
           { text: "休みの日に", role: "time" },
@@ -1043,7 +1043,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Pada hari libur", role: "time" },
-          { text: " saya membaca buku.", role: "action" },
+          { text: " saya", role: "complement" }, { text: " membaca buku.", role: "action" },
         ],
       ),
 ],
@@ -1097,7 +1097,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Minggu depan,", role: "time" },
-          { text: " kami mengadakan", role: "action" },
+          { text: " kami", role: "complement" }, { text: " mengadakan", role: "action" },
           { text: " pesta.", role: "object" },
         ],
       ),
@@ -1124,7 +1124,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Kemarin,", role: "time" },
-          { text: " saya bermain", role: "action" },
+          { text: " saya", role: "complement" }, { text: " bermain", role: "action" },
           { text: " sepak bola.", role: "object" },
         ],
       ),
@@ -1146,9 +1146,9 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     ],
     formulaAlign: "center",
     examples: [
-      example([{text:"図書館",role:"location"},{text:"で",role:"location"},{text:"勉強します。",role:"action"}],[{text:"Saya belajar",role:"action"},{text:" di perpustakaan.",role:"location"}]),
-      example([{text:"食堂",role:"location"},{text:"で",role:"location"},{text:"昼ごはん",role:"object"},{text:"を",role:"object"},{text:"食べます。",role:"action"}], [{"text":"Saya menyantap ","role":"action"},{"text":"hidangan siang","role":"object"},{"text":" di kantin.","role":"location"}]),
-      example([{"text":"公園","role":"location"},{"text":"で","role":"location"},{"text":"友達","role":"relation"},{"text":"と","role":"relation"},{"text":"サッカー","role":"object"},{"text":"を","role":"object"},{"text":"します。","role":"action"}], [{"text":"Saya bermain","role":"action"},{"text":" sepak bola","role":"object"},{"text":" bersama teman","role":"relation"},{"text":" di taman.","role":"location"}]),
+      example([{text:"図書館",role:"location"},{text:"で",role:"location"},{text:"勉強します。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " belajar", role: "action" },{text:" di perpustakaan.",role:"location"}]),
+      example([{text:"食堂",role:"location"},{text:"で",role:"location"},{text:"昼ごはん",role:"object"},{text:"を",role:"object"},{text:"食べます。",role:"action"}], [{"text":"Saya","role":"complement"}, {"text":" menyantap ","role":"action"},{"text":"hidangan siang","role":"object"},{"text":" di kantin.","role":"location"}]),
+      example([{"text":"公園","role":"location"},{"text":"で","role":"location"},{"text":"友達","role":"relation"},{"text":"と","role":"relation"},{"text":"サッカー","role":"object"},{"text":"を","role":"object"},{"text":"します。","role":"action"}], [{"text":"Saya","role":"complement"}, {"text":" bermain","role":"action"},{"text":" sepak bola","role":"object"},{"text":" bersama teman","role":"relation"},{"text":" di taman.","role":"location"}]),
           example(
         [
           { text: "学校で", role: "location" },
@@ -1156,7 +1156,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "勉強します。", role: "action" },
         ],
         [
-          { text: "Saya belajar", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " belajar", role: "action" },
           { text: " bahasa Jepang", role: "object" },
           { text: " di sekolah.", role: "location" },
         ],
@@ -1291,11 +1291,11 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         [
           { text: "A: " },
           { text: "Kapan ", role: "question" },
-          { text: "Anda pergi", role: "action" },
+          { text: "Anda", role: "complement" }, { text: " pergi", role: "action" },
           { text: " ke Jepang", role: "destination" },
           { text: "?", role: "question" },
           { text: "<br />B: " },
-          { text: "Saya pergi", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " pergi", role: "action" },
           { text: " minggu depan.", role: "time" },
         ],
       ),
@@ -1333,11 +1333,11 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         [
           { text: "A: " },
           { text: "Kapan ", role: "question" },
-          { text: "Anda pulang", role: "action" },
+          { text: "Anda", role: "complement" }, { text: " pulang", role: "action" },
           { text: " ke Tokyo", role: "destination" },
           { text: "?", role: "question" },
           { text: "<br />B: " },
-          { text: "Saya pulang", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " pulang", role: "action" },
           { text: " pada hari Minggu.", role: "time" },
         ],
       ),
@@ -1349,7 +1349,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Kapan", role: "question" },
-          { text: " kamu pulang ke rumah?", role: "destination" },
+          { text: " kamu", role: "complement" }, { text: " pulang ke rumah?", role: "destination" },
         ],
       ),
 ],
@@ -1380,7 +1380,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "A: Setiap hari", role: "time" },
-          { text: " Anda pergi", role: "action" },
+          { text: " Anda", role: "complement" }, { text: " pergi", role: "action" },
           { text: " ke sekolah", role: "destination" },
           { text: " dengan", role: "method" },
           { text: " apa?", role: "question" },
@@ -1423,7 +1423,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "A: Nanti malam", role: "time" },
-          { text: " Anda pulang", role: "action" },
+          { text: " Anda", role: "complement" }, { text: " pulang", role: "action" },
           { text: " dengan", role: "method" },
           { text: " apa?", role: "question" },
           { text: "<br />B: Saya pulang", role: "action" },
@@ -1438,7 +1438,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Dengan apa", role: "question" },
-          { text: " kamu menulis bahasa Jepang?", role: "object" },
+          { text: " kamu", role: "complement" }, { text: " menulis bahasa Jepang?", role: "object" },
         ],
       ),
 ],
@@ -1471,7 +1471,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "A: Hari Minggu,", role: "time" },
           { text: " dengan", role: "relation" },
           { text: " siapa", role: "question" },
-          { text: " Anda pergi", role: "action" },
+          { text: " Anda", role: "complement" }, { text: " pergi", role: "action" },
           { text: " ke Tokyo?", role: "destination" },
           { text: "<br />B: Saya pergi", role: "action" },
           { text: " bersama teman.", role: "relation" },
@@ -1494,7 +1494,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         [
           { text: "A: Dengan", role: "relation" },
           { text: " siapa", role: "question" },
-          { text: " Anda makan", role: "action" },
+          { text: " Anda", role: "complement" }, { text: " makan", role: "action" },
           { text: " siang?", role: "object" },
           { text: "<br />B: Saya makan", role: "action" },
           { text: " bersama keluarga.", role: "relation" },
@@ -1517,7 +1517,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         [
           { text: "A: Dengan", role: "relation" },
           { text: " siapa", role: "question" },
-          { text: " Anda pergi", role: "action" },
+          { text: " Anda", role: "complement" }, { text: " pergi", role: "action" },
           { text: " ke sekolah?", role: "destination" },
           { text: "<br />B: Saya pergi", role: "action" },
           { text: " sendirian.", role: "method" },
@@ -1531,7 +1531,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Dengan siapa", role: "question" },
-          { text: " kamu menonton film?", role: "action" },
+          { text: " kamu", role: "complement" }, { text: " menonton film?", role: "action" },
         ],
       ),
 ],
@@ -1546,9 +1546,9 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "6:5": {
     formulaSegments: [s(" Kalimat 1", "action"), s("。それから、", "relation"), s(" Kalimat 2", "action")],
     examples: [
-      example([{text:"朝ごはん",role:"object"},{text:"を",role:"object"},{text:"食べます。",role:"action"},{text:"それから、",role:"relation"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}], [{"text":"Saya menyantap ","role":"action"},{"text":"sarapan.","role":"object"},{"text":" Setelah itu,","role":"relation"},{"text":" saya pergi ","role":"action"},{"text":"ke sekolah.","role":"destination"}]),
-      example([{text:"図書館",role:"location"},{text:"で",role:"location"},{text:"勉強します。",role:"action"},{text:"それから、",role:"relation"},{text:"うち",role:"destination"},{text:"へ",role:"destination"},{text:"帰ります。",role:"action"}],[{text:"Saya belajar di perpustakaan. ",role:"action"},{text:"Setelah itu,",role:"relation"},{text:" saya pulang.",role:"action"}]),
-      example([{text:"店",role:"location"},{text:"で",role:"location"},{text:"パン",role:"object"},{text:"を",role:"object"},{text:"買いました。",role:"action"},{text:"それから、",role:"relation"},{text:"コーヒー",role:"object"},{text:"を",role:"object"},{text:"飲みました。",role:"action"}], [{"text":"Saya membeli ","role":"action"},{"text":"roti","role":"object"},{"text":" di toko. ","role":"location"},{"text":"Setelah itu,","role":"relation"},{"text":" saya minum ","role":"action"},{"text":"kopi.","role":"object"}]),
+      example([{text:"朝ごはん",role:"object"},{text:"を",role:"object"},{text:"食べます。",role:"action"},{text:"それから、",role:"relation"},{text:"学校",role:"destination"},{text:"へ",role:"destination"},{text:"行きます。",role:"action"}], [{"text":"Saya","role":"complement"}, {"text":" menyantap ","role":"action"},{"text":"sarapan.","role":"object"},{"text":" Setelah itu,","role":"relation"},{"text":" saya","role":"complement"}, {"text":" pergi ","role":"action"},{"text":"ke sekolah.","role":"destination"}]),
+      example([{text:"図書館",role:"location"},{text:"で",role:"location"},{text:"勉強します。",role:"action"},{text:"それから、",role:"relation"},{text:"うち",role:"destination"},{text:"へ",role:"destination"},{text:"帰ります。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " belajar di perpustakaan. ", role: "action" },{text:"Setelah itu,",role:"relation"},{ text: " saya", role: "complement" }, { text: " pulang.", role: "action" }]),
+      example([{text:"店",role:"location"},{text:"で",role:"location"},{text:"パン",role:"object"},{text:"を",role:"object"},{text:"買いました。",role:"action"},{text:"それから、",role:"relation"},{text:"コーヒー",role:"object"},{text:"を",role:"object"},{text:"飲みました。",role:"action"}], [{"text":"Saya","role":"complement"}, {"text":" membeli ","role":"action"},{"text":"roti","role":"object"},{"text":" di toko. ","role":"location"},{"text":"Setelah itu,","role":"relation"},{"text":" saya","role":"complement"}, {"text":" minum ","role":"action"},{"text":"kopi.","role":"object"}]),
           example(
         [
           { text: "晩ごはんを", role: "object" },
@@ -1558,9 +1558,9 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "します。", role: "action" },
         ],
         [
-          { text: "Saya makan malam.", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " makan malam.", role: "action" },
           { text: " Setelah itu,", role: "relation" },
-          { text: " saya mengerjakan PR.", role: "action" },
+          { text: " saya", role: "complement" }, { text: " mengerjakan PR.", role: "action" },
         ],
       ),
 ],
@@ -1580,7 +1580,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Pagi ini", role: "time" },
-          { text: " saya tidak makan", role: "action" },
+          { text: " saya", role: "complement" }, { text: " tidak makan", role: "action" },
           { text: " apa pun.", role: "quantity" },
         ],
       ),
@@ -1592,7 +1592,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Pada hari Minggu", role: "time" },
-          { text: " saya tidak melakukan", role: "action" },
+          { text: " saya", role: "complement" }, { text: " tidak melakukan", role: "action" },
           { text: " apa pun.", role: "quantity" },
         ],
       ),
@@ -1604,7 +1604,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Kemarin", role: "time" },
-          { text: " saya tidak pergi", role: "action" },
+          { text: " saya", role: "complement" }, { text: " tidak pergi", role: "action" },
           { text: " ke mana pun.", role: "quantity" },
         ],
       ),
@@ -1898,7 +1898,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Setiap pagi", role: "time" },
-          { text: " saya bangun", role: "action" },
+          { text: " saya", role: "complement" }, { text: " bangun", role: "action" },
           { text: " pukul enam.", role: "time" },
         ],
       ),
@@ -1909,7 +1909,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "寝ます。", role: "action" },
         ],
         [
-          { text: "Saya tidur", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " tidur", role: "action" },
           { text: " pukul sebelas.", role: "time" },
         ],
       ),
@@ -1922,7 +1922,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Setiap malam", role: "time" },
-          { text: " saya tidur", role: "action" },
+          { text: " saya", role: "complement" }, { text: " tidur", role: "action" },
           { text: " pukul sepuluh.", role: "time" },
         ],
       ),
@@ -1935,7 +1935,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Setiap pagi", role: "time" },
-          { text: " saya makan sarapan pukul tujuh.", role: "action" },
+          { text: " saya", role: "complement" }, { text: " makan sarapan pukul tujuh.", role: "action" },
         ],
       ),
 ],
@@ -1974,7 +1974,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Setiap hari", role: "time" },
-          { text: " saya belajar", role: "action" },
+          { text: " saya", role: "complement" }, { text: " belajar", role: "action" },
           { text: " dari pukul satu sampai pukul dua.", role: "time" },
         ],
       ),
@@ -2001,7 +2001,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "勉強します。", role: "action" },
         ],
         [
-          { text: "Saya belajar", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " belajar", role: "action" },
           { text: " di sekolah", role: "location" },
           { text: " setiap hari dari pukul delapan sampai tiga.", role: "time" },
         ],
@@ -2019,10 +2019,10 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       formulaRow("Negatif lampau", [s("KKp + ませんでした", "action")]),
     ],
     examples: [
-      example([{text:"毎日",role:"time"},{text:"勉強します。",role:"action"}],[{text:"Saya belajar",role:"action"},{text:" setiap hari.",role:"time"}]),
-      example([{text:"明日は",role:"time"},{text:"働きません。",role:"action"}],[{text:"Besok",role:"time"},{text:" saya tidak bekerja.",role:"action"}]),
-      example([{text:"昨日",role:"time"},{text:"働きました。",role:"action"}],[{text:"Kemarin",role:"time"},{text:" saya bekerja.",role:"action"}]),
-      example([{text:"昨日は",role:"time"},{text:"勉強しませんでした。",role:"action"}],[{text:"Kemarin",role:"time"},{text:" saya tidak belajar.",role:"action"}]),
+      example([{text:"毎日",role:"time"},{text:"勉強します。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " belajar", role: "action" },{text:" setiap hari.",role:"time"}]),
+      example([{text:"明日は",role:"time"},{text:"働きません。",role:"action"}],[{text:"Besok",role:"time"},{ text: " saya", role: "complement" }, { text: " tidak bekerja.", role: "action" }]),
+      example([{text:"昨日",role:"time"},{text:"働きました。",role:"action"}],[{text:"Kemarin",role:"time"},{ text: " saya", role: "complement" }, { text: " bekerja.", role: "action" }]),
+      example([{text:"昨日は",role:"time"},{text:"勉強しませんでした。",role:"action"}],[{text:"Kemarin",role:"time"},{ text: " saya", role: "complement" }, { text: " tidak belajar.", role: "action" }]),
     ],
     explanations: [{
       role:"action",title:"Hijau — Bentuk kata kerja",
@@ -2041,9 +2041,9 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     ],
     formulaAlign: "center",
     examples: [
-      example([{text:"はし",role:"method"},{text:"で",role:"method"},{text:"食べます。",role:"action"}],[{text:"Saya makan",role:"action"},{text:" dengan sumpit.",role:"method"}]),
-      example([{text:"ナイフ",role:"method"},{text:"で",role:"method"},{text:"肉",role:"object"},{text:"を",role:"object"},{text:"切ります。",role:"action"}], [{"text":"Saya memotong ","role":"action"},{"text":"daging","role":"object"},{"text":" dengan pisau.","role":"method"}]),
-      example([{"text":"ペン","role":"method"},{"text":"で","role":"method"},{"text":"名前","role":"object"},{"text":"を","role":"object"},{"text":"書きます。","role":"action"}], [{"text":"Saya menulis","role":"action"},{"text":" nama","role":"object"},{"text":" dengan pulpen.","role":"method"}]),
+      example([{text:"はし",role:"method"},{text:"で",role:"method"},{text:"食べます。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " makan", role: "action" },{text:" dengan sumpit.",role:"method"}]),
+      example([{text:"ナイフ",role:"method"},{text:"で",role:"method"},{text:"肉",role:"object"},{text:"を",role:"object"},{text:"切ります。",role:"action"}], [{"text":"Saya","role":"complement"}, {"text":" memotong ","role":"action"},{"text":"daging","role":"object"},{"text":" dengan pisau.","role":"method"}]),
+      example([{"text":"ペン","role":"method"},{"text":"で","role":"method"},{"text":"名前","role":"object"},{"text":"を","role":"object"},{"text":"書きます。","role":"action"}], [{"text":"Saya","role":"complement"}, {"text":" menulis","role":"action"},{"text":" nama","role":"object"},{"text":" dengan pulpen.","role":"method"}]),
           example(
         [
           { text: "スプーンで", role: "method" },
@@ -2051,7 +2051,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
           { text: "飲みます。", role: "action" },
         ],
         [
-          { text: "Saya minum", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " minum", role: "action" },
           { text: " sup", role: "object" },
           { text: " dengan sendok.", role: "method" },
         ],
@@ -2105,16 +2105,16 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     ],
     formulaAlign: "center",
     examples: [
-      example([{text:"日本語",role:"method"},{text:"で",role:"method"},{text:"手紙",role:"object"},{text:"を",role:"object"},{text:"書きます。",role:"action"}], [{"text":"Saya menulis ","role":"action"},{"text":"surat","role":"object"},{"text":" dalam bahasa Jepang.","role":"method"}]),
-      example([{text:"英語",role:"method"},{text:"で",role:"method"},{text:"話します。",role:"action"}],[{text:"Saya berbicara",role:"action"},{text:" dalam bahasa Inggris.",role:"method"}]),
-      example([{"text":"日本語","role":"method"},{"text":"で","role":"method"},{"text":"メール","role":"object"},{"text":"を","role":"object"},{"text":"書きます。","role":"action"}], [{"text":"Saya menulis","role":"action"},{"text":" email","role":"object"},{"text":" dalam bahasa Jepang.","role":"method"}]),
+      example([{text:"日本語",role:"method"},{text:"で",role:"method"},{text:"手紙",role:"object"},{text:"を",role:"object"},{text:"書きます。",role:"action"}], [{"text":"Saya","role":"complement"}, {"text":" menulis ","role":"action"},{"text":"surat","role":"object"},{"text":" dalam bahasa Jepang.","role":"method"}]),
+      example([{text:"英語",role:"method"},{text:"で",role:"method"},{text:"話します。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " berbicara", role: "action" },{text:" dalam bahasa Inggris.",role:"method"}]),
+      example([{"text":"日本語","role":"method"},{"text":"で","role":"method"},{"text":"メール","role":"object"},{"text":"を","role":"object"},{"text":"書きます。","role":"action"}], [{"text":"Saya","role":"complement"}, {"text":" menulis","role":"action"},{"text":" email","role":"object"},{"text":" dalam bahasa Jepang.","role":"method"}]),
           example(
         [
           { text: "日本語で", role: "method" },
           { text: "質問します。", role: "action" },
         ],
         [
-          { text: "Saya bertanya", role: "action" },
+          { text: "Saya", role: "complement" }, { text: " bertanya", role: "action" },
           { text: " dalam bahasa Jepang.", role: "method" },
         ],
       ),
@@ -2911,7 +2911,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     formulaSegments: [s(" KB1", "topic"), s(" は", "topic"), s(" KB2", "subject"), s(" が", "subject"), s(" 分かります。", "action")],
     examples: [
       example([{text:"私は",role:"topic"},{text:"日本語",role:"subject"},{text:"が",role:"subject"},{text:"少し",role:"modifier"},{text:"分かります。",role:"action"}],[{text:"Saya",role:"topic"},{text:" sedikit",role:"modifier"},{text:" mengerti",role:"action"},{text:" bahasa Jepang.",role:"subject"}]),
-      example([{text:"この漢字",role:"subject"},{text:"が",role:"subject"},{text:"よく分かりません。",role:"action"}],[{text:"Saya tidak begitu mengerti",role:"action"},{text:" kanji ini.",role:"subject"}]),
+      example([{text:"この漢字",role:"subject"},{text:"が",role:"subject"},{text:"よく分かりません。",role:"action"}],[{ text: "Saya", role: "complement" }, { text: " tidak begitu mengerti", role: "action" },{text:" kanji ini.",role:"subject"}]),
       example([{"text":"弟は","role":"topic"},{"text":"漢字","role":"subject"},{"text":"が","role":"subject"},{"text":"よく","role":"modifier"},{"text":"分かります。","role":"action"}], [{"text":"Adik laki-laki saya","role":"topic"},{"text":" memahami","role":"action"},{"text":" kanji","role":"subject"},{"text":" dengan baik.","role":"modifier"}]),
           example(
         [
@@ -2959,9 +2959,9 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "9:4": {
     formulaSegments: [s(" Kalimat 1", "reason"), s(" から、", "reason"), s(" Kalimat 2", "action")],
     examples: [
-      example([{text:"時間",role:"reason"},{text:"が",role:"subject"},{text:"ありません",role:"action"},{text:"から、",role:"reason"},{text:"テレビ",role:"object"},{text:"を",role:"object"},{text:"見ません。",role:"action"}], [{"text":"Karena ","role":"reason"},{"text":"saya tidak punya ","role":"action"},{"text":"waktu","role":"subject"},{"text":", saya tidak menonton ","role":"action"},{"text":"televisi.","role":"object"}]),
-      example([{"text":"どうして","role":"question"},{"text":"日本語","role":"object"},{"text":"を","role":"object"},{"text":"勉強します","role":"action"},{"text":"か。","role":"question"}], [{"text":"Mengapa ","role":"question"},{"text":"kamu belajar ","role":"action"},{"text":"bahasa Jepang?","role":"object"}]),
-      example([{"text":"日本語","role":"subject"},{"text":"が","role":"subject"},{"text":"好きです","role":"predicate"},{"text":"から。","role":"reason"}], [{"text":"Karena ","role":"reason"},{"text":"saya suka ","role":"predicate"},{"text":"bahasa Jepang.","role":"subject"}]),
+      example([{text:"時間",role:"reason"},{text:"が",role:"subject"},{text:"ありません",role:"action"},{text:"から、",role:"reason"},{text:"テレビ",role:"object"},{text:"を",role:"object"},{text:"見ません。",role:"action"}], [{"text":"Karena ","role":"reason"},{"text":"saya","role":"complement"}, {"text":" tidak punya ","role":"action"},{"text":"waktu","role":"subject"},{"text":", saya tidak menonton ","role":"action"},{"text":"televisi.","role":"object"}]),
+      example([{"text":"どうして","role":"question"},{"text":"日本語","role":"object"},{"text":"を","role":"object"},{"text":"勉強します","role":"action"},{"text":"か。","role":"question"}], [{"text":"Mengapa ","role":"question"},{"text":"kamu","role":"complement"}, {"text":" belajar ","role":"action"},{"text":"bahasa Jepang?","role":"object"}]),
+      example([{"text":"日本語","role":"subject"},{"text":"が","role":"subject"},{"text":"好きです","role":"predicate"},{"text":"から。","role":"reason"}], [{"text":"Karena ","role":"reason"},{"text":"saya","role":"complement"}, {"text":" suka ","role":"predicate"},{"text":"bahasa Jepang.","role":"subject"}]),
           example(
         [
           { text: "忙しいですから、", role: "reason" },
@@ -2971,7 +2971,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         [
           { text: "Karena sibuk,", role: "reason" },
           { text: " hari ini", role: "time" },
-          { text: " saya tidak pergi.", role: "action" },
+          { text: " saya", role: "complement" }, { text: " tidak pergi.", role: "action" },
         ],
       ),
 ],
@@ -6651,7 +6651,7 @@ export const IRODORI_PREINTERMEDIATE_1_VISUALS: GrammarPatternVisual[] = [
         ],
         [
           {text:"Bulan depan",role:"time"},
-          {text:" saya jadi ikut acara sekolah.",role:"action"},
+          { text: " saya", role: "complement" }, { text: " jadi ikut acara sekolah.", role: "action" },
           {text:"<br />"},
           {text:"Karena hujan,",role:"relation"},
           {text:" pertandingan",role:"topic"},
