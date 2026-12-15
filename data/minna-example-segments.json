@@ -3143,6 +3143,38 @@
     "jp": "subject:高い物が|time:いつも|predicate:いい|predicate:わけではありません。",
     "id": "predicate:Bukan berarti|subject: barang yang mahal|time: selalu|predicate: bagus."
   },
+  "47:0:0": {
+    "jp": "time:明日は|subject:雪が|action:降るそうです。",
+    "id": "relation:Katanya,|time: besok|action: akan turun|subject: salju."
+  },
+  "47:0:1": {
+    "jp": "topic:田中さんは|time:来月|action:結婚するそうです。",
+    "id": "relation:Katanya|subject: Tanaka|action: akan menikah|time: bulan depan."
+  },
+  "47:0:2": {
+    "jp": "topic:あの店の料理は|predicate:おいしいそうです。",
+    "id": "relation:Katanya|topic: masakan restoran itu|predicate: enak."
+  },
+  "47:0:3": {
+    "jp": "topic:鈴木さんは|predicate:元気だそうです。",
+    "id": "relation:Katanya|subject: Suzuki|predicate: sehat."
+  },
+  "47:0:4": {
+    "jp": "topic:新しい先生は|predicate:日本人だそうです。",
+    "id": "relation:Katanya|subject: guru baru itu|predicate: orang Jepang."
+  },
+  "47:0:5": {
+    "jp": "time:昨日、|subject:事故が|action:あったそうです。",
+    "id": "relation:Katanya,|time: kemarin|action: terjadi|subject: kecelakaan."
+  },
+  "47:0:6": {
+    "jp": "topic:その映画は|time:あまり|predicate:おもしろくなかったそうです。",
+    "id": "relation:Katanya|topic: film itu|predicate: tidak terlalu menarik."
+  },
+  "47:0:7": {
+    "jp": "topic:会議は|predicate:中止だったそうです。",
+    "id": "relation:Katanya|subject: rapat itu|predicate: dibatalkan."
+  },
   "47:0:8": {
     "jp": "topic:この町は|modifier:あまり|predicate:便利ではない|predicate:そうです。",
     "id": "predicate:Katanya|topic: kota ini|modifier: tidak terlalu|predicate: nyaman/praktis."
@@ -3150,6 +3182,122 @@
   "47:0:9": {
     "jp": "topic:あの人は|predicate:先生ではない|predicate:そうです。",
     "id": "predicate:Katanya|topic: orang itu|predicate: bukan guru."
+  },
+  "47:1:0": {
+    "jp": "location:隣の部屋に|subject:だれか|action:いるようです。",
+    "id": "modifier:Sepertinya|action: ada|subject: seseorang|location: di kamar sebelah."
+  },
+  "47:1:1": {
+    "jp": "topic:外は|predicate:静かなようです。",
+    "id": "location:Di luar|predicate: tampaknya tenang."
+  },
+  "47:1:2": {
+    "jp": "topic:田中さんは|object:風邪を|action:引いたようです。",
+    "id": "modifier:Sepertinya|subject: Tanaka|action: terkena flu."
+  },
+  "47:1:3": {
+    "jp": "topic:この道は|predicate:安全ではないようです。",
+    "id": "topic:Jalan ini|predicate: tampaknya tidak aman."
+  },
+  "47:1:4": {
+    "jp": "subject:電気が|action:消えています|reason:から、|topic:店は|predicate:休みのようです。",
+    "id": "subject:Lampunya|action: mati,|reason: jadi|modifier: sepertinya|topic: toko|predicate: sedang tutup."
+  },
+  "47:1:5": {
+    "jp": "subject:誰も|object:返事を|action:しません。|subject:みんな|action:出かけたようです。",
+    "id": "subject:Tidak ada yang|action: menjawab.|modifier: Sepertinya|subject: semua orang|action: sedang keluar."
+  },
+  "47:1:6": {
+    "jp": "topic:この石は|predicate:宝石のようです。",
+    "id": "topic:Batu ini|predicate: tampaknya seperti batu permata."
+  },
+  "47:1:7": {
+    "jp": "topic:この料理は|predicate:辛いようです。",
+    "id": "topic:Masakan ini|predicate: tampaknya pedas."
+  },
+  "47:2:0": {
+    "jp": "location:隣の部屋から|subject:大きな音が|action:します。",
+    "id": "action:Terdengar|object: suara keras|location: dari kamar sebelah."
+  },
+  "47:2:1": {
+    "jp": "topic:この花は|subject:いい匂いが|action:します。",
+    "id": "topic:Bunga ini|predicate: beraroma|object: harum."
+  },
+  "47:2:2": {
+    "jp": "topic:この薬は|subject:苦い味が|action:します。",
+    "id": "topic:Obat ini|predicate: terasa|object: pahit."
+  },
+  "47:2:3": {
+    "jp": "subject:だれかの声が|action:します。",
+    "id": "action:Terdengar|object: suara seseorang."
+  },
+  "47:2:4": {
+    "jp": "location:この部屋に|subject:変な匂いが|action:します。",
+    "id": "predicate:Ada|object: bau aneh|location: di ruangan ini."
+  },
+  "47:2:5": {
+    "jp": "topic:この計画は|subject:危険な感じが|action:します。",
+    "id": "topic:Rencana ini|predicate: terasa|object: berbahaya."
+  },
+  "47:2:6": {
+    "jp": "location:海の近くで|subject:潮のにおいが|action:します。",
+    "id": "action:Tercium|object: bau air laut|location: di dekat pantai."
+  },
+  "47:3:0": {
+    "jp": "topic:田中さんは|time:来月|action:結婚するらしいです。",
+    "id": "relation:Katanya|subject: Tanaka|action: akan menikah|time: bulan depan."
+  },
+  "47:3:1": {
+    "jp": "topic:あの店は|subject:料理が|predicate:おいしいらしいです。",
+    "id": "relation:Katanya|topic: masakan toko itu|predicate: enak."
+  },
+  "47:3:2": {
+    "jp": "topic:彼は|modifier:子どもらしい|object:考え方を|action:します。",
+    "id": "subject:Dia|action: memiliki|object: cara berpikir|modifier: yang kekanak-kanakan."
+  },
+  "47:3:3": {
+    "jp": "topic:田中さんは|predicate:元気らしいです。",
+    "id": "relation:Katanya|subject: Tanaka|predicate: sehat."
+  },
+  "47:3:4": {
+    "jp": "time:明日は|predicate:雨らしいです。",
+    "id": "relation:Katanya|time: besok|predicate: akan hujan."
+  },
+  "47:3:5": {
+    "jp": "topic:あの店は|time:今日|predicate:休みらしいです。",
+    "id": "relation:Katanya|topic: toko itu|predicate: tutup|time: hari ini."
+  },
+  "47:3:6": {
+    "jp": "topic:田中さんは|time:まだ|predicate:学生らしいです。",
+    "id": "modifier:Sepertinya|subject: Tanaka|time: masih|predicate: seorang pelajar."
+  },
+  "47:4:0": {
+    "jp": "topic:この雲は|predicate:羊みたいです。",
+    "id": "topic:Awan ini|predicate: seperti domba."
+  },
+  "47:4:1": {
+    "jp": "subject:雨が|action:降っているみたいです。",
+    "id": "modifier:Sepertinya|action: sedang hujan."
+  },
+  "47:4:2": {
+    "jp": "topic:あの人は|predicate:先生みたいです。",
+    "id": "topic:Orang itu|predicate: sepertinya guru."
+  },
+  "47:4:3": {
+    "jp": "modifier:子どもみたいに|action:笑わないでください。",
+    "id": "action:Tolong jangan tertawa|method: seperti anak kecil."
+  },
+  "47:4:4": {
+    "jp": "topic:この店は|predicate:静かみたいです。",
+    "id": "topic:Toko ini|predicate: sepertinya tenang."
+  },
+  "47:4:5": {
+    "jp": "topic:この料理は|predicate:おいしいみたいです。",
+    "id": "topic:Masakan ini|predicate: sepertinya enak."
+  },
+  "47:4:6": {
+    "jp": "topic:あの雲は|predicate:わたあめみたいです。",
+    "id": "topic:Awan itu|predicate: seperti gulali kapas."
   },
   "48:0:0": {
     "jp": "topic:先生は|relation:学生に|object:本を|action:読ませました。",
