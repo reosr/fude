@@ -1465,17 +1465,28 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
       continue;
     }
 
-    // Bentuk volisional ～よう menempel pada kata kerja jika diikuti と:
-    // 片付けようと → katazukeyou to. Nominal よう tidak ikut digabung.
+    // Bentuk volisional ～よう menempel pada kata kerja, baik diikuti と/か
+    // maupun di akhir kalimat: 寝よう → neyou, 行こうか → ikou ka.
+    // Nominal よう (ように／ような／ようです) tidak ikut digabung.
     if (
       adjacent &&
       previous &&
       token.surface === "よう" &&
+      !previousIsParticle &&
       (
         (next?.surface === "と" && /[ぁ-ゖァ-ヺー]$/u.test(previous.surface)) ||
-        (previous.surface === "来" && toHiragana(previous.kana) === "こ")
-      ) &&
-      !previousIsParticle
+        (previous.surface === "来" && toHiragana(previous.kana) === "こ") ||
+        (
+          (!next || next.punctuation || ["か", "ぞ", "ね", "よ"].includes(next.surface)) &&
+          !["この", "その", "あの", "どの", "もの", "こと", "ため", "ところ", "よう"].includes(previous.surface) &&
+          (
+            previous.fromRuby ||
+            previous.surface === "来" ||
+            /[こしせけめべてでれよろえげぜぺ]$/u.test(previous.surface) ||
+            /[ぁ-ゖ]$/u.test(previous.surface)
+          )
+        )
+      )
     ) {
       mergeIntoPrevious(previous, token);
       continue;
