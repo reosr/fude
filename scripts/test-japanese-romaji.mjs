@@ -334,7 +334,7 @@ const corpusRegressionTests = [
 for (const test of corpusRegressionTests) {
   tests.push({
     name: test.name,
-    source: createSourceFromReadingIndex(test.surface),
+    source: test.source ?? createSourceFromReadingIndex(test.surface),
     expected: test.expected,
   });
 }
