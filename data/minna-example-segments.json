@@ -3152,8 +3152,8 @@
     "id": "complement:Katanya|topic: Tanaka|action: akan menikah|time: bulan depan."
   },
   "47:0:2": {
-    "jp": "topic:あの店の料理は|predicate:おいしいそうです。",
-    "id": "complement:Katanya|topic: masakan restoran itu|predicate: enak."
+    "jp": "modifier:あの|relation:店の|topic:料理は|predicate:おいしいそうです。",
+    "id": "complement: Katanya|topic: masakan|relation: restoran|modifier: itu|predicate: enak."
   },
   "47:0:3": {
     "jp": "topic:鈴木さんは|predicate:元気だそうです。",
@@ -3168,8 +3168,8 @@
     "id": "complement:Katanya,|time: kemarin|action: terjadi|subject: kecelakaan."
   },
   "47:0:6": {
-    "jp": "topic:その映画は|-:あまり|predicate:おもしろくなかったそうです。",
-    "id": "complement:Katanya|topic: film itu|predicate: tidak terlalu menarik."
+    "jp": "modifier:その|topic:映画は|modifier:あまり|predicate:おもしろくなかったそうです。",
+    "id": "complement: Katanya|topic: film|modifier: itu|modifier: tidak terlalu|predicate: menarik."
   },
   "47:0:7": {
     "jp": "topic:会議は|predicate:中止だったそうです。",
@@ -3220,24 +3220,24 @@
     "id": "action: Terdengar|subject: suara|modifier: keras|location: dari kamar|relation: sebelah."
   },
   "47:2:1": {
-    "jp": "topic:この花は|-:いい匂いが|action:します。",
-    "id": "topic:Bunga ini|action: beraroma|complement: harum."
+    "jp": "modifier:この|topic:花は|subject:いい匂いが|action:します。",
+    "id": "topic: Bunga|modifier: ini|action: beraroma|subject: harum."
   },
   "47:2:2": {
-    "jp": "topic:この薬は|-:苦い味が|action:します。",
-    "id": "topic:Obat ini|action: terasa|complement: pahit."
+    "jp": "modifier:この|topic:薬は|subject:苦い味が|action:します。",
+    "id": "topic: Obat|modifier: ini|action: terasa|subject: pahit."
   },
   "47:2:3": {
-    "jp": "-:だれかの声が|action:します。",
-    "id": "action:Terdengar|complement: suara seseorang."
+    "jp": "modifier:だれかの|subject:声が|action:します。",
+    "id": "action: Terdengar|subject: suara|modifier: seseorang."
   },
   "47:2:4": {
     "jp": "location:この部屋に|modifier:変な|subject:匂いが|action:します。",
     "id": "action: Ada|subject: bau|modifier: aneh|location: di ruangan ini."
   },
   "47:2:5": {
-    "jp": "topic:この計画は|-:危険な感じが|action:します。",
-    "id": "topic:Rencana ini|action: terasa|complement: berbahaya."
+    "jp": "topic:この計画は|modifier:危険な|action:感じがします。",
+    "id": "topic: Rencana ini|action: terasa|modifier: berbahaya."
   },
   "47:2:6": {
     "jp": "location:海の近くで|modifier:潮の|subject:においが|action:します。",
@@ -3285,7 +3285,7 @@
   },
   "47:4:3": {
     "jp": "modifier:子どもみたいに|action:笑わないでください。",
-    "id": "action:Tolong jangan tertawa|modifier: seperti anak kecil."
+    "id": "action: Tolong jangan tertawa|modifier: seperti anak kecil."
   },
   "47:4:4": {
     "jp": "modifier:この|topic:店は|predicate:静かみたいです。",
