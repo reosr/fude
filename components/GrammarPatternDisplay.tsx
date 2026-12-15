@@ -2393,8 +2393,16 @@ export default function GrammarPatternDisplay({
   className = "",
 }: GrammarPatternDisplayProps) {
   const openingText = intro ?? explanation;
-  const firstExample = hideExamples ? undefined : examples[0];
-  const additionalExamples = hideExamples ? [] : examples.slice(1);
+  // Contoh dari langkah penyusunan (bila ada) ikut ditampilkan sebagai contoh kalimat.
+  const extraVisualExamples = hideExamples
+    ? []
+    : (visual?.examples ?? []).slice(examples.length).map(() => ({
+        japanese: "",
+        translation: "",
+      }));
+  const allExamples = hideExamples ? [] : [...examples, ...extraVisualExamples];
+  const firstExample = allExamples[0];
+  const additionalExamples = allExamples.slice(1);
   const hasFormulaContent = Boolean(
     formula?.trim() ||
     visual?.formulaGuide?.length ||
@@ -2754,6 +2762,55 @@ export default function GrammarPatternDisplay({
                     </section>
                   )
                 ))}
+                {visual?.sentenceBuild?.steps?.length ? (
+                  <div className="mt-4 space-y-2 border-t border-white/[0.10] pt-4">
+                    <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Cara menyusun kalimat</p>
+                    {visual.sentenceBuild.intro && (
+                      <p className="text-center text-xs leading-6 text-[#C7CED8] md:text-sm">
+                        <GrammarInlineText value={visual.sentenceBuild.intro} className="inline text-xs leading-6 md:text-sm" />
+                      </p>
+                    )}
+                    <ol className="space-y-3">
+                      {visual.sentenceBuild.steps.map((step, stepIndex) => {
+                        const theme = SENTENCE_BUILD_STEP_THEMES[stepIndex % SENTENCE_BUILD_STEP_THEMES.length];
+                        const scope = "sentence-build-" + stepIndex;
+                        return (
+                          <li
+                            key={stepIndex}
+                            className={"rounded-xl border px-3 py-3 md:px-4 " + theme.card}
+                          >
+                            <div className="mb-2 flex flex-wrap items-center gap-2">
+                              <span className={"rounded-md px-2 py-1 text-xs font-bold leading-5 " + theme.label}>{step.label}</span>
+                              {step.reuse?.map((tag) => (
+                                <span key={tag} className="rounded-md bg-[#B8860B]/15 px-2 py-1 text-[10px] font-bold leading-4 text-[#D6AD4F]">Pola {tag}</span>
+                              ))}
+                            </div>
+                            {step.hint && (
+                              <p className="mb-2 text-xs leading-6 text-[#C7CED8] md:text-sm">
+                                <GrammarInlineText value={step.hint} className="inline text-xs leading-6 md:text-sm" />
+                              </p>
+                            )}
+                            <div className="rounded-lg border border-white/[0.08] bg-black/15 px-3 py-2">
+                              <ColorSegments
+                                segments={step.formulaSegments ?? step.japanese}
+                                size="formula"
+                                align="start"
+                                scope={scope}
+                                link={link}
+                                api={api}
+                              />
+                            </div>
+                          </li>
+                        );
+                      })}
+                    </ol>
+                    {visual.sentenceBuild.note && (
+                      <p className="text-center text-[11px] leading-5 text-[#B3BAC6]">
+                        <GrammarInlineText value={visual.sentenceBuild.note} className="inline text-[11px] leading-5" />
+                      </p>
+                    )}
+                  </div>
+                ) : null}
               </div>
               {formulaAbbr.length > 0 && (
                 <p className="text-center text-[11px] leading-5 text-[#B3BAC6]">
@@ -2762,51 +2819,6 @@ export default function GrammarPatternDisplay({
               )}
             </div>
           )}
-
-          {visual?.sentenceBuild?.steps?.length ? (
-            <div className="space-y-2 border-t border-white/[0.12] pt-4">
-              <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Cara menyusun kalimat</p>
-              {visual.sentenceBuild.intro && (
-                <p className="text-center text-xs leading-6 text-[#C7CED8] md:text-sm">
-                  <GrammarInlineText value={visual.sentenceBuild.intro} className="inline text-xs leading-6 md:text-sm" />
-                </p>
-              )}
-              <ol className="space-y-3">
-                {visual.sentenceBuild.steps.map((step, stepIndex) => {
-                  const theme = SENTENCE_BUILD_STEP_THEMES[stepIndex % SENTENCE_BUILD_STEP_THEMES.length];
-                  const analysis = analyzeExample(step);
-                  const scope = "sentence-build-" + stepIndex;
-                  return (
-                    <li
-                      key={stepIndex}
-                      className={"rounded-xl border px-3 py-3 md:px-4 " + theme.card}
-                    >
-                      <div className="mb-2 flex flex-wrap items-center gap-2">
-                        <span className={"rounded-md px-2 py-1 text-xs font-bold leading-5 " + theme.label}>{step.label}</span>
-                        {step.reuse?.map((tag) => (
-                          <span key={tag} className="rounded-md bg-[#B8860B]/15 px-2 py-1 text-[10px] font-bold leading-4 text-[#D6AD4F]">Pola {tag}</span>
-                        ))}
-                      </div>
-                      {step.hint && (
-                        <p className="mb-2 text-xs leading-6 text-[#C7CED8] md:text-sm">
-                          <GrammarInlineText value={step.hint} className="inline text-xs leading-6 md:text-sm" />
-                        </p>
-                      )}
-                      <div className="space-y-2">
-                        <ColorSegments segments={step.japanese} size="formula" numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} />
-                        <ColorSegments segments={step.translation} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={analysis.id} />
-                      </div>
-                    </li>
-                  );
-                })}
-              </ol>
-              {visual.sentenceBuild.note && (
-                <p className="text-center text-[11px] leading-5 text-[#B3BAC6]">
-                  <GrammarInlineText value={visual.sentenceBuild.note} className="inline text-[11px] leading-5" />
-                </p>
-              )}
-            </div>
-          ) : null}
 
           {firstExample && (
             <div className={formula ? "border-t border-white/[0.12] pt-4" : ""}>

@@ -2,6 +2,7 @@ import type { GrammarColorSegment, GrammarPatternVisual, GrammarRole } from "@/c
 import minnaExampleSegments from "@/data/minna-example-segments.json";
 import { getMinnaExampleColors } from "@/lib/minna-example-colors";
 import { getFormulaGuide } from "@/lib/formula-guides";
+import { composeSentenceBuild, getSentenceBuildExamples } from "@/lib/sentence-composition";
 import { getSentenceBuild } from "@/lib/sentence-builds";
 
 const s = (text: string, role?: GrammarRole): GrammarColorSegment => ({
@@ -6493,10 +6494,23 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
 export function getMinnaGrammarVisual(
   ...args: Parameters<typeof buildMinnaGrammarVisual>
 ): GrammarPatternVisual | undefined {
-  const [bab, patternIndex] = args;
-  const wordLevelVisual = MINNA_WORD_LEVEL_VISUALS[`${bab}:${patternIndex}`];
-  const sentenceBuild = getSentenceBuild(`${bab}:${patternIndex}`);
-  if (wordLevelVisual) return sentenceBuild ? { ...wordLevelVisual, sentenceBuild } : wordLevelVisual;
+  const [bab, patternIndex, , pattern = ""] = args;
+  const key = `${bab}:${patternIndex}`;
+  const wordLevelVisual = MINNA_WORD_LEVEL_VISUALS[key];
+  const rawSentenceBuild = getSentenceBuild(key);
+  const sentenceBuild = composeSentenceBuild(rawSentenceBuild, { pattern });
+  const withComposition = (visual: GrammarPatternVisual | undefined): GrammarPatternVisual | undefined => {
+    if (!visual) return visual;
+    let next: GrammarPatternVisual = sentenceBuild ? { ...visual, sentenceBuild } : visual;
+    if (rawSentenceBuild) {
+      const extraExamples = getSentenceBuildExamples(rawSentenceBuild, next.examples ?? []);
+      if (extraExamples.length) {
+        next = { ...next, examples: [...(next.examples ?? []), ...extraExamples] };
+      }
+    }
+    return next;
+  };
+  if (wordLevelVisual) return withComposition(wordLevelVisual);
 
   let visual = buildMinnaGrammarVisual(...args);
   const [, , sources = []] = args;
@@ -6506,13 +6520,13 @@ export function getMinnaGrammarVisual(
       ...visual,
       examples: visual.examples.map((current, index) => {
         const source = sources[index];
-        return (source && getMinnaExampleColors(`${bab}:${patternIndex}`, (source.kanji ?? "").trim(), (source.id ?? source.translation ?? "").trim())) || current;
+        return (source && getMinnaExampleColors(key, (source.kanji ?? "").trim(), (source.id ?? source.translation ?? "").trim())) || current;
       }),
     };
   }
-  const formulaGuide = getFormulaGuide(`${bab}:${patternIndex}`);
+  const formulaGuide = getFormulaGuide(key);
   if (formulaGuide) visual = { ...visual, formulaGuide };
-  return sentenceBuild ? { ...visual, sentenceBuild } : visual;
+  return withComposition(visual);
 }
 function buildMinnaGrammarVisual(
   bab: number,
