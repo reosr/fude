@@ -133,10 +133,10 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   quantity: "#C7F36B",
   relation: "#F0ABFC",
   question: "#FDBA74",
-  // Penanda pertanyaan: か／ですか dan tanda tanya memakai pink yang sama.
-  qmark: "#FF4D8D",
-  // Penutup sopan です／でした: netral, sengaja tidak mencolok agar tidak dikira kata penting.
-  polite: "#A8B5C4",
+  // Penanda pertanyaan: か／ですか memakai pink yang konsisten.
+  qmark: "#F9A8D4",
+  // Penutup sopan です／でした memakai biru muda agar berbeda dari kata sebelumnya dan penanda tanya.
+  polite: "#67E8F9",
   modifier: "#FF7A45", // jingga bata: beda dari merah muda (objek), kuning (keterangan), dan amber (sarana)
   complement: "#D8B4FE", // lavender: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
 };
@@ -470,7 +470,7 @@ function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegme
 
   return [
     { ...segment, text: prefix, whole: true },
-    { text: ending, role, whole: true, ...(segment.note ? { note: segment.note } : {}) },
+    { text: ending, role, whole: true, split: true, ...(segment.note ? { note: segment.note } : {}) },
   ];
 }
 
