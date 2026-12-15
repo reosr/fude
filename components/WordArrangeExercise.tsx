@@ -33,12 +33,10 @@ import {
   Star,
   Trophy,
   Undo2,
-  Volume2,
   X,
 } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { GRAMMAR_ROLE_COLORS, type GrammarColorSegment, type GrammarRole } from "@/components/GrammarPatternDisplay";
-import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 
 export interface ArrangeSentence {
   segments: GrammarColorSegment[];
@@ -123,13 +121,6 @@ function toTiles(segments: GrammarColorSegment[]): Tile[] {
     tiles.push({ id: tiles.length, text, role: segment.role });
   }
   return tiles;
-}
-
-function speechText(text: string): string {
-  return text
-    .replace(/[「」『』“”"]/gu, "")
-    .replace(/[（(][^）)]*[）)]/gu, "")
-    .trim();
 }
 
 /* ------------------------------------------------------------------ */
@@ -335,7 +326,6 @@ function ArrangeOne({
   colorsOn,
   hideTranslation,
   onSolved,
-  speak,
 }: {
   segments: GrammarColorSegment[];
   translation?: string;
@@ -343,7 +333,6 @@ function ArrangeOne({
   colorsOn: boolean;
   hideTranslation: boolean;
   onSolved: (result: SolvedResult) => void;
-  speak: (text: string) => void;
 }) {
   const baseTiles = useMemo(() => toTiles(segments), [segments]);
   const n = baseTiles.length;
@@ -354,7 +343,6 @@ function ArrangeOne({
     return [...baseTiles, ...extra];
   }, [baseTiles, distractors, n]);
   const seedText = useMemo(() => baseTiles.map((tile) => tile.text).join(""), [baseTiles]);
-  const sentenceSpeech = useMemo(() => speechText(seedText), [seedText]);
   const tileById = useMemo(() => new Map(allTiles.map((tile) => [tile.id, tile])), [allTiles]);
 
   const [resetCount, setResetCount] = useState(0);
@@ -454,7 +442,6 @@ function ArrangeOne({
       if (!solvedReportedRef.current) {
         solvedReportedRef.current = true;
         onSolved({ attempts, hints, revealed });
-        speak(sentenceSpeech);
       }
     } else {
       setStatus("wrong");
@@ -670,13 +657,6 @@ function ArrangeOne({
         >
           <RotateCcw size={15} /> Acak ulang
         </button>
-        <button
-          type="button"
-          onClick={() => speak(sentenceSpeech)}
-          className="inline-flex items-center gap-1.5 rounded-lg bg-white/[0.06] px-3 py-2 text-sm font-bold text-[#7DD3FC] transition-colors hover:bg-white/[0.12]"
-        >
-          <Volume2 size={15} /> Dengarkan
-        </button>
       </div>
 
       <div role="status" aria-live="polite" className="mt-2 min-h-[1.5rem]">
@@ -716,8 +696,6 @@ export default function WordArrangeExercise({
   /** Jumlah soal per sesi. Jika bank soal lebih banyak, yang tampil dipilih acak. */
   questionCount?: number;
 }) {
-  const { speed } = useAudioSpeed();
-
   const fullPool = useMemo(() => {
     const seen = new Set<string>();
     return sentences.filter((sentence) => {
@@ -741,40 +719,6 @@ export default function WordArrangeExercise({
   const pool = useMemo(
     () => pickRandom(fullPool, questionCount, seed + cycle * 7919),
     [fullPool, questionCount, seed, cycle],
-  );
-
-  const speak = useCallback(
-    (text: string) => {
-      if (typeof window === "undefined" || !("speechSynthesis" in window) || !text) return;
-      // Jangan cancel() tepat sebelum speak(): di Chrome utterance bisa hilang
-      // tanpa error/end. Pemanggilan sebelumnya cukup dibatalkan di unmount.
-      let spoken = false;
-      const doSpeak = () => {
-        if (spoken) return;
-        spoken = true;
-        const voices = window.speechSynthesis.getVoices();
-        const utterance = new SpeechSynthesisUtterance(text);
-        utterance.lang = "ja-JP";
-        const japaneseVoice = voices.find((voice) => voice.lang?.toLowerCase().startsWith("ja"));
-        if (japaneseVoice) utterance.voice = japaneseVoice;
-        utterance.rate = speed;
-        window.speechSynthesis.speak(utterance);
-      };
-      if (window.speechSynthesis.getVoices().length === 0 && "onvoiceschanged" in window.speechSynthesis) {
-        window.speechSynthesis.addEventListener("voiceschanged", doSpeak, { once: true });
-        window.setTimeout(doSpeak, 600);
-      } else {
-        doSpeak();
-      }
-    },
-    [speed],
-  );
-
-  useEffect(
-    () => () => {
-      if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
-    },
-    [],
   );
 
   if (!pool.length) return null;
@@ -902,7 +846,6 @@ export default function WordArrangeExercise({
             colorsOn={mode === "guided"}
             hideTranslation={mode === "challenge"}
             onSolved={handleSolved}
-            speak={speak}
           />
           {solvedKeys.has(currentKey) && (
             <button
