@@ -1966,7 +1966,7 @@ function GrammarExampleView({
       )}
       {annotationParts.note && (
         <p className="text-center text-xs leading-5 text-[#A9B0BC]">
-          <span className="font-semibold text-[#D6AD4F]" >Keterangan:</span>{" "}<GrammarInlineText value={annotationParts.note} className="inline text-xs leading-5 text-[#A9B0BC]" />
+          <span className="font-semibold text-[#D6AD4F]">Keterangan:</span>{" "}<GrammarInlineText value={annotationParts.note} className="inline text-xs leading-5 text-[#A9B0BC]" />
         </p>
       )}
 
