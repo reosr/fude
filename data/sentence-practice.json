@@ -11,14 +11,14 @@
    "jp": "topic:ミラーさんは|predicate:<ruby>会社員<rt>かいしゃいん</rt></ruby>|polite:です。",
    "id": "Miller adalah karyawan perusahaan.",
    "distractors": [
-    "～人"
+    "人"
    ]
   },
   {
    "jp": "topic:サントスさんは|predicate:ブラジル<ruby>人<rt>じん</rt></ruby>|polite:です。",
    "id": "Santos adalah orang Brasil.",
    "distractors": [
-    "～君"
+    "君"
    ]
   },
   {
@@ -113,7 +113,7 @@
    "jp": "question:いいえ、|predicate:<ruby>会社員<rt>かいしゃいん</rt></ruby>|predicate:じゃありません。",
    "id": "Tidak,Miller bukan karyawan perusahaan.",
    "distractors": [
-    "～人"
+    "人"
    ]
   },
   {
@@ -143,7 +143,7 @@
    "jp": "topic:ミラーさんは|relation:IMCの|predicate:<ruby>社員<rt>しゃいん</rt></ruby>|polite:です。",
    "id": "Miller adalah karyawan IMC.",
    "distractors": [
-    "～歳"
+    "歳"
    ]
   },
   {
@@ -238,7 +238,7 @@
    "jp": "topic:<ruby>田中<rt>たなか</rt></ruby>さんは|quantity:<ruby>二十五歳<rt>にじゅうごさい</rt></ruby>|polite:です。",
    "id": "Tanaka berumur 25 tahun.",
    "distractors": [
-    "～ちゃん"
+    "ちゃん"
    ]
   },
   {
@@ -273,7 +273,7 @@
    "jp": "topic:母は|question:何歳|question:ですか。",
    "id": "Berapa umur ibu Anda?",
    "distractors": [
-    "～人"
+    "人"
    ]
   },
   {
@@ -338,7 +338,7 @@
    "jp": "topic:それは|modifier:ミラーさんの|predicate:鉛筆|predicate:です。",
    "id": "Itu pensil milik Miller.",
    "distractors": [
-    "～語"
+    "語"
    ]
   },
   {
@@ -530,7 +530,7 @@
    "jp": "modifier:あの|topic:<ruby>時計<rt>とけい</rt></ruby>は|predicate:<ruby>田中<rt>たなか</rt></ruby>さんのです|。",
    "id": "Jam yang di sana itu milik Tanaka.",
    "distractors": [
-    "～語"
+    "語"
    ]
   },
   {
@@ -574,7 +574,7 @@
    "jp": "location:あそこは|predicate:<ruby>図書館<rt>としょかん</rt></ruby>|polite:です|。",
    "id": "Di sana perpustakaan.",
    "distractors": [
-    "～円"
+    "円"
    ]
   },
   {
@@ -595,7 +595,7 @@
    "jp": "topic:ここは|modifier:会社の|predicate:食堂|predicate:です。",
    "id": "Ini adalah sebuah kantin perusahaan.",
    "distractors": [
-    "～階"
+    "階"
    ]
   }
  ],
@@ -618,7 +618,7 @@
    "jp": "topic:トイレは|location:ここ|location:です。",
    "id": "Toilet ada di sini.",
    "distractors": [
-    "～階"
+    "階"
    ]
   },
   {
@@ -729,7 +729,7 @@
    "jp": "topic:これは|question:どこの|predicate:<ruby>時計<rt>とけい</rt></ruby>ですか|。",
    "id": "Jam ini berasal dari negara mana?",
    "distractors": [
-    "～円"
+    "円"
    ]
   },
   {
@@ -757,7 +757,7 @@
    "jp": "topic:これは|predicate:車|predicate:です。",
    "id": "Ini adalah mobil.",
    "distractors": [
-    "～円"
+    "円"
    ]
   },
   {
@@ -794,7 +794,7 @@
    "jp": "topic:これは|relation:<ruby>中国<rt>ちゅうごく</rt></ruby>の|predicate:<ruby>時計<rt>とけい</rt></ruby>です|。",
    "id": "Ini jam buatan Tiongkok.",
    "distractors": [
-    "～階"
+    "階"
    ]
   },
   {
@@ -1146,7 +1146,7 @@
    "jp": "time:<ruby>七時<rt>しちじ</rt></ruby>に|destination:<ruby>家<rt>いえ</rt></ruby>へ|action:<ruby>帰<rt>かえ</rt></ruby>ります|。",
    "id": "Saya pulang ke rumah pukul tujuh.",
    "distractors": [
-    "～月"
+    "月"
    ]
   },
   {
@@ -1227,7 +1227,7 @@
    "jp": "relation:<ruby>兄<rt>あに</rt></ruby>と|destination:<ruby>日本<rt>にほん</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きます|。",
    "id": "Saya pergi ke Jepang bersama kakak laki-laki.",
    "distractors": [
-    "～月"
+    "月"
    ]
   },
   {
@@ -1257,7 +1257,7 @@
    "jp": "time:<ruby>七月<rt>しちがつ</rt></ruby><ruby>十五日<rt>じゅうごにち</rt></ruby>に|destination:<ruby>日本<rt>にほん</rt></ruby>へ|action:<ruby>来<rt>き</rt></ruby>ます|。",
    "id": "Saya datang ke Jepang pada tanggal 15 Juli.",
    "distractors": [
-    "～月"
+    "月"
    ]
   },
   {
@@ -1338,7 +1338,7 @@
    "jp": "question:いつ|destination:<ruby>家<rt>いえ</rt></ruby>へ|action:<ruby>帰<rt>かえ</rt></ruby>りますか|。",
    "id": "Kapan kamu pulang ke rumah?",
    "distractors": [
-    "～月"
+    "月"
    ]
   },
   {
@@ -2985,7 +2985,7 @@
    "id": "Ada tiga ekor kucing.",
    "distractors": [
     "アイスクリーム",
-    "～だけ"
+    "だけ"
    ]
   },
   {
@@ -3043,14 +3043,14 @@
    "id": "Saya membeli enam butir telur di supermarket.",
    "distractors": [
     "みかん",
-    "～ぐらい"
+    "ぐらい"
    ]
   },
   {
    "jp": "location:<ruby>会議室<rt>かいぎしつ</rt></ruby>に|subject:<ruby>先生<rt>せんせい</rt></ruby>が|quantity:<ruby>三人<rt>さんにん</rt></ruby>|action:います|。",
    "id": "Ada tiga orang guru di ruang rapat.",
    "distractors": [
-    "～だけ",
+    "だけ",
     "六つ"
    ]
   }
@@ -3764,7 +3764,7 @@
    "jp": "time:<ruby>来月<rt>らいげつ</rt></ruby>|、|destination:<ruby>京都<rt>きょうと</rt></ruby>へ|action:<ruby>旅行<rt>りょこう</rt></ruby>したいです|。",
    "id": "Bulan depan saya ingin berwisata ke Kyoto.",
    "distractors": [
-    "～ごろ",
+    "ごろ",
     "迎える"
    ]
   },
@@ -3773,7 +3773,7 @@
    "id": "Malam ini saya ingin menonton film bersama teman.",
    "distractors": [
     "お弁当",
-    "～ごろ"
+    "ごろ"
    ]
   },
   {
@@ -5752,7 +5752,7 @@
    "jp": "topic:昨日の 天気は|predicate:よく|predicate:なかった|。",
    "id": "Cuaca kemarin tidak bagus.",
    "distractors": [
-    "～けど",
+    "けど",
     "いろいろ"
    ]
   }
@@ -6274,7 +6274,7 @@
    "jp": "topic:<ruby>東京<rt>とうきょう</rt></ruby>は|subject:<ruby>人<rt>ひと</rt></ruby>が|predicate:<ruby>多<rt>おお</rt></ruby>いです|。",
    "id": "Tokyo memiliki banyak penduduk.",
    "distractors": [
-    "～について",
+    "について",
     "気をつける"
    ]
   },
@@ -6853,7 +6853,7 @@
    "id": "Ketika musim semi tiba, cuaca menjadi hangat.",
    "distractors": [
     "開きます",
-    "～目"
+    "目"
    ]
   }
  ],
@@ -7540,7 +7540,7 @@
    "jp": "topic:あの 人は|predicate:先生じゃないん|predicate:です|。",
    "id": "Sebenarnya orang itu bukan guru.",
    "distractors": [
-    "～会社",
+    "会社",
     "いつでも"
    ]
   },
@@ -7559,7 +7559,7 @@
    "id": "Komputer saya tidak berfungsi; bisakah Anda memeriksanya?",
    "distractors": [
     "ごみ",
-    "～会社"
+    "会社"
    ]
   },
   {
@@ -7567,7 +7567,7 @@
    "id": "Saya ingin berwisata ke Jepang; musim yang bagus kapan?",
    "distractors": [
     "やります",
-    "～会社"
+    "会社"
    ]
   },
   {
@@ -7649,7 +7649,7 @@
    "id": "Kepala Anda sakit? Ada apa?",
    "distractors": [
     "今度",
-    "～会社"
+    "会社"
    ]
   },
   {
@@ -7683,7 +7683,7 @@
    "id": "Permisi, bisakah Anda membuka jendela?",
    "distractors": [
     "直接",
-    "～会社"
+    "会社"
    ]
   },
   {
@@ -7725,7 +7725,7 @@
    "id": "Bagaimana sebaiknya saya pergi ke stasiun?",
    "distractors": [
     "置き場",
-    "～会社"
+    "会社"
    ]
   },
   {
@@ -7757,7 +7757,7 @@
    "id": "Bagaimana sebaiknya saya membaca kata ini?",
    "distractors": [
     "診ます",
-    "～会社"
+    "会社"
    ]
   },
   {
@@ -7807,7 +7807,7 @@
    "id": "Saya tidak bisa bermain piano.",
    "distractors": [
     "聞こえます",
-    "～後"
+    "後"
    ]
   }
  ],
@@ -7817,7 +7817,7 @@
    "id": "Laut terlihat dari jendela.",
    "distractors": [
     "自由に",
-    "～しか"
+    "しか"
    ]
   },
   {
@@ -7841,14 +7841,14 @@
    "id": "Suara anak-anak terdengar di luar.",
    "distractors": [
     "キッチン",
-    "～しか"
+    "しか"
    ]
   },
   {
    "jp": "location:<ruby>映画館<rt>えいがかん</rt></ruby>で|subject:<ruby>日本語<rt>にほんご</rt></ruby>の <ruby>映画<rt>えいが</rt></ruby>が|action:<ruby>見<rt>み</rt></ruby>られます|。",
    "id": "Di bioskop, film berbahasa Jepang dapat ditonton.",
    "distractors": [
-    "～教室",
+    "教室",
     "マンション"
    ]
   },
@@ -7857,7 +7857,7 @@
    "id": "Di perpustakaan ini CD dapat didengarkan.",
    "distractors": [
     "走ります",
-    "～教室"
+    "教室"
    ]
   },
   {
@@ -7875,7 +7875,7 @@
    "id": "Sebuah supermarket besar telah dibangun di depan stasiun.",
    "distractors": [
     "他の",
-    "～後"
+    "後"
    ]
   },
   {
@@ -7907,7 +7907,7 @@
    "id": "Saya bisa berbahasa Jepang.",
    "distractors": [
     "走ります",
-    "～教室"
+    "教室"
    ]
   },
   {
@@ -7940,8 +7940,8 @@
    "jp": "location:<ruby>教室<rt>きょうしつ</rt></ruby>に|subject:<ruby>学生<rt>がくせい</rt></ruby>が|quantity:<ruby>一人<rt>ひとり</rt></ruby>しか|action:いません|。",
    "id": "Di kelas hanya ada satu pelajar.",
    "distractors": [
-    "～後",
-    "～しか"
+    "後",
+    "しか"
    ]
   },
   {
@@ -7957,7 +7957,7 @@
    "id": "Saya hanya bisa membaca sekitar seratus kanji.",
    "distractors": [
     "心配",
-    "～教室"
+    "教室"
    ]
   },
   {
@@ -8539,7 +8539,7 @@
    "id": "Dokumennya sudah diletakkan di atas meja.",
    "distractors": [
     "戻します",
-    "～とか、～とか"
+    "とか、～とか"
    ]
   },
   {
@@ -8797,7 +8797,7 @@
    "id": "Saya sedang berencana belajar di Jepang tahun depan.",
    "distractors": [
     "申し込みます",
-    "～の方"
+    "の方"
    ]
   },
   {
@@ -8820,7 +8820,7 @@
    "jp": "time:<ruby>来月<rt>らいげつ</rt></ruby>から <ruby>毎朝<rt>まいあさ</rt></ruby>|action:<ruby>走<rt>はし</rt></ruby>ろう|relation:と|predicate:<ruby>思<rt>おも</rt></ruby>っています。",
    "id": "Saya berniat mulai berlari setiap pagi bulan depan.",
    "distractors": [
-    "～号",
+    "号",
     "目標"
    ]
   },
@@ -9382,7 +9382,7 @@
    "jp": "object:前を|action:見|action:ろ！",
    "id": "Lihat ke depan!",
    "distractors": [
-    "～以内",
+    "以内",
     "使用中"
    ]
   },
@@ -9432,7 +9432,7 @@
    "jp": "object:<ruby>写真<rt>しゃしん</rt></ruby>を|action:<ruby>撮<rt>と</rt></ruby>る|question:な。",
    "id": "Jangan mengambil foto.",
    "distractors": [
-    "～以内",
+    "以内",
     "だめな"
    ]
   },
@@ -9499,7 +9499,7 @@
    "id": "Kanji ini dibaca apa? — Dibaca “minato”.",
    "distractors": [
     "立入禁止",
-    "～中"
+    "中"
    ]
   }
  ],
@@ -9516,7 +9516,7 @@
    "jp": "topic:「<ruby>立入禁止<rt>たちいりきんし</rt></ruby>」は|object:「<ruby>入<rt>はい</rt></ruby>るな」|relation:という|predicate:<ruby>意味<rt>いみ</rt></ruby>です。",
    "id": "“Tachiiri kinshi” berarti “jangan masuk”.",
    "distractors": [
-    "～以内",
+    "以内",
     "リサイクルします"
    ]
   },
@@ -10442,7 +10442,7 @@
    "distractors": [
     "米",
     "汚します",
-    "～中（じゅう）"
+    "中（じゅう）"
    ]
   },
   {
@@ -10469,7 +10469,7 @@
    "distractors": [
     "壊します",
     "泥棒",
-    "～世紀"
+    "世紀"
    ]
   },
   {
@@ -10496,7 +10496,7 @@
    "distractors": [
     "美しい",
     "誘います",
-    "～世紀"
+    "世紀"
    ]
   }
  ],
@@ -10755,7 +10755,7 @@
    "id": "Gedung ini dibangun tahun lalu.",
    "distractors": [
     "麦",
-    "～世紀",
+    "世紀",
     "インスタントラーメン"
    ]
   }
@@ -10767,7 +10767,7 @@
    "distractors": [
     "掃除",
     "お先に失礼します。",
-    "～冊"
+    "冊"
    ]
   },
   {
@@ -10868,7 +10868,7 @@
    "distractors": [
     "駅前",
     "指輪",
-    "～冊"
+    "冊"
    ]
   },
   {
@@ -10924,7 +10924,7 @@
    "distractors": [
     "掃除",
     "あ、いけない。",
-    "～冊"
+    "冊"
    ]
   },
   {
@@ -10949,7 +10949,7 @@
    "jp": "object:<ruby>窓<rt>まど</rt></ruby>を|action:<ruby>閉<rt>し</rt></ruby>める|object:のを|action:<ruby>忘<rt>わす</rt></ruby>れました。",
    "id": "Saya lupa menutup jendela.",
    "distractors": [
-    "～製",
+    "製",
     "中学校",
     "嘘をつきます"
    ]
@@ -10961,7 +10961,7 @@
    "id": "Apakah kamu tahu bahwa Tanaka akan datang besok?",
    "distractors": [
     "方法",
-    "～製",
+    "製",
     "退院します"
    ]
   },
@@ -10980,7 +10980,7 @@
    "distractors": [
     "研究室",
     "小学校",
-    "～という本"
+    "という本"
    ]
   },
   {
@@ -11035,7 +11035,7 @@
    "id": "Tempat ayah saya lahir adalah sebuah desa kecil di Hokkaido.",
    "distractors": [
     "海岸",
-    "～製",
+    "製",
     "判子"
    ]
   },
@@ -11043,7 +11043,7 @@
    "jp": "subject:わたしが|modifier:<ruby>初<rt>はじ</rt></ruby>めて|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>勉強<rt>べんきょう</rt></ruby>した|topic:のは|modifier:<ruby>高校<rt>こうこう</rt></ruby>の|predicate:ときです。",
    "id": "Saya pertama kali belajar bahasa Jepang ketika SMA.",
    "distractors": [
-    "～という本",
+    "という本",
     "方法",
     "整理します"
    ]
@@ -11052,7 +11052,7 @@
    "jp": "subject:<ruby>会議<rt>かいぎ</rt></ruby>が|action:<ruby>始<rt>はじ</rt></ruby>まる|topic:のは|predicate:<ruby>午後<rt>ごご</rt></ruby><ruby>二時<rt>にじ</rt></ruby>です。",
    "id": "Rapat dimulai pukul dua siang.",
    "distractors": [
-    "～という本",
+    "という本",
     "退院します",
     "電源"
    ]
@@ -11470,7 +11470,7 @@
    "id": "Saya bertanya kepada petugas stasiun mengapa kereta terlambat.",
    "distractors": [
     "傷",
-    "～杯",
+    "杯",
     "かどうか"
    ]
   }
@@ -11536,7 +11536,7 @@
    "distractors": [
     "合います",
     "コンテスト",
-    "～グラム"
+    "グラム"
    ]
   },
   {
@@ -11544,8 +11544,8 @@
    "id": "Saya tidak ingat apakah toko itu libur kemarin atau tidak.",
    "distractors": [
     "マラソン",
-    "～グラム",
-    "～ミリ"
+    "グラム",
+    "ミリ"
    ]
   }
  ],
@@ -11564,8 +11564,8 @@
    "id": "Saya ingin mencoba makanan ini.",
    "distractors": [
     "お年寄り",
-    "～以下",
-    "～以上"
+    "以下",
+    "以上"
    ]
   },
   {
@@ -11583,14 +11583,14 @@
    "distractors": [
     "数えます",
     "伝えます",
-    "～本"
+    "本"
    ]
   },
   {
    "jp": "modifier:この|object:<ruby>漢字<rt>かんじ</rt></ruby>を|action:<ruby>書<rt>か</rt></ruby>いて|predicate:みてください。",
    "id": "Cobalah menulis kanji ini.",
    "distractors": [
-    "～本",
+    "本",
     "長さ",
     "いらっしゃいます"
    ]
@@ -11599,7 +11599,7 @@
    "jp": "object:<ruby>日本<rt>にほん</rt></ruby>の <ruby>納豆<rt>なっとう</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べて|predicate:みましたが、|modifier:まだ|action:<ruby>好<rt>す</rt></ruby>きに なれません。",
    "id": "Saya sudah mencoba makan natto Jepang, tetapi masih belum bisa menyukainya.",
    "distractors": [
-    "～以下",
+    "以下",
     "どうでしょうか。",
     "出ます"
    ]
@@ -11702,7 +11702,7 @@
    "jp": "topic:<ruby>社長<rt>しゃちょう</rt></ruby>は|destination:わたしに|object:<ruby>時計<rt>とけい</rt></ruby>を|action:くださいます。",
    "id": "Direktur memberikan jam kepada saya.",
    "distractors": [
-    "～ずつ",
+    "ずつ",
     "ハンカチ",
     "祖父"
    ]
@@ -11934,7 +11934,7 @@
    "id": "Maaf, bisakah Anda berbicara sedikit lebih pelan?",
    "distractors": [
     "情報",
-    "～ずつ",
+    "ずつ",
     "先日"
    ]
   },
@@ -12379,7 +12379,7 @@
    "jp": "subject:バスが|action:<ruby>出<rt>で</rt></ruby>|predicate:そうです|reason:から、|action:<ruby>急<rt>いそ</rt></ruby>ぎましょう。",
    "id": "Bus sepertinya akan segera berangkat, jadi mari cepat.",
    "distractors": [
-    "～と言います",
+    "と言います",
     "適当な",
     "悲しい"
    ]
@@ -12445,7 +12445,7 @@
    "id": "Masakan ini kelihatannya tidak terlalu enak.",
    "distractors": [
     "ニュース",
-    "～と言います",
+    "と言います",
     "晴れます"
    ]
   },
@@ -12471,7 +12471,7 @@
    "jp": "subject:<ruby>天気<rt>てんき</rt></ruby>が|relation:よさ|predicate:そうです|reason:から、|action:<ruby>出<rt>で</rt></ruby>かけましょう。",
    "id": "Cuacanya kelihatannya bagus, jadi mari pergi keluar.",
    "distractors": [
-    "～と言います",
+    "と言います",
     "上がります",
     "まずい"
    ]
@@ -13078,7 +13078,7 @@
    "distractors": [
     "故障",
     "キャンプ",
-    "～位"
+    "位"
    ]
   },
   {
@@ -13199,7 +13199,7 @@
    "distractors": [
     "向かいます",
     "入学します",
-    "～の所"
+    "の所"
    ]
   },
   {
@@ -13236,7 +13236,7 @@
    "id": "Besok hari Minggu, jadi bank seharusnya tutup.",
    "distractors": [
     "間違い",
-    "～の所",
+    "の所",
     "入学します"
    ]
   },
@@ -13255,7 +13255,7 @@
    "distractors": [
     "お待たせしました。",
     "ガスレンジ",
-    "～の所"
+    "の所"
    ]
   },
   {
@@ -13457,7 +13457,7 @@
    "jp": "鈴木さんは 元気だ|predicate:そう|predicate:です|。",
    "id": "Katanya Suzuki sehat.",
    "distractors": [
-    "～によると",
+    "によると",
     "集まります",
     "亡くなります"
    ]
@@ -13561,7 +13561,7 @@
    "id": "Terdengar suara keras dari kamar sebelah.",
    "distractors": [
     "知り合います",
-    "～によると",
+    "によると",
     "偽物"
    ]
   },
@@ -13627,7 +13627,7 @@
    "distractors": [
     "味がします",
     "情報",
-    "～によると"
+    "によると"
    ]
   },
   {
@@ -13688,7 +13688,7 @@
    "jp": "田中さんは まだ 学生|relation:らしい|relation:です|。",
    "id": "Sepertinya Tanaka masih seorang pelajar.",
    "distractors": [
-    "～によると",
+    "によると",
     "雲",
     "似ます"
    ]
@@ -13996,7 +13996,7 @@
    "id": "Guru akan datang besok.",
    "distractors": [
     "おっしゃいます",
-    "～様",
+    "様",
     "－年－組"
    ]
   },
@@ -14181,7 +14181,7 @@
    "jp": "subject:社長は|modifier:この|object:写真を|action:ご覧になりました。",
    "id": "Direktur melihat foto ini.",
    "distractors": [
-    "～様",
+    "様",
     "ご覧になります",
     "なさいます"
    ]
@@ -14230,7 +14230,7 @@
    "distractors": [
     "おっしゃいます",
     "ご覧になります",
-    "～様"
+    "様"
    ]
   },
   {
@@ -14256,7 +14256,7 @@
    "id": "Silakan lihat ini.",
    "distractors": [
     "ちっとも",
-    "～様",
+    "様",
     "よろしくお伝えください。"
    ]
   },
