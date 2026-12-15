@@ -3688,8 +3688,8 @@ function normalizeMinnaFormulaNotation(value: string): string {
     .replace(/\btitik awal\s*\+\s*から/giu, () => protect("[KB1 (titik awal)] + から"))
     .replace(/\btitik akhir\s*\+\s*まで/giu, () => protect("[KB2 (titik akhir)] + まで"))
     .replace(/\bkendaraan(?:\/alat)?\s*\+\s*で/giu, () => protect("[KB (kendaraan/alat)] + で"))
-    .replace(/\bperiode waktu\s*\+\s*に/giu, () => protect("[Wkt] + に"))
-    .replace(/\bjumlah\s*\+\s*の\s*\+\s*kata benda/giu, () => protect("[Jml] + の + [KB]"))
+    .replace(/\bperiode waktu\s*\+\s*に/giu, () => protect("[Waktu] + に"))
+    .replace(/\bjumlah\s*\+\s*の\s*\+\s*kata benda/giu, () => protect("[Jumlah] + の + [KB]"))
     .replace(/\bkata benda kegiatan\s*\+\s*に/giu, () => protect("[KB (kegiatan)] + に"))
     // Bentuk kata kerja dan singkatan N/V.
     .replace(/\bpangkal\s+Vます/giu, () => protect("KKp"))
@@ -3709,8 +3709,8 @@ function normalizeMinnaFormulaNotation(value: string): string {
     .replace(/\bkata benda\b/giu, () => protect("[KB]"))
     .replace(/\bkata kerja\b/giu, () => protect("[KK]"))
     .replace(/\bkata tanya\b/giu, () => protect("[KT]"))
-    .replace(/\bperiode waktu\b/giu, () => protect("[Wkt]"))
-    .replace(/\blama waktu\b/giu, () => protect("[Wkt]"))
+    .replace(/\bperiode waktu\b/giu, () => protect("[Waktu]"))
+    .replace(/\blama waktu\b/giu, () => protect("[Waktu]"))
     .replace(/\bbenda\/orang\b/giu, () => protect("[KB (benda/orang)]"))
     .replace(/\bobjek\b/giu, () => protect("[KB (objek)]"))
     .replace(/\btempat\b/giu, () => protect("[KB (tempat)]"))
@@ -3723,7 +3723,7 @@ function normalizeMinnaFormulaNotation(value: string): string {
     .replace(/\bsubjek\b/giu, () => protect("[KB (subjek)]"))
     .replace(/\btopik\b/giu, () => protect("[KB1 (topik)]"))
     .replace(/\bangka\b/giu, () => protect("[angka]"))
-    .replace(/\bjumlah\b/giu, () => protect("[Jml]"))
+    .replace(/\bjumlah\b/giu, () => protect("[Jumlah]"))
     .replace(/\bkelompok\b/giu, () => protect("[kelompok]"))
     .replace(/\ba-row\b/giu, () => protect("baris あ"));
 

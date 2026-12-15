@@ -925,6 +925,9 @@ const NA_ADJ_STEM = "きれい|げんき|ひま|すき|きらい|にぎやか|�
 function segmentRomaji(rawText: string): string {
   const html = renderGlossedSegment(rawText.trim());
   let kana = html
+    // Kelompok kurung bacaan: 来ます（きます）→ bacaan きます dipakai sebagai romaji,
+    // bukan menyisakan kanji 来ます tanpa bacaan.
+    .replace(/<span class="furigana-parenthetical-word[^"]*">([^<]*)<\/span><span class="furigana-parenthetical-reading">\(([^)]*)\)<\/span>/g, "\u0001$2\u0002")
     .replace(/<ruby>[^<]*<rt>([^<]*)<\/rt><\/ruby>/g, "\u0001$1\u0002")
     .replace(/<[^>]+>/g, "")
     .replace(/&[a-z#0-9]+;/g, "")
@@ -1667,7 +1670,7 @@ function ColorSegments({
         return (
           <span
             key={index}
-            className={(keepOneLine ? "whitespace-pre" : "whitespace-pre-wrap") + " text-[#C8C5BC]/80"}
+            className={(keepOneLine ? "whitespace-pre" : "whitespace-pre-wrap") + " self-center text-[#C8C5BC]/80"}
             lang={isJapanese ? "ja" : undefined}
             dangerouslySetInnerHTML={{ __html: html }}
           />
