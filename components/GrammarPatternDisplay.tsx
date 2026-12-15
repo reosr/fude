@@ -2392,6 +2392,17 @@ export default function GrammarPatternDisplay({
   hideExamples = false,
   className = "",
 }: GrammarPatternDisplayProps) {
+  // Catatan urutan yang sama cukup ditampilkan sekali per pola.
+  const orderNotes = useMemo(() => {
+    const shown = new Set<string>();
+    return (visual?.examples ?? []).map((example) => {
+      const note = describeOrder(example);
+      if (!note || shown.has(note)) return null;
+      shown.add(note);
+      return note;
+    });
+  }, [visual]);
+
   const openingText = intro ?? explanation;
   // Contoh dari langkah penyusunan ditambahkan ke visual.examples; tampilkan juga
   // sebagai contoh kalimat bila jumlahnya melebihi daftar contoh dari data bab.
@@ -2552,17 +2563,6 @@ export default function GrammarPatternDisplay({
       ),
     [visual],
   );
-
-  // Catatan urutan yang sama cukup ditampilkan sekali per pola.
-  const orderNotes = useMemo(() => {
-    const shown = new Set<string>();
-    return (visual?.examples ?? []).map((example) => {
-      const note = describeOrder(example);
-      if (!note || shown.has(note)) return null;
-      shown.add(note);
-      return note;
-    });
-  }, [visual]);
 
   return (
     <article className={`space-y-4 ${className}`}>
