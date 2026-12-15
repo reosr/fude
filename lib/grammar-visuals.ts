@@ -2285,7 +2285,8 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       ]),
       formulaRow("Menggunakan な-adjektiva", [
         s("KS-な", "modifier"),
-        s(" + な + KB", "predicate"),
+        s(" + な", "relation"),
+        s(" + KB", "predicate"),
       ]),
     ],
     examples: [
@@ -3127,10 +3128,9 @@ type MinnaAutoVisualConfig = GrammarPatternVisual & {
   exampleRole: GrammarRole;
 };
 
-const formulaRow = (label: string, segments: GrammarColorSegment[]) => ({
-  label,
-  segments,
-});
+function formulaRow(label: string, segments: GrammarColorSegment[]) {
+  return { label, segments };
+}
 
 type MinnaHighlightTarget = {
   text: string;
@@ -4068,8 +4068,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     formulaRows: [
       formulaRow("KS-い positif lampau", [s("KS-い", "modifier"), s("い → かったです", "predicate")]),
       formulaRow("KS-い negatif lampau", [s("KS-い", "modifier"), s("い → くなかったです", "predicate")]),
-      formulaRow("KS-な dan kata benda positif", [s("KS-な／KB", "subject"), s("でした", "predicate")]),
-      formulaRow("KS-な dan kata benda negatif", [s("KS-な／KB", "subject"), s("じゃありませんでした", "predicate")]),
+      formulaRow("KS-な positif lampau", [s("KS-な", "modifier"), s(" + でした", "predicate")]),
+      formulaRow("Kata benda positif lampau", [s("KB", "subject"), s(" + でした", "predicate")]),
+      formulaRow("KS-な negatif lampau", [s("KS-な", "modifier"), s(" + じゃありませんでした", "predicate")]),
+      formulaRow("Kata benda negatif lampau", [s("KB", "subject"), s(" + じゃありませんでした", "predicate")]),
     ],
     formulaTables: [MINNA_ADJECTIVE_PAST_TABLE],
   },
@@ -4621,7 +4623,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     formulaRows: [
       formulaRow("Menanyakan keadaan", [s("どうしたんですか", "question")]),
       formulaRow("Memberi penjelasan", [s("普通形 + んです", "predicate")]),
-      formulaRow("KS-な/kata benda positif", [s("KS-な／KB + なんです", "predicate")]),
+      formulaRow("KS-な positif", [s("KS-な", "modifier"), s(" + なんです", "predicate")]),
+      formulaRow("Kata benda positif", [s("KB", "subject"), s(" + なんです", "predicate")]),
     ],
   },
   "26:4": {
@@ -5478,7 +5481,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "relation",
     formulaRows: [
       formulaRow("Keadaan/harapan awal", [s("bentuk biasa", "predicate")]),
-      formulaRow("KS-な／kata benda", [s(" + な", "modifier")]),
+      formulaRow("KS-な", [s("KS-な", "modifier"), s(" + な", "modifier")]),
+      formulaRow("Kata benda", [s("KB", "subject"), s(" + な", "modifier")]),
       formulaRow("Pertentangan", [s(" + のに", "relation")]),
       formulaRow("Kenyataan yang berlawanan", [s("klausa utama", "predicate")]),
     ],
@@ -5518,14 +5522,18 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "46:2": {
     exampleRole: "predicate",
     formulaRows: [
-      formulaRow("Isi dugaan", [s("bentuk biasa／KS-な + な／N + の", "predicate")]),
+      formulaRow("Kata kerja／KS-い", [s("bentuk biasa", "predicate")]),
+      formulaRow("KS-な", [s("KS-な + な", "modifier")]),
+      formulaRow("Kata benda", [s("KB + の", "subject")]),
       formulaRow("Dugaan beralasan", [s("はずです", "predicate")]),
     ],
   },
   "46:3": {
     exampleRole: "question",
     formulaRows: [
-      formulaRow("Isi yang dianggap mustahil", [s("bentuk biasa／KS-な + な／N + の", "predicate")]),
+      formulaRow("Kata kerja／KS-い", [s("bentuk biasa", "predicate")]),
+      formulaRow("KS-な", [s("KS-な + な", "modifier")]),
+      formulaRow("Kata benda", [s("KB + の", "subject")]),
       formulaRow("Menyangkal kemungkinan", [s("はずがありません", "question")]),
     ],
   },
@@ -5534,7 +5542,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     formulaRows: [
       formulaRow("Kesimpulan", [s("bentuk biasa + わけです", "predicate")]),
       formulaRow("Penyangkalan sebagian", [s("わけではありません", "relation")]),
-      formulaRow("KS-な／kata benda", [s(" + なわけです", "modifier")]),
+      formulaRow("KS-な", [s("KS-な + なわけです", "predicate")]),
+      formulaRow("Kata benda", [s("KB + なわけです", "predicate")]),
     ],
   },
   "47:0": {
@@ -5544,8 +5553,12 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
         s("bentuk biasa", "subject"),
         s(" + そうです", "predicate"),
       ]),
-      formulaRow("KS-な／kata benda", [
-        s("bentuk biasa + だ", "subject"),
+      formulaRow("KS-な", [
+        s("KS-な + だ", "subject"),
+        s(" + そうです", "predicate"),
+      ]),
+      formulaRow("Kata benda", [
+        s("KB + だ", "subject"),
         s(" + そうです", "predicate"),
       ]),
       formulaRow("Dengan sumber informasi", [
@@ -5557,7 +5570,8 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
     exampleRole: "reason",
     formulaRows: [
       formulaRow("Bukti/keadaan", [s("bentuk biasa", "predicate")]),
-      formulaRow("KS-な／kata benda", [s(" + な／の", "modifier")]),
+      formulaRow("KS-な", [s("KS-な + な", "modifier")]),
+      formulaRow("Kata benda", [s("KB + の", "subject")]),
       formulaRow("Dugaan berdasarkan bukti", [s("ようです", "relation")]),
     ],
   },
