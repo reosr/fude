@@ -1109,6 +1109,7 @@ function ColorSegments({
         );
       }
 
+      const chunkInfo = info?.[index];
       const role = chunkInfo?.role ?? segment.role;
       // Penutup sopan, penanda tanya, dan pelengkap memakai warna fungsi khusus,
       // bukan warna pairId kata.
@@ -1118,7 +1119,6 @@ function ColorSegments({
           : segment.pairId
             ? getWordPairColor(segment.pairId)
             : GRAMMAR_ROLE_COLORS[role];
-      const chunkInfo = info?.[index];
       const badge = numbered ? (info ? (chunkInfo?.n ?? null) : ++order) : null;
       const unmatched = numbered && Boolean(info) && badge === null;
       const uid = scope + ":" + (lineLabel ?? "rumus") + ":" + index;
