@@ -2841,7 +2841,7 @@ export default function GrammarPatternDisplay({
                               <ColorSegments
                                 segments={step.formulaSegments ?? step.japanese}
                                 size="formula"
-                                align="start"
+                                align="center"
                                 scope={scope}
                                 link={link}
                                 api={api}

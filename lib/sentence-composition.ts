@@ -733,6 +733,18 @@ function colorizeFormula(formula: string): GrammarColorSegment[] {
     }
 
     const previous = segments[segments.length - 1];
+
+    // Partikel の (penyambung antarkata benda) bukan penanda topik: beri warna
+    // hubungan sendiri, jangan menempel dengan warna slot sebelumnya.
+    if (
+      previous &&
+      /^の(?:[がにを])?[、。！？!?]*$/u.test(token) &&
+      !token.startsWith("のに")
+    ) {
+      segments.push({ text: token, role: "relation", split: true });
+      continue;
+    }
+
     const standaloneRole = standaloneRoleFor(token, previous);
 
     // Partikel, penghubung, dan akhiran bentuk kata menempel pada slot sebelumnya:
