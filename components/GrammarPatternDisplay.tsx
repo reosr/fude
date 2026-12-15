@@ -2620,7 +2620,7 @@ export default function GrammarPatternDisplay({
       ...(visual?.formulaTables?.flatMap((table) => table.rows.flat()) ?? []),
       ...formulaSourceRows.flatMap((row) => row.segments),
     ]),
-    [visual],
+    [visual, formulaSourceRows],
   );
 
   // Peran yang dipakai, urut kemunculan (rumus dulu, lalu contoh).
