@@ -137,4 +137,9 @@ jobs:
         run: npx tsc --noEmit
 
       - name: Build production app
+        # Supabase only initializes inside browser-side providers during prerender.
+        # CI uses harmless placeholders; real credentials stay in Vercel/local env.
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: https://ci-placeholder.supabase.co
+          NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ci-build-placeholder
         run: npm run build
