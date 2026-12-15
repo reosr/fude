@@ -413,6 +413,19 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
   const text = segment.text;
   const trimmed = text.trim();
   if (isQuestionMark(trimmed)) return [{ ...segment, role: "qmark" }];
+
+  const lone = trimmed.match(/^か([。．]?)$/u);
+  if (lone) {
+    return [{ ...segment, text: "か", role: "qmark" }, ...(lone[1] ? [{ text: lone[1] }] : [])];
+  }
+
+  // Tanda tanya dipisah dari kata sebelumnya. Kata bantu tanya yang ikut
+  // memakai role qmark akan dinormalisasi menjadi Pelengkap pada rekursi ini.
+  const mark = text.match(/^(.*\S)\s*([?？])\s*$/u);
+  if (mark) {
+    return [...splitQuestionMark({ ...segment, text: mark[1] }), { text: mark[2], role: "qmark" as const }];
+  }
+
   if (segment.role === "qmark" && !/[぀-ヿ㐀-鿿]/u.test(trimmed)) {
     return [{
       ...segment,
@@ -420,16 +433,6 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
       pairId: undefined,
       note: segment.note ?? "Kata bantu tanya ini ditambahkan dalam bahasa Indonesia. Penanda ですか／か di bahasa Jepang dipasangkan dengan tanda tanya di akhir.",
     }];
-  }
-
-  const lone = trimmed.match(/^か([。．]?)$/);
-  if (lone) {
-    return [{ ...segment, text: "か", role: "qmark" }, ...(lone[1] ? [{ text: lone[1] }] : [])];
-  }
-
-  const mark = text.match(/^(.*\S)\s*([?？])\s*$/);
-  if (mark) {
-    return [...splitQuestionMark({ ...segment, text: mark[1] }), { text: mark[2], role: "qmark" as const }];
   }
 
   const desuka = trimmed.match(DESUKA);
@@ -460,39 +463,28 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
   }
   return [segment];
 }
-
 /** Pisahkan tanda tanya, です／でした, dan ですか dari kata sebelumnya. */
 function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegment[] {
   const text = segment.text;
 
-  // Tanda tanya Indonesia harus menjadi blok tersendiri agar bisa dipasangkan
-  // dengan ですか／か Jepang. Kata bantu seperti "Apakah" bukan padanannya.
-  const mark = text.match(/^(.*\\S)\\s*([?？])\\s*$/u);
+  // Pecah tanda tanya terjemahan supaya menjadi pasangan ですか／か Jepang.
+  const mark = text.match(/^(.*\S)\s*([?？])\s*$/u);
   if (mark) {
-    const prefix: GrammarColorSegment = { ...segment, text: mark[1], whole: true };
-    if (prefix.role === "qmark" && !/[぀-ヿ㐀-鿿]/u.test(prefix.text)) {
-      prefix.role = "complement";
-      delete prefix.pairId;
-      prefix.note ??= "Kata bantu tanya ini ditambahkan dalam bahasa Indonesia. Dalam bahasa Jepang, fungsi pertanyaannya ditandai oleh か／ですか dan dipasangkan dengan tanda tanya di akhir.";
-    }
+    const prefix = { ...segment, text: mark[1], whole: true };
     return [
-      prefix,
+      ...splitQuestionMark(prefix),
       { text: mark[2], role: "qmark", whole: true, split: true },
     ];
   }
 
   const clean = plainText(text).trim();
   if (/^[?？]$/.test(clean)) return [{ ...segment, role: "qmark" }];
+  if (/^か[。．.]*$/u.test(clean)) return [{ ...segment, role: "qmark" }];
 
-  // "Apakah", "mengapa", dan kata tanya tambahan lain dalam terjemahan
-  // adalah pelengkap, bukan blok yang dipasangkan dengan ですか／か.
+  // Kata bantu seperti "Apakah" atau "Anda" yang sebelumnya keliru
+  // diberi role qmark harus menjadi Pelengkap, bukan pasangan ですか／か.
   if (segment.role === "qmark" && !/[぀-ヿ㐀-鿿]/u.test(clean)) {
-    return [{
-      ...segment,
-      role: "complement",
-      pairId: undefined,
-      note: segment.note ?? "Kata bantu tanya ini ditambahkan dalam bahasa Indonesia. Penanda ですか／か di bahasa Jepang dipasangkan dengan tanda tanya di akhir.",
-    }];
+    return splitQuestionMark(segment);
   }
 
   const match = text.match(/(ですか|でしたか|です|でした)([。．.]*)$/u);
@@ -502,8 +494,6 @@ function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegme
   const ending = match[0];
   const role: GrammarRole = /か/.test(match[1]) ? "qmark" : "polite";
 
-  // PairId kata tetap pada kata/frasa Jepang; akhiran fungsi dipasangkan
-  // berdasarkan role dengan tanda tanya atau penutup padanannya.
   if (!prefixText) {
     return [{ ...segment, text: ending, role, whole: true }];
   }
