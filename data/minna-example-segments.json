@@ -151,6 +151,22 @@
     "jp": "object:本を|quantity:一冊|action:読みました。",
     "id": "complement:Saya|action: membaca|quantity: satu buku."
   },
+  "12:0:0": {
+    "jp": "time:昨日は|predicate:寒かったです。",
+    "id": "time:Kemarin|predicate: dingin."
+  },
+  "12:0:1": {
+    "jp": "time:昨日は|predicate:寒くなかったです。",
+    "id": "time:Kemarin|predicate: tidak dingin."
+  },
+  "12:0:2": {
+    "jp": "topic:京都は|predicate:静かでした。",
+    "id": "topic:Kyoto|predicate: tenang."
+  },
+  "12:0:3": {
+    "jp": "topic:京都は|predicate:静かじゃありませんでした。",
+    "id": "topic:Kyoto|predicate: tidak tenang."
+  },
   "14:4:0": {
     "jp": "modifier:この漢字の|method:読み方を|action:教えてください。",
     "id": "action:Tolong ajari saya|method: cara membaca kanji ini."
@@ -187,6 +203,46 @@
     "jp": "modifier:ちょっと|action:手伝って|polite:くださいませんか。",
     "id": "complement:Bisakah|action:membantu saya sebentar?"
   },
+  "15:0:0": {
+    "jp": "location:ここで|object:写真を|action:撮っても|predicate:いいですか。|-:—|complement:はい、|predicate:いいですよ。",
+    "id": "question:Bolehkah|topic: saya|action: mengambil foto|location: di sini?|-: —|complement: Ya,|predicate: boleh."
+  },
+  "15:0:1": {
+    "jp": "object:この本を|action:借りても|predicate:いいですか。|-:—|complement:ええ、|predicate:どうぞ。",
+    "id": "question:Bolehkah|topic: saya|action: meminjam buku ini?|-: —|complement: Ya,|predicate: silakan."
+  },
+  "15:0:2": {
+    "jp": "location:ここで|action:食べても|predicate:いいですか。|-:—|complement:すみません、|modifier:ちょっと……。",
+    "id": "question:Bolehkah|topic: saya|action: makan|location: di sini?|-: —|predicate: Maaf,|modifier: sepertinya tidak bisa."
+  },
+  "15:0:3": {
+    "jp": "location:ここで|object:水を|action:飲んでも|predicate:いいですか。|-:—|complement:はい、|predicate:いいですよ。",
+    "id": "question:Bolehkah|topic: saya|action: minum air|location: di sini?|-: —|complement: Ya,|predicate: boleh."
+  },
+  "15:0:4": {
+    "jp": "location:ここに|action:座っても|predicate:いいですか。|-:—|complement:はい、|predicate:いいですよ。",
+    "id": "question:Bolehkah|topic: saya|action: duduk|location: di sini?|-: —|complement: Ya,|predicate: boleh."
+  },
+  "15:0:5": {
+    "jp": "object:このペンを|action:使っても|predicate:いいですか。|-:—|complement:ええ、|predicate:どうぞ。",
+    "id": "question:Bolehkah|topic: saya|action: memakai pena ini?|-: —|complement: Ya,|predicate: silakan."
+  },
+  "15:0:6": {
+    "jp": "time:明日、|action:休んでも|predicate:いいですか。|-:—|complement:はい、|predicate:大丈夫です。",
+    "id": "question:Bolehkah|topic: saya|action: libur|time: besok?|-: —|complement: Ya,|predicate: tidak apa-apa."
+  },
+  "15:0:7": {
+    "jp": "location:ここで|action:電話しても|predicate:いいですか。|-:—|complement:すみません、|modifier:ちょっと……。",
+    "id": "question:Bolehkah|topic: saya|action: menelepon|location: di sini?|-: —|predicate: Maaf,|modifier: sepertinya tidak bisa."
+  },
+  "15:4:0": {
+    "jp": "object:山田さんを|action:知っています|question:か。|-:—|complement:はい、|action:知っています。",
+    "id": "question:Apakah|subject: kamu|action: mengenal|object: Yamada?|-: —|complement: Ya,|topic: saya|action: mengenalnya."
+  },
+  "15:4:1": {
+    "jp": "object:あの店を|action:知っています|question:か。|-:—|complement:いいえ、|action:知りません。",
+    "id": "question:Apakah|subject: kamu|action: tahu|object: toko itu?|-: —|complement: Tidak,|topic: saya|action: tidak tahu."
+  },
   "16:0:0": {
     "jp": "object:朝ご飯を|action:食べて、|object:歯を|action:磨いて、|destination:学校へ|action:行きます。",
     "id": "complement:Saya|action: sarapan, menyikat gigi, lalu pergi|destination: ke sekolah."
@@ -214,6 +270,26 @@
   "16:0:6": {
     "jp": "location:家へ|action:帰って、|object:手を|action:洗って、|object:晩ご飯を|action:食べました。",
     "id": "complement:Saya|action: pulang|location: ke rumah,|action: mencuci tangan, lalu makan|object: malam."
+  },
+  "16:2:0": {
+    "jp": "topic:この町は|predicate:静かで、|predicate:きれいです。",
+    "id": "topic:Kota ini|predicate: tenang|relation: dan|predicate: indah."
+  },
+  "16:2:1": {
+    "jp": "topic:あの店は|predicate:安くて、|predicate:おいしいです。",
+    "id": "topic:Toko itu|predicate: murah|relation: dan|predicate: makanannya enak."
+  },
+  "16:2:2": {
+    "jp": "topic:山田さんは|predicate:親切で、|predicate:元気です。",
+    "id": "topic:Yamada|predicate: baik hati|relation: dan|predicate: bersemangat."
+  },
+  "16:2:4": {
+    "jp": "topic:この公園は|predicate:広くて、|predicate:きれいです。",
+    "id": "topic:Taman ini|predicate: luas|relation: dan|predicate: indah."
+  },
+  "16:2:5": {
+    "jp": "topic:あの人は|predicate:親切で、|predicate:明るいです。",
+    "id": "topic:Orang itu|predicate: baik hati|relation: dan|predicate: ceria."
   },
   "16:4:0": {
     "jp": "reason:ニュースを聞いて、|predicate:びっくりしました。",
