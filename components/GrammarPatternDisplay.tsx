@@ -410,7 +410,7 @@ function splitDialogueSegments(
 
   const rows: ParsedDialogueTurn[] = [];
   let current: ParsedDialogueTurn | null = null;
-  const marker = /(?:^|<br\s*\/?>\s*)([AB])\s*[:：]\s*/gu;
+  const marker = /(?:^|<br\s*\/?>\s*|(?<=[.!?。！？])\s+)([AB])\s*[:：]\s*/gu;
 
   for (const segment of segments) {
     const raw = segment.text;
