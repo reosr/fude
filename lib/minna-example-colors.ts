@@ -3354,6 +3354,324 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[t:仕事は][r:まだ][a:終わっていません]。",
       "[t:Pekerjaan] [r:masih belum] [a:selesai]."
     ]
+  ],
+  "1:3": [
+    [
+      "[t:ミラーさんは][r:IMCの][p:社員です]。",
+      "[t:Miller] adalah [p:karyawan] [r:IMC]."
+    ],
+    [
+      "[t:ワットさんは][r:大学の][p:先生です]。",
+      "[t:Wat] adalah [p:dosen] [r:di universitas]."
+    ],
+    [
+      "[t:私は][r:東京大学の][p:学生です]。",
+      "[t:Saya] [p:mahasiswa] [r:Universitas Tokyo]."
+    ],
+    [
+      "[t:木村さんは][r:銀行の][p:社員です]。",
+      "[t:Kimura] adalah [p:karyawan] [r:bank]."
+    ]
+  ],
+  "2:0": [
+    [
+      "[t:それは][r:田中さんの][p:傘です]。",
+      "[t:Itu] [p:payung] [r:milik Tanaka]."
+    ]
+  ],
+  "2:2": [
+    [
+      "[t:これは][r:日本語の][p:本です]。",
+      "[t:Ini] [p:buku] [r:bahasa Jepang]."
+    ],
+    [
+      "[t:あれは][r:自動車の][p:雑誌です]。",
+      "[t:Itu] [p:majalah] [r:tentang mobil]."
+    ],
+    [
+      "[t:これは][r:料理の][p:本です]。",
+      "[t:Ini] [p:buku] [r:tentang masakan]."
+    ],
+    [
+      "[t:あれは][r:英語の][p:辞書です]。",
+      "[t:Itu] [p:kamus] [r:bahasa Inggris]."
+    ]
+  ],
+  "2:3": [
+    [
+      "[t:これは][r:私の][p:辞書です]。",
+      "[t:Ini] [p:kamus] [r:saya]."
+    ],
+    [
+      "[t:それは][q:誰の][p:傘ですか]。",
+      "[t:Itu] [p:payung] [q:milik siapa]?"
+    ],
+    [
+      "[t:これは][r:母の][p:時計です]。",
+      "[t:Ini] [p:jam] [r:milik ibu saya]."
+    ],
+    [
+      "[t:あれは][r:山田さんの][p:自転車です]。",
+      "[t:Itu] [p:sepeda] [r:milik Yamada]."
+    ]
+  ],
+  "2:4": [
+    [
+      "[x:この][t:本は][p:私のです]。",
+      "[t:Buku] [x:ini] [p:milik saya]."
+    ],
+    [
+      "[x:その][t:時計は][p:田中さんのです]。",
+      "[t:Jam] [x:itu] [p:milik Tanaka]."
+    ],
+    [
+      "[x:その][t:傘は][p:ミラーさんのです]。",
+      "[t:Payung] [x:itu] [p:milik Miller]."
+    ],
+    [
+      "[x:この][t:辞書は][p:田中さんのです]。",
+      "[t:Kamus] [x:ini] [p:milik Tanaka]."
+    ]
+  ],
+  "2:5": [
+    [
+      "[x:この][t:本は][p:私のです]。",
+      "[t:Buku] [x:ini] [p:milik saya]."
+    ],
+    [
+      "[x:その][t:鞄は][q:誰のですか]。",
+      "[t:Tas] [x:itu] [q:milik siapa]?"
+    ],
+    [
+      "[x:あの][t:時計は][p:田中さんのです]。",
+      "[t:Jam] [x:yang di sana itu] [p:milik Tanaka]."
+    ],
+    [
+      "[x:あの][t:本は][p:先生のです]。",
+      "[t:Buku] [x:yang di sana itu] [p:milik guru]."
+    ]
+  ],
+  "3:0": [
+    [
+      "[t:ここは][r:日本語の][p:教室です]。",
+      "[t:Di sini] [p:ruang kelas] [r:bahasa Jepang]."
+    ]
+  ],
+  "3:4": [
+    [
+      "[t:これは][q:どこの][p:時計ですか]。",
+      "[p:Jam] [t:ini] [q:berasal dari negara mana]?"
+    ],
+    [
+      "[x:この][t:車は][q:どこの][p:車ですか]。",
+      "[p:Mobil] [x:ini] [q:buatan negara mana]?"
+    ],
+    [
+      "[x:あの][t:カメラは][q:どこの][p:カメラですか]。",
+      "[p:Kamera] [x:itu] [q:buatan negara mana]?"
+    ]
+  ],
+  "3:5": [
+    [
+      "[t:これは][r:日本の][p:車です]。",
+      "[t:Ini] [p:mobil] [r:Jepang]."
+    ],
+    [
+      "[t:あれは][r:韓国の][p:カメラです]。",
+      "[t:Itu] [p:kamera] [r:Korea]."
+    ],
+    [
+      "[t:これは][r:イタリアの][p:靴です]。",
+      "[t:Ini] [p:sepatu] [r:dari Italia]."
+    ],
+    [
+      "[t:これは][r:中国の][p:時計です]。",
+      "[t:Ini] [p:jam] [r:buatan Tiongkok]."
+    ]
+  ],
+  "3:6": [
+    [
+      "[x:この][t:辞書は][q:いくらですか]。",
+      "[q:Berapa harga] [t:kamus] [x:ini]?"
+    ],
+    [
+      "[x:その][t:時計は][n:二万円です]。",
+      "[t:Jam] [x:itu] harganya [n:20.000 yen]."
+    ],
+    [
+      "[x:この][t:傘は][n:五千円です]。",
+      "[t:Payung] [x:ini] harganya [n:5.000 yen]."
+    ]
+  ],
+  "5:0": [
+    [
+      "[w:毎週土曜日に][r:友達の][d:家へ][a:行きます]。",
+      "[w:Setiap hari Sabtu] [t:saya] [a:pergi] [d:ke rumah] [r:teman]."
+    ]
+  ],
+  "5:3": [
+    [
+      "[x:来週の][w:月曜日に][d:東京へ][a:行きます]。",
+      "[t:Saya] [a:pergi] [d:ke Tokyo] pada [w:hari Senin] [x:depan]."
+    ]
+  ],
+  "5:4": [
+    [
+      "[r:田中さんの][t:誕生日は][q:何月何日ですか]。",
+      "[q:Kapan] [t:ulang tahun] [r:Tanaka]?"
+    ],
+    [
+      "[r:母の][t:誕生日は][w:十二月十日です]。",
+      "[t:Ulang tahun] [r:ibu saya] [w:tanggal 10 Desember]."
+    ]
+  ],
+  "6:0": [
+    [
+      "[r:休みの][w:日に][o:本を][a:読みます]。",
+      "Pada [w:hari] [r:libur] [t:saya] [a:membaca] [o:buku]."
+    ]
+  ],
+  "6:6": [
+    [
+      "[x:その][l:部屋には][s:だれも][a:いません]。",
+      "[l:Di kamar] [x:itu] [a:tidak ada] [s:seorang pun]."
+    ]
+  ],
+  "8:0": [
+    [
+      "[x:この][t:町は][p:静かです]。",
+      "[t:Kota] [x:ini] [p:tenang]."
+    ],
+    [
+      "[x:この][t:店は][p:きれいです]。",
+      "[t:Toko] [x:ini] [p:bersih]."
+    ]
+  ],
+  "8:1": [
+    [
+      "[x:この][t:本は][p:高くないです]。",
+      "[t:Buku] [x:ini] [p:tidak mahal]."
+    ],
+    [
+      "[x:この][t:町は][p:静かじゃありません]。",
+      "[t:Kota] [x:ini] [p:tidak tenang]."
+    ],
+    [
+      "[x:この][t:辞書は][p:よくないです]。",
+      "[t:Kamus] [x:ini] [p:tidak bagus]."
+    ],
+    [
+      "[x:この][t:町は][p:にぎやかじゃありません]。",
+      "[t:Kota] [x:ini] [p:tidak ramai]."
+    ]
+  ],
+  "8:3": [
+    [
+      "[x:この][t:部屋は][m:あまり][p:広くないです]。",
+      "[t:Kamar] [x:ini] [m:tidak terlalu] [p:luas]."
+    ],
+    [
+      "[x:この][t:映画は][m:あまり][p:おもしろくないです]。",
+      "[t:Film] [x:ini] [m:tidak terlalu] [p:menarik]."
+    ]
+  ],
+  "8:4": [
+    [
+      "A:[r:日本の][t:生活は][q:どうですか]。B:[m:とても][p:楽しいです]。",
+      "A: [q:Bagaimana] [t:kehidupan] [r:di Jepang]?B: [m:Sangat] [p:menyenangkan]."
+    ],
+    [
+      "A:[x:この][t:町は][q:どうですか]。B:[p:静かで]、[p:便利です]。",
+      "A: [q:Bagaimana] [t:kota] [x:ini]?B: [p:Tenang] dan [p:nyaman]."
+    ],
+    [
+      "[x:この][t:学校は][q:どうですか]。[p:静かで]、[p:きれいです]。",
+      "[q:Bagaimana] [t:sekolah] [x:ini]? [p:Tenang] dan [p:bersih]."
+    ]
+  ],
+  "8:5": [
+    [
+      "[x:この][t:町は][q:どんな][p:町ですか]。[x:にぎやかな][p:町です]。",
+      "[t:Kota] [x:ini] [q:seperti apa]? [p:Kota] [x:yang ramai]."
+    ]
+  ],
+  "8:6": [
+    [
+      "[r:日本の][t:食べ物は][p:おいしいです]が、[p:高いです]。",
+      "[t:Makanan] [r:Jepang] [p:enak], tetapi [p:mahal]."
+    ],
+    [
+      "[x:この][t:部屋は][p:小さいです]が、[p:きれいです]。",
+      "[t:Kamar] [x:ini] [p:kecil], tetapi [p:bersih]."
+    ],
+    [
+      "[x:この][t:レストランは][p:安いです]が、[p:おいしいです]。",
+      "[t:Restoran] [x:ini] [p:murah], tetapi [p:makanannya enak]."
+    ]
+  ],
+  "8:7": [
+    [
+      "[x:この][t:料理は][p:安いです]。そして、[p:おいしいです]。",
+      "[t:Masakan] [x:ini] [p:murah]. Selain itu, [p:rasanya enak]."
+    ]
+  ],
+  "8:8": [
+    [
+      "A:[r:ミラーさんの][t:傘は][q:どれですか]。B:[x:あの][x:青い][p:傘です]。",
+      "A: [t:Payung] [r:Miller] [q:yang mana]?B: [p:Payung] [x:biru] [x:yang di sana]."
+    ],
+    [
+      "A:[r:あなたの][t:辞書は][q:どれですか]。B:[p:これです]。",
+      "A: [t:Kamus] [r:Anda] [q:yang mana]?B: [p:Yang ini]."
+    ],
+    [
+      "[r:田中さんの][t:車は][q:どれですか]。[x:あの][x:白い][p:車です]。",
+      "[t:Mobil] [r:Tanaka] [q:yang mana]? [p:Mobil] [x:putih] [x:yang di sana]."
+    ]
+  ],
+  "9:2": [
+    [
+      "[x:この][s:漢字が][m:よく][a:分かりません]。",
+      "[t:Saya] [a:tidak] [m:begitu] [a:mengerti] [s:kanji] [x:ini]."
+    ]
+  ],
+  "10:0": [
+    [
+      "[r:机の][l:上に][s:本が][a:あります]。",
+      "[l:Di atas] [r:meja] [a:ada] [s:buku]."
+    ]
+  ],
+  "10:2": [
+    [
+      "[r:駅の][l:前に][s:銀行が][a:あります]。",
+      "[l:Di depan] [r:stasiun] [a:ada] [s:bank]."
+    ],
+    [
+      "[r:机の][l:下に][s:猫が][a:います]。",
+      "[l:Di bawah] [r:meja] [a:ada] [s:kucing]."
+    ],
+    [
+      "[t:郵便局は][r:銀行と][r:病院の][l:間に][a:あります]。",
+      "[t:Kantor pos] [a:ada] [l:di antara] [r:bank] [r:dan rumah sakit]."
+    ],
+    [
+      "[r:銀行の][l:隣に][s:郵便局が][a:あります]。",
+      "[l:Di sebelah] [r:bank] [a:ada] [s:kantor pos]."
+    ]
+  ],
+  "10:3": [
+    [
+      "[t:本は][r:机の][l:上に][a:あります]。",
+      "[t:Buku] [a:berada] [l:di atas] [r:meja]."
+    ],
+    [
+      "[t:銀行は][r:駅の][l:前に][a:あります]。",
+      "[t:Bank] [a:berada] [l:di depan] [r:stasiun]."
+    ],
+    [
+      "[t:かぎは][r:机の][l:上に][a:あります]。",
+      "[t:Kunci] [a:berada] [l:di atas] [r:meja]."
+    ]
   ]
 };
 

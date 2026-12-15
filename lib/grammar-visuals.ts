@@ -5675,7 +5675,18 @@ function inferMinnaExampleRole(bab: number, pattern: string): GrammarRole {
 export function getMinnaGrammarVisual(
   ...args: Parameters<typeof buildMinnaGrammarVisual>
 ): GrammarPatternVisual | undefined {
-  const visual = buildMinnaGrammarVisual(...args);
+  let visual = buildMinnaGrammarVisual(...args);
+  const [bab, patternIndex, sources = []] = args;
+  // Pemecahan per kata juga menimpa contoh manual Bab 1–10.
+  if (visual?.examples) {
+    visual = {
+      ...visual,
+      examples: visual.examples.map((current, index) => {
+        const source = sources[index];
+        return (source && getMinnaExampleColors(`${bab}:${patternIndex}`, (source.kanji ?? "").trim(), (source.id ?? source.translation ?? "").trim())) || current;
+      }),
+    };
+  }
   const formulaGuide = getFormulaGuide(`${args[0]}:${args[1]}`);
   return formulaGuide ? { ...visual, formulaGuide } : visual;
 }
