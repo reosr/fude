@@ -65,7 +65,14 @@ function sorted(values) {
   return [...values].sort((a, b) => a.localeCompare(b, "en"));
 }
 
-const babData = JSON.parse(readText("data/all-bab.json"));
+const babChunkPaths = [
+  "data/bab-chunk-1-to-10.json",
+  "data/bab-chunk-11-to-20.json",
+  "data/bab-chunk-21-to-30.json",
+  "data/bab-chunk-31-to-40.json",
+  "data/bab-chunk-41-to-50.json",
+];
+const babData = babChunkPaths.flatMap((relativePath) => JSON.parse(readText(relativePath)));
 const visualSource = readText("lib/grammar-visuals.ts");
 const formulaGuideSource = readText("lib/formula-guides.ts");
 const colorSource = readText("lib/minna-example-colors.ts");
