@@ -1144,8 +1144,8 @@
     "id": "reason:Mungkin akan hujan, jadi|predicate: sebaiknya jangan|action: pergi keluar."
   },
   "32:0:4": {
-    "jp": "modifier:そんなに|action:急がない|predicate:ほうがいい|relation:と思います。",
-    "id": "relation:Menurut saya,|predicate: sebaiknya jangan|action: terburu-buru|modifier: seperti itu."
+    "jp": "modifier:そんなに|action:急がない|predicate:ほうがいいと思います。",
+    "id": "predicate:Menurut saya, sebaiknya jangan|action: terburu-buru|modifier: seperti itu."
   },
   "32:0:5": {
     "jp": "topic:薬は|time:説明書を読んでから|action:飲んだ|predicate:ほうがいいです。",
@@ -1372,11 +1372,11 @@
     "id": "topic:Kanji ini|question: dibaca apa?|-: —|action: Dibaca|object: “minato”."
   },
   "33:3:0": {
-    "jp": "topic:この標識は|object:「駐車禁止」|-:という|predicate:意味です。",
+    "jp": "topic:この標識は|object:「駐車禁止」という|predicate:意味です。",
     "id": "topic:Rambu ini|predicate: berarti|object: “dilarang parkir”."
   },
   "33:3:1": {
-    "jp": "topic:「立入禁止」は|object:「入るな」|-:という|predicate:意味です。",
+    "jp": "topic:「立入禁止」は|object:「入るな」という|predicate:意味です。",
     "id": "topic:“Tachiiri kinshi”|predicate: berarti|object: “jangan masuk”."
   },
   "33:3:2": {
@@ -1384,19 +1384,19 @@
     "id": "question:Apa|predicate: arti|topic: kata ini?"
   },
   "33:3:3": {
-    "jp": "topic:「禁煙」は|object:たばこを吸ってはいけない|-:という|predicate:意味です。",
+    "jp": "topic:「禁煙」は|object:たばこを吸ってはいけないという|predicate:意味です。",
     "id": "topic:“Kin’en”|predicate: berarti|object: tidak boleh merokok."
   },
   "33:3:4": {
-    "jp": "topic:「非常口」は|object:緊急のときに使う出口|-:という|predicate:意味です。",
+    "jp": "topic:「非常口」は|object:緊急のときに使う出口という|predicate:意味です。",
     "id": "topic:“Hijōguchi”|predicate: berarti|object: pintu keluar yang digunakan saat keadaan darurat."
   },
   "33:3:5": {
-    "jp": "topic:「休業」は|object:店が休みだ|-:という|predicate:意味です。",
+    "jp": "topic:「休業」は|object:店が休みだという|predicate:意味です。",
     "id": "topic:“Kyūgyō”|predicate: berarti|object: toko sedang tutup/libur."
   },
   "33:3:6": {
-    "jp": "topic:「禁煙」は|object:たばこを吸ってはいけない|-:という|predicate:意味です。",
+    "jp": "topic:「禁煙」は|object:たばこを吸ってはいけないという|predicate:意味です。",
     "id": "topic:“Kin'en”|predicate: berarti|object: tidak boleh merokok."
   },
   "33:4:0": {
@@ -1960,103 +1960,103 @@
     "id": "topic:Gedung|modifier:ini|action:dibangun|time:tahun lalu."
   },
   "38:0:0": {
-    "jp": "quantity:一人で|action:料理する|topic:のは|predicate:楽しいです。",
-    "id": "action:Memasak|quantity:sendirian|topic:itu|predicate:menyenangkan."
+    "jp": "quantity:一人で|action:料理するのは|predicate:楽しいです。",
+    "id": "action:Memasak|quantity:sendirianitu|predicate:menyenangkan."
   },
   "38:0:1": {
-    "jp": "object:日本語を|action:話す|-:のは|modifier:まだ|predicate:難しいです。",
+    "jp": "object:日本語を|action:話すのは|modifier:まだ|predicate:難しいです。",
     "id": "action:Berbicara|object:bahasa Jepang|modifier:masih|predicate:sulit."
   },
   "38:0:2": {
-    "jp": "-:朝早く|action:起きる|topic:のは|predicate:大変です。",
-    "id": "action:Bangun|complement:pagi-pagi|topic:itu|predicate:berat."
+    "jp": "-:朝早く|action:起きるのは|predicate:大変です。",
+    "id": "action:Bangun|complement:pagi-pagiitu|predicate:berat."
   },
   "38:0:3": {
-    "jp": "method:自転車で|destination:学校へ|action:行く|topic:のは|predicate:簡単です。",
-    "id": "action:Pergi|destination:ke sekolah|method:dengan sepeda|topic:itu|predicate:mudah."
+    "jp": "method:自転車で|destination:学校へ|action:行くのは|predicate:簡単です。",
+    "id": "action:Pergi|destination:ke sekolah|method:dengan sepedaitu|predicate:mudah."
   },
   "38:0:4": {
-    "jp": "modifier:夜|quantity:一人で|action:歩く|topic:のは|predicate:危険です。",
-    "id": "action:Berjalan|quantity:sendirian|modifier:pada malam hari|topic:itu|predicate:berbahaya."
+    "jp": "modifier:夜|quantity:一人で|action:歩くのは|predicate:危険です。",
+    "id": "action:Berjalan|quantity:sendirian|modifier:pada malam hariitu|predicate:berbahaya."
   },
   "38:0:5": {
-    "jp": "object:外国語を|action:勉強する|topic:のは|predicate:面白いです。",
-    "id": "action:Belajar|object:bahasa asing|topic:itu|predicate:menarik."
+    "jp": "object:外国語を|action:勉強するのは|predicate:面白いです。",
+    "id": "action:Belajar|object:bahasa asingitu|predicate:menarik."
   },
   "38:0:6": {
-    "jp": "modifier:新しい|object:言葉を|action:覚える|topic:のは|predicate:楽しいです。",
-    "id": "action:Mempelajari|object:kata|modifier:baru|topic:itu|predicate:menyenangkan."
+    "jp": "modifier:新しい|object:言葉を|action:覚えるのは|predicate:楽しいです。",
+    "id": "action:Mempelajari|object:kata|modifier:baruitu|predicate:menyenangkan."
   },
   "38:1:0": {
-    "jp": "topic:私は|object:本を|action:読む|-:のが|predicate:好きです。",
+    "jp": "topic:私は|object:本を|action:読むのが|predicate:好きです。",
     "id": "topic:Saya|predicate:suka|action:membaca|object:buku."
   },
   "38:1:1": {
-    "jp": "method:カラオケで|action:歌う|-:のが|predicate:嫌いです。",
+    "jp": "method:カラオケで|action:歌うのが|predicate:嫌いです。",
     "id": "complement:Saya|predicate: tidak suka|action:bernyanyi|method:di karaoke."
   },
   "38:1:2": {
-    "jp": "topic:妹は|-:絵を|action:描く|-:のが|predicate:上手です。",
+    "jp": "topic:妹は|-:絵を|action:描くのが|predicate:上手です。",
     "id": "topic:Adik perempuan saya|predicate:pandai|action:menggambar."
   },
   "38:1:3": {
-    "jp": "topic:私は|-:料理を|action:作る|-:のが|predicate:下手です。",
+    "jp": "topic:私は|-:料理を|action:作るのが|predicate:下手です。",
     "id": "topic:Saya|predicate:kurang pandai|action:memasak."
   },
   "38:1:4": {
-    "jp": "topic:子供は|method:外で|action:遊ぶ|-:のが|predicate:好きです。",
+    "jp": "topic:子供は|method:外で|action:遊ぶのが|predicate:好きです。",
     "id": "topic:Anak-anak|predicate:suka|action:bermain|method:di luar."
   },
   "38:1:5": {
-    "jp": "topic:母は|destination:人に|action:教える|-:のが|predicate:上手です。",
+    "jp": "topic:母は|destination:人に|action:教えるのが|predicate:上手です。",
     "id": "topic:Ibu|predicate:pandai|action:mengajar|destination:orang."
   },
   "38:1:6": {
-    "jp": "topic:私は|object:音楽を|action:聞く|-:のが|predicate:好きです。",
+    "jp": "topic:私は|object:音楽を|action:聞くのが|predicate:好きです。",
     "id": "topic:Saya|predicate:suka|action:mendengarkan|object:musik."
   },
   "38:2:0": {
-    "jp": "object:電気を|action:消す|-:のを|-:忘れました。",
+    "jp": "object:電気を|action:消すのを|-:忘れました。",
     "id": "complement:Saya|action: lupa mematikan|object:lampu."
   },
   "38:2:1": {
-    "jp": "object:財布を|-:持って|action:来る|-:のを|-:忘れました。",
+    "jp": "object:財布を|-:持って|action:来るのを|-:忘れました。",
     "id": "complement:Saya|action: lupa membawa|object:dompet."
   },
   "38:2:2": {
-    "jp": "destination:先生に|action:電話する|-:のを|-:忘れました。",
+    "jp": "destination:先生に|action:電話するのを|-:忘れました。",
     "id": "complement:Saya|action: lupa menelepon|destination:guru."
   },
   "38:2:3": {
-    "jp": "object:宿題を|action:出す|-:のを|-:忘れました。",
+    "jp": "object:宿題を|action:出すのを|-:忘れました。",
     "id": "complement:Saya|action: lupa mengumpulkan|object:PR."
   },
   "38:2:4": {
-    "jp": "object:鍵を|action:閉める|-:のを|-:忘れないでください。",
+    "jp": "object:鍵を|action:閉めるのを|-:忘れないでください。",
     "id": "action:Tolong jangan lupa mengunci|object:pintunya."
   },
   "38:2:5": {
-    "jp": "object:薬を|action:飲む|-:のを|action:忘れて、|destination:学校へ|-:行きました。",
+    "jp": "object:薬を|action:飲むのを|action:忘れて、|destination:学校へ|-:行きました。",
     "id": "complement:Saya|action: lupa minum|object:obat|action:lalu pergi|destination:ke sekolah."
   },
   "38:2:6": {
-    "jp": "object:窓を|action:閉める|-:のを|-:忘れました。",
+    "jp": "object:窓を|action:閉めるのを|-:忘れました。",
     "id": "complement:Saya|action: lupa menutup|object:jendela."
   },
   "38:3:0": {
-    "jp": "time:明日|subject:田中さんが|action:来る|-:のを|action:知っていますか。",
+    "jp": "time:明日|subject:田中さんが|action:来るのを|action:知っていますか。",
     "id": "action:Apakah kamu tahu bahwa|subject:Tanaka|action:akan datang|time:besok?"
   },
   "38:3:1": {
-    "jp": "subject:彼が|action:結婚した|-:のを|action:知っていますか。",
+    "jp": "subject:彼が|action:結婚したのを|action:知っていますか。",
     "id": "action:Apakah kamu tahu bahwa|subject:dia|action:sudah menikah?"
   },
   "38:3:2": {
-    "jp": "subject:田中さんが|object:会社を|action:辞めた|-:のを|action:知りませんでした。",
+    "jp": "subject:田中さんが|object:会社を|action:辞めたのを|action:知りませんでした。",
     "id": "complement:Saya|action: tidak tahu bahwa|subject:Tanaka|action:sudah berhenti|object:dari perusahaan."
   },
   "38:3:3": {
-    "jp": "time:来週|subject:試験が|action:ある|-:のを|action:知っています。",
+    "jp": "time:来週|subject:試験が|action:あるのを|action:知っています。",
     "id": "complement:Saya|action: tahu bahwa|time:minggu depan|action:ada|subject:ujian."
   },
   "38:3:4": {
@@ -2068,35 +2068,35 @@
     "id": "complement:Saya|action: tahu bahwa|subject:toko|modifier:itu|predicate:terkenal."
   },
   "38:3:6": {
-    "jp": "subject:田中さんが|action:結婚した|-:のを|action:知っていますか。",
+    "jp": "subject:田中さんが|action:結婚したのを|action:知っていますか。",
     "id": "action:Apakah kamu tahu bahwa|subject:Tanaka|action:sudah menikah?"
   },
   "38:4:0": {
-    "jp": "subject:私が|destination:日本へ|action:来た|-:のは|time:去年の|predicate:三月です。",
+    "jp": "subject:私が|destination:日本へ|action:来たのは|time:去年の|predicate:三月です。",
     "id": "subject:Saya|action:datang|destination:ke Jepang|predicate:pada bulan Maret|time:tahun lalu."
   },
   "38:4:1": {
-    "jp": "subject:父が|action:生まれた|topic:のは|modifier:北海道の|-:小さな|predicate:村です。",
-    "id": "topic:Tempat|subject:ayah saya|action:lahir|predicate:adalah sebuah desa|modifier:kecil di Hokkaido."
+    "jp": "subject:父が|action:生まれたのは|modifier:北海道の|-:小さな|predicate:村です。",
+    "id": "subject:Tempatayah saya|action:lahir|predicate:adalah sebuah desa|modifier:kecil di Hokkaido."
   },
   "38:4:2": {
-    "jp": "subject:わたしが|modifier:初めて|object:日本語を|action:勉強した|-:のは|-:高校の|polite:ときです。",
+    "jp": "subject:わたしが|modifier:初めて|object:日本語を|action:勉強したのは|-:高校の|polite:ときです。",
     "id": "subject:Saya|modifier:pertama kali|action:belajar|object:bahasa Jepang|complement:ketika SMA."
   },
   "38:4:3": {
-    "jp": "subject:会議が|action:始まる|-:のは|predicate:午後二時です。",
+    "jp": "subject:会議が|action:始まるのは|predicate:午後二時です。",
     "id": "subject:Rapat|action:dimulai|predicate:pukul dua siang."
   },
   "38:4:4": {
-    "jp": "subject:私が|action:買った|topic:のは|modifier:この|modifier:赤い|predicate:鞄です。",
-    "id": "topic:Yang|subject:saya|action:beli|predicate:adalah tas|modifier:merah|modifier:ini."
+    "jp": "subject:私が|action:買ったのは|modifier:この|modifier:赤い|predicate:鞄です。",
+    "id": "subject:Yangsaya|action:beli|predicate:adalah tas|modifier:merah|modifier:ini."
   },
   "38:4:5": {
-    "jp": "subject:彼が|action:働いている|topic:のは|modifier:東京の|predicate:病院です。",
-    "id": "topic:Tempat|subject:dia|action:bekerja|predicate:adalah rumah sakit|modifier:di Tokyo."
+    "jp": "subject:彼が|action:働いているのは|modifier:東京の|predicate:病院です。",
+    "id": "subject:Tempatdia|action:bekerja|predicate:adalah rumah sakit|modifier:di Tokyo."
   },
   "38:4:6": {
-    "jp": "subject:私が|object:日本語を|action:勉強し始めた|-:のは|predicate:去年です。",
+    "jp": "subject:私が|object:日本語を|action:勉強し始めたのは|predicate:去年です。",
     "id": "subject:Saya|action:mulai belajar|object:bahasa Jepang|predicate:tahun lalu."
   },
   "39:0:0": {
@@ -2676,8 +2676,8 @@
     "id": "subject:Langitnya|predicate: gelap, ya.|predicate: Sepertinya|subject: salju|-: akan|time: segera|action: turun."
   },
   "43:0:6": {
-    "jp": "subject:風が|predicate:強い|reason:ので、|subject:看板が|action:落ち|predicate:そうです。",
-    "id": "reason:Karena|subject: anginnya|predicate: kencang,|subject: papan itu|predicate: sepertinya akan|action: jatuh."
+    "jp": "subject:風が|predicate:強いので、|subject:看板が|action:落ち|predicate:そうです。",
+    "id": "subject:Karena anginnya|predicate: kencang,|subject: papan itu|predicate: sepertinya akan|action: jatuh."
   },
   "43:1:0": {
     "jp": "topic:このケーキは|modifier:とても|modifier:おいし|predicate:そうです。",
