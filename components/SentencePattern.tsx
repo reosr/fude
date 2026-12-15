@@ -64,8 +64,14 @@ export function parseTagged(input: string): Seg[] {
   return out;
 }
 
-const rolesOf = (segs: Seg[]) =>
-  segs.filter((s) => s.role !== "p").map((s) => s.role);
+/** Peran unik (selain partikel) sesuai urutan pertama kali muncul. */
+const rolesOf = (segs: Seg[]): Role[] => {
+  const seen: Role[] = [];
+  segs.forEach((s) => {
+    if (s.role !== "p" && !seen.includes(s.role)) seen.push(s.role);
+  });
+  return seen;
+};
 
 function Line({
   segs,
@@ -82,8 +88,8 @@ function Line({
     <p
       className={
         jp
-          ? "font-mincho text-lg leading-[2.6] sm:text-xl"
-          : "text-sm leading-[2.2] sm:text-base"
+          ? "font-mincho text-center text-lg leading-[2.6] sm:text-xl"
+          : "text-center text-sm leading-[2.2] sm:text-base"
       }
       lang={jp ? "ja" : "id"}
     >
@@ -125,7 +131,7 @@ function Line({
 
 function Label({ children }: { children: React.ReactNode }) {
   return (
-    <span className="text-[10px] font-black uppercase tracking-[0.18em] opacity-55">
+    <span className="block text-center text-[10px] font-black uppercase tracking-[0.18em] opacity-55">
       {children}
     </span>
   );
@@ -161,17 +167,17 @@ export default function SentencePattern({
 
   return (
     <div
-      className={`rounded-2xl border p-4 sm:p-5 ${className}`}
+      className={`rounded-2xl border p-4 text-center sm:p-5 ${className}`}
       style={{
         borderColor: "color-mix(in srgb, currentColor 14%, transparent)",
         background: "color-mix(in srgb, currentColor 4%, transparent)",
       }}
     >
-      <div className="mb-3 flex items-center justify-between gap-2">
+      <div className="mb-3 flex flex-col items-center gap-1 text-center">
         <p className="text-xs font-black tracking-[0.14em] text-[#D6AD4F]">
           SUSUNAN KALIMAT BERWARNA
         </p>
-        <span className="text-[10px] opacity-55">tap warna untuk menyorot</span>
+        <span className="text-[10px] opacity-55">ketuk warna untuk menyorot</span>
       </div>
 
       <div className="space-y-1">
@@ -191,18 +197,20 @@ export default function SentencePattern({
           const jpRoles = rolesOf(e.jp);
           const idRoles = rolesOf(e.id);
           const common = jpRoles.filter((r) => idRoles.includes(r));
-          const orderJp = common.join(">");
-          const orderId = idRoles.filter((r) => common.includes(r)).join(">");
+          const orderJp = common;
+          const orderId = idRoles.filter((r) => common.includes(r));
           const onlyId = idRoles.filter((r) => !jpRoles.includes(r));
           const tips: string[] = [];
-          if (orderJp !== orderId) {
-            const names = (s: string) =>
-              s.split(">").map((r) => ROLE_STYLES[r as Role].label).join(" → ");
-            tips.push(`Urutan beda. Jepang: ${names(orderJp)}. Indonesia: ${names(orderId)}.`);
+          if (orderJp.join(">") !== orderId.join(">")) {
+            const names = (list: Role[]) =>
+              list.map((r) => ROLE_STYLES[r].label).join(" → ");
+            tips.push(
+              `Urutan berbeda. Jepang: ${names(orderJp)}. Indonesia: ${names(orderId)}.`,
+            );
           }
           if (onlyId.length) {
             tips.push(
-              `${[...new Set(onlyId)].map((r) => ROLE_STYLES[r].label).join(", ")} biasanya dihilangkan di kalimat Jepang kalau sudah jelas dari konteks.`,
+              `${onlyId.map((r) => ROLE_STYLES[r].label).join(", ")} biasanya dihilangkan di kalimat Jepang kalau sudah jelas dari konteks.`,
             );
           }
           const fresh = tips.filter((t) => !shownTips.has(t));
@@ -218,7 +226,7 @@ export default function SentencePattern({
               <Label>Artinya</Label>
               <Line segs={e.id} hover={hover} setHover={setHover} />
               {fresh.map((t, k) => (
-                <p key={k} className="mt-1 text-[11px] leading-5 opacity-70">
+                <p key={k} className="mt-1 text-center text-[11px] leading-5 opacity-70">
                   💡 {t}
                 </p>
               ))}
@@ -227,9 +235,9 @@ export default function SentencePattern({
         })}
       </div>
 
-      {note && <p className="mt-3 text-xs leading-5 opacity-70">{note}</p>}
+      {note && <p className="mt-3 text-center text-xs leading-5 opacity-70">{note}</p>}
 
-      <div className="mt-4 flex flex-wrap gap-2">
+      <div className="mt-4 flex flex-wrap justify-center gap-2">
         {used.map((r) => (
           <button
             key={r}
