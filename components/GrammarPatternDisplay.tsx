@@ -303,6 +303,14 @@ function getCompleteVisualExplanations(visual?: GrammarPatternVisual) {
       usedRoles.add("complement");
     }
   });
+  (visual.sentenceBuild?.steps ?? []).forEach((step) => {
+    mergeSegments(step.japanese ?? []).forEach((segment) => {
+      if (segment.role) usedRoles.add(segment.role);
+    });
+    mergeSegments(step.translation ?? []).forEach((segment) => {
+      if (segment.role) usedRoles.add(segment.role);
+    });
+  });
 
   const explanations = [...(visual.explanations ?? [])];
   const explainedRoles = new Set(explanations.map((item) => item.role));
@@ -2492,6 +2500,16 @@ export default function GrammarPatternDisplay({
         seen.push("complement");
       }
     });
+    visual?.sentenceBuild?.steps?.forEach((step) => {
+      add(step.japanese);
+      add(step.translation);
+      if (
+        analyzeExample(step).id.some((item) => item.role === "complement") &&
+        !seen.includes("complement")
+      ) {
+        seen.push("complement");
+      }
+    });
     return seen;
   }, [visual]);
 
@@ -2502,6 +2520,11 @@ export default function GrammarPatternDisplay({
         (example) =>
           Boolean(example.japanese?.length && example.translation?.length) &&
           analyzeExample(example).hasUnmatched,
+      ) ||
+      (visual?.sentenceBuild?.steps ?? []).some(
+        (step) =>
+          Boolean(step.japanese?.length && step.translation?.length) &&
+          analyzeExample(step).hasUnmatched,
       ),
     [visual],
   );
