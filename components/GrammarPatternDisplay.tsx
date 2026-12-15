@@ -804,6 +804,43 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
       continue;
     }
 
+    // Segmen tanpa peran: ekor Jepang (です。, か。, ください。 dst.) menempel pada
+    // blok sebelumnya sebagai satu bentuk kata; kata Indonesia tanpa padanan Jepang
+    // adalah kata pelengkap dan memakai warna pelengkap (lavender), bukan abu-abu.
+    // Tanda baca/keterangan akhir menempel pada blok sebelumnya.
+    if (!segment.role && !segment.pairId) {
+      const trimmedPlain = plainText(segment.text).trim();
+      if (trimmedPlain) {
+        const isJapaneseSegment = /[\u3040-\u30ff\u3400-\u9fff]/u.test(segment.text);
+        if (isJapaneseSegment) {
+          if (last?.role) {
+            last.text += segment.text;
+            if (segment.note && !last.note) last.note = segment.note;
+            continue;
+          }
+          segment = {
+            ...segment,
+            role: /^(です|でした)/u.test(trimmedPlain)
+              ? "polite"
+              : trimmedPlain === "か" || trimmedPlain === "か。"
+                ? "qmark"
+                : "relation",
+          };
+        } else if (
+          /^[^A-Za-z\u00C0-\u024F\d]+$/u.test(trimmedPlain) ||
+          /^[.,;:!?()[\]…—–+／/|"]/u.test(trimmedPlain)
+        ) {
+          if (last) {
+            last.text += segment.text;
+            if (segment.note && !last.note) last.note = segment.note;
+            continue;
+          }
+        } else if (!/^(A|B)\s*[:：]/u.test(trimmedPlain)) {
+          segment = { ...segment, role: "complement", split: true };
+        }
+      }
+    }
+
     const sameRole = last && segment.role && last.role === segment.role && !segment.split && !last.pairId && !segment.pairId;
     const politeTail = last?.role && POLITE_TAIL.test(segment.text.trim()) && !segment.pairId;
     if (sameRole || politeTail) {
