@@ -171,6 +171,15 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   complement: "#D8B4FE", // lavender: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
 };
 
+/** Warna kartu per langkah pada "Cara menyusun kalimat"; tiap langkah terlihat berbeda. */
+const SENTENCE_BUILD_STEP_THEMES = [
+  { card: "border-[#6EE7A8]/40 bg-[#6EE7A8]/[0.05]", label: "bg-[#6EE7A8]/15 text-[#6EE7A8]" },
+  { card: "border-[#7DD3FC]/40 bg-[#7DD3FC]/[0.05]", label: "bg-[#7DD3FC]/15 text-[#7DD3FC]" },
+  { card: "border-[#FBBF5C]/40 bg-[#FBBF5C]/[0.05]", label: "bg-[#FBBF5C]/15 text-[#FBBF5C]" },
+  { card: "border-[#B8A5FF]/40 bg-[#B8A5FF]/[0.05]", label: "bg-[#B8A5FF]/15 text-[#B8A5FF]" },
+  { card: "border-[#F9A8D4]/40 bg-[#F9A8D4]/[0.05]", label: "bg-[#F9A8D4]/15 text-[#F9A8D4]" },
+] as const;
+
 /** Palet pasangan kata: satu warna untuk satu kata/frasa Jepang beserta padanan Indonesianya. */
 const WORD_PAIR_PALETTE = [
   "#7DD3FC", "#F9A8D4", "#FCD34D", "#86EFAC",
@@ -2738,17 +2747,17 @@ export default function GrammarPatternDisplay({
                 </p>
               )}
               <ol className="space-y-3">
-                {visual.sentenceBuild.steps.map((step, stepIndex, all) => {
-                  const isLast = stepIndex === all.length - 1;
+                {visual.sentenceBuild.steps.map((step, stepIndex) => {
+                  const theme = SENTENCE_BUILD_STEP_THEMES[stepIndex % SENTENCE_BUILD_STEP_THEMES.length];
                   const analysis = analyzeExample(step);
                   const scope = "sentence-build-" + stepIndex;
                   return (
                     <li
                       key={stepIndex}
-                      className={"rounded-xl border px-3 py-3 md:px-4 " + (isLast ? "border-[#6EE7A8]/40 bg-[#6EE7A8]/[0.05]" : "border-white/[0.10] bg-[#1D2229]")}
+                      className={"rounded-xl border px-3 py-3 md:px-4 " + theme.card}
                     >
                       <div className="mb-2 flex flex-wrap items-center gap-2">
-                        <span className={"rounded-md px-2 py-1 text-xs font-bold leading-5 " + (isLast ? "bg-[#6EE7A8]/15 text-[#6EE7A8]" : "bg-white/[0.06] text-[#B8C0CC]")}>{step.label}</span>
+                        <span className={"rounded-md px-2 py-1 text-xs font-bold leading-5 " + theme.label}>{step.label}</span>
                         {step.reuse?.map((tag) => (
                           <span key={tag} className="rounded-md bg-[#B8860B]/15 px-2 py-1 text-[10px] font-bold leading-4 text-[#D6AD4F]">Pola {tag}</span>
                         ))}
