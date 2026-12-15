@@ -35,6 +35,11 @@ const FIXED_READING_SEGMENTS: Record<string, JapaneseReadingSegment[]> = {
     { text: "い" },
     { text: "間", reading: "あいだ" },
   ],
+  // Satuannya dipisah dari bilangan supaya romaji tetap mudah dibaca.
+  "五百円": [
+    { text: "五百", reading: "ごひゃく" },
+    { text: "円", reading: "えん" },
+  ],
 };
 
 /**
