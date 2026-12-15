@@ -2963,10 +2963,11 @@ export default function GrammarPatternDisplay({
               const turnAnalysis = analyzeExample(turnVisual);
               const turnScope = "short-dialogue-" + (title ?? "pattern") + "-" + index;
               return (
-                <div key={index} className="flex w-full min-w-0 flex-col items-center rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 text-center md:px-4">
-                  <span className="mb-2 shrink-0 rounded-md bg-white/[0.06] px-2 py-0.5 text-sm font-bold text-[#A9B0BC]">
-                    - {turn.speaker}:
+                <div key={index} className="flex w-full min-w-0 items-start gap-2 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 md:gap-3 md:px-4">
+                  <span className="flex w-9 shrink-0 items-center justify-center rounded-md bg-white/[0.06] px-1.5 py-1 text-sm font-bold text-[#A9B0BC]">
+                    {turn.speaker}
                   </span>
+                  <div className="flex min-w-0 flex-1 flex-col items-center">
                   <div className="w-full min-w-0">
                     {turnVisual?.japanese?.length ? (
                       <ColorSegments
@@ -3011,6 +3012,7 @@ export default function GrammarPatternDisplay({
                         className="block text-center text-sm leading-6 text-[#C7C1B5] md:text-base"
                       />
                     )}
+                  </div>
                   </div>
                 </div>
               );
