@@ -81,6 +81,96 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[t:Bank] [c:ada] [l:di sebelah sini]."
     ]
   ],
+  "5:1": [
+    [
+      "[m:バスで][d:会社へ][a:行きます]。",
+      "[c:Saya] [a:pergi] [d:ke kantor] [m:naik bus]."
+    ],
+    [
+      "[m:電車で][d:京都へ][a:行きます]。",
+      "[c:Saya] [a:pergi] [d:ke Kyoto] [m:naik kereta]."
+    ],
+    [
+      "[m:歩いて][d:学校へ][a:行きます]。",
+      "[c:Saya] [a:pergi] [d:ke sekolah] [m:dengan berjalan kaki]."
+    ],
+    [
+      "[m:タクシーで][d:駅へ][a:行きます]。",
+      "[c:Saya] [a:pergi] [d:ke stasiun] [m:naik taksi]."
+    ]
+  ],
+  "5:2": [
+    [
+      "[r:友達と][d:東京へ][a:行きます]。",
+      "[c:Saya] [a:pergi] [d:ke Tokyo] [r:bersama teman]."
+    ],
+    [
+      "[m:一人で][d:日本へ][a:来ました]。",
+      "[c:Saya] [a:datang] [d:ke Jepang] [m:sendirian]."
+    ],
+    [
+      "[r:家族と][d:大阪へ][a:行きます]。",
+      "[c:Saya] [a:pergi] [d:ke Osaka] [r:bersama keluarga]."
+    ],
+    [
+      "[r:兄と][d:日本へ][a:行きます]。",
+      "[c:Saya] [a:pergi] [d:ke Jepang] [r:bersama kakak laki-laki]."
+    ]
+  ],
+  "5:5": [
+    [
+      "A:[q:いつ] [d:日本へ] [a:行きますか]。[c:B:][w:来週] [a:行きます]。",
+      "A: [q:Kapan] [c:Anda] [a:pergi] [d:ke Jepang]? [c:B:] [c:Saya] [a:pergi] [w:minggu depan]."
+    ],
+    [
+      "A:[t:誕生日は] [q:いつですか]。[c:B:][w:五月五日][e:です]。",
+      "A: [q:Kapan] [t:ulang tahun] [c:Anda]? [c:B:] [w:Tanggal 5 Mei]."
+    ],
+    [
+      "A:[q:いつ] [d:東京へ] [a:帰りますか]。[c:B:][w:日曜日に] [a:帰ります]。",
+      "A: [q:Kapan] [c:Anda] [a:pulang] [d:ke Tokyo]? [c:B:] [c:Saya] [a:pulang] [w:pada hari Minggu]."
+    ],
+    [
+      "[q:いつ] [d:家へ] [a:帰りますか]。",
+      "[q:Kapan] [c:kamu] [a:pulang] [d:ke rumah]?"
+    ]
+  ],
+  "5:6": [
+    [
+      "A:[w:毎日] [q:何で] [d:学校へ] [a:行きますか]。[c:B:][m:バスで] [a:行きます]。",
+      "A: [w:Setiap hari] [c:Anda] [a:pergi] [d:ke sekolah] [q:dengan apa]? [c:B:] [c:Saya] [a:pergi] [m:dengan bus]."
+    ],
+    [
+      "A:[d:会社へ] [q:何で] [a:来ますか]。[c:B:][m:自転車で] [a:来ます]。",
+      "A: [c:Anda] [a:datang] [d:ke kantor] [q:dengan apa]? [c:B:] [c:Saya] [a:datang] [m:dengan sepeda]."
+    ],
+    [
+      "A:[w:今晩] [q:何で] [a:帰りますか]。[c:B:][m:歩いて] [a:帰ります]。",
+      "A: [w:Nanti malam] [c:Anda] [a:pulang] [q:dengan apa]? [c:B:] [c:Saya] [a:pulang] [m:dengan berjalan kaki]."
+    ],
+    [
+      "[q:何で] [o:日本語を] [a:書きますか]。",
+      "[q:Dengan apa] [c:kamu] [a:menulis] [o:bahasa Jepang]?"
+    ]
+  ],
+  "5:7": [
+    [
+      "A:[w:日曜日]、[q:だれと] [d:東京へ] [a:行きますか]。[c:B:][r:友達と] [a:行きます]。",
+      "A: [w:Hari Minggu], [q:dengan siapa] [c:Anda] [a:pergi] [d:ke Tokyo]? [c:B:] [c:Saya] [a:pergi] [r:bersama teman]."
+    ],
+    [
+      "A:[q:だれと] [o:昼ごはんを] [a:食べますか]。[c:B:][r:家族と] [a:食べます]。",
+      "A: [q:Dengan siapa] [c:Anda] [a:makan] [o:siang]? [c:B:] [c:Saya] [a:makan] [r:bersama keluarga]."
+    ],
+    [
+      "A:[q:だれと] [d:学校へ] [a:行きますか]。[c:B:][m:ひとりで] [a:行きます]。",
+      "A: [q:Dengan siapa] [c:Anda] [a:pergi] [d:ke sekolah]? [c:B:] [c:Saya] [a:pergi] [m:sendirian]."
+    ],
+    [
+      "[q:だれと] [o:映画を] [a:見ますか]。",
+      "[q:Dengan siapa] [c:kamu] [a:menonton] [o:film]?"
+    ]
+  ],
   "11:0": [
     [
       "[s:りんごが][n:三つ][a:あります]。",
@@ -3609,11 +3699,35 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "5:0": [
     [
+      "[w:毎日][d:学校へ][a:行きます]。",
+      "[w:Setiap hari] [c:saya] [a:pergi] [d:ke sekolah]."
+    ],
+    [
+      "[w:去年][d:日本へ][a:来ました]。",
+      "[w:Tahun lalu] [c:saya] [a:datang] [d:ke Jepang]."
+    ],
+    [
+      "[w:七時に][d:家へ][a:帰ります]。",
+      "[c:Saya] [a:pulang] [d:ke rumah] [w:pukul tujuh]."
+    ],
+    [
       "[w:毎週土曜日に][r:友達の][d:家へ][a:行きます]。",
       "[w:Setiap hari Sabtu] [c:saya] [a:pergi] [d:ke rumah] [r:teman]."
     ]
   ],
   "5:3": [
+    [
+      "[w:日曜日に][r:友達と][d:大阪へ][a:行きます]。",
+      "[w:Hari Minggu] [c:saya] [a:pergi] [d:ke Osaka] [r:bersama teman]."
+    ],
+    [
+      "[w:七月十五日に][d:日本へ][a:来ます]。",
+      "[c:Saya] [a:datang] [d:ke Jepang] [w:pada tanggal 15 Juli]."
+    ],
+    [
+      "[w:三月十日に][d:京都へ][a:行きます]。",
+      "[c:Saya] [a:pergi] [d:ke Kyoto] [w:pada tanggal 10 Maret]."
+    ],
     [
       "[x:来週の][w:月曜日に][d:東京へ][a:行きます]。",
       "[c:Saya] [a:pergi] [d:ke Tokyo] pada [w:hari Senin] [x:depan]."
@@ -3621,11 +3735,19 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "5:4": [
     [
+      "[t:誕生日は][w:五月五日][e:です]。",
+      "[t:Ulang tahun] [c:saya] [w:tanggal 5 Mei]."
+    ],
+    [
       "[r:田中さんの][t:誕生日は][q:何月何日ですか]。",
       "[q:Kapan] [t:ulang tahun] [r:Tanaka]?"
     ],
     [
-      "[r:母の][t:誕生日は][w:十二月十日です]。",
+      "[w:三月二十日][e:です]。",
+      "[w:Tanggal 20 Maret]."
+    ],
+    [
+      "[r:母の][t:誕生日は][w:十二月十日][e:です]。",
       "[t:Ulang tahun] [r:ibu saya] [w:tanggal 10 Desember]."
     ]
   ],
