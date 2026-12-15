@@ -2743,9 +2743,149 @@
     "jp": "location:図書館で|object:本を|action:借りて来ました。",
     "id": "-:Tadi saya|action: pinjam|object: buku|location: di perpustakaan."
   },
+  "44:0:0": {
+    "jp": "time:ゆうべ|object:お酒を|action:飲みすぎました。",
+    "id": "time:Tadi malam|topic: saya|action: minum alkohol|quantity: terlalu banyak."
+  },
+  "44:0:1": {
+    "jp": "topic:この鞄は|predicate:高すぎます。",
+    "id": "topic:Tas ini|predicate: terlalu mahal."
+  },
+  "44:0:2": {
+    "jp": "topic:この部屋は|predicate:静かすぎて、|predicate:少し怖いです。",
+    "id": "topic:Ruangan ini|predicate: terlalu sepi|reason: sehingga|predicate: agak menakutkan."
+  },
+  "44:0:3": {
+    "jp": "time:きのうは|action:働きすぎて、|predicate:疲れました。",
+    "id": "time:Kemarin|topic: saya|action: bekerja terlalu banyak|reason: sehingga|predicate: kelelahan."
+  },
+  "44:0:4": {
+    "jp": "topic:この説明は|predicate:簡単すぎます。",
+    "id": "topic:Penjelasan ini|predicate: terlalu sederhana."
+  },
+  "44:0:5": {
+    "jp": "topic:その冗談は|predicate:面白すぎて、|action:笑ってしまいました。",
+    "id": "topic:Lelucon itu|predicate: terlalu lucu|reason: sampai|topic: saya|action: tertawa."
+  },
   "44:0:6": {
     "jp": "topic:弟は|time:夜遅くまで|object:ゲームを|action:しすぎました。",
     "id": "topic:Adik laki-laki|action: bermain gim terlalu lama|time: sampai larut malam."
+  },
+  "44:1:0": {
+    "jp": "topic:このペンは|predicate:書きやすいです。",
+    "id": "topic:Pena ini|predicate: mudah digunakan|method: untuk menulis."
+  },
+  "44:1:1": {
+    "jp": "topic:この漢字は|predicate:複雑で、|predicate:覚えにくいです。",
+    "id": "topic:Kanji ini|predicate: rumit|relation: dan|predicate: sulit diingat."
+  },
+  "44:1:2": {
+    "jp": "topic:この本は|subject:字が|predicate:大きくて、|predicate:読みやすいです。",
+    "id": "topic:Buku ini|predicate: mudah dibaca|reason: karena|subject: hurufnya|predicate: besar."
+  },
+  "44:1:3": {
+    "jp": "topic:この道は|predicate:滑りやすいです|reason:から、|action:気をつけてください。",
+    "id": "topic:Jalan ini|predicate: mudah membuat orang terpeleset,|reason: jadi|action: berhati-hatilah."
+  },
+  "44:1:4": {
+    "jp": "topic:この説明は|predicate:分かりにくかったです。",
+    "id": "topic:Penjelasan ini|predicate: sulit dipahami."
+  },
+  "44:1:5": {
+    "jp": "topic:この薬は|predicate:飲みやすいです。",
+    "id": "topic:Obat ini|predicate: mudah diminum."
+  },
+  "44:1:6": {
+    "jp": "topic:この説明は|predicate:分かりやすくないです。",
+    "id": "topic:Penjelasan ini|predicate: tidak mudah dipahami."
+  },
+  "44:1:7": {
+    "jp": "topic:この本は|predicate:読みやすかったです。",
+    "id": "topic:Buku ini|predicate: mudah dibaca."
+  },
+  "44:2:0": {
+    "jp": "object:部屋を|predicate:きれいに|action:します。",
+    "id": "complement:Saya|action: membersihkan/membuat|object: kamar|predicate: menjadi bersih."
+  },
+  "44:2:1": {
+    "jp": "object:音を|predicate:小さく|action:してください。",
+    "id": "action:Tolong|object: kecilkan|topic: volumenya."
+  },
+  "44:2:2": {
+    "jp": "object:髪を|predicate:短く|action:しました。",
+    "id": "complement:Saya|action: memotong|object: rambut|predicate: menjadi pendek."
+  },
+  "44:2:3": {
+    "jp": "object:教室を|predicate:静かに|action:してください。",
+    "id": "action:Tolong|predicate: buat|object: ruang kelas|predicate: tenang."
+  },
+  "44:2:4": {
+    "jp": "object:温度を|predicate:低く|action:します。",
+    "id": "complement:Saya|action: menurunkan|object: suhu."
+  },
+  "44:2:5": {
+    "jp": "object:生活を|predicate:便利に|action:したいです。",
+    "id": "complement:Saya|action: ingin membuat|object: kehidupan|predicate: menjadi lebih praktis."
+  },
+  "44:2:6": {
+    "jp": "object:部屋を|predicate:明るく|action:しました。",
+    "id": "complement:Saya|action: membuat|object: kamar|predicate: menjadi lebih terang."
+  },
+  "44:3:0": {
+    "jp": "topic:わたしは|object:コーヒーに|action:します。",
+    "id": "topic:Saya|action: pilih|object: kopi."
+  },
+  "44:3:1": {
+    "jp": "topic:ご注文は|question:何に|action:しますか。",
+    "id": "topic:Anda|action: mau memesan|question: apa?"
+  },
+  "44:3:2": {
+    "jp": "topic:昼ご飯は|object:カレーに|action:しました。",
+    "id": "topic:Saya|action: memilih|object: kari|method: untuk makan siang."
+  },
+  "44:3:3": {
+    "jp": "topic:ホテルの部屋は|object:禁煙室に|action:します。",
+    "id": "topic:Saya|action: memilih|object: kamar hotel bebas rokok."
+  },
+  "44:3:4": {
+    "jp": "topic:サイズは|object:M に|action:します。",
+    "id": "topic:Saya|action: pilih|object: ukuran M."
+  },
+  "44:3:5": {
+    "jp": "topic:ホテルは|destination:駅の近くに|action:します。",
+    "id": "topic:Saya|action: memilih|object: hotel|modifier: yang dekat stasiun."
+  },
+  "44:3:6": {
+    "jp": "topic:お飲み物は|object:水に|action:します。",
+    "id": "topic:Saya|action: pilih|object: air putih|method: untuk minum."
+  },
+  "44:4:0": {
+    "jp": "modifier:この写真みたいに|action:切ってください。",
+    "id": "action:Tolong potong|method: seperti foto ini."
+  },
+  "44:4:1": {
+    "jp": "modifier:この絵みたいに|action:書いてください。",
+    "id": "action:Tolong tulis/gambar|method: seperti gambar ini."
+  },
+  "44:4:2": {
+    "jp": "quantity:もう少し|predicate:短くして、|method:この写真のように|action:してください。",
+    "id": "action:Tolong|predicate: pendekkan|quantity: sedikit lagi|relation: dan|action: buat|method: seperti foto ini."
+  },
+  "44:4:3": {
+    "jp": "modifier:見本みたいに|action:書いてください。",
+    "id": "action:Tolong tulis|method: seperti contoh."
+  },
+  "44:4:4": {
+    "jp": "modifier:この見本みたいに|action:作ってください。",
+    "id": "action:Tolong buat|method: seperti contoh ini."
+  },
+  "44:4:5": {
+    "jp": "modifier:前の写真みたいに|object:髪を|action:切ってください。",
+    "id": "action:Tolong potong|object: rambut|method: seperti foto sebelumnya."
+  },
+  "44:4:6": {
+    "jp": "modifier:先生みたいに|object:日本語を|action:話したいです。",
+    "id": "topic:Saya|action: ingin berbicara|object: bahasa Jepang|method: seperti guru."
   },
   "45:1:0": {
     "jp": "reason:たくさん勉強したのに、|subject:試験に|action:落ちました。",
