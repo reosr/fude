@@ -342,12 +342,24 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
   for (const ending of conjectureEndings) {
     if (core.endsWith(ending) && core.length > ending.length) {
       const stem = core.slice(0, -ending.length);
+      // Kata sifat + そうです／ようです／らしいです／みたいです memakai slot [KS]-i／[KS]-na,
+      // bukan [Klausa] generik, supaya jelas bentuk apa yang menempel pada pola itu.
+      const adjectiveSlotFor = (stemCore: string): string | null => {
+        const base = stemCore.endsWith("な") ? stemCore.slice(0, -1) : stemCore;
+        if (NA_ADJECTIVE_STEMS.has(base) || NA_ADJECTIVE_STEMS.has(stemCore)) return "[KS]-na";
+        if (/い$/u.test(base)) return "[KS]-i";
+        return null;
+      };
       if (ending === "そうです") {
+        const adjectiveSlot =
+          adjectiveSlotFor(stem) ?? (adjectiveContext ? "[KS]-i" : null);
+        if (adjectiveSlot) return `${adjectiveSlot} そうです`;
         const slot = /(いそう|なさそう|よさそう)$/u.test(stem) ? "KS" : "Klausa";
         return `[${slot}] そうです`;
       }
       if (ending === "ようです" || ending === "らしいです" || ending === "みたいです" || ending === "はずです" || ending === "わけです") {
-        return `[Klausa] ${ending}`;
+        const adjectiveSlot = adjectiveSlotFor(stem);
+        return adjectiveSlot ? `${adjectiveSlot} ${ending}` : `[Klausa] ${ending}`;
       }
       if (ending === "つもりです") {
         return `${isVerbLikeCore(stem) ? abstractVerbPhrase(stem) : "[KK]"} つもりです`;
@@ -735,6 +747,14 @@ function roleForSlotWithOriginal(inner: string, originalRole?: GrammarRole, tail
     if (tail === "は") return "topic";
     if (tail === "が") return "subject";
     if (tail === "を") return "object";
+    // に／と setelah kata benda umumnya menandai penerima/pendamping (hubungan),
+    // kecuali bila segmennya memang tujuan/lokasi/waktu.
+    if (tail === "に" || tail === "と") {
+      if (tail === "に" && originalRole && ["destination", "location", "time"].includes(originalRole)) {
+        return originalRole;
+      }
+      return "relation";
+    }
     return originalRole && originalRole !== "complement" ? originalRole : "topic";
   }
   if (/^Tempat/u.test(inner)) {
