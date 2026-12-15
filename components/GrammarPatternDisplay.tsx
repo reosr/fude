@@ -1304,6 +1304,10 @@ function RoleLegend({
   hasUnmatched?: boolean;
   hasWordPairs?: boolean;
 }) {
+  const legendExplanations = hasWordPairs
+    ? explanations.filter((item) => item.role === "complement")
+    : explanations;
+
   return (
     <section className="space-y-3 rounded-xl border border-white/[0.08] bg-[#1B1D22] p-4 md:p-5">
       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -1311,8 +1315,9 @@ function RoleLegend({
         <p className="text-xs text-[#B3BAC6]">Arahkan kursor atau ketuk warna untuk melihat artinya</p>
       </div>
 
-      <div className="flex flex-wrap gap-2">
-        {roles.map((role) => {
+      {roles.length > 0 && (
+        <div className="flex flex-wrap gap-2">
+          {roles.map((role) => {
           const color = GRAMMAR_ROLE_COLORS[role];
           return (
             <button
@@ -1330,8 +1335,9 @@ function RoleLegend({
               {ROLE_SHORT[role]}
             </button>
           );
-        })}
-      </div>
+          })}
+        </div>
+      )}
 
       <p className="text-xs leading-5 text-[#B3BAC6]">
         Angka di bawah blok mengikuti urutan kalimat Jepang. Di terjemahan, angka yang sama menunjukkan padanannya, jadi urutannya bisa terlihat terbalik.
@@ -1339,13 +1345,13 @@ function RoleLegend({
         {hasUnmatched && " Tanda – menandai pelengkap terjemahan yang tidak ditulis langsung dalam kalimat Jepang."}
       </p>
 
-      {explanations.length > 0 && (
+      {legendExplanations.length > 0 && (
         <details>
           <summary className="cursor-pointer select-none text-xs font-semibold text-[#C8C5BC] hover:text-white">
             Lihat penjelasan semua warna
           </summary>
           <div className="mt-3 space-y-3">
-            {explanations.map((item, index) => (
+            {legendExplanations.map((item, index) => (
               <div key={`${item.role}-${index}`} className="flex items-start gap-3">
                 <span aria-hidden="true" className="mt-1.5 h-3.5 w-3.5 shrink-0 rounded-sm ring-1 ring-white/20" style={{ backgroundColor: GRAMMAR_ROLE_COLORS[item.role] }} />
                 <div className="min-w-0 space-y-1">
@@ -1674,7 +1680,7 @@ export default function GrammarPatternDisplay({
         </section>
       )}
 
-      {usedRoles.length > 0 && (
+      {(usedRoles.length > 0 || hasWordPairs) && (
         <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} hasUnmatched={hasUnmatched} hasWordPairs={hasWordPairs} />
       )}
 
