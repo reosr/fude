@@ -3536,7 +3536,7 @@ function highlightHtmlWithTargets(
 
 const MANUAL_SEGMENT_ROLES = new Set<string>([
   "topic", "predicate", "action", "object", "subject", "reason", "destination", "location",
-  "method", "time", "quantity", "relation", "question", "qmark", "polite", "modifier",
+  "method", "time", "quantity", "relation", "question", "qmark", "polite", "modifier", "complement",
 ]);
 
 /**
@@ -4525,46 +4525,71 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "20:0": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Nonlampau positif", [s("bentuk kamus", "action")]),
-      formulaRow("Nonlampau negatif", [s("bentuk ない", "action")]),
-      formulaRow("Lampau positif", [s("bentuk た", "action")]),
-      formulaRow("Lampau negatif", [s("bentuk なかった", "action")]),
+      formulaRow("Kalimat positif nonlampau", [
+        s("（KB1 は）", "topic"), s(" + "),
+        s("（keterangan waktu/tempat, jika ada）", "time"), s(" + "),
+        s("（KB2 を）", "object"), s(" + "),
+        s("KK bentuk kamus。", "action"),
+      ]),
+      formulaRow("Kalimat negatif nonlampau", [
+        s("（KB1 は）", "topic"), s(" + "),
+        s("（keterangan, jika ada）", "time"), s(" + "),
+        s("（KB2 を）", "object"), s(" + "),
+        s("KK bentuk ない。", "action"),
+      ]),
+      formulaRow("Kalimat positif lampau", [
+        s("（KB1 は）", "topic"), s(" + "),
+        s("（keterangan waktu, jika ada）", "time"), s(" + "),
+        s("（KB2 を）", "object"), s(" + "),
+        s("KK bentuk た。", "action"),
+      ]),
+      formulaRow("Kalimat negatif lampau", [
+        s("（KB1 は）", "topic"), s(" + "),
+        s("（keterangan waktu, jika ada）", "time"), s(" + "),
+        s("（KB2 を）", "object"), s(" + "),
+        s("KK bentuk なかった。", "action"),
+      ]),
     ],
     formulaTables: [MINNA_PLAIN_VERB_TABLE],
   },
   "20:1": {
     exampleRole: "modifier",
     formulaRows: [
-      formulaRow("Nonlampau positif", [s("KS-い", "modifier")]),
-      formulaRow("Nonlampau negatif", [s("KS-くない", "modifier")]),
-      formulaRow("Lampau positif", [s("KS-かった", "modifier")]),
-      formulaRow("Lampau negatif", [s("KS-くなかった", "modifier")]),
+      formulaRow("Kalimat positif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KS-い。", "modifier")]),
+      formulaRow("Kalimat negatif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KS-くない。", "modifier")]),
+      formulaRow("Kalimat positif lampau", [s("KB1 は", "topic"), s(" + "), s("KS-かった。", "modifier")]),
+      formulaRow("Kalimat negatif lampau", [s("KB1 は", "topic"), s(" + "), s("KS-くなかった。", "modifier")]),
     ],
+    formulaTables: [MINNA_PLAIN_I_ADJECTIVE_TABLE],
   },
   "20:2": {
     exampleRole: "modifier",
     formulaRows: [
-      formulaRow("Nonlampau positif", [s("KS-な + だ", "modifier")]),
-      formulaRow("Nonlampau negatif", [s("KS-な + じゃない", "modifier")]),
-      formulaRow("Lampau positif", [s("KS-な + だった", "modifier")]),
-      formulaRow("Lampau negatif", [s("KS-な + じゃなかった", "modifier")]),
+      formulaRow("Kalimat positif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KS-な + だ。", "predicate")]),
+      formulaRow("Kalimat negatif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KS-な + じゃない。", "predicate")]),
+      formulaRow("Kalimat positif lampau", [s("KB1 は", "topic"), s(" + "), s("KS-な + だった。", "predicate")]),
+      formulaRow("Kalimat negatif lampau", [s("KB1 は", "topic"), s(" + "), s("KS-な + じゃなかった。", "predicate")]),
     ],
+    formulaTables: [MINNA_PLAIN_NA_ADJECTIVE_TABLE],
   },
   "20:3": {
     exampleRole: "subject",
     formulaRows: [
-      formulaRow("Nonlampau positif", [s("KB + だ", "subject")]),
-      formulaRow("Nonlampau negatif", [s("KB + じゃない", "subject")]),
-      formulaRow("Lampau positif", [s("KB + だった", "subject")]),
-      formulaRow("Lampau negatif", [s("KB + じゃなかった", "subject")]),
+      formulaRow("Kalimat positif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KB2 + だ。", "predicate")]),
+      formulaRow("Kalimat negatif nonlampau", [s("KB1 は", "topic"), s(" + "), s("KB2 + じゃない。", "predicate")]),
+      formulaRow("Kalimat positif lampau", [s("KB1 は", "topic"), s(" + "), s("KB2 + だった。", "predicate")]),
+      formulaRow("Kalimat negatif lampau", [s("KB1 は", "topic"), s(" + "), s("KB2 + じゃなかった。", "predicate")]),
     ],
+    formulaTables: [MINNA_PLAIN_NOUN_TABLE],
   },
   "20:4": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Gaya sopan", [s("丁寧体：～です／～ます", "polite")]),
-      formulaRow("Gaya biasa", [s("普通体：bentuk biasa kata kerja, KS, dan kata benda", "action")]),
-      formulaRow("Pertanyaan akrab", [s("kalimat biasa + intonasi naik", "question")]),
+      formulaRow("Gaya sopan（丁寧体）", [s("KB1 は + KKます／KKません／KKました。", "action")]),
+      formulaRow("Gaya biasa untuk kata kerja", [s("KB1 は + KK bentuk kamus／ない／た／なかった。", "action")]),
+      formulaRow("Gaya biasa untuk KS-い", [s("KB1 は + KS-い／くない／かった／くなかった。", "modifier")]),
+      formulaRow("Gaya biasa untuk KS-な dan kata benda", [s("KB1 は + KS-な／KB + だ／じゃない／だった／じゃなかった。", "predicate")]),
+      formulaRow("Pertanyaan akrab", [s("Kalimat bentuk biasa + intonasi naik（？）", "question")]),
     ],
   },
   "21:0": {
