@@ -5717,7 +5717,7 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
       FORMULA_PLUS,
       formulaToken("です。", "polite", 3),
     ],
-    formulaAlign: "start",
+    formulaAlign: "center",
     examples: [
       example(
         [
@@ -5770,14 +5770,14 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
     ],
   },
   "1:1": {
-    formulaSegments: [
-      formulaToken("KB1 は", "topic", 1),
-      FORMULA_PLUS,
-      formulaToken("KB2", "predicate", 2),
-      FORMULA_PLUS,
-      formulaToken("じゃありません。／ではありません。", "predicate", 3),
-    ],
-    formulaAlign: "start",
+    formulaChoice: {
+      prefix: [formulaToken("KB1 は", "topic", 1), FORMULA_PLUS],
+      shared: [formulaToken("KB2", "predicate", 2)],
+      alternatives: [
+        [formulaToken("じゃありません。", "predicate", 3)],
+        [formulaToken("ではありません。", "predicate", 3)],
+      ],
+    },
     examples: [
       example(
         [
@@ -5837,7 +5837,7 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
       FORMULA_PLUS,
       formulaToken("ですか。", "qmark", 3),
     ],
-    formulaAlign: "start",
+    formulaAlign: "center",
     examples: [
       example(
         [
@@ -5907,7 +5907,7 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
       FORMULA_PLUS,
       formulaToken("です。", "polite", 4),
     ],
-    formulaAlign: "start",
+    formulaAlign: "center",
     examples: [
       example(
         [
@@ -5980,7 +5980,7 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
       FORMULA_PLUS,
       formulaToken("です。", "polite", 6),
     ],
-    formulaAlign: "start",
+    formulaAlign: "center",
     examples: [
       example(
         [
@@ -6043,27 +6043,36 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
     ],
   },
   "1:5": {
-    formulaSegments: [
-      { text: "Pernyataan: " },
-      formulaToken("KB は", "topic", 1),
-      FORMULA_PLUS,
-      formulaToken("angka歳", "quantity", 2),
-      FORMULA_PLUS,
-      formulaToken("です。", "polite", 3),
-      FORMULA_ALTERNATIVE,
-      { text: "Pertanyaan: " },
-      formulaToken("KB は", "topic", 1),
-      FORMULA_PLUS,
-      formulaToken("何歳", "question", 2),
-      FORMULA_PLUS,
-      formulaToken("ですか。", "qmark", 3),
-      FORMULA_ALTERNATIVE,
-      { text: "Lebih halus: " },
-      formulaToken("おいくつ", "question", 2),
-      FORMULA_PLUS,
-      formulaToken("ですか。", "qmark", 3),
+    formulaRows: [
+      {
+        label: "Pernyataan",
+        segments: [
+          formulaToken("KB は", "topic", 1),
+          FORMULA_PLUS,
+          formulaToken("angka歳", "quantity", 2),
+          FORMULA_PLUS,
+          formulaToken("です。", "polite", 3),
+        ],
+      },
+      {
+        label: "Pertanyaan",
+        segments: [
+          formulaToken("KB は", "topic", 1),
+          FORMULA_PLUS,
+          formulaToken("何歳", "question", 2),
+          FORMULA_PLUS,
+          formulaToken("ですか。", "qmark", 3),
+        ],
+      },
+      {
+        label: "Lebih halus",
+        segments: [
+          formulaToken("おいくつ", "question", 2),
+          FORMULA_PLUS,
+          formulaToken("ですか。", "qmark", 3),
+        ],
+      },
     ],
-    formulaAlign: "start",
     examples: [
       example(
         [
