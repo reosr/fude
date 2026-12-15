@@ -21,7 +21,7 @@ const SLOT_BY_ROLE: Partial<Record<GrammarRole, string>> = {
   location: "Tempat",
   time: "Waktu",
   method: "Sarana",
-  quantity: "Jumlah",
+  quantity: "Keterangan",
   reason: "Klausa",
   question: "KT",
   predicate: "KS",
@@ -343,7 +343,7 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
     if (core.endsWith(ending) && core.length > ending.length) {
       const stem = core.slice(0, -ending.length);
       if (ending === "そうです") {
-        const slot = /(いそう|なさそう|よさそう)$/u.test(stem) ? "KS" : "Kls";
+        const slot = /(いそう|なさそう|よさそう)$/u.test(stem) ? "KS" : "Klausa";
         return `[${slot}] そうです`;
       }
       if (ending === "ようです" || ending === "らしいです" || ending === "みたいです" || ending === "はずです" || ending === "わけです") {
@@ -634,13 +634,21 @@ function abstractSegment(text: string, role: GrammarRole | undefined, adjectiveC
         }
       }
       return "[Sarana]" + punctuation;
-    case "quantity":
+    case "quantity": {
+      // Slot jumlah hanya untuk angka/penghitung sungguhan; kata keterangan
+      // seperti とても／もっと memakai slot Keterangan, bukan Jumlah.
+      const isTrueQuantity = (text: string) =>
+        /[0-9０-９一二三四五六七八九十百千万億]/u.test(text) ||
+        /(個|本|枚|台|人|冊|匹|回|階|歳|円|週間|か月|時間|分|秒|杯|箱|缶|瓶|度|メートル|グラム|キロ)/u.test(text) ||
+        /^(全部|半分|たくさん)$/u.test(text.trim());
       for (const suffix of ["だけ", "ぐらい", "くらい", "しか", "で", "も"]) {
         if (core.endsWith(suffix) && core.length > suffix.length) {
-          return `[Jumlah] ${suffix}` + punctuation;
+          const stem = core.slice(0, -suffix.length);
+          return `[${isTrueQuantity(stem) ? "Jumlah" : "Keterangan"}] ${suffix}` + punctuation;
         }
       }
-      return "[Jumlah]" + punctuation;
+      return `[${isTrueQuantity(core) ? "Jumlah" : "Keterangan"}]` + punctuation;
+    }
     case "reason":
       return abstractReason(core) + punctuation;
     case "relation":
@@ -689,7 +697,7 @@ const ROLE_BY_SLOT: Array<[RegExp, GrammarRole]> = [
   [/^(Tmp|Tempat)/u, "destination"],
   [/^(Wkt|Waktu)/u, "time"],
   [/^(Srn|Sarana)/u, "method"],
-  [/^(Jml|Jumlah)/u, "quantity"],
+  [/^(Jml|Jumlah|Keterangan)/u, "quantity"],
   [/^(Kls|Klausa)/u, "reason"],
   [/^Kata tanya/u, "question"],
 ];
