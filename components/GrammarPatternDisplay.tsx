@@ -152,7 +152,7 @@ type GrammarPatternDisplayProps = {
 
 // Palet terang agar kontras di latar gelap (±7:1 atau lebih).
 export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
-  topic: "#A78BFA",
+  topic: "#D946EF",
   predicate: "#FDE047",
   action: "#6EE7A8",
   object: "#FF8C9A",
@@ -178,7 +178,7 @@ const SENTENCE_BUILD_STEP_THEMES = [
   { card: "border-[#6EE7A8]/40 bg-[#6EE7A8]/[0.05]", label: "bg-[#6EE7A8]/15 text-[#6EE7A8]" },
   { card: "border-[#7DD3FC]/40 bg-[#7DD3FC]/[0.05]", label: "bg-[#7DD3FC]/15 text-[#7DD3FC]" },
   { card: "border-[#FBBF5C]/40 bg-[#FBBF5C]/[0.05]", label: "bg-[#FBBF5C]/15 text-[#FBBF5C]" },
-  { card: "border-[#A78BFA]/40 bg-[#A78BFA]/[0.05]", label: "bg-[#A78BFA]/15 text-[#A78BFA]" },
+  { card: "border-[#D946EF]/40 bg-[#D946EF]/[0.05]", label: "bg-[#D946EF]/15 text-[#D946EF]" },
   { card: "border-[#F9A8D4]/40 bg-[#F9A8D4]/[0.05]", label: "bg-[#F9A8D4]/15 text-[#F9A8D4]" },
 ] as const;
 
