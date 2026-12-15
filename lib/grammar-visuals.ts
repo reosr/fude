@@ -5858,7 +5858,8 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
       example(
         [
           pairWord(1, "はい、", "question"),
-          pairWord(2, "そうです。", "predicate"),
+          pairWord(2, "そう", "predicate"),
+          pairWord(3, "です。", "polite"),
         ],
         [
           pairWord(1, "Ya,", "question"),
@@ -5939,7 +5940,8 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
         [
           pairWord(1, "<ruby>私<rt>わたし</rt></ruby>は", "topic"),
           pairWord(2, "<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>の", "relation"),
-          pairWord(3, "<ruby>学生<rt>がくせい</rt></ruby>です。", "predicate"),
+          pairWord(3, "<ruby>学生<rt>がくせい</rt></ruby>", "predicate"),
+          pairWord(4, "です。", "polite"),
         ],
         [
           pairWord(1, "Saya", "topic"),
@@ -6000,7 +6002,8 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
       example(
         [
           pairWord(1, "<ruby>私<rt>わたし</rt></ruby>も", "topic"),
-          pairWord(2, "インドネシア<ruby>人<rt>じん</rt></ruby>です。", "predicate"),
+          pairWord(2, "インドネシア<ruby>人<rt>じん</rt></ruby>", "predicate"),
+          pairWord(3, "です。", "polite"),
         ],
         [
           pairWord(1, "Saya juga", "topic"),
@@ -6028,7 +6031,8 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
       example(
         [
           pairWord(1, "<ruby>木村<rt>きむら</rt></ruby>さんも", "topic"),
-          pairWord(2, "<ruby>日本人<rt>にほんじん</rt></ruby>です。", "predicate"),
+          pairWord(2, "<ruby>日本人<rt>にほんじん</rt></ruby>", "predicate"),
+          pairWord(3, "です。", "polite"),
         ],
         [
           pairWord(1, "Kimura juga", "topic"),
@@ -6057,7 +6061,8 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
       example(
         [
           pairWord(1, "<ruby>妹<rt>いもうと</rt></ruby>は", "topic"),
-          pairWord(2, "<ruby>十歳<rt>じゅっさい</rt></ruby>です。", "quantity"),
+          pairWord(2, "<ruby>十歳<rt>じゅっさい</rt></ruby>", "quantity"),
+          pairWord(3, "です。", "polite"),
         ],
         [
           pairWord(1, "Adik perempuan", "topic"),
@@ -6065,7 +6070,8 @@ const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
             "saya",
             "Kata “saya” tidak tertulis sebagai kata tersendiri dalam kalimat Jepang. Terjemahan menambahkannya untuk memperjelas bahwa yang dimaksud adalah adik perempuan pembicara.",
           ),
-          pairWord(2, "berumur sepuluh tahun.", "quantity"),
+          pairWord(3, "berumur", "polite"),
+          pairWord(2, "sepuluh tahun.", "quantity"),
         ],
       ),
       example(
