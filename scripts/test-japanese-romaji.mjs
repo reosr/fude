@@ -331,6 +331,24 @@ const corpusRegressionTests = [
   },
 ];
 
+
+const additionalReadingRegressionTests = [
+  ["五百円の数字を単位と分けて読む", "五百円", "gohyaku en"],
+  ["止まっていますの正しい読み", "止まっています", "tomatte imasu"],
+  ["動いていますの正しい読み", "動いています", "ugoite imasu"],
+  ["閉めましたの他動詞の読み", "閉めました", "shimemashita"],
+  ["閉まりましたの自動詞の読み", "閉まりました", "shimarimashita"],
+  ["八十点の数字の読み", "八十", "hachijuu"],
+  ["積んでいますの正しい読み", "積んでいます", "tsunde imasu"],
+];
+for (const [name, surface, expected] of additionalReadingRegressionTests) {
+  tests.push({
+    name,
+    source: createSourceFromReadingIndex(surface),
+    expected,
+  });
+}
+
 for (const test of corpusRegressionTests) {
   tests.push({
     name: test.name,
