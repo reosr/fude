@@ -144,15 +144,18 @@ function useAnimatedValue(target: number, duration = 900) {
 
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let frame = 0;
+
     if (reduce) {
-      valueRef.current = target;
-      setValue(target);
-      return;
+      frame = requestAnimationFrame(() => {
+        valueRef.current = target;
+        setValue(target);
+      });
+      return () => cancelAnimationFrame(frame);
     }
 
     const from = target < valueRef.current ? 0 : valueRef.current;
     const startedAt = performance.now();
-    let frame = 0;
 
     const tick = (now: number) => {
       const t = Math.min(1, (now - startedAt) / duration);
@@ -353,8 +356,12 @@ export default function BottomNav() {
 
   // Ganti halaman: dock kembali jadi bulatan.
   useEffect(() => {
-    setPinned(false);
-    setPanel(null);
+    const frame = window.requestAnimationFrame(() => {
+      setPinned(false);
+      setPanel(null);
+    });
+
+    return () => window.cancelAnimationFrame(frame);
   }, [path]);
 
   // Klik/tap di luar atau Escape: dock kembali jadi bulatan.
