@@ -17,13 +17,13 @@ const SLOT_BY_ROLE: Partial<Record<GrammarRole, string>> = {
   object: "KB",
   modifier: "KB",
   relation: "KB",
-  destination: "Tempat",
-  location: "Tempat",
-  time: "Waktu",
-  method: "Sarana",
-  quantity: "Jumlah",
-  reason: "Klausa",
-  question: "Kata tanya",
+  destination: "Tmp",
+  location: "Tmp",
+  time: "Wkt",
+  method: "Srn",
+  quantity: "Jml",
+  reason: "Kls",
+  question: "KT",
   predicate: "KS",
   action: "KK",
 };
@@ -294,7 +294,7 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
     if (/(い|くない|くなかった|かった)$/u.test(before)) return "[KS-い] と";
     if (/(な|だ|だった|じゃない|ではない)$/u.test(before)) return "[KS-な] と";
     if (isVerbLikeCore(before)) return `${abstractVerbPhrase(before)} と`;
-    return "[Klausa] と";
+    return "[Kls] と";
   }
   if (core.endsWith("に") && core.length > 1) {
     return adjectiveContext ? "[KS-な] に" : "[KB] に";
@@ -347,7 +347,7 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
         return `[${slot}] そうです`;
       }
       if (ending === "ようです" || ending === "らしいです" || ending === "みたいです" || ending === "はずです" || ending === "わけです") {
-        return `[Klausa] ${ending}`;
+        return `[Kls] ${ending}`;
       }
       if (ending === "つもりです") {
         return `${isVerbLikeCore(stem) ? abstractVerbPhrase(stem) : "[KK]"} つもりです`;
@@ -364,7 +364,7 @@ function abstractPredicate(core: string, adjectiveContext: boolean): string {
         }
         return `[KB] ${ending}`;
       }
-      return `${isVerbLikeCore(stem) ? abstractVerbPhrase(stem) : "[Klausa]"} ${ending}`;
+      return `${isVerbLikeCore(stem) ? abstractVerbPhrase(stem) : "[Kls]"} ${ending}`;
     }
   }
 
@@ -450,13 +450,13 @@ function abstractRelation(core: string): string {
       if (ending === "ので" || ending === "のに") {
         if (adjectiveBefore) return `[KS-い] ${ending}`;
         if (isVerbLikeCore(before)) return `[KK] ${ending}`;
-        return `[Klausa] ${ending}`;
+        return `[Kls] ${ending}`;
       }
       if (isVerbLikeCore(before)) {
         const stem = abstractVerbPhrase(before);
-        return stem.startsWith("[KK") ? `${stem} ${ending}` : `[Klausa] ${ending}`;
+        return stem.startsWith("[KK") ? `${stem} ${ending}` : `[Kls] ${ending}`;
       }
-      return `[Klausa] ${ending}`;
+      return `[Kls] ${ending}`;
     }
   }
 
@@ -517,22 +517,22 @@ function abstractReason(core: string): string {
       if (ending === "から" || ending === "ので" || ending === "のに" || ending === "たら" || ending === "れば" || ending === "ば" || ending === "なら" || ending === "ても" || ending === "でも") {
         if (isAdjectiveLike(before)) return `[KS-い] ${ending}`;
         if (isVerbLikeCore(before)) return `[KK] ${ending}`;
-        return `[Klausa] ${ending}`;
+        return `[Kls] ${ending}`;
       }
       if (ending === "ですが" || ending === "けれど" || ending === "が") {
         if (isVerbLikeCore(before)) {
           const base = abstractVerbPhrase(before);
           return `${base} ${ending}`;
         }
-        return `[Klausa] ${ending}`;
+        return `[Kls] ${ending}`;
       }
       if (isVerbLikeCore(before)) return `${abstractVerbPhrase(before)} ${ending}`;
-      return `[Klausa] ${ending}`;
+      return `[Kls] ${ending}`;
     }
     if (core === ending) return ending;
   }
   if (isVerbLikeCore(core)) return abstractVerbPhrase(core);
-  return "[Klausa]";
+  return "[Kls]";
 }
 function abstractTime(core: string): string {
   if (core.includes("とき")) {
@@ -548,10 +548,10 @@ function abstractTime(core: string): string {
   for (const suffix of ["までに", "まで", "から", "に", "は", "の", "で", "しか"]) {
     if (core === suffix) return suffix;
     if (core.endsWith(suffix) && core.length > suffix.length) {
-      return `[Waktu] ${suffix}`;
+      return `[Wkt] ${suffix}`;
     }
   }
-  return "[Waktu]";
+  return "[Wkt]";
 }
 
 function abstractNominal(core: string, slot: string): string {
@@ -566,7 +566,7 @@ function abstractNominal(core: string, slot: string): string {
         if (suffix === "ことが" && /(た|る|ない)$/u.test(before)) {
           return `${abstractVerbPhrase(before)} ことが`;
         }
-        return `[Klausa] ${suffix}`;
+        return `[Kls] ${suffix}`;
       }
       if (SUFFIX_TAKES_BEFORE_VERB.has(suffix) && isVerbLikeCore(before)) {
         return `${abstractVerbPhrase(before)} ${suffix}`;
@@ -595,7 +595,7 @@ function abstractSegment(text: string, role: GrammarRole | undefined, adjectiveC
     case "topic": {
       if (/^(です|だ|でした|だった)$/u.test(core)) return core + punctuation;
       if (DEMONSTRATIVE_STEMS.has(core) || /^(ここ|そこ|あそこ|どこ)(は|も)?$/u.test(core)) {
-        return core.replace(/(ここ|そこ|あそこ|どこ)/u, "[Tempat] ") + punctuation;
+        return core.replace(/(ここ|そこ|あそこ|どこ)/u, "[Tmp] ") + punctuation;
       }
       const abstracted = abstractNominal(core, "KB");
       return abstracted + punctuation;
@@ -608,12 +608,12 @@ function abstractSegment(text: string, role: GrammarRole | undefined, adjectiveC
     case "destination":
     case "location": {
       if (/^(です|だ|でした|だった)$/u.test(core)) return core + punctuation;
-      if (DEMONSTRATIVE_STEMS.has(core)) return "[Tempat]" + punctuation;
+      if (DEMONSTRATIVE_STEMS.has(core)) return "[Tmp]" + punctuation;
       if (/(ここ|そこ|あそこ|どこ|こちら|そちら|あちら)/u.test(core)) {
         for (const suffix of ["から", "まで", "へ", "に", "で", "を", "は", "も"]) {
-          if (core.endsWith(suffix)) return `[Tempat] ${suffix}` + punctuation;
+          if (core.endsWith(suffix)) return `[Tmp] ${suffix}` + punctuation;
         }
-        return "[Tempat]" + punctuation;
+        return "[Tmp]" + punctuation;
       }
       return abstractNominal(core, "Tempat") + punctuation;
     }
@@ -630,17 +630,17 @@ function abstractSegment(text: string, role: GrammarRole | undefined, adjectiveC
       }
       for (const suffix of ["で"]) {
         if (core.endsWith(suffix) && core.length > suffix.length) {
-          return `[Sarana] ${suffix}` + punctuation;
+          return `[Srn] ${suffix}` + punctuation;
         }
       }
-      return "[Sarana]" + punctuation;
+      return "[Srn]" + punctuation;
     case "quantity":
       for (const suffix of ["だけ", "ぐらい", "くらい", "しか", "で", "も"]) {
         if (core.endsWith(suffix) && core.length > suffix.length) {
-          return `[Jumlah] ${suffix}` + punctuation;
+          return `[Jml] ${suffix}` + punctuation;
         }
       }
-      return "[Jumlah]" + punctuation;
+      return "[Jml]" + punctuation;
     case "reason":
       return abstractReason(core) + punctuation;
     case "relation":
@@ -652,15 +652,15 @@ function abstractSegment(text: string, role: GrammarRole | undefined, adjectiveC
     case "question":
       for (const suffix of ["から", "まで", "までに", "ごろ", "に", "で", "が", "の", "を"]) {
         if (core.endsWith(suffix) && core.length > suffix.length) {
-          return `[Kata tanya] ${suffix}` + punctuation;
+          return `[KT] ${suffix}` + punctuation;
         }
       }
-      return "[Kata tanya]" + punctuation;
+      return "[KT]" + punctuation;
     case "qmark": {
       if (KEEP_AS_IS.has(core)) return core + punctuation;
       const questionWord = core.match(/^(いつ|どこ|どちら|どなた|だれ|誰|なに|何|なん|いくら|どう|どうして|なぜ|どの|どんな)ですか/u);
       if (questionWord) {
-        return `[Kata tanya] ですか` + punctuation;
+        return `[KT] ですか` + punctuation;
       }
       if (core === "か" || core === "？" || core.startsWith("ですか") || core.startsWith("でしょうか")) {
         return core + punctuation;
@@ -682,30 +682,73 @@ function abstractSegment(text: string, role: GrammarRole | undefined, adjectiveC
 }
 
 const ROLE_BY_SLOT: Array<[RegExp, GrammarRole]> = [
-  [/KK/u, "action"],
-  [/KS/u, "predicate"],
-  [/KB/u, "topic"],
-  [/Tempat/u, "destination"],
-  [/Waktu/u, "time"],
-  [/Sarana/u, "method"],
-  [/Jumlah/u, "quantity"],
-  [/Klausa/u, "reason"],
-  [/Kata tanya/u, "question"],
+  [/^KK/u, "action"],
+  [/^KS/u, "predicate"],
+  [/^KB/u, "topic"],
+  [/^KT/u, "question"],
+  [/^(Tmp|Tempat)/u, "destination"],
+  [/^(Wkt|Waktu)/u, "time"],
+  [/^(Srn|Sarana)/u, "method"],
+  [/^(Jml|Jumlah)/u, "quantity"],
+  [/^(Kls|Klausa)/u, "reason"],
+  [/^Kata tanya/u, "question"],
 ];
 
-function colorizeFormula(formula: string): GrammarColorSegment[] {
-  const parts = formula.match(/\[[^\]]+\]|[^[]+/g) ?? [formula];
-  const segments: GrammarColorSegment[] = [];
-  for (const part of parts) {
-    if (!part) continue;
-    let role: GrammarRole | undefined;
-    if (part.startsWith("[") && part.endsWith("]")) {
-      const inner = part.slice(1, -1);
-      role = ROLE_BY_SLOT.find(([pattern]) => pattern.test(inner))?.[1];
-    }
-    segments.push({ text: part, ...(role ? { role } : {}) });
+function roleForSlot(inner: string): GrammarRole | undefined {
+  return ROLE_BY_SLOT.find(([pattern]) => pattern.test(inner))?.[1];
+}
+
+/** Kata/frasa yang berdiri sendiri (bukan ekor slot), jadi harus dapat warna sendiri. */
+const STANDALONE_STANDALONE_PATTERNS: Array<[RegExp, GrammarRole]> = [
+  [/^(思います|思いました|思っています|思っていました)/u, "predicate"],
+  [/^(言います|言いました|見えます|聞こえます|できます|できません)/u, "action"],
+  [/^(という|でも|そして|それから|しかし|だから|ところで|もし|はい|いいえ|ううん|ええ|すみません)/u, "relation"],
+  [/^(まだ|いちばん|とても|たくさん|もっと|よく|すぐ|早く|ゆっくり|大体|だいたい)/u, "time"],
+  [/^[「『"]/u, "relation"],
+];
+
+function standaloneRoleFor(token: string, previous?: GrammarColorSegment): GrammarRole | undefined {
+  const cleaned = token.trim();
+  // Setelah tanda akhir kalimat, kata berikutnya membuka klausa baru: beri warna sendiri.
+  if (previous && /[。！？!?]$/u.test(previous.text) && cleaned) {
+    return "relation";
   }
-  return segments;
+  for (const [pattern, role] of STANDALONE_STANDALONE_PATTERNS) {
+    if (pattern.test(cleaned)) return role;
+  }
+  return undefined;
+}
+
+function colorizeFormula(formula: string): GrammarColorSegment[] {
+  const tokens = formula.match(/\[[^\]]+\]|[^\s\[\]]+|\s+/gu) ?? [formula];
+  const segments: GrammarColorSegment[] = [];
+  for (const token of tokens) {
+    if (!token || !token.trim()) continue;
+
+    if (token.startsWith("[") && token.endsWith("]")) {
+      const inner = token.slice(1, -1);
+      const role = roleForSlot(inner);
+      segments.push({ text: token, ...(role ? { role } : {}), split: true });
+      continue;
+    }
+
+    const previous = segments[segments.length - 1];
+    const standaloneRole = standaloneRoleFor(token, previous);
+
+    // Partikel, penghubung, dan akhiran bentuk kata menempel pada slot sebelumnya:
+    // [KK] + ながら menjadi satu chip “[KK]ながら”, bukan teks abu-abu terpisah.
+    if (!standaloneRole && previous) {
+      previous.text += token;
+      continue;
+    }
+
+    segments.push({
+      text: token,
+      role: standaloneRole ?? previous?.role ?? "relation",
+      split: true,
+    });
+  }
+  return segments.length ? segments : [{ text: formula, role: "topic", split: true }];
 }
 
 function buildStepFormula(step: GrammarSentenceBuildStep, adjectiveContext: boolean): GrammarColorSegment[] {
