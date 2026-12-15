@@ -514,12 +514,50 @@ function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegme
   ];
 }
 
+/** Bentuk negatif yang lazim mengikuti あまり dalam pola “tidak terlalu…”. */
+const AMARI_NEGATIVE_PREDICATE =
+  /(?:ませんでした|じゃありませんでした|ではありませんでした|じゃありません|ではありません|じゃなかった|ではなかった|じゃない|ではない|なかった|くなかった|くない|なさそう|ません|ない|なくて|なく|ず|ぬ)/u;
+
 /** Gabungkan segmen sejenis tanpa menempelkan penutup sopan ke kata sebelumnya. */
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
-  const out: GrammarColorSegment[] = [];
-  for (const segment of segments.flatMap((segment) =>
+  const normalized = segments.flatMap((segment) =>
     segment.whole ? splitWholeCopulaEnding(segment) : splitQuestionMark(segment),
-  )) {
+  );
+  const out: GrammarColorSegment[] = [];
+
+  for (let i = 0; i < normalized.length; i += 1) {
+    let segment = normalized[i];
+
+    // あまり + predikat negatif adalah satu frasa makna, bukan dua blok warna.
+    // Cari sampai bagian negatif pertama agar tetap bekerja ketika predikatnya
+    // tersusun dari beberapa segmen, misalnya あまり + 分かり + ません.
+    if (plainText(segment.text).trim() === "あまり") {
+      let negativeEnd = -1;
+      for (let j = i + 1; j < normalized.length; j += 1) {
+        const candidate = plainText(normalized[j].text).trim();
+        if (!candidate) continue;
+        if (/[。．.!?？]/u.test(candidate)) break;
+        if (AMARI_NEGATIVE_PREDICATE.test(candidate)) {
+          negativeEnd = j;
+          break;
+        }
+      }
+
+      if (negativeEnd >= 0) {
+        const parts = normalized.slice(i, negativeEnd + 1);
+        const negativePart = parts[parts.length - 1];
+        segment = {
+          ...segment,
+          text: parts.map((part) => part.text).join(""),
+          role: negativePart.role ?? segment.role,
+          pairId: negativePart.pairId ?? segment.pairId,
+          note: parts.find((part) => part.note)?.note ?? segment.note,
+          whole: false,
+        };
+        i = negativeEnd;
+      }
+    }
+
     const last = out[out.length - 1];
     // です + か (dua segmen) → satu blok ですか bertanda tanya.
     if (last?.role === "polite" && segment.role === "qmark" && /^か[。．.]*$/u.test(segment.text.trim())) {
