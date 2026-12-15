@@ -18,10 +18,6 @@ const nextConfig: NextConfig = {
   /* config options here */
   experimental: {
     agentFeedback: true,
-    // Work around the Next.js 16.4.x Turbopack dev-validation worker bug
-    // with dynamically imported Client Components (e.g. /belajar).
-    // Instant validation remains enabled, but runs in the main dev process.
-    devValidationWorker: false,
   },
   cacheComponents: true,
   partialPrefetching: true,
