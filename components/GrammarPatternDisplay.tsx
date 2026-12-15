@@ -2332,7 +2332,11 @@ export default function GrammarPatternDisplay({
                   />
                 ) : (
                   <JapaneseReading
-                    html={formatGrammarNotation(formula)}
+                    html={formatGrammarNotation(
+                      formula
+                        .replace(/\\bKKp\\b/gu, "pangkal kata kerja")
+                        .replace(/\\s*\\+\\s*/gu, " "),
+                    )}
                     showKana={false}
                     showRomaji={false}
                     allowIndexFallback
