@@ -13770,7 +13770,7 @@
  ],
  "48:0": [
   {
-   "jp": "subject:先生は|object:学生に|object:本を|action:読ませました。",
+   "jp": "topic:<ruby>先生<rt>せんせい</rt></ruby>は|relation:<ruby>学生<rt>がくせい</rt></ruby>に|object:<ruby>本<rt>ほん</rt></ruby>を|action:<ruby>読<rt>よ</rt></ruby>ませました。",
    "id": "Guru menyuruh murid membaca buku.",
    "distractors": [
     "楽しみます",
@@ -13779,7 +13779,7 @@
    ]
   },
   {
-   "jp": "subject:母は|object:子どもを|location:外で|action:遊ばせました。",
+   "jp": "topic:<ruby>母<rt>はは</rt></ruby>は|object:<ruby>子<rt>こ</rt></ruby>どもを|location:<ruby>外<rt>そと</rt></ruby>で|action:<ruby>遊<rt>あそ</rt></ruby>ばせました。",
    "id": "Ibu membiarkan anak bermain di luar.",
    "distractors": [
     "塾",
@@ -13788,7 +13788,7 @@
    ]
   },
   {
-   "jp": "subject:部長は|object:田中さんを|destination:大阪へ|action:出張させます。",
+   "jp": "topic:<ruby>部長<rt>ぶちょう</rt></ruby>は|object:<ruby>田中<rt>たなか</rt></ruby>さんを|destination:<ruby>大阪<rt>おおさか</rt></ruby>へ|action:<ruby>出張<rt>しゅっちょう</rt></ruby>させます。",
    "id": "Kepala bagian menyuruh Tanaka melakukan perjalanan dinas ke Osaka.",
    "distractors": [
     "保護者",
@@ -13797,8 +13797,8 @@
    ]
   },
   {
-   "jp": "subject:母は|object:娘に|object:ピアノを|action:習わせています。",
-   "id": "Ibu menyuruh anak perempuannya belajar piano.",
+   "jp": "topic:<ruby>母<rt>はは</rt></ruby>は|relation:<ruby>娘<rt>むすめ</rt></ruby>に|object:ピアノを|action:<ruby>習<rt>なら</rt></ruby>わせています。",
+   "id": "Ibu menyuruh/mengizinkan anak perempuannya belajar piano.",
    "distractors": [
     "自由",
     "自由に",
@@ -13806,7 +13806,7 @@
    ]
   },
   {
-   "jp": "先生は 学生を 立|action:たせ|action:ました|。",
+   "jp": "topic:<ruby>先生<rt>せんせい</rt></ruby>は|object:<ruby>学生<rt>がくせい</rt></ruby>を|action:<ruby>立<rt>た</rt></ruby>たせました。",
    "id": "Guru menyuruh murid berdiri.",
    "distractors": [
     "いいことですね。",
@@ -13815,7 +13815,7 @@
    ]
   },
   {
-   "jp": "父は 弟に 部屋を 掃除|action:させ|action:ました|。",
+   "jp": "topic:<ruby>父<rt>ちち</rt></ruby>は|relation:<ruby>弟<rt>おとうと</rt></ruby>に|object:<ruby>部屋<rt>へや</rt></ruby>を|action:<ruby>掃除<rt>そうじ</rt></ruby>させました。",
    "id": "Ayah menyuruh adik laki-laki membersihkan kamar.",
    "distractors": [
     "生徒",
@@ -13824,7 +13824,7 @@
    ]
   },
   {
-   "jp": "社長は 社員を 休|action:ませ|action:ました|。",
+   "jp": "topic:<ruby>社長<rt>しゃちょう</rt></ruby>は|object:<ruby>社員<rt>しゃいん</rt></ruby>を|action:<ruby>休<rt>やす</rt></ruby>ませました。",
    "id": "Direktur mengizinkan karyawan beristirahat.",
    "distractors": [
     "休ませます",
@@ -13833,7 +13833,7 @@
    ]
   },
   {
-   "jp": "母は 子ども|に 野菜を 食べ|action:させました|。",
+   "jp": "topic:<ruby>母<rt>はは</rt></ruby>は|relation:<ruby>子<rt>こ</rt></ruby>どもに|object:<ruby>野菜<rt>やさい</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べさせました。",
    "id": "Ibu menyuruh/membiarkan anak makan sayur.",
    "distractors": [
     "再入国ビザ",
@@ -13842,7 +13842,7 @@
    ]
   },
   {
-   "jp": "先生は 留学生を 教室へ 来|action:させ|action:ました|。",
+   "jp": "topic:<ruby>先生<rt>せんせい</rt></ruby>は|object:<ruby>留学生<rt>りゅうがくせい</rt></ruby>を|destination:<ruby>教室<rt>きょうしつ</rt></ruby>へ|action:<ruby>来<rt>こ</rt></ruby>させました。",
    "id": "Guru menyuruh mahasiswa asing datang ke kelas.",
    "distractors": [
     "休ませます",
