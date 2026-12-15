@@ -1223,20 +1223,20 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[t:Untuk laporan], [t:saya] [a:akan mengumpulkannya] [w:besok]."
     ],
     [
-      "[t:魚は][a:食べます]が、[t:肉は][a:食べません]。",
-      "[t:Kalau ikan], [t:saya] [a:makan], tetapi [t:kalau daging], [t:saya] [a:tidak]."
+      "[t:魚は][a:食べます][r:が、][t:肉は][a:食べません]。",
+      "[t:Kalau ikan], [t:saya] [a:makan], [r:tetapi] [t:kalau daging], [t:saya] [a:tidak]."
     ],
     [
-      "[t:私は][t:コーヒーは][a:飲みます]が、[t:紅茶は][a:飲みません]。",
-      "[t:Kalau kopi], [t:saya] [a:minum], tetapi [t:kalau teh hitam], [t:saya] [a:tidak]."
+      "[t:私は][t:コーヒーは][a:飲みます][r:が、][t:紅茶は][a:飲みません]。",
+      "[t:Kalau kopi], [t:saya] [a:minum], [r:tetapi] [t:kalau teh hitam], [t:saya] [a:tidak]."
     ],
     [
-      "[t:朝ご飯は][a:食べました]が、[t:昼ご飯は][r:まだ][e:です]。",
-      "[t:Sarapan] [a:sudah saya makan], tetapi [t:makan siang] [r:belum]."
+      "[t:朝ご飯は][a:食べました][r:が、][t:昼ご飯は][r:まだ][e:です]。",
+      "[t:Sarapan] [a:sudah saya makan], [r:tetapi] [t:makan siang] [r:belum]."
     ],
     [
-      "[t:この店は][p:安いです]が、[t:あの店は][p:高いです]。",
-      "[t:Toko ini] [p:murah], tetapi [t:toko itu] [p:mahal]."
+      "[t:この店は][p:安いです][r:が、][t:あの店は][p:高いです]。",
+      "[t:Toko ini] [p:murah], [r:tetapi] [t:toko itu] [p:mahal]."
     ]
   ],
   "17:4": [
@@ -3597,22 +3597,22 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "8:6": [
     [
-      "[r:日本の][t:食べ物は][p:おいしいです]が、[p:高いです]。",
-      "[t:Makanan] [r:Jepang] [p:enak], tetapi [p:mahal]."
+      "[r:日本の][t:食べ物は][p:おいしいです][r:が、][p:高いです]。",
+      "[t:Makanan] [r:Jepang] [p:enak], [r:tetapi] [p:mahal]."
     ],
     [
-      "[x:この][t:部屋は][p:小さいです]が、[p:きれいです]。",
-      "[t:Kamar] [x:ini] [p:kecil], tetapi [p:bersih]."
+      "[x:この][t:部屋は][p:小さいです][r:が、][p:きれいです]。",
+      "[t:Kamar] [x:ini] [p:kecil], [r:tetapi] [p:bersih]."
     ],
     [
-      "[x:この][t:レストランは][p:安いです]が、[p:おいしいです]。",
-      "[t:Restoran] [x:ini] [p:murah], tetapi [p:makanannya enak]."
+      "[x:この][t:レストランは][p:安いです][r:が、][p:おいしいです]。",
+      "[t:Restoran] [x:ini] [p:murah], [r:tetapi] [p:makanannya enak]."
     ]
   ],
   "8:7": [
     [
-      "[x:この][t:料理は][p:安いです]。そして、[p:おいしいです]。",
-      "[t:Masakan] [x:ini] [p:murah]. Selain itu, [p:rasanya enak]."
+      "[x:この][t:料理は][p:安いです]。[r:そして、][p:おいしいです]。",
+      "[t:Masakan] [x:ini] [p:murah]. [r:Selain itu,] [p:rasanya enak]."
     ]
   ],
   "8:8": [
