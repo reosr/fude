@@ -154,7 +154,7 @@ type GrammarPatternDisplayProps = {
 export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   topic: "#D946EF",
   predicate: "#FDE047",
-  action: "#6EE7A8",
+  action: "#4ADE80",
   object: "#FF8C9A",
   subject: "#F9A8D4",
   reason: "#E8C39A",
@@ -170,12 +170,12 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   // Penutup sopan です／でした memakai abu-abu terang agar jelas berbeda dari warna topik.
   polite: "#E2E8F0",
   modifier: "#FF7A45", // jingga bata: beda dari merah muda (objek), kuning (keterangan), dan amber (sarana)
-  complement: "#D8B4FE", // lavender: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
+  complement: "#C084FC", // ungu vivid: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
 };
 
 /** Warna kartu per langkah pada "Cara menyusun kalimat"; tiap langkah terlihat berbeda. */
 const SENTENCE_BUILD_STEP_THEMES = [
-  { card: "border-[#6EE7A8]/40 bg-[#6EE7A8]/[0.05]", label: "bg-[#6EE7A8]/15 text-[#6EE7A8]" },
+  { card: "border-[#4ADE80]/40 bg-[#4ADE80]/[0.05]", label: "bg-[#4ADE80]/15 text-[#4ADE80]" },
   { card: "border-[#7DD3FC]/40 bg-[#7DD3FC]/[0.05]", label: "bg-[#7DD3FC]/15 text-[#7DD3FC]" },
   { card: "border-[#FBBF5C]/40 bg-[#FBBF5C]/[0.05]", label: "bg-[#FBBF5C]/15 text-[#FBBF5C]" },
   { card: "border-[#D946EF]/40 bg-[#D946EF]/[0.05]", label: "bg-[#D946EF]/15 text-[#D946EF]" },
