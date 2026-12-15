@@ -10,7 +10,8 @@ import {
 } from "../../lib/gamification";
 import LevelBadge from "../../components/LevelBadge";
 import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, ArrowLeft, X } from "lucide-react";
-import dynamic from "next/dynamic";
+import KanaStroke from "../../components/KanaStroke";
+import Quiz from "../../components/Quiz";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
 import GrammarPatternDisplay, { GrammarInlineText } from "@/components/GrammarPatternDisplay";
@@ -34,15 +35,7 @@ import type {
 
 
 
-const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
 
-const Quiz = dynamic(() => import("../../components/Quiz"), {
-  loading: () => (
-    <div className="bg-[#1E1D1B] border border-[#33312E] rounded-2xl p-8 text-center text-[#A3A099]">
-      Menyiapkan kuis...
-    </div>
-  ),
-});
 
 // Tombol kembali mengambang; pada materi panjang posisinya tetap saat halaman digulir.
 function MobileLearningBackControl({
