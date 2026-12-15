@@ -1873,6 +1873,503 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
       },
     ],
   },
+
+  // Bab 11 — Penghitung benda, orang, dan mesin
+  "11:0": {
+    intro: "Mulai dari menyebut jumlah benda, lalu pakai penghitung yang sesuai untuk orang, benda datar, dan kendaraan.",
+    steps: [
+      {
+        label: "Langkah 1 · Benda umum dengan 〜つ",
+        hint: "Untuk benda umum, jumlah + 〜つ diletakkan sebelum あります.",
+        reuse: ["Bab 10"],
+        japanese: [j("りんごが", "subject"), j(" 三つ", "quantity"), j(" あります。", "action")],
+        translation: [j("Ada", "action"), j(" tiga buah", "quantity"), j(" apel.", "subject")],
+      },
+      {
+        label: "Langkah 2 · Orang dengan 〜人",
+        hint: "Untuk menghitung orang, ganti penghitungnya menjadi 〜人.",
+        japanese: [j("子どもが", "subject"), j(" 二人", "quantity"), j(" います。", "action")],
+        translation: [j("Ada", "action"), j(" dua orang", "quantity"), j(" anak.", "subject")],
+      },
+      {
+        label: "Langkah 3 · Benda datar dengan 〜枚",
+        hint: "Pada kalimat tindakan, jumlah + penghitung diletakkan setelah objek + を.",
+        reuse: ["Bab 4"],
+        japanese: [j("切手を", "object"), j(" 五枚", "quantity"), j(" 買いました。", "action")],
+        translation: [j("Saya", "complement"), j(" membeli", "action"), j(" lima lembar", "quantity"), j(" perangko.", "object")],
+      },
+      {
+        label: "Langkah 4 · Tanyakan jumlah orang",
+        hint: "Kata tanya jumlah orang adalah 何人, lalu akhiri dengan いますか.",
+        reuse: ["Bab 3", "Bab 10"],
+        japanese: [j("教室に", "location"), j(" 学生が", "subject"), j(" 何人", "question"), j(" いますか。", "qmark")],
+        translation: [j("Ada", "action"), j(" berapa orang", "question"), j(" pelajar", "subject"), j(" di kelas?", "location")],
+      },
+    ],
+  },
+
+  // Bab 11 — Posisi jumlah dalam kalimat
+  "11:1": {
+    intro: "Kata jumlah tidak selalu di depan; posisinya mengikuti jenis kalimatnya.",
+    steps: [
+      {
+        label: "Langkah 1 · Kalimat keberadaan",
+        hint: "Benda/orang + が + jumlah + あります／います.",
+        reuse: ["Bab 10"],
+        japanese: [j("本が", "subject"), j(" 三冊", "quantity"), j(" あります。", "action")],
+        translation: [j("Ada", "action"), j(" tiga", "quantity"), j(" buku.", "subject")],
+      },
+      {
+        label: "Langkah 2 · Tambah tempat",
+        hint: "Tempat + に diletakkan paling depan, lalu jumlah tetap setelah benda + が.",
+        reuse: ["Bab 2", "Bab 10"],
+        japanese: [j("机の上に", "location"), j(" 本が", "subject"), j(" 三冊", "quantity"), j(" あります。", "action")],
+        translation: [j("Di atas meja", "location"), j(" ada", "action"), j(" tiga", "quantity"), j(" buku.", "subject")],
+      },
+      {
+        label: "Langkah 3 · Kalimat tindakan",
+        hint: "Untuk kalimat tindakan: objek + を + jumlah + kata kerja.",
+        reuse: ["Bab 4"],
+        japanese: [j("切手を", "object"), j(" 五枚", "quantity"), j(" 買いました。", "action")],
+        translation: [j("Saya", "complement"), j(" membeli", "action"), j(" lima lembar", "quantity"), j(" perangko.", "object")],
+      },
+      {
+        label: "Langkah 4 · Jumlah menerangkan kata benda",
+        hint: "Jumlah + の menerangkan kata benda di belakangnya, misalnya 80円の切手.",
+        reuse: ["Bab 2"],
+        japanese: [j("80円の", "modifier"), j(" 切手を", "object"), j(" 一枚", "quantity"), j(" ください。", "action")],
+        translation: [j("Tolong beri", "action"), j(" saya", "complement"), j(" satu lembar", "quantity"), j(" perangko", "object"), j(" seharga 80 yen.", "modifier")],
+      },
+      {
+        label: "Langkah 5 · Tanyakan jumlah",
+        reuse: ["Bab 3", "Bab 10"],
+        japanese: [j("会議室に", "location"), j(" 何人", "question"), j(" いますか。", "qmark")],
+        translation: [j("Ada", "action"), j(" berapa orang", "question"), j(" di ruang rapat?", "location")],
+      },
+    ],
+  },
+
+  // Bab 11 — Frekuensi: periode + に + jumlah + 回
+  "11:2": {
+    intro: "Mulai dari kegiatan, lalu tambahkan berapa kali dan dalam periode apa.",
+    steps: [
+      {
+        label: "Langkah 1 · Kegiatan",
+        reuse: ["Bab 4"],
+        japanese: [j("テニスを", "object"), j(" します。", "action")],
+        translation: [j("Saya", "complement"), j(" bermain", "action"), j(" tenis.", "object")],
+      },
+      {
+        label: "Langkah 2 · Tambah frekuensi dan periode",
+        hint: "Periode + に menunjukkan “dalam ...”, lalu jumlah + 回 menunjukkan berapa kali.",
+        reuse: ["Bab 4"],
+        japanese: [j("一週間に", "time"), j(" 一回", "quantity"), j(" テニスを", "object"), j(" します。", "action")],
+        translation: [j("Saya", "complement"), j(" bermain", "action"), j(" tenis", "object"), j(" satu kali", "quantity"), j(" seminggu.", "time")],
+      },
+      {
+        label: "Langkah 3 · Ganti kegiatan dan periode",
+        japanese: [j("一か月に", "time"), j(" 二回", "quantity"), j(" 映画を", "object"), j(" 見ます。", "action")],
+        translation: [j("Saya", "complement"), j(" menonton", "action"), j(" film", "object"), j(" dua kali", "quantity"), j(" sebulan.", "time")],
+      },
+      {
+        label: "Langkah 4 · Tanyakan frekuensi",
+        hint: "Ganti jumlah dengan 何回, lalu akhiri dengan ますか.",
+        reuse: ["Bab 3"],
+        japanese: [j("一週間に", "time"), j(" 何回", "question"), j(" 日本語を", "object"), j(" 勉強しますか。", "action")],
+        translation: [j("Berapa kali", "question"), j(" seminggu", "time"), j(" kamu", "complement"), j(" belajar", "action"), j(" bahasa Jepang?", "object")],
+      },
+    ],
+  },
+
+  // Bab 11 — Durasi kegiatan
+  "11:3": {
+    intro: "Kegiatan diberi keterangan berapa lama, lalu ditambah tempat dan kebiasaan.",
+    steps: [
+      {
+        label: "Langkah 1 · Kegiatan",
+        reuse: ["Bab 4"],
+        japanese: [j("日本語を", "object"), j(" 勉強しました。", "action")],
+        translation: [j("Saya", "complement"), j(" belajar", "action"), j(" bahasa Jepang.", "object")],
+      },
+      {
+        label: "Langkah 2 · Tambah lama kegiatan",
+        hint: "Lama waktu diletakkan sebelum kata kerja, tanpa partikel.",
+        japanese: [j("三か月", "time"), j(" 日本語を", "object"), j(" 勉強しました。", "action")],
+        translation: [j("Saya", "complement"), j(" belajar", "action"), j(" bahasa Jepang", "object"), j(" selama tiga bulan.", "time")],
+      },
+      {
+        label: "Langkah 3 · Tambah tempat dengan で",
+        reuse: ["Bab 4"],
+        japanese: [j("日本で", "location"), j(" 三か月", "time"), j(" 日本語を", "object"), j(" 勉強しました。", "action")],
+        translation: [j("Saya", "complement"), j(" belajar", "action"), j(" bahasa Jepang", "object"), j(" selama tiga bulan", "time"), j(" di Jepang.", "location")],
+      },
+      {
+        label: "Langkah 4 · Ubah ke kebiasaan",
+        japanese: [j("毎日", "time"), j(" 二時間", "time"), j(" 日本語を", "object"), j(" 勉強します。", "action")],
+        translation: [j("Saya", "complement"), j(" belajar", "action"), j(" bahasa Jepang", "object"), j(" selama dua jam", "time"), j(" setiap hari.", "time")],
+      },
+    ],
+  },
+
+  // Bab 11 — A から B まで waktu かかります
+  "11:4": {
+    intro: "Mulai dari waktu tempuh, lalu lengkapi titik awal, tujuan, dan kendaraan.",
+    steps: [
+      {
+        label: "Langkah 1 · Waktu tempuh",
+        japanese: [j("七時間", "time"), j(" かかります。", "action")],
+        translation: [j("Perlu waktu", "action"), j(" tujuh jam.", "time")],
+      },
+      {
+        label: "Langkah 2 · Tambah titik awal dan tujuan",
+        hint: "Titik awal + から, titik akhir + まで, lalu waktu + かかります.",
+        japanese: [j("国から", "location"), j(" 日本まで", "destination"), j(" 七時間", "time"), j(" かかります。", "action")],
+        translation: [j("Dari negara asal", "location"), j(" ke Jepang", "destination"), j(" memerlukan waktu", "action"), j(" tujuh jam.", "time")],
+      },
+      {
+        label: "Langkah 3 · Tambah kendaraan",
+        hint: "Kendaraan/alat + で diletakkan sebelum lama waktu.",
+        reuse: ["Bab 5"],
+        japanese: [j("国から", "location"), j(" 日本まで", "destination"), j(" 飛行機で", "method"), j(" 七時間", "time"), j(" かかります。", "action")],
+        translation: [j("Dari negara asal", "location"), j(" ke Jepang", "destination"), j(" memerlukan waktu", "action"), j(" tujuh jam", "time"), j(" dengan pesawat.", "method")],
+      },
+      {
+        label: "Langkah 4 · Tambah kepemilikan",
+        reuse: ["Bab 2"],
+        japanese: [j("私の国から", "location"), j(" 日本まで", "destination"), j(" 飛行機で", "method"), j(" 七時間", "time"), j(" かかります。", "action")],
+        translation: [j("Dari negara", "location"), j(" saya", "modifier"), j(" ke Jepang", "destination"), j(" memerlukan waktu", "action"), j(" tujuh jam", "time"), j(" dengan pesawat.", "method")],
+      },
+      {
+        label: "Langkah 5 · Tanyakan lama perjalanan",
+        reuse: ["Bab 3"],
+        japanese: [j("家から", "location"), j(" 学校まで", "destination"), j(" どのくらい", "question"), j(" かかりますか。", "qmark")],
+        translation: [j("Berapa lama", "question"), j(" waktu yang diperlukan", "action"), j(" dari rumah", "location"), j(" ke sekolah?", "destination")],
+      },
+    ],
+  },
+
+  // Bab 11 — Kira-kira dengan ぐらい
+  "11:5": {
+    intro: "Tambahkan ぐらい untuk menyatakan perkiraan pada jumlah atau waktu.",
+    steps: [
+      {
+        label: "Langkah 1 · Waktu tempuh",
+        reuse: ["Bab 11"],
+        japanese: [j("十分", "time"), j(" かかります。", "action")],
+        translation: [j("Perlu waktu", "action"), j(" sepuluh menit.", "time")],
+      },
+      {
+        label: "Langkah 2 · Beri perkiraan",
+        hint: "Letakkan ぐらい setelah jumlah/satuan waktu.",
+        japanese: [j("十分ぐらい", "time"), j(" かかります。", "action")],
+        translation: [j("Perlu waktu", "action"), j(" sekitar sepuluh menit.", "time")],
+      },
+      {
+        label: "Langkah 3 · Gabungkan dengan pola から〜まで",
+        reuse: ["Bab 11"],
+        japanese: [j("駅から", "location"), j(" 学校まで", "destination"), j(" 二十分ぐらい", "time"), j(" かかります。", "action")],
+        translation: [j("Dari stasiun", "location"), j(" ke sekolah", "destination"), j(" perlu waktu", "action"), j(" sekitar dua puluh menit.", "time")],
+      },
+      {
+        label: "Langkah 4 · Perkiraan frekuensi",
+        reuse: ["Bab 11"],
+        japanese: [j("一週間に", "time"), j(" 二回ぐらい", "quantity"), j(" 映画を", "object"), j(" 見ます。", "action")],
+        translation: [j("Saya", "complement"), j(" menonton", "action"), j(" film", "object"), j(" sekitar dua kali", "quantity"), j(" seminggu.", "time")],
+      },
+      {
+        label: "Langkah 5 · Perkiraan jumlah orang",
+        reuse: ["Bab 11"],
+        japanese: [j("今日は", "time"), j(" 友達が", "subject"), j(" 五人ぐらい", "quantity"), j(" 来ます。", "action")],
+        translation: [j("Hari ini", "time"), j(" sekitar lima orang", "quantity"), j(" teman", "subject"), j(" akan datang.", "action")],
+      },
+    ],
+  },
+
+  // Bab 11 — Hanya dengan だけ
+  "11:6": {
+    intro: "Batasi benda atau jumlahnya dengan だけ.",
+    steps: [
+      {
+        label: "Langkah 1 · Kegiatan biasa",
+        reuse: ["Bab 4"],
+        japanese: [j("りんごを", "object"), j(" 買いました。", "action")],
+        translation: [j("Saya", "complement"), j(" membeli", "action"), j(" apel.", "object")],
+      },
+      {
+        label: "Langkah 2 · Batasi jumlahnya",
+        hint: "Jumlah + だけ diletakkan setelah objek + を.",
+        reuse: ["Bab 11"],
+        japanese: [j("りんごを", "object"), j(" 三つだけ", "quantity"), j(" 買いました。", "action")],
+        translation: [j("Saya", "complement"), j(" hanya", "quantity"), j(" membeli", "action"), j(" tiga buah", "quantity"), j(" apel.", "object")],
+      },
+      {
+        label: "Langkah 3 · Batasi bendanya",
+        hint: "Kata benda + だけ berarti “hanya ... itu saja”.",
+        japanese: [j("水だけ", "object"), j(" 飲みます。", "action")],
+        translation: [j("Saya", "complement"), j(" hanya", "quantity"), j(" minum", "action"), j(" air.", "object")],
+      },
+      {
+        label: "Langkah 4 · Batasi waktu",
+        reuse: ["Bab 11"],
+        japanese: [j("毎日", "time"), j(" 二時間だけ", "time"), j(" 勉強します。", "action")],
+        translation: [j("Saya", "complement"), j(" belajar", "action"), j(" hanya dua jam", "time"), j(" setiap hari.", "time")],
+      },
+      {
+        label: "Langkah 5 · Batasi topik",
+        reuse: ["Bab 1"],
+        japanese: [j("休みは", "topic"), j(" 日曜日だけ", "predicate"), j(" です。", "polite")],
+        translation: [j("Hari libur saya", "topic"), j(" hanya hari Minggu.", "predicate")],
+      },
+    ],
+  },
+
+  // Bab 12 — Bentuk lampau kata sifat dan kata benda
+  "12:0": {
+    intro: "Mulai dari kalimat keadaan, lalu ubah ke bentuk lampau positif dan negatif.",
+    steps: [
+      {
+        label: "Langkah 1 · KS-い lampau positif",
+        hint: "Untuk KS-い lampau positif, ganti い menjadi かったです.",
+        reuse: ["Bab 8"],
+        japanese: [j("昨日は", "time"), j(" 寒かったです。", "predicate")],
+        translation: [j("Kemarin", "time"), j(" dingin.", "predicate")],
+      },
+      {
+        label: "Langkah 2 · KS-い lampau negatif",
+        hint: "Untuk negatif lampau, ganti い menjadi くなかったです.",
+        japanese: [j("昨日は", "time"), j(" 寒くなかったです。", "predicate")],
+        translation: [j("Kemarin", "time"), j(" tidak dingin.", "predicate")],
+      },
+      {
+        label: "Langkah 3 · KS-な lampau positif",
+        hint: "KS-な + でした untuk lampau positif.",
+        japanese: [j("京都は", "topic"), j(" 静かでした。", "predicate")],
+        translation: [j("Kyoto", "topic"), j(" dulu", "complement"), j(" tenang.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Kata benda lampau positif",
+        hint: "Kata benda + でした.",
+        reuse: ["Bab 1"],
+        japanese: [j("昨日は", "time"), j(" 休みでした。", "predicate")],
+        translation: [j("Kemarin", "time"), j(" hari libur.", "predicate")],
+      },
+      {
+        label: "Langkah 5 · Gabungkan dengan の dan いい",
+        hint: "天気 (cuaca) + の, lalu いい berubah menjadi よかったです.",
+        reuse: ["Bab 2", "Bab 8"],
+        japanese: [j("昨日の", "modifier"), j(" 天気は", "topic"), j(" よかったです。", "predicate")],
+        translation: [j("Cuaca", "topic"), j(" kemarin", "modifier"), j(" bagus.", "predicate")],
+      },
+    ],
+  },
+
+  // Bab 12 — Perbandingan dengan より
+  "12:1": {
+    intro: "Mulai dari sifat dasarnya, lalu tambahkan pembanding dengan より.",
+    steps: [
+      {
+        label: "Langkah 1 · Sifat dasar",
+        reuse: ["Bab 8"],
+        japanese: [j("電車は", "topic"), j(" 速いです。", "predicate")],
+        translation: [j("Kereta", "topic"), j(" cepat.", "predicate")],
+      },
+      {
+        label: "Langkah 2 · Tambah pembanding",
+        hint: "N2 + より diletakkan sebelum kata sifat; dalam bahasa Indonesia menjadi “daripada N2”.",
+        japanese: [j("電車は", "topic"), j(" バスより", "relation"), j(" 速いです。", "predicate")],
+        translation: [j("Kereta", "topic"), j(" lebih cepat", "predicate"), j(" daripada bus.", "relation")],
+      },
+      {
+        label: "Langkah 3 · Ganti topik dan pembanding",
+        japanese: [j("新幹線は", "topic"), j(" バスより", "relation"), j(" 速いです。", "predicate")],
+        translation: [j("Shinkansen", "topic"), j(" lebih cepat", "predicate"), j(" daripada bus.", "relation")],
+      },
+      {
+        label: "Langkah 4 · Bandingkan musim",
+        japanese: [j("夏は", "topic"), j(" 冬より", "relation"), j(" 暑いです。", "predicate")],
+        translation: [j("Musim panas", "topic"), j(" lebih panas", "predicate"), j(" daripada musim dingin.", "relation")],
+      },
+      {
+        label: "Langkah 5 · Bandingkan waktu",
+        japanese: [j("今日は", "topic"), j(" 昨日より", "relation"), j(" 暖かいです。", "predicate")],
+        translation: [j("Hari ini", "topic"), j(" lebih hangat", "predicate"), j(" daripada kemarin.", "relation")],
+      },
+    ],
+  },
+
+  // Bab 12 — Perbandingan negatif dengan ほど
+  "12:2": {
+    intro: "Bentuk negatifnya dulu, lalu tambahkan N2 + ほど untuk arti “tidak se-...”.",
+    steps: [
+      {
+        label: "Langkah 1 · Sifat negatif",
+        hint: "KS-い negatif: hilangkan い lalu tambahkan くないです.",
+        reuse: ["Bab 8"],
+        japanese: [j("バスは", "topic"), j(" 速くないです。", "predicate")],
+        translation: [j("Bus", "topic"), j(" tidak cepat.", "predicate")],
+      },
+      {
+        label: "Langkah 2 · Tambah ほど",
+        hint: "N2 + ほど + sifat negatif berarti “tidak se-... N2”.",
+        japanese: [j("バスは", "topic"), j(" 新幹線ほど", "relation"), j(" 速くないです。", "predicate")],
+        translation: [j("Bus", "topic"), j(" tidak secepat", "predicate"), j(" Shinkansen.", "relation")],
+      },
+      {
+        label: "Langkah 3 · Contoh lain (KS-い)",
+        japanese: [j("この店は", "topic"), j(" 高くないです。", "predicate")],
+        translation: [j("Toko ini", "topic"), j(" tidak mahal.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Lengkapi dengan pembanding",
+        reuse: ["Bab 2"],
+        japanese: [j("この店は", "topic"), j(" あの店ほど", "relation"), j(" 高くないです。", "predicate")],
+        translation: [j("Toko ini", "topic"), j(" tidak semahal", "predicate"), j(" toko itu.", "relation")],
+      },
+      {
+        label: "Langkah 5 · KS-な dengan じゃありません",
+        reuse: ["Bab 8"],
+        japanese: [j("このホテルは", "topic"), j(" あのホテルほど", "relation"), j(" 便利じゃありません。", "predicate")],
+        translation: [j("Hotel ini", "topic"), j(" tidak sepraktis", "predicate"), j(" hotel itu.", "relation")],
+      },
+    ],
+  },
+
+  // Bab 12 — Memilih di antara dua hal dengan どちら
+  "12:3": {
+    intro: "Mulai dari menyatakan kesukaan, lalu tanyakan pilihan dan jawab dengan のほうが.",
+    steps: [
+      {
+        label: "Langkah 1 · Pernyataan kesukaan",
+        reuse: ["Bab 9"],
+        japanese: [j("コーヒーが", "subject"), j(" 好きです。", "predicate")],
+        translation: [j("Saya", "complement"), j(" suka", "predicate"), j(" kopi.", "subject")],
+      },
+      {
+        label: "Langkah 2 · Tanyakan pilihan",
+        hint: "N1 + と + N2 + と + どちらが ... ですか.",
+        reuse: ["Bab 3", "Bab 9"],
+        japanese: [
+          j("コーヒーと", "subject"),
+          j(" 紅茶と", "subject"),
+          j(" どちらが", "question"),
+          j(" 好きですか。", "predicate"),
+        ],
+        translation: [
+          j("Mana yang", "question"),
+          j(" lebih", "predicate"),
+          j(" kamu", "complement"),
+          j(" sukai,", "predicate"),
+          j(" kopi", "subject"),
+          j(" atau teh?", "subject"),
+        ],
+      },
+      {
+        label: "Langkah 3 · Jawab dengan のほうが",
+        hint: "Sebutkan pilihan + のほうが + sifat.",
+        japanese: [j("コーヒーのほうが", "subject"), j(" 好きです。", "predicate")],
+        translation: [j("Saya", "complement"), j(" lebih suka", "predicate"), j(" kopi.", "subject")],
+      },
+      {
+        label: "Langkah 4 · Jawab “keduanya”",
+        hint: "どちらも berarti “keduanya”.",
+        japanese: [j("どちらも", "subject"), j(" 好きです。", "predicate")],
+        translation: [j("Saya", "complement"), j(" suka", "predicate"), j(" keduanya.", "subject")],
+      },
+    ],
+  },
+
+  // Bab 12 — Superlatif dengan いちばん
+  "12:4": {
+    intro: "Tentukan kelompoknya, lalu pilih yang paling dengan いちばん.",
+    steps: [
+      {
+        label: "Langkah 1 · Suka sesuatu",
+        reuse: ["Bab 9"],
+        japanese: [j("マンゴーが", "subject"), j(" 好きです。", "predicate")],
+        translation: [j("Saya", "complement"), j(" suka", "predicate"), j(" mangga.", "subject")],
+      },
+      {
+        label: "Langkah 2 · Tambah kelompok",
+        hint: "Kelompok + で berarti “di antara ...”. ",
+        japanese: [j("果物で", "location"), j(" マンゴーが", "subject"), j(" 好きです。", "predicate")],
+        translation: [j("Di antara buah-buahan,", "location"), j(" saya", "complement"), j(" suka", "predicate"), j(" mangga.", "subject")],
+      },
+      {
+        label: "Langkah 3 · Tambah いちばん",
+        hint: "いちばん diletakkan sebelum kata sifat.",
+        japanese: [j("果物で", "location"), j(" マンゴーが", "subject"), j(" いちばん", "relation"), j(" 好きです。", "predicate")],
+        translation: [j("Di antara buah-buahan,", "location"), j(" saya", "complement"), j(" paling", "relation"), j(" suka", "predicate"), j(" mangga.", "subject")],
+      },
+      {
+        label: "Langkah 4 · Tanyakan yang paling",
+        reuse: ["Bab 3"],
+        japanese: [
+          j("クラスで", "location"),
+          j(" だれが", "question"),
+          j(" いちばん", "relation"),
+          j(" 背が高いですか。", "predicate"),
+        ],
+        translation: [
+          j("Siapa yang", "question"),
+          j(" paling", "relation"),
+          j(" tinggi", "predicate"),
+          j(" di kelas?", "location"),
+        ],
+      },
+      {
+        label: "Langkah 5 · Tanyakan waktu yang paling",
+        japanese: [
+          j("一年で", "location"),
+          j(" いつが", "question"),
+          j(" いちばん", "relation"),
+          j(" 暑いですか。", "predicate"),
+        ],
+        translation: [
+          j("Dalam setahun,", "location"),
+          j(" kapan", "question"),
+          j(" paling", "relation"),
+          j(" panas?", "predicate"),
+        ],
+      },
+    ],
+  },
+
+  // Bab 12 — Masih / belum dengan まだ
+  "12:5": {
+    intro: "Tambahkan まだ pada kalimat positif atau negatif untuk nuansa “masih” atau “belum”.",
+    steps: [
+      {
+        label: "Langkah 1 · Kalimat keadaan",
+        reuse: ["Bab 8"],
+        japanese: [j("寒いです。", "predicate")],
+        translation: [j("Dingin.", "predicate")],
+      },
+      {
+        label: "Langkah 2 · Masih ...",
+        hint: "まだ + kalimat positif = masih ...",
+        japanese: [j("まだ", "relation"), j(" 寒いです。", "predicate")],
+        translation: [j("Masih", "relation"), j(" dingin.", "predicate")],
+      },
+      {
+        label: "Langkah 3 · Belum ...",
+        hint: "まだ + kalimat negatif = belum ...",
+        japanese: [j("まだ", "relation"), j(" 暑くないです。", "predicate")],
+        translation: [j("Belum", "relation"), j(" panas.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Belum melakukan sesuatu",
+        reuse: ["Bab 1", "Bab 4"],
+        japanese: [j("兄は", "topic"), j(" まだ", "relation"), j(" 帰っていません。", "action")],
+        translation: [j("Kakak laki-laki saya", "topic"), j(" belum", "relation"), j(" pulang.", "action")],
+      },
+      {
+        label: "Langkah 5 · Masih menjadi sesuatu",
+        reuse: ["Bab 1"],
+        japanese: [j("まだ", "relation"), j(" 学生です。", "predicate")],
+        translation: [j("Saya", "complement"), j(" masih", "relation"), j(" pelajar.", "predicate")],
+      },
+    ],
+  },
 };
 
 export function getSentenceBuild(key: string): GrammarSentenceBuild | undefined {
