@@ -9,6 +9,78 @@ const ROLES: Record<string, GrammarRole> = {
 };
 
 export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
+  "2:1": [
+    [
+      "[t:これは][p:本][q:ですか]、[p:雑誌][q:ですか]。",
+      "[t:Ini] [p:buku] [q:atau] [p:majalah] [q:?]"
+    ],
+    [
+      "[p:本][e:です]。",
+      "[p:Buku]."
+    ],
+    [
+      "[t:これは][p:本][q:ですか]、[p:新聞][q:ですか]。",
+      "[t:Ini] [p:buku] [q:atau] [p:koran] [q:?]"
+    ],
+    [
+      "[t:それは][p:辞書][q:ですか]、[p:ノート][q:ですか]。",
+      "[t:Itu] [p:kamus] [q:atau] [p:buku catatan] [q:?]"
+    ]
+  ],
+  "3:1": [
+    [
+      "[t:トイレは][l:あそこ][e:です]。",
+      "[t:Toilet] [c:ada] [l:di sana]."
+    ],
+    [
+      "[t:銀行は][q:どこですか]。",
+      "[q:Di mana] [t:bank]?"
+    ],
+    [
+      "[t:郵便局は][l:あそこ][e:です]。",
+      "[t:Kantor pos] [c:ada] [l:di sana]."
+    ],
+    [
+      "[t:エレベーターは][q:どこですか]。",
+      "[q:Di mana] [t:lift]?"
+    ]
+  ],
+  "3:2": [
+    [
+      "[t:電話は][l:二階][e:です]。",
+      "[t:Telepon] [c:ada] [l:di lantai dua]."
+    ],
+    [
+      "[t:事務所は][l:あそこ][e:です]。",
+      "[t:Kantor] [c:ada] [l:di sana]."
+    ],
+    [
+      "[t:エレベーターは][l:三階][e:です]。",
+      "[t:Lift] [c:ada] [l:di lantai tiga]."
+    ],
+    [
+      "[t:事務所は][l:二階][e:です]。",
+      "[t:Kantor] [c:ada] [l:di lantai dua]."
+    ]
+  ],
+  "3:3": [
+    [
+      "[t:受付は][l:こちら][e:です]。",
+      "[t:Resepsionis] [c:ada] [l:di sebelah sini]."
+    ],
+    [
+      "[t:お手洗いは][l:あちら][e:です]。",
+      "[t:Toilet] [c:ada] [l:di sebelah sana]."
+    ],
+    [
+      "[t:出口は][l:こちら][e:です]。",
+      "[t:Pintu keluar] [c:ada] [l:di sebelah sini]."
+    ],
+    [
+      "[t:銀行は][l:こちら][e:です]。",
+      "[t:Bank] [c:ada] [l:di sebelah sini]."
+    ]
+  ],
   "11:0": [
     [
       "[s:りんごが][n:三つ][a:あります]。",
@@ -3375,8 +3447,20 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "2:0": [
     [
-      "[t:それは][r:田中さんの][p:傘です]。",
+      "[t:これは][p:本][e:です]。",
+      "[t:Ini] [p:buku]."
+    ],
+    [
+      "[t:それは][r:田中さんの][p:傘][e:です]。",
       "[t:Itu] [p:payung] [r:milik Tanaka]."
+    ],
+    [
+      "[t:あれは][p:学校][e:です]。",
+      "[t:Itu di sana] [e:adalah] [p:sekolah]."
+    ],
+    [
+      "[t:これは][p:鞄][e:です]。",
+      "[t:Ini] [p:tas]."
     ]
   ],
   "2:2": [
@@ -3453,14 +3537,30 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "3:0": [
     [
-      "[t:ここは][r:日本語の][p:教室です]。",
-      "[t:Di sini] [p:ruang kelas] [r:bahasa Jepang]."
+      "[l:ここは][p:教室][e:です]。",
+      "[l:Di sini] [p:ruang kelas]."
+    ],
+    [
+      "[l:そこは][p:食堂][e:です]。",
+      "[l:Di situ] [p:kantin]."
+    ],
+    [
+      "[l:あそこは][p:図書館][e:です]。",
+      "[l:Di sana] [p:perpustakaan]."
+    ],
+    [
+      "[l:ここは][r:日本語の][p:教室][e:です]。",
+      "[l:Di sini] [p:ruang kelas] [r:bahasa Jepang]."
     ]
   ],
   "3:4": [
     [
       "[t:これは][q:どこの][p:時計ですか]。",
       "[p:Jam] [t:ini] [q:berasal dari negara mana]?"
+    ],
+    [
+      "[r:日本の][p:時計][e:です]。",
+      "[p:Jam] [r:Jepang]."
     ],
     [
       "[x:この][t:車は][q:どこの車ですか]。",
@@ -3495,12 +3595,16 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[q:Berapa harga] [t:kamus] [x:ini]?"
     ],
     [
-      "[x:その][t:時計は][n:二万円です]。",
-      "[t:Jam] [x:itu] harganya [n:20.000 yen]."
+      "[n:三千円][e:です]。",
+      "[c:Harganya] [n:3.000 yen]."
     ],
     [
-      "[x:この][t:傘は][n:五千円です]。",
-      "[t:Payung] [x:ini] harganya [n:5.000 yen]."
+      "[x:その][t:時計は][n:二万円][e:です]。",
+      "[t:Jam] [x:itu] [c:harganya] [n:20.000 yen]."
+    ],
+    [
+      "[x:この][t:傘は][n:五千円][e:です]。",
+      "[t:Payung] [x:ini] [c:harganya] [n:5.000 yen]."
     ]
   ],
   "5:0": [
