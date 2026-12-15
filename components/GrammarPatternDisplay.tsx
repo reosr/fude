@@ -1541,23 +1541,21 @@ export default function GrammarPatternDisplay({
                       api={api}
                     />
                     <div className="flex w-max shrink-0 flex-col items-center gap-0">
-                      <ColorSegments
-                        segments={visual.formulaChoice.alternatives[0] ?? []}
-                        size="formula"
-                        compact
-                        scope="formula-choice-first"
-                        link={link}
-                        api={api}
-                      />
-                      <span aria-hidden="true" className="my-0.5 h-px w-4/5 bg-white/[0.32]" />
-                      <ColorSegments
-                        segments={visual.formulaChoice.alternatives[1] ?? []}
-                        size="formula"
-                        compact
-                        scope="formula-choice-second"
-                        link={link}
-                        api={api}
-                      />
+                      {visual.formulaChoice.alternatives.map((alternative, alternativeIndex) => (
+                        <div key={alternativeIndex} className="flex w-full flex-col items-center">
+                          {alternativeIndex > 0 && (
+                            <span aria-hidden="true" className="my-0.5 h-px w-4/5 bg-white/[0.32]" />
+                          )}
+                          <ColorSegments
+                            segments={alternative}
+                            size="formula"
+                            compact
+                            scope={"formula-choice-alternative-" + alternativeIndex}
+                            link={link}
+                            api={api}
+                          />
+                        </div>
+                      ))}
                     </div>
                   </div>
                 ) : visual?.formulaRows?.length ? (
