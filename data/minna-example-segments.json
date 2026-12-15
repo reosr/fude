@@ -2457,39 +2457,67 @@
   },
   "48:0:0": {
     "jp": "topic:先生は|relation:学生に|object:本を|action:読ませました。",
-        "id": "topic:Guru|action: menyuruh|relation: murid|action: membaca|object: buku."
+    "id": "topic:Guru|action: menyuruh|relation: murid|action: membaca|object: buku."
   },
   "48:0:1": {
     "jp": "topic:母は|object:子どもを|location:外で|action:遊ばせました。",
-        "id": "topic:Ibu|action: membiarkan|object: anak|action: bermain|location: di luar."
+    "id": "topic:Ibu|action: membiarkan|object: anak|action: bermain|location: di luar."
   },
   "48:0:2": {
     "jp": "topic:部長は|object:田中さんを|destination:大阪へ|action:出張させます。",
-        "id": "topic:Kepala bagian|action: menyuruh|object: Tanaka|action: melakukan|destination: perjalanan dinas ke Osaka."
+    "id": "topic:Kepala bagian|action: menyuruh|object: Tanaka|action: melakukan|destination: perjalanan dinas ke Osaka."
   },
   "48:0:3": {
     "jp": "topic:母は|relation:娘に|object:ピアノを|action:習わせています。",
-        "id": "topic:Ibu|action: menyuruh/mengizinkan|relation: anak perempuannya|action: belajar|object: piano."
+    "id": "topic:Ibu|action: menyuruh/mengizinkan|relation: anak perempuannya|action: belajar|object: piano."
   },
   "48:0:4": {
     "jp": "topic:先生は|object:学生を|action:立たせました。",
-        "id": "topic:Guru|action: menyuruh|object: murid|action: berdiri."
+    "id": "topic:Guru|action: menyuruh|object: murid|action: berdiri."
   },
   "48:0:5": {
     "jp": "topic:父は|relation:弟に|object:部屋を|action:掃除させました。",
-        "id": "topic:Ayah|action: menyuruh|relation: adik laki-laki|action: membersihkan|object: kamar."
+    "id": "topic:Ayah|action: menyuruh|relation: adik laki-laki|action: membersihkan|object: kamar."
   },
   "48:0:6": {
     "jp": "topic:社長は|object:社員を|action:休ませました。",
-        "id": "topic:Direktur|action: mengizinkan|object: karyawan|action: beristirahat."
+    "id": "topic:Direktur|action: mengizinkan|object: karyawan|action: beristirahat."
   },
   "48:0:7": {
     "jp": "topic:母は|relation:子どもに|object:野菜を|action:食べさせました。",
-        "id": "topic:Ibu|action: menyuruh/membiarkan|relation: anak|action: makan|object: sayur."
+    "id": "topic:Ibu|action: menyuruh/membiarkan|relation: anak|action: makan|object: sayur."
   },
   "48:0:8": {
     "jp": "topic:先生は|object:留学生を|destination:教室へ|action:来させました。",
-        "id": "topic:Guru|action: menyuruh|object: mahasiswa asing|action: datang|destination: ke kelas."
+    "id": "topic:Guru|action: menyuruh|object: mahasiswa asing|action: datang|destination: ke kelas."
+  },
+  "48:1:0": {
+    "jp": "polite:すみませんが、|time:今日は|modifier:早く|action:帰らせて|polite:いただけませんか。",
+    "id": "polite:Maaf, bisakah Anda mengizinkan saya|action: pulang|modifier: lebih awal|time: hari ini?"
+  },
+  "48:1:1": {
+    "jp": "time:あした、|action:休ませて|polite:いただけませんか。",
+    "id": "polite:Bisakah saya meminta izin|action: untuk libur|time: besok?"
+  },
+  "48:1:2": {
+    "jp": "modifier:この|topic:仕事は|relation:わたしに|action:やらせて|polite:ください。",
+    "id": "polite:Tolong izinkan|relation: saya yang|action: mengerjakan|topic: pekerjaan ini."
+  },
+  "48:1:3": {
+    "jp": "modifier:少し|action:説明させて|polite:いただけませんか。",
+    "id": "polite:Bisakah saya diberi kesempatan|action: untuk menjelaskan|modifier: sebentar?"
+  },
+  "48:1:4": {
+    "jp": "modifier:先に|action:帰らせて|polite:ください。",
+    "id": "polite:Tolong izinkan saya|action: pulang|modifier: lebih dahulu."
+  },
+  "48:1:5": {
+    "jp": "polite:すみませんが、|modifier:少し|object:意見を|action:言わせて|polite:いただけませんか。",
+    "id": "polite:Maaf, bisakah Anda mengizinkan saya|action: menyampaikan|object: pendapat|modifier: sebentar?"
+  },
+  "48:1:6": {
+    "jp": "modifier:この|object:部分を|action:確認させて|polite:ください。",
+    "id": "polite:Tolong izinkan saya|action: memeriksa|object: bagian ini."
   },
   "48:2:0": {
     "jp": "topic:わたしは|time:子どものとき、|time:毎日|object:野菜を|action:食べさせられました。",
