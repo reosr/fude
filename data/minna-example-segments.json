@@ -3391,9 +3391,141 @@
     "jp": "topic:学生は|subject:先生に|object:漢字を|modifier:何度も|action:書かされました。",
     "id": "topic:Murid|action: dipaksa|subject: guru|action: menulis|object: kanji|modifier: berkali-kali."
   },
+  "49:0:0": {
+    "jp": "topic:先生は|time:明日|action:来られます。",
+    "id": "subject:Guru|action: akan datang|time: besok."
+  },
+  "49:0:1": {
+    "jp": "topic:社長は|time:もう|action:帰られました。",
+    "id": "subject:Direktur|time: sudah|action: pulang."
+  },
+  "49:0:2": {
+    "jp": "topic:先生は|object:本を|action:お読みになります。",
+    "id": "subject:Guru|action: membaca|object: buku."
+  },
+  "49:0:3": {
+    "jp": "topic:お客様は|object:こちらの席を|action:ご利用になります。",
+    "id": "subject:Tamu|action: menggunakan|object: tempat duduk ini."
+  },
+  "49:0:4": {
+    "jp": "topic:部長は|question:何時に|action:出かけられますか。",
+    "id": "question:Pukul berapa|subject: kepala bagian|action: akan berangkat?"
+  },
+  "49:0:5": {
+    "jp": "complement:どうぞ|location:こちらで|action:お待ちください。",
+    "id": "complement:Silakan|action: tunggu|location: di sini."
+  },
+  "49:0:6": {
+    "jp": "object:こちらの資料を|action:ご確認ください。",
+    "id": "complement:Silakan|action: periksa|object: dokumen ini."
+  },
+  "49:1:0": {
+    "jp": "topic:先生は|question:何時に|action:来られますか。",
+    "id": "question:Pukul berapa|subject: guru|action: akan datang?"
+  },
+  "49:1:1": {
+    "jp": "topic:社長は|time:毎朝|object:コーヒーを|action:飲まれます。",
+    "id": "subject:Direktur|action: minum|object: kopi|time: setiap pagi."
+  },
+  "49:1:2": {
+    "jp": "topic:部長は|modifier:新しい|object:計画を|action:説明されました。",
+    "id": "subject:Kepala bagian|action: menjelaskan|object: rencana baru."
+  },
+  "49:1:3": {
+    "jp": "topic:先生は|object:その本を|action:読まれました。",
+    "id": "subject:Guru|action: membaca|object: buku itu."
+  },
+  "49:1:4": {
+    "jp": "topic:社長は|time:来週|action:出張されます。",
+    "id": "subject:Direktur|action: akan melakukan perjalanan dinas|time: minggu depan."
+  },
+  "49:1:5": {
+    "jp": "topic:お客様は|time:もう|action:帰られました。",
+    "id": "subject:Tamu|time: sudah|action: pulang."
+  },
   "49:1:6": {
     "jp": "topic:先生は|time:もう|object:昼ご飯を|action:食べられました。",
     "id": "topic:Guru|time: sudah|action: makan|object: siang."
+  },
+  "49:2:0": {
+    "jp": "topic:先生は|time:もう|action:お帰りになりました。",
+    "id": "subject:Guru|time: sudah|action: pulang."
+  },
+  "49:2:1": {
+    "jp": "topic:社長は|object:新聞を|action:お読みになります。",
+    "id": "subject:Direktur|action: membaca|object: koran."
+  },
+  "49:2:2": {
+    "jp": "topic:お客様は|object:この部屋を|action:ご利用になります。",
+    "id": "subject:Tamu|action: menggunakan|object: ruangan ini."
+  },
+  "49:2:3": {
+    "jp": "topic:部長は|question:何時ごろ|action:お出かけになりますか。",
+    "id": "question:Kira-kira pukul berapa|subject: kepala bagian|action: akan berangkat?"
+  },
+  "49:2:4": {
+    "jp": "topic:先生は|object:こちらの資料を|action:お使いになりますか。",
+    "id": "question:Apakah|subject: guru|action: akan menggunakan|object: dokumen ini?"
+  },
+  "49:2:5": {
+    "jp": "topic:お客様は|question:何時ごろ|action:お帰りになりますか。",
+    "id": "question:Kira-kira pukul berapa|subject: tamu|action: akan pulang?"
+  },
+  "49:2:6": {
+    "jp": "topic:先生は|object:この資料を|action:お読みになります。",
+    "id": "subject:Guru|action: membaca|object: dokumen ini."
+  },
+  "49:3:0": {
+    "jp": "topic:先生は|time:今|location:事務所に|predicate:いらっしゃいます。",
+    "id": "subject:Guru|time: sekarang|predicate: berada|location: di kantor."
+  },
+  "49:3:1": {
+    "jp": "topic:社長は|question:何を|action:召し上がりますか。",
+    "id": "subject:Direktur|action: ingin makan|question: apa?"
+  },
+  "49:3:2": {
+    "jp": "topic:先生は|modifier:そう|action:おっしゃいました。",
+    "id": "subject:Guru|action: mengatakan|modifier: demikian."
+  },
+  "49:3:3": {
+    "jp": "topic:社長は|object:この写真を|action:ご覧になりました。",
+    "id": "subject:Direktur|action: melihat|object: foto ini."
+  },
+  "49:3:4": {
+    "jp": "topic:部長は|time:明日|action:出張なさいます。",
+    "id": "subject:Kepala bagian|action: akan melakukan perjalanan dinas|time: besok."
+  },
+  "49:3:5": {
+    "jp": "topic:先生は|object:新しい学生を|action:ご存じですか。",
+    "id": "question:Apakah|subject: guru|action: mengenal|object: siswa baru itu?"
+  },
+  "49:3:6": {
+    "jp": "topic:社長は|time:もう|action:お休みになりました。",
+    "id": "subject:Direktur|time: sudah|action: beristirahat/tidur."
+  },
+  "49:4:0": {
+    "jp": "location:こちらで|quantity:少々|action:お待ちください。",
+    "id": "complement:Silakan|action: tunggu|quantity: sebentar|location: di sini."
+  },
+  "49:4:1": {
+    "jp": "object:この資料を|action:ご覧ください。",
+    "id": "complement:Silakan|action: lihat|object: dokumen ini."
+  },
+  "49:4:2": {
+    "jp": "object:お名前と電話番号を|action:ご記入ください。",
+    "id": "complement:Silakan|action: isi|object: nama dan nomor telepon Anda."
+  },
+  "49:4:3": {
+    "jp": "destination:お席に|action:お戻りください。",
+    "id": "complement:Silakan|action: kembali|destination: ke tempat duduk Anda."
+  },
+  "49:4:4": {
+    "jp": "topic:お荷物は|location:こちらに|action:お置きください。",
+    "id": "complement:Silakan|action: letakkan|object: barang bawaan Anda|location: di sini."
+  },
+  "49:4:5": {
+    "jp": "object:お手元の資料を|action:ご確認ください。",
+    "id": "complement:Silakan|action: periksa|object: dokumen yang ada di tangan Anda."
   },
   "49:4:6": {
     "jp": "destination:こちらの申込書に|object:必要なことを|action:ご記入ください。",
