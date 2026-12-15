@@ -625,10 +625,9 @@ const AMARI_NEGATIVE_PREDICATE =
 
 /** Gabungkan segmen sejenis tanpa menempelkan penutup sopan ke kata sebelumnya. */
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
-  const normalized = segments.flatMap((segment) => {
-    const endings = segment.whole ? splitWholeCopulaEnding(segment) : splitQuestionMark(segment);
-    return endings.flatMap((ending) => splitAttachedParticle(ending));
-  });
+  const normalized = segments.flatMap((segment) =>
+    segment.whole ? splitWholeCopulaEnding(segment) : splitQuestionMark(segment),
+  );
   const out: GrammarColorSegment[] = [];
 
   for (let i = 0; i < normalized.length; i += 1) {
@@ -2151,7 +2150,6 @@ function TeFormTransformationTable({
                 .replace(/^Kelompok I:\s*/u, "Akhiran pangkal: ")
                 .replace(/^Kelompok II:\s*Ichidan$/u, "Aturan umum")
                 .replace(/^Kelompok III:\s*tidak beraturan$/u, "Bentuk khusus");
-              const isException = label.startsWith("Pengecualian");
               const examples = (row[2] ?? "")
                 .split(/\r?\n/u)
                 .map((example) => example.trim())
