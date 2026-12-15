@@ -119,6 +119,8 @@ type GrammarPatternDisplayProps = {
   visual?: GrammarPatternVisual;
   /** Kamus kecil (mis. kosakata bab) agar tooltip bisa menjelaskan arti kata yang di-hover. */
   glossary?: GrammarGlossaryEntry[];
+  /** Sembunyikan daftar contoh terpisah saat contoh yang sama sudah ditampilkan dalam tabel khusus. */
+  hideExamples?: boolean;
   className?: string;
 };
 
@@ -2248,11 +2250,12 @@ export default function GrammarPatternDisplay({
   dialogue = [],
   visual,
   glossary,
+  hideExamples = false,
   className = "",
 }: GrammarPatternDisplayProps) {
   const openingText = intro ?? explanation;
-  const firstExample = examples[0];
-  const additionalExamples = examples.slice(1);
+  const firstExample = hideExamples ? undefined : examples[0];
+  const additionalExamples = hideExamples ? [] : examples.slice(1);
   const visualExplanations = getCompleteVisualExplanations(visual);
   const hasWordPairs = (visual?.examples ?? []).some((item) => {
     const hasExplicitPairs = [...(item.japanese ?? []), ...(item.translation ?? [])]
@@ -2581,7 +2584,7 @@ export default function GrammarPatternDisplay({
         </section>
       )}
 
-      {(usedRoles.length > 0 || hasWordPairs) && (
+      {!hideExamples && (usedRoles.length > 0 || hasWordPairs) && (
         <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} hasUnmatched={hasUnmatched} hasWordPairs={hasWordPairs} />
       )}
 
