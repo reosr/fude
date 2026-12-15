@@ -3961,10 +3961,10 @@ const MINNA_ADJECTIVE_PAST_TABLE = formulaTable(
   "Tabel perubahan kata sifat dan kata benda ke bentuk lampau",
   ["Jenis kata", "Positif lampau", "Negatif lampau", "Contoh"],
   [
-    ["KS-い", "Hilangkan い + かったです", "Hilangkan い + くなかったです", "高い → 高かったです\n高い → 高くなかったです"],
-    ["KS-な", "Tambahkan でした", "Tambahkan じゃありませんでした／ではありませんでした", "静か → 静かでした\n静か → 静かじゃありませんでした"],
-    ["Kata benda", "Tambahkan でした", "Tambahkan じゃありませんでした／ではありませんでした", "学生 → 学生でした\n学生 → 学生じゃありませんでした"],
-    ["Pengecualian いい", "Berubah menjadi よかったです", "Berubah menjadi よくなかったです", "いい → よかったです\nいい → よくなかったです"],
+    ["KS-い", "Hilangkan い + かったです", "Hilangkan い + くなかったです", "高い → 高かったです\n安い → 安かったです\nおもしろい → おもしろかったです\n高い → 高くなかったです\n安い → 安くなかったです"],
+    ["KS-な", "Tambahkan でした", "Tambahkan じゃありませんでした／ではありませんでした", "静か → 静かでした\n便利 → 便利でした\n元気 → 元気でした\n静か → 静かじゃありませんでした\n便利 → 便利じゃありませんでした"],
+    ["Kata benda", "Tambahkan でした", "Tambahkan じゃありませんでした／ではありませんでした", "学生 → 学生でした\n先生 → 先生でした\n休み → 休みでした\n学生 → 学生じゃありませんでした\n休み → 休みじゃありませんでした"],
+    ["Pengecualian いい", "Berubah menjadi よかったです", "Berubah menjadi よくなかったです", "いい → よかったです\n天気がよかったです。\nいい → よくなかったです\n試験はよくなかったです。"],
   ],
   "KS-い berbeda dari KS-な dan kata benda. Untuk KS-い, perubahan terjadi pada akhiran い; KS-な dan kata benda memakai でした／じゃありませんでした.",
 );
@@ -4122,12 +4122,12 @@ const MINNA_HONORIFIC_REQUEST_TABLE = formulaTable(
 
 const MINNA_CAUSATIVE_REQUEST_TABLE = formulaTable(
   "Cara menyusun permintaan izin dengan bentuk kausatif",
-  ["Langkah", "Proses", "Hasil"],
+  ["Kelompok", "Cara membentuk", "Contoh sampai bentuk て"],
   [
-    ["1. Bentuk kausatif", "休む (Kelompok I): ubah bunyi akhir む menjadi ま + せる, lalu bentuk sopan", "休む → 休ませる → 休ませます"],
-    ["2. Ubah bentuk kausatif ke bentuk て", "休ませます → hilangkan ます + て", "休ませて"],
-    ["3. Tambahkan ungkapan permintaan", "休ませて + いただけませんか／ください", "休ませていただけませんか\n休ませてください"],
-    ["Contoh dalam kalimat", "明日 + 休ませて + いただけませんか", "明日休ませていただけませんか。"],
+    ["Kelompok I", "Bentuk kamus: ubah bunyi akhir ke baris あ + せる. Lalu buat bentuk て.", "休む → 休ませる → 休ませて\n読む → 読ませる → 読ませて\n待つ → 待たせる → 待たせて"],
+    ["Kelompok II", "Hilangkan る + させる, lalu buat bentuk て.", "食べる → 食べさせる → 食べさせて\n見る → 見させる → 見させて"],
+    ["Kelompok III", "Gunakan bentuk khusus, lalu buat bentuk て.", "する → させる → させて\n来る → 来させる → 来させて"],
+    ["Pilih ungkapan permintaan", "Tambahkan salah satu penutup setelah bentuk て.", "休ませていただけませんか。\n休ませてください。\n読ませていただけませんか。"],
   ],
   "Urutannya harus dua tahap: bentuk kausatif dahulu, baru bentuk て. Setelah itu tambahkan いただけませんか (lebih halus) atau ください (lebih langsung).",
 );
@@ -4146,9 +4146,9 @@ const MINNA_HONORIFIC_FORM_TABLE = formulaTable(
   "Tabel membentuk bahasa hormat お／ご～になります",
   ["Jenis kata kerja", "Langkah membentuk", "Contoh"],
   [
-    ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu になります.", "読みます → 読み → お読みになります\n帰ります → 帰り → お帰りになります"],
-    ["Kata kerja berbasis kata benda + します", "Gunakan ご + kata benda verbal + になります jika ungkapannya lazim.", "利用します → ご利用になります"],
-    ["Kata kerja khusus", "Gunakan bentuk hormat khusus; jangan dipaksakan ke pola produktif.", "行く／来る → いらっしゃいます\n食べる／飲む → 召し上がります"],
+    ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu になります.", "読みます → 読み → お読みになります\n帰ります → 帰り → お帰りになります\n書きます → 書き → お書きになります\n待ちます → 待ち → お待ちになります"],
+    ["Kata kerja berbasis kata benda + します", "Gunakan ご + kata benda verbal + になります jika ungkapannya lazim.", "利用します → ご利用になります\n確認します → ご確認になります\n説明します → ご説明になります"],
+    ["Kata kerja khusus", "Gunakan bentuk hormat khusus; jangan dipaksakan ke pola produktif.", "行く／来る／いる → いらっしゃいます\n食べる／飲む → 召し上がります\n言う → おっしゃいます\n見る → ご覧になります"],
   ],
   "Tidak semua kata kerja cocok dengan pola お／ご～になります. Kata kerja khusus seperti いらっしゃいます dan 召し上がります harus dipelajari sebagai bentuk tersendiri.",
 );
@@ -4157,9 +4157,9 @@ const MINNA_HUMBLE_FORM_TABLE = formulaTable(
   "Tabel membentuk bahasa rendah hati お／ご～します",
   ["Jenis kata", "Langkah membentuk", "Contoh"],
   [
-    ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu します.", "持ちます → 持ち → お持ちします\n調べます → 調べ → お調べします"],
-    ["Kata benda verbal", "Gunakan ご + kata benda verbal + します jika ungkapannya lazim.", "案内します → ご案内します\n連絡します → ご連絡します"],
-    ["Bentuk lebih formal", "Ganti します dengan いたします pada ungkapan yang sesuai.", "お送りします → お送りいたします\nご説明します → ご説明いたします"],
+    ["Kata kerja Jepang", "Ambil pangkal bentuk ます, tambahkan お di depan, lalu します.", "持ちます → 持ち → お持ちします\n調べます → 調べ → お調べします\n送ります → 送り → お送りします\n届けます → 届け → お届けします"],
+    ["Kata benda verbal", "Gunakan ご + kata benda verbal + します jika ungkapannya lazim.", "案内します → ご案内します\n連絡します → ご連絡します\n説明します → ご説明します\n紹介します → ご紹介します"],
+    ["Bentuk lebih formal", "Ganti します dengan いたします pada ungkapan yang sesuai.", "お送りします → お送りいたします\nご説明します → ご説明いたします\nご案内します → ご案内いたします"],
   ],
   "Gunakan pola ini untuk tindakan pembicara atau kelompok pembicara sendiri saat berhubungan dengan pihak yang dihormati. Untuk kata kerja tertentu, bentuk rendah hati khusus lebih alami.",
 );
