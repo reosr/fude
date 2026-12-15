@@ -4776,7 +4776,7 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
       {
         label: "Langkah 2 · Menuntaskan buku",
         reuse: ["Bab 14"],
-        japanese: [j("この", "modifier"), j(" 本は", "tooltip"), j(" 今日", "time"), j(" 読んでしまいます。", "action")],
+        japanese: [j("この", "modifier"), j(" 本は", "topic"), j(" 今日", "time"), j(" 読んでしまいます。", "action")],
         translation: [j("Saya", "complement"), j(" akan menuntaskan", "action"), j(" membaca", "action"), j(" buku", "object"), j(" ini", "modifier"), j(" hari ini.", "time")],
       },
       {
@@ -6373,6 +6373,674 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
         label: "Langkah 4 · Sudah mencoba aplikasi baru",
         japanese: [j("新しい", "modifier"), j(" アプリを", "object"), j(" 使ってみました。", "action")],
         translation: [j("Saya", "complement"), j(" sudah mencoba", "action"), j(" menggunakan", "action"), j(" aplikasi", "object"), j(" baru.", "modifier")],
+      },
+    ],
+  },
+
+  // ===== Bab 41–50 =====
+
+  // Bab 41 — N1はN2に/からN3をいただきます
+  "41:0": {
+    intro: "いただきます adalah bentuk rendah hati dari もらいます untuk menerima dari orang yang dihormati.",
+    steps: [
+      {
+        label: "Langkah 1 · Menerima buku dari Tanaka",
+        reuse: ["Bab 24"],
+        japanese: [j("わたしは", "topic"), j(" 田中さんに", "relation"), j(" 本を", "object"), j(" いただきました。", "action")],
+        translation: [j("Saya", "topic"), j(" menerima", "action"), j(" buku", "object"), j(" dari Tanaka.", "relation")],
+      },
+      {
+        label: "Langkah 2 · Menerima kamus dari guru",
+        japanese: [j("わたしは", "topic"), j(" 先生から", "relation"), j(" 辞書を", "object"), j(" いただきました。", "action")],
+        translation: [j("Saya", "topic"), j(" menerima", "action"), j(" kamus", "object"), j(" dari guru.", "relation")],
+      },
+      {
+        label: "Langkah 3 · Barang pemberian direktur",
+        reuse: ["Bab 19"],
+        japanese: [j("この", "modifier"), j(" 時計は", "topic"), j(" 社長に", "relation"), j(" いただいた", "modifier"), j(" ものです。", "predicate")],
+        translation: [j("Jam", "topic"), j(" ini", "modifier"), j(" adalah", "polite"), j(" barang", "predicate"), j(" yang", "modifier"), j(" saya", "complement"), j(" terima", "modifier"), j(" dari direktur.", "relation")],
+      },
+      {
+        label: "Langkah 4 · Bentuk negatif",
+        reuse: ["Bab 12"],
+        japanese: [j("わたしは", "topic"), j(" 部長に", "relation"), j(" お土産を", "object"), j(" いただきませんでした。", "action")],
+        translation: [j("Saya", "topic"), j(" tidak menerima", "action"), j(" oleh-oleh", "object"), j(" dari kepala bagian.", "relation")],
+      },
+    ],
+  },
+
+  // Bab 41 — N1が (私に) N2をくださいます
+  "41:1": {
+    intro: "くださいます adalah bentuk hormat dari くれます: orang dihormati memberi kepada saya.",
+    steps: [
+      {
+        label: "Langkah 1 · Guru memberi kamus",
+        reuse: ["Bab 41", "Bab 24"],
+        japanese: [j("先生が", "subject"), j(" わたしに", "relation"), j(" 辞書を", "object"), j(" くださいました。", "action")],
+        translation: [j("Guru", "subject"), j(" berkenan", "complement"), j(" memberikan", "action"), j(" kamus", "object"), j(" kepada saya.", "relation")],
+      },
+      {
+        label: "Langkah 2 · Direktur memberi jam",
+        japanese: [j("社長は", "subject"), j(" わたしに", "relation"), j(" 時計を", "object"), j(" くださいます。", "action")],
+        translation: [j("Direktur", "subject"), j(" memberikan", "action"), j(" jam", "object"), j(" kepada saya.", "relation")],
+      },
+      {
+        label: "Langkah 3 · Kepala bagian memberi adik",
+        japanese: [j("部長が", "subject"), j(" 妹に", "relation"), j(" お土産を", "object"), j(" くださいました。", "action")],
+        translation: [j("Kepala bagian", "subject"), j(" memberikan", "action"), j(" oleh-oleh", "object"), j(" kepada adik perempuan saya.", "relation")],
+      },
+      {
+        label: "Langkah 4 · Bentuk negatif",
+        japanese: [j("先生は", "subject"), j(" わたしに", "relation"), j(" 何も", "object"), j(" くださいませんでした。", "action")],
+        translation: [j("Guru", "subject"), j(" tidak memberikan", "action"), j(" apa pun", "object"), j(" kepada saya.", "relation")],
+      },
+    ],
+  },
+
+  // Bab 41 — N1はN2にN3をやります／あげます
+  "41:2": {
+    intro: "やります/あげます dipakai memberi kepada orang, anak, hewan, atau tanaman.",
+    steps: [
+      {
+        label: "Langkah 1 · Memberi buku anak",
+        reuse: ["Bab 4"],
+        japanese: [j("わたしは", "topic"), j(" 子どもに", "relation"), j(" 絵本を", "object"), j(" やりました。", "action")],
+        translation: [j("Saya", "topic"), j(" memberikan", "action"), j(" buku bergambar", "object"), j(" kepada anak kecil.", "relation")],
+      },
+      {
+        label: "Langkah 2 · Memberi makan anjing",
+        japanese: [j("わたしは", "topic"), j(" 犬に", "relation"), j(" 餌を", "object"), j(" やります。", "action")],
+        translation: [j("Saya", "topic"), j(" memberi", "action"), j(" makan", "action"), j(" anjing.", "relation")],
+      },
+      {
+        label: "Langkah 3 · Menyiram bunga",
+        japanese: [j("花に", "relation"), j(" 水を", "object"), j(" やりました。", "action")],
+        translation: [j("Saya", "complement"), j(" menyiram", "action"), j(" bunga.", "relation")],
+      },
+      {
+        label: "Langkah 4 · Membuatkan pesawat kertas",
+        reuse: ["Bab 14"],
+        japanese: [j("わたしは", "topic"), j(" 息子に", "relation"), j(" 紙飛行機を", "object"), j(" 作って", "action"), j(" やりました。", "action")],
+        translation: [j("Saya", "topic"), j(" membuatkan", "action"), j(" pesawat kertas", "object"), j(" untuk anak laki-laki saya.", "relation")],
+      },
+    ],
+  },
+
+  // Bab 41 — Vて いただきます／くださいます／やります
+  "41:3": {
+    intro: "Gabungkan pola bantuan dengan bentuk hormat/rendah hati sesuai pihak yang dibantu.",
+    steps: [
+      {
+        label: "Langkah 1 · Dibantu guru mengoreksi",
+        reuse: ["Bab 24", "Bab 41"],
+        japanese: [j("わたしは", "topic"), j(" 先生に", "relation"), j(" 作文を", "object"), j(" 直して", "action"), j(" いただきました。", "action")],
+        translation: [j("Saya", "topic"), j(" mendapat bantuan", "action"), j(" guru", "relation"), j(" untuk", "relation"), j(" mengoreksi", "action"), j(" karangan", "object"), j(" saya.", "complement")],
+      },
+      {
+        label: "Langkah 2 · Diajari kepala bagian",
+        japanese: [j("部長が", "subject"), j(" わたしに", "relation"), j(" 日本語を", "object"), j(" 教えて", "action"), j(" くださいました。", "action")],
+        translation: [j("Kepala bagian", "subject"), j(" berkenan", "complement"), j(" mengajari", "action"), j(" saya", "relation"), j(" bahasa Jepang.", "object")],
+      },
+      {
+        label: "Langkah 3 · Guru menjelaskan ke adik",
+        japanese: [j("先生が", "subject"), j(" わたしの", "modifier"), j(" 弟に", "relation"), j(" 漢字を", "object"), j(" 説明して", "action"), j(" くださいました。", "action")],
+        translation: [j("Guru", "subject"), j(" berkenan", "complement"), j(" menjelaskan", "action"), j(" kanji", "object"), j(" kepada adik laki-laki", "relation"), j(" saya.", "complement")],
+      },
+      {
+        label: "Langkah 4 · Mengajari anak perempuan",
+        japanese: [j("わたしは", "topic"), j(" 娘に", "relation"), j(" 自転車の", "modifier"), j(" 乗り方を", "object"), j(" 教えて", "action"), j(" やりました。", "action")],
+        translation: [j("Saya", "topic"), j(" mengajari", "action"), j(" anak perempuan", "relation"), j(" saya", "complement"), j(" cara mengendarai", "object"), j(" sepeda.", "modifier")],
+      },
+    ],
+  },
+
+  // Bab 41 — Vて くださいませんか
+  "41:4": {
+    intro: "Permintaan sopan agar lawan bicara berkenan melakukan sesuatu.",
+    steps: [
+      {
+        label: "Langkah 1 · Minta penjelasan ulang",
+        reuse: ["Bab 14", "Bab 26"],
+        japanese: [j("すみませんが、", "relation"), j("もう", "time"), j(" 一度", "quantity"), j(" 説明して", "action"), j(" くださいませんか。", "action")],
+        translation: [j("Maaf,", "relation"), j(" bisakah", "relation"), j(" Anda", "complement"), j(" menjelaskannya", "action"), j(" sekali lagi?", "time")],
+      },
+      {
+        label: "Langkah 2 · Minta diajari membaca kanji",
+        japanese: [j("この", "modifier"), j(" 漢字の", "modifier"), j(" 読み方を", "object"), j(" 教えて", "action"), j(" くださいませんか。", "action")],
+        translation: [j("Bisakah", "relation"), j(" Anda", "complement"), j(" mengajari", "action"), j(" saya", "complement"), j(" cara membaca", "object"), j(" kanji ini?", "modifier")],
+      },
+      {
+        label: "Langkah 3 · Minta buka jendela",
+        japanese: [j("ちょっと", "quantity"), j("窓を", "object"), j(" 開けて", "action"), j(" くださいませんか。", "action")],
+        translation: [j("Bisakah", "relation"), j(" Anda", "complement"), j(" membuka", "action"), j(" jendela", "object"), j(" sebentar?", "quantity")],
+      },
+      {
+        label: "Langkah 4 · Minta cek dokumen",
+        reuse: ["Bab 17"],
+        japanese: [j("あしたまでに", "time"), j("この", "modifier"), j(" 書類を", "object"), j(" 確認して", "action"), j(" くださいませんか。", "action")],
+        translation: [j("Bisakah", "relation"), j(" Anda", "complement"), j(" memeriksa", "action"), j(" dokumen", "object"), j(" ini", "modifier"), j(" sebelum besok?", "time")],
+      },
+    ],
+  },
+
+  // Bab 42 — Nのために／V辞書形ために
+  "42:0": {
+    intro: "ために setelah kata benda berarti demi, setelah kata kerja berarti untuk melakukan V.",
+    steps: [
+      {
+        label: "Langkah 1 · Demi kesehatan",
+        reuse: ["Bab 39", "Bab 11"],
+        japanese: [j("健康のために、", "relation"), j("毎朝", "time"), j(" 歩いて", "action"), j(" います。", "action")],
+        translation: [j("Demi", "relation"), j(" kesehatan,", "object"), j(" saya", "complement"), j(" berjalan kaki", "action"), j(" setiap pagi.", "time")],
+      },
+      {
+        label: "Langkah 2 · Untuk masuk universitas",
+        reuse: ["Bab 13"],
+        japanese: [j("日本の", "modifier"), j(" 大学に", "destination"), j(" 入るために、", "relation"), j("勉強しています。", "action")],
+        translation: [j("Saya", "complement"), j(" belajar", "action"), j(" untuk", "relation"), j(" masuk", "action"), j(" universitas", "destination"), j(" di Jepang.", "modifier")],
+      },
+      {
+        label: "Langkah 3 · Demi keluarga ingin bekerja",
+        japanese: [j("家族のために、", "relation"), j("もっと", "quantity"), j(" 働きたいです。", "action")],
+        translation: [j("Saya", "complement"), j(" ingin bekerja", "action"), j(" lebih keras", "quantity"), j(" demi", "relation"), j(" keluarga.", "object")],
+      },
+      {
+        label: "Langkah 4 · Menabung untuk membeli mobil",
+        reuse: ["Bab 4"],
+        japanese: [j("新しい", "modifier"), j(" 車を", "object"), j(" 買うために、", "relation"), j("お金を", "object"), j(" 貯めています。", "action")],
+        translation: [j("Saya", "complement"), j(" sedang menabung", "action"), j(" untuk", "relation"), j(" membeli", "action"), j(" mobil", "object"), j(" baru.", "modifier")],
+      },
+    ],
+  },
+
+  // Bab 42 — Vる／Vない／V potensial + ように
+  "42:1": {
+    intro: "ように menekankan tujuan berupa keadaan yang ingin dicapai, sering dengan bentuk potensial/negatif.",
+    steps: [
+      {
+        label: "Langkah 1 · Agar bisa berbicara dengan baik",
+        reuse: ["Bab 36", "Bab 27"],
+        japanese: [j("日本語が", "object"), j(" 上手に", "method"), j(" 話せるように、", "relation"), j("毎日", "time"), j(" 練習しています。", "action")],
+        translation: [j("Saya", "complement"), j(" berlatih", "action"), j(" setiap hari", "time"), j(" agar", "relation"), j(" bisa", "action"), j(" berbicara", "action"), j(" bahasa Jepang", "object"), j(" dengan baik.", "method")],
+      },
+      {
+        label: "Langkah 2 · Agar tidak lupa jadwal",
+        reuse: ["Bab 30"],
+        japanese: [j("忘れないように、", "relation"), j("手帳に", "location"), j(" 予定を", "object"), j(" 書いています。", "action")],
+        translation: [j("Saya", "complement"), j(" menulis", "action"), j(" jadwal", "object"), j(" di agenda", "location"), j(" agar", "relation"), j(" tidak lupa.", "action")],
+      },
+      {
+        label: "Langkah 3 · Agar tidak terlambat kereta",
+        japanese: [j("電車に", "object"), j(" 遅れないように、", "relation"), j("早く", "time"), j(" 家を", "location"), j(" 出ます。", "action")],
+        translation: [j("Saya", "complement"), j(" berangkat", "action"), j(" dari rumah", "location"), j(" lebih awal", "time"), j(" agar", "relation"), j(" tidak terlambat", "action"), j(" naik kereta.", "object")],
+      },
+      {
+        label: "Langkah 4 · Agar tidak ada barang tertinggal",
+        reuse: ["Bab 18"],
+        japanese: [j("忘れ物を", "object"), j(" しないように、", "relation"), j("出かける", "time"), j(" 前に", "relation"), j("かばんを", "object"), j(" 確認します。", "action")],
+        translation: [j("Saya", "complement"), j(" memeriksa", "action"), j(" tas", "object"), j(" sebelum", "relation"), j(" pergi", "time"), j(" agar", "relation"), j(" tidak ada", "action"), j(" barang yang tertinggal.", "object")],
+      },
+    ],
+  },
+
+  // Bab 42 — Nに使います／Vるのに使います
+  "42:2": {
+    intro: "Pola 使います dengan に/のに menjelaskan kegunaan benda.",
+    steps: [
+      {
+        label: "Langkah 1 · Gunting untuk memotong kertas",
+        japanese: [j("この", "modifier"), j(" 鋏は", "topic"), j("紙を 切るのに", "relation"), j(" 使います。", "action")],
+        translation: [j("Gunting", "topic"), j(" ini", "modifier"), j(" digunakan", "action"), j(" untuk", "relation"), j(" memotong", "action"), j(" kertas.", "object")],
+      },
+      {
+        label: "Langkah 2 · Alat pembuka tutup botol",
+        japanese: [j("この", "modifier"), j(" 道具は", "topic"), j("瓶の 蓋を 開けるのに", "relation"), j(" 使います。", "action")],
+        translation: [j("Alat", "topic"), j(" ini", "modifier"), j(" digunakan", "action"), j(" untuk", "relation"), j(" membuka", "action"), j(" tutup botol.", "object")],
+      },
+      {
+        label: "Langkah 3 · Mesin pemotong logam",
+        japanese: [j("この", "modifier"), j(" 機械は", "topic"), j("金属を 切るのに", "relation"), j(" 使います。", "action")],
+        translation: [j("Mesin", "topic"), j(" ini", "modifier"), j(" digunakan", "action"), j(" untuk", "relation"), j(" memotong", "action"), j(" logam.", "object")],
+      },
+      {
+        label: "Langkah 4 · Ruangan untuk rapat",
+        japanese: [j("この", "modifier"), j(" 部屋は", "topic"), j("会議に", "relation"), j(" 使います。", "action")],
+        translation: [j("Ruangan", "topic"), j(" ini", "modifier"), j(" digunakan", "action"), j(" untuk", "relation"), j(" rapat.", "object")],
+      },
+    ],
+  },
+
+  // Bab 42 — Nにいい／便利です・Vるのにいい／便利です
+  "42:3": {
+    intro: "Pola yang sama dipakai untuk menilai baik/praktis/tidak praktisnya sesuatu.",
+    steps: [
+      {
+        label: "Langkah 1 · Sepatu untuk mendaki",
+        reuse: ["Bab 8"],
+        japanese: [j("この", "modifier"), j(" 靴は", "topic"), j("山を 歩くのに", "relation"), j(" いいです。", "predicate")],
+        translation: [j("Sepatu", "topic"), j(" ini", "modifier"), j(" bagus", "predicate"), j(" untuk", "relation"), j(" berjalan", "action"), j(" di gunung.", "location")],
+      },
+      {
+        label: "Langkah 2 · Kamus praktis",
+        japanese: [j("この", "modifier"), j(" 辞書は", "topic"), j("日本語を 勉強するのに", "relation"), j(" 便利です。", "predicate")],
+        translation: [j("Kamus", "topic"), j(" ini", "modifier"), j(" praktis", "predicate"), j(" untuk", "relation"), j(" belajar", "action"), j(" bahasa Jepang.", "object")],
+      },
+      {
+        label: "Langkah 3 · Tas untuk bepergian",
+        japanese: [j("この", "modifier"), j(" 鞄は", "topic"), j("旅行に", "relation"), j(" 便利です。", "predicate")],
+        translation: [j("Tas", "topic"), j(" ini", "modifier"), j(" praktis", "predicate"), j(" untuk", "relation"), j(" bepergian.", "action")],
+      },
+      {
+        label: "Langkah 4 · Layar kecil tidak praktis",
+        japanese: [j("この", "modifier"), j(" 小さい", "modifier"), j(" 画面は", "topic"), j("映画を 見るのに", "relation"), j(" 不便です。", "predicate")],
+        translation: [j("Layar", "topic"), j(" kecil", "modifier"), j(" ini", "modifier"), j(" tidak praktis", "predicate"), j(" untuk", "relation"), j(" menonton", "action"), j(" film.", "object")],
+      },
+    ],
+  },
+
+  // Bab 42 — Vるのに + waktu／biaya + が かかります
+  "42:4": {
+    intro: "のに + かかります menyatakan waktu atau biaya yang dibutuhkan.",
+    steps: [
+      {
+        label: "Langkah 1 · Waktu jalan ke stasiun",
+        reuse: ["Bab 11"],
+        japanese: [j("駅まで", "destination"), j(" 歩くのに", "relation"), j("十分", "time"), j(" かかります。", "action")],
+        translation: [j("Dibutuhkan", "action"), j(" sepuluh menit", "time"), j(" untuk", "relation"), j(" berjalan kaki", "action"), j(" sampai stasiun.", "destination")],
+      },
+      {
+        label: "Langkah 2 · Waktu menguasai bahasa",
+        japanese: [j("日本語を", "object"), j(" 覚えるのに", "relation"), j("三年", "time"), j(" かかりました。", "action")],
+        translation: [j("Saya", "complement"), j(" membutuhkan", "action"), j(" tiga tahun", "time"), j(" untuk", "relation"), j(" menguasai", "action"), j(" bahasa Jepang.", "object")],
+      },
+      {
+        label: "Langkah 3 · Biaya membangun rumah",
+        japanese: [j("この", "modifier"), j(" 家を", "object"), j(" 建てるのに", "relation"), j("三千万円", "quantity"), j(" かかりました。", "action")],
+        translation: [j("Dibutuhkan", "action"), j(" tiga puluh juta yen", "quantity"), j(" untuk", "relation"), j(" membangun", "action"), j(" rumah", "object"), j(" ini.", "modifier")],
+      },
+      {
+        label: "Langkah 4 · Biaya taksi ke bandara",
+        reuse: ["Bab 3", "Bab 5"],
+        japanese: [j("空港まで", "destination"), j(" 行くのに、", "relation"), j("タクシーで", "method"), j("いくら", "question"), j(" かかりますか。", "qmark")],
+        translation: [j("Berapa", "question"), j(" biaya", "action"), j(" taksi", "method"), j(" untuk", "relation"), j(" pergi", "action"), j(" ke bandara?", "destination")],
+      },
+    ],
+  },
+
+  // Bab 42 — 数量 + は／も
+  "42:5": {
+    intro: "は setelah jumlah berarti setidaknya, も berarti bahkan sampai.",
+    steps: [
+      {
+        label: "Langkah 1 · Setidaknya dua puluh menit",
+        reuse: ["Bab 42"],
+        japanese: [j("駅まで", "destination"), j(" 歩くのに", "relation"), j("二十分は", "time"), j(" かかります。", "action")],
+        translation: [j("Untuk", "relation"), j(" berjalan kaki", "action"), j(" ke stasiun,", "destination"), j(" dibutuhkan", "action"), j(" setidaknya", "quantity"), j(" dua puluh menit.", "time")],
+      },
+      {
+        label: "Langkah 2 · Sampai lima tahun",
+        japanese: [j("日本語を", "object"), j(" 勉強するのに", "relation"), j("五年も", "time"), j(" かかりました。", "action")],
+        translation: [j("Saya", "complement"), j(" membutuhkan", "action"), j(" sampai", "quantity"), j(" lima tahun", "time"), j(" untuk", "relation"), j(" belajar", "action"), j(" bahasa Jepang.", "object")],
+      },
+      {
+        label: "Langkah 3 · Setidaknya satu jam memasak",
+        japanese: [j("この", "modifier"), j(" 料理を", "object"), j(" 作るのに", "relation"), j("一時間は", "time"), j(" かかります。", "action")],
+        translation: [j("Untuk", "relation"), j(" membuat", "action"), j(" masakan", "object"), j(" ini,", "modifier"), j(" dibutuhkan", "action"), j(" setidaknya", "quantity"), j(" satu jam.", "time")],
+      },
+      {
+        label: "Langkah 4 · Sampai seribu orang",
+        japanese: [j("会場には", "location"), j(" 千人も", "quantity"), j(" 集まりました。", "action")],
+        translation: [j("Sampai", "quantity"), j(" seribu orang", "quantity"), j(" berkumpul", "action"), j(" di tempat acara.", "location")],
+      },
+    ],
+  },
+
+  // Bab 43 — Vます-stem + そうです (tanda segera)
+  "43:0": {
+    intro: "Pangkal ます + そうです menyatakan sepertinya akan segera terjadi berdasarkan tanda.",
+    steps: [
+      {
+        label: "Langkah 1 · Hujan segera turun",
+        reuse: ["Bab 32"],
+        japanese: [j("今にも", "time"), j(" 雨が", "subject"), j(" 降りそうです。", "predicate")],
+        translation: [j("Hujan", "subject"), j(" sepertinya", "relation"), j(" akan segera turun.", "action")],
+      },
+      {
+        label: "Langkah 2 · Gelas akan jatuh",
+        japanese: [j("コップが", "subject"), j(" 落ちそうです。", "predicate")],
+        translation: [j("Gelas", "subject"), j(" itu", "complement"), j(" sepertinya", "relation"), j(" akan jatuh.", "action")],
+      },
+      {
+        label: "Langkah 3 · Anak akan menangis",
+        japanese: [j("あの", "modifier"), j(" 子どもは", "topic"), j(" 泣きそうです。", "predicate")],
+        translation: [j("Anak", "topic"), j(" itu", "modifier"), j(" sepertinya", "relation"), j(" akan menangis.", "action")],
+      },
+      {
+        label: "Langkah 4 · Bus segera berangkat",
+        reuse: ["Bab 16", "Bab 6"],
+        japanese: [j("バスが", "subject"), j(" 出そうですから、", "reason"), j("急ぎましょう。", "action")],
+        translation: [j("Bus", "subject"), j(" sepertinya", "relation"), j(" akan segera berangkat,", "action"), j(" jadi", "reason"), j(" mari", "relation"), j(" cepat.", "action")],
+      },
+    ],
+  },
+
+  // Bab 43 — KS + そうです (kesan)
+  "43:1": {
+    intro: "Bentuk そう menyatakan kesan dari penampilan: kelihatannya ...",
+    steps: [
+      {
+        label: "Langkah 1 · Kue kelihatan enak",
+        reuse: ["Bab 8"],
+        japanese: [j("この", "modifier"), j(" ケーキは", "topic"), j(" とても", "quantity"), j(" おいしそうです。", "predicate")],
+        translation: [j("Kue", "topic"), j(" ini", "modifier"), j(" kelihatannya", "relation"), j(" sangat", "quantity"), j(" enak.", "predicate")],
+      },
+      {
+        label: "Langkah 2 · Tanaka kelihatan sehat",
+        japanese: [j("田中さんは", "topic"), j(" 元気そうです。", "predicate")],
+        translation: [j("Tanaka", "topic"), j(" kelihatannya", "relation"), j(" sehat", "predicate"), j(" atau bersemangat.", "predicate")],
+      },
+      {
+        label: "Langkah 3 · Toko kelihatan mahal",
+        japanese: [j("あの", "modifier"), j(" 店は", "topic"), j(" 高そうです。", "predicate")],
+        translation: [j("Toko", "topic"), j(" itu", "modifier"), j(" kelihatannya", "relation"), j(" mahal.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Bentuk negatif",
+        japanese: [j("この", "modifier"), j(" 料理は", "topic"), j(" あまり", "quantity"), j(" おいしくなさそうです。", "predicate")],
+        translation: [j("Masakan", "topic"), j(" ini", "modifier"), j(" kelihatannya", "relation"), j(" tidak terlalu", "quantity"), j(" enak.", "predicate")],
+      },
+    ],
+    note: "KS-い: hilangkan い lalu tambah そうです (おいしい→おいしそう). KS-な: tambah そうです (元気→元気そう).",
+  },
+
+  // Bab 43 — Vて 来きます
+  "43:2": {
+    intro: "Vて + 来ます menyatakan pergi melakukan sesuatu lalu kembali.",
+    steps: [
+      {
+        label: "Langkah 1 · Beli minuman sebentar",
+        reuse: ["Bab 14"],
+        japanese: [j("ちょっと", "quantity"), j(" 飲み物を", "object"), j(" 買って", "action"), j(" 来ます。", "action")],
+        translation: [j("Saya", "complement"), j(" beli", "action"), j(" minuman", "object"), j(" sebentar,", "quantity"), j(" ya.", "relation")],
+      },
+      {
+        label: "Langkah 2 · Beli koran di minimarket",
+        reuse: ["Bab 5"],
+        japanese: [j("コンビニで", "location"), j(" 新聞を", "object"), j(" 買って", "action"), j(" 来ました。", "action")],
+        translation: [j("Tadi", "time"), j(" saya", "complement"), j(" beli", "action"), j(" koran", "object"), j(" di minimarket.", "location")],
+      },
+      {
+        label: "Langkah 3 · Cuci tangan sebentar",
+        japanese: [j("ちょっと", "quantity"), j(" 手を", "object"), j(" 洗って", "action"), j(" 来ます。", "action")],
+        translation: [j("Saya", "complement"), j(" cuci", "action"), j(" tangan", "object"), j(" sebentar,", "quantity"), j(" ya.", "relation")],
+      },
+      {
+        label: "Langkah 4 · Jemput teman ke stasiun",
+        reuse: ["Bab 13"],
+        japanese: [j("駅まで", "destination"), j(" 友達を", "object"), j(" 迎えに", "relation"), j(" 行って", "action"), j(" 来ます。", "action")],
+        translation: [j("Saya", "complement"), j(" jemput", "action"), j(" teman", "object"), j(" ke stasiun", "destination"), j(" dulu,", "relation"), j(" ya.", "relation")],
+      },
+    ],
+  },
+
+  // Bab 44 — Vます-stem／KS + すぎます
+  "44:0": {
+    intro: "すぎます menyatakan terlalu banyak atau terlalu ..., sering berkonotasi negatif.",
+    steps: [
+      {
+        label: "Langkah 1 · Minum alkohol berlebihan",
+        reuse: ["Bab 4"],
+        japanese: [j("ゆうべ", "time"), j(" お酒を", "object"), j(" 飲みすぎました。", "action")],
+        translation: [j("Tadi malam", "time"), j(" saya", "complement"), j(" minum", "action"), j(" alkohol", "object"), j(" terlalu banyak.", "quantity")],
+      },
+      {
+        label: "Langkah 2 · Tas terlalu mahal",
+        reuse: ["Bab 8"],
+        japanese: [j("この", "modifier"), j(" 鞄は", "topic"), j(" 高すぎます。", "predicate")],
+        translation: [j("Tas", "topic"), j(" ini", "modifier"), j(" terlalu", "quantity"), j(" mahal.", "predicate")],
+      },
+      {
+        label: "Langkah 3 · Terlalu sepi sampai menakutkan",
+        reuse: ["Bab 16"],
+        japanese: [j("この", "modifier"), j(" 部屋は", "topic"), j(" 静かすぎて、", "reason"), j("少し", "quantity"), j(" 怖いです。", "predicate")],
+        translation: [j("Ruangan", "topic"), j(" ini", "modifier"), j(" terlalu", "quantity"), j(" sepi", "predicate"), j(" sehingga", "relation"), j(" agak", "quantity"), j(" menakutkan.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Bekerja berlebihan sampai lelah",
+        japanese: [j("きのうは", "time"), j(" 働きすぎて、", "reason"), j("疲れました。", "predicate")],
+        translation: [j("Kemarin", "time"), j(" saya", "complement"), j(" bekerja terlalu banyak", "action"), j(" sehingga", "relation"), j(" kelelahan.", "predicate")],
+      },
+    ],
+  },
+
+  // Bab 44 — Vます-stem + やすい／にくい
+  "44:1": {
+    intro: "Pangkal ます + やすい berarti mudah dilakukan, + にくい berarti sulit dilakukan.",
+    steps: [
+      {
+        label: "Langkah 1 · Pena mudah dipakai",
+        japanese: [j("この", "modifier"), j(" ペンは", "topic"), j(" 書きやすいです。", "predicate")],
+        translation: [j("Pena", "topic"), j(" ini", "modifier"), j(" mudah", "predicate"), j(" digunakan", "action"), j(" untuk menulis.", "method")],
+      },
+      {
+        label: "Langkah 2 · Kanji sulit diingat",
+        reuse: ["Bab 16", "Bab 8"],
+        japanese: [j("この", "modifier"), j(" 漢字は", "topic"), j(" 複雑で、", "reason"), j("覚えにくいです。", "predicate")],
+        translation: [j("Kanji", "topic"), j(" ini", "modifier"), j(" rumit", "reason"), j(" dan", "relation"), j(" sulit diingat.", "predicate")],
+      },
+      {
+        label: "Langkah 3 · Buku mudah dibaca",
+        reuse: ["Bab 16"],
+        japanese: [j("この", "modifier"), j(" 本は", "topic"), j(" 字が", "subject"), j(" 大きくて、", "reason"), j("読みやすいです。", "predicate")],
+        translation: [j("Buku", "topic"), j(" ini", "modifier"), j(" mudah dibaca", "predicate"), j(" karena", "reason"), j(" hurufnya", "subject"), j(" besar.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Jalan licin",
+        reuse: ["Bab 14"],
+        japanese: [j("この", "modifier"), j(" 道は", "topic"), j(" 滑りやすいですから、", "reason"), j("気をつけて", "action"), j(" ください。", "action")],
+        translation: [j("Jalan", "topic"), j(" ini", "modifier"), j(" mudah", "predicate"), j(" membuat orang terpeleset,", "action"), j(" jadi", "reason"), j(" berhati-hatilah.", "action")],
+      },
+    ],
+  },
+
+  // Bab 44 — KS + く／に します
+  "44:2": {
+    intro: "Pola します dengan bentuk く/に menyatakan mengubah keadaan menjadi ...",
+    steps: [
+      {
+        label: "Langkah 1 · Membersihkan kamar",
+        japanese: [j("部屋を", "object"), j(" きれいに", "predicate"), j(" します。", "action")],
+        translation: [j("Saya", "complement"), j(" membersihkan", "action"), j(" kamar", "object"), j(" menjadi bersih.", "predicate")],
+      },
+      {
+        label: "Langkah 2 · Kecilkan volume",
+        reuse: ["Bab 8"],
+        japanese: [j("音を", "object"), j(" 小さく", "predicate"), j(" してください。", "action")],
+        translation: [j("Tolong", "polite"), j(" kecilkan", "action"), j(" volumenya.", "object")],
+      },
+      {
+        label: "Langkah 3 · Potong rambut pendek",
+        japanese: [j("髪を", "object"), j(" 短く", "predicate"), j(" しました。", "action")],
+        translation: [j("Saya", "complement"), j(" memotong", "action"), j(" rambut", "object"), j(" menjadi pendek.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Buat kelas tenang",
+        japanese: [j("教室を", "object"), j(" 静かに", "predicate"), j(" してください。", "action")],
+        translation: [j("Tolong", "polite"), j(" buat", "action"), j(" ruang kelas", "object"), j(" tenang.", "predicate")],
+      },
+    ],
+  },
+
+  // Bab 44 — N に します
+  "44:3": {
+    intro: "N に します menyatakan memilih atau menetapkan pilihan.",
+    steps: [
+      {
+        label: "Langkah 1 · Pilih kopi",
+        japanese: [j("わたしは", "topic"), j("コーヒーに", "predicate"), j(" します。", "action")],
+        translation: [j("Saya", "topic"), j(" pilih", "action"), j(" kopi.", "predicate")],
+      },
+      {
+        label: "Langkah 2 · Tanya pesanan",
+        reuse: ["Bab 3"],
+        japanese: [j("ご注文は", "topic"), j(" 何に", "question"), j(" しますか。", "qmark")],
+        translation: [j("Anda", "complement"), j(" mau memesan", "action"), j(" apa?", "question")],
+      },
+      {
+        label: "Langkah 3 · Pilih kari",
+        japanese: [j("昼ご飯は", "topic"), j(" カレーに", "predicate"), j(" しました。", "action")],
+        translation: [j("Saya", "complement"), j(" memilih", "action"), j(" kari", "predicate"), j(" untuk makan siang.", "time")],
+      },
+      {
+        label: "Langkah 4 · Pilih kamar bebas rokok",
+        reuse: ["Bab 5"],
+        japanese: [j("ホテルの", "modifier"), j(" 部屋は", "topic"), j(" 禁煙室に", "predicate"), j(" します。", "action")],
+        translation: [j("Saya", "complement"), j(" memilih", "action"), j(" kamar hotel", "object"), j(" bebas rokok.", "predicate")],
+      },
+    ],
+  },
+
+  // Bab 44 — Nみたいにしてください
+  "44:4": {
+    intro: "みたいに/のように menyatakan kemiripan: seperti ...",
+    steps: [
+      {
+        label: "Langkah 1 · Potong seperti foto",
+        reuse: ["Bab 14"],
+        japanese: [j("この", "modifier"), j(" 写真みたいに", "relation"), j(" 切ってください。", "action")],
+        translation: [j("Tolong", "polite"), j(" potong", "action"), j(" seperti", "relation"), j(" foto", "object"), j(" ini.", "modifier")],
+      },
+      {
+        label: "Langkah 2 · Tulis seperti gambar",
+        japanese: [j("この", "modifier"), j(" 絵みたいに", "relation"), j(" 書いてください。", "action")],
+        translation: [j("Tolong", "polite"), j(" tulis", "action"), j(" seperti", "relation"), j(" gambar", "object"), j(" ini.", "modifier")],
+      },
+      {
+        label: "Langkah 3 · Pendekkan dan buat seperti foto",
+        reuse: ["Bab 16"],
+        japanese: [j("もう", "quantity"), j(" 少し", "quantity"), j(" 短くして、", "action"), j("この", "modifier"), j(" 写真のように", "relation"), j(" してください。", "action")],
+        translation: [j("Tolong", "polite"), j(" pendekkan", "action"), j(" sedikit lagi", "quantity"), j(" dan", "relation"), j(" buat", "action"), j(" seperti", "relation"), j(" foto", "object"), j(" ini.", "modifier")],
+      },
+      {
+        label: "Langkah 4 · Tulis seperti contoh",
+        japanese: [j("見本みたいに", "relation"), j(" 書いてください。", "action")],
+        translation: [j("Tolong", "polite"), j(" tulis", "action"), j(" seperti", "relation"), j(" contoh.", "object")],
+      },
+    ],
+  },
+
+  // Bab 45 — 普通形／KS／N + 場合は
+  "45:0": {
+    intro: "場合は menyatakan jika/dalam keadaan ... (lebih formal daripada たら).",
+    steps: [
+      {
+        label: "Langkah 1 · Jika kartu hilang",
+        reuse: ["Bab 19", "Bab 14"],
+        japanese: [j("カードを", "object"), j(" 無くした", "modifier"), j(" 場合は、", "relation"), j("すぐ", "time"), j(" 会社に", "object"), j(" 連絡してください。", "action")],
+        translation: [j("Jika", "relation"), j(" kartu", "object"), j(" hilang,", "action"), j(" segera", "time"), j(" hubungi", "action"), j(" perusahaan.", "object")],
+      },
+      {
+        label: "Langkah 2 · Jika gempa",
+        reuse: ["Bab 17"],
+        japanese: [j("地震の", "modifier"), j(" 場合は、", "relation"), j("エレベーターを", "object"), j(" 使わないでください。", "action")],
+        translation: [j("Jika", "relation"), j(" terjadi", "action"), j(" gempa,", "subject"), j(" jangan", "qmark"), j(" gunakan", "action"), j(" lift.", "object")],
+      },
+      {
+        label: "Langkah 3 · Jika demam tinggi",
+        reuse: ["Bab 8"],
+        japanese: [j("熱が", "subject"), j(" 高い", "modifier"), j(" 場合は、", "relation"), j("病院へ", "destination"), j(" 行ってください。", "action")],
+        translation: [j("Jika", "relation"), j(" demamnya", "subject"), j(" tinggi,", "predicate"), j(" pergilah", "action"), j(" ke rumah sakit.", "destination")],
+      },
+      {
+        label: "Langkah 4 · Jika sedang sakit",
+        japanese: [j("病気な", "modifier"), j(" 場合は、", "relation"), j("無理を", "object"), j(" しないでください。", "action")],
+        translation: [j("Jika", "relation"), j(" sedang sakit,", "predicate"), j(" jangan", "qmark"), j(" memaksakan", "action"), j(" diri.", "object")],
+      },
+    ],
+  },
+
+  // Bab 45 — 普通形／KS／N + のに
+  "45:1": {
+    intro: "Ulas kembali のに untuk pertentangan: padahal/meskipun.",
+    steps: [
+      {
+        label: "Langkah 1 · Sudah belajar banyak",
+        reuse: ["Bab 39", "Bab 19"],
+        japanese: [j("たくさん", "quantity"), j(" 勉強したのに、", "relation"), j("試験に", "object"), j(" 落ちました。", "action")],
+        translation: [j("Padahal", "relation"), j(" sudah", "time"), j(" banyak", "quantity"), j(" belajar,", "action"), j(" saya", "complement"), j(" gagal", "action"), j(" ujian.", "object")],
+      },
+      {
+        label: "Langkah 2 · Sudah berjanji",
+        japanese: [j("約束したのに、", "relation"), j("彼は", "subject"), j(" 来ませんでした。", "action")],
+        translation: [j("Padahal", "relation"), j(" sudah berjanji,", "action"), j(" dia", "subject"), j(" tidak datang.", "action")],
+      },
+      {
+        label: "Langkah 3 · Mahal tetapi ramai",
+        reuse: ["Bab 8"],
+        japanese: [j("この", "modifier"), j(" 店は", "topic"), j(" 高いのに、", "relation"), j("客が", "subject"), j(" 多いです。", "predicate")],
+        translation: [j("Padahal", "relation"), j(" toko", "topic"), j(" ini", "modifier"), j(" mahal,", "predicate"), j(" pelanggannya", "subject"), j(" banyak.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Sehat tetapi izin",
+        japanese: [j("田中さんは", "topic"), j(" 元気なのに、", "relation"), j("今日は", "time"), j(" 休みました。", "action")],
+        translation: [j("Padahal", "relation"), j(" Tanaka", "topic"), j(" sehat,", "predicate"), j(" hari ini", "time"), j(" dia", "complement"), j(" izin tidak masuk.", "action")],
+      },
+    ],
+  },
+
+  // Bab 45 — どうしたらいいですか
+  "45:2": {
+    intro: "Gabungkan んです が dengan どうしたらいいですか untuk meminta saran atas masalah.",
+    steps: [
+      {
+        label: "Langkah 1 · Paspor hilang",
+        reuse: ["Bab 26", "Bab 25"],
+        japanese: [j("パスポートを", "object"), j(" 無くしたんですが、", "reason"), j("どうしたらいいですか。", "qmark")],
+        translation: [j("Paspor", "object"), j(" saya", "complement"), j(" hilang.", "action"), j(" Apa", "question"), j(" yang sebaiknya", "relation"), j(" saya", "complement"), j(" lakukan?", "action")],
+      },
+      {
+        label: "Langkah 2 · Demam tidak turun",
+        japanese: [j("熱が", "subject"), j(" 下がらないんですが、", "reason"), j("どうしたらいいですか。", "qmark")],
+        translation: [j("Demam", "subject"), j(" saya", "complement"), j(" tidak turun.", "action"), j(" Apa", "question"), j(" yang sebaiknya", "relation"), j(" saya", "complement"), j(" lakukan?", "action")],
+      },
+      {
+        label: "Langkah 3 · Tersesat",
+        japanese: [j("道が", "object"), j(" 分からないんですが、", "reason"), j("だれに", "question"), j(" 聞いたらいいですか。", "qmark")],
+        translation: [j("Saya", "complement"), j(" tidak tahu", "action"), j(" jalan.", "object"), j(" Kepada siapa", "question"), j(" sebaiknya", "relation"), j(" saya", "complement"), j(" bertanya?", "action")],
+      },
+      {
+        label: "Langkah 4 · Komputer tidak berfungsi",
+        japanese: [j("パソコンが", "subject"), j(" 動かないんですが、", "reason"), j("どうしたらいいですか。", "qmark")],
+        translation: [j("Komputer", "subject"), j(" saya", "complement"), j(" tidak berfungsi.", "action"), j(" Apa", "question"), j(" yang sebaiknya", "relation"), j(" saya", "complement"), j(" lakukan?", "action")],
+      },
+    ],
+  },
+
+  // Bab 45 — Vてしまいます (pengingat)
+  "45:3": {
+    intro: "Ingat kembali pola Vて + しまいます dari Bab 29 untuk ketuntasan atau penyesalan.",
+    steps: [
+      {
+        label: "Langkah 1 · Menyelesaikan PR",
+        reuse: ["Bab 29"],
+        japanese: [j("宿題を", "object"), j(" 全部", "quantity"), j(" してしまいました。", "action")],
+        translation: [j("Saya", "complement"), j(" sudah menyelesaikan", "action"), j(" seluruh", "quantity"), j(" PR.", "object")],
+      },
+      {
+        label: "Langkah 2 · Menghapus foto penting",
+        japanese: [j("大切な", "modifier"), j(" 写真を", "object"), j(" 消してしまいました。", "action")],
+        translation: [j("Saya", "complement"), j(" tidak sengaja", "relation"), j(" menghapus", "action"), j(" foto", "object"), j(" penting.", "modifier")],
+      },
+      {
+        label: "Langkah 3 · Terlambat",
+        japanese: [j("約束の", "time"), j(" 時間に", "time"), j(" 遅れてしまいました。", "action")],
+        translation: [j("Saya", "complement"), j(" terlambat", "action"), j(" dari waktu", "time"), j(" yang sudah dijanjikan.", "time")],
+      },
+      {
+        label: "Langkah 4 · Meninggalkan payung",
+        reuse: ["Bab 5"],
+        japanese: [j("電車に", "location"), j(" 傘を", "object"), j(" 忘れてしまいました。", "action")],
+        translation: [j("Saya", "complement"), j(" tidak sengaja", "relation"), j(" meninggalkan", "action"), j(" payung", "object"), j(" di kereta.", "location")],
       },
     ],
   },
