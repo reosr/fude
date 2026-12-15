@@ -145,6 +145,26 @@
   {
    "jp": "topic:お兄さんは|question:何歳|question:ですか。",
    "id": "Berapa umur kakak laki-laki Anda?"
+  },
+  {
+   "jp": "topic:弟は|quantity:十五歳|polite:です。",
+   "id": "Adik laki-laki saya berumur lima belas tahun."
+  },
+  {
+   "jp": "topic:姉は|question:何歳|question:ですか。",
+   "id": "Berapa umur kakak perempuan Anda?"
+  },
+  {
+   "jp": "topic:父は|quantity:四十五歳|polite:です。",
+   "id": "Ayah saya berumur empat puluh lima tahun."
+  },
+  {
+   "jp": "topic:母は|question:何歳|question:ですか。",
+   "id": "Berapa umur ibu Anda?"
+  },
+  {
+   "jp": "topic:子どもは|question:何歳|question:ですか。",
+   "id": "Berapa umur anak itu?"
   }
  ],
  "2:0": [
@@ -803,6 +823,22 @@
   {
    "jp": "question:いつ|relation:友達と|destination:日本へ|qmark:行きますか。",
    "id": "Kapan Anda pergi ke Jepang bersama teman?"
+  },
+  {
+   "jp": "topic:誕生日は|question:いつ|qmark:ですか。",
+   "id": "Kapan ulang tahun Anda?"
+  },
+  {
+   "jp": "question:いつ|destination:東京へ|action:帰りますか|。",
+   "id": "Kapan Anda pulang ke Tokyo?"
+  },
+  {
+   "jp": "question:いつ|destination:会社へ|action:来ますか|。",
+   "id": "Kapan Anda datang ke kantor?"
+  },
+  {
+   "jp": "topic:試験は|question:いつ|qmark:ですか。",
+   "id": "Kapan ujiannya?"
   }
  ],
  "5:6": [
@@ -817,6 +853,22 @@
   {
    "jp": "time:毎日|question:何で|destination:学校へ|qmark:行きますか。",
    "id": "Setiap hari Anda pergi ke sekolah naik apa?"
+  },
+  {
+   "jp": "question:何で|destination:会社へ|action:来ますか|。",
+   "id": "Anda datang ke kantor dengan apa?"
+  },
+  {
+   "jp": "question:何で|action:帰りますか|。",
+   "id": "Anda pulang dengan apa?"
+  },
+  {
+   "jp": "method:電車で|destination:学校へ|qmark:行きますか。",
+   "id": "Apakah Anda pergi ke sekolah naik kereta?"
+  },
+  {
+   "jp": "method:自転車で|destination:会社へ|action:来ます。",
+   "id": "Saya datang ke kantor dengan sepeda."
   }
  ],
  "5:7": [
@@ -831,6 +883,22 @@
   {
    "jp": "time:日曜日に|relation:友達と|destination:東京へ|action:行きます。",
    "id": "Hari Minggu saya pergi ke Tokyo bersama teman."
+  },
+  {
+   "jp": "question:だれと|object:昼ごはんを|action:食べますか|。",
+   "id": "Dengan siapa Anda makan siang?"
+  },
+  {
+   "jp": "relation:家族と|object:昼ごはんを|action:食べます。",
+   "id": "Saya makan siang bersama keluarga."
+  },
+  {
+   "jp": "question:だれと|destination:学校へ|action:行きますか|。",
+   "id": "Dengan siapa Anda pergi ke sekolah?"
+  },
+  {
+   "jp": "method:一人で|destination:学校へ|action:行きます。",
+   "id": "Saya pergi ke sekolah sendirian."
   }
  ],
  "6:0": [
@@ -1183,6 +1251,26 @@
   {
    "jp": "modifier:この|topic:<ruby>店<rt>みせ</rt></ruby>は|predicate:きれい|polite:です|。",
    "id": "Toko ini bersih."
+  },
+  {
+   "jp": "topic:この山は|predicate:高い|polite:です|。",
+   "id": "Gunung ini tinggi."
+  },
+  {
+   "jp": "topic:この部屋は|predicate:静か|polite:です|。",
+   "id": "Kamar ini tenang."
+  },
+  {
+   "jp": "topic:この店は|predicate:便利|polite:です|。",
+   "id": "Toko ini praktis."
+  },
+  {
+   "jp": "time:今日は|predicate:暑い|polite:です|。",
+   "id": "Hari ini panas."
+  },
+  {
+   "jp": "topic:私の部屋は|predicate:明るい|polite:です|。",
+   "id": "Kamar saya terang."
   }
  ],
  "8:1": [
@@ -1201,6 +1289,26 @@
   {
    "jp": "modifier:この|topic:<ruby>町<rt>まち</rt></ruby>は|predicate:にぎやかじゃありません|。",
    "id": "Kota ini tidak ramai."
+  },
+  {
+   "jp": "topic:この車は|predicate:高く|predicate:ないです。",
+   "id": "Mobil ini tidak mahal."
+  },
+  {
+   "jp": "topic:この映画は|predicate:面白く|predicate:ないです。",
+   "id": "Film ini tidak menarik."
+  },
+  {
+   "jp": "topic:この部屋は|predicate:静か|predicate:じゃありません。",
+   "id": "Kamar ini tidak tenang."
+  },
+  {
+   "jp": "topic:この町は|predicate:便利|predicate:じゃありません。",
+   "id": "Kota ini tidak praktis."
+  },
+  {
+   "jp": "time:今日は|predicate:暑く|predicate:ないです。",
+   "id": "Hari ini tidak panas."
   }
  ],
  "8:2": [
@@ -1259,6 +1367,22 @@
   {
    "jp": "topic:日本の生活は|modifier:とても|predicate:楽しいです。",
    "id": "Hidup di Jepang sangat menyenangkan."
+  },
+  {
+   "jp": "topic:この町は|question:どう|question:ですか。",
+   "id": "Bagaimana kota ini?"
+  },
+  {
+   "jp": "predicate:静かで、|predicate:便利|polite:です|。",
+   "id": "Tenang dan praktis."
+  },
+  {
+   "jp": "topic:新しい仕事は|question:どう|question:ですか。",
+   "id": "Bagaimana pekerjaan baru Anda?"
+  },
+  {
+   "jp": "topic:仕事は|predicate:忙しいですが、|predicate:面白いです。",
+   "id": "Pekerjaannya sibuk, tetapi menarik."
   }
  ],
  "8:5": [
@@ -1277,6 +1401,30 @@
   {
    "jp": "topic:これは|question:どんな|predicate:本|qmark:ですか。",
    "id": "Ini buku seperti apa?"
+  },
+  {
+   "jp": "topic:奈良は|question:どんな町|qmark:ですか。",
+   "id": "Nara itu kota seperti apa?"
+  },
+  {
+   "jp": "topic:奈良は|modifier:古い|predicate:町です。",
+   "id": "Nara adalah kota tua."
+  },
+  {
+   "jp": "topic:ミラーさんは|question:どんな人|qmark:ですか。",
+   "id": "Miller itu orang yang seperti apa?"
+  },
+  {
+   "jp": "modifier:親切な|predicate:人です。",
+   "id": "Dia orang yang baik hati."
+  },
+  {
+   "jp": "topic:これは|question:どんな映画|qmark:ですか。",
+   "id": "Ini film seperti apa?"
+  },
+  {
+   "jp": "modifier:とても面白い|predicate:映画です。",
+   "id": "Ini film yang sangat menarik."
   }
  ],
  "8:6": [
@@ -1343,6 +1491,26 @@
   {
    "jp": "topic:私の傘は|question:どれ|question:ですか。",
    "id": "Payung saya yang mana?"
+  },
+  {
+   "jp": "topic:ミラーさんの傘は|question:どれ|question:ですか。",
+   "id": "Payung Miller yang mana?"
+  },
+  {
+   "jp": "modifier:あの青い|predicate:傘|polite:です|。",
+   "id": "Payung biru yang di sana."
+  },
+  {
+   "jp": "topic:あなたの辞書は|question:どれ|question:ですか。",
+   "id": "Kamus Anda yang mana?"
+  },
+  {
+   "jp": "question:どの鞄が|relation:田中さんの|qmark:ですか。",
+   "id": "Tas yang mana milik Tanaka?"
+  },
+  {
+   "jp": "modifier:黒い|predicate:鞄|polite:です|。",
+   "id": "Tas yang hitam."
   }
  ],
  "9:0": [
@@ -2173,6 +2341,26 @@
   {
    "jp": "action:食べます|relation:→|action:食べて",
    "id": "makan → makan."
+  },
+  {
+   "jp": "action:話します|relation:→|action:話して",
+   "id": "berbicara → berbicaralah."
+  },
+  {
+   "jp": "action:見ます|relation:→|action:見て",
+   "id": "melihat → lihatlah."
+  },
+  {
+   "jp": "action:起きます|relation:→|action:起きて",
+   "id": "bangun → bangunlah."
+  },
+  {
+   "jp": "action:します|relation:→|action:して",
+   "id": "melakukan → lakukanlah."
+  },
+  {
+   "jp": "action:来ます|relation:→|action:来て",
+   "id": "datang → datanglah."
   }
  ],
  "14:1": [
@@ -3229,6 +3417,26 @@
   {
    "jp": "time:明日、|destination:学校へ|qmark:行く？",
    "id": "Besok kamu pergi ke sekolah?"
+  },
+  {
+   "jp": "relation:ううん、|action:行かない。",
+   "id": "Tidak, aku tidak pergi."
+  },
+  {
+   "jp": "topic:この店、|predicate:静か|qmark:？",
+   "id": "Toko ini tenang?"
+  },
+  {
+   "jp": "relation:うん、|modifier:とても|predicate:静かだよ。",
+   "id": "Ya, sangat tenang."
+  },
+  {
+   "jp": "time:昨日は|predicate:休みだった|qmark:？",
+   "id": "Kemarin libur?"
+  },
+  {
+   "jp": "relation:ううん、|action:仕事だった。",
+   "id": "Tidak, kemarin bekerja."
   }
  ],
  "21:0": [
@@ -5077,6 +5285,30 @@
   {
    "jp": "modifier:大きな|method:声で|action:話せ！",
    "id": "Bicaralah dengan suara keras!"
+  },
+  {
+   "jp": "predicate:危ない！|action:逃げ|action:ろ！",
+   "id": "Bahaya! Lari!"
+  },
+  {
+   "jp": "quantity:早く|action:走|action:れ！",
+   "id": "Cepat lari!"
+  },
+  {
+   "jp": "object:前を|action:見|action:ろ！",
+   "id": "Lihat ke depan!"
+  },
+  {
+   "jp": "time:今すぐ|action:来|action:い！",
+   "id": "Datanglah sekarang juga!"
+  },
+  {
+   "jp": "object:宿題を|action:出|action:せ！",
+   "id": "Serahkan PR!"
+  },
+  {
+   "jp": "quantity:もっと|object:勉強|action:しろ！",
+   "id": "Belajarlah lebih giat!"
   }
  ],
  "33:1": [
