@@ -1584,7 +1584,8 @@ export default function GrammarPatternDisplay({
                       {visual.formulaChoice.alternatives.map((alternative, alternativeIndex) => (
                         <div key={alternativeIndex} className="flex w-full flex-col items-center">
                           {alternativeIndex > 0 && (
-                            <span aria-hidden="true" className="my-1.5 h-px w-4/5 bg-white/[0.32]" />)
+                            <span aria-hidden="true" className="my-1.5 h-px w-4/5 bg-white/[0.32]" />
+                          )}
                           <ColorSegments
                             segments={alternative}
                             size="formula"
