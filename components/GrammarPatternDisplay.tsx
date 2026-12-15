@@ -429,7 +429,11 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
     return [...splitQuestionMark({ ...segment, text: mark[1] }), { text: mark[2], role: "qmark" as const }];
   }
 
-  if (segment.role === "qmark" && !/[぀-ヿ㐀-鿿]/u.test(trimmed)) {
+  const isApakahHelper = /^apakah\b/i.test(plainText(trimmed));
+  if (
+    !/[぀-ヿ㐀-鿿]/u.test(trimmed) &&
+    (segment.role === "qmark" || (segment.role === "question" && isApakahHelper))
+  ) {
     return [{
       ...segment,
       role: "complement",
@@ -486,7 +490,10 @@ function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegme
 
   // Kata bantu seperti "Apakah" atau "Anda" yang sebelumnya keliru
   // diberi role qmark harus menjadi Pelengkap, bukan pasangan ですか／か.
-  if (segment.role === "qmark" && !/[぀-ヿ㐀-鿿]/u.test(clean)) {
+  if (
+    !/[぀-ヿ㐀-鿿]/u.test(clean) &&
+    (segment.role === "qmark" || (segment.role === "question" && /^apakah\b/i.test(clean)))
+  ) {
     return splitQuestionMark(segment);
   }
 
