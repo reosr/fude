@@ -719,65 +719,81 @@ function standaloneRoleFor(token: string, previous?: GrammarColorSegment): Gramm
   return undefined;
 }
 
-function colorizeFormula(formula: string): GrammarColorSegment[] {
-  const tokens = formula.match(/\[[^\]]+\]|[^\s\[\]]+|\s+/gu) ?? [formula];
-  const segments: GrammarColorSegment[] = [];
-  for (const token of tokens) {
-    if (!token || !token.trim()) continue;
-
-    if (token.startsWith("[") && token.endsWith("]")) {
-      const inner = token.slice(1, -1);
-      const role = roleForSlot(inner);
-      segments.push({ text: token, ...(role ? { role } : {}), split: true });
-      continue;
-    }
-
-    const previous = segments[segments.length - 1];
-
-    // Partikel の (penyambung antarkata benda) bukan penanda topik: beri warna
-    // hubungan sendiri, jangan menempel dengan warna slot sebelumnya.
-    if (
-      previous &&
-      /^の(?:[がにを])?[、。！？!?]*$/u.test(token) &&
-      !token.startsWith("のに")
-    ) {
-      segments.push({ text: token, role: "relation", split: true });
-      continue;
-    }
-
-    const standaloneRole = standaloneRoleFor(token, previous);
-
-    // Partikel, penghubung, dan akhiran bentuk kata menempel pada slot sebelumnya:
-    // [KK] + ながら menjadi satu chip “[KK]ながら”, bukan teks abu-abu terpisah.
-    if (!standaloneRole && previous) {
-      previous.text += token;
-      continue;
-    }
-
-    segments.push({
-      text: token,
-      role: standaloneRole ?? previous?.role ?? "relation",
-      split: true,
-    });
+function roleForSlotWithOriginal(inner: string, originalRole?: GrammarRole): GrammarRole | undefined {
+  // Slot generik [KB] mengikuti peran asli segmennya: hanya segmen bertanda は
+  // yang berwarna topik; objek を, penerima に, penerang の, dst. warnanya sendiri.
+  if (inner.startsWith("KB")) {
+    return originalRole && originalRole !== "complement" ? originalRole : "topic";
   }
-  return segments.length ? segments : [{ text: formula, role: "topic", split: true }];
+  if (/^Tempat/u.test(inner)) {
+    return originalRole === "location" ? "location" : "destination";
+  }
+  return roleForSlot(inner);
+}
+
+interface FormulaPiece {
+  text: string;
+  role?: GrammarRole;
+}
+
+function colorizeFormula(pieces: FormulaPiece[]): GrammarColorSegment[] {
+  const segments: GrammarColorSegment[] = [];
+  for (const piece of pieces) {
+    const tokens = piece.text.match(/\[[^\]]+\]|[^\s\[\]]+|\s+/gu) ?? [];
+    for (const token of tokens) {
+      if (!token || !token.trim()) continue;
+
+      if (token.startsWith("[") && token.endsWith("]")) {
+        const inner = token.slice(1, -1);
+        const role = roleForSlotWithOriginal(inner, piece.role);
+        segments.push({ text: token, ...(role ? { role } : {}), split: true });
+        continue;
+      }
+
+      const previous = segments[segments.length - 1];
+
+      // Partikel の (penyambung antarkata benda) bukan penanda topik: beri warna
+      // hubungan sendiri, jangan menempel dengan warna slot sebelumnya.
+      if (
+        previous &&
+        /^の(?:[がにを])?[、。！？!?]*$/u.test(token) &&
+        !token.startsWith("のに")
+      ) {
+        segments.push({ text: token, role: "relation", split: true });
+        continue;
+      }
+
+      const standaloneRole = standaloneRoleFor(token, previous);
+
+      // Partikel, penghubung, dan akhiran bentuk kata menempel pada slot sebelumnya:
+      // [KK] + ながら menjadi satu chip “[KK]ながら”, bukan teks abu-abu terpisah.
+      if (!standaloneRole && previous) {
+        previous.text += token;
+        continue;
+      }
+
+      segments.push({
+        text: token,
+        role: standaloneRole ?? piece.role ?? previous?.role ?? "relation",
+        split: true,
+      });
+    }
+  }
+  return segments.length ? segments : [{ text: "[KB]", role: "topic", split: true }];
 }
 
 function buildStepFormula(step: GrammarSentenceBuildStep, adjectiveContext: boolean): GrammarColorSegment[] {
-  const formula = step.japanese
-    .map((segment) => abstractSegment(segment.text, segment.role, adjectiveContext))
-    .filter((piece) => piece.trim().length > 0)
-    .join(" ")
-    .replace(/\s+([。、！？!?])/gu, "$1")
-    .replace(/([（「『])\s+/gu, "$1")
-    .replace(/\s+([）」』])/gu, "$1")
-    .replace(/([ぁ-ん]) んです/gu, "$1んです")
-    .replace(/([ぁ-ん]) のです/gu, "$1のです")
-    .replace(/\[KK\] よう と/gu, "[KK] ようと")
-    .replace(/\s+か(?=[。？?]|$)/gu, "か")
-    .replace(/\s+/gu, " ")
-    .trim();
-  return colorizeFormula(formula || "[KB]");
+  const pieces = step.japanese
+    .map((segment) => ({
+      text: abstractSegment(segment.text, segment.role, adjectiveContext)
+        .replace(/([ぁ-ん]) んです/gu, "$1んです")
+        .replace(/([ぁ-ん]) のです/gu, "$1のです")
+        .replace(/\[KK\] ようと/gu, "[KK] ようと")
+        .replace(/\[KK\] よう と/gu, "[KK] ようと"),
+      role: segment.role,
+    }))
+    .filter((piece) => piece.text.trim().length > 0);
+  return colorizeFormula(pieces.length ? pieces : [{ text: "[KB]", role: "topic" }]);
 }
 
 export interface SentenceBuildContext {
