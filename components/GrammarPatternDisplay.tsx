@@ -388,16 +388,56 @@ const POLITE_TAIL = /^(ます|ました)[。．.]?$/;
 // です／でした berdiri sendiri sebagai blok “penutup sopan”; ですか／でしたか menjadi satu blok tanda tanya.
 const DIALOGUE_LABEL = /^\s*(?:<br\s*\/?>\s*)?([AB])\s*[:：]\s*/;
 const DIALOGUE_BREAK = /^\s*<br\s*\/?>\s*/;
-/** Pecah blok jadi giliran bicara (A:/B:). Mengembalikan label tiap giliran; kosong bila bukan percakapan. */
-function dialogueTurnLabels(segments: GrammarColorSegment[] | undefined): string[] {
-  if (!segments) return [];
-  const labels: string[] = [];
-  mergeSegments(segments).forEach((raw) => {
-    const m = raw.text.match(DIALOGUE_LABEL);
-    if (m) labels.push(m[1]);
-    else if (DIALOGUE_BREAK.test(raw.text)) labels.push("");
-  });
-  return labels;
+type ParsedDialogueTurn = {
+  label: string;
+  segments: GrammarColorSegment[];
+};
+
+/**
+ * Pisahkan percakapan dari segmen sumber, sebelum merge/pewarnaan renderer.
+ * Menangani A: dan <br />B: baik sebagai segmen tersendiri maupun dalam satu teks.
+ */
+function splitDialogueSegments(
+  segments: GrammarColorSegment[] | undefined,
+): ParsedDialogueTurn[] {
+  if (!segments?.length) return [];
+
+  const rows: ParsedDialogueTurn[] = [];
+  let current: ParsedDialogueTurn | null = null;
+  const marker = /(?:^|<br\\s*\\/?>\\s*)([AB])\\s*[:：]\\s*/gu;
+
+  for (const segment of segments) {
+    const raw = segment.text;
+    if (DIALOGUE_BREAK.test(raw) && !/[AB]\\s*[:：]/u.test(raw)) continue;
+
+    marker.lastIndex = 0;
+    let cursor = 0;
+    let match: RegExpExecArray | null;
+
+    while ((match = marker.exec(raw)) !== null) {
+      const before = raw.slice(cursor, match.index);
+      if (before && current) current.segments.push({ ...segment, text: before });
+
+      current = { label: match[1], segments: [] };
+      rows.push(current);
+      cursor = match.index + match[0].length;
+    }
+
+    const remainder = raw.slice(cursor);
+    if (remainder && current) {
+      current.segments.push({ ...segment, text: remainder });
+    } else if (remainder.trim()) {
+      // Ada isi sebelum label pertama: bukan format percakapan yang didukung.
+      return [];
+    }
+  }
+
+  return rows.length >= 2
+    ? rows.map((row) => ({
+        ...row,
+        segments: row.segments.filter((segment) => segment.text.length > 0),
+      }))
+    : [];
 }
 
 const DESUKA = /^(.*?)(でしたか|ですか)([。．.]?)$/;
@@ -1680,28 +1720,68 @@ function GrammarExampleView({
   const hasTranslationSegments = Boolean(visual?.translation?.length);
   const analysis = useMemo(() => analyzeExample(visual), [visual]);
 
-  const jpTurns = dialogueTurnLabels(visual?.japanese);
-  const idTurns = dialogueTurnLabels(visual?.translation);
-  const isDialogue = hasJapaneseSegments && hasTranslationSegments && jpTurns.length >= 2 && jpTurns.length === idTurns.length;
+  // Deteksi dan pecah giliran dari segmen mentah; jangan bergantung pada mergeSegments.
+  const jpTurns = splitDialogueSegments(visual?.japanese);
+  const idTurns = splitDialogueSegments(visual?.translation);
+  const isDialogue =
+    hasJapaneseSegments &&
+    hasTranslationSegments &&
+    jpTurns.length >= 2 &&
+    jpTurns.length === idTurns.length;
 
   if (isDialogue) {
     return (
       <div className={first ? "space-y-3" : "space-y-3 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
-        {jpTurns.map((label, k) => (
-          <div key={k} className="flex items-start gap-3 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 md:px-4">
-            <span aria-hidden="true" className="mt-1 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]">
-              {label || (k === 0 ? "A" : "B")}
-            </span>
-            <div className="min-w-0 flex-1">
-              <div className="pb-2">
-                <ColorSegments segments={visual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} onlyTurn={k} />
-              </div>
-              <div className="border-t border-white/[0.10] pt-2">
-                <ColorSegments segments={visual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={analysis.id} glossary={glossary} onlyTurn={k} />
+        {jpTurns.map((turn, k) => {
+          const translationTurn = idTurns[k];
+          const turnAnalysis = analyzeExample({
+            japanese: turn.segments,
+            translation: translationTurn.segments,
+          });
+          const turnScope = scope + "-dialogue-" + k;
+          return (
+            <div
+              key={k}
+              className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-3 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 md:grid-cols-[2.25rem_minmax(0,1fr)] md:px-4"
+            >
+              <span
+                aria-hidden="true"
+                className="mt-1 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] text-xs font-bold text-[#D8C6FF]"
+              >
+                {turn.label}
+              </span>
+              <div className="min-w-0">
+                <div className="pb-2">
+                  <ColorSegments
+                    segments={turn.segments}
+                    numbered
+                    scope={turnScope}
+                    lineLabel="Jepang"
+                    link={link}
+                    api={api}
+                    info={turnAnalysis.jp}
+                    glossary={glossary}
+                    align="start"
+                  />
+                </div>
+                <div className="border-t border-white/[0.10] pt-2">
+                  <ColorSegments
+                    segments={translationTurn.segments}
+                    size="translation"
+                    numbered
+                    scope={turnScope}
+                    lineLabel="Indonesia"
+                    link={link}
+                    api={api}
+                    info={turnAnalysis.id}
+                    glossary={glossary}
+                    align="start"
+                  />
+                </div>
               </div>
             </div>
-          </div>
-        ))}
+          );
+        })}
         {orderNote && (
           <p className="text-center text-xs leading-5 text-[#A9B0BC]">
             <span aria-hidden="true">💡 </span>
