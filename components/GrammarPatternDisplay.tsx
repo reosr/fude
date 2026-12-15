@@ -2101,7 +2101,7 @@ function TransformationExampleLine({
 
   if (steps.length < 2) {
     return (
-      <div className="mx-auto w-full max-w-xl rounded-lg bg-black/[0.16] px-3 py-2.5 text-center">
+      <div className="w-full rounded-lg bg-black/[0.16] px-3 py-3 text-center">
         <ColorSegments
           segments={[{ text: value, role: "action", visualColor: color }]}
           size="formula"
@@ -2195,7 +2195,7 @@ function TransformationTableRow({
 
   return (
     <section
-      className="mx-auto w-full max-w-2xl space-y-3 rounded-xl border p-3 md:p-4"
+      className="w-full space-y-3 rounded-xl border p-3 sm:p-4"
       style={{ borderColor: color + "55", backgroundColor: color + "0A" }}
     >
       <h6 className="text-center text-sm font-bold leading-6 md:text-base" style={{ color }}>
@@ -2503,11 +2503,11 @@ export default function GrammarPatternDisplay({
       )}
 
       {(hasFormulaContent || firstExample) && (
-        <section aria-label="Rumus dan contoh pertama" className="space-y-4 rounded-2xl border border-white/[0.14] bg-[#12161B] p-4 shadow-[0_8px_24px_rgba(0,0,0,0.22)] md:p-5">
+        <section aria-label="Rumus dan contoh pertama" className="space-y-4 rounded-2xl border border-white/[0.14] bg-[#12161B] p-3 shadow-[0_8px_24px_rgba(0,0,0,0.22)] md:p-4">
           {hasFormulaContent && (
             <div className="space-y-2">
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
-              <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
+              <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-4">
                 {visual?.formulaGuide?.length ? (
                   <div>
                     {visual.formulaGuide.map((row, rowIndex) => {
@@ -2626,7 +2626,7 @@ export default function GrammarPatternDisplay({
                   ) : (
                     <section
                       key={table.title + "-" + tableIndex}
-                      className="mx-auto mt-4 w-full max-w-3xl overflow-hidden rounded-xl border border-white/[0.10] bg-[#171C22]"
+                      className="mt-4 w-full overflow-hidden rounded-xl border border-white/[0.10] bg-[#171C22]"
                     >
                       <div className="border-b border-white/[0.08] px-3 py-3 md:px-4">
                         <h5 className="text-xs font-bold leading-5 text-[#D6AD4F] md:text-sm">
@@ -2640,7 +2640,7 @@ export default function GrammarPatternDisplay({
                         )}
                       </div>
                       {isTransformationFormulaTable(table) ? (
-                        <div className="mx-auto w-full max-w-2xl space-y-3 p-3 md:p-4">
+                        <div className="w-full space-y-3 p-3 md:p-4">
                           {table.rows.map((row, rowIndex) => (
                             <TransformationTableRow
                               key={rowIndex}
