@@ -71,6 +71,8 @@ export type GrammarSentenceBuildStep = {
   reuse?: string[];
   japanese: GrammarColorSegment[];
   translation: GrammarColorSegment[];
+  /** Rumus susunan berslot untuk langkah ini (ditampilkan di bagian Rumus). */
+  formulaSegments?: GrammarColorSegment[];
 };
 
 export type GrammarSentenceBuild = {
