@@ -160,7 +160,7 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   subject: "#F9A8D4",
   reason: "#D9A45B",
   destination: "#7DD3FC",
-  location: "#14B8A6",
+  location: "#F472B6",
   method: "#FB923C",
   time: "#60A5FA",
   quantity: "#A3E635",
