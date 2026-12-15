@@ -109,20 +109,75 @@ function pickRandom<T>(items: T[], count: number, seed: number): T[] {
     .map((index) => items[index]);
 }
 
+const NOMINAL_ROLES = new Set<GrammarRole>([
+  "topic", "subject", "object", "destination", "location", "time", "modifier", "quantity",
+]);
+const PARTICLE_TOKENS = new Set([
+  "から", "まで", "より", "ほど", "だけ", "ぐらい", "くらい", "しか",
+  "の", "は", "が", "を", "に", "へ", "で", "と", "も", "や",
+]);
+
+function stripRubyTags(text: string): string {
+  return text.replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "").replace(/<[^>]+>/g, "");
+}
+
+function splitIntoWords(part: string, role?: GrammarRole): { text: string; role?: GrammarRole }[] {
+  const nominal = role !== undefined && NOMINAL_ROLES.has(role);
+  let tokens: { text: string; role?: GrammarRole }[] = [{ text: part, role }];
+
+  if (nominal) {
+    // Partikel menjadi kartu sendiri: 田中さんの傘は -> 田中さん | の | 傘 | は
+    tokens = tokens.flatMap((token) =>
+      token.text
+        .split(/(から|まで|より|ほど|だけ|ぐらい|くらい|しか|の|は|が|を|に|へ|で|と|も|や)/u)
+        .filter(Boolean)
+        .map((piece) => ({
+          text: piece,
+          role: PARTICLE_TOKENS.has(piece) ? ("relation" as GrammarRole) : token.role,
+        })),
+    );
+    return tokens;
+  }
+
+  // Kata kerja/keterangan/predikat: pisahkan に tujuan, verba bantu sesudah
+  // bentuk-て (行って|来ます), dan akhiran sopan dari batangnya (食べ|ます).
+  tokens = tokens.flatMap((token) => {
+    const text = token.text;
+    const niIndex = text.indexOf("に", 2);
+    if (niIndex >= 2 && /(来|行|帰|買|見|食|飲|遊|働|勉強|仕事|投|送|持)/u.test(text.slice(niIndex + 1))) {
+      return [
+        { text: text.slice(0, niIndex), role: token.role },
+        { text: "に", role: "relation" as GrammarRole },
+        { text: text.slice(niIndex + 1), role: token.role },
+      ];
+    }
+    return [token];
+  });
+  tokens = tokens.flatMap((token) => {
+    const match = token.text.match(/^(.+(?:って|いて|んで|いで|して|て|で))(来ます|来ました|来て|行きます|行きました|行って|きます)([。、！？!?]*)$/u);
+    return match ? [{ text: match[1], role: token.role }, { text: match[2] + match[3], role: token.role }] : [token];
+  });
+  tokens = tokens.flatMap((token) => {
+    const match = token.text.match(/^(.{2,}?)(ます|ました|ません|ましょう|です|でした|じゃありません|ではありません)([。、！？!?]*)$/u);
+    return match ? [{ text: match[1], role: token.role }, { text: match[2] + match[3], role: token.role }] : [token];
+  });
+  return tokens;
+}
+
 function toTiles(segments: GrammarColorSegment[]): Tile[] {
   const tiles: Tile[] = [];
   for (const segment of segments) {
-    const text = segment.text.trim();
+    const text = stripRubyTags(segment.text).trim();
     if (!text) continue;
-    // Satu segmen frasa dapat berisi beberapa kartu (spasi/koma pemisah):
-    // pecah supaya jumlah kartu mengikuti panjang kalimatnya, bukan jumlah segmennya.
     const parts = text.split(/(?<=[\s、])/u).map((part) => part.trim()).filter(Boolean);
     for (const part of parts) {
-      if (/^[。、！？!?.,]+$/u.test(part) && tiles.length) {
-        tiles[tiles.length - 1] = { ...tiles[tiles.length - 1], text: tiles[tiles.length - 1].text + part };
-        continue;
+      for (const word of splitIntoWords(part, segment.role)) {
+        if (/^[。、！？!?.,]+$/u.test(word.text) && tiles.length) {
+          tiles[tiles.length - 1] = { ...tiles[tiles.length - 1], text: tiles[tiles.length - 1].text + word.text };
+          continue;
+        }
+        tiles.push({ id: tiles.length, text: word.text, role: word.role });
       }
-      tiles.push({ id: tiles.length, text: part, role: segment.role });
     }
   }
   return tiles;
