@@ -197,8 +197,8 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "-:A:|time:Besok|question:pergi ke sekolah?| -:B:|question:Tidak,|action:tidak pergi."
   },
   "20:4:2": {
-    "jp": "-:A：|modifier:この|object:店、|question:静か？| -:B：|question:うん、|modifier:とても|predicate:静かだよ。",
-    "id": "-:A:|object:Toko ini|question:tenang?| -:B:|question:Ya,|modifier:sangat|predicate:tenang."
+    "jp": "-:A：|modifier:この|topic:店、|question:静か？|-:B：|question:うん、|-:とても|predicate:静かだよ。",
+    "id": "-:A:|topic:Toko ini|question:tenang?|-:B:|question:Ya,|modifier:sangat|predicate:tenang."
   },
   "20:4:3": {
     "jp": "-:A：|time:昨日は|question:休みだった？| -:B：|question:ううん、|predicate:仕事だった。",
@@ -209,8 +209,8 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "-:A:|time:Akhir pekan|question:mau melakukan apa?| -:B:|action:Membaca|object:buku|location:di rumah."
   },
   "20:4:5": {
-    "jp": "-:A：|modifier:この|object:映画、|question:おもしろい？| -:B：|question:うん、|predicate:おもしろいよ。",
-    "id": "-:A:|object:Film ini|question:menarik?| -:B:|question:Ya,|predicate:menarik."
+    "jp": "-:A：|-:この|topic:映画、|question:おもしろい？|-:B：|question:うん、|predicate:おもしろいよ。",
+    "id": "-:A:|topic:Film ini|question:menarik?|-:B:|question:Ya,|predicate:menarik."
   },
   "20:4:6": {
     "jp": "-:A：|time:きのう、|question:どこへ|action:行った？| -:B：|relation:友達と|destination:デパートへ|action:行った。",
@@ -1097,8 +1097,8 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "topic:Ibu|action: mengatakan|relation: bahwa|time: hari ini|subject: beliau|predicate: sibuk."
   },
   "33:4:4": {
-    "jp": "destination:田中さんに、|quantity:十分ほど|predicate:遅れる|relation:と|polite:伝えていただけませんか。",
-    "id": "polite:Bisakah Anda menyampaikan|destination: kepada Tanaka|relation: bahwa|subject: saya|predicate: akan terlambat|quantity: sekitar sepuluh menit?"
+    "jp": "relation:田中さんに、|quantity:十分ほど|predicate:遅れると|polite:伝えていただけませんか。",
+    "id": "polite:Bisakah Anda menyampaikan|relation: kepada Tanaka bahwa|complement: saya|predicate: akan terlambat|quantity: sekitar sepuluh menit?"
   },
   "33:4:5": {
     "jp": "destination:部長に、|predicate:会議に出席できない|relation:と|polite:伝えていただけませんか。",
@@ -1305,15 +1305,15 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "reason:Kalau tidak ada|subject:waktu,|subject:saya|predicate:akan melanjutkannya|time:besok."
   },
   "35:2:0": {
-    "jp": "subject:天気が|modifier:よ|reason:ければ、|destination:散歩に|predicate:行きます。",
-    "id": "reason:Jika|subject: cuacanya|modifier: bagus,|subject: saya|action: akan berjalan-jalan."
+    "jp": "subject:天気が|reason:よければ、|-:散歩に|predicate:行きます。",
+    "id": "reason:Jika|subject: cuacanya|modifier: bagus,|complement: saya|predicate: akan berjalan-jalan."
   },
   "35:2:1": {
-    "jp": "modifier:安|reason:ければ、|modifier:この|object:靴を|predicate:買います。",
-    "id": "reason:Jika|modifier:murah,|subject:saya|predicate:akan membeli|object:sepatu|modifier:ini."
+    "jp": "modifier:安ければ、|modifier:この|object:靴を|predicate:買います。",
+    "id": "reason:Jika|modifier:murah,|complement:saya|predicate:akan membeli|object:sepatu|modifier:ini."
   },
   "35:2:2": {
-    "jp": "subject:都合が|modifier:よ|reason:ければ、|time:明日|predicate:会いましょう。",
+    "jp": "subject:都合が|reason:よければ、|time:明日|predicate:会いましょう。",
     "id": "reason:Jika|subject: waktunya|modifier: cocok,|predicate: mari bertemu|time: besok."
   },
   "35:2:3": {
@@ -1565,8 +1565,8 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "reason:Saya terganggu karena|subject: bayi|action: menangis,|reason: sehingga|action: tidak bisa tidur|modifier: nyenyak."
   },
   "37:2:2": {
-    "jp": "subject:友達に|action:帰られて、|predicate:ひとりになりました。",
-    "id": "topic:Teman saya|action: pulang,|reason: sehingga saya ditinggal sendirian."
+    "jp": "relation:友達に|action:帰られて、|-:ひとりになりました。",
+    "id": "relation:Teman saya|action: pulang,|complement: sehingga saya ditinggal sendirian."
   },
   "37:2:3": {
     "jp": "subject:隣の人に|time:夜遅くまで|action:騒がれて、|action:眠れませんでした。",
@@ -1657,8 +1657,8 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "action:Pergi|destination:ke sekolah|method:dengan sepeda|topic:itu|predicate:mudah."
   },
   "38:0:4": {
-    "jp": "modifier:夜|quantity:一人で|action:歩く|topic:のは|predicate:危険です。",
-    "id": "action:Berjalan|quantity:sendirian|modifier:pada malam hari|topic:itu|predicate:berbahaya."
+    "jp": "time:夜一人で|action:歩くのは|predicate:危険です。",
+    "id": "action:Berjalan|quantity:sendirian|modifier:pada malam hari itu|predicate:berbahaya."
   },
   "38:0:5": {
     "jp": "object:外国語を|action:勉強する|topic:のは|predicate:面白いです。",
@@ -1885,7 +1885,7 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "reason:Padahal|topic:kamar|modifier:ini|reason:praktis,|subject:tidak ada yang|action:menggunakannya."
   },
   "39:3:4": {
-    "jp": "reason:急いでいるのに、|topic:バスが|modifier:なかなか|action:来ません。",
+    "jp": "reason:急いでいるのに、|subject:バスが|-:なかなか|action:来ません。",
     "id": "reason:Padahal sedang terburu-buru,|subject: bus|action: tidak kunjung datang."
   },
   "39:3:5": {
@@ -2165,32 +2165,32 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "predicate:Bisakah Anda|action: memberi tahu|object: jalan menuju stasiun?"
   },
   "42:0:0": {
-    "jp": "destination:健康のために、|time:毎朝|action:歩いています。",
-    "id": "-:Saya|action: berjalan kaki|time: setiap pagi|destination: demi kesehatan."
+    "jp": "reason:健康のために、|time:毎朝|action:歩いています。",
+    "id": "-:Saya|action: berjalan kaki|time: setiap pagi|reason: demi kesehatan."
   },
   "42:0:1": {
-    "jp": "location:日本の大学に|destination:入るために、|action:勉強しています。",
+    "jp": "location:日本の大学に|reason:入るために、|action:勉強しています。",
     "id": "-:Saya|action: belajar|destination: untuk masuk|location: universitas di Jepang."
   },
   "42:0:2": {
-    "jp": "destination:家族のために、|modifier:もっと|action:働きたいです。",
-    "id": "-:Saya|action: ingin bekerja|modifier: lebih keras|destination: demi keluarga."
+    "jp": "reason:家族のために、|modifier:もっと|action:働きたいです。",
+    "id": "-:Saya|action: ingin bekerja|modifier: lebih keras|reason: demi keluarga."
   },
   "42:0:3": {
-    "jp": "object:新しい車を|destination:買うために、|object:お金を|action:貯めています。",
+    "jp": "object:新しい車を|reason:買うために、|object:お金を|action:貯めています。",
     "id": "-:Saya|action: sedang menabung|destination: untuk membeli|object: mobil baru."
   },
   "42:0:4": {
-    "jp": "location:日本で|destination:働くために、|object:日本語を|action:勉強しています。",
+    "jp": "location:日本で|reason:働くために、|object:日本語を|action:勉強しています。",
     "id": "-:Saya|action: belajar|object: bahasa Jepang|destination: untuk bekerja|location: di Jepang."
   },
   "42:0:5": {
-    "jp": "object:家を|destination:買うために、|object:お金を|action:貯めています。",
+    "jp": "object:家を|reason:買うために、|object:お金を|action:貯めています。",
     "id": "-:Saya|action: menabung|destination: untuk membeli|object: rumah."
   },
   "42:0:6": {
-    "jp": "destination:子供のために、|time:毎朝|object:お弁当を|action:作ります。",
-    "id": "-:Saya|action: membuat|object: bekal|time: setiap pagi|destination: demi anak."
+    "jp": "reason:子供のために、|time:毎朝|object:お弁当を|action:作ります。",
+    "id": "-:Saya|action: membuat|object: bekal|time: setiap pagi|reason: demi anak."
   },
   "42:1:0": {
     "jp": "object:日本語が|modifier:上手に|action:話せる|reason:ように、|time:毎日|predicate:練習しています。",
@@ -2345,8 +2345,8 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "topic:Anak itu|predicate: sepertinya akan|action: menangis."
   },
   "43:0:3": {
-    "jp": "subject:バスが|action:出|predicate:そうです|reason:から、|action:急ぎましょう。",
-    "id": "subject:Bus|predicate: sepertinya akan segera|action: berangkat,|reason: jadi|action: mari cepat."
+    "jp": "subject:バスが|action:出そうですから、|action:急ぎましょう。",
+    "id": "subject:Bus|complement: sepertinya |predicate: akan segera|action: berangkat, jadi|action: mari cepat."
   },
   "43:0:4": {
     "jp": "subject:木が|action:倒れ|predicate:そうでした。",
@@ -2369,7 +2369,7 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "topic:Tanaka|predicate: kelihatannya|modifier: sehat/bersemangat."
   },
   "43:1:2": {
-    "jp": "topic:あの店は|modifier:高|predicate:そうです。",
+    "jp": "topic:あの店は|modifier:高そう|predicate:です。",
     "id": "topic:Toko itu|predicate: kelihatannya|modifier: mahal."
   },
   "43:1:3": {
