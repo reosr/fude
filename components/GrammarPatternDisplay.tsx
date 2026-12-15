@@ -133,8 +133,8 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   quantity: "#C7F36B",
   relation: "#F0ABFC",
   question: "#FDBA74",
-  // Penanda pertanyaan: か／ですか memakai pink yang konsisten.
-  qmark: "#F9A8D4",
+  // Penanda pertanyaan: か／ですか memakai pink raspberry yang konsisten.
+  qmark: "#FF4D8D",
   // Penutup sopan です／でした memakai biru muda agar berbeda dari kata sebelumnya dan penanda tanya.
   polite: "#67E8F9",
   modifier: "#FF7A45", // jingga bata: beda dari merah muda (objek), kuning (keterangan), dan amber (sarana)
