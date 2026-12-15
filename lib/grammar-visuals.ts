@@ -2,7 +2,7 @@ import type { GrammarColorSegment, GrammarPatternVisual, GrammarRole } from "@/c
 import minnaExampleSegments from "@/data/minna-example-segments.json";
 import { getMinnaExampleColors } from "@/lib/minna-example-colors";
 import { getFormulaGuide } from "@/lib/formula-guides";
-import { SENTENCE_BUILDS } from "@/lib/sentence-builds";
+import { getSentenceBuild } from "@/lib/sentence-builds";
 
 const s = (text: string, role?: GrammarRole): GrammarColorSegment => ({
   text,
