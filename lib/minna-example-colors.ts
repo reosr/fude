@@ -532,7 +532,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[o:切手を][n:五枚][a:買いました]。",
-      "[t:Saya] [a:membeli] [n:lima lembar] [o:perangko]. (benda datar)"
+      "[c:Saya] [a:membeli] [n:lima lembar] [o:perangko]. (benda datar)"
     ],
     [
       "[l:駐車場に][s:車が][n:二台][a:あります]。",
@@ -548,7 +548,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[o:本を][n:一冊][a:読みました]。",
-      "[t:Saya] [a:membaca] [n:satu] [o:buku]. (buku/jilid)"
+      "[c:Saya] [a:membaca] [n:satu] [o:buku]. (buku/jilid)"
     ]
   ],
   "11:1": [
@@ -558,7 +558,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[o:切手を][n:五枚][a:買いました]。",
-      "[t:Saya] [a:membeli] [n:lima lembar] [o:perangko]."
+      "[c:Saya] [a:membeli] [n:lima lembar] [o:perangko]."
     ],
     [
       "[x:80円の][o:切手を][n:一枚][a:ください]。",
@@ -574,7 +574,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[l:スーパーで][o:卵を][n:六つ][a:買いました]。",
-      "[t:Saya] [a:membeli] [n:enam butir] [o:telur] [l:di supermarket]."
+      "[c:Saya] [a:membeli] [n:enam butir] [o:telur] [l:di supermarket]."
     ],
     [
       "[l:会議室に][s:先生が][n:三人][a:います]。",
@@ -584,61 +584,61 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "11:2": [
     [
       "[w:一週間に][n:一回][o:テニスを][a:します]。",
-      "[t:Saya] [a:bermain] [o:tenis] [n:satu kali] [w:seminggu]."
+      "[c:Saya] [a:bermain] [o:tenis] [n:satu kali] [w:seminggu]."
     ],
     [
       "[w:一か月に][n:二回][o:映画を][a:見ます]。",
-      "[t:Saya] [a:menonton] [o:film] [n:dua kali] [w:sebulan]."
+      "[c:Saya] [a:menonton] [o:film] [n:dua kali] [w:sebulan]."
     ],
     [
       "[w:一日に][n:三回][o:薬を][a:飲みます]。",
-      "[t:Saya] [a:minum] [o:obat] [n:tiga kali] [w:sehari]."
+      "[c:Saya] [a:minum] [o:obat] [n:tiga kali] [w:sehari]."
     ],
     [
       "[w:一週間に][q:何回][o:日本語を][a:勉強しますか]。",
-      "[q:Berapa kali] [w:seminggu] [t:kamu] [a:belajar] [o:bahasa Jepang]?"
+      "[q:Berapa kali] [w:seminggu] [c:kamu] [a:belajar] [o:bahasa Jepang]?"
     ],
     [
       "[w:一週間に][n:三回][o:サッカーを][a:します]。",
-      "[t:Saya] [a:bermain] [o:sepak bola] [n:tiga kali] [w:seminggu]."
+      "[c:Saya] [a:bermain] [o:sepak bola] [n:tiga kali] [w:seminggu]."
     ],
     [
       "[w:一か月に][n:一回][d:歯医者へ][a:行きます]。",
-      "[t:Saya] [a:pergi] [d:ke dokter gigi] [n:satu kali] [w:sebulan]."
+      "[c:Saya] [a:pergi] [d:ke dokter gigi] [n:satu kali] [w:sebulan]."
     ],
     [
       "[w:一年に][n:二回][d:国へ][a:帰ります]。",
-      "[t:Saya] [a:pulang] [d:ke negara asal] [n:dua kali] [w:setahun]."
+      "[c:Saya] [a:pulang] [d:ke negara asal] [n:dua kali] [w:setahun]."
     ]
   ],
   "11:3": [
     [
       "[l:日本で][w:三か月][o:日本語を][a:勉強しました]。",
-      "[t:Saya] [a:belajar] [o:bahasa Jepang] [w:selama tiga bulan] [l:di Jepang]."
+      "[c:Saya] [a:belajar] [o:bahasa Jepang] [w:selama tiga bulan] [l:di Jepang]."
     ],
     [
       "[w:毎日][w:二時間][o:日本語を][a:勉強します]。",
-      "[t:Saya] [a:belajar] [o:bahasa Jepang] [w:selama dua jam] [w:setiap hari]."
+      "[c:Saya] [a:belajar] [o:bahasa Jepang] [w:selama dua jam] [w:setiap hari]."
     ],
     [
       "[w:毎日][q:どのくらい][o:日本語を][a:勉強しますか]。",
-      "[q:Berapa lama] [t:kamu] [a:belajar] [o:bahasa Jepang] [w:setiap hari]?"
+      "[q:Berapa lama] [c:kamu] [a:belajar] [o:bahasa Jepang] [w:setiap hari]?"
     ],
     [
       "[w:夏休みに][w:二週間][d:国へ][a:帰りました]。",
-      "[t:Saya] [a:pulang] [d:ke negara asal] [w:selama dua minggu] [w:saat liburan musim panas]."
+      "[c:Saya] [a:pulang] [d:ke negara asal] [w:selama dua minggu] [w:saat liburan musim panas]."
     ],
     [
       "[w:毎朝][w:三十分][a:歩きます]。",
-      "[t:Saya] [a:berjalan kaki] [w:selama tiga puluh menit] [w:setiap pagi]."
+      "[c:Saya] [a:berjalan kaki] [w:selama tiga puluh menit] [w:setiap pagi]."
     ],
     [
       "[w:きのう][w:三時間][o:本を][a:読みました]。",
-      "[w:Kemarin] [t:saya] [a:membaca] [o:buku] [w:selama tiga jam]."
+      "[w:Kemarin] [c:saya] [a:membaca] [o:buku] [w:selama tiga jam]."
     ],
     [
       "[l:日本で][w:二年間][a:働きました]。",
-      "[t:Saya] [a:bekerja] [l:di Jepang] [w:selama dua tahun]."
+      "[c:Saya] [a:bekerja] [l:di Jepang] [w:selama dua tahun]."
     ]
   ],
   "11:4": [
@@ -678,7 +678,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:毎日][w:一時間ぐらい][o:日本語を][a:勉強します]。",
-      "[t:Saya] [a:belajar] [o:bahasa Jepang] [w:sekitar satu jam] [w:setiap hari]."
+      "[c:Saya] [a:belajar] [o:bahasa Jepang] [w:sekitar satu jam] [w:setiap hari]."
     ],
     [
       "[l:駅から][d:学校まで][w:二十分ぐらい][a:かかります]。",
@@ -686,11 +686,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:毎晩][w:三十分ぐらい][o:本を][a:読みます]。",
-      "[w:Setiap malam] [t:saya] [a:membaca] [o:buku] [w:sekitar tiga puluh menit]."
+      "[w:Setiap malam] [c:saya] [a:membaca] [o:buku] [w:sekitar tiga puluh menit]."
     ],
     [
       "[w:毎日][w:二時間ぐらい][o:本を][a:読みます]。",
-      "[t:Saya] [a:membaca] [o:buku] [w:sekitar dua jam] [w:setiap hari]."
+      "[c:Saya] [a:membaca] [o:buku] [w:sekitar dua jam] [w:setiap hari]."
     ],
     [
       "[w:今日は][s:友達が][n:五人ぐらい][a:来ます]。",
@@ -698,33 +698,33 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:一週間に][n:二回ぐらい][o:映画を][a:見ます]。",
-      "[t:Saya] [a:menonton] [o:film] [n:sekitar dua kali] [w:seminggu]."
+      "[c:Saya] [a:menonton] [o:film] [n:sekitar dua kali] [w:seminggu]."
     ]
   ],
   "11:6": [
     [
       "[o:りんごを][n:三つだけ][a:買いました]。",
-      "[t:Saya] [n:hanya] [a:membeli] [n:tiga buah] [o:apel]."
+      "[c:Saya] [n:hanya] [a:membeli] [n:tiga buah] [o:apel]."
     ],
     [
       "[w:毎日][w:二時間だけ][a:勉強します]。",
-      "[t:Saya] [a:belajar] [w:hanya dua jam] [w:setiap hari]."
+      "[c:Saya] [a:belajar] [w:hanya dua jam] [w:setiap hari]."
     ],
     [
       "[w:今日は][o:水を][n:一杯だけ][a:飲みました]。",
-      "[w:Hari ini] [t:saya] [n:hanya] [a:minum] [n:segelas] [o:air]."
+      "[w:Hari ini] [c:saya] [n:hanya] [a:minum] [n:segelas] [o:air]."
     ],
     [
       "[o:りんごを][n:一つだけ][a:食べました]。",
-      "[t:Saya] [n:hanya] [a:makan] [n:satu buah] [o:apel]."
+      "[c:Saya] [n:hanya] [a:makan] [n:satu buah] [o:apel]."
     ],
     [
       "[o:水だけ][a:飲みます]。",
-      "[t:Saya] [n:hanya] [a:minum] [o:air]."
+      "[c:Saya] [n:hanya] [a:minum] [o:air]."
     ],
     [
       "[w:今日は][o:パンを][n:一つだけ][a:食べました]。",
-      "[w:Hari ini] [t:saya] [n:hanya] [a:makan] [n:satu] [o:roti]."
+      "[w:Hari ini] [c:saya] [n:hanya] [a:makan] [n:satu] [o:roti]."
     ],
     [
       "[t:休みは][p:日曜日だけ][e:です]。",
@@ -828,7 +828,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "12:3": [
     [
       "[s:コーヒーと紅茶と][q:どちらが][p:好きですか]。— [s:コーヒーのほうが][p:好きです]。",
-      "[q:Mana yang] [p:lebih kamu sukai], [s:kopi atau teh]? — [t:Saya] [p:lebih suka] [s:kopi]."
+      "[q:Mana yang] [p:lebih kamu sukai], [s:kopi atau teh]? — [c:Saya] [p:lebih suka] [s:kopi]."
     ],
     [
       "[s:日本とインドネシアと][q:どちらが][p:暑いですか]。— [s:インドネシアのほうが][p:暑いです]。",
@@ -836,15 +836,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[s:りんごとバナナと][q:どちらが][p:好きですか]。— [s:どちらも][p:好きです]。",
-      "[q:Mana yang] [p:lebih kamu sukai], [s:apel atau pisang]? — [t:Saya] [p:suka] [s:keduanya]."
+      "[q:Mana yang] [p:lebih kamu sukai], [s:apel atau pisang]? — [c:Saya] [p:suka] [s:keduanya]."
     ],
     [
       "[s:コーヒーと紅茶と][q:どちらが][p:好きですか]。— [s:どちらも][p:好きじゃありません]。",
-      "[q:Mana yang] [p:lebih kamu sukai], [s:kopi atau teh]? — [t:Saya] [p:tidak suka] [s:keduanya]."
+      "[q:Mana yang] [p:lebih kamu sukai], [s:kopi atau teh]? — [c:Saya] [p:tidak suka] [s:keduanya]."
     ],
     [
       "[s:夏と冬と][q:どちらが][p:好きですか]。— [s:夏のほうが][p:好きです]。",
-      "[t:Kamu] [p:lebih suka] [s:musim panas atau musim dingin]? — [t:Saya] [p:lebih suka] [s:musim panas]."
+      "[c:Kamu] [p:lebih suka] [s:musim panas atau musim dingin]? — [c:Saya] [p:lebih suka] [s:musim panas]."
     ],
     [
       "[s:電車とバスと][q:どちらが][p:便利ですか]。— [s:電車のほうが][p:便利です]。",
@@ -858,7 +858,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "12:4": [
     [
       "[l:果物で][s:マンゴーが][r:いちばん][p:好きです]。",
-      "[l:Di antara buah-buahan], [t:saya] [r:paling] [p:suka] [s:mangga]."
+      "[l:Di antara buah-buahan], [c:saya] [r:paling] [p:suka] [s:mangga]."
     ],
     [
       "[l:スポーツで][s:サッカーが][r:いちばん][p:おもしろいです]。",
@@ -870,7 +870,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[l:果物の中で]、[s:ぶどうが][r:いちばん][p:好きです]。",
-      "[l:Di antara buah-buahan], [t:saya] [r:paling] [p:suka] [s:anggur]."
+      "[l:Di antara buah-buahan], [c:saya] [r:paling] [p:suka] [s:anggur]."
     ],
     [
       "[w:一年で][q:いつが][r:いちばん][p:暑いですか]。— [s:八月が][r:いちばん][p:暑いです]。",
@@ -882,7 +882,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[l:日本料理で][q:何が][r:いちばん][p:好きですか]。— [s:すしが][r:いちばん][p:好きです]。",
-      "[l:Di antara masakan Jepang], [q:apa yang] [r:paling] [p:kamu sukai]? — [t:Saya] [r:paling] [p:suka] [s:sushi]."
+      "[l:Di antara masakan Jepang], [q:apa yang] [r:paling] [p:kamu sukai]? — [c:Saya] [r:paling] [p:suka] [s:sushi]."
     ]
   ],
   "12:5": [
@@ -904,7 +904,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:まだ][p:学生][e:です]。",
-      "[t:Saya] [r:masih] [p:pelajar]."
+      "[c:Saya] [r:masih] [p:pelajar]."
     ],
     [
       "[r:まだ][s:時間が][a:あります]。",
@@ -922,49 +922,49 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "13:0": [
     [
       "[x:新しい][o:自転車が][p:欲しいです]。",
-      "[t:Saya] [p:ingin memiliki] [o:sepeda] [x:baru]. (positif)"
+      "[c:Saya] [p:ingin memiliki] [o:sepeda] [x:baru]. (positif)"
     ],
     [
       "[w:今は][o:車が][p:欲しくないです]。",
-      "[w:Sekarang] [t:saya] [p:tidak ingin] [o:mobil]. (negatif)"
+      "[w:Sekarang] [c:saya] [p:tidak ingin] [o:mobil]. (negatif)"
     ],
     [
       "[w:去年は][x:新しい][o:自転車が][p:欲しかったです]。",
-      "[w:Tahun lalu] [t:saya] [p:ingin] [o:sepeda] [x:baru]. (lampau positif)"
+      "[w:Tahun lalu] [c:saya] [p:ingin] [o:sepeda] [x:baru]. (lampau positif)"
     ],
     [
       "[w:去年は][x:新しい][o:パソコンが][p:欲しくなかったです]。",
-      "[w:Tahun lalu] [t:saya] [p:tidak ingin] [o:komputer] [x:baru]. (lampau negatif)"
+      "[w:Tahun lalu] [c:saya] [p:tidak ingin] [o:komputer] [x:baru]. (lampau negatif)"
     ],
     [
       "[q:何が][p:欲しいですか]。",
-      "[t:Kamu] [p:ingin] [q:apa]? (pertanyaan)"
+      "[c:Kamu] [p:ingin] [q:apa]? (pertanyaan)"
     ],
     [
       "[w:誕生日に][x:新しい][o:時計が][p:欲しいです]。",
-      "[t:Saya] [p:ingin] [o:jam tangan] [x:baru] [w:untuk ulang tahun]."
+      "[c:Saya] [p:ingin] [o:jam tangan] [x:baru] [w:untuk ulang tahun]."
     ],
     [
       "[w:今は][x:冷たい][o:水が][p:欲しいです]。",
-      "[w:Sekarang] [t:saya] [p:ingin] [o:air] [x:dingin]."
+      "[w:Sekarang] [c:saya] [p:ingin] [o:air] [x:dingin]."
     ]
   ],
   "13:1": [
     [
       "[d:日本へ][a:行きたいです]。",
-      "[t:Saya] [a:ingin pergi] [d:ke Jepang]. (positif)"
+      "[c:Saya] [a:ingin pergi] [d:ke Jepang]. (positif)"
     ],
     [
       "[w:今日は][a:働きたくないです]。",
-      "[w:Hari ini] [t:saya] [a:tidak ingin bekerja]. (negatif)"
+      "[w:Hari ini] [c:saya] [a:tidak ingin bekerja]. (negatif)"
     ],
     [
       "[w:昨日は][o:友達に][a:会いたかったです]。",
-      "[w:Kemarin] [t:saya] [a:ingin bertemu] [o:teman]. (lampau positif)"
+      "[w:Kemarin] [c:saya] [a:ingin bertemu] [o:teman]. (lampau positif)"
     ],
     [
       "[w:昨日は][o:野菜を][a:食べたくなかったです]。",
-      "[w:Kemarin] [t:saya] [a:tidak ingin makan] [o:sayur]. (lampau negatif)"
+      "[w:Kemarin] [c:saya] [a:tidak ingin makan] [o:sayur]. (lampau negatif)"
     ],
     [
       "[w:週末]、[q:何を][a:したいですか]。",
@@ -972,25 +972,25 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:来月]、[d:京都へ][a:旅行したいです]。",
-      "[w:Bulan depan] [t:saya] [a:ingin berwisata] [d:ke Kyoto]."
+      "[w:Bulan depan] [c:saya] [a:ingin berwisata] [d:ke Kyoto]."
     ],
     [
       "[w:今晩]、[r:友達と][o:映画を][a:見たいです]。",
-      "[w:Malam ini] [t:saya] [a:ingin menonton] [o:film] [r:bersama teman]."
+      "[w:Malam ini] [c:saya] [a:ingin menonton] [o:film] [r:bersama teman]."
     ],
     [
       "[w:休みの日は]、[l:海で][a:泳ぎたいです]。",
-      "[w:Pada hari libur], [t:saya] [a:ingin berenang] [l:di laut]."
+      "[w:Pada hari libur], [c:saya] [a:ingin berenang] [l:di laut]."
     ]
   ],
   "13:2": [
     [
       "[d:京都へ][y:花を見に][a:行きます]。",
-      "[t:Saya] [a:pergi] [d:ke Kyoto] [y:untuk melihat bunga]."
+      "[c:Saya] [a:pergi] [d:ke Kyoto] [y:untuk melihat bunga]."
     ],
     [
       "[d:スーパーへ][y:牛乳を買いに][a:行きます]。",
-      "[t:Saya] [a:pergi] [d:ke supermarket] [y:untuk membeli susu]."
+      "[c:Saya] [a:pergi] [d:ke supermarket] [y:untuk membeli susu]."
     ],
     [
       "[s:友達が][d:うちへ][y:遊びに][a:来ます]。",
@@ -998,15 +998,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:日曜日に][y:買い物に][a:行きます]。",
-      "[w:Hari Minggu] [t:saya] [a:pergi] [y:berbelanja]. (tujuan berupa kata benda)"
+      "[w:Hari Minggu] [c:saya] [a:pergi] [y:berbelanja]. (tujuan berupa kata benda)"
     ],
     [
       "[w:明日]、[d:図書館へ][y:本を借りに][a:行きます]。",
-      "[w:Besok] [t:saya] [a:pergi] [d:ke perpustakaan] [y:untuk meminjam buku]."
+      "[w:Besok] [c:saya] [a:pergi] [d:ke perpustakaan] [y:untuk meminjam buku]."
     ],
     [
       "[r:友達と][y:映画を見に][a:行きます]。",
-      "[t:Saya] [a:pergi] [r:bersama teman] [y:untuk menonton film]."
+      "[c:Saya] [a:pergi] [r:bersama teman] [y:untuk menonton film]."
     ],
     [
       "[t:母は][d:スーパーへ][y:野菜を買いに][a:行きます]。",
@@ -1014,13 +1014,13 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:夏休みに][d:日本へ][y:旅行に][a:行きます]。",
-      "[t:Saya] [a:pergi] [y:berwisata] [d:ke Jepang] [w:saat liburan musim panas]."
+      "[c:Saya] [a:pergi] [y:berwisata] [d:ke Jepang] [w:saat liburan musim panas]."
     ]
   ],
   "13:3": [
     [
       "[o:何か][a:食べたいです]。",
-      "[t:Saya] [a:ingin makan] [o:sesuatu]."
+      "[c:Saya] [a:ingin makan] [o:sesuatu]."
     ],
     [
       "[w:週末]、[d:どこかへ][y:遊びに][a:行きませんか]。",
@@ -1032,7 +1032,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[l:駅で][o:だれかに][a:会いました]。",
-      "[t:Saya] [a:bertemu] [o:seseorang] [l:di stasiun]."
+      "[c:Saya] [a:bertemu] [o:seseorang] [l:di stasiun]."
     ],
     [
       "[o:何か][a:飲みませんか]。",
@@ -1040,15 +1040,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[l:どこかで][o:昼ごはんを][a:食べたいです]。",
-      "[t:Saya] [a:ingin makan] [o:siang] [l:di suatu tempat]."
+      "[c:Saya] [a:ingin makan] [o:siang] [l:di suatu tempat]."
     ],
     [
       "[o:だれかに][o:電話を][a:かけます]。",
-      "[t:Saya] [a:akan menelepon] [o:seseorang]."
+      "[c:Saya] [a:akan menelepon] [o:seseorang]."
     ],
     [
       "[l:どこかに][a:座りたいです]。",
-      "[t:Saya] [a:ingin duduk] [l:di suatu tempat]."
+      "[c:Saya] [a:ingin duduk] [l:di suatu tempat]."
     ]
   ],
   "14:0": [
@@ -1208,7 +1208,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "14:3": [
     [
       "[w:今][o:本を][a:読んでいます]。",
-      "[t:Saya] [a:sedang membaca] [o:buku] [w:sekarang]."
+      "[c:Saya] [a:sedang membaca] [o:buku] [w:sekarang]."
     ],
     [
       "[t:田中さんは][m:電話で][a:話しています]。",
@@ -1246,7 +1246,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[s:パソコンの使い方が][p:分かりません]。",
-      "[t:Saya] [p:tidak mengerti] [s:cara menggunakan komputer]."
+      "[c:Saya] [p:tidak mengerti] [s:cara menggunakan komputer]."
     ],
     [
       "[o:この料理の作り方を][a:知っていますか]。",
@@ -1258,7 +1258,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[s:この漢字の書き方が][p:分かりません]。",
-      "[t:Saya] [p:tidak tahu] [s:cara menulis kanji ini]."
+      "[c:Saya] [p:tidak tahu] [s:cara menulis kanji ini]."
     ],
     [
       "[o:駅への行き方を][a:知っていますか]。",
@@ -1310,35 +1310,35 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "15:0": [
     [
       "[l:ここで][o:写真を][a:撮っても][p:いいですか]。— [r:はい、][p:いいですよ]。",
-      "[p:Bolehkah] [t:saya] [a:mengambil] [o:foto] [l:di sini]? — [r:Ya,] [p:boleh]."
+      "[p:Bolehkah] [c:saya] [a:mengambil] [o:foto] [l:di sini]? — [r:Ya,] [p:boleh]."
     ],
     [
       "[o:この本を][a:借りても][p:いいですか]。— [r:ええ、][p:どうぞ。]",
-      "[p:Bolehkah] [t:saya] [a:meminjam] [o:buku ini]? — [r:Ya,] [p:silakan.]"
+      "[p:Bolehkah] [c:saya] [a:meminjam] [o:buku ini]? — [r:Ya,] [p:silakan.]"
     ],
     [
       "[l:ここで][a:食べても][p:いいですか]。— [r:すみません、][p:ちょっと……。]",
-      "[p:Bolehkah] [t:saya] [a:makan] [l:di sini]? — [r:Maaf,] [p:sepertinya tidak bisa.]"
+      "[p:Bolehkah] [c:saya] [a:makan] [l:di sini]? — [r:Maaf,] [p:sepertinya tidak bisa.]"
     ],
     [
       "[l:ここで][o:水を][a:飲んでも][p:いいですか]。— [r:はい、][p:いいですよ]。",
-      "[p:Bolehkah] [t:saya] [a:minum] [o:air] [l:di sini]? — [r:Ya,] [p:boleh]."
+      "[p:Bolehkah] [c:saya] [a:minum] [o:air] [l:di sini]? — [r:Ya,] [p:boleh]."
     ],
     [
       "[l:ここに][a:座っても][p:いいですか]。— [r:はい、][p:いいですよ]。",
-      "[p:Bolehkah] [t:saya] [a:duduk] [l:di sini]? — [r:Ya,] [p:boleh]."
+      "[p:Bolehkah] [c:saya] [a:duduk] [l:di sini]? — [r:Ya,] [p:boleh]."
     ],
     [
       "[o:このペンを][a:使っても][p:いいですか]。— [r:ええ、][p:どうぞ。]",
-      "[p:Bolehkah] [t:saya] [a:memakai] [o:pena ini]? — [r:Ya,] [p:silakan.]"
+      "[p:Bolehkah] [c:saya] [a:memakai] [o:pena ini]? — [r:Ya,] [p:silakan.]"
     ],
     [
       "[w:明日]、[a:休んでも][p:いいですか]。— [r:はい、][p:大丈夫です]。",
-      "[p:Bolehkah] [t:saya] [a:libur] [w:besok]? — [r:Ya,] [p:tidak apa-apa]."
+      "[p:Bolehkah] [c:saya] [a:libur] [w:besok]? — [r:Ya,] [p:tidak apa-apa]."
     ],
     [
       "[l:ここで][a:電話しても][p:いいですか]。— [r:すみません、][p:ちょっと……。]",
-      "[p:Bolehkah] [t:saya] [a:menelepon] [l:di sini]? — [r:Maaf,] [p:sepertinya tidak bisa.]"
+      "[p:Bolehkah] [c:saya] [a:menelepon] [l:di sini]? — [r:Maaf,] [p:sepertinya tidak bisa.]"
     ]
   ],
   "15:1": [
@@ -1446,15 +1446,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "15:4": [
     [
       "[o:山田さんを][a:知っていますか]。— [r:はい、][a:知っています]。",
-      "[a:Apakah kamu mengenal] [o:Yamada]? — [r:Ya,] [t:saya] [a:mengenalnya]."
+      "[a:Apakah kamu mengenal] [o:Yamada]? — [r:Ya,] [c:saya] [a:mengenalnya]."
     ],
     [
       "[o:あの店を][a:知っていますか]。— [r:いいえ、][a:知りません]。",
-      "[a:Apakah kamu tahu] [o:toko itu]? — [r:Tidak,] [t:saya] [a:tidak tahu]."
+      "[a:Apakah kamu tahu] [o:toko itu]? — [r:Tidak,] [c:saya] [a:tidak tahu]."
     ],
     [
       "[o:田中さんの電話番号を][a:知っています]。",
-      "[t:Saya] [a:tahu] [o:nomor telepon Tanaka]."
+      "[c:Saya] [a:tahu] [o:nomor telepon Tanaka]."
     ],
     [
       "[o:この歌を][a:知っていますか]。",
@@ -1480,61 +1480,61 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "16:0": [
     [
       "[o:朝ご飯を][a:食べて]、[o:歯を][a:磨いて]、[d:学校へ][a:行きます]。",
-      "[t:Saya] [a:sarapan], [a:menyikat] [o:gigi], lalu [a:pergi] [d:ke sekolah]."
+      "[c:Saya] [a:sarapan], [a:menyikat] [o:gigi], lalu [a:pergi] [d:ke sekolah]."
     ],
     [
       "[w:昨日][d:デパートへ][a:行って]、[o:服を][a:買って]、[o:友達に][a:会いました]。",
-      "[w:Kemarin] [t:saya] [a:pergi] [d:ke department store], [a:membeli] [o:pakaian], lalu [a:bertemu] [o:teman]."
+      "[w:Kemarin] [c:saya] [a:pergi] [d:ke department store], [a:membeli] [o:pakaian], lalu [a:bertemu] [o:teman]."
     ],
     [
       "[w:毎朝][a:起きて]、[o:シャワーを][a:浴びて]、[o:コーヒーを][a:飲みます]。",
-      "[w:Setiap pagi] [t:saya] [a:bangun], [a:mandi], lalu [a:minum] [o:kopi]."
+      "[w:Setiap pagi] [c:saya] [a:bangun], [a:mandi], lalu [a:minum] [o:kopi]."
     ],
     [
       "[d:家へ][a:帰って]、[o:晩ごはんを][a:食べて]、[a:寝ます]。",
-      "[t:Saya] [a:pulang] [d:ke rumah], [a:makan] [o:malam], lalu [a:tidur]."
+      "[c:Saya] [a:pulang] [d:ke rumah], [a:makan] [o:malam], lalu [a:tidur]."
     ],
     [
       "[w:毎朝]、[o:顔を][a:洗って]、[o:朝ご飯を][a:食べて]、[d:学校へ][a:行きます]。",
-      "[w:Setiap pagi] [t:saya] [a:mencuci] [o:muka], [a:sarapan], lalu [a:pergi] [d:ke sekolah]."
+      "[w:Setiap pagi] [c:saya] [a:mencuci] [o:muka], [a:sarapan], lalu [a:pergi] [d:ke sekolah]."
     ],
     [
       "[w:日曜日]、[d:図書館へ][a:行って]、[o:本を][a:借りて]、[l:家で][a:読みました]。",
-      "[w:Hari Minggu] [t:saya] [a:pergi] [d:ke perpustakaan], [a:meminjam] [o:buku], lalu [a:membacanya] [l:di rumah]."
+      "[w:Hari Minggu] [c:saya] [a:pergi] [d:ke perpustakaan], [a:meminjam] [o:buku], lalu [a:membacanya] [l:di rumah]."
     ],
     [
       "[d:家へ][a:帰って]、[o:手を][a:洗って]、[o:晩ご飯を][a:食べました]。",
-      "[t:Saya] [a:pulang] [d:ke rumah], [a:mencuci] [o:tangan], lalu [a:makan] [o:malam]."
+      "[c:Saya] [a:pulang] [d:ke rumah], [a:mencuci] [o:tangan], lalu [a:makan] [o:malam]."
     ]
   ],
   "16:1": [
     [
       "[o:宿題を][a:してから][o:テレビを][a:見ます]。",
-      "[t:Saya] [a:menonton] [o:televisi] [a:setelah mengerjakan] [o:PR]."
+      "[c:Saya] [a:menonton] [o:televisi] [a:setelah mengerjakan] [o:PR]."
     ],
     [
       "[s:仕事が][a:終わってから]、[a:飲みに行きます]。",
-      "[a:Setelah] [s:pekerjaan] [a:selesai], [t:saya] [a:pergi minum]."
+      "[a:Setelah] [s:pekerjaan] [a:selesai], [c:saya] [a:pergi minum]."
     ],
     [
       "[o:手を][a:洗ってから]、[o:ご飯を][a:食べます]。",
-      "[t:Saya] [a:mencuci] [o:tangan] [a:terlebih dahulu], baru [a:makan]."
+      "[c:Saya] [a:mencuci] [o:tangan] [a:terlebih dahulu], baru [a:makan]."
     ],
     [
       "[o:シャワーを][a:浴びてから]、[a:寝ます]。",
-      "[t:Saya] [a:tidur] [a:setelah mandi]."
+      "[c:Saya] [a:tidur] [a:setelah mandi]."
     ],
     [
       "[o:朝ご飯を][a:食べてから]、[d:学校へ][a:行きます]。",
-      "[t:Saya] [a:pergi] [d:ke sekolah] [a:setelah sarapan]."
+      "[c:Saya] [a:pergi] [d:ke sekolah] [a:setelah sarapan]."
     ],
     [
       "[d:駅に][a:着いてから]、[o:友達に][a:電話します]。",
-      "[a:Setelah tiba] [d:di stasiun], [t:saya] [a:menelepon] [o:teman]."
+      "[a:Setelah tiba] [d:di stasiun], [c:saya] [a:menelepon] [o:teman]."
     ],
     [
       "[o:日本語を][a:勉強してから]、[o:テレビを][a:見ます]。",
-      "[t:Saya] [a:menonton] [o:televisi] [a:setelah belajar] [o:bahasa Jepang]."
+      "[c:Saya] [a:menonton] [o:televisi] [a:setelah belajar] [o:bahasa Jepang]."
     ]
   ],
   "16:2": [
@@ -1600,15 +1600,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "16:4": [
     [
       "[y:ニュースを聞いて]、[p:びっくりしました]。",
-      "[t:Saya] [p:terkejut] [y:setelah mendengar berita itu]."
+      "[c:Saya] [p:terkejut] [y:setelah mendengar berita itu]."
     ],
     [
       "[y:風邪をひいて]、[o:学校を][a:休みました]。",
-      "[t:Saya] [a:tidak masuk] [o:sekolah] [y:karena terkena flu]."
+      "[c:Saya] [a:tidak masuk] [o:sekolah] [y:karena terkena flu]."
     ],
     [
       "[y:友達に会えて]、[p:うれしかったです]。",
-      "[t:Saya] [p:senang] [y:bisa bertemu teman]."
+      "[c:Saya] [p:senang] [y:bisa bertemu teman]."
     ],
     [
       "[y:雨が降って]、[s:道が][p:ぬれました]。",
@@ -1616,15 +1616,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[y:プレゼントをもらって]、[p:うれしかったです]。",
-      "[t:Saya] [p:senang] [y:setelah menerima hadiah itu]."
+      "[c:Saya] [p:senang] [y:setelah menerima hadiah itu]."
     ],
     [
       "[y:大きな音を聞いて]、[p:びっくりしました]。",
-      "[t:Saya] [p:terkejut] [y:setelah mendengar suara keras]."
+      "[c:Saya] [p:terkejut] [y:setelah mendengar suara keras]."
     ],
     [
       "[y:たくさん歩いて]、[p:疲れました]。",
-      "[t:Saya] [p:lelah] [y:karena banyak berjalan]."
+      "[c:Saya] [p:lelah] [y:karena banyak berjalan]."
     ]
   ],
   "17:0": [
@@ -1660,31 +1660,31 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "17:1": [
     [
       "[w:今日][o:薬を][a:飲まなければなりません]。",
-      "[w:Hari ini] [t:saya] [a:harus minum] [o:obat]."
+      "[w:Hari ini] [c:saya] [a:harus minum] [o:obat]."
     ],
     [
       "[w:明日までに][o:レポートを][a:出さなければなりません]。",
-      "[t:Saya] [a:harus mengumpulkan] [o:laporan] [w:paling lambat besok]."
+      "[c:Saya] [a:harus mengumpulkan] [o:laporan] [w:paling lambat besok]."
     ],
     [
       "[w:毎日][o:日本語を][a:勉強しなければなりません]。",
-      "[t:Saya] [a:harus belajar] [o:bahasa Jepang] [w:setiap hari]."
+      "[c:Saya] [a:harus belajar] [o:bahasa Jepang] [w:setiap hari]."
     ],
     [
       "[w:明日]、[d:病院へ][a:行かなければなりません]。",
-      "[w:Besok] [t:saya] [a:harus pergi] [d:ke rumah sakit]."
+      "[w:Besok] [c:saya] [a:harus pergi] [d:ke rumah sakit]."
     ],
     [
       "[w:毎朝][w:六時に][a:起きなければなりません]。",
-      "[t:Saya] [a:harus bangun] [w:pukul enam] [w:setiap pagi]."
+      "[c:Saya] [a:harus bangun] [w:pukul enam] [w:setiap pagi]."
     ],
     [
       "[w:今日は][o:部屋を][a:掃除しなければなりません]。",
-      "[w:Hari ini] [t:saya] [a:harus membersihkan] [o:kamar]."
+      "[w:Hari ini] [c:saya] [a:harus membersihkan] [o:kamar]."
     ],
     [
       "[w:明日までに][o:この本を][a:返さなければなりません]。",
-      "[t:Saya] [a:harus mengembalikan] [o:buku ini] [w:paling lambat besok]."
+      "[c:Saya] [a:harus mengembalikan] [o:buku ini] [w:paling lambat besok]."
     ]
   ],
   "17:2": [
@@ -1702,7 +1702,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:今日は][d:学校へ][a:行かなくても][p:いいです]。",
-      "[w:Hari ini] [t:saya] [p:tidak perlu] [a:pergi] [d:ke sekolah]."
+      "[w:Hari ini] [c:saya] [p:tidak perlu] [a:pergi] [d:ke sekolah]."
     ],
     [
       "[w:今日は][o:制服を][a:着なくても][p:いいです]。",
@@ -1710,7 +1710,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:休みの日は][d:会社へ][a:行かなくても][p:いいです]。",
-      "[w:Pada hari libur], [t:saya] [p:tidak perlu] [a:pergi] [d:ke kantor]."
+      "[w:Pada hari libur], [c:saya] [p:tidak perlu] [a:pergi] [d:ke kantor]."
     ],
     [
       "[w:明日は][w:早く][a:起きなくても][p:いいです]。",
@@ -1720,23 +1720,23 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "17:3": [
     [
       "[w:日曜日は][a:働きません]。",
-      "[w:Kalau hari Minggu], [t:saya] [a:tidak bekerja]."
+      "[w:Kalau hari Minggu], [c:saya] [a:tidak bekerja]."
     ],
     [
       "[t:コーヒーは][a:飲みません]。[t:お茶は][a:飲みます]。",
-      "[t:Kalau kopi], [t:saya] [a:tidak minum]. [t:Kalau teh], [t:saya] [a:minum]."
+      "[c:Kalau] [t:kopi], [c:saya] [a:tidak minum]. [c:Kalau] [t:teh], [c:saya] [a:minum]."
     ],
     [
       "[t:レポートは][w:明日][a:出します]。",
-      "[t:Untuk laporan], [t:saya] [a:akan mengumpulkannya] [w:besok]."
+      "[c:Untuk] [t:laporan], [c:saya] [a:akan mengumpulkannya] [w:besok]."
     ],
     [
       "[t:魚は][a:食べます][r:が、][t:肉は][a:食べません]。",
-      "[t:Kalau ikan], [t:saya] [a:makan], [r:tetapi] [t:kalau daging], [t:saya] [a:tidak]."
+      "[c:Kalau] [t:ikan], [c:saya] [a:makan], [r:tetapi] [c:kalau] [t:daging], [c:saya] [a:tidak]."
     ],
     [
       "[t:私は][t:コーヒーは][a:飲みます][r:が、][t:紅茶は][a:飲みません]。",
-      "[t:Kalau kopi], [t:saya] [a:minum], [r:tetapi] [t:kalau teh hitam], [t:saya] [a:tidak]."
+      "[c:Kalau] [t:kopi], [t:saya] [a:minum], [r:tetapi] [c:kalau] [t:teh hitam], [t:saya] [a:tidak]."
     ],
     [
       "[t:朝ご飯は][a:食べました][r:が、][t:昼ご飯は][r:まだ][e:です]。",
@@ -1780,31 +1780,31 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "17:5": [
     [
       "[m:朝ご飯を食べないで]、[d:学校へ][a:行きました]。",
-      "[t:Saya] [a:pergi] [d:ke sekolah] [m:tanpa sarapan]."
+      "[c:Saya] [a:pergi] [d:ke sekolah] [m:tanpa sarapan]."
     ],
     [
       "[m:辞書を使わないで]、[o:日本語の新聞を][a:読みました]。",
-      "[t:Saya] [a:membaca] [o:koran bahasa Jepang] [m:tanpa menggunakan kamus]."
+      "[c:Saya] [a:membaca] [o:koran bahasa Jepang] [m:tanpa menggunakan kamus]."
     ],
     [
       "[m:電気を消さないで]、[o:部屋を][a:出ました]。",
-      "[t:Saya] [a:keluar] [o:kamar] [m:tanpa mematikan lampu]."
+      "[c:Saya] [a:keluar] [o:kamar] [m:tanpa mematikan lampu]."
     ],
     [
       "[m:朝ごはんを食べないで][o:家を][a:出ました]。",
-      "[t:Saya] [a:keluar] [o:rumah] [m:tanpa sarapan]."
+      "[c:Saya] [a:keluar] [o:rumah] [m:tanpa sarapan]."
     ],
     [
       "[m:音楽を聞かないで]、[a:勉強しました]。",
-      "[t:Saya] [a:belajar] [m:tanpa mendengarkan musik]."
+      "[c:Saya] [a:belajar] [m:tanpa mendengarkan musik]."
     ],
     [
       "[m:自動車を使わないで]、[d:駅まで][a:歩きました]。",
-      "[t:Saya] [a:berjalan kaki] [d:sampai stasiun] [m:tanpa menggunakan mobil]."
+      "[c:Saya] [a:berjalan kaki] [d:sampai stasiun] [m:tanpa menggunakan mobil]."
     ],
     [
       "[m:何も食べないで]、[a:出かけました]。",
-      "[t:Saya] [a:pergi keluar] [m:tanpa makan apa pun]."
+      "[c:Saya] [a:pergi keluar] [m:tanpa makan apa pun]."
     ]
   ],
   "18:0": [
@@ -1814,15 +1814,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[s:料理が][p:できます]。",
-      "[t:Saya] [p:bisa] [s:memasak]. (Nができます)"
+      "[c:Saya] [p:bisa] [s:memasak]. (Nができます)"
     ],
     [
       "[s:ひらがなを読むことが][p:できます]。",
-      "[t:Saya] [p:bisa] [s:membaca hiragana]. (V bentuk kamus + ことができます)"
+      "[c:Saya] [p:bisa] [s:membaca hiragana]. (V bentuk kamus + ことができます)"
     ],
     [
       "[s:漢字を書くことが][p:できます]。",
-      "[t:Saya] [p:bisa] [s:menulis kanji]. (V bentuk kamus + ことができます)"
+      "[c:Saya] [p:bisa] [s:menulis kanji]. (V bentuk kamus + ことができます)"
     ],
     [
       "[t:私は][s:英語を話すことが][p:できます]。",
@@ -1840,31 +1840,31 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "18:1": [
     [
       "[l:ここで][s:コピーをすることが][p:できます]。",
-      "[l:Di sini] [t:kita] [p:bisa] [s:memfotokopi]."
+      "[l:Di sini] [c:kita] [p:bisa] [s:memfotokopi]."
     ],
     [
       "[l:この図書館で][s:本を借りることが][p:できます]。",
-      "[l:Di perpustakaan ini], [t:kita] [p:bisa] [s:meminjam buku]."
+      "[l:Di perpustakaan ini], [c:kita] [p:bisa] [s:meminjam buku]."
     ],
     [
       "[l:この部屋で][s:食べることは][p:できません]。",
-      "[l:Di ruangan ini] [t:kita] [p:tidak boleh/tidak bisa] [s:makan]."
+      "[l:Di ruangan ini] [c:kita] [p:tidak boleh/tidak bisa] [s:makan]."
     ],
     [
       "[l:この店では][s:カードで払うことが][p:できます]。",
-      "[l:Di toko ini], [t:kita] [p:bisa] [s:membayar dengan kartu]."
+      "[l:Di toko ini], [c:kita] [p:bisa] [s:membayar dengan kartu]."
     ],
     [
       "[l:このホテルで][s:インターネットを使うことが][p:できます]。",
-      "[l:Di hotel ini], [t:kita] [p:bisa] [s:menggunakan internet]."
+      "[l:Di hotel ini], [c:kita] [p:bisa] [s:menggunakan internet]."
     ],
     [
       "[l:駅で][s:切符を買うことが][p:できます]。",
-      "[l:Di stasiun], [t:kita] [p:bisa] [s:membeli tiket]."
+      "[l:Di stasiun], [c:kita] [p:bisa] [s:membeli tiket]."
     ],
     [
       "[l:この図書館で][s:新聞を読むことが][p:できます]。",
-      "[l:Di perpustakaan ini], [t:kita] [p:bisa] [s:membaca koran]."
+      "[l:Di perpustakaan ini], [c:kita] [p:bisa] [s:membaca koran]."
     ]
   ],
   "18:2": [
@@ -1896,53 +1896,53 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "18:3": [
     [
       "[w:寝る前に]、[o:歯を][a:磨きます]。",
-      "[t:Saya] [a:menyikat] [o:gigi] [w:sebelum tidur]. (V bentuk kamus)"
+      "[c:Saya] [a:menyikat] [o:gigi] [w:sebelum tidur]. (V bentuk kamus)"
     ],
     [
       "[w:食事の前に]、[o:手を][a:洗います]。",
-      "[t:Saya] [a:mencuci] [o:tangan] [w:sebelum makan]. (Nの前に)"
+      "[c:Saya] [a:mencuci] [o:tangan] [w:sebelum makan]. (Nの前に)"
     ],
     [
       "[w:会議の前に]、[o:資料を][a:読みます]。",
-      "[t:Saya] [a:membaca] [o:bahan rapat] [w:sebelum rapat]."
+      "[c:Saya] [a:membaca] [o:bahan rapat] [w:sebelum rapat]."
     ],
     [
       "[w:三時間前に][o:家を][a:出ました]。",
-      "[t:Saya] [a:berangkat] [o:dari rumah] [w:tiga jam yang lalu]. (durasi + 前に)"
+      "[c:Saya] [a:berangkat] [o:dari rumah] [w:tiga jam yang lalu]. (durasi + 前に)"
     ],
     [
       "[w:出かける前に]、[o:窓を][a:閉めます]。",
-      "[t:Saya] [a:menutup] [o:jendela] [w:sebelum pergi keluar]."
+      "[c:Saya] [a:menutup] [o:jendela] [w:sebelum pergi keluar]."
     ],
     [
       "[w:授業の前に]、[o:宿題を][a:します]。",
-      "[t:Saya] [a:mengerjakan] [o:PR] [w:sebelum pelajaran dimulai]."
+      "[c:Saya] [a:mengerjakan] [o:PR] [w:sebelum pelajaran dimulai]."
     ],
     [
       "[w:三十分前に]、[o:家を][a:出ました]。",
-      "[t:Saya] [a:berangkat] [o:dari rumah] [w:tiga puluh menit yang lalu]."
+      "[c:Saya] [a:berangkat] [o:dari rumah] [w:tiga puluh menit yang lalu]."
     ]
   ],
   "19:0": [
     [
       "[w:昨日]、[o:パンを][a:買った]。",
-      "[w:Kemarin] [t:saya] [a:membeli] [o:roti]. (買う→買った, う→った)"
+      "[w:Kemarin] [c:saya] [a:membeli] [o:roti]. (買う→買った, う→った)"
     ],
     [
       "[w:昨日]、[l:駅で][o:友達を][a:待った]。",
-      "[w:Kemarin] [t:saya] [a:menunggu] [o:teman] [l:di stasiun]. (待つ→待った, つ→った)"
+      "[w:Kemarin] [c:saya] [a:menunggu] [o:teman] [l:di stasiun]. (待つ→待った, つ→った)"
     ],
     [
       "[w:昨日]、[d:家に][a:帰った]。",
-      "[w:Kemarin] [t:saya] [a:pulang] [d:ke rumah]. (帰る→帰った, る→った)"
+      "[w:Kemarin] [c:saya] [a:pulang] [d:ke rumah]. (帰る→帰った, る→った)"
     ],
     [
       "[w:昼ご飯に][o:水を][a:飲んだ]。",
-      "[t:Saya] [a:minum] [o:air] [w:saat makan siang]. (飲む→飲んだ, む→んだ)"
+      "[c:Saya] [a:minum] [o:air] [w:saat makan siang]. (飲む→飲んだ, む→んだ)"
     ],
     [
       "[w:日曜日に][l:公園で][a:遊んだ]。",
-      "[w:Hari Minggu] [t:saya] [a:bermain] [l:di taman]. (遊ぶ→遊んだ, ぶ→んだ)"
+      "[w:Hari Minggu] [c:saya] [a:bermain] [l:di taman]. (遊ぶ→遊んだ, ぶ→んだ)"
     ],
     [
       "[s:魚が][a:死んだ]。",
@@ -1950,27 +1950,27 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[o:名前を][a:書いた]。",
-      "[t:Saya] [a:menulis] [o:nama]. (書く→書いた, く→いた)"
+      "[c:Saya] [a:menulis] [o:nama]. (書く→書いた, く→いた)"
     ],
     [
       "[w:昨日]、[d:学校へ][a:行った]。",
-      "[w:Kemarin] [t:saya] [a:pergi] [d:ke sekolah]. (行く→行った, pengecualian く)"
+      "[w:Kemarin] [c:saya] [a:pergi] [d:ke sekolah]. (行く→行った, pengecualian く)"
     ],
     [
       "[l:海で][a:泳いだ]。",
-      "[t:Saya] [a:berenang] [l:di laut]. (泳ぐ→泳いだ, ぐ→いだ)"
+      "[c:Saya] [a:berenang] [l:di laut]. (泳ぐ→泳いだ, ぐ→いだ)"
     ],
     [
       "[r:先生と][a:話した]。",
-      "[t:Saya] [a:berbicara] [r:dengan guru]. (話す→話した, す→した)"
+      "[c:Saya] [a:berbicara] [r:dengan guru]. (話す→話した, す→した)"
     ],
     [
       "[w:昨日]、[o:映画を][a:見た]。",
-      "[w:Kemarin] [t:saya] [a:menonton] [o:film]. (見る→見た, kelompok II)"
+      "[w:Kemarin] [c:saya] [a:menonton] [o:film]. (見る→見た, kelompok II)"
     ],
     [
       "[w:昨日]、[o:宿題を][a:した]。",
-      "[w:Kemarin] [t:saya] [a:mengerjakan] [o:PR]. (する→した, kelompok III)"
+      "[w:Kemarin] [c:saya] [a:mengerjakan] [o:PR]. (する→した, kelompok III)"
     ],
     [
       "[s:友達が][d:うちへ][a:来た]。",
@@ -1980,11 +1980,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "19:1": [
     [
       "[d:富士山に][a:登ったことがあります]。",
-      "[t:Saya] [a:pernah mendaki] [d:Gunung Fuji]."
+      "[c:Saya] [a:pernah mendaki] [d:Gunung Fuji]."
     ],
     [
       "[d:日本へ][a:行ったことがあります]。",
-      "[t:Saya] [a:pernah pergi] [d:ke Jepang]."
+      "[c:Saya] [a:pernah pergi] [d:ke Jepang]."
     ],
     [
       "[t:わたしは][o:馬に][a:乗ったことがありません]。",
@@ -1992,7 +1992,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[n:一度も][d:海外へ][a:行ったことがありません]。",
-      "[t:Saya] [n:sama sekali] [a:belum pernah pergi] [d:ke luar negeri]."
+      "[c:Saya] [n:sama sekali] [a:belum pernah pergi] [d:ke luar negeri]."
     ],
     [
       "[o:お寿司を][a:食べたことがありますか]。",
@@ -2004,37 +2004,37 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[o:納豆を][a:食べたことがありません]。",
-      "[t:Saya] [a:belum pernah makan] [o:natto]."
+      "[c:Saya] [a:belum pernah makan] [o:natto]."
     ]
   ],
   "19:2": [
     [
       "[w:休みの日は][o:映画を][a:見たり]、[o:本を][a:読んだりします]。",
-      "[w:Saat libur], [t:saya] melakukan hal-hal seperti [a:menonton] [o:film] dan [a:membaca] [o:buku]."
+      "[w:Saat libur], [c:saya] melakukan hal-hal seperti [a:menonton] [o:film] dan [a:membaca] [o:buku]."
     ],
     [
       "[w:日曜日は][a:掃除をしたり]、[a:洗濯をしたりします]。",
-      "[w:Pada hari Minggu], [t:saya] melakukan hal-hal seperti [a:bersih-bersih] dan [a:mencuci]."
+      "[w:Pada hari Minggu], [c:saya] melakukan hal-hal seperti [a:bersih-bersih] dan [a:mencuci]."
     ],
     [
       "[w:昨日は][a:買い物をしたり]、[o:友達に][a:会ったりしました]。",
-      "[w:Kemarin] [t:saya] melakukan hal-hal seperti [a:berbelanja] dan [a:bertemu] [o:teman]."
+      "[w:Kemarin] [c:saya] melakukan hal-hal seperti [a:berbelanja] dan [a:bertemu] [o:teman]."
     ],
     [
       "[o:音楽を][a:聞いたり]、[a:散歩したりしました]。",
-      "[t:Saya] melakukan hal-hal seperti [a:mendengarkan] [o:musik] dan [a:berjalan-jalan]."
+      "[c:Saya] melakukan hal-hal seperti [a:mendengarkan] [o:musik] dan [a:berjalan-jalan]."
     ],
     [
       "[w:日曜日は][a:掃除したり]、[a:洗濯したりします]。",
-      "[w:Pada hari Minggu] [t:saya] melakukan hal-hal seperti [a:bersih-bersih] dan [a:mencuci pakaian]."
+      "[w:Pada hari Minggu] [c:saya] melakukan hal-hal seperti [a:bersih-bersih] dan [a:mencuci pakaian]."
     ],
     [
       "[w:夏休みに][l:海で][a:泳いだり]、[d:山に][a:登ったりしました]。",
-      "[w:Saat liburan musim panas], [t:saya] melakukan hal-hal seperti [a:berenang] [l:di laut] dan [a:mendaki] [d:gunung]."
+      "[w:Saat liburan musim panas], [c:saya] melakukan hal-hal seperti [a:berenang] [l:di laut] dan [a:mendaki] [d:gunung]."
     ],
     [
       "[w:休みの日は][o:本を][a:読んだり]、[o:音楽を][a:聞いたりします]。",
-      "[w:Pada hari libur] [t:saya] melakukan hal-hal seperti [a:membaca] [o:buku] dan [a:mendengarkan] [o:musik]."
+      "[w:Pada hari libur] [c:saya] melakukan hal-hal seperti [a:membaca] [o:buku] dan [a:mendengarkan] [o:musik]."
     ]
   ],
   "19:3": [
@@ -2070,27 +2070,27 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "20:0": [
     [
       "[w:毎日][d:学校へ][a:行く]。",
-      "[t:Saya] [a:pergi] [d:ke sekolah] [w:setiap hari]. (nonlampau positif: 行きます→行く)"
+      "[c:Saya] [a:pergi] [d:ke sekolah] [w:setiap hari]. (nonlampau positif: 行きます→行く)"
     ],
     [
       "[w:日曜日は][a:働かない]。",
-      "[t:Saya] [a:tidak bekerja] [w:pada hari Minggu]. (nonlampau negatif: 働きません→働かない)"
+      "[c:Saya] [a:tidak bekerja] [w:pada hari Minggu]. (nonlampau negatif: 働きません→働かない)"
     ],
     [
       "[w:昨日][o:映画を][a:見た]。",
-      "[w:Kemarin] [t:saya] [a:menonton] [o:film]. (lampau positif: 見ました→見た)"
+      "[w:Kemarin] [c:saya] [a:menonton] [o:film]. (lampau positif: 見ました→見た)"
     ],
     [
       "[w:先週は][a:勉強しなかった]。",
-      "[w:Minggu lalu] [t:saya] [a:tidak belajar]. (lampau negatif: 勉強しませんでした→勉強しなかった)"
+      "[w:Minggu lalu] [c:saya] [a:tidak belajar]. (lampau negatif: 勉強しませんでした→勉強しなかった)"
     ],
     [
       "[w:明日][r:友達と][a:会う]。",
-      "[w:Besok] [t:saya] [a:bertemu] [r:teman]. (bentuk kamus dari 会います)"
+      "[w:Besok] [c:saya] [a:bertemu] [r:teman]. (bentuk kamus dari 会います)"
     ],
     [
       "[w:昨日は][o:何も][a:食べなかった]。",
-      "[w:Kemarin] [t:saya] [a:tidak makan] [o:apa pun]. (たべませんでした→たべなかった)"
+      "[w:Kemarin] [c:saya] [a:tidak makan] [o:apa pun]. (たべませんでした→たべなかった)"
     ],
     [
       "[t:母は][w:毎朝]、[o:コーヒーを][a:飲む]。",
@@ -2220,67 +2220,67 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "21:0": [
     [
       "[w:明日は][s:雨が][a:降ると][r:思います]。",
-      "[t:Saya] [r:pikir] [w:besok] [a:akan turun] [s:hujan]. (kata kerja bentuk kamus)"
+      "[c:Saya] [r:pikir] [w:besok] [a:akan turun] [s:hujan]. (kata kerja bentuk kamus)"
     ],
     [
       "[t:田中さんは][a:来ないと][r:思います]。",
-      "[t:Saya] [r:rasa] [t:Tanaka] [a:tidak akan datang]. (kata kerja negatif)"
+      "[c:Saya] [r:rasa] [t:Tanaka] [a:tidak akan datang]. (kata kerja negatif)"
     ],
     [
       "[t:この料理は][p:おいしいと][r:思います]。",
-      "[t:Saya] [r:pikir] [t:masakan ini] [p:enak]. (KS-い)"
+      "[c:Saya] [r:pikir] [t:masakan ini] [p:enak]. (KS-い)"
     ],
     [
       "[t:この問題は][p:難しくないと][r:思います]。",
-      "[t:Saya] [r:rasa] [t:soal ini] [p:tidak sulit]. (KS-い negatif)"
+      "[c:Saya] [r:rasa] [t:soal ini] [p:tidak sulit]. (KS-い negatif)"
     ],
     [
       "[t:田中さんは][p:元気だと][r:思います]。",
-      "[t:Saya] [r:pikir] [t:Tanaka] [p:sehat/bersemangat]. (KS-な + だ)"
+      "[c:Saya] [r:pikir] [t:Tanaka] [p:sehat/bersemangat]. (KS-な + だ)"
     ],
     [
       "[t:この町は][p:静かじゃないと][r:思います]。",
-      "[t:Saya] [r:rasa] [t:kota ini] [p:tidak tenang]. (KS-な negatif)"
+      "[c:Saya] [r:rasa] [t:kota ini] [p:tidak tenang]. (KS-な negatif)"
     ],
     [
       "[w:明日は][p:休みだと][r:思います]。",
-      "[t:Saya] [r:pikir] [w:besok] [p:hari libur]. (kata benda + だ)"
+      "[c:Saya] [r:pikir] [w:besok] [p:hari libur]. (kata benda + だ)"
     ],
     [
       "[t:彼は][p:学生じゃなかったと][r:思います]。",
-      "[t:Saya] [r:rasa] [t:dia] [w:dahulu] [p:bukan pelajar]. (kata benda negatif lampau)"
+      "[c:Saya] [r:rasa] [t:dia] [w:dahulu] [p:bukan pelajar]. (kata benda negatif lampau)"
     ],
     [
       "[w:昨日は][s:雨が][a:降ったと][r:思います]。",
-      "[t:Saya] [r:pikir] [w:kemarin] [a:turun] [s:hujan]. (kata kerja lampau)"
+      "[c:Saya] [r:pikir] [w:kemarin] [a:turun] [s:hujan]. (kata kerja lampau)"
     ],
     [
       "[w:昨日は][s:雨が][a:降らなかったと][r:思います]。",
-      "[t:Saya] [r:rasa] [w:kemarin] [a:tidak turun] [s:hujan]. (kata kerja negatif lampau)"
+      "[c:Saya] [r:rasa] [w:kemarin] [a:tidak turun] [s:hujan]. (kata kerja negatif lampau)"
     ],
     [
       "[w:昨日は][p:暑かったと][r:思います]。",
-      "[t:Saya] [r:pikir] [w:kemarin] [p:panas]. (KS-い lampau)"
+      "[c:Saya] [r:pikir] [w:kemarin] [p:panas]. (KS-い lampau)"
     ],
     [
       "[w:昨日は][p:寒くなかったと][r:思います]。",
-      "[t:Saya] [r:rasa] [w:kemarin] [p:tidak dingin]. (KS-い negatif lampau)"
+      "[c:Saya] [r:rasa] [w:kemarin] [p:tidak dingin]. (KS-い negatif lampau)"
     ],
     [
       "[t:この町は][w:昔]、[p:静かだったと][r:思います]。",
-      "[t:Saya] [r:pikir] [w:dahulu] [t:kota ini] [p:tenang]. (KS-な lampau)"
+      "[c:Saya] [r:pikir] [w:dahulu] [t:kota ini] [p:tenang]. (KS-な lampau)"
     ],
     [
       "[t:この町は][w:昔]、[p:便利じゃなかったと][r:思います]。",
-      "[t:Saya] [r:rasa] [w:dahulu] [t:kota ini] [p:tidak praktis/nyaman]. (KS-な negatif lampau)"
+      "[c:Saya] [r:rasa] [w:dahulu] [t:kota ini] [p:tidak praktis/nyaman]. (KS-な negatif lampau)"
     ],
     [
       "[w:昨日は][p:休みだったと][r:思います]。",
-      "[t:Saya] [r:pikir] [w:kemarin] adalah [p:hari libur]. (kata benda lampau)"
+      "[c:Saya] [r:pikir] [w:kemarin] adalah [p:hari libur]. (kata benda lampau)"
     ],
     [
       "[w:昨日は][p:休みじゃなかったと][r:思います]。",
-      "[t:Saya] [r:rasa] [w:kemarin] [p:bukan hari libur]. (kata benda negatif lampau)"
+      "[c:Saya] [r:rasa] [w:kemarin] [p:bukan hari libur]. (kata benda negatif lampau)"
     ]
   ],
   "21:1": [
@@ -2290,11 +2290,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[p:便利だと][r:思います]。",
-      "[t:Saya] [r:pikir] (itu) [p:praktis]. (jawaban dengan KS-な)"
+      "[c:Saya] [r:pikir] (itu) [p:praktis]. (jawaban dengan KS-な)"
     ],
     [
       "[t:この映画は][p:おもしろいと][r:思います]。",
-      "[t:Saya] [r:berpendapat] [t:film ini] [p:menarik]."
+      "[c:Saya] [r:berpendapat] [t:film ini] [p:menarik]."
     ],
     [
       "[t:わたしも][p:そう][r:思います]。",
@@ -2306,17 +2306,17 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:車より][s:電車のほうが][p:便利だと][r:思います]。",
-      "[t:Saya] [r:pikir] [s:kereta] [p:lebih praktis] [r:daripada mobil]."
+      "[c:Saya] [r:pikir] [s:kereta] [p:lebih praktis] [r:daripada mobil]."
     ],
     [
       "[t:日本の食文化は][p:おもしろいと][r:思います]。",
-      "[t:Saya] [r:berpendapat] [t:budaya makanan Jepang] [p:menarik]."
+      "[c:Saya] [r:berpendapat] [t:budaya makanan Jepang] [p:menarik]."
     ]
   ],
   "21:2": [
     [
       "[t:田中さんは]「[w:明日][a:休みます]」と[r:言いました]。",
-      "[t:Tanaka] [r:berkata], “[w:Besok] [t:saya] [a:libur].” (kutipan langsung)"
+      "[t:Tanaka] [r:berkata], “[w:Besok] [c:saya] [a:libur].” (kutipan langsung)"
     ],
     [
       "[t:田中さんは][w:明日][a:休むと][r:言いました]。",
@@ -2396,7 +2396,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "21:4": [
     [
       "[t:日本の文化について][a:調べます]。",
-      "[t:Saya] [a:meneliti] [t:tentang budaya Jepang]."
+      "[c:Saya] [a:meneliti] [t:tentang budaya Jepang]."
     ],
     [
       "[t:その問題について][a:話しましょう]。",
@@ -2412,11 +2412,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[t:環境問題について][a:話しました]。",
-      "[t:Saya] [a:berbicara] [t:mengenai masalah lingkungan]."
+      "[c:Saya] [a:berbicara] [t:mengenai masalah lingkungan]."
     ],
     [
       "[t:日本語の勉強方法について][a:考えています]。",
-      "[t:Saya] [a:sedang memikirkan] [t:cara belajar bahasa Jepang]."
+      "[c:Saya] [a:sedang memikirkan] [t:cara belajar bahasa Jepang]."
     ],
     [
       "[t:この町について][q:何を][a:知っていますか]。",
@@ -2492,19 +2492,19 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[x:面白かった][o:映画を][r:もう一度][a:見たいです]。",
-      "[t:Saya] [a:ingin menonton] [r:sekali lagi] [o:film] [x:yang dahulu menarik]. (KS-い lampau)"
+      "[c:Saya] [a:ingin menonton] [r:sekali lagi] [o:film] [x:yang dahulu menarik]. (KS-い lampau)"
     ],
     [
       "[x:高くなかった][o:服を][a:買いました]。",
-      "[t:Saya] [a:membeli] [o:pakaian] [x:yang tidak mahal]. (KS-い negatif lampau)"
+      "[c:Saya] [a:membeli] [o:pakaian] [x:yang tidak mahal]. (KS-い negatif lampau)"
     ],
     [
       "[x:静かな][d:町に][a:住みたいです]。",
-      "[t:Saya] [a:ingin tinggal] [d:di kota] [x:yang tenang]. (KS-な positif)"
+      "[c:Saya] [a:ingin tinggal] [d:di kota] [x:yang tenang]. (KS-な positif)"
     ],
     [
       "[x:便利じゃない][l:店では][a:買い物しません]。",
-      "[t:Saya] [a:tidak berbelanja] [l:di toko] [x:yang tidak praktis]. (KS-な negatif)"
+      "[c:Saya] [a:tidak berbelanja] [l:di toko] [x:yang tidak praktis]. (KS-な negatif)"
     ],
     [
       "[x:昔は静かだった][l:町に][x:新しい][s:駅が][a:できました]。",
@@ -2568,7 +2568,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[x:昨日買った][o:本を][a:読みました]。",
-      "[t:Saya] [a:membaca] [o:buku] [x:yang saya beli kemarin]."
+      "[c:Saya] [a:membaca] [o:buku] [x:yang saya beli kemarin]."
     ],
     [
       "[x:日本で撮った][o:写真を][a:見せてください]。",
@@ -2576,19 +2576,19 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[x:友達が貸してくれた][o:辞書を][a:使っています]。",
-      "[t:Saya] [a:sedang menggunakan] [o:kamus] [x:yang dipinjamkan teman]."
+      "[c:Saya] [a:sedang menggunakan] [o:kamus] [x:yang dipinjamkan teman]."
     ],
     [
       "[x:母が作った][o:ケーキを][a:食べました]。",
-      "[t:Saya] [a:memakan] [o:kue] [x:yang dibuat ibu]."
+      "[c:Saya] [a:memakan] [o:kue] [x:yang dibuat ibu]."
     ],
     [
       "[x:駅で買った][o:パンを][a:食べます]。",
-      "[t:Saya] [a:memakan] [o:roti] [x:yang dibeli di stasiun]."
+      "[c:Saya] [a:memakan] [o:roti] [x:yang dibeli di stasiun]."
     ],
     [
       "[x:姉が書いた][o:手紙を][a:読みました]。",
-      "[t:Saya] [a:membaca] [o:surat] [x:yang ditulis kakak perempuan]."
+      "[c:Saya] [a:membaca] [o:surat] [x:yang ditulis kakak perempuan]."
     ]
   ],
   "22:3": [
@@ -2624,45 +2624,45 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "22:4": [
     [
       "[w:今日は][x:買い物をする][s:時間が][p:ありません]。",
-      "[w:Hari ini] [t:saya] [p:tidak punya] [s:waktu] [x:untuk berbelanja]."
+      "[w:Hari ini] [c:saya] [p:tidak punya] [s:waktu] [x:untuk berbelanja]."
     ],
     [
       "[w:明日は][x:友達に会う][s:約束が][p:あります]。",
-      "[w:Besok] [t:saya] [p:punya] [s:janji] [x:untuk bertemu teman]."
+      "[w:Besok] [c:saya] [p:punya] [s:janji] [x:untuk bertemu teman]."
     ],
     [
       "[x:日本語を勉強する][s:時間が][p:ほしいです]。",
-      "[t:Saya] [p:ingin memiliki] [s:waktu] [x:untuk belajar bahasa Jepang]."
+      "[c:Saya] [p:ingin memiliki] [s:waktu] [x:untuk belajar bahasa Jepang]."
     ],
     [
       "[w:来週は][x:病院へ行く][s:予定が][p:あります]。",
-      "[w:Minggu depan] [t:saya] [p:punya] [s:rencana] [x:pergi ke rumah sakit]."
+      "[w:Minggu depan] [c:saya] [p:punya] [s:rencana] [x:pergi ke rumah sakit]."
     ],
     [
       "[w:明日は][x:日本語を勉強する][s:時間が][p:あります]。",
-      "[w:Besok] [t:saya] [p:punya] [s:waktu] [x:untuk belajar bahasa Jepang]."
+      "[w:Besok] [c:saya] [p:punya] [s:waktu] [x:untuk belajar bahasa Jepang]."
     ],
     [
       "[w:来週は][x:京都へ旅行する][s:予定が][p:あります]。",
-      "[w:Minggu depan] [t:saya] [p:punya] [s:rencana] [x:bepergian ke Kyoto]."
+      "[w:Minggu depan] [c:saya] [p:punya] [s:rencana] [x:bepergian ke Kyoto]."
     ],
     [
       "[x:友達と映画を見る][s:約束が][p:あります]。",
-      "[t:Saya] [p:punya] [s:janji] [x:untuk menonton film bersama teman]."
+      "[c:Saya] [p:punya] [s:janji] [x:untuk menonton film bersama teman]."
     ]
   ],
   "23:0": [
     [
       "[w:日本へ行くとき]、[o:パスポートを][a:確認します]。",
-      "[w:Ketika akan pergi ke Jepang], [t:saya] [a:memeriksa] [o:paspor]."
+      "[w:Ketika akan pergi ke Jepang], [c:saya] [a:memeriksa] [o:paspor]."
     ],
     [
       "[w:寝るとき]、[o:電気を][a:消します]。",
-      "[w:Ketika akan tidur], [t:saya] [a:mematikan] [o:lampu]."
+      "[w:Ketika akan tidur], [c:saya] [a:mematikan] [o:lampu]."
     ],
     [
       "[w:車を運転しないときは]、[m:バスで][a:行きます]。",
-      "[w:Ketika tidak mengemudikan mobil], [t:saya] [a:pergi] [m:naik bus]."
+      "[w:Ketika tidak mengemudikan mobil], [c:saya] [a:pergi] [m:naik bus]."
     ],
     [
       "[w:使わないときは]、[o:ドアを][a:閉めてください]。",
@@ -2670,7 +2670,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:家を出るとき]、[o:鍵を][a:確認します]。",
-      "[w:Ketika akan keluar rumah], [t:saya] [a:memeriksa] [o:kunci]."
+      "[w:Ketika akan keluar rumah], [c:saya] [a:memeriksa] [o:kunci]."
     ],
     [
       "[w:この機械を使わないときは]、[o:電源を][a:切ってください]。",
@@ -2678,21 +2678,21 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:勉強しないときは]、[o:音楽を][a:聞きます]。",
-      "[w:Ketika tidak belajar], [t:saya] [a:mendengarkan] [o:musik]."
+      "[w:Ketika tidak belajar], [c:saya] [a:mendengarkan] [o:musik]."
     ]
   ],
   "23:1": [
     [
       "[w:国へ帰るとき]、[o:友達に][a:電話します]。",
-      "[w:Ketika akan pulang ke negara asal], [t:saya] [a:menelepon] [o:teman]."
+      "[w:Ketika akan pulang ke negara asal], [c:saya] [a:menelepon] [o:teman]."
     ],
     [
       "[w:国へ帰ったとき]、[o:家族に][a:会いました]。",
-      "[w:Ketika sudah pulang ke negara asal], [t:saya] [a:bertemu] [o:keluarga]."
+      "[w:Ketika sudah pulang ke negara asal], [c:saya] [a:bertemu] [o:keluarga]."
     ],
     [
       "[w:日本へ来るとき]、[m:飛行機で][a:来ました]。",
-      "[w:Saat datang ke Jepang], [t:saya] [a:datang] [m:dengan pesawat]. (perjalanan datang)"
+      "[w:Saat datang ke Jepang], [c:saya] [a:datang] [m:dengan pesawat]. (perjalanan datang)"
     ],
     [
       "[w:日本へ来たとき]、[s:雪が][a:降っていました]。",
@@ -2700,11 +2700,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:仕事が終わったとき]、[r:同僚と][a:食事しました]。",
-      "[w:Ketika pekerjaan selesai], [t:saya] [a:makan] [r:bersama rekan kerja]."
+      "[w:Ketika pekerjaan selesai], [c:saya] [a:makan] [r:bersama rekan kerja]."
     ],
     [
       "[w:家へ帰るとき]、[o:パンを][a:買います]。",
-      "[w:Ketika dalam perjalanan pulang], [t:saya] [a:membeli] [o:roti]."
+      "[w:Ketika dalam perjalanan pulang], [c:saya] [a:membeli] [o:roti]."
     ],
     [
       "[w:家へ帰ったとき]、[s:母が][a:いました]。",
@@ -2714,15 +2714,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "23:2": [
     [
       "[w:子供のとき]、[m:よく][l:川で][a:泳ぎました]。",
-      "[w:Ketika kecil], [t:saya] [m:sering] [a:berenang] [l:di sungai]."
+      "[w:Ketika kecil], [c:saya] [m:sering] [a:berenang] [l:di sungai]."
     ],
     [
       "[w:暇なとき]、[o:本を][a:読みます]。",
-      "[w:Ketika senggang], [t:saya] [a:membaca] [o:buku]."
+      "[w:Ketika senggang], [c:saya] [a:membaca] [o:buku]."
     ],
     [
       "[w:若いとき]、[m:よく][a:旅行しました]。",
-      "[w:Ketika masih muda], [t:saya] [m:sering] [a:bepergian]."
+      "[w:Ketika masih muda], [c:saya] [m:sering] [a:bepergian]."
     ],
     [
       "[w:病気だったとき]、[t:母は][w:毎日][a:来ました]。",
@@ -2730,15 +2730,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:学生のとき]、[l:東京に][a:住んでいました]。",
-      "[w:Ketika masih menjadi mahasiswa], [t:saya] [a:tinggal] [l:di Tokyo]."
+      "[w:Ketika masih menjadi mahasiswa], [c:saya] [a:tinggal] [l:di Tokyo]."
     ],
     [
       "[w:元気なとき]、[m:よく][r:友達と][a:出かけます]。",
-      "[w:Ketika sedang bersemangat/sehat], [t:saya] [m:sering] [a:pergi] [r:bersama teman]."
+      "[w:Ketika sedang bersemangat/sehat], [c:saya] [m:sering] [a:pergi] [r:bersama teman]."
     ],
     [
       "[w:忙しいとき]、[o:昼ご飯を][a:食べません]。",
-      "[w:Ketika sibuk], [t:saya] [a:tidak makan] [o:siang]."
+      "[w:Ketika sibuk], [c:saya] [a:tidak makan] [o:siang]."
     ]
   ],
   "23:3": [
@@ -2808,7 +2808,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:友達に][d:駅まで][a:送ってもらいました]。",
-      "[t:Saya] [a:diantar] [r:teman] [d:sampai stasiun]."
+      "[c:Saya] [a:diantar] [r:teman] [d:sampai stasiun]."
     ],
     [
       "[t:わたしは][r:兄に][o:自転車を][a:修理してもらいます]。",
@@ -2816,7 +2816,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:母に][d:病院へ][a:連れて行ってもらいました]。",
-      "[t:Saya] [a:diantar] [r:ibu] [d:ke rumah sakit]."
+      "[c:Saya] [a:diantar] [r:ibu] [d:ke rumah sakit]."
     ],
     [
       "[t:わたしは][r:友達から][o:日本語を][a:教えてもらいました]。",
@@ -2838,27 +2838,27 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[s:父が][m:車で][d:駅まで][a:送ってくれました]。",
-      "[s:Ayah] [a:mengantar] [t:saya] [d:ke stasiun] [m:dengan mobil]."
+      "[s:Ayah] [a:mengantar] [c:saya] [d:ke stasiun] [m:dengan mobil]."
     ],
     [
       "[s:先生が][o:漢字の読み方を][a:説明してくれます]。",
-      "[s:Guru] [a:menjelaskan] [o:cara membaca kanji] kepada [t:saya]."
+      "[s:Guru] [a:menjelaskan] [o:cara membaca kanji] kepada [c:saya]."
     ],
     [
       "[s:姉が][o:料理を][a:作ってくれました]。",
-      "[s:Kakak perempuan] [a:membuatkan] [o:masakan] untuk [t:saya]."
+      "[s:Kakak perempuan] [a:membuatkan] [o:masakan] untuk [c:saya]."
     ],
     [
       "[s:母が][d:駅まで][y:迎えに][a:来てくれました]。",
-      "[s:Ibu] [a:datang] [y:menjemput] [t:saya] [d:di stasiun]."
+      "[s:Ibu] [a:datang] [y:menjemput] [c:saya] [d:di stasiun]."
     ],
     [
       "[s:友達が][o:荷物を][a:持ってくれました]。",
-      "[s:Teman] [a:membawakan] [o:barang] untuk [t:saya]."
+      "[s:Teman] [a:membawakan] [o:barang] untuk [c:saya]."
     ],
     [
       "[s:兄が][x:新しい][o:パソコンを][a:選んでくれました]。",
-      "[s:Kakak laki-laki] [a:membantu memilihkan] [o:komputer] [x:baru] untuk [t:saya]."
+      "[s:Kakak laki-laki] [a:membantu memilihkan] [o:komputer] [x:baru] untuk [c:saya]."
     ]
   ],
   "24:3": [
@@ -2868,15 +2868,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:弟に][o:日本語の宿題を][a:手伝ってあげます]。",
-      "[t:Saya] [a:membantu] [r:adik laki-laki] [a:mengerjakan] [o:PR bahasa Jepang]."
+      "[c:Saya] [a:membantu] [r:adik laki-laki] [a:mengerjakan] [o:PR bahasa Jepang]."
     ],
     [
       "[r:友達に][o:荷物を][a:持ってあげました]。",
-      "[t:Saya] [a:membawakan] [o:barang] [r:untuk teman]. (penerima memakai に)"
+      "[c:Saya] [a:membawakan] [o:barang] [r:untuk teman]. (penerima memakai に)"
     ],
     [
       "[r:妹に][o:写真を][a:撮ってあげます]。",
-      "[t:Saya] [a:akan memotretkan] [o:foto] [r:untuk adik perempuan]."
+      "[c:Saya] [a:akan memotretkan] [o:foto] [r:untuk adik perempuan]."
     ],
     [
       "[t:わたしは][r:友達に][o:日本語の本を][a:貸してあげました]。",
@@ -2884,17 +2884,17 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:弟に][o:自転車の乗り方を][a:教えてあげました]。",
-      "[t:Saya] [a:mengajari] [r:adik laki-laki] [o:cara mengendarai sepeda]."
+      "[c:Saya] [a:mengajari] [r:adik laki-laki] [o:cara mengendarai sepeda]."
     ],
     [
       "[r:妹に][o:宿題を][a:手伝ってあげました]。",
-      "[t:Saya] [a:membantu] [r:adik perempuan] [a:mengerjakan] [o:PR]."
+      "[c:Saya] [a:membantu] [r:adik perempuan] [a:mengerjakan] [o:PR]."
     ]
   ],
   "24:4": [
     [
       "[r:先生に][o:作文を][a:直していただきました]。",
-      "[t:Saya] [a:menerima bantuan koreksi] [o:karangan] [r:dari guru]. (rendah hati)"
+      "[c:Saya] [a:menerima bantuan koreksi] [o:karangan] [r:dari guru]. (rendah hati)"
     ],
     [
       "[s:先生が][a:説明してくださいました]。",
@@ -2902,7 +2902,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:部長に][d:駅まで][a:送っていただきました]。",
-      "[t:Saya] [a:mendapat bantuan diantar] [d:sampai stasiun] [r:oleh kepala bagian]."
+      "[c:Saya] [a:mendapat bantuan diantar] [d:sampai stasiun] [r:oleh kepala bagian]."
     ],
     [
       "[s:社長が][o:資料を][a:見てくださいました]。",
@@ -2910,7 +2910,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:先生に][o:日本語を][a:教えていただきました]。",
-      "[t:Saya] [a:mendapat pelajaran] [o:bahasa Jepang] [r:dari guru]. (rendah hati)"
+      "[c:Saya] [a:mendapat pelajaran] [o:bahasa Jepang] [r:dari guru]. (rendah hati)"
     ],
     [
       "[s:先生が][o:推薦状を][a:書いてくださいました]。",
@@ -2918,7 +2918,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:部長に][o:資料を][a:確認していただきました]。",
-      "[t:Saya] [a:menerima bantuan] [r:kepala bagian] [a:untuk memeriksa] [o:dokumen]. (rendah hati)"
+      "[c:Saya] [a:menerima bantuan] [r:kepala bagian] [a:untuk memeriksa] [o:dokumen]. (rendah hati)"
     ]
   ],
   "25:0": [
@@ -2932,19 +2932,19 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[y:時間があったら]、[o:映画を][a:見ます]。",
-      "[y:Kalau ada waktu], [t:saya] [a:akan menonton] [o:film]."
+      "[y:Kalau ada waktu], [c:saya] [a:akan menonton] [o:film]."
     ],
     [
       "[y:雨が降ったら]、[a:出かけません]。",
-      "[y:Kalau hujan], [t:saya] [a:tidak akan keluar]."
+      "[y:Kalau hujan], [c:saya] [a:tidak akan keluar]."
     ],
     [
       "[y:時間がなかったら]、[w:明日][a:します]。",
-      "[y:Kalau tidak ada waktu], [t:saya] [a:akan mengerjakannya] [w:besok]."
+      "[y:Kalau tidak ada waktu], [c:saya] [a:akan mengerjakannya] [w:besok]."
     ],
     [
       "[y:駅に着いたら]、[a:連絡してください]。",
-      "[y:Setelah tiba di stasiun], [a:tolong hubungi] [t:saya]."
+      "[y:Setelah tiba di stasiun], [a:tolong hubungi] [c:saya]."
     ],
     [
       "[y:仕事が終わったら]、[r:一緒に][a:食事しましょう]。",
@@ -2954,37 +2954,37 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "25:1": [
     [
       "[y:安かったら]、[o:これを][a:買います]。",
-      "[y:Kalau murah], [t:saya] [a:akan membeli] [o:ini]. (KS-い)"
+      "[y:Kalau murah], [c:saya] [a:akan membeli] [o:ini]. (KS-い)"
     ],
     [
       "[y:高くなかったら]、[a:買いたいです]。",
-      "[y:Kalau tidak mahal], [t:saya] [a:ingin membelinya]. (negatif KS-い)"
+      "[y:Kalau tidak mahal], [c:saya] [a:ingin membelinya]. (negatif KS-い)"
     ],
     [
       "[y:静かだったら]、[l:ここに][a:住みたいです]。",
-      "[y:Kalau tenang], [t:saya] [a:ingin tinggal] [l:di sini]. (KS-な)"
+      "[y:Kalau tenang], [c:saya] [a:ingin tinggal] [l:di sini]. (KS-な)"
     ],
     [
       "[y:便利じゃなかったら]、[a:使いません]。",
-      "[y:Kalau tidak praktis], [t:saya] [a:tidak akan menggunakannya]. (negatif KS-な)"
+      "[y:Kalau tidak praktis], [c:saya] [a:tidak akan menggunakannya]. (negatif KS-な)"
     ],
     [
       "[y:雨だったら]、[l:家に][a:います]。",
-      "[y:Kalau hujan], [t:saya] [a:akan berada] [l:di rumah]. (kata benda)"
+      "[y:Kalau hujan], [c:saya] [a:akan berada] [l:di rumah]. (kata benda)"
     ],
     [
       "[y:休みじゃなかったら]、[d:仕事へ][a:行きます]。",
-      "[y:Kalau bukan hari libur], [t:saya] [a:pergi] [d:bekerja]. (negatif kata benda)"
+      "[y:Kalau bukan hari libur], [c:saya] [a:pergi] [d:bekerja]. (negatif kata benda)"
     ],
     [
       "[y:天気がよかったら]、[d:公園へ][a:行きます]。",
-      "[y:Kalau cuacanya bagus], [t:saya] [a:akan pergi] [d:ke taman]."
+      "[y:Kalau cuacanya bagus], [c:saya] [a:akan pergi] [d:ke taman]."
     ]
   ],
   "25:2": [
     [
       "[r:もし][y:時間があったら]、[a:旅行したいです]。",
-      "[r:Kalau seandainya] [y:ada waktu], [t:saya] [a:ingin bepergian]."
+      "[r:Kalau seandainya] [y:ada waktu], [c:saya] [a:ingin bepergian]."
     ],
     [
       "[r:もし][y:雨だったら]、[s:試合は][p:ありません]。",
@@ -2992,7 +2992,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:もし][y:日本へ行ったら]、[o:京都を][a:見たいです]。",
-      "[r:Kalau seandainya] [y:pergi ke Jepang], [t:saya] [a:ingin mengunjungi] [o:Kyoto]."
+      "[r:Kalau seandainya] [y:pergi ke Jepang], [c:saya] [a:ingin mengunjungi] [o:Kyoto]."
     ],
     [
       "[r:もし][y:道が分からなかったら]、[l:駅で][a:聞いてください]。",
@@ -3004,11 +3004,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[r:もし][y:安かったら]、[o:この靴を][a:買います]。",
-      "[r:Kalau seandainya] [y:murah], [t:saya] [a:akan membeli] [o:sepatu ini]."
+      "[r:Kalau seandainya] [y:murah], [c:saya] [a:akan membeli] [o:sepatu ini]."
     ],
     [
       "[r:もし][y:休みだったら]、[r:家族と][a:旅行したいです]。",
-      "[r:Kalau seandainya] [y:libur], [t:saya] [a:ingin bepergian] [r:bersama keluarga]."
+      "[r:Kalau seandainya] [y:libur], [c:saya] [a:ingin bepergian] [r:bersama keluarga]."
     ]
   ],
   "25:3": [
@@ -3018,7 +3018,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[y:忙しくても]、[w:毎日][a:勉強します]。",
-      "[y:Walaupun sibuk], [t:saya] [a:tetap belajar] [w:setiap hari]."
+      "[y:Walaupun sibuk], [c:saya] [a:tetap belajar] [w:setiap hari]."
     ],
     [
       "[y:薬を飲んでも]、[r:まだ][p:痛いです]。",
@@ -3030,11 +3030,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[y:説明を聞かなくても]、[a:できます]。",
-      "[y:Meskipun tidak mendengar penjelasan], [t:saya] [a:bisa melakukannya]."
+      "[y:Meskipun tidak mendengar penjelasan], [c:saya] [a:bisa melakukannya]."
     ],
     [
       "[y:疲れていても]、[o:宿題を][a:します]。",
-      "[y:Walaupun lelah], [t:saya] [a:tetap mengerjakan] [o:PR]."
+      "[y:Walaupun lelah], [c:saya] [a:tetap mengerjakan] [o:PR]."
     ],
     [
       "[y:日曜日でも]、[t:銀行は][p:開いていません]。",
@@ -3044,31 +3044,31 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "25:4": [
     [
       "[y:高くても]、[a:買います]。",
-      "[y:Meskipun mahal], [t:saya] [a:akan membelinya]. (KS-い)"
+      "[y:Meskipun mahal], [c:saya] [a:akan membelinya]. (KS-い)"
     ],
     [
       "[y:安くなくても]、[y:必要なら][a:買います]。",
-      "[y:Walaupun tidak murah], [y:kalau perlu] [t:saya] [a:akan membelinya]. (negatif KS-い)"
+      "[y:Walaupun tidak murah], [y:kalau perlu] [c:saya] [a:akan membelinya]. (negatif KS-い)"
     ],
     [
       "[y:便利でも]、[a:使いません]。",
-      "[y:Walaupun praktis], [t:saya] [a:tidak menggunakannya]. (KS-な)"
+      "[y:Walaupun praktis], [c:saya] [a:tidak menggunakannya]. (KS-な)"
     ],
     [
       "[y:静かじゃなくても]、[l:ここで][a:勉強できます]。",
-      "[y:Meskipun tidak tenang], [t:saya] [a:bisa belajar] [l:di sini]. (negatif KS-な)"
+      "[y:Meskipun tidak tenang], [c:saya] [a:bisa belajar] [l:di sini]. (negatif KS-な)"
     ],
     [
       "[y:雨でも]、[a:出かけます]。",
-      "[y:Walaupun hujan], [t:saya] [a:tetap pergi keluar]. (kata benda)"
+      "[y:Walaupun hujan], [c:saya] [a:tetap pergi keluar]. (kata benda)"
     ],
     [
       "[y:休みじゃなくても]、[o:家族に][a:会いに行きます]。",
-      "[y:Meskipun bukan hari libur], [t:saya] [a:tetap pergi menemui] [o:keluarga]. (negatif kata benda)"
+      "[y:Meskipun bukan hari libur], [c:saya] [a:tetap pergi menemui] [o:keluarga]. (negatif kata benda)"
     ],
     [
       "[y:有名でも]、[a:行きたくないです]。",
-      "[y:Walaupun terkenal], [t:saya] [a:tidak ingin pergi]."
+      "[y:Walaupun terkenal], [c:saya] [a:tidak ingin pergi]."
     ]
   ],
   "26:0": [
@@ -3078,11 +3078,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:今日は][a:行かないんです]。",
-      "[y:Sebenarnya] [w:hari ini] [t:saya] [a:tidak pergi]. (verba negatif)"
+      "[y:Sebenarnya] [w:hari ini] [c:saya] [a:tidak pergi]. (verba negatif)"
     ],
     [
       "[w:昨日は][p:忙しかったんです]。",
-      "[y:Soalnya] [w:kemarin] [t:saya] [p:sibuk]. (lampau KS-い)"
+      "[y:Soalnya] [w:kemarin] [c:saya] [p:sibuk]. (lampau KS-い)"
     ],
     [
       "[s:電車が][a:来なかったんです]。",
@@ -3090,19 +3090,19 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[q:どうして][a:遅れたんですか]。",
-      "[q:Mengapa] [t:kamu] [a:terlambat]? (meminta penjelasan)"
+      "[q:Mengapa] [c:kamu] [a:terlambat]? (meminta penjelasan)"
     ],
     [
       "[q:どうして][a:食べないんですか]。",
-      "[q:Mengapa] [t:kamu] [a:tidak makan]?"
+      "[q:Mengapa] [c:kamu] [a:tidak makan]?"
     ],
     [
       "[w:明日は][d:会社へ][a:行くんです]。",
-      "[y:Sebenarnya] [w:besok] [t:saya] [a:pergi] [d:ke kantor]. (verba positif nonlampau)"
+      "[y:Sebenarnya] [w:besok] [c:saya] [a:pergi] [d:ke kantor]. (verba positif nonlampau)"
     ],
     [
       "[w:昨日は][d:会社へ][a:行ったんです]。",
-      "[y:Sebenarnya] [w:kemarin] [t:saya] [a:pergi] [d:ke kantor]. (verba lampau positif)"
+      "[y:Sebenarnya] [w:kemarin] [c:saya] [a:pergi] [d:ke kantor]. (verba lampau positif)"
     ],
     [
       "[t:この本は][p:高くなかったんです]。",
@@ -3110,7 +3110,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:昨日は][m:全然][a:寝られなかったんです]。",
-      "[y:Soalnya] [w:kemarin] [t:saya] [m:sama sekali] [a:tidak bisa tidur]. (verba negatif lampau)"
+      "[y:Soalnya] [w:kemarin] [c:saya] [m:sama sekali] [a:tidak bisa tidur]. (verba negatif lampau)"
     ]
   ],
   "26:1": [
@@ -3124,7 +3124,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:昨日は][p:暇だったんです]。",
-      "[y:Soalnya] [w:kemarin] [t:saya] [p:senggang]. (KS-な lampau)"
+      "[y:Soalnya] [w:kemarin] [c:saya] [p:senggang]. (KS-な lampau)"
     ],
     [
       "[w:昔は][p:便利じゃなかったんです]。",
@@ -3154,11 +3154,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[d:日本へ][a:旅行したいんですが]、[x:いい][s:季節は][q:いつですか]。",
-      "[t:Saya] [a:ingin berwisata] [d:ke Jepang]; [s:musim] [x:yang bagus] [q:kapan]?"
+      "[c:Saya] [a:ingin berwisata] [d:ke Jepang]; [s:musim] [x:yang bagus] [q:kapan]?"
     ],
     [
       "[d:道に][a:迷ったんですが]、[s:駅は][q:どちらですか]。",
-      "[t:Saya] [a:tersesat]; [s:stasiun] [q:ada di arah mana]?"
+      "[c:Saya] [a:tersesat]; [s:stasiun] [q:ada di arah mana]?"
     ],
     [
       "[x:ちょっと][a:お聞きしたいんですが]……。",
@@ -3166,15 +3166,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[x:ちょっと][s:お願いがあるんですが]、[a:手伝っていただけませんか]。",
-      "[s:Sebenarnya ada permintaan] [x:kecil]; [a:bisakah Anda membantu] [t:saya]?"
+      "[s:Sebenarnya ada permintaan] [x:kecil]; [a:bisakah Anda membantu] [c:saya]?"
     ],
     [
       "[t:明日の会議について][a:聞きたいんですが]、[w:今][s:お時間が][p:ありますか]。",
-      "[t:Saya] [a:ingin bertanya] [t:tentang rapat besok]; [p:apakah Anda punya] [s:waktu] [w:sekarang]?"
+      "[c:Saya] [a:ingin bertanya] [t:tentang rapat besok]; [p:apakah Anda punya] [s:waktu] [w:sekarang]?"
     ],
     [
       "[d:駅へ][a:行きたいんですが]、[o:道を][a:教えてください]。",
-      "[t:Saya] [a:ingin pergi] [d:ke stasiun]; [a:tolong tunjukkan] [o:jalannya]."
+      "[c:Saya] [a:ingin pergi] [d:ke stasiun]; [a:tolong tunjukkan] [o:jalannya]."
     ]
   ],
   "26:3": [
@@ -3192,19 +3192,19 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[x:ちょっと][s:気分が][p:悪いんです]。",
-      "[t:Saya] [p:merasa] [x:agak] [p:tidak enak badan]."
+      "[c:Saya] [p:merasa] [x:agak] [p:tidak enak badan]."
     ],
     [
       "A：[q:どうしたんですか]。B：[o:財布を][a:なくしたんです]。",
-      "A: [q:Ada apa]? B: [t:Saya] [a:kehilangan] [o:dompet]."
+      "A: [q:Ada apa]? B: [c:Saya] [a:kehilangan] [o:dompet]."
     ],
     [
       "A：[s:顔色が][p:悪いですね]。[q:どうしたんですか]。B：[x:ちょっと][s:熱が][p:あるんです]。",
-      "A: [s:Wajahmu] [p:terlihat pucat]. [q:Ada apa]? B: [t:Saya] [x:agak] [s:demam]."
+      "A: [s:Wajahmu] [p:terlihat pucat]. [q:Ada apa]? B: [c:Saya] [x:agak] [s:demam]."
     ],
     [
       "A：[q:どうしたんですか]。B：[o:約束の時間を][a:間違えたんです]。",
-      "A: [q:Ada apa]? B: [t:Saya] [a:salah mengira] [o:waktu janji]."
+      "A: [q:Ada apa]? B: [c:Saya] [a:salah mengira] [o:waktu janji]."
     ]
   ],
   "26:4": [
@@ -3214,7 +3214,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[o:この漢字の読み方を][a:教えていただけませんか]。",
-      "[a:Bisakah Anda mengajari] [t:saya] [o:cara membaca kanji ini]?"
+      "[a:Bisakah Anda mengajari] [c:saya] [o:cara membaca kanji ini]?"
     ],
     [
       "[r:もう一度][a:説明していただけませんか]。",
@@ -3240,31 +3240,31 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "26:5": [
     [
       "[o:この薬は][q:いつ][a:飲んだら][p:いいですか]。",
-      "[q:Kapan] [p:sebaiknya] [t:saya] [a:minum] [o:obat ini]?"
+      "[q:Kapan] [p:sebaiknya] [c:saya] [a:minum] [o:obat ini]?"
     ],
     [
       "[d:駅へは][q:どう][a:行ったら][p:いいですか]。",
-      "[q:Bagaimana] [p:sebaiknya] [t:saya] [a:pergi] [d:ke stasiun]?"
+      "[q:Bagaimana] [p:sebaiknya] [c:saya] [a:pergi] [d:ke stasiun]?"
     ],
     [
       "[q:どこで][o:切符を][a:買ったら][p:いいですか]。",
-      "[q:Di mana] [p:sebaiknya] [t:saya] [a:membeli] [o:tiket]?"
+      "[q:Di mana] [p:sebaiknya] [c:saya] [a:membeli] [o:tiket]?"
     ],
     [
       "[r:先生に][q:何と][a:言ったら][p:いいですか]。",
-      "[q:Apa] yang [p:sebaiknya] [t:saya] [a:katakan] [r:kepada guru]?"
+      "[q:Apa] yang [p:sebaiknya] [c:saya] [a:katakan] [r:kepada guru]?"
     ],
     [
       "[q:どの電車に][a:乗ったら][p:いいですか]。",
-      "[p:Sebaiknya] [t:saya] [a:naik] [q:kereta yang mana]?"
+      "[p:Sebaiknya] [c:saya] [a:naik] [q:kereta yang mana]?"
     ],
     [
       "[o:この言葉は][q:どう][a:読んだら][p:いいですか]。",
-      "[q:Bagaimana] [p:sebaiknya] [t:saya] [a:membaca] [o:kata ini]?"
+      "[q:Bagaimana] [p:sebaiknya] [c:saya] [a:membaca] [o:kata ini]?"
     ],
     [
       "[w:週末は][q:何を][a:したら][p:いいですか]。",
-      "[q:Apa] yang [p:sebaiknya] [t:saya] [a:lakukan] [w:pada akhir pekan]?"
+      "[q:Apa] yang [p:sebaiknya] [c:saya] [a:lakukan] [w:pada akhir pekan]?"
     ]
   ],
   "27:0": [
@@ -3278,7 +3278,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[o:魚が][a:食べられます]。",
-      "[t:Saya] [a:bisa makan] [o:ikan]. (Kelompok II: 食べる → 食べられる)"
+      "[c:Saya] [a:bisa makan] [o:ikan]. (Kelompok II: 食べる → 食べられる)"
     ],
     [
       "[t:わたしは][o:漢字が][a:読めます]。",
@@ -3298,11 +3298,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:子供のとき]、[a:泳げました]。",
-      "[w:Ketika kecil], [t:saya] [a:bisa berenang]. (bentuk lampau potensial)"
+      "[w:Ketika kecil], [c:saya] [a:bisa berenang]. (bentuk lampau potensial)"
     ],
     [
       "[o:漢字が][a:書けます]。",
-      "[t:Saya] [a:bisa menulis] [o:kanji]. (Kelompok I: 書く → 書ける; く → け)"
+      "[c:Saya] [a:bisa menulis] [o:kanji]. (Kelompok I: 書く → 書ける; く → け)"
     ],
     [
       "[s:魚が][a:泳げます]。",
@@ -3310,11 +3310,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[l:ここで][o:日本語が][a:話せます]。",
-      "[l:Di sini] [t:saya] [a:bisa berbicara] [o:bahasa Jepang]. (Kelompok I: 話す → 話せる; す → せ)"
+      "[l:Di sini] [c:saya] [a:bisa berbicara] [o:bahasa Jepang]. (Kelompok I: 話す → 話せる; す → せ)"
     ],
     [
       "[l:ここで][x:少し][a:待てます]。",
-      "[l:Di sini] [t:saya] [a:bisa menunggu] [x:sebentar]. (Kelompok I: 待つ → 待てる; つ → て)"
+      "[l:Di sini] [c:saya] [a:bisa menunggu] [x:sebentar]. (Kelompok I: 待つ → 待てる; つ → て)"
     ],
     [
       "[t:この水は][a:飲めます]。",
@@ -3326,7 +3326,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:今日は][w:早く][a:帰れます]。",
-      "[w:Hari ini] [t:saya] [a:bisa pulang] [w:lebih awal]. (Kelompok I: 帰る → 帰れる; る → れ)"
+      "[w:Hari ini] [c:saya] [a:bisa pulang] [w:lebih awal]. (Kelompok I: 帰る → 帰れる; る → れ)"
     ],
     [
       "[s:映画が][a:見られます]。",
@@ -3334,15 +3334,15 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[o:料理が][a:作れます]。",
-      "[t:Saya] [a:bisa membuat] [o:masakan]. (Kelompok I: 作る → 作れる)"
+      "[c:Saya] [a:bisa membuat] [o:masakan]. (Kelompok I: 作る → 作れる)"
     ],
     [
       "[o:日本語が][a:勉強できます]。",
-      "[t:Saya] [a:bisa belajar] [o:bahasa Jepang]. (Kelompok III: 勉強する → 勉強できる)"
+      "[c:Saya] [a:bisa belajar] [o:bahasa Jepang]. (Kelompok III: 勉強する → 勉強できる)"
     ],
     [
       "[w:昨日は][a:泳げませんでした]。",
-      "[w:Kemarin] [t:saya] [a:tidak bisa berenang]. (negatif lampau potensial)"
+      "[w:Kemarin] [c:saya] [a:tidak bisa berenang]. (negatif lampau potensial)"
     ]
   ],
   "27:1": [
@@ -3408,7 +3408,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "27:3": [
     [
       "[w:今日は][n:百円しか][a:ありません]。",
-      "[w:Hari ini] [t:saya] [n:hanya] [a:punya] [n:seratus yen]."
+      "[w:Hari ini] [c:saya] [n:hanya] [a:punya] [n:seratus yen]."
     ],
     [
       "[l:教室に][s:学生が][n:一人しか][a:いません]。",
@@ -3420,11 +3420,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:日曜日しか][a:休めません]。",
-      "[t:Saya] [n:hanya] [a:bisa libur] [w:pada hari Minggu]."
+      "[c:Saya] [n:hanya] [a:bisa libur] [w:pada hari Minggu]."
     ],
     [
       "[o:漢字は][n:百ぐらいしか][a:読めません]。",
-      "[t:Saya] [n:hanya] [a:bisa membaca] [n:sekitar seratus] [o:kanji]."
+      "[c:Saya] [n:hanya] [a:bisa membaca] [n:sekitar seratus] [o:kanji]."
     ],
     [
       "[l:財布には][n:五百円しか][a:ありません]。",
@@ -3432,13 +3432,13 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:今日は][o:水しか][a:飲みませんでした]。",
-      "[w:Hari ini] [t:saya] [n:hanya] [a:minum] [o:air]."
+      "[w:Hari ini] [c:saya] [n:hanya] [a:minum] [o:air]."
     ]
   ],
   "28:0": [
     [
       "[m:音楽を聞きながら][a:勉強します]。",
-      "[t:Saya] [a:belajar] [m:sambil mendengarkan musik]."
+      "[c:Saya] [a:belajar] [m:sambil mendengarkan musik]."
     ],
     [
       "[m:コーヒーを飲みながら]、[a:話しましょう]。",
@@ -3446,7 +3446,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[m:テレビを見ながら]、[o:ご飯を][a:食べます]。",
-      "[t:Saya] [a:makan] [m:sambil menonton televisi]."
+      "[c:Saya] [a:makan] [m:sambil menonton televisi]."
     ],
     [
       "[m:歩きながら]、[m:電話で][a:話さないでください]。",
@@ -3454,21 +3454,21 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[m:働きながら]、[l:大学で][a:勉強しています]。",
-      "[t:Saya] [a:kuliah] [m:sambil bekerja]."
+      "[c:Saya] [a:kuliah] [m:sambil bekerja]."
     ],
     [
       "[m:新聞を読みながら]、[o:朝ご飯を][a:食べます]。",
-      "[t:Saya] [a:sarapan] [m:sambil membaca koran]."
+      "[c:Saya] [a:sarapan] [m:sambil membaca koran]."
     ],
     [
       "[m:音楽を聞きながら]、[o:部屋を][a:掃除します]。",
-      "[t:Saya] [a:membersihkan] [o:kamar] [m:sambil mendengarkan musik]."
+      "[c:Saya] [a:membersihkan] [o:kamar] [m:sambil mendengarkan musik]."
     ]
   ],
   "28:1": [
     [
       "[w:毎朝][a:ジョギングをしています]。",
-      "[t:Saya] [a:rutin berjoging] [w:setiap pagi]."
+      "[c:Saya] [a:rutin berjoging] [w:setiap pagi]."
     ],
     [
       "[t:父は][l:旅行社で][a:働いています]。",
@@ -3480,25 +3480,25 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:最近]、[m:あまり][a:運動していません]。",
-      "[w:Akhir-akhir ini] [t:saya] [m:tidak terlalu] [a:rutin berolahraga]."
+      "[w:Akhir-akhir ini] [c:saya] [m:tidak terlalu] [a:rutin berolahraga]."
     ],
     [
       "[w:去年は][l:大阪で][a:働いていました]。",
-      "[w:Tahun lalu] [t:saya] [a:bekerja] [l:di Osaka]."
+      "[w:Tahun lalu] [c:saya] [a:bekerja] [l:di Osaka]."
     ],
     [
       "[w:学生のとき]、[w:毎日][l:図書館で][a:勉強していました]。",
-      "[w:Ketika masih menjadi mahasiswa], [t:saya] [a:belajar] [l:di perpustakaan] [w:setiap hari]."
+      "[w:Ketika masih menjadi mahasiswa], [c:saya] [a:belajar] [l:di perpustakaan] [w:setiap hari]."
     ],
     [
       "[w:去年は][m:あまり][a:運動していませんでした]。",
-      "[w:Tahun lalu] [t:saya] [m:tidak terlalu] [a:rutin berolahraga]. (negatif lampau ていませんでした)"
+      "[w:Tahun lalu] [c:saya] [m:tidak terlalu] [a:rutin berolahraga]. (negatif lampau ていませんでした)"
     ]
   ],
   "28:2": [
     [
       "[t:この店は][p:安いし]、[p:おいしいし]、[m:よく][a:行きます]。",
-      "[t:Toko ini] [p:murah] dan [p:makanannya enak], jadi [t:saya] [m:sering] [a:pergi]."
+      "[t:Toko ini] [p:murah] dan [p:makanannya enak], jadi [c:saya] [m:sering] [a:pergi]."
     ],
     [
       "[t:部屋は][p:広いし]、[p:静かだし]、[m:とても][p:いいです]。",
@@ -3528,7 +3528,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "28:3": [
     [
       "[y:たくさん勉強したのに]、[o:試験に][a:落ちました]。",
-      "[y:Padahal sudah banyak belajar], [t:saya] [a:gagal] [o:ujian]."
+      "[y:Padahal sudah banyak belajar], [c:saya] [a:gagal] [o:ujian]."
     ],
     [
       "[y:薬を飲んだのに]、[r:まだ][s:頭が][p:痛いです]。",
@@ -3536,11 +3536,11 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[y:この部屋は静かなのに]、[m:よく][a:眠れません]。",
-      "[y:Padahal kamar ini tenang], [t:saya] [a:tidak bisa tidur] [m:nyenyak]."
+      "[y:Padahal kamar ini tenang], [c:saya] [a:tidak bisa tidur] [m:nyenyak]."
     ],
     [
       "[y:日曜日なのに]、[d:会社へ][a:行かなければなりません]。",
-      "[y:Padahal hari Minggu], [t:saya] [a:harus pergi] [d:ke kantor]."
+      "[y:Padahal hari Minggu], [c:saya] [a:harus pergi] [d:ke kantor]."
     ],
     [
       "[y:雨が降っているのに]、[t:子供たちは][l:外で][a:遊んでいます]。",
@@ -3588,7 +3588,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "29:1": [
     [
       "[t:窓は][p:開いています]。",
-      "[t:Kalau jendelanya], [w:sekarang] [p:terbuka]."
+      "[c:Kalau] [t:jendelanya], [w:sekarang] [p:terbuka]."
     ],
     [
       "[t:この時計は][p:壊れています]。",
@@ -3618,65 +3618,65 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "29:2": [
     [
       "[o:宿題を][n:全部][a:してしまいました]。",
-      "[t:Saya] [a:sudah menyelesaikan] [n:seluruh] [o:PR]."
+      "[c:Saya] [a:sudah menyelesaikan] [n:seluruh] [o:PR]."
     ],
     [
       "[o:この本は][w:今日][a:読んでしまいます]。",
-      "[t:Saya] [a:akan menuntaskan membaca] [o:buku ini] [w:hari ini]."
+      "[c:Saya] [a:akan menuntaskan membaca] [o:buku ini] [w:hari ini]."
     ],
     [
       "[o:ご飯を][n:全部][a:食べてしまいました]。",
-      "[t:Saya] [a:sudah menghabiskan] [n:seluruh] [o:makanan]."
+      "[c:Saya] [a:sudah menghabiskan] [n:seluruh] [o:makanan]."
     ],
     [
       "[o:レポートを][w:今晩][a:書いてしまいます]。",
-      "[t:Saya] [a:akan menyelesaikan menulis] [o:laporan] [w:malam ini]."
+      "[c:Saya] [a:akan menyelesaikan menulis] [o:laporan] [w:malam ini]."
     ],
     [
       "[o:仕事を][w:早く][a:終わらせてしまいました]。",
-      "[t:Saya] [a:sudah menyelesaikan] [o:pekerjaan] [w:lebih awal]."
+      "[c:Saya] [a:sudah menyelesaikan] [o:pekerjaan] [w:lebih awal]."
     ],
     [
       "[o:レポートを][w:今日中に][a:書いてしまいます]。",
-      "[t:Saya] [a:akan menyelesaikan] [o:laporan] [w:hari ini]."
+      "[c:Saya] [a:akan menyelesaikan] [o:laporan] [w:hari ini]."
     ],
     [
       "[o:部屋を][m:きれいに][a:掃除してしまいました]。",
-      "[t:Saya] [a:sudah menyelesaikan bersih-bersih] [o:kamar]."
+      "[c:Saya] [a:sudah menyelesaikan bersih-bersih] [o:kamar]."
     ]
   ],
   "29:3": [
     [
       "[o:財布を][a:忘れてしまいました]。",
-      "[t:Saya] [a:lupa membawa] [o:dompet]."
+      "[c:Saya] [a:lupa membawa] [o:dompet]."
     ],
     [
       "[o:大切なメールを][a:消してしまいました]。",
-      "[t:Saya] [a:tidak sengaja menghapus] [o:email penting]."
+      "[c:Saya] [a:tidak sengaja menghapus] [o:email penting]."
     ],
     [
       "[l:電車に][o:傘を][a:忘れてしまいました]。",
-      "[t:Saya] [a:tertinggal] [o:payung] [l:di kereta]."
+      "[c:Saya] [a:tertinggal] [o:payung] [l:di kereta]."
     ],
     [
       "[r:約束の時間に][a:遅れてしまいました]。",
-      "Sayangnya [t:saya] [a:terlambat] [r:dari waktu janji]."
+      "Sayangnya [c:saya] [a:terlambat] [r:dari waktu janji]."
     ],
     [
       "[o:ケーキを][a:落としてしまいました]。",
-      "[t:Saya] [a:tidak sengaja menjatuhkan] [o:kue]."
+      "[c:Saya] [a:tidak sengaja menjatuhkan] [o:kue]."
     ],
     [
       "[o:鍵を][a:なくしちゃった]。",
-      "[t:Aku] [a:kehilangan] [o:kunci]. (percakapan akrab; なくしてしまった → なくしちゃった)"
+      "[c:Aku] [a:kehilangan] [o:kunci]. (percakapan akrab; なくしてしまった → なくしちゃった)"
     ],
     [
       "[o:ケーキを][n:全部][a:食べちゃった]。",
-      "[t:Aku] [a:terlanjur menghabiskan] [n:seluruh] [o:kue]. (percakapan akrab; 食べてしまった → 食べちゃった)"
+      "[c:Aku] [a:terlanjur menghabiskan] [n:seluruh] [o:kue]. (percakapan akrab; 食べてしまった → 食べちゃった)"
     ],
     [
       "[o:ジュースを][n:全部][a:飲んじゃった]。",
-      "[t:Aku] [a:terlanjur menghabiskan] [n:semua] [o:jus]. (percakapan akrab; 飲んでしまった → 飲んじゃった)"
+      "[c:Aku] [a:terlanjur menghabiskan] [n:semua] [o:jus]. (percakapan akrab; 飲んでしまった → 飲んじゃった)"
     ]
   ],
   "29:4": [
@@ -3772,31 +3772,31 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   "30:2": [
     [
       "[w:旅行の前に][o:ホテルを][a:予約しておきます]。",
-      "[t:Saya] [a:akan memesan] [o:hotel] terlebih dahulu [w:sebelum perjalanan]."
+      "[c:Saya] [a:akan memesan] [o:hotel] terlebih dahulu [w:sebelum perjalanan]."
     ],
     [
       "[o:会議の資料を][a:コピーしておきます]。",
-      "[t:Saya] [a:akan memfotokopi] [o:dokumen rapat] sebagai persiapan."
+      "[c:Saya] [a:akan memfotokopi] [o:dokumen rapat] sebagai persiapan."
     ],
     [
       "[w:出張の前に][o:切符を][a:買っておきました]。",
-      "[t:Saya] [a:sudah membeli] [o:tiket] [w:sebelum perjalanan dinas]."
+      "[c:Saya] [a:sudah membeli] [o:tiket] [w:sebelum perjalanan dinas]."
     ],
     [
       "[x:明日食べる][o:食べ物を][a:用意しておきます]。",
-      "[t:Saya] [a:menyiapkan] [o:makanan] [x:yang akan dimakan besok] terlebih dahulu."
+      "[c:Saya] [a:menyiapkan] [o:makanan] [x:yang akan dimakan besok] terlebih dahulu."
     ],
     [
       "[y:この書類はまだ使わないから]、[a:コピーしないでおきます]。",
-      "[y:Karena dokumen ini belum akan digunakan], [t:saya] [a:memilih untuk tidak memfotokopinya] dulu."
+      "[y:Karena dokumen ini belum akan digunakan], [c:saya] [a:memilih untuk tidak memfotokopinya] dulu."
     ],
     [
       "[x:明日使う][o:資料を][a:コピーしときます]。",
-      "[t:Saya] [a:akan menyalin] [o:dokumen] [x:yang akan dipakai besok] terlebih dahulu. (percakapan; コピーしておきます → コピーしときます)"
+      "[c:Saya] [a:akan menyalin] [o:dokumen] [x:yang akan dipakai besok] terlebih dahulu. (percakapan; コピーしておきます → コピーしときます)"
     ],
     [
       "[w:出かける前に][o:薬を][a:飲んどきます]。",
-      "[w:Sebelum pergi], [t:saya] [a:akan minum] [o:obat] terlebih dahulu. (percakapan; 飲んでおきます → 飲んどきます)"
+      "[w:Sebelum pergi], [c:saya] [a:akan minum] [o:obat] terlebih dahulu. (percakapan; 飲んでおきます → 飲んどきます)"
     ],
     [
       "[m:そのままに][a:しといてください]。",
@@ -3814,7 +3814,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[y:会議の後で使いますから]、[l:机の上に][a:出しておきます]。",
-      "[y:Karena akan digunakan setelah rapat], [t:saya] [a:biarkan benda itu tetap dikeluarkan] [l:di atas meja]."
+      "[y:Karena akan digunakan setelah rapat], [c:saya] [a:biarkan benda itu tetap dikeluarkan] [l:di atas meja]."
     ],
     [
       "[y:まだ使いますから]、[o:ドアを][a:閉めないでおいてください]。",
@@ -3856,7 +3856,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     ],
     [
       "[w:今日は][r:まだ][o:昼ご飯を][a:食べていません]。",
-      "[w:Hari ini] [t:saya] [r:belum] [a:makan] [o:siang]."
+      "[w:Hari ini] [c:saya] [r:belum] [a:makan] [o:siang]."
     ],
     [
       "[t:仕事は][r:まだ][a:終わっていません]。",
