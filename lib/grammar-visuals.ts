@@ -5672,11 +5672,451 @@ function inferMinnaExampleRole(bab: number, pattern: string): GrammarRole {
  * diwarnai langsung dari data bab, sehingga penambahan contoh tidak perlu
  * disalin lagi ke file visual.
  */
+
+/**
+ * Mode pasangan kata per kata untuk Bab 1.
+ * pairId yang sama menghubungkan satu unit Jepang dengan padanan Indonesianya.
+ * Partikel sengaja dimasukkan ke segmen kata sebelumnya (mis. 私は, IMCの, 私も).
+ */
+const pairWord = (
+  id: number,
+  text: string,
+  role: GrammarRole,
+  note?: string,
+): GrammarColorSegment => ({
+  text,
+  role,
+  pairId: `word-${id}`,
+  whole: true,
+  ...(note ? { note } : {}),
+});
+
+const translationComplement = (text: string, note: string): GrammarColorSegment => ({
+  text,
+  role: "complement",
+  whole: true,
+  note,
+});
+
+const formulaToken = (text: string, role: GrammarRole): GrammarColorSegment => ({
+  text,
+  role,
+  whole: true,
+});
+
+const FORMULA_PLUS: GrammarColorSegment = { text: " + " };
+const FORMULA_ALTERNATIVE: GrammarColorSegment = { text: " ／ " };
+
+const MINNA_WORD_LEVEL_VISUALS: Record<string, GrammarPatternVisual> = {
+  "1:0": {
+    formulaSegments: [
+      formulaToken("KB1 は", "topic"),
+      FORMULA_PLUS,
+      formulaToken("KB2", "predicate"),
+      FORMULA_PLUS,
+      formulaToken("です。", "polite"),
+    ],
+    formulaAlign: "start",
+    examples: [
+      example(
+        [
+          pairWord(1, "<ruby>私<rt>わたし</rt></ruby>は", "topic"),
+          pairWord(2, "<ruby>学生<rt>がくせい</rt></ruby>", "predicate"),
+          pairWord(3, "です。", "polite"),
+        ],
+        [
+          pairWord(1, "Saya", "topic"),
+          pairWord(3, "adalah", "polite"),
+          pairWord(2, "pelajar.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "ミラーさんは", "topic"),
+          pairWord(2, "<ruby>会社員<rt>かいしゃいん</rt></ruby>", "predicate"),
+          pairWord(3, "です。", "polite"),
+        ],
+        [
+          pairWord(1, "Miller", "topic"),
+          pairWord(3, "adalah", "polite"),
+          pairWord(2, "karyawan perusahaan.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "サントスさんは", "topic"),
+          pairWord(2, "ブラジル<ruby>人<rt>じん</rt></ruby>", "predicate"),
+          pairWord(3, "です。", "polite"),
+        ],
+        [
+          pairWord(1, "Santos", "topic"),
+          pairWord(3, "adalah", "polite"),
+          pairWord(2, "orang Brasil.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "<ruby>田中<rt>たなか</rt></ruby>さんは", "topic"),
+          pairWord(2, "<ruby>医者<rt>いしゃ</rt></ruby>", "predicate"),
+          pairWord(3, "です。", "polite"),
+        ],
+        [
+          pairWord(1, "Tanaka", "topic"),
+          pairWord(3, "adalah", "polite"),
+          pairWord(2, "dokter.", "predicate"),
+        ],
+      ),
+    ],
+  },
+  "1:1": {
+    formulaSegments: [
+      formulaToken("KB1 は", "topic"),
+      FORMULA_PLUS,
+      formulaToken("KB2", "predicate"),
+      FORMULA_PLUS,
+      formulaToken("じゃありません。／ではありません。", "predicate"),
+    ],
+    formulaAlign: "start",
+    examples: [
+      example(
+        [
+          pairWord(1, "<ruby>私<rt>わたし</rt></ruby>は", "topic"),
+          pairWord(2, "<ruby>先生<rt>せんせい</rt></ruby>", "predicate"),
+          pairWord(3, "じゃありません。", "predicate"),
+        ],
+        [
+          pairWord(1, "Saya", "topic"),
+          pairWord(3, "bukan", "predicate"),
+          pairWord(2, "guru.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "ミラーさんは", "topic"),
+          pairWord(2, "<ruby>医者<rt>いしゃ</rt></ruby>", "predicate"),
+          pairWord(3, "ではありません。", "predicate"),
+        ],
+        [
+          pairWord(1, "Miller", "topic"),
+          pairWord(3, "bukan", "predicate"),
+          pairWord(2, "dokter.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "サントスさんは", "topic"),
+          pairWord(2, "<ruby>医者<rt>いしゃ</rt></ruby>", "predicate"),
+          pairWord(3, "じゃありません。", "predicate"),
+        ],
+        [
+          pairWord(1, "Santos", "topic"),
+          pairWord(3, "bukan", "predicate"),
+          pairWord(2, "dokter.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "<ruby>私<rt>わたし</rt></ruby>は", "topic"),
+          pairWord(2, "<ruby>会社員<rt>かいしゃいん</rt></ruby>", "predicate"),
+          pairWord(3, "じゃありません。", "predicate"),
+        ],
+        [
+          pairWord(1, "Saya", "topic"),
+          pairWord(3, "bukan", "predicate"),
+          pairWord(2, "karyawan perusahaan.", "predicate"),
+        ],
+      ),
+    ],
+  },
+  "1:2": {
+    formulaSegments: [
+      formulaToken("KB1 は", "topic"),
+      FORMULA_PLUS,
+      formulaToken("KB2", "predicate"),
+      FORMULA_PLUS,
+      formulaToken("ですか。", "qmark"),
+    ],
+    formulaAlign: "start",
+    examples: [
+      example(
+        [
+          pairWord(1, "ミラーさんは", "topic"),
+          pairWord(2, "<ruby>会社員<rt>かいしゃいん</rt></ruby>", "predicate"),
+          pairWord(
+            3,
+            "ですか。",
+            "qmark",
+            "ですか menutup kalimat sopan sekaligus menandai pertanyaan. Dalam bahasa Indonesia, padanannya biasanya dipindahkan ke awal kalimat sebagai kata “Apakah”.",
+          ),
+        ],
+        [
+          pairWord(3, "Apakah", "qmark"),
+          pairWord(1, "Miller", "topic"),
+          pairWord(2, "karyawan perusahaan?", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "はい、", "question"),
+          pairWord(2, "そうです。", "predicate"),
+        ],
+        [
+          pairWord(1, "Ya,", "question"),
+          pairWord(2, "benar.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "いいえ、", "question"),
+          pairWord(2, "<ruby>会社員<rt>かいしゃいん</rt></ruby>", "predicate"),
+          pairWord(3, "じゃありません。", "predicate"),
+        ],
+        [
+          pairWord(1, "Tidak,", "question"),
+          translationComplement(
+            "Miller",
+            "Nama “Miller” tidak diulang dalam kalimat Jepang kedua karena sudah jelas dari pertanyaan sebelumnya. Terjemahan Indonesia menambahkannya agar subjek yang dimaksud tetap jelas.",
+          ),
+          pairWord(3, "bukan", "predicate"),
+          pairWord(2, "karyawan perusahaan.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "<ruby>山田<rt>やまだ</rt></ruby>さんは", "topic"),
+          pairWord(2, "<ruby>学生<rt>がくせい</rt></ruby>", "predicate"),
+          pairWord(3, "ですか。", "qmark"),
+        ],
+        [
+          pairWord(3, "Apakah", "qmark"),
+          pairWord(1, "Yamada", "topic"),
+          pairWord(2, "pelajar?", "predicate"),
+        ],
+      ),
+    ],
+  },
+  "1:3": {
+    formulaSegments: [
+      formulaToken("KB1 は", "topic"),
+      FORMULA_PLUS,
+      formulaToken("KB2 の", "relation"),
+      FORMULA_PLUS,
+      formulaToken("KB3", "predicate"),
+      FORMULA_PLUS,
+      formulaToken("です。", "polite"),
+    ],
+    formulaAlign: "start",
+    examples: [
+      example(
+        [
+          pairWord(1, "ミラーさんは", "topic"),
+          pairWord(2, "IMCの", "relation"),
+          pairWord(3, "<ruby>社員<rt>しゃいん</rt></ruby>", "predicate"),
+          pairWord(4, "です。", "polite"),
+        ],
+        [
+          pairWord(1, "Miller", "topic"),
+          pairWord(4, "adalah", "polite"),
+          pairWord(3, "karyawan", "predicate"),
+          pairWord(2, "IMC.", "relation"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "ワットさんは", "topic"),
+          pairWord(2, "<ruby>大学<rt>だいがく</rt></ruby>の", "relation"),
+          pairWord(3, "<ruby>先生<rt>せんせい</rt></ruby>", "predicate"),
+          pairWord(4, "です。", "polite"),
+        ],
+        [
+          pairWord(1, "Wat", "topic"),
+          pairWord(4, "adalah", "polite"),
+          pairWord(3, "dosen", "predicate"),
+          pairWord(2, "di universitas.", "relation"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "<ruby>私<rt>わたし</rt></ruby>は", "topic"),
+          pairWord(2, "<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>の", "relation"),
+          pairWord(3, "<ruby>学生<rt>がくせい</rt></ruby>です。", "predicate"),
+        ],
+        [
+          pairWord(1, "Saya", "topic"),
+          pairWord(3, "mahasiswa", "predicate"),
+          pairWord(2, "Universitas Tokyo.", "relation"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "<ruby>木村<rt>きむら</rt></ruby>さんは", "topic"),
+          pairWord(2, "<ruby>銀行<rt>ぎんこう</rt></ruby>の", "relation"),
+          pairWord(3, "<ruby>社員<rt>しゃいん</rt></ruby>", "predicate"),
+          pairWord(4, "です。", "polite"),
+        ],
+        [
+          pairWord(1, "Kimura", "topic"),
+          pairWord(4, "adalah", "polite"),
+          pairWord(3, "karyawan", "predicate"),
+          pairWord(2, "bank.", "relation"),
+        ],
+      ),
+    ],
+  },
+  "1:4": {
+    formulaSegments: [
+      formulaToken("KB1 は", "topic"),
+      FORMULA_PLUS,
+      formulaToken("KB2", "predicate"),
+      FORMULA_PLUS,
+      formulaToken("です。", "polite"),
+      FORMULA_ALTERNATIVE,
+      formulaToken("KB3 も", "topic"),
+      FORMULA_PLUS,
+      formulaToken("KB2", "predicate"),
+      FORMULA_PLUS,
+      formulaToken("です。", "polite"),
+    ],
+    formulaAlign: "start",
+    examples: [
+      example(
+        [
+          pairWord(1, "サントスさんは", "topic"),
+          pairWord(2, "<ruby>会社員<rt>かいしゃいん</rt></ruby>", "predicate"),
+          pairWord(3, "です。", "polite"),
+          pairWord(4, "ミラーさんも", "topic"),
+          pairWord(5, "<ruby>会社員<rt>かいしゃいん</rt></ruby>", "predicate"),
+          pairWord(6, "です。", "polite"),
+        ],
+        [
+          pairWord(1, "Santos", "topic"),
+          pairWord(3, "adalah", "polite"),
+          pairWord(2, "karyawan perusahaan.", "predicate"),
+          pairWord(4, "Miller juga", "topic"),
+          pairWord(6, "adalah", "polite"),
+          pairWord(5, "karyawan perusahaan.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "<ruby>私<rt>わたし</rt></ruby>も", "topic"),
+          pairWord(2, "インドネシア<ruby>人<rt>じん</rt></ruby>です。", "predicate"),
+        ],
+        [
+          pairWord(1, "Saya juga", "topic"),
+          pairWord(2, "orang Indonesia.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "<ruby>山田<rt>やまだ</rt></ruby>さんは", "topic"),
+          pairWord(2, "<ruby>先生<rt>せんせい</rt></ruby>", "predicate"),
+          pairWord(3, "です。", "polite"),
+          pairWord(4, "<ruby>木村<rt>きむら</rt></ruby>さんも", "topic"),
+          pairWord(5, "<ruby>先生<rt>せんせい</rt></ruby>", "predicate"),
+          pairWord(6, "です。", "polite"),
+        ],
+        [
+          pairWord(1, "Yamada", "topic"),
+          pairWord(3, "adalah", "polite"),
+          pairWord(2, "guru.", "predicate"),
+          pairWord(4, "Kimura juga", "topic"),
+          pairWord(6, "adalah", "polite"),
+          pairWord(5, "guru.", "predicate"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "<ruby>木村<rt>きむら</rt></ruby>さんも", "topic"),
+          pairWord(2, "<ruby>日本人<rt>にほんじん</rt></ruby>です。", "predicate"),
+        ],
+        [
+          pairWord(1, "Kimura juga", "topic"),
+          pairWord(2, "orang Jepang.", "predicate"),
+        ],
+      ),
+    ],
+  },
+  "1:5": {
+    formulaSegments: [
+      { text: "Pernyataan: " },
+      formulaToken("KB は", "topic"),
+      FORMULA_PLUS,
+      formulaToken("angka歳です。", "quantity"),
+      FORMULA_ALTERNATIVE,
+      { text: "Pertanyaan: " },
+      formulaToken("KB は", "topic"),
+      FORMULA_PLUS,
+      formulaToken("何歳ですか。", "question"),
+      FORMULA_ALTERNATIVE,
+      { text: "Lebih halus: " },
+      formulaToken("おいくつですか。", "question"),
+    ],
+    formulaAlign: "start",
+    examples: [
+      example(
+        [
+          pairWord(1, "<ruby>妹<rt>いもうと</rt></ruby>は", "topic"),
+          pairWord(2, "<ruby>十歳<rt>じゅっさい</rt></ruby>です。", "quantity"),
+        ],
+        [
+          pairWord(1, "Adik perempuan", "topic"),
+          translationComplement(
+            "saya",
+            "Kata “saya” tidak tertulis sebagai kata tersendiri dalam kalimat Jepang. Terjemahan menambahkannya untuk memperjelas bahwa yang dimaksud adalah adik perempuan pembicara.",
+          ),
+          pairWord(2, "berumur sepuluh tahun.", "quantity"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "お<ruby>兄<rt>にい</rt></ruby>さんは", "topic"),
+          pairWord(2, "<ruby>何歳<rt>なんさい</rt></ruby>ですか。", "question"),
+        ],
+        [
+          pairWord(2, "Berapa umur", "question"),
+          pairWord(1, "kakak laki-laki", "topic"),
+          translationComplement(
+            "Anda?",
+            "Kata “Anda” ditambahkan sebagai sapaan sopan kepada lawan bicara. Bahasa Jepang menyampaikan kesopanan melalui お〜さん dan konteks, tanpa menyebut kata ganti “Anda” secara langsung.",
+          ),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "<ruby>二十歳<rt>はたち</rt></ruby>", "quantity"),
+          pairWord(2, "です。", "polite"),
+        ],
+        [
+          pairWord(2, "Berumur", "polite"),
+          pairWord(1, "dua puluh tahun.", "quantity"),
+        ],
+      ),
+      example(
+        [
+          pairWord(1, "<ruby>田中<rt>たなか</rt></ruby>さんは", "topic"),
+          pairWord(2, "<ruby>二十五歳<rt>にじゅうごさい</rt></ruby>", "quantity"),
+          pairWord(3, "です。", "polite"),
+        ],
+        [
+          pairWord(1, "Tanaka", "topic"),
+          pairWord(3, "berumur", "polite"),
+          pairWord(2, "25 tahun.", "quantity"),
+        ],
+      ),
+    ],
+  },
+};
+
 export function getMinnaGrammarVisual(
   ...args: Parameters<typeof buildMinnaGrammarVisual>
 ): GrammarPatternVisual | undefined {
+  const [bab, patternIndex] = args;
+  const wordLevelVisual = MINNA_WORD_LEVEL_VISUALS[`${bab}:${patternIndex}`];
+  if (wordLevelVisual) return wordLevelVisual;
+
   let visual = buildMinnaGrammarVisual(...args);
-  const [bab, patternIndex, sources = []] = args;
+  const [, , sources = []] = args;
   // Pemecahan per kata juga menimpa contoh manual Bab 1–10.
   if (visual?.examples) {
     visual = {
@@ -5687,10 +6127,9 @@ export function getMinnaGrammarVisual(
       }),
     };
   }
-  const formulaGuide = getFormulaGuide(`${args[0]}:${args[1]}`);
+  const formulaGuide = getFormulaGuide(`${bab}:${patternIndex}`);
   return formulaGuide ? { ...visual, formulaGuide } : visual;
 }
-
 function buildMinnaGrammarVisual(
   bab: number,
   patternIndex: number,
