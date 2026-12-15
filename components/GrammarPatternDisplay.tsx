@@ -514,6 +514,7 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
     // です + か (dua segmen) → satu blok ですか bertanda tanya.
     if (last?.role === "polite" && segment.role === "qmark" && /^か[。．.]*$/u.test(segment.text.trim())) {
       last.role = "qmark";
+      delete last.pairId;
       last.text = last.text.trim().replace(/[。．.]*$/u, "") + segment.text.trim();
       continue;
     }
