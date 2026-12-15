@@ -81,6 +81,8 @@ export type GrammarPatternVisual = {
   /** Tabel langkah perubahan bentuk kata atau susunan pola. */
   formulaTables?: GrammarFormulaTable[];
   examples?: GrammarExampleVisual[];
+  /** Segmentasi warna manual untuk percakapan singkat di bawah materi. */
+  dialogue?: GrammarExampleVisual[];
   explanations?: {
     role: GrammarRole;
     title: string;
@@ -2665,27 +2667,61 @@ export default function GrammarPatternDisplay({
         <section className="space-y-3 rounded-xl border border-white/[0.09] bg-[#1B1D22] p-4 md:p-5">
           <h5 className="text-xs font-bold uppercase tracking-[0.12em] text-[#C8C5BC]">Percakapan singkat</h5>
           <div className="space-y-2.5">
-            {dialogue.map((turn, index) => (
-              <div key={index} className="flex w-full flex-col items-center gap-2 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 text-center md:px-4">
-                <span className="inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]">
-                  {turn.speaker}
-                </span>
-                <div className="w-full min-w-0 space-y-1 text-center">
-                  <JapaneseReading
-                    html={turn.japanese}
-                    showKana={false}
-                    showRomaji={false}
-                    allowIndexFallback
-                    rubyDisplay="over"
-                    contentClassName="text-center font-mincho text-base font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
-                  />
-                  <GrammarInlineText
-                    value={turn.translation}
-                    className="block text-center text-sm leading-6 text-[#C7C1B5] md:text-base"
-                  />
+            {dialogue.map((turn, index) => {
+              const turnVisual = visual?.dialogue?.[index];
+              const turnAnalysis = analyzeExample(turnVisual);
+              const turnScope = scope + "-short-dialogue-" + index;
+              return (
+                <div key={index} className="flex w-full flex-col items-center gap-2 rounded-xl border border-white/[0.07] bg-[#14171C] px-3 py-3 text-center md:px-4">
+                  <span className="inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-[#262331] px-2 text-xs font-bold text-[#D8C6FF]">
+                    {turn.speaker}
+                  </span>
+                  <div className="w-full min-w-0 space-y-1 text-center">
+                    {turnVisual?.japanese?.length ? (
+                      <ColorSegments
+                        segments={turnVisual.japanese}
+                        numbered
+                        scope={turnScope}
+                        lineLabel="Jepang"
+                        link={link}
+                        api={api}
+                        info={turnAnalysis.jp}
+                        glossary={glossary}
+                        align="center"
+                      />
+                    ) : (
+                      <JapaneseReading
+                        html={turn.japanese}
+                        showKana={false}
+                        showRomaji={false}
+                        allowIndexFallback
+                        rubyDisplay="over"
+                        contentClassName="text-center font-mincho text-base font-semibold leading-[2.2] text-[#F1EBDD] md:text-xl [&_rt]:text-[0.55em]"
+                      />
+                    )}
+                    {turnVisual?.translation?.length ? (
+                      <ColorSegments
+                        segments={turnVisual.translation}
+                        size="translation"
+                        numbered
+                        scope={turnScope}
+                        lineLabel="Indonesia"
+                        link={link}
+                        api={api}
+                        info={turnAnalysis.id}
+                        glossary={glossary}
+                        align="center"
+                      />
+                    ) : (
+                      <GrammarInlineText
+                        value={turn.translation}
+                        className="block text-center text-sm leading-6 text-[#C7C1B5] md:text-base"
+                      />
+                    )}
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </section>
       )}
