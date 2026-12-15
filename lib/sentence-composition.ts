@@ -489,7 +489,7 @@ function abstractReason(core: string): string {
   for (const ending of ["んですが", "んだけど", "のですが"]) {
     if (core.endsWith(ending) && core.length > ending.length) {
       const stem = core.slice(0, -ending.length);
-      if (isVerbLikeCore(stem)) return `[KK] ${ending}`;
+      if (isVerbLikeCore(stem) || /(たい|たくない|たかった|たくなかった)$/.test(stem)) return `[KK] ${ending}`;
       for (const suffix of ["くなかった", "かった", "くない"]) {
         if (stem.endsWith(suffix)) return `[KS-い] ${suffix}${ending}`;
       }
