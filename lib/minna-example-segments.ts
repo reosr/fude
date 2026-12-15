@@ -2523,5 +2523,49 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
   "50:2:8": {
     "jp": "relation:では、|object:お茶を|action:いただきます。",
     "id": "relation:Kalau begitu,|subject: saya akan|action: minum|object: teh."
-  }
+  },
+  "23:0:5": {
+    "jp": "object:この機械を|relation:使わないときは、|object:電源を|action:切ってください。",
+    "id": "reason:Ketika mesin ini tidak digunakan,|action: tolong matikan|object: dayanya."
+  },
+  "31:0:4": {
+    "jp": "reason:もう遅いですから、|action:帰ろう。",
+    "id": "reason:Karena sudah larut,|action: ayo kita pulang."
+  },
+  "44:0:6": {
+    "jp": "topic:弟は|time:夜遅くまで|object:ゲームを|action:しすぎました。",
+    "id": "topic:Adik laki-laki|action: bermain gim terlalu lama|time: sampai larut malam."
+  },
+  "45:1:5": {
+    "jp": "time:まだ時間が|relation:あるのに、|question:もう|action:帰るんですか。",
+    "id": "reason:Padahal masih ada waktu,|question: apakah kamu sudah mau pulang?"
+  },
+  "46:2:0": {
+    "jp": "topic:田中さんは|time:もう|destination:家に|action:帰った|predicate:はずです。",
+    "id": "topic:Tanaka|predicate: seharusnya sudah|action: pulang|destination: ke rumah."
+  },
+  "46:2:1": {
+    "jp": "time:明日は|predicate:日曜日ですから、|topic:銀行は|predicate:休みの|predicate:はずです。",
+    "id": "time:Besok|predicate: hari Minggu, jadi|topic: bank|predicate: seharusnya|predicate: tutup."
+  },
+  "46:4:5": {
+    "jp": "destination:日本に|quantity:十年も|action:住んでいるから、|subject:日本語が|predicate:上手な|predicate:わけです。",
+    "id": "reason:Karena sudah tinggal di Jepang selama sepuluh tahun,|predicate: pantas saja|subject: bahasa Jepangnya|predicate: mahir."
+  },
+  "47:0:8": {
+    "jp": "topic:この町は|modifier:あまり|predicate:便利ではない|predicate:そうです。",
+    "id": "predicate:Katanya|topic: kota ini|modifier: tidak terlalu|predicate: nyaman/praktis."
+  },
+  "47:0:9": {
+    "jp": "topic:あの人は|predicate:先生ではない|predicate:そうです。",
+    "id": "predicate:Katanya|topic: orang itu|predicate: bukan guru."
+  },
+  "49:1:6": {
+    "jp": "topic:先生は|time:もう|object:昼ご飯を|action:食べられました。",
+    "id": "topic:Guru|time: sudah|action: makan|object: siang."
+  },
+  "49:4:6": {
+    "jp": "destination:こちらの申込書に|object:必要なことを|action:ご記入ください。",
+    "id": "action:Silakan isi|object: informasi yang diperlukan|destination: pada formulir pendaftaran ini."
+  },
 };

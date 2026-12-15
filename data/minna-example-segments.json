@@ -407,6 +407,10 @@
     "jp": "relation:友達と|object:映画を|modifier:見る|subject:約束が|predicate:あります。",
     "id": "complement:Saya|subject: punya janji|action: untuk menonton|object: film|relation: bersama teman."
   },
+  "23:0:5": {
+    "jp": "object:この機械を|relation:使わないときは、|object:電源を|action:切ってください。",
+    "id": "reason:Ketika mesin ini tidak digunakan,|action: tolong matikan|object: dayanya."
+  },
   "23:3:0": {
     "jp": "reason:このボタンを押すと、|subject:ドアが|action:開きます。",
     "id": "reason:Jika tombol ini ditekan,|subject: pintu|action: akan terbuka."
@@ -2423,6 +2427,10 @@
     "jp": "location:図書館で|object:本を|action:借りて来ました。",
     "id": "-:Tadi saya|action: pinjam|object: buku|location: di perpustakaan."
   },
+  "44:0:6": {
+    "jp": "topic:弟は|time:夜遅くまで|object:ゲームを|action:しすぎました。",
+    "id": "topic:Adik laki-laki|action: bermain gim terlalu lama|time: sampai larut malam."
+  },
   "45:1:0": {
     "jp": "reason:たくさん勉強したのに、|subject:試験に|action:落ちました。",
     "id": "reason:Padahal sudah banyak belajar,|complement: saya|action: gagal ujian."
@@ -2444,16 +2452,36 @@
     "id": "reason:Padahal hari Minggu,|complement: saya|predicate: harus pergi|destination: ke kantor."
   },
   "45:1:5": {
-    "jp": "time:まだ時間があるのに、|question:もう帰るんですか。",
+    "jp": "time:まだ時間が|relation:あるのに、|question:もう|action:帰るんですか。",
     "id": "reason:Padahal masih ada waktu,|question: apakah kamu sudah mau pulang?"
   },
   "45:1:6": {
     "jp": "time:毎日|reason:練習しているのに、|modifier:なかなか|predicate:上手になりません。",
     "id": "reason:Padahal berlatih setiap hari,|complement: saya|predicate: tidak kunjung menjadi mahir."
   },
+  "46:2:0": {
+    "jp": "topic:田中さんは|time:もう|destination:家に|action:帰った|predicate:はずです。",
+    "id": "topic:Tanaka|predicate: seharusnya sudah|action: pulang|destination: ke rumah."
+  },
+  "46:2:1": {
+    "jp": "time:明日は|predicate:日曜日ですから、|topic:銀行は|predicate:休みの|predicate:はずです。",
+    "id": "time:Besok|predicate: hari Minggu, jadi|topic: bank|predicate: seharusnya|predicate: tutup."
+  },
   "46:4:3": {
     "jp": "subject:彼が|object:このことを|action:知らない|predicate:はずがありません。",
     "id": "predicate:Tidak mungkin|subject: dia|action: tidak mengetahui|object: hal ini."
+  },
+  "46:4:5": {
+    "jp": "destination:日本に|quantity:十年も|action:住んでいるから、|subject:日本語が|predicate:上手な|predicate:わけです。",
+    "id": "reason:Karena sudah tinggal di Jepang selama sepuluh tahun,|predicate: pantas saja|subject: bahasa Jepangnya|predicate: mahir."
+  },
+  "47:0:8": {
+    "jp": "topic:この町は|modifier:あまり|predicate:便利ではない|predicate:そうです。",
+    "id": "predicate:Katanya|topic: kota ini|modifier: tidak terlalu|predicate: nyaman/praktis."
+  },
+  "47:0:9": {
+    "jp": "topic:あの人は|predicate:先生ではない|predicate:そうです。",
+    "id": "predicate:Katanya|topic: orang itu|predicate: bukan guru."
   },
   "48:0:0": {
     "jp": "topic:先生は|relation:学生に|object:本を|action:読ませました。",
@@ -2546,6 +2574,14 @@
   "48:2:6": {
     "jp": "topic:学生は|subject:先生に|object:漢字を|modifier:何度も|action:書かされました。",
     "id": "topic:Murid|action: dipaksa|subject: guru|action: menulis|object: kanji|modifier: berkali-kali."
+  },
+  "49:1:6": {
+    "jp": "topic:先生は|time:もう|object:昼ご飯を|action:食べられました。",
+    "id": "topic:Guru|time: sudah|action: makan|object: siang."
+  },
+  "49:4:6": {
+    "jp": "destination:こちらの申込書に|object:必要なことを|action:ご記入ください。",
+    "id": "action:Silakan isi|object: informasi yang diperlukan|destination: pada formulir pendaftaran ini."
   },
   "50:2:8": {
     "jp": "relation:では、|object:お茶を|action:いただきます。",
