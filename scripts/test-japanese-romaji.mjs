@@ -239,6 +239,27 @@ const tests = [
 
 const corpusRegressionTests = [
   {
+    name: "母は keeps haha and separates the wa particle",
+    surface: "母は先生から花をもらいました。",
+    expected: "haha wa sensei kara hana o moraimashita.",
+  },
+  {
+    name: "駅へ separates the directional particle as e",
+    surface: "駅へ行きます。",
+    expected: "eki e ikimasu.",
+  },
+  {
+    name: "読み方 uses the explicit kata reading rather than kanji",
+    source: {
+      surface: "読み方",
+      rubySpans: [
+        { start: 0, end: 1, reading: "よ" },
+        { start: 2, end: 3, reading: "かた" },
+      ],
+    },
+    expected: "yomikata",
+  },
+  {
     name: "〜ずにはいられませんでした keeps は as the wa particle",
     surface: "その話を聞いて、笑わずにはいられませんでした。",
     expected: "sono hanashi o kiite, warawazu ni wa iraremasen deshita.",
