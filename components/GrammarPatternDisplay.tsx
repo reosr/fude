@@ -28,13 +28,16 @@ export type GrammarRole =
   | "question"
   | "qmark"
   | "polite"
-  | "modifier";
+  | "modifier"
+  | "complement";
 
 export type GrammarColorSegment = {
   /** Kata beserta partikel/akhirannya tetap satu blok (です／か tidak dipisah). */
   whole?: boolean;
   text: string;
   role?: GrammarRole;
+  /** Identitas pasangan kata Jepang–Indonesia; membuat warna dan nomor cocok per kata, bukan per peran. */
+  pairId?: string;
   /** Catatan khusus blok ini, tampil di tooltip (mis. arti blok atau alasan pemilihan kata). */
   note?: string;
   /** Jangan gabungkan dengan blok sejenis di sebelahnya (mis. “Ini adalah” + “toko”). */
@@ -135,7 +138,23 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   // Penutup sopan です／でした: netral, sengaja tidak mencolok agar tidak dikira kata penting.
   polite: "#A8B5C4",
   modifier: "#FF7A45", // jingga bata: beda dari merah muda (objek), kuning (keterangan), dan amber (sarana)
+  complement: "#D8B4FE", // lavender: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
 };
+
+/** Palet pasangan kata: satu warna untuk satu kata/frasa Jepang beserta padanan Indonesianya. */
+const WORD_PAIR_PALETTE = [
+  "#7DD3FC", "#F9A8D4", "#FCD34D", "#86EFAC",
+  "#C4B5FD", "#FDBA74", "#67E8F9", "#BEF264",
+  "#F0ABFC", "#FDA4AF", "#A5B4FC", "#A7F3D0",
+] as const;
+
+function getWordPairColor(pairId: string): string {
+  const numericSuffix = pairId.match(/(\d+)$/)?.[1];
+  const hash = numericSuffix
+    ? Math.max(0, Number(numericSuffix) - 1)
+    : Array.from(pairId).reduce((value, char) => value + char.charCodeAt(0), 0);
+  return WORD_PAIR_PALETTE[hash % WORD_PAIR_PALETTE.length];
+}
 
 const DEFAULT_GRAMMAR_ROLE_EXPLANATIONS: Record<
   GrammarRole,
@@ -204,6 +223,10 @@ const DEFAULT_GRAMMAR_ROLE_EXPLANATIONS: Record<
   modifier: {
     title: "Penerang",
     text: "Kata yang menerangkan kata lain, misalnya kata sifat sebelum kata benda (新しい = “baru”, 静かな = “yang tenang”) atau kata keterangan tingkat (とても = “sangat”). Warnanya sama dengan padanannya di terjemahan.",
+  },
+  complement: {
+    title: "Pelengkap terjemahan",
+    text: "Kata ini ditambahkan dalam bahasa Indonesia agar maksud kalimat lebih jelas atau alami. Kata tersebut tidak ditulis sebagai kata tersendiri dalam kalimat Jepang; maknanya dipahami dari konteks.",
   },
 };
 
@@ -329,6 +352,7 @@ const ROLE_SHORT: Record<GrammarRole, string> = {
   qmark: "Tanda tanya",
   polite: "Penutup sopan",
   modifier: "Penerang",
+  complement: "Pelengkap",
 };
 
 const LATIN_FIRST_FONT =
@@ -440,8 +464,8 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
       last.text = last.text.trim() + "か";
       continue;
     }
-    const sameRole = last && segment.role && last.role === segment.role && !segment.split;
-    const politeTail = last?.role && POLITE_TAIL.test(segment.text.trim());
+    const sameRole = last && segment.role && last.role === segment.role && !segment.split && !last.pairId && !segment.pairId;
+    const politeTail = last?.role && POLITE_TAIL.test(segment.text.trim()) && !segment.pairId;
     if (sameRole || politeTail) {
       last.text += segment.text;
       if (segment.note && !last.note) last.note = segment.note;
@@ -460,6 +484,7 @@ function rolesInOrder(segments?: GrammarColorSegment[]): GrammarRole[] {
 
 /** Catatan perbandingan urutan Jepang vs Indonesia untuk satu contoh. */
 function describeOrder(visual?: GrammarExampleVisual): string | null {
+  if ([...(visual?.japanese ?? []), ...(visual?.translation ?? [])].some((segment) => segment.pairId)) return null;
   const jp = rolesInOrder(visual?.japanese);
   const id = rolesInOrder(visual?.translation);
   const jpCommon = jp.filter((role) => id.includes(role));
@@ -616,6 +641,14 @@ function analyzeExample(visual?: GrammarExampleVisual): {
   };
   const jpByRole = indexByRole(jp);
   const idByRole = indexByRole(id);
+  const jpByPairId = new Map<string, number>();
+  const idByPairId = new Map<string, number>();
+  jp.forEach((chunk, index) => {
+    if (chunk.pairId) jpByPairId.set(chunk.pairId, index);
+  });
+  id.forEach((chunk, index) => {
+    if (chunk.pairId) idByPairId.set(chunk.pairId, index);
+  });
 
   let order = 0;
   const jpNumber = jp.map((chunk) => (chunk.role ? ++order : null));
@@ -623,20 +656,33 @@ function analyzeExample(visual?: GrammarExampleVisual): {
   const jpInfo: ChunkInfo[] = jp.map((chunk, index) => {
     if (!chunk.role) return { n: null };
     const nth = (jpByRole.get(chunk.role) ?? []).indexOf(index);
-    const match = idByRole.get(chunk.role)?.[nth];
-    return { n: jpNumber[index], pair: match === undefined ? undefined : plainText(id[match].text) };
+    const match = chunk.pairId
+      ? idByPairId.get(chunk.pairId)
+      : idByRole.get(chunk.role)?.[nth];
+    return {
+      n: jpNumber[index],
+      pair: match === undefined ? undefined : plainText(id[match].text),
+    };
   });
 
   let hasUnmatched = false;
   const idInfo: ChunkInfo[] = id.map((chunk, index) => {
     if (!chunk.role) return { n: null };
     const nth = (idByRole.get(chunk.role) ?? []).indexOf(index);
-    const match = jpByRole.get(chunk.role)?.[nth];
+    const match = chunk.pairId
+      ? jpByPairId.get(chunk.pairId)
+      : chunk.role === "complement"
+        ? undefined
+        : jpByRole.get(chunk.role)?.[nth];
     if (match === undefined) {
       hasUnmatched = true;
       return { n: null };
     }
-    return { n: jpNumber[match], pair: romajiKeyText(jp[match].text) || plainText(jp[match].text), pairRomaji: jpRomaji[match] || undefined };
+    return {
+      n: jpNumber[match],
+      pair: romajiKeyText(jp[match].text) || plainText(jp[match].text),
+      pairRomaji: jpRomaji[match] || undefined,
+    };
   });
 
   return { jp: jpInfo, id: idInfo, hasUnmatched };
@@ -709,6 +755,8 @@ type TipInfo = {
   words?: GrammarGlossaryEntry[];
   /** Catatan khusus blok dari data. */
   note?: string;
+  /** Warna khusus untuk pasangan kata, berbeda dari warna peran tata bahasa. */
+  color?: string;
 };
 
 type TipState = {
@@ -755,8 +803,8 @@ function RoleTooltip({
   tip: TipState;
   explanation?: { title: string; text: string };
 }) {
-  const color = GRAMMAR_ROLE_COLORS[tip.role];
   const { info } = tip;
+  const color = info.color ?? GRAMMAR_ROLE_COLORS[tip.role];
   const vw = window.innerWidth;
   const vh = window.innerHeight;
   const width = Math.min(320, vw - 16);
@@ -991,7 +1039,7 @@ function ColorSegments({
       }
 
       const role = segment.role;
-      const color = GRAMMAR_ROLE_COLORS[role];
+      const color = segment.pairId ? getWordPairColor(segment.pairId) : GRAMMAR_ROLE_COLORS[role];
       const chunkInfo = info?.[index];
       const badge = numbered ? (info ? (chunkInfo?.n ?? null) : ++order) : null;
       const unmatched = numbered && Boolean(info) && badge === null;
@@ -1018,6 +1066,7 @@ function ColorSegments({
       }
 
       const tipInfo: TipInfo = {
+        color,
         meta,
         n: numbered && info ? badge : undefined,
         uid,
@@ -1247,11 +1296,13 @@ function RoleLegend({
   explanations,
   api,
   hasUnmatched = false,
+  hasWordPairs = false,
 }: {
   roles: GrammarRole[];
   explanations: ReturnType<typeof getCompleteVisualExplanations>;
   api: TipApi;
   hasUnmatched?: boolean;
+  hasWordPairs?: boolean;
 }) {
   return (
     <section className="space-y-3 rounded-xl border border-white/[0.08] bg-[#1B1D22] p-4 md:p-5">
@@ -1284,7 +1335,8 @@ function RoleLegend({
 
       <p className="text-xs leading-5 text-[#B3BAC6]">
         Angka di bawah blok mengikuti urutan kalimat Jepang. Di terjemahan, angka yang sama menunjukkan padanannya, jadi urutannya bisa terlihat terbalik.
-        {hasUnmatched && " Tanda – berarti bagian itu tidak ada di kalimat Jepang."}
+        {hasWordPairs && " Pada contoh, setiap warna menghubungkan satu kata/frasa Jepang dengan padanan Indonesianya; partikel tetap menempel pada kata sebelumnya."}
+        {hasUnmatched && " Tanda – menandai pelengkap terjemahan yang tidak ditulis langsung dalam kalimat Jepang."}
       </p>
 
       {explanations.length > 0 && (
@@ -1326,6 +1378,9 @@ export default function GrammarPatternDisplay({
   const firstExample = examples[0];
   const additionalExamples = examples.slice(1);
   const visualExplanations = getCompleteVisualExplanations(visual);
+  const hasWordPairs = (visual?.examples ?? []).some((item) =>
+    [...(item.japanese ?? []), ...(item.translation ?? [])].some((segment) => Boolean(segment.pairId)),
+  );
 
   const [tip, setTip] = useState<TipState | null>(null);
   const api = useMemo<TipApi>(
@@ -1390,7 +1445,7 @@ export default function GrammarPatternDisplay({
     const seen: GrammarRole[] = [];
     const add = (segments?: GrammarColorSegment[]) =>
       mergeSegments(segments ?? []).forEach((segment) => {
-        if (segment.role && !seen.includes(segment.role)) seen.push(segment.role);
+        if (segment.role && !segment.pairId && !seen.includes(segment.role)) seen.push(segment.role);
       });
     add(visual?.formulaSegments);
     visual?.formulaRows?.forEach((row) => add(row.segments));
@@ -1620,7 +1675,7 @@ export default function GrammarPatternDisplay({
       )}
 
       {usedRoles.length > 0 && (
-        <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} hasUnmatched={hasUnmatched} />
+        <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} hasUnmatched={hasUnmatched} hasWordPairs={hasWordPairs} />
       )}
 
       {teachingSections.length > 0 && (
