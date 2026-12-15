@@ -2066,9 +2066,9 @@ function RoleLegend({
 function formatTransformationGroupLabel(label: string): string {
   return formatGrammarNotation(
     label
-      .replace(/^Kelompok I\b/u, "Kelompok I (Godan)")
-      .replace(/^Kelompok II\b/u, "Kelompok II (Ichidan)")
-      .replace(/^Kelompok III\b/u, "Kelompok III (tidak beraturan)")
+      .replace(/^Kelompok I\b(?!\s*\()/u, "Kelompok I (Godan)")
+      .replace(/^Kelompok II\b(?!\s*\()/u, "Kelompok II (Ichidan)")
+      .replace(/^Kelompok III\b(?!\s*\()/u, "Kelompok III (tidak beraturan)")
   );
 }
 
@@ -2114,7 +2114,7 @@ function TransformationExampleLine({
   }
 
   return (
-    <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-x-2 rounded-lg bg-black/[0.16] px-2 py-4 sm:gap-x-4 sm:px-4 sm:py-5">
+    <div className={`grid ${steps.length === 2 ? "grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]" : "grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)]"} items-center gap-x-2 rounded-lg bg-black/[0.16] px-2 py-4 sm:gap-x-4 sm:px-4 sm:py-5`}>
       {steps.map((step, index) => (
         <span className="contents" key={index}>
           {index > 0 && (
