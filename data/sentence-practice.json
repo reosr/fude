@@ -7363,6 +7363,26 @@
   {
    "jp": "こちらの 申込書に 必要なこと|を ご記入|polite:ください|。",
    "id": "Silakan isi informasi yang diperlukan pada formulir pendaftaran ini."
+  },
+  {
+   "jp": "destination:こちらへ|action:お越し|action:ください。",
+   "id": "Silakan ke sini."
+  },
+  {
+   "jp": "quantity:ちょっと|action:お待ち|action:ください。",
+   "id": "Tunggu sebentar, silakan."
+  },
+  {
+   "jp": "object:これを|action:ご確認|action:ください。",
+   "id": "Silakan periksa ini."
+  },
+  {
+   "jp": "object:これを|action:ご覧|action:ください。",
+   "id": "Silakan lihat ini."
+  },
+  {
+   "jp": "destination:こちらに|action:お掛け|action:ください。",
+   "id": "Silakan duduk di sini."
   }
  ],
  "50:0": [
