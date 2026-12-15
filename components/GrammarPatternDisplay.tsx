@@ -135,8 +135,8 @@ export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
   question: "#FDBA74",
   // Penanda pertanyaan: か／ですか memakai pink raspberry yang konsisten.
   qmark: "#FF4D8D",
-  // Penutup sopan です／でした memakai biru muda agar berbeda dari kata sebelumnya dan penanda tanya.
-  polite: "#67E8F9",
+  // Penutup sopan です／でした memakai abu-abu terang agar jelas berbeda dari warna topik.
+  polite: "#E2E8F0",
   modifier: "#FF7A45", // jingga bata: beda dari merah muda (objek), kuning (keterangan), dan amber (sarana)
   complement: "#D8B4FE", // lavender: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
 };
@@ -948,9 +948,12 @@ function ColorSegments({
   onlyTurn,
   compact = false,
   align = "center",
+  romajiPosition = "below",
 }: {
   segments: GrammarColorSegment[];
   align?: "start" | "center";
+  /** Posisi romaji di sekitar teks Jepang; rumus alternatif dapat meletakkannya di atas. */
+  romajiPosition?: "above" | "below";
   size?: "large" | "formula" | "translation";
   /** Beri nomor di bawah tiap blok berwarna. */
   numbered?: boolean;
@@ -1139,6 +1142,15 @@ function ColorSegments({
 
       return (
         <span key={index} className="inline-flex max-w-full flex-col items-center gap-0.5">
+          {showRomaji && romajiPosition === "above" && (
+            <span
+              lang="ja-Latn"
+              className="font-sans text-[10px] font-medium italic leading-tight sm:text-[11px] md:text-xs"
+              style={{ color, opacity: 0.9 }}
+            >
+              {romajis[index]}
+            </span>
+          )}
           {interactive ? (
             <button
               type="button"
@@ -1152,7 +1164,7 @@ function ColorSegments({
           ) : (
             <span className={"rounded-lg px-1.5 " + (align === "start" ? "text-left " : "text-center ") + chunkWrap} style={style} dangerouslySetInnerHTML={{ __html: html }} />
           )}
-          {showRomaji && (
+          {showRomaji && romajiPosition === "below" && (
             <span
               lang="ja-Latn"
               className="font-sans text-[10px] font-medium italic leading-tight sm:text-[11px] md:text-xs"
@@ -1602,6 +1614,7 @@ export default function GrammarPatternDisplay({
                             segments={alternative}
                             size="formula"
                             compact
+                            romajiPosition="above"
                             scope={"formula-choice-alternative-" + alternativeIndex}
                             link={link}
                             api={api}
