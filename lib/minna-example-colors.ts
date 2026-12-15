@@ -373,6 +373,24 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[c:Apakah kamu] [w:sudah] [a:mengerjakan] [o:PR] [q:?]"
     ]
   ],
+  "8:2": [
+    [
+      "[x:新しい][p:車][e:です]。",
+      "[p:Mobil] [x:baru]."
+    ],
+    [
+      "[x:静かな][p:町][e:です]。",
+      "[p:Kota] [x:yang tenang]."
+    ],
+    [
+      "[t:これは][x:有名な][p:店][e:です]。",
+      "[t:Ini] [p:toko] [x:yang terkenal]."
+    ],
+    [
+      "[t:これは][x:小さい][p:部屋][e:です]。",
+      "[t:Ini] [e:adalah] [p:kamar] [x:yang kecil]."
+    ]
+  ],
   "11:0": [
     [
       "[s:りんごが][n:三つ][a:あります]。",
@@ -3995,17 +4013,25 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "8:0": [
     [
-      "[x:この][t:町は][p:静かです]。",
+      "[t:富士山は][p:高い][e:です]。",
+      "[t:Gunung Fuji] [p:tinggi]."
+    ],
+    [
+      "[t:奈良は][p:静か][e:です]。",
+      "[t:Nara] [p:tenang]."
+    ],
+    [
+      "[x:この][t:町は][p:静か][e:です]。",
       "[t:Kota] [x:ini] [p:tenang]."
     ],
     [
-      "[x:この][t:店は][p:きれいです]。",
+      "[x:この][t:店は][p:きれい][e:です]。",
       "[t:Toko] [x:ini] [p:bersih]."
     ]
   ],
   "8:1": [
     [
-      "[x:この][t:本は][p:高くないです]。",
+      "[x:この][t:本は][p:高くない][e:です]。",
       "[t:Buku] [x:ini] [p:tidak mahal]."
     ],
     [
@@ -4013,7 +4039,7 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[t:Kota] [x:ini] [p:tidak tenang]."
     ],
     [
-      "[x:この][t:辞書は][p:よくないです]。",
+      "[x:この][t:辞書は][p:よくない][e:です]。",
       "[t:Kamus] [x:ini] [p:tidak bagus]."
     ],
     [
@@ -4023,66 +4049,110 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "8:3": [
     [
-      "[x:この][t:部屋は][m:あまり][p:広くないです]。",
-      "[t:Kamar] [x:ini] [m:tidak terlalu] [p:luas]."
+      "[t:日本は][x:とても][p:便利][e:です]。",
+      "[t:Jepang] [x:sangat] [p:praktis/nyaman]."
     ],
     [
-      "[x:この][t:映画は][m:あまり][p:おもしろくないです]。",
-      "[t:Film] [x:ini] [m:tidak terlalu] [p:menarik]."
+      "[x:この][t:部屋は][p:あまり広くない][e:です]。",
+      "[t:Kamar] [x:ini] [p:tidak terlalu luas]."
+    ],
+    [
+      "[t:大阪は][x:とても][p:にぎやか][e:です]。",
+      "[t:Osaka] [x:sangat] [p:ramai]."
+    ],
+    [
+      "[x:この][t:映画は][p:あまりおもしろくない][e:です]。",
+      "[t:Film] [x:ini] [p:tidak terlalu menarik]."
     ]
   ],
   "8:4": [
     [
-      "A:[r:日本の][t:生活は][q:どうですか]。B:[m:とても][p:楽しいです]。",
-      "A: [q:Bagaimana] [t:kehidupan] [r:di Jepang]?B: [m:Sangat] [p:menyenangkan]."
+      "A:[r:日本の][t:生活は][q:どうですか]。B:[x:とても][p:楽しい][e:です]。",
+      "A: [q:Bagaimana] [t:kehidupan] [r:di Jepang]? [c:B:] [x:Sangat] [p:menyenangkan]."
     ],
     [
-      "A:[x:この][t:町は][q:どうですか]。B:[p:静かで]、[p:便利です]。",
-      "A: [q:Bagaimana] [t:kota] [x:ini]?B: [p:Tenang] dan [p:nyaman]."
+      "A:[x:この][t:町は][q:どうですか]。B:[p:静かで]、[p:便利][e:です]。",
+      "A: [q:Bagaimana] [t:kota] [x:ini]? [c:B:] [p:Tenang dan] [p:nyaman]."
     ],
     [
-      "[x:この][t:学校は][q:どうですか]。[p:静かで]、[p:きれいです]。",
-      "[q:Bagaimana] [t:sekolah] [x:ini]? [p:Tenang] dan [p:bersih]."
+      "A:[x:新しい][t:仕事は][q:どうですか]。B:[p:忙しい][e:です][r:が、][p:おもしろい][e:です]。",
+      "A: [q:Bagaimana] [t:pekerjaan] [x:baru] [c:Anda]? [c:B:] [p:Sibuk], [r:tetapi] [p:menarik]."
+    ],
+    [
+      "[x:この][t:学校は][q:どうですか]。[p:静かで]、[p:きれい][e:です]。",
+      "[q:Bagaimana] [t:sekolah] [x:ini]? [p:Tenang dan] [p:bersih]."
     ]
   ],
   "8:5": [
     [
-      "[x:この][t:町は][q:どんな町ですか]。[x:にぎやかな][p:町です]。",
+      "A:[t:奈良は][q:どんな町ですか]。B:[x:古い][p:町][e:です]。",
+      "A: [t:Nara] [q:adalah kota seperti apa]? [c:B:] [c:Nara] [c:adalah] [p:kota] [x:tua]."
+    ],
+    [
+      "A:[t:ミラーさんは][q:どんな人ですか]。B:[x:親切な][p:人][e:です]。",
+      "A: [t:Miller] [q:orang yang seperti apa]? [c:B:] [c:Dia] [p:orang] [x:yang baik hati]."
+    ],
+    [
+      "A:[t:これは][q:どんな映画ですか]。B:[x:とても][p:おもしろい][t:映画][e:です]。",
+      "A: [t:Ini] [q:film seperti apa]? [c:B:] [c:Ini] [t:film] [x:yang sangat] [p:menarik]."
+    ],
+    [
+      "[x:この][t:町は][q:どんな町ですか]。[x:にぎやかな][p:町][e:です]。",
       "[t:Kota] [x:ini] [q:seperti apa]? [p:Kota] [x:yang ramai]."
     ]
   ],
   "8:6": [
     [
-      "[r:日本の][t:食べ物は][p:おいしいです][r:が、][p:高いです]。",
+      "[r:日本の][t:食べ物は][p:おいしい][e:です][r:が、][p:高い][e:です]。",
       "[t:Makanan] [r:Jepang] [p:enak], [r:tetapi] [p:mahal]."
     ],
     [
-      "[x:この][t:部屋は][p:小さいです][r:が、][p:きれいです]。",
+      "[x:この][t:部屋は][p:小さい][e:です][r:が、][p:きれい][e:です]。",
       "[t:Kamar] [x:ini] [p:kecil], [r:tetapi] [p:bersih]."
     ],
     [
-      "[x:この][t:レストランは][p:安いです][r:が、][p:おいしいです]。",
-      "[t:Restoran] [x:ini] [p:murah], [r:tetapi] [p:makanannya enak]."
+      "[t:日本語は][p:難しい][e:です][r:が、][p:おもしろい][e:です]。",
+      "[t:Bahasa Jepang] [p:sulit], [r:tetapi] [p:menarik]."
+    ],
+    [
+      "[x:この][t:レストランは][p:安い][e:です][r:が、][p:おいしい][e:です]。",
+      "[t:Restoran] [x:ini] [p:murah], [r:tetapi] [c:makanannya] [p:enak]."
     ]
   ],
   "8:7": [
     [
-      "[x:この][t:料理は][p:安いです]。[r:そして、][p:おいしいです]。",
-      "[t:Masakan] [x:ini] [p:murah]. [r:Selain itu,] [p:rasanya enak]."
+      "[t:ミラーさんは][p:ハンサム][e:です]。[r:そして、][p:親切][e:です]。",
+      "[t:Miller] [p:tampan]. [r:Selain itu,] [c:dia] [p:baik hati]."
+    ],
+    [
+      "[t:奈良は][x:古い][p:町][e:です]。[r:そして、][x:静かな][p:町][e:です]。",
+      "[t:Nara] [e:adalah] [p:kota] [x:tua]. [r:Selain itu,] [p:kota ini] [x:tenang]."
+    ],
+    [
+      "[x:この][t:料理は][p:安い][e:です]。[r:そして、][p:おいしい][e:です]。",
+      "[t:Masakan] [x:ini] [p:murah]. [r:Selain itu,] [c:rasanya] [p:enak]."
+    ],
+    [
+      "[w:今日は][p:暑い][e:です]。[r:そして、][t:天気が][p:いい][e:です]。",
+      "[w:Hari ini] [p:panas]. [r:Selain itu,] [t:cuacanya] [p:bagus]."
     ]
   ],
   "8:8": [
     [
-      "A:[r:ミラーさんの][t:傘は][q:どれですか]。B:[x:あの][x:青い][p:傘です]。",
-      "A: [t:Payung] [r:Miller] [q:yang mana]?B: [p:Payung] [x:biru] [x:yang di sana]."
+      "A:[r:ミラーさんの][t:傘は][q:どれですか]。B:[x:あの青い][p:傘][e:です]。",
+      "A: [t:Payung] [r:Miller] [q:yang mana]? [c:B:] [p:Payung] [x:biru yang di sana]."
     ],
     [
-      "A:[r:あなたの][t:辞書は][q:どれですか]。B:[p:これです]。",
-      "A: [t:Kamus] [r:Anda] [q:yang mana]?B: [p:Yang ini]."
+      "A:[r:あなたの][t:辞書は][q:どれですか]。B:[p:これ][e:です]。",
+      "A: [t:Kamus] [r:Anda] [q:yang mana]? [c:B:] [p:Yang ini]."
     ],
     [
-      "[r:田中さんの][t:車は][q:どれですか]。[x:あの][x:白い][p:車です]。",
-      "[t:Mobil] [r:Tanaka] [q:yang mana]? [p:Mobil] [x:putih] [x:yang di sana]."
+      "A:[q:どの鞄が][r:田中さんの][e:です][q:か]。B:[x:黒い][p:鞄][e:です]。",
+      "A: [q:Tas yang mana] [r:milik Tanaka] [q:?] [c:B:] [p:Tas] [x:yang hitam]."
+    ],
+    [
+      "[r:田中さんの][t:車は][q:どれですか]。[x:あの白い][p:車][e:です]。",
+      "[t:Mobil] [r:Tanaka] [q:yang mana]? [p:Mobil] [x:putih yang di sana]."
     ]
   ],
   "9:2": [
