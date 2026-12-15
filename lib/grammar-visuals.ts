@@ -3751,7 +3751,7 @@ const MINNA_TE_FORM_TABLE = {
       [
         "Kelompok III: tidak beraturan",
         "Gunakan perubahan khusus untuk します dan 来ます.",
-        "します → し → して\n来ます（きます）→ 来（き）→ 来て（きて）",
+        "します → し → して\n勉強します → 勉強し → 勉強して\n来ます（きます）→ 来（き）→ 来て（きて）",
       ],
     ],
     "Urutannya selalu: kenali kelompok kata kerja → hilangkan ます untuk mendapatkan pangkal → ubah bagian akhir sesuai aturan kelompoknya. Perhatikan bunyi terakhir pangkal, bukan hanya huruf terakhir bentuk kamus. Kelompok I memiliki lima pola akhiran dan satu pengecualian; Kelompok II cukup menambahkan て pada pangkal; Kelompok III perlu mengingat dua perubahan khusus.",
