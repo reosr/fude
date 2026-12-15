@@ -269,7 +269,7 @@ function isVerbLikeCore(core: string): boolean {
     /(する|した|来る|来た|来て|いる|いた|ある|あった|なる|なった|できる|できた|分かる|分かった|わかる|わかった)$/u.test(core) ||
     /(たい|たくない|たかった|たくなかった)$/u.test(core) ||
     /[うくぐすつぬぶむる]$/u.test(core) ||
-    /(た|て|で)$/u.test(core)
+    /(た|だ|て|で)$/u.test(core)
   );
 }
 
