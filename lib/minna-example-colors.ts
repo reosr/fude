@@ -1309,36 +1309,36 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "15:0": [
     [
-      "[l:ここで][o:写真を][a:撮っても][p:いいですか]。— はい、[p:いいですよ]。",
-      "[p:Bolehkah] [t:saya] [a:mengambil] [o:foto] [l:di sini]? — Ya, [p:boleh]."
+      "[l:ここで][o:写真を][a:撮っても][p:いいですか]。— [r:はい、][p:いいですよ]。",
+      "[p:Bolehkah] [t:saya] [a:mengambil] [o:foto] [l:di sini]? — [r:Ya,] [p:boleh]."
     ],
     [
-      "[o:この本を][a:借りても][p:いいですか]。— ええ、どうぞ。",
-      "[p:Bolehkah] [t:saya] [a:meminjam] [o:buku ini]? — Ya, silakan."
+      "[o:この本を][a:借りても][p:いいですか]。— [r:ええ、][p:どうぞ。]",
+      "[p:Bolehkah] [t:saya] [a:meminjam] [o:buku ini]? — [r:Ya,] [p:silakan.]"
     ],
     [
-      "[l:ここで][a:食べても][p:いいですか]。— すみません、ちょっと……。",
-      "[p:Bolehkah] [t:saya] [a:makan] [l:di sini]? — Maaf, sepertinya tidak bisa."
+      "[l:ここで][a:食べても][p:いいですか]。— [r:すみません、][p:ちょっと……。]",
+      "[p:Bolehkah] [t:saya] [a:makan] [l:di sini]? — [r:Maaf,] [p:sepertinya tidak bisa.]"
     ],
     [
-      "[l:ここで][o:水を][a:飲んでも][p:いいですか]。— はい、[p:いいですよ]。",
-      "[p:Bolehkah] [t:saya] [a:minum] [o:air] [l:di sini]? — Ya, [p:boleh]."
+      "[l:ここで][o:水を][a:飲んでも][p:いいですか]。— [r:はい、][p:いいですよ]。",
+      "[p:Bolehkah] [t:saya] [a:minum] [o:air] [l:di sini]? — [r:Ya,] [p:boleh]."
     ],
     [
-      "[l:ここに][a:座っても][p:いいですか]。— はい、[p:いいですよ]。",
-      "[p:Bolehkah] [t:saya] [a:duduk] [l:di sini]? — Ya, [p:boleh]."
+      "[l:ここに][a:座っても][p:いいですか]。— [r:はい、][p:いいですよ]。",
+      "[p:Bolehkah] [t:saya] [a:duduk] [l:di sini]? — [r:Ya,] [p:boleh]."
     ],
     [
-      "[o:このペンを][a:使っても][p:いいですか]。— ええ、どうぞ。",
-      "[p:Bolehkah] [t:saya] [a:memakai] [o:pena ini]? — Ya, silakan."
+      "[o:このペンを][a:使っても][p:いいですか]。— [r:ええ、][p:どうぞ。]",
+      "[p:Bolehkah] [t:saya] [a:memakai] [o:pena ini]? — [r:Ya,] [p:silakan.]"
     ],
     [
-      "[w:明日]、[a:休んでも][p:いいですか]。— はい、[p:大丈夫です]。",
-      "[p:Bolehkah] [t:saya] [a:libur] [w:besok]? — Ya, [p:tidak apa-apa]."
+      "[w:明日]、[a:休んでも][p:いいですか]。— [r:はい、][p:大丈夫です]。",
+      "[p:Bolehkah] [t:saya] [a:libur] [w:besok]? — [r:Ya,] [p:tidak apa-apa]."
     ],
     [
-      "[l:ここで][a:電話しても][p:いいですか]。— すみません、ちょっと……。",
-      "[p:Bolehkah] [t:saya] [a:menelepon] [l:di sini]? — Maaf, sepertinya tidak bisa."
+      "[l:ここで][a:電話しても][p:いいですか]。— [r:すみません、][p:ちょっと……。]",
+      "[p:Bolehkah] [t:saya] [a:menelepon] [l:di sini]? — [r:Maaf,] [p:sepertinya tidak bisa.]"
     ]
   ],
   "15:1": [
@@ -1445,12 +1445,12 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
   ],
   "15:4": [
     [
-      "[o:山田さんを][a:知っていますか]。— はい、[a:知っています]。",
-      "[a:Apakah kamu mengenal] [o:Yamada]? — Ya, [t:saya] [a:mengenalnya]."
+      "[o:山田さんを][a:知っていますか]。— [r:はい、][a:知っています]。",
+      "[a:Apakah kamu mengenal] [o:Yamada]? — [r:Ya,] [t:saya] [a:mengenalnya]."
     ],
     [
-      "[o:あの店を][a:知っていますか]。— いいえ、[a:知りません]。",
-      "[a:Apakah kamu tahu] [o:toko itu]? — Tidak, [t:saya] [a:tidak tahu]."
+      "[o:あの店を][a:知っていますか]。— [r:いいえ、][a:知りません]。",
+      "[a:Apakah kamu tahu] [o:toko itu]? — [r:Tidak,] [t:saya] [a:tidak tahu]."
     ],
     [
       "[o:田中さんの電話番号を][a:知っています]。",
