@@ -1,5 +1,7 @@
 import type { GrammarColorSegment, GrammarPatternVisual, GrammarRole } from "@/components/GrammarPatternDisplay";
 import minnaExampleSegments from "@/data/minna-example-segments.json";
+import { getMinnaExampleColors } from "@/lib/minna-example-colors";
+import { getFormulaGuide } from "@/lib/formula-guides";
 
 const s = (text: string, role?: GrammarRole): GrammarColorSegment => ({
   text,
@@ -5671,6 +5673,14 @@ function inferMinnaExampleRole(bab: number, pattern: string): GrammarRole {
  * disalin lagi ke file visual.
  */
 export function getMinnaGrammarVisual(
+  ...args: Parameters<typeof buildMinnaGrammarVisual>
+): GrammarPatternVisual | undefined {
+  const visual = buildMinnaGrammarVisual(...args);
+  const formulaGuide = getFormulaGuide(`${args[0]}:${args[1]}`);
+  return formulaGuide ? { ...visual, formulaGuide } : visual;
+}
+
+function buildMinnaGrammarVisual(
   bab: number,
   patternIndex: number,
   examples: MinnaVisualExampleSource[] = [],
@@ -5695,6 +5705,8 @@ export function getMinnaGrammarVisual(
     // Sorot penanda pola pada kalimat Jepang dan padanan maknanya di bahasa Indonesia.
     const japanese = (item.kanji ?? "").trim();
     const translation = (item.id ?? item.translation ?? "").trim();
+    const annotated = getMinnaExampleColors(key, japanese, translation);
+    if (annotated) return annotated;
     // Segmentasi manual (jika ada) diprioritaskan agar kalimat dan terjemahan
     // terpecah per peran seperti di Bab 1–10; selain itu pakai pewarnaan otomatis.
     const manual = MANUAL_EXAMPLE_SEGMENTS[`${key}:${exampleIndex}`];

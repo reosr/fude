@@ -1,0 +1,269 @@
+diff --git a/components/GrammarPatternDisplay.tsx b/components/GrammarPatternDisplay.tsx
+index f84f5e1e0..4aa2338ce 100644
+--- a/components/GrammarPatternDisplay.tsx
++++ b/components/GrammarPatternDisplay.tsx
+@@ -53,6 +53,8 @@ export type GrammarFormulaTable = {
+ };
+ 
+ export type GrammarPatternVisual = {
++  /** Rumus versi pemula: pola Jepang dan artinya, dengan warna yang berpasangan. */
++  formulaGuide?: (GrammarExampleVisual & { label: string })[];
+   formulaSegments?: GrammarColorSegment[];
+   /** Perataan rumus lengkap yang berasal dari materi bab. */
+   formulaAlign?: "start" | "center";
+@@ -226,7 +228,7 @@ function getCompleteVisualExplanations(visual?: GrammarPatternVisual) {
+       });
+     });
+   }
+-  visual.examples?.forEach((example) => {
++  [...(visual.formulaGuide ?? []), ...(visual.examples ?? [])].forEach((example) => {
+     mergeSegments(example.japanese ?? []).forEach((segment) => {
+       if (segment.role) usedRoles.add(segment.role);
+     });
+@@ -1368,11 +1370,14 @@ export default function GrammarPatternDisplay({
+ 
+   const formulaAbbr = useMemo(
+     () => formulaAbbreviations([
+-      ...(visual?.formulaSegments ?? []),
+-      ...(visual?.formulaRows?.flatMap((row) => row.segments) ?? []),
+-      ...(visual?.formulaChoice?.prefix ?? []),
+-      ...(visual?.formulaChoice?.shared ?? []),
+-      ...(visual?.formulaChoice?.alternatives?.flat() ?? []),
++      // Rumus versi pemula tidak memakai singkatan, jadi rumus lama tidak dihitung.
++      ...(visual?.formulaGuide ? [] : [
++        ...(visual?.formulaSegments ?? []),
++        ...(visual?.formulaRows?.flatMap((row) => row.segments) ?? []),
++        ...(visual?.formulaChoice?.prefix ?? []),
++        ...(visual?.formulaChoice?.shared ?? []),
++        ...(visual?.formulaChoice?.alternatives?.flat() ?? []),
++      ]),
+       ...(visual?.formulaTables?.flatMap((table) => table.rows.flat()) ?? []),
+     ]),
+     [visual],
+@@ -1443,7 +1448,23 @@ export default function GrammarPatternDisplay({
+             <div className="space-y-2">
+               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
+               <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
+-                {visual?.formulaChoice ? (
++                {visual?.formulaGuide?.length ? (
++                  <div>
++                    {visual.formulaGuide.map((row, rowIndex) => {
++                      const analysis = analyzeExample(row);
++                      const scope = "formula-guide-" + rowIndex;
++                      return (
++                        <div key={rowIndex} className="space-y-2 border-b border-white/[0.10] py-4 first:pt-0 last:border-b-0 last:pb-0">
++                          {row.label && (
++                            <p className="text-center text-xs font-semibold text-[#B8C0CC]">{row.label}</p>
++                          )}
++                          <ColorSegments segments={row.japanese ?? []} size="formula" numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} />
++                          <ColorSegments segments={row.translation ?? []} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={analysis.id} />
++                        </div>
++                      );
++                    })}
++                  </div>
++                ) : visual?.formulaChoice ? (
+                   <div className="flex items-center justify-center gap-x-4 py-1.5 sm:gap-x-5">
+                     <ColorSegments
+                       segments={[
+diff --git a/lib/formula-guides.ts b/lib/formula-guides.ts
+new file mode 100644
+index 000000000..ff8036b40
+--- /dev/null
++++ b/lib/formula-guides.ts
+@@ -0,0 +1,160 @@
++import type { GrammarColorSegment, GrammarRole } from "@/components/GrammarPatternDisplay";
++
++// Rumus versi pemula per pola: [label, pola Jepang, arti Indonesia]. Format blok: [kode:teks].
++const ROLES: Record<string, GrammarRole> = {
++  t: "topic", s: "subject", o: "object", a: "action", p: "predicate", l: "location",
++  d: "destination", m: "method", w: "time", n: "quantity", r: "relation",
++  q: "question", x: "modifier", y: "reason", e: "polite",
++};
++
++const GUIDES: Record<string, [string, string, string][]> = {
++  "1:0": [
++    [
++      "",
++      "[t:Benda Aは][p:Benda B][e:です]。",
++      "[t:Benda A] adalah [p:Benda B]."
++    ]
++  ],
++  "1:1": [
++    [
++      "Biasa",
++      "[t:Benda Aは][p:Benda Bじゃありません]。",
++      "[t:Benda A] [p:bukan Benda B]."
++    ],
++    [
++      "Lebih formal",
++      "[t:Benda Aは][p:Benda Bではありません]。",
++      "[t:Benda A] [p:bukan Benda B]."
++    ]
++  ],
++  "1:2": [
++    [
++      "Bertanya",
++      "[t:Benda Aは][p:Benda B][q:ですか]。",
++      "[q:Apakah] [t:Benda A] adalah [p:Benda B]?"
++    ]
++  ],
++  "1:3": [
++    [
++      "",
++      "[t:Orangは][r:Lembagaの][p:Jabatan][e:です]。",
++      "[t:Orang itu] adalah [p:jabatan] [r:di lembaga]."
++    ]
++  ],
++  "1:4": [
++    [
++      "Kalimat pertama",
++      "[t:Orang Aは][p:Status][e:です]。",
++      "[t:Orang A] adalah [p:status]."
++    ],
++    [
++      "Orang berikutnya, sama",
++      "[t:Orang Bも][p:Status][e:です]。",
++      "[t:Orang B juga] adalah [p:status]."
++    ]
++  ],
++  "1:5": [
++    [
++      "Menyebut umur",
++      "[t:Orangは][n:Angka歳][e:です]。",
++      "[t:Orang itu] berumur [n:sekian tahun]."
++    ],
++    [
++      "Bertanya umur",
++      "[t:Orangは][q:何歳ですか]。",
++      "[q:Berapa umur] [t:orang itu]?"
++    ]
++  ],
++  "11:0": [
++    [
++      "Benda umum",
++      "[o:Bendaを][n:〜つ][a:ください]。",
++      "[a:Minta] [n:sekian buah] [o:benda]."
++    ],
++    [
++      "Orang",
++      "[s:Orangが][n:〜人][a:います]。",
++      "[a:Ada] [n:sekian orang] [s:orang]."
++    ],
++    [
++      "Benda tipis",
++      "[o:Bendaを][n:〜枚][a:ください]。",
++      "[a:Minta] [n:sekian lembar] [o:benda]."
++    ],
++    [
++      "Mesin atau kendaraan",
++      "[s:Bendaが][n:〜台][a:あります]。",
++      "[a:Ada] [n:sekian unit] [s:benda]."
++    ]
++  ],
++  "11:1": [
++    [
++      "Ada benda atau orang",
++      "[l:Tempatに][s:Bendaが][n:Jumlah][a:あります／います]。",
++      "[a:Ada] [n:sekian] [s:benda] [l:di tempat]."
++    ],
++    [
++      "Melakukan sesuatu",
++      "[o:Bendaを][n:Jumlah][a:Kata kerja]。",
++      "[a:Kata kerja] [n:sekian] [o:benda]."
++    ]
++  ],
++  "11:2": [
++    [
++      "Menyebut frekuensi",
++      "[w:Periodeに][n:Angka回][a:Kata kerja]。",
++      "[a:Melakukan] [n:sekian kali] [w:dalam satu periode]."
++    ],
++    [
++      "Bertanya",
++      "[w:Periodeに][q:何回][a:Kata kerjaか]。",
++      "[q:Berapa kali] [a:melakukan] [w:dalam satu periode]?"
++    ]
++  ],
++  "11:3": [
++    [
++      "",
++      "[w:Lama waktu][a:Kata kerja]。",
++      "[a:Melakukan] [w:selama sekian waktu]."
++    ]
++  ],
++  "11:4": [
++    [
++      "Menyebut lama perjalanan",
++      "[l:Aから][d:Bまで][m:Kendaraanで][w:Lama waktu][a:かかります]。",
++      "[l:Dari A] [d:ke B] [a:makan waktu] [w:sekian lama] [m:naik kendaraan]."
++    ],
++    [
++      "Bertanya",
++      "[l:Aから][d:Bまで][q:どのくらい][a:かかりますか]。",
++      "[q:Berapa lama] [a:waktunya] [l:dari A] [d:ke B]?"
++    ]
++  ],
++  "11:5": [
++    [
++      "",
++      "[n:Angka atau lama waktu][r:ぐらい]",
++      "[r:kira-kira] [n:sekian]"
++    ]
++  ],
++  "11:6": [
++    [
++      "",
++      "[n:Benda atau jumlah][r:だけ]",
++      "[r:hanya] [n:benda atau jumlah itu]"
++    ]
++  ]
++};
++
++const parse = (tagged: string): GrammarColorSegment[] =>
++  Array.from(tagged.matchAll(/\[(\w):([^\]]+)\]|([^\[]+)/g), (m) =>
++    m[1] ? { text: m[2], role: ROLES[m[1]], split: true } : { text: m[3] },
++  );
++
++export function getFormulaGuide(key: string) {
++  return GUIDES[key]?.map(([label, japanese, translation]) => ({
++    label,
++    japanese: parse(japanese),
++    translation: parse(translation),
++  }));
++}
+diff --git a/lib/grammar-visuals.ts b/lib/grammar-visuals.ts
+index 15bd8f4d9..05a540ec6 100644
+--- a/lib/grammar-visuals.ts
++++ b/lib/grammar-visuals.ts
+@@ -1,5 +1,7 @@
+ import type { GrammarColorSegment, GrammarPatternVisual, GrammarRole } from "@/components/GrammarPatternDisplay";
+ import minnaExampleSegments from "@/data/minna-example-segments.json";
++import { getMinnaExampleColors } from "@/lib/minna-example-colors";
++import { getFormulaGuide } from "@/lib/formula-guides";
+ 
+ const s = (text: string, role?: GrammarRole): GrammarColorSegment => ({
+   text,
+@@ -5671,6 +5673,14 @@ function inferMinnaExampleRole(bab: number, pattern: string): GrammarRole {
+  * disalin lagi ke file visual.
+  */
+ export function getMinnaGrammarVisual(
++  ...args: Parameters<typeof buildMinnaGrammarVisual>
++): GrammarPatternVisual | undefined {
++  const visual = buildMinnaGrammarVisual(...args);
++  const formulaGuide = getFormulaGuide(`${args[0]}:${args[1]}`);
++  return formulaGuide ? { ...visual, formulaGuide } : visual;
++}
++
++function buildMinnaGrammarVisual(
+   bab: number,
+   patternIndex: number,
+   examples: MinnaVisualExampleSource[] = [],
+@@ -5695,6 +5705,8 @@ export function getMinnaGrammarVisual(
+     // Sorot penanda pola pada kalimat Jepang dan padanan maknanya di bahasa Indonesia.
+     const japanese = (item.kanji ?? "").trim();
+     const translation = (item.id ?? item.translation ?? "").trim();
++    const annotated = getMinnaExampleColors(key, japanese, translation);
++    if (annotated) return annotated;
+     // Segmentasi manual (jika ada) diprioritaskan agar kalimat dan terjemahan
+     // terpecah per peran seperti di Bab 1–10; selain itu pakai pewarnaan otomatis.
+     const manual = MANUAL_EXAMPLE_SEGMENTS[`${key}:${exampleIndex}`];

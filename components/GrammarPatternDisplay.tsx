@@ -53,6 +53,8 @@ export type GrammarFormulaTable = {
 };
 
 export type GrammarPatternVisual = {
+  /** Rumus versi pemula: pola Jepang dan artinya, dengan warna yang berpasangan. */
+  formulaGuide?: (GrammarExampleVisual & { label: string })[];
   formulaSegments?: GrammarColorSegment[];
   /** Perataan rumus lengkap yang berasal dari materi bab. */
   formulaAlign?: "start" | "center";
@@ -226,7 +228,7 @@ function getCompleteVisualExplanations(visual?: GrammarPatternVisual) {
       });
     });
   }
-  visual.examples?.forEach((example) => {
+  [...(visual.formulaGuide ?? []), ...(visual.examples ?? [])].forEach((example) => {
     mergeSegments(example.japanese ?? []).forEach((segment) => {
       if (segment.role) usedRoles.add(segment.role);
     });
@@ -1368,11 +1370,14 @@ export default function GrammarPatternDisplay({
 
   const formulaAbbr = useMemo(
     () => formulaAbbreviations([
-      ...(visual?.formulaSegments ?? []),
-      ...(visual?.formulaRows?.flatMap((row) => row.segments) ?? []),
-      ...(visual?.formulaChoice?.prefix ?? []),
-      ...(visual?.formulaChoice?.shared ?? []),
-      ...(visual?.formulaChoice?.alternatives?.flat() ?? []),
+      // Rumus versi pemula tidak memakai singkatan, jadi rumus lama tidak dihitung.
+      ...(visual?.formulaGuide ? [] : [
+        ...(visual?.formulaSegments ?? []),
+        ...(visual?.formulaRows?.flatMap((row) => row.segments) ?? []),
+        ...(visual?.formulaChoice?.prefix ?? []),
+        ...(visual?.formulaChoice?.shared ?? []),
+        ...(visual?.formulaChoice?.alternatives?.flat() ?? []),
+      ]),
       ...(visual?.formulaTables?.flatMap((table) => table.rows.flat()) ?? []),
     ]),
     [visual],
@@ -1443,7 +1448,23 @@ export default function GrammarPatternDisplay({
             <div className="space-y-2">
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
               <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
-                {visual?.formulaChoice ? (
+                {visual?.formulaGuide?.length ? (
+                  <div>
+                    {visual.formulaGuide.map((row, rowIndex) => {
+                      const analysis = analyzeExample(row);
+                      const scope = "formula-guide-" + rowIndex;
+                      return (
+                        <div key={rowIndex} className="space-y-2 border-b border-white/[0.10] py-4 first:pt-0 last:border-b-0 last:pb-0">
+                          {row.label && (
+                            <p className="text-center text-xs font-semibold text-[#B8C0CC]">{row.label}</p>
+                          )}
+                          <ColorSegments segments={row.japanese ?? []} size="formula" numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} />
+                          <ColorSegments segments={row.translation ?? []} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={analysis.id} />
+                        </div>
+                      );
+                    })}
+                  </div>
+                ) : visual?.formulaChoice ? (
                   <div className="flex items-center justify-center gap-x-4 py-1.5 sm:gap-x-5">
                     <ColorSegments
                       segments={[
