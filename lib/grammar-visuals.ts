@@ -3708,21 +3708,57 @@ const formulaTable = (
   ...(note ? { note } : {}),
 });
 
-const MINNA_TE_FORM_TABLE = formulaTable(
-  "Tabel perubahan kata kerja bentuk ます menjadi bentuk て",
-  ["Kelompok / bunyi akhir pangkal", "Cara mengubah", "Contoh"],
-  [
-    ["Kelompok I: い・ち・り", "Ganti menjadi って", "買います → 買い → 買って\n待ちます → 待ち → 待って\n帰ります → 帰り → 帰って"],
-    ["Kelompok I: み・び・に", "Ganti menjadi んで", "飲みます → 飲み → 飲んで\n遊びます → 遊び → 遊んで\n死にます → 死に → 死んで"],
-    ["Kelompok I: き", "Ganti menjadi いて", "書きます → 書き → 書いて"],
-    ["Kelompok I: ぎ", "Ganti menjadi いで", "泳ぎます → 泳ぎ → 泳いで"],
-    ["Kelompok I: し", "Ganti menjadi して", "話します → 話し → 話して"],
-    ["Pengecualian: 行きます", "Berubah menjadi 行って, bukan 行いて", "行きます → 行き → 行って"],
-    ["Kelompok II", "Hilangkan ます, lalu tambahkan て", "食べます → 食べ → 食べて\n見ます → 見 → 見て"],
-    ["Kelompok III", "Gunakan bentuk khusus", "します → して\n来ます（きます）→ 来て（きて）"],
-  ],
-  "Mulai dengan mengenali kelompok kata kerja. Untuk Kelompok I, hilangkan ます lalu perhatikan bunyi kana terakhir pada pangkalnya. Kelompok II cukup mengganti ます dengan て; Kelompok III perlu menghafal dua bentuk khusus.",
-);
+const MINNA_TE_FORM_TABLE = {
+  ...formulaTable(
+    "Cara mengubah kata kerja bentuk ます menjadi bentuk て",
+    ["Kelompok", "Aturan perubahan", "Contoh bertahap"],
+    [
+      [
+        "Kelompok I: い・ち・り",
+        "Jika pangkal bentuk ます berakhiran い・ち・り, ubah akhiran tersebut menjadi って.",
+        "買います → 買い → 買って\n待ちます → 待ち → 待って\n帰ります → 帰り → 帰って",
+      ],
+      [
+        "Kelompok I: み・び・に",
+        "Jika pangkal berakhiran み・び・に, ubah akhiran tersebut menjadi んで.",
+        "飲みます → 飲み → 飲んで\n遊びます → 遊び → 遊んで\n死にます → 死に → 死んで",
+      ],
+      [
+        "Kelompok I: き",
+        "Jika pangkal berakhiran き, ubah menjadi いて.",
+        "書きます → 書き → 書いて\n聞きます → 聞き → 聞いて",
+      ],
+      [
+        "Kelompok I: ぎ",
+        "Jika pangkal berakhiran ぎ, ubah menjadi いで.",
+        "泳ぎます → 泳ぎ → 泳いで\n急ぎます → 急ぎ → 急いで",
+      ],
+      [
+        "Kelompok I: し",
+        "Jika pangkal berakhiran し, ubah menjadi して.",
+        "話します → 話し → 話して\n貸します → 貸し → 貸して",
+      ],
+      [
+        "Pengecualian Kelompok I: 行きます",
+        "行きます merupakan pengecualian: き tidak berubah menjadi いて, tetapi menjadi って.",
+        "行きます → 行き → 行って",
+      ],
+      [
+        "Kelompok II: Ichidan",
+        "Hilangkan ます untuk mendapatkan pangkal kata kerja, lalu tambahkan て.",
+        "食べます → 食べ → 食べて\n見ます → 見 → 見て\n起きます → 起き → 起きて",
+      ],
+      [
+        "Kelompok III: tidak beraturan",
+        "Gunakan perubahan khusus untuk します dan 来ます.",
+        "します → し → して\n来ます（きます）→ 来（き）→ 来て（きて）",
+      ],
+    ],
+    "Urutannya selalu: kenali kelompok kata kerja → hilangkan ます untuk mendapatkan pangkal → ubah bagian akhir sesuai aturan kelompoknya. Perhatikan bunyi terakhir pangkal, bukan hanya huruf terakhir bentuk kamus. Kelompok I memiliki lima pola akhiran dan satu pengecualian; Kelompok II cukup menambahkan て pada pangkal; Kelompok III perlu mengingat dua perubahan khusus.",
+  ),
+  description: "Mulai dari bentuk ます, hilangkan ます untuk menemukan pangkal kata kerja, lalu ubah bagian akhir pangkal sesuai kelompoknya. Setiap contoh ditampilkan dalam tiga tahap: bentuk ます → pangkal → bentuk て.",
+  layout: "te-form" as const,
+};
 
 const MINNA_NAI_FORM_TABLE = formulaTable(
   "Tabel perubahan kata kerja menjadi bentuk ない",
@@ -4135,13 +4171,6 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   },
   "14:0": {
     exampleRole: "action",
-    formulaRows: [
-      formulaRow("Kelompok I", [s("い・ち・り → って", "action"), s("／ み・び・に → んで", "action")]),
-      formulaRow("Kelompok I", [s("き → いて", "action"), s("／ ぎ → いで", "action"), s("／ し → して", "action")]),
-      formulaRow("Pengecualian", [s("行きます → 行って", "action")]),
-      formulaRow("Kelompok II", [s("pangkal Vます + て", "action")]),
-      formulaRow("Kelompok III", [s("します → して", "action"), s("／ 来ます → 来て", "action")]),
-    ],
     formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "14:1": {
@@ -4589,7 +4618,6 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Hasil yang tetap terjadi", [s("klausa utama", "predicate")]),
       formulaRow("Bentuk negatif", [s("Vなくても", "relation")]),
     ],
-    formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "25:4": {
     exampleRole: "relation",
@@ -4637,7 +4665,6 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
       formulaRow("Tindakan yang diminta", [s("V bentuk て", "action")]),
       formulaRow("Permintaan sangat sopan", [s("いただけませんか", "polite")]),
     ],
-    formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "26:5": {
     exampleRole: "question",
@@ -4724,7 +4751,6 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
         s("います", "action"),
       ]),
     ],
-    formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "29:1": {
     exampleRole: "action",
@@ -4842,7 +4868,6 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
         s(" + いません", "action"),
       ]),
     ],
-    formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "31:3": {
     exampleRole: "action",
