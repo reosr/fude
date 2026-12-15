@@ -1528,7 +1528,7 @@ export default function GrammarPatternDisplay({
                     })}
                   </div>
                 ) : visual?.formulaChoice ? (
-                  <div className="flex items-center justify-center gap-x-4 py-1.5 sm:gap-x-5">
+                  <div className="flex w-full items-center justify-center gap-x-1.5 py-1.5 sm:gap-x-2">
                     <ColorSegments
                       segments={[
                         ...visual.formulaChoice.prefix,
@@ -1540,7 +1540,7 @@ export default function GrammarPatternDisplay({
                       link={link}
                       api={api}
                     />
-                    <div className="flex w-max shrink-0 flex-col items-center gap-0.5">
+                    <div className="flex w-max shrink-0 flex-col items-center gap-0">
                       <ColorSegments
                         segments={visual.formulaChoice.alternatives[0] ?? []}
                         size="formula"
@@ -1549,7 +1549,7 @@ export default function GrammarPatternDisplay({
                         link={link}
                         api={api}
                       />
-                      <span aria-hidden="true" className="my-1 h-px w-full bg-white/[0.24]" />
+                      <span aria-hidden="true" className="my-0.5 h-px w-4/5 bg-white/[0.32]" />
                       <ColorSegments
                         segments={visual.formulaChoice.alternatives[1] ?? []}
                         size="formula"
@@ -1561,25 +1561,19 @@ export default function GrammarPatternDisplay({
                     </div>
                   </div>
                 ) : visual?.formulaRows?.length ? (
-                  <div className="space-y-0">
+                  <div className="flex w-full flex-col items-center">
                     {visual.formulaRows.map((row, rowIndex) => (
                       <div
                         key={rowIndex}
-                        className={
-                          row.label.trim()
-                            ? "grid min-w-0 grid-cols-1 gap-x-3 gap-y-1.5 border-b border-white/[0.07] py-3 first:pt-0 last:border-b-0 last:pb-0 sm:grid-cols-[minmax(112px,0.27fr)_minmax(0,1fr)] sm:items-start"
-                            : "min-w-0 border-b border-white/[0.07] py-2 last:border-b-0"
-                        }
+                        className="flex w-full min-w-0 flex-col items-center gap-2 border-b border-white/[0.07] py-3 first:pt-0 last:border-b-0 last:pb-0"
                       >
                         {row.label.trim() && (
-                          <div className="min-w-0 sm:pt-1">
-                            <span className="inline-flex max-w-full rounded-md bg-white/[0.045] px-2 py-1 text-[11px] font-semibold leading-5 text-[#B8C0CC] sm:text-xs">
-                              {row.label}
-                            </span>
-                          </div>
+                          <span className="inline-flex max-w-full rounded-md bg-white/[0.045] px-2.5 py-1 text-center text-[11px] font-semibold leading-5 text-[#B8C0CC] sm:text-xs">
+                            {row.label}
+                          </span>
                         )}
-                        <div className="min-w-0">
-                          <ColorSegments segments={row.segments} size="formula" align="start" scope={"formula-" + rowIndex} link={link} api={api} />
+                        <div className="w-full min-w-0">
+                          <ColorSegments segments={row.segments} size="formula" align="center" scope={"formula-" + rowIndex} link={link} api={api} />
                         </div>
                       </div>
                     ))}
