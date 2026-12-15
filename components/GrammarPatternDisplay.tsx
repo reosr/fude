@@ -531,7 +531,7 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
     // Terjemahan "tidak terlalu" harus menyatu dengan predikat sesudahnya.
     // Misalnya: "tidak terlalu" + "luas" → "tidak terlalu luas".
     // Penggabungan berhenti sebelum subjek, objek, atau keterangan kalimat.
-    if (/^tidak\\s+terlalu$/iu.test(plainText(segment.text).trim())) {
+    if (/^tidak\s+terlalu$/iu.test(plainText(segment.text).trim())) {
       let phraseEnd = -1;
       let finalPredicateIndex = -1;
 
