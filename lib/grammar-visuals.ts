@@ -1134,7 +1134,16 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "6:2": {
-    formulaSegments: [s(" KB", "location"), s(" で", "location"), s(" KK", "action")],
+    formulaSegments: [
+      s("KB1 は", "topic"),
+      s(" + "),
+      s("KB2 で", "location"),
+      s(" + "),
+      s("（KB3 を）", "object"),
+      s(" + "),
+      s("KKます。", "action"),
+    ],
+    formulaAlign: "center",
     examples: [
       example([{text:"図書館",role:"location"},{text:"で",role:"location"},{text:"勉強します。",role:"action"}],[{text:"Saya belajar",role:"action"},{text:" di perpustakaan.",role:"location"}]),
       example([{text:"食堂",role:"location"},{text:"で",role:"location"},{text:"昼ごはん",role:"object"},{text:"を",role:"object"},{text:"食べます。",role:"action"}], [{"text":"Saya menyantap ","role":"action"},{"text":"hidangan siang","role":"object"},{"text":" di kantin.","role":"location"}]),
@@ -2020,7 +2029,16 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "7:0": {
-    formulaSegments: [s(" KB", "method"), s(" で", "method"), s(" KK", "action")],
+    formulaSegments: [
+      s("KB1 は", "topic"),
+      s(" + "),
+      s("KB2 で", "method"),
+      s(" + "),
+      s("（KB3 を）", "object"),
+      s(" + "),
+      s("KKます。", "action"),
+    ],
+    formulaAlign: "center",
     examples: [
       example([{text:"はし",role:"method"},{text:"で",role:"method"},{text:"食べます。",role:"action"}],[{text:"Saya makan",role:"action"},{text:" dengan sumpit.",role:"method"}]),
       example([{text:"ナイフ",role:"method"},{text:"で",role:"method"},{text:"肉",role:"object"},{text:"を",role:"object"},{text:"切ります。",role:"action"}], [{"text":"Saya memotong ","role":"action"},{"text":"daging","role":"object"},{"text":" dengan pisau.","role":"method"}]),
@@ -2075,7 +2093,16 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "7:1": {
-    formulaSegments: [s(" KB", "method"), s(" で", "method"), s(" KK", "action")],
+    formulaSegments: [
+      s("KB1 は", "topic"),
+      s(" + "),
+      s("KB2 で", "method"),
+      s(" + "),
+      s("（KB3 を）", "object"),
+      s(" + "),
+      s("KKます。", "action"),
+    ],
+    formulaAlign: "center",
     examples: [
       example([{text:"日本語",role:"method"},{text:"で",role:"method"},{text:"手紙",role:"object"},{text:"を",role:"object"},{text:"書きます。",role:"action"}], [{"text":"Saya menulis ","role":"action"},{"text":"surat","role":"object"},{"text":" dalam bahasa Jepang.","role":"method"}]),
       example([{text:"英語",role:"method"},{text:"で",role:"method"},{text:"話します。",role:"action"}],[{text:"Saya berbicara",role:"action"},{text:" dalam bahasa Inggris.",role:"method"}]),
@@ -4374,32 +4401,91 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "18:0": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Kemampuan berupa kata benda", [s("N + ができます", "action")]),
-      formulaRow("Kemampuan melakukan tindakan", [s("V bentuk kamus + ことができます", "action")]),
+      formulaRow("Kemampuan berupa kata benda", [
+        s("KB1 は", "topic"),
+        s(" + "),
+        s("KB2 が", "object"),
+        s(" + "),
+        s("できます。", "action"),
+      ]),
+      formulaRow("Kemampuan berupa tindakan", [
+        s("KB1 は", "topic"),
+        s(" + "),
+        s("KB2 を", "object"),
+        s(" + "),
+        s("KK bentuk kamus", "action"),
+        s(" + "),
+        s("ことができます。", "action"),
+      ]),
     ],
     formulaTables: [MINNA_DICTIONARY_FORM_TABLE],
   },
   "18:1": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Tempat atau situasi", [s("tempat + で", "location")]),
-      formulaRow("Tindakan yang tersedia/dapat dilakukan", [s("V bentuk kamus + ことができます", "action")]),
-      formulaRow("Bentuk negatif", [s("V bentuk kamus + ことができません", "predicate")]),
+      formulaRow("Pola kalimat positif", [
+        s("KB1 で", "location"),
+        s(" + "),
+        s("（KB2 を）", "object"),
+        s(" + "),
+        s("KK bentuk kamus", "action"),
+        s(" + "),
+        s("ことができます。", "action"),
+      ]),
+      formulaRow("Pola kalimat negatif", [
+        s("KB1 で", "location"),
+        s(" + "),
+        s("（KB2 を）", "object"),
+        s(" + "),
+        s("KK bentuk kamus", "action"),
+        s(" + "),
+        s("ことができません。", "predicate"),
+      ]),
     ],
   },
   "18:2": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Hobi berupa kata benda", [s("趣味は + N + です", "topic")]),
-      formulaRow("Hobi berupa kegiatan", [s("趣味は + V bentuk kamus + ことです", "action")]),
+      formulaRow("Hobi berupa kata benda", [
+        s("（KB1 の）趣味は", "topic"),
+        s(" + "),
+        s("KB2", "object"),
+        s(" + "),
+        s("です。", "polite"),
+      ]),
+      formulaRow("Hobi berupa kegiatan", [
+        s("（KB1 の）趣味は", "topic"),
+        s(" + "),
+        s("（KB2 を）", "object"),
+        s(" + "),
+        s("KK bentuk kamus", "action"),
+        s(" + "),
+        s("ことです。", "polite"),
+      ]),
     ],
   },
   "18:3": {
     exampleRole: "time",
     formulaRows: [
-      formulaRow("Sebelum melakukan tindakan", [s("V bentuk kamus + 前に", "time")]),
-      formulaRow("Sebelum kata benda/peristiwa", [s("N + の + 前に", "time")]),
-      formulaRow("Waktu yang lalu", [s("durasi + 前に", "time")]),
+      formulaRow("Sebelum melakukan tindakan", [
+        s("KK bentuk kamus + 前に、", "time"),
+        s(" + "),
+        s("（KB1 は）", "topic"),
+        s(" + "),
+        s("（KB2 を）", "object"),
+        s(" + "),
+        s("KKます。", "action"),
+      ]),
+      formulaRow("Sebelum kata benda/peristiwa", [
+        s("KB + の + 前に、", "time"),
+        s(" + "),
+        s("tindakan utama。", "action"),
+      ]),
+      formulaRow("Durasi yang lalu", [
+        s("durasi + 前に、", "time"),
+        s(" + "),
+        s("tindakan lampau。", "action"),
+      ]),
     ],
   },
   "19:0": {
