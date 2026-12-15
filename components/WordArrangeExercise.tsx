@@ -1,9 +1,14 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
-import { Check, RotateCcw, Shuffle } from "lucide-react";
+import { ArrowRight, Check, Eye, Flame, RotateCcw, Shuffle, Star, Trophy } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { GRAMMAR_ROLE_COLORS, type GrammarColorSegment, type GrammarRole } from "@/components/GrammarPatternDisplay";
+
+export interface ArrangeSentence {
+  segments: GrammarColorSegment[];
+  translation?: string;
+}
 
 type Tile = {
   id: number;
@@ -50,7 +55,6 @@ function toTiles(segments: GrammarColorSegment[]): Tile[] {
   for (const segment of segments) {
     const text = segment.text.trim();
     if (!text) continue;
-    // Tanda baca yang berdiri sendiri menempel pada kartu sebelumnya.
     if (/^[。、！？!?.,]+$/u.test(text) && tiles.length) {
       tiles[tiles.length - 1] = { ...tiles[tiles.length - 1], text: tiles[tiles.length - 1].text + text };
       continue;
@@ -60,12 +64,18 @@ function toTiles(segments: GrammarColorSegment[]): Tile[] {
   return tiles;
 }
 
-export default function WordArrangeExercise({
+function ArrangeOne({
   segments,
   translation,
+  colorsOn,
+  hideTranslation,
+  onSolved,
 }: {
   segments: GrammarColorSegment[];
   translation?: string;
+  colorsOn: boolean;
+  hideTranslation: boolean;
+  onSolved: (result: { attempts: number; hintUsed: boolean }) => void;
 }) {
   const tiles = useMemo(() => toTiles(segments), [segments]);
   const seedText = useMemo(() => tiles.map((tile) => tile.text).join(""), [tiles]);
@@ -74,7 +84,11 @@ export default function WordArrangeExercise({
   const [answer, setAnswer] = useState<number[]>([]);
   const [status, setStatus] = useState<"idle" | "wrong" | "correct">("idle");
   const [attempts, setAttempts] = useState(0);
+  const [hintUsed, setHintUsed] = useState(!hideTranslation);
+  const [translationVisible, setTranslationVisible] = useState(!hideTranslation);
   const dragRef = useRef<{ from: "tray" | "answer"; id: number } | null>(null);
+  const justDraggedRef = useRef(false);
+  const solvedReportedRef = useRef(false);
   const [dragOverAnswerIndex, setDragOverAnswerIndex] = useState<number | null>(null);
   const [dragOverTray, setDragOverTray] = useState(false);
 
@@ -87,19 +101,21 @@ export default function WordArrangeExercise({
     setResetCount((count) => count + 1);
     setAnswer([]);
     setStatus("idle");
+    setAttempts(0);
   };
 
   const placeFromTray = (id: number) => {
     if (status === "correct") return;
     setTray((current) => current.filter((tileId) => tileId !== id));
-    setAnswer((current) => [...current, id]);
+    // Guard: kartu yang sama tidak boleh masuk dua kali (klik susulan setelah drag).
+    setAnswer((current) => (current.includes(id) ? current : [...current, id]));
     setStatus("idle");
   };
 
   const returnToTray = (id: number) => {
     if (status === "correct") return;
     setAnswer((current) => current.filter((tileId) => tileId !== id));
-    setTray((current) => [...current, id]);
+    setTray((current) => (current.includes(id) ? current : [...current, id]));
     setStatus("idle");
   };
 
@@ -116,6 +132,10 @@ export default function WordArrangeExercise({
     const solved = answer.length === tiles.length && answer.every((id, index) => id === index);
     if (solved) {
       setStatus("correct");
+      if (!solvedReportedRef.current) {
+        solvedReportedRef.current = true;
+        onSolved({ attempts, hintUsed });
+      }
     } else {
       setStatus("wrong");
       setAttempts((count) => count + 1);
@@ -130,6 +150,7 @@ export default function WordArrangeExercise({
     if (drag.from === "tray") {
       setTray((current) => current.filter((tileId) => tileId !== drag.id));
       setAnswer((current) => {
+        if (current.includes(drag.id)) return current;
         const insertAt = targetIndex >= 0 ? targetIndex : current.length;
         return [...current.slice(0, insertAt), drag.id, ...current.slice(insertAt)];
       });
@@ -150,7 +171,7 @@ export default function WordArrangeExercise({
   const renderTile = (id: number, location: "tray" | "answer", answerIndex?: number) => {
     const tile = tileById.get(id);
     if (!tile) return null;
-    const color = tile.role ? GRAMMAR_ROLE_COLORS[tile.role] : "#C8C5BC";
+    const color = colorsOn && tile.role ? GRAMMAR_ROLE_COLORS[tile.role] : "#C8C5BC";
     const isDragOver = location === "answer" && dragOverAnswerIndex === answerIndex;
     return (
       <button
@@ -164,10 +185,19 @@ export default function WordArrangeExercise({
         }}
         onDragEnd={() => {
           dragRef.current = null;
+          justDraggedRef.current = true;
           setDragOverAnswerIndex(null);
           setDragOverTray(false);
         }}
-        onClick={() => (location === "tray" ? placeFromTray(id) : returnToTray(id))}
+        onClick={() => {
+          // Klik yang menyusul setelah drag selesai diabaikan supaya kartu tidak dobel.
+          if (justDraggedRef.current) {
+            justDraggedRef.current = false;
+            return;
+          }
+          if (location === "tray") placeFromTray(id);
+          else returnToTray(id);
+        }}
         onDragOver={(event) => {
           if (location !== "answer") return;
           event.preventDefault();
@@ -205,30 +235,23 @@ export default function WordArrangeExercise({
   };
 
   return (
-    <section
-      aria-label="Latihan menyusun kalimat"
-      className="mt-4 rounded-xl border border-white/[0.10] bg-[#171C22] p-3 md:p-4"
-    >
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h5 className="text-xs font-bold uppercase tracking-[0.14em] text-[#D6AD4F]">
-          Latihan: Susun Kalimat
-        </h5>
-        <button
-          type="button"
-          onClick={reset}
-          className="inline-flex items-center gap-1.5 rounded-md bg-white/[0.06] px-2.5 py-1 text-[11px] font-bold text-[#C7CED8] transition-colors hover:bg-white/[0.12]"
-        >
-          <Shuffle size={13} /> Acak ulang
-        </button>
-      </div>
-
-      <p className="mt-2 text-xs leading-6 text-[#B8C0CC] md:text-sm">
-        Seret atau ketuk kartu kata untuk menyusun kalimat bahasa Jepang yang benar.
-      </p>
-      {translation && (
-        <p className="mt-1 text-xs leading-6 text-[#8D98A7] md:text-sm">
+    <div>
+      {translation && translationVisible && (
+        <p className="mt-2 text-xs leading-6 text-[#8D98A7] md:text-sm">
           Artinya: <span className="font-semibold text-[#C7CED8]">{translation}</span>
         </p>
+      )}
+      {hideTranslation && !translationVisible && translation && (
+        <button
+          type="button"
+          onClick={() => {
+            setTranslationVisible(true);
+            setHintUsed(true);
+          }}
+          className="mt-2 inline-flex items-center gap-1.5 rounded-md bg-white/[0.06] px-2.5 py-1 text-[11px] font-bold text-[#C7CED8] transition-colors hover:bg-white/[0.12]"
+        >
+          <Eye size={13} /> Lihat arti (petunjuk)
+        </button>
       )}
 
       <div
@@ -308,6 +331,153 @@ export default function WordArrangeExercise({
           </p>
         )}
       </div>
+    </div>
+  );
+}
+
+export default function WordArrangeExercise({
+  sentences,
+}: {
+  sentences: ArrangeSentence[];
+}) {
+  const pool = useMemo(() => {
+    const seen = new Set<string>();
+    return sentences.filter((sentence) => {
+      const tiles = toTiles(sentence.segments);
+      const key = tiles.map((tile) => tile.text).join("");
+      if (tiles.length < 3 || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }, [sentences]);
+
+  const [mode, setMode] = useState<"guided" | "challenge">("guided");
+  const [questionIndex, setQuestionIndex] = useState(0);
+  const [solvedKeys, setSolvedKeys] = useState<Set<string>>(new Set());
+  const [score, setScore] = useState(0);
+  const [streak, setStreak] = useState(0);
+  const [cycle, setCycle] = useState(0);
+
+  if (!pool.length) return null;
+
+  const current = pool[questionIndex % pool.length];
+  const currentKey = current.segments.map((s) => s.text).join("");
+  const allSolved = solvedKeys.size >= pool.length;
+
+  const handleSolved = (result: { attempts: number; hintUsed: boolean }) => {
+    if (solvedKeys.has(currentKey)) return;
+    const points = Math.max(20, 100 - result.attempts * 20 - (result.hintUsed ? 30 : 0));
+    setScore((total) => total + points);
+    setStreak((value) => value + 1);
+    setSolvedKeys((previous) => new Set(previous).add(currentKey));
+  };
+
+  const nextQuestion = () => {
+    const unsolvedIndex = pool.findIndex(
+      (sentence, index) =>
+        index !== questionIndex &&
+        !solvedKeys.has(sentence.segments.map((s) => s.text).join("")),
+    );
+    setQuestionIndex(unsolvedIndex >= 0 ? unsolvedIndex : (questionIndex + 1) % pool.length);
+  };
+
+  const restartAll = () => {
+    setSolvedKeys(new Set());
+    setScore(0);
+    setStreak(0);
+    setCycle((value) => value + 1);
+    setQuestionIndex(0);
+  };
+
+  return (
+    <section
+      aria-label="Latihan menyusun kalimat"
+      className="mt-4 rounded-xl border border-white/[0.10] bg-[#171C22] p-3 md:p-4"
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h5 className="text-xs font-bold uppercase tracking-[0.14em] text-[#D6AD4F]">
+          Latihan: Susun Kalimat
+        </h5>
+        <div className="flex items-center gap-2">
+          <span className="inline-flex items-center gap-1 rounded-md bg-[#FACC15]/10 px-2 py-1 text-[11px] font-bold text-[#FACC15]">
+            <Star size={12} /> {score}
+          </span>
+          {streak > 1 && (
+            <span className="inline-flex items-center gap-1 rounded-md bg-[#FF6B35]/10 px-2 py-1 text-[11px] font-bold text-[#FF6B35]">
+              <Flame size={12} /> {streak} beruntun
+            </span>
+          )}
+          <span className="rounded-md bg-white/[0.06] px-2 py-1 text-[11px] font-bold text-[#C7CED8]">
+            Soal {Math.min(questionIndex + 1, pool.length)}/{pool.length} • Selesai {solvedKeys.size}/{pool.length}
+          </span>
+        </div>
+      </div>
+
+      <div className="mt-3 flex flex-wrap items-center gap-2">
+        <div className="inline-flex overflow-hidden rounded-lg border border-white/[0.12]" role="group" aria-label="Mode latihan">
+          <button
+            type="button"
+            onClick={() => setMode("guided")}
+            aria-pressed={mode === "guided"}
+            className={
+              "px-3 py-1.5 text-xs font-bold transition-colors " +
+              (mode === "guided" ? "bg-[#B8860B] text-white" : "bg-white/[0.04] text-[#C7CED8] hover:bg-white/[0.10]")
+            }
+          >
+            Dipandu (warna + arti)
+          </button>
+          <button
+            type="button"
+            onClick={() => setMode("challenge")}
+            aria-pressed={mode === "challenge"}
+            className={
+              "px-3 py-1.5 text-xs font-bold transition-colors " +
+              (mode === "challenge" ? "bg-[#B8860B] text-white" : "bg-white/[0.04] text-[#C7CED8] hover:bg-white/[0.10]")
+            }
+          >
+            Menantang (tanpa warna/arti)
+          </button>
+        </div>
+        <p className="text-xs leading-6 text-[#B8C0CC]">
+          Seret atau ketuk kartu kata untuk menyusun kalimat bahasa Jepang yang benar.
+        </p>
+      </div>
+
+      {allSolved ? (
+        <div className="mt-4 rounded-lg border border-[#4ADE80]/30 bg-[#4ADE80]/[0.06] px-4 py-4 text-center">
+          <Trophy className="mx-auto text-[#FACC15]" size={28} />
+          <p className="mt-2 text-sm font-bold text-[#EAE6DD] md:text-base">
+            Semua soal pola ini selesai! Skor akhir: {score}
+          </p>
+          <button
+            type="button"
+            onClick={restartAll}
+            className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-[#B8860B] px-4 py-2 text-sm font-bold text-white shadow-lg shadow-[#B8860B]/20 transition-all hover:bg-[#9A7009]"
+          >
+            <Shuffle size={15} /> Main lagi
+          </button>
+        </div>
+      ) : (
+        <>
+          <ArrangeOne
+            key={`${questionIndex}-${cycle}-${mode}`}
+            segments={current.segments}
+            translation={current.translation}
+            colorsOn={mode === "guided"}
+            hideTranslation={mode === "challenge"}
+            onSolved={handleSolved}
+          />
+          {solvedKeys.has(currentKey) && (
+            <button
+              type="button"
+              onClick={nextQuestion}
+              className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-[#4ADE80] px-4 py-2 text-sm font-bold text-[#12161B] shadow-lg shadow-[#4ADE80]/20 transition-all hover:brightness-110"
+            >
+              Soal berikutnya <ArrowRight size={16} />
+            </button>
+          )}
+        </>
+      )}
     </section>
   );
 }

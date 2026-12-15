@@ -14,7 +14,7 @@ import KanaStroke from "../../components/KanaStroke";
 import Quiz from "../../components/Quiz";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
-import GrammarPatternDisplay, { GrammarInlineText } from "@/components/GrammarPatternDisplay";
+import GrammarPatternDisplay, { GrammarInlineText, type GrammarColorSegment } from "@/components/GrammarPatternDisplay";
 import { getMinnaGrammarVisual } from "@/lib/grammar-visuals";
 import AudioButton from "@/components/AudioButton";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
@@ -1110,12 +1110,23 @@ const playAudio = () => {
               )}
               {babData.grammar.map((g, i) => {
                 const patternVisual = getMinnaGrammarVisual(babData.bab, i, g.examples, g.pattern, g.formula);
-                const exerciseStep = [...(patternVisual?.sentenceBuild?.steps ?? [])]
-                  .reverse()
-                  .find((step) => step.japanese.length >= 3);
-                const exerciseExample =
-                  exerciseStep ??
-                  patternVisual?.examples?.find((ex) => (ex.japanese?.length ?? 0) >= 3);
+                const exerciseSentences = (() => {
+                  const pool = new Map<string, { segments: GrammarColorSegment[]; translation: string }>();
+                  const add = (japanese: GrammarColorSegment[] | undefined, translation: string) => {
+                    const segments = japanese ?? [];
+                    const key = segments.map((segment) => segment.text).join("");
+                    if (segments.length >= 3 && key && !pool.has(key)) {
+                      pool.set(key, { segments, translation });
+                    }
+                  };
+                  for (const step of patternVisual?.sentenceBuild?.steps ?? []) {
+                    add(step.japanese, step.translation.map((segment) => segment.text).join(""));
+                  }
+                  for (const example of patternVisual?.examples ?? []) {
+                    add(example.japanese, (example.translation ?? []).map((segment) => segment.text).join(""));
+                  }
+                  return [...pool.values()];
+                })();
                 return (
                 <div key={i} className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-xl p-3 shadow-xl -mx-2 sm:mx-0 sm:p-4 md:p-5">
                   {g.n3Focus && (<div className="my-3 rounded-lg border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-3 text-sm leading-relaxed text-[#EAE6DD]"><span className="font-bold text-[#D6AD4F]">Fokus N3: </span><GrammarInlineText value={g.n3Focus} className="inline" /></div>)}
@@ -1158,11 +1169,8 @@ const playAudio = () => {
                       )}
                     </div>
                   )}
-                  {exerciseExample && (
-                    <WordArrangeExercise
-                      segments={exerciseExample.japanese ?? []}
-                      translation={(exerciseExample.translation ?? []).map((segment) => segment.text).join("")}
-                    />
+                  {exerciseSentences.length > 0 && (
+                    <WordArrangeExercise sentences={exerciseSentences} />
                   )}
                   <SentencePractice
                     key={`${babData.level}-${babData.chapterNumber ?? babData.bab}-${i}`}
