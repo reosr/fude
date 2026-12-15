@@ -78,6 +78,51 @@ const formulaGuideSource = readText("lib/formula-guides.ts");
 const colorSource = readText("lib/minna-example-colors.ts");
 const exampleSegments = JSON.parse(readText("data/minna-example-segments.json"));
 
+function parseColorMappings(source) {
+  const marker = "export const MINNA_EXAMPLE_COLORS";
+  const markerIndex = source.indexOf(marker);
+  const start = source.indexOf("{", markerIndex);
+  const end = source.indexOf("\n};", start);
+  if (markerIndex < 0 || start < 0 || end < 0) {
+    throw new Error("Peta warna contoh tidak dapat dibaca.");
+  }
+
+  const literal = source.slice(start, end + 2);
+  let cleaned = "";
+  let inString = false;
+  let escaped = false;
+  for (let index = 0; index < literal.length; index += 1) {
+    const character = literal[index];
+    if (inString) {
+      cleaned += character;
+      if (escaped) escaped = false;
+      else if (character === "\\") escaped = true;
+      else if (character === '"') inString = false;
+      continue;
+    }
+    if (character === '"') {
+      inString = true;
+      cleaned += character;
+      continue;
+    }
+    if (character === ",") {
+      let lookahead = index + 1;
+      while (lookahead < literal.length && /\s/u.test(literal[lookahead])) lookahead += 1;
+      if (literal[lookahead] === "}" || literal[lookahead] === "]") continue;
+    }
+    cleaned += character;
+  }
+  return JSON.parse(cleaned);
+}
+
+function visibleTaggedText(value) {
+  return String(value ?? "")
+    .replace(/\[(\w):([^\]]+)\]|([^\[]+)/gu, (_match, _role, tagged, plain) => tagged ?? plain)
+    .replace(/<[^>]+>/gu, "")
+    .replace(/\s+/gu, "")
+    .normalize("NFC");
+}
+
 const base = extractObjectKeys(visualSource, "export const MINNA_GRAMMAR_VISUALS", "const MINNA_ADDITIONAL_VISUALS");
 const additional = extractObjectKeys(visualSource, "const MINNA_ADDITIONAL_VISUALS", "const MINNA_WORD_LEVEL_VISUALS");
 const wordLevel = extractObjectKeys(visualSource, "const MINNA_WORD_LEVEL_VISUALS", "export function getMinnaGrammarVisual");
@@ -109,6 +154,23 @@ const missingVisuals = sorted([...allPatternKeys].filter((key) => !allVisualKeys
 const staleVisuals = sorted([...allVisualKeys].filter((key) => !allPatternKeys.has(key)));
 const staleGuides = sorted([...formulaGuideKeys].filter((key) => !allPatternKeys.has(key)));
 const staleColorConfigs = sorted([...colorKeys].filter((key) => !allPatternKeys.has(key)));
+const colorMappings = parseColorMappings(colorSource);
+const invalidColorMappings = [];
+let totalColorMapEntries = 0;
+for (const [key, entries] of Object.entries(colorMappings)) {
+  const pattern = patternByKey.get(key);
+  if (!pattern) continue;
+  for (const [entryIndex, pair] of entries.entries()) {
+    totalColorMapEntries += 1;
+    const japaneseTag = pair?.[0] ?? "";
+    const translationTag = pair?.[1] ?? "";
+    const matchesSource = (pattern.examples ?? []).some((item) =>
+      visibleHtml(item.kanji ?? "") === visibleTaggedText(japaneseTag) &&
+      visibleHtml(item.id ?? item.translation ?? "") === visibleTaggedText(translationTag),
+    );
+    if (!matchesSource) invalidColorMappings.push({ key, entryIndex });
+  }
+}
 
 const segmentEntries = Object.entries(exampleSegments);
 const segmentRefs = [];
@@ -167,6 +229,8 @@ const report = {
     staleVisualConfigKeys: staleVisuals.length,
     formulaGuideKeys: formulaGuideKeys.size,
     colorConfigKeys: colorKeys.size,
+    colorMapEntries: totalColorMapEntries,
+    invalidColorMapEntries: invalidColorMappings.length,
     manualExampleSegments: segmentRefs.length,
     explicitPairWordCalls: pairWordCalls,
   },
@@ -175,6 +239,7 @@ const report = {
     staleVisuals,
     staleFormulaGuides: staleGuides,
     staleColorConfigs,
+    invalidColorMapEntries: invalidColorMappings,
     invalidExampleSegmentRefs: badSegmentRefs,
     exampleSegmentTextMismatches: segmentTextMismatches,
   },
@@ -187,7 +252,7 @@ if (asJson) {
   console.log("AUDIT VISUAL GRAMMAR MINNA NO NIHONGO");
   console.log("Bab: " + report.summary.chapters + " | Pola: " + totalPatterns + " | Contoh: " + totalExamples);
   console.log("Konfigurasi visual: " + allVisualKeys.size + " | Tanpa konfigurasi khusus: " + missingVisuals.length + " | Konfigurasi usang: " + staleVisuals.length);
-  console.log("Segmentasi contoh manual: " + segmentRefs.length + " | Panduan rumus: " + formulaGuideKeys.size + " | pairWord eksplisit: " + pairWordCalls);
+  console.log("Peta warna: " + totalColorMapEntries + " entri (" + invalidColorMappings.length + " tidak cocok) | Segmentasi manual: " + segmentRefs.length + " | pairWord eksplisit: " + pairWordCalls);
   console.log("\nBab | Pola | Visual | Fallback | Contoh | Segmentasi manual");
   for (const row of chapterRows) {
     console.log(
@@ -207,7 +272,7 @@ if (asJson) {
   if (segmentTextMismatches.length) console.log("Teks segmentasi tidak cocok: " + segmentTextMismatches.length);
 }
 
-const structuralErrors = base.duplicates.length + additional.duplicates.length + wordLevel.duplicates.length + badSegmentRefs.length;
+const structuralErrors = base.duplicates.length + additional.duplicates.length + wordLevel.duplicates.length + badSegmentRefs.length + invalidColorMappings.length;
 if (checkStructure && structuralErrors > 0) {
   console.error("Audit struktur gagal: " + structuralErrors + " masalah referensi/duplikasi.");
   process.exitCode = 1;
