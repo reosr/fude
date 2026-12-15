@@ -2887,6 +2887,34 @@
     "jp": "modifier:先生みたいに|object:日本語を|action:話したいです。",
     "id": "topic:Saya|action: ingin berbicara|object: bahasa Jepang|method: seperti guru."
   },
+  "45:0:0": {
+    "jp": "object:カードを|action:無くした|relation:場合は、|time:すぐ|destination:会社に|action:連絡してください。",
+    "id": "reason:Jika|subject: kartu|predicate: hilang,|time: segera|action: hubungi|destination: perusahaan."
+  },
+  "45:0:1": {
+    "jp": "topic:地震の場合は、|object:エレベーターを|action:使わないでください。",
+    "id": "reason:Jika terjadi|subject: gempa,|action: jangan gunakan|object: lift."
+  },
+  "45:0:2": {
+    "jp": "subject:熱が|predicate:高い|relation:場合は、|destination:病院へ|action:行ってください。",
+    "id": "reason:Jika|subject: demamnya|predicate: tinggi,|action: pergilah|destination: ke rumah sakit."
+  },
+  "45:0:3": {
+    "jp": "predicate:病気な|relation:場合は、|object:無理を|action:しないでください。",
+    "id": "reason:Jika|predicate: sedang sakit,|action: jangan memaksakan|object: diri."
+  },
+  "45:0:4": {
+    "jp": "topic:雨の場合は、|object:試合を|action:中止します。",
+    "id": "reason:Jika hujan,|object: pertandingan|predicate: akan dibatalkan."
+  },
+  "45:0:5": {
+    "jp": "object:パスポートを|action:持っていない|relation:場合は、|action:入れません。",
+    "id": "reason:Jika|action: tidak membawa|object: paspor,|subject: Anda|action: tidak bisa masuk."
+  },
+  "45:0:6": {
+    "jp": "relation:予約に|action:間に合わなかった|relation:場合は、|destination:受付に|action:連絡してください。",
+    "id": "reason:Jika|action: tidak bisa datang tepat waktu|relation: sesuai reservasi,|action: hubungi|destination: resepsionis."
+  },
   "45:1:0": {
     "jp": "reason:たくさん勉強したのに、|subject:試験に|action:落ちました。",
     "id": "reason:Padahal sudah banyak belajar,|complement: saya|action: gagal ujian."
@@ -2914,6 +2942,62 @@
   "45:1:6": {
     "jp": "time:毎日|reason:練習しているのに、|modifier:なかなか|predicate:上手になりません。",
     "id": "reason:Padahal berlatih setiap hari,|complement: saya|predicate: tidak kunjung menjadi mahir."
+  },
+  "45:2:0": {
+    "jp": "object:パスポートを|action:無くしたんですが、|question:どうしたらいいですか。",
+    "id": "topic:Paspor saya|predicate: hilang.|question: Apa yang sebaiknya saya lakukan?"
+  },
+  "45:2:1": {
+    "jp": "subject:熱が|action:下がらないんですが、|question:どうしたらいいですか。",
+    "id": "topic:Demam saya|predicate: tidak turun.|question: Apa yang sebaiknya saya lakukan?"
+  },
+  "45:2:2": {
+    "jp": "topic:道が|action:分からないんですが、|question:だれに聞いたらいいですか。",
+    "id": "topic:Saya|predicate: tidak tahu jalan.|question: Kepada siapa sebaiknya saya bertanya?"
+  },
+  "45:2:3": {
+    "jp": "subject:パソコンが|action:動かないんですが、|question:どうしたらいいですか。",
+    "id": "topic:Komputer saya|predicate: tidak berfungsi.|question: Apa yang sebaiknya saya lakukan?"
+  },
+  "45:2:4": {
+    "jp": "topic:電車に|action:乗り遅れたんですが、|question:どうしたらいいですか。",
+    "id": "topic:Saya|action: ketinggalan kereta.|question: Apa yang sebaiknya saya lakukan?"
+  },
+  "45:2:5": {
+    "jp": "subject:この言葉の意味が|action:分からないんですが、|question:どうしたらいいですか。",
+    "id": "topic:Saya|predicate: tidak memahami|object: arti kata ini.|question: Apa yang sebaiknya saya lakukan?"
+  },
+  "45:2:6": {
+    "jp": "location:道に|action:迷ったんですが、|question:どうしたらいいですか。",
+    "id": "topic:Saya|predicate: tersesat.|question: Apa yang sebaiknya saya lakukan?"
+  },
+  "45:3:0": {
+    "jp": "object:宿題を|quantity:全部|action:してしまいました。",
+    "id": "topic:Saya|time: sudah|action: menyelesaikan|quantity: seluruh|object: PR."
+  },
+  "45:3:1": {
+    "jp": "modifier:大切な|object:写真を|action:消してしまいました。",
+    "id": "topic:Saya|action: tidak sengaja menghapus|object: foto penting."
+  },
+  "45:3:2": {
+    "jp": "relation:約束の|time:時間に|action:遅れてしまいました。",
+    "id": "topic:Saya|predicate: terlambat|time: dari waktu yang sudah dijanjikan."
+  },
+  "45:3:3": {
+    "jp": "destination:電車に|object:傘を|action:忘れてしまいました。",
+    "id": "topic:Saya|action: tidak sengaja meninggalkan|object: payung|location: di kereta."
+  },
+  "45:3:4": {
+    "jp": "object:財布を|destination:家に|action:忘れてしまいました。",
+    "id": "topic:Saya|action: tidak sengaja meninggalkan|object: dompet|location: di rumah."
+  },
+  "45:3:5": {
+    "jp": "object:電気を消すのを|action:忘れてしまいました。",
+    "id": "topic:Saya|action: lupa|object: mematikan lampu."
+  },
+  "45:3:6": {
+    "jp": "object:約束を|action:忘れてしまって、|complement:すみません。",
+    "id": "complement:Maaf,|topic: saya|reason: sampai|action: lupa janji."
   },
   "46:2:0": {
     "jp": "topic:田中さんは|time:もう|destination:家に|action:帰った|predicate:はずです。",
