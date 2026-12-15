@@ -2162,7 +2162,9 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
   "7:5": {
     formulaRows: [
       formulaRow("Menanyakan apakah sudah", [
-        s("もう + KK-ました + か。", "question"),
+        s("もう", "time"),
+        s(" + KK-ました", "action"),
+        s(" + か。", "question"),
       ]),
       formulaRow("Menjawab belum", [
         s("まだです。", "question"),
