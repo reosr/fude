@@ -412,7 +412,25 @@ const FINAL_KA = /^(.*(?:です|でした|ます|ました|ません|ません�
  * Jadikan penanda tanya blok sendiri berperan "qmark": "?" di ujung terjemahan dan か di ujung kalimat
  * Jepang. Dengan begitu keduanya satu warna dan saling dipasangkan.
  */
+function splitEveryQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] | null {
+  if (!/[?？]/u.test(segment.text)) return null;
+
+  const parts = segment.text.split(/([?？]+)/u).filter((part) => part.length > 0);
+  return parts.map((part) =>
+    /^[?？]+$/u.test(part)
+      ? { text: part, role: "qmark", split: true }
+      : { ...segment, text: part },
+  );
+}
+
 function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] {
+  const marked = splitEveryQuestionMark(segment);
+  if (marked) {
+    return marked.flatMap((part) =>
+      part.role === "qmark" ? [part] : splitQuestionMark(part),
+    );
+  }
+
   const text = segment.text;
   const trimmed = text.trim();
   if (isQuestionMark(trimmed)) return [{ ...segment, role: "qmark" }];
@@ -425,7 +443,7 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
   // Tanda tanya dipisah dari kata sebelumnya. Kata bantu tanya yang ikut
   // memakai role qmark akan dinormalisasi menjadi Pelengkap pada rekursi ini.
   const mark = text.match(/^(.*\S)\s*([?？])\s*$/u);
-  if (mark && !/[぀-ヿ㐀-鿿]/u.test(text)) {
+  if (mark) {
     return [...splitQuestionMark({ ...segment, text: mark[1] }), { text: mark[2], role: "qmark" as const }];
   }
 
@@ -1327,7 +1345,7 @@ function ColorSegments({
     const nodes = render(true).map((node: ReactNode, i: number) => (turnIdx[i] === onlyTurn ? node : null));
     return (
       <span ref={wrapRef} className={`relative flex w-full justify-center text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}>
-        <span className="flex max-w-full flex-wrap items-start justify-center gap-x-1 gap-y-1">{nodes}</span>
+        <span className="flex max-w-full flex-wrap items-end justify-center gap-x-1 gap-y-1">{nodes}</span>
       </span>
     );
   }
@@ -1342,7 +1360,7 @@ function ColorSegments({
     return (
       <span ref={wrapRef} className={`relative flex w-full flex-col gap-2 text-center leading-[2.1] tracking-wide ${fontClass} ${sizeClass}`}>
         {rows.map((row, r) => (
-          <span key={r} className="flex max-w-full items-start justify-center gap-x-1 gap-y-1 flex-wrap">
+          <span key={r} className="flex max-w-full items-end justify-center gap-x-1 gap-y-1 flex-wrap">
             {row.label && (
               <span aria-hidden="true" className="w-7 shrink-0 pt-0.5 text-right font-sans text-[0.8em] font-black text-[#B3BAC6]">
                 {row.label}:
@@ -1364,13 +1382,13 @@ function ColorSegments({
         <span
           ref={measureRef}
           aria-hidden="true"
-          className="pointer-events-none invisible absolute left-0 top-0 flex flex-nowrap items-start gap-x-1 whitespace-nowrap"
+          className="pointer-events-none invisible absolute left-0 top-0 flex flex-nowrap items-end gap-x-1 whitespace-nowrap"
         >
           {render(false, true)}
         </span>
       )}
       <span
-        className={`flex max-w-full items-start ${align === "start" ? "justify-start gap-x-0" : "justify-center gap-x-1"} gap-y-1 ${nowrap ? "flex-nowrap" : "flex-wrap"}`}
+        className={`flex max-w-full items-end ${align === "start" ? "justify-start gap-x-0" : "justify-center gap-x-1"} gap-y-1 ${nowrap ? "flex-nowrap" : "flex-wrap"}`}
         style={fit ? { fontSize: fitScale + "em" } : undefined}
       >
         {render(true)}
