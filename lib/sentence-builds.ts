@@ -4997,6 +4997,741 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
       },
     ],
   },
+
+  // ===== Bab 31–40 =====
+
+  // Bab 31 — V意向形
+  "31:0": {
+    intro: "Bentuk volisional dipakai untuk mengajak atau mengambil keputusan spontan.",
+    steps: [
+      {
+        label: "Langkah 1 · Ajak makan siang",
+        reuse: ["Bab 6", "Bab 4"],
+        japanese: [j("いっしょに", "relation"), j(" 昼ご飯を", "object"), j(" 食べよう。", "action")],
+        translation: [j("Ayo", "relation"), j(" kita", "complement"), j(" makan siang", "action"), j(" bersama.", "relation")],
+      },
+      {
+        label: "Langkah 2 · Ajak istirahat",
+        japanese: [j("少し", "quantity"), j(" 休もう。", "action")],
+        translation: [j("Ayo", "relation"), j(" kita", "complement"), j(" istirahat", "action"), j(" sebentar.", "quantity")],
+      },
+      {
+        label: "Langkah 3 · Ajak berjalan ke stasiun",
+        reuse: ["Bab 5"],
+        japanese: [j("駅まで", "destination"), j(" 歩こう。", "action")],
+        translation: [j("Ayo", "relation"), j(" kita", "complement"), j(" berjalan", "action"), j(" sampai stasiun.", "destination")],
+      },
+      {
+        label: "Langkah 4 · Keputusan spontan",
+        japanese: [j("今日は", "time"), j(" わたしが", "subject"), j(" 料理しよう。", "action")],
+        translation: [j("Hari ini", "time"), j(" biar", "relation"), j(" saya", "subject"), j(" yang memasak.", "action")],
+      },
+    ],
+  },
+
+  // Bab 31 — V意向形 + と 思っています
+  "31:1": {
+    intro: "Bentuk volisional + と思っています menyatakan rencana/niat yang sudah dipikirkan.",
+    steps: [
+      {
+        label: "Langkah 1 · Rencana belajar di Jepang",
+        reuse: ["Bab 21"],
+        japanese: [j("来年、", "time"), j("日本へ", "destination"), j(" 留学しようと", "action"), j(" 思っています。", "predicate")],
+        translation: [j("Tahun depan,", "time"), j(" saya", "complement"), j(" sedang berencana", "predicate"), j(" belajar", "action"), j(" di Jepang.", "destination")],
+      },
+      {
+        label: "Langkah 2 · Rencana mendirikan perusahaan",
+        japanese: [j("将来、", "time"), j(" 自分の", "modifier"), j(" 会社を", "object"), j(" 作ろうと", "action"), j(" 思っています。", "predicate")],
+        translation: [j("Pada masa depan,", "time"), j(" saya", "complement"), j(" berniat", "predicate"), j(" mendirikan", "action"), j(" perusahaan", "object"), j(" sendiri.", "modifier")],
+      },
+      {
+        label: "Langkah 3 · Rencana belajar lebih giat",
+        reuse: ["Bab 11"],
+        japanese: [j("日本語を", "object"), j(" もっと", "quantity"), j(" 勉強しようと", "action"), j(" 思っています。", "predicate")],
+        translation: [j("Saya", "complement"), j(" sedang berencana", "predicate"), j(" belajar", "action"), j(" bahasa Jepang", "object"), j(" lebih giat.", "quantity")],
+      },
+      {
+        label: "Langkah 4 · Rencana lari setiap pagi",
+        japanese: [j("来月から", "time"), j(" 毎朝", "time"), j(" 走ろうと", "action"), j(" 思っています。", "predicate")],
+        translation: [j("Mulai bulan depan,", "time"), j(" saya", "complement"), j(" berniat", "predicate"), j(" berlari", "action"), j(" setiap pagi.", "time")],
+      },
+    ],
+  },
+
+  // Bab 31 — まだ Vていません
+  "31:2": {
+    intro: "まだ + Vて + いません menyatakan belum melakukan sesuatu.",
+    steps: [
+      {
+        label: "Langkah 1 · Sudah menyerahkan laporan?",
+        reuse: ["Bab 30", "Bab 15"],
+        japanese: [j("レポートは", "topic"), j(" もう", "time"), j(" 出しましたか。", "qmark")],
+        translation: [j("Apakah", "qmark"), j(" laporannya", "topic"), j(" sudah", "time"), j(" diserahkan?", "action")],
+      },
+      {
+        label: "Langkah 2 · Jawaban belum",
+        japanese: [j("いいえ、", "relation"), j("まだ", "relation"), j(" 出していません。", "action")],
+        translation: [j("Belum,", "relation"), j(" saya", "complement"), j(" belum", "relation"), j(" menyerahkannya.", "action")],
+      },
+      {
+        label: "Langkah 3 · Belum makan siang",
+        japanese: [j("昼ご飯を", "object"), j(" まだ", "relation"), j(" 食べていません。", "action")],
+        translation: [j("Saya", "complement"), j(" belum", "relation"), j(" makan", "action"), j(" siang.", "object")],
+      },
+      {
+        label: "Langkah 4 · PR belum selesai",
+        japanese: [j("宿題は", "topic"), j(" まだ", "relation"), j(" 終わっていません。", "action")],
+        translation: [j("PR-nya", "topic"), j(" belum", "relation"), j(" selesai.", "action")],
+      },
+    ],
+  },
+
+  // Bab 31 — V辞書形／Vない + つもりです
+  "31:3": {
+    intro: "つもりです menyatakan niat pribadi, dengan bentuk kamus atau bentuk negatif.",
+    steps: [
+      {
+        label: "Langkah 1 · Niat masuk universitas",
+        reuse: ["Bab 20"],
+        japanese: [j("来年、", "time"), j("大学に", "destination"), j(" 入る", "modifier"), j(" つもりです。", "predicate")],
+        translation: [j("Tahun depan,", "time"), j(" saya", "complement"), j(" berniat", "predicate"), j(" masuk", "action"), j(" universitas.", "destination")],
+      },
+      {
+        label: "Langkah 2 · Niat tidak membeli mobil",
+        reuse: ["Bab 4"],
+        japanese: [j("今年は", "time"), j(" 車を", "object"), j(" 買わない", "modifier"), j(" つもりです。", "predicate")],
+        translation: [j("Tahun ini", "time"), j(" saya", "complement"), j(" berniat", "predicate"), j(" tidak membeli", "action"), j(" mobil.", "object")],
+      },
+      {
+        label: "Langkah 3 · Niat istirahat di rumah",
+        japanese: [j("週末は", "time"), j(" 家で", "location"), j(" ゆっくり", "method"), j(" 休む", "modifier"), j(" つもりです。", "predicate")],
+        translation: [j("Akhir pekan ini", "time"), j(" saya", "complement"), j(" berniat", "predicate"), j(" beristirahat", "action"), j(" santai", "method"), j(" di rumah.", "location")],
+      },
+      {
+        label: "Langkah 4 · Niat berhenti minum alkohol",
+        japanese: [j("もう", "time"), j(" お酒は", "object"), j(" 飲まない", "modifier"), j(" つもりです。", "predicate")],
+        translation: [j("Saya", "complement"), j(" berniat", "predicate"), j(" tidak minum", "action"), j(" alkohol", "object"), j(" lagi.", "time")],
+      },
+    ],
+  },
+
+  // Bab 31 — V辞書形／Nの + 予定です
+  "31:4": {
+    intro: "予定です menyatakan jadwal atau rencana yang sudah ditetapkan.",
+    steps: [
+      {
+        label: "Langkah 1 · Dinas ke Osaka",
+        reuse: ["Bab 5"],
+        japanese: [j("来月、", "time"), j("大阪へ", "destination"), j(" 出張する", "modifier"), j(" 予定です。", "predicate")],
+        translation: [j("Bulan depan,", "time"), j(" saya", "complement"), j(" dijadwalkan", "predicate"), j(" melakukan perjalanan dinas", "action"), j(" ke Osaka.", "destination")],
+      },
+      {
+        label: "Langkah 2 · Rapat pukul tiga",
+        japanese: [j("会議は", "topic"), j(" 三時の", "time"), j(" 予定です。", "predicate")],
+        translation: [j("Rapat", "topic"), j(" dijadwalkan", "predicate"), j(" pukul tiga.", "time")],
+      },
+      {
+        label: "Langkah 3 · Pesawat tiba",
+        reuse: ["Bab 5"],
+        japanese: [j("飛行機は", "topic"), j(" 午後六時に", "time"), j(" 到着する", "modifier"), j(" 予定です。", "predicate")],
+        translation: [j("Pesawat", "topic"), j(" dijadwalkan", "predicate"), j(" tiba", "action"), j(" pukul enam sore.", "time")],
+      },
+      {
+        label: "Langkah 4 · Pemeriksaan kesehatan",
+        japanese: [j("来週は", "time"), j(" 健康診断の", "subject"), j(" 予定です。", "predicate")],
+        translation: [j("Minggu depan", "time"), j(" dijadwalkan", "predicate"), j(" ada", "action"), j(" pemeriksaan kesehatan.", "subject")],
+      },
+    ],
+  },
+
+  // Bab 31 — V意向形 + か
+  "31:5": {
+    intro: "Bentuk volisional + か dipakai untuk mengusulkan atau bertanya dengan halus.",
+    steps: [
+      {
+        label: "Langkah 1 · Usul pulang",
+        reuse: ["Bab 31"],
+        japanese: [j("そろそろ", "time"), j(" 帰ろうか。", "qmark")],
+        translation: [j("Bagaimana kalau", "question"), j(" kita", "complement"), j(" pulang", "action"), j(" sebentar lagi?", "time")],
+      },
+      {
+        label: "Langkah 2 · Usul istirahat",
+        japanese: [j("少し", "quantity"), j(" 休もうか。", "qmark")],
+        translation: [j("Bagaimana kalau", "question"), j(" kita", "complement"), j(" istirahat", "action"), j(" sebentar?", "quantity")],
+      },
+      {
+        label: "Langkah 3 · Menawarkan bantuan",
+        reuse: ["Bab 14"],
+        japanese: [j("荷物を", "object"), j(" 持とうか。", "qmark")],
+        translation: [j("Perlukah", "question"), j(" saya", "complement"), j(" bawakan", "action"), j(" barangnya?", "object")],
+      },
+      {
+        label: "Langkah 4 · Usul membuka jendela",
+        japanese: [j("窓を", "object"), j(" 開けようか。", "qmark")],
+        translation: [j("Bagaimana kalau", "question"), j(" saya", "complement"), j(" buka", "action"), j(" jendelanya?", "object")],
+      },
+    ],
+  },
+
+  // Bab 32 — Vた／Vない + ほうがいいです
+  "32:0": {
+    intro: "ほうがいいです dipakai untuk memberi saran; bentuk た untuk saran positif, bentuk ない untuk saran negatif.",
+    steps: [
+      {
+        label: "Langkah 1 · Karena demam",
+        reuse: ["Bab 16", "Bab 14"],
+        japanese: [j("熱が", "subject"), j(" ありますから、", "reason"), j("病院へ", "destination"), j(" 行ったほうがいいです。", "action")],
+        translation: [j("Karena", "reason"), j(" demam,", "subject"), j(" sebaiknya", "relation"), j(" pergi", "action"), j(" ke rumah sakit.", "destination")],
+      },
+      {
+        label: "Langkah 2 · Karena lelah",
+        japanese: [j("疲れているなら、", "reason"), j("早く", "time"), j(" 寝たほうがいいです。", "action")],
+        translation: [j("Karena", "reason"), j(" sedang lelah,", "predicate"), j(" sebaiknya", "relation"), j(" tidur", "action"), j(" lebih awal.", "time")],
+      },
+      {
+        label: "Langkah 3 · Saran negatif",
+        reuse: ["Bab 17"],
+        japanese: [j("体に", "relation"), j(" 悪いですから、", "reason"), j("たばこを", "object"), j(" 吸わないほうがいいです。", "action")],
+        translation: [j("Karena", "reason"), j(" buruk", "predicate"), j(" bagi tubuh,", "relation"), j(" sebaiknya", "relation"), j(" jangan", "qmark"), j(" merokok.", "action")],
+      },
+      {
+        label: "Langkah 4 · Gabung dengan dugaan",
+        reuse: ["Bab 32"],
+        japanese: [j("雨が", "subject"), j(" 降るかもしれませんから、", "reason"), j("出かけないほうがいいですよ。", "action")],
+        translation: [j("Mungkin", "relation"), j(" akan hujan,", "subject"), j(" jadi", "reason"), j(" sebaiknya", "relation"), j(" jangan", "qmark"), j(" pergi keluar.", "action")],
+      },
+    ],
+  },
+
+  // Bab 32 — 普通形 + でしょう
+  "32:1": {
+    intro: "Bentuk biasa + でしょう menyatakan perkiraan yang cukup yakin.",
+    steps: [
+      {
+        label: "Langkah 1 · Perkiraan salju",
+        reuse: ["Bab 20"],
+        japanese: [j("明日は", "time"), j(" 雪が", "subject"), j(" 降るでしょう。", "predicate")],
+        translation: [j("Besok", "time"), j(" sepertinya", "relation"), j(" akan turun", "action"), j(" salju.", "subject")],
+      },
+      {
+        label: "Langkah 2 · Perkiraan tidak datang",
+        japanese: [j("田中さんは", "topic"), j(" 今日", "time"), j(" 来ないでしょう。", "predicate")],
+        translation: [j("Tanaka", "topic"), j(" sepertinya", "relation"), j(" tidak akan datang", "action"), j(" hari ini.", "time")],
+      },
+      {
+        label: "Langkah 3 · Perkiraan soal sulit",
+        reuse: ["Bab 8"],
+        japanese: [j("この", "modifier"), j(" 問題は", "topic"), j(" 難しいでしょう。", "predicate")],
+        translation: [j("Soal", "topic"), j(" ini", "modifier"), j(" sepertinya", "relation"), j(" sulit.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Perkiraan tidak panas",
+        japanese: [j("明日は", "time"), j(" 暑くないでしょう。", "predicate")],
+        translation: [j("Besok", "time"), j(" sepertinya", "relation"), j(" tidak panas.", "predicate")],
+      },
+    ],
+  },
+
+  // Bab 32 — 普通形 + かもしれません
+  "32:2": {
+    intro: "かもしれません menyatakan kemungkinan yang lebih tidak pasti daripada でしょう.",
+    steps: [
+      {
+        label: "Langkah 1 · Mungkin hujan sore",
+        japanese: [j("午後から", "time"), j(" 雨が", "subject"), j(" 降るかもしれません。", "predicate")],
+        translation: [j("Mungkin", "relation"), j(" hujan", "subject"), j(" akan turun", "action"), j(" mulai sore.", "time")],
+      },
+      {
+        label: "Langkah 2 · Mungkin sudah pulang",
+        reuse: ["Bab 19"],
+        japanese: [j("田中さんは", "topic"), j(" もう", "time"), j(" 帰ったかもしれません。", "predicate")],
+        translation: [j("Tanaka", "topic"), j(" mungkin", "relation"), j(" sudah", "time"), j(" pulang.", "action")],
+      },
+      {
+        label: "Langkah 3 · Mungkin mahal",
+        reuse: ["Bab 8"],
+        japanese: [j("この", "modifier"), j(" 薬は", "topic"), j(" 高いかもしれません。", "predicate")],
+        translation: [j("Obat", "topic"), j(" ini", "modifier"), j(" mungkin", "relation"), j(" mahal.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Mungkin tidak terlalu dingin",
+        japanese: [j("明日は", "time"), j(" あまり", "quantity"), j(" 寒くないかもしれません。", "predicate")],
+        translation: [j("Besok", "time"), j(" mungkin", "relation"), j(" tidak terlalu", "quantity"), j(" dingin.", "predicate")],
+      },
+    ],
+  },
+
+  // Bab 32 — 数量／期間 + で
+  "32:3": {
+    intro: "Partikel で setelah jumlah/waktu menyatakan total, batas waktu, atau jumlah pelaku.",
+    steps: [
+      {
+        label: "Langkah 1 · Selesai dalam tiga jam",
+        reuse: ["Bab 11"],
+        japanese: [j("この", "modifier"), j(" 仕事は", "topic"), j(" 三時間で", "time"), j(" 終わります。", "action")],
+        translation: [j("Pekerjaan", "topic"), j(" ini", "modifier"), j(" selesai", "action"), j(" dalam waktu tiga jam.", "time")],
+      },
+      {
+        label: "Langkah 2 · Total anggota keluarga",
+        japanese: [j("家族は", "topic"), j(" 全員で", "quantity"), j(" 五人です。", "predicate")],
+        translation: [j("Jumlah anggota keluarga", "topic"), j(" kami", "complement"), j(" semuanya", "quantity"), j(" lima orang.", "predicate")],
+      },
+      {
+        label: "Langkah 3 · Harga sepeda",
+        reuse: ["Bab 4"],
+        japanese: [j("この", "modifier"), j(" 自転車を", "object"), j(" 一万円で", "quantity"), j(" 買いました。", "action")],
+        translation: [j("Saya", "complement"), j(" membeli", "action"), j(" sepeda", "object"), j(" ini", "modifier"), j(" seharga 10.000 yen.", "quantity")],
+      },
+      {
+        label: "Langkah 4 · Bertiga berwisata",
+        reuse: ["Bab 13"],
+        japanese: [j("三人で", "quantity"), j(" 旅行に", "relation"), j(" 行きます。", "action")],
+        translation: [j("Kami", "complement"), j(" bertiga", "quantity"), j(" pergi", "action"), j(" berwisata.", "relation")],
+      },
+    ],
+  },
+
+  // Bab 33 — V命令形
+  "33:0": {
+    intro: "Bentuk perintah dipakai untuk perintah tegas, misalnya dalam keadaan darurat.",
+    steps: [
+      {
+        label: "Langkah 1 · Peringatan bahaya",
+        japanese: [j("危ない！", "predicate"), j("逃げろ！", "action")],
+        translation: [j("Bahaya!", "predicate"), j(" Lari!", "action")],
+      },
+      {
+        label: "Langkah 2 · Perintah berlari",
+        reuse: ["Bab 14"],
+        japanese: [j("早く", "quantity"), j(" 走れ！", "action")],
+        translation: [j("Cepat", "quantity"), j(" lari!", "action")],
+      },
+      {
+        label: "Langkah 3 · Lihat ke depan",
+        japanese: [j("前を", "object"), j(" 見ろ！", "action")],
+        translation: [j("Lihat", "action"), j(" ke depan!", "object")],
+      },
+      {
+        label: "Langkah 4 · Bicara keras",
+        reuse: ["Bab 8"],
+        japanese: [j("大きな", "modifier"), j(" 声で", "method"), j(" 話せ！", "action")],
+        translation: [j("Bicaralah", "action"), j(" dengan suara", "method"), j(" keras!", "modifier")],
+      },
+    ],
+    note: "Kelompok I: ubah bunyi terakhir ke baris え (走る→走れ). Kelompok II: tambah ろ (見る→見ろ). Kelompok III: する→しろ, 来る→来い.",
+  },
+
+  // Bab 33 — V辞書形 + な
+  "33:1": {
+    intro: "Bentuk kamus + な adalah larangan tegas.",
+    steps: [
+      {
+        label: "Langkah 1 · Jangan masuk",
+        reuse: ["Bab 33"],
+        japanese: [j("ここに", "destination"), j(" 入るな。", "action")],
+        translation: [j("Jangan", "qmark"), j(" masuk", "action"), j(" ke sini.", "destination")],
+      },
+      {
+        label: "Langkah 2 · Karena berbahaya",
+        reuse: ["Bab 16"],
+        japanese: [j("危険ですから、", "reason"), j("触るな。", "action")],
+        translation: [j("Berbahaya,", "reason"), j(" jadi", "relation"), j(" jangan", "qmark"), j(" sentuh.", "action")],
+      },
+      {
+        label: "Langkah 3 · Jangan memfoto",
+        reuse: ["Bab 4"],
+        japanese: [j("写真を", "object"), j(" 撮るな。", "action")],
+        translation: [j("Jangan", "qmark"), j(" mengambil foto.", "action")],
+      },
+      {
+        label: "Langkah 4 · Jangan berenang",
+        reuse: ["Bab 5"],
+        japanese: [j("ここで", "location"), j(" 泳ぐな。", "action")],
+        translation: [j("Jangan", "qmark"), j(" berenang", "action"), j(" di sini.", "location")],
+      },
+    ],
+  },
+
+  // Bab 33 — 「～」と 書いてあります
+  "33:2": {
+    intro: "Pola と書いてあります menyatakan tulisan yang terpasang; 何と読みますか menanyakan cara baca.",
+    steps: [
+      {
+        label: "Langkah 1 · Tulisan larangan merokok",
+        reuse: ["Bab 30"],
+        japanese: [j("ここに", "location"), j("「禁煙」", "relation"), j("と", "relation"), j(" 書いてあります。", "action")],
+        translation: [j("Di sini", "location"), j(" tertulis", "action"), j(" “dilarang merokok”.", "relation")],
+      },
+      {
+        label: "Langkah 2 · Tanya cara baca kanji",
+        reuse: ["Bab 3"],
+        japanese: [j("この", "modifier"), j(" 漢字は", "topic"), j(" 何と", "question"), j(" 読みますか。", "qmark")],
+        translation: [j("Kanji", "topic"), j(" ini", "modifier"), j(" dibaca", "action"), j(" apa?", "question")],
+      },
+      {
+        label: "Langkah 3 · Jawab cara baca",
+        japanese: [j("「入口」", "relation"), j("と", "relation"), j(" 読みます。", "action")],
+        translation: [j("Dibaca", "action"), j(" “iriguchi”", "relation"), j(" (pintu masuk).", "complement")],
+      },
+      {
+        label: "Langkah 4 · Tulisan di pintu",
+        japanese: [j("ドアに", "location"), j("「押す」", "relation"), j("と", "relation"), j(" 書いてあります。", "action")],
+        translation: [j("Di pintu", "location"), j(" tertulis", "action"), j(" “dorong”.", "relation")],
+      },
+    ],
+  },
+
+  // Bab 33 — ～という意味です
+  "33:3": {
+    intro: "という意味です dipakai untuk menjelaskan arti kata, tanda, atau kalimat.",
+    steps: [
+      {
+        label: "Langkah 1 · Arti rambu",
+        japanese: [j("この", "modifier"), j(" 標識は", "topic"), j("「駐車禁止」", "relation"), j("という 意味です。", "predicate")],
+        translation: [j("Rambu", "topic"), j(" ini", "modifier"), j(" berarti", "predicate"), j(" “dilarang parkir”.", "relation")],
+      },
+      {
+        label: "Langkah 2 · Arti larangan masuk",
+        japanese: [j("「立入禁止」は", "topic"), j("「入るな」", "relation"), j("という 意味です。", "predicate")],
+        translation: [j("“Tachiiri kinshi”", "topic"), j(" berarti", "predicate"), j(" “jangan masuk”.", "relation")],
+      },
+      {
+        label: "Langkah 3 · Tanya arti kata",
+        reuse: ["Bab 3"],
+        japanese: [j("この", "modifier"), j(" 言葉は", "topic"), j(" どういう", "question"), j(" 意味ですか。", "qmark")],
+        translation: [j("Apa", "question"), j(" arti", "predicate"), j(" kata", "topic"), j(" ini?", "modifier")],
+      },
+      {
+        label: "Langkah 4 · Arti larangan merokok",
+        reuse: ["Bab 15"],
+        japanese: [j("「禁煙」は", "topic"), j("たばこを 吸ってはいけない", "relation"), j("という 意味です。", "predicate")],
+        translation: [j("“Kin'en”", "topic"), j(" berarti", "predicate"), j(" tidak boleh merokok.", "relation")],
+      },
+    ],
+  },
+
+  // Bab 33 — 普通形 + と言っていました
+  "33:4": {
+    intro: "と言っていました menyampaikan kembali ucapan orang lain.",
+    steps: [
+      {
+        label: "Langkah 1 · Tanaka bilang libur",
+        reuse: ["Bab 21"],
+        japanese: [j("田中さんは", "topic"), j(" 明日", "time"), j(" 休むと", "action"), j(" 言っていました。", "action")],
+        translation: [j("Tanaka", "topic"), j(" mengatakan", "action"), j(" bahwa", "relation"), j(" besok", "time"), j(" dia", "complement"), j(" libur.", "action")],
+      },
+      {
+        label: "Langkah 2 · Yamada bilang dinas",
+        reuse: ["Bab 5"],
+        japanese: [j("山田さんは", "topic"), j(" 来週", "time"), j(" 大阪へ", "destination"), j(" 出張すると", "action"), j(" 言っていました。", "action")],
+        translation: [j("Yamada", "topic"), j(" mengatakan", "action"), j(" bahwa", "relation"), j(" minggu depan", "time"), j(" dia", "complement"), j(" akan dinas", "action"), j(" ke Osaka.", "destination")],
+      },
+      {
+        label: "Langkah 3 · Guru bilang ujian sulit",
+        reuse: ["Bab 8"],
+        japanese: [j("先生は", "topic"), j(" 試験は", "subject"), j(" 難しいと", "predicate"), j(" 言っていました。", "action")],
+        translation: [j("Guru", "topic"), j(" mengatakan", "action"), j(" bahwa", "relation"), j(" ujiannya", "subject"), j(" sulit.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Ibu bilang sibuk",
+        japanese: [j("母は", "topic"), j(" 今日は", "time"), j(" 忙しいと", "predicate"), j(" 言っていました。", "action")],
+        translation: [j("Ibu", "topic"), j(" mengatakan", "action"), j(" bahwa", "relation"), j(" hari ini", "time"), j(" beliau", "complement"), j(" sibuk.", "predicate")],
+      },
+    ],
+  },
+
+  // Bab 34 — Vた形／Nの + とおりに
+  "34:0": {
+    intro: "とおりに berarti sesuai dengan atau persis seperti.",
+    steps: [
+      {
+        label: "Langkah 1 · Sesuai ucapan guru",
+        reuse: ["Bab 19", "Bab 14"],
+        japanese: [j("先生が", "subject"), j(" 言った", "modifier"), j(" とおりに、", "relation"), j("書いてください。", "action")],
+        translation: [j("Tolong", "polite"), j(" tulis", "action"), j(" sesuai dengan", "relation"), j(" yang dikatakan", "modifier"), j(" guru.", "subject")],
+      },
+      {
+        label: "Langkah 2 · Sesuai petunjuk",
+        japanese: [j("説明書の", "modifier"), j(" とおりに、", "relation"), j("機械を", "object"), j(" 組み立てます。", "action")],
+        translation: [j("Saya", "complement"), j(" merakit", "action"), j(" mesin", "object"), j(" sesuai", "relation"), j(" petunjuk.", "modifier")],
+      },
+      {
+        label: "Langkah 3 · Seperti yang saya lakukan",
+        japanese: [j("わたしが", "subject"), j(" した", "modifier"), j(" とおりに、", "relation"), j("やってください。", "action")],
+        translation: [j("Tolong", "polite"), j(" lakukan", "action"), j(" persis seperti", "relation"), j(" yang saya", "subject"), j(" lakukan.", "modifier")],
+      },
+      {
+        label: "Langkah 4 · Sesuai yang tertulis di peta",
+        japanese: [j("地図に", "location"), j(" 書かれた", "modifier"), j(" とおりに、", "relation"), j("歩きました。", "action")],
+        translation: [j("Saya", "complement"), j(" berjalan", "action"), j(" sesuai dengan", "relation"), j(" yang tertulis", "modifier"), j(" di peta.", "location")],
+      },
+    ],
+  },
+
+  // Bab 34 — Vた形／Nの + あとで
+  "34:1": {
+    intro: "あとで menyatakan setelah suatu kegiatan selesai.",
+    steps: [
+      {
+        label: "Langkah 1 · Setelah kerja",
+        reuse: ["Bab 16", "Bab 19"],
+        japanese: [j("仕事が", "subject"), j(" 終わった", "modifier"), j(" あとで、", "relation"), j("友達に", "object"), j(" 会います。", "action")],
+        translation: [j("Setelah", "relation"), j(" pekerjaan", "subject"), j(" selesai,", "action"), j(" saya", "complement"), j(" bertemu", "action"), j(" teman.", "object")],
+      },
+      {
+        label: "Langkah 2 · Setelah makan malam",
+        japanese: [j("晩ご飯を", "object"), j(" 食べた", "modifier"), j(" あとで、", "relation"), j("宿題を", "object"), j(" します。", "action")],
+        translation: [j("Setelah", "relation"), j(" makan", "action"), j(" malam,", "object"), j(" saya", "complement"), j(" mengerjakan", "action"), j(" PR.", "object")],
+      },
+      {
+        label: "Langkah 3 · Setelah kelas",
+        reuse: ["Bab 5"],
+        japanese: [j("授業の", "modifier"), j(" あとで、", "relation"), j("図書館へ", "destination"), j(" 行きます。", "action")],
+        translation: [j("Setelah", "relation"), j(" kelas,", "modifier"), j(" saya", "complement"), j(" pergi", "action"), j(" ke perpustakaan.", "destination")],
+      },
+      {
+        label: "Langkah 4 · Setelah datang ke Jepang",
+        japanese: [j("日本へ", "destination"), j(" 来た", "modifier"), j(" あとで、", "relation"), j("日本語を", "object"), j(" 勉強し始めました。", "action")],
+        translation: [j("Setelah", "relation"), j(" datang", "action"), j(" ke Jepang,", "destination"), j(" saya", "complement"), j(" mulai belajar", "action"), j(" bahasa Jepang.", "object")],
+      },
+    ],
+  },
+
+  // Bab 34 — Vて、V2 (cara/keadaan)
+  "34:2": {
+    intro: "Bentuk て bisa menyatakan cara atau keadaan saat melakukan tindakan kedua.",
+    steps: [
+      {
+        label: "Langkah 1 · Makan dengan sumpit",
+        reuse: ["Bab 28"],
+        japanese: [j("はしを", "object"), j(" 使って、", "method"), j("ご飯を", "object"), j(" 食べます。", "action")],
+        translation: [j("Saya", "complement"), j(" makan", "action"), j(" nasi", "object"), j(" dengan", "method"), j(" menggunakan", "action"), j(" sumpit.", "object")],
+      },
+      {
+        label: "Langkah 2 · Membaca dengan kacamata",
+        japanese: [j("めがねを", "object"), j(" かけて、", "method"), j("本を", "object"), j(" 読みます。", "action")],
+        translation: [j("Saya", "complement"), j(" membaca", "action"), j(" buku", "object"), j(" dengan", "method"), j(" memakai", "action"), j(" kacamata.", "object")],
+      },
+      {
+        label: "Langkah 3 · Kopi ditambah gula",
+        japanese: [j("砂糖を", "object"), j(" 入れて、", "method"), j("コーヒーを", "object"), j(" 飲みます。", "action")],
+        translation: [j("Saya", "complement"), j(" minum", "action"), j(" kopi", "object"), j(" dengan", "method"), j(" menambahkan", "action"), j(" gula.", "object")],
+      },
+      {
+        label: "Langkah 4 · Belajar sambil dengar musik",
+        reuse: ["Bab 28"],
+        japanese: [j("音楽を", "object"), j(" 聞いて、", "method"), j("勉強します。", "action")],
+        translation: [j("Saya", "complement"), j(" belajar", "action"), j(" sambil", "method"), j(" mendengarkan", "action"), j(" musik.", "object")],
+      },
+    ],
+  },
+
+  // Bab 34 — Vないで、V2
+  "34:3": {
+    intro: "Vないで + V2 menunjukkan tindakan kedua dilakukan tanpa tindakan pertama.",
+    steps: [
+      {
+        label: "Langkah 1 · Pergi tanpa sarapan",
+        reuse: ["Bab 17", "Bab 5"],
+        japanese: [j("朝ご飯を", "object"), j(" 食べないで、", "relation"), j("学校へ", "destination"), j(" 行きました。", "action")],
+        translation: [j("Saya", "complement"), j(" pergi", "action"), j(" ke sekolah", "destination"), j(" tanpa", "relation"), j(" sarapan.", "action")],
+      },
+      {
+        label: "Langkah 2 · Membaca kanji tanpa kamus",
+        japanese: [j("辞書を", "object"), j(" 使わないで、", "relation"), j("漢字を", "object"), j(" 読みました。", "action")],
+        translation: [j("Saya", "complement"), j(" membaca", "action"), j(" kanji", "object"), j(" tanpa", "relation"), j(" menggunakan", "action"), j(" kamus.", "object")],
+      },
+      {
+        label: "Langkah 3 · Tertidur tanpa mematikan lampu",
+        reuse: ["Bab 29"],
+        japanese: [j("電気を", "object"), j(" 消さないで、", "relation"), j("寝てしまいました。", "action")],
+        translation: [j("Saya", "complement"), j(" tertidur", "action"), j(" tanpa", "relation"), j(" mematikan", "action"), j(" lampu.", "object")],
+      },
+      {
+        label: "Langkah 4 · Keluar tanpa payung",
+        japanese: [j("傘を", "object"), j(" 持たないで、", "relation"), j("出かけました。", "action")],
+        translation: [j("Saya", "complement"), j(" pergi keluar", "action"), j(" tanpa", "relation"), j(" membawa", "action"), j(" payung.", "object")],
+      },
+    ],
+  },
+
+  // Bab 34 — V辞書形／Vてある + とおりに
+  "34:4": {
+    intro: "とおりに juga bisa mengikuti bentuk kamus atau keadaan てあります.",
+    steps: [
+      {
+        label: "Langkah 1 · Sesuai yang guru katakan",
+        reuse: ["Bab 34"],
+        japanese: [j("先生が", "subject"), j(" 言う", "modifier"), j(" とおりに、", "relation"), j("答えてください。", "action")],
+        translation: [j("Tolong", "polite"), j(" jawab", "action"), j(" sesuai dengan", "relation"), j(" yang dikatakan", "modifier"), j(" guru.", "subject")],
+      },
+      {
+        label: "Langkah 2 · Sesuai buku petunjuk",
+        reuse: ["Bab 30"],
+        japanese: [j("説明書に", "location"), j(" 書いてある", "modifier"), j(" とおりに、", "relation"), j("ボタンを", "object"), j(" 押してください。", "action")],
+        translation: [j("Tolong", "polite"), j(" tekan", "action"), j(" tombol", "object"), j(" sesuai dengan", "relation"), j(" yang tertulis", "modifier"), j(" di buku petunjuk.", "location")],
+      },
+      {
+        label: "Langkah 3 · Sesuai pesan ibu",
+        japanese: [j("母が", "subject"), j(" いつも", "time"), j(" 言う", "modifier"), j(" とおりに、", "relation"), j("野菜を", "object"), j(" たくさん", "quantity"), j(" 食べます。", "action")],
+        translation: [j("Saya", "complement"), j(" makan", "action"), j(" banyak", "quantity"), j(" sayur", "object"), j(" sesuai dengan", "relation"), j(" yang selalu", "time"), j(" dikatakan", "modifier"), j(" ibu.", "subject")],
+      },
+      {
+        label: "Langkah 4 · Sesuai tulisan di dinding",
+        japanese: [j("壁に", "location"), j(" 書いてある", "modifier"), j(" とおりに、", "relation"), j("ここに", "location"), j(" 名前を", "object"), j(" 書いてください。", "action")],
+        translation: [j("Tolong", "polite"), j(" tulis", "action"), j(" nama", "object"), j(" di sini", "location"), j(" sesuai dengan", "relation"), j(" yang tertulis", "modifier"), j(" di dinding.", "location")],
+      },
+    ],
+  },
+
+  // Bab 35 — V条件形 (Vば)
+  "35:0": {
+    intro: "Bentuk ば menyatakan syarat: jika V, maka ...",
+    steps: [
+      {
+        label: "Langkah 1 · Jika ada waktu",
+        reuse: ["Bab 23"],
+        japanese: [j("時間が", "subject"), j(" あれば、", "relation"), j("映画を", "object"), j(" 見ます。", "action")],
+        translation: [j("Jika", "relation"), j(" ada", "action"), j(" waktu,", "subject"), j(" saya", "complement"), j(" akan menonton", "action"), j(" film.", "object")],
+      },
+      {
+        label: "Langkah 2 · Jika musim semi",
+        reuse: ["Bab 8"],
+        japanese: [j("春に", "time"), j(" なれば、", "relation"), j("桜が", "subject"), j(" 咲きます。", "action")],
+        translation: [j("Jika", "relation"), j(" musim semi", "time"), j(" tiba,", "action"), j(" bunga sakura", "subject"), j(" akan mekar.", "action")],
+      },
+      {
+        label: "Langkah 3 · Jika tombol ditekan",
+        japanese: [j("この", "modifier"), j(" ボタンを", "object"), j(" 押せば、", "relation"), j("ドアが", "subject"), j(" 開きます。", "action")],
+        translation: [j("Jika", "relation"), j(" tombol", "object"), j(" ini", "modifier"), j(" ditekan,", "action"), j(" pintunya", "subject"), j(" akan terbuka.", "action")],
+      },
+      {
+        label: "Langkah 4 · Jika berlatih setiap hari",
+        reuse: ["Bab 11", "Bab 19"],
+        japanese: [j("毎日", "time"), j(" 練習すれば、", "relation"), j("上手に", "predicate"), j(" なります。", "action")],
+        translation: [j("Jika", "relation"), j(" berlatih", "action"), j(" setiap hari,", "time"), j(" kemampuan", "subject"), j(" akan meningkat.", "action")],
+      },
+    ],
+    note: "Kelompok I: ubah bunyi terakhir ke baris え + ば (押す→押せば). Kelompok II: tambah れば. Kelompok III: する→すれば, 来る→来れば.",
+  },
+
+  // Bab 35 — Vない形 + なければ
+  "35:1": {
+    intro: "Bentuk negatif + ば menyatakan syarat negatif: jika tidak V, maka ...",
+    steps: [
+      {
+        label: "Langkah 1 · Jika tidak bangun pukul enam",
+        reuse: ["Bab 17", "Bab 5"],
+        japanese: [j("六時に", "time"), j(" 起きなければ、", "relation"), j("会社に", "location"), j(" 遅れます。", "action")],
+        translation: [j("Jika", "relation"), j(" tidak bangun", "action"), j(" pukul enam,", "time"), j(" saya", "complement"), j(" akan terlambat", "action"), j(" ke kantor.", "location")],
+      },
+      {
+        label: "Langkah 2 · Jika tidak bergegas",
+        reuse: ["Bab 27"],
+        japanese: [j("急がなければ、", "relation"), j("電車に", "object"), j(" 間に合いません。", "action")],
+        translation: [j("Jika", "relation"), j(" tidak bergegas,", "action"), j(" saya", "complement"), j(" tidak akan sempat", "action"), j(" naik kereta.", "object")],
+      },
+      {
+        label: "Langkah 3 · Jika tidak belajar",
+        japanese: [j("勉強しなければ、", "relation"), j("試験に", "object"), j(" 合格できません。", "action")],
+        translation: [j("Jika", "relation"), j(" tidak belajar,", "action"), j(" saya", "complement"), j(" tidak bisa lulus", "action"), j(" ujian.", "object")],
+      },
+      {
+        label: "Langkah 4 · Jika tidak minum obat",
+        japanese: [j("薬を", "object"), j(" 飲まなければ、", "relation"), j("よく", "predicate"), j(" なりません。", "action")],
+        translation: [j("Jika", "relation"), j(" tidak minum", "action"), j(" obat,", "object"), j(" kondisi", "subject"), j(" tidak akan membaik.", "action")],
+      },
+    ],
+  },
+
+  // Bab 35 — KS／N + なら
+  "35:2": {
+    intro: "Kata sifat い memakai ければ; kata sifat な dan kata benda memakai なら.",
+    steps: [
+      {
+        label: "Langkah 1 · Jika cuaca bagus (KS-い)",
+        reuse: ["Bab 8"],
+        japanese: [j("天気が", "subject"), j(" よければ、", "relation"), j("散歩に", "relation"), j(" 行きます。", "action")],
+        translation: [j("Jika", "relation"), j(" cuacanya", "subject"), j(" bagus,", "predicate"), j(" saya", "complement"), j(" akan berjalan-jalan.", "action")],
+      },
+      {
+        label: "Langkah 2 · Jika murah",
+        reuse: ["Bab 4"],
+        japanese: [j("安ければ、", "relation"), j("この", "modifier"), j(" 靴を", "object"), j(" 買います。", "action")],
+        translation: [j("Jika", "relation"), j(" murah,", "predicate"), j(" saya", "complement"), j(" akan membeli", "action"), j(" sepatu", "object"), j(" ini.", "modifier")],
+      },
+      {
+        label: "Langkah 3 · Jika waktunya cocok",
+        reuse: ["Bab 6"],
+        japanese: [j("都合が", "subject"), j(" よければ、", "relation"), j("明日", "time"), j(" 会いましょう。", "action")],
+        translation: [j("Jika", "relation"), j(" waktunya", "subject"), j(" cocok,", "predicate"), j(" mari", "relation"), j(" bertemu", "action"), j(" besok.", "time")],
+      },
+      {
+        label: "Langkah 4 · Jika tenang (KS-な)",
+        reuse: ["Bab 13"],
+        japanese: [j("静かなら、", "relation"), j("この", "modifier"), j(" 部屋を", "object"), j(" 借りたいです。", "action")],
+        translation: [j("Jika", "relation"), j(" tenang,", "predicate"), j(" saya", "complement"), j(" ingin menyewa", "action"), j(" kamar", "object"), j(" ini.", "modifier")],
+      },
+    ],
+  },
+
+  // Bab 35 — 疑問詞 + V条件形 + いいですか
+  "35:3": {
+    intro: "Gabungkan kata tanya dengan bentuk ば + いいですか untuk meminta saran.",
+    steps: [
+      {
+        label: "Langkah 1 · Ingin naik Skytree",
+        reuse: ["Bab 26"],
+        japanese: [j("東京スカイツリーに", "destination"), j(" 上りたいんですが、", "reason"), j("どう", "question"), j(" すればいいですか。", "qmark")],
+        translation: [j("Saya", "complement"), j(" ingin naik", "action"), j(" ke Tokyo Skytree.", "destination"), j(" Sebaiknya", "relation"), j(" bagaimana?", "question")],
+      },
+      {
+        label: "Langkah 2 · Cara membaca kanji",
+        japanese: [j("この", "modifier"), j(" 漢字は", "topic"), j(" どう", "question"), j(" 読めばいいですか。", "qmark")],
+        translation: [j("Bagaimana", "question"), j(" sebaiknya", "relation"), j(" cara membaca", "action"), j(" kanji", "topic"), j(" ini?", "modifier")],
+      },
+      {
+        label: "Langkah 3 · Turun di mana",
+        reuse: ["Bab 5"],
+        japanese: [j("駅へは", "destination"), j(" どこで", "question"), j(" 降りればいいですか。", "qmark")],
+        translation: [j("Di mana", "question"), j(" sebaiknya", "relation"), j(" saya", "complement"), j(" turun", "action"), j(" untuk ke stasiun?", "destination")],
+      },
+      {
+        label: "Langkah 4 · Kapan menyerahkan formulir",
+        japanese: [j("申込書は", "topic"), j(" いつ", "question"), j(" 出せばいいですか。", "qmark")],
+        translation: [j("Kapan", "question"), j(" sebaiknya", "relation"), j(" saya", "complement"), j(" menyerahkan", "action"), j(" formulir pendaftaran?", "topic")],
+      },
+    ],
+  },
+
+  // Bab 35 — ～ば～ほど
+  "35:4": {
+    intro: "Semakin ... semakin ... dinyatakan dengan bentuk ば + bentuk kamus + ほど.",
+    steps: [
+      {
+        label: "Langkah 1 · Semakin berlatih",
+        reuse: ["Bab 35"],
+        japanese: [j("練習すれば", "relation"), j(" するほど、", "relation"), j("上手に", "predicate"), j(" なります。", "action")],
+        translation: [j("Semakin", "relation"), j(" banyak berlatih,", "action"), j(" semakin", "relation"), j(" mahir.", "predicate")],
+      },
+      {
+        label: "Langkah 2 · Buku semakin menarik",
+        reuse: ["Bab 8"],
+        japanese: [j("この", "modifier"), j(" 本は", "topic"), j(" 読めば", "relation"), j(" 読むほど、", "relation"), j("面白いです。", "predicate")],
+        translation: [j("Buku", "topic"), j(" ini", "modifier"), j(" semakin", "relation"), j(" dibaca,", "action"), j(" semakin", "relation"), j(" menarik.", "predicate")],
+      },
+      {
+        label: "Langkah 3 · Semakin dipikirkan",
+        japanese: [j("考えれば", "relation"), j(" 考えるほど、", "relation"), j("わからなく", "predicate"), j(" なります。", "action")],
+        translation: [j("Semakin", "relation"), j(" dipikirkan,", "action"), j(" semakin", "relation"), j(" tidak mengerti.", "predicate")],
+      },
+      {
+        label: "Langkah 4 · Semakin murah semakin laris",
+        japanese: [j("安ければ", "relation"), j(" 安いほど、", "relation"), j("よく", "quantity"), j(" 売れます。", "action")],
+        translation: [j("Semakin", "relation"), j(" murah,", "predicate"), j(" semakin", "relation"), j(" laris", "predicate"), j(" terjual.", "action")],
+      },
+    ],
+  },
 };
 
 export function getSentenceBuild(key: string): GrammarSentenceBuild | undefined {
