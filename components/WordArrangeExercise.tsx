@@ -117,6 +117,9 @@ function stripRubyTags(text: string): string {
 }
 
 function splitIntoWords(part: string, role?: GrammarRole): { text: string; role?: GrammarRole }[] {
+  // Kata tetap yang mengandung huruf partikel di dalamnya tidak ikut dipecah.
+  const FIXED_WORDS = new Set(["ちょっと", "もっと", "たくさん", "なに", "なぜ", "どこ", "ここ", "そこ", "あそこ", "これ", "それ", "あれ", "どれ"]);
+  if (FIXED_WORDS.has(part)) return [{ text: part, role }];
   const nominal = role !== undefined && NOMINAL_ROLES.has(role);
   let tokens: { text: string; role?: GrammarRole }[] = [{ text: part, role }];
 
