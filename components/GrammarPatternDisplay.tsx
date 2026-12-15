@@ -650,6 +650,26 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
     }
 
     const last = out[out.length - 1];
+
+    // Akhiran て adalah bagian dari kata kerja sebelumnya, bukan blok tersendiri.
+    // で juga menempel pada verba godan yang berubah menjadi bentuk -んで/-いで.
+    // Jangan gabungkan で pada pola negatif ないで (makna "tanpa melakukan").
+    const teSuffix = plainText(segment.text).trim().match(/^(て|で)([、。．,.]*)$/u);
+    const previousText = last ? plainText(last.text).trim() : "";
+    const voicedTeForm =
+      teSuffix?.[1] === "で" &&
+      !/ない$/u.test(previousText) &&
+      /[んびみぎい]$/u.test(previousText);
+    if (
+      last?.role === "action" &&
+      teSuffix &&
+      (teSuffix[1] === "て" || voicedTeForm)
+    ) {
+      last.text += segment.text;
+      if (segment.note && !last.note) last.note = segment.note;
+      continue;
+    }
+
     // です + か (dua segmen) → satu blok ですか bertanda tanya.
     if (last?.role === "polite" && segment.role === "qmark" && /^か[。．.]*$/u.test(segment.text.trim())) {
       last.role = "qmark";
@@ -1110,6 +1130,166 @@ function splitFormulaPlusSeparators(segments: GrammarColorSegment[]): GrammarCol
   });
 }
 
+/**
+ * Pilihan kata/daftar leksikal tetap sejajar. Dua bentuk rumus yang benar-benar
+ * alternatif (mis. positif/negatif, partikel, waktu, atau konjugasi) ditumpuk.
+ */
+function shouldStackFormulaAlternatives(text: string): boolean {
+  const parts = text.split(/[／/]/u).map((part) => part.trim()).filter(Boolean);
+  if (parts.length < 2) return false;
+
+  const normalized = parts.join("／");
+  const keepInline = [
+    /^どのくらい／どれくらい$/u,
+    /^やります／あげます$/u,
+    /^この／その／あの$/u,
+    /^ここ／そこ／あそこ$/u,
+    /^こちら／そちら／あちら$/u,
+    /^行きます／来ます／帰ります$/u,
+    /^〜本／〜冊／〜匹$/u,
+    /^話します／調べます／考えます$/u,
+    /^申します／拝見します／伺います$/u,
+  ];
+  if (keepInline.some((pattern) => pattern.test(normalized))) return false;
+
+  if (parts.length === 2) return true;
+  if (parts.every((part) => part.includes("→"))) return true;
+
+  // Tiga pola pembentuk nomina: bentuk biasa, KS-な + な, dan KB + の.
+  return (
+    parts.length === 3 &&
+    /bentuk biasa/u.test(normalized) &&
+    normalized.includes("KS-な") &&
+    /N\s*\+\s*の/u.test(normalized)
+  );
+}
+
+/** Pecah rumus A／B menjadi baris vertikal, sambil mengulang bagian rumus yang sama. */
+function splitFormulaAlternativeRows(
+  segments: GrammarColorSegment[],
+): GrammarColorSegment[][] {
+  let rows: GrammarColorSegment[][] = [segments];
+
+  // Berhenti setelah 20 putaran sebagai pengaman untuk rumus yang sangat panjang.
+  for (let pass = 0; pass < 20; pass += 1) {
+    let changed = false;
+    const nextRows: GrammarColorSegment[][] = [];
+
+    for (const row of rows) {
+      let splitRow = false;
+
+      for (let index = 0; index < row.length; index += 1) {
+        const segment = row[index];
+        const raw = segment.text;
+        const clean = plainText(raw).trim();
+
+        // Separator mandiri membagi dua rumus lengkap, misalnya pernyataan／pertanyaan.
+        if (/^[／/]+$/u.test(clean)) {
+          if (index > 0 && index < row.length - 1) {
+            nextRows.push(row.slice(0, index), row.slice(index + 1));
+            changed = true;
+            splitRow = true;
+            break;
+          }
+          continue;
+        }
+
+        const delimiter = raw.match(/[／/]/u);
+        if (!delimiter || delimiter.index === undefined) continue;
+
+        const beforeRaw = raw.slice(0, delimiter.index);
+        const afterRaw = raw.slice(delimiter.index + delimiter[0].length);
+        const before = beforeRaw.trim();
+        const after = afterRaw.trim();
+
+        // Separator di awal segmen memisahkan dua susunan lengkap yang sudah ditulis
+        // sebagai segmen-segmen terpisah (contohnya akhiran konjugasi).
+        if (!before) {
+          if (index > 0 && after) {
+            nextRows.push(
+              row.slice(0, index),
+              [{ ...segment, text: afterRaw }, ...row.slice(index + 1)],
+            );
+            changed = true;
+            splitRow = true;
+            break;
+          }
+          continue;
+        }
+
+        if (!after) {
+          if (index < row.length - 1) {
+            nextRows.push(
+              [...row.slice(0, index), { ...segment, text: beforeRaw }],
+              row.slice(index + 1),
+            );
+            changed = true;
+            splitRow = true;
+            break;
+          }
+          continue;
+        }
+
+        if (!shouldStackFormulaAlternatives(raw)) continue;
+
+        const options = raw.split(/[／/]/u).map((part) => part.trim()).filter(Boolean);
+        const isThreeNounForms =
+          options.length === 3 &&
+          /bentuk biasa/u.test(raw) &&
+          raw.includes("KS-な") &&
+          /N\s*\+\s*の/u.test(raw);
+        if (isThreeNounForms) {
+          for (const option of options) {
+            nextRows.push([
+              ...row.slice(0, index),
+              { ...segment, text: option },
+              ...row.slice(index + 1),
+            ]);
+          }
+          changed = true;
+          splitRow = true;
+          break;
+        }
+
+        // Jika bagian kiri berakhir dengan "+", bagian sebelum operator itu
+        // merupakan dasar yang dipakai bersama oleh kedua alternatif.
+        const plusIndex = beforeRaw.lastIndexOf("+");
+        const sharedPrefix =
+          plusIndex >= 0 && !beforeRaw.slice(plusIndex + 1).trim()
+            ? beforeRaw.slice(0, plusIndex + 1).trimEnd() + " "
+            : "";
+        const leftOption = sharedPrefix
+          ? beforeRaw.slice(plusIndex + 1).trim()
+          : before;
+        const rightOption = after;
+
+        nextRows.push(
+          [
+            ...row.slice(0, index),
+            { ...segment, text: sharedPrefix + leftOption },
+            ...row.slice(index + 1),
+          ],
+          [
+            ...row.slice(0, index),
+            { ...segment, text: sharedPrefix + rightOption },
+            ...row.slice(index + 1),
+          ],
+        );
+        changed = true;
+        splitRow = true;
+        break;
+      }
+
+      if (!splitRow) nextRows.push(row);
+    }
+
+    rows = nextRows;
+    if (!changed) break;
+  }
+
+  return rows;
+}
+
 function ColorSegments({
   segments,
   size = "large",
@@ -1158,11 +1338,17 @@ function ColorSegments({
         ? "text-sm md:text-lg font-semibold"
         : "text-[clamp(15px,calc(4.5vw_-_1.875px),24px)] font-bold [&_rt]:text-[clamp(9px,calc(0.5vw_+_8px),12px)]";
   const fontClass = size === "translation" ? "" : "font-mincho";
-  const chunks = useMemo(() => {
-    const merged = mergeSegments(segments);
-    return size === "formula" ? splitFormulaPlusSeparators(merged) : merged;
-  }, [segments, size]);
+  const mergedSegments = useMemo(() => mergeSegments(segments), [segments]);
+  const formulaAlternatives = useMemo(
+    () => size === "formula" ? splitFormulaAlternativeRows(mergedSegments) : [mergedSegments],
+    [mergedSegments, size],
+  );
+  const chunks = useMemo(
+    () => size === "formula" ? splitFormulaPlusSeparators(mergedSegments) : mergedSegments,
+    [mergedSegments, size],
+  );
   const romajis = useMemo(() => chunkRomajis(chunks), [chunks]);
+  const reserveFormulaRomajiSlot = size === "formula" && romajis.some(Boolean);
 
   const wrapRef = useRef<HTMLSpanElement>(null);
   const measureRef = useRef<HTMLSpanElement>(null);
@@ -1217,6 +1403,38 @@ function ColorSegments({
       return k;
     });
   }, [turns]);
+
+  // Semua alternatif rumus A／B ditampilkan bertumpuk, dengan pemisah tipis.
+  if (size === "formula" && formulaAlternatives.length > 1) {
+    return (
+      <span
+        ref={wrapRef}
+        className={`relative flex w-full flex-col items-center ${fontClass} ${sizeClass}`}
+      >
+        {formulaAlternatives.map((alternative, index) => (
+          <span
+            key={index}
+            className="flex w-full min-w-0 justify-center border-b border-white/[0.08] py-1.5 last:border-b-0"
+          >
+            <ColorSegments
+              segments={alternative}
+              size="formula"
+              numbered={numbered}
+              fit={fit}
+              scope={scope + "-alternative-" + index}
+              lineLabel={lineLabel}
+              link={link}
+              api={api}
+              glossary={glossary}
+              align={align}
+              romajiPosition={romajiPosition}
+              compact={compact}
+            />
+          </span>
+        ))}
+      </span>
+    );
+  }
 
   const render = (interactive: boolean, forceNoWrap = false) => {
     let order = 0;
@@ -1318,14 +1536,18 @@ function ColorSegments({
 
       return (
         <span key={index} className="inline-flex max-w-full flex-col items-center gap-0.5">
-          {showRomaji && romajiPosition === "above" && (
-            <span
-              lang="ja-Latn"
-              className="font-sans text-[10px] font-medium italic leading-tight sm:text-[11px] md:text-xs"
-              style={{ color, opacity: 0.9 }}
-            >
-              {romajis[index]}
-            </span>
+          {romajiPosition === "above" && (
+            showRomaji ? (
+              <span
+                lang="ja-Latn"
+                className="font-sans text-[10px] font-medium italic leading-tight sm:text-[11px] md:text-xs"
+                style={{ color, opacity: 0.9 }}
+              >
+                {romajis[index]}
+              </span>
+            ) : reserveFormulaRomajiSlot ? (
+              <span aria-hidden="true" className="font-sans text-[10px] leading-tight sm:text-[11px] md:text-xs">&nbsp;</span>
+            ) : null
           )}
           {interactive ? (
             <button
@@ -1340,14 +1562,18 @@ function ColorSegments({
           ) : (
             <span className={"rounded-lg px-1.5 " + (align === "start" ? "text-left " : "text-center ") + chunkWrap} style={style} dangerouslySetInnerHTML={{ __html: html }} />
           )}
-          {showRomaji && romajiPosition === "below" && (
-            <span
-              lang="ja-Latn"
-              className="font-sans text-[10px] font-medium italic leading-tight sm:text-[11px] md:text-xs"
-              style={{ color, opacity: 0.9 }}
-            >
-              {romajis[index]}
-            </span>
+          {romajiPosition === "below" && (
+            showRomaji ? (
+              <span
+                lang="ja-Latn"
+                className="font-sans text-[10px] font-medium italic leading-tight sm:text-[11px] md:text-xs"
+                style={{ color, opacity: 0.9 }}
+              >
+                {romajis[index]}
+              </span>
+            ) : reserveFormulaRomajiSlot ? (
+              <span aria-hidden="true" className="font-sans text-[10px] leading-tight sm:text-[11px] md:text-xs">&nbsp;</span>
+            ) : null
           )}
           {badge !== null ? (
             <span
