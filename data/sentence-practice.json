@@ -12524,7 +12524,7 @@
    ]
   },
   {
-   "jp": "destination:<ruby>駅<rt>えき</rt></ruby>まで|object:<ruby>友達<rt>ともだち</rt></ruby>を|action:<ruby>迎<rt>むか</rt></ruby>えに <ruby>行<rt>い</rt></ruby>って<ruby>来<rt>き</rt></ruby>ます。",
+   "jp": "destination:<ruby>駅<rt>えき</rt></ruby>まで|object:<ruby>友達<rt>ともだち</rt></ruby>を|action:<ruby>迎<rt>むか</rt></ruby>えに|action:<ruby>行<rt>い</rt></ruby>って<ruby>来<rt>き</rt></ruby>ます。",
    "id": "Saya pergi jemput teman ke stasiun dulu, ya.",
    "distractors": [
     "楽な",

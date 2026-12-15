@@ -2409,7 +2409,7 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "-:Saya|action: cuci|object: tangan|modifier: sebentar,|-: ya."
   },
   "43:2:3": {
-    "jp": "destination:駅まで|object:友達を|action:迎えに行って来ます。",
+    "jp": "destination:駅まで|object:友達を|action:迎えに|action:行って来ます。",
     "id": "-:Saya|action: pergi|action: jemput|object: teman|destination: ke stasiun|-: dulu, ya."
   },
   "43:2:4": {
