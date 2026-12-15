@@ -1110,7 +1110,7 @@ const playAudio = () => {
               )}
               {babData.grammar.map((g, i) => {
                 const patternVisual = getMinnaGrammarVisual(babData.bab, i, g.examples, g.pattern, g.formula);
-                const exerciseSentences = (() => {
+                                const exerciseSentences = (() => {
                   const pool = new Map<string, { segments: GrammarColorSegment[]; translation: string }>();
                   const add = (japanese: GrammarColorSegment[] | undefined, translation: string) => {
                     const segments = japanese ?? [];
@@ -1119,17 +1119,24 @@ const playAudio = () => {
                       pool.set(key, { segments, translation });
                     }
                   };
-                                    // Contoh kalimat pola ini diprioritaskan karena paling sesuai materi.
-                  for (const example of patternVisual?.examples ?? []) {
-                    add(example.japanese, (example.translation ?? []).map((segment) => segment.text).join(""));
-                  }
-                  // Langkah penyusunan (sering memakai pola bab lain) hanya jadi cadangan
-                  // kalau contoh kalimatnya kurang dari 3 soal.
+
+                  const baseExampleCount = (g.examples ?? []).length;
+                  const allVisualExamples = patternVisual?.examples ?? [];
+                  const addExample = (item: (typeof allVisualExamples)[number]) =>
+                    add(item.japanese, (item.translation ?? []).map((segment) => segment.text).join(""));
+
+                  // Contoh asli bab ini lebih dulu, karena paling sesuai materi.
+                  for (const item of allVisualExamples.slice(0, baseExampleCount)) addExample(item);
+
+                  // Kalimat dari langkah penyusunan hanya jadi cadangan
+                  // kalau contoh aslinya kurang dari 3 soal.
                   if (pool.size < 3) {
+                    for (const item of allVisualExamples.slice(baseExampleCount)) addExample(item);
                     for (const step of patternVisual?.sentenceBuild?.steps ?? []) {
                       add(step.japanese, step.translation.map((segment) => segment.text).join(""));
                     }
                   }
+
                   return [...pool.values()];
                 })();
                 return (
