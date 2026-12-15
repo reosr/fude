@@ -2171,7 +2171,10 @@ function TeFormTransformationTable({
 
           <div className="space-y-3">
             {group.rows.map((row, rowIndex) => {
-              const label = row[0]?.replace(/^Kelompok I:\s*/u, "Akhiran pangkal: ") ?? "";
+              const label = (row[0] ?? "")
+                .replace(/^Kelompok I:\s*/u, "Akhiran pangkal: ")
+                .replace(/^Kelompok II:\s*Ichidan$/u, "Aturan umum")
+                .replace(/^Kelompok III:\s*tidak beraturan$/u, "Bentuk khusus");
               const isException = label.startsWith("Pengecualian");
               const examples = (row[2] ?? "")
                 .split(/\r?\n/u)
