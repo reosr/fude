@@ -2999,6 +2999,62 @@
     "jp": "object:約束を|action:忘れてしまって、|complement:すみません。",
     "id": "complement:Maaf,|topic: saya|reason: sampai|action: lupa janji."
   },
+  "46:0:0": {
+    "jp": "time:これから|subject:会議が|action:始まるところです。",
+    "id": "subject:Rapat|action: akan segera dimulai."
+  },
+  "46:0:1": {
+    "jp": "time:ちょうど|object:昼ご飯を|action:食べているところです。",
+    "id": "topic:Saya|action: sedang makan siang|time: sekarang."
+  },
+  "46:0:2": {
+    "jp": "time:今、|destination:駅に|action:着いたところです。",
+    "id": "topic:Saya|time: baru saja|action: tiba|location: di stasiun."
+  },
+  "46:0:3": {
+    "jp": "time:今から|action:出かけるところです。",
+    "id": "topic:Saya|time: baru akan|action: berangkat|time: sekarang."
+  },
+  "46:0:4": {
+    "jp": "complement:すみません。|time:今、|method:電話で|action:話しているところです。",
+    "id": "complement:Maaf,|time: sekarang|topic: saya|action: sedang berbicara|method: di telepon."
+  },
+  "46:0:5": {
+    "jp": "time:たった今、|subject:仕事が|action:終ったところです。",
+    "id": "subject:Pekerjaan|time: baru saja|action: selesai."
+  },
+  "46:0:6": {
+    "jp": "topic:母は|time:ちょうど|object:料理を|action:作っているところです。",
+    "id": "topic:Ibu|action: sedang memasak|time: sekarang."
+  },
+  "46:1:0": {
+    "jp": "time:先月|destination:日本へ|action:来たばかりです。",
+    "id": "topic:Saya|action: baru datang|destination: ke Jepang|time: bulan lalu."
+  },
+  "46:1:1": {
+    "jp": "destination:この会社に|action:入ったばかりなので、|time:まだ|subject:仕事が|action:よく分かりません。",
+    "id": "reason:Karena|action: baru masuk|destination: perusahaan ini,|topic: saya|time: masih|predicate: belum begitu memahami|object: pekerjaan."
+  },
+  "46:1:2": {
+    "jp": "object:昼ご飯を|action:食べたばかりですから、|subject:おなかが|predicate:すいていません。",
+    "id": "reason:Karena|time: baru saja|action: makan siang,|subject: saya|predicate: belum lapar."
+  },
+  "46:1:3": {
+    "jp": "modifier:日本へ来たばかりの|object:学生に|object:道を|action:教えました。",
+    "id": "topic:Saya|action: menunjukkan|object: jalan|destination: kepada siswa|modifier: yang baru datang ke Jepang."
+  },
+  "46:1:4": {
+    "jp": "action:結婚したばかりなのに、|time:もう|action:引っ越すそうです。",
+    "id": "reason:Padahal|action: baru saja menikah,|relation: katanya|subject: mereka|time: sudah akan|action: pindah."
+  },
+  "46:1:5": {
+    "jp": "object:昼ご飯を|action:食べたばかりなので、|time:まだ|subject:おなかが|predicate:いっぱいです。",
+    "id": "reason:Karena|time: baru saja|action: makan siang,|subject: saya|time: masih|predicate: kenyang."
+  },
+  "46:1:6": {
+    "jp": "modifier:買ったばかりの|object:自転車を|modifier:大切に|action:使っています。",
+    "id": "topic:Saya|action: menggunakan|object: sepeda|modifier: yang baru saja dibeli|method: dengan hati-hati."
+  },
   "46:2:0": {
     "jp": "topic:田中さんは|time:もう|destination:家に|action:帰った|predicate:はずです。",
     "id": "topic:Tanaka|predicate: seharusnya sudah|action: pulang|destination: ke rumah."
@@ -3007,13 +3063,85 @@
     "jp": "time:明日は|predicate:日曜日ですから、|topic:銀行は|predicate:休みの|predicate:はずです。",
     "id": "time:Besok|predicate: hari Minggu, jadi|topic: bank|predicate: seharusnya|predicate: tutup."
   },
+  "46:2:2": {
+    "jp": "topic:この道は|predicate:安全なはずです。",
+    "id": "topic:Jalan ini|predicate: seharusnya aman."
+  },
+  "46:2:3": {
+    "jp": "topic:彼は|subject:日本語が|predicate:上手なはずです。",
+    "id": "subject:Dia|predicate: seharusnya mahir|object: bahasa Jepang."
+  },
+  "46:2:4": {
+    "jp": "topic:会議は|time:まだ|action:始まらないはずです。",
+    "id": "topic:Rapat|predicate: seharusnya|time: belum|action: dimulai."
+  },
+  "46:2:5": {
+    "jp": "topic:この店は|predicate:高くないはずです。",
+    "id": "topic:Toko ini|predicate: seharusnya tidak mahal."
+  },
+  "46:2:6": {
+    "jp": "topic:部屋は|predicate:静かではないはずです。",
+    "id": "topic:Ruangan itu|predicate: seharusnya tidak tenang."
+  },
+  "46:2:7": {
+    "jp": "topic:今日は|predicate:休みではないはずです。",
+    "id": "time:Hari ini|predicate: seharusnya bukan hari libur."
+  },
+  "46:3:0": {
+    "jp": "subject:真面目な彼が|object:うそを|action:言う|predicate:はずがありません。",
+    "id": "predicate:Tidak mungkin|subject: dia yang serius|action: berbohong."
+  },
+  "46:3:1": {
+    "jp": "topic:こんな簡単な問題が|action:分からない|predicate:はずがありません。",
+    "id": "predicate:Tidak mungkin|topic: soal semudah ini|action: tidak dipahami."
+  },
+  "46:3:2": {
+    "jp": "topic:彼は|object:約束を|action:忘れる|predicate:はずがありません。",
+    "id": "predicate:Tidak mungkin|subject: dia|action: melupakan|object: janji."
+  },
+  "46:3:3": {
+    "jp": "subject:田中さんが|predicate:病気な|predicate:はずがありません。",
+    "id": "predicate:Tidak mungkin|subject: Tanaka|predicate: sedang sakit."
+  },
+  "46:3:4": {
+    "jp": "topic:この時計が|predicate:そんなに安い|predicate:はずがありません。",
+    "id": "predicate:Tidak mungkin|topic: jam ini|predicate: semurah itu."
+  },
+  "46:3:5": {
+    "jp": "subject:あの人が|predicate:先生の|predicate:はずがありません。",
+    "id": "predicate:Tidak mungkin|subject: orang itu|predicate: adalah guru."
+  },
+  "46:3:6": {
+    "jp": "topic:彼は|time:毎日|object:この道を|action:通っています|reason:から、|object:道を|action:知らない|predicate:はずがありません。",
+    "id": "subject:Dia|action: melewati|object: jalan ini|time: setiap hari,|reason: jadi|predicate: tidak mungkin|subject: dia|action: tidak mengenal|object: jalan ini."
+  },
+  "46:4:0": {
+    "jp": "action:毎日練習しているんですね。|predicate:上手なわけです。",
+    "id": "action:Kamu berlatih|time: setiap hari,|complement: ya.|predicate: Pantas saja|subject: kamu|predicate: mahir."
+  },
+  "46:4:1": {
+    "jp": "action:電車が止まっていたんですね。|predicate:遅れたわけですね。",
+    "id": "complement:Oh,|predicate: ternyata|subject: keretanya|action: berhenti.|predicate: Pantas|subject: kamu|action: terlambat."
+  },
+  "46:4:2": {
+    "jp": "predicate:高ければ|predicate:いい|predicate:わけではありません。",
+    "id": "predicate:Bukan berarti|modifier: semakin mahal|predicate: semakin bagus."
+  },
   "46:4:3": {
     "jp": "subject:彼が|object:このことを|action:知らない|predicate:はずがありません。",
     "id": "predicate:Tidak mungkin|subject: dia|action: tidak mengetahui|object: hal ini."
   },
+  "46:4:4": {
+    "jp": "action:毎朝走っているんですね。|predicate:元気なわけです。",
+    "id": "complement:Oh,|subject: kamu|action: berlari|time: setiap pagi.|predicate: Pantas saja|subject: kamu|predicate: bugar."
+  },
   "46:4:5": {
     "jp": "destination:日本に|quantity:十年も|action:住んでいるから、|subject:日本語が|predicate:上手な|predicate:わけです。",
     "id": "reason:Karena sudah tinggal di Jepang selama sepuluh tahun,|predicate: pantas saja|subject: bahasa Jepangnya|predicate: mahir."
+  },
+  "46:4:6": {
+    "jp": "subject:高い物が|time:いつも|predicate:いい|predicate:わけではありません。",
+    "id": "predicate:Bukan berarti|subject: barang yang mahal|time: selalu|predicate: bagus."
   },
   "47:0:8": {
     "jp": "topic:この町は|modifier:あまり|predicate:便利ではない|predicate:そうです。",
