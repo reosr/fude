@@ -2397,31 +2397,31 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "topic:Tanaka|predicate: kelihatannya|relation: sedang tidak|modifier: sehat/kurang bersemangat."
   },
   "43:2:0": {
-    "jp": "modifier:ちょっと|object:飲み物を|action:買って|destination:来ます。",
+    "jp": "modifier:ちょっと|object:飲み物を|action:買って|action:来ます。",
     "id": "-:Saya|action: beli|object: minuman|modifier: sebentar,|-: ya."
   },
   "43:2:1": {
-    "jp": "location:コンビニで|object:新聞を|action:買って|destination:来ました。",
+    "jp": "location:コンビニで|object:新聞を|action:買って|action:来ました。",
     "id": "-:Tadi saya|action: beli|object: koran|location: di minimarket."
   },
   "43:2:2": {
-    "jp": "modifier:ちょっと|object:手を|action:洗って|destination:来ます。",
+    "jp": "modifier:ちょっと|object:手を|action:洗って|action:来ます。",
     "id": "-:Saya|action: cuci|object: tangan|modifier: sebentar,|-: ya."
   },
   "43:2:3": {
-    "jp": "destination:駅まで|object:友達を|action:迎えに行って|destination:来ます。",
+    "jp": "destination:駅まで|object:友達を|action:迎えに行って|action:来ます。",
     "id": "-:Saya|action: jemput|object: teman|destination: ke stasiun|-: dulu, ya."
   },
   "43:2:4": {
-    "jp": "object:コピーを|action:取って|destination:来て|polite:ください。",
+    "jp": "object:コピーを|action:取って|action:来て|polite:ください。",
     "id": "polite:Tolong|action: buatkan|object: fotokopinya."
   },
   "43:2:5": {
-    "jp": "modifier:ちょっと|destination:郵便局へ|action:行って|destination:来ます。",
+    "jp": "modifier:ちょっと|destination:郵便局へ|action:行って|action:来ます。",
     "id": "-:Saya|action: pergi|destination: ke kantor pos|modifier: sebentar,|-: ya."
   },
   "43:2:6": {
-    "jp": "location:図書館で|object:本を|action:借りて|destination:来ました。",
+    "jp": "location:図書館で|object:本を|action:借りて|action:来ました。",
     "id": "-:Tadi saya|action: pinjam|object: buku|location: di perpustakaan."
   },
   "45:1:0": {
