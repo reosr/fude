@@ -46,5 +46,8 @@ export function kanaToRomaji(value: string, readParticles = true): string {
     if (c === "ん" && /^[aiueoyg]/.test(KANA_BASE[src[i + 1]] ?? "")) syl = "n'";
     out += syl;
   }
+  // っ di akhir kata (mis. batang bentuk-て: 買っ、しまっ) terbaca "tt" sebagai
+  // batang (買って = katte), bukan hilang.
+  if (geminate) out += "tt";
   return out;
 }
