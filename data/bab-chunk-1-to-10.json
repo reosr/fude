@@ -3886,7 +3886,7 @@
       },
       {
         "pattern": "Tempat で Vます — Melakukan kegiatan di suatu tempat",
-        "formula": "[Tempat berlangsungnya aktivitas] + で + [kata kerja aktivitas]。",
+        "formula": "(Orang/topik, jika disebut) + は + [tempat berlangsungnya aktivitas] + で + (objek, jika ada) + を + [kata kerja aktivitas]。",
         "meaning": "Melakukan kegiatan di suatu tempat",
         "explanation": "で menandai lokasi berlangsungnya suatu tindakan aktif, seperti makan, belajar, bekerja, atau menonton. Bedakan dengan に pada kalimat keberadaan: 図書館で勉強します (belajar di perpustakaan), tetapi 図書館に本があります (ada buku di perpustakaan).",
         "examples": [
@@ -4493,7 +4493,7 @@
     "grammar": [
       {
         "pattern": "Alat/sarana で Vます — Melakukan sesuatu dengan alat/sarana",
-        "formula": "[Alat atau sarana] + で + [kata kerja]。<br>Jika menyatakan cara membuat/menulis: [alat] + で + 書きます／作ります。",
+        "formula": "(Orang/topik, jika disebut) + は + [alat atau sarana] + で + (objek, jika ada) + を + [kata kerja]。<br>Contoh susunan: 私は + ナイフで + 肉を + 切ります。 Jika kata kerja tidak memakai objek langsung, bagian (objek + を) dihilangkan.",
         "meaning": "Melakukan sesuatu dengan alat/sarana",
         "explanation": "で menandai alat atau sarana yang dipakai untuk melakukan tindakan. Letakkan nama alat sebelum で dan kata kerja setelahnya. Ini adalah fungsi で yang berbeda dari Bab 6: Bab 6 menggunakan で untuk tempat aktivitas; Bab 7 menggunakan で untuk alat/sarana. Alat atau sarana tidak harus berupa benda kecil yang dipegang; kendaraan seperti 車 (くるま = mobil) juga dapat diikuti で untuk menjelaskan cara bepergian.",
         "examples": [
@@ -4567,7 +4567,7 @@
       },
       {
         "pattern": "Bahasa で Vます — Melakukan sesuatu dalam bahasa ...",
-        "formula": "[Bahasa yang digunakan] + で + [kata kerja komunikasi/penulisan]。<br>Contoh kata kerja: 話します (berbicara), 書きます (menulis), 読みます (membaca).",
+        "formula": "(Orang/topik, jika disebut) + は + [bahasa yang digunakan] + で + (isi/objek, jika ada) + を + [kata kerja komunikasi atau penulisan]。<br>Contoh susunan: 私は + 日本語で + 手紙を + 書きます。 Untuk 話します, bagian (objek + を) dapat dihilangkan.",
         "meaning": "Melakukan sesuatu dalam bahasa ...",
         "explanation": "で juga menandai bahasa yang digunakan sebagai sarana komunikasi. Nama bahasa ditempatkan sebelum で. Untuk menyebut “dalam bahasa Jepang”, gunakan 日本語で; jangan gunakan partikel に untuk fungsi ini.",
         "examples": [
