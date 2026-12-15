@@ -623,46 +623,6 @@ function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegme
 const AMARI_NEGATIVE_PREDICATE =
   /(?:ませんでした|じゃありませんでした|ではありませんでした|じゃありません|ではありません|じゃなかった|ではなかった|じゃない|ではない|なかった|くなかった|くない|なさそう|ません|ない|なくて|なく|ず|ぬ)/u;
 
-const NOT_TRAILING_PARTICLE_WORDS = new Set([
-  "この", "その", "あの", "どの", "とても", "いつも", "もの", "こと",
-  "なに", "何", "あと", "なんと", "ずっと", "ちょっと", "もっと",
-  "きっと", "ちゃんと", "いや", "こども", "子ども", "まんが", "さすが",
-  "ひと", "ひも", "くも", "おと",
-]);
-
-/** Pisahkan partikel yang menempel di akhir blok agar romaji kata dan partikel tidak menyatu. */
-function splitAttachedParticle(
-  segment: GrammarColorSegment,
-  depth = 0,
-): GrammarColorSegment[] {
-  if (depth >= 3) return [segment];
-
-  const match = segment.text.match(/^([\s\S]*?)(から|まで|より|だけ|しか|は|が|を|に|へ|で|と|も|の|や)([。．、，,.!?！？]*)$/u);
-  if (!match) return [segment];
-
-  const [, prefix, particle, punctuation] = match;
-  const cleanWhole = segment.text.replace(/[。．、，,.!?！？]+$/u, "").trim();
-  const cleanPrefix = prefix.trim();
-
-  if (
-    !cleanPrefix ||
-    NOT_TRAILING_PARTICLE_WORDS.has(cleanWhole) ||
-    /^(?:で|に|と|の|へ|は|が|を|も|や)$/u.test(cleanPrefix)
-  ) {
-    return [segment];
-  }
-
-  const particleSegment: GrammarColorSegment = {
-    ...segment,
-    text: particle + punctuation,
-    split: true,
-  };
-  return [
-    ...splitAttachedParticle({ ...segment, text: prefix }, depth + 1),
-    particleSegment,
-  ];
-}
-
 /** Gabungkan segmen sejenis tanpa menempelkan penutup sopan ke kata sebelumnya. */
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const normalized = segments.flatMap((segment) => {
@@ -746,6 +706,17 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
     }
 
     const last = out[out.length - 1];
+
+    // Partikel berdiri secara tata bahasa, tetapi secara visual menempel pada kata sebelumnya.
+    // Romaji tetap diberi spasi oleh tokenizer/segmentRomaji agar terbaca "kodomo ga".
+    const leadingParticle = segment.text.match(/^\s*(?:\+\s*)?(から|まで|より|だけ|しか|は|が|を|に|へ|で|と|も|の|や)([。．、，,.!?！？]*)(?=\s|$)/u);
+    if (last && leadingParticle && plainText(last.text).trim()) {
+      last.text += leadingParticle[1] + leadingParticle[2];
+      if (segment.note && !last.note) last.note = segment.note;
+      const remaining = segment.text.slice(leadingParticle[0].length);
+      if (!remaining.trim()) continue;
+      segment = { ...segment, text: remaining.trimStart() };
+    }
 
     // Akhiran て adalah bagian dari kata kerja sebelumnya, bukan blok tersendiri.
     // で juga menempel pada verba godan yang berubah menjadi bentuk -んで/-いで.
@@ -1429,15 +1400,16 @@ function ColorSegments({
         ? "text-sm md:text-lg font-semibold"
         : "text-[clamp(15px,calc(4.5vw_-_1.875px),24px)] font-bold [&_rt]:text-[clamp(9px,calc(0.5vw_+_8px),12px)]";
   const fontClass = size === "translation" ? "" : "font-mincho";
-  const mergedSegments = useMemo(() => mergeSegments(segments), [segments]);
+  const preparedSegments = useMemo(
+    () => size === "formula" ? splitFormulaPlusSeparators(segments) : segments,
+    [segments, size],
+  );
+  const mergedSegments = useMemo(() => mergeSegments(preparedSegments), [preparedSegments]);
   const formulaAlternatives = useMemo(
     () => size === "formula" ? splitFormulaAlternativeRows(mergedSegments) : [mergedSegments],
     [mergedSegments, size],
   );
-  const chunks = useMemo(
-    () => size === "formula" ? splitFormulaPlusSeparators(mergedSegments) : mergedSegments,
-    [mergedSegments, size],
-  );
+  const chunks = mergedSegments;
   const romajis = useMemo(() => chunkRomajis(chunks), [chunks]);
   const reserveFormulaRomajiSlot = size === "formula" && romajis.some(Boolean);
 
@@ -2192,8 +2164,8 @@ function TeFormTransformationTable({
                     <span
                       className="rounded-md px-2 py-1 text-xs font-bold leading-5"
                       style={{
-                        color: isException ? "#F5B477" : group.color,
-                        backgroundColor: (isException ? "#F5B477" : group.color) + "18",
+                        color: group.color,
+                        backgroundColor: group.color + "18",
                       }}
                     >
                       {label}
@@ -2256,6 +2228,14 @@ export default function GrammarPatternDisplay({
   const openingText = intro ?? explanation;
   const firstExample = hideExamples ? undefined : examples[0];
   const additionalExamples = hideExamples ? [] : examples.slice(1);
+  const hasFormulaContent = Boolean(
+    formula?.trim() ||
+    visual?.formulaGuide?.length ||
+    visual?.formulaChoice ||
+    visual?.formulaRows?.length ||
+    visual?.formulaSegments?.length ||
+    visual?.formulaTables?.length
+  );
   const visualExplanations = getCompleteVisualExplanations(visual);
   const hasWordPairs = (visual?.examples ?? []).some((item) => {
     const hasExplicitPairs = [...(item.japanese ?? []), ...(item.translation ?? [])]
@@ -2395,9 +2375,9 @@ export default function GrammarPatternDisplay({
         </div>
       )}
 
-      {(formula || firstExample) && (
+      {(hasFormulaContent || firstExample) && (
         <section aria-label="Rumus dan contoh pertama" className="space-y-4 rounded-2xl border border-white/[0.14] bg-[#12161B] p-4 shadow-[0_8px_24px_rgba(0,0,0,0.22)] md:p-5">
-          {formula && (
+          {hasFormulaContent && (
             <div className="space-y-2">
               <p className="text-center text-[11px] font-bold uppercase tracking-[0.18em] text-[#C8C5BC]">Rumus</p>
               <div className="rounded-xl border border-white/[0.10] bg-[#1D2229] px-3 py-4 md:px-5">
@@ -2471,101 +2451,110 @@ export default function GrammarPatternDisplay({
                   <ColorSegments
                     segments={visual.formulaSegments}
                     size="formula"
-                    fit={visual.formulaAlign !== "start"}
-                    align={visual.formulaAlign ?? "center"}
+                    fit
+                    align="center"
                     scope="formula"
                     link={link}
                     api={api}
                   />
-                ) : (
-                  <JapaneseReading
-                    html={formatGrammarNotation(
-                      formula
-                        .replace(/\bKKp\b/gu, "pangkal kata kerja")
-                        .replace(/\s*\+\s*/gu, " "),
-                    )}
-                    showKana={false}
-                    showRomaji={false}
-                    allowIndexFallback
-                    rubyDisplay="over"
-                    contentClassName="block text-left text-sm font-medium leading-7 text-[#F7F3EA] md:text-base md:leading-8 [&_rt]:text-[0.55em]"
-                  />
+                ) : formula?.trim() ? (
+                  <div className="flex w-full justify-center text-center">
+                    <JapaneseReading
+                      html={formatGrammarNotation(
+                        formula
+                          .replace(/\bKKp\b/gu, "pangkal kata kerja")
+                          .replace(/\s*\+\s*/gu, " "),
+                      )}
+                      showKana={false}
+                      showRomaji={false}
+                      allowIndexFallback
+                      rubyDisplay="over"
+                      contentClassName="block text-center text-sm font-medium leading-7 text-[#F7F3EA] md:text-base md:leading-8 [&_rt]:text-[0.55em]"
+                    />
+                  </div>
                 )}
                 {visual?.formulaTables?.map((table, tableIndex) => (
-                  <section
-                    key={table.title + "-" + tableIndex}
-                    className="mt-4 overflow-hidden rounded-xl border border-white/[0.10] bg-[#171C22]"
-                  >
-                    <div className="border-b border-white/[0.08] px-3 py-3 md:px-4">
-                      <h5 className="text-xs font-bold leading-5 text-[#D6AD4F] md:text-sm">
-                        {table.title}
-                      </h5>
-                      {table.description && (
-                        <GrammarInlineText
-                          value={table.description}
-                          className="mt-1 block text-xs leading-6 text-[#BFC5CE] md:text-sm"
-                        />
-                      )}
-                    </div>
-                    {table.layout === "te-form" ? (
-                      <TeFormTransformationTable table={table} link={link} api={api} />
-                    ) : isTransformationFormulaTable(table) ? (
-                      <div className="space-y-3 p-3 md:p-4">
-                        {table.rows.map((row, rowIndex) => (
-                          <TransformationTableRow
-                            key={rowIndex}
-                            row={row}
-                            columns={table.columns}
-                            rowIndex={rowIndex}
-                            link={link}
-                            api={api}
+                  table.layout === "te-form" ? (
+                    <TeFormTransformationTable
+                      key={table.title + "-" + tableIndex}
+                      table={table}
+                      link={link}
+                      api={api}
+                    />
+                  ) : (
+                    <section
+                      key={table.title + "-" + tableIndex}
+                      className="mt-4 overflow-hidden rounded-xl border border-white/[0.10] bg-[#171C22]"
+                    >
+                      <div className="border-b border-white/[0.08] px-3 py-3 md:px-4">
+                        <h5 className="text-xs font-bold leading-5 text-[#D6AD4F] md:text-sm">
+                          {table.title}
+                        </h5>
+                        {table.description && (
+                          <GrammarInlineText
+                            value={table.description}
+                            className="mt-1 block text-xs leading-6 text-[#BFC5CE] md:text-sm"
                           />
-                        ))}
+                        )}
                       </div>
-                    ) : (
-                      <div className="overflow-x-auto">
-                        <table className="w-full min-w-[520px] border-collapse text-left">
-                          <thead>
-                            <tr className="bg-white/[0.035]">
-                              {table.columns.map((column, columnIndex) => (
-                                <th
-                                  key={columnIndex}
-                                  className="border-b border-white/[0.08] px-3 py-2.5 text-[10px] font-bold leading-5 text-[#AEB8C5] md:px-4 md:text-xs"
-                                >
-                                  {column}
-                                </th>
-                              ))}
-                            </tr>
-                          </thead>
-                          <tbody>
-                            {table.rows.map((row, rowIndex) => (
-                              <tr key={rowIndex} className="border-b border-white/[0.06] last:border-0">
-                                {table.columns.map((_, cellIndex) => (
-                                  <td
-                                    key={cellIndex}
-                                    className="px-3 py-2.5 align-top text-xs leading-6 text-[#E5E1D8] md:px-4 md:py-3 md:text-sm"
+                      {isTransformationFormulaTable(table) ? (
+                        <div className="space-y-3 p-3 md:p-4">
+                          {table.rows.map((row, rowIndex) => (
+                            <TransformationTableRow
+                              key={rowIndex}
+                              row={row}
+                              columns={table.columns}
+                              rowIndex={rowIndex}
+                              link={link}
+                              api={api}
+                            />
+                          ))}
+                        </div>
+                      ) : (
+                        <div className="overflow-x-auto">
+                          <table className="w-full min-w-[520px] border-collapse text-left">
+                            <thead>
+                              <tr className="bg-white/[0.035]">
+                                {table.columns.map((column, columnIndex) => (
+                                  <th
+                                    key={columnIndex}
+                                    className="border-b border-white/[0.08] px-3 py-2.5 text-[10px] font-bold leading-5 text-[#AEB8C5] md:px-4 md:text-xs"
                                   >
-                                    <GrammarInlineText
-                                      value={row[cellIndex] ?? "—"}
-                                      className="whitespace-pre-line text-xs leading-6 text-[#E5E1D8] md:text-sm"
-                                    />
-                                  </td>
+                                    {column}
+                                  </th>
                                 ))}
                               </tr>
-                            ))}
-                          </tbody>
-                        </table>
-                      </div>
-                    )}
-                    {table.note && (
-                      <div className="border-t border-white/[0.08] px-3 py-3 md:px-4">
-                        <GrammarInlineText
-                          value={table.note}
-                          className="block text-xs leading-6 text-[#BFC5CE] md:text-sm"
-                        />
-                      </div>
-                    )}
-                  </section>
+                            </thead>
+                            <tbody>
+                              {table.rows.map((row, rowIndex) => (
+                                <tr key={rowIndex} className="border-b border-white/[0.06] last:border-0">
+                                  {table.columns.map((_, cellIndex) => (
+                                    <td
+                                      key={cellIndex}
+                                      className="px-3 py-2.5 align-top text-xs leading-6 text-[#E5E1D8] md:px-4 md:py-3 md:text-sm"
+                                    >
+                                      <GrammarInlineText
+                                        value={row[cellIndex] ?? "—"}
+                                        className="whitespace-pre-line text-xs leading-6 text-[#E5E1D8] md:text-sm"
+                                      />
+                                    </td>
+                                  ))}
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      )}
+                      {table.note && (
+                        <div className="border-t border-white/[0.08] px-3 py-3 md:px-4">
+                          <GrammarInlineText
+                            value={table.note}
+                            className="block text-xs leading-6 text-[#BFC5CE] md:text-sm"
+                          />
+                        </div>
+                      )}
+                    </section>
+                  )
                 ))}
               </div>
               {formulaAbbr.length > 0 && (
