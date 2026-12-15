@@ -51,6 +51,7 @@ const japaneseText = await loadTypeScriptModule(
     ? { found: true, value: readingIndex }
     : { found: false },
 );
+const { GRAMMAR_ROMAJI_WORDS } = await loadTypeScriptModule("lib/grammar-romaji-data.ts");
 
 function createSourceFromReadingIndex(surface) {
   const segments = japaneseText.segmentTextByReadingIndex(surface);
@@ -333,6 +334,19 @@ const corpusRegressionTests = [
 
 
 const additionalReadingRegressionTests = [
+  ["来る・辞書形", "来る", "kuru"],
+  ["来ます・ます形", "来ます", "kimasu"],
+  ["来ました・lampau sopan", "来ました", "kimashita"],
+  ["来て・て形", "来て", "kite"],
+  ["来た・た形", "来た", "kita"],
+  ["来ない・negatif", "来ない", "konai"],
+  ["来なかった・negatif lampau", "来なかった", "konakatta"],
+  ["来れば・ば形", "来れば", "kureba"],
+  ["来よう・volisional", "来よう", "koyou"],
+  ["来られる・potensial/pasif", "来られる", "korareru"],
+  ["来させる・kausatif", "来させる", "kosaseru"],
+  ["来させられる・kausatif pasif", "来させられる", "kosaserareru"],
+  ["来ませんでした・negatif lampau sopan", "来ませんでした", "kimasendeshita"],
   ["五百円の数字を単位と分けて読む", "五百円", "gohyaku en"],
   ["止まっていますの正しい読み", "止まっています", "tomatte imasu"],
   ["動いていますの正しい読み", "動いています", "ugoite imasu"],
@@ -358,6 +372,24 @@ for (const test of corpusRegressionTests) {
 }
 
 let failures = 0;
+const expectedKuruSteps = [[0, "kimasu→"], [4, "ki→"], [6, "kite"]];
+if (JSON.stringify(GRAMMAR_ROMAJI_WORDS["来ます→来→来て"]) !== JSON.stringify(expectedKuruSteps)) {
+  failures += 1;
+  console.error("FAIL: 来る group conjugation formula keeps each step separate");
+  console.error("  expected:", JSON.stringify(expectedKuruSteps));
+  console.error("  actual:  ", JSON.stringify(GRAMMAR_ROMAJI_WORDS["来ます→来→来て"]));
+} else {
+  console.log("PASS: 来る group conjugation formula keeps each step separate");
+}
+const adjectiveNotation = japaneseText.formatGrammarNotation("KS-い + KS-な");
+if (adjectiveNotation !== "kata sifat -い + kata sifat -な") {
+  failures += 1;
+  console.error("FAIL: KS notation is expanded into clear Indonesian terms");
+  console.error("  expected:", "kata sifat -い + kata sifat -な");
+  console.error("  actual:  ", adjectiveNotation);
+} else {
+  console.log("PASS: KS notation is expanded into clear Indonesian terms");
+}
 for (const test of tests) {
   const actual = romanizeJapaneseSource(test.source);
   if (actual !== test.expected) {

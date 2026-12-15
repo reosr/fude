@@ -990,7 +990,7 @@ export const GRAMMAR_ROMAJI_WORDS: Record<string, [number, string][]> = {"80円�
 "机の上に本が三冊あります。":[[0,"tsukue"],[1,"no"],[2,"ue"],[3,"ni"],[4,"hon"],[5,"ga"],[6,"sansatsu"],[8,"arimasu."]],
 "机の上に花瓶が二つあります。":[[0,"tsukue"],[1,"no"],[2,"ue"],[3,"ni"],[4,"kabin"],[6,"ga"],[7,"futatsu"],[9,"arimasu."]],
 "机の下に猫がいます。":[[0,"tsukue"],[1,"no"],[2,"shita"],[3,"ni"],[4,"neko"],[5,"ga"],[6,"imasu."]],
-"来ます→来→来て":[[0,"kimasu→"],[4,"kikite→"]],
+"来ます→来→来て":[[0,"kimasu→"],[4,"ki→"],[6,"kite"]],
 "来年、大学に入るつもりです。":[[0,"rainen,"],[3,"daigaku"],[5,"ni"],[6,"hairu"],[8,"tsumori"],[11,"desu."]],
 "来年、家族と旅行しようと思っています。":[[0,"rainen,"],[3,"kazoku"],[5,"to"],[6,"ryokou"],[8,"shiyou"],[11,"to"],[12,"omotteimasu."]],
 "来年、日本へ留学しようと思っています。":[[0,"rainen,"],[3,"nihon"],[5,"e"],[6,"ryuugaku"],[8,"shiyou"],[11,"to"],[12,"omotteimasu."]],
