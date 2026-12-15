@@ -2,6 +2,7 @@ import type { GrammarColorSegment, GrammarPatternVisual, GrammarRole } from "@/c
 import minnaExampleSegments from "@/data/minna-example-segments.json";
 import { getMinnaExampleColors } from "@/lib/minna-example-colors";
 import { getFormulaGuide } from "@/lib/formula-guides";
+import { getSentenceBuild } from "@/lib/sentence-builds";
 
 const s = (text: string, role?: GrammarRole): GrammarColorSegment => ({
   text,
@@ -6494,7 +6495,8 @@ export function getMinnaGrammarVisual(
 ): GrammarPatternVisual | undefined {
   const [bab, patternIndex] = args;
   const wordLevelVisual = MINNA_WORD_LEVEL_VISUALS[`${bab}:${patternIndex}`];
-  if (wordLevelVisual) return wordLevelVisual;
+  const sentenceBuild = getSentenceBuild(`${bab}:${patternIndex}`);
+  if (wordLevelVisual) return sentenceBuild ? { ...wordLevelVisual, sentenceBuild } : wordLevelVisual;
 
   let visual = buildMinnaGrammarVisual(...args);
   const [, , sources = []] = args;
@@ -6509,7 +6511,8 @@ export function getMinnaGrammarVisual(
     };
   }
   const formulaGuide = getFormulaGuide(`${bab}:${patternIndex}`);
-  return formulaGuide ? { ...visual, formulaGuide } : visual;
+  if (formulaGuide) visual = { ...visual, formulaGuide };
+  return sentenceBuild ? { ...visual, sentenceBuild } : visual;
 }
 function buildMinnaGrammarVisual(
   bab: number,
