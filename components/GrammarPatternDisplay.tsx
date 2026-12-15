@@ -2114,13 +2114,9 @@ function TransformationExampleLine({
   }
 
   return (
-<<<<<<< HEAD
-    <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-x-1.5 rounded-lg bg-black/[0.16] px-2 py-3 sm:gap-x-3 sm:px-3">
-=======
     <div className="mx-auto flex w-full max-w-xl flex-col items-center gap-1.5 rounded-lg bg-black/[0.16] px-3 py-3">
->>>>>>> b37ef036086d4cc95d9ba3b050ba7b331ad16755
       {steps.map((step, index) => (
-        <span className="contents" key={index}>
+        <div className="flex w-full flex-wrap items-center justify-center gap-2" key={index}>
           {index > 0 && (
             <span aria-hidden="true" className="shrink-0 text-xs font-semibold text-[#8D98A7] sm:text-sm">
               →
@@ -2136,7 +2132,7 @@ function TransformationExampleLine({
               api={api}
             />
           </span>
-        </span>
+        </div>
       ))}
     </div>
   );
@@ -2162,15 +2158,9 @@ function TransformationTableRow({
 
   if (matrixByVerbGroup) {
     return (
-<<<<<<< HEAD
-      <section className="space-y-3 rounded-xl border border-white/[0.08] bg-white/[0.018] p-3 md:p-4">
-        <h6 className="text-sm font-bold leading-6 text-[#E5E1D8]">{label}</h6>
-        <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
-=======
       <section className="mx-auto w-full max-w-2xl space-y-3 rounded-xl border border-white/[0.08] bg-white/[0.018] p-3 md:p-4">
         <h6 className="text-center text-sm font-bold leading-6 text-[#E5E1D8]">{label}</h6>
         <div className="flex flex-col gap-3">
->>>>>>> b37ef036086d4cc95d9ba3b050ba7b331ad16755
           {columns.slice(1).map((column, index) => {
             const color = getTransformationGroupColor(column, index);
             const value = row[index + 1] ?? "";
