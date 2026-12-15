@@ -1,0 +1,13 @@
+{
+  "2:0": [
+    { "jp": "topic:これは|predicate:辞書|predicate:です。", "id": "Ini kamus." },
+    { "jp": "topic:それは|predicate:雑誌|predicate:です。", "id": "Itu majalah." },
+    { "jp": "topic:あれは|predicate:テレビ|predicate:です。", "id": "Yang di sana itu televisi." },
+    { "jp": "topic:これは|predicate:ノート|predicate:です。", "id": "Ini buku catatan." },
+    { "jp": "topic:それは|predicate:カメラ|predicate:です。", "id": "Itu kamera." },
+    { "jp": "topic:あれは|predicate:自動車|predicate:です。", "id": "Yang di sana itu mobil." },
+    { "jp": "topic:これは|modifier:私の|predicate:かぎ|predicate:です。", "id": "Ini kunci saya." },
+    { "jp": "topic:それは|modifier:ミラーさんの|predicate:鉛筆|predicate:です。", "id": "Itu pensil milik Miller." },
+    { "jp": "topic:あれは|modifier:先生の|predicate:机|predicate:です。", "id": "Yang di sana itu meja guru." }
+  ]
+}

@@ -100,6 +100,17 @@ function shuffledTray(count: number, seedText: string, resetCount: number): numb
   return [...solution].reverse();
 }
 
+/** Ambil `count` item acak (urutan dan isi ditentukan seed, jadi stabil selama seed sama). */
+function pickRandom<T>(items: T[], count: number, seed: number): T[] {
+  if (items.length <= count) return items;
+  return seededShuffle(
+    items.map((_, index) => index),
+    seed,
+  )
+    .slice(0, count)
+    .map((index) => items[index]);
+}
+
 function toTiles(segments: GrammarColorSegment[]): Tile[] {
   const tiles: Tile[] = [];
   for (const segment of segments) {
@@ -701,12 +712,15 @@ function ArrangeOne({
 /* ------------------------------------------------------------------ */
 export default function WordArrangeExercise({
   sentences,
+  questionCount = 5,
 }: {
   sentences: ArrangeSentence[];
+  /** Jumlah soal per sesi. Jika bank soal lebih banyak, yang tampil dipilih acak. */
+  questionCount?: number;
 }) {
   const { speed } = useAudioSpeed();
 
-  const pool = useMemo(() => {
+  const fullPool = useMemo(() => {
     const seen = new Set<string>();
     return sentences.filter((sentence) => {
       const tiles = toTiles(sentence.segments);
@@ -723,6 +737,13 @@ export default function WordArrangeExercise({
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
   const [cycle, setCycle] = useState(0);
+  const [seed] = useState(() => Math.floor(Math.random() * 2147483647) + 1);
+
+  // Soal dipilih acak dari bank; hasilnya stabil untuk seed dan putaran yang sama.
+  const pool = useMemo(
+    () => pickRandom(fullPool, questionCount, seed + cycle * 7919),
+    [fullPool, questionCount, seed, cycle],
+  );
 
   const speak = useCallback(
     (text: string) => {
