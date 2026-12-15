@@ -414,7 +414,7 @@ function splitDialogueSegments(
   let current: ParsedDialogueTurn | null = null;
   // Pisahkan tanda em dash/en dash, atau label A:/B: yang dipakai pada dialog manual.
   // Tanda pisah boleh berada di segmen warna tersendiri (mis. segmentasi Bab 31 dan 33).
-  const marker = /([—–])|(?:^|<br\s*\/?>\s*|(?<=[.!?。！？])\s+)\s*([AB])\s*[:：]\s*/gu;
+  const marker = /([—–])|(?:^|<br\s*\/?>\s*|(?<=[.!?。！？]))\s*([AB])\s*[:：]\s*/gu;
 
   for (const segment of segments) {
     const raw = segment.text;
