@@ -2303,22 +2303,26 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
       ),
       example(
         [
-          { text: "静かな町", role: "predicate" },
-          { text: "です。", role: "predicate" },
+          { text: "静かな", role: "modifier" },
+          { text: "町", role: "predicate" },
+          { text: "です。", role: "predicate", whole: true },
         ],
         [
-          { text: "Kota yang tenang.", role: "predicate" },
+          { text: "Kota", role: "predicate" },
+          { text: " yang tenang.", role: "modifier" },
         ],
       ),
       example(
         [
           { text: "これは", role: "topic" },
-          { text: "有名な店", role: "predicate" },
-          { text: "です。", role: "predicate" },
+          { text: "有名な", role: "modifier" },
+          { text: "店", role: "predicate" },
+          { text: "です。", role: "predicate", whole: true },
         ],
         [
           { text: "Ini", role: "topic" },
-          { text: " toko yang terkenal.", role: "predicate" },
+          { text: " toko", role: "predicate" },
+          { text: " yang terkenal.", role: "modifier" },
         ],
       ),
           example(
@@ -2337,7 +2341,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
 ],
     explanations: [{
       role:"modifier",title:"Jingga bata — Kata sifat yang menerangkan benda",
-      text:"Pada pola な-adjektiva + kata benda, gabungkan keduanya sebagai satu frasa makna: 静かな町 = “kota yang tenang” dan 有名な店 = “toko yang terkenal”. な-adjektiva memakai な sebelum kata benda, sedangkan い-adjektiva langsung diikuti kata benda.",
+      text:"Pada pola な-adjektiva + kata benda, な menempel pada kata sifat, tetapi kata sifat dan kata benda tetap ditampilkan sebagai dua blok: 静かな + 町 = “yang tenang” + “kota”; 有名な + 店 = “yang terkenal” + “toko”. い-adjektiva langsung diikuti kata benda tanpa な.",
     }],
   },
   "8:3": {
