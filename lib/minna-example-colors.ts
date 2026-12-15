@@ -463,6 +463,60 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "[y:Karena] [p:sibuk], [w:hari ini] [c:saya] [a:tidak pergi]."
     ]
   ],
+  "10:1": [
+    [
+      "[l:部屋に][s:猫が][a:います]。",
+      "[l:Di kamar] [a:ada] [s:kucing]."
+    ],
+    [
+      "[l:教室に][s:学生が][a:います]。",
+      "[l:Di kelas] [a:ada] [s:pelajar]."
+    ],
+    [
+      "[l:公園に][q:誰が][a:いますか]。",
+      "[q:Siapa] [a:yang ada] [l:di taman]?"
+    ],
+    [
+      "[l:学校に][s:先生が][a:います]。",
+      "[l:Di sekolah] [a:ada] [s:guru]."
+    ]
+  ],
+  "10:4": [
+    [
+      "[t:田中さんは][l:事務所に][a:います]。",
+      "[t:Tanaka] [a:berada] [l:di kantor]."
+    ],
+    [
+      "[t:猫は][l:部屋に][a:います]。",
+      "[t:Kucing] [a:berada] [l:di kamar]."
+    ],
+    [
+      "[t:子供たちは][q:どこに][a:いますか]。",
+      "[t:Anak-anak] [a:berada] [q:di mana]?"
+    ],
+    [
+      "[t:先生は][l:教室に][a:います]。",
+      "[t:Guru] [a:berada] [l:di kelas]."
+    ]
+  ],
+  "10:5": [
+    [
+      "[l:部屋に][s:机や][s:ベッドなどが][a:あります]。",
+      "[l:Di kamar] [a:ada] [s:meja,] [s:tempat tidur, dan sebagainya]."
+    ],
+    [
+      "[l:公園に][s:木や][s:花などが][a:あります]。",
+      "[l:Di taman] [a:ada] [s:pohon,] [s:bunga, dan sebagainya]."
+    ],
+    [
+      "[l:教室には][s:机や][s:椅子などが][a:あります]。",
+      "[l:Di kelas] [a:ada] [s:meja,] [s:kursi, dan sebagainya]."
+    ],
+    [
+      "[l:スーパーには][s:野菜や][s:果物などが][a:あります]。",
+      "[l:Di supermarket] [a:ada] [s:sayuran,] [s:buah-buahan, dan sebagainya]."
+    ]
+  ],
   "11:0": [
     [
       "[s:りんごが][n:三つ][a:あります]。",
@@ -4249,6 +4303,18 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     [
       "[r:机の][l:上に][s:本が][a:あります]。",
       "[l:Di atas] [r:meja] [a:ada] [s:buku]."
+    ],
+    [
+      "[l:部屋に][s:テレビが][a:あります]。",
+      "[l:Di kamar] [a:ada] [s:televisi]."
+    ],
+    [
+      "[l:冷蔵庫に][q:何が][a:ありますか]。",
+      "[q:Apa] [a:yang ada] [l:di kulkas]?"
+    ],
+    [
+      "[l:庭に][s:木が][a:あります]。",
+      "[l:Di taman] [a:ada] [s:pohon]."
     ]
   ],
   "10:2": [
@@ -4277,6 +4343,10 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
     [
       "[t:銀行は][r:駅の][l:前に][a:あります]。",
       "[t:Bank] [a:berada] [l:di depan] [r:stasiun]."
+    ],
+    [
+      "[t:トイレは][q:どこに][a:ありますか]。",
+      "[t:Toilet] [a:berada] [q:di mana]?"
     ],
     [
       "[t:かぎは][r:机の][l:上に][a:あります]。",
