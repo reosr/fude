@@ -2114,7 +2114,7 @@ function TransformationExampleLine({
   }
 
   return (
-    <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-x-1.5 rounded-lg bg-black/[0.16] px-2 py-3 sm:gap-x-3 sm:px-3">
+    <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-x-2 rounded-lg bg-black/[0.16] px-2 py-4 sm:gap-x-4 sm:px-4 sm:py-5">
       {steps.map((step, index) => (
         <span className="contents" key={index}>
           {index > 0 && (
@@ -2251,7 +2251,7 @@ function TeFormTransformationTable({
   ];
 
   return (
-    <div className="mx-auto w-full max-w-3xl space-y-3 p-3 md:p-4">
+    <div className="w-full space-y-3">
       {table.description && (
         <p className="rounded-lg border border-white/[0.07] bg-black/[0.12] px-3 py-3 text-xs leading-6 text-[#C7CED8] md:text-sm">
           <GrammarInlineText value={table.description} className="text-xs leading-6 text-[#D5D9E0] md:text-sm" />
@@ -2261,7 +2261,7 @@ function TeFormTransformationTable({
       {groups.filter((group) => group.rows.length > 0).map((group) => (
         <section
           key={group.id}
-          className="mx-auto w-full max-w-2xl space-y-3 rounded-xl border p-3 md:p-4"
+          className="w-full space-y-4 rounded-xl border p-3 sm:p-4"
           style={{ borderColor: group.color + "70", backgroundColor: group.color + "0B" }}
         >
           <h6
