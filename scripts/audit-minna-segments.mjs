@@ -33,10 +33,10 @@ const compareRoles = (a, b) => {
   return [...roles].filter((r) => (a.get(r) ?? 0) !== (b.get(r) ?? 0)).map((r) => `${r} (JP ${a.get(r) ?? 0} / ID ${b.get(r) ?? 0})`);
 };
 
-const findings = { unknownRole: [], emptyText: [], badKey: [], staleKey: [], jpMismatch: [], idMismatch: [], roleImbalance: [], strictImbalance: [] };
+const findings = { unknownRole: [], emptyText: [], badKey: [], staleKey: [], jpMismatch: [], idMismatch: [], roleImbalance: [], strictImbalance: [], grouped: [] };
 const perChapter = new Map();
 for (const chapter of babs) {
-  perChapter.set(chapter.bab, { entries: 0, examples: 0, roleImbalance: 0, strictImbalance: 0, textMismatch: 0 });
+  perChapter.set(chapter.bab, { entries: 0, examples: 0, roleImbalance: 0, strictImbalance: 0, textMismatch: 0, grouped: 0 });
   for (const g of chapter.grammar ?? []) perChapter.get(chapter.bab).examples += (g.examples ?? []).length;
 }
 
@@ -64,6 +64,10 @@ for (const [key, value] of Object.entries(segments)) {
   if (diff.length) { findings.roleImbalance.push({ key, diff }); if (row) row.roleImbalance++; }
   const js = roleCounts(value.jp, true), is = roleCounts(value.id, true);
   if (compareRoles(js, is).length) { findings.strictImbalance.push(key); if (row) row.strictImbalance++; }
+  // Per-kata: apakah jumlah blok Jepang sudah setara jumlah bunsetsu di sumber?
+  const bunsetsu = (String(example.kanji ?? "").replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "").replace(/<[^>]+>/g, "").trim().match(/\s+/g) ?? []).length + 1;
+  const jpBlocks = parseDsl(value.jp).length;
+  if (jpBlocks < bunsetsu) { findings.grouped.push({ key, jpBlocks, bunsetsu }); if (row) row.grouped++; }
 }
 
 const summary = {
@@ -78,6 +82,7 @@ const summary = {
   idTextMismatch: findings.idMismatch.length,
   roleImbalance: findings.roleImbalance.length,
   strictRoleImbalance: findings.strictImbalance.length,
+  groupedJapanese: findings.grouped.length,
 };
 
 if (asJson) {
@@ -88,10 +93,11 @@ if (asJson) {
   console.log(`Kunci tanpa contoh: ${summary.entriesWithoutExample} | Kunci salah format: ${summary.badKeys} | Peran tak dikenal: ${summary.unknownRoles} | Teks kosong: ${summary.emptyTexts}`);
   console.log(`Teks Jepang tidak cocok: ${summary.jpTextMismatch} | Terjemahan tidak cocok: ${summary.idTextMismatch}`);
   console.log(`Warna tidak seimbang (tanpa tambahan/penutup): ${summary.roleImbalance} | Termasuk semua peran: ${summary.strictRoleImbalance}`);
-  console.log("\nBab | Entri | Contoh | Warna tidak seimbang | Semua peran | Teks beda");
+  console.log(`Blok Jepang masih gabung (kurang dari jumlah bunsetsu): ${summary.groupedJapanese}`);
+  console.log("\nBab | Entri | Contoh | Warna tidak seimbang | Semua peran | Teks beda | Gabung");
   for (const [bab, r] of perChapter) {
     if (!r.entries) continue;
-    console.log(`${String(bab).padStart(2, "0")} | ${String(r.entries).padStart(5)} | ${String(r.examples).padStart(6)} | ${String(r.roleImbalance).padStart(20)} | ${String(r.strictImbalance).padStart(11)} | ${String(r.textMismatch).padStart(9)}`);
+    console.log(`${String(bab).padStart(2, "0")} | ${String(r.entries).padStart(5)} | ${String(r.examples).padStart(6)} | ${String(r.roleImbalance).padStart(20)} | ${String(r.strictImbalance).padStart(11)} | ${String(r.textMismatch).padStart(9)} | ${String(r.grouped).padStart(6)}`);
   }
   const worst = [...perChapter].filter(([, r]) => r.roleImbalance).sort((a, b) => b[1].roleImbalance - a[1].roleImbalance);
   if (worst.length) {
