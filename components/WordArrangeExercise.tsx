@@ -1,21 +1,71 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
-import { ArrowRight, Check, Eye, Flame, RotateCcw, Shuffle, Star, Trophy } from "lucide-react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import {
+  DndContext,
+  DragOverlay,
+  MouseSensor,
+  TouchSensor,
+  pointerWithin,
+  rectIntersection,
+  useDraggable,
+  useDroppable,
+  useSensor,
+  useSensors,
+  type Announcements,
+  type CollisionDetection,
+  type DragEndEvent,
+  type DragOverEvent,
+  type DragStartEvent,
+  type UniqueIdentifier,
+} from "@dnd-kit/core";
+import { SortableContext, arrayMove, rectSortingStrategy, useSortable } from "@dnd-kit/sortable";
+import { CSS } from "@dnd-kit/utilities";
+import {
+  ArrowRight,
+  Check,
+  Eye,
+  Flame,
+  Lightbulb,
+  RotateCcw,
+  Shuffle,
+  Star,
+  Trophy,
+  Undo2,
+  Volume2,
+  X,
+} from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { GRAMMAR_ROLE_COLORS, type GrammarColorSegment, type GrammarRole } from "@/components/GrammarPatternDisplay";
+import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 
 export interface ArrangeSentence {
   segments: GrammarColorSegment[];
   translation?: string;
+  /** Kartu pengecoh opsional. Hanya muncul di mode Menantang. */
+  distractors?: string[];
 }
 
 type Tile = {
   id: number;
   text: string;
   role?: GrammarRole;
+  distractor?: boolean;
 };
 
+type Board = { tray: number[]; answer: number[] };
+type Status = "idle" | "wrong" | "correct";
+type Mark = "ok" | "bad" | undefined;
+type Zone = "answer" | "tray";
+
+const NEUTRAL = "#C8C5BC";
+const OK_COLOR = "#4ADE80";
+const BAD_COLOR = "#F87171";
+
+/* ------------------------------------------------------------------ */
+/*  Util                                                                */
+/* ------------------------------------------------------------------ */
 function hashSeed(text: string): number {
   let hash = 2166136261;
   for (let i = 0; i < text.length; i++) {
@@ -41,7 +91,7 @@ function seededShuffle(ids: number[], seed: number): number[] {
 
 function shuffledTray(count: number, seedText: string, resetCount: number): number[] {
   const solution = Array.from({ length: count }, (_, i) => i);
-  let seed = hashSeed(seedText);
+  const seed = hashSeed(seedText);
   for (let attempt = 0; attempt < 12; attempt++) {
     const shuffled = seededShuffle(solution, seed + attempt * 7919 + resetCount * 104729);
     const solved = shuffled.every((id, index) => id === index);
@@ -64,77 +114,336 @@ function toTiles(segments: GrammarColorSegment[]): Tile[] {
   return tiles;
 }
 
+function speechText(text: string): string {
+  return text
+    .replace(/[「」『』“”"]/gu, "")
+    .replace(/[（(][^）)]*[）)]/gu, "")
+    .trim();
+}
+
+/* ------------------------------------------------------------------ */
+/*  Tampilan kartu                                                      */
+/* ------------------------------------------------------------------ */
+const ARRANGE_CSS = `
+@keyframes fude-arrange-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+}
+@keyframes fude-arrange-pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}
+.fude-arrange-shake { animation: fude-arrange-shake 380ms ease; }
+.fude-arrange-pop { animation: fude-arrange-pop 420ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .fude-arrange-shake, .fude-arrange-pop { animation: none; }
+}
+`;
+
+function TileFace({
+  tile,
+  colorsOn,
+  mark,
+  popDelay,
+  overlay = false,
+}: {
+  tile: Tile;
+  colorsOn: boolean;
+  mark?: Mark;
+  /** Jeda animasi pop (ms) saat jawaban benar. undefined = tanpa animasi. */
+  popDelay?: number;
+  overlay?: boolean;
+}) {
+  const color = colorsOn && tile.role ? GRAMMAR_ROLE_COLORS[tile.role] : NEUTRAL;
+  const markColor = mark === "ok" ? OK_COLOR : mark === "bad" ? BAD_COLOR : undefined;
+  const animation =
+    popDelay !== undefined ? "fude-arrange-pop" : mark === "bad" ? "fude-arrange-shake" : "";
+
+  return (
+    <span
+      className={
+        "relative inline-flex min-h-[44px] items-center rounded-lg border px-3 py-1.5 font-mincho text-base font-semibold leading-relaxed transition-shadow md:text-lg " +
+        animation +
+        (overlay ? " scale-105 cursor-grabbing shadow-2xl shadow-black/60" : "")
+      }
+      style={{
+        color,
+        borderColor: color + "66",
+        backgroundColor: color + "1F",
+        boxShadow:
+          "inset 0 -2.5px 0 " + color + (markColor ? ", 0 0 0 2px " + markColor : ""),
+        animationDelay: popDelay !== undefined ? popDelay + "ms" : undefined,
+      }}
+    >
+      <JapaneseReading
+        allowIndexFallback
+        rubyDisplay="over"
+        showKana={false}
+        showRomaji={false}
+        contentClassName="[&_rt]:text-[0.55em]"
+      >
+        {tile.text}
+      </JapaneseReading>
+      {markColor && (
+        <span
+          aria-hidden="true"
+          className="absolute -right-1.5 -top-1.5 grid h-4 w-4 place-items-center rounded-full text-[#12161B]"
+          style={{ backgroundColor: markColor }}
+        >
+          {mark === "ok" ? <Check size={10} strokeWidth={3.5} /> : <X size={10} strokeWidth={3.5} />}
+        </span>
+      )}
+    </span>
+  );
+}
+
+function TrayTile({
+  tile,
+  colorsOn,
+  disabled,
+  onActivate,
+}: {
+  tile: Tile;
+  colorsOn: boolean;
+  disabled: boolean;
+  onActivate: () => void;
+}) {
+  const { attributes, listeners, setNodeRef, isDragging } = useDraggable({ id: tile.id, disabled });
+  return (
+    <div ref={setNodeRef} className={isDragging ? "opacity-30" : ""}>
+      <button
+        type="button"
+        {...attributes}
+        {...listeners}
+        onClick={onActivate}
+        aria-label={"Kartu kata " + tile.text + ". Tekan Enter untuk menaruh di jawaban."}
+        className="cursor-grab touch-manipulation rounded-lg active:cursor-grabbing focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/60"
+      >
+        <TileFace tile={tile} colorsOn={colorsOn} />
+      </button>
+    </div>
+  );
+}
+
+function AnswerTile({
+  tile,
+  index,
+  colorsOn,
+  mark,
+  popDelay,
+  disabled,
+  onActivate,
+  onMoveBy,
+}: {
+  tile: Tile;
+  index: number;
+  colorsOn: boolean;
+  mark?: Mark;
+  popDelay?: number;
+  disabled: boolean;
+  onActivate: () => void;
+  onMoveBy: (delta: number) => void;
+}) {
+  const { attributes, listeners, setNodeRef, transform, transition, isDragging } = useSortable({
+    id: tile.id,
+    disabled,
+  });
+  return (
+    <div
+      ref={setNodeRef}
+      style={{ transform: CSS.Transform.toString(transform), transition }}
+      className={isDragging ? "opacity-30" : ""}
+    >
+      <button
+        type="button"
+        {...attributes}
+        {...listeners}
+        onClick={onActivate}
+        onKeyDown={(event) => {
+          if (disabled) return;
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            onMoveBy(-1);
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            onMoveBy(1);
+          }
+        }}
+        aria-label={
+          "Posisi " + (index + 1) + ": " + tile.text + ". Enter untuk mengembalikan, panah kiri atau kanan untuk menggeser."
+        }
+        className="cursor-grab touch-manipulation rounded-lg active:cursor-grabbing focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/60"
+      >
+        <TileFace tile={tile} colorsOn={colorsOn} mark={mark} popDelay={popDelay} />
+      </button>
+    </div>
+  );
+}
+
+function DropZone({
+  id,
+  active,
+  className,
+  children,
+}: {
+  id: Zone;
+  active: boolean;
+  className: string;
+  children: React.ReactNode;
+}) {
+  const { setNodeRef } = useDroppable({ id });
+  return (
+    <div
+      ref={setNodeRef}
+      className={className + (active ? " border-white/60 bg-white/[0.07]" : "")}
+    >
+      {children}
+    </div>
+  );
+}
+
+/* Pointer yang berada di dalam kartu diprioritaskan; jika tidak, pakai irisan area. */
+const collisionDetection: CollisionDetection = (args) => {
+  const within = pointerWithin(args);
+  return within.length ? within : rectIntersection(args);
+};
+
+/* ------------------------------------------------------------------ */
+/*  Satu soal                                                           */
+/* ------------------------------------------------------------------ */
+type SolvedResult = { attempts: number; hints: number; revealed: boolean };
+
 function ArrangeOne({
   segments,
   translation,
+  distractors,
   colorsOn,
   hideTranslation,
   onSolved,
+  speak,
 }: {
   segments: GrammarColorSegment[];
   translation?: string;
+  distractors?: string[];
   colorsOn: boolean;
   hideTranslation: boolean;
-  onSolved: (result: { attempts: number; hintUsed: boolean }) => void;
+  onSolved: (result: SolvedResult) => void;
+  speak: (text: string) => void;
 }) {
-  const tiles = useMemo(() => toTiles(segments), [segments]);
-  const seedText = useMemo(() => tiles.map((tile) => tile.text).join(""), [tiles]);
+  const baseTiles = useMemo(() => toTiles(segments), [segments]);
+  const n = baseTiles.length;
+  const allTiles = useMemo(() => {
+    const extra: Tile[] = (distractors ?? [])
+      .filter((text) => text.trim() && !baseTiles.some((tile) => tile.text === text.trim()))
+      .map((text, index) => ({ id: n + index, text: text.trim(), distractor: true }));
+    return [...baseTiles, ...extra];
+  }, [baseTiles, distractors, n]);
+  const seedText = useMemo(() => baseTiles.map((tile) => tile.text).join(""), [baseTiles]);
+  const sentenceSpeech = useMemo(() => speechText(seedText), [seedText]);
+  const tileById = useMemo(() => new Map(allTiles.map((tile) => [tile.id, tile])), [allTiles]);
+
   const [resetCount, setResetCount] = useState(0);
-  const [tray, setTray] = useState<number[]>(() => shuffledTray(tiles.length, seedText, 0));
-  const [answer, setAnswer] = useState<number[]>([]);
-  const [status, setStatus] = useState<"idle" | "wrong" | "correct">("idle");
+  const [board, setBoard] = useState<Board>(() => ({
+    tray: shuffledTray(allTiles.length, seedText, 0),
+    answer: [],
+  }));
+  const [history, setHistory] = useState<Board[]>([]);
+  const [status, setStatus] = useState<Status>("idle");
   const [attempts, setAttempts] = useState(0);
-  const [hintUsed, setHintUsed] = useState(false);
+  const [hints, setHints] = useState(0);
+  const [revealed, setRevealed] = useState(false);
   const [translationVisible, setTranslationVisible] = useState(!hideTranslation);
-  const dragRef = useRef<{ from: "tray" | "answer"; id: number } | null>(null);
-  const justDraggedRef = useRef(false);
+  const [activeId, setActiveId] = useState<number | null>(null);
+  const [hover, setHover] = useState<Zone | null>(null);
+  const [mounted, setMounted] = useState(false);
   const solvedReportedRef = useRef(false);
-  const [dragOverAnswerIndex, setDragOverAnswerIndex] = useState<number | null>(null);
-  const [dragOverTray, setDragOverTray] = useState(false);
 
-  const tileById = useMemo(() => new Map(tiles.map((tile) => [tile.id, tile])), [tiles]);
+  useEffect(() => setMounted(true), []);
 
-  if (tiles.length < 3) return null;
+  const sensors = useSensors(
+    useSensor(MouseSensor, { activationConstraint: { distance: 6 } }),
+    useSensor(TouchSensor, { activationConstraint: { delay: 150, tolerance: 8 } }),
+  );
+
+  const locked = status === "correct";
+  const { tray, answer } = board;
+
+  const commit = useCallback(
+    (next: Board) => {
+      setHistory((previous) => [...previous.slice(-30), board]);
+      setBoard(next);
+      setStatus((current) => (current === "correct" ? current : "idle"));
+    },
+    [board],
+  );
+
+  if (n < 3) return null;
+
+  const place = (id: number) => {
+    if (locked || answer.includes(id)) return;
+    commit({ tray: tray.filter((value) => value !== id), answer: [...answer, id] });
+  };
+
+  const unplace = (id: number) => {
+    if (locked) return;
+    commit({
+      tray: tray.includes(id) ? tray : [...tray, id],
+      answer: answer.filter((value) => value !== id),
+    });
+  };
+
+  const moveBy = (id: number, delta: number) => {
+    const from = answer.indexOf(id);
+    const to = Math.max(0, Math.min(answer.length - 1, from + delta));
+    if (from < 0 || from === to) return;
+    commit({ tray, answer: arrayMove(answer, from, to) });
+  };
+
+  const undo = () => {
+    if (locked || !history.length) return;
+    const previous = history[history.length - 1];
+    setHistory(history.slice(0, -1));
+    setBoard(previous);
+    setStatus("idle");
+  };
 
   const reset = () => {
-    setTray(shuffledTray(tiles.length, seedText, resetCount + 1));
-    setResetCount((count) => count + 1);
-    setAnswer([]);
-    setStatus("idle");
-    setAttempts(0);
-  };
-
-  const placeFromTray = (id: number) => {
-    if (status === "correct") return;
-    setTray((current) => current.filter((tileId) => tileId !== id));
-    // Guard: kartu yang sama tidak boleh masuk dua kali (klik susulan setelah drag).
-    setAnswer((current) => (current.includes(id) ? current : [...current, id]));
+    const nextReset = resetCount + 1;
+    setResetCount(nextReset);
+    setBoard({ tray: shuffledTray(allTiles.length, seedText, nextReset), answer: [] });
+    setHistory([]);
     setStatus("idle");
   };
 
-  const returnToTray = (id: number) => {
-    if (status === "correct") return;
-    setAnswer((current) => current.filter((tileId) => tileId !== id));
-    setTray((current) => (current.includes(id) ? current : [...current, id]));
-    setStatus("idle");
-  };
+  // Petunjuk: pertahankan kartu yang sudah benar dari awal, lalu taruh kartu berikutnya.
+  let correctPrefix = 0;
+  while (correctPrefix < answer.length && answer[correctPrefix] === correctPrefix) correctPrefix++;
+  const canHint = !locked && correctPrefix < n;
 
-  const moveInAnswer = (fromId: number, toIndex: number) => {
-    setAnswer((current) => {
-      const without = current.filter((tileId) => tileId !== fromId);
-      const insertAt = Math.max(0, Math.min(toIndex, without.length));
-      return [...without.slice(0, insertAt), fromId, ...without.slice(insertAt)];
+  const giveHint = () => {
+    if (!canHint) return;
+    const nextId = correctPrefix;
+    const keep = answer.slice(0, correctPrefix);
+    const displaced = answer.slice(correctPrefix).filter((id) => id !== nextId);
+    setHints((count) => count + 1);
+    commit({
+      tray: [...tray.filter((id) => id !== nextId), ...displaced],
+      answer: [...keep, nextId],
     });
-    setStatus("idle");
   };
 
   const checkAnswer = () => {
-    const solved = answer.length === tiles.length && answer.every((id, index) => id === index);
+    const solved = answer.length === n && answer.every((id, index) => id === index);
     if (solved) {
       setStatus("correct");
       if (!solvedReportedRef.current) {
         solvedReportedRef.current = true;
-        onSolved({ attempts, hintUsed });
+        onSolved({ attempts, hints, revealed });
+        speak(sentenceSpeech);
       }
     } else {
       setStatus("wrong");
@@ -142,100 +451,101 @@ function ArrangeOne({
     }
   };
 
-  const handleDropOnAnswerTile = (targetId: number) => {
-    const drag = dragRef.current;
-    setDragOverAnswerIndex(null);
-    if (!drag || status === "correct") return;
-    const targetIndex = answer.indexOf(targetId);
-    if (drag.from === "tray") {
-      setTray((current) => current.filter((tileId) => tileId !== drag.id));
-      setAnswer((current) => {
-        if (current.includes(drag.id)) return current;
-        const insertAt = targetIndex >= 0 ? targetIndex : current.length;
-        return [...current.slice(0, insertAt), drag.id, ...current.slice(insertAt)];
+  /* ---------------- drag and drop ---------------- */
+  const zoneOf = (id: UniqueIdentifier | undefined): Zone | null => {
+    if (id === undefined) return null;
+    if (id === "answer" || answer.includes(id as number)) return "answer";
+    if (id === "tray" || tray.includes(id as number)) return "tray";
+    return null;
+  };
+
+  const handleDragStart = (event: DragStartEvent) => setActiveId(event.active.id as number);
+
+  const handleDragOver = (event: DragOverEvent) => setHover(zoneOf(event.over?.id));
+
+  const handleDragCancel = () => {
+    setActiveId(null);
+    setHover(null);
+  };
+
+  const handleDragEnd = (event: DragEndEvent) => {
+    const { active, over } = event;
+    setActiveId(null);
+    setHover(null);
+    if (!over || locked) return;
+
+    const id = active.id as number;
+    const from: Zone = answer.includes(id) ? "answer" : "tray";
+    const to = zoneOf(over.id);
+    if (!to) return;
+
+    if (from === "answer" && to === "answer") {
+      if (over.id === "answer") {
+        commit({ tray, answer: [...answer.filter((value) => value !== id), id] });
+      } else if (over.id !== id) {
+        const oldIndex = answer.indexOf(id);
+        const newIndex = answer.indexOf(over.id as number);
+        commit({ tray, answer: arrayMove(answer, oldIndex, newIndex) });
+      }
+      return;
+    }
+
+    if (from === "answer" && to === "tray") {
+      unplace(id);
+      return;
+    }
+
+    if (from === "tray" && to === "answer") {
+      let index = answer.length;
+      if (over.id !== "answer") {
+        const overIndex = answer.indexOf(over.id as number);
+        const rect = active.rect.current.translated;
+        const after = rect ? rect.left + rect.width / 2 > over.rect.left + over.rect.width / 2 : false;
+        index = overIndex + (after ? 1 : 0);
+      }
+      commit({
+        tray: tray.filter((value) => value !== id),
+        answer: [...answer.slice(0, index), id, ...answer.slice(index)],
       });
-      setStatus("idle");
-    } else if (drag.id !== targetId) {
-      moveInAnswer(drag.id, targetIndex);
     }
   };
 
-  const handleDropOnTray = () => {
-    const drag = dragRef.current;
-    setDragOverTray(false);
-    setDragOverAnswerIndex(null);
-    if (!drag || status === "correct") return;
-    if (drag.from === "answer") returnToTray(drag.id);
+  const announcements: Announcements = {
+    onDragStart: ({ active }) => "Mengangkat kartu " + (tileById.get(active.id as number)?.text ?? ""),
+    onDragOver: () => undefined,
+    onDragEnd: ({ over }) => (over ? "Kartu dilepas." : "Kartu kembali ke tempat semula."),
+    onDragCancel: () => "Penyeretan dibatalkan.",
   };
 
-  const renderTile = (id: number, location: "tray" | "answer", answerIndex?: number) => {
-    const tile = tileById.get(id);
-    if (!tile) return null;
-    const color = colorsOn && tile.role ? GRAMMAR_ROLE_COLORS[tile.role] : "#C8C5BC";
-    const isDragOver = location === "answer" && dragOverAnswerIndex === answerIndex;
-    return (
-      <button
-        key={id}
-        type="button"
-        draggable={status !== "correct"}
-        onDragStart={(event) => {
-          dragRef.current = { from: location, id };
-          event.dataTransfer.effectAllowed = "move";
-          event.dataTransfer.setData("text/plain", String(id));
-        }}
-        onDragEnd={() => {
-          dragRef.current = null;
-          justDraggedRef.current = true;
-          setDragOverAnswerIndex(null);
-          setDragOverTray(false);
-        }}
-        onClick={() => {
-          // Klik yang menyusul setelah drag selesai diabaikan supaya kartu tidak dobel.
-          if (justDraggedRef.current) {
-            justDraggedRef.current = false;
-            return;
-          }
-          if (location === "tray") placeFromTray(id);
-          else returnToTray(id);
-        }}
-        onDragOver={(event) => {
-          if (location !== "answer") return;
-          event.preventDefault();
-          setDragOverAnswerIndex(answerIndex ?? null);
-        }}
-        onDrop={(event) => {
-          if (location !== "answer") return;
-          event.preventDefault();
-          handleDropOnAnswerTile(id);
-        }}
-        className={
-          "cursor-grab rounded-lg border px-2.5 py-1.5 font-mincho text-base font-semibold leading-relaxed transition-all active:cursor-grabbing md:text-lg " +
-          (isDragOver ? "ring-2 ring-white/70 " : "") +
-          (status === "correct" ? "cursor-default " : "")
-        }
-        style={{
-          color,
-          borderColor: color + "66",
-          backgroundColor: color + "1F",
-          boxShadow: `inset 0 -2.5px 0 ${color}`,
-        }}
-        aria-label={`Kartu kata ${tile.text}`}
-      >
-        <JapaneseReading
-          allowIndexFallback
-          rubyDisplay="over"
-          showKana={false}
-          showRomaji={false}
-          contentClassName="[&_rt]:text-[0.55em]"
-        >
-          {tile.text}
-        </JapaneseReading>
-      </button>
-    );
+  const activeTile = activeId !== null ? tileById.get(activeId) : undefined;
+  const slotsLeft = Math.max(0, n - answer.length);
+  const okCount = answer.filter((id, index) => id === index).length;
+  const hasDistractorInAnswer = answer.some((id) => id >= n);
+
+  const markFor = (id: number, index: number): Mark => {
+    if (status === "correct") return "ok";
+    if (status === "wrong") return id === index ? "ok" : "bad";
+    return undefined;
   };
 
   return (
-    <div>
+    <DndContext
+      sensors={sensors}
+      collisionDetection={collisionDetection}
+      onDragStart={handleDragStart}
+      onDragOver={handleDragOver}
+      onDragEnd={handleDragEnd}
+      onDragCancel={handleDragCancel}
+      accessibility={{
+        announcements,
+        screenReaderInstructions: {
+          draggable:
+            "Tekan Enter untuk menaruh atau mengembalikan kartu. Di area jawaban, gunakan panah kiri dan kanan untuk menggeser. Pengguna mouse atau layar sentuh bisa menyeret kartu.",
+        },
+      }}
+    >
+      <style>{ARRANGE_CSS}</style>
+
       {translation && translationVisible && (
         <p className="mt-2 text-xs leading-6 text-[#8D98A7] md:text-sm">
           Artinya: <span className="font-semibold text-[#C7CED8]">{translation}</span>
@@ -246,7 +556,7 @@ function ArrangeOne({
           type="button"
           onClick={() => {
             setTranslationVisible(true);
-            setHintUsed(true);
+            setRevealed(true);
           }}
           className="mt-2 inline-flex items-center gap-1.5 rounded-md bg-white/[0.06] px-2.5 py-1 text-[11px] font-bold text-[#C7CED8] transition-colors hover:bg-white/[0.12]"
         >
@@ -254,92 +564,148 @@ function ArrangeOne({
         </button>
       )}
 
-      <div
-        onDragOver={(event) => {
-          event.preventDefault();
-          if (dragRef.current?.from === "answer") setDragOverTray(true);
-        }}
-        onDragLeave={() => setDragOverTray(false)}
-        onDrop={(event) => {
-          event.preventDefault();
-          handleDropOnTray();
-        }}
-        className={
-          "mt-3 min-h-[52px] rounded-lg border border-dashed p-2.5 transition-colors " +
-          (dragOverTray ? "border-white/50 bg-white/[0.06]" : "border-white/[0.14] bg-black/15")
-        }
+      <DropZone
+        id="tray"
+        active={hover === "tray" && activeId !== null && answer.includes(activeId)}
+        className="mt-3 min-h-[60px] rounded-lg border border-dashed border-white/[0.14] bg-black/15 p-2.5 transition-colors"
       >
         <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#8D98A7]">Kartu kata</p>
         {tray.length ? (
           <div className="flex flex-wrap items-center gap-2">
-            {tray.map((id) => renderTile(id, "tray"))}
+            {tray.map((id) => {
+              const tile = tileById.get(id);
+              return tile ? (
+                <TrayTile key={id} tile={tile} colorsOn={colorsOn} disabled={locked} onActivate={() => place(id)} />
+              ) : null;
+            })}
           </div>
         ) : (
           <p className="text-xs leading-6 text-[#8D98A7]">Semua kartu sudah terpakai.</p>
         )}
-      </div>
+      </DropZone>
 
-      <div
-        className="mt-3 min-h-[64px] rounded-lg border border-white/[0.12] bg-black/20 p-2.5"
-        onDragOver={(event) => event.preventDefault()}
-        onDrop={(event) => {
-          event.preventDefault();
-          const drag = dragRef.current;
-          setDragOverAnswerIndex(null);
-          if (!drag || status === "correct") return;
-          if (drag.from === "tray") {
-            placeFromTray(drag.id);
-          } else {
-            moveInAnswer(drag.id, answer.length);
-          }
-        }}
+      <DropZone
+        id="answer"
+        active={hover === "answer" && activeId !== null}
+        className={
+          "mt-3 min-h-[72px] rounded-lg border p-2.5 transition-colors " +
+          (status === "correct"
+            ? "border-[#4ADE80]/50 bg-[#4ADE80]/[0.05]"
+            : "border-white/[0.12] bg-black/20")
+        }
       >
         <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#8D98A7]">Kalimatmu</p>
-        {answer.length ? (
+        <SortableContext items={answer} strategy={rectSortingStrategy}>
           <div className="flex flex-wrap items-center gap-2">
-            {answer.map((id, index) => renderTile(id, "answer", index))}
+            {answer.map((id, index) => {
+              const tile = tileById.get(id);
+              return tile ? (
+                <AnswerTile
+                  key={id}
+                  tile={tile}
+                  index={index}
+                  colorsOn={colorsOn || status === "correct"}
+                  mark={markFor(id, index)}
+                  popDelay={status === "correct" ? index * 70 : undefined}
+                  disabled={locked}
+                  onActivate={() => unplace(id)}
+                  onMoveBy={(delta) => moveBy(id, delta)}
+                />
+              ) : null;
+            })}
+            {Array.from({ length: slotsLeft }, (_, slot) => (
+              <span
+                key={"slot-" + slot}
+                aria-hidden="true"
+                className="inline-flex min-h-[44px] min-w-[3.5rem] items-center justify-center rounded-lg border border-dashed border-white/[0.18] bg-white/[0.02] font-sans text-xs font-bold text-white/25"
+              >
+                {answer.length + slot + 1}
+              </span>
+            ))}
           </div>
-        ) : (
-          <p className="text-xs leading-6 text-[#8D98A7]">Susun kartu di sini.</p>
-        )}
-      </div>
+        </SortableContext>
+      </DropZone>
 
       <div className="mt-3 flex flex-wrap items-center gap-2">
         <button
           type="button"
           onClick={checkAnswer}
-          disabled={answer.length !== tiles.length || status === "correct"}
+          disabled={answer.length !== n || locked}
           className="inline-flex items-center gap-1.5 rounded-lg bg-[#B8860B] px-4 py-2 text-sm font-bold text-white shadow-lg shadow-[#B8860B]/20 transition-all hover:bg-[#9A7009] disabled:cursor-not-allowed disabled:opacity-40 disabled:shadow-none"
         >
           <Check size={16} /> Periksa
         </button>
         <button
           type="button"
-          onClick={reset}
-          className="inline-flex items-center gap-1.5 rounded-lg bg-white/[0.06] px-3 py-2 text-sm font-bold text-[#C7CED8] transition-colors hover:bg-white/[0.12]"
+          onClick={undo}
+          disabled={locked || history.length === 0}
+          className="inline-flex items-center gap-1.5 rounded-lg bg-white/[0.06] px-3 py-2 text-sm font-bold text-[#C7CED8] transition-colors hover:bg-white/[0.12] disabled:cursor-not-allowed disabled:opacity-40"
         >
-          <RotateCcw size={15} /> Ulangi
+          <Undo2 size={15} /> Urungkan
         </button>
+        <button
+          type="button"
+          onClick={giveHint}
+          disabled={!canHint}
+          className="inline-flex items-center gap-1.5 rounded-lg bg-white/[0.06] px-3 py-2 text-sm font-bold text-[#FACC15] transition-colors hover:bg-white/[0.12] disabled:cursor-not-allowed disabled:opacity-40"
+        >
+          <Lightbulb size={15} /> Petunjuk{hints > 0 ? " (" + hints + ")" : ""}
+        </button>
+        <button
+          type="button"
+          onClick={reset}
+          disabled={locked}
+          className="inline-flex items-center gap-1.5 rounded-lg bg-white/[0.06] px-3 py-2 text-sm font-bold text-[#C7CED8] transition-colors hover:bg-white/[0.12] disabled:cursor-not-allowed disabled:opacity-40"
+        >
+          <RotateCcw size={15} /> Acak ulang
+        </button>
+        {status === "correct" && (
+          <button
+            type="button"
+            onClick={() => speak(sentenceSpeech)}
+            className="inline-flex items-center gap-1.5 rounded-lg bg-white/[0.06] px-3 py-2 text-sm font-bold text-[#7DD3FC] transition-colors hover:bg-white/[0.12]"
+          >
+            <Volume2 size={15} /> Dengarkan
+          </button>
+        )}
+      </div>
+
+      <div role="status" aria-live="polite" className="mt-2 min-h-[1.5rem]">
         {status === "wrong" && (
-          <p role="status" className="text-sm font-semibold text-[#F0ABFC]">
-            Belum tepat{attempts > 0 ? ` (percobaan ${attempts + 1})` : ""} — kartu yang salah posisi bisa diseret ulang.
+          <p className="text-sm font-semibold text-[#F0ABFC]">
+            Belum tepat. {okCount} dari {n} kartu sudah di posisi yang benar
+            {hasDistractorInAnswer ? ", dan ada kartu yang tidak termasuk dalam kalimat" : ""}. Kartu bertanda ✕ bisa
+            digeser atau dikembalikan.
           </p>
         )}
         {status === "correct" && (
-          <p role="status" className="inline-flex items-center gap-1.5 text-sm font-bold text-[#4ADE80]">
+          <p className="inline-flex items-center gap-1.5 text-sm font-bold text-[#4ADE80]">
             <Check size={16} /> Benar! Kalimatnya sudah tersusun tepat.
           </p>
         )}
       </div>
-    </div>
+
+      {mounted &&
+        createPortal(
+          <DragOverlay dropAnimation={{ duration: 180, easing: "cubic-bezier(0.2, 0.8, 0.2, 1)" }}>
+            {activeTile ? <TileFace tile={activeTile} colorsOn={colorsOn} overlay /> : null}
+          </DragOverlay>,
+          document.body,
+        )}
+    </DndContext>
   );
 }
 
+/* ------------------------------------------------------------------ */
+/*  Rangkaian soal                                                      */
+/* ------------------------------------------------------------------ */
 export default function WordArrangeExercise({
   sentences,
 }: {
   sentences: ArrangeSentence[];
 }) {
+  const { speed } = useAudioSpeed();
+
   const pool = useMemo(() => {
     const seen = new Set<string>();
     return sentences.filter((sentence) => {
@@ -358,17 +724,41 @@ export default function WordArrangeExercise({
   const [streak, setStreak] = useState(0);
   const [cycle, setCycle] = useState(0);
 
+  const speak = useCallback(
+    (text: string) => {
+      if (typeof window === "undefined" || !("speechSynthesis" in window) || !text) return;
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = "ja-JP";
+      utterance.rate = speed;
+      window.speechSynthesis.speak(utterance);
+    },
+    [speed],
+  );
+
+  useEffect(
+    () => () => {
+      if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
+    },
+    [],
+  );
+
   if (!pool.length) return null;
 
   const current = pool[questionIndex % pool.length];
   const currentKey = current.segments.map((s) => s.text).join("");
   const allSolved = solvedKeys.size >= pool.length;
+  const progress = Math.round((solvedKeys.size / pool.length) * 100);
 
-  const handleSolved = (result: { attempts: number; hintUsed: boolean }) => {
+  const handleSolved = (result: SolvedResult) => {
     if (solvedKeys.has(currentKey)) return;
-    const points = Math.max(20, 100 - result.attempts * 20 - (result.hintUsed ? 30 : 0));
+    const points = Math.max(
+      20,
+      100 - result.attempts * 20 - result.hints * 15 - (result.revealed ? 30 : 0),
+    );
     setScore((total) => total + points);
-    setStreak((value) => value + 1);
+    // Beruntun = selesai tanpa salah dan tanpa petunjuk kartu.
+    setStreak((value) => (result.attempts === 0 && result.hints === 0 ? value + 1 : 0));
     setSolvedKeys((previous) => new Set(previous).add(currentKey));
   };
 
@@ -411,6 +801,17 @@ export default function WordArrangeExercise({
             Soal {Math.min(questionIndex + 1, pool.length)}/{pool.length} • Selesai {solvedKeys.size}/{pool.length}
           </span>
         </div>
+      </div>
+
+      <div
+        className="mt-3 h-1 overflow-hidden rounded-full bg-white/[0.08]"
+        role="progressbar"
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={progress}
+        aria-label="Kemajuan latihan"
+      >
+        <div className="h-full rounded-full bg-[#4ADE80] transition-all duration-500" style={{ width: progress + "%" }} />
       </div>
 
       <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -463,15 +864,17 @@ export default function WordArrangeExercise({
             key={`${questionIndex}-${cycle}-${mode}`}
             segments={current.segments}
             translation={current.translation}
+            distractors={mode === "challenge" ? current.distractors : undefined}
             colorsOn={mode === "guided"}
             hideTranslation={mode === "challenge"}
             onSolved={handleSolved}
+            speak={speak}
           />
           {solvedKeys.has(currentKey) && (
             <button
               type="button"
               onClick={nextQuestion}
-              className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-[#4ADE80] px-4 py-2 text-sm font-bold text-[#12161B] shadow-lg shadow-[#4ADE80]/20 transition-all hover:brightness-110"
+              className="mt-1 inline-flex items-center gap-1.5 rounded-lg bg-[#4ADE80] px-4 py-2 text-sm font-bold text-[#12161B] shadow-lg shadow-[#4ADE80]/20 transition-all hover:brightness-110"
             >
               Soal berikutnya <ArrowRight size={16} />
             </button>
