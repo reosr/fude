@@ -1961,6 +1961,11 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
   return output
     .join(" ")
     .replace(/\s+([.,!?])/g, "$1")
+    // Token gabungan 来ませんでした terbaca sebagai satu kata; samakan dengan
+    // bentuk lain: kimasendeshita -> kimasen deshita.
+    .replace(/masendeshita/g, "masen deshita")
+    // 来なかった + んです: konakattan desu -> konakatta n desu (sama seperti bentuk lain).
+    .replace(/attan desu/g, "atta n desu")
     .replace(/\s*\/\s*/g, " / ")
     // Opening quote: remove the following gap; closing quote: remove the preceding gap.
     // Keep the normal word boundary after a closing quote (e.g. "kin'en" wa).
