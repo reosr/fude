@@ -1279,8 +1279,8 @@ export const MINNA_EXAMPLE_COLORS: Record<string, [string, string][]> = {
       "Permisi, [a:bisakah Anda menjelaskan] [o:kanji ini]?"
     ],
     [
-      "[x:ちょっと][a:手伝ってくださいませんか]。",
-      "[a:Bisakah Anda] [x:sedikit] [a:membantu saya]?"
+      "[x:ちょっと][a:手伝って][e:くださいませんか]。",
+      "[c:Bisakah] [a:membantu saya sebentar]?"
     ],
     [
       "[r:もう一度][m:ゆっくり][a:言ってくださいませんか]。",
