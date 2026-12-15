@@ -74,7 +74,7 @@
  "1:4": [
   {
    "jp": "topic:サントスさんは|predicate:<ruby>会社員<rt>かいしゃいん</rt></ruby>|polite:です。|topic:ミラーさんも|predicate:<ruby>会社員<rt>かいしゃいん</rt></ruby>|polite:です。",
-   "id": "Santos adalah karyawan perusahaan.Miller juga adalah karyawan perusahaan."
+   "id": "Santos adalah karyawan perusahaan. Miller juga adalah karyawan perusahaan."
   },
   {
    "jp": "topic:<ruby>私<rt>わたし</rt></ruby>も|predicate:インドネシア<ruby>人<rt>じん</rt></ruby>|polite:です。",
@@ -82,7 +82,7 @@
   },
   {
    "jp": "topic:<ruby>山田<rt>やまだ</rt></ruby>さんは|predicate:<ruby>先生<rt>せんせい</rt></ruby>|polite:です。|topic:<ruby>木村<rt>きむら</rt></ruby>さんも|predicate:<ruby>先生<rt>せんせい</rt></ruby>|polite:です。",
-   "id": "Yamada adalah guru.Kimura juga adalah guru."
+   "id": "Yamada adalah guru. Kimura juga adalah guru."
   },
   {
    "jp": "topic:<ruby>木村<rt>きむら</rt></ruby>さんも|predicate:<ruby>日本人<rt>にほんじん</rt></ruby>|polite:です。",
