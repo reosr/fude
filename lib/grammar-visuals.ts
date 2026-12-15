@@ -5815,6 +5815,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "44:2": {
     exampleRole: "modifier",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 大きい", [s("大きい", "modifier"), s(" → "), s("大きくします。", "predicate")]),
+      formulaRow("Contoh pembentukan: 静か", [s("静か", "modifier"), s(" → "), s("静かにします。", "predicate")]),
+      formulaRow("Contoh pembentukan: きれい", [s("きれい", "modifier"), s(" → "), s("きれいにします。", "predicate")]),
       formulaRow("Mengubah [KS]-i", [
         s("KB + を + [KS]-i (hilangkan い)", "object"),
         s(" + く + します", "predicate"),
@@ -6010,6 +6013,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "48:2": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書かせられる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読む", [s("読む", "action"), s(" → "), s("読まされる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べさせられる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来させられる。", "predicate")]),
       formulaRow("Rumus inti", [
         s("KB1 は", "topic"),
         s(" + KB2 に", "subject"),
@@ -6040,6 +6047,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "49:2": {
     exampleRole: "polite",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 読む", [s("読みます", "action"), s(" → "), s("読み", "action"), s(" → "), s("お読みになります。", "predicate")]),
+      formulaRow("Contoh pembentukan: 書く", [s("書きます", "action"), s(" → "), s("書き", "action"), s(" → "), s("お書きになります。", "predicate")]),
+      formulaRow("Contoh pembentukan: 帰る", [s("帰ります", "action"), s(" → "), s("帰り", "action"), s(" → "), s("お帰りになります。", "predicate")]),
       formulaRow("Kata kerja Jepang", [
         s("お + KKp", "action"),
         s(" + になります", "polite"),
@@ -6064,6 +6074,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "49:4": {
     exampleRole: "polite",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 待つ", [s("待ちます", "action"), s(" → "), s("待ち", "action"), s(" → "), s("お待ちください。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読む", [s("読みます", "action"), s(" → "), s("読み", "action"), s(" → "), s("お読みください。", "predicate")]),
+      formulaRow("Contoh pembentukan: 座る", [s("座ります", "action"), s(" → "), s("座り", "action"), s(" → "), s("お座りください。", "predicate")]),
       formulaRow("Kata kerja Jepang", [s("お + Vます-stem", "action")]),
       formulaRow("Kata benda turunan kata kerja", [s("ご + N verbal", "action")]),
       formulaRow("Permintaan hormat", [s(" + ください", "polite")]),
@@ -6081,6 +6094,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "50:1": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 待つ", [s("待ちます", "action"), s(" → "), s("待ち", "action"), s(" → "), s("お待ちします。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読む", [s("読みます", "action"), s(" → "), s("読み", "action"), s(" → "), s("お読みします。", "predicate")]),
+      formulaRow("Contoh pembentukan: 確認する", [s("確認します", "action"), s(" → "), s("ご確認します。", "predicate")]),
       formulaRow("Kata kerja Jepang", [s("お + Vます-stem", "action")]),
       formulaRow("Kata benda turunan kata kerja", [s("ご + N verbal", "action")]),
       formulaRow("Tindakan pembicara", [s(" + します", "polite")]),

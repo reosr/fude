@@ -807,7 +807,9 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
     // Partikel berdiri secara tata bahasa, tetapi secara visual menempel pada kata sebelumnya.
     // Romaji tetap diberi spasi oleh tokenizer/segmentRomaji agar terbaca "kodomo ga".
     const leadingParticle = segment.text.match(/^\s*(?:\+\s*)?(から|まで|より|だけ|しか|は|が|を|に|へ|で|と|も|の|や)([。．、，,.!?！？]*)(?=\s|$)/u);
-    if (last && leadingParticle && plainText(last.text).trim()) {
+    // Segmen の hasil pemisahan (relation, split) tetap berdiri sendiri dengan warnanya.
+    const isSplitNoParticle = segment.role === "relation" && segment.split && plainText(segment.text).trim().startsWith("の");
+    if (last && leadingParticle && !isSplitNoParticle && plainText(last.text).trim()) {
       last.text += leadingParticle[1] + leadingParticle[2];
       if (segment.note && !last.note) last.note = segment.note;
       const remaining = segment.text.slice(leadingParticle[0].length);
