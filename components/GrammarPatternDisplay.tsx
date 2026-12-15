@@ -31,6 +31,8 @@ export type GrammarRole =
   | "modifier";
 
 export type GrammarColorSegment = {
+  /** Kata beserta partikel/akhirannya tetap satu blok (です／か tidak dipisah). */
+  whole?: boolean;
   text: string;
   role?: GrammarRole;
   /** Catatan khusus blok ini, tampil di tooltip (mis. arti blok atau alasan pemilihan kata). */
@@ -430,7 +432,7 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
 /** Gabungkan segmen sejenis yang bersebelahan, dan tempelkan です／ます ke kata sebelumnya. */
 function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
   const out: GrammarColorSegment[] = [];
-  for (const segment of segments.flatMap(splitQuestionMark)) {
+  for (const segment of segments.flatMap((segment) => (segment.whole ? [segment] : splitQuestionMark(segment)))) {
     const last = out[out.length - 1];
     // です + か (blok terpisah) → satu blok ですか bertanda tanya.
     if (last?.role === "polite" && segment.role === "qmark" && segment.text.trim() === "か") {
@@ -1370,8 +1372,8 @@ export default function GrammarPatternDisplay({
 
   const formulaAbbr = useMemo(
     () => formulaAbbreviations([
-      // Rumus versi pemula tidak memakai singkatan, jadi rumus lama tidak dihitung.
-      ...(visual?.formulaGuide ? [] : [
+      // Jika ada rumus versi pemula, keterangan singkatan diambil dari rumus itu.
+      ...(visual?.formulaGuide ? visual.formulaGuide.flatMap((row) => row.japanese ?? []) : [
         ...(visual?.formulaSegments ?? []),
         ...(visual?.formulaRows?.flatMap((row) => row.segments) ?? []),
         ...(visual?.formulaChoice?.prefix ?? []),
