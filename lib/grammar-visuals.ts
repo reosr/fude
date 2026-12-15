@@ -4318,6 +4318,13 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   },
   "14:0": {
     exampleRole: "action",
+    formulaRows: [
+      formulaRow("Contoh pembentukan: 行く", [s("行く", "action"), s(" → "), s("行って。", "predicate")]),
+      formulaRow("Contoh pembentukan: 飲む", [s("飲む", "action"), s(" → "), s("飲んで。", "predicate")]),
+      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書いて。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べて。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来て。", "predicate")]),
+    ],
     formulaTables: [MINNA_TE_FORM_TABLE],
   },
   "14:1": {
@@ -4331,11 +4338,6 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "14:3": {
     exampleRole: "action",
     formulaRows: [
-      formulaRow("Contoh pembentukan: 行く", [s("行く", "action"), s(" → "), s("行って。", "predicate")]),
-      formulaRow("Contoh pembentukan: 飲む", [s("飲む", "action"), s(" → "), s("飲んで。", "predicate")]),
-      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書いて。", "predicate")]),
-      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べて。", "predicate")]),
-      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来て。", "predicate")]),
       formulaRow("Positif", [s("Vて", "action"), s(" + います", "action")]),
       formulaRow("Pertanyaan", [s("Vて", "action"), s(" + います", "action"), s("か", "question")]),
       formulaRow("Negatif", [s("Vて", "action"), s(" + いません", "action")]),
