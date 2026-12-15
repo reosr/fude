@@ -6,6 +6,7 @@ import { toHiragana } from "wanakana";
 import audioIndexData from "@/data/irodori-vocab-audio-index.json";
 import AudioButton from "@/components/AudioButton";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
+import { kanaToRomaji } from "@/lib/kana-romaji";
 
 type AudioIndex = Record<string, Record<string, string>>;
 const audioIndex = audioIndexData as AudioIndex;
@@ -48,6 +49,26 @@ function getKanaReading(value: string): string {
 function getUniqueAudio(urls: Array<string | undefined>): string | undefined {
   const unique = [...new Set(urls.filter((url): url is string => Boolean(url)))];
   return unique.length === 1 ? unique[0] : undefined;
+}
+
+function romajiKey(value: string): string {
+  return kanaToRomaji(value)
+    .toLowerCase()
+    .replace(/ā/gi, "aa")
+    .replace(/ī/gi, "ii")
+    .replace(/ū/gi, "uu")
+    .replace(/ē/gi, "ei")
+    .replace(/ō/gi, "ou")
+    .replace(/[^a-z]/g, "");
+}
+
+function entryRomajiKey(key: string): string {
+  try {
+    const [, kana] = JSON.parse(key) as [string, string];
+    return kana ? romajiKey(toHiragana(kana)) : "";
+  } catch {
+    return "";
+  }
 }
 
 export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
