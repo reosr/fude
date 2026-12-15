@@ -4246,6 +4246,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "12:0": {
     exampleRole: "predicate",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 高い", [s("高い", "modifier"), s(" → "), s("高かったです。", "predicate")]),
+      formulaRow("Contoh pembentukan: 安い", [s("安い", "modifier"), s(" → "), s("安くなかったです。", "predicate")]),
+      formulaRow("Contoh pembentukan: 静か", [s("静か", "modifier"), s(" → "), s("静かでした。", "predicate")]),
+      formulaRow("Contoh pembentukan: 学生", [s("学生", "subject"), s(" → "), s("学生でした。", "predicate")]),
       formulaRow("[KS]-i positif lampau", [s("[KS]-i", "modifier"), s("い → かったです", "predicate")]),
       formulaRow("[KS]-i negatif lampau", [s("[KS]-i", "modifier"), s("い → くなかったです", "predicate")]),
       formulaRow("[KS]-na positif lampau", [s("[KS]-na", "modifier"), s(" + でした", "predicate")]),
@@ -4292,6 +4296,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "13:1": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 行く", [s("行きます", "action"), s(" → "), s("行き", "action"), s(" → "), s("行きたいです。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べます", "action"), s(" → "), s("食べ", "action"), s(" → "), s("食べたいです。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来ます", "action"), s(" → "), s("来", "action"), s(" → "), s("来たいです。", "predicate")]),
       formulaRow("Bentuk positif", [s("pangkal Vます", "action"), s("たいです", "predicate")]),
       formulaRow("Bentuk negatif", [s("pangkal Vます", "action"), s("たくないです", "predicate")]),
       formulaRow("Bentuk lampau", [s("pangkal Vます", "action"), s("たかったです／たくなかったです", "predicate")]),
@@ -4324,6 +4331,11 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "14:3": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 行く", [s("行く", "action"), s(" → "), s("行って。", "predicate")]),
+      formulaRow("Contoh pembentukan: 飲む", [s("飲む", "action"), s(" → "), s("飲んで。", "predicate")]),
+      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書いて。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べて。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来て。", "predicate")]),
       formulaRow("Positif", [s("Vて", "action"), s(" + います", "action")]),
       formulaRow("Pertanyaan", [s("Vて", "action"), s(" + います", "action"), s("か", "question")]),
       formulaRow("Negatif", [s("Vて", "action"), s(" + いません", "action")]),
@@ -4490,6 +4502,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "18:0": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 行く", [s("行きます", "action"), s(" → "), s("行く。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べます", "action"), s(" → "), s("食べる。", "predicate")]),
+      formulaRow("Contoh pembentukan: する", [s("します", "action"), s(" → "), s("する。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来ます", "action"), s(" → "), s("来る。", "predicate")]),
       formulaRow("Kemampuan berupa kata benda", [
         s("KB1 は", "topic"),
         s(" + "),
@@ -4580,6 +4596,11 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "19:0": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 買う", [s("買う", "action"), s(" → "), s("買った。", "predicate")]),
+      formulaRow("Contoh pembentukan: 飲む", [s("飲む", "action"), s(" → "), s("飲んだ。", "predicate")]),
+      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書いた。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べた。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来た。", "predicate")]),
       formulaRow("Kelompok I", [s("う・つ・る → った", "action"), s("／ む・ぶ・ぬ → んだ", "action")]),
       formulaRow("Kelompok I", [s("く → いた (行く → 行った)", "action"), s("／ ぐ → いだ ／ す → した", "action")]),
       formulaRow("Kelompok II", [s("る → た", "action")]),
@@ -4971,6 +4992,11 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "27:0": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書ける。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読む", [s("読む", "action"), s(" → "), s("読める。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べられる。", "predicate")]),
+      formulaRow("Contoh pembentukan: する", [s("する", "action"), s(" → "), s("できる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来られる。", "predicate")]),
       formulaRow("Kelompok I", [s("bunyi akhir baris う → baris え + る", "action")]),
       formulaRow("Kelompok II", [s("hilangkan る + られる", "action")]),
       formulaRow("Kelompok III", [s("する → できる ／ 来る → 来られる", "action")]),
@@ -5005,6 +5031,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "28:0": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 読む", [s("読みます", "action"), s(" → "), s("読みながら", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べます", "action"), s(" → "), s("食べながら", "predicate")]),
+      formulaRow("Contoh pembentukan: 寝る", [s("寝ます", "action"), s(" → "), s("寝ながら", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来ます（きます）", "action"), s(" → "), s("来ながら（きながら）", "predicate")]),
       formulaRow("Kegiatan pendamping", [s("pangkal Vます", "action"), s(" + ながら", "relation")]),
       formulaRow("Kegiatan utama", [s("kata kerja utama", "action")]),
       formulaRow("Subjek", [s("umumnya sama untuk kedua kegiatan", "topic")]),
@@ -5122,6 +5152,11 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "31:0": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書こう。", "predicate")]),
+      formulaRow("Contoh pembentukan: 飲む", [s("飲む", "action"), s(" → "), s("飲もう。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べよう。", "predicate")]),
+      formulaRow("Contoh pembentukan: する", [s("する", "action"), s(" → "), s("しよう。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来よう。", "predicate")]),
       formulaRow("Kelompok I", [s("bunyi baris い → baris お + う", "action")]),
       formulaRow("Kelompok II", [s("pangkal bentuk ます + よう", "action")]),
       formulaRow("Kelompok III", [s("する → しよう ／ 来る → 来よう", "action")]),
@@ -5306,6 +5341,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "35:0": {
     exampleRole: "reason",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 行く", [s("行く", "action"), s(" → "), s("行けば。", "predicate")]),
+      formulaRow("Contoh pembentukan: 飲む", [s("飲む", "action"), s(" → "), s("飲めば。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べれば。", "predicate")]),
+      formulaRow("Contoh pembentukan: 高い", [s("高い", "modifier"), s(" → "), s("高ければ。", "predicate")]),
       formulaRow("Rumus inti", [
         s("KK bentuk ば", "reason"),
         s(" + klausa utama", "predicate"),
@@ -5379,6 +5418,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "37:0": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書かれる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読む", [s("読む", "action"), s(" → "), s("読まれる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べられる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来られる。", "predicate")]),
       formulaRow("Rumus inti", [
         s("KB1 は", "topic"),
         s(" + KB2 に", "subject"),
@@ -5684,6 +5727,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "43:0": {
     exampleRole: "predicate",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 行く", [s("行きます", "action"), s(" → "), s("行き", "action"), s(" → "), s("行きそうです。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読む", [s("読みます", "action"), s(" → "), s("読み", "action"), s(" → "), s("読みそうです。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べます", "action"), s(" → "), s("食べ", "action"), s(" → "), s("食べそうです。", "predicate")]),
       formulaRow("Rumus inti", [
         s("KKp", "action"),
         s(" + そうです", "predicate"),
@@ -5698,6 +5744,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "43:1": {
     exampleRole: "predicate",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 高い", [s("高い", "modifier"), s(" → "), s("高そうです。", "predicate")]),
+      formulaRow("Contoh pembentukan: 静か", [s("静か", "modifier"), s(" → "), s("静かそうです。", "predicate")]),
+      formulaRow("Contoh pembentukan: いい", [s("いい", "modifier"), s(" → "), s("よさそうです。", "predicate")]),
       formulaRow("[KS]-i", [
         s("[KS]-i (buang い)", "modifier"),
         s(" + そうです", "predicate"),
@@ -5738,6 +5787,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "44:0": {
     exampleRole: "modifier",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 食べる", [s("食べます", "action"), s(" → "), s("食べ", "action"), s(" → "), s("食べすぎます。", "predicate")]),
+      formulaRow("Contoh pembentukan: 高い", [s("高い", "modifier"), s(" → "), s("高すぎます。", "predicate")]),
+      formulaRow("Contoh pembentukan: 静か", [s("静か", "modifier"), s(" → "), s("静かすぎます。", "predicate")]),
       formulaRow("Kata kerja", [s("Vます-stem", "action")]),
       formulaRow("[KS]-i", [s("[KS]-i − い", "modifier")]),
       formulaRow("[KS]-na", [s("[KS]-na", "modifier")]),
@@ -5748,6 +5800,9 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "44:1": {
     exampleRole: "predicate",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 読む", [s("読みます", "action"), s(" → "), s("読み", "action"), s(" → "), s("読みやすいです。", "predicate")]),
+      formulaRow("Contoh pembentukan: 書く", [s("書きます", "action"), s(" → "), s("書き", "action"), s(" → "), s("書きにくいです。", "predicate")]),
+      formulaRow("Contoh pembentukan: 覚える", [s("覚えます", "action"), s(" → "), s("覚え", "action"), s(" → "), s("覚えやすいです。", "predicate")]),
       formulaRow("Rumus inti", [
         s("KKp", "action"),
         s(" + やすい／にくい", "predicate"),
@@ -5928,6 +5983,10 @@ const MINNA_ADDITIONAL_VISUALS: Record<string, MinnaAutoVisualConfig> = {
   "48:0": {
     exampleRole: "action",
     formulaRows: [
+      formulaRow("Contoh pembentukan: 書く", [s("書く", "action"), s(" → "), s("書かせる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 読む", [s("読む", "action"), s(" → "), s("読ませる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 食べる", [s("食べる", "action"), s(" → "), s("食べさせる。", "predicate")]),
+      formulaRow("Contoh pembentukan: 来る", [s("来る", "action"), s(" → "), s("来させる。", "predicate")]),
       formulaRow("Kelompok I", [s("bunyi akhir baris う → あ + せる", "action")]),
       formulaRow("Kelompok II", [s("hilangkan る + させる", "action")]),
       formulaRow("Kelompok III", [s("する → させる ／ 来る → 来させる", "action")]),
