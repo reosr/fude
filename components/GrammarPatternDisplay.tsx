@@ -2473,7 +2473,7 @@ export default function GrammarPatternDisplay({
                       contentClassName="block text-center text-sm font-medium leading-7 text-[#F7F3EA] md:text-base md:leading-8 [&_rt]:text-[0.55em]"
                     />
                   </div>
-                )}
+                ) : null}
                 {visual?.formulaTables?.map((table, tableIndex) => (
                   table.layout === "te-form" ? (
                     <TeFormTransformationTable
