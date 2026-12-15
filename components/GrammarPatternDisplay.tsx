@@ -413,6 +413,14 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
   const text = segment.text;
   const trimmed = text.trim();
   if (isQuestionMark(trimmed)) return [{ ...segment, role: "qmark" }];
+  if (segment.role === "qmark" && !/[぀-ヿ㐀-鿿]/u.test(trimmed)) {
+    return [{
+      ...segment,
+      role: "complement",
+      pairId: undefined,
+      note: segment.note ?? "Kata bantu tanya ini ditambahkan dalam bahasa Indonesia. Penanda ですか／か di bahasa Jepang dipasangkan dengan tanda tanya di akhir.",
+    }];
+  }
 
   const lone = trimmed.match(/^か([。．]?)$/);
   if (lone) {
@@ -453,23 +461,55 @@ function splitQuestionMark(segment: GrammarColorSegment): GrammarColorSegment[] 
   return [segment];
 }
 
-/** Pisahkan です／でした dari kata sebelumnya, dan ですか／でしたか sebagai penanda tanya sendiri. */
+/** Pisahkan tanda tanya, です／でした, dan ですか dari kata sebelumnya. */
 function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegment[] {
-  const match = segment.text.match(/(ですか|でしたか|です|でした)([。．.]*)$/u);
+  const text = segment.text;
+
+  // Tanda tanya Indonesia harus menjadi blok tersendiri agar bisa dipasangkan
+  // dengan ですか／か Jepang. Kata bantu seperti "Apakah" bukan padanannya.
+  const mark = text.match(/^(.*\\S)\\s*([?？])\\s*$/u);
+  if (mark) {
+    const prefix: GrammarColorSegment = { ...segment, text: mark[1], whole: true };
+    if (prefix.role === "qmark" && !/[぀-ヿ㐀-鿿]/u.test(prefix.text)) {
+      prefix.role = "complement";
+      delete prefix.pairId;
+      prefix.note ??= "Kata bantu tanya ini ditambahkan dalam bahasa Indonesia. Dalam bahasa Jepang, fungsi pertanyaannya ditandai oleh か／ですか dan dipasangkan dengan tanda tanya di akhir.";
+    }
+    return [
+      prefix,
+      { text: mark[2], role: "qmark", whole: true, split: true },
+    ];
+  }
+
+  const clean = plainText(text).trim();
+  if (/^[?？]$/.test(clean)) return [{ ...segment, role: "qmark" }];
+
+  // "Apakah", "mengapa", dan kata tanya tambahan lain dalam terjemahan
+  // adalah pelengkap, bukan blok yang dipasangkan dengan ですか／か.
+  if (segment.role === "qmark" && !/[぀-ヿ㐀-鿿]/u.test(clean)) {
+    return [{
+      ...segment,
+      role: "complement",
+      pairId: undefined,
+      note: segment.note ?? "Kata bantu tanya ini ditambahkan dalam bahasa Indonesia. Penanda ですか／か di bahasa Jepang dipasangkan dengan tanda tanya di akhir.",
+    }];
+  }
+
+  const match = text.match(/(ですか|でしたか|です|でした)([。．.]*)$/u);
   if (!match || match.index === undefined) return [segment];
 
-  const prefix = segment.text.slice(0, match.index);
+  const prefixText = text.slice(0, match.index);
   const ending = match[0];
   const role: GrammarRole = /か/.test(match[1]) ? "qmark" : "polite";
 
-  // Jika segmen hanya berisi penutup, pairId tetap dipakai untuk mencocokkan
-  // padanan terjemahannya. Jika ada kata sebelumnya, pairId tetap pada kata itu.
-  if (!prefix) {
+  // PairId kata tetap pada kata/frasa Jepang; akhiran fungsi dipasangkan
+  // berdasarkan role dengan tanda tanya atau penutup padanannya.
+  if (!prefixText) {
     return [{ ...segment, text: ending, role, whole: true }];
   }
 
   return [
-    { ...segment, text: prefix, whole: true },
+    { ...segment, text: prefixText, whole: true },
     { text: ending, role, whole: true, split: true, ...(segment.note ? { note: segment.note } : {}) },
   ];
 }
@@ -481,10 +521,10 @@ function mergeSegments(segments: GrammarColorSegment[]): GrammarColorSegment[] {
     segment.whole ? splitWholeCopulaEnding(segment) : splitQuestionMark(segment),
   )) {
     const last = out[out.length - 1];
-    // です + か (blok terpisah) → satu blok ですか bertanda tanya.
-    if (last?.role === "polite" && segment.role === "qmark" && segment.text.trim() === "か") {
+    // です + か (dua segmen) → satu blok ですか bertanda tanya.
+    if (last?.role === "polite" && segment.role === "qmark" && /^か[。．.]*$/u.test(segment.text.trim())) {
       last.role = "qmark";
-      last.text = last.text.trim() + "か";
+      last.text = last.text.trim().replace(/[。．.]*$/u, "") + segment.text.trim();
       continue;
     }
     const sameRole = last && segment.role && last.role === segment.role && !segment.split && !last.pairId && !segment.pairId;
@@ -679,9 +719,9 @@ function analyzeExample(visual?: GrammarExampleVisual): {
   const jpInfo: ChunkInfo[] = jp.map((chunk, index) => {
     if (!chunk.role) return { n: null };
     const nth = (jpByRole.get(chunk.role) ?? []).indexOf(index);
-    const match = chunk.pairId
-      ? idByPairId.get(chunk.pairId)
-      : idByRole.get(chunk.role)?.[nth];
+    const match =
+      (chunk.pairId ? idByPairId.get(chunk.pairId) : undefined) ??
+      idByRole.get(chunk.role)?.[nth];
     return {
       n: jpNumber[index],
       pair: match === undefined ? undefined : plainText(id[match].text),
@@ -692,11 +732,10 @@ function analyzeExample(visual?: GrammarExampleVisual): {
   const idInfo: ChunkInfo[] = id.map((chunk, index) => {
     if (!chunk.role) return { n: null };
     const nth = (idByRole.get(chunk.role) ?? []).indexOf(index);
-    const match = chunk.pairId
-      ? jpByPairId.get(chunk.pairId)
-      : chunk.role === "complement"
-        ? undefined
-        : jpByRole.get(chunk.role)?.[nth];
+    const match = chunk.role === "complement"
+      ? undefined
+      : (chunk.pairId ? jpByPairId.get(chunk.pairId) : undefined) ??
+        jpByRole.get(chunk.role)?.[nth];
     if (match === undefined) {
       hasUnmatched = true;
       return { n: null };
@@ -1614,7 +1653,7 @@ export default function GrammarPatternDisplay({
                             segments={alternative}
                             size="formula"
                             compact
-                            romajiPosition="above"
+                            romajiPosition={alternativeIndex === 0 ? "above" : "below"}
                             scope={"formula-choice-alternative-" + alternativeIndex}
                             link={link}
                             api={api}
