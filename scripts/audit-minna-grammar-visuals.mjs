@@ -300,7 +300,14 @@ if (asJson) {
   if (segmentTextMismatches.length) console.log("Teks segmentasi tidak cocok: " + segmentTextMismatches.length);
 }
 
-const structuralErrors = base.duplicates.length + additional.duplicates.length + wordLevel.duplicates.length + badSegmentRefs.length + invalidColorMappings.length + roleAlignmentErrors.length;
+const structuralErrors =
+  base.duplicates.length +
+  additional.duplicates.length +
+  wordLevel.duplicates.length +
+  badSegmentRefs.length +
+  invalidColorMappings.length +
+  roleAlignmentErrors.length +
+  segmentTextMismatches.length;
 if (checkStructure && structuralErrors > 0) {
   console.error("Audit struktur gagal: " + structuralErrors + " masalah referensi/duplikasi.");
   process.exitCode = 1;
