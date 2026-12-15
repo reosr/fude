@@ -2657,7 +2657,7 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
       {
         label: "Langkah 1 · Minta bantuan halus",
         reuse: ["Bab 14"],
-        japanese: [j("手伝ってくださいませんか。", "action")],
+        japanese: [j("手伝って", "action"), j("くださいませんか。", "polite")],
         translation: [j("Bisakah", "relation"), j(" Anda", "complement"), j(" membantu?", "action")],
       },
       {
@@ -2687,13 +2687,13 @@ export const SENTENCE_BUILDS: Record<string, GrammarSentenceBuild> = {
       {
         label: "Langkah 1 · Minta izin sederhana",
         reuse: ["Bab 14"],
-        japanese: [j("写真を", "object"), j(" 撮ってもいいですか。", "qmark")],
+        japanese: [j("写真を", "object"), j(" 撮って", "action"), j("もいいですか。", "qmark")],
         translation: [j("Bolehkah", "relation"), j(" saya", "complement"), j(" mengambil", "action"), j(" foto?", "object")],
       },
       {
         label: "Langkah 2 · Tambah tempat",
         reuse: ["Bab 5"],
-        japanese: [j("ここで", "location"), j(" 写真を", "object"), j(" 撮ってもいいですか。", "qmark")],
+        japanese: [j("ここで", "location"), j(" 写真を", "object"), j(" 撮って", "action"), j("もいいですか。", "qmark")],
         translation: [j("Bolehkah", "relation"), j(" saya", "complement"), j(" mengambil", "action"), j(" foto", "object"), j(" di sini?", "location")],
       },
       {
