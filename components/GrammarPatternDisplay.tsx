@@ -617,11 +617,6 @@ function splitWholeCopulaEnding(segment: GrammarColorSegment): GrammarColorSegme
 const AMARI_NEGATIVE_PREDICATE =
   /(?:ませんでした|じゃありませんでした|ではありませんでした|じゃありません|ではありません|じゃなかった|ではなかった|じゃない|ではない|なかった|くなかった|くない|なさそう|ません|ない|なくて|なく|ず|ぬ)/u;
 
-const ATTACHED_PARTICLE_SUFFIXES = [
-  "から", "まで", "より", "だけ", "しか",
-  "は", "が", "を", "に", "へ", "で", "と", "も", "の", "や",
-] as const;
-
 const NOT_TRAILING_PARTICLE_WORDS = new Set([
   "この", "その", "あの", "どの", "とても", "いつも", "もの", "こと",
   "なに", "何", "あと", "なんと", "ずっと", "ちょっと", "もっと",
