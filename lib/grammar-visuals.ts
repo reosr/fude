@@ -2286,7 +2286,10 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     }],
   },
   "8:3": {
-    formulaSegments: [s(" とても／あまり", "modifier"), s(" KS", "predicate")],
+    formulaRows: [
+      formulaRow("Bentuk positif", [s("とても + KS positif", "predicate")]),
+      formulaRow("Bentuk negatif", [s("あまり + KS negatif", "predicate")]),
+    ],
     examples: [
       example(
         [
@@ -2310,8 +2313,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Kamar ini", role: "topic" },
-          { text: " tidak terlalu", role: "modifier" },
-          { text: " luas.", role: "predicate" },
+          { text: " tidak terlalu luas.", role: "predicate" },
         ],
       ),
       example(
@@ -2336,8 +2338,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
         ],
         [
           { text: "Film ini", role: "topic" },
-          { text: " tidak terlalu", role: "modifier" },
-          { text: " menarik.", role: "predicate" },
+          { text: " tidak terlalu menarik.", role: "predicate" },
         ],
       ),
     ],
@@ -2689,7 +2690,7 @@ export const MINNA_GRAMMAR_VISUALS: Record<string, GrammarPatternVisual> = {
     examples: [
       example([{text:"私は",role:"topic"},{text:"音楽",role:"subject"},{text:"が",role:"subject"},{text:"好き",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Saya",role:"topic"},{text:" suka",role:"predicate"},{text:" musik.",role:"subject"}]),
       example([{text:"弟は",role:"topic"},{text:"野菜",role:"subject"},{text:"が",role:"subject"},{text:"嫌い",role:"predicate"},{text:"です。",role:"predicate"}],[{text:"Adik laki-laki saya",role:"topic"},{text:" tidak suka",role:"predicate"},{text:" sayuran.",role:"subject"}]),
-      example([{text:"魚は",role:"subject"},{text:"あまり",role:"modifier"},{text:"好きじゃありません。",role:"predicate"}],[{text:"Saya",role:"topic"},{text:" tidak terlalu",role:"modifier"},{text:" suka",role:"predicate"},{text:" ikan.",role:"subject"}]),
+      example([{text:"魚は",role:"subject"},{text:"あまり",role:"modifier"},{text:"好きじゃありません。",role:"predicate"}],[{text:"Saya",role:"topic"},{text:" tidak terlalu suka",role:"predicate"},{text:" ikan.",role:"subject"}]),
           example(
         [
           { text: "私は", role: "topic" },
