@@ -110,21 +110,15 @@ const UNLOCK_CSS = `
 
 /* Seluruh isi modal mengikuti lebar dan tinggi layar, bukan hanya lingkaran hadiah. */
 .ru-content { padding-block: clamp(4px, .9svh, 12px); }
-@media (max-width: 639px) {
-  .ru-content {
-    min-height: calc(100svh - 72px);
-    justify-content: space-between;
-  }
-}
 .ru-header {
-  margin-bottom: clamp(18px, 2.5svh, 24px);
+  margin-bottom: clamp(14px, 2.5svh, 24px);
   font-size: clamp(9px, 2.7vw, 12px);
   letter-spacing: clamp(.18em, 1.12vw, .42em);
 }
 .ru-stage {
   width: min(76vw, 350px, 38svh);
   height: min(76vw, 350px, 38svh);
-  margin-block: 0 clamp(32px, 4svh, 38px);
+  margin-block: 0 clamp(20px, 4svh, 38px);
 }
 .ru-frame-preview {
   width: min(64vw, 224px, 30svh);
@@ -164,12 +158,10 @@ const UNLOCK_CSS = `
   line-height: 1.45;
 }
 .ru-button {
-  position: relative;
-  top: calc(-1 * clamp(44px, 5.5svh, 56px));
   min-width: clamp(168px, 48vw, 192px);
   min-height: clamp(40px, min(7.2svh, 12vw), 48px);
-  margin-top: clamp(12px, 2.7svh, 28px);
-  margin-bottom: clamp(18px, 3svh, 28px);
+  margin-top: clamp(14px, 2.4svh, 24px);
+  margin-bottom: clamp(6px, 1.4svh, 12px);
   padding-block: clamp(9px, 1.7svh, 12px);
   font-size: clamp(10px, 2.8vw, 12px);
 }
@@ -187,14 +179,14 @@ const UNLOCK_CSS = `
     padding-bottom: clamp(10px, 1.8svh, 16px);
   }
   .ru-header { margin-bottom: clamp(12px, 2svh, 16px); }
-  .ru-stage { margin-bottom: clamp(22px, 3.2svh, 28px); }
-  .ru-button { top: calc(-1 * clamp(28px, 4svh, 36px)); }
+  .ru-stage { margin-bottom: clamp(16px, 3.2svh, 28px); }
+  .ru-button { margin-top: clamp(10px, 2svh, 16px); margin-bottom: clamp(4px, 1svh, 8px); }
   .ru-profile-picture { transform: scale(.9); }
 }
 @media (max-height: 520px) {
   .ru-header { margin-bottom: 8px; }
-  .ru-stage { margin-bottom: 16px; }
-  .ru-button { top: -16px; margin-bottom: 10px; }
+  .ru-stage { margin-bottom: 12px; }
+  .ru-button { margin-top: 8px; margin-bottom: 6px; }
   .ru-profile-picture { transform: scale(.78); }
 }
 @media (prefers-reduced-motion: reduce) {
