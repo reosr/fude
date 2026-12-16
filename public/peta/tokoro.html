@@ -83,6 +83,13 @@ h1{margin:2px 0 6px;font:800 clamp(26px,5vw,36px)/1.15 var(--sans);letter-spacin
 .rm .cmp{display:grid;gap:8px}.rm .cmp .t{display:flex;gap:8px;flex-wrap:wrap}
 .rm details{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:10px 14px}
 .rm summary{cursor:pointer;font-weight:700}.rm details p{margin:8px 0 0;color:var(--ink2)}
+
+.rm .wn{display:grid;gap:10px;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--bg)}
+.rm .wn h3{margin:0;font:800 15px var(--sans)}
+.rm .bub{max-width:88%;padding:8px 14px;border-radius:16px;background:var(--surface);border:1px solid var(--line);animation:rmpop .4s both}
+.rm .bub.me{justify-self:end;background:color-mix(in srgb,var(--c-pola) 16%,var(--surface));border-color:var(--accent)}
+.rm .bub .ja{font-size:18px}.rm .bub small{display:block;color:var(--ink2)}
+.rm .tag{justify-self:start;padding:3px 12px;border-radius:99px;font:700 12px var(--sans);color:#fff;background:var(--pola-fill)}
 @keyframes rmpop{from{opacity:0;transform:translateY(10px) scale(.85)}to{opacity:1;transform:none}}
 @media (max-width:560px){.rm{padding:14px}.rm .stg{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.rm *{animation:none!important;transition:none!important}}
@@ -247,6 +254,11 @@ rt{font-size:10px;color:var(--ink2);font-weight:500}
 <div class="fm" id="rmF" aria-live="polite"></div>
 <div class="ex" id="rmE"></div>
 <p class="why" id="rmW"></p>
+<div class="wn"><h3>Kapan harus pakai ところです?</h3>
+<p class="sub" style="margin:0">Pakai pola ini kalau lawan bicara perlu tahu kamu sedang berada di tahap mana pada saat ini. Pilih situasinya:</p>
+<div class="t chips" id="wnC" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+<div id="wnD" style="display:grid;gap:8px" aria-live="polite"></div>
+<details><summary>Kapan jangan pakai?</summary><p>① Kebiasaan atau rutinitas (setiap pagi saya makan roti): pakai bentuk biasa, bukan ところです.<br>② Keadaan yang berlangsung lama atau pengalaman lampau yang sudah lama berlalu: ところです hanya untuk titik waktu sekarang.<br>③ Peristiwa yang terasa baru tapi sudah lewat beberapa hari atau bulan: pakai Vたばかり.</p></details></div>
 <div class="bd"><h3>Susun kalimatnya langkah demi langkah</h3>
 <div class="row" id="rmR"></div><p class="tr2" id="rmI"></p>
 <div class="ctl"><button class="pri" id="rmN">Langkah berikutnya</button><button id="rmP">Putar otomatis</button><button id="rmX">Ulangi</button></div></div>
@@ -1156,6 +1168,22 @@ document.addEventListener("click",e=>{const b=e.target.closest("#rm button");if(
  else if(b.id==="rmX"){stop();step(0)}
  else if(b.id==="rmP"){if(tm){stop();return}step(0);b.textContent="Berhenti";tm=setInterval(()=>{if(n>=P.length){stop();return}step(n+1)},900)}});
 stage(0);step(0);cmp(0);
+})();
+</script>
+
+<script>
+(()=>{
+const $=q=>document.querySelector(q);
+const W=[
+["Ditelepon saat sibuk","Sedang",[["今、何をしていますか。","Sekarang sedang apa?"],["晩ご飯を食べているところです。","Saya sedang makan malam.",1]],"Pakai Vているところ untuk menjelaskan bahwa kamu sedang di tengah kegiatan, misalnya sebagai alasan belum bisa melakukan hal lain."],
+["Ditanya sudah mulai belum","Akan",[["会議はもう始まりましたか。","Apakah rapat sudah dimulai?"],["いいえ、これから始まるところです。","Belum, rapat baru akan dimulai.",1]],"Pakai Vるところ untuk bilang tindakan belum mulai tapi sebentar lagi."],
+["Memberi tahu posisi sekarang","Baru saja",[["今、どこですか。","Sekarang di mana?"],["今、駅に着いたところです。","Saya baru saja tiba di stasiun.",1]],"Pakai Vたところ untuk melaporkan kejadian yang baru selesai saat ini."],
+["Lapor ke atasan","Baru saja",[["資料はできましたか。","Apakah dokumennya sudah jadi?"],["ちょうど今、終わったところです。","Barusan selesai.",1]],"Vたところ cocok untuk melaporkan kemajuan kerja yang baru rampung."]];
+function show(i){const x=W[i];
+ $("#wnC").innerHTML=W.map((a,k)=>`<button data-w="${k}" aria-pressed="${k===i}">${a[0]}</button>`).join("");
+ $("#wnD").innerHTML=x[2].map((l,k)=>`<div class="bub${l[2]?" me":""}" style="animation-delay:${k*250}ms"><div class="ja" lang="ja">${l[0]}</div><small>${l[1]}</small></div>`).join("")+`<span class="tag">${x[1]}</span><p class="why" style="margin:0">${x[3]}</p>`}
+document.addEventListener("click",e=>{const b=e.target.closest("#wnC button");if(b)show(+b.dataset.w)});
+show(0);
 })();
 </script>
 </body></html>
