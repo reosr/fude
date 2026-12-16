@@ -496,7 +496,7 @@ export default function LessonV2({
 
   return (
     <article ref={rootRef} className="lv2">
-      <nav ref={navRef} className="lv2-nav" aria-label="Bagian bab">
+      <nav ref={navRef} className={`lv2-nav${nav.length >= 8 ? " lv2-dense" : ""}`} aria-label="Bagian bab">
         {nav.map((n) => (
           <a key={n.id} href={`#${n.id}`} aria-label={n.label} aria-current={active === n.id} onClick={(e) => goTo(e, n.id)}>
             <span className={n.short ? "lv2-hide-s" : undefined}>{n.label}</span>
