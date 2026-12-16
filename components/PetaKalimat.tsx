@@ -38,10 +38,19 @@ export default function PetaKalimat({ src }: { src: string }) {
 
   // Tinggi iframe mengikuti isinya supaya tidak ada scroll di dalam scroll.
   const fitHeight = () => {
-    const body = frame.current?.contentDocument?.body;
-    if (!body) return;
+    const el = frame.current;
+    const doc = el?.contentDocument;
+    const body = doc?.body;
+    if (!el || !doc || !body) return;
+    // Tinggi sudah diatur dari luar, jadi scrollbar di dalam iframe dimatikan supaya tidak berkedip.
+    doc.documentElement.style.overflow = "hidden";
     observer.current?.disconnect();
-    observer.current = new ResizeObserver(() => setHeight(Math.ceil(body.getBoundingClientRect().height)));
+    observer.current = new ResizeObserver(() => {
+      const next = Math.ceil(body.getBoundingClientRect().height);
+      // Diterapkan langsung tanpa menunggu render React, lalu disimpan di state.
+      el.style.height = `${next}px`;
+      setHeight(next);
+    });
     observer.current.observe(body);
   };
 
