@@ -311,12 +311,6 @@ export function ConjugationLab({ set }: { set: ConjSet }) {
           </span>
         </div>
         <p className="lv2-lab-rule">{current.note}</p>
-        <div className="lv2-lab-steps" aria-hidden="true">
-          {word.stages.map((_, i) => (
-            <span key={i} className={i <= shownStage ? "on" : undefined} />
-          ))}
-        </div>
-        <button type="button" className="lv2-lab-replay" onClick={restart}>Putar ulang</button>
       </div>
     </div>
   );
