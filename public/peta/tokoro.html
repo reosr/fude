@@ -117,6 +117,11 @@ h1{margin:2px 0 6px;font:800 clamp(26px,5vw,36px)/1.15 var(--sans);letter-spacin
 .nv button:hover{transform:translateY(-2px);border-color:var(--accent)}
 .nv button i{font-style:normal;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--pola-fill);color:#fff;font-size:12px}
 .nv button[aria-current=true]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
+
+
+.rm .trk{margin:28px 12px 8px}
+.rm .trk s:first-of-type{transform:none}
+.rm .trk s:last-of-type{transform:translateX(-100%)}
 </style>
 <style>
 .stage{position:relative;padding:4px 0}
@@ -1192,7 +1197,7 @@ function step(k){n=Math.max(0,Math.min(P.length,k));
 function stop(){clearInterval(tm);tm=null;$("#rmP").textContent="Putar otomatis"}
 const C=[["Vたところ","Vたところ: benar-benar baru selesai, sangat dekat dengan saat berbicara."],["Vたばかり","Vたばかり: terasa masih baru menurut pembicara, jadi rentang waktunya bisa lebih panjang."]];
 function cmp(i){$("#rmC").innerHTML=C.map((a,k)=>`<button data-c="${k}" aria-pressed="${k===i}">${a[0]}</button>`).join("");$("#rmCt").textContent=C[i][1]}
-document.addEventListener("click",e=>{const b=e.target.closest("#rm button");if(!b)return;const d=b.dataset;
+document.addEventListener("click",e=>{const b=e.target.closest("#rm button,#s1 button,#s4 button");if(!b)return;const d=b.dataset;
  if(d.s!=null)stage(+d.s);else if(d.c!=null)cmp(+d.c);
  else if(b.id==="rmN"){stop();step(n+1)}
  else if(b.id==="rmX"){stop();step(0)}
