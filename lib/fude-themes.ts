@@ -43,14 +43,10 @@ const FUDE_PROFILE_STORAGE_KEY = "fude_profile";
 
 const THEME_IDS: string[] = FUDE_THEME_OPTIONS.map((theme) => theme.id);
 
-const THEME_META_BACKGROUNDS: Record<string, string> = Object.fromEntries(
-  FUDE_THEME_OPTIONS.map((theme) => [theme.id, theme.background])
-);
-
 // Skrip inline untuk menerapkan tema tersimpan sebelum paint pertama.
 // Tanpa ini, HTML server selalu render data-fude-theme="default", jadi setiap
 // refresh mulai dari tema dasar sampai client effect (FudeThemeManager)
 // mengganti dengan tema yang tersimpan.
 // Baca dari localStorage, validasi ID tema, lalu set atribut html dan
 // perbarui <meta name="theme-color"> agar konsisten dengan FudeThemeManager.
-export const FUDE_THEME_INIT_SCRIPT = `(function(){try{var raw=localStorage.getItem(${JSON.stringify(FUDE_PROFILE_STORAGE_KEY)});if(raw){var p=JSON.parse(raw);var t=p&&p.themeId;if(${JSON.stringify(THEME_IDS)}.indexOf(t)>=0){document.documentElement.setAttribute('data-fude-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',${JSON.stringify(THEME_META_BACKGROUNDS)}[t]||t);}}}}catch(e){}})()`;
+export const FUDE_THEME_INIT_SCRIPT = `(function(){try{var raw=localStorage.getItem(${JSON.stringify(FUDE_PROFILE_STORAGE_KEY)});if(raw){var p=JSON.parse(raw);var t=p&&p.themeId;if(${JSON.stringify(THEME_IDS)}.indexOf(t)>=0){document.documentElement.setAttribute('data-fude-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',${JSON.stringify(THEME_META_COLORS)}[t]||t);}}}}catch(e){}})()`;
