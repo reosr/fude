@@ -184,12 +184,32 @@ rt{font-size:10px;color:var(--ink2);font-weight:500}
 .stage.xs rt,.stage.sm rt{font-size:8.5px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+#qf button,.chips button,.tabs button{border:1px solid var(--line);background:var(--surface2);border-radius:999px;padding:6px 14px;font-weight:600}
+.chips button[aria-pressed=true],.tabs button[aria-pressed=true]{border-color:var(--accent);background:var(--pola-fill);color:#fff}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tl button{border:0;border-top:5px solid var(--line);background:none;padding:8px 2px;font-weight:700;color:var(--ink2)}
+.tl button[aria-pressed=true]{border-color:var(--c-pola);color:var(--ink)}
+.eq{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:8px}
+.eq div{display:grid;justify-items:center;align-content:center;border:1.5px solid var(--rc);background:color-mix(in srgb,var(--rc) 10%,var(--surface));border-radius:12px;padding:8px 14px;animation:pop .45s ease-out}
+.eq small{color:var(--rc);font-weight:700}
+.eq b{font:700 24px/1.8 var(--ja)}
+.res{text-align:center;margin:0;font-weight:700;font-size:18px}
+.opt[data-s=ok]{border-color:var(--c-tindakan)!important;background:color-mix(in srgb,var(--c-tindakan) 25%,var(--surface))!important}
+.opt[data-s=no]{border-color:var(--c-objek)!important;animation:shake .4s}
+.sec ul,.sec p{margin:0}
+</style>
 <main class="wrap">
 <header>
 <p class="eyebrow">Pola ところです</p>
-<h1>Peta terjemahan</h1>
+<h1>Akan, sedang, atau baru saja?</h1>
 <p class="lead">Tiap benang menghubungkan satu blok Jepang dengan kata Indonesia yang mewakilinya. Warna menandai peran kata. Ketuk blok mana pun, putar animasinya, atau coba menghubungkan sendiri di mode Latihan.</p>
 </header>
+<section class="sec"><h2>Rakit rumusnya</h2>
+<p class="dd">Pilih kata kerja, lalu geser tahap waktunya.</p>
+<div class="chips" id="verbs"></div><div class="tl" id="tl"></div>
+<div class="eq" id="eq" aria-live="polite"></div><p class="res" id="res"></p></section>
 <div class="layout">
 <aside class="rail" id="rail" aria-label="Pilih kalimat"></aside>
 <div class="col">
@@ -217,6 +237,8 @@ rt{font-size:10px;color:var(--ink2);font-weight:500}
 <section class="sec" aria-labelledby="oh"><h2 id="oh">Urutan kata</h2><div id="order"></div></section>
 </div>
 </div>
+<section class="sec"><h2>Tebak tahapnya</h2><p id="qz" style="font-weight:600"></p><div class="chips" id="qo"></div><p class="dd" id="qf" aria-live="polite"></p></section>
+<section class="sec"><h2>Catatan penting</h2><div class="chips tabs" id="tabs"></div><div id="tab"></div></section>
 </main>
 <script>
 (()=>{
@@ -1022,4 +1044,36 @@ load(0);
 })();
 </script>
 
+<script>
+(()=>{
+const $=q=>document.querySelector(q),r=(k,t)=>`<ruby>${k}<rt>${t}</rt></ruby>`;
+const V=[["makan",r("食","た")+"べ",["る","ている","た"]],["memasak",r("作","つく"),["る","っている","った"]],["berbicara",r("話","はな"),["す","している","した"]],["membaca",r("読","よ"),["む","んでいる","んだ"]],["menulis",r("書","か"),["く","いている","いた"]],["belajar",r("勉強","べんきょう"),["する","している","した"]]];
+const T=[["Akan","bentuk kamus","hendak"],["Sedang","bentuk ている","sedang"],["Baru saja","bentuk た","baru saja"]];
+let v=0,t=0;
+const box=(c,l,x)=>`<div style="--rc:var(--c-${c})"><small>${l}</small><b lang="ja">${x}</b></div>`;
+function build(){
+ $("#verbs").innerHTML=V.map((x,i)=>`<button data-v="${i}" aria-pressed="${i===v}">${x[0]}</button>`).join("");
+ $("#tl").innerHTML=T.map((x,i)=>`<button data-t="${i}" aria-pressed="${i===t}">${x[0]}</button>`).join("");
+ $("#eq").innerHTML=box("tindakan",T[t][1],V[v][1]+V[v][2][t])+box("pola","pola",'ところ')+box("sopan","penutup","です。");
+ $("#res").textContent=`Saya ${T[t][2]} ${V[v][0]}.`;
+}
+const Q=[["Sepatu sudah dipakai, pintu belum dibuka.",0],["Teman menelepon saat kamu masih mengunyah.",1],["Kereta berhenti, kamu baru menginjak peron.",2],["Air sudah mendidih, mi belum dimasukkan.",0],["Kamu baru menutup laptop setelah tugas rampung.",2]];
+const F=["出かけるところです (hendak)","食べているところです (sedang)","着いたところです (baru saja)"];
+let q=0,done=false;
+function quiz(){done=false;$("#qz").textContent=`${q+1}/${Q.length}. ${Q[q][0]}`;$("#qf").textContent="";
+ $("#qo").innerHTML=F.map((x,i)=>`<button class="opt" data-a="${i}">${x}</button>`).join("")}
+const N=[["Fungsi", "<p>ところです menunjukkan tahap tindakan pada satu titik waktu: belum dimulai, sedang berlangsung, atau baru selesai. Sering ditemani これから, 今, atau ちょうど.</p>"], ["Bedanya dengan ばかり", "<p><b>Vたところ</b>: benar-benar baru selesai.<br><b>Vたばかり</b>: terasa masih baru menurut pembicara, jadi rentang waktunya bisa lebih panjang.</p>"], ["Hindari", "<ul><li>Pilih bentuk kata kerja sesuai tahap: kamus, ている, atau た.</li><li>Jangan menganggap ketiga bentuk ところです memiliki makna waktu yang sama.</li><li>Keterangan waktu membantu memperjelas tahap kegiatan.</li></ul>"]];
+function tab(i){$("#tabs").innerHTML=N.map((x,k)=>`<button data-n="${k}" aria-pressed="${k===i}">${x[0]}</button>`).join("");$("#tab").innerHTML=N[i][1]}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+ if(d.v!=null){v=+d.v;build()}
+ else if(b.parentElement.id==="tl"){t=+d.t;build()}
+ else if(d.n!=null)tab(+d.n);
+ else if(d.a!=null&&!done){const ok=+d.a===Q[q][1];b.dataset.s=ok?"ok":"no";
+  if(ok){done=true;$("#qf").innerHTML=`Tepat! <button data-next="1" class="opt">Soal berikutnya</button>`}else $("#qf").textContent="Belum pas. Cek: sudah mulai, sedang jalan, atau sudah selesai?"}
+ else if(d.next){q=(q+1)%Q.length;quiz()}
+});
+build();quiz();tab(0);
+})();
+</script>
 </body></html>
