@@ -849,7 +849,7 @@ useEffect(() => {
                   }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-40" />
+                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized loading={isTop ? "eager" : "lazy"} aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-40" />
                     <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#1E1D1B] via-[#1E1D1B]/80 to-transparent"></div>
                     <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(30,29,27,0.75)_0%,rgba(30,29,27,0.45)_45%,transparent_75%)]"></div>
                   </div>
@@ -882,7 +882,7 @@ useEffect(() => {
                   }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-30" />
+                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized loading={isTop ? "eager" : "lazy"} aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-30" />
                     <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#1A1918] via-[#1A1918]/90 to-transparent"></div>
                     <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(26,25,24,0.75)_0%,rgba(26,25,24,0.45)_45%,transparent_75%)]"></div>
                   </div>
