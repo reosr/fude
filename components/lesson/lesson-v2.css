@@ -201,18 +201,26 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
   .lv2-nav{margin-top:-3.75rem;padding-top:3.75rem;pointer-events:none}
   .lv2-nav a{pointer-events:auto}
 }
-/* HP: tab topik singkat bisa digeser ke samping; sub-tab ditumpuk ke bawah */
+/* HP: semua tab dan isi materi tampil tanpa geser ke samping */
 @media (max-width:39.99rem){
-  .lv2-nav{--b:.7rem;gap:.35rem}
-  .lv2-nav a{flex:none;text-align:center;font-size:.82rem;padding:1rem .35rem}
-  .lv2-nav.lv2-dense a{font-size:.76rem;padding:1rem .25rem}
+  .lv2-nav{--b:.7rem;gap:.05rem .55rem;flex-wrap:wrap;overflow-x:visible;padding-bottom:.2rem}
+  .lv2-nav a{flex:none;text-align:center;font-size:.78rem;line-height:1.25;padding:.42rem .05rem}
+  .lv2-nav.lv2-dense a{font-size:.74rem}
 
-  /* rumus di HP: label di atas, chip dalam satu baris (tidak turun ke bawah) */
+  /* rumus di HP: label di atas, chip mengecil supaya baris contoh tetap rapi */
   .lv2-frow{grid-template-columns:1fr;gap:.25rem;align-items:start;padding:.3rem 0}
   .lv2-flabel{font-size:.76rem;line-height:1.35}
-  .lv2-frow > span:last-child{display:flex;flex-wrap:nowrap;align-items:center;gap:.22rem;min-width:0;overflow-x:auto;scrollbar-width:none;padding:.05rem 0}
-  .lv2-frow > span:last-child::-webkit-scrollbar{display:none}
-  .lv2-chip{flex:none;white-space:nowrap;font-size:.9rem;line-height:1.4;padding:.18rem .4rem;margin:0}
+  .lv2-frow > span:last-child{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem;min-width:0;padding:.05rem 0}
+  .lv2-chip{flex:none;white-space:nowrap;font-size:.84rem;line-height:1.4;padding:.16rem .36rem;margin:0}
+
+  /* tabel di HP: kolom boleh turun baris, tidak ada yang tersembunyi di samping */
+  .lv2-table{overflow-x:visible}
+  .lv2-table table{font-size:.78rem}
+  .lv2-table th{font-size:.62rem;line-height:1.3;letter-spacing:0;padding:.45rem .3rem;white-space:normal;vertical-align:bottom}
+  .lv2-table td{font-size:.78rem;line-height:1.55;padding:.45rem .3rem;overflow-wrap:anywhere}
+  .lv2-table td:first-child{white-space:normal}
+  .lv2-table-title{font-size:.72rem;line-height:1.4;padding:.55rem .45rem 0}
+  .lv2-table-note{font-size:.8rem;line-height:1.6;padding:.45rem .45rem .6rem}
 
   .lv2-tabs{flex-direction:column;gap:0;overflow:visible;border-bottom:0;border-left:1px solid var(--line)}
   .lv2-tabs button{max-width:none;width:100%;white-space:normal;overflow:visible;text-overflow:clip;text-align:left;
