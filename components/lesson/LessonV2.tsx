@@ -55,6 +55,24 @@ const html = (value: string) =>
   addRubyFromReadingIndex(addRubyFromParentheticalReadings(formatGrammarNotation(value)));
 const cssVar = (name: string, value: number) => ({ [name]: value }) as CSSProperties;
 
+/* topik singkat dari pola materi untuk menu bab */
+function topicLabel(g: LearningGrammarEntry, index: number): string {
+  const raw = (g.displayPattern ?? g.pattern ?? "").split(/\s*—\s*/)[0];
+  const clean = raw
+    .replace(/<[^>]+>/g, "")
+    .replace(/【[^】]*】/g, "")
+    .replace(/（[^）]*）/g, "")
+    .replace(/\([^)]*\)/g, "")
+    .replace(/^(Pengayaan|Ungkapan pendukung|Fondasi[^:：]*)\s*[:：]\s*/i, "")
+    .replace(/Kata Kerja/g, "KK")
+    .replace(/Kata Benda/g, "KB")
+    .replace(/Kata Sifat/g, "KS")
+    .replace(/Kalimat bentuk biasa/g, "Kalimat biasa")
+    .replace(/\s+/g, " ")
+    .trim();
+  return clean || `Materi ${index + 1}`;
+}
+
 /* ---------- widget interaktif per materi: tambah baris baru untuk bab lain ---------- */
 function getWidget(bab: number, index: number): ReactNode {
   if (bab === 5 && index === 0) return <DirectionDiagram />;
@@ -780,9 +798,9 @@ export default function LessonV2({
   const [active, setActive] = useState("lv2-vocab");
 
   const nav = useMemo(() => {
-    const items: { id: string; label: string; short?: string }[] = [{ id: "lv2-vocab", label: "Kosakata" }];
-    babData.grammar.forEach((_, i) => items.push({ id: `lv2-m${i}`, label: `Materi ${i + 1}`, short: `M${i + 1}` }));
-    if (babData.vocabLessons?.length) items.push({ id: "lv2-usage", label: "Pemakaian Kosakata", short: "Pakai" });
+    const items: { id: string; label: string }[] = [{ id: "lv2-vocab", label: "Kosakata" }];
+    babData.grammar.forEach((g, i) => items.push({ id: `lv2-m${i}`, label: topicLabel(g, i) }));
+    if (babData.vocabLessons?.length) items.push({ id: "lv2-usage", label: "Pemakaian Kosakata" });
     if (babData.learningConclusion) items.push({ id: "lv2-end", label: "Ringkasan" });
     return items;
   }, [babData.grammar, babData.learningConclusion, babData.vocabLessons]);
@@ -853,10 +871,9 @@ export default function LessonV2({
   }, [nav]);
 
   // klik menu: gulir halus, bukan lompat
-  const goTo = (e: ReactMouseEvent<HTMLAnchorElement>, id: string) => {
+  const scrollToSection = (id: string) => {
     const target = document.getElementById(id);
     if (!target) return;
-    e.preventDefault();
     setActive(id);
     const navH = navRef.current?.offsetHeight ?? 48;
     const stickyTop = navRef.current ? parseFloat(getComputedStyle(navRef.current).top) || 0 : 0;
@@ -879,19 +896,30 @@ export default function LessonV2({
     };
     requestAnimationFrame(step);
   };
+  const goTo = (e: ReactMouseEvent<HTMLAnchorElement>, id: string) => {
+    e.preventDefault();
+    scrollToSection(id);
+  };
 
   const number = babData.chapterNumber ?? babData.bab;
   const subjectNote = getSubjectOmissionNote(babData.level, Number(babData.bab));
 
   return (
     <article ref={rootRef} className="lv2">
-      <nav ref={navRef} className={`lv2-nav${nav.length >= 8 ? " lv2-dense" : ""}`} aria-label="Bagian bab">
+      <nav ref={navRef} className={`lv2-nav${nav.length >= 8 ? " lv2-dense" : ""}${nav.length > 12 ? " lv2-nav-many" : ""}`} aria-label="Bagian bab">
         {nav.map((n) => (
           <a key={n.id} href={`#${n.id}`} aria-label={n.label} aria-current={active === n.id} onClick={(e) => goTo(e, n.id)}>
-            <span className={n.short ? "lv2-hide-s" : undefined}>{n.label}</span>
-            {n.short && <span className="lv2-ns" aria-hidden>{n.short}</span>}
+            {n.label}
           </a>
         ))}
+        <div className="lv2-nav-m">
+          <label htmlFor="lv2-topic-select">Topik</label>
+          <select id="lv2-topic-select" value={active} onChange={(e) => scrollToSection(e.target.value)} aria-label="Pilih topik materi">
+            {nav.map((n) => (
+              <option key={n.id} value={n.id}>{n.label}</option>
+            ))}
+          </select>
+        </div>
         <span ref={indRef} className="lv2-ind" aria-hidden />
         <span ref={progRef} className="lv2-prog" />
       </nav>

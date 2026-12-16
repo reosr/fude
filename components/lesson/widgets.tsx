@@ -238,7 +238,8 @@ export const CONJ_FORMS: Record<ConjFormId, { label: string; tab: string; hint: 
 
 const CONJ_FORM_ORDER: ConjFormId[] = ["dict", "te", "nai", "ta", "potential", "volitional", "passive", "causative"];
 
-type GodanRule = {
+type GodanStemRule = {
+  dict: string;
   te: string;
   ta: string;
   nai: string;
@@ -251,80 +252,94 @@ type GodanRule = {
   oRow: string;
 };
 
-const GODAN_ENDINGS: Record<string, GodanRule> = {
-  う: { te: "って", ta: "った", nai: "わない", potential: "える", volitional: "おう", passive: "われる", causative: "わせる", aRow: "わ", eRow: "え", oRow: "お" },
-  く: { te: "いて", ta: "いた", nai: "かない", potential: "ける", volitional: "こう", passive: "かれる", causative: "かせる", aRow: "か", eRow: "け", oRow: "こ" },
-  ぐ: { te: "いで", ta: "いだ", nai: "がない", potential: "げる", volitional: "ごう", passive: "がれる", causative: "がせる", aRow: "が", eRow: "げ", oRow: "ご" },
-  す: { te: "して", ta: "した", nai: "さない", potential: "せる", volitional: "そう", passive: "される", causative: "させる", aRow: "さ", eRow: "せ", oRow: "そ" },
-  つ: { te: "って", ta: "った", nai: "たない", potential: "てる", volitional: "とう", passive: "たれる", causative: "たせる", aRow: "た", eRow: "て", oRow: "と" },
-  ぬ: { te: "んで", ta: "んだ", nai: "なない", potential: "ねる", volitional: "のう", passive: "なれる", causative: "なせる", aRow: "な", eRow: "ね", oRow: "の" },
-  ぶ: { te: "んで", ta: "んだ", nai: "ばない", potential: "べる", volitional: "ぼう", passive: "ばれる", causative: "ばせる", aRow: "ば", eRow: "べ", oRow: "ぼ" },
-  む: { te: "んで", ta: "んだ", nai: "まない", potential: "める", volitional: "もう", passive: "まれる", causative: "ませる", aRow: "ま", eRow: "め", oRow: "も" },
-  る: { te: "って", ta: "った", nai: "らない", potential: "れる", volitional: "ろう", passive: "られる", causative: "らせる", aRow: "ら", eRow: "れ", oRow: "ろ" },
+// Aturan dari batang bentuk ます (書き, 飲み, 買い, ...).
+const GODAN_STEM_RULES: Record<string, GodanStemRule> = {
+  き: { dict: "く", te: "いて", ta: "いた", nai: "かない", potential: "ける", volitional: "こう", passive: "かれる", causative: "かせる", aRow: "か", eRow: "け", oRow: "こ" },
+  ぎ: { dict: "ぐ", te: "いで", ta: "いだ", nai: "がない", potential: "げる", volitional: "ごう", passive: "がれる", causative: "がせる", aRow: "が", eRow: "げ", oRow: "ご" },
+  し: { dict: "す", te: "して", ta: "した", nai: "さない", potential: "せる", volitional: "そう", passive: "される", causative: "させる", aRow: "さ", eRow: "せ", oRow: "そ" },
+  ち: { dict: "つ", te: "って", ta: "った", nai: "たない", potential: "てる", volitional: "とう", passive: "たれる", causative: "たせる", aRow: "た", eRow: "て", oRow: "と" },
+  に: { dict: "ぬ", te: "んで", ta: "んだ", nai: "なない", potential: "ねる", volitional: "のう", passive: "なれる", causative: "なせる", aRow: "な", eRow: "ね", oRow: "の" },
+  び: { dict: "ぶ", te: "んで", ta: "んだ", nai: "ばない", potential: "べる", volitional: "ぼう", passive: "ばれる", causative: "ばせる", aRow: "ば", eRow: "べ", oRow: "ぼ" },
+  み: { dict: "む", te: "んで", ta: "んだ", nai: "まない", potential: "める", volitional: "もう", passive: "まれる", causative: "ませる", aRow: "ま", eRow: "め", oRow: "も" },
+  り: { dict: "る", te: "って", ta: "った", nai: "らない", potential: "れる", volitional: "ろう", passive: "られる", causative: "らせる", aRow: "ら", eRow: "れ", oRow: "ろ" },
+  い: { dict: "う", te: "って", ta: "った", nai: "わない", potential: "える", volitional: "おう", passive: "われる", causative: "わせる", aRow: "わ", eRow: "え", oRow: "お" },
 };
+
+const masuStem = (v: Verb) => v.masu.slice(0, -2);
 
 const masuNote = (v: Verb) =>
   v.dict === "来る" ? "Bentuk sopan. Dibaca きます." : v.dict === "する" ? "Bentuk sopan dari する." : `Bentuk sopan: ${v.dict} + ます.`;
 
-const dictNote = (v: Verb) =>
-  v.dict === "来る" ? "Buang ます → bentuk kamus 来る (dibaca くる)." : "Buang ます → bentuk kamus.";
+const stemNote = (v: Verb) => {
+  const stem = masuStem(v);
+  if (v.dict === "来る") return "Buang ます → 来 (dibaca き).";
+  return `Buang ます → ${stem} (batang bentuk ます).`;
+};
+
+function dictStage(v: Verb): ConjStage {
+  const stem = masuStem(v);
+  if (v.group === 1) {
+    const ending = stem.slice(-1);
+    const rule = GODAN_STEM_RULES[ending];
+    if (!rule) return { text: v.dict, note: "Bentuk kamus." };
+    return { text: stem.slice(0, -1) + rule.dict, note: `Akhiran ${ending} berubah menjadi ${rule.dict} → bentuk kamus.` };
+  }
+  if (v.group === 2) return { text: stem + "る", note: "Tambahkan る → bentuk kamus." };
+  if (v.dict === "来る") return { text: "来る", note: "Ubah 来 (き) menjadi 来る (dibaca くる) → bentuk kamus." };
+  return { text: stem.slice(0, -1) + "する", note: "Ubah し menjadi する → bentuk kamus." };
+}
 
 function conjugate(v: Verb, form: TargetForm): ConjStage {
-  const { dict } = v;
+  const stem = masuStem(v);
 
   if (v.group === 1) {
-    const ending = dict.slice(-1);
-    const stem = dict.slice(0, -1);
-    const rule = GODAN_ENDINGS[ending];
-    if (!rule) return { text: dict, note: "Akhiran belum dikenali." };
+    const ending = stem.slice(-1);
+    const base = stem.slice(0, -1);
+    const rule = GODAN_STEM_RULES[ending];
+    if (!rule) return { text: v.dict, note: "Akhiran belum dikenali." };
     if (form === "te") {
-      if (dict === "行く") return { text: "行って", note: "Pengecualian: 行く berubah menjadi 行って." };
-      return { text: stem + rule.te, note: `Akhiran ${ending} berubah menjadi ${rule.te}.` };
+      if (v.dict === "行く") return { text: "行って", note: "Pengecualian: 行き berubah menjadi 行って." };
+      return { text: base + rule.te, note: `Akhiran ${ending} berubah menjadi ${rule.te}.` };
     }
     if (form === "ta") {
-      if (dict === "行く") return { text: "行った", note: "Pengecualian: 行く berubah menjadi 行った." };
-      return { text: stem + rule.ta, note: `Akhiran ${ending} berubah menjadi ${rule.ta}.` };
+      if (v.dict === "行く") return { text: "行った", note: "Pengecualian: 行き berubah menjadi 行った." };
+      return { text: base + rule.ta, note: `Akhiran ${ending} berubah menjadi ${rule.ta}.` };
     }
-    if (form === "nai") return { text: stem + rule.nai, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan ない.` };
-    if (form === "potential") return { text: stem + rule.potential, note: `Akhiran ${ending} pindah ke ${rule.eRow}, lalu tambahkan る.` };
-    if (form === "volitional") return { text: stem + rule.volitional, note: `Akhiran ${ending} pindah ke ${rule.oRow}, lalu tambahkan う.` };
-    if (form === "passive") return { text: stem + rule.passive, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan れる.` };
-    return { text: stem + rule.causative, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan せる.` };
+    if (form === "nai") return { text: base + rule.nai, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan ない.` };
+    if (form === "potential") return { text: base + rule.potential, note: `Akhiran ${ending} pindah ke ${rule.eRow}, lalu tambahkan る.` };
+    if (form === "volitional") return { text: base + rule.volitional, note: `Akhiran ${ending} pindah ke ${rule.oRow}, lalu tambahkan う.` };
+    if (form === "passive") return { text: base + rule.passive, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan れる.` };
+    return { text: base + rule.causative, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan せる.` };
   }
 
   if (v.group === 2) {
-    const stem = dict.slice(0, -1);
-    if (form === "te") return { text: stem + "て", note: "Buang る, lalu tambahkan て." };
-    if (form === "ta") return { text: stem + "た", note: "Buang る, lalu tambahkan た." };
-    if (form === "nai") return { text: stem + "ない", note: "Buang る, lalu tambahkan ない." };
-    if (form === "potential") return { text: stem + "られる", note: "Buang る, lalu tambahkan られる." };
-    if (form === "volitional") return { text: stem + "よう", note: "Buang る, lalu tambahkan よう." };
-    if (form === "passive") return { text: stem + "られる", note: "Buang る, lalu tambahkan られる." };
-    return { text: stem + "させる", note: "Buang る, lalu tambahkan させる." };
+    if (form === "te") return { text: stem + "て", note: "Tambahkan て." };
+    if (form === "ta") return { text: stem + "た", note: "Tambahkan た." };
+    if (form === "nai") return { text: stem + "ない", note: "Tambahkan ない." };
+    if (form === "potential") return { text: stem + "られる", note: "Tambahkan られる." };
+    if (form === "volitional") return { text: stem + "よう", note: "Tambahkan よう." };
+    if (form === "passive") return { text: stem + "られる", note: "Tambahkan られる." };
+    return { text: stem + "させる", note: "Tambahkan させる." };
   }
 
-  if (dict === "来る") {
-    if (form === "te") return { text: "来て", note: "来る berubah menjadi 来て (dibaca きて)." };
-    if (form === "ta") return { text: "来た", note: "来る berubah menjadi 来た (dibaca きた)." };
-    if (form === "nai") return { text: "来ない", note: "来る berubah menjadi 来ない (dibaca こない)." };
-    if (form === "potential") return { text: "来られる", note: "来る berubah menjadi 来られる (dibaca こられる)." };
-    if (form === "volitional") return { text: "来よう", note: "来る berubah menjadi 来よう (dibaca こよう)." };
-    if (form === "passive") return { text: "来られる", note: "来る berubah menjadi 来られる (dibaca こられる)." };
-    return { text: "来させる", note: "来る berubah menjadi 来させる (dibaca こさせる)." };
+  if (v.dict === "来る") {
+    if (form === "te") return { text: "来て", note: "Tambahkan て → 来て (dibaca きて)." };
+    if (form === "ta") return { text: "来た", note: "Tambahkan た → 来た (dibaca きた)." };
+    if (form === "nai") return { text: "来ない", note: "来 (き) berubah menjadi こ, lalu tambahkan ない → 来ない (こない)." };
+    if (form === "potential") return { text: "来られる", note: "来 (き) berubah menjadi こ, lalu tambahkan られる → 来られる (こられる)." };
+    if (form === "volitional") return { text: "来よう", note: "来 (き) berubah menjadi こ, lalu tambahkan よう → 来よう (こよう)." };
+    if (form === "passive") return { text: "来られる", note: "来 (き) berubah menjadi こ, lalu tambahkan られる → 来られる (こられる)." };
+    return { text: "来させる", note: "来 (き) berubah menjadi こ, lalu tambahkan させる → 来させる (こさせる)." };
   }
 
-  const stem = dict === "する" ? "" : dict.slice(0, -2);
-  const suru: Record<TargetForm, [string, string]> = {
-    te: ["して", "する berubah menjadi して."],
-    ta: ["した", "する berubah menjadi した."],
-    nai: ["しない", "する berubah menjadi しない."],
-    potential: ["できる", "Bentuk khusus: する berubah menjadi できる."],
-    volitional: ["しよう", "する berubah menjadi しよう."],
-    passive: ["される", "する berubah menjadi される."],
-    causative: ["させる", "する berubah menjadi させる."],
-  };
-  const [end, note] = suru[form];
-  return { text: stem + end, note: stem ? `Ganti する dengan ${end}.` : note };
+  // Kelompok 3 dengan する: batang し atau 勉強し.
+  if (form === "te") return { text: stem + "て", note: "Tambahkan て." };
+  if (form === "ta") return { text: stem + "た", note: "Tambahkan た." };
+  if (form === "nai") return { text: stem + "ない", note: "Tambahkan ない." };
+  if (form === "potential") return { text: stem.slice(0, -1) + "できる", note: "Ubah し menjadi できる." };
+  if (form === "volitional") return { text: stem + "よう", note: "Tambahkan よう." };
+  if (form === "passive") return { text: stem + "れる", note: "Tambahkan れる." };
+  return { text: stem + "せる", note: "Tambahkan せる." };
 }
 
 function buildSet(form: ConjFormId): ConjSet {
@@ -332,11 +347,10 @@ function buildSet(form: ConjFormId): ConjSet {
   const groups: ConjGroup[] = ([1, 2, 3] as const).map((group) => ({
     ...GROUP_META[group],
     words: VERBS.filter((v) => v.group === group).map((v) => {
-      const target = form === "dict" ? null : conjugate(v, form);
       const stages: ConjStage[] = [
         { text: v.masu, note: masuNote(v) },
-        { text: v.dict, note: dictNote(v) },
-        ...(target ? [target] : []),
+        { text: masuStem(v), note: stemNote(v) },
+        form === "dict" ? dictStage(v) : conjugate(v, form),
       ];
       return { id: `${v.masu}-${v.meaning}`, word: v.masu, meaning: v.meaning, stages };
     }),
