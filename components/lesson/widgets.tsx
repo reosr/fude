@@ -344,7 +344,7 @@ function buildSet(form: ConjFormId): ConjSet {
   return { formLabel: meta.label, formHint: meta.hint, groups };
 }
 
-const CONJ_SETS: Record<ConjFormId, ConjSet> = {
+export const CONJ_SETS: Record<ConjFormId, ConjSet> = {
   dict: buildSet("dict"),
   te: buildSet("te"),
   nai: buildSet("nai"),
