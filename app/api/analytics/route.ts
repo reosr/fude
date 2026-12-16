@@ -9,24 +9,14 @@ import { createClient as createUserClient } from "@/lib/supabase/server";
 const UUID_PATTERN =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
-export async function POST(request: Request) {
-  if (!isProductionRequest(request)) {
-    return new Response(null, { status: 204 });
-  }
+const BOT_PATTERN =
+  /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|monitor|uptime|preview|facebookexternalhit|curl|wget|python-requests|node-fetch/i;
 
-  if (!isSameOriginRequest(request)) {
-    return jsonError(403, "ORIGIN_NOT_ALLOWED");
-  }
-
-  // ⬇️ TAMBAHKAN INI
-  const userAgent = request.headers.get("user-agent") ?? "";
-  if (!userAgent || BOT_PATTERN.test(userAgent)) {
-    return new Response(null, { status: 204 });
-  }
-
-  const contentType = request.headers.get("content-type") ?? "";
-  ...
-
+const userAgent = request.headers.get("user-agent") ?? "";
+if (!userAgent || BOT_PATTERN.test(userAgent)) {
+  return new Response(null, { status: 204 });
+}
+  
 type TrackerEvent = "pageview" | "heartbeat" | "pause";
 type FunnelEvent =
   | "account_session"
