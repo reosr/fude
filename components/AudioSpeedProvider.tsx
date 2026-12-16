@@ -107,7 +107,7 @@ export function AudioSpeedProvider({ children }: { children: ReactNode }) {
   return (
     <AudioSpeedContext.Provider value={contextValue}>
       {children}
-      <div className="pointer-events-none fixed right-5 top-5 z-[60] md:right-10 md:top-7">
+      <div className="pointer-events-none fixed right-5 top-5 z-[60] md:right-14 md:top-7">
         <div className="pointer-events-auto">
           <AudioSpeedControl variant="global" />
         </div>
