@@ -204,9 +204,12 @@ const g1 = (words: ConjWord[], hint = G1): ConjGroup => ({ label: "Kelompok 1", 
 const g2 = (words: ConjWord[], hint = G2): ConjGroup => ({ label: "Kelompok 2", hint, words });
 const g3 = (words: ConjWord[], hint = G3): ConjGroup => ({ label: "Kelompok 3", hint, words });
 
-/** Konjugasi: pilih kelompok → pilih kata → tahap perubahan naik satu per satu. */
+const STAGE_MS = 1800;
+
+/** Konjugasi: pilih kelompok → pilih kata → tahap perubahan naik satu per satu, berulang saat terlihat. */
 export function ConjugationLab({ set }: { set: ConjSet }) {
-  const [ref, inView] = useInView<HTMLDivElement>(0.3);
+  const [ref, inView] = useInView<HTMLDivElement>(0.3, false);
+  const [pageVisible, setPageVisible] = useState(true);
   const [groupIdx, setGroupIdx] = useState(0);
   const [wordIdx, setWordIdx] = useState(0);
   const [stage, setStage] = useState(0);
@@ -218,24 +221,37 @@ export function ConjugationLab({ set }: { set: ConjSet }) {
   const word = group.words[Math.min(wordIdx, group.words.length - 1)];
   const lastStage = word.stages.length - 1;
   const shownStage = Math.min(stage, lastStage);
+  const active = inView && pageVisible;
+
+  useEffect(() => {
+    const onVisibility = () => setPageVisible(!document.hidden);
+    onVisibility();
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => document.removeEventListener("visibilitychange", onVisibility);
+  }, []);
 
   useEffect(() => {
     setGhost(null);
-    setStage(0);
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       setStage(lastStage);
       return;
     }
-    if (!inView) return;
-    const timers = word.stages.slice(1).map((_, i) =>
-      window.setTimeout(() => {
-        const next = i + 1;
-        setGhost({ key: ++ghostKey.current, text: word.stages[next - 1].text });
-        setStage(next);
-      }, (i + 1) * 1180)
-    );
-    return () => timers.forEach((t) => window.clearTimeout(t));
-  }, [word, inView, replay, lastStage]);
+    if (!active) return;
+    let step = 0;
+    setStage(0);
+    let timer = 0;
+    const schedule = () => {
+      timer = window.setTimeout(() => {
+        const prev = word.stages[step];
+        step = (step + 1) % word.stages.length;
+        setGhost({ key: ++ghostKey.current, text: prev.text });
+        setStage(step);
+        schedule();
+      }, STAGE_MS);
+    };
+    schedule();
+    return () => window.clearTimeout(timer);
+  }, [word, active, replay, lastStage]);
 
   const restart = () => {
     setGhost(null);
@@ -284,7 +300,7 @@ export function ConjugationLab({ set }: { set: ConjSet }) {
       </div>
       <div className="lv2-lab-stage">
         <p className="lv2-lab-cap">Tahap {shownStage + 1} dari {word.stages.length} · {word.meaning}</p>
-        <div className="lv2-lab-view" aria-live="polite">
+        <div className="lv2-lab-view">
           {ghost && (
             <span key={ghost.key} className="lv2-lab-word ghost jp" aria-hidden="true" onAnimationEnd={() => setGhost(null)}>
               {ghost.text}
