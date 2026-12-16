@@ -104,12 +104,12 @@
     "id": "complement:Hari ini|predicate: panas.|relation: Selain itu,|topic: cuacanya|predicate: bagus."
   },
   "10:5:0": {
-    "jp": "location:部屋に|subject:机や|subject:ベッドなどが|predicate:あります。",
-    "id": "location:Di dalam kamar|predicate: ada|subject: meja, tempat tidur,|subject: dan sebagainya."
+    "jp": "location:部屋に|-:机や|-:ベッドなどが|predicate:あります。",
+    "id": "location:Di kamar|predicate: ada|complement: meja, tempat tidur, dan sebagainya."
   },
   "10:5:1": {
-    "jp": "location:公園に|subject:木や|subject:花などが|predicate:あります。",
-    "id": "location:Di taman|predicate: ada|subject: pohon, bunga,|subject: dan sebagainya."
+    "jp": "location:公園に|-:木や|-:花などが|predicate:あります。",
+    "id": "location:Di taman|predicate: ada|complement: pohon, bunga, dan sebagainya."
   },
   "10:5:2": {
     "jp": "location:教室には|-:机や椅子などが|predicate:あります。",
@@ -312,8 +312,8 @@
     "id": "complement:Saya|predicate: senang|reason: setelah menerima hadiah itu."
   },
   "16:4:5": {
-    "jp": "object:大きな|object:音を|action:聞いて、|predicate:びっくりしました。",
-    "id": "-:Saya|predicate: kaget|action: karena mendengar|object: suara|object: besar."
+    "jp": "reason:大きな|reason:音を|reason:聞いて、びっくりしました。",
+    "id": "complement:Saya|predicate: terkejut|reason: setelah mendengar suara keras."
   },
   "16:4:6": {
     "jp": "reason:たくさん歩いて、|predicate:疲れました。",
@@ -344,8 +344,8 @@
     "id": "topic:Sarapan|action: sudah saya makan, tetapi|topic: makan siang|time: belum."
   },
   "17:3:6": {
-    "jp": "destination:富士山に|action:登った|time:ことが|predicate:あります。",
-    "id": "-:Saya|predicate: pernah|action: mendaki|destination: Gunung|destination: Fuji."
+    "jp": "topic:この|topic:店は|predicate:安いですが、あの|topic:店は|predicate:高いです。",
+    "id": "topic:Toko ini|predicate: murah, tetapi|topic: toko itu|predicate: mahal."
   },
   "20:0:0": {
     "jp": "time:毎日|destination:学校へ|action:行く。",
@@ -364,16 +364,16 @@
     "id": "topic:Ibu|action: minum|object: kopi|time: setiap pagi."
   },
   "20:1:0": {
-    "jp": "topic:東京は|topic:人が|predicate:多いです。",
-    "id": "topic:Di Tokyo,|topic: orangnya|predicate: banyak."
+    "jp": "topic:この|topic:本は|predicate:高い。",
+    "id": "topic:Buku ini|predicate: mahal."
   },
   "20:2:0": {
-    "jp": "topic:沖縄は|topic:海が|predicate:きれいです。",
-    "id": "topic:Di Okinawa,|topic: lautnya|predicate: indah."
+    "jp": "topic:この|topic:町は|predicate:静かだ。",
+    "id": "topic:Kota ini|predicate: tenang."
   },
   "20:2:4": {
-    "jp": "topic:日本は|topic:物価が|predicate:高いです。",
-    "id": "topic:Di Jepang,|topic: harga barang|predicate: mahal."
+    "jp": "topic:この|topic:町は|predicate:にぎやかだ。",
+    "id": "topic:Kota ini|predicate: ramai."
   },
   "20:3:0": {
     "jp": "topic:わたしは|predicate:学生だ。",

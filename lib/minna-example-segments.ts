@@ -69,8 +69,8 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "topic:Adik perempuan saya|predicate: berumur sepuluh tahun."
   },
   "1:5:1": {
-    "jp": "topic:お兄さん|topic:は|question:何歳ですか。",
-    "id": "question:Berapa umur|topic: kakak laki-laki Anda?"
+    "jp": "topic:お兄さん|topic:は|question:何歳|question:ですか。",
+    "id": "question:Berapa|question: umur|topic: kakak laki-laki|topic: Anda?"
   },
   "1:5:2": {
     "jp": "predicate:二十歳です。",
@@ -169,36 +169,36 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "topic:Kyoto|predicate: tidak tenang."
   },
   "14:4:0": {
-    "jp": "-:この|-:漢字の|method:読み方を|action:教えてください。",
-    "id": "action:Tolong ajari saya|method: cara membaca kanji ini."
+    "jp": "modifier:この|modifier:漢字の|method:読み方を|action:教えてください。",
+    "id": "action:Tolong ajari saya|method: cara membaca|modifier: kanji|modifier: ini."
   },
   "14:4:1": {
     "jp": "-:パソコンの|method:使い方が|predicate:分かりません。",
     "id": "complement:Saya|predicate: tidak mengerti|method: cara menggunakan komputer."
   },
   "14:4:2": {
-    "jp": "-:この|-:料理の|method:作り方を|question:知っていますか。",
-    "id": "question:Apakah kamu tahu|method: cara membuat masakan ini?"
+    "jp": "modifier:この|modifier:料理の|method:作り方を|question:知っていますか。",
+    "id": "question:Apakah kamu tahu|method: cara membuat|modifier: masakan|modifier: ini?"
   },
   "14:4:3": {
     "jp": "-:このアプリの|method:使い方を|question:知っていますか。",
     "id": "question:Apakah kamu tahu|method: cara menggunakan aplikasi ini?"
   },
   "14:4:4": {
-    "jp": "-:この|-:漢字の|method:書き方が|predicate:分かりません。",
-    "id": "complement:Saya|predicate: tidak tahu|method: cara menulis kanji ini."
+    "jp": "modifier:この|modifier:漢字の|method:書き方が|predicate:分かりません。",
+    "id": "-:Saya|predicate: tidak tahu|method: cara menulis|modifier: kanji|modifier: ini."
   },
   "14:4:5": {
     "jp": "-:駅への|method:行き方を|question:知っていますか。",
     "id": "question:Apakah kamu tahu|method: cara menuju stasiun?"
   },
   "14:4:6": {
-    "jp": "-:この|-:言葉の|object:意味と|method:使い方を|action:教えてください。",
-    "id": "action:Tolong ajari saya|object: arti|method: dan cara menggunakan kata ini."
+    "jp": "modifier:この|modifier:言葉の|object:意味と|method:使い方を|action:教えてください。",
+    "id": "action:Tolong ajari saya|object: arti dan|method: cara menggunakan|modifier: kata|modifier: ini."
   },
   "14:4:7": {
-    "jp": "-:日本語の|-:勉強の|method:仕方を|action:教えてください。",
-    "id": "action:Tolong ajari saya|method: cara belajar bahasa Jepang."
+    "jp": "modifier:日本語の|modifier:勉強の|method:仕方を|action:教えてください。",
+    "id": "action:Tolong ajari saya|method: cara|modifier: belajar|modifier: bahasa Jepang."
   },
   "14:5:1": {
     "jp": "-:ちょっと|action:手伝って|polite:くださいませんか。",
@@ -297,8 +297,8 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "complement:Saya|predicate: terkejut|reason: setelah mendengar berita itu."
   },
   "16:4:1": {
-    "jp": "reason:風邪を|reason:ひいて、学校を|action:休みました。",
-    "id": "complement:Saya|action: tidak masuk sekolah|reason: karena terkena flu."
+    "jp": "reason:風邪を|reason:ひいて、|object:学校を|action:休みました。",
+    "id": "-:Saya|action: tidak masuk|object: sekolah|reason: karena terkena|reason: flu."
   },
   "16:4:2": {
     "jp": "reason:友達に会えて、|predicate:うれしかったです。",
