@@ -7,12 +7,18 @@
 .lv2 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .lv2 .jp{font-family:'Shippori Mincho','Yu Mincho','Hiragino Mincho ProN',serif}
 
-/* navigasi sticky */
-.lv2-nav{position:sticky;top:0;z-index:20;margin:0 -1rem;padding:0 1rem 0 6.5rem;background:#121110;border-bottom:1px solid var(--line);display:flex;gap:1.3rem;overflow-x:auto;scrollbar-width:none}
+/* navigasi sticky: solid, warnanya ikut tema halaman */
+.lv2-nav{position:sticky;top:0;z-index:20;margin:0 -1rem;padding:0 1rem 0 6.5rem;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--fude-surface,#191918) 96%,var(--gold)),var(--fude-surface,#191918));
+  border-bottom:1px solid color-mix(in srgb,var(--gold) 28%,var(--line));
+  box-shadow:0 10px 24px -14px rgba(0,0,0,.8);
+  display:flex;gap:1.3rem;overflow-x:auto;scrollbar-width:none}
 .lv2-nav::-webkit-scrollbar{display:none}
-.lv2-nav a{flex:none;color:var(--mut);text-decoration:none;font-size:.88rem;line-height:1;padding:1rem 0;border-bottom:2px solid transparent}
-.lv2-nav a[aria-current=true]{color:var(--ink);border-color:var(--red)}
-.lv2-prog{display:block;position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
+.lv2-nav a{flex:none;color:#C9C5BC;text-decoration:none;font-size:.88rem;line-height:1;padding:1rem 0;transition:color .25s}
+.lv2-nav a:hover{color:var(--ink)}
+.lv2-nav a[aria-current=true]{color:#fff}
+.lv2-ind{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);transition:transform .45s cubic-bezier(.3,.9,.3,1),width .45s cubic-bezier(.3,.9,.3,1)}
+.lv2-prog{display:block;position:absolute;left:0;right:0;top:0;height:2px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
 
 /* kepala bab */
 .lv2-head{padding:2.6rem 0 1.6rem}
@@ -115,9 +121,41 @@ span.lv2-ch{cursor:default}
 
 .lv2-practice{margin-top:2rem}
 
+
+/* bagian muncul pelan saat digulir */
+.lv2-sec.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease-out,transform .7s cubic-bezier(.2,.8,.2,1)}
+.lv2-sec.rv.in{opacity:1;transform:none}
+
+/* ===== latihan: samakan dengan gaya materi (tanpa kotak tebal, garis tipis, font serif) ===== */
+.lv2-practice{font-family:'Literata',Georgia,serif}
+.lv2-practice > section{background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;
+  padding:1.6rem 0 1.4rem!important;margin:0!important;box-shadow:none!important}
+.lv2-practice > section + section{margin-top:.4rem!important}
+.lv2-practice h4,.lv2-practice h5{font-family:'Shippori Mincho',serif!important;font-size:1.05rem!important;letter-spacing:0!important;text-transform:none!important;color:var(--ink)!important;font-weight:700}
+.lv2-practice h5{color:var(--gold)!important}
+.lv2-practice p,.lv2-practice label,.lv2-practice span{font-family:inherit}
+.lv2-practice [class*="rounded-full"]:not([role=progressbar]):not([role=progressbar] *),
+.lv2-practice [class*="rounded-md"],
+.lv2-practice [class*="rounded-lg"]:not([class*="min-h-"]):not([class*="cursor-grab"]){border-radius:3px!important}
+/* kotak area jawaban & kartu info */
+.lv2-practice [class*="border-dashed"]{background:color-mix(in srgb,var(--ink) 3%,transparent)!important;border-color:var(--line)!important}
+.lv2-practice [class*="bg-[#121110]"]{background:color-mix(in srgb,#000 22%,transparent)!important;border-color:var(--line)!important;border-radius:3px!important}
+.lv2-practice input[type=text]{background:color-mix(in srgb,#000 22%,transparent)!important;border:1px solid var(--line)!important;border-radius:3px!important;font-size:1.05rem!important}
+.lv2-practice input[type=text]:focus{border-color:var(--gold)!important;box-shadow:none!important}
+/* tombol sekunder jadi garis tipis */
+.lv2-practice button[class*="bg-white/[0.06]"],.lv2-practice button[class*="bg-white/[0.04]"]{background:transparent!important;border:1px solid var(--line)!important;color:var(--ink)!important}
+.lv2-practice button[class*="bg-white/[0.06]"]:hover{border-color:var(--gold)!important}
+/* tombol utama emas */
+.lv2-practice button[class*="bg-[#B8860B]"]{background:var(--gold)!important;color:#1a1612!important;border-radius:3px!important;box-shadow:none!important}
+.lv2-practice div[role=group]{border-color:var(--line)!important;border-radius:3px!important}
+.lv2-practice div[role=group] button[aria-pressed=true]{background:var(--gold)!important;color:#1a1612!important}
+.lv2-practice div[role=progressbar]{height:2px!important;background:var(--line)!important}
+.lv2-practice div[role=progressbar]>div{background:var(--gold)!important}
+.lv2-practice section{animation:lv2-swap .5s ease-out}
+
 @media (prefers-reduced-motion:reduce){
   .lv2 *{animation:none!important;transition:none!important}
-  .lv2-frow,.lv2-stamp{opacity:1!important;transform:none!important}
+  .lv2-frow,.lv2-stamp,.lv2-sec.rv{opacity:1!important;transform:none!important}
   .lv2-ch{background-size:100% 2px!important}
   .lv2-brush path{stroke-dashoffset:0}
   .lv2-bk,.lv2-la{opacity:1}

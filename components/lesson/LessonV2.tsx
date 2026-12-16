@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import type { CSSProperties, ReactNode } from "react";
+import type { CSSProperties, MouseEvent as ReactMouseEvent, ReactNode } from "react";
 import { Volume2 } from "lucide-react";
 import "./lesson-v2.css";
 import {
@@ -388,6 +388,8 @@ export default function LessonV2({
   const rootRef = useRef<HTMLDivElement>(null);
   const navRef = useRef<HTMLElement>(null);
   const progRef = useRef<HTMLSpanElement>(null);
+  const indRef = useRef<HTMLSpanElement>(null);
+  const lockRef = useRef(false);
   const [active, setActive] = useState("lv2-vocab");
 
   const nav = useMemo(() => {
@@ -401,7 +403,7 @@ export default function LessonV2({
     const root = rootRef.current;
     if (!root) return;
     const io = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && setActive(e.target.id)),
+      (entries) => entries.forEach((e) => e.isIntersecting && !lockRef.current && setActive(e.target.id)),
       { rootMargin: "-25% 0px -65% 0px" }
     );
     nav.forEach((n) => {
@@ -422,11 +424,67 @@ export default function LessonV2({
     };
   }, [nav]);
 
+  // garis penanda menu bergeser halus ke tab yang aktif
   useEffect(() => {
-    navRef.current
-      ?.querySelector<HTMLElement>("[aria-current=true]")
-      ?.scrollIntoView({ inline: "center", block: "nearest" });
-  }, [active]);
+    const navEl = navRef.current;
+    const ind = indRef.current;
+    const cur = navEl?.querySelector<HTMLElement>("[aria-current=true]");
+    if (!navEl || !ind || !cur) return;
+    ind.style.width = `${cur.offsetWidth}px`;
+    ind.style.transform = `translateX(${cur.offsetLeft}px)`;
+    // geser daftar menu secara horizontal saja, tanpa menggulung halaman
+    navEl.scrollTo({ left: cur.offsetLeft - navEl.clientWidth / 2 + cur.offsetWidth / 2, behavior: "smooth" });
+  }, [active, nav]);
+
+  // bagian muncul pelan-pelan saat masuk layar
+  useEffect(() => {
+    const root = rootRef.current;
+    if (!root) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const secs = Array.from(root.querySelectorAll<HTMLElement>(".lv2-sec"));
+    const io = new IntersectionObserver(
+      (entries) =>
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add("in");
+            io.unobserve(e.target);
+          }
+        }),
+      { rootMargin: "0px 0px -8% 0px" }
+    );
+    secs.forEach((el) => {
+      el.classList.add("rv");
+      io.observe(el);
+    });
+    return () => io.disconnect();
+  }, [nav]);
+
+  // klik menu: gulir halus, bukan lompat
+  const goTo = (e: ReactMouseEvent<HTMLAnchorElement>, id: string) => {
+    const target = document.getElementById(id);
+    if (!target) return;
+    e.preventDefault();
+    setActive(id);
+    const navH = navRef.current?.offsetHeight ?? 48;
+    const to = Math.max(0, target.getBoundingClientRect().top + window.scrollY - navH - 8);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      window.scrollTo(0, to);
+      return;
+    }
+    const from = window.scrollY;
+    const dist = to - from;
+    const dur = Math.min(1100, Math.max(500, Math.abs(dist) * 0.35));
+    const t0 = performance.now();
+    lockRef.current = true;
+    const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+    const step = (now: number) => {
+      const t = Math.min(1, (now - t0) / dur);
+      window.scrollTo(0, from + dist * ease(t));
+      if (t < 1) requestAnimationFrame(step);
+      else setTimeout(() => (lockRef.current = false), 60);
+    };
+    requestAnimationFrame(step);
+  };
 
   const number = babData.chapterNumber ?? babData.bab;
 
@@ -434,8 +492,9 @@ export default function LessonV2({
     <article ref={rootRef} className="lv2">
       <nav ref={navRef} className="lv2-nav" aria-label="Bagian bab">
         {nav.map((n) => (
-          <a key={n.id} href={`#${n.id}`} aria-current={active === n.id}>{n.label}</a>
+          <a key={n.id} href={`#${n.id}`} aria-current={active === n.id} onClick={(e) => goTo(e, n.id)}>{n.label}</a>
         ))}
+        <span ref={indRef} className="lv2-ind" aria-hidden />
         <span ref={progRef} className="lv2-prog" />
       </nav>
 
