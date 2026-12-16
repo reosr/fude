@@ -20,15 +20,18 @@ export default function PetaKalimat({ src }: { src: string }) {
 
   // Dimuat lewat srcDoc karena situs mengirim X-Frame-Options: DENY.
   useEffect(() => {
-    const abort = new AbortController();
-    fetch(src, { signal: abort.signal })
+    // Tanpa AbortController: membatalkan fetch memunculkan AbortError di overlay Next.
+    let active = true;
+    fetch(src)
       .then((r) => (r.ok ? r.text() : Promise.reject(new Error(String(r.status)))))
-      .then(setHtml)
+      .then((text) => {
+        if (active) setHtml(text);
+      })
       .catch(() => {
-        if (!abort.signal.aborted) setFailed(true);
+        if (active) setFailed(true);
       });
     return () => {
-      abort.abort();
+      active = false;
       observer.current?.disconnect();
     };
   }, [src]);
