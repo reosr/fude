@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
-import type { CSSProperties, MouseEvent as ReactMouseEvent, ReactNode } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import type { CSSProperties, MouseEvent as ReactMouseEvent, ReactNode, RefObject } from "react";
 import { Volume2 } from "lucide-react";
 import "./lesson-v2.css";
 import {
@@ -180,6 +180,71 @@ type ExampleItem = {
   idRaw?: string;
 };
 
+/* ---------- kalimat satu baris: ukuran mengecil otomatis supaya muat ---------- */
+// Batas terkecil sebelum kalimat dibolehkan turun baris (supaya tidak terlalu mungil di HP).
+const FIT_MIN_SCALE = 0.55;
+
+function useFitRow(ref: RefObject<HTMLDivElement | null>, dep: unknown) {
+  useLayoutEffect(() => {
+    const el = ref.current;
+    const host = el?.parentElement;
+    if (!el || !host) return;
+    let lastWidth = -1;
+
+    const fit = () => {
+      const kids = Array.from(el.children) as HTMLElement[];
+      if (kids.length === 0) return;
+
+      // Ukur dulu dalam satu baris pada skala 1.
+      el.style.zoom = "1";
+      el.style.flexWrap = "nowrap";
+      for (const kid of kids) {
+        kid.style.flexShrink = "0";
+        kid.style.whiteSpace = "nowrap";
+      }
+
+      const hostStyle = getComputedStyle(host);
+      const available =
+        host.clientWidth - parseFloat(hostStyle.paddingLeft || "0") - parseFloat(hostStyle.paddingRight || "0");
+      const first = kids[0];
+      const last = kids[kids.length - 1];
+      const natural = last.offsetLeft + last.offsetWidth - first.offsetLeft;
+
+      // Tersembunyi (tab/accordion tertutup): ukur lagi saat sudah tampil.
+      if (!available || !natural) {
+        el.style.zoom = "";
+        return;
+      }
+
+      const scale = Math.min(1, available / natural);
+      if (scale >= FIT_MIN_SCALE) {
+        el.style.zoom = scale < 1 ? String(Math.floor(scale * 1000) / 1000) : "";
+      } else {
+        // Terlalu panjang untuk satu baris: kecilkan sampai batas, sisanya boleh turun baris.
+        el.style.zoom = String(FIT_MIN_SCALE);
+        el.style.flexWrap = "";
+      }
+    };
+
+    fit();
+    const observer = new ResizeObserver(() => {
+      if (host.clientWidth === lastWidth) return;
+      lastWidth = host.clientWidth;
+      fit();
+    });
+    observer.observe(host);
+    // Font mincho bisa telat dimuat: ukur ulang setelah siap.
+    let cancelled = false;
+    void document.fonts?.ready.then(() => {
+      if (!cancelled) fit();
+    });
+    return () => {
+      cancelled = true;
+      observer.disconnect();
+    };
+  }, [ref, dep]);
+}
+
 function Chunks({
   segs,
   kind,
@@ -191,8 +256,10 @@ function Chunks({
   sel: string | null;
   onSel: (key: string | null, label: string) => void;
 }) {
+  const rowRef = useRef<HTMLDivElement>(null);
+  useFitRow(rowRef, segs);
   return (
-    <div className={`lv2-row lv2-${kind}`}>
+    <div ref={rowRef} className={`lv2-row lv2-${kind}`}>
       {segs.map((s, i) => {
         const key = s.pairId ?? s.role ?? null;
         const common = {
