@@ -62,7 +62,7 @@ export default function DailyProgress() {
           <Flame
             size={21}
             aria-hidden="true"
-            className={studiedToday ? "text-[#F0883E]" : "text-[#7A766E]"}
+            className={studiedToday ? "fude-flame-active" : "fude-flame-idle"}
           />
         </span>
         <div className="min-w-0">

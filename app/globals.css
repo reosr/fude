@@ -2404,3 +2404,31 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
 @media (prefers-reduced-motion: reduce) {
   .fude-journey-row { transition: none; }
 }
+
+/* Ikon api streak di beranda: berdenyut halus saat hari ini sudah belajar,
+   redup saat belum. Warna mengikuti variabel tema. */
+@keyframes fude-flame-pulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  50% {
+    transform: scale(1.12);
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--fude-secondary, #D9B66D) 55%, transparent));
+  }
+}
+.fude-flame-active {
+  color: var(--fude-secondary-text, var(--fude-secondary, #D9B66D));
+  transform-origin: center;
+  animation: fude-flame-pulse 2.2s ease-in-out infinite;
+}
+.fude-flame-idle {
+  color: var(--fude-text-subtle, #817A73);
+  opacity: 0.55;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fude-flame-active {
+    animation: none;
+    filter: none;
+  }
+}
