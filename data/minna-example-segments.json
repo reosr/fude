@@ -2952,7 +2952,7 @@
     "id": "subject:Demam saya|action: tidak turun.|question: Apa yang sebaiknya saya lakukan?"
   },
   "45:2:2": {
-    "jp": "subject:道が|action:分からないんですが、だれに|question:聞いたら|question:いいですか。",
+    "jp": "subject:道が|action:分からないんですが、|question:だれに聞いたらいいですか。",
     "id": "-:Saya|action: tidak tahu|subject: jalan.|question: Kepada siapa sebaiknya saya bertanya?"
   },
   "45:2:3": {
