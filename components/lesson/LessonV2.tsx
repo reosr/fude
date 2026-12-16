@@ -558,9 +558,7 @@ function GrammarTable({ table }: { table: NonNullable<LearningGrammarEntry["tabl
           {table.rows.map((row, ri) => (
             <tr key={ri}>
               {row.map((cell, ci) => (
-                <td key={ci} data-label={table.headers?.[ci] ?? ""}>
-                  <span dangerouslySetInnerHTML={{ __html: html(cell) }} />
-                </td>
+                <td key={ci} dangerouslySetInnerHTML={{ __html: html(cell) }} />
               ))}
             </tr>
           ))}

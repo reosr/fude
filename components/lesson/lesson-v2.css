@@ -232,18 +232,16 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 .lv2-table-title{margin:0;padding:.7rem .8rem 0;font-size:.78rem;font-weight:600;color:var(--gold);letter-spacing:.04em}
 .lv2-table-note{margin:0;padding:.5rem .8rem .7rem;font-size:.85rem;color:var(--mut)}
 
-/* HP: tiap baris tabel menjadi kartu kecil, nama kolom tampil di kiri tiap isi */
+/* HP: tabel tetap berkolom seperti desktop, font dan jaraknya dikecilkan agar muat tanpa geser ke samping */
 @media (max-width:39.99rem){
-  .lv2-table table,.lv2-table tbody,.lv2-table tr,.lv2-table td{display:block;width:100%}
-  .lv2-table thead{display:none}
-  .lv2-table tr{padding:.5rem 0;border-bottom:1px solid var(--line)}
-  .lv2-table tr:last-child{border-bottom:0}
-  .lv2-table td{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:.55rem;align-items:baseline;border-bottom:0;padding:.18rem .55rem;font-size:.82rem;line-height:1.6}
-  .lv2-table td::before{content:attr(data-label);font:600 .6rem/1.7 'Literata',serif;letter-spacing:.03em;text-transform:uppercase;color:var(--gold);opacity:.75;overflow-wrap:anywhere}
-  .lv2-table td[data-label=""]{grid-template-columns:1fr}
-  .lv2-table td[data-label=""]::before{content:none}
-  .lv2-table-title{font-size:.72rem;line-height:1.4;padding:.55rem .55rem 0}
-  .lv2-table-note{font-size:.8rem;line-height:1.6;padding:.45rem .55rem .6rem}
+  .lv2-table{margin:.9rem 0 .2rem}
+  .lv2-table table{font-size:.76rem;line-height:1.5;table-layout:fixed}
+  .lv2-table th:first-child,.lv2-table td:first-child{width:27%}
+  .lv2-table td:first-child{word-break:keep-all}
+  .lv2-table th{font-size:.6rem;line-height:1.3;letter-spacing:.02em;padding:.4rem .3rem}
+  .lv2-table td{padding:.4rem .3rem;line-height:1.55}
+  .lv2-table-title{font-size:.72rem;line-height:1.4;padding:.55rem .45rem 0}
+  .lv2-table-note{font-size:.78rem;line-height:1.55;padding:.4rem .45rem .55rem}
 }
 
 .lv2-dlg{margin:1rem 0 .2rem;display:grid;gap:.8rem}
