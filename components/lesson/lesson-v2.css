@@ -200,10 +200,118 @@ span.lv2-ch{cursor:default}
 .lv2-practice span[data-slot]{border-color:var(--sc,var(--line))!important;background:var(--sb,color-mix(in srgb,var(--ink) 3%,transparent))!important}
 .lv2-practice [data-over=true]{border-color:var(--gold)!important;border-style:solid!important;background:color-mix(in srgb,var(--gold) 10%,transparent)!important}
 
+/* ===== tabel, dialog, kosakata N3 ===== */
+.lv2-table{margin:1.2rem 0 .2rem;border:1px solid var(--line);border-radius:3px;overflow-x:auto}
+.lv2-table table{width:100%;border-collapse:collapse;font-size:.92rem;text-align:left}
+.lv2-table th{font:600 .78rem/1.4 'Literata',serif;color:var(--gold);text-transform:uppercase;letter-spacing:.04em;padding:.6rem .8rem;border-bottom:1px solid var(--line);white-space:nowrap}
+.lv2-table td{padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+.lv2-table tr:last-child td{border-bottom:0}
+.lv2-table td:first-child{font-weight:600;color:var(--gold);white-space:nowrap}
+.lv2-table-title{margin:0;padding:.7rem .8rem 0;font-size:.78rem;font-weight:600;color:var(--gold);letter-spacing:.04em}
+.lv2-table-note{margin:0;padding:.5rem .8rem .7rem;font-size:.85rem;color:var(--mut)}
+
+.lv2-dlg{margin:1rem 0 .2rem;display:grid;gap:.8rem}
+.lv2-turn{display:grid;grid-template-columns:1.8rem 1fr;gap:.1rem .5rem;align-items:baseline;opacity:0;transform:translateY(8px)}
+.lv2-dlg.in .lv2-turn{animation:lv2-dlg-in .45s ease-out forwards;animation-delay:calc(var(--i)*.3s)}
+@keyframes lv2-dlg-in{to{opacity:1;transform:none}}
+.lv2-spk{grid-column:1;grid-row:1/3;font:700 .82rem/1.9 'Literata',serif;color:var(--gold)}
+.lv2-turn .jp{grid-column:2;font:400 1.15rem/1.9 'Shippori Mincho',serif}
+.lv2-turn small{grid-column:2;display:block;color:var(--mut);font-size:.9rem;line-height:1.6}
+
+.lv2-n3note{margin:1rem 0 0;padding:.75rem 1rem;border-left:2px solid var(--gold);background:color-mix(in srgb,var(--gold) 7%,transparent);font-size:.9rem;line-height:1.75;color:var(--mut)}
+.lv2-n3note b{color:var(--ink)}
+.lv2-goals{margin:.9rem 0 0;padding-left:1.1rem;color:var(--mut);font-size:.93rem}
+.lv2-goals li{padding:.15rem 0}
+.lv2-omission{margin-top:1rem}
+
+.lv2-vlesson{margin:1.8rem 0 0;padding-top:1.6rem;border-top:1px solid var(--line)}
+.lv2-vlesson:first-of-type{border-top:0;padding-top:.4rem}
+.lv2-vlesson h3{font:700 1.05rem/1.5 'Shippori Mincho',serif;margin:0 0 .35rem}
+.lv2-vlesson > p{color:var(--mut);font-size:.93rem;line-height:1.8;margin:.35rem 0}
+.lv2-badge{display:inline-block;margin-bottom:.4rem;padding:.15rem .5rem;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:3px;font-size:.72rem;font-weight:600;letter-spacing:.03em;color:var(--gold)}
+.lv2-chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0}
+.lv2-chipw{display:inline-flex;align-items:baseline;gap:.35rem;border:1px solid var(--line);border-radius:3px;padding:.25rem .6rem;font:600 1.05rem/1.5 'Shippori Mincho',serif}
+.lv2-chipw small{font:400 .75rem/1 'Literata',serif;color:var(--gold)}
+.lv2-vl-block{display:grid;gap:.8rem;margin:.8rem 0}
+.lv2-vl-block p{margin:.25rem 0;font-size:.93rem;line-height:1.8}
+.lv2-vl-block small{color:var(--mut);font-size:.88rem}
+.lv2-colloc{display:grid;gap:.45rem;margin:.8rem 0}
+.lv2-colloc p{margin:0;font-size:.93rem;line-height:1.7}
+.lv2-colloc .jp{font-family:'Shippori Mincho',serif;font-size:1.05rem}
+.lv2-colh{font-size:.78rem!important;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--gold)!important}
+.lv2-vlex{display:grid;gap:.9rem;margin:.9rem 0}
+.lv2-vlex p{margin:0}
+.lv2-vlex .jp{font:400 1.15rem/1.9 'Shippori Mincho',serif}
+.lv2-vlex .lv2-id{color:var(--mut);font-size:.9rem;line-height:1.6;margin-top:.1rem}
+
+/* ===== animasi materi tambahan ===== */
+.lv2-dot{fill:var(--gold);opacity:0}
+.lv2-dot.go{animation:lv2-dir-go 7s ease-in-out infinite}
+.lv2-dot.back{animation:lv2-dir-back 7s ease-in-out infinite}
+@keyframes lv2-dir-go{0%,8%{transform:translateX(0);opacity:0}14%{opacity:1}46%{transform:translateX(228px);opacity:1}52%,100%{transform:translateX(228px);opacity:0}}
+@keyframes lv2-dir-back{0%,52%{transform:translateX(0);opacity:0}58%{opacity:1}90%{transform:translateX(-228px);opacity:1}96%,100%{transform:translateX(-228px);opacity:0}}
+
+.lv2-cmp{margin:1rem 0 .2rem}
+.lv2-cmp-row{display:grid;grid-template-columns:5.2rem 1fr auto;align-items:center;gap:.7rem;padding:.35rem 0}
+.lv2-cmp-name{font-size:1.05rem}
+.lv2-cmp-track{height:.55rem;border-radius:99px;background:color-mix(in srgb,var(--ink) 8%,transparent);overflow:hidden}
+.lv2-cmp-fill{display:block;height:100%;border-radius:99px;transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.lv2-cmp-fill.a{width:88%;background:var(--gold)}
+.lv2-cmp-fill.b{width:52%;background:var(--mut);transition-delay:.25s}
+.lv2-cmp.in .lv2-cmp-fill{transform:none}
+.lv2-cmp-val{font-size:.88rem;color:var(--mut);white-space:nowrap}
+.lv2-cmp .lv2-cap{margin-top:.6rem}
+
+.lv2-cflow{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.6rem;margin:1rem 0 .2rem}
+.lv2-cf-node{border:1px solid var(--line);border-radius:3px;padding:.7rem .8rem;text-align:center;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.lv2-cf-node small{display:block;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);margin-bottom:.2rem}
+.lv2-cf-node .jp{font:400 1.1rem/1.7 'Shippori Mincho',serif}
+.lv2-cf-node.b{transition-delay:.55s}
+.lv2-cflow.in .lv2-cf-node{opacity:1;transform:none}
+.lv2-cf-arrow{display:flex;flex-direction:column;align-items:center;gap:.25rem;min-width:3.2rem}
+.lv2-cf-key{font-size:1rem;font-weight:700;color:var(--red)}
+.lv2-cf-line{display:block;width:100%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 5px,transparent 5px 11px);background-size:11px 2px;animation:lv2-cf-move .8s linear infinite}
+@keyframes lv2-cf-move{to{background-position:11px 0}}
+
+.lv2-perm{display:grid;gap:.6rem;margin:1rem 0 .2rem}
+.lv2-perm-card{display:flex;align-items:center;gap:.8rem;border:1px solid var(--line);border-radius:3px;padding:.75rem .9rem;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.lv2-perm-card.no{transition-delay:.35s}
+.lv2-perm.in .lv2-perm-card{opacity:1;transform:none}
+.lv2-perm-mark{display:grid;place-items:center;width:2rem;height:2rem;flex:none;border-radius:50%;font-weight:700;font-size:1rem;transform:scale(.4);transition:transform .45s cubic-bezier(.2,1.5,.4,1)}
+.lv2-perm-card.ok .lv2-perm-mark{color:var(--g);border:1px solid color-mix(in srgb,var(--g) 50%,transparent);background:color-mix(in srgb,var(--g) 12%,transparent)}
+.lv2-perm-card.no .lv2-perm-mark{color:var(--red);border:1px solid color-mix(in srgb,var(--red) 50%,transparent);background:color-mix(in srgb,var(--red) 12%,transparent)}
+.lv2-perm.in .lv2-perm-mark{transform:none}
+.lv2-perm.in .lv2-perm-card.no .lv2-perm-mark{transition-delay:.5s}
+.lv2-perm-card .jp{display:block;font:400 1.08rem/1.8 'Shippori Mincho',serif}
+.lv2-perm-card small{display:block;color:var(--mut);font-size:.86rem;line-height:1.6;margin-top:.1rem}
+
+.lv2-pol{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.6rem;margin:1rem 0 .2rem}
+.lv2-pol-word{border:1px solid var(--line);border-radius:3px;padding:.7rem .8rem;text-align:center;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.lv2-pol-word small{display:block;color:var(--mut);font-size:.76rem;line-height:1.5;margin-top:.2rem}
+.lv2-pol-word .jp{font:400 1.2rem/1.7 'Shippori Mincho',serif}
+.lv2-pol-word.target{border-color:color-mix(in srgb,var(--gold) 55%,transparent);background:color-mix(in srgb,var(--gold) 8%,transparent);transition-delay:.45s}
+.lv2-pol.in .lv2-pol-word{opacity:1;transform:none}
+.lv2-pol-arrow{display:flex;flex-direction:column;align-items:center;gap:.2rem;text-align:center;max-width:7.5rem}
+.lv2-pol-arrow span{font-size:1.5rem;line-height:1;color:var(--gold);animation:lv2-pol-bob 1.8s ease-in-out infinite}
+.lv2-pol.down .lv2-pol-arrow span{color:var(--red);animation-name:lv2-pol-bob-down}
+.lv2-pol-arrow small{font-size:.7rem;line-height:1.4;color:var(--mut)}
+@keyframes lv2-pol-bob{0%,100%{transform:translateY(-3px)}50%{transform:translateY(3px)}}
+@keyframes lv2-pol-bob-down{0%,100%{transform:translateY(3px)}50%{transform:translateY(-3px)}}
+
+@media (max-width:30rem){
+  .lv2-cflow,.lv2-pol{grid-template-columns:1fr;gap:.4rem}
+  .lv2-cf-arrow,.lv2-pol-arrow{flex-direction:row;max-width:none;justify-content:center;gap:.5rem}
+  .lv2-cmp-row{grid-template-columns:4.2rem 1fr;gap:.5rem}
+  .lv2-cmp-val{grid-column:2;font-size:.8rem}
+}
+
 @media (prefers-reduced-motion:reduce){
   .lv2 *{animation:none!important;transition:none!important}
   .lv2-frow,.lv2-stamp,.lv2-sec.rv{opacity:1!important;transform:none!important}
   .lv2-ch{background-size:100% 2px!important}
   .lv2-brush path{stroke-dashoffset:0}
   .lv2-bk,.lv2-la{opacity:1}
+  .lv2-turn,.lv2-cf-node,.lv2-perm-card,.lv2-pol-word{opacity:1!important;transform:none!important}
+  .lv2-cmp-fill,.lv2-perm-mark{transform:none!important}
+  .lv2-dot{opacity:1!important}
 }
