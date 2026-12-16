@@ -382,8 +382,8 @@ const RANK_FRAME_CSS = `
   .rf-a-spin, .rf-a-hue, .rf-pulse, .rf-spark, .rf-rise, .rf-crown, .rf-ripple, .rf-burst,
   .rf-breathe, .rf-flicker, .rf-wisp, .rf-void, .rf-ember,
   .rf-d-rise, .rf-d-waft, .rf-d-ember, .rf-d-bolt, .rf-d-wing,
-  .rf-c-heart, .rf-c-bubble, .rf-c-twinkle, .rf-c-wing, .rf-c-bow, .rf-c-puff { animation: none !important; }
-  .rf-d-ember, .rf-d-bolt, .rf-c-heart, .rf-c-bubble { display: none; }
+  .rf-c-heart, .rf-c-bubble, .rf-c-twinkle, .rf-c-wing, .rf-c-bow, .rf-c-puff, .rf-c-sway, .rf-c-petal { animation: none !important; }
+  .rf-d-ember, .rf-d-bolt, .rf-c-heart, .rf-c-bubble, .rf-c-petal { display: none; }
   .rf-ripple, .rf-burst, .rf-rise, .rf-wisp, .rf-void, .rf-ember { display: none; }
   .rf-spark { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
 }
@@ -465,6 +465,21 @@ const RANK_FRAME_CSS = `
 .rf-c-puff {
   pointer-events: none; opacity: 0.7; will-change: transform, opacity;
   animation: rf-c-drift 13s ease-in-out infinite;
+}
+@keyframes rf-c-sway {
+  0%, 100% { transform: rotate(-3deg) translateY(0); }
+  50% { transform: rotate(3deg) translateY(2%); }
+}
+.rf-c-sway { animation: rf-c-sway 4.6s ease-in-out infinite; transform-origin: 50% 0%; }
+@keyframes rf-c-petal-fall {
+  0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+  12% { opacity: 0.95; }
+  85% { opacity: 0.85; }
+  100% { transform: translate(var(--dx, 18px), var(--dy, 84px)) rotate(var(--spin, 220deg)); opacity: 0; }
+}
+.rf-c-petal {
+  position: absolute; pointer-events: none; opacity: 0; will-change: transform, opacity;
+  animation: rf-c-petal-fall 6s linear infinite;
 }
 .rf-c-deco { filter: saturate(1.4); }
 :root[data-fude-theme="akari"] .rf-c-deco { filter: brightness(0.86) saturate(1.45); }
@@ -2021,14 +2036,26 @@ type CuteLook = {
   twinkles: number;
   /** Jumlah partikel yang mengorbit dan melintasi foto. */
   orbs: number;
-  /** Sayap peri: 0 = tanpa, 1 = kecil, 2 = besar (hanya tampilan penuh). */
-  wings: 0 | 1 | 2;
+  /** Sayap peri: 0 = tanpa, 1 = kecil, 2 = besar, 3 = dua pasang (hanya tampilan penuh). */
+  wings: 0 | 1 | 2 | 3;
   /** Pita di puncak bingkai. */
   bow: boolean;
   /** Telinga kucing pastel di kiri-kanan atas bingkai. */
   ears: boolean;
   /** Tiara putri di puncak bingkai (menggantikan pita). */
   tiara: boolean;
+  /** Renda kembang di sekeliling foto. */
+  lace: boolean;
+  /** Lingkaran bintang dan hati yang berputar: 0 = tanpa, 1 = dasar, 2 = penuh. */
+  sigil: 0 | 1 | 2;
+  /** Pita panjang menjuntai di sisi: 0 = tanpa, 1 = dua, 2 = empat. */
+  ribbons: 0 | 1 | 2;
+  /** Jumlah kelopak sakura yang jatuh (hanya tampilan penuh). */
+  petals: number;
+  /** Pelangi pastel di belakang puncak bingkai. */
+  rainbow: boolean;
+  /** Pita kecil di kiri-kanan bawah bingkai. */
+  sideBows: boolean;
   /** Warna pastel berganti pelan (pelangi). */
   prism: boolean;
   /** Tebal cincin (px): [ringkas untuk dock, penuh untuk profil]. */
@@ -2039,33 +2066,33 @@ type CuteLook = {
 // dan makin banyak asesorisnya.
 const CUTE_LOOKS: CuteLook[] = [
   // 0 Minarai: pink polos, belum ada aura
-  { colors: ["255,170,205", "255,225,240", "220,195,255"], strength: 0.3, stage: 0, hearts: 0, twinkles: 0, orbs: 0, wings: 0, bow: false, ears: false, tiara: false, prism: false, thickness: [1.5, 3] },
+  { colors: ["255,170,205", "255,225,240", "220,195,255"], strength: 0.3, stage: 0, hearts: 0, twinkles: 0, orbs: 0, wings: 0, bow: false, ears: false, tiara: false, lace: false, sigil: 0, ribbons: 0, petals: 0, rainbow: false, sideBows: false, prism: false, thickness: [1.5, 3] },
   // 1 Kenshi: baru merintis, kepulan kecil dan satu partikel
-  { colors: ["255,160,200", "255,230,242", "200,220,255"], strength: 0.5, stage: 1, hearts: 0, twinkles: 1, orbs: 1, wings: 0, bow: false, ears: false, tiara: false, prism: false, thickness: RING_THIN },
+  { colors: ["255,160,200", "255,230,242", "200,220,255"], strength: 0.5, stage: 1, hearts: 0, twinkles: 1, orbs: 1, wings: 0, bow: false, ears: false, tiara: false, lace: false, sigil: 0, ribbons: 0, petals: 0, rainbow: false, sideBows: false, prism: false, thickness: RING_THIN },
   // 2 Bushi: masih kecil, satu hati dan dua partikel
-  { colors: ["255,150,190", "255,235,210", "255,200,230"], strength: 0.6, stage: 1, hearts: 1, twinkles: 2, orbs: 2, wings: 0, bow: false, ears: false, tiara: false, prism: false, thickness: RING_THIN },
+  { colors: ["255,150,190", "255,235,210", "255,200,230"], strength: 0.6, stage: 1, hearts: 1, twinkles: 2, orbs: 2, wings: 0, bow: false, ears: false, tiara: false, lace: false, sigil: 0, ribbons: 0, petals: 0, rainbow: false, sideBows: false, prism: false, thickness: RING_THIN },
   // 3 Samurai: kabut pertama mulai naik
-  { colors: ["255,130,180", "255,245,220", "255,190,225"], strength: 0.7, stage: 2, hearts: 2, twinkles: 2, orbs: 3, wings: 0, bow: false, ears: false, tiara: false, prism: false, thickness: RING_THIN },
-  // 4 Hatamoto: pita pertama muncul
-  { colors: ["250,140,200", "235,215,255", "255,225,240"], strength: 0.8, stage: 2, hearts: 3, twinkles: 3, orbs: 4, wings: 0, bow: true, ears: false, tiara: false, prism: false, thickness: RING_THIN },
-  // 5 Daimyo: aura sedang, pita, empat hati
-  { colors: ["255,140,190", "190,235,225", "255,235,170"], strength: 0.85, stage: 3, hearts: 4, twinkles: 3, orbs: 5, wings: 0, bow: true, ears: false, tiara: false, prism: false, thickness: RING_THIN },
-  // 6 Shogun: telinga kucing dan sayap kecil muncul
-  { colors: ["255,150,200", "255,215,235", "200,225,255"], strength: 0.95, stage: 3, hearts: 4, twinkles: 4, orbs: 6, wings: 1, bow: true, ears: true, tiara: false, prism: false, thickness: RING_THIN },
-  // 7 Tenkaichi: aura sedang penuh, telinga dan sayap kecil
-  { colors: ["255,140,200", "225,205,255", "195,235,255"], strength: 1.05, stage: 3, hearts: 5, twinkles: 4, orbs: 7, wings: 1, bow: true, ears: true, tiara: false, prism: false, thickness: RING_THIN },
-  // 8 Hao: sayap besar, aura tahap penuh, pita dan telinga
-  { colors: ["255,160,200", "255,225,190", "210,240,225"], strength: 1.1, stage: 4, hearts: 6, twinkles: 5, orbs: 8, wings: 2, bow: true, ears: true, tiara: false, prism: false, thickness: RING_THIN },
+  { colors: ["255,130,180", "255,245,220", "255,190,225"], strength: 0.7, stage: 2, hearts: 2, twinkles: 2, orbs: 3, wings: 0, bow: false, ears: false, tiara: false, lace: false, sigil: 0, ribbons: 0, petals: 0, rainbow: false, sideBows: false, prism: false, thickness: RING_THIN },
+  // 4 Hatamoto: pita dan renda pertama muncul
+  { colors: ["250,140,200", "235,215,255", "255,225,240"], strength: 0.8, stage: 2, hearts: 3, twinkles: 3, orbs: 4, wings: 0, bow: true, ears: false, tiara: false, lace: true, sigil: 0, ribbons: 0, petals: 0, rainbow: false, sideBows: false, prism: false, thickness: RING_THIN },
+  // 5 Daimyo: aura sedang, pita, renda, empat hati
+  { colors: ["255,140,190", "190,235,225", "255,235,170"], strength: 0.85, stage: 3, hearts: 4, twinkles: 3, orbs: 5, wings: 0, bow: true, ears: false, tiara: false, lace: true, sigil: 0, ribbons: 0, petals: 0, rainbow: false, sideBows: false, prism: false, thickness: RING_THIN },
+  // 6 Shogun: telinga kucing, sayap kecil, dan kelopak sakura muncul
+  { colors: ["255,150,200", "255,215,235", "200,225,255"], strength: 0.95, stage: 3, hearts: 4, twinkles: 4, orbs: 6, wings: 1, bow: true, ears: true, tiara: false, lace: true, sigil: 0, ribbons: 0, petals: 2, rainbow: false, sideBows: false, prism: false, thickness: RING_THIN },
+  // 7 Tenkaichi: pita panjang mulai menjuntai di sisi
+  { colors: ["255,140,200", "225,205,255", "195,235,255"], strength: 1.05, stage: 3, hearts: 5, twinkles: 4, orbs: 7, wings: 1, bow: true, ears: true, tiara: false, lace: true, sigil: 0, ribbons: 1, petals: 3, rainbow: false, sideBows: false, prism: false, thickness: RING_THIN },
+  // 8 Hao: sayap besar, lingkaran bintang-hati, aura tahap penuh
+  { colors: ["255,160,200", "255,225,190", "210,240,225"], strength: 1.1, stage: 4, hearts: 6, twinkles: 5, orbs: 8, wings: 2, bow: true, ears: true, tiara: false, lace: true, sigil: 1, ribbons: 1, petals: 4, rainbow: false, sideBows: false, prism: false, thickness: RING_THIN },
   // 9 Ryujin: sayap besar, enam hati, pita dan telinga
-  { colors: ["255,150,195", "200,240,230", "255,230,180"], strength: 1.15, stage: 4, hearts: 6, twinkles: 6, orbs: 9, wings: 2, bow: true, ears: true, tiara: false, prism: false, thickness: RING_THIN },
-  // 10 Mugen: tiara putri menggantikan pita, pelangi pastel
-  { colors: ["255,150,200", "200,230,255", "255,240,180"], strength: 1.2, stage: 4, hearts: 7, twinkles: 6, orbs: 10, wings: 2, bow: false, ears: true, tiara: true, prism: true, thickness: RING_THIN },
-  // 11 Tenjin: tiara, telinga, sayap besar, aura penuh
-  { colors: ["255,160,210", "215,205,255", "190,235,245"], strength: 1.25, stage: 4, hearts: 7, twinkles: 7, orbs: 10, wings: 2, bow: false, ears: true, tiara: true, prism: false, thickness: RING_THIN },
+  { colors: ["255,150,195", "200,240,230", "255,230,180"], strength: 1.15, stage: 4, hearts: 6, twinkles: 6, orbs: 9, wings: 2, bow: true, ears: true, tiara: false, lace: true, sigil: 1, ribbons: 1, petals: 5, rainbow: false, sideBows: false, prism: false, thickness: RING_THIN },
+  // 10 Mugen: tiara, pelangi pastel, empat pita panjang, pita samping
+  { colors: ["255,150,200", "200,230,255", "255,240,180"], strength: 1.2, stage: 4, hearts: 7, twinkles: 6, orbs: 10, wings: 2, bow: false, ears: true, tiara: true, lace: true, sigil: 1, ribbons: 2, petals: 5, rainbow: true, sideBows: true, prism: true, thickness: RING_THIN },
+  // 11 Tenjin: dua pasang sayap, lingkaran bintang-hati penuh
+  { colors: ["255,160,210", "215,205,255", "190,235,245"], strength: 1.25, stage: 4, hearts: 7, twinkles: 7, orbs: 10, wings: 3, bow: false, ears: true, tiara: true, lace: true, sigil: 2, ribbons: 2, petals: 6, rainbow: true, sideBows: true, prism: false, thickness: RING_THIN },
   // 12 Kensei: sakura dan lavender, delapan hati
-  { colors: ["255,145,190", "235,220,255", "255,220,200"], strength: 1.3, stage: 4, hearts: 8, twinkles: 7, orbs: 11, wings: 2, bow: false, ears: true, tiara: true, prism: false, thickness: RING_THIN },
+  { colors: ["255,145,190", "235,220,255", "255,220,200"], strength: 1.3, stage: 4, hearts: 8, twinkles: 7, orbs: 11, wings: 3, bow: false, ears: true, tiara: true, lace: true, sigil: 2, ribbons: 2, petals: 7, rainbow: true, sideBows: true, prism: false, thickness: RING_THIN },
   // 13 Nihonjin: putri pastel paling penuh, pelangi dan sembilan hati
-  { colors: ["255,150,200", "255,235,190", "205,235,255"], strength: 1.4, stage: 4, hearts: 9, twinkles: 8, orbs: 12, wings: 2, bow: false, ears: true, tiara: true, prism: true, thickness: RING_THIN },
+  { colors: ["255,150,200", "255,235,190", "205,235,255"], strength: 1.4, stage: 4, hearts: 9, twinkles: 8, orbs: 12, wings: 3, bow: false, ears: true, tiara: true, lace: true, sigil: 2, ribbons: 2, petals: 8, rainbow: true, sideBows: true, prism: true, thickness: RING_THIN },
 ];
 
 // Posisi hati di luar lingkaran foto: [x %, jarak dari bawah %, ukuran px].
@@ -2082,15 +2109,20 @@ const CUTE_TWINKLE_SPOTS: [number, number, number][] = [
 const CUTE_BUBBLE_SPOTS: [number, number][] = [
   [1, 34], [99, 30], [3, 62], [97, 58],
 ];
+// Posisi awal kelopak sakura yang jatuh: [x %, y %].
+const CUTE_PETAL_SPOTS: [number, number][] = [
+  [8, 6], [88, 2], [24, -8], [70, -6], [4, 32], [95, 28], [42, -12], [60, -10],
+];
+const CUTE_RAINBOW = ["255,150,200", "255,190,150", "255,235,150", "170,235,190", "160,210,255", "205,180,255"];
 
-// Pita pastel di puncak bingkai.
-function CuteBow({ c, a }: { c: string; a: string }) {
+// Pita pastel di puncak bingkai (dipakai juga untuk pita kecil di samping bawah).
+function CuteBow({ c, a, width = "44%", top = "-17%" }: { c: string; a: string; width?: string; top?: string }) {
   return (
     <svg
       viewBox="0 0 48 30"
       aria-hidden
       className="rf-c-bow pointer-events-none absolute left-1/2 z-10"
-      style={{ width: "44%", top: "-17%", filter: `drop-shadow(0 2px 3px rgba(${c},0.4))` }}
+      style={{ width, top, filter: `drop-shadow(0 2px 3px rgba(${c},0.4))` }}
     >
       <path d="M24 11 C18 1 3 1 3 9 C3 17 18 17 24 11 Z" fill={`rgb(${a})`} stroke={`rgb(${c})`} strokeWidth="1.4" strokeLinejoin="round" />
       <path d="M24 11 C30 1 45 1 45 9 C45 17 30 17 24 11 Z" fill={`rgb(${a})`} stroke={`rgb(${c})`} strokeWidth="1.4" strokeLinejoin="round" />
@@ -2152,9 +2184,8 @@ function CuteTiara({ c, a }: { c: string; a: string }) {
   );
 }
 
-// Sayap peri pastel: level 1 kecil, level 2 besar.
-function CuteWings({ c, a, level }: { c: string; a: string; level: 1 | 2 }) {
-  const width = level === 2 ? 46 : 36;
+// Sepasang sayap peri pastel.
+function CuteWingPair({ c, a, width, top }: { c: string; a: string; width: number; top: string }) {
   return (
     <>
       {[false, true].map((mirror) => (
@@ -2163,7 +2194,7 @@ function CuteWings({ c, a, level }: { c: string; a: string; level: 1 | 2 }) {
           className="absolute"
           style={{
             ...(mirror ? { right: `${-(width - 12)}%` } : { left: `${-(width - 12)}%` }),
-            top: level === 2 ? "14%" : "22%",
+            top,
             width: `${width}%`,
             height: `${width * 0.9}%`,
             transform: mirror ? "scaleX(-1)" : undefined,
@@ -2180,6 +2211,186 @@ function CuteWings({ c, a, level }: { c: string; a: string; level: 1 | 2 }) {
         </span>
       ))}
     </>
+  );
+}
+
+// Sayap peri pastel: 1 = kecil, 2 = besar, 3 = dua pasang (utama besar + pasangan bawah).
+function CuteWings({ c, a, level }: { c: string; a: string; level: 1 | 2 | 3 }) {
+  if (level === 3) {
+    return (
+      <>
+        <CuteWingPair c={c} a={a} width={34} top="42%" />
+        <CuteWingPair c={c} a={a} width={54} top="12%" />
+      </>
+    );
+  }
+  return <CuteWingPair c={c} a={a} width={level === 2 ? 46 : 36} top={level === 2 ? "14%" : "22%"} />;
+}
+
+// Renda kembang putih-pastel yang berputar pelan di sekeliling foto.
+function CuteLace({ c, a, rich }: { c: string; a: string; rich: boolean }) {
+  const n = 28;
+  let d = "";
+  for (let i = 0; i < n; i++) {
+    const a0 = (i / n) * Math.PI * 2;
+    const a1 = ((i + 1) / n) * Math.PI * 2;
+    const x0 = Math.cos(a0) * 86;
+    const y0 = Math.sin(a0) * 86;
+    const x1 = Math.cos(a1) * 86;
+    const y1 = Math.sin(a1) * 86;
+    const am = (a0 + a1) / 2;
+    const mx = Math.cos(am) * 97;
+    const my = Math.sin(am) * 97;
+    d += `${i === 0 ? `M${x0.toFixed(1)} ${y0.toFixed(1)} ` : ""}Q${mx.toFixed(1)} ${my.toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)} `;
+  }
+  d += "Z";
+  return (
+    <svg
+      viewBox="-100 -100 200 200"
+      aria-hidden
+      className="rf-a-spin pointer-events-none absolute overflow-visible"
+      style={{
+        left: "-16%",
+        top: "-16%",
+        width: "132%",
+        height: "132%",
+        animationDuration: "70s",
+        filter: `drop-shadow(0 0 4px rgba(${c},0.45))`,
+      }}
+    >
+      <path d={d} fill={`rgba(${a},0.22)`} stroke="rgba(255,255,255,0.9)" strokeWidth="1.2" strokeLinejoin="round" />
+      <circle r="84" fill="none" stroke={`rgba(${c},0.55)`} strokeWidth="0.8" strokeDasharray="2 4" />
+      {rich && (
+        <>
+          <circle r="78" fill="none" stroke={`rgba(${c},0.4)`} strokeWidth="0.6" />
+          {Array.from({ length: n / 2 }, (_, i) => {
+            const ang = (i / (n / 2)) * Math.PI * 2;
+            return (
+              <circle key={i} cx={Math.cos(ang) * 91} cy={Math.sin(ang) * 91} r="1.7" fill="#ffffff" opacity="0.95" />
+            );
+          })}
+        </>
+      )}
+    </svg>
+  );
+}
+
+// Lingkaran bintang dan hati pastel yang berputar di sekeliling foto.
+function CuteSigil({ c, a, level }: { c: string; a: string; level: 1 | 2 }) {
+  const count = level === 2 ? 14 : 10;
+  const star = "M12 0 C13.2 8.2 15.8 10.8 24 12 C15.8 13.2 13.2 15.8 12 24 C10.8 15.8 8.2 13.2 0 12 C8.2 10.8 10.8 8.2 12 0 Z";
+  const heart = "M12 21.2 C10.8 20 2.5 14.6 2.5 8.6 C2.5 5.5 4.9 3.2 7.8 3.2 C9.6 3.2 11.2 4.2 12 5.6 C12.8 4.2 14.4 3.2 16.2 3.2 C19.1 3.2 21.5 5.5 21.5 8.6 C21.5 14.6 13.2 20 12 21.2 Z";
+  const pentagram =
+    Array.from({ length: 5 }, (_, i) => {
+      const ang = ((-90 + i * 144) * Math.PI) / 180;
+      return `${i === 0 ? "M" : "L"}${(Math.cos(ang) * 70).toFixed(1)} ${(Math.sin(ang) * 70).toFixed(1)} `;
+    }).join("") + "Z";
+
+  return (
+    <svg
+      viewBox="-100 -100 200 200"
+      aria-hidden
+      className="rf-a-spin pointer-events-none absolute overflow-visible"
+      style={{
+        left: "-24%",
+        top: "-24%",
+        width: "148%",
+        height: "148%",
+        animationDuration: "80s",
+        opacity: 0.92,
+        filter: `drop-shadow(0 0 4px rgba(${c},0.5))`,
+      }}
+    >
+      <circle r="96" fill="none" stroke={`rgba(${c},0.6)`} strokeWidth="0.9" />
+      <circle r="82" fill="none" stroke={`rgba(${a},0.65)`} strokeWidth="0.8" strokeDasharray="3 5" />
+      {level === 2 && <path d={pentagram} fill="none" stroke={`rgba(${a},0.5)`} strokeWidth="0.7" strokeLinejoin="round" />}
+      {Array.from({ length: count }, (_, i) => {
+        const ang = (i / count) * Math.PI * 2;
+        const x = Math.cos(ang) * 96;
+        const y = Math.sin(ang) * 96;
+        const deg = (ang * 180) / Math.PI + 90;
+        const sc = i % 2 === 0 ? 0.34 : 0.28;
+        return (
+          <g
+            key={i}
+            transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${deg.toFixed(1)}) scale(${sc.toFixed(2)}) translate(-12 -12)`}
+          >
+            <path d={i % 2 === 0 ? heart : star} fill={`rgb(${i % 3 === 0 ? a : c})`} stroke="#ffffff" strokeWidth="2.4" strokeLinejoin="round" />
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+// Pita panjang pastel yang menjuntai dan bergoyang di sisi bingkai.
+function CuteRibbons({ c, a, level }: { c: string; a: string; level: 1 | 2 }) {
+  const strands: { left: number; top: number; w: number; h: number; color: string; flip: boolean }[] = [
+    { left: -10, top: 34, w: 22, h: 66, color: c, flip: false },
+    { left: 88, top: 34, w: 22, h: 66, color: c, flip: true },
+    ...(level === 2
+      ? [
+          { left: 2, top: 58, w: 18, h: 55, color: a, flip: false },
+          { left: 80, top: 58, w: 18, h: 55, color: a, flip: true },
+        ]
+      : []),
+  ];
+  return (
+    <>
+      {strands.map((s, i) => (
+        <span
+          key={i}
+          className="pointer-events-none absolute"
+          style={{
+            left: `${s.left}%`,
+            top: `${s.top}%`,
+            width: `${s.w}%`,
+            height: `${s.h}%`,
+            transform: s.flip ? "scaleX(-1)" : undefined,
+          }}
+        >
+          <svg
+            viewBox="0 0 40 120"
+            className="rf-c-sway h-full w-full overflow-visible"
+            style={{
+              transformOrigin: "50% 0%",
+              animationDelay: `${(-i * 1.1).toFixed(1)}s`,
+              animationDuration: `${(4.2 + i * 0.4).toFixed(1)}s`,
+              filter: `drop-shadow(0 1px 3px rgba(${s.color},0.4))`,
+            }}
+          >
+            <path d="M19 0 C8 20 30 34 18 54 C8 72 28 88 16 112 C14 116 18 119 22 116 C30 100 18 86 28 68 C36 50 16 34 26 14 C27 8 24 2 19 0 Z" fill={`rgb(${s.color})`} fillOpacity="0.7" stroke="rgba(255,255,255,0.9)" strokeWidth="1.4" strokeLinejoin="round" />
+            <path d="M21 3 C13 22 32 36 22 56 C13 74 30 88 19 108" fill="none" stroke="rgba(255,255,255,0.8)" strokeWidth="1" strokeLinecap="round" />
+          </svg>
+        </span>
+      ))}
+    </>
+  );
+}
+
+// Pelangi pastel yang melengkung di belakang puncak bingkai.
+function CuteRainbow() {
+  return (
+    <svg
+      viewBox="0 0 140 76"
+      aria-hidden
+      className="pointer-events-none absolute overflow-visible"
+      style={{ left: "4%", top: "-32%", width: "92%", height: "auto", opacity: 0.78, filter: "drop-shadow(0 0 6px rgba(255,170,210,0.5))" }}
+    >
+      {CUTE_RAINBOW.map((col, i) => {
+        const r = 60 - i * 5.5;
+        return (
+          <path
+            key={col}
+            d={`M${(70 - r).toFixed(1)} 72 A${r.toFixed(1)} ${r.toFixed(1)} 0 0 1 ${(70 + r).toFixed(1)} 72`}
+            fill="none"
+            stroke={`rgb(${col})`}
+            strokeWidth="5.4"
+            strokeLinecap="round"
+          />
+        );
+      })}
+    </svg>
   );
 }
 
@@ -2215,11 +2426,20 @@ function CuteFrame({
   // Partikel imut yang mengorbit dan melintasi foto: makin tinggi rank makin banyak.
   const orbCount = compact ? Math.min(look.orbs, 5) : look.orbs;
   const stage = look.stage;
+  const rich = tierIndex >= 11;
   const auraPower = stage === 0 ? 0 : Math.min(1.25, [0, 0.42, 0.62, 0.84, 1.05][stage] * (0.8 + look.strength * 0.3));
-  const puffCount = Math.min([0, 2, 3, 4, 5][stage], compact ? 3 : 5);
-  const puffScale = [0, 0.62, 0.78, 0.94, 1.15][stage];
-  const mistCount = compact ? [0, 0, 0, 1, 2][stage] : [0, 0, 1, 2, 3][stage];
+  const puffCount =
+    stage === 0
+      ? 0
+      : Math.min(
+          compact ? 2 + Math.floor(stage / 2) : [0, 2, 3, 4, 5][stage] + (stage === 4 ? Math.floor((tierIndex - 8) / 2) : 0),
+          compact ? 4 : 7
+        );
+  // Aura terus membesar seiring rank, termasuk di dalam tahap yang sama.
+  const puffScale = [0, 0.62, 0.78, 0.94, 1.15][stage] * (0.82 + tierIndex * 0.03);
+  const mistCount = compact ? [0, 0, 0, 1, 2][stage] : Math.min(4, [0, 0, 1, 2, 3][stage] + (tierIndex >= 11 ? 1 : 0));
   const mistPower = [0, 0, 0.55, 0.78, 1][stage];
+  const petalCount = compact ? 0 : look.petals;
   // Kepulan awan pastel yang bergeser pelan: posisi dan ukurannya sengaja tidak simetris.
   const puffs = [
     { left: -26, top: 40, w: 58, h: 52, rot: -14, dur: 13, delay: 0, color: c1, alpha: 0.8 },
@@ -2227,6 +2447,8 @@ function CuteFrame({
     { left: -20, top: -22, w: 56, h: 48, rot: 12, dur: 16, delay: -6, color: c3, alpha: 0.66 },
     { left: 66, top: -18, w: 58, h: 50, rot: -10, dur: 14, delay: -9, color: c1, alpha: 0.72 },
     { left: 24, top: -34, w: 52, h: 44, rot: 8, dur: 12, delay: -5, color: c2, alpha: 0.62 },
+    { left: -14, top: -30, w: 50, h: 44, rot: -6, dur: 17, delay: -7, color: c3, alpha: 0.55 },
+    { left: 64, top: 26, w: 52, h: 48, rot: 14, dur: 13.5, delay: -4, color: c2, alpha: 0.55 },
   ];
   // Kabut aura pastel yang bergulir naik seperti asap (teknik yang sama dengan sisi gelap).
   const mist = useMemo(() => {
@@ -2234,12 +2456,13 @@ function CuteFrame({
       { color: c1, shape: "column" as const, fx: 0.03, fy: 0.008, seed: tierIndex * 7 + 3, seconds: 13, alpha: 0.85 },
       { color: c3, shape: "wide" as const, fx: 0.024, fy: 0.009, seed: tierIndex * 7 + 5, seconds: 16, alpha: 0.62 },
       { color: c1, shape: "tight" as const, fx: 0.04, fy: 0.007, seed: tierIndex * 7 + 9, seconds: 10, alpha: 0.55 },
+      { color: c2, shape: "wide" as const, fx: 0.02, fy: 0.009, seed: tierIndex * 7 + 13, seconds: 18, alpha: 0.5 },
     ];
     return defs.map((d) => ({
       ...d,
       image: noiseImage(d.color, d.fx, d.fy, d.seed),
     }));
-  }, [c1, c3, tierIndex]);
+  }, [c1, c2, c3, tierIndex]);
 
   const rootStyle = {
     "--rf-c": c1,
@@ -2261,6 +2484,9 @@ function CuteFrame({
         aria-hidden
         className={"rf-c-deco pointer-events-none absolute inset-0 " + (look.prism ? "rf-a-hue" : "")}
       >
+        {look.lace && <CuteLace c={c1} a={c2} rich={rich} />}
+        {(look.sigil === 1 || look.sigil === 2) && <CuteSigil c={c1} a={c2} level={look.sigil} />}
+
         {puffs.slice(0, puffCount).map((p, i) => {
           const w = p.w * puffScale;
           const h = p.h * puffScale;
@@ -2330,6 +2556,8 @@ function CuteFrame({
             );
           })}
 
+        {look.rainbow && <CuteRainbow />}
+        {(look.ribbons === 1 || look.ribbons === 2) && <CuteRibbons c={c1} a={c2} level={look.ribbons} />}
         {look.ears && <CuteEars c={c1} a={c2} />}
 
         {Array.from({ length: twinkleCount }, (_, i) => {
@@ -2358,7 +2586,7 @@ function CuteFrame({
           );
         })}
 
-        {!compact && (look.wings === 1 || look.wings === 2) && <CuteWings c={c1} a={c2} level={look.wings} />}
+        {!compact && look.wings !== 0 && <CuteWings c={c1} a={c2} level={look.wings} />}
 
         {Array.from({ length: heartCount }, (_, i) => {
           const [x, y, size] = CUTE_HEART_SPOTS[i % CUTE_HEART_SPOTS.length];
@@ -2408,9 +2636,47 @@ function CuteFrame({
             />
           );
         })}
+
+        {Array.from({ length: petalCount }, (_, i) => {
+          const [x, y] = CUTE_PETAL_SPOTS[i % CUTE_PETAL_SPOTS.length];
+          return (
+            <span
+              key={"pe" + i}
+              className="rf-c-petal"
+              style={
+                {
+                  left: `${x}%`,
+                  top: `${y}%`,
+                  width: 10 + (i % 3) * 2,
+                  height: 13 + (i % 3) * 2,
+                  color: `rgb(${i % 2 ? c2 : c1})`,
+                  animationDelay: `${(i * 0.85).toFixed(1)}s`,
+                  animationDuration: `${(5.5 + (i % 3) * 1.1).toFixed(1)}s`,
+                  "--dx": `${i % 2 ? 20 : -16}px`,
+                  "--dy": `${64 + (i % 3) * 14}px`,
+                  "--spin": `${i % 2 ? 260 : -220}deg`,
+                } as CSSProperties
+              }
+            >
+              <svg viewBox="0 0 20 24" className="h-full w-full overflow-visible">
+                <path d="M10 1 C16 6 18 13 12.5 22 C11.5 23 8.5 23 7.5 22 C2 13 4 6 10 1 Z" fill="currentColor" stroke="#ffffff" strokeWidth="1.2" />
+              </svg>
+            </span>
+          );
+        })}
       </div>
 
       {look.tiara ? <CuteTiara c={c1} a={c2} /> : look.bow && <CuteBow c={c1} a={c2} />}
+      {look.sideBows && (
+        <>
+          <span className="pointer-events-none absolute z-10" style={{ left: "4%", top: "66%", width: "26%", transform: "rotate(-24deg)" }}>
+            <CuteBow c={c1} a={c2} width="100%" top="0%" />
+          </span>
+          <span className="pointer-events-none absolute z-10" style={{ right: "4%", top: "66%", width: "26%", transform: "rotate(24deg)" }}>
+            <CuteBow c={c1} a={c2} width="100%" top="0%" />
+          </span>
+        </>
+      )}
 
       <span
         aria-hidden
