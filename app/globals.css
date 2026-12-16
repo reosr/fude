@@ -1079,6 +1079,13 @@ html[data-fude-theme="akari"] .fude-translation-practice {
   border-color: var(--fude-border) !important;
   padding: 1.25rem 0 !important;
 }
+html[data-fude-theme] .lv2 {
+  max-width: calc(52rem + 3.5rem);
+  background: color-mix(in srgb, var(--fude-surface) 40%, transparent);
+  border: 1px solid var(--fude-border);
+  border-radius: 20px;
+  padding: 1.25rem 1.75rem;
+}
 html[data-fude-theme="akari"] .lv2 {
   --ink: #453937;
   --mut: #7e6a66;
@@ -1087,10 +1094,6 @@ html[data-fude-theme="akari"] .lv2 {
   --g: #3d9e6b;
   --o: #4a8fd4;
   --v: #c98a2e;
-  background: color-mix(in srgb, var(--fude-surface) 40%, transparent);
-  border: 1px solid var(--fude-border);
-  border-radius: 20px;
-  padding: 1.25rem 1.75rem;
 }
 html[data-fude-theme="akari"] .lv2-ex.in .lv2-ch {
   background-size: 100% 3px !important;

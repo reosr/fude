@@ -353,8 +353,10 @@ function AnswerTile({
         aria-label={
           "Posisi " + (index + 1) + ": " + tile.text + ". Enter untuk mengembalikan, panah kiri atau kanan untuk menggeser."
         }
-        className="cursor-grab touch-manipulation rounded-lg active:cursor-grabbing focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/60"
+        className="inline-flex cursor-grab touch-manipulation items-center gap-1 rounded-lg transition-transform hover:-translate-y-0.5 active:cursor-grabbing focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/60"
+        title="Geser untuk memindah, atau panah kiri/kanan saat fokus"
       >
+        <span aria-hidden="true" className="select-none text-[11px] leading-none opacity-45">⠿</span>
         <TileFace tile={tile} colorsOn={colorsOn} mark={mark} popDelay={popDelay} />
       </button>
     </div>
