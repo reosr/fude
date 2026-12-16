@@ -260,15 +260,17 @@ useEffect(() => {
       setMemorized(await getMemorizedVocabKeys(result.items));
 
       const stableOrder = [...result.items].sort((a, b) => a.kanji.localeCompare(b.kanji));
-      let currentPool = [...bgImages].sort(() => Math.random() - 0.5);
-      let poolIndex = 0;
+      // Pilih gambar secara deterministik dari kata, supaya foto tidak berganti
+      // (dan berkedip) setiap kali filter berubah atau halaman dimuat ulang.
+      const imageFor = (key: string) => {
+        let hash = 0;
+        for (let i = 0; i < key.length; i += 1) hash = (hash * 31 + key.charCodeAt(i)) >>> 0;
+        return bgImages[hash % bgImages.length];
+      };
       const newMap: Record<string, string> = {};
       stableOrder.forEach((v) => {
-        if (poolIndex >= currentPool.length) {
-          currentPool = [...bgImages].sort(() => Math.random() - 0.5);
-          poolIndex = 0;
-        }
-        newMap[`${v.kanji}-${v.kana}`] = currentPool[poolIndex++];
+        const key = `${v.kanji}-${v.kana}`;
+        newMap[key] = imageFor(key);
       });
       setImageMap(newMap);
 
