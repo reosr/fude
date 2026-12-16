@@ -415,6 +415,11 @@ export default function LessonV2({
       const total = Math.max(1, r.height - window.innerHeight);
       const p = Math.min(1, Math.max(0, -r.top / total));
       if (progRef.current) progRef.current.style.transform = `scaleX(${p})`;
+      const navEl = navRef.current;
+      if (navEl) {
+        const top = parseFloat(getComputedStyle(navEl).top) || 0;
+        navEl.toggleAttribute("data-stuck", top > 0 && navEl.getBoundingClientRect().top <= top + 1);
+      }
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });

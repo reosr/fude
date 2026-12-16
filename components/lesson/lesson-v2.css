@@ -176,7 +176,10 @@ span.lv2-ch{cursor:default}
 /* HP: menu atas muat satu layar (Materi 1 -> M1), sub-tab ditumpuk ke bawah */
 @media (max-width:39.99rem){
   .lv2-nav{gap:.5rem;justify-content:space-between}
-  .lv2-nav a{font-size:.84rem}
+  .lv2-nav{gap:.1rem}
+  .lv2-nav a{font-size:.84rem;padding:1rem .45rem}
+  /* saat menempel di atas, area di bawah tombol melayang dibuat solid supaya teks yang tergulir tidak terlihat menembus */
+  .lv2-nav[data-stuck]{box-shadow:0 -3.75rem 0 0 var(--fude-surface,#191918),0 10px 24px -14px rgba(0,0,0,.8)}
   .lv2-hide-s{display:none}
   .lv2-ns{display:inline}
 
