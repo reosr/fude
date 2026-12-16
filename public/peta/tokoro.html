@@ -122,22 +122,6 @@ h1{margin:2px 0 6px;font:800 clamp(26px,5vw,36px)/1.15 var(--sans);letter-spacin
 .rm .trk{margin:28px 12px 8px}
 .rm .trk s:first-of-type{transform:none}
 .rm .trk s:last-of-type{transform:translateX(-100%)}
-
-.rm h3,.rm .bd *{text-transform:none;letter-spacing:normal}
-.rm .dcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}
-.rm .dc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:8px;align-content:start;transition:transform .2s,border-color .2s}
-.rm .dc:hover{transform:translateY(-2px);border-color:var(--accent)}
-.rm .dc h4{margin:0;font:800 15px var(--sans);color:var(--accent)}
-.rm .dc p{margin:0;display:grid;gap:1px}
-.rm .dc small{font:700 11px var(--sans);color:var(--ink2);text-transform:uppercase;letter-spacing:.06em}
-@media (max-width:560px){
-body{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
-.wrap .st,.wrap .board{padding:18px 14px 14px;border-radius:16px}
-.rm .stg{grid-template-columns:repeat(3,1fr);gap:6px}
-.rm .stg button{padding:10px 8px}.rm .stg b{font-size:14px}.rm .stg small{font-size:11px}
-.rm .fm{padding:12px 6px;gap:6px}.rm .bk{padding:6px 10px}.rm .bk b{font-size:16px}
-.rm .ex .big{font-size:20px}}
-@media (max-width:560px){.rm .stg small{white-space:nowrap;font-size:10.5px}.rm .stg button{padding:10px 6px}}
 </style>
 <style>
 .stage{position:relative;padding:4px 0}
@@ -1258,7 +1242,9 @@ note:"Hanya bentuk kata kerja sebelum ところ yang berubah (bagian yang disoro
 note:"Kalau waktunya terasa sangat dekat dengan sekarang, keduanya bisa dipakai. Kalau sudah lewat hari atau bulan tapi masih terasa baru, pakai ばかり."}];
 function show(i){const m=M[i];
  $("#dfC").innerHTML=M.map((a,k)=>`<button data-d="${k}" aria-pressed="${k===i}">${a.t}</button>`).join("");
- $("#dfG").innerHTML=`<div class="dcs">${m.h.map((hd,c)=>`<div class="dc"><h4>${hd}</h4>${m.R.map(r=>`<p><small>${r[0]}</small><span class="${/[ぁ-ん一-龥]/.test(r[c+1])?"ja":""}">${r[c+1]}</span></p>`).join("")}</div>`).join("")}</div>`;
+ const row=(c,cls)=>`<div class="rw${cls||""}" style="--n:${m.n}">${c.map((x,k)=>`<div class="${k?"ja-":"lb"}">${x}</div>`).join("")}</div>`;
+ $("#dfG").innerHTML=row(["",...m.h],"hd")+m.R.map(r=>row(r)).join("");
+ $("#dfG").querySelectorAll(".ja-").forEach(e=>{if(/[ぁ-ん一-龥]/.test(e.textContent))e.classList.add("ja")});
  $("#dfN").textContent=m.note}
 document.addEventListener("click",e=>{const b=e.target.closest("#dfC button");if(b)show(+b.dataset.d)});
 show(0);
