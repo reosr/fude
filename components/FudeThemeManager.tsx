@@ -14,8 +14,18 @@ export default function FudeThemeManager() {
     const applyTheme = () => {
       const storedTheme = getFudeProfile().themeId;
       const themeId = isFudeThemeId(storedTheme) ? storedTheme : "default";
+      const root = document.documentElement;
 
-      document.documentElement.dataset.fudeTheme = themeId;
+      // Warna tema berganti serentak; tanpa ini transisi warna teks dan latar
+      // saling mengejar dan sempat bertabrakan (teks nyaris tak terlihat).
+      if (root.dataset.fudeTheme !== themeId) {
+        root.dataset.themeSwitching = "1";
+        window.setTimeout(() => {
+          delete root.dataset.themeSwitching;
+        }, 80);
+      }
+
+      root.dataset.fudeTheme = themeId;
 
       const themeMeta = document.querySelector<HTMLMetaElement>(
         'meta[name="theme-color"]'

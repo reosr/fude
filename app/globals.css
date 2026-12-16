@@ -934,6 +934,14 @@ html[data-fude-theme="kinpaku"] {
 }
 
 
+/* Saat tema berganti, matikan transisi sebentar supaya warna teks dan latar
+   langsung menuju nilai akhir bersama-sama, bukan saling berpapasan. */
+html[data-theme-switching] *,
+html[data-theme-switching] *::before,
+html[data-theme-switching] *::after {
+  transition: none !important;
+}
+
 /* Akari — Sakura Dawn: palette sampled from the wallpaper.
    Sakura pink, Torii vermilion, Fuji blue, pine green and sunrise gold. */
 html[data-fude-theme="akari"] {
