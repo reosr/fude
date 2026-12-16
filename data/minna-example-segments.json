@@ -1629,11 +1629,11 @@
   },
   "35:2:1": {
     "jp": "modifier:安ければ、|modifier:この|object:靴を|action:買います。",
-    "id": "modifier:Kalau murah,|-: saya|action: akan membeli|object: sepatu|modifier: ini."
+    "id": "modifier:Jika murah,|-: saya|action: akan membeli|object: sepatu|modifier: ini."
   },
   "35:2:2": {
     "jp": "reason:都合がよければ、|time:明日|action:会いましょう。",
-    "id": "reason:Kalau waktunya cocok,|action: mari bertemu|time: besok."
+    "id": "reason:Jika waktunya cocok,|action: mari bertemu|time: besok."
   },
   "35:2:3": {
     "jp": "modifier:静か|reason:なら、|modifier:この|object:部屋を|predicate:借りたいです。",
@@ -2497,7 +2497,7 @@
   },
   "42:0:3": {
     "jp": "object:新しい車を|reason:買うために、|-:お金を|action:貯めています。",
-    "id": "-:Saya|action: sedang menabung uang|reason: untuk membeli|object: mobil baru."
+    "id": "-:Saya|action: sedang menabung|reason: untuk membeli|object: mobil baru."
   },
   "42:0:4": {
     "jp": "location:日本で|reason:働くために、|object:日本語を|action:勉強しています。",
@@ -2505,7 +2505,7 @@
   },
   "42:0:5": {
     "jp": "object:家を|reason:買うために、|-:お金を|action:貯めています。",
-    "id": "-:Saya|action: menabung uang|reason: untuk membeli|object: rumah."
+    "id": "-:Saya|action: menabung|reason: untuk membeli|object: rumah."
   },
   "42:0:6": {
     "jp": "reason:子供のために、|time:毎朝|object:お弁当を|action:作ります。",
@@ -3133,7 +3133,7 @@
   },
   "46:4:4": {
     "jp": "time:毎朝|action:走っているんですね。|predicate:元気なわけです。",
-    "id": "-:Oh, kamu|action: berlari|time: setiap pagi.|predicate: Pantas saja bugar."
+    "id": "-:Oh, kamu|action: berlari|time: setiap pagi.|predicate: Pantas saja| -: kamu|predicate: bugar."
   },
   "46:4:5": {
     "jp": "reason:日本に十年も住んでいるから、|subject:日本語が|predicate:上手なわけです。",
@@ -3679,4 +3679,4 @@
     "jp": "time:後ほど|object:書類を|action:お送りいたします。",
     "id": "time:Nanti|complement: kami|action: akan mengirimkan|object: dokumen tersebut."
   }
-}
+}\n
