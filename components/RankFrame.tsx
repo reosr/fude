@@ -136,21 +136,24 @@ const AURAS: (Aura | null)[] = [
   { colors: ["255,236,170", "255,255,255", "255,90,100"], strength: 1.2, wisps: 10, flicker: true, swirl: 6 }, // Tenkaichi: putih-emas dan ruby
   { colors: ["190,215,255", "235,225,255", "255,170,230"], strength: 1.3, wisps: 10, flicker: true, swirl: 5.5 }, // Hao: aurora
   { colors: ["80,255,190", "200,255,230", "255,225,120"], strength: 1.4, wisps: 10, flicker: true, swirl: 5 }, // Ryujin: giok
-  { colors: ["255,255,255", "255,214,120", "255,120,220"], strength: 1.5, wisps: 10, flicker: true, swirl: 4.5 }, // Mugen: cahaya tak berbatas
-  { colors: ["150,205,255", "235,240,255", "200,170,255"], strength: 1.55, wisps: 10, flicker: true, swirl: 4.2 }, // Tenjin: cahaya langit
-  { colors: ["235,240,255", "255,90,100", "255,225,150"], strength: 1.65, wisps: 10, flicker: true, swirl: 3.9 }, // Kensei: kilat bilah perak dan ruby
-  { colors: ["255,240,190", "255,255,255", "170,220,255"], strength: 1.8, wisps: 10, flicker: true, swirl: 3.5 }, // Nihonjin: cahaya ilahi
+  { colors: ["255,255,255", "255,214,120", "255,120,220"], strength: 1.5, wisps: 12, flicker: true, swirl: 4.5 }, // Mugen: cahaya tak berbatas
+  { colors: ["150,205,255", "235,240,255", "200,170,255"], strength: 1.55, wisps: 13, flicker: true, swirl: 4.2 }, // Tenjin: cahaya langit
+  { colors: ["235,240,255", "255,90,100", "255,225,150"], strength: 1.65, wisps: 15, flicker: true, swirl: 3.9 }, // Kensei: kilat bilah perak dan ruby
+  { colors: ["255,240,190", "255,255,255", "170,220,255"], strength: 1.8, wisps: 16, flicker: true, swirl: 3.5 }, // Nihonjin: cahaya ilahi
 ];
 
 // Posisi awal lidah energi: [x %, bawah %] terhadap bingkai. Sebagian keluar dari sisi, sebagian dari atas.
 const WISP_POSITIONS: [number, number][] = [
   [8, 30], [92, 30], [16, 52], [84, 52], [30, 72],
   [70, 72], [50, 78], [4, 10], [96, 10], [40, 76],
+  [22, 40], [78, 40], [36, 88], [64, 88], [12, 74], [88, 74],
 ];
 
-function AuraLayers({ aura, compact }: { aura: Aura; compact: boolean }) {
+function AuraLayers({ aura, compact, tierIndex }: { aura: Aura; compact: boolean; tierIndex: number }) {
   const [c1, c2, c3] = aura.colors;
-  const size = (compact ? 0.22 : 0.26) * (0.7 + aura.strength * 0.3);
+  // Aura membesar seiring rank: di dock ikut naik tipis, di profil naik jelas di rank tinggi.
+  const grow = compact ? 1 + Math.min(tierIndex, 13) * 0.018 : 1 + Math.max(0, tierIndex - 4) * 0.05;
+  const size = (compact ? 0.23 : 0.26) * (0.7 + aura.strength * 0.3) * grow;
   const blur = (compact ? 5 : 12) * (0.8 + aura.strength * 0.2);
   const edge = (0.5 / (0.5 + size)) * 100;
   const mask = `radial-gradient(circle closest-side, transparent ${edge - 6}%, #000 ${edge + 4}%, transparent 100%)`;
@@ -159,9 +162,11 @@ function AuraLayers({ aura, compact }: { aura: Aura; compact: boolean }) {
   const swirlA = `conic-gradient(from 0deg, rgba(${c1},0.95), rgba(${c1},0) 22%, rgba(${c2},0.9) 38%, rgba(${c2},0) 58%, rgba(${c3},0.9) 76%, rgba(${c1},0.95))`;
   const swirlB = `conic-gradient(from 120deg, rgba(${c3},0.85), rgba(${c3},0) 25%, rgba(${c1},0.9) 45%, rgba(${c1},0) 65%, rgba(${c2},0.85) 85%, rgba(${c3},0.85))`;
 
-  const wispCount = compact ? Math.min(aura.wisps, 6) : aura.wisps;
-  const wispWidth = compact ? "17%" : "14%";
-  const wispHeight = compact ? "34%" : "42%";
+  const wispCount = compact ? Math.min(aura.wisps, tierIndex >= 10 ? 8 : tierIndex >= 6 ? 7 : 6) : aura.wisps;
+  const wispWidth = compact ? "15%" : "14%";
+  const wispHeight = compact
+    ? `${(36 + Math.min(tierIndex, 13) * 0.5).toFixed(1)}%`
+    : `${(42 + Math.max(0, tierIndex - 4) * 2.4).toFixed(1)}%`;
 
   return (
     <>
@@ -386,6 +391,7 @@ const RANK_FRAME_CSS = `
   .rf-d-ember, .rf-d-bolt, .rf-c-heart, .rf-c-bubble, .rf-c-petal { display: none; }
   .rf-ripple, .rf-burst, .rf-rise, .rf-wisp, .rf-void, .rf-ember { display: none; }
   .rf-spark { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
+  .rf-feather { display: none; }
 }
   /* ---- Tema terang (Akari): efek sisi Light dibuat lebih pekat agar terbaca di latar krem ---- */
 :root[data-fude-theme="akari"] {
@@ -408,6 +414,33 @@ const RANK_FRAME_CSS = `
 :root[data-fude-theme="akari"] .rf-burst {
   filter: brightness(var(--rf-l-dim)) saturate(var(--rf-l-sat));
 }
+  .rf-lstar { color: rgb(var(--rf-c)); filter: drop-shadow(0 0 4px rgba(var(--rf-c),0.85)); }
+  .rf-lwing { filter: drop-shadow(0 0 5px rgba(var(--rf-c),0.55)); }
+  .rf-lpillar { filter: blur(7px); }
+  .rf-lrays {
+    -webkit-mask-image: radial-gradient(circle closest-side, transparent 58%, #000 64%, #000 88%, transparent 100%);
+    mask-image: radial-gradient(circle closest-side, transparent 58%, #000 64%, #000 88%, transparent 100%);
+  }
+  .rf-lhalo {
+    position: absolute; left: 50%; width: 46%; height: 13%; pointer-events: none;
+    border-radius: 9999px;
+    border: 2px solid rgba(255,246,208,0.95);
+    background: radial-gradient(ellipse at center, rgba(255,251,228,0.45), transparent 70%);
+    box-shadow: 0 0 12px rgba(var(--rf-c),0.9), 0 0 28px rgba(var(--rf-c),0.5), inset 0 0 8px rgba(255,255,255,0.75);
+  }
+  @keyframes rf-feather-fall {
+    0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+    12% { opacity: 0.95; }
+    85% { opacity: 0.8; }
+    100% { transform: translate(var(--fx, 18px), var(--fy, 130px)) rotate(70deg); opacity: 0; }
+  }
+  .rf-feather {
+    position: absolute; pointer-events: none; width: 10px; height: 19px; opacity: 0;
+    border-radius: 90% 10% 90% 10%;
+    background: radial-gradient(ellipse at 40% 35%, #fffef6 0%, #ffe9a8 58%, rgba(var(--rf-c),0.75) 100%);
+    box-shadow: 0 0 7px rgba(var(--rf-c),0.7);
+    animation: rf-feather-fall 6s linear infinite;
+  }
   .rf-lring { filter: drop-shadow(0 0 3px rgba(var(--rf-c),0.9)); }
 .rf-lring-t {
   fill: #fff6d6; font-family: serif; font-weight: 700;
@@ -654,8 +687,12 @@ type DarkLook = {
   glyphs: number;
   /** Tanduk di kiri-kanan atas bingkai: 0 = tanpa, 1-4 = makin besar (hanya tampilan penuh). */
   horns: 0 | 1 | 2 | 3 | 4;
-  /** Sayap bayangan: 0 = tanpa, 1 = kecil, 2 = besar, 3 = dua pasang (hanya tampilan penuh). */
-  wings: 0 | 1 | 2 | 3;
+  /** Sayap bayangan: 0 = tanpa, 1 = kecil, 2 = besar, 3 = dua pasang, 4 = tiga pasang. */
+  wings: 0 | 1 | 2 | 3 | 4;
+  /** Duri bayangan yang memancar dari tepi bingkai: 0 = tanpa, 1-4 = makin banyak. */
+  thorns: 0 | 1 | 2 | 3 | 4;
+  /** Cincin gerhana miring yang mengorbit: 0 = tanpa, 1-4 = makin banyak. */
+  halos: 0 | 1 | 2 | 3 | 4;
   /** Seluruh dekorasi dan cincin berganti warna pelan (pelangi). */
   prism: boolean;
   crown: "dark" | null;
@@ -677,33 +714,33 @@ const obsidian = (c: string, a: string) =>
 
 const DARK_LOOKS: DarkLook[] = [
   // 0 Minarai: grafit polos
-  { color: "120,112,140", accent: "170,160,200", hot: "210,205,230", thickness: [1.5, 3], glow: 0, layers: [], streaks: 0, embers: 0, reach: 1, bolts: 0, corona: 0, glint: null, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 0, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
+  { color: "120,112,140", accent: "170,160,200", hot: "210,205,230", thickness: [1.5, 3], glow: 0, layers: [], streaks: 0, embers: 0, reach: 1, bolts: 0, corona: 0, glint: null, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 0, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, thorns: 0, halos: 0, prism: false, crown: null },
   // 1 Kenshi (lv 3): kabut bulan perak-lavender, tipis dan lambat
-  { color: "168,172,225", accent: "215,220,255", hot: "248,249,255", thickness: RING_THIN, glow: 0.5, layers: [L("c", "tight", 0.03, 0.007, 1, 15, 0.6), L("k", "tight", 0.03, 0.008, 2, 17, 0.4)], streaks: 0, embers: 0, reach: 0.8, bolts: 0, corona: 0.35, glint: 6, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 0, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
+  { color: "168,172,225", accent: "215,220,255", hot: "248,249,255", thickness: RING_THIN, glow: 0.5, layers: [L("c", "tight", 0.03, 0.007, 1, 15, 0.6), L("k", "tight", 0.03, 0.008, 2, 17, 0.4)], streaks: 0, embers: 0, reach: 0.8, bolts: 0, corona: 0.35, glint: 6, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 0, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, thorns: 0, halos: 0, prism: false, crown: null },
   // 2 Bushi (lv 6): hijau racun, dua serpihan kristal mulai mengorbit
-  { color: "60,205,95", accent: "200,255,120", hot: "238,255,205", thickness: RING_THIN, glow: 0.7, layers: [L("c", "tight", 0.03, 0.008, 3, 11, 0.8), L("a", "tight", 0.05, 0.006, 5, 8, 0.4), L("k", "tight", 0.03, 0.008, 4, 12, 0.55)], streaks: 0, embers: 3, reach: 0.9, bolts: 0, corona: 0.5, glint: 5, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 2, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
+  { color: "60,205,95", accent: "200,255,120", hot: "238,255,205", thickness: RING_THIN, glow: 0.7, layers: [L("c", "tight", 0.03, 0.008, 3, 11, 0.8), L("a", "tight", 0.05, 0.006, 5, 8, 0.4), L("k", "tight", 0.03, 0.008, 4, 12, 0.55)], streaks: 0, embers: 3, reach: 0.9, bolts: 0, corona: 0.5, glint: 5, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 2, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, thorns: 0, halos: 0, prism: false, crown: null },
   // 3 Samurai (lv 10): merah darah, lingkaran sihir segitiga muncul
-  { color: "238,28,62", accent: "255,112,80", hot: "255,218,195", thickness: RING_THIN, glow: 0.9, layers: [L("c", "column", 0.032, 0.007, 6, 9, 0.9), L("a", "tight", 0.055, 0.006, 8, 6.5, 0.55), L("k", "column", 0.03, 0.008, 7, 10, 0.62)], streaks: 3, embers: 4, reach: 1, bolts: 1, corona: 0.7, glint: 4.2, orbs: 2, rings: 0, ticks: false, pulse: false, flicker: true, shards: 3, arcs: 2, sigil: { n: 3, k: 1 }, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
+  { color: "238,28,62", accent: "255,112,80", hot: "255,218,195", thickness: RING_THIN, glow: 0.9, layers: [L("c", "column", 0.032, 0.007, 6, 9, 0.9), L("a", "tight", 0.055, 0.006, 8, 6.5, 0.55), L("k", "column", 0.03, 0.008, 7, 10, 0.62)], streaks: 3, embers: 4, reach: 1, bolts: 1, corona: 0.7, glint: 4.2, orbs: 2, rings: 0, ticks: false, pulse: false, flicker: true, shards: 3, arcs: 2, sigil: { n: 3, k: 1 }, glyphs: 0, horns: 0, wings: 0, thorns: 0, halos: 1, prism: false, crown: null },
   // 4 Hatamoto (lv 15): ungu kerajaan, pentagram, pita aksara, petir
-  { color: "140,78,255", accent: "224,120,255", hot: "246,228,255", thickness: RING_THIN, glow: 1.05, layers: [L("c", "column", 0.034, 0.007, 9, 8, 0.95), L("a", "tight", 0.06, 0.005, 11, 5.5, 0.65), L("k", "column", 0.03, 0.008, 10, 9, 0.66), L("h", "tight", 0.09, 0.004, 12, 4, 0.45)], streaks: 6, embers: 4, reach: 1.1, bolts: 3, corona: 0.85, glint: 3.8, orbs: 3, rings: 0, ticks: false, pulse: false, flicker: true, shards: 4, arcs: 4, sigil: { n: 5, k: 2 }, glyphs: 6, horns: 0, wings: 0, prism: false, crown: null },
+  { color: "140,78,255", accent: "224,120,255", hot: "246,228,255", thickness: RING_THIN, glow: 1.05, layers: [L("c", "column", 0.034, 0.007, 9, 8, 0.95), L("a", "tight", 0.06, 0.005, 11, 5.5, 0.65), L("k", "column", 0.03, 0.008, 10, 9, 0.66), L("h", "tight", 0.09, 0.004, 12, 4, 0.45)], streaks: 6, embers: 4, reach: 1.1, bolts: 3, corona: 0.85, glint: 3.8, orbs: 3, rings: 0, ticks: false, pulse: false, flicker: true, shards: 4, arcs: 4, sigil: { n: 5, k: 2 }, glyphs: 6, horns: 0, wings: 0, thorns: 0, halos: 1, prism: false, crown: null },
   // 5 Daimyo (lv 21): api jiwa biru azur, heksagram, tanduk kecil
-  { color: "36,148,255", accent: "92,236,255", hot: "226,250,255", thickness: RING_THIN, glow: 1.2, layers: [L("c", "column", 0.036, 0.007, 13, 6.5, 1), L("a", "column", 0.05, 0.006, 15, 5, 0.75), L("k", "column", 0.032, 0.008, 14, 7, 0.68), L("h", "tight", 0.08, 0.004, 16, 3.6, 0.5)], streaks: 9, embers: 7, reach: 1.25, bolts: 3, corona: 1, glint: 3.4, orbs: 4, rings: 1, ticks: false, pulse: true, flicker: true, shards: 5, arcs: 5, sigil: { n: 6, k: 2 }, glyphs: 8, horns: 1, wings: 0, prism: false, crown: null },
+  { color: "36,148,255", accent: "92,236,255", hot: "226,250,255", thickness: RING_THIN, glow: 1.2, layers: [L("c", "column", 0.036, 0.007, 13, 6.5, 1), L("a", "column", 0.05, 0.006, 15, 5, 0.75), L("k", "column", 0.032, 0.008, 14, 7, 0.68), L("h", "tight", 0.08, 0.004, 16, 3.6, 0.5)], streaks: 9, embers: 7, reach: 1.25, bolts: 3, corona: 1, glint: 3.4, orbs: 4, rings: 1, ticks: false, pulse: true, flicker: true, shards: 5, arcs: 5, sigil: { n: 6, k: 2 }, glyphs: 8, horns: 1, wings: 0, thorns: 1, halos: 2, prism: false, crown: null },
   // 6 Shogun (lv 28): emas lebur berujung api neraka, heptagram, tanduk, sayap bayangan, mahkota hitam
-  { color: "255,178,28", accent: "255,62,32", hot: "255,246,200", thickness: RING_THIN, glow: 1.35, layers: [L("c", "column", 0.036, 0.007, 17, 6, 1), L("c", "wide", 0.022, 0.009, 18, 10, 0.55), L("a", "tight", 0.055, 0.005, 20, 4.6, 0.8), L("k", "column", 0.032, 0.008, 19, 6.5, 0.7), L("h", "tight", 0.085, 0.004, 21, 3.4, 0.55)], streaks: 12, embers: 8, reach: 1.35, bolts: 4, corona: 1.35, glint: 3, orbs: 5, rings: 1, ticks: true, pulse: true, flicker: true, shards: 6, arcs: 6, sigil: { n: 7, k: 3 }, glyphs: 10, horns: 2, wings: 1, prism: false, crown: "dark" },
+  { color: "255,178,28", accent: "255,62,32", hot: "255,246,200", thickness: RING_THIN, glow: 1.35, layers: [L("c", "column", 0.036, 0.007, 17, 6, 1), L("c", "wide", 0.022, 0.009, 18, 10, 0.55), L("a", "tight", 0.055, 0.005, 20, 4.6, 0.8), L("k", "column", 0.032, 0.008, 19, 6.5, 0.7), L("h", "tight", 0.085, 0.004, 21, 3.4, 0.55)], streaks: 12, embers: 8, reach: 1.35, bolts: 4, corona: 1.35, glint: 3, orbs: 5, rings: 1, ticks: true, pulse: true, flicker: true, shards: 6, arcs: 6, sigil: { n: 7, k: 3 }, glyphs: 10, horns: 2, wings: 1, thorns: 1, halos: 2, prism: false, crown: "dark" },
   // 7 Tenkaichi (lv 36): void prismatik (warna berganti pelan), oktagram ganda, tanduk besar, sayap penuh
-  { color: "255,64,150", accent: "132,92,255", hot: "255,246,255", thickness: RING_THIN, glow: 1.55, layers: [L("c", "column", 0.038, 0.007, 22, 5.5, 1), L("a", "wide", 0.024, 0.009, 23, 9, 0.7), L("a", "tight", 0.06, 0.004, 25, 4.2, 0.85), L("k", "column", 0.033, 0.008, 24, 6, 0.75), L("k", "wide", 0.025, 0.009, 27, 8.5, 0.5), L("h", "tight", 0.09, 0.004, 26, 3, 0.65)], streaks: 16, embers: 10, reach: 1.5, bolts: 6, corona: 1.7, glint: 2.6, orbs: 6, rings: 2, ticks: true, pulse: true, flicker: true, shards: 8, arcs: 9, sigil: { n: 8, k: 3 }, glyphs: 12, horns: 3, wings: 2, prism: true, crown: "dark" },
+  { color: "255,64,150", accent: "132,92,255", hot: "255,246,255", thickness: RING_THIN, glow: 1.55, layers: [L("c", "column", 0.038, 0.007, 22, 5.5, 1), L("a", "wide", 0.024, 0.009, 23, 9, 0.7), L("a", "tight", 0.06, 0.004, 25, 4.2, 0.85), L("k", "column", 0.033, 0.008, 24, 6, 0.75), L("k", "wide", 0.025, 0.009, 27, 8.5, 0.5), L("h", "tight", 0.09, 0.004, 26, 3, 0.65)], streaks: 16, embers: 10, reach: 1.5, bolts: 6, corona: 1.7, glint: 2.6, orbs: 6, rings: 2, ticks: true, pulse: true, flicker: true, shards: 8, arcs: 9, sigil: { n: 8, k: 3 }, glyphs: 12, horns: 3, wings: 2, thorns: 2, halos: 3, prism: true, crown: "dark" },
   // 8 Hao (lv 45): api neraka jingga-merah, nonagram, sayap dua pasang, tanduk besar
-  { color: "255,106,20", accent: "255,38,24", hot: "255,236,176", thickness: RING_THIN, glow: 1.65, layers: [L("c", "column", 0.038, 0.007, 28, 5.2, 1), L("a", "wide", 0.024, 0.009, 29, 8.5, 0.75), L("a", "tight", 0.06, 0.004, 30, 4, 0.9), L("k", "column", 0.033, 0.008, 31, 5.6, 0.78), L("k", "wide", 0.025, 0.009, 32, 8, 0.55), L("h", "tight", 0.09, 0.004, 33, 2.8, 0.7), L("h", "column", 0.07, 0.005, 34, 3.6, 0.4)], streaks: 18, embers: 12, reach: 1.6, bolts: 6, corona: 1.9, glint: 2.4, orbs: 7, rings: 2, ticks: true, pulse: true, flicker: true, shards: 10, arcs: 11, sigil: { n: 9, k: 4 }, glyphs: 14, horns: 3, wings: 3, prism: false, crown: "dark" },
+  { color: "255,106,20", accent: "255,38,24", hot: "255,236,176", thickness: RING_THIN, glow: 1.65, layers: [L("c", "column", 0.038, 0.007, 28, 5.2, 1), L("a", "wide", 0.024, 0.009, 29, 8.5, 0.75), L("a", "tight", 0.06, 0.004, 30, 4, 0.9), L("k", "column", 0.033, 0.008, 31, 5.6, 0.78), L("k", "wide", 0.025, 0.009, 32, 8, 0.55), L("h", "tight", 0.09, 0.004, 33, 2.8, 0.7), L("h", "column", 0.07, 0.005, 34, 3.6, 0.4)], streaks: 18, embers: 12, reach: 1.6, bolts: 6, corona: 1.9, glint: 2.4, orbs: 7, rings: 2, ticks: true, pulse: true, flicker: true, shards: 10, arcs: 11, sigil: { n: 9, k: 4 }, glyphs: 14, horns: 3, wings: 3, thorns: 2, halos: 3, prism: false, crown: "dark" },
   // 9 Ryujin (lv 55): teal beracun berujung hijau, dekagram, tanduk terbesar
-  { color: "20,228,208", accent: "140,255,110", hot: "230,255,250", thickness: RING_THIN, glow: 1.75, layers: [L("c", "column", 0.038, 0.007, 35, 5, 1), L("a", "wide", 0.024, 0.009, 36, 8, 0.78), L("a", "tight", 0.06, 0.004, 37, 3.8, 0.92), L("k", "column", 0.033, 0.008, 38, 5.4, 0.8), L("k", "wide", 0.025, 0.009, 39, 7.6, 0.58), L("h", "tight", 0.09, 0.004, 40, 2.6, 0.72), L("h", "column", 0.07, 0.005, 41, 3.4, 0.45)], streaks: 20, embers: 13, reach: 1.7, bolts: 6, corona: 2.1, glint: 2.2, orbs: 8, rings: 2, ticks: true, pulse: true, flicker: true, shards: 12, arcs: 13, sigil: { n: 10, k: 3 }, glyphs: 16, horns: 4, wings: 3, prism: false, crown: "dark" },
+  { color: "20,228,208", accent: "140,255,110", hot: "230,255,250", thickness: RING_THIN, glow: 1.75, layers: [L("c", "column", 0.038, 0.007, 35, 5, 1), L("a", "wide", 0.024, 0.009, 36, 8, 0.78), L("a", "tight", 0.06, 0.004, 37, 3.8, 0.92), L("k", "column", 0.033, 0.008, 38, 5.4, 0.8), L("k", "wide", 0.025, 0.009, 39, 7.6, 0.58), L("h", "tight", 0.09, 0.004, 40, 2.6, 0.72), L("h", "column", 0.07, 0.005, 41, 3.4, 0.45)], streaks: 20, embers: 13, reach: 1.7, bolts: 6, corona: 2.1, glint: 2.2, orbs: 8, rings: 2, ticks: true, pulse: true, flicker: true, shards: 12, arcs: 13, sigil: { n: 10, k: 3 }, glyphs: 16, horns: 4, wings: 3, thorns: 3, halos: 3, prism: false, crown: "dark" },
   // 10 Mugen (lv 66): paling padat, warna berganti pelan, oktagram ganda 12 titik
-  { color: "255,70,110", accent: "120,120,255", hot: "255,255,255", thickness: RING_THIN, glow: 1.9, layers: [L("c", "column", 0.04, 0.007, 42, 4.8, 1), L("a", "wide", 0.026, 0.009, 43, 7.5, 0.8), L("a", "tight", 0.062, 0.004, 44, 3.6, 0.95), L("a", "column", 0.05, 0.006, 45, 4.4, 0.6), L("k", "column", 0.034, 0.008, 46, 5.2, 0.82), L("k", "wide", 0.026, 0.009, 47, 7.2, 0.6), L("h", "tight", 0.092, 0.004, 48, 2.4, 0.78), L("h", "column", 0.072, 0.005, 49, 3.2, 0.5)], streaks: 24, embers: 16, reach: 1.85, bolts: 6, corona: 2.4, glint: 2, orbs: 9, rings: 2, ticks: true, pulse: true, flicker: true, shards: 14, arcs: 16, sigil: { n: 12, k: 5 }, glyphs: 18, horns: 4, wings: 3, prism: true, crown: "dark" },
+  { color: "255,70,110", accent: "120,120,255", hot: "255,255,255", thickness: RING_THIN, glow: 1.9, layers: [L("c", "column", 0.04, 0.007, 42, 4.8, 1), L("a", "wide", 0.026, 0.009, 43, 7.5, 0.8), L("a", "tight", 0.062, 0.004, 44, 3.6, 0.95), L("a", "column", 0.05, 0.006, 45, 4.4, 0.6), L("k", "column", 0.034, 0.008, 46, 5.2, 0.82), L("k", "wide", 0.026, 0.009, 47, 7.2, 0.6), L("h", "tight", 0.092, 0.004, 48, 2.4, 0.78), L("h", "column", 0.072, 0.005, 49, 3.2, 0.5)], streaks: 24, embers: 16, reach: 1.85, bolts: 6, corona: 2.4, glint: 2, orbs: 9, rings: 2, ticks: true, pulse: true, flicker: true, shards: 14, arcs: 16, sigil: { n: 12, k: 5 }, glyphs: 18, horns: 4, wings: 4, thorns: 3, halos: 4, prism: true, crown: "dark" },
   // 11 Tenjin: indigo-ungu dengan hujan bintang, sigil 14 titik
-  { color: "96,120,255", accent: "176,128,255", hot: "238,242,255", thickness: RING_THIN, glow: 2.05, layers: [L("c", "column", 0.04, 0.007, 50, 4.6, 1), L("a", "wide", 0.026, 0.009, 51, 7.2, 0.82), L("a", "tight", 0.062, 0.004, 52, 3.4, 0.96), L("a", "column", 0.05, 0.006, 53, 4.2, 0.65), L("k", "column", 0.034, 0.008, 54, 5, 0.84), L("k", "wide", 0.026, 0.009, 55, 7, 0.62), L("h", "tight", 0.092, 0.004, 56, 2.3, 0.8), L("h", "column", 0.072, 0.005, 57, 3, 0.55)], streaks: 26, embers: 18, reach: 2, bolts: 6, corona: 2.6, glint: 1.8, orbs: 10, rings: 2, ticks: true, pulse: true, flicker: true, shards: 16, arcs: 18, sigil: { n: 14, k: 5 }, glyphs: 20, horns: 4, wings: 3, prism: false, crown: "dark" },
+  { color: "96,120,255", accent: "176,128,255", hot: "238,242,255", thickness: RING_THIN, glow: 2.05, layers: [L("c", "column", 0.04, 0.007, 50, 4.6, 1), L("a", "wide", 0.026, 0.009, 51, 7.2, 0.82), L("a", "tight", 0.062, 0.004, 52, 3.4, 0.96), L("a", "column", 0.05, 0.006, 53, 4.2, 0.65), L("k", "column", 0.034, 0.008, 54, 5, 0.84), L("k", "wide", 0.026, 0.009, 55, 7, 0.62), L("h", "tight", 0.092, 0.004, 56, 2.3, 0.8), L("h", "column", 0.072, 0.005, 57, 3, 0.55)], streaks: 26, embers: 18, reach: 2, bolts: 6, corona: 2.6, glint: 1.8, orbs: 10, rings: 2, ticks: true, pulse: true, flicker: true, shards: 16, arcs: 18, sigil: { n: 14, k: 5 }, glyphs: 20, horns: 4, wings: 4, thorns: 4, halos: 4, prism: false, crown: "dark" },
   // 12 Kensei: merah darah dan baja dingin, sigil 16 titik
-  { color: "236,24,52", accent: "206,212,228", hot: "255,240,240", thickness: RING_THIN, glow: 2.2, layers: [L("c", "column", 0.04, 0.007, 58, 4.4, 1), L("a", "wide", 0.026, 0.009, 59, 7, 0.84), L("a", "tight", 0.062, 0.004, 60, 3.2, 0.97), L("a", "column", 0.05, 0.006, 61, 4, 0.68), L("k", "column", 0.034, 0.008, 62, 4.8, 0.86), L("k", "wide", 0.026, 0.009, 63, 6.8, 0.64), L("h", "tight", 0.092, 0.004, 64, 2.2, 0.82), L("h", "column", 0.072, 0.005, 65, 2.9, 0.58)], streaks: 28, embers: 20, reach: 2.1, bolts: 6, corona: 2.8, glint: 1.6, orbs: 11, rings: 2, ticks: true, pulse: true, flicker: true, shards: 18, arcs: 20, sigil: { n: 16, k: 6 }, glyphs: 22, horns: 4, wings: 3, prism: false, crown: "dark" },
+  { color: "236,24,52", accent: "206,212,228", hot: "255,240,240", thickness: RING_THIN, glow: 2.2, layers: [L("c", "column", 0.04, 0.007, 58, 4.4, 1), L("a", "wide", 0.026, 0.009, 59, 7, 0.84), L("a", "tight", 0.062, 0.004, 60, 3.2, 0.97), L("a", "column", 0.05, 0.006, 61, 4, 0.68), L("k", "column", 0.034, 0.008, 62, 4.8, 0.86), L("k", "wide", 0.026, 0.009, 63, 6.8, 0.64), L("h", "tight", 0.092, 0.004, 64, 2.2, 0.82), L("h", "column", 0.072, 0.005, 65, 2.9, 0.58)], streaks: 28, embers: 20, reach: 2.1, bolts: 6, corona: 2.8, glint: 1.6, orbs: 11, rings: 2, ticks: true, pulse: true, flicker: true, shards: 18, arcs: 20, sigil: { n: 16, k: 6 }, glyphs: 22, horns: 4, wings: 4, thorns: 4, halos: 4, prism: false, crown: "dark" },
   // 13 Nihonjin: gerhana putih-emas, warna berganti pelan, sigil 18 titik
-  { color: "255,222,130", accent: "255,120,200", hot: "255,255,255", thickness: RING_THIN, glow: 2.4, layers: [L("c", "column", 0.042, 0.007, 66, 4.2, 1), L("a", "wide", 0.027, 0.009, 67, 6.8, 0.86), L("a", "tight", 0.064, 0.004, 68, 3, 0.98), L("a", "column", 0.052, 0.006, 69, 3.8, 0.7), L("k", "column", 0.035, 0.008, 70, 4.6, 0.88), L("k", "wide", 0.027, 0.009, 71, 6.6, 0.66), L("h", "tight", 0.094, 0.004, 72, 2.1, 0.84), L("h", "column", 0.074, 0.005, 73, 2.8, 0.6), L("h", "wide", 0.03, 0.008, 74, 5.5, 0.4)], streaks: 30, embers: 22, reach: 2.2, bolts: 6, corona: 3, glint: 1.4, orbs: 12, rings: 2, ticks: true, pulse: true, flicker: true, shards: 20, arcs: 22, sigil: { n: 18, k: 7 }, glyphs: 24, horns: 4, wings: 3, prism: true, crown: "dark" },
+  { color: "255,222,130", accent: "255,120,200", hot: "255,255,255", thickness: RING_THIN, glow: 2.4, layers: [L("c", "column", 0.042, 0.007, 66, 4.2, 1), L("a", "wide", 0.027, 0.009, 67, 6.8, 0.86), L("a", "tight", 0.064, 0.004, 68, 3, 0.98), L("a", "column", 0.052, 0.006, 69, 3.8, 0.7), L("k", "column", 0.035, 0.008, 70, 4.6, 0.88), L("k", "wide", 0.027, 0.009, 71, 6.6, 0.66), L("h", "tight", 0.094, 0.004, 72, 2.1, 0.84), L("h", "column", 0.074, 0.005, 73, 2.8, 0.6), L("h", "wide", 0.03, 0.008, 74, 5.5, 0.4)], streaks: 30, embers: 22, reach: 2.2, bolts: 6, corona: 3, glint: 1.4, orbs: 12, rings: 2, ticks: true, pulse: true, flicker: true, shards: 20, arcs: 22, sigil: { n: 18, k: 7 }, glyphs: 24, horns: 4, wings: 4, thorns: 4, halos: 4, prism: true, crown: "dark" },
 ];
 
 const BOLT_PATH = "M14 0 L3 34 L11 34 L7 60 L21 22 L13 22 Z";
@@ -745,6 +782,7 @@ function WingPair({
   width,
   top,
   tilt,
+  scale = 1,
 }: {
   c: string;
   a: string;
@@ -753,8 +791,10 @@ function WingPair({
   width: number;
   top: string;
   tilt: number;
+  scale?: number;
 }) {
-  const height = width * 0.8;
+  const w = width * scale;
+  const height = w * 0.8;
   const blade = ([tx, ty]: [number, number]) => {
     const mx = (100 + tx) / 2;
     const my = (46 + ty) / 2;
@@ -769,9 +809,9 @@ function WingPair({
           key={String(mirror)}
           className="absolute"
           style={{
-            ...(mirror ? { right: `${-(width - 10)}%` } : { left: `${-(width - 10)}%` }),
+            ...(mirror ? { right: `${-(w - 10)}%` } : { left: `${-(w - 10)}%` }),
             top,
-            width: `${width}%`,
+            width: `${w}%`,
             height: `${height}%`,
             transform: mirror ? "scaleX(-1)" : undefined,
           }}
@@ -809,11 +849,13 @@ function WingPair({
   );
 }
 
-// Sayap bayangan. Level 1 kecil, level 2 besar, level 3 menambah sepasang sayap bawah yang lebih kecil.
-function ShadowWings({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 }) {
+// Sayap bayangan. Level 1 kecil, level 2 besar, level 3 dua pasang, level 4 tiga pasang.
+function ShadowWings({ c, a, hot, level, compact }: { c: string; a: string; hot: string; level: 1 | 2 | 3 | 4; compact: boolean }) {
+  const sc = compact ? 0.76 : 1;
   return (
     <>
-      {level === 3 && <WingPair c={c} a={a} hot={hot} tips={WING_TIPS.slice(1, 4)} width={34} top="30%" tilt={-28} />}
+      {level >= 4 && <WingPair c={c} a={a} hot={hot} tips={WING_TIPS.slice(0, 3)} width={26} top="20%" tilt={-48} scale={sc} />}
+      {level >= 3 && <WingPair c={c} a={a} hot={hot} tips={WING_TIPS.slice(1, 4)} width={34} top="30%" tilt={-28} scale={sc} />}
       <WingPair
         c={c}
         a={a}
@@ -822,14 +864,82 @@ function ShadowWings({ c, a, hot, level }: { c: string; a: string; hot: string; 
         width={level === 1 ? 38 : 46}
         top="6%"
         tilt={0}
+        scale={sc}
       />
     </>
   );
 }
 
+// Duri bayangan yang memancar dari tepi bingkai, makin banyak di rank tinggi.
+function ShadowThorns({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 | 4 }) {
+  const count = [0, 8, 12, 16, 20][level];
+  return (
+    <span className="rf-a-spin rf-a-rev absolute inset-0" style={{ animationDuration: "90s" }}>
+      {Array.from({ length: count }, (_, i) => {
+        const deg = (360 / count) * i;
+        return (
+          <span key={i} className="absolute inset-0" style={{ transform: `rotate(${deg}deg)` }}>
+            <i
+              style={{
+                position: "absolute",
+                left: "46.5%",
+                top: "-8%",
+                width: "7%",
+                height: "19%",
+                display: "block",
+                clipPath: "polygon(50% 0%, 100% 100%, 58% 80%, 50% 92%, 42% 80%, 0% 100%)",
+                background: `linear-gradient(to top, #08080c 0%, rgb(${a}) 62%, rgb(${hot}) 100%)`,
+                filter: `drop-shadow(0 0 4px rgba(${c},0.85))`,
+              }}
+            />
+          </span>
+        );
+      })}
+    </span>
+  );
+}
+
+// Cincin gerhana miring yang mengorbit pelan di belakang foto.
+function ShadowHalos({ c, a, hot, level, compact }: { c: string; a: string; hot: string; level: 1 | 2 | 3 | 4; compact: boolean }) {
+  const tilts = [-22, 24, 76, -68];
+  const insets = compact
+    ? ["-8% -20%", "-20% -8%", "-14% -28%", "-28% -14%"]
+    : ["-10% -28%", "-28% -10%", "-18% -38%", "-38% -18%"];
+  return (
+    <>
+      {Array.from({ length: level }, (_, i) => (
+        <span key={i} className="absolute inset-0" style={{ transform: `rotate(${tilts[i]}deg)` }}>
+          <span
+            className={"rf-a-spin absolute rounded-full " + (i % 2 ? "rf-a-rev" : "")}
+            style={{
+              inset: insets[i],
+              border: `1px ${i % 2 ? "dashed" : "solid"} rgba(${i % 2 ? a : c},0.5)`,
+              animationDuration: `${22 + i * 8}s`,
+            }}
+          >
+            <i
+              style={{
+                position: "absolute",
+                left: "100%",
+                top: "50%",
+                width: compact ? 4 : 8,
+                height: compact ? 4 : 8,
+                transform: "translate(-50%, -50%)",
+                borderRadius: 9999,
+                background: `radial-gradient(circle, rgb(${hot}) 0 30%, rgb(${c}) 65%, transparent 100%)`,
+                boxShadow: `0 0 9px 1px rgba(${c},0.95)`,
+              }}
+            />
+          </span>
+        </span>
+      ))}
+    </>
+  );
+}
+
 // Sepasang tanduk melengkung di sisi atas bingkai; pangkalnya terselip di balik cincin.
-function ShadowHorns({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 | 4 }) {
-  const scale = HORN_SCALE[level];
+function ShadowHorns({ c, a, hot, level, compact }: { c: string; a: string; hot: string; level: 1 | 2 | 3 | 4; compact: boolean }) {
+  const scale = HORN_SCALE[level] * (compact ? 0.74 : 1);
   const w = 20 * scale;
   const h = 28 * scale;
 
@@ -902,25 +1012,25 @@ const TONE_ORDER: Record<Tone, number> = { c: 0, a: 0, k: 1, h: 2 };
 
 type Particle = { x: number; y: number; size: number; long: number; dx: number; dy: number; dur: number; delay: number; streak: boolean };
 
-function buildParticles(look: DarkLook, tierIndex: number): Particle[] {
+function buildParticles(look: DarkLook, tierIndex: number, compact = false): Particle[] {
   const rand = seeded(tierIndex * 389 + 5);
   const make = (streak: boolean): Particle => {
-    const dur = (streak ? 1.8 + rand() * 1.6 : 2.6 + rand() * 2.4) / Math.max(0.8, look.reach * 0.8);
+    const dur = (streak ? 1.8 + rand() * 1.6 : 2.6 + rand() * 2.4) / Math.max(0.8, look.reach * 0.8) * (compact ? 1.1 : 1);
     return {
       x: -4 + rand() * 108,
       y: streak ? 30 + rand() * 40 : 38 + rand() * 38,
-      size: streak ? 1.6 + rand() * 1.4 : 3 + rand() * 3,
-      long: streak ? 14 + rand() * 20 : 0,
-      dx: (rand() - 0.5) * (streak ? 14 : 46),
-      dy: -(streak ? 90 + rand() * 80 : 70 + rand() * 90) * look.reach,
+      size: (streak ? 1.6 + rand() * 1.4 : 3 + rand() * 3) * (compact ? 0.7 : 1),
+      long: (streak ? 14 + rand() * 20 : 0) * (compact ? 0.72 : 1),
+      dx: (rand() - 0.5) * (streak ? 14 : 46) * (compact ? 0.6 : 1),
+      dy: -(streak ? 90 + rand() * 80 : 70 + rand() * 90) * look.reach * (compact ? 0.55 : 1),
       dur,
       delay: -rand() * dur,
       streak,
     };
   };
   return [
-    ...Array.from({ length: look.streaks }, () => make(true)),
-    ...Array.from({ length: look.embers }, () => make(false)),
+    ...Array.from({ length: compact ? Math.min(look.streaks, 4) : look.streaks }, () => make(true)),
+    ...Array.from({ length: compact ? Math.min(look.embers, 5) : look.embers }, () => make(false)),
   ];
 }
 
@@ -990,14 +1100,15 @@ function DarkFrame({
   const k = look.corona;
   const thickness = compact ? look.thickness[0] : look.thickness[1];
   const ringBase = tierIndex === 0 ? "linear-gradient(135deg,#4a4a55,#15151a)" : obsidian(c, a);
-  const boltCount = compact ? 0 : look.bolts;
-  const shardCount = compact ? Math.min(look.shards, 4) : look.shards;
+  const boltCount = compact ? (tierIndex >= 10 ? 2 : 0) : look.bolts;
+  const shardCount = compact ? Math.min(look.shards, tierIndex >= 10 ? 6 : 4) : look.shards;
 
   const tones: Record<Tone, string> = { c, a, h: hot, k: "0,0,0" };
 
-  // Lapisan: warna dulu, asap hitam di atasnya, urat cahaya paling atas. Dock hanya 3 lapisan.
+  // Lapisan: warna dulu, asap hitam di atasnya, urat cahaya paling atas. Dock ikut bertambah lapisan di rank tinggi.
   const layers = useMemo(() => {
-    const picked = compact ? look.layers.slice(0, 3) : look.layers;
+    const compactCap = tierIndex >= 10 ? 5 : tierIndex >= 6 ? 4 : 3;
+    const picked = compact ? look.layers.slice(0, compactCap) : look.layers;
     return picked
       .map((layer, index) => ({ layer, index }))
       .sort((p, q) => TONE_ORDER[p.layer.tone] - TONE_ORDER[q.layer.tone] || p.index - q.index)
@@ -1005,10 +1116,10 @@ function DarkFrame({
         layer,
         image: noiseImage(layer.tone === "c" ? c : layer.tone === "a" ? a : layer.tone === "h" ? hot : "0,0,0", layer.fx, layer.fy, layer.seed),
       }));
-  }, [look, compact, c, a, hot]);
+  }, [look, compact, c, a, hot, tierIndex]);
 
-  const particles = useMemo(() => (compact ? [] : buildParticles(look, tierIndex)), [look, tierIndex, compact]);
-  const arcs = useMemo(() => (compact ? [] : buildArcs(look.arcs, tierIndex)), [look.arcs, tierIndex, compact]);
+  const particles = useMemo(() => buildParticles(look, tierIndex, compact), [look, tierIndex, compact]);
+  const arcs = useMemo(() => buildArcs(look.arcs, tierIndex).slice(0, compact ? 3 : look.arcs), [look.arcs, tierIndex, compact]);
 
   const rootStyle = {
     "--rf-c": c,
@@ -1055,18 +1166,18 @@ function DarkFrame({
         )}
 
         {/* Lingkaran sihir di belakang foto: bintang berputar, dan cincin ganda yang berputar berlawanan */}
-        {!compact && look.sigil && (
+        {look.sigil && (
           <>
             <svg
               aria-hidden
               viewBox="-100 -100 200 200"
               className="rf-a-spin absolute overflow-visible"
               style={{
-                left: "-22%",
-                top: "-22%",
-                width: "144%",
-                height: "144%",
-                opacity: 0.75,
+                left: compact ? "-14%" : "-22%",
+                top: compact ? "-14%" : "-22%",
+                width: compact ? "128%" : "144%",
+                height: compact ? "128%" : "144%",
+                opacity: compact ? 0.55 : 0.75,
                 animationDuration: "90s",
                 filter: `drop-shadow(0 0 4px rgba(${c},0.85))`,
               }}
@@ -1078,11 +1189,11 @@ function DarkFrame({
               viewBox="-100 -100 200 200"
               className="rf-a-spin rf-a-rev absolute overflow-visible"
               style={{
-                left: "-22%",
-                top: "-22%",
-                width: "144%",
-                height: "144%",
-                opacity: 0.8,
+                left: compact ? "-14%" : "-22%",
+                top: compact ? "-14%" : "-22%",
+                width: compact ? "128%" : "144%",
+                height: compact ? "128%" : "144%",
+                opacity: compact ? 0.62 : 0.8,
                 animationDuration: "140s",
                 filter: `drop-shadow(0 0 3px rgba(${a},0.8))`,
               }}
@@ -1139,20 +1250,27 @@ function DarkFrame({
           />
         )}
 
+        {/* Cincin gerhana miring di belakang aura */}
+        {look.halos > 0 && <ShadowHalos c={c} a={a} hot={hot} level={look.halos as 1 | 2 | 3 | 4} compact={compact} />}
+
         {/* Sayap bayangan (rank atas) */}
-        {!compact && look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2 | 3} />}
+        {look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2 | 3 | 4} compact={compact} />}
 
         {/* Lapisan aura yang bergulir naik */}
         {layers.map(({ layer, image }, i) => {
           const shape = SHAPES[layer.shape];
-          const reach = compact ? 0.8 : look.reach > 1 ? 1 + (look.reach - 1) * 0.4 : look.reach;
+          // Aura membesar seiring rank, termasuk di dock.
+          const reach = compact
+            ? 0.9 + Math.min(tierIndex, 13) * 0.03
+            : (look.reach > 1 ? 1 + (look.reach - 1) * 0.4 : look.reach) * (1 + Math.max(0, tierIndex - 7) * 0.055);
+          const sideGrow = compact ? 1 : 1 + Math.max(0, tierIndex - 6) * 0.025;
           return (
             <span
               key={i}
               className="absolute"
               style={{
-                left: `${-shape.side * 100}%`,
-                right: `${-shape.side * 100}%`,
+                left: `${-shape.side * sideGrow * 100}%`,
+                right: `${-shape.side * sideGrow * 100}%`,
                 top: `${-shape.top * reach * 100}%`,
                 bottom: `${shape.bottom * 100}%`,
                 WebkitMaskImage: DOME_MASK,
@@ -1184,8 +1302,11 @@ function DarkFrame({
           );
         })}
 
+        {/* Duri bayangan yang memancar dari tepi bingkai */}
+        {look.thorns > 0 && <ShadowThorns c={c} a={a} hot={hot} level={look.thorns as 1 | 2 | 3 | 4} />}
+
         {/* Tanduk (rank atas) */}
-        {!compact && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} />}
+        {look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} compact={compact} />}
 
         {/* Garis cahaya tipis dan bara yang terbang naik */}
         {particles.map((p, i) => (
@@ -1360,7 +1481,7 @@ function DarkFrame({
         {/* Kilat: cahaya yang menerangi sekitar sesaat, lalu sambaran listrik bercabang dari cincin */}
         {arcs.length > 0 && (
           <>
-            {arcs.length >= 4 && (
+            {!compact && arcs.length >= 4 && (
               <span
                 className="rf-d-bolt"
                 style={
@@ -1740,40 +1861,43 @@ type RankFrameProps = {
 // Hanya tampilan penuh (profil); mode ringkas (dock) tidak memakainya.
 // ---------------------------------------------------------------------------
 type LightExtra = {
-  wings: 0 | 1 | 2 | 3;
+  wings: 0 | 1 | 2 | 3 | 4;
   halo: boolean;
   pillar: number;
   motes: number;
   feathers: number;
   sigil: { n: number; k: number } | null;
   glyphs: number;
+  rays: number;
+  gems: number;
+  rings: 0 | 1 | 2 | 3 | 4;
 };
 
-const LIGHT_NONE: LightExtra = { wings: 0, halo: false, pillar: 0, motes: 0, feathers: 0, sigil: null, glyphs: 0 };
+const LIGHT_NONE: LightExtra = { wings: 0, halo: false, pillar: 0, motes: 0, feathers: 0, sigil: null, glyphs: 0, rays: 0, gems: 0, rings: 0 };
 
-// Sejajar dengan TIERS (indeks yang sama).
+// Sejajar dengan TIERS (indeks yang sama). Makin tinggi rank, makin banyak aksesoris dan auranya.
 const LIGHT_EXTRAS: LightExtra[] = [
   LIGHT_NONE, // 0 Minarai
   LIGHT_NONE, // 1 Kenshi
-  { ...LIGHT_NONE, motes: 3 }, // 2 Bushi
-  { ...LIGHT_NONE, halo: true, pillar: 0.3, motes: 4 }, // 3 Samurai
-  { ...LIGHT_NONE, halo: true, pillar: 0.4, motes: 5, sigil: { n: 6, k: 2 } }, // 4 Hatamoto
-  { ...LIGHT_NONE, halo: true, pillar: 0.5, sigil: { n: 6, k: 2 }, glyphs: 6 }, // 5 Daimyo
-  { ...LIGHT_NONE, wings: 1, pillar: 0.55, feathers: 3, sigil: { n: 7, k: 3 }, glyphs: 8 }, // 6 Shogun
-  { ...LIGHT_NONE, wings: 2, halo: true, pillar: 0.6, feathers: 4, sigil: { n: 8, k: 3 }, glyphs: 10 }, // 7 Tenkaichi
-  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.65, feathers: 4, sigil: { n: 9, k: 4 }, glyphs: 12 }, // 8 Hao
-  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.7, feathers: 5, sigil: { n: 10, k: 3 }, glyphs: 14 }, // 9 Ryujin
-  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.75, feathers: 6, sigil: { n: 12, k: 5 }, glyphs: 16 }, // 10 Mugen
-  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.8, feathers: 6, sigil: { n: 14, k: 5 }, glyphs: 18 }, // 11 Tenjin
-  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.85, feathers: 7, sigil: { n: 16, k: 6 }, glyphs: 20 }, // 12 Kensei
-  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.9, feathers: 8, sigil: { n: 18, k: 6 }, glyphs: 22 }, // 13 Nihonjin
+  { ...LIGHT_NONE, motes: 3, rays: 0.2 }, // 2 Bushi
+  { ...LIGHT_NONE, halo: true, pillar: 0.3, motes: 4, rays: 0.3 }, // 3 Samurai
+  { ...LIGHT_NONE, halo: true, pillar: 0.4, motes: 5, sigil: { n: 6, k: 2 }, rays: 0.4, gems: 4, rings: 1 }, // 4 Hatamoto
+  { ...LIGHT_NONE, halo: true, pillar: 0.5, sigil: { n: 6, k: 2 }, glyphs: 6, motes: 6, rays: 0.5, gems: 6, rings: 1 }, // 5 Daimyo
+  { ...LIGHT_NONE, wings: 1, halo: true, pillar: 0.55, feathers: 3, sigil: { n: 7, k: 3 }, glyphs: 8, motes: 7, rays: 0.58, gems: 8, rings: 1 }, // 6 Shogun
+  { ...LIGHT_NONE, wings: 2, halo: true, pillar: 0.6, feathers: 4, sigil: { n: 8, k: 3 }, glyphs: 10, motes: 8, rays: 0.68, gems: 10, rings: 2 }, // 7 Tenkaichi
+  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.65, feathers: 5, sigil: { n: 9, k: 4 }, glyphs: 12, motes: 9, rays: 0.76, gems: 12, rings: 2 }, // 8 Hao
+  { ...LIGHT_NONE, wings: 3, halo: true, pillar: 0.72, feathers: 6, sigil: { n: 10, k: 3 }, glyphs: 14, motes: 10, rays: 0.84, gems: 14, rings: 2 }, // 9 Ryujin
+  { ...LIGHT_NONE, wings: 4, halo: true, pillar: 0.8, feathers: 8, sigil: { n: 12, k: 5 }, glyphs: 16, motes: 12, rays: 0.92, gems: 16, rings: 3 }, // 10 Mugen
+  { ...LIGHT_NONE, wings: 4, halo: true, pillar: 0.88, feathers: 9, sigil: { n: 14, k: 5 }, glyphs: 18, motes: 13, rays: 0.96, gems: 18, rings: 3 }, // 11 Tenjin
+  { ...LIGHT_NONE, wings: 4, halo: true, pillar: 0.96, feathers: 11, sigil: { n: 16, k: 6 }, glyphs: 20, motes: 14, rays: 1, gems: 20, rings: 4 }, // 12 Kensei
+  { ...LIGHT_NONE, wings: 4, halo: true, pillar: 1.05, feathers: 13, sigil: { n: 18, k: 6 }, glyphs: 22, motes: 16, rays: 1, gems: 24, rings: 4 }, // 13 Nihonjin
 ];
 
 const LIGHT_GLYPHS = "光聖神天輝護祈福浄明陽徳慈恵清霊尊雅瑞祥煌麗";
 // Posisi awal bulu: [x %, y %, geser samping px]
 const FEATHER_SPOTS: [number, number, number][] = [
   [-8, 40, 16], [104, 34, -14], [-2, 62, 22], [98, 58, -20], [12, 22, 12], [88, 20, -10],
-  [-12, 52, 18], [108, 48, -18],
+  [-12, 52, 18], [108, 48, -18], [20, 8, 10], [80, 6, -12], [4, 78, 20], [96, 76, -18],
 ];
 
 // Sayap cahaya tiga lapis. Kotak sayap 100x100, pangkal sayap di (100, 64), bulu menyebar ke kiri-atas.
@@ -1880,21 +2004,125 @@ function LightWingPair({
   );
 }
 
-function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }) {
+// Permata cahaya yang mengorbit di sekitar bingkai.
+function LightGems({ count, compact }: { count: number; compact: boolean }) {
+  if (count <= 0) return null;
+  const layers = [
+    { inset: compact ? "-10%" : "-16%", size: compact ? 4 : 9, sec: 16 },
+    { inset: compact ? "-21%" : "-30%", size: compact ? 3 : 7, sec: 26, rev: true },
+  ];
+  const counts = [Math.ceil(count / 2), Math.floor(count / 2)];
+  return (
+    <>
+      {layers.map((layer, li) => {
+        const n = counts[li];
+        if (n <= 0) return null;
+        return (
+          <span
+            key={li}
+            className={"rf-a-spin absolute " + (layer.rev ? "rf-a-rev" : "")}
+            style={{ inset: layer.inset, animationDuration: `${layer.sec}s` }}
+          >
+            {Array.from({ length: n }, (_, i) => {
+              const rad = (((360 / n) * i + li * 24) * Math.PI) / 180;
+              return (
+                <i
+                  key={i}
+                  style={{
+                    position: "absolute",
+                    left: `${50 + 50 * Math.cos(rad)}%`,
+                    top: `${50 - 50 * Math.sin(rad)}%`,
+                    width: layer.size,
+                    height: layer.size * 1.6,
+                    transform: "translate(-50%, -50%) rotate(45deg)",
+                    background: "linear-gradient(135deg, #ffffff 0%, rgb(var(--rf-c)) 58%, #fff6d6 100%)",
+                    clipPath: "polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%)",
+                    filter: "drop-shadow(0 0 4px rgba(var(--rf-c),0.9))",
+                  }}
+                />
+              );
+            })}
+          </span>
+        );
+      })}
+    </>
+  );
+}
+
+// Cincin cahaya miring yang mengorbit pelan di belakang foto.
+function LightOrbitRings({ level, compact }: { level: 1 | 2 | 3 | 4; compact: boolean }) {
+  const tilts = [-24, 26, 78, -70];
+  const insets = compact
+    ? ["-8% -22%", "-22% -8%", "-14% -30%", "-30% -14%"]
+    : ["-10% -30%", "-30% -10%", "-18% -40%", "-40% -18%"];
+  return (
+    <>
+      {Array.from({ length: level }, (_, i) => (
+        <span key={i} className="absolute inset-0" style={{ transform: `rotate(${tilts[i]}deg)` }}>
+          <span
+            className={"rf-a-spin absolute rounded-full " + (i % 2 ? "rf-a-rev" : "")}
+            style={{
+              inset: insets[i],
+              border: `${compact ? 1 : 1.2}px solid rgba(255,244,200,0.5)`,
+              boxShadow: "0 0 8px rgba(var(--rf-c),0.35)",
+              animationDuration: `${24 + i * 9}s`,
+            }}
+          >
+            <i
+              style={{
+                position: "absolute",
+                left: "100%",
+                top: "50%",
+                width: compact ? 4 : 7,
+                height: compact ? 4 : 7,
+                transform: "translate(-50%, -50%)",
+                borderRadius: 9999,
+                background: "radial-gradient(circle, #ffffff 0 35%, rgb(var(--rf-c)) 70%, transparent 100%)",
+                boxShadow: "0 0 8px 1px rgba(var(--rf-c),0.95)",
+              }}
+            />
+          </span>
+        </span>
+      ))}
+    </>
+  );
+}
+
+function LightExtras({ tierIndex, crown, compact }: { tierIndex: number; crown: boolean; compact: boolean }) {
   const uid = useId().replace(/:/g, "");
   const x = LIGHT_EXTRAS[tierIndex] ?? LIGHT_EXTRAS[LIGHT_EXTRAS.length - 1];
-  if (!x.wings && !x.halo && !x.pillar && !x.motes && !x.feathers && !x.sigil && !x.glyphs) return null;
+  if (!x.wings && !x.halo && !x.pillar && !x.motes && !x.feathers && !x.sigil && !x.glyphs && !x.rays && !x.gems && !x.rings) return null;
+
+  const wingScale = compact ? 0.8 : 1;
+  const wingW = (w: number) => w * wingScale;
+  const moteCount = compact ? Math.min(x.motes, 6) : x.motes;
+  const featherCount = compact ? Math.min(x.feathers, 5) : x.feathers;
 
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0">
+      {/* Sinar matahari suci di belakang foto */}
+      {x.rays > 0 && (
+        <span
+          className="rf-lrays rf-a-spin absolute rounded-full"
+          style={{
+            inset: compact ? "-34%" : "-48%",
+            background: `repeating-conic-gradient(from 0deg, rgba(255,240,190,${(0.36 * x.rays).toFixed(2)}) 0deg 2.4deg, transparent 2.4deg 11deg)`,
+            animationDuration: "46s",
+          }}
+        />
+      )}
+
+      {/* Cincin cahaya miring yang mengorbit */}
+      {x.rings > 0 && <LightOrbitRings level={x.rings as 1 | 2 | 3 | 4} compact={compact} />}
+
       {/* Kabut cahaya yang naik di belakang foto */}
       {x.pillar > 0 && (
         <span
           className="rf-lpillar rf-breathe absolute rounded-full"
           style={{
-            left: "-18%",
-            right: "-18%",
-            top: "-70%",
+            left: `${compact ? -14 : -18}%`,
+            right: `${compact ? -14 : -18}%`,
+            top: compact ? "-55%" : `${-(70 + Math.max(0, tierIndex - 6) * 4)}%`,
             bottom: "-4%",
             background: `radial-gradient(ellipse 50% 62% at 50% 64%, rgba(255,246,214,${(0.5 * x.pillar).toFixed(2)}) 0%, rgba(var(--rf-c),${(0.26 * x.pillar).toFixed(2)}) 48%, transparent 100%)`,
           }}
@@ -1907,14 +2135,28 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
           <svg
             viewBox="-100 -100 200 200"
             className="rf-a-spin rf-lstar absolute overflow-visible"
-            style={{ left: "-22%", top: "-22%", width: "144%", height: "144%", opacity: 0.6, animationDuration: "90s" }}
+            style={{
+              left: `${compact ? -14 : -22}%`,
+              top: `${compact ? -14 : -22}%`,
+              width: `${compact ? 128 : 144}%`,
+              height: `${compact ? 128 : 144}%`,
+              opacity: compact ? 0.55 : 0.6,
+              animationDuration: "90s",
+            }}
           >
             <path d={starPath(x.sigil.n, x.sigil.k, 96)} fill="none" stroke="currentColor" strokeWidth="0.9" strokeLinejoin="round" />
           </svg>
           <svg
             viewBox="-100 -100 200 200"
             className="rf-a-spin rf-a-rev rf-lstar absolute overflow-visible"
-            style={{ left: "-22%", top: "-22%", width: "144%", height: "144%", opacity: 0.65, animationDuration: "140s" }}
+            style={{
+              left: `${compact ? -14 : -22}%`,
+              top: `${compact ? -14 : -22}%`,
+              width: `${compact ? 128 : 144}%`,
+              height: `${compact ? 128 : 144}%`,
+              opacity: compact ? 0.6 : 0.65,
+              animationDuration: "140s",
+            }}
           >
             <circle r="100" fill="none" stroke="currentColor" strokeWidth="1" />
             <circle r="87" fill="none" stroke="currentColor" strokeWidth="0.8" strokeDasharray="2 5" />
@@ -1923,28 +2165,28 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
       )}
 
       {/* Pita aksara kanji yang melengkung mengikuti lingkaran */}
-        {x.glyphs > 0 && (() => {
-          const r = 89;
-          const fs = 8.5;
-          const chars = x.glyphs * 2; // huruf + titik pemisah
-          const spacing = (2 * Math.PI * r - chars * fs) / chars;
-          const text =
-            Array.from({ length: x.glyphs }, (_, i) => LIGHT_GLYPHS[i % LIGHT_GLYPHS.length]).join("・") + "・";
-          return (
-            <svg
-              viewBox="-100 -100 200 200"
-              className="rf-a-spin rf-lring absolute overflow-visible"
-              style={{ left: "-22%", top: "-22%", width: "144%", height: "144%", animationDuration: "120s" }}
-            >
-              <defs>
-                <path id={`rf-lp-${uid}`} d={`M ${r} 0 A ${r} ${r} 0 1 1 ${-r} 0 A ${r} ${r} 0 1 1 ${r} 0`} fill="none" />
-              </defs>
-              <text className="rf-lring-t" fontSize={fs} letterSpacing={spacing}>
-                <textPath href={`#rf-lp-${uid}`}>{text}</textPath>
-              </text>
-            </svg>
-          );
-        })()}
+      {!compact && x.glyphs > 0 && (() => {
+        const r = 89;
+        const fs = 8.5;
+        const chars = x.glyphs * 2; // huruf + titik pemisah
+        const spacing = (2 * Math.PI * r - chars * fs) / chars;
+        const text =
+          Array.from({ length: x.glyphs }, (_, i) => LIGHT_GLYPHS[i % LIGHT_GLYPHS.length]).join("・") + "・";
+        return (
+          <svg
+            viewBox="-100 -100 200 200"
+            className="rf-a-spin rf-lring absolute overflow-visible"
+            style={{ left: "-22%", top: "-22%", width: "144%", height: "144%", animationDuration: "120s" }}
+          >
+            <defs>
+              <path id={`rf-lp-${uid}`} d={`M ${r} 0 A ${r} ${r} 0 1 1 ${-r} 0 A ${r} ${r} 0 1 1 ${r} 0`} fill="none" />
+            </defs>
+            <text className="rf-lring-t" fontSize={fs} letterSpacing={spacing}>
+              <textPath href={`#rf-lp-${uid}`}>{text}</textPath>
+            </text>
+          </svg>
+        );
+      })()}
 
       {/* Sayap cahaya */}
       {x.wings > 0 && (
@@ -1963,25 +2205,29 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
               </radialGradient>
             </defs>
           </svg>
-          {x.wings === 3 && <LightWingPair uid={uid} p={5} width={34} rootAt={62} tilt={-28} />}
+          {x.wings >= 3 && <LightWingPair uid={uid} p={5} width={wingW(34)} rootAt={62} tilt={-28} />}
+          {x.wings >= 4 && <LightWingPair uid={uid} p={4} width={wingW(24)} rootAt={73} tilt={-52} />}
           <LightWingPair
             uid={uid}
-            p={[6, 8, 9][x.wings - 1]}
-            width={[44, 52, 58][x.wings - 1]}
+            p={[6, 8, 9, 10][Math.min(x.wings, 4) - 1]}
+            width={wingW([44, 52, 58, 62][Math.min(x.wings, 4) - 1])}
             rootAt={44}
             tilt={0}
           />
         </>
       )}
 
+      {/* Permata cahaya yang mengorbit */}
+      {x.gems > 0 && <LightGems count={compact ? Math.min(x.gems, 10) : x.gems} compact={compact} />}
+
       {/* Debu cahaya naik */}
-      {Array.from({ length: x.motes }, (_, i) => (
+      {Array.from({ length: moteCount }, (_, i) => (
         <span
           key={`m${i}`}
           className="rf-rise"
           style={{
             left: `${RISE_POSITIONS[i % RISE_POSITIONS.length]}%`,
-            top: "58%",
+            top: compact ? "62%" : "58%",
             animationDelay: `${i * 0.55}s`,
             animationDuration: `${3.2 + (i % 3) * 0.5}s`,
           }}
@@ -1989,7 +2235,7 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
       ))}
 
       {/* Bulu yang jatuh pelan */}
-      {FEATHER_SPOTS.slice(0, x.feathers).map(([fx, fy, drift], i) => (
+      {FEATHER_SPOTS.slice(0, featherCount).map(([fx, fy, drift], i) => (
         <i
           key={`f${i}`}
           className="rf-feather"
@@ -1997,9 +2243,12 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
             {
               left: `${fx}%`,
               top: `${fy}%`,
+              width: compact ? 7 : 10,
+              height: compact ? 13 : 19,
               animationDelay: `${i * 1.3}s`,
               animationDuration: `${5 + (i % 3) * 0.8}s`,
-              "--fx": `${drift}px`,
+              "--fx": `${drift * (compact ? 0.6 : 1)}px`,
+              "--fy": compact ? "44px" : "130px",
             } as CSSProperties
           }
         />
@@ -2009,7 +2258,12 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
       {x.halo && (
         <span
           className="rf-lhalo rf-crown"
-          style={{ top: crown ? "-34%" : "-20%", transform: "translateX(-50%)" }}
+          style={{
+            top: compact ? (crown ? "-32%" : "-18%") : crown ? "-34%" : "-20%",
+            width: compact ? "36%" : "46%",
+            height: compact ? "10%" : "13%",
+            transform: "translateX(-50%)",
+          }}
         />
       )}
     </div>
@@ -2993,13 +3247,13 @@ export default function RankFrame({
     <div className={"relative " + className + (still ? " rf-still" : "")} style={rootStyle} data-rank-tier={tierIndex}>
       <style>{RANK_FRAME_CSS}</style>
 
-      {!compact && <LightExtras tierIndex={tierIndex} crown={tier.crown !== null} />}
+      <LightExtras tierIndex={tierIndex} crown={tier.crown !== null} compact={compact} />
 
       {/* Dekorasi di belakang avatar (ikut berganti warna di Tenkaichi) */}
       <div
         aria-hidden
         className={"rf-fx pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}      >
-        {isAura && aura && <AuraLayers aura={aura} compact={compact} />}
+        {isAura && aura && <AuraLayers aura={aura} compact={compact} tierIndex={tierIndex} />}
 
         {tier.rays > 0 && (
           <span
