@@ -5,6 +5,8 @@ import { createPortal } from "react-dom";
 import type { MouseEvent as ReactMouseEvent, PointerEvent as ReactPointerEvent, ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
 import SentenceThreads from "@/components/SentenceThreads";
+import SentenceMap from "@/components/SentenceMap";
+import { getSentenceMap } from "@/data/sentence-maps";
 import { kanaToRomaji } from "@/lib/kana-romaji";
 import { romanizeJapaneseSource } from "@/lib/japanese-romaji";
 import { GRAMMAR_ROMAJI_WORDS } from "@/lib/grammar-romaji-data";
@@ -2086,6 +2088,10 @@ function GrammarExampleView({
     );
   }
 
+  // Kalimat yang sudah punya peta lengkap memakai tampilan kartu benang berlabel.
+  const sentenceMap = getSentenceMap(example.japanese);
+  if (sentenceMap) return <SentenceMap data={sentenceMap} />;
+
   const japaneseContent = hasJapaneseSegments ? (
     <ColorSegments segments={displayVisual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
   ) : example.japaneseNode !== undefined ? (
@@ -2939,7 +2945,8 @@ export default function GrammarPatternDisplay({
         </section>
       )}
 
-      {!hideExamples && (usedRoles.length > 0 || hasWordPairs) && (
+      {/* Legenda warna lama disembunyikan bila semua contoh sudah berlabel di bloknya. */}
+      {!hideExamples && !examples.every((e) => getSentenceMap(e.japanese)) && (usedRoles.length > 0 || hasWordPairs) && (
         <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} hasUnmatched={hasUnmatched} hasWordPairs={hasWordPairs} />
       )}
 

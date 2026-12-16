@@ -1,0 +1,32 @@
+.board{--surface:#171A33;--ink:#ECEEFA;--ink2:#A3A9C8;--line:#2D3260;--accent:#9C86FF;--pola-fill:#7C5CF0;
+background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:16px;font-family:"Plus Jakarta Sans",system-ui,sans-serif;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.stage{position:relative;display:flex;flex-direction:column}
+.svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.svg path{fill:none;stroke-width:2.6;stroke-linecap:round}
+.row{position:relative;z-index:1;display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;gap:8px}
+.mid{height:110px}
+.blk{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;min-width:0;color:var(--ink);cursor:pointer;
+background:color-mix(in srgb,var(--rc) 9%,var(--surface));border:1.5px solid color-mix(in srgb,var(--rc) 40%,var(--line));border-radius:12px;padding:8px 12px 9px;transition:opacity .2s,box-shadow .2s}
+.blk:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tag{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rc)}
+.ja{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;font-size:22px;line-height:1.7;font-weight:500}
+.ja rt{font-size:10px;color:var(--ink2)}
+.ro{font-size:11.5px;font-style:italic;color:var(--ink2)}
+.gl{font-size:13px;font-weight:700}
+.tx{font-size:17px;font-weight:700}
+.x{font-size:10.5px;font-weight:600;color:var(--ink2);border:1px dashed var(--ink2);border-radius:999px;padding:0 8px}
+.add{background:transparent;border-style:dashed;border-color:var(--ink2)}
+.pola{background:var(--pola-fill);border-color:var(--pola-fill);color:#fff}
+.pola .tag,.pola .ro,.pola rt{color:#fff}
+.dim{opacity:.26}
+.on{border-color:var(--rc);box-shadow:0 0 0 3px color-mix(in srgb,var(--rc) 28%,transparent)}
+.note{margin-top:14px;border-left:4px solid var(--accent);border-radius:0 12px 12px 0;background:#20244A;padding:10px 14px;font-size:13.5px;line-height:1.6;color:var(--ink2)}
+@media (max-width:640px){
+.board{padding:10px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr)}
+.row{flex-direction:column;flex-wrap:nowrap;justify-content:center}
+.mid{height:auto}
+.blk{padding:6px}
+.ja{font-size:17px}
+.tx{font-size:14px}
+}
