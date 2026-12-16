@@ -159,10 +159,10 @@ span.lv2-ch{cursor:default}
 .lv2-practice div[role=group] button[aria-pressed=true]{background:var(--gold)!important;color:#1a1612!important}
 .lv2-practice div[role=progressbar]{height:2px!important;background:var(--line)!important}
 .lv2-practice div[role=progressbar]>div{background:var(--gold)!important}
-.lv2-practice [data-role=topic]:not([data-mark]){color:var(--t)!important;border-color:color-mix(in srgb,var(--t) 45%,transparent)!important;background-color:color-mix(in srgb,var(--t) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--t)!important;border-radius:3px!important}
-.lv2-practice [data-role=subject]:not([data-mark]),.lv2-practice [data-role=destination]:not([data-mark]),.lv2-practice [data-role=location]:not([data-mark]),.lv2-practice [data-role=method]:not([data-mark]),.lv2-practice [data-role=time]:not([data-mark]),.lv2-practice [data-role=reason]:not([data-mark]){color:var(--g)!important;border-color:color-mix(in srgb,var(--g) 45%,transparent)!important;background-color:color-mix(in srgb,var(--g) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--g)!important;border-radius:3px!important}
-.lv2-practice [data-role=object]:not([data-mark]),.lv2-practice [data-role=complement]:not([data-mark]),.lv2-practice [data-role=modifier]:not([data-mark]),.lv2-practice [data-role=quantity]:not([data-mark]){color:var(--o)!important;border-color:color-mix(in srgb,var(--o) 45%,transparent)!important;background-color:color-mix(in srgb,var(--o) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--o)!important;border-radius:3px!important}
-.lv2-practice [data-role=predicate]:not([data-mark]),.lv2-practice [data-role=action]:not([data-mark]),.lv2-practice [data-role=polite]:not([data-mark]),.lv2-practice [data-role=adverb]:not([data-mark]),.lv2-practice [data-role=relation]:not([data-mark]),.lv2-practice [data-role=question]:not([data-mark]),.lv2-practice [data-role=qmark]:not([data-mark]){color:var(--v)!important;border-color:color-mix(in srgb,var(--v) 45%,transparent)!important;background-color:color-mix(in srgb,var(--v) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--v)!important;border-radius:3px!important}
+.lv2-practice [data-role=topic]:not([data-mark]){color:var(--rc,var(--t))!important;border-color:color-mix(in srgb,var(--rc,var(--t)) 45%,transparent)!important;background-color:color-mix(in srgb,var(--rc,var(--t)) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--rc,var(--t))!important;border-radius:3px!important}
+.lv2-practice [data-role=subject]:not([data-mark]),.lv2-practice [data-role=destination]:not([data-mark]),.lv2-practice [data-role=location]:not([data-mark]),.lv2-practice [data-role=method]:not([data-mark]),.lv2-practice [data-role=time]:not([data-mark]),.lv2-practice [data-role=reason]:not([data-mark]){color:var(--rc,var(--g))!important;border-color:color-mix(in srgb,var(--rc,var(--g)) 45%,transparent)!important;background-color:color-mix(in srgb,var(--rc,var(--g)) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--rc,var(--g))!important;border-radius:3px!important}
+.lv2-practice [data-role=object]:not([data-mark]),.lv2-practice [data-role=complement]:not([data-mark]),.lv2-practice [data-role=modifier]:not([data-mark]),.lv2-practice [data-role=quantity]:not([data-mark]){color:var(--rc,var(--o))!important;border-color:color-mix(in srgb,var(--rc,var(--o)) 45%,transparent)!important;background-color:color-mix(in srgb,var(--rc,var(--o)) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--rc,var(--o))!important;border-radius:3px!important}
+.lv2-practice [data-role=predicate]:not([data-mark]),.lv2-practice [data-role=action]:not([data-mark]),.lv2-practice [data-role=polite]:not([data-mark]),.lv2-practice [data-role=adverb]:not([data-mark]),.lv2-practice [data-role=relation]:not([data-mark]),.lv2-practice [data-role=question]:not([data-mark]),.lv2-practice [data-role=qmark]:not([data-mark]){color:var(--rc,var(--v))!important;border-color:color-mix(in srgb,var(--rc,var(--v)) 45%,transparent)!important;background-color:color-mix(in srgb,var(--rc,var(--v)) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--rc,var(--v))!important;border-radius:3px!important}
 .lv2-practice [data-role][data-mark]{border-radius:3px!important}
 .lv2-practice [class*="text-[#8D98A7]"],.lv2-practice [class*="text-[#B8C0CC]"]{color:var(--mut)!important}
 .lv2-practice [class*="text-[#C7CED8]"]{color:var(--ink)!important}
@@ -194,6 +194,11 @@ span.lv2-ch{cursor:default}
     line-height:1.45;padding:.6rem .9rem;border-bottom:0;border-left:2px solid transparent;margin-left:-1px}
   .lv2-tabs button[aria-selected=true]{border-left-color:var(--gold)}
 }
+
+/* kartu susun kalimat: sudut membulat, slot kosong bernuansa warna peran, zona sorot saat kartu melayang */
+.lv2-practice span[data-tile][data-role],.lv2-practice span[data-tile][data-mark]{border-radius:.75rem!important}
+.lv2-practice span[data-slot]{border-color:var(--sc,var(--line))!important;background:var(--sb,color-mix(in srgb,var(--ink) 3%,transparent))!important}
+.lv2-practice [data-over=true]{border-color:var(--gold)!important;border-style:solid!important;background:color-mix(in srgb,var(--gold) 10%,transparent)!important}
 
 @media (prefers-reduced-motion:reduce){
   .lv2 *{animation:none!important;transition:none!important}
