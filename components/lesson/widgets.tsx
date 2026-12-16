@@ -338,8 +338,8 @@ function conjugate(v: Verb, form: TargetForm): ConjStage {
   if (form === "nai") return { text: stem + "ない", note: "Tambahkan ない." };
   if (form === "potential") return { text: stem.slice(0, -1) + "できる", note: "Ubah し menjadi できる." };
   if (form === "volitional") return { text: stem + "よう", note: "Tambahkan よう." };
-  if (form === "passive") return { text: stem + "れる", note: "Tambahkan れる." };
-  return { text: stem + "せる", note: "Tambahkan せる." };
+  if (form === "passive") return { text: stem.slice(0, -1) + "される", note: "Ubah し menjadi される." };
+  return { text: stem.slice(0, -1) + "させる", note: "Ubah し menjadi させる." };
 }
 
 function buildSet(form: ConjFormId): ConjSet {
