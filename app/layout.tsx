@@ -12,6 +12,7 @@ import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
 import { AdminAccessProvider } from "@/components/AdminAccessProvider";
 import FudeThemeManager from "@/components/FudeThemeManager";
+import { FUDE_THEME_INIT_SCRIPT } from "@/lib/fude-themes";
 import ScrollbarAutoHide from "@/components/ScrollbarAutoHide";
 import PwaRegister from "@/components/PwaRegister";
 
@@ -50,7 +51,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id" data-fude-theme="default">
+    // suppressHydrationWarning: skrip inline di <head> mungkin sudah menyet
+    // data-fude-theme sebelum React hydration, jadi React harus menerima DOM
+    // yang sudah benar alih-alih JSX (data-fude-theme="default").
+    <html lang="id" data-fude-theme="default" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{ __html: FUDE_THEME_INIT_SCRIPT }}
+        />
+      </head>
       <body
         className={`${inter.variable} font-sans bg-[#121110] text-[#EAE6DD] overflow-x-hidden antialiased`}
         style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}

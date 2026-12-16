@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect } from "react";
 import {
   getFudeProfile,
   isFudeThemeId,
@@ -8,9 +8,15 @@ import {
 } from "@/lib/gamification";
 import { THEME_META_COLORS } from "@/lib/fude-themes";
 
+// StrictMode (default aktif di dev dengan app router) remount komponen sekali
+// dan mereset atribut <html> ke nilai dari JSX, menghapus nilai yang
+// ditetapkan skrip inline di <head>. Gunakan useLayoutEffect agar tema
+// dari profil tersimpan ditetapkan lagi sebelum paint.
+const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
+
 
 export default function FudeThemeManager() {
-  useEffect(() => {
+  useIsoLayoutEffect(() => {
     const applyTheme = () => {
       const storedTheme = getFudeProfile().themeId;
       const themeId = isFudeThemeId(storedTheme) ? storedTheme : "default";
