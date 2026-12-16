@@ -76,11 +76,15 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 
 /* contoh */
 .lv2-ex{position:relative;padding:1rem 0;border-bottom:1px solid var(--line)}
-.lv2-ripple-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
-.lv2-ripple{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:1.5px solid var(--rc,var(--gold));background:color-mix(in srgb,var(--rc,var(--gold)) 16%,transparent);animation:lv2-ripple .62s cubic-bezier(.2,.6,.3,1) forwards}
-.lv2-ripple::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid color-mix(in srgb,var(--rc,var(--gold)) 45%,transparent);animation:lv2-ripple-ring .62s cubic-bezier(.2,.6,.3,1) forwards}
-@keyframes lv2-ripple{0%{transform:scale(.35);opacity:.85}100%{transform:scale(9);opacity:0}}
-@keyframes lv2-ripple-ring{0%{transform:scale(.4);opacity:0}15%{opacity:.65}100%{transform:scale(14);opacity:0}}
+.lv2-ink-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.lv2-ink{position:absolute;width:7.8rem;max-width:42vw;height:auto;color:var(--gold);transform:translate(-32%,-50%) rotate(var(--rot,0deg));transform-origin:32% 50%;overflow:visible;opacity:0;animation:lv2-ink-swipe .8s cubic-bezier(.22,.8,.3,1) forwards}
+.lv2-ink-main,.lv2-ink-dry,.lv2-ink-drop{fill:currentColor}
+.lv2-ink-dry{opacity:.42}
+.lv2-ink-drop{transform-box:fill-box;transform-origin:center;opacity:0;animation:lv2-ink-drop .55s cubic-bezier(.2,.8,.2,1) forwards}
+.lv2-ink .d2{animation-delay:.05s}
+.lv2-ink .d3{animation-delay:.09s}
+@keyframes lv2-ink-swipe{0%{clip-path:inset(-18% 100% -18% 0);opacity:1}30%{clip-path:inset(-18% -8% -18% 0);opacity:1}68%{clip-path:inset(-18% -8% -18% 0);opacity:1}100%{clip-path:inset(-18% -8% -18% 0);opacity:0}}
+@keyframes lv2-ink-drop{0%{opacity:0;transform:scale(.2)}28%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:translateY(3px) scale(1.12)}}
 @keyframes lv2-brushline{from{background-size:0 2px}to{background-size:100% 2px}}
 .lv2-row{white-space:pre-wrap}
 .lv2-row.lv2-jp{font:400 1.45rem/2.1 'Shippori Mincho','Yu Mincho',serif}

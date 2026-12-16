@@ -351,7 +351,7 @@ function Chunks({
   );
 }
 
-type InkRipple = { id: number; x: number; y: number; c?: string };
+type InkRipple = { id: number; x: number; y: number; c?: string; rot: number };
 
 function ExampleRow({ item }: { item: ExampleItem }) {
   const [ref, inView] = useInView<HTMLDivElement>(0.35);
@@ -371,7 +371,13 @@ function ExampleRow({ item }: { item: ExampleItem }) {
     const id = ++rippleId.current;
     setRipples((list) => [
       ...list.slice(-3),
-      { id, x: x - box.left, y: y - box.top, c: role ? `var(--${FAMILY[role]})` : undefined },
+      {
+        id,
+        x: x - box.left,
+        y: y - box.top,
+        c: role ? `var(--${FAMILY[role]})` : undefined,
+        rot: ((id % 3) - 1) * 4,
+      },
     ]);
   };
   const removeRipple = (id: number) => setRipples((list) => list.filter((r) => r.id !== id));
@@ -393,16 +399,23 @@ function ExampleRow({ item }: { item: ExampleItem }) {
       ) : (
         <div className="lv2-row lv2-id">{item.idRaw}</div>
       )}
-      <div className="lv2-ripple-layer" aria-hidden="true">
+      <div className="lv2-ink-layer" aria-hidden="true">
         {ripples.map((r) => (
-          <span
+          <svg
             key={r.id}
-            className="lv2-ripple"
-            style={{ left: r.x, top: r.y, ...(r.c ? { "--rc": r.c } : {}) } as CSSProperties}
+            className="lv2-ink"
+            viewBox="0 0 140 56"
+            style={{ left: r.x, top: r.y, color: r.c, "--rot": `${r.rot}deg` } as CSSProperties}
             onAnimationEnd={(e) => {
-              if (e.animationName === "lv2-ripple") removeRipple(r.id);
+              if (e.animationName === "lv2-ink-swipe") removeRipple(r.id);
             }}
-          />
+          >
+            <path className="lv2-ink-main" d="M4 30 C20 19 44 15 72 17 C95 18 118 20 136 14 C128 27 108 36 80 37 C54 38 28 39 10 40 C6 37 4 34 4 30 Z" />
+            <path className="lv2-ink-dry" d="M24 14 C42 9 64 8 88 10 C72 15 50 17 30 18 Z" />
+            <circle className="lv2-ink-drop d1" cx="124" cy="42" r="3" />
+            <circle className="lv2-ink-drop d2" cx="136" cy="32" r="1.7" />
+            <path className="lv2-ink-drop d3" d="M16 8 C20 5 25 6 27 10 C23 13 18 13 16 8 Z" />
+          </svg>
         ))}
       </div>
       <p className="lv2-tag" aria-live="polite">{label}</p>
