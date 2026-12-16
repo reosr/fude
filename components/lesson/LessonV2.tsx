@@ -27,13 +27,6 @@ import type {
 import {
   CompareBars,
   ConditionFlow,
-  CONJ_CAUSATIVE,
-  CONJ_NAI,
-  CONJ_PASSIVE,
-  CONJ_POTENTIAL,
-  CONJ_TA,
-  CONJ_TE,
-  CONJ_VOLITIONAL,
   ConjugationLab,
   DirectionDiagram,
   GiveReceiveDiagram,
@@ -66,10 +59,11 @@ const cssVar = (name: string, value: number) => ({ [name]: value }) as CSSProper
 function getWidget(bab: number, index: number): ReactNode {
   if (bab === 5 && index === 0) return <DirectionDiagram />;
   if (bab === 12 && index === 1) return <CompareBars />;
-  if (bab === 14 && index === 0) return <ConjugationLab set={CONJ_TE} />;
+  if (bab === 14 && index === 0) return <ConjugationLab initialForm="te" />;
   if (bab === 15 && index === 0) return <PermissionCards />;
-  if (bab === 17 && index === 0) return <ConjugationLab set={CONJ_NAI} />;
-  if (bab === 19 && index === 0) return <ConjugationLab set={CONJ_TA} />;
+  if (bab === 17 && index === 0) return <ConjugationLab initialForm="nai" />;
+  if (bab === 18 && index === 0) return <ConjugationLab initialForm="dict" />;
+  if (bab === 19 && index === 0) return <ConjugationLab initialForm="ta" />;
   if (bab === 23 && index === 3) return <ConditionFlow keyword="と" cause="春に なる" effect="桜が 咲きます" />;
   if (bab === 24 && index === 0) {
     return (
@@ -87,11 +81,11 @@ function getWidget(bab: number, index: number): ReactNode {
     );
   }
   if (bab === 25 && index === 0) return <ConditionFlow keyword="たら" cause="時間が あったら" effect="映画を 見ます" />;
-  if (bab === 27 && index === 0) return <ConjugationLab set={CONJ_POTENTIAL} />;
-  if (bab === 31 && index === 0) return <ConjugationLab set={CONJ_VOLITIONAL} />;
-  if (bab === 37 && index === 0) return <ConjugationLab set={CONJ_PASSIVE} />;
+  if (bab === 27 && index === 0) return <ConjugationLab initialForm="potential" />;
+  if (bab === 31 && index === 0) return <ConjugationLab initialForm="volitional" />;
+  if (bab === 37 && index === 0) return <ConjugationLab initialForm="passive" />;
   if (bab === 41 && (index === 0 || index === 1)) return <GiveReceiveDiagram />;
-  if (bab === 48 && index === 0) return <ConjugationLab set={CONJ_CAUSATIVE} />;
+  if (bab === 48 && index === 0) return <ConjugationLab initialForm="causative" />;
   if (bab === 49 && index === 0) return <PolitenessLadder mode="sonkeigo" />;
   if (bab === 50 && index === 0) return <PolitenessLadder mode="kenjougo" />;
   return null;

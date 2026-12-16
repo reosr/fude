@@ -186,30 +186,182 @@ export function PolitenessLadder({ mode }: { mode: "sonkeigo" | "kenjougo" }) {
   );
 }
 
+/* ---------- konjugasi: data kata, aturan per kelompok, widget ---------- */
 export type ConjStage = { text: string; note: string };
 export type ConjWord = { id: string; word: string; meaning: string; stages: ConjStage[] };
 export type ConjGroup = { label: string; hint: string; words: ConjWord[] };
 export type ConjSet = { formLabel: string; formHint: string; groups: ConjGroup[] };
+export type ConjFormId = "dict" | "te" | "nai" | "ta" | "potential" | "volitional" | "passive" | "causative";
+type TargetForm = Exclude<ConjFormId, "dict">;
 
-const cw = (word: string, meaning: string, stages: [string, string][]): ConjWord => ({
-  id: `${word}-${meaning}`,
-  word,
-  meaning,
-  stages: stages.map(([text, note]) => ({ text, note })),
-});
-const G1 = "Akhiran う・く・ぐ・す・つ・ぬ・ぶ・む・る";
-const G2 = "Kata kerja -る dengan bunyi sebelum る di baris い／え";
-const G3 = "する dan 来る";
-const g1 = (words: ConjWord[], hint = G1): ConjGroup => ({ label: "Kelompok 1", hint, words });
-const g2 = (words: ConjWord[], hint = G2): ConjGroup => ({ label: "Kelompok 2", hint, words });
-const g3 = (words: ConjWord[], hint = G3): ConjGroup => ({ label: "Kelompok 3", hint, words });
+type Verb = { masu: string; dict: string; meaning: string; group: 1 | 2 | 3 };
+
+const VERBS: Verb[] = [
+  // Kelompok 1: akhiran う・く・ぐ・す・つ・ぬ・ぶ・む・る
+  { masu: "書きます", dict: "書く", meaning: "menulis", group: 1 },
+  { masu: "行きます", dict: "行く", meaning: "pergi", group: 1 },
+  { masu: "飲みます", dict: "飲む", meaning: "minum", group: 1 },
+  { masu: "買います", dict: "買う", meaning: "membeli", group: 1 },
+  { masu: "待ちます", dict: "待つ", meaning: "menunggu", group: 1 },
+  { masu: "話します", dict: "話す", meaning: "berbicara", group: 1 },
+  { masu: "帰ります", dict: "帰る", meaning: "pulang", group: 1 },
+  { masu: "遊びます", dict: "遊ぶ", meaning: "bermain", group: 1 },
+  { masu: "泳ぎます", dict: "泳ぐ", meaning: "berenang", group: 1 },
+  { masu: "死にます", dict: "死ぬ", meaning: "meninggal", group: 1 },
+  // Kelompok 2: kata kerja -る dengan bunyi sebelum る di baris い／え
+  { masu: "食べます", dict: "食べる", meaning: "makan", group: 2 },
+  { masu: "見ます", dict: "見る", meaning: "melihat", group: 2 },
+  { masu: "教えます", dict: "教える", meaning: "mengajar", group: 2 },
+  { masu: "起きます", dict: "起きる", meaning: "bangun", group: 2 },
+  // Kelompok 3: する dan 来る
+  { masu: "します", dict: "する", meaning: "melakukan", group: 3 },
+  { masu: "勉強します", dict: "勉強する", meaning: "belajar", group: 3 },
+  { masu: "来ます", dict: "来る", meaning: "datang", group: 3 },
+];
+
+const GROUP_META: Record<1 | 2 | 3, { label: string; hint: string }> = {
+  1: { label: "Kelompok 1", hint: "Akhiran う・く・ぐ・す・つ・ぬ・ぶ・む・る" },
+  2: { label: "Kelompok 2", hint: "Kata kerja -る dengan bunyi sebelum る di baris い／え" },
+  3: { label: "Kelompok 3", hint: "する dan 来る" },
+};
+
+export const CONJ_FORMS: Record<ConjFormId, { label: string; tab: string; hint: string }> = {
+  dict: { label: "Bentuk kamus", tab: "Kamus", hint: "Bentuk dasar kata kerja. Dipakai sebelum こと, と, 前に, dan sebagainya." },
+  te: { label: "Bentuk て", tab: "て", hint: "Untuk meminta, menyambung kegiatan, dan menyatakan keadaan yang sedang berlangsung." },
+  nai: { label: "Bentuk ない", tab: "ない", hint: "Bentuk negatif biasa untuk larangan, kewajiban, dan 'tanpa melakukan'." },
+  ta: { label: "Bentuk た", tab: "た", hint: "Bentuk lampau, dasar pengalaman, dan rangkaian kegiatan." },
+  potential: { label: "Bentuk potensial", tab: "Potensial", hint: "Menyatakan kemampuan atau kemungkinan: 'bisa melakukan'." },
+  volitional: { label: "Bentuk volisional", tab: "Volisional", hint: "Bentuk ajakan dan niat: 'ayo' atau 'mari'." },
+  passive: { label: "Bentuk pasif", tab: "Pasif", hint: "Subjek menerima tindakan atau terdampak oleh tindakan itu." },
+  causative: { label: "Bentuk kausatif", tab: "Kausatif", hint: "Menyuruh atau mengizinkan orang lain melakukan sesuatu." },
+};
+
+const CONJ_FORM_ORDER: ConjFormId[] = ["dict", "te", "nai", "ta", "potential", "volitional", "passive", "causative"];
+
+type GodanRule = {
+  te: string;
+  ta: string;
+  nai: string;
+  potential: string;
+  volitional: string;
+  passive: string;
+  causative: string;
+  aRow: string;
+  eRow: string;
+  oRow: string;
+};
+
+const GODAN_ENDINGS: Record<string, GodanRule> = {
+  う: { te: "って", ta: "った", nai: "わない", potential: "える", volitional: "おう", passive: "われる", causative: "わせる", aRow: "わ", eRow: "え", oRow: "お" },
+  く: { te: "いて", ta: "いた", nai: "かない", potential: "ける", volitional: "こう", passive: "かれる", causative: "かせる", aRow: "か", eRow: "け", oRow: "こ" },
+  ぐ: { te: "いで", ta: "いだ", nai: "がない", potential: "げる", volitional: "ごう", passive: "がれる", causative: "がせる", aRow: "が", eRow: "げ", oRow: "ご" },
+  す: { te: "して", ta: "した", nai: "さない", potential: "せる", volitional: "そう", passive: "される", causative: "させる", aRow: "さ", eRow: "せ", oRow: "そ" },
+  つ: { te: "って", ta: "った", nai: "たない", potential: "てる", volitional: "とう", passive: "たれる", causative: "たせる", aRow: "た", eRow: "て", oRow: "と" },
+  ぬ: { te: "んで", ta: "んだ", nai: "なない", potential: "ねる", volitional: "のう", passive: "なれる", causative: "なせる", aRow: "な", eRow: "ね", oRow: "の" },
+  ぶ: { te: "んで", ta: "んだ", nai: "ばない", potential: "べる", volitional: "ぼう", passive: "ばれる", causative: "ばせる", aRow: "ば", eRow: "べ", oRow: "ぼ" },
+  む: { te: "んで", ta: "んだ", nai: "まない", potential: "める", volitional: "もう", passive: "まれる", causative: "ませる", aRow: "ま", eRow: "め", oRow: "も" },
+  る: { te: "って", ta: "った", nai: "らない", potential: "れる", volitional: "ろう", passive: "られる", causative: "らせる", aRow: "ら", eRow: "れ", oRow: "ろ" },
+};
+
+const masuNote = (v: Verb) =>
+  v.dict === "来る" ? "Bentuk sopan. Dibaca きます." : v.dict === "する" ? "Bentuk sopan dari する." : `Bentuk sopan: ${v.dict} + ます.`;
+
+const dictNote = (v: Verb) =>
+  v.dict === "来る" ? "Buang ます → bentuk kamus 来る (dibaca くる)." : "Buang ます → bentuk kamus.";
+
+function conjugate(v: Verb, form: TargetForm): ConjStage {
+  const { dict } = v;
+
+  if (v.group === 1) {
+    const ending = dict.slice(-1);
+    const stem = dict.slice(0, -1);
+    const rule = GODAN_ENDINGS[ending];
+    if (!rule) return { text: dict, note: "Akhiran belum dikenali." };
+    if (form === "te") {
+      if (dict === "行く") return { text: "行って", note: "Pengecualian: 行く berubah menjadi 行って." };
+      return { text: stem + rule.te, note: `Akhiran ${ending} berubah menjadi ${rule.te}.` };
+    }
+    if (form === "ta") {
+      if (dict === "行く") return { text: "行った", note: "Pengecualian: 行く berubah menjadi 行った." };
+      return { text: stem + rule.ta, note: `Akhiran ${ending} berubah menjadi ${rule.ta}.` };
+    }
+    if (form === "nai") return { text: stem + rule.nai, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan ない.` };
+    if (form === "potential") return { text: stem + rule.potential, note: `Akhiran ${ending} pindah ke ${rule.eRow}, lalu tambahkan る.` };
+    if (form === "volitional") return { text: stem + rule.volitional, note: `Akhiran ${ending} pindah ke ${rule.oRow}, lalu tambahkan う.` };
+    if (form === "passive") return { text: stem + rule.passive, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan れる.` };
+    return { text: stem + rule.causative, note: `Akhiran ${ending} pindah ke ${rule.aRow}, lalu tambahkan せる.` };
+  }
+
+  if (v.group === 2) {
+    const stem = dict.slice(0, -1);
+    if (form === "te") return { text: stem + "て", note: "Buang る, lalu tambahkan て." };
+    if (form === "ta") return { text: stem + "た", note: "Buang る, lalu tambahkan た." };
+    if (form === "nai") return { text: stem + "ない", note: "Buang る, lalu tambahkan ない." };
+    if (form === "potential") return { text: stem + "られる", note: "Buang る, lalu tambahkan られる." };
+    if (form === "volitional") return { text: stem + "よう", note: "Buang る, lalu tambahkan よう." };
+    if (form === "passive") return { text: stem + "られる", note: "Buang る, lalu tambahkan られる." };
+    return { text: stem + "させる", note: "Buang る, lalu tambahkan させる." };
+  }
+
+  if (dict === "来る") {
+    if (form === "te") return { text: "来て", note: "来る berubah menjadi 来て (dibaca きて)." };
+    if (form === "ta") return { text: "来た", note: "来る berubah menjadi 来た (dibaca きた)." };
+    if (form === "nai") return { text: "来ない", note: "来る berubah menjadi 来ない (dibaca こない)." };
+    if (form === "potential") return { text: "来られる", note: "来る berubah menjadi 来られる (dibaca こられる)." };
+    if (form === "volitional") return { text: "来よう", note: "来る berubah menjadi 来よう (dibaca こよう)." };
+    if (form === "passive") return { text: "来られる", note: "来る berubah menjadi 来られる (dibaca こられる)." };
+    return { text: "来させる", note: "来る berubah menjadi 来させる (dibaca こさせる)." };
+  }
+
+  const stem = dict === "する" ? "" : dict.slice(0, -2);
+  const suru: Record<TargetForm, [string, string]> = {
+    te: ["して", "する berubah menjadi して."],
+    ta: ["した", "する berubah menjadi した."],
+    nai: ["しない", "する berubah menjadi しない."],
+    potential: ["できる", "Bentuk khusus: する berubah menjadi できる."],
+    volitional: ["しよう", "する berubah menjadi しよう."],
+    passive: ["される", "する berubah menjadi される."],
+    causative: ["させる", "する berubah menjadi させる."],
+  };
+  const [end, note] = suru[form];
+  return { text: stem + end, note: stem ? `Ganti する dengan ${end}.` : note };
+}
+
+function buildSet(form: ConjFormId): ConjSet {
+  const meta = CONJ_FORMS[form];
+  const groups: ConjGroup[] = ([1, 2, 3] as const).map((group) => ({
+    ...GROUP_META[group],
+    words: VERBS.filter((v) => v.group === group).map((v) => {
+      const target = form === "dict" ? null : conjugate(v, form);
+      const stages: ConjStage[] = [
+        { text: v.masu, note: masuNote(v) },
+        { text: v.dict, note: dictNote(v) },
+        ...(target ? [target] : []),
+      ];
+      return { id: `${v.masu}-${v.meaning}`, word: v.masu, meaning: v.meaning, stages };
+    }),
+  }));
+  return { formLabel: meta.label, formHint: meta.hint, groups };
+}
+
+const CONJ_SETS: Record<ConjFormId, ConjSet> = {
+  dict: buildSet("dict"),
+  te: buildSet("te"),
+  nai: buildSet("nai"),
+  ta: buildSet("ta"),
+  potential: buildSet("potential"),
+  volitional: buildSet("volitional"),
+  passive: buildSet("passive"),
+  causative: buildSet("causative"),
+};
 
 const STAGE_MS = 1800;
 
-/** Konjugasi: pilih kelompok → pilih kata → tahap perubahan naik satu per satu, berulang saat terlihat. */
-export function ConjugationLab({ set }: { set: ConjSet }) {
+/** Konjugasi: pilih bentuk → kelompok → kata → tahap perubahan naik satu per satu, berulang saat terlihat. */
+export function ConjugationLab({ initialForm = "te" }: { initialForm?: ConjFormId }) {
   const [ref, inView] = useInView<HTMLDivElement>(0.3, false);
   const [pageVisible, setPageVisible] = useState(true);
+  const [formId, setFormId] = useState<ConjFormId>(initialForm);
   const [groupIdx, setGroupIdx] = useState(0);
   const [wordIdx, setWordIdx] = useState(0);
   const [stage, setStage] = useState(0);
@@ -217,6 +369,7 @@ export function ConjugationLab({ set }: { set: ConjSet }) {
   const [ghost, setGhost] = useState<{ key: number; text: string } | null>(null);
   const ghostKey = useRef(0);
 
+  const set = CONJ_SETS[formId];
   const group = set.groups[Math.min(groupIdx, set.groups.length - 1)];
   const word = group.words[Math.min(wordIdx, group.words.length - 1)];
   const lastStage = word.stages.length - 1;
@@ -258,6 +411,15 @@ export function ConjugationLab({ set }: { set: ConjSet }) {
     setStage(0);
     setReplay((r) => r + 1);
   };
+  const pickForm = (id: ConjFormId) => {
+    if (id === formId) {
+      restart();
+      return;
+    }
+    setFormId(id);
+    setGhost(null);
+    setStage(0);
+  };
   const pickGroup = (i: number) => {
     setGroupIdx(i);
     setWordIdx(0);
@@ -280,6 +442,13 @@ export function ConjugationLab({ set }: { set: ConjSet }) {
         <div className="lv2-lab-head">
           <span className="lv2-lab-form">{set.formLabel}</span>
           <span className="lv2-lab-hint">{set.formHint}</span>
+        </div>
+        <div className="lv2-lab-forms" role="group" aria-label="Bentuk konjugasi">
+          {CONJ_FORM_ORDER.map((id) => (
+            <button key={id} type="button" aria-pressed={id === formId} onClick={() => pickForm(id)}>
+              {CONJ_FORMS[id].tab}
+            </button>
+          ))}
         </div>
         <div className="lv2-lab-groups" role="group" aria-label="Kelompok kata kerja">
           {set.groups.map((g, i) => (
@@ -306,7 +475,7 @@ export function ConjugationLab({ set }: { set: ConjSet }) {
               {ghost.text}
             </span>
           )}
-          <span key={`${word.id}-${shownStage}-${replay}-${inView ? "v" : "h"}`} className="lv2-lab-word in jp">
+          <span key={`${formId}-${word.id}-${shownStage}-${replay}-${inView ? "v" : "h"}`} className="lv2-lab-word in jp">
             {current.text}
           </span>
         </div>
@@ -315,161 +484,3 @@ export function ConjugationLab({ set }: { set: ConjSet }) {
     </div>
   );
 }
-
-export const CONJ_TE: ConjSet = {
-  formLabel: "Bentuk て",
-  formHint: "Untuk meminta, menyambung kegiatan, dan menyatakan keadaan yang sedang berlangsung.",
-  groups: [
-    g1([
-      cw("書きます", "menulis", [["書きます", "Bentuk sopan: 書く + ます."], ["書く", "Buang ます → bentuk kamus."], ["書いて", "Akhiran く berubah menjadi いて."]]),
-      cw("飲みます", "minum", [["飲みます", "Bentuk sopan: 飲む + ます."], ["飲む", "Buang ます → bentuk kamus."], ["飲んで", "Akhiran む berubah menjadi んで."]]),
-      cw("買います", "membeli", [["買います", "Bentuk sopan: 買う + ます."], ["買う", "Buang ます → bentuk kamus."], ["買って", "Akhiran う berubah menjadi って."]]),
-      cw("待ちます", "menunggu", [["待ちます", "Bentuk sopan: 待つ + ます."], ["待つ", "Buang ます → bentuk kamus."], ["待って", "Akhiran つ berubah menjadi って."]]),
-      cw("話します", "berbicara", [["話します", "Bentuk sopan: 話す + ます."], ["話す", "Buang ます → bentuk kamus."], ["話して", "Akhiran す berubah menjadi して."]]),
-      cw("行きます", "pergi", [["行きます", "Bentuk sopan: 行く + ます."], ["行く", "Buang ます → bentuk kamus."], ["行って", "Pengecualian: akhiran く berubah menjadi って."]]),
-    ]),
-    g2([
-      cw("食べます", "makan", [["食べます", "Bentuk sopan: 食べる + ます."], ["食べる", "Buang ます → bentuk kamus."], ["食べて", "Buang る, lalu tambahkan て."]]),
-      cw("見ます", "melihat", [["見ます", "Bentuk sopan: 見る + ます."], ["見る", "Buang ます → bentuk kamus."], ["見て", "Buang る, lalu tambahkan て."]]),
-      cw("教えます", "mengajar", [["教えます", "Bentuk sopan: 教える + ます."], ["教える", "Buang ます → bentuk kamus."], ["教えて", "Buang る, lalu tambahkan て."]]),
-    ]),
-    g3([
-      cw("します", "melakukan", [["します", "Bentuk sopan dari する."], ["する", "Bentuk kamus."], ["して", "する berubah menjadi して."]]),
-      cw("来ます", "datang", [["来ます", "Bentuk sopan. Dibaca きます."], ["来る", "Bentuk kamus. Dibaca くる."], ["来て", "Bentuk て. Dibaca きて."]]),
-    ]),
-  ],
-};
-
-export const CONJ_NAI: ConjSet = {
-  formLabel: "Bentuk ない",
-  formHint: "Bentuk negatif biasa untuk larangan, kewajiban, dan 'tanpa melakukan'.",
-  groups: [
-    g1([
-      cw("書きます", "menulis", [["書きます", "Bentuk sopan: 書く + ます."], ["書く", "Buang ます → bentuk kamus."], ["書かない", "Akhiran く pindah ke か, lalu tambahkan ない."]]),
-      cw("飲みます", "minum", [["飲みます", "Bentuk sopan: 飲む + ます."], ["飲む", "Buang ます → bentuk kamus."], ["飲まない", "Akhiran む pindah ke ま, lalu tambahkan ない."]]),
-      cw("買います", "membeli", [["買います", "Bentuk sopan: 買う + ます."], ["買う", "Buang ます → bentuk kamus."], ["買わない", "Akhiran う pindah ke わ, lalu tambahkan ない."]]),
-      cw("待ちます", "menunggu", [["待ちます", "Bentuk sopan: 待つ + ます."], ["待つ", "Buang ます → bentuk kamus."], ["待たない", "Akhiran つ pindah ke た, lalu tambahkan ない."]]),
-      cw("話します", "berbicara", [["話します", "Bentuk sopan: 話す + ます."], ["話す", "Buang ます → bentuk kamus."], ["話さない", "Akhiran す pindah ke さ, lalu tambahkan ない."]]),
-    ]),
-    g2([
-      cw("食べます", "makan", [["食べます", "Bentuk sopan: 食べる + ます."], ["食べる", "Buang ます → bentuk kamus."], ["食べない", "Buang る, lalu tambahkan ない."]]),
-      cw("見ます", "melihat", [["見ます", "Bentuk sopan: 見る + ます."], ["見る", "Buang ます → bentuk kamus."], ["見ない", "Buang る, lalu tambahkan ない."]]),
-    ]),
-    g3([
-      cw("します", "melakukan", [["します", "Bentuk sopan dari する."], ["する", "Bentuk kamus."], ["しない", "する berubah menjadi しない."]]),
-      cw("来ます", "datang", [["来ます", "Bentuk sopan. Dibaca きます."], ["来る", "Bentuk kamus. Dibaca くる."], ["来ない", "Bentuk ない. Dibaca こない."]]),
-    ]),
-  ],
-};
-
-export const CONJ_TA: ConjSet = {
-  formLabel: "Bentuk た",
-  formHint: "Bentuk lampau, dasar pengalaman, dan rangkaian kegiatan.",
-  groups: [
-    g1([
-      cw("書きます", "menulis", [["書きます", "Bentuk sopan: 書く + ます."], ["書く", "Buang ます → bentuk kamus."], ["書いた", "Akhiran く berubah menjadi いた."]]),
-      cw("飲みます", "minum", [["飲みます", "Bentuk sopan: 飲む + ます."], ["飲む", "Buang ます → bentuk kamus."], ["飲んだ", "Akhiran む berubah menjadi んだ."]]),
-      cw("買います", "membeli", [["買います", "Bentuk sopan: 買う + ます."], ["買う", "Buang ます → bentuk kamus."], ["買った", "Akhiran う berubah menjadi った."]]),
-      cw("待ちます", "menunggu", [["待ちます", "Bentuk sopan: 待つ + ます."], ["待つ", "Buang ます → bentuk kamus."], ["待った", "Akhiran つ berubah menjadi った."]]),
-      cw("話します", "berbicara", [["話します", "Bentuk sopan: 話す + ます."], ["話す", "Buang ます → bentuk kamus."], ["話した", "Akhiran す berubah menjadi した."]]),
-      cw("行きます", "pergi", [["行きます", "Bentuk sopan: 行く + ます."], ["行く", "Buang ます → bentuk kamus."], ["行った", "Pengecualian: akhiran く berubah menjadi った."]]),
-    ]),
-    g2([
-      cw("食べます", "makan", [["食べます", "Bentuk sopan: 食べる + ます."], ["食べる", "Buang ます → bentuk kamus."], ["食べた", "Buang る, lalu tambahkan た."]]),
-      cw("見ます", "melihat", [["見ます", "Bentuk sopan: 見る + ます."], ["見る", "Buang ます → bentuk kamus."], ["見た", "Buang る, lalu tambahkan た."]]),
-    ]),
-    g3([
-      cw("します", "melakukan", [["します", "Bentuk sopan dari する."], ["する", "Bentuk kamus."], ["した", "する berubah menjadi した."]]),
-      cw("来ます", "datang", [["来ます", "Bentuk sopan. Dibaca きます."], ["来る", "Bentuk kamus. Dibaca くる."], ["来た", "Bentuk た. Dibaca きた."]]),
-    ]),
-  ],
-};
-
-export const CONJ_POTENTIAL: ConjSet = {
-  formLabel: "Bentuk potensial",
-  formHint: "Menyatakan kemampuan atau kemungkinan: 'bisa melakukan'.",
-  groups: [
-    g1([
-      cw("書きます", "menulis", [["書きます", "Bentuk sopan: 書く + ます."], ["書く", "Buang ます → bentuk kamus."], ["書ける", "Akhiran く pindah ke け, lalu tambahkan る."]]),
-      cw("飲みます", "minum", [["飲みます", "Bentuk sopan: 飲む + ます."], ["飲む", "Buang ます → bentuk kamus."], ["飲める", "Akhiran む pindah ke め, lalu tambahkan る."]]),
-      cw("買います", "membeli", [["買います", "Bentuk sopan: 買う + ます."], ["買う", "Buang ます → bentuk kamus."], ["買える", "Akhiran う pindah ke え, lalu tambahkan る."]]),
-      cw("待ちます", "menunggu", [["待ちます", "Bentuk sopan: 待つ + ます."], ["待つ", "Buang ます → bentuk kamus."], ["待てる", "Akhiran つ pindah ke て, lalu tambahkan る."]]),
-      cw("話します", "berbicara", [["話します", "Bentuk sopan: 話す + ます."], ["話す", "Buang ます → bentuk kamus."], ["話せる", "Akhiran す pindah ke せ, lalu tambahkan る."]]),
-    ]),
-    g2([
-      cw("食べます", "makan", [["食べます", "Bentuk sopan: 食べる + ます."], ["食べる", "Buang ます → bentuk kamus."], ["食べられる", "Buang る, lalu tambahkan られる."]]),
-      cw("見ます", "melihat", [["見ます", "Bentuk sopan: 見る + ます."], ["見る", "Buang ます → bentuk kamus."], ["見られる", "Buang る, lalu tambahkan られる."]]),
-    ]),
-    g3([
-      cw("します", "melakukan", [["します", "Bentuk sopan dari する."], ["する", "Bentuk kamus."], ["できる", "Bentuk khusus: する berubah menjadi できる."]]),
-      cw("来ます", "datang", [["来ます", "Bentuk sopan. Dibaca きます."], ["来る", "Bentuk kamus. Dibaca くる."], ["来られる", "Bentuk potensial. Dibaca こられる."]]),
-    ]),
-  ],
-};
-
-export const CONJ_VOLITIONAL: ConjSet = {
-  formLabel: "Bentuk volisional",
-  formHint: "Bentuk ajakan dan niat: 'ayo' atau 'mari'.",
-  groups: [
-    g1([
-      cw("書きます", "menulis", [["書きます", "Bentuk sopan: 書く + ます."], ["書く", "Buang ます → bentuk kamus."], ["書こう", "Akhiran く pindah ke こ, lalu tambahkan う."]]),
-      cw("飲みます", "minum", [["飲みます", "Bentuk sopan: 飲む + ます."], ["飲む", "Buang ます → bentuk kamus."], ["飲もう", "Akhiran む pindah ke も, lalu tambahkan う."]]),
-      cw("買います", "membeli", [["買います", "Bentuk sopan: 買う + ます."], ["買う", "Buang ます → bentuk kamus."], ["買おう", "Akhiran う pindah ke お, lalu tambahkan う."]]),
-      cw("待ちます", "menunggu", [["待ちます", "Bentuk sopan: 待つ + ます."], ["待つ", "Buang ます → bentuk kamus."], ["待とう", "Akhiran つ pindah ke と, lalu tambahkan う."]]),
-      cw("話します", "berbicara", [["話します", "Bentuk sopan: 話す + ます."], ["話す", "Buang ます → bentuk kamus."], ["話そう", "Akhiran す pindah ke そ, lalu tambahkan う."]]),
-    ]),
-    g2([
-      cw("食べます", "makan", [["食べます", "Bentuk sopan: 食べる + ます."], ["食べる", "Buang ます → bentuk kamus."], ["食べよう", "Buang る, lalu tambahkan よう."]]),
-      cw("見ます", "melihat", [["見ます", "Bentuk sopan: 見る + ます."], ["見る", "Buang ます → bentuk kamus."], ["見よう", "Buang る, lalu tambahkan よう."]]),
-    ]),
-    g3([
-      cw("します", "melakukan", [["します", "Bentuk sopan dari する."], ["する", "Bentuk kamus."], ["しよう", "する berubah menjadi しよう."]]),
-      cw("来ます", "datang", [["来ます", "Bentuk sopan. Dibaca きます."], ["来る", "Bentuk kamus. Dibaca くる."], ["来よう", "Bentuk volisional. Dibaca こよう."]]),
-    ]),
-  ],
-};
-
-export const CONJ_PASSIVE: ConjSet = {
-  formLabel: "Bentuk pasif",
-  formHint: "Subjek menerima tindakan atau terdampak oleh tindakan itu.",
-  groups: [
-    g1([
-      cw("書きます", "menulis", [["書きます", "Bentuk sopan: 書く + ます."], ["書く", "Buang ます → bentuk kamus."], ["書かれる", "Akhiran く pindah ke か, lalu tambahkan れる."]]),
-      cw("飲みます", "minum", [["飲みます", "Bentuk sopan: 飲む + ます."], ["飲む", "Buang ます → bentuk kamus."], ["飲まれる", "Akhiran む pindah ke ま, lalu tambahkan れる."]]),
-      cw("買います", "membeli", [["買います", "Bentuk sopan: 買う + ます."], ["買う", "Buang ます → bentuk kamus."], ["買われる", "Akhiran う pindah ke わ, lalu tambahkan れる."]]),
-      cw("待ちます", "menunggu", [["待ちます", "Bentuk sopan: 待つ + ます."], ["待つ", "Buang ます → bentuk kamus."], ["待たれる", "Akhiran つ pindah ke た, lalu tambahkan れる."]]),
-      cw("話します", "berbicara", [["話します", "Bentuk sopan: 話す + ます."], ["話す", "Buang ます → bentuk kamus."], ["話される", "Akhiran す pindah ke さ, lalu tambahkan れる."]]),
-    ]),
-    g2([
-      cw("食べます", "makan", [["食べます", "Bentuk sopan: 食べる + ます."], ["食べる", "Buang ます → bentuk kamus."], ["食べられる", "Buang る, lalu tambahkan られる."]]),
-      cw("見ます", "melihat", [["見ます", "Bentuk sopan: 見る + ます."], ["見る", "Buang ます → bentuk kamus."], ["見られる", "Buang る, lalu tambahkan られる."]]),
-    ]),
-    g3([
-      cw("します", "melakukan", [["します", "Bentuk sopan dari する."], ["する", "Bentuk kamus."], ["される", "する berubah menjadi される."]]),
-      cw("来ます", "datang", [["来ます", "Bentuk sopan. Dibaca きます."], ["来る", "Bentuk kamus. Dibaca くる."], ["来られる", "Bentuk pasif. Dibaca こられる."]]),
-    ]),
-  ],
-};
-
-export const CONJ_CAUSATIVE: ConjSet = {
-  formLabel: "Bentuk kausatif",
-  formHint: "Menyuruh atau mengizinkan orang lain melakukan sesuatu.",
-  groups: [
-    g1([
-      cw("書きます", "menulis", [["書きます", "Bentuk sopan: 書く + ます."], ["書く", "Buang ます → bentuk kamus."], ["書かせる", "Akhiran く pindah ke か, lalu tambahkan せる."]]),
-      cw("飲みます", "minum", [["飲みます", "Bentuk sopan: 飲む + ます."], ["飲む", "Buang ます → bentuk kamus."], ["飲ませる", "Akhiran む pindah ke ま, lalu tambahkan せる."]]),
-      cw("買います", "membeli", [["買います", "Bentuk sopan: 買う + ます."], ["買う", "Buang ます → bentuk kamus."], ["買わせる", "Akhiran う pindah ke わ, lalu tambahkan せる."]]),
-      cw("待ちます", "menunggu", [["待ちます", "Bentuk sopan: 待つ + ます."], ["待つ", "Buang ます → bentuk kamus."], ["待たせる", "Akhiran つ pindah ke た, lalu tambahkan せる."]]),
-      cw("話します", "berbicara", [["話します", "Bentuk sopan: 話す + ます."], ["話す", "Buang ます → bentuk kamus."], ["話させる", "Akhiran す pindah ke さ, lalu tambahkan せる."]]),
-    ]),
-    g2([
-      cw("食べます", "makan", [["食べます", "Bentuk sopan: 食べる + ます."], ["食べる", "Buang ます → bentuk kamus."], ["食べさせる", "Buang る, lalu tambahkan させる."]]),
-      cw("見ます", "melihat", [["見ます", "Bentuk sopan: 見る + ます."], ["見る", "Buang ます → bentuk kamus."], ["見させる", "Buang る, lalu tambahkan させる."]]),
-    ]),
-    g3([
-      cw("します", "melakukan", [["します", "Bentuk sopan dari する."], ["する", "Bentuk kamus."], ["させる", "する berubah menjadi させる."]]),
-      cw("勉強します", "belajar", [["勉強します", "Bentuk sopan: 勉強する + ます."], ["勉強する", "Buang ます → bentuk kamus."], ["勉強させる", "Buang る, lalu tambahkan させる."]]),
-      cw("来ます", "datang", [["来ます", "Bentuk sopan. Dibaca きます."], ["来る", "Bentuk kamus. Dibaca くる."], ["来させる", "Bentuk kausatif. Dibaca こさせる."]]),
-    ]),
-  ],
-};

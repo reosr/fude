@@ -119,6 +119,10 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 .lv2-lab-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .7rem;margin-bottom:.65rem}
 .lv2-lab-form{font:700 1rem/1.5 'Shippori Mincho',serif;color:var(--gold);white-space:nowrap}
 .lv2-lab-hint{font-size:.82rem;line-height:1.55;color:var(--mut)}
+.lv2-lab-forms{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.65rem}
+.lv2-lab-forms button{background:none;border:1px solid var(--line);border-radius:3px;color:var(--mut);font-size:.8rem;line-height:1.3;padding:.32rem .65rem;min-height:34px;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.lv2-lab-forms button:hover{border-color:var(--gold);color:var(--ink)}
+.lv2-lab-forms button[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}
 .lv2-lab-groups{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.65rem}
 .lv2-lab-groups button{background:none;border:1px solid var(--line);border-radius:3px;color:var(--mut);font-size:.84rem;line-height:1.3;padding:.38rem .75rem;min-height:36px;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
 .lv2-lab-groups button:hover{border-color:var(--gold);color:var(--ink)}
