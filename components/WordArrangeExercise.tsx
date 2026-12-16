@@ -240,6 +240,8 @@ function TileFace({
 
   return (
     <span
+      data-role={colorsOn && tile.role ? tile.role : undefined}
+      data-mark={mark}
       className={
         "relative inline-flex min-h-[44px] items-center rounded-lg border px-3 py-1.5 font-mincho text-base font-semibold leading-relaxed transition-shadow md:text-lg " +
         animation +

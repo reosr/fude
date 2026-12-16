@@ -1,11 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap');
 
 .lv2{--ink:#EAE6DD;--mut:#A3A099;--line:#33312E;--gold:#D6AD4F;--red:#E0605F;--t:#A58BD6;--g:#6FB3A8;--o:#7FA8D6;--v:#D6AD4F;
-  max-width:42rem;margin:0 auto;color:var(--ink);font:400 1.02rem/1.85 'Literata',Georgia,serif}
+  max-width:52rem;margin:0 auto;color:var(--ink);font:400 1.02rem/1.85 'Literata',Georgia,serif}
 .lv2 *{box-sizing:border-box}
 .lv2 button{font-family:inherit;color:inherit}
 .lv2 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .lv2 .jp{font-family:'Shippori Mincho','Yu Mincho','Hiragino Mincho ProN',serif}
+
+/* teks bacaan tetap ringkas supaya enak dibaca, bagian lain memakai lebar penuh */
+.lv2-lead,.lv2-sub,.lv2-pane p,.lv2-pane ul,.lv2-note,.lv2-cap,.lv2-full>div{max-width:42rem}
 
 /* navigasi sticky: solid, warnanya ikut tema halaman */
 .lv2-nav{position:sticky;top:0;z-index:20;margin:0 -1rem;padding:0 1rem 0 6.5rem;
@@ -151,6 +154,17 @@ span.lv2-ch{cursor:default}
 .lv2-practice div[role=group] button[aria-pressed=true]{background:var(--gold)!important;color:#1a1612!important}
 .lv2-practice div[role=progressbar]{height:2px!important;background:var(--line)!important}
 .lv2-practice div[role=progressbar]>div{background:var(--gold)!important}
+.lv2-practice [data-role=topic]:not([data-mark]){color:var(--t)!important;border-color:color-mix(in srgb,var(--t) 45%,transparent)!important;background-color:color-mix(in srgb,var(--t) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--t)!important;border-radius:3px!important}
+.lv2-practice [data-role=subject]:not([data-mark]),.lv2-practice [data-role=destination]:not([data-mark]),.lv2-practice [data-role=location]:not([data-mark]),.lv2-practice [data-role=method]:not([data-mark]),.lv2-practice [data-role=time]:not([data-mark]),.lv2-practice [data-role=reason]:not([data-mark]){color:var(--g)!important;border-color:color-mix(in srgb,var(--g) 45%,transparent)!important;background-color:color-mix(in srgb,var(--g) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--g)!important;border-radius:3px!important}
+.lv2-practice [data-role=object]:not([data-mark]),.lv2-practice [data-role=complement]:not([data-mark]),.lv2-practice [data-role=modifier]:not([data-mark]),.lv2-practice [data-role=quantity]:not([data-mark]){color:var(--o)!important;border-color:color-mix(in srgb,var(--o) 45%,transparent)!important;background-color:color-mix(in srgb,var(--o) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--o)!important;border-radius:3px!important}
+.lv2-practice [data-role=predicate]:not([data-mark]),.lv2-practice [data-role=action]:not([data-mark]),.lv2-practice [data-role=polite]:not([data-mark]),.lv2-practice [data-role=adverb]:not([data-mark]),.lv2-practice [data-role=relation]:not([data-mark]),.lv2-practice [data-role=question]:not([data-mark]),.lv2-practice [data-role=qmark]:not([data-mark]){color:var(--v)!important;border-color:color-mix(in srgb,var(--v) 45%,transparent)!important;background-color:color-mix(in srgb,var(--v) 12%,transparent)!important;box-shadow:inset 0 -2px 0 var(--v)!important;border-radius:3px!important}
+.lv2-practice [data-role][data-mark]{border-radius:3px!important}
+.lv2-practice [class*="text-[#8D98A7]"],.lv2-practice [class*="text-[#B8C0CC]"]{color:var(--mut)!important}
+.lv2-practice [class*="text-[#C7CED8]"]{color:var(--ink)!important}
+.lv2-practice [class*="text-[#FACC15]"]{color:var(--gold)!important}
+.lv2-practice [class*="bg-[#FACC15]/10"]{background:color-mix(in srgb,var(--gold) 12%,transparent)!important}
+.lv2-practice > section:first-of-type{border-top:0!important;padding-top:.4rem!important}
+.lv2-practice > section{padding:1.9rem 0 1.6rem!important}
 .lv2-practice section{animation:lv2-swap .5s ease-out}
 
 @media (prefers-reduced-motion:reduce){
