@@ -187,32 +187,31 @@ const FIT_MIN_SCALE = 0.55;
 function useFitRow(ref: RefObject<HTMLDivElement | null>, dep: unknown) {
   useLayoutEffect(() => {
     const el = ref.current;
-    const host = el?.parentElement;
-    if (!el || !host) return;
+    if (!el) return;
     let lastWidth = -1;
 
-    const fit = () => {
-      const kids = Array.from(el.children) as HTMLElement[];
-      if (kids.length === 0) return;
+    const setWrap = (wrap: boolean) => {
+      // .lv2-row dan .lv2-ch di CSS memakai pre-wrap; "pre" = spasi tetap dipertahankan tapi tidak turun baris.
+      el.style.whiteSpace = wrap ? "" : "pre";
+      for (const kid of Array.from(el.children) as HTMLElement[]) {
+        kid.style.whiteSpace = wrap ? "" : "pre";
+      }
+    };
 
+    const fit = () => {
       // Ukur dulu dalam satu baris pada skala 1.
       el.style.zoom = "1";
-      el.style.flexWrap = "nowrap";
-      for (const kid of kids) {
-        kid.style.flexShrink = "0";
-        kid.style.whiteSpace = "nowrap";
-      }
+      setWrap(false);
 
-      const hostStyle = getComputedStyle(host);
-      const available =
-        host.clientWidth - parseFloat(hostStyle.paddingLeft || "0") - parseFloat(hostStyle.paddingRight || "0");
-      const first = kids[0];
-      const last = kids[kids.length - 1];
-      const natural = last.offsetLeft + last.offsetWidth - first.offsetLeft;
+      const available = el.clientWidth;
+      const range = document.createRange();
+      range.selectNodeContents(el);
+      const natural = range.getBoundingClientRect().width;
 
       // Tersembunyi (tab/accordion tertutup): ukur lagi saat sudah tampil.
       if (!available || !natural) {
         el.style.zoom = "";
+        setWrap(true);
         return;
       }
 
@@ -222,17 +221,18 @@ function useFitRow(ref: RefObject<HTMLDivElement | null>, dep: unknown) {
       } else {
         // Terlalu panjang untuk satu baris: kecilkan sampai batas, sisanya boleh turun baris.
         el.style.zoom = String(FIT_MIN_SCALE);
-        el.style.flexWrap = "";
+        setWrap(true);
       }
     };
 
     fit();
     const observer = new ResizeObserver(() => {
-      if (host.clientWidth === lastWidth) return;
-      lastWidth = host.clientWidth;
+      const width = el.parentElement?.clientWidth ?? el.clientWidth;
+      if (width === lastWidth) return;
+      lastWidth = width;
       fit();
     });
-    observer.observe(host);
+    observer.observe(el.parentElement ?? el);
     // Font mincho bisa telat dimuat: ukur ulang setelah siap.
     let cancelled = false;
     void document.fonts?.ready.then(() => {
