@@ -104,6 +104,19 @@ h1{margin:2px 0 6px;font:800 clamp(26px,5vw,36px)/1.15 var(--sans);letter-spacin
 @keyframes rmpop{from{opacity:0;transform:translateY(10px) scale(.85)}to{opacity:1;transform:none}}
 @media (max-width:560px){.rm{padding:14px}.rm .stg{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.rm *{animation:none!important;transition:none!important}}
+
+/* Satu gaya untuk seluruh halaman */
+.rm{background:none;border:0;padding:0;box-shadow:none;gap:18px}
+.rm .cmp{display:none}
+.wrap .st,.wrap .board{position:relative;display:grid;gap:14px;background:linear-gradient(160deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:20px;padding:22px 20px 20px;box-shadow:var(--shadow)}
+.wrap .sec.st h2,.wrap .st>h3:first-child{margin:0;font:800 20px var(--sans)}
+.wrap .sn{position:relative}
+.nb{position:absolute;top:-12px;left:18px;z-index:2;min-width:28px;height:28px;padding:0 9px;display:grid;place-items:center;border-radius:99px;background:var(--pola-fill);color:#fff;font:800 13px var(--sans);box-shadow:0 4px 12px rgba(124,92,240,.4)}
+.nv{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:thin}
+.nv button{flex:0 0 auto;display:flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px 6px 6px;font-weight:700;transition:transform .2s,border-color .2s}
+.nv button:hover{transform:translateY(-2px);border-color:var(--accent)}
+.nv button i{font-style:normal;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--pola-fill);color:#fff;font-size:12px}
+.nv button[aria-current=true]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
 </style>
 <style>
 .stage{position:relative;padding:4px 0}
@@ -257,7 +270,9 @@ rt{font-size:10px;color:var(--ink2);font-weight:500}
 <h1>Akan, sedang, atau baru saja?</h1>
 <p class="lead">Tiap benang menghubungkan satu blok Jepang dengan kata Indonesia yang mewakilinya. Warna menandai peran kata. Ketuk blok mana pun, putar animasinya, atau coba menghubungkan sendiri di mode Latihan.</p>
 </header>
+<nav class="nv" id="nv" aria-label="Alur belajar"></nav>
 <section class="rm" id="rm" aria-labelledby="rmh">
+<div class="st" id="s1">
 <div><p class="eyebrow">Rumus &amp; penjelasan</p><h2 id="rmh">ところです: tiga tahap satu tindakan</h2>
 <p class="sub">ところです menunjukkan tahap tindakan pada satu titik waktu: belum dimulai, sedang berlangsung, atau baru selesai. Bentuk kata kerja sebelum ところ menentukan tahapnya.</p></div>
 <div class="stg" id="rmS" role="group" aria-label="Pilih tahap"></div>
@@ -265,29 +280,30 @@ rt{font-size:10px;color:var(--ink2);font-weight:500}
 <div class="fm" id="rmF" aria-live="polite"></div>
 <div class="ex" id="rmE"></div>
 <p class="why" id="rmW"></p>
-<div class="wn"><h3>Kapan harus pakai ところです?</h3>
-<p class="sub" style="margin:0">Pakai pola ini kalau lawan bicara perlu tahu kamu sedang berada di tahap mana pada saat ini. Pilih situasinya:</p>
-<div class="t chips" id="wnC" style="display:flex;gap:8px;flex-wrap:wrap"></div>
-<div id="wnD" style="display:grid;gap:8px" aria-live="polite"></div>
-<details><summary>Kapan jangan pakai?</summary><p>① Kebiasaan atau rutinitas (setiap pagi saya makan roti): pakai bentuk biasa, bukan ところです.<br>② Keadaan yang berlangsung lama atau pengalaman lampau yang sudah lama berlalu: ところです hanya untuk titik waktu sekarang.<br>③ Peristiwa yang terasa baru tapi sudah lewat beberapa hari atau bulan: pakai Vたばかり.</p></details></div>
-<div class="df"><h3>Highlight perbedaan penggunaan</h3>
-<div class="chips" id="dfC" style="display:flex;gap:8px;flex-wrap:wrap"></div>
-<div class="gr" id="dfG"></div><p class="why" id="dfN" style="margin:0"></p></div>
-<div class="bd"><h3>Susun kalimatnya langkah demi langkah</h3>
-<div class="row" id="rmR"></div><p class="tr2" id="rmI"></p>
-<div class="ctl"><button class="pri" id="rmN">Langkah berikutnya</button><button id="rmP">Putar otomatis</button><button id="rmX">Ulangi</button></div></div>
-<div class="cmp"><h3>Vたところ atau Vたばかり?</h3><div class="t" id="rmC"></div><p class="why" id="rmCt"></p></div>
 <div style="display:grid;gap:8px">
 <details><summary>Tiga tahap yang berbeda</summary><p>食べるところです berarti baru akan makan. 食べているところです berarti sedang makan. 食べたところです berarti baru saja selesai makan. Perubahan bentuk kata kerja mengubah tahapnya.</p></details>
 <details><summary>Gunakan keterangan waktu</summary><p>これから／今から cocok untuk tahap akan, ちょうど untuk sedang, dan たった今 untuk baru selesai. Jangan menukar bentuk kamus, ている, dan た.</p></details>
 </div>
+</div>
+<div class="wn st" id="s2"><h3>Kapan harus pakai ところです?</h3>
+<p class="sub" style="margin:0">Pakai pola ini kalau lawan bicara perlu tahu kamu sedang berada di tahap mana pada saat ini. Pilih situasinya:</p>
+<div class="t chips" id="wnC" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+<div id="wnD" style="display:grid;gap:8px" aria-live="polite"></div>
+<details><summary>Kapan jangan pakai?</summary><p>① Kebiasaan atau rutinitas (setiap pagi saya makan roti): pakai bentuk biasa, bukan ところです.<br>② Keadaan yang berlangsung lama atau pengalaman lampau yang sudah lama berlalu: ところです hanya untuk titik waktu sekarang.<br>③ Peristiwa yang terasa baru tapi sudah lewat beberapa hari atau bulan: pakai Vたばかり.</p></details></div>
+<div class="df st" id="s3"><h3>Highlight perbedaan penggunaan</h3>
+<div class="chips" id="dfC" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+<div class="gr" id="dfG"></div><p class="why" id="dfN" style="margin:0"></p></div>
+<div class="bd st" id="s4"><h3>Susun kalimatnya langkah demi langkah</h3>
+<div class="row" id="rmR"></div><p class="tr2" id="rmI"></p>
+<div class="ctl"><button class="pri" id="rmN">Langkah berikutnya</button><button id="rmP">Putar otomatis</button><button id="rmX">Ulangi</button></div></div>
+<div class="cmp"><h3>Vたところ atau Vたばかり?</h3><div class="t" id="rmC"></div><p class="why" id="rmCt"></p></div>
 </section>
 
-<section class="sec"><h2>Rakit rumusnya</h2>
+<section class="sec st" id="s5"><h2>Coba rakit sendiri</h2>
 <p class="dd">Pilih kata kerja, lalu geser tahap waktunya.</p>
 <div class="chips" id="verbs"></div><div class="tl" id="tl"></div>
 <div class="eq" id="eq" aria-live="polite"></div><p class="res" id="res"></p></section>
-<div class="layout">
+<div class="layout sn" id="s6">
 <aside class="rail" id="rail" aria-label="Pilih kalimat"></aside>
 <div class="col">
 <section class="board" id="board">
@@ -314,8 +330,8 @@ rt{font-size:10px;color:var(--ink2);font-weight:500}
 <section class="sec" aria-labelledby="oh"><h2 id="oh">Urutan kata</h2><div id="order"></div></section>
 </div>
 </div>
-<section class="sec"><h2>Tebak tahapnya</h2><p id="qz" style="font-weight:600"></p><div class="chips" id="qo"></div><p class="dd" id="qf" aria-live="polite"></p></section>
-<section class="sec"><h2>Catatan penting</h2><div class="chips tabs" id="tabs"></div><div id="tab"></div></section>
+<section class="sec st" id="s7"><h2>Latihan: tebak tahapnya</h2><p id="qz" style="font-weight:600"></p><div class="chips" id="qo"></div><p class="dd" id="qf" aria-live="polite"></p></section>
+<section class="sec" hidden><h2>Catatan penting</h2><div class="chips tabs" id="tabs"></div><div id="tab"></div></section>
 </main>
 <script>
 (()=>{
@@ -1227,6 +1243,20 @@ function show(i){const m=M[i];
  $("#dfN").textContent=m.note}
 document.addEventListener("click",e=>{const b=e.target.closest("#dfC button");if(b)show(+b.dataset.d)});
 show(0);
+})();
+</script>
+
+<script>
+(()=>{
+const L=[["s1","Konsep"],["s2","Kapan dipakai"],["s3","Beda"],["s4","Susun kalimat"],["s5","Rakit"],["s6","Peta kalimat"],["s7","Latihan"]];
+const nv=document.getElementById("nv");
+nv.innerHTML=L.map((a,i)=>`<button data-g="${a[0]}"><i>${i+1}</i>${a[1]}</button>`).join("");
+L.forEach((a,i)=>{const el=document.getElementById(a[0]);if(!el)return;const b=document.createElement("span");b.className="nb";b.textContent=i+1;b.setAttribute("aria-hidden","true");el.prepend(b)});
+nv.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ nv.querySelectorAll("button").forEach(x=>x.removeAttribute("aria-current"));b.setAttribute("aria-current","true");
+ const el=document.getElementById(b.dataset.g);if(!el)return;
+ try{const f=window.frameElement;if(f){const p=window.parent;p.scrollTo({top:f.getBoundingClientRect().top+p.scrollY+el.getBoundingClientRect().top-16,behavior:"smooth"});return}}catch(_){}
+ el.scrollIntoView({behavior:"smooth",block:"start"})});
 })();
 </script>
 </body></html>
