@@ -211,6 +211,12 @@ export default function Flashcard() {
   const [memorized, setMemorized] = useState<string[]>([]);
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
+  // Jalur/kategori yang SEDANG dipakai `deck`. Dipisah dari sourceFilter supaya saat filter
+  // diganti, kartu lama tetap tampil sampai data baru siap (UI tidak sempat kosong/unmount).
+  const [deckKey, setDeckKey] = useState<{ source: VocabTrack | "n3" | "practical"; category: string | null }>({
+    source: "minna",
+    category: null,
+  });
   const [wordTypeFilter, setWordTypeFilter] = useState<"all" | "verbs" | "general">("all");
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
@@ -287,6 +293,7 @@ useEffect(() => {
         .sort(() => Math.random() - 0.5)
         .map((v) => ({ ...v, uid: `${v.kanji}-${v.kana}` }));
       setDeck(shuffled);
+      setDeckKey({ source: sourceFilter, category: categoryFilter });
     } catch (error) {
       console.error("Gagal memuat Flashcard:", error);
     } finally {
@@ -421,13 +428,13 @@ useEffect(() => {
 
   const selectedPracticalCategory = practicalVocabData.find((category) => category.id === categoryFilter);
   const sourceDeck = deck.filter((card) =>
-    sourceFilter === "minna"
+    deckKey.source === "minna"
       ? card.sources?.some((source) => source.type === "minna")
-      : sourceFilter === "n3"
+      : deckKey.source === "n3"
         ? card.sources?.some((source) => source.type === "n3")
-        : sourceFilter === "irodori"
+        : deckKey.source === "irodori"
           ? card.sources?.some((source) => source.type === "irodori")
-          : card.sources?.some((source) => source.type === "practical" && (!categoryFilter || source.categoryId === categoryFilter))
+          : card.sources?.some((source) => source.type === "practical" && (!deckKey.category || source.categoryId === deckKey.category))
   );
   const isVerbCard = (card: VocabItem) => card.verbType !== undefined;
   const verbDeck = sourceDeck.filter(isVerbCard);
