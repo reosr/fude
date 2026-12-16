@@ -2593,11 +2593,13 @@ function CuteFrame({
     tierIndex === 0
       ? "linear-gradient(135deg,#ffd9ea,#ffb0d2)"
       : `conic-gradient(from 0deg, #fffdfd, rgb(${c1}), rgb(${c2}), rgb(${c3}), #fffdfd)`;
-  const twinkleCount = compact ? Math.min(look.twinkles, 2) : look.twinkles;
-  const heartCount = compact ? 0 : look.hearts;
-  const bubbleCount = compact ? 0 : Math.min(4, Math.floor(look.hearts / 2) + (tierIndex >= 4 ? 1 : 0));
+  const twinkleCount = compact ? Math.min(look.twinkles, 6) : look.twinkles;
+  const heartCount = compact ? Math.min(look.hearts, 5) : look.hearts;
+  const bubbleCount = compact
+    ? Math.min(2, Math.floor(look.hearts / 3) + (tierIndex >= 6 ? 1 : 0))
+    : Math.min(4, Math.floor(look.hearts / 2) + (tierIndex >= 4 ? 1 : 0));
   // Partikel imut yang mengorbit dan melintasi foto: makin tinggi rank makin banyak.
-  const orbCount = compact ? Math.min(look.orbs, 5) : look.orbs;
+  const orbCount = compact ? Math.min(look.orbs, 8) : look.orbs;
   const stage = look.stage;
   const rich = tierIndex >= 11;
   const auraPower = stage === 0 ? 0 : Math.min(1.35, [0, 0.42, 0.62, 0.84, 1.08][stage] * (0.8 + look.strength * 0.32));
@@ -2605,14 +2607,16 @@ function CuteFrame({
     stage === 0
       ? 0
       : Math.min(
-          compact ? 2 + Math.floor(stage / 2) : [0, 2, 3, 4, 5][stage] + (stage === 4 ? 1 + Math.floor((tierIndex - 8) / 2) : 0),
-          compact ? 4 : 8
+          compact ? [0, 2, 3, 4, 5][stage] + (stage === 4 ? 1 : 0) : [0, 2, 3, 4, 5][stage] + (stage === 4 ? 1 + Math.floor((tierIndex - 8) / 2) : 0),
+          compact ? 6 : 8
         );
   // Aura terus membesar seiring rank, termasuk di dalam tahap yang sama.
   const puffScale = [0, 0.68, 0.86, 1.04, 1.26][stage] * (0.9 + tierIndex * 0.04);
-  const mistCount = compact ? [0, 0, 0, 1, 2][stage] : Math.min(4, [0, 0, 1, 2, 3][stage] + (tierIndex >= 11 ? 1 : 0));
+  const mistCount = compact ? [0, 0, 1, 2, 3][stage] : Math.min(4, [0, 0, 1, 2, 3][stage] + (tierIndex >= 11 ? 1 : 0));
   const mistPower = [0, 0, 0.55, 0.78, 1][stage];
-  const petalCount = compact ? 0 : look.petals;
+  const petalCount = compact ? Math.min(look.petals, 4) : look.petals;
+  // Di dock (compact) semua ornamen tetap tampil, hanya ukuran dan jumlahnya dikecilkan sedikit.
+  const dim = compact ? 0.66 : 1;
   // Kepulan awan pastel yang bergeser pelan: posisi dan ukurannya sengaja tidak simetris.
   const puffs = [
     { left: -26, top: 40, w: 58, h: 52, rot: -14, dur: 13, delay: 0, color: c1, alpha: 0.8 },
@@ -2692,8 +2696,8 @@ function CuteFrame({
         {mistCount > 0 &&
           mist.slice(0, mistCount).map((layer, i) => {
             const shape = SHAPES[layer.shape];
-            const lift = compact ? 0.75 : 0.95 + look.strength * 0.35 + (tierIndex >= 8 ? (tierIndex - 8) * 0.06 : 0);
-            const side = compact ? shape.side * 0.85 : shape.side * (0.95 + tierIndex * 0.025);
+            const lift = compact ? 0.9 : 0.95 + look.strength * 0.35 + (tierIndex >= 8 ? (tierIndex - 8) * 0.06 : 0);
+            const side = compact ? shape.side * 0.95 : shape.side * (0.95 + tierIndex * 0.025);
             return (
               <span
                 key={layer.seed}
@@ -2702,7 +2706,7 @@ function CuteFrame({
                   left: `${-side * 100}%`,
                   right: `${-side * 100}%`,
                   top: `${-shape.top * lift * 100}%`,
-                  bottom: `${shape.bottom * (compact ? 70 : 76)}%`,
+                  bottom: `${shape.bottom * (compact ? 74 : 76)}%`,
                   WebkitMaskImage: DOME_MASK,
                   maskImage: DOME_MASK,
                   WebkitMaskComposite: "source-in",
@@ -2748,8 +2752,8 @@ function CuteFrame({
               style={{
                 left: `${x}%`,
                 top: `${y}%`,
-                width: size,
-                height: size,
+                width: size * (compact ? 0.82 : 1),
+                height: size * (compact ? 0.82 : 1),
                 animationDelay: `${(i * 0.6).toFixed(1)}s`,
               }}
             >
@@ -2765,7 +2769,7 @@ function CuteFrame({
           );
         })}
 
-        {!compact && look.wings !== 0 && <CuteWings c={c1} a={c2} level={look.wings} />}
+        {look.wings !== 0 && <CuteWings c={c1} a={c2} level={look.wings} />}
 
         {Array.from({ length: heartCount }, (_, i) => {
           const [x, y, size] = CUTE_HEART_SPOTS[i % CUTE_HEART_SPOTS.length];
@@ -2776,8 +2780,8 @@ function CuteFrame({
               style={{
                 left: `${x}%`,
                 bottom: `${y}%`,
-                width: size,
-                height: size,
+                width: size * dim,
+                height: size * dim,
                 color: `rgb(${i % 2 ? c3 : c1})`,
                 animationDelay: `${(i * 0.62).toFixed(1)}s`,
                 animationDuration: `${(3.6 + (i % 3) * 0.5).toFixed(1)}s`,
@@ -2799,7 +2803,7 @@ function CuteFrame({
 
         {Array.from({ length: bubbleCount }, (_, i) => {
           const [x, y] = CUTE_BUBBLE_SPOTS[i % CUTE_BUBBLE_SPOTS.length];
-          const size = 7 + (i % 3) * 3;
+          const size = (7 + (i % 3) * 3) * dim;
           return (
             <span
               key={"b" + i}
@@ -2826,13 +2830,13 @@ function CuteFrame({
                 {
                   left: `${x}%`,
                   top: `${y}%`,
-                  width: 10 + (i % 3) * 2,
-                  height: 13 + (i % 3) * 2,
+                  width: (10 + (i % 3) * 2) * (compact ? 0.8 : 1),
+                  height: (13 + (i % 3) * 2) * (compact ? 0.8 : 1),
                   color: `rgb(${i % 2 ? c2 : c1})`,
                   animationDelay: `${(i * 0.85).toFixed(1)}s`,
                   animationDuration: `${(5.5 + (i % 3) * 1.1).toFixed(1)}s`,
-                  "--dx": `${i % 2 ? 20 : -16}px`,
-                  "--dy": `${64 + (i % 3) * 14}px`,
+                  "--dx": `${i % 2 ? (compact ? 10 : 20) : compact ? -8 : -16}px`,
+                  "--dy": `${compact ? 30 + (i % 3) * 8 : 64 + (i % 3) * 14}px`,
                   "--spin": `${i % 2 ? 260 : -220}deg`,
                 } as CSSProperties
               }
