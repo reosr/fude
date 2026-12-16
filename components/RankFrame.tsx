@@ -2008,52 +2008,64 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
 type CuteLook = {
   /** Tiga warna pastel "r,g,b": utama, terang, aksen. */
   colors: [string, string, string];
-  /** Kekuatan pendar dan aura (makin tinggi rank makin terang). */
+  /** Kekuatan aura (makin tinggi rank makin terang). */
   strength: number;
+  /**
+   * Tahap aura: 0 = polos tanpa aura, 1 = kepulan kecil (merintis),
+   * 2 = kabut mulai tumbuh, 3 = aura sedang, 4 = aura paling penuh.
+   */
+  stage: 0 | 1 | 2 | 3 | 4;
   /** Jumlah hati yang melayang naik (hanya tampilan penuh). */
   hearts: number;
   /** Jumlah kilau bintang kecil di tepi bingkai. */
   twinkles: number;
+  /** Jumlah partikel yang mengorbit dan melintasi foto. */
+  orbs: number;
   /** Sayap peri: 0 = tanpa, 1 = kecil, 2 = besar (hanya tampilan penuh). */
   wings: 0 | 1 | 2;
   /** Pita di puncak bingkai. */
   bow: boolean;
+  /** Telinga kucing pastel di kiri-kanan atas bingkai. */
+  ears: boolean;
+  /** Tiara putri di puncak bingkai (menggantikan pita). */
+  tiara: boolean;
   /** Warna pastel berganti pelan (pelangi). */
   prism: boolean;
   /** Tebal cincin (px): [ringkas untuk dock, penuh untuk profil]. */
   thickness: [number, number];
 };
 
-// Sejajar dengan TIERS (indeks yang sama).
+// Sejajar dengan TIERS (indeks yang sama). Makin tinggi rank, makin penuh auranya
+// dan makin banyak asesorisnya.
 const CUTE_LOOKS: CuteLook[] = [
-  // 0 Minarai: pink polos
-  { colors: ["255,170,205", "255,225,240", "220,195,255"], strength: 0.4, hearts: 0, twinkles: 0, wings: 0, bow: false, prism: false, thickness: [1.5, 3] },
-  // 1 Kenshi: kabut pink lembut, kilau mulai muncul
-  { colors: ["255,160,200", "255,230,242", "200,220,255"], strength: 0.5, hearts: 0, twinkles: 2, wings: 0, bow: false, prism: false, thickness: RING_THIN },
-  // 2 Bushi: strawberry dan krim, dua hati
-  { colors: ["255,150,190", "255,235,210", "255,200,230"], strength: 0.6, hearts: 2, twinkles: 2, wings: 0, bow: false, prism: false, thickness: RING_THIN },
-  // 3 Samurai: pink tua manis, tiga hati
-  { colors: ["255,130,180", "255,245,220", "255,190,225"], strength: 0.7, hearts: 3, twinkles: 3, wings: 0, bow: false, prism: false, thickness: RING_THIN },
-  // 4 Hatamoto: lavender dan pink, pita muncul
-  { colors: ["250,140,200", "235,215,255", "255,225,240"], strength: 0.8, hearts: 3, twinkles: 3, wings: 0, bow: true, prism: false, thickness: RING_THIN },
-  // 5 Daimyo: pink-mint-lemon, pita, empat hati
-  { colors: ["255,140,190", "190,235,225", "255,235,170"], strength: 0.85, hearts: 4, twinkles: 4, wings: 0, bow: true, prism: false, thickness: RING_THIN },
-  // 6 Shogun: sayap peri kecil, pita, empat hati
-  { colors: ["255,150,200", "255,215,235", "200,225,255"], strength: 0.95, hearts: 4, twinkles: 4, wings: 1, bow: true, prism: false, thickness: RING_THIN },
-  // 7 Tenkaichi: sayap peri kecil, lima hati, kelap-kelip
-  { colors: ["255,140,200", "225,205,255", "195,235,255"], strength: 1.05, hearts: 5, twinkles: 5, wings: 1, bow: true, prism: false, thickness: RING_THIN },
-  // 8 Hao: sayap peri besar, peach-mint
-  { colors: ["255,160,200", "255,225,190", "210,240,225"], strength: 1.1, hearts: 6, twinkles: 5, wings: 2, bow: true, prism: false, thickness: RING_THIN },
-  // 9 Ryujin: sayap besar, mint dan pink
-  { colors: ["255,150,195", "200,240,230", "255,230,180"], strength: 1.15, hearts: 6, twinkles: 6, wings: 2, bow: true, prism: false, thickness: RING_THIN },
-  // 10 Mugen: pastel pelangi berganti pelan, tujuh hati
-  { colors: ["255,150,200", "200,230,255", "255,240,180"], strength: 1.2, hearts: 7, twinkles: 6, wings: 2, bow: true, prism: true, thickness: RING_THIN },
-  // 11 Tenjin: biru langit pastel dan lavender
-  { colors: ["255,160,210", "215,205,255", "190,235,245"], strength: 1.25, hearts: 7, twinkles: 7, wings: 2, bow: true, prism: false, thickness: RING_THIN },
+  // 0 Minarai: pink polos, belum ada aura
+  { colors: ["255,170,205", "255,225,240", "220,195,255"], strength: 0.3, stage: 0, hearts: 0, twinkles: 0, orbs: 0, wings: 0, bow: false, ears: false, tiara: false, prism: false, thickness: [1.5, 3] },
+  // 1 Kenshi: baru merintis, kepulan kecil dan satu partikel
+  { colors: ["255,160,200", "255,230,242", "200,220,255"], strength: 0.5, stage: 1, hearts: 0, twinkles: 1, orbs: 1, wings: 0, bow: false, ears: false, tiara: false, prism: false, thickness: RING_THIN },
+  // 2 Bushi: masih kecil, satu hati dan dua partikel
+  { colors: ["255,150,190", "255,235,210", "255,200,230"], strength: 0.6, stage: 1, hearts: 1, twinkles: 2, orbs: 2, wings: 0, bow: false, ears: false, tiara: false, prism: false, thickness: RING_THIN },
+  // 3 Samurai: kabut pertama mulai naik
+  { colors: ["255,130,180", "255,245,220", "255,190,225"], strength: 0.7, stage: 2, hearts: 2, twinkles: 2, orbs: 3, wings: 0, bow: false, ears: false, tiara: false, prism: false, thickness: RING_THIN },
+  // 4 Hatamoto: pita pertama muncul
+  { colors: ["250,140,200", "235,215,255", "255,225,240"], strength: 0.8, stage: 2, hearts: 3, twinkles: 3, orbs: 4, wings: 0, bow: true, ears: false, tiara: false, prism: false, thickness: RING_THIN },
+  // 5 Daimyo: aura sedang, pita, empat hati
+  { colors: ["255,140,190", "190,235,225", "255,235,170"], strength: 0.85, stage: 3, hearts: 4, twinkles: 3, orbs: 5, wings: 0, bow: true, ears: false, tiara: false, prism: false, thickness: RING_THIN },
+  // 6 Shogun: telinga kucing dan sayap kecil muncul
+  { colors: ["255,150,200", "255,215,235", "200,225,255"], strength: 0.95, stage: 3, hearts: 4, twinkles: 4, orbs: 6, wings: 1, bow: true, ears: true, tiara: false, prism: false, thickness: RING_THIN },
+  // 7 Tenkaichi: aura sedang penuh, telinga dan sayap kecil
+  { colors: ["255,140,200", "225,205,255", "195,235,255"], strength: 1.05, stage: 3, hearts: 5, twinkles: 4, orbs: 7, wings: 1, bow: true, ears: true, tiara: false, prism: false, thickness: RING_THIN },
+  // 8 Hao: sayap besar, aura tahap penuh, pita dan telinga
+  { colors: ["255,160,200", "255,225,190", "210,240,225"], strength: 1.1, stage: 4, hearts: 6, twinkles: 5, orbs: 8, wings: 2, bow: true, ears: true, tiara: false, prism: false, thickness: RING_THIN },
+  // 9 Ryujin: sayap besar, enam hati, pita dan telinga
+  { colors: ["255,150,195", "200,240,230", "255,230,180"], strength: 1.15, stage: 4, hearts: 6, twinkles: 6, orbs: 9, wings: 2, bow: true, ears: true, tiara: false, prism: false, thickness: RING_THIN },
+  // 10 Mugen: tiara putri menggantikan pita, pelangi pastel
+  { colors: ["255,150,200", "200,230,255", "255,240,180"], strength: 1.2, stage: 4, hearts: 7, twinkles: 6, orbs: 10, wings: 2, bow: false, ears: true, tiara: true, prism: true, thickness: RING_THIN },
+  // 11 Tenjin: tiara, telinga, sayap besar, aura penuh
+  { colors: ["255,160,210", "215,205,255", "190,235,245"], strength: 1.25, stage: 4, hearts: 7, twinkles: 7, orbs: 10, wings: 2, bow: false, ears: true, tiara: true, prism: false, thickness: RING_THIN },
   // 12 Kensei: sakura dan lavender, delapan hati
-  { colors: ["255,145,190", "235,220,255", "255,220,200"], strength: 1.3, hearts: 8, twinkles: 7, wings: 2, bow: true, prism: false, thickness: RING_THIN },
-  // 13 Nihonjin: putri pastel penuh, pelangi dan sembilan hati
-  { colors: ["255,150,200", "255,235,190", "205,235,255"], strength: 1.4, hearts: 9, twinkles: 8, wings: 2, bow: true, prism: true, thickness: RING_THIN },
+  { colors: ["255,145,190", "235,220,255", "255,220,200"], strength: 1.3, stage: 4, hearts: 8, twinkles: 7, orbs: 11, wings: 2, bow: false, ears: true, tiara: true, prism: false, thickness: RING_THIN },
+  // 13 Nihonjin: putri pastel paling penuh, pelangi dan sembilan hati
+  { colors: ["255,150,200", "255,235,190", "205,235,255"], strength: 1.4, stage: 4, hearts: 9, twinkles: 8, orbs: 12, wings: 2, bow: false, ears: true, tiara: true, prism: true, thickness: RING_THIN },
 ];
 
 // Posisi hati di luar lingkaran foto: [x %, jarak dari bawah %, ukuran px].
@@ -2085,6 +2097,57 @@ function CuteBow({ c, a }: { c: string; a: string }) {
       <path d="M22 14 C18 20 16 25 14 29 L20 27 L22 29 C23 23 24 18 24 14 Z" fill={`rgb(${c})`} opacity="0.9" />
       <path d="M26 14 C30 20 32 25 34 29 L28 27 L26 29 C25 23 24 18 24 14 Z" fill={`rgb(${c})`} opacity="0.9" />
       <circle cx="24" cy="11.5" r="4" fill="#ffffff" stroke={`rgb(${c})`} strokeWidth="1.3" />
+    </svg>
+  );
+}
+
+// Telinga kucing pastel di kiri-kanan atas bingkai.
+function CuteEars({ c, a }: { c: string; a: string }) {
+  return (
+    <>
+      {[false, true].map((mirror) => (
+        <span
+          key={String(mirror)}
+          className="pointer-events-none absolute"
+          style={{
+            ...(mirror ? { right: "14%" } : { left: "14%" }),
+            top: "-20%",
+            width: "25%",
+            height: "25%",
+            transform: `${mirror ? "scaleX(-1) " : ""}rotate(${mirror ? 10 : -10}deg)`,
+          }}
+        >
+          <svg
+            viewBox="0 0 44 46"
+            className="h-full w-full overflow-visible"
+            style={{ filter: `drop-shadow(0 1px 3px rgba(${c},0.45))` }}
+          >
+            <path d="M5 43 C2 25 10 8 23 2 C34 11 40 26 41 43 Z" fill={`rgb(${c})`} stroke="#ffffff" strokeWidth="2.4" strokeLinejoin="round" />
+            <path d="M13 39 C12 27 16 17 23 11 C28 18 31 27 32 39 Z" fill={`rgb(${a})`} opacity="0.95" />
+          </svg>
+        </span>
+      ))}
+    </>
+  );
+}
+
+// Tiara putri pastel-emas dengan permata hati di puncak bingkai.
+function CuteTiara({ c, a }: { c: string; a: string }) {
+  return (
+    <svg
+      viewBox="0 0 64 36"
+      aria-hidden
+      className="rf-c-bow pointer-events-none absolute left-1/2 z-10"
+      style={{ width: "46%", top: "-25%", filter: `drop-shadow(0 2px 3px rgba(${c},0.45))` }}
+    >
+      <path d="M10 29 H54 V34 H10 Z" fill="#ffd66b" stroke="#c98f1e" strokeWidth="1.4" strokeLinejoin="round" />
+      <path d="M9 29 L5 11 L18 20 L32 3 L46 20 L59 11 L55 29 Z" fill="#ffe08a" stroke="#c98f1e" strokeWidth="1.4" strokeLinejoin="round" />
+      <circle cx="5" cy="11" r="2.4" fill="#ffffff" stroke="#c98f1e" strokeWidth="0.8" />
+      <circle cx="32" cy="3" r="2.8" fill="#ffffff" stroke="#c98f1e" strokeWidth="0.8" />
+      <circle cx="59" cy="11" r="2.4" fill="#ffffff" stroke="#c98f1e" strokeWidth="0.8" />
+      <path d="M32 22 C30.8 20.4 27 18 27 15.2 C27 13.8 28.1 12.8 29.4 12.8 C30.4 12.8 31.4 13.4 32 14.2 C32.6 13.4 33.6 12.8 34.6 12.8 C35.9 12.8 37 13.8 37 15.2 C37 18 33.2 20.4 32 22 Z" fill={`rgb(${c})`} stroke="#ffffff" strokeWidth="0.8" />
+      <circle cx="19" cy="26" r="1.6" fill={`rgb(${a})`} />
+      <circle cx="45" cy="26" r="1.6" fill={`rgb(${a})`} />
     </svg>
   );
 }
@@ -2150,15 +2213,20 @@ function CuteFrame({
   const heartCount = compact ? 0 : look.hearts;
   const bubbleCount = compact ? 0 : Math.min(4, Math.floor(look.hearts / 2) + (tierIndex >= 4 ? 1 : 0));
   // Partikel imut yang mengorbit dan melintasi foto: makin tinggi rank makin banyak.
-  const orbCount = tierIndex === 0 ? 0 : Math.min(2 + Math.floor(tierIndex * 0.8), compact ? 5 : 12);
-  const auraPower = Math.min(1.15, 0.75 + look.strength * 0.35);
+  const orbCount = compact ? Math.min(look.orbs, 5) : look.orbs;
+  const stage = look.stage;
+  const auraPower = stage === 0 ? 0 : Math.min(1.25, [0, 0.42, 0.62, 0.84, 1.05][stage] * (0.8 + look.strength * 0.3));
+  const puffCount = Math.min([0, 2, 3, 4, 5][stage], compact ? 3 : 5);
+  const puffScale = [0, 0.62, 0.78, 0.94, 1.15][stage];
+  const mistCount = compact ? [0, 0, 0, 1, 2][stage] : [0, 0, 1, 2, 3][stage];
+  const mistPower = [0, 0, 0.55, 0.78, 1][stage];
   // Kepulan awan pastel yang bergeser pelan: posisi dan ukurannya sengaja tidak simetris.
   const puffs = [
-    { left: -26, top: -22, w: 58, h: 50, rot: -14, dur: 13, delay: 0, color: c1, alpha: 0.8 },
-    { left: 68, top: -18, w: 56, h: 48, rot: 16, dur: 15, delay: -3, color: c2, alpha: 0.72 },
-    { left: -22, top: 48, w: 54, h: 52, rot: 12, dur: 16, delay: -6, color: c3, alpha: 0.66 },
-    { left: 70, top: 44, w: 56, h: 54, rot: -10, dur: 14, delay: -9, color: c1, alpha: 0.72 },
-    { left: 24, top: -34, w: 50, h: 44, rot: 8, dur: 12, delay: -5, color: c2, alpha: 0.62 },
+    { left: -26, top: 40, w: 58, h: 52, rot: -14, dur: 13, delay: 0, color: c1, alpha: 0.8 },
+    { left: 68, top: 34, w: 56, h: 52, rot: 16, dur: 15, delay: -3, color: c2, alpha: 0.72 },
+    { left: -20, top: -22, w: 56, h: 48, rot: 12, dur: 16, delay: -6, color: c3, alpha: 0.66 },
+    { left: 66, top: -18, w: 58, h: 50, rot: -10, dur: 14, delay: -9, color: c1, alpha: 0.72 },
+    { left: 24, top: -34, w: 52, h: 44, rot: 8, dur: 12, delay: -5, color: c2, alpha: 0.62 },
   ];
   // Kabut aura pastel yang bergulir naik seperti asap (teknik yang sama dengan sisi gelap).
   const mist = useMemo(() => {
@@ -2167,11 +2235,11 @@ function CuteFrame({
       { color: c3, shape: "wide" as const, fx: 0.024, fy: 0.009, seed: tierIndex * 7 + 5, seconds: 16, alpha: 0.62 },
       { color: c1, shape: "tight" as const, fx: 0.04, fy: 0.007, seed: tierIndex * 7 + 9, seconds: 10, alpha: 0.55 },
     ];
-    return (compact ? defs.slice(0, 2) : defs).map((d) => ({
+    return defs.map((d) => ({
       ...d,
       image: noiseImage(d.color, d.fx, d.fy, d.seed),
     }));
-  }, [c1, c3, tierIndex, compact]);
+  }, [c1, c3, tierIndex]);
 
   const rootStyle = {
     "--rf-c": c1,
@@ -2193,31 +2261,35 @@ function CuteFrame({
         aria-hidden
         className={"rf-c-deco pointer-events-none absolute inset-0 " + (look.prism ? "rf-a-hue" : "")}
       >
-        {(compact ? puffs.slice(0, 3) : puffs).map((p, i) => (
-          <span
-            key={"p" + i}
-            className="rf-c-puff absolute"
-            style={
-              {
-                left: `${p.left}%`,
-                top: `${p.top}%`,
-                width: `${p.w}%`,
-                height: `${p.h}%`,
-                borderRadius: "48% 52% 55% 45% / 50% 46% 54% 50%",
-                background: `radial-gradient(closest-side, rgba(${p.color},${(p.alpha * auraPower).toFixed(2)}) 0%, rgba(${p.color},${(p.alpha * 0.5 * auraPower).toFixed(2)}) 48%, transparent 100%)`,
-                filter: `blur(${compact ? 3 : 7}px) saturate(1.35)`,
-                animationDuration: `${p.dur}s`,
-                animationDelay: `${p.delay}s`,
-                "--rot": `${p.rot}deg`,
-                "--dx": `${i % 2 ? 9 : -8}%`,
-                "--dy": `${i % 3 ? -9 : 7}%`,
-              } as CSSProperties
-            }
-          />
-        ))}
+        {puffs.slice(0, puffCount).map((p, i) => {
+          const w = p.w * puffScale;
+          const h = p.h * puffScale;
+          return (
+            <span
+              key={"p" + i}
+              className="rf-c-puff absolute"
+              style={
+                {
+                  left: `${p.left + (p.w - w) / 2}%`,
+                  top: `${p.top + (p.h - h) / 2}%`,
+                  width: `${w}%`,
+                  height: `${h}%`,
+                  borderRadius: "48% 52% 55% 45% / 50% 46% 54% 50%",
+                  background: `radial-gradient(closest-side, rgba(${p.color},${(p.alpha * auraPower).toFixed(2)}) 0%, rgba(${p.color},${(p.alpha * 0.5 * auraPower).toFixed(2)}) 48%, transparent 100%)`,
+                  filter: `blur(${compact ? 3 : 7}px) saturate(1.35)`,
+                  animationDuration: `${p.dur}s`,
+                  animationDelay: `${p.delay}s`,
+                  "--rot": `${p.rot}deg`,
+                  "--dx": `${i % 2 ? 9 : -8}%`,
+                  "--dy": `${i % 3 ? -9 : 7}%`,
+                } as CSSProperties
+              }
+            />
+          );
+        })}
 
-        {tierIndex > 0 &&
-          mist.map((layer, i) => {
+        {mistCount > 0 &&
+          mist.slice(0, mistCount).map((layer, i) => {
             const shape = SHAPES[layer.shape];
             const lift = compact ? 0.7 : 0.9 + look.strength * 0.3;
             return (
@@ -2233,7 +2305,7 @@ function CuteFrame({
                   maskImage: DOME_MASK,
                   WebkitMaskComposite: "source-in",
                   maskComposite: "intersect",
-                  opacity: layer.alpha * auraPower,
+                  opacity: layer.alpha * mistPower,
                 }}
               >
                 <span
@@ -2257,6 +2329,8 @@ function CuteFrame({
               </span>
             );
           })}
+
+        {look.ears && <CuteEars c={c1} a={c2} />}
 
         {Array.from({ length: twinkleCount }, (_, i) => {
           const [x, y, size] = CUTE_TWINKLE_SPOTS[i % CUTE_TWINKLE_SPOTS.length];
@@ -2336,7 +2410,7 @@ function CuteFrame({
         })}
       </div>
 
-      {look.bow && <CuteBow c={c1} a={c2} />}
+      {look.tiara ? <CuteTiara c={c1} a={c2} /> : look.bow && <CuteBow c={c1} a={c2} />}
 
       <span
         aria-hidden
