@@ -1075,7 +1075,7 @@ html[data-fude-theme="akari"] [class*="bg-[#1B293B]"] {
   background-color: var(--fude-surface-raised) !important;
 }
 html[data-fude-theme="akari"] .fude-translation-practice {
-  background: color-mix(in srgb, var(--fude-surface) 62%, transparent) !important;
+  background: color-mix(in srgb, var(--fude-surface) 45%, transparent) !important;
   border-color: var(--fude-border) !important;
   padding: 1.25rem 1.75rem !important;
 }
