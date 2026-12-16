@@ -4,6 +4,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { MouseEvent as ReactMouseEvent, PointerEvent as ReactPointerEvent, ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
+import SentenceThreads from "@/components/SentenceThreads";
 import { kanaToRomaji } from "@/lib/kana-romaji";
 import { romanizeJapaneseSource } from "@/lib/japanese-romaji";
 import { GRAMMAR_ROMAJI_WORDS } from "@/lib/grammar-romaji-data";
@@ -1806,7 +1807,13 @@ function ColorSegments({
         : baseStyle;
 
       return (
-        <span key={index} className="inline-flex max-w-full flex-col items-center gap-0.5">
+        <span
+          key={index}
+          className="inline-flex max-w-full flex-col items-center gap-0.5"
+          data-thread={interactive && badge !== null ? badge : undefined}
+          data-line={lineLabel}
+          data-color={color}
+        >
           {romajiPosition === "above" && (
             showRomaji ? (
               <span
@@ -2099,14 +2106,19 @@ function GrammarExampleView({
     <p className="text-center text-sm leading-7 text-[#E1DDD4] md:text-lg">{exampleTranslation}</p>
   ) : null;
 
+  const hasThreads = hasJapaneseSegments && hasTranslationSegments;
+
   return (
     <div className={first ? "space-y-3" : "space-y-3 rounded-xl border border-white/[0.09] bg-[#17191D] px-3 py-4 md:px-5"}>
-      {japaneseContent && <div className="pb-3">{japaneseContent}</div>}
-      {translationContent && (
-        <div className={japaneseContent ? "border-t border-white/[0.10] pt-3" : ""}>
-          {translationContent}
-        </div>
-      )}
+      <SentenceThreads active={link?.scope === scope ? link.n : null}>
+        {japaneseContent && <div>{japaneseContent}</div>}
+        {translationContent && (
+          // Jarak diperlebar untuk tempat benang; tanpa pasangan blok, tetap pakai garis pemisah.
+          <div className={!japaneseContent ? "" : hasThreads ? "pt-14 md:pt-16" : "mt-3 border-t border-white/[0.10] pt-3"}>
+            {translationContent}
+          </div>
+        )}
+      </SentenceThreads>
       {annotationParts.note && (
         <p className="text-center text-xs leading-5 text-[#A9B0BC]">
           <span className="font-semibold text-[#D6AD4F]">Keterangan:</span>{" "}<GrammarInlineText value={annotationParts.note} className="inline text-xs leading-5 text-[#A9B0BC]" />
