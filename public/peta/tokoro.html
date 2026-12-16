@@ -117,22 +117,6 @@ h1{margin:2px 0 6px;font:800 clamp(26px,5vw,36px)/1.15 var(--sans);letter-spacin
 .nv button:hover{transform:translateY(-2px);border-color:var(--accent)}
 .nv button i{font-style:normal;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--pola-fill);color:#fff;font-size:12px}
 .nv button[aria-current=true]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
-
-/* Menu materi + satu kontainer */
-.shell{display:grid;gap:16px;background:linear-gradient(160deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:var(--shadow)}
-.shell .nv{padding:2px;gap:8px}
-.shell .nv button{border-radius:14px;padding:8px 14px 8px 8px;text-align:left}
-.shell .nv button span{display:grid;line-height:1.25}.shell .nv small{display:none;color:var(--ink2);font-weight:500;font-size:12px}
-.shell .nb{display:none}
-.shell .st{background:none;border:0;box-shadow:none;padding:0}
-.pane{min-width:0;display:grid;gap:16px;align-content:start}
-.pane>.in{animation:rmpop .35s both}
-.pn{display:flex;justify-content:space-between;gap:8px;padding-top:8px;border-top:1px solid var(--line)}
-.pn button{border:1px solid var(--line);background:var(--surface2);border-radius:999px;padding:8px 18px;font-weight:700}
-.pn button:last-child{background:var(--pola-fill);border-color:var(--accent);color:#fff}
-.pn button:disabled{opacity:.4;cursor:default}
-@media (min-width:900px){.shell{grid-template-columns:240px 1fr;align-items:start;padding:18px}
-.shell .nv{flex-direction:column;overflow:visible}.shell .nv button{width:100%}.shell .nv small{display:block}}
 </style>
 <style>
 .stage{position:relative;padding:4px 0}
@@ -1208,7 +1192,7 @@ function step(k){n=Math.max(0,Math.min(P.length,k));
 function stop(){clearInterval(tm);tm=null;$("#rmP").textContent="Putar otomatis"}
 const C=[["Vたところ","Vたところ: benar-benar baru selesai, sangat dekat dengan saat berbicara."],["Vたばかり","Vたばかり: terasa masih baru menurut pembicara, jadi rentang waktunya bisa lebih panjang."]];
 function cmp(i){$("#rmC").innerHTML=C.map((a,k)=>`<button data-c="${k}" aria-pressed="${k===i}">${a[0]}</button>`).join("");$("#rmCt").textContent=C[i][1]}
-document.addEventListener("click",e=>{const b=e.target.closest("#rm button,#s1 button,#s4 button");if(!b)return;const d=b.dataset;
+document.addEventListener("click",e=>{const b=e.target.closest("#rm button");if(!b)return;const d=b.dataset;
  if(d.s!=null)stage(+d.s);else if(d.c!=null)cmp(+d.c);
  else if(b.id==="rmN"){stop();step(n+1)}
  else if(b.id==="rmX"){stop();step(0)}
@@ -1264,23 +1248,15 @@ show(0);
 
 <script>
 (()=>{
-const L=[["s1","Konsep","Rumus dan tiga tahap"],["s2","Kapan dipakai","Situasi nyata"],["s3","Beda","Antar tahap dan ばかり"],["s4","Susun kalimat","Langkah demi langkah"],["s5","Rakit","Coba sendiri"],["s6","Peta kalimat","Benang Jepang-Indonesia"],["s7","Latihan","Tebak tahapnya"]];
-const nv=document.getElementById("nv"),sh=document.createElement("div"),pane=document.createElement("div");
-sh.className="shell";pane.className="pane";nv.parentNode.insertBefore(sh,nv);sh.append(nv,pane);
-nv.innerHTML=L.map((a,i)=>`<button data-g="${i}"><i>${i+1}</i><span><b>${a[1]}</b><small>${a[2]}</small></span></button>`).join("");
-L.forEach(a=>{const el=document.getElementById(a[0]);if(el){el.hidden=true;pane.appendChild(el)}});
-const rm=document.getElementById("rm");if(rm)rm.hidden=true;
-const pn=document.createElement("div");pn.className="pn";pn.innerHTML='<button data-p="-1">‹ Sebelumnya</button><button data-p="1">Berikutnya ›</button>';pane.appendChild(pn);
-let cur=0;
-function go(i,sc){cur=Math.max(0,Math.min(L.length-1,i));
- L.forEach((a,k)=>{const el=document.getElementById(a[0]);if(!el)return;el.hidden=k!==cur;el.classList.remove("in");if(k===cur){void el.offsetWidth;el.classList.add("in")}});
- nv.querySelectorAll("button").forEach((b,k)=>k===cur?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current"));
- pn.children[0].disabled=cur===0;pn.children[1].disabled=cur===L.length-1;
- window.dispatchEvent(new Event("resize"));
- if(sc)try{const f=window.frameElement,p=window.parent;if(f)p.scrollTo({top:f.getBoundingClientRect().top+p.scrollY+sh.offsetTop-16,behavior:"smooth"})}catch(_){}}
-sh.addEventListener("click",e=>{const b=e.target.closest("button[data-g],button[data-p]");if(!b)return;
- if(b.dataset.g!=null)go(+b.dataset.g,true);else go(cur+ +b.dataset.p,true)});
-go(0,false);
+const L=[["s1","Konsep"],["s2","Kapan dipakai"],["s3","Beda"],["s4","Susun kalimat"],["s5","Rakit"],["s6","Peta kalimat"],["s7","Latihan"]];
+const nv=document.getElementById("nv");
+nv.innerHTML=L.map((a,i)=>`<button data-g="${a[0]}"><i>${i+1}</i>${a[1]}</button>`).join("");
+L.forEach((a,i)=>{const el=document.getElementById(a[0]);if(!el)return;const b=document.createElement("span");b.className="nb";b.textContent=i+1;b.setAttribute("aria-hidden","true");el.prepend(b)});
+nv.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ nv.querySelectorAll("button").forEach(x=>x.removeAttribute("aria-current"));b.setAttribute("aria-current","true");
+ const el=document.getElementById(b.dataset.g);if(!el)return;
+ try{const f=window.frameElement;if(f){const p=window.parent;p.scrollTo({top:f.getBoundingClientRect().top+p.scrollY+el.getBoundingClientRect().top-16,behavior:"smooth"});return}}catch(_){}
+ el.scrollIntoView({behavior:"smooth",block:"start"})});
 })();
 </script>
 </body></html>
