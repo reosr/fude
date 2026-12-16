@@ -6706,6 +6706,20 @@ function buildMinnaGrammarVisual(
     const manual = MANUAL_EXAMPLE_SEGMENTS[`${key}:${exampleIndex}`];
     const manualJapanese = applyManualSegments(japanese, manual?.jp, "full");
     const manualTranslation = applyManualSegments(translation, manual?.id, "prefix");
+    const exKey = `${key}:${exampleIndex}`;
+    // DEMO visual audit: gloss per blok untuk 1 contoh (bisa di-rollback)
+    if (exKey === "46:0:1" && manualJapanese) {
+      const jpGloss: Record<string, string> = {
+        "ちょうど": "Arti blok: pas / tepat sekarang.",
+        "昼ご飯を": "Arti blok: makan siang (objek).",
+        "食べているところ": "Arti blok: sedang dalam proses makan.",
+        "です。": "Arti blok: penutup sopan.",
+      };
+      for (const seg of manualJapanese) {
+        const g = jpGloss[seg.text];
+        if (g) seg.note = g;
+      }
+    }
     return example(
       // Jangan mewarnai seluruh kalimat sebagai fallback ketika token pola tidak ditemukan.
       manualJapanese ?? (japanese ? highlightHtmlWithTargets(japanese, exampleTargets) : []),
