@@ -17,14 +17,13 @@
   background:transparent;
   border-bottom:1px solid var(--line);
   transition:background-color .25s,box-shadow .25s;
-  display:flex;gap:1.3rem;overflow-x:auto;scrollbar-width:none}
+  display:flex;flex-wrap:wrap;gap:0 1.3rem}
 .lv2-nav[data-stuck]{background:var(--nav-bg);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
   box-shadow:0 10px 24px -14px rgba(0,0,0,.8)}
-.lv2-nav::-webkit-scrollbar{display:none}
-.lv2-nav a{flex:none;color:var(--mut);text-decoration:none;font-size:.88rem;line-height:1;padding:1rem 0;transition:color .25s;white-space:nowrap}
+.lv2-nav a{flex:none;max-width:100%;color:var(--mut);text-decoration:none;font-size:.88rem;line-height:1.3;padding:1rem 0;transition:color .25s;overflow-wrap:anywhere}
 .lv2-nav a:hover{color:var(--ink)}
 .lv2-nav a[aria-current=true]{color:var(--ink)}
-.lv2-ind{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);transition:transform .45s cubic-bezier(.3,.9,.3,1),width .45s cubic-bezier(.3,.9,.3,1)}
+.lv2-ind{position:absolute;left:0;top:0;height:2px;width:0;background:var(--red);transition:transform .45s cubic-bezier(.3,.9,.3,1),width .45s cubic-bezier(.3,.9,.3,1)}
 .lv2-prog{display:block;position:absolute;left:0;right:0;top:0;height:2px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
 
 /* kepala bab */
@@ -64,9 +63,8 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 .lv2-full>div{padding:.2rem 0 .6rem;font-size:.95rem;color:var(--mut)}
 
 /* tab penjelasan */
-.lv2-tabs{display:flex;gap:1.2rem;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none;margin-top:1.6rem}
-.lv2-tabs::-webkit-scrollbar{display:none}
-.lv2-tabs button{flex:none;max-width:15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:none;border:0;border-bottom:2px solid transparent;color:var(--mut);font-size:.92rem;padding:.7rem 0;min-height:44px;cursor:pointer}
+.lv2-tabs{display:flex;flex-wrap:wrap;gap:0 1.2rem;border-bottom:1px solid var(--line);margin-top:1.6rem}
+.lv2-tabs button{flex:0 1 auto;max-width:100%;overflow-wrap:anywhere;background:none;border:0;border-bottom:2px solid transparent;color:var(--mut);font-size:.92rem;line-height:1.4;text-align:left;padding:.7rem 0;min-height:44px;cursor:pointer}
 .lv2-tabs button[aria-selected=true]{color:var(--ink);border-color:var(--gold)}
 .lv2-pane{padding:1rem 0;animation:lv2-swap .35s ease-out}
 @keyframes lv2-swap{from{opacity:0;transform:translateX(8px)}}
@@ -116,7 +114,7 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 .lv2-lab{margin:1rem 0 .4rem;border:1px solid var(--line);border-radius:4px;background:color-mix(in srgb,var(--ink) 2%,transparent);overflow:hidden}
 .lv2-lab-top{padding:.95rem 1rem 0}
 .lv2-lab-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .7rem;margin-bottom:.65rem}
-.lv2-lab-form{font:700 1rem/1.5 'Shippori Mincho',serif;color:var(--gold);white-space:nowrap}
+.lv2-lab-form{font:700 1rem/1.5 'Shippori Mincho',serif;color:var(--gold);max-width:100%;white-space:normal;overflow-wrap:anywhere}
 .lv2-lab-hint{font-size:.82rem;line-height:1.55;color:var(--mut)}
 .lv2-lab-forms{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.65rem}
 .lv2-lab-forms button{background:none;border:1px solid var(--line);border-radius:3px;color:var(--mut);font-size:.8rem;line-height:1.3;padding:.32rem .65rem;min-height:34px;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
@@ -203,28 +201,18 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 }
 /* HP: semua tab dan isi materi tampil tanpa geser ke samping */
 @media (max-width:39.99rem){
-  .lv2-nav{--b:.7rem;gap:.05rem .55rem;flex-wrap:wrap;overflow-x:visible;padding-bottom:.2rem}
-  .lv2-nav a{flex:none;text-align:center;font-size:.78rem;line-height:1.25;padding:.42rem .05rem}
+  .lv2-nav{--b:.7rem;gap:.05rem .55rem;padding-bottom:.2rem}
+  .lv2-nav a{text-align:center;font-size:.78rem;line-height:1.25;padding:.42rem .05rem}
   .lv2-nav.lv2-dense a{font-size:.74rem}
 
   /* rumus di HP: label di atas, chip mengecil supaya baris contoh tetap rapi */
   .lv2-frow{grid-template-columns:1fr;gap:.25rem;align-items:start;padding:.3rem 0}
   .lv2-flabel{font-size:.76rem;line-height:1.35}
   .lv2-frow > span:last-child{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem;min-width:0;padding:.05rem 0}
-  .lv2-chip{flex:none;white-space:nowrap;font-size:.84rem;line-height:1.4;padding:.16rem .36rem;margin:0}
-
-  /* tabel di HP: kolom boleh turun baris, tidak ada yang tersembunyi di samping */
-  .lv2-table{overflow-x:visible}
-  .lv2-table table{font-size:.78rem}
-  .lv2-table th{font-size:.62rem;line-height:1.3;letter-spacing:0;padding:.45rem .3rem;white-space:normal;vertical-align:bottom}
-  .lv2-table td{font-size:.78rem;line-height:1.55;padding:.45rem .3rem;overflow-wrap:anywhere}
-  .lv2-table td:first-child{white-space:normal}
-  .lv2-table-title{font-size:.72rem;line-height:1.4;padding:.55rem .45rem 0}
-  .lv2-table-note{font-size:.8rem;line-height:1.6;padding:.45rem .45rem .6rem}
+  .lv2-chip{flex:0 1 auto;max-width:100%;white-space:normal;overflow-wrap:anywhere;font-size:.84rem;line-height:1.4;padding:.16rem .36rem;margin:0}
 
   .lv2-tabs{flex-direction:column;gap:0;overflow:visible;border-bottom:0;border-left:1px solid var(--line)}
-  .lv2-tabs button{max-width:none;width:100%;white-space:normal;overflow:visible;text-overflow:clip;text-align:left;
-    line-height:1.45;padding:.6rem .9rem;border-bottom:0;border-left:2px solid transparent;margin-left:-1px}
+  .lv2-tabs button{max-width:none;width:100%;padding:.6rem .9rem;border-bottom:0;border-left:2px solid transparent;margin-left:-1px}
   .lv2-tabs button[aria-selected=true]{border-left-color:var(--gold)}
 }
 
@@ -234,14 +222,29 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 .lv2-practice [data-over=true]{border-color:var(--gold)!important;border-style:solid!important;background:color-mix(in srgb,var(--gold) 10%,transparent)!important}
 
 /* ===== tabel, dialog, kosakata N3 ===== */
-.lv2-table{margin:1.2rem 0 .2rem;border:1px solid var(--line);border-radius:3px;overflow-x:auto}
+/* tabel: selalu ada di dalam layar, teks boleh turun baris (tidak ada yang tersembunyi di samping) */
+.lv2-table{margin:1.2rem 0 .2rem;border:1px solid var(--line);border-radius:3px;max-width:100%}
 .lv2-table table{width:100%;border-collapse:collapse;font-size:.92rem;text-align:left}
-.lv2-table th{font:600 .78rem/1.4 'Literata',serif;color:var(--gold);text-transform:uppercase;letter-spacing:.04em;padding:.6rem .8rem;border-bottom:1px solid var(--line);white-space:nowrap}
-.lv2-table td{padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+.lv2-table th{font:600 .78rem/1.4 'Literata',serif;color:var(--gold);text-transform:uppercase;letter-spacing:.04em;padding:.6rem .8rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.lv2-table td{padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7;overflow-wrap:anywhere}
 .lv2-table tr:last-child td{border-bottom:0}
-.lv2-table td:first-child{font-weight:600;color:var(--gold);white-space:nowrap}
+.lv2-table td:first-child{font-weight:600;color:var(--gold)}
 .lv2-table-title{margin:0;padding:.7rem .8rem 0;font-size:.78rem;font-weight:600;color:var(--gold);letter-spacing:.04em}
 .lv2-table-note{margin:0;padding:.5rem .8rem .7rem;font-size:.85rem;color:var(--mut)}
+
+/* HP: tiap baris tabel menjadi kartu kecil, nama kolom tampil di kiri tiap isi */
+@media (max-width:39.99rem){
+  .lv2-table table,.lv2-table tbody,.lv2-table tr,.lv2-table td{display:block;width:100%}
+  .lv2-table thead{display:none}
+  .lv2-table tr{padding:.5rem 0;border-bottom:1px solid var(--line)}
+  .lv2-table tr:last-child{border-bottom:0}
+  .lv2-table td{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:.55rem;align-items:baseline;border-bottom:0;padding:.18rem .55rem;font-size:.82rem;line-height:1.6}
+  .lv2-table td::before{content:attr(data-label);font:600 .6rem/1.7 'Literata',serif;letter-spacing:.03em;text-transform:uppercase;color:var(--gold);opacity:.75;overflow-wrap:anywhere}
+  .lv2-table td[data-label=""]{grid-template-columns:1fr}
+  .lv2-table td[data-label=""]::before{content:none}
+  .lv2-table-title{font-size:.72rem;line-height:1.4;padding:.55rem .55rem 0}
+  .lv2-table-note{font-size:.8rem;line-height:1.6;padding:.45rem .55rem .6rem}
+}
 
 .lv2-dlg{margin:1rem 0 .2rem;display:grid;gap:.8rem}
 .lv2-turn{display:grid;grid-template-columns:1.8rem 1fr;gap:.1rem .5rem;align-items:baseline;opacity:0;transform:translateY(8px)}

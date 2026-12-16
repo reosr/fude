@@ -558,7 +558,9 @@ function GrammarTable({ table }: { table: NonNullable<LearningGrammarEntry["tabl
           {table.rows.map((row, ri) => (
             <tr key={ri}>
               {row.map((cell, ci) => (
-                <td key={ci} dangerouslySetInnerHTML={{ __html: html(cell) }} />
+                <td key={ci} data-label={table.headers?.[ci] ?? ""}>
+                  <span dangerouslySetInnerHTML={{ __html: html(cell) }} />
+                </td>
               ))}
             </tr>
           ))}
@@ -851,16 +853,23 @@ export default function LessonV2({
     };
   }, [nav]);
 
-  // garis penanda menu bergeser halus ke tab yang aktif
+  // garis penanda menu bergeser halus ke tab yang aktif (ikut turun bila menu turun baris)
   useEffect(() => {
     const navEl = navRef.current;
     const ind = indRef.current;
-    const cur = navEl?.querySelector<HTMLElement>("[aria-current=true]");
-    if (!navEl || !ind || !cur) return;
-    ind.style.width = `${cur.offsetWidth}px`;
-    ind.style.transform = `translateX(${cur.offsetLeft}px)`;
-    // geser daftar menu secara horizontal saja, tanpa menggulung halaman
-    navEl.scrollTo({ left: cur.offsetLeft - navEl.clientWidth / 2 + cur.offsetWidth / 2, behavior: "smooth" });
+    if (!navEl || !ind) return;
+    const place = () => {
+      const cur = navEl.querySelector<HTMLElement>("[aria-current=true]");
+      if (!cur) return;
+      ind.style.width = `${cur.offsetWidth}px`;
+      ind.style.transform = `translate(${cur.offsetLeft}px, ${cur.offsetTop + cur.offsetHeight - ind.offsetHeight}px)`;
+    };
+    place();
+    const ro = new ResizeObserver(place);
+    ro.observe(navEl);
+    const fontsReady = document.fonts?.ready;
+    void fontsReady?.then(place);
+    return () => ro.disconnect();
   }, [active, nav]);
 
   // bagian muncul pelan-pelan saat masuk layar
