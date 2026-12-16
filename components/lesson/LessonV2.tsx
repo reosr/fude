@@ -55,25 +55,38 @@ const html = (value: string) =>
   addRubyFromReadingIndex(addRubyFromParentheticalReadings(formatGrammarNotation(value)));
 const cssVar = (name: string, value: number) => ({ [name]: value }) as CSSProperties;
 
-/* topik singkat dari pola materi untuk menu bab */
+/* topik singkat berbahasa Indonesia dari keterangan materi untuk menu bab */
 function topicLabel(g: LearningGrammarEntry, index: number): string {
-  const raw = (g.displayPattern ?? g.pattern ?? "").split(/\s*—\s*/)[0];
-  const plain = raw
-    .replace(/<[^>]+>/g, "")
-    .replace(/【[^】]*】/g, "")
-    .replace(/^(Pengayaan|Ungkapan pendukung|Fondasi[^:：]*)\s*[:：]\s*/i, "");
-  const paren = plain.match(/[（(]([^）)]+)[）)]/)?.[1]?.trim() ?? "";
-  const clean = plain
-    .replace(/（[^）]*）/g, "")
-    .replace(/\([^)]*\)/g, "")
-    .replace(/Kata Kerja/g, "KK")
-    .replace(/Kata Benda/g, "KB")
-    .replace(/Kata Sifat/g, "KS")
-    .replace(/Kalimat bentuk biasa/g, "Kalimat biasa")
+  const raw = (g.displayPattern ?? g.pattern ?? "").replace(/<[^>]+>/g, "");
+  const parts = raw.split(/\s*—\s*/).map((s) => s.trim()).filter(Boolean);
+  const before = parts[0] ?? "";
+  const after = parts.slice(1).filter((s) => !/^(Kelompok|Fungsi|Cara pembentukan)\b/i.test(s));
+  let topic = after.length ? after[after.length - 1] : "";
+  if (!topic) {
+    const bentuk = before.match(/Membentuk.*?bentuk\s+(\S+)/i);
+    topic = bentuk ? `Bentuk ${bentuk[1]}` : g.meaning ?? before;
+  }
+  topic = topic.replace(/[（(][^）)]*[）)]/g, " ").replace(/\s+/g, " ").trim();
+  topic = topic.split(/\s*;\s*|\s*／\s*|\s+\/\s+/)[0].trim();
+  if (topic.length > 24 && topic.includes(",")) topic = topic.split(",")[0].trim();
+  topic = topic
+    .replace(/\.{2,}|…/g, " ")
+    .replace(/^Menyatakan dan menanyakan\s+/i, "Menanyakan ")
+    .replace(/^Menyebutkan dan menanyakan\s+/i, "Menanyakan ")
+    .replace(/^Menyatakan\s+(?!dan\b|atau\b)/i, "")
+    .replace(/^Menyebutkan\s+(?!dan\b|atau\b)/i, "")
+    .replace(/^Melakukan tindakan utama\s+/i, "")
+    .replace(/^Bahasa (hormat|rendah hati) untuk\s+.*/i, "Bahasa $1")
     .replace(/\s+/g, " ")
+    .replace(/\s+([,.;:?!])/g, "$1")
+    .replace(/[\s,.;:?!]+$/, "")
     .trim();
-  const label = clean && paren && clean.length <= 8 && paren.length <= 20 ? `${clean} (${paren})` : clean;
-  return label || `Materi ${index + 1}`;
+  if (topic.length > 32) {
+    if (topic.includes(": ")) topic = topic.split(": ")[0].trim();
+    else topic = topic.slice(0, 31).replace(/\s+\S*$/, "").replace(/[\s,;:]+$/, "") + "…";
+  }
+  if (!topic) return `Materi ${index + 1}`;
+  return topic.charAt(0).toUpperCase() + topic.slice(1);
 }
 
 /* ---------- widget interaktif per materi: tambah baris baru untuk bab lain ---------- */
@@ -909,20 +922,12 @@ export default function LessonV2({
 
   return (
     <article ref={rootRef} className="lv2">
-      <nav ref={navRef} className={`lv2-nav${nav.length >= 8 ? " lv2-dense" : ""}${nav.length > 12 ? " lv2-nav-many" : ""}`} aria-label="Bagian bab">
+      <nav ref={navRef} className={`lv2-nav${nav.length >= 8 ? " lv2-dense" : ""}`} aria-label="Bagian bab">
         {nav.map((n) => (
           <a key={n.id} href={`#${n.id}`} aria-label={n.label} aria-current={active === n.id} onClick={(e) => goTo(e, n.id)}>
             {n.label}
           </a>
         ))}
-        <div className="lv2-nav-m">
-          <label htmlFor="lv2-topic-select">Topik</label>
-          <select id="lv2-topic-select" value={active} onChange={(e) => scrollToSection(e.target.value)} aria-label="Pilih topik materi">
-            {nav.map((n) => (
-              <option key={n.id} value={n.id}>{n.label}</option>
-            ))}
-          </select>
-        </div>
         <span ref={indRef} className="lv2-ind" aria-hidden />
         <span ref={progRef} className="lv2-prog" />
       </nav>

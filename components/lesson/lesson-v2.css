@@ -22,13 +22,6 @@
   box-shadow:0 10px 24px -14px rgba(0,0,0,.8)}
 .lv2-nav::-webkit-scrollbar{display:none}
 .lv2-nav a{flex:none;color:var(--mut);text-decoration:none;font-size:.88rem;line-height:1;padding:1rem 0;transition:color .25s;white-space:nowrap}
-.lv2-nav-m{display:none;align-items:center;gap:.55rem;width:100%;padding:.55rem 0;pointer-events:auto}
-.lv2-nav-m label{flex:none;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
-.lv2-nav-m select{flex:1;min-width:0;width:100%;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:.5rem;padding:.5rem .65rem;font:inherit;font-size:.86rem;line-height:1.3;text-overflow:ellipsis}
-.lv2-nav-m select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.lv2-nav-many a{display:none}
-.lv2-nav-many .lv2-nav-m{display:flex;max-width:32rem}
-.lv2-nav-many .lv2-ind{display:none}
 .lv2-nav a:hover{color:var(--ink)}
 .lv2-nav a[aria-current=true]{color:var(--ink)}
 .lv2-ind{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);transition:transform .45s cubic-bezier(.3,.9,.3,1),width .45s cubic-bezier(.3,.9,.3,1)}
@@ -208,12 +201,11 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
   .lv2-nav{margin-top:-3.75rem;padding-top:3.75rem;pointer-events:none}
   .lv2-nav a{pointer-events:auto}
 }
-/* HP: topik panjang tidak muat sebagai tab, jadi pakai pemilih topik; sub-tab ditumpuk ke bawah */
+/* HP: tab topik singkat bisa digeser ke samping; sub-tab ditumpuk ke bawah */
 @media (max-width:39.99rem){
-  .lv2-nav{--b:.7rem;gap:0}
-  .lv2-nav a{display:none}
-  .lv2-nav .lv2-ind{display:none}
-  .lv2-nav-m{display:flex}
+  .lv2-nav{--b:.7rem;gap:.35rem}
+  .lv2-nav a{flex:none;text-align:center;font-size:.82rem;padding:1rem .35rem}
+  .lv2-nav.lv2-dense a{font-size:.76rem;padding:1rem .25rem}
 
   .lv2-tabs{flex-direction:column;gap:0;overflow:visible;border-bottom:0;border-left:1px solid var(--line)}
   .lv2-tabs button{max-width:none;width:100%;white-space:normal;overflow:visible;text-overflow:clip;text-align:left;

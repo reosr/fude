@@ -268,7 +268,7 @@ const GODAN_STEM_RULES: Record<string, GodanStemRule> = {
 const masuStem = (v: Verb) => v.masu.slice(0, -2);
 
 const masuNote = (v: Verb) =>
-  v.dict === "来る" ? "Bentuk sopan. Dibaca きます." : v.dict === "する" ? "Bentuk sopan dari する." : `Bentuk sopan: ${v.dict} + ます.`;
+  v.dict === "来る" ? "Bentuk 来ます (dibaca きます)." : `Bentuk ${v.masu}.`;
 
 const stemNote = (v: Verb) => {
   const stem = masuStem(v);
@@ -281,12 +281,17 @@ function dictStage(v: Verb): ConjStage {
   if (v.group === 1) {
     const ending = stem.slice(-1);
     const rule = GODAN_STEM_RULES[ending];
-    if (!rule) return { text: v.dict, note: "Bentuk kamus." };
-    return { text: stem.slice(0, -1) + rule.dict, note: `Akhiran ${ending} berubah menjadi ${rule.dict} → bentuk kamus.` };
+    if (!rule) return { text: v.dict, note: `Bentuk kamus ${v.dict}.` };
+    const text = stem.slice(0, -1) + rule.dict;
+    return { text, note: `Bentuk kamus ${text} (akhiran ${ending} berubah menjadi ${rule.dict}).` };
   }
-  if (v.group === 2) return { text: stem + "る", note: "Tambahkan る → bentuk kamus." };
-  if (v.dict === "来る") return { text: "来る", note: "Ubah 来 (き) menjadi 来る (dibaca くる) → bentuk kamus." };
-  return { text: stem.slice(0, -1) + "する", note: "Ubah し menjadi する → bentuk kamus." };
+  if (v.group === 2) {
+    const text = stem + "る";
+    return { text, note: `Bentuk kamus ${text} (tambahkan る).` };
+  }
+  if (v.dict === "来る") return { text: "来る", note: "Bentuk kamus 来る (dibaca くる; 来 き berubah menjadi くる)." };
+  const text = stem.slice(0, -1) + "する";
+  return { text, note: `Bentuk kamus ${text} (ubah し menjadi する).` };
 }
 
 function conjugate(v: Verb, form: TargetForm): ConjStage {
