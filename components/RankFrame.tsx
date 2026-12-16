@@ -2612,7 +2612,7 @@ function CuteFrame({
         );
   // Aura terus membesar seiring rank, termasuk di dalam tahap yang sama.
   const puffScale = [0, 0.68, 0.86, 1.04, 1.26][stage] * (0.9 + tierIndex * 0.04);
-  const mistCount = compact ? [0, 0, 1, 2, 3][stage] : Math.min(4, [0, 0, 1, 2, 3][stage] + (tierIndex >= 11 ? 1 : 0));
+  const mistCount = compact ? [0, 0, 1, 2, 4][stage] : Math.min(4, [0, 0, 1, 2, 3][stage] + (tierIndex >= 11 ? 1 : 0));
   const mistPower = [0, 0, 0.55, 0.78, 1][stage];
   const petalCount = compact ? Math.min(look.petals, 4) : look.petals;
   // Di dock (compact) semua ornamen tetap tampil, hanya ukuran dan jumlahnya dikecilkan sedikit.
@@ -2646,7 +2646,7 @@ function CuteFrame({
     "--rf-c": c1,
     "--rf-a": c2,
     "--rf-h": c3,
-    "--rf-c-lift": compact ? "26px" : "64px",
+    "--rf-c-lift": compact ? "40px" : "64px",
   } as CSSProperties;
 
   return (
@@ -2696,8 +2696,9 @@ function CuteFrame({
         {mistCount > 0 &&
           mist.slice(0, mistCount).map((layer, i) => {
             const shape = SHAPES[layer.shape];
-            const lift = compact ? 0.9 : 0.95 + look.strength * 0.35 + (tierIndex >= 8 ? (tierIndex - 8) * 0.06 : 0);
-            const side = compact ? shape.side * 0.95 : shape.side * (0.95 + tierIndex * 0.025);
+            // Di dock aura naik lebih tinggi supaya aliran naiknya tetap terlihat di bulatan kecil.
+            const lift = compact ? 1.12 : 0.95 + look.strength * 0.35 + (tierIndex >= 8 ? (tierIndex - 8) * 0.06 : 0);
+            const side = compact ? shape.side : shape.side * (0.95 + tierIndex * 0.025);
             return (
               <span
                 key={layer.seed}
@@ -2706,12 +2707,12 @@ function CuteFrame({
                   left: `${-side * 100}%`,
                   right: `${-side * 100}%`,
                   top: `${-shape.top * lift * 100}%`,
-                  bottom: `${shape.bottom * (compact ? 74 : 76)}%`,
+                  bottom: `${shape.bottom * (compact ? 80 : 76)}%`,
                   WebkitMaskImage: DOME_MASK,
                   maskImage: DOME_MASK,
                   WebkitMaskComposite: "source-in",
                   maskComposite: "intersect",
-                  opacity: layer.alpha * mistPower,
+                  opacity: Math.min(1, layer.alpha * mistPower * (compact ? 1.2 : 1)),
                 }}
               >
                 <span
