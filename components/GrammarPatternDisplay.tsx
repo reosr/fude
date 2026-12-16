@@ -2680,9 +2680,6 @@ export default function GrammarPatternDisplay({
     [visual],
   );
 
-  // Peta interaktif sudah memuat penjelasan, rumus, contoh, dan catatan.
-  if (petaSrc) return <PetaKalimat src={petaSrc} />;
-
   return (
     <article className={`space-y-4 ${className}`}>
       {title && (
@@ -2945,6 +2942,9 @@ export default function GrammarPatternDisplay({
           )}
         </section>
       )}
+
+      {/* Peta interaktif tampil setelah penjelasan dan rumus, bukan menggantikannya. */}
+      {petaSrc && <PetaKalimat src={petaSrc} />}
 
       {!hideExamples && (usedRoles.length > 0 || hasWordPairs) && (
         <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} hasUnmatched={hasUnmatched} hasWordPairs={hasWordPairs} />
