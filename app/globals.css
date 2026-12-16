@@ -1083,6 +1083,13 @@ html[data-fude-theme="akari"] .lv2 {
   --ink: #453937;
   --mut: #7e6a66;
   --line: rgba(102, 76, 65, 0.22);
+  --t: #d25b7e;
+  --g: #3d9e6b;
+  --o: #4a8fd4;
+  --v: #c98a2e;
+}
+html[data-fude-theme="akari"] .lv2-ex.in .lv2-ch {
+  background-size: 100% 3px !important;
 }
 
 /* Legacy gradient overlays become a quiet ivory wash instead of grey haze. */
