@@ -986,6 +986,26 @@ html[data-fude-theme="akari"] {
   --fude-secondary-glow: rgba(154,107,46,.12);
   --fude-hero-start: #F9E8DD;
   --fude-pattern: rgba(184,92,112,.09);
+
+  /* Warna peran versi tema terang: lebih pekat supaya tidak pudar di atas kertas. */
+  --g-topic: #A21CAF;
+  --g-predicate: #A16207;
+  --g-action: #15803D;
+  --g-object: #B91C1C;
+  --g-subject: #BE123C;
+  --g-reason: #9A3412;
+  --g-destination: #0369A1;
+  --g-location: #BE185D;
+  --g-method: #C2410C;
+  --g-time: #1D4ED8;
+  --g-quantity: #4D7C0F;
+  --g-adverb: #0E7490;
+  --g-relation: #86198F;
+  --g-question: #B45309;
+  --g-qmark: #BE123C;
+  --g-polite: #475569;
+  --g-modifier: #9A3412;
+  --g-complement: #6D28D9;
 }
 /* Akari wallpaper stays on a fixed pseudo-layer so it covers the full
    viewport without changing the document's layout or scroll canvas. */
