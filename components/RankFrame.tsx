@@ -1261,8 +1261,8 @@ function DarkFrame({
           const shape = SHAPES[layer.shape];
           // Aura membesar seiring rank, termasuk di dock.
           const reach = compact
-            ? 0.9 + Math.min(tierIndex, 13) * 0.03
-            : (look.reach > 1 ? 1 + (look.reach - 1) * 0.4 : look.reach) * (1 + Math.max(0, tierIndex - 7) * 0.055);
+            ? 0.82 + Math.min(tierIndex, 13) * 0.01
+            : (look.reach > 1 ? 1 + (look.reach - 1) * 0.4 : look.reach) * (1 + Math.max(0, tierIndex - 7) * 0.02);
           const sideGrow = compact ? 1 : 1 + Math.max(0, tierIndex - 6) * 0.025;
           return (
             <span
