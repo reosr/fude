@@ -5,8 +5,7 @@ import { createPortal } from "react-dom";
 import type { MouseEvent as ReactMouseEvent, PointerEvent as ReactPointerEvent, ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
 import SentenceThreads from "@/components/SentenceThreads";
-import SentenceMap from "@/components/SentenceMap";
-import { getSentenceMap } from "@/data/sentence-maps";
+import PetaKalimat, { getPetaSrc } from "@/components/PetaKalimat";
 import { kanaToRomaji } from "@/lib/kana-romaji";
 import { romanizeJapaneseSource } from "@/lib/japanese-romaji";
 import { GRAMMAR_ROMAJI_WORDS } from "@/lib/grammar-romaji-data";
@@ -2088,10 +2087,6 @@ function GrammarExampleView({
     );
   }
 
-  // Kalimat yang sudah punya peta lengkap memakai tampilan kartu benang berlabel.
-  const sentenceMap = getSentenceMap(example.japanese);
-  if (sentenceMap) return <SentenceMap data={sentenceMap} />;
-
   const japaneseContent = hasJapaneseSegments ? (
     <ColorSegments segments={displayVisual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
   ) : example.japaneseNode !== undefined ? (
@@ -2505,7 +2500,7 @@ export default function GrammarPatternDisplay({
   dialogue = [],
   visual,
   glossary,
-  hideExamples = false,
+  hideExamples: hideExamplesProp = false,
   className = "",
 }: GrammarPatternDisplayProps) {
   // Catatan urutan yang sama cukup ditampilkan sekali per pola.
@@ -2522,6 +2517,9 @@ export default function GrammarPatternDisplay({
   const openingText = intro ?? explanation;
   // Contoh dari langkah penyusunan ditambahkan ke visual.examples; tampilkan juga
   // sebagai contoh kalimat bila jumlahnya melebihi daftar contoh dari data bab.
+  // Pola yang punya peta interaktif menampilkan peta itu sebagai ganti daftar contoh.
+  const petaSrc = hideExamplesProp ? undefined : getPetaSrc(examples[0]?.japanese);
+  const hideExamples = hideExamplesProp || Boolean(petaSrc);
   const appendedVisualExamples = hideExamples ? [] : (visual?.examples ?? []).slice(examples.length);
   const appendedExamples = appendedVisualExamples.map((item) => ({
     japanese: (item.japanese ?? []).map((segment) => segment.text).join(""),
@@ -2945,8 +2943,9 @@ export default function GrammarPatternDisplay({
         </section>
       )}
 
-      {/* Legenda warna lama disembunyikan bila semua contoh sudah berlabel di bloknya. */}
-      {!hideExamples && !examples.every((e) => getSentenceMap(e.japanese)) && (usedRoles.length > 0 || hasWordPairs) && (
+      {petaSrc && <PetaKalimat src={petaSrc} />}
+
+      {!hideExamples && (usedRoles.length > 0 || hasWordPairs) && (
         <RoleLegend roles={usedRoles} explanations={visualExplanations} api={api} hasUnmatched={hasUnmatched} hasWordPairs={hasWordPairs} />
       )}
 
