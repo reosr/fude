@@ -14,6 +14,7 @@ import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
  * kind "dark"  : campuran api roh (hitodama) yang berasap gelap dan orb kecil bercahaya
  *                (inti terang, halo lembut) yang meninggalkan ekor tipis.
  * kind "light" : mutiara dan bintang cahaya putih-emas dengan kilau.
+ * kind "cute"  : hati pastel, bintang imut, dan gelembung yang melintasi foto.
  *
  * Taruh komponen ini DI ANTARA lapisan cincin dan kotak avatar (sebelum <div> avatar), seperti
  * versi lama. Orb di sisi belakang digambar di kanvas yang tertutup foto, orb di sisi depan
@@ -171,7 +172,7 @@ function orbState(o: OrbSpec, t: number, w: number, h: number): Pt {
 }
 
 export type OrbFrameParams = {
-  kind: "dark" | "light";
+  kind: "dark" | "light" | "cute";
   orbs: OrbSpec[];
   /** Ukuran bingkai avatar (px). */
   w: number;
@@ -364,6 +365,91 @@ function drawStarHead(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RG
   }
 }
 
+function drawCuteHeart(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB, rot: number) {
+  c.globalCompositeOperation = "lighter";
+  const halo = c.createRadialGradient(x, y, 0, x, y, r * 3.2);
+  halo.addColorStop(0, rgba(col, 0.42));
+  halo.addColorStop(0.5, rgba(col, 0.14));
+  halo.addColorStop(1, rgba(col, 0));
+  disc(c, x, y, r * 3.2, halo);
+
+  c.save();
+  c.translate(x, y);
+  c.rotate(rot);
+  c.beginPath();
+  c.moveTo(0, r * 0.95);
+  c.bezierCurveTo(-r * 1.35, r * 0.15, -r * 1.05, -r * 0.95, -r * 0.5, -r * 0.95);
+  c.bezierCurveTo(-r * 0.18, -r * 0.95, 0, -r * 0.62, 0, -r * 0.42);
+  c.bezierCurveTo(0, -r * 0.62, r * 0.18, -r * 0.95, r * 0.5, -r * 0.95);
+  c.bezierCurveTo(r * 1.05, -r * 0.95, r * 1.35, r * 0.15, 0, r * 0.95);
+  c.closePath();
+  c.globalCompositeOperation = "source-over";
+  const body = c.createLinearGradient(-r, -r, r, r);
+  body.addColorStop(0, rgba(hot, 1));
+  body.addColorStop(0.55, rgba(col, 1));
+  body.addColorStop(1, rgba(col, 0.9));
+  c.fillStyle = body;
+  c.fill();
+  c.lineWidth = Math.max(0.8, r * 0.16);
+  c.strokeStyle = "rgba(255,255,255,0.92)";
+  c.stroke();
+  c.beginPath();
+  c.ellipse(-r * 0.45, -r * 0.4, r * 0.26, r * 0.15, -0.6, 0, TAU);
+  c.fillStyle = "rgba(255,255,255,0.8)";
+  c.fill();
+  c.restore();
+}
+
+function drawCuteStar(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB, t: number, phase: number) {
+  c.globalCompositeOperation = "lighter";
+  const halo = c.createRadialGradient(x, y, 0, x, y, r * 3);
+  halo.addColorStop(0, rgba(col, 0.42));
+  halo.addColorStop(1, rgba(col, 0));
+  disc(c, x, y, r * 3, halo);
+
+  c.save();
+  c.translate(x, y);
+  c.rotate(t * 0.7 + phase);
+  const len = r * (1.7 + 0.25 * Math.sin(t * 4 + phase));
+  c.beginPath();
+  for (let i = 0; i < 8; i++) {
+    const ang = (i * Math.PI) / 4;
+    const rad = i % 2 === 0 ? len : len * 0.38;
+    const px = Math.cos(ang) * rad;
+    const py = Math.sin(ang) * rad;
+    if (i === 0) c.moveTo(px, py);
+    else c.lineTo(px, py);
+  }
+  c.closePath();
+  c.globalCompositeOperation = "source-over";
+  c.fillStyle = rgba(mixRgb(hot, col, 0.35), 0.95);
+  c.fill();
+  c.lineWidth = Math.max(0.6, r * 0.14);
+  c.strokeStyle = "rgba(255,255,255,0.9)";
+  c.stroke();
+  c.restore();
+}
+
+function drawCuteBubble(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB) {
+  c.globalCompositeOperation = "lighter";
+  const glow = c.createRadialGradient(x, y, r * 0.5, x, y, r * 2.6);
+  glow.addColorStop(0, rgba(col, 0.3));
+  glow.addColorStop(1, rgba(col, 0));
+  disc(c, x, y, r * 2.6, glow);
+  c.globalCompositeOperation = "source-over";
+  const g = c.createRadialGradient(x - r * 0.3, y - r * 0.35, r * 0.05, x, y, r);
+  g.addColorStop(0, "rgba(255,255,255,0.95)");
+  g.addColorStop(0.55, rgba(mixRgb(hot, col, 0.5), 0.75));
+  g.addColorStop(1, rgba(col, 0.35));
+  disc(c, x, y, r, g);
+  c.lineWidth = Math.max(0.6, r * 0.14);
+  c.strokeStyle = "rgba(255,255,255,0.85)";
+  c.beginPath();
+  c.arc(x, y, r, 0, TAU);
+  c.stroke();
+  disc(c, x - r * 0.32, y - r * 0.36, Math.max(0.5, r * 0.2), "rgba(255,255,255,0.9)");
+}
+
 function drawPearl(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB) {
   c.globalCompositeOperation = "lighter";
   const glow = c.createRadialGradient(x, y, r * 0.6, x, y, r * 2.8);
@@ -441,6 +527,21 @@ export function renderSpiritOrbsFrame(back: Ctx, front: Ctx, p: OrbFrameParams, 
         if (!compact) drawSparks(layerOf, o, t, w, h, 2, col, hot, 6, sparkScale);
         drawSmallOrb(hc, head.x, head.y, small, hot, col);
       }
+    } else if (kind === "cute") {
+      const sway = Math.sin(t * 1.6 + o.phase) * 0.35;
+      if (o.accent) {
+        drawTrail(layerOf, pts, r * 0.7, hot, col, 0.35, 0.9);
+        if (!compact) drawSparks(layerOf, o, t, w, h, 3, col, hot, -4, sparkScale);
+        drawCuteBubble(hc, head.x, head.y, r * 0.62, hot, col);
+      } else if (o.flame) {
+        drawTrail(layerOf, pts, r * 0.9, col, col, 0.3, 1.0);
+        if (!compact) drawSparks(layerOf, o, t, w, h, 4, col, hot, -5, sparkScale);
+        drawCuteHeart(hc, head.x, head.y, r * 0.85, hot, col, sway);
+      } else {
+        drawTrail(layerOf, pts, r * 0.8, hot, col, 0.32, 0.95);
+        if (!compact) drawSparks(layerOf, o, t, w, h, 3, col, hot, -4, sparkScale);
+        drawCuteStar(hc, head.x, head.y, r * 0.8 * flick, hot, col, t, o.phase);
+      }
     } else if (o.flame) {
       drawTrail(layerOf, pts, r, hot, col, 0.6, 1.3, hot);
       if (!compact) drawSparks(layerOf, o, t, w, h, 4, col, hot, -4, sparkScale);
@@ -454,8 +555,8 @@ export function renderSpiritOrbsFrame(back: Ctx, front: Ctx, p: OrbFrameParams, 
 }
 
 /** Membangun spesifikasi lintasan semua orb (deterministik: sama di server dan klien). */
-export function buildOrbs(kind: "dark" | "light", tierIndex: number, count: number): OrbSpec[] {
-  const rand = seeded(tierIndex * 733 + (kind === "dark" ? 11 : 29));
+export function buildOrbs(kind: "dark" | "light" | "cute", tierIndex: number, count: number): OrbSpec[] {
+  const rand = seeded(tierIndex * 733 + (kind === "dark" ? 11 : kind === "cute" ? 47 : 29));
   // Rank makin tinggi, gerakan makin cepat.
   const speed = Math.max(0.55, 1 - tierIndex * 0.035);
   // Bila tidak boleh melintas di foto, semua lintasan dibuat melebihi tepi foto.
@@ -525,7 +626,7 @@ const getReduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").m
 const getReducedServer = () => false;
 
 type SpiritOrbsProps = {
-  kind: "dark" | "light";
+  kind: "dark" | "light" | "cute";
   /** Indeks tingkat rank; menentukan kecepatan dan benih acak. */
   tierIndex: number;
   /** Jumlah orb. */

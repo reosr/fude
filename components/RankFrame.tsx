@@ -2147,6 +2147,8 @@ function CuteFrame({
   const twinkleCount = compact ? Math.min(look.twinkles, 2) : look.twinkles;
   const heartCount = compact ? 0 : look.hearts;
   const bubbleCount = compact ? 0 : Math.min(4, Math.floor(look.hearts / 2) + (tierIndex >= 4 ? 1 : 0));
+  // Partikel imut yang mengorbit dan melintasi foto: makin tinggi rank makin banyak.
+  const orbCount = tierIndex === 0 ? 0 : Math.min(2 + Math.floor(tierIndex * 0.8), compact ? 5 : 12);
 
   const rootStyle = {
     "--rf-c": c1,
@@ -2266,6 +2268,19 @@ function CuteFrame({
         className="rf-ring rf-a-spin pointer-events-none absolute inset-0 rounded-full"
         style={{ background: ring, animationDuration: `${Math.max(4, 9 - tierIndex * 0.35)}s` }}
       />
+
+      {orbCount > 0 && (
+        <SpiritOrbs
+          kind="cute"
+          tierIndex={tierIndex}
+          count={orbCount}
+          color={c1}
+          accent={c2}
+          hot={c3}
+          compact={compact}
+          prism={look.prism}
+        />
+      )}
 
       <div className="absolute overflow-hidden rounded-full" style={{ inset: thickness, background: innerBackground }}>
         {children}
