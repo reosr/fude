@@ -12,10 +12,6 @@ const UUID_PATTERN =
 const BOT_PATTERN =
   /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|monitor|uptime|preview|facebookexternalhit|curl|wget|python-requests|node-fetch/i;
 
-const userAgent = request.headers.get("user-agent") ?? "";
-if (!userAgent || BOT_PATTERN.test(userAgent)) {
-  return new Response(null, { status: 204 });
-}
   
 type TrackerEvent = "pageview" | "heartbeat" | "pause";
 type FunnelEvent =
