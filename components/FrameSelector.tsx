@@ -143,6 +143,9 @@ export default function FrameSelector({ level }: { level: number }) {
             <Toggle active={side === "dark"} onClick={() => setRankSide("dark")}>
               GELAP 闇
             </Toggle>
+            <Toggle active={side === "cute"} onClick={() => setRankSide("cute")}>
+              CUTE 萌
+            </Toggle>
           </div>
         </div>
 

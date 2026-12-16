@@ -381,8 +381,9 @@ const RANK_FRAME_CSS = `
 @media (prefers-reduced-motion: reduce) {
   .rf-a-spin, .rf-a-hue, .rf-pulse, .rf-spark, .rf-rise, .rf-crown, .rf-ripple, .rf-burst,
   .rf-breathe, .rf-flicker, .rf-wisp, .rf-void, .rf-ember,
-  .rf-d-rise, .rf-d-waft, .rf-d-ember, .rf-d-bolt, .rf-d-wing { animation: none !important; }
-  .rf-d-ember, .rf-d-bolt { display: none; }
+  .rf-d-rise, .rf-d-waft, .rf-d-ember, .rf-d-bolt, .rf-d-wing,
+  .rf-c-heart, .rf-c-bubble, .rf-c-twinkle, .rf-c-wing, .rf-c-bow { animation: none !important; }
+  .rf-d-ember, .rf-d-bolt, .rf-c-heart, .rf-c-bubble { display: none; }
   .rf-ripple, .rf-burst, .rf-rise, .rf-wisp, .rf-void, .rf-ember { display: none; }
   .rf-spark { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
 }
@@ -414,6 +415,50 @@ const RANK_FRAME_CSS = `
 }
 :root[data-fude-theme="akari"] .rf-lring { filter: brightness(var(--rf-l-dim)) saturate(var(--rf-l-sat)); }
 :root[data-fude-theme="akari"] .rf-lring-t { fill: rgb(var(--rf-c)); stroke: rgba(255,255,255,0.8); }
+/* ---- Sisi cute: pastel, hati melayang, gelembung, kelap-kelip, pita, sayap peri ---- */
+@keyframes rf-c-heart-up {
+  0% { transform: translate(-50%, 10%) scale(0.45) rotate(-10deg); opacity: 0; }
+  18% { opacity: 0.95; }
+  100% { transform: translate(-50%, calc(-1 * var(--rf-c-lift, 60px))) scale(1.05) rotate(10deg); opacity: 0; }
+}
+@keyframes rf-c-bubble-up {
+  0% { transform: translateY(0) scale(0.6); opacity: 0; }
+  30% { opacity: 0.75; }
+  100% { transform: translateY(calc(-1 * var(--rf-c-lift, 60px))) scale(1.05); opacity: 0; }
+}
+@keyframes rf-c-twinkle {
+  0%, 100% { transform: translate(-50%, -50%) scale(0.35) rotate(0deg); opacity: 0.3; }
+  50% { transform: translate(-50%, -50%) scale(1.05) rotate(40deg); opacity: 1; }
+}
+@keyframes rf-c-wing {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+@keyframes rf-c-bob {
+  0%, 100% { transform: translate(-50%, 0) rotate(-3deg); }
+  50% { transform: translate(-50%, -9%) rotate(3deg); }
+}
+.rf-c-heart {
+  position: absolute; pointer-events: none; opacity: 0;
+  animation: rf-c-heart-up 4s ease-out infinite;
+}
+.rf-c-bubble {
+  position: absolute; pointer-events: none; border-radius: 9999px; opacity: 0;
+  border: 1px solid rgba(255,255,255,0.9);
+  background: radial-gradient(circle at 35% 30%, rgba(255,255,255,0.95), rgba(var(--rf-c),0.25) 58%, transparent 72%);
+  animation: rf-c-bubble-up 5.4s ease-in infinite;
+}
+.rf-c-twinkle {
+  position: absolute; pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: rf-c-twinkle 2.8s ease-in-out infinite;
+}
+.rf-c-wing { animation: rf-c-wing 2.4s ease-in-out infinite; }
+.rf-c-bow {
+  transform: translate(-50%, 0);
+  animation: rf-c-bob 3.4s ease-in-out infinite;
+}
+:root[data-fude-theme="akari"] .rf-c-deco { filter: brightness(0.84) saturate(1.3); }
 `;
 
 function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
@@ -1414,14 +1459,15 @@ type PreviewWindow = Window & {
 // ---------------------------------------------------------------------------
 // Pilihan sisi (cahaya / gelap), disimpan di browser dan dibagi ke semua bingkai.
 // ---------------------------------------------------------------------------
-export type RankSide = "light" | "dark";
+export type RankSide = "light" | "dark" | "cute";
 
 const SIDE_KEY = "fude-rank-side";
 const SIDE_EVENT = "fude-rank-side-change";
 
 function readSide(): RankSide {
   try {
-    return window.localStorage.getItem(SIDE_KEY) === "dark" ? "dark" : "light";
+    const raw = window.localStorage.getItem(SIDE_KEY);
+    return raw === "dark" || raw === "cute" ? raw : "light";
   } catch {
     return "light";
   }
@@ -1605,8 +1651,9 @@ function registerPreviewHelper() {
   if (target.fudeRankSide) return;
 
   target.fudeRankSide = (side) => {
-    setRankSide(side === "dark" ? "dark" : "light");
-    console.info(side === "dark" ? "Sisi gelap aktif." : "Sisi cahaya aktif.");
+    const next = side === "dark" || side === "cute" ? side : "light";
+    setRankSide(next);
+    console.info(next === "dark" ? "Sisi gelap aktif." : next === "cute" ? "Sisi cute aktif." : "Sisi cahaya aktif.");
   };
 
   target.fudeRankStyle = (style) => {
@@ -1636,7 +1683,7 @@ function registerPreviewHelper() {
   console.info(
     "Simulasi rank aktif. Coba: fudeRankPreview(3), (6), (10), (15), (21), (28), (36), (45), (55), (66). " +
       "fudeRankPreview() untuk reset. Ganti gaya: fudeRankStyle('aura') atau fudeRankStyle('ring'), " +
-      "fudeRankStyle() untuk reset. Ganti sisi: fudeRankSide('dark') atau fudeRankSide('light'). Hanya mengubah tampilan, bukan data."
+      "fudeRankStyle() untuk reset. Ganti sisi: fudeRankSide('dark'), fudeRankSide('cute'), atau fudeRankSide('light'). Hanya mengubah tampilan, bukan data."
   );
 }
 
@@ -1945,6 +1992,291 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
   );
 }
 
+// ---------------------------------------------------------------------------
+// SISI CUTE: bingkai pastel yang lembut dengan hati melayang, gelembung, kelap-kelip,
+// pita di atas bingkai, dan sayap peri di rank atas.
+// ---------------------------------------------------------------------------
+type CuteLook = {
+  /** Tiga warna pastel "r,g,b": utama, terang, aksen. */
+  colors: [string, string, string];
+  /** Kekuatan pendar dan aura (makin tinggi rank makin terang). */
+  strength: number;
+  /** Jumlah hati yang melayang naik (hanya tampilan penuh). */
+  hearts: number;
+  /** Jumlah kilau bintang kecil di tepi bingkai. */
+  twinkles: number;
+  /** Sayap peri: 0 = tanpa, 1 = kecil, 2 = besar (hanya tampilan penuh). */
+  wings: 0 | 1 | 2;
+  /** Pita di puncak bingkai. */
+  bow: boolean;
+  /** Warna pastel berganti pelan (pelangi). */
+  prism: boolean;
+  /** Tebal cincin (px): [ringkas untuk dock, penuh untuk profil]. */
+  thickness: [number, number];
+};
+
+// Sejajar dengan TIERS (indeks yang sama).
+const CUTE_LOOKS: CuteLook[] = [
+  // 0 Minarai: pink polos
+  { colors: ["255,170,205", "255,225,240", "220,195,255"], strength: 0.4, hearts: 0, twinkles: 0, wings: 0, bow: false, prism: false, thickness: [1.5, 3] },
+  // 1 Kenshi: kabut pink lembut, kilau mulai muncul
+  { colors: ["255,160,200", "255,230,242", "200,220,255"], strength: 0.5, hearts: 0, twinkles: 2, wings: 0, bow: false, prism: false, thickness: RING_THIN },
+  // 2 Bushi: strawberry dan krim, dua hati
+  { colors: ["255,150,190", "255,235,210", "255,200,230"], strength: 0.6, hearts: 2, twinkles: 2, wings: 0, bow: false, prism: false, thickness: RING_THIN },
+  // 3 Samurai: pink tua manis, tiga hati
+  { colors: ["255,130,180", "255,245,220", "255,190,225"], strength: 0.7, hearts: 3, twinkles: 3, wings: 0, bow: false, prism: false, thickness: RING_THIN },
+  // 4 Hatamoto: lavender dan pink, pita muncul
+  { colors: ["250,140,200", "235,215,255", "255,225,240"], strength: 0.8, hearts: 3, twinkles: 3, wings: 0, bow: true, prism: false, thickness: RING_THIN },
+  // 5 Daimyo: pink-mint-lemon, pita, empat hati
+  { colors: ["255,140,190", "190,235,225", "255,235,170"], strength: 0.85, hearts: 4, twinkles: 4, wings: 0, bow: true, prism: false, thickness: RING_THIN },
+  // 6 Shogun: sayap peri kecil, pita, empat hati
+  { colors: ["255,150,200", "255,215,235", "200,225,255"], strength: 0.95, hearts: 4, twinkles: 4, wings: 1, bow: true, prism: false, thickness: RING_THIN },
+  // 7 Tenkaichi: sayap peri kecil, lima hati, kelap-kelip
+  { colors: ["255,140,200", "225,205,255", "195,235,255"], strength: 1.05, hearts: 5, twinkles: 5, wings: 1, bow: true, prism: false, thickness: RING_THIN },
+  // 8 Hao: sayap peri besar, peach-mint
+  { colors: ["255,160,200", "255,225,190", "210,240,225"], strength: 1.1, hearts: 6, twinkles: 5, wings: 2, bow: true, prism: false, thickness: RING_THIN },
+  // 9 Ryujin: sayap besar, mint dan pink
+  { colors: ["255,150,195", "200,240,230", "255,230,180"], strength: 1.15, hearts: 6, twinkles: 6, wings: 2, bow: true, prism: false, thickness: RING_THIN },
+  // 10 Mugen: pastel pelangi berganti pelan, tujuh hati
+  { colors: ["255,150,200", "200,230,255", "255,240,180"], strength: 1.2, hearts: 7, twinkles: 6, wings: 2, bow: true, prism: true, thickness: RING_THIN },
+  // 11 Tenjin: biru langit pastel dan lavender
+  { colors: ["255,160,210", "215,205,255", "190,235,245"], strength: 1.25, hearts: 7, twinkles: 7, wings: 2, bow: true, prism: false, thickness: RING_THIN },
+  // 12 Kensei: sakura dan lavender, delapan hati
+  { colors: ["255,145,190", "235,220,255", "255,220,200"], strength: 1.3, hearts: 8, twinkles: 7, wings: 2, bow: true, prism: false, thickness: RING_THIN },
+  // 13 Nihonjin: putri pastel penuh, pelangi dan sembilan hati
+  { colors: ["255,150,200", "255,235,190", "205,235,255"], strength: 1.4, hearts: 9, twinkles: 8, wings: 2, bow: true, prism: true, thickness: RING_THIN },
+];
+
+// Posisi hati di luar lingkaran foto: [x %, jarak dari bawah %, ukuran px].
+const CUTE_HEART_SPOTS: [number, number, number][] = [
+  [104, 30, 15], [-4, 30, 14], [17, 4, 12], [83, 3, 13],
+  [-4, 70, 13], [104, 70, 12], [17, 96, 11], [83, 96, 12], [40, 100, 10],
+];
+// Posisi kilau di tepi cincin: [x %, y %, ukuran px].
+const CUTE_TWINKLE_SPOTS: [number, number, number][] = [
+  [100, 21, 10], [0, 21, 9], [0, 79, 8], [100, 79, 8],
+  [65, -5, 11], [35, 107, 8], [35, -6, 9], [65, 105, 10],
+];
+// Posisi gelembung di sisi bingkai: [x %, jarak dari bawah %].
+const CUTE_BUBBLE_SPOTS: [number, number][] = [
+  [1, 34], [99, 30], [3, 62], [97, 58],
+];
+
+// Pita pastel di puncak bingkai.
+function CuteBow({ c, a }: { c: string; a: string }) {
+  return (
+    <svg
+      viewBox="0 0 48 30"
+      aria-hidden
+      className="rf-c-bow pointer-events-none absolute left-1/2 z-10"
+      style={{ width: "44%", top: "-17%", filter: `drop-shadow(0 2px 3px rgba(${c},0.4))` }}
+    >
+      <path d="M24 11 C18 1 3 1 3 9 C3 17 18 17 24 11 Z" fill={`rgb(${a})`} stroke={`rgb(${c})`} strokeWidth="1.4" strokeLinejoin="round" />
+      <path d="M24 11 C30 1 45 1 45 9 C45 17 30 17 24 11 Z" fill={`rgb(${a})`} stroke={`rgb(${c})`} strokeWidth="1.4" strokeLinejoin="round" />
+      <path d="M22 14 C18 20 16 25 14 29 L20 27 L22 29 C23 23 24 18 24 14 Z" fill={`rgb(${c})`} opacity="0.9" />
+      <path d="M26 14 C30 20 32 25 34 29 L28 27 L26 29 C25 23 24 18 24 14 Z" fill={`rgb(${c})`} opacity="0.9" />
+      <circle cx="24" cy="11.5" r="4" fill="#ffffff" stroke={`rgb(${c})`} strokeWidth="1.3" />
+    </svg>
+  );
+}
+
+// Sayap peri pastel: level 1 kecil, level 2 besar.
+function CuteWings({ c, a, level }: { c: string; a: string; level: 1 | 2 }) {
+  const width = level === 2 ? 46 : 36;
+  return (
+    <>
+      {[false, true].map((mirror) => (
+        <span
+          key={String(mirror)}
+          className="absolute"
+          style={{
+            ...(mirror ? { right: `${-(width - 12)}%` } : { left: `${-(width - 12)}%` }),
+            top: level === 2 ? "14%" : "22%",
+            width: `${width}%`,
+            height: `${width * 0.9}%`,
+            transform: mirror ? "scaleX(-1)" : undefined,
+          }}
+        >
+          <svg
+            viewBox="0 0 100 90"
+            className="rf-c-wing absolute inset-0 h-full w-full overflow-visible"
+            style={{ transformOrigin: "100% 55%", filter: `drop-shadow(0 0 5px rgba(${c},0.45))` }}
+          >
+            <path d="M100 55 C84 14 42 2 10 12 C28 22 40 32 46 45 C28 40 12 46 5 59 C24 59 39 64 47 70 C33 72 23 80 20 88 C48 85 82 77 100 55 Z" fill={`rgba(${a},0.62)`} stroke={`rgba(${c},0.85)`} strokeWidth="1.3" strokeLinejoin="round" />
+            <path d="M97 54 C77 40 52 26 24 17" fill="none" stroke="#ffffff" strokeOpacity="0.8" strokeWidth="1.1" strokeLinecap="round" />
+          </svg>
+        </span>
+      ))}
+    </>
+  );
+}
+
+function CuteFrame({
+  tierIndex,
+  className,
+  compact,
+  innerBackground,
+  overlay,
+  stars,
+  still,
+  children,
+}: {
+  tierIndex: number;
+  className: string;
+  compact: boolean;
+  innerBackground: string;
+  overlay?: ReactNode;
+  stars: number;
+  still: boolean;
+  children: ReactNode;
+}) {
+  const look = CUTE_LOOKS[tierIndex] ?? CUTE_LOOKS[CUTE_LOOKS.length - 1];
+  const [c1, c2, c3] = look.colors;
+  const thickness = compact ? look.thickness[0] : look.thickness[1];
+  const ring =
+    tierIndex === 0
+      ? "linear-gradient(135deg,#ffd9ea,#ffb0d2)"
+      : `conic-gradient(from 0deg, #fffdfd, rgb(${c1}), rgb(${c2}), rgb(${c3}), #fffdfd)`;
+  const aura: Aura = {
+    colors: look.colors,
+    strength: Math.min(1.2, 0.55 + look.strength * 0.45),
+    wisps: 0,
+    flicker: false,
+    swirl: 10,
+  };
+  const twinkleCount = compact ? Math.min(look.twinkles, 2) : look.twinkles;
+  const heartCount = compact ? 0 : look.hearts;
+  const bubbleCount = compact ? 0 : Math.min(4, Math.floor(look.hearts / 2) + (tierIndex >= 4 ? 1 : 0));
+
+  const rootStyle = {
+    "--rf-c": c1,
+    "--rf-a": c2,
+    "--rf-h": c3,
+    "--rf-c-lift": compact ? "26px" : "64px",
+  } as CSSProperties;
+
+  return (
+    <div
+      className={"relative " + className + (still ? " rf-still" : "")}
+      style={rootStyle}
+      data-rank-tier={tierIndex}
+      data-rank-side="cute"
+    >
+      <style>{RANK_FRAME_CSS}</style>
+
+      <div
+        aria-hidden
+        className={"rf-c-deco pointer-events-none absolute inset-0 " + (look.prism ? "rf-a-hue" : "")}
+      >
+        {look.strength > 0 && (
+          <span
+            className="rf-breathe absolute rounded-full"
+            style={{
+              inset: compact ? "-34%" : "-46%",
+              background: `radial-gradient(circle closest-side, rgba(${c1},${(0.42 * look.strength).toFixed(2)}) 0 42%, rgba(${c2},${(0.22 * look.strength).toFixed(2)}) 68%, transparent 100%)`,
+              filter: `blur(${compact ? 4 : 10}px)`,
+            }}
+          />
+        )}
+
+        {tierIndex > 0 && <AuraLayers aura={aura} compact={compact} />}
+
+        {Array.from({ length: twinkleCount }, (_, i) => {
+          const [x, y, size] = CUTE_TWINKLE_SPOTS[i % CUTE_TWINKLE_SPOTS.length];
+          return (
+            <span
+              key={"tw" + i}
+              className="rf-c-twinkle"
+              style={{
+                left: `${x}%`,
+                top: `${y}%`,
+                width: size,
+                height: size,
+                animationDelay: `${(i * 0.6).toFixed(1)}s`,
+              }}
+            >
+              <svg viewBox="0 0 24 24" className="h-full w-full overflow-visible">
+                <path
+                  d="M12 0 C13.2 8.2 15.8 10.8 24 12 C15.8 13.2 13.2 15.8 12 24 C10.8 15.8 8.2 13.2 0 12 C8.2 10.8 10.8 8.2 12 0 Z"
+                  fill={`rgb(${i % 2 ? c3 : c2})`}
+                  stroke="#ffffff"
+                  strokeWidth="1.4"
+                />
+              </svg>
+            </span>
+          );
+        })}
+
+        {!compact && (look.wings === 1 || look.wings === 2) && <CuteWings c={c1} a={c2} level={look.wings} />}
+
+        {Array.from({ length: heartCount }, (_, i) => {
+          const [x, y, size] = CUTE_HEART_SPOTS[i % CUTE_HEART_SPOTS.length];
+          return (
+            <span
+              key={"h" + i}
+              className="rf-c-heart"
+              style={{
+                left: `${x}%`,
+                bottom: `${y}%`,
+                width: size,
+                height: size,
+                color: `rgb(${i % 2 ? c3 : c1})`,
+                animationDelay: `${(i * 0.62).toFixed(1)}s`,
+                animationDuration: `${(3.6 + (i % 3) * 0.5).toFixed(1)}s`,
+              }}
+            >
+              <svg viewBox="0 0 24 24" className="h-full w-full overflow-visible">
+                <path
+                  d="M12 21.2 C10.8 20 2.5 14.6 2.5 8.6 C2.5 5.5 4.9 3.2 7.8 3.2 C9.6 3.2 11.2 4.2 12 5.6 C12.8 4.2 14.4 3.2 16.2 3.2 C19.1 3.2 21.5 5.5 21.5 8.6 C21.5 14.6 13.2 20 12 21.2 Z"
+                  fill="currentColor"
+                  stroke="#ffffff"
+                  strokeWidth="1.6"
+                  strokeLinejoin="round"
+                />
+                <ellipse cx="8" cy="8" rx="1.7" ry="1.2" fill="#ffffff" opacity="0.75" />
+              </svg>
+            </span>
+          );
+        })}
+
+        {Array.from({ length: bubbleCount }, (_, i) => {
+          const [x, y] = CUTE_BUBBLE_SPOTS[i % CUTE_BUBBLE_SPOTS.length];
+          const size = 7 + (i % 3) * 3;
+          return (
+            <span
+              key={"b" + i}
+              className="rf-c-bubble"
+              style={{
+                left: `${x}%`,
+                bottom: `${y}%`,
+                width: size,
+                height: size,
+                animationDelay: `${(i * 0.9).toFixed(1)}s`,
+                animationDuration: `${(5 + (i % 2) * 1.2).toFixed(1)}s`,
+              }}
+            />
+          );
+        })}
+      </div>
+
+      {look.bow && <CuteBow c={c1} a={c2} />}
+
+      <span
+        aria-hidden
+        className="rf-ring rf-a-spin pointer-events-none absolute inset-0 rounded-full"
+        style={{ background: ring, animationDuration: `${Math.max(4, 9 - tierIndex * 0.35)}s` }}
+      />
+
+      <div className="absolute overflow-hidden rounded-full" style={{ inset: thickness, background: innerBackground }}>
+        {children}
+      </div>
+
+      <BeyondStars count={stars} compact={compact} />
+      {overlay}
+    </div>
+  );
+}
+
 const RISE_POSITIONS = [14, 30, 46, 62, 78, 90, 54];
 
 export default function RankFrame({
@@ -1981,7 +2313,8 @@ export default function RankFrame({
   const activeVariant: RankFrameVariant =
     IS_DEV && styleOverride ? styleOverride : variant ?? storedVariant;
   const storedSide = useRankSide();
-  if ((side ?? storedSide) === "dark") {
+  const activeSide = side ?? storedSide;
+  if (activeSide === "dark") {
     return (
       <DarkFrame
         tierIndex={tierIndex}
@@ -1994,6 +2327,22 @@ export default function RankFrame({
       >
         {children}
       </DarkFrame>
+    );
+  }
+
+  if (activeSide === "cute") {
+    return (
+      <CuteFrame
+        tierIndex={tierIndex}
+        className={className}
+        compact={compact}
+        innerBackground={innerBackground}
+        overlay={overlay}
+        stars={stars}
+        still={still}
+      >
+        {children}
+      </CuteFrame>
     );
   }
 
@@ -2230,7 +2579,8 @@ export function useRankStyle(level: number) {
   const side = useRankSide();
   const tierChoice = useRankTierChoice();
   const tierIndex = resolveTier(IS_DEV && preview !== null ? preview : level, tierChoice);
-  const color = side === "dark" ? DARK_LOOKS[tierIndex].color : TIERS[tierIndex].color;
+  const color =
+    side === "dark" ? DARK_LOOKS[tierIndex].color : side === "cute" ? CUTE_LOOKS[tierIndex].colors[0] : TIERS[tierIndex].color;
   return {
     tierIndex,
     side,

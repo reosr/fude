@@ -14,6 +14,7 @@ import {
   BookOpen,
   BookText,
   Check,
+  Heart,
   Home,
   Languages,
   Layers,
@@ -207,6 +208,7 @@ type Panel = "menu" | "translate" | "theme" | "side" | null;
 const SIDE_OPTIONS: { id: RankSide; label: string; kanji: string; icon: LucideIcon }[] = [
   { id: "light", label: "Cahaya", kanji: "光", icon: Sun },
   { id: "dark", label: "Gelap", kanji: "闇", icon: Moon },
+  { id: "cute", label: "Cute", kanji: "萌", icon: Heart },
 ];
 
 // Gaya hanya berlaku di sisi cahaya (sisi gelap hanya punya satu gaya).
@@ -248,7 +250,7 @@ function ChoiceButton({
 
 const CHOICE_LABEL = "mb-1.5 px-1 text-[10px] font-bold uppercase tracking-wider text-[var(--fude-text-muted)]";
 
-// Pilihan bingkai: sisi (cahaya / gelap), khusus sisi cahaya gaya (cincin / aura),
+// Pilihan bingkai: sisi (cahaya / gelap / cute), khusus sisi cahaya gaya (cincin / aura),
 // dan detail efek di dock (simpel / penuh). Dipakai di menu HP dan panel desktop.
 function FrameChoice({
   side,
@@ -269,7 +271,7 @@ function FrameChoice({
     <div className="space-y-2.5">
       <div>
         <p className={CHOICE_LABEL}>Sisi</p>
-        <div role="group" aria-label="Pilih sisi bingkai" className="grid grid-cols-2 gap-1.5">
+        <div role="group" aria-label="Pilih sisi bingkai" className="grid grid-cols-3 gap-1.5">
           {SIDE_OPTIONS.map((option) => {
             const Icon = option.icon;
             return (
@@ -511,8 +513,9 @@ export default function BottomNav() {
   const hideTip = () => setTip(null);
 
   const profileLabel = `${profile.name} · LV. ${levelInfo.level}`;
-  const SideIcon = side === "dark" ? Moon : Sun;
-  const sideLabel = `Bingkai: ${side === "dark" ? "Gelap" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin"}`;
+  const SideIcon = side === "dark" ? Moon : side === "cute" ? Heart : Sun;
+  const sideName = side === "dark" ? "Gelap" : side === "cute" ? "Cute" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin";
+  const sideLabel = `Bingkai: ${sideName}`;
   const rankTier = getRankTier(levelInfo.level);
 
   const toolClass = (isOpen: boolean) =>
@@ -664,7 +667,7 @@ export default function BottomNav() {
                 <div className="mb-2 flex items-center justify-between px-1">
                   <p className="text-xs font-bold text-[var(--fude-text)]">Bingkai</p>
                   <span className="text-[10px] text-[var(--fude-text-muted)]">
-                    {side === "dark" ? "Gelap" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin"}
+                    {sideName}
                   </span>
                 </div>
                 <FrameChoice side={side} variant={variant} detail={dockDetail} onSide={selectSide} onVariant={selectVariant} onDetail={selectDockDetail} />
@@ -835,7 +838,7 @@ export default function BottomNav() {
           </button>
           <button
             type="button"
-            aria-label={`Bingkai (${side === "dark" ? "gelap" : "cahaya"})`}
+            aria-label={`Bingkai (${side === "dark" ? "gelap" : side === "cute" ? "cute" : "cahaya"})`}
             onPointerEnter={showTip(sideLabel)}
             onPointerLeave={hideTip}
             aria-expanded={panel === "side"}
