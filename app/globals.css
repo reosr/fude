@@ -947,12 +947,12 @@ html[data-theme-switching] *::after {
 html[data-fude-theme="akari"] {
   color-scheme: light;
   --fude-page-bg: #F6EDE4;
-  --fude-surface: #FFF9F3;
+  --fude-surface: #FCF3EA;
   --fude-surface-deep: #F0E4D9;
-  --fude-surface-alt: #F7EEE7;
-  --fude-surface-card: rgba(255,250,245,.97);
-  --fude-surface-nav: rgba(250,242,235,.98);
-  --fude-surface-raised: #EFE2D7;
+  --fude-surface-alt: #F8EFE7;
+  --fude-surface-card: rgba(255,246,236,.9);
+  --fude-surface-nav: rgba(250,240,230,.94);
+  --fude-surface-raised: #F3E5D7;
   --fude-border: rgba(102,76,65,.27);
 
   --fude-text: #342C2B;
