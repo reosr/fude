@@ -9,6 +9,10 @@ import { createClient as createUserClient } from "@/lib/supabase/server";
 const UUID_PATTERN =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
+const BOT_PATTERN =
+  /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|monitor|uptime|preview|facebookexternalhit|curl|wget|python-requests|node-fetch/i;
+
+  
 type TrackerEvent = "pageview" | "heartbeat" | "pause";
 type FunnelEvent =
   | "account_session"
@@ -245,6 +249,13 @@ export async function POST(request: Request) {
 
   if (!isSameOriginRequest(request)) {
     return jsonError(403, "ORIGIN_NOT_ALLOWED");
+  }
+
+  
+  const userAgent = request.headers.get("user-agent") ?? "";
+  console.log("UA:", userAgent);
+  if (!userAgent || BOT_PATTERN.test(userAgent)) {
+    return new Response(null, { status: 204 });
   }
 
   const contentType = request.headers.get("content-type") ?? "";
