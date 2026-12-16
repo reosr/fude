@@ -1624,16 +1624,16 @@
     "id": "reason:Kalau tidak ada|subject:waktu,|complement:saya|predicate:akan melanjutkannya|time:besok."
   },
   "35:2:0": {
-    "jp": "subject:天気が|reason:よければ、|-:散歩に|predicate:行きます。",
-    "id": "reason:Jika|subject: cuacanya|modifier: bagus,|complement: saya|predicate: akan berjalan-jalan."
+    "jp": "reason:天気がよければ、|destination:散歩に|predicate:行きます。",
+    "id": "reason:Jika cuacanya bagus,|-: saya|predicate: akan|destination: berjalan-jalan."
   },
   "35:2:1": {
-    "jp": "modifier:安ければ、|modifier:この|object:靴を|predicate:買います。",
-    "id": "reason:Jika|modifier:murah,|complement:saya|predicate:akan membeli|object:sepatu|modifier:ini."
+    "jp": "modifier:安ければ、|modifier:この|object:靴を|action:買います。",
+    "id": "modifier:Kalau murah,|-: saya|action: akan membeli|object: sepatu|modifier: ini."
   },
   "35:2:2": {
-    "jp": "subject:都合が|reason:よければ、|time:明日|predicate:会いましょう。",
-    "id": "reason:Jika|subject: waktunya|modifier: cocok,|predicate: mari bertemu|time: besok."
+    "jp": "reason:都合がよければ、|time:明日|action:会いましょう。",
+    "id": "reason:Kalau waktunya cocok,|action: mari bertemu|time: besok."
   },
   "35:2:3": {
     "jp": "modifier:静か|reason:なら、|modifier:この|object:部屋を|predicate:借りたいです。",
@@ -1976,8 +1976,8 @@
     "id": "action:Pergi|destination:ke sekolah|method:dengan sepedaitu|predicate:mudah."
   },
   "38:0:4": {
-    "jp": "time:夜一人で|action:歩くのは|predicate:危険です。",
-    "id": "action:Berjalan|quantity:sendirian|modifier:pada malam hari itu|predicate:berbahaya."
+    "jp": "time:夜|quantity:一人で|action:歩くのは|predicate:危険です。",
+    "id": "action:Berjalan|quantity: sendirian|time: pada malam hari|predicate: itu berbahaya."
   },
   "38:0:5": {
     "jp": "object:外国語を|action:勉強するのは|predicate:面白いです。",
@@ -2488,24 +2488,24 @@
     "id": "-:Saya|action: berjalan kaki|time: setiap pagi|reason: demi kesehatan."
   },
   "42:0:1": {
-    "jp": "location:日本の大学に|reason:入るために、|action:勉強しています。",
-    "id": "-:Saya|action: belajar|destination: untuk masuk|location: universitas di Jepang."
+    "jp": "destination:日本の大学に|reason:入るために、|action:勉強しています。",
+    "id": "-:Saya|action: belajar|reason: untuk masuk|destination: universitas di Jepang."
   },
   "42:0:2": {
     "jp": "reason:家族のために、|modifier:もっと|action:働きたいです。",
     "id": "-:Saya|action: ingin bekerja|modifier: lebih keras|reason: demi keluarga."
   },
   "42:0:3": {
-    "jp": "object:新しい車を|reason:買うために、|action:お金を貯めています。",
-    "id": "-:Saya|action: sedang menabung|destination: untuk membeli|object: mobil baru."
+    "jp": "object:新しい車を|reason:買うために、|-:お金を|action:貯めています。",
+    "id": "-:Saya|action: sedang menabung uang|reason: untuk membeli|object: mobil baru."
   },
   "42:0:4": {
     "jp": "location:日本で|reason:働くために、|object:日本語を|action:勉強しています。",
-    "id": "-:Saya|action: belajar|object: bahasa Jepang|destination: untuk bekerja|location: di Jepang."
+    "id": "-:Saya|action: belajar|object: bahasa Jepang|reason: untuk bekerja|location: di Jepang."
   },
   "42:0:5": {
-    "jp": "object:家を|reason:買うために、|action:お金を貯めています。",
-    "id": "-:Saya|action: menabung|destination: untuk membeli|object: rumah."
+    "jp": "object:家を|reason:買うために、|-:お金を|action:貯めています。",
+    "id": "-:Saya|action: menabung uang|reason: untuk membeli|object: rumah."
   },
   "42:0:6": {
     "jp": "reason:子供のために、|time:毎朝|object:お弁当を|action:作ります。",
@@ -2665,7 +2665,7 @@
   },
   "43:0:3": {
     "jp": "subject:バスが|action:出そうですから、|action:急ぎましょう。",
-    "id": "subject:Bus|complement: sepertinya |predicate: akan segera|action: berangkat, jadi|action: mari cepat."
+    "id": "subject:Bus|-: sepertinya akan segera|action: berangkat, jadi|action: mari cepat."
   },
   "43:0:4": {
     "jp": "subject:木が|action:倒れ|predicate:そうでした。",
@@ -2953,7 +2953,7 @@
   },
   "45:2:2": {
     "jp": "subject:道が|action:分からないんですが、|question:だれに聞いたらいいですか。",
-    "id": "topic:Saya|action: tidak tahu jalan.|question: Kepada siapa sebaiknya saya bertanya?"
+    "id": "-:Saya|action: tidak tahu jalan.|question: Kepada siapa sebaiknya saya bertanya?"
   },
   "45:2:3": {
     "jp": "topic:パソコンが|action:動かないんですが、|question:どうしたらいいですか。",
@@ -3117,11 +3117,11 @@
   },
   "46:4:0": {
     "jp": "time:毎日|action:練習しているんですね。|predicate:上手なわけです。",
-    "id": "action:Kamu berlatih|time: setiap hari,|complement: ya.|predicate: Pantas saja|complement: kamu|predicate: mahir."
+    "id": "-:Kamu|action: berlatih|time: setiap hari, ya.|predicate: Pantas saja kamu mahir."
   },
   "46:4:1": {
     "jp": "subject:電車が|action:止まっていたんですね。|predicate:遅れたわけですね。",
-    "id": "complement:Oh,|predicate: ternyata|subject: keretanya|action: berhenti.|predicate: Pantas|complement: kamu|predicate: terlambat."
+    "id": "-:Oh, ternyata|subject: keretanya|action: berhenti.|predicate: Pantas kamu terlambat."
   },
   "46:4:2": {
     "jp": "predicate:高ければ|predicate:いい|-:わけではありません。",
@@ -3133,7 +3133,7 @@
   },
   "46:4:4": {
     "jp": "time:毎朝|action:走っているんですね。|predicate:元気なわけです。",
-    "id": "complement:Oh,|subject: kamu|action: berlari|time: setiap pagi.|predicate: Pantas saja|predicate: bugar."
+    "id": "-:Oh, kamu|action: berlari|time: setiap pagi.|predicate: Pantas saja bugar."
   },
   "46:4:5": {
     "jp": "reason:日本に十年も住んでいるから、|subject:日本語が|predicate:上手なわけです。",
