@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap');
 
-.lv2{--ink:#EAE6DD;--mut:#A3A099;--line:#33312E;--gold:#D6AD4F;--red:#E0605F;--t:#A58BD6;--g:#6FB3A8;--o:#7FA8D6;--v:#D6AD4F;
+.lv2{--ink:var(--fude-text,#EAE6DD);--mut:var(--fude-text-muted,#A3A099);--line:var(--fude-border,#33312E);--gold:var(--fude-secondary,#D6AD4F);--red:var(--fude-primary,#E0605F);--t:var(--fude-sakura-text,#A58BD6);--g:var(--fude-pine-text,#6FB3A8);--o:var(--fude-fuji-text,#7FA8D6);--v:var(--fude-secondary,#D6AD4F);
   max-width:52rem;margin:0 auto;color:var(--ink);font:400 1.02rem/1.85 'Literata',Georgia,serif}
 .lv2 *{box-sizing:border-box}
 .lv2 button{font-family:inherit;color:inherit}
@@ -17,9 +17,9 @@
   box-shadow:0 10px 24px -14px rgba(0,0,0,.8);
   display:flex;gap:1.3rem;overflow-x:auto;scrollbar-width:none}
 .lv2-nav::-webkit-scrollbar{display:none}
-.lv2-nav a{flex:none;color:#C9C5BC;text-decoration:none;font-size:.88rem;line-height:1;padding:1rem 0;transition:color .25s}
+.lv2-nav a{flex:none;color:var(--mut);text-decoration:none;font-size:.88rem;line-height:1;padding:1rem 0;transition:color .25s}
 .lv2-nav a:hover{color:var(--ink)}
-.lv2-nav a[aria-current=true]{color:#fff}
+.lv2-nav a[aria-current=true]{color:var(--ink)}
 .lv2-ind{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);transition:transform .45s cubic-bezier(.3,.9,.3,1),width .45s cubic-bezier(.3,.9,.3,1)}
 .lv2-prog{display:block;position:absolute;left:0;right:0;top:0;height:2px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
 
