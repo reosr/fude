@@ -222,6 +222,15 @@ export default function Flashcard() {
   const [swipeDir, setSwipeDir] = useState<"left" | "right">("left"); 
   
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
+
+  // Muat semua gambar latar lebih awal supaya pergantian kartu/filter tidak
+  // menampilkan kotak kosong sebentar ("kedip").
+  useEffect(() => {
+    bgImages.forEach((src) => {
+      const img = new window.Image();
+      img.src = src;
+    });
+  }, []);
   const [undoKey, setUndoKey] = useState<string | null>(null);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const speakTokenRef = useRef(0);
@@ -276,7 +285,7 @@ useEffect(() => {
 
       const shuffled = [...result.items]
         .sort(() => Math.random() - 0.5)
-        .map((v, i) => ({ ...v, uid: `vocab-${i}` }));
+        .map((v) => ({ ...v, uid: `${v.kanji}-${v.kana}` }));
       setDeck(shuffled);
     } catch (error) {
       console.error("Gagal memuat Flashcard:", error);
