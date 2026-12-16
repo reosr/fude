@@ -114,17 +114,35 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 .lv2-lb{animation-delay:4s}
 @keyframes lv2-lab{0%,6%{opacity:0}14%,44%{opacity:1}52%,100%{opacity:0}}
 .lv2-cap{color:var(--mut);font-size:.9rem;margin:0}
-.lv2-cj{width:100%;display:block;text-align:left;background:none;border:1px solid var(--line);border-radius:3px;padding:1.1rem 1rem;margin:1rem 0;cursor:pointer}
-.lv2-cj-g{font-size:.85rem;color:var(--gold);min-height:1.4rem}
-.lv2-cj-w{display:grid;font:700 2.4rem/1.5 'Shippori Mincho',serif;margin:.2rem 0}
-.lv2-cj-w>span{grid-area:1/1;transition:opacity .5s,transform .5s}
-.lv2-cj-w .st{color:var(--mut)}
-.lv2-cj-w .a{opacity:1}.lv2-cj-w .b{opacity:0;transform:translateY(.5em)}
-.lv2-cj-w .b .en{color:var(--red)}
-.lv2-cj.sw .a{opacity:0;transform:translateY(-.5em)}.lv2-cj.sw .b{opacity:1;transform:none}
-.lv2-cj-r{color:var(--mut);font-size:.92rem;min-height:3.2rem;margin:0}
-.lv2-cj-r b{color:var(--red);font-weight:600}
-.lv2-cj small{display:block;margin-top:.4rem;color:var(--mut);font-size:.8rem}
+.lv2-lab{margin:1rem 0 .4rem;border:1px solid var(--line);border-radius:4px;background:color-mix(in srgb,var(--ink) 2%,transparent);overflow:hidden}
+.lv2-lab-top{padding:.95rem 1rem 0}
+.lv2-lab-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .7rem;margin-bottom:.65rem}
+.lv2-lab-form{font:700 1rem/1.5 'Shippori Mincho',serif;color:var(--gold);white-space:nowrap}
+.lv2-lab-hint{font-size:.82rem;line-height:1.55;color:var(--mut)}
+.lv2-lab-groups{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.65rem}
+.lv2-lab-groups button{background:none;border:1px solid var(--line);border-radius:3px;color:var(--mut);font-size:.84rem;line-height:1.3;padding:.38rem .75rem;min-height:36px;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.lv2-lab-groups button:hover{border-color:var(--gold);color:var(--ink)}
+.lv2-lab-groups button[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.lv2-lab-words{display:flex;flex-wrap:wrap;gap:.4rem}
+.lv2-lab-words button{display:inline-flex;align-items:baseline;gap:.3rem;background:none;border:1px solid var(--line);border-radius:3px;padding:.35rem .6rem;min-height:40px;cursor:pointer;font:600 1rem/1.4 'Shippori Mincho',serif;color:var(--ink);transition:border-color .2s,background .2s}
+.lv2-lab-words button:hover{border-color:var(--gold)}
+.lv2-lab-words button[aria-pressed=true]{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.lv2-lab-words button small{font:400 .7rem/1.2 'Literata',serif;color:var(--mut)}
+.lv2-lab-ghint{margin:.55rem 0 0;font-size:.78rem;line-height:1.5;color:var(--mut)}
+.lv2-lab-stage{border-top:1px solid var(--line);margin-top:.85rem;padding:.9rem 1rem 1.05rem;min-height:11.6rem;text-align:center}
+.lv2-lab-cap{margin:0 0 .25rem;font-size:.76rem;line-height:1.5;letter-spacing:.03em;text-transform:uppercase;color:var(--gold)}
+.lv2-lab-view{position:relative;height:4.2rem;display:grid;place-items:center;overflow:hidden}
+.lv2-lab-word{grid-area:1/1;font:700 clamp(1.7rem,6vw,2.3rem)/1.5 'Shippori Mincho',serif;white-space:nowrap;color:var(--ink)}
+.lv2-lab-word.in{animation:lv2-stage-in .5s cubic-bezier(.2,.8,.2,1) both}
+.lv2-lab-word.ghost{position:absolute;left:0;right:0;top:50%;translate:0 -50%;pointer-events:none;animation:lv2-stage-out .42s cubic-bezier(.4,0,.7,1) both}
+@keyframes lv2-stage-in{from{opacity:0;transform:translateY(62%)}to{opacity:1;transform:none}}
+@keyframes lv2-stage-out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(-72%)}}
+.lv2-lab-rule{margin:.45rem auto 0;max-width:30rem;min-height:2.7rem;font-size:.9rem;line-height:1.65;color:var(--mut)}
+.lv2-lab-steps{display:flex;justify-content:center;gap:.35rem;margin:.65rem 0 .75rem}
+.lv2-lab-steps span{width:1.5rem;height:3px;border-radius:2px;background:var(--line);transition:background .3s}
+.lv2-lab-steps span.on{background:var(--gold)}
+.lv2-lab-replay{background:none;border:1px solid var(--line);border-radius:3px;color:var(--mut);font-size:.82rem;line-height:1.3;padding:.4rem .85rem;min-height:38px;cursor:pointer;transition:border-color .2s,color .2s}
+.lv2-lab-replay:hover{border-color:var(--gold);color:var(--ink)}
 
 /* hanko */
 .lv2-hk{display:flex;align-items:center;gap:1rem;margin:2rem 0 0;color:var(--mut);font-size:.9rem}
