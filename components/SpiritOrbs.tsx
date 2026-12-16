@@ -486,8 +486,8 @@ export function renderSpiritOrbsFrame(back: Ctx, front: Ctx, p: OrbFrameParams, 
   const N = compact ? 14 : 26;
   // Semua ukuran mengikuti lebar bingkai, jadi dock dan profil terlihat sama (hanya beda skala).
   const scale = Math.max(0.3, Math.min(1.3, w / 164));
-  const headSize = 15 * scale;
-  const sparkScale = scale;
+  const headSize = (kind === "cute" ? 20 : 15) * scale;
+  const sparkScale = scale * (kind === "cute" ? 1.25 : 1);
 
   for (let i = 0; i < orbs.length; i++) {
     const o = orbs[i];
@@ -531,16 +531,31 @@ export function renderSpiritOrbsFrame(back: Ctx, front: Ctx, p: OrbFrameParams, 
       const sway = Math.sin(t * 1.6 + o.phase) * 0.35;
       if (o.accent) {
         drawTrail(layerOf, pts, r * 0.7, hot, col, 0.35, 0.9);
-        if (!compact) drawSparks(layerOf, o, t, w, h, 3, col, hot, -4, sparkScale);
-        drawCuteBubble(hc, head.x, head.y, r * 0.62, hot, col);
+        if (!compact) drawSparks(layerOf, o, t, w, h, 6, col, hot, -4, sparkScale);
+        drawCuteBubble(hc, head.x, head.y, r * 0.66, hot, col);
       } else if (o.flame) {
         drawTrail(layerOf, pts, r * 0.9, col, col, 0.3, 1.0);
-        if (!compact) drawSparks(layerOf, o, t, w, h, 4, col, hot, -5, sparkScale);
-        drawCuteHeart(hc, head.x, head.y, r * 0.85, hot, col, sway);
+        if (!compact) drawSparks(layerOf, o, t, w, h, 8, col, hot, -5, sparkScale);
+        drawCuteHeart(hc, head.x, head.y, r * 0.95, hot, col, sway);
       } else {
         drawTrail(layerOf, pts, r * 0.8, hot, col, 0.32, 0.95);
-        if (!compact) drawSparks(layerOf, o, t, w, h, 3, col, hot, -4, sparkScale);
-        drawCuteStar(hc, head.x, head.y, r * 0.8 * flick, hot, col, t, o.phase);
+        if (!compact) drawSparks(layerOf, o, t, w, h, 7, col, hot, -4, sparkScale);
+        drawCuteStar(hc, head.x, head.y, r * 0.9 * flick, hot, col, t, o.phase);
+      }
+      // Debu kilau kecil yang berkelip di sepanjang lintasan.
+      if (!compact) {
+        for (let k = 2; k < pts.length; k += 4) {
+          const p = pts[k];
+          const tw = 0.5 + 0.5 * Math.sin(t * 7 + o.phase * 2 + k * 1.4);
+          if (tw < 0.22) continue;
+          const dc = layerOf(p.d);
+          const ox = Math.sin(k * 2.1 + o.phase) * 7 * scale;
+          const oy = Math.cos(k * 1.7 + o.phase) * 7 * scale;
+          const ds = (1.5 + (k % 3) * 0.75) * sparkScale * (0.7 + 0.45 * p.d) * tw;
+          dc.globalCompositeOperation = "lighter";
+          disc(dc, p.x + ox, p.y + oy, ds * 2.6, rgba(col, 0.26 * tw));
+          disc(dc, p.x + ox, p.y + oy, ds, rgba(mixRgb(hot, col, 0.3), 0.95 * tw));
+        }
       }
     } else if (o.flame) {
       drawTrail(layerOf, pts, r, hot, col, 0.6, 1.3, hot);
