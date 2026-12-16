@@ -16,6 +16,7 @@ import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
 import GrammarPatternDisplay, { GrammarInlineText, type GrammarColorSegment } from "@/components/GrammarPatternDisplay";
 import { getMinnaGrammarVisual } from "@/lib/grammar-visuals";
+import { getPetaSrc } from "@/components/PetaKalimat";
 import AudioButton from "@/components/AudioButton";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import SentencePractice from "@/components/SentencePractice";
@@ -1159,7 +1160,7 @@ const playAudio = () => {
                     glossary={(babData.vocab ?? []).map((v) => ({ word: v.kanji, reading: v.kana, meaning: v.meaning }))}
                     dialogue={g.dialogue}
                   />
-                  {(g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
+                  {!getPetaSrc(g.examples?.[0]?.kanji) && (g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
                     <div className="furigana-inline my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
                       {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span><GrammarInlineText value={g.nuance} /></p>}
                       {g.memo && <p><span className="font-bold text-[#D6AD4F]">Catatan: </span><GrammarInlineText value={g.memo} /></p>}
