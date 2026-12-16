@@ -2953,7 +2953,7 @@ export const MINNA_EXAMPLE_SEGMENTS: Record<string, { jp: string; id: string }> 
     "id": "subject:Demam saya|action: tidak turun.|question: Apa yang sebaiknya saya lakukan?"
   },
   "45:2:2": {
-    "jp": "subject:道が|action:分からないんですが、|question:だれに聞いたらいいですか。",
+    "jp": "subject:道が|action:分からないんですが、|question:だれに|question:聞いたら|question:いいですか。",
     "id": "-:Saya|action: tidak tahu|subject: jalan.|question: Kepada siapa sebaiknya saya bertanya?"
   },
   "45:2:3": {
