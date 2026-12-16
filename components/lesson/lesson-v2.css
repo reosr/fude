@@ -207,6 +207,13 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
   .lv2-nav a{flex:none;text-align:center;font-size:.82rem;padding:1rem .35rem}
   .lv2-nav.lv2-dense a{font-size:.76rem;padding:1rem .25rem}
 
+  /* rumus di HP: label di atas, chip dalam satu baris (tidak turun ke bawah) */
+  .lv2-frow{grid-template-columns:1fr;gap:.25rem;align-items:start;padding:.3rem 0}
+  .lv2-flabel{font-size:.76rem;line-height:1.35}
+  .lv2-frow > span:last-child{display:flex;flex-wrap:nowrap;align-items:center;gap:.22rem;min-width:0;overflow-x:auto;scrollbar-width:none;padding:.05rem 0}
+  .lv2-frow > span:last-child::-webkit-scrollbar{display:none}
+  .lv2-chip{flex:none;white-space:nowrap;font-size:.9rem;line-height:1.4;padding:.18rem .4rem;margin:0}
+
   .lv2-tabs{flex-direction:column;gap:0;overflow:visible;border-bottom:0;border-left:1px solid var(--line)}
   .lv2-tabs button{max-width:none;width:100%;white-space:normal;overflow:visible;text-overflow:clip;text-align:left;
     line-height:1.45;padding:.6rem .9rem;border-bottom:0;border-left:2px solid transparent;margin-left:-1px}
