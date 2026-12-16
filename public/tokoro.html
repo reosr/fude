@@ -1,0 +1,1025 @@
+<!doctype html><html lang="id" data-theme="dark"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Peta terjemahan ところです</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Kartu belajar tata bahasa Jepang interaktif untuk pola ところです. Blok kalimat Jepang dan kata terjemahan Indonesia dihubungkan benang berwarna menurut peran kata (waktu, objek, tindakan, pola). Bisa dianimasikan langkah demi langkah, dibaca dengan furigana dan romaji, atau dipakai sebagai latihan menghubungkan blok. Mirip diagram penyelarasan kalimat atau interlinear gloss.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<style>
+/* Layout: kartu papan tunggal. Baris Jepang di atas, benang di tengah, baris Indonesia di bawah (kolom kiri-kanan di layar sempit). Satu warna kalem per peran kata, pola ところ paling menonjol. */
+:root{
+--bg:#F3F4FA;--surface:#FFFFFF;--surface2:#EBEDF7;--ink:#171A30;--ink2:#555B7A;--line:#D8DBEB;
+--accent:#5B3FD9;--neutral:#7A809C;--pola-fill:#6137DD;
+--c-subjek:#1F6FBF;--c-waktu:#9A5B00;--c-objek:#BF3565;--c-sarana:#0A7E71;--c-lokasi:#0A7E71;--c-tindakan:#2F7A1A;--c-pola:#6137DD;--c-seru:#646A86;--c-sopan:#646A86;
+--shadow:0 1px 2px rgba(23,26,48,.06),0 10px 28px rgba(23,26,48,.08);
+--ja:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;
+--sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#0E1022;--surface:#171A33;--surface2:#20244A;--ink:#ECEEFA;--ink2:#A3A9C8;--line:#2D3260;
+--accent:#9C86FF;--neutral:#8A90B0;--pola-fill:#7C5CF0;
+--c-subjek:#6DB3F5;--c-waktu:#E8B64C;--c-objek:#F28BAB;--c-sarana:#4CCDBB;--c-lokasi:#4CCDBB;--c-tindakan:#8DD36E;--c-pola:#A58CFF;--c-seru:#9AA0BD;--c-sopan:#9AA0BD;
+--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{
+--bg:#0E1022;--surface:#171A33;--surface2:#20244A;--ink:#ECEEFA;--ink2:#A3A9C8;--line:#2D3260;
+--accent:#9C86FF;--neutral:#8A90B0;--pola-fill:#7C5CF0;
+--c-subjek:#6DB3F5;--c-waktu:#E8B64C;--c-objek:#F28BAB;--c-sarana:#4CCDBB;--c-lokasi:#4CCDBB;--c-tindakan:#8DD36E;--c-pola:#A58CFF;--c-seru:#9AA0BD;--c-sopan:#9AA0BD;
+--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.35);color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--sans);padding-block:22px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1160px;margin:0 auto;display:grid;gap:18px}
+.ja{font-family:var(--ja)}
+.eyebrow{margin:0;font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+h1{margin:2px 0 6px;font:800 clamp(26px,5vw,36px)/1.15 var(--sans);letter-spacing:-.02em;text-wrap:balance}
+.lead{margin:0;color:var(--ink2);max-width:62ch}
+.pick{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:thin}
+.sc{flex:0 0 auto;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:7px 12px;transition:border-color .15s,background .15s}
+.sc .f{font:700 11px var(--ja);color:var(--c-pola);background:color-mix(in srgb,var(--c-pola) 12%,transparent);border-radius:6px;padding:1px 6px}
+.sc .ja{font-size:14px;font-weight:500;white-space:nowrap}
+.sc:hover{border-color:var(--ink2)}
+.sc[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--surface))}
+.sc:focus-visible,.seg button:focus-visible,.tg button:focus-visible,.act button:focus-visible,.qs button:focus-visible,.lg:focus-visible,.fc:focus-visible,.ch:focus-visible,.sp:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.board{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:16px;display:grid;gap:14px;box-shadow:var(--shadow);min-width:0}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.grp{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--surface2)}
+.seg button{border:0;background:transparent;padding:5px 14px;border-radius:999px;font:700 13px var(--sans);color:var(--ink2)}
+.seg button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.tg button,.act button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;font:600 13px var(--sans);display:inline-flex;gap:6px;align-items:center}
+.tg button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,var(--surface))}
+.act button.pri{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:700}
+.act button:disabled{opacity:.4;cursor:not-allowed}
+.legend{display:flex;flex-wrap:wrap;gap:6px}
+.lg{border:1px solid color-mix(in srgb,var(--rc) 45%,var(--line));background:color-mix(in srgb,var(--rc) 8%,var(--surface));border-radius:999px;padding:2px 10px 2px 8px;font:700 12px var(--sans);color:var(--rc);display:inline-flex;gap:6px;align-items:center}
+.lg i{width:8px;height:8px;border-radius:50%;background:var(--rc)}
+.lg[aria-pressed=true]{background:var(--rc);color:var(--surface)}
+.lg[aria-pressed=true] i{background:var(--surface)}
+.cap{font:700 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);text-align:center;margin-bottom:8px}
+</style>
+<style>
+.stage{position:relative;padding:4px 0}
+.side{min-width:0}
+.jp,.idr{position:relative;z-index:1}
+.stage.h{display:flex;flex-direction:column}
+.stage.h .jp,.stage.h .idr{display:flex;justify-content:center;gap:10px}
+.stage.h .blk{flex:0 0 auto}
+.stage.h .mid{height:128px}
+.stage.v{display:grid;grid-template-columns:minmax(0,1fr) clamp(44px,12vw,110px) minmax(0,1fr)}
+.stage.v .cap{text-align:left}
+.stage.v .jp,.stage.v .idr{display:flex;flex-direction:column;gap:8px}
+.stage.v .idr{justify-content:center}
+.stage.v .side:last-child{align-self:center}
+#svg{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:0}
+.th{fill:none;stroke-width:2.6;stroke-linecap:round;pointer-events:stroke;cursor:default;transition:opacity .2s,stroke-width .15s}
+.th:hover{stroke-width:4.5}
+.dt{transition:opacity .25s}
+.th.dim,.dt.dim{opacity:.12}
+.blk{--rc:var(--neutral);position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;min-width:0;
+background:color-mix(in srgb,var(--rc) 9%,var(--surface));border:1.5px solid color-mix(in srgb,var(--rc) 40%,var(--line));border-radius:12px;padding:8px 12px 9px;transition:opacity .2s,transform .2s,box-shadow .2s,background .2s,border-color .2s}
+.blk:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.blk:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.blk.dim{opacity:.26}
+.blk.on{border-color:var(--rc);box-shadow:0 0 0 3px color-mix(in srgb,var(--rc) 28%,transparent)}
+.blk.sel{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 32%,transparent)}
+.blk .tag{font:700 10px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--rc)}
+.blk .ja{font-size:24px;line-height:1.7;font-weight:500}
+.blk ruby{ruby-position:over}
+rt{font-size:10px;color:var(--ink2);font-weight:500}
+.blk .ro{font:italic 500 11.5px var(--sans);color:var(--ink2)}
+.blk .gl{font:700 13px var(--sans)}
+.blk .tx{font:700 17px/1.4 var(--sans)}
+.blk .x{margin-top:3px;font:600 10.5px var(--sans);color:var(--ink2);border:1px dashed var(--ink2);border-radius:999px;padding:0 8px}
+.blk .q{position:absolute;top:-7px;right:-7px;width:18px;height:18px;border-radius:50%;background:var(--accent);color:var(--surface);font:800 11px/18px var(--sans)}
+.blk.add{background:transparent;border-style:dashed;border-color:var(--ink2)}
+.blk.pola{background:var(--pola-fill);border-color:var(--pola-fill);color:#fff}
+.blk.pola .tag,.blk.pola .ro,.blk.pola .gl,.blk.pola rt{color:#fff}
+.blk.pola .tag,.blk.pola .ro{opacity:.85}
+.nofuri rt{display:none}.noro .ro{display:none}.noarti .gl{display:none}
+.stage.v .blk .ja{font-size:19px}
+.stage.v .blk .tx{font-size:15px}
+.prac .blk:not(.solved){--rc:var(--neutral)!important}
+.prac .blk:not(.solved) .tag,.prac .blk:not(.solved) .gl,.prac .blk:not(.solved) .x{visibility:hidden}
+.prac .blk .q{display:none}
+@keyframes thr{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{0%{transform:scale(.92)}60%{transform:scale(1.07)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes hintp{0%,100%{box-shadow:0 0 0 0 transparent}50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 40%,transparent)}}
+.fresh .th,.th.new{stroke-dasharray:var(--len);animation:thr .8s cubic-bezier(.3,.7,.2,1) both;animation-delay:calc(var(--i,0)*.1s)}
+.fresh .dt{animation:fade .4s both;animation-delay:calc(var(--i,0)*.1s)}
+.blk.pop{animation:pop .45s ease-out}
+.blk.shake{animation:shake .4s}
+.blk.hintp{animation:hintp 1s ease-in-out 2}
+.blk.ghost{background:transparent;border-style:dashed;border-color:var(--line)}
+.blk.ghost>*{visibility:hidden}
+.blk.later{opacity:.35}
+.pr{display:grid;gap:10px;border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--surface2)}
+.pg{display:flex;gap:10px;align-items:center;font:600 13px var(--sans)}
+.pgb{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.pgb i{display:block;height:100%;width:0;background:var(--accent);transition:width .35s}
+.fb{margin:0;min-height:1.6em;font-weight:600}
+.qs{display:flex;flex-wrap:wrap;gap:8px}
+.qs button{border:1px solid var(--line);background:var(--surface2);border-radius:12px;padding:6px 12px;font-size:13.5px;text-align:left;display:flex;gap:8px;align-items:center}
+.qs button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:700}
+.kd{font:700 10px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:0 6px;background:var(--surface)}
+.detail{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 14px 14px 0;background:var(--surface2);padding:14px 16px;min-height:170px;display:grid;gap:8px;align-content:start}
+.detail p{margin:0}
+.dh{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.big{font-size:26px;line-height:1.8;font-weight:500}
+.ro2{font:italic 500 13px var(--sans);color:var(--ink2)}
+.noro .ro2{display:none}
+.dd{color:var(--ink2);font-size:13.5px}
+.tr{font:700 19px/1.4 var(--sans)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bd{font:700 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--rc);border:1px solid color-mix(in srgb,var(--rc) 50%,var(--line));background:color-mix(in srgb,var(--rc) 10%,var(--surface));border-radius:999px;padding:1px 10px}
+.ch{border:1px solid color-mix(in srgb,var(--rc) 50%,var(--line));background:color-mix(in srgb,var(--rc) 10%,var(--surface));border-radius:10px;padding:2px 10px;font-weight:700}
+.none{font-style:italic;color:var(--ink2)}
+.sp{border:1px solid var(--line);background:var(--surface);border-radius:50%;width:34px;height:34px;display:grid;place-items:center;flex:0 0 auto}
+.stepline{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:20px}
+.stepline .ja{font-size:24px;font-weight:700}
+.arr{color:var(--ink2)}
+.dots{display:flex;gap:6px}
+.dots .d{width:22px;height:5px;border-radius:9px;background:var(--line)}
+.dots .d.on{background:var(--accent)}
+.sec{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:16px;display:grid;gap:12px;min-width:0}
+.sec h2{margin:0;font:800 18px var(--sans);letter-spacing:-.01em}
+.ordrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ordrow .lb{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);width:76px}
+.pl{font:700 12.5px var(--sans);color:var(--rc);border:1px solid color-mix(in srgb,var(--rc) 50%,var(--line));background:color-mix(in srgb,var(--rc) 9%,var(--surface));border-radius:999px;padding:1px 11px}
+.pl.add{border-style:dashed;background:transparent}
+.ar{color:var(--ink2);font-style:normal}
+.verdict{margin:0;color:var(--ink2);max-width:70ch}
+.forms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.fc{text-align:left;border:1px solid var(--line);background:var(--surface2);border-radius:14px;padding:12px;display:grid;gap:6px;transition:border-color .15s,transform .15s}
+.fc:hover{transform:translateY(-2px)}
+.fc[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,var(--surface))}
+.fc .t{font:700 20px var(--ja)}
+.fc .m{font:800 15px var(--sans);color:var(--c-pola)}
+.fc svg{width:100%;height:auto;display:block}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 2s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.6}100%{transform:scale(2.6);opacity:0}}
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.col{display:grid;gap:18px;min-width:0}
+.rail{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;box-shadow:var(--shadow);min-width:0}
+.rail h2{grid-column:1/-1;margin:2px 4px 0;font:800 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.gp{display:grid;gap:8px;border:1px solid var(--line);border-radius:14px;padding:8px;background:var(--surface2);transition:border-color .15s}
+.gp.on{border-color:var(--accent)}
+.gh{display:grid;grid-template-columns:78px 1fr;gap:10px;align-items:center;padding:0 2px}
+.gh svg{width:100%;height:auto;display:block}
+.gh .m{font:800 14px/1.2 var(--sans);color:var(--c-pola)}
+.gh .d{font:500 11.5px/1.35 var(--sans);color:var(--ink2)}
+.sw{display:grid;gap:6px}
+.sn{width:100%;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:6px 10px;display:grid;transition:border-color .15s,background .15s}
+.sn .ja{font-size:15px;font-weight:500;line-height:1.5}
+.sn .en{font-size:12px;color:var(--ink2)}
+.sn:hover{border-color:var(--ink2)}
+.sn[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--surface))}
+.sn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (max-width:860px){.rail{grid-template-columns:minmax(0,1fr)}.gp{grid-template-columns:minmax(140px,180px) minmax(0,1fr);align-items:center}.sw{display:flex;flex-wrap:wrap}.sn{width:auto}.sn .en{display:none}}
+@media (max-width:520px){.gp{grid-template-columns:minmax(0,1fr)}}
+.stage.sm .jp,.stage.sm .idr{gap:6px}
+.stage.sm .blk{padding:6px 8px 7px}
+.stage.sm .blk .ja{font-size:19px}.stage.sm .blk .tx{font-size:15px}.stage.sm .blk .gl{font-size:12px}.stage.sm .blk .ro{font-size:10.5px}.stage.sm .blk .x{font-size:9.5px}
+.stage.xs .jp,.stage.xs .idr{gap:4px}
+.stage.xs .blk{padding:5px 6px 6px;border-radius:10px}
+.stage.xs .blk .ja{font-size:16px}.stage.xs .blk .tx{font-size:13px}.stage.xs .blk .gl{font-size:11px}.stage.xs .blk .ro{font-size:9.5px}.stage.xs .blk .tag{font-size:8.5px;letter-spacing:.04em}.stage.xs .blk .x{font-size:9px;padding:0 6px}
+.stage.xs rt,.stage.sm rt{font-size:8.5px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<main class="wrap">
+<header>
+<p class="eyebrow">Pola ところです</p>
+<h1>Peta terjemahan</h1>
+<p class="lead">Tiap benang menghubungkan satu blok Jepang dengan kata Indonesia yang mewakilinya. Warna menandai peran kata. Ketuk blok mana pun, putar animasinya, atau coba menghubungkan sendiri di mode Latihan.</p>
+</header>
+<div class="layout">
+<aside class="rail" id="rail" aria-label="Pilih kalimat"></aside>
+<div class="col">
+<section class="board" id="board">
+<div class="bar">
+<div class="seg" role="group" aria-label="Mode"><button data-mode="learn" aria-pressed="true">Pelajari</button><button data-mode="practice" aria-pressed="false">Latihan</button></div>
+<div class="grp tg" role="group" aria-label="Tampilan"><button data-tg="furi" aria-pressed="true">Furigana</button><button data-tg="ro" aria-pressed="true">Romaji</button><button data-tg="arti" aria-pressed="true">Arti</button></div>
+<div class="grp act"><button class="pri" id="bPlay">Putar animasi</button><button id="bSay">Dengar</button></div>
+</div>
+<div class="legend" id="legend"></div>
+<div class="stage h" id="stage">
+<div class="side"><div class="cap">Bahasa Jepang</div><div class="jp" id="jp"></div></div>
+<div class="mid"></div>
+<div class="side"><div class="cap">Bahasa Indonesia</div><div class="idr" id="idr"></div></div>
+<svg id="svg" aria-hidden="true"></svg>
+</div>
+<div class="pr" id="pracui" hidden>
+<div class="pg"><div class="pgb"><i id="pgi"></i></div><span id="pgt"></span></div>
+<div class="row act"><button id="bNo">Tidak ada pasangan</button><button id="bHint">Petunjuk</button><button id="bReset">Ulangi</button><button class="pri" id="bNext" hidden>Kalimat berikutnya</button></div>
+<p class="fb" id="fb" aria-live="polite"></p>
+</div>
+<div class="qs" id="qs"></div>
+<div class="detail" id="detail" aria-live="polite"></div>
+</section>
+<section class="sec" aria-labelledby="oh"><h2 id="oh">Urutan kata</h2><div id="order"></div></section>
+</div>
+</div>
+</main>
+<script>
+(()=>{
+const ROLES={subjek:"Subjek",waktu:"Waktu",objek:"Objek",sarana:"Cara",lokasi:"Tempat",tindakan:"Tindakan",pola:"Pola ところ",seru:"Seruan",sopan:"Penutup"};
+const RD={subjek:"Pelaku atau hal yang dibicarakan.",waktu:"Kapan tindakan terjadi.",objek:"Yang dikenai tindakan.",lokasi:"Tempat tujuan atau tempat kejadian.",sarana:"Dengan apa atau lewat apa tindakan dilakukan.",tindakan:"Kata kerja inti kalimat.",pola:"Penanda tahap tindakan: hendak, sedang, atau baru saja.",seru:"Pembuka sopan sebelum kalimat inti.",sopan:"Membuat kalimat terdengar sopan."};
+const FORM={
+ru:{tag:"る",t:"出かけるところ",how:"Bentuk kamus + ところ",m:"hendak",d:"Tindakan belum dimulai, tinggal selangkah lagi.",x:46},
+te:{tag:"ている",t:"食べているところ",how:"Bentuk ている + ところ",m:"sedang",d:"Tepat di tengah tindakan.",x:94},
+ta:{tag:"た",t:"終わったところ",how:"Bentuk た + ところ",m:"baru saja",d:"Tindakan baru selesai.",x:142}};
+const POLA={te:["Setelah bentuk ている, ところ menegaskan bahwa tindakan sedang berada di tengah prosesnya.","sedang"],ru:["Setelah bentuk kamus, ところ berarti tindakan belum mulai tetapi tinggal selangkah lagi.","hendak"],ta:["Setelah bentuk た, ところ berarti tindakan baru saja selesai.","baru saja"]};
+const SAYA="Kalimat Jepang tidak menyebut pelakunya karena sudah jelas dari konteks. Bahasa Indonesia butuh subjek, jadi “Saya” ditambahkan.";
+const DESU="です hanya membuat kalimat terdengar sopan. Bahasa Indonesia tidak punya padanannya, jadi tidak diterjemahkan.";
+const pb=f=>({h:"ところ",ro:"tokoro",r:"pola",gl:POLA[f][1],n:POLA[f][0]});
+const desu={h:"です。",ro:"desu",r:"sopan",gl:"penutup sopan",n:DESU};
+const S=[
+ {
+  "form": "ru",
+  "h": "これから<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まるところです。",
+  "ro": "Korekara kaigi ga hajimaru tokoro desu.",
+  "id": "Rapat akan segera dimulai.",
+  "o": "Bahasa Indonesia memulai dengan subjek “rapat”, lalu “akan segera”, baru kata kerja “dimulai”.",
+  "b": [
+   {
+    "h": "これから",
+    "ro": "korekara",
+    "r": "waktu",
+    "gl": "sebentar lagi",
+    "n": "これから menunjuk waktu setelah saat ini."
+   },
+   {
+    "h": "<ruby>会議<rt>かいぎ</rt></ruby>が",
+    "ro": "kaigi ga",
+    "r": "subjek",
+    "gl": "rapat",
+    "n": "Partikel が menandai subjek."
+   },
+   {
+    "h": "<ruby>始<rt>はじ</rt></ruby>まる",
+    "ro": "hajimaru",
+    "r": "tindakan",
+    "gl": "dimulai",
+    "n": "Bentuk kamus. Bersama ところ artinya belum mulai."
+   },
+   {
+    "h": "ところ",
+    "ro": "tokoro",
+    "r": "pola",
+    "gl": "akan segera",
+    "n": "Setelah bentuk kamus, ところ berarti tindakan belum mulai tetapi tinggal selangkah lagi."
+   },
+   {
+    "h": "です。",
+    "ro": "desu",
+    "r": "sopan",
+    "gl": "penutup sopan",
+    "n": "です hanya membuat kalimat terdengar sopan. Bahasa Indonesia tidak punya padanannya, jadi tidak diterjemahkan."
+   }
+  ],
+  "t": [
+   {
+    "t": "Rapat",
+    "r": "subjek",
+    "f": [
+     1
+    ]
+   },
+   {
+    "t": "akan segera",
+    "r": "pola",
+    "f": [
+     0,
+     3
+    ],
+    "n": "これから dan ところ bersama-sama diwakili “akan segera”."
+   },
+   {
+    "t": "dimulai",
+    "r": "tindakan",
+    "f": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "form": "te",
+  "h": "ちょうど<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べているところです。",
+  "ro": "Choudo hirugohan o tabete iru tokoro desu.",
+  "id": "Saya sedang makan siang sekarang.",
+  "o": "Bahasa Jepang menaruh keterangan waktu di depan, lalu objek, kata kerja, dan ところ. Bahasa Indonesia memulai dengan “sedang makan” dan menaruh “sekarang” di akhir.",
+  "b": [
+   {
+    "h": "ちょうど",
+    "ro": "choudo",
+    "r": "waktu",
+    "gl": "tepat saat ini",
+    "n": "ちょうど berarti “tepat” dan menekankan bahwa tindakan terjadi pas pada saat ini. Dalam bahasa Indonesia penekanan itu biasanya diwakili “sekarang”."
+   },
+   {
+    "h": "<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を",
+    "ro": "hirugohan o",
+    "r": "objek",
+    "gl": "makan siang",
+    "n": "Partikel を menandai objek: hal yang dimakan."
+   },
+   {
+    "h": "<ruby>食<rt>た</rt></ruby>べている",
+    "ro": "tabete iru",
+    "r": "tindakan",
+    "gl": "makan",
+    "n": "Bentuk ている menunjukkan tindakan yang sedang berlangsung."
+   },
+   {
+    "h": "ところ",
+    "ro": "tokoro",
+    "r": "pola",
+    "gl": "sedang",
+    "n": "Setelah bentuk ている, ところ menegaskan bahwa tindakan sedang berada di tengah prosesnya."
+   },
+   {
+    "h": "です。",
+    "ro": "desu",
+    "r": "sopan",
+    "gl": "penutup sopan",
+    "n": "です hanya membuat kalimat terdengar sopan. Bahasa Indonesia tidak punya padanannya, jadi tidak diterjemahkan."
+   }
+  ],
+  "t": [
+   {
+    "t": "Saya",
+    "r": "subjek",
+    "f": [],
+    "n": "Kalimat Jepang tidak menyebut pelakunya karena sudah jelas dari konteks. Bahasa Indonesia butuh subjek, jadi “Saya” ditambahkan."
+   },
+   {
+    "t": "sedang",
+    "r": "pola",
+    "f": [
+     3
+    ]
+   },
+   {
+    "t": "makan",
+    "r": "tindakan",
+    "f": [
+     2
+    ]
+   },
+   {
+    "t": "siang",
+    "qq": "Kenapa 昼ご飯 hanya jadi “siang”?",
+    "r": "objek",
+    "f": [
+     1
+    ],
+    "n": "昼ご飯 berarti “makan siang”, tetapi kata “makan” sudah dipakai oleh kata kerja. Jadi yang tersisa cukup “siang”."
+   },
+   {
+    "t": "sekarang",
+    "r": "waktu",
+    "f": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "form": "ta",
+  "h": "<ruby>今<rt>いま</rt></ruby>、<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたところです。",
+  "ro": "Ima, eki ni tsuita tokoro desu.",
+  "id": "Saya baru saja tiba di stasiun.",
+  "o": "Bahasa Jepang menaruh waktu dan tempat sebelum kata kerja. Bahasa Indonesia menaruh “tiba” sebelum “di stasiun”.",
+  "b": [
+   {
+    "h": "<ruby>今<rt>いま</rt></ruby>、",
+    "ro": "ima,",
+    "r": "waktu",
+    "gl": "sekarang",
+    "n": "今 berarti “sekarang”."
+   },
+   {
+    "h": "<ruby>駅<rt>えき</rt></ruby>に",
+    "ro": "eki ni",
+    "r": "lokasi",
+    "gl": "di stasiun",
+    "n": "Partikel に menandai tempat tujuan."
+   },
+   {
+    "h": "<ruby>着<rt>つ</rt></ruby>いた",
+    "ro": "tsuita",
+    "r": "tindakan",
+    "gl": "tiba",
+    "n": "Bentuk lampau た."
+   },
+   {
+    "h": "ところ",
+    "ro": "tokoro",
+    "r": "pola",
+    "gl": "baru saja",
+    "n": "Setelah bentuk た, ところ berarti tindakan baru saja selesai."
+   },
+   {
+    "h": "です。",
+    "ro": "desu",
+    "r": "sopan",
+    "gl": "penutup sopan",
+    "n": "です hanya membuat kalimat terdengar sopan. Bahasa Indonesia tidak punya padanannya, jadi tidak diterjemahkan."
+   }
+  ],
+  "t": [
+   {
+    "t": "Saya",
+    "r": "subjek",
+    "f": [],
+    "n": "Kalimat Jepang tidak menyebut pelakunya karena sudah jelas dari konteks. Bahasa Indonesia butuh subjek, jadi “Saya” ditambahkan."
+   },
+   {
+    "t": "baru saja",
+    "r": "pola",
+    "f": [
+     0,
+     3
+    ],
+    "n": "今 dan たところ bersama-sama diwakili “baru saja”."
+   },
+   {
+    "t": "tiba",
+    "r": "tindakan",
+    "f": [
+     2
+    ]
+   },
+   {
+    "t": "di stasiun.",
+    "r": "lokasi",
+    "f": [
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "form": "ru",
+  "h": "<ruby>今<rt>いま</rt></ruby>から<ruby>出<rt>で</rt></ruby>かけるところです。",
+  "ro": "Ima kara dekakeru tokoro desu.",
+  "id": "Saya baru akan berangkat sekarang.",
+  "o": "Di Jepang 今から ada di depan dan ところ di belakang kata kerja. Bahasa Indonesia menaruh “baru akan” sebelum kata kerja dan “sekarang” di akhir.",
+  "b": [
+   {
+    "h": "<ruby>今<rt>いま</rt></ruby>から",
+    "ro": "ima kara",
+    "r": "waktu",
+    "gl": "mulai sekarang",
+    "n": "今から berarti “mulai sekarang”: awal tindakan dihitung dari saat ini."
+   },
+   {
+    "h": "<ruby>出<rt>で</rt></ruby>かける",
+    "ro": "dekakeru",
+    "r": "tindakan",
+    "gl": "berangkat",
+    "n": "Bentuk kamus. Bersama ところ artinya tindakan belum mulai."
+   },
+   {
+    "h": "ところ",
+    "ro": "tokoro",
+    "r": "pola",
+    "gl": "baru akan",
+    "n": "Setelah bentuk kamus, ところ berarti tindakan belum mulai tetapi tinggal selangkah lagi."
+   },
+   {
+    "h": "です。",
+    "ro": "desu",
+    "r": "sopan",
+    "gl": "penutup sopan",
+    "n": "です hanya membuat kalimat terdengar sopan. Bahasa Indonesia tidak punya padanannya, jadi tidak diterjemahkan."
+   }
+  ],
+  "t": [
+   {
+    "t": "Saya",
+    "r": "subjek",
+    "f": [],
+    "n": "Kalimat Jepang tidak menyebut pelakunya karena sudah jelas dari konteks. Bahasa Indonesia butuh subjek, jadi “Saya” ditambahkan."
+   },
+   {
+    "t": "baru akan",
+    "r": "pola",
+    "f": [
+     2
+    ]
+   },
+   {
+    "t": "berangkat",
+    "r": "tindakan",
+    "f": [
+     1
+    ]
+   },
+   {
+    "t": "sekarang",
+    "r": "waktu",
+    "f": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "form": "te",
+  "h": "すみません。<ruby>今<rt>いま</rt></ruby>、<ruby>電話<rt>でんわ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>しているところです。",
+  "ro": "Sumimasen, ima, denwa de hanashite iru tokoro desu.",
+  "id": "Maaf, sekarang saya sedang berbicara di telepon.",
+  "o": "Bahasa Jepang menaruh waktu dan cara sebelum kata kerja. Bahasa Indonesia menaruh “sekarang” di depan dan “di telepon” di akhir.",
+  "b": [
+   {
+    "h": "すみません。",
+    "ro": "sumimasen,",
+    "r": "seru",
+    "gl": "maaf",
+    "n": "すみません di sini berarti “maaf”: pembuka sopan sebelum menjelaskan keadaan."
+   },
+   {
+    "h": "<ruby>今<rt>いま</rt></ruby>、",
+    "ro": "ima,",
+    "r": "waktu",
+    "gl": "sekarang",
+    "n": "今 berarti “sekarang”."
+   },
+   {
+    "h": "<ruby>電話<rt>でんわ</rt></ruby>で",
+    "ro": "denwa de",
+    "r": "sarana",
+    "gl": "lewat telepon",
+    "n": "Partikel で menandai cara atau alat. Bahasa Indonesia memakai “di telepon” atau “lewat telepon”."
+   },
+   {
+    "h": "<ruby>話<rt>はな</rt></ruby>している",
+    "ro": "hanashite iru",
+    "r": "tindakan",
+    "gl": "berbicara",
+    "n": "Bentuk ている menunjukkan tindakan yang sedang berlangsung."
+   },
+   {
+    "h": "ところ",
+    "ro": "tokoro",
+    "r": "pola",
+    "gl": "sedang",
+    "n": "Setelah bentuk ている, ところ menegaskan bahwa tindakan sedang berada di tengah prosesnya."
+   },
+   {
+    "h": "です。",
+    "ro": "desu",
+    "r": "sopan",
+    "gl": "penutup sopan",
+    "n": "です hanya membuat kalimat terdengar sopan. Bahasa Indonesia tidak punya padanannya, jadi tidak diterjemahkan."
+   }
+  ],
+  "t": [
+   {
+    "t": "Maaf,",
+    "r": "seru",
+    "f": [
+     0
+    ]
+   },
+   {
+    "t": "sekarang",
+    "r": "waktu",
+    "f": [
+     1
+    ]
+   },
+   {
+    "t": "saya",
+    "r": "subjek",
+    "f": [],
+    "n": "Kalimat Jepang tidak menyebut pelakunya karena sudah jelas dari konteks. Bahasa Indonesia butuh subjek, jadi “Saya” ditambahkan."
+   },
+   {
+    "t": "sedang",
+    "r": "pola",
+    "f": [
+     4
+    ]
+   },
+   {
+    "t": "berbicara",
+    "r": "tindakan",
+    "f": [
+     3
+    ]
+   },
+   {
+    "t": "di telepon",
+    "r": "sarana",
+    "f": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "form": "ta",
+  "h": "たった<ruby>今<rt>いま</rt></ruby>、<ruby>仕事<rt>しごと</rt></ruby>が<ruby>終<rt>おわ</rt></ruby>ったところです。",
+  "ro": "Tatta ima, shigoto ga owatta tokoro desu.",
+  "id": "Pekerjaan baru saja selesai.",
+  "o": "Bahasa Jepang membuka dengan keterangan waktu. Bahasa Indonesia membuka dengan subjek “pekerjaan”, lalu “baru saja”, dan kata kerja “selesai” di akhir.",
+  "b": [
+   {
+    "h": "たった<ruby>今<rt>いま</rt></ruby>、",
+    "ro": "tatta ima,",
+    "r": "waktu",
+    "gl": "baru saja",
+    "n": "たった今 berarti “baru saja” atau “tepat tadi”."
+   },
+   {
+    "h": "<ruby>仕事<rt>しごと</rt></ruby>が",
+    "ro": "shigoto ga",
+    "r": "subjek",
+    "gl": "pekerjaan",
+    "n": "Partikel が menandai subjek: yang mengalami selesai."
+   },
+   {
+    "h": "<ruby>終<rt>おわ</rt></ruby>った",
+    "ro": "owatta",
+    "r": "tindakan",
+    "gl": "selesai",
+    "n": "Bentuk lampau た."
+   },
+   {
+    "h": "ところ",
+    "ro": "tokoro",
+    "r": "pola",
+    "gl": "baru saja",
+    "n": "Setelah bentuk た, ところ berarti tindakan baru saja selesai."
+   },
+   {
+    "h": "です。",
+    "ro": "desu",
+    "r": "sopan",
+    "gl": "penutup sopan",
+    "n": "です hanya membuat kalimat terdengar sopan. Bahasa Indonesia tidak punya padanannya, jadi tidak diterjemahkan."
+   }
+  ],
+  "t": [
+   {
+    "t": "Pekerjaan",
+    "r": "subjek",
+    "f": [
+     1
+    ]
+   },
+   {
+    "t": "baru saja",
+    "r": "waktu",
+    "f": [
+     0,
+     3
+    ],
+    "n": "たった今 dan たところ sama-sama berarti “baru saja”. Bahasa Indonesia cukup memakainya sekali."
+   },
+   {
+    "t": "selesai",
+    "r": "tindakan",
+    "f": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "form": "te",
+  "h": "<ruby>母<rt>はは</rt></ruby>はちょうど<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っているところです。",
+  "ro": "Haha wa choudo ryouri o tsukutte iru tokoro desu.",
+  "id": "Ibu sedang memasak sekarang.",
+  "o": "Di Jepang ちょうど berdiri sebelum objek dan kata kerja. Di Indonesia “sedang” maju ke depan kata kerja dan keterangan waktu “sekarang” pindah ke akhir kalimat.",
+  "b": [
+   {
+    "h": "<ruby>母<rt>はは</rt></ruby>は",
+    "ro": "haha wa",
+    "r": "subjek",
+    "gl": "ibu",
+    "n": "Partikel は menandai topik: siapa yang sedang dibicarakan."
+   },
+   {
+    "h": "ちょうど",
+    "ro": "choudo",
+    "r": "waktu",
+    "gl": "tepat saat ini",
+    "n": "ちょうど menekankan bahwa tindakan terjadi pas pada saat ini."
+   },
+   {
+    "h": "<ruby>料理<rt>りょうり</rt></ruby>を",
+    "ro": "ryouri o",
+    "r": "objek",
+    "gl": "masakan",
+    "n": "Partikel を menandai objek."
+   },
+   {
+    "h": "<ruby>作<rt>つく</rt></ruby>っている",
+    "ro": "tsukutte iru",
+    "r": "tindakan",
+    "gl": "membuat",
+    "n": "Bentuk ている menunjukkan tindakan yang sedang berlangsung."
+   },
+   {
+    "h": "ところ",
+    "ro": "tokoro",
+    "r": "pola",
+    "gl": "sedang",
+    "n": "Setelah bentuk ている, ところ menegaskan bahwa tindakan sedang berada di tengah prosesnya."
+   },
+   {
+    "h": "です。",
+    "ro": "desu",
+    "r": "sopan",
+    "gl": "penutup sopan",
+    "n": "です hanya membuat kalimat terdengar sopan. Bahasa Indonesia tidak punya padanannya, jadi tidak diterjemahkan."
+   }
+  ],
+  "t": [
+   {
+    "t": "Ibu",
+    "r": "subjek",
+    "f": [
+     0
+    ]
+   },
+   {
+    "t": "sedang",
+    "r": "pola",
+    "f": [
+     4
+    ]
+   },
+   {
+    "t": "memasak",
+    "r": "tindakan",
+    "f": [
+     2,
+     3
+    ],
+    "n": "料理を作る berarti “membuat masakan”. Bahasa Indonesia punya satu kata untuk itu, yaitu “memasak”."
+   },
+   {
+    "t": "sekarang",
+    "r": "waktu",
+    "f": [
+     1
+    ]
+   }
+  ]
+ }
+];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const plain=h=>h.replace(/<rt>.*?<\/rt>/g,"").replace(/<[^>]+>/g,"");
+S.forEach(s=>{s.p=plain(s.h);s.b.forEach(b=>{b.p=plain(b.h);b.c=b.p.replace(/[、。]/g,"")})});
+const rm=matchMedia("(prefers-reduced-motion: reduce)").matches,canHover=matchMedia("(hover:hover)").matches,canSpeak="speechSynthesis" in window;
+const sleep=ms=>new Promise(r=>setTimeout(r,rm?Math.min(ms,200):ms));
+const st={i:0,mode:"learn",pin:null,hov:null,playing:false,link:new Set,orph:new Set,sel:{j:null,t:null},wrong:0,done:false,last:null,w:0};
+let cur,edges,evs,tok=0,freshT=0;
+const SPK='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="ja-JP";u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+const tgtOf=j=>edges.filter(e=>e.j===j).map(e=>e.t);
+const rc=r=>`style="--rc:var(--c-${r})"`;
+function derive(){
+ edges=[];cur.t.forEach((t,n)=>t.f.forEach(j=>edges.push({j,t:n})));evs=[];
+ cur.t.forEach((t,n)=>{
+  if(!t.f.length)evs.push({k:"+",q:`Kenapa ada kata “${t.t}”?`,a:t.n,jp:[],id:[n]});
+  else if(t.f.length>1)evs.push({k:"g",q:`Kenapa dua blok jadi satu kata “${t.t}”?`,a:t.f.map(j=>cur.b[j].c).join(" + ")+` → “${t.t}”. `+t.n,jp:t.f,id:[n]});
+  else if(t.n)evs.push({k:"u",q:t.qq,a:t.n,jp:t.f,id:[n]});
+ });
+ cur.b.forEach((b,j)=>{if(!edges.some(e=>e.j===j))evs.push({k:"x",q:`Kenapa ${b.c} tidak muncul di terjemahan?`,a:b.n,jp:[j],id:[]})});
+ const inv=[];edges.forEach((a,x)=>edges.forEach((b,y)=>{if(x<y&&((a.j<b.j&&a.t>b.t)||(a.j>b.j&&a.t<b.t)))inv.push([a,b])}));
+ if(inv.length){const es=[...new Set(inv.flat())];evs.push({k:"o",q:"Kenapa benangnya bersilangan?",a:cur.o,jp:[...new Set(es.map(e=>e.j))],id:[...new Set(es.map(e=>e.t))]})}
+}
+const KD={"+":"Tambahan",g:"Digabung",u:"Berubah",x:"Hilang",o:"Urutan"};
+function tlm(k){const x=FORM[k].x;return `<svg viewBox="0 0 180 40" aria-hidden="true"><line x1="6" y1="28" x2="174" y2="28" stroke="var(--line)" stroke-width="3" stroke-linecap="round"/><rect x="62" y="20" width="64" height="16" rx="8" fill="color-mix(in srgb,var(--c-tindakan) 30%,transparent)" stroke="var(--c-tindakan)" stroke-width="2"/><line x1="${x}" y1="9" x2="${x}" y2="34" stroke="var(--c-pola)" stroke-width="3"/><circle class="ring" cx="${x}" cy="8" r="6" fill="var(--c-pola)"/><circle cx="${x}" cy="8" r="6" fill="var(--c-pola)"/></svg>`}
+function renderRail(){$("#rail").innerHTML="<h2>Pilih kalimat</h2>"+["ru","te","ta"].map(k=>`<div class="gp${cur.form===k?" on":""}"><div class="gh">${tlm(k)}<div><div class="m">${FORM[k].m}</div><div class="d">${FORM[k].how}</div></div></div><div class="sw">${S.map((s,i)=>s.form===k?`<button class="sn" data-i="${i}" aria-pressed="${i===st.i}"><span class="ja" lang="ja">${s.p}</span><span class="en">${s.id}</span></button>`:"").join("")}</div></div>`).join("")}
+function renderStage(){
+ $("#jp").innerHTML=cur.b.map((b,j)=>{const orph=!edges.some(e=>e.j===j);return `<button class="blk" data-j="${j}" ${rc(b.r)}><span class="tag">${ROLES[b.r]}</span><span class="ja" lang="ja">${b.h}</span><span class="ro">${b.ro}</span><span class="gl">${b.gl}</span>${orph?'<span class="x">✕ tidak diterjemahkan</span>':""}${b.n&&!orph?'<i class="q" aria-hidden="true">?</i>':""}</button>`}).join("");
+ $("#idr").innerHTML=cur.t.map((t,n)=>`<button class="blk id${t.f.length?"":" add"}" data-t="${n}" ${rc(t.r)}><span class="tag">${ROLES[t.r]}${t.f.length?(t.f.length>1?" · "+t.f.length+" blok":""):" · tambahan"}</span><span class="tx">${t.t}</span></button>`).join("");
+ paint();
+}
+function renderLegend(){const rs=[...new Set([...cur.b.map(b=>b.r),...cur.t.map(t=>t.r)])];$("#legend").innerHTML=rs.map(r=>`<button class="lg" data-r="${r}" aria-pressed="false" ${rc(r)}><i></i>${ROLES[r]}</button>`).join("")}
+function renderQs(){$("#qs").innerHTML=evs.map((v,i)=>`<button data-q="${i}" aria-pressed="false"><span class="kd">${KD[v.k]}</span>${v.q}</button>`).join("")}
+function renderOrder(){
+ const jpS=cur.b.filter(b=>b.r!=="sopan").map(b=>b.r),idS=cur.t.map(t=>({r:t.r,a:!t.f.length}));
+ const same=JSON.stringify(jpS)===JSON.stringify(idS.filter(x=>!x.a).map(x=>x.r));
+ const pills=a=>a.map(x=>`<span class="pl${x.a?" add":""}" ${rc(x.r)}>${x.a?"+ ":""}${ROLES[x.r]}</span>`).join('<i class="ar" aria-hidden="true">→</i>');
+ $("#order").innerHTML=`<div class="ordrow"><span class="lb">Jepang</span>${pills(jpS.map(r=>({r})))}</div><div class="ordrow" style="margin-top:8px"><span class="lb">Indonesia</span>${pills(idS)}</div><p class="verdict" style="margin-top:10px"><b>${same?"Urutannya sama.":"Urutannya berbeda."}</b> ${cur.o}</p>`;
+}
+const chipJ=j=>`<button class="ch" data-j="${j}" ${rc(cur.b[j].r)}><span class="ja" lang="ja">${cur.b[j].c}</span></button>`;
+const chipT=n=>`<button class="ch" data-t="${n}" ${rc(cur.t[n].r)}>${cur.t[n].t}</button>`;
+const badge=r=>`<span class="bd" ${rc(r)}>${ROLES[r]}</span>`;
+const spk=t=>canSpeak?`<button class="sp" data-say="${t}" aria-label="Dengarkan">${SPK}</button>`:"";
+function renderDetail(){
+ const el=$("#detail"),f=st.pin,pr=st.mode==="practice";
+ el.hidden=pr&&!st.done;if(st.playing||el.hidden)return;
+ if(!f||f.k==="r"){
+  el.innerHTML=`<div class="cap" style="text-align:left">Kalimat lengkap</div><div class="dh"><div><div class="big ja" lang="ja">${cur.h}</div><div class="ro2">${cur.ro}</div></div>${spk(cur.p)}</div><p class="tr">${cur.id}</p><p class="dd">Ketuk blok Jepang atau kata Indonesia untuk melihat perannya. Pilih pertanyaan di atas untuk penjelasan singkat.</p>`;
+  if(f&&f.k==="r")el.innerHTML=`<div class="row">${badge(f.x)}</div><p>${RD[f.x]}</p>`;
+ }else if(f.k==="b"){const b=cur.b[f.x],ts=tgtOf(f.x);
+  el.innerHTML=`<div class="dh"><div><div class="big ja" lang="ja">${b.h}</div><div class="ro2">${b.ro}</div></div>${spk(b.p)}</div><div class="row">${badge(b.r)}<span class="dd">${RD[b.r]}</span></div><p><b>Arti:</b> ${b.gl}</p><div class="row"><span class="dd">Menjadi</span>${ts.length?ts.map(chipT).join(""):'<span class="none">tidak diterjemahkan</span>'}</div>${b.n?`<p>${b.n}</p>`:""}`;
+ }else if(f.k==="t"){const t=cur.t[f.x];
+  el.innerHTML=`<div class="tr">${t.t}</div><div class="row">${badge(t.r)}${t.f.length?"":'<span class="dd">kata tambahan</span>'}</div><div class="row"><span class="dd">Berasal dari</span>${t.f.length?t.f.map(chipJ).join(""):'<span class="none">tidak ada padanan di kalimat Jepang</span>'}</div>${t.n?`<p>${t.n}</p>`:""}`;
+ }else if(f.k==="q"){const v=evs[f.x];
+  el.innerHTML=`<div class="tr">${v.q}</div><p>${v.a}</p><div class="row">${v.jp.map(chipJ).join("")}${v.id.map(chipT).join("")}</div>`;
+ }
+}
+function layout(){
+ const s=$("#stage"),ov=()=>["jp","idr"].some(id=>{const e=$("#"+id);return e.scrollWidth>e.clientWidth+1});
+ s.classList.remove("v","sm","xs");s.classList.add("h");
+ if(!ov())return;
+ s.classList.add("sm");if(!ov())return;
+ s.classList.add("xs");if(!ov())return;
+ s.classList.remove("h","sm","xs");s.classList.add("v");
+}
+function draw(fresh){
+ const s=$("#stage"),sv=$("#svg"),sr=s.getBoundingClientRect(),h=s.classList.contains("h"),J=$$("#jp .blk"),T=$$("#idr .blk");
+ sv.setAttribute("width",s.offsetWidth);sv.setAttribute("height",s.offsetHeight);
+ const P=(el,out)=>{const r=el.getBoundingClientRect();return h?{x:r.left-sr.left+r.width/2,y:(out?r.bottom:r.top)-sr.top,w:r.width}:{x:(out?r.right:r.left)-sr.left,y:r.top-sr.top+r.height/2,w:r.height}};
+ const cnt={},seen={};edges.forEach(e=>cnt[e.t]=(cnt[e.t]||0)+1);
+ const list=st.mode==="practice"?edges.filter(e=>st.link.has(e.j+"-"+e.t)):edges;
+ let o="";
+ list.forEach((e,i)=>{
+  const a=P(J[e.j],1),b=P(T[e.t],0),k=seen[e.t]=seen[e.t]||0;seen[e.t]++;
+  const n=cnt[e.t],off=n>1?(k-(n-1)/2)*Math.min(22,b.w/3):0,col=`var(--c-${cur.b[e.j].r})`;
+  let bx=b.x,by=b.y,d;
+  if(h){bx+=off;const m=(a.y+by)/2;d=`M${a.x} ${a.y}C${a.x} ${m} ${bx} ${m} ${bx} ${by}`}
+  else{by+=off;const m=(a.x+bx)/2;d=`M${a.x} ${a.y}C${m} ${a.y} ${m} ${by} ${bx} ${by}`}
+  const nw=st.last===e.j+"-"+e.t?" new":"";
+  o+=`<path class="th${nw}" data-j="${e.j}" data-t="${e.t}" d="${d}" stroke="${col}" style="--i:${i}"/><circle class="dt" data-j="${e.j}" data-t="${e.t}" cx="${a.x}" cy="${a.y}" r="4.5" fill="${col}" style="--i:${i}"/><circle class="dt" data-j="${e.j}" data-t="${e.t}" cx="${bx}" cy="${by}" r="4.5" fill="${col}" style="--i:${i}"/>`;
+ });
+ sv.innerHTML=o;st.last=null;
+ sv.querySelectorAll(".th").forEach(p=>p.style.setProperty("--len",p.getTotalLength()));
+ sv.classList.toggle("fresh",!!fresh&&!rm);clearTimeout(freshT);if(fresh)freshT=setTimeout(()=>sv.classList.remove("fresh"),1800);
+ applyFocus();
+}
+const refresh=()=>{layout();draw(false)};
+const fBlock=j=>{const ts=tgtOf(j),js=new Set([j]);ts.forEach(n=>cur.t[n].f.forEach(x=>js.add(x)));return{k:"b",x:j,jp:js,id:new Set(ts)}};
+const fToken=n=>({k:"t",x:n,jp:new Set(cur.t[n].f),id:new Set([n])});
+const fQ=i=>({k:"q",x:i,jp:new Set(evs[i].jp),id:new Set(evs[i].id)});
+const fRole=r=>({k:"r",x:r,jp:new Set(cur.b.map((b,j)=>b.r===r?j:-1).filter(j=>j>=0)),id:new Set(cur.t.map((t,n)=>t.r===r?n:-1).filter(n=>n>=0))});
+function applyFocus(){
+ if(st.playing)return;
+ const f=st.hov||st.pin;
+ $$("#jp .blk").forEach((el,j)=>{el.classList.toggle("dim",!!f&&!f.jp.has(j));el.classList.toggle("on",!!f&&f.k==="b"&&f.x===j)});
+ $$("#idr .blk").forEach((el,n)=>{el.classList.toggle("dim",!!f&&!f.id.has(n));el.classList.toggle("on",!!f&&f.k==="t"&&f.x===n)});
+ $$("#svg [data-j]").forEach(el=>el.classList.toggle("dim",!!f&&!(f.jp.has(+el.dataset.j)&&f.id.has(+el.dataset.t))));
+ const p=st.pin;
+ $$("#qs button").forEach((b,i)=>b.setAttribute("aria-pressed",String(!!p&&p.k==="q"&&p.x===i)));
+ $$("#legend .lg").forEach(b=>b.setAttribute("aria-pressed",String(!!p&&p.k==="r"&&p.x===b.dataset.r)));
+}
+function pin(f){const p=st.pin;st.pin=p&&p.k===f.k&&p.x===f.x?null:f;st.hov=null;renderDetail();applyFocus()}
+/* latihan */
+const solvedJ=j=>st.orph.has("j"+j)||(tgtOf(j).length>0&&tgtOf(j).every(n=>st.link.has(j+"-"+n)));
+const solvedT=n=>st.orph.has("t"+n)||(cur.t[n].f.length>0&&cur.t[n].f.every(j=>st.link.has(j+"-"+n)));
+const total=()=>edges.length+cur.b.filter((b,j)=>!tgtOf(j).length).length+cur.t.filter(t=>!t.f.length).length;
+function paint(){
+ const pr=st.mode==="practice";
+ $$("#jp .blk").forEach((el,j)=>{const ok=!pr||solvedJ(j);el.classList.toggle("solved",pr&&ok);el.classList.toggle("pola",cur.b[j].r==="pola"&&ok);el.classList.toggle("sel",pr&&st.sel.j===j)});
+ $$("#idr .blk").forEach((el,n)=>{const ok=!pr||solvedT(n);el.classList.toggle("solved",pr&&ok);el.classList.toggle("pola",cur.t[n].r==="pola"&&ok);el.classList.toggle("sel",pr&&st.sel.t===n)});
+ const d=st.link.size+st.orph.size,T=total();
+ $("#pgi").style.width=(100*d/T)+"%";$("#pgt").textContent=`${d} dari ${T} · ${st.wrong} salah`;
+ $("#bNo").disabled=(st.sel.j==null)===(st.sel.t==null)||st.done;$("#bHint").disabled=st.done;
+}
+const fb=m=>{$("#fb").textContent=m};
+function pracReset(){st.link=new Set;st.orph=new Set;st.sel={j:null,t:null};st.wrong=0;st.done=false;st.last=null;$("#bNext").hidden=true;fb("Pilih satu blok Jepang, lalu kata Indonesia yang mewakilinya. Kalau tidak ada pasangannya, tekan “Tidak ada pasangan”.")}
+function bump(el,c){el.classList.remove(c);void el.offsetWidth;el.classList.add(c)}
+function wrongAns(msg){st.wrong++;const J=$$("#jp .blk"),T=$$("#idr .blk");if(st.sel.j!=null)bump(J[st.sel.j],"shake");if(st.sel.t!=null)bump(T[st.sel.t],"shake");fb(msg);st.sel={j:null,t:null};paint()}
+function finishCheck(){
+ if(st.link.size+st.orph.size<total())return;
+ st.done=true;$("#bNext").hidden=false;
+ fb(st.wrong?`Selesai dengan ${st.wrong} kesalahan. Baca penjelasan di bawah, lalu coba lagi kalau mau.`:"Selesai tanpa salah. Mantap!");
+ $("#detail").hidden=false;st.pin=null;renderDetail();paint();
+}
+function pick(kind,i){
+ if(st.done)return;
+ if(kind==="j"){if(solvedJ(i))return;st.sel.j=st.sel.j===i?null:i}
+ else{if(solvedT(i))return;st.sel.t=st.sel.t===i?null:i}
+ paint();
+ const{j,t}=st.sel;if(j==null||t==null)return;
+ const key=j+"-"+t;
+ if(st.link.has(key)){fb("Pasangan itu sudah terhubung.");st.sel={j:null,t:null};paint();return}
+ if(edges.some(e=>e.j===j&&e.t===t)){
+  st.link.add(key);st.last=key;fb(`Tepat! ${cur.b[j].c} ↔ ${cur.t[t].t}`);
+  const J=$$("#jp .blk")[j],T=$$("#idr .blk")[t];st.sel={j:null,t:null};draw(false);paint();bump(J,"pop");bump(T,"pop");finishCheck();
+ }else wrongAns(`Belum tepat. Blok “${cur.b[j].c}” berperan sebagai ${ROLES[cur.b[j].r]}. Coba lagi.`);
+}
+function noPair(){
+ const{j,t}=st.sel;if((j==null)===(t==null))return;
+ if(j!=null){if(!tgtOf(j).length){st.orph.add("j"+j);fb("Benar. "+cur.b[j].n);st.sel.j=null;paint();finishCheck()}else wrongAns("Blok itu punya pasangan. Coba cari kata Indonesianya.")}
+ else{if(!cur.t[t].f.length){st.orph.add("t"+t);fb("Benar. "+cur.t[t].n);st.sel.t=null;paint();finishCheck()}else wrongAns("Kata itu berasal dari blok Jepang. Coba cari blok yang cocok.")}
+}
+function hint(){
+ const e=edges.find(e=>!st.link.has(e.j+"-"+e.t));
+ if(e){bump($$("#jp .blk")[e.j],"hintp");bump($$("#idr .blk")[e.t],"hintp");fb("Perhatikan dua blok yang berkedip.");return}
+ const o=cur.b.findIndex((b,j)=>!tgtOf(j).length&&!st.orph.has("j"+j)),a=cur.t.findIndex((t,n)=>!t.f.length&&!st.orph.has("t"+n));
+ if(o>=0){bump($$("#jp .blk")[o],"hintp");fb("Blok yang berkedip tidak punya pasangan.")}else if(a>=0){bump($$("#idr .blk")[a],"hintp");fb("Kata yang berkedip tidak punya pasangan.")}
+}
+/* animasi langkah demi langkah */
+function setPlayBtn(){const b=$("#bPlay");b.textContent=st.playing?"Berhenti":"Putar animasi";b.disabled=st.mode!=="learn"}
+function caption(j,n){
+ const b=cur.b[j],ts=tgtOf(j);
+ $("#detail").innerHTML=`<div class="cap" style="text-align:left">Langkah ${j+1} dari ${n}</div><div class="stepline"><span class="ja" lang="ja">${b.c}</span><span class="arr">→</span><b>${ts.length?ts.map(x=>cur.t[x].t).join(" + "):"tidak diterjemahkan"}</b></div><p class="dd">${b.n||RD[b.r]}</p><div class="dots">${cur.b.map((_,k)=>`<i class="d${k<=j?" on":""}"></i>`).join("")}</div>`;
+}
+function finishUI(){
+ $("#stage").classList.remove("playing");
+ $$(".blk").forEach(x=>x.classList.remove("ghost","later","on","pop"));
+ setPlayBtn();draw(false);
+}
+function stopPlay(silent){
+ if(!st.playing)return;
+ tok++;st.playing=false;finishUI();if(!silent)renderDetail();
+}
+async function play(){
+ if(st.playing){stopPlay();return}
+ if(st.mode!=="learn")return;
+ st.pin=null;st.hov=null;st.playing=true;const my=++tok;
+ $("#stage").classList.add("playing");setPlayBtn();
+ $$(".blk").forEach(x=>x.classList.remove("dim","on"));
+ draw(false);
+ const P=$$("#svg .th"),D=$$("#svg .dt"),J=$$("#jp .blk"),T=$$("#idr .blk"),n=cur.b.length;
+ P.forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L;p.dataset.len=L});
+ D.forEach(d=>d.style.opacity=0);
+ T.forEach(t=>t.classList.add("ghost"));J.forEach(x=>x.classList.add("later"));
+ for(let j=0;j<n;j++){
+  J.forEach((x,k)=>x.classList.toggle("on",k===j));J[j].classList.remove("later");
+  caption(j,n);
+  await sleep(700);if(my!==tok)return;
+  edges.filter(e=>e.j===j).forEach(e=>{
+   const p=P.find(p=>+p.dataset.j===j&&+p.dataset.t===e.t),L=+p.dataset.len;
+   p.animate([{strokeDashoffset:L},{strokeDashoffset:0}],{duration:rm?1:650,easing:"ease-out",fill:"forwards"});
+   D.filter(d=>+d.dataset.j===j&&+d.dataset.t===e.t).forEach(d=>d.style.opacity=1);
+   T[e.t].classList.remove("ghost");bump(T[e.t],"pop");
+  });
+  await sleep(1000);if(my!==tok)return;
+ }
+ const adds=cur.t.map((t,i)=>t.f.length?-1:i).filter(i=>i>=0);
+ if(adds.length){
+  J.forEach(x=>x.classList.remove("on"));
+  $("#detail").innerHTML=`<div class="cap" style="text-align:left">Terakhir</div><p>Bahasa Indonesia menambahkan ${adds.map(i=>`“${cur.t[i].t.replace(/,/g,"")}”`).join(" dan ")} yang tidak ada di kalimat Jepang.</p><p class="dd">${cur.t[adds[0]].n}</p>`;
+  adds.forEach(i=>{T[i].classList.remove("ghost");bump(T[i],"pop")});
+  await sleep(1800);if(my!==tok)return;
+ }
+ st.playing=false;finishUI();renderDetail();
+}
+/* mode dan pemuatan kalimat */
+function setMode(m){
+ stopPlay(true);st.mode=m;st.pin=null;st.hov=null;pracReset();
+ $$("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===m)));
+ const pr=m==="practice";
+ $("#board").classList.toggle("prac",pr);$("#pracui").hidden=!pr;$("#qs").hidden=pr;$("#legend").hidden=pr;
+ setPlayBtn();renderDetail();paint();draw(false);
+}
+function load(i){
+ stopPlay(true);
+ st.i=i;cur=S[i];st.pin=null;st.hov=null;derive();pracReset();
+ $("#board").classList.toggle("prac",st.mode==="practice");
+ renderRail();renderStage();renderLegend();renderQs();renderOrder();renderDetail();layout();draw(true);paint();
+}
+/* event */
+$("#rail").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)load(+b.dataset.i)});
+$("#board").addEventListener("click",e=>{
+ const m=e.target.closest("[data-mode]");if(m){setMode(m.dataset.mode);return}
+ const g=e.target.closest("[data-tg]");
+ if(g){const on=g.getAttribute("aria-pressed")!=="true";g.setAttribute("aria-pressed",String(on));
+  const c={furi:"nofuri",ro:"noro",arti:"noarti"}[g.dataset.tg];$("#board").classList.toggle(c,!on);refresh();return}
+ const sp=e.target.closest("[data-say]");if(sp){speak(sp.dataset.say);return}
+ const r=e.target.closest("[data-r]");if(r){pin(fRole(r.dataset.r));return}
+ const q=e.target.closest("[data-q]");if(q){pin(fQ(+q.dataset.q));return}
+ const ch=e.target.closest(".ch");if(ch){if(ch.dataset.j!=null)pin(fBlock(+ch.dataset.j));else pin(fToken(+ch.dataset.t));return}
+ const b=e.target.closest("#stage .blk");
+ if(b){
+  const isJ=b.parentElement.id==="jp";
+  if(st.mode==="practice")pick(isJ?"j":"t",+(isJ?b.dataset.j:b.dataset.t));
+  else if(!st.playing)pin(isJ?fBlock(+b.dataset.j):fToken(+b.dataset.t));
+ }
+});
+$("#bPlay").addEventListener("click",play);
+$("#bSay").addEventListener("click",()=>speak(cur.p));
+$("#bNo").addEventListener("click",noPair);
+$("#bHint").addEventListener("click",hint);
+$("#bReset").addEventListener("click",()=>{pracReset();draw(false);paint();renderDetail()});
+$("#bNext").addEventListener("click",()=>load((st.i+1)%S.length));
+if(canHover){
+ $("#stage").addEventListener("mouseover",e=>{
+  if(st.mode!=="learn"||st.playing)return;
+  const b=e.target.closest(".blk"),th=e.target.closest(".th");
+  if(b)st.hov=b.parentElement.id==="jp"?fBlock(+b.dataset.j):fToken(+b.dataset.t);
+  else if(th)st.hov={k:"e",x:-1,jp:new Set([+th.dataset.j]),id:new Set([+th.dataset.t])};
+  else return;
+  applyFocus();
+ });
+ $("#stage").addEventListener("mouseout",()=>{if(st.hov){st.hov=null;applyFocus()}});
+}
+if(!canSpeak)$("#bSay").hidden=true;
+if("ResizeObserver" in window)new ResizeObserver(()=>{const w=$("#stage").parentElement.clientWidth;if(w!==st.w){st.w=w;if(!st.playing)refresh()}}).observe($("#board"));
+else addEventListener("resize",()=>{if(!st.playing)refresh()});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(!st.playing)refresh()});
+load(0);
+})();
+</script>
+
+</body></html>
