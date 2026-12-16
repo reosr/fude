@@ -10,12 +10,15 @@
 /* teks bacaan tetap ringkas supaya enak dibaca, bagian lain memakai lebar penuh */
 .lv2-lead,.lv2-sub,.lv2-pane p,.lv2-pane ul,.lv2-note,.lv2-cap,.lv2-full>div{max-width:42rem}
 
-/* navigasi sticky: solid, warnanya ikut tema halaman */
-.lv2-nav{position:sticky;top:0;z-index:20;margin:0 -1rem;padding:0 1rem;
-  background:linear-gradient(180deg,color-mix(in srgb,var(--fude-surface,#191918) 96%,var(--gold)),var(--fude-surface,#191918));
-  border-bottom:1px solid color-mix(in srgb,var(--gold) 28%,var(--line));
-  box-shadow:0 10px 24px -14px rgba(0,0,0,.8);
+/* navigasi sticky: transparan saat di posisi awal supaya menyatu dengan kartu, baru solid saat menempel di atas.
+   --b = lebar padding kartu yang "dimakan" menu, supaya tepi kiri-kanan menu pas dengan isi kartu (ubah kalau kurang pas) */
+.lv2-nav{--b:1.5rem;--nav-bg:color-mix(in srgb,var(--fude-surface,#191918) 94%,transparent);
+  position:sticky;top:0;z-index:20;margin:0 calc(var(--b)*-1);padding:0 var(--b);
+  background:transparent;
+  border-bottom:1px solid var(--line);
+  transition:background-color .25s,box-shadow .25s;
   display:flex;gap:1.3rem;overflow-x:auto;scrollbar-width:none}
+.lv2-nav[data-stuck]{background:var(--nav-bg);box-shadow:0 10px 24px -14px rgba(0,0,0,.8)}
 .lv2-nav::-webkit-scrollbar{display:none}
 .lv2-nav a{flex:none;color:var(--mut);text-decoration:none;font-size:.88rem;line-height:1;padding:1rem 0;transition:color .25s}
 .lv2-ns{display:none}
@@ -175,11 +178,12 @@ span.lv2-ch{cursor:default}
 }
 /* HP: menu atas muat satu layar (Materi 1 -> M1), sub-tab ditumpuk ke bawah */
 @media (max-width:39.99rem){
-  .lv2-nav{gap:.5rem;justify-content:space-between}
-  .lv2-nav{gap:.1rem}
+  .lv2-nav{--b:.7rem;gap:.1rem;justify-content:space-between}
   .lv2-nav a{font-size:.84rem;padding:1rem .45rem}
+  .lv2-nav a:first-of-type{padding-left:0}
+  .lv2-nav a:last-of-type{padding-right:0}
   /* saat menempel di atas, area di bawah tombol melayang dibuat solid supaya teks yang tergulir tidak terlihat menembus */
-  .lv2-nav[data-stuck]{box-shadow:0 -3.75rem 0 0 var(--fude-surface,#191918),0 10px 24px -14px rgba(0,0,0,.8)}
+  .lv2-nav[data-stuck]{box-shadow:0 -3.75rem 0 0 var(--nav-bg),0 10px 24px -14px rgba(0,0,0,.8)}
   .lv2-hide-s{display:none}
   .lv2-ns{display:inline}
 

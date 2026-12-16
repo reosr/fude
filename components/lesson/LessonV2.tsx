@@ -418,7 +418,7 @@ export default function LessonV2({
       const navEl = navRef.current;
       if (navEl) {
         const top = parseFloat(getComputedStyle(navEl).top) || 0;
-        navEl.toggleAttribute("data-stuck", top > 0 && navEl.getBoundingClientRect().top <= top + 1);
+        navEl.toggleAttribute("data-stuck", navEl.getBoundingClientRect().top <= top + 1);
       }
     };
     onScroll();
