@@ -2088,7 +2088,7 @@ function GrammarExampleView({
   }
 
   const japaneseContent = hasJapaneseSegments ? (
-    <ColorSegments segments={displayVisual!.japanese!} numbered scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
+    <ColorSegments segments={displayVisual!.japanese!} numbered fit scope={scope} lineLabel="Jepang" link={link} api={api} info={analysis.jp} glossary={glossary} />
   ) : example.japaneseNode !== undefined ? (
     <div className="text-center">
       <JapaneseReading romaji={example.romaji} allowIndexFallback showRomaji={false} contentClassName="text-center font-mincho text-[clamp(15px,calc(4.5vw_-_1.875px),24px)] font-semibold leading-[1.85] text-[#F1EBDD] md:leading-[2.3] [&_rt]:text-[0.55em]">
@@ -2100,7 +2100,7 @@ function GrammarExampleView({
   ) : null;
 
   const translationContent = hasTranslationSegments ? (
-    <ColorSegments segments={displayVisual!.translation!} size="translation" numbered scope={scope} lineLabel="Indonesia" link={link} api={api} info={hasJapaneseSegments ? analysis.id : undefined} glossary={glossary} />
+    <ColorSegments segments={displayVisual!.translation!} size="translation" numbered fit scope={scope} lineLabel="Indonesia" link={link} api={api} info={hasJapaneseSegments ? analysis.id : undefined} glossary={glossary} />
   ) : example.translationNode !== undefined ? (
     <div className="text-center text-sm leading-7 text-[#E1DDD4] md:text-lg">{example.translationNode}</div>
   ) : exampleTranslation ? (
