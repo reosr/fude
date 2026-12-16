@@ -301,11 +301,13 @@ function Chunks({
   kind,
   sel,
   onSel,
+  onRipple,
 }: {
   segs: GrammarColorSegment[];
   kind: "jp" | "id";
   sel: string | null;
   onSel: (key: string | null, label: string) => void;
+  onRipple?: (x: number, y: number, role?: GrammarRole) => void;
 }) {
   const rowRef = useRef<HTMLDivElement>(null);
   useFitRow(rowRef, segs);
@@ -327,11 +329,19 @@ function Chunks({
             role="button"
             tabIndex={0}
             {...common}
-            onClick={() => onSel(sel === key ? null : key, s.role ? ROLE_LABEL[s.role] : "")}
+            onClick={(e) => {
+              const box = e.currentTarget.getBoundingClientRect();
+              const x = e.clientX || box.left + box.width / 2;
+              const y = e.clientY || box.top + box.height / 2;
+              onSel(sel === key ? null : key, s.role ? ROLE_LABEL[s.role] : "");
+              if (sel !== key) onRipple?.(x, y, s.role);
+            }}
             onKeyDown={(e) => {
               if (e.key === "Enter" || e.key === " ") {
                 e.preventDefault();
+                const box = e.currentTarget.getBoundingClientRect();
                 onSel(sel === key ? null : key, s.role ? ROLE_LABEL[s.role] : "");
+                if (sel !== key) onRipple?.(box.left + box.width / 2, box.top + box.height / 2, s.role);
               }
             }}
           />
@@ -341,26 +351,60 @@ function Chunks({
   );
 }
 
+type InkRipple = { id: number; x: number; y: number; c?: string };
+
 function ExampleRow({ item }: { item: ExampleItem }) {
   const [ref, inView] = useInView<HTMLDivElement>(0.35);
+  const boxRef = useRef<HTMLDivElement>(null);
+  const rippleId = useRef(0);
+  const [ripples, setRipples] = useState<InkRipple[]>([]);
   const [sel, setSel] = useState<string | null>(null);
   const [label, setLabel] = useState("");
   const onSel = (key: string | null, l: string) => {
     setSel(key);
     setLabel(key ? l : "");
   };
+  const addRipple = (x: number, y: number, role?: GrammarRole) => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const box = boxRef.current?.getBoundingClientRect();
+    if (!box) return;
+    const id = ++rippleId.current;
+    setRipples((list) => [
+      ...list.slice(-3),
+      { id, x: x - box.left, y: y - box.top, c: role ? `var(--${FAMILY[role]})` : undefined },
+    ]);
+  };
+  const removeRipple = (id: number) => setRipples((list) => list.filter((r) => r.id !== id));
   return (
-    <div ref={ref} className={`lv2-ex${inView ? " in" : ""}${sel ? " has" : ""}`}>
+    <div
+      ref={(node) => {
+        ref.current = node;
+        boxRef.current = node;
+      }}
+      className={`lv2-ex${inView ? " in" : ""}${sel ? " has" : ""}`}
+    >
       {item.jp && item.jp.length > 0 ? (
-        <Chunks segs={item.jp} kind="jp" sel={sel} onSel={onSel} />
+        <Chunks segs={item.jp} kind="jp" sel={sel} onSel={onSel} onRipple={addRipple} />
       ) : (
         <div className="lv2-raw jp" dangerouslySetInnerHTML={{ __html: html(item.jpRaw ?? "") }} />
       )}
       {item.id && item.id.length > 0 ? (
-        <Chunks segs={item.id} kind="id" sel={sel} onSel={onSel} />
+        <Chunks segs={item.id} kind="id" sel={sel} onSel={onSel} onRipple={addRipple} />
       ) : (
         <div className="lv2-row lv2-id">{item.idRaw}</div>
       )}
+      <div className="lv2-ripple-layer" aria-hidden="true">
+        {ripples.map((r) => (
+          <span
+            key={r.id}
+            className="lv2-ripple"
+            style={{ left: r.x, top: r.y, ...(r.c ? { "--rc": r.c } : {}) } as CSSProperties}
+            onAnimationEnd={(e) => {
+              if (e.animationName === "lv2-ripple") removeRipple(r.id);
+            }}
+          />
+        ))}
+      </div>
       <p className="lv2-tag" aria-live="polite">{label}</p>
     </div>
   );
