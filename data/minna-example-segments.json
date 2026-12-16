@@ -2953,7 +2953,7 @@
   },
   "45:2:2": {
     "jp": "subject:道が|action:分からないんですが、|question:だれに聞いたらいいですか。",
-    "id": "-:Saya|action: tidak tahu jalan.|question: Kepada siapa sebaiknya saya bertanya?"
+    "id": "-:Saya|action: tidak tahu|subject: jalan.|question: Kepada siapa sebaiknya saya bertanya?"
   },
   "45:2:3": {
     "jp": "topic:パソコンが|action:動かないんですが、|question:どうしたらいいですか。",
@@ -3133,7 +3133,7 @@
   },
   "46:4:4": {
     "jp": "time:毎朝|action:走っているんですね。|predicate:元気なわけです。",
-    "id": "-:Oh, kamu|action: berlari|time: setiap pagi.|predicate: Pantas saja| -: kamu|predicate: bugar."
+    "id": "-:Oh, kamu|action: berlari|time: setiap pagi.|predicate: Pantas saja kamu bugar."
   },
   "46:4:5": {
     "jp": "reason:日本に十年も住んでいるから、|subject:日本語が|predicate:上手なわけです。",
@@ -3679,4 +3679,4 @@
     "jp": "time:後ほど|object:書類を|action:お送りいたします。",
     "id": "time:Nanti|complement: kami|action: akan mengirimkan|object: dokumen tersebut."
   }
-}\n
+}
