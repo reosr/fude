@@ -382,7 +382,7 @@ const RANK_FRAME_CSS = `
   .rf-a-spin, .rf-a-hue, .rf-pulse, .rf-spark, .rf-rise, .rf-crown, .rf-ripple, .rf-burst,
   .rf-breathe, .rf-flicker, .rf-wisp, .rf-void, .rf-ember,
   .rf-d-rise, .rf-d-waft, .rf-d-ember, .rf-d-bolt, .rf-d-wing,
-  .rf-c-heart, .rf-c-bubble, .rf-c-twinkle, .rf-c-wing, .rf-c-bow { animation: none !important; }
+  .rf-c-heart, .rf-c-bubble, .rf-c-twinkle, .rf-c-wing, .rf-c-bow, .rf-c-puff { animation: none !important; }
   .rf-d-ember, .rf-d-bolt, .rf-c-heart, .rf-c-bubble { display: none; }
   .rf-ripple, .rf-burst, .rf-rise, .rf-wisp, .rf-void, .rf-ember { display: none; }
   .rf-spark { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
@@ -458,7 +458,16 @@ const RANK_FRAME_CSS = `
   transform: translate(-50%, 0);
   animation: rf-c-bob 3.4s ease-in-out infinite;
 }
-:root[data-fude-theme="akari"] .rf-c-deco { filter: brightness(0.84) saturate(1.3); }
+@keyframes rf-c-drift {
+  0%, 100% { transform: translate(0, 0) scale(1) rotate(var(--rot, 0deg)); opacity: 0.55; }
+  50% { transform: translate(var(--dx, 6%), var(--dy, -8%)) scale(1.12) rotate(calc(var(--rot, 0deg) + 14deg)); opacity: 0.9; }
+}
+.rf-c-puff {
+  pointer-events: none; opacity: 0.7; will-change: transform, opacity;
+  animation: rf-c-drift 13s ease-in-out infinite;
+}
+.rf-c-deco { filter: saturate(1.4); }
+:root[data-fude-theme="akari"] .rf-c-deco { filter: brightness(0.86) saturate(1.45); }
 `;
 
 function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
@@ -2137,18 +2146,32 @@ function CuteFrame({
     tierIndex === 0
       ? "linear-gradient(135deg,#ffd9ea,#ffb0d2)"
       : `conic-gradient(from 0deg, #fffdfd, rgb(${c1}), rgb(${c2}), rgb(${c3}), #fffdfd)`;
-  const aura: Aura = {
-    colors: look.colors,
-    strength: Math.min(1.2, 0.55 + look.strength * 0.45),
-    wisps: 0,
-    flicker: false,
-    swirl: 10,
-  };
   const twinkleCount = compact ? Math.min(look.twinkles, 2) : look.twinkles;
   const heartCount = compact ? 0 : look.hearts;
   const bubbleCount = compact ? 0 : Math.min(4, Math.floor(look.hearts / 2) + (tierIndex >= 4 ? 1 : 0));
   // Partikel imut yang mengorbit dan melintasi foto: makin tinggi rank makin banyak.
   const orbCount = tierIndex === 0 ? 0 : Math.min(2 + Math.floor(tierIndex * 0.8), compact ? 5 : 12);
+  const auraPower = Math.min(1.15, 0.75 + look.strength * 0.35);
+  // Kepulan awan pastel yang bergeser pelan: posisi dan ukurannya sengaja tidak simetris.
+  const puffs = [
+    { left: -26, top: -22, w: 58, h: 50, rot: -14, dur: 13, delay: 0, color: c1, alpha: 0.8 },
+    { left: 68, top: -18, w: 56, h: 48, rot: 16, dur: 15, delay: -3, color: c2, alpha: 0.72 },
+    { left: -22, top: 48, w: 54, h: 52, rot: 12, dur: 16, delay: -6, color: c3, alpha: 0.66 },
+    { left: 70, top: 44, w: 56, h: 54, rot: -10, dur: 14, delay: -9, color: c1, alpha: 0.72 },
+    { left: 24, top: -34, w: 50, h: 44, rot: 8, dur: 12, delay: -5, color: c2, alpha: 0.62 },
+  ];
+  // Kabut aura pastel yang bergulir naik seperti asap (teknik yang sama dengan sisi gelap).
+  const mist = useMemo(() => {
+    const defs = [
+      { color: c1, shape: "column" as const, fx: 0.03, fy: 0.008, seed: tierIndex * 7 + 3, seconds: 13, alpha: 0.85 },
+      { color: c3, shape: "wide" as const, fx: 0.024, fy: 0.009, seed: tierIndex * 7 + 5, seconds: 16, alpha: 0.62 },
+      { color: c1, shape: "tight" as const, fx: 0.04, fy: 0.007, seed: tierIndex * 7 + 9, seconds: 10, alpha: 0.55 },
+    ];
+    return (compact ? defs.slice(0, 2) : defs).map((d) => ({
+      ...d,
+      image: noiseImage(d.color, d.fx, d.fy, d.seed),
+    }));
+  }, [c1, c3, tierIndex, compact]);
 
   const rootStyle = {
     "--rf-c": c1,
@@ -2170,18 +2193,70 @@ function CuteFrame({
         aria-hidden
         className={"rf-c-deco pointer-events-none absolute inset-0 " + (look.prism ? "rf-a-hue" : "")}
       >
-        {look.strength > 0 && (
+        {(compact ? puffs.slice(0, 3) : puffs).map((p, i) => (
           <span
-            className="rf-breathe absolute rounded-full"
-            style={{
-              inset: compact ? "-34%" : "-46%",
-              background: `radial-gradient(circle closest-side, rgba(${c1},${(0.42 * look.strength).toFixed(2)}) 0 42%, rgba(${c2},${(0.22 * look.strength).toFixed(2)}) 68%, transparent 100%)`,
-              filter: `blur(${compact ? 4 : 10}px)`,
-            }}
+            key={"p" + i}
+            className="rf-c-puff absolute"
+            style={
+              {
+                left: `${p.left}%`,
+                top: `${p.top}%`,
+                width: `${p.w}%`,
+                height: `${p.h}%`,
+                borderRadius: "48% 52% 55% 45% / 50% 46% 54% 50%",
+                background: `radial-gradient(closest-side, rgba(${p.color},${(p.alpha * auraPower).toFixed(2)}) 0%, rgba(${p.color},${(p.alpha * 0.5 * auraPower).toFixed(2)}) 48%, transparent 100%)`,
+                filter: `blur(${compact ? 3 : 7}px) saturate(1.35)`,
+                animationDuration: `${p.dur}s`,
+                animationDelay: `${p.delay}s`,
+                "--rot": `${p.rot}deg`,
+                "--dx": `${i % 2 ? 9 : -8}%`,
+                "--dy": `${i % 3 ? -9 : 7}%`,
+              } as CSSProperties
+            }
           />
-        )}
+        ))}
 
-        {tierIndex > 0 && <AuraLayers aura={aura} compact={compact} />}
+        {tierIndex > 0 &&
+          mist.map((layer, i) => {
+            const shape = SHAPES[layer.shape];
+            const lift = compact ? 0.7 : 0.9 + look.strength * 0.3;
+            return (
+              <span
+                key={layer.seed}
+                className="absolute"
+                style={{
+                  left: `${-shape.side * 100}%`,
+                  right: `${-shape.side * 100}%`,
+                  top: `${-shape.top * lift * 100}%`,
+                  bottom: `${shape.bottom * 80}%`,
+                  WebkitMaskImage: DOME_MASK,
+                  maskImage: DOME_MASK,
+                  WebkitMaskComposite: "source-in",
+                  maskComposite: "intersect",
+                  opacity: layer.alpha * auraPower,
+                }}
+              >
+                <span
+                  className="rf-d-waft absolute inset-0"
+                  style={{
+                    animationDuration: `${(5 + i * 1.7).toFixed(1)}s`,
+                    animationDelay: `${(-i * 1.3).toFixed(1)}s`,
+                  }}
+                >
+                  <span
+                    className="rf-d-rise absolute left-0 right-0 top-0"
+                    style={{
+                      height: "200%",
+                      backgroundImage: layer.image,
+                      backgroundSize: "100% 50%",
+                      backgroundRepeat: "repeat-y",
+                      animationDuration: `${layer.seconds}s`,
+                    }}
+                  />
+                </span>
+              </span>
+            );
+          })}
 
         {Array.from({ length: twinkleCount }, (_, i) => {
           const [x, y, size] = CUTE_TWINKLE_SPOTS[i % CUTE_TWINKLE_SPOTS.length];
