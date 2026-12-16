@@ -199,6 +199,9 @@ function SlidingTabs<T extends string>({
   );
 }
 
+// Sama dengan duration-300 pada penanda SlidingTabs.
+const TAB_ANIMATION_MS = 300;
+
 export default function Flashcard() {
   const { isAdmin } = useAdminAccess();
   const { speed } = useAudioSpeed();
@@ -211,6 +214,7 @@ export default function Flashcard() {
   const [memorized, setMemorized] = useState<string[]>([]);
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
+  const hasLoadedOnceRef = useRef(false);
   // Jalur/kategori yang SEDANG dipakai `deck`. Dipisah dari sourceFilter supaya saat filter
   // diganti, kartu lama tetap tampil sampai data baru siap (UI tidak sempat kosong/unmount).
   const [deckKey, setDeckKey] = useState<{ source: VocabTrack | "n3" | "practical"; category: string | null }>({
@@ -228,12 +232,6 @@ export default function Flashcard() {
   const [swipeDir, setSwipeDir] = useState<"left" | "right">("left"); 
   
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
-
-  // DEBUG sementara: hapus setelah masalah animasi ketemu.
-  useEffect(() => {
-    console.log("[Flashcard] MOUNT");
-    return () => console.log("[Flashcard] UNMOUNT");
-  }, []);
 
   // Muat semua gambar latar lebih awal supaya pergantian kartu/filter tidak
   // menampilkan kotak kosong sebentar ("kedip").
@@ -272,6 +270,12 @@ useEffect(() => {
   const loadData = async () => {
     // Keep Flashcard mounted so SlidingTabs can animate between tracks.
     try {
+      // Ganti jalur: beri waktu penanda tab bergeser dulu sebelum memuat 1.700+ kartu
+      // (pemuatan awal tidak ditunda).
+      if (hasLoadedOnceRef.current) {
+        await new Promise<void>((resolve) => window.setTimeout(resolve, TAB_ANIMATION_MS + 50));
+        if (!active) return;
+      }
       const result = await getUnlockedVocab(isAdmin ? 50 : getProgress(), {
         track: sourceFilter,
         practicalCategoryId: categoryFilter,
@@ -303,7 +307,10 @@ useEffect(() => {
     } catch (error) {
       console.error("Gagal memuat Flashcard:", error);
     } finally {
-      if (active) setIsLoaded(true);
+      if (active) {
+        hasLoadedOnceRef.current = true;
+        setIsLoaded(true);
+      }
     }
   };
   void loadData();
@@ -551,7 +558,6 @@ useEffect(() => {
     </div>
   );
 
-  if (filteredDeck.length === 0) console.log("[Flashcard] EMPTY STATE", { sourceFilter, deckKey, deckLen: deck.length });
   if (filteredDeck.length === 0) return (
     <>
     {mobileBackControl}
@@ -735,9 +741,10 @@ useEffect(() => {
           ] as const}
           value={sourceFilter}
           onChange={(key) => {
-            console.log("[Flashcard] CLICK track", key);
             setSourceFilter(key);
-            setActiveVocabularyTrack(key);
+            // Simpan ke profil (memicu sync + event) setelah animasi tab selesai,
+            // supaya main thread tidak sibuk saat penanda bergeser.
+            window.setTimeout(() => setActiveVocabularyTrack(key), TAB_ANIMATION_MS + 50);
             setCurrentIndex(0);
             setIsFlipped(false);
             setTimeLeft(TIMER_FRONT * 20);
