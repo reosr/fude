@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Check, Flame } from "lucide-react";
+import { CountUp } from "./CountUp";
 import { getFudeXp } from "../lib/gamification";
 import {
   DAILY_ACTIVITY_EVENT,
@@ -84,7 +85,13 @@ export default function DailyProgress() {
             }
           >
             {reached && <Check size={13} strokeWidth={2.6} aria-hidden="true" />}
-            {ready ? `${xpToday} / ${goal} XP` : "\u00A0"}
+            {ready ? (
+              <>
+                <CountUp value={xpToday} enabled={ready} /> / {goal} XP
+              </>
+            ) : (
+              "\u00A0"
+            )}
           </span>
         </div>
         <div

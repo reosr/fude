@@ -9,6 +9,7 @@ import LevelBadge from "./LevelBadge";
 import ProfilePicture from "./ProfilePicture";
 import RankFrame, { useRankStyle } from "./RankFrame";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
+import { useCountUp } from "./CountUp";
 import {
   DEFAULT_PROFILE,
   getFudeProfile,
@@ -43,6 +44,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const rankStyle = useRankStyle(levelInfo.level);
+  const shownExp = useCountUp(levelInfo.currentExp, barOn);
   const heroBg = "/images/themes/japanese-folklore/Kitsune Shrine Beneath a Dragon Sky.png";
 
   useEffect(() => {
@@ -213,7 +215,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
               />
             </div>
             <span className="whitespace-nowrap text-[11px] tabular-nums text-[#A3A099] md:text-xs">
-              {levelInfo.currentExp} / {levelInfo.requiredExp} XP
+              {Math.round(shownExp)} / {levelInfo.requiredExp} XP
             </span>
           </div>
 
