@@ -1145,7 +1145,7 @@ function DarkFrame({
             style={{
               left: "-30%",
               right: "-30%",
-              top: compact ? "-70%" : "-95%",
+              top: compact ? `-${(74 + Math.min(tierIndex, 13) * 3).toFixed(0)}%` : `-${(100 + Math.min(tierIndex, 13) * 4).toFixed(0)}%`,
               bottom: "-6%",
               background: `radial-gradient(ellipse 50% 62% at 50% 62%, rgba(${c},${(0.55 * g).toFixed(2)}) 0%, rgba(${c},${(0.24 * g).toFixed(2)}) 50%, transparent 100%)`,
               filter: `blur(${compact ? 3 : 9}px)`,
@@ -1261,8 +1261,8 @@ function DarkFrame({
           const shape = SHAPES[layer.shape];
           // Aura membesar seiring rank, termasuk di dock.
           const reach = compact
-            ? 0.9 + Math.min(tierIndex, 13) * 0.03
-            : (look.reach > 1 ? 1 + (look.reach - 1) * 0.4 : look.reach) * (1 + Math.max(0, tierIndex - 7) * 0.055);
+            ? 0.98 + Math.min(tierIndex, 13) * 0.04
+            : (look.reach > 1 ? 1 + (look.reach - 1) * 0.5 : look.reach) * (1 + Math.max(0, tierIndex - 7) * 0.05);
           const sideGrow = compact ? 1 : 1 + Math.max(0, tierIndex - 6) * 0.025;
           return (
             <span
