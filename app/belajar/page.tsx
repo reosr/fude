@@ -62,7 +62,7 @@ function MobileLearningBackControl({
       data-desktop-back={showOnDesktop ? "true" : undefined}
       className={`pointer-events-none fixed left-5 top-5 z-[55] ${
         desktopFixed
-          ? "md:hidden"
+          ? "md:left-[max(1.25rem,calc(50vw-35.5rem))] md:top-6"
           : showOnDesktop
             ? "md:left-[max(2rem,calc((100vw-72rem)/2+2rem))] md:top-6"
             : "md:hidden"
@@ -723,16 +723,7 @@ const playAudio = () => {
       onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
     />
     <div className="max-w-5xl mx-auto space-y-8 pb-10">
-      <div className={`relative mx-auto flex w-full items-center justify-end gap-3 pt-3 md:justify-between md:pt-0 ${useLessonV2 ? "max-w-4xl mb-5 md:mb-8" : "mb-2"}`}>
-        <button
-          type="button"
-          onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
-          aria-label="Kembali ke daftar bab"
-          className="fude-back-action fude-desktop-only-back hidden md:inline-flex xl:absolute xl:right-full xl:top-1/2 xl:mr-6 xl:-translate-y-1/2"
-        >
-          <ArrowLeft size={16} className="fude-back-action-icon" />
-          <span>Kembali</span>
-        </button>
+      <div className={`mx-auto flex w-full items-center justify-end gap-3 pt-3 md:pt-0 ${useLessonV2 ? "max-w-4xl mb-5 md:mb-8" : "mb-2"}`}>
         <div className="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
           <BookOpen size={13} className="text-[#B8860B]" />
           <span>{isKanaBab ? (babData?.title ?? "Materi Dasar") : `Bab ${babData?.chapterNumber ?? selectedBab}`}<span className="px-1 text-[#625E58]">/</span>{babData?.level}</span>
