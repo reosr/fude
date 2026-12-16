@@ -20,7 +20,7 @@ import {
   type DragStartEvent,
   type UniqueIdentifier,
 } from "@dnd-kit/core";
-import { SortableContext, arrayMove, rectSortingStrategy, useSortable } from "@dnd-kit/sortable";
+import { SortableContext, arrayMove, rectSwappingStrategy, useSortable } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
 import {
   ArrowRight,
@@ -556,9 +556,12 @@ function ArrangeOne({
       if (over.id === "answer") {
         commit({ tray, answer: [...answer.filter((value) => value !== id), id] });
       } else if (over.id !== id) {
-        const oldIndex = answer.indexOf(id);
-        const newIndex = answer.indexOf(over.id as number);
-        commit({ tray, answer: arrayMove(answer, oldIndex, newIndex) });
+        // Tukar tempat dengan kartu yang dilewati, bukan menggeser semua kartu.
+        const fromIndex = answer.indexOf(id);
+        const toIndex = answer.indexOf(over.id as number);
+        const next = [...answer];
+        [next[fromIndex], next[toIndex]] = [next[toIndex], next[fromIndex]];
+        commit({ tray, answer: next });
       }
       return;
     }
@@ -668,7 +671,7 @@ function ArrangeOne({
         }
       >
         <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#8D98A7]">Kalimatmu</p>
-        <SortableContext items={answer} strategy={rectSortingStrategy}>
+        <SortableContext items={answer} strategy={rectSwappingStrategy}>
           <div className="flex flex-wrap items-center gap-2">
             {answer.map((id, index) => {
               const tile = tileById.get(id);
