@@ -988,24 +988,24 @@ html[data-fude-theme="akari"] {
   --fude-pattern: rgba(184,92,112,.09);
 
   /* Warna peran versi tema terang: lebih pekat supaya tidak pudar di atas kertas. */
-  --g-topic: #A21CAF;
-  --g-predicate: #A16207;
-  --g-action: #15803D;
-  --g-object: #B91C1C;
-  --g-subject: #BE123C;
-  --g-reason: #9A3412;
-  --g-destination: #0369A1;
-  --g-location: #BE185D;
-  --g-method: #C2410C;
-  --g-time: #1D4ED8;
-  --g-quantity: #4D7C0F;
-  --g-adverb: #0E7490;
-  --g-relation: #86198F;
-  --g-question: #B45309;
-  --g-qmark: #BE123C;
-  --g-polite: #475569;
-  --g-modifier: #9A3412;
-  --g-complement: #6D28D9;
+  --g-topic: #C026D3;
+  --g-predicate: #CA8A04;
+  --g-action: #22A34A;
+  --g-object: #E05252;
+  --g-subject: #E8607A;
+  --g-reason: #B45309;
+  --g-destination: #2E9BC9;
+  --g-location: #D9488A;
+  --g-method: #D97706;
+  --g-time: #3B82F6;
+  --g-quantity: #65A30D;
+  --g-adverb: #0891B2;
+  --g-relation: #C026D3;
+  --g-question: #D98A20;
+  --g-qmark: #D81B60;
+  --g-polite: #94A3B8;
+  --g-modifier: #C2410C;
+  --g-complement: #8B5CF6;
 }
 /* Akari wallpaper stays on a fixed pseudo-layer so it covers the full
    viewport without changing the document's layout or scroll canvas. */
@@ -1074,8 +1074,9 @@ html[data-fude-theme="akari"] [class*="bg-[#242424]"],
 html[data-fude-theme="akari"] [class*="bg-[#1B293B]"] {
   background-color: var(--fude-surface-raised) !important;
 }
-html[data-fude-theme="akari"] [class*="bg-white/"] {
-  background-color: rgba(255,250,245,.86) !important;
+html[data-fude-theme="akari"] .fude-translation-practice {
+  background: color-mix(in srgb, var(--fude-surface) 38%, transparent) !important;
+  border-color: var(--fude-border) !important;
 }
 
 /* Legacy gradient overlays become a quiet ivory wash instead of grey haze. */
