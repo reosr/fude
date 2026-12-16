@@ -87,8 +87,9 @@ function MobileLearningBackControl({
 const allBabs: LearningBabMeta[] = [...babsKana, ...babIndex];
 const MINNA_VOCAB_AUDIO_INDEX = minnaVocabAudioIndexData as Record<string, string>;
 
-// Bab yang memakai tampilan materi baru (LessonV2). Kosongkan array ini untuk kembali ke tampilan lama.
-const LESSON_V2_BABS: number[] = [41];
+// Bab yang memakai tampilan materi baru (LessonV2). Bab Minna 1–50 dan N3 51–87.
+// Kosongkan array ini untuk kembali ke tampilan lama.
+const LESSON_V2_BABS: number[] = Array.from({ length: 87 }, (_, index) => index + 1);
 
 // PEMUAT CHUNK MATERI SESUAI NOMOR BAB
 async function loadBabChunk(babNumber: number): Promise<LearningBab[]> {
