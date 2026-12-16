@@ -735,6 +735,7 @@ useEffect(() => {
           ] as const}
           value={sourceFilter}
           onChange={(key) => {
+            console.log("[Flashcard] CLICK track", key);
             setSourceFilter(key);
             setActiveVocabularyTrack(key);
             setCurrentIndex(0);
