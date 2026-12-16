@@ -16,9 +16,11 @@ import RankFrame, {
   UNLOCK_ALL_FRAMES,
   getMaxUnlockedTier,
   getRankTier,
+  setRankDockDetail,
   setRankSide,
   setRankTierChoice,
   setRankVariant,
+  useRankDockDetail,
   useRankSide,
   useRankTierChoice,
   useRankVariant,
@@ -62,6 +64,7 @@ function Toggle({
 export default function FrameSelector({ level }: { level: number }) {
   const side = useRankSide();
   const variant = useRankVariant();
+  const dockDetail = useRankDockDetail();
   const choice = useRankTierChoice();
 
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
@@ -156,6 +159,18 @@ export default function FrameSelector({ level }: { level: number }) {
             </div>
           </div>
         )}
+
+        <div className="mt-4">
+          <p className="mb-2 text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-dim))]">AURA DI DOCK</p>
+          <div className="flex flex-wrap gap-2">
+            <Toggle active={dockDetail === "simple"} onClick={() => setRankDockDetail("simple")}>
+              SIMPEL
+            </Toggle>
+            <Toggle active={dockDetail === "full"} onClick={() => setRankDockDetail("full")}>
+              PENUH
+            </Toggle>
+          </div>
+        </div>
 
         <div className="mt-5">
           <div className="mb-2 flex flex-wrap items-center justify-between gap-3">

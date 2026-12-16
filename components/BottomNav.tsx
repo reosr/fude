@@ -43,10 +43,13 @@ import {
 import { FUDE_THEME_OPTIONS } from "@/lib/fude-themes";
 import RankFrame, {
   getRankTier,
+  setRankDockDetail,
   setRankSide,
   setRankVariant,
+  useRankDockDetail,
   useRankSide,
   useRankVariant,
+  type RankDockDetail,
   type RankFrameVariant,
   type RankSide,
 } from "@/components/RankFrame";
@@ -212,6 +215,11 @@ const VARIANT_OPTIONS: { id: RankFrameVariant; label: string }[] = [
   { id: "aura", label: "Aura" },
 ];
 
+const DOCK_DETAIL_OPTIONS: { id: RankDockDetail; label: string }[] = [
+  { id: "simple", label: "Simpel" },
+  { id: "full", label: "Penuh" },
+];
+
 function ChoiceButton({
   selected,
   onClick,
@@ -240,18 +248,22 @@ function ChoiceButton({
 
 const CHOICE_LABEL = "mb-1.5 px-1 text-[10px] font-bold uppercase tracking-wider text-[var(--fude-text-muted)]";
 
-// Pilihan bingkai: sisi (cahaya / gelap) dan, khusus sisi cahaya, gaya (cincin / aura).
-// Dipakai di menu HP dan panel desktop.
+// Pilihan bingkai: sisi (cahaya / gelap), khusus sisi cahaya gaya (cincin / aura),
+// dan detail efek di dock (simpel / penuh). Dipakai di menu HP dan panel desktop.
 function FrameChoice({
   side,
   variant,
+  detail,
   onSide,
   onVariant,
+  onDetail,
 }: {
   side: RankSide;
   variant: RankFrameVariant;
+  detail: RankDockDetail;
   onSide: (next: RankSide) => void;
   onVariant: (next: RankFrameVariant) => void;
+  onDetail: (next: RankDockDetail) => void;
 }) {
   return (
     <div className="space-y-2.5">
@@ -283,6 +295,17 @@ function FrameChoice({
           </div>
         </div>
       )}
+
+      <div>
+        <p className={CHOICE_LABEL}>Aura di dock</p>
+        <div role="group" aria-label="Pilih detail aura di dock" className="grid grid-cols-2 gap-1.5">
+          {DOCK_DETAIL_OPTIONS.map((option) => (
+            <ChoiceButton key={option.id} selected={detail === option.id} onClick={() => onDetail(option.id)}>
+              {option.label}
+            </ChoiceButton>
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
@@ -305,6 +328,7 @@ export default function BottomNav() {
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
   const side = useRankSide();
   const variant = useRankVariant();
+  const dockDetail = useRankDockDetail();
   const [tip, setTip] = useState<{ label: string; x: number } | null>(null);
 
   const rootRef = useRef<HTMLDivElement | null>(null);
@@ -443,6 +467,10 @@ export default function BottomNav() {
     setRankVariant(next);
     afterFramePick();
   };
+  const selectDockDetail = (next: RankDockDetail) => {
+    setRankDockDetail(next);
+    afterFramePick();
+  };
 
   // Hover hanya berlaku untuk mouse; sentuhan harus lewat tap.
   const handlePointerEnter = (event: ReactPointerEvent<HTMLDivElement>) => {
@@ -539,7 +567,7 @@ export default function BottomNav() {
                   <p className="mb-2 px-1 text-[10px] font-bold uppercase tracking-wider text-[var(--fude-text-muted)]">
                     Bingkai
                   </p>
-                  <FrameChoice side={side} variant={variant} onSide={selectSide} onVariant={selectVariant} />
+                  <FrameChoice side={side} variant={variant} detail={dockDetail} onSide={selectSide} onVariant={selectVariant} onDetail={selectDockDetail} />
                 </div>
               </div>
             )}
@@ -639,7 +667,7 @@ export default function BottomNav() {
                     {side === "dark" ? "Gelap" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin"}
                   </span>
                 </div>
-                <FrameChoice side={side} variant={variant} onSide={selectSide} onVariant={selectVariant} />
+                <FrameChoice side={side} variant={variant} detail={dockDetail} onSide={selectSide} onVariant={selectVariant} onDetail={selectDockDetail} />
               </section>
             )}
           </div>
@@ -683,7 +711,7 @@ export default function BottomNav() {
           >
                         <RankFrame
               level={levelInfo.level}
-              compact
+              compact={dockDetail !== "full"}
               className="h-full w-full"
               overlay={
                 !open ? (
