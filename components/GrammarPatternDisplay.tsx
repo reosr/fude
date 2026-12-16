@@ -155,26 +155,26 @@ type GrammarPatternDisplayProps = {
 
 // Palet terang agar kontras di latar gelap (±7:1 atau lebih).
 export const GRAMMAR_ROLE_COLORS: Record<GrammarRole, string> = {
-  topic: "#D946EF",
-  predicate: "#FACC15",
-  action: "#4ADE80",
-  object: "#F87171",
-  subject: "#FDA4AF",
-  reason: "#C2703D",
-  destination: "#7DD3FC",
-  location: "#F472B6",
-  method: "#FB923C",
-  time: "#60A5FA",
-  quantity: "#A3E635",
-  adverb: "#22D3EE",
-  relation: "#F0ABFC",
-  question: "#FBBF5C",
+  topic: "var(--g-topic, #D946EF)",
+  predicate: "var(--g-predicate, #FACC15)",
+  action: "var(--g-action, #4ADE80)",
+  object: "var(--g-object, #F87171)",
+  subject: "var(--g-subject, #FDA4AF)",
+  reason: "var(--g-reason, #C2703D)",
+  destination: "var(--g-destination, #7DD3FC)",
+  location: "var(--g-location, #F472B6)",
+  method: "var(--g-method, #FB923C)",
+  time: "var(--g-time, #60A5FA)",
+  quantity: "var(--g-quantity, #A3E635)",
+  adverb: "var(--g-adverb, #22D3EE)",
+  relation: "var(--g-relation, #F0ABFC)",
+  question: "var(--g-question, #FBBF5C)",
   // Penanda pertanyaan: か／ですか memakai pink raspberry yang konsisten.
-  qmark: "#E11D63",
+  qmark: "var(--g-qmark, #E11D63)",
   // Penutup sopan です／でした memakai abu-abu terang agar jelas berbeda dari warna topik.
-  polite: "#E2E8F0",
-  modifier: "#EA580C", // jingga bata pekat: beda dari merah (objek), kuning (keterangan), dan oranye (sarana)
-  complement: "#C084FC", // ungu vivid: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
+  polite: "var(--g-polite, #E2E8F0)",
+  modifier: "var(--g-modifier, #EA580C)", // jingga bata pekat: beda dari merah (objek), kuning (keterangan), dan oranye (sarana)
+  complement: "var(--g-complement, #C084FC)", // ungu vivid: kata yang ditambahkan agar terjemahan Indonesia lebih jelas dan alami
 };
 
 /** Warna kartu per langkah pada "Cara menyusun kalimat"; tiap langkah terlihat berbeda. */
@@ -2319,7 +2319,7 @@ function TransformationTableRow({
               <div
                 key={column}
                 className="min-w-0 space-y-2 rounded-lg border p-2.5"
-                style={{ borderColor: color + "55", backgroundColor: color + "0A" }}
+                style={{ borderColor: `color-mix(in srgb, ${color} 33%, transparent)`, backgroundColor: `color-mix(in srgb, ${color} 4%, transparent)` }}
               >
                 <p className="text-xs font-bold leading-5" style={{ color }}>
                   {formatTransformationGroupLabel(column)}
@@ -2347,7 +2347,7 @@ function TransformationTableRow({
   return (
     <section
       className="w-full space-y-3 rounded-xl border p-3 sm:p-4"
-      style={{ borderColor: color + "55", backgroundColor: color + "0A" }}
+      style={{ borderColor: `color-mix(in srgb, ${color} 33%, transparent)`, backgroundColor: `color-mix(in srgb, ${color} 4%, transparent)` }}
     >
       <h6 className="text-center text-sm font-bold leading-6 md:text-base" style={{ color }}>
         {formatTransformationGroupLabel(label)}

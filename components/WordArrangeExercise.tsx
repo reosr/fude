@@ -249,8 +249,8 @@ function TileFace({
       }
       style={{
         color,
-        borderColor: color + "66",
-        backgroundColor: color + "1F",
+        borderColor: `color-mix(in srgb, ${color} 40%, transparent)`,
+        backgroundColor: `color-mix(in srgb, ${color} 12%, transparent)`,
         boxShadow:
           "inset 0 -2.5px 0 " + color + (markColor ? ", 0 0 0 2px " + markColor : ""),
         animationDelay: popDelay !== undefined ? popDelay + "ms" : undefined,
