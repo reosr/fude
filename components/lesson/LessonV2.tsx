@@ -58,19 +58,22 @@ const cssVar = (name: string, value: number) => ({ [name]: value }) as CSSProper
 /* topik singkat dari pola materi untuk menu bab */
 function topicLabel(g: LearningGrammarEntry, index: number): string {
   const raw = (g.displayPattern ?? g.pattern ?? "").split(/\s*—\s*/)[0];
-  const clean = raw
+  const plain = raw
     .replace(/<[^>]+>/g, "")
     .replace(/【[^】]*】/g, "")
+    .replace(/^(Pengayaan|Ungkapan pendukung|Fondasi[^:：]*)\s*[:：]\s*/i, "");
+  const paren = plain.match(/[（(]([^）)]+)[）)]/)?.[1]?.trim() ?? "";
+  const clean = plain
     .replace(/（[^）]*）/g, "")
     .replace(/\([^)]*\)/g, "")
-    .replace(/^(Pengayaan|Ungkapan pendukung|Fondasi[^:：]*)\s*[:：]\s*/i, "")
     .replace(/Kata Kerja/g, "KK")
     .replace(/Kata Benda/g, "KB")
     .replace(/Kata Sifat/g, "KS")
     .replace(/Kalimat bentuk biasa/g, "Kalimat biasa")
     .replace(/\s+/g, " ")
     .trim();
-  return clean || `Materi ${index + 1}`;
+  const label = clean && paren && clean.length <= 8 && paren.length <= 20 ? `${clean} (${paren})` : clean;
+  return label || `Materi ${index + 1}`;
 }
 
 /* ---------- widget interaktif per materi: tambah baris baru untuk bab lain ---------- */
