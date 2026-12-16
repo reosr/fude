@@ -229,6 +229,12 @@ export default function Flashcard() {
   
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
 
+  // DEBUG sementara: hapus setelah masalah animasi ketemu.
+  useEffect(() => {
+    console.log("[Flashcard] MOUNT");
+    return () => console.log("[Flashcard] UNMOUNT");
+  }, []);
+
   // Muat semua gambar latar lebih awal supaya pergantian kartu/filter tidak
   // menampilkan kotak kosong sebentar ("kedip").
   useEffect(() => {
@@ -545,6 +551,7 @@ useEffect(() => {
     </div>
   );
 
+  if (filteredDeck.length === 0) console.log("[Flashcard] EMPTY STATE", { sourceFilter, deckKey, deckLen: deck.length });
   if (filteredDeck.length === 0) return (
     <>
     {mobileBackControl}
