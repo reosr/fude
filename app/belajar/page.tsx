@@ -723,7 +723,7 @@ const playAudio = () => {
       onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
     />
     <div className="max-w-5xl mx-auto space-y-8 pb-10">
-            <div className="mx-auto mb-2 flex w-full max-w-[calc(52rem+3.5rem)] justify-end">
+            <div className="mb-2 flex justify-end">
         <div className="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
           <BookOpen size={13} className="text-[#B8860B]" />
           <span>{isKanaBab ? (babData?.title ?? "Materi Dasar") : `Bab ${babData?.chapterNumber ?? selectedBab}`}<span className="px-1 text-[#625E58]">/</span>{babData?.level}</span>
