@@ -322,11 +322,18 @@ function Chunks({
         return key === null ? (
           <span key={i} {...common} />
         ) : (
-          <button
+          <span
             key={i}
-            type="button"
+            role="button"
+            tabIndex={0}
             {...common}
             onClick={() => onSel(sel === key ? null : key, s.role ? ROLE_LABEL[s.role] : "")}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                onSel(sel === key ? null : key, s.role ? ROLE_LABEL[s.role] : "");
+              }
+            }}
           />
         );
       })}

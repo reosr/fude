@@ -79,8 +79,8 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 .lv2-row{white-space:pre-wrap}
 .lv2-row.lv2-jp{font:400 1.45rem/2.1 'Shippori Mincho','Yu Mincho',serif}
 .lv2-row.lv2-id{color:var(--mut);margin-top:.1rem;line-height:1.7}
-.lv2-ch{--c:var(--ink);display:inline;background:linear-gradient(var(--c),var(--c)) 0 100%/0 2px no-repeat;border:0;padding:0 .1rem;font:inherit;color:inherit;text-align:inherit;white-space:pre-wrap;cursor:pointer;transition:background-size .7s ease-out,opacity .2s,color .2s;transition-delay:calc(var(--i)*.16s)}
-span.lv2-ch{cursor:default}
+.lv2-ch{--c:var(--ink);display:inline;background:linear-gradient(var(--c),var(--c)) 0 100%/0 2px no-repeat;border:0;padding:0 .08em;font:inherit;color:inherit;text-align:inherit;white-space:pre-wrap;cursor:default;transition:background-size .7s ease-out,opacity .2s,color .2s;transition-delay:calc(var(--i)*.16s)}
+.lv2-ch[role=button]{cursor:pointer}
 .lv2-ex.in .lv2-ch{background-size:100% 2px}
 .lv2-ex.has .lv2-ch:not(.hl){opacity:.35}
 .lv2-ex.has .lv2-ch.hl{color:var(--c)}
