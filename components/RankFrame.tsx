@@ -1528,9 +1528,49 @@ function subscribeVariant(onChange: () => void) {
 }
 
 const getServerVariant = (): RankFrameVariant => DEFAULT_VARIANT;
-
 export function useRankVariant(): RankFrameVariant {
   return useSyncExternalStore(subscribeVariant, readVariant, getServerVariant);
+}
+
+// ---------------------------------------------------------------------------
+// Detail bingkai di dock. "simple" = versi ringkas (bawaan), "full" = efek penuh
+// seperti di halaman profil. Disimpan di browser seperti pilihan sisi dan gaya.
+// ---------------------------------------------------------------------------
+export type RankDockDetail = "simple" | "full";
+
+const DOCK_DETAIL_KEY = "fude-rank-dock-detail";
+const DOCK_DETAIL_EVENT = "fude-rank-dock-detail-change";
+const DEFAULT_DOCK_DETAIL: RankDockDetail = "simple";
+
+function readDockDetail(): RankDockDetail {
+  try {
+    return window.localStorage.getItem(DOCK_DETAIL_KEY) === "full" ? "full" : DEFAULT_DOCK_DETAIL;
+  } catch {
+    return DEFAULT_DOCK_DETAIL;
+  }
+}
+
+export function setRankDockDetail(detail: RankDockDetail) {
+  try {
+    window.localStorage.setItem(DOCK_DETAIL_KEY, detail);
+  } catch {
+    // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
+  }
+  window.dispatchEvent(new Event(DOCK_DETAIL_EVENT));
+}
+
+function subscribeDockDetail(onChange: () => void) {
+  window.addEventListener(DOCK_DETAIL_EVENT, onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    window.removeEventListener(DOCK_DETAIL_EVENT, onChange);
+    window.removeEventListener("storage", onChange);
+  };
+}
+
+const getServerDockDetail = (): RankDockDetail => DEFAULT_DOCK_DETAIL;
+export function useRankDockDetail(): RankDockDetail {
+  return useSyncExternalStore(subscribeDockDetail, readDockDetail, getServerDockDetail);
 }
 
 /**
