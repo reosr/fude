@@ -90,6 +90,17 @@ h1{margin:2px 0 6px;font:800 clamp(26px,5vw,36px)/1.15 var(--sans);letter-spacin
 .rm .bub.me{justify-self:end;background:color-mix(in srgb,var(--c-pola) 16%,var(--surface));border-color:var(--accent)}
 .rm .bub .ja{font-size:18px}.rm .bub small{display:block;color:var(--ink2)}
 .rm .tag{justify-self:start;padding:3px 12px;border-radius:99px;font:700 12px var(--sans);color:#fff;background:var(--pola-fill)}
+
+.rm .df{display:grid;gap:10px;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--bg)}
+.rm .df h3{margin:0;font:800 15px var(--sans)}
+.rm .gr{display:grid;gap:6px;overflow-x:auto}
+.rm .rw{display:grid;grid-template-columns:110px repeat(var(--n),minmax(150px,1fr));gap:6px;align-items:stretch;border-radius:12px;padding:4px;transition:background .2s}
+.rm .rw:hover{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.rm .rw>div{padding:8px 10px;border-radius:10px;background:var(--surface);border:1px solid var(--line);font-size:14px}
+.rm .rw>.lb{background:none;border:0;font:700 12px var(--sans);color:var(--ink2);text-transform:uppercase;letter-spacing:.06em;display:flex;align-items:center}
+.rm .rw.hd>div:not(.lb){font-weight:800;text-align:center;border-color:var(--accent)}
+.rm mark{background:color-mix(in srgb,var(--c-waktu) 38%,transparent);color:inherit;border-radius:6px;padding:0 4px;font-weight:800;box-shadow:0 2px 0 var(--c-waktu)}
+.rm .ja{font-family:var(--ja)}
 @keyframes rmpop{from{opacity:0;transform:translateY(10px) scale(.85)}to{opacity:1;transform:none}}
 @media (max-width:560px){.rm{padding:14px}.rm .stg{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.rm *{animation:none!important;transition:none!important}}
@@ -259,6 +270,9 @@ rt{font-size:10px;color:var(--ink2);font-weight:500}
 <div class="t chips" id="wnC" style="display:flex;gap:8px;flex-wrap:wrap"></div>
 <div id="wnD" style="display:grid;gap:8px" aria-live="polite"></div>
 <details><summary>Kapan jangan pakai?</summary><p>① Kebiasaan atau rutinitas (setiap pagi saya makan roti): pakai bentuk biasa, bukan ところです.<br>② Keadaan yang berlangsung lama atau pengalaman lampau yang sudah lama berlalu: ところです hanya untuk titik waktu sekarang.<br>③ Peristiwa yang terasa baru tapi sudah lewat beberapa hari atau bulan: pakai Vたばかり.</p></details></div>
+<div class="df"><h3>Highlight perbedaan penggunaan</h3>
+<div class="chips" id="dfC" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+<div class="gr" id="dfG"></div><p class="why" id="dfN" style="margin:0"></p></div>
 <div class="bd"><h3>Susun kalimatnya langkah demi langkah</h3>
 <div class="row" id="rmR"></div><p class="tr2" id="rmI"></p>
 <div class="ctl"><button class="pri" id="rmN">Langkah berikutnya</button><button id="rmP">Putar otomatis</button><button id="rmX">Ulangi</button></div></div>
@@ -1183,6 +1197,35 @@ function show(i){const x=W[i];
  $("#wnC").innerHTML=W.map((a,k)=>`<button data-w="${k}" aria-pressed="${k===i}">${a[0]}</button>`).join("");
  $("#wnD").innerHTML=x[2].map((l,k)=>`<div class="bub${l[2]?" me":""}" style="animation-delay:${k*250}ms"><div class="ja" lang="ja">${l[0]}</div><small>${l[1]}</small></div>`).join("")+`<span class="tag">${x[1]}</span><p class="why" style="margin:0">${x[3]}</p>`}
 document.addEventListener("click",e=>{const b=e.target.closest("#wnC button");if(b)show(+b.dataset.w)});
+show(0);
+})();
+</script>
+
+<script>
+(()=>{
+const $=q=>document.querySelector(q);
+const M=[
+{t:"Antar tahap",n:3,h:["Akan","Sedang","Baru saja"],R:[
+["Bentuk",'食べる<mark>ところ</mark>',"食べて<mark>いる</mark>ところ","食べ<mark>た</mark>ところ"],
+["Arti","Baru akan makan","Sedang makan","Baru saja selesai makan"],
+["Jawab untuk","Sudah mulai belum?","Sedang apa?","Barusan ngapain?"],
+["Kata bantu","これから／今から","ちょうど／今","たった今／今"],
+["Tidak cocok bila","Tindakan sudah berjalan","Tindakan belum mulai","Kejadian sudah lama berlalu"]],
+note:"Hanya bentuk kata kerja sebelum ところ yang berubah (bagian yang disorot), dan itulah yang menentukan tahap tindakannya."},
+{t:"ところ vs ばかり",n:2,h:["Vたところ","Vたばかり"],R:[
+["Dasar","Fakta: kejadiannya memang baru selesai","Perasaan pembicara: terasa masih baru"],
+["Rentang waktu","Detik sampai menit lalu","Bisa hari, bulan, bahkan tahun"],
+["Contoh",'今、駅に着い<mark>たところ</mark>です。','先月日本に来<mark>たばかり</mark>です。'],
+["Arti","Saya baru saja tiba di stasiun.","Saya baru bulan lalu datang ke Jepang."],
+["Menerangkan benda","Tidak lazim","Bisa: 買ったばかりの自転車"]],
+note:"Kalau waktunya terasa sangat dekat dengan sekarang, keduanya bisa dipakai. Kalau sudah lewat hari atau bulan tapi masih terasa baru, pakai ばかり."}];
+function show(i){const m=M[i];
+ $("#dfC").innerHTML=M.map((a,k)=>`<button data-d="${k}" aria-pressed="${k===i}">${a.t}</button>`).join("");
+ const row=(c,cls)=>`<div class="rw${cls||""}" style="--n:${m.n}">${c.map((x,k)=>`<div class="${k?"ja-":"lb"}">${x}</div>`).join("")}</div>`;
+ $("#dfG").innerHTML=row(["",...m.h],"hd")+m.R.map(r=>row(r)).join("");
+ $("#dfG").querySelectorAll(".ja-").forEach(e=>{if(/[ぁ-ん一-龥]/.test(e.textContent))e.classList.add("ja")});
+ $("#dfN").textContent=m.note}
+document.addEventListener("click",e=>{const b=e.target.closest("#dfC button");if(b)show(+b.dataset.d)});
 show(0);
 })();
 </script>
