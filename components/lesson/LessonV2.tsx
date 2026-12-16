@@ -393,8 +393,8 @@ export default function LessonV2({
   const [active, setActive] = useState("lv2-vocab");
 
   const nav = useMemo(() => {
-    const items = [{ id: "lv2-vocab", label: "Kosakata" }];
-    babData.grammar.forEach((_, i) => items.push({ id: `lv2-m${i}`, label: `Materi ${i + 1}` }));
+    const items: { id: string; label: string; short?: string }[] = [{ id: "lv2-vocab", label: "Kosakata" }];
+    babData.grammar.forEach((_, i) => items.push({ id: `lv2-m${i}`, label: `Materi ${i + 1}`, short: `M${i + 1}` }));
     if (babData.learningConclusion) items.push({ id: "lv2-end", label: "Ringkasan" });
     return items;
   }, [babData.grammar, babData.learningConclusion]);
@@ -466,7 +466,8 @@ export default function LessonV2({
     e.preventDefault();
     setActive(id);
     const navH = navRef.current?.offsetHeight ?? 48;
-    const to = Math.max(0, target.getBoundingClientRect().top + window.scrollY - navH - 8);
+    const stickyTop = navRef.current ? parseFloat(getComputedStyle(navRef.current).top) || 0 : 0;
+    const to = Math.max(0, target.getBoundingClientRect().top + window.scrollY - navH - stickyTop - 8);
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       window.scrollTo(0, to);
       return;
@@ -492,7 +493,10 @@ export default function LessonV2({
     <article ref={rootRef} className="lv2">
       <nav ref={navRef} className="lv2-nav" aria-label="Bagian bab">
         {nav.map((n) => (
-          <a key={n.id} href={`#${n.id}`} aria-current={active === n.id} onClick={(e) => goTo(e, n.id)}>{n.label}</a>
+          <a key={n.id} href={`#${n.id}`} aria-label={n.label} aria-current={active === n.id} onClick={(e) => goTo(e, n.id)}>
+            <span className={n.short ? "lv2-hide-s" : undefined}>{n.label}</span>
+            {n.short && <span className="lv2-ns" aria-hidden>{n.short}</span>}
+          </a>
         ))}
         <span ref={indRef} className="lv2-ind" aria-hidden />
         <span ref={progRef} className="lv2-prog" />
