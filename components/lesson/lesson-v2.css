@@ -18,7 +18,8 @@
   border-bottom:1px solid var(--line);
   transition:background-color .25s,box-shadow .25s;
   display:flex;gap:1.3rem;overflow-x:auto;scrollbar-width:none}
-.lv2-nav[data-stuck]{background:var(--nav-bg);box-shadow:0 10px 24px -14px rgba(0,0,0,.8)}
+.lv2-nav[data-stuck]{background:var(--nav-bg);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+  box-shadow:0 10px 24px -14px rgba(0,0,0,.8)}
 .lv2-nav::-webkit-scrollbar{display:none}
 .lv2-nav a{flex:none;color:var(--mut);text-decoration:none;font-size:.88rem;line-height:1;padding:1rem 0;transition:color .25s}
 .lv2-ns{display:none}
@@ -172,9 +173,12 @@ span.lv2-ch{cursor:default}
 .lv2-practice section{animation:lv2-swap .5s ease-out}
 
 /* ===== layar kecil: tanpa geser-geser ===== */
-/* di bawah 1280px tombol Kembali & kecepatan (fixed) bisa menimpa menu atas, jadi menu sticky diturunkan di bawahnya */
+/* di bawah 1280px tombol Kembali & kecepatan (fixed) berada di area atas layar. Menu menempel di paling atas dan
+   ikut mencakup baris tombol itu (padding-top), jadi tombol + tab terlihat sebagai satu header.
+   margin-top negatif membuat posisi awalnya tidak berubah; area kosongnya tidak menangkap klik. */
 @media (max-width:79.99rem){
-  .lv2-nav{top:3.75rem}
+  .lv2-nav{margin-top:-3.75rem;padding-top:3.75rem;pointer-events:none}
+  .lv2-nav a{pointer-events:auto}
 }
 /* HP: menu atas muat satu layar (Materi 1 -> M1), sub-tab ditumpuk ke bawah */
 @media (max-width:39.99rem){
@@ -182,8 +186,6 @@ span.lv2-ch{cursor:default}
   .lv2-nav{--b:.7rem;gap:0}
   .lv2-nav a{flex:1 0 auto;text-align:center;font-size:.84rem;padding:1rem .45rem}
   .lv2-nav.lv2-dense a{font-size:.78rem;padding:1rem .3rem}
-  /* saat menempel di atas, area di bawah tombol melayang dibuat solid supaya teks yang tergulir tidak terlihat menembus */
-  .lv2-nav[data-stuck]{box-shadow:0 -3.75rem 0 0 var(--nav-bg),0 10px 24px -14px rgba(0,0,0,.8)}
   .lv2-hide-s{display:none}
   .lv2-ns{display:inline}
 
