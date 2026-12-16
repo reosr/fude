@@ -723,12 +723,12 @@ const playAudio = () => {
       onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
     />
     <div className="max-w-5xl mx-auto space-y-8 pb-10">
-      <div className={`mx-auto flex w-full items-center justify-end gap-3 pt-3 md:justify-between md:pt-0 ${useLessonV2 ? "max-w-4xl mb-5 md:mb-8" : "mb-2"}`}>
+      <div className={`relative mx-auto flex w-full items-center justify-end gap-3 pt-3 md:justify-between md:pt-0 ${useLessonV2 ? "max-w-4xl mb-5 md:mb-8" : "mb-2"}`}>
         <button
           type="button"
           onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
           aria-label="Kembali ke daftar bab"
-          className="fude-back-action fude-desktop-only-back hidden md:inline-flex"
+          className="fude-back-action fude-desktop-only-back hidden md:inline-flex xl:absolute xl:right-full xl:top-1/2 xl:mr-6 xl:-translate-y-1/2"
         >
           <ArrowLeft size={16} className="fude-back-action-icon" />
           <span>Kembali</span>
