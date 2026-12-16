@@ -131,6 +131,8 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
             fill
             sizes="100vw"
             quality={75}
+            loading="eager"
+            fetchPriority="high"
             className="fude-home-hero-image w-full h-full object-cover opacity-40"
           />
           <div className="fude-home-hero-overlay absolute inset-0 bg-gradient-to-r from-[#121110] via-[#121110]/80 to-transparent"></div>
