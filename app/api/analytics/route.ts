@@ -251,6 +251,12 @@ export async function POST(request: Request) {
     return jsonError(403, "ORIGIN_NOT_ALLOWED");
   }
 
+  
+  const userAgent = request.headers.get("user-agent") ?? "";
+  if (!userAgent || BOT_PATTERN.test(userAgent)) {
+    return new Response(null, { status: 204 });
+  }
+
   const contentType = request.headers.get("content-type") ?? "";
   if (!contentType.toLowerCase().startsWith("application/json")) {
     return jsonError(415, "JSON_REQUIRED");
