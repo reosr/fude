@@ -1081,6 +1081,7 @@ html[data-fude-theme="akari"] .fude-translation-practice {
 }
 html[data-fude-theme] .lv2 {
   max-width: calc(52rem + 3.5rem);
+  margin-inline: -1.75rem;
   background: color-mix(in srgb, var(--fude-surface) 40%, transparent);
   border: 1px solid var(--fude-border);
   border-radius: 20px;
