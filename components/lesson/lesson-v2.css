@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap');
+
+.lv2{--ink:#EAE6DD;--mut:#A3A099;--line:#33312E;--gold:#D6AD4F;--red:#E0605F;--t:#A58BD6;--g:#6FB3A8;--o:#7FA8D6;--v:#D6AD4F;
+  max-width:42rem;margin:0 auto;color:var(--ink);font:400 1.02rem/1.85 'Literata',Georgia,serif}
+.lv2 *{box-sizing:border-box}
+.lv2 button{font-family:inherit;color:inherit}
+.lv2 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.lv2 .jp{font-family:'Shippori Mincho','Yu Mincho','Hiragino Mincho ProN',serif}
+
+/* navigasi sticky */
+.lv2-nav{position:sticky;top:0;z-index:20;margin:0 -1rem;padding:0 1rem 0 6.5rem;background:#121110;border-bottom:1px solid var(--line);display:flex;gap:1.3rem;overflow-x:auto;scrollbar-width:none}
+.lv2-nav::-webkit-scrollbar{display:none}
+.lv2-nav a{flex:none;color:var(--mut);text-decoration:none;font-size:.88rem;line-height:1;padding:1rem 0;border-bottom:2px solid transparent}
+.lv2-nav a[aria-current=true]{color:var(--ink);border-color:var(--red)}
+.lv2-prog{display:block;position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
+
+/* kepala bab */
+.lv2-head{padding:2.6rem 0 1.6rem}
+.lv2-no{font:700 6rem/1 'Shippori Mincho',serif;color:transparent;-webkit-text-stroke:1px var(--gold);opacity:.55;margin:0 0 -1.5rem -.2rem}
+.lv2-title{font:700 1.7rem/1.4 'Shippori Mincho',serif;margin:0}
+.lv2-brush{display:block;width:9rem;height:.6rem;margin-top:.5rem}
+.lv2-brush path{stroke:var(--red);fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:160;stroke-dashoffset:160;animation:lv2-draw 1.1s .3s ease-out forwards}
+@keyframes lv2-draw{to{stroke-dashoffset:0}}
+.lv2-lead{border-left:2px solid var(--gold);padding-left:1rem;margin:1.6rem 0 0;color:var(--mut);font-size:.95rem}
+.lv2-lead b{color:var(--ink);font-weight:600}
+
+.lv2-sec{padding-top:2.4rem;margin-top:2.2rem;border-top:1px solid var(--line);scroll-margin-top:3.5rem}
+.lv2-h{font:700 1.3rem/1.5 'Shippori Mincho',serif;margin:0 0 .3rem}
+.lv2-sub{color:var(--mut);font-size:.92rem;margin:0 0 1.2rem}
+.lv2-h3{font:700 1.05rem/1.5 'Shippori Mincho',serif;margin:2rem 0 .4rem}
+
+/* kosakata */
+.lv2-vl{list-style:none;margin:0;padding:0}
+.lv2-vrow{display:grid;grid-template-columns:minmax(6.5rem,8rem) 1fr auto;gap:.2rem .8rem;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:.7rem 0;min-height:44px}
+button.lv2-vrow{cursor:pointer}
+button.lv2-vrow:active{background:rgba(214,173,79,.08)}
+.lv2-vk{font:700 1.2rem/1.5 'Shippori Mincho',serif}
+.lv2-vk small{display:block;font:400 .78rem/1.4 'Literata',serif;color:var(--gold)}
+.lv2-vm{color:var(--ink)}
+.lv2-vi{color:var(--mut);align-self:center}
+.lv2-more>summary{cursor:pointer;color:var(--mut);font-size:.9rem;padding:.6rem 0;min-height:44px}
+
+/* rumus */
+.lv2-rows{margin:1rem 0 .4rem}
+.lv2-frow{display:grid;grid-template-columns:minmax(0,9rem) 1fr;gap:.6rem;align-items:center;padding:.35rem 0;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;transition-delay:calc(var(--i)*.3s)}
+.lv2-rows.in .lv2-frow{opacity:1;transform:none}
+.lv2-flabel{color:var(--mut);font-size:.84rem;line-height:1.4}
+.lv2-chip{display:inline-block;font:700 1.12rem/1.5 'Shippori Mincho',serif;border:1px solid var(--c,var(--line));border-radius:3px;padding:.3rem .8rem;margin:0 .35rem .35rem 0;background:color-mix(in srgb,var(--c,transparent) 12%,transparent)}
+.lv2 [data-f=t]{--c:var(--t)}.lv2 [data-f=g]{--c:var(--g)}.lv2 [data-f=o]{--c:var(--o)}.lv2 [data-f=v]{--c:var(--v)}
+.lv2-full>summary{cursor:pointer;color:var(--mut);font-size:.88rem;padding:.4rem 0;min-height:44px}
+.lv2-full>div{padding:.2rem 0 .6rem;font-size:.95rem;color:var(--mut)}
+
+/* tab penjelasan */
+.lv2-tabs{display:flex;gap:1.2rem;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none;margin-top:1.6rem}
+.lv2-tabs::-webkit-scrollbar{display:none}
+.lv2-tabs button{flex:none;max-width:15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:none;border:0;border-bottom:2px solid transparent;color:var(--mut);font-size:.92rem;padding:.7rem 0;min-height:44px;cursor:pointer}
+.lv2-tabs button[aria-selected=true]{color:var(--ink);border-color:var(--gold)}
+.lv2-pane{padding:1rem 0;animation:lv2-swap .35s ease-out}
+@keyframes lv2-swap{from{opacity:0;transform:translateX(8px)}}
+.lv2-pane p{margin:0 0 .8rem}
+.lv2-pane ul{margin:.4rem 0 0;padding-left:1.1rem}
+
+/* contoh */
+.lv2-ex{padding:1rem 0;border-bottom:1px solid var(--line)}
+.lv2-row{white-space:pre-wrap}
+.lv2-row.lv2-jp{font:400 1.45rem/2.1 'Shippori Mincho','Yu Mincho',serif}
+.lv2-row.lv2-id{color:var(--mut);margin-top:.1rem;line-height:1.7}
+.lv2-ch{--c:var(--ink);display:inline;background:linear-gradient(var(--c),var(--c)) 0 100%/0 2px no-repeat;border:0;padding:0 .1rem;font:inherit;color:inherit;text-align:inherit;white-space:pre-wrap;cursor:pointer;transition:background-size .7s ease-out,opacity .2s,color .2s;transition-delay:calc(var(--i)*.16s)}
+span.lv2-ch{cursor:default}
+.lv2-ex.in .lv2-ch{background-size:100% 2px}
+.lv2-ex.has .lv2-ch:not(.hl){opacity:.35}
+.lv2-ex.has .lv2-ch.hl{color:var(--c)}
+.lv2-tag{min-height:1.5rem;margin:.3rem 0 0;font-size:.84rem;color:var(--mut)}
+.lv2-raw{font-size:1.3rem;line-height:2.1}
+
+/* kesalahan & catatan */
+.lv2-mk{list-style:none;margin:0;padding:0}
+.lv2-mk li{display:flex;gap:.7rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.lv2-mk li::before{content:"✗";color:var(--red);font-weight:600;flex:none}
+.lv2-kp{margin:.6rem 0 0;padding-left:1.1rem}
+.lv2-kp li{padding:.2rem 0}
+.lv2-note{margin:1.2rem 0 0;font-size:.95rem;color:var(--mut)}
+.lv2-note p{margin:0 0 .5rem}
+.lv2-note b{color:var(--ink)}
+
+/* diagram + konjugasi */
+.lv2-dg{width:100%;height:auto;display:block;margin:.6rem 0}
+.lv2-dg circle{fill:none;stroke:var(--mut);stroke-width:1}
+.lv2-dg text{fill:var(--ink);font-family:'Shippori Mincho',serif}
+.lv2-fl{stroke:var(--gold);stroke-width:1.5;stroke-dasharray:5 6;animation:lv2-flow 1s linear infinite}
+@keyframes lv2-flow{to{stroke-dashoffset:-11}}
+.lv2-bk{fill:var(--gold);animation:lv2-bk 3.6s ease-in-out infinite}
+@keyframes lv2-bk{0%{transform:translateX(0);opacity:0}12%{opacity:1}78%{transform:translateX(124px);opacity:1}100%{transform:translateX(136px);opacity:0}}
+.lv2-la,.lv2-lb{font-size:13px;opacity:0;animation:lv2-lab 8s infinite}
+.lv2-lb{animation-delay:4s}
+@keyframes lv2-lab{0%,6%{opacity:0}14%,44%{opacity:1}52%,100%{opacity:0}}
+.lv2-cap{color:var(--mut);font-size:.9rem;margin:0}
+.lv2-cj{width:100%;display:block;text-align:left;background:none;border:1px solid var(--line);border-radius:3px;padding:1.1rem 1rem;margin:1rem 0;cursor:pointer}
+.lv2-cj-g{font-size:.85rem;color:var(--gold);min-height:1.4rem}
+.lv2-cj-w{display:grid;font:700 2.4rem/1.5 'Shippori Mincho',serif;margin:.2rem 0}
+.lv2-cj-w>span{grid-area:1/1;transition:opacity .5s,transform .5s}
+.lv2-cj-w .st{color:var(--mut)}
+.lv2-cj-w .a{opacity:1}.lv2-cj-w .b{opacity:0;transform:translateY(.5em)}
+.lv2-cj-w .b .en{color:var(--red)}
+.lv2-cj.sw .a{opacity:0;transform:translateY(-.5em)}.lv2-cj.sw .b{opacity:1;transform:none}
+.lv2-cj-r{color:var(--mut);font-size:.92rem;min-height:3.2rem;margin:0}
+.lv2-cj-r b{color:var(--red);font-weight:600}
+.lv2-cj small{display:block;margin-top:.4rem;color:var(--mut);font-size:.8rem}
+
+/* hanko */
+.lv2-hk{display:flex;align-items:center;gap:1rem;margin:2rem 0 0;color:var(--mut);font-size:.9rem}
+.lv2-stamp{width:3.4rem;height:3.4rem;flex:none;border:2px solid var(--red);color:var(--red);border-radius:6px;display:grid;place-items:center;font:700 1.8rem 'Shippori Mincho',serif;opacity:0;transform:rotate(-14deg) scale(1.9)}
+.lv2-hk.in .lv2-stamp{animation:lv2-st .5s .2s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes lv2-st{to{opacity:.9;transform:rotate(-8deg) scale(1)}}
+
+.lv2-practice{margin-top:2rem}
+
+@media (prefers-reduced-motion:reduce){
+  .lv2 *{animation:none!important;transition:none!important}
+  .lv2-frow,.lv2-stamp{opacity:1!important;transform:none!important}
+  .lv2-ch{background-size:100% 2px!important}
+  .lv2-brush path{stroke-dashoffset:0}
+  .lv2-bk,.lv2-la{opacity:1}
+}

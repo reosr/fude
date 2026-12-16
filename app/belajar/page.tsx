@@ -16,7 +16,6 @@ import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
 import GrammarPatternDisplay, { GrammarInlineText, type GrammarColorSegment } from "@/components/GrammarPatternDisplay";
 import { getMinnaGrammarVisual } from "@/lib/grammar-visuals";
-import { getPetaSrc } from "@/components/PetaKalimat";
 import AudioButton from "@/components/AudioButton";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import SentencePractice from "@/components/SentencePractice";
@@ -27,6 +26,7 @@ import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
+import LessonV2 from "@/components/lesson/LessonV2";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, formatGrammarNotation } from "@/lib/japanese-text";
 import type {
   GrammarQuizGroup,
@@ -86,6 +86,9 @@ function MobileLearningBackControl({
 // DATA RINGKAS UNTUK PETA BELAJAR
 const allBabs: LearningBabMeta[] = [...babsKana, ...babIndex];
 const MINNA_VOCAB_AUDIO_INDEX = minnaVocabAudioIndexData as Record<string, string>;
+
+// Bab yang memakai tampilan materi baru (LessonV2). Kosongkan array ini untuk kembali ke tampilan lama.
+const LESSON_V2_BABS: number[] = [41];
 
 // PEMUAT CHUNK MATERI SESUAI NOMOR BAB
 async function loadBabChunk(babNumber: number): Promise<LearningBab[]> {
@@ -688,6 +691,7 @@ const playAudio = () => {
       ? loadedBabData
       : null;
 
+  const useLessonV2 = !isKanaBab && !!babData && LESSON_V2_BABS.includes(Number(babData.bab));
   const isHiragana = babMeta?.title?.includes("Hiragana") ?? false;
   const gridLayout = isHiragana
     ? {
@@ -728,6 +732,10 @@ const playAudio = () => {
 
       {babData ? (
         <div className="space-y-8">
+          {useLessonV2 && babData ? (
+            <LessonV2 babData={babData} onPlayVocab={playMinnaVocabAudio} />
+          ) : (
+          <>
           <div className="pb-2">
             <h3 className="text-2xl font-bold text-[#EAE6DD]">{isKanaBab ? babData.title : `Bab ${babData.chapterNumber ?? babData.bab}: ${babData.title}`}</h3>
             <p className="text-xs font-bold text-[#C93438] mt-2 bg-[#C93438]/10 inline-block px-2 py-1 rounded-md border border-[#C93438]/20">{isKanaBab ? "Materi Dasar" : `Level ${babData.level}`}</p>
@@ -1160,7 +1168,7 @@ const playAudio = () => {
                     glossary={(babData.vocab ?? []).map((v) => ({ word: v.kanji, reading: v.kana, meaning: v.meaning }))}
                     dialogue={g.dialogue}
                   />
-                  {!getPetaSrc(g.examples?.[0]?.kanji) && (g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
+                  {(g.nuance || g.memo || g.register || (Array.isArray(g.compare) && g.compare.length > 0) || (Array.isArray(g.mistakes) && g.mistakes.length > 0)) && (
                     <div className="furigana-inline my-3 space-y-3 rounded-lg border border-[#44413D] bg-[#262523]/70 p-4 text-sm leading-relaxed text-[#C7C1B5]">
                       {g.nuance && <p><span className="font-bold text-[#D6AD4F]">Nuansa: </span><GrammarInlineText value={g.nuance} /></p>}
                       {g.memo && <p><span className="font-bold text-[#D6AD4F]">Catatan: </span><GrammarInlineText value={g.memo} /></p>}
@@ -1223,6 +1231,9 @@ const playAudio = () => {
                 </ul>
               )}
             </section>
+          )}
+
+          </>
           )}
 
           <div className="pt-8 border-t border-[#33312E] mt-8">
