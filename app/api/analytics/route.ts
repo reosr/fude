@@ -253,6 +253,7 @@ export async function POST(request: Request) {
 
   
   const userAgent = request.headers.get("user-agent") ?? "";
+  console.log("UA:", userAgent);
   if (!userAgent || BOT_PATTERN.test(userAgent)) {
     return new Response(null, { status: 204 });
   }
