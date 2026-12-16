@@ -1323,7 +1323,7 @@ export default function SentencePractice({
 
   if (!currentExercise) {
     return (
-      <section className="mt-5 rounded-xl border border-[#45413B] bg-[#1A1917] p-4 md:p-5">
+      <section className="fude-translation-practice mt-5 rounded-xl border border-[#45413B] bg-[#1A1917] p-4 md:p-5">
         <h4 className="font-bold text-[#EAE6DD]">Latihan menerjemahkan</h4>
         <p className="mt-2 text-sm leading-6 text-[#A3A099]">
           Contoh pada pola ini belum memiliki pasangan terjemahan dan bacaan yang cukup lengkap untuk dijadikan soal otomatis.
@@ -1335,7 +1335,7 @@ export default function SentencePractice({
   const guide = isLegacyBab1 ? PATTERN_GUIDES[grammarIndex] : undefined;
 
   return (
-    <section className="mt-5 rounded-xl border border-[#B8860B]/30 bg-[#1A1917] p-4 md:p-5">
+    <section className="fude-translation-practice mt-5 rounded-xl border border-[#B8860B]/30 bg-[#1A1917] p-4 md:p-5">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h4 className="font-bold text-[#EAE6DD]">Latihan menerjemahkan</h4>
         <div className="flex flex-wrap items-center gap-2">
