@@ -138,15 +138,20 @@ function DockIcon({ children }: { children: ReactNode }) {
 
 // Angka yang naik/turun halus menuju target (dipakai untuk ring XP).
 // Saat naik level (target lebih kecil dari nilai sekarang), ring mulai lagi dari 0.
-function useAnimatedValue(target: number, duration = 900) {
+// `enabled` false = tahan dulu (data belum dimuat). Nilai pertama langsung dipasang tanpa animasi,
+// jadi ring tidak mengisi dari 0 setiap halaman dimuat ulang.
+function useAnimatedValue(target: number, duration = 900, enabled = true) {
   const [value, setValue] = useState(0);
   const valueRef = useRef(0);
+  const seededRef = useRef(false);
 
   useEffect(() => {
+    if (!enabled) return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let frame = 0;
 
-    if (reduce) {
+    if (reduce || !seededRef.current) {
+      seededRef.current = true;
       frame = requestAnimationFrame(() => {
         valueRef.current = target;
         setValue(target);
@@ -168,7 +173,7 @@ function useAnimatedValue(target: number, duration = 900) {
 
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
-  }, [target, duration]);
+  }, [target, duration, enabled]);
 
   return value;
 }
@@ -295,7 +300,8 @@ export default function BottomNav() {
   const [profile, setProfile] = useState<FudeProfile>({ name: "Pelajar Fude", avatar: "筆" });
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
-  const ringPercent = useAnimatedValue(levelInfo.progressPercent);
+  const [ready, setReady] = useState(false);
+  const ringPercent = useAnimatedValue(levelInfo.progressPercent, 900, ready);
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
   const side = useRankSide();
   const variant = useRankVariant();
@@ -311,11 +317,17 @@ export default function BottomNav() {
   useEffect(() => {
     let active = true;
     let photoUrl: string | null = null;
+    let photoSig: string | null = null;
 
-    const refreshPhoto = async () => {
+    // Foto hanya dibuat ulang bila isinya benar-benar berbeda (atau `force`). Sebelumnya setiap
+    // event profil/XP/storage membuat blob URL baru, sehingga <img> dimuat ulang dan berkedip.
+    const refreshPhoto = async (force = false) => {
       try {
         const blob = await getProfilePhoto();
         if (!active) return;
+        const sig = blob ? `${blob.size}:${blob.type}:${(blob as File).lastModified ?? 0}` : null;
+        if (!force && sig === photoSig) return;
+        photoSig = sig;
         if (photoUrl) URL.revokeObjectURL(photoUrl);
         photoUrl = blob ? URL.createObjectURL(blob) : null;
         setPhotoSrc(photoUrl);
@@ -326,7 +338,7 @@ export default function BottomNav() {
 
     const refreshProfile = () => {
       const next = getFudeProfile();
-      setProfile(next);
+      setProfile((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
       setCurrentTheme(isFudeThemeId(next.themeId) ? next.themeId : "default");
       void refreshPhoto();
     };
@@ -338,16 +350,23 @@ export default function BottomNav() {
       refreshXp();
     };
 
-    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
+    const onPhotoUpdated = () => void refreshPhoto(true);
+    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, onPhotoUpdated);
     window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
     window.addEventListener(XP_UPDATED_EVENT, refreshXp);
     window.addEventListener("storage", refreshAll);
     refreshAll();
 
+    // Tampilkan bulatan setelah data pertama siap (atau maksimal 600 ms), supaya tidak ada
+    // loncatan LV 1 -> LV 2 atau inisial -> foto saat refresh.
+    const readyTimer = window.setTimeout(() => active && setReady(true), 600);
+    void refreshPhoto(true).finally(() => active && setReady(true));
+
     return () => {
       active = false;
+      window.clearTimeout(readyTimer);
       if (photoUrl) URL.revokeObjectURL(photoUrl);
-      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
+      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, onPhotoUpdated);
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
       window.removeEventListener(XP_UPDATED_EVENT, refreshXp);
       window.removeEventListener("storage", refreshAll);
@@ -660,7 +679,7 @@ export default function BottomNav() {
             onClick={toggleHandle}
             onPointerEnter={showTip(profileLabel)}
             onPointerLeave={hideTip}
-            className={HANDLE + (open ? HANDLE_OPEN : HANDLE_CLOSED)}
+            className={HANDLE + (open ? HANDLE_OPEN : HANDLE_CLOSED) + (ready ? "" : " !opacity-0")}
           >
                         <RankFrame
               level={levelInfo.level}
