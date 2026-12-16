@@ -24,7 +24,22 @@ import type {
   LearningGrammarEntry,
   LearningVocabEntry,
 } from "@/data/learning-types";
-import { CAUSATIVE_ROWS, ConjugationDemo, GiveReceiveDiagram, useInView } from "./widgets";
+import {
+  CAUSATIVE_ROWS,
+  CompareBars,
+  ConditionFlow,
+  ConjugationDemo,
+  DirectionDiagram,
+  GiveReceiveDiagram,
+  NAI_ROWS,
+  PermissionCards,
+  PolitenessLadder,
+  POTENTIAL_ROWS,
+  TA_ROWS,
+  TE_ROWS,
+  useInView,
+  VOLITIONAL_ROWS,
+} from "./widgets";
 
 /* ---------- peran tata bahasa → 4 keluarga warna ---------- */
 type Family = "t" | "g" | "o" | "v";
@@ -48,8 +63,44 @@ const cssVar = (name: string, value: number) => ({ [name]: value }) as CSSProper
 
 /* ---------- widget interaktif per materi: tambah baris baru untuk bab lain ---------- */
 function getWidget(bab: number, index: number): ReactNode {
+  if (bab === 5 && index === 0) return <DirectionDiagram />;
+  if (bab === 12 && index === 1) return <CompareBars />;
+  if (bab === 14 && index === 0) return <ConjugationDemo rows={TE_ROWS} />;
+  if (bab === 15 && index === 0) return <PermissionCards />;
+  if (bab === 17 && index === 0) return <ConjugationDemo rows={NAI_ROWS} />;
+  if (bab === 19 && index === 0) return <ConjugationDemo rows={TA_ROWS} />;
+  if (bab === 23 && index === 3) return <ConditionFlow keyword="と" cause="春に なる" effect="桜が 咲きます" />;
+  if (bab === 24 && index === 0) {
+    return (
+      <GiveReceiveDiagram
+        left="友だち"
+        right="私"
+        top="くれます · dari teman"
+        bottom="もらいます · dari saya"
+        ariaLabel="Teman memberikan buku kepada saya. Dari sisi pemberi dipakai くれます, dari sisi penerima dipakai もらいます."
+        caption={<>
+          Barang yang sama, dua sudut pandang. Teman memberi: <span className="jp">友だちが くれます</span>.{" "}
+          Saya menerima: <span className="jp">私は もらいます</span>.
+        </>}
+      />
+    );
+  }
+  if (bab === 25 && index === 0) return <ConditionFlow keyword="たら" cause="時間が あったら" effect="映画を 見ます" />;
+  if (bab === 27 && index === 0) return <ConjugationDemo rows={POTENTIAL_ROWS} />;
+  if (bab === 31 && index === 0) return <ConjugationDemo rows={VOLITIONAL_ROWS} />;
   if (bab === 41 && (index === 0 || index === 1)) return <GiveReceiveDiagram />;
   if (bab === 48 && index === 0) return <ConjugationDemo rows={CAUSATIVE_ROWS} />;
+  if (bab === 49 && index === 0) return <PolitenessLadder mode="sonkeigo" />;
+  if (bab === 50 && index === 0) return <PolitenessLadder mode="kenjougo" />;
+  return null;
+}
+
+function getSubjectOmissionNote(level: string | undefined, babNumber: number): string | null {
+  if (babNumber === 1) return "Di bab pertama, kita sengaja menuliskan 私は (わたしは = saya) supaya kamu bisa melihat dengan jelas siapa topik kalimatnya. Ini bentuk lengkap untuk belajar, bukan berarti 私は harus selalu muncul.";
+  if (babNumber === 2) return "Mulai sekarang, kamu akan melihat kalimat yang tidak menuliskan 私は. Kalau sudah jelas siapa yang sedang berbicara, bahasa Jepang sering menghilangkan topik itu. Terjemahan Indonesia tetap boleh memakai kata “saya”.";
+  if (babNumber === 6) return "Perhatikan: dalam kalimat kegiatan, pelakunya sering tidak disebut lagi bila sudah diketahui dari percakapan. Jadi 食べます bisa berarti “saya makan”, tanpa harus menambahkan 私は.";
+  if (level === "N4" && babNumber === 26) return "Di level N4, kamu akan semakin sering menemukan kalimat yang langsung dimulai dari informasi utama. 私は hanya perlu ditulis bila ingin menegaskan atau membedakan siapa yang melakukan sesuatu.";
+  if (level === "N3" && babNumber === 51) return "Di level N3, penghilangan topik semakin umum. Gunakan konteks, partikel, dan bentuk kata kerja untuk memahami siapa yang melakukan tindakan; jangan otomatis menambahkan 私は jika tidak diperlukan.";
   return null;
 }
 
@@ -387,6 +438,199 @@ function Practice({
   );
 }
 
+/* ---------- bagian tambahan: tabel, dialog, kosakata N3 ---------- */
+function GrammarTable({ table }: { table: NonNullable<LearningGrammarEntry["table"]> }) {
+  if (!table.rows || table.rows.length === 0) return null;
+  return (
+    <div className="lv2-table">
+      {table.title && <p className="lv2-table-title">{table.title}</p>}
+      <table>
+        {table.headers && table.headers.length > 0 && (
+          <thead>
+            <tr>
+              {table.headers.map((h, i) => (
+                <th key={i} dangerouslySetInnerHTML={{ __html: html(h) }} />
+              ))}
+            </tr>
+          </thead>
+        )}
+        <tbody>
+          {table.rows.map((row, ri) => (
+            <tr key={ri}>
+              {row.map((cell, ci) => (
+                <td key={ci} dangerouslySetInnerHTML={{ __html: html(cell) }} />
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {table.note && (
+        <p className="lv2-table-note"><GrammarInlineText value={table.note} className="inline" /></p>
+      )}
+    </div>
+  );
+}
+
+function Dialogue({ turns }: { turns: NonNullable<LearningGrammarEntry["dialogue"]> }) {
+  const [ref, inView] = useInView<HTMLDivElement>(0.25);
+  return (
+    <div ref={ref} className={`lv2-dlg${inView ? " in" : ""}`}>
+      {turns.map((t, i) => (
+        <div key={i} className="lv2-turn" style={cssVar("--i", i)}>
+          <span className="lv2-spk" aria-hidden>{t.speaker}</span>
+          <span className="jp" dangerouslySetInnerHTML={{ __html: html(t.japanese) }} />
+          <small>{t.translation}</small>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function VocabLessons({ babData }: { babData: LearningBabData }) {
+  const lessons = babData.vocabLessons ?? [];
+  if (lessons.length === 0) return null;
+  const vocab = babData.vocab ?? [];
+  return (
+    <section id="lv2-usage" className="lv2-sec">
+      <h2 className="lv2-h jp">Belajar Pemakaian Kosakata</h2>
+      <p className="lv2-sub">Susunan kalimat, kelompok kata, dan pasangan kata yang sering dipakai.</p>
+      {lessons.map((lesson, li) => (
+        <div key={li} className="lv2-vlesson">
+          <h3>{lesson.title}</h3>
+          <p><GrammarInlineText value={lesson.explanation} className="inline" /></p>
+          {lesson.focusWords && lesson.focusWords.length > 0 && (
+            <div className="lv2-chips">
+              {lesson.focusWords.map((word) => {
+                const item = vocab.find((v) => v.kanji === word);
+                return (
+                  <span key={word} className="lv2-chipw">
+                    {word}
+                    {item?.kana && <small>{item.kana}</small>}
+                  </span>
+                );
+              })}
+            </div>
+          )}
+          {lesson.sentencePatterns && lesson.sentencePatterns.length > 0 && (
+            <div className="lv2-vl-block">
+              {lesson.sentencePatterns.map((p, pi) => (
+                <div key={pi}>
+                  <p><b>{p.title}.</b> <GrammarInlineText value={p.formula} className="inline" /></p>
+                  <p><GrammarInlineText value={p.explanation} className="inline" /></p>
+                  {p.example && (
+                    <p>
+                      <span className="jp" dangerouslySetInnerHTML={{ __html: html(p.example) }} />
+                      {p.translation && <><br /><small>{p.translation}</small></>}
+                    </p>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+          {lesson.usageNotes && lesson.usageNotes.length > 0 && (
+            <div className="lv2-note">
+              {lesson.usageNotes.map((n, ni) => (
+                <p key={ni}><b><GrammarInlineText value={n.title} className="inline" />. </b><GrammarInlineText value={n.text} className="inline" /></p>
+              ))}
+            </div>
+          )}
+          {lesson.collocations && lesson.collocations.length > 0 && (
+            <div className="lv2-colloc">
+              <p className="lv2-colh">Pasangan kata yang umum</p>
+              {lesson.collocations.map((item, ci) => (
+                <p key={ci}>
+                  <span className="jp" dangerouslySetInnerHTML={{ __html: html(item.phrase) }} />{" — "}{item.meaning}
+                </p>
+              ))}
+            </div>
+          )}
+          {lesson.examples && lesson.examples.length > 0 && (
+            <>
+              <div className="lv2-vlex">
+                {lesson.examples.map((ex, ei) => (
+                  <div key={ei}>
+                    <p className="jp" dangerouslySetInnerHTML={{ __html: html(ex.kanji) }} />
+                    <p className="lv2-id">{ex.translation}</p>
+                  </div>
+                ))}
+              </div>
+              <div className="lv2-practice">
+                <SentencePractice
+                  key={"n3-vocab-" + (babData.chapterNumber ?? babData.bab) + "-" + li}
+                  grammarIndex={(babData.grammar?.length ?? 0) + li}
+                  grammar={{
+                    pattern: "Latihan kosakata: " + lesson.title,
+                    examples: lesson.examples.map((example) => ({ kanji: example.kanji, id: example.translation })),
+                  }}
+                  chapterGrammar={babData.grammar ?? []}
+                  vocabulary={babData.vocab ?? []}
+                  level={babData.level}
+                  bab={babData.chapterNumber ?? babData.bab}
+                />
+              </div>
+            </>
+          )}
+        </div>
+      ))}
+    </section>
+  );
+}
+
+function SentencePatternsSection({ babData }: { babData: LearningBabData }) {
+  const patterns = babData.sentencePatterns ?? [];
+  if (patterns.length === 0) return null;
+  return (
+    <section className="lv2-sec">
+      <h2 className="lv2-h jp">Pola Kalimat Tambahan</h2>
+      {patterns.map((p, i) => (
+        <div key={i} className="lv2-vlesson">
+          <h3>{p.title}</h3>
+          <p><GrammarInlineText value={p.formula} className="inline" /></p>
+          <p><GrammarInlineText value={p.explanation} className="inline" /></p>
+          {p.example && (
+            <div className="lv2-vlex">
+              <div>
+                <p className="jp" dangerouslySetInnerHTML={{ __html: html(p.example) }} />
+                {p.translation && <p className="lv2-id">{p.translation}</p>}
+              </div>
+            </div>
+          )}
+        </div>
+      ))}
+    </section>
+  );
+}
+
+function ReviewGrammarSection({ babData }: { babData: LearningBabData }) {
+  const list = babData.reviewGrammar ?? [];
+  if (list.length === 0) return null;
+  return (
+    <section className="lv2-sec">
+      <h2 className="lv2-h jp">Penguatan dari Level Sebelumnya</h2>
+      <p className="lv2-sub">Pola yang sudah diperkenalkan sebelumnya dan masih dipakai di bab ini.</p>
+      {list.map((g, i) => (
+        <div key={i} className="lv2-vlesson">
+          <span className="lv2-badge">Fondasi {g.sourceLevel || "sebelumnya"}</span>
+          <h3 dangerouslySetInnerHTML={{ __html: html(g.displayPattern ?? g.pattern) }} />
+          {g.meaning && <p>{g.meaning}</p>}
+          {g.formula && <p className="jp" dangerouslySetInnerHTML={{ __html: html(g.formula) }} />}
+          {g.explanation && <p><GrammarInlineText value={g.explanation} className="inline" /></p>}
+          {g.examples && g.examples.length > 0 && (
+            <div className="lv2-vlex">
+              {g.examples.map((ex, ei) => (
+                <div key={ei}>
+                  <p className="jp" dangerouslySetInnerHTML={{ __html: html(ex.kanji) }} />
+                  {(ex.id ?? ex.translation) && <p className="lv2-id">{ex.id ?? ex.translation}</p>}
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      ))}
+    </section>
+  );
+}
+
 /* ---------- satu materi ---------- */
 function Lesson({ babData, g, index }: { babData: LearningBabData; g: LearningGrammarEntry; index: number }) {
   const visual = useMemo(
@@ -403,14 +647,24 @@ function Lesson({ babData, g, index }: { babData: LearningBabData; g: LearningGr
     <section id={`lv2-m${index}`} className="lv2-sec" data-lv2-section>
       <h2 className="lv2-h jp" dangerouslySetInnerHTML={{ __html: html(pattern) }} />
       {meaning && <p className="lv2-sub">{meaning}</p>}
+      {g.n3Focus && (
+        <p className="lv2-n3note"><b>Fokus N3. </b><GrammarInlineText value={g.n3Focus} className="inline" /></p>
+      )}
 
       {widget}
       <Formula g={g} visual={visual ?? undefined} />
+      {g.table && <GrammarTable table={g.table} />}
       <Explain g={g} />
 
       <h3 className="lv2-h3 jp">Contoh kalimat</h3>
       <p className="lv2-sub">Ketuk satu kata. Pasangannya di terjemahan ikut menyala.</p>
       <Examples g={g} visual={visual ?? undefined} />
+      {g.dialogue && g.dialogue.length > 0 && (
+        <>
+          <h3 className="lv2-h3 jp">Contoh percakapan</h3>
+          <Dialogue turns={g.dialogue} />
+        </>
+      )}
 
       {g.mistakes && g.mistakes.length > 0 && (
         <>
@@ -462,9 +716,10 @@ export default function LessonV2({
   const nav = useMemo(() => {
     const items: { id: string; label: string; short?: string }[] = [{ id: "lv2-vocab", label: "Kosakata" }];
     babData.grammar.forEach((_, i) => items.push({ id: `lv2-m${i}`, label: `Materi ${i + 1}`, short: `M${i + 1}` }));
+    if (babData.vocabLessons?.length) items.push({ id: "lv2-usage", label: "Pemakaian Kosakata", short: "Pakai" });
     if (babData.learningConclusion) items.push({ id: "lv2-end", label: "Ringkasan" });
     return items;
-  }, [babData.grammar, babData.learningConclusion]);
+  }, [babData.grammar, babData.learningConclusion, babData.vocabLessons]);
 
   useEffect(() => {
     const root = rootRef.current;
@@ -560,6 +815,7 @@ export default function LessonV2({
   };
 
   const number = babData.chapterNumber ?? babData.bab;
+  const subjectNote = getSubjectOmissionNote(babData.level, Number(babData.bab));
 
   return (
     <article ref={rootRef} className="lv2">
@@ -590,7 +846,34 @@ export default function LessonV2({
           </div>
         ) : babData.tips ? (
           <div className="lv2-lead"><GrammarInlineText value={babData.tips} className="block" /></div>
-        ) : null}
+        ) : (
+          <div className="lv2-lead"><p>Di bab ini kamu akan mempelajari materi “{babData.title}”.</p></div>
+        )}
+        {babData.learningIntro?.goals && babData.learningIntro.goals.length > 0 && (
+          <ul className="lv2-goals">
+            {babData.learningIntro.goals.map((goal, i) => (
+              <li key={i}><GrammarInlineText value={goal} className="inline" /></li>
+            ))}
+          </ul>
+        )}
+        {subjectNote && (
+          <div className="lv2-note lv2-omission">
+            <p><b>Catatan: topik tidak selalu ditulis. </b><GrammarInlineText value={subjectNote} className="inline" /></p>
+          </div>
+        )}
+        {babData.level === "N3" && (
+          <p className="lv2-n3note">
+            <b>Kenapa pola ini termasuk N3? </b>
+            Fondasi bentuk kamus, bentuk -て/-た/-ない, dan partikel dasar berasal dari N5–N4. Di N3 fokusnya pada fungsi pola: nuansa, hubungan antarklausa, batasan, konsesi, dugaan, dan konteks formal.
+          </p>
+        )}
+        {babData.level !== "N3" && Number(babData.bab) === 1 && (
+          <p className="lv2-n3note">
+            <b>Cara membaca rumus. </b>
+            Bagian dalam [kurung siku] adalah tempat memasukkan kata atau frasa. Tanda + berarti disambungkan, ／ berarti pilihan bentuk, dan → menunjukkan perubahan bentuk kata.{" "}
+            <b>Cara menyusun kalimat lengkap: </b>tambahkan topik, partikel, waktu, tempat, atau objek sesuai fungsi kalimat.
+          </p>
+        )}
       </header>
 
       {babData.vocab.length > 0 && (
@@ -604,6 +887,10 @@ export default function LessonV2({
       {babData.grammar.map((g, i) => (
         <Lesson key={i} babData={babData} g={g} index={i} />
       ))}
+
+      {babData.vocabLessons && babData.vocabLessons.length > 0 && <VocabLessons babData={babData} />}
+      {babData.sentencePatterns && babData.sentencePatterns.length > 0 && <SentencePatternsSection babData={babData} />}
+      {babData.reviewGrammar && babData.reviewGrammar.length > 0 && <ReviewGrammarSection babData={babData} />}
 
       {babData.learningConclusion && (
         <section id="lv2-end" className="lv2-sec">
