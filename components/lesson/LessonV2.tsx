@@ -376,7 +376,7 @@ function ExampleRow({ item }: { item: ExampleItem }) {
         x: x - box.left,
         y: y - box.top,
         c: role ? `var(--${FAMILY[role]})` : undefined,
-        rot: ((id % 3) - 1) * 4,
+        rot: (id * 29) % 40 - 20,
       },
     ]);
   };
@@ -403,18 +403,24 @@ function ExampleRow({ item }: { item: ExampleItem }) {
         {ripples.map((r) => (
           <svg
             key={r.id}
-            className="lv2-ink"
-            viewBox="0 0 140 56"
+            className="lv2-splat"
+            viewBox="0 0 140 140"
             style={{ left: r.x, top: r.y, color: r.c, "--rot": `${r.rot}deg` } as CSSProperties}
             onAnimationEnd={(e) => {
-              if (e.animationName === "lv2-ink-swipe") removeRipple(r.id);
+              if (e.animationName === "lv2-splat-pop") removeRipple(r.id);
             }}
           >
-            <path className="lv2-ink-main" d="M4 30 C20 19 44 15 72 17 C95 18 118 20 136 14 C128 27 108 36 80 37 C54 38 28 39 10 40 C6 37 4 34 4 30 Z" />
-            <path className="lv2-ink-dry" d="M24 14 C42 9 64 8 88 10 C72 15 50 17 30 18 Z" />
-            <circle className="lv2-ink-drop d1" cx="124" cy="42" r="3" />
-            <circle className="lv2-ink-drop d2" cx="136" cy="32" r="1.7" />
-            <path className="lv2-ink-drop d3" d="M16 8 C20 5 25 6 27 10 C23 13 18 13 16 8 Z" />
+            <path d="M70 50 C76 47 82 51 82 57 C89 55 95 60 91 66 C99 68 99 78 91 80 C95 88 87 94 81 90 C79 97 70 98 67 92 C62 98 53 96 53 89 C46 92 39 86 43 79 C36 74 39 65 47 64 C44 56 51 50 58 53 C61 47 66 47 70 50 Z" />
+            <ellipse cx="109" cy="45" rx="7" ry="2.6" transform="rotate(-38 109 45)" />
+            <ellipse cx="101" cy="104" rx="6" ry="2.3" transform="rotate(52 101 104)" />
+            <ellipse cx="36" cy="101" rx="5.5" ry="2.1" transform="rotate(-56 36 101)" />
+            <ellipse cx="29" cy="45" rx="6" ry="2.2" transform="rotate(36 29 45)" />
+            <circle cx="119" cy="67" r="2.8" />
+            <circle cx="111" cy="27" r="2" />
+            <circle cx="73" cy="116" r="2.3" />
+            <circle cx="27" cy="83" r="2.5" />
+            <circle cx="22" cy="21" r="1.7" />
+            <circle cx="86" cy="22" r="1.6" />
           </svg>
         ))}
       </div>

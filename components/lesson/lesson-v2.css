@@ -77,15 +77,9 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 /* contoh */
 .lv2-ex{position:relative;padding:1rem 0;border-bottom:1px solid var(--line)}
 .lv2-ink-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
-.lv2-ink{position:absolute;width:6.6rem;max-width:40vw;height:auto;color:var(--gold);transform:translate(-32%,-50%) rotate(var(--rot,0deg));transform-origin:32% 50%;overflow:visible;opacity:0;animation:lv2-ink-swipe .8s cubic-bezier(.22,.8,.3,1) forwards}
-.lv2-ink-main,.lv2-ink-dry,.lv2-ink-drop{fill:currentColor}
-.lv2-ink-main{opacity:.72}
-.lv2-ink-dry{opacity:.42}
-.lv2-ink-drop{transform-box:fill-box;transform-origin:center;opacity:0;animation:lv2-ink-drop .55s cubic-bezier(.2,.8,.2,1) forwards}
-.lv2-ink .d2{animation-delay:.05s}
-.lv2-ink .d3{animation-delay:.09s}
-@keyframes lv2-ink-swipe{0%{clip-path:inset(-18% 100% -18% 0);opacity:.95}30%{clip-path:inset(-18% -8% -18% 0);opacity:.9}68%{clip-path:inset(-18% -8% -18% 0);opacity:.8}100%{clip-path:inset(-18% -8% -18% 0);opacity:0}}
-@keyframes lv2-ink-drop{0%{opacity:0;transform:scale(.2)}28%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:translateY(3px) scale(1.12)}}
+.lv2-splat{position:absolute;width:6.8rem;max-width:40vw;height:auto;color:var(--gold);translate:-50% -50%;rotate:var(--rot,0deg);transform-origin:50% 50%;overflow:visible;opacity:0;animation:lv2-splat-pop .72s cubic-bezier(.2,.7,.3,1) forwards}
+.lv2-splat path,.lv2-splat ellipse,.lv2-splat circle{fill:currentColor;opacity:.7}
+@keyframes lv2-splat-pop{0%{transform:scale(.14);opacity:0}14%{opacity:.95}48%{transform:scale(1);opacity:.85}72%{opacity:.55}100%{transform:scale(1.1);opacity:0}}
 @keyframes lv2-brushline{from{background-size:0 2px}to{background-size:100% 2px}}
 .lv2-row{white-space:pre-wrap}
 .lv2-row.lv2-jp{font:400 1.45rem/2.1 'Shippori Mincho','Yu Mincho',serif}
