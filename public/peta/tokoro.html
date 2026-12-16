@@ -53,6 +53,39 @@ h1{margin:2px 0 6px;font:800 clamp(26px,5vw,36px)/1.15 var(--sans);letter-spacin
 .lg[aria-pressed=true]{background:var(--rc);color:var(--surface)}
 .lg[aria-pressed=true] i{background:var(--surface)}
 .cap{font:700 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);text-align:center;margin-bottom:8px}
+
+/* Rumus & Penjelasan (interaktif) */
+.rm{display:grid;gap:16px;background:linear-gradient(160deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.rm h2{margin:0;font:800 20px var(--sans)}.rm .sub{margin:2px 0 0;color:var(--ink2)}
+.rm .stg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.rm .stg button{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:12px 10px;text-align:left;transition:transform .2s,border-color .2s,box-shadow .2s}
+.rm .stg button:hover{transform:translateY(-2px)}
+.rm .stg button[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset,0 8px 22px rgba(124,92,240,.25)}
+.rm .stg b{display:block;font-weight:800}.rm .stg small{color:var(--ink2)}
+.rm .trk{position:relative;height:10px;margin:6px 8px;border-radius:99px;background:var(--line)}
+.rm .trk i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,var(--c-waktu),var(--c-pola));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.rm .trk em{position:absolute;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--accent);border:3px solid var(--surface);box-shadow:0 0 0 6px rgba(124,92,240,.25);transition:left .6s cubic-bezier(.2,.8,.2,1)}
+.rm .trk s{position:absolute;top:-22px;font:700 11px var(--sans);color:var(--ink2);text-decoration:none;transform:translateX(-50%);white-space:nowrap}
+.rm .fm{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;padding:18px 10px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.rm .fm .pl{color:var(--ink2);font-weight:800}
+.rm .bk{display:inline-flex;flex-direction:column;align-items:center;padding:8px 14px;border-radius:12px;border:1.5px solid var(--rc);background:color-mix(in srgb,var(--rc) 14%,transparent);animation:rmpop .45s both;animation-delay:calc(var(--i,0)*90ms)}
+.rm .bk b{font:700 20px var(--ja);color:var(--rc)}.rm .bk small{font:600 11px var(--sans);color:var(--ink2)}
+.rm .ex{margin:0;text-align:center}.rm .ex .big{font:700 24px/2 var(--ja)}.rm .ex p{margin:0;color:var(--ink2)}
+.rm .ex rt{font-size:.5em}
+.rm .why{margin:0;padding:12px 14px;border-radius:12px;border-left:4px solid var(--accent);background:var(--bg)}
+.rm .bd{display:grid;gap:10px;padding:14px;border-radius:14px;border:1px dashed var(--line)}
+.rm .bd h3,.rm .cmp h3{margin:0;font:800 15px var(--sans)}
+.rm .row{display:flex;flex-wrap:wrap;gap:8px;min-height:62px;align-items:center;justify-content:center}
+.rm .ctl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.rm .ctl button,.rm .cmp button{border:1px solid var(--line);background:var(--surface2);border-radius:999px;padding:6px 14px;font-weight:600}
+.rm .ctl .pri,.rm .cmp button[aria-pressed=true]{background:var(--pola-fill);border-color:var(--accent);color:#fff}
+.rm .tr2{min-height:24px;text-align:center;color:var(--ink2);font-weight:600}
+.rm .cmp{display:grid;gap:8px}.rm .cmp .t{display:flex;gap:8px;flex-wrap:wrap}
+.rm details{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:10px 14px}
+.rm summary{cursor:pointer;font-weight:700}.rm details p{margin:8px 0 0;color:var(--ink2)}
+@keyframes rmpop{from{opacity:0;transform:translateY(10px) scale(.85)}to{opacity:1;transform:none}}
+@media (max-width:560px){.rm{padding:14px}.rm .stg{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.rm *{animation:none!important;transition:none!important}}
 </style>
 <style>
 .stage{position:relative;padding:4px 0}
@@ -206,6 +239,24 @@ rt{font-size:10px;color:var(--ink2);font-weight:500}
 <h1>Akan, sedang, atau baru saja?</h1>
 <p class="lead">Tiap benang menghubungkan satu blok Jepang dengan kata Indonesia yang mewakilinya. Warna menandai peran kata. Ketuk blok mana pun, putar animasinya, atau coba menghubungkan sendiri di mode Latihan.</p>
 </header>
+<section class="rm" id="rm" aria-labelledby="rmh">
+<div><p class="eyebrow">Rumus &amp; penjelasan</p><h2 id="rmh">ところです: tiga tahap satu tindakan</h2>
+<p class="sub">ところです menunjukkan tahap tindakan pada satu titik waktu: belum dimulai, sedang berlangsung, atau baru selesai. Bentuk kata kerja sebelum ところ menentukan tahapnya.</p></div>
+<div class="stg" id="rmS" role="group" aria-label="Pilih tahap"></div>
+<div class="trk" id="rmT" aria-hidden="true"><i></i><s style="left:0">belum mulai</s><s style="left:50%">berlangsung</s><s style="left:100%">selesai</s><em></em></div>
+<div class="fm" id="rmF" aria-live="polite"></div>
+<div class="ex" id="rmE"></div>
+<p class="why" id="rmW"></p>
+<div class="bd"><h3>Susun kalimatnya langkah demi langkah</h3>
+<div class="row" id="rmR"></div><p class="tr2" id="rmI"></p>
+<div class="ctl"><button class="pri" id="rmN">Langkah berikutnya</button><button id="rmP">Putar otomatis</button><button id="rmX">Ulangi</button></div></div>
+<div class="cmp"><h3>Vたところ atau Vたばかり?</h3><div class="t" id="rmC"></div><p class="why" id="rmCt"></p></div>
+<div style="display:grid;gap:8px">
+<details><summary>Tiga tahap yang berbeda</summary><p>食べるところです berarti baru akan makan. 食べているところです berarti sedang makan. 食べたところです berarti baru saja selesai makan. Perubahan bentuk kata kerja mengubah tahapnya.</p></details>
+<details><summary>Gunakan keterangan waktu</summary><p>これから／今から cocok untuk tahap akan, ちょうど untuk sedang, dan たった今 untuk baru selesai. Jangan menukar bentuk kamus, ている, dan た.</p></details>
+</div>
+</section>
+
 <section class="sec"><h2>Rakit rumusnya</h2>
 <p class="dd">Pilih kata kerja, lalu geser tahap waktunya.</p>
 <div class="chips" id="verbs"></div><div class="tl" id="tl"></div>
@@ -1074,6 +1125,37 @@ document.addEventListener("click",e=>{
  else if(d.next){q=(q+1)%Q.length;quiz()}
 });
 build();quiz();tab(0);
+})();
+</script>
+
+<script>
+(()=>{
+const $=q=>document.querySelector(q),r=(k,t)=>`<ruby>${k}<rt>${t}</rt></ruby>`;
+const ST=[
+{n:"Akan",s:"bentuk kamus",kk:"KK bentuk kamus",ex:r("今","いま")+"から "+r("出","で")+"かけるところです。",id:"Saya baru akan berangkat sekarang.",w:"Vるところ: tindakan segera dimulai dan pembicara belum melakukannya. Sering bersama これから／今から."},
+{n:"Sedang",s:"bentuk ている",kk:"KK bentuk ている",ex:"ちょうど "+r("昼","ひる")+"ご"+r("飯","はん")+"を "+r("食","た")+"べているところです。",id:"Saya sedang makan siang sekarang.",w:"Vているところ: tindakan sedang berjalan tepat saat berbicara. Jangan pakai bentuk kamus untuk ini."},
+{n:"Baru saja",s:"bentuk た",kk:"KK bentuk た",ex:r("今","いま")+"、"+r("駅","えき")+"に "+r("着","つ")+"いたところです。",id:"Saya baru saja tiba di stasiun.",w:"Vたところ: tindakan baru selesai, sangat dekat dengan waktu berbicara."}];
+let s=0;
+function stage(i){s=i;const x=ST[i],p=i*50;
+ $("#rmS").innerHTML=ST.map((a,k)=>`<button data-s="${k}" aria-pressed="${k===i}"><b>${a.n}</b><small>${a.s}</small></button>`).join("");
+ $("#rmT i").style.width=p+"%";$("#rmT em").style.left=p+"%";
+ $("#rmF").innerHTML=`<span class="bk" style="--rc:var(--c-tindakan);--i:0"><b>[${x.kk}]</b><small>tindakan</small></span><span class="pl">+</span><span class="bk" style="--rc:var(--c-pola);--i:1"><b>ところ</b><small>tokoro</small></span><span class="pl">+</span><span class="bk" style="--rc:var(--c-sopan);--i:2"><b>です</b><small>desu</small></span>`;
+ $("#rmE").innerHTML=`<div class="big ja" lang="ja">${x.ex}</div><p>${x.id}</p>`;$("#rmW").textContent=x.w}
+const P=[["これから","waktu","Waktu","mulai sekarang"],["会議が","subjek","Subjek","rapat"],["始まる","tindakan","Kata kerja kamus","dimulai"],["ところ","pola","Pola","tahap: akan"],["です。","sopan","Penutup","sopan"]];
+const TR=["Mulai sekarang...","Rapat...","Rapat dimulai...","Rapat tepat akan dimulai...","Rapat akan segera dimulai."];
+let n=0,tm=null;
+function step(k){n=Math.max(0,Math.min(P.length,k));
+ $("#rmR").innerHTML=P.slice(0,n).map((a,i)=>`<span class="bk" style="--rc:var(--c-${a[1]});--i:${i===n-1?0:-9}"><b lang="ja">${a[0]}</b><small>${a[2]}</small></span>`).join("")||'<span class="pl" style="color:var(--ink2)">Tekan "Langkah berikutnya"</span>';
+ $("#rmI").textContent=n?TR[n-1]:"";$("#rmN").disabled=n>=P.length}
+function stop(){clearInterval(tm);tm=null;$("#rmP").textContent="Putar otomatis"}
+const C=[["Vたところ","Vたところ: benar-benar baru selesai, sangat dekat dengan saat berbicara."],["Vたばかり","Vたばかり: terasa masih baru menurut pembicara, jadi rentang waktunya bisa lebih panjang."]];
+function cmp(i){$("#rmC").innerHTML=C.map((a,k)=>`<button data-c="${k}" aria-pressed="${k===i}">${a[0]}</button>`).join("");$("#rmCt").textContent=C[i][1]}
+document.addEventListener("click",e=>{const b=e.target.closest("#rm button");if(!b)return;const d=b.dataset;
+ if(d.s!=null)stage(+d.s);else if(d.c!=null)cmp(+d.c);
+ else if(b.id==="rmN"){stop();step(n+1)}
+ else if(b.id==="rmX"){stop();step(0)}
+ else if(b.id==="rmP"){if(tm){stop();return}step(0);b.textContent="Berhenti";tm=setInterval(()=>{if(n>=P.length){stop();return}step(n+1)},900)}});
+stage(0);step(0);cmp(0);
 })();
 </script>
 </body></html>
