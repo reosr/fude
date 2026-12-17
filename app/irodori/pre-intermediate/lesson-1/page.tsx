@@ -7,6 +7,7 @@ import type { IrodoriUtterance } from "@/components/IrodoriConversation";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
 import type { IrodoriRating } from "@/lib/irodori-progress";
 import IrodoriPreIntermediateLessonOneClient from "@/components/irodori/IrodoriPreIntermediateLessonOneClient";
+import "../../../profil/fude-profile-themes.css";
 
 
 // Halaman dirender saat request dan tidak memerlukan instant-navigation validation.
@@ -220,7 +221,7 @@ export default function IrodoriPreIntermediateLessonOnePage() {
     <Suspense
       fallback={
         <main className="mx-auto flex min-h-[45vh] max-w-xl items-center justify-center px-5 text-center">
-          <p className="text-sm text-[#A9A398]">Memuat pelajaran...</p>
+          <p className="text-sm text-[rgb(var(--fp-muted))]">Memuat pelajaran...</p>
         </main>
       }
     >

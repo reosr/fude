@@ -19,42 +19,42 @@ export default function IrodoriElementaryOnePage() {
 
   return (
     <main className="fude-irodori-course-list mx-auto max-w-5xl space-y-7 pb-12">
-      <header className="relative isolate overflow-hidden rounded-[28px] border border-[#476C51]/45 bg-gradient-to-br from-[#203428] via-[#1B1917] to-[#171615] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
-        <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[#91B99A]/[0.07]">
+      <header className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-success-border)/0.45)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] via-[rgb(var(--fp-bg))] to-[rgb(var(--fp-bg))] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
+        <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[rgb(var(--fp-success)/0.07)]">
           仕
         </div>
         <div className="relative z-10">
-          <p className="text-[9px] font-black tracking-[0.24em] text-[#9CC5A3]">
+          <p className="text-[9px] font-black tracking-[0.24em] text-[rgb(var(--fp-success))]">
             IRODORI • DASAR 1
           </p>
           <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h1 className="font-mincho text-3xl font-bold text-[#F1EBDD] md:text-4xl">Dasar 1</h1>
-              <p className="mt-1 text-sm font-semibold text-[#A9CDB0]">
+              <h1 className="font-mincho text-3xl font-bold text-[rgb(var(--fp-gold-pale))] md:text-4xl">Dasar 1</h1>
+              <p className="mt-1 text-sm font-semibold text-[rgb(var(--fp-success))]">
                 Tingkat A2 · 18 Pelajaran
               </p>
             </div>
-            <span className="rounded-xl border border-[#8EAE93]/25 bg-[#476C51]/15 px-3 py-2 text-[10px] font-bold text-[#CFE4D2]">
+            <span className="rounded-xl border border-[rgb(var(--fp-success)/0.25)] bg-[rgb(var(--fp-success-border)/0.15)] px-3 py-2 text-[10px] font-bold text-[rgb(var(--fp-success))]">
               {availableCount} dari 18 materi tersedia
             </span>
           </div>
-          <p className="mt-4 max-w-2xl text-sm leading-7 text-[#B6B0A5]">
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-[rgb(var(--fp-text))]">
             Kembangkan kemampuan komunikasi dari tingkat A1 ke A2. Pelajari
             cara bertukar kabar, menjelaskan kegiatan, dan menghadapi situasi
             sehari-hari melalui dialog serta latihan.
           </p>
           <div className="mt-5 max-w-md rounded-xl border border-white/[0.07] bg-black/20 p-3">
             <div className="flex items-center justify-between text-[10px]">
-              <span className="font-semibold text-[#A3A099]">Progres Irodori Dasar 1</span>
-              <span className="font-bold text-[#CFE4D2]">{completedCount}/18 selesai</span>
+              <span className="font-semibold text-[rgb(var(--fp-muted))]">Progres Irodori Dasar 1</span>
+              <span className="font-bold text-[rgb(var(--fp-success))]">{completedCount}/18 selesai</span>
             </div>
-            <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#302D29]">
+            <div className="mt-2 h-2 overflow-hidden rounded-full bg-[rgb(var(--fp-card))]">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-[#426B4C] to-[#A9CDB0] transition-all"
+                className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-success-border))] to-[rgb(var(--fp-success))] transition-all"
                 style={{ width: (completedCount / 18) * 100 + "%" }}
               />
             </div>
-            <p className="mt-2 text-[9px] text-[#817A73]">
+            <p className="mt-2 text-[9px] text-[rgb(var(--fp-muted))]">
               
             </p>
           </div>
@@ -63,10 +63,10 @@ export default function IrodoriElementaryOnePage() {
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.22em] text-[#8EAE93]">
+          <p className="text-[9px] font-black tracking-[0.22em] text-[rgb(var(--fp-success))]">
             MATERI DASAR 1 A2
           </p>
-          <h2 className="mt-1 text-xl font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-xl font-black text-[rgb(var(--fp-gold-pale))]">
             Daftar pelajaran
           </h2>
         </div>
@@ -154,31 +154,31 @@ export default function IrodoriElementaryOnePage() {
             const content = (
               <>
                 <div className="flex items-center justify-between gap-3">
-                  <span className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">
+                  <span className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">
                     PELAJARAN {String(lesson).padStart(2, "0")}
                   </span>
                   {isAvailable ? (
-                    <CheckCircle2 size={17} className={isCompleted ? "text-emerald-300" : "text-[#A9CDB0]"} />
+                    <CheckCircle2 size={17} className={isCompleted ? "text-emerald-300" : "text-[rgb(var(--fp-success))]"} />
                   ) : (
-                    <Lock size={15} className="text-[#746F65]" />
+                    <Lock size={15} className="text-[rgb(var(--fp-dim))]" />
                   )}
                 </div>
-                <h3 className="mt-5 text-base font-black text-[#EAE6DD]">
+                <h3 className="mt-5 text-base font-black text-[rgb(var(--fp-gold-pale))]">
                   {lessonTitle}
                 </h3>
-                <p className="mt-1 text-xs leading-5 text-[#A3A099]">
+                <p className="mt-1 text-xs leading-5 text-[rgb(var(--fp-muted))]">
                   {lessonDescription}
                 </p>
                 <div className="mt-5 flex items-center justify-between gap-2">
                   <span className={"rounded-full border px-2.5 py-1 text-[9px] font-bold " + (
                     isAvailable
-                      ? "border-[#8EAE93]/30 bg-[#476C51]/15 text-[#CFE4D2]"
-                      : "border-white/[0.07] bg-white/[0.03] text-[#817A73]"
+                      ? "border-[rgb(var(--fp-success)/0.3)] bg-[rgb(var(--fp-success-border)/0.15)] text-[rgb(var(--fp-success))]"
+                      : "border-white/[0.07] bg-white/[0.03] text-[rgb(var(--fp-muted))]"
                   )}>
                     {isAvailable ? (isCompleted ? "Selesai" : "Bisa dipelajari") : "Segera hadir"}
                   </span>
                   {isAvailable && (
-                    <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#A9CDB0]">
+                    <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[rgb(var(--fp-success))]">
                       Mulai <BookOpen size={13} />
                     </span>
                   )}
@@ -226,14 +226,14 @@ export default function IrodoriElementaryOnePage() {
                                               ? "/irodori/elementary-1/lesson-17"
                                               : "/irodori/elementary-1/lesson-18"
                 }
-                className="group rounded-2xl border border-[#6E9A75]/35 bg-gradient-to-br from-[#263D2D] to-[#1B1A18] p-5 shadow-lg shadow-black/10 transition-all hover:-translate-y-0.5 hover:border-[#A9CDB0]/60"
+                className="group rounded-2xl border border-[rgb(var(--fp-success)/0.35)] bg-gradient-to-br from-[rgb(var(--fp-card))] to-[rgb(var(--fp-card-deep))] p-5 shadow-lg shadow-black/10 transition-all hover:-translate-y-0.5 hover:border-[rgb(var(--fp-success)/0.6)]"
               >
                 {content}
               </Link>
             ) : (
               <article
                 key={lesson}
-                className="rounded-2xl border border-white/[0.06] bg-[#191817]/80 p-5 opacity-65"
+                className="rounded-2xl border border-white/[0.06] bg-[rgb(var(--fp-bg)/0.8)] p-5 opacity-65"
               >
                 {content}
               </article>
@@ -242,7 +242,7 @@ export default function IrodoriElementaryOnePage() {
         </div>
       </section>
 
-      <p className="rounded-xl border border-white/[0.06] bg-[#1B1A18]/70 p-4 text-xs leading-6 text-[#A9A398]">
+      <p className="rounded-xl border border-white/[0.06] bg-[rgb(var(--fp-card-deep)/0.7)] p-4 text-xs leading-6 text-[rgb(var(--fp-muted))]">
         Pelajaran berikutnya terbuka setelah pelajaran sebelumnya selesai.
         Selesaikan materi, simulasi, praktik, kuis, dan penilaian target komunikasi untuk
         melanjutkan perjalanan belajar.

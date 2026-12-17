@@ -19,38 +19,38 @@ export default function IrodoriStarterPage() {
 
   return (
     <main className="fude-irodori-course-list mx-auto max-w-5xl space-y-7 pb-12">
-      <header className="relative isolate overflow-hidden rounded-[28px] border border-[#79602F]/45 bg-gradient-to-br from-[#302319] via-[#1B1917] to-[#171615] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
-        <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[#D6AD4F]/[0.07]">
+      <header className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold)/0.45)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] via-[rgb(var(--fp-bg))] to-[rgb(var(--fp-bg))] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
+        <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[rgb(var(--fp-gold-soft)/0.07)]">
           入
         </div>
         <div className="relative z-10">
-          <p className="text-[9px] font-black tracking-[0.24em] text-[#D6AD4F]">
+          <p className="text-[9px] font-black tracking-[0.24em] text-[rgb(var(--fp-gold-soft))]">
             IRODORI • PEMULA
           </p>
           <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h1 className="font-mincho text-3xl font-bold text-[#F1EBDD] md:text-4xl">Pemula</h1>
-              <p className="mt-1 text-sm font-semibold text-[#D9B66D]">
+              <h1 className="font-mincho text-3xl font-bold text-[rgb(var(--fp-gold-pale))] md:text-4xl">Pemula</h1>
+              <p className="mt-1 text-sm font-semibold text-[rgb(var(--fp-gold-bright))]">
                 Tingkat A1 · 18 Pelajaran
               </p>
             </div>
-            <span className="rounded-xl border border-[#D6AD4F]/25 bg-[#D6AD4F]/10 px-3 py-2 text-[10px] font-bold text-[#E7D2A1]">
+            <span className="rounded-xl border border-[rgb(var(--fp-gold-soft)/0.25)] bg-[rgb(var(--fp-gold-soft)/0.1)] px-3 py-2 text-[10px] font-bold text-[rgb(var(--fp-gold-bright))]">
               {availableCount} dari 18 materi terbuka
             </span>
           </div>
-          <p className="mt-4 max-w-2xl text-sm leading-7 text-[#B6B0A5]">
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-[rgb(var(--fp-text))]">
             Mulai dari ungkapan paling dasar untuk berkomunikasi dalam
             kehidupan sehari-hari. Pelajari setiap target komunikasi melalui
             contoh, dialog, dan latihan.
           </p>
           <div className="mt-5 max-w-md rounded-xl border border-white/[0.07] bg-black/20 p-3">
             <div className="flex items-center justify-between text-[10px]">
-              <span className="font-semibold text-[#A3A099]">Progres Irodori Pemula</span>
-              <span className="font-bold text-[#E7D2A1]">{completedCount}/18 selesai</span>
+              <span className="font-semibold text-[rgb(var(--fp-muted))]">Progres Irodori Pemula</span>
+              <span className="font-bold text-[rgb(var(--fp-gold-bright))]">{completedCount}/18 selesai</span>
             </div>
-            <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#302D29]">
+            <div className="mt-2 h-2 overflow-hidden rounded-full bg-[rgb(var(--fp-card))]">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-[#92272C] to-[#D6AD4F] transition-all"
+                className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-accent))] to-[rgb(var(--fp-gold-soft))] transition-all"
                 style={{ width: `${(completedCount / 18) * 100}%` }}
               />
             </div>
@@ -61,10 +61,10 @@ export default function IrodoriStarterPage() {
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.22em] text-[#B8860B]">
+          <p className="text-[9px] font-black tracking-[0.22em] text-[rgb(var(--fp-gold))]">
             MATERI PEMULA A1
           </p>
-          <h2 className="mt-1 text-xl font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-xl font-black text-[rgb(var(--fp-gold-pale))]">
             Daftar pelajaran
           </h2>
         </div>
@@ -149,33 +149,33 @@ export default function IrodoriStarterPage() {
             const content = (
               <>
                 <div className="flex items-center justify-between gap-3">
-                  <span className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+                  <span className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
                     PELAJARAN {String(lesson).padStart(2, "0")}
                   </span>
                   {isAvailable ? (
-                    <CheckCircle2 size={17} className={isCompleted ? "text-emerald-300" : "text-[#D9B66D]"} />
+                    <CheckCircle2 size={17} className={isCompleted ? "text-emerald-300" : "text-[rgb(var(--fp-gold-bright))]"} />
                   ) : (
-                    <Lock size={15} className="text-[#746F65]" />
+                    <Lock size={15} className="text-[rgb(var(--fp-dim))]" />
                   )}
                 </div>
-                <h3 className="mt-5 text-base font-black text-[#EAE6DD]">
+                <h3 className="mt-5 text-base font-black text-[rgb(var(--fp-gold-pale))]">
                   {isAvailable ? lessonTitle : `Pelajaran ${lesson}`}
                 </h3>
-                <p className="mt-1 text-xs leading-5 text-[#A3A099]">
+                <p className="mt-1 text-xs leading-5 text-[rgb(var(--fp-muted))]">
                   {isAvailable ? lessonDescription : "Selesaikan pelajaran sebelumnya untuk membuka materi ini."}
                 </p>
                 <div className="mt-5 flex items-center justify-between gap-2">
                   <span
                     className={`rounded-full border px-2.5 py-1 text-[9px] font-bold ${
                       isAvailable
-                        ? "border-[#D6AD4F]/30 bg-[#D6AD4F]/10 text-[#E7D2A1]"
-                        : "border-white/[0.07] bg-white/[0.03] text-[#817A73]"
+                        ? "border-[rgb(var(--fp-gold-soft)/0.3)] bg-[rgb(var(--fp-gold-soft)/0.1)] text-[rgb(var(--fp-gold-bright))]"
+                        : "border-white/[0.07] bg-white/[0.03] text-[rgb(var(--fp-muted))]"
                     }`}
                   >
                     {isAvailable ? (isCompleted ? "Selesai" : "Bisa dipelajari") : "Terkunci"}
                   </span>
                   {isAvailable && (
-                    <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#D9B66D]">
+                    <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[rgb(var(--fp-gold-bright))]">
                       Mulai <BookOpen size={13} />
                     </span>
                   )}
@@ -187,14 +187,14 @@ export default function IrodoriStarterPage() {
               <Link
                 key={lesson}
                 href={`/irodori/starter/lesson-${lesson}`}
-                className="group rounded-2xl border border-[#B8860B]/35 bg-gradient-to-br from-[#382A1B] to-[#1B1A18] p-5 shadow-lg shadow-black/10 transition-all hover:-translate-y-0.5 hover:border-[#D6AD4F]/60"
+                className="group rounded-2xl border border-[rgb(var(--fp-gold)/0.35)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] to-[rgb(var(--fp-card-deep))] p-5 shadow-lg shadow-black/10 transition-all hover:-translate-y-0.5 hover:border-[rgb(var(--fp-gold-soft)/0.6)]"
               >
                 {content}
               </Link>
             ) : (
               <article
                 key={lesson}
-                className="rounded-2xl border border-white/[0.06] bg-[#191817]/80 p-5 opacity-65"
+                className="rounded-2xl border border-white/[0.06] bg-[rgb(var(--fp-bg)/0.8)] p-5 opacity-65"
               >
                 {content}
               </article>
@@ -203,7 +203,7 @@ export default function IrodoriStarterPage() {
         </div>
       </section>
 
-      <p className="rounded-xl border border-white/[0.06] bg-[#1B1A18]/70 p-4 text-xs leading-6 text-[#A9A398]">
+      <p className="rounded-xl border border-white/[0.06] bg-[rgb(var(--fp-card-deep)/0.7)] p-4 text-xs leading-6 text-[rgb(var(--fp-muted))]">
         Selesaikan satu pelajaran untuk membuka pelajaran berikutnya secara otomatis.
       </p>
     </main>

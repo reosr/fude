@@ -19,42 +19,42 @@ export default function IrodoriElementaryTwoPage() {
 
   return (
     <main className="fude-irodori-course-list mx-auto max-w-5xl space-y-7 pb-12">
-      <header className="relative isolate overflow-hidden rounded-[28px] border border-[#486C91]/45 bg-gradient-to-br from-[#20364C] via-[#1B1917] to-[#171615] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
-        <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[#A9C9E8]/[0.07]">
+      <header className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-info-border)/0.45)] bg-gradient-to-br from-[rgb(var(--fp-info-card))] via-[rgb(var(--fp-bg))] to-[rgb(var(--fp-bg))] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
+        <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[rgb(var(--fp-info)/0.07)]">
           人
         </div>
         <div className="relative z-10">
-          <p className="text-[9px] font-black tracking-[0.24em] text-[#A9C9E8]">
+          <p className="text-[9px] font-black tracking-[0.24em] text-[rgb(var(--fp-info))]">
             IRODORI • DASAR 2
           </p>
           <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h1 className="font-mincho text-3xl font-bold text-[#F1EBDD] md:text-4xl">Dasar 2</h1>
-              <p className="mt-1 text-sm font-semibold text-[#A9C9E8]">
+              <h1 className="font-mincho text-3xl font-bold text-[rgb(var(--fp-gold-pale))] md:text-4xl">Dasar 2</h1>
+              <p className="mt-1 text-sm font-semibold text-[rgb(var(--fp-info))]">
                 Tingkat A2 · 18 Pelajaran
               </p>
             </div>
-            <span className="rounded-xl border border-[#86A9D0]/25 bg-[#486C91]/15 px-3 py-2 text-[10px] font-bold text-[#D8E8F8]">
+            <span className="rounded-xl border border-[rgb(var(--fp-info)/0.25)] bg-[rgb(var(--fp-info-border)/0.15)] px-3 py-2 text-[10px] font-bold text-[rgb(var(--fp-info))]">
               {availableCount} dari 18 materi tersedia
             </span>
           </div>
-          <p className="mt-4 max-w-2xl text-sm leading-7 text-[#B6B0A5]">
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-[rgb(var(--fp-text))]">
             Perluas kemampuan bahasa Jepang untuk berinteraksi dengan orang baru,
             menjelaskan pengalaman, memahami situasi sehari-hari, dan
             menyampaikan informasi dengan lebih terperinci.
           </p>
           <div className="mt-5 max-w-md rounded-xl border border-white/[0.07] bg-black/20 p-3">
             <div className="flex items-center justify-between text-[10px]">
-              <span className="font-semibold text-[#A3A099]">Progres Irodori Dasar 2</span>
-              <span className="font-bold text-[#D8E8F8]">{completedCount}/18 selesai</span>
+              <span className="font-semibold text-[rgb(var(--fp-muted))]">Progres Irodori Dasar 2</span>
+              <span className="font-bold text-[rgb(var(--fp-info))]">{completedCount}/18 selesai</span>
             </div>
-            <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#302D29]">
+            <div className="mt-2 h-2 overflow-hidden rounded-full bg-[rgb(var(--fp-card))]">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-[#486C91] to-[#A9C9E8] transition-all"
+                className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-info-border))] to-[rgb(var(--fp-info))] transition-all"
                 style={{ width: (completedCount / 18) * 100 + "%" }}
               />
             </div>
-            <p className="mt-2 text-[9px] text-[#817A73]">
+            <p className="mt-2 text-[9px] text-[rgb(var(--fp-muted))]">
               
             </p>
           </div>
@@ -63,13 +63,13 @@ export default function IrodoriElementaryTwoPage() {
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.22em] text-[#A9C9E8]">
+          <p className="text-[9px] font-black tracking-[0.22em] text-[rgb(var(--fp-info))]">
             MATERI DASAR 2 A2
           </p>
-          <h2 className="mt-1 text-xl font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-xl font-black text-[rgb(var(--fp-gold-pale))]">
             Daftar pelajaran
           </h2>
-          <p className="mt-1 text-xs leading-6 text-[#A9A398]">
+          <p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">
             Pelajaran 1–18 tersedia secara berurutan. Setiap pelajaran baru terbuka
             setelah pelajaran sebelumnya selesai.
           </p>
@@ -158,31 +158,31 @@ export default function IrodoriElementaryTwoPage() {
             const card = (
               <div className={"relative isolate h-full overflow-hidden rounded-2xl border p-4 shadow-lg shadow-black/10 transition-all " + (
                 isAvailable
-                  ? "border-[#86A9D0]/20 bg-gradient-to-br from-[#20364C]/50 to-[#191817] hover:-translate-y-0.5 hover:border-[#86A9D0]/50"
-                  : "border-white/[0.07] bg-[#191817]/80 opacity-65"
+                  ? "border-[rgb(var(--fp-info)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-info-card)/0.5)] to-[rgb(var(--fp-bg))] hover:-translate-y-0.5 hover:border-[rgb(var(--fp-info)/0.5)]"
+                  : "border-white/[0.07] bg-[rgb(var(--fp-bg)/0.8)] opacity-65"
               )}>
                 <div className="flex items-center justify-between gap-3">
-                  <span className="text-[9px] font-black tracking-[0.2em] text-[#A9C9E8]">
+                  <span className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-info))]">
                     PELAJARAN {String(lesson).padStart(2, "0")}
                   </span>
                   {isAvailable ? (
-                    <CheckCircle2 size={17} className={isCompleted ? "text-emerald-300" : "text-[#A9C9E8]"} />
+                    <CheckCircle2 size={17} className={isCompleted ? "text-emerald-300" : "text-[rgb(var(--fp-info))]"} />
                   ) : (
-                    <Lock size={15} className="text-[#746F65]" />
+                    <Lock size={15} className="text-[rgb(var(--fp-dim))]" />
                   )}
                 </div>
-                <h3 className="mt-5 text-base font-black text-[#EAE6DD]">{title}</h3>
-                <p className="mt-2 text-xs leading-5 text-[#A3A099]">{description}</p>
+                <h3 className="mt-5 text-base font-black text-[rgb(var(--fp-gold-pale))]">{title}</h3>
+                <p className="mt-2 text-xs leading-5 text-[rgb(var(--fp-muted))]">{description}</p>
                 <div className="mt-5 flex items-center justify-between gap-2">
                   <span className={"rounded-full border px-2.5 py-1 text-[9px] font-bold " + (
                     isAvailable
-                      ? "border-[#86A9D0]/30 bg-[#486C91]/15 text-[#D8E8F8]"
-                      : "border-white/[0.07] bg-white/[0.03] text-[#817A73]"
+                      ? "border-[rgb(var(--fp-info)/0.3)] bg-[rgb(var(--fp-info-border)/0.15)] text-[rgb(var(--fp-info))]"
+                      : "border-white/[0.07] bg-white/[0.03] text-[rgb(var(--fp-muted))]"
                   )}>
                     {isAvailable ? (isCompleted ? "Selesai" : "Bisa dipelajari") : "Terkunci"}
                   </span>
                   {isAvailable && (
-                    <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#A9C9E8]">
+                    <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[rgb(var(--fp-info))]">
                       {isCompleted ? "Buka lagi" : "Mulai"} <BookOpen size={13} />
                     </span>
                   )}
@@ -191,7 +191,7 @@ export default function IrodoriElementaryTwoPage() {
             );
 
             return isAvailable ? (
-              <Link key={lesson} href={lesson === 1 ? "/irodori/elementary-2/lesson-1" : lesson === 2 ? "/irodori/elementary-2/lesson-2" : lesson === 3 ? "/irodori/elementary-2/lesson-3" : lesson === 4 ? "/irodori/elementary-2/lesson-4" : lesson === 5 ? "/irodori/elementary-2/lesson-5" : lesson === 6 ? "/irodori/elementary-2/lesson-6" : lesson === 7 ? "/irodori/elementary-2/lesson-7" : lesson === 8 ? "/irodori/elementary-2/lesson-8" : lesson === 9 ? "/irodori/elementary-2/lesson-9" : lesson === 10 ? "/irodori/elementary-2/lesson-10" : lesson === 11 ? "/irodori/elementary-2/lesson-11" : lesson === 12 ? "/irodori/elementary-2/lesson-12" : lesson === 13 ? "/irodori/elementary-2/lesson-13" : lesson === 14 ? "/irodori/elementary-2/lesson-14" : lesson === 15 ? "/irodori/elementary-2/lesson-15" : lesson === 16 ? "/irodori/elementary-2/lesson-16" : lesson === 17 ? "/irodori/elementary-2/lesson-17" : "/irodori/elementary-2/lesson-18"} className="block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A9C9E8]">
+              <Link key={lesson} href={lesson === 1 ? "/irodori/elementary-2/lesson-1" : lesson === 2 ? "/irodori/elementary-2/lesson-2" : lesson === 3 ? "/irodori/elementary-2/lesson-3" : lesson === 4 ? "/irodori/elementary-2/lesson-4" : lesson === 5 ? "/irodori/elementary-2/lesson-5" : lesson === 6 ? "/irodori/elementary-2/lesson-6" : lesson === 7 ? "/irodori/elementary-2/lesson-7" : lesson === 8 ? "/irodori/elementary-2/lesson-8" : lesson === 9 ? "/irodori/elementary-2/lesson-9" : lesson === 10 ? "/irodori/elementary-2/lesson-10" : lesson === 11 ? "/irodori/elementary-2/lesson-11" : lesson === 12 ? "/irodori/elementary-2/lesson-12" : lesson === 13 ? "/irodori/elementary-2/lesson-13" : lesson === 14 ? "/irodori/elementary-2/lesson-14" : lesson === 15 ? "/irodori/elementary-2/lesson-15" : lesson === 16 ? "/irodori/elementary-2/lesson-16" : lesson === 17 ? "/irodori/elementary-2/lesson-17" : "/irodori/elementary-2/lesson-18"} className="block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--fp-info))]">
                 {card}
               </Link>
             ) : (
@@ -201,8 +201,8 @@ export default function IrodoriElementaryTwoPage() {
         </div>
       </section>
 
-      <p className="rounded-2xl border border-[#486C91]/20 bg-[#202A35]/70 p-4 text-xs leading-6 text-[#A9A398]">
-        <span className="font-bold text-[#A9C9E8]">Catatan:</span> Dasar 2
+      <p className="rounded-2xl border border-[rgb(var(--fp-info-border)/0.2)] bg-[rgb(var(--fp-card-deep)/0.7)] p-4 text-xs leading-6 text-[rgb(var(--fp-muted))]">
+        <span className="font-bold text-[rgb(var(--fp-info))]">Catatan:</span> Dasar 2
         adalah jalur A2 tersendiri setelah Dasar 1. Progres pelajaran di
         jalur ini tidak mengubah progres Minna no Nihongo atau JLPT.
       </p>
