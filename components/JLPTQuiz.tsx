@@ -1363,7 +1363,7 @@ export default function JLPTQuiz({
 
                           {section.id === "listening" && question.dialogue && question.dialogue.length > 0 && (
                             <div className="mb-4 rounded-lg border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.5)] p-3">
-                              <p className="mb-2 text-xs font-bold text-[#B8860B">
+                              <p className="mb-2 text-xs font-bold text-[rgb(var(--fp-gold))]">
                                 TRANSKRIP AUDIO
                               </p>
                               <div className="space-y-2">

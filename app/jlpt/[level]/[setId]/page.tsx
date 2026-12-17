@@ -5,6 +5,7 @@ import { useParams, useRouter } from "next/navigation";
 import JLPTQuiz from "../../../../components/JLPTQuiz";
 import jlptIndex from "../../../../data/jlpt-index.json";
 import type { JLPTLevelIndex, JLPTSetData } from "../../../../data/jlpt-types";
+import "../../../../app/profil/fude-profile-themes.css";
 
 export default function JLPTTestPage() {
   const params = useParams();
@@ -125,7 +126,7 @@ export default function JLPTTestPage() {
   }
 
   return (
-    <div className="max-w-4xl mx-auto pb-10">
+    <div className="fude-jlpt-page relative max-w-4xl mx-auto pb-10">
       <JLPTQuiz
         testSet={testSet}
         onBack={() => router.push(`/jlpt/${level}`)}

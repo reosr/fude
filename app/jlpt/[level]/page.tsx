@@ -223,18 +223,32 @@ export default function JLPTLevelPage() {
   ).length;
 
   return (
-    <div className="max-w-4xl mx-auto space-y-6 pb-10">
+    <div className="fude-jlpt-page relative max-w-4xl mx-auto space-y-6 pb-10">
       {/* Header */}
-      <div className="border-b border-[rgb(var(--fp-line)/0.10)] pb-6">
+<header
+        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.16), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.09), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)",
+        }}
+      >
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-3 right-4 select-none font-serif text-[104px] leading-none text-[rgb(var(--fp-gold)/0.10)]"
+        >
+          {level}
+        </span>
+        <div className="relative">
+        <p className="text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">FUDE • SIMULASI JLPT</p>
         <div className="flex items-center gap-3 mb-2">
-          <Trophy className="text-[rgb(var(--fp-gold))]" size={28} />
+          <Trophy className="text-[rgb(var(--fp-gold-bright))]" size={28} />
 
           <h2 className="text-3xl font-bold text-[rgb(var(--fp-text))]">
             Simulasi JLPT {level}
           </h2>
         </div>
 
-        <p className="text-[rgb(var(--fp-muted))] text-sm leading-relaxed">
+        <p className="mt-2 max-w-3xl text-[rgb(var(--fp-muted))] text-sm leading-relaxed">
           Pilih set ujian di bawah ini. Soal dikelompokkan menjadi Kosakata,
           Tata Bahasa, Membaca, dan Mendengar. Untuk N5 dan N4, timer mengikuti
           tiga sesi JLPT: Kosakata, Tata Bahasa + Membaca, lalu Mendengar.
@@ -248,7 +262,7 @@ export default function JLPTLevelPage() {
         )}
 
         {sets.length > 0 && (
-          <div className="mt-5 bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-line)/0.10)] rounded-xl p-4">
+          <div className="mt-5 bg-[rgb(var(--fp-card-raised)/0.7)] border border-[rgb(var(--fp-gold)/0.2)] rounded-2xl p-4">
             <div className="flex flex-wrap justify-between gap-2 text-sm">
               <span className="text-[rgb(var(--fp-muted))]">
                 Set diselesaikan
@@ -275,7 +289,8 @@ export default function JLPTLevelPage() {
             </p>
           </div>
         )}
-      </div>
+        </div>
+      </header>
 
       {/* List Set Ujian */}
       <div className="space-y-4">
@@ -320,7 +335,7 @@ export default function JLPTLevelPage() {
               <Link
                 key={set.id}
                 href={`/jlpt/${level}/${set.id}`}
-                className="w-full block text-left bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-line)/0.10)] hover:border-[rgb(var(--fp-accent))] rounded-2xl p-6 transition-all group"
+                className="w-full block text-left bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-gold-dark)/0.4)] hover:border-[rgb(var(--fp-gold)/0.55)] hover:shadow-[0_18px_50px_rgba(0,0,0,0.35),0_0_34px_rgb(var(--fp-gold)/0.14)] rounded-[24px] p-6 transition-all duration-500 group"
               >
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                   <div className="flex-1">

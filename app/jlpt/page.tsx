@@ -126,19 +126,34 @@ export default function JLPTPage() {
   }, []);
 
   return (
-    <div className="mx-auto max-w-6xl space-y-6 pb-10">
-      <div className="border-b border-[rgb(var(--fp-line)/0.10)] pb-6">
-        <div className="mb-2 flex items-center gap-3">
-          <Trophy className="text-[rgb(var(--fp-gold))]" size={28} />
-          <h2 className="text-3xl font-bold text-[rgb(var(--fp-text))]">
+    <div className="fude-jlpt-page relative mx-auto max-w-6xl space-y-6 pb-10">
+<header
+        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.16), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.09), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)",
+        }}
+      >
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-3 right-4 select-none font-serif text-[104px] leading-none text-[rgb(var(--fp-gold)/0.10)]"
+        >
+          試
+        </span>
+        <div className="relative">
+        <p className="text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">FUDE • LATIHAN UJIAN</p>
+        <div className="mt-1 flex items-center gap-3">
+          <Trophy className="text-[rgb(var(--fp-gold-bright))]" size={26} />
+          <h2 className="text-2xl font-black text-[rgb(var(--fp-text))] md:text-3xl">
             Latihan Soal JLPT
           </h2>
         </div>
-        <p className="text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
           Pilih level yang ingin kamu latih. Setiap level memiliki kumpulan soal
           Kosakata, Tata Bahasa, Membaca, dan Mendengar.
         </p>
-      </div>
+        </div>
+      </header>
 
       {isLoading ? (
         <div className="py-16 text-center text-sm text-[rgb(var(--fp-muted))]">
