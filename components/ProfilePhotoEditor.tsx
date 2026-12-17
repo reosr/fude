@@ -402,7 +402,7 @@ export default function ProfilePhotoEditor({
               </div>
             )}
 
-            {imageUrl && !ready && (
+            {imageUrl && !ready && !loadFailed && (         // ⬅️ tambah && !loadFailed
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 text-xs text-[rgb(var(--fp-muted))]">
                 <span className="fpe-spin h-5 w-5 rounded-full border-2 border-[rgb(var(--fp-gold)/0.25)] border-t-[rgb(var(--fp-gold-bright))]" />
                 Memuat foto...
