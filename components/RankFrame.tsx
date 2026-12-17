@@ -4,7 +4,6 @@ import {
   useEffect,
   useId,
   useMemo,
-  useRef,
   useSyncExternalStore,
   type CSSProperties,
   type ReactNode,
@@ -407,250 +406,57 @@ const RANK_FRAME_CSS = `
 :root[data-fude-theme="akari"] .rf-c-deco { filter: brightness(0.86) saturate(1.45); }
 `;
 
-// ---------------------------------------------------------------------------
-// Asesoris generasi baru. Semua memakai koordinat yang sama: (0,0) = tengah foto,
-// jari-jari bingkai = 50, y ke bawah.
-// ---------------------------------------------------------------------------
-const NEXT_CSS = `
-@keyframes rf-n-flap { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(4deg); } }
-@keyframes rf-n-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2.5px); } }
-@keyframes rf-n-glow { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-.rf-n-flap { animation: rf-n-flap 4.6s ease-in-out infinite; transform-origin: 0px 0px; }
-.rf-n-bob { animation: rf-n-bob 3.8s ease-in-out infinite; }
-.rf-n-glow { animation: rf-n-glow 2.6s ease-in-out infinite; }
-@media (prefers-reduced-motion: reduce) { .rf-n-flap, .rf-n-bob, .rf-n-glow { animation: none !important; } }
-`;
+function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
+  const fill =
+    kind === "gold"
+      ? "url(#rf-crown-gold)"
+      : kind === "dark"
+        ? "url(#rf-crown-dark)"
+        : "url(#rf-crown-royal)";
 
-function NextLayer({ children, top = false }: { children: ReactNode; top?: boolean }) {
   return (
     <svg
+      viewBox="0 0 24 14"
       aria-hidden
-      viewBox="-150 -150 300 300"
-      className={"pointer-events-none absolute overflow-visible" + (top ? " z-10" : "")}
-      style={{ left: "-100%", top: "-100%", width: "300%", height: "300%", maxWidth: "none" }}
+      className="rf-crown pointer-events-none absolute left-1/2 z-10 drop-shadow-[0_1px_3px_rgba(0,0,0,0.65)]"
+      style={{ width: "34%", top: "-15%", transform: "translate(-50%, 0)" }}
     >
-      <style>{NEXT_CSS}</style>
-      {children}
+      <defs>
+        <linearGradient id="rf-crown-gold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#fff3b0" />
+          <stop offset="55%" stopColor="#f4b73a" />
+          <stop offset="100%" stopColor="#a8710f" />
+        </linearGradient>
+        <linearGradient id="rf-crown-royal" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#ffffff" />
+          <stop offset="40%" stopColor="#ffe28a" />
+          <stop offset="75%" stopColor="#f4b73a" />
+          <stop offset="100%" stopColor="#c98a14" />
+        </linearGradient>
+        <linearGradient id="rf-crown-dark" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#3a3a46" />
+          <stop offset="100%" stopColor="#08080b" />
+        </linearGradient>
+      </defs>
+      {kind === "dark" ? (
+        <>
+          <path d="M2 12.5 L2 2 L7 8 L12 0.4 L17 8 L22 2 L22 12.5 Z" fill={fill} stroke="rgba(255,70,90,0.85)" strokeWidth="0.6" strokeLinejoin="round" />
+          <circle cx="12" cy="7.6" r="1.7" fill="#ff2d46" stroke="#ffd0d6" strokeWidth="0.35" />
+          <circle cx="2" cy="2" r="0.9" fill="#ff2d46" />
+          <circle cx="22" cy="2" r="0.9" fill="#ff2d46" />
+        </>
+      ) : (
+        <>
+          <path d="M2 12.5 L3 3 L8 8 L12 1 L16 8 L21 3 L22 12.5 Z" fill={fill} stroke="rgba(0,0,0,0.35)" strokeWidth="0.5" strokeLinejoin="round" />
+          <circle cx="3" cy="3" r="1.2" fill="#fff" />
+          <circle cx="12" cy="1.2" r="1.3" fill="#fff" />
+          <circle cx="21" cy="3" r="1.2" fill="#fff" />
+        </>
+      )}
+      {kind === "royal" && (
+        <circle cx="12" cy="7.4" r="1.6" fill="#e63946" stroke="#fff" strokeWidth="0.35" />
+      )}
     </svg>
-  );
-}
-
-const useSvgId = () => "rfn" + useId().replace(/[^a-zA-Z0-9]/g, "");
-
-/** Sayap iblis: bilah kristal obsidian yang melayang terpisah, bertepi energi. */
-function ShadowWings({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 }) {
-  const id = useSvgId();
-  const pair = (count: number, size: number, base: number, spread: number) =>
-    [1, -1].map((side) => (
-      <g key={side} transform={`scale(${side},1)`}>
-        <g className="rf-n-flap">
-          {Array.from({ length: count }, (_, i) => {
-            const u = i / (count - 1);
-            const len = size * (1 - 0.48 * u);
-            const w = len * 0.115;
-            return (
-              <g key={i} transform={`rotate(${base + spread * u}) translate(${-(51 + 5 * Math.sin(u * 3))},0)`}>
-                <g className="rf-n-bob" style={{ animationDelay: `${-i * 0.45}s` }}>
-                  <path d={`M0 0 L${-len * 0.28} ${-w} L${-len} 0 L${-len * 0.22} ${w * 0.8} Z`} fill={`url(#${id}b)`} stroke={`rgb(${i % 2 ? a : c})`} strokeWidth="0.9" strokeLinejoin="round" />
-                  <path d={`M0 0 L${-len * 0.28} ${-w} L${-len} 0 Z`} fill={`rgba(${c},0.28)`} />
-                  <path className="rf-n-glow" style={{ animationDelay: `${-i * 0.3}s` }} d={`M${-len * 0.08} 0 L${-len * 0.9} 0`} stroke={`rgb(${hot})`} strokeWidth="1" strokeLinecap="round" />
-                </g>
-              </g>
-            );
-          })}
-        </g>
-      </g>
-    ));
-  return (
-    <NextLayer>
-      <defs>
-        <linearGradient id={`${id}b`} x1="1" y1="0" x2="0" y2="0">
-          <stop offset="0" stopColor="#040406" />
-          <stop offset="0.6" stopColor="#14101c" />
-          <stop offset="1" stopColor={`rgb(${c})`} />
-        </linearGradient>
-      </defs>
-      <g opacity="0.78" style={{ filter: `drop-shadow(0 0 2px rgba(${c},0.6))` }}>
-        {pair(level === 1 ? 3 : 4, [0, 46, 54, 60][level], 34, -38)}
-      </g>
-    </NextLayer>
-  );
-}
-
-/** Tanduk oni beruas dengan retakan magma yang berdenyut. */
-function ShadowHorns({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 | 4 }) {
-  const id = useSvgId();
-  const s = [0, 0.52, 0.58, 0.64, 0.7][level];
-  return (
-    <NextLayer>
-      <defs>
-        <linearGradient id={`${id}h`} x1="1" y1="1" x2="0" y2="0">
-          <stop offset="0" stopColor="#050407" />
-          <stop offset="0.65" stopColor="#211a28" />
-          <stop offset="1" stopColor={`rgb(${a})`} />
-        </linearGradient>
-      </defs>
-      {[1, -1].map((side) => (
-        <g key={side} transform={`scale(${side},1) translate(-30,-40) scale(${s}) rotate(-8)`} style={{ filter: `drop-shadow(0 0 3px rgba(${c},0.95))` }}>
-          <path d="M9 7 C-14 2 -34 -14 -37 -38 C-38 -51 -32 -60 -23 -68 C-27 -52 -25 -39 -15 -28 C-7 -19 4 -15 15 -10 Z" fill={`url(#${id}h)`} stroke={`rgba(${a},0.95)`} strokeWidth="1" strokeLinejoin="round" />
-          <path d="M-5 3 Q-4 -7 4 -13 M-19 -7 Q-16 -16 -8 -21 M-29 -20 Q-25 -27 -17 -30 M-35 -35 Q-30 -40 -23 -40" fill="none" stroke={`rgba(${c},0.75)`} strokeWidth="1.1" strokeLinecap="round" />
-          <path className="rf-n-glow" d="M4 -1 L-8 -7 L-13 -15 L-22 -21 L-25 -31 L-30 -39 L-28 -50 L-25 -59 M-13 -15 L-12 -23 M-25 -31 L-20 -36" fill="none" stroke={`rgb(${hot})`} strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" style={{ filter: `drop-shadow(0 0 2px rgb(${c}))` }} />
-        </g>
-      ))}
-    </NextLayer>
-  );
-}
-
-/** Dark: mahkota duri melayang dengan permata. Gold/royal: tiara filigree. */
-function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
-  const id = useSvgId();
-  const dark = kind === "dark";
-  const gem = kind === "gold" ? "#4fd8ff" : "#ff2d55";
-  return (
-    <NextLayer top>
-      <defs>
-        <linearGradient id={`${id}m`} x1="0" y1="0" x2="0" y2="1">
-          {dark ? (
-            <>
-              <stop offset="0" stopColor="#5b5368" />
-              <stop offset="0.45" stopColor="#17121e" />
-              <stop offset="1" stopColor="#030205" />
-            </>
-          ) : (
-            <>
-              <stop offset="0" stopColor="#fffdf0" />
-              <stop offset="0.4" stopColor="#ffdc7a" />
-              <stop offset="0.72" stopColor="#c98a14" />
-              <stop offset="1" stopColor="#fff0ad" />
-            </>
-          )}
-        </linearGradient>
-        <radialGradient id={`${id}g`} cx="0.35" cy="0.3" r="0.8">
-          <stop offset="0" stopColor="#ffffff" />
-          <stop offset="0.35" stopColor={gem} />
-          <stop offset="1" stopColor={dark ? "#4a0010" : kind === "gold" ? "#073a63" : "#5c0018"} />
-        </radialGradient>
-      </defs>
-      <g transform="translate(0,-60)">
-        <g className="rf-n-bob" style={{ filter: dark ? "drop-shadow(0 0 3px rgba(255,45,85,0.9))" : "drop-shadow(0 0 3px rgba(255,215,120,0.95))" }}>
-          {dark ? (
-            <>
-              <path d="M-27 9 L-31 -13 L-19 -1 L-15 -21 L-7 -4 L0 -31 L7 -4 L15 -21 L19 -1 L31 -13 L27 9 Q0 1 -27 9 Z" fill={`url(#${id}m)`} stroke="#ff4d70" strokeWidth="0.9" strokeLinejoin="round" />
-              <path className="rf-n-glow" d="M-31 -13 L-23 5 M-15 -21 L-10 2 M0 -31 L0 -11 M15 -21 L10 2 M31 -13 L23 5" stroke="#ff8aa0" strokeWidth="0.7" strokeLinecap="round" fill="none" />
-            </>
-          ) : (
-            <>
-              <path d="M-29 9 C-31 -1 -30 -9 -24 -16 C-22 -6 -18 -3 -13 -5 C-15 -15 -10 -24 0 -32 C10 -24 15 -15 13 -5 C18 -3 22 -6 24 -16 C30 -9 31 -1 29 9 Q0 0 -29 9 Z" fill={`url(#${id}m)`} stroke="#8a5a06" strokeWidth="0.8" strokeLinejoin="round" />
-              <path d="M-23 3 C-20 -4 -15 -1 -12 1 M23 3 C20 -4 15 -1 12 1 M-6 -12 C-7 -18 -4 -22 0 -25 C4 -22 7 -18 6 -12" fill="none" stroke="#fffbe8" strokeWidth="0.9" strokeLinecap="round" />
-              {[-24, 0, 24].map((x) => <circle key={x} cx={x} cy={x ? -18 : -34} r={x ? 2.4 : 3} fill="#fffef8" stroke="#c98a14" strokeWidth="0.6" />)}
-            </>
-          )}
-          <path d="M0 -10 L7 -2 L0 7 L-7 -2 Z" fill={`url(#${id}g)`} stroke={dark ? "#ffc2cd" : "#fff8dc"} strokeWidth="0.7" strokeLinejoin="round" />
-        </g>
-      </g>
-    </NextLayer>
-  );
-}
-
-/** Lingkaran tipis dengan satu titik cahaya yang mengorbit pelan. */
-function NextSigil({ c, a }: { c: string; a: string }) {
-  return (
-    <NextLayer>
-      <g fill="none" opacity="0.5">
-        <circle r="70" stroke={`rgba(${c},0.45)`} strokeWidth="0.6" />
-        <g className="rf-a-spin" style={{ animationDuration: "28s", transformOrigin: "0px 0px", filter: `drop-shadow(0 0 2px rgb(${c}))` }}>
-          <path d="M0 -70 A70 70 0 0 1 70 0" stroke={`rgba(${a},0.8)`} strokeWidth="0.9" strokeLinecap="round" />
-          <circle cx="70" r="1.8" fill={`rgb(${a})`} />
-        </g>
-      </g>
-    </NextLayer>
-  );
-}
-
-/** Sayap seraph: tiga lapis bulu (primer, sekunder, penutup). */
-function SeraphWings({ level }: { level: number }) {
-  const id = useSvgId();
-  const feather = (L: number) => {
-    const w = L * 0.13;
-    return `M0 0 C${-L * 0.3} ${-w} ${-L * 0.75} ${-w * 1.05} ${-L} 0 C${-L * 0.78} ${w * 0.95} ${-L * 0.3} ${w} 0 0 Z`;
-  };
-  const row = (count: number, size: number, from: number, to: number, fill: string) =>
-    Array.from({ length: count }, (_, j) => {
-      const i = count - 1 - j;
-      const u = i / (count - 1);
-      const L = size * (1 - 0.55 * u);
-      return (
-        <g key={i} transform={`rotate(${from + (to - from) * u}) translate(-46,0)`}>
-          <path d={feather(L)} fill={`url(#${id}${fill})`} stroke="#e8b94f" strokeWidth="0.55" />
-          <path d={`M-2 0 Q${-L * 0.5} -1.5 ${-L * 0.88} 0`} fill="none" stroke="#fff" strokeOpacity="0.85" strokeWidth="0.55" />
-        </g>
-      );
-    });
-  const pair = (size: number, from: number, to: number, small = false) =>
-    [1, -1].map((side) => (
-      <g key={side} transform={`scale(${side},1)`}>
-        <g className="rf-n-flap">
-          {row(small ? 6 : 10, size, from, to, "p")}
-          {row(small ? 5 : 8, size * 0.68, from - 4, to + 4, "s")}
-          {row(small ? 4 : 6, size * 0.4, from - 8, to + 8, "t")}
-        </g>
-      </g>
-    ));
-  return (
-    <NextLayer>
-      <defs>
-        {([["p", "#fffdf5", "#f5c65d"], ["s", "#ffffff", "#ffe6a3"], ["t", "#ffffff", "#fff6dc"]] as const).map(([key, x, y]) => (
-          <linearGradient key={key} id={`${id}${key}`} x1="1" y1="0" x2="0" y2="0">
-            <stop offset="0" stopColor={x} />
-            <stop offset="1" stopColor={y} />
-          </linearGradient>
-        ))}
-      </defs>
-      <g opacity="0.78" style={{ filter: "drop-shadow(0 0 2px rgba(255,226,150,0.6))" }}>
-        {pair([0, 48, 56, 62][level], 42, -10, true)}
-      </g>
-    </NextLayer>
-  );
-}
-
-/** Halo ganda berperspektif dengan kilau yang berjalan. */
-function SeraphHalo({ crown }: { crown: boolean }) {
-  return (
-    <NextLayer top>
-      <g transform={`translate(0,${crown ? -103 : -67}) scale(0.72)`}>
-        <g className="rf-n-bob" fill="none" style={{ filter: "drop-shadow(0 0 4px rgba(255,220,130,1))" }}>
-          <ellipse rx="42" ry="10" stroke="#f4b73a" strokeOpacity="0.55" strokeWidth="4" />
-          <ellipse rx="42" ry="10" stroke="#fff9df" strokeWidth="1.5" />
-          <ellipse rx="31" ry="6.5" stroke="#ffe59a" strokeOpacity="0.8" strokeWidth="0.8" />
-          <ellipse rx="42" ry="10" stroke="#ffffff" strokeWidth="2.8" strokeLinecap="round" pathLength="100" strokeDasharray="14 86">
-            <animate attributeName="stroke-dashoffset" from="100" to="0" dur="3.2s" repeatCount="indefinite" />
-          </ellipse>
-        </g>
-      </g>
-    </NextLayer>
-  );
-}
-
-/** Busur energi yang mengorbit, pengganti lingkaran putus-putus. */
-function NextArcs({ c, a, r, seconds, reverse = false }: { c: string; a: string; r: number; seconds: number; reverse?: boolean }) {
-  const id = useSvgId();
-  return (
-    <NextLayer>
-      <defs>
-        <linearGradient id={`${id}a`}>
-          <stop offset="0" stopColor={`rgb(${c})`} stopOpacity="0" />
-          <stop offset="1" stopColor={`rgb(${a})`} />
-        </linearGradient>
-      </defs>
-      <g className="rf-a-spin" fill="none" style={{ animationDuration: `${seconds}s`, animationDirection: reverse ? "reverse" : "normal", transformOrigin: "0px 0px", filter: `drop-shadow(0 0 2.5px rgb(${c}))` }}>
-        {[0, 120, 240].map((d) => (
-          <g key={d} transform={`rotate(${d})`}>
-            <path d={`M${-r * 0.5} ${-r * 0.866} A${r} ${r} 0 0 1 ${r * 0.5} ${-r * 0.866}`} stroke={`url(#${id}a)`} strokeWidth="1.3" strokeLinecap="round" />
-            <circle cx={r * 0.5} cy={-r * 0.866} r="2" fill={`rgb(${a})`} />
-          </g>
-        ))}
-      </g>
-    </NextLayer>
   );
 }
 
@@ -924,6 +730,58 @@ function WingPair({
   );
 }
 
+// Sayap bayangan. Level 1 kecil, level 2 besar, level 3 menambah sepasang sayap bawah yang lebih kecil.
+function ShadowWings({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 }) {
+  return (
+    <>
+      {level === 3 && <WingPair c={c} a={a} hot={hot} tips={WING_TIPS.slice(1, 4)} width={34} top="30%" tilt={-28} />}
+      <WingPair
+        c={c}
+        a={a}
+        hot={hot}
+        tips={level === 1 ? WING_TIPS.slice(1, 5) : WING_TIPS}
+        width={level === 1 ? 38 : 46}
+        top="6%"
+        tilt={0}
+      />
+    </>
+  );
+}
+
+// Sepasang tanduk melengkung di sisi atas bingkai; pangkalnya terselip di balik cincin.
+function ShadowHorns({ c, a, hot, level }: { c: string; a: string; hot: string; level: 1 | 2 | 3 | 4 }) {
+  const scale = HORN_SCALE[level];
+  const w = 20 * scale;
+  const h = 28 * scale;
+
+  return (
+    <>
+      {[false, true].map((mirror) => (
+        <span
+          key={String(mirror)}
+          className="absolute"
+          style={{
+            ...(mirror ? { right: `${24 - w}%` } : { left: `${24 - w}%` }),
+            top: `${18 - h}%`,
+            width: `${w}%`,
+            height: `${h}%`,
+            transform: mirror ? "scaleX(-1)" : undefined,
+          }}
+        >
+          <svg
+            viewBox="0 0 30 42"
+            className="absolute inset-0 h-full w-full overflow-visible"
+            style={{ filter: `drop-shadow(0 0 4px rgba(${c},0.85))` }}
+          >
+            <path d="M30 42 C30 23 18 10 3 1 C10 13 14 25 19 42 Z" fill="#0a0a0f" stroke={`rgba(${a},0.9)`} strokeWidth="0.9" strokeLinejoin="round" />
+            <path d="M26 40 C26 25 17 14 6 5" fill="none" stroke={`rgba(${hot},0.55)`} strokeWidth="0.8" strokeLinecap="round" />
+          </svg>
+        </span>
+      ))}
+    </>
+  );
+}
+
 // Pengacak berbenih: hasil sama di server dan klien (tanpa hydration mismatch).
 function seeded(seed: number) {
   let t = seed >>> 0;
@@ -995,102 +853,6 @@ function buildArcs(count: number, tierIndex: number): Arc[] {
   });
 }
 
-// ---------------------------------------------------------------------------
-// Petir sisi gelap: sambaran bercabang dari tepi cincin, digambar di kanvas.
-// ---------------------------------------------------------------------------
-type Pt2 = [number, number];
-type Strike = { paths: { pts: Pt2[]; w: number }[]; born: number; life: number };
-
-function jag(a: Pt2, b: Pt2, rough: number, depth: number): Pt2[] {
-  if (depth === 0) return [a, b];
-  const off = (Math.random() - 0.5) * rough;
-  const m: Pt2 = [(a[0] + b[0]) / 2 - (b[1] - a[1]) * off, (a[1] + b[1]) / 2 + (b[0] - a[0]) * off];
-  return [...jag(a, m, rough, depth - 1), ...jag(m, b, rough, depth - 1).slice(1)];
-}
-
-// Koordinat: 1 = jari-jari bingkai, (0,0) = tengah foto.
-function makeStrike(now: number, power: number, compact: boolean): Strike {
-  const ang = Math.random() * Math.PI * 2;
-  const at = (r: number, t: number): Pt2 => [Math.cos(t) * r, Math.sin(t) * r];
-  const reach = 0.4 + Math.random() * (0.35 + 0.45 * power);
-  const main = jag(at(0.98, ang), at(1 + reach, ang + (Math.random() - 0.5) * 0.9), 0.55, compact ? 3 : 5);
-  const paths = [{ pts: main, w: 1 }];
-  const branches = compact ? 1 : 2 + Math.floor(Math.random() * (1 + power * 3));
-  for (let i = 0; i < branches; i++) {
-    const from = main[Math.floor(main.length * (0.2 + Math.random() * 0.55))];
-    const dir = Math.atan2(from[1], from[0]) + (Math.random() - 0.5) * 1.8;
-    const len = reach * (0.25 + Math.random() * 0.4);
-    paths.push({ pts: jag(from, [from[0] + Math.cos(dir) * len, from[1] + Math.sin(dir) * len], 0.6, compact ? 2 : 3), w: 0.5 });
-  }
-  return { paths, born: now, life: 0.22 + Math.random() * 0.28 };
-}
-
-function DarkLightning({ c, hot, tierIndex, compact }: { c: string; hot: string; tierIndex: number; compact: boolean }) {
-  const ref = useRef<HTMLCanvasElement>(null);
-
-  useEffect(() => {
-    const canvas = ref.current;
-    const ctx = canvas?.getContext("2d");
-    if (!canvas || !ctx || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const power = Math.min(1, tierIndex / 13);
-    let strikes: Strike[] = [];
-    let next = 0;
-    let raf = 0;
-    let visible = true;
-
-    const frame = (ms: number) => {
-      raf = requestAnimationFrame(frame);
-      if (!visible || !canvas.clientWidth || canvas.closest(".rf-still")) return;
-      const now = ms / 1000;
-      strikes = strikes.filter((s) => now - s.born < s.life);
-      if (now >= next) {
-        strikes.push(makeStrike(now, power, compact));
-        if (Math.random() < 0.2 + 0.5 * power) strikes.push(makeStrike(now, power, compact));
-        next = now + (0.25 + Math.random() * (1.5 - power)) * (compact ? 1.6 : 1);
-      }
-      const size = Math.round(canvas.clientWidth * Math.min(2, window.devicePixelRatio || 1));
-      if (canvas.width !== size || canvas.height !== size) canvas.width = canvas.height = size;
-      ctx.setTransform(1, 0, 0, 1, 0, 0);
-      ctx.clearRect(0, 0, size, size);
-      const unit = size / 5.2;
-      ctx.setTransform(unit, 0, 0, unit, size / 2, size / 2);
-      ctx.globalCompositeOperation = "lighter";
-      ctx.lineCap = "round";
-      ctx.lineJoin = "round";
-      const thick = compact ? 0.045 : 0.022;
-      for (const s of strikes) {
-        const u = (now - s.born) / s.life;
-        const flicker = Math.pow(1 - u, 1.4) * (u > 0.3 && u < 0.45 ? 0.25 : 1);
-        for (const p of s.paths) {
-          ctx.beginPath();
-          p.pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
-          for (const [wide, color, alpha] of [[7, c, 0.1], [3, c, 0.35], [1, hot, 1]] as const) {
-            ctx.lineWidth = thick * wide * p.w;
-            ctx.strokeStyle = `rgba(${color},${alpha * flicker})`;
-            ctx.stroke();
-          }
-        }
-      }
-    };
-
-    const io = new IntersectionObserver((e) => { visible = e[e.length - 1].isIntersecting; });
-    io.observe(canvas);
-    raf = requestAnimationFrame(frame);
-    return () => {
-      cancelAnimationFrame(raf);
-      io.disconnect();
-    };
-  }, [c, hot, tierIndex, compact]);
-
-  return (
-    <canvas
-      ref={ref}
-      aria-hidden
-      style={{ position: "absolute", left: "-80%", top: "-80%", width: "260%", height: "260%", maxWidth: "none", pointerEvents: "none" }}
-    />
-  );
-}
-
 // Pita tipis untuk lingkar bertanda.
 const TICK_MASK = "radial-gradient(circle closest-side, transparent 90%, #000 91%, #000 100%)";
 
@@ -1121,9 +883,13 @@ function DarkFrame({
   const k = look.corona;
   const thickness = compact ? look.thickness[0] : look.thickness[1];
   const ringBase = tierIndex === 0 ? "linear-gradient(135deg,#4a4a55,#15151a)" : obsidian(c, a);
+  const boltCount = compact ? 0 : look.bolts;
   const shardCount = compact ? Math.min(look.shards, 4) : look.shards;
 
+  const tones: Record<Tone, string> = { c, a, h: hot, k: "0,0,0" };
+
   const particles = useMemo(() => (compact ? [] : buildParticles(look, tierIndex)), [look, tierIndex, compact]);
+  const arcs = useMemo(() => (compact ? [] : buildArcs(look.arcs, tierIndex)), [look.arcs, tierIndex, compact]);
 
   const rootStyle = {
     "--rf-c": c,
@@ -1169,8 +935,76 @@ function DarkFrame({
           />
         )}
 
+        {/* Lingkaran sihir di belakang foto: bintang berputar, dan cincin ganda yang berputar berlawanan */}
         {!compact && look.sigil && (
-          <NextSigil c={c} a={a} />
+          <>
+            <svg
+              aria-hidden
+              viewBox="-100 -100 200 200"
+              className="rf-a-spin absolute overflow-visible"
+              style={{
+                left: "-22%",
+                top: "-22%",
+                width: "144%",
+                height: "144%",
+                opacity: 0.75,
+                animationDuration: "90s",
+                filter: `drop-shadow(0 0 4px rgba(${c},0.85))`,
+              }}
+            >
+              <path d={starPath(look.sigil.n, look.sigil.k, 96)} fill="none" stroke={`rgba(${c},0.8)`} strokeWidth="0.9" strokeLinejoin="round" />
+            </svg>
+            <svg
+              aria-hidden
+              viewBox="-100 -100 200 200"
+              className="rf-a-spin rf-a-rev absolute overflow-visible"
+              style={{
+                left: "-22%",
+                top: "-22%",
+                width: "144%",
+                height: "144%",
+                opacity: 0.8,
+                animationDuration: "140s",
+                filter: `drop-shadow(0 0 3px rgba(${a},0.8))`,
+              }}
+            >
+              <circle r="100" fill="none" stroke={`rgba(${a},0.85)`} strokeWidth="1" />
+              <circle r="87" fill="none" stroke={`rgba(${c},0.65)`} strokeWidth="0.8" strokeDasharray="2 5" />
+              {look.sigil.n >= 8 && (
+                <path d={starPath(look.sigil.n, look.sigil.k, 96)} fill="none" stroke={`rgba(${a},0.6)`} strokeWidth="0.7" strokeLinejoin="round" />
+              )}
+            </svg>
+          </>
+        )}
+
+        {/* Pita aksara kanji yang berputar pelan di antara dua cincin sihir */}
+        {!compact && look.glyphs > 0 && (
+          <span className="rf-a-spin absolute" style={{ inset: "-17%", animationDuration: "120s" }}>
+            {Array.from({ length: look.glyphs }, (_, i) => {
+              const deg = (360 / look.glyphs) * i;
+              const rad = (deg * Math.PI) / 180;
+              return (
+                <i
+                  key={i}
+                  style={{
+                    position: "absolute",
+                    left: `${50 + 50 * Math.cos(rad)}%`,
+                    top: `${50 - 50 * Math.sin(rad)}%`,
+                    transform: `translate(-50%, -50%) rotate(${90 - deg}deg)`,
+                    fontStyle: "normal",
+                    fontFamily: "serif",
+                    fontSize: 12,
+                    fontWeight: 700,
+                    lineHeight: 1,
+                    color: `rgb(${hot})`,
+                    textShadow: `0 0 6px rgba(${c},1), 0 0 12px rgba(${c},0.6)`,
+                  }}
+                >
+                  {GLYPHS[i % GLYPHS.length]}
+                </i>
+              );
+            })}
+          </span>
         )}
 
         {/* Umbra: piringan gelap tepat di sekeliling foto */}
@@ -1231,7 +1065,7 @@ function DarkFrame({
         )}
 
         {/* Serpihan kristal gelap yang mengorbit, ujung runcing menghadap keluar */}
-        {false && shardCount > 0 && (
+        {shardCount > 0 && (
           <span
             className="rf-a-spin rf-a-rev absolute"
             style={{ inset: compact ? -6 : -16, animationDuration: "22s" }}
@@ -1257,8 +1091,8 @@ function DarkFrame({
                       display: "block",
                       width: "100%",
                       height: "100%",
-                      clipPath: "polygon(50% 0%, 100% 32%, 72% 100%, 28% 100%, 0% 32%)",
-                      background: `linear-gradient(100deg, transparent 47%, rgba(${hot},0.95) 49% 52%, transparent 54%), linear-gradient(90deg, rgb(${c}) 0 50%, #0b0810 50% 100%)`,
+                      clipPath: "polygon(50% 0%, 100% 40%, 64% 100%, 36% 100%, 0% 40%)",
+                      background: `linear-gradient(135deg, rgb(${hot}) 0%, #1c1c27 32%, #050508 100%)`,
                     }}
                   />
                 </i>
@@ -1305,8 +1139,110 @@ function DarkFrame({
             );
           })} */}
 
-        
-        {tierIndex > 0 && <DarkLightning c={c} hot={hot} tierIndex={tierIndex} compact={compact} />}
+        {/* Lingkar bertanda yang berputar sangat pelan (rank atas) */}
+        {look.ticks && (
+          <span
+            className="rf-a-spin absolute rounded-full"
+            style={{
+              inset: compact ? "-14%" : "-20%",
+              background: `repeating-conic-gradient(rgba(${c},0.5) 0deg 0.7deg, transparent 0.7deg 6deg)`,
+              WebkitMaskImage: TICK_MASK,
+              maskImage: TICK_MASK,
+              animationDuration: "90s",
+            }}
+          />
+        )}
+
+        {/* Lingkaran tipis yang berputar di rank atas */}
+        {look.rings >= 1 && (
+          <span
+            className="rf-a-spin absolute rounded-full"
+            style={{
+              inset: compact ? "-22%" : "-30%",
+              border: `${compact ? 1 : 1.5}px dashed rgba(${c},0.55)`,
+              animationDuration: "60s",
+            }}
+          />
+        )}
+        {look.rings >= 2 && (
+          <span
+            className="rf-a-spin rf-a-rev absolute rounded-full"
+            style={{
+              inset: compact ? "-9%" : "-13%",
+              border: `${compact ? 1 : 1.5}px dotted rgba(${a},0.75)`,
+              animationDuration: "36s",
+            }}
+          />
+        )}
+
+        {/* Petir yang menyambar sesekali */}
+        {Array.from({ length: boltCount }, (_, i) => {
+          const [bx, by, rot] = BOLT_SPOTS[i % BOLT_SPOTS.length];
+          return (
+            <svg
+              key={i}
+              viewBox="0 0 24 60"
+              className="rf-d-bolt"
+              style={
+                {
+                  left: `${bx}%`,
+                  top: `${by}%`,
+                  width: "15%",
+                  height: "38%",
+                  transform: `rotate(${rot}deg)`,
+                  filter: `drop-shadow(0 0 5px rgba(${c},0.95))`,
+                  animationDuration: `${(3.4 + i * 1.3).toFixed(1)}s`,
+                  animationDelay: `${(i * 0.9).toFixed(1)}s`,
+                } as CSSProperties
+              }
+            >
+              <path d={BOLT_PATH} fill={`rgb(${tones.h})`} />
+            </svg>
+          );
+        })}
+
+        {/* Kilat: cahaya yang menerangi sekitar sesaat, lalu sambaran listrik bercabang dari cincin */}
+        {arcs.length > 0 && (
+          <>
+            {arcs.length >= 4 && (
+              <span
+                className="rf-d-bolt"
+                style={
+                  {
+                    inset: "-35%",
+                    borderRadius: 9999,
+                    background: `radial-gradient(circle closest-side, rgba(${hot},0.34), rgba(${c},0.14) 55%, transparent 100%)`,
+                    animationDuration: "5.3s",
+                    animationDelay: "-1.2s",
+                  } as CSSProperties
+                }
+              />
+            )}
+            <svg
+              aria-hidden
+              viewBox="-100 -100 200 200"
+              className="absolute overflow-visible"
+              style={{
+                left: "-30%",
+                top: "-30%",
+                width: "160%",
+                height: "160%",
+                filter: `drop-shadow(0 0 4px rgba(${c},0.95))`,
+              }}
+            >
+              {arcs.map((arc, i) => (
+                <g
+                  key={i}
+                  className="rf-d-bolt"
+                  style={{ animationDuration: `${arc.dur.toFixed(2)}s`, animationDelay: `${arc.delay.toFixed(2)}s` }}
+                >
+                  <path d={arc.d} fill="none" stroke={`rgba(${i % 2 ? a : c},0.85)`} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d={arc.d} fill="none" stroke={`rgb(${hot})`} strokeWidth="0.9" strokeLinecap="round" strokeLinejoin="round" />
+                </g>
+              ))}
+            </svg>
+          </>
+        )}
 
         {/* Gelombang cahaya yang melebar keluar */}
         {look.pulse && (
@@ -1358,7 +1294,7 @@ function DarkFrame({
         {children}
       </div>
 
-      
+      {look.crown && <Crown kind={look.crown} />}
 
       <BeyondStars count={stars} compact={compact} />
 
@@ -1809,11 +1745,78 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
         />
       )}
 
+      {/* Mandala suci: bintang berputar + cincin ganda yang berlawanan arah */}
       {x.sigil && (
-        <NextSigil c="244,183,58" a="255,240,180" />
+        <>
+          <svg
+            viewBox="-100 -100 200 200"
+            className="rf-a-spin rf-lstar absolute overflow-visible"
+            style={{ left: "-22%", top: "-22%", width: "144%", height: "144%", opacity: 0.6, animationDuration: "90s" }}
+          >
+            <path d={starPath(x.sigil.n, x.sigil.k, 96)} fill="none" stroke="currentColor" strokeWidth="0.9" strokeLinejoin="round" />
+          </svg>
+          <svg
+            viewBox="-100 -100 200 200"
+            className="rf-a-spin rf-a-rev rf-lstar absolute overflow-visible"
+            style={{ left: "-22%", top: "-22%", width: "144%", height: "144%", opacity: 0.65, animationDuration: "140s" }}
+          >
+            <circle r="100" fill="none" stroke="currentColor" strokeWidth="1" />
+            <circle r="87" fill="none" stroke="currentColor" strokeWidth="0.8" strokeDasharray="2 5" />
+          </svg>
+        </>
       )}
 
-      {x.wings > 0 && <SeraphWings level={x.wings} />}
+      {/* Pita aksara kanji yang melengkung mengikuti lingkaran */}
+        {x.glyphs > 0 && (() => {
+          const r = 89;
+          const fs = 8.5;
+          const chars = x.glyphs * 2; // huruf + titik pemisah
+          const spacing = (2 * Math.PI * r - chars * fs) / chars;
+          const text =
+            Array.from({ length: x.glyphs }, (_, i) => LIGHT_GLYPHS[i % LIGHT_GLYPHS.length]).join("・") + "・";
+          return (
+            <svg
+              viewBox="-100 -100 200 200"
+              className="rf-a-spin rf-lring absolute overflow-visible"
+              style={{ left: "-22%", top: "-22%", width: "144%", height: "144%", animationDuration: "120s" }}
+            >
+              <defs>
+                <path id={`rf-lp-${uid}`} d={`M ${r} 0 A ${r} ${r} 0 1 1 ${-r} 0 A ${r} ${r} 0 1 1 ${r} 0`} fill="none" />
+              </defs>
+              <text className="rf-lring-t" fontSize={fs} letterSpacing={spacing}>
+                <textPath href={`#rf-lp-${uid}`}>{text}</textPath>
+              </text>
+            </svg>
+          );
+        })()}
+
+      {/* Sayap cahaya */}
+      {x.wings > 0 && (
+        <>
+          <svg width="0" height="0" className="absolute" aria-hidden>
+            <defs>
+              <radialGradient id={`${uid}-g1`} cx={WING_ROOT_X} cy={WING_ROOT_Y} r="100" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#fffdf4" stopOpacity="0.98" />
+                <stop offset="55%" stopColor="#fff3cf" stopOpacity="0.97" />
+                <stop offset="100%" stopColor="#f2c75a" stopOpacity="0.95" />
+              </radialGradient>
+              <radialGradient id={`${uid}-g2`} cx={WING_ROOT_X} cy={WING_ROOT_Y} r="75" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#ffffff" />
+                <stop offset="60%" stopColor="#fffaf0" />
+                <stop offset="100%" stopColor="#ffe9ae" />
+              </radialGradient>
+            </defs>
+          </svg>
+          {x.wings === 3 && <LightWingPair uid={uid} p={5} width={34} rootAt={62} tilt={-28} />}
+          <LightWingPair
+            uid={uid}
+            p={[6, 8, 9][x.wings - 1]}
+            width={[44, 52, 58][x.wings - 1]}
+            rootAt={44}
+            tilt={0}
+          />
+        </>
+      )}
 
       {/* Debu cahaya naik */}
       {Array.from({ length: x.motes }, (_, i) => (
@@ -1846,7 +1849,13 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
         />
       ))}
 
-      {x.halo && <SeraphHalo crown={crown} />}
+      {/* Halo melayang (lebih tinggi bila ada mahkota) */}
+      {x.halo && (
+        <span
+          className="rf-lhalo rf-crown"
+          style={{ top: crown ? "-34%" : "-20%", transform: "translateX(-50%)" }}
+        />
+      )}
     </div>
   );
 }
@@ -2723,7 +2732,7 @@ export default function RankFrame({
     <div className={"relative " + className + (still ? " rf-still" : "")} style={rootStyle} data-rank-tier={tierIndex}>
       <style>{RANK_FRAME_CSS}</style>
 
-      {!compact && <LightExtras tierIndex={tierIndex} crown={false} />}
+      {!compact && <LightExtras tierIndex={tierIndex} crown={tier.crown !== null} />}
 
       {/* Dekorasi di belakang avatar (ikut berganti warna di Tenkaichi) */}
       <div
@@ -2755,6 +2764,27 @@ export default function RankFrame({
               animationDuration: "52s",
             }}
           />
+        )}
+
+        {tier.circles && (
+          <>
+            <span
+              className="rf-a-spin absolute rounded-full"
+              style={{
+                inset: compact ? "-15%" : "-24%",
+                border: `${compact ? 1 : 1.5}px dashed rgba(${tier.color},0.7)`,
+                animationDuration: "48s",
+              }}
+            />
+            <span
+              className="rf-a-spin rf-a-rev absolute rounded-full"
+              style={{
+                inset: compact ? "-8%" : "-13%",
+                border: `${compact ? 1 : 1.5}px dotted rgba(255,255,255,0.7)`,
+                animationDuration: "30s",
+              }}
+            />
+          </>
         )}
 
         {!isAura && tier.glow > 0 && (
@@ -2884,7 +2914,7 @@ export default function RankFrame({
           />
         ))}
 
-      
+      {tier.crown && <Crown kind={tier.crown} />}
 
       <BeyondStars count={stars} compact={compact} />
 
