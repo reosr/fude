@@ -1046,6 +1046,7 @@ export default function JLPTQuiz({
     totalScorePercent,
   } = calculateQuizScore(userAnswers, testSet.sections);
   const cannotFinish = (!isTimedExam && totalUnanswered > 0) || totalQuestions === 0;
+  const isPassed = totalQuestions > 0 && totalScorePercent >= 60;
 
   const answeredQuestions = Math.max(0, totalQuestions - totalUnanswered);
   const overallProgress = totalQuestions > 0
@@ -1074,6 +1075,16 @@ export default function JLPTQuiz({
         </p>
 
         <div className="bg-[#262523] border border-[#B8860B]/30 rounded-2xl p-6 mb-8 max-w-md mx-auto relative overflow-hidden">
+          {isPassed && (
+            <div className="pointer-events-none absolute bottom-3 right-3 z-10 rotate-[-14deg] rounded-full border-[3px] border-[#C93438]/75 bg-[#C93438]/5 px-3 py-2 text-center text-[#C93438]/85 shadow-sm motion-reduce:rotate-0 animate-in fade-in zoom-in-95">
+              <span className="block font-mincho text-2xl font-black leading-none">
+                合格
+              </span>
+              <span className="block text-[9px] font-bold tracking-[0.2em]">
+                LULUS
+              </span>
+            </div>
+          )}
           <div className="absolute top-0 right-0 w-24 h-24 bg-[#B8860B]/10 rounded-full blur-2xl -mr-5 -mt-5"></div>
 
           <p className="text-sm font-bold text-[#B8860B] uppercase tracking-wider mb-2">
@@ -1101,6 +1112,20 @@ export default function JLPTQuiz({
             <div className="mt-5 inline-flex items-center gap-2 bg-[#B8860B]/15 border border-[#B8860B]/40 text-[#D9AD42] px-4 py-2 rounded-full text-sm font-bold">
               <CheckCircle2 size={17} />
               Selesai Sempurna
+            </div>
+          )}
+
+          {isPassed && !isPerfect && (
+            <div className="mt-5 inline-flex items-center gap-2 bg-[#C93438]/10 border border-[#C93438]/30 text-[#C93438] px-4 py-2 rounded-full text-sm font-bold">
+              <CheckCircle2 size={17} />
+              Lulus (skor {totalScorePercent}%)
+            </div>
+          )}
+
+          {!isPassed && (
+            <div className="mt-5 inline-flex items-center gap-2 bg-[#33312E] border border-[#55514B] text-[#C7C1B5] px-4 py-2 rounded-full text-sm font-bold">
+              <XCircle size={17} />
+              Belum lulus (minimal 60%)
             </div>
           )}
 
