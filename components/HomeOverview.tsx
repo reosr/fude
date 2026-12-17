@@ -42,6 +42,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
   const [profileReady, setProfileReady] = useState(false);
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
+  const [photoReady, setPhotoReady] = useState(false);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const rankStyle = useRankStyle(levelInfo.level);
   const shownExp = useCountUp(levelInfo.currentExp, barOn);
@@ -110,6 +111,11 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
       window.removeEventListener("storage", refreshAll);
     };
   }, []);
+
+  const heroReady = ready && profileReady && photoReady;
+const fade = `transition-opacity duration-300 motion-reduce:transition-none ${
+  heroReady ? "opacity-100" : "opacity-0"
+}`;
 
   const currentBabData = babTitles.find(
     (b) => Number(b.bab) === Number(currentBab)
