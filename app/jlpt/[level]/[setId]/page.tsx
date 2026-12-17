@@ -96,7 +96,7 @@ export default function JLPTTestPage() {
 
   if (isLoading) {
     return (
-      <div className="text-center py-20 text-[#A3A099]">
+      <div className="text-center py-20 text-[rgb(var(--fp-muted))]">
         Memuat soal ujian...
       </div>
     );
@@ -105,7 +105,7 @@ export default function JLPTTestPage() {
   if (loadError) {
     return (
       <div className="text-center py-20">
-        <p className="text-[#A3A099] mb-4">
+        <p className="text-[rgb(var(--fp-muted))] mb-4">
           Gagal memuat data ujian JLPT.
         </p>
 
@@ -116,7 +116,7 @@ export default function JLPTTestPage() {
   if (!testSet) {
     return (
       <div className="text-center py-20">
-        <h2 className="text-2xl font-bold text-[#EAE6DD] mb-4">
+        <h2 className="text-2xl font-bold text-[rgb(var(--fp-text))] mb-4">
           Set Ujian tidak ditemukan
         </h2>
 
