@@ -160,23 +160,82 @@ float vortex(float r, float ang, float g){
   return s * (0.45 + 0.55 * g);
 }
 
-// Cincin halo: pita cahaya lembut yang berputar, dengan gelombang terang yang mengalir pelan.
-float haloRing(float r, float ang, float radius, float width, float segs, float dir){
-  float dr = r - radius;
-  // Inti pita lembut (gaussian lebar) + pendar halus di sekelilingnya, tanpa garis tajam.
-  float core = exp(-dr * dr / (width * width * 5.0));
-  float glow = exp(-dr * dr / (width * width * 70.0)) * 0.3;
-  float sweep = 0.5 + 0.5 * pow(0.5 + 0.5 * cos(ang - t * 0.55 * dir), 1.3);
-  float seg = 0.5 + 0.5 * cos(ang * segs * dir + t * 0.3 * dir);
-  return (core * (0.5 + 0.5 * seg) + glow * (0.55 + 0.45 * seg)) * sweep;
+// Jarak ke ruas garis a-b yang lembut (untuk goresan aksara rune).
+float lineSeg(vec2 p, vec2 a, vec2 b, float w){
+  vec2 pa = p - a, ba = b - a;
+  float h = clamp(dot(pa, ba) / max(dot(ba, ba), 0.0001), 0.0, 1.0);
+  float d = length(pa - ba * h);
+  return smoothstep(w, w * 0.45, d);
 }
 
-// Pita cahaya berkilau lembut di antara cincin (bukan garis goresan lagi).
-float runeTicks(float r, float ang){
-  float dr = r - 1.42;
-  float band = exp(-dr * dr / (0.05 * 0.05));
-  float wave = pow(0.5 + 0.5 * cos(ang * 12.0 - t * 0.5), 3.0);
-  return band * (0.35 + 0.65 * wave) * 0.7;
+// Satu aksara rune prosedural dari beberapa goresan; h1, h2 = variasi per sel.
+float runeGlyph(vec2 p, float h1, float h2){
+  float w = 0.2;
+  float d = 0.0;
+  float s = h1 > 0.5 ? 1.0 : -1.0;
+  d += lineSeg(p, vec2(-0.3, -0.85), vec2(-0.3, 0.85), w) * step(0.35, h1);
+  d += lineSeg(p, vec2(0.3, -0.85), vec2(0.3, 0.85), w) * step(0.4, h2);
+  d += lineSeg(p, vec2(-0.3, -0.45 * s), vec2(0.3, 0.45), w) * step(0.45, 1.0 - h1);
+  float yy = (h2 - 0.5) * 1.1;
+  d += lineSeg(p, vec2(-0.32, yy), vec2(0.32, yy), w) * step(0.4, h1 * 0.5 + h2 * 0.5);
+  d += smoothstep(w * 1.2, w * 0.5, abs(length(p - vec2(0.0, (h1 - 0.5) * 1.3)) - 0.3)) * step(0.62, h2);
+  return clamp(d, 0.0, 1.0);
+}
+
+// Pita aksara rune: deretan rune yang berputar di dalam cincin.
+float runeBand(float r, float ang, float radius, float thick, float count, float spin, float seed){
+  float y = (r - radius) / thick;
+  if (abs(y) > 1.25) return 0.0;
+  float asp = (6.28318 * radius / count) / (2.0 * thick);
+  float cell = ang * count / 6.28318 + spin + 0.012 * sin(ang * 2.0 - t * 0.6);
+  float idx = floor(cell);
+  float pxx = (fract(cell) - 0.5) * asp;
+  float h1 = hash(vec2(idx + seed, seed * 3.3));
+  float h2 = hash(vec2(idx + 4.7 + seed, seed * 1.7));
+  float g = runeGlyph(vec2(pxx, y), h1, h2);
+  float cellMask = smoothstep(asp * 0.5, asp * 0.5 - 0.22, abs(pxx));
+  float bandMask = smoothstep(1.15, 0.82, abs(y));
+  return g * cellMask * bandMask;
+}
+
+// Gerigi halus: garis-garis pendek melingkar di dalam pita tipis.
+float tickRing(float r, float ang, float rad, float thick, float count, float spin){
+  float y = (r - rad) / thick;
+  float band = 1.0 - smoothstep(0.55, 1.0, abs(y));
+  float a = pow(0.5 + 0.5 * cos(ang * count + spin), 5.0);
+  return band * a;
+}
+
+// Lingkaran sihir: tiga pita konsentris (dalam: garis + gerigi, tengah & luar: pita rune)
+// dengan warna putih-emas terang. Makin tinggi rank, makin banyak pita yang menyala.
+vec3 magicCircle(float r, float ang, float g){
+  vec3 goldW = mix(vec3(1.0, 0.95, 0.82), c3, 0.22);
+  vec3 white = vec3(1.0);
+  float flow = 0.6 + 0.4 * pow(0.5 + 0.5 * cos(ang - t * 0.6), 2.0);
+  float glow = exp(-pow((r - 1.3) / 0.34, 2.0)) * 0.22;
+  float sLine = 0.0;
+  float sRune = 0.0;
+
+  // Pita dalam: dua garis lembut + gerigi
+  float inOn = 0.8 + 0.2 * smoothstep(0.0, 0.3, g);
+  sLine += (exp(-pow((r - 1.08) / 0.028, 2.0)) + exp(-pow((r - 1.17) / 0.025, 2.0)) * 0.85) * inOn;
+  sRune += tickRing(r, ang, 1.125, 0.035, 48.0, t * 0.15) * 0.75 * inOn;
+
+  // Pita tengah: pita rune berputar pelan
+  float midOn = smoothstep(0.12, 0.32, g);
+  sLine += (exp(-pow((r - 1.235) / 0.026, 2.0)) + exp(-pow((r - 1.365) / 0.028, 2.0))) * midOn * 0.9;
+  sRune += runeBand(r, ang, 1.3, 0.055, 22.0, -t * 0.09, 5.0) * midOn * 1.05;
+
+  // Pita luar: pita rune lebar + garis tepi ganda
+  float outOn = smoothstep(0.36, 0.58, g);
+  sLine += (exp(-pow((r - 1.455) / 0.03, 2.0)) + exp(-pow((r - 1.6) / 0.032, 2.0)) * 0.9) * outOn;
+  sRune += runeBand(r, ang, 1.53, 0.062, 34.0, t * 0.065, 11.0) * outOn * 1.1;
+
+  // Kilau berjalan di sepanjang cincin
+  vec3 col = goldW * sLine * (0.62 + 0.38 * flow)
+           + mix(goldW, white, 0.55) * sRune * (0.72 + 0.28 * flow);
+  col += goldW * glow * (0.55 + 0.45 * smoothstep(0.0, 0.6, g));
+  return col;
 }
 
 // Gelombang kejut: dua cincin cahaya yang memuai keluar bergantian.
@@ -327,10 +386,7 @@ vec3 holy(vec2 q){
   // 3. Sinar dewa, pusaran energi, cincin halo, gelombang kejut
   float rays = godRays(ang, r, g) * smoothstep(0.97, 1.05, r);
   float vor = vortex(r, ang, g);
-  float r1 = haloRing(r, ang, 1.1, 0.034, 4.0, 1.0) * 0.9;
-  float r2 = haloRing(r, ang, 1.31, 0.03, 7.0, -1.0) * smoothstep(0.15, 0.34, g) * 0.85;
-  float r3 = haloRing(r, ang, 1.55, 0.036, 5.0, 1.0) * smoothstep(0.4, 0.6, g) * 0.8;
-  float ticks = runeTicks(r, ang) * smoothstep(0.48, 0.68, g);
+  vec3 circle = magicCircle(r, ang, g);
   float shock = shockwaves(r, g);
 
   // 4. Sayap cahaya (rank menengah ke atas)
@@ -351,7 +407,7 @@ vec3 holy(vec2 q){
   return tint * (rim * 0.8 + mist * 0.55 + wisp * 0.35)
        + mix(c2, white, 0.45) * rays * (0.65 + 0.55 * g)
        + mix(c1, c2, 0.4) * vor * 0.9
-       + gold * (r1 * 0.95 + r2 * 0.9 + r3 * 0.85 + ticks * 0.7)
+       + circle
        + mix(c2, white, 0.35) * shock * 0.5
        + wing * 1.1
        + mix(white, gold, 0.45) * comet * 1.2
