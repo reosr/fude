@@ -156,7 +156,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
           <Link
             href="/profil"
             aria-label="Buka profil"
-            className="relative ml-5 block shrink-0 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EAE6DD] md:row-span-3 md:ml-4"
+            className={`relative ml-5 block shrink-0 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EAE6DD] md:row-span-3 md:ml-4 ${fade}`}
           >
             <RankFrame
               level={levelInfo.level}
@@ -198,7 +198,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
               Selamat datang kembali,{" "}
               <span
                 className={`font-semibold break-words transition-opacity duration-300 motion-reduce:transition-none ${
-                  profileReady ? "opacity-100" : "opacity-0"
+                  heroReady ? "opacity-100" : "opacity-0"
                 }`}
               >
                 {profile.name.trim() || DEFAULT_PROFILE.name}
@@ -207,7 +207,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
             </p>
           </div>
 
-          <div className="col-span-2 mt-4 flex items-center gap-3 md:col-span-1 md:col-start-2 md:mt-0 md:max-w-xs">
+          <div className={`col-span-2 mt-4 flex items-center gap-3 md:col-span-1 md:col-start-2 md:mt-0 md:max-w-xs ${fade}`}>
             <div
               className="h-1.5 flex-1 overflow-hidden rounded-full bg-[#33312E]"
               role="progressbar"
