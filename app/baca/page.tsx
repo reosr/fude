@@ -12,6 +12,7 @@ import { loadStory } from "../../data/story-loaders";
 import type { StoryDetail } from "../../data/story-types";
 import { completeReadingStory, useStudyProgress } from "@/lib/study-progress";
 import JapaneseReading from "@/components/JapaneseReading";
+import SlidingTabs from "@/components/SlidingTabs";
 
 // Pilihan tampilan teks. Disimpan per browser supaya tidak perlu diatur ulang.
 type DisplayPrefs = {
@@ -257,11 +258,21 @@ export default function Baca() {
       return true;
     });
 
-    const chipClass = (on: boolean) =>
-      "inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-bold transition-colors " +
-      (on
-        ? "border-[#B8860B]/50 bg-[#B8860B]/15 text-[#D9B66D]"
-        : "border-[#33312E] text-[#A3A099] hover:border-[#4A4742]");
+    const levelOptions = [
+      { key: "all", label: "Semua level", count: storyIndex.length },
+      ...levels.map((level) => ({
+        key: level,
+        label: level,
+        count: storyIndex.filter((story) => String(story.level) === level).length,
+      })),
+    ];
+
+    // Senada dengan chip tonal pada SlidingTabs, tapi ini sakelar (bisa nyala bersama filter level).
+    const unreadChipClass =
+      "inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-2.5 py-1.5 text-[11px] font-semibold transition-colors duration-300 motion-reduce:transition-none sm:px-3 sm:text-xs " +
+      (unreadOnly
+        ? "border-[var(--fude-secondary)]/60 bg-[var(--fude-secondary)]/15 text-[var(--fude-secondary-text,var(--fude-secondary))]"
+        : "border-[var(--fude-border)] text-[var(--fude-text-muted)] hover:text-[var(--fude-text)]");
 
     return (
       <div className="fude-reading-page space-y-8 pb-28">
@@ -273,31 +284,18 @@ export default function Baca() {
         </div>
 
         <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter cerita">
-          <button
-            type="button"
-            aria-pressed={levelFilter === "all"}
-            onClick={() => setLevelFilter("all")}
-            className={chipClass(levelFilter === "all")}
-          >
-            Semua level
-          </button>
-          {levels.map((level) => (
-            <button
-              key={level}
-              type="button"
-              aria-pressed={levelFilter === level}
-              onClick={() => setLevelFilter(level)}
-              className={chipClass(levelFilter === level)}
-            >
-              {level}
-            </button>
-          ))}
-          <span className="mx-1 h-4 w-px bg-[#33312E]" aria-hidden="true" />
+          <SlidingTabs
+            variant="tonal"
+            options={levelOptions}
+            value={levelFilter}
+            onChange={setLevelFilter}
+          />
+          <span className="mx-1 h-4 w-px bg-[var(--fude-border)]" aria-hidden="true" />
           <button
             type="button"
             aria-pressed={unreadOnly}
             onClick={() => setUnreadOnly((value) => !value)}
-            className={chipClass(unreadOnly)}
+            className={unreadChipClass}
           >
             {unreadOnly && <Check size={12} strokeWidth={2.6} aria-hidden="true" />}
             Belum dibaca
