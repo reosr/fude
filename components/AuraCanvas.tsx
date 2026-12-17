@@ -196,16 +196,21 @@ float shockwaves(float r, float g){
 float wings(vec2 q, float g){
   float th = atan(abs(q.x), q.y + 0.0001);
   float r = length(q);
-  float env = smoothstep(0.2, 0.34, th) * (1.0 - smoothstep(1.2, 1.36, th));
-  float a = clamp((th - 0.22) / 1.1, 0.0, 1.0);
-  float len = 1.12 * pow(sin(a * 3.14159), 0.62) + 0.04;
+  float env = smoothstep(0.18, 0.32, th) * (1.0 - smoothstep(1.18, 1.36, th));
+  float a = clamp((th - 0.2) / 1.14, 0.0, 1.0);
+  float len = 1.15 * pow(sin(a * 3.14159), 0.6) + 0.03;
   float s = (r - 1.02) / len;
-  float along = smoothstep(0.0, 0.07, s) * (1.0 - smoothstep(0.55, 1.0, s));
-  float flow = r * 4.2 - t * 2.6;
-  float f1 = pow(0.5 + 0.5 * cos(th * 58.0 + 0.9 * sin(flow * 0.6 + th * 8.0) + 0.5 * flow), 5.0);
-  float f2 = pow(0.5 + 0.5 * cos(th * 29.0 - 1.0 * flow + 1.3), 4.0);
-  float pulse = 0.25 + 0.75 * pow(0.5 + 0.5 * sin(flow * 1.15 + th * 9.0), 2.0);
-  return env * along * (f1 * 1.0 + f2 * 0.4) * pulse * smoothstep(0.22, 0.48, g);
+  float along = smoothstep(0.0, 0.06, s) * (1.0 - smoothstep(0.72, 1.0, s));
+  // Alur bulu: pita memanjang keluar yang meliuk dan bergerak naik.
+  float fl = r * 2.4 - t * 2.2;
+  float warp = 0.55 * sin(fl * 0.9 + th * 6.0);
+  float n = fbm(vec2(th * 8.0 + warp, fl));
+  float feather = smoothstep(0.34, 0.72, n);
+  float streak = pow(0.5 + 0.5 * cos(th * 46.0 + 1.1 * sin(fl * 0.8 + th * 7.0)), 6.0);
+  float ripple = 0.45 + 0.55 * pow(0.5 + 0.5 * sin(fl * 1.6), 2.0);
+  // Tepi luar tiap bulu lebih terang.
+  float edge = smoothstep(0.55, 0.86, s) * (1.0 - smoothstep(0.88, 1.0, s));
+  return env * along * (feather * 0.9 + streak * 0.55 + edge * 0.35) * ripple * smoothstep(0.22, 0.48, g);
 }
 
 // Komet: orb cahaya yang mengorbit cepat dengan ekor panjang.
@@ -301,7 +306,7 @@ vec3 holy(vec2 q){
   float stars = starField(q, g) * pm;
 
   return tint * (rim * 0.8 + mist * 0.55 + wisp * 0.35)
-       + mix(c2, white, 0.45) * rays * (0.75 + 0.7 * g)
+       + mix(c2, white, 0.45) * rays * (0.65 + 0.55 * g)
        + mix(c1, c2, 0.4) * vor * 0.9
        + gold * (r1 * 0.95 + r2 * 0.9 + r3 * 0.85 + ticks * 0.7)
        + mix(c2, white, 0.35) * shock * 0.5
