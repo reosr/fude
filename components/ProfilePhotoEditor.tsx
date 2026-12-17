@@ -403,11 +403,18 @@ export default function ProfilePhotoEditor({
             )}
 
             {imageUrl && !ready && !loadFailed && (         // ⬅️ tambah && !loadFailed
-              <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 text-xs text-[rgb(var(--fp-muted))]">
-                <span className="fpe-spin h-5 w-5 rounded-full border-2 border-[rgb(var(--fp-gold)/0.25)] border-t-[rgb(var(--fp-gold-bright))]" />
-                Memuat foto...
-              </div>
-            )}
+            <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 text-xs text-[rgb(var(--fp-muted))]">
+              <span className="fpe-spin h-5 w-5 rounded-full border-2 border-[rgb(var(--fp-gold)/0.25)] border-t-[rgb(var(--fp-gold-bright))]" />
+              Memuat foto...
+            </div>
+          )}
+
+          {imageUrl && loadFailed && (                    // ⬅️ blok baru
+            <div className="absolute inset-0 flex flex-col items-center justify-center gap-1 px-6 text-center text-xs text-red-400">
+              <span>Foto tidak bisa dibuka.</span>
+              <span className="text-[rgb(var(--fp-muted))]">Coba format JPG atau PNG.</span>
+            </div>
+          )}
 
             {/* Panduan lingkaran saat menggeser foto */}
             <span
