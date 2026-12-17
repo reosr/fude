@@ -857,35 +857,71 @@ html[data-fude-theme="tsuki"] {
   --fude-pattern:rgba(232,215,154,0.08);
 }
 
-/* Kitsune — vermilion torii with foxfire violet. */
-html[data-fude-theme="kitsune"] {
-  --fude-page-bg:#170F22;
-  --fude-surface:#21172E;
-  --fude-surface-deep:#1C1327;
-  --fude-surface-alt:#281C38;
-  --fude-text:#FBF6FD;
-  --fude-primary:#EB5230;
-  --fude-primary-strong:#BE3E27;
-  --fude-secondary:#E2AEFC;
-  --fude-gradient-start:#BE3E27;
-  --fude-gradient-mid:#EB5230;
-  --fude-gradient-end:#E2AEFC;
-  --fude-orb-primary:#EB5230;
-  --fude-orb-secondary:#40263F;
-  --fude-orb-tertiary:#E2AEFC;
-  --fude-hero-glow:rgba(235,82,48,0.20);
-  --fude-secondary-glow:rgba(226,174,252,0.10);
-  --fude-hero-start:#2A1829;
+/* Kinpaku — true black with gold-leaf accents. */
+html[data-fude-theme="kinpaku"] {
+  --fude-page-bg:#0C0B09;
+  --fude-surface:#16130D;
+  --fude-surface-deep:#080706;
+  --fude-surface-alt:#2A2415;
+  --fude-text:#F6F0E0;
+  --fude-primary:#E0B040;
+  --fude-primary-strong:#8E6A1E;
+  --fude-secondary:#F3DFA2;
+  --fude-gradient-start:#8E6A1E;
+  --fude-gradient-mid:#E0B040;
+  --fude-gradient-end:#F3DFA2;
+  --fude-orb-primary:#E0B040;
+  --fude-orb-secondary:#3A2F14;
+  --fude-orb-tertiary:#F3DFA2;
+  --fude-hero-glow:rgba(224,176,64,0.20);
+  --fude-secondary-glow:rgba(243,223,162,0.10);
+  --fude-hero-start:#1B1810;
 
-  --fude-surface-card:#251A33;
-  --fude-surface-nav:#1A1128;
-  --fude-surface-raised:#281C38;
-  --fude-border:#6A5070;
-  --fude-text-muted:#B4AAB7;
-  --fude-text-subtle:#8A808E;
-  --fude-pattern:rgba(235,82,48,0.10);
+  --fude-surface-card:#1B1810;
+  --fude-surface-nav:#110F0A;
+  --fude-surface-raised:#2E2818;
+  --fude-border:#5C4B24;
+  --fude-text-muted:#CDBF9C;
+  --fude-text-subtle:#A89A78;
+  --fude-pattern:rgba(224,176,64,0.10);
 }
 
+
+/* Kitsune */
+:root[data-fude-theme="kitsune"] {
+  --fp-bg: 23 15 34;
+  --fp-hero-base: 25 17 38;
+  --fp-hero-start: 88 44 58;
+  --fp-card: 33 23 46;
+  --fp-card-deep: 28 19 39;
+  --fp-card-raised: 40 28 56;
+  --fp-card-a: 46 34 58;
+  --fp-card-b: 50 30 50;
+  --fp-card-c: 43 30 56;
+  --fp-track: 68 54 82;
+  --fp-btn: 72 58 87;
+  --fp-btn-hover: 94 80 107;
+  --fp-input-border: 106 80 112;
+  --fp-accent: 235 82 48;
+  --fp-accent-deep: 190 62 39;
+  --fp-on-accent: 23 15 34;
+  --fp-gold: 188 146 219;
+  --fp-gold-bright: 226 174 252;
+  --fp-gold-soft: 216 165 244;
+  --fp-gold-pale: 240 212 255;
+  --fp-gold-dark: 94 76 108;
+  --fp-text: 251 246 253;
+  --fp-muted: 180 170 183;
+  --fp-dim: 138 128 142;
+  --fp-info: 143 184 232;
+  --fp-info-border: 120 150 190;
+  --fp-info-card: 32 28 46;
+  --fp-success: 150 219 192;
+  --fp-success-border: 120 176 158;
+  --fp-success-card: 30 36 40;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
+}
 
 
 /* Shared back-button treatment across Fude learning sections. */
