@@ -25,8 +25,9 @@ type Props = {
   grade?: number;
 };
 
-// Kanvas 200% bingkai (sebelumnya 280%), digeser sedikit ke atas.
-const SPAN = 2.0;
+// Kanvas 260% bingkai, digeser sedikit ke atas. Cukup lebar supaya sayap dan sinar
+// panjang (light) sudah pudar sebelum mencapai tepi kanvas, jadi tidak terpotong kotak.
+const SPAN = 2.6;
 const LIFT = 0.2;
 /** WebGL sekarang dipakai, jadi kanvas boleh penuh supaya garis tipis tetap tajam. */
 const RES = 1;
