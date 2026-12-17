@@ -324,8 +324,12 @@ export default function Profil() {
   const [memorizedWords, setMemorizedWords] = useState(0);
   const [totalXp, setTotalXp] = useState(0);
   const [isLoaded, setIsLoaded] = useState(false);
-  const [isEditing, setIsEditing] = useState(false);
-  const [draftName, setDraftName] = useState(DEFAULT_PROFILE.name);
+const [isEditing, setIsEditing] = useState(false);
+const [portalReady, setPortalReady] = useState(false);
+
+useEffect(() => {
+  setPortalReady(true);
+}, []);  const [draftName, setDraftName] = useState(DEFAULT_PROFILE.name);
   const [draftPhotoSettings, setDraftPhotoSettings] =
   useState<ProfilePhotoSettings>({
     photoPositionX: 50,
