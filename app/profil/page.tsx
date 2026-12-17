@@ -2,6 +2,7 @@
 
 import GoogleAuthButton from "@/components/GoogleAuthButton";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import type { ChangeEvent } from "react";
 import {
   Pencil,
