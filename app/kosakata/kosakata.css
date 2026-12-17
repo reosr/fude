@@ -1,7 +1,81 @@
 /* =========================================================
-   Fude Kosakata — upgrade tampilan & animasi interaktif
-   Semua warna memakai token --fp-* yang sudah ada.
+   Fude Kosakata — WebGL ink backdrop + interaksi
    ========================================================= */
+
+/* ---------- Backdrop WebGL ---------- */
+
+.fude-backdrop-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  opacity: 0.55;
+}
+
+/* ---------- Scroll progress & tombol naik ---------- */
+
+.fude-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 60;
+  height: 2px;
+  overflow: hidden;
+  background: rgb(var(--fp-line) / 0.08);
+}
+
+.fude-scroll-progress__bar {
+  height: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: linear-gradient(
+    90deg,
+    rgb(var(--fp-gold-dark)),
+    rgb(var(--fp-gold-bright)) 55%,
+    rgb(var(--fp-accent))
+  );
+  box-shadow: 0 0 12px rgb(var(--fp-gold-bright) / 0.6);
+  will-change: transform;
+}
+
+.fude-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.5rem;
+  z-index: 45;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  border: 1px solid rgb(var(--fp-gold-dark) / 0.6);
+  background: rgb(var(--fp-card-raised) / 0.9);
+  color: rgb(var(--fp-gold-bright));
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  opacity: 0;
+  translate: 0 14px;
+  pointer-events: none;
+  transition: opacity 0.35s ease, translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.3s ease;
+}
+
+.fude-to-top[data-show="true"] {
+  opacity: 1;
+  translate: 0 0;
+  pointer-events: auto;
+}
+
+.fude-to-top:hover {
+  transform: translateY(-3px);
+  border-color: rgb(var(--fp-gold) / 0.7);
+}
+
+/* ---------- Keyframes ---------- */
 
 @keyframes fude-aurora-drift {
   0% { transform: translate3d(0, 0, 0) scale(1); }
@@ -10,14 +84,14 @@
 }
 
 @keyframes fude-hero-sheen {
-  0%, 62% { transform: translateX(-110%) skewX(-18deg); opacity: 0; }
-  70% { opacity: 1; }
+  0%, 60% { transform: translateX(-120%) skewX(-18deg); opacity: 0; }
+  68% { opacity: 1; }
   100% { transform: translateX(360%) skewX(-18deg); opacity: 0; }
 }
 
-@keyframes fude-float-mark {
-  0%, 100% { transform: translateY(0) rotate(-2deg); }
-  50% { transform: translateY(8px) rotate(2deg); }
+@keyframes fude-title-flow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
 }
 
 @keyframes fude-progress-flow {
@@ -30,10 +104,24 @@
   50% { opacity: 0.25; }
 }
 
-@keyframes fude-pulse-ring {
-  0% { box-shadow: 0 0 0 0 rgb(var(--fp-success) / 0.45); }
-  70% { box-shadow: 0 0 0 7px rgb(var(--fp-success) / 0); }
-  100% { box-shadow: 0 0 0 0 rgb(var(--fp-success) / 0); }
+@keyframes fude-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fude-spin-rev {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(-360deg); }
+}
+
+@keyframes fude-orbit-ring {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fude-breathe {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.08); }
 }
 
 @keyframes fude-shimmer {
@@ -41,9 +129,9 @@
   to { background-position: 200% 0; }
 }
 
-@keyframes fude-rail-breathe {
-  0%, 100% { opacity: 0.55; transform: scale(1); }
-  50% { opacity: 0.9; transform: scale(1.06); }
+@keyframes fude-card-in {
+  from { opacity: 0; translate: 0 16px; scale: 0.97; }
+  to { opacity: 1; translate: 0 0; scale: 1; }
 }
 
 @keyframes fude-modal-in {
@@ -63,25 +151,29 @@
 
 /* ---------- Hero ---------- */
 
-.fude-kosakata-hero::after {
+.fude-hero {
+  isolation: isolate;
+}
+
+.fude-hero::after {
   content: "";
   position: absolute;
   top: 0;
   bottom: 0;
   left: 0;
-  z-index: 1;
-  width: 42%;
+  z-index: 2;
+  width: 40%;
   pointer-events: none;
-  background: linear-gradient(100deg, transparent, rgb(var(--fp-gold-bright) / 0.08), transparent);
-  transform: translateX(-110%) skewX(-18deg);
-  animation: fude-hero-sheen 11s ease-in-out infinite;
+  background: linear-gradient(100deg, transparent, rgb(var(--fp-gold-bright) / 0.07), transparent);
+  transform: translateX(-120%) skewX(-18deg);
+  animation: fude-hero-sheen 12s ease-in-out infinite;
 }
 
 .fude-aurora {
   position: absolute;
   z-index: 0;
   border-radius: 9999px;
-  filter: blur(56px);
+  filter: blur(60px);
   pointer-events: none;
   will-change: transform;
   animation: fude-aurora-drift 16s ease-in-out infinite alternate;
@@ -89,30 +181,40 @@
 
 .fude-aurora--a {
   top: -90px;
-  right: -50px;
+  right: -40px;
   width: 280px;
   height: 280px;
   background: radial-gradient(circle, rgb(var(--fp-accent) / 0.5), transparent 70%);
 }
 
 .fude-aurora--b {
-  bottom: -110px;
-  left: -40px;
-  width: 240px;
-  height: 240px;
-  background: radial-gradient(circle, rgb(var(--fp-gold-bright) / 0.42), transparent 70%);
+  bottom: -120px;
+  left: -50px;
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgb(var(--fp-gold-bright) / 0.4), transparent 70%);
   animation-duration: 22s;
   animation-delay: -7s;
-}
-
-.fude-hero-mark {
-  animation: fude-float-mark 9s ease-in-out infinite;
-  will-change: transform;
 }
 
 .fude-hero-dot {
   animation: fude-dot-blink 2.4s ease-in-out infinite;
   box-shadow: 0 0 12px rgb(var(--fp-gold-bright) / 0.8);
+}
+
+.fude-hero-title {
+  background: linear-gradient(
+    100deg,
+    rgb(var(--fp-text)) 15%,
+    rgb(var(--fp-gold-bright)) 45%,
+    rgb(var(--fp-accent)) 65%,
+    rgb(var(--fp-text)) 90%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: fude-title-flow 9s ease-in-out infinite alternate;
 }
 
 .fude-stat {
@@ -140,9 +242,8 @@
   font-variant-numeric: tabular-nums;
 }
 
-.fude-stat--ok b {
-  color: rgb(var(--fp-success));
-}
+.fude-stat--ok b { color: rgb(var(--fp-success)); }
+.fude-stat--warn b { color: rgb(var(--fp-gold-bright)); }
 
 .fude-stat:hover {
   transform: translateY(-2px);
@@ -155,7 +256,6 @@
 }
 
 .fude-progress__fill {
-  min-width: 0;
   background: linear-gradient(
     90deg,
     rgb(var(--fp-gold-dark)),
@@ -169,6 +269,71 @@
   animation: fude-progress-flow 4s linear infinite;
 }
 
+/* ---------- Orbit kanji ---------- */
+
+.fude-orbit {
+  position: relative;
+  width: 210px;
+  height: 210px;
+}
+
+.fude-orbit__core {
+  position: absolute;
+  inset: 24%;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgb(var(--fp-gold-bright) / 0.35), transparent 70%);
+  filter: blur(16px);
+  animation: fude-breathe 6s ease-in-out infinite;
+}
+
+.fude-orbit__ring {
+  position: absolute;
+  inset: 13%;
+  border-radius: 9999px;
+  border: 1px dashed rgb(var(--fp-gold) / 0.25);
+  animation: fude-orbit-ring 42s linear infinite;
+}
+
+.fude-orbit__arm,
+.fude-orbit__node {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.fude-orbit__node {
+  animation: fude-spin 26s linear infinite;
+}
+
+.fude-orbit__char {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  border: 1px solid rgb(var(--fp-gold) / 0.35);
+  background: rgb(var(--fp-card-raised) / 0.85);
+  color: rgb(var(--fp-gold-bright));
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  animation: fude-spin-rev 26s linear infinite;
+}
+
+.fude-orbit__center {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 42px;
+  color: rgb(var(--fp-text));
+  text-shadow: 0 0 26px rgb(var(--fp-gold-bright) / 0.45);
+}
+
 /* ---------- Search ---------- */
 
 .fude-search {
@@ -176,9 +341,7 @@
   transition: transform 0.3s ease;
 }
 
-.fude-search:focus-within {
-  transform: translateY(-1px);
-}
+.fude-search:focus-within { transform: translateY(-1px); }
 
 .fude-search input {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
@@ -203,6 +366,7 @@
 }
 
 .fude-kbd {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   min-width: 1.6rem;
@@ -217,73 +381,61 @@
   box-shadow: 0 1px 0 rgb(var(--fp-line) / 0.25);
 }
 
-/* ---------- Kartu kosakata ---------- */
+/* ---------- Kartu ---------- */
 
-.fude-vocab-card {
+.fude-kosakata-page .fude-vocab-card {
+  --rx: 0deg;
+  --ry: 0deg;
+  --lift: 0px;
   --mx: 50%;
   --my: 50%;
-  isolation: isolate;
-  will-change: transform;
+  transform: perspective(1000px) rotateX(var(--rx)) rotateY(var(--ry)) translate3d(0, var(--lift), 0);
+  transform-style: preserve-3d;
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.4s ease, box-shadow 0.4s ease;
 }
 
-/* Sheen sweep saat hover */
-.fude-vocab-card::before {
-  content: "";
-  position: absolute;
-  top: -60%;
-  bottom: -60%;
-  left: 0;
-  z-index: 4;
-  width: 45%;
-  pointer-events: none;
-  background: linear-gradient(100deg, transparent, rgb(var(--fp-gold-bright) / 0.14), transparent);
-  transform: translateX(-140%) skewX(-16deg);
+.fude-kosakata-page .fude-vocab-card:hover {
+  border-color: rgb(var(--fp-gold) / 0.6);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.4), 0 0 34px rgb(var(--fp-gold) / 0.16);
+}
+
+.fude-vocab-card__sheen {
+  background: linear-gradient(100deg, transparent 25%, rgb(var(--fp-gold-bright) / 0.16) 50%, transparent 75%);
+  transform: translateX(-110%) skewX(-14deg);
   transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-.fude-vocab-card:hover::before {
-  transform: translateX(260%) skewX(-16deg);
+.group:hover .fude-vocab-card__sheen,
+.group:focus-visible .fude-vocab-card__sheen {
+  transform: translateX(110%) skewX(-14deg);
 }
 
-/* Spotlight yang mengikuti kursor */
-.fude-vocab-card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 5;
-  pointer-events: none;
+.fude-vocab-card__spot {
   background: radial-gradient(
     240px circle at var(--mx, 50%) var(--my, 50%),
-    rgb(var(--fp-gold-bright) / 0.18),
-    transparent 65%
+    rgb(var(--fp-gold-bright) / 0.22),
+    transparent 62%
   );
   opacity: 0;
-  transition: opacity 0.4s ease;
+  transition: opacity 0.35s ease;
 }
 
-.fude-vocab-card:hover::after,
-.fude-vocab-card:focus-visible::after {
+.group:hover .fude-vocab-card__spot,
+.group:focus-visible .fude-vocab-card__spot {
   opacity: 1;
 }
 
-.fude-vocab-rail::before {
-  content: "";
-  position: absolute;
-  inset: -40% -20%;
-  z-index: 0;
-  pointer-events: none;
-  background: radial-gradient(circle at 50% 45%, rgb(var(--fp-gold-bright) / 0.18), transparent 62%);
-  opacity: 0.45;
-  transition: opacity 0.45s ease, transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+.fude-rail-glow {
+  background: radial-gradient(circle at 50% 45%, rgb(var(--fp-gold-bright) / 0.22), transparent 62%);
+  opacity: 0.35;
+  transition: opacity 0.45s ease;
 }
 
-.group:hover .fude-vocab-rail::before {
-  opacity: 1;
-  transform: scale(1.08);
-}
+.group:hover .fude-rail-glow { opacity: 0.9; }
 
 .fude-mem-dot {
-  animation: fude-pulse-ring 2.6s ease-out infinite;
+  box-shadow: 0 0 0 0 rgb(var(--fp-success) / 0.5);
+  animation: fude-breathe 2.6s ease-in-out infinite;
 }
 
 .fude-card-arrow {
@@ -294,6 +446,12 @@
 .group:hover .fude-card-arrow,
 .group:focus-visible .fude-card-arrow {
   transform: translate(0, 0);
+}
+
+/* Kartu masuk berurutan saat filter/sumber berganti */
+.fude-vocab-grid[data-enter="a"] > .fude-vocab-card,
+.fude-vocab-grid[data-enter="b"] > .fude-vocab-card {
+  animation: fude-card-in 0.55s cubic-bezier(0.2, 0.85, 0.25, 1) both;
 }
 
 /* ---------- Skeleton ---------- */
@@ -322,9 +480,7 @@
 }
 
 @media (max-width: 639px) {
-  .fude-word-modal__panel {
-    animation-name: fude-sheet-up;
-  }
+  .fude-word-modal__panel { animation-name: fude-sheet-up; }
 }
 
 .fude-word-glow {
@@ -338,34 +494,37 @@
   transform: translate(-50%, -50%);
   background: radial-gradient(circle, rgb(var(--fp-gold-bright) / 0.18), transparent 62%);
   filter: blur(12px);
-  animation: fude-rail-breathe 6s ease-in-out infinite;
+  animation: fude-breathe 6s ease-in-out infinite;
 }
 
 /* ---------- Reduced motion ---------- */
 
 @media (prefers-reduced-motion: reduce) {
+  .fude-backdrop-canvas { opacity: 0.4; }
+
   .fude-aurora,
-  .fude-hero-mark,
   .fude-hero-dot,
+  .fude-hero-title,
   .fude-progress__fill,
-  .fude-skeleton,
+  .fude-orbit__core,
+  .fude-orbit__ring,
+  .fude-orbit__node,
+  .fude-orbit__char,
   .fude-mem-dot,
+  .fude-skeleton,
   .fude-word-glow,
-  .fude-kosakata-hero::after {
+  .fude-hero::after,
+  .fude-vocab-grid[data-enter] > .fude-vocab-card {
     animation: none !important;
   }
 
-  .fude-vocab-card::before,
-  .fude-vocab-card::after {
-    transition: none;
-  }
-
   .fude-word-modal__panel,
-  .fude-word-modal__scrim {
-    animation: none;
-  }
+  .fude-word-modal__scrim { animation: none; }
 
-  .fude-search:focus-within {
-    transform: none;
+  .fude-search:focus-within { transform: none; }
+
+  .fude-kosakata-page .fude-vocab-card {
+    transform: none !important;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
   }
 }
