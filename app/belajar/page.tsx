@@ -60,6 +60,7 @@ function MobileLearningBackControl({
     <div
       data-mobile-back-scope={desktopFixed ? "minna-lesson" : undefined}
       data-desktop-back={showOnDesktop ? "true" : undefined}
+      data-fude-page-back=""
       className={`pointer-events-none fixed left-5 top-5 z-[55] ${
         desktopFixed
           ? "md:left-[max(1.25rem,calc(50vw-35.5rem))] md:top-6"
