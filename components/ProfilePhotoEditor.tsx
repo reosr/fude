@@ -386,7 +386,7 @@ export default function ProfilePhotoEditor({
                   });
                   setReady(true);
                 }}
-                className={`fpe-pop absolute max-w-none pointer-events-none ${dragging ? "" : "transition-transform duration-200 group-hover:scale-[1.015]"}`}
+                className="pointer-events-none absolute max-w-none select-none"
                 style={
                   layout
                     ? {
