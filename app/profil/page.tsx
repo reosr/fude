@@ -284,6 +284,7 @@ export default function Profil() {
   const [photoEditorFile, setPhotoEditorFile] = useState<File | null>(null);
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
+  const [photoReady, setPhotoReady] = useState(false);
   const [currentBab, setCurrentBab] = useState(1);
   const [completedBab, setCompletedBab] = useState(0);
   const [completedJLPT, setCompletedJLPT] = useState(0);
@@ -338,6 +339,8 @@ export default function Profil() {
         setPhotoSrc(currentPhotoUrl);
       } catch (error) {
         console.error("Gagal memuat foto profil:", error);
+      } finally {
+        if (active) setPhotoReady(true);
       }
     };
 
@@ -536,7 +539,7 @@ export default function Profil() {
 
             {/* CHARACTER HERO */}
       <section
-        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.5)] bg-[rgb(var(--fp-hero-base))] shadow-[0_18px_60px_rgba(0,0,0,0.35)] transition-[border-color,box-shadow] duration-700"
+        className="relative isolate rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.5)] bg-[rgb(var(--fp-hero-base))] shadow-[0_18px_60px_rgba(0,0,0,0.35)] transition-[border-color,box-shadow] duration-700"
         style={{
           backgroundImage:
             "radial-gradient(circle at 85% 20%, rgb(var(--fp-accent) / 0.22), transparent 32%), radial-gradient(circle at 10% 100%, rgb(var(--fp-gold-bright) / 0.12), transparent 40%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 65%)",
@@ -544,32 +547,35 @@ export default function Profil() {
           boxShadow: `0 18px 60px rgba(0,0,0,0.35), 0 0 42px rgba(${rankStyle.color}, 0.16)`,
         }}
       >
-        {/* Japanese ornaments */}
-        <div
-          className="absolute right-6 top-6 text-[110px] font-serif leading-none pointer-events-none select-none transition-colors duration-700"
-          style={{
-            writingMode: "vertical-rl",
-            color: `rgba(${rankStyle.color}, 0.1)`,
-          }}
-        >
-          {rankStyle.kanji}
+        {/* Ornamen latar diklip di dalam kartu; aura avatar bebas keluar ke atas */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden rounded-[28px]">
+          {/* Japanese ornaments */}
+          <div
+            className="absolute right-6 top-6 text-[110px] font-serif leading-none pointer-events-none select-none transition-colors duration-700"
+            style={{
+              writingMode: "vertical-rl",
+              color: `rgba(${rankStyle.color}, 0.1)`,
+            }}
+          >
+            {rankStyle.kanji}
+          </div>
+
+          <div className="absolute -right-12 -bottom-24 w-72 h-72 rounded-full border border-[rgb(var(--fp-gold)/0.15)] pointer-events-none" />
+          <div className="absolute -right-2 -bottom-16 w-56 h-56 rounded-full border border-[rgb(var(--fp-accent)/0.15)] pointer-events-none" />
+
+          <svg
+            className="absolute bottom-0 right-0 w-[55%] max-w-[420px] opacity-[0.13] pointer-events-none"
+            viewBox="0 0 420 220"
+            fill="none"
+            aria-hidden="true"
+          >
+            <circle cx="310" cy="70" r="48" style={{ fill: "rgb(var(--fp-accent))" }} />
+            <path d="M0 210 L100 125 L160 180 L245 105 L420 210Z" style={{ fill: "rgb(var(--fp-dim))" }} />
+            <path d="M210 210 V78 M345 210 V78" style={{ stroke: "rgb(var(--fp-gold-bright))" }} strokeWidth="15" />
+            <path d="M175 78 H380 M195 55 H360" style={{ stroke: "rgb(var(--fp-accent))" }} strokeWidth="13" />
+            <path d="M198 55 L180 78 M375 55 L395 78" style={{ stroke: "rgb(var(--fp-accent))" }} strokeWidth="9" />
+          </svg>
         </div>
-
-        <div className="absolute -right-12 -bottom-24 w-72 h-72 rounded-full border border-[rgb(var(--fp-gold)/0.15)] pointer-events-none" />
-        <div className="absolute -right-2 -bottom-16 w-56 h-56 rounded-full border border-[rgb(var(--fp-accent)/0.15)] pointer-events-none" />
-
-        <svg
-          className="absolute bottom-0 right-0 w-[55%] max-w-[420px] opacity-[0.13] pointer-events-none"
-          viewBox="0 0 420 220"
-          fill="none"
-          aria-hidden="true"
-        >
-          <circle cx="310" cy="70" r="48" style={{ fill: "rgb(var(--fp-accent))" }} />
-          <path d="M0 210 L100 125 L160 180 L245 105 L420 210Z" style={{ fill: "rgb(var(--fp-dim))" }} />
-          <path d="M210 210 V78 M345 210 V78" style={{ stroke: "rgb(var(--fp-gold-bright))" }} strokeWidth="15" />
-          <path d="M175 78 H380 M195 55 H360" style={{ stroke: "rgb(var(--fp-accent))" }} strokeWidth="13" />
-          <path d="M198 55 L180 78 M375 55 L395 78" style={{ stroke: "rgb(var(--fp-accent))" }} strokeWidth="9" />
-        </svg>
 
         <div className="relative z-10 grid grid-cols-1 md:grid-cols-[190px_1fr] gap-7 p-6 md:p-9">
 
@@ -595,14 +601,22 @@ export default function Profil() {
                     title="Ganti foto profil"
                     className="group relative block rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--fp-gold))]"
                   >
-                    <ProfilePicture
-                      photoPositionX={profile.photoPositionX}
-                      photoPositionY={profile.photoPositionY}
-                      photoZoom={profile.photoZoom}
-                      photoSrc={photoSrc}
-                      size={132}
-                      className="border border-[rgb(var(--fp-gold)/0.5)] transition group-hover:border-[rgb(var(--fp-gold-bright))]"
-                    />
+                    {photoReady ? (
+                      <ProfilePicture
+                        photoPositionX={profile.photoPositionX}
+                        photoPositionY={profile.photoPositionY}
+                        photoZoom={profile.photoZoom}
+                        photoSrc={photoSrc}
+                        size={132}
+                        className="border border-[rgb(var(--fp-gold)/0.5)] transition group-hover:border-[rgb(var(--fp-gold-bright))]"
+                      />
+                    ) : (
+                      <span
+                        aria-hidden="true"
+                        className="block animate-pulse rounded-full border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-card-raised))]"
+                        style={{ width: 132, height: 132 }}
+                      />
+                    )}
                     <span className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[rgb(var(--fp-card-deep))] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-card-deep))] shadow-lg transition group-hover:scale-105 group-hover:bg-[rgb(var(--fp-gold-bright))]">
                       <Camera size={16} />
                     </span>

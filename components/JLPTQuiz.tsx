@@ -13,7 +13,7 @@ import {
 } from "../lib/gamification";
 
 import { syncNewCollectionUnlocks } from "../lib/profile-collections";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import FudeAudioPlayer from "@/components/FudeAudioPlayer";
 import JapaneseReading from "@/components/JapaneseReading";
 import jlptOptionIndexMigrations from "@/data/jlpt-option-index-migrations.json";
@@ -27,6 +27,7 @@ import {
   AlertTriangle,
   ChevronLeft,
   ChevronRight,
+  Check,
   Clock3,
   Grid3X3,
   X,
@@ -426,13 +427,57 @@ export default function JLPTQuiz({
   };
 
   // Simpan progres otomatis saat pengguna meninggalkan ujian via tombol kembali global.
+  // Efek ini hanya jalan saat unmount; nilai terbaru dibaca lewat ref supaya tidak memicu loop setState.
+  const progressSnapshotRef = useRef({
+    isFinished,
+    activeSection,
+    currentIndex,
+    userAnswers,
+    sectionPositions,
+    storageKey,
+    completedOnce,
+    hasMigrations: Boolean(setOptionIndexMigrations),
+  });
+  progressSnapshotRef.current = {
+    isFinished,
+    activeSection,
+    currentIndex,
+    userAnswers,
+    sectionPositions,
+    storageKey,
+    completedOnce,
+    hasMigrations: Boolean(setOptionIndexMigrations),
+  };
   useEffect(() => {
     return () => {
-      if (!isFinished) {
-        saveProgress(activeSection, currentIndex);
+      const snap = progressSnapshotRef.current;
+      if (snap.isFinished) return;
+      try {
+        const saved = localStorage.getItem(snap.storageKey);
+        const parsed: SavedQuizResult = saved ? JSON.parse(saved) : {};
+        const updatedPositions: Record<SectionId, number> = {
+          ...snap.sectionPositions,
+          [snap.activeSection]: snap.currentIndex,
+        };
+        localStorage.setItem(
+          snap.storageKey,
+          JSON.stringify({
+            ...parsed,
+            answers: snap.userAnswers,
+            activeSection: snap.activeSection,
+            currentIndex: snap.currentIndex,
+            sectionPositions: updatedPositions,
+            isFinished: false,
+            isPerfect: false,
+            completedOnce: snap.completedOnce,
+            answerOrderVersion: snap.hasMigrations ? JLPT_OPTION_ORDER_VERSION : parsed.answerOrderVersion,
+          })
+        );
+      } catch (error) {
+        console.error("Gagal menyimpan progress ujian JLPT:", error);
       }
     };
-  }, [isFinished, activeSection, currentIndex, userAnswers, sectionPositions]);
+  }, []);
 
   // ==========================================
   // LOAD HASIL SEBELUMNYA
@@ -1069,7 +1114,7 @@ export default function JLPTQuiz({
   // ==========================================
   if (isFinished && !showReview) {
     return (
-      <div className="bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-line)/0.10)] rounded-3xl p-8 text-center shadow-xl mt-8 animate-in fade-in zoom-in-95">
+      <div className="relative mt-8 overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-8 text-center shadow-[0_18px_50px_rgba(0,0,0,0.35)] animate-in fade-in zoom-in-95" style={{ backgroundImage: "linear-gradient(160deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 45%, rgb(var(--fp-card-deep)))" }}>
         <Trophy
           className="mx-auto text-[rgb(var(--fp-gold))] mb-4"
           size={64}
@@ -1171,42 +1216,50 @@ export default function JLPTQuiz({
             return (
               <div
                 key={section.id}
-                className="bg-[rgb(var(--fp-card-deep))] border border-[rgb(var(--fp-line)/0.10)] p-4 rounded-xl flex justify-between items-center"
+                className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised)/0.6)] p-4"
               >
-                <div>
-                  <p className="font-bold text-sm text-[rgb(var(--fp-text))]">
-                    {section.label}
-                  </p>
+                <div className="flex items-center justify-between gap-3">
+                  <div className="min-w-0">
+                    <p className="truncate text-sm font-bold text-[rgb(var(--fp-text))]">
+                      {section.label}
+                    </p>
 
-                  <p className="text-xs text-[rgb(var(--fp-muted))]">
-                    {questions.length} Soal
-                  </p>
+                    <p className="text-xs text-[rgb(var(--fp-muted))]">
+                      {questions.length} Soal
+                    </p>
+                  </div>
+
+                  <div className="shrink-0 text-right">
+                    <p
+                      className={`text-lg font-black tabular-nums ${
+                        scorePercent >= 60
+                          ? "text-[rgb(var(--fp-success))]"
+                          : "text-[rgb(var(--fp-accent))]"
+                      }`}
+                    >
+                      {scorePercent}%
+                    </p>
+
+                    <p className="text-xs text-[rgb(var(--fp-muted))]">
+                      {correct} Benar
+                    </p>
+                  </div>
                 </div>
-
-                <div className="text-right">
-                  <p
-                    className={`font-bold text-lg ${
-                      scorePercent >= 60
-                        ? "text-green-500"
-                        : "text-red-500"
-                    }`}
-                  >
-                    {scorePercent}%
-                  </p>
-
-                  <p className="text-xs text-[rgb(var(--fp-muted))]">
-                    {correct} Benar
-                  </p>
+                <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-[rgb(var(--fp-track))]">
+                  <div
+                    className={`h-full rounded-full ${scorePercent >= 60 ? "bg-[rgb(var(--fp-success))]" : "bg-[rgb(var(--fp-accent))]"}`}
+                    style={{ width: `${scorePercent}%` }}
+                  />
                 </div>
               </div>
             );
           })}
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+        <div className="mx-auto flex max-w-md flex-col gap-3 sm:flex-row">
           <button
             onClick={() => setShowReview(true)}
-            className="flex-1 bg-[rgb(var(--fp-gold))] text-white font-bold py-3 rounded-xl hover:bg-[rgb(var(--fp-gold))] transition-colors flex items-center justify-center gap-2"
+            className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[rgb(var(--fp-gold-soft))] to-[rgb(var(--fp-gold))] py-3 font-bold text-[rgb(var(--fp-bg))] shadow-[0_8px_22px_-8px_rgb(var(--fp-gold)/0.6)] transition-all"
           >
             <BookOpen size={18} />
             Lihat Pembahasan
@@ -1215,7 +1268,7 @@ export default function JLPTQuiz({
           {!isPerfect ? (
             <button
               onClick={handleReset}
-              className="flex-1 bg-[rgb(var(--fp-track))] text-white font-bold py-3 rounded-xl hover:bg-[#444] transition-colors flex items-center justify-center gap-2"
+              className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] py-3 font-bold text-[rgb(var(--fp-text))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
             >
               <RotateCcw size={18} />
               Ulangi Ujian
@@ -1237,7 +1290,7 @@ export default function JLPTQuiz({
   // ==========================================
   if (isFinished && showReview) {
     return (
-      <div className="bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-line)/0.10)] rounded-3xl p-6 md:p-8 shadow-xl mt-4 animate-in slide-in-from-bottom-8">
+      <div className="relative mt-4 overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-6 shadow-[0_18px_50px_rgba(0,0,0,0.35)] animate-in slide-in-from-bottom-8 md:p-8" style={{ backgroundImage: "linear-gradient(160deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 45%, rgb(var(--fp-card-deep)))" }}>
         <div className="flex items-center gap-3 border-b border-[rgb(var(--fp-line)/0.10)] pb-4 mb-6">
           <button
             onClick={() => setShowReview(false)}
@@ -1269,7 +1322,7 @@ export default function JLPTQuiz({
 
             return (
               <div key={section.id} className="space-y-4">
-                <h4 className="font-bold text-lg text-[rgb(var(--fp-text))] border-l-4 border-[rgb(var(--fp-accent))] pl-3 py-1 bg-[rgb(var(--fp-accent)/0.5)]">
+                <h4 className="rounded-r-xl border-l-4 border-[rgb(var(--fp-gold))] bg-[rgb(var(--fp-gold)/0.1)] py-2 pl-3 pr-3 text-lg font-bold text-[rgb(var(--fp-gold-bright))]">
                   {section.label}
                 </h4>
 
@@ -1292,22 +1345,22 @@ export default function JLPTQuiz({
                   return (
                     <div
                       key={index}
-                      className={`p-4 rounded-xl border ${
+                      className={`rounded-2xl border p-4 ${
                         isCorrect
-                          ? "border-green-900/50 bg-green-900/10"
-                          : "border-red-900/50 bg-red-900/10"
+                          ? "border-[rgb(var(--fp-success-border)/0.5)] bg-[rgb(var(--fp-success-card)/0.6)]"
+                          : "border-[rgb(var(--fp-accent)/0.35)] bg-[rgb(var(--fp-accent)/0.07)]"
                       }`}
                     >
                       <div className="flex items-start gap-3">
                         <div className="mt-1 shrink-0">
                           {isCorrect ? (
                             <CheckCircle2
-                              className="text-green-500"
+                              className="text-[rgb(var(--fp-success))]"
                               size={20}
                             />
                           ) : (
                             <XCircle
-                              className="text-red-500"
+                              className="text-[rgb(var(--fp-accent))]"
                               size={20}
                             />
                           )}
@@ -1393,7 +1446,7 @@ export default function JLPTQuiz({
                                   </p>
                                   <div className="space-y-1">
                                     {reviewOptions.map((option, optionIndex) => (
-                                      <p key={optionIndex} className={optionIndex === question.answer ? "text-sm leading-relaxed font-bold text-green-400" : "text-sm leading-relaxed text-[rgb(var(--fp-text))]"}>
+                                      <p key={optionIndex} className={optionIndex === question.answer ? "text-sm leading-relaxed font-bold text-[rgb(var(--fp-success))]" : "text-sm leading-relaxed text-[rgb(var(--fp-text))]"}>
                                         <span className="mr-2 font-bold text-[rgb(var(--fp-gold-bright))]">{optionIndex + 1}.</span>
                                         <JapaneseReading showKana={false} showRomaji={false}
                                           html={option}
@@ -1412,7 +1465,7 @@ export default function JLPTQuiz({
                           <div className="space-y-1 text-sm mb-4">
                             <p className="text-[rgb(var(--fp-muted))]">
                               Jawaban kamu:{" "}
-                              <span className={isUnanswered ? "text-yellow-500" : isCorrect ? "text-green-500 font-bold" : "text-red-500 font-bold"}>
+                              <span className={isUnanswered ? "text-[rgb(var(--fp-gold-bright))]" : isCorrect ? "font-bold text-[rgb(var(--fp-success))]" : "font-bold text-[rgb(var(--fp-accent))]"}>
                                 {isUnanswered ? "Tidak dijawab" : question.type === "sentence-composition" ? (
                               <span className="inline-flex items-center gap-2">
                                 <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-md bg-[rgb(var(--fp-gold)/0.15)] px-1.5 text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
@@ -1466,11 +1519,11 @@ export default function JLPTQuiz({
           })}
         </div>
 
-        <div className="mt-6 pt-4 border-t border-[rgb(var(--fp-line)/0.10)] flex flex-wrap justify-end gap-3">
+        <div className="mt-6 flex flex-wrap justify-end gap-3 border-t border-[rgb(var(--fp-line)/0.10)] pt-4">
           {!isPerfect && (
             <button
               onClick={handleReset}
-              className="bg-[rgb(var(--fp-track))] text-white font-bold py-2 px-6 rounded-xl hover:bg-[#444] transition-colors flex items-center gap-2"
+              className="flex items-center gap-2 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] px-6 py-2 font-bold text-[rgb(var(--fp-text))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
             >
               <RotateCcw size={16} />
               Ulangi Ujian
@@ -1479,7 +1532,7 @@ export default function JLPTQuiz({
 
           <button
             onClick={() => setShowReview(false)}
-            className="bg-[rgb(var(--fp-gold))] text-white font-bold py-2 px-6 rounded-xl hover:bg-[rgb(var(--fp-gold))] transition-colors"
+            className="rounded-xl bg-gradient-to-r from-[rgb(var(--fp-gold-soft))] to-[rgb(var(--fp-gold))] px-6 py-2 font-bold text-[rgb(var(--fp-bg))] shadow-[0_8px_22px_-8px_rgb(var(--fp-gold)/0.6)] transition-all"
           >
             Kembali ke Skor
           </button>
@@ -1539,8 +1592,11 @@ export default function JLPTQuiz({
 
       {currentQ && (
         <div className="sticky top-[4.5rem] z-[54] -mx-4 mb-3 px-4 md:hidden">
-          <div className="rounded-2xl border border-[rgb(var(--fp-accent-deep)/0.9)] bg-[rgb(var(--fp-bg)/0.95)] px-3 py-2.5 shadow-[0_10px_28px_rgba(0,0,0,0.4)] backdrop-blur-xl">
+          <div className="rounded-2xl border border-[rgb(var(--fp-gold-dark)/0.6)] bg-[rgb(var(--fp-card)/0.94)] px-3 py-2.5 shadow-[0_10px_28px_rgba(0,0,0,0.4)] backdrop-blur-xl">
             <div className="flex items-center gap-2.5">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.12)] font-mincho text-base font-black text-[rgb(var(--fp-gold-bright))]" aria-hidden="true">
+                問
+              </div>
               <div className="min-w-0 flex-1">
                 <p className="truncate text-[9px] font-bold uppercase tracking-[0.12em] text-[rgb(var(--fp-muted))]">
                   {testSet.title}
@@ -1652,7 +1708,7 @@ export default function JLPTQuiz({
                     aria-current={isActive ? "page" : undefined}
                     className={`shrink-0 rounded-lg border px-3 py-2 text-[10px] font-bold transition-colors ${
                       isActive
-                        ? "border-[rgb(var(--fp-accent))] bg-[rgb(var(--fp-accent)/0.15)] text-[rgb(var(--fp-accent))]"
+                        ? "border-[rgb(var(--fp-gold)/0.55)] bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
                         : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))]"
                     } disabled:cursor-not-allowed disabled:opacity-40`}
                   >
@@ -1681,7 +1737,7 @@ export default function JLPTQuiz({
                     disabled={isActiveBlockExpired}
                     className={`flex h-10 min-w-0 items-center justify-center rounded-lg border text-sm font-bold tabular-nums transition-colors ${
                       isCurrent
-                        ? "border-[rgb(var(--fp-accent))] bg-[rgb(var(--fp-accent))] text-white shadow-md shadow-[rgb(var(--fp-accent)/0.2)]"
+                        ? "border-[rgb(var(--fp-gold)/0.75)] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))] shadow-md shadow-[rgb(var(--fp-gold)/0.25)]"
                         : isQuestionAnswered
                           ? "border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.1)] text-[rgb(var(--fp-gold-bright))]"
                           : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))]"
@@ -1711,7 +1767,13 @@ export default function JLPTQuiz({
         </div>
       )}
 
-      <div className="bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-line)/0.10)] rounded-3xl p-4 md:p-8 shadow-xl mt-4">
+      <div
+        className="relative mt-4 overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-4 shadow-[0_18px_50px_rgba(0,0,0,0.35)] md:p-8"
+        style={{
+          backgroundImage:
+            "linear-gradient(160deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 45%, rgb(var(--fp-card-deep)))",
+        }}
+      >
         <div className="hidden items-center gap-3 border-b border-[rgb(var(--fp-line)/0.10)] pb-4 mb-6 md:flex">
           <div>
             <h3 className="text-xl font-bold text-[rgb(var(--fp-text))] leading-tight">
@@ -1775,15 +1837,15 @@ export default function JLPTQuiz({
                     getExamBlockId(section.id) !== activeExamBlock)
                 }
                 aria-current={isActive ? "step" : undefined}
-                className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all ${
+                className={`flex items-center gap-2 rounded-xl border px-4 py-2 text-sm font-bold whitespace-nowrap transition-all ${
                   isActive
-                    ? "bg-[rgb(var(--fp-accent))] text-white shadow-lg"
-                    : "bg-[rgb(var(--fp-card-raised))] border border-[rgb(var(--fp-line)/0.10)] text-[rgb(var(--fp-muted))] hover:text-[rgb(var(--fp-text))]"
+                    ? "border-[rgb(var(--fp-gold)/0.55)] bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))] shadow-[0_0_24px_rgb(var(--fp-gold)/0.12)]"
+                    : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))] hover:text-[rgb(var(--fp-text))]"
                 } disabled:cursor-not-allowed disabled:opacity-40`}
               >
                 <span>{section.label}</span>
                 <span className={`rounded-md px-1.5 py-0.5 text-[10px] leading-none ${
-                  isActive ? "bg-white/15 text-white" : "bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-muted))]"
+                  isActive ? "bg-[rgb(var(--fp-gold)/0.22)] text-[rgb(var(--fp-gold-pale))]" : "bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-muted))]"
                 }`}>
                   {sectionAnswered}/{sectionQuestions.length}
                 </span>
@@ -1843,7 +1905,7 @@ export default function JLPTQuiz({
                   disabled={isActiveBlockExpired}
                   className={`flex h-10 min-w-0 items-center justify-center rounded-lg border text-sm font-bold tabular-nums transition-colors ${
                     isCurrent
-                      ? "border-[rgb(var(--fp-accent))] bg-[rgb(var(--fp-accent))] text-white shadow-md shadow-[rgb(var(--fp-accent)/0.2)]"
+                      ? "border-[rgb(var(--fp-gold)/0.75)] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))] shadow-md shadow-[rgb(var(--fp-gold)/0.25)]"
                       : isQuestionAnswered
                         ? "border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.1)] text-[rgb(var(--fp-gold-bright))] hover:bg-[rgb(var(--fp-gold)/0.2)]"
                         : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))] hover:border-[rgb(var(--fp-dim))] hover:text-[rgb(var(--fp-text))]"
@@ -1868,35 +1930,68 @@ export default function JLPTQuiz({
 
         {currentQ ? (
           <div className="flex-1 flex flex-col">
-            <div className="flex justify-between items-center mb-4">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs font-bold text-[rgb(var(--fp-accent))] bg-[rgb(var(--fp-accent)/0.1)] px-2 py-1 rounded-md uppercase tracking-wider">
+            <div className="mb-4 flex items-start justify-between gap-3">
+              <div className="flex min-w-0 flex-wrap items-center gap-2">
+                <span className="rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.12)] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[rgb(var(--fp-gold-bright))]">
                   {SECTIONS.find(
                     (section) => section.id === activeSection
                   )?.label}
                 </span>
                 {!isListeningExamItem && currentQ.itemType && getItemTypeLabel(currentQ.itemType) && (
-                  <span className="rounded-md border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] px-2 py-1 text-[11px] font-semibold text-[rgb(var(--fp-gold-bright))]">
+                  <span className="rounded-full border border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-card-raised))] px-2.5 py-1 text-[11px] font-semibold text-[rgb(var(--fp-muted))]">
                     {getItemTypeLabel(currentQ.itemType)}
                   </span>
                 )}
               </div>
 
-              <span className="text-xs font-bold text-[rgb(var(--fp-muted))]">
-                SOAL {currentIndex + 1} / {totalQuestionsInSection}
-              </span>
+              <div className="flex shrink-0 items-baseline gap-1">
+                <span className="font-mincho text-2xl font-black leading-none tabular-nums text-[rgb(var(--fp-gold-bright))]">
+                  {String(currentIndex + 1).padStart(2, "0")}
+                </span>
+                <span className="text-xs font-bold tabular-nums text-[rgb(var(--fp-muted))]">
+                  / {totalQuestionsInSection}
+                </span>
+              </div>
+            </div>
+
+            <div
+              role="progressbar"
+              aria-label="Progres soal bagian ini"
+              aria-valuemin={0}
+              aria-valuemax={totalQuestionsInSection}
+              aria-valuenow={currentIndex + 1}
+              className="mb-5 flex gap-1"
+            >
+              {currentQuestions.map((_question, index) => {
+                const isDone = userAnswers[activeSection]?.[index] !== undefined;
+                const isNow = index === currentIndex;
+                return (
+                  <span
+                    key={index}
+                    className={`h-1.5 flex-1 rounded-full transition-colors ${
+                      isNow
+                        ? "bg-[rgb(var(--fp-gold-bright))]"
+                        : isDone
+                          ? "bg-[rgb(var(--fp-gold)/0.7)]"
+                          : "bg-[rgb(var(--fp-track))]"
+                    }`}
+                  />
+                );
+              })}
             </div>
 
             {(currentQ.mondai || currentQ.instruction) && (
-              <div className="mb-5 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-deep))] px-4 py-3">
-                <div className="flex items-start gap-3">
+              <div className="mb-5 rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-[rgb(var(--fp-card-raised)/0.7)] px-4 py-3">
+                <div className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:gap-3">
                   {currentQ.mondai && (
-                    <JapaneseReading
-                      showKana={false}
-                      showRomaji={false}
-                      html={currentQ.mondai}
-                      contentClassName="shrink-0 text-xs font-bold text-[rgb(var(--fp-gold-bright))] font-mincho"
-                    />
+                    <div className="w-fit shrink-0">
+                      <JapaneseReading
+                        showKana={false}
+                        showRomaji={false}
+                        html={currentQ.mondai}
+                        contentClassName="text-xs font-bold text-[rgb(var(--fp-gold-bright))] font-mincho"
+                      />
+                    </div>
                   )}
                   {currentQ.instruction && (
                     <div className="min-w-0 flex-1">
@@ -1904,7 +1999,7 @@ export default function JLPTQuiz({
                         showKana={false}
                         showRomaji={false}
                         html={currentQ.instruction}
-                        contentClassName="text-sm leading-[1.9] text-[rgb(var(--fp-muted))] font-mincho"
+                        contentClassName="block text-sm leading-[1.9] text-[rgb(var(--fp-muted))] font-mincho"
                       />
                     </div>
                   )}
@@ -1998,12 +2093,28 @@ export default function JLPTQuiz({
             )}
 
             {!isListeningExamItem && (
-              <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
-                html={currentQ.question}
-                contentClassName="text-xl md:text-2xl font-medium text-[rgb(var(--fp-text))] mb-2 text-center leading-[2] font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
-                kanaClassName="mt-1 font-mincho text-sm md:text-base text-[rgb(var(--fp-gold-bright))] text-center"
-                romajiClassName="mt-1 text-xs italic text-[rgb(var(--fp-muted))] text-center mb-6"
-              />
+              <div className="mb-5 rounded-2xl border border-[rgb(var(--fp-gold)/0.14)] bg-[rgb(var(--fp-bg)/0.4)] px-4 py-5 sm:py-6">
+                <p className="mb-2 text-center text-[10px] font-bold uppercase tracking-[0.22em] text-[rgb(var(--fp-muted))]">
+                  Pertanyaan
+                </p>
+                <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
+                  html={currentQ.question}
+                  contentClassName="text-xl md:text-2xl font-medium text-[rgb(var(--fp-text))] text-center leading-[2] font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
+                  kanaClassName="mt-1 font-mincho text-sm md:text-base text-[rgb(var(--fp-gold-bright))] text-center"
+                  romajiClassName="mt-1 text-xs italic text-[rgb(var(--fp-muted))] text-center"
+                />
+              </div>
+            )}
+
+            {!isListeningExamItem && currentQ.type !== "sentence-composition" && (
+              <div className="mb-2.5 flex items-center justify-between px-1 text-[11px] font-semibold text-[rgb(var(--fp-muted))]">
+                <span>Pilih satu jawaban</span>
+                {selectedAnswer !== undefined && selectedAnswer !== null && (
+                  <span className="inline-flex items-center gap-1 text-[rgb(var(--fp-gold-bright))]">
+                    <Check size={12} strokeWidth={3} /> Jawaban tersimpan
+                  </span>
+                )}
+              </div>
             )}
 
             {currentQ.type === "sentence-composition" ? (
@@ -2018,12 +2129,13 @@ export default function JLPTQuiz({
                       onClick={() => handleAnswer(index)}
                       disabled={audioUnavailable || isActiveBlockExpired || (isListeningAudioExamItem && !isListeningAudioReady)}
                       aria-label={`Pilih potongan nomor ${index + 1}`}
-                      className={`flex min-h-14 sm:min-h-[68px] w-full items-center gap-2 sm:gap-3 rounded-xl border px-3 py-3 sm:px-4 sm:py-4 text-left transition-all ${isSelected
-                        ? "border-[rgb(var(--fp-accent))] bg-[rgb(var(--fp-accent))] text-white shadow-lg shadow-[rgb(var(--fp-accent)/0.2)]"
-                        : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-accent))]"
+                      aria-pressed={isSelected}
+                      className={`flex min-h-14 sm:min-h-[68px] w-full items-center gap-2 sm:gap-3 rounded-2xl border px-3 py-3 sm:px-4 sm:py-4 text-left transition-all ${isSelected
+                        ? "border-[rgb(var(--fp-gold)/0.75)] bg-[rgb(var(--fp-gold)/0.16)] text-[rgb(var(--fp-gold-pale))] shadow-[0_0_0_1px_rgb(var(--fp-gold)/0.35)]"
+                        : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised)/0.65)] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-gold)/0.5)]"
                       }`}
                     >
-                      <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-sm font-black ${isSelected ? "bg-white/15 text-white" : "bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"}`}>
+                      <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border text-sm font-black ${isSelected ? "border-[rgb(var(--fp-gold)/0.7)] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))]" : "border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.08)] text-[rgb(var(--fp-gold-bright))]"}`}>
                         {index + 1}
                       </span>
                       <span className="min-w-0 flex-1">
@@ -2061,16 +2173,16 @@ export default function JLPTQuiz({
                 })}
               </div>
             ) : (
-              <div className="space-y-2 sm:space-y-3 mb-5 sm:mb-8">
+              <div className="mb-5 space-y-2.5 sm:mb-8 sm:space-y-3">
                 {currentQ.options.map((option, index) => {
                   const isSelected = selectedAnswer === index;
 
                   let buttonClass =
-                    "bg-[rgb(var(--fp-card-raised))] border-[rgb(var(--fp-line)/0.10)] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-accent))]";
+                    "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised)/0.65)] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-gold)/0.5)] hover:bg-[rgb(var(--fp-card-raised))]";
 
                   if (isSelected) {
                     buttonClass =
-                      "bg-[rgb(var(--fp-accent))] border-[rgb(var(--fp-accent))] text-white shadow-lg shadow-[rgb(var(--fp-accent)/0.2)]";
+                      "border-[rgb(var(--fp-gold)/0.75)] bg-[rgb(var(--fp-gold)/0.16)] text-[rgb(var(--fp-gold-pale))] shadow-[0_0_0_1px_rgb(var(--fp-gold)/0.35),0_10px_30px_-10px_rgb(var(--fp-gold)/0.35)]";
                   }
 
                   return (
@@ -2078,14 +2190,31 @@ export default function JLPTQuiz({
                       key={index}
                       onClick={() => handleAnswer(index)}
                       disabled={audioUnavailable || isActiveBlockExpired || (isListeningAudioExamItem && !isListeningAudioReady)}
-                      className={`w-full min-h-12 text-left px-3 py-3 sm:px-5 sm:py-4 rounded-xl border transition-all text-base md:text-lg font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))] ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
+                      aria-pressed={isSelected}
+                      className={`group flex min-h-14 w-full items-center gap-3 rounded-2xl border px-3 py-3 text-left transition-all sm:px-4 sm:py-3.5 ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
                     >
-                      <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
-                        html={option}
-                        contentClassName="font-mincho text-base md:text-lg [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
-                        kanaClassName="mt-1 font-mincho text-sm text-[rgb(var(--fp-gold-pale))]"
-                        romajiClassName="mt-1 text-xs italic text-white/75"
-                      />
+                      <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border text-sm font-black tabular-nums transition-colors ${
+                        isSelected
+                          ? "border-[rgb(var(--fp-gold)/0.7)] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))]"
+                          : "border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.08)] text-[rgb(var(--fp-gold-bright))]"
+                      }`} aria-hidden="true">
+                        {index + 1}
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
+                          html={option}
+                          contentClassName="font-mincho text-base md:text-lg [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
+                          kanaClassName="mt-1 font-mincho text-sm text-[rgb(var(--fp-gold-pale))]"
+                          romajiClassName="mt-1 text-xs italic text-[rgb(var(--fp-muted))]"
+                        />
+                      </span>
+                      <span className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border transition-colors ${
+                        isSelected
+                          ? "border-[rgb(var(--fp-gold-bright))] bg-[rgb(var(--fp-gold-bright))] text-[rgb(var(--fp-bg))]"
+                          : "border-[rgb(var(--fp-dim)/0.6)] text-transparent group-hover:border-[rgb(var(--fp-gold)/0.6)]"
+                      }`} aria-hidden="true">
+                        <Check size={12} strokeWidth={3.5} />
+                      </span>
                     </button>
                   );
                 })}
@@ -2108,8 +2237,8 @@ export default function JLPTQuiz({
                 disabled={!isActiveBlockExpired && (!isAnswered || audioUnavailable || !isListeningAudioReady)}
                 className={`flex-1 rounded-xl py-4 text-lg font-bold transition-all ${
                   isAnswered || isActiveBlockExpired
-                    ? "bg-[rgb(var(--fp-gold))] text-white hover:bg-[rgb(var(--fp-gold))] shadow-lg shadow-[rgb(var(--fp-gold)/0.2)]"
-                    : "bg-[rgb(var(--fp-track))] text-[rgb(var(--fp-muted))] cursor-not-allowed"
+                    ? "bg-gradient-to-r from-[rgb(var(--fp-gold-soft))] to-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))] shadow-[0_8px_22px_-8px_rgb(var(--fp-gold)/0.6)]"
+                    : "cursor-not-allowed border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))]"
                 }`}
               >
                 {isActiveBlockExpired
@@ -2128,7 +2257,7 @@ export default function JLPTQuiz({
       </div>
 
       {currentQ && (
-        <div className="mx-1 mt-4 mb-5 grid grid-cols-[auto,1fr] gap-2 rounded-2xl border border-[rgb(var(--fp-accent-deep)/0.9)] bg-[rgb(var(--fp-bg)/0.95)] p-2 md:hidden">
+        <div className="sticky bottom-3 z-[54] mx-1 mb-3 mt-4 grid grid-cols-[auto,1fr] gap-2 rounded-2xl border border-[rgb(var(--fp-gold-dark)/0.6)] bg-[rgb(var(--fp-card)/0.94)] p-2 shadow-[0_10px_30px_rgba(0,0,0,0.45)] backdrop-blur-xl md:hidden">
           <button
             type="button"
             onClick={previousQuestion}
@@ -2142,10 +2271,10 @@ export default function JLPTQuiz({
             type="button"
             onClick={handlePrimaryExamAction}
             disabled={!isActiveBlockExpired && (!isAnswered || audioUnavailable || !isListeningAudioReady)}
-            className={`inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl px-3 text-xs font-bold transition-all ${
+            className={`inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl px-3 text-sm font-bold transition-all ${
               isAnswered || isActiveBlockExpired
-                ? "bg-[rgb(var(--fp-gold))] text-white hover:bg-[rgb(var(--fp-gold))] shadow-lg shadow-[rgb(var(--fp-gold)/0.2)]"
-                : "cursor-not-allowed bg-[rgb(var(--fp-track))] text-[rgb(var(--fp-muted))]"
+                ? "bg-gradient-to-r from-[rgb(var(--fp-gold-soft))] to-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))] shadow-[0_8px_22px_-8px_rgb(var(--fp-gold)/0.6)]"
+                : "cursor-not-allowed border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))]"
             }`}
           >
             {isActiveBlockExpired
@@ -2202,7 +2331,7 @@ export default function JLPTQuiz({
             <div className="flex gap-3">
               <button
                 onClick={() => setShowConfirm(false)}
-                className="flex-1 bg-[rgb(var(--fp-track))] text-[rgb(var(--fp-text))] font-bold py-3 rounded-xl hover:bg-[#444] transition-colors"
+                className="flex-1 rounded-xl bg-[rgb(var(--fp-track))] py-3 font-bold text-[rgb(var(--fp-text))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
               >
                 Batal
               </button>

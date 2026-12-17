@@ -24,6 +24,8 @@ type Props = {
   theme?: Theme;
   /** 0..1, hanya tema light: makin tinggi makin banyak bentuk (kabut -> selendang -> teratai -> lingkar suci). */
   grade?: number;
+  /** Aura menjulang lebih tinggi ke atas (dipakai bingkai level tertinggi). */
+  tall?: boolean;
 };
 
 // Kanvas 260% bingkai, digeser sedikit ke atas. Cukup lebar supaya sayap dan sinar
@@ -43,7 +45,7 @@ precision mediump float;
 #endif
 varying vec2 v;
 uniform vec3 c1, c2, c3;
-uniform float t, power, smoke, embers, theme, grade;
+uniform float t, power, smoke, embers, theme, grade, tall;
 
 float pick(float d, float l, float c){ return theme < 0.5 ? d : (theme < 1.5 ? l : c); }
 
@@ -465,9 +467,9 @@ void main(){
   float r = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(0.66, 0.72, 0.85) : 1.1)));
 
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
-  float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? 0.8 : 1.2)));
+  float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? mix(0.64, 0.58, tall) : 1.2)));
   // Light punya sayap dan sinar panjang: masknya lebih lebar supaya tidak terpotong.
-  float mqMask = pick(smoothstep(1.2, 1.85, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.2, 1.85, mq));
+  float mqMask = pick(smoothstep(1.2, 1.85, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.6, 2.2, mq));
   float mask = (1.0 - mqMask) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
   float breath = 0.92 + 0.08 * sin(t * 2.3) + 0.04 * sin(t * 5.1 + 1.7);
 
@@ -525,7 +527,8 @@ void main(){
   float ea = 0.0;
   if (embers > 0.0 && theme < 2.5) {
     float s = max(r - 1.0, 0.0) * 0.9;
-    float pm = exp(-s * s) * smoothstep(-0.4, 0.5, q.y) * (1.0 - smoothstep(1.3, 2.0, q.y)) * mask;
+    float emTop = mix(2.75, 2.9, tall);
+    float pm = exp(-s * s) * smoothstep(-0.4, 0.5, q.y) * (1.0 - smoothstep(emTop - 0.7, emTop, q.y)) * mask;
     vec2 mt = motes(q);
     ea = clamp(mt.x * pm * embers, 0.0, 1.0);
     vec3 base = theme < 0.5 ? mix(c3, vec3(1.0), 0.4) : (theme < 1.5 ? mix(c3, vec3(1.0), 0.5) : mix(c3, c2, 0.5));
@@ -564,7 +567,7 @@ function init() {
   ctx.bufferData(ctx.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), ctx.STATIC_DRAW);
   ctx.enableVertexAttribArray(0);
   ctx.vertexAttribPointer(0, 2, ctx.FLOAT, false, 0, 0);
-  loc = Object.fromEntries(["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme", "grade"].map((n) => [n, ctx.getUniformLocation(program, n)]));
+  loc = Object.fromEntries(["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme", "grade", "tall"].map((n) => [n, ctx.getUniformLocation(program, n)]));
   ctx.canvas.addEventListener("webglcontextlost", () => { gl = null; });
   gl = ctx;
   return gl;
@@ -584,12 +587,12 @@ function loop(now: number) {
 
 const parse = (s: string) => s.split(",").map((n) => Number(n) / 255);
 
-export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5 }: Props) {
+export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
   // Nilai tujuan. Loop menggeser nilai yang tampil pelan-pelan ke sini,
   // jadi aura menyala bertahap dan ganti rank tidak "klik" mendadak.
-  const goal = useRef({ colors, strength, speed, smoke, embers, grade, kind: theme ?? (smoke > 0 ? "dark" : "light") });
-  goal.current = { colors, strength, speed, smoke, embers, grade, kind: theme ?? (smoke > 0 ? "dark" : "light") };
+  const goal = useRef({ colors, strength, speed, smoke, embers, grade, tall, kind: theme ?? (smoke > 0 ? "dark" : "light") });
+  goal.current = { colors, strength, speed, smoke, embers, grade, tall, kind: theme ?? (smoke > 0 ? "dark" : "light") };
 
   useEffect(() => {
     const canvas = ref.current;
@@ -642,6 +645,7 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       g.uniform1f(loc.smoke, cur.smoke);
       g.uniform1f(loc.embers, cur.embers);
       g.uniform1f(loc.grade, cur.grade);
+      g.uniform1f(loc.tall, g0.tall ? 1 : 0);
       g.uniform1f(loc.theme, THEME_ID[g0.kind as Theme]);
       g.drawArrays(g.TRIANGLES, 0, 3);
       ctx.drawImage(out, 0, 0, size, size, 0, 0, size, size);

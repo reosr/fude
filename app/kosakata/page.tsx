@@ -19,6 +19,15 @@ import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import AudioButton from "@/components/AudioButton";
+import "../profil/fude-profile-themes.css";
+
+// Badge tipe kata kerja versi token tema.
+function vocabTypeBadgeClass(type: string): string {
+  const t = (type || "").toLowerCase();
+  if (t.includes("ichidan")) return "text-[rgb(var(--fp-success))] bg-[rgb(var(--fp-success-card))] border-[rgb(var(--fp-success-border)/0.4)]";
+  if (t.includes("godan")) return "text-[rgb(var(--fp-info))] bg-[rgb(var(--fp-info-card))] border-[rgb(var(--fp-info-border)/0.45)]";
+  return "text-[rgb(var(--fp-gold-bright))] bg-[rgb(var(--fp-gold)/0.12)] border-[rgb(var(--fp-gold)/0.35)]";
+}
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
@@ -90,7 +99,8 @@ const VocabCard = memo(function VocabCard({
       type="button"
       onClick={() => onSelect(v)}
       aria-label={`Lihat detail kosakata ${v.kanji}, ${v.meaning}`}
-      className="fude-akari-photo-card group relative flex h-[132px] w-full overflow-hidden rounded-2xl border border-[#3A3732] bg-[#1E1D1B] text-left shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#D6AD4F]/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#171615]"
+      style={{ backgroundImage: "linear-gradient(140deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 55%, rgb(var(--fp-card-deep)))" }}
+      className="fude-akari-photo-card group relative flex h-[132px] w-full overflow-hidden rounded-[20px] border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] text-left shadow-[0_10px_28px_rgba(0,0,0,0.25)] transition-all duration-500 hover:-translate-y-0.5 hover:border-[rgb(var(--fp-gold)/0.55)] hover:shadow-[0_18px_44px_rgba(0,0,0,0.35),0_0_28px_rgb(var(--fp-gold)/0.14)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--fp-gold)/0.6)] focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--fp-bg))]"
     >
       <Image
         src={cardImage}
@@ -99,24 +109,24 @@ const VocabCard = memo(function VocabCard({
         sizes="(max-width: 768px) 100vw, 33vw"
         unoptimized
         aria-hidden="true"
-        className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-30 transition-all duration-500 group-hover:scale-105 group-hover:opacity-40"
+        className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-25 transition-all duration-500 group-hover:scale-105 group-hover:opacity-40"
       />
 
-      <div className="fude-akari-photo-card__wash fude-akari-photo-card__wash--horizontal absolute inset-0 bg-gradient-to-r from-[#171615]/20 via-[#1E1D1B]/85 to-[#171615]/95" />
-      <div className="fude-akari-photo-card__edge absolute inset-y-0 left-0 w-[36%] bg-gradient-to-r from-transparent to-[#1E1D1B]/60" />
+      <div className="fude-akari-photo-card__wash fude-akari-photo-card__wash--horizontal absolute inset-0 bg-gradient-to-r from-[rgb(var(--fp-bg)/0.35)] via-[rgb(var(--fp-card)/0.88)] to-[rgb(var(--fp-bg)/0.95)]" />
+      <div className="fude-akari-photo-card__edge absolute inset-y-0 left-0 w-[36%] bg-gradient-to-r from-transparent to-[rgb(var(--fp-card)/0.6)]" />
 
       <div className="relative z-10 flex h-full w-full min-w-0 items-stretch">
-        <div className={`fude-akari-photo-card__rail ${kanjiColWidth} relative flex shrink-0 flex-col items-center justify-center gap-2 overflow-hidden border-r border-white/10 px-3 py-3`}>
-          <span className="absolute left-3 top-3 h-1 w-6 rounded-full bg-[#D6AD4F]/80" />
+        <div className={`fude-akari-photo-card__rail ${kanjiColWidth} relative flex shrink-0 flex-col items-center justify-center gap-2 overflow-hidden border-r border-[rgb(var(--fp-line)/0.10)] px-3 py-3`}>
+          <span className="absolute left-3 top-3 h-1 w-6 rounded-full bg-[rgb(var(--fp-gold-bright)/0.85)]" />
           <FitText
             maxSize={36}
             minSize={12}
-            className="fude-akari-photo-card__title font-mincho font-bold text-[#F2EDE3] transition-colors group-hover:text-[#F0D38A]"
+            className="fude-akari-photo-card__title font-mincho font-bold text-[rgb(var(--fp-text))] transition-colors duration-300 group-hover:text-[rgb(var(--fp-gold-bright))]"
           >
             {v.kanji}
           </FitText>
           {verbType && (
-            <span className={`fude-akari-type-badge rounded-md border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md ${typeBadgeClass(verbType)}`}>
+            <span className={`fude-akari-type-badge rounded-md border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md ${vocabTypeBadgeClass(verbType)}`}>
               {verbType}
             </span>
           )}
@@ -126,7 +136,7 @@ const VocabCard = memo(function VocabCard({
           <div className="flex min-w-0 items-center justify-end">
             <span
               title={getVocabSourceLabel(v)}
-              className="fude-akari-photo-card__label inline-flex max-w-full items-center truncate rounded-md border border-[#D6AD4F]/20 bg-[#26231F]/85 px-2 py-1 text-[9px] font-bold leading-none text-[#D8C79E] shadow-sm backdrop-blur-md"
+              className="fude-akari-photo-card__label inline-flex max-w-full items-center truncate rounded-full border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card-raised)/0.85)] px-2 py-1 text-[9px] font-bold leading-none text-[rgb(var(--fp-gold-pale))] shadow-sm backdrop-blur-md"
             >
               {getVocabSourceLabel(v)}
             </span>
@@ -138,9 +148,9 @@ const VocabCard = memo(function VocabCard({
             kana={v.kana}
             romaji={v.romaji}
             translation={v.meaning}
-            kanaClassName="fude-akari-photo-card__copy font-mincho text-[13px] leading-snug text-[#F0EDE6]"
-            romajiClassName="fude-akari-photo-card__muted mt-0.5 truncate text-[11px] italic leading-snug text-[#D9B66D]"
-            translationClassName="fude-akari-photo-card__copy mt-1 line-clamp-2 text-[13px] font-semibold leading-snug text-[#F3F0E9]"
+            kanaClassName="fude-akari-photo-card__copy font-mincho text-[13px] leading-snug text-[rgb(var(--fp-text))]"
+            romajiClassName="fude-akari-photo-card__muted mt-0.5 truncate text-[11px] italic leading-snug text-[rgb(var(--fp-gold-bright))]"
+            translationClassName="fude-akari-photo-card__copy mt-1 line-clamp-2 text-[13px] font-semibold leading-snug text-[rgb(var(--fp-text))]"
           />
         </div>
       </div>
@@ -559,11 +569,26 @@ export default function Kosakata() {
   const selectedVerbType = selectedWord?.verbType;
 
   return (
-    <div className="space-y-6 pb-10 relative max-w-full overflow-x-clip">
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div>
-          <h2 className="text-3xl font-bold text-[#EAE6DD]">Daftar Kosakata</h2>
-          <p className="text-[#A3A099] text-sm mt-1">
+    <div className="fude-kosakata-page relative max-w-full space-y-6 overflow-x-clip pb-10">
+      <header
+        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.16), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.09), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)",
+        }}
+      >
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-3 right-4 select-none font-serif text-[104px] leading-none text-[rgb(var(--fp-gold)/0.10)]"
+        >
+          語
+        </span>
+        <div className="relative">
+          <p className="text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">
+            FUDE • ARSIP KOSAKATA
+          </p>
+          <h2 className="mt-1 text-2xl font-black text-[rgb(var(--fp-text))] md:text-3xl">Daftar Kosakata</h2>
+          <p className="mt-2 max-w-2xl text-sm text-[rgb(var(--fp-muted))]">
             {selectedPracticalCategory
               ? `${sourceFilteredVocab.length} kosakata dari Ungkapan Praktis · ${selectedPracticalCategory.label}.`
               : sourceFilter === "minna"
@@ -580,17 +605,17 @@ export default function Kosakata() {
                 setSourceFilter(getActiveVocabularyTrack());
                 window.history.replaceState(null, "", "/kosakata");
               }}
-              className="mt-2 text-xs font-semibold text-[#D9B66D] hover:text-[#F0D38A]"
+              className="mt-2 text-xs font-semibold text-[rgb(var(--fp-gold-bright))] hover:text-[rgb(var(--fp-gold-pale))]"
             >
               Tampilkan semua kosakata
             </button>
           )}
         </div>
-      </div>
+      </header>
 
       <div className="relative">
-        <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-          <Search size={18} className="text-[#A3A099]" />
+        <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+          <Search size={18} className="text-[rgb(var(--fp-gold))]" />
         </div>
         
         <input
@@ -598,13 +623,13 @@ export default function Kosakata() {
           placeholder="Cari kanji, kana, romaji, atau arti..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          className="w-full bg-[#1E1D1B]/80 border border-[#33312E] text-[#EAE6DD] rounded-xl py-3 pl-10 pr-12 focus:outline-none focus:border-[#C93438] focus:ring-1 focus:ring-[#C93438] transition-all"
+          className="w-full rounded-2xl border border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-card)/0.85)] py-3 pl-11 pr-12 text-[rgb(var(--fp-text))] placeholder:text-[rgb(var(--fp-dim))] transition-all focus:border-[rgb(var(--fp-gold)/0.55)] focus:outline-none focus:ring-2 focus:ring-[rgb(var(--fp-gold)/0.25)]"
         />
 
         {search.length > 0 && (
           <button
             onClick={() => setSearch("")}
-            className="absolute inset-y-0 right-0 pr-3 flex items-center text-[#A3A099] hover:text-[#EAE6DD] transition-colors"
+            className="absolute inset-y-0 right-0 pr-3 flex items-center text-[rgb(var(--fp-muted))] hover:text-[rgb(var(--fp-text))] transition-colors"
           >
             <X size={18} />
           </button>
@@ -649,8 +674,8 @@ export default function Kosakata() {
       />
 
       {(searchTerm || deferredMemFilter !== "all") && (
-        <p className="text-xs text-[#A3A099] tabular-nums" aria-live="polite">
-          Menampilkan <b className="font-bold text-[#EAE6DD]">{filteredVocab.length}</b> dari {sourceFilteredVocab.length} kosakata
+        <p className="text-xs text-[rgb(var(--fp-muted))] tabular-nums" aria-live="polite">
+          Menampilkan <b className="font-bold text-[rgb(var(--fp-text))]">{filteredVocab.length}</b> dari {sourceFilteredVocab.length} kosakata
         </p>
       )}
 
@@ -673,7 +698,7 @@ export default function Kosakata() {
         ))}
 
         {filteredVocab.length === 0 && (
-          <div className="col-span-full text-center py-10 text-[#A3A099]">
+          <div className="col-span-full rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] py-10 text-center text-[rgb(var(--fp-muted))]">
             Tidak ada kosakata yang cocok dengan pencarian &quot;{search}&quot;.
           </div>
         )}
@@ -688,28 +713,28 @@ export default function Kosakata() {
 
       {selectedWord && (
         <div 
-          className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/70 p-4 backdrop-blur-sm animate-in fade-in duration-200"
           onClick={() => setSelectedWord(null)}
         >
           <div 
-            className="bg-[#1A1918] border border-[#33312E] rounded-3xl w-full max-w-xl shadow-2xl overflow-hidden animate-in zoom-in-95 duration-200 max-h-[90vh] overflow-y-auto"
+            className="w-full max-w-xl overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] shadow-[0_24px_80px_rgba(0,0,0,0.5)] animate-in zoom-in-95 duration-200 max-h-[90vh] overflow-y-auto"
             onClick={(e) => e.stopPropagation()}
           >
             
-            <div className="flex justify-between items-center p-5 border-b border-[#33312E] sticky top-0 bg-[#1A1918]/90 backdrop-blur-md z-20">
+            <div className="sticky top-0 z-20 flex items-center justify-between border-b border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.92)] p-5 backdrop-blur-md">
               <div className="flex items-center gap-2">
-                <span className="text-xs font-bold text-[#C93438] bg-[#C93438]/10 px-2 py-1 rounded-md border border-[#C93438]/20">
+                <span className="rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.12)] px-2.5 py-1 text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
                   {getVocabSourceLabel(selectedWord)}
                 </span>
                 {selectedVerbType && (
-                  <span className={`text-xs font-bold px-2 py-1 rounded-md border uppercase tracking-wider ${typeBadgeClass(selectedVerbType)}`}>
+                  <span className={`rounded-full border px-2.5 py-1 text-xs font-bold uppercase tracking-wider ${vocabTypeBadgeClass(selectedVerbType)}`}>
                     {selectedVerbType}
                   </span>
                 )}
               </div>
               <button 
                 onClick={() => setSelectedWord(null)}
-                className="text-[#A3A099] hover:text-[#EAE6DD] transition-colors p-1 bg-[#262523] rounded-full"
+                className="rounded-full bg-[rgb(var(--fp-card-raised))] p-1 text-[rgb(var(--fp-muted))] transition-colors hover:text-[rgb(var(--fp-text))]"
               >
                 <X size={20} />
               </button>
@@ -727,7 +752,7 @@ export default function Kosakata() {
                   aria-hidden="true"
                   className="w-full h-full object-cover opacity-20"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#1A1918] via-[#1A1918]/90 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[rgb(var(--fp-card))] via-[rgb(var(--fp-card)/0.9)] to-transparent"></div>
               </div>
 
               <div className="relative z-10 w-full">
@@ -736,11 +761,11 @@ export default function Kosakata() {
                   romaji={selectedWord.romaji}
                   translation={selectedWord.meaning}
                   contentClassName="mb-1 block px-6 text-center"
-                  kanaClassName="mt-2 font-mincho text-xl leading-relaxed text-[#D6AD4F]"
-                  romajiClassName="mt-1 text-base text-[#A3A099]"
-                  translationClassName="mt-5 mb-6 block rounded-xl border border-[#33312E]/50 bg-[#262523]/80 p-5 text-xl font-bold text-[#EAE6DD] shadow-inner backdrop-blur-sm"
+                  kanaClassName="mt-2 font-mincho text-xl leading-relaxed text-[rgb(var(--fp-gold-bright))]"
+                  romajiClassName="mt-1 text-base text-[rgb(var(--fp-muted))]"
+                  translationClassName="mt-5 mb-6 block rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-[rgb(var(--fp-card-raised)/0.8)] p-5 text-xl font-bold text-[rgb(var(--fp-text))] shadow-inner backdrop-blur-sm"
                 >
-                  <FitText maxSize={60} minSize={20} className="font-mincho text-[#EAE6DD]">
+                  <FitText maxSize={60} minSize={20} className="font-mincho text-[rgb(var(--fp-text))]">
                     {selectedWord.kanji}
                   </FitText>
                 </JapaneseReading>
@@ -764,7 +789,7 @@ export default function Kosakata() {
                     )}
                   />
                   {vocabAudioError && (
-                    <p role="status" className="text-center text-[11px] text-[#E7A1A1]">
+                    <p role="status" className="text-center text-[11px] text-[rgb(var(--fp-accent))]">
                       Audio tidak dapat diputar.
                     </p>
                   )}
