@@ -61,6 +61,15 @@ function read(): Stored {
   }
 }
 
+/** Abaikan kenaikan XP yang bukan hasil belajar (misal migrasi tarif reward). */
+export function ignoreDailyXp(amount: number) {
+  if (typeof window === "undefined" || !Number.isFinite(amount) || amount <= 0) return;
+  const data = read();
+  if (data.lastXp === null) return; // baseline belum ada, nanti otomatis ikut total
+  data.lastXp += Math.floor(amount);
+  write(data);
+}
+
 function write(data: Stored) {
   try {
     window.localStorage.setItem(KEY, JSON.stringify(data));

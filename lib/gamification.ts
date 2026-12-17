@@ -1,11 +1,13 @@
 import { notifyFudeLocalDataChanged } from "./supabase/events";
 import { getN3Progress, getProgress } from "./progress";
+import { ignoreDailyXp } from "./daily-activity";
 
 // =====================================================
 // STORAGE KEYS
 // =====================================================
 
 export const PROFILE_KEY = "fude_profile";
+
 
 export const XP_KEY = "fude_xp";
 export const XP_REWARDS_KEY = "fude_xp_rewards";
