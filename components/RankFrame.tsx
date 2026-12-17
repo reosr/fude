@@ -10,6 +10,7 @@ import {
 } from "react";
 import { RANKS, getRankForLevel } from "@/lib/gamification";
 import SpiritOrbs from "@/components/SpiritOrbs";
+import AuraCanvas from "@/components/AuraCanvas";
 
 /**
  * Bingkai avatar yang makin mewah dan hidup seiring rank naik.
@@ -142,88 +143,8 @@ const AURAS: (Aura | null)[] = [
   { colors: ["255,240,190", "255,255,255", "170,220,255"], strength: 1.8, wisps: 10, flicker: true, swirl: 3.5 }, // Nihonjin: cahaya ilahi
 ];
 
-// Posisi awal lidah energi: [x %, bawah %] terhadap bingkai. Sebagian keluar dari sisi, sebagian dari atas.
-const WISP_POSITIONS: [number, number][] = [
-  [8, 30], [92, 30], [16, 52], [84, 52], [30, 72],
-  [70, 72], [50, 78], [4, 10], [96, 10], [40, 76],
-];
-
 function AuraLayers({ aura, compact }: { aura: Aura; compact: boolean }) {
-  const [c1, c2, c3] = aura.colors;
-  const size = (compact ? 0.22 : 0.26) * (0.7 + aura.strength * 0.3);
-  const blur = (compact ? 5 : 12) * (0.8 + aura.strength * 0.2);
-  const edge = (0.5 / (0.5 + size)) * 100;
-  const mask = `radial-gradient(circle closest-side, transparent ${edge - 6}%, #000 ${edge + 4}%, transparent 100%)`;
-  const opacity = Math.min(1, 0.55 + aura.strength * 0.4);
-
-  const swirlA = `conic-gradient(from 0deg, rgba(${c1},0.95), rgba(${c1},0) 22%, rgba(${c2},0.9) 38%, rgba(${c2},0) 58%, rgba(${c3},0.9) 76%, rgba(${c1},0.95))`;
-  const swirlB = `conic-gradient(from 120deg, rgba(${c3},0.85), rgba(${c3},0) 25%, rgba(${c1},0.9) 45%, rgba(${c1},0) 65%, rgba(${c2},0.85) 85%, rgba(${c3},0.85))`;
-
-  const wispCount = compact ? Math.min(aura.wisps, 6) : aura.wisps;
-  const wispWidth = compact ? "17%" : "14%";
-  const wispHeight = compact ? "34%" : "42%";
-
-  return (
-    <>
-      {/* Pendar inti yang bernapas */}
-      <span
-        className={"rf-breathe absolute rounded-full " + (aura.flicker ? "rf-flicker" : "")}
-        style={{
-          inset: `${-size * 60}%`,
-          background: `radial-gradient(circle closest-side, rgba(${c1},${(0.6 * aura.strength).toFixed(2)}) 0 55%, rgba(${c2},${(0.3 * aura.strength).toFixed(2)}) 72%, transparent 100%)`,
-          filter: `blur(${blur * 0.5}px)`,
-        }}
-      />
-
-      {/* Dua lapis cahaya berputar berlawanan arah */}
-      <span
-        className="rf-a-spin absolute rounded-full"
-        style={{
-          inset: `${-size * 100}%`,
-          background: swirlA,
-          filter: `blur(${blur}px)`,
-          WebkitMaskImage: mask,
-          maskImage: mask,
-          opacity,
-          animationDuration: `${aura.swirl}s`,
-        }}
-      />
-      <span
-        className="rf-a-spin rf-a-rev absolute rounded-full"
-        style={{
-          inset: `${-size * 100}%`,
-          background: swirlB,
-          filter: `blur(${blur}px)`,
-          WebkitMaskImage: mask,
-          maskImage: mask,
-          opacity,
-          animationDuration: `${aura.swirl * 1.6}s`,
-        }}
-      />
-
-      {/* Lidah energi yang naik seperti api */}
-      {Array.from({ length: wispCount }, (_, index) => {
-        const [x, bottom] = WISP_POSITIONS[index % WISP_POSITIONS.length];
-        const color = index % 2 ? c2 : c1;
-        return (
-          <span
-            key={index}
-            className="rf-wisp"
-            style={{
-              left: `${x}%`,
-              bottom: `${bottom}%`,
-              width: wispWidth,
-              height: wispHeight,
-              background: `radial-gradient(ellipse at 50% 85%, rgba(${color},0.95) 0, rgba(${color},0) 72%)`,
-              filter: `blur(${compact ? 3 : 5}px)`,
-              animationDelay: `${(index * 0.37) % 2.4}s`,
-              animationDuration: `${2.2 + (index % 4) * 0.4}s`,
-            }}
-          />
-        );
-      })}
-    </>
-  );
+  return <AuraCanvas colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />;
 }
 
 const RANK_FRAME_CSS = `
@@ -872,34 +793,6 @@ function seeded(seed: number) {
   };
 }
 
-// Gambar noise satu warna yang menyambung di atas-bawah. Alpha berasal dari noise,
-// dipertegas supaya hanya sebagian area yang terisi (urat-urat energi).
-function noiseImage(rgb: string, fx: number, fy: number, seed: number) {
-  const [r, g, b] = rgb.split(",").map((n) => (Number(n) / 255).toFixed(3));
-  const svg =
-    `<svg xmlns="http://www.w3.org/2000/svg" width="200" height="400" viewBox="0 0 200 400" preserveAspectRatio="none">` +
-    `<filter id="n" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">` +
-    `<feTurbulence type="fractalNoise" baseFrequency="${fx} ${fy}" numOctaves="3" seed="${seed}" stitchTiles="stitch"/>` +
-    `<feColorMatrix values="0 0 0 0 ${r} 0 0 0 0 ${g} 0 0 0 0 ${b} 4.6 0 0 0 -1.95"/>` +
-    `</filter><rect width="200" height="400" filter="url(#n)"/></svg>`;
-  return `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
-}
-
-// Bentuk selubung tiap lapisan: [sisi, atas, bawah] dalam kali ukuran bingkai.
-const SHAPES = {
-  tight: { side: 0.3, top: 0.8, bottom: 0.2 },
-  column: { side: 0.42, top: 0.95, bottom: 0.18 },
-  wide: { side: 0.75, top: 0.62, bottom: 0.12 },
-};
-// Kubah yang naik dari tengah bawah: kuat di dekat foto, memudar ke samping dan ke puncak.
-const DOME =
-  "radial-gradient(ellipse 50% 100% at 50% 100%, #000 0%, rgba(0,0,0,0.82) 32%, rgba(0,0,0,0.36) 62%, rgba(0,0,0,0.08) 86%, transparent 100%)";
-
-// Bagian bawah selubung memudar juga supaya tidak ada tepi lurus di sisi foto.
-const DOME_MASK = `${DOME}, linear-gradient(to top, transparent 0%, #000 34%)`;
-
-const TONE_ORDER: Record<Tone, number> = { c: 0, a: 0, k: 1, h: 2 };
-
 type Particle = { x: number; y: number; size: number; long: number; dx: number; dy: number; dur: number; delay: number; streak: boolean };
 
 function buildParticles(look: DarkLook, tierIndex: number): Particle[] {
@@ -994,18 +887,6 @@ function DarkFrame({
   const shardCount = compact ? Math.min(look.shards, 4) : look.shards;
 
   const tones: Record<Tone, string> = { c, a, h: hot, k: "0,0,0" };
-
-  // Lapisan: warna dulu, asap hitam di atasnya, urat cahaya paling atas. Dock hanya 3 lapisan.
-  const layers = useMemo(() => {
-    const picked = compact ? look.layers.slice(0, 3) : look.layers;
-    return picked
-      .map((layer, index) => ({ layer, index }))
-      .sort((p, q) => TONE_ORDER[p.layer.tone] - TONE_ORDER[q.layer.tone] || p.index - q.index)
-      .map(({ layer }) => ({
-        layer,
-        image: noiseImage(layer.tone === "c" ? c : layer.tone === "a" ? a : layer.tone === "h" ? hot : "0,0,0", layer.fx, layer.fy, layer.seed),
-      }));
-  }, [look, compact, c, a, hot]);
 
   const particles = useMemo(() => (compact ? [] : buildParticles(look, tierIndex)), [look, tierIndex, compact]);
   const arcs = useMemo(() => (compact ? [] : buildArcs(look.arcs, tierIndex)), [look.arcs, tierIndex, compact]);
@@ -1142,47 +1023,10 @@ function DarkFrame({
         {/* Sayap bayangan (rank atas) */}
         {!compact && look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2 | 3} />}
 
-        {/* Lapisan aura yang bergulir naik */}
-        {layers.map(({ layer, image }, i) => {
-          const shape = SHAPES[layer.shape];
-          const reach = compact ? 0.8 : look.reach > 1 ? 1 + (look.reach - 1) * 0.4 : look.reach;
-          return (
-            <span
-              key={i}
-              className="absolute"
-              style={{
-                left: `${-shape.side * 100}%`,
-                right: `${-shape.side * 100}%`,
-                top: `${-shape.top * reach * 100}%`,
-                bottom: `${shape.bottom * 100}%`,
-                WebkitMaskImage: DOME_MASK,
-                maskImage: DOME_MASK,
-                WebkitMaskComposite: "source-in",
-                maskComposite: "intersect",
-                opacity: layer.alpha,
-              }}
-            >
-              <span
-                className="rf-d-waft absolute inset-0"
-                style={{
-                  animationDuration: `${(5 + (i % 3) * 1.7).toFixed(1)}s`,
-                  animationDelay: `${(-i * 1.3).toFixed(1)}s`,
-                }}
-              >
-                <span
-                  className="rf-d-rise absolute left-0 right-0 top-0"
-                  style={{
-                    height: "200%",
-                    backgroundImage: image,
-                    backgroundSize: "100% 50%",
-                    backgroundRepeat: "repeat-y",
-                    animationDuration: `${layer.seconds}s`,
-                  }}
-                />
-              </span>
-            </span>
-          );
-        })}
+        {/* Aura naik (WebGL) */}
+        {look.layers.length > 0 && (
+          <AuraCanvas colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} smoke={0.7} />
+        )}
 
         {/* Tanduk (rank atas) */}
         {!compact && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} />}
@@ -2603,45 +2447,9 @@ function CuteFrame({
   const stage = look.stage;
   const rich = tierIndex >= 11;
   const auraPower = stage === 0 ? 0 : Math.min(1.35, [0, 0.42, 0.62, 0.84, 1.08][stage] * (0.8 + look.strength * 0.32));
-  const puffCount =
-    stage === 0
-      ? 0
-      : Math.min(
-          compact ? [0, 2, 3, 4, 5][stage] + (stage === 4 ? 1 : 0) : [0, 2, 3, 4, 5][stage] + (stage === 4 ? 1 + Math.floor((tierIndex - 8) / 2) : 0),
-          compact ? 6 : 8
-        );
-  // Aura terus membesar seiring rank, termasuk di dalam tahap yang sama.
-  const puffScale = [0, 0.68, 0.86, 1.04, 1.26][stage] * (0.9 + tierIndex * 0.04);
-  const mistCount = compact ? [0, 0, 1, 2, 4][stage] : Math.min(4, [0, 0, 1, 2, 3][stage] + (tierIndex >= 11 ? 1 : 0));
-  const mistPower = [0, 0, 0.55, 0.78, 1][stage];
   const petalCount = compact ? Math.min(look.petals, 4) : look.petals;
   // Di dock (compact) semua ornamen tetap tampil, hanya ukuran dan jumlahnya dikecilkan sedikit.
   const dim = compact ? 0.66 : 1;
-  // Kepulan awan pastel yang bergeser pelan: posisi dan ukurannya sengaja tidak simetris.
-  const puffs = [
-    { left: -26, top: 40, w: 58, h: 52, rot: -14, dur: 13, delay: 0, color: c1, alpha: 0.8 },
-    { left: 68, top: 34, w: 56, h: 52, rot: 16, dur: 15, delay: -3, color: c2, alpha: 0.72 },
-    { left: -20, top: -22, w: 56, h: 48, rot: 12, dur: 16, delay: -6, color: c3, alpha: 0.66 },
-    { left: 66, top: -18, w: 58, h: 50, rot: -10, dur: 14, delay: -9, color: c1, alpha: 0.72 },
-    { left: 24, top: -34, w: 52, h: 44, rot: 8, dur: 12, delay: -5, color: c2, alpha: 0.62 },
-    { left: -14, top: -30, w: 50, h: 44, rot: -6, dur: 17, delay: -7, color: c3, alpha: 0.55 },
-    { left: 64, top: 26, w: 52, h: 48, rot: 14, dur: 13.5, delay: -4, color: c2, alpha: 0.55 },
-    { left: -30, top: 8, w: 62, h: 56, rot: -8, dur: 18, delay: -11, color: c1, alpha: 0.5 },
-  ];
-  // Kabut aura pastel yang bergulir naik seperti asap (teknik yang sama dengan sisi gelap).
-  const mist = useMemo(() => {
-    const defs = [
-      { color: c1, shape: "column" as const, fx: 0.03, fy: 0.008, seed: tierIndex * 7 + 3, seconds: 13, alpha: 0.85 },
-      { color: c3, shape: "wide" as const, fx: 0.024, fy: 0.009, seed: tierIndex * 7 + 5, seconds: 16, alpha: 0.62 },
-      { color: c1, shape: "tight" as const, fx: 0.04, fy: 0.007, seed: tierIndex * 7 + 9, seconds: 10, alpha: 0.55 },
-      { color: c2, shape: "wide" as const, fx: 0.02, fy: 0.009, seed: tierIndex * 7 + 13, seconds: 18, alpha: 0.5 },
-    ];
-    return defs.map((d) => ({
-      ...d,
-      image: noiseImage(d.color, d.fx, d.fy, d.seed),
-    }));
-  }, [c1, c2, c3, tierIndex]);
-
   const rootStyle = {
     "--rf-c": c1,
     "--rf-a": c2,
@@ -2666,76 +2474,7 @@ function CuteFrame({
         {(look.sigil === 1 || look.sigil === 2) && <CuteSigil c={c1} a={c2} level={look.sigil} />}
         {look.rays && <CuteRays c={c1} a={c2} />}
 
-        {puffs.slice(0, puffCount).map((p, i) => {
-          const w = p.w * puffScale;
-          const h = p.h * puffScale;
-          return (
-            <span
-              key={"p" + i}
-              className="rf-c-puff absolute"
-              style={
-                {
-                  left: `${p.left + (p.w - w) / 2}%`,
-                  top: `${p.top + (p.h - h) / 2}%`,
-                  width: `${w}%`,
-                  height: `${h}%`,
-                  borderRadius: "48% 52% 55% 45% / 50% 46% 54% 50%",
-                  background: `radial-gradient(closest-side, rgba(${p.color},${(p.alpha * auraPower).toFixed(2)}) 0%, rgba(${p.color},${(p.alpha * 0.5 * auraPower).toFixed(2)}) 48%, transparent 100%)`,
-                  filter: `blur(${compact ? 3 : 7}px) saturate(1.35)`,
-                  animationDuration: `${p.dur}s`,
-                  animationDelay: `${p.delay}s`,
-                  "--rot": `${p.rot}deg`,
-                  "--dx": `${i % 2 ? 9 : -8}%`,
-                  "--dy": `${i % 3 ? -9 : 7}%`,
-                } as CSSProperties
-              }
-            />
-          );
-        })}
-
-        {mistCount > 0 &&
-          mist.slice(0, mistCount).map((layer, i) => {
-            const shape = SHAPES[layer.shape];
-            // Di dock aura naik lebih tinggi supaya aliran naiknya tetap terlihat di bulatan kecil.
-            const lift = compact ? 1.12 : 0.95 + look.strength * 0.35 + (tierIndex >= 8 ? (tierIndex - 8) * 0.06 : 0);
-            const side = compact ? shape.side : shape.side * (0.95 + tierIndex * 0.025);
-            return (
-              <span
-                key={layer.seed}
-                className="absolute"
-                style={{
-                  left: `${-side * 100}%`,
-                  right: `${-side * 100}%`,
-                  top: `${-shape.top * lift * 100}%`,
-                  bottom: `${shape.bottom * (compact ? 80 : 76)}%`,
-                  WebkitMaskImage: DOME_MASK,
-                  maskImage: DOME_MASK,
-                  WebkitMaskComposite: "source-in",
-                  maskComposite: "intersect",
-                  opacity: Math.min(1, layer.alpha * mistPower * (compact ? 1.2 : 1)),
-                }}
-              >
-                <span
-                  className="rf-d-waft absolute inset-0"
-                  style={{
-                    animationDuration: `${(5 + i * 1.7).toFixed(1)}s`,
-                    animationDelay: `${(-i * 1.3).toFixed(1)}s`,
-                  }}
-                >
-                  <span
-                    className="rf-d-rise absolute left-0 right-0 top-0"
-                    style={{
-                      height: "200%",
-                      backgroundImage: layer.image,
-                      backgroundSize: "100% 50%",
-                      backgroundRepeat: "repeat-y",
-                      animationDuration: `${layer.seconds}s`,
-                    }}
-                  />
-                </span>
-              </span>
-            );
-          })}
+        {stage > 0 && <AuraCanvas colors={[c1, c3, c2]} strength={auraPower * 0.8} speed={0.6} />}
 
         {look.pearls && <CutePearls c={c1} a={c2} />}
         {(look.charms === 1 || look.charms === 2) && <CuteCharms c={c1} a={c2} level={look.charms} />}
