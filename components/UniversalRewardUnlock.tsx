@@ -37,8 +37,8 @@ const UNLOCK_CSS = `
   100% { opacity: 1; transform: translateY(0) scale(1); letter-spacing: .22em; }
 }
 @keyframes ru-shine {
-  0% { transform: translateX(-180%) skewX(-22deg); }
-  100% { transform: translateX(260%) skewX(-22deg); }
+  0% { transform: translateX(-180%) skewX(-24deg); }
+  100% { transform: translateX(460%) skewX(-24deg); }
 }
 @keyframes ru-button-in {
   from { opacity: 0; transform: translateY(12px); }
@@ -327,7 +327,7 @@ export default function UniversalRewardUnlock() {
             className="ru-main-title relative bg-gradient-to-b from-[#FFF8E6] via-[#E9D3A1] to-[#B58B45] bg-clip-text font-black uppercase text-transparent drop-shadow-[0_0_24px_rgba(239,205,132,0.42)]"
           >
             {active.type === "aura-frame" ? "AURA FRAME" : (active.categoryLabel ?? "REWARD ITEM")}
-            <span aria-hidden="true" className="ru-shine absolute inset-0 bg-gradient-to-r from-transparent via-white/80 to-transparent" />
+            <span aria-hidden="true" className="ru-shine absolute inset-y-0 left-0 w-1/4 bg-gradient-to-r from-transparent via-white/55 to-transparent" />
           </h2>
           <p className="ru-rank-name font-mincho font-semibold tracking-[0.16em] text-[#F3E7C8]">
             {activeRank?.name ?? active.name}
