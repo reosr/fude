@@ -16,11 +16,13 @@ type Props = {
   embers?: number;
   /**
    * dark  = bara + asap gelap + lidah api tajam
-   * light = aura putih lembut + partikel cahaya melayang
+   * light = aura putih: kabut, selendang, teratai, lingkar suci + partikel cahaya (diatur lewat grade)
    * cute  = awan pastel lembut + hati, gelembung, dan bintang kecil
    * Bawaan: dark kalau smoke > 0, selain itu light.
    */
   theme?: Theme;
+  /** 0..1, hanya tema light: makin tinggi makin banyak bentuk (kabut -> selendang -> teratai -> lingkar suci). */
+  grade?: number;
 };
 
 // Kanvas 200% bingkai (sebelumnya 280%), digeser sedikit ke atas.
@@ -39,7 +41,7 @@ precision mediump float;
 #endif
 varying vec2 v;
 uniform vec3 c1, c2, c3;
-uniform float t, power, smoke, embers, theme;
+uniform float t, power, smoke, embers, theme, grade;
 
 float pick(float d, float l, float c){ return theme < 0.5 ? d : (theme < 1.5 ? l : c); }
 
@@ -108,7 +110,7 @@ vec2 motes(vec2 q){
   return vec2(e, wh);
 }
 
-// ---------- LIGHT: aura putih + partikel cahaya ----------
+// ---------- LIGHT: aura putih, bentuknya bertambah seiring rank ----------
 // Satu lapis partikel cahaya lembut yang naik pelan dan berkedip. Mengembalikan kecerahan.
 float orbLayer(vec2 q, float sc, float rise, float size, float seed, float dens){
   vec2 g = vec2(q.x * sc + seed * 3.7, q.y * sc - t * rise);
@@ -122,41 +124,89 @@ float orbLayer(vec2 q, float sc, float rise, float size, float seed, float dens)
   float tw = 0.5 + 0.5 * sin(t * (1.5 + 2.0 * h3) + h * 40.0);
   float sz = size * (0.6 + 0.8 * h2);
   float dd = dot(d, d) / (sz * sz);
-  float m = exp(-dd * 6.0) + exp(-dd * 1.2) * 0.25;   // inti terang + pendar lembut
+  float m = exp(-dd * 6.0) + exp(-dd * 1.2) * 0.25;
   return m * on * (0.35 + 0.65 * tw);
 }
 
-// Light: aura putih lembut seperti roh. Kabut mengalir naik, rim bercahaya, dan partikel cahaya melayang.
+// Selendang cahaya (hagoromo): pita melayang mengelilingi foto, bagian terangnya mengalir sepanjang pita.
+float ribbons(float r, float ang, float g){
+  float s = 0.0;
+  for (int i = 0; i < 4; i++) {
+    float fi = float(i);
+    float on = clamp(1.0 + g * 3.0 - fi, 0.0, 1.0);
+    float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
+    float rr = 1.12 + 0.12 * fi + 0.11 * sin(ang * (2.0 + fi) + t * 0.6 * dir + fi * 2.1);
+    float dist = r - rr;
+    float wd = 0.035 + 0.03 * (0.5 + 0.5 * sin(ang * 2.0 - t * 0.8 * dir + fi));   // menipis dan menebal
+    float flowB = pow(0.5 + 0.5 * cos(ang - t * 0.7 * dir + fi * 2.0), 2.0);
+    s += (exp(-dist * dist / (wd * wd)) * 0.9 + exp(-dist * dist * 40.0) * 0.2) * (0.25 + 0.75 * flowB) * on;
+  }
+  return s;
+}
+
+// Light: aura putih lembut seperti roh. Dasarnya kabut + partikel; rank tinggi menambah
+// selendang cahaya, kelopak teratai, dan lingkar suci. Tanpa sinar memancar.
 // Mengembalikan cahaya aditif (belum di-tonemap). Satuan: 1.0 = jari-jari bingkai.
 vec3 holy(vec2 q){
   float r = length(q);
+  float ang = atan(q.y, q.x);
+  float g = grade;
   float d = max(r - 0.95, 0.0);
   float up = smoothstep(-0.3, 1.0, q.y / max(r, 0.001));
-  float ds = d / (1.0 + 0.6 * up);                         // aura lebih tinggi ke atas
+  float ds = d / (1.0 + 0.6 * up);
 
-  // Kabut putih mengalir naik (domain warping, frekuensi rendah = gumpalan besar dan lembut)
+  // 1. Kabut putih mengalir naik
   vec2 p = vec2(q.x * 1.3, q.y * 0.85 - t * 0.3);
   vec2 w = vec2(fbm(p + vec2(0.0, t * 0.2)), fbm(p + vec2(5.2, 1.3) - vec2(t * 0.12, 0.0))) - 0.5;
   float body = fbm4(vec2((p.x + w.x * 1.6) * 1.1, (p.y + w.y * 1.6) * 0.9));
-  float flow = 0.8 + 0.2 * sin(q.y * 3.0 - t * 1.4 + w.x * 4.0);   // denyut cahaya merambat naik
+  float flow = 0.8 + 0.2 * sin(q.y * 3.0 - t * 1.4 + w.x * 4.0);
   float mist = smoothstep(0.3, 0.8, body) * flow * exp(-ds * 1.9) * smoothstep(0.0, 0.1, d + 0.06);
   float wisp = smoothstep(0.45, 0.8, fbm(q * 3.0 + w * 2.0 - vec2(0.0, t * 0.6))) * exp(-ds * 3.0);
-
-  // Pendar rapat di sekeliling bingkai + halo lebar
   float rim = exp(-d * 9.0) * (0.85 + 0.15 * sin(t * 1.7));
   float halo = exp(-ds * 2.4) * 0.45;
 
-  // Partikel cahaya: debu halus, bola sedang, bokeh besar
+  // 2. Selendang cahaya (1 pita di rank rendah, sampai 4 di rank tertinggi)
+  float rib = ribbons(r, ang, g);
+
+  // 3. Kelopak teratai berlapis (muncul sekitar rank menengah). Ujung kelopak runcing, bukan sinar.
+  float lw = smoothstep(0.25, 0.5, g);
+  float petals = 0.0, fillP = 0.0;
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float kk = mod(fi, 2.0) < 0.5 ? 4.0 : 6.0;
+    float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
+    float pt = pow(1.0 - abs(sin(kk * ang + t * 0.12 * dir + fi * 0.9)), 1.7);
+    float rb = 1.04 + (0.30 - 0.07 * fi) * pt;
+    float x = r - rb;
+    petals += (exp(-x * x * 500.0) + exp(-x * x * 40.0) * 0.25) * (0.7 - 0.15 * fi);
+    fillP += (1.0 - smoothstep(-0.03, 0.03, x)) * smoothstep(0.98, 1.1, r) * 0.1 * (1.0 - 0.2 * fi);
+  }
+  petals *= lw; fillP *= lw;
+
+  // 4. Lingkar suci: cincin putus-putus yang berputar + gelombang cahaya memuai (rank tinggi)
+  float hw = smoothstep(0.55, 0.8, g);
+  float dr = r - 1.5;
+  float dash = pow(0.5 + 0.5 * cos(ang * 16.0 - t * 0.9), 3.0);
+  float dashRing = (exp(-dr * dr * 500.0) * (0.25 + 0.75 * dash) + exp(-dr * dr * 30.0) * 0.06) * hw;
+  float ph = fract(t * 0.14);
+  float pd = r - (1.02 + ph * 0.8);
+  float shock = exp(-pd * pd * 240.0) * (1.0 - ph) * (1.0 - ph) * smoothstep(0.0, 0.1, ph) * (0.4 + 0.6 * smoothstep(0.1, 0.6, g));
+
+  // 5. Partikel cahaya (makin rapat di rank tinggi)
   float s = max(r - 1.0, 0.0) * 0.75;
   float pm = exp(-s * s) * (0.55 + 0.45 * smoothstep(-0.5, 0.6, q.y)) * (1.0 - smoothstep(1.4, 2.0, q.y));
-  float parts = (orbLayer(q, 9.0, 0.35, 0.09, 1.0, 0.32) * 0.9
-              +  orbLayer(q, 5.0, 0.22, 0.15, 2.0, 0.28)
-              +  orbLayer(q, 2.8, 0.12, 0.26, 3.0, 0.30) * 0.45) * pm;
+  float dn = 0.6 + 0.8 * g;
+  float parts = (orbLayer(q, 9.0, 0.35, 0.13, 1.0, 0.32 * dn) * 0.9
+              +  orbLayer(q, 5.0, 0.22, 0.20, 2.0, 0.28 * dn)
+              +  orbLayer(q, 2.8, 0.12, 0.32, 3.0, 0.30 * dn) * 0.45) * pm;
 
-  // Putih di dekat bingkai, makin keluar makin condong ke warna rank
+  // Warna: putih di dekat bingkai, makin keluar makin condong ke warna rank
   vec3 white = mix(vec3(1.0), c2, 0.25);
   vec3 tint = mix(white, c1, smoothstep(0.0, 1.1, d) * 0.55);
   return tint * (halo * 0.8 + rim * 0.9 + mist * 0.85 + wisp * 0.5)
+       + mix(white, c2, 0.3) * rib
+       + mix(white, c3, 0.35) * petals * 0.9 + mix(white, c1, 0.5) * fillP
+       + white * (dashRing * 0.9 + shock * 0.5)
        + mix(white, c3, 0.2) * parts * 1.2;
 }
 
@@ -257,7 +307,7 @@ function init() {
   ctx.bufferData(ctx.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), ctx.STATIC_DRAW);
   ctx.enableVertexAttribArray(0);
   ctx.vertexAttribPointer(0, 2, ctx.FLOAT, false, 0, 0);
-  loc = Object.fromEntries(["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme"].map((n) => [n, ctx.getUniformLocation(program, n)]));
+  loc = Object.fromEntries(["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme", "grade"].map((n) => [n, ctx.getUniformLocation(program, n)]));
   ctx.canvas.addEventListener("webglcontextlost", () => { gl = null; });
   gl = ctx;
   return gl;
@@ -277,19 +327,19 @@ function loop(now: number) {
 
 const parse = (s: string) => s.split(",").map((n) => Number(n) / 255);
 
-export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme }: Props) {
+export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
   // Nilai tujuan. Loop menggeser nilai yang tampil pelan-pelan ke sini,
   // jadi aura menyala bertahap dan ganti rank tidak "klik" mendadak.
-  const goal = useRef({ colors, strength, speed, smoke, embers, kind: theme ?? (smoke > 0 ? "dark" : "light") });
-  goal.current = { colors, strength, speed, smoke, embers, kind: theme ?? (smoke > 0 ? "dark" : "light") };
+  const goal = useRef({ colors, strength, speed, smoke, embers, grade, kind: theme ?? (smoke > 0 ? "dark" : "light") });
+  goal.current = { colors, strength, speed, smoke, embers, grade, kind: theme ?? (smoke > 0 ? "dark" : "light") };
 
   useEffect(() => {
     const canvas = ref.current;
     const ctx = canvas?.getContext("2d");
     if (!canvas || !ctx) return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const cur = { rgb: goal.current.colors.map(parse), power: 0, smoke: 0, embers: 0 };
+    const cur = { rgb: goal.current.colors.map(parse), power: 0, smoke: 0, embers: 0, grade: goal.current.grade };
     let clock = 0;
     let prev: number | null = null;
     let visible = true;
@@ -309,6 +359,7 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       cur.power += (g0.strength - cur.power) * k;
       cur.smoke += (g0.smoke - cur.smoke) * k;
       cur.embers += (g0.embers - cur.embers) * k;
+      cur.grade += (g0.grade - cur.grade) * k;
 
       const size = Math.max(1, Math.round(canvas.clientWidth * RES));
       if (canvas.width !== size) canvas.width = canvas.height = size;
@@ -333,6 +384,7 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       g.uniform1f(loc.power, cur.power);
       g.uniform1f(loc.smoke, cur.smoke);
       g.uniform1f(loc.embers, cur.embers);
+      g.uniform1f(loc.grade, cur.grade);
       g.uniform1f(loc.theme, THEME_ID[g0.kind as Theme]);
       g.drawArrays(g.TRIANGLES, 0, 3);
       ctx.drawImage(out, 0, 0, size, size, 0, 0, size, size);

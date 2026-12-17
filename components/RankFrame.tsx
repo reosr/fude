@@ -143,8 +143,8 @@ const AURAS: (Aura | null)[] = [
   { colors: ["255,240,190", "255,255,255", "170,220,255"], strength: 1.8, wisps: 10, flicker: true, swirl: 3.5 }, // Nihonjin: cahaya ilahi
 ];
 
-function AuraLayers({ aura, compact }: { aura: Aura; compact: boolean }) {
-  return <AuraCanvas colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />;
+function AuraLayers({ aura, compact, tierIndex }: { aura: Aura; compact: boolean; tierIndex: number }) {
+  return <AuraCanvas theme="light" grade={tierIndex / (AURAS.length - 1)} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />;
 }
 
 const RANK_FRAME_CSS = `
@@ -2447,7 +2447,7 @@ function CuteFrame({
         {(look.sigil === 1 || look.sigil === 2) && <CuteSigil c={c1} a={c2} level={look.sigil} />}
         {look.rays && <CuteRays c={c1} a={c2} />}
 
-        {stage > 0 && <AuraCanvas colors={[c1, c3, c2]} strength={auraPower * 0.8} speed={0.6} />}
+        {stage > 0 && <AuraCanvas theme="cute" colors={[c1, c3, c2]} strength={auraPower * 0.8} speed={0.6} />}
 
         {look.pearls && <CutePearls c={c1} a={c2} />}
         {(look.charms === 1 || look.charms === 2) && <CuteCharms c={c1} a={c2} level={look.charms} />}
@@ -2723,9 +2723,9 @@ export default function RankFrame({
       <div
         aria-hidden
         className={"rf-fx pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}      >
-        {isAura && aura && <AuraLayers aura={aura} compact={compact} />}
+        {isAura && aura && <AuraLayers aura={aura} compact={compact} tierIndex={tierIndex} />}
 
-        {tier.rays > 0 && (
+        {!isAura && tier.rays > 0 && (
           <span
             aria-hidden
             className="absolute rounded-full"
@@ -2733,7 +2733,7 @@ export default function RankFrame({
           />
         )}
 
-        {tier.rays > 0 && (
+        {!isAura && tier.rays > 0 && (
           <span
             className="rf-a-spin absolute rounded-full"
             style={{
@@ -2746,7 +2746,7 @@ export default function RankFrame({
           />
         )}
 
-        {tier.raysDouble && (
+        {!isAura && tier.raysDouble && (
           <span
             className="rf-a-spin rf-a-rev absolute rounded-full"
             style={{
@@ -2759,7 +2759,7 @@ export default function RankFrame({
           />
         )}
 
-        {tier.circles && (
+        {!isAura && tier.circles && (
           <>
             <span
               className="rf-a-spin absolute rounded-full"
