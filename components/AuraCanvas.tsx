@@ -437,6 +437,28 @@ vec3 holy(vec2 q){
        + white * stars * 1.3;
 }
 
+// Circle (gaya CINCIN): lingkaran sihir putih-emas dengan pita rune, kabut tipis,
+// bintang berkelip, dan komet. Tanpa sayap dan tanpa sinar tajam.
+vec3 haloCircle(vec2 q){
+  float r = length(q);
+  float ang = atan(q.y, q.x);
+  float g = grade;
+  float d = max(r - 0.96, 0.0);
+  // Kabut lembut di sekitar lingkaran
+  vec2 p = vec2(q.x * 1.3, q.y * 0.85 - t * 0.25);
+  vec2 w = vec2(fbm(p + vec2(0.0, t * 0.2)), fbm(p + vec2(5.2, 1.3) - vec2(t * 0.12, 0.0))) - 0.5;
+  float body = fbm4(vec2((p.x + w.x * 1.5) * 1.0, (p.y + w.y * 1.5) * 0.85));
+  float mist = smoothstep(0.42, 0.84, body) * exp(-d * 3.0) * smoothstep(0.0, 0.12, d + 0.04);
+  vec3 tint = mix(c1, c2, 0.35);
+  vec3 col = magicCircle(r, ang, g) * 1.25;
+  // Partikel & bintang di sekitar lingkaran
+  float s = max(r - 1.0, 0.0) * 0.75;
+  float pm = exp(-s * s) * (0.55 + 0.45 * smoothstep(-0.5, 0.6, q.y)) * (1.0 - smoothstep(1.4, 2.0, q.y));
+  float stars = starField(q, g) * pm;
+  float comet = comets(r, ang, g);
+  return tint * mist * 0.5 + col + vec3(1.0) * stars * 1.2 + mix(vec3(1.0), c3, 0.4) * comet * 1.0;
+}
+
 void main(){
   // Satuan: 1.0 = jari-jari bingkai, pusat di tengah foto, y ke atas.
   vec2 q = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
@@ -445,14 +467,20 @@ void main(){
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
   float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? 0.8 : 1.2)));
   // Light punya sayap dan sinar panjang: masknya lebih lebar supaya tidak terpotong.
-  float mqMask = pick(smoothstep(1.2, 1.85, mq), smoothstep(1.55, 2.25, mq), smoothstep(1.2, 1.85, mq));
+  float mqMask = pick(smoothstep(1.2, 1.85, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.2, 1.85, mq));
   float mask = (1.0 - mqMask) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
   float breath = 0.92 + 0.08 * sin(t * 2.3) + 0.04 * sin(t * 5.1 + 1.7);
 
   vec3 col;
   float a;
 
-  if (theme > 0.5 && theme < 1.5) {
+  if (theme > 2.5) {
+    // Circle: lingkaran sihir, di-tonemap lembut seperti light
+    vec3 hc = haloCircle(q) * (mask * power * breath);
+    vec3 tm = 1.0 - exp(-hc * 1.15);
+    a = max(tm.r, max(tm.g, tm.b));
+    col = tm / (max(a, 0.001) * 1.25);
+  } else if (theme > 0.5 && theme < 1.5) {
     // Light: cahaya aditif, di-tonemap lembut supaya inti memutih tanpa clipping kasar
     vec3 hc = holy(q) * (mask * power * breath);
     vec3 tm = 1.0 - exp(-hc * 1.1);
@@ -495,7 +523,7 @@ void main(){
   // Aksesori melayang: muncul dan hilang halus mengikuti tinggi dan jarak dari cincin
   vec3 em = vec3(0.0);
   float ea = 0.0;
-  if (embers > 0.0) {
+  if (embers > 0.0 && theme < 2.5) {
     float s = max(r - 1.0, 0.0) * 0.9;
     float pm = exp(-s * s) * smoothstep(-0.4, 0.5, q.y) * (1.0 - smoothstep(1.3, 2.0, q.y)) * mask;
     vec2 mt = motes(q);

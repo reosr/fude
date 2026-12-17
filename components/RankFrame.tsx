@@ -2725,59 +2725,16 @@ export default function RankFrame({
         className={"rf-fx pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}      >
         {isAura && aura && <AuraLayers aura={aura} compact={compact} tierIndex={tierIndex} />}
 
-        {!isAura && tier.rays > 0 && (
-          <span
-            aria-hidden
-            className="absolute rounded-full"
-            style={{ inset: `${-bloomI * 100}%`, background: bloomBg }}
+        {/* Gaya CINCIN: lingkaran sihir putih-emas (pita rune + bintang + komet), pengganti sinar kipas. */}
+        {!isAura && aura && (
+          <AuraCanvas
+            theme="circle"
+            grade={tierIndex / (AURAS.length - 1)}
+            colors={aura.colors}
+            strength={aura.strength * (compact ? 0.85 : 1)}
+            speed={9 / aura.swirl}
+            embers={0}
           />
-        )}
-
-        {!isAura && tier.rays > 0 && (
-          <span
-            className="rf-a-spin absolute rounded-full"
-            style={{
-              inset: `${-rayInset * 100}%`,
-              background: beamBg,
-              WebkitMaskImage: rayMask,
-              maskImage: rayMask,
-              animationDuration: "48s",
-            }}
-          />
-        )}
-
-        {!isAura && tier.raysDouble && (
-          <span
-            className="rf-a-spin rf-a-rev absolute rounded-full"
-            style={{
-              inset: `${-rayInset * 100}%`,
-              background: fineBg,
-              WebkitMaskImage: rayMask,
-              maskImage: rayMask,
-              animationDuration: "70s",
-            }}
-          />
-        )}
-
-        {!isAura && tier.circles && (
-          <>
-            <span
-              className="rf-a-spin absolute rounded-full"
-              style={{
-                inset: compact ? "-15%" : "-24%",
-                border: `${compact ? 1 : 1.5}px dashed rgba(${tier.color},0.7)`,
-                animationDuration: "48s",
-              }}
-            />
-            <span
-              className="rf-a-spin rf-a-rev absolute rounded-full"
-              style={{
-                inset: compact ? "-8%" : "-13%",
-                border: `${compact ? 1 : 1.5}px dotted rgba(255,255,255,0.7)`,
-                animationDuration: "30s",
-              }}
-            />
-          </>
         )}
 
         {!isAura && tier.glow > 0 && (
@@ -2789,10 +2746,6 @@ export default function RankFrame({
             }}
           />
         )}
-
-        {Array.from({ length: tier.ripples }, (_, index) => (
-          <span key={index} className="rf-ripple" style={{ animationDelay: `${index * 1.6}s` }} />
-        ))}
 
         {!isAura && tier.outerRing && (
           <span
