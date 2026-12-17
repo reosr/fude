@@ -255,6 +255,7 @@ export default function ProfilePhotoEditor({
   function handlePointerUp(event: PointerEvent<HTMLDivElement>) {
     if (dragRef.current?.id === event.pointerId) {
       if (didDragRef.current) {
+        onSettingsChange(latestSettingsRef.current);   // ⬅️ tambahan
         suppressClickRef.current = true;
         window.setTimeout(() => {
           suppressClickRef.current = false;
