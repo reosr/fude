@@ -124,6 +124,8 @@ export default function ProfilePhotoEditor({
   const didDragRef = useRef(false);
   const suppressClickRef = useRef(false);
 
+  const latestSettingsRef = useRef(initialSettings);
+
   const dragRef = useRef<{
     id: number;
     x: number;
@@ -151,23 +153,7 @@ export default function ProfilePhotoEditor({
     };
   }, [file]);
 
-  const {
-    photoPositionX: initialPhotoPositionX,
-    photoPositionY: initialPhotoPositionY,
-    photoZoom: initialPhotoZoom,
-  } = initialSettings;
-
-  useEffect(() => {
-    const settingsTimeoutId = window.setTimeout(() => {
-      setSettings({
-        photoPositionX: initialPhotoPositionX,
-        photoPositionY: initialPhotoPositionY,
-        photoZoom: initialPhotoZoom,
-      });
-    }, 0);
-
-    return () => window.clearTimeout(settingsTimeoutId);
-  }, [initialPhotoPositionX, initialPhotoPositionY, initialPhotoZoom]);
+  
 
   useEffect(() => {
     const resetTimeoutId = window.setTimeout(() => {
@@ -193,6 +179,7 @@ export default function ProfilePhotoEditor({
   }, []);
 
   function updateSettings(next: ProfilePhotoSettings) {
+    latestSettingsRef.current = next;
     setSettings(next);
     onSettingsChange(next);
   }
