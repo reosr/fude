@@ -819,6 +819,7 @@ function syncCompletedActivityXp(): void {
   isSyncingCompletedXp = true;
 
   let xpAdded = 0;
+  let scaleAdjusted = 0;
 
   try {
     const oldXpRaw = localStorage.getItem(XP_KEY);
