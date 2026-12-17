@@ -18,6 +18,7 @@ import ScrollbarAutoHide from "@/components/ScrollbarAutoHide";
 import AnimationOptimizer from "@/components/AnimationOptimizer";
 import PwaRegister from "@/components/PwaRegister";
 
+
 // Font untuk tulisan Jepang (kanji/kana)
 
 
