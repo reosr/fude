@@ -143,10 +143,8 @@ const AURAS: (Aura | null)[] = [
   { colors: ["255,240,190", "255,255,255", "170,220,255"], strength: 1.8, wisps: 10, flicker: true, swirl: 3.5 }, // Nihonjin: cahaya ilahi
 ];
 
-function AuraLayers({ aura, tier, compact, layer }: { aura: Aura; tier: number; compact: boolean; layer?: "back" | "front" }) {
-  return (
-    <AuraCanvas theme="light" tier={tier} compact={compact} layer={layer} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />
-  );
+function AuraLayers({ aura, compact }: { aura: Aura; compact: boolean }) {
+  return <AuraCanvas colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />;
 }
 
 const RANK_FRAME_CSS = `
@@ -885,7 +883,13 @@ function DarkFrame({
   const k = look.corona;
   const thickness = compact ? look.thickness[0] : look.thickness[1];
   const ringBase = tierIndex === 0 ? "linear-gradient(135deg,#4a4a55,#15151a)" : obsidian(c, a);
+  const boltCount = compact ? 0 : look.bolts;
   const shardCount = compact ? Math.min(look.shards, 4) : look.shards;
+
+  const tones: Record<Tone, string> = { c, a, h: hot, k: "0,0,0" };
+
+  const particles = useMemo(() => (compact ? [] : buildParticles(look, tierIndex)), [look, tierIndex, compact]);
+  const arcs = useMemo(() => (compact ? [] : buildArcs(look.arcs, tierIndex)), [look.arcs, tierIndex, compact]);
 
   const rootStyle = {
     "--rf-c": c,
@@ -904,6 +908,33 @@ function DarkFrame({
       <style>{RANK_FRAME_CSS}</style>
 
       <div aria-hidden className={"pointer-events-none absolute inset-0 " + (look.prism ? "rf-a-hue" : "")}>
+        {/* Selubung aura: pendar lonjong yang memanjang ke atas */}
+        {g > 0 && (
+          <span
+            className={"absolute rounded-full " + (look.flicker ? "rf-flicker" : "rf-breathe")}
+            style={{
+              left: "-30%",
+              right: "-30%",
+              top: compact ? "-70%" : "-95%",
+              bottom: "-6%",
+              background: `radial-gradient(ellipse 50% 62% at 50% 62%, rgba(${c},${(0.55 * g).toFixed(2)}) 0%, rgba(${c},${(0.24 * g).toFixed(2)}) 50%, transparent 100%)`,
+              filter: `blur(${compact ? 3 : 9}px)`,
+            }}
+          />
+        )}
+
+        {/* Pendar bulat di sekeliling foto: tempat siluet gelap bersandar */}
+        {g > 0 && (
+          <span
+            className="rf-breathe absolute rounded-full"
+            style={{
+              inset: compact ? "-30%" : "-38%",
+              background: `radial-gradient(circle closest-side, rgba(${c},${(0.4 * g).toFixed(2)}) 0 45%, rgba(${a},${(0.14 * g).toFixed(2)}) 68%, transparent 100%)`,
+              filter: `blur(${compact ? 3 : 8}px)`,
+            }}
+          />
+        )}
+
         {/* Lingkaran sihir di belakang foto: bintang berputar, dan cincin ganda yang berputar berlawanan */}
         {!compact && look.sigil && (
           <>
@@ -994,11 +1025,34 @@ function DarkFrame({
 
         {/* Aura naik (WebGL) */}
         {look.layers.length > 0 && (
-          <AuraCanvas theme="dark" tier={tierIndex} compact={compact} colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} smoke={0.7} />
+          <AuraCanvas colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} smoke={0.7} />
         )}
 
         {/* Tanduk (rank atas) */}
         {!compact && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} />}
+
+        {/* Garis cahaya tipis dan bara yang terbang naik */}
+        {particles.map((p, i) => (
+          <span
+            key={i}
+            className="rf-d-ember"
+            style={
+              {
+                left: `${p.x}%`,
+                top: `${p.y}%`,
+                width: p.size,
+                height: p.streak ? p.long : p.size,
+                background: p.streak
+                  ? `linear-gradient(to top, rgba(${c},0), rgba(${i % 2 ? a : c},0.9) 55%, rgb(${hot}))`
+                  : `radial-gradient(circle, rgb(${hot}) 0 28%, rgb(${i % 3 === 0 ? a : c}) 58%, transparent 80%)`,
+                "--dx": `${p.dx.toFixed(0)}px`,
+                "--dy": `${p.dy.toFixed(0)}px`,
+                animationDuration: `${p.dur.toFixed(2)}s`,
+                animationDelay: `${p.delay.toFixed(2)}s`,
+              } as CSSProperties
+            }
+          />
+        ))}
 
         {/* Korona: garis cahaya tipis di tepi foto */}
         {k > 0 && (
@@ -1121,6 +1175,75 @@ function DarkFrame({
           />
         )}
 
+        {/* Petir yang menyambar sesekali */}
+        {Array.from({ length: boltCount }, (_, i) => {
+          const [bx, by, rot] = BOLT_SPOTS[i % BOLT_SPOTS.length];
+          return (
+            <svg
+              key={i}
+              viewBox="0 0 24 60"
+              className="rf-d-bolt"
+              style={
+                {
+                  left: `${bx}%`,
+                  top: `${by}%`,
+                  width: "15%",
+                  height: "38%",
+                  transform: `rotate(${rot}deg)`,
+                  filter: `drop-shadow(0 0 5px rgba(${c},0.95))`,
+                  animationDuration: `${(3.4 + i * 1.3).toFixed(1)}s`,
+                  animationDelay: `${(i * 0.9).toFixed(1)}s`,
+                } as CSSProperties
+              }
+            >
+              <path d={BOLT_PATH} fill={`rgb(${tones.h})`} />
+            </svg>
+          );
+        })}
+
+        {/* Kilat: cahaya yang menerangi sekitar sesaat, lalu sambaran listrik bercabang dari cincin */}
+        {arcs.length > 0 && (
+          <>
+            {arcs.length >= 4 && (
+              <span
+                className="rf-d-bolt"
+                style={
+                  {
+                    inset: "-35%",
+                    borderRadius: 9999,
+                    background: `radial-gradient(circle closest-side, rgba(${hot},0.34), rgba(${c},0.14) 55%, transparent 100%)`,
+                    animationDuration: "5.3s",
+                    animationDelay: "-1.2s",
+                  } as CSSProperties
+                }
+              />
+            )}
+            <svg
+              aria-hidden
+              viewBox="-100 -100 200 200"
+              className="absolute overflow-visible"
+              style={{
+                left: "-30%",
+                top: "-30%",
+                width: "160%",
+                height: "160%",
+                filter: `drop-shadow(0 0 4px rgba(${c},0.95))`,
+              }}
+            >
+              {arcs.map((arc, i) => (
+                <g
+                  key={i}
+                  className="rf-d-bolt"
+                  style={{ animationDuration: `${arc.dur.toFixed(2)}s`, animationDelay: `${arc.delay.toFixed(2)}s` }}
+                >
+                  <path d={arc.d} fill="none" stroke={`rgba(${i % 2 ? a : c},0.85)`} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d={arc.d} fill="none" stroke={`rgb(${hot})`} strokeWidth="0.9" strokeLinecap="round" strokeLinejoin="round" />
+                </g>
+              ))}
+            </svg>
+          </>
+        )}
+
         {/* Gelombang cahaya yang melebar keluar */}
         {look.pulse && (
           <>
@@ -1170,12 +1293,6 @@ function DarkFrame({
       >
         {children}
       </div>
-
-      {!compact && look.layers.length > 0 && (
-        <div aria-hidden className={"pointer-events-none absolute inset-0 " + (look.prism ? "rf-a-hue" : "")}>
-          <AuraCanvas layer="front" theme="dark" tier={tierIndex} colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} />
-        </div>
-      )}
 
       {look.crown && <Crown kind={look.crown} />}
 
@@ -2357,7 +2474,7 @@ function CuteFrame({
         {(look.sigil === 1 || look.sigil === 2) && <CuteSigil c={c1} a={c2} level={look.sigil} />}
         {look.rays && <CuteRays c={c1} a={c2} />}
 
-        {stage > 0 && <AuraCanvas theme="cute" tier={tierIndex} compact={compact} colors={[c1, c3, c2]} strength={auraPower * 0.8} speed={0.6} />}
+        {stage > 0 && <AuraCanvas colors={[c1, c3, c2]} strength={auraPower * 0.8} speed={0.6} />}
 
         {look.pearls && <CutePearls c={c1} a={c2} />}
         {(look.charms === 1 || look.charms === 2) && <CuteCharms c={c1} a={c2} level={look.charms} />}
@@ -2471,12 +2588,6 @@ function CuteFrame({
           );
         })}
       </div>
-
-      {!compact && stage > 0 && (
-        <div aria-hidden className={"pointer-events-none absolute inset-0 " + (look.prism ? "rf-a-hue" : "")}>
-          <AuraCanvas layer="front" theme="cute" tier={tierIndex} colors={[c1, c3, c2]} strength={auraPower * 0.55} speed={0.6} />
-        </div>
-      )}
 
       {look.tiara ? <CuteTiara c={c1} a={c2} /> : look.bow && <CuteBow c={c1} a={c2} />}
       {look.sideBows && (
@@ -2627,9 +2738,9 @@ export default function RankFrame({
       <div
         aria-hidden
         className={"rf-fx pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}      >
-        {isAura && aura && <AuraLayers aura={aura} tier={tierIndex} compact={compact} />}
+        {isAura && aura && <AuraLayers aura={aura} compact={compact} />}
 
-        {!isAura && tier.rays > 0 && (
+        {tier.rays > 0 && (
           <span
             className="rf-a-spin absolute rounded-full"
             style={{
@@ -2642,7 +2753,7 @@ export default function RankFrame({
           />
         )}
 
-        {!isAura && tier.raysDouble && (
+        {tier.raysDouble && (
           <span
             className="rf-a-spin rf-a-rev absolute rounded-full"
             style={{
@@ -2770,12 +2881,6 @@ export default function RankFrame({
       >
         {children}
       </div>
-
-      {isAura && aura && !compact && (
-        <div aria-hidden className={"pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}>
-          <AuraLayers aura={aura} tier={tierIndex} compact={compact} layer="front" />
-        </div>
-      )}
 
       {tier.sparkles.map((angle, index) => {
         const radians = (angle * Math.PI) / 180;
