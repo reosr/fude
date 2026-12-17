@@ -857,33 +857,33 @@ html[data-fude-theme="tsuki"] {
   --fude-pattern:rgba(232,215,154,0.08);
 }
 
-/* Kinpaku — true black with gold-leaf accents. */
-html[data-fude-theme="kinpaku"] {
-  --fude-page-bg:#0C0B09;
-  --fude-surface:#16130D;
-  --fude-surface-deep:#080706;
-  --fude-surface-alt:#2A2415;
-  --fude-text:#F6F0E0;
-  --fude-primary:#E0B040;
-  --fude-primary-strong:#8E6A1E;
-  --fude-secondary:#F3DFA2;
-  --fude-gradient-start:#8E6A1E;
-  --fude-gradient-mid:#E0B040;
-  --fude-gradient-end:#F3DFA2;
-  --fude-orb-primary:#E0B040;
-  --fude-orb-secondary:#3A2F14;
-  --fude-orb-tertiary:#F3DFA2;
-  --fude-hero-glow:rgba(224,176,64,0.20);
-  --fude-secondary-glow:rgba(243,223,162,0.10);
-  --fude-hero-start:#1B1810;
+/* Kitsune — vermilion torii with foxfire violet. */
+html[data-fude-theme="kitsune"] {
+  --fude-page-bg:#170F22;
+  --fude-surface:#21172E;
+  --fude-surface-deep:#1C1327;
+  --fude-surface-alt:#281C38;
+  --fude-text:#FBF6FD;
+  --fude-primary:#EB5230;
+  --fude-primary-strong:#BE3E27;
+  --fude-secondary:#E2AEFC;
+  --fude-gradient-start:#BE3E27;
+  --fude-gradient-mid:#EB5230;
+  --fude-gradient-end:#E2AEFC;
+  --fude-orb-primary:#EB5230;
+  --fude-orb-secondary:#40263F;
+  --fude-orb-tertiary:#E2AEFC;
+  --fude-hero-glow:rgba(235,82,48,0.20);
+  --fude-secondary-glow:rgba(226,174,252,0.10);
+  --fude-hero-start:#2A1829;
 
-  --fude-surface-card:#1B1810;
-  --fude-surface-nav:#110F0A;
-  --fude-surface-raised:#2E2818;
-  --fude-border:#5C4B24;
-  --fude-text-muted:#CDBF9C;
-  --fude-text-subtle:#A89A78;
-  --fude-pattern:rgba(224,176,64,0.10);
+  --fude-surface-card:#251A33;
+  --fude-surface-nav:#1A1128;
+  --fude-surface-raised:#281C38;
+  --fude-border:#6A5070;
+  --fude-text-muted:#B4AAB7;
+  --fude-text-subtle:#8A808E;
+  --fude-pattern:rgba(235,82,48,0.10);
 }
 
 
