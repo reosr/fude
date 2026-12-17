@@ -329,7 +329,6 @@ const RANK_FRAME_CSS = `
 :root[data-fude-theme="akari"] .rf-burst {
   filter: brightness(var(--rf-l-dim)) saturate(var(--rf-l-sat));
 }
-  .rf-lring { filter: drop-shadow(0 0 3px rgba(var(--rf-c),0.9)); }
 .rf-lring-t {
   fill: #fff6d6; font-family: serif; font-weight: 700;
   stroke: rgba(20,14,6,0.55); stroke-width: 0.9px; paint-order: stroke fill;
@@ -1620,21 +1619,22 @@ const FEATHER_SPOTS: [number, number, number][] = [
 const WING_ROOT_X = 100;
 const WING_ROOT_Y = 64;
 
-function featherPath(angle: number, len: number, w: number) {
+// Bilah sayap: layang-layang runcing bergaris lurus, bukan bulu melengkung. Satu path per bilah.
+function bladePath(angle: number, len: number, w: number) {
   const rad = (angle * Math.PI) / 180;
   const dx = Math.cos(rad);
   const dy = Math.sin(rad);
   const nx = -dy;
   const ny = dx;
-  const bend = len * 0.08; // melengkung sedikit ke atas
-  const mx = WING_ROOT_X + dx * len * 0.52;
-  const my = WING_ROOT_Y + dy * len * 0.52 - bend;
+  const bx = WING_ROOT_X + dx * len * 0.34;
+  const by = WING_ROOT_Y + dy * len * 0.34;
   const tx = WING_ROOT_X + dx * len;
   const ty = WING_ROOT_Y + dy * len;
-  return `M${WING_ROOT_X} ${WING_ROOT_Y} Q${(mx + nx * w).toFixed(1)} ${(my + ny * w).toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)} Q${(mx - nx * w * 0.7).toFixed(1)} ${(my - ny * w * 0.7).toFixed(1)} ${WING_ROOT_X} ${WING_ROOT_Y}Z`;
+  const f = (n: number) => n.toFixed(1);
+  return `M${WING_ROOT_X} ${WING_ROOT_Y} L${f(bx + nx * w)} ${f(by + ny * w)} L${f(tx)} ${f(ty)} L${f(bx - nx * w * 0.55)} ${f(by - ny * w * 0.55)} Z`;
 }
 
-// Panjang bulu menurut posisi t (0 = paling atas, 1 = paling bawah): terpanjang di dekat bagian atas.
+// Panjang bilah menurut posisi t (0 = paling atas, 1 = paling bawah): terpanjang di dekat bagian atas.
 const featherLen = (t: number) => 98 * (0.7 + 0.3 * Math.cos((t - 0.28) * Math.PI * 0.85));
 const featherAngle = (t: number) => 244 - t * 84;
 
@@ -1651,14 +1651,16 @@ function LightWingPair({
   rootAt: number;
   tilt: number;
 }) {
-  const primary = Array.from({ length: p }, (_, i) => {
+  // Dua lapis saja: bilah panjang di belakang, bilah pendek di depan (di sela-sela).
+  const back = Array.from({ length: p }, (_, i) => {
     const t = i / (p - 1);
     const len = featherLen(t);
-    return { a: featherAngle(t), len, w: 7 + len * 0.04 };
+    return { a: featherAngle(t), len, w: 3.4 + len * 0.035 };
   });
-  const gaps = Array.from({ length: p - 1 }, (_, i) => {
+  const front = Array.from({ length: p - 1 }, (_, i) => {
     const t = (i + 0.5) / (p - 1);
-    return { a: featherAngle(t), len: featherLen(t), t };
+    const len = featherLen(t) * 0.6;
+    return { a: featherAngle(t), len, w: 3 + len * 0.04 };
   });
 
   return (
@@ -1681,36 +1683,11 @@ function LightWingPair({
               className="rf-d-wing rf-lwing absolute inset-0 h-full w-full overflow-visible"
               style={{ transformOrigin: "100% 64%" }}
             >
-              {/* Bulu panjang (belakang) */}
-              {primary.map((f, i) => (
-                <g key={`p${i}`}>
-                  <path d={featherPath(f.a, f.len, f.w)} fill={`url(#${uid}-g1)`} stroke="rgb(214,160,40)" strokeWidth="0.6" strokeLinejoin="round" />
-                  <path
-                    d={`M${WING_ROOT_X} ${WING_ROOT_Y} L${(WING_ROOT_X + Math.cos((f.a * Math.PI) / 180) * f.len * 0.82).toFixed(1)} ${(WING_ROOT_Y + Math.sin((f.a * Math.PI) / 180) * f.len * 0.82).toFixed(1)}`}
-                    stroke="rgba(214,160,40,0.4)"
-                    strokeWidth="0.5"
-                  />
-                </g>
+              {back.map((f, i) => (
+                <path key={`b${i}`} d={bladePath(f.a, f.len, f.w)} fill={`url(#${uid}-g1)`} stroke="rgb(214,160,40)" strokeWidth="0.6" strokeLinejoin="miter" />
               ))}
-              {/* Bulu sedang (tengah) */}
-              {gaps.map((f, i) => (
-                <path key={`s${i}`} d={featherPath(f.a, f.len * 0.72, 6 + f.len * 0.03)} fill={`url(#${uid}-g2)`} stroke="rgba(214,160,40,0.7)" strokeWidth="0.5" strokeLinejoin="round" />
-              ))}
-              {/* Bulu pendek di pangkal (depan) */}
-              {gaps.map((f, i) => (
-                <path key={`c${i}`} d={featherPath(f.a, f.len * 0.42, 5)} fill="#fffdf6" stroke="rgba(214,160,40,0.6)" strokeWidth="0.4" strokeLinejoin="round" />
-              ))}
-              {/* Titik cahaya di ujung bulu panjang */}
-              {primary.map((f, i) => (
-                <circle
-                  key={`t${i}`}
-                  cx={WING_ROOT_X + Math.cos((f.a * Math.PI) / 180) * f.len}
-                  cy={WING_ROOT_Y + Math.sin((f.a * Math.PI) / 180) * f.len}
-                  r="1.3"
-                  fill="#fff"
-                  stroke="rgba(214,160,40,0.7)"
-                  strokeWidth="0.3"
-                />
+              {front.map((f, i) => (
+                <path key={`f${i}`} d={bladePath(f.a, f.len, f.w)} fill={`url(#${uid}-g2)`} stroke="rgba(214,160,40,0.8)" strokeWidth="0.5" strokeLinejoin="miter" />
               ))}
             </svg>
           </span>
@@ -1803,10 +1780,10 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
               </radialGradient>
             </defs>
           </svg>
-          {x.wings === 3 && <LightWingPair uid={uid} p={5} width={34} rootAt={62} tilt={-28} />}
+          {x.wings === 3 && <LightWingPair uid={uid} p={3} width={34} rootAt={62} tilt={-28} />}
           <LightWingPair
             uid={uid}
-            p={[6, 8, 9][x.wings - 1]}
+            p={[4, 5, 6][x.wings - 1]}
             width={[44, 52, 58][x.wings - 1]}
             rootAt={44}
             tilt={0}
