@@ -144,14 +144,14 @@ void main(){
   vec3 col = mix(c1, c2, smoothstep(0.35, 0.7, noise(vec2(q.x * 1.3, q.y - t))));
   col = mix(col, c3, veins * veins * 0.6 + tongues * 0.35);
   col = mix(c1 * pick(0.7, 0.9, 1.0), col, smoothstep(0.05, 0.5, I));
-  float heat = smoothstep(pick(0.7, 0.5, 0.9), pick(2.2, 1.6, 2.4), I);
-  col = mix(col, mix(c3, vec3(1.0), 0.65), heat * pick(0.8, 0.9, 0.4));
+  float heat = smoothstep(pick(0.7, 0.9, 0.9), pick(2.2, 2.4, 2.4), I);
+  col = mix(col, mix(c3, vec3(1.0), 0.65), heat * pick(0.8, 0.5, 0.4));
   // Cute: dipastelkan ke arah putih
   col = mix(col, vec3(1.0), theme > 1.5 ? 0.25 + 0.2 * heat : 0.0);
   // Asap gelap hanya untuk dark
   col *= 1.0 - (theme < 0.5 ? smoke : 0.0) * smoothstep(0.45, 0.75, fbm(vec2(q.x * 2.4 + 7.0, q.y * 1.1 - t)));
 
-  float a = (1.0 - exp(-I * pick(1.5, 1.4, 1.1))) * pick(1.0, 1.0, 0.85);
+  float a = (1.0 - exp(-I * pick(1.5, 1.2, 1.1))) * pick(1.0, 1.0, 0.85);
 
   // Aksesori melayang: muncul dan hilang halus mengikuti tinggi dan jarak dari cincin
   vec3 em = vec3(0.0);
