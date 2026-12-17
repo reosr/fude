@@ -194,6 +194,7 @@ const RING_GLOW_CSS = `
                 0 0 22px 3px color-mix(in srgb, var(--fude-primary) 32%, transparent);
   }
 }
+#fude-dock-nav.rf-still .rf-burst { display: block; }
 .fude-ring-glow { animation: fude-ring-glow 2.8s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
   .fude-ring-glow {
@@ -338,6 +339,19 @@ export default function BottomNav() {
 
   const isJlptExamRoute = /^\/jlpt\/[^/]+\/[^/]+$/.test(path);
   const open = pinned || hovered || keyboardFocus || panel !== null;
+
+  // true selama dock melebar/mengecil: efek berat dijeda supaya transisinya mulus.
+  const [moving, setMoving] = useState(false);
+  const [prevOpen, setPrevOpen] = useState(open);
+  if (prevOpen !== open) {
+    setPrevOpen(open);
+    setMoving(true);
+  }
+  useEffect(() => {
+    if (!moving) return;
+    const timer = window.setTimeout(() => setMoving(false), 320);
+    return () => window.clearTimeout(timer);
+  }, [moving, open]);
 
   // Profil, foto, level, dan tema.
   useEffect(() => {
@@ -692,7 +706,9 @@ export default function BottomNav() {
           aria-label="Navigasi utama"
           onPointerMove={magnify}
           onPointerLeave={resetMagnify}
+          style={moving ? { backdropFilter: "none", WebkitBackdropFilter: "none" } : undefined}
           className={
+            (moving ? "rf-still " : "") +
             "flex items-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/85 p-1.5 ring-1 ring-inset ring-white/5 backdrop-blur-2xl backdrop-saturate-150 md:p-2 " +
             "transition-[opacity,box-shadow] duration-300 motion-reduce:transition-none " +
             EASE +
@@ -712,7 +728,14 @@ export default function BottomNav() {
             onPointerLeave={hideTip}
             className={HANDLE + (open ? HANDLE_OPEN : HANDLE_CLOSED) + (ready ? "" : " !opacity-0")}
           >
-                        <RankFrame
+                        <span
+              className={
+                "absolute left-1/2 top-1/2 block h-14 w-14 -translate-x-1/2 -translate-y-1/2 transition-transform duration-300 motion-reduce:transition-none md:h-16 md:w-16 " +
+                EASE +
+                (open ? " scale-75" : " scale-100")
+              }
+            >
+              <RankFrame
               level={levelInfo.level}
               compact={dockDetail !== "full"}
               className="h-full w-full"
@@ -740,7 +763,7 @@ export default function BottomNav() {
                   <span
                     className={
                       "flex shrink-0 origin-center transition-transform duration-300 motion-reduce:transition-none " +
-                      (open ? "md:scale-[0.72]" : "max-md:scale-[0.86]")
+                      "max-md:scale-[0.86]"
                     }
                   >
                     <ProfilePicture
@@ -754,6 +777,7 @@ export default function BottomNav() {
                 </span>
               </span>
             </RankFrame>
+            </span>
           </button>
 
           {TABS.map((tab) => {
