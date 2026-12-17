@@ -115,6 +115,10 @@ const UNLOCK_CSS = `
   width: clamp(38px, 12vw, 52px);
   height: clamp(38px, 12vw, 52px);
 }
+@media (max-width: 640px) {
+  /* Di HP, judul kecil ITEM ACQUIRED dibuat sedikit lebih naik. */
+  .ru-header { margin-top: -10px; }
+}
 @media (max-height: 740px) {
   .ru-backdrop {
     padding-top: clamp(10px, 1.8svh, 16px);
