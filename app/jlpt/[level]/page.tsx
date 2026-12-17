@@ -298,6 +298,9 @@ export default function JLPTLevelPage() {
             const isPerfect = result?.isPerfect ?? false;
             const completedOnce =
               result?.completedOnce ?? false;
+            const isPassed =
+              (isFinished || completedOnce) &&
+              (result?.score == null || result.score >= 60);
 
             let statusLabel = "BELUM DICOBA";
             let statusClass =
@@ -365,6 +368,12 @@ export default function JLPTLevelPage() {
 
                         {statusLabel}
                       </span>
+
+                      {isPassed && !isPerfect && (
+                        <span className="pointer-events-none inline-flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#C93438]/70 text-[9px] font-black leading-none text-[#C93438]/85 rotate-[-12deg] motion-reduce:rotate-0">
+                          合格
+                        </span>
+                      )}
                     </div>
                   </div>
 
