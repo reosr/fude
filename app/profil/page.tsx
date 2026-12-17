@@ -47,6 +47,7 @@ import {
 
 import "./fude-profile-themes.css";
 import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
+import AuraFrameGL from "@/components/AuraFrameGL";
 import FrameSelector from "@/components/FrameSelector";
 
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
@@ -295,6 +296,7 @@ export default function Profil() {
   const [saveError, setSaveError] = useState("");
   const [photoError, setPhotoError] = useState("");
   const [photoLoading, setPhotoLoading] = useState(false);
+  const [useNewAura, setUseNewAura] = useState(false);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
 
@@ -419,6 +421,31 @@ export default function Profil() {
     setPhotoError("");
     setIsEditing(true);
   };
+
+  const avatarInner = (
+    <div className="flex h-full w-full items-center justify-center">
+      {/* tombol foto yang sama persis seperti sekarang */}
+      <button
+        type="button"
+        onClick={openEditor}
+        aria-label="Ganti foto dan pengaturan profil"
+        title="Ganti foto profil"
+        className="group relative block rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--fp-gold))]"
+      >
+        <ProfilePicture
+          photoPositionX={profile.photoPositionX}
+          photoPositionY={profile.photoPositionY}
+          photoZoom={profile.photoZoom}
+          photoSrc={photoSrc}
+          size={132}
+          className="border border-[rgb(var(--fp-gold)/0.5)] transition group-hover:border-[rgb(var(--fp-gold-bright))]"
+        />
+        <span className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[rgb(var(--fp-card-deep))] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-card-deep))] shadow-lg transition group-hover:scale-105 group-hover:bg-[rgb(var(--fp-gold-bright))]">
+          <Camera size={16} />
+        </span>
+      </button>
+    </div>
+  );
 
   const closeEditor = () => {
     if (photoLoading) return;
@@ -576,39 +603,49 @@ export default function Profil() {
           {/* AVATAR */}
           <div className="flex flex-col items-center justify-center pt-12 md:pt-8">
                         <div className="relative">
-              <RankFrame
-                level={levelInfo.level}
-                className="h-[164px] w-[164px]"
-                innerBackground="rgb(var(--fp-card-deep))"
-                overlay={
+              <div className="mb-3 flex justify-center">
+                <button
+                  type="button"
+                  onClick={() => setUseNewAura((v) => !v)}
+                  className="rounded-full border border-[rgb(var(--fp-gold)/0.5)] bg-[rgb(var(--fp-card-raised))] px-3 py-1 text-[10px] font-bold tracking-widest text-[rgb(var(--fp-gold-bright))]"
+                >
+                  {useNewAura ? "Aura baru (WebGL)" : "Aura lama"}
+                </button>
+              </div>
+              {useNewAura ? (
+                <div className="relative h-[164px] w-[164px] overflow-hidden rounded-full">
+                  <AuraFrameGL
+                    colors={
+                      rankStyle.side === "dark"
+                        ? ["40,10,80", "120,40,200", "255,200,255"]
+                        : rankStyle.side === "cute"
+                        ? ["255,120,180", "255,200,220", "255,255,255"]
+                        : ["200,160,40", "255,220,120", "255,255,255"]
+                    }
+                    tier={Math.min(10, Math.max(1, rankStyle.tierIndex + 1))}
+                    theme={rankStyle.side === "dark" ? "dark" : rankStyle.side === "cute" ? "cute" : "light"}
+                    smoke={rankStyle.side === "dark" ? 0.4 : 0.1}
+                    className="absolute inset-0"
+                  />
+                  <div className="absolute inset-0 flex items-center justify-center">{avatarInner}</div>
                   <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[rgb(var(--fp-gold)/0.5)] bg-[rgb(var(--fp-card-raised))] px-4 py-1 text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
                     PLAYER
                   </div>
-                }
-              >
-                <div className="flex h-full w-full items-center justify-center">
-                  {/* tombol foto yang sama persis seperti sekarang */}
-                  <button
-                    type="button"
-                    onClick={openEditor}
-                    aria-label="Ganti foto dan pengaturan profil"
-                    title="Ganti foto profil"
-                    className="group relative block rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--fp-gold))]"
-                  >
-                    <ProfilePicture
-                      photoPositionX={profile.photoPositionX}
-                      photoPositionY={profile.photoPositionY}
-                      photoZoom={profile.photoZoom}
-                      photoSrc={photoSrc}
-                      size={132}
-                      className="border border-[rgb(var(--fp-gold)/0.5)] transition group-hover:border-[rgb(var(--fp-gold-bright))]"
-                    />
-                    <span className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[rgb(var(--fp-card-deep))] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-card-deep))] shadow-lg transition group-hover:scale-105 group-hover:bg-[rgb(var(--fp-gold-bright))]">
-                      <Camera size={16} />
-                    </span>
-                  </button>
                 </div>
-              </RankFrame>
+              ) : (
+                <RankFrame
+                  level={levelInfo.level}
+                  className="h-[164px] w-[164px]"
+                  innerBackground="rgb(var(--fp-card-deep))"
+                  overlay={
+                    <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[rgb(var(--fp-gold)/0.5)] bg-[rgb(var(--fp-card-raised))] px-4 py-1 text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
+                      PLAYER
+                    </div>
+                  }
+                >
+                  {avatarInner}
+                </RankFrame>
+              )}
             </div>
 
 
