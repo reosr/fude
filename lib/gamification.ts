@@ -847,6 +847,7 @@ function syncCompletedActivityXp(): void {
         if (difference > 0 && !eventMap.has(adjustmentId)) {
           eventMap.set(adjustmentId, { id: adjustmentId, amount: difference });
           xpAdded += difference;
+          scaleAdjusted += difference;
         }
       } else {
         const hasLegacyClaim = [rewardId, ...legacyAliases].some((id) => rewards.has(id));
