@@ -12,6 +12,31 @@ export const DAILY_ACTIVITY_EVENT = "fude-daily-activity-updated";
 /** Target XP per hari. */
 export const DAILY_XP_GOAL = 500;
 
+export const DAILY_GOAL_BONUS_XP = 50;
+export const STREAK_MILESTONES = [
+  { days: 3, xp: 100 },
+  { days: 7, xp: 250 },
+  { days: 14, xp: 500 },
+  { days: 30, xp: 1000 },
+];
+
+/** Saat true, kenaikan XP tidak dihitung sebagai XP belajar hari ini. */
+let suppress = false;
+
+/** Jalankan fn (pemberian bonus) tanpa bonusnya ikut dihitung sebagai XP harian. */
+export function withoutDailyXp<T>(readTotal: () => number, fn: () => T): T {
+  syncDailyActivity(readTotal()); // catat dulu XP belajar asli yang belum tersinkron
+  suppress = true;
+  try {
+    return fn();
+  } finally {
+    suppress = false;
+    const data = read();
+    data.lastXp = readTotal();
+    write(data);
+  }
+}
+
 type Stored = {
   /** Total XP saat sinkron terakhir; null = belum pernah (dasar hitungan, bukan hitungan hari ini). */
   lastXp: number | null;
