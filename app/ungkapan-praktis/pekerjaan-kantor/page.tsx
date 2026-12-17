@@ -15,7 +15,7 @@ import {
 import JapaneseReading from "@/components/JapaneseReading";
 import PracticalAudioButton from "@/components/PracticalAudioButton";
 import practicalVocabData from "@/data/practical-vocab.json";
-import "../profil/fude-profile-themes.css";
+import "../../profil/fude-profile-themes.css";
 
 type Phrase = {
   jp: string;

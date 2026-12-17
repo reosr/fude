@@ -15,7 +15,7 @@ import {
 import JapaneseReading from "@/components/JapaneseReading";
 import PracticalAudioButton from "@/components/PracticalAudioButton";
 import practicalVocabData from "@/data/practical-vocab.json";
-import "../profil/fude-profile-themes.css";
+import "../../profil/fude-profile-themes.css";
 
 type Phrase = {
   jp: string;
@@ -375,7 +375,7 @@ export default function SalamPerkenalanPage() {
                 <th className="px-3 py-2">Catatan</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#33312E] text-[rgb(var(--fp-muted))]">
+            <tbody className="divide-y divide-[rgb(var(--fp-line)/0.10)] text-[rgb(var(--fp-muted))]">
               <tr><td className="px-3 py-3">Teman dekat</td><td className="px-3 py-3 font-mincho text-sm">よろしくね。</td><td className="px-3 py-3">Santai, untuk teman atau orang yang sudah akrab.</td></tr>
               <tr><td className="px-3 py-3">Perkenalan umum</td><td className="px-3 py-3 font-mincho text-sm">どうぞよろしくお<ruby>願<rt>ねが</rt></ruby>いします。</td><td className="px-3 py-3">Sopan dan cocok untuk perkenalan pertama.</td></tr>
               <tr><td className="px-3 py-3">Situasi formal</td><td className="px-3 py-3 font-mincho text-sm">アナと<ruby>申<rt>もう</rt></ruby>します。</td><td className="px-3 py-3">Bentuk rendah hati untuk menyebut nama sendiri.</td></tr>
