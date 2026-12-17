@@ -108,71 +108,78 @@ vec2 motes(vec2 q){
   return vec2(e, wh);
 }
 
-// ---------- LIGHT: cahaya suci ----------
+// ---------- LIGHT: galaksi surgawi ----------
 vec3 prism(float x){ return 0.5 + 0.5 * cos(6.2832 * (x + vec3(0.0, 0.33, 0.67))); }
 mat2 rot(float a){ float s = sin(a), c = cos(a); return mat2(c, -s, s, c); }
 
+// Satu cincin orbit miring (seperti giroskop). Elips lewat di belakang foto, ujungnya menyembul keluar.
+// Mengembalikan vec2(cahaya cincin, kilau kepala komet).
+vec2 orbit(vec2 q, float k){
+  float dirS = mod(k, 2.0) < 0.5 ? 1.0 : -1.0;
+  float tilt = k * 1.05 + 0.4 + sin(t * 0.17 + k * 2.0) * 0.5 + t * 0.06 * dirS;
+  float a = 1.32 + 0.12 * k;
+  float b = a * (0.30 + 0.12 * k + 0.10 * sin(t * 0.5 + k * 1.7));   // bergoyang = terlihat berputar 3D
+  vec2 pp = rot(tilt) * q;
+  float e = length(vec2(pp.x / a, pp.y / b));
+  float grad = length(vec2(pp.x / (a * a), pp.y / (b * b))) / max(e, 0.001);
+  float dist = (e - 1.0) / max(grad, 0.001);
+  float phi = atan(pp.y / b, pp.x / a);
+  float depth = 0.72 + 0.28 * sin(phi);                              // sisi dekat lebih terang
+
+  float spd = (0.55 + 0.2 * k) * dirS;
+  float ph0 = t * spd + k * 1.7;
+  float trail = 0.0, head = 0.0;
+  for (int j = 0; j < 2; j++) {
+    float h = ph0 + float(j) * 3.1416;
+    float da = mod((h - phi) * dirS, 6.2832);
+    trail += exp(-da * 1.8);
+    vec2 hq = rot(-tilt) * vec2(a * cos(h), b * sin(h));
+    vec2 dd = q - hq;
+    head += exp(-dot(dd, dd) * 380.0) * 1.2 + cross4(dd * 1.5, 1.0) * 0.8;
+  }
+  float core = exp(-dist * dist * 1400.0);
+  float soft = exp(-dist * dist * 110.0);
+  return vec2((core * (0.3 + 1.5 * trail) + soft * (0.1 + 0.35 * trail)) * depth, head * depth);
+}
+
+// Light: "galaksi surgawi". Kabut spiral sutra + tiga cincin orbit + bloom + gelombang kejut.
 // Mengembalikan cahaya aditif (belum di-tonemap). Satuan: 1.0 = jari-jari bingkai.
 vec3 holy(vec2 q){
   float r = length(q);
-  vec2 dir = q / max(r, 0.0001);
   float ang = atan(q.y, q.x);
-  float d = max(r - 0.92, 0.0);
-  float up = smoothstep(-0.2, 1.0, dir.y);
-  float dr = d / (1.0 + 0.5 * up);          // sinar lebih panjang ke atas
+  float d = max(r - 0.95, 0.0);
 
-  // 1. Halo lembut berlapis
-  float halo = exp(-d * 2.6) * 0.5 + exp(-d * 9.0) * 0.7;
+  // Bloom berlapis
+  float bloom = exp(-d * 2.4) * 0.55 + exp(-d * 8.0) * 0.8;
 
-  // 2. Sinar: lapisan panjang (putar pelan) + lapisan halus (putar berlawanan).
-  //    Noise dari arah (bukan sudut) jadi tidak ada sambungan di sumbu -x.
-  vec2 d1 = rot(t * 0.07) * dir;
-  float n1 = noise(d1 * 1.8 + 11.0);
-  float n1b = noise(d1 * 4.2 - 3.0 + vec2(t * 0.12, 0.0));
-  float longRay = smoothstep(0.4, 0.88, n1 * 0.45 + n1b * 0.65);
-  longRay *= exp(-dr / (0.5 + 0.6 * n1b));
-  vec2 d2 = rot(-t * 0.11) * dir;
-  float f = noise(d2 * 6.0 + 5.0) * 0.6 + noise(d2 * 14.0 + vec2(0.0, t * 0.4)) * 0.4;
-  float fine = smoothstep(0.52, 0.86, f) * exp(-dr / (0.2 + 0.3 * n1));
-  float rays = (longRay * 0.95 + fine * 0.75) * smoothstep(0.0, 0.05, d);
+  // Lengan spiral: dua arah putar berlawanan, di-warp noise supaya lembut seperti kain sutra
+  vec2 wq = q * 1.3;
+  float wn = fbm(wq + vec2(0.0, -t * 0.12)) - 0.5;
+  float wn2 = fbm(wq * 1.7 + 4.0 + vec2(t * 0.1, 0.0)) - 0.5;
+  float lr = log(max(r, 0.2));
+  float arm = pow(0.5 + 0.5 * cos(ang * 3.0 - lr * 3.2 + t * 0.55 + wn * 3.0), 2.5);
+  float arm2 = pow(0.5 + 0.5 * cos(ang * 2.0 + lr * 2.4 - t * 0.35 + wn2 * 3.0), 3.0);
+  float fall = smoothstep(0.0, 0.08, d) * exp(-d * 1.5);
+  float silk = (arm * 0.75 + arm2 * 0.5) * fall * 0.75;
 
-  // 3. Cincin terang tipis yang berkilau + gelombang cahaya yang memuai keluar
-  float rd = r - 1.03;
-  float shimmer = 0.7 + 0.3 * sin(ang * 8.0 + t * 2.0) * sin(ang * 3.0 - t * 1.3);
-  float ring = exp(-rd * rd * 700.0) * shimmer;
-  float ringSoft = exp(-rd * rd * 50.0) * 0.4;
-  float ripple = 0.0;
-  for (int i = 0; i < 2; i++) {
-    float ph = fract(t * 0.16 + float(i) * 0.5);
-    float pd = r - (1.06 + ph * 0.75);
-    ripple += exp(-pd * pd * 220.0) * (1.0 - ph) * (1.0 - ph) * smoothstep(0.0, 0.1, ph);
-  }
-
-  // 4. Tiga komet cahaya mengorbit cincin, lengkap dengan ekor
-  float comet = 0.0;
+  // Cincin orbit
+  float rings = 0.0, heads = 0.0;
   for (int i = 0; i < 3; i++) {
-    float fi = float(i);
-    float sp = (0.7 + 0.25 * fi) * (mod(fi, 2.0) < 0.5 ? 1.0 : -1.0);
-    float a0 = t * sp + fi * 2.094;
-    float da = mod((a0 - ang) * sign(sp), 6.2832);
-    float tail = exp(-da * 2.4);
-    vec2 hp = vec2(cos(a0), sin(a0)) * 1.03;
-    vec2 dd = q - hp;
-    comet += tail * exp(-rd * rd * 380.0) * 1.1
-           + exp(-dot(dd, dd) * 450.0) * 1.3
-           + cross4(dd * 1.6, 1.0) * 0.7;
+    vec2 o = orbit(q, float(i));
+    rings += o.x; heads += o.y;
   }
 
-  // 5. Kolom cahaya naik di atas kepala
-  float plume = exp(-q.x * q.x * 1.7) * smoothstep(0.7, 1.2, q.y) * exp(-(q.y - 1.0) * 0.9)
-              * (0.45 + 0.55 * noise(vec2(q.x * 3.0, q.y * 1.2 - t * 0.7)));
+  // Gelombang kejut pelan memuai dari bingkai
+  float ph = fract(t * 0.14);
+  float pd = r - (1.02 + ph * 0.8);
+  float shock = exp(-pd * pd * 240.0) * (1.0 - ph) * (1.0 - ph) * smoothstep(0.0, 0.1, ph);
 
-  // Warna: dasar dari warna rank, cincin/komet menuju putih, sentuhan prisma di tepi
-  vec3 iri = prism(ang / 6.2832 + t * 0.05 + r * 0.25);
-  vec3 col = mix(c1, c2, smoothstep(0.0, 1.0, rays * 1.4 + halo * 0.3)) * (halo * 0.9 + rays + plume * 0.45);
-  col += mix(c2, vec3(1.0), 0.6) * (ring * 1.2 + ringSoft * 0.5 + ripple * 0.55);
-  col += mix(c3, vec3(1.0), 0.7) * comet;
-  col += iri * (ring * 0.3 + rays * 0.15 + ripple * 0.22);
+  // Warna: warna rank sebagai dasar, cincin/komet menuju putih, sentuhan prisma pada kabut
+  vec3 iri = prism(r * 0.35 - t * 0.08 + wn);
+  vec3 col = mix(c1, c2, arm) * (bloom * 0.85 + silk);
+  col += iri * silk * 0.22;
+  col += mix(c2, vec3(1.0), 0.55) * (rings + shock * 0.6);
+  col += mix(c3, vec3(1.0), 0.75) * heads;
   return col;
 }
 
