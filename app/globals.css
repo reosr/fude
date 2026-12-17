@@ -2432,3 +2432,8 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
     filter: none;
   }
 }
+
+/* Hentikan semua animasi saat tab tidak aktif. */
+html[data-anim-paused="true"] * {
+  animation-play-state: paused !important;
+}

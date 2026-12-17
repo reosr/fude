@@ -15,6 +15,7 @@ import FudeThemeManager from "@/components/FudeThemeManager";
 import InlineScript from "@/components/InlineScript";
 import { FUDE_THEME_INIT_SCRIPT } from "@/lib/fude-themes";
 import ScrollbarAutoHide from "@/components/ScrollbarAutoHide";
+import AnimationOptimizer from "@/components/AnimationOptimizer";
 import PwaRegister from "@/components/PwaRegister";
 
 // Font untuk tulisan Jepang (kanji/kana)
@@ -74,6 +75,7 @@ export default function RootLayout({
             <DisableRightClick />
             <FudeThemeManager />
             <ScrollbarAutoHide />
+            <AnimationOptimizer />
             <FudeSyncManager />
             <PwaRegister />
 
