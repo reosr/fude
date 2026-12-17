@@ -325,13 +325,6 @@ const RANK_FRAME_CSS = `
   animation: rf-void 3.6s ease-out infinite;
 }
 .rf-layer { will-change: transform; }
-/* Dorong elemen animasi ke layer GPU agar paint lebih ringan. */
-.rf-a-spin, .rf-pulse, .rf-spark, .rf-rise, .rf-crown, .rf-ripple, .rf-burst, .rf-breathe, .rf-flicker, .rf-wisp, .rf-void, .rf-ember,
-.rf-d-rise, .rf-d-waft, .rf-d-ember, .rf-d-bolt, .rf-d-wing,
-.rf-c-heart, .rf-c-bubble, .rf-c-twinkle, .rf-c-wing, .rf-c-bow, .rf-c-puff, .rf-c-sway, .rf-c-petal {
-  will-change: transform, opacity;
-  backface-visibility: hidden;
-}
 /* Bingkai "diam": semua gerakan dijeda (dipakai di daftar pilihan supaya ringan). */
 .rf-still, .rf-still * { animation-play-state: paused !important; }
 .rf-still .rf-burst { display: none; }
@@ -1022,8 +1015,6 @@ function DarkFrame({
     "--rf-a": a,
     "--rf-h": hot,
     "--rf-burst": compact ? 1.7 : 2.1,
-    contain: "layout paint",
-    isolation: "isolate",
   } as CSSProperties;
 
   return (
