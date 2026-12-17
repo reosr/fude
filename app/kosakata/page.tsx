@@ -26,7 +26,7 @@ import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import AudioButton from "@/components/AudioButton";
-import KosakataBackdrop from "./KosakataBackdrop";
+import KosakataBackdrop from "../../components/KosakataBackdrop";
 import "../profil/fude-profile-themes.css";
 import "./kosakata.css";
 
