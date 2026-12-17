@@ -33,6 +33,7 @@ export function withoutDailyXp<T>(readTotal: () => number, fn: () => T): T {
     suppress = false;
     const data = read();
     data.lastXp = readTotal();
+    
     write(data);
   }
 }
