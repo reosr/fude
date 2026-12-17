@@ -159,6 +159,7 @@ export default function ProfilePhotoEditor({
   useEffect(() => {
     const resetTimeoutId = window.setTimeout(() => {
       setReady(false);
+      setLoadFailed(false);                      // ⬅️ tambahan
       setImageSize({ width: 0, height: 0 });
     }, 0);
 
@@ -374,6 +375,7 @@ export default function ProfilePhotoEditor({
                   });
                   setReady(true);
                 }}
+                onError={() => setLoadFailed(true)}
                 className="pointer-events-none absolute max-w-none select-none"
                 style={
                   layout
