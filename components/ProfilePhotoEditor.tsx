@@ -236,21 +236,20 @@ export default function ProfilePhotoEditor({
     const overflowX = centeredLayout.width - drag.size;
     const overflowY = centeredLayout.height - drag.size;
 
-    updateSettings({
+    const next = {
       ...settings,
       photoPositionX:
         overflowX > 0
-          ? clamp(drag.startX - (
-              (event.clientX - drag.x) / overflowX
-            ) * 100)
+          ? clamp(drag.startX - ((event.clientX - drag.x) / overflowX) * 100)
           : drag.startX,
       photoPositionY:
         overflowY > 0
-          ? clamp(drag.startY - (
-              (event.clientY - drag.y) / overflowY
-            ) * 100)
+          ? clamp(drag.startY - ((event.clientY - drag.y) / overflowY) * 100)
           : drag.startY,
-    });
+    };
+
+    latestSettingsRef.current = next;
+    setSettings(next);   // lokal saja, induk tidak ikut render
   }
 
   function handlePointerUp(event: PointerEvent<HTMLDivElement>) {
