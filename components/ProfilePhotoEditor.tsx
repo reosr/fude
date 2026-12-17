@@ -118,6 +118,7 @@ export default function ProfilePhotoEditor({
   const [previewSize, setPreviewSize] = useState(240);
   const [ready, setReady] = useState(false);
   const [dragging, setDragging] = useState(false);
+  const [loadFailed, setLoadFailed] = useState(false);   // ⬅️ tambahan
 
   const previewRef = useRef<HTMLDivElement>(null);
 
