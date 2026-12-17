@@ -19,36 +19,38 @@ export default function DailyProgress() {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    const refresh = () => {
-      syncDailyActivity(getFudeXp());
-      setStatus(getDailyStatus());
-      setReady(true);
-    };
+  const refresh = () => {
+    syncDailyActivity(getFudeXp());
+    setStatus(getDailyStatus());
+    setReady(true);
+  };
 
-    let timer: number;
-    const scheduleMidnight = () => {
-      const now = new Date();
-      const next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 1);
-      timer = window.setTimeout(() => {
-        refresh();
-        scheduleMidnight();
-      }, next.getTime() - now.getTime());
-    };
+  // Refresh otomatis tepat saat ganti hari (waktu lokal)
+  let timer: number;
+  const scheduleMidnight = () => {
+    const now = new Date();
+    const next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 1);
+    timer = window.setTimeout(() => {
+      refresh();
+      scheduleMidnight();
+    }, next.getTime() - now.getTime());
+  };
 
-    refresh();
-    window.addEventListener(DAILY_ACTIVITY_EVENT, refresh);
-    window.addEventListener("storage", refresh);
-    // Ganti hari saat tab dibiarkan terbuka: baca ulang begitu pengguna kembali.
-    window.addEventListener("focus", refresh);
-    document.addEventListener("visibilitychange", refresh);
+  refresh();
+  scheduleMidnight();
+  window.addEventListener(DAILY_ACTIVITY_EVENT, refresh);
+  window.addEventListener("storage", refresh);
+  window.addEventListener("focus", refresh);
+  document.addEventListener("visibilitychange", refresh);
 
-    return () => {
-      window.removeEventListener(DAILY_ACTIVITY_EVENT, refresh);
-      window.removeEventListener("storage", refresh);
-      window.removeEventListener("focus", refresh);
-      document.removeEventListener("visibilitychange", refresh);
-    };
-  }, []);
+  return () => {
+    window.clearTimeout(timer);
+    window.removeEventListener(DAILY_ACTIVITY_EVENT, refresh);
+    window.removeEventListener("storage", refresh);
+    window.removeEventListener("focus", refresh);
+    document.removeEventListener("visibilitychange", refresh);
+  };
+}, []);
 
   const { streak, studiedToday, xpToday, goal } = status;
   const reached = xpToday >= goal;
