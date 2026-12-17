@@ -26,7 +26,6 @@ import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import AudioButton from "@/components/AudioButton";
-import KosakataBackdrop from "../../components/KosakataBackdrop";
 import "../profil/fude-profile-themes.css";
 import "./kosakata.css";
 
@@ -798,7 +797,6 @@ export default function Kosakata() {
 
   return (
     <div className="fude-kosakata-page relative isolate max-w-full space-y-6 overflow-x-clip pb-10">
-      <KosakataBackdrop />
 
       <div className="fude-scroll-progress" aria-hidden="true">
         <div ref={progressBarRef} className="fude-scroll-progress__bar" />
