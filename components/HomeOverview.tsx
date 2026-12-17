@@ -83,8 +83,11 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
         setPhotoSrc(photoUrl);
       } catch (error) {
         console.error("Gagal memuat foto profil:", error);
+      } finally {
+        if (active) setPhotoReady(true);
       }
     };
+    const photoFallback = window.setTimeout(() => setPhotoReady(true), 1500);
     const refreshProfile = () => {
       setProfile(getFudeProfile());
       setProfileReady(true);
@@ -113,9 +116,9 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   }, []);
 
   const heroReady = ready && profileReady && photoReady;
-const fade = `transition-opacity duration-300 motion-reduce:transition-none ${
-  heroReady ? "opacity-100" : "opacity-0"
-}`;
+  const fade = `transition-opacity duration-300 motion-reduce:transition-none ${
+    heroReady ? "opacity-100" : "opacity-0"
+  }`;
 
   const currentBabData = babTitles.find(
     (b) => Number(b.bab) === Number(currentBab)
