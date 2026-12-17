@@ -880,7 +880,7 @@ function DarkFrame({
   const a = look.accent;
   const hot = look.hot;
   const g = look.glow;
-  const k = look.corona * 0.45;
+  const k = look.corona;
   const thickness = compact ? look.thickness[0] : look.thickness[1];
   const ringBase = tierIndex === 0 ? "linear-gradient(135deg,#4a4a55,#15151a)" : obsidian(c, a);
   const boltCount = compact ? 0 : look.bolts;
@@ -917,7 +917,7 @@ function DarkFrame({
               right: "-30%",
               top: compact ? "-70%" : "-95%",
               bottom: "-6%",
-              background: `radial-gradient(ellipse 50% 62% at 50% 62%, rgba(${c},${(0.18 * g).toFixed(2)}) 0%, rgba(${c},${(0.07 * g).toFixed(2)}) 50%, transparent 100%)`,
+              background: `radial-gradient(ellipse 50% 62% at 50% 62%, rgba(${c},${(0.55 * g).toFixed(2)}) 0%, rgba(${c},${(0.24 * g).toFixed(2)}) 50%, transparent 100%)`,
               filter: `blur(${compact ? 3 : 9}px)`,
             }}
           />
@@ -929,7 +929,7 @@ function DarkFrame({
             className="rf-breathe absolute rounded-full"
             style={{
               inset: compact ? "-30%" : "-38%",
-              background: `radial-gradient(circle closest-side, rgba(0,0,0,0.85) 0 45%, rgba(0,0,0,0.55) 68%, transparent 100%)`,
+              background: `radial-gradient(circle closest-side, rgba(${c},${(0.4 * g).toFixed(2)}) 0 45%, rgba(${a},${(0.14 * g).toFixed(2)}) 68%, transparent 100%)`,
               filter: `blur(${compact ? 3 : 8}px)`,
             }}
           />
