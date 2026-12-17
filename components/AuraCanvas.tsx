@@ -205,7 +205,8 @@ vec3 wingFeathers(float r, float beta, float b0, float b1, float n, float lenTop
   float loc = fract(u) - 0.5;
   float k = (idx + 0.5) / n;            // 0 = dekat puncak, 1 = dekat pangkal bawah
   float hv = hash(vec2(idx + seed, seed * 3.7));
-  float L = mix(lenTop, lenLow, smoothstep(0.0, 1.0, k)) * (0.88 + 0.24 * hv);
+  // Bulu terpanjang di bagian atas-tengah sayap; pendek di puncak dan dekat pangkal bawah.
+  float L = (lenTop + (lenLow - lenTop) * k) * (0.75 + 0.55 * sin(k * 3.14159)) * (0.88 + 0.24 * hv);
   float tp = (r - r0) / max(L, 0.001);
   if (tp > 1.0) return vec3(0.0);
   float inLen = smoothstep(0.0, 0.08, tp) * (1.0 - smoothstep(0.94, 1.0, tp));
@@ -230,13 +231,13 @@ vec3 wings(vec2 q, float g){
   float r = length(q);
   float beta = atan(abs(q.x), q.y);     // 0 = atas, pi/2 = samping, pi = bawah
   vec3 col = vec3(0.0);
-  // Bulu primer panjang yang melengkung mengelilingi bingkai.
-  col += wingFeathers(r, beta, 0.5, 2.35, 12.0, 0.3, 0.82, 1.0, 1.55, 0.052, 1.0, 1.0);
+  // Bulu primer panjang: pangkal di samping bawah, melengkung naik dan mekar di sisi atas.
+  col += wingFeathers(r, beta, 0.62, 2.35, 11.0, 0.55, 0.85, 1.0, 1.05, 0.05, 1.0, 1.0);
   // Bulu penutup lebih pendek dan rapat di dekat pangkal.
-  col += wingFeathers(r, beta, 0.55, 2.25, 9.0, 0.2, 0.42, 1.05, 2.0, 0.065, 7.0, 1.3);
+  col += wingFeathers(r, beta, 0.72, 2.3, 9.0, 0.28, 0.5, 1.05, 1.35, 0.065, 7.0, 1.3);
   // Garis tulang sayap yang menyala di pangkal, dengan aliran cahaya.
   float armR = r - 1.09;
-  float arm = exp(-armR * armR * 900.0) * smoothstep(0.4, 0.7, beta) * (1.0 - smoothstep(2.2, 2.45, beta));
+  float arm = exp(-armR * armR * 900.0) * smoothstep(0.6, 0.9, beta) * (1.0 - smoothstep(2.2, 2.45, beta));
   float armFlow = 0.55 + 0.45 * sin(beta * 7.0 + t * 2.2);
   col += mix(c3, vec3(1.0), 0.5) * arm * armFlow * 0.9;
   // Pendar hangat di pangkal bawah sayap.
