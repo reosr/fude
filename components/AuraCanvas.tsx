@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-type Theme = "dark" | "light" | "cute";
+type Theme = "dark" | "light" | "cute" | "circle";
 
 type Props = {
   /** Tiga warna "r,g,b": utama, terang/aksen, panas/aksen. Urutan ikut pemanggil lama. */
@@ -18,6 +18,7 @@ type Props = {
    * dark  = bara + asap gelap + lidah api tajam
    * light = aura suci: sinar dewa, pusaran, cincin rune, gelombang kejut, sayap, komet + partikel (diatur lewat grade)
    * cute  = awan pastel lembut + hati, gelembung, dan bintang kecil
+   * circle = lingkaran sihir putih-emas: pita rune, pendar lembut, bintang, komet (dipakai gaya CINCIN)
    * Bawaan: dark kalau smoke > 0, selain itu light.
    */
   theme?: Theme;
@@ -31,7 +32,7 @@ const SPAN = 2.6;
 const LIFT = 0.2;
 /** WebGL sekarang dipakai, jadi kanvas boleh penuh supaya garis tipis tetap tajam. */
 const RES = 1;
-const THEME_ID: Record<Theme, number> = { dark: 0, light: 1, cute: 2 };
+const THEME_ID: Record<Theme, number> = { dark: 0, light: 1, cute: 2, circle: 3 };
 
 const VS = `attribute vec2 p; varying vec2 v; void main(){ v = p; gl_Position = vec4(p, 0.0, 1.0); }`;
 const FS = `
@@ -130,6 +131,36 @@ float orbLayer(vec2 q, float sc, float rise, float size, float seed, float dens)
 }
 
 // ---------- LIGHT: aura suci "celestial" (gaya ultimate game AAA) ----------
+// Berkas sinar dewa: dua lapis sinar tajam yang berputar berlawanan arah.
+float godRays(float ang, float r, float g){
+  float s = 0.0;
+  for (int i = 0; i < 2; i++) {
+    float fi = float(i);
+    float dir = fi < 0.5 ? 1.0 : -1.0;
+    float k = fi < 0.5 ? 5.0 : 11.0;
+    float a = ang * k + t * 0.22 * dir + fi * 1.9;
+    float beam = pow(0.5 + 0.5 * cos(a), fi < 0.5 ? 10.0 : 22.0);
+    float far = exp(-max(r - 1.0, 0.0) * (1.8 - 0.9 * g));
+    s += beam * far * (fi < 0.5 ? 0.85 : 0.55);
+  }
+  return s;
+}
+
+// Pusaran energi: pita cahaya melingkar yang mengalir keluar dari bingkai.
+float vortex(float r, float ang, float g){
+  float s = 0.0;
+  for (int i = 0; i < 2; i++) {
+    float fi = float(i);
+    float dir = fi < 0.5 ? 1.0 : -1.0;
+    float a = ang * 3.0 * dir + r * 5.0 * dir - t * (0.9 - 0.3 * fi) * dir + fi * 2.6;
+    float stream = pow(0.5 + 0.5 * cos(a + 1.5 * sin(a * 1.5 - t * 0.8)), 3.0 + 2.0 * fi);
+    float rad = 1.24 + 0.16 * fi + 0.05 * sin(ang * 3.0 - t * 1.3 + fi * 2.0);
+    float band = exp(-pow((r - rad) / (0.11 + 0.04 * fi), 2.0));
+    s += stream * band * (0.8 - 0.25 * fi);
+  }
+  return s * (0.45 + 0.55 * g);
+}
+
 // Jarak ke ruas garis a-b yang lembut (untuk goresan aksara rune).
 float lineSeg(vec2 p, vec2 a, vec2 b, float w){
   vec2 pa = p - a, ba = b - a;
@@ -206,6 +237,39 @@ vec3 magicCircle(float r, float ang, float g){
            + mix(goldW, white, 0.55) * sRune * (0.72 + 0.28 * flow);
   col += goldW * glow * (0.55 + 0.45 * smoothstep(0.0, 0.6, g));
   return col;
+}
+
+// Cincin halo (light): garis tipis berputar dengan segmen menyala dan kilau yang berjalan.
+float haloRing(float r, float ang, float radius, float width, float segs, float dir){
+  float dr = r - radius;
+  float core = exp(-dr * dr / (width * width));
+  float glow = exp(-dr * dr / (width * width * 40.0)) * 0.22;
+  float sweep = 0.35 + 0.65 * pow(0.5 + 0.5 * cos(ang - t * 0.8 * dir), 1.4);
+  float seg = 0.5 + 0.5 * cos(ang * segs * dir + t * 0.35 * dir);
+  float dash = smoothstep(0.25, 0.55, seg);
+  return (core * (0.35 + 0.65 * dash) + glow * (0.3 + 0.7 * dash)) * sweep;
+}
+
+// Garis goresan rapat di light (pita rune).
+float runeTicks(float r, float ang){
+  float dr = r - 1.42;
+  float band = 1.0 - smoothstep(0.015, 0.04, abs(dr));
+  return band * pow(0.5 + 0.5 * cos(ang * 44.0 - t * 0.6), 12.0) * 1.1;
+}
+
+// Gelombang kejut (light): dua cincin cahaya yang memuai keluar bergantian.
+float shockwaves(float r, float g){
+  float s = 0.0;
+  for (int i = 0; i < 2; i++) {
+    float fi = float(i);
+    float ph = fract(t * (0.14 + 0.05 * g) + fi * 0.5);
+    float rr = 1.03 + ph * 0.92;
+    float d = r - rr;
+    float front = exp(-d * d * (150.0 - 50.0 * ph));
+    float tail = exp(min(d, 0.0) * 6.0) * (1.0 - smoothstep(0.0, 0.004, d)) * 0.3;
+    s += (front + tail) * (1.0 - ph) * (1.0 - ph) * smoothstep(0.0, 0.07, ph);
+  }
+  return s * (0.2 + 0.8 * smoothstep(0.05, 0.5, g));
 }
 
 // Satu lapis bulu sayap yang melengkung mengelilingi foto (koordinat polar: r = jari-jari, beta = sudut dari atas).
@@ -338,8 +402,14 @@ vec3 holy(vec2 q){
   // 2. Korona: garis cahaya di tepi foto + pendar lembut
   float rim = exp(-d * 22.0) * 0.95 + exp(-d * 7.0) * 0.28;
 
-  // 3. Lingkaran sihir (pita rune, garis, gerigi)
-  vec3 circle = magicCircle(r, ang, g);
+  // 3. Sinar dewa, pusaran energi, cincin halo, gelombang kejut
+  float rays = godRays(ang, r, g) * smoothstep(0.97, 1.05, r);
+  float vor = vortex(r, ang, g);
+  float r1 = haloRing(r, ang, 1.1, 0.034, 4.0, 1.0) * 0.9;
+  float r2 = haloRing(r, ang, 1.31, 0.03, 7.0, -1.0) * smoothstep(0.15, 0.34, g) * 0.85;
+  float r3 = haloRing(r, ang, 1.55, 0.036, 5.0, 1.0) * smoothstep(0.4, 0.6, g) * 0.8;
+  float ticks = runeTicks(r, ang) * smoothstep(0.48, 0.68, g);
+  float shock = shockwaves(r, g);
 
   // 4. Sayap cahaya (rank menengah ke atas)
   vec3 wing = wings(q, g);
@@ -356,8 +426,11 @@ vec3 holy(vec2 q){
               +  orbLayer(q, 2.8, 0.12, 0.32, 3.0, 0.30 * dn) * 0.45) * pm;
   float stars = starField(q, g) * pm;
 
-  return tint * (rim * 0.75 + mist * 0.65 + wisp * 0.4)
-       + circle * 1.15
+  return tint * (rim * 0.8 + mist * 0.55 + wisp * 0.35)
+       + mix(c2, white, 0.45) * rays * (0.65 + 0.55 * g)
+       + mix(c1, c2, 0.4) * vor * 0.9
+       + gold * (r1 * 0.95 + r2 * 0.9 + r3 * 0.85 + ticks * 0.7)
+       + mix(c2, white, 0.35) * shock * 0.5
        + wing * 1.1
        + mix(white, gold, 0.45) * comet * 1.2
        + mix(c3, white, 0.45) * parts * 0.65
