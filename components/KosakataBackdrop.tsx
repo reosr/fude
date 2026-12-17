@@ -193,7 +193,7 @@ export default function KosakataBackdrop() {
 
     // Ikut kalau tema diganti (class/data-theme di <html>).
     const themeObserver = new MutationObserver(readTheme);
-    themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["class", "style", "data-theme"] });
+    themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["class", "style", "data-fude-theme"] });
 
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
