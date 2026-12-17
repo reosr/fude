@@ -135,11 +135,11 @@ float godRays(float ang, float r, float g){
   for (int i = 0; i < 2; i++) {
     float fi = float(i);
     float dir = fi < 0.5 ? 1.0 : -1.0;
-    float k = fi < 0.5 ? 7.0 : 13.0;
+    float k = fi < 0.5 ? 5.0 : 11.0;
     float a = ang * k + t * 0.22 * dir + fi * 1.9;
-    float beam = pow(0.5 + 0.5 * cos(a), fi < 0.5 ? 8.0 : 16.0);
-    float far = exp(-max(r - 1.0, 0.0) * (2.4 - 1.3 * g));
-    s += beam * far * (fi < 0.5 ? 0.75 : 0.5);
+    float beam = pow(0.5 + 0.5 * cos(a), fi < 0.5 ? 10.0 : 22.0);
+    float far = exp(-max(r - 1.0, 0.0) * (1.8 - 0.9 * g));
+    s += beam * far * (fi < 0.5 ? 0.85 : 0.55);
   }
   return s;
 }
@@ -204,8 +204,9 @@ float wings(vec2 q, float g){
   float f1 = pow(0.5 + 0.5 * cos(th * 40.0 + 0.8 * sin(flow * 0.55 + th * 9.0) + 0.4 * flow), 4.0);
   float f2 = pow(0.5 + 0.5 * cos(th * 23.0 - 0.9 * flow + 1.3), 3.0);
   float pulse = 0.3 + 0.7 * pow(0.5 + 0.5 * sin(flow * 1.2 + th * 8.0), 2.0);
-  float body = smoothstep(0.42, 0.8, fbm(vec2(th * 3.5, r * 2.0 - t * 0.45)));
-  return env * along * (f1 * 0.95 + f2 * 0.55 + body * 0.3) * pulse * smoothstep(0.24, 0.5, g);
+  float body = smoothstep(0.5, 0.85, fbm(vec2(th * 3.5, r * 2.0 - t * 0.45)));
+  f1 = pow(f1, 1.8); f2 = pow(f2, 1.5);
+  return env * along * (f1 * 0.95 + f2 * 0.45 + body * 0.12) * pulse * smoothstep(0.24, 0.5, g);
 }
 
 // Komet: orb cahaya yang mengorbit cepat dengan ekor panjang.
@@ -262,19 +263,19 @@ vec3 holy(vec2 q){
   float g = grade;
   float d = max(r - 0.96, 0.0);
 
-  vec3 white = mix(vec3(1.0), c2, 0.16);
-  vec3 gold = mix(white, c3, 0.45);
-  vec3 tint = mix(white, c1, smoothstep(0.0, 1.1, d) * 0.6);
+  vec3 white = mix(vec3(1.0), c2, 0.3);
+  vec3 gold = mix(white, c3, 0.55);
+  vec3 tint = mix(white, c1, smoothstep(0.0, 0.95, d) * 0.7);
 
   // 1. Kabut bercahaya yang mengalir naik (domain warping)
   vec2 p = vec2(q.x * 1.3, q.y * 0.85 - t * 0.3);
   vec2 w = vec2(fbm(p + vec2(0.0, t * 0.2)), fbm(p + vec2(5.2, 1.3) - vec2(t * 0.12, 0.0))) - 0.5;
   float body = fbm4(vec2((p.x + w.x * 1.6) * 1.1, (p.y + w.y * 1.6) * 0.9));
-  float mist = smoothstep(0.32, 0.8, body) * exp(-d * 2.1) * smoothstep(0.0, 0.12, d + 0.04);
-  float wisp = smoothstep(0.48, 0.82, fbm(q * 3.0 + w * 2.0 - vec2(0.0, t * 0.6))) * exp(-d * 3.2);
+  float mist = smoothstep(0.4, 0.82, body) * exp(-d * 2.9) * smoothstep(0.0, 0.12, d + 0.04);
+  float wisp = smoothstep(0.52, 0.85, fbm(q * 3.0 + w * 2.0 - vec2(0.0, t * 0.6))) * exp(-d * 4.0);
 
   // 2. Korona: garis cahaya di tepi foto + pendar lembut
-  float rim = exp(-d * 15.0) * 1.05 + exp(-d * 4.2) * 0.5;
+  float rim = exp(-d * 18.0) * 0.95 + exp(-d * 5.5) * 0.32;
 
   // 3. Sinar dewa, pusaran energi, cincin halo, gelombang kejut
   float rays = godRays(ang, r, g) * smoothstep(0.97, 1.05, r);
@@ -300,15 +301,15 @@ vec3 holy(vec2 q){
               +  orbLayer(q, 2.8, 0.12, 0.32, 3.0, 0.30 * dn) * 0.45) * pm;
   float stars = starField(q, g) * pm;
 
-  return tint * (rim * 0.95 + mist * 0.8 + wisp * 0.5)
-       + mix(white, c2, 0.35) * rays * (0.55 + 0.75 * g)
-       + mix(white, c1, 0.3) * vor * 1.05
+  return tint * (rim * 0.9 + mist * 0.6 + wisp * 0.4)
+       + mix(white, c2, 0.4) * rays * (0.6 + 0.7 * g)
+       + mix(white, c1, 0.35) * vor * 0.95
        + gold * (r1 * 0.95 + r2 * 0.9 + r3 * 0.85 + ticks * 0.7)
-       + mix(white, c2, 0.2) * shock * 0.65
-       + mix(white, c3, 0.35) * wing * 0.9
-       + mix(white, gold, 0.35) * comet * 1.1
-       + mix(white, c3, 0.2) * parts * 1.2
-       + white * stars * 1.5;
+       + mix(white, c2, 0.25) * shock * 0.55
+       + mix(white, c3, 0.45) * wing * 0.85
+       + mix(white, gold, 0.4) * comet * 1.2
+       + mix(white, c3, 0.25) * parts * 0.75
+       + white * stars * 1.35;
 }
 
 void main(){
@@ -327,7 +328,7 @@ void main(){
   if (theme > 0.5 && theme < 1.5) {
     // Light: cahaya aditif, di-tonemap lembut supaya inti memutih tanpa clipping kasar
     vec3 hc = holy(q) * (mask * power * breath);
-    vec3 tm = 1.0 - exp(-hc * 1.35);
+    vec3 tm = 1.0 - exp(-hc * 1.1);
     a = max(tm.r, max(tm.g, tm.b));
     col = tm / (max(a, 0.001) * 1.25);
   } else {
