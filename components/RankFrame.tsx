@@ -294,6 +294,11 @@ const RANK_FRAME_CSS = `
   position: absolute; pointer-events: none; opacity: 0; overflow: visible;
   animation-name: rf-d-bolt; animation-timing-function: linear; animation-iteration-count: infinite;
 }
+@keyframes rf-d-gem {
+  0%, 100% { transform: scale(1); filter: brightness(1); }
+  50% { transform: scale(1.2, 1.12); filter: brightness(1.45); }
+}
+.rf-d-gem { will-change: transform; animation: rf-d-gem 2.6s ease-in-out infinite; }
 @keyframes rf-d-wing {
   0%, 100% { transform: rotate(-2.5deg) scaleY(1); }
   50% { transform: rotate(3.5deg) scaleY(0.95); }
@@ -302,7 +307,7 @@ const RANK_FRAME_CSS = `
 @media (prefers-reduced-motion: reduce) {
   .rf-a-spin, .rf-a-hue, .rf-pulse, .rf-spark, .rf-rise, .rf-crown, .rf-ripple, .rf-burst,
   .rf-breathe, .rf-flicker, .rf-wisp, .rf-void, .rf-ember,
-  .rf-d-rise, .rf-d-waft, .rf-d-ember, .rf-d-bolt, .rf-d-wing,
+  .rf-d-rise, .rf-d-waft, .rf-d-ember, .rf-d-bolt, .rf-d-wing, .rf-d-gem,
   .rf-c-heart, .rf-c-bubble, .rf-c-twinkle, .rf-c-wing, .rf-c-bow, .rf-c-puff, .rf-c-sway, .rf-c-petal { animation: none !important; }
   .rf-d-ember, .rf-d-bolt, .rf-c-heart, .rf-c-bubble, .rf-c-petal { display: none; }
   .rf-ripple, .rf-burst, .rf-rise, .rf-wisp, .rf-void, .rf-ember { display: none; }
@@ -565,7 +570,7 @@ type DarkLook = {
   pulse: boolean;
   /** Pendar berkedip tidak beraturan. */
   flicker: boolean;
-  /** Serpihan kristal gelap yang mengorbit (di dock jumlahnya dibatasi dan lebih kecil). */
+  /** Kristal cahaya yang mengorbit, permata dan kilau bergantian (di dock jumlahnya dibatasi dan lebih kecil). */
   shards: number;
   /** Jumlah sambaran listrik bercabang yang memancar dari cincin (hanya tampilan penuh). */
   arcs: number;
@@ -1064,7 +1069,7 @@ function DarkFrame({
           />
         )}
 
-        {/* Serpihan kristal gelap yang mengorbit, ujung runcing menghadap keluar */}
+        {/* Kristal cahaya yang mengorbit: permata bersisi menyala bergantian dengan kilau bintang */}
         {shardCount > 0 && (
           <span
             className="rf-a-spin rf-a-rev absolute"
@@ -1073,6 +1078,9 @@ function DarkFrame({
             {Array.from({ length: shardCount }, (_, i) => {
               const deg = (360 / shardCount) * i + 20;
               const rad = (deg * Math.PI) / 180;
+              const gem = i % 2 === 0;
+              const w = gem ? (compact ? 3.5 : 8) : compact ? 4 : 9;
+              const h = gem ? (compact ? 9 : 22) : w;
               return (
                 <i
                   key={i}
@@ -1080,19 +1088,25 @@ function DarkFrame({
                     position: "absolute",
                     left: `${50 + 50 * Math.cos(rad)}%`,
                     top: `${50 - 50 * Math.sin(rad)}%`,
-                    width: compact ? 3 : 7,
-                    height: compact ? 8 : 19,
+                    width: w,
+                    height: h,
                     transform: `translate(-50%, -50%) rotate(${90 - deg}deg)`,
-                    filter: `drop-shadow(0 0 ${compact ? 2 : 5}px rgba(${i % 2 ? a : c},0.95))`,
+                    filter: `drop-shadow(0 0 ${compact ? 2 : 6}px rgba(${gem ? c : hot},0.95)) drop-shadow(0 0 ${compact ? 4 : 12}px rgba(${c},0.5))`,
                   }}
                 >
                   <b
+                    className="rf-d-gem"
                     style={{
                       display: "block",
                       width: "100%",
                       height: "100%",
-                      clipPath: "polygon(50% 0%, 100% 40%, 64% 100%, 36% 100%, 0% 40%)",
-                      background: `linear-gradient(135deg, rgb(${hot}) 0%, #1c1c27 32%, #050508 100%)`,
+                      clipPath: gem
+                        ? "polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%)"
+                        : "polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%)",
+                      background: gem
+                        ? `conic-gradient(from 0deg at 50% 50%, rgb(${hot}) 0deg 90deg, rgb(${c}) 90deg 180deg, rgba(${c},0.45) 180deg 270deg, rgb(${a}) 270deg 360deg)`
+                        : `rgb(${hot})`,
+                      animationDelay: `${(i * 0.37).toFixed(2)}s`,
                     }}
                   />
                 </i>
