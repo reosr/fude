@@ -318,7 +318,9 @@ void main(){
 
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
   float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? 0.8 : 1.2)));
-  float mask = (1.0 - smoothstep(1.2, 1.85, mq)) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
+  // Light punya sayap dan sinar panjang: masknya lebih lebar supaya tidak terpotong.
+  float mqMask = pick(smoothstep(1.2, 1.85, mq), smoothstep(1.55, 2.25, mq), smoothstep(1.2, 1.85, mq));
+  float mask = (1.0 - mqMask) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
   float breath = 0.92 + 0.08 * sin(t * 2.3) + 0.04 * sin(t * 5.1 + 1.7);
 
   vec3 col;
