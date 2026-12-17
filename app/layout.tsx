@@ -17,6 +17,7 @@ import { FUDE_THEME_INIT_SCRIPT } from "@/lib/fude-themes";
 import ScrollbarAutoHide from "@/components/ScrollbarAutoHide";
 import AnimationOptimizer from "@/components/AnimationOptimizer";
 import PwaRegister from "@/components/PwaRegister";
+import ThemeBackdrop from "@/components/ThemeBackdrop";
 
 
 // Font untuk tulisan Jepang (kanji/kana)
