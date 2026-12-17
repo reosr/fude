@@ -31,7 +31,7 @@ export const FUDE_THEME_OPTIONS: FudeThemeOption[] = [
   { id: "sumi", name: "Sumi", description: "Arang · Perak · Cap merah", surface: "#1E1E1E", background: "#111111", accent: "#D9D4CB", secondary: "#9C968C", text: "#F5F4F4", muted: "#ACABAB" },
   { id: "tsuki", name: "Tsuki", description: "Malam bulan · Perak biru · Kuning pucat", surface: "#1B222C", background: "#0F1318", accent: "#AFC0DD", secondary: "#E8D79A", text: "#FDFBF5", muted: "#B1B1AE" },
   { id: "kinpaku", name: "Kinpaku", description: "Hitam pekat · Emas daun", surface: "#1B1810", background: "#0C0B09", accent: "#E0B040", secondary: "#F3DFA2", text: "#FEFCF6", muted: "#B1AFAA" },
-  { id: "kitsune", name: "Kitsune", description: "Torii · Api rubah · Malam ungu", surface: "#21172E", background: "#170F22", accent: "#EB5230", secondary: "#E2AEFC", tertiary: "#F4C9A6",},
+  { id: "kitsune", name: "Kitsune", description: "Torii · Api rubah · Malam ungu", surface: "#21172E", background: "#170F22", accent: "#EB5230", secondary: "#E2AEFC", tertiary: "#F4C9A6" },
 ];
 
 // Warna <meta name="theme-color"> = warna background tiap tema.
