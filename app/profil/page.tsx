@@ -1141,7 +1141,8 @@ export default function Profil() {
               </div>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
 
       <style>{BAR_CSS}{EDIT_CSS}</style>
