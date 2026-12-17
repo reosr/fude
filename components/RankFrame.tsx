@@ -4,6 +4,7 @@ import {
   useEffect,
   useId,
   useMemo,
+  useRef,
   useSyncExternalStore,
   type CSSProperties,
   type ReactNode,
@@ -20,6 +21,12 @@ import AuraCanvas from "@/components/AuraCanvas";
  * Warna rank sengaja tetap (tidak mengikuti tema) supaya identitas rank konsisten.
  * Semua gerakan mati otomatis untuk pengguna yang memilih "kurangi gerakan".
  */
+
+/**
+ * false = tanpa asesoris di sisi dark dan light (mahkota, sayap, tanduk, halo, bulu,
+ * lingkaran sihir, aksara kanji, serpihan kristal). Ubah ke true untuk menyalakannya lagi.
+ */
+const SHOW_ACCESSORIES: boolean = false;
 
 type Orbit = { count: number; seconds: number; reverse?: boolean };
 
@@ -853,6 +860,102 @@ function buildArcs(count: number, tierIndex: number): Arc[] {
   });
 }
 
+// ---------------------------------------------------------------------------
+// Petir sisi gelap: sambaran bercabang dari tepi cincin, digambar di kanvas.
+// ---------------------------------------------------------------------------
+type Pt2 = [number, number];
+type Strike = { paths: { pts: Pt2[]; w: number }[]; born: number; life: number };
+
+function jag(a: Pt2, b: Pt2, rough: number, depth: number): Pt2[] {
+  if (depth === 0) return [a, b];
+  const off = (Math.random() - 0.5) * rough;
+  const m: Pt2 = [(a[0] + b[0]) / 2 - (b[1] - a[1]) * off, (a[1] + b[1]) / 2 + (b[0] - a[0]) * off];
+  return [...jag(a, m, rough, depth - 1), ...jag(m, b, rough, depth - 1).slice(1)];
+}
+
+// Koordinat: 1 = jari-jari bingkai, (0,0) = tengah foto.
+function makeStrike(now: number, power: number, compact: boolean): Strike {
+  const ang = Math.random() * Math.PI * 2;
+  const at = (r: number, t: number): Pt2 => [Math.cos(t) * r, Math.sin(t) * r];
+  const reach = 0.4 + Math.random() * (0.35 + 0.45 * power);
+  const main = jag(at(0.98, ang), at(1 + reach, ang + (Math.random() - 0.5) * 0.9), 0.55, compact ? 3 : 5);
+  const paths = [{ pts: main, w: 1 }];
+  const branches = compact ? 1 : 2 + Math.floor(Math.random() * (1 + power * 3));
+  for (let i = 0; i < branches; i++) {
+    const from = main[Math.floor(main.length * (0.2 + Math.random() * 0.55))];
+    const dir = Math.atan2(from[1], from[0]) + (Math.random() - 0.5) * 1.8;
+    const len = reach * (0.25 + Math.random() * 0.4);
+    paths.push({ pts: jag(from, [from[0] + Math.cos(dir) * len, from[1] + Math.sin(dir) * len], 0.6, compact ? 2 : 3), w: 0.5 });
+  }
+  return { paths, born: now, life: 0.22 + Math.random() * 0.28 };
+}
+
+function DarkLightning({ c, hot, tierIndex, compact }: { c: string; hot: string; tierIndex: number; compact: boolean }) {
+  const ref = useRef<HTMLCanvasElement>(null);
+
+  useEffect(() => {
+    const canvas = ref.current;
+    const ctx = canvas?.getContext("2d");
+    if (!canvas || !ctx || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const power = Math.min(1, tierIndex / 13);
+    let strikes: Strike[] = [];
+    let next = 0;
+    let raf = 0;
+    let visible = true;
+
+    const frame = (ms: number) => {
+      raf = requestAnimationFrame(frame);
+      if (!visible || !canvas.clientWidth || canvas.closest(".rf-still")) return;
+      const now = ms / 1000;
+      strikes = strikes.filter((s) => now - s.born < s.life);
+      if (now >= next) {
+        strikes.push(makeStrike(now, power, compact));
+        if (Math.random() < 0.2 + 0.5 * power) strikes.push(makeStrike(now, power, compact));
+        next = now + (0.25 + Math.random() * (1.5 - power)) * (compact ? 1.6 : 1);
+      }
+      const size = Math.round(canvas.clientWidth * Math.min(2, window.devicePixelRatio || 1));
+      if (canvas.width !== size || canvas.height !== size) canvas.width = canvas.height = size;
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, size, size);
+      const unit = size / 5.2;
+      ctx.setTransform(unit, 0, 0, unit, size / 2, size / 2);
+      ctx.globalCompositeOperation = "lighter";
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      const thick = compact ? 0.045 : 0.022;
+      for (const s of strikes) {
+        const u = (now - s.born) / s.life;
+        const flicker = Math.pow(1 - u, 1.4) * (u > 0.3 && u < 0.45 ? 0.25 : 1);
+        for (const p of s.paths) {
+          ctx.beginPath();
+          p.pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+          for (const [wide, color, alpha] of [[7, c, 0.1], [3, c, 0.35], [1, hot, 1]] as const) {
+            ctx.lineWidth = thick * wide * p.w;
+            ctx.strokeStyle = `rgba(${color},${alpha * flicker})`;
+            ctx.stroke();
+          }
+        }
+      }
+    };
+
+    const io = new IntersectionObserver((e) => { visible = e[e.length - 1].isIntersecting; });
+    io.observe(canvas);
+    raf = requestAnimationFrame(frame);
+    return () => {
+      cancelAnimationFrame(raf);
+      io.disconnect();
+    };
+  }, [c, hot, tierIndex, compact]);
+
+  return (
+    <canvas
+      ref={ref}
+      aria-hidden
+      style={{ position: "absolute", left: "-80%", top: "-80%", width: "260%", height: "260%", maxWidth: "none", pointerEvents: "none" }}
+    />
+  );
+}
+
 // Pita tipis untuk lingkar bertanda.
 const TICK_MASK = "radial-gradient(circle closest-side, transparent 90%, #000 91%, #000 100%)";
 
@@ -883,13 +986,9 @@ function DarkFrame({
   const k = look.corona;
   const thickness = compact ? look.thickness[0] : look.thickness[1];
   const ringBase = tierIndex === 0 ? "linear-gradient(135deg,#4a4a55,#15151a)" : obsidian(c, a);
-  const boltCount = compact ? 0 : look.bolts;
   const shardCount = compact ? Math.min(look.shards, 4) : look.shards;
 
-  const tones: Record<Tone, string> = { c, a, h: hot, k: "0,0,0" };
-
   const particles = useMemo(() => (compact ? [] : buildParticles(look, tierIndex)), [look, tierIndex, compact]);
-  const arcs = useMemo(() => (compact ? [] : buildArcs(look.arcs, tierIndex)), [look.arcs, tierIndex, compact]);
 
   const rootStyle = {
     "--rf-c": c,
@@ -936,7 +1035,7 @@ function DarkFrame({
         )}
 
         {/* Lingkaran sihir di belakang foto: bintang berputar, dan cincin ganda yang berputar berlawanan */}
-        {!compact && look.sigil && (
+        {SHOW_ACCESSORIES && !compact && look.sigil && (
           <>
             <svg
               aria-hidden
@@ -978,7 +1077,7 @@ function DarkFrame({
         )}
 
         {/* Pita aksara kanji yang berputar pelan di antara dua cincin sihir */}
-        {!compact && look.glyphs > 0 && (
+        {SHOW_ACCESSORIES && !compact && look.glyphs > 0 && (
           <span className="rf-a-spin absolute" style={{ inset: "-17%", animationDuration: "120s" }}>
             {Array.from({ length: look.glyphs }, (_, i) => {
               const deg = (360 / look.glyphs) * i;
@@ -1021,7 +1120,7 @@ function DarkFrame({
         )}
 
         {/* Sayap bayangan (rank atas) */}
-        {!compact && look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2 | 3} />}
+        {SHOW_ACCESSORIES && !compact && look.wings > 0 && <ShadowWings c={c} a={a} hot={hot} level={look.wings as 1 | 2 | 3} />}
 
         {/* Aura naik (WebGL) */}
         {look.layers.length > 0 && (
@@ -1029,7 +1128,7 @@ function DarkFrame({
         )}
 
         {/* Tanduk (rank atas) */}
-        {!compact && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} />}
+        {SHOW_ACCESSORIES && !compact && look.horns > 0 && <ShadowHorns c={c} a={a} hot={hot} level={look.horns as 1 | 2 | 3 | 4} />}
 
         {/* Garis cahaya tipis dan bara yang terbang naik */}
         {particles.map((p, i) => (
@@ -1065,7 +1164,7 @@ function DarkFrame({
         )}
 
         {/* Serpihan kristal gelap yang mengorbit, ujung runcing menghadap keluar */}
-        {shardCount > 0 && (
+        {SHOW_ACCESSORIES && shardCount > 0 && (
           <span
             className="rf-a-spin rf-a-rev absolute"
             style={{ inset: compact ? -6 : -16, animationDuration: "22s" }}
@@ -1140,7 +1239,7 @@ function DarkFrame({
           })} */}
 
         {/* Lingkar bertanda yang berputar sangat pelan (rank atas) */}
-        {look.ticks && (
+        {SHOW_ACCESSORIES && look.ticks && (
           <span
             className="rf-a-spin absolute rounded-full"
             style={{
@@ -1154,7 +1253,7 @@ function DarkFrame({
         )}
 
         {/* Lingkaran tipis yang berputar di rank atas */}
-        {look.rings >= 1 && (
+        {SHOW_ACCESSORIES && look.rings >= 1 && (
           <span
             className="rf-a-spin absolute rounded-full"
             style={{
@@ -1164,7 +1263,7 @@ function DarkFrame({
             }}
           />
         )}
-        {look.rings >= 2 && (
+        {SHOW_ACCESSORIES && look.rings >= 2 && (
           <span
             className="rf-a-spin rf-a-rev absolute rounded-full"
             style={{
@@ -1175,74 +1274,7 @@ function DarkFrame({
           />
         )}
 
-        {/* Petir yang menyambar sesekali */}
-        {Array.from({ length: boltCount }, (_, i) => {
-          const [bx, by, rot] = BOLT_SPOTS[i % BOLT_SPOTS.length];
-          return (
-            <svg
-              key={i}
-              viewBox="0 0 24 60"
-              className="rf-d-bolt"
-              style={
-                {
-                  left: `${bx}%`,
-                  top: `${by}%`,
-                  width: "15%",
-                  height: "38%",
-                  transform: `rotate(${rot}deg)`,
-                  filter: `drop-shadow(0 0 5px rgba(${c},0.95))`,
-                  animationDuration: `${(3.4 + i * 1.3).toFixed(1)}s`,
-                  animationDelay: `${(i * 0.9).toFixed(1)}s`,
-                } as CSSProperties
-              }
-            >
-              <path d={BOLT_PATH} fill={`rgb(${tones.h})`} />
-            </svg>
-          );
-        })}
-
-        {/* Kilat: cahaya yang menerangi sekitar sesaat, lalu sambaran listrik bercabang dari cincin */}
-        {arcs.length > 0 && (
-          <>
-            {arcs.length >= 4 && (
-              <span
-                className="rf-d-bolt"
-                style={
-                  {
-                    inset: "-35%",
-                    borderRadius: 9999,
-                    background: `radial-gradient(circle closest-side, rgba(${hot},0.34), rgba(${c},0.14) 55%, transparent 100%)`,
-                    animationDuration: "5.3s",
-                    animationDelay: "-1.2s",
-                  } as CSSProperties
-                }
-              />
-            )}
-            <svg
-              aria-hidden
-              viewBox="-100 -100 200 200"
-              className="absolute overflow-visible"
-              style={{
-                left: "-30%",
-                top: "-30%",
-                width: "160%",
-                height: "160%",
-                filter: `drop-shadow(0 0 4px rgba(${c},0.95))`,
-              }}
-            >
-              {arcs.map((arc, i) => (
-                <g
-                  key={i}
-                  className="rf-d-bolt"
-                  style={{ animationDuration: `${arc.dur.toFixed(2)}s`, animationDelay: `${arc.delay.toFixed(2)}s` }}
-                >
-                  <path d={arc.d} fill="none" stroke={`rgba(${i % 2 ? a : c},0.85)`} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
-                  <path d={arc.d} fill="none" stroke={`rgb(${hot})`} strokeWidth="0.9" strokeLinecap="round" strokeLinejoin="round" />
-                </g>
-              ))}
-            </svg>
-          </>
-        )}
+        {tierIndex > 0 && <DarkLightning c={c} hot={hot} tierIndex={tierIndex} compact={compact} />}
 
         {/* Gelombang cahaya yang melebar keluar */}
         {look.pulse && (
@@ -1294,7 +1326,7 @@ function DarkFrame({
         {children}
       </div>
 
-      {look.crown && <Crown kind={look.crown} />}
+      {SHOW_ACCESSORIES && look.crown && <Crown kind={look.crown} />}
 
       <BeyondStars count={stars} compact={compact} />
 
@@ -1726,7 +1758,8 @@ function LightWingPair({
 
 function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }) {
   const uid = useId().replace(/:/g, "");
-  const x = LIGHT_EXTRAS[tierIndex] ?? LIGHT_EXTRAS[LIGHT_EXTRAS.length - 1];
+  const full = LIGHT_EXTRAS[tierIndex] ?? LIGHT_EXTRAS[LIGHT_EXTRAS.length - 1];
+  const x = SHOW_ACCESSORIES ? full : { ...full, wings: 0, halo: false, feathers: 0, sigil: null, glyphs: 0 };
   if (!x.wings && !x.halo && !x.pillar && !x.motes && !x.feathers && !x.sigil && !x.glyphs) return null;
 
   return (
@@ -2766,7 +2799,7 @@ export default function RankFrame({
           />
         )}
 
-        {tier.circles && (
+        {SHOW_ACCESSORIES && tier.circles && (
           <>
             <span
               className="rf-a-spin absolute rounded-full"
@@ -2914,7 +2947,7 @@ export default function RankFrame({
           />
         ))}
 
-      {tier.crown && <Crown kind={tier.crown} />}
+      {SHOW_ACCESSORIES && tier.crown && <Crown kind={tier.crown} />}
 
       <BeyondStars count={stars} compact={compact} />
 
