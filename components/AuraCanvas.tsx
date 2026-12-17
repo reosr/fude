@@ -34,6 +34,22 @@ void main(){
   // Satuan: 1.0 = jari-jari bingkai, pusat di tengah foto, y ke atas.
   vec2 q = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
   float r = length(vec2(q.x, q.y * (q.y > 0.0 ? 0.55 : 1.1)));
+  if (smoke > 0.0) {
+    // Sisi gelap: badan api hitam, hanya tepi lidahnya yang menyala.
+    float up = smoothstep(-0.6, 1.2, q.y);
+    float bend = (noise(vec2(q.x * 1.4, q.y * 1.2 - t * 1.6)) - 0.5) * 0.9 * up;
+    float n = fbm(vec2((q.x + bend) * 2.8, q.y * 1.25 - t * 2.6));
+    float d = r - 1.05 - (n - 0.42) * (0.55 + 1.5 * up) * min(power, 1.2);
+    float body = 1.0 - smoothstep(-0.04, 0.2, d);
+    float rim = exp(-abs(d - 0.07) * 13.0);
+    float vein = smoothstep(0.55, 0.8, fbm(vec2(q.x * 4.0 + bend * 3.0, q.y * 2.0 - t * 3.4)));
+    vec3 dc = c1 * (0.04 + vein * body * 0.55);
+    dc = mix(dc, c1, rim) + c3 * rim * rim * rim * 0.45;
+    float da = clamp(max(body * 0.94, rim), 0.0, 1.0);
+    da *= 1.0 - smoothstep(0.78, 1.0, max(abs(v.x), abs(v.y)));
+    gl_FragColor = vec4(min(dc, vec3(1.0)) * da, da);
+    return;
+  }
   float dome = exp(-pow(max(r - 0.85, 0.0) * 2.1, 2.0));
   dome *= 1.0 - smoothstep(0.82, 1.0, max(abs(v.x), abs(v.y)));
   float wave = fbm(vec2(q.x * 1.6, q.y - t * 0.6)) - 0.5;
