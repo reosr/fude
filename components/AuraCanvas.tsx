@@ -187,8 +187,8 @@ float shockwaves(float r, float g){
     float ph = fract(t * (0.14 + 0.05 * g) + fi * 0.5);
     float rr = 1.03 + ph * 0.92;
     float d = r - rr;
-    float front = exp(-d * d * (420.0 - 120.0 * ph));
-    float tail = exp(min(d, 0.0) * 7.0) * (1.0 - smoothstep(0.0, 0.002, d)) * 0.35;
+    float front = exp(-d * d * (150.0 - 50.0 * ph));
+    float tail = exp(min(d, 0.0) * 6.0) * (1.0 - smoothstep(0.0, 0.004, d)) * 0.3;
     s += (front + tail) * (1.0 - ph) * (1.0 - ph) * smoothstep(0.0, 0.07, ph);
   }
   return s * (0.2 + 0.8 * smoothstep(0.05, 0.5, g));
