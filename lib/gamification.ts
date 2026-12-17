@@ -955,6 +955,12 @@ function syncCompletedActivityXp(): void {
     isSyncingCompletedXp = false;
   }
 
+  if (scaleAdjusted > 0) ignoreDailyXp(scaleAdjusted);
+  if (xpAdded > 0) {
+    window.dispatchEvent(new Event(XP_UPDATED_EVENT));
+    notifyFudeLocalDataChanged(XP_KEY);
+  }
+
   if (xpAdded > 0) {
     window.dispatchEvent(new Event(XP_UPDATED_EVENT));
     notifyFudeLocalDataChanged(XP_KEY);
