@@ -5514,7 +5514,7 @@
       },
       {
         "pattern": "Pengayaan: Vないで（tanpa melakukan V） — Melakukan tindakan utama tanpa melakukan V",
-        "formula": "kata kerja bentuk ない → hilangkan い + で + tindakan utama。<br>Contoh: 食べない → 食べないで + 出かけます。",
+        "formula": "kata kerja bentuk ない → tambahkan で + tindakan utama。<br>Contoh: 食べない → 食べないで + 出かけます。",
         "meaning": "Melakukan tindakan utama tanpa melakukan V",
         "explanation": "Bentuk ないで dapat menghubungkan dua tindakan dan menyatakan bahwa tindakan utama dilakukan tanpa melakukan tindakan pertama. Ini berbeda dari Vないでください: dengan ください, bentuk tersebut menjadi permintaan agar tidak melakukan sesuatu. Penggunaan “tanpa melakukan” ini dicantumkan sebagai pengayaan, bukan pola inti Bab 17 pada daftar silabus 3A Network.",
         "examples": [
@@ -5559,7 +5559,7 @@
             "heading": "Cara membentuk dan membaca kalimat",
             "points": [
               "Ubah kata kerja pertama ke bentuk ない.",
-              "Hilangkan い terakhir dari bentuk ない, lalu tambahkan で. Bentuk ini menjadi Vないで.",
+              "Tambahkan で langsung setelah bentuk ない tanpa menghilangkan い. Bentuk ini menjadi Vないで.",
               "Letakkan tindakan utama setelahnya. Tindakan utama inilah yang menentukan waktu kalimat.",
               "Contoh: 食べます → 食べない → 食べないで + 出かけました."
             ]
