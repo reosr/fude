@@ -160,22 +160,23 @@ float vortex(float r, float ang, float g){
   return s * (0.45 + 0.55 * g);
 }
 
-// Cincin halo: garis tipis berputar dengan segmen menyala dan kilau yang berjalan.
+// Cincin halo: pita cahaya lembut yang berputar, dengan gelombang terang yang mengalir pelan.
 float haloRing(float r, float ang, float radius, float width, float segs, float dir){
   float dr = r - radius;
-  float core = exp(-dr * dr / (width * width));
-  float glow = exp(-dr * dr / (width * width * 40.0)) * 0.22;
-  float sweep = 0.35 + 0.65 * pow(0.5 + 0.5 * cos(ang - t * 0.8 * dir), 1.4);
-  float seg = 0.5 + 0.5 * cos(ang * segs * dir + t * 0.35 * dir);
-  float dash = smoothstep(0.25, 0.55, seg);
-  return (core * (0.35 + 0.65 * dash) + glow * (0.3 + 0.7 * dash)) * sweep;
+  // Inti pita lembut (gaussian lebar) + pendar halus di sekelilingnya, tanpa garis tajam.
+  float core = exp(-dr * dr / (width * width * 5.0));
+  float glow = exp(-dr * dr / (width * width * 70.0)) * 0.3;
+  float sweep = 0.5 + 0.5 * pow(0.5 + 0.5 * cos(ang - t * 0.55 * dir), 1.3);
+  float seg = 0.5 + 0.5 * cos(ang * segs * dir + t * 0.3 * dir);
+  return (core * (0.5 + 0.5 * seg) + glow * (0.55 + 0.45 * seg)) * sweep;
 }
 
-// Cincin goresan: garis-garis pendek rapat yang berputar seperti pita rune.
+// Pita cahaya berkilau lembut di antara cincin (bukan garis goresan lagi).
 float runeTicks(float r, float ang){
   float dr = r - 1.42;
-  float band = 1.0 - smoothstep(0.015, 0.04, abs(dr));
-  return band * pow(0.5 + 0.5 * cos(ang * 44.0 - t * 0.6), 12.0) * 1.1;
+  float band = exp(-dr * dr / (0.05 * 0.05));
+  float wave = pow(0.5 + 0.5 * cos(ang * 12.0 - t * 0.5), 3.0);
+  return band * (0.35 + 0.65 * wave) * 0.7;
 }
 
 // Gelombang kejut: dua cincin cahaya yang memuai keluar bergantian.
@@ -243,11 +244,12 @@ vec3 wings(vec2 q, float g){
   col += wingFeathers(r, beta, 0.62, 2.35, 11.0, 0.55, 0.85, 1.0, 1.05, 0.05, 1.0, 1.0);
   // Bulu penutup lebih pendek dan rapat di dekat pangkal.
   col += wingFeathers(r, beta, 0.72, 2.3, 9.0, 0.28, 0.5, 1.05, 1.35, 0.065, 7.0, 1.3);
-  // Garis tulang sayap yang menyala di pangkal, dengan aliran cahaya.
-  float armR = r - 1.09;
-  float arm = exp(-armR * armR * 900.0) * smoothstep(0.6, 0.9, beta) * (1.0 - smoothstep(2.2, 2.45, beta));
-  float armFlow = 0.55 + 0.45 * sin(beta * 7.0 + t * 2.2);
-  col += mix(c3, vec3(1.0), 0.5) * arm * armFlow * 0.9;
+  // Pendar tulang sayap yang lembut di pangkal, dengan aliran cahaya.
+  float armR = r - 1.1;
+  float arm = (exp(-armR * armR * 170.0) + exp(-armR * armR * 30.0) * 0.3)
+            * smoothstep(0.6, 0.95, beta) * (1.0 - smoothstep(2.15, 2.45, beta));
+  float armFlow = 0.55 + 0.45 * sin(beta * 5.0 + t * 1.8);
+  col += mix(c3, vec3(1.0), 0.5) * arm * armFlow * 0.55;
   // Pendar hangat di pangkal bawah sayap.
   float sh = exp(-pow((beta - 2.3) * 1.6, 2.0) - pow((r - 1.1) * 3.0, 2.0));
   col += mix(c3, c1, 0.4) * sh * 0.3;
@@ -325,9 +327,9 @@ vec3 holy(vec2 q){
   // 3. Sinar dewa, pusaran energi, cincin halo, gelombang kejut
   float rays = godRays(ang, r, g) * smoothstep(0.97, 1.05, r);
   float vor = vortex(r, ang, g);
-  float r1 = haloRing(r, ang, 1.09, 0.013, 4.0, 1.0);
-  float r2 = haloRing(r, ang, 1.29, 0.010, 9.0, -1.0) * smoothstep(0.15, 0.34, g);
-  float r3 = haloRing(r, ang, 1.54, 0.012, 6.0, 1.0) * smoothstep(0.4, 0.6, g);
+  float r1 = haloRing(r, ang, 1.1, 0.034, 4.0, 1.0) * 0.9;
+  float r2 = haloRing(r, ang, 1.31, 0.03, 7.0, -1.0) * smoothstep(0.15, 0.34, g) * 0.85;
+  float r3 = haloRing(r, ang, 1.55, 0.036, 5.0, 1.0) * smoothstep(0.4, 0.6, g) * 0.8;
   float ticks = runeTicks(r, ang) * smoothstep(0.48, 0.68, g);
   float shock = shockwaves(r, g);
 
