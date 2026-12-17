@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
+import { renderOrbsGL } from "./spirit-orbs-gl";
 
 /**
  * Orb roh / cahaya yang bergerak dinamis di sekeliling avatar.
@@ -707,7 +708,9 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
         cx.clearRect(0, 0, cv.width, cv.height);
         cx.setTransform(dpr, 0, 0, dpr, cv.width / 2, cv.height / 2);
       }
-      renderSpiritOrbsFrame(cb, cf, params(), t);
+      const frame = params();
+      // WebGL dulu; canvas 2D hanya cadangan.
+      if (!renderOrbsGL(cb, cf, frame, t, orbState)) renderSpiritOrbsFrame(cb, cf, frame, t);
     };
 
     const resize = () => {
