@@ -16,7 +16,7 @@ type Props = {
   embers?: number;
   /**
    * dark  = bara + asap gelap + lidah api tajam
-   * light = aura putih: kabut, selendang, teratai, lingkar suci + partikel cahaya (diatur lewat grade)
+   * light = aura suci: sinar dewa, pusaran, cincin rune, gelombang kejut, sayap, komet + partikel (diatur lewat grade)
    * cute  = awan pastel lembut + hati, gelembung, dan bintang kecil
    * Bawaan: dark kalau smoke > 0, selain itu light.
    */
@@ -28,8 +28,8 @@ type Props = {
 // Kanvas 200% bingkai (sebelumnya 280%), digeser sedikit ke atas.
 const SPAN = 2.0;
 const LIFT = 0.2;
-/** Lebih tajam dari versi awal; kanvasnya lebih kecil jadi biayanya tetap sebanding. */
-const RES = 0.75;
+/** WebGL sekarang dipakai, jadi kanvas boleh penuh supaya garis tipis tetap tajam. */
+const RES = 1;
 const THEME_ID: Record<Theme, number> = { dark: 0, light: 1, cute: 2 };
 
 const VS = `attribute vec2 p; varying vec2 v; void main(){ v = p; gl_Position = vec4(p, 0.0, 1.0); }`;
@@ -128,86 +128,187 @@ float orbLayer(vec2 q, float sc, float rise, float size, float seed, float dens)
   return m * on * (0.35 + 0.65 * tw);
 }
 
-// Selendang cahaya (hagoromo): pita melayang mengelilingi foto, bagian terangnya mengalir sepanjang pita.
-float ribbons(float r, float ang, float g){
+// ---------- LIGHT: aura suci "celestial" (gaya ultimate game AAA) ----------
+// Berkas sinar dewa: dua lapis sinar tajam yang berputar berlawanan arah.
+float godRays(float ang, float r, float g){
   float s = 0.0;
-  for (int i = 0; i < 4; i++) {
+  for (int i = 0; i < 2; i++) {
     float fi = float(i);
-    float on = clamp(1.0 + g * 3.0 - fi, 0.0, 1.0);
-    float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
-    float rr = 1.12 + 0.12 * fi + 0.11 * sin(ang * (2.0 + fi) + t * 0.6 * dir + fi * 2.1);
-    float dist = r - rr;
-    float wd = 0.035 + 0.03 * (0.5 + 0.5 * sin(ang * 2.0 - t * 0.8 * dir + fi));   // menipis dan menebal
-    float flowB = pow(0.5 + 0.5 * cos(ang - t * 0.7 * dir + fi * 2.0), 2.0);
-    s += (exp(-dist * dist / (wd * wd)) * 0.9 + exp(-dist * dist * 40.0) * 0.2) * (0.25 + 0.75 * flowB) * on;
+    float dir = fi < 0.5 ? 1.0 : -1.0;
+    float k = fi < 0.5 ? 7.0 : 13.0;
+    float a = ang * k + t * 0.22 * dir + fi * 1.9;
+    float beam = pow(0.5 + 0.5 * cos(a), fi < 0.5 ? 8.0 : 16.0);
+    float far = exp(-max(r - 1.0, 0.0) * (2.4 - 1.3 * g));
+    s += beam * far * (fi < 0.5 ? 0.75 : 0.5);
   }
   return s;
 }
 
-// Light: aura putih lembut seperti roh. Dasarnya kabut + partikel; rank tinggi menambah
-// selendang cahaya, kelopak teratai, dan lingkar suci. Tanpa sinar memancar.
+// Pusaran energi: pita cahaya melingkar yang mengalir keluar dari bingkai.
+float vortex(float r, float ang, float g){
+  float s = 0.0;
+  for (int i = 0; i < 2; i++) {
+    float fi = float(i);
+    float dir = fi < 0.5 ? 1.0 : -1.0;
+    float a = ang * 3.0 * dir + r * 5.0 * dir - t * (0.9 - 0.3 * fi) * dir + fi * 2.6;
+    float stream = pow(0.5 + 0.5 * cos(a + 1.5 * sin(a * 1.5 - t * 0.8)), 3.0 + 2.0 * fi);
+    float rad = 1.24 + 0.16 * fi + 0.05 * sin(ang * 3.0 - t * 1.3 + fi * 2.0);
+    float band = exp(-pow((r - rad) / (0.11 + 0.04 * fi), 2.0));
+    s += stream * band * (0.8 - 0.25 * fi);
+  }
+  return s * (0.45 + 0.55 * g);
+}
+
+// Cincin halo: garis tipis berputar dengan segmen menyala dan kilau yang berjalan.
+float haloRing(float r, float ang, float radius, float width, float segs, float dir){
+  float dr = r - radius;
+  float core = exp(-dr * dr / (width * width));
+  float glow = exp(-dr * dr / (width * width * 40.0)) * 0.22;
+  float sweep = 0.35 + 0.65 * pow(0.5 + 0.5 * cos(ang - t * 0.8 * dir), 1.4);
+  float seg = 0.5 + 0.5 * cos(ang * segs * dir + t * 0.35 * dir);
+  float dash = smoothstep(0.25, 0.55, seg);
+  return (core * (0.35 + 0.65 * dash) + glow * (0.3 + 0.7 * dash)) * sweep;
+}
+
+// Cincin goresan: garis-garis pendek rapat yang berputar seperti pita rune.
+float runeTicks(float r, float ang){
+  float dr = r - 1.42;
+  float band = 1.0 - smoothstep(0.015, 0.04, abs(dr));
+  return band * pow(0.5 + 0.5 * cos(ang * 44.0 - t * 0.6), 12.0) * 1.1;
+}
+
+// Gelombang kejut: dua cincin cahaya yang memuai keluar bergantian.
+float shockwaves(float r, float g){
+  float s = 0.0;
+  for (int i = 0; i < 2; i++) {
+    float fi = float(i);
+    float ph = fract(t * (0.14 + 0.05 * g) + fi * 0.5);
+    float rr = 1.03 + ph * 0.92;
+    float d = r - rr;
+    float front = exp(-d * d * (420.0 - 120.0 * ph));
+    float tail = exp(min(d, 0.0) * 7.0) * (1.0 - smoothstep(0.0, 0.002, d)) * 0.35;
+    s += (front + tail) * (1.0 - ph) * (1.0 - ph) * smoothstep(0.0, 0.07, ph);
+  }
+  return s * (0.2 + 0.8 * smoothstep(0.05, 0.5, g));
+}
+
+// Sayap cahaya: kipas bulu bercahaya di kiri-kanan atas, mengalir keluar.
+float wings(vec2 q, float g){
+  float th = atan(abs(q.x), q.y + 0.0001);
+  float r = length(q);
+  float env = smoothstep(0.08, 0.3, th) * (1.0 - smoothstep(1.2, 1.5, th));
+  float len = mix(1.0, 0.3, smoothstep(0.28, 1.35, th));
+  float s = (r - 1.0) / len;
+  float along = smoothstep(0.0, 0.08, s) * (1.0 - smoothstep(0.7, 1.0, s));
+  float flow = r * 5.5 - t * 2.8;
+  float f1 = pow(0.5 + 0.5 * cos(th * 40.0 + 0.8 * sin(flow * 0.55 + th * 9.0) + 0.4 * flow), 4.0);
+  float f2 = pow(0.5 + 0.5 * cos(th * 23.0 - 0.9 * flow + 1.3), 3.0);
+  float pulse = 0.3 + 0.7 * pow(0.5 + 0.5 * sin(flow * 1.2 + th * 8.0), 2.0);
+  float body = smoothstep(0.42, 0.8, fbm(vec2(th * 3.5, r * 2.0 - t * 0.45)));
+  return env * along * (f1 * 0.95 + f2 * 0.55 + body * 0.3) * pulse * smoothstep(0.24, 0.5, g);
+}
+
+// Komet: orb cahaya yang mengorbit cepat dengan ekor panjang.
+float comets(float r, float ang, float g){
+  float s = 0.0;
+  for (int i = 0; i < 4; i++) {
+    float fi = float(i);
+    float on = smoothstep(fi * 0.24 - 0.06, fi * 0.24 + 0.06, g);
+    float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
+    float w = (0.9 - 0.15 * fi) * dir;
+    float da = mod(ang - t * w - fi * 1.9 + 3.14159, 6.28318) - 3.14159;
+    float trail = da < 0.0 ? exp(da * 2.8) : exp(-da * da * 700.0);
+    float rad = 1.12 + 0.16 * fi + 0.02 * sin(ang * 3.0 - t * 1.4 + fi);
+    float dr = r - rad;
+    float core = exp(-dr * dr * 1600.0);
+    float halo = exp(-dr * dr * 70.0) * 0.3;
+    s += on * (trail * core * 1.6 + halo * exp(da * 5.0) * (da < 0.0 ? 1.0 : exp(-da * da * 700.0)));
+  }
+  return s;
+}
+
+// Bintang berkelip: kilau bintang empat sudut yang naik pelan bersama partikel.
+float sparkle(vec2 d, float tw){
+  vec2 a = abs(d);
+  float core = exp(-dot(d, d) * 120.0);
+  float arms = exp(-a.x * a.y * 420.0) * exp(-dot(d, d) * 6.0);
+  return (core + arms * 0.9) * (0.35 + 0.65 * tw * tw);
+}
+float starField(vec2 q, float g){
+  float s = 0.0;
+  for (int i = 0; i < 2; i++) {
+    float fi = float(i);
+    float sc = 4.0 + fi * 3.0;
+    vec2 gd = vec2(q.x * sc, q.y * sc - t * (0.32 + 0.18 * fi));
+    vec2 id = floor(gd);
+    vec2 f = fract(gd) - 0.5;
+    float h = hash(id + fi * 17.0), h2 = hash(id + 5.3 + fi * 9.0), h3 = hash(id + 2.1 + fi * 4.0);
+    float on = step(0.8 - 0.15 * g, h);
+    vec2 p = (vec2(h2, h3) - 0.5) * 0.55;
+    p.x += 0.12 * sin(t * (0.8 + 0.5 * h) + h3 * 6.28);
+    vec2 d = f - p;
+    float tw = 0.5 + 0.5 * sin(t * (2.0 + 3.0 * h3) + h * 40.0);
+    s += sparkle(d, tw) * on;
+  }
+  return s;
+}
+
+// Light: aura suci putih-emas. Kabut + korona sebagai dasar; makin tinggi rank makin
+// banyak bentuk: sinar dewa, pusaran, cincin rune, gelombang kejut, sayap dan komet.
 // Mengembalikan cahaya aditif (belum di-tonemap). Satuan: 1.0 = jari-jari bingkai.
 vec3 holy(vec2 q){
   float r = length(q);
   float ang = atan(q.y, q.x);
   float g = grade;
-  float d = max(r - 0.95, 0.0);
-  float up = smoothstep(-0.3, 1.0, q.y / max(r, 0.001));
-  float ds = d / (1.0 + 0.6 * up);
+  float d = max(r - 0.96, 0.0);
 
-  // 1. Kabut putih mengalir naik
+  vec3 white = mix(vec3(1.0), c2, 0.16);
+  vec3 gold = mix(white, c3, 0.45);
+  vec3 tint = mix(white, c1, smoothstep(0.0, 1.1, d) * 0.6);
+
+  // 1. Kabut bercahaya yang mengalir naik (domain warping)
   vec2 p = vec2(q.x * 1.3, q.y * 0.85 - t * 0.3);
   vec2 w = vec2(fbm(p + vec2(0.0, t * 0.2)), fbm(p + vec2(5.2, 1.3) - vec2(t * 0.12, 0.0))) - 0.5;
   float body = fbm4(vec2((p.x + w.x * 1.6) * 1.1, (p.y + w.y * 1.6) * 0.9));
-  float flow = 0.8 + 0.2 * sin(q.y * 3.0 - t * 1.4 + w.x * 4.0);
-  float mist = smoothstep(0.3, 0.8, body) * flow * exp(-ds * 1.9) * smoothstep(0.0, 0.1, d + 0.06);
-  float wisp = smoothstep(0.45, 0.8, fbm(q * 3.0 + w * 2.0 - vec2(0.0, t * 0.6))) * exp(-ds * 3.0);
-  float rim = exp(-d * 9.0) * (0.85 + 0.15 * sin(t * 1.7));
-  float halo = exp(-ds * 2.4) * 0.45;
+  float mist = smoothstep(0.32, 0.8, body) * exp(-d * 2.1) * smoothstep(0.0, 0.12, d + 0.04);
+  float wisp = smoothstep(0.48, 0.82, fbm(q * 3.0 + w * 2.0 - vec2(0.0, t * 0.6))) * exp(-d * 3.2);
 
-  // 2. Selendang cahaya (1 pita di rank rendah, sampai 4 di rank tertinggi)
-  float rib = ribbons(r, ang, g);
+  // 2. Korona: garis cahaya di tepi foto + pendar lembut
+  float rim = exp(-d * 15.0) * 1.05 + exp(-d * 4.2) * 0.5;
 
-  // 3. Kelopak teratai berlapis (muncul sekitar rank menengah). Ujung kelopak runcing, bukan sinar.
-  float lw = smoothstep(0.25, 0.5, g);
-  float petals = 0.0, fillP = 0.0;
-  for (int i = 0; i < 3; i++) {
-    float fi = float(i);
-    float kk = mod(fi, 2.0) < 0.5 ? 4.0 : 6.0;
-    float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
-    float pt = pow(1.0 - abs(sin(kk * ang + t * 0.12 * dir + fi * 0.9)), 1.7);
-    float rb = 1.04 + (0.30 - 0.07 * fi) * pt;
-    float x = r - rb;
-    petals += (exp(-x * x * 500.0) + exp(-x * x * 40.0) * 0.25) * (0.7 - 0.15 * fi);
-    fillP += (1.0 - smoothstep(-0.03, 0.03, x)) * smoothstep(0.98, 1.1, r) * 0.1 * (1.0 - 0.2 * fi);
-  }
-  petals *= lw; fillP *= lw;
+  // 3. Sinar dewa, pusaran energi, cincin halo, gelombang kejut
+  float rays = godRays(ang, r, g) * smoothstep(0.97, 1.05, r);
+  float vor = vortex(r, ang, g);
+  float r1 = haloRing(r, ang, 1.09, 0.013, 4.0, 1.0);
+  float r2 = haloRing(r, ang, 1.29, 0.010, 9.0, -1.0) * smoothstep(0.15, 0.34, g);
+  float r3 = haloRing(r, ang, 1.54, 0.012, 6.0, 1.0) * smoothstep(0.4, 0.6, g);
+  float ticks = runeTicks(r, ang) * smoothstep(0.48, 0.68, g);
+  float shock = shockwaves(r, g);
 
-  // 4. Lingkar suci: cincin putus-putus yang berputar + gelombang cahaya memuai (rank tinggi)
-  float hw = smoothstep(0.55, 0.8, g);
-  float dr = r - 1.5;
-  float dash = pow(0.5 + 0.5 * cos(ang * 16.0 - t * 0.9), 3.0);
-  float dashRing = (exp(-dr * dr * 500.0) * (0.25 + 0.75 * dash) + exp(-dr * dr * 30.0) * 0.06) * hw;
-  float ph = fract(t * 0.14);
-  float pd = r - (1.02 + ph * 0.8);
-  float shock = exp(-pd * pd * 240.0) * (1.0 - ph) * (1.0 - ph) * smoothstep(0.0, 0.1, ph) * (0.4 + 0.6 * smoothstep(0.1, 0.6, g));
+  // 4. Sayap cahaya (rank menengah ke atas)
+  float wing = wings(q, g);
 
-  // 5. Partikel cahaya (makin rapat di rank tinggi)
+  // 5. Komet yang mengorbit dengan ekor cahaya
+  float comet = comets(r, ang, g);
+
+  // 6. Partikel naik + bintang berkelip
   float s = max(r - 1.0, 0.0) * 0.75;
   float pm = exp(-s * s) * (0.55 + 0.45 * smoothstep(-0.5, 0.6, q.y)) * (1.0 - smoothstep(1.4, 2.0, q.y));
   float dn = 0.6 + 0.8 * g;
   float parts = (orbLayer(q, 9.0, 0.35, 0.13, 1.0, 0.32 * dn) * 0.9
               +  orbLayer(q, 5.0, 0.22, 0.20, 2.0, 0.28 * dn)
               +  orbLayer(q, 2.8, 0.12, 0.32, 3.0, 0.30 * dn) * 0.45) * pm;
+  float stars = starField(q, g) * pm;
 
-  // Warna: putih di dekat bingkai, makin keluar makin condong ke warna rank
-  vec3 white = mix(vec3(1.0), c2, 0.25);
-  vec3 tint = mix(white, c1, smoothstep(0.0, 1.1, d) * 0.55);
-  return tint * (halo * 0.8 + rim * 0.9 + mist * 0.85 + wisp * 0.5)
-       + mix(white, c2, 0.3) * rib
-       + mix(white, c3, 0.35) * petals * 0.9 + mix(white, c1, 0.5) * fillP
-       + white * (dashRing * 0.9 + shock * 0.5)
-       + mix(white, c3, 0.2) * parts * 1.2;
+  return tint * (rim * 0.95 + mist * 0.8 + wisp * 0.5)
+       + mix(white, c2, 0.35) * rays * (0.55 + 0.75 * g)
+       + mix(white, c1, 0.3) * vor * 1.05
+       + gold * (r1 * 0.95 + r2 * 0.9 + r3 * 0.85 + ticks * 0.7)
+       + mix(white, c2, 0.2) * shock * 0.65
+       + mix(white, c3, 0.35) * wing * 0.9
+       + mix(white, gold, 0.35) * comet * 1.1
+       + mix(white, c3, 0.2) * parts * 1.2
+       + white * stars * 1.5;
 }
 
 void main(){
@@ -313,12 +414,12 @@ function init() {
   return gl;
 }
 
-// Satu loop bersama, dibatasi sekitar 30 fps.
+// Satu loop bersama, dibatasi sekitar 60 fps.
 const runners = new Set<(seconds: number) => void>();
 let raf = 0;
 let last = 0;
 function loop(now: number) {
-  if (now - last >= 32) {
+  if (now - last >= 16) {
     last = now;
     runners.forEach((run) => run(now / 1000));
   }
