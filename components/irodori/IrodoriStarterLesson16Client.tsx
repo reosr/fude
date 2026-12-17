@@ -110,7 +110,7 @@ export default function IrodoriPemulaLessonSixteenClient({ data }: { data: Irodo
             Belajar memahami harga, menanyakan harga barang, menyebutkan jumlah dan takaran, menjawab pertanyaan kasir, serta membaca papan diskon di toko.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Coins size={14} className="text-[#D6AD4F}" />Harga & angka</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Coins size={14} className="text-[rgb(var(--fp-gold-bright))]" />Harga & angka</span>
             <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><ShoppingBag size={14} className="text-[rgb(var(--fp-gold-soft))]" />Jumlah barang</span>
             <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><PackageCheck size={14} className="text-[rgb(var(--fp-gold-soft))]" />Kasir toko</span>
             <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Percent size={14} className="text-[rgb(var(--fp-gold-soft))]" />Diskon</span>

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useIrodoriProgress } from "@/lib/irodori-progress";
 import { setActiveIrodoriCourseId, type IrodoriCourseId } from "@/lib/vocab-preferences";
 import { ArrowLeft, BookOpen, Compass, Headphones, MessageCircle, Sparkles } from "lucide-react";
+import "../profil/fude-profile-themes.css";
 
 const courses = [
   {

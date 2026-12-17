@@ -105,7 +105,7 @@ export default function IrodoriPemulaLessonThirteenClient({ data }: { data: Irod
             Pelajari cara memastikan tujuan bus atau kereta, memahami pengumuman stasiun, menjelaskan lama perjalanan, meminta petunjuk arah, dan membaca papan informasi transportasi.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><BusFront size={14} className="text-[#D6AD4F}" />Transportasi umum</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><BusFront size={14} className="text-[rgb(var(--fp-gold-bright))]" />Transportasi umum</span>
             <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><TrainFront size={14} className="text-[rgb(var(--fp-gold-soft))]" />Stasiun & jalur</span>
             <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Clock3 size={14} className="text-[rgb(var(--fp-gold-soft))]" />Durasi perjalanan</span>
             <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Signpost size={14} className="text-[rgb(var(--fp-gold-soft))]" />Papan petunjuk</span>

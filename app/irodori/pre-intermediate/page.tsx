@@ -4,6 +4,7 @@ import Link from "next/link";
 import { BookOpen, CheckCircle2, Lock } from "lucide-react";
 import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progress";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import "../../profil/fude-profile-themes.css";
 
 const implementedLessons = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
 const lessons = [

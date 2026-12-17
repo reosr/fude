@@ -24,6 +24,7 @@ import {
   useIrodoriProgress,
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
+import "../../../profil/fude-profile-themes.css";
 
 const speakers = IRODORI_SPEAKERS;
 const friendYui = { ...speakers.yui, name: "Yui", role: "Teman" };

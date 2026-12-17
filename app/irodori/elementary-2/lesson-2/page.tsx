@@ -24,6 +24,7 @@ import {
   useIrodoriProgress,
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
+import "../../../profil/fude-profile-themes.css";
 
 const speakers = IRODORI_SPEAKERS;
 const guideYui = { ...speakers.yui, name: "Yui", role: "Pemandu kelompok" };
@@ -615,10 +616,10 @@ export default function IrodoriElementaryTwoLessonTwoPage() {
           <p className="mt-2 text-sm font-semibold text-[rgb(var(--fp-info))]">まじめそうな人ですね</p>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-[rgb(var(--fp-text))]">Belajar mengenali seseorang dari ciri yang terlihat, mendeskripsikan sifat orang lain, menceritakan figur publik favorit dan alasannya, serta memahami artikel wawancara sederhana.</p>
           <div className="mt-5 flex flex-wrap gap-2">
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Search size={14} className="text-[#A9C9E8}" />Mencari seseorang</span>
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Eye size={14} className="text-[#A9C9E8}" />Ciri dan sifat</span>
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Star size={14} className="text-[#A9C9E8}" />Figur favorit</span>
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><FileText size={14} className="text-[#A9C9E8}" />Artikel wawancara</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Search size={14} className="text-[rgb(var(--fp-info))]" />Mencari seseorang</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Eye size={14} className="text-[rgb(var(--fp-info))]" />Ciri dan sifat</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Star size={14} className="text-[rgb(var(--fp-info))]" />Figur favorit</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><FileText size={14} className="text-[rgb(var(--fp-info))]" />Artikel wawancara</span>
           </div>
         </div>
       </header>

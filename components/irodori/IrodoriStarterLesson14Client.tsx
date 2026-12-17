@@ -106,10 +106,10 @@ export default function IrodoriPemulaLessonFourteenClient({ data }: { data: Irod
             Belajar menanyakan letak fasilitas umum, menjelaskan posisi saat menelepon teman, menyampaikan kesan tentang tempat, dan membaca papan jam operasional.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><MapPin size={14} className="text-[#D6AD4F}" />Lokasi fasilitas</span>
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><MessageCircle size={14} className="text-[#D6AD4F}" />Percakapan telepon</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><MapPin size={14} className="text-[rgb(var(--fp-gold-bright))]" />Lokasi fasilitas</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><MessageCircle size={14} className="text-[rgb(var(--fp-gold-bright))]" />Percakapan telepon</span>
             <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Building2 size={14} className="text-[rgb(var(--fp-gold-soft))]" />Kesan tentang tempat</span>
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Clock3 size={14} className="text-[#D6AD4F}" />Jam operasional</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Clock3 size={14} className="text-[rgb(var(--fp-gold-bright))]" />Jam operasional</span>
           </div>
         </div>
       </header>

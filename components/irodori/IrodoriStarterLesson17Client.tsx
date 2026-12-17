@@ -109,7 +109,7 @@ export default function IrodoriPemulaLessonSeventeenClient({ data }: { data: Iro
             Belajar menceritakan kegiatan saat libur, bertanya tentang pengalaman dan kesan, membaca unggahan sederhana, memahami daftar tarif fasilitas, serta mengirim pesan setelah jalan bersama.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><CalendarDays size={14} className="text-[#D6AD4F}" />Kegiatan akhir pekan</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><CalendarDays size={14} className="text-[rgb(var(--fp-gold-bright))]" />Kegiatan akhir pekan</span>
             <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Star size={14} className="text-[rgb(var(--fp-gold-soft))]" />Kesan pengalaman</span>
             <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Ticket size={14} className="text-[rgb(var(--fp-gold-soft))]" />Tarif fasilitas</span>
             <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><MessageCircle size={14} className="text-[rgb(var(--fp-gold-soft))]" />Pesan singkat</span>

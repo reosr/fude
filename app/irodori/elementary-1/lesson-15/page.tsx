@@ -13,6 +13,7 @@ import { formatGrammarNotation } from "@/lib/japanese-text";
 
 import { completeIrodoriLesson, saveIrodoriSelfEvaluation, useIrodoriProgress } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
+import "../../../profil/fude-profile-themes.css";
 
 function getManualRomaji(reading: string): string | undefined {
   const parts = reading.split(/\s*[·•]\s*/u);

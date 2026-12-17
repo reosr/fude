@@ -23,6 +23,7 @@ import {
   useIrodoriProgress,
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
+import "../../../profil/fude-profile-themes.css";
 
 const speakers = IRODORI_SPEAKERS;
 const aoi = { ...speakers.yui, name: "Aoi", role: "Pemandu kelompok" };
@@ -573,9 +574,9 @@ export default function IrodoriElementaryTwoLessonOnePage() {
           <p className="mt-2 text-sm font-semibold text-[rgb(var(--fp-info))]">先週、日本に来たばかりです</p>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-[rgb(var(--fp-text))]">Belajar memahami peran orang di lingkungan baru, memperkenalkan diri dengan lebih lengkap, menceritakan kota asal, dan menulis profil singkat pada komunitas daring.</p>
           <div className="mt-5 flex flex-wrap gap-2">
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Users size={14} className="text-[#A9C9E8}" />Perkenalan dan peran</span>
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Compass size={14} className="text-[#A9C9E8}" />Kota asal dan lingkungan</span>
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><GraduationCap size={14} className="text-[#A9C9E8}" />Pengalaman belajar</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Users size={14} className="text-[rgb(var(--fp-info))]" />Perkenalan dan peran</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Compass size={14} className="text-[rgb(var(--fp-info))]" />Kota asal dan lingkungan</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><GraduationCap size={14} className="text-[rgb(var(--fp-info))]" />Pengalaman belajar</span>
           </div>
         </div>
       </header>
