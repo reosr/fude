@@ -60,8 +60,8 @@ void main(){
   vec2 q = v;
   float r = length(q);
   float ang = atan(q.y, q.x);
-  vec3 gold = vec3(1.0, 0.86, 0.58);
-  vec3 lav = vec3(0.72, 0.62, 1.0);
+  vec3 gold = vec3(1.0, 0.82, 0.46);
+  vec3 lav = vec3(0.68, 0.54, 1.0);
   vec3 white = vec3(1.0);
   vec3 col = vec3(0.0);
 
@@ -70,7 +70,7 @@ void main(){
              + pow(0.5 + 0.5 * cos(ang * 9.0 + t * 0.22 + 1.2), 6.0) * 0.4;
   float rayFade = smoothstep(0.1, 0.4, r) * (1.0 - smoothstep(0.62, 0.98, r));
   col += mix(gold, lav, 0.5 + 0.5 * sin(ang * 2.0 + t * 0.25)) * rays * rayFade * 0.4;
-  col += gold * exp(-r * 2.8) * 0.4;
+  col += gold * exp(-r * 2.8) * 0.45;
 
   // 2. Sigil luar (emas, berputar pelan searah jarum jam)
   float ring1 = exp(-pow((r - 0.9) / 0.011, 2.0)) * 0.95 + exp(-pow((r - 0.9) / 0.045, 2.0)) * 0.2;
@@ -146,7 +146,7 @@ void main(){
 
   // Muncul halus lalu tonemap aditif (rgb premultiplied, alpha <= 1)
   col *= smoothstep(0.0, 0.45, t);
-  vec3 tm = 1.0 - exp(-col * 1.25);
+  vec3 tm = 1.0 - exp(-col * 1.45);
   float a = max(tm.r, max(tm.g, tm.b));
   gl_FragColor = vec4(tm, a);
 }`;
