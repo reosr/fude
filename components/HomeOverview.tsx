@@ -112,6 +112,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
       window.removeEventListener(XP_UPDATED_EVENT, refreshXp);
       window.removeEventListener("storage", refreshAll);
+      window.clearTimeout(photoFallback);
     };
   }, []);
 
