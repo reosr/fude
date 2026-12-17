@@ -113,7 +113,9 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0 }: P
         return;
       }
       const out = g.canvas as HTMLCanvasElement;
-      if (out.width < size) out.width = out.height = size;
+      if (out.width < size || out.height < size) {
+      out.width = out.height = Math.max(out.width, out.height, size);
+}
       g.viewport(0, out.height - size, size, size);
       (["c1", "c2", "c3"] as const).forEach((n, i) => g.uniform3f(loc[n], rgb[i][0], rgb[i][1], rgb[i][2]));
       g.uniform1f(loc.t, (seconds * speed * 0.6) % 640);
