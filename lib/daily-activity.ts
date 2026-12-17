@@ -33,7 +33,6 @@ export function withoutDailyXp<T>(readTotal: () => number, fn: () => T): T {
     suppress = false;
     const data = read();
     data.lastXp = readTotal();
-    
     write(data);
   }
 }
@@ -111,6 +110,10 @@ export function syncDailyActivity(totalXp: number, now: Date = new Date()) {
   const data = read();
   if (data.lastXp === null) {
     data.lastXp = totalXp;
+      if (suppress) {
+        write(data);
+        return;
+      }
     write(data);
     return;
   }
