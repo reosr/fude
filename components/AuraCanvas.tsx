@@ -108,50 +108,126 @@ vec2 motes(vec2 q){
   return vec2(e, wh);
 }
 
+// ---------- LIGHT: cahaya suci ----------
+vec3 prism(float x){ return 0.5 + 0.5 * cos(6.2832 * (x + vec3(0.0, 0.33, 0.67))); }
+mat2 rot(float a){ float s = sin(a), c = cos(a); return mat2(c, -s, s, c); }
+
+// Mengembalikan cahaya aditif (belum di-tonemap). Satuan: 1.0 = jari-jari bingkai.
+vec3 holy(vec2 q){
+  float r = length(q);
+  vec2 dir = q / max(r, 0.0001);
+  float ang = atan(q.y, q.x);
+  float d = max(r - 0.92, 0.0);
+  float up = smoothstep(-0.2, 1.0, dir.y);
+  float dr = d / (1.0 + 0.5 * up);          // sinar lebih panjang ke atas
+
+  // 1. Halo lembut berlapis
+  float halo = exp(-d * 2.6) * 0.5 + exp(-d * 9.0) * 0.7;
+
+  // 2. Sinar: lapisan panjang (putar pelan) + lapisan halus (putar berlawanan).
+  //    Noise dari arah (bukan sudut) jadi tidak ada sambungan di sumbu -x.
+  vec2 d1 = rot(t * 0.07) * dir;
+  float n1 = noise(d1 * 1.8 + 11.0);
+  float n1b = noise(d1 * 4.2 - 3.0 + vec2(t * 0.12, 0.0));
+  float longRay = smoothstep(0.4, 0.88, n1 * 0.45 + n1b * 0.65);
+  longRay *= exp(-dr / (0.5 + 0.6 * n1b));
+  vec2 d2 = rot(-t * 0.11) * dir;
+  float f = noise(d2 * 6.0 + 5.0) * 0.6 + noise(d2 * 14.0 + vec2(0.0, t * 0.4)) * 0.4;
+  float fine = smoothstep(0.52, 0.86, f) * exp(-dr / (0.2 + 0.3 * n1));
+  float rays = (longRay * 0.95 + fine * 0.75) * smoothstep(0.0, 0.05, d);
+
+  // 3. Cincin terang tipis yang berkilau + gelombang cahaya yang memuai keluar
+  float rd = r - 1.03;
+  float shimmer = 0.7 + 0.3 * sin(ang * 8.0 + t * 2.0) * sin(ang * 3.0 - t * 1.3);
+  float ring = exp(-rd * rd * 700.0) * shimmer;
+  float ringSoft = exp(-rd * rd * 50.0) * 0.4;
+  float ripple = 0.0;
+  for (int i = 0; i < 2; i++) {
+    float ph = fract(t * 0.16 + float(i) * 0.5);
+    float pd = r - (1.06 + ph * 0.75);
+    ripple += exp(-pd * pd * 220.0) * (1.0 - ph) * (1.0 - ph) * smoothstep(0.0, 0.1, ph);
+  }
+
+  // 4. Tiga komet cahaya mengorbit cincin, lengkap dengan ekor
+  float comet = 0.0;
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float sp = (0.7 + 0.25 * fi) * (mod(fi, 2.0) < 0.5 ? 1.0 : -1.0);
+    float a0 = t * sp + fi * 2.094;
+    float da = mod((a0 - ang) * sign(sp), 6.2832);
+    float tail = exp(-da * 2.4);
+    vec2 hp = vec2(cos(a0), sin(a0)) * 1.03;
+    vec2 dd = q - hp;
+    comet += tail * exp(-rd * rd * 380.0) * 1.1
+           + exp(-dot(dd, dd) * 450.0) * 1.3
+           + cross4(dd * 1.6, 1.0) * 0.7;
+  }
+
+  // 5. Kolom cahaya naik di atas kepala
+  float plume = exp(-q.x * q.x * 1.7) * smoothstep(0.7, 1.2, q.y) * exp(-(q.y - 1.0) * 0.9)
+              * (0.45 + 0.55 * noise(vec2(q.x * 3.0, q.y * 1.2 - t * 0.7)));
+
+  // Warna: dasar dari warna rank, cincin/komet menuju putih, sentuhan prisma di tepi
+  vec3 iri = prism(ang / 6.2832 + t * 0.05 + r * 0.25);
+  vec3 col = mix(c1, c2, smoothstep(0.0, 1.0, rays * 1.4 + halo * 0.3)) * (halo * 0.9 + rays + plume * 0.45);
+  col += mix(c2, vec3(1.0), 0.6) * (ring * 1.2 + ringSoft * 0.5 + ripple * 0.55);
+  col += mix(c3, vec3(1.0), 0.7) * comet;
+  col += iri * (ring * 0.3 + rays * 0.15 + ripple * 0.22);
+  return col;
+}
+
 void main(){
   // Satuan: 1.0 = jari-jari bingkai, pusat di tengah foto, y ke atas.
   vec2 q = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
   float r = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(0.66, 0.72, 0.85) : 1.1)));
-  float rad = max(r - 0.85, 0.0);
 
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
   float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? 0.8 : 1.2)));
   float mask = (1.0 - smoothstep(1.2, 1.85, mq)) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
   float breath = 0.92 + 0.08 * sin(t * 2.3) + 0.04 * sin(t * 5.1 + 1.7);
-  float isL = (theme > 0.5 && theme < 1.5) ? 1.0 : 0.0;
 
-  // Domain warping: aliran meliuk. Cute pakai frekuensi rendah supaya gumpalannya besar dan lembut.
-  vec2 p = vec2(q.x * 1.5, q.y * 0.9 - t * pick(0.9, 0.5, 0.35));
-  vec2 w = vec2(fbm(p + vec2(0.0, t * 0.25)), fbm(p + vec2(5.2, 1.3) - vec2(t * 0.15, 0.0))) - 0.5;
-  float body = fbm4(vec2((p.x + w.x * 1.7) * pick(1.8, 1.4, 0.9), (p.y + w.y * 1.7) * pick(1.1, 0.9, 0.7)));
-  float veins = smoothstep(0.38, 0.75, fbm(vec2(q.x * 3.2 + w.x * 2.2, q.y * 1.3 - t * pick(1.5, 0.8, 0.5))));
+  vec3 col;
+  float a;
 
-  float halo = exp(-rad * pick(3.8, 3.2, 2.8));
-  float dome = exp(-pow(rad * pick(2.6, 2.3, 2.2), 2.0));
-  float bloom = exp(-rad * 1.8);
-  float u = max(rad - 0.12, 0.0) * 1.5;
-  float tongues = smoothstep(pick(0.45, 0.5, 0.3), pick(0.85, 0.9, 0.9), body) * exp(-u * u) * (0.6 + 0.4 * smoothstep(-0.3, 1.0, q.y));
-  // Sinar vertikal (light)
-  float shafts = smoothstep(0.55, 0.9, noise(vec2(q.x * 5.0 + w.x * 1.5, q.y * 0.3 - t * 0.4))) * exp(-rad * 1.3) * smoothstep(0.0, 0.5, q.y) * isL;
+  if (theme > 0.5 && theme < 1.5) {
+    // Light: cahaya aditif, di-tonemap lembut supaya inti memutih tanpa clipping kasar
+    vec3 hc = holy(q) * (mask * power * breath);
+    vec3 tm = 1.0 - exp(-hc * 1.35);
+    a = max(tm.r, max(tm.g, tm.b));
+    col = tm / (max(a, 0.001) * 1.25);
+  } else {
+    float rad = max(r - 0.85, 0.0);
 
-  float I = halo * 0.75 * breath
-          + dome * (0.28 + veins * pick(1.0, 0.7, 0.45))
-          + tongues * pick(0.9, 0.5, 0.35)
-          + bloom * 0.3 * (0.5 + body)
-          + shafts * 0.55;
-  I *= mask * power;
+    // Domain warping: aliran meliuk. Cute pakai frekuensi rendah supaya gumpalannya besar dan lembut.
+    vec2 p = vec2(q.x * 1.5, q.y * 0.9 - t * pick(0.9, 0.5, 0.35));
+    vec2 w = vec2(fbm(p + vec2(0.0, t * 0.25)), fbm(p + vec2(5.2, 1.3) - vec2(t * 0.15, 0.0))) - 0.5;
+    float body = fbm4(vec2((p.x + w.x * 1.7) * pick(1.8, 1.4, 0.9), (p.y + w.y * 1.7) * pick(1.1, 0.9, 0.7)));
+    float veins = smoothstep(0.38, 0.75, fbm(vec2(q.x * 3.2 + w.x * 2.2, q.y * 1.3 - t * pick(1.5, 0.8, 0.5))));
 
-  vec3 col = mix(c1, c2, smoothstep(0.35, 0.7, noise(vec2(q.x * 1.3, q.y - t))));
-  col = mix(col, c3, veins * veins * 0.6 + tongues * 0.35);
-  col = mix(c1 * pick(0.7, 0.9, 1.0), col, smoothstep(0.05, 0.5, I));
-  float heat = smoothstep(pick(0.7, 0.9, 0.9), pick(2.2, 2.4, 2.4), I);
-  col = mix(col, mix(c3, vec3(1.0), 0.65), heat * pick(0.8, 0.5, 0.4));
-  // Cute: dipastelkan ke arah putih
-  col = mix(col, vec3(1.0), theme > 1.5 ? 0.25 + 0.2 * heat : 0.0);
-  // Asap gelap hanya untuk dark
-  col *= 1.0 - (theme < 0.5 ? smoke : 0.0) * smoothstep(0.45, 0.75, fbm(vec2(q.x * 2.4 + 7.0, q.y * 1.1 - t)));
+    float halo = exp(-rad * pick(3.8, 3.2, 2.8));
+    float dome = exp(-pow(rad * pick(2.6, 2.3, 2.2), 2.0));
+    float bloom = exp(-rad * 1.8);
+    float u = max(rad - 0.12, 0.0) * 1.5;
+    float tongues = smoothstep(pick(0.45, 0.5, 0.3), pick(0.85, 0.9, 0.9), body) * exp(-u * u) * (0.6 + 0.4 * smoothstep(-0.3, 1.0, q.y));
 
-  float a = (1.0 - exp(-I * pick(1.5, 1.2, 1.1))) * pick(1.0, 1.0, 0.85);
+    float I = halo * 0.75 * breath
+            + dome * (0.28 + veins * pick(1.0, 0.7, 0.45))
+            + tongues * pick(0.9, 0.5, 0.35)
+            + bloom * 0.3 * (0.5 + body);
+    I *= mask * power;
+
+    col = mix(c1, c2, smoothstep(0.35, 0.7, noise(vec2(q.x * 1.3, q.y - t))));
+    col = mix(col, c3, veins * veins * 0.6 + tongues * 0.35);
+    col = mix(c1 * pick(0.7, 0.9, 1.0), col, smoothstep(0.05, 0.5, I));
+    float heat = smoothstep(pick(0.7, 0.9, 0.9), pick(2.2, 2.4, 2.4), I);
+    col = mix(col, mix(c3, vec3(1.0), 0.65), heat * pick(0.8, 0.5, 0.4));
+    // Cute: dipastelkan ke arah putih
+    col = mix(col, vec3(1.0), theme > 1.5 ? 0.25 + 0.2 * heat : 0.0);
+    // Asap gelap hanya untuk dark
+    col *= 1.0 - (theme < 0.5 ? smoke : 0.0) * smoothstep(0.45, 0.75, fbm(vec2(q.x * 2.4 + 7.0, q.y * 1.1 - t)));
+
+    a = (1.0 - exp(-I * pick(1.5, 1.2, 1.1))) * pick(1.0, 1.0, 0.85);
+  }
 
   // Aksesori melayang: muncul dan hilang halus mengikuti tinggi dan jarak dari cincin
   vec3 em = vec3(0.0);
