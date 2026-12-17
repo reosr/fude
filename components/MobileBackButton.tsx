@@ -81,8 +81,13 @@ export default function MobileBackButton() {
   ].includes(navigation.scope);
 
   // Halaman tingkat atas (kosakata, konjugasi, profil, dst.) juga memakai tombol ini di desktop,
-  // sejajar dengan tepi kiri konten. Halaman lain sudah punya tautan kembali sendiri di desktop.
-  const showOnDesktopAtContentEdge = navigation.scope === "default";
+  // sejajar dengan tepi kiri konten. Halaman JLPT memakai tombol global yang sama agar tidak
+  // ada tombol kembali ganda.
+  const showOnDesktopAtContentEdge =
+    navigation.scope === "default" ||
+    navigation.scope === "jlpt-home" ||
+    navigation.scope === "jlpt-level" ||
+    navigation.scope === "jlpt-set";
 
   return (
     <div

@@ -3,9 +3,8 @@
 import Image from "next/image";
 
 import { useEffect, useState } from "react";
-import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { ArrowLeft, PlayCircle, Trophy } from "lucide-react";
+import { PlayCircle, Trophy } from "lucide-react";
 import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult } from "../../data/jlpt-types";
 
 interface LevelSummary {
@@ -55,7 +54,6 @@ function getCompletedSetCount(sets: JLPTSetSummary[]): number {
 }
 
 export default function JLPTPage() {
-  const router = useRouter();
   const [summaries, setSummaries] = useState<LevelSummary[]>(
     LEVELS.map((level) => ({ level, totalSets: 0, completedSets: 0 }))
   );
@@ -128,14 +126,6 @@ export default function JLPTPage() {
 
   return (
     <div className="mx-auto max-w-6xl space-y-6 pb-10">
-      <button
-        onClick={() => router.push("/")}
-        className="fude-inline-back mb-2 flex items-center gap-2 text-sm font-bold text-[#A3A099] transition-colors hover:text-[#EAE6DD]"
-      >
-        <ArrowLeft size={16} />
-        Kembali ke Beranda
-      </button>
-
       <div className="border-b border-[#33312E] pb-6">
         <div className="mb-2 flex items-center gap-3">
           <Trophy className="text-[#B8860B]" size={28} />

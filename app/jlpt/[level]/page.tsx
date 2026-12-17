@@ -1,11 +1,10 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { useParams, useRouter } from "next/navigation";
+import { useParams } from "next/navigation";
 import Link from "next/link";
 import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult, JLPTSectionId } from "../../../data/jlpt-types";
 import {
-  ArrowLeft,
   PlayCircle,
   Trophy,
   CheckCircle2,
@@ -24,7 +23,6 @@ const SECTIONS: JLPTSectionId[] = ["vocab", "grammar", "reading", "listening"];
 
 export default function JLPTLevelPage() {
   const params = useParams();
-  const router = useRouter();
   const level = String(params.level ?? "").toUpperCase();
 
   const [levelData, setLevelData] = useState<JLPTLevelIndex | null>(null);
@@ -225,15 +223,6 @@ export default function JLPTLevelPage() {
 
   return (
     <div className="max-w-4xl mx-auto space-y-6 pb-10">
-      {/* Tombol Back */}
-      <button
-        onClick={() => router.push("/jlpt")}
-        className="fude-inline-back flex items-center gap-2 text-sm font-bold text-[#A3A099] hover:text-[#EAE6DD] transition-colors mb-4"
-      >
-        <ArrowLeft size={16} />
-        Kembali ke Pilihan Level
-      </button>
-
       {/* Header */}
       <div className="border-b border-[#33312E] pb-6">
         <div className="flex items-center gap-3 mb-2">

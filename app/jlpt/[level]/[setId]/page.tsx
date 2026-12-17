@@ -109,12 +109,6 @@ export default function JLPTTestPage() {
           Gagal memuat data ujian JLPT.
         </p>
 
-        <button
-          onClick={() => router.push(`/jlpt/${level}`)}
-          className="fude-inline-back text-[#C93438] hover:underline"
-        >
-          Kembali ke Daftar Set
-        </button>
       </div>
     );
   }
@@ -126,12 +120,6 @@ export default function JLPTTestPage() {
           Set Ujian tidak ditemukan
         </h2>
 
-        <button
-          onClick={() => router.push(`/jlpt/${level}`)}
-          className="fude-inline-back text-[#C93438] hover:underline"
-        >
-          Kembali ke Daftar Set
-        </button>
       </div>
     );
   }
