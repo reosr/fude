@@ -25,6 +25,16 @@ export default function DailyProgress() {
       setReady(true);
     };
 
+    let timer: number;
+    const scheduleMidnight = () => {
+      const now = new Date();
+      const next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 1);
+      timer = window.setTimeout(() => {
+        refresh();
+        scheduleMidnight();
+      }, next.getTime() - now.getTime());
+    };
+
     refresh();
     window.addEventListener(DAILY_ACTIVITY_EVENT, refresh);
     window.addEventListener("storage", refresh);
