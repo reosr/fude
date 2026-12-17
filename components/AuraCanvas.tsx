@@ -196,17 +196,16 @@ float shockwaves(float r, float g){
 float wings(vec2 q, float g){
   float th = atan(abs(q.x), q.y + 0.0001);
   float r = length(q);
-  float env = smoothstep(0.08, 0.3, th) * (1.0 - smoothstep(1.2, 1.5, th));
-  float len = mix(1.0, 0.3, smoothstep(0.28, 1.35, th));
-  float s = (r - 1.0) / len;
-  float along = smoothstep(0.0, 0.08, s) * (1.0 - smoothstep(0.7, 1.0, s));
-  float flow = r * 5.5 - t * 2.8;
-  float f1 = pow(0.5 + 0.5 * cos(th * 40.0 + 0.8 * sin(flow * 0.55 + th * 9.0) + 0.4 * flow), 4.0);
-  float f2 = pow(0.5 + 0.5 * cos(th * 23.0 - 0.9 * flow + 1.3), 3.0);
-  float pulse = 0.3 + 0.7 * pow(0.5 + 0.5 * sin(flow * 1.2 + th * 8.0), 2.0);
-  float body = smoothstep(0.5, 0.85, fbm(vec2(th * 3.5, r * 2.0 - t * 0.45)));
-  f1 = pow(f1, 1.8); f2 = pow(f2, 1.5);
-  return env * along * (f1 * 0.95 + f2 * 0.45 + body * 0.12) * pulse * smoothstep(0.24, 0.5, g);
+  float env = smoothstep(0.2, 0.34, th) * (1.0 - smoothstep(1.2, 1.36, th));
+  float a = clamp((th - 0.22) / 1.1, 0.0, 1.0);
+  float len = 1.12 * pow(sin(a * 3.14159), 0.62) + 0.04;
+  float s = (r - 1.02) / len;
+  float along = smoothstep(0.0, 0.07, s) * (1.0 - smoothstep(0.55, 1.0, s));
+  float flow = r * 4.2 - t * 2.6;
+  float f1 = pow(0.5 + 0.5 * cos(th * 58.0 + 0.9 * sin(flow * 0.6 + th * 8.0) + 0.5 * flow), 5.0);
+  float f2 = pow(0.5 + 0.5 * cos(th * 29.0 - 1.0 * flow + 1.3), 4.0);
+  float pulse = 0.25 + 0.75 * pow(0.5 + 0.5 * sin(flow * 1.15 + th * 9.0), 2.0);
+  return env * along * (f1 * 1.0 + f2 * 0.4) * pulse * smoothstep(0.22, 0.48, g);
 }
 
 // Komet: orb cahaya yang mengorbit cepat dengan ekor panjang.
@@ -263,19 +262,19 @@ vec3 holy(vec2 q){
   float g = grade;
   float d = max(r - 0.96, 0.0);
 
-  vec3 white = mix(vec3(1.0), c2, 0.3);
-  vec3 gold = mix(white, c3, 0.55);
-  vec3 tint = mix(white, c1, smoothstep(0.0, 0.95, d) * 0.7);
+  vec3 white = mix(vec3(1.0), c2, 0.35);
+  vec3 gold = mix(c3, vec3(1.0), 0.22);
+  vec3 tint = mix(c1, c2, 0.3 + 0.35 * smoothstep(0.0, 0.9, d));
 
   // 1. Kabut bercahaya yang mengalir naik (domain warping)
   vec2 p = vec2(q.x * 1.3, q.y * 0.85 - t * 0.3);
   vec2 w = vec2(fbm(p + vec2(0.0, t * 0.2)), fbm(p + vec2(5.2, 1.3) - vec2(t * 0.12, 0.0))) - 0.5;
   float body = fbm4(vec2((p.x + w.x * 1.6) * 1.1, (p.y + w.y * 1.6) * 0.9));
-  float mist = smoothstep(0.4, 0.82, body) * exp(-d * 2.9) * smoothstep(0.0, 0.12, d + 0.04);
-  float wisp = smoothstep(0.52, 0.85, fbm(q * 3.0 + w * 2.0 - vec2(0.0, t * 0.6))) * exp(-d * 4.0);
+  float mist = smoothstep(0.42, 0.84, body) * exp(-d * 3.6) * smoothstep(0.0, 0.12, d + 0.04);
+  float wisp = smoothstep(0.55, 0.86, fbm(q * 3.0 + w * 2.0 - vec2(0.0, t * 0.6))) * exp(-d * 4.6);
 
   // 2. Korona: garis cahaya di tepi foto + pendar lembut
-  float rim = exp(-d * 18.0) * 0.95 + exp(-d * 5.5) * 0.32;
+  float rim = exp(-d * 22.0) * 0.95 + exp(-d * 7.0) * 0.28;
 
   // 3. Sinar dewa, pusaran energi, cincin halo, gelombang kejut
   float rays = godRays(ang, r, g) * smoothstep(0.97, 1.05, r);
@@ -301,15 +300,15 @@ vec3 holy(vec2 q){
               +  orbLayer(q, 2.8, 0.12, 0.32, 3.0, 0.30 * dn) * 0.45) * pm;
   float stars = starField(q, g) * pm;
 
-  return tint * (rim * 0.9 + mist * 0.6 + wisp * 0.4)
-       + mix(white, c2, 0.4) * rays * (0.6 + 0.7 * g)
-       + mix(white, c1, 0.35) * vor * 0.95
+  return tint * (rim * 0.8 + mist * 0.55 + wisp * 0.35)
+       + mix(c2, white, 0.45) * rays * (0.75 + 0.7 * g)
+       + mix(c1, c2, 0.4) * vor * 0.9
        + gold * (r1 * 0.95 + r2 * 0.9 + r3 * 0.85 + ticks * 0.7)
-       + mix(white, c2, 0.25) * shock * 0.55
-       + mix(white, c3, 0.45) * wing * 0.85
-       + mix(white, gold, 0.4) * comet * 1.2
-       + mix(white, c3, 0.25) * parts * 0.75
-       + white * stars * 1.35;
+       + mix(c2, white, 0.35) * shock * 0.5
+       + mix(mix(c3, c1, 0.35), white, 0.35) * wing * 1.05
+       + mix(white, gold, 0.45) * comet * 1.2
+       + mix(c3, white, 0.45) * parts * 0.65
+       + white * stars * 1.3;
 }
 
 void main(){
