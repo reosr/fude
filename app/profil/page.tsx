@@ -324,12 +324,13 @@ export default function Profil() {
   const [memorizedWords, setMemorizedWords] = useState(0);
   const [totalXp, setTotalXp] = useState(0);
   const [isLoaded, setIsLoaded] = useState(false);
-const [isEditing, setIsEditing] = useState(false);
-const [portalReady, setPortalReady] = useState(false);
+  const [isEditing, setIsEditing] = useState(false);
+  const [portalReady, setPortalReady] = useState(false);
 
-useEffect(() => {
-  setPortalReady(true);
-}, []);  const [draftName, setDraftName] = useState(DEFAULT_PROFILE.name);
+  useEffect(() => {
+    setPortalReady(true);
+  }, []);
+  const [draftName, setDraftName] = useState(DEFAULT_PROFILE.name);
   const [draftPhotoSettings, setDraftPhotoSettings] =
   useState<ProfilePhotoSettings>({
     photoPositionX: 50,
@@ -979,7 +980,7 @@ useEffect(() => {
       </section>
 
       {/* EDIT CHARACTER MODAL */}
-      {isEditing && (
+{isEditing && portalReady && createPortal(
         <div
           className="fude-edit-backdrop fixed inset-0 z-[220] flex items-center justify-center overflow-y-auto bg-[#090B0E]/70 p-3 backdrop-blur-md sm:p-5"
           onClick={closeEditor}
