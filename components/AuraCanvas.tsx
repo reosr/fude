@@ -197,7 +197,10 @@ float shockwaves(float r, float g){
 // Tiap bulu bilah berisi: menipis dan runcing ke ujung, tepi menyala, tulang bulu terang, kilau mengalir.
 vec3 wingFeathers(float r, float beta, float b0, float b1, float n, float lenTop, float lenLow, float r0, float sw, float w0, float seed, float gain){
   if (r < r0) return vec3(0.0);
-  float br = beta + sw * (r - r0);
+  // Kepakan: lengkungan sayap membuka dan menutup pelan, ditambah goyangan halus.
+  float beat = 0.8 + 0.2 * sin(t * 1.35 + 0.5 * sin(t * 0.6));
+  float sway = 0.04 * sin(t * 1.15 + 1.1);
+  float br = beta + sw * beat * (r - r0) + sway;
   float db = (b1 - b0) / n;
   float u = (br - b0) / db;
   if (u < 0.0 || u >= n) return vec3(0.0);
@@ -205,13 +208,17 @@ vec3 wingFeathers(float r, float beta, float b0, float b1, float n, float lenTop
   float loc = fract(u) - 0.5;
   float k = (idx + 0.5) / n;            // 0 = dekat puncak, 1 = dekat pangkal bawah
   float hv = hash(vec2(idx + seed, seed * 3.7));
-  // Bulu terpanjang di bagian atas-tengah sayap; pendek di puncak dan dekat pangkal bawah.
-  float L = (lenTop + (lenLow - lenTop) * k) * (0.75 + 0.55 * sin(k * 3.14159)) * (0.88 + 0.24 * hv);
+  // Bulu terpanjang di bagian atas-tengah sayap; pendek di pucuk dan dekat pangkal bawah.
+  // Panjang tiap bulu ikut bernapas pelan bergantian.
+  float breathe = 1.0 + 0.07 * sin(t * 2.1 + idx * 0.9 + seed);
+  float L = (lenTop + (lenLow - lenTop) * k) * (0.75 + 0.55 * sin(k * 3.14159)) * (0.88 + 0.24 * hv) * breathe;
   float tp = (r - r0) / max(L, 0.001);
   if (tp > 1.0) return vec3(0.0);
   float inLen = smoothstep(0.0, 0.08, tp) * (1.0 - smoothstep(0.94, 1.0, tp));
   float hw = w0 * (1.0 - tp * 0.92) * (0.45 + 0.55 * smoothstep(0.0, 0.2, tp));
   hw = min(hw, 0.48 * db * r);
+  // Ujung bulu bergetar lembut ke kiri-kanan.
+  loc += 0.07 * tp * tp * sin(t * 2.6 + idx * 1.4 + seed * 1.7);
   float ad = abs(loc) * db * r;
   float body = 1.0 - smoothstep(hw * 0.5, hw, ad);
   float rim = exp(-pow((ad - hw * 0.9) / (hw * 0.22 + 0.003), 2.0));
