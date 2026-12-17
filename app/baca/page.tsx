@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useMemo, useRef } from "react";
 import Link from "next/link";
-import { Play, Square, User, BookOpen, CheckCircle2, Check } from "lucide-react";
+import { Play, Square, User, BookOpen, CheckCircle2, Check, ArrowUpRight } from "lucide-react";
 import BackButton from "@/components/BackButton";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import storyIndex from "../../data/story-index.json";
@@ -13,6 +13,7 @@ import type { StoryDetail } from "../../data/story-types";
 import { completeReadingStory, useStudyProgress } from "@/lib/study-progress";
 import JapaneseReading from "@/components/JapaneseReading";
 import SlidingTabs from "@/components/SlidingTabs";
+import "../profil/fude-profile-themes.css";
 
 // Pilihan tampilan teks. Disimpan per browser supaya tidak perlu diatur ulang.
 type DisplayPrefs = {
@@ -245,7 +246,7 @@ export default function Baca() {
 
   if (isStoryLoading) {
     return (
-      <div className="fude-reading-page flex min-h-[50vh] items-center justify-center text-[#A3A099]">
+      <div className="fude-reading-page flex min-h-[50vh] items-center justify-center text-sm font-semibold tracking-wider text-[rgb(var(--fp-muted))]">
         Memuat cerita...
       </div>
     );
@@ -269,82 +270,126 @@ export default function Baca() {
 
     // Senada dengan chip tonal pada SlidingTabs, tapi ini sakelar (bisa nyala bersama filter level).
     const unreadChipClass =
-      "inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-2.5 py-1.5 text-[11px] font-semibold transition-colors duration-300 motion-reduce:transition-none sm:px-3 sm:text-xs " +
+      "inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-[11px] font-bold transition-colors duration-300 motion-reduce:transition-none sm:text-xs " +
       (unreadOnly
-        ? "border-[var(--fude-secondary)]/60 bg-[var(--fude-secondary)]/15 text-[var(--fude-secondary-text,var(--fude-secondary))]"
-        : "border-[var(--fude-border)] text-[var(--fude-text-muted)] hover:text-[var(--fude-text)]");
+        ? "border-[rgb(var(--fp-gold)/0.55)] bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
+        : "border-[rgb(var(--fp-line)/0.14)] text-[rgb(var(--fp-muted))] hover:border-[rgb(var(--fp-gold)/0.4)] hover:text-[rgb(var(--fp-text))]");
 
     return (
-      <div className="fude-reading-page space-y-8 pb-28">
-        <div>
-          <h2 className="text-3xl font-bold text-[#EAE6DD]">Latihan Baca</h2>
-          <p className="text-[#A3A099] text-sm mt-1">
-            Pilih cerita atau percakapan sesuai levelmu.
-          </p>
-        </div>
+      <div className="fude-reading-page relative max-w-5xl mx-auto space-y-6 pb-28">
+        {/* HEADER */}
+        <header className="flex items-end justify-between gap-4 px-1">
+          <div>
+            <p className="text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">
+              FUDE • ARSIP CERITA
+            </p>
+            <h1 className="mt-1 flex flex-wrap items-baseline gap-x-3 text-2xl font-black text-[rgb(var(--fp-text))] md:text-3xl">
+              <span className="font-serif leading-none">読み物</span>
+              <span>Latihan Baca</span>
+            </h1>
+            <p className="mt-1 text-xs tracking-wider text-[rgb(var(--fp-dim))]">
+              PILIH CERITA ATAU PERCAKAPAN SESUAI LEVELMU
+            </p>
+          </div>
 
-        <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter cerita">
-          <SlidingTabs
-            variant="tonal"
-            options={levelOptions}
-            value={levelFilter}
-            onChange={setLevelFilter}
-          />
-          <span className="mx-1 h-4 w-px bg-[var(--fude-border)]" aria-hidden="true" />
-          <button
-            type="button"
-            aria-pressed={unreadOnly}
-            onClick={() => setUnreadOnly((value) => !value)}
-            className={unreadChipClass}
-          >
-            {unreadOnly && <Check size={12} strokeWidth={2.6} aria-hidden="true" />}
-            Belum dibaca
-          </button>
-        </div>
+          <div className="hidden shrink-0 items-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card))] px-4 py-2 sm:flex">
+            <span className="h-2 w-2 rounded-full bg-[rgb(var(--fp-accent))]" />
+            <span className="text-[10px] font-bold tracking-widest text-[rgb(var(--fp-gold-pale))]">
+              {storyIndex.length} CERITA
+            </span>
+          </div>
+        </header>
+
+        {/* FILTER */}
+        <section className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-4 md:p-5">
+          <div className="pointer-events-none absolute -right-10 -top-16 h-48 w-48 rounded-full bg-[rgb(var(--fp-accent)/0.08)] blur-3xl" />
+          <div className="relative flex flex-wrap items-center gap-x-3 gap-y-2" role="group" aria-label="Filter cerita">
+            <SlidingTabs
+              variant="tonal"
+              options={levelOptions}
+              value={levelFilter}
+              onChange={setLevelFilter}
+            />
+            <span className="mx-1 hidden h-4 w-px bg-[rgb(var(--fp-line)/0.12)] sm:block" aria-hidden="true" />
+            <button
+              type="button"
+              aria-pressed={unreadOnly}
+              onClick={() => setUnreadOnly((value) => !value)}
+              className={unreadChipClass}
+            >
+              {unreadOnly && <Check size={12} strokeWidth={2.6} aria-hidden="true" />}
+              Belum dibaca
+            </button>
+          </div>
+        </section>
 
         {storyLoadError && (
-          <p className="text-sm text-red-400">
+          <p className="rounded-2xl border border-[rgb(var(--fp-accent)/0.35)] bg-[rgb(var(--fp-card))] p-4 text-sm text-[rgb(var(--fp-gold-pale))]">
             Gagal memuat cerita. Silakan coba pilih cerita lagi.
           </p>
         )}
 
         {visibleStories.length === 0 ? (
-          <p className="rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-6 text-sm text-[#A3A099]">
+          <p className="rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-6 text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
             Tidak ada cerita yang cocok dengan filter ini. Ubah level atau matikan &quot;Belum dibaca&quot;.
           </p>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {visibleStories.map((story) => (
-              <button
-                key={story.id}
-                onClick={() => openStory(story.id)}
-                className="relative flex flex-col items-start p-5 rounded-2xl border bg-[#1E1D1B] border-[#33312E] hover:border-[#C93438] transition-all text-left group h-full min-h-[160px]"
-              >
-                <div className="flex flex-wrap justify-between items-center gap-2 w-full mb-3">
-                  <span className="text-xs font-bold px-2 py-0.5 rounded bg-[#C93438]/20 text-[#C93438]">
-                    Tingkat {story.level}
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {visibleStories.map((story) => {
+              const done = studyProgress.completedStories.includes(story.id);
+              return (
+                <button
+                  key={story.id}
+                  onClick={() => openStory(story.id)}
+                  className="group relative flex h-full min-h-[176px] flex-col overflow-hidden rounded-[24px] border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-5 text-left transition-all duration-500 hover:-translate-y-0.5 hover:border-[rgb(var(--fp-gold)/0.55)] hover:shadow-[0_18px_50px_rgba(0,0,0,0.35),0_0_34px_rgb(var(--fp-gold)/0.16)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+                  style={{
+                    backgroundImage:
+                      "linear-gradient(140deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 55%, rgb(var(--fp-card-deep)))",
+                  }}
+                >
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute -right-1 -top-5 select-none font-serif text-[96px] leading-none text-[rgb(var(--fp-gold)/0.08)] transition-colors duration-500 group-hover:text-[rgb(var(--fp-gold)/0.15)]"
+                  >
+                    読
                   </span>
-                  <div className="flex flex-wrap items-center gap-1.5">
-                    {studyProgress.completedStories.includes(story.id) && (
-                      <span className="inline-flex items-center gap-1 text-[9px] font-bold text-[#8ED8B4]">
-                        <CheckCircle2 size={11} /> Selesai dibaca
-                      </span>
-                    )}
-                    {story.isNatural && (
-                      <span className="text-[10px] font-bold text-[#B8860B] bg-[#B8860B]/10 px-2 py-0.5 rounded border border-[#B8860B]/30">
-                        Alami
-                      </span>
-                    )}
+
+                  <div className="relative flex w-full flex-wrap items-center justify-between gap-2">
+                    <span className="rounded-full border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] px-3 py-1 text-[10px] font-black tracking-[0.18em] text-[rgb(var(--fp-gold-bright))]">
+                      TINGKAT {story.level}
+                    </span>
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {done && (
+                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[rgb(var(--fp-success))]">
+                          <CheckCircle2 size={11} /> Selesai
+                        </span>
+                      )}
+                      {story.isNatural && (
+                        <span className="rounded-full border border-[rgb(var(--fp-accent)/0.35)] bg-[rgb(var(--fp-accent)/0.12)] px-2 py-0.5 text-[10px] font-bold text-[rgb(var(--fp-gold-pale))]">
+                          Alami
+                        </span>
+                      )}
+                    </div>
                   </div>
-                </div>
-                <h3 className="font-bold text-lg text-[#EAE6DD] group-hover:text-[#C93438] transition-colors mb-2">
-                  {story.title}
-                </h3>
-                <p className="text-xs text-[#A3A099] line-clamp-2 mt-auto">
-                  {story.previewId}
-                </p>
-              </button>
-            ))}
+
+                  <h3 className="relative mt-4 text-lg font-bold leading-snug text-[rgb(var(--fp-text))] transition-colors duration-300 group-hover:text-[rgb(var(--fp-gold-bright))]">
+                    {story.title}
+                  </h3>
+                  <p className="relative mt-2 line-clamp-2 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+                    {story.previewId}
+                  </p>
+
+                  <div className="relative mt-auto flex w-full items-center justify-between pt-5">
+                    <span className="text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-dim))]">
+                      BACA CERITA
+                    </span>
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[rgb(var(--fp-gold)/0.45)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-gold-bright))] transition duration-300 group-hover:bg-[rgb(var(--fp-gold))] group-hover:text-[rgb(var(--fp-card-deep))]">
+                      <ArrowUpRight size={15} />
+                    </span>
+                  </div>
+                </button>
+              );
+            })}
           </div>
         )}
       </div>
@@ -363,7 +408,7 @@ export default function Baca() {
 
   return (
     <div className="fude-reading-page max-w-5xl mx-auto space-y-6 pb-28">
-      <div className="flex items-center justify-end gap-3">
+      <div className="flex items-center justify-between gap-3">
         <BackButton
           label="Kembali"
           onClick={() => {
@@ -374,43 +419,58 @@ export default function Baca() {
           }}
         />
 
-        <div className="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
-          <BookOpen size={13} className="text-[#B8860B]" />
-          <span>Level {selectedStory.level}</span>
+        <div className="inline-flex shrink-0 items-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-card))] px-3.5 py-2 text-[11px] font-bold tracking-wider text-[rgb(var(--fp-gold-pale))] sm:text-xs">
+          <BookOpen size={13} className="text-[rgb(var(--fp-gold-bright))]" />
+          <span>Tingkat {selectedStory.level}</span>
         </div>
       </div>
 
       {/* JUDUL + INFO RINGKAS */}
-      <div className="border-b border-[#33312E] pb-6">
+      <section
+        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.18), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.10), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)",
+        }}
+      >
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute right-4 top-3 select-none font-serif text-[96px] leading-none text-[rgb(var(--fp-gold)/0.10)] md:text-[120px]"
+        >
+          読
+        </span>
+
         {(selectedStory.isNatural || isStoryCompleted) && (
-          <div className="mb-3 flex flex-wrap items-center gap-2">
+          <div className="relative mb-3 flex flex-wrap items-center gap-2">
             {selectedStory.isNatural && (
-              <span className="text-[10px] font-bold text-[#B8860B] bg-[#B8860B]/10 px-2 py-0.5 rounded border border-[#B8860B]/30">
+              <span className="rounded-full border border-[rgb(var(--fp-accent)/0.4)] bg-[rgb(var(--fp-accent)/0.12)] px-2.5 py-0.5 text-[10px] font-bold text-[rgb(var(--fp-gold-pale))]">
                 Kecepatan alami
               </span>
             )}
             {isStoryCompleted && (
-              <span className="inline-flex items-center gap-1 rounded border border-[#269B70]/30 bg-[#269B70]/10 px-2 py-0.5 text-[10px] font-bold text-[#8ED8B4]">
+              <span className="inline-flex items-center gap-1 rounded-full border border-[rgb(var(--fp-success-border)/0.4)] bg-[rgb(var(--fp-success-card))] px-2.5 py-0.5 text-[10px] font-bold text-[rgb(var(--fp-success))]">
                 <CheckCircle2 size={11} /> Selesai dibaca
               </span>
             )}
           </div>
         )}
-        <h2 className="text-3xl font-bold text-[#EAE6DD] leading-tight">{selectedStory.title}</h2>
-        <p className="mt-2 text-sm text-[#A3A099]">
+        <h2 className="relative text-3xl font-bold leading-tight text-[rgb(var(--fp-text))] md:text-4xl">
+          {selectedStory.title}
+        </h2>
+        <p className="relative mt-2 text-sm text-[rgb(var(--fp-muted))]">
           {totalSentences} kalimat, perkiraan {estimatedMinutes} menit baca
         </p>
-      </div>
+      </section>
 
       {/* BAR KONTROL: tetap terlihat saat scroll */}
-      <div className="sticky top-16 md:top-3 z-30 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl border border-[#33312E] bg-[#1E1D1B]/90 px-3 py-2.5 shadow-lg backdrop-blur-md">
+      <div className="sticky top-16 md:top-3 z-30 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card)/0.92)] px-3 py-2.5 shadow-[0_12px_36px_rgba(0,0,0,0.35)] backdrop-blur-md">
         <button
           type="button"
           onClick={playAll}
-          className={`px-4 py-2 text-sm font-bold whitespace-nowrap ${
+          className={`px-4 py-2 text-sm font-bold whitespace-nowrap transition-colors duration-300 ${
             isPlaying
-              ? "flex items-center justify-center gap-2 rounded-full bg-[#33312E] text-[#EAE6DD]"
-              : "fude-btn"
+              ? "flex items-center justify-center gap-2 rounded-full border border-[rgb(var(--fp-line)/0.14)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-text))]"
+              : "flex items-center justify-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.55)] bg-[rgb(var(--fp-gold)/0.16)] text-[rgb(var(--fp-gold-bright))] hover:bg-[rgb(var(--fp-gold)/0.26)]"
           }`}
         >
           {isPlaying ? <Square size={16} fill="currentColor" /> : <Play size={16} fill="currentColor" />}
@@ -419,7 +479,7 @@ export default function Baca() {
 
         <div className="flex min-w-[9rem] flex-1 items-center gap-2">
           <div
-            className="h-1.5 flex-1 overflow-hidden rounded-full bg-[#33312E]"
+            className="h-1.5 flex-1 overflow-hidden rounded-full bg-[rgb(var(--fp-track))]"
             role="progressbar"
             aria-label="Posisi kalimat yang sedang diputar"
             aria-valuemin={0}
@@ -427,11 +487,11 @@ export default function Baca() {
             aria-valuenow={activeIndex === null ? 0 : activeIndex + 1}
           >
             <div
-              className="h-full rounded-full bg-[#C93438] transition-[width] duration-500 motion-reduce:transition-none"
+              className="h-full rounded-full bg-[rgb(var(--fp-gold-bright))] transition-[width] duration-500 motion-reduce:transition-none"
               style={{ width: `${progressPercent}%` }}
             />
           </div>
-          <span className="whitespace-nowrap text-[11px] tabular-nums text-[#A3A099]">
+          <span className="whitespace-nowrap text-[11px] tabular-nums text-[rgb(var(--fp-muted))]">
             {activeIndex === null
               ? `${totalSentences} kalimat`
               : `Kalimat ${activeIndex + 1} / ${totalSentences}`}
@@ -452,10 +512,10 @@ export default function Baca() {
                 aria-pressed={on}
                 onClick={() => toggleDisplay(key)}
                 className={
-                  "inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-bold transition-colors " +
+                  "inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-bold transition-colors duration-300 " +
                   (on
-                    ? "border-[#B8860B]/50 bg-[#B8860B]/15 text-[#D9B66D]"
-                    : "border-[#33312E] text-[#8E8B84] hover:border-[#4A4742]")
+                    ? "border-[rgb(var(--fp-gold)/0.55)] bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
+                    : "border-[rgb(var(--fp-line)/0.14)] text-[rgb(var(--fp-dim))] hover:border-[rgb(var(--fp-gold)/0.4)] hover:text-[rgb(var(--fp-text))]")
                 }
               >
                 {on && <Check size={11} strokeWidth={2.6} aria-hidden="true" />}
@@ -467,8 +527,22 @@ export default function Baca() {
       </div>
 
       {/* ISI CERITA */}
-      <div className="bg-[#1E1D1B]/80 backdrop-blur-md border border-[#33312E] rounded-3xl p-2 md:p-4 shadow-xl">
-        <div className="flex flex-col gap-1">
+      <section
+        className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] p-2 shadow-xl md:p-4"
+        style={{
+          backgroundImage:
+            "linear-gradient(160deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 42%, rgb(var(--fp-card-deep)))",
+        }}
+      >
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute right-3 top-8 hidden select-none font-serif text-[140px] leading-none text-[rgb(var(--fp-gold)/0.045)] md:block"
+          style={{ writingMode: "vertical-rl" }}
+        >
+          物語
+        </span>
+
+        <div className="relative flex flex-col gap-1">
           {selectedStory.sentences.map((s, i) => {
             const isNarrator = s.speaker === "Narator";
             const isActive = activeIndex === i;
@@ -486,7 +560,7 @@ export default function Baca() {
                 aria-current={isActive ? "true" : undefined}
                 style={{ borderLeftColor: accent }}
                 className={`group flex scroll-mt-28 flex-col items-start gap-3 rounded-l-sm rounded-r-xl border-l-[3px] px-4 py-2 transition-[background-color,opacity] duration-300 motion-reduce:transition-none md:flex-row md:gap-4 ${
-                  isActive ? "bg-[#C93438]/15" : "hover:bg-[#262523]"
+                  isActive ? "bg-[rgb(var(--fp-gold)/0.11)]" : "hover:bg-[rgb(var(--fp-card-raised)/0.65)]"
                 } ${isDimmed ? "opacity-40" : ""}`}
               >
                 <AudioButton
@@ -519,18 +593,18 @@ export default function Baca() {
                     romaji={s.romaji}
                     translation={s.id}
                     contentClassName={`block text-xl md:text-2xl font-mincho leading-[2] ${
-                      isNarrator ? "text-[#C9C4BA]" : "text-[#EAE6DD]"
-                    } [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B] ${display.furigana ? "" : "[&_rt]:!hidden"}`}
+                      isNarrator ? "text-[rgb(var(--fp-muted))]" : "text-[rgb(var(--fp-text))]"
+                    } [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold-bright))] ${display.furigana ? "" : "[&_rt]:!hidden"}`}
                     kanaClassName={
                       display.kana
-                        ? "mt-1 font-mincho text-sm md:text-base leading-relaxed text-[#D6AD4F]"
+                        ? "mt-1 font-mincho text-sm md:text-base leading-relaxed text-[rgb(var(--fp-gold-soft))]"
                         : "!hidden"
                     }
                     romajiClassName={
-                      display.romaji ? "mt-1 text-sm text-[#B8860B] italic" : "!hidden"
+                      display.romaji ? "mt-1 text-sm text-[rgb(var(--fp-gold))] italic" : "!hidden"
                     }
                     translationClassName={
-                      display.translation ? "mt-1 text-sm text-[#A3A099] leading-snug" : "!hidden"
+                      display.translation ? "mt-1 text-sm text-[rgb(var(--fp-muted))] leading-snug" : "!hidden"
                     }
                   />
                 </div>
@@ -538,52 +612,69 @@ export default function Baca() {
             );
           })}
         </div>
-      </div>
+      </section>
 
       {/* TANDAI SELESAI */}
-      <div className="flex flex-col gap-3 rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
-        <div>
-          <p className="text-sm font-bold text-[#EAE6DD]">
-            {isStoryCompleted ? "Cerita sudah selesai dibaca" : "Sudah selesai membaca cerita ini?"}
-          </p>
-          <p className="mt-1 text-xs leading-relaxed text-[#A3A099]">
-            Tandai setelah selesai membaca seluruh isi cerita. Catatan ini hanya menyimpan progres membaca.
-          </p>
+      <section className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-5 md:p-6">
+        <div className="pointer-events-none absolute -left-12 -top-16 h-44 w-44 rounded-full bg-[rgb(var(--fp-gold)/0.07)] blur-3xl" />
+        <div className="relative flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="text-sm font-bold text-[rgb(var(--fp-text))]">
+              {isStoryCompleted ? "Cerita sudah selesai dibaca" : "Sudah selesai membaca cerita ini?"}
+            </p>
+            <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+              Tandai setelah selesai membaca seluruh isi cerita. Catatan ini hanya menyimpan progres membaca.
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => completeReadingStory(selectedStory.id)}
+            disabled={isStoryCompleted}
+            className={
+              "inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bold transition-colors duration-300 " +
+              (isStoryCompleted
+                ? "cursor-default border-[rgb(var(--fp-success-border)/0.4)] bg-[rgb(var(--fp-success-card))] text-[rgb(var(--fp-success))]"
+                : "border-[rgb(var(--fp-gold)/0.5)] bg-[rgb(var(--fp-gold)/0.14)] text-[rgb(var(--fp-gold-bright))] hover:bg-[rgb(var(--fp-gold)/0.24)]")
+            }
+          >
+            <CheckCircle2 size={15} />
+            {isStoryCompleted ? "Sudah ditandai selesai" : "Tandai selesai dibaca"}
+          </button>
         </div>
-        <button
-          type="button"
-          onClick={() => completeReadingStory(selectedStory.id)}
-          disabled={isStoryCompleted}
-          className={"inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bold transition-colors " + (
-            isStoryCompleted
-              ? "cursor-default border-[#269B70]/30 bg-[#269B70]/10 text-[#8ED8B4]"
-              : "border-[#B8860B]/40 bg-[#B8860B]/10 text-[#D9B66D] hover:bg-[#B8860B]/20"
-          )}
-        >
-          <CheckCircle2 size={15} />
-          {isStoryCompleted ? "Sudah ditandai selesai" : "Tandai selesai dibaca"}
-        </button>
-      </div>
+      </section>
 
       {/* LANGKAH LANJUTAN: setelah cerita selesai dibaca */}
       {relatedPracticalCategory && (
-        <div className="flex flex-col gap-3 rounded-2xl border border-[#B8860B]/30 bg-[#1E1D1B]/80 p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
-          <div>
-            <p className="text-xs font-bold text-[#B8860B]">Latihan situasi nyata</p>
-            <p className="mt-1 text-sm font-semibold text-[#EAE6DD]">
-              Lanjutkan dengan ungkapan: {relatedPracticalCategory.label}
-            </p>
-            <p className="mt-1 text-xs leading-relaxed text-[#A3A099]">
-              Pelajari pilihan kalimat dan respons yang digunakan dalam situasi serupa.
-            </p>
-          </div>
-          <Link
-            href={relatedPracticalCategory.href}
-            className="inline-flex shrink-0 items-center justify-center rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-4 py-2.5 text-xs font-bold text-[#D9B66D] transition-colors hover:bg-[#B8860B]/20"
+        <section
+          className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold)/0.35)] bg-gradient-to-r from-[rgb(var(--fp-card-raised))] to-[rgb(var(--fp-card-deep))] p-5 md:p-6"
+        >
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-2 -top-5 select-none font-serif text-[92px] leading-none text-[rgb(var(--fp-gold)/0.08)]"
           >
-            Buka Ungkapan Praktis
-          </Link>
-        </div>
+            話
+          </span>
+          <div className="relative flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p className="text-[10px] font-bold tracking-[0.25em] text-[rgb(var(--fp-gold))]">
+                LATIHAN SITUASI NYATA
+              </p>
+              <p className="mt-1 text-sm font-semibold text-[rgb(var(--fp-text))]">
+                Lanjutkan dengan ungkapan: {relatedPracticalCategory.label}
+              </p>
+              <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+                Pelajari pilihan kalimat dan respons yang digunakan dalam situasi serupa.
+              </p>
+            </div>
+            <Link
+              href={relatedPracticalCategory.href}
+              className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl border border-[rgb(var(--fp-gold)/0.5)] bg-[rgb(var(--fp-gold)/0.14)] px-4 py-2.5 text-xs font-bold text-[rgb(var(--fp-gold-bright))] transition-colors duration-300 hover:bg-[rgb(var(--fp-gold)/0.24)]"
+            >
+              Buka Ungkapan Praktis
+              <ArrowUpRight size={14} />
+            </Link>
+          </div>
+        </section>
       )}
     </div>
   );
