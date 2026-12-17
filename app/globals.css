@@ -887,33 +887,40 @@ html[data-fude-theme="kinpaku"] {
 }
 
 
-html[data-fude-theme="kitsune"] {
-  /* palet kitsune — dipakai komponen global */
-  --fude-page-bg:#170F22;
-  --fude-surface:#21172E;
-  --fude-surface-deep:#1C1327;
-  --fude-surface-alt:#281C38;
-  --fude-text:#FBF6FD;
-  --fude-primary:#EB5230;
-  --fude-primary-strong:#BE3E27;
-  --fude-secondary:#BC92DB;
-  --fude-gradient-start:#582C3A;
-  --fude-gradient-mid:#EB5230;
-  --fude-gradient-end:#BC92DB;
-  --fude-orb-primary:#EB5230;
-  --fude-orb-secondary:#5E4C6C;
-  --fude-orb-tertiary:#BC92DB;
-  --fude-hero-glow:rgba(235,82,48,0.20);
-  --fude-secondary-glow:rgba(188,146,219,0.10);
-  --fude-hero-start:#191126;
-
-  --fude-surface-card:#21172E;
-  --fude-surface-nav:#1C1327;
-  --fude-surface-raised:#281C38;
-  --fude-border:#6A5070;
-  --fude-text-muted:#B4AAB7;
-  --fude-text-subtle:#8A808E;
-  --fude-pattern:rgba(188,146,219,0.10);
+/* Kitsune */
+:root[data-fude-theme="kitsune"] {
+  --fp-bg: 23 15 34;
+  --fp-hero-base: 25 17 38;
+  --fp-hero-start: 88 44 58;
+  --fp-card: 33 23 46;
+  --fp-card-deep: 28 19 39;
+  --fp-card-raised: 40 28 56;
+  --fp-card-a: 46 34 58;
+  --fp-card-b: 50 30 50;
+  --fp-card-c: 43 30 56;
+  --fp-track: 68 54 82;
+  --fp-btn: 72 58 87;
+  --fp-btn-hover: 94 80 107;
+  --fp-input-border: 106 80 112;
+  --fp-accent: 235 82 48;
+  --fp-accent-deep: 190 62 39;
+  --fp-on-accent: 23 15 34;
+  --fp-gold: 188 146 219;
+  --fp-gold-bright: 226 174 252;
+  --fp-gold-soft: 216 165 244;
+  --fp-gold-pale: 240 212 255;
+  --fp-gold-dark: 94 76 108;
+  --fp-text: 251 246 253;
+  --fp-muted: 180 170 183;
+  --fp-dim: 138 128 142;
+  --fp-info: 143 184 232;
+  --fp-info-border: 120 150 190;
+  --fp-info-card: 32 28 46;
+  --fp-success: 150 219 192;
+  --fp-success-border: 120 176 158;
+  --fp-success-card: 30 36 40;
+  --fp-line: 255 255 255;
+  --fp-inset: 0 0 0;
 }
 
 
