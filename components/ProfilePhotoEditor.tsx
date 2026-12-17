@@ -1,10 +1,9 @@
-
 "use client";
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import type { KeyboardEvent, PointerEvent } from "react";
-import { ZoomIn, Move, RotateCcw, Camera } from "lucide-react";
+import type { CSSProperties, KeyboardEvent, PointerEvent } from "react";
+import { ZoomIn, Move, RotateCcw, Camera, Minus, Plus } from "lucide-react";
 import { getProfilePhotoLayout } from "@/lib/profile-photo-layout";
 
 export interface ProfilePhotoSettings {
@@ -22,6 +21,83 @@ interface Props {
 }
 
 const clamp = (value: number) => Math.max(0, Math.min(100, value));
+const MIN_ZOOM = 1;
+const MAX_ZOOM = 3;
+const ZOOM_STEP = 0.05;
+
+// Slider zoom, cincin orbit, dan spinner. Semua animasi hanya transform/opacity
+// supaya ringan dan ikut berhenti saat pengguna memilih reduced motion.
+const PHOTO_EDITOR_CSS = `
+@keyframes fpe-orbit { to { transform: rotate(360deg); } }
+@keyframes fpe-spin { to { transform: rotate(360deg); } }
+@keyframes fpe-pop { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: none; } }
+.fpe-orbit { animation: fpe-orbit 22s linear infinite; }
+.fpe-spin { animation: fpe-spin 0.8s linear infinite; }
+.fpe-pop { animation: fpe-pop 0.35s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.fpe-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 22px;
+  background: transparent;
+  cursor: pointer;
+  outline: none;
+}
+.fpe-range:disabled { cursor: default; opacity: 0.5; }
+.fpe-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    rgb(var(--fp-accent)) 0%,
+    rgb(var(--fp-gold-bright)) var(--fpe-zoom, 0%),
+    rgb(var(--fp-track)) var(--fpe-zoom, 0%)
+  );
+}
+.fpe-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 18px;
+  width: 18px;
+  margin-top: -6px;
+  border-radius: 999px;
+  background: rgb(var(--fp-gold-bright));
+  border: 3px solid rgb(var(--fp-bg));
+  box-shadow: 0 0 0 1px rgb(var(--fp-gold) / 0.65), 0 2px 8px rgb(0 0 0 / 0.35);
+  transition: transform 0.15s ease;
+}
+.fpe-range:hover::-webkit-slider-thumb,
+.fpe-range:focus-visible::-webkit-slider-thumb { transform: scale(1.15); }
+.fpe-range:active::-webkit-slider-thumb { transform: scale(1.22); }
+.fpe-range::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgb(var(--fp-track));
+}
+.fpe-range::-moz-range-progress {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgb(var(--fp-accent)), rgb(var(--fp-gold-bright)));
+}
+.fpe-range::-moz-range-thumb {
+  height: 18px;
+  width: 18px;
+  border-radius: 999px;
+  background: rgb(var(--fp-gold-bright));
+  border: 3px solid rgb(var(--fp-bg));
+  box-shadow: 0 0 0 1px rgb(var(--fp-gold) / 0.65), 0 2px 8px rgb(0 0 0 / 0.35);
+  transition: transform 0.15s ease;
+}
+.fpe-range:hover::-moz-range-thumb,
+.fpe-range:focus-visible::-moz-range-thumb { transform: scale(1.15); }
+.fpe-range:active::-moz-range-thumb { transform: scale(1.22); }
+@media (prefers-reduced-motion: reduce) {
+  .fpe-orbit { animation: none; }
+  .fpe-pop { animation: none; }
+  .fpe-range::-webkit-slider-thumb,
+  .fpe-range::-moz-range-thumb { transition: none; }
+}
+`;
 
 export default function ProfilePhotoEditor({
   photoSrc,
@@ -41,6 +117,7 @@ export default function ProfilePhotoEditor({
 
   const [previewSize, setPreviewSize] = useState(240);
   const [ready, setReady] = useState(false);
+  const [dragging, setDragging] = useState(false);
 
   const previewRef = useRef<HTMLDivElement>(null);
 
@@ -135,6 +212,7 @@ export default function ProfilePhotoEditor({
     didDragRef.current = false;
     event.currentTarget.setPointerCapture(event.pointerId);
 
+    setDragging(true);
     dragRef.current = {
       id: event.pointerId,
       x: event.clientX,
@@ -198,6 +276,7 @@ export default function ProfilePhotoEditor({
       }
       dragRef.current = null;
     }
+    setDragging(false);
   }
 
   function handlePreviewClick() {
@@ -226,14 +305,28 @@ export default function ProfilePhotoEditor({
     });
   }
 
+  function nudgeZoom(delta: number) {
+    if (!ready) return;
+    const next = Math.max(
+      MIN_ZOOM,
+      Math.min(MAX_ZOOM, Math.round((settings.photoZoom + delta) * 100) / 100)
+    );
+    updateSettings({ ...settings, photoZoom: next });
+  }
+
+  const zoomPercent = Math.round(settings.photoZoom * 100);
+  const zoomFill = ((settings.photoZoom - MIN_ZOOM) / (MAX_ZOOM - MIN_ZOOM)) * 100;
+
   return (
     <div className="mb-6">
-      <div className="flex items-center justify-between mb-4">
+      <style>{PHOTO_EDITOR_CSS}</style>
+
+      <div className="flex items-center justify-between gap-3 mb-4">
         <div>
-          <h4 className="text-sm font-bold text-[#EAE6DD]">
+          <h4 className="text-sm font-bold text-[rgb(var(--fp-text))]">
             Foto Profil
           </h4>
-          <p className="text-xs text-[#A3A099] mt-1">
+          <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
             Atur posisi dan pembesaran foto.
           </p>
         </div>
@@ -241,117 +334,175 @@ export default function ProfilePhotoEditor({
         <button
           type="button"
           onClick={onChoosePhoto}
-          className="flex items-center gap-2 px-3 py-2 rounded-xl bg-[#262523] border border-[#44413D] text-xs font-bold text-[#EAE6DD] hover:border-[#B8860B]"
+          className="group flex shrink-0 items-center gap-2 rounded-xl border border-[rgb(var(--fp-input-border)/0.8)] bg-[rgb(var(--fp-btn))] px-3.5 py-2.5 text-xs font-bold text-[rgb(var(--fp-text))] transition duration-200 hover:-translate-y-0.5 hover:border-[rgb(var(--fp-gold)/0.7)] hover:bg-[rgb(var(--fp-btn-hover))] active:translate-y-0 active:scale-[0.98]"
         >
-          <Camera size={14} />
+          <Camera
+            size={14}
+            className="transition-transform duration-200 group-hover:-rotate-6 group-hover:scale-110"
+          />
           Ganti Foto
         </button>
       </div>
 
-      <div
-        ref={previewRef}
-        role="button"
-        tabIndex={0}
-        aria-label={imageUrl ? "Klik untuk mengganti foto profil, atau geser untuk mengatur posisi" : "Klik untuk memilih foto profil"}
-        title="Klik untuk memilih atau mengganti foto"
-        className="group relative mx-auto w-full max-w-[240px] aspect-square overflow-hidden rounded-full border-2 border-[#B8860B]/60 bg-[#121110] cursor-pointer hover:border-[#D9B66D] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#D9B66D] touch-none"
-        onClick={handlePreviewClick}
-        onKeyDown={handlePreviewKeyDown}
-        onPointerDown={handlePointerDown}
-        onPointerMove={handlePointerMove}
-        onPointerUp={handlePointerUp}
-        onPointerCancel={handlePointerUp}
-      >
-        {imageUrl && (
-          <Image
-            src={imageUrl}
-            alt="Preview foto profil"
-            width={imageSize.width || 1}
-            height={imageSize.height || 1}
-            unoptimized
-            draggable={false}
-            onLoad={(event) => {
-              setImageSize({
-                width: event.currentTarget.naturalWidth,
-                height: event.currentTarget.naturalHeight,
-              });
-              setReady(true);
-            }}
-            className="absolute max-w-none pointer-events-none"
-            style={
-              layout
-                ? {
-                    width: layout.width,
-                    height: layout.height,
-                    left: layout.left,
-                    top: layout.top,
-                  }
-                : { visibility: "hidden" }
-            }
-          />
-        )}
+      <div className="relative mx-auto w-full max-w-[244px]">
+        <span
+          aria-hidden="true"
+          className="fpe-orbit pointer-events-none absolute -inset-3 rounded-full border border-dashed border-[rgb(var(--fp-gold)/0.3)]"
+        />
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute -inset-6 rounded-full bg-[radial-gradient(circle_at_50%_50%,rgb(var(--fp-accent)/0.14),transparent_68%)]"
+        />
 
-        {!imageUrl && (
-          <div className="absolute inset-0 flex flex-col items-center justify-center text-[#817A73] gap-2">
-            <Camera size={28} />
-            <span className="text-xs">Ketuk untuk memilih foto</span>
+        <div className="relative rounded-full bg-[linear-gradient(135deg,rgb(var(--fp-gold-bright)/0.9),rgb(var(--fp-accent)/0.55),rgb(var(--fp-gold)/0.8))] p-[2px] shadow-[0_10px_30px_rgb(0_0_0/0.35)]">
+          <div
+            ref={previewRef}
+            role="button"
+            tabIndex={0}
+            aria-label={imageUrl ? "Klik untuk mengganti foto profil, atau geser untuk mengatur posisi" : "Klik untuk memilih foto profil"}
+            title="Klik untuk memilih atau mengganti foto"
+            className={`group relative aspect-square w-full touch-none overflow-hidden rounded-full bg-[rgb(var(--fp-bg))] transition-shadow duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(var(--fp-gold-bright))] ${
+              ready ? (dragging ? "cursor-grabbing" : "cursor-grab") : "cursor-pointer"
+            } ${dragging ? "shadow-[0_0_0_4px_rgb(var(--fp-accent)/0.25)]" : ""}`}
+            onClick={handlePreviewClick}
+            onKeyDown={handlePreviewKeyDown}
+            onPointerDown={handlePointerDown}
+            onPointerMove={handlePointerMove}
+            onPointerUp={handlePointerUp}
+            onPointerCancel={handlePointerUp}
+          >
+            {imageUrl && (
+              <Image
+                src={imageUrl}
+                alt="Preview foto profil"
+                width={imageSize.width || 1}
+                height={imageSize.height || 1}
+                unoptimized
+                draggable={false}
+                onLoad={(event) => {
+                  setImageSize({
+                    width: event.currentTarget.naturalWidth,
+                    height: event.currentTarget.naturalHeight,
+                  });
+                  setReady(true);
+                }}
+                className={`fpe-pop absolute max-w-none pointer-events-none ${dragging ? "" : "transition-transform duration-200 group-hover:scale-[1.015]"}`}
+                style={
+                  layout
+                    ? {
+                        width: layout.width,
+                        height: layout.height,
+                        left: layout.left,
+                        top: layout.top,
+                      }
+                    : { visibility: "hidden" }
+                }
+              />
+            )}
+
+            {!imageUrl && (
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 text-[rgb(var(--fp-dim))] transition-colors duration-200 group-hover:text-[rgb(var(--fp-gold-bright))]">
+                <span className="grid h-12 w-12 place-items-center rounded-full border border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.08)]">
+                  <Camera size={22} />
+                </span>
+                <span className="text-xs">Ketuk untuk memilih foto</span>
+              </div>
+            )}
+
+            {imageUrl && !ready && (
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 text-xs text-[rgb(var(--fp-muted))]">
+                <span className="fpe-spin h-5 w-5 rounded-full border-2 border-[rgb(var(--fp-gold)/0.25)] border-t-[rgb(var(--fp-gold-bright))]" />
+                Memuat foto...
+              </div>
+            )}
+
+            {/* Panduan lingkaran saat menggeser foto */}
+            <span
+              aria-hidden="true"
+              className={`pointer-events-none absolute inset-[7%] rounded-full border border-dashed border-white/45 transition-opacity duration-200 ${
+                dragging ? "opacity-100" : "opacity-0 group-hover:opacity-60"
+              }`}
+            />
+
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-center bg-gradient-to-t from-black/65 via-black/15 to-transparent pb-4 pt-10 opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100">
+              <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/60 px-3 py-1.5 text-[11px] font-bold text-white shadow-lg backdrop-blur-[2px]">
+                <Camera size={13} />
+                {imageUrl ? "Ganti Foto" : "Pilih Foto"}
+              </span>
+            </div>
           </div>
-        )}
-
-        {imageUrl && !ready && (
-          <div className="absolute inset-0 flex items-center justify-center text-xs text-white/60">
-            Memuat foto...
-          </div>
-        )}
-
-        <div className="pointer-events-none absolute inset-0 flex items-end justify-center bg-black/0 pb-7 opacity-0 transition group-hover:bg-black/25 group-hover:opacity-100">
-          <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/65 px-3 py-2 text-[11px] font-bold text-white">
-            <Camera size={13} />
-            {imageUrl ? "Ganti Foto" : "Pilih Foto"}
-          </span>
         </div>
       </div>
 
-      <p className="flex items-center justify-center gap-2 text-[11px] text-[#817A73] mt-3">
-        <Move size={13} />
+      <p className="mx-auto mt-4 flex w-fit items-center justify-center gap-2 rounded-full border border-[rgb(var(--fp-line)/0.08)] bg-[rgb(var(--fp-btn)/0.4)] px-3 py-1.5 text-[11px] text-[rgb(var(--fp-muted))]">
+        <Move size={13} className="text-[rgb(var(--fp-gold-bright))]" />
         Geser foto untuk mengatur posisi
       </p>
 
-      <div className="mt-5">
-        <div className="flex justify-between text-xs text-[#A3A099] mb-2">
-          <span className="flex items-center gap-2">
-            <ZoomIn size={14} />
+      <div className="mt-5 rounded-2xl border border-[rgb(var(--fp-line)/0.07)] bg-[rgb(var(--fp-inset)/0.22)] p-4">
+        <div className="flex items-center justify-between mb-2">
+          <span className="flex items-center gap-2 text-xs font-bold text-[rgb(var(--fp-text))]">
+            <ZoomIn size={14} className="text-[rgb(var(--fp-gold-bright))]" />
             Zoom
           </span>
-          <span>{Math.round(settings.photoZoom * 100)}%</span>
+          <span className="rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.1)] px-2.5 py-0.5 text-[11px] font-bold tabular-nums text-[rgb(var(--fp-gold-bright))]">
+            {zoomPercent}%
+          </span>
         </div>
 
-        <input
-          type="range"
-          min="1"
-          max="3"
-          step="0.05"
-          value={settings.photoZoom}
-          disabled={!ready}
-          onChange={(event) =>
-            updateSettings({
-              ...settings,
-              photoZoom: Number(event.target.value),
-            })
-          }
-          className="w-full accent-[#C93438]"
-        />
-      </div>
+        <div className="flex items-center gap-2.5">
+          <button
+            type="button"
+            onClick={() => nudgeZoom(-ZOOM_STEP)}
+            disabled={!ready || settings.photoZoom <= MIN_ZOOM}
+            aria-label="Perkecil foto"
+            className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-btn))] text-[rgb(var(--fp-text))] transition duration-150 hover:border-[rgb(var(--fp-gold)/0.5)] hover:bg-[rgb(var(--fp-btn-hover))] active:scale-90 disabled:opacity-35 disabled:hover:border-[rgb(var(--fp-line)/0.1)] disabled:hover:bg-[rgb(var(--fp-btn))]"
+          >
+            <Minus size={14} />
+          </button>
 
-      <button
-        type="button"
-        onClick={resetSettings}
-        disabled={!ready}
-        className="flex items-center gap-2 text-xs text-[#A3A099] hover:text-white mt-3 disabled:opacity-40"
-      >
-        <RotateCcw size={13} />
-        Reset posisi foto
-      </button>
+          <input
+            type="range"
+            min={MIN_ZOOM}
+            max={MAX_ZOOM}
+            step={ZOOM_STEP}
+            value={settings.photoZoom}
+            disabled={!ready}
+            aria-label="Zoom foto profil"
+            onChange={(event) =>
+              updateSettings({
+                ...settings,
+                photoZoom: Number(event.target.value),
+              })
+            }
+            className="fpe-range flex-1"
+            style={{ "--fpe-zoom": `${zoomFill}%` } as CSSProperties}
+          />
+
+          <button
+            type="button"
+            onClick={() => nudgeZoom(ZOOM_STEP)}
+            disabled={!ready || settings.photoZoom >= MAX_ZOOM}
+            aria-label="Perbesar foto"
+            className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-btn))] text-[rgb(var(--fp-text))] transition duration-150 hover:border-[rgb(var(--fp-gold)/0.5)] hover:bg-[rgb(var(--fp-btn-hover))] active:scale-90 disabled:opacity-35 disabled:hover:border-[rgb(var(--fp-line)/0.1)] disabled:hover:bg-[rgb(var(--fp-btn))]"
+          >
+            <Plus size={14} />
+          </button>
+        </div>
+
+        <button
+          type="button"
+          onClick={resetSettings}
+          disabled={!ready}
+          className="group mt-3 inline-flex items-center gap-2 rounded-lg px-1.5 py-1 text-xs text-[rgb(var(--fp-muted))] transition-colors duration-150 hover:text-[rgb(var(--fp-text))] disabled:opacity-40"
+        >
+          <RotateCcw
+            size={13}
+            className="transition-transform duration-300 group-hover:-rotate-180"
+          />
+          Reset posisi foto
+        </button>
+      </div>
     </div>
   );
 }

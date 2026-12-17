@@ -16,6 +16,8 @@ import {
   BookText,
   Layers,
   Camera,
+  AlertCircle,
+  Loader2,
 } from "lucide-react";
 import ProfilePhotoEditor, {
   type ProfilePhotoSettings,
@@ -281,6 +283,34 @@ const BAR_CSS = `
 }
 `;
 
+// Animasi ringan untuk modal edit profil: hanya opacity dan transform.
+const EDIT_CSS = `
+@keyframes fude-edit-backdrop {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes fude-edit-panel {
+  from { opacity: 0; transform: translateY(18px) scale(0.96); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes fude-edit-sheen {
+  0%   { transform: translateX(-160%) skewX(-18deg); }
+  60%, 100% { transform: translateX(420%) skewX(-18deg); }
+}
+@keyframes fude-edit-spin {
+  to { transform: rotate(360deg); }
+}
+.fude-edit-backdrop { animation: fude-edit-backdrop 0.22s ease-out both; }
+.fude-edit-panel { animation: fude-edit-panel 0.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.fude-edit-sheen { animation: fude-edit-sheen 4.5s ease-in-out infinite; }
+.fude-edit-spin { animation: fude-edit-spin 0.8s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .fude-edit-backdrop, .fude-edit-panel { animation: none; }
+  .fude-edit-sheen { display: none; }
+  .fude-edit-spin { animation: none; }
+}
+`;
+
 export default function Profil() {
   const irodoriProgress = useIrodoriProgress();
   const studyProgress = useStudyProgress();
@@ -396,6 +426,20 @@ export default function Profil() {
     };
   }, [isEditing]);
 
+  useEffect(() => {
+    if (!isEditing) return;
+    const handleKeyDown = (event: globalThis.KeyboardEvent) => {
+      if (event.key === "Escape" && !photoLoading) {
+        setPhotoEditorFile(null);
+        setSaveError("");
+        setPhotoError("");
+        setIsEditing(false);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isEditing, photoLoading]);
+
   const irodoriPrefixes = ["starter-", "elementary1-", "elementary2-", "preintermediate-"];
   const completedIrodori = new Set(
     irodoriProgress.completedLessons.filter((id) =>
@@ -433,7 +477,16 @@ export default function Profil() {
 
     setPhotoEditorFile(null);
     setSaveError("");
+    setPhotoError("");
     setIsEditing(true);
+  };
+
+  const closeEditor = () => {
+    if (photoLoading) return;
+    setPhotoEditorFile(null);
+    setSaveError("");
+    setPhotoError("");
+    setIsEditing(false);
   };
 
   const saveProfile = async () => {
@@ -923,122 +976,169 @@ export default function Profil() {
       {/* EDIT CHARACTER MODAL */}
       {isEditing && (
         <div
-          className="fixed inset-0 z-[220] flex items-center justify-center bg-[#090B0E]/65 p-3 backdrop-blur-md sm:p-4"
-          onClick={() => {
-            setPhotoEditorFile(null);
-            setIsEditing(false);
-          }}
+          className="fude-edit-backdrop fixed inset-0 z-[220] flex items-center justify-center overflow-y-auto bg-[#090B0E]/70 p-3 backdrop-blur-md sm:p-5"
+          onClick={closeEditor}
         >
           <div
             role="dialog"
             aria-modal="true"
+            aria-busy={photoLoading}
             aria-labelledby="edit-profile-title"
             onClick={(event) => event.stopPropagation()}
-            className="w-full max-w-md max-h-[90dvh] overflow-y-auto rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card)/0.95)] p-5 md:p-6 shadow-[0_24px_90px_rgba(0,0,0,0.65)]"
+            className="fude-edit-panel relative my-auto w-full max-w-[440px] max-h-[92dvh] overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card))] shadow-[0_28px_90px_rgba(0,0,0,0.65),0_0_0_1px_rgb(var(--fp-accent)/0.12),inset_0_1px_0_rgb(255_255_255/0.06)]"
           >
-            <div className="flex items-center justify-between mb-5">
-              <div>
-                <p className="text-[9px] font-bold tracking-[0.25em] text-[rgb(var(--fp-gold))]">
-                  KUSTOMISASI KARAKTER
-                </p>
-                <h3
-                  id="edit-profile-title"
-                  className="text-xl font-black text-[rgb(var(--fp-text))] mt-1"
-                >
-                  人物設定 • Pengaturan Profil
-                </h3>
-              </div>
-
-              <button
-                type="button"
-                onClick={() => {
-                  setPhotoEditorFile(null);
-                  setIsEditing(false);
-                }}
-                aria-label="Tutup"
-                className="p-2 rounded-full bg-[rgb(var(--fp-btn))] text-[rgb(var(--fp-muted))] hover:text-[rgb(var(--fp-text))]"
-              >
-                <X size={18} />
-              </button>
+            {/* Latar dekoratif: pendar lembut, titik halus, dan kilau tipis di tepi atas */}
+            <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+              <div className="absolute inset-0 bg-[radial-gradient(120%_70%_at_50%_0%,rgb(var(--fp-gold)/0.14),transparent_60%)]" />
+              <div className="absolute inset-0 bg-[radial-gradient(90%_60%_at_50%_100%,rgb(var(--fp-accent)/0.12),transparent_65%)]" />
+              <div className="absolute inset-0 bg-[radial-gradient(rgb(var(--fp-gold)/0.16)_1px,transparent_1px)] opacity-60 [background-size:22px_22px]" />
+              <span className="fude-edit-sheen absolute left-0 top-0 h-px w-1/2 bg-gradient-to-r from-transparent via-[rgb(var(--fp-gold-bright)/0.85)] to-transparent" />
             </div>
 
-            <ProfilePhotoEditor
-              photoSrc={photoSrc}
-              file={photoEditorFile}
-              initialSettings={draftPhotoSettings}
-              onSettingsChange={setDraftPhotoSettings}
-              onChoosePhoto={() => fileInputRef.current?.click()}
-            />
+            <div className="relative max-h-[92dvh] overflow-y-auto p-5 md:p-6">
+              <div className="mb-5 flex items-start justify-between gap-3">
+                <div className="flex min-w-0 items-center gap-3">
+                  <span
+                    aria-hidden="true"
+                    className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl border border-[rgb(var(--fp-gold)/0.35)] bg-gradient-to-br from-[rgb(var(--fp-gold)/0.18)] to-[rgb(var(--fp-accent)/0.14)] font-serif text-xl leading-none text-[rgb(var(--fp-gold-bright))] shadow-[inset_0_1px_0_rgb(255_255_255/0.1)]"
+                  >
+                    人
+                  </span>
+                  <div className="min-w-0">
+                    <p className="text-[9px] font-bold tracking-[0.28em] text-[rgb(var(--fp-gold))]">
+                      KUSTOMISASI KARAKTER
+                    </p>
+                    <h3
+                      id="edit-profile-title"
+                      className="mt-1 text-lg font-black leading-tight text-[rgb(var(--fp-text))] md:text-xl"
+                    >
+                      人物設定 <span className="text-[rgb(var(--fp-gold)/0.6)]">•</span> Pengaturan Profil
+                    </h3>
+                  </div>
+                </div>
 
-            <div className="border-t border-[rgb(var(--fp-gold-dark)/0.3)] pt-5 mt-5">
-              <label
-                htmlFor="profile-name"
-                className="block text-[10px] font-black tracking-[0.15em] text-[rgb(var(--fp-gold))] mb-2"
-              >
-                NAMA PEMAIN • 名前
-              </label>
+                <button
+                  type="button"
+                  onClick={closeEditor}
+                  disabled={photoLoading}
+                  aria-label="Tutup"
+                  className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[rgb(var(--fp-line)/0.08)] bg-[rgb(var(--fp-btn)/0.75)] text-[rgb(var(--fp-muted))] transition duration-200 hover:rotate-90 hover:border-[rgb(var(--fp-gold)/0.4)] hover:bg-[rgb(var(--fp-btn-hover))] hover:text-[rgb(var(--fp-text))] active:scale-95 disabled:opacity-40"
+                >
+                  <X size={17} />
+                </button>
+              </div>
 
-              <input
-                id="profile-name"
-                type="text"
-                value={draftName}
-                onChange={(event) => setDraftName(event.target.value)}
-                onKeyDown={(event) => {
-                  if (
-                    event.key === "Enter" &&
-                    !event.nativeEvent.isComposing
-                  ) {
-                    event.preventDefault();
-                    void saveProfile();
-                  }
-                }}
-                maxLength={24}
-                placeholder="Masukkan nama"
-                className="w-full bg-[rgb(var(--fp-bg))] border border-[rgb(var(--fp-input-border))] rounded-xl px-4 py-3 text-[rgb(var(--fp-text))] outline-none focus:border-[rgb(var(--fp-gold))] transition-colors"
+              <div className="mb-5 h-px bg-gradient-to-r from-transparent via-[rgb(var(--fp-gold)/0.35)] to-transparent" />
+
+              <ProfilePhotoEditor
+                photoSrc={photoSrc}
+                file={photoEditorFile}
+                initialSettings={draftPhotoSettings}
+                onSettingsChange={setDraftPhotoSettings}
+                onChoosePhoto={() => fileInputRef.current?.click()}
               />
 
-              <div className="flex justify-between text-[10px] text-[rgb(var(--fp-dim))] mt-2">
-                <span>Maksimal 24 karakter</span>
-                <span>{draftName.length}/24</span>
+              <div className="mt-5">
+                <div className="mb-2 flex items-center justify-between gap-2">
+                  <label
+                    htmlFor="profile-name"
+                    className="text-[10px] font-black tracking-[0.15em] text-[rgb(var(--fp-gold))]"
+                  >
+                    NAMA PEMAIN <span className="text-[rgb(var(--fp-gold)/0.55)]">•</span> 名前
+                  </label>
+                  <span
+                    className={`rounded-full border px-2 py-0.5 text-[10px] font-bold tabular-nums transition-colors ${
+                      draftName.length >= 24
+                        ? "border-[rgb(var(--fp-accent)/0.45)] bg-[rgb(var(--fp-accent)/0.14)] text-[rgb(var(--fp-accent))]"
+                        : "border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-inset)/0.25)] text-[rgb(var(--fp-muted))]"
+                    }`}
+                  >
+                    {draftName.length}/24
+                  </span>
+                </div>
+
+                <div className="rounded-2xl bg-gradient-to-r from-[rgb(var(--fp-gold)/0.3)] via-[rgb(var(--fp-accent)/0.3)] to-[rgb(var(--fp-gold)/0.3)] p-px transition-[background,box-shadow] duration-200 focus-within:from-[rgb(var(--fp-gold-bright)/0.9)] focus-within:via-[rgb(var(--fp-accent)/0.75)] focus-within:to-[rgb(var(--fp-gold-bright)/0.9)] focus-within:shadow-[0_0_0_3px_rgb(var(--fp-accent)/0.14)]">
+                  <input
+                    id="profile-name"
+                    type="text"
+                    value={draftName}
+                    onChange={(event) => setDraftName(event.target.value)}
+                    onKeyDown={(event) => {
+                      if (
+                        event.key === "Enter" &&
+                        !event.nativeEvent.isComposing
+                      ) {
+                        event.preventDefault();
+                        void saveProfile();
+                      }
+                    }}
+                    maxLength={24}
+                    placeholder="Masukkan nama"
+                    className="w-full rounded-[15px] border-0 bg-[rgb(var(--fp-bg))] px-4 py-3 text-sm text-[rgb(var(--fp-text))] outline-none transition-colors placeholder:text-[rgb(var(--fp-dim))]"
+                  />
+                </div>
+
+                <p className="mt-2 text-[10px] text-[rgb(var(--fp-dim))]">
+                  Maksimal 24 karakter
+                </p>
               </div>
-            </div>
 
-            {photoError && (
-              <p className="text-sm text-red-400 mt-4">{photoError}</p>
-            )}
+              {photoError && (
+                <div
+                  role="alert"
+                  className="fpe-pop mt-4 flex items-start gap-2 rounded-xl border border-red-400/25 bg-red-500/10 px-3 py-2.5 text-xs text-red-400"
+                >
+                  <AlertCircle size={14} className="mt-0.5 shrink-0" />
+                  <span>{photoError}</span>
+                </div>
+              )}
 
-            {saveError && (
-              <p className="text-sm text-red-400 mt-4">{saveError}</p>
-            )}
+              {saveError && (
+                <div
+                  role="alert"
+                  className="fpe-pop mt-4 flex items-start gap-2 rounded-xl border border-red-400/25 bg-red-500/10 px-3 py-2.5 text-xs text-red-400"
+                >
+                  <AlertCircle size={14} className="mt-0.5 shrink-0" />
+                  <span>{saveError}</span>
+                </div>
+              )}
 
-            <div className="flex gap-3 mt-6">
-              <button
-                type="button"
-                onClick={() => {
-                  setPhotoEditorFile(null);
-                  setIsEditing(false);
-                }}
-                disabled={photoLoading}
-                className="flex-1 py-3 rounded-xl border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-btn))] text-[rgb(var(--fp-text))] font-bold text-xs hover:bg-[rgb(var(--fp-btn-hover))] disabled:opacity-50"
-              >
-                BATAL
-              </button>
+              <div className="mt-6 flex gap-3">
+                <button
+                  type="button"
+                  onClick={closeEditor}
+                  disabled={photoLoading}
+                  className="flex-1 rounded-2xl border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-btn)/0.85)] py-3.5 text-xs font-bold tracking-wide text-[rgb(var(--fp-text))] transition duration-200 hover:-translate-y-0.5 hover:bg-[rgb(var(--fp-btn-hover))] active:translate-y-0 active:scale-[0.99] disabled:pointer-events-none disabled:opacity-50"
+                >
+                  BATAL
+                </button>
 
-              <button
-                type="button"
-                onClick={() => void saveProfile()}
-                disabled={photoLoading}
-                className="flex-1 py-3 rounded-xl border border-[rgb(var(--fp-gold-bright)/0.3)] bg-gradient-to-r from-[rgb(var(--fp-accent-deep))] to-[rgb(var(--fp-accent))] text-[rgb(var(--fp-on-accent))] font-black text-xs tracking-wider hover:brightness-110 flex items-center justify-center gap-2 disabled:opacity-50"
-              >
-                <Save size={15} />
-                {photoLoading ? "MENYIMPAN..." : "SIMPAN"}
-              </button>
+                <button
+                  type="button"
+                  onClick={() => void saveProfile()}
+                  disabled={photoLoading}
+                  className="group relative flex-1 overflow-hidden rounded-2xl bg-gradient-to-r from-[rgb(var(--fp-accent-deep))] to-[rgb(var(--fp-accent))] py-3.5 text-xs font-black tracking-wider text-[rgb(var(--fp-on-accent))] shadow-[0_8px_20px_rgb(var(--fp-accent)/0.25)] transition duration-200 hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.99] disabled:pointer-events-none disabled:opacity-60"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="fude-edit-sheen pointer-events-none absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white/30 to-transparent"
+                  />
+                  <span className="relative z-10 flex items-center justify-center gap-2">
+                    {photoLoading ? (
+                      <Loader2 size={15} className="fude-edit-spin" />
+                    ) : (
+                      <Save size={15} />
+                    )}
+                    {photoLoading ? "MENYIMPAN..." : "SIMPAN"}
+                  </span>
+                </button>
+              </div>
             </div>
           </div>
         </div>
       )}
 
-      <style>{BAR_CSS}</style>
+      <style>{BAR_CSS}{EDIT_CSS}</style>
     </div>
   );
 }
