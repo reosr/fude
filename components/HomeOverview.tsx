@@ -229,12 +229,12 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
             </span>
           </div>
 
-          <div className="col-span-2 flex md:col-span-1 md:col-start-2">
+          <div className={`col-span-2 flex md:col-span-1 md:col-start-2 ${fade}`}>
             <LevelBadge currentBab={currentBab} />
           </div>
         </div>
 
-        <div className="fude-home-hero-watermark absolute right-4 md:right-12 top-1/2 -translate-y-1/2 text-[120px] md:text-[180px] font-mincho font-bold opacity-30 pointer-events-none select-none" style={{ color: `rgb(${rankStyle.color})` }}>
+        <div className={`fude-home-hero-watermark absolute right-4 md:right-12 top-1/2 -translate-y-1/2 text-[120px] md:text-[180px] font-mincho font-bold pointer-events-none select-none transition-opacity duration-300 motion-reduce:transition-none ${heroReady ? "opacity-30" : "opacity-0"}`} style={{ color: `rgb(${rankStyle.color})` }}>
           筆
         </div>
       </div>
