@@ -144,8 +144,8 @@ void main(){
   float ann = smoothstep(0.3, 0.45, r) * (1.0 - smoothstep(0.8, 0.96, r));
   col += white * stars * ann * 1.25;
 
-  // Muncul halus lalu tonemap aditif (rgb premultiplied, alpha <= 1)
-  col *= smoothstep(0.0, 0.45, t);
+  // Muncul halus; tepi kanvas dipudarkan ke nol supaya kotak kanvas tidak terlihat.
+  col *= smoothstep(0.0, 0.45, t) * (1.0 - smoothstep(0.9, 1.0, max(abs(v.x), abs(v.y))));
   vec3 tm = 1.0 - exp(-col * 1.45);
   float a = max(tm.r, max(tm.g, tm.b));
   gl_FragColor = vec4(tm, a);
