@@ -1,62 +1,69 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Check, Flame } from "lucide-react";
+import { Check, Flame, Gift } from "lucide-react";
 import { CountUp } from "./CountUp";
-import { getFudeXp } from "../lib/gamification";
+import { awardXpOnce, getFudeXp } from "../lib/gamification";
 import {
   DAILY_ACTIVITY_EVENT,
+  DAILY_GOAL_BONUS_XP,
+  STREAK_MILESTONES,
+  dateKey,
   getDailyStatus,
   syncDailyActivity,
+  withoutDailyXp,
   type DailyStatus,
 } from "../lib/daily-activity";
 
 const INITIAL: DailyStatus = { streak: 0, best: 0, studiedToday: false, xpToday: 0, goal: 500 };
 
-/** Streak belajar dan target XP harian, satu baris ringkas di Beranda. */
+/** Klaim bonus yang sudah berhak diterima. Aman dipanggil berulang (tiap ID cuma sekali). */
+function claimBonuses(s: DailyStatus) {
+  const due: [string, number][] = [];
+  if (s.xpToday >= s.goal) due.push([`daily-goal:${dateKey(new Date())}`, DAILY_GOAL_BONUS_XP]);
+  if (s.studiedToday) {
+    for (const m of STREAK_MILESTONES) {
+      if (s.streak === m.days) due.push([`streak-milestone:${m.days}`, m.xp]);
+    }
+  }
+  if (due.length === 0) return;
+  withoutDailyXp(getFudeXp, () => {
+    for (const [id, xp] of due) awardXpOnce(id, xp);
+  });
+}
+
+/** Streak belajar, target XP harian, dan hadiahnya, di Beranda. */
 export default function DailyProgress() {
   const [status, setStatus] = useState<DailyStatus>(INITIAL);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-  const refresh = () => {
-    syncDailyActivity(getFudeXp());
-    setStatus(getDailyStatus());
-    setReady(true);
-  };
+    const refresh = () => {
+      syncDailyActivity(getFudeXp());
+      claimBonuses(getDailyStatus());
+      setStatus(getDailyStatus());
+      setReady(true);
+    };
 
-  // Refresh otomatis tepat saat ganti hari (waktu lokal)
-  let timer: number;
-  const scheduleMidnight = () => {
-    const now = new Date();
-    const next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 1);
-    timer = window.setTimeout(() => {
-      refresh();
-      scheduleMidnight();
-    }, next.getTime() - now.getTime());
-  };
+    refresh();
+    window.addEventListener(DAILY_ACTIVITY_EVENT, refresh);
+    window.addEventListener("storage", refresh);
+    window.addEventListener("focus", refresh);
+    document.addEventListener("visibilitychange", refresh);
 
-  refresh();
-  scheduleMidnight();
-  window.addEventListener(DAILY_ACTIVITY_EVENT, refresh);
-  window.addEventListener("storage", refresh);
-  window.addEventListener("focus", refresh);
-  document.addEventListener("visibilitychange", refresh);
+    return () => {
+      window.removeEventListener(DAILY_ACTIVITY_EVENT, refresh);
+      window.removeEventListener("storage", refresh);
+      window.removeEventListener("focus", refresh);
+      document.removeEventListener("visibilitychange", refresh);
+    };
+  }, []);
 
-  return () => {
-    window.clearTimeout(timer);
-    window.removeEventListener(DAILY_ACTIVITY_EVENT, refresh);
-    window.removeEventListener("storage", refresh);
-    window.removeEventListener("focus", refresh);
-    document.removeEventListener("visibilitychange", refresh);
-  };
-}, []);
-
-  const { streak, studiedToday, xpToday, goal } = status;
+  const { streak, best, studiedToday, xpToday, goal } = status;
   const reached = xpToday >= goal;
   const percent = Math.min(100, Math.round((xpToday / goal) * 100));
+  const next = STREAK_MILESTONES.find((m) => m.days > streak);
 
-  const title = streak > 0 ? `${streak} hari berturut-turut` : "Mulai streak belajarmu";
   const hint =
     streak > 0
       ? studiedToday
@@ -70,19 +77,25 @@ export default function DailyProgress() {
       className="fude-home-module-card flex flex-col gap-4 rounded-2xl border border-[#33312E] bg-[#1E1D1B]/85 p-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] sm:flex-row sm:items-center sm:gap-6"
     >
       <div className="flex min-w-0 items-center gap-3 sm:w-1/2">
-        <span className="fude-home-module-icon flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#33312E] bg-[#121110]/70">
+        <span className="fude-home-module-icon flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#33312E] bg-[#121110]/70">
           <Flame
-            size={21}
+            size={22}
             aria-hidden="true"
             className={studiedToday ? "fude-flame-active" : "fude-flame-idle"}
           />
         </span>
         <div className="min-w-0">
-          <h4 className="fude-home-module-title truncate text-[15px] font-bold text-[#EAE6DD]">
-            {ready ? title : "\u00A0"}
-          </h4>
-          <p className="fude-home-module-subtitle mt-0.5 text-xs text-[#B5B0A7]">
+          <div className="flex items-baseline gap-1.5">
+            <span className="text-3xl font-black leading-none tabular-nums text-[#EAE6DD]">
+              {ready ? streak : "\u00A0"}
+            </span>
+            <span className="fude-home-module-title text-[15px] font-bold text-[#EAE6DD]">
+              {ready ? "hari berturut-turut" : "\u00A0"}
+            </span>
+          </div>
+          <p className="fude-home-module-subtitle mt-1 text-xs text-[#B5B0A7]">
             {ready ? hint : "\u00A0"}
+            {ready && best > 0 && <> · Terbaik: {best} hari</>}
           </p>
         </div>
       </div>
@@ -122,6 +135,21 @@ export default function DailyProgress() {
             style={{ width: `${ready ? percent : 0}%` }}
           />
         </div>
+        {ready && (
+          <p className="mt-2 flex items-start gap-1.5 text-[11px] text-[#B5B0A7]">
+            <Gift size={13} aria-hidden="true" className="mt-px shrink-0 text-[#B8860B]" />
+            <span>
+              {reached
+                ? `Bonus target +${DAILY_GOAL_BONUS_XP} XP sudah diterima.`
+                : `Capai target untuk bonus +${DAILY_GOAL_BONUS_XP} XP.`}
+              {next && (
+                <>
+                  {" "}Streak {next.days} hari: +{next.xp} XP ({next.days - streak} hari lagi).
+                </>
+              )}
+            </span>
+          </p>
+        )}
       </div>
     </section>
   );
