@@ -192,25 +192,45 @@ float shockwaves(float r, float g){
   return s * (0.2 + 0.8 * smoothstep(0.05, 0.5, g));
 }
 
-// Sayap cahaya: kipas bulu bercahaya di kiri-kanan atas, mengalir keluar.
-float wings(vec2 q, float g){
-  float th = atan(abs(q.x), q.y + 0.0001);
-  float r = length(q);
-  float env = smoothstep(0.18, 0.32, th) * (1.0 - smoothstep(1.18, 1.36, th));
-  float a = clamp((th - 0.2) / 1.14, 0.0, 1.0);
-  float len = 1.15 * pow(sin(a * 3.14159), 0.6) + 0.03;
-  float s = (r - 1.02) / len;
-  float along = smoothstep(0.0, 0.06, s) * (1.0 - smoothstep(0.72, 1.0, s));
-  // Alur bulu: pita memanjang keluar yang meliuk dan bergerak naik.
-  float fl = r * 2.4 - t * 2.2;
-  float warp = 0.55 * sin(fl * 0.9 + th * 6.0);
-  float n = fbm(vec2(th * 8.0 + warp, fl));
-  float feather = smoothstep(0.34, 0.72, n);
-  float streak = pow(0.5 + 0.5 * cos(th * 46.0 + 1.1 * sin(fl * 0.8 + th * 7.0)), 6.0);
-  float ripple = 0.45 + 0.55 * pow(0.5 + 0.5 * sin(fl * 1.6), 2.0);
-  // Tepi luar tiap bulu lebih terang.
-  float edge = smoothstep(0.55, 0.86, s) * (1.0 - smoothstep(0.88, 1.0, s));
-  return env * along * (feather * 0.9 + streak * 0.55 + edge * 0.35) * ripple * smoothstep(0.22, 0.48, g);
+// Satu lapis bulu sayap. p = koordinat lokal (x sudah dicerminkan dari tengah), p.x=0 di pangkal.
+// Bulu berbentuk bilah: berisi, menipis ke ujung, tepi menyala, tulang bulu terang, kilau mengalir.
+vec3 featherFan(vec2 p, float phi0, float phi1, float n, float lenMin, float lenMax, float w0, float seed, float gain){
+  float rho = length(p);
+  float phi = atan(p.y, p.x);
+  float dphi = (phi1 - phi0) / n;
+  float u = (phi - phi0) / dphi;
+  if (u < 0.0 || u >= n) return vec3(0.0);
+  float idx = floor(u);
+  float loc = fract(u) - 0.5;
+  float k = (idx + 0.5) / n;
+  float hv = hash(vec2(idx + seed, seed * 3.7));
+  float L = mix(lenMin, lenMax, pow(sin(k * 3.14159), 0.65)) * (0.9 + 0.2 * hv);
+  float tp = rho / max(L, 0.001);
+  float inLen = smoothstep(0.02, 0.1, tp) * (1.0 - smoothstep(0.93, 1.0, tp));
+  float hw = w0 * (1.0 - tp * 0.9) * (0.4 + 0.6 * smoothstep(0.0, 0.25, tp));
+  hw = min(hw, 0.48 * dphi * rho);
+  float ad = abs(loc) * dphi * rho;
+  float body = 1.0 - smoothstep(hw * 0.5, hw * 1.0, ad);
+  float rim = exp(-pow((ad - hw * 0.9) / (hw * 0.22 + 0.003), 2.0));
+  float shaft = exp(-ad * ad * 500.0) * smoothstep(0.03, 0.25, tp);
+  float flowS = 0.55 + 0.45 * sin(rho * 5.0 - t * 3.0 + idx * 1.9 + seed * 2.0);
+  float tipGlow = pow(tp, 2.5) * 0.45;
+  // Warna: pangkal keemasan, tengah warna utama, ujung memutih.
+  vec3 col = mix(mix(c3, c1, smoothstep(0.0, 0.45, tp)), mix(vec3(1.0), c2, 0.3), smoothstep(0.55, 1.0, tp));
+  float I = (body * 0.5 * flowS + rim * 0.85 + shaft * 0.3 + tipGlow) * inLen * gain;
+  return col * I;
+}
+
+// Sayap cahaya: kipas bulu di kiri-kanan atas. Dua lapis: bulu primer panjang + bulu penutup pendek.
+vec3 wings(vec2 q, float g){
+  vec2 p = vec2(abs(q.x), q.y) - vec2(0.55, -0.25);
+  float gw = smoothstep(0.2, 0.45, g);
+  if (gw <= 0.001) return vec3(0.0);
+  vec3 col = featherFan(p, 0.42, 1.52, 8.0, 1.05, 1.62, 0.05, 1.0, 1.0);
+  col += featherFan(p + vec2(0.03, 0.02), 0.5, 1.45, 6.0, 0.5, 0.82, 0.065, 7.0, 1.25);
+  // Pendar hangat di pangkal sayap.
+  col += mix(c3, c1, 0.4) * exp(-dot(p, p) * 2.4) * 0.22;
+  return col * gw;
 }
 
 // Komet: orb cahaya yang mengorbit cepat dengan ekor panjang.
@@ -291,7 +311,7 @@ vec3 holy(vec2 q){
   float shock = shockwaves(r, g);
 
   // 4. Sayap cahaya (rank menengah ke atas)
-  float wing = wings(q, g);
+  vec3 wing = wings(q, g);
 
   // 5. Komet yang mengorbit dengan ekor cahaya
   float comet = comets(r, ang, g);
@@ -310,7 +330,7 @@ vec3 holy(vec2 q){
        + mix(c1, c2, 0.4) * vor * 0.9
        + gold * (r1 * 0.95 + r2 * 0.9 + r3 * 0.85 + ticks * 0.7)
        + mix(c2, white, 0.35) * shock * 0.5
-       + mix(mix(c3, c1, 0.35), white, 0.35) * wing * 1.05
+       + wing * 1.1
        + mix(white, gold, 0.45) * comet * 1.2
        + mix(c3, white, 0.45) * parts * 0.65
        + white * stars * 1.3;
