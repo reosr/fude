@@ -30,7 +30,7 @@ function pad(n: number) {
   return String(n).padStart(2, "0");
 }
 
-function dateKey(date: Date) {
+export function dateKey(date: Date) {
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
 }
 
