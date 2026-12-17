@@ -425,6 +425,15 @@ export default function JLPTQuiz({
     }
   };
 
+  // Simpan progres otomatis saat pengguna meninggalkan ujian via tombol kembali global.
+  useEffect(() => {
+    return () => {
+      if (!isFinished) {
+        saveProgress(activeSection, currentIndex);
+      }
+    };
+  }, [isFinished, activeSection, currentIndex, userAnswers, sectionPositions]);
+
   // ==========================================
   // LOAD HASIL SEBELUMNYA
   // ==========================================
@@ -1219,12 +1228,6 @@ export default function JLPTQuiz({
           )}
         </div>
 
-        <button
-          onClick={onBack}
-          className="fude-inline-back mt-4 text-sm font-bold text-[#A3A099] hover:text-[#EAE6DD]"
-        >
-          Kembali ke Daftar Set
-        </button>
       </div>
     );
   }
@@ -1525,22 +1528,6 @@ export default function JLPTQuiz({
 
   return (
     <>
-      <div className="pointer-events-none fixed left-5 top-5 z-[55] hidden md:block md:left-[18rem] md:top-6">
-        <button
-          type="button"
-          onClick={() => {
-            saveProgress(activeSection, currentIndex);
-            onBack();
-          }}
-          className="fude-back-action fude-mobile-back-link pointer-events-auto"
-          aria-label="Kembali ke daftar set"
-          title="Kembali ke daftar set"
-        >
-          <ArrowLeft size={14} className="fude-back-action-icon" />
-          Kembali
-        </button>
-      </div>
-
       {storageError && (
         <div
           role="alert"
