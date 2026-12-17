@@ -192,28 +192,30 @@ float shockwaves(float r, float g){
   return s * (0.2 + 0.8 * smoothstep(0.05, 0.5, g));
 }
 
-// Satu lapis bulu sayap. p = koordinat lokal (x sudah dicerminkan dari tengah), p.x=0 di pangkal.
-// Bulu berbentuk bilah: berisi, menipis ke ujung, tepi menyala, tulang bulu terang, kilau mengalir.
-vec3 featherFan(vec2 p, float phi0, float phi1, float n, float lenMin, float lenMax, float w0, float seed, float gain){
-  float rho = length(p);
-  float phi = atan(p.y, p.x);
-  float dphi = (phi1 - phi0) / n;
-  float u = (phi - phi0) / dphi;
+// Satu lapis bulu sayap yang melengkung mengelilingi foto (koordinat polar: r = jari-jari, beta = sudut dari atas).
+// Bulu tumbuh dari busur pangkal (r0) lalu melengkung ke arah puncak sebesar sw per satuan jari-jari.
+// Tiap bulu bilah berisi: menipis dan runcing ke ujung, tepi menyala, tulang bulu terang, kilau mengalir.
+vec3 wingFeathers(float r, float beta, float b0, float b1, float n, float lenTop, float lenLow, float r0, float sw, float w0, float seed, float gain){
+  if (r < r0) return vec3(0.0);
+  float br = beta + sw * (r - r0);
+  float db = (b1 - b0) / n;
+  float u = (br - b0) / db;
   if (u < 0.0 || u >= n) return vec3(0.0);
   float idx = floor(u);
   float loc = fract(u) - 0.5;
-  float k = (idx + 0.5) / n;
+  float k = (idx + 0.5) / n;            // 0 = dekat puncak, 1 = dekat pangkal bawah
   float hv = hash(vec2(idx + seed, seed * 3.7));
-  float L = mix(lenMin, lenMax, pow(sin(k * 3.14159), 0.65)) * (0.9 + 0.2 * hv);
-  float tp = rho / max(L, 0.001);
-  float inLen = smoothstep(0.02, 0.1, tp) * (1.0 - smoothstep(0.93, 1.0, tp));
-  float hw = w0 * (1.0 - tp * 0.9) * (0.4 + 0.6 * smoothstep(0.0, 0.25, tp));
-  hw = min(hw, 0.48 * dphi * rho);
-  float ad = abs(loc) * dphi * rho;
-  float body = 1.0 - smoothstep(hw * 0.5, hw * 1.0, ad);
+  float L = mix(lenTop, lenLow, smoothstep(0.0, 1.0, k)) * (0.88 + 0.24 * hv);
+  float tp = (r - r0) / max(L, 0.001);
+  if (tp > 1.0) return vec3(0.0);
+  float inLen = smoothstep(0.0, 0.08, tp) * (1.0 - smoothstep(0.94, 1.0, tp));
+  float hw = w0 * (1.0 - tp * 0.92) * (0.45 + 0.55 * smoothstep(0.0, 0.2, tp));
+  hw = min(hw, 0.48 * db * r);
+  float ad = abs(loc) * db * r;
+  float body = 1.0 - smoothstep(hw * 0.5, hw, ad);
   float rim = exp(-pow((ad - hw * 0.9) / (hw * 0.22 + 0.003), 2.0));
-  float shaft = exp(-ad * ad * 500.0) * smoothstep(0.03, 0.25, tp);
-  float flowS = 0.55 + 0.45 * sin(rho * 5.0 - t * 3.0 + idx * 1.9 + seed * 2.0);
+  float shaft = exp(-ad * ad * 420.0) * smoothstep(0.04, 0.25, tp);
+  float flowS = 0.55 + 0.45 * sin(r * 5.0 - t * 3.0 + idx * 1.9 + seed * 2.0);
   float tipGlow = pow(tp, 2.5) * 0.45;
   // Warna: pangkal keemasan, tengah warna utama, ujung memutih.
   vec3 col = mix(mix(c3, c1, smoothstep(0.0, 0.45, tp)), mix(vec3(1.0), c2, 0.3), smoothstep(0.55, 1.0, tp));
@@ -221,15 +223,25 @@ vec3 featherFan(vec2 p, float phi0, float phi1, float n, float lenMin, float len
   return col * I;
 }
 
-// Sayap cahaya: kipas bulu di kiri-kanan atas. Dua lapis: bulu primer panjang + bulu penutup pendek.
+// Sayap malaikat: sepasang sayap yang melengkung memeluk foto, dari samping bawah naik ke puncak.
 vec3 wings(vec2 q, float g){
-  vec2 p = vec2(abs(q.x), q.y) - vec2(0.55, -0.25);
   float gw = smoothstep(0.2, 0.45, g);
   if (gw <= 0.001) return vec3(0.0);
-  vec3 col = featherFan(p, 0.42, 1.52, 8.0, 1.05, 1.62, 0.05, 1.0, 1.0);
-  col += featherFan(p + vec2(0.03, 0.02), 0.5, 1.45, 6.0, 0.5, 0.82, 0.065, 7.0, 1.25);
-  // Pendar hangat di pangkal sayap.
-  col += mix(c3, c1, 0.4) * exp(-dot(p, p) * 2.4) * 0.22;
+  float r = length(q);
+  float beta = atan(abs(q.x), q.y);     // 0 = atas, pi/2 = samping, pi = bawah
+  vec3 col = vec3(0.0);
+  // Bulu primer panjang yang melengkung mengelilingi bingkai.
+  col += wingFeathers(r, beta, 0.5, 2.35, 12.0, 0.3, 0.82, 1.0, 1.55, 0.052, 1.0, 1.0);
+  // Bulu penutup lebih pendek dan rapat di dekat pangkal.
+  col += wingFeathers(r, beta, 0.55, 2.25, 9.0, 0.2, 0.42, 1.05, 2.0, 0.065, 7.0, 1.3);
+  // Garis tulang sayap yang menyala di pangkal, dengan aliran cahaya.
+  float armR = r - 1.09;
+  float arm = exp(-armR * armR * 900.0) * smoothstep(0.4, 0.7, beta) * (1.0 - smoothstep(2.2, 2.45, beta));
+  float armFlow = 0.55 + 0.45 * sin(beta * 7.0 + t * 2.2);
+  col += mix(c3, vec3(1.0), 0.5) * arm * armFlow * 0.9;
+  // Pendar hangat di pangkal bawah sayap.
+  float sh = exp(-pow((beta - 2.3) * 1.6, 2.0) - pow((r - 1.1) * 3.0, 2.0));
+  col += mix(c3, c1, 0.4) * sh * 0.3;
   return col * gw;
 }
 
