@@ -375,7 +375,10 @@ export default function ProfilePhotoEditor({
                   });
                   setReady(true);
                 }}
-                onError={() => setLoadFailed(true)}
+                onError={() => {
+                  setLoadFailed(true);
+                  setReady(true);
+                }}
                 className="pointer-events-none absolute max-w-none select-none"
                 style={
                   layout
