@@ -138,7 +138,7 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     const r = (kind === "cute" ? 10 : small ? 4 : 7.5) * scale * (1 + 0.38 * head.d);
 
     // Halo lebar di bawah ekor supaya jejaknya ikut menyala.
-    trail(layer, pts, r * 3, col, col, kind === "dark" ? 0.28 : 0.2);
+    trail(layer, pts, r * 3, col, col, kind === "dark" ? 0.42 : 0.32);
     trail(layer, pts, r, p.hot, col, kind === "dark" ? 0.75 : 0.45);
 
     if (!compact) {
@@ -155,10 +155,11 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
 
     const out = layer(head.d);
     // Glow berlapis: halo lebar berwarna + inti terang.
-    sprite(out, head.x, head.y, r * 6.5, col, 0.6, GLOW);
-    sprite(out, head.x, head.y, r * 3, p.hot, 0.85, GLOW);
+    sprite(out, head.x, head.y, r * 7.5, col, 0.9, GLOW);
+    sprite(out, head.x, head.y, r * 4.2, col, 0.85, GLOW);
+    sprite(out, head.x, head.y, r * 3, p.hot, 1, GLOW);
     // Pendar putih di pusat supaya tengahnya terasa panas.
-    sprite(out, head.x, head.y, r * 1.8, white, 0.55, GLOW);
+    sprite(out, head.x, head.y, r * 1.8, white, 0.7, GLOW);
     if (kind === "cute" && !o.accent) {
       const shape = o.flame ? HEART : STAR;
       const rot = o.flame ? Math.sin(t * 1.6 + o.phase) * 0.35 : t * 0.7 + o.phase;
