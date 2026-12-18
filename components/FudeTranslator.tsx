@@ -16,7 +16,7 @@ type TranslationCacheEntry = {
   savedAt: number;
   romaji?: string;
 };
-type TranslationSource = "kamus" | "cache" | "google" | "";
+type TranslationSource = "kamus" | "cache" | "google" | "ai" | "";
 
 const TRANSLATION_CACHE_KEY = "fude_translation_cache_v1";
 const TRANSLATION_CACHE_TTL = 30 * 24 * 60 * 60 * 1000;
@@ -446,11 +446,59 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
           return;
         }
 
-        // 3. Hanya teks yang belum ada di kamus/cache yang diteruskan ke Google.
+        // 3. Coba AI (Groq/Gemini) lewat server. Hasil dibagikan ke semua pengguna (cache server).
         const inputRomajiPromise = isJapaneseInput
           ? getJapaneseRomaji(normalizedInput)
           : null;
 
+        let aiTranslatedText = "";
+        let aiRomaji = "";
+        let aiSource: TranslationSource = "";
+        try {
+          const aiResponse = await fetch("/api/translate", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ text: normalizedInput, direction }),
+          });
+          if (aiResponse.ok) {
+            const aiData = (await aiResponse.json()) as {
+              translation?: string;
+              romaji?: string;
+              source?: string;
+            };
+            if (typeof aiData.translation === "string" && aiData.translation.trim()) {
+              aiTranslatedText = aiData.translation.trim();
+              aiRomaji = typeof aiData.romaji === "string" ? aiData.romaji.trim() : "";
+              aiSource = "cache"; // reuse cache styling as "tersimpan"
+            }
+          }
+        } catch (aiError) {
+          console.warn("AI translate belum tersedia, fallback ke Google:", aiError);
+        }
+
+        if (aiTranslatedText) {
+          const translatedText = isJapaneseInput
+            ? aiTranslatedText
+            : clarifyIndonesianSurfaceLocation(normalizedInput, aiTranslatedText);
+
+          if (!active) return;
+          setResult(translatedText);
+          setResultSource("ai");
+
+          let romaji = aiRomaji;
+          if (!romaji && isJapaneseInput && inputRomajiPromise) {
+            romaji = await inputRomajiPromise;
+          } else if (!romaji && !isJapaneseInput && hasJapanese(translatedText)) {
+            romaji = await getJapaneseRomaji(translatedText);
+          }
+          if (!active) return;
+          if (isJapaneseInput) setInputRomaji(romaji);
+          else if (hasJapanese(translatedText)) setResultRomaji(romaji);
+          saveCachedTranslation(cacheKey, translatedText, romaji);
+          return;
+        }
+
+        // 4. Fallback: Google Translate jika AI tidak tersedia.
         const targetLang = isJapaneseInput ? "id" : "ja";
         const params = new URLSearchParams({
           client: "gtx",
@@ -755,8 +803,10 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       ? "Kamus Fude"
       : resultSource === "cache"
         ? "Tersimpan di perangkat"
-        : resultSource === "google"
-          ? "Google Translate"
+                : resultSource === "google"
+        ? "Google Translate"
+        : resultSource === "ai"
+          ? "AI (Groq/Gemini)"
           : "";
 
   const handleClear = () => {
