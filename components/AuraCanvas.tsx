@@ -596,89 +596,108 @@ vec2 lightning(vec2 q){
   return vec2(e, flash);
 }
 
-// Hatamoto: dua percikan petir pendek yang menyambar sekilas dari tepi cincin, lalu padam.
-// Mengembalikan (terang, kilat).
+// Hatamoto: badai listrik. Listrik statis merayap di sepanjang cincin tanpa henti, dan tiga petir
+// bercabang menyambar bergantian sambil menerangi seluruh aura. Mengembalikan (terang, kilat).
 vec2 miniArc(vec2 q){
   float rt = length(q);
-  if (rt < 0.95 || rt > 1.8) return vec2(0.0);
+  if (rt < 0.95 || rt > 2.1) return vec2(0.0);
   float ang = atan(q.y, q.x);
+  vec2 dir = vec2(cos(ang), sin(ang));
   float e = 0.0, flash = 0.0;
-  for (int i = 0; i < 2; i++) {
+  float x0 = rt - 1.05;
+  float crawl = exp(-x0 * x0 * 500.0) * (0.35 + 0.65 * noise(dir * 7.0 + vec2(t * 4.0, fract(t * 3.0) * 9.0)));
+  crawl *= smoothstep(0.4, 0.75, noise(dir * 3.0 + vec2(t * 1.2, 4.0)));
+  e += crawl * 1.2;
+  for (int i = 0; i < 3; i++) {
     float fi = float(i);
-    float cyc = t / (1.7 + fi * 0.9) + fi * 0.41;
+    float cyc = t / (1.5 + fi * 0.7) + fi * 0.37;
     float u = fract(cyc);
     float ci = floor(cyc);
-    float fl = exp(-u * 11.0) * (0.7 + 0.3 * sin(u * 120.0));
+    float fl = exp(-u * 9.0) * (0.7 + 0.3 * sin(u * 120.0));
     flash = max(flash, fl);
     if (fl < 0.03) continue;
     float seed = hash(vec2(ci + fi * 5.0, fi + 2.7)) * 40.0;
     float a0 = hash(vec2(ci * 1.7 + fi, 6.3)) * 6.2831853 - 3.14159265;
-    float len = 1.35 + 0.25 * hash(vec2(ci, fi + 4.0));
+    float len = 1.55 + 0.5 * hash(vec2(ci, fi + 4.0));
     float tt = max(rt - 1.0, 0.0);
-    float d = wrapA(ang - a0 - jag(rt, seed) * tt * 0.9) * rt;
-    float vr = smoothstep(0.98, 1.04, rt) * (1.0 - smoothstep(len - 0.15, len, rt));
-    e += (exp(-d * d / 0.0022) + exp(-d * d * 16.0) * 0.3) * vr * fl * 1.5;
+    float da = ang - a0 - jag(rt, seed) * tt * 0.9;
+    float d = wrapA(da) * rt;
+    float vr = smoothstep(0.98, 1.04, rt) * (1.0 - smoothstep(len - 0.2, len, rt));
+    float bolt = (exp(-d * d / 0.004) + exp(-d * d * 12.0) * 0.4) * vr;
+    float rb0 = 1.25 + 0.1 * hash(vec2(ci + 3.0, fi));
+    float dirB = hash(vec2(ci + 5.0, fi + 2.0)) > 0.5 ? 1.0 : -1.0;
+    float rr = max(rt - rb0, 0.0);
+    float dB = wrapA(da - dirB * rr * 0.6 - jag(rt, seed + 9.0) * rr * 0.5) * rt;
+    float vb = smoothstep(rb0, rb0 + 0.03, rt) * (1.0 - smoothstep(rb0 + 0.25, rb0 + 0.45, rt));
+    float branch = (exp(-dB * dB / 0.003) + exp(-dB * dB * 16.0) * 0.3) * vb * 0.8;
+    e += (bolt + branch) * fl * 2.0;
   }
   return vec2(e, flash);
 }
 
-// Daimyo: tiga jalur arus tipis yang mengalir melingkar di sekeliling cincin, tiap jalur beda arah dan kecepatan.
+// Daimyo: empat jalur arus yang mengalir melingkar dengan arah berbeda, ditambah riak yang melebar
+// keluar dari cincin tiap 2,4 detik seperti air dijatuhi tetes.
 float currents(vec2 q){
   float rt = length(q);
-  if (rt < 1.0 || rt > 1.8) return 0.0;
+  if (rt < 1.0 || rt > 2.2) return 0.0;
   float ang = atan(q.y, q.x);
   vec2 dir = vec2(cos(ang), sin(ang));
   float e = 0.0;
-  for (int i = 0; i < 3; i++) {
+  for (int i = 0; i < 4; i++) {
     float fi = float(i);
-    float R = 1.12 + 0.17 * fi + 0.02 * sin(ang * 3.0 + t * 0.8 + fi * 2.0);
+    float R = 1.10 + 0.15 * fi + 0.025 * sin(ang * 3.0 + t * 0.8 + fi * 2.0);
     float x = rt - R;
-    float band = exp(-x * x * 900.0);
+    float band = exp(-x * x * 260.0);
     float sp = mix(0.5, -0.38, mod(fi, 2.0));
-    float seg = pow(0.5 + 0.5 * sin(ang * (2.0 + fi) - t * sp * 2.0 + fi * 1.7), 4.0);
+    float seg = pow(0.5 + 0.5 * sin(ang * (2.0 + fi) - t * sp * 2.0 + fi * 1.7), 2.5);
     float nz = 0.55 + 0.45 * noise(dir * 1.5 + vec2(fi * 5.0, t * 0.3));
-    e += band * seg * nz * (1.0 - 0.22 * fi);
+    e += band * seg * nz * (1.0 - 0.15 * fi) * 1.5;
   }
+  float cyc = fract(t / 2.4);
+  float xr = rt - (1.02 + cyc * 0.95);
+  e += exp(-xr * xr * 380.0) * (1.0 - cyc) * (1.0 - cyc) * 1.3 * (0.7 + 0.3 * noise(dir * 3.0 + vec2(t, 2.0)));
   return e;
 }
 
-// Shogun: tetesan emas lebur lepas dari bagian bawah cincin dan jatuh makin cepat, ekornya memanjang ke atas.
-// Mengembalikan (terang, putih-panas).
+// Shogun: delapan tetes emas lebur besar yang lepas dari bagian bawah cincin dan jatuh makin cepat,
+// dengan pendar hangat di sekelilingnya. Mengembalikan (terang, putih-panas).
 vec2 lavaDrops(vec2 q){
-  if (q.y > -0.5 || q.y < -2.3) return vec2(0.0);
+  if (q.y > -0.4 || q.y < -2.4) return vec2(0.0);
   float e = 0.0, heat = 0.0;
-  for (int i = 0; i < 5; i++) {
+  for (int i = 0; i < 8; i++) {
     float fi = float(i);
     float life = 2.4 + 0.9 * hash(vec2(fi, 3.3));
     float cyc = t / life + hash(vec2(fi, 8.1));
     float u = fract(cyc);
     float ci = floor(cyc);
-    float x0 = (hash(vec2(fi * 1.9 + ci * 0.37, 1.1)) - 0.5) * 1.5;
+    float x0 = (hash(vec2(fi * 1.9 + ci * 0.37, 1.1)) - 0.5) * 1.7;
     float y0 = -sqrt(max(1.0 - x0 * x0, 0.0));
-    vec2 pos = vec2(x0, y0 - 0.05 - u * u * 1.15);
+    vec2 pos = vec2(x0, y0 - 0.05 - u * u * 1.3);
     vec2 d = q - pos;
-    float size = 0.045 * (1.0 - 0.4 * u);
-    float tail = size * (1.5 + 5.0 * u);
+    float size = 0.075 * (1.0 - 0.35 * u);
+    float tail = size * (1.8 + 6.0 * u);
     float dy = d.y > 0.0 ? d.y / tail : d.y / size;
     float dd = dy * dy + d.x * d.x / (size * size);
-    float fade = smoothstep(0.0, 0.08, u) * (1.0 - smoothstep(0.7, 1.0, u));
-    float m = (exp(-dd * 1.6) + exp(-dd * 0.2) * 0.15) * fade;
+    float fade = smoothstep(0.0, 0.08, u) * (1.0 - smoothstep(0.75, 1.0, u));
+    float m = (exp(-dd * 1.4) + exp(-dd * 0.12) * 0.3) * fade;
     e += m;
     heat += m * (1.0 - u);
   }
   return vec2(e, clamp(heat / (e + 0.001), 0.0, 1.0));
 }
 
-// Tenkaichi dan Mugen: tiga lengan spiral tipis yang melengkung keluar dan berputar pelan.
+// Tenkaichi dan Mugen: dua lapis lengan spiral (3 lengan lebar dan 5 lengan tipis berlawanan arah)
+// yang melengkung keluar dan berputar pelan.
 float spiral(vec2 q){
   float rt = length(q);
-  if (rt < 1.02 || rt > 2.2) return 0.0;
+  if (rt < 1.02 || rt > 2.4) return 0.0;
   float ang = atan(q.y, q.x);
   float x = rt - 1.0;
-  float arm = pow(0.5 + 0.5 * cos(ang * 3.0 - x * 5.5 + t * 0.55), 6.0);
-  float fall = exp(-x * 1.6) * smoothstep(0.0, 0.08, x);
+  float armA = pow(0.5 + 0.5 * cos(ang * 3.0 - x * 5.0 + t * 0.7), 3.0);
+  float armB = pow(0.5 + 0.5 * cos(ang * 5.0 + x * 6.5 - t * 0.5), 5.0) * 0.6;
+  float fall = exp(-x * 1.3) * smoothstep(0.0, 0.06, x);
   float n = 0.55 + 0.45 * noise(vec2(cos(ang) * 2.0 + x * 3.0, sin(ang) * 2.0 - t * 0.4));
-  return arm * fall * n;
+  return (armA + armB) * fall * n * 1.5;
 }
 
 // Nihonjin: gerhana di belakang avatar. Cakram gelap, korona tipis, dan cincin berlian yang berputar pelan.
@@ -831,24 +850,29 @@ void main(){
       vec3 tm = 1.0 - exp(-lt * pw * 1.2);
       xr = tm;
       xa = max(tm.r, max(tm.g, tm.b));
-    } else if (sig < 4.5) {
-      vec2 ma = miniArc(q);
-      float la = clamp(ma.x * pw, 0.0, 1.0);
-      xr = mix(c3, vec3(1.0), 0.55) * la;
-      xa = la;
-    } else if (sig < 5.5) {
-      float ca = clamp(currents(q) * pw, 0.0, 1.0) * 0.9;
-      xr = mix(c2, vec3(1.0), 0.35) * ca;
-      xa = ca;
-    } else if (sig < 6.5) {
-      vec2 ld = lavaDrops(q);
-      float la = clamp(ld.x * pw, 0.0, 1.0);
-      xr = mix(mix(c1, c3, 0.5), vec3(1.0), ld.y) * la;
-      xa = la;
     } else {
-      float sa = clamp(spiral(q) * pw, 0.0, 1.0) * 0.8;
-      xr = mix(c2, vec3(1.0), 0.3) * sa;
-      xa = sa;
+      // Rank menengah: kekuatannya dinaikkan supaya efek bentuk benar-benar terlihat, bukan cuma tipis.
+      float pwx = mask * mix(power, 1.0, 0.6);
+      if (sig < 4.5) {
+        vec2 ma = miniArc(q);
+        float la = clamp(ma.x * pwx, 0.0, 1.0);
+        xr = mix(c3, vec3(1.0), 0.75) * la;
+        xa = la;
+        a = clamp(a * (1.0 + 0.45 * ma.y), 0.0, 1.0);
+      } else if (sig < 5.5) {
+        float ca = clamp(currents(q) * pwx, 0.0, 1.0);
+        xr = mix(c2, vec3(1.0), 0.4) * ca;
+        xa = ca;
+      } else if (sig < 6.5) {
+        vec2 ld = lavaDrops(q);
+        float la = clamp(ld.x * pwx, 0.0, 1.0);
+        xr = mix(mix(c1, c3, 0.5), vec3(1.0), ld.y) * la;
+        xa = la;
+      } else {
+        float sa = clamp(spiral(q) * pwx, 0.0, 1.0);
+        xr = mix(c2, vec3(1.0), 0.3) * sa;
+        xa = sa;
+      }
     }
   }
 
