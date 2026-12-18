@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { getRenderScale } from "@/lib/device-tier";
+import { readPointer } from "@/lib/pointer-field";
 
 type Theme = "dark" | "light" | "cute" | "circle";
 
@@ -29,6 +30,11 @@ type Props = {
   tall?: boolean;
   /** Pengali bloom: 1 = bawaan tiap tema, 0 = mati. */
   bloom?: number;
+  /**
+   * Ciri khas rank atas, hanya tema dark (0 = tanpa):
+   * 1 = api pecah jadi serpihan bara berekor (Hao), 2 = petir bercabang (Kensei), 3 = gerhana (Nihonjin).
+   */
+  signature?: number;
 };
 
 // Kanvas 260% bingkai, digeser sedikit ke atas. Cukup lebar supaya sayap dan sinar
@@ -48,7 +54,8 @@ precision mediump float;
 #endif
 varying vec2 v;
 uniform vec3 c1, c2, c3;
-uniform float t, power, smoke, embers, theme, grade, tall;
+uniform float t, power, smoke, embers, theme, grade, tall, sig;
+uniform vec3 mouse; // x, y (satuan bingkai), z = kekuatan reaksi kursor 0..1
 
 float pick(float d, float l, float c){ return theme < 0.5 ? d : (theme < 1.5 ? l : c); }
 
@@ -92,14 +99,23 @@ vec2 emberField(vec2 q){
       float u = fract(cyc);
       float on = step(0.4, hash(vec2(id0 * 3.3 + fi * 5.0, fk * 2.0 + floor(cyc))));
       float yy = 0.3 + u * (2.5 + fi * 0.4);
-      float jx = (h2 - 0.5) * 0.45 + sin(u * 6.0 + h * 6.28) * 0.16 * (0.3 + u);
+      float ph = u * 6.0 + h * 6.28;
+      float jx = (h2 - 0.5) * 0.45 + sin(ph) * 0.16 * (0.3 + u);
       vec2 pc = vec2((id0 + 0.5 + jx) / cols, yy);
+      // Kecepatan bara (per satuan u): dipakai untuk memanjangkan bara jadi garis searah geraknya.
+      vec2 vel = vec2((cos(ph) * 0.96 * (0.3 + u) + sin(ph) * 0.16) / cols, 2.5 + fi * 0.4);
       float size = (0.026 + 0.02 * h) * (1.0 - 0.72 * u) * (1.0 - 0.28 * fi);
       vec2 d = q - pc;
-      d.y *= 0.55;
+      // Bara muda melesat cepat: ekornya panjang dan tipis. Bara tua melambat: kembali bulat.
+      vec2 vd = vel / length(vel);
+      float along = dot(d, vd);
+      float across = dot(d, vec2(-vd.y, vd.x));
+      float tailLen = size * (1.0 + 5.5 * (1.0 - u) * (1.0 - 0.25 * fi));
+      float ss = along > 0.0 ? along / size : along / tailLen;
+      float wd = size * 0.75;
       float fade = smoothstep(0.0, 0.07, u) * pow(1.0 - u, 1.4);
       float flick = 0.7 + 0.3 * sin(t * (8.0 + h * 10.0) + h * 30.0);
-      float dd = dot(d, d) / (size * size);
+      float dd = ss * ss + across * across / (wd * wd);
       float m = (exp(-dd * 1.7) + exp(-dd * 0.12) * 0.22) * fade * flick * on;
       e += m;
       heat += m * (1.0 - u);
@@ -498,9 +514,116 @@ vec3 haloCircle(vec2 q){
   return tint * mist * 0.5 + col + vec3(1.0) * stars * 1.2 + mix(vec3(1.0), c3, 0.4) * comet * 1.0;
 }
 
+// ---------- DARK: ciri khas rank atas ----------
+float wrapA(float x){ return mod(x + 3.14159265, 6.2831853) - 3.14159265; }
+
+// Hao: api pecah jadi serpihan bara yang melesat keluar, ekornya memanjang searah gerak.
+// Mengembalikan (terang, putih-panas).
+vec2 shatterField(vec2 q){
+  float rt = length(q);
+  if (rt < 0.9 || rt > 2.7) return vec2(0.0);
+  float ang = atan(q.y, q.x);
+  const float N = 18.0;
+  float sec = floor((ang + 3.14159265) / 6.2831853 * N);
+  float e = 0.0, heat = 0.0;
+  for (int k = -1; k <= 1; k++) {
+    float id = mod(sec + float(k), N);
+    float h = hash(vec2(id, 1.7)), h2 = hash(vec2(id, 5.3)), h3 = hash(vec2(id, 9.1));
+    float life = 1.6 + 1.2 * h2;
+    float cyc = t / life + h;
+    float u = fract(cyc);
+    float hh = hash(vec2(id + floor(cyc) * 3.1, 2.2));
+    float on = step(0.3, hh);
+    float th = (id + 0.15 + 0.7 * hh) / N * 6.2831853 - 3.14159265;
+    vec2 dir0 = vec2(cos(th), sin(th));
+    float sp = 0.9 + 0.6 * h3;
+    float travel = 1.02 + (1.0 - pow(1.0 - u, 2.2)) * sp;           // meluncur cepat lalu melambat
+    vec2 pos = dir0 * travel + vec2(0.0, 0.35 * u * u);              // sedikit naik seperti bara
+    vec2 vel = dir0 * (2.2 * pow(1.0 - u, 1.2) * sp) + vec2(0.0, 0.7 * u);
+    float spd = max(length(vel), 0.001);
+    vec2 vd = vel / spd;
+    vec2 d = q - pos;
+    float along = dot(d, vd);
+    float across = dot(d, vec2(-vd.y, vd.x));
+    float size = (0.05 + 0.03 * h) * (1.0 - 0.55 * u);
+    float tail = size * (2.0 + 7.0 * clamp(spd * 0.5, 0.0, 1.0));
+    float ss = along > 0.0 ? along / size : along / tail;
+    float dd = ss * ss + across * across / (size * size * 0.8);
+    float fade = smoothstep(0.0, 0.05, u) * pow(1.0 - u, 1.3);
+    float flick = 0.75 + 0.25 * sin(t * 14.0 + h * 30.0);
+    float m = (exp(-dd * 1.8) + exp(-dd * 0.15) * 0.18) * fade * flick * on * 1.6;
+    e += m;
+    heat += m * (1.0 - u);
+  }
+  return vec2(e, clamp(heat / (e + 0.001), 0.0, 1.0));
+}
+
+// Jalur zigzag petir: simpangan sudut sebagai fungsi jarak dari pusat.
+float jag(float x, float seed){
+  return (noise(vec2(x * 6.0 + seed, seed * 3.1)) - 0.5) * 0.9 + (noise(vec2(x * 17.0 + seed * 2.0, seed)) - 0.5) * 0.35;
+}
+
+// Kensei: tiga petir bercabang bergantian menyambar keluar dari bingkai.
+// Mengembalikan (terang petir, kilat global).
+vec2 lightning(vec2 q){
+  float rt = length(q);
+  float ang = atan(q.y, q.x);
+  float e = 0.0, flash = 0.0;
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float cyc = t / (2.1 + fi * 0.8) + fi * 0.37;
+    float u = fract(cyc);
+    float ci = floor(cyc);
+    float fl = exp(-u * 8.0) * (0.65 + 0.35 * sin(u * 140.0));     // denyut cepat lalu padam
+    flash = max(flash, fl);
+    if (fl < 0.03) continue;
+    float seed = hash(vec2(ci + fi * 7.0, fi + 1.3)) * 50.0;
+    float a0 = hash(vec2(ci * 1.3 + fi, 4.1)) * 6.2831853 - 3.14159265;
+    float len = 1.7 + 0.5 * hash(vec2(ci, fi + 9.0));
+    float tt = max(rt - 1.0, 0.0);
+    float daM = ang - a0 - jag(rt, seed) * tt * 0.7;
+    float dM = wrapA(daM) * rt;
+    float vr = smoothstep(0.98, 1.06, rt) * (1.0 - smoothstep(len - 0.25, len, rt));
+    float bolt = (exp(-dM * dM / 0.0028) + exp(-dM * dM * 14.0) * 0.35) * vr;
+    // cabang: lepas dari batang utama di tengah jalan
+    float rb0 = 1.35 + 0.15 * hash(vec2(ci + 3.0, fi));
+    float dirB = hash(vec2(ci + 5.0, fi + 2.0)) > 0.5 ? 1.0 : -1.0;
+    float rr = max(rt - rb0, 0.0);
+    float dB = wrapA(daM - dirB * rr * 0.55 - jag(rt, seed + 9.0) * rr * 0.5) * rt;
+    float vb = smoothstep(rb0, rb0 + 0.03, rt) * (1.0 - smoothstep(rb0 + 0.3, rb0 + 0.55, rt));
+    float branch = (exp(-dB * dB / 0.0016) + exp(-dB * dB * 18.0) * 0.3) * vb * 0.85;
+    e += (bolt + branch) * fl * 1.8;
+  }
+  return vec2(e, flash);
+}
+
+// Nihonjin: gerhana di belakang avatar. Cakram gelap, korona tipis, dan cincin berlian yang berputar pelan.
+void eclipse(vec2 q, out float disk, out vec3 light){
+  float rt = length(q);
+  float ang = atan(q.y, q.x);
+  float R = 1.30 + 0.01 * sin(t * 0.8);
+  disk = (1.0 - smoothstep(R - 0.02, R + 0.01, rt)) * 0.9;
+  float x = rt - R;
+  float ring = exp(-x * x * 600.0);
+  float glow = exp(-max(x, 0.0) * 4.5) * smoothstep(-0.05, 0.03, x) * 0.5;
+  vec2 dir = q / max(rt, 0.001);
+  float stream = noise(dir * 2.6 + vec2(t * 0.08, 0.0)) * 0.6 + noise(dir * 6.0 - vec2(t * 0.12, 0.0)) * 0.4;
+  float streamers = smoothstep(0.35, 0.85, stream) * exp(-max(x, 0.0) * 2.2) * smoothstep(0.0, 0.04, x);
+  float a0 = t * 0.22 + 2.2;
+  vec2 dp = q - vec2(cos(a0), sin(a0)) * R;
+  float diamond = exp(-dot(dp, dp) * 260.0) * 1.4 + cross4(dp * 1.4, 1.0) * 0.9 + exp(-dot(dp, dp) * 12.0) * 0.25;
+  float da = wrapA(ang - a0);
+  ring *= 0.55 + 0.9 * exp(-da * da * 2.0);
+  vec3 warm = mix(c3, vec3(1.0), 0.7);
+  light = warm * (ring * 0.9 + glow * 0.6 + streamers * 0.7 + diamond);
+}
+
 void main(){
   // Satuan: 1.0 = jari-jari bingkai, pusat di tengah foto, y ke atas.
   vec2 q = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
+  // Kursor: api condong ke arah kursor, dan aura sedikit lebih terang di dekatnya.
+  q.x -= clamp(mouse.x, -3.0, 3.0) * mouse.z * 0.1 * max(q.y, 0.0);
+  float near = mouse.z * exp(-dot(q - mouse.xy, q - mouse.xy) * 0.6);
   float r = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(0.56, 0.72, 0.85) : 1.1)));
 
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
@@ -602,6 +725,35 @@ void main(){
     a = (1.0 - exp(-I * pick(1.5, 1.2, 1.1))) * pick(1.0, 1.0, 0.85);
   }
 
+  a = clamp(a * (1.0 + 0.5 * near), 0.0, 1.0);
+
+  // Ciri khas rank atas (hanya dark): 1 = api pecah, 2 = petir bercabang, 3 = gerhana
+  float dk = 0.0, xa = 0.0;
+  vec3 xr = vec3(0.0);
+  if (theme < 0.5 && sig > 0.5) {
+    float pw = mask * power;
+    if (sig < 1.5) {
+      vec2 sh = shatterField(q);
+      float sa = clamp(sh.x * pw, 0.0, 1.0);
+      xr = mix(mix(c1, c3, 0.6), vec3(1.0), sh.y) * sa;
+      xa = sa;
+    } else if (sig < 2.5) {
+      vec2 lg = lightning(q);
+      float la = clamp(lg.x * pw, 0.0, 1.0);
+      xr = mix(vec3(0.78, 0.88, 1.0), vec3(1.0), clamp(lg.x, 0.0, 1.0) * 0.6) * la;   // putih kebiruan: kontras dengan api
+      xa = la;
+      a = clamp(a * (1.0 + 0.3 * lg.y), 0.0, 1.0);
+    } else {
+      float dsk;
+      vec3 lt;
+      eclipse(q, dsk, lt);
+      dk = dsk * min(1.0, pw);
+      vec3 tm = 1.0 - exp(-lt * pw * 1.2);
+      xr = tm;
+      xa = max(tm.r, max(tm.g, tm.b));
+    }
+  }
+
   // Aksesori melayang: muncul dan hilang halus mengikuti tinggi dan jarak dari cincin
   vec3 em = vec3(0.0);
   float ea = 0.0;
@@ -615,8 +767,8 @@ void main(){
     em = mix(base, vec3(1.0), clamp(mt.y, 0.0, 1.0)) * ea;
   }
 
-  float alpha = clamp(a + ea, 0.0, 1.0);
-  vec3 rgb = min(min(col * 1.25, vec3(1.0)) * a + em, vec3(alpha));
+  float alpha = clamp(a + dk * (1.0 - a) + ea + xa, 0.0, 1.0);
+  vec3 rgb = min(min(col * 1.25, vec3(1.0)) * a + em + xr, vec3(alpha));
   // Dither tipis supaya gradasi tidak berpita
   float dn = (hash(gl_FragCoord.xy) - 0.5) / 255.0 * step(0.004, alpha);
   alpha = clamp(alpha + dn, 0.0, 1.0);
@@ -716,7 +868,7 @@ function init() {
   if (gl || failed) return gl;
   const ctx = document.createElement("canvas").getContext("webgl", { alpha: true, premultipliedAlpha: true, depth: false, stencil: false, antialias: false });
   if (!ctx) { failed = true; return null; }
-  const scene = makeProg(ctx, VS, FS, ["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme", "grade", "tall"]);
+  const scene = makeProg(ctx, VS, FS, ["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme", "grade", "tall", "sig", "mouse"]);
   if (!scene) { failed = true; return null; }
   progs = {
     scene,
@@ -813,6 +965,10 @@ export type AuraFrame = {
   embers: number;
   grade: number;
   tall: boolean;
+  /** Ciri khas rank atas (lihat Props.signature). */
+  sig: number;
+  /** Kursor: x, y dalam satuan bingkai, z = kekuatan 0..1. */
+  mouse: [number, number, number];
   kind: Theme;
   /** Pengali bloom: 1 = bawaan, 0 = mati. */
   bloom: number;
@@ -840,6 +996,8 @@ export function renderAuraGL(size: number, f: AuraFrame): HTMLCanvasElement | nu
     g.uniform1f(u.embers, f.embers);
     g.uniform1f(u.grade, f.grade);
     g.uniform1f(u.tall, f.tall ? 1 : 0);
+    g.uniform1f(u.sig, f.sig);
+    g.uniform3f(u.mouse, f.mouse[0], f.mouse[1], f.mouse[2]);
     g.uniform1f(u.theme, THEME_ID[f.kind]);
   };
   const screen: [number, number, number, number] = [0, out.height - size, size, size];
@@ -898,20 +1056,21 @@ function loop(now: number) {
 
 const parse = (s: string) => s.split(",").map((n) => Number(n) / 255);
 
-export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom = 1 }: Props) {
+export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom = 1, signature = 0 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
   const kindNow: Theme = theme ?? (smoke > 0 ? "dark" : "light");
   // Nilai tujuan. Loop menggeser nilai yang tampil pelan-pelan ke sini,
   // jadi aura menyala bertahap dan ganti rank tidak "klik" mendadak.
-  const goal = useRef({ colors, strength, speed, smoke, embers, grade, tall, kind: kindNow, bloom });
-  goal.current = { colors, strength, speed, smoke, embers, grade, tall, kind: kindNow, bloom };
+  const goal = useRef({ colors, strength, speed, smoke, embers, grade, tall, signature, kind: kindNow, bloom });
+  goal.current = { colors, strength, speed, smoke, embers, grade, tall, signature, kind: kindNow, bloom };
 
   useEffect(() => {
     const canvas = ref.current;
     const ctx = canvas?.getContext("2d");
     if (!canvas || !ctx) return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const cur = { rgb: goal.current.colors.map(parse), power: 0, smoke: 0, embers: 0, grade: goal.current.grade };
+    const cur = { rgb: goal.current.colors.map(parse), power: 0, smoke: 0, embers: 0, grade: goal.current.grade, mx: 0, my: 0, mk: 0 };
+    const pt = { x: 0, y: 0 };
     let clock = 0;
     let prev: number | null = null;
     let visible = true;
@@ -933,6 +1092,16 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       cur.embers += (g0.embers - cur.embers) * k;
       cur.grade += (g0.grade - cur.grade) * k;
 
+      // Kursor (hanya perangkat dengan mouse). Diubah ke satuan shader: 1 = jari-jari bingkai.
+      const has = !snap && readPointer(canvas, pt);
+      const half = Math.max(1, canvas.clientWidth) / 2;
+      const km = 1 - Math.exp(-dt * 5);
+      if (has) {
+        cur.mx += ((pt.x / half) * SPAN - cur.mx) * km;
+        cur.my += ((-pt.y / half) * SPAN + LIFT * 2 - cur.my) * km;
+      }
+      cur.mk += ((has ? 1 : 0) - cur.mk) * (1 - Math.exp(-dt * 2.5));
+
       const size = Math.max(1, Math.round(canvas.clientWidth * RES * getRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
@@ -944,6 +1113,8 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
         embers: cur.embers,
         grade: cur.grade,
         tall: g0.tall,
+        sig: g0.signature,
+        mouse: [cur.mx, cur.my, cur.mk],
         kind: g0.kind as Theme,
         // Bloom ikut menyala bertahap bersama aura, dan dikecilkan di rank tinggi supaya detail tidak hilang jadi putih.
         bloom: (g0.bloom * Math.min(1, cur.power)) / Math.pow(Math.max(1, cur.power), 0.8),
