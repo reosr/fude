@@ -77,8 +77,6 @@ interface AnswerFeedback {
   userAnswer: string;
   correct: boolean;
   diagnoses?: Diagnosis[];
-  aiFeedback?: string;
-  aiSuggested?: string;
 }
 
 const PATTERN_GUIDES: Record<number, { structure: string; explanation: string }> = {
@@ -1243,9 +1241,6 @@ export default function SentencePractice({
   const [answer, setAnswer] = useState("");
   const [feedback, setFeedback] = useState<AnswerFeedback | null>(null);
   const [showUpdatedNotice, setShowUpdatedNotice] = useState(false);
-  const [isAiChecking, setIsAiChecking] = useState(false);
-  const [aiExercises, setAiExercises] = useState<SentenceExercise[]>([]);
-  const allPool = useMemo(() => [...pool, ...aiExercises], [pool, aiExercises]);
   const noticeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
@@ -1260,79 +1255,6 @@ export default function SentencePractice({
 
     return () => window.clearTimeout(resetTimeout);
   }, [pool]);
-
-  // Muat soal tambahan dari AI agar latihan tidak berulang.
-  useEffect(() => {
-    let active = true;
-
-    async function loadAiExercises() {
-      try {
-        const response = await fetch("/api/generate-exercises", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            level,
-            bab,
-            grammarIndex,
-            grammar: {
-              pattern: grammar.pattern,
-              formula: grammar.formula,
-              meaning: grammar.meaning,
-              explanation: grammar.explanation,
-            },
-            vocabulary: vocabulary.slice(0, 60),
-            count: 3,
-          }),
-        });
-
-        if (!response.ok || !active) return;
-        const data = (await response.json()) as {
-          exercises?: Array<{
-            prompt?: string;
-            answer?: string;
-            answerKana?: string;
-            sentenceType?: string;
-          }>;
-        };
-
-        if (!active || !Array.isArray(data.exercises)) return;
-
-        const mapped: SentenceExercise[] = data.exercises.map((item, index) => ({
-          id: `ai-${level}-${bab}-${grammarIndex}-${Date.now()}-${index}`,
-          grammarIndex,
-          prompt: item.prompt ?? "",
-          answer: item.answer ?? "",
-          answerKana: item.answerKana ?? item.answer ?? "",
-          sentenceType:
-            item.sentenceType === "question" || item.sentenceType === "transformation"
-              ? item.sentenceType
-              : "statement",
-          acceptedAnswers: [item.answer ?? ""],
-          acceptedKanaAnswers: [item.answerKana ?? item.answer ?? ""],
-        }));
-
-        setAiExercises(mapped.filter((exercise) => exercise.prompt && exercise.answer));
-      } catch {
-        // AI tidak wajib; latihan lokal tetap jalan.
-      }
-    }
-
-    loadAiExercises();
-
-    return () => {
-      active = false;
-    };
-  }, [level, bab, grammarIndex, grammar?.pattern, grammar?.meaning]);
-
-  useEffect(() => {
-    if (aiExercises.length === 0) return;
-    setQueue((previous) => {
-      const existingIds = new Set(previous.map((item) => item.id));
-      const additions = aiExercises.filter((item) => !existingIds.has(item.id));
-      if (additions.length === 0) return previous;
-      return [...previous, ...shuffle(additions)];
-    });
-  }, [aiExercises]);
 
   useEffect(() => () => {
     if (noticeTimer.current) clearTimeout(noticeTimer.current);
@@ -1349,142 +1271,55 @@ export default function SentencePractice({
       return;
     }
 
-    const nextQueue = shuffle(allPool.filter((item) => item.id !== currentExercise.id));
+    const nextQueue = shuffle(pool.filter((item) => item.id !== currentExercise.id));
     setQueue(nextQueue);
     setSeenIds(nextQueue[0] ? [nextQueue[0].id] : [currentExercise.id]);
     setCurrentExercise(nextQueue[0] ?? currentExercise);
   };
 
-  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    if (!currentExercise || !answer.trim() || isAiChecking) return;
+    if (!currentExercise || !answer.trim()) return;
 
     const submittedAnswer = answer.trim();
     const correct = checkAnswer(submittedAnswer, currentExercise);
-
-    const localDiagnoses = correct ? undefined : isLegacyBab1
-      ? diagnoseAnswer(
-        submittedAnswer,
-        currentExercise,
-        getN5Bab1VocabularyTermsForExercise(currentExercise),
-        getSentenceGeneratorLexicon(),
-        getSentenceGeneratorGrammarPatterns(),
-        level,
-        bab,
-      )
-      : diagnoseChapterAnswer(
-        submittedAnswer,
-        currentExercise,
-        getSentenceGeneratorLexicon(),
-        cumulativeVocabulary,
-        getSentenceGeneratorGrammarPatterns(),
-        level,
-        bab,
-      );
 
     setFeedback({
       exercise: currentExercise,
       userAnswer: submittedAnswer,
       correct,
-      diagnoses: localDiagnoses,
+      diagnoses: correct ? undefined : isLegacyBab1
+        ? diagnoseAnswer(
+          submittedAnswer,
+          currentExercise,
+          getN5Bab1VocabularyTermsForExercise(currentExercise),
+          getSentenceGeneratorLexicon(),
+          getSentenceGeneratorGrammarPatterns(),
+          level,
+          bab,
+        )
+        : diagnoseChapterAnswer(
+          submittedAnswer,
+          currentExercise,
+          getSentenceGeneratorLexicon(),
+          cumulativeVocabulary,
+          getSentenceGeneratorGrammarPatterns(),
+          level,
+          bab,
+        ),
     });
     setAnswer("");
 
-    if (correct) {
-      moveToNextExercise();
-      setShowUpdatedNotice(true);
-
-      if (noticeTimer.current) clearTimeout(noticeTimer.current);
-      noticeTimer.current = setTimeout(() => setShowUpdatedNotice(false), 2000);
+    if (!correct) {
+      setShowUpdatedNotice(false);
       return;
     }
 
-    setShowUpdatedNotice(false);
+    moveToNextExercise();
+    setShowUpdatedNotice(true);
 
-    // Jika jawaban tidak persis cocok, coba pemeriksaan AI sebagai penilai kedua.
-    setIsAiChecking(true);
-    setFeedback((previous) =>
-      previous
-        ? { ...previous, aiFeedback: "Memeriksa dengan AI..." }
-        : previous,
-    );
-
-    try {
-      const response = await fetch("/api/grade-translation", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: currentExercise.prompt,
-          expected: currentExercise.answer,
-          accepted: [
-            ...currentExercise.acceptedAnswers,
-            ...currentExercise.acceptedKanaAnswers,
-          ],
-          userAnswer: submittedAnswer,
-        }),
-      });
-
-      if (response.ok) {
-        const data = (await response.json()) as {
-          correct?: boolean;
-          feedback?: string;
-          suggested?: string;
-        };
-
-        if (data.correct === true) {
-          setFeedback({
-            exercise: currentExercise,
-            userAnswer: submittedAnswer,
-            correct: true,
-            aiFeedback: data.feedback,
-            aiSuggested: data.suggested,
-          });
-          moveToNextExercise();
-          setShowUpdatedNotice(true);
-          if (noticeTimer.current) clearTimeout(noticeTimer.current);
-          noticeTimer.current = setTimeout(() => setShowUpdatedNotice(false), 2000);
-          return;
-        }
-
-        setFeedback((previous) =>
-          previous
-            ? {
-                ...previous,
-                correct: false,
-                aiFeedback: data.feedback || "AI menilai jawaban belum tepat.",
-                aiSuggested: data.suggested,
-              }
-            : previous,
-        );
-      } else {
-        let detail = "AI tidak tersedia; diagnosis lokal ditampilkan.";
-        try {
-          const errorData = (await response.json()) as { error?: string };
-          if (errorData?.error) detail = "AI tidak tersedia (" + errorData.error + ").";
-        } catch {
-          // Abaikan body yang tidak bisa dibaca.
-        }
-        setFeedback((previous) =>
-          previous
-            ? {
-                ...previous,
-                aiFeedback: detail,
-              }
-            : previous,
-        );
-      }
-    } catch {
-      setFeedback((previous) =>
-        previous
-          ? {
-              ...previous,
-              aiFeedback: "AI tidak tersedia; diagnosis lokal ditampilkan.",
-            }
-          : previous,
-      );
-    } finally {
-      setIsAiChecking(false);
-    }
+    if (noticeTimer.current) clearTimeout(noticeTimer.current);
+    noticeTimer.current = setTimeout(() => setShowUpdatedNotice(false), 2000);
   };
 
   if (!currentExercise) {
@@ -1553,7 +1388,7 @@ export default function SentencePractice({
           </p>
           <button
             type="submit"
-            disabled={!answer.trim() || isAiChecking}
+            disabled={!answer.trim()}
             className="inline-flex items-center gap-2 rounded-lg bg-[#B8860B] px-4 py-2.5 text-sm font-bold text-[#171512] transition hover:bg-[#D6AD4F] disabled:cursor-not-allowed disabled:opacity-40"
           >
             <Send size={14} />
@@ -1702,23 +1537,6 @@ export default function SentencePractice({
                   )}
                 </div>
               ))}
-            </div>
-          )}
-
-          {(isAiChecking || feedback.aiFeedback) && (
-            <div className="rounded-lg border border-sky-500/20 bg-sky-500/5 p-3">
-              <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-sky-300">
-                Pemeriksaan tambahan
-              </p>
-              <p className="text-sm leading-6 text-[#C7C1B7]">
-                {isAiChecking ? "Memeriksa jawaban..." : feedback.aiFeedback}
-              </p>
-              {!isAiChecking && feedback.aiSuggested && (
-                <p className="mt-2 text-sm text-[#EAE6DD]">
-                  <span className="font-semibold text-sky-200">Saran: </span>
-                  {feedback.aiSuggested}
-                </p>
-              )}
             </div>
           )}
 
