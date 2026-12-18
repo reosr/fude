@@ -30,7 +30,7 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-async function loadUnlockedVocab(): Promise<LearningVocabEntry[]> {
+function loadUnlockedVocab(): LearningVocabEntry[] {
   const progress = getProgress();
   const n3Progress = getN3Progress();
   const babs: any[] = [];
@@ -41,11 +41,16 @@ async function loadUnlockedVocab(): Promise<LearningVocabEntry[]> {
     }
   };
 
-  if (progress >= 1) addChunk(chunk1 as any[], Math.min(progress, 10));
-  if (progress >= 11) addChunk(chunk2 as any[], Math.min(progress, 20));
-  if (progress >= 21) addChunk(chunk3 as any[], Math.min(progress, 30));
-  if (progress >= 31) addChunk(chunk4 as any[], Math.min(progress, 40));
-  if (progress >= 41) addChunk(chunk5 as any[], Math.min(progress, 50));
+  const c1 = (chunk1 as any).default ?? chunk1;
+  const c2 = (chunk2 as any).default ?? chunk2;
+  const c3 = (chunk3 as any).default ?? chunk3;
+  const c4 = (chunk4 as any).default ?? chunk4;
+  const c5 = (chunk5 as any).default ?? chunk5;
+  if (progress >= 1) addChunk(c1 as any[], Math.min(progress, 10));
+  if (progress >= 11) addChunk(c2 as any[], Math.min(progress, 20));
+  if (progress >= 21) addChunk(c3 as any[], Math.min(progress, 30));
+  if (progress >= 31) addChunk(c4 as any[], Math.min(progress, 40));
+  if (progress >= 41) addChunk(c5 as any[], Math.min(progress, 50));
 
   if (n3Progress >= 1) {
     const list = (n3Bunpou as any).default ?? n3Bunpou;
@@ -95,16 +100,14 @@ export default function LatihanKosakataPage() {
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   useEffect(() => {
-    let active = true;
-    loadUnlockedVocab().then((v) => {
-      if (!active) return;
+    try {
+      const v = loadUnlockedVocab();
       setVocab(v);
       setQuestions(buildQuestions(v));
-      setLoading(false);
-    });
-    return () => {
-      active = false;
-    };
+    } catch (e) {
+      console.error("vocab load failed", e);
+    }
+    setLoading(false);
   }, []);
 
   const current = questions[index];
