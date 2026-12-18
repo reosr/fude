@@ -183,6 +183,8 @@ export type OrbFrameParams = {
   accent: RGB;
   hot: RGB;
   compact: boolean;
+  /** Jumlah pita energi yang melilit avatar (0 = tanpa). */
+  ribbons: number;
 };
 
 function disc(c: Ctx, x: number, y: number, r: number, fill: string | CanvasGradient) {
@@ -468,6 +470,108 @@ function drawPearl(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB) 
 }
 
 /**
+ * Pita energi: ribbon cahaya panjang yang melilit avatar di bidang miring, lewat belakang lalu depan foto.
+ * Lebar pita berputar (efek terpelintir), ekornya meruncing dan memudar, kepalanya berpendar.
+ */
+function drawRibbons(back: Ctx, front: Ctx, p: OrbFrameParams, t: number) {
+  const { w, kind, ribbons } = p;
+  const layerOf = (d: number): Ctx => (d <= 0 ? back : front);
+  const scale = Math.max(0.3, Math.min(1.3, w / 164));
+  const N = 70;
+  const TILTS = [-0.38, 0.52, -0.95];
+
+  for (let i = 0; i < ribbons; i++) {
+    const dir = i % 2 ? -1 : 1;
+    const Rx = w * (0.66 + 0.06 * i);
+    const Ry = Rx * (0.2 + 0.08 * i);
+    const tilt = TILTS[i % TILTS.length] + 0.12 * Math.sin(t * 0.35 + i * 2);
+    const ca = Math.cos(tilt);
+    const sa = Math.sin(tilt);
+    const speed = (0.8 + 0.2 * i) * dir;
+    const span = 3.3 + 0.4 * i;
+    const col = i % 2 ? p.accent : p.color;
+    const hot = p.hot;
+    const base = (kind === "cute" ? 8 : 10) * scale * (1 - 0.1 * i);
+
+    const pts: Pt[] = [];
+    const widths: number[] = [];
+    for (let k = 0; k <= N; k++) {
+      const u = k / N;
+      const th = t * speed + i * 2.1 - dir * u * span;
+      const breathe = 1 + 0.06 * Math.sin(3 * th + t * 1.3 + i);
+      const lx = Math.cos(th) * Rx * breathe;
+      const ly = Math.sin(th) * Ry * breathe;
+      const d = Math.sin(th);
+      const persp = 1 + 0.14 * d;
+      pts.push({ x: (lx * ca - ly * sa) * persp, y: (lx * sa + ly * ca) * persp, d });
+      const twist = 0.3 + 0.7 * Math.abs(Math.cos(th * 2.2 + t * 1.7));
+      widths.push(Math.max(0.2, base * Math.pow(1 - u, 0.75) * twist * (1 + 0.3 * d)));
+    }
+
+    const left: [number, number][] = [];
+    const right: [number, number][] = [];
+    for (let k = 0; k <= N; k++) {
+      const a = pts[Math.max(0, k - 1)];
+      const b = pts[Math.min(N, k + 1)];
+      const dx = a.x - b.x;
+      const dy = a.y - b.y;
+      const len = Math.hypot(dx, dy) || 1;
+      left.push([pts[k].x - (dy / len) * widths[k], pts[k].y + (dx / len) * widths[k]]);
+      right.push([pts[k].x + (dy / len) * widths[k], pts[k].y - (dx / len) * widths[k]]);
+    }
+
+    const head = pts[0];
+    const tail = pts[N];
+    const strength = 0.5 + 0.06 * i;
+    let a = 0;
+    while (a < N) {
+      const c = layerOf((pts[a].d + pts[a + 1].d) / 2);
+      let b = a + 1;
+      while (b < N && layerOf((pts[b].d + pts[b + 1].d) / 2) === c) b++;
+      const dim = c === back ? 0.8 : 0.55;
+      c.globalCompositeOperation = "lighter";
+      const g = c.createLinearGradient(head.x, head.y, tail.x, tail.y);
+      g.addColorStop(0, rgba(hot, strength * dim));
+      g.addColorStop(0.2, rgba(mixRgb(hot, col, 0.6), strength * 0.85 * dim));
+      g.addColorStop(0.6, rgba(col, strength * 0.38 * dim));
+      g.addColorStop(1, rgba(col, 0));
+      c.fillStyle = g;
+      c.beginPath();
+      c.moveTo(left[a][0], left[a][1]);
+      for (let k = a + 1; k <= b; k++) c.lineTo(left[k][0], left[k][1]);
+      for (let k = b; k >= a; k--) c.lineTo(right[k][0], right[k][1]);
+      c.closePath();
+      c.fill();
+
+      // Garis inti tipis yang lebih terang.
+      c.lineCap = "round";
+      c.lineJoin = "round";
+      c.lineWidth = Math.max(0.6, base * 0.2);
+      const g2 = c.createLinearGradient(head.x, head.y, tail.x, tail.y);
+      g2.addColorStop(0, rgba(hot, 0.9 * dim));
+      g2.addColorStop(0.5, rgba(hot, 0.18 * dim));
+      g2.addColorStop(1, rgba(hot, 0));
+      c.strokeStyle = g2;
+      c.beginPath();
+      c.moveTo(pts[a].x, pts[a].y);
+      for (let k = a + 1; k <= b; k++) c.lineTo(pts[k].x, pts[k].y);
+      c.stroke();
+      a = b;
+    }
+
+    // Kepala berpendar.
+    const hc = layerOf(head.d);
+    hc.globalCompositeOperation = "lighter";
+    const hr = base * (1.5 + 0.4 * head.d);
+    const g = hc.createRadialGradient(head.x, head.y, 0, head.x, head.y, hr * 3);
+    g.addColorStop(0, rgba(hot, 0.85));
+    g.addColorStop(0.3, rgba(col, 0.35));
+    g.addColorStop(1, rgba(col, 0));
+    disc(hc, head.x, head.y, hr * 3, g);
+  }
+}
+
+/**
  * Menggambar satu frame ke dua kanvas (belakang dan depan foto). Titik (0,0) harus berada di
  * tengah bingkai avatar. Fungsi murni: bisa dipakai untuk pratinjau statis juga.
  */
@@ -655,9 +759,11 @@ type SpiritOrbsProps = {
   compact: boolean;
   /** Warna berganti pelan (pelangi). */
   prism?: boolean;
+  /** Jumlah pita energi yang melilit avatar (0 = tanpa). */
+  ribbons?: number;
 };
 
-export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot, compact, prism = false }: SpiritOrbsProps) {
+export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot, compact, prism = false, ribbons = 0 }: SpiritOrbsProps) {
   const wrapRef = useRef<HTMLSpanElement>(null);
   const backRef = useRef<HTMLCanvasElement>(null);
   const frontRef = useRef<HTMLCanvasElement>(null);
@@ -693,6 +799,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
         w,
         h,
         compact,
+        ribbons,
         color: prism ? hueShift(baseColor, shift) : baseColor,
         accent: prism ? hueShift(baseAccent, shift) : baseAccent,
         hot: prism ? hueShift(baseHot, shift) : baseHot,
@@ -712,6 +819,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
       const frame = params();
       // WebGL dulu; canvas 2D hanya cadangan.
       if (!renderOrbsGL(cb, cf, frame, t, orbState)) renderSpiritOrbsFrame(cb, cf, frame, t);
+      if (frame.ribbons > 0) drawRibbons(cb, cf, frame, t);
     };
 
     const resize = () => {
@@ -751,7 +859,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
       ro.disconnect();
       io.disconnect();
     };
-  }, [reduced, kind, orbs, color, accent, hot, compact, prism]);
+  }, [reduced, kind, orbs, color, accent, hot, compact, prism, ribbons]);
 
   if (reduced) return null;
 
