@@ -31,10 +31,6 @@ export type FxTier = {
   fb: [number, number, number, number];
   /** x = galaksi, y = prominensa plasma, z = pedang hantu, w = cadangan. */
   fc: [number, number, number, number];
-  /** Set-piece sisi light: x = teratai (kelopak berlapis), y = segel geometri suci, z = busur prisma pelangi, w = tirai aurora. */
-  fd?: [number, number, number, number];
-  /** Bentuk segel suci: [jumlah ujung n, parameter sudut m] untuk sdStarN. Pakai star(n, k) untuk bintang beraturan {n/k}. */
-  sg?: [number, number];
   /** Jumlah partikel (sebelum dikali fx). */
   n: number;
   /** Ukuran partikel biasa (jari-jari bingkai = 1). */
@@ -88,67 +84,6 @@ export const FX_TIERS: FxTier[] = [
   T({ P: 4, fa: [1, 0.7, 0.35, 0], fb: [0, 0, 0, 0.55], fc: [0.3, 1, 0, 0], n: 640, sz: 0.03, stretch: 0.14, pm: [0.7, 1.0, 0.8, 0.2], spec: 0.6, shape: 1, specSz: 0.095, pm2: [1.0, 0.25, 2.8, 0.8], cs: [255, 172, 204] }),
 ];
 
-
-// ----------------------------------------------------------------------------------------------
-// Sisi LIGHT: cahaya suci. Aura (varian "aura") memakai tabel penuh; cincin sihir (varian "ring",
-// tema "circle") memakai turunannya yang lebih ringan karena pita rune-nya sudah ramai.
-// ----------------------------------------------------------------------------------------------
-const ZERO4: [number, number, number, number] = [0, 0, 0, 0];
-
-/** Knob ketebalan FX sisi light. 1 = penuh, makin kecil makin kalem. Set-piece dan partikel dikalikan angka ini. */
-export const LIGHT_FX_GAIN = 0.55;
-/** Pengali jumlah partikel sisi light (terpisah supaya set-piece tetap terbaca walau partikel dijarangkan). */
-export const LIGHT_PARTICLE_GAIN = 0.45;
-
-/** Bintang beraturan {n/k} (n ujung, loncat k titik) => [n, m] untuk sdStarN. m = 2n / (n + 2 - 2k). */
-const star = (n: number, k: number): [number, number] => [n, (2 * n) / (n + 2 - 2 * k)];
-
-export const FX_TIERS_LIGHT: FxTier[] = [
-  // 0 Minarai: polos
-  T({ P: 8, fa: ZERO4, fb: ZERO4, fc: ZERO4, n: 0, sz: 0.03, stretch: 0.1, pm: [0.3, 1, 0, 0.1], spec: 0, shape: 3, specSz: 0.05, pm2: [0.3, 1, 0, 0.1], cs: [255, 255, 255] }),
-  // 1 Kenshi: kunang-kunang cahaya perak
-  T({ P: 8, fa: ZERO4, fb: ZERO4, fc: ZERO4, n: 30, sz: 0.024, stretch: 0.08, pm: [0.22, 0.8, 0.4, 0.14], spec: 0.4, shape: 4, specSz: 0.055, pm2: [0.16, 0.5, 0.6, 0.2], cs: [210, 225, 255] }),
-  // 2 Bushi: debu emas + kelopak pertama
-  T({ P: 8, fa: [0, 0, 0, 0.3], fb: ZERO4, fc: ZERO4, fd: [0.3, 0, 0, 0], n: 48, sz: 0.026, stretch: 0.09, pm: [0.28, 1.0, 0.5, 0.15], spec: 0.4, shape: 3, specSz: 0.07, pm2: [0.3, 0.6, 1.2, 0.3], cs: [255, 225, 165] }),
-  // 3 Samurai: bara merah-emas, kelopak, denyut pertama
-  T({ P: 8, fa: [0.5, 0, 0, 0.5], fb: ZERO4, fc: ZERO4, fd: [0.4, 0, 0, 0], n: 80, sz: 0.027, stretch: 0.13, pm: [0.45, 1.3, 0.3, 0.14], spec: 0.3, shape: 1, specSz: 0.075, pm2: [0.7, 0.5, 1.2, 0.4], cs: [255, 175, 150] }),
-  // 4 Hatamoto: segel pentagram ungu
-  T({ P: 8, fa: [0.6, 0, 0, 0.5], fb: ZERO4, fc: ZERO4, fd: [0.35, 0.55, 0, 0], sg: star(5, 2), n: 110, sz: 0.026, stretch: 0.14, pm: [0.55, 1.0, 0.5, 0.2], spec: 0.35, shape: 3, specSz: 0.085, pm2: [0.4, 0.5, 1.6, 0.25], cs: [235, 215, 255] }),
-  // 5 Daimyo: teratai zamrud + segel hexagram
-  T({ P: 8, fa: [0.65, 0, 0, 0.8], fb: ZERO4, fc: ZERO4, fd: [0.6, 0.45, 0, 0], sg: star(6, 2), n: 150, sz: 0.026, stretch: 0.12, pm: [0.4, 1.1, 0.9, 0.18], spec: 0.35, shape: 1, specSz: 0.08, pm2: [0.45, 0.6, 1.4, 0.35], cs: [190, 255, 225] }),
-  // 6 Shogun: sinar emas + teratai + segel
-  T({ P: 5, fa: [0.8, 0.85, 0, 0.4], fb: ZERO4, fc: ZERO4, fd: [0.7, 0.5, 0, 0], sg: star(8, 3), n: 200, sz: 0.029, stretch: 0.14, pm: [0.5, 1.4, 0.3, 0.12], spec: 0.35, shape: 3, specSz: 0.09, pm2: [0.3, 0.8, 1.6, 0.25], cs: [255, 215, 120] }),
-  // 7 Tenkaichi: galaksi + segel bintang
-  T({ P: 5, fa: [0.8, 0.3, 0, 0.5], fb: ZERO4, fc: [0.8, 0, 0, 0], fd: [0.6, 0.7, 0, 0], sg: star(7, 3), n: 260, sz: 0.026, stretch: 0.12, pm: [0.5, 0.8, 1.2, 0.2], spec: 0.4, shape: 3, specSz: 0.095, pm2: [0.4, 0.5, 1.6, 0.25], cs: [255, 225, 240] }),
-  // 8 Hao: aurora + bulu
-  T({ P: 5, fa: [0.9, 0.5, 0, 0.5], fb: ZERO4, fc: ZERO4, fd: [0.5, 0.5, 0, 0.9], sg: star(9, 4), n: 320, sz: 0.028, stretch: 0.16, pm: [0.7, 1.1, 0.4, 0.2], spec: 0.4, shape: 6, specSz: 0.1, pm2: [0.3, -0.5, 0.9, 0.6], cs: [235, 225, 255] }),
-  // 9 Ryujin: giok mengalir
-  T({ P: 5, fa: [0.85, 0.3, 0, 0.9], fb: ZERO4, fc: ZERO4, fd: [0.8, 0.6, 0, 0.4], sg: star(10, 3), n: 360, sz: 0.027, stretch: 0.14, pm: [0.6, 1.1, 1.3, 0.2], spec: 0.35, shape: 1, specSz: 0.085, pm2: [0.6, 0.6, 1.8, 0.3], cs: [190, 255, 225] }),
-  // 10 Mugen: pelangi prisma + tak terhingga
-  T({ P: 4, fa: [0.9, 0.3, 0, 0.4], fb: [0, 0.8, 0, 0], fc: [0.5, 0, 0, 0], fd: [0.6, 0.6, 0.9, 0.4], sg: star(12, 5), n: 400, sz: 0.028, stretch: 0.14, pm: [0.6, 0.9, 1.0, 0.2], spec: 0.45, shape: 3, specSz: 0.095, pm2: [0.5, 0.5, 1.4, 0.3], cs: [255, 225, 255] }),
-  // 11 Tenjin: pilar langit + halo + bulu
-  T({ P: 4, fa: [0.9, 0.4, 0, 0.3], fb: [0, 0, 1, 1], fc: ZERO4, fd: [0.7, 0.5, 0, 0.5], sg: star(8, 3), n: 440, sz: 0.027, stretch: 0.12, pm: [0.45, 1.3, 0.3, 0.16], spec: 0.5, shape: 6, specSz: 0.105, pm2: [0.3, -0.7, 0.9, 0.6], cs: [240, 245, 255] }),
-  // 12 Kensei: bilah cahaya + segel dua belas
-  T({ P: 4, fa: [1, 0.5, 0, 0.4], fb: ZERO4, fc: [0, 0, 0.9, 0], fd: [0.6, 0.8, 0.4, 0], sg: star(12, 5), n: 480, sz: 0.029, stretch: 0.18, pm: [0.8, 0.9, 0.3, 0.15], spec: 0.4, shape: 3, specSz: 0.09, pm2: [1.2, 0.4, 0.6, 0.2], cs: [240, 242, 255] }),
-  // 13 Nihonjin: semuanya sekaligus, badai kelopak
-  T({ P: 4, fa: [1, 0.8, 0, 0.5], fb: [0, 0, 0, 0.6], fc: [0.35, 0, 0, 0], fd: [1, 0.9, 0.7, 0.6], sg: star(16, 5), n: 600, sz: 0.03, stretch: 0.14, pm: [0.7, 1.0, 0.8, 0.2], spec: 0.55, shape: 1, specSz: 0.1, pm2: [1.0, 0.25, 2.4, 0.8], cs: [255, 225, 238] }),
-];
-
-/** Cincin sihir: tanpa sinar, pilar, galaksi, teratai, segel dan aurora (pita rune sudah ada). Sisanya: denyut, pita, prisma, partikel. */
-export const FX_TIERS_CIRCLE: FxTier[] = FX_TIERS_LIGHT.map((c) =>
-  T({
-    ...c,
-    fa: [c.fa[0] * 0.75, 0, 0, c.fa[3]],
-    fb: ZERO4,
-    fc: ZERO4,
-    fd: [0, 0, c.fd?.[2] ?? 0, 0],
-    n: Math.round(c.n * 0.6),
-  }),
-);
-
-export type FxKind = "dark" | "light" | "circle" | "cute";
-const tableOf = (kind?: string): FxTier[] => (kind === "light" ? FX_TIERS_LIGHT : kind === "circle" ? FX_TIERS_CIRCLE : FX_TIERS);
-
 // ----------------------------------------------------------------------------------------------
 // Overlay fragment shader
 // ----------------------------------------------------------------------------------------------
@@ -164,9 +99,7 @@ precision mediump float;
 varying vec2 v;
 uniform vec3 c1, c2, c3;
 uniform float t, power, fxk, surgeP;
-uniform vec4 fa, fb, fc, fd;
-uniform vec2 sg;
-uniform float lt;
+uniform vec4 fa, fb, fc;
 
 const float PI = 3.14159265;
 const float TAU = 6.2831853;
@@ -431,100 +364,6 @@ vec3 blades(float r, float ang, inout float dk){
   return mix(c2, vec3(1.0), 0.55) * I * 1.3 + c1 * glow * launch * 0.5;
 }
 
-// ---------------------------------------------------------------------------------------------
-// SET-PIECE SISI LIGHT
-// ---------------------------------------------------------------------------------------------
-vec3 spectrum(float h){ return 0.5 + 0.5 * cos(TAU * (h + vec3(0.0, 0.33, 0.67))); }
-vec2 rot2(vec2 p, float a){ float c = cos(a), s = sin(a); return vec2(c * p.x - s * p.y, s * p.x + c * p.y); }
-
-// 11. TERATAI: tiga lapis kelopak runcing yang berputar berlawanan arah, bernapas, tepinya menyala.
-vec3 lotus(float r, float ang, float amt){
-  vec3 acc = vec3(0.0);
-  for (int i = 0; i < 3; i++) {
-    float fi = float(i);
-    float on = smoothstep(fi * 0.22 - 0.05, fi * 0.22 + 0.25, amt);
-    float n = 6.0 + 3.0 * fi;
-    float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
-    float lobe = pow(1.0 - abs(sin(n * 0.5 * ang + dir * t * (0.16 + 0.05 * fi) + fi * 1.3)), 1.5);
-    float open = 0.82 + 0.18 * sin(t * 1.1 + fi * 1.9);
-    float r0 = 1.07 + 0.06 * fi;
-    float len = (0.52 - 0.1 * fi) * open;
-    float edge = r0 + len * lobe;
-    float d = r - edge;
-    float line = exp(-d * d / 0.00045);
-    float inside = smoothstep(r0 - 0.01, r0 + 0.03, r) * (1.0 - smoothstep(edge - 0.035, edge, r));
-    float grad = clamp((r - r0) / max(len, 0.01), 0.0, 1.0);
-    float body = inside * (0.16 + 0.75 * grad * grad) * (0.35 + 0.65 * lobe);
-    vec3 col = mix(mix(c1, c2, 0.5 + 0.5 * mod(fi, 2.0)), vec3(1.0), 0.15 + 0.5 * grad);
-    acc += (col * (line * 1.3 * lobe + body) + hotcol(0.7) * line * pow(lobe, 6.0) * 0.8) * on;
-  }
-  return acc;
-}
-
-// Jarak bertanda ke bintang {n/k} (m = n / k). Titik bintang menghadap ke atas.
-float sdStarN(vec2 p, float rad, float n, float m){
-  float an = PI / n;
-  float en = PI / m;
-  vec2 acs = vec2(cos(an), sin(an));
-  vec2 ecs = vec2(cos(en), sin(en));
-  float bn = mod(atan(p.x, p.y), 2.0 * an) - an;
-  p = length(p) * vec2(cos(bn), abs(sin(bn)));
-  p -= rad * acs;
-  p += ecs * clamp(-dot(p, ecs), 0.0, rad * acs.y / ecs.y);
-  return length(p) * sign(p.x);
-}
-
-// 12. SEGEL SUCI: dua bintang geometri berputar berlawanan, cincin tipis, dan simpul yang berkedip di tiap ujung.
-vec3 sigil(vec2 q, float r, float ang, float amt, vec2 sgv){
-  float n = max(sgv.x, 3.0);
-  float m = clamp(sgv.y, 2.0, n);
-  float an = PI / n;
-  float R = 1.55 + 0.02 * sin(t * 0.9);
-  vec2 pa = rot2(q, t * 0.12);
-  vec2 pb = rot2(q, -t * 0.17 + 0.5);
-  float da = abs(sdStarN(pa, R, n, m));
-  float db = abs(sdStarN(pb, R * 0.78, n, m));
-  float dr = abs(r - (R + 0.08));
-  float w = 0.011;
-  float flow = 0.5 + 0.5 * pow(0.5 + 0.5 * cos(ang * 2.0 - t * 1.4), 2.0);
-  float lines = exp(-da * da / (w * w)) + 0.85 * exp(-db * db / (w * w)) + 0.9 * exp(-dr * dr / (w * w * 1.3));
-  float glow = exp(-da * da / (w * w * 40.0)) * 0.22 + exp(-db * db / (w * w * 40.0)) * 0.16;
-  // simpul di ujung bintang luar
-  float av = floor(atan(pa.x, pa.y) / (2.0 * an) + 0.5) * 2.0 * an;
-  float dv = length(pa - R * vec2(sin(av), cos(av)));
-  float node = exp(-dv * dv * 520.0) * (0.55 + 0.45 * sin(t * 3.0 + av * 5.0));
-  vec3 col = mix(mix(c2, vec3(1.0), 0.45), c3, 0.25);
-  return (col * (lines * (0.55 + 0.6 * flow) + glow) + hotcol(0.85) * node * 1.6) * amt;
-}
-
-// 13. BUSUR PRISMA: dua cincin tipis berwarna pelangi dengan kilau yang berputar.
-vec3 prismArc(float r, float ang, float amt){
-  vec3 acc = vec3(0.0);
-  for (int i = 0; i < 2; i++) {
-    float fi = float(i);
-    float dir = fi < 0.5 ? 1.0 : -1.0;
-    float R = 1.12 + 0.09 * fi + 0.025 * sin(ang * 4.0 * dir + t * 1.5 + fi * 2.0);
-    float d = r - R;
-    float head = t * 0.6 * dir + fi * 2.4;
-    float arc = 0.3 + 0.7 * pow(0.5 + 0.5 * cos(ang - head), 2.0);
-    float core = exp(-d * d / 0.00035);
-    float halo = exp(-d * d / 0.012) * 0.18;
-    acc += mix(spectrum(ang / TAU + t * 0.07 + fi * 0.45), vec3(1.0), 0.25) * (core * 1.35 + halo) * arc;
-  }
-  return acc * amt;
-}
-
-// 14. TIRAI AURORA: gorden cahaya warna-warni yang melambai di atas bingkai.
-vec3 auroraVeil(vec2 q, float r, float amt){
-  float w = fbm(vec2(q.x * 1.2 + t * 0.07, t * 0.12));
-  float band = pow(0.5 + 0.5 * sin(q.x * 3.0 + w * 6.0 + t * 0.45), 2.5);
-  float fine = 0.45 + 0.55 * noise(vec2(q.x * 12.0 + w * 4.0, q.y * 1.4 - t * 0.9));
-  float vy = smoothstep(0.55, 1.15, q.y) * (1.0 - smoothstep(1.7, 2.45, q.y));
-  float h = smoothstep(0.6, 2.0, q.y);
-  vec3 col = mix(mix(c1, c2, h), c3, 0.5 + 0.5 * sin(q.x * 1.7 + t * 0.35 + w * 3.0));
-  return col * band * fine * vy * 0.9 * amt * smoothstep(0.98, 1.2, r);
-}
-
 void main(){
   vec2 q = v * ${S} + vec2(0.0, ${L2});
   float r = length(q);
@@ -545,12 +384,6 @@ void main(){
   if (fc.x > 0.001) h += galaxy(q, r, ang) * fc.x;
   if (fc.y > 0.001) h += prominences(r, ang) * fc.y;
   if (fc.z > 0.001) h += blades(r, ang, dk) * fc.z;
-  if (fd.x > 0.001) h += lotus(r, ang, fd.x);
-  if (fd.y > 0.001) h += sigil(q, r, ang, fd.y, sg);
-  if (fd.z > 0.001) h += prismArc(r, ang, fd.z);
-  if (fd.w > 0.001) h += auroraVeil(q, r, fd.w);
-  // Sisi light tidak memakai bayangan gelap (dk): cahaya murni aditif.
-  if (lt > 0.5) dk = 0.0;
 
   h *= mask * power * fxk;
   vec3 tm = 1.0 - exp(-h * 1.25);
@@ -728,8 +561,6 @@ export type FxFrame = {
   tier: number;
   /** 0..1: kualitas. < 0.6 mematikan set-piece berat dan memangkas partikel. */
   fx: number;
-  /** Tema aura yang meminta FX (menentukan tabel rank). Bawaan: dark. */
-  kind?: string;
 };
 
 type Prog = { p: WebGLProgram; u: Record<string, WebGLUniformLocation | null> };
@@ -767,7 +598,7 @@ function prng(seed: number) {
 
 function initFx(g: WebGLRenderingContext): FxGL | null {
   if (cache.has(g)) return cache.get(g) ?? null;
-  const overlay = compile(g, FX_VS, FX_FS, ["p"], ["c1", "c2", "c3", "t", "power", "fxk", "surgeP", "fa", "fb", "fc", "fd", "sg", "lt"]);
+  const overlay = compile(g, FX_VS, FX_FS, ["p"], ["c1", "c2", "c3", "t", "power", "fxk", "surgeP", "fa", "fb", "fc"]);
   // Atribut 0 dibiarkan untuk segitiga layar penuh milik AuraCanvas, partikel pakai 1 dan 2.
   const part = compile(g, PT_VS, PT_FS, ["_unused", "sd", "cn"], ["t", "surgeP", "burst", "spec", "shape", "sz", "specSz", "stretch", "fxk", "pm", "pm2", "c1", "c2", "c3", "cs"]);
   const vbo = g.createBuffer();
@@ -794,8 +625,8 @@ function initFx(g: WebGLRenderingContext): FxGL | null {
 }
 
 /** 0..1: seberapa kuat denyut surge saat ini (dipakai untuk memompa kecerahan aura dasar dan bloom). */
-export function surgeEnv(tf: number, tier: number, kind?: string): number {
-  const c = tableOf(kind)[tier];
+export function surgeEnv(tf: number, tier: number): number {
+  const c = FX_TIERS[tier];
   if (!c || c.fa[0] <= 0) return 0;
   const ub = (tf % c.P) / 1.6;
   if (ub >= 1) return 0;
@@ -809,20 +640,15 @@ const mul = (a: number[], k: number) => a.map((x) => x * k) as [number, number, 
  * Mengembalikan false kalau FX tidak tersedia (shader gagal dsb): aura dasar tetap tampil.
  */
 export function drawFx(g: WebGLRenderingContext, target: WebGLFramebuffer | null, vp: [number, number, number, number], f: FxFrame): boolean {
-  const cfg = tableOf(f.kind)[f.tier];
+  const cfg = FX_TIERS[f.tier];
   if (!cfg || f.tier <= 0 || f.fx <= 0) return false;
   const fx = initFx(g);
   if (!fx) return false;
 
   const lite = f.fx < 0.6;
-  const gain = f.kind === "light" || f.kind === "circle" ? LIGHT_FX_GAIN : 1;
-  const fa = mul(cfg.fa, gain);
-  const fb = lite ? ([0, 0, 0, cfg.fb[3] * gain] as [number, number, number, number]) : mul(cfg.fb, gain);
-  const fc = lite ? ([0, cfg.fc[1] * gain, 0, 0] as [number, number, number, number]) : mul(cfg.fc, gain);
-  // Set-piece light: teratai dan prisma murah (tetap menyala di dock), segel dan aurora hanya di tampilan penuh.
-  const fd0 = cfg.fd ?? [0, 0, 0, 0];
-  const fd = lite ? ([fd0[0] * gain, 0, fd0[2] * gain, 0] as [number, number, number, number]) : mul(fd0, gain);
-  const sg = cfg.sg ?? [6, 3];
+  const fa = mul(cfg.fa, 1);
+  const fb = lite ? ([0, 0, 0, cfg.fb[3]] as [number, number, number, number]) : mul(cfg.fb, 1);
+  const fc = lite ? ([0, cfg.fc[1], 0, 0] as [number, number, number, number]) : mul(cfg.fc, 1);
   const [c1, c2, c3] = f.rgb;
   const tf = f.tf % 640;
 
@@ -845,15 +671,11 @@ export function drawFx(g: WebGLRenderingContext, target: WebGLFramebuffer | null
   g.uniform4f(o.u.fa, fa[0], fa[1], fa[2], fa[3]);
   g.uniform4f(o.u.fb, fb[0], fb[1], fb[2], fb[3]);
   g.uniform4f(o.u.fc, fc[0], fc[1], fc[2], fc[3]);
-  g.uniform4f(o.u.fd, fd[0], fd[1], fd[2], fd[3]);
-  g.uniform2f(o.u.sg, sg[0], sg[1]);
-  g.uniform1f(o.u.lt, f.kind === "light" || f.kind === "circle" ? 1 : 0);
   g.drawArrays(g.TRIANGLES, 0, 3);
 
   // 2. Partikel (aditif)
   g.blendFunc(g.ONE, g.ONE);
-  const pg = gain < 1 ? LIGHT_PARTICLE_GAIN : 1;
-  const n = Math.min(fx.max, Math.round(cfg.n * Math.min(1, f.fx) * pg));
+  const n = Math.min(fx.max, Math.round(cfg.n * Math.min(1, f.fx)));
   if (n > 0) {
     const pp = fx.part;
     g.useProgram(pp.p);
@@ -885,3 +707,4 @@ export function drawFx(g: WebGLRenderingContext, target: WebGLFramebuffer | null
   g.disable(g.BLEND);
   return true;
 }
+
