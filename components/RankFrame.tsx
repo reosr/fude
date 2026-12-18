@@ -1108,7 +1108,7 @@ function DarkFrame({
 
         {/* Aura naik (WebGL) */}
         {look.layers.length > 0 && (
-          <AuraCanvas colors={[c, a, hot]} strength={DARK_AURA_POWER[tierIndex] ?? 1.25} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} signature={FX_SIGNATURE ? (DARK_SIGNATURE[tierIndex] ?? 0) : 0} />
+          <AuraCanvas colors={[c, a, hot]} strength={DARK_AURA_POWER[tierIndex] ?? 1.25} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} signature={FX_SIGNATURE ? (DARK_SIGNATURE[tierIndex] ?? 0) : 0} tier={tierIndex} fx={compact ? 0.4 : 1} />
         )}
 
         {/* Tanduk (rank atas) */}

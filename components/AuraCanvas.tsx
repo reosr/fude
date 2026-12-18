@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { getRenderScale } from "@/lib/device-tier";
+import { AURA_LIFT, AURA_SPAN, drawFx, surgeEnv } from "./aura-fx";
 
 type Theme = "dark" | "light" | "cute" | "circle";
 
@@ -35,12 +36,19 @@ type Props = {
    * 4 = percikan petir pendek (Hatamoto), 5 = arus melingkar (Daimyo), 6 = tetesan lebur (Shogun), 7 = lengan spiral (Tenkaichi, Mugen).
    */
   signature?: number;
+  /**
+   * Indeks rank (0..13) untuk lapisan FX bergaya AAA (hanya tema dark): partikel GPU, shockwave surge,
+   * dan set-piece unik per rank (lihat aura-fx.ts). 0 = tanpa FX.
+   */
+  tier?: number;
+  /** Kualitas FX 0..1. 1 = penuh, < 0.6 = ringan (tanpa set-piece berat, partikel dipangkas). Pakai ~0.4 untuk dock. */
+  fx?: number;
 };
 
 // Kanvas 260% bingkai, digeser sedikit ke atas. Cukup lebar supaya sayap dan sinar
 // panjang (light) sudah pudar sebelum mencapai tepi kanvas, jadi tidak terpotong kotak.
-const SPAN = 2.6;
-const LIFT = 0.2;
+const SPAN = AURA_SPAN;
+const LIFT = AURA_LIFT;
 /** WebGL sekarang dipakai, jadi kanvas boleh penuh supaya garis tipis tetap tajam. */
 const RES = 1;
 const THEME_ID: Record<Theme, number> = { dark: 0, light: 1, cute: 2, circle: 3 };
@@ -1092,6 +1100,12 @@ export type AuraFrame = {
   kind: Theme;
   /** Pengali bloom: 1 = bawaan, 0 = mati. */
   bloom: number;
+  /** Waktu nyata (detik) untuk lapisan FX. */
+  tf: number;
+  /** Rank untuk FX (0 = mati). */
+  tier: number;
+  /** Kualitas FX 0..1. */
+  fx: number;
 };
 
 /**
@@ -1124,12 +1138,15 @@ export function renderAuraGL(size: number, f: AuraFrame): HTMLCanvasElement | nu
   if (!rig) {
     // Tanpa bloom (atau perangkat tidak mendukung): gambar langsung ke layar.
     pass(g, scene, null, screen, [], setScene);
+    if (f.kind === "dark" && f.tier > 0) drawFx(g, null, screen, f);
     return out;
   }
 
   const bl = BLOOM[f.kind];
   const { A, B, C, D, E } = rig;
   pass(g, scene, A, [0, 0, size, size], [], setScene);
+  // Lapisan FX digambar ke tekstur yang sama SEBELUM bloom, jadi partikel dan shockwave ikut menyala.
+  if (f.kind === "dark" && f.tier > 0) drawFx(g, A.fbo, [0, 0, size, size], f);
   pass(g, bright!, B, [0, 0, B.w, B.h], [A.tex], (u) => {
     g.uniform1i(u.tex, 0);
     g.uniform2f(u.px, 1 / size, 1 / size);
@@ -1175,13 +1192,13 @@ function loop(now: number) {
 
 const parse = (s: string) => s.split(",").map((n) => Number(n) / 255);
 
-export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom = 1, signature = 0 }: Props) {
+export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom = 1, signature = 0, tier = 0, fx = 1 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
   const kindNow: Theme = theme ?? (smoke > 0 ? "dark" : "light");
   // Nilai tujuan. Loop menggeser nilai yang tampil pelan-pelan ke sini,
   // jadi aura menyala bertahap dan ganti rank tidak "klik" mendadak.
-  const goal = useRef({ colors, strength, speed, smoke, embers, grade, tall, signature, kind: kindNow, bloom });
-  goal.current = { colors, strength, speed, smoke, embers, grade, tall, signature, kind: kindNow, bloom };
+  const goal = useRef({ colors, strength, speed, smoke, embers, grade, tall, signature, kind: kindNow, bloom, tier, fx });
+  goal.current = { colors, strength, speed, smoke, embers, grade, tall, signature, kind: kindNow, bloom, tier, fx };
 
   useEffect(() => {
     const canvas = ref.current;
@@ -1190,6 +1207,7 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const cur = { rgb: goal.current.colors.map(parse), power: 0, smoke: 0, embers: 0, grade: goal.current.grade };
     let clock = 0;
+    let fxClock = 0;
     let prev: number | null = null;
     let visible = true;
 
@@ -1198,6 +1216,8 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       const dt = prev === null ? 0 : Math.min(0.1, Math.max(0, seconds - prev));
       prev = seconds;
       clock += dt * g0.speed * 0.6;
+      // FX pakai waktu nyata supaya irama surge sama di semua rank, tidak ikut kecepatan api.
+      fxClock = (fxClock + dt) % 640;
       // Bingkai diam atau gerak dikurangi: langsung ke nilai akhir, tanpa animasi nyala.
       const snap = reduced || !!canvas.closest(".rf-still");
       const k = snap ? 1 : 1 - Math.exp(-dt * 3);
@@ -1213,10 +1233,16 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       const size = Math.max(1, Math.round(canvas.clientWidth * RES * getRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
+      const fxOn = g0.kind === "dark" && g0.tier > 0 && g0.fx > 0;
+      // Denyut surge: api dasar dan bloom ikut "memompa" sesaat saat ledakan terjadi.
+      const pump = fxOn ? surgeEnv(fxClock, g0.tier) : 0;
       const out = renderAuraGL(size, {
         rgb: cur.rgb,
         t: clock,
-        power: cur.power,
+        tf: fxClock,
+        tier: fxOn ? g0.tier : 0,
+        fx: g0.fx,
+        power: cur.power * (1 + 0.15 * pump),
         smoke: cur.smoke,
         embers: cur.embers,
         grade: cur.grade,
@@ -1224,7 +1250,7 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
         sig: g0.signature,
         kind: g0.kind as Theme,
         // Bloom ikut menyala bertahap bersama aura, dan dikecilkan di rank tinggi supaya detail tidak hilang jadi putih.
-        bloom: (g0.bloom * Math.min(1, cur.power)) / Math.pow(Math.max(1, cur.power), 0.8),
+        bloom: ((g0.bloom * Math.min(1, cur.power)) / Math.pow(Math.max(1, cur.power), 0.8)) * (1 + 0.35 * pump),
       });
       if (!out) {
         // Cadangan tanpa WebGL: pendar diam.
