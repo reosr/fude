@@ -114,8 +114,8 @@ const RING_THIN: [number, number] = [2, 3.5];
 const TIERS: Tier[] = [
   // 0 Minarai: sederhana
   { ring: "linear-gradient(135deg,#8b9098,#555a62)", color: "150,155,165", glow: 0, pulse: false, prism: false, spin: null, glint: null, ripples: 0, rays: 0, outerRing: false, orbits: [], rise: 0, sparkles: [], crown: null, thickness: [1.5, 3] },
-  // 1 Kenshi: baja perak, glow jelas, satu kerlip di cincin
-  { ring: "linear-gradient(135deg,#eef4fc,#7f93ad 50%,#eef4fc)", color: "170,200,240", glow: 0.9, pulse: false, prism: false, spin: null, glint: 4, ripples: 0, rays: 0, outerRing: false, orbits: [], rise: 0, sparkles: [40], crown: null, thickness: RING_THIN },
+  // 1 Kenshi: baja perak, glow lembut, satu kerlip di cincin
+  { ring: "linear-gradient(135deg,#eef4fc,#7f93ad 50%,#eef4fc)", color: "170,200,240", glow: 0.65, pulse: false, prism: false, spin: null, glint: 4, ripples: 0, rays: 0, outerRing: false, orbits: [], rise: 0, sparkles: [40], crown: null, thickness: RING_THIN },
   // 2 Bushi: perunggu, kilau, satu bara mengorbit
   { ring: "linear-gradient(135deg,#f6cf9c,#a2622f 50%,#ecb277)", color: "240,160,90", glow: 0.8, pulse: false, prism: false, spin: null, glint: 3.4, ripples: 0, rays: 0, outerRing: false, orbits: [{ count: 1, seconds: 7 }], rise: 0, sparkles: [], crown: null, thickness: RING_THIN },
   // 3 Samurai: merah tua dan emas, aura berdenyut, gelombang
@@ -173,7 +173,7 @@ type Aura = {
 // Sejajar dengan TIERS (indeks yang sama). null = tanpa aura.
 const AURAS: (Aura | null)[] = [
   null, // Minarai
-  { colors: ["190,215,255", "235,245,255", "140,170,225"], strength: 0.75, wisps: 1, flicker: false, swirl: 14 }, // Kenshi: kabut perak, mulai terlihat
+  { colors: ["190,215,255", "235,245,255", "140,170,225"], strength: 0.6, wisps: 1, flicker: false, swirl: 14 }, // Kenshi: kabut perak tipis
   { colors: ["255,190,120", "255,225,170", "210,120,60"], strength: 0.7, wisps: 2, flicker: false, swirl: 12 }, // Bushi: pendar perunggu
   { colors: ["255,70,80", "255,170,90", "200,30,50"], strength: 0.85, wisps: 5, flicker: true, swirl: 9 }, // Samurai: api merah
   { colors: ["160,110,255", "220,180,255", "255,205,110"], strength: 0.9, wisps: 6, flicker: false, swirl: 9 }, // Hatamoto: energi ungu
@@ -677,8 +677,8 @@ const obsidian = (c: string, a: string) =>
 const DARK_LOOKS: DarkLook[] = [
   // 0 Minarai: grafit polos
   { color: "120,112,140", accent: "170,160,200", hot: "210,205,230", thickness: [1.5, 3], glow: 0, layers: [], streaks: 0, embers: 0, reach: 1, bolts: 0, corona: 0, glint: null, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 0, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
-  // 1 Kenshi (lv 3): kabut bulan perak-lavender yang jelas terlihat, plus satu permata kecil mulai mengorbit
-  { color: "168,172,225", accent: "215,220,255", hot: "248,249,255", thickness: RING_THIN, glow: 0.85, layers: [L("c", "tight", 0.03, 0.007, 1, 15, 0.9), L("k", "tight", 0.03, 0.008, 2, 17, 0.6)], streaks: 0, embers: 0, reach: 0.8, bolts: 0, corona: 0.6, glint: 4, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 1, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
+  // 1 Kenshi (lv 3): kabut bulan perak-lavender yang masih tipis, plus satu permata kecil mulai mengorbit
+  { color: "168,172,225", accent: "215,220,255", hot: "248,249,255", thickness: RING_THIN, glow: 0.55, layers: [L("c", "tight", 0.03, 0.007, 1, 15, 0.7), L("k", "tight", 0.03, 0.008, 2, 17, 0.45)], streaks: 0, embers: 0, reach: 0.8, bolts: 0, corona: 0.42, glint: 5, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 1, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
   // 2 Bushi (lv 6): hijau racun, dua serpihan kristal mulai mengorbit
   { color: "60,205,95", accent: "200,255,120", hot: "238,255,205", thickness: RING_THIN, glow: 0.7, layers: [L("c", "tight", 0.03, 0.008, 3, 11, 0.8), L("a", "tight", 0.05, 0.006, 5, 8, 0.4), L("k", "tight", 0.03, 0.008, 4, 12, 0.55)], streaks: 0, embers: 3, reach: 0.9, bolts: 0, corona: 0.5, glint: 5, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 2, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
   // 3 Samurai (lv 10): merah darah, lingkaran sihir segitiga muncul
@@ -2097,8 +2097,8 @@ type CuteLook = {
 const CUTE_LOOKS: CuteLook[] = [
   // 0 Minarai: pink polos, belum ada aura
   { colors: ["255,170,205", "255,225,240", "220,195,255"], strength: 0.3, stage: 0, hearts: 0, twinkles: 0, orbs: 0, wings: 0, bow: false, ears: false, tiara: false, lace: false, sigil: 0, ribbons: 0, petals: 0, rainbow: false, sideBows: false, pearls: false, charms: 0, flowers: false, rays: false, prism: false, thickness: [1.5, 3] },
-  // 1 Kenshi: kepulan kecil yang jelas, tiga kerlip dan satu partikel
-  { colors: ["255,160,200", "255,230,242", "200,220,255"], strength: 0.65, stage: 1, hearts: 0, twinkles: 3, orbs: 1, wings: 0, bow: false, ears: false, tiara: false, lace: false, sigil: 0, ribbons: 0, petals: 0, rainbow: false, sideBows: false, pearls: false, charms: 0, flowers: false, rays: false, prism: false, thickness: RING_THIN },
+  // 1 Kenshi: kepulan kecil, dua kerlip dan satu partikel
+  { colors: ["255,160,200", "255,230,242", "200,220,255"], strength: 0.55, stage: 1, hearts: 0, twinkles: 2, orbs: 1, wings: 0, bow: false, ears: false, tiara: false, lace: false, sigil: 0, ribbons: 0, petals: 0, rainbow: false, sideBows: false, pearls: false, charms: 0, flowers: false, rays: false, prism: false, thickness: RING_THIN },
   // 2 Bushi: masih kecil, satu hati dan dua partikel
   { colors: ["255,150,190", "255,235,210", "255,200,230"], strength: 0.6, stage: 1, hearts: 1, twinkles: 3, orbs: 2, wings: 0, bow: false, ears: false, tiara: false, lace: false, sigil: 0, ribbons: 0, petals: 0, rainbow: false, sideBows: false, pearls: false, charms: 0, flowers: false, rays: false, prism: false, thickness: RING_THIN },
   // 3 Samurai: kabut pertama mulai naik
