@@ -8,11 +8,7 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
-<<<<<<< HEAD
-import { RANKS, getRankForLevel } from "@/lib/gamification";
-=======
 import { RANKS, getRankForLevel, getFudeProfile, saveFudeProfile, PROFILE_UPDATED_EVENT, type FudeProfile } from "@/lib/gamification";
->>>>>>> 43865f8c24b076449b93e59465259f20c97e647a
 import SpiritOrbs from "@/components/SpiritOrbs";
 import AuraCanvas from "@/components/AuraCanvas";
 
@@ -1537,10 +1533,6 @@ function tierProfileField(side: RankSide): "rankTierChoiceLight" | "rankTierChoi
 
 function readTierChoiceForSide(side: RankSide): RankTierChoice {
   try {
-<<<<<<< HEAD
-    const raw = window.localStorage.getItem(TIER_KEY);
-    if (raw === null || raw === "auto") return "auto";
-=======
     const profile = getFudeProfile();
     const field = tierProfileField(side);
     const value = profile[field];
@@ -1569,15 +1561,12 @@ function readTierChoiceForSide(side: RankSide): RankTierChoice {
       const value = Number(globalRaw);
       return Number.isInteger(value) && value >= 0 ? value : "auto";
     }
->>>>>>> 43865f8c24b076449b93e59465259f20c97e647a
     const value = Number(raw);
     return Number.isInteger(value) && value >= 0 ? value : "auto";
   } catch {
     return "auto";
   }
 }
-const VARIANT_KEY = "fude-rank-variant";
-const VARIANT_EVENT = "fude-rank-variant-change";
 
 function readTierChoice(): RankTierChoice {
   let side: RankSide = "light";
@@ -1599,14 +1588,11 @@ export function setRankTierChoice(choice: RankTierChoice, side?: RankSide) {
   } catch {
     // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
   }
-<<<<<<< HEAD
-=======
   try {
     saveFudeProfile({ [profileField]: choice } as Partial<FudeProfile>);
   } catch {
     // Profil belum bisa disimpan; pilihan tetap tersimpan lokal.
   }
->>>>>>> 43865f8c24b076449b93e59465259f20c97e647a
   window.dispatchEvent(new Event(TIER_EVENT));
 }
 
@@ -1624,6 +1610,9 @@ const getServerTier = (): RankTierChoice => "auto";
 export function useRankTierChoice(): RankTierChoice {
   return useSyncExternalStore(subscribeTier, readTierChoice, getServerTier);
 }
+
+const VARIANT_KEY = "fude-rank-variant";
+const VARIANT_EVENT = "fude-rank-variant-change";
 
 function readVariant(): RankFrameVariant {
   try {
