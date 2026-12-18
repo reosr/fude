@@ -1,0 +1,310 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
+import { getProgress, getN3Progress } from "@/lib/progress";
+import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
+import chunk1 from "../../data/bab-chunk-1-to-10.json";
+import chunk2 from "../../data/bab-chunk-11-to-20.json";
+import chunk3 from "../../data/bab-chunk-21-to-30.json";
+import chunk4 from "../../data/bab-chunk-31-to-40.json";
+import chunk5 from "../../data/bab-chunk-41-to-50.json";
+import n3Bunpou from "../../data/n3-bunpou.json";
+import type { LearningVocabEntry } from "@/data/learning-types";
+import { ArrowLeft, Volume2, RotateCcw, Trophy, Flame } from "lucide-react";
+
+type Question = {
+  vocab: LearningVocabEntry;
+  choices: string[];
+  correctIndex: number;
+};
+
+const AUDIO_INDEX = minnaVocabAudioIndexData as Record<string, string>;
+
+function shuffle<T>(arr: T[]): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+async function loadUnlockedVocab(): Promise<LearningVocabEntry[]> {
+  const progress = getProgress();
+  const n3Progress = getN3Progress();
+  const babs: any[] = [];
+
+  const addChunk = (list: any[], maxBab: number) => {
+    for (const bab of list) {
+      if (Number(bab.bab) <= maxBab) babs.push(bab);
+    }
+  };
+
+  if (progress >= 1) addChunk(chunk1 as any[], Math.min(progress, 10));
+  if (progress >= 11) addChunk(chunk2 as any[], Math.min(progress, 20));
+  if (progress >= 21) addChunk(chunk3 as any[], Math.min(progress, 30));
+  if (progress >= 31) addChunk(chunk4 as any[], Math.min(progress, 40));
+  if (progress >= 41) addChunk(chunk5 as any[], Math.min(progress, 50));
+
+  if (n3Progress >= 1) {
+    const list = (n3Bunpou as any).default ?? n3Bunpou;
+    (list as any[]).slice(0, n3Progress).forEach((ch, i) => {
+      babs.push({ ...ch, bab: i + 51 });
+    });
+  }
+
+  const seen = new Set<string>();
+  const vocab: LearningVocabEntry[] = [];
+  for (const bab of babs) {
+    for (const v of bab.vocab ?? []) {
+      const key = `${v.kanji}|${v.kana}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      vocab.push(v as LearningVocabEntry);
+    }
+  }
+  return vocab;
+}
+
+function buildQuestions(vocab: LearningVocabEntry[], count = 20): Question[] {
+  if (vocab.length < 4) return [];
+  const meanings = vocab.map((v) => v.meaning);
+  const pool = shuffle(vocab).slice(0, Math.min(count, vocab.length));
+  return pool.map((v) => {
+    const wrong = shuffle(meanings.filter((m) => m !== v.meaning)).slice(0, 3);
+    const choices = shuffle([v.meaning, ...wrong]);
+    return {
+      vocab: v,
+      choices,
+      correctIndex: choices.indexOf(v.meaning),
+    };
+  });
+}
+
+export default function LatihanKosakataPage() {
+  const [vocab, setVocab] = useState<LearningVocabEntry[]>([]);
+  const [questions, setQuestions] = useState<Question[]>([]);
+  const [index, setIndex] = useState(0);
+  const [selected, setSelected] = useState<number | null>(null);
+  const [score, setScore] = useState(0);
+  const [streak, setStreak] = useState(0);
+  const [bestStreak, setBestStreak] = useState(0);
+  const [loading, setLoading] = useState(true);
+  const [finished, setFinished] = useState(false);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    loadUnlockedVocab().then((v) => {
+      if (!active) return;
+      setVocab(v);
+      setQuestions(buildQuestions(v));
+      setLoading(false);
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const current = questions[index];
+
+  const playAudio = (v: LearningVocabEntry) => {
+    const key = JSON.stringify([v.kanji, v.kana]);
+    const url = AUDIO_INDEX[key];
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current = null;
+    }
+    if (url) {
+      const audio = new Audio(url);
+      audioRef.current = audio;
+      audio.play().catch(() => speakFallback(v.kana));
+    } else {
+      speakFallback(v.kana);
+    }
+  };
+
+  const speakFallback = (text: string) => {
+    if (!("speechSynthesis" in window)) return;
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "ja-JP";
+    u.rate = 0.9;
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(u);
+  };
+
+  const handleSelect = (i: number) => {
+    if (selected !== null || !current) return;
+    setSelected(i);
+    const correct = i === current.correctIndex;
+    if (correct) {
+      setScore((s) => s + 1);
+      setStreak((s) => {
+        const next = s + 1;
+        setBestStreak((b) => Math.max(b, next));
+        return next;
+      });
+    } else {
+      setStreak(0);
+    }
+  };
+
+  const handleNext = () => {
+    if (index + 1 >= questions.length) {
+      setFinished(true);
+      return;
+    }
+    setIndex((i) => i + 1);
+    setSelected(null);
+  };
+
+  const handleRestart = () => {
+    setQuestions(buildQuestions(vocab));
+    setIndex(0);
+    setSelected(null);
+    setScore(0);
+    setStreak(0);
+    setBestStreak(0);
+    setFinished(false);
+  };
+
+  if (loading) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-text))]">
+        <div className="animate-pulse text-lg font-bold">Memuat kosakata...</div>
+      </div>
+    );
+  }
+
+  if (vocab.length < 4) {
+    return (
+      <div className="min-h-screen flex flex-col items-center justify-center gap-4 bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-text))] p-6 text-center">
+        <h1 className="text-2xl font-black">Latihan Kosakata</h1>
+        <p className="text-[rgb(var(--fp-dim))] max-w-md">
+          Belum cukup kosakata terbuka. Selesaikan bab pertama di halaman Belajar untuk mulai latihan.
+        </p>
+        <Link href="/belajar" className="rounded-full bg-[rgb(var(--fp-gold))] px-5 py-2 font-bold text-black">
+          Ke Belajar
+        </Link>
+      </div>
+    );
+  }
+
+  if (finished) {
+    const pct = Math.round((score / questions.length) * 100);
+    return (
+      <div className="min-h-screen flex flex-col items-center justify-center gap-6 bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-text))] p-6 text-center">
+        <Trophy size={64} className="text-[rgb(var(--fp-gold))]" />
+        <h1 className="text-3xl font-black">Sesi Selesai!</h1>
+        <div className="text-5xl font-black text-[rgb(var(--fp-gold))]">{pct}%</div>
+        <p className="text-[rgb(var(--fp-dim))]">
+          Benar {score} dari {questions.length} • Streak terbaik {bestStreak}
+        </p>
+        <div className="flex gap-3">
+          <button
+            onClick={handleRestart}
+            className="rounded-full bg-[rgb(var(--fp-gold))] px-5 py-2 font-bold text-black flex items-center gap-2"
+          >
+            <RotateCcw size={16} /> Ulangi
+          </button>
+          <Link href="/belajar" className="rounded-full border border-[rgb(var(--fp-gold)/0.4)] px-5 py-2 font-bold">
+            Kembali
+          </Link>
+        </div>
+      </div>
+    );
+  }
+
+  const progressPct = ((index + (selected !== null ? 1 : 0)) / questions.length) * 100;
+
+  return (
+    <div className="min-h-screen bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-text))] p-4 md:p-8">
+      <div className="mx-auto max-w-2xl">
+        <div className="mb-6 flex items-center justify-between">
+          <Link href="/belajar" className="flex items-center gap-2 text-sm font-bold text-[rgb(var(--fp-dim))] hover:text-[rgb(var(--fp-text))]">
+            <ArrowLeft size={16} /> Kembali
+          </Link>
+          <div className="flex items-center gap-4 text-sm font-bold">
+            <span className="flex items-center gap-1 text-[rgb(var(--fp-gold))]">
+              <Flame size={16} /> {streak}
+            </span>
+            <span>
+              {score}/{questions.length}
+            </span>
+          </div>
+        </div>
+
+        <div className="mb-6 h-2 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-card-deep))]">
+          <div
+            className="h-full rounded-full bg-[rgb(var(--fp-gold))] transition-all duration-500"
+            style={{ width: `${progressPct}%` }}
+          />
+        </div>
+
+        <div className="rounded-3xl border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card))] p-6 md:p-8 shadow-xl">
+          <div className="mb-6 text-center">
+            <p className="text-xs font-black tracking-[0.25em] text-[rgb(var(--fp-gold))] mb-2">
+              SOAL {index + 1} / {questions.length}
+            </p>
+            <div className="flex items-center justify-center gap-3">
+              <h2 className="text-4xl md:text-5xl font-black font-mincho">{current.vocab.kanji}</h2>
+              <button
+                type="button"
+                onClick={() => playAudio(current.vocab)}
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] hover:bg-[rgb(var(--fp-gold))] hover:text-black transition"
+                aria-label="Dengar pengucapan"
+              >
+                <Volume2 size={18} />
+              </button>
+            </div>
+            <p className="mt-2 text-sm text-[rgb(var(--fp-dim))]">
+              {current.vocab.kana} • {current.vocab.romaji}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-3">
+            {current.choices.map((choice, i) => {
+              const isCorrect = i === current.correctIndex;
+              const isSelected = i === selected;
+              let cls =
+                "w-full rounded-2xl border px-4 py-3 text-left font-semibold transition-all duration-200 ";
+              if (selected === null) {
+                cls += "border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card-raised))] hover:border-[rgb(var(--fp-gold))] hover:scale-[1.01]";
+              } else if (isCorrect) {
+                cls += "border-emerald-500 bg-emerald-500/20 text-emerald-200 scale-[1.01]";
+              } else if (isSelected) {
+                cls += "border-rose-500 bg-rose-500/20 text-rose-200";
+              } else {
+                cls += "border-[rgb(var(--fp-gold)/0.15)] bg-[rgb(var(--fp-card-deep))] opacity-60";
+              }
+              return (
+                <button
+                  key={i}
+                  type="button"
+                  onClick={() => handleSelect(i)}
+                  disabled={selected !== null}
+                  className={cls}
+                >
+                  {choice}
+                </button>
+              );
+            })}
+          </div>
+
+          {selected !== null && (
+            <div className="mt-6 flex justify-end">
+              <button
+                type="button"
+                onClick={handleNext}
+                className="rounded-full bg-[rgb(var(--fp-gold))] px-6 py-2 font-bold text-black transition hover:scale-105"
+              >
+                {index + 1 >= questions.length ? "Lihat Hasil" : "Lanjut"}
+              </button>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
