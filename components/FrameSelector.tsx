@@ -92,13 +92,15 @@ export default function FrameSelector({ level }: { level: number }) {
 
     const refreshProfile = () => {
       setProfile(getFudeProfile());
-      void refreshPhoto();
+      // Jangan buat ulang URL foto saat preferensi berubah: itu bikin foto berkedip.
+      // URL foto hanya diperbarui lewat PROFILE_PHOTO_UPDATED_EVENT.
     };
 
     window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
     window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
     window.addEventListener("storage", refreshProfile);
     refreshProfile();
+    void refreshPhoto();
 
     return () => {
       active = false;

@@ -71,6 +71,8 @@ export default function ProfilePicture({
           width={imageSize.width || size}
           height={imageSize.height || size}
           unoptimized
+          loading="eager"
+          decoding="sync"
           draggable={false}
           onLoad={(event) => {
             const width = event.currentTarget.naturalWidth;
