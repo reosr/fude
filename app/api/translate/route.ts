@@ -81,7 +81,6 @@ async function callGroq(text: string, direction: Direction): Promise<{ translati
           { role: "system", content: system },
           { role: "user", content: text },
         ],
-        response_format: { type: "json_object" },
         temperature: 0.2,
         max_tokens: 512,
       }),

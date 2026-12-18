@@ -47,6 +47,14 @@ function jsonError(status: number, error: string) {
   );
 }
 
+
+function extractJson(text: string): string {
+  const start = text.indexOf("{");
+  const end = text.lastIndexOf("}");
+  if (start >= 0 && end > start) return text.slice(start, end + 1);
+  return text;
+}
+
 function cacheKey(input: GradeRequest): string {
   return JSON.stringify({
     prompt: input.prompt,
@@ -91,7 +99,7 @@ const SYSTEM_PROMPT =
   "Decide whether the student's Japanese answer is an acceptable translation of the Indonesian prompt. " +
   "Accept natural variations in word order, synonyms, and polite/plain forms only if they do not break the grammar being tested. " +
   "If incorrect, explain briefly in Indonesian and give one corrected Japanese sentence. " +
-  'Return JSON only: {"correct": boolean, "feedback": string, "suggested": string}.';
+  'Return only valid JSON, no markdown, no extra text. Example: {"correct": false, "feedback": "Jawaban belum tepat.", "suggested": "Watashi wa gakusei desu."}.';
 
 async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | null; status?: number; detail?: string }> {
   const key = process.env.GROQ_API_KEY;
@@ -110,7 +118,6 @@ async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | nu
           { role: "system", content: SYSTEM_PROMPT },
           { role: "user", content: buildPrompt(input) },
         ],
-        response_format: { type: "json_object" },
         temperature: 0.1,
         max_tokens: 128,
       }),
@@ -123,7 +130,7 @@ async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | nu
     };
     const content = data.choices?.[0]?.message?.content;
     if (typeof content !== "string") return { result: null };
-    const parsed = JSON.parse(content) as {
+    const parsed = JSON.parse(extractJson(content)) as {
       correct?: unknown;
       feedback?: unknown;
       suggested?: unknown;
@@ -132,8 +139,8 @@ async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | nu
     const feedback = typeof parsed.feedback === "string" ? parsed.feedback.trim() : "";
     const suggested = typeof parsed.suggested === "string" ? parsed.suggested.trim() : undefined;
     return { result: { correct: parsed.correct, feedback: feedback || "Hasil pemeriksaan.", suggested } };
-  } catch {
-    return { result: null };
+  } catch (error) {
+    return { result: null, detail: error instanceof Error ? error.message : String(error) };
   }
 }
 
@@ -167,7 +174,7 @@ async function callGemini(input: GradeRequest): Promise<{ result: GradeResult | 
     };
     const content = data.candidates?.[0]?.content?.parts?.[0]?.text;
     if (typeof content !== "string") return { result: null };
-    const parsed = JSON.parse(content) as {
+    const parsed = JSON.parse(extractJson(content)) as {
       correct?: unknown;
       feedback?: unknown;
       suggested?: unknown;
@@ -176,8 +183,8 @@ async function callGemini(input: GradeRequest): Promise<{ result: GradeResult | 
     const feedback = typeof parsed.feedback === "string" ? parsed.feedback.trim() : "";
     const suggested = typeof parsed.suggested === "string" ? parsed.suggested.trim() : undefined;
     return { result: { correct: parsed.correct, feedback: feedback || "Hasil pemeriksaan.", suggested } };
-  } catch {
-    return { result: null };
+  } catch (error) {
+    return { result: null, detail: error instanceof Error ? error.message : String(error) };
   }
 }
 

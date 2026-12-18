@@ -87,7 +87,7 @@ function buildSystemPrompt(input: RequestBody, count: number): string {
     grammar.formula ? `- Formula: ${grammar.formula}` : "",
     "Each exercise asks the student to translate an Indonesian sentence into Japanese.",
     "Use only vocabulary from the provided list. Keep sentences short and natural.",
-    "Return JSON only in this shape:",
+    "Return only valid JSON, no markdown, no extra text. Use this shape:",
     '{"exercises":[{"prompt":"Indonesian sentence","answer":"Japanese sentence","answerKana":"kana reading","sentenceType":"statement|question|transformation"}]}',
     "Vocabulary list:",
     vocab || "(none)",
@@ -96,9 +96,17 @@ function buildSystemPrompt(input: RequestBody, count: number): string {
     .join("\n");
 }
 
+
+function extractJson(text: string): string {
+  const start = text.indexOf("{");
+  const end = text.lastIndexOf("}");
+  if (start >= 0 && end > start) return text.slice(start, end + 1);
+  return text;
+}
+
 function parseExercises(content: string): ExerciseOut[] | null {
   try {
-    const parsed = JSON.parse(content) as { exercises?: unknown };
+    const parsed = JSON.parse(extractJson(content)) as { exercises?: unknown };
     if (!Array.isArray(parsed.exercises)) return null;
     const result: ExerciseOut[] = [];
     for (const item of parsed.exercises) {
@@ -143,7 +151,6 @@ async function callGroq(system: string): Promise<{ result: ExerciseOut[] | null;
           { role: "system", content: system },
           { role: "user", content: "Generate the exercises now." },
         ],
-        response_format: { type: "json_object" },
         temperature: 0.7,
         max_tokens: 512,
       }),
@@ -157,8 +164,8 @@ async function callGroq(system: string): Promise<{ result: ExerciseOut[] | null;
     const content = data.choices?.[0]?.message?.content;
     if (typeof content !== "string") return { result: null };
     return { result: parseExercises(content) };
-  } catch {
-    return { result: null };
+  } catch (error) {
+    return { result: null, detail: error instanceof Error ? error.message : String(error) };
   }
 }
 
@@ -191,8 +198,8 @@ async function callGemini(system: string): Promise<{ result: ExerciseOut[] | nul
     const content = data.candidates?.[0]?.content?.parts?.[0]?.text;
     if (typeof content !== "string") return { result: null };
     return { result: parseExercises(content) };
-  } catch {
-    return { result: null };
+  } catch (error) {
+    return { result: null, detail: error instanceof Error ? error.message : String(error) };
   }
 }
 
