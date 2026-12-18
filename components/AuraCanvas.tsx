@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { getRenderScale } from "@/lib/device-tier";
 
 type Theme = "dark" | "light" | "cute" | "circle";
 
@@ -621,7 +622,7 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       cur.embers += (g0.embers - cur.embers) * k;
       cur.grade += (g0.grade - cur.grade) * k;
 
-      const size = Math.max(1, Math.round(canvas.clientWidth * RES));
+      const size = Math.max(1, Math.round(canvas.clientWidth * RES * getRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
       const g = init();

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { getRenderScale } from "@/lib/device-tier";
 
 /**
  * Efek WebGL untuk modal hadiah/rank terbuka (UniversalRewardUnlock).
@@ -183,7 +184,7 @@ export default function UnlockFxCanvas({ className = "" }: { className?: string 
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     const draw = (seconds: number) => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.25);
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.25) * getRenderScale();
       const w = Math.max(1, Math.round(canvas.clientWidth * dpr));
       const h = Math.max(1, Math.round(canvas.clientHeight * dpr));
       if (canvas.width !== w || canvas.height !== h) {

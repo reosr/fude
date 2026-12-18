@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { getRenderScale } from "@/lib/device-tier";
 
 const VERTEX_SOURCE = `
 attribute vec2 a_pos;
@@ -211,7 +212,7 @@ export default function KosakataBackdrop() {
 
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      const scale = 0.65; // render lebih kecil lalu di-upscale: jauh lebih ringan
+      const scale = 0.65 * getRenderScale(); // render lebih kecil lalu di-upscale: jauh lebih ringan
       const width = Math.max(1, Math.round(window.innerWidth * dpr * scale));
       const height = Math.max(1, Math.round(window.innerHeight * dpr * scale));
       if (canvas.width !== width || canvas.height !== height) {

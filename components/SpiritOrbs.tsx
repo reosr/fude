@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
+import { getRenderScale } from "@/lib/device-tier";
 import { ORB_SPAN, renderOrbsGL } from "./spirit-orbs-gl";
 
 /**
@@ -716,7 +717,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
     const resize = () => {
       w = wrap.clientWidth;
       h = wrap.clientHeight;
-      dpr = Math.min(2, window.devicePixelRatio || 1);
+      dpr = Math.min(2, window.devicePixelRatio || 1) * getRenderScale();
       const pw = Math.max(1, Math.round(w * SPAN * dpr));
       const ph = Math.max(1, Math.round(h * SPAN * dpr));
       if (back.width !== pw || back.height !== ph) {
