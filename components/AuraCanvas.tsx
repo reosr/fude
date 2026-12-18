@@ -501,10 +501,10 @@ vec3 haloCircle(vec2 q){
 void main(){
   // Satuan: 1.0 = jari-jari bingkai, pusat di tengah foto, y ke atas.
   vec2 q = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
-  float r = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(0.66, 0.72, 0.85) : 1.1)));
+  float r = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(0.56, 0.72, 0.85) : 1.1)));
 
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
-  float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? mix(0.64, 0.58, tall) : 1.2)));
+  float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(mix(0.56, 0.5, tall), mix(0.64, 0.58, tall), mix(0.64, 0.58, tall)) : 1.2)));
   // Light punya sayap dan sinar panjang: masknya lebih lebar supaya tidak terpotong.
   float mqMask = pick(smoothstep(1.35, 2.15, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.6, 2.2, mq));
   float mask = (1.0 - mqMask) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
@@ -531,25 +531,25 @@ void main(){
     float rad = max(r - 0.85, 0.0);
     float lift = smoothstep(-0.2, 1.0, q.y);
     float fl = 0.92 + 0.08 * sin(t * 9.0 + q.x * 3.0) + 0.05 * sin(t * 17.0 + q.y * 5.0);
-    vec2 p = vec2(q.x * 1.6, q.y * 0.8 - t * 1.6);
+    vec2 p = vec2(q.x * 1.15, q.y * 0.6 - t * 1.5);
     float w1 = fbm(vec2(q.x * 1.3 + 3.1, q.y * 0.9 - t * 0.85)) - 0.5;
     float w2 = fbm(vec2(q.x * 2.6 - 5.7, q.y * 1.7 - t * 1.9)) - 0.5;
     vec2 pw = vec2(p.x + w1 * (0.7 + 1.5 * lift), p.y + w2 * 0.8);
     float n1 = fbm4(pw);
     float n2 = fbm4(pw * vec2(2.2, 1.6) + 9.2);
     float field = n1 * 0.65 + n2 * 0.45;
-    float edge = 0.30 + rad * 0.62;
-    float dens = smoothstep(edge, edge + 0.14, field);
+    float edge = 0.26 + rad * 0.36;
+    float dens = smoothstep(edge, edge + 0.15, field);
     float core = smoothstep(edge + 0.10, edge + 0.34, field);
-    float fil = smoothstep(0.66, 0.92, noise(vec2(q.x * 10.0 + w1 * 5.0, q.y * 1.0 - t * 3.2))) * exp(-rad * 1.7) * lift;
+    float fil = smoothstep(0.66, 0.92, noise(vec2(q.x * 10.0 + w1 * 5.0, q.y * 1.0 - t * 3.2))) * exp(-rad * 1.1) * lift;
     float hotRoot = exp(-rad * 8.0) * (0.5 + 0.5 * n1);
-    float T = clamp(core * 0.62 + hotRoot * 0.4 + fil * 0.3, 0.0, 1.0);
+    float T = clamp(core * 0.5 + hotRoot * 0.42 + fil * 0.22, 0.0, 1.0);
     float halo = exp(-rad * 3.4);
-    float I = (halo * 0.55 + dens * (0.55 + 0.5 * T) + fil * 0.55) * fl * breath * mask * power;
+    float I = (halo * 0.5 + dens * (0.62 + 0.5 * T) + fil * 0.6) * fl * breath * mask * power;
     col = mix(c1 * 0.5, c1, smoothstep(0.0, 0.3, T));
     col = mix(col, mix(c1, c2, 0.8), smoothstep(0.25, 0.55, T));
     col = mix(col, mix(c3, vec3(1.0), 0.2), smoothstep(0.5, 0.82, T));
-    col = mix(col, vec3(1.0), smoothstep(0.9, 1.0, T) * 0.6);
+    col = mix(col, vec3(1.0), smoothstep(0.88, 1.0, T) * 0.55);
     float sm = smoothstep(0.45, 0.78, fbm(vec2(q.x * 2.4 + 7.0, q.y * 1.1 - t)));
     col *= 1.0 - smoke * sm * smoothstep(0.15, 0.85, rad);
     // Aura lebar di belakang api: pendar berlapis dan kerudung energi yang berputar pelan.
