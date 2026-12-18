@@ -138,7 +138,7 @@ async function callGroq(system: string): Promise<{ result: ExerciseOut[] | null;
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        model: "llama-3.3-70b-versatile",
+        model: process.env.GROQ_MODEL || "llama-3.1-8b-instant",
         messages: [
           { role: "system", content: system },
           { role: "user", content: "Generate the exercises now." },
@@ -168,7 +168,7 @@ async function callGemini(system: string): Promise<{ result: ExerciseOut[] | nul
 
   try {
     const res = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${encodeURIComponent(key)}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/${process.env.GEMINI_MODEL || "gemini-2.5-flash"}:generateContent?key=${encodeURIComponent(key)}`,
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
