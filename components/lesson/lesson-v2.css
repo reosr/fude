@@ -17,10 +17,15 @@
   background:transparent;
   border-bottom:1px solid var(--line);
   transition:background-color .25s,box-shadow .25s;
-  display:flex;flex-wrap:wrap;gap:0 1.3rem}
+  display:flex;flex-wrap:wrap;gap:0 1rem}
 .lv2-nav[data-stuck]{background:var(--nav-bg);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
   box-shadow:0 10px 24px -14px rgba(0,0,0,.8)}
-.lv2-nav a{flex:none;max-width:100%;color:var(--mut);text-decoration:none;font-size:.88rem;line-height:1.3;padding:1rem 0;transition:color .25s;overflow-wrap:anywhere}
+.lv2-nav a{flex:none;max-width:100%;color:var(--mut);text-decoration:none;font-size:.88rem;line-height:1.3;padding:.75rem 0;transition:color .25s;overflow-wrap:anywhere}
+@media (max-width: 640px){
+  .lv2-nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .lv2-nav::-webkit-scrollbar{display:none}
+  .lv2-nav a{white-space:nowrap;padding:.7rem .15rem}
+}
 .lv2-nav a:hover{color:var(--ink)}
 .lv2-nav a[aria-current=true]{color:var(--ink)}
 .lv2-ind{position:absolute;left:0;top:0;height:2px;width:0;background:var(--red);transition:transform .45s cubic-bezier(.3,.9,.3,1),width .45s cubic-bezier(.3,.9,.3,1)}
