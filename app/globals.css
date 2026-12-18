@@ -2376,14 +2376,11 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
   .fude-vocab-grid > button { animation: none !important; }
 }
 
-/* Desktop: tombol kembali fixed di halaman tingkat atas butuh ruang di atas konten. */
-@media (min-width: 768px) {
-  body:has([data-desktop-back="true"]) .fude-main-inner {
+/* Tombol kembali berada di pojok kiri atas (768px sampai 1535px), jadi konten butuh ruang di atasnya.
+   Di layar >= 1536px tombol ada di gutter kiri, jadi tidak perlu. */
+@media (min-width: 768px) and (max-width: 1535px) {
+  body:has([data-desktop-back="true"], [data-fude-page-back]) .fude-main-inner {
     padding-top: 4.5rem;
-  }
-  /* Halaman dengan BackButton sendiri (mis. cerita di /baca) menyembunyikan tombol default. */
-  body:has([data-fude-page-back]) .fude-main-inner {
-    padding-top: 2rem;
   }
 }
 /* Tombol aksi (CTA) bergaya pill tonal, sama seperti tombol filter di Kosakata/Flashcard.
