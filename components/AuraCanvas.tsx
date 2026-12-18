@@ -75,8 +75,42 @@ float cross4(vec2 d, float tw){
   return (arm * 0.8 + core) * (0.3 + 0.7 * tw * tw);
 }
 
+// Bara (dark): tiap partikel punya siklus hidup sendiri. Lahir dekat cincin putih-panas,
+// naik sambil berkelok, mengecil, mendingin ke warna dalam, lalu padam. Mengembalikan (terang, putih-panas).
+vec2 emberField(vec2 q){
+  float e = 0.0, heat = 0.0;
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float cols = 5.0 + fi * 3.0;
+    float id0 = floor(q.x * cols);
+    for (int k = 0; k < 2; k++) {
+      float fk = float(k);
+      float h = hash(vec2(id0 + fi * 13.7, fk * 7.1 + 3.3));
+      float h2 = hash(vec2(id0 * 1.7 + 5.1, fk + fi * 9.0));
+      float life = 2.4 + 2.4 * h2;
+      float cyc = t / life + h;
+      float u = fract(cyc);
+      float on = step(0.4, hash(vec2(id0 * 3.3 + fi * 5.0, fk * 2.0 + floor(cyc))));
+      float yy = 0.3 + u * (2.5 + fi * 0.4);
+      float jx = (h2 - 0.5) * 0.45 + sin(u * 6.0 + h * 6.28) * 0.16 * (0.3 + u);
+      vec2 pc = vec2((id0 + 0.5 + jx) / cols, yy);
+      float size = (0.026 + 0.02 * h) * (1.0 - 0.72 * u) * (1.0 - 0.28 * fi);
+      vec2 d = q - pc;
+      d.y *= 0.55;
+      float fade = smoothstep(0.0, 0.07, u) * pow(1.0 - u, 1.4);
+      float flick = 0.7 + 0.3 * sin(t * (8.0 + h * 10.0) + h * 30.0);
+      float dd = dot(d, d) / (size * size);
+      float m = (exp(-dd * 1.7) + exp(-dd * 0.12) * 0.22) * fade * flick * on;
+      e += m;
+      heat += m * (1.0 - u);
+    }
+  }
+  return vec2(e, clamp(heat / (e + 0.001), 0.0, 1.0));
+}
+
 // Aksesori melayang per tema. x = terang, y = seberapa putih.
 vec2 motes(vec2 q){
+  if (theme < 0.5) return emberField(q);
   float e = 0.0, wh = 0.0;
   for (int i = 0; i < 2; i++) {
     float fi = float(i);
@@ -491,6 +525,34 @@ void main(){
     vec3 tm = 1.0 - exp(-hc * 1.1);
     a = max(tm.r, max(tm.g, tm.b));
     col = tm / (max(a, 0.001) * 1.25);
+  } else if (theme < 0.5) {
+    // Dark: api bertingkat suhu. Lidah api bertepi tegas, serat tipis yang melesat naik,
+    // inti panas di pangkal, dan ujung yang gelap berasap.
+    float rad = max(r - 0.85, 0.0);
+    float lift = smoothstep(-0.2, 1.0, q.y);
+    float fl = 0.92 + 0.08 * sin(t * 9.0 + q.x * 3.0) + 0.05 * sin(t * 17.0 + q.y * 5.0);
+    vec2 p = vec2(q.x * 1.6, q.y * 0.8 - t * 1.6);
+    float w1 = fbm(vec2(q.x * 1.3 + 3.1, q.y * 0.9 - t * 0.85)) - 0.5;
+    float w2 = fbm(vec2(q.x * 2.6 - 5.7, q.y * 1.7 - t * 1.9)) - 0.5;
+    vec2 pw = vec2(p.x + w1 * (0.7 + 1.5 * lift), p.y + w2 * 0.8);
+    float n1 = fbm4(pw);
+    float n2 = fbm4(pw * vec2(2.2, 1.6) + 9.2);
+    float field = n1 * 0.65 + n2 * 0.45;
+    float edge = 0.30 + rad * 0.62;
+    float dens = smoothstep(edge, edge + 0.14, field);
+    float core = smoothstep(edge + 0.10, edge + 0.34, field);
+    float fil = smoothstep(0.66, 0.92, noise(vec2(q.x * 10.0 + w1 * 5.0, q.y * 1.0 - t * 3.2))) * exp(-rad * 1.7) * lift;
+    float hotRoot = exp(-rad * 8.0) * (0.5 + 0.5 * n1);
+    float T = clamp(core * 0.62 + hotRoot * 0.4 + fil * 0.3, 0.0, 1.0);
+    float halo = exp(-rad * 3.4);
+    float I = (halo * 0.55 + dens * (0.55 + 0.5 * T) + fil * 0.55) * fl * breath * mask * power;
+    col = mix(c1 * 0.5, c1, smoothstep(0.0, 0.3, T));
+    col = mix(col, mix(c1, c2, 0.8), smoothstep(0.25, 0.55, T));
+    col = mix(col, mix(c3, vec3(1.0), 0.2), smoothstep(0.5, 0.82, T));
+    col = mix(col, vec3(1.0), smoothstep(0.9, 1.0, T) * 0.6);
+    float sm = smoothstep(0.45, 0.78, fbm(vec2(q.x * 2.4 + 7.0, q.y * 1.1 - t)));
+    col *= 1.0 - smoke * sm * smoothstep(0.15, 0.85, rad);
+    a = 1.0 - exp(-I * 1.5);
   } else {
     float rad = max(r - 0.85, 0.0);
 
@@ -541,7 +603,7 @@ void main(){
     float pm = exp(-s * s) * smoothstep(-0.4, 0.5, q.y) * (1.0 - smoothstep(emTop - 0.7, emTop, q.y)) * mask;
     vec2 mt = motes(q);
     ea = clamp(mt.x * pm * embers, 0.0, 1.0);
-    vec3 base = theme < 0.5 ? mix(c3, vec3(1.0), 0.4) : (theme < 1.5 ? mix(c3, vec3(1.0), 0.5) : mix(c3, c2, 0.5));
+    vec3 base = theme < 0.5 ? mix(c1, c3, 0.6) : (theme < 1.5 ? mix(c3, vec3(1.0), 0.5) : mix(c3, c2, 0.5));
     em = mix(base, vec3(1.0), clamp(mt.y, 0.0, 1.0)) * ea;
   }
 
