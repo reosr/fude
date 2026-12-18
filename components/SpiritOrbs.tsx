@@ -818,8 +818,10 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
       }
       const frame = params();
       // WebGL dulu; canvas 2D hanya cadangan.
-      if (!renderOrbsGL(cb, cf, frame, t, orbState)) renderSpiritOrbsFrame(cb, cf, frame, t);
-      if (frame.ribbons > 0) drawRibbons(cb, cf, frame, t);
+      const gpu = renderOrbsGL(cb, cf, frame, t, orbState);
+      if (!gpu) renderSpiritOrbsFrame(cb, cf, frame, t);
+      // Sisi light menggambar pitanya sendiri lewat WebGL; sisi lain tetap di canvas 2D.
+      if (frame.ribbons > 0 && !(gpu && frame.kind === "light")) drawRibbons(cb, cf, frame, t);
     };
 
     const resize = () => {

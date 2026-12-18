@@ -189,7 +189,7 @@ const AURAS: (Aura | null)[] = [
 ];
 
 function AuraLayers({ aura, compact, tierIndex }: { aura: Aura; compact: boolean; tierIndex: number }) {
-  return <AuraCanvas theme="light" grade={tierIndex / (AURAS.length - 1)} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />;
+  return <AuraCanvas theme="light" grade={tierIndex / (AURAS.length - 1)} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} tier={tierIndex} fx={compact ? 0.4 : 1} />;
 }
 
 const RANK_FRAME_CSS = `
@@ -2947,6 +2947,8 @@ export default function RankFrame({
             strength={aura.strength * (compact ? 0.85 : 1)}
             speed={9 / aura.swirl}
             embers={0}
+            tier={tierIndex}
+            fx={compact ? 0.4 : 1}
           />
         )}
 
