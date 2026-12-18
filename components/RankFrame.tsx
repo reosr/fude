@@ -8,7 +8,11 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
+<<<<<<< HEAD
+import { RANKS, getRankForLevel } from "@/lib/gamification";
+=======
 import { RANKS, getRankForLevel, getFudeProfile, saveFudeProfile, PROFILE_UPDATED_EVENT, type FudeProfile } from "@/lib/gamification";
+>>>>>>> 43865f8c24b076449b93e59465259f20c97e647a
 import SpiritOrbs from "@/components/SpiritOrbs";
 import AuraCanvas from "@/components/AuraCanvas";
 
@@ -20,6 +24,51 @@ import AuraCanvas from "@/components/AuraCanvas";
  * Warna rank sengaja tetap (tidak mengikuti tema) supaya identitas rank konsisten.
  * Semua gerakan mati otomatis untuk pengguna yang memilih "kurangi gerakan".
  */
+
+/**
+ * Efek sinematik. Ubah ke false untuk mematikan satu per satu (buat dibandingkan).
+ * FX_RIM_LIGHT : aura menerangi tepi foto, berkedip searah api.
+ * FX_RIBBONS   : pita energi yang melilit avatar (hanya tampilan penuh, rank Samurai ke atas).
+ * FX_IGNITE    : flash dan gelombang kejut saat frame dipasang atau rank naik.
+ */
+const FX_RIM_LIGHT = true;
+const FX_RIBBONS = true;
+const FX_IGNITE = true;
+/** FX_SIGNATURE : ciri khas rank atas tema dark (Hao: api pecah jadi bara, Kensei: petir bercabang, Nihonjin: gerhana). */
+const FX_SIGNATURE = true;
+
+const ribbonCount = (tier: number, compact: boolean) => (!FX_RIBBONS || compact || tier < 3 ? 0 : tier < 5 ? 1 : tier < 8 ? 2 : 3);
+
+/** Cahaya aura yang jatuh di tepi foto: dari atas (arah api naik) dan melingkar di pinggir. */
+function RimLight({ c, a, hot, tierIndex, compact, prism }: { c: string; a: string; hot: string; tierIndex: number; compact: boolean; prism: boolean }) {
+  if (!FX_RIM_LIGHT || tierIndex === 0) return null;
+  const s = Math.min(1, 0.3 + tierIndex * 0.06);
+  const k = compact ? 0.5 : 1;
+  return (
+    <span
+      aria-hidden
+      className={"rf-rim pointer-events-none absolute inset-0 rounded-full " + (prism ? "rf-a-hue" : "")}
+      style={{
+        mixBlendMode: "screen",
+        background: `radial-gradient(ellipse 90% 75% at 50% -8%, rgba(${c},${(0.62 * s).toFixed(2)}) 0%, rgba(${c},0) 68%), radial-gradient(circle closest-side at 50% 50%, rgba(${a},0) 72%, rgba(${a},${(0.5 * s).toFixed(2)}) 100%)`,
+        boxShadow: `inset 0 0 ${10 * k}px ${k}px rgba(${c},${(0.7 * s).toFixed(2)}), inset 0 ${4 * k}px ${12 * k}px rgba(${hot},${(0.3 * s).toFixed(2)})`,
+      }}
+    />
+  );
+}
+
+/** Flash putih dan gelombang kejut. Beri key={tierIndex} supaya diputar ulang tiap rank berubah. */
+function Ignite({ tierIndex, compact }: { tierIndex: number; compact: boolean }) {
+  if (tierIndex === 0) return null;
+  if (!FX_IGNITE) return <span aria-hidden className="rf-burst" />;
+  return (
+    <span aria-hidden className="pointer-events-none absolute inset-0">
+      <span className="rf-ign rf-ign-flash" />
+      <span className="rf-ign rf-ign-ring" />
+      {!compact && <span className="rf-ign rf-ign-ring rf-ign-b" />}
+    </span>
+  );
+}
 
 type Orbit = { count: number; seconds: number; reverse?: boolean };
 
@@ -414,6 +463,25 @@ const RANK_FRAME_CSS = `
 }
 .rf-c-deco { filter: saturate(1.4); }
 :root[data-fude-theme="akari"] .rf-c-deco { filter: brightness(0.86) saturate(1.45); }
+/* ---- Efek sinematik: cahaya tepi foto dan ledakan nyala ---- */
+@keyframes rf-rim { 0%, 100% { opacity: 0.8; } 18% { opacity: 1; } 34% { opacity: 0.62; } 52% { opacity: 0.95; } 71% { opacity: 0.7; } 86% { opacity: 1; } }
+.rf-rim { animation: rf-rim 2.3s linear infinite; }
+@keyframes rf-ign-flash { 0% { transform: scale(0.55); opacity: 0; } 12% { opacity: 1; } 100% { transform: scale(2.2); opacity: 0; } }
+@keyframes rf-ign-ring { 0% { transform: scale(0.92); opacity: 0.95; } 100% { transform: scale(var(--rf-burst, 2.1)); opacity: 0; } }
+.rf-ign { position: absolute; inset: 0; border-radius: 9999px; pointer-events: none; }
+.rf-ign-flash {
+  mix-blend-mode: screen;
+  background: radial-gradient(circle closest-side, rgba(255,255,255,0.95) 0, rgba(var(--rf-c), 0.55) 38%, transparent 72%);
+  animation: rf-ign-flash 0.9s ease-out both;
+}
+.rf-ign-ring {
+  border: 2px solid rgba(255,255,255,0.9);
+  box-shadow: 0 0 18px 2px rgba(var(--rf-c), 0.9), inset 0 0 12px rgba(var(--rf-c), 0.6);
+  animation: rf-ign-ring 1.2s cubic-bezier(0.15, 0.7, 0.3, 1) both;
+}
+.rf-ign-b { border-width: 1px; animation-duration: 1.6s; animation-delay: 0.14s; }
+.rf-still .rf-ign { display: none; }
+@media (prefers-reduced-motion: reduce) { .rf-rim { animation: none !important; } .rf-ign { display: none; } }
 `;
 
 function Crown({ kind }: { kind: "gold" | "royal" | "dark" }) {
@@ -870,6 +938,9 @@ function buildArcs(count: number, tierIndex: number): Arc[] {
 // Pita tipis untuk lingkar bertanda.
 const TICK_MASK = "radial-gradient(circle closest-side, transparent 90%, #000 91%, #000 100%)";
 
+/** Indeks tingkat -> kode ciri khas AuraCanvas (1 = api pecah, 2 = petir, 3 = gerhana). */
+const DARK_SIGNATURE: Record<number, number> = { 8: 1, 12: 2, 13: 3 };
+
 function DarkFrame({
   tierIndex,
   className,
@@ -1039,7 +1110,7 @@ function DarkFrame({
 
         {/* Aura naik (WebGL) */}
         {look.layers.length > 0 && (
-          <AuraCanvas colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} />
+          <AuraCanvas colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} signature={FX_SIGNATURE ? (DARK_SIGNATURE[tierIndex] ?? 0) : 0} />
         )}
 
         {/* Tanduk (rank atas) */}
@@ -1346,6 +1417,7 @@ function DarkFrame({
           hot={look.orb?.hot ?? hot}
           compact={compact}
           prism={look.prism}
+          ribbons={ribbonCount(tierIndex, compact)}
         />
       )}
 
@@ -1354,6 +1426,7 @@ function DarkFrame({
         style={{ inset: thickness, background: innerBackground }}
       >
         {children}
+        <RimLight c={c} a={a} hot={hot} tierIndex={tierIndex} compact={compact} prism={look.prism} />
       </div>
 
       {look.crown && <Crown kind={look.crown} />}
@@ -1374,7 +1447,7 @@ function DarkFrame({
 
       <BeyondStars count={stars} compact={compact} />
 
-      {tierIndex > 0 && <span key={tierIndex} aria-hidden className="rf-burst" />}
+      <Ignite key={tierIndex} tierIndex={tierIndex} compact={compact} />
 
       {overlay}
     </div>
@@ -1410,18 +1483,6 @@ const SIDE_EVENT = "fude-rank-side-change";
 
 function readSide(): RankSide {
   try {
-    const profile = getFudeProfile();
-    if (
-      profile.rankSide === "light" ||
-      profile.rankSide === "dark" ||
-      profile.rankSide === "cute"
-    ) {
-      return profile.rankSide;
-    }
-  } catch {
-    // Fall back to local storage below.
-  }
-  try {
     const raw = window.localStorage.getItem(SIDE_KEY);
     return raw === "dark" || raw === "cute" ? raw : "light";
   } catch {
@@ -1435,21 +1496,14 @@ export function setRankSide(side: RankSide) {
   } catch {
     // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
   }
-  try {
-    saveFudeProfile({ rankSide: side });
-  } catch {
-    // Profil belum bisa disimpan; pilihan tetap tersimpan lokal.
-  }
   window.dispatchEvent(new Event(SIDE_EVENT));
 }
 
 function subscribeSide(onChange: () => void) {
   window.addEventListener(SIDE_EVENT, onChange);
-  window.addEventListener(PROFILE_UPDATED_EVENT, onChange);
   window.addEventListener("storage", onChange);
   return () => {
     window.removeEventListener(SIDE_EVENT, onChange);
-    window.removeEventListener(PROFILE_UPDATED_EVENT, onChange);
     window.removeEventListener("storage", onChange);
   };
 }
@@ -1483,6 +1537,10 @@ function tierProfileField(side: RankSide): "rankTierChoiceLight" | "rankTierChoi
 
 function readTierChoiceForSide(side: RankSide): RankTierChoice {
   try {
+<<<<<<< HEAD
+    const raw = window.localStorage.getItem(TIER_KEY);
+    if (raw === null || raw === "auto") return "auto";
+=======
     const profile = getFudeProfile();
     const field = tierProfileField(side);
     const value = profile[field];
@@ -1511,6 +1569,7 @@ function readTierChoiceForSide(side: RankSide): RankTierChoice {
       const value = Number(globalRaw);
       return Number.isInteger(value) && value >= 0 ? value : "auto";
     }
+>>>>>>> 43865f8c24b076449b93e59465259f20c97e647a
     const value = Number(raw);
     return Number.isInteger(value) && value >= 0 ? value : "auto";
   } catch {
@@ -1540,21 +1599,22 @@ export function setRankTierChoice(choice: RankTierChoice, side?: RankSide) {
   } catch {
     // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
   }
+<<<<<<< HEAD
+=======
   try {
     saveFudeProfile({ [profileField]: choice } as Partial<FudeProfile>);
   } catch {
     // Profil belum bisa disimpan; pilihan tetap tersimpan lokal.
   }
+>>>>>>> 43865f8c24b076449b93e59465259f20c97e647a
   window.dispatchEvent(new Event(TIER_EVENT));
 }
 
 function subscribeTier(onChange: () => void) {
   window.addEventListener(TIER_EVENT, onChange);
-  window.addEventListener(PROFILE_UPDATED_EVENT, onChange);
   window.addEventListener("storage", onChange);
   return () => {
     window.removeEventListener(TIER_EVENT, onChange);
-    window.removeEventListener(PROFILE_UPDATED_EVENT, onChange);
     window.removeEventListener("storage", onChange);
   };
 }
@@ -1566,14 +1626,6 @@ export function useRankTierChoice(): RankTierChoice {
 }
 
 function readVariant(): RankFrameVariant {
-  try {
-    const profile = getFudeProfile();
-    if (profile.rankVariant === "ring" || profile.rankVariant === "aura") {
-      return profile.rankVariant;
-    }
-  } catch {
-    // Fall back to local storage below.
-  }
   try {
     const raw = window.localStorage.getItem(VARIANT_KEY);
     return raw === "ring" || raw === "aura" ? raw : DEFAULT_VARIANT;
@@ -1588,21 +1640,14 @@ export function setRankVariant(variant: RankFrameVariant) {
   } catch {
     // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
   }
-  try {
-    saveFudeProfile({ rankVariant: variant });
-  } catch {
-    // Profil belum bisa disimpan; pilihan tetap tersimpan lokal.
-  }
   window.dispatchEvent(new Event(VARIANT_EVENT));
 }
 
 function subscribeVariant(onChange: () => void) {
   window.addEventListener(VARIANT_EVENT, onChange);
-  window.addEventListener(PROFILE_UPDATED_EVENT, onChange);
   window.addEventListener("storage", onChange);
   return () => {
     window.removeEventListener(VARIANT_EVENT, onChange);
-    window.removeEventListener(PROFILE_UPDATED_EVENT, onChange);
     window.removeEventListener("storage", onChange);
   };
 }
@@ -1624,14 +1669,6 @@ const DEFAULT_DOCK_DETAIL: RankDockDetail = "simple";
 
 function readDockDetail(): RankDockDetail {
   try {
-    const profile = getFudeProfile();
-    if (profile.rankDockDetail === "simple" || profile.rankDockDetail === "full") {
-      return profile.rankDockDetail;
-    }
-  } catch {
-    // Fall back to local storage below.
-  }
-  try {
     return window.localStorage.getItem(DOCK_DETAIL_KEY) === "full" ? "full" : DEFAULT_DOCK_DETAIL;
   } catch {
     return DEFAULT_DOCK_DETAIL;
@@ -1644,21 +1681,14 @@ export function setRankDockDetail(detail: RankDockDetail) {
   } catch {
     // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
   }
-  try {
-    saveFudeProfile({ rankDockDetail: detail });
-  } catch {
-    // Profil belum bisa disimpan; pilihan tetap tersimpan lokal.
-  }
   window.dispatchEvent(new Event(DOCK_DETAIL_EVENT));
 }
 
 function subscribeDockDetail(onChange: () => void) {
   window.addEventListener(DOCK_DETAIL_EVENT, onChange);
-  window.addEventListener(PROFILE_UPDATED_EVENT, onChange);
   window.addEventListener("storage", onChange);
   return () => {
     window.removeEventListener(DOCK_DETAIL_EVENT, onChange);
-    window.removeEventListener(PROFILE_UPDATED_EVENT, onChange);
     window.removeEventListener("storage", onChange);
   };
 }
@@ -2775,6 +2805,7 @@ function CuteFrame({
           hot={c3}
           compact={compact}
           prism={look.prism}
+          ribbons={ribbonCount(tierIndex, compact)}
         />
       )}
 
@@ -2784,9 +2815,11 @@ function CuteFrame({
         style={{ inset: thickness, background: `radial-gradient(circle at 50% 35%, #fffafc, color-mix(in srgb, rgb(${c1}) 32%, white))` }}
       >
         {children}
+        <RimLight c={c1} a={c2} hot={c3} tierIndex={tierIndex} compact={compact} prism={look.prism} />
       </div>
 
       <BeyondStars count={stars} compact={compact} />
+      <Ignite key={tierIndex} tierIndex={tierIndex} compact={compact} />
       {overlay}
     </div>
   );
@@ -3007,6 +3040,7 @@ export default function RankFrame({
           accent="255,255,255"
           hot="255,255,255"
           compact={compact}
+          ribbons={ribbonCount(tierIndex, compact)}
         />
       )}
 
@@ -3016,6 +3050,7 @@ export default function RankFrame({
         style={{ inset: thickness, background: `radial-gradient(circle at 50% 35%, #fffdf6, color-mix(in srgb, rgb(${tier.color}) 28%, white))` }}
       >
         {children}
+        <RimLight c={tier.color} a="255,236,170" hot="255,255,255" tierIndex={tierIndex} compact={compact} prism={tier.prism} />
       </div>
 
       {tier.sparkles.map((angle, index) => {
@@ -3055,7 +3090,7 @@ export default function RankFrame({
       <BeyondStars count={stars} compact={compact} />
 
       {/* Ledakan cahaya saat rank berubah (dan sekali saat pertama tampil) */}
-      {tierIndex > 0 && <span key={tierIndex} aria-hidden className="rf-burst" />}
+      <Ignite key={tierIndex} tierIndex={tierIndex} compact={compact} />
 
       {overlay}
     </div>

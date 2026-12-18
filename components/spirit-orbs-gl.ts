@@ -9,7 +9,7 @@ type StateFn = (o: Orb, t: number, w: number, h: number) => Pt;
 export const ORB_SPAN = 2.6;
 
 // Bentuk sprite (dipakai di fragment shader)
-const GLOW = 0, DISC = 1, HEART = 2, STAR = 3, RING = 4, TRAIL = 5;
+const GLOW = 0, DISC = 1, HEART = 2, STAR = 3, RING = 4, TRAIL = 5, SPARK = 6;
 const STRIDE = 9; // x, y, u, v, r, g, b, a, shape
 
 const VS = `
@@ -37,7 +37,7 @@ void main() {
   }
   else if (vS < 3.5) m = 1.0 - smoothstep(0.85, 1.05, sqrt(abs(vUv.x)) + sqrt(abs(vUv.y)));
   else if (vS < 4.5) m = (1.0 - smoothstep(0.92, 1.0, d)) * (0.25 + 0.75 * smoothstep(0.65, 0.9, d));
-  else {
+  else if (vS < 5.5) {
     // Pita energi: inti putih tipis, badan lembut, dan aliran yang bergerak di sepanjang ekor.
     float edge = 1.0 - abs(vUv.x);
     float flow = 0.78 + 0.22 * sin(vUv.y * 24.0 - ph + vUv.x * 2.5);
@@ -45,6 +45,12 @@ void main() {
     m = pow(edge, 1.3) * flow;
     rgb = mix(rgb, vec3(1.0), core * 0.85 * (1.0 - vUv.y));
     m += core * 0.35;
+  }
+  else {
+    // Percikan berarah: kepala terang di u = +1, ekor tipis memudar ke belakang.
+    float tl = (vUv.x + 1.0) * 0.5;
+    m = pow(tl, 2.2) * exp(-vUv.y * vUv.y * 6.0);
+    rgb = mix(rgb, vec3(1.0), smoothstep(0.7, 1.0, tl) * 0.8);
   }
   float a = vC.a * clamp(m, 0.0, 1.0);
   gl_FragColor = vec4(rgb * a, a);
@@ -95,6 +101,14 @@ const CORNERS = [[-1, -1], [1, -1], [-1, 1], [-1, 1], [1, -1], [1, 1]];
 function sprite(out: number[], x: number, y: number, r: number, c: RGB, a: number, s: number, rot = 0) {
   const cos = Math.cos(rot), sin = Math.sin(rot);
   for (const [u, v] of CORNERS) vert(out, x + (u * cos - v * sin) * r, y + (u * sin + v * cos) * r, u, v, c, a, s);
+}
+
+/** Percikan memanjang searah geraknya: kepala terang di (x, y), ekor memudar ke belakang. (dx, dy) = arah gerak, satuan. */
+function streak(out: number[], x: number, y: number, dx: number, dy: number, len: number, wid: number, c: RGB, a: number) {
+  const hl = len / 2;
+  const cx = x - dx * hl, cy = y - dy * hl;
+  const px = -dy, py = dx;
+  for (const [u, v] of CORNERS) vert(out, cx + dx * hl * u + px * wid * v, cy + dy * hl * u + py * wid * v, u, v, c, a, SPARK);
 }
 
 function trail(layer: (d: number) => number[], pts: Pt[], r: number, from: RGB, to: RGB, alpha: number, t: number) {
@@ -162,7 +176,17 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
         const s = state(o, t - age, w, h);
         const ang = rand(o.seed + j, Math.floor((t - age) * 10)) * Math.PI * 2;
         const sp = (6 + rand(j, i) * 20) * scale;
-        sprite(layer(s.d), s.x + Math.cos(ang) * sp * age, s.y + Math.sin(ang) * sp * age, (1 - 0.6 * u) * 4 * scale, col, Math.pow(1 - u, 1.6), GLOW);
+        const dxs = Math.cos(ang), dys = Math.sin(ang);
+        const px = s.x + dxs * sp * age, py = s.y + dys * sp * age;
+        const fade = Math.pow(1 - u, 1.6);
+        if (kind === "cute") {
+          sprite(layer(s.d), px, py, (1 - 0.6 * u) * 4 * scale, col, fade, GLOW);
+        } else {
+          // Garis tipis searah gerak: bara muda panjang, bara tua memendek.
+          const len = (5 * scale + sp * 0.5) * (1 - 0.5 * u);
+          streak(layer(s.d), px, py, dxs, dys, len, (1.8 + 1.6 * (1 - u)) * scale, col, fade);
+          sprite(layer(s.d), px, py, (1 - 0.6 * u) * 2.6 * scale, col, fade * 0.8, GLOW);
+        }
       }
     }
 
