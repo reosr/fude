@@ -353,6 +353,32 @@ export default function BottomNav() {
     return () => window.clearTimeout(timer);
   }, [moving, open]);
 
+  // true selama halaman sedang di-scroll. Blur latar (backdrop-filter) dimatikan sebentar: di halaman
+  // dengan banyak animasi di belakangnya (profil), blur itu dihitung ulang tiap frame dan membuat dock
+  // terlihat bergetar / tertinggal dari scroll. Dock hampir buram (95%), jadi perbedaannya tidak terlihat.
+  const [scrolling, setScrolling] = useState(false);
+  useEffect(() => {
+    let timer = 0;
+    let on = false;
+    const onScroll = () => {
+      if (!on) {
+        on = true;
+        setScrolling(true);
+      }
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        on = false;
+        setScrolling(false);
+      }, 140);
+    };
+    // capture: ikut menangkap scroll dari kontainer di dalam halaman, bukan hanya window.
+    window.addEventListener("scroll", onScroll, { passive: true, capture: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll, { capture: true } as EventListenerOptions);
+      window.clearTimeout(timer);
+    };
+  }, []);
+
   // Profil, foto, level, dan tema.
   useEffect(() => {
     let active = true;
@@ -536,7 +562,7 @@ export default function BottomNav() {
     ITEM + " order-last " + (open ? ITEM_ICON : ITEM_HIDDEN) + " " + (isOpen ? ITEM_ACTIVE : ITEM_IDLE);
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:pb-5">
+    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex transform-gpu justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:pb-5">
       <style>{RING_GLOW_CSS}</style>
       <div
         ref={rootRef}
@@ -706,7 +732,7 @@ export default function BottomNav() {
           aria-label="Navigasi utama"
           onPointerMove={magnify}
           onPointerLeave={resetMagnify}
-          style={moving ? { backdropFilter: "none", WebkitBackdropFilter: "none" } : undefined}
+          style={moving || scrolling ? { backdropFilter: "none", WebkitBackdropFilter: "none" } : undefined}
           className={
             (moving ? "rf-still " : "") +
             "flex items-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 ring-1 ring-inset ring-white/5 md:backdrop-blur-2xl md:backdrop-saturate-150 md:p-2 " +
