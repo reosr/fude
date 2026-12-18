@@ -2383,6 +2383,17 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
     padding-top: 4.5rem;
   }
 }
+
+/* Irodori dan Ungkapan Praktis punya tautan "Beranda" sendiri di konten.
+   Di desktop cukup tombol global, supaya tidak ada dua tombol. */
+@media (min-width: 768px) {
+  body:has([data-mobile-back-scope="irodori-home"]) main a[href="/"]:not(.fude-mobile-back-link),
+  body:has([data-mobile-back-scope="practical-home"]) main a[href="/"]:not(.fude-mobile-back-link) {
+    display: none !important;
+  }
+}
+
+
 /* Tombol aksi (CTA) bergaya pill tonal, sama seperti tombol filter di Kosakata/Flashcard.
    Warna mengikuti tema lewat --fude-secondary, jadi tidak perlu override per tema. */
 .fude-btn {
