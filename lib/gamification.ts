@@ -8,7 +8,6 @@ import { ignoreDailyXp } from "./daily-activity";
 
 export const PROFILE_KEY = "fude_profile";
 
-
 export const XP_KEY = "fude_xp";
 export const XP_REWARDS_KEY = "fude_xp_rewards";
 
@@ -835,7 +834,6 @@ function syncCompletedActivityXp(): void {
   isSyncingCompletedXp = true;
 
   let xpAdded = 0;
-  let scaleAdjusted = 0;
 
   try {
     const oldXpRaw = localStorage.getItem(XP_KEY);
@@ -863,7 +861,6 @@ function syncCompletedActivityXp(): void {
         if (difference > 0 && !eventMap.has(adjustmentId)) {
           eventMap.set(adjustmentId, { id: adjustmentId, amount: difference });
           xpAdded += difference;
-          scaleAdjusted += difference;
         }
       } else {
         const hasLegacyClaim = [rewardId, ...legacyAliases].some((id) => rewards.has(id));
@@ -971,7 +968,6 @@ function syncCompletedActivityXp(): void {
     isSyncingCompletedXp = false;
   }
 
-  if (scaleAdjusted > 0) ignoreDailyXp(scaleAdjusted);
   if (xpAdded > 0) {
     window.dispatchEvent(new Event(XP_UPDATED_EVENT));
     notifyFudeLocalDataChanged(XP_KEY);
