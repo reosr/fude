@@ -30,7 +30,7 @@ import AuraCanvas from "@/components/AuraCanvas";
 const FX_RIM_LIGHT = true;
 const FX_RIBBONS = true;
 const FX_IGNITE = true;
-/** FX_SIGNATURE : ciri khas rank atas tema dark (Hao: api pecah jadi bara, Kensei: petir bercabang, Nihonjin: gerhana). */
+/** FX_SIGNATURE : ciri khas bentuk tema dark per rank (Hatamoto: petir pendek, Daimyo: arus, Shogun: tetesan lebur, Tenkaichi dan Mugen: spiral, Hao: api pecah, Kensei: petir bercabang, Nihonjin: gerhana). */
 const FX_SIGNATURE = true;
 
 const ribbonCount = (tier: number, compact: boolean) => (!FX_RIBBONS || compact || tier < 3 ? 0 : tier < 5 ? 1 : tier < 8 ? 2 : 3);
@@ -935,7 +935,7 @@ function buildArcs(count: number, tierIndex: number): Arc[] {
 const TICK_MASK = "radial-gradient(circle closest-side, transparent 90%, #000 91%, #000 100%)";
 
 /** Indeks tingkat -> kode ciri khas AuraCanvas (1 = api pecah, 2 = petir, 3 = gerhana). */
-const DARK_SIGNATURE: Record<number, number> = { 8: 1, 12: 2, 13: 3 };
+const DARK_SIGNATURE: Record<number, number> = { 4: 4, 5: 5, 6: 6, 7: 7, 8: 1, 10: 7, 12: 2, 13: 3 };
 /** Kekuatan aura dark per rank. Mulai kecil di Kenshi lalu naik bertahap ke 1.25 (rank atas tetap seperti sebelumnya). */
 const DARK_AURA_POWER = [0, 0.3, 0.45, 0.6, 0.72, 0.82, 0.92, 1.0, 1.06, 1.12, 1.17, 1.21, 1.24, 1.25];
 
