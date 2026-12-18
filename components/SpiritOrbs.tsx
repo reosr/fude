@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
 import { getRenderScale } from "@/lib/device-tier";
-import { readPointer } from "@/lib/pointer-field";
 import { ORB_SPAN, renderOrbsGL } from "./spirit-orbs-gl";
 
 /**
@@ -791,11 +790,6 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
     let dpr = 1;
     let visible = true;
     let t = 0;
-    // Kursor (hanya perangkat dengan mouse): orb sedikit tertarik ke arahnya.
-    const pt = { x: 0, y: 0 };
-    let mx = 0;
-    let my = 0;
-    let mk = 0;
 
     const params = (): OrbFrameParams => {
       const shift = prism ? (t * 50) % 360 : 0;
@@ -824,17 +818,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
       }
       const frame = params();
       // WebGL dulu; canvas 2D hanya cadangan.
-      const state =
-        mk > 0.01
-          ? (o: OrbSpec, tt: number, ww: number, hh: number): Pt => {
-              const s0 = orbState(o, tt, ww, hh);
-              const dx = mx - s0.x;
-              const dy = my - s0.y;
-              const pull = mk * 0.2 * Math.exp(-Math.pow(Math.hypot(dx, dy) / (ww * 1.3), 2));
-              return { x: s0.x + dx * pull, y: s0.y + dy * pull, d: s0.d };
-            }
-          : orbState;
-      if (!renderOrbsGL(cb, cf, frame, t, state)) renderSpiritOrbsFrame(cb, cf, frame, t);
+      if (!renderOrbsGL(cb, cf, frame, t, orbState)) renderSpiritOrbsFrame(cb, cf, frame, t);
       if (frame.ribbons > 0) drawRibbons(cb, cf, frame, t);
     };
 
@@ -866,13 +850,6 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
         if (!visible || !w) return;
         if (wrap.closest(".rf-still")) return;
         t += dt;
-        const has = readPointer(wrap, pt);
-        if (has) {
-          const km = 1 - Math.exp(-dt * 5);
-          mx += (pt.x - mx) * km;
-          my += (pt.y - my) * km;
-        }
-        mk += ((has ? 1 : 0) - mk) * (1 - Math.exp(-dt * 2.5));
         draw();
       },
     });

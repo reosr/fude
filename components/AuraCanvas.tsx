@@ -2,7 +2,6 @@
 
 import { useEffect, useRef } from "react";
 import { getRenderScale } from "@/lib/device-tier";
-import { readPointer } from "@/lib/pointer-field";
 
 type Theme = "dark" | "light" | "cute" | "circle";
 
@@ -55,7 +54,6 @@ precision mediump float;
 varying vec2 v;
 uniform vec3 c1, c2, c3;
 uniform float t, power, smoke, embers, theme, grade, tall, sig;
-uniform vec3 mouse; // x, y (satuan bingkai), z = kekuatan reaksi kursor 0..1
 
 float pick(float d, float l, float c){ return theme < 0.5 ? d : (theme < 1.5 ? l : c); }
 
@@ -621,9 +619,6 @@ void eclipse(vec2 q, out float disk, out vec3 light){
 void main(){
   // Satuan: 1.0 = jari-jari bingkai, pusat di tengah foto, y ke atas.
   vec2 q = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
-  // Kursor: api condong ke arah kursor, dan aura sedikit lebih terang di dekatnya.
-  q.x -= clamp(mouse.x, -3.0, 3.0) * mouse.z * 0.1 * max(q.y, 0.0);
-  float near = mouse.z * exp(-dot(q - mouse.xy, q - mouse.xy) * 0.6);
   float r = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(0.56, 0.72, 0.85) : 1.1)));
 
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
@@ -724,8 +719,6 @@ void main(){
 
     a = (1.0 - exp(-I * pick(1.5, 1.2, 1.1))) * pick(1.0, 1.0, 0.85);
   }
-
-  a = clamp(a * (1.0 + 0.5 * near), 0.0, 1.0);
 
   // Ciri khas rank atas (hanya dark): 1 = api pecah, 2 = petir bercabang, 3 = gerhana
   float dk = 0.0, xa = 0.0;
@@ -868,7 +861,7 @@ function init() {
   if (gl || failed) return gl;
   const ctx = document.createElement("canvas").getContext("webgl", { alpha: true, premultipliedAlpha: true, depth: false, stencil: false, antialias: false });
   if (!ctx) { failed = true; return null; }
-  const scene = makeProg(ctx, VS, FS, ["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme", "grade", "tall", "sig", "mouse"]);
+  const scene = makeProg(ctx, VS, FS, ["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme", "grade", "tall", "sig"]);
   if (!scene) { failed = true; return null; }
   progs = {
     scene,
@@ -967,8 +960,6 @@ export type AuraFrame = {
   tall: boolean;
   /** Ciri khas rank atas (lihat Props.signature). */
   sig: number;
-  /** Kursor: x, y dalam satuan bingkai, z = kekuatan 0..1. */
-  mouse: [number, number, number];
   kind: Theme;
   /** Pengali bloom: 1 = bawaan, 0 = mati. */
   bloom: number;
@@ -997,7 +988,6 @@ export function renderAuraGL(size: number, f: AuraFrame): HTMLCanvasElement | nu
     g.uniform1f(u.grade, f.grade);
     g.uniform1f(u.tall, f.tall ? 1 : 0);
     g.uniform1f(u.sig, f.sig);
-    g.uniform3f(u.mouse, f.mouse[0], f.mouse[1], f.mouse[2]);
     g.uniform1f(u.theme, THEME_ID[f.kind]);
   };
   const screen: [number, number, number, number] = [0, out.height - size, size, size];
@@ -1069,8 +1059,7 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
     const ctx = canvas?.getContext("2d");
     if (!canvas || !ctx) return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const cur = { rgb: goal.current.colors.map(parse), power: 0, smoke: 0, embers: 0, grade: goal.current.grade, mx: 0, my: 0, mk: 0 };
-    const pt = { x: 0, y: 0 };
+    const cur = { rgb: goal.current.colors.map(parse), power: 0, smoke: 0, embers: 0, grade: goal.current.grade };
     let clock = 0;
     let prev: number | null = null;
     let visible = true;
@@ -1092,16 +1081,6 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       cur.embers += (g0.embers - cur.embers) * k;
       cur.grade += (g0.grade - cur.grade) * k;
 
-      // Kursor (hanya perangkat dengan mouse). Diubah ke satuan shader: 1 = jari-jari bingkai.
-      const has = !snap && readPointer(canvas, pt);
-      const half = Math.max(1, canvas.clientWidth) / 2;
-      const km = 1 - Math.exp(-dt * 5);
-      if (has) {
-        cur.mx += ((pt.x / half) * SPAN - cur.mx) * km;
-        cur.my += ((-pt.y / half) * SPAN + LIFT * 2 - cur.my) * km;
-      }
-      cur.mk += ((has ? 1 : 0) - cur.mk) * (1 - Math.exp(-dt * 2.5));
-
       const size = Math.max(1, Math.round(canvas.clientWidth * RES * getRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
@@ -1114,7 +1093,6 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
         grade: cur.grade,
         tall: g0.tall,
         sig: g0.signature,
-        mouse: [cur.mx, cur.my, cur.mk],
         kind: g0.kind as Theme,
         // Bloom ikut menyala bertahap bersama aura, dan dikecilkan di rank tinggi supaya detail tidak hilang jadi putih.
         bloom: (g0.bloom * Math.min(1, cur.power)) / Math.pow(Math.max(1, cur.power), 0.8),
