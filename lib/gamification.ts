@@ -116,6 +116,11 @@ export interface FudeProfile {
   audioSpeed?: FudeAudioSpeed;
   activeVocabularyTrack?: FudeVocabTrack;
   activeIrodoriCourseId?: FudeIrodoriCourseId;
+  // Preferensi tampilan Bingkai & Aura (tersinkron ke akun).
+  rankSide?: "light" | "dark" | "cute";
+  rankVariant?: "ring" | "aura";
+  rankDockDetail?: "simple" | "full";
+  rankTierChoice?: "auto" | number;
 }
 
 export interface LevelInfo {
@@ -157,6 +162,10 @@ export const DEFAULT_PROFILE: FudeProfile = {
   audioSpeed: 1,
   activeVocabularyTrack: "minna",
   activeIrodoriCourseId: "starter",
+  rankSide: "light",
+  rankVariant: "ring",
+  rankDockDetail: "simple",
+  rankTierChoice: "auto",
 };
 
 // =====================================================
@@ -1708,6 +1717,55 @@ function readIrodoriCoursePreference(value: unknown): FudeIrodoriCourseId {
   }
 }
 
+function readRankSidePreference(value: unknown): "light" | "dark" | "cute" {
+  if (value === "light" || value === "dark" || value === "cute") return value;
+  try {
+    const legacy = localStorage.getItem("fude-rank-side");
+    if (legacy === "dark" || legacy === "cute") return legacy;
+  } catch {
+    // Ignore storage errors.
+  }
+  return "light";
+}
+
+function readRankVariantPreference(value: unknown): "ring" | "aura" {
+  if (value === "ring" || value === "aura") return value;
+  try {
+    const legacy = localStorage.getItem("fude-rank-variant");
+    if (legacy === "aura") return "aura";
+  } catch {
+    // Ignore storage errors.
+  }
+  return "ring";
+}
+
+function readRankDockDetailPreference(value: unknown): "simple" | "full" {
+  if (value === "simple" || value === "full") return value;
+  try {
+    const legacy = localStorage.getItem("fude-rank-dock-detail");
+    if (legacy === "full") return "full";
+  } catch {
+    // Ignore storage errors.
+  }
+  return "simple";
+}
+
+function readRankTierChoicePreference(value: unknown): "auto" | number {
+  if (value === "auto") return "auto";
+  if (typeof value === "number" && Number.isInteger(value) && value >= 0) {
+    return value;
+  }
+  try {
+    const legacy = localStorage.getItem("fude-rank-tier");
+    if (legacy === null || legacy === "auto") return "auto";
+    const numberValue = Number(legacy);
+    if (Number.isInteger(numberValue) && numberValue >= 0) return numberValue;
+  } catch {
+    // Ignore storage errors.
+  }
+  return "auto";
+}
+
 export function getFudeProfile(): FudeProfile {
   if (typeof window === "undefined") {
     return DEFAULT_PROFILE;
@@ -1786,6 +1844,10 @@ export function getFudeProfile(): FudeProfile {
       audioSpeed: readAudioSpeedPreference(parsed.audioSpeed),
       activeVocabularyTrack: readVocabularyTrackPreference(parsed.activeVocabularyTrack),
       activeIrodoriCourseId: readIrodoriCoursePreference(parsed.activeIrodoriCourseId),
+      rankSide: readRankSidePreference(parsed.rankSide),
+      rankVariant: readRankVariantPreference(parsed.rankVariant),
+      rankDockDetail: readRankDockDetailPreference(parsed.rankDockDetail),
+      rankTierChoice: readRankTierChoicePreference(parsed.rankTierChoice),
     };
   } catch {
     return DEFAULT_PROFILE;

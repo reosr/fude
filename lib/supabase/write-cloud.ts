@@ -72,6 +72,10 @@ export async function writeCloudFudeData(
     activeVocabularyTrack: data.profile.activeVocabularyTrack ?? "minna",
     activeIrodoriCourseId:
       data.profile.activeIrodoriCourseId ?? "starter",
+    rankSide: data.profile.rankSide ?? "light",
+    rankVariant: data.profile.rankVariant ?? "ring",
+    rankDockDetail: data.profile.rankDockDetail ?? "simple",
+    rankTierChoice: data.profile.rankTierChoice ?? "auto",
   };
 
   if (!cloud.profile) {

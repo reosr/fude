@@ -181,6 +181,27 @@ function mergeProfile(
       cloud.activeIrodoriCourseId === "pre-intermediate"
         ? cloud.activeIrodoriCourseId
         : (local.activeIrodoriCourseId ?? "starter"),
+    rankSide:
+      cloud.rankSide === "light" ||
+      cloud.rankSide === "dark" ||
+      cloud.rankSide === "cute"
+        ? (cloud.rankSide as "light" | "dark" | "cute")
+        : (local.rankSide ?? "light"),
+    rankVariant:
+      cloud.rankVariant === "ring" || cloud.rankVariant === "aura"
+        ? (cloud.rankVariant as "ring" | "aura")
+        : (local.rankVariant ?? "ring"),
+    rankDockDetail:
+      cloud.rankDockDetail === "simple" || cloud.rankDockDetail === "full"
+        ? (cloud.rankDockDetail as "simple" | "full")
+        : (local.rankDockDetail ?? "simple"),
+    rankTierChoice:
+      cloud.rankTierChoice === "auto" ||
+      (typeof cloud.rankTierChoice === "number" &&
+        Number.isInteger(cloud.rankTierChoice) &&
+        cloud.rankTierChoice >= 0)
+        ? (cloud.rankTierChoice as "auto" | number)
+        : (local.rankTierChoice ?? "auto"),
   };
 
   if (preferCloud) {
@@ -203,6 +224,10 @@ function mergeProfile(
     audioSpeed: local.audioSpeed ?? 1,
     activeVocabularyTrack: local.activeVocabularyTrack ?? "minna",
     activeIrodoriCourseId: local.activeIrodoriCourseId ?? "starter",
+    rankSide: local.rankSide ?? "light",
+    rankVariant: local.rankVariant ?? "ring",
+    rankDockDetail: local.rankDockDetail ?? "simple",
+    rankTierChoice: local.rankTierChoice ?? "auto",
   };
 
   if (sameJson(localProfile, cloudProfile)) {
