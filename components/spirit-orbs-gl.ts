@@ -186,8 +186,8 @@ function ribbonsGL(layer: (d: number) => number[], p: OrbFrameParams, t: number,
       const twist = 0.3 + 0.7 * Math.abs(Math.cos(th * 2.2 + t * 1.7));
       widths.push(Math.max(0.2, base * Math.pow(1 - u, 0.75) * twist * (1 + 0.3 * d)));
     }
-    trail(layer, pts, base, col, col, 0.2, t, widths.map((x) => x * 2.3));
-    trail(layer, pts, base, p.hot, col, 0.7, t, widths);
+    trail(layer, pts, base, col, col, 0.1, t, widths.map((x) => x * 2.1));
+    trail(layer, pts, base, p.hot, col, 0.5, t, widths);
     const head = pts[0];
     const out = layer(head.d);
     const hr = base * (1.5 + 0.4 * head.d);
@@ -237,10 +237,10 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
 
     // Debu bintang yang berkelip di sepanjang jejak (light).
     if (light && !compact) {
-      for (let k = 2; k < pts.length; k += 3) {
+      for (let k = 3; k < pts.length; k += 6) {
         const q = pts[k];
         const tw = 0.5 + 0.5 * Math.sin(t * 8 + o.phase * 2 + k * 1.7);
-        if (tw < 0.25) continue;
+        if (tw < 0.4) continue;
         const ox = Math.sin(k * 2.1 + o.phase) * 6 * scale, oy = Math.cos(k * 1.7 + o.phase) * 6 * scale;
         const fadeK = 1 - k / N;
         const sz = (1.6 + (k % 3) * 0.7) * scale * tw * (1 + 0.3 * q.d) * 2.2;
@@ -250,7 +250,7 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     }
 
     if (!compact) {
-      for (let j = 0; j < (small ? 2 : light ? 8 : 6); j++) {
+      for (let j = 0; j < (small ? 2 : light ? 4 : 6); j++) {
         const period = 1.1 + rand(o.seed, j) * 1.4;
         const age = (t + rand(j, o.seed) * period) % period;
         const u = age / period;
@@ -302,7 +302,7 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
       if (light) {
         // Kilau lensa memanjang + cincin prisma: kepala orb terasa seperti bintang yang menyilaukan.
         const sway = Math.sin(t * 0.5 + o.phase) * 0.35;
-        sprite(out, head.x, head.y, r * (o.flame ? 4.2 : 2.6) * (0.88 + 0.12 * flick), col, 0.7, FLARE, sway);
+        sprite(out, head.x, head.y, r * (o.flame ? 3.4 : 2.2) * (0.88 + 0.12 * flick), col, 0.55, FLARE, sway);
         if (o.flame) sprite(out, head.x, head.y, r * 3, p.hot, 0.85, STAR, t * 0.8 + o.phase);
         if (i % 3 === 0) sprite(out, head.x, head.y, r * 2.7, col, 0.7, PRISM);
       }

@@ -95,6 +95,11 @@ export const FX_TIERS: FxTier[] = [
 // ----------------------------------------------------------------------------------------------
 const ZERO4: [number, number, number, number] = [0, 0, 0, 0];
 
+/** Knob ketebalan FX sisi light. 1 = penuh, makin kecil makin kalem. Set-piece dan partikel dikalikan angka ini. */
+export const LIGHT_FX_GAIN = 0.55;
+/** Pengali jumlah partikel sisi light (terpisah supaya set-piece tetap terbaca walau partikel dijarangkan). */
+export const LIGHT_PARTICLE_GAIN = 0.45;
+
 /** Bintang beraturan {n/k} (n ujung, loncat k titik) => [n, m] untuk sdStarN. m = 2n / (n + 2 - 2k). */
 const star = (n: number, k: number): [number, number] => [n, (2 * n) / (n + 2 - 2 * k)];
 
@@ -810,12 +815,13 @@ export function drawFx(g: WebGLRenderingContext, target: WebGLFramebuffer | null
   if (!fx) return false;
 
   const lite = f.fx < 0.6;
-  const fa = mul(cfg.fa, 1);
-  const fb = lite ? ([0, 0, 0, cfg.fb[3]] as [number, number, number, number]) : mul(cfg.fb, 1);
-  const fc = lite ? ([0, cfg.fc[1], 0, 0] as [number, number, number, number]) : mul(cfg.fc, 1);
+  const gain = f.kind === "light" || f.kind === "circle" ? LIGHT_FX_GAIN : 1;
+  const fa = mul(cfg.fa, gain);
+  const fb = lite ? ([0, 0, 0, cfg.fb[3] * gain] as [number, number, number, number]) : mul(cfg.fb, gain);
+  const fc = lite ? ([0, cfg.fc[1] * gain, 0, 0] as [number, number, number, number]) : mul(cfg.fc, gain);
   // Set-piece light: teratai dan prisma murah (tetap menyala di dock), segel dan aurora hanya di tampilan penuh.
   const fd0 = cfg.fd ?? [0, 0, 0, 0];
-  const fd = lite ? ([fd0[0], 0, fd0[2], 0] as [number, number, number, number]) : mul(fd0, 1);
+  const fd = lite ? ([fd0[0] * gain, 0, fd0[2] * gain, 0] as [number, number, number, number]) : mul(fd0, gain);
   const sg = cfg.sg ?? [6, 3];
   const [c1, c2, c3] = f.rgb;
   const tf = f.tf % 640;
@@ -846,7 +852,8 @@ export function drawFx(g: WebGLRenderingContext, target: WebGLFramebuffer | null
 
   // 2. Partikel (aditif)
   g.blendFunc(g.ONE, g.ONE);
-  const n = Math.min(fx.max, Math.round(cfg.n * Math.min(1, f.fx)));
+  const pg = gain < 1 ? LIGHT_PARTICLE_GAIN : 1;
+  const n = Math.min(fx.max, Math.round(cfg.n * Math.min(1, f.fx) * pg));
   if (n > 0) {
     const pp = fx.part;
     g.useProgram(pp.p);
