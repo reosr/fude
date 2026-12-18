@@ -26,7 +26,7 @@ precision mediump float;
 varying vec2 vUv; varying vec4 vC; varying float vS;
 void main() {
   float d = length(vUv), m;
-  if (vS < 0.5) m = pow(max(1.0 - d, 0.0), 1.7);
+  if (vS < 0.5) m = exp(-d * d * 4.0) * (1.0 - smoothstep(0.75, 1.0, d));
   else if (vS < 1.5) m = 1.0 - smoothstep(0.6, 1.0, d);
   else if (vS < 2.5) {
     vec2 q = vec2(vUv.x, 0.1 - vUv.y) * 1.3;
@@ -137,6 +137,8 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     const flick = 1 + 0.12 * Math.sin(t * 17 + o.phase * 3);
     const r = (kind === "cute" ? 10 : small ? 4 : 7.5) * scale * (1 + 0.38 * head.d);
 
+    // Halo lebar di bawah ekor supaya jejaknya ikut menyala.
+    trail(layer, pts, r * 3, col, col, kind === "dark" ? 0.28 : 0.2);
     trail(layer, pts, r, p.hot, col, kind === "dark" ? 0.75 : 0.45);
 
     if (!compact) {
@@ -152,7 +154,9 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     }
 
     const out = layer(head.d);
-    sprite(out, head.x, head.y, r * 3.4, col, 0.55, GLOW);
+    // Glow berlapis: halo lebar berwarna + inti terang.
+    sprite(out, head.x, head.y, r * 6.5, col, 0.6, GLOW);
+    sprite(out, head.x, head.y, r * 3, p.hot, 0.7, GLOW);
     if (kind === "cute" && !o.accent) {
       const shape = o.flame ? HEART : STAR;
       const rot = o.flame ? Math.sin(t * 1.6 + o.phase) * 0.35 : t * 0.7 + o.phase;
