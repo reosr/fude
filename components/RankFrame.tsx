@@ -8,7 +8,7 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
-import { RANKS, getRankForLevel } from "@/lib/gamification";
+import { RANKS, getRankForLevel, getFudeProfile, saveFudeProfile, PROFILE_UPDATED_EVENT } from "@/lib/gamification";
 import SpiritOrbs from "@/components/SpiritOrbs";
 import AuraCanvas from "@/components/AuraCanvas";
 
@@ -1391,6 +1391,18 @@ const SIDE_EVENT = "fude-rank-side-change";
 
 function readSide(): RankSide {
   try {
+    const profile = getFudeProfile();
+    if (
+      profile.rankSide === "light" ||
+      profile.rankSide === "dark" ||
+      profile.rankSide === "cute"
+    ) {
+      return profile.rankSide;
+    }
+  } catch {
+    // Fall back to local storage below.
+  }
+  try {
     const raw = window.localStorage.getItem(SIDE_KEY);
     return raw === "dark" || raw === "cute" ? raw : "light";
   } catch {
@@ -1404,14 +1416,21 @@ export function setRankSide(side: RankSide) {
   } catch {
     // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
   }
+  try {
+    saveFudeProfile({ rankSide: side });
+  } catch {
+    // Profil belum bisa disimpan; pilihan tetap tersimpan lokal.
+  }
   window.dispatchEvent(new Event(SIDE_EVENT));
 }
 
 function subscribeSide(onChange: () => void) {
   window.addEventListener(SIDE_EVENT, onChange);
+  window.addEventListener(PROFILE_UPDATED_EVENT, onChange);
   window.addEventListener("storage", onChange);
   return () => {
     window.removeEventListener(SIDE_EVENT, onChange);
+    window.removeEventListener(PROFILE_UPDATED_EVENT, onChange);
     window.removeEventListener("storage", onChange);
   };
 }
@@ -1437,6 +1456,19 @@ const VARIANT_EVENT = "fude-rank-variant-change";
 
 function readTierChoice(): RankTierChoice {
   try {
+    const profile = getFudeProfile();
+    if (
+      profile.rankTierChoice === "auto" ||
+      (typeof profile.rankTierChoice === "number" &&
+        Number.isInteger(profile.rankTierChoice) &&
+        profile.rankTierChoice >= 0)
+    ) {
+      return profile.rankTierChoice;
+    }
+  } catch {
+    // Fall back to local storage below.
+  }
+  try {
     const raw = window.localStorage.getItem(TIER_KEY);
     if (raw === null || raw === "auto") return "auto";
     const value = Number(raw);
@@ -1453,14 +1485,21 @@ export function setRankTierChoice(choice: RankTierChoice) {
   } catch {
     // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
   }
+  try {
+    saveFudeProfile({ rankTierChoice: choice });
+  } catch {
+    // Profil belum bisa disimpan; pilihan tetap tersimpan lokal.
+  }
   window.dispatchEvent(new Event(TIER_EVENT));
 }
 
 function subscribeTier(onChange: () => void) {
   window.addEventListener(TIER_EVENT, onChange);
+  window.addEventListener(PROFILE_UPDATED_EVENT, onChange);
   window.addEventListener("storage", onChange);
   return () => {
     window.removeEventListener(TIER_EVENT, onChange);
+    window.removeEventListener(PROFILE_UPDATED_EVENT, onChange);
     window.removeEventListener("storage", onChange);
   };
 }
@@ -1472,6 +1511,14 @@ export function useRankTierChoice(): RankTierChoice {
 }
 
 function readVariant(): RankFrameVariant {
+  try {
+    const profile = getFudeProfile();
+    if (profile.rankVariant === "ring" || profile.rankVariant === "aura") {
+      return profile.rankVariant;
+    }
+  } catch {
+    // Fall back to local storage below.
+  }
   try {
     const raw = window.localStorage.getItem(VARIANT_KEY);
     return raw === "ring" || raw === "aura" ? raw : DEFAULT_VARIANT;
@@ -1486,14 +1533,21 @@ export function setRankVariant(variant: RankFrameVariant) {
   } catch {
     // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
   }
+  try {
+    saveFudeProfile({ rankVariant: variant });
+  } catch {
+    // Profil belum bisa disimpan; pilihan tetap tersimpan lokal.
+  }
   window.dispatchEvent(new Event(VARIANT_EVENT));
 }
 
 function subscribeVariant(onChange: () => void) {
   window.addEventListener(VARIANT_EVENT, onChange);
+  window.addEventListener(PROFILE_UPDATED_EVENT, onChange);
   window.addEventListener("storage", onChange);
   return () => {
     window.removeEventListener(VARIANT_EVENT, onChange);
+    window.removeEventListener(PROFILE_UPDATED_EVENT, onChange);
     window.removeEventListener("storage", onChange);
   };
 }
@@ -1515,6 +1569,14 @@ const DEFAULT_DOCK_DETAIL: RankDockDetail = "simple";
 
 function readDockDetail(): RankDockDetail {
   try {
+    const profile = getFudeProfile();
+    if (profile.rankDockDetail === "simple" || profile.rankDockDetail === "full") {
+      return profile.rankDockDetail;
+    }
+  } catch {
+    // Fall back to local storage below.
+  }
+  try {
     return window.localStorage.getItem(DOCK_DETAIL_KEY) === "full" ? "full" : DEFAULT_DOCK_DETAIL;
   } catch {
     return DEFAULT_DOCK_DETAIL;
@@ -1527,14 +1589,21 @@ export function setRankDockDetail(detail: RankDockDetail) {
   } catch {
     // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
   }
+  try {
+    saveFudeProfile({ rankDockDetail: detail });
+  } catch {
+    // Profil belum bisa disimpan; pilihan tetap tersimpan lokal.
+  }
   window.dispatchEvent(new Event(DOCK_DETAIL_EVENT));
 }
 
 function subscribeDockDetail(onChange: () => void) {
   window.addEventListener(DOCK_DETAIL_EVENT, onChange);
+  window.addEventListener(PROFILE_UPDATED_EVENT, onChange);
   window.addEventListener("storage", onChange);
   return () => {
     window.removeEventListener(DOCK_DETAIL_EVENT, onChange);
+    window.removeEventListener(PROFILE_UPDATED_EVENT, onChange);
     window.removeEventListener("storage", onChange);
   };
 }
