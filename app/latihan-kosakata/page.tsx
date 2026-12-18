@@ -11,7 +11,7 @@ import chunk4 from "../../data/bab-chunk-31-to-40.json";
 import chunk5 from "../../data/bab-chunk-41-to-50.json";
 import n3Bunpou from "../../data/n3-bunpou.json";
 import type { LearningVocabEntry } from "@/data/learning-types";
-import { ArrowLeft, Volume2, RotateCcw, Trophy, Flame } from "lucide-react";
+import { Volume2, RotateCcw, Trophy, Flame, Sparkles } from "lucide-react";
 
 type Question = {
   vocab: LearningVocabEntry;
@@ -207,13 +207,10 @@ export default function LatihanKosakataPage() {
         <div className="flex gap-3">
           <button
             onClick={handleRestart}
-            className="rounded-full bg-[rgb(var(--fp-gold))] px-5 py-2 font-bold text-black flex items-center gap-2"
+            className="rounded-full bg-[rgb(var(--fp-gold))] px-5 py-2 font-bold text-black flex items-center gap-2 transition hover:scale-105 active:scale-95"
           >
             <RotateCcw size={16} /> Ulangi
           </button>
-          <Link href="/belajar" className="rounded-full border border-[rgb(var(--fp-gold)/0.4)] px-5 py-2 font-bold">
-            Kembali
-          </Link>
         </div>
       </div>
     );
@@ -228,27 +225,34 @@ export default function LatihanKosakataPage() {
         @keyframes lvk-pop { 0% { transform: scale(.92); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
         @keyframes lvk-shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
         @keyframes lvk-glow { 0%,100% { box-shadow: 0 0 0 0 rgba(214,173,79,.35); } 50% { box-shadow: 0 0 24px 6px rgba(214,173,79,.18); } }
+        @keyframes lvk-slide { 0% { opacity: 0; transform: translateY(18px) scale(.97); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
+        @keyframes lvk-correct { 0% { transform: scale(1); } 40% { transform: scale(1.06); } 100% { transform: scale(1); } }
+        @keyframes lvk-flame { 0%,100% { transform: scale(1); } 50% { transform: scale(1.25); } }
+        @keyframes lvk-pulse { 0% { box-shadow: 0 0 0 0 rgba(214,173,79,.5); } 70% { box-shadow: 0 0 0 10px rgba(214,173,79,0); } 100% { box-shadow: 0 0 0 0 rgba(214,173,79,0); } }
         .lvk-blob { animation: lvk-float 6s ease-in-out infinite; }
         .lvk-card { animation: lvk-pop .4s cubic-bezier(.22,1,.36,1) both; }
+        .lvk-slide { animation: lvk-slide .45s cubic-bezier(.22,1,.36,1) both; }
         .lvk-shake { animation: lvk-shake .35s ease-in-out; }
         .lvk-glow { animation: lvk-glow 2.4s ease-in-out infinite; }
+        .lvk-correct { animation: lvk-correct .35s ease-out; }
+        .lvk-flame { animation: lvk-flame .9s ease-in-out infinite; }
+        .lvk-audio:active { animation: lvk-pulse .5s ease-out; }
+        @media (prefers-reduced-motion: reduce) {
+          .lvk-blob, .lvk-card, .lvk-slide, .lvk-shake, .lvk-glow, .lvk-correct, .lvk-flame, .lvk-audio { animation: none !important; }
+        }
       `}</style>
       <div className="pointer-events-none absolute -top-24 -left-24 h-72 w-72 rounded-full bg-[rgb(var(--fp-gold)/0.18)] blur-3xl lvk-blob" />
       <div className="pointer-events-none absolute top-1/3 -right-24 h-80 w-80 rounded-full bg-[rgb(var(--fp-accent)/0.16)] blur-3xl lvk-blob" style={{ animationDelay: "1.2s" }} />
       <div className="pointer-events-none absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-[rgb(var(--fp-gold-bright)/0.12)] blur-3xl lvk-blob" style={{ animationDelay: "2.4s" }} />
       <div className="relative mx-auto max-w-2xl">
-        <div className="mb-6 flex items-center justify-between">
-          <Link href="/belajar" className="flex items-center gap-2 text-sm font-bold text-[rgb(var(--fp-dim))] hover:text-[rgb(var(--fp-text))]">
-            <ArrowLeft size={16} /> Kembali
-          </Link>
-          <div className="flex items-center gap-4 text-sm font-bold">
-            <span className="flex items-center gap-1 text-[rgb(var(--fp-gold))]">
-              <Flame size={16} /> {streak}
-            </span>
-            <span>
-              {score}/{questions.length}
-            </span>
-          </div>
+        <div className="mb-6 flex items-center justify-end gap-4 text-sm font-bold">
+          <span className={`flex items-center gap-1 text-[rgb(var(--fp-gold))] ${streak >= 3 ? "lvk-flame" : ""}`}>
+            <Flame size={16} /> {streak}
+            {streak >= 3 && <Sparkles size={14} className="text-[rgb(var(--fp-gold-bright))]" />}
+          </span>
+          <span className="tabular-nums">
+            {score}/{questions.length}
+          </span>
         </div>
 
         <div className="mb-6 h-2 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-card-deep))]">
@@ -258,7 +262,7 @@ export default function LatihanKosakataPage() {
           />
         </div>
 
-        <div className="lvk-card lvk-glow rounded-3xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card)/0.85)] p-6 md:p-8 shadow-2xl backdrop-blur-xl">
+        <div key={index} className="lvk-card lvk-slide lvk-glow rounded-3xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card)/0.85)] p-6 md:p-8 shadow-2xl backdrop-blur-xl">
           <div className="mb-6 text-center">
             <p className="text-xs font-black tracking-[0.25em] text-[rgb(var(--fp-gold))] mb-2">
               SOAL {index + 1} / {questions.length}
@@ -268,7 +272,7 @@ export default function LatihanKosakataPage() {
               <button
                 type="button"
                 onClick={() => playAudio(current.vocab)}
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] hover:bg-[rgb(var(--fp-gold))] hover:text-black transition"
+                className="lvk-audio flex h-11 w-11 items-center justify-center rounded-full border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] hover:bg-[rgb(var(--fp-gold))] hover:text-black transition hover:scale-110 active:scale-95"
                 aria-label="Dengar pengucapan"
               >
                 <Volume2 size={18} />
@@ -286,9 +290,9 @@ export default function LatihanKosakataPage() {
               let cls =
                 "w-full rounded-2xl border px-4 py-3 text-left font-semibold transition-all duration-200 ";
               if (selected === null) {
-                cls += "border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card-raised))] hover:border-[rgb(var(--fp-gold))] hover:scale-[1.01]";
+                cls += "border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card-raised))] hover:border-[rgb(var(--fp-gold))] hover:scale-[1.02] active:scale-[0.99]";
               } else if (isCorrect) {
-                cls += "border-emerald-500 bg-emerald-500/20 text-emerald-200 scale-[1.01]";
+                cls += "border-emerald-500 bg-emerald-500/20 text-emerald-200 scale-[1.01] lvk-correct";
               } else if (isSelected) {
                 cls += "border-rose-500 bg-rose-500/20 text-rose-200 lvk-shake";
               } else {
