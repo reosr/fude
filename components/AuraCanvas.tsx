@@ -746,14 +746,13 @@ void main(){
 
   if (theme > 2.5) {
     // Circle: lingkaran sihir, di-tonemap lembut seperti light
-    vec3 hc = haloCircle(q) * (mask * min(power, 1.25) * breath * mix(1.0, 0.6, grade));
+    vec3 hc = haloCircle(q) * (mask * power * breath);
     vec3 tm = 1.0 - exp(-hc * 1.15);
     a = max(tm.r, max(tm.g, tm.b));
     col = tm / (max(a, 0.001) * 1.25);
   } else if (theme > 0.5 && theme < 1.5) {
     // Light: cahaya aditif, di-tonemap lembut supaya inti memutih tanpa clipping kasar
-    // Makin tinggi rank, dasar aura makin diredam: set-piece (sayap, mandala, dll) yang jadi bintang, bukan kabut putih.
-    vec3 hc = holy(q) * (mask * min(power, 1.25) * breath * mix(1.0, 0.4, grade));
+    vec3 hc = holy(q) * (mask * power * breath);
     vec3 tm = 1.0 - exp(-hc * 1.1);
     a = max(tm.r, max(tm.g, tm.b));
     col = tm / (max(a, 0.001) * 1.25);
@@ -947,8 +946,7 @@ const COMP_FS = `
 precision mediump float;
 varying vec2 v;
 uniform sampler2D scene, b1, b2;
-uniform float k1, k2, ca, ink;
-uniform vec3 inkA, inkB;
+uniform float k1, k2, ca;
 void main(){
   vec2 uv = v * 0.5 + 0.5;
   vec2 d = (uv - 0.5) * ca;
@@ -964,12 +962,6 @@ void main(){
   vec3 rgb = s + b;
   float alpha = clamp(a + bl * 0.9, 0.0, 1.0);
   rgb = min(rgb, vec3(alpha));
-  // Mode tinta (latar terang): cahaya putih jadi abu-abu kusam di atas krem, jadi warnanya diganti pigmen berwarna.
-  if (ink > 0.5) {
-    float l = clamp(max(rgb.r, max(rgb.g, rgb.b)) / max(alpha, 0.001), 0.0, 1.0);
-    gl_FragColor = vec4(mix(inkA, inkB, l) * alpha, alpha);
-    return;
-  }
   gl_FragColor = vec4(rgb, alpha);
 }`;
 
@@ -1012,7 +1004,7 @@ function init() {
     scene,
     bright: makeProg(ctx, VS, BRIGHT_FS, ["tex", "px", "thr", "knee"]),
     blur: makeProg(ctx, VS, BLUR_FS, ["tex", "dir"]),
-    comp: makeProg(ctx, VS, COMP_FS, ["scene", "b1", "b2", "k1", "k2", "ca", "ink", "inkA", "inkB"]),
+    comp: makeProg(ctx, VS, COMP_FS, ["scene", "b1", "b2", "k1", "k2", "ca"]),
   };
   ctx.bindBuffer(ctx.ARRAY_BUFFER, ctx.createBuffer());
   ctx.bufferData(ctx.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), ctx.STATIC_DRAW);
@@ -1114,8 +1106,6 @@ export type AuraFrame = {
   tier: number;
   /** Kualitas FX 0..1. */
   fx: number;
-  /** Latar terang (tema Akari): warna cahaya diganti pigmen. */
-  ink?: boolean;
 };
 
 /**
@@ -1148,7 +1138,7 @@ export function renderAuraGL(size: number, f: AuraFrame): HTMLCanvasElement | nu
   if (!rig) {
     // Tanpa bloom (atau perangkat tidak mendukung): gambar langsung ke layar.
     pass(g, scene, null, screen, [], setScene);
-    if (f.kind !== "cute" && f.tier > 0) drawFx(g, null, screen, f);
+    if (f.kind === "dark" && f.tier > 0) drawFx(g, null, screen, f);
     return out;
   }
 
@@ -1156,7 +1146,7 @@ export function renderAuraGL(size: number, f: AuraFrame): HTMLCanvasElement | nu
   const { A, B, C, D, E } = rig;
   pass(g, scene, A, [0, 0, size, size], [], setScene);
   // Lapisan FX digambar ke tekstur yang sama SEBELUM bloom, jadi partikel dan shockwave ikut menyala.
-  if (f.kind !== "cute" && f.tier > 0) drawFx(g, A.fbo, [0, 0, size, size], f);
+  if (f.kind === "dark" && f.tier > 0) drawFx(g, A.fbo, [0, 0, size, size], f);
   pass(g, bright!, B, [0, 0, B.w, B.h], [A.tex], (u) => {
     g.uniform1i(u.tex, 0);
     g.uniform2f(u.px, 1 / size, 1 / size);
@@ -1184,15 +1174,6 @@ export function renderAuraGL(size: number, f: AuraFrame): HTMLCanvasElement | nu
     g.uniform1f(u.k1, bl.k1 * f.bloom);
     g.uniform1f(u.k2, bl.k2 * f.bloom);
     g.uniform1f(u.ca, bl.ca);
-    // Pigmen tinta: warna utama rank; yang hampir putih digeser ke emas supaya terbaca di latar krem.
-    const m = f.rgb[0];
-    const lum = 0.3 * m[0] + 0.59 * m[1] + 0.11 * m[2];
-    const k = Math.max(0, Math.min(1, (lum - 0.55) / 0.45)) * 0.8;
-    const gold = [0.93, 0.6, 0.1];
-    const base = m.map((x, i) => x + (gold[i] - x) * k);
-    g.uniform1f(u.ink, f.ink ? 1 : 0);
-    g.uniform3f(u.inkA, base[0] * 0.62, base[1] * 0.62, base[2] * 0.62);
-    g.uniform3f(u.inkB, base[0], base[1], base[2]);
   });
   return out;
 }
@@ -1252,9 +1233,9 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       const size = Math.max(1, Math.round(canvas.clientWidth * RES * getRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
-      const fxOn = g0.kind !== "cute" && g0.tier > 0 && g0.fx > 0;
+      const fxOn = g0.kind === "dark" && g0.tier > 0 && g0.fx > 0;
       // Denyut surge: api dasar dan bloom ikut "memompa" sesaat saat ledakan terjadi.
-      const pump = fxOn ? surgeEnv(fxClock, g0.tier, g0.kind) : 0;
+      const pump = fxOn ? surgeEnv(fxClock, g0.tier) : 0;
       const out = renderAuraGL(size, {
         rgb: cur.rgb,
         t: clock,
@@ -1268,7 +1249,6 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
         tall: g0.tall,
         sig: g0.signature,
         kind: g0.kind as Theme,
-        ink: (g0.kind === "light" || g0.kind === "circle") && document.documentElement.dataset.fudeTheme === "akari",
         // Bloom ikut menyala bertahap bersama aura, dan dikecilkan di rank tinggi supaya detail tidak hilang jadi putih.
         bloom: ((g0.bloom * Math.min(1, cur.power)) / Math.pow(Math.max(1, cur.power), 0.8)) * (1 + 0.35 * pump),
       });

@@ -28,8 +28,6 @@ import AuraCanvas from "@/components/AuraCanvas";
  * FX_IGNITE    : flash dan gelombang kejut saat frame dipasang atau rank naik.
  */
 const FX_RIM_LIGHT = true;
-/** Sisi light: sayap, halo, debu, bulu, dan mandala digambar WebGL (aura-fx.ts), bukan SVG/CSS lama. */
-const FX_LIGHT_GL = true;
 const FX_RIBBONS = true;
 const FX_IGNITE = true;
 /** FX_SIGNATURE : ciri khas bentuk tema dark per rank (Hatamoto: petir pendek, Daimyo: arus, Shogun: tetesan lebur, Tenkaichi dan Mugen: spiral, Hao: api pecah, Kensei: petir bercabang, Nihonjin: gerhana). */
@@ -191,7 +189,7 @@ const AURAS: (Aura | null)[] = [
 ];
 
 function AuraLayers({ aura, compact, tierIndex }: { aura: Aura; compact: boolean; tierIndex: number }) {
-  return <AuraCanvas theme="light" grade={tierIndex / (AURAS.length - 1)} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} tier={tierIndex} fx={compact ? 0.4 : 1} />;
+  return <AuraCanvas theme="light" grade={tierIndex / (AURAS.length - 1)} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />;
 }
 
 const RANK_FRAME_CSS = `
@@ -1906,11 +1904,9 @@ function LightWingPair({
   );
 }
 
-function LightExtras({ tierIndex, crown, glSigil }: { tierIndex: number; crown: boolean; glSigil: boolean }) {
+function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }) {
   const uid = useId().replace(/:/g, "");
-  const raw = LIGHT_EXTRAS[tierIndex] ?? LIGHT_EXTRAS[LIGHT_EXTRAS.length - 1];
-  // Sayap, halo, debu, dan bulu sekarang digambar shader; mandala juga bila varian aura.
-  const x: LightExtra = FX_LIGHT_GL ? { ...raw, wings: 0, halo: false, motes: 0, feathers: 0, sigil: glSigil ? null : raw.sigil } : raw;
+  const x = LIGHT_EXTRAS[tierIndex] ?? LIGHT_EXTRAS[LIGHT_EXTRAS.length - 1];
   if (!x.wings && !x.halo && !x.pillar && !x.motes && !x.feathers && !x.sigil && !x.glyphs) return null;
 
   return (
@@ -2934,7 +2930,7 @@ export default function RankFrame({
     <div className={"relative " + className + (still ? " rf-still" : "")} style={rootStyle} data-rank-tier={tierIndex}>
       <style>{RANK_FRAME_CSS}</style>
 
-      {!compact && <LightExtras tierIndex={tierIndex} crown={tier.crown !== null} glSigil={isAura} />}
+      {!compact && <LightExtras tierIndex={tierIndex} crown={tier.crown !== null} />}
 
       {/* Dekorasi di belakang avatar (ikut berganti warna di Tenkaichi) */}
       <div
@@ -2951,8 +2947,6 @@ export default function RankFrame({
             strength={aura.strength * (compact ? 0.85 : 1)}
             speed={9 / aura.swirl}
             embers={0}
-            tier={tierIndex}
-            fx={compact ? 0.4 : 1}
           />
         )}
 
