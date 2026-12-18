@@ -506,7 +506,7 @@ void main(){
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
   float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? mix(0.64, 0.58, tall) : 1.2)));
   // Light punya sayap dan sinar panjang: masknya lebih lebar supaya tidak terpotong.
-  float mqMask = pick(smoothstep(1.2, 1.85, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.6, 2.2, mq));
+  float mqMask = pick(smoothstep(1.35, 2.15, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.6, 2.2, mq));
   float mask = (1.0 - mqMask) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
   float breath = 0.92 + 0.08 * sin(t * 2.3) + 0.04 * sin(t * 5.1 + 1.7);
 
@@ -552,7 +552,15 @@ void main(){
     col = mix(col, vec3(1.0), smoothstep(0.9, 1.0, T) * 0.6);
     float sm = smoothstep(0.45, 0.78, fbm(vec2(q.x * 2.4 + 7.0, q.y * 1.1 - t)));
     col *= 1.0 - smoke * sm * smoothstep(0.15, 0.85, rad);
-    a = 1.0 - exp(-I * 1.5);
+    // Aura lebar di belakang api: pendar berlapis dan kerudung energi yang berputar pelan.
+    float ang = atan(q.y, q.x);
+    float wide = exp(-rad * 1.5) * (0.4 + 0.9 * n1);
+    float dome = exp(-pow(rad * 2.2, 2.0)) * (0.35 + 0.65 * n2);
+    float veil = pow(0.5 + 0.5 * sin(ang * 3.0 + rad * 5.0 - t * 0.9 + 2.0 * w1), 2.0) * exp(-rad * 1.3) * smoothstep(0.0, 0.25, rad);
+    float IA = (wide * 0.36 + dome * 0.3 + veil * 0.24) * breath * mask * power;
+    vec3 cA = mix(c1, c2, smoothstep(0.15, 0.95, noise(vec2(q.x * 1.0, q.y * 0.8 - t * 0.5))) * 0.8);
+    col = (col * I + cA * IA) / max(I + IA, 0.0001);
+    a = 1.0 - exp(-(I + IA) * 1.5);
   } else {
     float rad = max(r - 0.85, 0.0);
 
