@@ -2469,7 +2469,6 @@ function CuteFrame({
   tierIndex,
   className,
   compact,
-  innerBackground,
   overlay,
   stars,
   still,
@@ -2674,7 +2673,11 @@ function CuteFrame({
         />
       )}
 
-      <div className="absolute overflow-hidden rounded-full" style={{ inset: thickness, background: innerBackground }}>
+      {/* Latar dalam pastel, bukan hitam: tetap lembut di sekeliling foto. */}
+      <div
+        className="absolute overflow-hidden rounded-full"
+        style={{ inset: thickness, background: `radial-gradient(circle at 50% 35%, #fffafc, color-mix(in srgb, rgb(${c1}) 32%, white))` }}
+      >
         {children}
       </div>
 
