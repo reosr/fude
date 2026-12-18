@@ -517,6 +517,13 @@ void main(){
     col = mix(c1 * pick(0.7, 0.9, 1.0), col, smoothstep(0.05, 0.5, I));
     float heat = smoothstep(pick(0.7, 0.9, 0.9), pick(2.2, 2.4, 2.4), I);
     col = mix(col, mix(c3, vec3(1.0), 0.65), heat * pick(0.8, 0.5, 0.4));
+    // Dark: gradasi panas. Pangkal api (dekat cincin) hampir putih, tengahnya terang, ujungnya gelap pekat.
+    if (theme < 0.5) {
+      float hotRoot = exp(-rad * 4.5) * (0.55 + 0.45 * body) * (0.6 + 0.4 * smoothstep(-0.2, 0.8, q.y));
+      float tip = smoothstep(0.3, 1.0, rad);
+      col = mix(col, c1 * 0.85, tip * 0.5);
+      col = mix(col, mix(c3, vec3(1.0), 0.75), hotRoot * 0.75);
+    }
     // Cute: dipastelkan ke arah putih
     col = mix(col, vec3(1.0), theme > 1.5 ? 0.25 + 0.2 * heat : 0.0);
     // Asap gelap hanya untuk dark

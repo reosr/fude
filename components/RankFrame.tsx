@@ -263,6 +263,11 @@ const RANK_FRAME_CSS = `
   animation: rf-rise 3.6s ease-out infinite;
 }
 /* ---- Sisi gelap: aura energi mengalir naik ---- */
+@keyframes rf-d-rim {
+  0%, 100% { opacity: calc(var(--rim) * 0.75); }
+  50% { opacity: var(--rim); }
+}
+.rf-d-rim { animation: rf-d-rim 3.2s ease-in-out infinite; }
 @keyframes rf-d-rise {
   from { transform: translateY(0); }
   to { transform: translateY(-50%); }
@@ -1352,6 +1357,20 @@ function DarkFrame({
       </div>
 
       {look.crown && <Crown kind={look.crown} />}
+
+      {/* Cahaya api yang jatuh ke cincin, sayap, dan mahkota (lebih kuat dari atas). Foto tidak ikut tersinari. */}
+      <span
+        aria-hidden
+        className="rf-d-rim pointer-events-none absolute"
+        style={{
+          inset: "-25%",
+          ["--rim" as string]: Math.min(1, 0.45 + g * 0.3),
+          background: `radial-gradient(ellipse 60% 55% at 50% 18%, rgba(${hot},0.6), transparent 70%), radial-gradient(circle, rgba(${c},0.18), transparent 70%)`,
+          WebkitMaskImage: "radial-gradient(closest-side, transparent 52%, #000 57%, #000 80%, transparent 92%)",
+          maskImage: "radial-gradient(closest-side, transparent 52%, #000 57%, #000 80%, transparent 92%)",
+          mixBlendMode: "screen",
+        }}
+      />
 
       <BeyondStars count={stars} compact={compact} />
 
