@@ -2905,9 +2905,10 @@ export default function RankFrame({
         />
       )}
 
+      {/* Latar dalam terang (putih-emas), bukan hitam: tetap lembut di sekeliling foto. */}
       <div
         className="absolute overflow-hidden rounded-full"
-        style={{ inset: thickness, background: innerBackground }}
+        style={{ inset: thickness, background: `radial-gradient(circle at 50% 35%, #fffdf6, color-mix(in srgb, rgb(${tier.color}) 28%, white))` }}
       >
         {children}
       </div>
