@@ -229,6 +229,10 @@ export async function POST(request: Request) {
     );
   }
 
+  if (!process.env.GROQ_API_KEY && !process.env.GEMINI_API_KEY) {
+    return jsonError(503, "NO_API_KEY");
+  }
+
   let result = await callGroq(input);
   let source = "ai-groq";
   if (!result) {
@@ -237,7 +241,7 @@ export async function POST(request: Request) {
   }
 
   if (!result) {
-    return jsonError(503, "AI_UNAVAILABLE");
+    return jsonError(503, "AI_PROVIDERS_FAILED");
   }
 
   cache.set(key, { result, savedAt: Date.now() });

@@ -250,6 +250,10 @@ export async function POST(request: Request) {
 
   const system = buildSystemPrompt(normalizedInput, count);
 
+  if (!process.env.GROQ_API_KEY && !process.env.GEMINI_API_KEY) {
+    return jsonError(503, "NO_API_KEY");
+  }
+
   let exercises = await callGroq(system);
   let source = "ai-groq";
   if (!exercises) {
@@ -258,7 +262,7 @@ export async function POST(request: Request) {
   }
 
   if (!exercises) {
-    return jsonError(503, "AI_UNAVAILABLE");
+    return jsonError(503, "AI_PROVIDERS_FAILED");
   }
 
   cache.set(cacheKey, { exercises, savedAt: Date.now() });
