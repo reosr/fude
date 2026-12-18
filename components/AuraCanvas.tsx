@@ -27,6 +27,8 @@ type Props = {
   grade?: number;
   /** Aura menjulang lebih tinggi ke atas (dipakai bingkai level tertinggi). */
   tall?: boolean;
+  /** Kekuatan bloom (0 = mati). Bawaan: dark 0.5, light 0.2, cute 0. */
+  bloom?: number;
 };
 
 // Kanvas 260% bingkai, digeser sedikit ke atas. Cukup lebar supaya sayap dan sinar
@@ -515,6 +517,13 @@ void main(){
     col = mix(c1 * pick(0.7, 0.9, 1.0), col, smoothstep(0.05, 0.5, I));
     float heat = smoothstep(pick(0.7, 0.9, 0.9), pick(2.2, 2.4, 2.4), I);
     col = mix(col, mix(c3, vec3(1.0), 0.65), heat * pick(0.8, 0.5, 0.4));
+    // Dark: gradasi panas. Pangkal api (dekat cincin) hampir putih, tengahnya terang, ujungnya gelap pekat.
+    if (theme < 0.5) {
+      float hotRoot = exp(-rad * 4.5) * (0.55 + 0.45 * body) * (0.6 + 0.4 * smoothstep(-0.2, 0.8, q.y));
+      float tip = smoothstep(0.3, 1.0, rad);
+      col = mix(col, c1 * 0.85, tip * 0.5);
+      col = mix(col, mix(c3, vec3(1.0), 0.75), hotRoot * 0.75);
+    }
     // Cute: dipastelkan ke arah putih
     col = mix(col, vec3(1.0), theme > 1.5 ? 0.25 + 0.2 * heat : 0.0);
     // Asap gelap hanya untuk dark
@@ -588,8 +597,17 @@ function loop(now: number) {
 
 const parse = (s: string) => s.split(",").map((n) => Number(n) / 255);
 
-export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false }: Props) {
+/** Bloom murah: gambar aura diperkecil lalu diperbesar oleh browser, hasilnya blur yang menyala. */
+const BLOOM_DIV = 7;
+/** Bloom bawaan per tema. Cute dan light sudah terang/pastel, jadi bloom membuat warnanya pucat. */
+const DEFAULT_BLOOM: Record<Theme, number> = { dark: 0.5, light: 0.2, cute: 0, circle: 0 };
+
+export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
+  const bloomRef = useRef<HTMLCanvasElement>(null);
+  const bloomAmt = bloom ?? DEFAULT_BLOOM[theme ?? (smoke > 0 ? "dark" : "light")];
+  const bloomLevel = useRef(bloomAmt);
+  bloomLevel.current = bloomAmt;
   // Nilai tujuan. Loop menggeser nilai yang tampil pelan-pelan ke sini,
   // jadi aura menyala bertahap dan ganti rank tidak "klik" mendadak.
   const goal = useRef({ colors, strength, speed, smoke, embers, grade, tall, kind: theme ?? (smoke > 0 ? "dark" : "light") });
@@ -633,6 +651,7 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
         glow.addColorStop(0.6, `rgba(${g0.colors[0]},0)`);
         ctx.fillStyle = glow;
         ctx.fillRect(0, 0, size, size);
+        if (bloomRef.current) bloomRef.current.style.opacity = "0";
         return;
       }
       const out = g.canvas as HTMLCanvasElement;
@@ -650,6 +669,18 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       g.uniform1f(loc.theme, THEME_ID[g0.kind as Theme]);
       g.drawArrays(g.TRIANGLES, 0, 3);
       ctx.drawImage(out, 0, 0, size, size, 0, 0, size, size);
+
+      // Bloom: salinan kecil dari aura; CSS memperbesarnya jadi halo lembut.
+      const bc = bloomRef.current;
+      const bctx = bc?.getContext("2d");
+      if (bc && bctx) {
+        const bs = Math.max(8, Math.round(size / BLOOM_DIV));
+        if (bc.width !== bs) bc.width = bc.height = bs;
+        bctx.clearRect(0, 0, bs, bs);
+        bctx.imageSmoothingQuality = "high";
+        bctx.drawImage(canvas, 0, 0, size, size, 0, 0, bs, bs);
+        bc.style.opacity = String(Math.min(1, bloomLevel.current * Math.min(1, cur.power)));
+      }
     };
 
     const run = (seconds: number) => {
@@ -671,11 +702,17 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
   }, []);
 
   const offset = `${-(SPAN - 1) * 50}%`;
+  const box = { position: "absolute", left: offset, top: `${-(SPAN - 1) * 50 - LIFT * 100}%`, width: `${SPAN * 100}%`, height: `${SPAN * 100}%`, maxWidth: "none", pointerEvents: "none" } as const;
   return (
-    <canvas
-      ref={ref}
-      aria-hidden
-      style={{ position: "absolute", left: offset, top: `${-(SPAN - 1) * 50 - LIFT * 100}%`, width: `${SPAN * 100}%`, height: `${SPAN * 100}%`, maxWidth: "none", pointerEvents: "none" }}
-    />
+    <>
+      <canvas ref={ref} aria-hidden style={box} />
+      {bloomAmt > 0 && (
+        <canvas
+          ref={bloomRef}
+          aria-hidden
+          style={{ ...box, opacity: 0, mixBlendMode: "screen", filter: "brightness(1.5) contrast(1.3) saturate(1.2)" }}
+        />
+      )}
+    </>
   );
 }

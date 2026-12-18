@@ -172,7 +172,7 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     sprite(out, head.x, head.y, r * 2.8, col, 0.5, GLOW);
     sprite(out, head.x, head.y, r * 2.2, p.hot, 0.6, GLOW);
     // Pendar putih di pusat supaya tengahnya terasa panas.
-    sprite(out, head.x, head.y, r * 1.8, white, 0.45, GLOW);
+    if (kind !== "cute") sprite(out, head.x, head.y, r * 1.8, white, 0.45, GLOW);
     if (kind === "cute" && !o.accent) {
       const shape = o.flame ? HEART : STAR;
       const rot = o.flame ? Math.sin(t * 1.6 + o.phase) * 0.35 : t * 0.7 + o.phase;
