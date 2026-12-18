@@ -192,7 +192,9 @@ export default function FrameSelector({ level }: { level: number }) {
             {ranks.map((rank, index) => {
               const unlocked = index <= maxUnlocked;
               const active = unlocked && index === equipped;
-              const moving = animateAll || active || hovered === index;
+              // Jangan animasikan otomatis frame yang sedang dipilih: animasi ledakan
+              // saat status aktif berubah membuat foto berkedip saat ganti tema.
+              const moving = animateAll || hovered === index;
 
               return (
                 <button
