@@ -76,6 +76,9 @@ export async function writeCloudFudeData(
     rankVariant: data.profile.rankVariant ?? "ring",
     rankDockDetail: data.profile.rankDockDetail ?? "simple",
     rankTierChoice: data.profile.rankTierChoice ?? "auto",
+    rankTierChoiceLight: data.profile.rankTierChoiceLight ?? "auto",
+    rankTierChoiceDark: data.profile.rankTierChoiceDark ?? "auto",
+    rankTierChoiceCute: data.profile.rankTierChoiceCute ?? "auto",
   };
 
   if (!cloud.profile) {

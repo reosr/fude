@@ -202,6 +202,27 @@ function mergeProfile(
         cloud.rankTierChoice >= 0)
         ? (cloud.rankTierChoice as "auto" | number)
         : (local.rankTierChoice ?? "auto"),
+    rankTierChoiceLight:
+      cloud.rankTierChoiceLight === "auto" ||
+      (typeof cloud.rankTierChoiceLight === "number" &&
+        Number.isInteger(cloud.rankTierChoiceLight) &&
+        cloud.rankTierChoiceLight >= 0)
+        ? (cloud.rankTierChoiceLight as "auto" | number)
+        : (local.rankTierChoiceLight ?? local.rankTierChoice ?? "auto"),
+    rankTierChoiceDark:
+      cloud.rankTierChoiceDark === "auto" ||
+      (typeof cloud.rankTierChoiceDark === "number" &&
+        Number.isInteger(cloud.rankTierChoiceDark) &&
+        cloud.rankTierChoiceDark >= 0)
+        ? (cloud.rankTierChoiceDark as "auto" | number)
+        : (local.rankTierChoiceDark ?? local.rankTierChoice ?? "auto"),
+    rankTierChoiceCute:
+      cloud.rankTierChoiceCute === "auto" ||
+      (typeof cloud.rankTierChoiceCute === "number" &&
+        Number.isInteger(cloud.rankTierChoiceCute) &&
+        cloud.rankTierChoiceCute >= 0)
+        ? (cloud.rankTierChoiceCute as "auto" | number)
+        : (local.rankTierChoiceCute ?? local.rankTierChoice ?? "auto"),
   };
 
   if (preferCloud) {
@@ -228,6 +249,9 @@ function mergeProfile(
     rankVariant: local.rankVariant ?? "ring",
     rankDockDetail: local.rankDockDetail ?? "simple",
     rankTierChoice: local.rankTierChoice ?? "auto",
+    rankTierChoiceLight: local.rankTierChoiceLight ?? local.rankTierChoice ?? "auto",
+    rankTierChoiceDark: local.rankTierChoiceDark ?? local.rankTierChoice ?? "auto",
+    rankTierChoiceCute: local.rankTierChoiceCute ?? local.rankTierChoice ?? "auto",
   };
 
   if (sameJson(localProfile, cloudProfile)) {
