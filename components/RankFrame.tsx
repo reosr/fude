@@ -30,6 +30,8 @@ import AuraCanvas from "@/components/AuraCanvas";
 const FX_RIM_LIGHT = true;
 const FX_RIBBONS = true;
 const FX_IGNITE = true;
+/** FX_SIGNATURE : ciri khas rank atas tema dark (Hao: api pecah jadi bara, Kensei: petir bercabang, Nihonjin: gerhana). */
+const FX_SIGNATURE = true;
 
 const ribbonCount = (tier: number, compact: boolean) => (!FX_RIBBONS || compact || tier < 3 ? 0 : tier < 5 ? 1 : tier < 8 ? 2 : 3);
 
@@ -932,6 +934,9 @@ function buildArcs(count: number, tierIndex: number): Arc[] {
 // Pita tipis untuk lingkar bertanda.
 const TICK_MASK = "radial-gradient(circle closest-side, transparent 90%, #000 91%, #000 100%)";
 
+/** Indeks tingkat -> kode ciri khas AuraCanvas (1 = api pecah, 2 = petir, 3 = gerhana). */
+const DARK_SIGNATURE: Record<number, number> = { 8: 1, 12: 2, 13: 3 };
+
 function DarkFrame({
   tierIndex,
   className,
@@ -1101,7 +1106,7 @@ function DarkFrame({
 
         {/* Aura naik (WebGL) */}
         {look.layers.length > 0 && (
-          <AuraCanvas colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} />
+          <AuraCanvas colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} signature={FX_SIGNATURE ? (DARK_SIGNATURE[tierIndex] ?? 0) : 0} />
         )}
 
         {/* Tanduk (rank atas) */}
