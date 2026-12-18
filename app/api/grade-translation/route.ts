@@ -93,7 +93,7 @@ const SYSTEM_PROMPT =
   "If incorrect, explain briefly in Indonesian and give one corrected Japanese sentence. " +
   'Return JSON only: {"correct": boolean, "feedback": string, "suggested": string}.';
 
-async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | null; status?: number }> {
+async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | null; status?: number; detail?: string }> {
   const key = process.env.GROQ_API_KEY;
   if (!key) return { result: null };
 
@@ -117,7 +117,7 @@ async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | nu
       signal: AbortSignal.timeout(15000),
     });
 
-    if (!res.ok) return { result: null, status: res.status };
+    if (!res.ok) { const _t = await res.text().catch(() => ""); return { result: null, status: res.status, detail: _t.replace(/\s+/g, " ").slice(0, 120) }; }
     const data = (await res.json()) as {
       choices?: Array<{ message?: { content?: string } }>;
     };
@@ -137,7 +137,7 @@ async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | nu
   }
 }
 
-async function callGemini(input: GradeRequest): Promise<{ result: GradeResult | null; status?: number }> {
+async function callGemini(input: GradeRequest): Promise<{ result: GradeResult | null; status?: number; detail?: string }> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) return { result: null };
 
@@ -161,7 +161,7 @@ async function callGemini(input: GradeRequest): Promise<{ result: GradeResult | 
       },
     );
 
-    if (!res.ok) return { result: null, status: res.status };
+    if (!res.ok) { const _t = await res.text().catch(() => ""); return { result: null, status: res.status, detail: _t.replace(/\s+/g, " ").slice(0, 120) }; }
     const data = (await res.json()) as {
       candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
     };
@@ -236,7 +236,6 @@ export async function POST(request: Request) {
   const groq = await callGroq(input);
   let result = groq.result;
   let source = "ai-groq";
-  let groqStatus = groq.status;
   if (!result) {
     const gemini = await callGemini(input);
     result = gemini.result;
@@ -244,7 +243,8 @@ export async function POST(request: Request) {
     if (!result) {
       return jsonError(
         503,
-        "AI_PROVIDERS_FAILED (groq:" + (groqStatus ?? "err") + ",gemini:" + (gemini.status ?? "err") + ")",
+        "AI_PROVIDERS_FAILED (groq:" + (groq.status ?? "err") + ":" + (groq.detail ?? "") +
+          ",gemini:" + (gemini.status ?? "err") + ":" + (gemini.detail ?? "") + ")",
       );
     }
   }

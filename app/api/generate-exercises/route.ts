@@ -126,7 +126,7 @@ function parseExercises(content: string): ExerciseOut[] | null {
   }
 }
 
-async function callGroq(system: string): Promise<{ result: ExerciseOut[] | null; status?: number }> {
+async function callGroq(system: string): Promise<{ result: ExerciseOut[] | null; status?: number; detail?: string }> {
   const key = process.env.GROQ_API_KEY;
   if (!key) return { result: null };
 
@@ -150,7 +150,7 @@ async function callGroq(system: string): Promise<{ result: ExerciseOut[] | null;
       signal: AbortSignal.timeout(20000),
     });
 
-    if (!res.ok) return { result: null, status: res.status };
+    if (!res.ok) { const _t = await res.text().catch(() => ""); return { result: null, status: res.status, detail: _t.replace(/\s+/g, " ").slice(0, 120) }; }
     const data = (await res.json()) as {
       choices?: Array<{ message?: { content?: string } }>;
     };
@@ -162,7 +162,7 @@ async function callGroq(system: string): Promise<{ result: ExerciseOut[] | null;
   }
 }
 
-async function callGemini(system: string): Promise<{ result: ExerciseOut[] | null; status?: number }> {
+async function callGemini(system: string): Promise<{ result: ExerciseOut[] | null; status?: number; detail?: string }> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) return { result: null };
 
@@ -184,7 +184,7 @@ async function callGemini(system: string): Promise<{ result: ExerciseOut[] | nul
       },
     );
 
-    if (!res.ok) return { result: null, status: res.status };
+    if (!res.ok) { const _t = await res.text().catch(() => ""); return { result: null, status: res.status, detail: _t.replace(/\s+/g, " ").slice(0, 120) }; }
     const data = (await res.json()) as {
       candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
     };
@@ -262,7 +262,8 @@ export async function POST(request: Request) {
     exercises = gemini.result;
     source = "ai-gemini";
     if (!exercises) {
-      return jsonError(503, "AI_PROVIDERS_FAILED (groq:" + (groq.status ?? "err") + ",gemini:" + (gemini.status ?? "err") + ")");
+      return jsonError(503, "AI_PROVIDERS_FAILED (groq:" + (groq.status ?? "err") + ":" + (groq.detail ?? "") +
+        ",gemini:" + (gemini.status ?? "err") + ":" + (gemini.detail ?? "") + ")");
     }
   }
 
