@@ -806,7 +806,7 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
                 : resultSource === "google"
         ? "Google Translate"
         : resultSource === "ai"
-          ? "AI (Groq/Gemini)"
+          ? "Terjemahan otomatis"
           : "";
 
   const handleClear = () => {

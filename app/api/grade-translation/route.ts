@@ -112,9 +112,9 @@ async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | nu
         ],
         response_format: { type: "json_object" },
         temperature: 0.1,
-        max_tokens: 256,
+        max_tokens: 128,
       }),
-      signal: AbortSignal.timeout(15000),
+      signal: AbortSignal.timeout(8000),
     });
 
     if (!res.ok) { const _t = await res.text().catch(() => ""); return { result: null, status: res.status, detail: _t.replace(/\s+/g, " ").slice(0, 120) }; }
@@ -131,7 +131,7 @@ async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | nu
     if (typeof parsed.correct !== "boolean") return { result: null };
     const feedback = typeof parsed.feedback === "string" ? parsed.feedback.trim() : "";
     const suggested = typeof parsed.suggested === "string" ? parsed.suggested.trim() : undefined;
-    return { result: { correct: parsed.correct, feedback: feedback || "Hasil pemeriksaan AI.", suggested } };
+    return { result: { correct: parsed.correct, feedback: feedback || "Hasil pemeriksaan.", suggested } };
   } catch {
     return { result: null };
   }
@@ -154,10 +154,10 @@ async function callGemini(input: GradeRequest): Promise<{ result: GradeResult | 
           generationConfig: {
             responseMimeType: "application/json",
             temperature: 0.1,
-            maxOutputTokens: 256,
+            maxOutputTokens: 128,
           },
         }),
-        signal: AbortSignal.timeout(15000),
+        signal: AbortSignal.timeout(8000),
       },
     );
 
@@ -175,7 +175,7 @@ async function callGemini(input: GradeRequest): Promise<{ result: GradeResult | 
     if (typeof parsed.correct !== "boolean") return { result: null };
     const feedback = typeof parsed.feedback === "string" ? parsed.feedback.trim() : "";
     const suggested = typeof parsed.suggested === "string" ? parsed.suggested.trim() : undefined;
-    return { result: { correct: parsed.correct, feedback: feedback || "Hasil pemeriksaan AI.", suggested } };
+    return { result: { correct: parsed.correct, feedback: feedback || "Hasil pemeriksaan.", suggested } };
   } catch {
     return { result: null };
   }

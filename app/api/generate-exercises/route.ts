@@ -145,9 +145,9 @@ async function callGroq(system: string): Promise<{ result: ExerciseOut[] | null;
         ],
         response_format: { type: "json_object" },
         temperature: 0.7,
-        max_tokens: 1024,
+        max_tokens: 512,
       }),
-      signal: AbortSignal.timeout(20000),
+      signal: AbortSignal.timeout(12000),
     });
 
     if (!res.ok) { const _t = await res.text().catch(() => ""); return { result: null, status: res.status, detail: _t.replace(/\s+/g, " ").slice(0, 120) }; }
@@ -177,10 +177,10 @@ async function callGemini(system: string): Promise<{ result: ExerciseOut[] | nul
           generationConfig: {
             responseMimeType: "application/json",
             temperature: 0.7,
-            maxOutputTokens: 1024,
+            maxOutputTokens: 512,
           },
         }),
-        signal: AbortSignal.timeout(20000),
+        signal: AbortSignal.timeout(12000),
       },
     );
 

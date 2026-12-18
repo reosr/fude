@@ -85,7 +85,7 @@ async function callGroq(text: string, direction: Direction): Promise<{ translati
         temperature: 0.2,
         max_tokens: 512,
       }),
-      signal: AbortSignal.timeout(15000),
+      signal: AbortSignal.timeout(8000),
     });
 
     if (!res.ok) return null;
@@ -127,7 +127,7 @@ async function callGemini(text: string, direction: Direction): Promise<{ transla
             maxOutputTokens: 512,
           },
         }),
-        signal: AbortSignal.timeout(15000),
+        signal: AbortSignal.timeout(8000),
       }
     );
 

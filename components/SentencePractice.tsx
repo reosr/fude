@@ -1281,7 +1281,7 @@ export default function SentencePractice({
               explanation: grammar.explanation,
             },
             vocabulary: vocabulary.slice(0, 60),
-            count: 4,
+            count: 3,
           }),
         });
 
@@ -1708,10 +1708,10 @@ export default function SentencePractice({
           {(isAiChecking || feedback.aiFeedback) && (
             <div className="rounded-lg border border-sky-500/20 bg-sky-500/5 p-3">
               <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-sky-300">
-                Pemeriksaan AI
+                Pemeriksaan tambahan
               </p>
               <p className="text-sm leading-6 text-[#C7C1B7]">
-                {isAiChecking ? "Memeriksa jawaban dengan AI..." : feedback.aiFeedback}
+                {isAiChecking ? "Memeriksa jawaban..." : feedback.aiFeedback}
               </p>
               {!isAiChecking && feedback.aiSuggested && (
                 <p className="mt-2 text-sm text-[#EAE6DD]">
