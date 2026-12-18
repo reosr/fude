@@ -27,7 +27,7 @@ type Props = {
   grade?: number;
   /** Aura menjulang lebih tinggi ke atas (dipakai bingkai level tertinggi). */
   tall?: boolean;
-  /** Kekuatan bloom (0 = mati). Bawaan 0.5. */
+  /** Kekuatan bloom (0 = mati). Bawaan: dark 0.5, light 0.2, cute 0. */
   bloom?: number;
 };
 
@@ -599,12 +599,15 @@ const parse = (s: string) => s.split(",").map((n) => Number(n) / 255);
 
 /** Bloom murah: gambar aura diperkecil lalu diperbesar oleh browser, hasilnya blur yang menyala. */
 const BLOOM_DIV = 7;
+/** Bloom bawaan per tema. Cute dan light sudah terang/pastel, jadi bloom membuat warnanya pucat. */
+const DEFAULT_BLOOM: Record<Theme, number> = { dark: 0.5, light: 0.2, cute: 0, circle: 0 };
 
-export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom = 0.5 }: Props) {
+export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
   const bloomRef = useRef<HTMLCanvasElement>(null);
-  const bloomLevel = useRef(bloom);
-  bloomLevel.current = bloom;
+  const bloomAmt = bloom ?? DEFAULT_BLOOM[theme ?? (smoke > 0 ? "dark" : "light")];
+  const bloomLevel = useRef(bloomAmt);
+  bloomLevel.current = bloomAmt;
   // Nilai tujuan. Loop menggeser nilai yang tampil pelan-pelan ke sini,
   // jadi aura menyala bertahap dan ganti rank tidak "klik" mendadak.
   const goal = useRef({ colors, strength, speed, smoke, embers, grade, tall, kind: theme ?? (smoke > 0 ? "dark" : "light") });
@@ -703,7 +706,7 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
   return (
     <>
       <canvas ref={ref} aria-hidden style={box} />
-      {bloom > 0 && (
+      {bloomAmt > 0 && (
         <canvas
           ref={bloomRef}
           aria-hidden
