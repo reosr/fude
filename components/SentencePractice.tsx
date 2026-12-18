@@ -1244,6 +1244,8 @@ export default function SentencePractice({
   const [feedback, setFeedback] = useState<AnswerFeedback | null>(null);
   const [showUpdatedNotice, setShowUpdatedNotice] = useState(false);
   const [isAiChecking, setIsAiChecking] = useState(false);
+  const [aiExercises, setAiExercises] = useState<SentenceExercise[]>([]);
+  const allPool = useMemo(() => [...pool, ...aiExercises], [pool, aiExercises]);
   const noticeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
@@ -1258,6 +1260,79 @@ export default function SentencePractice({
 
     return () => window.clearTimeout(resetTimeout);
   }, [pool]);
+
+  // Muat soal tambahan dari AI agar latihan tidak berulang.
+  useEffect(() => {
+    let active = true;
+
+    async function loadAiExercises() {
+      try {
+        const response = await fetch("/api/generate-exercises", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            level,
+            bab,
+            grammarIndex,
+            grammar: {
+              pattern: grammar.pattern,
+              formula: grammar.formula,
+              meaning: grammar.meaning,
+              explanation: grammar.explanation,
+            },
+            vocabulary: vocabulary.slice(0, 60),
+            count: 4,
+          }),
+        });
+
+        if (!response.ok || !active) return;
+        const data = (await response.json()) as {
+          exercises?: Array<{
+            prompt?: string;
+            answer?: string;
+            answerKana?: string;
+            sentenceType?: string;
+          }>;
+        };
+
+        if (!active || !Array.isArray(data.exercises)) return;
+
+        const mapped: SentenceExercise[] = data.exercises.map((item, index) => ({
+          id: `ai-${level}-${bab}-${grammarIndex}-${Date.now()}-${index}`,
+          grammarIndex,
+          prompt: item.prompt ?? "",
+          answer: item.answer ?? "",
+          answerKana: item.answerKana ?? item.answer ?? "",
+          sentenceType:
+            item.sentenceType === "question" || item.sentenceType === "transformation"
+              ? item.sentenceType
+              : "statement",
+          acceptedAnswers: [item.answer ?? ""],
+          acceptedKanaAnswers: [item.answerKana ?? item.answer ?? ""],
+        }));
+
+        setAiExercises(mapped.filter((exercise) => exercise.prompt && exercise.answer));
+      } catch {
+        // AI tidak wajib; latihan lokal tetap jalan.
+      }
+    }
+
+    loadAiExercises();
+
+    return () => {
+      active = false;
+    };
+  }, [level, bab, grammarIndex, grammar?.pattern, grammar?.meaning]);
+
+  useEffect(() => {
+    if (aiExercises.length === 0) return;
+    setQueue((previous) => {
+      const existingIds = new Set(previous.map((item) => item.id));
+      const additions = aiExercises.filter((item) => !existingIds.has(item.id));
+      if (additions.length === 0) return previous;
+      return [...previous, ...shuffle(additions)];
+    });
+  }, [aiExercises]);
 
   useEffect(() => () => {
     if (noticeTimer.current) clearTimeout(noticeTimer.current);
@@ -1274,7 +1349,7 @@ export default function SentencePractice({
       return;
     }
 
-    const nextQueue = shuffle(pool.filter((item) => item.id !== currentExercise.id));
+    const nextQueue = shuffle(allPool.filter((item) => item.id !== currentExercise.id));
     setQueue(nextQueue);
     setSeenIds(nextQueue[0] ? [nextQueue[0].id] : [currentExercise.id]);
     setCurrentExercise(nextQueue[0] ?? currentExercise);
