@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useIrodoriProgress } from "@/lib/irodori-progress";
 import { setActiveIrodoriCourseId, type IrodoriCourseId } from "@/lib/vocab-preferences";
 import { ArrowLeft, BookOpen, Compass, Headphones, MessageCircle, Sparkles } from "lucide-react";
+import "../profil/fude-profile-themes.css";
 
 const courses = [
   {
@@ -15,8 +16,8 @@ const courses = [
     lessonSummary: "18 pelajaran",
     description: "Mulai dari ungkapan sederhana, perkenalan, dan kebutuhan sehari-hari.",
     status: "Mulai belajar",
-    statusTone: "border-[#D6AD4F]/35 bg-[#D6AD4F]/10 text-[#E5C77D]",
-    accent: "from-[#9A6F20]/25",
+    statusTone: "border-[rgb(var(--fp-gold-soft)/0.35)] bg-[rgb(var(--fp-gold-soft)/0.1)] text-[rgb(var(--fp-gold-bright))]",
+    accent: "from-[rgb(var(--fp-gold)/0.25)]",
   },
   {
     id: "elementary-1",
@@ -27,8 +28,8 @@ const courses = [
     lessonSummary: "18 pelajaran",
     description: "Mengembangkan percakapan sehari-hari dan menceritakan keadaan terkini.",
     status: "Mulai belajar",
-    statusTone: "border-[#8EAE93]/35 bg-[#476C51]/15 text-[#CFE4D2]",
-    accent: "from-[#4F8A67]/20",
+    statusTone: "border-[rgb(var(--fp-success)/0.35)] bg-[rgb(var(--fp-success-border)/0.15)] text-[rgb(var(--fp-success))]",
+    accent: "from-[rgb(var(--fp-success-border)/0.2)]",
   },
   {
     id: "elementary-2",
@@ -39,8 +40,8 @@ const courses = [
     lessonSummary: "18 pelajaran",
     description: "Memperluas kemampuan berkomunikasi dalam beragam aktivitas harian.",
     status: "Mulai belajar",
-    statusTone: "border-[#86A9D0]/35 bg-[#486C91]/15 text-[#D8E8F8]",
-    accent: "from-[#4D7198]/20",
+    statusTone: "border-[rgb(var(--fp-info)/0.35)] bg-[rgb(var(--fp-info-border)/0.15)] text-[rgb(var(--fp-info))]",
+    accent: "from-[rgb(var(--fp-info)/0.2)]",
   },
   {
     id: "pre-intermediate",
@@ -51,8 +52,8 @@ const courses = [
     lessonSummary: "18 dari 18 tersedia",
     description: "Berlatih menyampaikan informasi dan pengalaman dengan lebih mandiri.",
     status: "Mulai belajar",
-    statusTone: "border-[#B79ADE]/35 bg-[#80619B]/15 text-[#E3D5F6]",
-    accent: "from-[#80619B]/25",
+    statusTone: "border-[rgb(var(--fp-gold-pale)/0.35)] bg-[rgb(var(--fp-gold-soft)/0.15)] text-[rgb(var(--fp-gold-pale))]",
+    accent: "from-[rgb(var(--fp-gold-soft)/0.25)]",
   },
 ];
 
@@ -72,51 +73,51 @@ export default function IrodoriPage() {
     <main className="fude-irodori-index mx-auto max-w-5xl space-y-7 pb-10">
       <Link
         href="/"
-        className="hidden md:inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
+        className="hidden md:inline-flex items-center gap-2 rounded-full border border-white/10 bg-[rgb(var(--fp-card-deep)/0.8)] px-4 py-2 text-xs font-semibold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-gold)/0.4)] hover:text-[rgb(var(--fp-gold-pale))]"
       >
         <ArrowLeft size={15} />
         Kembali ke Beranda
       </Link>
 
-      <section className="relative isolate overflow-hidden rounded-[28px] border border-[#79602F]/45 bg-[#171615] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
-        <div className="pointer-events-none absolute -right-12 -top-20 h-64 w-64 rounded-full border border-[#B8860B]/15" />
-        <div className="pointer-events-none absolute -right-2 -top-10 h-44 w-44 rounded-full border border-[#C93438]/15" />
-        <div className="pointer-events-none absolute right-8 top-2 select-none font-serif text-[150px] leading-none text-[#D6AD4F]/[0.06]">
+      <section className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold)/0.45)] bg-[rgb(var(--fp-bg))] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
+        <div className="pointer-events-none absolute -right-12 -top-20 h-64 w-64 rounded-full border border-[rgb(var(--fp-gold)/0.15)]" />
+        <div className="pointer-events-none absolute -right-2 -top-10 h-44 w-44 rounded-full border border-[rgb(var(--fp-accent)/0.15)]" />
+        <div className="pointer-events-none absolute right-8 top-2 select-none font-serif text-[150px] leading-none text-[rgb(var(--fp-gold-soft)/0.06)]">
           彩
         </div>
 
         <div className="relative z-10 max-w-2xl space-y-4">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#B8860B]/30 bg-[#B8860B]/10 px-3 py-1.5 text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.1)] px-3 py-1.5 text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
             <Sparkles size={12} />
             JAPAN FOUNDATION • IRODORI
           </div>
 
           <div>
-            <p className="text-xs font-semibold tracking-[0.18em] text-[#A3A099]">
+            <p className="text-xs font-semibold tracking-[0.18em] text-[rgb(var(--fp-muted))]">
               JALUR BELAJAR TERPISAH
             </p>
-            <h1 className="mt-2 font-mincho text-3xl font-bold text-[#F1EBDD] md:text-4xl">
+            <h1 className="mt-2 font-mincho text-3xl font-bold text-[rgb(var(--fp-gold-pale))] md:text-4xl">
               Bahasa Jepang untuk kehidupan sehari-hari
             </h1>
           </div>
 
-          <p className="max-w-xl text-sm leading-7 text-[#B6B0A5]">
+          <p className="max-w-xl text-sm leading-7 text-[rgb(var(--fp-text))]">
             Belajar melalui situasi nyata dan target komunikasi.
             Pilih tahap sesuai kemampuanmu. Progres Irodori berdiri sendiri,
             terpisah dari Minna no Nihongo dan JLPT.
           </p>
 
           <div className="flex flex-wrap gap-2 pt-1">
-            <span className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]">
-              <MessageCircle size={14} className="text-[#D6AD4F]" />
+            <span className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]">
+              <MessageCircle size={14} className="text-[rgb(var(--fp-gold-soft))]" />
               Fokus komunikasi
             </span>
-            <span className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]">
-              <Headphones size={14} className="text-[#D6AD4F]" />
+            <span className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]">
+              <Headphones size={14} className="text-[rgb(var(--fp-gold-soft))]" />
               Menyimak & dialog
             </span>
-            <span className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]">
-              <Compass size={14} className="text-[#D6AD4F]" />
+            <span className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]">
+              <Compass size={14} className="text-[rgb(var(--fp-gold-soft))]" />
               CEFR: A1–B1
             </span>
           </div>
@@ -126,14 +127,14 @@ export default function IrodoriPage() {
       <section className="space-y-4">
         <div className="flex items-end justify-between gap-3">
           <div>
-            <p className="text-[9px] font-black tracking-[0.24em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.24em] text-[rgb(var(--fp-gold))]">
               PILIH JALUR
             </p>
-            <h2 className="mt-1 text-xl font-black text-[#EAE6DD]">
+            <h2 className="mt-1 text-xl font-black text-[rgb(var(--fp-gold-pale))]">
               Level Irodori
             </h2>
           </div>
-          <span className="text-[10px] font-semibold text-[#817A73]">
+          <span className="text-[10px] font-semibold text-[rgb(var(--fp-muted))]">
             {totalCompleted}/72 pelajaran selesai
           </span>
         </div>
@@ -153,30 +154,30 @@ export default function IrodoriPage() {
                 ? "Sedang berjalan"
                 : "Mulai belajar";
             const card = (
-              <div className={`relative isolate h-full overflow-hidden rounded-2xl border border-white/[0.08] bg-gradient-to-br ${course.accent} to-[#191817] p-5 shadow-lg shadow-black/10 transition-all ${(course.id === "starter" || course.id === "elementary-1" || course.id === "elementary-2" || course.id === "pre-intermediate") ? "group-hover:-translate-y-0.5 group-hover:border-[#B79ADE]/60" : "opacity-75"}`}>
+              <div className={`relative isolate h-full overflow-hidden rounded-2xl border border-white/[0.08] bg-gradient-to-br ${course.accent} to-[rgb(var(--fp-bg))] p-5 shadow-lg shadow-black/10 transition-all ${(course.id === "starter" || course.id === "elementary-1" || course.id === "elementary-2" || course.id === "pre-intermediate") ? "group-hover:-translate-y-0.5 group-hover:border-[rgb(var(--fp-gold-pale)/0.6)]" : "opacity-75"}`}>
                 <div className="pointer-events-none absolute -right-5 -top-8 select-none font-mincho text-[112px] font-bold leading-none text-white/[0.035]">
                   {course.number}
                 </div>
 
                 <div className="relative z-10 flex min-h-[176px] flex-col">
                   <div className="flex items-center justify-between gap-3">
-                    <span className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+                    <span className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
                       IRODORI • {course.number}
                     </span>
-                    <span className="rounded-lg border border-[#D6AD4F]/25 bg-[#D6AD4F]/10 px-2.5 py-1 text-xs font-black text-[#E7D2A1]">
+                    <span className="rounded-lg border border-[rgb(var(--fp-gold-soft)/0.25)] bg-[rgb(var(--fp-gold-soft)/0.1)] px-2.5 py-1 text-xs font-black text-[rgb(var(--fp-gold-bright))]">
                       {course.level}
                     </span>
                   </div>
 
-                  <h3 className="mt-5 text-xl font-black text-[#F1EBDD]">
+                  <h3 className="mt-5 text-xl font-black text-[rgb(var(--fp-gold-pale))]">
                     {course.title}
                   </h3>
-                  <p className="mt-2 max-w-sm text-xs leading-6 text-[#AAA49A]">
+                  <p className="mt-2 max-w-sm text-xs leading-6 text-[rgb(var(--fp-muted))]">
                     {course.description}
                   </p>
 
                   <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-5">
-                    <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold text-[#A3A099]">
+                    <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold text-[rgb(var(--fp-muted))]">
                       <BookOpen size={13} />
                       {completedCount}/18 selesai
                     </span>
@@ -186,7 +187,7 @@ export default function IrodoriPage() {
                   </div>
                   <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-black/30">
                     <div
-                      className="h-full rounded-full bg-[#D6AD4F] transition-all"
+                      className="h-full rounded-full bg-[rgb(var(--fp-gold-soft))] transition-all"
                       style={{ width: `${progressPercent}%` }}
                     />
                   </div>
@@ -200,7 +201,7 @@ export default function IrodoriPage() {
                 href={course.id === "starter" ? "/irodori/starter" : course.id === "elementary-1" ? "/irodori/elementary-1" : course.id === "elementary-2" ? "/irodori/elementary-2" : "/irodori/pre-intermediate"}
                 onClick={() => setActiveIrodoriCourseId(course.id as IrodoriCourseId)}
                 aria-label={course.id === "starter" ? "Buka Irodori Pemula A1" : course.id === "elementary-1" ? "Buka Irodori Dasar 1 A2" : course.id === "elementary-2" ? "Buka Irodori Dasar 2 A2" : "Buka Irodori Pra-Menengah A2/B1"}
-                className="group block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D6AD4F]"
+                className="group block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--fp-gold-soft))]"
               >
                 {card}
               </Link>
@@ -211,9 +212,9 @@ export default function IrodoriPage() {
         </div>
       </section>
 
-      <div className="rounded-2xl border border-[#B8860B]/20 bg-[#1B1917]/80 p-4 md:p-5">
-        <p className="text-xs leading-6 text-[#A9A398]">
-          <span className="font-bold text-[#D9B66D]">Catatan:</span> halaman ini
+      <div className="rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-[rgb(var(--fp-bg)/0.8)] p-4 md:p-5">
+        <p className="text-xs leading-6 text-[rgb(var(--fp-muted))]">
+          <span className="font-bold text-[rgb(var(--fp-gold-bright))]">Catatan:</span> halaman ini
           adalah pemilih jalur. Pemula A1 dan Dasar 1 A2 sudah lengkap masing-masing delapan belas pelajaran.
           Dasar 2 A2 sudah memiliki 18 pelajaran. Pra-Menengah A2/B1
           memiliki 18 rencana pelajaran, dan seluruh 18 pelajaran sudah tersedia.

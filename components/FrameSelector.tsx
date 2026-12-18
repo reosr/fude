@@ -115,7 +115,7 @@ export default function FrameSelector({ level }: { level: number }) {
   const ranks = RANKS.slice(0, RANK_TIER_COUNT);
 
   return (
-    <section className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-5 md:p-6">
+    <section className="relative overflow-visible rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-5 md:p-6">
       <div className="absolute right-4 top-0 select-none font-serif text-[120px] leading-none text-[rgb(var(--fp-gold)/0.04)] pointer-events-none">
         枠
       </div>
@@ -209,7 +209,7 @@ export default function FrameSelector({ level }: { level: number }) {
                   onMouseEnter={() => setHovered(index)}
                   onMouseLeave={() => setHovered((current) => (current === index ? null : current))}
                   className={
-                    "relative flex flex-col items-center overflow-hidden rounded-2xl border px-2 pb-3 pt-[76px] transition-colors " +
+                    "relative flex flex-col items-center overflow-visible rounded-2xl border px-2 pb-3 pt-[76px] transition-colors " +
                     (active
                       ? "border-[rgb(var(--fp-gold-bright)/0.8)] bg-[rgb(var(--fp-gold)/0.12)] "
                       : "border-[rgb(var(--fp-line)/0.08)] bg-[rgb(var(--fp-card-deep))] ") +

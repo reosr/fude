@@ -18,6 +18,7 @@ import {
   Utensils,
   GraduationCap,
 } from "lucide-react";
+import "../profil/fude-profile-themes.css";
 
 const categories = [
   {
@@ -130,67 +131,67 @@ export default function UngkapanPraktisPage() {
   const completionPercent = Math.round((completedCount / categories.length) * 100);
 
   return (
-    <div className="mx-auto max-w-5xl space-y-7 pb-10">
+    <div className="fude-practical-page relative mx-auto max-w-5xl space-y-7 pb-10">
       <Link
         href="/"
         aria-label="Kembali ke Beranda"
-        className="inline-flex min-h-9 items-center gap-2 rounded-full border border-[#B8860B]/25 bg-[#1E1D1B]/70 px-3 text-xs font-semibold text-[#D9B66D] transition-colors hover:border-[#B8860B]/55 hover:bg-[#26231E]"
+        className="inline-flex min-h-9 items-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card)/0.7)] px-3 text-xs font-semibold text-[rgb(var(--fp-gold-bright))] transition-colors hover:border-[rgb(var(--fp-gold)/0.55)] hover:bg-[rgb(var(--fp-card-raised))]"
       >
         <ArrowLeft size={14} />
         Kembali ke Beranda
       </Link>
 
       <div className="flex items-start gap-3">
-        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#B8860B]/30 bg-[#B8860B]/10 text-[#D9B66D]">
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[rgb(var(--fp-gold)/0.32)] bg-[rgb(var(--fp-gold)/0.12)] text-[rgb(var(--fp-gold-bright))]">
           <MessageCircle size={24} />
         </div>
         <div>
-          <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#B8860B]">
+          <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[rgb(var(--fp-gold))]">
             KOMUNIKASI SEHARI-HARI
           </p>
-          <h1 className="mt-1 text-2xl font-bold text-[#EAE6DD] sm:text-3xl">
+          <h1 className="mt-1 text-2xl font-bold text-[rgb(var(--fp-text))] sm:text-3xl">
             Ungkapan &amp; Percakapan Praktis
           </h1>
-          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#A3A099]">
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
             Pelajari cara berbicara dalam situasi nyata di Jepang, memahami variasi kesopanan,
             dan memilih respons yang sesuai dengan lawan bicara.
           </p>
         </div>
       </div>
 
-      <div className="rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 sm:p-5">
+      <div className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
         <div className="flex items-center justify-between gap-3">
           <div>
-            <p className="text-sm font-bold text-[#EAE6DD]">Jalur komunikasi praktis</p>
-            <p className="mt-1 text-xs text-[#A3A099]">10 kategori tersedia · progres penyelesaianmu</p>
+            <p className="text-sm font-bold text-[rgb(var(--fp-text))]">Jalur komunikasi praktis</p>
+            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">10 kategori tersedia · progres penyelesaianmu</p>
           </div>
-          <span className="rounded-full border border-[#33312E] bg-[#121110]/60 px-3 py-1 text-xs font-bold text-[#D9B66D]">
+          <span className="rounded-full border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] px-3 py-1 text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
             {completedCount} / 10 selesai
           </span>
         </div>
-        <div className="mt-3 h-2 overflow-hidden rounded-full bg-[#121110]">
+        <div className="mt-3 h-2 overflow-hidden rounded-full bg-[rgb(var(--fp-bg))]">
           <div
-            className="h-full rounded-full bg-gradient-to-r from-[#B8860B] to-[#269B70] transition-all duration-500"
+            className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-gold))] to-[rgb(var(--fp-success-border))] transition-all duration-500"
             style={{ width: `${completionPercent}%` }}
           />
         </div>
-        <p className="mt-3 text-xs leading-relaxed text-[#817A73]">
+        <p className="mt-3 text-xs leading-relaxed text-[rgb(var(--fp-dim))]">
           Materi ini melengkapi halaman Baca. Cerita dan latihan membaca yang sudah ada tetap berada di sana.
         </p>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-3">
-        <Link href="/kosakata" className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/70 p-3 transition-colors hover:border-[#B8860B]/50">
-          <p className="text-xs font-bold text-[#EAE6DD]">Kosakata gabungan</p>
-          <p className="mt-1 text-[11px] leading-relaxed text-[#A3A099]">Temukan kata dari Minna, Irodori, dan Ungkapan Praktis.</p>
+        <Link href="/kosakata" className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.7)] p-3 transition-colors hover:border-[rgb(var(--fp-gold)/0.5)]">
+          <p className="text-xs font-bold text-[rgb(var(--fp-text))]">Kosakata gabungan</p>
+          <p className="mt-1 text-[11px] leading-relaxed text-[rgb(var(--fp-muted))]">Temukan kata dari Minna, Irodori, dan Ungkapan Praktis.</p>
         </Link>
-        <Link href="/flashcard" className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/70 p-3 transition-colors hover:border-[#B8860B]/50">
-          <p className="text-xs font-bold text-[#EAE6DD]">Flashcard</p>
-          <p className="mt-1 text-[11px] leading-relaxed text-[#A3A099]">Latih ingatan kosakata dari seluruh sumber belajar.</p>
+        <Link href="/flashcard" className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.7)] p-3 transition-colors hover:border-[rgb(var(--fp-gold)/0.5)]">
+          <p className="text-xs font-bold text-[rgb(var(--fp-text))]">Flashcard</p>
+          <p className="mt-1 text-[11px] leading-relaxed text-[rgb(var(--fp-muted))]">Latih ingatan kosakata dari seluruh sumber belajar.</p>
         </Link>
-        <Link href="/baca" className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/70 p-3 transition-colors hover:border-[#B8860B]/50">
-          <p className="text-xs font-bold text-[#EAE6DD]">Latihan Baca</p>
-          <p className="mt-1 text-[11px] leading-relaxed text-[#A3A099]">Baca cerita dan lanjutkan ke ungkapan yang relevan.</p>
+        <Link href="/baca" className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.7)] p-3 transition-colors hover:border-[rgb(var(--fp-gold)/0.5)]">
+          <p className="text-xs font-bold text-[rgb(var(--fp-text))]">Latihan Baca</p>
+          <p className="mt-1 text-[11px] leading-relaxed text-[rgb(var(--fp-muted))]">Baca cerita dan lanjutkan ke ungkapan yang relevan.</p>
         </Link>
       </div>
 
@@ -201,31 +202,31 @@ export default function UngkapanPraktisPage() {
           const content = (
             <>
               <div className="flex items-start justify-between gap-3">
-                <div className={"flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border " + (category.available ? "border-[#B8860B]/35 bg-[#B8860B]/10 text-[#D9B66D]" : "border-[#33312E] bg-[#262523] text-[#817A73]")}>
+                <div className={"flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border " + (category.available ? "border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-gold)/0.12)] text-[rgb(var(--fp-gold-bright))]" : "border-[rgb(var(--fp-line)/0.10)] bg-[#262523] text-[rgb(var(--fp-dim))]")}>
                   <Icon size={21} />
                 </div>
-                <span className="text-[11px] font-bold tracking-wider text-[#817A73]">
+                <span className="text-[11px] font-bold tracking-wider text-[rgb(var(--fp-dim))]">
                   {category.number}
                 </span>
               </div>
               <div className="mt-4">
-                <h2 className={"text-base font-bold " + (category.available ? "text-[#EAE6DD] group-hover:text-[#D9B66D]" : "text-[#C5C0B7]")}>
+                <h2 className={"text-base font-bold " + (category.available ? "text-[rgb(var(--fp-text))] group-hover:text-[rgb(var(--fp-gold-bright))]" : "text-[rgb(var(--fp-muted))]")}>
                   {category.title}
                 </h2>
-                <p className="mt-1.5 min-h-[42px] text-xs leading-relaxed text-[#A3A099]">
+                <p className="mt-1.5 min-h-[42px] text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
                   {category.description}
                 </p>
               </div>
-              <div className="mt-4 flex items-center justify-between border-t border-[#33312E]/80 pt-3">
-                <span className={"inline-flex items-center gap-1 text-[10px] font-semibold " + (isCompleted ? "text-[#66C49C]" : category.available ? "text-[#A3A099]" : "text-[#817A73]")}>
+              <div className="mt-4 flex items-center justify-between border-t border-[rgb(var(--fp-line)/0.08)] pt-3">
+                <span className={"inline-flex items-center gap-1 text-[10px] font-semibold " + (isCompleted ? "text-[rgb(var(--fp-success))]" : category.available ? "text-[rgb(var(--fp-muted))]" : "text-[rgb(var(--fp-dim))]")}>
                   {isCompleted ? <><CheckCircle2 size={12} /> Selesai dipelajari</> : category.lessons}
                 </span>
                 {category.available ? (
-                  <span className="flex items-center gap-1 text-xs font-bold text-[#D9B66D]">
+                  <span className="flex items-center gap-1 text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
                     Buka <ArrowRight size={14} />
                   </span>
                 ) : (
-                  <span className="text-[10px] font-semibold text-[#817A73]">Segera hadir</span>
+                  <span className="text-[10px] font-semibold text-[rgb(var(--fp-dim))]">Segera hadir</span>
                 )}
               </div>
             </>
@@ -235,7 +236,7 @@ export default function UngkapanPraktisPage() {
             <Link
               key={category.number}
               href={category.href}
-              className="group rounded-2xl border border-[#B8860B]/35 bg-[#1E1D1B]/90 p-4 transition-all hover:-translate-y-0.5 hover:border-[#B8860B]/70 hover:bg-[#24211B] sm:p-5"
+              className="group rounded-2xl border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-card)/0.9)] p-4 transition-all hover:-translate-y-0.5 hover:border-[rgb(var(--fp-gold)/0.7)] hover:bg-[rgb(var(--fp-card-raised))] sm:p-5"
             >
               {content}
             </Link>
@@ -243,7 +244,7 @@ export default function UngkapanPraktisPage() {
             <div
               key={category.number}
               aria-disabled="true"
-              className="rounded-2xl border border-[#33312E] bg-[#1A1918]/70 p-4 opacity-80 sm:p-5"
+              className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-deep)/0.7)] p-4 opacity-80 sm:p-5"
             >
               {content}
             </div>
@@ -251,10 +252,10 @@ export default function UngkapanPraktisPage() {
         })}
       </div>
 
-      <div className="flex items-start gap-3 rounded-2xl border border-[#33312E] bg-[#1A1918]/80 p-4">
-        <BookOpen className="mt-0.5 shrink-0 text-[#B8860B]" size={18} />
-        <p className="text-xs leading-relaxed text-[#A3A099]">
-          <span className="font-semibold text-[#EAE6DD]">Catatan:</span> materi baru berfokus pada pilihan ungkapan,
+      <div className="flex items-start gap-3 rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-deep)/0.8)] p-4">
+        <BookOpen className="mt-0.5 shrink-0 text-[rgb(var(--fp-gold))]" size={18} />
+        <p className="text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+          <span className="font-semibold text-[rgb(var(--fp-text))]">Catatan:</span> materi baru berfokus pada pilihan ungkapan,
           cara merespons, dan etika komunikasi. Untuk membaca cerita lengkap dengan audio, furigana, dan romaji,
           tetap gunakan menu Latihan Baca.
         </p>

@@ -93,11 +93,11 @@ export default function MobileBackButton() {
     <div
       data-mobile-back-scope={navigation.scope}
       data-desktop-back={showOnDesktopAtContentEdge ? "true" : undefined}
-      className={`pointer-events-none fixed left-5 top-5 z-[55] ${
+      className={`pointer-events-none fixed left-1 top-5 z-[55] ${
         useDesktopFixedPosition
-          ? "md:left-[18rem] md:top-6"
+          ? "md:left-[16rem] md:top-6"
           : showOnDesktopAtContentEdge
-            ? "md:left-[max(2rem,calc((100vw-72rem)/2+2rem))] md:top-6"
+            ? "md:left-[max(1rem,calc((100vw-72rem)/2+1rem))] md:top-6"
             : "md:hidden"
       }`}
     >

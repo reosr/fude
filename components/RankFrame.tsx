@@ -143,8 +143,8 @@ const AURAS: (Aura | null)[] = [
   { colors: ["255,240,190", "255,255,255", "170,220,255"], strength: 1.8, wisps: 10, flicker: true, swirl: 3.5 }, // Nihonjin: cahaya ilahi
 ];
 
-function AuraLayers({ aura, compact }: { aura: Aura; compact: boolean }) {
-  return <AuraCanvas colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />;
+function AuraLayers({ aura, compact, tierIndex }: { aura: Aura; compact: boolean; tierIndex: number }) {
+  return <AuraCanvas theme="light" grade={tierIndex / (AURAS.length - 1)} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />;
 }
 
 const RANK_FRAME_CSS = `
@@ -175,6 +175,12 @@ const RANK_FRAME_CSS = `
 .rf-a-spin { animation-name: rf-spin; animation-timing-function: linear; animation-iteration-count: infinite; }
 .rf-a-rev { animation-direction: reverse; }
 .rf-a-hue { animation: rf-hue 6s linear infinite; }
+/* Tingkat tertinggi sisi gelap: merah gelap, ungu gelap, biru gelap. */
+@keyframes rf-hue-deep {
+  0%, 100% { filter: hue-rotate(0deg) saturate(1.05); }
+  50% { filter: hue-rotate(-34deg) saturate(1.08); }
+}
+[data-rank-tier="13"][data-rank-side="dark"] .rf-a-hue { animation: rf-hue-deep 9s ease-in-out infinite; }
 .rf-pulse { animation: rf-pulse 2.8s ease-in-out infinite; }
 .rf-ripple {
   position: absolute; inset: 0; border-radius: 9999px; pointer-events: none;
@@ -329,7 +335,6 @@ const RANK_FRAME_CSS = `
 :root[data-fude-theme="akari"] .rf-burst {
   filter: brightness(var(--rf-l-dim)) saturate(var(--rf-l-sat));
 }
-  .rf-lring { filter: drop-shadow(0 0 3px rgba(var(--rf-c),0.9)); }
 .rf-lring-t {
   fill: #fff6d6; font-family: serif; font-weight: 700;
   stroke: rgba(20,14,6,0.55); stroke-width: 0.9px; paint-order: stroke fill;
@@ -565,7 +570,7 @@ type DarkLook = {
   pulse: boolean;
   /** Pendar berkedip tidak beraturan. */
   flicker: boolean;
-  /** Serpihan kristal gelap yang mengorbit (di dock jumlahnya dibatasi dan lebih kecil). */
+  /** Penanda orbit datar: berlian dan bintang bergantian (di dock jumlahnya dibatasi dan lebih kecil). */
   shards: number;
   /** Jumlah sambaran listrik bercabang yang memancar dari cincin (hanya tampilan penuh). */
   arcs: number;
@@ -580,6 +585,10 @@ type DarkLook = {
   /** Seluruh dekorasi dan cincin berganti warna pelan (pelangi). */
   prism: boolean;
   crown: "dark" | null;
+  /** Warna khusus bola jiwa (orb) bila aura memakai warna gelap. Opsional. */
+  orb?: { color: string; accent: string; hot: string };
+  /** Ornamen permata dan bintang di lingkar luar (khusus tier tertinggi). */
+  ornaments?: boolean;
 };
 
 const L = (
@@ -623,8 +632,8 @@ const DARK_LOOKS: DarkLook[] = [
   { color: "96,120,255", accent: "176,128,255", hot: "238,242,255", thickness: RING_THIN, glow: 2.05, layers: [L("c", "column", 0.04, 0.007, 50, 4.6, 1), L("a", "wide", 0.026, 0.009, 51, 7.2, 0.82), L("a", "tight", 0.062, 0.004, 52, 3.4, 0.96), L("a", "column", 0.05, 0.006, 53, 4.2, 0.65), L("k", "column", 0.034, 0.008, 54, 5, 0.84), L("k", "wide", 0.026, 0.009, 55, 7, 0.62), L("h", "tight", 0.092, 0.004, 56, 2.3, 0.8), L("h", "column", 0.072, 0.005, 57, 3, 0.55)], streaks: 26, embers: 18, reach: 2, bolts: 6, corona: 2.6, glint: 1.8, orbs: 10, rings: 2, ticks: true, pulse: true, flicker: true, shards: 16, arcs: 18, sigil: { n: 14, k: 5 }, glyphs: 20, horns: 4, wings: 3, prism: false, crown: "dark" },
   // 12 Kensei: merah darah dan baja dingin, sigil 16 titik
   { color: "236,24,52", accent: "206,212,228", hot: "255,240,240", thickness: RING_THIN, glow: 2.2, layers: [L("c", "column", 0.04, 0.007, 58, 4.4, 1), L("a", "wide", 0.026, 0.009, 59, 7, 0.84), L("a", "tight", 0.062, 0.004, 60, 3.2, 0.97), L("a", "column", 0.05, 0.006, 61, 4, 0.68), L("k", "column", 0.034, 0.008, 62, 4.8, 0.86), L("k", "wide", 0.026, 0.009, 63, 6.8, 0.64), L("h", "tight", 0.092, 0.004, 64, 2.2, 0.82), L("h", "column", 0.072, 0.005, 65, 2.9, 0.58)], streaks: 28, embers: 20, reach: 2.1, bolts: 6, corona: 2.8, glint: 1.6, orbs: 11, rings: 2, ticks: true, pulse: true, flicker: true, shards: 18, arcs: 20, sigil: { n: 16, k: 6 }, glyphs: 22, horns: 4, wings: 3, prism: false, crown: "dark" },
-  // 13 Nihonjin: gerhana putih-emas, warna berganti pelan, sigil 18 titik
-  { color: "255,222,130", accent: "255,120,200", hot: "255,255,255", thickness: RING_THIN, glow: 2.4, layers: [L("c", "column", 0.042, 0.007, 66, 4.2, 1), L("a", "wide", 0.027, 0.009, 67, 6.8, 0.86), L("a", "tight", 0.064, 0.004, 68, 3, 0.98), L("a", "column", 0.052, 0.006, 69, 3.8, 0.7), L("k", "column", 0.035, 0.008, 70, 4.6, 0.88), L("k", "wide", 0.027, 0.009, 71, 6.6, 0.66), L("h", "tight", 0.094, 0.004, 72, 2.1, 0.84), L("h", "column", 0.074, 0.005, 73, 2.8, 0.6), L("h", "wide", 0.03, 0.008, 74, 5.5, 0.4)], streaks: 30, embers: 22, reach: 2.2, bolts: 6, corona: 3, glint: 1.4, orbs: 12, rings: 2, ticks: true, pulse: true, flicker: true, shards: 20, arcs: 22, sigil: { n: 18, k: 7 }, glyphs: 24, horns: 4, wings: 3, prism: true, crown: "dark" },
+  // 13 Nihonjin: gerhana merah gelap, ungu gelap, dan biru gelap; sorot dan bola jiwa tetap terang, sigil 18 titik
+  { color: "178,26,52", accent: "92,52,202", hot: "214,232,255", orb: { color: "255,92,126", accent: "186,150,255", hot: "236,244,255" }, ornaments: true, thickness: RING_THIN, glow: 2.4, layers: [L("c", "column", 0.042, 0.007, 66, 4.2, 1), L("a", "wide", 0.027, 0.009, 67, 6.8, 0.86), L("a", "tight", 0.064, 0.004, 68, 3, 0.98), L("a", "column", 0.052, 0.006, 69, 3.8, 0.7), L("k", "column", 0.035, 0.008, 70, 4.6, 0.88), L("k", "wide", 0.027, 0.009, 71, 6.6, 0.66), L("h", "tight", 0.094, 0.004, 72, 2.1, 0.84), L("h", "column", 0.074, 0.005, 73, 2.8, 0.6), L("h", "wide", 0.03, 0.008, 74, 5.5, 0.4)], streaks: 30, embers: 22, reach: 2.2, bolts: 6, corona: 3, glint: 1.4, orbs: 12, rings: 2, ticks: true, pulse: true, flicker: true, shards: 20, arcs: 22, sigil: { n: 18, k: 7 }, glyphs: 24, horns: 4, wings: 3, prism: true, crown: "dark" },
 ];
 
 const BOLT_PATH = "M14 0 L3 34 L11 34 L7 60 L21 22 L13 22 Z";
@@ -915,7 +924,7 @@ function DarkFrame({
             style={{
               left: "-30%",
               right: "-30%",
-              top: compact ? "-70%" : "-95%",
+              top: compact ? "-70%" : look.ornaments ? "-118%" : "-95%",
               bottom: "-6%",
               background: `radial-gradient(ellipse 50% 62% at 50% 62%, rgba(${c},${(0.55 * g).toFixed(2)}) 0%, rgba(${c},${(0.24 * g).toFixed(2)}) 50%, transparent 100%)`,
               filter: `blur(${compact ? 3 : 9}px)`,
@@ -1025,7 +1034,7 @@ function DarkFrame({
 
         {/* Aura naik (WebGL) */}
         {look.layers.length > 0 && (
-          <AuraCanvas colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} smoke={0.7} />
+          <AuraCanvas colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} />
         )}
 
         {/* Tanduk (rank atas) */}
@@ -1064,7 +1073,7 @@ function DarkFrame({
           />
         )}
 
-        {/* Serpihan kristal gelap yang mengorbit, ujung runcing menghadap keluar */}
+        {/* Penanda orbit: berlian datar dan bintang kecil bergantian. Tanpa filter/glow, satu lapisan berputar. */}
         {shardCount > 0 && (
           <span
             className="rf-a-spin rf-a-rev absolute"
@@ -1073,6 +1082,9 @@ function DarkFrame({
             {Array.from({ length: shardCount }, (_, i) => {
               const deg = (360 / shardCount) * i + 20;
               const rad = (deg * Math.PI) / 180;
+              const gem = i % 2 === 0;
+              const w = gem ? (compact ? 3 : 7) : compact ? 4 : 8;
+              const h = gem ? (compact ? 8 : 18) : w;
               return (
                 <i
                   key={i}
@@ -1080,22 +1092,15 @@ function DarkFrame({
                     position: "absolute",
                     left: `${50 + 50 * Math.cos(rad)}%`,
                     top: `${50 - 50 * Math.sin(rad)}%`,
-                    width: compact ? 3 : 7,
-                    height: compact ? 8 : 19,
+                    width: w,
+                    height: h,
                     transform: `translate(-50%, -50%) rotate(${90 - deg}deg)`,
-                    filter: `drop-shadow(0 0 ${compact ? 2 : 5}px rgba(${i % 2 ? a : c},0.95))`,
+                    clipPath: gem
+                      ? "polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%)"
+                      : "polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%)",
+                    background: gem ? `linear-gradient(90deg, rgb(${hot}) 50%, rgb(${c}) 50%)` : `rgb(${hot})`,
                   }}
-                >
-                  <b
-                    style={{
-                      display: "block",
-                      width: "100%",
-                      height: "100%",
-                      clipPath: "polygon(50% 0%, 100% 40%, 64% 100%, 36% 100%, 0% 40%)",
-                      background: `linear-gradient(135deg, rgb(${hot}) 0%, #1c1c27 32%, #050508 100%)`,
-                    }}
-                  />
-                </i>
+                />
               );
             })}
           </span>
@@ -1274,14 +1279,66 @@ function DarkFrame({
       )}
       </div>
 
+      {look.ornaments && (
+        <>
+          {/* Permata yang mengorbit pelan di lingkar luar */}
+          <span
+            aria-hidden
+            className="rf-a-spin pointer-events-none absolute"
+            style={{ inset: "-13%", animationDuration: "28s" }}
+          >
+            <svg viewBox="0 0 200 200" className="h-full w-full overflow-visible">
+              <circle cx="100" cy="100" r="94" fill="none" stroke={`rgba(${hot},0.35)`} strokeWidth="0.7" strokeDasharray="1 5" />
+              {Array.from({ length: 16 }, (_, i) => {
+                const deg = (360 / 16) * i;
+                const rad = (deg * Math.PI) / 180;
+                const x = 100 + 94 * Math.sin(rad);
+                const y = 100 - 94 * Math.cos(rad);
+                const big = i % 4 === 0;
+                const s = big ? 4.8 : 2.4;
+                return (
+                  <g key={i} style={big ? { filter: `drop-shadow(0 0 3px rgba(${hot},0.9))` } : undefined}>
+                    <path
+                      d={`M ${x} ${y - s} L ${x + s * 0.8} ${y} L ${x} ${y + s} L ${x - s * 0.8} ${y} Z`}
+                      fill={big ? `rgb(${hot})` : `rgba(${a},0.95)`}
+                      stroke={big ? `rgba(${c},0.9)` : `rgba(${hot},0.85)`}
+                      strokeWidth="0.5"
+                    />
+                    {big && <circle cx={x} cy={y} r="1.1" fill={`rgb(${c})`} />}
+                  </g>
+                );
+              })}
+            </svg>
+          </span>
+          {/* Bintang empat sudut di keempat pojok lingkar */}
+          <span
+            aria-hidden
+            className="pointer-events-none absolute"
+            style={{ inset: "-13%", filter: `drop-shadow(0 0 5px rgba(${c},0.9))` }}
+          >
+            <svg viewBox="0 0 200 200" className="h-full w-full overflow-visible">
+              {[[30, 34], [170, 34], [30, 166], [170, 166]].map(([cx, cy], i) => (
+                <path
+                  key={i}
+                  d={`M ${cx} ${cy - 7} L ${cx + 1.8} ${cy - 1.8} L ${cx + 7} ${cy} L ${cx + 1.8} ${cy + 1.8} L ${cx} ${cy + 7} L ${cx - 1.8} ${cy + 1.8} L ${cx - 7} ${cy} L ${cx - 1.8} ${cy - 1.8} Z`}
+                  fill={`rgb(${hot})`}
+                  stroke={`rgba(${a},0.9)`}
+                  strokeWidth="0.6"
+                />
+              ))}
+            </svg>
+          </span>
+        </>
+      )}
+
       {look.orbs > 0 && (
         <SpiritOrbs
           kind="dark"
           tierIndex={tierIndex}
           count={Math.min(look.orbs, compact ? 4 : 10)}
-          color={c}
-          accent={a}
-          hot={hot}
+          color={look.orb?.color ?? c}
+          accent={look.orb?.accent ?? a}
+          hot={look.orb?.hot ?? hot}
           compact={compact}
           prism={look.prism}
         />
@@ -1624,21 +1681,22 @@ const FEATHER_SPOTS: [number, number, number][] = [
 const WING_ROOT_X = 100;
 const WING_ROOT_Y = 64;
 
-function featherPath(angle: number, len: number, w: number) {
+// Bilah sayap: layang-layang runcing bergaris lurus, bukan bulu melengkung. Satu path per bilah.
+function bladePath(angle: number, len: number, w: number) {
   const rad = (angle * Math.PI) / 180;
   const dx = Math.cos(rad);
   const dy = Math.sin(rad);
   const nx = -dy;
   const ny = dx;
-  const bend = len * 0.08; // melengkung sedikit ke atas
-  const mx = WING_ROOT_X + dx * len * 0.52;
-  const my = WING_ROOT_Y + dy * len * 0.52 - bend;
+  const bx = WING_ROOT_X + dx * len * 0.34;
+  const by = WING_ROOT_Y + dy * len * 0.34;
   const tx = WING_ROOT_X + dx * len;
   const ty = WING_ROOT_Y + dy * len;
-  return `M${WING_ROOT_X} ${WING_ROOT_Y} Q${(mx + nx * w).toFixed(1)} ${(my + ny * w).toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)} Q${(mx - nx * w * 0.7).toFixed(1)} ${(my - ny * w * 0.7).toFixed(1)} ${WING_ROOT_X} ${WING_ROOT_Y}Z`;
+  const f = (n: number) => n.toFixed(1);
+  return `M${WING_ROOT_X} ${WING_ROOT_Y} L${f(bx + nx * w)} ${f(by + ny * w)} L${f(tx)} ${f(ty)} L${f(bx - nx * w * 0.55)} ${f(by - ny * w * 0.55)} Z`;
 }
 
-// Panjang bulu menurut posisi t (0 = paling atas, 1 = paling bawah): terpanjang di dekat bagian atas.
+// Panjang bilah menurut posisi t (0 = paling atas, 1 = paling bawah): terpanjang di dekat bagian atas.
 const featherLen = (t: number) => 98 * (0.7 + 0.3 * Math.cos((t - 0.28) * Math.PI * 0.85));
 const featherAngle = (t: number) => 244 - t * 84;
 
@@ -1655,14 +1713,16 @@ function LightWingPair({
   rootAt: number;
   tilt: number;
 }) {
-  const primary = Array.from({ length: p }, (_, i) => {
+  // Dua lapis saja: bilah panjang di belakang, bilah pendek di depan (di sela-sela).
+  const back = Array.from({ length: p }, (_, i) => {
     const t = i / (p - 1);
     const len = featherLen(t);
-    return { a: featherAngle(t), len, w: 7 + len * 0.04 };
+    return { a: featherAngle(t), len, w: 3.4 + len * 0.035 };
   });
-  const gaps = Array.from({ length: p - 1 }, (_, i) => {
+  const front = Array.from({ length: p - 1 }, (_, i) => {
     const t = (i + 0.5) / (p - 1);
-    return { a: featherAngle(t), len: featherLen(t), t };
+    const len = featherLen(t) * 0.6;
+    return { a: featherAngle(t), len, w: 3 + len * 0.04 };
   });
 
   return (
@@ -1685,36 +1745,11 @@ function LightWingPair({
               className="rf-d-wing rf-lwing absolute inset-0 h-full w-full overflow-visible"
               style={{ transformOrigin: "100% 64%" }}
             >
-              {/* Bulu panjang (belakang) */}
-              {primary.map((f, i) => (
-                <g key={`p${i}`}>
-                  <path d={featherPath(f.a, f.len, f.w)} fill={`url(#${uid}-g1)`} stroke="rgb(214,160,40)" strokeWidth="0.6" strokeLinejoin="round" />
-                  <path
-                    d={`M${WING_ROOT_X} ${WING_ROOT_Y} L${(WING_ROOT_X + Math.cos((f.a * Math.PI) / 180) * f.len * 0.82).toFixed(1)} ${(WING_ROOT_Y + Math.sin((f.a * Math.PI) / 180) * f.len * 0.82).toFixed(1)}`}
-                    stroke="rgba(214,160,40,0.4)"
-                    strokeWidth="0.5"
-                  />
-                </g>
+              {back.map((f, i) => (
+                <path key={`b${i}`} d={bladePath(f.a, f.len, f.w)} fill={`url(#${uid}-g1)`} stroke="rgb(214,160,40)" strokeWidth="0.6" strokeLinejoin="miter" />
               ))}
-              {/* Bulu sedang (tengah) */}
-              {gaps.map((f, i) => (
-                <path key={`s${i}`} d={featherPath(f.a, f.len * 0.72, 6 + f.len * 0.03)} fill={`url(#${uid}-g2)`} stroke="rgba(214,160,40,0.7)" strokeWidth="0.5" strokeLinejoin="round" />
-              ))}
-              {/* Bulu pendek di pangkal (depan) */}
-              {gaps.map((f, i) => (
-                <path key={`c${i}`} d={featherPath(f.a, f.len * 0.42, 5)} fill="#fffdf6" stroke="rgba(214,160,40,0.6)" strokeWidth="0.4" strokeLinejoin="round" />
-              ))}
-              {/* Titik cahaya di ujung bulu panjang */}
-              {primary.map((f, i) => (
-                <circle
-                  key={`t${i}`}
-                  cx={WING_ROOT_X + Math.cos((f.a * Math.PI) / 180) * f.len}
-                  cy={WING_ROOT_Y + Math.sin((f.a * Math.PI) / 180) * f.len}
-                  r="1.3"
-                  fill="#fff"
-                  stroke="rgba(214,160,40,0.7)"
-                  strokeWidth="0.3"
-                />
+              {front.map((f, i) => (
+                <path key={`f${i}`} d={bladePath(f.a, f.len, f.w)} fill={`url(#${uid}-g2)`} stroke="rgba(214,160,40,0.8)" strokeWidth="0.5" strokeLinejoin="miter" />
               ))}
             </svg>
           </span>
@@ -1807,10 +1842,10 @@ function LightExtras({ tierIndex, crown }: { tierIndex: number; crown: boolean }
               </radialGradient>
             </defs>
           </svg>
-          {x.wings === 3 && <LightWingPair uid={uid} p={5} width={34} rootAt={62} tilt={-28} />}
+          {x.wings === 3 && <LightWingPair uid={uid} p={3} width={34} rootAt={62} tilt={-28} />}
           <LightWingPair
             uid={uid}
-            p={[6, 8, 9][x.wings - 1]}
+            p={[4, 5, 6][x.wings - 1]}
             width={[44, 52, 58][x.wings - 1]}
             rootAt={44}
             tilt={0}
@@ -2474,7 +2509,7 @@ function CuteFrame({
         {(look.sigil === 1 || look.sigil === 2) && <CuteSigil c={c1} a={c2} level={look.sigil} />}
         {look.rays && <CuteRays c={c1} a={c2} />}
 
-        {stage > 0 && <AuraCanvas colors={[c1, c3, c2]} strength={auraPower * 0.8} speed={0.6} />}
+        {stage > 0 && <AuraCanvas theme="cute" colors={[c1, c3, c2]} strength={auraPower * 0.8} speed={0.6} />}
 
         {look.pearls && <CutePearls c={c1} a={c2} />}
         {(look.charms === 1 || look.charms === 2) && <CuteCharms c={c1} a={c2} level={look.charms} />}
@@ -2712,7 +2747,19 @@ export default function RankFrame({
   // Sinar menyebar: elemen lebih besar dari bingkai, hanya cincin pinggirnya yang terlihat.
   const rayInset = compact ? 0.3 : tierIndex >= 7 ? 0.55 : 0.42;
   const rayEdge = (0.5 / (0.5 + rayInset)) * 100;
-  const rayMask = `radial-gradient(circle closest-side, transparent ${rayEdge - 3}%, #000 ${rayEdge + 3}%, transparent 100%)`;
+  // Mask memudar halus ke luar (bukan garis lurus), supaya ujung sinar tidak terlihat terpotong.
+  const rayMask = `radial-gradient(circle closest-side, transparent ${rayEdge - 2}%, #000 ${rayEdge + 1}%, rgba(0,0,0,0.5) ${(rayEdge + (100 - rayEdge) * 0.4).toFixed(1)}%, transparent 100%)`;
+  // Makin tinggi rank, makin rapat sinarnya. Tiap sinar berinti putih dengan tepi lembut (bukan gergaji).
+  const beamStep = compact ? 20 : tierIndex >= 10 ? 10 : tierIndex >= 7 ? 12 : 16;
+  const beamW = beamStep * 0.55;
+  const fineStep = Math.max(6, Math.round(beamStep * 0.75));
+  const rayA = tier.rays;
+  const beamBg = `repeating-conic-gradient(from 0deg, rgba(${tier.color},0) 0deg, rgba(${tier.color},${(rayA * 0.7).toFixed(2)}) ${(beamW * 0.3).toFixed(2)}deg, rgba(255,255,255,${rayA}) ${(beamW * 0.5).toFixed(2)}deg, rgba(${tier.color},${(rayA * 0.7).toFixed(2)}) ${(beamW * 0.7).toFixed(2)}deg, rgba(${tier.color},0) ${beamW.toFixed(2)}deg, rgba(${tier.color},0) ${beamStep}deg)`;
+  const fineBg = `repeating-conic-gradient(from ${beamStep / 2}deg, rgba(255,255,255,0) 0deg, rgba(255,255,255,0.7) 0.8deg, rgba(255,255,255,0) 1.6deg, rgba(255,255,255,0) ${fineStep}deg)`;
+  // Bloom lembut tepat di luar cincin: gradasi radial biasa, tanpa filter blur.
+  const bloomI = rayInset * 0.75;
+  const bloomEdge = (0.5 / (0.5 + bloomI)) * 100;
+  const bloomBg = `radial-gradient(circle closest-side, transparent ${(bloomEdge * 0.9).toFixed(1)}%, rgba(255,246,222,${Math.min(0.7, 0.2 + rayA * 0.45).toFixed(2)}) ${bloomEdge.toFixed(1)}%, rgba(${tier.color},${Math.min(0.35, 0.08 + rayA * 0.22).toFixed(2)}) ${(bloomEdge + (100 - bloomEdge) * 0.35).toFixed(1)}%, transparent 100%)`;
 
   const orbitPad = compact ? 3 : 9;
   const orbitStep = compact ? 3 : 8;
@@ -2738,53 +2785,18 @@ export default function RankFrame({
       <div
         aria-hidden
         className={"rf-fx pointer-events-none absolute inset-0 " + (tier.prism ? "rf-a-hue" : "")}      >
-        {isAura && aura && <AuraLayers aura={aura} compact={compact} />}
+        {isAura && aura && <AuraLayers aura={aura} compact={compact} tierIndex={tierIndex} />}
 
-        {tier.rays > 0 && (
-          <span
-            className="rf-a-spin absolute rounded-full"
-            style={{
-              inset: `${-rayInset * 100}%`,
-              background: `repeating-conic-gradient(from 0deg, rgba(${tier.color},${tier.rays}) 0deg 3deg, transparent 3deg 12deg)`,
-              WebkitMaskImage: rayMask,
-              maskImage: rayMask,
-              animationDuration: "36s",
-            }}
+        {/* Gaya CINCIN: lingkaran sihir putih-emas (pita rune + bintang + komet), pengganti sinar kipas. */}
+        {!isAura && aura && (
+          <AuraCanvas
+            theme="circle"
+            grade={tierIndex / (AURAS.length - 1)}
+            colors={aura.colors}
+            strength={aura.strength * (compact ? 0.85 : 1)}
+            speed={9 / aura.swirl}
+            embers={0}
           />
-        )}
-
-        {tier.raysDouble && (
-          <span
-            className="rf-a-spin rf-a-rev absolute rounded-full"
-            style={{
-              inset: `${-rayInset * 100}%`,
-              background: "repeating-conic-gradient(from 6deg, rgba(255,255,255,0.6) 0deg 1.5deg, transparent 1.5deg 9deg)",
-              WebkitMaskImage: rayMask,
-              maskImage: rayMask,
-              animationDuration: "52s",
-            }}
-          />
-        )}
-
-        {tier.circles && (
-          <>
-            <span
-              className="rf-a-spin absolute rounded-full"
-              style={{
-                inset: compact ? "-15%" : "-24%",
-                border: `${compact ? 1 : 1.5}px dashed rgba(${tier.color},0.7)`,
-                animationDuration: "48s",
-              }}
-            />
-            <span
-              className="rf-a-spin rf-a-rev absolute rounded-full"
-              style={{
-                inset: compact ? "-8%" : "-13%",
-                border: `${compact ? 1 : 1.5}px dotted rgba(255,255,255,0.7)`,
-                animationDuration: "30s",
-              }}
-            />
-          </>
         )}
 
         {!isAura && tier.glow > 0 && (
@@ -2796,10 +2808,6 @@ export default function RankFrame({
             }}
           />
         )}
-
-        {Array.from({ length: tier.ripples }, (_, index) => (
-          <span key={index} className="rf-ripple" style={{ animationDelay: `${index * 1.6}s` }} />
-        ))}
 
         {!isAura && tier.outerRing && (
           <span
@@ -2863,11 +2871,11 @@ export default function RankFrame({
         />
       )}
 
-            {!isAura && tier.orbits.length > 0 && (
+            {(isAura ? tierIndex > 0 : tier.orbits.length > 0) && (
         <SpiritOrbs
           kind="light"
           tierIndex={tierIndex}
-          count={Math.min(tier.orbits.reduce((sum, orbit) => sum + orbit.count, 0), compact ? 4 : 8)}
+          count={Math.min(Math.max(tier.orbits.reduce((sum, orbit) => sum + orbit.count, 0), isAura ? 3 : 0), compact ? 4 : 8)}
           color={tier.color}
           accent="255,255,255"
           hot="255,255,255"

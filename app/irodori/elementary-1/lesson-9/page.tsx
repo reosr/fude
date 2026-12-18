@@ -23,6 +23,7 @@ import {
   useIrodoriProgress,
 } from "@/lib/irodori-progress";
 import type { IrodoriRating } from "@/lib/irodori-progress";
+import "../../../profil/fude-profile-themes.css";
 
 const speakers = IRODORI_SPEAKERS;
 const lessonId = "elementary1-09";
@@ -159,39 +160,39 @@ export default function IrodoriElementaryOneLessonNinePage() {
     <main className="mx-auto max-w-5xl space-y-7 pb-12">
       <Link
         href="/irodori/elementary-1"
-        className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
+        className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[rgb(var(--fp-card-deep)/0.8)] px-4 py-2 text-xs font-semibold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-gold)/0.4)] hover:text-[rgb(var(--fp-gold-pale))]"
       >
         <ArrowLeft size={15} /> Kembali ke Dasar 1
       </Link>
 
-      <header className="relative isolate overflow-hidden rounded-[28px] border border-[#476C51]/45 bg-gradient-to-br from-[#203428] via-[#1B1A18] to-[#171615] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
-        <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[#91B99A]/[0.08]">読</div>
+      <header className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-success-border)/0.45)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] via-[rgb(var(--fp-card-deep))] to-[rgb(var(--fp-bg))] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
+        <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[rgb(var(--fp-success)/0.08)]">読</div>
         <div className="relative z-10">
-          <p className="text-[9px] font-black tracking-[0.24em] text-[#9CC5A3]">IRODORI • DASAR 1 A2 • PELAJARAN 09</p>
-          <h1 className="mt-4 font-mincho text-3xl font-bold text-[#F1EBDD] md:text-4xl">Maukah kamu memberi tahu cara membaca ini?</h1>
-          <p className="mt-2 text-sm font-semibold text-[#A9CDB0]">読み方を教えてもらえませんか？</p>
-          <p className="mt-4 max-w-2xl text-sm leading-7 text-[#B6B0A5]">
+          <p className="text-[9px] font-black tracking-[0.24em] text-[rgb(var(--fp-success))]">IRODORI • DASAR 1 A2 • PELAJARAN 09</p>
+          <h1 className="mt-4 font-mincho text-3xl font-bold text-[rgb(var(--fp-gold-pale))] md:text-4xl">Maukah kamu memberi tahu cara membaca ini?</h1>
+          <p className="mt-2 text-sm font-semibold text-[rgb(var(--fp-success))]">読み方を教えてもらえませんか？</p>
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-[rgb(var(--fp-text))]">
             Berlatih menanyakan pengalaman dan minat, mengajak teman melakukan kegiatan, menentukan rencana berikutnya, serta menyampaikan kesan setelah acara.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]"><Users size={14} className="text-[#A9CDB0]" />Pengalaman & minat</span>
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]"><Clock3 size={14} className="text-[#A9CDB0]" />Ajakan kegiatan</span>
-            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]"><BriefcaseBusiness size={14} className="text-[#A9CDB0]" />Kesan setelah acara</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Users size={14} className="text-[rgb(var(--fp-success))]" />Pengalaman & minat</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><Clock3 size={14} className="text-[rgb(var(--fp-success))]" />Ajakan kegiatan</span>
+            <span className="inline-flex items-center gap-2 rounded-lg border border-white/[0.07] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]"><BriefcaseBusiness size={14} className="text-[rgb(var(--fp-success))]" />Kesan setelah acara</span>
           </div>
         </div>
       </header>
 
-      <section className="rounded-2xl border border-[#6E9A75]/20 bg-[#1B201C]/80 p-4 md:p-5">
+      <section className="rounded-2xl border border-[rgb(var(--fp-success)/0.2)] bg-[rgb(var(--fp-card-deep)/0.8)] p-4 md:p-5">
         <div className="flex items-center gap-2">
-          <CalendarDays size={16} className="text-[#A9CDB0]" />
-          <h2 className="text-sm font-bold text-[#EAE6DD]">Target komunikasi</h2>
+          <CalendarDays size={16} className="text-[rgb(var(--fp-success))]" />
+          <h2 className="text-sm font-bold text-[rgb(var(--fp-gold-pale))]">Target komunikasi</h2>
         </div>
-        <p className="mt-2 text-[10px] leading-5 text-[#A9A398]">Empat target pertama mengikuti target komunikasi resmi. Target terakhir merupakan latihan penguatan Fude.</p>
+        <p className="mt-2 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">Empat target pertama mengikuti target komunikasi resmi. Target terakhir merupakan latihan penguatan Fude.</p>
         <div className="mt-3 grid gap-2 sm:grid-cols-2">
           {canDos.map((item, index) => (
             <article key={item.id} className="rounded-xl border border-white/[0.06] bg-black/15 p-3">
-              <p className="text-[9px] font-black tracking-[0.15em] text-[#A9CDB0]">{index < 4 ? "CAN-DO UTAMA" : "LATIHAN PENGUATAN"} · 0{index + 1}</p>
-              <p className="mt-1 text-xs leading-5 text-[#C8C2B8]">{item.text}</p>
+              <p className="text-[9px] font-black tracking-[0.15em] text-[rgb(var(--fp-success))]">{index < 4 ? "CAN-DO UTAMA" : "LATIHAN PENGUATAN"} · 0{index + 1}</p>
+              <p className="mt-1 text-xs leading-5 text-[rgb(var(--fp-text))]">{item.text}</p>
             </article>
           ))}
         </div>
@@ -199,14 +200,14 @@ export default function IrodoriElementaryOneLessonNinePage() {
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">KOSAKATA</p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Belajar bahasa Jepang</h2>
-          <p className="mt-1 text-xs leading-6 text-[#A9A398]">Pelajari kosakata tentang pengalaman belajar, huruf, percakapan, metode latihan, dan meminta bantuan.</p>
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">KOSAKATA</p>
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Belajar bahasa Jepang</h2>
+          <p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Pelajari kosakata tentang pengalaman belajar, huruf, percakapan, metode latihan, dan meminta bantuan.</p>
         </div>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
           {vocabulary.map(([jp, reading, meaning]) => (
-            <article key={jp} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3">
-              <JapaneseVocabularyReading reading={reading} meaning={meaning} contentClassName="font-mincho text-base leading-relaxed text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#A9CDB0]" romajiClassName="mt-1 text-sm italic text-[#A9A398]" translationClassName="mt-2 text-xs leading-5 text-[#A9A398]">{jp}</JapaneseVocabularyReading>
+            <article key={jp} className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-3">
+              <JapaneseVocabularyReading reading={reading} meaning={meaning} contentClassName="font-mincho text-base leading-relaxed text-[rgb(var(--fp-gold-pale))]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[rgb(var(--fp-success))]" romajiClassName="mt-1 text-sm italic text-[rgb(var(--fp-muted))]" translationClassName="mt-2 text-xs leading-5 text-[rgb(var(--fp-muted))]">{jp}</JapaneseVocabularyReading>
             </article>
           ))}
         </div>
@@ -214,9 +215,9 @@ export default function IrodoriElementaryOneLessonNinePage() {
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">DIALOG 01–05</p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Menceritakan pengalaman dan kesan belajar</h2>
-          <p className="mt-1 text-xs leading-6 text-[#A9A398]">Semua dialog ditulis orisinal oleh Fude. Perhatikan cara menceritakan pengalaman belajar, menjelaskan bagian yang sulit, membandingkan kemampuan, dan meminta bantuan dengan sopan.</p>
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">DIALOG 01–05</p>
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Menceritakan pengalaman dan kesan belajar</h2>
+          <p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Semua dialog ditulis orisinal oleh Fude. Perhatikan cara menceritakan pengalaman belajar, menjelaskan bagian yang sulit, membandingkan kemampuan, dan meminta bantuan dengan sopan.</p>
         </div>
         <div className="space-y-4">
           <IrodoriConversation title="Menceritakan pengalaman belajar" speakers={[speakers.yui, speakers.sota]} utterances={studyExperienceConversation} />
@@ -229,50 +230,50 @@ export default function IrodoriElementaryOneLessonNinePage() {
 
 
       <section className="space-y-4">
-        <div><p className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">METODE BELAJAR</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Contoh rutinitas belajar sederhana</h2><p className="mt-1 text-xs leading-6 text-[#A9A398]">Pilih latihan singkat yang bisa dilakukan secara rutin, lalu ulangi kosakata yang masih sulit.</p></div>
+        <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">METODE BELAJAR</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Contoh rutinitas belajar sederhana</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Pilih latihan singkat yang bisa dilakukan secara rutin, lalu ulangi kosakata yang masih sulit.</p></div>
         <div className="grid gap-3 md:grid-cols-3">
-          {outingPlans.map((plan)=>(<article key={plan.id} className="rounded-2xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="font-mincho text-base font-bold text-[#F1EBDD]">{plan.title}</p><p className="mt-1 text-[10px] text-[#A9CDB0]">{plan.subtitle}</p><p className="mt-3 inline-flex rounded-full border border-[#8EAE93]/25 bg-[#476C51]/15 px-2.5 py-1 text-[9px] font-bold text-[#CFE4D2]">{plan.time}</p><ol className="mt-4 space-y-3"><li className="rounded-lg bg-black/15 p-3"><p className="text-[8px] font-black tracking-[0.16em] text-[#8EAE93]">START · はじめに</p><p className="mt-1 font-mincho text-sm leading-6 text-[#F1EBDD]">{plan.before}</p><p className="mt-1 text-[10px] leading-5 text-[#A9A398]">{plan.beforeMeaning}</p></li><li className="rounded-lg bg-[#263D2D]/60 p-3"><p className="text-[8px] font-black tracking-[0.16em] text-[#A9CDB0]">LATIHAN · 練習</p><p className="mt-1 font-mincho text-sm leading-6 text-[#F1EBDD]">{plan.activity}</p><p className="mt-1 text-[10px] leading-5 text-[#A9A398]">{plan.activityMeaning}</p></li><li className="rounded-lg bg-black/15 p-3"><p className="text-[8px] font-black tracking-[0.16em] text-[#8EAE93]">REVIEW · 復習</p><p className="mt-1 font-mincho text-sm leading-6 text-[#F1EBDD]">{plan.after}</p><p className="mt-1 text-[10px] leading-5 text-[#A9A398]">{plan.afterMeaning}</p></li></ol></article>))}
+          {outingPlans.map((plan)=>(<article key={plan.id} className="rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4"><p className="font-mincho text-base font-bold text-[rgb(var(--fp-gold-pale))]">{plan.title}</p><p className="mt-1 text-[10px] text-[rgb(var(--fp-success))]">{plan.subtitle}</p><p className="mt-3 inline-flex rounded-full border border-[rgb(var(--fp-success)/0.25)] bg-[rgb(var(--fp-success-border)/0.15)] px-2.5 py-1 text-[9px] font-bold text-[rgb(var(--fp-success))]">{plan.time}</p><ol className="mt-4 space-y-3"><li className="rounded-lg bg-black/15 p-3"><p className="text-[8px] font-black tracking-[0.16em] text-[rgb(var(--fp-success))]">START · はじめに</p><p className="mt-1 font-mincho text-sm leading-6 text-[rgb(var(--fp-gold-pale))]">{plan.before}</p><p className="mt-1 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">{plan.beforeMeaning}</p></li><li className="rounded-lg bg-[rgb(var(--fp-card)/0.6)] p-3"><p className="text-[8px] font-black tracking-[0.16em] text-[rgb(var(--fp-success))]">LATIHAN · 練習</p><p className="mt-1 font-mincho text-sm leading-6 text-[rgb(var(--fp-gold-pale))]">{plan.activity}</p><p className="mt-1 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">{plan.activityMeaning}</p></li><li className="rounded-lg bg-black/15 p-3"><p className="text-[8px] font-black tracking-[0.16em] text-[rgb(var(--fp-success))]">REVIEW · 復習</p><p className="mt-1 font-mincho text-sm leading-6 text-[rgb(var(--fp-gold-pale))]">{plan.after}</p><p className="mt-1 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">{plan.afterMeaning}</p></li></ol></article>))}
         </div>
       </section>
 
       <section className="space-y-4">
-        <div><p className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">PENGALAMAN & KESAN</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Ceritakan perjalanan belajarmu</h2><p className="mt-1 text-xs leading-6 text-[#A9A398]">Jelaskan tempat atau sarana belajar, lalu sampaikan bagian yang terasa mudah dan sulit.</p></div>
+        <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">PENGALAMAN & KESAN</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Ceritakan perjalanan belajarmu</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Jelaskan tempat atau sarana belajar, lalu sampaikan bagian yang terasa mudah dan sulit.</p></div>
         <div className="grid gap-3 sm:grid-cols-2">
-          <article className="rounded-2xl border border-[#6E9A75]/20 bg-[#1B201C]/80 p-4"><p className="text-[9px] font-black tracking-[0.16em] text-[#A9CDB0]">EXPERIENCE · 学習経験</p><p className="mt-2 font-mincho text-base text-[#F1EBDD]">アプリで日本語を勉強しました。</p><p className="mt-1 text-xs text-[#A9A398]">Saya belajar bahasa Jepang dengan aplikasi.</p><div className="mt-3 space-y-2 rounded-lg bg-black/15 p-3"><p className="font-mincho text-sm text-[#CFE4D2]">高校で勉強しました。</p><p className="text-[10px] text-[#A9A398]">Saya belajar di SMA.</p><p className="font-mincho text-sm text-[#CFE4D2]">ネットで勉強しました。</p><p className="text-[10px] text-[#A9A398]">Saya belajar melalui internet.</p></div></article>
-          <article className="rounded-2xl border border-[#6E9A75]/20 bg-[#1B201C]/80 p-4"><p className="text-[9px] font-black tracking-[0.16em] text-[#A9CDB0]">IMPRESSION · 感想</p><p className="mt-2 font-mincho text-base text-[#F1EBDD]">読むのは少し難しいです。</p><p className="mt-1 text-xs text-[#A9A398]">Membaca agak sulit.</p><div className="mt-3 space-y-2 rounded-lg bg-black/15 p-3"><p className="font-mincho text-sm text-[#CFE4D2]">でも、会話は楽しいです。</p><p className="text-[10px] text-[#A9A398]">Tetapi, percakapan menyenangkan.</p><p className="font-mincho text-sm text-[#CFE4D2]">文法はおもしろいです。</p><p className="text-[10px] text-[#A9A398]">Tata bahasa menarik.</p></div></article>
+          <article className="rounded-2xl border border-[rgb(var(--fp-success)/0.2)] bg-[rgb(var(--fp-card-deep)/0.8)] p-4"><p className="text-[9px] font-black tracking-[0.16em] text-[rgb(var(--fp-success))]">EXPERIENCE · 学習経験</p><p className="mt-2 font-mincho text-base text-[rgb(var(--fp-gold-pale))]">アプリで日本語を勉強しました。</p><p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Saya belajar bahasa Jepang dengan aplikasi.</p><div className="mt-3 space-y-2 rounded-lg bg-black/15 p-3"><p className="font-mincho text-sm text-[rgb(var(--fp-success))]">高校で勉強しました。</p><p className="text-[10px] text-[rgb(var(--fp-muted))]">Saya belajar di SMA.</p><p className="font-mincho text-sm text-[rgb(var(--fp-success))]">ネットで勉強しました。</p><p className="text-[10px] text-[rgb(var(--fp-muted))]">Saya belajar melalui internet.</p></div></article>
+          <article className="rounded-2xl border border-[rgb(var(--fp-success)/0.2)] bg-[rgb(var(--fp-card-deep)/0.8)] p-4"><p className="text-[9px] font-black tracking-[0.16em] text-[rgb(var(--fp-success))]">IMPRESSION · 感想</p><p className="mt-2 font-mincho text-base text-[rgb(var(--fp-gold-pale))]">読むのは少し難しいです。</p><p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Membaca agak sulit.</p><div className="mt-3 space-y-2 rounded-lg bg-black/15 p-3"><p className="font-mincho text-sm text-[rgb(var(--fp-success))]">でも、会話は楽しいです。</p><p className="text-[10px] text-[rgb(var(--fp-muted))]">Tetapi, percakapan menyenangkan.</p><p className="font-mincho text-sm text-[rgb(var(--fp-success))]">文法はおもしろいです。</p><p className="text-[10px] text-[rgb(var(--fp-muted))]">Tata bahasa menarik.</p></div></article>
         </div>
       </section>
 
       <section className="space-y-4">
-        <div><p className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Lima pola untuk belajar dan meminta bantuan</h2><p className="mt-1 text-xs leading-6 text-[#A9A398]">Pahami fungsi setiap pola dan perhatikan perubahan bentuk kata kerja pada contoh.</p></div>
+        <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">TATA BAHASA</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Lima pola untuk belajar dan meminta bantuan</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Pahami fungsi setiap pola dan perhatikan perubahan bentuk kata kerja pada contoh.</p></div>
         {[
           {title:"01 · Menyatakan sarana atau metode",pattern:"N で",example:<>アプリで日本語を勉強しました。／ ネットで調べました。</>, romaji: "Apuri de Nihongo o benkyou shimashita. / Netto de shirabemashita.",note:"Partikel で dapat menunjukkan sarana atau metode. Contoh lain: 本で (dengan buku), ラジオで (melalui radio), dan アプリで (dengan aplikasi)."},
           {title:"02 · Menjelaskan bagian atau hal yang sulit",pattern:"N1 は N2 が ナA-です／イA-いです\nN は V-る の が ナA-です／イA-いです",example:<>日本語は文字が難しいです。／ 日本語は話すのが大変です。</>, romaji: "Nihongo wa moji ga muzukashii desu. / Nihongo wa hanasu no ga taihen desu.",note:"N1 は memperkenalkan topik, sedangkan N2 が menunjukkan bagian yang dijelaskan. Jika bagian itu berupa kegiatan, gunakan kata kerja bentuk kamus + の: 読むのが難しいです (membaca itu sulit)."},
           {title:"03 · Membandingkan dua hal",pattern:"N1 は ～。でも、N2 は ～。",example:<>日本語は読むのは少し難しいです。でも、会話は得意です。</>, romaji: "Nihongo wa yomu no wa sukoshi muzukashii desu. Demo, kaiwa wa tokui desu.",note:"Pola ini membandingkan dua karakteristik. は menandai hal yang dibandingkan dan でも berarti tetapi. Contoh: ひらがなは好きです。でも、カタカナは苦手です。"},
           {title:"04 · Meminta bantuan dengan sopan",pattern:"V-て + もらえませんか？",example:<>この漢字の読み方を教えてもらえませんか。／ もう一度説明してもらえませんか。</>, romaji: "Kono kanji no yomikata o oshiete moraemasen ka. / Mou ichido setsumei shite moraemasen ka.",note:"Ini merupakan permintaan yang lebih sopan. Hubungkan bentuk て kata kerja dengan もらえませんか: 教えます → 教えて, 貸します → 貸して, 説明します → 説明して."},
           {title:"05 · Menyatakan cara melakukan sesuatu",pattern:"V-ます (hapus ます) + 方（かた）",example:<>読みます → 読み方 ／ 書きます → 書き方 ／ 使います → 使い方</>, romaji: "Yomimasu → yomikata / kakimasu → kakikata / tsukaimasu → tsukaikata.",note:"方 menunjukkan cara atau metode melakukan sesuatu. Ambil bentuk ます, hilangkan ます, lalu tambahkan 方: 読みます → 読み方 (cara membaca)."},
-        ].map((item)=>(<article key={item.title} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"><p className="text-sm font-bold tracking-[0.02em] text-[#8EAE93]">{item.title}</p><p className="mt-2 whitespace-pre-line font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p><p className="mt-2 font-mincho text-base leading-7 text-[#A9CDB0]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[#D9B66D]">{item.example}</JapaneseReading></p><p className="mt-2 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p></article>))}
+        ].map((item)=>(<article key={item.title} className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4"><p className="text-sm font-bold tracking-[0.02em] text-[rgb(var(--fp-success))]">{item.title}</p><p className="mt-2 whitespace-pre-line font-mincho text-base leading-7 text-[rgb(var(--fp-gold-pale))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.pattern)}</JapaneseReading></p><p className="mt-2 font-mincho text-base leading-7 text-[rgb(var(--fp-success))]"><JapaneseReading allowIndexFallback romaji={item.romaji} romajiClassName="mt-1 text-sm italic text-[rgb(var(--fp-gold-bright))]">{item.example}</JapaneseReading></p><p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{formatGrammarNotation(item.note)}</JapaneseReading></p></article>))}
       </section>
 
       <section className="space-y-4">
-        <div><p className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">PAPAN DISKUSI MINI</p><h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Baca saran belajar dari forum</h2><p className="mt-1 text-xs leading-6 text-[#A9A398]">Bacalah empat unggahan orisinal berikut. Temukan metode yang disarankan dan perhatikan kosakata yang digunakan.</p></div>
+        <div><p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">PAPAN DISKUSI MINI</p><h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Baca saran belajar dari forum</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Bacalah empat unggahan orisinal berikut. Temukan metode yang disarankan dan perhatikan kosakata yang digunakan.</p></div>
         <div className="grid gap-3 sm:grid-cols-2">
-          <article className="rounded-2xl border border-[#6E9A75]/25 bg-[#1B201C]/80 p-4"><p className="text-[9px] font-black tracking-[0.15em] text-[#A9CDB0]">POST 01 · ことばノート</p><p className="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]">毎日、短い文を読んでいます。知らないことばをノートに書きます。</p><p className="mt-2 text-xs leading-5 text-[#A9A398]">Setiap hari saya membaca kalimat pendek. Saya menulis kata-kata yang belum dikenal di buku catatan.</p><p className="mt-3 text-[10px] font-semibold text-[#CFE4D2]">Saran: membaca dan mencatat kosakata baru.</p></article>
-          <article className="rounded-2xl border border-[#6E9A75]/25 bg-[#1B201C]/80 p-4"><p className="text-[9px] font-black tracking-[0.15em] text-[#A9CDB0]">POST 02 · まいにち練習</p><p className="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]">単語カードを使っています。前に覚えたことばも、もう一度復習します。</p><p className="mt-2 text-xs leading-5 text-[#A9A398]">Saya menggunakan kartu kosakata. Saya juga mengulang kata-kata yang sudah dipelajari sebelumnya.</p><p className="mt-3 text-[10px] font-semibold text-[#CFE4D2]">Saran: mengulang kosakata secara berkala.</p></article>
-          <article className="rounded-2xl border border-[#6E9A75]/25 bg-[#1B201C]/80 p-4"><p className="text-[9px] font-black tracking-[0.15em] text-[#A9CDB0]">POST 03 · 会話クラブ</p><p className="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]">友だちと短い会話を練習します。わからないときは、ゆっくり言ってもらいます。</p><p className="mt-2 text-xs leading-5 text-[#A9A398]">Saya berlatih percakapan pendek dengan teman. Saat tidak mengerti, saya meminta lawan bicara mengucapkannya perlahan.</p><p className="mt-3 text-[10px] font-semibold text-[#CFE4D2]">Saran: berlatih percakapan dan meminta pengulangan.</p></article>
-          <article className="rounded-2xl border border-[#6E9A75]/25 bg-[#1B201C]/80 p-4"><p className="text-[9px] font-black tracking-[0.15em] text-[#A9CDB0]">POST 04 · 漢字メモ</p><p className="mt-2 font-mincho text-sm leading-7 text-[#F1EBDD]">漢字の読み方がわからないとき、辞書で調べます。意味もいっしょに書きます。</p><p className="mt-2 text-xs leading-5 text-[#A9A398]">Saat tidak tahu cara membaca kanji, saya mencarinya di kamus. Saya juga menulis artinya.</p><p className="mt-3 text-[10px] font-semibold text-[#CFE4D2]">Saran: mencari cara baca dan arti kanji di kamus.</p></article>
+          <article className="rounded-2xl border border-[rgb(var(--fp-success)/0.25)] bg-[rgb(var(--fp-card-deep)/0.8)] p-4"><p className="text-[9px] font-black tracking-[0.15em] text-[rgb(var(--fp-success))]">POST 01 · ことばノート</p><p className="mt-2 font-mincho text-sm leading-7 text-[rgb(var(--fp-gold-pale))]">毎日、短い文を読んでいます。知らないことばをノートに書きます。</p><p className="mt-2 text-xs leading-5 text-[rgb(var(--fp-muted))]">Setiap hari saya membaca kalimat pendek. Saya menulis kata-kata yang belum dikenal di buku catatan.</p><p className="mt-3 text-[10px] font-semibold text-[rgb(var(--fp-success))]">Saran: membaca dan mencatat kosakata baru.</p></article>
+          <article className="rounded-2xl border border-[rgb(var(--fp-success)/0.25)] bg-[rgb(var(--fp-card-deep)/0.8)] p-4"><p className="text-[9px] font-black tracking-[0.15em] text-[rgb(var(--fp-success))]">POST 02 · まいにち練習</p><p className="mt-2 font-mincho text-sm leading-7 text-[rgb(var(--fp-gold-pale))]">単語カードを使っています。前に覚えたことばも、もう一度復習します。</p><p className="mt-2 text-xs leading-5 text-[rgb(var(--fp-muted))]">Saya menggunakan kartu kosakata. Saya juga mengulang kata-kata yang sudah dipelajari sebelumnya.</p><p className="mt-3 text-[10px] font-semibold text-[rgb(var(--fp-success))]">Saran: mengulang kosakata secara berkala.</p></article>
+          <article className="rounded-2xl border border-[rgb(var(--fp-success)/0.25)] bg-[rgb(var(--fp-card-deep)/0.8)] p-4"><p className="text-[9px] font-black tracking-[0.15em] text-[rgb(var(--fp-success))]">POST 03 · 会話クラブ</p><p className="mt-2 font-mincho text-sm leading-7 text-[rgb(var(--fp-gold-pale))]">友だちと短い会話を練習します。わからないときは、ゆっくり言ってもらいます。</p><p className="mt-2 text-xs leading-5 text-[rgb(var(--fp-muted))]">Saya berlatih percakapan pendek dengan teman. Saat tidak mengerti, saya meminta lawan bicara mengucapkannya perlahan.</p><p className="mt-3 text-[10px] font-semibold text-[rgb(var(--fp-success))]">Saran: berlatih percakapan dan meminta pengulangan.</p></article>
+          <article className="rounded-2xl border border-[rgb(var(--fp-success)/0.25)] bg-[rgb(var(--fp-card-deep)/0.8)] p-4"><p className="text-[9px] font-black tracking-[0.15em] text-[rgb(var(--fp-success))]">POST 04 · 漢字メモ</p><p className="mt-2 font-mincho text-sm leading-7 text-[rgb(var(--fp-gold-pale))]">漢字の読み方がわからないとき、辞書で調べます。意味もいっしょに書きます。</p><p className="mt-2 text-xs leading-5 text-[rgb(var(--fp-muted))]">Saat tidak tahu cara membaca kanji, saya mencarinya di kamus. Saya juga menulis artinya.</p><p className="mt-3 text-[10px] font-semibold text-[rgb(var(--fp-success))]">Saran: mencari cara baca dan arti kanji di kamus.</p></article>
         </div>
       </section>
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">KANJI DAN KATA PENTING</p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Kenali tulisan tentang pengalaman dan kegiatan</h2>
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">KANJI DAN KATA PENTING</p>
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Kenali tulisan tentang pengalaman dan kegiatan</h2>
         </div>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
           {kanjiWords.map(([jp, reading, meaning]) => (
-            <article key={jp} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3">
-              <JapaneseVocabularyReading reading={reading} meaning={meaning} contentClassName="font-mincho text-lg leading-relaxed text-[#F1EBDD]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#A9CDB0]" romajiClassName="mt-1 text-sm italic text-[#A9A398]" translationClassName="mt-2 text-xs leading-5 text-[#A9A398]">{jp}</JapaneseVocabularyReading>
+            <article key={jp} className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-3">
+              <JapaneseVocabularyReading reading={reading} meaning={meaning} contentClassName="font-mincho text-lg leading-relaxed text-[rgb(var(--fp-gold-pale))]" kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[rgb(var(--fp-success))]" romajiClassName="mt-1 text-sm italic text-[rgb(var(--fp-muted))]" translationClassName="mt-2 text-xs leading-5 text-[rgb(var(--fp-muted))]">{jp}</JapaneseVocabularyReading>
             </article>
           ))}
         </div>
@@ -280,24 +281,24 @@ export default function IrodoriElementaryOneLessonNinePage() {
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">SIMULASI INTERAKTIF</p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Meminta bantuan dan memilih strategi belajar</h2>
-          <p className="mt-1 text-xs leading-6 text-[#A9A398]">Selesaikan lima situasi tentang sarana belajar, kesan, perbandingan, permintaan bantuan, dan saran di forum. Setiap situasi harus dijawab benar.</p>
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">SIMULASI INTERAKTIF</p>
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Meminta bantuan dan memilih strategi belajar</h2>
+          <p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Selesaikan lima situasi tentang sarana belajar, kesan, perbandingan, permintaan bantuan, dan saran di forum. Setiap situasi harus dijawab benar.</p>
         </div>
         {simulations.map((task, index) => {
           const selected = simulationChoices[index];
           const isCorrect = simulationChecked[index] && selected === task.answer;
           const isWrong = simulationChecked[index] && selected !== task.answer;
           return (
-            <article key={task.title} className="space-y-3 rounded-2xl border border-white/[0.07] bg-[#1B1A18] p-4 md:p-5">
+            <article key={task.title} className="space-y-3 rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4 md:p-5">
               <div>
-                <p className="text-[9px] font-black tracking-[0.18em] text-[#8EAE93]">{task.title}</p>
-                <h3 className="mt-1 text-base font-black text-[#EAE6DD]">{task.heading}</h3>
-                <p className="mt-1 text-xs leading-6 text-[#A9A398]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{task.prompt}</JapaneseReading></p>
+                <p className="text-[9px] font-black tracking-[0.18em] text-[rgb(var(--fp-success))]">{task.title}</p>
+                <h3 className="mt-1 text-base font-black text-[rgb(var(--fp-gold-pale))]">{task.heading}</h3>
+                <p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{task.prompt}</JapaneseReading></p>
               </div>
-              <div className="rounded-xl border border-[#6E9A75]/20 bg-[#202720] p-4">
-                <p className="font-mincho text-base leading-7 text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{task.japanese}</JapaneseReading></p>
-                <p className="mt-1 text-[10px] text-[#A9CDB0]">{task.translation}</p>
+              <div className="rounded-xl border border-[rgb(var(--fp-success)/0.2)] bg-[rgb(var(--fp-card-deep))] p-4">
+                <p className="font-mincho text-base leading-7 text-[rgb(var(--fp-gold-pale))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{task.japanese}</JapaneseReading></p>
+                <p className="mt-1 text-[10px] text-[rgb(var(--fp-success))]">{task.translation}</p>
               </div>
               <div className="grid gap-2">
                 {task.options.map((option) => (
@@ -316,17 +317,17 @@ export default function IrodoriElementaryOneLessonNinePage() {
                         : isWrong && selected === option.key
                           ? "border-red-400/50 bg-red-400/10"
                           : selected === option.key
-                            ? "border-[#8EAE93]/60 bg-[#476C51]/15"
+                            ? "border-[rgb(var(--fp-success)/0.6)] bg-[rgb(var(--fp-success-border)/0.15)]"
                             : "border-white/[0.07] bg-black/10"
                     )}
                   >
-                    <p className="font-mincho text-sm text-[#F1EBDD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{option.label}</JapaneseReading></p>
-                    <p className="mt-1 text-[10px] text-[#A9A398]">{option.meaning}</p>
+                    <p className="font-mincho text-sm text-[rgb(var(--fp-gold-pale))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{option.label}</JapaneseReading></p>
+                    <p className="mt-1 text-[10px] text-[rgb(var(--fp-muted))]">{option.meaning}</p>
                   </button>
                 ))}
               </div>
               <div className="flex flex-wrap items-center justify-between gap-3">
-                <p role="status" aria-live="polite" className="text-[10px] leading-5 text-[#A9A398]">
+                <p role="status" aria-live="polite" className="text-[10px] leading-5 text-[rgb(var(--fp-muted))]">
                   {isCorrect
                     ? "Benar. " + task.explanation
                     : isWrong
@@ -337,7 +338,7 @@ export default function IrodoriElementaryOneLessonNinePage() {
                   type="button"
                   disabled={!selected || Boolean(isCorrect)}
                   onClick={() => setSimulationChecked((current) => ({ ...current, [index]: true }))}
-                  className="rounded-lg bg-[#426B4C] px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-[#365A3F] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
+                  className="rounded-lg bg-[rgb(var(--fp-success-border))] px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-[rgb(var(--fp-success-card))] disabled:cursor-not-allowed disabled:bg-[rgb(var(--fp-card))] disabled:text-[rgb(var(--fp-muted))]"
                 >
                   {isCorrect ? "Selesai" : "Periksa"}
                 </button>
@@ -349,18 +350,18 @@ export default function IrodoriElementaryOneLessonNinePage() {
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">LATIHAN PRAKTIK</p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">Periksa pemahaman dasar</h2>
-          <p className="mt-1 text-xs leading-6 text-[#A9A398]">Jawab enam pertanyaan. Seluruh jawaban praktik harus benar untuk membuka evaluasi akhir.</p>
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">LATIHAN PRAKTIK</p>
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Periksa pemahaman dasar</h2>
+          <p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Jawab enam pertanyaan. Seluruh jawaban praktik harus benar untuk membuka evaluasi akhir.</p>
         </div>
         <div className="space-y-3">
           {practiceTasks.map((task, index) => {
             const selected = practiceAnswers[index];
             const isCorrect = selected === task.answer;
             return (
-              <article key={index} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-                <p className="text-[9px] font-black tracking-[0.16em] text-[#8EAE93]">LATIHAN {String(index + 1).padStart(2, "0")}</p>
-                <h3 className="mt-2 text-sm font-semibold leading-6 text-[#EAE6DD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{task.prompt}</JapaneseReading></h3>
+              <article key={index} className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+                <p className="text-[9px] font-black tracking-[0.16em] text-[rgb(var(--fp-success))]">LATIHAN {String(index + 1).padStart(2, "0")}</p>
+                <h3 className="mt-2 text-sm font-semibold leading-6 text-[rgb(var(--fp-gold-pale))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{task.prompt}</JapaneseReading></h3>
                 <div className="mt-3 grid gap-2 sm:grid-cols-3">
                   {task.options.map((option) => (
                     <button
@@ -375,8 +376,8 @@ export default function IrodoriElementaryOneLessonNinePage() {
                           : practiceSubmitted && selected === option.key
                             ? "border-red-400/50 bg-red-400/10 text-red-200"
                             : selected === option.key
-                              ? "border-[#8EAE93]/60 bg-[#476C51]/15 text-[#F1EBDD]"
-                              : "border-white/[0.07] bg-black/15 text-[#A9A398]"
+                              ? "border-[rgb(var(--fp-success)/0.6)] bg-[rgb(var(--fp-success-border)/0.15)] text-[rgb(var(--fp-gold-pale))]"
+                              : "border-white/[0.07] bg-black/15 text-[rgb(var(--fp-muted))]"
                       )}
                     >
                       <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{option.label}</JapaneseReading>
@@ -384,8 +385,8 @@ export default function IrodoriElementaryOneLessonNinePage() {
                   ))}
                 </div>
                 {practiceSubmitted && (
-                  <p className="mt-3 text-[10px] leading-5 text-[#A9A398]">
-                    <span className={isCorrect ? "font-bold text-emerald-300" : "font-bold text-[#E7A1A1]"}>{isCorrect ? "Benar. " : "Belum tepat. "}</span>
+                  <p className="mt-3 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">
+                    <span className={isCorrect ? "font-bold text-emerald-300" : "font-bold text-[rgb(var(--fp-accent))]"}>{isCorrect ? "Benar. " : "Belum tepat. "}</span>
                     <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{task.explanation}</JapaneseReading>
                   </p>
                 )}
@@ -393,14 +394,14 @@ export default function IrodoriElementaryOneLessonNinePage() {
             );
           })}
         </div>
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-          <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+          <p role="status" aria-live="polite" className="text-xs text-[rgb(var(--fp-muted))]">
             {practiceSubmitted
               ? "Hasil praktik: " + practiceScore + " dari " + practiceTasks.length + " benar."
               : Object.keys(practiceAnswers).length + " dari " + practiceTasks.length + " pertanyaan dijawab."}
           </p>
           {practiceSubmitted ? (
-            <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[#6E9A75]/35 px-4 py-2 text-xs font-bold text-[#B5D0B9]">
+            <button type="button" onClick={resetPractice} className="inline-flex items-center gap-2 rounded-lg border border-[rgb(var(--fp-success)/0.35)] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-success))]">
               <RefreshCw size={13} /> Ulangi praktik
             </button>
           ) : (
@@ -408,7 +409,7 @@ export default function IrodoriElementaryOneLessonNinePage() {
               type="button"
               onClick={() => setPracticeSubmitted(true)}
               disabled={Object.keys(practiceAnswers).length !== practiceTasks.length}
-              className="rounded-lg bg-[#426B4C] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
+              className="rounded-lg bg-[rgb(var(--fp-success-border))] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[rgb(var(--fp-card))] disabled:text-[rgb(var(--fp-muted))]"
             >
               Periksa praktik
             </button>
@@ -418,18 +419,18 @@ export default function IrodoriElementaryOneLessonNinePage() {
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#8EAE93]">KUIS</p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">10 pertanyaan pemahaman</h2>
-          <p className="mt-1 text-xs leading-6 text-[#A9A398]">Jawab seluruh pertanyaan sebelum memeriksa hasilnya.</p>
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">KUIS</p>
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">10 pertanyaan pemahaman</h2>
+          <p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Jawab seluruh pertanyaan sebelum memeriksa hasilnya.</p>
         </div>
         <div className="space-y-3">
           {quizQuestions.map((question, index) => {
             const selected = answers[index];
             const isCorrect = selected === question.answer;
             return (
-              <article key={index} className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-                <p className="text-[9px] font-black tracking-[0.16em] text-[#8EAE93]">SOAL {String(index + 1).padStart(2, "0")}</p>
-                <h3 className="mt-2 text-sm font-semibold leading-6 text-[#EAE6DD]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{question.prompt}</JapaneseReading></h3>
+              <article key={index} className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+                <p className="text-[9px] font-black tracking-[0.16em] text-[rgb(var(--fp-success))]">SOAL {String(index + 1).padStart(2, "0")}</p>
+                <h3 className="mt-2 text-sm font-semibold leading-6 text-[rgb(var(--fp-gold-pale))]"><JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{question.prompt}</JapaneseReading></h3>
                 <div className="mt-3 grid gap-2 sm:grid-cols-3">
                   {question.options.map((option) => (
                     <button
@@ -444,8 +445,8 @@ export default function IrodoriElementaryOneLessonNinePage() {
                           : quizSubmitted && selected === option.key
                             ? "border-red-400/50 bg-red-400/10 text-red-200"
                             : selected === option.key
-                              ? "border-[#8EAE93]/60 bg-[#476C51]/15 text-[#F1EBDD]"
-                              : "border-white/[0.07] bg-black/15 text-[#A9A398]"
+                              ? "border-[rgb(var(--fp-success)/0.6)] bg-[rgb(var(--fp-success-border)/0.15)] text-[rgb(var(--fp-gold-pale))]"
+                              : "border-white/[0.07] bg-black/15 text-[rgb(var(--fp-muted))]"
                       )}
                     >
                       <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{option.label}</JapaneseReading>
@@ -453,8 +454,8 @@ export default function IrodoriElementaryOneLessonNinePage() {
                   ))}
                 </div>
                 {quizSubmitted && (
-                  <p className="mt-3 text-[10px] leading-5 text-[#A9A398]">
-                    <span className={isCorrect ? "font-bold text-emerald-300" : "font-bold text-[#E7A1A1]"}>{isCorrect ? "Benar. " : "Belum tepat. "}</span>
+                  <p className="mt-3 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">
+                    <span className={isCorrect ? "font-bold text-emerald-300" : "font-bold text-[rgb(var(--fp-accent))]"}>{isCorrect ? "Benar. " : "Belum tepat. "}</span>
                     <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{question.explanation}</JapaneseReading>
                   </p>
                 )}
@@ -462,14 +463,14 @@ export default function IrodoriElementaryOneLessonNinePage() {
             );
           })}
         </div>
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-          <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+          <p role="status" aria-live="polite" className="text-xs text-[rgb(var(--fp-muted))]">
             {quizSubmitted
               ? "Nilai kuis: " + score + " dari " + quizQuestions.length + " benar."
               : Object.keys(answers).length + " dari " + quizQuestions.length + " pertanyaan dijawab."}
           </p>
           {quizSubmitted ? (
-            <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[#6E9A75]/35 px-4 py-2 text-xs font-bold text-[#B5D0B9]">
+            <button type="button" onClick={resetQuiz} className="inline-flex items-center gap-2 rounded-lg border border-[rgb(var(--fp-success)/0.35)] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-success))]">
               <RefreshCw size={13} /> Ulangi kuis
             </button>
           ) : (
@@ -477,7 +478,7 @@ export default function IrodoriElementaryOneLessonNinePage() {
               type="button"
               onClick={() => setQuizSubmitted(true)}
               disabled={Object.keys(answers).length !== quizQuestions.length}
-              className="rounded-lg bg-[#426B4C] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
+              className="rounded-lg bg-[rgb(var(--fp-success-border))] px-4 py-2 text-xs font-bold text-white disabled:cursor-not-allowed disabled:bg-[rgb(var(--fp-card))] disabled:text-[rgb(var(--fp-muted))]"
             >
               Periksa jawaban
             </button>
@@ -485,18 +486,18 @@ export default function IrodoriElementaryOneLessonNinePage() {
         </div>
       </section>
 
-      <section className="rounded-2xl border border-[#6E9A75]/25 bg-gradient-to-br from-[#202D22] to-[#191817] p-5 md:p-6">
+      <section className="rounded-2xl border border-[rgb(var(--fp-success)/0.25)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] to-[rgb(var(--fp-bg))] p-5 md:p-6">
         <div className="flex items-center gap-2">
-          <CheckCircle2 size={18} className="text-[#A9CDB0]" />
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#A9CDB0]">CEK TARGET KOMUNIKASI</p>
+          <CheckCircle2 size={18} className="text-[rgb(var(--fp-success))]" />
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-success))]">CEK TARGET KOMUNIKASI</p>
         </div>
-        <h2 className="mt-2 text-lg font-black text-[#F1EBDD]">Nilai kemampuanmu</h2>
-        <p className="mt-2 text-xs leading-6 text-[#B6B0A5]">Selesaikan praktik, lima simulasi, dan kuis sebelum menilai kemampuan. </p>
+        <h2 className="mt-2 text-lg font-black text-[rgb(var(--fp-gold-pale))]">Nilai kemampuanmu</h2>
+        <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-text))]">Selesaikan praktik, lima simulasi, dan kuis sebelum menilai kemampuan. </p>
         <div className="mt-4 space-y-3">
           {canDos.map((item, index) => (
             <div key={item.id} className="rounded-xl border border-white/[0.07] bg-black/15 p-3">
-              <p className="text-xs font-semibold leading-5 text-[#EAE6DD]">
-                <span className="mr-2 text-[#A9CDB0]">{String(index + 1).padStart(2, "0")}</span>
+              <p className="text-xs font-semibold leading-5 text-[rgb(var(--fp-gold-pale))]">
+                <span className="mr-2 text-[rgb(var(--fp-success))]">{String(index + 1).padStart(2, "0")}</span>
                 {item.text}
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
@@ -513,8 +514,8 @@ export default function IrodoriElementaryOneLessonNinePage() {
                     }}
                     className={"rounded-lg border px-3 py-2 text-[10px] font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-40 " + (
                       visibleRatings[item.id] === option.value
-                        ? "border-[#8EAE93]/60 bg-[#476C51]/20 text-[#CFE4D2]"
-                        : "border-white/[0.08] bg-[#24221F] text-[#A3A099]"
+                        ? "border-[rgb(var(--fp-success)/0.6)] bg-[rgb(var(--fp-success-border)/0.2)] text-[rgb(var(--fp-success))]"
+                        : "border-white/[0.08] bg-[rgb(var(--fp-card-deep))] text-[rgb(var(--fp-muted))]"
                     )}
                   >
                     <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{option.label}</JapaneseReading>
@@ -534,26 +535,26 @@ export default function IrodoriElementaryOneLessonNinePage() {
               type="button"
               onClick={() => completeIrodoriLesson(lessonId)}
               disabled={!quizSubmitted || !practiceIsCorrect || !simulationsComplete || !canDosRated}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#426B4C] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[#365A3F] disabled:cursor-not-allowed disabled:bg-[#39342D] disabled:text-[#817A73]"
+              className="inline-flex items-center gap-2 rounded-xl bg-[rgb(var(--fp-success-border))] px-4 py-3 text-xs font-bold text-white transition-colors hover:bg-[rgb(var(--fp-success-card))] disabled:cursor-not-allowed disabled:bg-[rgb(var(--fp-card))] disabled:text-[rgb(var(--fp-muted))]"
             >
               <CheckCircle2 size={15} /> Tandai pelajaran selesai
             </button>
           )}
           <Link
             href="/irodori/elementary-1"
-            className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5] transition-colors hover:border-[#8EAE93]/40 hover:text-[#EAE6DD]"
+            className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-success)/0.4)] hover:text-[rgb(var(--fp-gold-pale))]"
           >
             Daftar pelajaran <ArrowLeft size={15} className="rotate-180" />
           </Link>
         </div>
         {(!quizSubmitted || !practiceIsCorrect || !simulationsComplete || !canDosRated) && (
-          <p className="mt-2 text-[10px] leading-5 text-[#817A73]">
+          <p className="mt-2 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">
             Selesaikan kuis, jawab benar seluruh enam soal praktik, selesaikan kelima simulasi dengan tepat, lalu isi kelima penilaian target komunikasi.
           </p>
         )}
       </section>
 
-      <p className="text-center text-[10px] leading-5 text-[#746F65]">
+      <p className="text-center text-[10px] leading-5 text-[rgb(var(--fp-dim))]">
         Dialog, tokoh, forum mini, dan situasi latihan dibuat orisinal oleh Fude untuk melatih percakapan tentang pengalaman belajar, kesan, dan permintaan bantuan.
       </p>
     </main>

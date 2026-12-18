@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
-import { renderOrbsGL } from "./spirit-orbs-gl";
+import { getRenderScale } from "@/lib/device-tier";
+import { ORB_SPAN, renderOrbsGL } from "./spirit-orbs-gl";
 
 /**
  * Orb roh / cahaya yang bergerak dinamis di sekeliling avatar.
@@ -34,8 +35,8 @@ const ORBS_CROSS_PHOTO = true;
 /** Aura gelap tipis berdenyut di belakang avatar (hanya kind "dark"). */
 const DARK_AURA = true;
 
-/** Ukuran kanvas relatif bingkai: 1.9 = 190% supaya orbit yang keluar dari tepi foto tidak terpotong. */
-const SPAN = 1.9;
+/** Ukuran kanvas relatif bingkai (lihat ORB_SPAN) supaya orbit yang keluar dari tepi foto tidak terpotong. */
+const SPAN = ORB_SPAN;
 
 const TAU = Math.PI * 2;
 const TRAIL_STEP = 0.034;
@@ -716,7 +717,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
     const resize = () => {
       w = wrap.clientWidth;
       h = wrap.clientHeight;
-      dpr = Math.min(2, window.devicePixelRatio || 1);
+      dpr = Math.min(2, window.devicePixelRatio || 1) * getRenderScale();
       const pw = Math.max(1, Math.round(w * SPAN * dpr));
       const ph = Math.max(1, Math.round(h * SPAN * dpr));
       if (back.width !== pw || back.height !== ph) {

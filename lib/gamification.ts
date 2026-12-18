@@ -74,10 +74,26 @@ export const JLPT_LEVEL_TOKEN_REWARDS: Record<string, number> = {
 // =====================================================
 
 export type FudeAudioSpeed = 0.75 | 0.85 | 0.9 | 1 | 1.15;
-export type FudeThemeId = "default" | "sakura" | "matcha" | "yoru" | "fuji" | "momiji" | "umi" | "neon-pop" | "akari" | "sumi" | "tsuki" | "kinpaku";
-const FUDE_THEME_IDS: readonly FudeThemeId[] = ["default", "sakura", "matcha", "yoru", "fuji", "momiji", "umi", "neon-pop", "akari", "sumi", "tsuki", "kinpaku"];
+export const FUDE_THEMES = [
+  { id: "default", label: "Default" },
+  { id: "sakura", label: "Sakura" },
+  { id: "matcha", label: "Matcha" },
+  { id: "yoru", label: "Yoru" },
+  { id: "fuji", label: "Fuji" },
+  { id: "momiji", label: "Momiji" },
+  { id: "umi", label: "Umi" },
+  { id: "neon-pop", label: "Neon Pop" },
+  { id: "akari", label: "Akari" },
+  { id: "sumi", label: "Sumi" },
+  { id: "tsuki", label: "Tsuki" },
+  { id: "kinpaku", label: "Kinpaku" },
+  { id: "kitsune", label: "Kitsune" },
+] as const;
+
+export type FudeThemeId = (typeof FUDE_THEMES)[number]["id"];
+
 export function isFudeThemeId(value: unknown): value is FudeThemeId {
-  return typeof value === "string" && FUDE_THEME_IDS.includes(value as FudeThemeId);
+  return typeof value === "string" && FUDE_THEMES.some((t) => t.id === value);
 }
 export type FudeVocabTrack = "minna" | "irodori" | "n3";
 export type FudeIrodoriCourseId =
@@ -956,11 +972,6 @@ function syncCompletedActivityXp(): void {
   }
 
   if (scaleAdjusted > 0) ignoreDailyXp(scaleAdjusted);
-  if (xpAdded > 0) {
-    window.dispatchEvent(new Event(XP_UPDATED_EVENT));
-    notifyFudeLocalDataChanged(XP_KEY);
-  }
-
   if (xpAdded > 0) {
     window.dispatchEvent(new Event(XP_UPDATED_EVENT));
     notifyFudeLocalDataChanged(XP_KEY);

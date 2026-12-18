@@ -125,43 +125,43 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
       <div className="flex flex-wrap items-center justify-between gap-3">
         <Link
           href="/irodori/starter"
-          className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
+          className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[rgb(var(--fp-card-deep)/0.8)] px-4 py-2 text-xs font-semibold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-gold)/0.4)] hover:text-[rgb(var(--fp-gold-pale))]"
         >
           <ArrowLeft size={15} />
           Daftar Pelajaran
         </Link>
-        <span className="rounded-full border border-[#D6AD4F]/25 bg-[#D6AD4F]/10 px-3 py-1.5 text-[10px] font-bold tracking-wider text-[#E7D2A1]">
+        <span className="rounded-full border border-[rgb(var(--fp-gold-soft)/0.25)] bg-[rgb(var(--fp-gold-soft)/0.1)] px-3 py-1.5 text-[10px] font-bold tracking-wider text-[rgb(var(--fp-gold-bright))]">
           PEMULA • A1
         </span>
       </div>
 
-      <header className="relative isolate overflow-hidden rounded-[28px] border border-[#79602F]/45 bg-gradient-to-br from-[#302319] via-[#1B1917] to-[#171615] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
-        <div className="pointer-events-none absolute -right-6 -top-10 select-none font-mincho text-[190px] leading-none text-[#D6AD4F]/[0.07]">
+      <header className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold)/0.45)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] via-[rgb(var(--fp-bg))] to-[rgb(var(--fp-bg))] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
+        <div className="pointer-events-none absolute -right-6 -top-10 select-none font-mincho text-[190px] leading-none text-[rgb(var(--fp-gold-soft)/0.07)]">
           名
         </div>
         <div className="relative z-10 max-w-2xl">
-          <p className="text-[9px] font-black tracking-[0.24em] text-[#D6AD4F]">
+          <p className="text-[9px] font-black tracking-[0.24em] text-[rgb(var(--fp-gold-soft))]">
             TOPIK 02 • TENTANG DIRI SENDIRI
           </p>
-          <p className="mt-5 text-sm font-semibold text-[#B9A98B]">
+          <p className="mt-5 text-sm font-semibold text-[rgb(var(--fp-gold-bright))]">
             Pelajaran 3
           </p>
-          <h1 className="mt-1 font-mincho text-3xl font-bold text-[#F1EBDD] md:text-4xl">Senang berkenalan dengan Anda.</h1>
-          <p className="mt-2 font-mincho text-2xl text-[#D9B66D]">
+          <h1 className="mt-1 font-mincho text-3xl font-bold text-[rgb(var(--fp-gold-pale))] md:text-4xl">Senang berkenalan dengan Anda.</h1>
+          <p className="mt-2 font-mincho text-2xl text-[rgb(var(--fp-gold-bright))]">
             はじめまして
           </p>
-          <p className="mt-4 max-w-xl text-sm leading-7 text-[#B6B0A5]">
+          <p className="mt-4 max-w-xl text-sm leading-7 text-[rgb(var(--fp-text))]">
             Belajar memperkenalkan diri, menulis kartu nama sederhana,
             menanyakan tempat asal, dan mengenali kolom pada formulir.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
-            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]">
+            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]">
               4 target komunikasi
             </span>
-            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]">
+            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]">
               2 dialog orisinal
             </span>
-            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]">
+            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]">
               7 latihan situasi
             </span>
           </div>
@@ -170,10 +170,10 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
       <section className="space-y-3">
         <div>
-          <p className="text-[9px] font-black tracking-[0.22em] text-[#B8860B]">
+          <p className="text-[9px] font-black tracking-[0.22em] text-[rgb(var(--fp-gold))]">
             TUJUAN PEMBELAJARAN
           </p>
-          <h2 className="mt-1 text-xl font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-xl font-black text-[rgb(var(--fp-gold-pale))]">
             Setelah pelajaran ini, kamu bisa...
           </h2>
         </div>
@@ -181,12 +181,12 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
           {canDos.map((canDo, index) => (
             <div
               key={canDo.id}
-              className="flex items-start gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"
+              className="flex items-start gap-3 rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4"
             >
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#B8860B]/15 text-[10px] font-black text-[#D9B66D]">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[rgb(var(--fp-gold)/0.15)] text-[10px] font-black text-[rgb(var(--fp-gold-bright))]">
                 0{index + 1}
               </span>
-              <p className="text-xs leading-6 text-[#C7C1B5]">{canDo.text}</p>
+              <p className="text-xs leading-6 text-[rgb(var(--fp-text))]">{canDo.text}</p>
             </div>
           ))}
         </div>
@@ -194,19 +194,19 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
       <section className="space-y-4">
         <div className="flex items-center gap-3">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#C93438]/15 text-[#E46A6D]">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[rgb(var(--fp-accent)/0.15)] text-[rgb(var(--fp-accent))]">
             <MessageCircle size={18} />
           </span>
           <div>
-            <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
               KEGIATAN 01
             </p>
-            <h2 className="text-lg font-black text-[#EAE6DD]">
+            <h2 className="text-lg font-black text-[rgb(var(--fp-gold-pale))]">
               Memperkenalkan diri
             </h2>
           </div>
         </div>
-        <p className="text-sm leading-7 text-[#A9A398]">
+        <p className="text-sm leading-7 text-[rgb(var(--fp-muted))]">
           Saat bertemu orang untuk pertama kali, awali dengan はじめまして.
           Sebutkan nama, lalu ceritakan negara atau kota asalmu. Akhiri dengan
           ungkapan sopan どうぞよろしくお願いします.
@@ -216,20 +216,20 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
           speakers={[IRODORI_SPEAKERS.yui, IRODORI_SPEAKERS.sota]}
           utterances={introductionConversation}
         />
-        <div className="rounded-xl border border-[#B8860B]/20 bg-gradient-to-br from-[#2B2118] to-[#191817] p-4">
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">
+        <div className="rounded-xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] to-[rgb(var(--fp-bg))] p-4">
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
             POLA PERKENALAN SEDERHANA
           </p>
-          <p className="mt-2 font-mincho text-xl leading-[2] text-[#F1EBDD]">
+          <p className="mt-2 font-mincho text-xl leading-[2] text-[rgb(var(--fp-gold-pale))]">
             はじめまして。〇〇です。
           </p>
-          <p className="font-mincho text-lg leading-[2] text-[#E7D2A1]">
+          <p className="font-mincho text-lg leading-[2] text-[rgb(var(--fp-gold-bright))]">
             〇〇から来ました。
           </p>
-          <p className="font-mincho text-lg leading-[2] text-[#E7D2A1]">
+          <p className="font-mincho text-lg leading-[2] text-[rgb(var(--fp-gold-bright))]">
             どうぞよろしくお願いします。
           </p>
-          <p className="mt-2 text-xs leading-6 text-[#A9A398]">
+          <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]">
             Ganti 〇〇 dengan nama dan negara atau kota asal pada contoh
             perkenalanmu.
           </p>
@@ -238,66 +238,66 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
       <section className="space-y-4">
         <div className="flex items-center gap-3">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#4D7198]/15 text-[#8CB0D8]">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[rgb(var(--fp-info)/0.15)] text-[rgb(var(--fp-info))]">
             <IdCard size={18} />
           </span>
           <div>
-            <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
               KEGIATAN 02
             </p>
-            <h2 className="text-lg font-black text-[#EAE6DD]">
+            <h2 className="text-lg font-black text-[rgb(var(--fp-gold-pale))]">
               Menulis kartu nama
             </h2>
           </div>
         </div>
-        <p className="text-sm leading-7 text-[#A9A398]">
+        <p className="text-sm leading-7 text-[rgb(var(--fp-muted))]">
           Kartu nama sederhana dapat memuat nama dan negara asal. Nama asing
           sering ditulis menggunakan katakana. Perhatikan contoh kartu nama
           fiktif berikut.
         </p>
-        <div className="mx-auto max-w-md rounded-2xl border border-[#D6AD4F]/30 bg-gradient-to-br from-[#F0E6CC] to-[#CDBD9C] p-5 text-[#332A20] shadow-[0_14px_40px_rgba(0,0,0,0.22)]">
+        <div className="mx-auto max-w-md rounded-2xl border border-[rgb(var(--fp-gold-soft)/0.3)] bg-gradient-to-br from-[rgb(var(--fp-gold-pale))] to-[rgb(var(--fp-gold-bright))] p-5 text-[rgb(var(--fp-card-deep))] shadow-[0_14px_40px_rgba(0,0,0,0.22)]">
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="text-[9px] font-black tracking-[0.2em] text-[#8A6A36]">
+              <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
                 NAME TAG · SAMPLE
               </p>
               <p className="mt-4 font-mincho text-2xl font-bold">
                 マリア・プトリ
               </p>
-              <p className="mt-1 text-xs text-[#6D5B43]">
+              <p className="mt-1 text-xs text-[rgb(var(--fp-gold))]">
                 インドネシア
               </p>
             </div>
-            <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#9B7B47]/40 bg-white/35">
+            <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[rgb(var(--fp-gold-soft)/0.4)] bg-white/35">
               <BadgeCheck size={20} />
             </span>
           </div>
-          <div className="mt-5 border-t border-[#8A6A36]/25 pt-3">
+          <div className="mt-5 border-t border-[rgb(var(--fp-gold)/0.25)] pt-3">
             <p className="font-mincho text-sm font-bold">名前（なまえ）</p>
-            <p className="mt-1 text-[10px] text-[#6D5B43]">
+            <p className="mt-1 text-[10px] text-[rgb(var(--fp-gold))]">
               Nama
             </p>
             <p className="mt-3 font-mincho text-sm font-bold">国（くに）</p>
-            <p className="mt-1 text-[10px] text-[#6D5B43]">
+            <p className="mt-1 text-[10px] text-[rgb(var(--fp-gold))]">
               Negara
             </p>
           </div>
         </div>
-        <p className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3 text-xs leading-6 text-[#A9A398]">
-          <span className="font-bold text-[#E7D2A1]">Ingat:</span>{" "}
+        <p className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-3 text-xs leading-6 text-[rgb(var(--fp-muted))]">
+          <span className="font-bold text-[rgb(var(--fp-gold-bright))]">Ingat:</span>{" "}
           untuk latihan menulis nama, ikuti cara penulisan nama yang diminta
           pada kartu atau formulir. Contoh di atas hanya memakai tokoh fiktif.
         </p>
 
-        <div className="rounded-2xl border border-white/[0.07] bg-[#1B1A18] p-4">
+        <div className="rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
           <div>
-            <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
               LATIHAN KARTU NAMA
             </p>
-            <h3 className="mt-1 text-sm font-bold text-[#EAE6DD]">
+            <h3 className="mt-1 text-sm font-bold text-[rgb(var(--fp-gold-pale))]">
               Salin nama dan negara
             </h3>
-            <p className="mt-2 text-xs leading-6 text-[#A9A398]">
+            <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]">
               Gunakan contoh kartu nama di atas. Tulis nama dan negara dalam
               bahasa Jepang.
             </p>
@@ -305,7 +305,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
           <div className="mt-4 space-y-3">
             <label className="block">
-              <span className="mb-1 block text-xs font-semibold text-[#C7C1B5]">
+              <span className="mb-1 block text-xs font-semibold text-[rgb(var(--fp-text))]">
                 <ruby>名前<rt>なまえ</rt></ruby> · Nama
               </span>
               <input
@@ -320,7 +320,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
                 disabled={nameTagSubmitted}
                 placeholder="マリア・プトリ"
                 aria-label="Tulis nama pada kartu nama"
-                className="w-full rounded-lg border border-white/[0.1] bg-black/20 px-3 py-3 font-mincho text-base text-[#F1EBDD] outline-none transition-colors placeholder:text-[#746F65] focus:border-[#B8860B]/50 disabled:opacity-70"
+                className="w-full rounded-lg border border-white/[0.1] bg-black/20 px-3 py-3 font-mincho text-base text-[rgb(var(--fp-gold-pale))] outline-none transition-colors placeholder:text-[rgb(var(--fp-dim))] focus:border-[rgb(var(--fp-gold)/0.5)] disabled:opacity-70"
               />
               {nameTagSubmitted && (
                 <span className={nameTagResults[0] ? "mt-1 block text-[10px] text-emerald-300" : "mt-1 block text-[10px] text-red-300"}>
@@ -330,7 +330,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
             </label>
 
             <label className="block">
-              <span className="mb-1 block text-xs font-semibold text-[#C7C1B5]">
+              <span className="mb-1 block text-xs font-semibold text-[rgb(var(--fp-text))]">
                 <ruby>国<rt>くに</rt></ruby> · Negara
               </span>
               <input
@@ -345,7 +345,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
                 disabled={nameTagSubmitted}
                 placeholder="インドネシア"
                 aria-label="Tulis negara pada kartu nama"
-                className="w-full rounded-lg border border-white/[0.1] bg-black/20 px-3 py-3 font-mincho text-base text-[#F1EBDD] outline-none transition-colors placeholder:text-[#746F65] focus:border-[#B8860B]/50 disabled:opacity-70"
+                className="w-full rounded-lg border border-white/[0.1] bg-black/20 px-3 py-3 font-mincho text-base text-[rgb(var(--fp-gold-pale))] outline-none transition-colors placeholder:text-[rgb(var(--fp-dim))] focus:border-[rgb(var(--fp-gold)/0.5)] disabled:opacity-70"
               />
               {nameTagSubmitted && (
                 <span className={nameTagResults[1] ? "mt-1 block text-[10px] text-emerald-300" : "mt-1 block text-[10px] text-red-300"}>
@@ -356,7 +356,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
           </div>
 
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-            <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">
+            <p role="status" aria-live="polite" className="text-xs text-[rgb(var(--fp-muted))]">
               {nameTagSubmitted
                 ? "Hasil: " + nameTagResults.filter(Boolean).length + " dari 2 bagian benar."
                 : "Isi kedua kolom menggunakan contoh fiktif."}
@@ -365,7 +365,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
               <button
                 type="button"
                 onClick={resetNameTagPractice}
-                className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1] hover:bg-[#B8860B]/10"
+                className="inline-flex items-center gap-2 rounded-lg border border-[rgb(var(--fp-gold)/0.35)] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-gold-bright))] hover:bg-[rgb(var(--fp-gold)/0.1)]"
               >
                 <RefreshCw size={13} />
                 Ulangi latihan
@@ -381,7 +381,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
               </button>
             )}
           </div>
-          <p className="mt-3 text-[10px] leading-5 text-[#817A73]">
+          <p className="mt-3 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">
             Isian ini hanya untuk latihan dan tidak disimpan ke profil atau progres.
           </p>
         </div>
@@ -389,19 +389,19 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
       <section className="space-y-4">
         <div className="flex items-center gap-3">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#80619B]/15 text-[#B99AD8]">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[rgb(var(--fp-gold-soft)/0.15)] text-[rgb(var(--fp-gold-pale))]">
             <Users size={18} />
           </span>
           <div>
-            <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
               KEGIATAN 03
             </p>
-            <h2 className="text-lg font-black text-[#EAE6DD]">
+            <h2 className="text-lg font-black text-[rgb(var(--fp-gold-pale))]">
               Menanyakan nama dan tempat asal
             </h2>
           </div>
         </div>
-        <p className="text-sm leading-7 text-[#A9A398]">
+        <p className="text-sm leading-7 text-[rgb(var(--fp-muted))]">
           Setelah berkenalan, kamu dapat menanyakan nama dan tempat asal orang
           lain. Ungkapan pertama menanyakan nama, sedangkan ungkapan kedua
           menanyakan tempat asal dengan sopan.
@@ -412,25 +412,25 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
           utterances={originConversation}
         />
         <div className="grid gap-2 sm:grid-cols-2">
-          <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <p className="text-[9px] font-bold text-[#B8860B]">
+          <div className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+            <p className="text-[9px] font-bold text-[rgb(var(--fp-gold))]">
               MENANYAKAN NAMA
             </p>
-            <p className="mt-2 font-mincho text-lg text-[#F1EBDD]">
+            <p className="mt-2 font-mincho text-lg text-[rgb(var(--fp-gold-pale))]">
               お<ruby>名前<rt>なまえ</rt></ruby>は？
             </p>
-            <p className="mt-1 text-xs text-[#A9A398]">
+            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
               Siapa nama Anda?
             </p>
           </div>
-          <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <p className="text-[9px] font-bold text-[#B8860B]">
+          <div className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+            <p className="text-[9px] font-bold text-[rgb(var(--fp-gold))]">
               MENANYAKAN TEMPAT ASAL
             </p>
-            <p className="mt-2 font-mincho text-lg text-[#F1EBDD]">
+            <p className="mt-2 font-mincho text-lg text-[rgb(var(--fp-gold-pale))]">
               ご<ruby>出身<rt>しゅっしん</rt></ruby>はどちらですか？
             </p>
-            <p className="mt-1 text-xs text-[#A9A398]">
+            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
               Anda berasal dari mana?
             </p>
           </div>
@@ -439,81 +439,81 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
       <section className="space-y-4">
         <div className="flex items-center gap-3">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#4F8A67]/15 text-[#85C49A]">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[rgb(var(--fp-success-border)/0.15)] text-[rgb(var(--fp-success))]">
             <FileText size={18} />
           </span>
           <div>
-            <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
               KEGIATAN 04
             </p>
-            <h2 className="text-lg font-black text-[#EAE6DD]">
+            <h2 className="text-lg font-black text-[rgb(var(--fp-gold-pale))]">
               Membaca formulir sederhana
             </h2>
           </div>
         </div>
-        <p className="text-sm leading-7 text-[#A9A398]">
+        <p className="text-sm leading-7 text-[rgb(var(--fp-muted))]">
           Formulir dapat meminta nama lengkap, kewarganegaraan, dan tanggal
           lahir. Kenali label setiap kolom agar kamu tahu informasi apa yang
           perlu ditulis.
         </p>
-        <div className="overflow-hidden rounded-2xl border border-white/[0.08] bg-[#1B1A18]">
+        <div className="overflow-hidden rounded-2xl border border-white/[0.08] bg-[rgb(var(--fp-card-deep))]">
           <div className="flex items-center justify-between border-b border-white/[0.07] bg-black/15 px-4 py-3">
             <div>
-              <p className="text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">
+              <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
                 SAMPLE FORM
               </p>
-              <h3 className="mt-1 text-sm font-bold text-[#EAE6DD]">
+              <h3 className="mt-1 text-sm font-bold text-[rgb(var(--fp-gold-pale))]">
                 Formulir pendaftaran
               </h3>
             </div>
-            <FileText size={18} className="text-[#B8860B]" />
+            <FileText size={18} className="text-[rgb(var(--fp-gold))]" />
           </div>
           <div className="divide-y divide-white/[0.06] p-4">
             <div className="grid gap-1 sm:grid-cols-[150px_1fr] sm:items-center sm:gap-3">
-              <p className="text-xs font-semibold text-[#C7C1B5]">
+              <p className="text-xs font-semibold text-[rgb(var(--fp-text))]">
                 <ruby>氏名<rt>しめい</rt></ruby>
               </p>
-              <p className="rounded-lg border border-white/[0.07] bg-black/15 px-3 py-2 font-mincho text-base text-[#F1EBDD]">
+              <p className="rounded-lg border border-white/[0.07] bg-black/15 px-3 py-2 font-mincho text-base text-[rgb(var(--fp-gold-pale))]">
                 マリア・プトリ
               </p>
             </div>
             <div className="grid gap-1 pt-3 sm:grid-cols-[150px_1fr] sm:items-center sm:gap-3">
-              <p className="text-xs font-semibold text-[#C7C1B5]">
+              <p className="text-xs font-semibold text-[rgb(var(--fp-text))]">
                 <ruby>国籍<rt>こくせき</rt></ruby>
               </p>
-              <p className="rounded-lg border border-white/[0.07] bg-black/15 px-3 py-2 font-mincho text-base text-[#F1EBDD]">
+              <p className="rounded-lg border border-white/[0.07] bg-black/15 px-3 py-2 font-mincho text-base text-[rgb(var(--fp-gold-pale))]">
                 インドネシア
               </p>
             </div>
             <div className="grid gap-1 pt-3 sm:grid-cols-[150px_1fr] sm:items-center sm:gap-3">
-              <p className="text-xs font-semibold text-[#C7C1B5]">
+              <p className="text-xs font-semibold text-[rgb(var(--fp-text))]">
                 <ruby>生年月日<rt>せいねんがっぴ</rt></ruby>
               </p>
               <div>
-                <p className="rounded-lg border border-white/[0.07] bg-black/15 px-3 py-2 font-mincho text-base text-[#F1EBDD]">
+                <p className="rounded-lg border border-white/[0.07] bg-black/15 px-3 py-2 font-mincho text-base text-[rgb(var(--fp-gold-pale))]">
                   2002<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>18<ruby>日<rt>じゅうはちにち</rt></ruby>
                 </p>
-                <p className="mt-1 text-[9px] text-[#817A73]">
+                <p className="mt-1 text-[9px] text-[rgb(var(--fp-muted))]">
                   にせんにねん・しがつ・じゅうはちにち
                 </p>
               </div>
             </div>
           </div>
-          <p className="border-t border-white/[0.06] px-4 py-3 text-[10px] leading-5 text-[#817A73]">
+          <p className="border-t border-white/[0.06] px-4 py-3 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">
             Data di atas sepenuhnya fiktif dan hanya digunakan sebagai contoh
             membaca kolom formulir.
           </p>
         </div>
 
-        <div className="rounded-2xl border border-white/[0.07] bg-[#1B1A18] p-4">
+        <div className="rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
           <div>
-            <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
               LATIHAN MENULIS
             </p>
-            <h3 className="mt-1 text-sm font-bold text-[#EAE6DD]">
+            <h3 className="mt-1 text-sm font-bold text-[rgb(var(--fp-gold-pale))]">
               Isi formulir dari contoh
             </h3>
-            <p className="mt-2 text-xs leading-6 text-[#A9A398]">
+            <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]">
               Salin informasi tokoh fiktif di atas ke dalam kolom Jepang.
               Gunakan nama, negara, dan tanggal yang sama.
             </p>
@@ -521,7 +521,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
           <div className="mt-4 space-y-3">
             <label className="block">
-              <span className="mb-1 block text-xs font-semibold text-[#C7C1B5]">
+              <span className="mb-1 block text-xs font-semibold text-[rgb(var(--fp-text))]">
                 <ruby>氏名<rt>しめい</rt></ruby> · Nama lengkap
               </span>
               <input
@@ -536,7 +536,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
                 disabled={formSubmitted}
                 placeholder="マリア・プトリ"
                 aria-label="Tulis nama lengkap dalam katakana"
-                className="w-full rounded-lg border border-white/[0.1] bg-black/20 px-3 py-3 font-mincho text-base text-[#F1EBDD] outline-none transition-colors placeholder:text-[#746F65] focus:border-[#B8860B]/50 disabled:opacity-70"
+                className="w-full rounded-lg border border-white/[0.1] bg-black/20 px-3 py-3 font-mincho text-base text-[rgb(var(--fp-gold-pale))] outline-none transition-colors placeholder:text-[rgb(var(--fp-dim))] focus:border-[rgb(var(--fp-gold)/0.5)] disabled:opacity-70"
               />
               {formSubmitted && (
                 <span className={formResults[0] ? "mt-1 block text-[10px] text-emerald-300" : "mt-1 block text-[10px] text-red-300"}>
@@ -546,7 +546,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
             </label>
 
             <label className="block">
-              <span className="mb-1 block text-xs font-semibold text-[#C7C1B5]">
+              <span className="mb-1 block text-xs font-semibold text-[rgb(var(--fp-text))]">
                 <ruby>国籍<rt>こくせき</rt></ruby> · Kewarganegaraan
               </span>
               <input
@@ -561,7 +561,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
                 disabled={formSubmitted}
                 placeholder="インドネシア"
                 aria-label="Tulis kewarganegaraan dalam bahasa Jepang"
-                className="w-full rounded-lg border border-white/[0.1] bg-black/20 px-3 py-3 font-mincho text-base text-[#F1EBDD] outline-none transition-colors placeholder:text-[#746F65] focus:border-[#B8860B]/50 disabled:opacity-70"
+                className="w-full rounded-lg border border-white/[0.1] bg-black/20 px-3 py-3 font-mincho text-base text-[rgb(var(--fp-gold-pale))] outline-none transition-colors placeholder:text-[rgb(var(--fp-dim))] focus:border-[rgb(var(--fp-gold)/0.5)] disabled:opacity-70"
               />
               {formSubmitted && (
                 <span className={formResults[1] ? "mt-1 block text-[10px] text-emerald-300" : "mt-1 block text-[10px] text-red-300"}>
@@ -571,7 +571,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
             </label>
 
             <label className="block">
-              <span className="mb-1 block text-xs font-semibold text-[#C7C1B5]">
+              <span className="mb-1 block text-xs font-semibold text-[rgb(var(--fp-text))]">
                 <ruby>生年月日<rt>せいねんがっぴ</rt></ruby> · Tanggal lahir
               </span>
               <input
@@ -586,7 +586,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
                 disabled={formSubmitted}
                 placeholder="Salin tanggal dari contoh"
                 aria-label="Tulis tanggal lahir dalam format Jepang"
-                className="w-full rounded-lg border border-white/[0.1] bg-black/20 px-3 py-3 font-mincho text-base text-[#F1EBDD] outline-none transition-colors placeholder:text-[#746F65] focus:border-[#B8860B]/50 disabled:opacity-70"
+                className="w-full rounded-lg border border-white/[0.1] bg-black/20 px-3 py-3 font-mincho text-base text-[rgb(var(--fp-gold-pale))] outline-none transition-colors placeholder:text-[rgb(var(--fp-dim))] focus:border-[rgb(var(--fp-gold)/0.5)] disabled:opacity-70"
               />
               {formSubmitted && (
                 <span className={formResults[2] ? "mt-1 block text-[10px] text-emerald-300" : "mt-1 block text-[10px] text-red-300"}>
@@ -597,7 +597,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
           </div>
 
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-            <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">
+            <p role="status" aria-live="polite" className="text-xs text-[rgb(var(--fp-muted))]">
               {formSubmitted
                 ? "Hasil: " + formResults.filter(Boolean).length + " dari 3 kolom benar."
                 : "Isi ketiga kolom menggunakan contoh fiktif."}
@@ -606,7 +606,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
               <button
                 type="button"
                 onClick={resetFormPractice}
-                className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1] hover:bg-[#B8860B]/10"
+                className="inline-flex items-center gap-2 rounded-lg border border-[rgb(var(--fp-gold)/0.35)] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-gold-bright))] hover:bg-[rgb(var(--fp-gold)/0.1)]"
               >
                 <RefreshCw size={13} />
                 Ulangi latihan
@@ -622,7 +622,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
               </button>
             )}
           </div>
-          <p className="mt-3 text-[10px] leading-5 text-[#817A73]">
+          <p className="mt-3 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">
             Isian latihan ini hanya berada di halaman selama latihan dan tidak
             disimpan ke profil atau progres Irodori.
           </p>
@@ -631,13 +631,13 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
             PRAKTIK SITUASI
           </p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">
             Perkenalan dan informasi diri
           </h2>
-          <p className="mt-1 text-xs leading-6 text-[#A9A398]">
+          <p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">
             Pilih ungkapan atau arti kolom yang sesuai. Jawab semua pertanyaan,
             lalu periksa hasil latihanmu.
           </p>
@@ -646,16 +646,16 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
           {quizQuestions.map((question, index) => (
             <article
               key={index}
-              className="rounded-2xl border border-white/[0.07] bg-[#1B1A18] p-4"
+              className="rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4"
             >
-              <p className="text-[9px] font-black tracking-widest text-[#B8860B]">
+              <p className="text-[9px] font-black tracking-widest text-[rgb(var(--fp-gold))]">
                 LATIHAN 0{index + 1}
               </p>
-              <p className="mt-3 text-xs font-semibold leading-6 text-[#EAE6DD]">
+              <p className="mt-3 text-xs font-semibold leading-6 text-[rgb(var(--fp-gold-pale))]">
                 <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{question.prompt}</JapaneseReading>
               </p>
               {question.term && (
-                <p className="mt-3 rounded-lg border border-[#B8860B]/20 bg-black/15 px-3 py-2 text-center font-mincho text-xl text-[#E7D2A1] [&_rt]:text-[0.65em]">
+                <p className="mt-3 rounded-lg border border-[rgb(var(--fp-gold)/0.2)] bg-black/15 px-3 py-2 text-center font-mincho text-xl text-[rgb(var(--fp-gold-bright))] [&_rt]:text-[0.65em]">
                   {renderJapaneseTerm(question.term)}
                 </p>
               )}
@@ -684,14 +684,14 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
                           : quizSubmitted && selected
                             ? "border-red-400/50 bg-red-400/10 text-red-200"
                             : selected
-                              ? "border-[#B8860B]/60 bg-[#B8860B]/10 text-[#F1EBDD]"
-                              : "border-white/[0.07] bg-black/15 text-[#A9A398] hover:border-white/20")
+                              ? "border-[rgb(var(--fp-gold)/0.6)] bg-[rgb(var(--fp-gold)/0.1)] text-[rgb(var(--fp-gold-pale))]"
+                              : "border-white/[0.07] bg-black/15 text-[rgb(var(--fp-muted))] hover:border-white/20")
                       }
                     >
                       <span className="mr-2 inline-block w-4 text-center">
                         {quizSubmitted && correct ? "✓" : selected ? "●" : "○"}
                       </span>
-                      <span className="font-mincho text-sm [&_rt]:text-[0.65em] [&_rt]:text-[#D6AD4F]">
+                      <span className="font-mincho text-sm [&_rt]:text-[0.65em] [&_rt]:text-[rgb(var(--fp-gold-soft))]">
                         {renderJapaneseTerm(option)}
                       </span>
                     </button>
@@ -699,15 +699,15 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
                 })}
               </div>
               {quizSubmitted && (
-                <p className="mt-3 text-[10px] leading-5 text-[#A9A398]">
+                <p className="mt-3 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">
                   {question.explanation}
                 </p>
               )}
             </article>
           ))}
         </div>
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-          <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+          <p role="status" aria-live="polite" className="text-xs text-[rgb(var(--fp-muted))]">
             {quizSubmitted
               ? "Hasil latihan: " + score + " dari " + quizQuestions.length + " benar."
               : answeredCount + " dari " + quizQuestions.length + " pertanyaan dijawab."}
@@ -716,7 +716,7 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
             <button
               type="button"
               onClick={resetQuiz}
-              className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1] hover:bg-[#B8860B]/10"
+              className="inline-flex items-center gap-2 rounded-lg border border-[rgb(var(--fp-gold)/0.35)] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-gold-bright))] hover:bg-[rgb(var(--fp-gold)/0.1)]"
             >
               <RefreshCw size={13} />
               Ulangi latihan
@@ -736,10 +736,10 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
             KATA-KATA PENTING
           </p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">
             Kanji sederhana
           </h2>
         </div>
@@ -747,16 +747,16 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
           {vocabulary.map((item) => (
             <article
               key={item.word}
-              className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"
+              className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4"
             >
 <JapaneseReading
                 allowIndexFallback
                 romaji={item.reading}
                 translation={item.meaning}
-                contentClassName="font-mincho text-2xl font-bold leading-relaxed text-[#F1EBDD]"
-                kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]"
-                romajiClassName="mt-1 text-sm italic text-[#B8860B]"
-                translationClassName="mt-2 text-xs leading-5 text-[#A9A398]"
+                contentClassName="font-mincho text-2xl font-bold leading-relaxed text-[rgb(var(--fp-gold-pale))]"
+                kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[rgb(var(--fp-gold-soft))]"
+                romajiClassName="mt-1 text-sm italic text-[rgb(var(--fp-gold))]"
+                translationClassName="mt-2 text-xs leading-5 text-[rgb(var(--fp-muted))]"
               >
                 {item.word}
               </JapaneseReading>
@@ -768,39 +768,39 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
       <section className="space-y-3">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
             TIPS KEHIDUPAN DI JEPANG
           </p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">
             Nama dan cara menyapa
           </h2>
         </div>
         <div className="grid gap-3 sm:grid-cols-2">
-          <article className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <h3 className="text-xs font-bold text-[#E7D2A1]">
+          <article className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+            <h3 className="text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
               Menggunakan さん
             </h3>
-            <p className="mt-2 text-xs leading-6 text-[#A9A398]">
+            <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]">
               さん diletakkan setelah nama orang sebagai sapaan sopan.
               Contohnya, ユイさん. Biasanya, jangan menambahkan さん pada
               nama sendiri ketika memperkenalkan diri.
             </p>
           </article>
-          <article className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <h3 className="text-xs font-bold text-[#E7D2A1]">
+          <article className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+            <h3 className="text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
               Nama asing dan katakana
             </h3>
-            <p className="mt-2 text-xs leading-6 text-[#A9A398]">
+            <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]">
               Nama dari bahasa lain sering ditulis menggunakan katakana.
               Ejaan dapat disesuaikan dengan bunyi nama, jadi penulisannya
               mungkin tidak sama persis dengan huruf Latin.
             </p>
           </article>
-          <article className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4 sm:col-span-2">
-            <h3 className="text-xs font-bold text-[#E7D2A1]">
+          <article className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4 sm:col-span-2">
+            <h3 className="text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
               Kalender Jepang
             </h3>
-            <p className="mt-2 text-xs leading-6 text-[#A9A398]">
+            <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]">
               Selain kalender masehi (<ruby>西暦<rt>せいれき</rt></ruby>),
               Jepang juga menggunakan kalender era
               (<ruby>和暦<rt>われき</rt></ruby>) pada beberapa dokumen. Perhatikan
@@ -810,17 +810,17 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
         </div>
       </section>
 
-      <section className="rounded-2xl border border-[#B8860B]/25 bg-gradient-to-br from-[#2B2118] to-[#191817] p-5 md:p-6">
+      <section className="rounded-2xl border border-[rgb(var(--fp-gold)/0.25)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] to-[rgb(var(--fp-bg))] p-5 md:p-6">
         <div className="flex items-center gap-2">
-          <CheckCircle2 size={18} className="text-[#D9B66D]" />
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">
+          <CheckCircle2 size={18} className="text-[rgb(var(--fp-gold-bright))]" />
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
             CEK TARGET KOMUNIKASI
           </p>
         </div>
-        <h2 className="mt-2 text-lg font-black text-[#F1EBDD]">
+        <h2 className="mt-2 text-lg font-black text-[rgb(var(--fp-gold-pale))]">
           Coba nilai kemampuanmu
         </h2>
-        <p className="mt-2 text-xs leading-6 text-[#B6B0A5]">
+        <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-text))]">
           Nilai kemampuanmu setelah mencoba dialog, kartu nama, dan formulir.
           ★☆☆ berarti sudah bisa tetapi masih perlu latihan, ★★☆ berarti
           sudah bisa, dan ★★★ berarti bisa dengan baik. Penilaian ini membantu melihat kemampuan komunikasi yang masih perlu dilatih.
@@ -831,8 +831,8 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
               key={canDo.id}
               className="rounded-xl border border-white/[0.07] bg-black/15 p-3"
             >
-              <p className="text-xs font-semibold leading-5 text-[#EAE6DD]">
-                <span className="mr-2 text-[#D9B66D]">0{index + 1}</span>
+              <p className="text-xs font-semibold leading-5 text-[rgb(var(--fp-gold-pale))]">
+                <span className="mr-2 text-[rgb(var(--fp-gold-bright))]">0{index + 1}</span>
                 {canDo.text}
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
@@ -854,8 +854,8 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
                       className={
                         "rounded-lg border px-3 py-2 text-[10px] font-semibold transition-colors " +
                         (selected
-                          ? "border-[#D6AD4F]/60 bg-[#B8860B]/15 text-[#F0D99F]"
-                          : "border-white/[0.08] bg-[#24221F] text-[#A3A099] hover:border-white/20 hover:text-[#EAE6DD]")
+                          ? "border-[rgb(var(--fp-gold-soft)/0.6)] bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-pale))]"
+                          : "border-white/[0.08] bg-[rgb(var(--fp-card-deep))] text-[rgb(var(--fp-muted))] hover:border-white/20 hover:text-[rgb(var(--fp-gold-pale))]")
                       }
                     >
                       <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{option.label}</JapaneseReading>
@@ -892,21 +892,21 @@ export default function IrodoriPemulaLessonThreeClient({ data }: { data: Irodori
 
           <Link
             href="/irodori/starter"
-            className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
+            className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-gold)/0.4)] hover:text-[rgb(var(--fp-gold-pale))]"
           >
             Daftar pelajaran
             <ArrowLeft size={15} className="rotate-180" />
           </Link>
         </div>
         {(!quizSubmitted || !nameTagSubmitted || !formSubmitted) && (
-          <p className="mt-2 text-[10px] text-[#817A73]">
+          <p className="mt-2 text-[10px] text-[rgb(var(--fp-muted))]">
             Selesaikan kuis situasi, dua latihan menulis, dan isi keempat
             penilaian target komunikasi untuk menyelesaikan pelajaran.
           </p>
         )}
       </section>
 
-      <p className="text-center text-[10px] leading-5 text-[#746F65]">
+      <p className="text-center text-[10px] leading-5 text-[rgb(var(--fp-dim))]">
         Materi dan dialog contoh disusun orisinal oleh Fude sebagai latihan
         komunikasi tingkat pemula.
       </p>

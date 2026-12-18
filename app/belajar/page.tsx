@@ -61,7 +61,7 @@ function MobileLearningBackControl({
       data-mobile-back-scope={desktopFixed ? "minna-lesson" : undefined}
       data-desktop-back={showOnDesktop ? "true" : undefined}
       data-fude-page-back=""
-      className={`pointer-events-none fixed left-5 top-5 z-[55] ${
+      className={`pointer-events-none fixed left-1 top-5 z-[55] ${
         desktopFixed
           ? "md:left-[max(1.25rem,calc(50vw-35.5rem))] md:top-6"
           : showOnDesktop
@@ -597,7 +597,7 @@ const playAudio = () => {
       <>
       <MobileLearningBackControl label="Beranda" href="/" showOnDesktop />
       <div className="space-y-8 pb-10 max-w-6xl mx-auto">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6 pt-10 md:pt-0">
           <div>
             <h2 className="text-3xl font-bold text-[#EAE6DD]">Peta Belajar 👋</h2>
             <p className="text-[#A3A099] text-sm mt-1">Pilih tingkat level untuk mulai belajar.</p>
@@ -640,7 +640,7 @@ const playAudio = () => {
         onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }}
       />
       <div className="space-y-8 pb-10">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6 pt-10 md:pt-0">
           <div className="flex items-center gap-4">
             <button onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }} className="fude-back-action fude-desktop-only-back hidden md:inline-flex"><ArrowLeft size={16} className="fude-back-action-icon" /><span>Kembali</span></button>
             <div>

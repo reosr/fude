@@ -888,6 +888,37 @@ html[data-fude-theme="kinpaku"] {
 
 
 
+
+/* Padanan --fude-* untuk kitsune, hasil konversi palet --fp-* */
+html[data-fude-theme="kitsune"] {
+  --fude-page-bg:#170F22;
+  --fude-surface:#21172E;
+  --fude-surface-deep:#1C1327;
+  --fude-surface-alt:#281C38;
+  --fude-text:#FBF6FD;
+  --fude-primary:#EB5230;
+  --fude-primary-strong:#BE3E27;
+  --fude-secondary:#BC92DB;
+  --fude-gradient-start:#582C3A;
+  --fude-gradient-mid:#EB5230;
+  --fude-gradient-end:#BC92DB;
+  --fude-orb-primary:#EB5230;
+  --fude-orb-secondary:#5E4C6C;
+  --fude-orb-tertiary:#BC92DB;
+  --fude-hero-glow:rgba(235,82,48,0.20);
+  --fude-secondary-glow:rgba(188,146,219,0.10);
+  --fude-hero-start:#191126;
+
+  --fude-surface-card:#21172E;
+  --fude-surface-nav:#1C1327;
+  --fude-surface-raised:#281C38;
+  --fude-border:#6A5070;
+  --fude-text-muted:#B4AAB7;
+  --fude-text-subtle:#8A808E;
+  --fude-pattern:rgba(188,146,219,0.10);
+}
+
+
 /* Shared back-button treatment across Fude learning sections. */
 .fude-back-action {
   display: inline-flex;
@@ -2436,4 +2467,15 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
 /* Hentikan semua animasi saat tab tidak aktif. */
 html[data-anim-paused="true"] * {
   animation-play-state: paused !important;
+}
+
+/* Backdrop WebGL Kosakata — ukuran kanvas agar tidak menyusut ke kiri atas. */
+.fude-backdrop-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  opacity: 0.55;
 }

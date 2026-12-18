@@ -5,6 +5,9 @@ type Orb = OrbFrameParams["orbs"][number];
 type Pt = { x: number; y: number; d: number };
 type StateFn = (o: Orb, t: number, w: number, h: number) => Pt;
 
+/** Ukuran kanvas relatif bingkai (260%), dipakai bersama SpiritOrbs supaya orbit dan glow tidak terpotong. */
+export const ORB_SPAN = 2.6;
+
 // Bentuk sprite (dipakai di fragment shader)
 const GLOW = 0, DISC = 1, HEART = 2, STAR = 3, RING = 4, TRAIL = 5;
 const STRIDE = 9; // x, y, u, v, r, g, b, a, shape
@@ -175,8 +178,8 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
   g.viewport(0, cv.height - ph, pw, ph);
   g.enable(g.SCISSOR_TEST);
   g.scissor(0, cv.height - ph, pw, ph);
-  // Kanvas membentang 190% bingkai: setengah lebarnya = w * 0.95 (satuan CSS px).
-  g.uniform2f(half, w * 0.95, h * 0.95);
+  // Setengah lebar kanvas dalam px CSS.
+  g.uniform2f(half, (w * ORB_SPAN) / 2, (h * ORB_SPAN) / 2);
 
   for (const [target, data] of [[back, backV], [front, frontV]] as const) {
     g.clear(g.COLOR_BUFFER_BIT);
