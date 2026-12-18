@@ -219,8 +219,21 @@ export default function LatihanKosakataPage() {
   const progressPct = ((index + (selected !== null ? 1 : 0)) / questions.length) * 100;
 
   return (
-    <div className="min-h-screen bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-text))] p-4 md:p-8">
-      <div className="mx-auto max-w-2xl">
+    <div className="relative min-h-screen overflow-hidden bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-text))] p-4 md:p-8">
+      <style>{`
+        @keyframes lvk-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+        @keyframes lvk-pop { 0% { transform: scale(.92); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+        @keyframes lvk-shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+        @keyframes lvk-glow { 0%,100% { box-shadow: 0 0 0 0 rgba(214,173,79,.35); } 50% { box-shadow: 0 0 24px 6px rgba(214,173,79,.18); } }
+        .lvk-blob { animation: lvk-float 6s ease-in-out infinite; }
+        .lvk-card { animation: lvk-pop .4s cubic-bezier(.22,1,.36,1) both; }
+        .lvk-shake { animation: lvk-shake .35s ease-in-out; }
+        .lvk-glow { animation: lvk-glow 2.4s ease-in-out infinite; }
+      `}</style>
+      <div className="pointer-events-none absolute -top-24 -left-24 h-72 w-72 rounded-full bg-[rgb(var(--fp-gold)/0.18)] blur-3xl lvk-blob" />
+      <div className="pointer-events-none absolute top-1/3 -right-24 h-80 w-80 rounded-full bg-[rgb(var(--fp-accent)/0.16)] blur-3xl lvk-blob" style={{ animationDelay: "1.2s" }} />
+      <div className="pointer-events-none absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-[rgb(var(--fp-gold-bright)/0.12)] blur-3xl lvk-blob" style={{ animationDelay: "2.4s" }} />
+      <div className="relative mx-auto max-w-2xl">
         <div className="mb-6 flex items-center justify-between">
           <Link href="/belajar" className="flex items-center gap-2 text-sm font-bold text-[rgb(var(--fp-dim))] hover:text-[rgb(var(--fp-text))]">
             <ArrowLeft size={16} /> Kembali
@@ -237,12 +250,12 @@ export default function LatihanKosakataPage() {
 
         <div className="mb-6 h-2 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-card-deep))]">
           <div
-            className="h-full rounded-full bg-[rgb(var(--fp-gold))] transition-all duration-500"
+            className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-gold-bright))] via-[rgb(var(--fp-gold))] to-[rgb(var(--fp-accent))] transition-all duration-500"
             style={{ width: `${progressPct}%` }}
           />
         </div>
 
-        <div className="rounded-3xl border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card))] p-6 md:p-8 shadow-xl">
+        <div className="lvk-card lvk-glow rounded-3xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card)/0.85)] p-6 md:p-8 shadow-2xl backdrop-blur-xl">
           <div className="mb-6 text-center">
             <p className="text-xs font-black tracking-[0.25em] text-[rgb(var(--fp-gold))] mb-2">
               SOAL {index + 1} / {questions.length}
@@ -274,7 +287,7 @@ export default function LatihanKosakataPage() {
               } else if (isCorrect) {
                 cls += "border-emerald-500 bg-emerald-500/20 text-emerald-200 scale-[1.01]";
               } else if (isSelected) {
-                cls += "border-rose-500 bg-rose-500/20 text-rose-200";
+                cls += "border-rose-500 bg-rose-500/20 text-rose-200 lvk-shake";
               } else {
                 cls += "border-[rgb(var(--fp-gold)/0.15)] bg-[rgb(var(--fp-card-deep))] opacity-60";
               }

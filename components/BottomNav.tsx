@@ -15,7 +15,6 @@ import {
   BookText,
   Check,
   Heart,
-  GraduationCap,
   Home,
   Languages,
   Layers,
@@ -74,7 +73,6 @@ const TABS: {
   { href: "/ungkapan-praktis", label: "Ungkapan Praktis", icon: MessagesSquare, order: "md:order-none", desktopOnly: true },
   { href: "/kosakata", label: "Kosakata", icon: BookText, order: "order-2 md:order-none" },
   { href: "/flashcard", label: "Flashcard", icon: Layers, order: "order-4 md:order-none" },
-  { href: "/latihan-kosakata", label: "Latihan Kosakata", icon: GraduationCap, order: "order-4 md:order-none" },
   { href: "/konjugasi", label: "Konjugasi", icon: BookA, order: "order-5 md:order-none" },
   { href: "/profil", label: "Profil", icon: User, order: "order-6 md:order-none" },
 ];
