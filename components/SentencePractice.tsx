@@ -1457,12 +1457,18 @@ export default function SentencePractice({
             : previous,
         );
       } else {
+        let detail = "AI tidak tersedia; diagnosis lokal ditampilkan.";
+        try {
+          const errorData = (await response.json()) as { error?: string };
+          if (errorData?.error) detail = "AI tidak tersedia (" + errorData.error + ").";
+        } catch {
+          // Abaikan body yang tidak bisa dibaca.
+        }
         setFeedback((previous) =>
           previous
             ? {
                 ...previous,
-                aiFeedback:
-                  "AI tidak tersedia; diagnosis lokal ditampilkan.",
+                aiFeedback: detail,
               }
             : previous,
         );
