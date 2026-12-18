@@ -2538,6 +2538,7 @@ function CuteFrame({
   tierIndex,
   className,
   compact,
+  innerBackground,
   overlay,
   stars,
   still,
@@ -2745,7 +2746,7 @@ function CuteFrame({
       {/* Latar dalam pastel, bukan hitam: tetap lembut di sekeliling foto. */}
       <div
         className="absolute overflow-hidden rounded-full"
-        style={{ inset: thickness, background: `radial-gradient(circle at 50% 35%, #fffafc, color-mix(in srgb, rgb(${c1}) 32%, white))` }}
+        style={{ inset: thickness, background: innerBackground }}
       >
         {children}
       </div>
@@ -2977,7 +2978,7 @@ export default function RankFrame({
       {/* Latar dalam terang (putih-emas), bukan hitam: tetap lembut di sekeliling foto. */}
       <div
         className="absolute overflow-hidden rounded-full"
-        style={{ inset: thickness, background: `radial-gradient(circle at 50% 35%, #fffdf6, color-mix(in srgb, rgb(${tier.color}) 28%, white))` }}
+        style={{ inset: thickness, background: innerBackground }}
       >
         {children}
       </div>
