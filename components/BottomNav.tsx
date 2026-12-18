@@ -448,29 +448,6 @@ export default function BottomNav() {
 
   useEffect(() => () => window.clearTimeout(hoverTimerRef.current), []);
 
-  // Di HP, bilah browser muncul/hilang saat scroll dan membuat dock naik-turun.
-  // Kunci posisi dock ke visual viewport agar tetap stabil.
-  const [dockBottom, setDockBottom] = useState(0);
-  useEffect(() => {
-    const update = () => {
-      const vv = window.visualViewport;
-      if (!vv) {
-        setDockBottom(0);
-        return;
-      }
-      const offset = Math.max(0, window.innerHeight - (vv.offsetTop + vv.height));
-      setDockBottom(offset);
-    };
-    update();
-    const vv = window.visualViewport;
-    vv?.addEventListener("resize", update);
-    window.addEventListener("resize", update);
-    return () => {
-      vv?.removeEventListener("resize", update);
-      window.removeEventListener("resize", update);
-    };
-  }, []);
-
   if (isJlptExamRoute) return null;
 
   const closeDock = () => {
@@ -559,10 +536,7 @@ export default function BottomNav() {
     ITEM + " order-last " + (open ? ITEM_ICON : ITEM_HIDDEN) + " " + (isOpen ? ITEM_ACTIVE : ITEM_IDLE);
 
   return (
-    <div
-      className="pointer-events-none fixed inset-x-0 z-[80] flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:pb-5"
-      style={{ bottom: dockBottom }}
-    >
+    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:pb-5">
       <style>{RING_GLOW_CSS}</style>
       <div
         ref={rootRef}
