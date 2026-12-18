@@ -504,12 +504,10 @@ void main(){
   float r = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(0.56, 0.72, 0.85) : 1.1)));
 
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
-  float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(mix(0.56, 0.5, tall), mix(0.64, 0.58, tall), mix(0.64, 0.58, tall)) : 1.2)));
+  float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(mix(0.9, 0.8, tall), mix(0.95, 0.85, tall), mix(0.95, 0.85, tall)) : 1.2)));
   // Light punya sayap dan sinar panjang: masknya lebih lebar supaya tidak terpotong.
   float mqMask = pick(smoothstep(1.35, 2.15, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.6, 2.2, mq));
   float mask = (1.0 - mqMask) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
-  // Pudar ke nol sebelum tepi atas kanvas / kartu, supaya puncak aura tidak terpotong lurus.
-  mask *= 1.0 - smoothstep(1.45, mix(2.3, 2.6, tall), q.y);
   float breath = 0.92 + 0.08 * sin(t * 2.3) + 0.04 * sin(t * 5.1 + 1.7);
 
   vec3 col;
