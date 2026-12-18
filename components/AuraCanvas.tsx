@@ -37,8 +37,8 @@ type Props = {
    */
   signature?: number;
   /**
-   * Indeks rank (0..13) untuk lapisan FX bergaya AAA (hanya tema dark): partikel GPU, shockwave surge,
-   * dan set-piece unik per rank (lihat aura-fx.ts). 0 = tanpa FX.
+   * Indeks rank (0..13) untuk lapisan FX bergaya AAA (tema dark, light, dan circle; cute tidak): partikel GPU, shockwave surge,
+   * dan set-piece unik per rank (lihat aura-fx.ts, tiap tema punya tabelnya sendiri). 0 = tanpa FX.
    */
   tier?: number;
   /** Kualitas FX 0..1. 1 = penuh, < 0.6 = ringan (tanpa set-piece berat, partikel dipangkas). Pakai ~0.4 untuk dock. */
@@ -1082,7 +1082,7 @@ function pass(ctx: WebGLRenderingContext, prog: Prog, to: Tgt | null, vp: [numbe
 /** Kekuatan bloom per tema. thr = batas terang yang ikut menyala; k1 = glow rapat; k2 = glow lebar; ca = pergeseran warna di tepi. */
 const BLOOM: Record<Theme, { thr: number; k1: number; k2: number; ca: number }> = {
   dark: { thr: 0.46, k1: 0.55, k2: 0.6, ca: 0.004 },
-  light: { thr: 0.62, k1: 0.34, k2: 0.5, ca: 0.003 },
+  light: { thr: 0.52, k1: 0.46, k2: 0.7, ca: 0.0035 },
   cute: { thr: 0.46, k1: 0.55, k2: 0.7, ca: 0.0015 },
   circle: { thr: 0.42, k1: 0.75, k2: 0.9, ca: 0.003 },
 };
@@ -1138,7 +1138,7 @@ export function renderAuraGL(size: number, f: AuraFrame): HTMLCanvasElement | nu
   if (!rig) {
     // Tanpa bloom (atau perangkat tidak mendukung): gambar langsung ke layar.
     pass(g, scene, null, screen, [], setScene);
-    if (f.kind === "dark" && f.tier > 0) drawFx(g, null, screen, f);
+    if (f.kind !== "cute" && f.tier > 0) drawFx(g, null, screen, f);
     return out;
   }
 
@@ -1146,7 +1146,7 @@ export function renderAuraGL(size: number, f: AuraFrame): HTMLCanvasElement | nu
   const { A, B, C, D, E } = rig;
   pass(g, scene, A, [0, 0, size, size], [], setScene);
   // Lapisan FX digambar ke tekstur yang sama SEBELUM bloom, jadi partikel dan shockwave ikut menyala.
-  if (f.kind === "dark" && f.tier > 0) drawFx(g, A.fbo, [0, 0, size, size], f);
+  if (f.kind !== "cute" && f.tier > 0) drawFx(g, A.fbo, [0, 0, size, size], f);
   pass(g, bright!, B, [0, 0, B.w, B.h], [A.tex], (u) => {
     g.uniform1i(u.tex, 0);
     g.uniform2f(u.px, 1 / size, 1 / size);
@@ -1233,9 +1233,9 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       const size = Math.max(1, Math.round(canvas.clientWidth * RES * getRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
-      const fxOn = g0.kind === "dark" && g0.tier > 0 && g0.fx > 0;
+      const fxOn = g0.kind !== "cute" && g0.tier > 0 && g0.fx > 0;
       // Denyut surge: api dasar dan bloom ikut "memompa" sesaat saat ledakan terjadi.
-      const pump = fxOn ? surgeEnv(fxClock, g0.tier) : 0;
+      const pump = fxOn ? surgeEnv(fxClock, g0.tier, g0.kind) : 0;
       const out = renderAuraGL(size, {
         rgb: cur.rgb,
         t: clock,
