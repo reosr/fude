@@ -99,11 +99,12 @@ export default function RootLayout({
                 <div className="fude-main-inner max-w-6xl mx-auto px-4 pt-16 pb-4 md:p-8">{children}</div>
               </main>
 
-              {/* DOCK NAVIGASI (HP + DESKTOP) */}
-              <Suspense fallback={null}>
-                <BottomNav />
-              </Suspense>
             </div>
+
+            {/* DOCK NAVIGASI (HP + DESKTOP) */}
+            <Suspense fallback={null}>
+              <BottomNav />
+            </Suspense>
 
             {/* Overlay reward berada di luar stacking context konten utama,
                 agar bisa menutupi kontrol global seperti tombol kembali dan audio speed. */}

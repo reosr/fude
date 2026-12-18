@@ -709,7 +709,7 @@ export default function BottomNav() {
           style={moving ? { backdropFilter: "none", WebkitBackdropFilter: "none" } : undefined}
           className={
             (moving ? "rf-still " : "") +
-            "flex items-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/85 p-1.5 ring-1 ring-inset ring-white/5 backdrop-blur-2xl backdrop-saturate-150 md:p-2 " +
+            "flex items-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 ring-1 ring-inset ring-white/5 md:backdrop-blur-2xl md:backdrop-saturate-150 md:p-2 " +
             "transition-[opacity,box-shadow] duration-300 motion-reduce:transition-none " +
             EASE +
             (open
