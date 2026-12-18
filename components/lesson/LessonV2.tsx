@@ -86,6 +86,8 @@ function topicLabel(g: LearningGrammarEntry, index: number): string {
     else topic = topic.slice(0, 31).replace(/\s+\S*$/, "").replace(/[\s,;:]+$/, "") + "…";
   }
   if (!topic) return `Materi ${index + 1}`;
+  // Ubah singkatan pola (V/N) menjadi istilah Indonesia yang lebih jelas.
+  topic = topic.replace(/\bV\b/g, "KK").replace(/\bN\b/g, "KB");
   return topic.charAt(0).toUpperCase() + topic.slice(1);
 }
 
