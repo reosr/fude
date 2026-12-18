@@ -24,9 +24,11 @@ void main() {
 const FS = `
 precision mediump float;
 varying vec2 vUv; varying vec4 vC; varying float vS;
+uniform float ph; // fase gerak (0..2π), dihitung di JS agar tidak kehilangan presisi
 void main() {
   float d = length(vUv), m;
-  if (vS < 0.5) m = pow(max(1.0 - d, 0.0), 1.7);
+  vec3 rgb = vC.rgb;
+  if (vS < 0.5) m = exp(-d * d * 3.5) * (1.0 - smoothstep(0.5, 1.0, d));
   else if (vS < 1.5) m = 1.0 - smoothstep(0.6, 1.0, d);
   else if (vS < 2.5) {
     vec2 q = vec2(vUv.x, 0.1 - vUv.y) * 1.3;
@@ -35,14 +37,23 @@ void main() {
   }
   else if (vS < 3.5) m = 1.0 - smoothstep(0.85, 1.05, sqrt(abs(vUv.x)) + sqrt(abs(vUv.y)));
   else if (vS < 4.5) m = (1.0 - smoothstep(0.92, 1.0, d)) * (0.25 + 0.75 * smoothstep(0.65, 0.9, d));
-  else m = 1.0 - vUv.x * vUv.x;
+  else {
+    // Pita energi: inti putih tipis, badan lembut, dan aliran yang bergerak di sepanjang ekor.
+    float edge = 1.0 - abs(vUv.x);
+    float flow = 0.78 + 0.22 * sin(vUv.y * 24.0 - ph + vUv.x * 2.5);
+    float core = pow(edge, 3.5);
+    m = pow(edge, 1.3) * flow;
+    rgb = mix(rgb, vec3(1.0), core * 0.85 * (1.0 - vUv.y));
+    m += core * 0.35;
+  }
   float a = vC.a * clamp(m, 0.0, 1.0);
-  gl_FragColor = vec4(vC.rgb * a, a);
+  gl_FragColor = vec4(rgb * a, a);
 }`;
 
 // Satu konteks WebGL untuk semua avatar: browser membatasi jumlah konteks aktif.
 let gl: WebGLRenderingContext | null = null;
 let half: WebGLUniformLocation | null = null;
+let phase: WebGLUniformLocation | null = null;
 let failed = false;
 
 function init(): WebGLRenderingContext | null {
@@ -68,6 +79,7 @@ function init(): WebGLRenderingContext | null {
     offset += size;
   }
   half = ctx.getUniformLocation(program, "half_");
+  phase = ctx.getUniformLocation(program, "ph");
   ctx.enable(ctx.BLEND);
   ctx.blendFunc(ctx.ONE, ctx.ONE_MINUS_SRC_ALPHA);
   ctx.canvas.addEventListener("webglcontextlost", () => { gl = null; });
@@ -85,22 +97,23 @@ function sprite(out: number[], x: number, y: number, r: number, c: RGB, a: numbe
   for (const [u, v] of CORNERS) vert(out, x + (u * cos - v * sin) * r, y + (u * sin + v * cos) * r, u, v, c, a, s);
 }
 
-function trail(layer: (d: number) => number[], pts: Pt[], r: number, from: RGB, to: RGB, alpha: number) {
+function trail(layer: (d: number) => number[], pts: Pt[], r: number, from: RGB, to: RGB, alpha: number, t: number) {
   const n = pts.length - 1;
   const edge = pts.map((p, k) => {
     const a = pts[Math.max(0, k - 1)], b = pts[Math.min(n, k + 1)];
     const dx = a.x - b.x, dy = a.y - b.y, len = Math.hypot(dx, dy) || 1;
     const u = k / n;
-    const hw = 0.6 * r * Math.pow(1 - u, 0.9) * (1 + 0.35 * p.d);
+    // Lebar mengecil ke ujung dan sedikit berdenyut seperti energi.
+    const hw = 0.8 * r * Math.pow(1 - u, 0.8) * (1 + 0.35 * p.d) * (1 + 0.18 * Math.sin(k * 0.8 - t * 9));
     const nx = (-dy / len) * hw, ny = (dx / len) * hw;
     const c = from.map((v, i) => v + (to[i] - v) * Math.min(1, u * 2.5)) as RGB;
-    return { l: [p.x + nx, p.y + ny], r: [p.x - nx, p.y - ny], c, a: alpha * Math.pow(1 - u, 1.3) };
+    return { l: [p.x + nx, p.y + ny], r: [p.x - nx, p.y - ny], c, u, a: alpha * Math.pow(1 - u, 1.3) };
   });
   for (let k = 0; k < n; k++) {
     const out = layer((pts[k].d + pts[k + 1].d) / 2), p = edge[k], q = edge[k + 1];
     for (const [e, side] of [[p, -1], [p, 1], [q, -1], [q, -1], [p, 1], [q, 1]] as const) {
       const xy = side < 0 ? e.l : e.r;
-      vert(out, xy[0], xy[1], side, 0, e.c, e.a, TRAIL);
+      vert(out, xy[0], xy[1], side, e.u, e.c, e.a, TRAIL);
     }
   }
 }
@@ -119,7 +132,7 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
   const backV: number[] = [], frontV: number[] = [];
   const layer = (d: number) => (d <= 0 ? backV : frontV);
   const scale = Math.max(0.3, Math.min(1.3, w / 164));
-  const N = compact ? 14 : 26;
+  const N = compact ? 14 : 32;
   const white: RGB = [255, 255, 255];
 
   if (kind === "dark") sprite(backV, 0, 0, w * 0.95, [12, 2, 22], 0.5 + 0.1 * Math.sin(t * 1.3), GLOW);
@@ -137,7 +150,9 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     const flick = 1 + 0.12 * Math.sin(t * 17 + o.phase * 3);
     const r = (kind === "cute" ? 10 : small ? 4 : 7.5) * scale * (1 + 0.38 * head.d);
 
-    trail(layer, pts, r, p.hot, col, kind === "dark" ? 0.75 : 0.45);
+    // Halo lebar di bawah ekor supaya jejaknya ikut menyala.
+    trail(layer, pts, r * 1.9, col, col, kind === "dark" ? 0.22 : 0.16, t);
+    trail(layer, pts, r, p.hot, col, kind === "dark" ? 0.85 : 0.6, t);
 
     if (!compact) {
       for (let j = 0; j < (small ? 2 : 6); j++) {
@@ -152,7 +167,12 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     }
 
     const out = layer(head.d);
-    sprite(out, head.x, head.y, r * 3.4, col, 0.55, GLOW);
+    // Glow berlapis: halo lebar berwarna + inti terang.
+    sprite(out, head.x, head.y, r * 4.6, col, 0.42, GLOW);
+    sprite(out, head.x, head.y, r * 2.8, col, 0.5, GLOW);
+    sprite(out, head.x, head.y, r * 2.2, p.hot, 0.6, GLOW);
+    // Pendar putih di pusat supaya tengahnya terasa panas.
+    sprite(out, head.x, head.y, r * 1.8, white, 0.45, GLOW);
     if (kind === "cute" && !o.accent) {
       const shape = o.flame ? HEART : STAR;
       const rot = o.flame ? Math.sin(t * 1.6 + o.phase) * 0.35 : t * 0.7 + o.phase;
@@ -165,6 +185,7 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     } else {
       sprite(out, head.x, head.y, r * 1.25 * flick, col, 0.9, DISC);
       sprite(out, head.x, head.y, r * 0.8 * flick, p.hot, 1, DISC);
+      sprite(out, head.x, head.y, r * 0.45 * flick, white, 0.95, DISC);
       if (kind === "light" && o.flame) sprite(out, head.x, head.y, r * 3, p.hot, 0.85, STAR, t * 0.8 + o.phase);
     }
   });
@@ -179,6 +200,7 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
   g.enable(g.SCISSOR_TEST);
   g.scissor(0, cv.height - ph, pw, ph);
   // Setengah lebar kanvas dalam px CSS.
+  g.uniform1f(phase, (t * 10) % (Math.PI * 2));
   g.uniform2f(half, (w * ORB_SPAN) / 2, (h * ORB_SPAN) / 2);
 
   for (const [target, data] of [[back, backV], [front, frontV]] as const) {

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
-import type { CSSProperties } from "react";
+import { BACK_BUTTON_POSITION } from "@/components/MobileBackButton";
 
 type BackButtonProps = {
   /** Tujuan tetap. Kosongkan untuk kembali ke halaman sebelumnya (router.back). */
@@ -20,11 +20,7 @@ type BackButtonProps = {
    * false: tombol ikut alur halaman seperti biasa (inline).
    */
   floating?: boolean;
-  /**
-   * Lebar kolom materi halaman (max-w-5xl = 64rem). Dipakai di layar lebar agar
-   * tombol ditaruh di gutter kiri, di luar kolom materi. Isi sesuai max-w halaman,
-   * mis. "72rem" untuk max-w-6xl.
-   */
+  /** Tidak dipakai lagi: posisi tombol sekarang sama di semua halaman. */
   contentWidth?: string;
 };
 
@@ -42,7 +38,6 @@ export default function BackButton({
   label = "Kembali",
   className = "",
   floating = true,
-  contentWidth = "64rem",
 }: BackButtonProps) {
   const router = useRouter();
   const classes = (
@@ -76,11 +71,7 @@ export default function BackButton({
   if (!floating) return button;
 
   return (
-    <div
-      style={{ "--fude-back-content": contentWidth } as CSSProperties}
-      data-fude-page-back
-      className="pointer-events-none fixed left-3 top-3 z-[55] 2xl:left-auto 2xl:top-6 2xl:right-[calc(50vw_+_var(--fude-back-content)_/_2_+_1rem)]"
-    >
+    <div data-fude-page-back className={BACK_BUTTON_POSITION}>
       <div className="pointer-events-auto">{button}</div>
     </div>
   );
