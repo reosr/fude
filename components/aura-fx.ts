@@ -49,6 +49,8 @@ export type FxTier = {
   pm2: [number, number, number, number];
   /** Warna partikel khusus (0..255). */
   cs: [number, number, number];
+  /** Hanya tema light: x = sayap cahaya (jumlah pasang 1-3), y = mandala (jumlah titik bintang), z = teratai, w = tombak cahaya. */
+  fd?: [number, number, number, number];
 };
 
 const T = (t: FxTier): FxTier => t;
@@ -84,6 +86,43 @@ export const FX_TIERS: FxTier[] = [
   T({ P: 4, fa: [1, 0.7, 0.35, 0], fb: [0, 0, 0, 0.55], fc: [0.3, 1, 0, 0], n: 640, sz: 0.03, stretch: 0.14, pm: [0.7, 1.0, 0.8, 0.2], spec: 0.6, shape: 1, specSz: 0.095, pm2: [1.0, 0.25, 2.8, 0.8], cs: [255, 172, 204] }),
 ];
 
+
+// ----------------------------------------------------------------------------------------------
+// FX sisi LIGHT (juga dipakai gaya CINCIN lewat theme "circle", tanpa mandala).
+// Satu kalimat per rank: apa yang baru dan tidak ada di rank di bawahnya.
+// ----------------------------------------------------------------------------------------------
+const NO: [number, number, number, number] = [0, 0, 0, 0];
+export const FX_TIERS_LIGHT: FxTier[] = [
+  // 0 Minarai: polos
+  T({ ...FX_TIERS[0] }),
+  // 1 Kenshi: debu perak melayang
+  T({ P: 8, fa: [0, 0.25, 0, 0], fb: NO, fc: NO, fd: NO, n: 30, sz: 0.024, stretch: 0.08, pm: [0.2, 0.6, 0.4, 0.15], spec: 0.4, shape: 4, specSz: 0.05, pm2: [0.15, 0.4, 0.6, 0.2], cs: [235, 245, 255] }),
+  // 2 Bushi: serbuk emas + sinar dewa lembut
+  T({ P: 8, fa: [0, 0.5, 0, 0], fb: NO, fc: NO, fd: NO, n: 54, sz: 0.026, stretch: 0.09, pm: [0.25, 0.8, 0.5, 0.15], spec: 0.4, shape: 4, specSz: 0.055, pm2: [0.2, 0.5, 0.8, 0.2], cs: [255, 215, 150] }),
+  // 3 Samurai: tombak cahaya meluncur dari cincin + denyut pertama
+  T({ P: 8, fa: [0.5, 0.3, 0, 0.4], fb: NO, fc: NO, fd: [0, 0, 0, 1], n: 84, sz: 0.026, stretch: 0.14, pm: [0.4, 1.0, 0.3, 0.14], spec: 0.35, shape: 3, specSz: 0.08, pm2: [0.4, 0.6, 1.2, 0.2], cs: [255, 205, 170] }),
+  // 4 Hatamoto: mandala heksagram berputar
+  T({ P: 8, fa: [0.6, 0.3, 0, 0.5], fb: NO, fc: NO, fd: [0, 6, 0, 0], n: 110, sz: 0.026, stretch: 0.12, pm: [0.4, 0.9, 0.5, 0.15], spec: 0.35, shape: 4, specSz: 0.06, pm2: [0.4, 0.6, 1.0, 0.2], cs: [225, 200, 255] }),
+  // 5 Daimyo: teratai cahaya mekar
+  T({ P: 8, fa: [0.65, 0.3, 0, 0], fb: NO, fc: NO, fd: [0, 6, 1, 0], n: 150, sz: 0.025, stretch: 0.1, pm: [0.4, 1.0, 0.8, 0.18], spec: 0.4, shape: 1, specSz: 0.085, pm2: [0.5, -0.3, 1.4, 0.5], cs: [190, 255, 225] }),
+  // 6 Shogun: sayap pertama + halo
+  T({ P: 5, fa: [0.8, 0.7, 0, 0.4], fb: [0, 0, 0, 0.6], fc: NO, fd: [1, 7, 0, 0], n: 200, sz: 0.027, stretch: 0.12, pm: [0.45, 1.2, 0.4, 0.15], spec: 0.4, shape: 6, specSz: 0.1, pm2: [0.3, -0.6, 0.9, 0.6], cs: [255, 235, 170] }),
+  // 7 Tenkaichi: galaksi emas di belakang sayap
+  T({ P: 5, fa: [0.8, 0.5, 0, 0.3], fb: [0, 0, 0, 0.9], fc: [0.6, 0, 0, 0], fd: [1, 8, 0, 0], n: 260, sz: 0.025, stretch: 0.12, pm: [0.5, 0.8, 1.0, 0.2], spec: 0.4, shape: 3, specSz: 0.09, pm2: [0.4, 0.5, 1.4, 0.25], cs: [255, 235, 190] }),
+  // 8 Hao: aurora (pilar) + dua pasang sayap
+  T({ P: 5, fa: [0.9, 0.5, 0, 0.5], fb: [0, 0, 0.8, 0], fc: NO, fd: [2, 9, 1, 0], n: 320, sz: 0.026, stretch: 0.12, pm: [0.5, 1.0, 0.6, 0.2], spec: 0.45, shape: 6, specSz: 0.1, pm2: [0.3, -0.7, 0.9, 0.6], cs: [225, 235, 255] }),
+  // 9 Ryujin: naga giok mengitari sayap
+  T({ P: 5, fa: [0.85, 0.4, 0, 0], fb: [1, 0, 0, 0], fc: NO, fd: [2, 10, 0, 0], n: 360, sz: 0.026, stretch: 0.14, pm: [0.6, 1.1, 1.2, 0.2], spec: 0.35, shape: 4, specSz: 0.065, pm2: [0.6, 0.6, 1.6, 0.2], cs: [190, 255, 225] }),
+  // 10 Mugen: lemniscate tak berbatas
+  T({ P: 4, fa: [0.9, 0.4, 0, 0], fb: [0, 1, 0, 0.5], fc: [0.5, 0, 0, 0], fd: [2, 12, 0, 1], n: 400, sz: 0.026, stretch: 0.14, pm: [0.6, 0.9, 1.0, 0.2], spec: 0.45, shape: 3, specSz: 0.095, pm2: [0.5, 0.5, 1.4, 0.3], cs: [255, 225, 250] }),
+  // 11 Tenjin: pilar langit + tiga pasang sayap
+  T({ P: 4, fa: [0.9, 0.5, 0, 0], fb: [0, 0, 1, 1], fc: NO, fd: [3, 14, 0, 0], n: 440, sz: 0.026, stretch: 0.12, pm: [0.45, 1.2, 0.3, 0.16], spec: 0.5, shape: 6, specSz: 0.105, pm2: [0.3, -0.7, 0.9, 0.6], cs: [245, 248, 255] }),
+  // 12 Kensei: pedang cahaya berputar + sabetan
+  T({ P: 4, fa: [1, 0.4, 0.8, 0], fb: NO, fc: [0, 0, 1, 0], fd: [3, 16, 0, 0], n: 500, sz: 0.028, stretch: 0.2, pm: [0.9, 0.9, 0.2, 0.15], spec: 0.4, shape: 2, specSz: 0.085, pm2: [1.5, 0.4, 0.2, 0.15], cs: [240, 244, 255] }),
+  // 13 Nihonjin (MAKS): matahari surgawi. Tiga pasang sayap + mandala 18 titik + teratai + tombak + halo + galaksi + hujan bulu emas
+  T({ P: 4, fa: [1, 0.45, 0, 0.35], fb: [0, 0, 0, 1], fc: NO, fd: [3, 18, 0, 0], n: 360, sz: 0.026, stretch: 0.14, pm: [0.7, 1.0, 0.8, 0.2], spec: 0.5, shape: 6, specSz: 0.085, pm2: [0.35, -0.8, 1.2, 0.7], cs: [255, 232, 160] }),
+];
+
 // ----------------------------------------------------------------------------------------------
 // Overlay fragment shader
 // ----------------------------------------------------------------------------------------------
@@ -99,7 +138,7 @@ precision mediump float;
 varying vec2 v;
 uniform vec3 c1, c2, c3;
 uniform float t, power, fxk, surgeP;
-uniform vec4 fa, fb, fc;
+uniform vec4 fa, fb, fc, fd;
 
 const float PI = 3.14159265;
 const float TAU = 6.2831853;
@@ -364,6 +403,112 @@ vec3 blades(float r, float ang, inout float dk){
   return mix(c2, vec3(1.0), 0.55) * I * 1.3 + c1 * glow * launch * 0.5;
 }
 
+// ---- LIGHT ----
+// SAYAP CAHAYA: bulu tiga lapis (primer, sekunder, penutup) yang mengipas dari pangkal di tepi cincin, mengepak pelan.
+// cover = tutupan sayap (0..1) supaya lapisan di belakangnya meredup.
+vec3 wingsFx(vec2 q, float r, float amt, out float cover){
+  cover = 0.0;
+  vec3 acc = vec3(0.0);
+  vec2 p = vec2(abs(q.x), q.y);
+  float rim = smoothstep(0.98, 1.08, r);
+  for (int i = 2; i >= 0; i--) {
+    float fi = float(i);
+    if (amt < fi + 0.5) continue;
+    float s = 1.25 - 0.3 * fi;
+    vec2 d = p - vec2(0.88, 0.32 - 0.34 * fi);
+    float len = length(d);
+    float flap = 0.07 * sin(t * 1.5 - fi * 0.9 - len * 1.2) + 0.03 * sin(t * 0.7 + fi);
+    float lo = -0.55 - 0.2 * fi;
+    float hi = 1.95 - 0.7 * fi;
+    float u = (atan(d.y, d.x) - flap - lo) / (hi - lo);
+    if (u < 0.0 || u > 1.0) continue;
+    for (int j = 0; j < 3; j++) {
+      float fj = float(j);
+      float N = 11.0 - 2.5 * fj;
+      float f = u * N + 0.5 * fj;
+      float lat = fract(f) - 0.5;
+      float uu = clamp((floor(f) + 0.5 - 0.5 * fj) / N, 0.0, 1.0);
+      float L = s * (1.2 - 0.48 * fj) * (0.5 + 0.5 * sin(3.14159 * (0.08 + 0.84 * (1.0 - uu))));
+      float g = len / max(L, 0.05);
+      float across = abs(lat) * 2.0;
+      float wf = sqrt(max(1.0 - pow(g, 6.0), 0.0));
+      float m = (1.0 - smoothstep(wf * 0.88, wf + 0.001, across)) * step(g, 1.0) * smoothstep(0.02, 0.1, len) * rim;
+      float edge = smoothstep(0.78, 1.0, across) * 0.55 + exp(-pow(g - 1.0, 2.0) / 0.003) * 0.6;
+      float rach = exp(-lat * lat * 260.0) * (0.45 - 0.2 * g);
+      float barb = 0.93 + 0.07 * sin(len * 70.0 + lat * 14.0);
+      vec3 col = mix(mix(c2, c3, 0.35), mix(c1, c2, 0.4), smoothstep(0.1, 0.9, g));
+      col = col * barb * (0.62 + 0.18 * fj) + mix(c3, vec3(1.0), 0.4) * (edge * 0.7 + rach * 0.6);
+      acc = mix(acc, col, m * 0.92);
+      cover = max(cover, m);
+    }
+  }
+  return acc * 1.1;
+}
+
+// MANDALA: bintang n titik (sisi dilompati k) dengan cincin ganda dan simpul yang berdenyut.
+vec3 mandalaFx(float r, float ang, float n){
+  float k = max(2.0, floor(n * 0.38));
+  float R = 1.52;
+  float sector = TAU / n;
+  float a = mod(ang - t * 0.05, sector);
+  vec2 pf = r * vec2(cos(a), sin(a));
+  float dmin = 9.0;
+  for (int j = -1; j <= 1; j++) {
+    float aj = float(j) * sector;
+    vec2 A = R * vec2(cos(aj), sin(aj));
+    vec2 B = R * vec2(cos(aj + k * sector), sin(aj + k * sector));
+    vec2 pa = pf - A;
+    vec2 ba = B - A;
+    float h = clamp(dot(pa, ba) / dot(ba, ba), 0.0, 1.0);
+    dmin = min(dmin, length(pa - ba * h));
+  }
+  float pulse = 0.65 + 0.35 * sin(t * 2.0 - r * 4.0 + ang * n * 0.5);
+  float line = (exp(-dmin * dmin / 0.00012) * 0.9 + exp(-dmin * dmin / 0.004) * 0.25) * pulse;
+  float rings = exp(-pow(r - R, 2.0) / 0.00018) * 0.8 + exp(-pow(r - R * 0.9, 2.0) / 0.00004) * 0.5;
+  vec2 n0 = pf - R * vec2(1.0, 0.0);
+  vec2 n1 = pf - R * vec2(cos(sector), sin(sector));
+  float node = exp(-dot(n0, n0) / 0.0016) + exp(-dot(n1, n1) / 0.0016);
+  return mix(c1, c3, 0.35) * (line + rings) + mix(c3, vec3(1.0), 0.6) * node * 1.4;
+}
+
+// TERATAI: dua lapis kelopak runcing yang mengembang di sekeliling cincin dan bernapas pelan.
+vec3 lotusFx(float r, float ang, float amt){
+  vec3 acc = vec3(0.0);
+  for (int l = 0; l < 2; l++) {
+    float fl = float(l);
+    float sector = TAU / 12.0;
+    float a = mod(ang + fl * sector * 0.5 + t * 0.03 * (1.0 - 2.0 * fl), sector) - sector * 0.5;
+    float x = r * cos(a) - 1.02;
+    float y = r * sin(a);
+    float Lp = (0.42 - 0.12 * fl) * (1.0 + 0.05 * sin(t * 1.2 + fl * 2.0));
+    float u = x / Lp;
+    if (u <= 0.0 || u >= 1.0) continue;
+    float w = 0.22 * (1.0 - fl * 0.2) * pow(sin(3.14159 * pow(u, 0.75)), 0.9);
+    float m = 1.0 - smoothstep(w * 0.9, w, abs(y));
+    float edge = exp(-pow(abs(y) - w, 2.0) / 0.00012);
+    float vein = exp(-y * y / 0.0005) * (1.0 - u * 0.5);
+    vec3 col = mix(mix(c3, vec3(1.0), 0.5), mix(c2, c1, u), smoothstep(0.1, 0.9, u));
+    acc = mix(acc, col * 0.9, m * 0.85) + c3 * edge * 0.7 + c3 * vein * 0.35 * m;
+  }
+  return acc * amt;
+}
+
+// TOMBAK CAHAYA: berkas tipis meluncur keluar dari cincin bergantian.
+vec3 lances(float r, float ang){
+  float N = 16.0;
+  float cell = (ang + t * 0.06) / TAU * N;
+  float id = floor(cell);
+  float lat = (fract(cell) - 0.5) * TAU / N * r;
+  float k = fract(t * 0.25 + hash(vec2(id, 2.0)));
+  float launch = smoothstep(0.0, 0.15, k) * (1.0 - smoothstep(0.55, 1.0, k));
+  float len = (0.35 + 0.5 * hash(vec2(id, 5.0))) * launch;
+  float along = r - 1.04;
+  float w = 0.03 * (1.0 - clamp(along / max(len, 0.01), 0.0, 1.0));
+  float m = step(0.0, along) * step(along, len);
+  float core = exp(-lat * lat / (w * w + 0.0001)) * m;
+  return (mix(c2, vec3(1.0), 0.5) * core * 1.3 + c1 * exp(-lat * lat / (w * w * 30.0 + 0.001)) * m * 0.25) * launch;
+}
+
 void main(){
   vec2 q = v * ${S} + vec2(0.0, ${L2});
   float r = length(q);
@@ -386,6 +531,20 @@ void main(){
   if (fc.z > 0.001) h += blades(r, ang, dk) * fc.z;
 
   h *= mask * power * fxk;
+  // Set-piece light: mandala, teratai, tombak, sayap. Masknya lebih lebar supaya ujung sayap tidak terpotong.
+  if (fd.x + fd.y + fd.z + fd.w > 0.001) {
+    float mk2 = (1.0 - smoothstep(2.0, 2.45, rr)) * (1.0 - smoothstep(0.86, 1.0, max(abs(v.x), abs(v.y)))) * smoothstep(0.9, 1.02, r);
+    vec3 hl = vec3(0.0);
+    if (fd.y > 0.5) hl += mandalaFx(r, ang, fd.y);
+    if (fd.z > 0.001) hl += lotusFx(r, ang, fd.z);
+    if (fd.w > 0.001) hl += lances(r, ang) * fd.w;
+    float cover = 0.0;
+    if (fd.x > 0.5) {
+      vec3 wc = wingsFx(q, r, fd.x, cover);
+      hl = hl * (1.0 - cover * 0.85) + wc;
+    }
+    h = h * (1.0 - cover * mk2 * 0.8) + hl * mk2 * power * fxk;
+  }
   vec3 tm = 1.0 - exp(-h * 1.25);
   float a = max(max(tm.r, max(tm.g, tm.b)), clamp(dk * mask * fxk * min(power, 1.0), 0.0, 0.88));
   gl_FragColor = vec4(tm, a);
@@ -561,6 +720,8 @@ export type FxFrame = {
   tier: number;
   /** 0..1: kualitas. < 0.6 mematikan set-piece berat dan memangkas partikel. */
   fx: number;
+  /** Tema: "dark" memakai FX_TIERS, "light" dan "circle" memakai FX_TIERS_LIGHT. */
+  kind?: string;
 };
 
 type Prog = { p: WebGLProgram; u: Record<string, WebGLUniformLocation | null> };
@@ -598,7 +759,7 @@ function prng(seed: number) {
 
 function initFx(g: WebGLRenderingContext): FxGL | null {
   if (cache.has(g)) return cache.get(g) ?? null;
-  const overlay = compile(g, FX_VS, FX_FS, ["p"], ["c1", "c2", "c3", "t", "power", "fxk", "surgeP", "fa", "fb", "fc"]);
+  const overlay = compile(g, FX_VS, FX_FS, ["p"], ["c1", "c2", "c3", "t", "power", "fxk", "surgeP", "fa", "fb", "fc", "fd"]);
   // Atribut 0 dibiarkan untuk segitiga layar penuh milik AuraCanvas, partikel pakai 1 dan 2.
   const part = compile(g, PT_VS, PT_FS, ["_unused", "sd", "cn"], ["t", "surgeP", "burst", "spec", "shape", "sz", "specSz", "stretch", "fxk", "pm", "pm2", "c1", "c2", "c3", "cs"]);
   const vbo = g.createBuffer();
@@ -625,8 +786,8 @@ function initFx(g: WebGLRenderingContext): FxGL | null {
 }
 
 /** 0..1: seberapa kuat denyut surge saat ini (dipakai untuk memompa kecerahan aura dasar dan bloom). */
-export function surgeEnv(tf: number, tier: number): number {
-  const c = FX_TIERS[tier];
+export function surgeEnv(tf: number, tier: number, kind?: string): number {
+  const c = (kind === "light" || kind === "circle" ? FX_TIERS_LIGHT : FX_TIERS)[tier];
   if (!c || c.fa[0] <= 0) return 0;
   const ub = (tf % c.P) / 1.6;
   if (ub >= 1) return 0;
@@ -640,7 +801,8 @@ const mul = (a: number[], k: number) => a.map((x) => x * k) as [number, number, 
  * Mengembalikan false kalau FX tidak tersedia (shader gagal dsb): aura dasar tetap tampil.
  */
 export function drawFx(g: WebGLRenderingContext, target: WebGLFramebuffer | null, vp: [number, number, number, number], f: FxFrame): boolean {
-  const cfg = FX_TIERS[f.tier];
+  const isLight = f.kind === "light" || f.kind === "circle";
+  const cfg = (isLight ? FX_TIERS_LIGHT : FX_TIERS)[f.tier];
   if (!cfg || f.tier <= 0 || f.fx <= 0) return false;
   const fx = initFx(g);
   if (!fx) return false;
@@ -649,6 +811,9 @@ export function drawFx(g: WebGLRenderingContext, target: WebGLFramebuffer | null
   const fa = mul(cfg.fa, 1);
   const fb = lite ? ([0, 0, 0, cfg.fb[3]] as [number, number, number, number]) : mul(cfg.fb, 1);
   const fc = lite ? ([0, cfg.fc[1], 0, 0] as [number, number, number, number]) : mul(cfg.fc, 1);
+  // Light: dock (lite) tanpa sayap/mandala; gaya cincin sudah punya lingkaran sihir sendiri, jadi tanpa mandala.
+  const fdBase = cfg.fd ?? [0, 0, 0, 0];
+  const fd = (lite ? [0, 0, 0, 0] : [fdBase[0], f.kind === "circle" ? 0 : fdBase[1], fdBase[2], fdBase[3]]) as [number, number, number, number];
   const [c1, c2, c3] = f.rgb;
   const tf = f.tf % 640;
 
@@ -665,12 +830,13 @@ export function drawFx(g: WebGLRenderingContext, target: WebGLFramebuffer | null
   g.uniform3f(o.u.c2, c2[0], c2[1], c2[2]);
   g.uniform3f(o.u.c3, c3[0], c3[1], c3[2]);
   g.uniform1f(o.u.t, tf);
-  g.uniform1f(o.u.power, Math.min(1.4, f.power));
+  g.uniform1f(o.u.power, Math.min(1.4, f.power) * (isLight ? 0.65 : 1));
   g.uniform1f(o.u.fxk, Math.min(1, f.fx));
   g.uniform1f(o.u.surgeP, cfg.P);
   g.uniform4f(o.u.fa, fa[0], fa[1], fa[2], fa[3]);
   g.uniform4f(o.u.fb, fb[0], fb[1], fb[2], fb[3]);
   g.uniform4f(o.u.fc, fc[0], fc[1], fc[2], fc[3]);
+  g.uniform4f(o.u.fd, fd[0], fd[1], fd[2], fd[3]);
   g.drawArrays(g.TRIANGLES, 0, 3);
 
   // 2. Partikel (aditif)
@@ -707,4 +873,3 @@ export function drawFx(g: WebGLRenderingContext, target: WebGLFramebuffer | null
   g.disable(g.BLEND);
   return true;
 }
-
