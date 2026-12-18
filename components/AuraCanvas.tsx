@@ -27,7 +27,7 @@ type Props = {
   grade?: number;
   /** Aura menjulang lebih tinggi ke atas (dipakai bingkai level tertinggi). */
   tall?: boolean;
-  /** Kekuatan bloom (0 = mati). Bawaan: dark 0.5, light 0.2, cute 0. */
+  /** Pengali bloom: 1 = bawaan tiap tema, 0 = mati. */
   bloom?: number;
 };
 
@@ -75,8 +75,42 @@ float cross4(vec2 d, float tw){
   return (arm * 0.8 + core) * (0.3 + 0.7 * tw * tw);
 }
 
+// Bara (dark): tiap partikel punya siklus hidup sendiri. Lahir dekat cincin putih-panas,
+// naik sambil berkelok, mengecil, mendingin ke warna dalam, lalu padam. Mengembalikan (terang, putih-panas).
+vec2 emberField(vec2 q){
+  float e = 0.0, heat = 0.0;
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float cols = 5.0 + fi * 3.0;
+    float id0 = floor(q.x * cols);
+    for (int k = 0; k < 2; k++) {
+      float fk = float(k);
+      float h = hash(vec2(id0 + fi * 13.7, fk * 7.1 + 3.3));
+      float h2 = hash(vec2(id0 * 1.7 + 5.1, fk + fi * 9.0));
+      float life = 2.4 + 2.4 * h2;
+      float cyc = t / life + h;
+      float u = fract(cyc);
+      float on = step(0.4, hash(vec2(id0 * 3.3 + fi * 5.0, fk * 2.0 + floor(cyc))));
+      float yy = 0.3 + u * (2.5 + fi * 0.4);
+      float jx = (h2 - 0.5) * 0.45 + sin(u * 6.0 + h * 6.28) * 0.16 * (0.3 + u);
+      vec2 pc = vec2((id0 + 0.5 + jx) / cols, yy);
+      float size = (0.026 + 0.02 * h) * (1.0 - 0.72 * u) * (1.0 - 0.28 * fi);
+      vec2 d = q - pc;
+      d.y *= 0.55;
+      float fade = smoothstep(0.0, 0.07, u) * pow(1.0 - u, 1.4);
+      float flick = 0.7 + 0.3 * sin(t * (8.0 + h * 10.0) + h * 30.0);
+      float dd = dot(d, d) / (size * size);
+      float m = (exp(-dd * 1.7) + exp(-dd * 0.12) * 0.22) * fade * flick * on;
+      e += m;
+      heat += m * (1.0 - u);
+    }
+  }
+  return vec2(e, clamp(heat / (e + 0.001), 0.0, 1.0));
+}
+
 // Aksesori melayang per tema. x = terang, y = seberapa putih.
 vec2 motes(vec2 q){
+  if (theme < 0.5) return emberField(q);
   float e = 0.0, wh = 0.0;
   for (int i = 0; i < 2; i++) {
     float fi = float(i);
@@ -467,12 +501,12 @@ vec3 haloCircle(vec2 q){
 void main(){
   // Satuan: 1.0 = jari-jari bingkai, pusat di tengah foto, y ke atas.
   vec2 q = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
-  float r = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(0.66, 0.72, 0.85) : 1.1)));
+  float r = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(0.56, 0.72, 0.85) : 1.1)));
 
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
-  float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? mix(0.64, 0.58, tall) : 1.2)));
+  float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(mix(0.9, 0.8, tall), mix(0.95, 0.85, tall), mix(0.95, 0.85, tall)) : 1.2)));
   // Light punya sayap dan sinar panjang: masknya lebih lebar supaya tidak terpotong.
-  float mqMask = pick(smoothstep(1.2, 1.85, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.6, 2.2, mq));
+  float mqMask = pick(smoothstep(1.35, 2.15, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.6, 2.2, mq));
   float mask = (1.0 - mqMask) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
   float breath = 0.92 + 0.08 * sin(t * 2.3) + 0.04 * sin(t * 5.1 + 1.7);
 
@@ -491,6 +525,42 @@ void main(){
     vec3 tm = 1.0 - exp(-hc * 1.1);
     a = max(tm.r, max(tm.g, tm.b));
     col = tm / (max(a, 0.001) * 1.25);
+  } else if (theme < 0.5) {
+    // Dark: api bertingkat suhu. Lidah api bertepi tegas, serat tipis yang melesat naik,
+    // inti panas di pangkal, dan ujung yang gelap berasap.
+    float rad = max(r - 0.85, 0.0);
+    float lift = smoothstep(-0.2, 1.0, q.y);
+    float fl = 0.92 + 0.08 * sin(t * 9.0 + q.x * 3.0) + 0.05 * sin(t * 17.0 + q.y * 5.0);
+    vec2 p = vec2(q.x * 1.15, q.y * 0.6 - t * 1.5);
+    float w1 = fbm(vec2(q.x * 1.3 + 3.1, q.y * 0.9 - t * 0.85)) - 0.5;
+    float w2 = fbm(vec2(q.x * 2.6 - 5.7, q.y * 1.7 - t * 1.9)) - 0.5;
+    vec2 pw = vec2(p.x + w1 * (0.7 + 1.5 * lift), p.y + w2 * 0.8);
+    float n1 = fbm4(pw);
+    float n2 = fbm4(pw * vec2(2.2, 1.6) + 9.2);
+    float field = n1 * 0.65 + n2 * 0.45;
+    float edge = 0.26 + rad * 0.36;
+    float dens = smoothstep(edge, edge + 0.15, field);
+    float core = smoothstep(edge + 0.10, edge + 0.34, field);
+    float fil = smoothstep(0.66, 0.92, noise(vec2(q.x * 10.0 + w1 * 5.0, q.y * 1.0 - t * 3.2))) * exp(-rad * 1.1) * lift;
+    float hotRoot = exp(-rad * 8.0) * (0.5 + 0.5 * n1);
+    float T = clamp(core * 0.5 + hotRoot * 0.42 + fil * 0.22, 0.0, 1.0);
+    float halo = exp(-rad * 3.4);
+    float I = (halo * 0.5 + dens * (0.62 + 0.5 * T) + fil * 0.6) * fl * breath * mask * power;
+    col = mix(c1 * 0.5, c1, smoothstep(0.0, 0.3, T));
+    col = mix(col, mix(c1, c2, 0.8), smoothstep(0.25, 0.55, T));
+    col = mix(col, mix(c3, vec3(1.0), 0.2), smoothstep(0.5, 0.82, T));
+    col = mix(col, vec3(1.0), smoothstep(0.88, 1.0, T) * 0.55);
+    float sm = smoothstep(0.45, 0.78, fbm(vec2(q.x * 2.4 + 7.0, q.y * 1.1 - t)));
+    col *= 1.0 - smoke * sm * smoothstep(0.15, 0.85, rad);
+    // Aura lebar di belakang api: pendar berlapis dan kerudung energi yang berputar pelan.
+    float ang = atan(q.y, q.x);
+    float wide = exp(-rad * 1.5) * (0.4 + 0.9 * n1);
+    float dome = exp(-pow(rad * 2.2, 2.0)) * (0.35 + 0.65 * n2);
+    float veil = pow(0.5 + 0.5 * sin(ang * 3.0 + rad * 5.0 - t * 0.9 + 2.0 * w1), 2.0) * exp(-rad * 1.3) * smoothstep(0.0, 0.25, rad);
+    float IA = (wide * 0.36 + dome * 0.3 + veil * 0.24) * breath * mask * power;
+    vec3 cA = mix(c1, c2, smoothstep(0.15, 0.95, noise(vec2(q.x * 1.0, q.y * 0.8 - t * 0.5))) * 0.8);
+    col = (col * I + cA * IA) / max(I + IA, 0.0001);
+    a = 1.0 - exp(-(I + IA) * 1.5);
   } else {
     float rad = max(r - 0.85, 0.0);
 
@@ -541,7 +611,7 @@ void main(){
     float pm = exp(-s * s) * smoothstep(-0.4, 0.5, q.y) * (1.0 - smoothstep(emTop - 0.7, emTop, q.y)) * mask;
     vec2 mt = motes(q);
     ea = clamp(mt.x * pm * embers, 0.0, 1.0);
-    vec3 base = theme < 0.5 ? mix(c3, vec3(1.0), 0.4) : (theme < 1.5 ? mix(c3, vec3(1.0), 0.5) : mix(c3, c2, 0.5));
+    vec3 base = theme < 0.5 ? mix(c1, c3, 0.6) : (theme < 1.5 ? mix(c3, vec3(1.0), 0.5) : mix(c3, c2, 0.5));
     em = mix(base, vec3(1.0), clamp(mt.y, 0.0, 1.0)) * ea;
   }
 
@@ -554,33 +624,264 @@ void main(){
   gl_FragColor = vec4(rgb, alpha);
 }`;
 
-// Satu konteks WebGL untuk semua aura.
+// ======================================================================
+// WebGL bersama + post-processing (bloom sungguhan)
+// Urutan: aura digambar ke tekstur A -> bagian terang diambil dan diperkecil (B)
+// -> di-blur -> diperkecil lagi dan di-blur lebih lebar (D,E) -> semua ditumpuk
+// di layar dengan sedikit pergeseran warna di tepi (chromatic) seperti lensa kamera.
+// ======================================================================
+const BRIGHT_FS = `
+precision mediump float;
+varying vec2 v;
+uniform sampler2D tex;
+uniform vec2 px;
+uniform float thr, knee;
+void main(){
+  vec2 uv = v * 0.5 + 0.5;
+  vec4 c = 0.25 * (texture2D(tex, uv + px * vec2(-1.0, -1.0)) + texture2D(tex, uv + px * vec2(1.0, -1.0))
+                 + texture2D(tex, uv + px * vec2(-1.0, 1.0)) + texture2D(tex, uv + px * vec2(1.0, 1.0)));
+  float l = max(c.r, max(c.g, c.b));
+  float soft = clamp(l - thr + knee, 0.0, 2.0 * knee);
+  soft = soft * soft / (4.0 * knee + 0.0001);
+  float k = max(soft, l - thr) / max(l, 0.0001);
+  gl_FragColor = c * k;
+}`;
+
+const BLUR_FS = `
+precision mediump float;
+varying vec2 v;
+uniform sampler2D tex;
+uniform vec2 dir;
+void main(){
+  vec2 uv = v * 0.5 + 0.5;
+  vec4 s = texture2D(tex, uv) * 0.2270270270;
+  s += (texture2D(tex, uv + dir * 1.3846153846) + texture2D(tex, uv - dir * 1.3846153846)) * 0.3162162162;
+  s += (texture2D(tex, uv + dir * 3.2307692308) + texture2D(tex, uv - dir * 3.2307692308)) * 0.0702702703;
+  gl_FragColor = s;
+}`;
+
+const COMP_FS = `
+precision mediump float;
+varying vec2 v;
+uniform sampler2D scene, b1, b2;
+uniform float k1, k2, ca;
+void main(){
+  vec2 uv = v * 0.5 + 0.5;
+  vec2 d = (uv - 0.5) * ca;
+  vec4 sr = texture2D(scene, uv - d);
+  vec4 sg = texture2D(scene, uv);
+  vec4 sb = texture2D(scene, uv + d);
+  vec3 s = vec3(sr.r, sg.g, sb.b);
+  float a = max(sg.a, max(sr.a, sb.a));
+  vec3 b = texture2D(b1, uv).rgb * k1 + texture2D(b2, uv).rgb * k2;
+  // Glow sedikit memutih di pusat supaya terasa panas, bukan sekadar warna yang diperbesar.
+  float bl = max(b.r, max(b.g, b.b));
+  b = mix(b, vec3(bl), 0.22);
+  vec3 rgb = s + b;
+  float alpha = clamp(a + bl * 0.9, 0.0, 1.0);
+  rgb = min(rgb, vec3(alpha));
+  gl_FragColor = vec4(rgb, alpha);
+}`;
+
+type Tgt = { tex: WebGLTexture; fbo: WebGLFramebuffer; w: number; h: number };
+type Rig = { A: Tgt; B: Tgt; C: Tgt; D: Tgt; E: Tgt };
+type Prog = { p: WebGLProgram; u: Record<string, WebGLUniformLocation | null> };
+type Progs = { scene: Prog; bright: Prog | null; blur: Prog | null; comp: Prog | null };
+
 let gl: WebGLRenderingContext | null = null;
 let failed = false;
-let loc: Record<string, WebGLUniformLocation | null> = {};
+let progs: Progs | null = null;
+const rigs = new Map<number, Rig>();
 
-function init() {
-  if (gl || failed) return gl;
-  const ctx = document.createElement("canvas").getContext("webgl");
-  if (!ctx) { failed = true; return null; }
-  const program = ctx.createProgram()!;
-  for (const [type, src] of [[ctx.VERTEX_SHADER, VS], [ctx.FRAGMENT_SHADER, FS]] as const) {
+function makeProg(ctx: WebGLRenderingContext, vs: string, fs: string, names: string[]): Prog | null {
+  const p = ctx.createProgram();
+  if (!p) return null;
+  for (const [type, src] of [[ctx.VERTEX_SHADER, vs], [ctx.FRAGMENT_SHADER, fs]] as const) {
     const sh = ctx.createShader(type)!;
     ctx.shaderSource(sh, src);
     ctx.compileShader(sh);
-    ctx.attachShader(program, sh);
+    if (!ctx.getShaderParameter(sh, ctx.COMPILE_STATUS)) {
+      console.warn("[AuraCanvas] shader gagal:", ctx.getShaderInfoLog(sh));
+      return null;
+    }
+    ctx.attachShader(p, sh);
   }
-  ctx.linkProgram(program);
-  if (!ctx.getProgramParameter(program, ctx.LINK_STATUS)) { failed = true; return null; }
-  ctx.useProgram(program);
+  ctx.bindAttribLocation(p, 0, "p");
+  ctx.linkProgram(p);
+  if (!ctx.getProgramParameter(p, ctx.LINK_STATUS)) return null;
+  return { p, u: Object.fromEntries(names.map((n) => [n, ctx.getUniformLocation(p, n)])) };
+}
+
+function init() {
+  if (gl || failed) return gl;
+  const ctx = document.createElement("canvas").getContext("webgl", { alpha: true, premultipliedAlpha: true, depth: false, stencil: false, antialias: false });
+  if (!ctx) { failed = true; return null; }
+  const scene = makeProg(ctx, VS, FS, ["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme", "grade", "tall"]);
+  if (!scene) { failed = true; return null; }
+  progs = {
+    scene,
+    bright: makeProg(ctx, VS, BRIGHT_FS, ["tex", "px", "thr", "knee"]),
+    blur: makeProg(ctx, VS, BLUR_FS, ["tex", "dir"]),
+    comp: makeProg(ctx, VS, COMP_FS, ["scene", "b1", "b2", "k1", "k2", "ca"]),
+  };
   ctx.bindBuffer(ctx.ARRAY_BUFFER, ctx.createBuffer());
   ctx.bufferData(ctx.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), ctx.STATIC_DRAW);
   ctx.enableVertexAttribArray(0);
   ctx.vertexAttribPointer(0, 2, ctx.FLOAT, false, 0, 0);
-  loc = Object.fromEntries(["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme", "grade", "tall"].map((n) => [n, ctx.getUniformLocation(program, n)]));
-  ctx.canvas.addEventListener("webglcontextlost", () => { gl = null; });
+  ctx.disable(ctx.BLEND);
+  ctx.canvas.addEventListener("webglcontextlost", (e) => {
+    e.preventDefault();
+    gl = null;
+    progs = null;
+    rigs.clear();
+  });
   gl = ctx;
   return gl;
+}
+
+function makeTarget(ctx: WebGLRenderingContext, w: number, h: number): Tgt | null {
+  const tex = ctx.createTexture();
+  const fbo = ctx.createFramebuffer();
+  if (!tex || !fbo) return null;
+  ctx.bindTexture(ctx.TEXTURE_2D, tex);
+  ctx.texImage2D(ctx.TEXTURE_2D, 0, ctx.RGBA, w, h, 0, ctx.RGBA, ctx.UNSIGNED_BYTE, null);
+  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_MIN_FILTER, ctx.LINEAR);
+  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_MAG_FILTER, ctx.LINEAR);
+  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_WRAP_S, ctx.CLAMP_TO_EDGE);
+  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_WRAP_T, ctx.CLAMP_TO_EDGE);
+  ctx.bindFramebuffer(ctx.FRAMEBUFFER, fbo);
+  ctx.framebufferTexture2D(ctx.FRAMEBUFFER, ctx.COLOR_ATTACHMENT0, ctx.TEXTURE_2D, tex, 0);
+  const ok = ctx.checkFramebufferStatus(ctx.FRAMEBUFFER) === ctx.FRAMEBUFFER_COMPLETE;
+  ctx.bindFramebuffer(ctx.FRAMEBUFFER, null);
+  ctx.bindTexture(ctx.TEXTURE_2D, null);
+  return ok ? { tex, fbo, w, h } : null;
+}
+
+function freeRig(ctx: WebGLRenderingContext, r: Rig) {
+  for (const t of [r.A, r.B, r.C, r.D, r.E]) {
+    ctx.deleteTexture(t.tex);
+    ctx.deleteFramebuffer(t.fbo);
+  }
+}
+
+function getRig(ctx: WebGLRenderingContext, size: number): Rig | null {
+  const known = rigs.get(size);
+  if (known) return known;
+  if (rigs.size >= 6) {
+    const oldest = rigs.keys().next().value as number;
+    freeRig(ctx, rigs.get(oldest)!);
+    rigs.delete(oldest);
+  }
+  const q = Math.max(8, Math.round(size / 4));
+  const e = Math.max(4, Math.round(size / 8));
+  const A = makeTarget(ctx, size, size);
+  const B = makeTarget(ctx, q, q);
+  const C = makeTarget(ctx, q, q);
+  const D = makeTarget(ctx, e, e);
+  const E = makeTarget(ctx, e, e);
+  if (!A || !B || !C || !D || !E) return null;
+  const rig = { A, B, C, D, E };
+  rigs.set(size, rig);
+  return rig;
+}
+
+function pass(ctx: WebGLRenderingContext, prog: Prog, to: Tgt | null, vp: [number, number, number, number], inputs: WebGLTexture[], set: (u: Prog["u"]) => void) {
+  ctx.bindFramebuffer(ctx.FRAMEBUFFER, to ? to.fbo : null);
+  ctx.viewport(vp[0], vp[1], vp[2], vp[3]);
+  ctx.useProgram(prog.p);
+  inputs.forEach((tx, i) => {
+    ctx.activeTexture(ctx.TEXTURE0 + i);
+    ctx.bindTexture(ctx.TEXTURE_2D, tx);
+  });
+  set(prog.u);
+  ctx.drawArrays(ctx.TRIANGLES, 0, 3);
+}
+
+/** Kekuatan bloom per tema. thr = batas terang yang ikut menyala; k1 = glow rapat; k2 = glow lebar; ca = pergeseran warna di tepi. */
+const BLOOM: Record<Theme, { thr: number; k1: number; k2: number; ca: number }> = {
+  dark: { thr: 0.46, k1: 0.55, k2: 0.6, ca: 0.004 },
+  light: { thr: 0.62, k1: 0.34, k2: 0.5, ca: 0.003 },
+  cute: { thr: 0.46, k1: 0.55, k2: 0.7, ca: 0.0015 },
+  circle: { thr: 0.42, k1: 0.75, k2: 0.9, ca: 0.003 },
+};
+
+export type AuraFrame = {
+  rgb: number[][];
+  t: number;
+  power: number;
+  smoke: number;
+  embers: number;
+  grade: number;
+  tall: boolean;
+  kind: Theme;
+  /** Pengali bloom: 1 = bawaan, 0 = mati. */
+  bloom: number;
+};
+
+/**
+ * Menggambar satu frame aura (dengan bloom) dan mengembalikan kanvas WebGL bersama.
+ * Gambarnya ada di pojok kiri-atas berukuran size x size. null = WebGL tidak tersedia.
+ */
+export function renderAuraGL(size: number, f: AuraFrame): HTMLCanvasElement | null {
+  const g = init();
+  if (!g || g.isContextLost() || !progs) return null;
+  const out = g.canvas as HTMLCanvasElement;
+  if (out.width < size || out.height < size) {
+    out.width = out.height = Math.max(out.width, out.height, size);
+  }
+  const { scene, bright, blur, comp } = progs;
+  const rig = f.bloom > 0 && bright && blur && comp ? getRig(g, size) : null;
+
+  const setScene = (u: Prog["u"]) => {
+    (["c1", "c2", "c3"] as const).forEach((n, i) => g.uniform3f(u[n], f.rgb[i][0], f.rgb[i][1], f.rgb[i][2]));
+    g.uniform1f(u.t, f.t % 640);
+    g.uniform1f(u.power, f.power);
+    g.uniform1f(u.smoke, f.smoke);
+    g.uniform1f(u.embers, f.embers);
+    g.uniform1f(u.grade, f.grade);
+    g.uniform1f(u.tall, f.tall ? 1 : 0);
+    g.uniform1f(u.theme, THEME_ID[f.kind]);
+  };
+  const screen: [number, number, number, number] = [0, out.height - size, size, size];
+
+  if (!rig) {
+    // Tanpa bloom (atau perangkat tidak mendukung): gambar langsung ke layar.
+    pass(g, scene, null, screen, [], setScene);
+    return out;
+  }
+
+  const bl = BLOOM[f.kind];
+  const { A, B, C, D, E } = rig;
+  pass(g, scene, A, [0, 0, size, size], [], setScene);
+  pass(g, bright!, B, [0, 0, B.w, B.h], [A.tex], (u) => {
+    g.uniform1i(u.tex, 0);
+    g.uniform2f(u.px, 1 / size, 1 / size);
+    g.uniform1f(u.thr, bl.thr);
+    g.uniform1f(u.knee, 0.18);
+  });
+  const blurPass = (from: Tgt, to: Tgt, dx: number, dy: number) =>
+    pass(g, blur!, to, [0, 0, to.w, to.h], [from.tex], (u) => {
+      g.uniform1i(u.tex, 0);
+      g.uniform2f(u.dir, dx / from.w, dy / from.h);
+    });
+  // Glow rapat (1/4 resolusi)
+  blurPass(B, C, 1, 0);
+  blurPass(C, B, 0, 1);
+  // Glow lebar (1/8 resolusi, dua kali blur supaya sangat halus)
+  blurPass(B, D, 1.5, 0);
+  blurPass(D, E, 0, 1.5);
+  blurPass(E, D, 1.5, 0);
+  blurPass(D, E, 0, 1.5);
+
+  pass(g, comp!, null, screen, [A.tex, B.tex, E.tex], (u) => {
+    g.uniform1i(u.scene, 0);
+    g.uniform1i(u.b1, 1);
+    g.uniform1i(u.b2, 2);
+    g.uniform1f(u.k1, bl.k1 * f.bloom);
+    g.uniform1f(u.k2, bl.k2 * f.bloom);
+    g.uniform1f(u.ca, bl.ca);
+  });
+  return out;
 }
 
 // Satu loop bersama, dibatasi sekitar 60 fps.
@@ -597,21 +898,13 @@ function loop(now: number) {
 
 const parse = (s: string) => s.split(",").map((n) => Number(n) / 255);
 
-/** Bloom murah: gambar aura diperkecil lalu diperbesar oleh browser, hasilnya blur yang menyala. */
-const BLOOM_DIV = 7;
-/** Bloom bawaan per tema. Cute dan light sudah terang/pastel, jadi bloom membuat warnanya pucat. */
-const DEFAULT_BLOOM: Record<Theme, number> = { dark: 0.5, light: 0.2, cute: 0, circle: 0 };
-
-export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom }: Props) {
+export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom = 1 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
-  const bloomRef = useRef<HTMLCanvasElement>(null);
-  const bloomAmt = bloom ?? DEFAULT_BLOOM[theme ?? (smoke > 0 ? "dark" : "light")];
-  const bloomLevel = useRef(bloomAmt);
-  bloomLevel.current = bloomAmt;
+  const kindNow: Theme = theme ?? (smoke > 0 ? "dark" : "light");
   // Nilai tujuan. Loop menggeser nilai yang tampil pelan-pelan ke sini,
   // jadi aura menyala bertahap dan ganti rank tidak "klik" mendadak.
-  const goal = useRef({ colors, strength, speed, smoke, embers, grade, tall, kind: theme ?? (smoke > 0 ? "dark" : "light") });
-  goal.current = { colors, strength, speed, smoke, embers, grade, tall, kind: theme ?? (smoke > 0 ? "dark" : "light") };
+  const goal = useRef({ colors, strength, speed, smoke, embers, grade, tall, kind: kindNow, bloom });
+  goal.current = { colors, strength, speed, smoke, embers, grade, tall, kind: kindNow, bloom };
 
   useEffect(() => {
     const canvas = ref.current;
@@ -643,44 +936,28 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       const size = Math.max(1, Math.round(canvas.clientWidth * RES * getRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
-      const g = init();
-      if (!g || g.isContextLost()) {
+      const out = renderAuraGL(size, {
+        rgb: cur.rgb,
+        t: clock,
+        power: cur.power,
+        smoke: cur.smoke,
+        embers: cur.embers,
+        grade: cur.grade,
+        tall: g0.tall,
+        kind: g0.kind as Theme,
+        // Bloom ikut menyala bertahap bersama aura, dan dikecilkan di rank tinggi supaya detail tidak hilang jadi putih.
+        bloom: (g0.bloom * Math.min(1, cur.power)) / Math.pow(Math.max(1, cur.power), 0.8),
+      });
+      if (!out) {
         // Cadangan tanpa WebGL: pendar diam.
         const glow = ctx.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2);
         glow.addColorStop(0.2, `rgba(${g0.colors[0]},${Math.min(1, cur.power * 0.6)})`);
         glow.addColorStop(0.6, `rgba(${g0.colors[0]},0)`);
         ctx.fillStyle = glow;
         ctx.fillRect(0, 0, size, size);
-        if (bloomRef.current) bloomRef.current.style.opacity = "0";
         return;
       }
-      const out = g.canvas as HTMLCanvasElement;
-      if (out.width < size || out.height < size) {
-        out.width = out.height = Math.max(out.width, out.height, size);
-      }
-      g.viewport(0, out.height - size, size, size);
-      (["c1", "c2", "c3"] as const).forEach((n, i) => g.uniform3f(loc[n], cur.rgb[i][0], cur.rgb[i][1], cur.rgb[i][2]));
-      g.uniform1f(loc.t, clock % 640);
-      g.uniform1f(loc.power, cur.power);
-      g.uniform1f(loc.smoke, cur.smoke);
-      g.uniform1f(loc.embers, cur.embers);
-      g.uniform1f(loc.grade, cur.grade);
-      g.uniform1f(loc.tall, g0.tall ? 1 : 0);
-      g.uniform1f(loc.theme, THEME_ID[g0.kind as Theme]);
-      g.drawArrays(g.TRIANGLES, 0, 3);
       ctx.drawImage(out, 0, 0, size, size, 0, 0, size, size);
-
-      // Bloom: salinan kecil dari aura; CSS memperbesarnya jadi halo lembut.
-      const bc = bloomRef.current;
-      const bctx = bc?.getContext("2d");
-      if (bc && bctx) {
-        const bs = Math.max(8, Math.round(size / BLOOM_DIV));
-        if (bc.width !== bs) bc.width = bc.height = bs;
-        bctx.clearRect(0, 0, bs, bs);
-        bctx.imageSmoothingQuality = "high";
-        bctx.drawImage(canvas, 0, 0, size, size, 0, 0, bs, bs);
-        bc.style.opacity = String(Math.min(1, bloomLevel.current * Math.min(1, cur.power)));
-      }
     };
 
     const run = (seconds: number) => {
@@ -703,16 +980,5 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
 
   const offset = `${-(SPAN - 1) * 50}%`;
   const box = { position: "absolute", left: offset, top: `${-(SPAN - 1) * 50 - LIFT * 100}%`, width: `${SPAN * 100}%`, height: `${SPAN * 100}%`, maxWidth: "none", pointerEvents: "none" } as const;
-  return (
-    <>
-      <canvas ref={ref} aria-hidden style={box} />
-      {bloomAmt > 0 && (
-        <canvas
-          ref={bloomRef}
-          aria-hidden
-          style={{ ...box, opacity: 0, mixBlendMode: "screen", filter: "brightness(1.5) contrast(1.3) saturate(1.2)" }}
-        />
-      )}
-    </>
-  );
+  return <canvas ref={ref} aria-hidden style={box} />;
 }
