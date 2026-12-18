@@ -2468,3 +2468,14 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
 html[data-anim-paused="true"] * {
   animation-play-state: paused !important;
 }
+
+/* Backdrop WebGL Kosakata — ukuran kanvas agar tidak menyusut ke kiri atas. */
+.fude-backdrop-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  opacity: 0.55;
+}
