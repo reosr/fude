@@ -156,7 +156,9 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     const out = layer(head.d);
     // Glow berlapis: halo lebar berwarna + inti terang.
     sprite(out, head.x, head.y, r * 6.5, col, 0.6, GLOW);
-    sprite(out, head.x, head.y, r * 3, p.hot, 0.7, GLOW);
+    sprite(out, head.x, head.y, r * 3, p.hot, 0.85, GLOW);
+    // Pendar putih di pusat supaya tengahnya terasa panas.
+    sprite(out, head.x, head.y, r * 1.8, white, 0.55, GLOW);
     if (kind === "cute" && !o.accent) {
       const shape = o.flame ? HEART : STAR;
       const rot = o.flame ? Math.sin(t * 1.6 + o.phase) * 0.35 : t * 0.7 + o.phase;
@@ -169,6 +171,7 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     } else {
       sprite(out, head.x, head.y, r * 1.25 * flick, col, 0.9, DISC);
       sprite(out, head.x, head.y, r * 0.8 * flick, p.hot, 1, DISC);
+      sprite(out, head.x, head.y, r * 0.45 * flick, white, 0.95, DISC);
       if (kind === "light" && o.flame) sprite(out, head.x, head.y, r * 3, p.hot, 0.85, STAR, t * 0.8 + o.phase);
     }
   });
