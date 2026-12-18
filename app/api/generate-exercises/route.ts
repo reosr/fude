@@ -126,9 +126,9 @@ function parseExercises(content: string): ExerciseOut[] | null {
   }
 }
 
-async function callGroq(system: string): Promise<ExerciseOut[] | null> {
+async function callGroq(system: string): Promise<{ result: ExerciseOut[] | null; status?: number }> {
   const key = process.env.GROQ_API_KEY;
-  if (!key) return null;
+  if (!key) return { result: null };
 
   try {
     const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
@@ -150,21 +150,21 @@ async function callGroq(system: string): Promise<ExerciseOut[] | null> {
       signal: AbortSignal.timeout(20000),
     });
 
-    if (!res.ok) return null;
+    if (!res.ok) return { result: null, status: res.status };
     const data = (await res.json()) as {
       choices?: Array<{ message?: { content?: string } }>;
     };
     const content = data.choices?.[0]?.message?.content;
-    if (typeof content !== "string") return null;
-    return parseExercises(content);
+    if (typeof content !== "string") return { result: null };
+    return { result: parseExercises(content) };
   } catch {
-    return null;
+    return { result: null };
   }
 }
 
-async function callGemini(system: string): Promise<ExerciseOut[] | null> {
+async function callGemini(system: string): Promise<{ result: ExerciseOut[] | null; status?: number }> {
   const key = process.env.GEMINI_API_KEY;
-  if (!key) return null;
+  if (!key) return { result: null };
 
   try {
     const res = await fetch(
@@ -184,15 +184,15 @@ async function callGemini(system: string): Promise<ExerciseOut[] | null> {
       },
     );
 
-    if (!res.ok) return null;
+    if (!res.ok) return { result: null, status: res.status };
     const data = (await res.json()) as {
       candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
     };
     const content = data.candidates?.[0]?.content?.parts?.[0]?.text;
-    if (typeof content !== "string") return null;
-    return parseExercises(content);
+    if (typeof content !== "string") return { result: null };
+    return { result: parseExercises(content) };
   } catch {
-    return null;
+    return { result: null };
   }
 }
 
@@ -254,15 +254,16 @@ export async function POST(request: Request) {
     return jsonError(503, "NO_API_KEY");
   }
 
-  let exercises = await callGroq(system);
+  const groq = await callGroq(system);
+  let exercises = groq.result;
   let source = "ai-groq";
   if (!exercises) {
-    exercises = await callGemini(system);
+    const gemini = await callGemini(system);
+    exercises = gemini.result;
     source = "ai-gemini";
-  }
-
-  if (!exercises) {
-    return jsonError(503, "AI_PROVIDERS_FAILED");
+    if (!exercises) {
+      return jsonError(503, "AI_PROVIDERS_FAILED (groq:" + (groq.status ?? "err") + ",gemini:" + (gemini.status ?? "err") + ")");
+    }
   }
 
   cache.set(cacheKey, { exercises, savedAt: Date.now() });

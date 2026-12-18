@@ -93,9 +93,9 @@ const SYSTEM_PROMPT =
   "If incorrect, explain briefly in Indonesian and give one corrected Japanese sentence. " +
   'Return JSON only: {"correct": boolean, "feedback": string, "suggested": string}.';
 
-async function callGroq(input: GradeRequest): Promise<GradeResult | null> {
+async function callGroq(input: GradeRequest): Promise<{ result: GradeResult | null; status?: number }> {
   const key = process.env.GROQ_API_KEY;
-  if (!key) return null;
+  if (!key) return { result: null };
 
   try {
     const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
@@ -117,29 +117,29 @@ async function callGroq(input: GradeRequest): Promise<GradeResult | null> {
       signal: AbortSignal.timeout(15000),
     });
 
-    if (!res.ok) return null;
+    if (!res.ok) return { result: null, status: res.status };
     const data = (await res.json()) as {
       choices?: Array<{ message?: { content?: string } }>;
     };
     const content = data.choices?.[0]?.message?.content;
-    if (typeof content !== "string") return null;
+    if (typeof content !== "string") return { result: null };
     const parsed = JSON.parse(content) as {
       correct?: unknown;
       feedback?: unknown;
       suggested?: unknown;
     };
-    if (typeof parsed.correct !== "boolean") return null;
+    if (typeof parsed.correct !== "boolean") return { result: null };
     const feedback = typeof parsed.feedback === "string" ? parsed.feedback.trim() : "";
     const suggested = typeof parsed.suggested === "string" ? parsed.suggested.trim() : undefined;
-    return { correct: parsed.correct, feedback: feedback || "Hasil pemeriksaan AI.", suggested };
+    return { result: { correct: parsed.correct, feedback: feedback || "Hasil pemeriksaan AI.", suggested } };
   } catch {
-    return null;
+    return { result: null };
   }
 }
 
-async function callGemini(input: GradeRequest): Promise<GradeResult | null> {
+async function callGemini(input: GradeRequest): Promise<{ result: GradeResult | null; status?: number }> {
   const key = process.env.GEMINI_API_KEY;
-  if (!key) return null;
+  if (!key) return { result: null };
 
   const prompt = SYSTEM_PROMPT + "\n\n" + buildPrompt(input);
 
@@ -161,23 +161,23 @@ async function callGemini(input: GradeRequest): Promise<GradeResult | null> {
       },
     );
 
-    if (!res.ok) return null;
+    if (!res.ok) return { result: null, status: res.status };
     const data = (await res.json()) as {
       candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
     };
     const content = data.candidates?.[0]?.content?.parts?.[0]?.text;
-    if (typeof content !== "string") return null;
+    if (typeof content !== "string") return { result: null };
     const parsed = JSON.parse(content) as {
       correct?: unknown;
       feedback?: unknown;
       suggested?: unknown;
     };
-    if (typeof parsed.correct !== "boolean") return null;
+    if (typeof parsed.correct !== "boolean") return { result: null };
     const feedback = typeof parsed.feedback === "string" ? parsed.feedback.trim() : "";
     const suggested = typeof parsed.suggested === "string" ? parsed.suggested.trim() : undefined;
-    return { correct: parsed.correct, feedback: feedback || "Hasil pemeriksaan AI.", suggested };
+    return { result: { correct: parsed.correct, feedback: feedback || "Hasil pemeriksaan AI.", suggested } };
   } catch {
-    return null;
+    return { result: null };
   }
 }
 
@@ -233,15 +233,20 @@ export async function POST(request: Request) {
     return jsonError(503, "NO_API_KEY");
   }
 
-  let result = await callGroq(input);
+  const groq = await callGroq(input);
+  let result = groq.result;
   let source = "ai-groq";
+  let groqStatus = groq.status;
   if (!result) {
-    result = await callGemini(input);
+    const gemini = await callGemini(input);
+    result = gemini.result;
     source = "ai-gemini";
-  }
-
-  if (!result) {
-    return jsonError(503, "AI_PROVIDERS_FAILED");
+    if (!result) {
+      return jsonError(
+        503,
+        "AI_PROVIDERS_FAILED (groq:" + (groqStatus ?? "err") + ",gemini:" + (gemini.status ?? "err") + ")",
+      );
+    }
   }
 
   cache.set(key, { result, savedAt: Date.now() });
