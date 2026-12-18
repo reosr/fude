@@ -508,6 +508,8 @@ void main(){
   // Light punya sayap dan sinar panjang: masknya lebih lebar supaya tidak terpotong.
   float mqMask = pick(smoothstep(1.35, 2.15, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.6, 2.2, mq));
   float mask = (1.0 - mqMask) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
+  // Pudar ke nol sebelum tepi atas kanvas / kartu, supaya puncak aura tidak terpotong lurus.
+  mask *= 1.0 - smoothstep(1.45, mix(2.3, 2.6, tall), q.y);
   float breath = 0.92 + 0.08 * sin(t * 2.3) + 0.04 * sin(t * 5.1 + 1.7);
 
   vec3 col;
