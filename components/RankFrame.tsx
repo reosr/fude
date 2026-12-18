@@ -8,7 +8,11 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
+<<<<<<< HEAD
 import { RANKS, getRankForLevel } from "@/lib/gamification";
+=======
+import { RANKS, getRankForLevel, getFudeProfile, saveFudeProfile, PROFILE_UPDATED_EVENT, type FudeProfile } from "@/lib/gamification";
+>>>>>>> 43865f8c24b076449b93e59465259f20c97e647a
 import SpiritOrbs from "@/components/SpiritOrbs";
 import AuraCanvas from "@/components/AuraCanvas";
 
@@ -1520,27 +1524,89 @@ export type RankTierChoice = "auto" | number;
 
 const TIER_KEY = "fude-rank-tier";
 const TIER_EVENT = "fude-rank-tier-change";
-const VARIANT_KEY = "fude-rank-variant";
-const VARIANT_EVENT = "fude-rank-variant-change";
 
-function readTierChoice(): RankTierChoice {
+function tierStorageKey(side: RankSide): string {
+  return `fude-rank-tier-${side}`;
+}
+
+function tierProfileField(side: RankSide): "rankTierChoiceLight" | "rankTierChoiceDark" | "rankTierChoiceCute" {
+  if (side === "dark") return "rankTierChoiceDark";
+  if (side === "cute") return "rankTierChoiceCute";
+  return "rankTierChoiceLight";
+}
+
+function readTierChoiceForSide(side: RankSide): RankTierChoice {
   try {
+<<<<<<< HEAD
     const raw = window.localStorage.getItem(TIER_KEY);
     if (raw === null || raw === "auto") return "auto";
+=======
+    const profile = getFudeProfile();
+    const field = tierProfileField(side);
+    const value = profile[field];
+    if (value === "auto") return "auto";
+    if (typeof value === "number" && Number.isInteger(value) && value >= 0) {
+      return value;
+    }
+    // Legacy global fallback.
+    if (
+      profile.rankTierChoice === "auto" ||
+      (typeof profile.rankTierChoice === "number" &&
+        Number.isInteger(profile.rankTierChoice) &&
+        profile.rankTierChoice >= 0)
+    ) {
+      return profile.rankTierChoice;
+    }
+  } catch {
+    // Fall back to local storage below.
+  }
+  try {
+    const raw = window.localStorage.getItem(tierStorageKey(side));
+    if (raw === null || raw === "auto") {
+      // Legacy global key fallback.
+      const globalRaw = window.localStorage.getItem(TIER_KEY);
+      if (globalRaw === null || globalRaw === "auto") return "auto";
+      const value = Number(globalRaw);
+      return Number.isInteger(value) && value >= 0 ? value : "auto";
+    }
+>>>>>>> 43865f8c24b076449b93e59465259f20c97e647a
     const value = Number(raw);
     return Number.isInteger(value) && value >= 0 ? value : "auto";
   } catch {
     return "auto";
   }
 }
+const VARIANT_KEY = "fude-rank-variant";
+const VARIANT_EVENT = "fude-rank-variant-change";
 
-export function setRankTierChoice(choice: RankTierChoice) {
+function readTierChoice(): RankTierChoice {
+  let side: RankSide = "light";
   try {
-    if (choice === "auto") window.localStorage.removeItem(TIER_KEY);
-    else window.localStorage.setItem(TIER_KEY, String(Math.max(0, Math.floor(choice))));
+    side = readSide();
+  } catch {
+    side = "light";
+  }
+  return readTierChoiceForSide(side);
+}
+
+export function setRankTierChoice(choice: RankTierChoice, side?: RankSide) {
+  const activeSide = side ?? readSide();
+  const storageKey = tierStorageKey(activeSide);
+  const profileField = tierProfileField(activeSide);
+  try {
+    if (choice === "auto") window.localStorage.removeItem(storageKey);
+    else window.localStorage.setItem(storageKey, String(Math.max(0, Math.floor(choice))));
   } catch {
     // penyimpanan tidak tersedia: pilihan hanya berlaku sampai halaman dimuat ulang
   }
+<<<<<<< HEAD
+=======
+  try {
+    saveFudeProfile({ [profileField]: choice } as Partial<FudeProfile>);
+  } catch {
+    // Profil belum bisa disimpan; pilihan tetap tersimpan lokal.
+  }
+>>>>>>> 43865f8c24b076449b93e59465259f20c97e647a
   window.dispatchEvent(new Event(TIER_EVENT));
 }
 

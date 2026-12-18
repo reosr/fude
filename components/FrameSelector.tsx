@@ -182,7 +182,7 @@ export default function FrameSelector({ level }: { level: number }) {
               <Toggle active={animateAll} onClick={() => setAnimateAll((value) => !value)}>
                 GERAK SEMUA
               </Toggle>
-              <Toggle active={choice === "auto"} onClick={() => setRankTierChoice("auto")}>
+              <Toggle active={choice === "auto"} onClick={() => setRankTierChoice("auto", side)}>
                 OTOMATIS
               </Toggle>
             </div>
@@ -205,7 +205,7 @@ export default function FrameSelector({ level }: { level: number }) {
                       ? `Pasang aura ${rank.name}`
                       : `${rank.name} masih terkunci, butuh level ${rank.from}`
                   }
-                  onClick={() => setRankTierChoice(index)}
+                  onClick={() => setRankTierChoice(index, side)}
                   onMouseEnter={() => setHovered(index)}
                   onMouseLeave={() => setHovered((current) => (current === index ? null : current))}
                   className={

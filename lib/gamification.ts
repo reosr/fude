@@ -120,7 +120,11 @@ export interface FudeProfile {
   rankSide?: "light" | "dark" | "cute";
   rankVariant?: "ring" | "aura";
   rankDockDetail?: "simple" | "full";
+  // Pilihan aura yang dipasang, per sisi (tema). Tetap ada rankTierChoice lama untuk kompatibilitas.
   rankTierChoice?: "auto" | number;
+  rankTierChoiceLight?: "auto" | number;
+  rankTierChoiceDark?: "auto" | number;
+  rankTierChoiceCute?: "auto" | number;
 }
 
 export interface LevelInfo {
@@ -166,6 +170,9 @@ export const DEFAULT_PROFILE: FudeProfile = {
   rankVariant: "ring",
   rankDockDetail: "simple",
   rankTierChoice: "auto",
+  rankTierChoiceLight: "auto",
+  rankTierChoiceDark: "auto",
+  rankTierChoiceCute: "auto",
 };
 
 // =====================================================
@@ -1750,16 +1757,25 @@ function readRankDockDetailPreference(value: unknown): "simple" | "full" {
   return "simple";
 }
 
-function readRankTierChoicePreference(value: unknown): "auto" | number {
+function readRankTierChoicePreference(value: unknown, storageKey: string = "fude-rank-tier"): "auto" | number {
   if (value === "auto") return "auto";
   if (typeof value === "number" && Number.isInteger(value) && value >= 0) {
     return value;
   }
   try {
-    const legacy = localStorage.getItem("fude-rank-tier");
-    if (legacy === null || legacy === "auto") return "auto";
-    const numberValue = Number(legacy);
-    if (Number.isInteger(numberValue) && numberValue >= 0) return numberValue;
+    const legacy = localStorage.getItem(storageKey);
+    if (legacy !== null && legacy !== "auto") {
+      const numberValue = Number(legacy);
+      if (Number.isInteger(numberValue) && numberValue >= 0) return numberValue;
+    }
+    // Fallback to global legacy key for side-specific reads.
+    if (storageKey !== "fude-rank-tier") {
+      const globalLegacy = localStorage.getItem("fude-rank-tier");
+      if (globalLegacy !== null && globalLegacy !== "auto") {
+        const numberValue = Number(globalLegacy);
+        if (Number.isInteger(numberValue) && numberValue >= 0) return numberValue;
+      }
+    }
   } catch {
     // Ignore storage errors.
   }
@@ -1848,6 +1864,18 @@ export function getFudeProfile(): FudeProfile {
       rankVariant: readRankVariantPreference(parsed.rankVariant),
       rankDockDetail: readRankDockDetailPreference(parsed.rankDockDetail),
       rankTierChoice: readRankTierChoicePreference(parsed.rankTierChoice),
+      rankTierChoiceLight: readRankTierChoicePreference(
+        parsed.rankTierChoiceLight ?? parsed.rankTierChoice,
+        "fude-rank-tier-light"
+      ),
+      rankTierChoiceDark: readRankTierChoicePreference(
+        parsed.rankTierChoiceDark ?? parsed.rankTierChoice,
+        "fude-rank-tier-dark"
+      ),
+      rankTierChoiceCute: readRankTierChoicePreference(
+        parsed.rankTierChoiceCute ?? parsed.rankTierChoice,
+        "fude-rank-tier-cute"
+      ),
     };
   } catch {
     return DEFAULT_PROFILE;
