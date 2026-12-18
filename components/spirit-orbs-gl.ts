@@ -232,8 +232,8 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
 
     // Halo lebar di bawah ekor supaya jejaknya ikut menyala.
     const pearl = light && !o.flame ? 0.75 : 1;
-    trail(layer, pts, r * 1.9, col, col, (kind === "dark" ? 0.22 : light ? 0.26 : 0.16) * pearl, t);
-    trail(layer, pts, r, p.hot, col, (kind === "dark" ? 0.85 : light ? 0.85 : 0.6) * pearl, t);
+    trail(layer, pts, r * 1.9, col, col, (kind === "dark" ? 0.22 : light ? 0.14 : 0.16) * pearl, t);
+    trail(layer, pts, r, p.hot, col, (kind === "dark" ? 0.85 : light ? 0.6 : 0.6) * pearl, t);
 
     // Debu bintang yang berkelip di sepanjang jejak (light).
     if (light && !compact) {
@@ -285,7 +285,7 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
     sprite(out, head.x, head.y, r * 2.8, col, 0.5, GLOW);
     sprite(out, head.x, head.y, r * 2.2, p.hot, 0.6, GLOW);
     // Pendar putih di pusat supaya tengahnya terasa panas.
-    if (kind !== "cute") sprite(out, head.x, head.y, r * 1.8, white, 0.45, GLOW);
+    if (kind !== "cute") sprite(out, head.x, head.y, r * 1.8, white, light ? 0.25 : 0.45, GLOW);
     if (kind === "cute" && !o.accent) {
       const shape = o.flame ? HEART : STAR;
       const rot = o.flame ? Math.sin(t * 1.6 + o.phase) * 0.35 : t * 0.7 + o.phase;
@@ -302,7 +302,7 @@ export function renderOrbsGL(back: CanvasRenderingContext2D, front: CanvasRender
       if (light) {
         // Kilau lensa memanjang + cincin prisma: kepala orb terasa seperti bintang yang menyilaukan.
         const sway = Math.sin(t * 0.5 + o.phase) * 0.35;
-        sprite(out, head.x, head.y, r * (o.flame ? 5.4 : 3.4) * (0.88 + 0.12 * flick), p.hot, 0.95, FLARE, sway);
+        sprite(out, head.x, head.y, r * (o.flame ? 4.2 : 2.6) * (0.88 + 0.12 * flick), col, 0.7, FLARE, sway);
         if (o.flame) sprite(out, head.x, head.y, r * 3, p.hot, 0.85, STAR, t * 0.8 + o.phase);
         if (i % 3 === 0) sprite(out, head.x, head.y, r * 2.7, col, 0.7, PRISM);
       }

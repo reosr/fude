@@ -1082,7 +1082,7 @@ function pass(ctx: WebGLRenderingContext, prog: Prog, to: Tgt | null, vp: [numbe
 /** Kekuatan bloom per tema. thr = batas terang yang ikut menyala; k1 = glow rapat; k2 = glow lebar; ca = pergeseran warna di tepi. */
 const BLOOM: Record<Theme, { thr: number; k1: number; k2: number; ca: number }> = {
   dark: { thr: 0.46, k1: 0.55, k2: 0.6, ca: 0.004 },
-  light: { thr: 0.52, k1: 0.46, k2: 0.7, ca: 0.0035 },
+  light: { thr: 0.62, k1: 0.34, k2: 0.5, ca: 0.003 },
   cute: { thr: 0.46, k1: 0.55, k2: 0.7, ca: 0.0015 },
   circle: { thr: 0.42, k1: 0.75, k2: 0.9, ca: 0.003 },
 };
