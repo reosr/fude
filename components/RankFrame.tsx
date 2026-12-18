@@ -677,8 +677,8 @@ const obsidian = (c: string, a: string) =>
 const DARK_LOOKS: DarkLook[] = [
   // 0 Minarai: grafit polos
   { color: "120,112,140", accent: "170,160,200", hot: "210,205,230", thickness: [1.5, 3], glow: 0, layers: [], streaks: 0, embers: 0, reach: 1, bolts: 0, corona: 0, glint: null, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 0, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
-  // 1 Kenshi (lv 3): kabut bulan perak-lavender yang masih tipis, plus satu permata kecil mulai mengorbit
-  { color: "168,172,225", accent: "215,220,255", hot: "248,249,255", thickness: RING_THIN, glow: 0.55, layers: [L("c", "tight", 0.03, 0.007, 1, 15, 0.7), L("k", "tight", 0.03, 0.008, 2, 17, 0.45)], streaks: 0, embers: 0, reach: 0.8, bolts: 0, corona: 0.42, glint: 5, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 1, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
+  // 1 Kenshi (lv 3): kabut indigo-baja redup yang masih kecil, plus satu permata kecil mulai mengorbit
+  { color: "104,112,190", accent: "150,160,230", hot: "214,220,250", thickness: RING_THIN, glow: 0.55, layers: [L("c", "tight", 0.03, 0.007, 1, 15, 0.7), L("k", "tight", 0.03, 0.008, 2, 17, 0.45)], streaks: 0, embers: 0, reach: 0.8, bolts: 0, corona: 0.42, glint: 5, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 1, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
   // 2 Bushi (lv 6): hijau racun, dua serpihan kristal mulai mengorbit
   { color: "60,205,95", accent: "200,255,120", hot: "238,255,205", thickness: RING_THIN, glow: 0.7, layers: [L("c", "tight", 0.03, 0.008, 3, 11, 0.8), L("a", "tight", 0.05, 0.006, 5, 8, 0.4), L("k", "tight", 0.03, 0.008, 4, 12, 0.55)], streaks: 0, embers: 3, reach: 0.9, bolts: 0, corona: 0.5, glint: 5, orbs: 0, rings: 0, ticks: false, pulse: false, flicker: false, shards: 2, arcs: 0, sigil: null, glyphs: 0, horns: 0, wings: 0, prism: false, crown: null },
   // 3 Samurai (lv 10): merah darah, lingkaran sihir segitiga muncul
@@ -936,6 +936,8 @@ const TICK_MASK = "radial-gradient(circle closest-side, transparent 90%, #000 91
 
 /** Indeks tingkat -> kode ciri khas AuraCanvas (1 = api pecah, 2 = petir, 3 = gerhana). */
 const DARK_SIGNATURE: Record<number, number> = { 8: 1, 12: 2, 13: 3 };
+/** Kekuatan aura dark per rank. Mulai kecil di Kenshi lalu naik bertahap ke 1.25 (rank atas tetap seperti sebelumnya). */
+const DARK_AURA_POWER = [0, 0.3, 0.45, 0.6, 0.72, 0.82, 0.92, 1.0, 1.06, 1.12, 1.17, 1.21, 1.24, 1.25];
 
 function DarkFrame({
   tierIndex,
@@ -1106,7 +1108,7 @@ function DarkFrame({
 
         {/* Aura naik (WebGL) */}
         {look.layers.length > 0 && (
-          <AuraCanvas colors={[c, a, hot]} strength={Math.min(1.25, 0.5 + g * 0.35)} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} signature={FX_SIGNATURE ? (DARK_SIGNATURE[tierIndex] ?? 0) : 0} />
+          <AuraCanvas colors={[c, a, hot]} strength={DARK_AURA_POWER[tierIndex] ?? 1.25} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} signature={FX_SIGNATURE ? (DARK_SIGNATURE[tierIndex] ?? 0) : 0} />
         )}
 
         {/* Tanduk (rank atas) */}
