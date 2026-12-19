@@ -272,8 +272,13 @@ float tickRing(float r, float ang, float rad, float thick, float count, float sp
 // Lingkaran sihir: tiga pita konsentris (dalam: garis + gerigi, tengah & luar: pita rune)
 // dengan warna putih-emas terang. Makin tinggi rank, makin banyak pita yang menyala.
 vec3 magicCircle(float r, float ang, float g){
-  vec3 goldW = mix(vec3(1.0, 0.95, 0.82), c3, 0.22);
-  vec3 white = vec3(1.0);
+  // Emas dan merah terang: warna bergeser antara emas dan merah menurut sudut dan radius,
+  // supaya lingkaran jelas terpisah dari pusaran putih di belakangnya.
+  vec3 gold = vec3(1.0, 0.72, 0.1);
+  vec3 red = vec3(1.0, 0.12, 0.06);
+  float gr = 0.5 + 0.5 * sin(ang * 3.0 + r * 9.0 - t * 0.5);
+  vec3 goldW = mix(red, gold, gr);
+  vec3 white = vec3(1.0, 0.85, 0.35);
   float flow = 0.6 + 0.4 * pow(0.5 + 0.5 * cos(ang - t * 1.4), 2.0);
   float glow = exp(-pow((r - 1.3) / 0.34, 2.0)) * 0.22;
   float sLine = 0.0;
@@ -296,7 +301,7 @@ vec3 magicCircle(float r, float ang, float g){
 
   // Kilau berjalan di sepanjang cincin
   vec3 col = goldW * sLine * (0.62 + 0.38 * flow)
-           + mix(goldW, white, 0.55) * sRune * (0.72 + 0.28 * flow);
+           + mix(goldW, white, 0.3) * sRune * (0.72 + 0.28 * flow);
   col += goldW * glow * (0.55 + 0.45 * smoothstep(0.0, 0.6, g));
   return col;
 }
