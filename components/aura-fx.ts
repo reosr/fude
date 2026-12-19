@@ -343,9 +343,7 @@ vec3 galaxy(vec2 q, float r0, float ang, float gw){
   vec2 pp = r * vec2(cos(a2), sin(a2));
   float dust = smoothstep(0.35, 0.8, fbm(pp * 1.9 + 4.0));
   // Mulai tepat dari tepi cincin avatar (muncul dari baliknya), lalu memudar ke luar.
-  // Versi besar harus sudah pudar sebelum tepi kanvas (r0 ~ 2.2), kalau tidak terpotong kotak.
-  float outer = gw > 0.0 ? 1.0 - smoothstep(1.25, 2.05, r0) : 1.0 - smoothstep(1.9, 2.4, r);
-  float fall = exp(-max(r - 1.0, 0.0) * 0.8) * smoothstep(0.98, 1.12, r0) * outer;
+  float fall = exp(-max(r - 1.0, 0.0) * 0.8) * smoothstep(0.98, 1.12, r0) * (1.0 - smoothstep(1.9, 2.4, r));
   vec2 gp = pp * 9.0;
   vec2 id = floor(gp);
   vec2 f = fract(gp) - 0.5;
@@ -413,7 +411,8 @@ void main(){
   float r = length(q);
   float ang = atan(q.y, q.x);
   float rr = length(vec2(q.x, q.y * (q.y > 0.0 ? 0.88 : 1.14)));
-  float mask = (1.0 - smoothstep(1.8, 2.42, rr)) * (1.0 - smoothstep(0.86, 1.0, max(abs(v.x), abs(v.y)))) * smoothstep(0.9, 1.02, r);
+  float gM = 1.0 + 0.4 * fc.w;
+  float mask = (1.0 - smoothstep(1.8 * gM, 2.42 * gM, rr)) * (1.0 - smoothstep(0.86, 1.0, max(abs(v.x), abs(v.y)))) * smoothstep(0.9, 1.02, r);
   vec3 h = vec3(0.0);
   float dk = 0.0;
 
