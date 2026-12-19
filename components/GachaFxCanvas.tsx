@@ -20,9 +20,12 @@ import { startChargeSfx, playBurstSfx, chargeBeatTimes } from "@/lib/gacha-sfx";
  *   3+  tirai aurora, cincin prisma pelangi, kelopak
  *   4+  petir (juga saat charge), korona bergerigi
  *   5   matahari penuh, mandala cahaya, serangan kedua pada +0,9 s
+ * v8: TEROWONGAN TORII 3D (raymarching SDF, bukan relik bola): terowongan gerbang torii di atas air dengan pantulan.
+ *   Gerbang = 1 (common) .. 6 (legendary), tumbuh dari air terjauh dulu, cahaya berlari menyusuri terowongan,
+ *   lentera kertas di rare+, kilat beruntun saat burst sambil kamera menerobos gerbang. Legendary: matahari terbit di ujung.
  * v7 (tambahan): riak lantai (semua rarity, 1..4 gelombang), serpihan orbit elips (rare+), lingkaran lantai
  *   berperspektif saat charge dan burst (epic+), garis kecepatan manga (epic+), pita heliks melilit pilar (mythic+),
- *   gerhana + cincin berlian di akhir charge dan hujan aksara emas saat burst (legendary).
+ *   matahari terbit di akhir charge dan hujan aksara emas saat burst (legendary).
  * POST memakai tonemap yang menjaga warna rarity (hanya inti yang memutih) plus titik hitam dan kurva kontras.
  *
  * PIPELINE: SCENE (HDR prosedural) -> PARTIKEL (~3000, dihitung di GPU) -> BLOOM 5 level -> COMPOSITE
@@ -152,6 +155,99 @@ float corona(float r, float ang, float R, float n, float rot, float amp, float w
   return line + fill;
 }
 
+// ===== TORII 3D (raymarching SDF): terowongan gerbang torii di atas air =====
+// Jumlah gerbang = 1 (common) .. 6 (legendary). Rare+ menggantung lentera kertas di tiap gerbang.
+// Gerbang tumbuh dari permukaan air (terjauh dulu), cahaya berlari menyusuri terowongan, pantulan di air.
+float sdBox(vec3 p, vec3 b){ vec3 d = abs(p) - b; return length(max(d, 0.0)) + min(max(d.x, max(d.y, d.z)), 0.0); }
+float sdCapY(vec3 p, float h, float r){ p.y -= clamp(p.y, -h, h); return length(p) - r; }
+float sdEllip(vec3 p, vec3 r){ float k0 = length(p / r); float k1 = length(p / (r * r)); return k0 * (k0 - 1.0) / max(k1, 0.0001); }
+const float GSP = 2.6;
+const float WATER_Y = -1.3;
+// x = jarak, y = bahan (0 tiang, 1 kasagi/shimaki, 2 nuki, 3 lentera)
+vec2 gateSd(vec3 p, float lan){
+  float dP = sdCapY(vec3(abs(p.x) - 1.55 + p.y * 0.04, p.y + 0.175, p.z), 1.025, 0.1);
+  float dKs = sdBox(vec3(p.x, p.y - 1.1 - 0.16 * pow(abs(p.x) / 2.4, 2.0), p.z), vec3(2.4, 0.1, 0.16));
+  float dSh = sdBox(vec3(p.x, p.y - 0.93, p.z), vec3(2.05, 0.07, 0.13));
+  float dN = sdBox(vec3(p.x, p.y - 0.62, p.z), vec3(1.7, 0.07, 0.07));
+  float dG = sdBox(vec3(p.x, p.y - 0.78, p.z), vec3(0.1, 0.1, 0.06));
+  vec2 res = vec2(dP, 0.0);
+  float dK = min(dKs, dSh);
+  if (dK < res.x) res = vec2(dK, 1.0);
+  float dNn = min(dN, dG);
+  if (dNn < res.x) res = vec2(dNn, 2.0);
+  if (lan > 0.5) {
+    float dL = sdEllip(p - vec3(0.0, 0.2, 0.0), vec3(0.2, 0.32, 0.2));
+    if (dL < res.x) res = vec2(dL, 3.0);
+  }
+  return res;
+}
+vec2 gatesMap(vec3 p, float n, float kk, float lan){
+  float id = clamp(floor(-p.z / GSP + 0.5), 0.0, n - 1.0);
+  float st = (n - 1.0 - id) / n * 0.55;
+  float s = max(smoothstep(st, st + 0.25, kk), 0.02);
+  vec3 lp = vec3(p.x / s, (p.y - WATER_Y) / s + WATER_Y, (p.z + id * GSP) / s);
+  vec2 d = gateSd(lp, lan);
+  return vec2(d.x * s, d.y);
+}
+vec2 traceG(vec3 ro, vec3 rd, float tmax, float n, float kk, float lan, int steps){
+  float tt = 0.0;
+  for (int i = 0; i < 48; i++) {
+    if (i >= steps) break;
+    vec2 h = gatesMap(ro + rd * tt, n, kk, lan);
+    if (h.x < 0.0025 * (1.0 + tt * 0.15)) return vec2(tt, h.y);
+    tt += h.x * 0.8;
+    if (tt > tmax) break;
+  }
+  return vec2(-1.0, 0.0);
+}
+// bt < 0 saat charge. e = energi charge (0..1), pls = denyut taiko.
+vec3 shadeG(vec3 p, vec3 rd, float mat, float n, float kk, float lan, vec3 A, float e, float pls, float bt){
+  vec3 W = vec3(1.0, 0.96, 0.9);
+  vec2 ee = vec2(1.0, -1.0) * 0.004;
+  vec3 nrm = normalize(ee.xyy * gatesMap(p + ee.xyy, n, kk, lan).x + ee.yyx * gatesMap(p + ee.yyx, n, kk, lan).x +
+                       ee.yxy * gatesMap(p + ee.yxy, n, kk, lan).x + ee.xxx * gatesMap(p + ee.xxx, n, kk, lan).x);
+  float id = clamp(floor(-p.z / GSP + 0.5), 0.0, n - 1.0);
+  float nv = max(dot(nrm, -rd), 0.0);
+  float rim = pow(1.0 - nv, 2.5);
+  float dif = max(dot(nrm, normalize(vec3(-0.4, 0.7, 0.5))), 0.0);
+  vec3 lacquer = mix(vec3(0.5, 0.03, 0.03), A * 0.5, 0.45);
+  vec3 base = mat < 0.5 ? lacquer : (mat < 1.5 ? vec3(0.03, 0.03, 0.04) : lacquer * 0.8);
+  vec3 col = base * (0.05 + 0.7 * dif);
+  float run = bt < 0.0 ? 0.9 * exp(-pow(id - (1.0 - fract(t * (0.5 + e))) * n, 2.0)) : 0.0;
+  float flash = bt >= 0.0 ? 3.0 * exp(-pow((bt - (n - 1.0 - id) * 0.06) * 7.0, 2.0)) : 0.0;
+  float heat = 0.22 + 1.4 * e + pls * 0.6 + run + flash + (bt >= 0.0 ? 0.35 : 0.0);
+  vec3 em = mix(A, W, 0.35);
+  float below = smoothstep(0.5, -1.3, p.y) * 0.5;
+  col += em * (rim * 1.3 + below) * heat * (mat > 0.5 && mat < 1.5 ? 0.8 : 1.0);
+  if (mat > 2.5) {
+    float band = 0.75 + 0.25 * sin(p.y * 38.0);
+    col = mix(A, W, 0.3 + 0.3 * e) * band * (1.1 + 1.4 * e + pls + flash) * (0.7 + 0.3 * nv);
+  }
+  return col;
+}
+vec4 toriiScene(vec2 lp, float n, float kk, float lan, vec3 A, float e, float pls, float bt, float dolly){
+  vec3 ro = vec3(sin(t * 0.3) * 0.05, 0.25, 3.4 - dolly);
+  vec3 rd = normalize(vec3(lp, -3.6));
+  float tw = rd.y < -0.0005 ? (WATER_Y - ro.y) / rd.y : 100000.0;
+  vec2 hg = traceG(ro, rd, min(tw, 40.0), n, kk, lan, 44);
+  if (hg.x > 0.0) return vec4(shadeG(ro + rd * hg.x, rd, hg.y, n, kk, lan, A, e, pls, bt), 1.0);
+  if (tw < 60.0) {
+    vec3 pw = ro + rd * tw;
+    vec2 wp = pw.xz * 1.6 + vec2(t * 0.15, 0.0);
+    float r0 = fbm(wp);
+    vec3 wn = normalize(vec3((fbm(wp + vec2(0.5, 0.0)) - r0) * 0.9, 1.0, (fbm(wp + vec2(0.0, 0.5)) - r0) * 0.9));
+    vec3 rr = reflect(rd, wn);
+    float fr = 0.25 + 0.75 * pow(1.0 - max(dot(-rd, wn), 0.0), 3.0);
+    vec3 refl = vec3(0.0);
+    vec3 ro2 = pw + wn * 0.02;
+    vec2 hr = traceG(ro2, rr, 30.0, n, kk, lan, 32);
+    if (hr.x > 0.0) refl = shadeG(ro2 + rr * hr.x, rr, hr.y, n, kk, lan, A, e, pls, bt);
+    vec3 wcol = mix(vec3(0.004, 0.008, 0.02), A * 0.04, 0.5) + refl * fr * 0.75;
+    return vec4(wcol, (1.0 - smoothstep(10.0, 40.0, tw)) * 0.85);
+  }
+  return vec4(0.0);
+}
+
 // Proyeksi lantai: bidang datar miring di bawah item (perspektif), dipakai lingkaran lantai dan riak.
 vec2 floorP(vec2 q, float er){ return vec2(q.x, (q.y + er * 1.35) * 3.2); }
 // Lingkaran sihir di lantai (elips): pentagram ganda, cincin rune, cincin putus-putus. sc = skala radius.
@@ -269,7 +365,9 @@ void main(){
 
   // Langit malam + kabut berwarna
   vec3 col = vec3(0.006, 0.007, 0.022);
-  col += mix(B, A, 0.5) * fbm(q * 0.8 + vec2(t * 0.02, 0.0)) * 0.05 * (1.0 + 2.0 * e * (1.0 - burst) + 0.6 * burst) * (1.0 - smoothstep(0.0, 3.5, r));
+  vec2 nw = vec2(fbm(q * 1.1 + vec2(t * 0.05, 0.0)), fbm(q * 1.1 + vec2(7.3, -t * 0.04)));
+  float neb = fbm(q * 0.9 + 2.2 * nw + vec2(t * 0.02, 0.0));
+  col += mix(B, A, nw.x) * neb * neb * (0.07 + 0.08 * lv) * 2.2 * (1.0 + 2.0 * e * (1.0 - burst) + 0.6 * burst) * (1.0 - smoothstep(0.0, 3.5, r));
   for (int L = 0; L < 2; L++) {
     float fl = float(L);
     vec2 gp = q * (9.0 + 9.0 * fl) * (1.0 + 1.2 * (charging ? e : 1.0)) + vec2(0.0, t * 0.04 * (fl + 1.0));
@@ -432,18 +530,14 @@ void main(){
     if (uR > 3.5) {
       col += mix(A, B, 0.4) * helix(q, t, er) * smoothstep(0.35, 0.9, k) * (0.3 + 0.9 * e) * (0.7 + 0.5 * lv);
     }
-    // Legendary: gerhana. Cakram gelap menutup orb, korona menyala di tepinya, lalu "cincin berlian" tepat sebelum meledak.
+    // Legendary: matahari terbit (kyokujitsu) di ujung terowongan, membesar dengan sinar bergantian menjelang meledak
     if (uR > 4.5) {
-      float ek = smoothstep(0.5, 0.96, k);
-      float dr = er * (0.3 + 0.62 * ek);
-      float disc = 1.0 - smoothstep(dr * 0.97, dr, r);
-      float stk = fbm(vec2(ang * 3.0 + t * 0.3, r / max(dr, 0.01) * 2.0 - t * 0.9));
-      float cor = exp(-max(r - dr, 0.0) / (dr * (0.18 + 0.3 * stk))) * (1.0 - disc);
-      col *= 1.0 - 0.92 * disc * ek;
-      col += mix(A, white, 0.55) * (cor * 0.9 + g1(r - dr * 1.015, 0.008) * 1.6) * ek * (0.8 + uPulse * 0.5);
-      float ba = -0.7 + t * 0.35;
-      float bd = length(q - dr * vec2(cos(ba), sin(ba)));
-      col += white * (exp(-bd * bd / (dr * dr * 0.004)) * 5.0 + exp(-bd / (dr * 0.35)) * 0.5) * smoothstep(0.88, 1.0, k);
+      float sk = smoothstep(0.45, 0.95, k);
+      float sr = er * (0.25 + 0.75 * sk);
+      float sd = 1.0 - smoothstep(sr * 0.97, sr, r);
+      float wedge = step(0.5, fract(ang / TAU * 8.0 + t * 0.03));
+      col += mix(A, white, 0.5) * (sd * (1.2 + 2.0 * sk) + wedge * smoothstep(sr, sr * 1.2, r) * exp(-r * 0.9) * 0.5 * sk) * (0.85 + uPulse * 0.4);
+      col += A * exp(-max(r - sr, 0.0) / (sr * 0.6)) * 0.35 * sk;
     }
   } else {
     float fl = exp(-bt * 6.5);
@@ -531,6 +625,26 @@ void main(){
         }
         col += mix(A, white, 0.4) * g1(q.x, er * 0.2) * exp(-abs(q.y) * 0.4) * exp(-b2 * 3.0) * 1.8;
       }
+    }
+  }
+
+  // Terowongan torii 3D: gerbang tumbuh dari air saat charge, kamera menerobos gerbang saat burst lalu mereda jadi latar
+  {
+    float tn = 1.0 + floor(uR + 0.5);
+    float lan = uR > 1.5 ? 1.0 : 0.0;
+    float rA = 1.0;
+    float dolly = e;
+    float kk = k;
+    if (!charging) {
+      kk = 1.0;
+      dolly = 1.0 + min(6.0, GSP * tn * 0.8) * (1.0 - exp(-bt * 3.0));
+      rA = mix(1.0, 0.3 + 0.2 * lv, smoothstep(0.4, 1.4, bt));
+    }
+    vec2 lpT = q / (er * 1.15);
+    float fadeR = 1.0 - smoothstep(2.0, 2.9, length(lpT));
+    if (fadeR > 0.01) {
+      vec4 tg = toriiScene(lpT, tn, kk, lan, A, charging ? e : 1.0, charging ? uPulse : 0.0, charging ? -1.0 : bt, dolly);
+      col = mix(col, tg.rgb * (charging ? 1.0 + 1.2 * pre : 1.0), tg.w * fadeR * rA);
     }
   }
 
@@ -896,6 +1010,7 @@ void main(){
   }
   uv += normalize(dir0 + 1e-5) * sw * 0.028 * (0.3 + lv);
 
+
   vec2 dir = uv - cuv;
   float rl = length(dir * asp);
   float ca = (0.0008 + 0.007 * pk + 0.0035 * k * k + 0.0018 * uPulse + 0.004 * sw * lv) * (0.4 + rl * 2.0);
@@ -931,6 +1046,7 @@ void main(){
   float lateCut = bt < 0.0 ? 1.0 - 0.85 * smoothstep(0.5, 0.92, k) : 1.0;
   float blw = bt < 0.0 ? (0.07 + 0.1 * lv + 0.06 * uPulse) * lateCut : 0.3 + 0.36 * lv;
   vec3 col = sc + bl * blw + gr;
+
 
   // Kilatan sesaat berwarna rarity (bukan putih polos)
   vec3 tint = mix(uA, vec3(1.0), 0.45);
