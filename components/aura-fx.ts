@@ -85,12 +85,12 @@ export const FX_TIERS: FxTier[] = [
 ];
 
 /**
- * Konfigurasi FX sisi LIGHT (dan gaya CINCIN), indeks sama dengan rank. Memakai mesin yang sama dengan dark,
+ * Konfigurasi FX gaya CINCIN di sisi light (tema "circle"; gaya AURA tidak memakainya), indeks sama dengan rank. Memakai mesin yang sama dengan dark,
  * tapi hanya efek yang lembut dan suci: surge, pita energi, sinar halus, galaksi; tanpa sabetan/naga/pedang
  * (efek tajam dan bayangan gelap tidak cocok untuk tema terang).
  * shape 8 = hati, 1 = kelopak, 3 = bintang, 4 = orb/gelembung.
  */
-export const LIGHT_FX_TIERS: FxTier[] = [
+export const RING_FX_TIERS: FxTier[] = [
   // 0 Minarai: polos
   T({ P: 8, fa: [0, 0, 0, 0], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 0, sz: 0.03, stretch: 0.05, pm: [0.3, 1, 0, 0.1], spec: 0, shape: 8, specSz: 0.05, pm2: [0.3, 1, 0, 0.1], cs: [255, 255, 255] }),
   // 1 Kenshi: kunang-kunang pastel
@@ -605,11 +605,11 @@ export type FxFrame = {
   tier: number;
   /** 0..1: kualitas. < 0.6 mematikan set-piece berat dan memangkas partikel. */
   fx: number;
-  /** Tema pemilik FX. "light" dan "circle" memakai LIGHT_FX_TIERS; selain itu FX_TIERS (dark). */
+  /** Tema pemilik FX. "circle" (gaya CINCIN) memakai RING_FX_TIERS; selain itu FX_TIERS (dark). */
   kind?: string;
 };
 
-const tiersFor = (kind?: string) => (kind === "light" || kind === "circle" ? LIGHT_FX_TIERS : FX_TIERS);
+const tiersFor = (kind?: string) => (kind === "circle" ? RING_FX_TIERS : FX_TIERS);
 
 type Prog = { p: WebGLProgram; u: Record<string, WebGLUniformLocation | null> };
 type FxGL = { overlay: Prog; part: Prog; vbo: WebGLBuffer; max: number };
