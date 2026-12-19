@@ -607,14 +607,14 @@ export default function Profil() {
                         photoPositionY={profile.photoPositionY}
                         photoZoom={profile.photoZoom}
                         photoSrc={photoSrc}
-                        size={132}
+                        size={144}
                         className="border border-[rgb(var(--fp-gold)/0.5)] transition group-hover:border-[rgb(var(--fp-gold-bright))]"
                       />
                     ) : (
                       <span
                         aria-hidden="true"
                         className="block animate-pulse rounded-full border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-card-raised))]"
-                        style={{ width: 132, height: 132 }}
+                        style={{ width: 144, height: 144 }}
                       />
                     )}
                     <span className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[rgb(var(--fp-card-deep))] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-card-deep))] shadow-lg transition group-hover:scale-105 group-hover:bg-[rgb(var(--fp-gold-bright))]">
