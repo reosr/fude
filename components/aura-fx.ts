@@ -108,17 +108,17 @@ export const RING_FX_TIERS: FxTier[] = [
   // 7 Tenkaichi: hati dan bintang, sinar lembut
   T({ P: 5, fa: [0.7, 0.4, 0, 0.8], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 165, sz: 0.024, stretch: 0.05, pm: [0.5, 1.0, 1.0, 0.2], spec: 0.55, shape: 8, specSz: 0.085, pm2: [0.45, 0.7, 1.2, 0.25], cs: [255, 175, 210] }),
   // 8 Hao: galaksi pertama
-  T({ P: 5, fa: [0.8, 0.4, 0, 0.8], fb: [0, 0, 0, 0], fc: [0.55, 0, 0, 0], n: 200, sz: 0.024, stretch: 0.05, pm: [0.55, 1.0, 1.2, 0.2], spec: 0.55, shape: 3, specSz: 0.09, pm2: [0.45, 0.6, 1.5, 0.25], cs: [235, 215, 255] }),
+  T({ P: 5, fa: [0.8, 0.4, 0, 0.8], fb: [0, 0, 0, 0], fc: [0.55, 0, 0, 0.6], n: 200, sz: 0.024, stretch: 0.05, pm: [0.55, 1.0, 1.2, 0.2], spec: 0.55, shape: 3, specSz: 0.09, pm2: [0.45, 0.6, 1.5, 0.25], cs: [235, 215, 255] }),
   // 9 Ryujin: gelembung dan galaksi
-  T({ P: 5, fa: [0.85, 0.45, 0, 0.9], fb: [0, 0, 0, 0], fc: [0.6, 0, 0, 0], n: 240, sz: 0.024, stretch: 0.05, pm: [0.6, 1.1, 1.2, 0.2], spec: 0.55, shape: 4, specSz: 0.085, pm2: [0.5, 0.9, 1.5, 0.25], cs: [200, 245, 235] }),
+  T({ P: 5, fa: [0.85, 0.45, 0, 0.9], fb: [0, 0, 0, 0], fc: [0.6, 0, 0, 0.6], n: 240, sz: 0.024, stretch: 0.05, pm: [0.6, 1.1, 1.2, 0.2], spec: 0.55, shape: 4, specSz: 0.085, pm2: [0.5, 0.9, 1.5, 0.25], cs: [200, 245, 235] }),
   // 10 Mugen: galaksi lebih penuh
-  T({ P: 4, fa: [0.9, 0.5, 0, 0.95], fb: [0, 0, 0, 0], fc: [0.7, 0, 0, 0], n: 290, sz: 0.024, stretch: 0.05, pm: [0.6, 1.0, 1.3, 0.22], spec: 0.6, shape: 8, specSz: 0.09, pm2: [0.5, 0.7, 1.6, 0.28], cs: [255, 200, 225] }),
+  T({ P: 4, fa: [0.9, 0.5, 0, 0.95], fb: [0, 0, 0, 0], fc: [0.7, 0, 0, 0.6], n: 290, sz: 0.024, stretch: 0.05, pm: [0.6, 1.0, 1.3, 0.22], spec: 0.6, shape: 8, specSz: 0.09, pm2: [0.5, 0.7, 1.6, 0.28], cs: [255, 200, 225] }),
   // 11 Tenjin: hujan bintang
-  T({ P: 4, fa: [0.95, 0.55, 0, 1], fb: [0, 0, 0, 0], fc: [0.8, 0, 0, 0], n: 350, sz: 0.024, stretch: 0.05, pm: [0.55, 1.1, 1.3, 0.22], spec: 0.6, shape: 3, specSz: 0.1, pm2: [0.45, 0.4, 1.8, 0.3], cs: [225, 215, 255] }),
+  T({ P: 4, fa: [0.95, 0.55, 0, 1], fb: [0, 0, 0, 0], fc: [0.8, 0, 0, 0.6], n: 350, sz: 0.024, stretch: 0.05, pm: [0.55, 1.1, 1.3, 0.22], spec: 0.6, shape: 3, specSz: 0.1, pm2: [0.45, 0.4, 1.8, 0.3], cs: [225, 215, 255] }),
   // 12 Kensei: badai kelopak dan lavender
-  T({ P: 4, fa: [1, 0.6, 0, 1], fb: [0, 0, 0, 0], fc: [0.85, 0, 0, 0], n: 430, sz: 0.026, stretch: 0.05, pm: [0.7, 1.0, 1.5, 0.22], spec: 0.65, shape: 1, specSz: 0.095, pm2: [0.9, -0.3, 2.6, 0.7], cs: [255, 185, 215] }),
+  T({ P: 4, fa: [1, 0.6, 0, 1], fb: [0, 0, 0, 0], fc: [0.85, 0, 0, 0.6], n: 430, sz: 0.026, stretch: 0.05, pm: [0.7, 1.0, 1.5, 0.22], spec: 0.65, shape: 1, specSz: 0.095, pm2: [0.9, -0.3, 2.6, 0.7], cs: [255, 185, 215] }),
   // 13 Nihonjin: kembang api, galaksi dan pita penuh
-  T({ P: 4, fa: [1, 0.7, 0, 1], fb: [0, 0, 0, 0], fc: [1, 0, 0, 0], n: 560, sz: 0.026, stretch: 0.05, pm: [0.8, 1.0, 1.5, 0.24], spec: 0.7, shape: 8, specSz: 0.1, pm2: [0.9, 0.6, 2.0, 0.3], cs: [255, 170, 210] }),
+  T({ P: 4, fa: [1, 0.7, 0, 1], fb: [0, 0, 0, 0], fc: [1, 0, 0, 0.6], n: 560, sz: 0.026, stretch: 0.05, pm: [0.8, 1.0, 1.5, 0.24], spec: 0.7, shape: 8, specSz: 0.1, pm2: [0.9, 0.6, 2.0, 0.3], cs: [255, 170, 210] }),
 ];
 
 // ----------------------------------------------------------------------------------------------
@@ -332,13 +332,18 @@ vec3 halo(vec2 q, inout float dk){
 }
 
 // 8. GALAKSI (Tenkaichi, Mugen): lengan spiral logaritmik dengan debu dan bintang.
-vec3 galaxy(vec2 q, float r, float ang){
+vec3 galaxy(vec2 q, float r0, float ang, float gw){
+  // gw (fc.w) = tambahan ukuran. 0 = bawaan (dark); >0 = lebih besar dan berputar lebih cepat (gaya cincin).
+  float sz = 1.0 + gw;
+  float spd = 1.0 + 2.0 * gw;
+  float r = r0 / sz;
   float lr = log(max(r, 0.25));
-  float arms = pow(0.5 + 0.5 * cos(3.0 * ang - 4.2 * lr - t * 0.55), 2.6);
-  float a2 = ang - 1.15 * r + t * 0.12;
+  float arms = pow(0.5 + 0.5 * cos(3.0 * ang - 4.2 * lr - t * 0.55 * spd), 2.6);
+  float a2 = ang - 1.15 * r + t * 0.12 * spd;
   vec2 pp = r * vec2(cos(a2), sin(a2));
   float dust = smoothstep(0.35, 0.8, fbm(pp * 1.9 + 4.0));
-  float fall = exp(-max(r - 1.0, 0.0) * 0.8) * smoothstep(0.98, 1.12, r) * (1.0 - smoothstep(1.9, 2.4, r));
+  // Mulai tepat dari tepi cincin avatar (muncul dari baliknya), lalu memudar ke luar.
+  float fall = exp(-max(r - 1.0, 0.0) * 0.8) * smoothstep(0.98, 1.12, r0) * (1.0 - smoothstep(1.9, 2.4, r));
   vec2 gp = pp * 9.0;
   vec2 id = floor(gp);
   vec2 f = fract(gp) - 0.5;
@@ -347,7 +352,7 @@ vec3 galaxy(vec2 q, float r, float ang){
   float tw = 0.5 + 0.5 * sin(t * (2.0 + 3.0 * h2) + h * 30.0);
   float star = step(0.78, h) * exp(-dot(d, d) * 90.0) * (0.4 + 0.6 * tw);
   vec3 L = mix(c1, c2, 0.5) * arms * dust * fall * 1.2 + mix(c2, vec3(1.0), 0.5) * star * fall * 2.2;
-  L += hotcol(0.5) * arms * exp(-max(r - 1.0, 0.0) * 5.0) * 0.5 * smoothstep(0.98, 1.1, r);
+  L += hotcol(0.5) * arms * exp(-max(r - 1.0, 0.0) * 5.0) * 0.5 * smoothstep(0.98, 1.1, r0);
   return L;
 }
 
@@ -406,7 +411,8 @@ void main(){
   float r = length(q);
   float ang = atan(q.y, q.x);
   float rr = length(vec2(q.x, q.y * (q.y > 0.0 ? 0.88 : 1.14)));
-  float mask = (1.0 - smoothstep(1.8, 2.42, rr)) * (1.0 - smoothstep(0.86, 1.0, max(abs(v.x), abs(v.y)))) * smoothstep(0.9, 1.02, r);
+  float gM = 1.0 + 0.4 * fc.w;
+  float mask = (1.0 - smoothstep(1.8 * gM, 2.42 * gM, rr)) * (1.0 - smoothstep(0.86, 1.0, max(abs(v.x), abs(v.y)))) * smoothstep(0.9, 1.02, r);
   vec3 h = vec3(0.0);
   float dk = 0.0;
 
@@ -418,7 +424,7 @@ void main(){
   if (fb.y > 0.001) h += infinityFx(q, r, dk) * fb.y;
   if (fb.z > 0.001) h += pillars(q, r) * fb.z;
   if (fb.w > 0.001) h += halo(q, dk) * fb.w;
-  if (fc.x > 0.001) h += galaxy(q, r, ang) * fc.x;
+  if (fc.x > 0.001) h += galaxy(q, r, ang, fc.w) * fc.x;
   if (fc.y > 0.001) h += prominences(r, ang) * fc.y;
   if (fc.z > 0.001) h += blades(r, ang, dk) * fc.z;
 
