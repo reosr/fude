@@ -211,6 +211,46 @@ function Vessel({ tokens, infinite }: { tokens: number; infinite: boolean }) {
   );
 }
 
+/** Kartu hadiah: lak gelap berbingkai emas bercahaya rarity, sudut berisi retakan kintsugi. Terbuka seperti gulungan. */
+function CardChrome({ color }: { color: string }) {
+  const crack = "M1 16 L9 14 L11 22 L19 24 L21 33";
+  const corners = ["left-2 top-2", "right-2 top-2 -scale-x-100", "bottom-2 left-2 -scale-y-100", "bottom-2 right-2 -scale-100"];
+  return (
+    <div
+      aria-hidden="true"
+      className="gx-card pointer-events-none absolute inset-0 rounded-[22px]"
+      style={{
+        background: `linear-gradient(180deg, ${color}22 0%, ${LACQUER}f0 34%, ${LACQUER}fa 100%)`,
+        boxShadow: `0 0 0 1px ${color}77, 0 0 0 5px ${LACQUER}, 0 0 0 6px ${color}33, 0 30px 90px -24px ${color}66`,
+      }}
+    >
+      <div className="absolute inset-0 overflow-hidden rounded-[22px]">
+        <span
+          className="absolute inset-0 flex select-none items-center justify-center font-mincho text-[240px] font-black leading-none"
+          style={{ color, opacity: 0.05 }}
+        >
+          金
+        </span>
+      </div>
+      <div className="absolute inset-x-8 top-0 h-px" style={{ background: `linear-gradient(90deg, transparent, ${color}, transparent)` }} />
+      {corners.map((c) => (
+        <svg key={c} viewBox="0 0 40 40" className={"absolute h-10 w-10 " + c}>
+          <path
+            d={crack}
+            fill="none"
+            stroke={color}
+            strokeOpacity="0.85"
+            strokeWidth="1.2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            style={{ filter: `drop-shadow(0 0 2px ${color})` }}
+          />
+        </svg>
+      ))}
+    </div>
+  );
+}
+
 /** Pecahan "lak" yang menutupi item lalu terlempar keluar saat reveal. */
 const SHARD_COUNT = 11;
 function ShardBurst({ color }: { color: string }) {
@@ -388,10 +428,10 @@ const GACHA_CSS = `
 }
 .gx-tile { animation: gx-tile-in .6s cubic-bezier(.2, .9, .2, 1) both; }
 
-.gx-stage { width: min(78vw, 420px, 38svh); height: min(78vw, 420px, 38svh); }
+.gx-stage { width: min(66vw, 320px, 34svh); height: min(66vw, 320px, 34svh); }
 
 /* Klik layar saat reveal: lompat ke keadaan akhir animasi (semua penundaan dihapus). */
-.gx-instant :is(.gx-fade, .gx-item-in, .gx-hanko, .gx-star, .gx-wipe, .gx-rise, .gx-chip, .gx-shard) {
+.gx-instant :is(.gx-fade, .gx-item-in, .gx-hanko, .gx-star, .gx-wipe, .gx-rise, .gx-chip, .gx-shard, .gx-card) {
   animation-delay: 0s !important;
   animation-duration: .01s !important;
 }
@@ -405,10 +445,18 @@ const GACHA_CSS = `
 }
 .gx-vessel { animation: gx-vessel-breathe 5s ease-in-out infinite; }
 
+/* Kartu hadiah terbuka seperti gulungan */
+@keyframes gx-card-in {
+  0% { clip-path: inset(50% -60px 50% -60px); opacity: 0; }
+  30% { opacity: 1; }
+  100% { clip-path: inset(-60px); opacity: 1; }
+}
+.gx-card { animation: gx-card-in .85s cubic-bezier(.2, .9, .2, 1) .1s both; }
+
 @media (prefers-reduced-motion: reduce) {
   .gx-shake, .gx-impact, .gx-fade, .gx-rise, .gx-pulse, .gx-star, .gx-chip, .gx-wipe,
   .gx-item-in, .gx-shard, .gx-hanko, .gx-orbit-a, .gx-sway, .gx-tilt, .gx-holo, .gx-glare,
-  .gx-cta-sheen, .gx-tile, .gx-ticks, .gx-vessel { animation: none !important; }
+  .gx-cta-sheen, .gx-tile, .gx-ticks, .gx-vessel, .gx-card { animation: none !important; }
   .gx-shard { opacity: 0; }
 }
 `;
@@ -995,166 +1043,160 @@ export default function HomeGacha() {
                 )}
               </div>
 
-              {/* Panggung item */}
-              <div className="absolute left-1/2 top-[37%] z-10 -translate-x-1/2 -translate-y-1/2">
-                <div ref={anchorRef} className="gx-stage relative flex items-center justify-center">
-                  {revealing && (
-                    <>
-                      <ShardBurst color={GOLD} />
-                      <div
-                        className="gx-item-in relative z-10 flex h-full w-full items-center justify-center"
-                        style={{
-                          transform:
-                            "perspective(1100px) rotateY(calc(var(--gx-mx, 0) * 12deg)) rotateX(calc(var(--gx-my, 0) * -10deg))",
-                          transition: "transform .2s ease-out",
-                        }}
-                      >
-                        <div className="gx-sway flex h-full w-full items-center justify-center">
-                          <div className="gx-tilt relative flex h-full w-full items-center justify-center">
-                            <div
-                              aria-hidden="true"
-                              className="gx-orbit-a pointer-events-none absolute inset-[1%] rounded-full border border-dashed"
-                              style={{ borderColor: `${fx.css}44` }}
-                            />
-                            <TickRing color={fx.css} />
-                            <div
-                              aria-hidden="true"
-                              className="absolute inset-[5%] rounded-full"
-                              style={{ boxShadow: `0 0 80px ${fx.css}40, inset 0 0 40px ${fx.css}1c` }}
-                            />
-                            <div className="absolute inset-[5%]">
-                              <KintsugiRing color={fx.css} />
-                            </div>
-                            {isFrame ? (
-                              <div className="relative h-[68%] w-[68%]">
-                                <RankFrame
-                                  level={1}
-                                  tier={reward.tier}
-                                  side={reward.side}
-                                  variant={reward.side === "cute" ? "aura" : "ring"}
-                                  still={false}
-                                  className="h-full w-full"
-                                >
-                                  <ProfilePhoto profile={profile} />
-                                </RankFrame>
-                              </div>
-                            ) : (
-                              <div className="relative h-[84%] w-[84%]">
-                                <XpScrollArt size={reward.size} xp={reward.xp} />
-                              </div>
-                            )}
-                            {isFrame && (
+              {/* Kartu hadiah: panggung item (titik pusat WebGL) dan teks dalam satu kartu */}
+              <div className="absolute inset-0 z-10 flex items-center justify-center px-4 pb-4 pt-20">
+                <div className="relative flex w-[min(90vw,400px)] flex-col items-center px-5 pb-5 pt-3">
+                  {revealing && <CardChrome color={fx.css} />}
+
+                  {/* Kepala kartu: kelangkaan + hanko */}
+                  <div className="relative z-10 flex h-12 w-full items-center justify-between">
+                    {revealing && (
+                      <>
+                        <div className="flex flex-col items-start">
+                          <span
+                            className="gx-chip text-sm font-black tracking-[0.2em]"
+                            style={{ color: fx.css, animationDelay: "0.5s", textShadow: `0 0 18px ${fx.css}` }}
+                          >
+                            {fx.label}
+                          </span>
+                          <span className="mt-0.5 flex items-center gap-0.5" aria-label={`${fx.stars} bintang`}>
+                            {Array.from({ length: fx.stars }).map((_, i) => (
+                              <span
+                                key={i}
+                                className="gx-star text-base leading-none"
+                                style={{ color: fx.css, animationDelay: `${0.6 + i * 0.09}s`, textShadow: `0 0 12px ${fx.css}` }}
+                              >
+                                ★
+                              </span>
+                            ))}
+                          </span>
+                        </div>
+                        <Hanko stars={fx.stars} size={40} />
+                      </>
+                    )}
+                  </div>
+
+                  {/* Panggung item */}
+                  <div ref={anchorRef} className="gx-stage relative z-10 flex items-center justify-center">
+                    {revealing && (
+                      <>
+                        <ShardBurst color={GOLD} />
+                        <div className="gx-item-in relative z-10 flex h-full w-full items-center justify-center">
+                          <div className="gx-sway flex h-full w-full items-center justify-center">
+                            <div className="gx-tilt relative flex h-full w-full items-center justify-center">
                               <div
                                 aria-hidden="true"
-                                className="pointer-events-none absolute left-1/2 top-1/2 h-[68%] w-[68%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full"
-                              >
-                                <div className="gx-holo absolute inset-0" style={{ opacity: 0.1 + fx.index * 0.07 }} />
-                                <div className="gx-glare absolute inset-0" />
+                                className="absolute inset-[5%] rounded-full"
+                                style={{ boxShadow: `0 0 70px ${fx.css}40, inset 0 0 40px ${fx.css}1c` }}
+                              />
+                              <div className="absolute inset-[5%]">
+                                <KintsugiRing color={fx.css} />
                               </div>
-                            )}
+                              <TickRing color={fx.css} />
+                              {isFrame ? (
+                                <div className="relative h-[68%] w-[68%]">
+                                  <RankFrame
+                                    level={1}
+                                    tier={reward.tier}
+                                    side={reward.side}
+                                    variant={reward.side === "cute" ? "aura" : "ring"}
+                                    still={false}
+                                    className="h-full w-full"
+                                  >
+                                    <ProfilePhoto profile={profile} />
+                                  </RankFrame>
+                                </div>
+                              ) : (
+                                <div className="relative h-[84%] w-[84%]">
+                                  <XpScrollArt size={reward.size} xp={reward.xp} />
+                                </div>
+                              )}
+                              {isFrame && (
+                                <div
+                                  aria-hidden="true"
+                                  className="pointer-events-none absolute left-1/2 top-1/2 h-[68%] w-[68%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full"
+                                >
+                                  <div className="gx-holo absolute inset-0" style={{ opacity: 0.1 + fx.index * 0.07 }} />
+                                  <div className="gx-glare absolute inset-0" />
+                                </div>
+                              )}
+                            </div>
                           </div>
                         </div>
-                      </div>
-                    </>
-                  )}
-                </div>
-              </div>
+                      </>
+                    )}
+                  </div>
 
-              {/* Tulisan hadiah + petunjuk ketuk */}
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 flex flex-col items-center px-6 pb-[max(1.75rem,env(safe-area-inset-bottom))] text-center">
-                {phase === "charging" ? (
-                  <div className="flex flex-col items-center gap-3">
-                    <p className="gx-pulse font-mincho text-lg font-black tracking-[0.3em]" style={{ color: GOLD }}>
-                      Memanggil…
-                    </p>
-                    {/* progres: garis retak yang terisi emas */}
-                    <div className="relative h-[3px] w-52 overflow-hidden rounded-full bg-white/10">
-                      <div
-                        className="absolute inset-y-0 left-0 rounded-full"
-                        style={{
-                          width: "calc(var(--gx-amp, 0) * 100%)",
-                          background: `linear-gradient(90deg, transparent, ${fx.css}, #fff)`,
-                          boxShadow: `0 0 14px ${fx.css}`,
-                        }}
-                      />
-                    </div>
-                    <p className="text-xs text-white/40">Ketuk layar untuk melompat</p>
-                  </div>
-                ) : (
-                  <div className="flex w-full max-w-md flex-col items-center">
-                    <div className="flex items-center gap-3.5">
-                      <Hanko stars={fx.stars} size={46} />
-                      <div className="flex flex-col items-start">
-                        <div
-                          className="gx-chip text-sm font-black tracking-[0.22em]"
-                          style={{ color: fx.css, animationDelay: "0.4s", textShadow: `0 0 18px ${fx.css}` }}
-                        >
-                          {fx.label}
+                  {/* Nama, keterangan, tombol (tinggi tetap supaya panggung tidak bergeser antar fase) */}
+                  <div className="relative z-10 flex h-[11.5rem] w-full flex-col items-center pt-4 text-center">
+                    {phase === "charging" ? (
+                      <div className="flex flex-col items-center gap-3 pt-6">
+                        <p className="gx-pulse font-mincho text-lg font-black tracking-[0.3em]" style={{ color: GOLD }}>
+                          Memanggil…
+                        </p>
+                        <div className="relative h-[3px] w-52 overflow-hidden rounded-full bg-white/10">
+                          <div
+                            className="absolute inset-y-0 left-0 rounded-full"
+                            style={{
+                              width: "calc(var(--gx-amp, 0) * 100%)",
+                              background: `linear-gradient(90deg, transparent, ${fx.css}, #fff)`,
+                              boxShadow: `0 0 14px ${fx.css}`,
+                            }}
+                          />
                         </div>
-                        <div className="mt-1 flex items-center gap-1" aria-label={`${fx.stars} bintang`}>
-                          {Array.from({ length: fx.stars }).map((_, i) => (
-                            <span
-                              key={i}
-                              className="gx-star text-xl leading-none"
-                              style={{
-                                color: fx.css,
-                                animationDelay: `${0.55 + i * 0.09}s`,
-                                textShadow: `0 0 14px ${fx.css}`,
-                              }}
-                            >
-                              ★
-                            </span>
-                          ))}
-                        </div>
+                        <p className="text-xs text-white/40">Ketuk layar untuk melompat</p>
                       </div>
-                    </div>
-                    <h2
-                      className="gx-wipe mt-3.5 overflow-hidden font-mincho font-black tracking-[0.06em] text-[#FBF1D8]"
-                      style={{
-                        animationDelay: "0.95s",
-                        fontSize: "clamp(1.5rem, min(7.5vw, 4.4svh), 2.4rem)",
-                        textShadow: `0 0 26px ${fx.css}88, 0 2px 18px rgba(0,0,0,0.9)`,
-                      }}
-                    >
-                      {reward.name}
-                    </h2>
-                    <div
-                      aria-hidden="true"
-                      className="gx-wipe mt-2 h-px w-52"
-                      style={{ animationDelay: "1.1s", background: `linear-gradient(90deg, transparent, ${fx.css}, transparent)` }}
-                    />
-                    <p className="gx-rise mt-2 text-sm font-bold text-[#D8CDB4]" style={{ animationDelay: "1.2s" }}>
-                      {isFrame ? "Bingkai avatar" : `+${reward.xp} XP`}
-                    </p>
-                    <button
-                      ref={buttonRef}
-                      type="button"
-                      aria-disabled={!ready}
-                      onClick={(event) => {
-                        // Belum siap: klik diteruskan ke layar, jadi berfungsi sebagai "lewati animasi".
-                        if (!ready) return;
-                        event.stopPropagation();
-                        closeReward();
-                      }}
-                      className={
-                        "gx-rise pointer-events-auto mt-5 inline-flex min-h-11 items-center justify-center rounded-full border px-8 text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] " +
-                        (ready ? "text-[#1A1206] hover:brightness-110" : "border-white/15 text-white/50")
-                      }
-                      style={{
-                        animationDelay: "1.4s",
-                        ...(ready
-                          ? {
-                              background: "linear-gradient(135deg, #F6E2A8, #C8963F)",
-                              borderColor: "transparent",
-                              boxShadow: "0 10px 30px -10px rgba(233,196,106,.85)",
-                            }
-                          : {}),
-                      }}
-                    >
-                      {continueLabel}
-                    </button>
+                    ) : (
+                      <>
+                        <h2
+                          className="gx-wipe overflow-hidden font-mincho font-black tracking-[0.05em] text-[#FBF1D8]"
+                          style={{
+                            animationDelay: "0.95s",
+                            fontSize: "clamp(1.4rem, min(7vw, 4.2svh), 2.1rem)",
+                            textShadow: `0 0 26px ${fx.css}88, 0 2px 18px rgba(0,0,0,0.9)`,
+                          }}
+                        >
+                          {reward.name}
+                        </h2>
+                        <div
+                          aria-hidden="true"
+                          className="gx-wipe mt-2 h-px w-48"
+                          style={{ animationDelay: "1.1s", background: `linear-gradient(90deg, transparent, ${fx.css}, transparent)` }}
+                        />
+                        <p className="gx-rise mt-2 text-sm font-bold text-[#D8CDB4]" style={{ animationDelay: "1.2s" }}>
+                          {isFrame ? "Bingkai avatar" : `+${reward.xp} XP`}
+                        </p>
+                        <button
+                          ref={buttonRef}
+                          type="button"
+                          aria-disabled={!ready}
+                          onClick={(event) => {
+                            // Belum siap: klik diteruskan ke layar, jadi berfungsi sebagai "lewati animasi".
+                            if (!ready) return;
+                            event.stopPropagation();
+                            closeReward();
+                          }}
+                          className={
+                            "gx-rise mt-4 inline-flex min-h-11 items-center justify-center rounded-full border px-8 text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] " +
+                            (ready ? "text-[#1A1206] hover:brightness-110" : "border-white/15 text-white/50")
+                          }
+                          style={{
+                            animationDelay: "1.4s",
+                            ...(ready
+                              ? {
+                                  background: "linear-gradient(135deg, #F6E2A8, #C8963F)",
+                                  borderColor: "transparent",
+                                  boxShadow: "0 10px 30px -10px rgba(233,196,106,.85)",
+                                }
+                              : {}),
+                          }}
+                        >
+                          {continueLabel}
+                        </button>
+                      </>
+                    )}
                   </div>
-                )}
+                </div>
               </div>
             </div>
           </>
