@@ -757,39 +757,47 @@ void main(){
     a = max(tm.r, max(tm.g, tm.b));
     col = tm / (max(a, 0.001) * 1.25);
   } else if (theme < 0.5) {
-    // Dark: api bertingkat suhu. Lidah api bertepi tegas, serat tipis yang melesat naik,
-    // inti panas di pangkal, dan ujung yang gelap berasap.
+    // Dark: api cair yang mengalir naik. Bentuknya goresan/trail lembut dengan ekor panjang
+    // (medan aliran dijumlahkan dengan beberapa sampel di belakang searah gerak), bukan bidang bertepi tajam.
     float rad = max(r - 0.85, 0.0);
-    float lift = smoothstep(-0.2, 1.0, q.y);
-    float fl = 0.92 + 0.08 * sin(t * 9.0 + q.x * 3.0) + 0.05 * sin(t * 17.0 + q.y * 5.0);
-    vec2 p = vec2(q.x * 1.15, q.y * 0.6 - t * 1.5);
-    float w1 = fbm(vec2(q.x * 1.3 + 3.1, q.y * 0.9 - t * 0.85)) - 0.5;
-    float w2 = fbm(vec2(q.x * 2.6 - 5.7, q.y * 1.7 - t * 1.9)) - 0.5;
-    vec2 pw = vec2(p.x + w1 * (0.7 + 1.5 * lift), p.y + w2 * 0.8);
-    float n1 = fbm4(pw);
-    float n2 = fbm4(pw * vec2(2.2, 1.6) + 9.2);
-    float field = n1 * 0.65 + n2 * 0.45;
-    float edge = 0.26 + rad * 0.36;
-    float dens = smoothstep(edge, edge + 0.15, field);
-    float core = smoothstep(edge + 0.10, edge + 0.34, field);
-    float fil = smoothstep(0.66, 0.92, noise(vec2(q.x * 10.0 + w1 * 5.0, q.y * 1.0 - t * 3.2))) * exp(-rad * 1.1) * lift;
-    float hotRoot = exp(-rad * 8.0) * (0.5 + 0.5 * n1);
-    float T = clamp(core * 0.5 + hotRoot * 0.42 + fil * 0.22, 0.0, 1.0);
-    float halo = exp(-rad * 3.4);
-    float I = (halo * 0.5 + dens * (0.62 + 0.5 * T) + fil * 0.6) * fl * breath * mask * power;
-    col = mix(c1 * 0.5, c1, smoothstep(0.0, 0.3, T));
-    col = mix(col, mix(c1, c2, 0.8), smoothstep(0.25, 0.55, T));
-    col = mix(col, mix(c3, vec3(1.0), 0.2), smoothstep(0.5, 0.82, T));
-    col = mix(col, vec3(1.0), smoothstep(0.88, 1.0, T) * 0.55);
+    float ang = atan(q.y, q.x);
+    float lift = smoothstep(-0.3, 1.0, q.y);
+    float fl = 0.94 + 0.06 * sin(t * 8.0 + q.x * 3.0) + 0.04 * sin(t * 15.0 + q.y * 5.0);
+    float nAcc = 0.0;
+    float wSum = 0.0;
+    for (int k = 0; k < 3; k++) {
+      float fk = float(k);
+      float wk = 1.0 - 0.25 * fk;
+      // Koordinat aliran bergerak naik. Sampel di posisi lebih tinggi = jejak waktu sebelumnya.
+      vec2 fp = vec2(q.x * 1.25, (q.y + fk * 0.17) * 0.62 - t * 1.7);
+      float sx = noise(fp * 1.3 + 3.1) - 0.5;
+      float sy = noise(fp * 1.3 - 5.7) - 0.5;
+      vec2 wp = vec2(fp.x * 3.4 + sx * (1.4 + 1.4 * lift), fp.y * 0.95 + sy * 0.6);
+      nAcc += fbm(wp) * wk;
+      wSum += wk;
+    }
+    float field = nAcc / wSum;
+    float det = fbm(vec2(q.x * 5.0, q.y * 1.2 - t * 2.4));
+    float riseMask = 0.55 + 0.45 * smoothstep(-0.5, 0.9, q.y);
+    float body = smoothstep(0.30, 0.74, field) * exp(-rad * 1.7) * riseMask;
+    float core = smoothstep(0.52, 0.86, field) * exp(-rad * 2.4) * riseMask;
+    float fil = smoothstep(0.62, 0.92, det) * exp(-rad * 1.4) * riseMask;
+    float hotRoot = exp(-rad * 7.5) * (0.55 + 0.45 * field);
+    float T = clamp(core * 0.55 + hotRoot * 0.4 + fil * 0.2, 0.0, 1.0);
+    float halo = exp(-rad * 3.2);
+    float I = (halo * 0.5 + body * 0.85 + core * 0.55 + fil * 0.35) * fl * breath * mask * power;
+    col = mix(c1 * 0.55, c1, smoothstep(0.0, 0.3, T));
+    col = mix(col, mix(c1, c2, 0.8), smoothstep(0.22, 0.55, T));
+    col = mix(col, mix(c3, vec3(1.0), 0.2), smoothstep(0.48, 0.8, T));
+    col = mix(col, vec3(1.0), smoothstep(0.86, 1.0, T) * 0.5);
     float sm = smoothstep(0.45, 0.78, fbm(vec2(q.x * 2.4 + 7.0, q.y * 1.1 - t)));
     col *= 1.0 - smoke * sm * smoothstep(0.15, 0.85, rad);
-    // Aura lebar di belakang api: pendar berlapis dan kerudung energi yang berputar pelan.
-    float ang = atan(q.y, q.x);
-    float wide = exp(-rad * 1.5) * (0.4 + 0.9 * n1);
-    float dome = exp(-pow(rad * 2.2, 2.0)) * (0.35 + 0.65 * n2);
-    float veil = pow(0.5 + 0.5 * sin(ang * 3.0 + rad * 5.0 - t * 0.9 + 2.0 * w1), 2.0) * exp(-rad * 1.3) * smoothstep(0.0, 0.25, rad);
-    float IA = (wide * 0.36 + dome * 0.3 + veil * 0.24) * breath * mask * power;
-    vec3 cA = mix(c1, c2, smoothstep(0.15, 0.95, noise(vec2(q.x * 1.0, q.y * 0.8 - t * 0.5))) * 0.8);
+    // Aura lebar di belakang api: pendar berlapis dan kerudung energi yang mengalir pelan.
+    float wide = exp(-rad * 1.5) * (0.4 + 0.9 * field);
+    float dome = exp(-pow(rad * 2.2, 2.0)) * (0.35 + 0.65 * field);
+    float veil = pow(0.5 + 0.5 * sin(ang * 3.0 + rad * 5.0 - t * 0.9 + 2.0 * (field - 0.5)), 2.0) * exp(-rad * 1.3) * smoothstep(0.0, 0.25, rad);
+    float IA = (wide * 0.36 + dome * 0.3 + veil * 0.22) * breath * mask * power;
+    vec3 cA = mix(c1, c2, smoothstep(0.15, 0.95, field) * 0.8);
     col = (col * I + cA * IA) / max(I + IA, 0.0001);
     a = 1.0 - exp(-(I + IA) * 1.5);
   } else {
