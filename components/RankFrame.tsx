@@ -261,6 +261,8 @@ const RANK_FRAME_CSS = `
   animation: rf-rise 3.6s ease-out infinite;
 }
 .rf-crown { animation: rf-float 3s ease-in-out infinite; }
+/* Cincin tegas di atas aura putih: garis gelap tipis di luar + pendar hangat. */
+.rf-ring-hi { box-shadow: 0 0 0 1.5px rgba(36,18,8,0.6), 0 0 7px 1px rgba(255,205,100,0.85); }
 @keyframes rf-breathe {
   0%, 100% { transform: scale(0.94); opacity: 0.75; }
   50% { transform: scale(1.07); opacity: 1; }
@@ -2922,6 +2924,17 @@ function CuteFrame({
   );
 }
 
+// Warna cincin gaya CINCIN: emas dan merah terang, kontras dengan galaksi/angin putih di belakangnya (rank 8 ke atas),
+// supaya cincin tidak nyatu dengan aura. Rank 10 dan 13 berganti warna pelan (prism), jadi dibiarkan terang.
+const RING_CONTRAST: Record<number, string> = {
+  8: "conic-gradient(#ffd23a,#ff3b2e,#ffb81f,#ff4d3a,#ffd23a)", // Hao: emas dan merah terang
+  9: "conic-gradient(#ffc61f,#ff2a2a,#ffdf4d,#ff3d1f,#ffc61f)", // Ryujin
+  10: "conic-gradient(#ffe14d,#ff2d2d,#ffb300,#ff4a2e,#ffe14d,#ff2d2d,#ffc933,#ffe14d)", // Mugen
+  11: "conic-gradient(#ffcf33,#ff3326,#ffa800,#ff5236,#ffcf33)", // Tenjin
+  12: "conic-gradient(#ffd83d,#ff3a30,#ffbd1a,#ff2e2e,#ffd83d)", // Kensei
+  13: "conic-gradient(#ffe052,#ff2f3f,#ffb000,#ff3a2a,#ffe052)", // Nihonjin
+};
+
 const RISE_POSITIONS = [14, 30, 46, 62, 78, 90, 54];
 
 export default function RankFrame({
@@ -2993,10 +3006,13 @@ export default function RankFrame({
 
   const aura = AURAS[tierIndex] ?? null;
   const isAura = activeVariant === "aura" && aura !== null;
+  const ringBg = !isAura ? RING_CONTRAST[tierIndex] ?? tier.ring : tier.ring;
 
   const baseThickness = compact ? tier.thickness[0] : tier.thickness[1];
   // Di varian aura, cincin dibuat lebih tipis agar auranya yang menonjol.
-  const thickness = isAura ? Math.max(1.5, baseThickness * 0.6) : baseThickness;
+  // Gaya cincin di rank 8 ke atas: cincin sedikit lebih tebal supaya tidak tenggelam di cahaya galaksi.
+  const bold = !isAura && tierIndex >= 8;
+  const thickness = isAura ? Math.max(1.5, baseThickness * 0.6) : bold ? baseThickness * 1.7 : baseThickness;
 
   const glowBlur = (compact ? 9 : 22) * tier.glow;
   const glowSpread = (compact ? 1 : 3) * tier.glow;
@@ -3075,7 +3091,7 @@ export default function RankFrame({
             className="rf-a-spin rf-a-rev absolute rounded-full"
             style={{
               inset: -outerGap,
-              background: tier.ring,
+              background: ringBg,
               WebkitMaskImage: outerMask,
               maskImage: outerMask,
               animationDuration: `${(tier.spin ?? 6) * 2}s`,
@@ -3116,7 +3132,7 @@ export default function RankFrame({
       {/* Cincin utama */}
       <span
         aria-hidden
-        className={"rf-ring pointer-events-none absolute inset-0 rounded-full " + (tier.spin ? "rf-a-spin" : "")}        style={{ background: tier.ring, animationDuration: `${tier.spin ?? 6}s` }}
+        className={"rf-ring pointer-events-none absolute inset-0 rounded-full " + (bold ? "rf-ring-hi " : "") + (tier.spin ? "rf-a-spin" : "")}        style={{ background: ringBg, animationDuration: `${tier.spin ?? 6}s` }}
       />
 
       {/* Kilau yang berjalan mengelilingi cincin */}
