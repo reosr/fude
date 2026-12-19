@@ -189,7 +189,7 @@ const AURAS: (Aura | null)[] = [
 ];
 
 function AuraLayers({ aura, compact, tierIndex }: { aura: Aura; compact: boolean; tierIndex: number }) {
-  return <AuraCanvas theme="light" grade={tierIndex / (AURAS.length - 1)} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />;
+  return <AuraCanvas theme="light" grade={tierIndex / (AURAS.length - 1)} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} tier={tierIndex} fx={compact ? 0.4 : 1} />;
 }
 
 const RANK_FRAME_CSS = `
@@ -457,6 +457,16 @@ const RANK_FRAME_CSS = `
   position: absolute; pointer-events: none; opacity: 0; will-change: transform, opacity;
   animation: rf-c-petal-fall 6s linear infinite;
 }
+@keyframes rf-c-flit {
+  0%, 100% { transform: translate(0, 0) rotate(-6deg); }
+  25% { transform: translate(var(--dx, 14px), var(--dy, -10px)) rotate(8deg); }
+  50% { transform: translate(calc(var(--dx, 14px) * 0.2), calc(var(--dy, -10px) * 1.6)) rotate(-4deg); }
+  75% { transform: translate(calc(var(--dx, 14px) * -0.8), calc(var(--dy, -10px) * 0.4)) rotate(6deg); }
+}
+@keyframes rf-c-flap { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(0.28); } }
+.rf-c-bfly { position: absolute; pointer-events: none; animation: rf-c-flit 8s ease-in-out infinite; }
+.rf-c-flap { transform-origin: 50% 50%; animation: rf-c-flap 0.55s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .rf-c-bfly, .rf-c-flap { animation: none !important; } }
 .rf-c-deco { filter: saturate(1.4); }
 :root[data-fude-theme="akari"] .rf-c-deco { filter: brightness(0.86) saturate(1.45); }
 /* ---- Efek sinematik: cahaya tepi foto dan ledakan nyala ---- */
@@ -2592,6 +2602,97 @@ function CuteRays({ c, a }: { c: string; a: string }) {
   );
 }
 
+// Posisi kupu-kupu: [x %, y %, ukuran % lebar bingkai, arah terbang dx, dy (px)].
+const CUTE_BUTTERFLY_SPOTS: [number, number, number, number, number][] = [
+  [-14, 16, 15, 18, -14], [112, 22, 14, -20, -12], [-20, 62, 13, 16, 12],
+  [118, 66, 15, -16, 14], [6, -16, 12, 14, 10], [92, -14, 13, -14, 12],
+];
+
+// Kupu-kupu cahaya pastel: sayap mengepak, melayang pelan di sekitar bingkai.
+function CuteButterflies({ c, a, h, count }: { c: string; a: string; h: string; count: number }) {
+  return (
+    <>
+      {CUTE_BUTTERFLY_SPOTS.slice(0, count).map(([x, y, size, dx, dy], i) => (
+        <span
+          key={i}
+          className="rf-c-bfly"
+          style={
+            {
+              left: `${x}%`,
+              top: `${y}%`,
+              width: `${size}%`,
+              height: `${size}%`,
+              "--dx": `${dx}px`,
+              "--dy": `${dy}px`,
+              animationDelay: `${(-i * 1.7).toFixed(1)}s`,
+              animationDuration: `${(7 + (i % 3) * 1.3).toFixed(1)}s`,
+              filter: `drop-shadow(0 0 4px rgba(${c},0.7))`,
+            } as CSSProperties
+          }
+        >
+          <svg viewBox="0 0 40 32" className="rf-c-flap h-full w-full overflow-visible" style={{ animationDelay: `${(-i * 0.13).toFixed(2)}s` }}>
+            <path d="M20 16 C14 2 2 1 2 9 C2 16 11 18 20 16 Z" fill={`rgb(${i % 2 ? a : c})`} stroke="#ffffff" strokeWidth="1.2" strokeLinejoin="round" />
+            <path d="M20 16 C26 2 38 1 38 9 C38 16 29 18 20 16 Z" fill={`rgb(${i % 2 ? a : c})`} stroke="#ffffff" strokeWidth="1.2" strokeLinejoin="round" />
+            <path d="M20 17 C13 18 7 22 8 27 C9 31 17 28 20 17 Z" fill={`rgb(${h})`} stroke="#ffffff" strokeWidth="1.1" strokeLinejoin="round" />
+            <path d="M20 17 C27 18 33 22 32 27 C31 31 23 28 20 17 Z" fill={`rgb(${h})`} stroke="#ffffff" strokeWidth="1.1" strokeLinejoin="round" />
+            <circle cx="9" cy="8" r="2" fill="#ffffff" opacity="0.85" />
+            <circle cx="31" cy="8" r="2" fill="#ffffff" opacity="0.85" />
+            <ellipse cx="20" cy="17" rx="1.3" ry="6" fill="#ffffff" stroke={`rgb(${c})`} strokeWidth="0.7" />
+          </svg>
+        </span>
+      ))}
+    </>
+  );
+}
+
+// Posisi awan: [x %, y %, lebar %, dx, dy, rot].
+const CUTE_CLOUD_SPOTS: [number, number, number, string, string, string][] = [
+  [-26, 64, 38, "5%", "-6%", "-3deg"], [88, 68, 34, "-5%", "-7%", "3deg"],
+  [-12, 86, 26, "6%", "-5%", "2deg"], [96, 90, 24, "-6%", "-5%", "-2deg"],
+];
+
+// Awan putih berwajah (mata dan pipi merah muda) yang melayang pelan di sisi bawah bingkai.
+function CuteClouds({ c, a, count }: { c: string; a: string; count: number }) {
+  return (
+    <>
+      {CUTE_CLOUD_SPOTS.slice(0, count).map(([x, y, w, dx, dy, rot], i) => (
+        <span
+          key={i}
+          className="rf-c-puff absolute"
+          style={
+            {
+              left: `${x}%`,
+              top: `${y}%`,
+              width: `${w}%`,
+              "--dx": dx,
+              "--dy": dy,
+              "--rot": rot,
+              animationDelay: `${(-i * 3.1).toFixed(1)}s`,
+              animationDuration: `${(11 + i * 1.7).toFixed(1)}s`,
+              filter: `drop-shadow(0 2px 4px rgba(${c},0.35))`,
+            } as CSSProperties
+          }
+        >
+          <svg viewBox="0 0 60 38" className="h-full w-full overflow-visible">
+            <g stroke={`rgb(${c})`} strokeWidth="3.2" strokeLinejoin="round" fill={`rgb(${c})`}>
+              <circle cx="18" cy="25" r="10" /><circle cx="30" cy="17" r="13" /><circle cx="44" cy="24" r="11" />
+              <rect x="18" y="23" width="26" height="12" rx="6" />
+            </g>
+            <g fill="#ffffff">
+              <circle cx="18" cy="25" r="10" /><circle cx="30" cy="17" r="13" /><circle cx="44" cy="24" r="11" />
+              <rect x="18" y="23" width="26" height="12" rx="6" />
+            </g>
+            <circle cx="25" cy="23" r="1.5" fill="#8a5a78" /><circle cx="35" cy="23" r="1.5" fill="#8a5a78" />
+            <ellipse cx="21" cy="27" rx="2.6" ry="1.6" fill={`rgb(${a})`} opacity="0.85" />
+            <ellipse cx="39" cy="27" rx="2.6" ry="1.6" fill={`rgb(${a})`} opacity="0.85" />
+            <path d="M28 26 Q30 28.2 32 26" fill="none" stroke="#8a5a78" strokeWidth="1.1" strokeLinecap="round" />
+          </svg>
+        </span>
+      ))}
+    </>
+  );
+}
+
 function CuteFrame({
   tierIndex,
   className,
@@ -2628,6 +2729,8 @@ function CuteFrame({
   const rich = tierIndex >= 11;
   const auraPower = stage === 0 ? 0 : Math.min(1.35, [0, 0.42, 0.62, 0.84, 1.08][stage] * (0.8 + look.strength * 0.32));
   const petalCount = compact ? Math.min(look.petals, 4) : look.petals;
+  // Awan imut berwajah: mulai Samurai 2 awan, bertambah pelan sampai 4.
+  const cloudCount = tierIndex >= 3 ? (tierIndex >= 9 ? 4 : tierIndex >= 6 ? 3 : 2) : 0;
   // Di dock (compact) semua ornamen tetap tampil, hanya ukuran dan jumlahnya dikecilkan sedikit.
   const dim = compact ? 0.66 : 1;
   const rootStyle = {
@@ -2654,7 +2757,9 @@ function CuteFrame({
         {(look.sigil === 1 || look.sigil === 2) && <CuteSigil c={c1} a={c2} level={look.sigil} />}
         {look.rays && <CuteRays c={c1} a={c2} />}
 
-        {stage > 0 && <AuraCanvas theme="cute" colors={[c1, c3, c2]} strength={auraPower * 0.8} speed={0.6} />}
+                {!compact && cloudCount > 0 && <CuteClouds c={c1} a={c2} count={cloudCount} />}
+
+{stage > 0 && <AuraCanvas theme="cute" colors={[c1, c3, c2]} strength={auraPower * 0.8} speed={0.6} />}
 
         {look.pearls && <CutePearls c={c1} a={c2} />}
         {(look.charms === 1 || look.charms === 2) && <CuteCharms c={c1} a={c2} level={look.charms} />}
@@ -2948,8 +3053,12 @@ export default function RankFrame({
             strength={aura.strength * (compact ? 0.85 : 1)}
             speed={9 / aura.swirl}
             embers={0}
+            tier={tierIndex}
+            fx={compact ? 0.4 : 1}
           />
         )}
+
+        {!compact && tierIndex >= 8 && <CuteButterflies c={tier.color} a="255,236,170" h="255,255,255" count={Math.min(6, tierIndex - 6)} />}
 
         {!isAura && tier.glow > 0 && (
           <span
