@@ -189,7 +189,7 @@ const AURAS: (Aura | null)[] = [
 ];
 
 function AuraLayers({ aura, compact, tierIndex }: { aura: Aura; compact: boolean; tierIndex: number }) {
-  return <AuraCanvas theme="light" grade={tierIndex / (AURAS.length - 1)} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} tier={tierIndex} fx={compact ? 0.4 : 1} />;
+  return <AuraCanvas theme="light" grade={tierIndex / (AURAS.length - 1)} colors={aura.colors} strength={aura.strength * (compact ? 0.85 : 1)} speed={9 / aura.swirl} />;
 }
 
 const RANK_FRAME_CSS = `
@@ -3058,7 +3058,7 @@ export default function RankFrame({
           />
         )}
 
-        {!compact && tierIndex >= 8 && <CuteButterflies c={tier.color} a="255,236,170" h="255,255,255" count={Math.min(6, tierIndex - 6)} />}
+        {!compact && !isAura && tierIndex >= 8 && <CuteButterflies c={tier.color} a="255,236,170" h="255,255,255" count={Math.min(6, tierIndex - 6)} />}
 
         {!isAura && tier.glow > 0 && (
           <span
