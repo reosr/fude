@@ -267,6 +267,39 @@ export function playBurstSfx(rarity: number): void {
       w.stop(now + dt + 0.12);
     });
 
+    // Kaca pecah (sinkron dengan pecahan layar di post): desis tinggi + denting acak, makin banyak di rarity tinggi
+    if (rarity >= 1) {
+      const gs = noiseSource(c, 0.9);
+      const gh = c.createBiquadFilter();
+      gh.type = "highpass";
+      gh.frequency.value = 4500;
+      const gg = c.createGain();
+      gg.gain.setValueAtTime(0.0001, now);
+      gg.gain.exponentialRampToValueAtTime(0.16 + 0.12 * lv, now + 0.004);
+      gg.gain.exponentialRampToValueAtTime(0.0001, now + 0.55);
+      gs.connect(gh);
+      gh.connect(gg);
+      gg.connect(master);
+      if (verb) gg.connect(verb);
+      gs.start(now);
+      gs.stop(now + 0.9);
+      for (let i = 0; i < 4 + rarity * 2; i++) {
+        const t0 = now + 0.01 + Math.random() * 0.4;
+        const o = c.createOscillator();
+        o.type = "sine";
+        o.frequency.value = 3000 + Math.random() * 6000;
+        const g = c.createGain();
+        g.gain.setValueAtTime(0.0001, t0);
+        g.gain.exponentialRampToValueAtTime(0.05 + 0.03 * lv, t0 + 0.002);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.2 + Math.random() * 0.25);
+        o.connect(g);
+        g.connect(master);
+        if (verb) g.connect(verb);
+        o.start(t0);
+        o.stop(t0 + 0.5);
+      }
+    }
+
     // Kilau serbuk emas
     const shim = noiseSource(c, 1.8);
     const hp = c.createBiquadFilter();

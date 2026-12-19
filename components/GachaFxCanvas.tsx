@@ -20,6 +20,8 @@ import { startChargeSfx, playBurstSfx, chargeBeatTimes } from "@/lib/gacha-sfx";
  *   3+  tirai aurora, cincin prisma pelangi, kelopak
  *   4+  petir (juga saat charge), korona bergerigi
  *   5   matahari penuh, mandala cahaya, serangan kedua pada +0,9 s
+ * v8: RELIK 3D hasil raymarching SDF di tengah charge (telur retak / oktahedron / permata bintang + 1..3 cincin giroskop),
+ *   retakan kaca layar menjalar saat charge lalu pecah menjadi pecahan yang meluncur keluar saat burst, nebula domain-warped.
  * v7 (tambahan): riak lantai (semua rarity, 1..4 gelombang), serpihan orbit elips (rare+), lingkaran lantai
  *   berperspektif saat charge dan burst (epic+), garis kecepatan manga (epic+), pita heliks melilit pilar (mythic+),
  *   gerhana + cincin berlian di akhir charge dan hujan aksara emas saat burst (legendary).
@@ -152,6 +154,78 @@ float corona(float r, float ang, float R, float n, float rot, float amp, float w
   return line + fill;
 }
 
+// ===== RELIK 3D (raymarching SDF) =====
+// common: bola telur retak | uncommon: oktahedron | rare+: permata bintang (dua oktahedron berpotongan)
+// epic: + 1 cincin giroskop | mythic: + 2 | legendary: + 3 (armillary). Cincin berhuruf aksara bercahaya.
+mat3 rotX(float a){ float c = cos(a); float s = sin(a); return mat3(1.0, 0.0, 0.0, 0.0, c, s, 0.0, -s, c); }
+mat3 rotY(float a){ float c = cos(a); float s = sin(a); return mat3(c, 0.0, -s, 0.0, 1.0, 0.0, s, 0.0, c); }
+mat3 rotZ(float a){ float c = cos(a); float s = sin(a); return mat3(c, s, 0.0, -s, c, 0.0, 0.0, 0.0, 1.0); }
+float sdOcta(vec3 p, float s){ p = abs(p); return (p.x + p.y + p.z - s) * 0.57735027; }
+float sdTorus(vec3 p, float R, float r){ vec2 qq = vec2(length(p.xz) - R, p.y); return length(qq) - r; }
+vec3 ringP(vec3 p, int i, float sp){
+  float fi = float(i);
+  float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
+  return rotZ(fi * 1.0472 + 0.5) * (rotX(sp * (0.55 + 0.25 * fi) * dir + fi * 2.1) * p);
+}
+vec3 coreP(vec3 p, float sp){ return rotY(sp * 0.9) * (rotX(0.5 + sp * 0.35) * p); }
+float coreSd(vec3 p, float sp){
+  if (uR < 0.5) return length(p) - 0.66;
+  vec3 pc = coreP(p, sp);
+  if (uR < 1.5) return sdOcta(pc, 1.0);
+  return max(sdOcta(pc, 1.18), sdOcta(rotY(0.785) * (rotX(0.62) * pc), 1.18));
+}
+vec2 relicMap(vec3 p, float sp, float nr){
+  vec2 res = vec2(coreSd(p, sp), 0.0);
+  for (int i = 0; i < 3; i++) {
+    if (float(i) >= nr) break;
+    float d = sdTorus(ringP(p, i, sp), 1.4 + 0.3 * float(i), 0.05 + 0.012 * float(i));
+    if (d < res.x) res = vec2(d, float(i + 1));
+  }
+  return res;
+}
+// x,y,z = warna HDR, w = alpha (0 kalau sinar meleset)
+vec4 relic(vec2 lp, float sp, float nr, vec3 A, vec3 B, float e, float k, float pls){
+  vec3 W = vec3(1.0, 0.96, 0.9);
+  vec3 ro = vec3(0.0, 0.0, 5.0);
+  vec3 rd = normalize(vec3(lp, -4.0));
+  float tt = 3.0;
+  vec2 h = vec2(1.0, 0.0);
+  bool hit = false;
+  for (int i = 0; i < 40; i++) {
+    h = relicMap(ro + rd * tt, sp, nr);
+    if (h.x < 0.002) { hit = true; break; }
+    tt += h.x * 0.9;
+    if (tt > 8.0) break;
+  }
+  if (!hit) return vec4(0.0);
+  vec3 p = ro + rd * tt;
+  vec2 ee = vec2(1.0, -1.0) * 0.004;
+  vec3 n = normalize(ee.xyy * relicMap(p + ee.xyy, sp, nr).x + ee.yyx * relicMap(p + ee.yyx, sp, nr).x +
+                     ee.yxy * relicMap(p + ee.yxy, sp, nr).x + ee.xxx * relicMap(p + ee.xxx, sp, nr).x);
+  vec3 v = -rd;
+  float nv = max(dot(n, v), 0.0);
+  float fres = pow(1.0 - nv, 3.0);
+  vec3 rf = reflect(rd, n);
+  vec3 env = mix(vec3(0.02, 0.025, 0.06), A * 0.55, smoothstep(-0.6, 0.9, rf.y));
+  env += W * pow(max(dot(rf, normalize(vec3(0.5, 0.8, 0.6))), 0.0), 18.0) * 2.2;
+  env += B * pow(max(dot(rf, normalize(vec3(-0.7, 0.2, 0.5))), 0.0), 10.0) * 1.2;
+  vec3 col = env * (0.35 + 0.65 * fres);
+  col += spec(nv * 1.3 + t * 0.05) * fres * 0.55 * smoothstep(1.5, 2.5, uR);
+  float heat = 0.25 + 1.7 * e + pls * 0.8;
+  vec3 em = mix(A, W, 0.45);
+  if (h.y < 0.5) {
+    vec3 pc = coreP(p, sp);
+    float cr = fbm(pc.xy * 2.2 + pc.z * 1.7);
+    float crack = 1.0 - smoothstep(0.0, 0.05 + 0.05 * k, abs(cr - 0.5));
+    col += em * (0.25 + crack * (1.0 + 6.0 * k * k)) * heat * (0.45 + 0.55 * (1.0 - nv));
+  } else {
+    vec3 pr = ringP(p, int(h.y) - 1, sp);
+    float dash = step(0.5, fract(atan(pr.z, pr.x) / TAU * (18.0 + 6.0 * h.y) + sp * 0.1));
+    col += mix(A, W, 0.3) * (0.25 + 0.9 * dash) * heat;
+  }
+  return vec4(col, 1.0);
+}
+
 // Proyeksi lantai: bidang datar miring di bawah item (perspektif), dipakai lingkaran lantai dan riak.
 vec2 floorP(vec2 q, float er){ return vec2(q.x, (q.y + er * 1.35) * 3.2); }
 // Lingkaran sihir di lantai (elips): pentagram ganda, cincin rune, cincin putus-putus. sc = skala radius.
@@ -269,7 +343,9 @@ void main(){
 
   // Langit malam + kabut berwarna
   vec3 col = vec3(0.006, 0.007, 0.022);
-  col += mix(B, A, 0.5) * fbm(q * 0.8 + vec2(t * 0.02, 0.0)) * 0.05 * (1.0 + 2.0 * e * (1.0 - burst) + 0.6 * burst) * (1.0 - smoothstep(0.0, 3.5, r));
+  vec2 nw = vec2(fbm(q * 1.1 + vec2(t * 0.05, 0.0)), fbm(q * 1.1 + vec2(7.3, -t * 0.04)));
+  float neb = fbm(q * 0.9 + 2.2 * nw + vec2(t * 0.02, 0.0));
+  col += mix(B, A, nw.x) * neb * neb * (0.07 + 0.08 * lv) * 2.2 * (1.0 + 2.0 * e * (1.0 - burst) + 0.6 * burst) * (1.0 - smoothstep(0.0, 3.5, r));
   for (int L = 0; L < 2; L++) {
     float fl = float(L);
     vec2 gp = q * (9.0 + 9.0 * fl) * (1.0 + 1.2 * (charging ? e : 1.0)) + vec2(0.0, t * 0.04 * (fl + 1.0));
@@ -531,6 +607,19 @@ void main(){
         }
         col += mix(A, white, 0.4) * g1(q.x, er * 0.2) * exp(-abs(q.y) * 0.4) * exp(-b2 * 3.0) * 1.8;
       }
+    }
+  }
+
+  // Relik 3D di tengah: tumbuh dan berputar makin cepat saat charge, pecah mengembang lalu lenyap saat burst
+  {
+    float rA = charging ? 1.0 : 1.0 - smoothstep(0.02, 0.24, bt);
+    float rsc = charging ? 0.55 + 0.45 * smoothstep(0.0, 0.5, k) + 0.04 * uPulse : 1.0 + bt * 5.0;
+    vec2 lp = q / (er * 0.72 * rsc);
+    if (rA > 0.01 && dot(lp, lp) < 9.0) {
+      float sp = charging ? t * 0.5 + 6.0 * e : uTc * 0.5 + 6.0 + bt * 4.0;
+      vec4 rl = relic(lp, sp, max(uR - 2.0, 0.0), A, B, charging ? e : 1.0, charging ? k : 1.0, charging ? uPulse : 0.0);
+      float boost = charging ? 1.0 + 1.5 * pre : 1.0 + 6.0 * exp(-bt * 12.0);
+      col = mix(col, rl.rgb * boost, rl.w * rA);
     }
   }
 
@@ -872,6 +961,41 @@ out vec4 o;
 vec3 aces(vec3 x){ return clamp((x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0); }
 float hash(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
 
+// Pecahan kaca di ruang log-polar. x = jarak ke tepi (0 di retakan), y = id acak, zw = arah keluar pecahan.
+vec4 shardField(vec2 d){
+  float ang = atan(d.y, d.x);
+  vec2 pv = vec2(log(length(d) + 0.04) * 2.6, ang / 6.28318 * 12.0);
+  vec2 ip = floor(pv);
+  vec2 fp = fract(pv);
+  float md = 8.0;
+  vec2 mr = vec2(0.0);
+  vec2 mc = vec2(0.0);
+  for (int j = -1; j <= 1; j++) {
+    for (int i = -1; i <= 1; i++) {
+      vec2 g = vec2(float(i), float(j));
+      vec2 cid = ip + g;
+      vec2 wid = vec2(cid.x, mod(cid.y, 12.0));
+      vec2 rv = g + vec2(hash(wid + 1.3), hash(wid + 7.1)) - fp;
+      float dd = dot(rv, rv);
+      if (dd < md) { md = dd; mr = rv; mc = cid; }
+    }
+  }
+  float edge = 8.0;
+  for (int j = -1; j <= 1; j++) {
+    for (int i = -1; i <= 1; i++) {
+      vec2 g = vec2(float(i), float(j));
+      vec2 cid = ip + g;
+      vec2 wid = vec2(cid.x, mod(cid.y, 12.0));
+      vec2 rv = g + vec2(hash(wid + 1.3), hash(wid + 7.1)) - fp;
+      vec2 df = rv - mr;
+      if (dot(df, df) > 0.00001) edge = min(edge, dot(0.5 * (mr + rv), normalize(df)));
+    }
+  }
+  vec2 wc = vec2(mc.x, mod(mc.y, 12.0));
+  float ac = (mc.y + hash(wc + 7.1)) / 12.0 * 6.28318;
+  return vec4(edge, hash(wc + 3.3), cos(ac), sin(ac));
+}
+
 void main(){
   vec2 uv = gl_FragCoord.xy / uRes;
   vec2 cuv = uC / uRes;
@@ -883,6 +1007,7 @@ void main(){
   float b2 = bt - 0.9;
   float punch2 = (uR > 4.5 && b2 >= 0.0) ? exp(-b2 * 10.0) : 0.0;
   float pk = punch * (0.6 + lv) + punch2 * 1.1;
+  vec2 uv0 = gl_FragCoord.xy / uRes;
 
   uv = cuv + (uv - cuv) * (1.0 - 0.06 * pk - (bt < 0.0 ? 0.075 * k * k * k + 0.012 * uPulse : 0.0));
 
@@ -895,6 +1020,14 @@ void main(){
     if (uR > 4.5 && b2 >= 0.0) sw += exp(-pow((rl0 - b2 * 1.7) / 0.08, 2.0)) * exp(-b2 * 1.5) * 1.2;
   }
   uv += normalize(dir0 + 1e-5) * sw * 0.028 * (0.3 + lv);
+
+  // Pecahan kaca: tiap pecahan meluncur keluar secara kaku (arah dan jarak sendiri); saat charge bergetar mengikuti taiko
+  float shMove = (bt >= 0.0 && uR > 0.5) ? (0.05 + 0.28 * lv) * (1.0 - exp(-bt * 9.0)) * exp(-bt * 2.2) : 0.0;
+  vec2 d0 = (uv0 - cuv) * asp;
+  vec2 dRad = d0 / max(length(d0), 1e-4);
+  vec4 shd = shardField(d0 - dRad * shMove * 0.75);
+  uv -= shd.zw * shMove * (0.5 + shd.y) / asp;
+  if (bt < 0.0) uv += shd.zw * 0.003 * k * k * (0.4 + uPulse) * shd.y / asp;
 
   vec2 dir = uv - cuv;
   float rl = length(dir * asp);
@@ -931,6 +1064,25 @@ void main(){
   float lateCut = bt < 0.0 ? 1.0 - 0.85 * smoothstep(0.5, 0.92, k) : 1.0;
   float blw = bt < 0.0 ? (0.07 + 0.1 * lv + 0.06 * uPulse) * lateCut : 0.3 + 0.36 * lv;
   vec3 col = sc + bl * blw + gr;
+
+  // Retakan kaca saat charge: menjalar dari pusat ke luar, jangkauan dan terangnya naik bersama rarity
+  if (bt < 0.0 && k > 0.3) {
+    float prog = smoothstep(0.3, 0.95, k);
+    float reach = (0.3 + 1.3 * lv) * prog + 0.15;
+    float live = step(shd.y, prog * 1.1) * (1.0 - smoothstep(reach * 0.75, reach, length(d0)));
+    float line = 1.0 - smoothstep(0.0, 0.012 + 0.03 * k, shd.x);
+    col += mix(uA, vec3(1.0), 0.5) * line * live * (0.5 + 2.5 * k * k) * (0.7 + uPulse * 0.6);
+  }
+  // Saat burst: celah antar pecahan memancarkan cahaya, tepinya menyala
+  if (bt >= 0.0 && uR > 0.5) {
+    float ss = exp(-bt * 1.5);
+    float gw = 0.015 + 0.9 * shMove;
+    float inShard = smoothstep(gw * 0.6, gw, shd.x);
+    float rim = exp(-pow((shd.x - gw) / 0.025, 2.0));
+    vec3 gapC = mix(uA, vec3(1.0), 0.6) * (1.6 + 2.0 * lv) * exp(-bt * 1.6) + bl * 0.6;
+    vec3 shattered = mix(gapC, col, inShard) + mix(uA, vec3(1.0), 0.4) * rim * inShard * exp(-bt * 3.0) * (0.5 + lv);
+    col = mix(col, shattered, ss);
+  }
 
   // Kilatan sesaat berwarna rarity (bukan putih polos)
   vec3 tint = mix(uA, vec3(1.0), 0.45);
