@@ -117,7 +117,7 @@ function Hanko({ stars, size = 38, className = "" }: { stars: number; size?: num
 }
 
 /** Cincin kintsugi: porselen retak yang diisi emas, menjadi bingkai panggung item. */
-function KintsugiRing({ color }: { color: string }) {
+function KintsugiRing({ color, uid = "gx-disc" }: { color: string; uid?: string }) {
   const cracks = [
     "M50 4 L47 13 L51 20 L48 26",
     "M88 22 L80 28 L82 36 L76 41",
@@ -130,13 +130,13 @@ function KintsugiRing({ color }: { color: string }) {
   return (
     <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full" aria-hidden="true">
       <defs>
-        <radialGradient id="gx-disc" cx="50%" cy="46%" r="55%">
+        <radialGradient id={uid} cx="50%" cy="46%" r="55%">
           <stop offset="0%" stopColor={color} stopOpacity="0.2" />
           <stop offset="70%" stopColor={LACQUER} stopOpacity="0.92" />
           <stop offset="100%" stopColor={LACQUER} stopOpacity="0.97" />
         </radialGradient>
       </defs>
-      <circle cx="50" cy="50" r="47" fill="url(#gx-disc)" stroke={color} strokeOpacity="0.55" strokeWidth="0.7" />
+      <circle cx="50" cy="50" r="47" fill={`url(#${uid})`} stroke={color} strokeOpacity="0.55" strokeWidth="0.7" />
       <circle cx="50" cy="50" r="44" fill="none" stroke={color} strokeOpacity="0.25" strokeWidth="0.3" />
       <g fill="none" stroke={color} strokeLinecap="round" strokeLinejoin="round" style={{ filter: `drop-shadow(0 0 1.2px ${color})` }}>
         {cracks.map((d, i) => (
@@ -144,6 +144,70 @@ function KintsugiRing({ color }: { color: string }) {
         ))}
       </g>
     </svg>
+  );
+}
+
+/** Tangga kelangkaan, dipakai sebagai legenda di kartu beranda (urut dari paling umum). */
+const RARITY_LADDER = Object.entries(RARITY_FX).sort((a, b) => a[1].index - b[1].index);
+
+/** Cincin tanda-ukur halus yang berputar pelan di sekeliling panggung item. */
+function TickRing({ color }: { color: string }) {
+  const ticks = Array.from({ length: 72 }, (_, i) => i);
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      aria-hidden="true"
+      className="gx-ticks pointer-events-none absolute -left-[3%] -top-[3%] h-[106%] w-[106%]"
+    >
+      {ticks.map((i) => {
+        const major = i % 6 === 0;
+        const a = (i / 72) * Math.PI * 2;
+        const r1 = 49.5;
+        const r2 = major ? 46.4 : 48.2;
+        return (
+          <line
+            key={i}
+            x1={(50 + Math.cos(a) * r1).toFixed(2)}
+            y1={(50 + Math.sin(a) * r1).toFixed(2)}
+            x2={(50 + Math.cos(a) * r2).toFixed(2)}
+            y2={(50 + Math.sin(a) * r2).toFixed(2)}
+            stroke={color}
+            strokeOpacity={major ? 0.75 : 0.3}
+            strokeWidth={major ? 0.5 : 0.25}
+            strokeLinecap="round"
+          />
+        );
+      })}
+    </svg>
+  );
+}
+
+/** Bejana kintsugi di kartu beranda: saldo token ditulis di tengah porselen retak berisi emas. */
+function Vessel({ tokens, infinite }: { tokens: number; infinite: boolean }) {
+  const empty = !infinite && tokens <= 0;
+  return (
+    <div
+      role="img"
+      aria-label={infinite ? "Token tak terbatas (mode simulasi)" : `Saldo ${tokens} token`}
+      className="gx-vessel relative h-36 w-36 shrink-0 sm:h-44 sm:w-44"
+    >
+      <KintsugiRing color={GOLD} uid="gx-disc-home" />
+      <TickRing color={GOLD} />
+      <div className="absolute inset-0 flex flex-col items-center justify-center">
+        <span
+          className="font-mincho text-5xl font-black leading-none tabular-nums sm:text-6xl"
+          style={{
+            background: empty ? "none" : "linear-gradient(to bottom, #FFFFFF, #F6E2A8 55%, #B8893A)",
+            WebkitBackgroundClip: empty ? undefined : "text",
+            backgroundClip: empty ? undefined : "text",
+            color: empty ? "#6F6A5E" : "transparent",
+          }}
+        >
+          {infinite ? "∞" : tokens}
+        </span>
+        <span className="mt-1.5 text-xs font-bold text-[#A8A194]">{empty ? "token habis" : "token"}</span>
+      </div>
+    </div>
   );
 }
 
@@ -332,10 +396,19 @@ const GACHA_CSS = `
   animation-duration: .01s !important;
 }
 
+/* Cincin tanda-ukur & bejana beranda */
+@keyframes gx-tick-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.gx-ticks { animation: gx-tick-spin 70s linear infinite; }
+@keyframes gx-vessel-breathe {
+  0%, 100% { filter: drop-shadow(0 0 5px rgba(233, 196, 106, .22)); }
+  50% { filter: drop-shadow(0 0 18px rgba(233, 196, 106, .55)); }
+}
+.gx-vessel { animation: gx-vessel-breathe 5s ease-in-out infinite; }
+
 @media (prefers-reduced-motion: reduce) {
   .gx-shake, .gx-impact, .gx-fade, .gx-rise, .gx-pulse, .gx-star, .gx-chip, .gx-wipe,
   .gx-item-in, .gx-shard, .gx-hanko, .gx-orbit-a, .gx-sway, .gx-tilt, .gx-holo, .gx-glare,
-  .gx-cta-sheen, .gx-tile { animation: none !important; }
+  .gx-cta-sheen, .gx-tile, .gx-ticks, .gx-vessel { animation: none !important; }
   .gx-shard { opacity: 0; }
 }
 `;
@@ -643,6 +716,8 @@ export default function HomeGacha() {
   const chargeSecs = fx ? fx.chargeSeconds * (queue.length > 1 && revealIndex < queue.length - 1 ? 0.5 : 1) : 0;
   const isFrame = reward?.kind === "frame";
   const revealing = phase === "reveal" && reward && fx;
+  const isLast = revealIndex >= queue.length - 1;
+  const continueLabel = !ready ? "Ketuk untuk melewati" : !isLast ? "Berikutnya" : queue.length > 1 ? "Lihat hasil" : "Selesai";
 
   // Data ringkasan roll 10x: urut dari rarity tertinggi, plus hitungan per rarity dan total XP.
   const summaryItems = [...rewards].sort(
@@ -679,7 +754,7 @@ export default function HomeGacha() {
         aria-label="Hasil gacha"
       >
         {phase === "summary" ? (
-          <div className="gx-rise absolute inset-0 z-10 flex flex-col items-center justify-center gap-5 p-4">
+          <div className="gx-rise absolute inset-0 z-10 flex flex-col items-center justify-center gap-4 p-4">
             {/* kanji latar */}
             <span
               aria-hidden="true"
@@ -690,20 +765,17 @@ export default function HomeGacha() {
             </span>
 
             <div className="relative text-center">
-              <p className="text-[10px] font-black tracking-[0.5em]" style={{ color: GOLD }}>
-                金継ぎ · {rewards.length}×
-              </p>
-              <h2 className="mt-1.5 bg-gradient-to-b from-white via-[#F6E2A8] to-[#B8893A] bg-clip-text font-mincho text-3xl font-black tracking-[0.14em] text-transparent">
-                HASIL GACHA
+              <h2 className="bg-gradient-to-b from-white via-[#F6E2A8] to-[#B8893A] bg-clip-text font-mincho text-3xl font-black tracking-[0.08em] text-transparent sm:text-4xl">
+                Hasil gacha
               </h2>
               <div className="mx-auto mt-2 h-px w-40" style={{ background: `linear-gradient(90deg, transparent, ${GOLD}, transparent)` }} />
-              <p className="mt-3 flex flex-wrap items-center justify-center gap-x-2 gap-y-1.5 text-[10px] font-black tracking-[0.2em]">
+              <p className="mt-3 flex flex-wrap items-center justify-center gap-x-2 gap-y-1.5 text-xs font-bold">
                 {Object.entries(summaryCounts).map(([rarity, n]) => {
                   const rfx = RARITY_FX[rarity as keyof typeof RARITY_FX];
                   return (
                     <span
                       key={rarity}
-                      className="rounded-md border px-2.5 py-1"
+                      className="rounded-full border px-3 py-1"
                       style={{ color: rfx.css, borderColor: `${rfx.css}55`, background: `${rfx.css}14` }}
                     >
                       {rfx.label} ×{n}
@@ -712,20 +784,29 @@ export default function HomeGacha() {
                 })}
               </p>
               {summaryXp > 0 && (
-                <p className="mt-2 text-xs font-bold tracking-[0.2em] text-[#B6A98E]">
+                <p className="mt-2 text-sm font-bold text-[#B6A98E]">
                   {devMode ? `+${summaryXp} XP (simulasi, tidak diberikan)` : `+${summaryXp} XP`}
                 </p>
               )}
             </div>
 
-            <div className="relative grid max-h-[56svh] w-[min(94vw,760px)] grid-cols-2 gap-2.5 overflow-y-auto p-1.5 sm:grid-cols-5">
+            <div
+              className={
+                "relative grid max-h-[60svh] auto-rows-[minmax(10rem,auto)] gap-2.5 overflow-y-auto p-1.5 " +
+                (summaryItems.length === 1 ? "w-[min(62vw,250px)] grid-cols-1" : "w-[min(94vw,760px)] grid-cols-3 sm:grid-cols-5")
+              }
+            >
               {summaryItems.map((item, index) => {
                 const rfx = RARITY_FX[item.rarity];
                 const best = index === 0;
+                const hero = best && summaryItems.length > 1;
                 return (
                   <div
                     key={`${item.id}-${index}`}
-                    className="gx-tile relative flex min-h-48 flex-col items-center justify-center overflow-hidden rounded-xl px-2 pb-3 pt-4 text-center"
+                    className={
+                      "gx-tile relative flex flex-col items-center justify-center overflow-hidden px-2 pb-3 pt-4 text-center " +
+                      (hero ? "col-span-2 row-span-2 rounded-2xl" : "rounded-xl")
+                    }
                     style={{
                       animationDelay: `${Math.min(index, 9) * 0.06}s`,
                       background: `radial-gradient(circle at 50% 28%, ${rfx.css}26 0%, ${LACQUER} 74%)`,
@@ -743,14 +824,17 @@ export default function HomeGacha() {
                       style={{ background: rfx.css }}
                     />
                     <span
-                      aria-hidden="true"
-                      className="pointer-events-none absolute left-2 top-2 text-[8px] font-black tracking-[0.2em]"
+                      className="absolute left-2.5 top-2.5 text-[10px] font-black tracking-[0.12em]"
                       style={{ color: rfx.css }}
                     >
                       {rfx.label}
                     </span>
-                    {best && <Hanko stars={rfx.stars} size={28} className="gx-hanko-static absolute right-1.5 top-1.5 z-20" />}
-                    <div className="relative isolate z-0 flex h-24 w-full shrink-0 items-center justify-center">
+                    {best && <Hanko stars={rfx.stars} size={hero ? 36 : 28} className="gx-hanko-static absolute right-1.5 top-1.5 z-20" />}
+                    <div
+                      className={
+                        "relative isolate z-0 flex w-full shrink-0 items-center justify-center " + (hero ? "h-44" : "h-24")
+                      }
+                    >
                       {item.kind === "frame" ? (
                         <div className="relative aspect-square h-[68%]">
                           <RankFrame
@@ -771,10 +855,15 @@ export default function HomeGacha() {
                         </div>
                       )}
                     </div>
-                    <span className="relative z-10 mt-1 text-[10px] leading-none" style={{ color: rfx.css }}>
+                    <span className={"relative z-10 mt-1 leading-none " + (hero ? "text-sm" : "text-[10px]")} style={{ color: rfx.css }}>
                       {"★".repeat(rfx.stars)}
                     </span>
-                    <span className="relative z-10 mt-1.5 font-mincho text-[12px] font-semibold leading-tight text-[#F3E7C8]">
+                    <span
+                      className={
+                        "relative z-10 mt-1.5 font-mincho font-semibold leading-tight text-[#F3E7C8] " +
+                        (hero ? "text-base" : "text-[12px]")
+                      }
+                    >
                       {item.name}
                     </span>
                     {item.kind === "xp-scroll" && (
@@ -789,11 +878,11 @@ export default function HomeGacha() {
               type="button"
               onClick={closeReward}
               autoFocus
-              className="relative min-h-12 min-w-52 overflow-hidden rounded-xl px-8 py-2.5 text-xs font-black tracking-[0.3em] text-[#1A1206] shadow-[0_10px_34px_-10px_rgba(233,196,106,0.8)] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E]"
+              className="relative min-h-12 min-w-52 overflow-hidden rounded-full px-8 py-2.5 text-sm font-bold text-[#1A1206] shadow-[0_10px_34px_-10px_rgba(233,196,106,0.8)] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E]"
               style={{ background: "linear-gradient(135deg, #F6E2A8, #B8893A)" }}
             >
               <span aria-hidden="true" className="gx-cta-sheen pointer-events-none absolute inset-0" />
-              <span className="relative">SELESAI</span>
+              <span className="relative">Selesai</span>
             </button>
           </div>
         ) : (
@@ -851,43 +940,59 @@ export default function HomeGacha() {
               />
 
               {/* Bar atas */}
-              <div className="absolute inset-x-0 top-0 z-30 flex items-start justify-between gap-3 px-4 pt-4 sm:px-7 sm:pt-6">
-                <div className="flex items-center gap-2.5">
-                  <span
-                    aria-hidden="true"
-                    className="gx-hanko gx-hanko-static inline-flex h-8 w-8 items-center justify-center font-mincho text-base font-black"
-                  >
-                    籤
-                  </span>
-                  <span className="flex flex-col leading-tight">
-                    <span className="text-[9px] font-black tracking-[0.42em] text-white/45">GACHA · ガチャ</span>
-                    <span className="text-[11px] font-black tracking-[0.28em]" style={{ color: GOLD }}>
-                      BERANDA
-                    </span>
-                  </span>
-                </div>
-                <div className="flex items-center gap-2">
-                  {queue.length > 1 && (
-                    <span className="rounded-md border border-white/10 bg-black/40 px-3 py-1.5 text-[10px] font-black tracking-[0.26em] text-white/60 tabular-nums">
-                      {String(revealIndex + 1).padStart(2, "0")}
-                      <span className="px-1 text-white/25">/</span>
-                      {String(queue.length).padStart(2, "0")}
-                    </span>
-                  )}
-                  {queue.length > 1 && (
-                    <button
-                      type="button"
-                      onClick={(event) => {
-                        event.stopPropagation();
-                        grantRewards();
-                        setPhase("summary");
-                      }}
-                      className="rounded-md border border-white/15 bg-black/40 px-3 py-1.5 text-[10px] font-black tracking-[0.22em] text-white/60 transition hover:border-white/30 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E]"
+              <div className="absolute inset-x-0 top-0 z-30 px-4 pt-4 sm:px-7 sm:pt-6">
+                <div className="flex items-center justify-between gap-3">
+                  <div className="flex items-center gap-2.5">
+                    <span
+                      aria-hidden="true"
+                      className="gx-hanko gx-hanko-static inline-flex h-8 w-8 items-center justify-center font-mincho text-base font-black"
                     >
-                      LEWATI
-                    </button>
+                      籤
+                    </span>
+                    <span className="font-mincho text-base font-black text-[#F6EBCB]">Gacha Beranda</span>
+                  </div>
+                  {queue.length > 1 && (
+                    <div className="flex items-center gap-2.5">
+                      <span className="text-xs font-bold tabular-nums text-white/60">
+                        {revealIndex + 1} / {queue.length}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={(event) => {
+                          event.stopPropagation();
+                          grantRewards();
+                          setPhase("summary");
+                        }}
+                        className="rounded-full border border-white/15 bg-black/40 px-3.5 py-1.5 text-xs font-bold text-white/70 transition hover:border-white/30 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E]"
+                      >
+                        Lewati ke hasil
+                      </button>
+                    </div>
                   )}
                 </div>
+                {queue.length > 1 && (
+                  <div
+                    className="mt-3 flex gap-1"
+                    role="progressbar"
+                    aria-label="Urutan hadiah"
+                    aria-valuemin={1}
+                    aria-valuemax={queue.length}
+                    aria-valuenow={revealIndex + 1}
+                  >
+                    {queue.map((item, i) => {
+                      const done = i < revealIndex;
+                      const current = i === revealIndex;
+                      const segColor = done ? RARITY_FX[item.rarity].css : current ? "#FFFFFF" : "rgba(255,255,255,0.14)";
+                      return (
+                        <span
+                          key={i}
+                          className={"h-[3px] flex-1 rounded-full transition-colors duration-500 " + (current && phase === "charging" ? "gx-pulse" : "")}
+                          style={{ background: segColor, boxShadow: current ? "0 0 10px rgba(255,255,255,.7)" : undefined }}
+                        />
+                      );
+                    })}
+                  </div>
+                )}
               </div>
 
               {/* Panggung item */}
@@ -911,6 +1016,7 @@ export default function HomeGacha() {
                               className="gx-orbit-a pointer-events-none absolute inset-[1%] rounded-full border border-dashed"
                               style={{ borderColor: `${fx.css}44` }}
                             />
+                            <TickRing color={fx.css} />
                             <div
                               aria-hidden="true"
                               className="absolute inset-[5%] rounded-full"
@@ -957,12 +1063,12 @@ export default function HomeGacha() {
               {/* Tulisan hadiah + petunjuk ketuk */}
               <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 flex flex-col items-center px-6 pb-[max(1.75rem,env(safe-area-inset-bottom))] text-center">
                 {phase === "charging" ? (
-                  <div className="flex flex-col items-center gap-2.5">
-                    <p className="gx-pulse text-sm font-black tracking-[0.5em]" style={{ color: GOLD }}>
-                      MEMANGGIL
+                  <div className="flex flex-col items-center gap-3">
+                    <p className="gx-pulse font-mincho text-lg font-black tracking-[0.3em]" style={{ color: GOLD }}>
+                      Memanggil…
                     </p>
                     {/* progres: garis retak yang terisi emas */}
-                    <div className="relative h-[3px] w-48 overflow-hidden rounded-full bg-white/10">
+                    <div className="relative h-[3px] w-52 overflow-hidden rounded-full bg-white/10">
                       <div
                         className="absolute inset-y-0 left-0 rounded-full"
                         style={{
@@ -972,17 +1078,15 @@ export default function HomeGacha() {
                         }}
                       />
                     </div>
-                    <p className="mt-1 text-[9px] font-bold tracking-[0.34em] text-white/35">
-                      KETUK UNTUK MELOMPAT
-                    </p>
+                    <p className="text-xs text-white/40">Ketuk layar untuk melompat</p>
                   </div>
                 ) : (
-                  <div className="flex flex-col items-center">
-                    <div className="flex items-center gap-3">
-                      <Hanko stars={fx.stars} size={42} />
+                  <div className="flex w-full max-w-md flex-col items-center">
+                    <div className="flex items-center gap-3.5">
+                      <Hanko stars={fx.stars} size={46} />
                       <div className="flex flex-col items-start">
                         <div
-                          className="gx-chip text-[10px] font-black tracking-[0.5em]"
+                          className="gx-chip text-sm font-black tracking-[0.22em]"
                           style={{ color: fx.css, animationDelay: "0.4s", textShadow: `0 0 18px ${fx.css}` }}
                         >
                           {fx.label}
@@ -1005,10 +1109,10 @@ export default function HomeGacha() {
                       </div>
                     </div>
                     <h2
-                      className="gx-wipe mt-3 overflow-hidden font-mincho font-black tracking-[0.08em] text-[#FBF1D8]"
+                      className="gx-wipe mt-3.5 overflow-hidden font-mincho font-black tracking-[0.06em] text-[#FBF1D8]"
                       style={{
                         animationDelay: "0.95s",
-                        fontSize: "clamp(1.35rem, min(7vw, 4.2svh), 2.15rem)",
+                        fontSize: "clamp(1.5rem, min(7.5vw, 4.4svh), 2.4rem)",
                         textShadow: `0 0 26px ${fx.css}88, 0 2px 18px rgba(0,0,0,0.9)`,
                       }}
                     >
@@ -1016,29 +1120,38 @@ export default function HomeGacha() {
                     </h2>
                     <div
                       aria-hidden="true"
-                      className="gx-wipe mt-1.5 h-px w-44"
+                      className="gx-wipe mt-2 h-px w-52"
                       style={{ animationDelay: "1.1s", background: `linear-gradient(90deg, transparent, ${fx.css}, transparent)` }}
                     />
-                    {!isFrame && (
-                      <p
-                        className="gx-rise mt-1.5 text-sm font-bold tracking-[0.22em] text-[#D8CDB4]"
-                        style={{ animationDelay: "1.2s" }}
-                      >
-                        +{reward.xp} XP
-                      </p>
-                    )}
+                    <p className="gx-rise mt-2 text-sm font-bold text-[#D8CDB4]" style={{ animationDelay: "1.2s" }}>
+                      {isFrame ? "Bingkai avatar" : `+${reward.xp} XP`}
+                    </p>
                     <button
                       ref={buttonRef}
                       type="button"
+                      aria-disabled={!ready}
                       onClick={(event) => {
+                        // Belum siap: klik diteruskan ke layar, jadi berfungsi sebagai "lewati animasi".
+                        if (!ready) return;
                         event.stopPropagation();
                         closeReward();
                       }}
-                      disabled={!ready}
-                      className="gx-rise pointer-events-auto mt-5 text-[10px] font-black tracking-[0.4em] text-white/55 transition hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:cursor-default disabled:text-white/30"
-                      style={{ animationDelay: "1.4s" }}
+                      className={
+                        "gx-rise pointer-events-auto mt-5 inline-flex min-h-11 items-center justify-center rounded-full border px-8 text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] " +
+                        (ready ? "text-[#1A1206] hover:brightness-110" : "border-white/15 text-white/50")
+                      }
+                      style={{
+                        animationDelay: "1.4s",
+                        ...(ready
+                          ? {
+                              background: "linear-gradient(135deg, #F6E2A8, #C8963F)",
+                              borderColor: "transparent",
+                              boxShadow: "0 10px 30px -10px rgba(233,196,106,.85)",
+                            }
+                          : {}),
+                      }}
                     >
-                      {ready ? "KETUK UNTUK LANJUT" : "KETUK UNTUK MELEWATI"}
+                      {continueLabel}
                     </button>
                   </div>
                 )}
@@ -1054,17 +1167,17 @@ export default function HomeGacha() {
       <style>{GACHA_CSS}</style>
 
       <section
-        className="relative overflow-hidden rounded-3xl p-6 shadow-2xl"
+        className="relative overflow-hidden rounded-[28px] p-5 sm:p-7"
         style={{
-          background: `${CARD_CRACKS} right top / 420px 260px no-repeat, radial-gradient(ellipse 70% 120% at 100% 0%, ${GOLD}1f 0%, transparent 60%), linear-gradient(135deg, #0D0E18 0%, ${LACQUER} 55%, #0A0A12 100%)`,
+          background: `${CARD_CRACKS} right top / 420px 260px no-repeat, radial-gradient(ellipse 60% 110% at 0% 50%, ${GOLD}1a 0%, transparent 62%), linear-gradient(135deg, #0D0E18 0%, ${LACQUER} 55%, #0A0A12 100%)`,
           boxShadow: `0 0 0 1px ${GOLD}40, 0 0 0 5px ${LACQUER}, 0 0 0 6px ${GOLD}22, 0 24px 50px -24px rgba(0,0,0,.9)`,
         }}
       >
         {/* kanji latar */}
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute -bottom-10 right-4 select-none font-mincho text-[180px] font-black leading-none"
-          style={{ color: GOLD, opacity: 0.045 }}
+          className="pointer-events-none absolute -bottom-12 right-3 select-none font-mincho text-[200px] font-black leading-none"
+          style={{ color: GOLD, opacity: 0.04 }}
         >
           籤
         </span>
@@ -1074,107 +1187,71 @@ export default function HomeGacha() {
           style={{ background: `linear-gradient(90deg, transparent, ${GOLD}aa, transparent)` }}
         />
 
-        <div className="relative flex flex-wrap items-center justify-between gap-5">
-          <div className="flex items-start gap-3.5">
-            <span
-              aria-hidden="true"
-              className="gx-hanko gx-hanko-static mt-0.5 inline-flex h-11 w-11 shrink-0 items-center justify-center font-mincho text-xl font-black"
-            >
-              籤
-            </span>
-            <div>
-              <p className="text-[9px] font-black tracking-[0.3em]" style={{ color: GOLD }}>
-                GACHA • ガチャ
-              </p>
-              <h3 className="mt-1 font-mincho text-xl font-black text-[#F6EBCB]">Gacha Beranda</h3>
-              <p className="mt-1 max-w-xl text-xs text-[#9C968A]">
-                Roll untuk mendapatkan bingkai Gelap/Cute atau XP Scroll. 1 Token per roll.
-              </p>
-              {(SHOW_DEV_TOGGLE || devMode) && (
-                <button
-                  type="button"
-                  role="switch"
-                  aria-checked={devMode}
-                  onClick={() => toggleDevMode(!devMode)}
-                  disabled={phase !== "idle"}
-                  className={
-                    "mt-2 inline-flex items-center gap-2 rounded-md border px-2.5 py-1 text-[10px] font-black tracking-[0.12em] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 disabled:opacity-60 " +
-                    (devMode
-                      ? "border-amber-400/60 bg-amber-400/10 text-amber-300"
-                      : "border-white/10 bg-white/[0.03] text-[#9C968A] hover:border-amber-400/40")
-                  }
+        <div className="relative flex flex-col items-center gap-6 sm:flex-row sm:gap-9">
+          <Vessel tokens={tokens} infinite={devMode} />
+
+          <div className="min-w-0 flex-1 text-center sm:text-left">
+            <div className="flex items-center justify-center gap-3 sm:justify-start">
+              <span
+                aria-hidden="true"
+                className="gx-hanko gx-hanko-static inline-flex h-9 w-9 shrink-0 items-center justify-center font-mincho text-lg font-black"
+              >
+                籤
+              </span>
+              <h3 className="font-mincho text-2xl font-black text-[#F6EBCB] sm:text-3xl">Gacha Beranda</h3>
+            </div>
+            <p className="mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-[#A8A194] sm:mx-0">
+              Dapatkan bingkai avatar Gelap atau Cute, dan XP Scroll. Setiap roll memakai 1 token.
+            </p>
+
+            <ul className="mt-3.5 flex flex-wrap justify-center gap-1.5 sm:justify-start" aria-label="Tingkat kelangkaan">
+              {RARITY_LADDER.map(([key, rfx]) => (
+                <li
+                  key={key}
+                  className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-bold"
+                  style={{ color: rfx.css, borderColor: `${rfx.css}40`, background: `${rfx.css}12` }}
                 >
                   <span
                     aria-hidden="true"
-                    className={"h-2 w-2 rounded-full " + (devMode ? "bg-amber-300 shadow-[0_0_8px_#FCD34D]" : "bg-white/25")}
+                    className="h-1.5 w-1.5 rounded-full"
+                    style={{ background: rfx.css, boxShadow: `0 0 8px ${rfx.css}` }}
                   />
-                  {devMode ? "MODE SIMULASI AKTIF: roll gratis, XP tidak diberikan" : "MODE SIMULASI: MATI (tes tanpa token)"}
-                </button>
-              )}
+                  {rfx.label}
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-5 flex flex-wrap justify-center gap-3 sm:justify-start">
+              {PULL_COUNTS.map((count) => {
+                const primary = count === 10;
+                const short = !devMode && tokens < count;
+                return (
+                  <button
+                    key={count}
+                    type="button"
+                    onClick={() => handleRoll(count)}
+                    disabled={phase !== "idle"}
+                    className={
+                      "group relative inline-flex min-h-14 items-center gap-3 overflow-hidden rounded-2xl px-6 py-2.5 text-left font-black transition hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:opacity-60 " +
+                      (primary ? "text-[#1A1206]" : "text-[#E9C46A]") +
+                      (short ? " saturate-50" : "")
+                    }
+                    style={
+                      primary
+                        ? { background: "linear-gradient(135deg, #F6E2A8, #C8963F)", boxShadow: "0 10px 28px -10px rgba(233,196,106,.9)" }
+                        : { border: `1px solid ${GOLD}99`, background: `${GOLD}14`, boxShadow: `0 0 20px -8px ${GOLD}` }
+                    }
+                  >
+                    {primary && <span aria-hidden="true" className="gx-cta-sheen pointer-events-none absolute inset-0" />}
+                    <Gift size={20} className={"relative " + (phase !== "idle" ? "animate-spin" : "")} />
+                    <span className="relative flex flex-col leading-tight">
+                      <span className="text-base">{phase !== "idle" ? "Memutar..." : `Gacha ${count}x`}</span>
+                      <span className="text-xs font-bold opacity-70">{count} token</span>
+                    </span>
+                  </button>
+                );
+              })}
             </div>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-3">
-            <button
-              type="button"
-              role="switch"
-              aria-checked={skipAll}
-              onClick={() => toggleSkipAll(!skipAll)}
-              disabled={phase !== "idle"}
-              className={
-                "group inline-flex select-none items-center gap-2 rounded-lg border py-1.5 pl-3 pr-1.5 text-xs font-black tracking-wide transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:opacity-60 " +
-                (skipAll
-                  ? "border-[#E9C46A]/70 bg-[#E9C46A]/15 text-[#E9C46A] shadow-[0_0_16px_rgba(233,196,106,0.2)]"
-                  : "border-white/10 bg-white/[0.03] text-[#9C968A] hover:border-[#E9C46A]/40")
-              }
-            >
-              <FastForward size={14} className={skipAll ? "fill-current" : ""} />
-              Lewati animasi
-              <span
-                aria-hidden="true"
-                className={"relative h-5 w-9 rounded-md transition-colors " + (skipAll ? "bg-[#E9C46A]" : "bg-white/15")}
-              >
-                <span
-                  className={
-                    "absolute top-0.5 h-4 w-4 rounded-[5px] bg-white shadow transition-all " +
-                    (skipAll ? "left-[18px]" : "left-0.5")
-                  }
-                />
-              </span>
-            </button>
-
-            <span
-              className="inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-bold tabular-nums text-[#D9CFB8]"
-              style={{ borderColor: `${GOLD}33`, background: `${GOLD}0d` }}
-            >
-              <Coins size={13} style={{ color: GOLD }} />
-              Token: {devMode ? "∞" : tokens}
-            </span>
-
-            {PULL_COUNTS.map((count) => (
-              <button
-                key={count}
-                type="button"
-                onClick={() => handleRoll(count)}
-                disabled={phase !== "idle"}
-                className={
-                  "group relative inline-flex items-center gap-2.5 overflow-hidden rounded-xl px-5 py-2.5 text-sm font-black shadow-lg transition hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:opacity-60 " +
-                  (count === 1 ? "text-[#1A1206]" : "text-[#E9C46A]")
-                }
-                style={
-                  count === 1
-                    ? { background: "linear-gradient(135deg, #F6E2A8, #C8963F)", boxShadow: "0 8px 26px -10px rgba(233,196,106,.9)" }
-                    : { border: `1px solid ${GOLD}99`, background: `${GOLD}14`, boxShadow: `0 0 20px -8px ${GOLD}` }
-                }
-              >
-                {count === 1 && <span aria-hidden="true" className="gx-cta-sheen pointer-events-none absolute inset-0" />}
-                <Gift size={18} className={"relative " + (phase !== "idle" ? "animate-spin" : "")} />
-                <span className="relative flex flex-col items-start leading-tight">
-                  <span>{phase !== "idle" ? "Rolling..." : `Gacha ${count}x`}</span>
-                  <span className="text-[9px] font-black tracking-[0.2em] opacity-70">{count} TOKEN</span>
-                </span>
-              </button>
-            ))}
           </div>
         </div>
 
@@ -1182,7 +1259,7 @@ export default function HomeGacha() {
           <div
             key={notice.id}
             role="alert"
-            className="gx-rise relative mt-4 flex items-start gap-2.5 rounded-xl border px-4 py-3 text-xs font-bold leading-snug"
+            className="gx-rise relative mt-5 flex items-start gap-2.5 rounded-xl border px-4 py-3 text-xs font-bold leading-snug"
             style={{ borderColor: `${VERMILION}88`, background: `${VERMILION}1f`, color: "#FFD3CC" }}
           >
             <Coins size={16} className="mt-px shrink-0" />
@@ -1197,6 +1274,62 @@ export default function HomeGacha() {
             </button>
           </div>
         )}
+
+        {/* Pengaturan */}
+        <div
+          className="relative mt-5 flex flex-wrap items-center justify-center gap-3 border-t pt-4 sm:justify-between"
+          style={{ borderColor: `${GOLD}1f` }}
+        >
+          <button
+            type="button"
+            role="switch"
+            aria-checked={skipAll}
+            onClick={() => toggleSkipAll(!skipAll)}
+            disabled={phase !== "idle"}
+            className={
+              "group inline-flex select-none items-center gap-2 rounded-lg border py-1.5 pl-3 pr-1.5 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:opacity-60 " +
+              (skipAll
+                ? "border-[#E9C46A]/70 bg-[#E9C46A]/15 text-[#E9C46A]"
+                : "border-white/10 bg-white/[0.03] text-[#9C968A] hover:border-[#E9C46A]/40")
+            }
+          >
+            <FastForward size={14} className={skipAll ? "fill-current" : ""} />
+            Lewati animasi
+            <span
+              aria-hidden="true"
+              className={"relative h-5 w-9 rounded-md transition-colors " + (skipAll ? "bg-[#E9C46A]" : "bg-white/15")}
+            >
+              <span
+                className={
+                  "absolute top-0.5 h-4 w-4 rounded-[5px] bg-white shadow transition-all " +
+                  (skipAll ? "left-[18px]" : "left-0.5")
+                }
+              />
+            </span>
+          </button>
+
+          {(SHOW_DEV_TOGGLE || devMode) && (
+            <button
+              type="button"
+              role="switch"
+              aria-checked={devMode}
+              onClick={() => toggleDevMode(!devMode)}
+              disabled={phase !== "idle"}
+              className={
+                "inline-flex items-center gap-2 rounded-md border px-2.5 py-1.5 text-[11px] font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 disabled:opacity-60 " +
+                (devMode
+                  ? "border-amber-400/60 bg-amber-400/10 text-amber-300"
+                  : "border-white/10 bg-white/[0.03] text-[#9C968A] hover:border-amber-400/40")
+              }
+            >
+              <span
+                aria-hidden="true"
+                className={"h-2 w-2 rounded-full " + (devMode ? "bg-amber-300 shadow-[0_0_8px_#FCD34D]" : "bg-white/25")}
+              />
+              {devMode ? "Mode simulasi aktif: roll gratis, XP tidak diberikan" : "Mode simulasi mati (tes tanpa token)"}
+            </button>
+          )}
+        </div>
       </section>
 
       {/* Portal ke <body>: lepas dari stacking context halaman, jadi menutup BottomNav juga */}
