@@ -274,7 +274,7 @@ float tickRing(float r, float ang, float rad, float thick, float count, float sp
 vec3 magicCircle(float r, float ang, float g){
   vec3 goldW = mix(vec3(1.0, 0.95, 0.82), c3, 0.22);
   vec3 white = vec3(1.0);
-  float flow = 0.6 + 0.4 * pow(0.5 + 0.5 * cos(ang - t * 0.6), 2.0);
+  float flow = 0.6 + 0.4 * pow(0.5 + 0.5 * cos(ang - t * 1.4), 2.0);
   float glow = exp(-pow((r - 1.3) / 0.34, 2.0)) * 0.22;
   float sLine = 0.0;
   float sRune = 0.0;
@@ -282,17 +282,17 @@ vec3 magicCircle(float r, float ang, float g){
   // Pita dalam: dua garis lembut + gerigi
   float inOn = 0.8 + 0.2 * smoothstep(0.0, 0.3, g);
   sLine += (exp(-pow((r - 1.08) / 0.028, 2.0)) + exp(-pow((r - 1.17) / 0.025, 2.0)) * 0.85) * inOn;
-  sRune += tickRing(r, ang, 1.125, 0.035, 48.0, t * 0.15) * 0.75 * inOn;
+  sRune += tickRing(r, ang, 1.125, 0.035, 48.0, t * 0.4) * 0.75 * inOn;
 
   // Pita tengah: pita rune berputar pelan (sudah tampil sejak rank rendah)
   float midOn = smoothstep(0.0, 0.09, g);
   sLine += (exp(-pow((r - 1.235) / 0.026, 2.0)) + exp(-pow((r - 1.365) / 0.028, 2.0))) * midOn * 0.9;
-  sRune += runeBand(r, ang, 1.3, 0.055, 22.0, -t * 0.09, 5.0) * midOn * 1.05;
+  sRune += runeBand(r, ang, 1.3, 0.055, 22.0, -t * 0.26, 5.0) * midOn * 1.05;
 
   // Pita luar: pita rune lebar + garis tepi ganda
   float outOn = smoothstep(0.12, 0.32, g);
   sLine += (exp(-pow((r - 1.455) / 0.03, 2.0)) + exp(-pow((r - 1.6) / 0.032, 2.0)) * 0.9) * outOn;
-  sRune += runeBand(r, ang, 1.53, 0.062, 34.0, t * 0.065, 11.0) * outOn * 1.1;
+  sRune += runeBand(r, ang, 1.53, 0.062, 34.0, t * 0.19, 11.0) * outOn * 1.1;
 
   // Kilau berjalan di sepanjang cincin
   vec3 col = goldW * sLine * (0.62 + 0.38 * flow)
