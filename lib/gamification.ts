@@ -116,7 +116,7 @@ export interface FudeProfile {
   activeVocabularyTrack?: FudeVocabTrack;
   activeIrodoriCourseId?: FudeIrodoriCourseId;
   // Preferensi tampilan Bingkai & Aura (tersinkron ke akun).
-  rankSide?: "light" | "dark" | "cute";
+  rankSide?: "light" | "dark" | "cute" | "cyber";
   rankVariant?: "ring" | "aura";
   rankDockDetail?: "simple" | "full";
   // Pilihan aura yang dipasang, per sisi (tema). Tetap ada rankTierChoice lama untuk kompatibilitas.
@@ -124,6 +124,9 @@ export interface FudeProfile {
   rankTierChoiceLight?: "auto" | number;
   rankTierChoiceDark?: "auto" | number;
   rankTierChoiceCute?: "auto" | number;
+  rankTierChoiceCyber?: "auto" | number;
+  // Daftar Aura Frame Gacha yang sudah dimiliki (disinkronkan ke akun).
+  ownedGachaFrames?: string[];
 }
 
 export interface LevelInfo {
@@ -172,6 +175,8 @@ export const DEFAULT_PROFILE: FudeProfile = {
   rankTierChoiceLight: "auto",
   rankTierChoiceDark: "auto",
   rankTierChoiceCute: "auto",
+  rankTierChoiceCyber: "auto",
+  ownedGachaFrames: [],
 };
 
 // =====================================================
@@ -1723,11 +1728,11 @@ function readIrodoriCoursePreference(value: unknown): FudeIrodoriCourseId {
   }
 }
 
-function readRankSidePreference(value: unknown): "light" | "dark" | "cute" {
-  if (value === "light" || value === "dark" || value === "cute") return value;
+function readRankSidePreference(value: unknown): "light" | "dark" | "cute" | "cyber" {
+  if (value === "light" || value === "dark" || value === "cute" || value === "cyber") return value;
   try {
     const legacy = localStorage.getItem("fude-rank-side");
-    if (legacy === "dark" || legacy === "cute") return legacy;
+    if (legacy === "dark" || legacy === "cute" || legacy === "cyber") return legacy;
   } catch {
     // Ignore storage errors.
   }
@@ -1754,6 +1759,18 @@ function readRankDockDetailPreference(value: unknown): "simple" | "full" {
     // Ignore storage errors.
   }
   return "simple";
+}
+
+function readOwnedGachaFrames(value: unknown): string[] {
+  if (!Array.isArray(value)) return [];
+  return Array.from(
+    new Set(
+      value.filter(
+        (id): id is string =>
+          typeof id === "string" && /^frame:(?:dark|cute|cyber):[1-9]\d*$/.test(id)
+      )
+    )
+  );
 }
 
 function readRankTierChoicePreference(value: unknown, storageKey: string = "fude-rank-tier"): "auto" | number {
@@ -1875,6 +1892,11 @@ export function getFudeProfile(): FudeProfile {
         parsed.rankTierChoiceCute ?? parsed.rankTierChoice,
         "fude-rank-tier-cute"
       ),
+      rankTierChoiceCyber: readRankTierChoicePreference(
+        parsed.rankTierChoiceCyber ?? parsed.rankTierChoice,
+        "fude-rank-tier-cyber"
+      ),
+      ownedGachaFrames: readOwnedGachaFrames(parsed.ownedGachaFrames),
     };
   } catch {
     return DEFAULT_PROFILE;

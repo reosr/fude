@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getRenderScale, getFxIntensityScale } from "@/lib/device-tier";
+import { getRenderScale } from "@/lib/device-tier";
 
 /**
  * Efek WebGL untuk modal hadiah/rank terbuka (UniversalRewardUnlock) dan gacha.
@@ -285,7 +285,7 @@ export default function UnlockFxCanvas({
     const locT = gl.getUniformLocation(program, "t");
     gl.uniform1f(gl.getUniformLocation(program, "uMode"), mode === "charge" ? 1 : 0);
     gl.uniform1f(gl.getUniformLocation(program, "uDur"), Math.max(0.1, duration));
-    gl.uniform1f(gl.getUniformLocation(program, "uInt"), tint.intensity * getFxIntensityScale());
+    gl.uniform1f(gl.getUniformLocation(program, "uInt"), tint.intensity);
     gl.uniform3f(gl.getUniformLocation(program, "uGold"), tint.gold[0], tint.gold[1], tint.gold[2]);
     gl.uniform3f(gl.getUniformLocation(program, "uLav"), tint.lav[0], tint.lav[1], tint.lav[2]);
 

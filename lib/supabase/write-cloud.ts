@@ -79,6 +79,8 @@ export async function writeCloudFudeData(
     rankTierChoiceLight: data.profile.rankTierChoiceLight ?? "auto",
     rankTierChoiceDark: data.profile.rankTierChoiceDark ?? "auto",
     rankTierChoiceCute: data.profile.rankTierChoiceCute ?? "auto",
+    rankTierChoiceCyber: data.profile.rankTierChoiceCyber ?? "auto",
+    ownedGachaFrames: data.profile.ownedGachaFrames ?? [],
   };
 
   if (!cloud.profile) {

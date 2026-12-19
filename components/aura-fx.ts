@@ -125,15 +125,17 @@ export const LIGHT_FX_TIERS: FxTier[] = [
 // Overlay fragment shader
 // ----------------------------------------------------------------------------------------------
 
-export const FX_VS = `attribute vec2 p; varying vec2 v; void main(){ v = p; gl_Position = vec4(p, 0.0, 1.0); }`;
+export const FX_VS = `#version 300 es
+in vec2 p; out vec2 v; void main(){ v = p; gl_Position = vec4(p, 0.0, 1.0); }`;
 
-export const FX_FS = `
+export const FX_FS = `#version 300 es
 #ifdef GL_FRAGMENT_PRECISION_HIGH
 precision highp float;
 #else
 precision mediump float;
 #endif
-varying vec2 v;
+in vec2 v;
+out vec4 fragColor;
 uniform vec3 c1, c2, c3;
 uniform float t, power, fxk, surgeP;
 uniform vec4 fa, fb, fc;
@@ -232,38 +234,147 @@ vec3 ribbons(float r, float ang, float amt){
   return acc;
 }
 
-// 5. NAGA (Ryujin): tubuh bersisik yang meliuk mengitari foto, tulang punggung bergerigi, kepala bertanduk.
+float segDist(vec2 p, vec2 a, vec2 b){
+  vec2 pa = p - a, ba = b - a;
+  float h = clamp(dot(pa, ba) / max(dot(ba, ba), 0.0001), 0.0, 1.0);
+  return length(pa - ba * h);
+}
+float ellMask(vec2 p, vec2 c, vec2 rad){
+  return 1.0 - smoothstep(0.78, 1.0, length((p - c) / rad));
+}
+float ellRim(vec2 p, vec2 c, vec2 rad){
+  float d = length((p - c) / rad);
+  return exp(-pow((d - 0.92) / 0.075, 2.0));
+}
+
+// 5. NAGA (Ryujin/Orochi): tubuh tebal bersisik meliuk, empat kaki bercakar, tulang punggung bergerigi, kepala naga besar bertanduk dengan moncong, gigi, dan kumis.
 vec3 dragon(float r, float ang, inout float dk){
-  float head = t * 0.52;
-  float dd = wrapA(ang - head);
-  float s = -dd;
-  if (s < -0.6 || s > 5.6) return vec3(0.0);
-  float sc = max(s, 0.0);
-  float body = clamp(1.0 - sc / 5.6, 0.0, 1.0);
-  float wob = 0.17 * sin(3.0 * ang - t * 2.5) + 0.045 * sin(5.0 * ang - t * 4.0);
-  float R = 1.5 + wob * (0.35 + 0.65 * smoothstep(0.0, 1.2, sc));
-  float th = (0.014 + 0.1 * pow(body, 0.55)) * smoothstep(-0.16, 0.3, s);
+  float headA = t * 0.26 + 0.11 * sin(t * 0.8);
+  float dd = wrapA(ang - headA);
+  // Jarak ke belakang dari kepala sepanjang lingkaran penuh (0..2π), supaya ekor benar-benar memanjang dan mengecil.
+  float s = mod(-dd, TAU);
+  float fwd = TAU - s;
+  if (s > 5.5 && fwd > 0.95) return vec3(0.0);
+  float sc = s;
+  float body = clamp(1.0 - sc / 5.0, 0.0, 1.0);
+  float bodyFade = 1.0 - smoothstep(4.88, 5.15, sc);
+  float bodyVis = smoothstep(-0.25, 0.18, s) * bodyFade;
+  float wob = 0.16 * sin(3.0 * ang - t * 1.2) + 0.05 * sin(5.0 * ang - t * 1.8);
+  float swim = 0.13 * sin(sc * 4.6 - t * 1.9) * smoothstep(0.12, 0.9, sc) * (1.0 - 0.45 * smoothstep(4.4, 5.0, sc));
+  float R = 1.42 + wob * (0.35 + 0.65 * smoothstep(0.0, 1.2, sc)) + swim;
+  float muscle = 0.84 + 0.16 * sin(sc * 8.5 - t * 1.3);
+  float th = (0.025 + 0.24 * pow(body, 0.5)) * bodyVis * muscle;
   float d = r - R;
   float arc = dd * r;
-  float inner = exp(-d * d / (th * th + 0.0001));
-  float scales = 0.7 + 0.3 * cos(sc * 64.0 + d * 40.0);
-  float rim = exp(-pow(abs(d) - th * 0.9, 2.0) / (th * th * 0.05 + 0.00005));
-  float belly = smoothstep(-th * 0.2, th * 0.9, -d) * 0.5;
-  float spikeH = th * 1.9 * pow(0.5 + 0.5 * cos(sc * 30.0), 5.0);
-  float spike = smoothstep(th * 0.6, th, d) * (1.0 - smoothstep(th, th + spikeH + 0.002, d)) * smoothstep(0.1, 0.5, sc) * body;
+  float inner = exp(-d * d / (th * th + 0.0001)) * bodyVis;
+  float scales = 0.72 + 0.28 * cos(sc * 58.0 + d * 42.0 + t * 0.9) * cos(sc * 27.0 - d * 26.0 + 1.7);
+  float rim = exp(-pow(abs(d) - th * 0.88, 2.0) / (th * th * 0.035 + 0.00005));
+  float belly = smoothstep(-th * 0.25, th * 0.9, -d) * 0.55;
+  float bellyPlates = 0.78 + 0.22 * cos(sc * 64.0 + t * 0.7);
+  float spikeH = th * 1.75 * pow(0.5 + 0.5 * cos(sc * 19.0 + 0.8), 5.0) * (0.76 + 0.30 * (0.5 + 0.5 * sin(sc * 10.0 - t * 1.8)));
+  float spike = smoothstep(th * 0.7, th * 0.98, d) * (1.0 - smoothstep(th * 0.98 + spikeH, th * 1.08 + spikeH, d)) * smoothstep(0.12, 0.5, sc) * body;
   vec3 bodyCol = mix(c1, c2, 0.5 + 0.5 * sin(sc * 2.2 - t));
-  vec3 L = bodyCol * (inner * scales * (1.2 + belly)) + hotcol(0.75) * rim * body * 1.3 + hotcol(0.6) * spike * 1.5;
-  dk = max(dk, exp(-d * d / (th * th * 3.6 + 0.0002)) * (0.35 + 0.65 * body) * 0.85);
-  vec2 hp = vec2(arc, r - R);
-  float hd = length(vec2(hp.x / 0.27, hp.y / 0.15));
-  float headBlob = exp(-hd * hd * 1.1) * 1.7;
-  float jaw = exp(-pow(hp.y + 0.035, 2.0) / 0.0022) * smoothstep(0.03, -0.25, hp.x) * smoothstep(-0.4, -0.14, hp.x) * 1.0;
-  float behindB = max(-hp.x, 0.0);
-  float hornO = exp(-pow(hp.y - (0.09 + 0.6 * behindB + 0.07 * sin(t * 5.0 + behindB * 8.0)), 2.0) / 0.0003) * smoothstep(0.0, 0.05, behindB) * (1.0 - smoothstep(0.22, 0.4, behindB));
-  float hornI = exp(-pow(hp.y + (0.08 + 0.5 * behindB), 2.0) / 0.0003) * smoothstep(0.0, 0.05, behindB) * (1.0 - smoothstep(0.2, 0.34, behindB));
-  float eye = exp(-(pow(hp.x + 0.02, 2.0) + pow(hp.y - 0.035, 2.0)) * 2200.0) * 2.6;
-  L += hotcol(0.85) * (headBlob * 0.8 + jaw + hornO * 1.5 + hornI * 1.2) + vec3(1.0) * eye;
-  dk = max(dk, exp(-hd * hd * 0.5) * 0.8);
+  // Isi tubuh lebih gelap (lewat dk) supaya siluet naga terbaca di atas aura; tepi, sisik, dan duri tetap menyala.
+  vec3 L = bodyCol * (inner * (0.06 + 0.22 * smoothstep(0.5, 0.95, scales)) * (1.0 + belly * bellyPlates * 0.4)) + mix(c1, c2, 0.65) * inner * belly * bellyPlates * 0.22 + hotcol(0.8) * rim * body * 2.2 + hotcol(0.72) * spike * 1.9;
+  dk = max(dk, exp(-d * d / (th * th * 1.15 + 0.0002)) * bodyVis * (0.55 + 0.45 * body) * 0.98);
+
+  // Empat kaki naga bercakar di sisi luar tubuh.
+  float legMask = 0.0;
+  float legRim = 0.0;
+  float clawMask = 0.0;
+  for (int i = 0; i < 4; i++) {
+    float fi = float(i);
+    float s0 = 0.74 + fi * 1.06;
+    float len = 0.36 - fi * 0.028;
+    float stroke = sin(t * 1.0 + fi * 1.6);
+    float lx = (sc - s0) * R;
+    vec2 lp = vec2(lx, d - th * 0.4);
+    vec2 k0 = vec2(0.03, -0.01);
+    vec2 k1 = vec2(-0.08 + 0.06 * stroke, len * (0.48 + 0.10 * stroke));
+    vec2 k2 = vec2(-0.19 + 0.12 * stroke, len * (0.84 + 0.16 * stroke));
+    float ld = min(segDist(lp, k0, k1), segDist(lp, k1, k2));
+    float lw = 0.052 - fi * 0.003;
+    float leg = 1.0 - smoothstep(lw * 0.55, lw, ld);
+    float thigh = 1.0 - smoothstep(0.07, 0.12, segDist(lp, vec2(0.02, -0.015), vec2(-0.05, len * 0.34)));
+    leg = max(leg, thigh * 0.95) * smoothstep(0.15, 0.38, sc);
+    vec2 cb = k2;
+    float cd = min(segDist(lp, cb, cb + vec2(-0.16 - 0.03 * stroke, 0.12 + 0.02 * stroke)), min(segDist(lp, cb, cb + vec2(-0.02, 0.17 + 0.04 * stroke)), segDist(lp, cb, cb + vec2(0.11 + 0.03 * stroke, 0.12 - 0.02 * stroke))));
+    float claw = (1.0 - smoothstep(0.009, 0.022, cd)) * smoothstep(0.15, 0.38, sc);
+    legMask += leg;
+    legRim += leg * (1.0 - leg) * 4.0;
+    clawMask += claw;
+  }
+  L += mix(c1, c2, 0.5) * legMask * 0.12 + hotcol(0.82) * (legRim * 1.8 + clawMask * 2.0);
+  dk = max(dk, legMask * 0.92);
+
+  // Ekor bercabang: kipas sirip bercahaya di ujung tubuh, bergoyang pelan.
+  float tailX = (sc - 4.92) * R;
+  vec2 tp = vec2(tailX, d);
+  tp.y += (0.050 + 0.065 * smoothstep(0.05, 0.4, tp.x)) * sin(t * 1.3 + tp.x * 8.0);
+  tp.y /= 0.88 + 0.20 * sin(t * 1.4 + 0.4);
+  float tAng = atan(tp.y, tp.x);
+  float tRad = length(tp);
+  float fanSector = (1.0 - smoothstep(0.7, 1.0, abs(tAng) / 0.96)) * smoothstep(0.0, 0.07, tp.x) * (1.0 - smoothstep(0.36, 0.46, tRad));
+  float finRay = 0.0;
+  for (int i = 0; i < 5; i++) {
+    float fi = (float(i) - 2.0) / 2.0;
+    float a = fi * 0.72;
+    vec2 tip = vec2(cos(a), sin(a)) * (0.46 - 0.06 * abs(fi));
+    float dr = segDist(tp, vec2(0.02, 0.0), tip);
+    finRay += 1.0 - smoothstep(0.010, 0.030, dr);
+  }
+  float fanOn = smoothstep(4.78, 4.98, sc) * (1.0 - smoothstep(5.42, 5.5, sc));
+  fanSector *= fanOn;
+  float fanEdge = fanSector * (1.0 - fanSector) * 4.0;
+  finRay *= fanOn;
+  L += bodyCol * fanSector * 0.16 + hotcol(0.82) * (fanEdge * 1.8 + finRay * 1.5);
+  dk = max(dk, fanSector * 0.88);
+
+  // Kepala naga besar: tengkorak, moncong, rahang, tanduk, mata, gigi, dan kumis (diperbesar 1.42x).
+  vec2 hp = vec2(arc, d);
+  vec2 hq = (hp - vec2(0.035 * sin(t * 0.85), 0.035 * sin(t * 1.05 + 0.8))) / 1.42;
+  float open = 0.022 + 0.016 * (0.5 + 0.5 * sin(t * 1.3));
+  vec2 cSkull = vec2(0.015, 0.02), rSkull = vec2(0.17, 0.12);
+  vec2 cSnout = vec2(0.20, 0.018), rSnout = vec2(0.20, 0.075);
+  vec2 cJaw = vec2(0.185, -0.068 - open), rJaw = vec2(0.18, 0.044);
+  vec2 cCheek = vec2(-0.02, -0.045), rCheek = vec2(0.12, 0.085);
+  float skull = ellMask(hq, cSkull, rSkull);
+  float snout = ellMask(hq, cSnout, rSnout);
+  float jaw = ellMask(hq, cJaw, rJaw);
+  float cheek = ellMask(hq, cCheek, rCheek);
+  float headFill = max(max(skull, snout), max(jaw, cheek));
+  float headRim = max(max(ellRim(hq, cSkull, rSkull), ellRim(hq, cSnout, rSnout)), max(ellRim(hq, cJaw, rJaw), ellRim(hq, cCheek, rCheek)));
+  float brow = 1.0 - smoothstep(0.0, 0.030, segDist(hq, vec2(0.015, 0.095), vec2(0.125, 0.065)));
+  float nostril = exp(-pow(length((hq - vec2(0.345, 0.045)) / vec2(0.018, 0.012)), 2.0) * 2.2);
+  float mouthY = -0.035 - open * 0.7;
+  float mouth = exp(-pow((hq.y - mouthY) * 46.0, 2.0)) * smoothstep(0.06, 0.14, hq.x) * (1.0 - smoothstep(0.30, 0.37, hq.x));
+  float teeth = pow(0.5 + 0.5 * cos(hq.x * 150.0 + 0.6), 7.0) * smoothstep(mouthY - 0.030, mouthY - 0.006, hq.y) * (1.0 - smoothstep(mouthY + 0.004, mouthY + 0.020, hq.y)) * smoothstep(0.10, 0.16, hq.x) * (1.0 - smoothstep(0.29, 0.35, hq.x));
+  float eye = 1.0 - smoothstep(0.72, 1.0, length((hq - vec2(0.075, 0.052)) / vec2(0.042, 0.026)));
+  eye *= 0.90 + 0.10 * sin(t * 1.6);
+  float pupil = 1.0 - smoothstep(0.0, 0.9, length((hq - vec2(0.079, 0.052)) / vec2(0.010, 0.022)));
+  float horn1 = 1.0 - smoothstep(0.020, 0.044, segDist(hq, vec2(-0.02, 0.105), vec2(-0.27, 0.26)));
+  float horn2 = 1.0 - smoothstep(0.014, 0.038, segDist(hq, vec2(-0.27, 0.26), vec2(-0.44, 0.24)));
+  float horn3 = 1.0 - smoothstep(0.012, 0.030, segDist(hq, vec2(-0.16, 0.19), vec2(-0.10, 0.37)));
+  float horn4 = 1.0 - smoothstep(0.016, 0.036, segDist(hq, vec2(-0.03, 0.045), vec2(-0.28, 0.10)));
+  float horns = max(max(horn1, horn2), max(max(horn3, horn4), brow * 0.6));
+  float wA = 1.0 - smoothstep(0.011, 0.026, segDist(hq, vec2(0.33, 0.035), vec2(0.52, 0.12)));
+  float wB = 1.0 - smoothstep(0.011, 0.026, segDist(hq, vec2(0.52, 0.12), vec2(0.46, 0.29)));
+  float wC = 1.0 - smoothstep(0.011, 0.026, segDist(hq, vec2(0.31, -0.04), vec2(0.50, -0.11)));
+  float whisk = max(max(wA, wB), wC);
+  float mane = 1.0 - smoothstep(0.011, 0.032, min(segDist(hq, vec2(-0.12, 0.07), vec2(-0.30, 0.02)), segDist(hq, vec2(-0.11, 0.11), vec2(-0.32, 0.15))));
+  L += bodyCol * headFill * 0.12 + hotcol(0.82) * headRim * 2.2;
+  L += hotcol(0.9) * (horns * 1.5 + whisk * 1.1 + mane * 0.95 + nostril * 2.0);
+  L += hotcol(0.98) * teeth * 2.2;
+  L += vec3(1.0) * eye * 2.6 + hotcol(0.55) * (1.0 - pupil) * eye * 1.3;
+  L += hotcol(0.78) * mouth * 0.35;
+  // Semburan napas naga yang berdenyut dari moncong.
+  float bx = hq.x - 0.35;
+  float by = hq.y + 0.04 + 0.030 * sin(bx * 9.0 - t * 2.0);
+  float bW = 0.045 + 0.13 * clamp(bx, 0.0, 0.5);
+  float breath = exp(-pow(by / bW, 2.0)) * smoothstep(0.0, 0.05, bx) * (1.0 - smoothstep(0.28, 0.48, bx)) * (0.22 + 0.78 * pow(0.5 + 0.5 * sin(t * 1.5), 2.0));
+  L += hotcol(0.92) * breath * 1.25;
+  dk = max(dk, ellMask(hq, vec2(0.07, 0.0), vec2(0.30, 0.16)) * 0.95);
+  dk = max(dk, mouth * 0.65);
   return L;
 }
 
@@ -425,22 +536,22 @@ void main(){
   h *= mask * power * fxk;
   vec3 tm = 1.0 - exp(-h * 1.25);
   float a = max(max(tm.r, max(tm.g, tm.b)), clamp(dk * mask * fxk * min(power, 1.0), 0.0, 0.88));
-  gl_FragColor = vec4(tm, a);
+  fragColor = vec4(tm, a);
 }`;
 
 // ----------------------------------------------------------------------------------------------
 // Partikel GPU (semua gerak dihitung di vertex shader)
 // ----------------------------------------------------------------------------------------------
 
-export const PT_VS = `
-attribute vec4 sd;
-attribute vec2 cn;
+export const PT_VS = `#version 300 es
+in vec4 sd;
+in vec2 cn;
 uniform float t, surgeP, burst, spec, shape, sz, specSz, stretch, fxk;
 uniform vec4 pm, pm2;
 uniform vec3 c1, c2, c3, cs;
-varying vec2 vUv;
-varying float vHead, vShape;
-varying vec4 vCol;
+out vec2 vUv;
+out float vHead, vShape;
+out vec4 vCol;
 
 const float TAU = 6.2831853;
 
@@ -526,11 +637,12 @@ void main(){
   vCol = vec4(col * 1.25, fade * tw * alive * fxk);
 }`;
 
-export const PT_FS = `
+export const PT_FS = `#version 300 es
 precision mediump float;
-varying vec2 vUv;
-varying float vHead, vShape;
-varying vec4 vCol;
+in vec2 vUv;
+in float vHead, vShape;
+in vec4 vCol;
+out vec4 fragColor;
 
 void main(){
   vec2 p = vUv;
@@ -590,7 +702,7 @@ void main(){
     col = mix(col, vec3(1.0), exp(-dot(p - vec2(-0.35, 0.35), p - vec2(-0.35, 0.35)) * 14.0) * 0.7);
   }
   float a = vCol.a * clamp(m, 0.0, 1.0);
-  gl_FragColor = vec4(col * a, a);
+  fragColor = vec4(col * a, a);
 }`;
 
 // ----------------------------------------------------------------------------------------------
@@ -615,9 +727,9 @@ type Prog = { p: WebGLProgram; u: Record<string, WebGLUniformLocation | null> };
 type FxGL = { overlay: Prog; part: Prog; vbo: WebGLBuffer; max: number };
 
 const MAX_PARTICLES = 700;
-const cache = new WeakMap<WebGLRenderingContext, FxGL | null>();
+const cache = new WeakMap<WebGL2RenderingContext, FxGL | null>();
 
-function compile(g: WebGLRenderingContext, vs: string, fs: string, attribs: string[], uniforms: string[]): Prog | null {
+function compile(g: WebGL2RenderingContext, vs: string, fs: string, attribs: string[], uniforms: string[]): Prog | null {
   const p = g.createProgram();
   if (!p) return null;
   for (const [type, src] of [[g.VERTEX_SHADER, vs], [g.FRAGMENT_SHADER, fs]] as const) {
@@ -644,7 +756,7 @@ function prng(seed: number) {
   };
 }
 
-function initFx(g: WebGLRenderingContext): FxGL | null {
+function initFx(g: WebGL2RenderingContext): FxGL | null {
   if (cache.has(g)) return cache.get(g) ?? null;
   const overlay = compile(g, FX_VS, FX_FS, ["p"], ["c1", "c2", "c3", "t", "power", "fxk", "surgeP", "fa", "fb", "fc"]);
   // Atribut 0 dibiarkan untuk segitiga layar penuh milik AuraCanvas, partikel pakai 1 dan 2.
@@ -687,7 +799,7 @@ const mul = (a: number[], k: number) => a.map((x) => x * k) as [number, number, 
  * Menggambar lapisan FX secara aditif ke framebuffer yang sedang jadi target (target = null untuk layar).
  * Mengembalikan false kalau FX tidak tersedia (shader gagal dsb): aura dasar tetap tampil.
  */
-export function drawFx(g: WebGLRenderingContext, target: WebGLFramebuffer | null, vp: [number, number, number, number], f: FxFrame): boolean {
+export function drawFx(g: WebGL2RenderingContext, target: WebGLFramebuffer | null, vp: [number, number, number, number], f: FxFrame): boolean {
   const cfg = tiersFor(f.kind)[f.tier];
   if (!cfg || f.tier <= 0 || f.fx <= 0) return false;
   const fx = initFx(g);

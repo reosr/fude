@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
-import { Lock } from "lucide-react";
+import { useEffect, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
+import { createPortal } from "react-dom";
+import { Lock, X } from "lucide-react";
 import ProfilePicture from "@/components/ProfilePicture";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
 import {
@@ -11,11 +12,20 @@ import {
   RANKS,
   type FudeProfile,
 } from "@/lib/gamification";
+import {
+  getFrameRarity,
+  getGachaFrameMeta,
+  getGachaFrameOwnershipSnapshot,
+  isGachaFrameOwned,
+  RARITY_FX,
+  subscribeGachaFrameOwnership,
+  syncGachaFrameOwnershipToProfile,
+} from "@/lib/gacha-rewards";
 import RankFrame, {
   RANK_TIER_COUNT,
   UNLOCK_ALL_FRAMES,
   getMaxUnlockedTier,
-  getRankTier,
+  resolveSideTier,
   setRankDockDetail,
   setRankSide,
   setRankTierChoice,
@@ -24,6 +34,7 @@ import RankFrame, {
   useRankSide,
   useRankTierChoice,
   useRankVariant,
+  type RankSide,
 } from "@/components/RankFrame";
 
 /**
@@ -61,12 +72,34 @@ export default function FrameSelector({ level }: { level: number }) {
   const variant = useRankVariant();
   const dockDetail = useRankDockDetail();
   const choice = useRankTierChoice();
+  // Tab tema hanya untuk melihat daftar; bingkai terpasang baru berubah saat dipilih.
+  const [viewSide, setViewSide] = useState<RankSide>(side);
+  const viewChoice = useRankTierChoice(viewSide);
+
+  useEffect(() => {
+    setViewSide(side);
+  }, [side]);
+
+  // Kepemilikan lama yang masih di cache browser dipindahkan ke profil (ikut sync database).
+  useEffect(() => {
+    syncGachaFrameOwnershipToProfile();
+  }, []);
 
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   // Gerakan hanya jalan di kotak yang dipasang atau di-hover (supaya ringan); "Gerak semua" menyalakan semuanya.
   const [animateAll, setAnimateAll] = useState(false);
   const [hovered, setHovered] = useState<number | null>(null);
+  const [previewTier, setPreviewTier] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (previewTier === null) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setPreviewTier(null);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [previewTier]);
 
   // Foto dan profil, supaya pratinjau memakai fotomu sendiri.
   useEffect(() => {
@@ -106,10 +139,38 @@ export default function FrameSelector({ level }: { level: number }) {
     };
   }, []);
 
-  const actualTier = getRankTier(level);
+  useSyncExternalStore(subscribeGachaFrameOwnership, getGachaFrameOwnershipSnapshot, () => "");
+  const equipped = resolveSideTier(level, choice, side);
+  const lightRanks = RANKS.slice(0, RANK_TIER_COUNT);
   const maxUnlocked = getMaxUnlockedTier(level);
-  const equipped = choice === "auto" ? actualTier : Math.min(choice, maxUnlocked);
-  const ranks = RANKS.slice(0, RANK_TIER_COUNT);
+  const items =
+    viewSide === "light"
+      ? lightRanks.map((rank, index) => ({
+          index,
+          name: rank.name,
+          kanji: rank.kanji,
+          rarity: getFrameRarity(index),
+          unlocked: index <= maxUnlocked,
+          from: rank.from as number,
+          gachaOnly: false,
+        }))
+      : Array.from({ length: RANK_TIER_COUNT - 1 }, (_, i) => {
+          const tier = i + 1;
+          const meta = getGachaFrameMeta(viewSide, tier);
+          return {
+            index: tier,
+            name: meta?.name ?? `Tier ${tier + 1}`,
+            kanji: meta?.kanji ?? "",
+            rarity: getFrameRarity(tier),
+            unlocked: isGachaFrameOwned(viewSide, tier),
+            from: 0,
+            gachaOnly: true,
+          };
+        });
+  const hasViewUnlocked = items.some((item) => item.unlocked);
+  const totalCount = viewSide === "light" ? lightRanks.length : items.length;
+  const ownedCount = viewSide === "light" ? Math.min(lightRanks.length, maxUnlocked + 1) : items.filter((item) => item.unlocked).length;
+  const previewItem = previewTier !== null ? items.find((item) => item.index === previewTier) ?? null : null;
 
   return (
     <section className="prof-frames prof-reveal p-5 md:p-7">
@@ -127,11 +188,11 @@ export default function FrameSelector({ level }: { level: number }) {
               Bingkai &amp; Aura
             </h3>
             <p className="mt-1 max-w-xl text-xs text-[rgb(var(--fp-muted))]">
-              Pilih sisi dan aura dari rank yang sudah kamu buka. Hasilnya langsung terlihat di avatarmu.
+              Sisi Cahaya terbuka lewat naik level. Aura Gelap, Cute, dan Cyber hanya didapat lewat Gacha.
             </p>
           </div>
           <span className="rounded-full border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-inset)/0.2)] px-3 py-1.5 text-[10px] font-bold tracking-wider text-[rgb(var(--fp-muted))]">
-            {equipped + 1} / {ranks.length} AURA
+            {ownedCount} / {totalCount} AURA
           </span>
         </div>
 
@@ -144,21 +205,24 @@ export default function FrameSelector({ level }: { level: number }) {
 
         <div className="prof-frames__controls">
           <div className="prof-frames__group">
-            <p className="prof-frames__label">SISI</p>
+            <p className="prof-frames__label">TEMA</p>
             <div className="prof-frames__track">
-              <Toggle active={side === "light"} onClick={() => setRankSide("light")}>
+              <Toggle active={viewSide === "light"} onClick={() => setViewSide("light")}>
                 CAHAYA 光
               </Toggle>
-              <Toggle active={side === "dark"} onClick={() => setRankSide("dark")}>
+              <Toggle active={viewSide === "dark"} onClick={() => setViewSide("dark")}>
                 GELAP 闇
               </Toggle>
-              <Toggle active={side === "cute"} onClick={() => setRankSide("cute")}>
+              <Toggle active={viewSide === "cute"} onClick={() => setViewSide("cute")}>
                 CUTE 萌
+              </Toggle>
+              <Toggle active={viewSide === "cyber"} onClick={() => setViewSide("cyber")}>
+                CYBER 電脳
               </Toggle>
             </div>
           </div>
 
-          {side === "light" && (
+          {viewSide === "light" && (
             <div className="prof-frames__group">
               <p className="prof-frames__label">GAYA</p>
               <div className="prof-frames__track">
@@ -192,35 +256,49 @@ export default function FrameSelector({ level }: { level: number }) {
               <Toggle active={animateAll} onClick={() => setAnimateAll((value) => !value)}>
                 GERAK SEMUA
               </Toggle>
-              <Toggle active={choice === "auto"} onClick={() => setRankTierChoice("auto", side)}>
+              <Toggle
+                active={viewChoice === "auto"}
+                onClick={() => {
+                  if (viewSide !== "light" && !hasViewUnlocked) return;
+                  setRankSide(viewSide);
+                  setRankTierChoice("auto", viewSide);
+                }}
+              >
                 OTOMATIS
               </Toggle>
             </div>
           </div>
 
           <div className="prof-frames__grid">
-            {ranks.map((rank, index) => {
-              const unlocked = index <= maxUnlocked;
-              const active = unlocked && index === equipped;
+            {items.map((item) => {
+              const unlocked = item.unlocked;
+              const active = unlocked && viewSide === side && item.index === equipped;
               // Jangan animasikan otomatis frame yang sedang dipilih: animasi ledakan
               // saat status aktif berubah membuat foto berkedip saat ganti tema.
-              const moving = animateAll || hovered === index;
+              const moving = animateAll || hovered === item.index;
 
               return (
                 <button
-                  key={rank.name}
+                  key={`${viewSide}-${item.index}`}
                   type="button"
-                  disabled={!unlocked}
                   aria-pressed={active}
                   aria-label={
                     unlocked
-                      ? `Pasang aura ${rank.name}`
-                      : `${rank.name} masih terkunci, butuh level ${rank.from}`
+                      ? `Pasang aura ${item.name}`
+                      : item.gachaOnly
+                        ? `${item.name} masih terkunci, buka pratinjau; dapatkan lewat Gacha`
+                        : `${item.name} masih terkunci, buka pratinjau; butuh level ${item.from}`
                   }
-                  onClick={() => setRankTierChoice(index, side)}
-                  onMouseEnter={() => setHovered(index)}
-                  onMouseLeave={() => setHovered((current) => (current === index ? null : current))}
-                  style={{ "--i": index } as CSSProperties}
+                  onClick={() => {
+                    if (unlocked) {
+                      setRankSide(viewSide);
+                      setRankTierChoice(item.index, viewSide);
+                    } else setPreviewTier(item.index);
+                  }}
+                  onMouseEnter={() => setHovered(item.index)}
+                  onMouseLeave={() => setHovered((current) => (current === item.index ? null : current))}
+                  data-rarity={item.rarity}
+                  style={{ "--i": item.index, "--rarity-color": RARITY_FX[item.rarity].css } as CSSProperties}
                   className={
                     "prof-frame-card" +
                     (active ? " is-active" : "") +
@@ -232,29 +310,28 @@ export default function FrameSelector({ level }: { level: number }) {
                       className="prof-frame-card__preview"
                       style={{ width: PREVIEW_SIZE, height: PREVIEW_SIZE }}
                     >
-                      {unlocked ? (
-                        <RankFrame
-                          level={level}
-                          tier={index}
-                          side={side}
-                          variant={variant}
-                          still={!moving}
-                          className="h-full w-full"
-                          innerBackground="rgb(var(--fp-card-deep))"
-                        >
-                          <div className="flex h-full w-full items-center justify-center">
-                            <ProfilePicture
-                              photoSrc={photoSrc}
-                              photoPositionX={profile.photoPositionX}
-                              photoPositionY={profile.photoPositionY}
-                              photoZoom={profile.photoZoom}
-                              size={PREVIEW_SIZE}
-                              className="shrink-0"
-                            />
-                          </div>
-                        </RankFrame>
-                      ) : (
-                        <div className="prof-frame-card__lock">
+                      <RankFrame
+                        level={level}
+                        tier={item.index}
+                        side={viewSide}
+                        variant={variant}
+                        still={unlocked ? !moving : true}
+                        className="h-full w-full"
+                        innerBackground="rgb(var(--fp-card-deep))"
+                      >
+                        <div className="flex h-full w-full items-center justify-center">
+                          <ProfilePicture
+                            photoSrc={photoSrc}
+                            photoPositionX={profile.photoPositionX}
+                            photoPositionY={profile.photoPositionY}
+                            photoZoom={profile.photoZoom}
+                            size={PREVIEW_SIZE}
+                            className="shrink-0"
+                          />
+                        </div>
+                      </RankFrame>
+                      {!unlocked && (
+                        <div className="prof-frame-card__lock prof-frame-card__lock--overlay">
                           <Lock size={22} />
                         </div>
                       )}
@@ -262,13 +339,19 @@ export default function FrameSelector({ level }: { level: number }) {
                   </div>
 
                   <p className="prof-frame-card__name">
-                    {rank.name}
-                    <span className="prof-frame-card__kanji">{rank.kanji}</span>
+                    {item.name}
+                    <span className="prof-frame-card__kanji">{item.kanji}</span>
                   </p>
                   <div className="prof-frame-card__meta">
+                    <span
+                      className="prof-frame-card__rarity"
+                      style={{ color: RARITY_FX[item.rarity].css }}
+                    >
+                      {RARITY_FX[item.rarity].label}
+                    </span>
                     <span className="prof-frame-card__lv">
                       {unlocked ? "" : <Lock size={9} />}
-                      LV {rank.from}
+                      {item.gachaOnly ? "GACHA" : `LV ${item.from}`}
                     </span>
                     {active && <span className="prof-frame-card__used">DIPAKAI</span>}
                   </div>
@@ -278,12 +361,97 @@ export default function FrameSelector({ level }: { level: number }) {
           </div>
 
           <p className="prof-frames__note">
-            {choice === "auto"
-              ? "Otomatis: aura mengikuti rank tertinggimu."
-              : "Aura dipasang manual. Pilih Otomatis untuk kembali mengikuti rank."}
+            {viewSide === "light"
+              ? viewChoice === "auto"
+                ? "Otomatis: aura mengikuti rank tertinggimu. Pilih bingkai untuk memakainya."
+                : "Aura dipasang manual. Pilih Otomatis untuk kembali mengikuti rank."
+              : "Aura Gelap, Cute, dan Cyber hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
           </p>
         </div>
       </div>
+
+      {previewItem &&
+        typeof document !== "undefined" &&
+        createPortal(
+          <div
+            className="fixed inset-0 z-[120] flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+            role="presentation"
+            onClick={() => setPreviewTier(null)}
+          >
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-label={`Pratinjau ${previewItem.name}`}
+              onClick={(event) => event.stopPropagation()}
+              className="relative flex w-full max-w-[330px] flex-col items-center rounded-3xl border border-[rgb(var(--fp-gold)/0.45)] bg-[rgb(var(--fp-card-deep))] px-5 pb-5 pt-5 text-center shadow-[0_30px_80px_-20px_rgba(0,0,0,0.9)]"
+            >
+              <button
+                type="button"
+                onClick={() => setPreviewTier(null)}
+                aria-label="Tutup pratinjau"
+                className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full border border-[rgb(var(--fp-line)/0.18)] text-[rgb(var(--fp-muted))] transition hover:border-[rgb(var(--fp-gold)/0.5)] hover:text-[rgb(var(--fp-text))]"
+              >
+                <X size={16} />
+              </button>
+              <p className="relative z-10 rounded-full bg-black/55 px-3 py-1 text-[9px] font-black tracking-[0.25em] text-[rgb(var(--fp-gold))] backdrop-blur-sm">
+                PRATINJAU • 枠
+              </p>
+              <div className="prof-frame-card__stage" style={{ height: 236, marginBottom: 0 }}>
+                <div className="prof-frame-card__preview" style={{ width: 160, height: 160 }}>
+                  <RankFrame
+                    level={level}
+                    tier={previewItem.index}
+                    side={viewSide}
+                    variant={variant}
+                    still={false}
+                    className="h-full w-full"
+                    innerBackground="rgb(var(--fp-card-deep))"
+                  >
+                    <div className="flex h-full w-full items-center justify-center">
+                      <ProfilePicture
+                        photoSrc={photoSrc}
+                        photoPositionX={profile.photoPositionX}
+                        photoPositionY={profile.photoPositionY}
+                        photoZoom={profile.photoZoom}
+                        size={160}
+                        className="shrink-0"
+                      />
+                    </div>
+                  </RankFrame>
+                </div>
+              </div>
+              <p
+                className="prof-frame-card__name prof-preview-name relative z-10 text-base"
+                data-rarity={previewItem.rarity}
+                style={{ "--rarity-color": RARITY_FX[previewItem.rarity].css } as CSSProperties}
+              >
+                {previewItem.name}
+                <span className="prof-frame-card__kanji">{previewItem.kanji}</span>
+              </p>
+              <div className="prof-frame-card__meta relative z-10">
+                <span
+                  className="prof-frame-card__rarity"
+                  style={{ color: RARITY_FX[previewItem.rarity].css }}
+                >
+                  {RARITY_FX[previewItem.rarity].label}
+                </span>
+                <span className="prof-frame-card__lv">
+                  {previewItem.unlocked ? "" : <Lock size={9} />}
+                  {previewItem.gachaOnly ? "GACHA" : `LV ${previewItem.from}`}
+                </span>
+                {!previewItem.unlocked && <span className="prof-frame-card__used">TERKUNCI</span>}
+              </div>
+              <p className="relative z-10 mt-3 text-[11px] leading-relaxed text-[rgb(var(--fp-muted))]">
+                {previewItem.unlocked
+                  ? "Pratinjau animasi penuh bingkai ini."
+                  : previewItem.gachaOnly
+                    ? "Pratinjau animasi penuh. Dapatkan bingkai ini lewat Gacha untuk memakainya."
+                    : `Pratinjau animasi penuh. Terbuka saat level ${previewItem.from}.`}
+              </p>
+            </div>
+          </div>,
+          document.body,
+        )}
     </section>
   );
 }

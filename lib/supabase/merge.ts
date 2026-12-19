@@ -1,4 +1,4 @@
-import { isFudeThemeId, XP_KEY } from "../gamification";
+import { isFudeThemeId, RANKS, XP_KEY } from "../gamification";
 import { isMemorizedVocabKey } from "../vocab-identity";
 import type {
   FudeProfile,
@@ -33,6 +33,21 @@ export interface MergedFudeData {
 
 function mergeUnique(...arrays: string[][]): string[] {
   return Array.from(new Set(arrays.flat()));
+}
+
+function normalizeOwnedGachaFrames(...values: unknown[]): string[] {
+  const ids = new Set<string>();
+  for (const value of values) {
+    if (!Array.isArray(value)) continue;
+    for (const raw of value) {
+      if (typeof raw !== "string") continue;
+      const match = /^frame:(?:dark|cute|cyber):(\d+)$/.exec(raw);
+      if (!match) continue;
+      const tier = Number(match[1]);
+      if (Number.isInteger(tier) && tier >= 1 && tier < RANKS.length) ids.add(raw);
+    }
+  }
+  return Array.from(ids).sort();
 }
 
 function safeNumber(value: unknown, fallback: number): number {
@@ -126,7 +141,17 @@ function mergeProfile(
   localWasStored: boolean,
   preferCloud: boolean
 ): FudeProfile {
-  if (!cloud) return local;
+  if (!cloud) {
+    return {
+      ...local,
+      ownedGachaFrames: normalizeOwnedGachaFrames(local.ownedGachaFrames),
+    };
+  }
+
+  const ownedGachaFrames = normalizeOwnedGachaFrames(
+    cloud.ownedGachaFrames,
+    local.ownedGachaFrames
+  );
 
   const cloudProfile = {
     name:
@@ -184,8 +209,9 @@ function mergeProfile(
     rankSide:
       cloud.rankSide === "light" ||
       cloud.rankSide === "dark" ||
-      cloud.rankSide === "cute"
-        ? (cloud.rankSide as "light" | "dark" | "cute")
+      cloud.rankSide === "cute" ||
+      cloud.rankSide === "cyber"
+        ? (cloud.rankSide as "light" | "dark" | "cute" | "cyber")
         : (local.rankSide ?? "light"),
     rankVariant:
       cloud.rankVariant === "ring" || cloud.rankVariant === "aura"
@@ -223,6 +249,14 @@ function mergeProfile(
         cloud.rankTierChoiceCute >= 0)
         ? (cloud.rankTierChoiceCute as "auto" | number)
         : (local.rankTierChoiceCute ?? local.rankTierChoice ?? "auto"),
+    rankTierChoiceCyber:
+      cloud.rankTierChoiceCyber === "auto" ||
+      (typeof cloud.rankTierChoiceCyber === "number" &&
+        Number.isInteger(cloud.rankTierChoiceCyber) &&
+        cloud.rankTierChoiceCyber >= 0)
+        ? (cloud.rankTierChoiceCyber as "auto" | number)
+        : (local.rankTierChoiceCyber ?? local.rankTierChoice ?? "auto"),
+    ownedGachaFrames,
   };
 
   if (preferCloud) {
@@ -252,6 +286,8 @@ function mergeProfile(
     rankTierChoiceLight: local.rankTierChoiceLight ?? local.rankTierChoice ?? "auto",
     rankTierChoiceDark: local.rankTierChoiceDark ?? local.rankTierChoice ?? "auto",
     rankTierChoiceCute: local.rankTierChoiceCute ?? local.rankTierChoice ?? "auto",
+    rankTierChoiceCyber: local.rankTierChoiceCyber ?? local.rankTierChoice ?? "auto",
+    ownedGachaFrames,
   };
 
   if (sameJson(localProfile, cloudProfile)) {
@@ -281,7 +317,7 @@ function mergeProfile(
     );
   }
 
-  return local;
+  return { ...local, ownedGachaFrames };
 }
 
 function normalizeCloudIrodori(

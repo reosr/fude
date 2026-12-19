@@ -14,6 +14,7 @@ import {
   BookOpen,
   BookText,
   Check,
+  Cpu,
   Heart,
   Home,
   Languages,
@@ -210,6 +211,7 @@ const SIDE_OPTIONS: { id: RankSide; label: string; kanji: string; icon: LucideIc
   { id: "light", label: "Cahaya", kanji: "光", icon: Sun },
   { id: "dark", label: "Gelap", kanji: "闇", icon: Moon },
   { id: "cute", label: "Cute", kanji: "萌", icon: Heart },
+  { id: "cyber", label: "Cyber", kanji: "電脳", icon: Cpu },
 ];
 
 // Gaya hanya berlaku di sisi cahaya (sisi gelap hanya punya satu gaya).
@@ -272,7 +274,7 @@ function FrameChoice({
     <div className="space-y-2.5">
       <div>
         <p className={CHOICE_LABEL}>Sisi</p>
-        <div role="group" aria-label="Pilih sisi bingkai" className="grid grid-cols-3 gap-1.5">
+        <div role="group" aria-label="Pilih sisi bingkai" className="grid grid-cols-2 gap-1.5">
           {SIDE_OPTIONS.map((option) => {
             const Icon = option.icon;
             return (
@@ -553,8 +555,8 @@ export default function BottomNav() {
   const hideTip = () => setTip(null);
 
   const profileLabel = `${profile.name} · LV. ${levelInfo.level}`;
-  const SideIcon = side === "dark" ? Moon : side === "cute" ? Heart : Sun;
-  const sideName = side === "dark" ? "Gelap" : side === "cute" ? "Cute" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin";
+  const SideIcon = side === "dark" ? Moon : side === "cute" ? Heart : side === "cyber" ? Cpu : Sun;
+  const sideName = side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyber" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin";
   const sideLabel = `Bingkai: ${sideName}`;
   const rankTier = getRankTier(levelInfo.level);
 
@@ -888,7 +890,7 @@ export default function BottomNav() {
           </button>
           <button
             type="button"
-            aria-label={`Bingkai (${side === "dark" ? "gelap" : side === "cute" ? "cute" : "cahaya"})`}
+            aria-label={`Bingkai (${side === "dark" ? "gelap" : side === "cute" ? "cute" : side === "cyber" ? "cyber" : "cahaya"})`}
             onPointerEnter={showTip(sideLabel)}
             onPointerLeave={hideTip}
             aria-expanded={panel === "side"}

@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { getRenderScale } from "@/lib/device-tier";
 import { AURA_LIFT, AURA_SPAN, drawFx, surgeEnv } from "./aura-fx";
 
-type Theme = "dark" | "light" | "cute" | "circle";
+type Theme = "dark" | "light" | "cute" | "circle" | "cyber";
 
 type Props = {
   /** Tiga warna "r,g,b": utama, terang/aksen, panas/aksen. Urutan ikut pemanggil lama. */
@@ -21,6 +21,7 @@ type Props = {
    * light = aura suci: sinar dewa, pusaran, cincin rune, gelombang kejut, sayap, komet + partikel (diatur lewat grade)
    * cute  = awan pastel lembut + hati, gelembung, dan bintang kecil
    * circle = lingkaran sihir putih-emas: pita rune, pendar lembut, bintang, komet (dipakai gaya CINCIN)
+   * cyber  = aura neon cyberpunk: cincin HUD, segi enam berputar, grid heksagon, hujan data, glitch + partikel
    * Bawaan: dark kalau smoke > 0, selain itu light.
    */
   theme?: Theme;
@@ -51,16 +52,18 @@ const SPAN = AURA_SPAN;
 const LIFT = AURA_LIFT;
 /** WebGL sekarang dipakai, jadi kanvas boleh penuh supaya garis tipis tetap tajam. */
 const RES = 1;
-const THEME_ID: Record<Theme, number> = { dark: 0, light: 1, cute: 2, circle: 3 };
+const THEME_ID: Record<Theme, number> = { dark: 0, light: 1, cute: 2, circle: 3, cyber: 4 };
 
-const VS = `attribute vec2 p; varying vec2 v; void main(){ v = p; gl_Position = vec4(p, 0.0, 1.0); }`;
-const FS = `
+const VS = `#version 300 es
+in vec2 p; out vec2 v; void main(){ v = p; gl_Position = vec4(p, 0.0, 1.0); }`;
+const FS = `#version 300 es
 #ifdef GL_FRAGMENT_PRECISION_HIGH
 precision highp float;
 #else
 precision mediump float;
 #endif
-varying vec2 v;
+in vec2 v;
+out vec4 fragColor;
 uniform vec3 c1, c2, c3;
 uniform float t, power, smoke, embers, theme, grade, tall, sig;
 
@@ -524,6 +527,191 @@ vec3 haloCircle(vec2 q){
 // ---------- DARK: ciri khas rank atas ----------
 float wrapA(float x){ return mod(x + 3.14159265, 6.2831853) - 3.14159265; }
 
+// ---------- CYBER: aura neon cyberpunk ----------
+// Jari-jari sisi segi enam beraturan (sudut pandang polar) dengan rotasi rot.
+float hexRad(float ang, float rot, float R){
+  float a = mod(ang + rot, 1.04719755) - 0.52359878;
+  return R * 0.8660254 / max(cos(a), 0.2);
+}
+// Garis tepi segi enam: 1 di tepi, memudar halus sejauh thick.
+float hexEdge(float r, float ang, float R, float rot, float thick){
+  float hr = hexRad(ang, rot, R);
+  float x = (r - hr) / thick;
+  return exp(-x * x);
+}
+// Grid sarang lebah tipis di bidang datar.
+float hexGridLines(vec2 p){
+  vec2 rr = vec2(1.0, 1.7320508);
+  vec2 hh = rr * 0.5;
+  vec2 a = mod(p, rr) - hh;
+  vec2 b = mod(p - hh, rr) - hh;
+  vec2 gv = dot(a, a) < dot(b, b) ? a : b;
+  gv = abs(gv);
+  float d = max(gv.x, gv.x * 0.5 + gv.y * 0.8660254);
+  float core = smoothstep(0.452, 0.5, d);
+  float halo = smoothstep(0.36, 0.5, d) * 0.18;
+  return core + halo;
+}
+
+// Hujan data: kolom-kolom garis jatuh di sekitar cincin, berkedip seperti terminal.
+vec3 cyberRain(vec2 q, float g){
+  float r = length(q);
+  float zone = smoothstep(1.02, 1.36, r) * (1.0 - smoothstep(2.05, 2.4, r));
+  if (zone <= 0.001) return vec3(0.0);
+  vec3 acc = vec3(0.0);
+  for (int i = 0; i < 2; i++){
+    float fi = float(i);
+    float cols = 11.0 + fi * 8.0;
+    float x = q.x * cols + fi * 3.7;
+    float id = floor(x);
+    float fx = fract(x) - 0.5;
+    float h = hash(vec2(id + fi * 17.0, 4.3 + fi * 2.1));
+    float spd = 0.65 + 0.95 * h;
+    float y = (q.y + t * spd + h * 13.0) * (2.1 + fi * 0.5);
+    float cell = floor(y);
+    float fy = fract(y);
+    float hc = hash(vec2(id * 1.7 + fi * 5.0, cell));
+    float on = step(0.55 - 0.16 * g + fi * 0.06, hc);
+    float sel = hash(vec2(id + 3.1, fi + 8.0));
+    vec3 cc = mix(c1, c2, step(0.68, sel));
+    cc = mix(cc, c3, step(0.9, sel));
+    float dash = (1.0 - smoothstep(0.0, 0.42, abs(fx))) * (1.0 - smoothstep(0.1, 0.55, abs(fy - 0.5)));
+    float flick = 0.6 + 0.4 * sin(t * (4.0 + 4.0 * h) + h * 40.0);
+    acc += cc * dash * on * flick * (1.0 - 0.22 * fi);
+  }
+  return acc * zone * 0.9;
+}
+
+// Piksel-piksel data kecil yang melayang di sekitar aura.
+vec3 cyberBits(vec2 q, float g){
+  float r = length(q);
+  float zone = smoothstep(1.0, 1.2, r) * (1.0 - smoothstep(1.9, 2.3, r));
+  if (zone <= 0.001) return vec3(0.0);
+  vec3 acc = vec3(0.0);
+  for (int i = 0; i < 2; i++){
+    float fi = float(i);
+    float sc = 5.0 + fi * 4.0;
+    vec2 p = q * sc + vec2(fi * 4.1, -t * (0.28 + 0.16 * fi));
+    vec2 id = floor(p);
+    vec2 f = fract(p) - 0.5;
+    float h = hash(id + fi * 11.0);
+    float on = step(0.88 - 0.1 * g, h);
+    float h2 = hash(id + 3.3 + fi * 7.0);
+    float h3 = hash(id + 7.1 + fi * 2.0);
+    vec2 pos = (vec2(h2, h3) - 0.5) * 0.55;
+    vec2 d = abs(f - pos);
+    float sq = 1.0 - smoothstep(0.045, 0.085, max(d.x, d.y));
+    float tw = 0.5 + 0.5 * sin(t * (2.2 + 4.0 * h3) + h * 30.0);
+    vec3 cc = mix(c1, c2, step(0.72, h2));
+    acc += cc * sq * on * (0.4 + 0.6 * tw);
+  }
+  return acc * zone * 1.1;
+}
+
+// Cyber: pendar neon di tepi, grid heksagon yang berdenyut, cincin HUD tersegmen,
+// segi enam berputar, sapuan radar, gelombang scan, paket data mengorbit, glitch sesaat,
+// hujan data, dan piksel melayang. Semua aditif (belum di-tonemap).
+vec3 cyberAura(vec2 q){
+  float g = grade;
+  float r = length(q);
+  float ang = atan(q.y, q.x);
+  float d = max(r - 0.96, 0.0);
+  vec3 col = vec3(0.0);
+  vec3 white = vec3(1.0);
+  float flick = 0.92 + 0.08 * sin(t * 23.0) * sin(t * 5.3 + 1.0);
+
+  // 1. Rim neon: inti tajam + pendar lebar di tepi foto
+  col += mix(c1, c2, 0.22) * exp(-d * 18.0) * 0.9 * flick;
+  col += c1 * exp(-d * 5.2) * 0.26;
+
+  // 2. Grid heksagon yang menyapu dan ikut bernapas
+  vec2 gp = vec2(q.x * 1.03, q.y * 0.93) * 2.35;
+  float grid = hexGridLines(gp);
+  float gridFade = smoothstep(0.99, 1.14, r) * exp(-max(r - 1.05, 0.0) * 1.05);
+  float gridSweep = 0.55 + 0.45 * sin(t * 1.1 + r * 4.0 - ang * 2.0);
+  vec3 gridCol = mix(c1, c2, smoothstep(-1.2, 1.2, q.x) * 0.55 + 0.15 * sin(ang * 3.0 + t * 0.5));
+  col += gridCol * grid * gridFade * gridSweep * (0.5 + 0.35 * g);
+
+  // 3. Tiga lapis segi enam berputar (muncul bertahap sesuai grade)
+  float hx1 = hexEdge(r, ang, 1.20, t * 0.10, 0.016);
+  float hxSeg1 = 0.35 + 0.65 * pow(0.5 + 0.5 * cos(ang * 6.0 - t * 0.7), 2.5);
+  col += mix(c2, white, 0.22) * hx1 * hxSeg1 * (0.85 + 0.2 * g);
+
+  float hx2 = hexEdge(r, ang, 1.42 + 0.03 * g, -t * 0.065, 0.014);
+  float hxSeg2 = 0.28 + 0.72 * pow(0.5 + 0.5 * cos(ang * 18.0 + t * 0.8), 4.0);
+  col += c1 * hx2 * hxSeg2 * smoothstep(0.12, 0.38, g) * 0.85;
+
+  float hx3 = hexEdge(r, ang, 1.66, t * 0.045, 0.012);
+  float hxSeg3 = 0.2 + 0.8 * pow(0.5 + 0.5 * cos(ang * 6.0 + t * 0.4), 6.0);
+  col += mix(c1, c3, 0.35) * hx3 * hxSeg3 * smoothstep(0.45, 0.7, g) * 0.6;
+
+  // 4. Gerigi HUD tipis di sepanjang cincin
+  float ticks = tickRing(r, ang, 1.085, 0.032, 80.0, -t * 0.3);
+  col += mix(c1, white, 0.4) * ticks * (0.45 + 0.25 * g);
+
+  // 5. Cincin HUD tersegmen dengan celah yang berputar
+  float segA = pow(0.5 + 0.5 * cos(ang * 12.0 - t * 0.95), 9.0);
+  float ringA = exp(-pow((r - 1.13 - 0.006 * sin(ang * 5.0 - t * 1.4)) / 0.013, 2.0));
+  col += mix(c1, white, 0.3) * ringA * (0.22 + 0.95 * segA);
+
+  float segB = pow(0.5 + 0.5 * cos(ang * 20.0 + t * 0.75), 12.0);
+  float ringB = exp(-pow((r - 1.35 - 0.008 * sin(ang * 7.0 + t * 1.1)) / 0.012, 2.0));
+  col += mix(c2, white, 0.25) * ringB * (0.14 + 1.0 * segB) * smoothstep(0.15, 0.35, g);
+
+  float segC = pow(0.5 + 0.5 * cos(ang * 8.0 - t * 0.5), 6.0);
+  float ringC = exp(-pow((r - 1.6) / 0.012, 2.0));
+  col += mix(c1, c3, 0.3) * ringC * (0.12 + 0.9 * segC) * smoothstep(0.5, 0.72, g);
+
+  // 6. Sapuan radar melingkar
+  float sweep = pow(max(0.0, cos(ang - t * 0.85)), 16.0);
+  float sweepBand = exp(-pow((r - 1.33) / 0.40, 2.0)) * smoothstep(1.0, 1.08, r);
+  col += mix(c1, c2, 0.32) * sweep * sweepBand * (0.32 + 0.4 * g);
+
+  // 7. Gelombang scan memuai keluar bergantian
+  for (int i = 0; i < 2; i++){
+    float fi = float(i);
+    float ph = fract(t * (0.21 + 0.03 * g) + fi * 0.5);
+    float rr = 1.06 + ph * 0.98;
+    float pulse = exp(-pow((r - rr) / 0.024, 2.0));
+    col += mix(c1, c2, ph) * pulse * (1.0 - ph) * (1.0 - ph) * (0.4 + 0.55 * g);
+  }
+
+  // 8. Paket data mengorbit dengan ekor cahaya
+  for (int i = 0; i < 4; i++){
+    float fi = float(i);
+    float on = smoothstep(fi * 0.22 - 0.05, fi * 0.22 + 0.05, g);
+    float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
+    float w = (0.85 - 0.12 * fi) * dir * (0.85 + 0.45 * g);
+    float da = wrapA(ang - t * w - fi * 1.7);
+    float trail = da < 0.0 ? exp(da * 3.8) : exp(-da * da * 900.0);
+    float rad = 1.16 + 0.13 * fi + 0.018 * sin(ang * 3.0 - t * 1.2 + fi);
+    float dr = r - rad;
+    float core = exp(-dr * dr * 1700.0);
+    float glow = exp(-dr * dr * 90.0) * 0.32;
+    vec3 pc = mix(mix(c1, c2, mod(fi, 2.0)), white, 0.35);
+    col += pc * on * (trail * core * 1.5 + glow * trail) * 0.85;
+  }
+
+  // 9. Glitch sesaat: bayangan rim bergeser + garis horizontal terang
+  float gt = floor(t * 7.0);
+  float burst = step(0.58, hash(vec2(gt, 9.1)));
+  vec2 qg = q + vec2((hash(vec2(gt, 7.3)) - 0.5) * 0.14 * burst, 0.0);
+  float rg = length(qg);
+  col += mix(c1, c2, step(0.5, hash(vec2(gt, 4.4)))) * exp(-pow((rg - 1.02) / 0.022, 2.0)) * burst * 0.65;
+
+  float gy = mix(-1.15, 1.15, hash(vec2(gt, 3.7)));
+  float gw = 0.035 + 0.08 * hash(vec2(gt, 6.3));
+  float gx = mix(-0.9, 0.9, hash(vec2(gt, 1.9)));
+  float bar = (1.0 - smoothstep(0.0, gw, abs(q.y - gy))) * (1.0 - smoothstep(0.03, 0.16, abs(q.x - gx)));
+  col += mix(c1, c2, step(0.5, hash(vec2(gt, 5.5)))) * bar * burst * 0.6;
+
+  // 10. Hujan data & piksel melayang
+  col += cyberRain(q, g) * 0.85;
+  col += cyberBits(q, g) * 0.9;
+
+  return col;
+}
+
 // Hao: api pecah jadi serpihan bara yang melesat keluar, ekornya memanjang searah gerak.
 // Mengembalikan (terang, putih-panas).
 vec2 shatterField(vec2 q){
@@ -737,14 +925,25 @@ void main(){
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
   float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(mix(0.9, 0.8, tall), mix(0.95, 0.85, tall), mix(0.95, 0.85, tall)) : 1.2)));
   // Light punya sayap dan sinar panjang: masknya lebih lebar supaya tidak terpotong.
-  float mqMask = pick(smoothstep(1.35, 2.15, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.6, 2.2, mq));
+  float mqMask;
+  if (theme > 3.5) mqMask = smoothstep(1.5, 2.25, mq);
+  else if (theme > 2.5) mqMask = smoothstep(1.4, 2.1, mq);
+  else if (theme < 0.5) mqMask = smoothstep(1.35, 2.15, mq);
+  else if (theme < 1.5) mqMask = smoothstep(1.55, 2.25, mq);
+  else mqMask = smoothstep(1.6, 2.2, mq);
   float mask = (1.0 - mqMask) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
   float breath = 0.92 + 0.08 * sin(t * 2.3) + 0.04 * sin(t * 5.1 + 1.7);
 
   vec3 col;
   float a;
 
-  if (theme > 2.5) {
+  if (theme > 3.5) {
+    // Cyber: aura neon aditif dengan tone map lembut (sama seperti light/circle).
+    vec3 hc = cyberAura(q) * (mask * power * breath);
+    vec3 tm = 1.0 - exp(-hc * 1.12);
+    a = max(tm.r, max(tm.g, tm.b));
+    col = tm / (max(a, 0.001) * 1.25);
+  } else if (theme > 2.5) {
     // Circle: lingkaran sihir, di-tonemap lembut seperti light
     vec3 hc = haloCircle(q) * (mask * power * breath);
     vec3 tm = 1.0 - exp(-hc * 1.15);
@@ -911,7 +1110,7 @@ void main(){
   float dn = (hash(gl_FragCoord.xy) - 0.5) / 255.0 * step(0.004, alpha);
   alpha = clamp(alpha + dn, 0.0, 1.0);
   rgb = clamp(rgb + dn, 0.0, alpha);
-  gl_FragColor = vec4(rgb, alpha);
+  fragColor = vec4(rgb, alpha);
 }`;
 
 // ======================================================================
@@ -920,50 +1119,53 @@ void main(){
 // -> di-blur -> diperkecil lagi dan di-blur lebih lebar (D,E) -> semua ditumpuk
 // di layar dengan sedikit pergeseran warna di tepi (chromatic) seperti lensa kamera.
 // ======================================================================
-const BRIGHT_FS = `
+const BRIGHT_FS = `#version 300 es
 precision mediump float;
-varying vec2 v;
+in vec2 v;
+out vec4 fragColor;
 uniform sampler2D tex;
 uniform vec2 px;
 uniform float thr, knee;
 void main(){
   vec2 uv = v * 0.5 + 0.5;
-  vec4 c = 0.25 * (texture2D(tex, uv + px * vec2(-1.0, -1.0)) + texture2D(tex, uv + px * vec2(1.0, -1.0))
-                 + texture2D(tex, uv + px * vec2(-1.0, 1.0)) + texture2D(tex, uv + px * vec2(1.0, 1.0)));
+  vec4 c = 0.25 * (texture(tex, uv + px * vec2(-1.0, -1.0)) + texture(tex, uv + px * vec2(1.0, -1.0))
+                 + texture(tex, uv + px * vec2(-1.0, 1.0)) + texture(tex, uv + px * vec2(1.0, 1.0)));
   float l = max(c.r, max(c.g, c.b));
   float soft = clamp(l - thr + knee, 0.0, 2.0 * knee);
   soft = soft * soft / (4.0 * knee + 0.0001);
   float k = max(soft, l - thr) / max(l, 0.0001);
-  gl_FragColor = c * k;
+  fragColor = c * k;
 }`;
 
-const BLUR_FS = `
+const BLUR_FS = `#version 300 es
 precision mediump float;
-varying vec2 v;
+in vec2 v;
+out vec4 fragColor;
 uniform sampler2D tex;
 uniform vec2 dir;
 void main(){
   vec2 uv = v * 0.5 + 0.5;
-  vec4 s = texture2D(tex, uv) * 0.2270270270;
-  s += (texture2D(tex, uv + dir * 1.3846153846) + texture2D(tex, uv - dir * 1.3846153846)) * 0.3162162162;
-  s += (texture2D(tex, uv + dir * 3.2307692308) + texture2D(tex, uv - dir * 3.2307692308)) * 0.0702702703;
-  gl_FragColor = s;
+  vec4 s = texture(tex, uv) * 0.2270270270;
+  s += (texture(tex, uv + dir * 1.3846153846) + texture(tex, uv - dir * 1.3846153846)) * 0.3162162162;
+  s += (texture(tex, uv + dir * 3.2307692308) + texture(tex, uv - dir * 3.2307692308)) * 0.0702702703;
+  fragColor = s;
 }`;
 
-const COMP_FS = `
+const COMP_FS = `#version 300 es
 precision mediump float;
-varying vec2 v;
+in vec2 v;
+out vec4 fragColor;
 uniform sampler2D scene, b1, b2;
 uniform float k1, k2, ca;
 void main(){
   vec2 uv = v * 0.5 + 0.5;
   vec2 d = (uv - 0.5) * ca;
-  vec4 sr = texture2D(scene, uv - d);
-  vec4 sg = texture2D(scene, uv);
-  vec4 sb = texture2D(scene, uv + d);
+  vec4 sr = texture(scene, uv - d);
+  vec4 sg = texture(scene, uv);
+  vec4 sb = texture(scene, uv + d);
   vec3 s = vec3(sr.r, sg.g, sb.b);
   float a = max(sg.a, max(sr.a, sb.a));
-  vec3 b = texture2D(b1, uv).rgb * k1 + texture2D(b2, uv).rgb * k2;
+  vec3 b = texture(b1, uv).rgb * k1 + texture(b2, uv).rgb * k2;
   // Glow sedikit memutih di pusat supaya terasa panas, bukan sekadar warna yang diperbesar.
   float bl = max(b.r, max(b.g, b.b));
   b = mix(b, vec3(bl), 0.22);
@@ -974,7 +1176,7 @@ void main(){
   float edgeFade = 1.0 - smoothstep(0.72, 0.96, max(abs(v.x), abs(v.y)));
   rgb *= edgeFade;
   alpha *= edgeFade;
-  gl_FragColor = vec4(rgb, alpha);
+  fragColor = vec4(rgb, alpha);
 }`;
 
 type Tgt = { tex: WebGLTexture; fbo: WebGLFramebuffer; w: number; h: number };
@@ -982,12 +1184,12 @@ type Rig = { A: Tgt; B: Tgt; C: Tgt; D: Tgt; E: Tgt };
 type Prog = { p: WebGLProgram; u: Record<string, WebGLUniformLocation | null> };
 type Progs = { scene: Prog; bright: Prog | null; blur: Prog | null; comp: Prog | null };
 
-let gl: WebGLRenderingContext | null = null;
+let gl: WebGL2RenderingContext | null = null;
 let failed = false;
 let progs: Progs | null = null;
 const rigs = new Map<number, Rig>();
 
-function makeProg(ctx: WebGLRenderingContext, vs: string, fs: string, names: string[]): Prog | null {
+function makeProg(ctx: WebGL2RenderingContext, vs: string, fs: string, names: string[]): Prog | null {
   const p = ctx.createProgram();
   if (!p) return null;
   for (const [type, src] of [[ctx.VERTEX_SHADER, vs], [ctx.FRAGMENT_SHADER, fs]] as const) {
@@ -1008,7 +1210,7 @@ function makeProg(ctx: WebGLRenderingContext, vs: string, fs: string, names: str
 
 function init() {
   if (gl || failed) return gl;
-  const ctx = document.createElement("canvas").getContext("webgl", { alpha: true, premultipliedAlpha: true, depth: false, stencil: false, antialias: false });
+  const ctx = document.createElement("canvas").getContext("webgl2", { alpha: true, premultipliedAlpha: true, depth: false, stencil: false, antialias: false });
   if (!ctx) { failed = true; return null; }
   const scene = makeProg(ctx, VS, FS, ["c1", "c2", "c3", "t", "power", "smoke", "embers", "theme", "grade", "tall", "sig"]);
   if (!scene) { failed = true; return null; }
@@ -1033,7 +1235,7 @@ function init() {
   return gl;
 }
 
-function makeTarget(ctx: WebGLRenderingContext, w: number, h: number): Tgt | null {
+function makeTarget(ctx: WebGL2RenderingContext, w: number, h: number): Tgt | null {
   const tex = ctx.createTexture();
   const fbo = ctx.createFramebuffer();
   if (!tex || !fbo) return null;
@@ -1051,14 +1253,14 @@ function makeTarget(ctx: WebGLRenderingContext, w: number, h: number): Tgt | nul
   return ok ? { tex, fbo, w, h } : null;
 }
 
-function freeRig(ctx: WebGLRenderingContext, r: Rig) {
+function freeRig(ctx: WebGL2RenderingContext, r: Rig) {
   for (const t of [r.A, r.B, r.C, r.D, r.E]) {
     ctx.deleteTexture(t.tex);
     ctx.deleteFramebuffer(t.fbo);
   }
 }
 
-function getRig(ctx: WebGLRenderingContext, size: number): Rig | null {
+function getRig(ctx: WebGL2RenderingContext, size: number): Rig | null {
   const known = rigs.get(size);
   if (known) return known;
   if (rigs.size >= 6) {
@@ -1079,7 +1281,7 @@ function getRig(ctx: WebGLRenderingContext, size: number): Rig | null {
   return rig;
 }
 
-function pass(ctx: WebGLRenderingContext, prog: Prog, to: Tgt | null, vp: [number, number, number, number], inputs: WebGLTexture[], set: (u: Prog["u"]) => void) {
+function pass(ctx: WebGL2RenderingContext, prog: Prog, to: Tgt | null, vp: [number, number, number, number], inputs: WebGLTexture[], set: (u: Prog["u"]) => void) {
   ctx.bindFramebuffer(ctx.FRAMEBUFFER, to ? to.fbo : null);
   ctx.viewport(vp[0], vp[1], vp[2], vp[3]);
   ctx.useProgram(prog.p);
@@ -1097,6 +1299,7 @@ const BLOOM: Record<Theme, { thr: number; k1: number; k2: number; ca: number }> 
   light: { thr: 0.62, k1: 0.34, k2: 0.5, ca: 0.003 },
   cute: { thr: 0.46, k1: 0.55, k2: 0.7, ca: 0.0015 },
   circle: { thr: 0.42, k1: 0.75, k2: 0.9, ca: 0.003 },
+  cyber: { thr: 0.44, k1: 0.85, k2: 1.0, ca: 0.006 },
 };
 
 export type AuraFrame = {
@@ -1245,6 +1448,8 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
       const size = Math.max(1, Math.round(canvas.clientWidth * RES * getRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
+      // Pratinjau diam dimulai setelah ledakan surge awal, supaya detail FX terbaca tenang.
+      if (snap) fxClock = 2.2;
       const fxOn = g0.kind === "dark" && g0.tier > 0 && g0.fx > 0;
       // Denyut surge: api dasar dan bloom ikut "memompa" sesaat saat ledakan terjadi.
       const pump = fxOn ? surgeEnv(fxClock, g0.tier) : 0;

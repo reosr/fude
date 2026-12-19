@@ -270,6 +270,7 @@ export default function UniversalRewardUnlock() {
               <RankFrame
                 level={active.level}
                 tier={activeTier}
+                side="light"
                 className="h-full w-full"
                 innerBackground="#171719"
               >

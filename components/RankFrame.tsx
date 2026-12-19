@@ -11,6 +11,13 @@ import {
 import { RANKS, getRankForLevel, getFudeProfile, saveFudeProfile, PROFILE_UPDATED_EVENT, type FudeProfile } from "@/lib/gamification";
 import SpiritOrbs from "@/components/SpiritOrbs";
 import AuraCanvas from "@/components/AuraCanvas";
+import { CyberFrame, CYBER_LOOKS } from "@/components/CyberFrame";
+import { getFxQualityScale } from "@/lib/device-tier";
+import {
+  getGachaFrameOwnershipSnapshot,
+  getOwnedGachaFrameTiers,
+  subscribeGachaFrameOwnership,
+} from "@/lib/gacha-rewards";
 
 /**
  * Bingkai avatar yang makin mewah dan hidup seiring rank naik.
@@ -1120,7 +1127,7 @@ function DarkFrame({
 
         {/* Aura naik (WebGL) */}
         {look.layers.length > 0 && (
-          <AuraCanvas colors={[c, a, hot]} strength={DARK_AURA_POWER[tierIndex] ?? 1.25} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} signature={FX_SIGNATURE ? (DARK_SIGNATURE[tierIndex] ?? 0) : 0} tier={tierIndex} fx={compact ? 0.4 : 1} />
+          <AuraCanvas colors={[c, a, hot]} strength={DARK_AURA_POWER[tierIndex] ?? 1.25} speed={9 / look.layers[0].seconds} smoke={0.7} tall={look.ornaments} signature={FX_SIGNATURE ? (DARK_SIGNATURE[tierIndex] ?? 0) : 0} tier={tierIndex} fx={compact ? 0.4 : getFxQualityScale()} />
         )}
 
         {/* Tanduk (rank atas) */}
@@ -1487,7 +1494,7 @@ type PreviewWindow = Window & {
 // ---------------------------------------------------------------------------
 // Pilihan sisi (cahaya / gelap), disimpan di browser dan dibagi ke semua bingkai.
 // ---------------------------------------------------------------------------
-export type RankSide = "light" | "dark" | "cute";
+export type RankSide = "light" | "dark" | "cute" | "cyber";
 
 const SIDE_KEY = "fude-rank-side";
 const SIDE_EVENT = "fude-rank-side-change";
@@ -1495,7 +1502,7 @@ const SIDE_EVENT = "fude-rank-side-change";
 function readSide(): RankSide {
   try {
     const raw = window.localStorage.getItem(SIDE_KEY);
-    return raw === "dark" || raw === "cute" ? raw : "light";
+    return raw === "dark" || raw === "cute" || raw === "cyber" ? raw : "light";
   } catch {
     return "light";
   }
@@ -1540,9 +1547,10 @@ function tierStorageKey(side: RankSide): string {
   return `fude-rank-tier-${side}`;
 }
 
-function tierProfileField(side: RankSide): "rankTierChoiceLight" | "rankTierChoiceDark" | "rankTierChoiceCute" {
+function tierProfileField(side: RankSide): "rankTierChoiceLight" | "rankTierChoiceDark" | "rankTierChoiceCute" | "rankTierChoiceCyber" {
   if (side === "dark") return "rankTierChoiceDark";
   if (side === "cute") return "rankTierChoiceCute";
+  if (side === "cyber") return "rankTierChoiceCyber";
   return "rankTierChoiceLight";
 }
 
@@ -1622,8 +1630,12 @@ function subscribeTier(onChange: () => void) {
 
 const getServerTier = (): RankTierChoice => "auto";
 
-export function useRankTierChoice(): RankTierChoice {
-  return useSyncExternalStore(subscribeTier, readTierChoice, getServerTier);
+export function useRankTierChoice(side?: RankSide): RankTierChoice {
+  return useSyncExternalStore(
+    subscribeTier,
+    side ? () => readTierChoiceForSide(side) : readTierChoice,
+    getServerTier
+  );
 }
 
 const VARIANT_KEY = "fude-rank-variant";
@@ -1702,21 +1714,25 @@ export function useRankDockDetail(): RankDockDetail {
   return useSyncExternalStore(subscribeDockDetail, readDockDetail, getServerDockDetail);
 }
 
-/**
- * SEMENTARA: true = semua bingkai/aura bisa dipilih tanpa menunggu rank terbuka (untuk melihat semua tampilan).
- * Ubah ke false sebelum rilis. Mode "Otomatis" tetap mengikuti rank asli pemain.
- */
-export const UNLOCK_ALL_FRAMES = true;
+/** Sisi Cahaya terbuka lewat naik level; sisi Gelap/Cute hanya didapat lewat Gacha. */
+export const UNLOCK_ALL_FRAMES = false;
 
-/** Tingkat tertinggi yang boleh dipasang pemain. */
+/** Tingkat tertinggi sisi Cahaya yang terbuka lewat level. */
 export function getMaxUnlockedTier(level: number): number {
   return UNLOCK_ALL_FRAMES ? TIERS.length - 1 : getRankTier(level);
 }
 
-/** Tingkat yang benar-benar dipakai: pilihan pemain, tapi tidak pernah di atas yang sudah terbuka. */
-function resolveTier(level: number, choice: RankTierChoice): number {
-  const actual = getRankTier(level);
-  return choice === "auto" ? actual : Math.min(choice, getMaxUnlockedTier(level));
+const getServerOwnership = () => "";
+
+/** Tingkat yang benar-benar dipakai untuk sisi aktif. */
+export function resolveSideTier(level: number, choice: RankTierChoice, side: RankSide): number {
+  if (side === "light") {
+    const actual = getRankTier(level);
+    return choice === "auto" ? actual : Math.min(choice, getMaxUnlockedTier(level));
+  }
+  const owned = getOwnedGachaFrameTiers(side);
+  if (choice !== "auto" && owned.includes(choice)) return choice;
+  return owned.length > 0 ? Math.max(...owned) : 0;
 }
 
 function subscribePreview(onChange: () => void) {
@@ -1734,9 +1750,9 @@ function registerPreviewHelper() {
   if (target.fudeRankSide) return;
 
   target.fudeRankSide = (side) => {
-    const next = side === "dark" || side === "cute" ? side : "light";
+    const next = side === "dark" || side === "cute" || side === "cyber" ? side : "light";
     setRankSide(next);
-    console.info(next === "dark" ? "Sisi gelap aktif." : next === "cute" ? "Sisi cute aktif." : "Sisi cahaya aktif.");
+    console.info(next === "dark" ? "Sisi gelap aktif." : next === "cute" ? "Sisi cute aktif." : next === "cyber" ? "Sisi cyberpunk aktif." : "Sisi cahaya aktif.");
   };
 
   target.fudeRankStyle = (style) => {
@@ -1766,7 +1782,7 @@ function registerPreviewHelper() {
   console.info(
     "Simulasi rank aktif. Coba: fudeRankPreview(3), (6), (10), (15), (21), (28), (36), (45), (55), (66). " +
       "fudeRankPreview() untuk reset. Ganti gaya: fudeRankStyle('aura') atau fudeRankStyle('ring'), " +
-      "fudeRankStyle() untuk reset. Ganti sisi: fudeRankSide('dark'), fudeRankSide('cute'), atau fudeRankSide('light'). Hanya mengubah tampilan, bukan data."
+      "fudeRankStyle() untuk reset. Ganti sisi: fudeRankSide('dark'), fudeRankSide('cute'), fudeRankSide('cyber'), atau fudeRankSide('light'). Hanya mengubah tampilan, bukan data."
   );
 }
 
@@ -2956,22 +2972,23 @@ export default function RankFrame({
   }, []);
 
   const effectiveLevel = IS_DEV && preview !== null ? preview : level;
+  const storedSide = useRankSide();
+  const activeSide = side ?? storedSide;
+  useSyncExternalStore(subscribeGachaFrameOwnership, getGachaFrameOwnershipSnapshot, getServerOwnership);
   const tierChoice = useRankTierChoice();
   const actualTier = getRankTier(effectiveLevel);
   const tierIndex =
     forcedTier !== undefined
       ? Math.min(Math.max(Math.floor(forcedTier), 0), TIERS.length - 1)
-      : resolveTier(effectiveLevel, tierChoice);
+      : resolveSideTier(effectiveLevel, tierChoice, activeSide);
   const tier = TIERS[tierIndex];
-  // Bintang hanya tampil bila aura yang dipasang adalah rank tertinggi miliknya.
-  const stars = forcedTier === undefined && tierIndex === actualTier ? getBeyondStars(effectiveLevel) : 0;
+  // Bintang hanya tampil bila aura yang dipasang adalah rank tertinggi miliknya (sisi Cahaya).
+  const stars = forcedTier === undefined && activeSide === "light" && tierIndex === actualTier ? getBeyondStars(effectiveLevel) : 0;
 
   const styleOverride = useSyncExternalStore(subscribePreview, getStyleOverride, getServerStyle);
   const storedVariant = useRankVariant();
   const activeVariant: RankFrameVariant =
     IS_DEV && styleOverride ? styleOverride : variant ?? storedVariant;
-  const storedSide = useRankSide();
-  const activeSide = side ?? storedSide;
   if (activeSide === "dark") {
     return (
       <DarkFrame
@@ -2985,6 +3002,21 @@ export default function RankFrame({
       >
         {children}
       </DarkFrame>
+    );
+  }
+
+  if (activeSide === "cyber") {
+    return (
+      <CyberFrame
+        tierIndex={tierIndex}
+        className={className}
+        compact={compact}
+        innerBackground={innerBackground}
+        overlay={overlay}
+        still={still}
+      >
+        {children}
+      </CyberFrame>
     );
   }
 
@@ -3218,10 +3250,11 @@ export default function RankFrame({
 export function useRankStyle(level: number) {
   const preview = useSyncExternalStore(subscribePreview, getPreview, getServerPreview);
   const side = useRankSide();
+  useSyncExternalStore(subscribeGachaFrameOwnership, getGachaFrameOwnershipSnapshot, getServerOwnership);
   const tierChoice = useRankTierChoice();
-  const tierIndex = resolveTier(IS_DEV && preview !== null ? preview : level, tierChoice);
+  const tierIndex = resolveSideTier(IS_DEV && preview !== null ? preview : level, tierChoice, side);
   const color =
-    side === "dark" ? DARK_LOOKS[tierIndex].color : side === "cute" ? CUTE_LOOKS[tierIndex].colors[0] : TIERS[tierIndex].color;
+    side === "dark" ? DARK_LOOKS[tierIndex].color : side === "cute" ? CUTE_LOOKS[tierIndex].colors[0] : side === "cyber" ? CYBER_LOOKS[tierIndex].colors[0] : TIERS[tierIndex].color;
   return {
     tierIndex,
     side,
