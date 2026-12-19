@@ -2924,15 +2924,15 @@ function CuteFrame({
   );
 }
 
-// Warna cincin gaya CINCIN yang kontras dengan warna galaksi/angin di belakangnya (rank 8 ke atas),
+// Warna cincin gaya CINCIN: emas dan merah terang, kontras dengan galaksi/angin putih di belakangnya (rank 8 ke atas),
 // supaya cincin tidak nyatu dengan aura. Rank 10 dan 13 berganti warna pelan (prism), jadi dibiarkan terang.
 const RING_CONTRAST: Record<number, string> = {
-  8: "conic-gradient(#fffbe0,#ffd84a,#ff9a2e,#fff1b8,#fffbe0)", // Hao: emas hangat
-  9: "conic-gradient(#fff6c4,#ffb13d,#ff5f8a,#ffe38a,#fff6c4)", // Ryujin: emas dan koral
-  10: "conic-gradient(#ffffff,#ffd84a,#ff4fa0,#ffffff,#ffe27a,#ffffff)", // Mugen: putih, emas, magenta
-  11: "conic-gradient(#fff9dd,#ffcf6a,#ff8fa8,#ffe7a8,#fff9dd)", // Tenjin: emas dan merah muda
-  12: "conic-gradient(#f0fdff,#6fe6ff,#2fb4ff,#c9f5ff,#f0fdff)", // Kensei: cyan terang
-  13: "conic-gradient(#fff0f7,#ff8fc7,#ffd36a,#ff9fe0,#fff0f7)", // Nihonjin: merah muda dan emas
+  8: "conic-gradient(#ffd23a,#ff3b2e,#ffb81f,#ff4d3a,#ffd23a)", // Hao: emas dan merah terang
+  9: "conic-gradient(#ffc61f,#ff2a2a,#ffdf4d,#ff3d1f,#ffc61f)", // Ryujin
+  10: "conic-gradient(#ffe14d,#ff2d2d,#ffb300,#ff4a2e,#ffe14d,#ff2d2d,#ffc933,#ffe14d)", // Mugen
+  11: "conic-gradient(#ffcf33,#ff3326,#ffa800,#ff5236,#ffcf33)", // Tenjin
+  12: "conic-gradient(#ffd83d,#ff3a30,#ffbd1a,#ff2e2e,#ffd83d)", // Kensei
+  13: "conic-gradient(#ffe052,#ff2f3f,#ffb000,#ff3a2a,#ffe052)", // Nihonjin
 };
 
 const RISE_POSITIONS = [14, 30, 46, 62, 78, 90, 54];
