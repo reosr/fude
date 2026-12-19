@@ -2922,6 +2922,17 @@ function CuteFrame({
   );
 }
 
+// Warna cincin gaya CINCIN yang kontras dengan warna galaksi/angin di belakangnya (rank 8 ke atas),
+// supaya cincin tidak nyatu dengan aura. Rank 10 dan 13 berganti warna pelan (prism), jadi dibiarkan terang.
+const RING_CONTRAST: Record<number, string> = {
+  8: "conic-gradient(#fffbe0,#ffd84a,#ff9a2e,#fff1b8,#fffbe0)", // Hao: emas hangat
+  9: "conic-gradient(#fff6c4,#ffb13d,#ff5f8a,#ffe38a,#fff6c4)", // Ryujin: emas dan koral
+  10: "conic-gradient(#ffffff,#ffd84a,#ff4fa0,#ffffff,#ffe27a,#ffffff)", // Mugen: putih, emas, magenta
+  11: "conic-gradient(#fff9dd,#ffcf6a,#ff8fa8,#ffe7a8,#fff9dd)", // Tenjin: emas dan merah muda
+  12: "conic-gradient(#f0fdff,#6fe6ff,#2fb4ff,#c9f5ff,#f0fdff)", // Kensei: cyan terang
+  13: "conic-gradient(#fff0f7,#ff8fc7,#ffd36a,#ff9fe0,#fff0f7)", // Nihonjin: merah muda dan emas
+};
+
 const RISE_POSITIONS = [14, 30, 46, 62, 78, 90, 54];
 
 export default function RankFrame({
@@ -2993,6 +3004,7 @@ export default function RankFrame({
 
   const aura = AURAS[tierIndex] ?? null;
   const isAura = activeVariant === "aura" && aura !== null;
+  const ringBg = !isAura ? RING_CONTRAST[tierIndex] ?? tier.ring : tier.ring;
 
   const baseThickness = compact ? tier.thickness[0] : tier.thickness[1];
   // Di varian aura, cincin dibuat lebih tipis agar auranya yang menonjol.
@@ -3075,7 +3087,7 @@ export default function RankFrame({
             className="rf-a-spin rf-a-rev absolute rounded-full"
             style={{
               inset: -outerGap,
-              background: tier.ring,
+              background: ringBg,
               WebkitMaskImage: outerMask,
               maskImage: outerMask,
               animationDuration: `${(tier.spin ?? 6) * 2}s`,
@@ -3116,7 +3128,7 @@ export default function RankFrame({
       {/* Cincin utama */}
       <span
         aria-hidden
-        className={"rf-ring pointer-events-none absolute inset-0 rounded-full " + (tier.spin ? "rf-a-spin" : "")}        style={{ background: tier.ring, animationDuration: `${tier.spin ?? 6}s` }}
+        className={"rf-ring pointer-events-none absolute inset-0 rounded-full " + (tier.spin ? "rf-a-spin" : "")}        style={{ background: ringBg, animationDuration: `${tier.spin ?? 6}s` }}
       />
 
       {/* Kilau yang berjalan mengelilingi cincin */}
