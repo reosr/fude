@@ -12,6 +12,14 @@ import { startChargeSfx, playBurstSfx, chargeBeatTimes } from "@/lib/gacha-sfx";
  * Saat burst: kilat, pilar cahaya naik, lingkaran meledak keluar, cincin kejut, bintang berdesir,
  * lalu ambient per rarity (sinar, tirai aurora, sunburst legendary).
  *
+ * ESKALASI RARITY (index 0..5): energi ledakan, tinggi pilar, jumlah cincin kejut (2..7) dan jumlah percikan naik bertahap.
+ *   1+  cincin kejut, percikan
+ *   2+  sinar berputar, kilau lensa horizontal, komet, bokeh, cahaya berkumpul saat charge, refraksi gelombang kejut
+ *   3+  tirai aurora, cincin prisma pelangi, kelopak
+ *   4+  petir (juga saat charge), korona bergerigi
+ *   5   matahari penuh, mandala cahaya, serangan kedua pada +0,9 s
+ * POST memakai tonemap yang menjaga warna rarity (hanya inti yang memutih) plus titik hitam dan kurva kontras.
+ *
  * PIPELINE: SCENE (HDR prosedural) -> PARTIKEL (~3000, dihitung di GPU) -> BLOOM 5 level -> COMPOSITE
  * (god rays, chromatic aberration, zoom punch, ACES, vinyet, grain).
  *
@@ -104,12 +112,47 @@ float sweep(float ang, float p, float off){
   return 1.0 - smoothstep(p - 0.03, p, s);
 }
 
+vec3 spec(float h){ return 0.5 + 0.5 * cos(TAU * (h + vec3(0.0, 0.33, 0.67))); }
+// Petir yang menyambar keluar dari pusat. tb = waktu sejak mulai, n = jumlah cabang.
+float bolts(vec2 q, float tb, float seed, float n){
+  float r = length(q);
+  float a = atan(q.y, q.x);
+  float acc = 0.0;
+  for (int i = 0; i < 9; i++) {
+    if (float(i) >= n) break;
+    float fi = float(i);
+    float a0 = hash1(fi * 5.1 + seed) * TAU;
+    float st = hash1(fi * 9.7 + seed) * 0.55;
+    float life = 0.28 + 0.3 * hash1(fi * 3.3 + seed);
+    float lt = tb - st;
+    if (lt < 0.0 || lt > life) continue;
+    float fr = floor(lt * 28.0);
+    float jit = (fbm(vec2(r * 4.0 + fi * 7.0, fr * 1.7 + seed)) - 0.5) * (0.5 + 0.7 * r) * 0.9;
+    float da = atan(sin(a - a0), cos(a - a0)) - jit;
+    float d = abs(da) * max(r, 0.05);
+    float reach = 0.4 + lt * 9.0;
+    float core = g1(d, 0.004 + 0.003 * r) + 0.35 * g1(d, 0.03 + 0.02 * r);
+    acc += core * (1.0 - smoothstep(reach - 0.5, reach, r)) * step(0.15, r) * (1.0 - lt / life);
+  }
+  return acc;
+}
+// Cincin bergerigi seperti korona matahari.
+float corona(float r, float ang, float R, float n, float rot, float amp, float w){
+  float teeth = pow(0.5 + 0.5 * cos(ang * n + rot), 6.0);
+  float edge = R + amp * teeth;
+  float line = g1(r - edge, w);
+  float fill = teeth * smoothstep(R - 0.02, R, r) * (1.0 - smoothstep(edge, edge + 0.02, r)) * 0.55;
+  return line + fill;
+}
+
 void main(){
   float unit = 0.5 * min(uRes.x, uRes.y);
   vec2 q = (gl_FragCoord.xy - uC) / unit;
   float r = length(q);
   float ang = atan(q.y, q.x);
   float lv = uR / 5.0;
+  // Energi ledakan: common tenang, legendary penuh.
+  float en = mix(0.42, 1.0, pow(lv, 0.8));
   float er = uEr;
   vec3 A = uA;
   vec3 B = uB;
@@ -146,7 +189,7 @@ void main(){
     col += mix(A, B, fract(lg * 0.7 + t * 0.2)) * arm * (0.7 + uPulse * 0.5);
   } else {
     float sp = fract(ang / TAU * 4.0 + lg * 1.4 - bt * 2.5);
-    float arm = exp(-pow((sp - 0.5) / 0.1, 2.0)) * smoothstep(0.1, 0.5, r) * (1.0 - smoothstep(2.5, 4.5, r)) * exp(-bt * 1.6) * 1.6;
+    float arm = exp(-pow((sp - 0.5) / 0.1, 2.0)) * smoothstep(0.1, 0.5, r) * (1.0 - smoothstep(2.5, 4.5, r)) * exp(-bt * 1.6) * 1.6 * en;
     col += mix(A, white, 0.4) * arm;
   }
 
@@ -203,7 +246,7 @@ void main(){
     runeG += l4 * sweep(ca, p4, 0.1);
     glow += (g1(cr - Rm * 1.95 - H4 * 0.7, w) + g1(cr - Rm * 1.95 + H4 * 0.7, w) + spokes) * sweep(ca, p4, 0.1);
   }
-  float ampC = charging ? (0.45 + 1.5 * e + uPulse * 0.5) : (0.3 + 3.5 * exp(-bt * 2.5) + 0.25 * lv * (0.5 + 0.5 * sin(t * 1.4)));
+  float ampC = charging ? (0.45 + 1.5 * e + uPulse * 0.5) : (0.3 + 3.5 * en * exp(-bt * 2.5) + 0.25 * lv * (0.5 + 0.5 * sin(t * 1.4)));
   col += (gold * glow + mix(B, white, 0.3) * runeG) * ampC;
 
   if (charging) {
@@ -213,40 +256,89 @@ void main(){
     col += A * exp(-r * r / (orbR * orbR * 7.0)) * (0.6 + 1.6 * e) * (1.0 + uPulse * 0.6);
     col += gold * exp(-abs(q.y) * 60.0) * exp(-abs(q.x) * 1.6) * (0.15 + 1.4 * pre) * e;
     col += gold * exp(-abs(q.x) * 90.0) * exp(-abs(q.y) * 2.4) * (0.1 + 1.2 * pre) * e;
+
+    // Rare+: cincin cahaya berkumpul menyusut ke orb
+    for (int i = 0; i < 3; i++) {
+      float ph2 = fract(t * 0.55 + float(i) / 3.0);
+      float rr2 = mix(er * 3.4, er * 0.25, pow(ph2, 1.6));
+      col += mix(A, white, 0.3) * g1(r - rr2, 0.012 + 0.02 * ph2) * sin(ph2 * PI) * e * 0.9 * step(1.5, uR);
+    }
+    // Mythic+: percikan listrik di sekeliling orb makin sering menjelang puncak
+    if (uR > 3.5) {
+      float cb = bolts(q, fract(t * 1.4) * 0.5, floor(t * 1.4) * 1.37, 4.0);
+      col += mix(B, white, 0.5) * cb * smoothstep(0.5, 0.95, k) * e * 1.4;
+    }
   } else {
     float fl = exp(-bt * 6.5);
-    col += white * fl * (1.0 + 2.0 * lv) * exp(-r * 1.3) * 1.4 + A * fl * 0.7 * exp(-r * 0.5);
+    vec3 tint = mix(A, white, 0.5);
+    col += tint * fl * (0.5 + 1.2 * lv) * exp(-r * 1.4) * 1.3 + A * fl * (0.35 + 0.3 * lv) * exp(-r * 0.7);
 
-    // Pilar cahaya
-    float pil = g1(q.x, er * 0.32 * (1.0 + 0.5 * exp(-bt * 2.0))) * (0.8 + 0.4 * fbm(vec2(q.x * 8.0, q.y * 0.5 - t * 3.0)));
-    pil *= exp(-abs(q.y) * 0.35);
-    float pilI = exp(-bt * 1.3) * 2.2 + (0.1 + 0.3 * lv) * smoothstep(0.0, 0.8, bt);
-    col += mix(A, white, 0.3) * pil * pilI + white * g1(q.x, er * 0.05) * exp(-abs(q.y) * 0.5) * exp(-bt * 1.1) * 2.5;
+    // Pilar cahaya: makin tinggi dan lebar di rarity tinggi
+    float ph = er * 0.32 * (1.0 + 0.5 * exp(-bt * 2.0)) * (0.7 + 0.6 * lv);
+    float pil = g1(q.x, ph) * (0.8 + 0.4 * fbm(vec2(q.x * 8.0, q.y * 0.5 - t * 3.0)));
+    pil *= exp(-abs(q.y) * mix(0.8, 0.26, lv));
+    float pilI = (exp(-bt * 1.3) * 1.6 + (0.1 + 0.3 * lv) * smoothstep(0.0, 0.8, bt)) * en;
+    col += mix(A, white, 0.3) * pil * pilI + white * g1(q.x, er * 0.05) * exp(-abs(q.y) * mix(0.9, 0.4, lv)) * exp(-bt * 1.1) * 2.5 * en;
 
-    // Cincin kejut
-    for (int i = 0; i < 3; i++) {
+    // Cincin kejut: 2 (common) sampai 7 (legendary)
+    float nr = 2.0 + uR;
+    for (int i = 0; i < 7; i++) {
       float fi = float(i);
+      if (fi >= nr) break;
       float lb = bt - fi * 0.09;
       if (lb < 0.0) continue;
-      float rad = er + lb * (2.4 + 1.2 * fi);
-      col += mix(white, A, 0.4 + 0.3 * fi) * g1(r - rad, 0.02 + 0.05 * lb) * exp(-lb * (1.6 + 0.5 * fi)) * (1.4 - 0.3 * fi);
+      float rad = er + lb * (2.4 + 0.9 * fi);
+      col += mix(white, A, 0.4 + 0.08 * fi) * g1(r - rad, 0.02 + 0.05 * lb) * exp(-lb * (1.6 + 0.4 * fi)) * (1.4 - 0.12 * fi) * (0.6 + 0.4 * lv);
     }
 
-    // Halo di belakang kartu
-    col += mix(A, B, 0.3) * exp(-pow(r / (er * 1.1), 2.0)) * (0.1 + 0.2 * lv) * smoothstep(0.0, 0.5, bt) * (0.9 + 0.1 * sin(t * 2.0));
+    // Halo di belakang item
+    col += mix(A, B, 0.3) * exp(-pow(r / (er * 1.1), 2.0)) * (0.1 + 0.3 * lv) * smoothstep(0.0, 0.5, bt) * (0.9 + 0.1 * sin(t * 2.0));
 
-    // Rare+: sinar
+    // Rare+: sinar berputar (dua kipas berlawanan arah di epic+)
     float rays = pow(0.5 + 0.5 * cos(ang * 10.0 + t * 0.25), 8.0) * exp(-r * 0.9) * smoothstep(er, er * 1.8, r);
-    col += mix(A, white, 0.3) * rays * (0.15 + 0.35 * lv) * smoothstep(0.2, 1.2, bt) * step(1.5, uR);
+    float rays2 = pow(0.5 + 0.5 * cos(ang * 7.0 - t * 0.35), 10.0) * exp(-r * 0.7) * smoothstep(er, er * 1.8, r);
+    col += mix(A, white, 0.3) * (rays + rays2 * step(2.5, uR)) * (0.14 + 0.4 * lv) * smoothstep(0.2, 1.2, bt) * step(1.5, uR);
+
+    // Rare+: kilau lensa horizontal
+    float hz = g1(q.y, 0.005 + 0.014 * exp(-bt * 2.5)) * exp(-abs(q.x) * 0.45) * exp(-bt * 1.2);
+    col += mix(A, white, 0.55) * hz * (0.5 + 1.4 * lv) * step(1.5, uR);
 
     // Epic+: tirai aurora
     float cur = fbm(vec2(q.x * 1.6 + t * 0.07, q.y * 0.4 - t * 0.12));
     float band = smoothstep(0.5, 0.85, cur) * smoothstep(-0.9, 0.5, q.y) * (1.0 - smoothstep(0.9, 2.0, q.y));
-    col += mix(A, B, clamp(q.x * 0.35 + 0.5, 0.0, 1.0)) * band * 0.22 * smoothstep(0.8, 2.0, bt) * step(2.5, uR);
+    col += mix(A, B, clamp(q.x * 0.35 + 0.5, 0.0, 1.0)) * band * 0.2 * smoothstep(0.8, 2.0, bt) * step(2.5, uR);
 
-    // Legendary: sunburst dan cincin matahari
-    float sun = pow(0.5 + 0.5 * cos(ang * 36.0 + t * 0.2), 14.0) * exp(-r * 0.5) * 0.3;
-    col += white * (g1(r - er * 2.3, 0.008) * 0.9 + sun) * step(4.5, uR) * smoothstep(0.4, 1.0, bt);
+    // Epic+: cincin prisma pelangi
+    float pr = g1(r - er * (1.5 + 0.03 * sin(t * 1.3)), 0.012) * (0.55 + 0.45 * sin(ang * 6.0 + t * 1.5));
+    col += spec(ang / TAU + t * 0.1) * pr * 1.2 * smoothstep(0.1, 0.7, bt) * step(2.5, uR);
+
+    // Mythic+: petir dan korona
+    if (uR > 3.5) {
+      col += mix(B, white, 0.55) * bolts(q, bt, 3.0, uR > 4.5 ? 8.0 : 5.0) * (uR > 4.5 ? 2.2 : 1.7);
+      float cr1 = corona(r, ang, er * 1.85, 18.0, t * 0.25, er * 0.22, 0.012);
+      col += mix(B, white, 0.35) * cr1 * smoothstep(0.1, 0.8, bt) * (1.1 + 0.2 * sin(t * 2.0));
+    }
+
+    // Legendary: matahari penuh, mandala cahaya, dan serangan kedua
+    if (uR > 4.5) {
+      float cr2 = corona(r, ang, er * 2.35, 36.0, -t * 0.18, er * 0.42, 0.01);
+      col += mix(A, white, 0.55) * cr2 * smoothstep(0.3, 1.0, bt) * 1.4;
+      float lobe = pow(0.5 + 0.5 * cos(ang * 12.0 - t * 0.3 + 3.0 * sin(r * 4.0 - t * 0.7)), 3.0);
+      float mband = smoothstep(er * 1.2, er * 1.9, r) * (1.0 - smoothstep(er * 3.6, er * 5.2, r));
+      col += mix(A, B, 0.4) * lobe * mband * 0.12 * smoothstep(0.5, 1.4, bt);
+      float sun = pow(0.5 + 0.5 * cos(ang * 36.0 + t * 0.2), 14.0) * exp(-r * 0.5) * 0.3;
+      col += white * (g1(r - er * 2.3, 0.008) * 0.9 + sun) * smoothstep(0.4, 1.0, bt);
+      float b2 = bt - 0.9;
+      if (b2 > 0.0) {
+        col += tint * exp(-b2 * 9.0) * exp(-r * 1.1) * 1.8;
+        for (int i = 0; i < 3; i++) {
+          float lb = b2 - float(i) * 0.1;
+          if (lb < 0.0) continue;
+          col += mix(white, A, 0.35) * g1(r - (er + lb * (3.2 + float(i))), 0.03 + 0.06 * lb) * exp(-lb * 1.5) * 1.5;
+        }
+        col += mix(A, white, 0.4) * g1(q.x, er * 0.2) * exp(-abs(q.y) * 0.4) * exp(-b2 * 3.0) * 1.8;
+      }
+    }
   }
 
   o = vec4(col * uStore, 1.0);
@@ -289,6 +381,9 @@ void main(){
   float rot = 0.0;
   vec2 stretch = vec2(1.0);
   float vis = step(aR.w, uQ);
+  // Percikan dan serpihan menipis di rarity rendah, melimpah di rarity tinggi.
+  float gr = fract(aR.x * 17.31 + aR.y * 43.7 + aK.w * 7.1);
+  if (kind > 0.5 && kind < 2.5) vis *= step(gr, 0.22 + 0.78 * lv);
 
   if (kind < 0.5) {
     // garis cahaya tersedot saat charge
@@ -386,7 +481,7 @@ void main(){
       alpha = sin(ph * 3.14159) * smoothstep(0.1, 0.5, bt) * (0.4 + 0.6 * lv) * step(aK.y, 0.35 + 0.65 * lv) * 1.4;
       col = vec3(1.0, 0.96, 0.85);
     }
-  } else {
+  } else if (kind < 5.5) {
     // kunang-kunang cahaya naik pelan (ambient)
     if (bt >= 0.0) {
       float L = 6.0 + aR.x * 5.0;
@@ -397,6 +492,38 @@ void main(){
       sizePx = 1.5 + 2.0 * aK.w;
       alpha = smoothstep(0.0, 0.1, ph) * (1.0 - smoothstep(0.9, 1.0, ph)) * (0.3 + 0.7 * aK.y) * step(aK.z, 0.3 + 0.7 * lv) * smoothstep(0.3, 1.0, bt) * 0.8;
       col = mix(gold, vec3(1.0, 0.96, 0.85), aK.w);
+    }
+  } else if (kind < 6.5) {
+    // komet: garis cahaya panjang yang melesat keluar (rare+)
+    if (bt >= 0.0 && uR > 1.5) {
+      float age = bt - aR.x * 0.12;
+      float life = 0.8 + aR.y * 1.1;
+      if (age >= 0.0 && age < life) {
+        float a0 = aR.z * TAU + (aR.w - 0.5) * 0.5;
+        float sp = 2.5 + aK.y * 5.0 * (0.5 + 0.7 * lv);
+        float dis = sp * (1.0 - exp(-2.6 * age)) / 2.6;
+        vec2 dv = vec2(cos(a0), sin(a0));
+        p = dv * (er * 0.6 + dis);
+        p.y -= 0.12 * age * age;
+        rot = a0;
+        stretch = vec2(18.0 + 40.0 * exp(-2.6 * age), 1.0);
+        sizePx = 1.4 + 1.6 * aK.z;
+        float f = age / life;
+        alpha = pow(1.0 - f, 1.5) * step(aK.w, 0.15 + 0.85 * lv) * 1.5;
+        col = mix(gold, vec3(1.0, 0.97, 0.88), 0.5 * aK.w + 0.25);
+      }
+    }
+  } else {
+    // bokeh: bola cahaya besar yang melayang naik (rare+)
+    if (bt >= 0.0 && uR > 1.5) {
+      float L = 5.0 + aR.x * 5.0;
+      float ph = fract(bt / L + aR.y);
+      vec2 sp = vec2(aR.z, ph) * uRes;
+      p = (sp - uC) / unit;
+      p.x += sin(ph * 7.0 + aR.w * 6.0) * 0.05;
+      sizePx = (14.0 + 26.0 * aK.w) * (0.6 + 0.4 * lv);
+      alpha = smoothstep(0.0, 0.15, ph) * (1.0 - smoothstep(0.8, 1.0, ph)) * 0.14 * step(aK.z, 0.2 + 0.8 * lv) * smoothstep(0.4, 1.2, bt);
+      col = mix(gold, uB, aK.y);
     }
   }
 
@@ -429,7 +556,11 @@ void main(){
   else if (vKind < 4.5) {
     s = exp(-abs(u.x) * 16.0) * exp(-abs(u.y) * 2.8) + exp(-abs(u.y) * 16.0) * exp(-abs(u.x) * 2.8) + exp(-d * 14.0);
     s *= 1.0 - smoothstep(0.6, 1.0, max(abs(u.x), abs(u.y)));
-  } else s = exp(-d * 5.0);
+  } else if (vKind < 5.5) s = exp(-d * 5.0);
+  else if (vKind < 6.5) {
+    float tl = (u.x + 1.0) * 0.5;
+    s = pow(tl, 2.5) * exp(-u.y * u.y * 24.0);
+  } else s = exp(-d * 2.5) * 0.6 + exp(-pow((sqrt(d) - 0.8) / 0.12, 2.0)) * 0.6;
   o = vec4(vCol * s * uStore, 1.0);
 }`;
 
@@ -453,7 +584,7 @@ void main(){
 #ifdef PRE
   c *= uInv;
   float br = max(c.r, max(c.g, c.b));
-  c *= max(br - 0.6, 0.0) / max(br, 0.0001);
+  c *= max(br - 0.85, 0.0) / max(br, 0.0001);
   c *= uStore;
 #endif
   o = vec4(c, 1.0);
@@ -491,6 +622,7 @@ uniform float uTc;
 uniform float uR;
 uniform float uInv;
 uniform int uRayN;
+uniform vec3 uA;
 out vec4 o;
 
 vec3 aces(vec3 x){ return clamp((x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0); }
@@ -499,25 +631,46 @@ float hash(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32);
 void main(){
   vec2 uv = gl_FragCoord.xy / uRes;
   vec2 cuv = uC / uRes;
+  vec2 asp = vec2(uRes.x / uRes.y, 1.0);
   float bt = t - uTc;
   float lv = uR / 5.0;
   float k = clamp(t / uTc, 0.0, 1.0);
   float punch = bt >= 0.0 ? exp(-bt * 9.0) : 0.0;
+  float b2 = bt - 0.9;
+  float punch2 = (uR > 4.5 && b2 >= 0.0) ? exp(-b2 * 10.0) : 0.0;
+  float pk = punch * (0.6 + lv) + punch2 * 1.1;
 
-  uv = cuv + (uv - cuv) * (1.0 - 0.045 * punch * (0.6 + lv));
+  uv = cuv + (uv - cuv) * (1.0 - 0.06 * pk);
+
+  // Gelombang kejut yang membelokkan gambar (refraksi)
+  vec2 dir0 = uv - cuv;
+  float rl0 = length(dir0 * asp);
+  float sw = 0.0;
+  if (bt >= 0.0 && uR > 0.5) {
+    sw += exp(-pow((rl0 - bt * 1.5) / 0.07, 2.0)) * exp(-bt * 1.6);
+    if (uR > 4.5 && b2 >= 0.0) sw += exp(-pow((rl0 - b2 * 1.7) / 0.08, 2.0)) * exp(-b2 * 1.5) * 1.2;
+  }
+  uv += normalize(dir0 + 1e-5) * sw * 0.028 * (0.3 + lv);
 
   vec2 dir = uv - cuv;
-  float rl = length(dir * vec2(uRes.x / uRes.y, 1.0));
-  float ca = (0.0008 + 0.006 * punch * (0.6 + lv) + 0.0015 * k * k) * (0.4 + rl * 2.0);
+  float rl = length(dir * asp);
+  float ca = (0.0008 + 0.007 * pk + 0.0015 * k * k + 0.004 * sw * lv) * (0.4 + rl * 2.0);
 
-  vec3 sc;
-  sc.r = texture(uScene, uv + dir * ca).r;
-  sc.g = texture(uScene, uv).g;
-  sc.b = texture(uScene, uv - dir * ca).b;
-  sc *= uInv;
+  // Zoom blur saat menghantam (rarity tinggi lebih kuat)
+  int taps = pk > 0.06 ? 5 : 1;
+  vec3 sc = vec3(0.0);
+  for (int i = 0; i < 5; i++) {
+    if (i >= taps) break;
+    float f = float(i) / float(max(taps - 1, 1));
+    vec2 uu = uv - dir * f * 0.05 * pk;
+    sc.r += texture(uScene, uu + dir * ca).r;
+    sc.g += texture(uScene, uu).g;
+    sc.b += texture(uScene, uu - dir * ca).b;
+  }
+  sc = sc / float(taps) * uInv;
   vec3 bl = texture(uBloom, uv).rgb * uInv;
 
-  float str = (bt < 0.0 ? 0.05 + 0.25 * k * k : 0.08 + 0.9 * exp(-bt * 2.2)) * (0.5 + lv);
+  float str = (bt < 0.0 ? 0.05 + 0.25 * k * k : 0.06 + 0.8 * exp(-bt * 2.4)) * (0.4 + 0.7 * lv);
   vec2 stp = (cuv - uv) / float(uRayN) * 0.9;
   vec2 suv = uv;
   float wgt = 1.0;
@@ -530,12 +683,31 @@ void main(){
   }
   gr *= uInv / float(uRayN) * str * 1.6;
 
-  vec3 col = sc + bl * (0.65 + 0.5 * lv) + gr;
-  col *= 1.0 - (bt < 0.0 ? 0.45 * k * k : 0.0) * smoothstep(0.25, 1.3, rl);
-  col *= 1.0 - 0.5 * smoothstep(0.55, 1.35, rl);
+  vec3 col = sc + bl * (0.3 + 0.36 * lv) + gr;
 
-  col = aces(col * 1.05);
+  // Kilatan sesaat berwarna rarity (bukan putih polos)
+  vec3 tint = mix(uA, vec3(1.0), 0.45);
+  float flash = (bt >= 0.0 ? exp(-bt * 14.0) * (0.2 + 0.6 * lv) : 0.0) + punch2 * 0.9;
+  col += tint * flash * (1.0 - smoothstep(0.3, 1.2, rl));
+
+  col *= 1.0 - (bt < 0.0 ? 0.45 * k * k : 0.0) * smoothstep(0.25, 1.3, rl);
+  col *= 1.0 - (0.5 + 0.22 * lv) * smoothstep(0.5, 1.3, rl);
+  col *= mix(1.0, 0.72, lv * step(0.0, bt));
+
+  // Tonemap yang menjaga warna: hanya inti yang sangat terang yang memutih.
+  col *= 1.05;
+  float l = max(col.r, max(col.g, col.b));
+  float tl = clamp((l * (2.51 * l + 0.03)) / (l * (2.43 * l + 0.59) + 0.14), 0.0, 1.0);
+  vec3 keep = col / max(l, 0.0001) * tl;
+  col = mix(keep, aces(col), 0.1 + 0.9 * smoothstep(4.0, 26.0, l));
+  // Saturasi: warna rarity makin pekat di rarity tinggi.
+  float lum = dot(col, vec3(0.299, 0.587, 0.114));
+  col = max(mix(vec3(lum), col, 1.0 + 0.45 * lv * step(0.0, bt)), 0.0);
   col = pow(col, vec3(1.0 / 2.2));
+  // Titik hitam dan kurva kontras: ledakan tetap berwarna dan berlatar gelap, bukan berkabut.
+  float cg = step(0.0, bt) * (0.35 + 0.65 * lv);
+  col = max(col - 0.05 * cg, 0.0) / (1.0 - 0.05 * cg);
+  col = mix(col, col * col * (3.0 - 2.0 * col), 0.55 * cg);
   col += (hash(gl_FragCoord.xy + fract(t) * 100.0) - 0.5) * 0.025;
   o = vec4(col, 1.0);
 }`;
@@ -548,8 +720,8 @@ interface Target {
   h: number;
 }
 
-// Jumlah instance per jenis: garis tersedot, percikan, serpihan, kelopak, kilau, kunang-kunang.
-const BASE_PARTICLE_COUNTS = [900, 1600, 500, 160, 160, 300];
+// Jumlah instance per jenis: garis tersedot, percikan, serpihan, kelopak, kilau, kunang-kunang, komet, bokeh.
+const BASE_PARTICLE_COUNTS = [900, 1600, 500, 160, 160, 300, 260, 70];
 function particleCounts(): number[] {
   const k = isLowEndDevice() ? 0.55 : 1.2;
   return BASE_PARTICLE_COUNTS.map((n) => Math.max(8, Math.round(n * k)));
@@ -676,6 +848,7 @@ export default function GachaFxCanvas({
       }
     };
     let stopCharge: (() => void) | undefined;
+    let hitTimer: number | undefined;
 
     let fired = false;
     const fire = () => {
@@ -686,6 +859,8 @@ export default function GachaFxCanvas({
       vibrate(0);
       vibrate(rarityIndex >= 4 ? [160, 40, 90, 40, 60] : rarityIndex >= 2 ? [110, 40, 50] : [50]);
       if (sfx && !reduced) playBurstSfx(rarityIndex);
+      // Legendary: serangan kedua pada 0,9 detik (selaras dengan kilatan kedua di shader).
+      if (rarityIndex >= 5) hitTimer = window.setTimeout(() => vibrate([120, 30, 90, 30, 60]), 900);
       burstRef.current?.();
     };
     const fallback = (ms: number) => {
@@ -751,7 +926,7 @@ export default function GachaFxCanvas({
       gl.uniform1f(U(p, "uTc"), tc);
       gl.uniform1f(U(p, "uR"), rarityIndex);
     });
-    [sceneP, partP].forEach((p) => {
+    [sceneP, partP, postP].forEach((p) => {
       gl.useProgram(p);
       gl.uniform3f(U(p, "uA"), cA[0], cA[1], cA[2]);
       gl.uniform3f(U(p, "uB"), cB[0], cB[1], cB[2]);
@@ -999,6 +1174,7 @@ export default function GachaFxCanvas({
       cancelAnimationFrame(raf);
       stopFallback();
       stopCharge?.();
+      if (hitTimer) window.clearTimeout(hitTimer);
       vibrate(0);
       canvas.removeEventListener("webglcontextlost", onLost);
       freeAll();

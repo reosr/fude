@@ -315,6 +315,93 @@ export function playBurstSfx(rarity: number): void {
       });
     }
 
+    // Rare+: sapuan angin yang menurun mengiringi cincin kejut
+    if (rarity >= 2) {
+      const w = noiseSource(c, 1.6);
+      const wb = c.createBiquadFilter();
+      wb.type = "bandpass";
+      wb.Q.value = 0.9;
+      wb.frequency.setValueAtTime(5200, now);
+      wb.frequency.exponentialRampToValueAtTime(260, now + 1.4);
+      const wg = c.createGain();
+      wg.gain.setValueAtTime(0.0001, now);
+      wg.gain.exponentialRampToValueAtTime(0.18 + 0.12 * lv, now + 0.05);
+      wg.gain.exponentialRampToValueAtTime(0.0001, now + 1.5);
+      w.connect(wb);
+      wb.connect(wg);
+      wg.connect(master);
+      if (verb) wg.connect(verb);
+      w.start(now);
+      w.stop(now + 1.6);
+    }
+
+    // Epic+: sub-bass yang jatuh, memberi bobot pada ledakan
+    if (rarity >= 3) {
+      const sub = c.createOscillator();
+      sub.type = "sine";
+      sub.frequency.setValueAtTime(62, now);
+      sub.frequency.exponentialRampToValueAtTime(28, now + 1.2);
+      const sg2 = c.createGain();
+      sg2.gain.setValueAtTime(0.0001, now);
+      sg2.gain.exponentialRampToValueAtTime(0.5, now + 0.03);
+      sg2.gain.exponentialRampToValueAtTime(0.0001, now + 1.5);
+      sub.connect(sg2);
+      sg2.connect(master);
+      sub.start(now);
+      sub.stop(now + 1.6);
+    }
+
+    // Mythic+: letupan listrik, selaras dengan petir di visual
+    if (rarity >= 4) {
+      [0.04, 0.17, 0.33, 0.48].forEach((dt) => {
+        const z = noiseSource(c, 0.1);
+        const zh = c.createBiquadFilter();
+        zh.type = "highpass";
+        zh.frequency.value = 2500;
+        const zg = c.createGain();
+        zg.gain.setValueAtTime(0.0001, now + dt);
+        zg.gain.exponentialRampToValueAtTime(0.22, now + dt + 0.004);
+        zg.gain.exponentialRampToValueAtTime(0.0001, now + dt + 0.07);
+        z.connect(zh);
+        zh.connect(zg);
+        zg.connect(master!);
+        z.start(now + dt);
+        z.stop(now + dt + 0.1);
+      });
+    }
+
+    // Legendary: serangan kedua pada 0,9 detik (taiko + lonceng + tiga petikan koto)
+    if (rarity >= 5) {
+      const t2 = now + 0.9;
+      const hit = c.createOscillator();
+      hit.type = "sine";
+      hit.frequency.setValueAtTime(130, t2);
+      hit.frequency.exponentialRampToValueAtTime(36, t2 + 0.5);
+      const hg2 = c.createGain();
+      hg2.gain.setValueAtTime(0.0001, t2);
+      hg2.gain.exponentialRampToValueAtTime(0.65, t2 + 0.01);
+      hg2.gain.exponentialRampToValueAtTime(0.0001, t2 + 1.2);
+      hit.connect(hg2);
+      hg2.connect(master);
+      hit.start(t2);
+      hit.stop(t2 + 1.3);
+      [1174.66, 1568, 1760].forEach((f, i) => {
+        const o = c.createOscillator();
+        o.type = "triangle";
+        o.frequency.value = f;
+        const g = c.createGain();
+        const t0 = t2 + 0.04 + i * 0.07;
+        g.gain.setValueAtTime(0.0001, t0);
+        g.gain.exponentialRampToValueAtTime(0.14, t0 + 0.004);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + 1.8);
+        o.connect(g);
+        g.connect(master!);
+        if (verb) g.connect(verb);
+        o.start(t0);
+        o.stop(t0 + 1.9);
+      });
+    }
+
     // Legendary: akor penutup
     if (rarity >= 5) {
       [146.83, 220, 293.66, 349.23].forEach((f) => {
