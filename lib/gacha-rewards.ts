@@ -60,8 +60,8 @@ export const RARITY_FX: Record<Rarity, RarityFx> = {
     gold: [0.8, 0.84, 0.92],
     lav: [0.5, 0.58, 0.75],
     chargeSeconds: 1.5,
-    shake: 1.5,
-    impact: 3,
+    shake: 2,
+    impact: 4,
   },
   uncommon: {
     index: 1,
@@ -72,8 +72,8 @@ export const RARITY_FX: Record<Rarity, RarityFx> = {
     gold: [0.45, 1.0, 0.7],
     lav: [0.35, 0.8, 1.0],
     chargeSeconds: 1.8,
-    shake: 3,
-    impact: 5,
+    shake: 4,
+    impact: 6,
   },
   rare: {
     index: 2,
@@ -84,8 +84,8 @@ export const RARITY_FX: Record<Rarity, RarityFx> = {
     gold: [0.4, 0.7, 1.0],
     lav: [0.55, 0.5, 1.0],
     chargeSeconds: 2.3,
-    shake: 5,
-    impact: 8,
+    shake: 6,
+    impact: 10,
   },
   epic: {
     index: 3,
@@ -96,8 +96,8 @@ export const RARITY_FX: Record<Rarity, RarityFx> = {
     gold: [0.75, 0.45, 1.0],
     lav: [1.0, 0.45, 0.85],
     chargeSeconds: 3.0,
-    shake: 8,
-    impact: 13,
+    shake: 10,
+    impact: 16,
   },
   mythic: {
     index: 4,
@@ -108,8 +108,8 @@ export const RARITY_FX: Record<Rarity, RarityFx> = {
     gold: [1.0, 0.3, 0.42],
     lav: [1.0, 0.62, 0.3],
     chargeSeconds: 3.7,
-    shake: 11,
-    impact: 18,
+    shake: 13,
+    impact: 22,
   },
   legendary: {
     index: 5,
@@ -120,8 +120,8 @@ export const RARITY_FX: Record<Rarity, RarityFx> = {
     gold: [1.0, 0.82, 0.42],
     lav: [1.0, 0.5, 0.25],
     chargeSeconds: 4.5,
-    shake: 14,
-    impact: 24,
+    shake: 17,
+    impact: 30,
   },
 };
 

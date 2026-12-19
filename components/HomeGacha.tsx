@@ -28,6 +28,7 @@ import {
   awardXpOnce,
   type FudeProfile,
 } from "../lib/gamification";
+import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
 
 type Phase = "idle" | "charging" | "reveal" | "summary";
 
@@ -56,27 +57,30 @@ function buildQueue(rewards: GachaReward[]): GachaReward[] {
  * Foto profil pemain untuk mengisi bagian tengah Aura Frame, supaya frame tidak tampil kosong.
  * Tanpa foto, dipakai karakter avatar profil (default 筆) di atas latar gelap.
  */
-function ProfilePhoto({ profile }: { profile: FudeProfile | null }) {
-  const photo = profile?.photoDataUrl;
+function ProfilePhoto({ profile, photoSrc }: { profile: FudeProfile | null; photoSrc?: string | null }) {
+  // Foto asli pengguna tersimpan di IndexedDB (photoSrc); photoDataUrl lama dipakai sebagai cadangan.
+  const photo = photoSrc || profile?.photoDataUrl;
 
   if (photo) {
     const x = profile?.photoPositionX ?? 50;
     const y = profile?.photoPositionY ?? 50;
     const zoom = profile?.photoZoom ?? 1;
     return (
-      <div className="h-full w-full overflow-hidden rounded-full">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={photo}
-          alt=""
-          draggable={false}
-          className="h-full w-full object-cover"
-          style={{
-            objectPosition: `${x}% ${y}%`,
-            transformOrigin: `${x}% ${y}%`,
-            transform: `scale(${zoom})`,
-          }}
-        />
+      <div className="flex h-full w-full items-center justify-center p-[5%]">
+        <div className="h-full w-full overflow-hidden rounded-full">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={photo}
+            alt=""
+            draggable={false}
+            className="h-full w-full object-cover"
+            style={{
+              objectPosition: `${x}% ${y}%`,
+              transformOrigin: `${x}% ${y}%`,
+              transform: `scale(${zoom})`,
+            }}
+          />
+        </div>
       </div>
     );
   }
@@ -100,11 +104,13 @@ function ProfilePhoto({ profile }: { profile: FudeProfile | null }) {
 function RewardArt({
   reward,
   profile,
+  photoSrc = null,
   compact = false,
   scale,
 }: {
   reward: GachaReward;
   profile: FudeProfile | null;
+  photoSrc?: string | null;
   compact?: boolean;
   scale?: number;
 }) {
@@ -120,7 +126,7 @@ function RewardArt({
           still={compact}
           className="h-full w-full"
         >
-          <ProfilePhoto profile={profile} />
+          <ProfilePhoto profile={profile} photoSrc={photoSrc} />
         </RankFrame>
       </div>
     );
@@ -143,7 +149,7 @@ function rewardSubtitle(reward: GachaReward): string {
  * Hadiah pada fase reveal: itemnya sendiri (tanpa bingkai kartu) dengan glow warna rarity yang makin tebal
  * di rarity tinggi. Efek besar ada di kanvas WebGL di belakangnya.
  */
-function RewardShowcase({ reward, profile }: { reward: GachaReward; profile: FudeProfile | null }) {
+function RewardShowcase({ reward, profile, photoSrc }: { reward: GachaReward; profile: FudeProfile | null; photoSrc: string | null }) {
   const fx = RARITY_FX[reward.rarity];
   const glow = 10 + fx.index * 7;
   return (
@@ -155,8 +161,36 @@ function RewardShowcase({ reward, profile }: { reward: GachaReward; profile: Fud
           filter: `drop-shadow(0 0 ${glow}px ${fx.css}aa)${fx.index >= 4 ? ` drop-shadow(0 0 ${glow * 2.4}px ${fx.css}66)` : ""}`,
         }}
       >
-        <RewardArt reward={reward} profile={profile} scale={reward.kind === "frame" ? 0.82 : 0.9} />
+        <RewardArt reward={reward} profile={profile} photoSrc={photoSrc} scale={reward.kind === "frame" ? 0.82 : 0.9} />
       </div>
+    </div>
+  );
+}
+
+/** Baris rarity (bintang + kanji) di atas item pada fase reveal. */
+function RewardRarity({ reward }: { reward: GachaReward }) {
+  const fx = RARITY_FX[reward.rarity];
+  return (
+    <div
+      className="gx-rise flex items-center gap-2 font-bold leading-none"
+      style={{
+        color: `color-mix(in srgb, ${fx.css} 75%, white)`,
+        fontSize: "clamp(0.95rem, 3.9vw, 1.2rem)",
+        letterSpacing: "0.08em",
+        // Garis tepi gelap di semua sisi supaya tetap terbaca di atas ledakan terang berwarna sama.
+        textShadow: `0 1px 2px rgba(0,0,0,0.95), 0 -1px 2px rgba(0,0,0,0.9), 1px 0 2px rgba(0,0,0,0.9), -1px 0 2px rgba(0,0,0,0.9), 0 0 10px rgba(0,0,0,0.95), 0 0 18px ${fx.css}`,
+      }}
+    >
+      <span className="flex gap-[3px]" aria-label={`${fx.stars} bintang`}>
+        {Array.from({ length: fx.stars }).map((_, i) => (
+          <span key={i} className="gx-star" style={{ animationDelay: `${1.0 + i * 0.09}s` }}>
+            ★
+          </span>
+        ))}
+      </span>
+      <span className="gx-rise font-mincho" style={{ animationDelay: "1.1s" }}>
+        {fx.kanji} {fx.label}
+      </span>
     </div>
   );
 }
@@ -165,47 +199,19 @@ function RewardShowcase({ reward, profile }: { reward: GachaReward; profile: Fud
 function RewardCaption({ reward }: { reward: GachaReward }) {
   const fx = RARITY_FX[reward.rarity];
   return (
-    <div className="mb-4 flex flex-col items-center">
-      <div className="flex items-center gap-2 font-bold leading-none" style={{ color: fx.css, fontSize: "clamp(0.85rem, 3.6vw, 1.05rem)" }}>
-        <span className="flex gap-[3px]" aria-label={`${fx.stars} bintang`}>
-          {Array.from({ length: fx.stars }).map((_, i) => (
-            <span key={i} className="gx-star" style={{ animationDelay: `${1.0 + i * 0.09}s`, textShadow: `0 0 10px ${fx.css}` }}>
-              ★
-            </span>
-          ))}
-        </span>
-        <span className="gx-rise font-mincho" style={{ animationDelay: "1.1s" }}>
-          {fx.kanji} {fx.label}
-        </span>
-      </div>
+    <div className="relative mb-4 flex flex-col items-center">
+      {/* Teks polos seperti animasi unlock: tanpa pil gelap, cukup bayangan teks supaya tetap terbaca di atas ledakan terang */}
       <div
         className="gx-wipe mt-2 font-mincho font-black leading-tight text-[#F4F0FF]"
-        style={{ animationDelay: "1.2s", fontSize: "clamp(1.3rem, 6vw, 1.9rem)", textShadow: `0 0 18px ${fx.css}99` }}
+        style={{
+          animationDelay: "1.2s",
+          fontSize: "clamp(1.55rem, 7.2vw, 2.35rem)",
+          textShadow: `0 2px 4px rgba(0,0,0,0.95), 0 0 14px rgba(0,0,0,0.85), 0 0 26px ${fx.css}cc`,
+        }}
       >
         {reward.name}
       </div>
-      <div className="gx-rise mt-1 text-sm font-medium text-[#B4B2D8]" style={{ animationDelay: "1.5s" }}>
-        {rewardSubtitle(reward)}
-        {reward.kind !== "frame" && <span className="font-bold" style={{ color: GOLD }}> +{reward.xp} XP</span>}
-      </div>
-    </div>
-  );
-}
-
-/** Hadiah pada ringkasan roll 10x: item dengan glow rarity, bintang, dan nama. Tanpa kartu. */
-function RewardTile({ reward, profile }: { reward: GachaReward; profile: FudeProfile | null }) {
-  const fx = RARITY_FX[reward.rarity];
-  return (
-    <div className="flex w-[min(28vw,128px)] flex-col items-center text-center">
-      <div className="relative flex aspect-square w-full items-center justify-center" style={{ filter: `drop-shadow(0 0 ${6 + fx.index * 3}px ${fx.css}aa)` }}>
-        <div aria-hidden="true" className="absolute inset-[4%] rounded-full" style={{ background: `radial-gradient(circle, ${fx.css}33 0%, transparent 68%)` }} />
-        <RewardArt reward={reward} profile={profile} compact scale={reward.kind === "frame" ? 0.86 : 0.92} />
-      </div>
-      <div className="mt-1 text-[0.7rem] font-bold leading-none" style={{ color: fx.css, textShadow: `0 0 8px ${fx.css}` }} aria-label={`${fx.stars} bintang`}>
-        {"★".repeat(fx.stars)}
-      </div>
-      <div className="mt-1 font-mincho text-xs font-black leading-tight text-[#F4F0FF]">{reward.name}</div>
-      <div className="text-[0.65rem] font-medium text-[#9A98C4]">
+      <div className="gx-rise mt-1.5 text-base font-semibold text-[#DAD8F5]" style={{ animationDelay: "1.5s", textShadow: "0 1px 4px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.8)" }}>
         {rewardSubtitle(reward)}
         {reward.kind !== "frame" && <span className="font-bold" style={{ color: GOLD }}> +{reward.xp} XP</span>}
       </div>
@@ -276,15 +282,19 @@ const GACHA_CSS = `
     gx-amp-ramp var(--gx-dur, 2s) cubic-bezier(.5, 0, .9, .6) forwards,
     gx-jitter .09s linear infinite;
 }
+/* Hentakan kamera saat burst: ayunan makin kencang dan lama untuk rarity tinggi (--gx-impact). */
 @keyframes gx-impact {
-  0%   { transform: scale(1.05) translate(0, 0); }
-  12%  { transform: scale(1.02) translate(calc(var(--gx-impact, 8) * -1px), calc(var(--gx-impact, 8) * .6px)); }
-  26%  { transform: scale(1.03) translate(calc(var(--gx-impact, 8) * .9px), calc(var(--gx-impact, 8) * -.8px)); }
-  42%  { transform: scale(1.01) translate(calc(var(--gx-impact, 8) * -.5px), calc(var(--gx-impact, 8) * .5px)); }
-  62%  { transform: scale(1) translate(calc(var(--gx-impact, 8) * .25px), calc(var(--gx-impact, 8) * -.2px)); }
+  0%   { transform: scale(1.06) translate(0, 0); }
+  8%   { transform: scale(1.035) translate(calc(var(--gx-impact, 8) * -1.1px), calc(var(--gx-impact, 8) * .7px)); }
+  17%  { transform: scale(1.025) translate(calc(var(--gx-impact, 8) * 1.05px), calc(var(--gx-impact, 8) * -.9px)); }
+  27%  { transform: scale(1.02) translate(calc(var(--gx-impact, 8) * -.85px), calc(var(--gx-impact, 8) * -.65px)); }
+  39%  { transform: scale(1.012) translate(calc(var(--gx-impact, 8) * .68px), calc(var(--gx-impact, 8) * .55px)); }
+  53%  { transform: scale(1.005) translate(calc(var(--gx-impact, 8) * -.46px), calc(var(--gx-impact, 8) * .38px)); }
+  69%  { transform: scale(1) translate(calc(var(--gx-impact, 8) * .28px), calc(var(--gx-impact, 8) * -.22px)); }
+  85%  { transform: scale(1) translate(calc(var(--gx-impact, 8) * -.12px), calc(var(--gx-impact, 8) * .1px)); }
   100% { transform: scale(1) translate(0, 0); }
 }
-.gx-impact { animation: gx-impact .7s ease-out both; }
+.gx-impact { animation: gx-impact .9s cubic-bezier(.2, .7, .3, 1) both; }
 
 @keyframes gx-fade { from { opacity: 0; } to { opacity: 1; } }
 .gx-fade { animation: gx-fade .35s ease-out both; }
@@ -325,6 +335,17 @@ const GACHA_CSS = `
 .gx-spin { animation: gx-spin 60s linear infinite; }
 .gx-spin-rev { animation: gx-spin 40s linear infinite reverse; }
 
+/* Latar aurora lembut untuk layar ringkasan, melanjutkan nuansa langit malam dari kanvas WebGL */
+@keyframes gx-aurora {
+  0%   { transform: translate3d(-5%, -3%, 0) scale(1.05) rotate(0deg); opacity: .55; }
+  50%  { transform: translate3d(5%, 3%, 0) scale(1.18) rotate(6deg); opacity: .9; }
+  100% { transform: translate3d(-5%, -3%, 0) scale(1.05) rotate(0deg); opacity: .55; }
+}
+.gx-aurora { animation: gx-aurora 10s ease-in-out infinite; will-change: transform, opacity; }
+
+.gx-top { top: 41%; }
+@media (min-width: 768px) { .gx-top { top: 42%; } }
+@media (min-width: 768px) and (min-height: 900px) { .gx-top { top: 44%; } }
 .gx-stage { --gx-s: min(78vw, 420px, 36svh); width: var(--gx-s); height: var(--gx-s); }
 @media (max-height: 640px) { .gx-desc { display: none; } }
 
@@ -336,7 +357,7 @@ const GACHA_CSS = `
 
 @media (prefers-reduced-motion: reduce) {
   .gx-shake, .gx-impact, .gx-fade, .gx-appear, .gx-star, .gx-wipe, .gx-rise, .gx-pulse, .gx-float,
-  .gx-spin, .gx-spin-rev { animation: none !important; }
+  .gx-spin, .gx-spin-rev, .gx-aurora { animation: none !important; }
 }
 `;
 
@@ -424,13 +445,14 @@ export default function HomeGacha() {
   const [devMode, setDevMode] = useState(false);
   // Klik layar saat reveal: animasi item utama dilompati ke keadaan akhir.
   const [fastReveal, setFastReveal] = useState(false);
+  // Kartu yang sedang dipilih di galeri ringkasan (interaktif).
+  const [summaryPick, setSummaryPick] = useState(0);
   // Centang "Lewati animasi": roll langsung menampilkan hasil, tanpa charging dan reveal.
   const [skipAll, setSkipAll] = useState(false);
   // Suara prosedural (taiko, koto, lonceng). Default mati, pilihan disimpan.
   const [sfxOn, setSfxOn] = useState(false);
 
   const anchorRef = useRef<HTMLDivElement>(null);
-  const buttonRef = useRef<HTMLButtonElement>(null);
   const rewardsRef = useRef<GachaReward[]>([]);
   const rollIdRef = useRef("");
   const burstedRef = useRef(false);
@@ -473,6 +495,33 @@ export default function HomeGacha() {
 
   // Profil pemain, dipakai untuk mengisi tengah Aura Frame dengan foto profil.
   const [profile, setProfile] = useState<FudeProfile | null>(null);
+  // URL blob foto profil asli dari IndexedDB, supaya Bingkai/Aura tidak kosong.
+  const [photoSrc, setPhotoSrc] = useState<string | null>(null);
+  useEffect(() => {
+    let active = true;
+    let photoUrl: string | null = null;
+    const refreshPhoto = async () => {
+      try {
+        const blob = await getProfilePhoto();
+        if (!active) return;
+        if (photoUrl) URL.revokeObjectURL(photoUrl);
+        photoUrl = blob ? URL.createObjectURL(blob) : null;
+        setPhotoSrc(photoUrl);
+      } catch {
+        // IndexedDB tidak tersedia: bingkai memakai foto cadangan atau avatar huruf.
+      }
+    };
+    void refreshPhoto();
+    const onUpdated = () => void refreshPhoto();
+    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, onUpdated);
+    window.addEventListener("storage", onUpdated);
+    return () => {
+      active = false;
+      if (photoUrl) URL.revokeObjectURL(photoUrl);
+      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, onUpdated);
+      window.removeEventListener("storage", onUpdated);
+    };
+  }, []);
   useEffect(() => {
     const refreshProfile = () => setProfile(getFudeProfile());
     refreshProfile();
@@ -533,9 +582,6 @@ export default function HomeGacha() {
     return () => window.clearTimeout(timeout);
   }, [phase, reward]);
 
-  useEffect(() => {
-    if (ready) buttonRef.current?.focus();
-  }, [ready]);
 
   const handleRoll = (count: PullCount) => {
     if (phase !== "idle") return;
@@ -633,6 +679,7 @@ export default function HomeGacha() {
       setFastReveal(false);
       setPhase("charging");
     } else if (rewardsRef.current.length > 1) {
+      setSummaryPick(0);
       setPhase("summary");
     } else {
       resetToIdle();
@@ -684,16 +731,12 @@ export default function HomeGacha() {
   // Roll 10x: charge hadiah yang bukan terakhir dipersingkat, hadiah terlangka (terakhir) tetap penuh.
   const chargeSecs = fx ? fx.chargeSeconds * (queue.length > 1 && revealIndex < queue.length - 1 ? 0.5 : 1) : 0;
   const revealing = phase === "reveal" && reward && fx;
-  const isLast = revealIndex >= queue.length - 1;
-  const continueLabel = !isLast ? "Berikutnya" : queue.length > 1 ? "Lihat hasil" : "Selesai";
 
   // Data ringkasan roll 10x: urut dari rarity tertinggi, plus hitungan per rarity dan total XP.
   const summaryItems = [...rewards].sort((a, b) => RARITY_FX[b.rarity].index - RARITY_FX[a.rarity].index);
-  const summaryCounts = summaryItems.reduce<Record<string, number>>((acc, item) => {
-    acc[item.rarity] = (acc[item.rarity] ?? 0) + 1;
-    return acc;
-  }, {});
   const summaryXp = rewards.reduce((sum, item) => sum + (item.kind === "xp-scroll" ? item.xp : 0), 0);
+  const pickIdx = Math.min(summaryPick, Math.max(0, summaryItems.length - 1));
+  const pickedSummary = summaryItems[pickIdx];
 
   const overlay =
     phase !== "idle" && fx && reward ? (
@@ -708,36 +751,108 @@ export default function HomeGacha() {
       >
         {phase === "summary" ? (
           <div className="gx-rise absolute inset-0 z-10 flex flex-col items-center justify-center gap-4 p-4">
-            <div className="text-center">
-              <p className="font-mincho text-xl font-black text-[#F4F0FF]">Hasil gacha {rewards.length}x</p>
-              <p className="mt-2 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs font-bold">
-                {Object.entries(summaryCounts).map(([rarity, n]) => {
-                  const rfx = RARITY_FX[rarity as keyof typeof RARITY_FX];
-                  return (
-                    <span key={rarity} style={{ color: rfx.css }}>
-                      {rfx.label} ×{n}
-                    </span>
-                  );
-                })}
-              </p>
-              {summaryXp > 0 && (
-                <p className="mt-1 text-xs font-medium text-[#9A98C4]">
-                  {devMode ? `+${summaryXp} XP (simulasi, tidak diberikan)` : `+${summaryXp} XP`}
-                </p>
-              )}
-            </div>
+            {/* Aurora warna ungu-emas yang bergerak pelan di belakang hasil roll */}
+            <div
+              aria-hidden="true"
+              className="gx-aurora pointer-events-none absolute inset-[-10%] -z-10"
+              style={{
+                background: [
+                  `radial-gradient(42% 38% at 28% 32%, ${GOLD}26 0%, transparent 70%)`,
+                  `radial-gradient(46% 42% at 74% 62%, ${VIOLET}30 0%, transparent 72%)`,
+                  `radial-gradient(34% 32% at 52% 12%, #F4F0FF14 0%, transparent 70%)`,
+                ].join(", "),
+              }}
+            />
+            {/* Galeri hasil interaktif: ketuk kartu hadiah untuk menampilkan detail besarnya */}
+            <div className="relative flex w-[min(94vw,900px)] flex-col gap-3 overflow-hidden rounded-3xl border border-white/10 bg-[#0A0B20]/75 p-4 shadow-[0_28px_70px_-34px_rgba(0,0,0,0.95)] backdrop-blur-sm sm:p-5 md:flex-row md:items-center md:gap-6">
+              <div className="flex min-w-0 flex-1 flex-col items-center text-center">
+                {summaryXp > 0 && (
+                  <div className="self-stretch text-right">
+                    <p className="text-[0.6rem] font-bold uppercase tracking-wider text-[#9A98C4]">
+                      {devMode ? "Total XP (simulasi)" : "Total XP"}
+                    </p>
+                    <p className="font-mincho text-xl font-black leading-tight" style={{ color: GOLD }}>
+                      +{summaryXp}
+                    </p>
+                    {devMode && <p className="text-[0.6rem] font-medium leading-tight text-[#9A98C4]">tidak diberikan</p>}
+                  </div>
+                )}
 
-            {/* Flex + justify-center: 1 hadiah tampil di tengah, 10 hadiah tersusun rapi */}
-            <div className="flex max-h-[70svh] w-[min(94vw,820px)] flex-wrap justify-center gap-x-4 gap-y-5 overflow-y-auto p-2">
-              {summaryItems.map((item, index) => (
-                <div
-                  key={`${item.id}-${index}`}
-                  className="gx-rise"
-                  style={{ animationDelay: `${Math.min(index, 9) * 0.05}s` } as CSSProperties}
-                >
-                  <RewardTile reward={item} profile={profile} />
+                {pickedSummary &&
+                  (() => {
+                    const pfx = RARITY_FX[pickedSummary.rarity];
+                    return (
+                      <div key={pickIdx} className="gx-rise mt-1 flex w-full flex-col items-center">
+                        <div className="relative flex h-[min(44vw,180px)] w-[min(44vw,180px)] items-center justify-center sm:h-[200px] sm:w-[200px]">
+                          <div
+                            aria-hidden="true"
+                            className="absolute inset-2 rounded-full"
+                            style={{ background: `radial-gradient(circle, ${pfx.css}40 0%, transparent 70%)` }}
+                          />
+                          <div
+                            className="relative flex h-full w-full items-center justify-center"
+                            style={{ filter: `drop-shadow(0 0 ${8 + pfx.index * 5}px ${pfx.css}bb)` }}
+                          >
+                            <RewardArt reward={pickedSummary} profile={profile} photoSrc={photoSrc} scale={pickedSummary.kind === "frame" ? 0.86 : 0.92} />
+                          </div>
+                        </div>
+                        <div
+                          className="mt-1 flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[0.72rem] font-bold leading-none"
+                          style={{ color: pfx.css, borderColor: `${pfx.css}55`, background: "rgba(6,7,21,0.55)" }}
+                        >
+                          <span aria-label={`${pfx.stars} bintang`} style={{ textShadow: `0 0 8px ${pfx.css}` }}>
+                            {"★".repeat(pfx.stars)}
+                          </span>
+                          <span className="font-mincho">
+                            {pfx.kanji} {pfx.label}
+                          </span>
+                        </div>
+                        <div className="mt-1.5 font-mincho text-xl font-black leading-tight text-[#F4F0FF]" style={{ textShadow: `0 0 16px ${pfx.css}99` }}>
+                          {pickedSummary.name}
+                        </div>
+                        <div className="mt-0.5 text-xs font-medium text-[#B4B2D8]">
+                          {rewardSubtitle(pickedSummary)}
+                          {pickedSummary.kind !== "frame" && <span className="font-bold" style={{ color: GOLD }}> +{pickedSummary.xp} XP</span>}
+                        </div>
+                      </div>
+                    );
+                  })()}
+              </div>
+
+              <div className="w-full shrink-0 md:w-[300px]">
+                <div className="grid grid-cols-5 gap-2">
+                  {summaryItems.map((item, index) => {
+                    const ifx = RARITY_FX[item.rarity];
+                    const active = index === pickIdx;
+                    return (
+                      <button
+                        key={`${item.id}-${index}`}
+                        type="button"
+                        onClick={(event) => {
+                          event.stopPropagation();
+                          setSummaryPick(index);
+                        }}
+                        aria-pressed={active}
+                        aria-label={`Lihat ${item.name} (${ifx.label})`}
+                        className={
+                          "gx-rise relative flex aspect-square items-center justify-center overflow-hidden rounded-xl border transition duration-150 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] " +
+                          (active ? "scale-105" : "opacity-70 hover:opacity-100")
+                        }
+                        style={{
+                          animationDelay: `${Math.min(index, 9) * 0.04}s`,
+                          borderColor: active ? ifx.css : `${ifx.css}3a`,
+                          background: `radial-gradient(circle at 50% 45%, ${ifx.css}38 0%, rgba(6,7,21,0.72) 80%)`,
+                          boxShadow: active ? `0 0 0 1px ${ifx.css}aa, 0 0 18px -2px ${ifx.css}cc` : "none",
+                        }}
+                      >
+                        <RewardArt reward={item} profile={profile} photoSrc={photoSrc} compact scale={item.kind === "frame" ? 0.94 : 0.84} />
+                        {active && <span aria-hidden="true" className="absolute inset-x-2.5 bottom-1 h-[2px] rounded-full" style={{ background: ifx.css }} />}
+                      </button>
+                    );
+                  })}
                 </div>
-              ))}
+                <p className="mt-2 text-center text-[0.65rem] font-medium text-[#9A98C4]">Ketuk kartu untuk melihat detail hadiah</p>
+              </div>
             </div>
 
             <button
@@ -754,7 +869,7 @@ export default function HomeGacha() {
           <>
             {/* Wrapper yang bergetar (charging) / menghentak (reveal) */}
             <div
-              className={"absolute inset-0 " + (phase === "charging" ? "gx-shake" : "gx-impact") + (fastReveal ? " gx-instant" : "")}
+              className={"absolute -inset-6 " + (phase === "charging" ? "gx-shake" : "gx-impact") + (fastReveal ? " gx-instant" : "")}
               style={
                 {
                   "--gx-dur": `${chargeSecs}s`,
@@ -776,36 +891,28 @@ export default function HomeGacha() {
                 sfx={sfxOn}
               />
 
-              <div className="absolute left-1/2 top-[41%] z-10 -translate-x-1/2 -translate-y-1/2">
+              <div className="gx-top absolute left-1/2 z-10 -translate-x-1/2 -translate-y-1/2">
                 {/* Stage: pusat efek kanvas. Item mengisi tingginya, lingkaran pemanggilan lebih besar dari item */}
                 <div ref={anchorRef} className="gx-stage relative flex items-center justify-center" style={{ perspective: "900px" }}>
-                  {revealing && <RewardShowcase reward={reward} profile={profile} />}
+                  {revealing && <RewardShowcase reward={reward} profile={profile} photoSrc={photoSrc} />}
                 </div>
 
                 {/* Keterangan dan tombol di bawah item */}
-                <div className="absolute left-1/2 top-full mt-[clamp(1.75rem,9.5svh,6rem)] flex w-[min(92vw,480px)] -translate-x-1/2 flex-col items-center text-center">
+                <div className="absolute left-1/2 top-full mt-[clamp(4.75rem,21svh,12rem)] flex w-[min(92vw,560px)] -translate-x-1/2 flex-col items-center text-center">
                   {phase === "charging" && (
                     <p className="gx-pulse font-mincho text-base font-bold text-[#CFC8FF]">Memanggil…</p>
                   )}
                   {revealing && <RewardCaption reward={reward} />}
-                  {revealing && (
-                    <button
-                      ref={buttonRef}
-                      type="button"
-                      onClick={(event) => {
-                        event.stopPropagation();
-                        closeReward();
-                      }}
-                      disabled={!ready}
-                      className="gx-rise min-h-11 min-w-44 rounded-xl px-7 py-2.5 text-sm font-black text-[#1A1206] transition hover:brightness-110 active:translate-y-px focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:cursor-wait disabled:opacity-0"
-                      style={{ animationDelay: "1.9s", background: `linear-gradient(135deg, #FFE9A8, ${GOLD} 55%, #C99A3A)` }}
-                    >
-                      {continueLabel}
-                    </button>
-                  )}
                 </div>
               </div>
             </div>
+
+            {/* Rarity di atas layar, di luar lingkaran pemanggilan besar, supaya tidak tertutup efek */}
+            {revealing && (
+              <div className="pointer-events-none absolute inset-x-0 top-[clamp(3rem,5.5svh,4.25rem)] z-20 flex justify-center">
+                <RewardRarity reward={reward} />
+              </div>
+            )}
 
             {queue.length > 1 && (
               <>
@@ -828,6 +935,7 @@ export default function HomeGacha() {
                   onClick={(event) => {
                     event.stopPropagation();
                     grantRewards();
+                    setSummaryPick(0);
                     setPhase("summary");
                   }}
                   className="absolute right-4 top-4 z-30 rounded-full border border-white/20 bg-black/30 px-3 py-1.5 text-xs font-bold text-white/70 transition hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E]"
@@ -838,7 +946,7 @@ export default function HomeGacha() {
             )}
 
             {/* Petunjuk kecil, di luar wrapper yang bergetar supaya tidak ikut goyang */}
-            <p className="pointer-events-none absolute inset-x-0 bottom-5 z-20 text-center text-xs text-white/40">
+            <p className="pointer-events-none absolute inset-x-0 bottom-5 z-20 text-center text-xs font-semibold text-white/70 [text-shadow:0_1px_6px_rgba(0,0,0,0.95)]">
               {phase === "reveal" && ready ? "Ketuk layar untuk lanjut" : "Ketuk layar untuk melewati animasi"}
             </p>
           </>

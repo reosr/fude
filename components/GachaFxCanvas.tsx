@@ -20,6 +20,9 @@ import { startChargeSfx, playBurstSfx, chargeBeatTimes } from "@/lib/gacha-sfx";
  *   3+  tirai aurora, cincin prisma pelangi, kelopak
  *   4+  petir (juga saat charge), korona bergerigi
  *   5   matahari penuh, mandala cahaya, serangan kedua pada +0,9 s
+ * v7 (tambahan): riak lantai (semua rarity, 1..4 gelombang), serpihan orbit elips (rare+), lingkaran lantai
+ *   berperspektif saat charge dan burst (epic+), garis kecepatan manga (epic+), pita heliks melilit pilar (mythic+),
+ *   gerhana + cincin berlian di akhir charge dan hujan aksara emas saat burst (legendary).
  * POST memakai tonemap yang menjaga warna rarity (hanya inti yang memutih) plus titik hitam dan kurva kontras.
  *
  * PIPELINE: SCENE (HDR prosedural) -> PARTIKEL (~3000, dihitung di GPU) -> BLOOM 5 level -> COMPOSITE
@@ -149,6 +152,61 @@ float corona(float r, float ang, float R, float n, float rot, float amp, float w
   return line + fill;
 }
 
+// Proyeksi lantai: bidang datar miring di bawah item (perspektif), dipakai lingkaran lantai dan riak.
+vec2 floorP(vec2 q, float er){ return vec2(q.x, (q.y + er * 1.35) * 3.2); }
+// Lingkaran sihir di lantai (elips): pentagram ganda, cincin rune, cincin putus-putus. sc = skala radius.
+float floorCircle(vec2 q, float er, float sc, float tt, float prog){
+  vec2 fq = floorP(q, er);
+  float fr = length(fq);
+  float fa = atan(fq.y, fq.x);
+  float R = er * 1.9 * sc;
+  float w = 0.0055 + 0.004 * er;
+  float g = g1(fr - R, w * 1.6) + 0.6 * g1(fr - R * 0.72, w) + 0.45 * g1(fr - R * 1.12, w) * step(0.5, fract(fa / TAU * 40.0 + tt * 0.05));
+  g += 0.9 * (polyEdge(fq, 5.0, R * 0.72, tt * 0.2, w) + polyEdge(fq, 5.0, R * 0.72, tt * 0.2 + PI / 5.0, w));
+  g += 0.9 * runes(fq, R * 0.93, R * 0.09, 30.0, -tt * 0.1, w);
+  return g * sweep(fa, prog, 0.0) * (1.0 - smoothstep(R * 1.25, R * 1.5, fr));
+}
+// Riak air di lantai: elips konsentris yang melebar bergelombang. n = jumlah riak (1..4).
+float ripples(vec2 q, float er, float bt, float n){
+  vec2 fq = floorP(q, er);
+  float fr = length(fq);
+  float fa = atan(fq.y, fq.x);
+  float acc = 0.0;
+  for (int i = 0; i < 4; i++) {
+    if (float(i) >= n) break;
+    float lb = bt - float(i) * 0.22;
+    if (lb < 0.0) continue;
+    float rad = er * 0.6 + lb * 1.6;
+    float wob = (fbm(vec2(fa * 2.0 + float(i) * 3.0, lb * 2.0)) - 0.5) * 0.08;
+    acc += g1(fr - rad + wob, 0.012 + 0.02 * lb) * exp(-lb * 1.4);
+  }
+  return acc;
+}
+// Tiga pita energi yang melilit pilar cahaya (heliks), bagian depan lebih terang dan tebal.
+float helix(vec2 q, float t, float er){
+  float acc = 0.0;
+  for (int i = 0; i < 3; i++) {
+    float arg = q.y * 4.6 - t * 2.6 + float(i) * 2.0944;
+    float amp = er * (0.5 + 0.12 * sin(q.y * 2.0 + t));
+    float dep = 0.5 + 0.5 * cos(arg);
+    acc += g1(abs(q.x - amp * sin(arg)), 0.008 + 0.014 * dep) * (0.3 + 0.7 * dep);
+  }
+  return acc * exp(-abs(q.y) * 0.5);
+}
+// Hujan aksara emas: kolom goresan mirip huruf yang jatuh pada kecepatan berbeda.
+float glyphRain(vec2 q, float t){
+  vec2 gp = vec2(q.x * 12.0, q.y * 6.0);
+  float id = floor(gp.x);
+  float yy = gp.y + t * (0.5 + 1.1 * hash1(id * 1.7)) * 3.0 + hash1(id * 3.1) * 20.0;
+  float cy = floor(yy);
+  vec2 p = vec2(fract(gp.x) - 0.5, fract(yy) - 0.5);
+  float h1 = hash(vec2(id, cy));
+  float h2 = hash(vec2(cy + 5.0, id));
+  float d = min(seg(p, vec2(-0.22, (h1 - 0.5) * 0.6), vec2(0.22, (h2 - 0.5) * 0.6)),
+                seg(p, vec2((h2 - 0.5) * 0.5, -0.32), vec2((h1 - 0.5) * 0.5, 0.32)));
+  return g1(d, 0.05) * step(0.45, hash(vec2(id + 11.0, cy))) * (0.4 + 0.6 * hash1(id * 9.3));
+}
+
 // Retakan kaca: voronoi di ruang log-polar, jadi retakan menjalar radial seperti jaring laba-laba.
 // x = garis retak (0..1), y = id acak sel terdekat.
 vec2 crackField(vec2 q){
@@ -198,10 +256,10 @@ void main(){
   bool charging = t < uTc;
   float k = clamp(t / uTc, 0.0, 1.0);
   float e = k * k;
-  // Charge dimulai biru dingin; di sekitar 55% warna bergeser ke warna rarity ("tell").
+  // Charge dimulai emas hangat; di sekitar 55% warna bergeser ke warna rarity ("tell").
   float tintK = smoothstep(0.34, 0.72, k);
-  vec3 A = charging ? mix(vec3(0.52, 0.66, 1.0), uA, tintK) : uA;
-  vec3 B = charging ? mix(vec3(0.34, 0.45, 0.9), uB, tintK) : uB;
+  vec3 A = charging ? mix(vec3(1.0, 0.8, 0.42), uA, tintK) : uA;
+  vec3 B = charging ? mix(vec3(0.95, 0.42, 0.5), uB, tintK) : uB;
   vec3 white = vec3(1.0, 0.96, 0.9);
   vec3 gold = mix(A, white, 0.35);
   float pre = smoothstep(0.82, 0.97, k);
@@ -225,24 +283,39 @@ void main(){
   // Pusaran spiral
   float lg = log(max(r, 0.03));
   if (charging) {
-    // Pita energi tebal: tiga lengan berputar makin cepat, makin terang ke arah pusat
-    float spd = t * (0.55 + 2.8 * k);
-    for (int i = 0; i < 3; i++) {
-      float fi = float(i);
-      float sp = fract(ang / TAU * 3.0 + lg * (1.1 + 0.22 * fi) + spd * (0.35 + 0.08 * fi) + fi / 3.0);
-      float arm = exp(-pow((sp - 0.5) / (0.016 + 0.02 * e), 2.0));
-      float taper = smoothstep(0.05, 0.5, r) * (1.0 - smoothstep(1.1, 2.6, r));
-      col += mix(A, B, 0.2 + 0.4 * fi) * arm * taper * (0.05 + 0.75 * e) * (0.6 + 1.2 * exp(-r * 1.4)) * (1.0 + uPulse * 0.5);
-    }
-    // Pusaran halus di antara pita
-    float sp2 = fract(ang / TAU * 4.0 + lg * 1.4 + t * (0.5 + 1.8 * k));
-    float arm2 = exp(-pow((sp2 - 0.5) / (0.09 + 0.04 * e), 2.0));
-    arm2 *= smoothstep(0.08, 0.5, r) * (1.0 - smoothstep(1.4, 3.0, r)) * e * 0.35;
-    col += mix(A, B, fract(lg * 0.7 + t * 0.2)) * arm2 * (0.7 + uPulse * 0.5);
+    // Kipas lipat emas raksasa yang membuka di belakang item, dengan rusuk dan rim berkilau
+    float fOpen = smoothstep(0.0, 0.84, k);
+    float fSpan = mix(0.04, 1.28, fOpen);
+    vec2 fPivot = vec2(0.0, -1.12 * er);
+    vec2 fD = q - fPivot;
+    float fR = length(fD);
+    float fA = atan(fD.x, fD.y);
+    float fRIn = er * 0.4;
+    float fROut = er * (2.35 + 0.35 * e) * (0.9 + 0.1 * fOpen);
+    float fIn = 1.0 - smoothstep(fSpan * 0.985, fSpan, abs(fA));
+    float fPos = (fA / fSpan) * 0.5 + 0.5;
+    float fN = 12.0;
+    float fCell = fPos * fN;
+    float fId = floor(fCell);
+    float fFr = fract(fCell);
+    float fMask = smoothstep(fRIn, fRIn + 0.05 * er, fR) * (1.0 - smoothstep(fROut - 0.03 * er, fROut + 0.07 * er, fR));
+    float fRib = 1.0 - smoothstep(0.0, 0.075, min(fFr, 1.0 - fFr));
+    float fPanel = mix(0.5, 1.0, mod(fId, 2.0));
+    float fGrad = smoothstep(fRIn, fROut, fR);
+    float fPat = fbm(vec2(fA * 4.5 + t * 0.12, fR * 3.0 - t * 0.35));
+    float fFill = fMask * fIn * fPanel * (0.18 + 0.5 * fGrad + 0.22 * fPat);
+    float fRibs = fMask * fIn * fRib * (0.55 + 0.7 * fOpen) * (0.6 + 0.6 * fGrad);
+    float fRim = fIn * g1(fR - fROut, 0.009 + 0.006 * e) * (0.5 + 0.7 * fOpen);
+    float fRim2 = fIn * g1(fR - fROut * 0.88, 0.006) * 0.55;
+    vec3 fGold = mix(gold, A, 0.4);
+    vec3 fAcc = mix(fGold, B, 0.3 + 0.35 * mod(fId, 2.0));
+    col += fAcc * fFill * (0.3 + 1.3 * e) * (0.85 + 0.6 * lv) * (0.85 + uPulse * 0.45);
+    col += mix(fGold, white, 0.45) * (fRibs + fRim * 1.35 + fRim2) * (0.4 + 1.25 * e) * (0.8 + 0.5 * lv) * (0.9 + uPulse * 0.35);
   } else {
-    float sp = fract(ang / TAU * 4.0 + lg * 1.4 - bt * 2.5);
-    float arm = exp(-pow((sp - 0.5) / 0.1, 2.0)) * smoothstep(0.1, 0.5, r) * (1.0 - smoothstep(2.5, 4.5, r)) * exp(-bt * 1.6) * 1.6 * en;
-    col += mix(A, white, 0.4) * arm;
+    // Sinar ledakan radial: berkas lurus yang memancar dari pusat lalu meredup (tanpa pusaran angin).
+    float rayI = pow(0.5 + 0.5 * cos(ang * 12.0 + 0.6), 18.0) + 0.55 * pow(0.5 + 0.5 * cos(ang * 20.0 - 1.3), 24.0);
+    float reach = smoothstep(er * 0.6, er * 1.5, r) * (1.0 - smoothstep(er * 2.2, er * 4.6, r));
+    col += mix(A, white, 0.55) * rayI * reach * exp(-bt * 1.9) * (1.0 + 0.8 * lv) * 1.2 * en;
   }
 
   // Lingkaran pemanggilan: menggambar dirinya saat charge, meledak keluar saat burst
@@ -299,67 +372,82 @@ void main(){
     glow += (g1(cr - Rm * 1.95 - H4 * 0.7, w) + g1(cr - Rm * 1.95 + H4 * 0.7, w) + spokes) * sweep(ca, p4, 0.1);
   }
   float ampC = charging ? (0.5 + 1.6 * e + uPulse * 0.6) : (0.3 + 3.5 * en * exp(-bt * 2.5) + 0.25 * lv * (0.5 + 0.5 * sin(t * 1.4)));
-  col += (gold * glow + mix(B, white, 0.3) * runeG) * ampC;
+  // Lingkaran pemanggilan hanya tampil saat burst; fase charge memakai kipas lipat emas.
+  if (!charging) col += (gold * glow + mix(B, white, 0.3) * runeG) * ampC;
 
   if (charging) {
-    // Orb plasma berdenyut mengikuti taiko
-    float orbR = (er * (0.16 + 0.32 * e) + uPulse * er * 0.07) * (1.0 - 0.5 * pre);
-    float plasma = fbm(q / max(orbR, 0.01) * 1.4 + vec2(t * 1.1, -t * 1.6));
-    col += white * exp(-r * r / (orbR * orbR * 0.6)) * (1.0 + 2.8 * e) * (1.0 + 1.8 * pre);
-    col += mix(A, B, plasma) * exp(-r * r / (orbR * orbR * 3.0)) * (0.7 + 2.0 * e) * (0.55 + plasma) * (1.0 + uPulse * 0.7);
-    col += A * exp(-r * r / (orbR * orbR * 14.0)) * (0.5 + 1.4 * e);
-    float spk = pow(0.5 + 0.5 * cos(ang * 14.0 + t * (2.0 + 7.0 * k)), 8.0) * exp(-pow(r / (orbR * (1.6 + 1.2 * e)), 2.0));
-    col += mix(A, white, 0.5) * spk * (0.3 + 1.6 * e);
-    col += gold * exp(-abs(q.y) * 60.0) * exp(-abs(q.x) * 1.6) * (0.15 + 1.4 * pre) * e;
-    col += gold * exp(-abs(q.x) * 90.0) * exp(-abs(q.y) * 2.4) * (0.1 + 1.2 * pre) * e;
+    // Inti cahaya keemasan di balik item
+    float orbR = (er * (0.13 + 0.22 * e) + uPulse * er * 0.05) * (1.0 - 0.4 * pre);
+    col += white * exp(-r * r / (orbR * orbR * 0.8)) * (1.0 + 2.2 * e) * (1.0 + 1.5 * pre);
+    col += mix(A, B, 0.35) * exp(-r * r / (orbR * orbR * 3.4)) * (0.5 + 1.2 * e) * (0.75 + uPulse * 0.6);
+    col += A * exp(-r * r / (orbR * orbR * 14.0)) * (0.35 + 0.85 * e);
 
-    // Tiap ketukan taiko melepas gelombang dari orb
+    // Kilau sinar bintang dari balik item
+    float starC = pow(0.5 + 0.5 * cos(ang * 4.0 - t * 0.45), 20.0) * exp(-r / (er * (0.5 + 0.55 * e)));
+    col += mix(A, white, 0.6) * starC * (0.25 + 0.95 * e) * (0.8 + 0.5 * lv);
+
+    // Deretan pilar cahaya tinggi seperti tiang istana di kiri dan kanan item
+    float grow = smoothstep(0.02, 0.8, k);
+    for (int i = 0; i < 4; i++) {
+      float fi = float(i);
+      float sgn = mod(fi, 2.0) < 0.5 ? -1.0 : 1.0;
+      float px = sgn * er * (1.0 + 0.58 * floor(fi * 0.5));
+      float pwid = er * (0.04 + 0.035 * e);
+      float pstr = 0.55 + 0.45 * fbm(vec2(q.x * 24.0 + fi * 7.0, q.y * 1.4 - t * 2.2));
+      float pil = g1(q.x - px, pwid) * pstr * exp(-abs(q.y) * 0.5) * grow;
+      col += mix(gold, A, 0.35) * pil * (0.35 + 0.95 * e) * (0.75 + 0.5 * lv) * (0.85 + uPulse * 0.3);
+      // kilau kapital pilar
+      col += white * g1(q.x - px, pwid * 0.5) * g1(q.y - er * 0.95, er * 0.07) * grow * (0.25 + 0.65 * e);
+    }
+
+    // Garis gelombang horizontal dari ketukan taiko
     for (int i = 0; i < 2; i++) {
       float ba = i == 0 ? uBA : uBB;
-      float rad = er * 0.3 + ba * (2.4 + 2.0 * k);
-      col += mix(white, A, 0.35) * g1(r - rad, 0.014 + 0.05 * ba) * exp(-ba * 3.4) * (0.5 + 1.4 * k);
+      col += mix(white, A, 0.35) * g1(q.y, 0.01 + 0.05 * ba) * exp(-abs(q.x) / (er * (1.2 + k))) * exp(-ba * 3.0) * (0.5 + 1.4 * k);
     }
 
-    // Cincin cahaya berkumpul menyusut ke orb
-    for (int i = 0; i < 4; i++) {
-      float ph2 = fract(t * (0.5 + 0.6 * k) + float(i) / 4.0);
-      float rr2 = mix(er * 3.6, er * 0.25, pow(ph2, 1.6));
-      col += mix(A, white, 0.3) * g1(r - rr2, 0.012 + 0.02 * ph2) * sin(ph2 * PI) * e * (0.6 + 0.7 * lv);
+    // Mythic+: kilat tipis menyambar dari inti menjelang puncak
+    if (uR > 3.5) {
+      float cb = bolts(q, fract(t * 1.2) * 0.5, floor(t * 1.2) * 1.37, 2.0 + uR);
+      col += mix(B, white, 0.6) * cb * smoothstep(0.55, 0.95, k) * e * (0.5 + 0.6 * lv);
     }
 
-    // Rare+: petir menyambar, makin sering menjelang puncak
-    if (uR > 1.5) {
-      float cb = bolts(q, fract(t * 1.4) * 0.5, floor(t * 1.4) * 1.37, 2.0 + uR);
-      col += mix(B, white, 0.5) * cb * smoothstep(0.35, 0.9, k) * e * (0.8 + 0.9 * lv);
-    }
-
-    // Retakan kaca menjalar dari pusat ke seluruh layar
-    float cprog = smoothstep(0.42, 0.98, k);
-    vec2 cf = crackField(q);
-    float crevR = cprog * 2.8;
-    float cmask = smoothstep(crevR, crevR - 0.5, r) * smoothstep(0.12, 0.35, r);
-    float cflick = 0.7 + 0.3 * sin(t * 40.0 + cf.y * 30.0);
-    col += mix(A, white, 0.65) * cf.x * cmask * cprog * cprog * (0.3 + 0.9 * lv + uPulse * 0.5) * cflick * 0.9;
-
-    // "Tell" rarity: gelombang berwarna rarity saat warna bergeser
+    // "Tell" rarity: kilau warna rarity menyapu layar saat warna bergeser
     float tf = t - uTc * 0.52;
     if (tf > 0.0 && tf < 1.4) {
-      float trad = er * 0.3 + tf * 3.2;
-      col += mix(A, white, 0.3) * g1(r - trad, 0.03 + 0.07 * tf) * exp(-tf * 3.0) * (0.9 + 1.4 * lv);
+      col += mix(A, white, 0.3) * exp(-pow((r - tf * 3.0) / 0.9, 2.0)) * exp(-tf * 3.2) * (0.7 + 1.2 * lv);
       col += A * exp(-r * 2.0) * exp(-tf * 9.0) * (0.5 + 1.2 * lv);
     }
 
     // Overload: sunburst putih panas sebelum meledak
     float sb = pow(0.5 + 0.5 * cos(ang * 20.0 + t * 3.0), 24.0) * exp(-r * 0.9) * smoothstep(0.78, 1.0, k);
     col += mix(A, white, 0.7) * sb * 1.5;
+
+    // Epic+: lingkaran lantai berperspektif menggambar dirinya dan berputar makin cepat
+    if (uR > 2.5) {
+      float fc = floorCircle(q, er, 1.0, t * (1.0 + 1.5 * e), smoothstep(0.08, 0.82, k) * 1.03);
+      col += mix(gold, white, 0.25) * fc * (0.25 + 1.1 * e + uPulse * 0.4) * (0.7 + 0.5 * lv);
+    }
+    // Mythic+: pita heliks melilit pilar energi menjelang puncak
+    if (uR > 3.5) {
+      col += mix(A, B, 0.4) * helix(q, t, er) * smoothstep(0.35, 0.9, k) * (0.3 + 0.9 * e) * (0.7 + 0.5 * lv);
+    }
+    // Legendary: gerhana. Cakram gelap menutup orb, korona menyala di tepinya, lalu "cincin berlian" tepat sebelum meledak.
+    if (uR > 4.5) {
+      float ek = smoothstep(0.5, 0.96, k);
+      float dr = er * (0.3 + 0.62 * ek);
+      float disc = 1.0 - smoothstep(dr * 0.97, dr, r);
+      float stk = fbm(vec2(ang * 3.0 + t * 0.3, r / max(dr, 0.01) * 2.0 - t * 0.9));
+      float cor = exp(-max(r - dr, 0.0) / (dr * (0.18 + 0.3 * stk))) * (1.0 - disc);
+      col *= 1.0 - 0.92 * disc * ek;
+      col += mix(A, white, 0.55) * (cor * 0.9 + g1(r - dr * 1.015, 0.008) * 1.6) * ek * (0.8 + uPulse * 0.5);
+      float ba = -0.7 + t * 0.35;
+      float bd = length(q - dr * vec2(cos(ba), sin(ba)));
+      col += white * (exp(-bd * bd / (dr * dr * 0.004)) * 5.0 + exp(-bd / (dr * 0.35)) * 0.5) * smoothstep(0.88, 1.0, k);
+    }
   } else {
     float fl = exp(-bt * 6.5);
     vec3 tint = mix(A, white, 0.5);
-    // Retakan dari charge pecah: berkilat lalu hilang
-    vec2 cfb = crackField(q);
-    float cmb = smoothstep(0.12, 0.35, r);
-    col += mix(A, white, 0.6) * cfb.x * cmb * exp(-bt * 2.6) * (1.0 + 2.5 * lv) * 1.4;
-    col += mix(A, white, 0.3) * step(0.65, cfb.y) * exp(-bt * 4.0 - cfb.y * 3.0) * 0.3 * cmb;
     col += tint * fl * (0.5 + 1.2 * lv) * exp(-r * 1.4) * 1.3 + A * fl * (0.35 + 0.3 * lv) * exp(-r * 0.7);
 
     // Pilar cahaya: makin tinggi dan lebar di rarity tinggi
@@ -382,6 +470,22 @@ void main(){
 
     // Halo di belakang item
     col += mix(A, B, 0.3) * exp(-pow(r / (er * 1.1), 2.0)) * (0.1 + 0.3 * lv) * smoothstep(0.0, 0.5, bt) * (0.9 + 0.1 * sin(t * 2.0));
+
+    // Riak lantai: semua rarity, makin banyak gelombang di rarity tinggi
+    col += mix(A, white, 0.35) * ripples(q, er, bt, 1.0 + floor(uR * 0.6)) * (0.35 + 0.8 * lv) * en;
+    // Epic+: lingkaran lantai penuh yang melebar dan terus berputar
+    if (uR > 2.5) {
+      float fcB = floorCircle(q, er, 1.0 + 0.25 * (1.0 - exp(-bt * 2.5)), t * 1.6, 1.03);
+      col += mix(gold, white, 0.3) * fcB * (0.5 + 2.2 * exp(-bt * 1.8) + 0.35 * lv) * smoothstep(0.0, 0.25, bt);
+    }
+    // Mythic+: pita heliks naik di sekitar pilar
+    if (uR > 3.5) {
+      col += mix(A, B, 0.35) * helix(q, t, er * (1.0 + 0.4 * (1.0 - exp(-bt * 2.0)))) * smoothstep(0.0, 0.4, bt) * exp(-bt * 0.35) * 1.3;
+    }
+    // Legendary: hujan aksara emas di latar
+    if (uR > 4.5) {
+      col += mix(gold, white, 0.4) * glyphRain(q, t) * smoothstep(0.7, 1.8, bt) * smoothstep(er * 1.3, er * 2.4, r) * 0.45;
+    }
 
     // Rare+: sinar berputar (dua kipas berlawanan arah di epic+)
     float rays = pow(0.5 + 0.5 * cos(ang * 10.0 + t * 0.25), 8.0) * exp(-r * 0.9) * smoothstep(er, er * 1.8, r);
@@ -490,8 +594,8 @@ void main(){
       sizePx = 1.8 + 1.6 * aK.w;
       alpha = sin(ph * 3.14159) * gate * (0.35 + 0.65 * e) * 1.2;
       float tk = smoothstep(0.34, 0.72, k);
-      vec3 gc = mix(vec3(0.6, 0.72, 1.0), gold, tk);
-      vec3 bc = mix(vec3(0.4, 0.5, 0.95), uB, tk);
+      vec3 gc = mix(vec3(1.0, 0.86, 0.52), gold, tk);
+      vec3 bc = mix(vec3(1.0, 0.55, 0.45), uB, tk);
       col = mix(gc, bc, aK.w * 0.6);
     }
   } else if (kind < 1.5) {
@@ -517,25 +621,27 @@ void main(){
       }
     }
   } else if (kind < 2.5) {
-    // serpihan berkilap
+    // tetesan cahaya cair: bulat lembut, sedikit memanjang searah gerak (bukan serpihan kertas)
     if (bt >= 0.0) {
       float age = bt - aR.x * 0.05;
-      float life = 1.6 + aR.y * 2.2;
+      float life = 1.4 + aR.y * 2.0;
       if (age >= 0.0 && age < life) {
         float a0 = aR.z * TAU;
-        float sp = (0.7 + aK.y * 3.2) * (0.6 + 0.5 * lv);
-        float kd = 1.8;
+        float sp = (0.8 + aK.y * 3.4) * (0.6 + 0.5 * lv);
+        float kd = 2.0;
         float dis = (1.0 - exp(-kd * age)) / kd;
-        p = vec2(cos(a0), sin(a0)) * sp * dis;
-        p.y -= 0.275 * age * age;
-        p.x += sin(age * 3.0 + aR.w * 6.0) * 0.05 * age;
-        rot = age * (3.0 + aK.z * 6.0) + aR.w * TAU;
-        sizePx = 3.0 + 4.0 * aK.w;
+        vec2 v = vec2(cos(a0), sin(a0)) * sp;
+        p = v * dis;
+        p.y -= 0.22 * age * age;
+        p.x += sin(age * 2.4 + aR.w * 6.0) * 0.08 * min(age, 1.5);
+        p.y += cos(age * 2.0 + aR.z * 5.0) * 0.05 * min(age, 1.5);
+        vec2 vel = v * exp(-kd * age) + vec2(0.0, -0.44 * age);
+        rot = atan(vel.y, vel.x);
+        stretch = vec2(1.0 + 2.2 * exp(-age * 1.2), 1.0);
+        sizePx = 3.2 + 3.6 * aK.w;
         float f = age / life;
-        alpha = (1.0 - f) * min(1.0, age * 8.0);
-        float glint = pow(abs(cos(rot * 1.7 + aR.w * 9.0)), 6.0);
-        col = gold * (0.4 + 0.5 * aK.y) + vec3(1.0, 0.95, 0.8) * glint * 2.5;
-        stretch = vec2(1.0, 0.7);
+        alpha = (1.0 - f) * (1.0 - f) * min(1.0, age * 10.0);
+        col = mix(gold, vec3(1.0, 0.96, 0.86), 0.35 + 0.45 * aK.w);
       }
     }
   } else if (kind < 3.5) {
@@ -605,7 +711,7 @@ void main(){
         col = mix(gold, vec3(1.0, 0.97, 0.88), 0.5 * aK.w + 0.25);
       }
     }
-  } else {
+  } else if (kind < 7.5) {
     // bokeh: bola cahaya besar yang melayang naik (rare+)
     if (bt >= 0.0 && uR > 1.5) {
       float L = 5.0 + aR.x * 5.0;
@@ -617,6 +723,41 @@ void main(){
       alpha = smoothstep(0.0, 0.15, ph) * (1.0 - smoothstep(0.8, 1.0, ph)) * 0.14 * step(aK.z, 0.2 + 0.8 * lv) * smoothstep(0.4, 1.2, bt);
       col = mix(gold, uB, aK.y);
     }
+  } else if (kind < 8.5) {
+    // tetesan cahaya emas yang melayang naik saat charge, lalu ikut terangkat saat burst
+    float kk = clamp(t / uTc, 0.0, 1.0);
+    float ee = kk * kk;
+    float life = 1.8 + aR.x * 1.8;
+    float cyc = t / life + aR.y;
+    float ph = fract(cyc);
+    float tk = smoothstep(0.34, 0.72, kk);
+    col = mix(mix(vec3(1.0, 0.84, 0.48), gold, tk), uB, aK.w * 0.3);
+    float px = (aR.z * 2.0 - 1.0) * 1.15;
+    float py = mix(-1.0, 0.95, ph);
+    if (bt >= 0.0) py += bt * 0.55;
+    p = vec2(px + sin(ph * 6.28318 + aR.w * 6.0) * 0.07, py);
+    rot = sin(ph * 6.28318 + aR.w * 4.0) * 0.35;
+    stretch = vec2(0.9, 1.35);
+    sizePx = 3.5 + 4.0 * aK.y;
+    alpha = sin(ph * 3.14159) * step(aK.z, 0.35 + 0.65 * lv) * (0.45 + 0.65 * ee) * 1.25;
+    if (bt >= 0.0) alpha *= exp(-bt * 4.0) * 1.5;
+  } else {
+    // serpihan orbit (rare+): elips miring yang merapat dan berputar makin cepat saat charge, menyembur keluar saat burst
+    float kk = clamp(t / uTc, 0.0, 1.0);
+    vis *= step(gr, clamp(lv * 1.25 - 0.1, 0.0, 1.0));
+    float base = mix(er * (1.7 + aR.x * 2.3), er * (0.5 + aR.x * 0.4), pow(kk, 1.3));
+    float dir = aK.z > 0.5 ? 1.0 : -1.0;
+    float a0 = aR.z * TAU + t * (0.7 + aR.y * 1.3) * (1.0 + 3.2 * kk * kk) * dir;
+    float tilt = (aK.y - 0.5) * 2.4;
+    float rad = base;
+    float fade = smoothstep(0.0, 0.15, kk);
+    if (bt >= 0.0) { rad += bt * (1.2 + 1.8 * aR.y); fade *= exp(-bt * 1.3); }
+    vec2 ev = vec2(cos(a0) * rad, sin(a0) * rad * 0.4);
+    p = vec2(ev.x * cos(tilt) - ev.y * sin(tilt), ev.x * sin(tilt) + ev.y * cos(tilt));
+    float dep = 0.5 + 0.5 * sin(a0);
+    sizePx = (2.4 + 3.0 * aK.w) * (0.7 + 0.6 * dep);
+    alpha = fade * (0.35 + 0.65 * dep) * (0.4 + 0.8 * kk) * 1.2;
+    col = mix(gold, uB, aK.w * 0.5);
   }
 
   vec2 axis = vec2(cos(rot), sin(rot));
@@ -643,7 +784,10 @@ void main(){
   float s;
   if (vKind < 0.5) s = exp(-d * 3.5);
   else if (vKind < 1.5) s = exp(-d * 4.0);
-  else if (vKind < 2.5) s = 1.0 - smoothstep(0.85, 1.0, max(abs(u.x), abs(u.y)));
+  else if (vKind < 2.5) {
+    // tetesan cahaya cair: inti lembut + halo tipis, tanpa sudut
+    s = exp(-d * 3.6) * 0.85 + 0.28 * exp(-d * 1.3);
+  }
   else if (vKind < 3.5) s = 1.0 - smoothstep(0.7, 1.0, d);
   else if (vKind < 4.5) {
     s = exp(-abs(u.x) * 16.0) * exp(-abs(u.y) * 2.8) + exp(-abs(u.y) * 16.0) * exp(-abs(u.x) * 2.8) + exp(-d * 14.0);
@@ -652,7 +796,14 @@ void main(){
   else if (vKind < 6.5) {
     float tl = (u.x + 1.0) * 0.5;
     s = pow(tl, 2.5) * exp(-u.y * u.y * 24.0);
-  } else s = exp(-d * 2.5) * 0.6 + exp(-pow((sqrt(d) - 0.8) / 0.12, 2.0)) * 0.6;
+  } else if (vKind < 7.5) s = exp(-d * 2.5) * 0.6 + exp(-pow((sqrt(d) - 0.8) / 0.12, 2.0)) * 0.6;
+  else if (vKind < 8.5) {
+    // tetesan cahaya emas: bulat lembut dengan pendar
+    s = exp(-d * 3.4) * 0.85 + 0.25 * exp(-d * 1.2);
+  } else {
+    // serpihan orbit: inti tajam dengan kilau silang tipis
+    s = exp(-d * 5.0) + 0.4 * exp(-abs(u.x) * 14.0) * exp(-abs(u.y) * 2.0);
+  }
   o = vec4(vCol * s * uStore, 1.0);
 }`;
 
@@ -788,6 +939,36 @@ void main(){
   float tfp = t - uTc * 0.52;
   col += tint * (bt < 0.0 ? exp(-pow(tfp / 0.06, 2.0)) * (0.25 + 0.4 * lv) : 0.0) * (1.0 - smoothstep(0.3, 1.2, rl));
 
+  // Garis kecepatan ala manga saat menghantam (epic+); legendary mengulang di serangan kedua
+  if (bt >= 0.0 && uR > 2.5) {
+    vec2 sv = (uv - cuv) * asp;
+    float sa = atan(sv.y, sv.x) / 6.28318 * (70.0 + 30.0 * uR);
+    float sid = floor(sa);
+    float sh = hash(vec2(sid, 3.7));
+    float sl = (1.0 - smoothstep(0.0, 0.1 + 0.3 * hash(vec2(sid, 9.1)), abs(fract(sa) - 0.5))) * step(0.62, sh);
+    float sm = smoothstep(0.18 + 0.3 * sh, 0.85, length(sv)) * (exp(-bt * 6.0) + ((uR > 4.5 && b2 >= 0.0) ? exp(-b2 * 6.0) : 0.0));
+    col += tint * sl * sm * (0.35 + 0.9 * lv);
+  }
+
+  // Kilau lensa anamorfik horizontal: garis cahaya tipis yang membentang dari pusat saat burst
+  {
+    float fls = (bt >= 0.0 ? exp(-bt * 3.4) * 0.75 : 0.0) + ((uR > 4.5 && b2 >= 0.0) ? exp(-b2 * 3.8) * 1.0 : 0.0);
+    if (fls > 0.01) {
+      vec3 st = vec3(0.0);
+      float ws = 0.0;
+      for (int i = 1; i <= 10; i++) {
+        float fi = float(i);
+        float off = fi * 0.014 * (0.6 + 0.8 * lv);
+        float iw = exp(-fi * 0.3);
+        st += (texture(uBloom, uv + vec2(off, 0.0)).rgb + texture(uBloom, uv - vec2(off, 0.0)).rgb) * iw;
+        ws += 2.0 * iw;
+      }
+      st *= uInv / ws;
+      float linem = exp(-abs(gl_FragCoord.y - uC.y) / (9.0 + 16.0 * lv));
+      col += st * linem * fls * (1.1 + 1.8 * lv) * mix(uA, vec3(1.0, 0.95, 0.88), 0.55);
+    }
+  }
+
   col *= 1.0 - (bt < 0.0 ? 0.6 * k * k : 0.0) * smoothstep(0.25, 1.3, rl);
   col *= 1.0 - (0.5 + 0.22 * lv) * smoothstep(0.5, 1.3, rl);
   col *= mix(1.0, 0.72, lv * step(0.0, bt));
@@ -820,8 +1001,8 @@ interface Target {
   h: number;
 }
 
-// Jumlah instance per jenis: garis tersedot, percikan, serpihan, kelopak, kilau, kunang-kunang, komet, bokeh.
-const BASE_PARTICLE_COUNTS = [1100, 1600, 500, 160, 160, 300, 260, 70];
+// Jumlah instance per jenis: garis tersedot, percikan, serpihan, kelopak, kilau, kunang-kunang, komet, bokeh, debu orbit, serpihan orbit elips.
+const BASE_PARTICLE_COUNTS = [1100, 1600, 500, 160, 160, 300, 260, 70, 240, 220];
 function particleCounts(): number[] {
   const k = isLowEndDevice() ? 0.55 : 1.2;
   return BASE_PARTICLE_COUNTS.map((n) => Math.max(8, Math.round(n * k)));

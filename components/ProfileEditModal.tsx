@@ -401,7 +401,7 @@ function ModalBody({
                         photoPositionY={settings.photoPositionY}
                         photoZoom={settings.photoZoom}
                         photoSrc={imageUrl}
-                        size={132}
+                        size={144}
                         className="border border-[rgb(var(--fp-gold)/0.5)]"
                       />
                     </div>

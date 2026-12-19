@@ -144,6 +144,25 @@ export function startChargeSfx(rarity: number, seconds: number): () => void {
       lfo.stop(now + dur + 0.2);
     }
 
+    // Legendary: swell kilau naik (seperti simbal terbalik) mengiringi gerhana, memuncak tepat di "cincin berlian"
+    if (rarity >= 5) {
+      const sw = noiseSource(c, 2);
+      sw.loop = true;
+      const sh = c.createBiquadFilter();
+      sh.type = "highpass";
+      sh.frequency.setValueAtTime(1800, now + dur * 0.5);
+      sh.frequency.exponentialRampToValueAtTime(7000, now + dur);
+      const sg = c.createGain();
+      sg.gain.setValueAtTime(0.0001, now + dur * 0.5);
+      sg.gain.exponentialRampToValueAtTime(0.22, now + dur * 0.98);
+      sw.connect(sh);
+      sh.connect(sg);
+      sg.connect(bus);
+      if (verb) sg.connect(verb);
+      sw.start(now + dur * 0.5);
+      sw.stop(now + dur + 0.2);
+    }
+
     // Taiko yang makin rapat
     chargeBeatTimes(dur).forEach((tt) => {
       const k = tt / dur;
