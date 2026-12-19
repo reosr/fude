@@ -1,8 +1,8 @@
 "use client";
 
-import { useState, useEffect, useMemo, useRef } from "react";
+import { useState, useEffect, useMemo, useRef, type CSSProperties } from "react";
 import Link from "next/link";
-import { Play, Square, User, BookOpen, CheckCircle2, Check, ArrowUpRight } from "lucide-react";
+import { Play, Square, BookOpen, CheckCircle2, Check, ArrowUpRight } from "lucide-react";
 import BackButton from "@/components/BackButton";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import storyIndex from "../../data/story-index.json";
@@ -14,6 +14,7 @@ import { completeReadingStory, useStudyProgress } from "@/lib/study-progress";
 import JapaneseReading from "@/components/JapaneseReading";
 import SlidingTabs from "@/components/SlidingTabs";
 import "../profil/fude-profile-themes.css";
+import "./baca-reader.css";
 
 // Pilihan tampilan teks. Disimpan per browser supaya tidak perlu diatur ulang.
 type DisplayPrefs = {
@@ -40,9 +41,8 @@ const DISPLAY_OPTIONS: { key: keyof DisplayPrefs; label: string }[] = [
   { key: "translation", label: "Terjemahan" },
 ];
 
-// Warna garis kiri per penutur, urut sesuai kemunculan pertama dalam cerita.
-const SPEAKER_COLORS = ["#D9B66D", "#E0696D", "#5CC9A0", "#7FA8D6"];
-const NARRATOR_COLOR = "#4A4742";
+// Token warna aksen per penutur, urut sesuai kemunculan pertama dalam cerita.
+const SPEAKER_TONES = ["--fp-gold", "--fp-accent", "--fp-info", "--fp-success"];
 
 export default function Baca() {
   const studyProgress = useStudyProgress();
@@ -56,6 +56,8 @@ export default function Baca() {
   const [display, setDisplay] = useState<DisplayPrefs>(DEFAULT_DISPLAY);
   const [levelFilter, setLevelFilter] = useState<string>("all");
   const [unreadOnly, setUnreadOnly] = useState(false);
+  const [readingIndex, setReadingIndex] = useState(0);
+  const [scrollProgress, setScrollProgress] = useState(0);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const isPlayingRef = useRef(false);
@@ -73,7 +75,7 @@ export default function Baca() {
     for (const sentence of selectedStory?.sentences ?? []) {
       if (!sentence.speaker || sentence.speaker === "Narator") continue;
       if (!map.has(sentence.speaker)) {
-        map.set(sentence.speaker, SPEAKER_COLORS[map.size % SPEAKER_COLORS.length]);
+        map.set(sentence.speaker, SPEAKER_TONES[map.size % SPEAKER_TONES.length]);
       }
     }
     return map;
@@ -128,14 +130,56 @@ export default function Baca() {
     }
   };
 
-  // Saat "Putar semua", bawa kalimat yang sedang dibacakan ke tengah layar.
+  // Kalimat yang sedang diputar selalu disorot dan diikuti gulirannya.
   useEffect(() => {
-    if (activeIndex === null || !playAllRef.current) return;
+    if (activeIndex === null || !isPlaying) return;
     const row = rowRefs.current[activeIndex];
     if (!row) return;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    row.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
-  }, [activeIndex]);
+    row.scrollIntoView({
+      behavior: reduceMotion ? "auto" : "smooth",
+      block: playAllRef.current ? "center" : "nearest",
+    });
+  }, [activeIndex, isPlaying]);
+
+  // Posisi baca: kalimat teratas di layar dan progres gulir halaman.
+  useEffect(() => {
+    if (!selectedStory) return;
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - window.innerHeight;
+      setScrollProgress(max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0);
+      const anchor = window.innerHeight * 0.42;
+      let current = 0;
+      rowRefs.current.forEach((row, index) => {
+        if (row && row.getBoundingClientRect().top <= anchor) current = index;
+      });
+      // Di dasar halaman, kalimat terakhir pasti sudah terbaca.
+      if (max > 0 && window.scrollY >= max - 2) {
+        for (let i = rowRefs.current.length - 1; i >= 0; i -= 1) {
+          if (rowRefs.current[i]) {
+            current = i;
+            break;
+          }
+        }
+      }
+      setReadingIndex(current);
+    };
+    const onScroll = () => {
+      if (raf) return;
+      raf = window.requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      if (raf) window.cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [selectedStory]);
 
   const stopAudio = () => {
     isPlayingRef.current = false;
@@ -156,6 +200,9 @@ export default function Baca() {
     try {
       const story = await loadStory(storyId);
 
+      rowRefs.current = [];
+      setReadingIndex(0);
+      setScrollProgress(0);
       setSelectedStory(story);
       window.scrollTo(0, 0);
     } catch (error) {
@@ -403,11 +450,26 @@ export default function Baca() {
   const totalSentences = selectedStory.sentences.length;
   // Perkiraan kasar: sekitar 12 detik per kalimat termasuk membaca terjemahan.
   const estimatedMinutes = Math.max(1, Math.round((totalSentences * 12) / 60));
-  const progressPercent =
-    activeIndex === null ? 0 : Math.round(((activeIndex + 1) / totalSentences) * 100);
+  const storyPosition = storyIndex.findIndex((story) => story.id === selectedStory.id);
+  const nextStory = storyPosition >= 0 ? storyIndex[storyPosition + 1] ?? null : null;
+  const speakerOrder = Array.from(
+    new Set(
+      selectedStory.sentences
+        .map((sentence) => sentence.speaker)
+        .filter((speaker) => speaker && speaker !== "Narator")
+    )
+  );
+  const currentIndex = activeIndex !== null ? activeIndex : readingIndex;
+  const progressPercent = totalSentences > 0
+    ? Math.round(((Math.min(currentIndex, totalSentences - 1) + 1) / totalSentences) * 100)
+    : 0;
+  const isPlayingSentence = isPlaying && activeIndex !== null;
 
   return (
-    <div className="fude-reading-page max-w-5xl mx-auto space-y-6 pb-28">
+    <div className="fude-reading-page baca-reader max-w-5xl mx-auto space-y-6 pb-28">
+      <div className="baca-progress" aria-hidden="true">
+        <span className="baca-progress__bar" style={{ transform: `scaleX(${scrollProgress.toFixed(4)})` }} />
+      </div>
       <div className="flex items-center justify-between gap-3">
         <BackButton
           label="Kembali"
@@ -427,7 +489,7 @@ export default function Baca() {
 
       {/* JUDUL + INFO RINGKAS */}
       <section
-        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
+        className="baca-hero relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
         style={{
           backgroundImage:
             "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.18), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.10), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)",
@@ -435,7 +497,7 @@ export default function Baca() {
       >
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute right-4 top-3 select-none font-serif text-[96px] leading-none text-[rgb(var(--fp-gold)/0.10)] md:text-[120px]"
+          className="baca-hero__mark pointer-events-none absolute right-4 top-3 select-none font-serif text-[96px] leading-none text-[rgb(var(--fp-gold)/0.10)] md:text-[120px]"
         >
           読
         </span>
@@ -477,24 +539,20 @@ export default function Baca() {
           {isPlaying ? "Hentikan" : "Putar semua"}
         </button>
 
-        <div className="flex min-w-[9rem] flex-1 items-center gap-2">
+        <div className="flex min-w-[11rem] flex-1 items-center gap-2.5">
           <div
-            className="h-1.5 flex-1 overflow-hidden rounded-full bg-[rgb(var(--fp-track))]"
+            className="baca-bar__track"
             role="progressbar"
-            aria-label="Posisi kalimat yang sedang diputar"
+            aria-label={isPlayingSentence ? "Posisi kalimat yang sedang diputar" : "Posisi baca"}
             aria-valuemin={0}
             aria-valuemax={totalSentences}
-            aria-valuenow={activeIndex === null ? 0 : activeIndex + 1}
+            aria-valuenow={Math.min(currentIndex + 1, totalSentences)}
           >
-            <div
-              className="h-full rounded-full bg-[rgb(var(--fp-gold-bright))] transition-[width] duration-500 motion-reduce:transition-none"
-              style={{ width: `${progressPercent}%` }}
-            />
+            <div className="baca-bar__fill" style={{ width: `${progressPercent}%` }} />
           </div>
-          <span className="whitespace-nowrap text-[11px] tabular-nums text-[rgb(var(--fp-muted))]">
-            {activeIndex === null
-              ? `${totalSentences} kalimat`
-              : `Kalimat ${activeIndex + 1} / ${totalSentences}`}
+          <span className="baca-bar__count">
+            {isPlayingSentence && <span className="baca-bar__dot" aria-hidden="true" />}
+            Kalimat {Math.min(currentIndex + 1, totalSentences)} / {totalSentences}
           </span>
         </div>
 
@@ -542,14 +600,65 @@ export default function Baca() {
           物語
         </span>
 
-        <div className="relative flex flex-col gap-1">
+        <div className="relative flex flex-col gap-2">
           {selectedStory.sentences.map((s, i) => {
             const isNarrator = s.speaker === "Narator";
             const isActive = activeIndex === i;
-            const isDimmed = activeIndex !== null && !isActive;
-            const accent = isNarrator
-              ? NARRATOR_COLOR
-              : (s.speaker && speakerColors.get(s.speaker)) || NARRATOR_COLOR;
+            const isDimmed = isPlayingSentence && !isActive;
+            const tone = isNarrator
+              ? "var(--fp-muted)"
+              : `var(${speakerColors.get(s.speaker) ?? "--fp-gold"})`;
+            const side = !isNarrator && speakerOrder.indexOf(s.speaker) % 2 === 1 ? "right" : "left";
+            const audioButton = (
+              <AudioButton
+                variant="icon"
+                playing={isPlaying && isActive}
+                ariaLabel={`Putar kalimat ${i + 1}`}
+                className="shrink-0"
+                onClick={() => {
+                  if (isPlaying && isActive) {
+                    stopAudio();
+                    return;
+                  }
+                  void playAudio(selectedStory.id, i);
+                }}
+              />
+            );
+
+            if (isNarrator) {
+              return (
+                <div
+                  key={i}
+                  ref={(el) => {
+                    rowRefs.current[i] = el;
+                  }}
+                  aria-current={isActive ? "true" : undefined}
+                  className={`baca-row baca-row--narr ${isActive ? "baca-row--active" : ""} ${isDimmed ? "baca-row--dim" : ""}`}
+                >
+                  {audioButton}
+                  <div className="min-w-0 flex-1">
+                    <JapaneseReading
+                      html={s.jp}
+                      allowIndexFallback
+                      romaji={s.romaji}
+                      translation={s.id}
+                      contentClassName={`block text-lg md:text-xl font-mincho leading-[2] text-[rgb(var(--fp-muted))] [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold-bright))] ${display.furigana ? "" : "[&_rt]:!hidden"}`}
+                      kanaClassName={
+                        display.kana
+                          ? "mt-1 font-mincho text-sm md:text-base leading-relaxed text-[rgb(var(--fp-gold-soft))]"
+                          : "!hidden"
+                      }
+                      romajiClassName={
+                        display.romaji ? "mt-1 text-sm text-[rgb(var(--fp-gold))] italic" : "!hidden"
+                      }
+                      translationClassName={
+                        display.translation ? "mt-1 text-sm text-[rgb(var(--fp-muted))] leading-snug" : "!hidden"
+                      }
+                    />
+                  </div>
+                </div>
+              );
+            }
 
             return (
               <div
@@ -558,43 +667,31 @@ export default function Baca() {
                   rowRefs.current[i] = el;
                 }}
                 aria-current={isActive ? "true" : undefined}
-                style={{ borderLeftColor: accent }}
-                className={`group flex scroll-mt-28 flex-col items-start gap-3 rounded-l-sm rounded-r-xl border-l-[3px] px-4 py-2 transition-[background-color,opacity] duration-300 motion-reduce:transition-none md:flex-row md:gap-4 ${
-                  isActive ? "bg-[rgb(var(--fp-gold)/0.11)]" : "hover:bg-[rgb(var(--fp-card-raised)/0.65)]"
-                } ${isDimmed ? "opacity-40" : ""}`}
+                data-side={side}
+                style={{ "--baca-tone": tone } as CSSProperties}
+                className={`baca-row baca-row--say ${isActive ? "baca-row--active" : ""} ${isDimmed ? "baca-row--dim" : ""}`}
               >
-                <AudioButton
-                  variant="icon"
-                  playing={isPlaying && isActive}
-                  ariaLabel={`Putar kalimat ${i + 1}`}
-                  className="mt-0.5 shrink-0"
-                  onClick={() => {
-                    if (isPlaying && isActive) {
-                      stopAudio();
-                      return;
-                    }
-                    void playAudio(selectedStory.id, i);
-                  }}
-                />
-
-                <div className="w-full">
-                  {!isNarrator && (
-                    <p
-                      className="mb-0.5 flex items-center gap-1.5 text-xs font-bold"
-                      style={{ color: accent }}
-                    >
-                      <User size={12} /> {s.speaker}
-                    </p>
-                  )}
-
+                <span className="baca-avatar" aria-hidden="true">
+                  {s.speaker.charAt(0)}
+                </span>
+                <div className="baca-bubble">
+                  <p className="baca-bubble__speaker">
+                    {s.speaker}
+                    {isActive && isPlaying && (
+                      <span className="baca-eq" aria-hidden="true">
+                        <span />
+                        <span />
+                        <span />
+                        <span />
+                      </span>
+                    )}
+                  </p>
                   <JapaneseReading
                     html={s.jp}
                     allowIndexFallback
                     romaji={s.romaji}
                     translation={s.id}
-                    contentClassName={`block text-xl md:text-2xl font-mincho leading-[2] ${
-                      isNarrator ? "text-[rgb(var(--fp-muted))]" : "text-[rgb(var(--fp-text))]"
-                    } [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold-bright))] ${display.furigana ? "" : "[&_rt]:!hidden"}`}
+                    contentClassName={`block text-xl md:text-2xl font-mincho leading-[2] text-[rgb(var(--fp-text))] [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold-bright))] ${display.furigana ? "" : "[&_rt]:!hidden"}`}
                     kanaClassName={
                       display.kana
                         ? "mt-1 font-mincho text-sm md:text-base leading-relaxed text-[rgb(var(--fp-gold-soft))]"
@@ -608,38 +705,78 @@ export default function Baca() {
                     }
                   />
                 </div>
+                <div className="baca-row__audio">{audioButton}</div>
               </div>
             );
           })}
         </div>
+
+        <div className="baca-end" aria-hidden="true">
+          <span className="baca-end__line" />
+          <span className="baca-end__mark">終</span>
+          <span className="baca-end__text">Akhir cerita</span>
+          <span className="baca-end__line" />
+        </div>
       </section>
 
-      {/* TANDAI SELESAI */}
-      <section className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-5 md:p-6">
-        <div className="pointer-events-none absolute -left-12 -top-16 h-44 w-44 rounded-full bg-[rgb(var(--fp-gold)/0.07)] blur-3xl" />
-        <div className="relative flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <p className="text-sm font-bold text-[rgb(var(--fp-text))]">
-              {isStoryCompleted ? "Cerita sudah selesai dibaca" : "Sudah selesai membaca cerita ini?"}
+      {/* AKHIR CERITA: tandai selesai dan lanjut ke cerita berikutnya */}
+      <section className={`baca-finish ${isStoryCompleted ? "baca-finish--done" : ""}`}>
+        <div className="baca-finish__glow" aria-hidden="true" />
+        <div className="baca-finish__head">
+          <span className="baca-finish__icon" aria-hidden="true">
+            <CheckCircle2 size={22} />
+          </span>
+          <div className="min-w-0">
+            <p className="baca-finish__title">
+              {isStoryCompleted ? "Cerita ini sudah selesai dibaca" : "Sudah selesai membaca cerita ini?"}
             </p>
-            <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
-              Tandai setelah selesai membaca seluruh isi cerita. Catatan ini hanya menyimpan progres membaca.
+            <p className="baca-finish__desc">
+              {isStoryCompleted
+                ? "Progres membaca tersimpan. Lanjutkan ke cerita berikutnya atau buka Ungkapan Praktis."
+                : "Tandai setelah selesai membaca seluruh isi cerita. Catatan ini hanya menyimpan progres membaca."}
             </p>
           </div>
+        </div>
+        <div className="baca-finish__actions">
           <button
             type="button"
             onClick={() => completeReadingStory(selectedStory.id)}
             disabled={isStoryCompleted}
-            className={
-              "inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-bold transition-colors duration-300 " +
-              (isStoryCompleted
-                ? "cursor-default border-[rgb(var(--fp-success-border)/0.4)] bg-[rgb(var(--fp-success-card))] text-[rgb(var(--fp-success))]"
-                : "border-[rgb(var(--fp-gold)/0.5)] bg-[rgb(var(--fp-gold)/0.14)] text-[rgb(var(--fp-gold-bright))] hover:bg-[rgb(var(--fp-gold)/0.24)]")
-            }
+            className={`baca-finish__btn baca-finish__btn--done ${isStoryCompleted ? "is-done" : ""}`}
           >
             <CheckCircle2 size={15} />
             {isStoryCompleted ? "Sudah ditandai selesai" : "Tandai selesai dibaca"}
           </button>
+          {nextStory ? (
+            <button
+              type="button"
+              onClick={() => void openStory(nextStory.id)}
+              className="baca-finish__btn baca-finish__btn--next"
+            >
+              <span className="min-w-0">
+                <span className="baca-finish__btn-label">Cerita berikutnya</span>
+                <span className="baca-finish__btn-title">{nextStory.title}</span>
+              </span>
+              <ArrowUpRight size={16} />
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={() => {
+                stopAudio();
+                setSelectedStory(null);
+                window.history.replaceState(null, "", "/baca");
+                window.scrollTo(0, 0);
+              }}
+              className="baca-finish__btn baca-finish__btn--next"
+            >
+              <span className="min-w-0">
+                <span className="baca-finish__btn-label">Kembali ke daftar</span>
+                <span className="baca-finish__btn-title">Pilih cerita lain</span>
+              </span>
+              <ArrowUpRight size={16} />
+            </button>
+          )}
         </div>
       </section>
 

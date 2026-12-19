@@ -4,11 +4,23 @@ import { useEffect, useRef } from "react";
 import { getRenderScale } from "@/lib/device-tier";
 
 /**
- * Efek WebGL untuk modal hadiah/rank terbuka (UniversalRewardUnlock).
- * Menggambar latar sinar berputar, dua sigil lingkaran sihir (emas & lavender),
- * kilatan inti, ledakan partikel, dan bintang berkelip. Semua aditif dan transparan
- * di atas latar modal. Gerakan dimatikan untuk pengguna yang memilih "kurangi gerakan".
+ * Efek WebGL untuk modal hadiah/rank terbuka (UniversalRewardUnlock) dan gacha.
+ *
+ * mode="reveal" (default): latar sinar berputar, dua sigil lingkaran sihir, kilatan inti,
+ *   ledakan partikel, dan bintang berkelip. Tanpa props = tampilan emas/lavender seperti dulu.
+ * mode="charge": orb yang menguat, partikel tersedot ke tengah, cincin menyempit, lalu flash putih.
+ *   Warna bergeser dari abu-abu ke warna rarity seiring progres (petunjuk rarity sebelum reveal).
+ *
+ * Semua aditif dan transparan di atas latar modal. Gerakan dimatikan untuk pengguna
+ * yang memilih "kurangi gerakan".
  */
+
+export interface UnlockFxTint {
+  gold: [number, number, number];
+  lav: [number, number, number];
+  /** 0..1: jumlah partikel dan kekuatan flash. */
+  intensity: number;
+}
 
 const VS = `attribute vec2 p; varying vec2 v; void main(){ v = p; gl_Position = vec4(p, 0.0, 1.0); }`;
 
@@ -20,6 +32,11 @@ precision mediump float;
 #endif
 varying vec2 v;
 uniform float t;
+uniform float uMode;
+uniform float uDur;
+uniform float uInt;
+uniform vec3 uGold;
+uniform vec3 uLav;
 
 float hash(vec2 p){ return fract(sin(dot(mod(p, 64.0), vec2(12.9898, 78.233))) * 43758.5453); }
 float hash1(float x){ return fract(sin(x * 127.1 + 311.7) * 43758.5453); }
@@ -61,19 +78,75 @@ void main(){
   vec2 q = v;
   float r = length(q);
   float ang = atan(q.y, q.x);
-  vec3 gold = vec3(1.0, 0.82, 0.46);
-  vec3 lav = vec3(0.68, 0.54, 1.0);
+  vec3 gold = uGold;
+  vec3 lav = uLav;
   vec3 white = vec3(1.0);
   vec3 col = vec3(0.0);
 
+  // ===== MODE CHARGE: build-up sebelum reveal =====
+  if (uMode > 0.5) {
+    float k = clamp(t / uDur, 0.0, 1.0);
+    float e = k * k;
+    // Warna mulai abu-abu dingin lalu bergeser ke warna rarity.
+    float tint = smoothstep(0.12, 0.75, k);
+    vec3 c1 = mix(vec3(0.62, 0.66, 0.78), gold, tint);
+    vec3 c2 = mix(vec3(0.45, 0.48, 0.62), lav, tint);
+
+    // Sinar tipis berputar makin cepat
+    float cr = pow(0.5 + 0.5 * cos(ang * 6.0 - t * (0.6 + 2.2 * k)), 4.0)
+             * smoothstep(0.1, 0.5, r) * (1.0 - smoothstep(0.5, 0.95, r));
+    col += c2 * cr * 0.4 * e;
+
+    // Orb inti: membesar, berdenyut makin cepat
+    float orbR = 0.05 + 0.11 * e + 0.012 * sin(t * (14.0 + 24.0 * k));
+    col += c1 * exp(-(r * r) / (orbR * orbR * 2.0)) * (0.7 + 1.7 * e);
+    col += c1 * exp(-r * 2.2) * (0.12 + 0.55 * e);
+
+    // Tiga cincin menyempit ke arah orb
+    for (int i = 0; i < 3; i++) {
+      float fi = float(i);
+      float ph = fract(t * (0.5 + 0.9 * k) + fi / 3.0);
+      float rr = 0.95 * (1.0 - ph);
+      col += c2 * exp(-pow((r - rr) / 0.012, 2.0)) * ph * (0.3 + 0.8 * k);
+    }
+
+    // Partikel tersedot ke tengah; makin banyak seiring progres
+    for (int i = 0; i < 28; i++) {
+      float fi = float(i);
+      if (hash1(fi + 1.3) > 0.25 + 0.75 * k) continue;
+      float a = fi * 2.39996 + t * (0.25 + 0.9 * k) * (0.6 + 0.8 * hash1(fi + 9.0));
+      vec2 dir = vec2(cos(a), sin(a));
+      float ph = fract(t * (0.32 + 0.55 * k) * (0.7 + 0.6 * hash1(fi + 5.0)) + hash1(fi + 2.0));
+      float rad = 0.07 + 0.88 * pow(1.0 - ph, 1.6);
+      float along = dot(q, dir);
+      float perp = abs(dot(q, vec2(-dir.y, dir.x)));
+      float tail = exp(-perp * perp * 2600.0)
+                 * smoothstep(rad - 0.01, rad, along)
+                 * (1.0 - smoothstep(rad, rad + 0.05 + 0.18 * k, along));
+      vec2 hd = q - dir * rad;
+      float dotc = exp(-dot(hd, hd) * 2400.0);
+      float life = smoothstep(0.0, 0.15, ph) * (1.0 - smoothstep(0.85, 1.0, ph));
+      col += mix(c1, white, 0.5) * (tail * 0.7 + dotc * 1.3) * life;
+    }
+
+    // Flash putih menjelang akhir
+    col += white * smoothstep(0.86, 1.0, k) * exp(-r * 1.4) * 2.6;
+
+    col *= smoothstep(0.0, 0.25, t) * (1.0 - smoothstep(0.88, 1.0, r));
+    vec3 tmc = 1.0 - exp(-col * 1.45);
+    gl_FragColor = vec4(tmc, max(tmc.r, max(tmc.g, tmc.b)));
+    return;
+  }
+
+  // ===== MODE REVEAL =====
   // 1. Sinar latar berputar + pendar inti lembut
   float rays = pow(0.5 + 0.5 * cos(ang * 4.0 - t * 0.35), 3.0) * 0.6
              + pow(0.5 + 0.5 * cos(ang * 9.0 + t * 0.22 + 1.2), 6.0) * 0.4;
   float rayFade = smoothstep(0.1, 0.4, r) * (1.0 - smoothstep(0.62, 0.98, r));
-  col += mix(gold, lav, 0.5 + 0.5 * sin(ang * 2.0 + t * 0.25)) * rays * rayFade * 0.4;
+  col += mix(gold, lav, 0.5 + 0.5 * sin(ang * 2.0 + t * 0.25)) * rays * rayFade * (0.32 + 0.26 * uInt);
   col += gold * exp(-r * 2.8) * 0.45;
 
-  // 2. Sigil luar (emas, berputar pelan searah jarum jam)
+  // 2. Sigil luar (warna utama, berputar pelan searah jarum jam)
   float ring1 = exp(-pow((r - 0.9) / 0.011, 2.0)) * 0.95 + exp(-pow((r - 0.9) / 0.045, 2.0)) * 0.2;
   float ring2 = exp(-pow((r - 0.8) / 0.009, 2.0)) * 0.85;
   float runesOut = runeBand(r, ang, 0.85, 0.028, 26.0, -t * 0.12, 2.0);
@@ -86,7 +159,7 @@ void main(){
   float crossStar = (exp(-q.x * q.x * 9000.0) + exp(-q.y * q.y * 9000.0)) * smoothstep(0.26, 0.34, r) * (1.0 - smoothstep(0.86, 0.94, r)) * 0.5;
   col += gold * (ring1 + ring2 + runesOut + ticks + dOut + dIn + crossStar) * 0.95;
 
-  // 3. Sigil dalam (lavender, berputar berlawanan arah)
+  // 3. Sigil dalam (warna sekunder, berputar berlawanan arah)
   float ring3 = exp(-pow((r - 0.62) / 0.009, 2.0)) * 0.8;
   float runesIn = runeBand(r, ang, 0.57, 0.024, 16.0, t * 0.2, 9.0);
   float ring4 = exp(-pow((r - 0.51) / 0.008, 2.0)) * 0.6;
@@ -96,24 +169,29 @@ void main(){
   float dIn2 = exp(-pow((de - 0.44) / 0.008, 2.0)) * 0.4;
   col += lav * (ring3 * 0.85 + runesIn * 0.95 + ring4 + dIn2) * 0.9;
 
-  // 4. Kilatan inti saat item muncul (mulai 0.25 detik)
-  if (t > 0.25 && t < 1.35) {
+  // 4. Kilatan inti + dua gelombang kejut (kekuatan ikut intensitas)
+  if (t > 0.25 && t < 1.6) {
     float k = clamp((t - 0.25) / 1.1, 0.0, 1.0);
-    float core = exp(-r * r / (0.0006 + 0.3 * k * k)) * pow(1.0 - k, 2.0) * 1.8;
+    float core = exp(-r * r / (0.0006 + 0.3 * k * k)) * pow(1.0 - k, 2.0) * 1.8 * (0.8 + 0.9 * uInt);
     float rw = 0.1 + k * 1.05;
     float ringW = exp(-pow((r - rw) / 0.035, 2.0)) * pow(1.0 - k, 2.0) * 0.8 * step(0.02, k);
-    col += (white * 0.8 + gold * 0.4) * (core + ringW);
+    float k2 = clamp((t - 0.45) / 1.1, 0.0, 1.0);
+    float rw2 = 0.08 + k2 * 1.1;
+    float ringW2 = exp(-pow((r - rw2) / 0.03, 2.0)) * pow(1.0 - k2, 2.0) * 0.6 * step(0.02, k2) * uInt;
+    col += (white * 0.8 + gold * 0.4) * (core + ringW + ringW2);
   }
 
-  // 5. Ledakan partikel saat frame muncul (mulai 0.72 detik, 1.8 detik)
+  // 5. Ledakan partikel (jumlah & jangkauan ikut intensitas)
   float fb = (t - 0.72) / 1.8;
+  float cnt = 10.0 + 18.0 * uInt;
   if (fb > 0.0 && fb < 1.0) {
-    for (int i = 0; i < 16; i++) {
+    for (int i = 0; i < 28; i++) {
       float fi = float(i);
+      if (fi >= cnt) break;
       float a = fi * 2.39996 + hash1(fi) * 0.7;
       vec2 dir = vec2(cos(a), sin(a));
       float spd = 0.6 + 0.5 * hash1(fi + 3.1);
-      float rad = spd * (1.0 - exp(-fb * 2.4)) * 1.28 + 0.16;
+      float rad = spd * (1.0 - exp(-fb * 2.4)) * 1.28 * (0.9 + 0.35 * uInt) + 0.16;
       float along = dot(q, dir);
       float perp = abs(dot(q, vec2(-dir.y, dir.x)));
       float head = exp(-perp * perp * 2800.0) * smoothstep(rad - 0.2, rad - 0.02, along) * (1.0 - smoothstep(rad - 0.012, rad + 0.03, along));
@@ -152,8 +230,30 @@ void main(){
   gl_FragColor = vec4(tm, a);
 }`;
 
-export default function UnlockFxCanvas({ className = "" }: { className?: string }) {
+const DEFAULT_TINT: UnlockFxTint = {
+  gold: [1.0, 0.82, 0.46],
+  lav: [0.68, 0.54, 1.0],
+  intensity: 0.33,
+};
+
+interface Props {
+  className?: string;
+  /** "reveal" = sigil + ledakan (default). "charge" = build-up sebelum reveal. */
+  mode?: "reveal" | "charge";
+  /** Lama fase charge dalam detik (hanya dipakai mode="charge"). */
+  duration?: number;
+  /** Warna & intensitas. Kosong = emas/lavender seperti sebelumnya. */
+  tint?: UnlockFxTint;
+}
+
+export default function UnlockFxCanvas({
+  className = "",
+  mode = "reveal",
+  duration = 2,
+  tint = DEFAULT_TINT,
+}: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
+  const tintKey = [...tint.gold, ...tint.lav, tint.intensity].join(",");
 
   useEffect(() => {
     const canvas = ref.current;
@@ -173,6 +273,7 @@ export default function UnlockFxCanvas({ className = "" }: { className?: string 
     const program = gl.createProgram()!;
     gl.attachShader(program, vs);
     gl.attachShader(program, fs);
+    gl.bindAttribLocation(program, 0, "p");
     gl.linkProgram(program);
     if (!gl.getProgramParameter(program, gl.LINK_STATUS)) return;
     gl.useProgram(program);
@@ -180,8 +281,17 @@ export default function UnlockFxCanvas({ className = "" }: { className?: string 
     gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
     gl.enableVertexAttribArray(0);
     gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+
     const locT = gl.getUniformLocation(program, "t");
+    gl.uniform1f(gl.getUniformLocation(program, "uMode"), mode === "charge" ? 1 : 0);
+    gl.uniform1f(gl.getUniformLocation(program, "uDur"), Math.max(0.1, duration));
+    gl.uniform1f(gl.getUniformLocation(program, "uInt"), tint.intensity);
+    gl.uniform3f(gl.getUniformLocation(program, "uGold"), tint.gold[0], tint.gold[1], tint.gold[2]);
+    gl.uniform3f(gl.getUniformLocation(program, "uLav"), tint.lav[0], tint.lav[1], tint.lav[2]);
+
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Frame diam untuk reduced-motion: charge = hampir penuh, reveal = sigil tampil.
+    const stillTime = mode === "charge" ? Math.max(0.1, duration) * 0.7 : 4;
 
     const draw = (seconds: number) => {
       const dpr = Math.min(window.devicePixelRatio || 1, 1.25) * getRenderScale();
@@ -199,8 +309,8 @@ export default function UnlockFxCanvas({ className = "" }: { className?: string 
     };
 
     if (reduced) {
-      draw(4);
-      const ro = new ResizeObserver(() => draw(4));
+      draw(stillTime);
+      const ro = new ResizeObserver(() => draw(stillTime));
       ro.observe(canvas);
       return () => ro.disconnect();
     }
@@ -213,7 +323,8 @@ export default function UnlockFxCanvas({ className = "" }: { className?: string 
     };
     raf = requestAnimationFrame(loop);
     return () => cancelAnimationFrame(raf);
-  }, []);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mode, duration, tintKey]);
 
   return (
     <canvas

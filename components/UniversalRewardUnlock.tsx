@@ -16,7 +16,7 @@ import {
 } from "@/lib/gamification";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
 
-const UNLOCK_CSS = `
+export const UNLOCK_CSS = `
 @keyframes ru-backdrop-in {
   from { opacity: 0; }
   to { opacity: 1; }

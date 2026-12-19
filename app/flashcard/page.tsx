@@ -17,6 +17,7 @@ import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } f
 import { typeBadgeClass } from "../../components/verbType";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
+import BackButton from "@/components/BackButton";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
@@ -528,34 +529,10 @@ useEffect(() => {
     window.history.replaceState(null, "", "/flashcard");
   };
 
-  const mobileBackControl = (
-    <div
-      data-desktop-back={categoryFilter ? undefined : "true"}
-      className={`pointer-events-none fixed left-3 top-3 z-[55] ${
-        categoryFilter ? "md:hidden" : "md:left-[max(2rem,calc((100vw-72rem)/2+2rem))] md:top-6"
-      }`}
-    >
-      {categoryFilter ? (
-        <button
-          type="button"
-          onClick={handleBackToAllCards}
-          aria-label="Kembali"
-          className="fude-mobile-back-link pointer-events-auto inline-flex h-9 items-center gap-1.5 rounded-full border border-[#B8860B]/30 bg-[#1E1D1B]/95 px-3 text-[11px] font-semibold text-[#EAE6DD] shadow-lg shadow-black/25 backdrop-blur-md transition-colors hover:border-[#D9B66D]/60 hover:bg-[#29251E]"
-        >
-          <ArrowLeft size={14} className="text-[#D9B66D]" />
-          Kembali
-        </button>
-      ) : (
-        <Link
-          href="/"
-          aria-label="Kembali ke Beranda"
-          className="fude-mobile-back-link pointer-events-auto inline-flex h-9 items-center gap-1.5 rounded-full border border-[#B8860B]/30 bg-[#1E1D1B]/95 px-3 text-[11px] font-semibold text-[#EAE6DD] shadow-lg shadow-black/25 backdrop-blur-md transition-colors hover:border-[#D9B66D]/60 hover:bg-[#29251E]"
-        >
-          <ArrowLeft size={14} className="text-[#D9B66D]" />
-          Beranda
-        </Link>
-      )}
-    </div>
+  const mobileBackControl = categoryFilter ? (
+    <BackButton label="Kembali" onClick={handleBackToAllCards} />
+  ) : (
+    <BackButton label="Beranda" href="/" />
   );
 
   if (filteredDeck.length === 0) return (
@@ -718,15 +695,6 @@ useEffect(() => {
               ? `Latihan kosakata: ${selectedPracticalCategory.label}.`
               : "Latihan mengingat kosakata. Klik kartu untuk melihat arti."}
           </p>
-          {categoryFilter && (
-            <button
-              type="button"
-              onClick={handleBackToAllCards}
-              className="hidden md:inline-flex mt-2 text-xs font-semibold text-[#D9B66D] hover:text-[#F0D38A]"
-            >
-              Kembali
-            </button>
-          )}
         </div>
       </div>
 

@@ -562,7 +562,7 @@ export default function BottomNav() {
     ITEM + " order-last " + (open ? ITEM_ICON : ITEM_HIDDEN) + " " + (isOpen ? ITEM_ACTIVE : ITEM_IDLE);
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex transform-gpu justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:pb-5">
+    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex transform-gpu justify-center px-3 pb-[max(1.5rem,env(safe-area-inset-bottom))] md:pb-5">
       <style>{RING_GLOW_CSS}</style>
       <div
         ref={rootRef}

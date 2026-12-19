@@ -962,6 +962,10 @@ void main(){
   vec3 rgb = s + b;
   float alpha = clamp(a + bl * 0.9, 0.0, 1.0);
   rgb = min(rgb, vec3(alpha));
+  // Bloom ikut dipudarkan sebelum tepi kanvas supaya tidak membentuk garis kotak.
+  float edgeFade = 1.0 - smoothstep(0.72, 0.96, max(abs(v.x), abs(v.y)));
+  rgb *= edgeFade;
+  alpha *= edgeFade;
   gl_FragColor = vec4(rgb, alpha);
 }`;
 

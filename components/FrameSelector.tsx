@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
 import { Lock } from "lucide-react";
 import ProfilePicture from "@/components/ProfilePicture";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
@@ -27,13 +27,13 @@ import RankFrame, {
 } from "@/components/RankFrame";
 
 /**
- * Pemilih bingkai di halaman profil: sisi (cahaya / gelap), gaya sisi cahaya (cincin / aura),
+ * Pemilih bingkai di halaman profil: sisi (cahaya / gelap / cute), gaya sisi cahaya (cincin / aura),
  * dan aura mana yang dipasang dari rank yang sudah terbuka. Setiap kotak menampilkan bingkai
  * lengkap (sayap, lingkaran sihir, tanduk, dst.) dengan fotomu sendiri. Pilihan disimpan di browser ini.
  */
 
 // Ukuran bingkai di tiap kotak (px). Ruang kosong di atas kotak dipakai untuk mahkota, tanduk, halo, dan api aura.
-const PREVIEW_SIZE = 72;
+const PREVIEW_SIZE = 88;
 
 function Toggle({
   active,
@@ -49,12 +49,7 @@ function Toggle({
       type="button"
       aria-pressed={active}
       onClick={onClick}
-      className={
-        "rounded-xl border px-4 py-2 text-[11px] font-bold tracking-wider transition-colors " +
-        (active
-          ? "border-[rgb(var(--fp-gold-bright)/0.7)] bg-[rgb(var(--fp-gold)/0.2)] text-[rgb(var(--fp-gold-pale))]"
-          : "border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-btn))] text-[rgb(var(--fp-muted))] hover:bg-[rgb(var(--fp-btn-hover))]")
-      }
+      className="prof-toggle"
     >
       {children}
     </button>
@@ -117,69 +112,82 @@ export default function FrameSelector({ level }: { level: number }) {
   const ranks = RANKS.slice(0, RANK_TIER_COUNT);
 
   return (
-    <section className="relative overflow-visible rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-5 md:p-6">
-      <div className="absolute right-4 top-0 select-none font-serif text-[120px] leading-none text-[rgb(var(--fp-gold)/0.04)] pointer-events-none">
+    <section className="prof-frames prof-reveal p-5 md:p-7">
+      <div aria-hidden="true" className="prof-frames__kanji">
         枠
       </div>
 
       <div className="relative">
-        <p className="text-[9px] font-black tracking-[0.25em] text-[rgb(var(--fp-gold))]">
-          BINGKAI • 枠
-        </p>
-        <h3 className="mt-1 text-xl font-black text-[rgb(var(--fp-text))]">Bingkai &amp; Aura</h3>
-        <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
-          Pilih sisi dan aura dari rank yang sudah kamu buka. Hasilnya langsung terlihat di avatarmu.
-        </p>
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="text-[9px] font-black tracking-[0.25em] text-[rgb(var(--fp-gold))]">
+              BINGKAI • 枠
+            </p>
+            <h3 className="mt-1 text-xl font-black text-[rgb(var(--fp-text))]">
+              Bingkai &amp; Aura
+            </h3>
+            <p className="mt-1 max-w-xl text-xs text-[rgb(var(--fp-muted))]">
+              Pilih sisi dan aura dari rank yang sudah kamu buka. Hasilnya langsung terlihat di avatarmu.
+            </p>
+          </div>
+          <span className="rounded-full border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-inset)/0.2)] px-3 py-1.5 text-[10px] font-bold tracking-wider text-[rgb(var(--fp-muted))]">
+            {equipped + 1} / {ranks.length} AURA
+          </span>
+        </div>
+
         {UNLOCK_ALL_FRAMES && (
-          <p className="mt-2 inline-block rounded-lg border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.1)] px-2.5 py-1 text-[10px] font-semibold text-[rgb(var(--fp-gold-pale))]">
+          <p className="prof-frames__badge">
+            <span className="h-1.5 w-1.5 rounded-full bg-[rgb(var(--fp-gold-bright))]" />
             Mode pratinjau: semua bingkai dibuka sementara.
           </p>
         )}
 
-        <div className="mt-5">
-          <p className="mb-2 text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-dim))]">SISI</p>
-          <div className="flex flex-wrap gap-2">
-            <Toggle active={side === "light"} onClick={() => setRankSide("light")}>
-              CAHAYA 光
-            </Toggle>
-            <Toggle active={side === "dark"} onClick={() => setRankSide("dark")}>
-              GELAP 闇
-            </Toggle>
-            <Toggle active={side === "cute"} onClick={() => setRankSide("cute")}>
-              CUTE 萌
-            </Toggle>
-          </div>
-        </div>
-
-        {side === "light" && (
-          <div className="mt-4">
-            <p className="mb-2 text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-dim))]">GAYA</p>
-            <div className="flex flex-wrap gap-2">
-              <Toggle active={variant === "ring"} onClick={() => setRankVariant("ring")}>
-                CINCIN
+        <div className="prof-frames__controls">
+          <div className="prof-frames__group">
+            <p className="prof-frames__label">SISI</p>
+            <div className="prof-frames__track">
+              <Toggle active={side === "light"} onClick={() => setRankSide("light")}>
+                CAHAYA 光
               </Toggle>
-              <Toggle active={variant === "aura"} onClick={() => setRankVariant("aura")}>
-                AURA
+              <Toggle active={side === "dark"} onClick={() => setRankSide("dark")}>
+                GELAP 闇
+              </Toggle>
+              <Toggle active={side === "cute"} onClick={() => setRankSide("cute")}>
+                CUTE 萌
               </Toggle>
             </div>
           </div>
-        )}
 
-        <div className="mt-4">
-          <p className="mb-2 text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-dim))]">AURA DI DOCK</p>
-          <div className="flex flex-wrap gap-2">
-            <Toggle active={dockDetail === "simple"} onClick={() => setRankDockDetail("simple")}>
-              SIMPEL
-            </Toggle>
-            <Toggle active={dockDetail === "full"} onClick={() => setRankDockDetail("full")}>
-              PENUH
-            </Toggle>
+          {side === "light" && (
+            <div className="prof-frames__group">
+              <p className="prof-frames__label">GAYA</p>
+              <div className="prof-frames__track">
+                <Toggle active={variant === "ring"} onClick={() => setRankVariant("ring")}>
+                  CINCIN
+                </Toggle>
+                <Toggle active={variant === "aura"} onClick={() => setRankVariant("aura")}>
+                  AURA
+                </Toggle>
+              </div>
+            </div>
+          )}
+
+          <div className="prof-frames__group">
+            <p className="prof-frames__label">AURA DI DOCK</p>
+            <div className="prof-frames__track">
+              <Toggle active={dockDetail === "simple"} onClick={() => setRankDockDetail("simple")}>
+                SIMPEL
+              </Toggle>
+              <Toggle active={dockDetail === "full"} onClick={() => setRankDockDetail("full")}>
+                PENUH
+              </Toggle>
+            </div>
           </div>
         </div>
 
-        <div className="mt-5">
-          <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
-            <p className="text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-dim))]">AURA</p>
+        <div className="mt-6">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+            <p className="prof-frames__label !mb-0">DAFTAR AURA</p>
             <div className="flex flex-wrap gap-2">
               <Toggle active={animateAll} onClick={() => setAnimateAll((value) => !value)}>
                 GERAK SEMUA
@@ -190,7 +198,7 @@ export default function FrameSelector({ level }: { level: number }) {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4">
+          <div className="prof-frames__grid">
             {ranks.map((rank, index) => {
               const unlocked = index <= maxUnlocked;
               const active = unlocked && index === equipped;
@@ -212,64 +220,64 @@ export default function FrameSelector({ level }: { level: number }) {
                   onClick={() => setRankTierChoice(index, side)}
                   onMouseEnter={() => setHovered(index)}
                   onMouseLeave={() => setHovered((current) => (current === index ? null : current))}
+                  style={{ "--i": index } as CSSProperties}
                   className={
-                    "relative flex flex-col items-center overflow-visible rounded-2xl border px-2 pb-3 pt-[76px] transition-colors " +
-                    (active
-                      ? "border-[rgb(var(--fp-gold-bright)/0.8)] bg-[rgb(var(--fp-gold)/0.12)] "
-                      : "border-[rgb(var(--fp-line)/0.08)] bg-[rgb(var(--fp-card-deep))] ") +
-                    (unlocked
-                      ? "hover:border-[rgb(var(--fp-gold)/0.5)]"
-                      : "cursor-not-allowed")
+                    "prof-frame-card" +
+                    (active ? " is-active" : "") +
+                    (unlocked ? "" : " is-locked")
                   }
                 >
-                  <div
-                    className="relative"
-                    style={{ width: PREVIEW_SIZE, height: PREVIEW_SIZE }}
-                  >
-                    {unlocked ? (
-                      <RankFrame
-                        level={level}
-                        tier={index}
-                        side={side}
-                        variant={variant}
-                        still={!moving}
-                        className="h-full w-full"
-                        innerBackground="rgb(var(--fp-card-deep))"
-                      >
-                        <div className="flex h-full w-full items-center justify-center">
-                          <ProfilePicture
-                            photoSrc={photoSrc}
-                            photoPositionX={profile.photoPositionX}
-                            photoPositionY={profile.photoPositionY}
-                            photoZoom={profile.photoZoom}
-                            size={PREVIEW_SIZE}
-                            className="shrink-0"
-                          />
+                  <div className="prof-frame-card__stage">
+                    <div
+                      className="prof-frame-card__preview"
+                      style={{ width: PREVIEW_SIZE, height: PREVIEW_SIZE }}
+                    >
+                      {unlocked ? (
+                        <RankFrame
+                          level={level}
+                          tier={index}
+                          side={side}
+                          variant={variant}
+                          still={!moving}
+                          className="h-full w-full"
+                          innerBackground="rgb(var(--fp-card-deep))"
+                        >
+                          <div className="flex h-full w-full items-center justify-center">
+                            <ProfilePicture
+                              photoSrc={photoSrc}
+                              photoPositionX={profile.photoPositionX}
+                              photoPositionY={profile.photoPositionY}
+                              photoZoom={profile.photoZoom}
+                              size={PREVIEW_SIZE}
+                              className="shrink-0"
+                            />
+                          </div>
+                        </RankFrame>
+                      ) : (
+                        <div className="prof-frame-card__lock">
+                          <Lock size={22} />
                         </div>
-                      </RankFrame>
-                    ) : (
-                      <div className="flex h-full w-full items-center justify-center rounded-full border border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-dim))]">
-                        <Lock size={20} />
-                      </div>
-                    )}
+                      )}
+                    </div>
                   </div>
 
-                  <p
-                    className={
-                      "mt-6 text-xs font-black " +
-                      (unlocked ? "text-[rgb(var(--fp-text))]" : "text-[rgb(var(--fp-dim))]")
-                    }
-                  >
+                  <p className="prof-frame-card__name">
                     {rank.name}
-                    <span className="ml-1 font-serif font-bold opacity-70">{rank.kanji}</span>
+                    <span className="prof-frame-card__kanji">{rank.kanji}</span>
                   </p>
-                  <p className="text-[10px] text-[rgb(var(--fp-dim))]">LV {rank.from}</p>
+                  <div className="prof-frame-card__meta">
+                    <span className="prof-frame-card__lv">
+                      {unlocked ? "" : <Lock size={9} />}
+                      LV {rank.from}
+                    </span>
+                    {active && <span className="prof-frame-card__used">DIPAKAI</span>}
+                  </div>
                 </button>
               );
             })}
           </div>
 
-          <p className="mt-3 text-[11px] text-[rgb(var(--fp-dim))]">
+          <p className="prof-frames__note">
             {choice === "auto"
               ? "Otomatis: aura mengikuti rank tertinggimu."
               : "Aura dipasang manual. Pilih Otomatis untuk kembali mengikuti rank."}

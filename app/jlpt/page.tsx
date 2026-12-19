@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import { PlayCircle, Trophy } from "lucide-react";
 import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult } from "../../data/jlpt-types";
@@ -126,9 +126,9 @@ export default function JLPTPage() {
   }, []);
 
   return (
-    <div className="fude-jlpt-page relative mx-auto max-w-6xl space-y-6 pb-10">
+    <div className="fude-jlpt-page jlpt-page relative mx-auto max-w-6xl space-y-6 pb-10">
 <header
-        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
+        className="jlpt-hero relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
         style={{
           backgroundImage:
             "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.16), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.09), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)",
@@ -136,7 +136,7 @@ export default function JLPTPage() {
       >
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute -top-3 right-4 select-none font-serif text-[104px] leading-none text-[rgb(var(--fp-gold)/0.10)]"
+          className="jlpt-hero__mark pointer-events-none absolute -top-3 right-4 select-none font-serif text-[104px] leading-none text-[rgb(var(--fp-gold)/0.10)]"
         >
           試
         </span>
@@ -165,7 +165,7 @@ export default function JLPTPage() {
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {summaries.map((summary) => {
+          {summaries.map((summary, summaryIndex) => {
             const details = LEVEL_DETAILS[summary.level];
             const percent = summary.totalSets > 0
               ? Math.round((summary.completedSets / summary.totalSets) * 100)
@@ -175,7 +175,8 @@ export default function JLPTPage() {
               <Link
                 key={summary.level}
                 href={`/jlpt/${summary.level}`}
-                className="group relative flex min-h-[210px] flex-col justify-between overflow-hidden rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] p-5 transition-all hover:-translate-y-0.5 hover:border-[rgb(var(--fp-gold)/0.7)]"
+                style={{ "--i": summaryIndex } as CSSProperties}
+                className="jlpt-level-card group relative flex min-h-[210px] flex-col justify-between overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card))] p-5 transition-all"
               >
                 <Image
                   src={details.image}
@@ -216,9 +217,9 @@ export default function JLPTPage() {
                     )}
                   </div>
 
-                  <div className="h-1.5 overflow-hidden rounded-full bg-black/45">
+                  <div className="jlpt-level-card__bar">
                     <div
-                      className="h-full rounded-full bg-[rgb(var(--fp-gold))] transition-all duration-500"
+                      className="jlpt-level-card__fill"
                       style={{ width: `${percent}%` }}
                     />
                   </div>

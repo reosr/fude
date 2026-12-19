@@ -13,7 +13,7 @@ import {
 } from "../lib/gamification";
 
 import { syncNewCollectionUnlocks } from "../lib/profile-collections";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, type CSSProperties } from "react";
 import FudeAudioPlayer from "@/components/FudeAudioPlayer";
 import JapaneseReading from "@/components/JapaneseReading";
 import jlptOptionIndexMigrations from "@/data/jlpt-option-index-migrations.json";
@@ -373,8 +373,9 @@ export default function JLPTQuiz({
   const isLoaded = loadedStorageKey === storageKey;
   const currentLevel = (level || getJlptLevel(testSet)).toUpperCase();
   const isTimedExam = currentLevel === "N5" || currentLevel === "N4";
-  // Saat development lokal, nonaktifkan timer dan batas perpindahan sesi agar semua soal bisa diaudit.
-  const isTimerEnabled = isTimedExam && process.env.NODE_ENV !== "development";
+  // Timer dan batas perpindahan sesi aktif untuk N5/N4 di semua lingkungan,
+  // termasuk development lokal, supaya tampilan sama dengan produksi.
+  const isTimerEnabled = isTimedExam;
   const activeExamBlock = getExamBlockId(activeSection);
   const activeExamMinutes = isTimedExam
     ? EXAM_BLOCK_CONFIG[activeExamBlock].minutes[currentLevel as "N5" | "N4"]
@@ -1114,9 +1115,9 @@ export default function JLPTQuiz({
   // ==========================================
   if (isFinished && !showReview) {
     return (
-      <div className="relative mt-8 overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-8 text-center shadow-[0_18px_50px_rgba(0,0,0,0.35)] animate-in fade-in zoom-in-95" style={{ backgroundImage: "linear-gradient(160deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 45%, rgb(var(--fp-card-deep)))" }}>
+      <div className={`jlpt-result ${isPassed ? "jlpt-result--pass" : ""} ${isPerfect ? "jlpt-result--perfect" : ""} relative mt-8 overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-8 text-center shadow-[0_18px_50px_rgba(0,0,0,0.35)]`} style={{ backgroundImage: "linear-gradient(160deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 45%, rgb(var(--fp-card-deep)))" }}>
         <Trophy
-          className="mx-auto text-[rgb(var(--fp-gold))] mb-4"
+          className="jlpt-result__trophy mx-auto text-[rgb(var(--fp-gold))] mb-4"
           size={64}
         />
 
@@ -1191,8 +1192,8 @@ export default function JLPTQuiz({
           )}
         </div>
 
-        <div className="space-y-3 mb-8 text-left max-w-md mx-auto">
-          {SECTIONS.map((section) => {
+        <div className="jlpt-result__sections space-y-3 mb-8 text-left max-w-md mx-auto">
+          {SECTIONS.map((section, sectionIndex) => {
             const questions =
               testSet.sections?.[section.id] || [];
 
@@ -1216,7 +1217,8 @@ export default function JLPTQuiz({
             return (
               <div
                 key={section.id}
-                className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised)/0.6)] p-4"
+                style={{ "--i": sectionIndex } as CSSProperties}
+                className="jlpt-result-section rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised)/0.6)] p-4"
               >
                 <div className="flex items-center justify-between gap-3">
                   <div className="min-w-0">
@@ -1247,7 +1249,7 @@ export default function JLPTQuiz({
                 </div>
                 <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-[rgb(var(--fp-track))]">
                   <div
-                    className={`h-full rounded-full ${scorePercent >= 60 ? "bg-[rgb(var(--fp-success))]" : "bg-[rgb(var(--fp-accent))]"}`}
+                    className={`jlpt-result-section__fill h-full rounded-full ${scorePercent >= 60 ? "bg-[rgb(var(--fp-success))]" : "bg-[rgb(var(--fp-accent))]"}`}
                     style={{ width: `${scorePercent}%` }}
                   />
                 </div>
@@ -1345,7 +1347,9 @@ export default function JLPTQuiz({
                   return (
                     <div
                       key={index}
-                      className={`rounded-2xl border p-4 ${
+                      className={`jlpt-review-card rounded-2xl border p-4 ${
+                        isCorrect ? "is-correct" : "is-wrong"
+                      } ${
                         isCorrect
                           ? "border-[rgb(var(--fp-success-border)/0.5)] bg-[rgb(var(--fp-success-card)/0.6)]"
                           : "border-[rgb(var(--fp-accent)/0.35)] bg-[rgb(var(--fp-accent)/0.07)]"
@@ -1609,10 +1613,12 @@ export default function JLPTQuiz({
               </div>
 
               {isTimerEnabled && (
-                <div className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2 py-2 text-[11px] font-black tabular-nums ${
+                <div className={`jlpt-timer inline-flex shrink-0 items-center gap-1 rounded-lg px-2 py-2 text-[11px] font-black tabular-nums ${
                   isActiveBlockExpired
-                    ? "bg-red-500/15 text-red-300"
-                    : "bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
+                    ? "jlpt-timer--expired bg-red-500/15 text-red-300"
+                    : remainingSeconds !== null && remainingSeconds <= 60
+                      ? "jlpt-timer--warn"
+                      : "bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
                 }`}>
                   <Clock3 size={13} />
                   {isActiveBlockExpired
@@ -1798,10 +1804,12 @@ export default function JLPTQuiz({
                   : "Waktu sesi mulai berjalan saat bagian ini pertama kali dibuka."}
               </p>
             </div>
-            <span className={`rounded-lg px-3 py-2 text-sm font-black tabular-nums ${
+            <span className={`jlpt-timer rounded-lg px-3 py-2 text-sm font-black tabular-nums ${
               isActiveBlockExpired
-                ? "bg-red-500/10 text-red-300"
-                : "bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
+                ? "jlpt-timer--expired bg-red-500/10 text-red-300"
+                : remainingSeconds !== null && remainingSeconds <= 60
+                  ? "jlpt-timer--warn"
+                  : "bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
             }`}>
               {isActiveBlockExpired
                 ? "WAKTU HABIS"
@@ -2110,7 +2118,7 @@ export default function JLPTQuiz({
               <div className="mb-2.5 flex items-center justify-between px-1 text-[11px] font-semibold text-[rgb(var(--fp-muted))]">
                 <span>Pilih satu jawaban</span>
                 {selectedAnswer !== undefined && selectedAnswer !== null && (
-                  <span className="inline-flex items-center gap-1 text-[rgb(var(--fp-gold-bright))]">
+                  <span className="jlpt-saved-chip inline-flex items-center gap-1 text-[rgb(var(--fp-gold-bright))]">
                     <Check size={12} strokeWidth={3} /> Jawaban tersimpan
                   </span>
                 )}
@@ -2130,7 +2138,7 @@ export default function JLPTQuiz({
                       disabled={audioUnavailable || isActiveBlockExpired || (isListeningAudioExamItem && !isListeningAudioReady)}
                       aria-label={`Pilih potongan nomor ${index + 1}`}
                       aria-pressed={isSelected}
-                      className={`flex min-h-14 sm:min-h-[68px] w-full items-center gap-2 sm:gap-3 rounded-2xl border px-3 py-3 sm:px-4 sm:py-4 text-left transition-all ${isSelected
+                      className={`jlpt-opt ${isSelected ? "is-selected" : ""} flex min-h-14 sm:min-h-[68px] w-full items-center gap-2 sm:gap-3 rounded-2xl border px-3 py-3 sm:px-4 sm:py-4 text-left transition-all ${isSelected
                         ? "border-[rgb(var(--fp-gold)/0.75)] bg-[rgb(var(--fp-gold)/0.16)] text-[rgb(var(--fp-gold-pale))] shadow-[0_0_0_1px_rgb(var(--fp-gold)/0.35)]"
                         : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised)/0.65)] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-gold)/0.5)]"
                       }`}
@@ -2161,7 +2169,7 @@ export default function JLPTQuiz({
                       onClick={() => handleAnswer(index)}
                       disabled={audioUnavailable || isActiveBlockExpired || !isListeningAudioReady}
                       aria-label={`Pilih jawaban nomor ${index + 1}`}
-                      className={`flex min-h-16 sm:min-h-24 items-center justify-center rounded-xl border text-xl sm:text-2xl font-black transition-all ${
+                      className={`jlpt-opt ${isSelected ? "is-selected" : ""} flex min-h-16 sm:min-h-24 items-center justify-center rounded-xl border text-xl sm:text-2xl font-black transition-all ${
                         isSelected
                           ? "border-[rgb(var(--fp-accent))] bg-[rgb(var(--fp-accent))] text-white shadow-lg shadow-[rgb(var(--fp-accent)/0.2)]"
                           : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-accent))]"
@@ -2191,7 +2199,7 @@ export default function JLPTQuiz({
                       onClick={() => handleAnswer(index)}
                       disabled={audioUnavailable || isActiveBlockExpired || (isListeningAudioExamItem && !isListeningAudioReady)}
                       aria-pressed={isSelected}
-                      className={`group flex min-h-14 w-full items-center gap-3 rounded-2xl border px-3 py-3 text-left transition-all sm:px-4 sm:py-3.5 ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
+                      className={`jlpt-opt ${isSelected ? "is-selected" : ""} group flex min-h-14 w-full items-center gap-3 rounded-2xl border px-3 py-3 text-left transition-all sm:px-4 sm:py-3.5 ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
                     >
                       <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border text-sm font-black tabular-nums transition-colors ${
                         isSelected

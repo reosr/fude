@@ -2,7 +2,7 @@
 
 import GoogleAuthButton from "@/components/GoogleAuthButton";
 import { useEffect, useRef, useState } from "react";
-import type { ChangeEvent } from "react";
+import type { ChangeEvent, CSSProperties } from "react";
 import {
   Pencil,
   BookOpen,
@@ -46,6 +46,7 @@ import {
 } from "../../lib/profile-photo";
 
 import "./fude-profile-themes.css";
+import "./profil.css";
 import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
 import FrameSelector from "@/components/FrameSelector";
 
@@ -292,6 +293,7 @@ export default function Profil() {
   const [totalXp, setTotalXp] = useState(0);
   const [isLoaded, setIsLoaded] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
+  const [showFrames, setShowFrames] = useState(false);
   const [savedStamp, setSavedStamp] = useState(false);
   const [saveError, setSaveError] = useState("");
   const [photoError, setPhotoError] = useState("");
@@ -349,10 +351,8 @@ export default function Profil() {
       void loadPhoto();
     };
 
-    const initialRefresh = window.requestAnimationFrame(() => {
-      refreshData();
-      setIsLoaded(true);
-    });
+    refreshData();
+    setIsLoaded(true);
     void loadPhoto();
 
     window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, loadPhoto);
@@ -362,7 +362,7 @@ export default function Profil() {
 
     return () => {
       active = false;
-      window.cancelAnimationFrame(initialRefresh);
+
       if (currentPhotoUrl) URL.revokeObjectURL(currentPhotoUrl);
       window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, loadPhoto);
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshData);
@@ -516,9 +516,9 @@ export default function Profil() {
     <div className="fude-profile-page relative max-w-5xl mx-auto space-y-6 pb-14">
 
       {/* HEADER */}
-      <header className="flex items-center justify-between px-1">
+      <header className="prof-head flex items-center justify-between gap-4 px-1">
         <div>
-          <p className="text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">
+          <p className="prof-head__eyebrow text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">
             FUDE • ARSIP KARAKTER
           </p>
           <h1 className="text-2xl md:text-3xl font-black text-[rgb(var(--fp-text))] mt-1">
@@ -529,8 +529,8 @@ export default function Profil() {
           </p>
         </div>
 
-        <div className="hidden sm:flex items-center gap-2 border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card))] rounded-full px-4 py-2">
-          <span className="w-2 h-2 rounded-full bg-[rgb(var(--fp-accent))]" />
+        <div className="prof-status hidden shrink-0 sm:flex">
+          <span className="prof-status__dot" />
           <span className="text-[10px] font-bold tracking-widest text-[rgb(var(--fp-gold-pale))]">
             STATUS PEMAIN
           </span>
@@ -539,7 +539,7 @@ export default function Profil() {
 
             {/* CHARACTER HERO */}
       <section
-        className="relative isolate rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.5)] bg-[rgb(var(--fp-hero-base))] shadow-[0_18px_60px_rgba(0,0,0,0.35)] transition-[border-color,box-shadow] duration-700"
+        className="prof-hero"
         style={{
           backgroundImage:
             "radial-gradient(circle at 85% 20%, rgb(var(--fp-accent) / 0.22), transparent 32%), radial-gradient(circle at 10% 100%, rgb(var(--fp-gold-bright) / 0.12), transparent 40%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 65%)",
@@ -581,7 +581,7 @@ export default function Profil() {
 
           {/* AVATAR */}
           <div className="flex flex-col items-center justify-center pt-12 md:pt-8">
-                        <div className="relative">
+                        <div className="prof-hero__avatar z-10">
               <RankFrame
                 level={levelInfo.level}
                 className="h-[164px] w-[164px]"
@@ -637,7 +637,7 @@ export default function Profil() {
           </div>
 
           {/* PLAYER INFORMATION */}
-          <div className="min-w-0 flex flex-col justify-center">
+          <div className="relative z-10 min-w-0 flex flex-col justify-center">
             <div className="flex items-center gap-2 mb-2">
               <span className="text-[10px] font-bold tracking-[0.25em] text-[rgb(var(--fp-gold))]">
                 冒険者 • PETUALANG
@@ -649,7 +649,7 @@ export default function Profil() {
               NAMA PEMAIN
             </p>
 
-            <h2 className="mt-1 text-3xl md:text-4xl font-black text-[rgb(var(--fp-text))] break-words">
+            <h2 className="prof-hero__name mt-1 text-3xl md:text-4xl font-black text-[rgb(var(--fp-text))] break-words">
               {profile.name}
             </h2>
 
@@ -667,7 +667,7 @@ export default function Profil() {
             </div>
 
             {/* EXP */}
-            <div className="mt-7 rounded-2xl border border-[rgb(var(--fp-line)/0.07)] bg-[rgb(var(--fp-inset)/0.25)] p-4">
+            <div className="prof-hero__glass mt-7 p-4">
               <div className="flex items-center justify-between mb-3">
                 <div>
                   <p className="text-[10px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
@@ -713,7 +713,7 @@ export default function Profil() {
             <button
               type="button"
               onClick={openEditor}
-              className="mt-5 flex items-center justify-center gap-2 w-full sm:w-fit rounded-xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.1)] px-5 py-3 text-xs font-bold tracking-wider text-[rgb(var(--fp-gold-pale))] hover:bg-[rgb(var(--fp-gold)/0.2)] hover:border-[rgb(var(--fp-gold)/0.7)] transition-all"
+              className="prof-hero__edit mt-5 flex w-full items-center justify-center gap-2 rounded-xl border border-[rgb(var(--fp-gold)/0.4)] px-5 py-3 text-xs font-bold tracking-wider text-[rgb(var(--fp-gold-pale))] sm:w-fit"
             >
               <Pencil size={14} />
               EDIT KARAKTER
@@ -728,11 +728,11 @@ export default function Profil() {
 
       {/* PLAYER ATTRIBUTES */}
       <section>
-        <div className="flex items-center gap-3 mb-4">
-          <div className="w-1 h-6 rounded-full bg-[rgb(var(--fp-accent))]" />
+        <div className="prof-sec-head">
+          <div className="prof-sec-head__bar" />
           <div>
             <p className="text-[9px] font-bold tracking-[0.25em] text-[rgb(var(--fp-gold))]">
-              STATUS • 能力値
+              STATUS • <span className="prof-sec-head__kanji">能力値</span>
             </p>
             <h3 className="text-lg font-black text-[rgb(var(--fp-text))]">
               Atribut Pemain
@@ -742,11 +742,11 @@ export default function Profil() {
 
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
 
-          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
-            <div className="absolute -right-3 -top-3 text-6xl text-[rgb(var(--fp-gold)/0.1)] font-serif">
-              学
-            </div>
-            <BookOpen size={21} className="text-[rgb(var(--fp-gold-soft))] mb-4" />
+          <div className="prof-stat prof-reveal p-5" style={{ "--i": 0 } as CSSProperties}>
+            <div className="prof-stat__kanji">学</div>
+            <span className="prof-stat__icon mb-4">
+              <BookOpen size={21} className="text-[rgb(var(--fp-gold-soft))]" />
+            </span>
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]">
               <CountUp value={completedBab} />
             </p>
@@ -759,11 +759,11 @@ export default function Profil() {
             <MiniBar value={completedBab} max={50} tone="gold" />
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-accent)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-b))] to-[rgb(var(--fp-card-deep))] p-5">
-            <div className="absolute -right-3 -top-3 text-6xl text-[rgb(var(--fp-accent)/0.1)] font-serif">
-              試
-            </div>
-            <Trophy size={21} className="text-[rgb(var(--fp-accent))] mb-4" />
+          <div className="prof-stat prof-reveal p-5" style={{ "--i": 1 } as CSSProperties}>
+            <div className="prof-stat__kanji">試</div>
+            <span className="prof-stat__icon mb-4">
+              <Trophy size={21} className="text-[rgb(var(--fp-accent))]" />
+            </span>
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]">
               <CountUp value={completedJLPT} />
             </p>
@@ -775,11 +775,11 @@ export default function Profil() {
             </p>
           </div>
 
-          <div className="relative order-first col-span-2 overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-c))] to-[rgb(var(--fp-card-deep))] p-5">
-            <div className="absolute -right-3 -top-3 text-6xl text-[rgb(var(--fp-gold)/0.1)] font-serif">
-              道
-            </div>
-            <Award size={21} className="text-[rgb(var(--fp-gold-soft))] mb-4" />
+          <div className="prof-stat prof-reveal order-first col-span-2 p-5" style={{ "--i": 2 } as CSSProperties}>
+            <div className="prof-stat__kanji">道</div>
+            <span className="prof-stat__icon mb-4">
+              <Award size={21} className="text-[rgb(var(--fp-gold-soft))]" />
+            </span>
             <p className="text-4xl md:text-5xl font-black text-[rgb(var(--fp-text))]">
               LEVEL {levelInfo.level}
             </p>
@@ -792,35 +792,41 @@ export default function Profil() {
             <RankTrack level={levelInfo.level} progressPercent={levelInfo.progressPercent} />
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
-            <BookOpen size={21} className="mb-4 text-[rgb(var(--fp-gold-soft))]" />
+          <div className="prof-stat prof-reveal p-5" style={{ "--i": 3 } as CSSProperties}>
+            <span className="prof-stat__icon mb-4">
+              <BookOpen size={21} className="text-[rgb(var(--fp-gold-soft))]" />
+            </span>
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={completedIrodori} />/72</p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Pelajaran Irodori selesai</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-gold))]">JALUR KOMUNIKASI</p>
             <MiniBar value={completedIrodori} max={72} tone="gold" />
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-card-a))] to-[rgb(var(--fp-card-deep))] p-5">
-            <MessageCircle size={21} className="mb-4 text-[rgb(var(--fp-gold-soft))]" />
+          <div className="prof-stat prof-reveal p-5" style={{ "--i": 4 } as CSSProperties}>
+            <span className="prof-stat__icon mb-4">
+              <MessageCircle size={21} className="text-[rgb(var(--fp-gold-soft))]" />
+            </span>
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={completedPractical} />/{practicalVocabData.length}</p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Kategori ungkapan selesai</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-gold))]">KOMUNIKASI PRAKTIS</p>
             <MiniBar value={completedPractical} max={practicalVocabData.length} tone="gold" />
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-info-border)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-info-card))] to-[rgb(var(--fp-card-deep))] p-5">
-            <BookText size={21} className="mb-4 text-[rgb(var(--fp-info))]" />
+          <div className="prof-stat prof-stat--info prof-reveal p-5" style={{ "--i": 5 } as CSSProperties}>
+            <span className="prof-stat__icon mb-4">
+              <BookText size={21} className="text-[rgb(var(--fp-info))]" />
+            </span>
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={completedStories} />/{storyIndex.length}</p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Cerita selesai dibaca</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-info))]">LATIHAN BACA</p>
             <MiniBar value={completedStories} max={storyIndex.length} tone="info" />
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl border border-[rgb(var(--fp-success-border)/0.2)] bg-gradient-to-br from-[rgb(var(--fp-success-card))] to-[rgb(var(--fp-card-deep))] p-5 md:col-span-2">
-            <div className="absolute -right-3 -top-3 text-6xl text-[rgb(var(--fp-success)/0.1)] font-serif">
-              覚
-            </div>
-            <Layers size={21} className="mb-4 text-[rgb(var(--fp-success))]" />
+          <div className="prof-stat prof-stat--success prof-reveal p-5 md:col-span-2" style={{ "--i": 6 } as CSSProperties}>
+            <div className="prof-stat__kanji">覚</div>
+            <span className="prof-stat__icon mb-4">
+              <Layers size={21} className="text-[rgb(var(--fp-success))]" />
+            </span>
             <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={memorizedWords} /></p>
             <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Kata di daftar hafalan</p>
             <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-success))]">FLASHCARD</p>
@@ -829,8 +835,8 @@ export default function Profil() {
       </section>
 
       {/* LEARNING QUEST */}
-      <section className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] p-6 md:p-7">
-        <div className="absolute right-0 top-0 text-[150px] leading-none font-serif text-[rgb(var(--fp-gold)/0.035)] pointer-events-none">
+      <section className="prof-quest prof-reveal p-6 md:p-7">
+        <div className="absolute right-0 top-0 select-none font-serif text-[150px] leading-none text-[rgb(var(--fp-gold)/0.045)] pointer-events-none">
           道
         </div>
 
@@ -848,7 +854,7 @@ export default function Profil() {
               </p>
             </div>
 
-            <div className="min-w-[72px] rounded-xl border border-[rgb(var(--fp-gold-dark)/0.55)] bg-[rgb(var(--fp-card-raised))] px-3 py-2 text-right shrink-0 shadow-sm">
+            <div className="prof-quest__num shrink-0 px-3 py-2 text-right">
               <p className="text-xl font-bold text-[rgb(var(--fp-text))]">
                 {progressPercent}%
               </p>
@@ -871,19 +877,19 @@ export default function Profil() {
           </div>
 
           <div className="grid grid-cols-3 gap-2 mt-6">
-            <div className="rounded-xl bg-[rgb(var(--fp-inset)/0.2)] border border-[rgb(var(--fp-line)/0.05)] p-3 text-center">
+            <div className="prof-quest__cell text-center">
               <p className="text-lg font-black text-[rgb(var(--fp-gold-bright))]">
                 {completedBab}
               </p>
               <p className="text-[9px] text-[rgb(var(--fp-dim))]">TUNTAS</p>
             </div>
-            <div className="rounded-xl bg-[rgb(var(--fp-inset)/0.2)] border border-[rgb(var(--fp-line)/0.05)] p-3 text-center">
+            <div className="prof-quest__cell text-center">
               <p className="text-lg font-black text-[rgb(var(--fp-text))]">
                 {unlockedBab}
               </p>
               <p className="text-[9px] text-[rgb(var(--fp-dim))]">TERBUKA</p>
             </div>
-            <div className="rounded-xl bg-[rgb(var(--fp-inset)/0.2)] border border-[rgb(var(--fp-line)/0.05)] p-3 text-center">
+            <div className="prof-quest__cell text-center">
               <p className="text-lg font-black text-[rgb(var(--fp-text))]">
                 {50 - completedBab}
               </p>
@@ -893,12 +899,9 @@ export default function Profil() {
         </div>
       </section>
 
-      {/* FRAME & AURA PICKER */}
-      <FrameSelector level={levelInfo.level} />
-
       {/* COLLECTION */}
-      <section className="relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold)/0.25)] bg-gradient-to-r from-[rgb(var(--fp-card-raised))] to-[rgb(var(--fp-card-deep))] p-5 md:p-6">
-        <div className="absolute right-5 top-1 text-8xl font-serif text-[rgb(var(--fp-gold)/0.07)] pointer-events-none">
+      <section className="prof-collection prof-reveal p-5 md:p-6">
+        <div className="absolute right-5 top-1 select-none font-serif text-8xl text-[rgb(var(--fp-gold)/0.07)] pointer-events-none">
           宝
         </div>
 
@@ -915,17 +918,25 @@ export default function Profil() {
             </p>
           </div>
 
-          <span
-            aria-label="Fitur koleksi belum tersedia"
-            className="inline-flex items-center justify-center rounded-xl border border-[rgb(var(--fp-gold-dark)/0.55)] bg-[rgb(var(--fp-card-raised))] px-4 py-3 text-[10px] font-semibold tracking-wider text-[rgb(var(--fp-text))] shadow-sm"
+          <button
+            type="button"
+            onClick={() => setShowFrames((value) => !value)}
+            aria-expanded={showFrames}
+            className="inline-flex items-center justify-center rounded-xl border border-[rgb(var(--fp-gold-dark)/0.55)] bg-[rgb(var(--fp-card-raised))] px-4 py-3 text-[10px] font-semibold tracking-wider text-[rgb(var(--fp-text))] shadow-sm transition-colors hover:bg-[rgb(var(--fp-card))]"
           >
-            BELUM TERSEDIA
-          </span>
+            {showFrames ? "TUTUP BINGKAI" : "LIHAT BINGKAI"}
+          </button>
         </div>
+
+        {showFrames && (
+          <div className="mt-5">
+            <FrameSelector level={levelInfo.level} />
+          </div>
+        )}
       </section>
 
       {/* ACCOUNT */}
-      <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.07)] bg-[rgb(var(--fp-card))] p-4">
+      <section className="prof-account prof-reveal p-4">
         <div className="flex items-center gap-2 mb-3">
           <Target size={16} className="text-[rgb(var(--fp-gold))]" />
           <p className="text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-muted))]">

@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import Link from "next/link";
+import BackButton from "@/components/BackButton";
 import { getProgress, getN3Progress } from "@/lib/progress";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import chunk1 from "../../data/bab-chunk-1-to-10.json";
@@ -11,7 +12,19 @@ import chunk4 from "../../data/bab-chunk-31-to-40.json";
 import chunk5 from "../../data/bab-chunk-41-to-50.json";
 import n3Bunpou from "../../data/n3-bunpou.json";
 import type { LearningVocabEntry } from "@/data/learning-types";
-import { Volume2, RotateCcw, Trophy, Flame, Sparkles } from "lucide-react";
+import {
+  ArrowRight,
+  BookOpen,
+  Check,
+  Flame,
+  RotateCcw,
+  Sparkles,
+  Trophy,
+  Volume2,
+  X,
+} from "lucide-react";
+import "../profil/fude-profile-themes.css";
+import "./latihan-kosakata.css";
 
 type Question = {
   vocab: LearningVocabEntry;
@@ -20,6 +33,40 @@ type Question = {
 };
 
 const AUDIO_INDEX = minnaVocabAudioIndexData as Record<string, string>;
+
+const normAudioPart = (value: string) =>
+  (value || "").normalize("NFKC").replace(/[\s\u3000]/g, "").replace(/[～〜]/g, "~");
+
+// Indeks cadangan dengan kunci yang dinormalkan (spasi dan tanda ～ / 〜).
+const NORMALIZED_AUDIO_INDEX: Record<string, string> = {};
+for (const [key, url] of Object.entries(AUDIO_INDEX)) {
+  try {
+    const [kanji, kana] = JSON.parse(key) as [string, string];
+    NORMALIZED_AUDIO_INDEX[JSON.stringify([normAudioPart(kanji), normAudioPart(kana)])] = url;
+  } catch {
+    // Lewati kunci yang tidak valid.
+  }
+}
+
+// Urutan sumber suara: indeks persis, indeks ternormalisasi, file per kana,
+// lalu TTS server untuk kata yang belum punya rekaman.
+function getAudioCandidates(v: LearningVocabEntry): string[] {
+  const urls: string[] = [];
+  const exact = AUDIO_INDEX[JSON.stringify([v.kanji, v.kana])];
+  if (exact) urls.push(exact);
+  const normalized =
+    NORMALIZED_AUDIO_INDEX[JSON.stringify([normAudioPart(v.kanji), normAudioPart(v.kana)])];
+  if (normalized) urls.push(normalized);
+  if (v.kana) urls.push(`/audio/vocab/${encodeURIComponent(v.kana)}.mp3`);
+  const ttsText = (v.kana || v.kanji || "")
+    .replace(/[～〜]/g, "")
+    .replace(/\//g, "、")
+    .trim();
+  if (ttsText) {
+    urls.push(`/api/tts?${new URLSearchParams({ lang: "ja", text: ttsText }).toString()}`);
+  }
+  return [...new Set(urls)];
+}
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -87,6 +134,70 @@ function buildQuestions(vocab: LearningVocabEntry[], count = 20): Question[] {
   });
 }
 
+const CONFETTI_COLORS = [
+  "rgb(var(--fp-gold-bright))",
+  "rgb(var(--fp-accent))",
+  "rgb(var(--fp-success))",
+  "#ffffff",
+  "rgb(var(--fp-gold))",
+];
+
+// Ledakan kertas kecil saat jawaban benar / sesi selesai.
+function Confetti({ seed = 1, count = 22 }: { seed?: number; count?: number }) {
+  return (
+    <span className="lvk-burst" aria-hidden="true">
+      {Array.from({ length: count }, (_, i) => {
+        const angle = (i / count) * Math.PI * 2 + (seed % 7) * 0.35;
+        const dist = 90 + ((i * 47 + seed * 17) % 85);
+        const tx = Math.cos(angle) * dist;
+        const ty = Math.sin(angle) * dist - 24;
+        return (
+          <span
+            key={i}
+            className="lvk-confetti"
+            style={
+              {
+                "--tx": `${tx.toFixed(0)}px`,
+                "--ty": `${ty.toFixed(0)}px`,
+                "--rot": `${((i * 53 + seed * 29) % 360) - 180}deg`,
+                "--w": `${6 + (i % 3) * 2}px`,
+                "--h": `${9 + (i % 4) * 3}px`,
+                "--c": CONFETTI_COLORS[i % CONFETTI_COLORS.length],
+                "--dur": `${(0.9 + (i % 4) * 0.12).toFixed(2)}s`,
+                "--delay": `${(i % 3) * 0.03}s`,
+              } as CSSProperties
+            }
+          />
+        );
+      })}
+    </span>
+  );
+}
+
+function StatChip({
+  label,
+  value,
+  icon,
+  color,
+}: {
+  label: string;
+  value: number;
+  icon: ReactNode;
+  color: string;
+}) {
+  return (
+    <div className="lvk-chip rounded-2xl border border-[rgb(var(--fp-gold)/0.22)] bg-[rgb(var(--fp-card-raised)/0.72)] px-3 py-2.5 backdrop-blur-xl">
+      <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[rgb(var(--fp-muted))]">
+        {icon}
+        {label}
+      </div>
+      <div className="mt-1 text-xl font-black tabular-nums" style={{ color }}>
+        {value}
+      </div>
+    </div>
+  );
+}
+
 export default function LatihanKosakataPage() {
   const [vocab, setVocab] = useState<LearningVocabEntry[]>([]);
   const [questions, setQuestions] = useState<Question[]>([]);
@@ -95,9 +206,16 @@ export default function LatihanKosakataPage() {
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
+  const [wrongAnswers, setWrongAnswers] = useState<{ vocab: LearningVocabEntry; picked: string }[]>([]);
   const [loading, setLoading] = useState(true);
   const [finished, setFinished] = useState(false);
+  const [playing, setPlaying] = useState(false);
+  const [burst, setBurst] = useState(0);
+  const [shownPct, setShownPct] = useState(0);
+  const [ringOn, setRingOn] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const playId = useRef(0);
+  const burstTimer = useRef<number | null>(null);
 
   useEffect(() => {
     try {
@@ -110,31 +228,94 @@ export default function LatihanKosakataPage() {
     setLoading(false);
   }, []);
 
+  // Bersihkan audio saat halaman ditutup.
+  useEffect(() => {
+    return () => {
+      playId.current += 1;
+      if (audioRef.current) audioRef.current.pause();
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      if (burstTimer.current) window.clearTimeout(burstTimer.current);
+    };
+  }, []);
+
   const current = questions[index];
 
-  const playAudio = (v: LearningVocabEntry) => {
-    const key = JSON.stringify([v.kanji, v.kana]);
-    const url = AUDIO_INDEX[key];
+  const stopAudio = () => {
+    playId.current += 1;
     if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current = null;
     }
-    if (url) {
-      const audio = new Audio(url);
-      audioRef.current = audio;
-      audio.play().catch(() => speakFallback(v.kana));
-    } else {
-      speakFallback(v.kana);
-    }
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    setPlaying(false);
   };
 
-  const speakFallback = (text: string) => {
-    if (!("speechSynthesis" in window)) return;
+  // Cadangan terakhir: suara bawaan browser, hanya jika TTS server juga gagal.
+  const speakFallback = (text: string, id: number) => {
+    if (playId.current !== id) return;
+    if (!("speechSynthesis" in window)) {
+      setPlaying(false);
+      return;
+    }
     const u = new SpeechSynthesisUtterance(text);
     u.lang = "ja-JP";
     u.rate = 0.9;
     window.speechSynthesis.cancel();
+    u.onstart = () => {
+      if (playId.current === id) setPlaying(true);
+    };
+    u.onend = () => {
+      if (playId.current === id) setPlaying(false);
+    };
+    u.onerror = () => {
+      if (playId.current === id) setPlaying(false);
+    };
     window.speechSynthesis.speak(u);
+  };
+
+  const playAudio = (v: LearningVocabEntry) => {
+    if (playing) {
+      stopAudio();
+      return;
+    }
+    stopAudio();
+    const id = playId.current;
+    const candidates = getAudioCandidates(v);
+    if (candidates.length === 0) return;
+    setPlaying(true);
+    let done = false;
+    const tryAt = (i: number) => {
+      if (done || playId.current !== id) return;
+      if (i >= candidates.length) {
+        done = true;
+        speakFallback(v.kana || v.kanji, id);
+        return;
+      }
+      const audio = new Audio(candidates[i]);
+      audioRef.current = audio;
+      let advanced = false;
+      const next = () => {
+        if (advanced || done || playId.current !== id) return;
+        advanced = true;
+        if (audioRef.current === audio) audioRef.current = null;
+        tryAt(i + 1);
+      };
+      audio.addEventListener(
+        "ended",
+        () => {
+          if (done) return;
+          done = true;
+          if (audioRef.current === audio) {
+            audioRef.current = null;
+            setPlaying(false);
+          }
+        },
+        { once: true }
+      );
+      audio.addEventListener("error", next, { once: true });
+      audio.play().catch(next);
+    };
+    tryAt(0);
   };
 
   const handleSelect = (i: number) => {
@@ -148,181 +329,485 @@ export default function LatihanKosakataPage() {
         setBestStreak((b) => Math.max(b, next));
         return next;
       });
+      setBurst((b) => b + 1);
+      if (burstTimer.current) window.clearTimeout(burstTimer.current);
+      burstTimer.current = window.setTimeout(() => setBurst(0), 1500);
     } else {
       setStreak(0);
+      setWrongAnswers((list) => [...list, { vocab: current.vocab, picked: current.choices[i] }]);
     }
   };
 
   const handleNext = () => {
+    stopAudio();
     if (index + 1 >= questions.length) {
       setFinished(true);
       return;
     }
     setIndex((i) => i + 1);
     setSelected(null);
+    setBurst(0);
   };
 
   const handleRestart = () => {
+    stopAudio();
     setQuestions(buildQuestions(vocab));
     setIndex(0);
     setSelected(null);
     setScore(0);
     setStreak(0);
     setBestStreak(0);
+    setWrongAnswers([]);
+    setBurst(0);
     setFinished(false);
+  };
+
+  // Persen hasil dihitung naik saat layar selesai tampil.
+  useEffect(() => {
+    if (!finished || questions.length === 0) {
+      setShownPct(0);
+      setRingOn(false);
+      return;
+    }
+    const pct = Math.round((score / questions.length) * 100);
+    const reduce =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) {
+      setShownPct(pct);
+      setRingOn(true);
+      return;
+    }
+    let raf = 0;
+    const start = performance.now();
+    const duration = 900;
+    const tick = (now: number) => {
+      const p = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      setShownPct(Math.round(pct * eased));
+      if (p < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    const timer = window.setTimeout(() => setRingOn(true), 80);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.clearTimeout(timer);
+    };
+  }, [finished, score, questions.length]);
+
+  // Pintasan papan tombol: 1-4 memilih jawaban, Enter untuk lanjut.
+  useEffect(() => {
+    if (loading || finished || !current) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.repeat || event.metaKey || event.ctrlKey || event.altKey) return;
+      const target = event.target as HTMLElement | null;
+      if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA")) return;
+      if (selected === null) {
+        const num = Number(event.key);
+        if (num >= 1 && num <= current.choices.length) {
+          event.preventDefault();
+          handleSelect(num - 1);
+        }
+      } else if (event.key === "Enter") {
+        event.preventDefault();
+        handleNext();
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [loading, finished, current, selected, index, questions.length]);
+
+  const handleCardMove = (event: ReactPointerEvent<HTMLDivElement>) => {
+    if (event.pointerType === "touch") return;
+    const el = event.currentTarget;
+    const rect = el.getBoundingClientRect();
+    const px = (event.clientX - rect.left) / rect.width;
+    const py = (event.clientY - rect.top) / rect.height;
+    el.style.setProperty("--rx", `${((0.5 - py) * 4).toFixed(2)}deg`);
+    el.style.setProperty("--ry", `${((px - 0.5) * 4).toFixed(2)}deg`);
+    el.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+    el.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+  };
+
+  const handleCardLeave = (event: ReactPointerEvent<HTMLDivElement>) => {
+    const el = event.currentTarget;
+    el.style.removeProperty("--rx");
+    el.style.removeProperty("--ry");
+  };
+
+  const handleChoiceMove = (event: ReactPointerEvent<HTMLButtonElement>) => {
+    if (event.pointerType === "touch") return;
+    const el = event.currentTarget;
+    const rect = el.getBoundingClientRect();
+    const px = (event.clientX - rect.left) / rect.width;
+    const py = (event.clientY - rect.top) / rect.height;
+    el.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+    el.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
   };
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-text))]">
-        <div className="animate-pulse text-lg font-bold">Memuat kosakata...</div>
+      <div className="lvk-page mx-auto max-w-3xl space-y-5 pb-28 md:pb-12">
+        <BackButton label="Beranda" href="/" />
+        <div className="h-48 animate-pulse rounded-[30px] border border-[rgb(var(--fp-gold)/0.2)] bg-[rgb(var(--fp-card)/0.65)]" />
+        <div className="h-[420px] animate-pulse rounded-[30px] border border-[rgb(var(--fp-gold)/0.2)] bg-[rgb(var(--fp-card)/0.65)]" />
       </div>
     );
   }
 
   if (vocab.length < 4) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center gap-4 bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-text))] p-6 text-center">
-        <h1 className="text-2xl font-black">Latihan Kosakata</h1>
-        <p className="text-[rgb(var(--fp-dim))] max-w-md">
-          Belum cukup kosakata terbuka. Selesaikan bab pertama di halaman Belajar untuk mulai latihan.
-        </p>
-        <Link href="/belajar" className="rounded-full bg-[rgb(var(--fp-gold))] px-5 py-2 font-bold text-black">
-          Ke Belajar
-        </Link>
+      <div className="lvk-page relative mx-auto flex min-h-[60vh] max-w-3xl items-center justify-center pb-28 md:pb-12">
+        <BackButton label="Beranda" href="/" />
+        <div className="lvk-rise relative w-full max-w-md overflow-hidden rounded-[30px] border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card)/0.8)] p-8 text-center shadow-2xl backdrop-blur-2xl">
+          <span aria-hidden className="lvk-blob -right-16 -top-16 h-44 w-44 bg-[rgb(var(--fp-accent)/0.25)]" />
+          <div className="relative z-10">
+            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-[rgb(var(--fp-gold)/0.16)] text-[rgb(var(--fp-gold-bright))]">
+              <BookOpen size={30} />
+            </div>
+            <h1 className="lvk-title mt-5 text-2xl font-black">Latihan Kosakata</h1>
+            <p className="mt-2 text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
+              Belum cukup kosakata terbuka. Selesaikan bab pertama di halaman Belajar untuk mulai latihan.
+            </p>
+            <Link
+              href="/belajar"
+              className="lvk-next mt-6 inline-flex items-center gap-2 rounded-full px-6 py-2.5 text-sm font-black text-[rgb(var(--fp-bg))]"
+            >
+              Ke Belajar <ArrowRight size={16} />
+            </Link>
+          </div>
+        </div>
       </div>
     );
   }
 
   if (finished) {
     const pct = Math.round((score / questions.length) * 100);
+    const wrong = questions.length - score;
+    const ringLength = 2 * Math.PI * 52;
+    const title =
+      pct >= 90
+        ? "Luar biasa!"
+        : pct >= 70
+          ? "Bagus, terus berlatih!"
+          : pct >= 50
+            ? "Lumayan, ayo ulangi"
+            : "Jangan menyerah!";
+
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center gap-6 bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-text))] p-6 text-center">
-        <Trophy size={64} className="text-[rgb(var(--fp-gold))]" />
-        <h1 className="text-3xl font-black">Sesi Selesai!</h1>
-        <div className="text-5xl font-black text-[rgb(var(--fp-gold))]">{pct}%</div>
-        <p className="text-[rgb(var(--fp-dim))]">
-          Benar {score} dari {questions.length} • Streak terbaik {bestStreak}
-        </p>
-        <div className="flex gap-3">
-          <button
-            onClick={handleRestart}
-            className="rounded-full bg-[rgb(var(--fp-gold))] px-5 py-2 font-bold text-black flex items-center gap-2 transition hover:scale-105 active:scale-95"
-          >
-            <RotateCcw size={16} /> Ulangi
-          </button>
+      <div className="lvk-page relative mx-auto max-w-3xl pb-28 md:pb-12">
+        <BackButton label="Beranda" href="/" />
+        <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+          <span className="lvk-blob -left-16 -top-16 h-64 w-64 bg-[rgb(var(--fp-gold)/0.2)]" />
+          <span className="lvk-blob -bottom-20 -right-12 h-64 w-64 bg-[rgb(var(--fp-accent)/0.22)]" style={{ animationDelay: "-5s" }} />
+        </div>
+
+        <div className="lvk-rise relative overflow-hidden rounded-[32px] border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-card)/0.78)] p-6 text-center shadow-2xl backdrop-blur-2xl md:p-10">
+          {pct >= 60 && <Confetti seed={3} count={34} />}
+          <div className="relative z-10">
+            <p className="flex items-center justify-center gap-2 text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">
+              <span aria-hidden className="lvk-dot inline-block h-1.5 w-1.5 rounded-full bg-[rgb(var(--fp-gold-bright))]" />
+              SESI SELESAI
+            </p>
+
+            <div className="lvk-ring relative mx-auto mt-5 h-44 w-44">
+              <svg viewBox="0 0 120 120" className="h-full w-full -rotate-90 overflow-visible">
+                <defs>
+                  <linearGradient id="lvk-ring-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" style={{ stopColor: "rgb(var(--fp-gold-bright))" }} />
+                    <stop offset="55%" style={{ stopColor: "rgb(var(--fp-gold))" }} />
+                    <stop offset="100%" style={{ stopColor: "rgb(var(--fp-accent))" }} />
+                  </linearGradient>
+                </defs>
+                <circle cx="60" cy="60" r="52" fill="none" stroke="rgb(var(--fp-line)/0.12)" strokeWidth="9" />
+                <circle
+                  cx="60"
+                  cy="60"
+                  r="52"
+                  fill="none"
+                  stroke="url(#lvk-ring-grad)"
+                  strokeWidth="9"
+                  strokeLinecap="round"
+                  strokeDasharray={ringLength}
+                  strokeDashoffset={ringLength * (1 - (ringOn ? pct : 0) / 100)}
+                  style={{ filter: "drop-shadow(0 0 10px rgb(var(--fp-gold)/0.45))" }}
+                />
+              </svg>
+              <div className="absolute inset-0 flex flex-col items-center justify-center">
+                <span className="text-4xl font-black tabular-nums text-[rgb(var(--fp-text))]">{shownPct}%</span>
+                <span className="mt-1 text-[10px] font-bold uppercase tracking-[0.2em] text-[rgb(var(--fp-muted))]">Skor</span>
+              </div>
+            </div>
+
+            <h1 className="mt-5 text-2xl font-black text-[rgb(var(--fp-text))] md:text-3xl">{title}</h1>
+            <p className="mt-1.5 text-sm text-[rgb(var(--fp-muted))]">
+              Benar {score} dari {questions.length} soal
+            </p>
+
+            <div className="mx-auto mt-6 grid max-w-md grid-cols-3 gap-2.5">
+              <StatChip label="Benar" value={score} icon={<Check size={13} />} color="rgb(var(--fp-success))" />
+              <StatChip label="Salah" value={wrong} icon={<X size={13} />} color="rgb(244 63 94)" />
+              <StatChip label="Streak" value={bestStreak} icon={<Flame size={13} />} color="rgb(var(--fp-gold-bright))" />
+            </div>
+
+            {wrongAnswers.length > 0 && (
+              <div className="mx-auto mt-6 max-w-lg rounded-2xl border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-card-deep)/0.6)] p-4 text-left">
+                <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[rgb(var(--fp-muted))]">
+                  Perlu diulang
+                </p>
+                <div className="mt-3 grid gap-2 sm:grid-cols-2">
+                  {wrongAnswers.slice(0, 6).map((w, i) => (
+                    <div
+                      key={`${w.vocab.kanji}-${w.vocab.kana}-${i}`}
+                      className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 rounded-xl border border-[rgb(var(--fp-line)/0.08)] bg-[rgb(var(--fp-card-raised)/0.5)] px-3 py-2"
+                    >
+                      <span className="font-mincho font-bold text-[rgb(var(--fp-gold-pale))]">
+                        {w.vocab.kanji || w.vocab.kana}
+                      </span>
+                      {w.vocab.kanji && w.vocab.kanji !== w.vocab.kana && (
+                        <span className="text-xs text-[rgb(var(--fp-dim))]">{w.vocab.kana}</span>
+                      )}
+                      <span className="ml-auto text-right text-xs text-[rgb(var(--fp-text))]">{w.vocab.meaning}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={handleRestart}
+                className="lvk-next inline-flex items-center gap-2 rounded-full px-6 py-2.5 text-sm font-black text-[rgb(var(--fp-bg))]"
+              >
+                <RotateCcw size={16} /> Ulangi
+              </button>
+              <Link
+                href="/kosakata"
+                className="inline-flex items-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-card-raised)/0.7)] px-6 py-2.5 text-sm font-bold text-[rgb(var(--fp-gold-bright))] transition hover:-translate-y-0.5 hover:border-[rgb(var(--fp-gold-bright)/0.7)]"
+              >
+                <BookOpen size={16} /> Lihat Kosakata
+              </Link>
+            </div>
+          </div>
         </div>
       </div>
     );
   }
 
   const progressPct = ((index + (selected !== null ? 1 : 0)) / questions.length) * 100;
+  const answeredCorrect = selected !== null && selected === current.correctIndex;
+  const showReading = current.vocab.kanji && current.vocab.kanji !== current.vocab.kana;
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-text))] p-4 md:p-8">
-      <style>{`
-        @keyframes lvk-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
-        @keyframes lvk-pop { 0% { transform: scale(.92); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
-        @keyframes lvk-shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
-        @keyframes lvk-glow { 0%,100% { box-shadow: 0 0 0 0 rgba(214,173,79,.35); } 50% { box-shadow: 0 0 24px 6px rgba(214,173,79,.18); } }
-        @keyframes lvk-slide { 0% { opacity: 0; transform: translateY(18px) scale(.97); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
-        @keyframes lvk-correct { 0% { transform: scale(1); } 40% { transform: scale(1.06); } 100% { transform: scale(1); } }
-        @keyframes lvk-flame { 0%,100% { transform: scale(1); } 50% { transform: scale(1.25); } }
-        @keyframes lvk-pulse { 0% { box-shadow: 0 0 0 0 rgba(214,173,79,.5); } 70% { box-shadow: 0 0 0 10px rgba(214,173,79,0); } 100% { box-shadow: 0 0 0 0 rgba(214,173,79,0); } }
-        .lvk-blob { animation: lvk-float 6s ease-in-out infinite; }
-        .lvk-card { animation: lvk-pop .4s cubic-bezier(.22,1,.36,1) both; }
-        .lvk-slide { animation: lvk-slide .45s cubic-bezier(.22,1,.36,1) both; }
-        .lvk-shake { animation: lvk-shake .35s ease-in-out; }
-        .lvk-glow { animation: lvk-glow 2.4s ease-in-out infinite; }
-        .lvk-correct { animation: lvk-correct .35s ease-out; }
-        .lvk-flame { animation: lvk-flame .9s ease-in-out infinite; }
-        .lvk-audio:active { animation: lvk-pulse .5s ease-out; }
-        @media (prefers-reduced-motion: reduce) {
-          .lvk-blob, .lvk-card, .lvk-slide, .lvk-shake, .lvk-glow, .lvk-correct, .lvk-flame, .lvk-audio { animation: none !important; }
-        }
-      `}</style>
-      <div className="pointer-events-none absolute -top-24 -left-24 h-72 w-72 rounded-full bg-[rgb(var(--fp-gold)/0.18)] blur-3xl lvk-blob" />
-      <div className="pointer-events-none absolute top-1/3 -right-24 h-80 w-80 rounded-full bg-[rgb(var(--fp-accent)/0.16)] blur-3xl lvk-blob" style={{ animationDelay: "1.2s" }} />
-      <div className="pointer-events-none absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-[rgb(var(--fp-gold-bright)/0.12)] blur-3xl lvk-blob" style={{ animationDelay: "2.4s" }} />
-      <div className="relative mx-auto max-w-2xl">
-        <div className="mb-6 flex items-center justify-end gap-4 text-sm font-bold">
-          <span className={`flex items-center gap-1 text-[rgb(var(--fp-gold))] ${streak >= 3 ? "lvk-flame" : ""}`}>
-            <Flame size={16} /> {streak}
-            {streak >= 3 && <Sparkles size={14} className="text-[rgb(var(--fp-gold-bright))]" />}
-          </span>
-          <span className="tabular-nums">
-            {score}/{questions.length}
-          </span>
-        </div>
+    <div className="lvk-page relative mx-auto max-w-3xl pb-28 md:pb-12">
+      <BackButton label="Beranda" href="/" />
+      <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+        <span className="lvk-blob -left-20 -top-24 h-64 w-64 bg-[rgb(var(--fp-gold)/0.18)]" />
+        <span className="lvk-blob -right-16 top-40 h-72 w-72 bg-[rgb(var(--fp-accent)/0.18)]" style={{ animationDelay: "-4s" }} />
+      </div>
 
-        <div className="mb-6 h-2 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-card-deep))]">
-          <div
-            className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-gold-bright))] via-[rgb(var(--fp-gold))] to-[rgb(var(--fp-accent))] transition-all duration-500"
-            style={{ width: `${progressPct}%` }}
-          />
-        </div>
-
-        <div key={index} className="lvk-card lvk-slide lvk-glow rounded-3xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card)/0.85)] p-6 md:p-8 shadow-2xl backdrop-blur-xl">
-          <div className="mb-6 text-center">
-            <p className="text-xs font-black tracking-[0.25em] text-[rgb(var(--fp-gold))] mb-2">
-              SOAL {index + 1} / {questions.length}
-            </p>
-            <div className="flex items-center justify-center gap-3">
-              <h2 className="text-4xl md:text-5xl font-black font-mincho">{current.vocab.kanji}</h2>
-              <button
-                type="button"
-                onClick={() => playAudio(current.vocab)}
-                className="lvk-audio flex h-11 w-11 items-center justify-center rounded-full border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] hover:bg-[rgb(var(--fp-gold))] hover:text-black transition hover:scale-110 active:scale-95"
-                aria-label="Dengar pengucapan"
-              >
-                <Volume2 size={18} />
-              </button>
-            </div>
-            <p className="mt-2 text-sm text-[rgb(var(--fp-dim))]">
-              {current.vocab.kana} • {current.vocab.romaji}
-            </p>
+      <header
+        className="lvk-rise relative isolate overflow-hidden rounded-[30px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-8"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.18), transparent 38%), radial-gradient(circle at 6% 110%, rgb(var(--fp-gold-bright) / 0.1), transparent 44%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 70%)",
+        }}
+      >
+        <span aria-hidden="true" className="lvk-blob -right-16 -top-20 h-56 w-56 bg-[rgb(var(--fp-accent)/0.28)]" />
+        <span aria-hidden="true" className="lvk-blob -bottom-24 -left-10 h-52 w-52 bg-[rgb(var(--fp-gold-bright)/0.18)]" style={{ animationDelay: "-6s" }} />
+        <div className="relative z-10">
+          <p className="flex items-center gap-2 text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">
+            <span aria-hidden="true" className="lvk-dot inline-block h-1.5 w-1.5 rounded-full bg-[rgb(var(--fp-gold-bright))]" />
+            FUDE • LATIHAN KOSAKATA
+          </p>
+          <h1 className="lvk-title mt-2 text-3xl font-black leading-tight md:text-4xl">Latihan Kosakata</h1>
+          <p className="mt-2 max-w-xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
+            Tebak arti kosakata dari bab yang sudah terbuka. Pilih jawaban, jaga streak, dan dengar pengucapannya.
+          </p>
+          <div className="mt-5 grid max-w-md grid-cols-3 gap-2.5">
+            <StatChip label="Benar" value={score} icon={<Check size={13} />} color="rgb(var(--fp-success))" />
+            <StatChip label="Streak" value={streak} icon={<Flame size={13} className={streak >= 3 ? "lvk-flame" : ""} />} color="rgb(var(--fp-accent))" />
+            <StatChip label="Terbaik" value={bestStreak} icon={<Trophy size={13} />} color="rgb(var(--fp-gold-bright))" />
           </div>
+        </div>
+      </header>
 
-          <div className="grid grid-cols-1 gap-3">
-            {current.choices.map((choice, i) => {
-              const isCorrect = i === current.correctIndex;
-              const isSelected = i === selected;
-              let cls =
-                "w-full rounded-2xl border px-4 py-3 text-left font-semibold transition-all duration-200 ";
-              if (selected === null) {
-                cls += "border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card-raised))] hover:border-[rgb(var(--fp-gold))] hover:scale-[1.02] active:scale-[0.99]";
-              } else if (isCorrect) {
-                cls += "border-emerald-500 bg-emerald-500/20 text-emerald-200 scale-[1.01] lvk-correct";
-              } else if (isSelected) {
-                cls += "border-rose-500 bg-rose-500/20 text-rose-200 lvk-shake";
-              } else {
-                cls += "border-[rgb(var(--fp-gold)/0.15)] bg-[rgb(var(--fp-card-deep))] opacity-60";
-              }
-              return (
+      <div className="relative mt-5">
+        <span aria-hidden="true" className="lvk-halo" />
+        <div
+          key={index}
+          className="lvk-card relative overflow-hidden rounded-[30px] border border-[rgb(var(--fp-gold)/0.32)] bg-[rgb(var(--fp-card)/0.78)] p-4 shadow-2xl backdrop-blur-2xl md:p-7"
+          onPointerMove={handleCardMove}
+          onPointerLeave={handleCardLeave}
+        >
+          <span aria-hidden="true" className="lvk-spot" />
+          {burst > 0 && <Confetti seed={burst} />}
+
+          <div className="relative z-10">
+            <div className="mb-2.5 flex items-center justify-between gap-3">
+              <p className="flex items-center gap-2 text-[10px] font-bold tracking-[0.22em] text-[rgb(var(--fp-gold))]">
+                <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-[rgb(var(--fp-gold-bright))] px-1.5 text-[10px] font-black leading-none text-[rgb(var(--fp-bg))]">
+                  {index + 1}
+                </span>
+                SOAL {index + 1} / {questions.length}
+              </p>
+              <span className="text-[11px] font-bold tabular-nums text-[rgb(var(--fp-muted))]">
+                {Math.round(progressPct)}%
+              </span>
+            </div>
+
+            <div className="mb-5 h-1.5 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-card-deep))]">
+              <div className="lvk-progress-fill h-full rounded-full" style={{ width: `${progressPct}%` }} />
+            </div>
+
+            <div className="lvk-prompt relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-line)/0.08)] px-4 py-6 text-center md:py-8">
+              <span aria-hidden="true" className="lvk-watermark font-mincho">
+                {current.vocab.kanji || "語"}
+              </span>
+              <div className="relative z-10">
+                <p className="flex items-center justify-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.24em] text-[rgb(var(--fp-muted))]">
+                  <Sparkles size={12} className="text-[rgb(var(--fp-gold-bright))]" />
+                  Apa arti kata ini?
+                </p>
+                <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-3">
+                  <h2 className="lvk-kanji font-mincho text-5xl font-black leading-none md:text-6xl">
+                    {current.vocab.kanji || current.vocab.kana}
+                  </h2>
+                  <button
+                    type="button"
+                    onClick={() => playAudio(current.vocab)}
+                    aria-label={playing ? "Hentikan pengucapan" : "Dengar pengucapan"}
+                    className={`lvk-audio flex h-12 w-12 items-center justify-center rounded-full border border-[rgb(var(--fp-gold)/0.45)] ${
+                      playing
+                        ? "bg-[rgb(var(--fp-gold-bright))] text-[rgb(var(--fp-bg))]"
+                        : "bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-gold-bright))]"
+                    }`}
+                  >
+                    {playing ? (
+                      <span className="lvk-eq" aria-hidden="true">
+                        <span />
+                        <span />
+                        <span />
+                        <span />
+                      </span>
+                    ) : (
+                      <Volume2 size={20} />
+                    )}
+                  </button>
+                </div>
+                {(showReading || current.vocab.romaji) && (
+                  <p className="mt-3 text-sm text-[rgb(var(--fp-dim))]">
+                    {showReading
+                      ? `${current.vocab.kana}${current.vocab.romaji ? ` • ${current.vocab.romaji}` : ""}`
+                      : current.vocab.romaji}
+                  </p>
+                )}
+              </div>
+            </div>
+
+            <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+              {current.choices.map((choice, i) => {
+                const isCorrect = i === current.correctIndex;
+                const isSelected = i === selected;
+                const answered = selected !== null;
+                const stateCls = !answered
+                  ? ""
+                  : isCorrect
+                    ? "lvk-choice--correct"
+                    : isSelected
+                      ? "lvk-choice--wrong"
+                      : "lvk-choice--dim";
+                return (
+                  <button
+                    key={i}
+                    type="button"
+                    onClick={() => handleSelect(i)}
+                    onPointerMove={handleChoiceMove}
+                    disabled={answered}
+                    className={`lvk-choice flex min-h-[58px] items-center gap-3 rounded-2xl border border-[rgb(var(--fp-gold)/0.26)] bg-[rgb(var(--fp-card-raised)/0.82)] px-4 py-3 text-left text-[15px] font-semibold text-[rgb(var(--fp-text))] disabled:cursor-default ${stateCls}`}
+                    style={{ animationDelay: !answered ? `${i * 60}ms` : undefined }}
+                  >
+                    <span aria-hidden="true" className="lvk-choice__spot" />
+                    <span aria-hidden="true" className="lvk-choice__sheen" />
+                    <span aria-hidden="true" className="lvk-choice__key">
+                      {String.fromCharCode(65 + i)}
+                    </span>
+                    <span className="relative z-10 flex-1">{choice}</span>
+                    {answered && isCorrect && (
+                      <Check size={18} className="relative z-10 shrink-0 text-[rgb(var(--fp-success))]" />
+                    )}
+                    {answered && isSelected && !isCorrect && (
+                      <X size={18} className="relative z-10 shrink-0 text-rose-400" />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+
+            {selected !== null && (
+              <div
+                className={`lvk-feedback mt-4 flex flex-col gap-3 rounded-2xl border px-4 py-3.5 sm:flex-row sm:items-center ${
+                  answeredCorrect ? "lvk-feedback--correct" : "lvk-feedback--wrong"
+                }`}
+              >
+                <div className="flex items-start gap-3">
+                  <span
+                    className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full ${
+                      answeredCorrect ? "bg-[rgb(var(--fp-success))] text-[rgb(var(--fp-bg))]" : "bg-rose-500 text-white"
+                    }`}
+                  >
+                    {answeredCorrect ? <Check size={16} /> : <X size={16} />}
+                  </span>
+                  <div>
+                    <p className="font-bold text-[rgb(var(--fp-text))]">
+                      {answeredCorrect ? "Benar!" : "Belum tepat"}
+                    </p>
+                    <p className="mt-0.5 text-sm text-[rgb(var(--fp-muted))]">
+                      {answeredCorrect ? (
+                        <>
+                          <span className="font-mincho text-[rgb(var(--fp-gold-pale))]">
+                            {current.vocab.kanji || current.vocab.kana}
+                          </span>{" "}
+                          berarti {current.vocab.meaning}.
+                        </>
+                      ) : (
+                        <>
+                          Jawaban benar:{" "}
+                          <b className="text-[rgb(var(--fp-text))]">{current.choices[current.correctIndex]}</b>.
+                        </>
+                      )}
+                    </p>
+                  </div>
+                </div>
                 <button
-                  key={i}
                   type="button"
-                  onClick={() => handleSelect(i)}
-                  disabled={selected !== null}
-                  className={cls}
+                  onClick={handleNext}
+                  className="lvk-next ml-auto inline-flex shrink-0 items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-black text-[rgb(var(--fp-bg))]"
                 >
-                  {choice}
+                  {index + 1 >= questions.length ? "Lihat Hasil" : "Lanjut"}
+                  <ArrowRight size={16} />
                 </button>
-              );
-            })}
-          </div>
+              </div>
+            )}
 
-          {selected !== null && (
-            <div className="mt-6 flex justify-end">
-              <button
-                type="button"
-                onClick={handleNext}
-                className="rounded-full bg-[rgb(var(--fp-gold))] px-6 py-2 font-bold text-black transition hover:scale-105"
-              >
-                {index + 1 >= questions.length ? "Lihat Hasil" : "Lanjut"}
-              </button>
-            </div>
-          )}
+            <p className="mt-4 hidden text-center text-[11px] text-[rgb(var(--fp-dim))] sm:block">
+              Tekan{" "}
+              <kbd className="rounded-md border border-[rgb(var(--fp-line)/0.18)] bg-[rgb(var(--fp-card-raised))] px-1.5 py-0.5 font-bold text-[rgb(var(--fp-muted))]">
+                1
+              </kbd>
+              –
+              <kbd className="rounded-md border border-[rgb(var(--fp-line)/0.18)] bg-[rgb(var(--fp-card-raised))] px-1.5 py-0.5 font-bold text-[rgb(var(--fp-muted))]">
+                4
+              </kbd>{" "}
+              untuk memilih,{" "}
+              <kbd className="rounded-md border border-[rgb(var(--fp-line)/0.18)] bg-[rgb(var(--fp-card-raised))] px-1.5 py-0.5 font-bold text-[rgb(var(--fp-muted))]">
+                Enter
+              </kbd>{" "}
+              untuk lanjut
+            </p>
+          </div>
         </div>
       </div>
     </div>

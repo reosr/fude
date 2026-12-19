@@ -38,9 +38,8 @@ export const TOKEN_UPDATED_EVENT = "fude-token-updated";
 // ECONOMY CONFIGURATION
 // =====================================================
 
-// Token economy is paused while Fude focuses on its learning features.
-// Existing balances and ledgers remain untouched for a future RPG release.
-const TOKEN_ECONOMY_ENABLED = false;
+// Token economy diaktifkan untuk sistem Gacha dan reward game.
+const TOKEN_ECONOMY_ENABLED = true;
 
 // Level 1 membutuhkan 500 EXP.
 // Setiap level berikutnya membutuhkan tambahan 100 EXP.

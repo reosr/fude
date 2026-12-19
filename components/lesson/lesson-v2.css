@@ -219,6 +219,9 @@ button.lv2-vrow:active{background:rgba(214,173,79,.08)}
 /* kartu susun kalimat: sudut membulat, slot kosong bernuansa warna peran, zona sorot saat kartu melayang */
 .lv2-practice span[data-tile][data-role],.lv2-practice span[data-tile][data-mark]{border-radius:.75rem!important}
 .lv2-practice span[data-slot]{border-color:var(--sc,var(--line))!important;background:var(--sb,color-mix(in srgb,var(--ink) 3%,transparent))!important}
+/* Tema terang Akari: kartu kata & slot dibuat lebih gelap/pekat supaya teks terbaca jelas. */
+html[data-fude-theme="akari"] .lv2-practice span[data-tile][data-role]:not([data-mark]){color:color-mix(in srgb,var(--rc) 42%,#2a211f)!important;border-color:color-mix(in srgb,var(--rc) 58%,#4a3a36)!important;background-color:color-mix(in srgb,var(--rc) 20%,#fff9f3)!important;background-image:linear-gradient(180deg,color-mix(in srgb,var(--rc) 34%,#fff9f3),color-mix(in srgb,var(--rc) 14%,#fff9f3))!important}
+html[data-fude-theme="akari"] .lv2-practice span[data-slot]{border-color:color-mix(in srgb,var(--sc,#8a7a74) 65%,#5c4a45)!important;background:color-mix(in srgb,var(--sc,#8a7a74) 14%,#fff9f3)!important;color:color-mix(in srgb,var(--sc,#8a7a74) 55%,#3a2f2c)!important}
 .lv2-practice [data-over=true]{border-color:var(--gold)!important;border-style:solid!important;background:color-mix(in srgb,var(--gold) 10%,transparent)!important}
 
 /* ===== tabel, dialog, kosakata N3 ===== */

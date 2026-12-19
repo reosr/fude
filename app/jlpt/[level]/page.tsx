@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, type CSSProperties } from "react";
 import { useParams } from "next/navigation";
 import "../../profil/fude-profile-themes.css";
 import Link from "next/link";
@@ -223,10 +223,10 @@ export default function JLPTLevelPage() {
   ).length;
 
   return (
-    <div className="fude-jlpt-page relative max-w-4xl mx-auto space-y-6 pb-10">
+    <div className="fude-jlpt-page jlpt-page relative max-w-4xl mx-auto space-y-6 pb-10">
       {/* Header */}
-<header
-        className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
+      <header
+        className="jlpt-hero relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
         style={{
           backgroundImage:
             "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.16), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.09), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)",
@@ -234,7 +234,7 @@ export default function JLPTLevelPage() {
       >
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute -top-3 right-4 select-none font-serif text-[104px] leading-none text-[rgb(var(--fp-gold)/0.10)]"
+          className="jlpt-hero__mark pointer-events-none absolute -top-3 right-4 select-none font-serif text-[104px] leading-none text-[rgb(var(--fp-gold)/0.10)]"
         >
           {level}
         </span>
@@ -335,7 +335,8 @@ export default function JLPTLevelPage() {
               <Link
                 key={set.id}
                 href={`/jlpt/${level}/${set.id}`}
-                className="w-full block text-left bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-gold-dark)/0.4)] hover:border-[rgb(var(--fp-gold)/0.55)] hover:shadow-[0_18px_50px_rgba(0,0,0,0.35),0_0_34px_rgb(var(--fp-gold)/0.14)] rounded-[24px] p-6 transition-all duration-500 group"
+                style={{ "--i": index } as CSSProperties}
+                className="jlpt-set-card w-full block text-left bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-gold)/0.28)] rounded-[24px] p-6 transition-all duration-500 group"
               >
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                   <div className="flex-1">

@@ -1,0 +1,243 @@
+/* Latihan Soal JLPT: kartu level, kartu set, halaman soal, dan layar hasil.
+   Semua warna memakai token tema --fp-* supaya cocok dengan semua tema. */
+
+:root {
+  --jlpt-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Hero: kilau lembut dan angka/kanji latar yang mengapung. */
+.jlpt-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 32%, rgb(var(--fp-gold-bright) / 0.08) 46%, rgb(var(--fp-accent) / 0.09) 53%, transparent 68%);
+  background-size: 260% 100%;
+  animation: jlpt-sheen 9s ease-in-out infinite;
+}
+@keyframes jlpt-sheen {
+  0% { background-position: 130% 0; }
+  60%, 100% { background-position: -40% 0; }
+}
+.jlpt-hero__mark {
+  animation: jlpt-float 7s ease-in-out infinite;
+}
+@keyframes jlpt-float {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(-8px, 6px, 0); }
+}
+
+/* Kartu level dan kartu set: muncul bergantian, gaya kaca, terangkat saat disorot. */
+@keyframes jlpt-card-in {
+  from { opacity: 0; transform: translateY(16px) scale(0.985); }
+}
+.jlpt-level-card {
+  animation: jlpt-card-in 560ms var(--jlpt-ease) backwards;
+  animation-delay: calc(var(--i, 0) * 70ms);
+  box-shadow: 0 18px 46px -30px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgb(255 255 255 / 0.05);
+  transition: transform 300ms var(--jlpt-ease), border-color 260ms ease, box-shadow 320ms ease;
+}
+@media (hover: hover) {
+  .fude-jlpt-page a.jlpt-level-card:hover {
+    transform: translateY(-4px);
+    border-color: rgb(var(--fp-gold-bright) / 0.65);
+    box-shadow: 0 26px 50px -28px rgba(0, 0, 0, 0.78), 0 0 0 1px rgb(var(--fp-gold-bright) / 0.22);
+  }
+  .fude-jlpt-page a.jlpt-level-card:hover img {
+    transform: scale(1.06);
+  }
+}
+.jlpt-level-card:active {
+  transform: translateY(-1px) scale(0.992);
+}
+.jlpt-level-card img {
+  transition: transform 700ms var(--jlpt-ease), opacity 400ms ease;
+}
+.jlpt-level-card__bar {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgb(var(--fp-track) / 0.8);
+}
+.jlpt-level-card__fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgb(var(--fp-accent)), rgb(var(--fp-gold-bright)), rgb(var(--fp-accent)));
+  background-size: 220% 100%;
+  animation: jlpt-flow 3.4s linear infinite;
+  transition: width 600ms var(--jlpt-ease);
+}
+@keyframes jlpt-flow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: -200% 50%; }
+}
+
+.jlpt-set-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  animation: jlpt-card-in 560ms var(--jlpt-ease) backwards;
+  animation-delay: calc(var(--i, 0) * 65ms);
+  background-image:
+    radial-gradient(120% 130% at 100% 0%, rgb(var(--fp-gold-bright) / 0.08), transparent 55%),
+    linear-gradient(150deg, rgb(var(--fp-card-raised) / 0.82), rgb(var(--fp-card-deep) / 0.9)) !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 18px 46px -30px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgb(255 255 255 / 0.05);
+  transition: transform 300ms var(--jlpt-ease), border-color 260ms ease, box-shadow 320ms ease;
+}
+.jlpt-set-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(55% 80% at 100% 0%, rgb(var(--fp-accent) / 0.16), transparent 70%);
+  opacity: 0;
+  transition: opacity 320ms ease;
+}
+@media (hover: hover) {
+  .fude-jlpt-page a.jlpt-set-card:hover {
+    transform: translateY(-4px);
+    border-color: rgb(var(--fp-gold-bright) / 0.6);
+    box-shadow: 0 26px 50px -28px rgba(0, 0, 0, 0.75), 0 0 0 1px rgb(var(--fp-gold-bright) / 0.2);
+  }
+  a.jlpt-set-card:hover::before {
+    opacity: 1;
+  }
+}
+.jlpt-set-card:active {
+  transform: translateY(-1px) scale(0.994);
+}
+.jlpt-set-card .jlpt-set-card__pill {
+  border-radius: 10px;
+  border: 1px solid rgb(var(--fp-gold) / 0.18);
+  background: rgb(var(--fp-card-raised) / 0.8);
+}
+
+/* ===== Halaman soal ===== */
+.jlpt-opt {
+  transition: transform 200ms var(--jlpt-ease), border-color 220ms ease, background-color 220ms ease, box-shadow 260ms ease;
+}
+.jlpt-opt:not(:disabled):active {
+  transform: scale(0.985);
+}
+.jlpt-opt.is-selected {
+  animation: jlpt-pick 360ms var(--jlpt-ease);
+}
+@keyframes jlpt-pick {
+  0% { transform: scale(0.97); }
+  55% { transform: scale(1.015); }
+  100% { transform: scale(1); }
+}
+.jlpt-opt.is-selected > span:last-child,
+.jlpt-opt.is-selected > span:first-child {
+  animation: jlpt-pop 320ms var(--jlpt-ease);
+}
+@keyframes jlpt-pop {
+  0% { transform: scale(0.7); }
+  60% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}
+.jlpt-saved-chip {
+  animation: jlpt-fade-up 320ms var(--jlpt-ease);
+}
+@keyframes jlpt-fade-up {
+  from { opacity: 0; transform: translateY(4px); }
+}
+
+/* Pil timer berdenyut saat waktu tersisa <= 60 detik. */
+.jlpt-timer--warn {
+  background: rgb(var(--fp-accent) / 0.24) !important;
+  color: rgb(var(--fp-gold-pale)) !important;
+  box-shadow: 0 0 0 1px rgb(var(--fp-accent) / 0.55);
+  animation: jlpt-timer-pulse 1s ease-in-out infinite;
+}
+@keyframes jlpt-timer-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgb(var(--fp-accent) / 0.5); transform: scale(1); }
+  50% { box-shadow: 0 0 0 7px rgb(var(--fp-accent) / 0); transform: scale(1.045); }
+}
+.jlpt-timer--expired {
+  animation: jlpt-shake 480ms ease;
+}
+@keyframes jlpt-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-2px); }
+  80% { transform: translateX(2px); }
+}
+
+/* ===== Layar hasil ===== */
+.jlpt-result {
+  animation: jlpt-result-in 600ms var(--jlpt-ease) backwards;
+}
+@keyframes jlpt-result-in {
+  from { opacity: 0; transform: translateY(18px) scale(0.985); }
+}
+.jlpt-result--pass {
+  border-color: rgb(var(--fp-gold) / 0.55) !important;
+  box-shadow: 0 24px 64px -28px rgb(var(--fp-gold) / 0.5), inset 0 1px 0 rgb(255 255 255 / 0.05);
+}
+.jlpt-result--perfect {
+  border-color: rgb(var(--fp-gold-bright) / 0.7) !important;
+  box-shadow: 0 24px 64px -24px rgb(var(--fp-gold-bright) / 0.6), inset 0 1px 0 rgb(255 255 255 / 0.06);
+}
+.jlpt-result__trophy {
+  animation: jlpt-trophy 900ms var(--jlpt-ease) backwards;
+  filter: drop-shadow(0 10px 26px rgb(var(--fp-gold) / 0.45));
+}
+@keyframes jlpt-trophy {
+  0% { opacity: 0; transform: scale(0.5) rotate(-12deg); }
+  60% { opacity: 1; transform: scale(1.1) rotate(4deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+.jlpt-result-section {
+  animation: jlpt-card-in 500ms var(--jlpt-ease) backwards;
+  animation-delay: calc(var(--i, 0) * 90ms + 220ms);
+}
+.jlpt-result-section__fill {
+  animation: jlpt-bar-grow 900ms var(--jlpt-ease) backwards;
+  animation-delay: calc(var(--i, 0) * 90ms + 340ms);
+}
+@keyframes jlpt-bar-grow {
+  from { width: 0; }
+}
+
+/* ===== Pembahasan: umpan balik benar/salah ===== */
+.jlpt-review-card.is-correct {
+  animation: jlpt-pop 420ms var(--jlpt-ease) backwards;
+}
+.jlpt-review-card.is-wrong {
+  animation: jlpt-shake 420ms ease backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jlpt-hero::after,
+  .jlpt-hero__mark,
+  .jlpt-level-card,
+  .jlpt-level-card__fill,
+  .jlpt-set-card,
+  .jlpt-opt.is-selected,
+  .jlpt-opt.is-selected > span,
+  .jlpt-saved-chip,
+  .jlpt-timer--warn,
+  .jlpt-timer--expired,
+  .jlpt-result,
+  .jlpt-result__trophy,
+  .jlpt-result-section,
+  .jlpt-result-section__fill,
+  .jlpt-review-card {
+    animation: none !important;
+  }
+  .jlpt-level-card,
+  .jlpt-level-card img,
+  .jlpt-set-card,
+  .jlpt-opt {
+    transition: none !important;
+  }
+  .fude-jlpt-page a.jlpt-level-card:hover,
+  .fude-jlpt-page a.jlpt-set-card:hover,
+  .jlpt-opt:not(:disabled):active {
+    transform: none !important;
+  }
+}

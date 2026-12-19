@@ -1,0 +1,104 @@
+{
+    "api_base_url":  "http://127.0.0.1:8765",
+    "default_voice_role":  "default",
+    "voice_by_role":  {
+                          "child_female":  [
+                                               "child_female_a",
+                                               "child_female_b",
+                                               "child_female_c"
+                                           ],
+                          "child_male":  [
+                                             "child_male_a",
+                                             "child_male_b",
+                                             "child_male_c"
+                                         ],
+                          "teen_female":  [
+                                              "teen_female_a",
+                                              "teen_female_b",
+                                              "teen_female_c"
+                                          ],
+                          "teen_male":  [
+                                            "teen_male_a",
+                                            "teen_male_b",
+                                            "teen_male_c"
+                                        ],
+                          "adult_female":  [
+                                               "adult_female_a",
+                                               "adult_female_b",
+                                               "adult_female_c"
+                                           ],
+                          "adult_male":  [
+                                             "adult_male_a",
+                                             "adult_male_b",
+                                             "adult_male_c"
+                                         ],
+                          "elderly_female":  [
+                                                 "elderly_female_a",
+                                                 "elderly_female_b",
+                                                 "elderly_female_c"
+                                             ],
+                          "elderly_male":  [
+                                               "elderly_male_a",
+                                               "elderly_male_b",
+                                               "elderly_male_c"
+                                           ]
+                      },
+    "rotation":  {
+                     "mode":  "random_non_repeating",
+                     "scope":  "manifest_item",
+                     "assignment_file":  "audio-qwen-voice-assignments-n3.json"
+                 },
+    "mp3_bitrate":  "192k",
+    "timeout_seconds":  600,
+    "audio_processing":  {
+                             "silence_cleanup":  {
+                                                     "enabled":  true,
+                                                     "start_periods":  1,
+                                                     "start_duration":  0.05,
+                                                     "start_threshold_db":  -55,
+                                                     "start_silence":  0.05,
+                                                     "stop_periods":  -1,
+                                                     "stop_duration":  0.25,
+                                                     "stop_threshold_db":  -40,
+                                                     "stop_silence":  0.2
+                                                 },
+                             "speed_by_role":  {
+                                                   "teen_male":  1.12
+                                               }
+                         },
+    "fixed_voice_by_role":  {
+                                "default":  "fude_default_female",
+                                "speaker_yui":  "teen_female_a",
+                                "speaker_ana":  "teen_female_b",
+                                "speaker_tanaka":  "teen_male_a",
+                                "dlg_belanja-minimarket_5e97_54e1":  "adult_female_a",
+                                "dlg_belanja-minimarket_5ba2":  "teen_male_a",
+                                "dlg_hotel-akomodasi_30d5_30ed_30f3_30c8":  "teen_female_a",
+                                "dlg_hotel-akomodasi_304a_5ba2_69d8":  "teen_male_c",
+                                "dlg_kesehatan-keadaan-darurat_53d7_4ed8":  "adult_female_a",
+                                "dlg_kesehatan-keadaan-darurat_60a3_8005":  "teen_male_b",
+                                "dlg_kesehatan-keadaan-darurat_85ac_5264_5e2b":  "teen_male_c",
+                                "dlg_kesehatan-keadaan-darurat_3042_306a_305f":  "teen_female_b",
+                                "dlg_kesehatan-keadaan-darurat_901a_884c_4eba":  "teen_male_c",
+                                "dlg_person_30a2_30ad":  "teen_female_b",
+                                "dlg_person_59_61_6d_61_64_61":  "teen_male_c",
+                                "dlg_person_30df_30ab":  "teen_female_a",
+                                "dlg_person_30e6_30ad":  "teen_male_a",
+                                "dlg_person_30b1_30f3":  "teen_male_c",
+                                "dlg_pekerjaan-kantor_4e0a_53f8":  "teen_female_c",
+                                "dlg_pekerjaan-kantor_793e_54e1":  "teen_male_a",
+                                "dlg_pekerjaan-kantor_540c_50da":  "teen_male_c",
+                                "dlg_restoran-makanan_5e97_54e1":  "adult_female_b",
+                                "dlg_restoran-makanan_5ba2":  "teen_male_b",
+                                "dlg_sekolah-pendidikan_5b66_751f":  "teen_female_a",
+                                "dlg_sekolah-pendidikan_5148_751f":  "adult_female_c",
+                                "dlg_person_4f50_85e4":  "teen_female_a",
+                                "dlg_tempat-tinggal-sehari-hari_96a3_4eba":  "teen_male_b",
+                                "dlg_tempat-tinggal-sehari-hari_5165_5c45_8005":  "teen_female_b",
+                                "dlg_tempat-tinggal-sehari-hari_7ba1_7406_4eba":  "teen_male_a",
+                                "dlg_transportasi-perjalanan_99c5_54e1":  "teen_female_c",
+                                "dlg_transportasi-perjalanan_5ba2":  "teen_male_c",
+                                "dlg_transportasi-perjalanan_904b_8ee2_624b":  "teen_male_b",
+                                "narrator":  "fude_default_female"
+                            }
+}

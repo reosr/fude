@@ -261,6 +261,18 @@ const ARRANGE_CSS = `
 @media (prefers-reduced-motion: reduce) {
   .fude-arrange-shake, .fude-arrange-pop, .fude-arrange-in { animation: none; }
 }
+/* Tema terang Akari: teks kartu digelapkan dan latar diberi warna lebih pekat agar kontras. */
+html[data-fude-theme="akari"] [data-tile="true"] {
+  --tile-ink: color-mix(in srgb, var(--rc) 42%, #2a211f);
+  --tile-border: color-mix(in srgb, var(--rc) 58%, #4a3a36);
+  --tile-bg: color-mix(in srgb, var(--rc) 20%, #fff9f3);
+  --tile-bg-img: linear-gradient(180deg, color-mix(in srgb, var(--rc) 34%, #fff9f3), color-mix(in srgb, var(--rc) 14%, #fff9f3));
+}
+html[data-fude-theme="akari"] [data-slot="true"] {
+  border-color: color-mix(in srgb, var(--sc, #8a7a74) 65%, #5c4a45) !important;
+  background-color: color-mix(in srgb, var(--sc, #8a7a74) 14%, #fff9f3) !important;
+  color: color-mix(in srgb, var(--sc, #8a7a74) 55%, #3a2f2c) !important;
+}
 `;
 
 function TileFace({
@@ -302,11 +314,11 @@ function TileFace({
       style={
         {
           "--rc": color,
-          color,
-          borderColor: "color-mix(in srgb, " + color + " 55%, transparent)",
-          backgroundColor: "color-mix(in srgb, " + color + " 10%, transparent)",
+          color: "var(--tile-ink, " + color + ")",
+          borderColor: "var(--tile-border, color-mix(in srgb, " + color + " 55%, transparent))",
+          backgroundColor: "var(--tile-bg, color-mix(in srgb, " + color + " 10%, transparent))",
           backgroundImage:
-            "linear-gradient(180deg, color-mix(in srgb, " + color + " 24%, transparent), color-mix(in srgb, " + color + " 6%, transparent))",
+            "var(--tile-bg-img, linear-gradient(180deg, color-mix(in srgb, " + color + " 24%, transparent), color-mix(in srgb, " + color + " 6%, transparent)))",
           boxShadow: shadows.join(", "),
           animationDelay: popDelay !== undefined ? popDelay + "ms" : undefined,
         } as CSSProperties

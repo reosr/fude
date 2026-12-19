@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { GraduationCap, Trophy } from "lucide-react";
 import HomeOverview from "../components/HomeOverview";
+import HomeGacha from "../components/HomeGacha";
 import DailyProgress from "../components/DailyProgress";
 import HomeStudyToday from "../components/HomeStudyToday";
 import LearningJourneyOverview from "../components/LearningJourneyOverview";
 import JlptLevelCard from "../components/JlptLevelCard";
 import babIndex from "../data/bab-index.json";
 import type { Metadata, Viewport } from "next";
-import PwaRegister from "@/components/PwaRegister";
 
 export const metadata: Metadata = {
   applicationName: "Fude",
@@ -40,6 +40,7 @@ export default function Dashboard() {
     <div className="space-y-8 pb-28">
       <style>{`@keyframes fude-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}.fude-rise{animation:fude-rise .5s cubic-bezier(.22,1,.36,1) backwards}@media (prefers-reduced-motion:reduce){.fude-rise{animation:none}}`}</style>
       <HomeOverview babTitles={babTitles} />
+      <HomeGacha />
       <div className="space-y-3">
         <DailyProgress />
         <HomeStudyToday />

@@ -95,7 +95,7 @@ export default function RootLayout({
               {/* NOTIFIKASI +EXP */}
               <XpFeedback />
 
-              <main className="fude-main-content flex-1 pb-20 md:pb-28">
+              <main className="fude-main-content flex-1 overflow-x-clip pb-20 md:pb-28">
                 <div className="fude-main-inner max-w-6xl mx-auto px-4 pt-16 pb-4 md:p-8">{children}</div>
               </main>
 

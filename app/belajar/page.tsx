@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import babsKana from "../../data/hira-kata.json";
 import babIndex from "../../data/bab-index.json"; 
@@ -9,7 +8,10 @@ import {
   awardChapterCompletionOnce,
 } from "../../lib/gamification";
 import LevelBadge from "../../components/LevelBadge";
-import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, ArrowLeft, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, X } from "lucide-react";
+import BackButton from "@/components/BackButton";
+import "../profil/fude-profile-themes.css";
+import "./belajar-map.css";
 import KanaStroke from "../../components/KanaStroke";
 import Quiz from "../../components/Quiz";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
@@ -39,50 +41,6 @@ import type {
 
 
 
-
-// Tombol kembali mengambang; pada materi panjang posisinya tetap saat halaman digulir.
-function MobileLearningBackControl({
-  label,
-  href,
-  onClick,
-  desktopFixed = false,
-  showOnDesktop = false,
-}: {
-  label: string;
-  href?: string;
-  onClick?: () => void;
-  desktopFixed?: boolean;
-  showOnDesktop?: boolean;
-}) {
-  const className = "fude-back-action fude-mobile-back-link pointer-events-auto";
-
-  return (
-    <div
-      data-mobile-back-scope={desktopFixed ? "minna-lesson" : undefined}
-      data-desktop-back={showOnDesktop ? "true" : undefined}
-      data-fude-page-back=""
-      className={`pointer-events-none fixed left-1 top-5 z-[55] ${
-        desktopFixed
-          ? "md:left-[max(1.25rem,calc(50vw-35.5rem))] md:top-6"
-          : showOnDesktop
-            ? "md:left-[max(2rem,calc((100vw-72rem)/2+2rem))] md:top-6"
-            : "md:hidden"
-      }`}
-    >
-      {href ? (
-        <Link href={href} aria-label={`Kembali ke ${label}`} title={`Kembali ke ${label}`} className={className}>
-          <ArrowLeft size={14} className="fude-back-action-icon" />
-          {label}
-        </Link>
-      ) : (
-        <button type="button" onClick={onClick} aria-label={`Kembali ke ${label}`} title={`Kembali ke ${label}`} className={className}>
-          <ArrowLeft size={14} className="fude-back-action-icon" />
-          {label}
-        </button>
-      )}
-    </div>
-  );
-}
 
 // DATA RINGKAS UNTUK PETA BELAJAR
 const allBabs: LearningBabMeta[] = [...babsKana, ...babIndex];
@@ -595,17 +553,18 @@ const playAudio = () => {
   if (viewMode === "level-select") {
     return (
       <>
-      <MobileLearningBackControl label="Beranda" href="/" showOnDesktop />
-      <div className="space-y-8 pb-10 max-w-6xl mx-auto">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6 pt-10 md:pt-0">
-          <div>
-            <h2 className="text-3xl font-bold text-[#EAE6DD]">Peta Belajar 👋</h2>
-            <p className="text-[#A3A099] text-sm mt-1">Pilih tingkat level untuk mulai belajar.</p>
+      <BackButton label="Beranda" href="/" />
+      <div className="bmap space-y-6 pb-10 max-w-6xl mx-auto">
+        <div className="bmap-hero">
+          <div className="relative z-10">
+            <p className="bmap-kicker">PETA BELAJAR</p>
+            <h2 className="bmap-title">Peta Belajar 👋</h2>
+            <p className="bmap-sub">Pilih tingkat level untuk mulai belajar.</p>
           </div>
-          <div className="self-start md:self-center"><LevelBadge currentBab={currentBab} /></div>
+          <div className="bmap-badge-wrap"><LevelBadge currentBab={currentBab} /></div>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 pt-4">
-          {levelGroups.map((group) => {
+        <div className="bmap-levels">
+          {levelGroups.map((group, groupIndex) => {
             const babsInGroup = allBabs.filter((b) => group.levels.includes(b.level));
             const totalBab = babsInGroup.length;
             const completedBab = group.id === "n3"
@@ -613,14 +572,19 @@ const playAudio = () => {
               : babsInGroup.filter((b) => b.bab < currentBab).length;
             const progressPercent = totalBab > 0 ? Math.round((completedBab / totalBab) * 100) : 0;
             return (
-              <button key={group.id} onClick={() => { setSelectedGroupId(group.id); setViewMode("grid"); window.scrollTo(0, 0); }} className="group relative flex flex-col items-start p-6 rounded-2xl border bg-[#1E1D1B] border-[#33312E] hover:border-[#C93438]/80 hover:shadow-lg hover:shadow-[#C93438]/10 transition-all text-left h-full">
-                <div className="w-12 h-12 rounded-full bg-[#C93438]/10 flex items-center justify-center text-[#C93438] mb-4 group-hover:scale-110 transition-transform"><BookOpen size={24} /></div>
-                <h3 className="text-xl font-bold text-[#EAE6DD] mb-1">{group.title}</h3>
-                <p className="text-sm text-[#A3A099] mb-6">{group.subtitle}</p>
-                <div className="mt-auto w-full">
-                  <div className="flex justify-between text-xs font-bold text-[#A3A099] mb-2"><span>{completedBab} / {totalBab} Bab</span><span>{progressPercent}%</span></div>
-                  <div className="w-full bg-[#33312E] rounded-full h-2 overflow-hidden"><div className="bg-[#C93438] h-2 rounded-full transition-all duration-500" style={{ width: `${progressPercent}%` }} /></div>
-                </div>
+              <button
+                key={group.id}
+                type="button"
+                style={{ "--i": groupIndex } as React.CSSProperties}
+                onClick={() => { setSelectedGroupId(group.id); setViewMode("grid"); window.scrollTo(0, 0); }}
+                className="bmap-level"
+              >
+                <span className="bmap-level__icon"><BookOpen size={22} /></span>
+                <span className="bmap-level__title">{group.title}</span>
+                <span className="bmap-level__sub">{group.subtitle}</span>
+                <span className="bmap-level__meta"><span>{completedBab} / {totalBab} Bab</span><b>{progressPercent}%</b></span>
+                <span className="bmap-bar" aria-hidden="true"><span className="bmap-bar__fill" style={{ width: `${progressPercent}%` }} /></span>
+                <span className="bmap-level__cta">Buka bab <ChevronRight size={14} /></span>
               </button>
             );
           })}
@@ -633,45 +597,60 @@ const playAudio = () => {
   if (viewMode === "grid") {
     const currentGroup = levelGroups.find(g => g.id === selectedGroupId);
     const babsToShow = allBabs.filter((b) => currentGroup?.levels.includes(b.level));
+    const isN3Group = selectedGroupId === "n3";
+    const completedInGroup = isN3Group
+      ? Math.max(0, Math.min(babsToShow.length, babsToShow.filter((b) => (b.chapterNumber ?? b.bab) < n3CurrentBab).length))
+      : babsToShow.filter((b) => b.bab < currentBab).length;
     return (
       <>
-      <MobileLearningBackControl
+      <BackButton
         label="Kembali"
         onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }}
       />
-      <div className="space-y-8 pb-10">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#33312E] pb-6 pt-10 md:pt-0">
-          <div className="flex items-center gap-4">
-            <button onClick={() => { setViewMode("level-select"); setSelectedGroupId(null); window.scrollTo(0, 0); }} className="fude-back-action fude-desktop-only-back hidden md:inline-flex"><ArrowLeft size={16} className="fude-back-action-icon" /><span>Kembali</span></button>
-            <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-[#EAE6DD]">{currentGroup?.title}</h2>
-              <p className="text-[#A3A099] text-sm mt-1">
-                {selectedGroupId === "n3"
-                  ? `${babsToShow.length} bab tersedia. Nomor bab N3 dimulai dari 1. Semua bab dibuka sementara untuk pengecekan materi; progresnya terpisah.`
-                  : currentGroup?.subtitle}
-              </p>
-            </div>
+      <div className="bmap space-y-6 pb-10">
+        <div className="bmap-hero">
+          <div className="relative z-10">
+            <p className="bmap-kicker">DAFTAR BAB</p>
+            <h2 className="bmap-title">{currentGroup?.title}</h2>
+            <p className="bmap-sub">
+              {selectedGroupId === "n3"
+                ? `${babsToShow.length} bab tersedia. Nomor bab N3 dimulai dari 1. Semua bab dibuka sementara untuk pengecekan materi; progresnya terpisah.`
+                : currentGroup?.subtitle}
+            </p>
           </div>
+          <span className="bmap-count">{completedInGroup} / {babsToShow.length} selesai</span>
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
-          {babsToShow.map((bab) => {
+        <div className="bmap-babs">
+          {babsToShow.map((bab, babIndex) => {
             const chapterNumber = bab.chapterNumber ?? bab.bab;
-            const isN3Group = selectedGroupId === "n3";
             const isLocked = !isN3Group && !isAdmin && bab.bab > currentBab;
             const isCompleted = isN3Group
               ? chapterNumber < n3CurrentBab
               : bab.bab < currentBab;
-            const isCurrent = isN3Group
+            const isCurrent = !isCompleted && (isN3Group
               ? chapterNumber === n3CurrentBab
-              : bab.bab === currentBab;
+              : bab.bab === currentBab);
+            const stateClass = isLocked ? "is-locked" : isCurrent ? "is-current" : isCompleted ? "is-done" : "";
             return (
-              <button key={bab.bab} onClick={() => handleOpenBab(bab.bab)} disabled={isLocked} className={`relative flex flex-col items-start p-4 rounded-xl border text-left transition-all h-full ${isLocked ? "bg-[#1E1D1B]/50 border-[#33312E]/50 opacity-60 cursor-not-allowed" : isCurrent ? "bg-[#2A1618] border-[#C93438] ring-1 ring-[#C93438]/60 shadow-[0_0_28px_rgba(201,52,56,0.45)] hover:shadow-[0_0_36px_rgba(201,52,56,0.6)] active:scale-[0.98]" : "bg-[#1E1D1B] border-[#B8860B]/25 hover:border-[#B8860B]/60 active:scale-[0.98]"}`}>
-                <div className="flex justify-between items-center w-full mb-2">
-                  <span className={`text-xs font-bold px-2 py-0.5 rounded ${isLocked ? "bg-[#33312E] text-[#A3A099]" : isCompleted ? "bg-[#B8860B]/20 text-[#B8860B]" : "bg-[#C93438]/20 text-[#C93438]"}`}>{bab.level === "Kana" ? bab.title : `Bab ${chapterNumber}`}</span>
-                  {isLocked ? <Lock size={16} className="text-[#A3A099]" /> : isCompleted ? <CheckCircle2 size={16} className="text-[#B8860B]" /> : <BookOpen size={16} className="text-[#C93438]" />}
-                </div>
-                <h3 className={`font-bold text-sm mb-1 line-clamp-2 ${isLocked ? "text-[#A3A099]" : "text-[#EAE6DD]"}`}>{bab.level === "Kana" ? `Belajar ${bab.title}` : bab.title}</h3>
-                <p className="text-[10px] text-[#A3A099] mt-auto pt-2">{bab.level}</p>
+              <button
+                key={bab.bab}
+                type="button"
+                onClick={() => handleOpenBab(bab.bab)}
+                disabled={isLocked}
+                style={{ "--i": Math.min(babIndex, 14) } as React.CSSProperties}
+                className={`bmap-bab ${stateClass}`}
+              >
+                <span className="bmap-bab__top">
+                  <span className="bmap-bab__badge">{bab.level === "Kana" ? bab.title : `Bab ${chapterNumber}`}</span>
+                  <span className="bmap-bab__icon">
+                    {isLocked ? <Lock size={15} /> : isCompleted ? <CheckCircle2 size={16} /> : <BookOpen size={16} />}
+                  </span>
+                </span>
+                <span className="bmap-bab__title">{bab.level === "Kana" ? `Belajar ${bab.title}` : bab.title}</span>
+                <span className="bmap-bab__foot">
+                  <span className="bmap-bab__level">{bab.level}</span>
+                  {isCurrent && !isLocked && <span className="bmap-bab__now">Lanjutkan</span>}
+                </span>
               </button>
             );
           })}
@@ -719,9 +698,8 @@ const playAudio = () => {
 
   return (
     <>
-    <MobileLearningBackControl
+    <BackButton
       label="Kembali"
-      desktopFixed
       onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
     />
     <div className="max-w-5xl mx-auto space-y-8 pb-10">

@@ -1,0 +1,28 @@
+{
+    "items":  [
+                  {
+                      "id":  "jlpt-n3-vocab:openjlpt-e8c795d3e8",
+                      "category":  "jlpt-n3-vocab",
+                      "source":  "data/jlpt-n3-vocab-source.json",
+                      "output":  "audio/jlpt-n3-vocab/openjlpt-e8c795d3e8.mp3",
+                      "text":  "あっ",
+                      "segments":  null,
+                      "speaker":  null,
+                      "voice_role":  "narrator",
+                      "voice_role_source":  "n3-fixed-narrator",
+                      "language":  "ja"
+                  },
+                  {
+                      "id":  "jlpt-n3-vocab:openjlpt-55bea4f5f3",
+                      "category":  "jlpt-n3-vocab",
+                      "source":  "data/jlpt-n3-vocab-source.json",
+                      "output":  "audio/jlpt-n3-vocab/openjlpt-55bea4f5f3.mp3",
+                      "text":  "あん",
+                      "segments":  null,
+                      "speaker":  null,
+                      "voice_role":  "narrator",
+                      "voice_role_source":  "n3-fixed-narrator",
+                      "language":  "ja"
+                  }
+              ]
+}

@@ -1151,14 +1151,15 @@ function DarkFrame({
         {shardCount > 0 && (
           <span
             className="rf-a-spin rf-a-rev absolute"
-            style={{ inset: compact ? -6 : -16, animationDuration: "22s" }}
+            // Ukuran memakai persen agar orbit berlian/bintang sama bentuknya di profil dan di dock.
+            style={{ inset: compact ? "-9.4%" : "-25%", animationDuration: "22s" }}
           >
             {Array.from({ length: shardCount }, (_, i) => {
               const deg = (360 / shardCount) * i + 20;
               const rad = (deg * Math.PI) / 180;
               const gem = i % 2 === 0;
-              const w = gem ? (compact ? 3 : 7) : compact ? 4 : 8;
-              const h = gem ? (compact ? 8 : 18) : w;
+              const w = gem ? (compact ? "3.95%" : "7.3%") : compact ? "5.25%" : "8.35%";
+              const h = gem ? (compact ? "10.55%" : "18.75%") : w;
               return (
                 <i
                   key={i}
@@ -1649,18 +1650,18 @@ export function useRankVariant(): RankFrameVariant {
 }
 
 // ---------------------------------------------------------------------------
-// Detail bingkai di dock. "simple" = versi ringkas (bawaan), "full" = efek penuh
-// seperti di halaman profil. Disimpan di browser seperti pilihan sisi dan gaya.
+// Detail bingkai di dock. "full" = efek penuh seperti di halaman profil (bawaan),
+// "simple" = versi ringkas. Disimpan di browser seperti pilihan sisi dan gaya.
 // ---------------------------------------------------------------------------
 export type RankDockDetail = "simple" | "full";
 
 const DOCK_DETAIL_KEY = "fude-rank-dock-detail";
 const DOCK_DETAIL_EVENT = "fude-rank-dock-detail-change";
-const DEFAULT_DOCK_DETAIL: RankDockDetail = "simple";
+const DEFAULT_DOCK_DETAIL: RankDockDetail = "full";
 
 function readDockDetail(): RankDockDetail {
   try {
-    return window.localStorage.getItem(DOCK_DETAIL_KEY) === "full" ? "full" : DEFAULT_DOCK_DETAIL;
+    return window.localStorage.getItem(DOCK_DETAIL_KEY) === "simple" ? "simple" : DEFAULT_DOCK_DETAIL;
   } catch {
     return DEFAULT_DOCK_DETAIL;
   }

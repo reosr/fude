@@ -13,7 +13,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
-import PracticalAudioButton from "@/components/PracticalAudioButton";
+import { Dialogue, PhraseCard } from "@/components/PracticalLessonParts";
 import practicalVocabData from "@/data/practical-vocab.json";
 import "../../profil/fude-profile-themes.css";
 
@@ -25,79 +25,9 @@ type Phrase = {
   tone?: string;
 };
 
-function PhraseCard({ phrase, audioSrc }: { phrase: Phrase; audioSrc: string }) {
-  return (
-    <div className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-deep)/0.9)] p-3 sm:p-4">
-      {phrase.tone && (
-        <p className="mb-2 text-[9px] font-bold uppercase tracking-[0.15em] text-[rgb(var(--fp-gold))]">
-          {phrase.tone}
-        </p>
-      )}
-      <div className="flex items-start gap-2">
-        <div className="min-w-0 flex-1">
-          <JapaneseReading
-            html={phrase.jp}
-            romaji={phrase.romaji}
-            translation={phrase.id}
-            contentClassName="font-mincho text-lg leading-[2.1] text-[rgb(var(--fp-text))] sm:text-xl"
-            kanaClassName="mt-1 font-mincho text-sm text-[rgb(var(--fp-gold-bright))]"
-            romajiClassName="mt-1 text-xs italic text-[rgb(var(--fp-muted))]"
-            translationClassName="mt-2 text-sm leading-relaxed text-[rgb(var(--fp-muted))]"
-          />
-        </div>
-        <PracticalAudioButton src={audioSrc} label="Dengarkan" />
-      </div>
-      {phrase.note && (
-        <JapaneseReading
-          html={phrase.note}
-          showKana={false}
-          showRomaji={false}
-          showTranslation={false}
-          contentClassName="mt-3 border-t border-[rgb(var(--fp-line)/0.10)] pt-2 text-xs leading-relaxed text-[rgb(var(--fp-muted))]"
-        />
-      )}
-    </div>
-  );
-}
 
 type DialogueLine = Phrase & { speaker: string };
 
-function Dialogue({ title, context, lines, audioPrefix }: { title: string; context: string; lines: DialogueLine[]; audioPrefix: string }) {
-  return (
-    <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
-      <div className="mb-4 flex items-start justify-between gap-3">
-        <div className="min-w-0">
-          <h3 className="font-bold text-[rgb(var(--fp-text))]">{title}</h3>
-          <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">{context}</p>
-        </div>
-        <PracticalAudioButton sources={lines.map((_, index) => `${audioPrefix}-${String(index + 1).padStart(2, "0")}.mp3`)} label="Putar semua" />
-      </div>
-      <div className="space-y-3">
-        {lines.map((line, index) => (
-          <div key={title + "-" + index} className="grid grid-cols-[74px_minmax(0,1fr)] gap-2 sm:grid-cols-[92px_minmax(0,1fr)] sm:gap-3">
-            <span className="pt-1 text-[10px] font-bold text-[rgb(var(--fp-gold-bright))] sm:text-xs" dangerouslySetInnerHTML={{ __html: line.speaker }} />
-            <div className="min-w-0 rounded-xl border border-[rgb(var(--fp-line)/0.08)] bg-[rgb(var(--fp-bg)/0.7)] p-3">
-              <div className="flex items-start gap-2">
-                <div className="min-w-0 flex-1">
-                  <JapaneseReading
-                    html={line.jp}
-                    romaji={line.romaji}
-                    translation={line.id}
-                    contentClassName="font-mincho text-base leading-[2] text-[rgb(var(--fp-text))] sm:text-lg"
-                    kanaClassName="mt-1 font-mincho text-xs text-[rgb(var(--fp-gold-bright))]"
-                    romajiClassName="mt-1 text-[11px] italic text-[rgb(var(--fp-muted))]"
-                    translationClassName="mt-2 text-xs leading-relaxed text-[rgb(var(--fp-muted))]"
-                  />
-                </div>
-                <PracticalAudioButton src={`${audioPrefix}-${String(index + 1).padStart(2, "0")}.mp3`} label="Putar" />
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-  );
-}
 
 const quiz = [
   {
