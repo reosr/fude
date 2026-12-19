@@ -1,3 +1,5 @@
+import { supportsWebGL } from "@/lib/gpu-capability";
+
 // Deteksi perangkat lemah agar resolusi render bisa diturunkan otomatis.
 // Heuristik sederhana: mobile dengan RAM/CPU rendah atau dpr tinggi.
 export function isLowEndDevice(): boolean {
@@ -17,7 +19,18 @@ export function isLowEndDevice(): boolean {
   return false;
 }
 
-// Pengali resolusi render: 1.0 untuk normal, 0.6 untuk perangkat lemah.
+// Pengali resolusi render: 0 jika WebGL tidak didukung, 1.0 normal, 0.6 perangkat lemah.
 export function getRenderScale(): number {
+  if (!supportsWebGL()) return 0;
   return isLowEndDevice() ? 0.6 : 1.0;
+}
+
+// Deteksi cepat dukungan WebGL (sinkron, aman di SSR).
+export function supportsWebGLRendering(): boolean {
+  return supportsWebGL();
+}
+
+// Faktor intensitas efek visual: 1.0 normal, 0.5 perangkat lemah.
+export function getFxIntensityScale(): number {
+  return isLowEndDevice() ? 0.5 : 1.0;
 }
