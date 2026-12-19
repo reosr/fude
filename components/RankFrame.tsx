@@ -261,6 +261,8 @@ const RANK_FRAME_CSS = `
   animation: rf-rise 3.6s ease-out infinite;
 }
 .rf-crown { animation: rf-float 3s ease-in-out infinite; }
+/* Cincin tegas di atas aura putih: garis gelap tipis di luar + pendar hangat. */
+.rf-ring-hi { box-shadow: 0 0 0 1.5px rgba(36,18,8,0.6), 0 0 7px 1px rgba(255,205,100,0.85); }
 @keyframes rf-breathe {
   0%, 100% { transform: scale(0.94); opacity: 0.75; }
   50% { transform: scale(1.07); opacity: 1; }
@@ -3008,7 +3010,9 @@ export default function RankFrame({
 
   const baseThickness = compact ? tier.thickness[0] : tier.thickness[1];
   // Di varian aura, cincin dibuat lebih tipis agar auranya yang menonjol.
-  const thickness = isAura ? Math.max(1.5, baseThickness * 0.6) : baseThickness;
+  // Gaya cincin di rank 8 ke atas: cincin sedikit lebih tebal supaya tidak tenggelam di cahaya galaksi.
+  const bold = !isAura && tierIndex >= 8;
+  const thickness = isAura ? Math.max(1.5, baseThickness * 0.6) : bold ? baseThickness * 1.7 : baseThickness;
 
   const glowBlur = (compact ? 9 : 22) * tier.glow;
   const glowSpread = (compact ? 1 : 3) * tier.glow;
@@ -3128,7 +3132,7 @@ export default function RankFrame({
       {/* Cincin utama */}
       <span
         aria-hidden
-        className={"rf-ring pointer-events-none absolute inset-0 rounded-full " + (tier.spin ? "rf-a-spin" : "")}        style={{ background: ringBg, animationDuration: `${tier.spin ?? 6}s` }}
+        className={"rf-ring pointer-events-none absolute inset-0 rounded-full " + (bold ? "rf-ring-hi " : "") + (tier.spin ? "rf-a-spin" : "")}        style={{ background: ringBg, animationDuration: `${tier.spin ?? 6}s` }}
       />
 
       {/* Kilau yang berjalan mengelilingi cincin */}
