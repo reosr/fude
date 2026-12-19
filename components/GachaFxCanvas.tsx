@@ -166,6 +166,98 @@ float mtn(vec2 q, float er, out float rim){
   return s;
 }
 
+// ---------- Lingkaran sihir (hōjin) ----------
+float segDist(vec2 p, vec2 a, vec2 b){
+  vec2 pa = p - a;
+  vec2 ba = b - a;
+  float h = clamp(dot(pa, ba) / dot(ba, ba), 0.0, 1.0);
+  return length(pa - ba * h);
+}
+
+// Busur cincin yang digambar searah jarum jam sesuai progres (0..1).
+float arcRing(float r, float a01, float R, float w, float prog){
+  float shown = smoothstep(prog, prog - 0.02, a01);
+  return exp(-pow((r - R) / w, 2.0)) * shown * step(0.0001, prog);
+}
+
+// Bintang {n/skip}: sisi-sisinya digambar berurutan sesuai progres.
+float starPoly(vec2 p, float R, float n, float skip, float w, float prog, float rot){
+  float m = 0.0;
+  for (int i = 0; i < 8; i++) {
+    float fi = float(i);
+    if (fi >= n) break;
+    float f = clamp(prog * n - fi, 0.0, 1.0);
+    if (f <= 0.0) continue;
+    float a0 = rot + fi / n * 6.28318;
+    float a1 = rot + mod(fi + skip, n) / n * 6.28318;
+    vec2 pa = vec2(sin(a0), cos(a0)) * R;
+    vec2 pb = vec2(sin(a1), cos(a1)) * R;
+    float d = segDist(p, pa, mix(pa, pb, f));
+    m = max(m, exp(-d * d / (w * w)));
+  }
+  return m;
+}
+
+// Cincin rune: deretan glyph acak (batang + palang) yang muncul bergantian.
+float runeRing(vec2 p, float R, float N, float h, float seed, float prog, float rot){
+  float r = length(p);
+  float a01 = fract((atan(p.x, p.y) - rot) / 6.28318);
+  float cell = floor(a01 * N);
+  float cf = fract(a01 * N) - 0.5;
+  float hh = hash(vec2(cell, seed));
+  float wd = 0.14 + 0.2 * hh;
+  float rr = (r - R) / h;
+  float inBand = step(abs(rr), 1.0);
+  float stems = smoothstep(0.07, 0.02, abs(abs(cf) - wd)) * inBand;
+  float cross = smoothstep(0.07, 0.02, abs(rr - (hash(vec2(cell, seed + 3.0)) * 2.0 - 1.0) * 0.6))
+              * smoothstep(wd + 0.03, wd, abs(cf));
+  float on = step(0.18, hash(vec2(cell, seed + 7.0)));
+  float shown = smoothstep(prog, prog - 0.03, a01);
+  return max(stems, cross * inBand) * on * shown;
+}
+
+// Mawar kelopak: dipakai untuk mekar teratai saat ledakan.
+float lotus(vec2 q, float Rb, float n, float w, float rot){
+  float a = atan(q.x, q.y) + rot;
+  float r = length(q);
+  float rp = Rb * (0.35 + 0.65 * abs(cos(a * n * 0.5)));
+  return exp(-pow((r - rp) / w, 2.0));
+}
+
+// Susunan lingkaran sihir. R1 = cincin utama di sekeliling item; lv = rarity 0..1.
+vec3 mandala(vec2 q, float R1, float prog, float tm, float lv, vec3 cA, vec3 cB){
+  float r = length(q);
+  float a01 = fract(atan(q.x, q.y) / 6.28318);
+  vec3 col = vec3(0.0);
+  float p1 = smoothstep(0.0, 0.5, prog);
+  float p2 = smoothstep(0.2, 0.8, prog);
+  float p3 = smoothstep(0.4, 1.0, prog);
+
+  col += cA * (arcRing(r, a01, R1, 0.006, p1) * 1.3 + arcRing(r, a01, R1 * 1.05, 0.003, p1) * 0.8);
+  float tk = pow(abs(cos(a01 * 6.28318 * 18.0)), 40.0);
+  col += cB * tk * exp(-pow((r - R1 * 0.96) / 0.014, 2.0)) * 0.7 * p1;
+
+  col += mix(cA, vec3(1.0), 0.25) * starPoly(q, R1 * 0.95, 5.0, 2.0, 0.005, p2, tm * 0.25) * 1.5;
+  col += cB * arcRing(r, a01, R1 * 0.4, 0.005, p2) * 0.9;
+
+  if (lv > 0.15) {
+    float R2 = R1 * 1.2;
+    col += cA * (arcRing(r, a01, R2 * 0.94, 0.004, p3) + arcRing(r, a01, R2 * 1.06, 0.004, p3)) * 0.7;
+    col += mix(cB, vec3(1.0), 0.2) * runeRing(q, R2, 28.0, R2 * 0.05, 3.0, p3, -tm * 0.12) * 1.3;
+  }
+  if (lv > 0.35) {
+    col += cB * starPoly(q, R1 * 0.64, 6.0, 2.0, 0.004, p3, -tm * 0.35) * 1.2;
+  }
+  if (lv > 0.55) {
+    float R3 = R1 * 1.38;
+    float pet = abs(cos((atan(q.x, q.y) - tm * 0.08) * 6.0));
+    float rp = R3 * (0.93 + 0.07 * pet);
+    col += cA * exp(-pow((r - rp) / 0.006, 2.0)) * p3 * 0.9;
+    col += cB * runeRing(q, R3 * 1.06, 40.0, R3 * 0.035, 9.0, p3, tm * 0.09) * 0.9;
+  }
+  return col;
+}
+
 vec3 moonFx(vec2 q, float er, float t, float lv, float prog, float rise){
   vec3 A = uA;
   vec3 B = uB;
@@ -234,37 +326,17 @@ void main(){
     vec3 c1 = mix(vec3(0.62, 0.66, 0.78), uA, tint);
     vec3 c2 = mix(vec3(0.45, 0.48, 0.62), uB, tint);
 
-    // retakan menjalar dari pusat, denyut cahaya merambat di dalamnya
-    float reach = 0.15 + k * 3.0;
-    float cracked = 1.0 - smoothstep(reach - 0.3, reach, rn);
-    float edgeFront = exp(-pow((rn - reach + 0.12) / 0.1, 2.0)) * step(k, 0.97);
-    float pls = pow(0.5 + 0.5 * sin(rn * 7.0 - t * (3.0 + 9.0 * k) + V.z * 5.0), 4.0);
-    float line = crackLine(V.x, 1.0 + 0.6 * e, wnoise);
-    float bright = (0.3 + 1.7 * e) * (0.55 + 0.9 * pls);
-    col += mix(c1, white, 0.25 * e + 0.5 * edgeFront) * line * cracked * bright;
-    col += c1 * line * edgeFront * 1.5;
+    // lingkaran sihir tergambar mengikuti progres charge, berputar makin cepat
+    float mp = smoothstep(0.04, 0.92, k);
+    float mR1 = er * 1.08 + 0.05;
+    col += mandala(q, mR1, mp, t * (1.0 + 2.0 * k), lv, mix(c1, white, 0.15), c2) * (0.55 + 1.3 * e);
 
-    // pecahan sel yang menangkap cahaya sesaat
-    float fl = step(0.95 - 0.12 * lv, hash(vec2(V.y * 53.0, floor(t * 9.0)))) * cracked;
-    col += mix(c2, white, 0.3) * fl * 0.16 * (0.3 + e);
-
-    // jaring retakan halus (epic+)
-    if (lv > 0.55) {
-      vec4 V2 = vor(wq * 2.3 + 11.0);
-      float l2 = crackLine(V2.x, 0.7, vnoise(wq * 6.0)) * (1.0 - smoothstep(reach - 0.6, reach - 0.3, rn));
-      col += c2 * l2 * (0.2 + 0.8 * e) * 0.5;
-    }
-
-    // enso digambar satu goresan mengikuti progres charge
-    float ep = smoothstep(0.1, 0.95, k) * 1.06;
-    col += mix(c1, white, 0.2) * enso(q, ep, ensoR, 1.0, t) * (0.5 + 1.2 * e) * 1.3;
-    if (lv > 0.55) {
-      col += c2 * enso(vec2(-q.x, q.y), ep, ensoR * 1.28, 4.0, -t) * (0.4 + 0.9 * e) * 0.8;
-    }
+    // pusaran cahaya yang tersedot ke pusat
+    float swirl = pow(0.5 + 0.5 * sin(ang * 3.0 + log(r + 0.03) * 5.0 + t * (1.5 + 7.0 * k)), 6.0);
+    col += mix(c2, white, 0.2) * swirl * smoothstep(0.08, 0.4, r) * smoothstep(1.9, 0.3, r) * (0.1 + 0.6 * e);
 
     // moon + gerbang muncul menjelang akhir
     col += moonFx(q, er, t, lv, smoothstep(0.25, 1.0, k) * 0.55, 0.45 * (1.0 - smoothstep(0.3, 1.0, k)));
-    col *= 1.0 - gateMask(q, lv, sT) * 0.85 * smoothstep(0.55, 1.0, k);
     mtnAmt = smoothstep(0.5, 1.0, k) * 0.8 * step(0.55, lv);
 
     // pilar cahaya yang menanjak
@@ -305,7 +377,7 @@ void main(){
     float passed = 1.0 - smoothstep(rad - 0.35, rad, rn);
     float since = max(tb - rn / 2.7, 0.0) * step(rn, rad);
     float lineW = 1.0 + 1.8 * exp(-tb * 3.5);
-    float line = crackLine(V.x, lineW, wnoise);
+    float line = crackLine(V.x, lineW, wnoise) * 0.5;
     float flow = pow(0.5 + 0.5 * sin(rn * 3.0 - tb * 1.3 + V.z * 6.0), 3.0);
     vec3 crackCol = mix(uA, hue(V.y * 0.6 + rn * 0.15 + tb * 0.05), lgd * 0.75);
     float amb = (0.38 + 0.25 * lv) * (0.6 + 0.7 * flow);
@@ -319,12 +391,14 @@ void main(){
       col += crackCol * l2 * (0.16 + 0.12 * flow) * fade;
     }
 
-    // enso penuh, berkilau berputar
-    float ePulse = 0.9 + 0.2 * sin(tb * 2.4);
-    col += mix(uA, white, 0.3 + 0.4 * lgd) * enso(q, 1.1, ensoR, 1.0, t) * ePulse * fade * (1.0 + 1.4 * exp(-tb * 2.0)) * 1.2;
-    if (lv > 0.55) {
-      col += mix(uB, hue(tb * 0.1), lgd * 0.7) * enso(vec2(-q.x, q.y), 1.1, ensoR * 1.28, 4.0, -t) * fade * 0.8;
-    }
+    // lingkaran sihir mengembang dan memudar pelan, lalu teratai mekar dari pusat
+    float mScale = 1.0 + tb * 0.3;
+    col += mandala(q / mScale, er * 1.08 + 0.05, 1.0, t, lv, mix(uA, white, 0.3 + 0.4 * lgd), mix(uB, hue(tb * 0.1), lgd * 0.7))
+         * fade * (0.45 + 1.8 * exp(-tb * 2.2));
+    float bl = 1.0 - smoothstep(0.0, 1.5, tb);
+    float Rb = 0.12 + tb * 1.3;
+    float lt = lotus(q, Rb, 8.0, 0.012 + 0.01 * tb, tb * 0.2) + 0.7 * lotus(q, Rb * 0.72, 8.0, 0.01, 0.39 - tb * 0.3);
+    col += mix(uA, white, 0.5) * lt * bl * 1.7 * (0.6 + 0.4 * lv);
 
     // kinpaku: serpihan daun emas berputar jatuh (uncommon+)
     if (lv > 0.15) {
@@ -342,7 +416,6 @@ void main(){
 
     // bulan (rare+), gerbang torii, gunung (epic+)
     col += moonFx(q, er, t, lv, fade * (0.9 + 0.8 * exp(-tb * 1.5)), 0.0);
-    col *= 1.0 - gateMask(q, lv, sT) * 0.9 * fade;
     mtnAmt = fade * 0.9 * step(0.55, lv);
 
     // garis kecepatan warp
