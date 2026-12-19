@@ -512,12 +512,14 @@ vec3 haloCircle(vec2 q){
   float body = fbm4(vec2((p.x + w.x * 1.5) * 1.0, (p.y + w.y * 1.5) * 0.85));
   float mist = smoothstep(0.42, 0.84, body) * exp(-d * 3.0) * smoothstep(0.0, 0.12, d + 0.04);
   vec3 tint = mix(c1, c2, 0.35);
-  vec3 col = magicCircle(r, ang, g) * 1.25;
+  // Lingkaran sihir diperbesar RING_K kali (lapisan ini digambar di belakang cincin avatar).
+  const float RING_K = 1.3;
+  vec3 col = magicCircle(r / RING_K, ang, g) * 1.25;
   // Partikel & bintang di sekitar lingkaran
   float s = max(r - 1.0, 0.0) * 0.75;
   float pm = exp(-s * s) * (0.55 + 0.45 * smoothstep(-0.5, 0.6, q.y)) * (1.0 - smoothstep(1.4, 2.0, q.y));
   float stars = starField(q, g) * pm;
-  float comet = comets(r, ang, g);
+  float comet = comets(r / RING_K, ang, g);
   return tint * mist * 0.5 + col + vec3(1.0) * stars * 1.2 + mix(vec3(1.0), c3, 0.4) * comet * 1.0;
 }
 
@@ -737,7 +739,7 @@ void main(){
   // Pudar melingkar, nol sebelum tepi kanvas: tidak ada garis kotak.
   float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? pick(mix(0.9, 0.8, tall), mix(0.95, 0.85, tall), mix(0.95, 0.85, tall)) : 1.2)));
   // Light punya sayap dan sinar panjang: masknya lebih lebar supaya tidak terpotong.
-  float mqMask = pick(smoothstep(1.35, 2.15, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(1.4, 2.1, mq) : smoothstep(1.6, 2.2, mq));
+  float mqMask = pick(smoothstep(1.35, 2.15, mq), smoothstep(1.55, 2.25, mq), theme > 2.5 ? smoothstep(2.0, 2.35, mq) : smoothstep(1.6, 2.2, mq));
   float mask = (1.0 - mqMask) * (1.0 - smoothstep(0.88, 1.0, max(abs(v.x), abs(v.y))));
   float breath = 0.92 + 0.08 * sin(t * 2.3) + 0.04 * sin(t * 5.1 + 1.7);
 
