@@ -783,7 +783,7 @@ export default function HomeGacha() {
                 </div>
 
                 {/* Keterangan dan tombol di bawah item */}
-                <div className="absolute left-1/2 top-full mt-6 flex w-[min(92vw,480px)] -translate-x-1/2 flex-col items-center text-center">
+                <div className="absolute left-1/2 top-full mt-[clamp(1.75rem,9.5svh,6rem)] flex w-[min(92vw,480px)] -translate-x-1/2 flex-col items-center text-center">
                   {phase === "charging" && (
                     <p className="gx-pulse font-mincho text-base font-bold text-[#CFC8FF]">Memanggil…</p>
                   )}
