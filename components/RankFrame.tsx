@@ -8,7 +8,7 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
-import { RANKS, getRankForLevel, getFudeProfile, saveFudeProfile, PROFILE_UPDATED_EVENT, type FudeProfile } from "@/lib/gamification";
+import { RANKS, getRankForLevel, getFudeProfile, saveFudeProfile, PROFILE_UPDATED_EVENT, getGachaLevelInfo, subscribeGachaXp, type FudeProfile } from "@/lib/gamification";
 import SpiritOrbs from "@/components/SpiritOrbs";
 import AuraCanvas from "@/components/AuraCanvas";
 import { CyberFrame, CYBER_LOOKS } from "@/components/CyberFrame";
@@ -1716,20 +1716,23 @@ export function useRankDockDetail(): RankDockDetail {
   return useSyncExternalStore(subscribeDockDetail, readDockDetail, getServerDockDetail);
 }
 
-/** Sisi Cahaya terbuka lewat naik level; sisi Gelap/Cute hanya didapat lewat Gacha. */
+/** Sisi Cahaya terbuka lewat level EXP Hadiah Gacha; sisi Gelap/Cute/Cyber/Es hanya didapat lewat Gacha. */
 export const UNLOCK_ALL_FRAMES = false;
 
-/** Tingkat tertinggi sisi Cahaya yang terbuka lewat level. */
+/** Tingkat tertinggi sisi Cahaya yang terbuka lewat level EXP Hadiah. */
 export function getMaxUnlockedTier(level: number): number {
-  return UNLOCK_ALL_FRAMES ? TIERS.length - 1 : getRankTier(level);
+  void level;
+  return UNLOCK_ALL_FRAMES ? TIERS.length - 1 : getRankTier(getGachaLevelInfo().level);
 }
 
 const getServerOwnership = () => "";
+const getGachaLevelSnapshot = () => getGachaLevelInfo().level;
+const getServerGachaLevel = () => 1;
 
 /** Tingkat yang benar-benar dipakai untuk sisi aktif. */
 export function resolveSideTier(level: number, choice: RankTierChoice, side: RankSide): number {
   if (side === "light") {
-    const actual = getRankTier(level);
+    const actual = getRankTier(getGachaLevelInfo().level);
     return choice === "auto" ? actual : Math.min(choice, getMaxUnlockedTier(level));
   }
   const owned = getOwnedGachaFrameTiers(side);
@@ -2977,15 +2980,16 @@ export default function RankFrame({
   const storedSide = useRankSide();
   const activeSide = side ?? storedSide;
   useSyncExternalStore(subscribeGachaFrameOwnership, getGachaFrameOwnershipSnapshot, getServerOwnership);
+  const gachaLevel = useSyncExternalStore(subscribeGachaXp, getGachaLevelSnapshot, getServerGachaLevel);
   const tierChoice = useRankTierChoice();
-  const actualTier = getRankTier(effectiveLevel);
+  const actualTier = activeSide === "light" ? getRankTier(gachaLevel) : getRankTier(effectiveLevel);
   const tierIndex =
     forcedTier !== undefined
       ? Math.min(Math.max(Math.floor(forcedTier), 0), TIERS.length - 1)
       : resolveSideTier(effectiveLevel, tierChoice, activeSide);
   const tier = TIERS[tierIndex];
   // Bintang hanya tampil bila aura yang dipasang adalah rank tertinggi miliknya (sisi Cahaya).
-  const stars = forcedTier === undefined && activeSide === "light" && tierIndex === actualTier ? getBeyondStars(effectiveLevel) : 0;
+  const stars = forcedTier === undefined && activeSide === "light" && tierIndex === actualTier ? getBeyondStars(gachaLevel) : 0;
 
   const styleOverride = useSyncExternalStore(subscribePreview, getStyleOverride, getServerStyle);
   const storedVariant = useRankVariant();
