@@ -446,7 +446,6 @@ export default function GachaCardFx({
       wrap.removeEventListener("pointerdown", onDown);
       if (vao) gl.deleteVertexArray(vao);
       gl.deleteProgram(prog);
-      gl.getExtension("WEBGL_lose_context")?.loseContext();
     };
   }, []);
 
