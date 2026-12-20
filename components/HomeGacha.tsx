@@ -926,14 +926,39 @@ export default function HomeGacha() {
                     <span className={"text-[11px] font-bold " + (primary ? "text-[#1A1206]/70" : "opacity-70")}>
                       {isAdmin ? "Gratis (admin)" : `${count} token`}
                     </span>
-                  </button>
-                );
-              })}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Medali token: lingkaran pemanggilan WebGL berpusat di elemen ini */}
+            <div className="order-1 flex flex-col items-center gap-2 lg:order-2">
+              <div
+                data-fx-center
+                role="img"
+                aria-label={isAdmin ? "Token tak terbatas (admin)" : `Saldo ${tokens} token`}
+                className="relative flex h-36 w-36 flex-col items-center justify-center rounded-full sm:h-44 sm:w-44"
+              >
+                <span
+                  className="font-mincho text-4xl font-black leading-none tabular-nums text-[#F1EBDD] sm:text-5xl"
+                  style={{ textShadow: "0 0 22px rgba(217,182,109,0.55)" }}
+                >
+                  {isAdmin ? "∞" : tokens}
+                </span>
+                <span className="mt-2 inline-flex items-center gap-1 rounded-full border border-[#B8860B]/40 bg-[#121110]/70 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#D9B66D] backdrop-blur-sm">
+                  <Coins size={11} aria-hidden="true" /> token
+                </span>
+              </div>
+              {isAdmin && (
+                <span className="rounded-full border border-[#B8860B]/40 bg-[#B8860B]/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[#D9B66D]">
+                  Admin · token tak terbatas
+                </span>
+              )}
             </div>
           </div>
-        </div>
 
-        {notice && (
+          {notice && (
           <div
             key={notice.id}
             role="alert"
@@ -964,7 +989,8 @@ export default function HomeGacha() {
             />
           </div>
         </div>
-      </section>
+        </section>
+      </GachaCardFx>
 
       {/* Portal ke <body>: lepas dari stacking context halaman, jadi menutup BottomNav juga */}
       {overlay && typeof document !== "undefined" ? createPortal(overlay, document.body) : null}
