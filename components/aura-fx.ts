@@ -267,45 +267,20 @@ vec3 dragon(float r, float ang, inout float dk){
   float d = r - R;
   float arc = dd * r;
   float inner = exp(-d * d / (th * th + 0.0001)) * bodyVis;
-  float scales = 0.72 + 0.28 * cos(sc * 58.0 + d * 42.0 + t * 0.9) * cos(sc * 27.0 - d * 26.0 + 1.7);
+  float scales = 0.72 + 0.28 * cos(sc * 58.0 + d * 42.0 + t * 1.6) * cos(sc * 27.0 - d * 26.0 + 1.7);
   float rim = exp(-pow(abs(d) - th * 0.88, 2.0) / (th * th * 0.035 + 0.00005));
   float belly = smoothstep(-th * 0.25, th * 0.9, -d) * 0.55;
   float bellyPlates = 0.78 + 0.22 * cos(sc * 64.0 + t * 0.7);
-  float spikeH = th * 1.75 * pow(0.5 + 0.5 * cos(sc * 19.0 + 0.8), 5.0) * (0.76 + 0.30 * (0.5 + 0.5 * sin(sc * 10.0 - t * 1.8)));
+  float spikeH = th * 0.95 * pow(0.5 + 0.5 * cos(sc * 19.0 + 0.8), 5.0) * (0.76 + 0.30 * (0.5 + 0.5 * sin(sc * 10.0 - t * 1.8)));
   float spike = smoothstep(th * 0.7, th * 0.98, d) * (1.0 - smoothstep(th * 0.98 + spikeH, th * 1.08 + spikeH, d)) * smoothstep(0.12, 0.5, sc) * body;
   vec3 bodyCol = mix(c1, c2, 0.5 + 0.5 * sin(sc * 2.2 - t));
   // Isi tubuh lebih gelap (lewat dk) supaya siluet naga terbaca di atas aura; tepi, sisik, dan duri tetap menyala.
-  vec3 L = bodyCol * (inner * (0.06 + 0.22 * smoothstep(0.5, 0.95, scales)) * (1.0 + belly * bellyPlates * 0.4)) + mix(c1, c2, 0.65) * inner * belly * bellyPlates * 0.22 + hotcol(0.8) * rim * body * 2.2 + hotcol(0.72) * spike * 1.9;
+  vec3 L = bodyCol * (inner * (0.06 + 0.22 * smoothstep(0.5, 0.95, scales)) * (1.0 + belly * bellyPlates * 0.4)) + mix(c1, c2, 0.65) * inner * belly * bellyPlates * 0.22 + hotcol(0.8) * rim * body * 2.2 + hotcol(0.72) * spike * 1.0;
+  float pulse = pow(0.5 + 0.5 * sin(sc * 3.0 - t * 2.5), 4.0);
+  L += hotcol(0.7) * (rim * 0.9 + inner * 0.25) * body * pulse * 1.2;
   dk = max(dk, exp(-d * d / (th * th * 1.15 + 0.0002)) * bodyVis * (0.55 + 0.45 * body) * 0.98);
 
-  // Empat kaki naga bercakar di sisi luar tubuh.
-  float legMask = 0.0;
-  float legRim = 0.0;
-  float clawMask = 0.0;
-  for (int i = 0; i < 4; i++) {
-    float fi = float(i);
-    float s0 = 0.74 + fi * 1.06;
-    float len = 0.36 - fi * 0.028;
-    float stroke = sin(t * 1.0 + fi * 1.6);
-    float lx = (sc - s0) * R;
-    vec2 lp = vec2(lx, d - th * 0.4);
-    vec2 k0 = vec2(0.03, -0.01);
-    vec2 k1 = vec2(-0.08 + 0.06 * stroke, len * (0.48 + 0.10 * stroke));
-    vec2 k2 = vec2(-0.19 + 0.12 * stroke, len * (0.84 + 0.16 * stroke));
-    float ld = min(segDist(lp, k0, k1), segDist(lp, k1, k2));
-    float lw = 0.052 - fi * 0.003;
-    float leg = 1.0 - smoothstep(lw * 0.55, lw, ld);
-    float thigh = 1.0 - smoothstep(0.07, 0.12, segDist(lp, vec2(0.02, -0.015), vec2(-0.05, len * 0.34)));
-    leg = max(leg, thigh * 0.95) * smoothstep(0.15, 0.38, sc);
-    vec2 cb = k2;
-    float cd = min(segDist(lp, cb, cb + vec2(-0.16 - 0.03 * stroke, 0.12 + 0.02 * stroke)), min(segDist(lp, cb, cb + vec2(-0.02, 0.17 + 0.04 * stroke)), segDist(lp, cb, cb + vec2(0.11 + 0.03 * stroke, 0.12 - 0.02 * stroke))));
-    float claw = (1.0 - smoothstep(0.009, 0.022, cd)) * smoothstep(0.15, 0.38, sc);
-    legMask += leg;
-    legRim += leg * (1.0 - leg) * 4.0;
-    clawMask += claw;
-  }
-  L += mix(c1, c2, 0.5) * legMask * 0.12 + hotcol(0.82) * (legRim * 1.8 + clawMask * 2.0);
-  dk = max(dk, legMask * 0.92);
+  // Naga timur: tubuh ular yang meliuk, tanpa kaki, jadi siluetnya mengalir.
 
   // Ekor bercabang: kipas sirip bercahaya di ujung tubuh, bergoyang pelan.
   float tailX = (sc - 4.92) * R;
@@ -327,7 +302,7 @@ vec3 dragon(float r, float ang, inout float dk){
   fanSector *= fanOn;
   float fanEdge = fanSector * (1.0 - fanSector) * 4.0;
   finRay *= fanOn;
-  L += bodyCol * fanSector * 0.16 + hotcol(0.82) * (fanEdge * 1.8 + finRay * 1.5);
+  L += bodyCol * fanSector * 0.2 + hotcol(0.6) * fanEdge * 0.7;
   dk = max(dk, fanSector * 0.88);
 
   // Kepala naga besar: tengkorak, moncong, rahang, tanduk, mata, gigi, dan kumis (diperbesar 1.42x).
@@ -357,14 +332,15 @@ vec3 dragon(float r, float ang, inout float dk){
   float horn3 = 1.0 - smoothstep(0.012, 0.030, segDist(hq, vec2(-0.16, 0.19), vec2(-0.10, 0.37)));
   float horn4 = 1.0 - smoothstep(0.016, 0.036, segDist(hq, vec2(-0.03, 0.045), vec2(-0.28, 0.10)));
   float horns = max(max(horn1, horn2), max(max(horn3, horn4), brow * 0.6));
-  float wA = 1.0 - smoothstep(0.011, 0.026, segDist(hq, vec2(0.33, 0.035), vec2(0.52, 0.12)));
-  float wB = 1.0 - smoothstep(0.011, 0.026, segDist(hq, vec2(0.52, 0.12), vec2(0.46, 0.29)));
-  float wC = 1.0 - smoothstep(0.011, 0.026, segDist(hq, vec2(0.31, -0.04), vec2(0.50, -0.11)));
+  vec2 hw = hq + vec2(0.0, 0.035 * sin(hq.x * 16.0 - t * 3.0) * smoothstep(0.3, 0.55, hq.x));
+  float wA = 1.0 - smoothstep(0.006, 0.020, segDist(hw, vec2(0.33, 0.035), vec2(0.52, 0.12)));
+  float wB = 1.0 - smoothstep(0.006, 0.020, segDist(hw, vec2(0.52, 0.12), vec2(0.46, 0.29)));
+  float wC = 1.0 - smoothstep(0.006, 0.020, segDist(hw, vec2(0.31, -0.04), vec2(0.50, -0.11)));
   float whisk = max(max(wA, wB), wC);
   float mane = 1.0 - smoothstep(0.011, 0.032, min(segDist(hq, vec2(-0.12, 0.07), vec2(-0.30, 0.02)), segDist(hq, vec2(-0.11, 0.11), vec2(-0.32, 0.15))));
-  L += bodyCol * headFill * 0.12 + hotcol(0.82) * headRim * 2.2;
-  L += hotcol(0.9) * (horns * 1.5 + whisk * 1.1 + mane * 0.95 + nostril * 2.0);
-  L += hotcol(0.98) * teeth * 2.2;
+  L += bodyCol * headFill * 0.12 + hotcol(0.82) * headRim * 1.6;
+  L += hotcol(0.9) * (horns * 0.95 + whisk * 0.8 + mane * 0.7 + nostril * 1.5);
+  L += hotcol(0.98) * teeth * 1.0;
   L += vec3(1.0) * eye * 2.6 + hotcol(0.55) * (1.0 - pupil) * eye * 1.3;
   L += hotcol(0.78) * mouth * 0.35;
   // Semburan napas naga yang berdenyut dari moncong.
