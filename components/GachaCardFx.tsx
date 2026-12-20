@@ -65,6 +65,8 @@ uniform vec2 uRes;
 uniform float uTime;
 uniform vec2 uMouse;
 uniform float uEnergy;
+uniform float uHover;
+uniform float uIgnite;
 uniform vec2 uCenter;
 uniform float uRadius;
 uniform float uRipple;
@@ -195,9 +197,22 @@ void main() {
     nodeGlow += exp(-pow(dn / (2.4 * px), 2.0));
   }
 
-  col += ringCol * (gOuter * 0.55 + gThin + gInner) * (0.8 + 0.3 * boost + uEnergy * 0.5);
-  col += ringCol * (starCore * (0.7 + 0.35 * boost + uEnergy * 0.5) + starHalo * 0.6);
-  col += mix(uGold, uText, 0.5) * nodeGlow * (0.55 + 0.25 * boost);
+  // Hover pada medali: bintang dan cincin menyala dari tengah seperti sihir yang aktif.
+  float act = clamp(uHover, 0.0, 1.0);
+  float ignite = clamp(uIgnite, 0.0, 1.0);
+  float starCoreWide = exp(-pow(star / ((1.5 + uEnergy * 0.8 + act * 1.3) * px), 2.0));
+  col += ringCol * (gOuter * (0.55 + act * 0.7) + gThin * (1.0 + act * 0.9) + gInner * (1.0 + act * 0.8)) * (0.8 + 0.3 * boost + uEnergy * 0.5 + act * 0.9);
+  col += ringCol * (starCoreWide * (0.7 + 0.35 * boost + uEnergy * 0.5 + act * 1.25) + starHalo * (0.6 + act * 1.1));
+  col += mix(uGold, uText, 0.5) * nodeGlow * (0.55 + 0.25 * boost + act * 1.0);
+
+  // Inti cahaya di tengah bintang
+  float coreGlow = exp(-pow(r / (R * 0.85), 2.0) * 2.6) * act;
+  col += mix(uGold, uText, 0.35) * coreGlow * 0.42;
+
+  // Gelombang aktivasi yang memuai dari tengah ke seluruh lingkaran saat mulai di-hover
+  float frontR = (0.12 + 0.9 * ignite) * R * 1.36;
+  float front = exp(-pow((r - frontR) / ((5.0 + 3.0 * act) * px), 2.0)) * (1.0 - smoothstep(0.6, 1.0, ignite)) * act;
+  col += mix(uGold, uText, 0.55) * front * 1.15;
 
   // Riak saat kartu diketuk / diklik
   if (uRipple >= 0.0) {
@@ -288,6 +303,8 @@ export default function GachaCardFx({
       time: u("uTime"),
       mouse: u("uMouse"),
       energy: u("uEnergy"),
+      hover: u("uHover"),
+      ignite: u("uIgnite"),
       center: u("uCenter"),
       radius: u("uRadius"),
       ripple: u("uRipple"),
@@ -312,6 +329,8 @@ export default function GachaCardFx({
     let radius = 60;
     const mouse = { x: 0, y: 0, tx: 0, ty: 0, energy: 0, target: 0 };
     let ripple = -1;
+    const hover = { value: 0, target: 0, ignite: 0 };
+    let anchorEl: HTMLElement | null = null;
 
     const measure = () => {
       const rect = wrap.getBoundingClientRect();
@@ -328,6 +347,7 @@ export default function GachaCardFx({
 
       // Pusat lingkaran mengikuti elemen medali token ([data-fx-center]) di dalam kartu.
       const anchor = wrap.querySelector<HTMLElement>("[data-fx-center]");
+      anchorEl = anchor;
       if (anchor) {
         const ar = anchor.getBoundingClientRect();
         centerX = ar.left - rect.left + ar.width / 2;
@@ -351,6 +371,8 @@ export default function GachaCardFx({
       gl.uniform1f(loc.time, time);
       gl.uniform2f(loc.mouse, mouse.x * dpr, mouse.y * dpr);
       gl.uniform1f(loc.energy, mouse.energy);
+      gl.uniform1f(loc.hover, hover.value);
+      gl.uniform1f(loc.ignite, hover.ignite);
       gl.uniform2f(loc.center, centerX * dpr, centerY * dpr);
       gl.uniform1f(loc.radius, radius * dpr);
       gl.uniform1f(loc.ripple, ripple);
@@ -403,6 +425,29 @@ export default function GachaCardFx({
       mouse.target = 1;
       ripple = 0;
     };
+    // Hover/fokus pada medali menyalakan bintang dan lingkaran dari tengah.
+    const onAnchorEnter = () => {
+      hover.target = 1;
+      if (hover.value < 0.05) hover.ignite = 0;
+      if (reduced) {
+        hover.value = 1;
+        hover.ignite = 1;
+        draw(0);
+      }
+    };
+    const onAnchorLeave = () => {
+      hover.target = 0;
+      if (reduced) {
+        hover.value = 0;
+        hover.ignite = 0;
+        draw(0);
+      }
+    };
+    const anchorNode = anchorEl;
+    anchorNode?.addEventListener("pointerenter", onAnchorEnter);
+    anchorNode?.addEventListener("pointerleave", onAnchorLeave);
+    anchorNode?.addEventListener("focusin", onAnchorEnter);
+    anchorNode?.addEventListener("focusout", onAnchorLeave);
     wrap.addEventListener("pointermove", onMove);
     wrap.addEventListener("pointerleave", onLeave);
     wrap.addEventListener("pointerdown", onDown);
@@ -428,6 +473,9 @@ export default function GachaCardFx({
       mouse.x += (mouse.tx - mouse.x) * Math.min(1, dt * 10);
       mouse.y += (mouse.ty - mouse.y) * Math.min(1, dt * 10);
       mouse.energy += (mouse.target - mouse.energy) * Math.min(1, dt * 3.5);
+      hover.value += (hover.target - hover.value) * Math.min(1, dt * 6);
+      if (hover.target > 0) hover.ignite = Math.min(1, hover.ignite + dt / 0.7);
+      else hover.ignite = Math.max(0, hover.ignite - dt * 3);
       if (ripple >= 0) {
         ripple += dt;
         if (ripple > 1.4) ripple = -1;
@@ -444,6 +492,10 @@ export default function GachaCardFx({
       wrap.removeEventListener("pointermove", onMove);
       wrap.removeEventListener("pointerleave", onLeave);
       wrap.removeEventListener("pointerdown", onDown);
+      anchorNode?.removeEventListener("pointerenter", onAnchorEnter);
+      anchorNode?.removeEventListener("pointerleave", onAnchorLeave);
+      anchorNode?.removeEventListener("focusin", onAnchorEnter);
+      anchorNode?.removeEventListener("focusout", onAnchorLeave);
       if (vao) gl.deleteVertexArray(vao);
       gl.deleteProgram(prog);
     };
