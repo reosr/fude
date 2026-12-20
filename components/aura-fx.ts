@@ -693,7 +693,9 @@ void main(){
   float fade = smoothstep(0.0, 0.07, uu) * pow(max(1.0 - uu, 0.0), 1.25);
   float tw = (sh > 2.5 && sh < 3.5) ? 0.5 + 0.5 * sin(t * 6.0 + h1 * 40.0) : 1.0;
   float alive = (isBurst > 0.5 && ub > 1.0) ? 0.0 : 1.0;
-  vCol = vec4(col * 1.25, fade * tw * alive * fxk);
+  // kedip individual: tiap partikel menyala dan meredup dengan iramanya sendiri
+  float flk = 0.8 + 0.2 * sin(t * (5.0 + 9.0 * h1) + h2 * TAU);
+  vCol = vec4(col * 1.25, fade * tw * alive * fxk * flk);
 }`;
 
 export const PT_FS = `#version 300 es
