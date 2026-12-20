@@ -22,6 +22,10 @@ type Props = {
   prism?: boolean;
   /** Versi ringkas untuk dock / pratinjau kecil. */
   compact?: boolean;
+  /** Jumlah orb roh es (0..12). Orb di belakang foto digambar di sini; yang di depan di layer="front". */
+  orbs?: number;
+  /** "main" = aura penuh + orb belakang. "front" = kanvas tambahan di ATAS foto, hanya orb yang sedang di depan. */
+  layer?: "main" | "front";
 };
 
 const SPAN = AURA_SPAN;
@@ -110,14 +114,14 @@ function loop(now: number) {
   raf = runners.size ? requestAnimationFrame(loop) : 0;
 }
 
-export default function IceAura({ colors, strength, speed = 1, grade = 0.5, rarity = 1, variant = 1, prism = false, compact = false }: Props) {
+export default function IceAura({ colors, strength, speed = 1, grade = 0.5, rarity = 1, variant = 1, prism = false, compact = false, orbs = 0, layer = "main" }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
-  const goal = useRef({ colors, strength, speed, grade, rarity, variant, prism, compact });
+  const goal = useRef({ colors, strength, speed, grade, rarity, variant, prism, compact, orbs });
   const redraw = useRef<(() => void) | null>(null);
   useEffect(() => {
-    goal.current = { colors, strength, speed, grade, rarity, variant, prism, compact };
+    goal.current = { colors, strength, speed, grade, rarity, variant, prism, compact, orbs };
     redraw.current?.();
-  }, [colors, strength, speed, grade, rarity, variant, prism, compact]);
+  }, [colors, strength, speed, grade, rarity, variant, prism, compact, orbs]);
 
   useEffect(() => {
     const canvas = ref.current;
@@ -131,7 +135,8 @@ export default function IceAura({ colors, strength, speed = 1, grade = 0.5, rari
       rarity: goal.current.rarity,
     };
     // Root frame menerima --ice-surge supaya cincin dan elemen ".ice-react" ikut menyala.
-    const root = canvas.closest<HTMLElement>("[data-rank-side]");
+    const isFront = layer === "front";
+    const root = isFront ? null : canvas.closest<HTMLElement>("[data-rank-side]");
     let clock = 0;
     let prev: number | null = null;
     let visible = true;
@@ -154,15 +159,44 @@ export default function IceAura({ colors, strength, speed = 1, grade = 0.5, rari
       cur.rarity += (g0.rarity - cur.rarity) * k;
 
       // Denyut beku tiap 4,4 detik: dipakai shader (aberasi) dan CSS (--ice-surge).
-      const ph = snap ? 1 : (clock % 4.4) / 4.4;
+      // Dihitung dari waktu absolut supaya lapis main dan front selalu berdenyut serempak.
+      const ph = snap ? 1 : ((seconds * g0.speed * 0.72) % 4.4) / 4.4;
       const pulse = ph < 1 ? Math.pow(1 - ph, 3) : 0;
-      if (root && (pulse > 0.004 || lastSurge > 0.004)) root.style.setProperty("--ice-surge", pulse.toFixed(3));
-      lastSurge = pulse;
+      // CSS surge diberi serangan halus supaya cincin tidak menyala mendadak.
+      const atk = Math.min(1, ph / 0.12);
+      const surge = pulse * atk * atk * (3 - 2 * atk);
+      if (root && (surge > 0.004 || lastSurge > 0.004)) root.style.setProperty("--ice-surge", surge.toFixed(3));
+      lastSurge = surge;
 
       const scale = getRenderScale();
       const size = Math.max(1, Math.round(canvas.clientWidth * (scale > 0 ? scale : 0.8)));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
+
+      // Waktu orb absolut (melingkar tiap 120 dtk) supaya dua lapis kanvas sinkron.
+      const orbT = snap ? 17 : seconds % 120;
+      const orbCount = Math.max(0, Math.min(12, Math.floor(g0.orbs ?? 0)));
+      if (isFront) {
+        if (orbCount <= 0) return;
+        const outF = renderIceAuraGL(size, {
+          rgb: cur.rgb,
+          t: clock,
+          power: cur.power * (g0.compact ? 0.92 : 1),
+          grade: cur.grade,
+          rarity: cur.rarity,
+          variant: g0.variant,
+          prism: g0.prism,
+          particles: 0,
+          pulse,
+          orbs: orbCount,
+          orbT,
+          phase: ph,
+          mode: "front",
+          detail: g0.compact ? 0.5 : 1,
+        });
+        if (outF) ctx.drawImage(outF, 0, 0, size, size, 0, 0, size, size);
+        return;
+      }
 
       // Jumlah partikel naik per tingkat rarity: rare 8 ... legendary 36 (bokeh, salju jatuh, kilau bintang).
       const rarityStep = Math.max(0, Math.min(4, Math.round(cur.rarity)));
@@ -180,6 +214,11 @@ export default function IceAura({ colors, strength, speed = 1, grade = 0.5, rari
         prism: g0.prism,
         particles,
         pulse,
+        orbs: orbCount,
+        orbT,
+        phase: ph,
+        mode: "full",
+        detail: g0.compact ? 0.5 : 1,
       });
       if (!out) {
         paintFallback(ctx, size, cur.rgb, cur.power, cur.rarity);

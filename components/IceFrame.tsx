@@ -1,7 +1,6 @@
 "use client";
 
 import type { CSSProperties, ReactNode } from "react";
-import SpiritOrbs from "@/components/SpiritOrbs";
 import IceAura from "@/components/IceAura";
 import { getGachaFrameMeta } from "@/lib/gacha-rewards";
 
@@ -721,6 +720,8 @@ export function IceFrame({
   const backgroundGlow = (look.rarity >= 4 ? 0.09 : 0.04 + look.aura * 0.06).toFixed(2);
   // Kekuatan aura WebGL2 es (mandala salju, aurora, kristal, retakan beku).
   const auraPower = look.rarity >= 4 ? 1.2 + (look.aura - 1.34) * 0.6 : 0.45 + look.aura * 0.8;
+  // Orb roh es sekarang digambar mesin WebGL2 (orbit 3D depan-belakang foto), bukan SpiritOrbs generik.
+  const orbCount = look.orbs > 0 ? (compact ? Math.min(look.orbs, 3) : Math.min(look.orbs, 12)) : 0;
   const tickCount = compact ? Math.min(look.ticks, 16) : look.ticks;
   const snowCount = compact ? Math.min(look.snow, 6) : still ? Math.min(look.snow, 12) : look.snow;
   const shardCount = compact ? Math.min(look.crystals, 4) : look.crystals;
@@ -759,6 +760,7 @@ export function IceFrame({
             variant={tierIndex}
             prism={look.prism}
             compact={compact}
+            orbs={orbCount}
           />
         </div>
       )}
@@ -802,20 +804,6 @@ export function IceFrame({
 
       <IceSnow c1={c1} c2={c2} count={snowCount} compact={compact} />
 
-      {look.orbs > 0 && (
-        <SpiritOrbs
-          kind="light"
-          tierIndex={tierIndex}
-          count={compact ? Math.min(look.orbs, 3) : look.orbs}
-          color={c1}
-          accent={c2}
-          hot={c3}
-          compact={compact}
-          prism={look.prism}
-          ribbons={0}
-        />
-      )}
-
       <div
         className="absolute overflow-hidden rounded-full"
         style={{ inset: thickness, background: "radial-gradient(circle at 50% 32%, #183a56 0%, #0b2036 48%, #06121f 82%)" }}
@@ -846,6 +834,24 @@ export function IceFrame({
           style={{ boxShadow: `inset 0 0 0 1px rgba(${c1},0.55), inset 0 0 14px rgba(${c2},0.2)` }}
         />
       </div>
+
+      {/* Orb roh es yang sedang lewat di DEPAN foto (lapis belakang digambar di IceAura utama). */}
+      {orbCount > 0 && look.aura > 0 && (
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <IceAura
+            layer="front"
+            colors={look.colors}
+            strength={auraPower * (compact ? 0.88 : 1)}
+            speed={0.75 + look.aura * 0.30}
+            grade={tierIndex / (ICE_LOOKS.length - 1)}
+            rarity={look.rarity}
+            variant={tierIndex}
+            prism={look.prism}
+            compact={compact}
+            orbs={orbCount}
+          />
+        </div>
+      )}
 
       {overlay}
     </div>
