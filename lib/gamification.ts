@@ -12,6 +12,11 @@ export const PROFILE_KEY = "fude_profile";
 export const XP_KEY = "fude_xp";
 export const XP_REWARDS_KEY = "fude_xp_rewards";
 
+// EXP Hadiah: didapat dari XP Scroll di Gacha, dipakai untuk membuka Aura Frame Cahaya.
+// Terpisah dari EXP belajar, jadi tidak menaikkan level belajar dan tidak memberi token.
+export const GACHA_XP_KEY = "fude_gacha_xp";
+export const GACHA_XP_EVENTS_KEY = "fude_gacha_xp_events";
+
 export const XP_BASE_KEY = "fude_xp_base";
 export const XP_EVENTS_KEY = "fude_xp_events";
 
@@ -33,6 +38,7 @@ export const ECONOMY_VERSION_KEY = "fude_economy_version";
 export const PROFILE_UPDATED_EVENT = "fude-profile-updated";
 export const XP_UPDATED_EVENT = "fude-xp-updated";
 export const TOKEN_UPDATED_EVENT = "fude-token-updated";
+export const GACHA_XP_UPDATED_EVENT = "fude-gacha-xp-updated";
 
 // =====================================================
 // ECONOMY CONFIGURATION
@@ -1232,6 +1238,110 @@ export function getFudeXp(): number {
   } catch (error) {
     console.error("Gagal membaca saldo EXP:", error);
     return 0;
+  }
+}
+
+// =====================================================
+// EXP HADIAH (GACHA)
+// =====================================================
+
+function readGachaXpEvents(): FudeXpEvent[] {
+  if (typeof window === "undefined") return [];
+  try {
+    const raw = localStorage.getItem(GACHA_XP_EVENTS_KEY);
+    if (!raw) return [];
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter(
+      (item): item is FudeXpEvent =>
+        !!item &&
+        typeof item === "object" &&
+        "id" in item &&
+        "amount" in item &&
+        typeof (item as FudeXpEvent).id === "string" &&
+        (item as FudeXpEvent).id.length > 0 &&
+        typeof (item as FudeXpEvent).amount === "number" &&
+        Number.isFinite((item as FudeXpEvent).amount) &&
+        (item as FudeXpEvent).amount > 0
+    );
+  } catch {
+    return [];
+  }
+}
+
+export function getGachaXp(): number {
+  if (typeof window === "undefined") return 0;
+  try {
+    const stored = Number(localStorage.getItem(GACHA_XP_KEY));
+    if (Number.isFinite(stored) && stored > 0) return Math.floor(stored);
+  } catch {
+    // Abaikan penyimpanan yang tidak tersedia.
+  }
+  // Cadangan: jumlahkan ledger kalau saldo utama hilang.
+  return readGachaXpEvents().reduce((sum, event) => sum + event.amount, 0);
+}
+
+/** Level EXP Hadiah (kurva sama dengan level belajar). */
+export function getGachaLevelInfo(): LevelInfo {
+  return getLevelInfo(getGachaXp());
+}
+
+export function subscribeGachaXp(onChange: () => void): () => void {
+  if (typeof window === "undefined") return () => {};
+  window.addEventListener(GACHA_XP_UPDATED_EVENT, onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    window.removeEventListener(GACHA_XP_UPDATED_EVENT, onChange);
+    window.removeEventListener("storage", onChange);
+  };
+}
+
+/** Saat level EXP Hadiah naik, Aura Frame Cahaya yang levelnya tercapai ikut terbuka. */
+function enqueueGachaFrameUnlocks(previousXp: number, nextXp: number): void {
+  if (nextXp <= previousXp) return;
+  const previousLevel = getLevelInfo(previousXp).level;
+  const nextLevel = getLevelInfo(nextXp).level;
+  if (nextLevel <= previousLevel) return;
+  const unlocked = RANKS.filter(
+    (rank) => rank.from > previousLevel && rank.from <= nextLevel
+  );
+  for (const rank of unlocked) {
+    enqueueRewardUnlock({
+      id: `gacha-frame:light:${rank.name}:${rank.from}`,
+      type: "aura-frame",
+      name: rank.name,
+      level: rank.from,
+      categoryLabel: "AURA FRAME",
+      description: `Aura Frame ${rank.name} kini terbuka lewat EXP Hadiah dan siap digunakan.`,
+    });
+  }
+}
+
+/** Satu XP Scroll hanya memberi EXP Hadiah satu kali (id unik per roll). */
+export function awardGachaXpOnce(rewardId: string, amount: number): boolean {
+  if (typeof window === "undefined") return false;
+  if (!rewardId || !Number.isFinite(amount) || amount <= 0) return false;
+
+  try {
+    const safeAmount = Math.floor(amount);
+    if (safeAmount <= 0) return false;
+
+    const events = readGachaXpEvents();
+    if (events.some((event) => event.id === rewardId)) return false;
+
+    const previousTotal = getGachaXp();
+    const nextTotal = previousTotal + safeAmount;
+    localStorage.setItem(GACHA_XP_KEY, String(nextTotal));
+    localStorage.setItem(
+      GACHA_XP_EVENTS_KEY,
+      JSON.stringify([...events, { id: rewardId, amount: safeAmount }])
+    );
+    enqueueGachaFrameUnlocks(previousTotal, nextTotal);
+    window.dispatchEvent(new Event(GACHA_XP_UPDATED_EVENT));
+    return true;
+  } catch (error) {
+    console.error("Gagal memberikan EXP Hadiah:", error);
+    return false;
   }
 }
 
