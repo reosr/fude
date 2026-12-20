@@ -28277,5 +28277,352 @@
         ]
       }
     ]
+  },
+  {
+    "bab": 38,
+    "level": "N3",
+    "title": "N3 Bunpou 38: Ungkapan Lanjutan, Partikel, dan Adverbia",
+    "tips": "<b>Bab ini melengkapi materi N3 dengan ungkapan dan partikel yang sering muncul dalam percakapan dan tulisan.</b><br><br>Pola yang dibahas: <b>など／なんか／なんて</b> (memberi contoh), <b>ところで</b> (omong-omong), <b>ところが</b> (tetapi ternyata), <b>それとも</b> (atau), <b>つまり</b> (dengan kata lain), <b>まさか</b> (masa?), <b>まるで</b> (seolah-olah), dan <b>つい</b> (tanpa sengaja).<br><br><b>Catatan:</b> Adverbia dan partikel ini sering tercampur dengan kosakata sehari-hari; perhatikan konteks kalimat untuk membedakan makna gramatikalnya.",
+    "grammar": [
+      {
+        "level": "N3",
+        "pattern": "Kata Benda／Kata Kerja bentuk biasa + など／なんか／なんて — seperti ...; ... dan sebagainya",
+        "formula": "[Kata Benda] + など／なんか／なんて。<br>Varian: [Kata Kerja bentuk biasa] + など／なんか／なんて + [Kata Benda].",
+        "meaning": "seperti ...; ... dan sebagainya; contoh-contoh seperti ...",
+        "explanation": "<b>など</b> dipakai untuk memberi contoh dari suatu kelompok tanpa menyebutkan semuanya. <b>なんか</b> dan <b>なんて</b> lebih santai dan sering membawa nuansa meremehkan, terkejut, atau mengecilkan.",
+        "nuance": "など terasa netral/formal; なんか/なんて terasa percakapan dan bisa menyiratkan sikap.",
+        "memo": "Bandingkan: りんごなど = seperti apel (netral). りんごなんか = apel-apel (meremehkan/terkejut).",
+        "register": "など netral; なんか/なんて percakapan.",
+        "compare": [
+          {
+            "with": "とか～とか",
+            "diff": "とか～とか menyebut beberapa contoh secara eksplisit; など menunjukkan contoh dari kelompok yang lebih luas."
+          },
+          {
+            "with": "などという",
+            "diff": "などという dipakai sebelum kata benda untuk mendefinisikan atau menyebut nama."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan なんか/なんて dalam tulisan formal; gunakan など.",
+          "Jangan samakan など dengan などか (yang berarti 'atau semacamnya' dalam konteks pertanyaan)."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>果物<rt>くだもの</rt></ruby>など<ruby>買<rt>か</rt></ruby>いました。",
+            "id": "Saya membeli buah-buahan dan sebagainya."
+          },
+          {
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>なんかに<ruby>負<rt>ま</rt></ruby>けるものか。",
+            "id": "Masa kalah sama dia (orang seperti dia)?"
+          },
+          {
+            "kanji": "<ruby>雨<rt>あめ</rt></ruby>なんか<ruby>気<rt>き</rt></ruby>にしない。",
+            "id": "Hujan? Nggak peduli."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "ところで — omong-omong; ngomong-ngomong; bicara soal lain",
+        "formula": "ところで + [kalimat baru].",
+        "meaning": "omong-omong; ngomong-ngomong; bicara soal lain; by the way",
+        "explanation": "<b>ところで</b> dipakai untuk memulai topik baru yang tidak langsung berkaitan dengan pembicaraan sebelumnya. Sering muncul di awal kalimat.",
+        "nuance": "Ada kesan 'oh iya, omong-omong' — perpindahan topik yang santai.",
+        "memo": "Bandingkan dengan ちなみに (kebetulan/sekadar info) dan そういえば (oh iya, teringat).",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "ちなみに",
+            "diff": "ちなみに menambah informasi yang terkait; ところで memulai topik baru."
+          },
+          {
+            "with": "そういえば",
+            "diff": "そういえば muncul karena teringat sesuatu; ところで adalah perpindahan topik yang disengaja."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan ところで untuk menyambung alasan; gunakan だから/それで.",
+          "Jangan gunakan ところで di tengah kalimat; ia biasanya di awal kalimat/topik baru."
+        ],
+        "examples": [
+          {
+            "kanji": "ところで、<ruby>明日<rt>あした</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>は？",
+            "id": "Omong-omong, rencana besok gimana?"
+          },
+          {
+            "kanji": "ところで、<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>元気<rt>げんき</rt></ruby>ですか。",
+            "id": "Ngomong-ngomong, kabar Tanaka-san gimana?"
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "ところが — tetapi ternyata; namun kenyataannya",
+        "formula": "[Kalimat 1]。ところが、[Kalimat 2]。",
+        "meaning": "tetapi ternyata; namun kenyataannya; padahal harapannya ...",
+        "explanation": "<b>ところが</b> dipakai ketika hasil atau kenyataan berbeda dari harapan atau dugaan sebelumnya. Nuansanya lebih kuat dari でも/しかし.",
+        "nuance": "Ada kesan 'ternyata' — hasil yang mengejutkan atau tidak sesuai harapan.",
+        "memo": "Bandingkan: でも = tetapi (netral); ところが = tetapi ternyata (ada unsur kejutan).",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "でも／しかし",
+            "diff": "でも/しかし menyatakan kontras biasa; ところが menyatakan hasil yang berbeda dari harapan."
+          },
+          {
+            "with": "のに",
+            "diff": "のに menyatakan 'padahal' dalam satu kalimat; ところが menghubungkan dua kalimat dengan nuansa kejutan."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan ところが untuk kontras biasa tanpa unsur kejutan.",
+          "Jangan letakkan ところが di tengah kalimat; ia biasanya di awal kalimat kedua."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby> 열심히<rt>がんば</rt></ruby>った。ところが、<ruby>失敗<rt>しっぱい</rt></ruby>した。",
+            "id": "Sudah berusaha keras. Tapi ternyata gagal."
+          },
+          {
+            "kanji": "<ruby>天気<rt>てんき</rt></ruby>がいい。ところが、<ruby>寒<rt>さむ</rt></ruby>い。",
+            "id": "Cuaca cerah. Tapi ternyata dingin."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "それとも — atau; ataukah; ... atau ...?",
+        "formula": "[Pilihan A] それとも [Pilihan B]？",
+        "meaning": "atau; ataukah; ... atau ...?",
+        "explanation": "<b>それとも</b> dipakai untuk menawarkan pilihan antara dua atau lebih alternatif, biasanya dalam pertanyaan.",
+        "nuance": "Ada kesan 'pilih salah satu' — penawaran pilihan yang eksplisit.",
+        "memo": "Bandingkan: または = atau (netral, bisa di tengah kalimat); それとも = atau (dalam pertanyaan, menawarkan pilihan).",
+        "register": "Netral; umum dalam percakapan.",
+        "compare": [
+          {
+            "with": "または",
+            "diff": "または bisa dipakai di tengah kalimat tanpa pertanyaan; それとも biasanya dalam pertanyaan."
+          },
+          {
+            "with": "もしくは",
+            "diff": "もしくは lebih formal; それとも lebih percakapan."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan それとも di tengah kalimat pernyataan; gunakan または/もしくは.",
+          "Jangan gunakan それとも untuk lebih dari dua pilihan tanpa mengulangnya."
+        ],
+        "examples": [
+          {
+            "kanji": "<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みますか、それとも<ruby>コーヒー<rt>コーヒー</rt></ruby>にしますか。",
+            "id": "Mau minum teh, atau kopi?"
+          },
+          {
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>行く？それとも<ruby>明日<rt>あした</rt></ruby>？",
+            "id": "Pergi hari ini? Atau besok?"
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "つまり — dengan kata lain; intinya; artinya",
+        "formula": "つまり + [penjelasan ulang/kesimpulan].",
+        "meaning": "dengan kata lain; intinya; artinya; to put it simply",
+        "explanation": "<b>つまり</b> dipakai untuk merangkum atau menjelaskan kembali suatu hal dengan cara yang lebih sederhana. Sering di awal kalimat.",
+        "nuance": "Ada kesan 'intinya gini' — merangkum atau memperjelas.",
+        "memo": "Bandingkan: 要するに (intinya, lebih formal); つまり (dengan kata lain, lebih umum).",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "要するに",
+            "diff": "要するに lebih formal dan tegas; つまり lebih umum dan percakapan."
+          },
+          {
+            "with": "すなわち",
+            "diff": "すなわち lebih formal/literer; つまり lebih sehari-hari."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan つまり untuk menambah informasi baru; gunakan また/さらに.",
+          "Jangan gunakan つまり di tengah kalimat; ia biasanya di awal kalimat."
+        ],
+        "examples": [
+          {
+            "kanji": "つまり、<ruby>時間<rt>じかん</rt></ruby>がないということです。",
+            "id": "Intinya, tidak ada waktu."
+          },
+          {
+            "kanji": "つまり、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>嘘<rt>うそ</rt></ruby>だった。",
+            "id": "Dengan kata lain, semuanya bohong."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "まさか — masa?; tidak mungkin; tidak menyangka",
+        "formula": "まさか + [kalimat] (＋だろう／とは).",
+        "meaning": "masa?; tidak mungkin; tidak menyangka; no way",
+        "explanation": "<b>まさか</b> dipakai untuk menyatakan ketidakpercayaan atau keterkejutan terhadap sesuatu yang tidak diduga. Sering dengan だろう/とは.",
+        "nuance": "Ada kesan 'masa sih?' — keterkejutan atau penolakan terhadap kemungkinan.",
+        "memo": "Bandingkan: 本当に (benar-benar) menyatakan kepastian; まさか menyatakan ketidakpercayaan.",
+        "register": "Percakapan; umum dalam dialog.",
+        "compare": [
+          {
+            "with": "本当に",
+            "diff": "本当に menyatakan kepastian; まさか menyatakan ketidakpercayaan."
+          },
+          {
+            "with": "まさか～ないだろう",
+            "diff": "まさか～ないだろう menyatakan 'tidak mungkin ...' dengan keyakinan."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan まさか dalam tulisan formal; gunakan まさか～とは思わなかった.",
+          "Jangan gunakan まさか untuk menyatakan kepastian; ia selalu menyatakan ketidakpercayaan."
+        ],
+        "examples": [
+          {
+            "kanji": "まさか、<ruby>彼<rt>かれ</rt></ruby>が<ruby>来<rt>く</rt></ruby>るとは思わなかった。",
+            "id": "Masa dia datang, nggak nyangka."
+          },
+          {
+            "kanji": "まさか、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るとは。",
+            "id": "Masa hujan? (tidak menyangka)"
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "まるで — seolah-olah; seperti; bagaikan",
+        "formula": "まるで + [Kata Benda／Kalimat] + のようだ／かのようだ／みたいだ。",
+        "meaning": "seolah-olah; seperti; bagaikan; just like",
+        "explanation": "<b>まるで</b> dipakai untuk menyatakan perbandingan yang kuat — 'seolah-olah benar-benar ...'. Sering dipasangkan dengan ようだ/みたいだ.",
+        "nuance": "Ada kesan 'bagaikan ...' — perbandingan yang dramatis.",
+        "memo": "Bandingkan: みたい (seperti) netral; まるで ... ようだ lebih kuat dan dramatis.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "みたい",
+            "diff": "みたい = seperti (netral); まるで ... ようだ = seolah-olah (lebih kuat)."
+          },
+          {
+            "with": "ちょうど",
+            "diff": "ちょうど = tepat/sewaktu; まるで = seolah-olah (perbandingan)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan まるで tanpa ようだ/みたいだ; ia biasanya dipasangkan.",
+          "Jangan gunakan まるで untuk menyatakan waktu; gunakan ちょうど."
+        ],
+        "examples": [
+          {
+            "kanji": "まるで<ruby>夢<rt>ゆめ</rt></ruby>のようだ。",
+            "id": "Seolah-olah mimpi."
+          },
+          {
+            "kanji": "まるで<ruby>子供<rt>こども</rt></ruby>みたいに<ruby>泣<rt>な</rt></ruby>いた。",
+            "id": "Menangis seperti anak kecil."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "つい — tanpa sengaja; tak terasa; baru saja",
+        "formula": "つい + [Kata Kerja bentuk biasa].",
+        "meaning": "tanpa sengaja; tak terasa; baru saja; just now",
+        "explanation": "<b>つい</b> dipakai untuk menyatakan tindakan yang dilakukan tanpa sengaja atau tanpa disadari. Juga bisa berarti 'baru saja' (ついさっき).",
+        "nuance": "Ada kesan 'nggak sengaja' — tindakan yang tidak direncanakan.",
+        "memo": "Bandingkan: わざと (sengaja) adalah kebalikan dari つい (tanpa sengaja).",
+        "register": "Percakapan; umum dalam dialog.",
+        "compare": [
+          {
+            "with": "わざと",
+            "diff": "わざと = sengaja; つい = tanpa sengaja (kebalikan)."
+          },
+          {
+            "with": "ついさっき",
+            "diff": "ついさっき = baru saja (waktu); つい + V = tanpa sengaja (tindakan)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan つい untuk tindakan yang disengaja; gunakan わざと.",
+          "Jangan samakan つい (tanpa sengaja) dengan ついに (akhirnya) — keduanya berbeda."
+        ],
+        "examples": [
+          {
+            "kanji": "つい<ruby>買<rt>か</rt></ruby>ってしまった。",
+            "id": "Tanpa sengaja sudah beli."
+          },
+          {
+            "kanji": "つい<ruby>寝過<rt>ねす</rt></ruby>ごしてしまった。",
+            "id": "Tanpa sengaja ketiduran (oversleep)."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "kanji": "など",
+        "kana": "など",
+        "romaji": "nado",
+        "meaning": "dan sebagainya; seperti"
+      },
+      {
+        "kanji": "なんか",
+        "kana": "なんか",
+        "romaji": "nanka",
+        "meaning": "seperti; ... (meremehkan)"
+      },
+      {
+        "kanji": "なんて",
+        "kana": "なんて",
+        "romaji": "nante",
+        "meaning": "seperti; ... (terkejut/meremehkan)"
+      },
+      {
+        "kanji": "ところで",
+        "kana": "ところで",
+        "romaji": "tokoro de",
+        "meaning": "omong-omong; by the way"
+      },
+      {
+        "kanji": "ところが",
+        "kana": "ところが",
+        "romaji": "tokoro ga",
+        "meaning": "tetapi ternyata"
+      },
+      {
+        "kanji": "それとも",
+        "kana": "それとも",
+        "romaji": "sore tomo",
+        "meaning": "atau; ataukah"
+      },
+      {
+        "kanji": "つまり",
+        "kana": "つまり",
+        "romaji": "tsumari",
+        "meaning": "dengan kata lain; intinya"
+      },
+      {
+        "kanji": "まさか",
+        "kana": "まさか",
+        "romaji": "masaka",
+        "meaning": "masa?; tidak mungkin"
+      },
+      {
+        "kanji": "まるで",
+        "kana": "まるで",
+        "romaji": "maru de",
+        "meaning": "seolah-olah; seperti"
+      },
+      {
+        "kanji": "つい",
+        "kana": "つい",
+        "romaji": "tsui",
+        "meaning": "tanpa sengaja; baru saja"
+      }
+    ],
+    "vocabAttribution": "Materi tambahan N3 Bunpou 38 (ungkapan lanjutan) — disusun untuk melengkapi coverage N3."
   }
 ]

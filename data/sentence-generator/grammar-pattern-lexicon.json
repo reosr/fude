@@ -9077,6 +9077,94 @@
       "recognitionMarkers": [],
       "register": "Sopan (丁寧体)",
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b38-0",
+      "level": "N3",
+      "bab": 38,
+      "pattern": "Kata Benda／Kata Kerja bentuk biasa + など／なんか／なんて — seperti ...; ... dan sebagainya",
+      "meaning": "seperti ...; ... dan sebagainya; contoh-contoh seperti ...",
+      "formula": "[Kata Benda] + など／なんか／なんて。<br>Varian: [Kata Kerja bentuk biasa] + など／なんか／なんて + [Kata Benda].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b38-1",
+      "level": "N3",
+      "bab": 38,
+      "pattern": "ところで — omong-omong; ngomong-ngomong; bicara soal lain",
+      "meaning": "omong-omong; ngomong-ngomong; bicara soal lain; by the way",
+      "formula": "ところで + [kalimat baru].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b38-2",
+      "level": "N3",
+      "bab": 38,
+      "pattern": "ところが — tetapi ternyata; namun kenyataannya",
+      "meaning": "tetapi ternyata; namun kenyataannya; padahal harapannya ...",
+      "formula": "[Kalimat 1]。ところが、[Kalimat 2]。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b38-3",
+      "level": "N3",
+      "bab": 38,
+      "pattern": "それとも — atau; ataukah; ... atau ...?",
+      "meaning": "atau; ataukah; ... atau ...?",
+      "formula": "[Pilihan A] それとも [Pilihan B]？",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b38-4",
+      "level": "N3",
+      "bab": 38,
+      "pattern": "つまり — dengan kata lain; intinya; artinya",
+      "meaning": "dengan kata lain; intinya; artinya; to put it simply",
+      "formula": "つまり + [penjelasan ulang/kesimpulan].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b38-5",
+      "level": "N3",
+      "bab": 38,
+      "pattern": "まさか — masa?; tidak mungkin; tidak menyangka",
+      "meaning": "masa?; tidak mungkin; tidak menyangka; no way",
+      "formula": "まさか + [kalimat] (＋だろう／とは).",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b38-6",
+      "level": "N3",
+      "bab": 38,
+      "pattern": "まるで — seolah-olah; seperti; bagaikan",
+      "meaning": "seolah-olah; seperti; bagaikan; just like",
+      "formula": "まるで + [Kata Benda／Kalimat] + のようだ／かのようだ／みたいだ。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b38-7",
+      "level": "N3",
+      "bab": 38,
+      "pattern": "つい — tanpa sengaja; tak terasa; baru saja",
+      "meaning": "tanpa sengaja; tak terasa; baru saja; just now",
+      "formula": "つい + [Kata Kerja bentuk biasa].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     }
   ]
 }
