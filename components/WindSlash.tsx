@@ -574,7 +574,6 @@ function wsLoop(now: number) {
   wsRaf = wsRunners.size ? requestAnimationFrame(wsLoop) : 0;
 }
 
-console.log("[WindSlash] module loaded");
 export default function WindCyclone({
   tierIndex,
   colors,
@@ -586,16 +585,13 @@ export default function WindCyclone({
 }) {
   const wrapRef = useRef<HTMLSpanElement>(null);
   const cvRef = useRef<HTMLCanvasElement>(null);
-  console.log("[WindSlash] render, compact=", compact);
 
   useEffect(() => {
-    console.log("[WindSlash] useEffect entered, compact=", compact);
     if (compact) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const wrap = wrapRef.current;
     const canvas = cvRef.current;
     if (!wrap || !canvas) return;
-    console.log("[WindSlash] effect start", compact);
     const state = initGL();
     if (!state || !sharedGLCanvas) return;
     const { gl, vao, rim, shard, blade, glyph, slash, tex } = state;
@@ -620,7 +616,6 @@ export default function WindCyclone({
     let cleared = false;
 
     const resize = () => {
-      console.log("[WindSlash] resize", wrap.clientWidth);
       const box = Math.max(1, wrap.clientWidth || 1);
       dpr = Math.min(2, window.devicePixelRatio || 1) * getRenderScale();
       const px = Math.max(1, Math.round(box * SPAN * dpr));
@@ -644,7 +639,6 @@ export default function WindCyclone({
 
     const draw = () => {
       if (!size) return;
-      console.log("[WindSlash] draw", size, "visible", visible, "still", !!wrap.closest(".rf-still"));
       const gust = gustAt(t);
       const g = t % GUST_CYCLE;
       const cyc = Math.floor(t / GUST_CYCLE);
@@ -741,7 +735,6 @@ export default function WindCyclone({
     };
 
     const run = (seconds: number) => {
-      console.log("[WindSlash] run", seconds, "visible", visible, "still", !!wrap.closest(".rf-still"));
       const dt = Math.min(0.05, Math.max(0, seconds - lastSec));
       lastSec = seconds;
       const still = !!wrap.closest(".rf-still");
@@ -770,7 +763,6 @@ export default function WindCyclone({
     io.observe(wrap);
     resize();
     wsRunners.add(run);
-    console.log("[WindSlash] register runner, total", wsRunners.size);
     if (!wsRaf) wsRaf = requestAnimationFrame(wsLoop);
 
     return () => {
