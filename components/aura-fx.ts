@@ -436,9 +436,18 @@ vec3 dragonPearl(vec2 p, float roar){
        + mix(c1, c2, 0.5) * (flame * 1.1 + glw * 0.45);
 }
 
+// Simpangan jalur kepala (radial) sebagai fungsi waktu. Beberapa frekuensi tak sebanding + bentuk miring (bukan sinus murni),
+// jadi liukannya tidak berulang kaku dan ada tikungan tajam diselingi lengkung landai.
+float pathLat(float tau){
+  float a = 0.9 * tau;
+  float b = 1.55 * tau + 1.0;
+  return 0.115 * sin(a + 0.55 * sin(a * 0.5 + 0.7)) + 0.055 * sin(b + 0.6 * sin(b)) + 0.03 * sin(2.7 * tau + 2.0);
+}
+
 vec3 dragon(float r, float ang, inout float dk){
   if (r < 0.9 || r > 2.5) return vec3(0.0);
   const float LB = 4.7;   // panjang badan (radian)
+  const float VB = 0.34;  // kecepatan jejak: badan di sc melewati titik yang dilewati kepala sc/VB detik lalu
 
   // Irama: roar memuncak bersama surge, di sela itu berdenyut pelan.
   float surgeK = exp(-mod(t, surgeP) * 1.8);
@@ -446,15 +455,21 @@ vec3 dragon(float r, float ang, inout float dk){
   float open = 0.014 + 0.040 * roar;
 
   // Kepala melaju, melambat, melesat lagi.
-  float headA = t * 0.25 + 0.30 * sin(t * 0.5) + 0.06 * sin(t * 1.9 + 1.0);
+  float headA = t * 0.34 + 0.32 * sin(t * 0.6) + 0.05 * sin(t * 2.3 + 1.0);
   float dd = wrapA(ang - headA);
   float sc = mod(-dd, TAU);       // jarak ke belakang kepala (radian)
 
   // ---------- Kepala + mutiara ----------
-  float bob = 0.03 * sin(t * 1.05 + 0.8) + 0.012 * sin(t * 2.4);
-  float Rh = 1.42 + 0.02 * sin(t * 0.8) + bob;
+  // Gerak jalur: badan mengikuti jejak kepala (follow-the-leader). Sebelum surge badan menggulung (coil), saat surge terlepas.
+  float coil = smoothstep(surgeP - 1.3, surgeP - 0.1, mod(t, surgeP));
+  float amp = 0.9 * (1.0 + 0.45 * coil - 0.3 * surgeK);
+  float lat0 = pathLat(t);
+  float latD = (pathLat(t + 0.05) - pathLat(t - 0.05)) / 0.1;
+  float Rh = 1.42 + amp * lat0 + 0.012 * sin(t * 2.4);
+  float headSlope = -amp * latD / VB / Rh;
   vec2 hq0 = vec2(dd * r, r - Rh) / 1.3;
-  float hr = 0.18 * sin(t * 1.3) + 0.07 * sin(t * 2.7 + 1.0) - 0.05 + 0.10 * roar;
+  // Kepala menghadap arah geraknya, ditambah anggukan, getar kecil saat meraung, dan sentakan saat surge.
+  float hr = atan(headSlope) + 0.08 * sin(t * 1.3) + 0.12 * roar + 0.025 * roar * sin(t * 17.0) - 0.16 * surgeK;
   vec2 hq = rot2(hq0, hr);
   vec3 bc0 = mix(c1, c2, 0.5 + 0.5 * sin(t));
   vec3 Lh = vec3(0.0);
@@ -466,20 +481,21 @@ vec3 dragon(float r, float ang, inout float dk){
 
   // ---------- Badan ----------
   float bodyVis = 1.0 - smoothstep(LB - 0.25, LB, sc);
-  float Ab = smoothstep(0.0, 1.5, sc) * (0.45 + 0.55 * smoothstep(0.8, 3.6, sc)) * (1.0 - 0.25 * smoothstep(3.8, LB, sc));
-  float ph1 = sc * 3.3 - t * 2.3;
-  float ph2 = sc * 7.5 - t * 4.2 + 1.3;
-  float swim = Ab * (0.15 * sin(ph1) + 0.035 * sin(ph2));
-  float dsw = Ab * (0.15 * 3.3 * cos(ph1) + 0.035 * 7.5 * cos(ph2));
-  float R = 1.42 + 0.02 * sin(t * 0.8 + sc * 0.7) + swim;
-  float slope = dsw / R;
+  float tau = t - sc / VB;
+  float whip = 1.0 + 0.5 * smoothstep(1.8, LB, sc);        // ekor mencambuk lebih lebar
+  float latB = pathLat(tau);
+  float latBd = (pathLat(tau + 0.05) - pathLat(tau - 0.05)) / 0.1;
+  float R = 1.42 + amp * whip * latB
+          + 0.010 * sin(sc * 10.0 - t * 6.0) * smoothstep(0.0, 0.5, sc)
+          + 0.012 * sin(t * 2.4) * (1.0 - smoothstep(0.0, 1.0, sc));
+  float slope = -amp * whip * latBd / VB / R;
   float dpr = (r - R) / sqrt(1.0 + slope * slope);   // jarak tegak lurus ke garis tengah
 
   // Gelombang denyut surge: menyapu dari kepala ke ekor, badan menggembung sesaat.
   float wv = mod(t, surgeP) * 3.2;
   float pulse = exp(-pow((sc - wv) / 0.55, 2.0));
   float prof = pow(clamp(1.0 - sc / (LB + 0.1), 0.0, 1.0), 0.62);
-  float th = (0.028 + 0.118 * prof) * (1.0 + 0.07 * sin(sc * 5.0 - t * 1.6) + 0.09 * pulse);
+  float th = (0.028 + 0.118 * prof) * (1.0 + 0.10 * sin(sc * 6.0 - t * 4.5) + 0.09 * pulse + 0.06 * coil);
 
   float sa = sc * 1.42;
   float u = dpr / max(th, 0.001);               // -1 perut ... +1 punggung
@@ -489,7 +505,7 @@ vec3 dragon(float r, float ang, inout float dk){
 
   // Sisik: baris bergeser setengah sel, tepi sisik terang, kilau kecil.
   float row = floor(dpr * 26.0 + 100.0);
-  float cx = sa * 21.0 + 0.5 * mod(row, 2.0);
+  float cx = sa * 21.0 + 0.25 * sin(sc * 3.0 - t * 2.5) + 0.5 * mod(row, 2.0);
   vec2 sf = vec2(fract(cx) - 0.5, fract(dpr * 26.0) - 0.5);
   float sd = length(vec2(sf.x, sf.y * 1.15));
   float scale = smoothstep(0.30, 0.50, sd);
@@ -513,7 +529,7 @@ vec3 dragon(float r, float ang, inout float dk){
   // Duri punggung: segitiga miring ke belakang, tinggi bergelombang, ujung memutih.
   float hgt = (0.045 + 0.30 * th) * (0.75 + 0.25 * sin(sc * 9.0 - t * 2.5));
   float yb = dpr - th * 0.92;
-  float cellp = fract(sc * 8.0 - yb * 7.0);
+  float cellp = fract(sc * 8.0 - yb * (7.0 + 3.0 * sin(sc * 2.5 - t * 3.5)));
   float yh = clamp(yb / hgt, 0.0, 1.0);
   float sw2 = 0.5 * (1.0 - yh) + 0.02;
   float spineM = (1.0 - smoothstep(sw2 * 0.65, sw2, abs(cellp - 0.5))) * step(0.0, yb) * step(yb, hgt) * smoothstep(0.1, 0.45, sc);
@@ -528,7 +544,7 @@ vec3 dragon(float r, float ang, inout float dk){
       float fi = float(i);
       float lenS = 1.0 + 0.35 * fi;
       float off = th * 0.85 + 0.03 + 0.05 * fi
-                + 0.045 * sin(sc * 4.5 - t * 3.2 + fi * 1.7) * smoothstep(0.0, 0.8, sc)
+                + 0.06 * sin(sc * 4.0 - t * 3.0 + fi * 1.7 + 1.5 * sin(t * 1.1)) * smoothstep(0.0, 0.8, sc)
                 + sc * 0.035 * (0.4 + fi * 0.3);
       float w = 0.0085 * (1.0 - 0.8 * sc / lenS);
       float lineM = exp(-pow((dpr - off) / max(w, 0.002), 2.0)) * smoothstep(0.02, 0.2, sc) * (1.0 - smoothstep(lenS * 0.6, lenS, sc));
@@ -548,7 +564,7 @@ vec3 dragon(float r, float ang, inout float dk){
     float thL = 0.028 + 0.118 * pow(clamp(1.0 - sc0 / (LB + 0.1), 0.0, 1.0), 0.62);
     vec2 hip = vec2(0.0, -thL * 0.8);
     float dirx = j < 2 ? -1.0 : 1.0;
-    float stp = t * 2.1 + fj * 1.7 + sc0;
+    float stp = headA * 7.0 + fj * 1.7 + sc0;   // langkah ikut jarak tempuh: cepat saat melesat, pelan saat meluncur
     vec2 knee = hip + vec2(dirx * (0.03 + 0.055 * sin(stp)), -0.085);
     vec2 paw = knee + vec2(dirx * (0.06 + 0.07 * sin(stp - 1.2)), -0.075 + 0.025 * cos(stp - 1.2));
     float legSd = min(tube(lp, hip, knee, 0.030, 0.019), tube(lp, knee, paw, 0.019, 0.011));
