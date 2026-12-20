@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:55:24.104Z",
+  "generatedAt": "2026-12-20T22:56:33.285Z",
   "status": "FAIL",
   "metrics": {
     "generatedExercisesGrammar0": 63,
@@ -304,7 +304,7 @@
     "uniqueCollisionGroups": 20
   },
   "summary": {
-    "errors": 334,
+    "errors": 332,
     "warnings": 830
   },
   "issues": [
@@ -1667,15 +1667,6 @@
     },
     {
       "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N5 Bab 19 / pola 3 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "休みに で いだり、に ったり しました。"
-      }
-    },
-    {
-      "severity": "ERROR",
       "code": "JAPANESE_INDONESIAN_SENTENCE_TYPE_MISMATCH",
       "location": "chapter-n3-1-g1-e1",
       "message": "Jenis kalimat pada contoh Jepang tidak selaras dengan terjemahan Indonesianya.",
@@ -1768,15 +1759,6 @@
         "promptType": "statement",
         "prompt": "Waktu kecil, entah sudah berapa kali saya dinasihati ibu.",
         "answer": "子供のころ、母に何度注意されたことか。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N3 Bab 7 / pola 23 / contoh 4",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "がくてしょうがないので、少しみます。"
       }
     },
     {
