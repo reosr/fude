@@ -29292,5 +29292,216 @@
       }
     ],
     "vocabAttribution": "Materi tambahan N3 Bunpou 40 (ungkapan waktu dan penegasan lanjutan)."
+  },
+  {
+    "bab": 41,
+    "level": "N3",
+    "title": "N3 Bunpou 41: Ungkapan Waktu dan Interjeksi",
+    "tips": "<b>Bab ini melengkapi materi N3 dengan ungkapan waktu dan interjeksi yang sering muncul dalam percakapan.</b><br><br>Pola yang dibahas: <b>あっという間に</b> (dalam sekejap), <b>あちこち</b> (sana-sini), <b>あら</b> (aduh), <b>あくまで</b> (sampai akhir), dan <b>あくまでも</b> (tetap saja).",
+    "grammar": [
+      {
+        "level": "N3",
+        "pattern": "あっという間に — dalam sekejap; dalam sekejap mata",
+        "formula": "あっという間に + [Kalimat].",
+        "meaning": "dalam sekejap; dalam sekejap mata; in the blink of an eye",
+        "explanation": "<b>あっという間に</b> dipakai untuk menyatakan bahwa sesuatu terjadi sangat cepat — 'dalam sekejap'.",
+        "nuance": "Ada kesan 'cepat sekali' — kecepatan yang mengejutkan.",
+        "memo": "Bandingkan: すぐに (segera) netral; あっという間に (dalam sekejap) lebih dramatis.",
+        "register": "Percakapan; umum dalam dialog.",
+        "compare": [
+          {
+            "with": "すぐに",
+            "diff": "すぐに = segera (netral); あっという間に = dalam sekejap (dramatis)."
+          },
+          {
+            "with": "たちまち",
+            "diff": "たちまち = seketika (lebih formal); あっという間に = dalam sekejap (percakapan)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan あっという間に untuk 'segera' biasa; gunakan すぐに.",
+          "Jangan gunakan あっという間に dalam tulisan formal; gunakan たちまち."
+        ],
+        "examples": [
+          {
+            "kanji": "あっという間に<ruby>時間<rt>じかん</rt></ruby>が<ruby>過<rt>す</rt></ruby>ぎた。",
+            "id": "Waktu berlalu dalam sekejap."
+          },
+          {
+            "kanji": "あっという間に<ruby>終<rt>お</rt></ruby>わった。",
+            "id": "Selesai dalam sekejap."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "あちこち — sana-sini; di mana-mana; here and there",
+        "formula": "あちこち + [Kata Kerja bentuk biasa].",
+        "meaning": "sana-sini; di mana-mana; here and there; everywhere",
+        "explanation": "<b>あちこち</b> dipakai untuk menyatakan bahwa sesuatu terjadi atau ada di banyak tempat.",
+        "nuance": "Ada kesan 'di mana-mana' — penyebaran di banyak tempat.",
+        "memo": "Bandingkan: あちらこちら (sama makna, lebih formal) vs あちこち (lebih percakapan).",
+        "register": "Percakapan; umum dalam dialog.",
+        "compare": [
+          {
+            "with": "あちらこちら",
+            "diff": "あちらこちら = sana-sini (formal); あちこち = sana-sini (percakapan)."
+          },
+          {
+            "with": "あちこち",
+            "diff": "あちこち adalah bentuk percakapan dari あちらこちら."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan あちこち dalam tulisan formal; gunakan あちらこちら.",
+          "Jangan gunakan あちこち untuk 'di mana' (pertanyaan); gunakan どこ."
+        ],
+        "examples": [
+          {
+            "kanji": "あちこち<ruby>行<rt>い</rt></ruby>った。",
+            "id": "Pergi ke sana-sini."
+          },
+          {
+            "kanji": "あちこちに<ruby>花<rt>はな</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>いている。",
+            "id": "Bunga bermekaran di mana-mana."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "あら — aduh; oh!; ah!",
+        "formula": "あら (＋[Kalimat]).",
+        "meaning": "aduh; oh!; ah!; oh my",
+        "explanation": "<b>あら</b> dipakai sebagai interjeksi untuk menyatakan keterkejutan atau perhatian. Sering oleh perempuan dalam percakapan.",
+        "nuance": "Ada kesan 'aduh/oh' — keterkejutan ringan.",
+        "memo": "Bandingkan: あら (aduh, perempuan) vs あれ (itu/lho, umum).",
+        "register": "Percakapan; umum dalam dialog (sering perempuan).",
+        "compare": [
+          {
+            "with": "あれ",
+            "diff": "あれ = itu/lho (umum); あら = aduh/oh (sering perempuan)."
+          },
+          {
+            "with": "まあ",
+            "diff": "まあ = wah/ya (keterkejutan ringan); あら = aduh/oh (keterkejutan)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan あら dalam tulisan formal.",
+          "Jangan gunakan あら untuk menyatakan 'itu'; gunakan あれ."
+        ],
+        "examples": [
+          {
+            "kanji": "あら、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ってきた。",
+            "id": "Aduh, hujan mulai turun."
+          },
+          {
+            "kanji": "あら、<ruby>綺麗<rt>きれい</rt></ruby>な<ruby>花<rt>はな</rt></ruby>。",
+            "id": "Oh, bunga yang cantik."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "あくまで — sampai akhir; strictly speaking; to the end",
+        "formula": "あくまで + [Kalimat].",
+        "meaning": "sampai akhir; strictly speaking; to the end; up to the last",
+        "explanation": "<b>あくまで</b> dipakai untuk menyatakan bahwa sesuatu dilakukan sampai akhir atau secara ketat — 'sampai akhir, saya tetap ...'.",
+        "nuance": "Ada kesan 'sampai akhir' — keteguhan atau batas.",
+        "memo": "Bandingkan: あくまでも (tetap saja) menekankan 'tetap' vs あくまで (sampai akhir) menekankan 'sampai batas'.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "あくまでも",
+            "diff": "あくまでも = tetap saja (penegasan); あくまで = sampai akhir (batas)."
+          },
+          {
+            "with": "最後まで",
+            "diff": "最後まで = sampai akhir (waktu); あくまで = sampai akhir (prinsip)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan あくまで untuk 'akhirnya'; gunakan ついに.",
+          "Jangan gunakan あくまで dalam tulisan sangat formal; gunakan 厳密には."
+        ],
+        "examples": [
+          {
+            "kanji": "あくまで<ruby>個人的<rt>こじんてき</rt></ruby>な<ruby>意見<rt>いけん</rt></ruby>です。",
+            "id": "Ini strictly pendapat pribadi."
+          },
+          {
+            "kanji": "あくまで<ruby>予定<rt>よてい</rt></ruby>です。",
+            "id": "Ini baru rencana (sampai akhir, bukan kepastian)."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "あくまでも — tetap saja; to the last; no matter what",
+        "formula": "あくまでも + [Kalimat].",
+        "meaning": "tetap saja; to the last; no matter what; up to the end",
+        "explanation": "<b>あくまでも</b> dipakai untuk menekankan bahwa sesuatu tetap berlaku sampai akhir — 'tetap saja, saya ...'. Lebih menekankan 'tetap' daripada あくまで.",
+        "nuance": "Ada kesan 'tetap saja' — keteguhan yang kuat.",
+        "memo": "Bandingkan: あくまで (sampai akhir/batas) vs あくまでも (tetap saja/penegasan).",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "あくまで",
+            "diff": "あくまで = sampai akhir (batas); あくまでも = tetap saja (penegasan)."
+          },
+          {
+            "with": "やはり",
+            "diff": "やはり = ternyata; あくまでも = tetap saja (lebih kuat)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan あくまでも untuk 'akhirnya'; gunakan ついに.",
+          "Jangan samakan あくまでも dengan あくまで; あくまでも lebih menekankan 'tetap'."
+        ],
+        "examples": [
+          {
+            "kanji": "あくまでも<ruby>個人的<rt>こじんてき</rt></ruby>な<ruby>意見<rt>いけん</rt></ruby>です。",
+            "id": "Tetap saja ini pendapat pribadi."
+          },
+          {
+            "kanji": "あくまでも<ruby>約束<rt>やくそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る。",
+            "id": "Tetap menepati janji."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "kanji": "あっという間に",
+        "kana": "あっという間に",
+        "romaji": "atto iu ma ni",
+        "meaning": "dalam sekejap"
+      },
+      {
+        "kanji": "あちこち",
+        "kana": "あちこち",
+        "romaji": "achikochi",
+        "meaning": "sana-sini; di mana-mana"
+      },
+      {
+        "kanji": "あら",
+        "kana": "あら",
+        "romaji": "ara",
+        "meaning": "aduh; oh!"
+      },
+      {
+        "kanji": "あくまで",
+        "kana": "あくまで",
+        "romaji": "aku made",
+        "meaning": "sampai akhir; strictly"
+      },
+      {
+        "kanji": "あくまでも",
+        "kana": "あくまでも",
+        "romaji": "aku made mo",
+        "meaning": "tetap saja"
+      }
+    ],
+    "vocabAttribution": "Materi tambahan N3 Bunpou 41 (ungkapan waktu dan interjeksi)."
   }
 ]

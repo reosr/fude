@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:24:21.493Z",
+  "generatedAt": "2026-12-20T23:28:01.646Z",
   "status": "FAIL",
   "metrics": {
     "generatedExercisesGrammar0": 63,
@@ -266,46 +266,61 @@
       },
       {
         "from": "N3 Bab 36",
-        "to": "N3 Bab 38",
-        "chapters": 3,
-        "grammarPatterns": 8,
-        "sourceExamples": 17,
-        "vocabularyEntries": 70,
-        "romajiChecked": 70,
+        "to": "N3 Bab 40",
+        "chapters": 5,
+        "grammarPatterns": 24,
+        "sourceExamples": 49,
+        "vocabularyEntries": 87,
+        "romajiChecked": 87,
         "romajiMismatches": 0,
-        "generatedExercises": 17,
-        "statements": 12,
-        "questions": 5,
+        "generatedExercises": 49,
+        "statements": 41,
+        "questions": 8,
+        "conjugations": 0,
+        "duplicateVocabulary": 0
+      },
+      {
+        "from": "N3 Bab 41",
+        "to": "N3 Bab 41",
+        "chapters": 1,
+        "grammarPatterns": 5,
+        "sourceExamples": 10,
+        "vocabularyEntries": 5,
+        "romajiChecked": 5,
+        "romajiMismatches": 1,
+        "generatedExercises": 10,
+        "statements": 10,
+        "questions": 0,
         "conjugations": 0,
         "duplicateVocabulary": 0
       }
     ],
-    "chapterExamplePatternsTested": 423,
-    "chapterExampleExercises": 2433,
+    "chapterExamplePatternsTested": 444,
+    "chapterExampleExercises": 2475,
     "dialogueTurnExercises": 106,
     "conjugationExercises": 16,
-    "uniqueCurriculumVocabulary": 2375,
-    "cumulativeVocabularyLexiconEntries": 3193,
+    "uniqueCurriculumVocabulary": 2396,
+    "cumulativeVocabularyLexiconEntries": 3212,
     "sharedRomajiRegressionCases": 135,
     "sharedRomajiRegressionCasesPassed": 135,
     "sentenceTypeCounts": {
-      "statement": 2387,
-      "question": 282,
+      "statement": 2426,
+      "question": 285,
       "transformation": 16
     },
-    "chapters": 88,
-    "grammarTopics": 423,
-    "vocabularyOccurrences": 2675,
-    "grammarRegistryEntries": 423,
+    "chapters": 91,
+    "grammarTopics": 444,
+    "vocabularyOccurrences": 2697,
+    "grammarRegistryEntries": 444,
     "recognitionPatterns": 338,
-    "vocabularyLexiconEntries": 3193,
+    "vocabularyLexiconEntries": 3212,
     "catalogEntries": 39,
     "potentialGrammarMarkerCollisions": 26,
     "uniqueCollisionGroups": 20
   },
   "summary": {
     "errors": 4,
-    "warnings": 826
+    "warnings": 825
   },
   "issues": [
     {
@@ -345,21 +360,33 @@
       "message": "Kosakata memiliki beberapa bacaan yang perlu dibedakan menurut konteks: おと, おん."
     },
     {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N3 Bab 38 / pola 4 / contoh 2",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
+      "severity": "WARNING",
+      "code": "VOCAB_ROMAJI_READING_MISMATCH",
+      "location": "N3 Bab 41 / あっという間に",
+      "message": "Romaji tidak berubah menjadi bacaan kana yang sama dengan kolom kana.",
       "details": {
-        "kanjiOutsideRuby": "行く？それとも？"
+        "romaji": "atto iu ma ni",
+        "kana": "あっという間に",
+        "converted": "あっというまに",
+        "expected": "あっという間に"
       }
     },
     {
       "severity": "ERROR",
       "code": "KANJI_MISSING_FURIGANA",
-      "location": "N3 Bab 38 / pola 6 / contoh 1",
+      "location": "N3 Bab 41 / pola 1 / contoh 1",
       "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
       "details": {
-        "kanjiOutsideRuby": "まさか、がるとは思わなかった。"
+        "kanjiOutsideRuby": "あっという間にがぎた。"
+      }
+    },
+    {
+      "severity": "ERROR",
+      "code": "KANJI_MISSING_FURIGANA",
+      "location": "N3 Bab 41 / pola 1 / contoh 2",
+      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
+      "details": {
+        "kanjiOutsideRuby": "あっという間にわった。"
       }
     },
     {
@@ -900,18 +927,6 @@
       "severity": "WARNING",
       "code": "CUMULATIVE_VOCABULARY_ORPHAN",
       "location": "ようやく（ようやく）",
-      "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
-    },
-    {
-      "severity": "WARNING",
-      "code": "CUMULATIVE_VOCABULARY_ORPHAN",
-      "location": "わざと（わざと）",
-      "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
-    },
-    {
-      "severity": "WARNING",
-      "code": "CUMULATIVE_VOCABULARY_ORPHAN",
-      "location": "わざわざ（わざわざ）",
       "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
     },
     {

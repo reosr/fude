@@ -9341,6 +9341,61 @@
       "recognitionMarkers": [],
       "register": "Sopan (丁寧体)",
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b41-0",
+      "level": "N3",
+      "bab": 41,
+      "pattern": "あっという間に — dalam sekejap; dalam sekejap mata",
+      "meaning": "dalam sekejap; dalam sekejap mata; in the blink of an eye",
+      "formula": "あっという間に + [Kalimat].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b41-1",
+      "level": "N3",
+      "bab": 41,
+      "pattern": "あちこち — sana-sini; di mana-mana; here and there",
+      "meaning": "sana-sini; di mana-mana; here and there; everywhere",
+      "formula": "あちこち + [Kata Kerja bentuk biasa].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b41-2",
+      "level": "N3",
+      "bab": 41,
+      "pattern": "あら — aduh; oh!; ah!",
+      "meaning": "aduh; oh!; ah!; oh my",
+      "formula": "あら (＋[Kalimat]).",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b41-3",
+      "level": "N3",
+      "bab": 41,
+      "pattern": "あくまで — sampai akhir; strictly speaking; to the end",
+      "meaning": "sampai akhir; strictly speaking; to the end; up to the last",
+      "formula": "あくまで + [Kalimat].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b41-4",
+      "level": "N3",
+      "bab": 41,
+      "pattern": "あくまでも — tetap saja; to the last; no matter what",
+      "meaning": "tetap saja; to the last; no matter what; up to the end",
+      "formula": "あくまでも + [Kalimat].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     }
   ]
 }
