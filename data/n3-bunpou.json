@@ -28419,7 +28419,7 @@
             "id": "Mau minum teh, atau kopi?"
           },
           {
-            "kanji": "<ruby>今日<rt>きょう</rt></ruby>行く？それとも<ruby>明日<rt>あした</rt></ruby>？",
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby><ruby>行<rt>い</rt></ruby>く？それとも<ruby>明日<rt>あした</rt></ruby>？",
             "id": "Pergi hari ini? Atau besok?"
           }
         ]
@@ -28483,7 +28483,7 @@
         ],
         "examples": [
           {
-            "kanji": "まさか、<ruby>彼<rt>かれ</rt></ruby>が<ruby>来<rt>く</rt></ruby>るとは思わなかった。",
+            "kanji": "まさか、<ruby>彼<rt>かれ</rt></ruby>が<ruby>来<rt>く</rt></ruby>るとは<ruby>思<rt>おも</rt></ruby>わなかった。",
             "id": "Masa dia datang, nggak nyangka."
           },
           {
