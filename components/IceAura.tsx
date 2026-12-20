@@ -22,9 +22,9 @@ type Props = {
   prism?: boolean;
   /** Versi ringkas untuk dock / pratinjau kecil. */
   compact?: boolean;
-  /** Jumlah orb roh es (0..12). Orb di belakang foto digambar di sini; yang di depan di layer="front". */
+  /** Jumlah angsa es (0..12). Angsa di belakang foto digambar di sini; yang di depan di layer="front". */
   orbs?: number;
-  /** "main" = aura penuh + orb belakang. "front" = kanvas tambahan di ATAS foto, hanya orb yang sedang di depan. */
+  /** "main" = aura penuh + orb belakang. "front" = kanvas tambahan di ATAS foto, hanya angsa yang sedang di depan. */
   layer?: "main" | "front";
 };
 

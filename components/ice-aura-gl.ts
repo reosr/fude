@@ -26,13 +26,14 @@
  *   MYTHIC (8-10)    : + 2 pita kaca pecah + petir beku + korona aurora + mahkota kristal
  *   LEGENDARY (11-13): + 3 pita kaca pecah + mandala ganda 5 lipatan + jam waktu-berhenti + petir 7 cabang
  *
- * ROH ES (Hyoga no Tamashii), sistem orb instanced:
- *   - Orbit 3D: separuh orb berjalan di elips miring, separuh di lintasan mawar (rosette 3 kelopak).
- *     Orb lewat BELAKANG foto (lapis "full", ikut bloom) lalu DEPAN foto (lapis "front"), mulus di titik silang.
- *   - Kepala orb: permata brilliant-cut berputar (meja + bintang + mahkota), skintilasi acak, jantung api roh.
- *     Rare = permata polos. Epic = + cincin rune. Mythic = + kristal melayang & duri. Legendary = + sayap kristal & mahkota ganda.
- *   - Ekor: heliks ganda (dua benang berpilin) bermanik, bukan lagi debu lurus. Plus butiran embun jatuh.
- *   - Jaring beku antar-orb jadi benang petir bergerigi untuk mythic+, dengan percikan berlari.
+ * ROH ES (Hyoga no Tamashii) = ANGSA ES (Cygnus), sistem instanced:
+ *   - Orbit 3D: separuh angsa terbang di elips miring, separuh di lintasan mawar (rosette 3 kelopak).
+ *     Angsa lewat BELAKANG foto (lapis "full", ikut bloom) lalu DEPAN foto (lapis "front"), mulus di titik silang.
+ *   - Tubuh: siluet angsa kaca bersegi yang dihitung di shader (SDF), menghadap arah terbang, sayap mengepak.
+ *     Belok = menyempit lalu berbalik. Rare = angsa polos. Epic = + kilau bintang di ujung sayap.
+ *     Mythic = + tiga bulu ekor panjang & jambul kristal. Legendary = + sayap hantu & cincin cahaya.
+ *   - Ekor: pita manik tipis yang berawal dari ekor angsa, plus bulu es & kilau salju yang berguguran.
+ *   - Jaring beku antar-angsa jadi benang petir bergerigi untuk mythic+, dengan percikan berlari.
  *   Waktu orb (uOT) melingkar tiap 120 dtk dan semua laju sudut kelipatan bulat TAU/120,
  *   jadi dua kanvas selalu sinkron dan tidak ada loncatan saat waktu melingkar.
  *
@@ -58,15 +59,15 @@ export type IceGLFrame = {
   particles: number;
   /** 0..1 denyut beku (lahir = 1, meluruh kubik ke 0). */
   pulse: number;
-  /** Jumlah orb roh es (0..12). */
+  /** Jumlah angsa es (0..12). */
   orbs?: number;
-  /** Waktu orb absolut 0..120 detik (harus sama di kedua lapis). */
+  /** Waktu angsa absolut 0..120 detik (harus sama di kedua lapis). */
   orbT?: number;
-  /** "full" = aura penuh + orb belakang; "front" = hanya orb depan, langsung ke layar. */
+  /** "full" = aura penuh + orb belakang; "front" = hanya angsa depan, langsung ke layar. */
   mode?: "full" | "front";
   /** 0..1: kerapatan ekor & butiran (dock memakai ~0.5). */
   detail?: number;
-  /** Fase denyut 0..1 (siklus 4,4 dtk) untuk napas orb yang lembut. */
+  /** Fase denyut 0..1 (siklus 4,4 dtk) untuk napas angsa yang lembut. */
   phase?: number;
 };
 
@@ -828,7 +829,7 @@ void main() {
   oP = vec4(min(col * I, vec3(1.0)), clamp(I * 0.72, 0.0, 1.0));
 }`;
 
-// ================= ORB ROH ES: permata brilliant-cut + heliks ganda =================
+// ================= ANGSA ES: siluet SDF mengepak + pita manik + bulu jatuh =================
 const ORB_VS = `#version 300 es
 precision highp float;
 uniform vec3 uC1, uC2, uC3;
@@ -875,11 +876,23 @@ void main() {
   float u = 0.0;
   float seed = hA;
   float strand = 0.0;
+  float headFace = 1.0;
+  float headPitch = 0.0;
+  vec4 hr = vec4(0.0);
+  // Kecepatan & arah terbang di bidang layar (dipakai kepala dan awal ekor).
+  vec2 vel = orbPos(orb, t).xy - orbPos(orb, t - 0.10).xy;
+  float spd = max(length(vel), 0.0001);
 
   if (k < 0.5) {
     pos = orbPos(orb, t);
-    float breath = 1.0 + 0.10 * sin(oW(9.0 + floor(hC * 8.0)) * t + hB * TAU);
-    halfSz = headR * breath * flare * 4.6;
+    float breath = 1.0 + 0.06 * sin(oW(9.0 + floor(hC * 8.0)) * t + hB * TAU);
+    // Angsa: hadap & kemiringan mengikuti arah terbang; belok = menyempit lalu berbalik.
+    headFace = clamp(vel.x / spd * 2.4, -1.0, 1.0);
+    headPitch = clamp(atan(vel.y, abs(vel.x) + 0.0001), -0.75, 0.75);
+    // Laju kepak: kelipatan bulat TAU/120 supaya mulus saat waktu melingkar.
+    float flapP = oW(110.0 + floor(hB * 30.0)) * t + hC * TAU;
+    hr = vec4(flapP, headFace, headPitch, hB);
+    halfSz = (0.34 + 0.08 * hA) * (0.92 + 0.04 * rar) * breath * flare;
     alpha = 0.90 + 0.10 * tw;
   } else if (k <= TRAIL) {
     kind = 1.0;
@@ -888,15 +901,17 @@ void main() {
     u = (j + 1.0) / 16.0;
     if (u > uDetail + 0.001) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
     float tl = 2.1 + 0.3 * rar;
-    float age = u * tl;
+    // Pita berawal dari ekor angsa, bukan dari pusatnya.
+    float age0 = clamp(0.24 / max(spd * 10.0, 0.05), 0.2, 1.2);
+    float age = age0 + u * tl;
     pos = orbPos(orb, t - age);
     vec3 prev = orbPos(orb, t - age - 0.06);
     vec2 dv = pos.xy - prev.xy;
     vec2 dn = dv / max(length(dv), 0.0001);
     vec2 nrm = vec2(-dn.y, dn.x);
     // Heliks ganda: dua untai berpilin, amplitudo membuka lalu menutup di ujung ekor.
-    float phH = age * 8.0 + strand * 3.14159265 + hC * TAU;
-    float amp = 0.075 * sin(3.14159265 * min(u * 1.15, 1.0)) + 0.012;
+    float phH = age * 4.5 + strand * 3.14159265 + hC * TAU;
+    float amp = 0.050 * sin(3.14159265 * min(u * 1.15, 1.0)) + 0.008;
     pos.xy += nrm * sin(phH) * amp;
     pos.z += cos(phH) * 0.12;
     seed = oh(k * 5.1 + orb * 2.9);
@@ -921,7 +936,7 @@ void main() {
     u = ph;
     seed = g4;
     float sz = (0.020 + 0.030 * g4) * (1.0 - 0.5 * ph);
-    halfSz = sz * 2.6;
+    halfSz = sz * 2.6 * (g4 < 0.5 ? 1.8 : 1.0);
     float tws = 0.5 + 0.5 * sin(oW(20.0 + floor(g1 * 20.0)) * t + g3 * TAU);
     alpha = smoothstep(0.0, 0.08, ph) * pow(1.0 - ph, 1.2) * (0.35 + 0.65 * tws * tws) * 1.3;
   }
@@ -950,7 +965,7 @@ void main() {
   vCol = mix(body, vec3(1.0), 0.12);
   vCol2 = acc;
   float dir = hA > 0.5 ? 1.0 : -1.0;
-  vRot = vec4(dir * oW(7.0 + floor(hB * 6.0)) * t + hC * TAU, -oW(5.0 + floor(hA * 5.0)) * t + hB * TAU, 0.38 + 0.40 * hC, hB);
+  vRot = hr;
   if (kind > 0.5) vRot.x = strand;
 }`;
 
@@ -975,21 +990,50 @@ mat2 rot2(float a) {
   float c = cos(a), s = sin(a);
   return mat2(c, -s, s, c);
 }
-// Jarak oktagon beraturan (1.0 = tepi).
-float oct(vec2 p) {
-  p = abs(p);
-  return max(max(p.x, p.y), (p.x + p.y) * 0.70710678);
+// ---- Angsa es: fungsi jarak bertanda 2D (negatif = di dalam) ----
+float sdSeg(vec2 p, vec2 a, vec2 b) {
+  vec2 pa = p - a, ba = b - a;
+  float h = clamp(dot(pa, ba) / dot(ba, ba), 0.0, 1.0);
+  return length(pa - ba * h);
 }
-// Bilah kristal meruncing dari titik o, arah d, panjang len, lebar w. x = isi (0..1), y = tepi, z = sisi (-1..1).
-vec3 blade(vec2 p, vec2 o, vec2 d, float len, float w) {
-  vec2 pl = p - o;
-  float lx = dot(pl, d);
-  float ly = dot(pl, vec2(-d.y, d.x));
-  float u = lx / len;
-  float hw = w * pow(clamp(1.0 - u, 0.0, 1.0), 0.85) * smoothstep(-0.02, 0.10, u);
-  float inside = (1.0 - smoothstep(hw - 0.03, hw + 0.02, abs(ly))) * step(0.0, u) * step(u, 1.0);
-  float edge = exp(-pow((abs(ly) - hw) / 0.035, 2.0)) * step(0.0, u) * step(u, 1.0);
-  return vec3(inside, edge, ly / max(hw, 0.001));
+float smin(float a, float b, float k) {
+  float h = max(k - abs(a - b), 0.0) / k;
+  return min(a, b) - h * h * k * 0.25;
+}
+float sdEll(vec2 p, vec2 r) {
+  return (length(p / r) - 1.0) * min(r.x, r.y);
+}
+// Sayap berbentuk daun dengan tepi belakang bergerigi bulu. Pangkal di s, arah sudut a, panjang L, lebar W.
+// uv.x = 0..1 sepanjang sayap, uv.y = posisi melintang (dinormalkan lebar), sisi +y = tepi belakang.
+float wingSd(vec2 p, vec2 s, float a, float L, float W, out vec2 uv) {
+  vec2 q = rot2(a) * (p - s);
+  q.y -= 0.30 * q.x * q.x / L;
+  float u = q.x / L;
+  float uc = clamp(u, 0.0, 1.0);
+  float prof = pow(max(sin(3.14159265 * pow(uc, 0.62)), 0.0), 0.85);
+  float hw = W * prof + 0.010;
+  float sc = abs(fract(uc * 7.0) - 0.5) * 2.0;
+  float hwB = hw * 1.25 + W * 0.26 * sc * smoothstep(0.30, 0.65, uc) * (1.0 - 0.6 * uc);
+  float hwF = hw * 0.55;
+  uv = vec2(u, q.y / max(hw, 0.001));
+  float d = max(q.y - hwB, -q.y - hwF);
+  return max(d, max(-q.x, q.x - L) * 0.8);
+}
+vec3 wingCol(vec2 uv, vec3 base, vec3 acc, float seed, float d, float dim) {
+  float sid = uv.y * 3.2 + 0.5;
+  float shaft = exp(-pow((fract(sid) - 0.5) / 0.09, 2.0));
+  float hf = hs(vec2(floor(sid), seed * 7.0));
+  float tipG = smoothstep(0.30, 1.0, uv.x);
+  vec3 c = mix(vec3(0.015, 0.06, 0.14), base, 0.30 + 0.45 * tipG) * (0.60 + 0.55 * hf);
+  c += vec3(1.0) * shaft * 0.35 * (0.40 + 0.60 * tipG);
+  float rim = exp(-pow((d + 0.012) / 0.016, 2.0));
+  c += mix(vec3(1.0), acc, 0.25) * rim * 0.85;
+  return c * dim;
+}
+// Susun lapis dengan alpha premultiplied.
+void over(inout vec3 c, inout float a, vec3 lc, float la) {
+  c = lc * la + c * (1.0 - la);
+  a = la + a * (1.0 - la);
 }
 
 void main() {
@@ -998,148 +1042,115 @@ void main() {
   vec3 col = vec3(0.0);
 
   if (kind < 0.5) {
-    // ===== KEPALA: permata brilliant-cut berputar + jantung api roh =====
+    // ===== KEPALA: angsa es (Cygnus) mengepak, terbang menyusuri orbit =====
     float rr = uRarity;
-    float e1 = smoothstep(0.5, 1.0, rr);
     float e2 = smoothstep(1.25, 1.75, rr);
     float e3 = smoothstep(2.25, 2.75, rr);
     float e4 = smoothstep(3.25, 3.75, rr);
-
-    vec2 p = vC * 4.6;
-    float rl = length(p);
-    float angS = atan(p.y, p.x);
     float pulse = uPulse;
-    vec3 add = vec3(0.0);
-    vec3 solid = vec3(0.0);
-    float sA = 0.0;
+    float flapP = vRot.x;
+    float face = vRot.y;
+    float pitch = vRot.z;
+    float seedH = vRot.w;
+    float aa = max(fwidth(vC.x), 0.003) * 1.4;
+    float rl = length(vC);
+    float angS = atan(vC.y, vC.x);
 
-    // Halo prisma: dua lapis warna.
-    add += vCol2 * (exp(-rl * rl * 0.50) * 0.26 + exp(-rl * rl * 3.2) * 0.34) * (1.0 + 0.6 * pulse);
+    // Koordinat lokal angsa (menghadap +x). Belok = menyempit lalu berbalik (yaw), tetap tegak.
+    float sgn = face < 0.0 ? -1.0 : 1.0;
+    float sw = max(abs(face), 0.10);
+    vec2 L0 = rot2(pitch) * vec2(vC.x * sgn, vC.y);
+    vec2 l = vec2(L0.x / sw, L0.y);
 
-    // --- permata ---
-    vec2 g = rot2(vRot.x * 0.5) * p;
-    float rho = oct(g);
-    float ang = atan(g.y, g.x);
-    float sec8 = TAU / 8.0;
-    float sec16 = TAU / 16.0;
-    float inGem = 1.0 - smoothstep(0.96, 1.02, rho);
+    // Kepakan: sayap jauh sedikit tertinggal dari sayap dekat.
+    float amp = 0.95 * (0.85 + 0.15 * pulse);
+    float a1 = 1.75 + amp * sin(flapP);
+    float a2 = 1.75 + amp * sin(flapP - 0.45);
+    vec2 uvN, uvF;
+    float dWN = wingSd(l, vec2(0.05, 0.09), a1, 0.80, 0.17, uvN);
+    float dWF = wingSd(l, vec2(0.00, 0.10), a2, 0.70, 0.15, uvF);
 
-    float fid;
-    float zt;
-    float mA;
-    float fraction;
-    float secUsed;
-    if (rho < 0.40) {
-      fid = 0.0; zt = 1.0; mA = 0.0; fraction = 0.5; secUsed = sec8;
-    } else if (rho < 0.68) {
-      float q16 = ang / sec16;
-      fid = 1.0 + mod(floor(q16), 16.0);
-      mA = (floor(q16) + 0.5) * sec16;
-      zt = 0.80;
-      fraction = fract(q16);
-      secUsed = sec16;
-    } else {
-      float q8 = (ang + sec8 * 0.5) / sec8;
-      fid = 20.0 + mod(floor(q8), 8.0);
-      mA = floor(q8) * sec8;
-      zt = 0.46;
-      fraction = fract(q8);
-      secUsed = sec8;
-    }
-    float sxy = sqrt(max(0.0, 1.0 - zt * zt));
-    float mS = mA + vRot.x * 0.5;
-    vec3 N = vec3(cos(mS) * sxy, sin(mS) * sxy, zt);
-    float la = vRot.y * 2.0;
-    vec3 Lg = normalize(vec3(cos(la), sin(la), 0.75));
-    float diff = clamp(dot(N, Lg), 0.0, 1.0);
-    vec3 Hh = normalize(Lg + vec3(0.0, 0.0, 1.0));
-    float spec = pow(clamp(dot(N, Hh), 0.0, 1.0), 28.0);
-    float hf = hs(vec2(fid, vRot.w * 11.0));
-    float scint = pow(0.5 + 0.5 * sin(vRot.y * 9.0 + hf * TAU), 14.0);
-    float isTable = 1.0 - smoothstep(0.38, 0.42, rho);
-
-    vec3 base = mix(vec3(0.015, 0.05, 0.12), vCol, 0.28 + 0.72 * diff);
-    solid = base * (0.62 + 0.55 * hf) + white * (spec * 1.3 + scint * 0.95 * (0.30 + 0.70 * hf));
-    // Meja permata tembus ke jantung api roh.
-    float flame = 0.72 + 0.28 * sin(vRot.y * 7.0 + length(g) * 9.0 + vRot.w * 6.0);
-    vec3 fire = mix(vCol2 * 1.5, white, 0.55 * exp(-rho * rho * 8.0)) * flame;
-    solid = mix(solid, fire + white * spec * 0.5, isTable * 0.72);
-    // Garis faset menyala.
-    float arc = min(fraction, 1.0 - fraction) * secUsed * rho;
-    float lineA = exp(-pow(arc / 0.030, 2.0)) * step(0.40, rho);
-    float lineR = exp(-pow((rho - 0.40) / 0.016, 2.0)) + exp(-pow((rho - 0.68) / 0.016, 2.0));
-    float lineO = exp(-pow((rho - 0.985) / 0.035, 2.0));
-    solid += white * (lineA * 0.55 + lineR * 0.60 + lineO * 0.85) * (0.6 + 0.4 * hf);
-    solid *= 1.0 + 0.55 * pulse;
-    sA = inGem * 0.96;
-
-    // --- Bintang cahaya: 4 arah, 8 arah mulai epic ---
-    float st4 = pow(abs(cos(angS * 2.0 + vRot.x * 0.5)), 90.0) * exp(-rl * 0.85) * smoothstep(0.7, 1.1, rl);
-    float st8 = pow(abs(cos(angS * 4.0 - vRot.y)), 120.0) * exp(-rl * 1.3) * smoothstep(0.7, 1.1, rl) * 0.55 * e2;
-    add += mix(vCol, white, 0.6) * (st4 + st8) * (0.55 + 0.9 * pulse);
-
-    // --- EPIC+: cincin rune miring berputar berlawanan ---
-    if (e2 > 0.002) {
-      vec2 rp = rot2(vRot.y) * p;
-      float ell = length(vec2(rp.x, rp.y / vRot.z));
-      float ra = atan(rp.y / vRot.z, rp.x);
-      float ringL = exp(-pow((ell - 2.05) / 0.04, 2.0));
-      float fr = fract((ra - vRot.x) / TAU * 18.0);
-      float dash = smoothstep(0.0, 0.12, fr) * (1.0 - smoothstep(0.55, 0.67, fr));
-      float bead = pow(max(0.0, cos(ra * 6.0 - vRot.x * 6.0)), 48.0);
-      // Rune: tanda palang kecil di sepanjang cincin.
-      float rn2 = pow(max(0.0, cos(ra * 12.0 + vRot.x * 3.0)), 90.0) * exp(-pow((ell - 2.30) / 0.10, 2.0)) * 0.9;
-      add += mix(white, vCol2, 0.35) * (ringL * (0.22 * dash + 0.9 * bead) + rn2) * e2;
-    }
-    // --- MYTHIC+: kristal melayang (6 / 8 bilah) dan cincin kedua ---
+    // Badan, leher melengkung, kepala, paruh, ekor.
+    float dBody = smin(sdEll(l - vec2(-0.05, -0.005), vec2(0.38, 0.150)), sdEll(l - vec2(0.17, 0.03), vec2(0.22, 0.115)), 0.08);
+    // Leher S: tiga kapsul bertingkat tebal dengan sambungan halus (k besar supaya tanpa siku).
+    float dNeck = smin(sdSeg(l, vec2(0.20, 0.05), vec2(0.36, 0.18)) - 0.070, smin(sdSeg(l, vec2(0.36, 0.18), vec2(0.48, 0.27)) - 0.056, sdSeg(l, vec2(0.48, 0.27), vec2(0.60, 0.26)) - 0.046, 0.12), 0.12);
+    float dHead = length(l - vec2(0.67, 0.255)) - 0.060;
+    float dBeak = sdSeg(l, vec2(0.71, 0.25), vec2(0.82, 0.228)) - 0.017;
+    float dTail = sdEll(l - vec2(-0.50, -0.015), vec2(0.19, 0.050));
+    float dAngsa = smin(smin(dBody, dNeck, 0.10), smin(dHead, dTail, 0.04), 0.05);
+    // MYTHIC+: tiga bulu ekor panjang + jambul kristal.
     if (e3 > 0.002) {
-      float nB = 6.0 + 2.0 * e4;
-      for (int i = 0; i < 8; i++) {
-        float fi = float(i);
-        if (fi >= nB) break;
-        float a = fi * TAU / nB + vRot.y * 1.2;
-        vec2 d = vec2(cos(a), sin(a));
-        float Rk = mod(fi, 2.0) < 0.5 ? 1.45 : 1.75;
-        vec3 b = blade(p, d * Rk, d, 0.95 + 0.25 * mod(fi, 2.0), 0.22);
-        float fcs = b.z > 0.0 ? 1.0 : 0.45;
-        solid += (mix(vCol, white, 0.35) * fcs * b.x * 0.85 + white * b.y * 0.65) * e3;
-        sA = max(sA, b.x * 0.92 * e3);
-      }
-      vec2 rp2 = rot2(-vRot.y * 1.3 + 1.5708) * p;
-      float ell2 = length(vec2(rp2.x, rp2.y / (vRot.z * 0.8 + 0.1)));
-      float ra2 = atan(rp2.y / (vRot.z * 0.8 + 0.1), rp2.x);
-      add += mix(white, vCol, 0.5) * exp(-pow((ell2 - 2.85) / 0.04, 2.0)) * (0.14 + 0.7 * pow(max(0.0, cos(ra2 * 4.0 + vRot.x * 4.0)), 40.0)) * e3;
+      float off = 0.5 * (1.0 - e3);
+      float dPl = min(sdSeg(l, vec2(-0.35, 0.0), vec2(-0.80, 0.07)), min(sdSeg(l, vec2(-0.35, -0.01), vec2(-0.76, -0.10)), sdSeg(l, vec2(-0.35, 0.005), vec2(-0.84, -0.02)))) - 0.018 * e3;
+      float dCr = min(sdSeg(l, vec2(0.64, 0.29), vec2(0.55, 0.375)), min(sdSeg(l, vec2(0.62, 0.29), vec2(0.49, 0.345)), sdSeg(l, vec2(0.66, 0.295), vec2(0.62, 0.395)))) - 0.011 * e3;
+      dAngsa = min(dAngsa, min(dPl, dCr) + off);
     }
-    // --- LEGENDARY: sayap kristal + mahkota duri ---
+
+    // Badan kaca bersegi: pita faset acak, atas lebih terang, jantung roh di dada.
+    float f1 = floor(l.x * 8.0 + l.y * 5.0);
+    float f2 = floor(l.y * 6.0 - l.x * 9.0);
+    float hf = mix(hs(vec2(f1, seedH * 9.0)), hs(vec2(f2, seedH * 5.0 + 3.0)), 0.35);
+    float lit = clamp(0.5 + l.y * 2.2, 0.0, 1.0);
+    vec3 bodyC = mix(vec3(0.012, 0.045, 0.11), vCol, 0.25 + 0.55 * lit) * (0.62 + 0.55 * hf) + white * pow(hf, 6.0) * 0.35;
+    vec2 ch = l - vec2(0.10, 0.02);
+    bodyC += mix(vCol2, white, 0.35) * exp(-dot(ch, ch) * 55.0) * 0.50 * (1.0 + 0.7 * pulse);
+    bodyC += white * exp(-pow((dAngsa + 0.012) / 0.016, 2.0)) * 0.8 * (0.6 + 0.4 * hf);
+
+    vec3 c = vec3(0.0);
+    float a = 0.0;
+    float cF = 1.0 - smoothstep(-aa, aa, dWF);
+    float cB = 1.0 - smoothstep(-aa, aa, dAngsa);
+    float cK = 1.0 - smoothstep(-aa, aa, dBeak);
+    float cN = 1.0 - smoothstep(-aa, aa, dWN);
+    over(c, a, wingCol(uvF, vCol, vCol2, seedH + 0.3, dWF, 0.62), cF * 0.92);
+    over(c, a, bodyC, cB * 0.97);
+    over(c, a, mix(vCol2, vec3(1.0, 0.86, 0.62), 0.55) * 0.95, cK * 0.95);
+    over(c, a, wingCol(uvN, vCol, vCol2, seedH, dWN, 1.0), cN * 0.96);
+
+    vec3 add = vec3(0.0);
+    // Mata berkilau.
+    vec2 eye = l - vec2(0.69, 0.268);
+    add += white * exp(-dot(eye, eye) * 1400.0) * 1.2 * cB;
+
+    // Pendar roh di sekeliling siluet (hanya di luar badan).
+    float dAll = min(dAngsa, min(dWN, dWF));
+    float cAll = max(cN, max(cF, cB));
+    float glow = exp(-max(dAll, 0.0) * 10.0) * 0.38 + exp(-max(dAll, 0.0) * 40.0) * 0.35;
+    add += mix(vCol2, vCol, 0.4) * glow * (1.0 - cAll) * (1.0 + 0.6 * pulse);
+    add += vCol2 * exp(-rl * rl * 2.2) * 0.12 * (1.0 + pulse);
+
+    // EPIC+: kilau bintang di ujung kedua sayap.
+    if (e2 > 0.002) {
+      float tw = 0.6 + 0.4 * sin(flapP * 0.7 + seedH * 6.0);
+      vec2 tN = l - (vec2(0.05, 0.09) + 0.80 * vec2(cos(a1), sin(a1)));
+      vec2 tF = l - (vec2(0.00, 0.10) + 0.70 * vec2(cos(a2), sin(a2)));
+      float sN = exp(-abs(tN.x * tN.y) * 350.0) * exp(-dot(tN, tN) * 25.0);
+      float sF = exp(-abs(tF.x * tF.y) * 350.0) * exp(-dot(tF, tF) * 25.0);
+      add += white * (sN + 0.6 * sF) * 1.3 * tw * e2;
+    }
+    // LEGENDARY: sayap hantu bercahaya + cincin cahaya berputar mengelilingi angsa.
     if (e4 > 0.002) {
-      float flap = 0.07 * sin(vRot.y * 3.0 + vRot.w * 6.0);
-      for (int s = 0; s < 2; s++) {
-        float sd = s == 0 ? 1.0 : -1.0;
-        for (int j = 0; j < 4; j++) {
-          float fj = float(j);
-          float a = 1.5708 - sd * (0.75 + fj * 0.30 + flap * (1.0 + fj * 0.3));
-          vec2 d = vec2(cos(a), sin(a));
-          vec3 b = blade(p, d * 0.85 + vec2(0.0, -0.05), d, 3.05 - fj * 0.42, 0.34 - fj * 0.03);
-          float fcs = b.z * sd > 0.0 ? 1.0 : 0.5;
-          solid += (mix(vCol, white, 0.30) * fcs * b.x * (0.95 - 0.1 * fj) + white * b.y * 0.7) * e4;
-          sA = max(sA, b.x * 0.90 * e4);
-        }
+      vec2 uvG;
+      for (int i = 0; i < 2; i++) {
+        float sd = i == 0 ? 1.0 : -1.0;
+        float dG = wingSd(l, vec2(0.05, 0.09), a1 + 0.30 * sd, 0.86, 0.20, uvG);
+        float cG = 1.0 - smoothstep(-aa, aa, dG);
+        add += mix(white, vCol2, 0.5) * (cG * 0.22 + exp(-pow((dG + 0.01) / 0.016, 2.0)) * 0.35) * e4;
       }
-      float spk = pow(max(0.0, cos(angS * 12.0 + vRot.y * 2.0)), 26.0) * smoothstep(1.08, 1.2, rl) * (1.0 - smoothstep(1.4, 1.75, rl));
-      add += white * spk * 0.8 * e4;
-      add += mix(white, vCol2, 0.3) * exp(-pow((rl - 1.14) / 0.03, 2.0)) * 0.6 * e4;
+      float dash = 0.15 + 0.60 * pow(max(0.0, cos(angS * 6.0 - flapP * 0.25)), 10.0);
+      add += mix(white, vCol2, 0.35) * exp(-pow((rl - 0.82) / 0.012, 2.0)) * dash * e4;
     }
 
     // Cincin kejut sendiri saat denyut.
-    float shR = 1.2 + uPh * 3.2;
+    float shR = 0.30 + uPh * 0.62;
     float shA = smoothstep(0.0, 0.25, uPh) * pow(1.0 - uPh, 2.0);
-    add += mix(white, vCol2, 0.4) * exp(-pow((rl - shR) / 0.30, 2.0)) * shA * 0.45;
+    add += mix(white, vCol2, 0.4) * exp(-pow((rl - shR) / 0.05, 2.0)) * shA * 0.40;
 
-    add *= 1.0 - smoothstep(3.6, 4.6, rl);
-    col = min(solid, vec3(1.0)) * sA + add;
-    float aOut = max(sA, max(add.r, max(add.g, add.b)) * 0.85);
-    col *= vInfo.y;
-    oP = vec4(min(col, vec3(1.0)), clamp(aOut * vInfo.y, 0.0, 1.0));
+    add *= 1.0 - smoothstep(0.88, 1.0, rl);
+    vec3 col2 = c + add;
+    float aOut = max(a, max(add.r, max(add.g, add.b)) * 0.85);
+    col2 *= vInfo.y;
+    oP = vec4(min(col2, vec3(1.0)), clamp(aOut * vInfo.y, 0.0, 1.0));
     return;
   } else if (kind < 1.5) {
     // ===== MANIK HELIKS: manik kristal + kilau empat sudut; dua untai beda warna =====
@@ -1152,13 +1163,22 @@ void main() {
     col = mix(white, strandCol, 0.30 + 0.60 * vInfo.w) * core * 0.95 + strandCol * mist + white * star * 0.7;
     col *= 1.0 - smoothstep(0.70, 1.0, sqrt(d2));
   } else {
-    // ===== BUTIRAN EMBUN: kilau empat dan delapan arah =====
+    // ===== BULU ES JATUH (separuh) + KILAU SALJU (separuh) =====
     float d2 = dot(vC, vC);
-    vec2 ad = abs(vC);
-    vec2 r45 = vec2(vC.x - vC.y, vC.x + vC.y) * 0.7071;
-    vec2 a45 = abs(r45);
-    float star = exp(-ad.x * ad.y * 50.0) * exp(-d2 * 2.6) * 1.5 + exp(-d2 * 25.0) * 1.2 + exp(-a45.x * a45.y * 60.0) * exp(-d2 * 4.0) * 0.6;
-    col = mix(vCol, white, 0.65) * star * (1.0 - smoothstep(0.80, 1.0, sqrt(d2)));
+    if (vInfo.z < 0.5) {
+      float fa = vInfo.z * 12.566 + vInfo.w * 4.0;
+      vec2 fp = rot2(fa) * vC;
+      float lf = length(fp / vec2(0.95, 0.30)) - 1.0;
+      float leaf = 1.0 - smoothstep(-0.12, 0.08, lf);
+      float quill = exp(-pow(fp.y / 0.07, 2.0)) * step(abs(fp.x), 0.9);
+      col = (mix(vCol, white, 0.55) * 0.55 + white * quill * 0.7) * leaf;
+    } else {
+      vec2 ad = abs(vC);
+      vec2 r45 = vec2(vC.x - vC.y, vC.x + vC.y) * 0.7071;
+      vec2 a45 = abs(r45);
+      float star = exp(-ad.x * ad.y * 50.0) * exp(-d2 * 2.6) * 1.5 + exp(-d2 * 25.0) * 1.2 + exp(-a45.x * a45.y * 60.0) * exp(-d2 * 4.0) * 0.6;
+      col = mix(vCol, white, 0.65) * star * (1.0 - smoothstep(0.80, 1.0, sqrt(d2)));
+    }
   }
 
   col *= vInfo.y;
