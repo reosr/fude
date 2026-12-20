@@ -370,8 +370,13 @@ function isIndonesianQuestion(value) {
   const text = String(value ?? "")
     .replace(/\s*\([^()]*\)\s*$/u, "")
     .trim();
-  return /[?？]\s*$/u.test(text) ||
-    /^(?:apakah|siapa|apa|di mana|ke mana|kemana|kapan|mengapa|kenapa|bagaimana|berapa|yang mana)\b/iu.test(text);
+  const sentences = text.split(/(?<=[.?!？。])\s+/u).filter(Boolean);
+  const last = sentences.length > 0 ? sentences[sentences.length - 1] : text;
+  if (/[?？]\s*$/u.test(last)) return true;
+  if (sentences.length <= 1) {
+    return /^(?:apakah|siapa|apa|di mana|ke mana|kemana|kapan|mengapa|kenapa|bagaimana|berapa|yang mana)\b/iu.test(text);
+  }
+  return false;
 }
 
 function contains(list, value) {

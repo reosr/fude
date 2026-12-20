@@ -4666,173 +4666,6 @@
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     },
     {
-      "id": "n5-b2-6",
-      "level": "N5",
-      "bab": 2,
-      "pattern": "これ／それ／あれ は N です — Ini/itu/yang di sana adalah N",
-      "meaning": "Ini/itu/yang di sana adalah N",
-      "formula": "[Benda dekat pembicara] + は + N + です。→ これ<br>[Benda dekat lawan bicara] + は + N + です。→ それ<br>[Benda jauh dari keduanya] + は + N + です。→ あれ",
-      "recognitionMarkers": [
-        "これ",
-        "それ",
-        "あれ"
-      ],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n5-b2-7",
-      "level": "N5",
-      "bab": 2,
-      "pattern": "N1 ですか、N2 ですか（pertanyaan pilihan） — Apakah N1 atau N2?",
-      "meaning": "Apakah N1 atau N2?",
-      "formula": "[Benda/topik] + は + [pilihan N1] + ですか、+ [pilihan N2] + ですか。<br>Jawaban: [pilihan yang benar] + です。",
-      "recognitionMarkers": [],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n5-b2-8",
-      "level": "N5",
-      "bab": 2,
-      "pattern": "N1 の N2（isi／jenis） — N2 tentang/berjenis N1",
-      "meaning": "N2 tentang/berjenis N1",
-      "formula": "[Keterangan isi, bidang, atau jenis] + の + [benda yang diterangkan]。<br>Contoh: 日本語 + の + 本。",
-      "recognitionMarkers": [],
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
-    },
-    {
-      "id": "n5-b2-9",
-      "level": "N5",
-      "bab": 2,
-      "pattern": "N1 の N2（kepemilikan） — N2 milik N1",
-      "meaning": "N2 milik N1",
-      "formula": "[Pemilik/orang] + の + [benda milik orang tersebut]。<br>Dalam kalimat: [Benda] + は + [pemilik] + の + です。",
-      "recognitionMarkers": [],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n5-b2-10",
-      "level": "N5",
-      "bab": 2,
-      "pattern": "N1 は N2 のです（menghilangkan kata benda yang sudah diketahui） — N1 adalah milik N2",
-      "meaning": "N1 adalah milik N2",
-      "formula": "[Benda/topik] + は + [pemilik] + の + です。<br>Gunakan ketika kata benda setelah の sudah jelas dari konteks dan tidak perlu diulang.",
-      "recognitionMarkers": [],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n5-b2-11",
-      "level": "N5",
-      "bab": 2,
-      "pattern": "この／その／あの N は [pemilik] のです — N ini/itu adalah milik ...",
-      "meaning": "N ini/itu adalah milik ...",
-      "formula": "[この／その／あの] + [kata benda] + は + [pemilik] + の + です。<br>Contoh: この + 本 + は + 私 + の + です。<br>Ingat: この／その／あの harus langsung diikuti kata benda.",
-      "recognitionMarkers": [
-        "この",
-        "その",
-        "あの"
-      ],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n5-b3-12",
-      "level": "N5",
-      "bab": 3,
-      "pattern": "ここは [nama tempat] です — Di sini adalah ...",
-      "meaning": "Di sini adalah ...",
-      "formula": "ここ + は + [nama tempat/fasilitas] + です。<br>ここ menunjuk tempat dekat pembicara.",
-      "recognitionMarkers": [
-        "ここ"
-      ],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n5-b3-13",
-      "level": "N5",
-      "bab": 3,
-      "pattern": "[Tempat/benda/orang] は ここ／そこ／あそこ です — N berada di sini/di situ/di sana; Di mana N?",
-      "meaning": "N berada di sini/di situ/di sana; Di mana N?",
-      "formula": "[Tempat, benda, atau orang yang dicari] + は + ここ／そこ／あそこ + です。<br>Pertanyaan umum: [N] + は + どこですか。",
-      "recognitionMarkers": [
-        "ここ",
-        "そこ",
-        "あそこ",
-        "どこ"
-      ],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n5-b3-14",
-      "level": "N5",
-      "bab": 3,
-      "pattern": "[Tempat/benda/orang] は [nama tempat] です — N berada di [nama tempat]",
-      "meaning": "N berada di [nama tempat]",
-      "formula": "[Benda/orang/lokasi tujuan] + は + [nama tempat atau lantai] + です。",
-      "recognitionMarkers": [],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n5-b3-15",
-      "level": "N5",
-      "bab": 3,
-      "pattern": "[Tempat/benda/orang] は こちら／そちら／あちら です — N berada di sebelah sini/situ/sana (sopan)",
-      "meaning": "N berada di sebelah sini/situ/sana (sopan)",
-      "formula": "[Tempat/orang/barang yang ditunjuk] + は + こちら／そちら／あちら + です。<br>こちら = arah/tempat sisi pembicara; そちら = sisi lawan bicara; あちら = sisi jauh.",
-      "recognitionMarkers": [
-        "こちら",
-        "そちら",
-        "あちら"
-      ],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n5-b3-16",
-      "level": "N5",
-      "bab": 3,
-      "pattern": "どこの N ですか／N は [negara atau perusahaan] です — N berasal dari negara/perusahaan mana?",
-      "meaning": "N berasal dari negara/perusahaan mana?",
-      "formula": "Pertanyaan: [N] + は + どこの + N ですか。<br>Jawaban: [N] + は + [negara/perusahaan] + です。<br>どこの = dari negara/perusahaan mana.",
-      "recognitionMarkers": [
-        "どこ"
-      ],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n5-b3-17",
-      "level": "N5",
-      "bab": 3,
-      "pattern": "N1 の N2（asal／buatan negara） — N2 dari/dibuat di N1",
-      "meaning": "N2 dari/dibuat di N1",
-      "formula": "[Negara/tempat asal] + の + [produk/benda]。<br>Contoh: 日本 + の + 車。",
-      "recognitionMarkers": [],
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
-    },
-    {
-      "id": "n5-b3-18",
-      "level": "N5",
-      "bab": 3,
-      "pattern": "N は angka + 円です／いくらですか — Harga N berapa?",
-      "meaning": "Harga N berapa?",
-      "formula": "Pertanyaan: [Barang] + は + いくら + ですか。<br>Jawaban: [Barang] + は + [angka] + 円（えん）+ です。<br>Untuk menunjuk barang: この／その／あの + N + は + いくらですか。",
-      "recognitionMarkers": [
-        "いくら",
-        "円"
-      ],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
       "id": "n5-b4-19",
       "level": "N5",
       "bab": 4,
@@ -5616,17 +5449,6 @@
       "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
-      "id": "n5-b14-81",
-      "level": "N5",
-      "bab": 14,
-      "pattern": "Cara mengubah Vます menjadi bentuk て (3 golongan) — Panduan mengubah kata kerja bentuk sopan ます menjadi bentuk sambung て.",
-      "meaning": "Panduan mengubah kata kerja bentuk sopan ます menjadi bentuk sambung て.",
-      "formula": "<b>Langkah awal:</b> Kenali golongan kata kerjanya, lalu hilangkan ます untuk mendapatkan pangkal bentuk ます. Setelah itu, ikuti aturan golongannya berikut ini.<br><br><b>1. Kelompok I（五段動詞／godan）</b><br>Perhatikan kana terakhir pada pangkal setelah ます dihilangkan:<br>• い・ち・り → って：買います → 買い → 買って／待ちます → 待ち → 待って／帰ります → 帰り → 帰って。<br>• み・び・に → んで：飲みます → 飲み → 飲んで／遊びます → 遊び → 遊んで／死にます → 死に → 死んで。<br>• き → いて：書きます → 書き → 書いて。<br>• ぎ → いで：泳ぎます → 泳ぎ → 泳いで。<br>• し → して：話します → 話し → 話して。<br><b>Pengecualian penting:</b> 行きます → 行き → 行って (bukan <ruby>行<rt>い</rt></ruby>いて).<br><br><b>2. Kelompok II（一段動詞／ichidan）</b><br>Hilangkan ます, lalu tambahkan て pada pangkalnya. Contoh: 食べます → 食べ → 食べて; 見ます → 見 → 見て。<br><br><b>3. Kelompok III（不規則動詞／tidak beraturan）</b><br>Bentuknya khusus dan perlu dihafalkan:<br>• します → して。<br>• 来ます（きます）→ 来て（きて）。<br>• Kata benda + します mengikuti aturan yang sama: 勉強します → 勉強して。<br><br><b>Catatan mengenali golongan:</b> Kelompok II umumnya memiliki bentuk kamus berakhiran る dengan bunyi い／え sebelum る, tetapi ada pengecualian yang termasuk Kelompok I, misalnya 帰ります、入ります、走ります、知ります、切ります、要ります. Karena itu, pastikan golongan kata kerja diketahui; jangan menentukannya hanya dari bunyi pangkal bentuk ます.",
-      "recognitionMarkers": [],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
-    },
-    {
       "id": "n5-b14-82",
       "level": "N5",
       "bab": 14,
@@ -5773,17 +5595,6 @@
       "recognitionMarkers": [
         "てから"
       ],
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
-    },
-    {
-      "id": "n5-b16-94",
-      "level": "N5",
-      "bab": 16,
-      "pattern": "い-adj くて／な-adj で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan ...",
-      "meaning": "Menghubungkan dua sifat atau keterangan: ... dan ...",
-      "formula": "<b>い-adjektiva:</b> hilangkan い + くて (高い→高くて)。<br><b>な-adjektiva:</b> hilangkan な + で (静かな→静かで)。<br><b>Kata benda:</b> N + で。<br>Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya.",
-      "recognitionMarkers": [],
       "register": "Netral / bergantung konteks",
       "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
@@ -5972,51 +5783,12 @@
       "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
-      "id": "n5-b19-110",
-      "level": "N5",
-      "bab": 19,
-      "pattern": "い-adj くなります／な-adj・N になります — Menjadi ... / mengalami perubahan keadaan",
-      "meaning": "Menjadi ... / mengalami perubahan keadaan",
-      "formula": "<b>い-adjektiva:</b> hilangkan い + く + なります (寒い→寒くなります)。<br><b>な-adjektiva:</b> kata sifat + に + なります (元気→元気になります)。<br><b>Kata benda:</b> N + に + なります (医者→医者になります)。",
-      "recognitionMarkers": [
-        "なります"
-      ],
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
-    },
-    {
       "id": "n5-b20-111",
       "level": "N5",
       "bab": 20,
       "pattern": "Kata kerja 普通形（bentuk biasa） — Mengubah kata kerja sopan ます menjadi bentuk biasa",
       "meaning": "Mengubah kata kerja sopan ます menjadi bentuk biasa",
       "formula": "<b>Nonlampau positif:</b> bentuk kamus（辞書形）— 行きます→行く; 食べます→食べる; します→する; 来ます→来る。<br><b>Nonlampau negatif:</b> bentuk ない — 行きません→行かない; 食べません→食べない; しません→しない; 来ません→来ない。<br><b>Lampau positif:</b> bentuk た — 行きました→行った; 食べました→食べた; しました→した; 来ました→来た。<br><b>Lampau negatif:</b> bentuk なかった — 行きませんでした→行かなかった; 食べませんでした→食べなかった; しませんでした→しなかった; 来ませんでした→来なかった。",
-      "recognitionMarkers": [
-        "普通形"
-      ],
-      "register": "Bentuk biasa (普通形)",
-      "registerNote": "Bentuk biasa lazim digunakan dalam percakapan akrab dan juga menjadi bentuk dasar untuk klausa tertentu. Ini berbeda dari bentuk sopan 丁寧体."
-    },
-    {
-      "id": "n5-b20-112",
-      "level": "N5",
-      "bab": 20,
-      "pattern": "い-adjektiva 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa",
-      "meaning": "Menyatakan sifat dengan gaya biasa",
-      "formula": "<b>Nonlampau positif:</b> ～い (高い)。<br><b>Nonlampau negatif:</b> ～くない (高くない)。<br><b>Lampau positif:</b> ～かった (高かった)。<br><b>Lampau negatif:</b> ～くなかった (高くなかった)。<br><b>Pengecualian:</b> いい → よくない／よかった／よくなかった.",
-      "recognitionMarkers": [
-        "普通形"
-      ],
-      "register": "Bentuk biasa (普通形)",
-      "registerNote": "Bentuk biasa lazim digunakan dalam percakapan akrab dan juga menjadi bentuk dasar untuk klausa tertentu. Ini berbeda dari bentuk sopan 丁寧体."
-    },
-    {
-      "id": "n5-b20-113",
-      "level": "N5",
-      "bab": 20,
-      "pattern": "な-adjektiva 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa",
-      "meaning": "Menyatakan sifat dengan gaya biasa",
-      "formula": "<b>Nonlampau positif:</b> ～だ (静かだ)。<br><b>Nonlampau negatif:</b> ～じゃない (静かじゃない)。<br><b>Lampau positif:</b> ～だった (静かだった)。<br><b>Lampau negatif:</b> ～じゃなかった (静かじゃなかった)。<br>Bentuk lebih formal/tertulis untuk negatif: ～ではない／～ではなかった。",
       "recognitionMarkers": [
         "普通形"
       ],
@@ -6201,20 +5973,6 @@
       "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
-      "id": "n5-b23-129",
-      "level": "N5",
-      "bab": 23,
-      "pattern": "N のとき／な-adj なとき／い-adj とき — Ketika N / ketika berada dalam keadaan ...",
-      "meaning": "Ketika N / ketika berada dalam keadaan ...",
-      "formula": "Kata benda + のとき。<br>な-adjektiva + なとき。<br>い-adjektiva + とき。<br>Bentuk lampau: N／な-adj + だったとき; い-adj + かったとき.",
-      "recognitionMarkers": [
-        "とき",
-        "と"
-      ],
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
-    },
-    {
       "id": "n5-b23-130",
       "level": "N5",
       "bab": 23,
@@ -6296,19 +6054,6 @@
       "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
-      "id": "n5-b25-137",
-      "level": "N5",
-      "bab": 25,
-      "pattern": "い-adj／な-adj／N + たら — Kalau ... (sifat atau keadaan)",
-      "meaning": "Kalau ... (sifat atau keadaan)",
-      "formula": "い-adjektiva: hilangkan い + かったら（安い → 安かったら）。<br>な-adjektiva: + だったら（静か → 静かだったら）。<br>Kata benda: + だったら（雨 → 雨だったら）。<br>Bentuk negatif: くなかったら／じゃなかったら.",
-      "recognitionMarkers": [
-        "たら"
-      ],
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
-    },
-    {
       "id": "n5-b25-138",
       "level": "N5",
       "bab": 25,
@@ -6333,39 +6078,6 @@
       ],
       "register": "Netral / bergantung konteks",
       "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
-    },
-    {
-      "id": "n5-b25-140",
-      "level": "N5",
-      "bab": 25,
-      "pattern": "い-adj／な-adj／N + ても — Walaupun ... (sifat atau keadaan)",
-      "meaning": "Walaupun ... (sifat atau keadaan)",
-      "formula": "い-adjektiva: hilangkan い + くても（高い → 高くても）。<br>な-adjektiva: + でも（静か → 静かでも）。<br>Kata benda: + でも（雨 → 雨でも）。<br>Negatif: くなくても／じゃなくても.",
-      "recognitionMarkers": [
-        "ても"
-      ],
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
-    },
-    {
-      "id": "n4-b26-141",
-      "level": "N4",
-      "bab": 26,
-      "pattern": "普通形 + んです（kata kerja dan い-adjektiva） — Sebenarnya ... / soalnya ... / memang ...",
-      "meaning": "Sebenarnya ... / soalnya ... / memang ...",
-      "formula": "Kata kerja bentuk biasa + んです。<br>• 行くんです／行かないんです／行ったんです／行かなかったんです。<br>い-adjektiva + んです。<br>• 忙しいんです／忙しくないんです／忙しかったんです／忙しくなかったんです。<br>んです adalah bentuk percakapan dari のです; dalam tulisan/formal dapat dijumpai のです.",
-      "register": "Campuran: bentuk biasa + bentuk sopan",
-      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
-    },
-    {
-      "id": "n4-b26-142",
-      "level": "N4",
-      "bab": 26,
-      "pattern": "な-adj／N + なんです — Sebenarnya ... / soalnya ... (keadaan atau identitas)",
-      "meaning": "Sebenarnya ... / soalnya ... (keadaan atau identitas)",
-      "formula": "な-adjektiva: positif 便利<strong>なんです</strong>／negatif 便利<strong>じゃないんです</strong>／lampau 便利<strong>だったんです</strong>／negatif lampau 便利<strong>じゃなかったんです</strong>。<br>Kata benda: 学生<strong>なんです</strong>／学生<strong>じゃないんです</strong>／学生<strong>だったんです</strong>／学生<strong>じゃなかったんです</strong>。<br>Bentuk positif nonlampau memakai な sebelum んです; jangan memakai だんです.",
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
     },
     {
       "id": "n4-b26-143",
@@ -6808,16 +6520,6 @@
       "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
-      "id": "n4-b35-187",
-      "level": "N4",
-      "bab": 35,
-      "pattern": "【文型3】い-adj ければ／な-adj なら／N なら — Jika ... / kalau ...",
-      "meaning": "Jika ... / kalau ...",
-      "formula": "い-adjektiva: hilangkan い + ければ。<br>安い → 安ければ; いい → よければ (pengecualian).<br><br>な-adjektiva: bentuk dasar + なら。<br>静か → 静かなら; 便利 → 便利なら。<br><br>Kata benda: N + なら。<br>雨 → 雨なら; 日曜日 → 日曜日なら。<br><br>Bentuk ini diikuti akibat, keputusan, atau saran yang sesuai.",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
-    },
-    {
       "id": "n4-b35-188",
       "level": "N4",
       "bab": 35,
@@ -6986,16 +6688,6 @@
       "formula": "Kata kerja positif: V bentuk て + hasil/reaksi。<br>Kata kerja negatif: V bentuk ない, ganti い dengan くて + hasil/reaksi。<br><br>Contoh: ニュースを聞いて、安心しました。／お金がなくて、困っています。",
       "register": "Sopan (丁寧体)",
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n4-b39-205",
-      "level": "N4",
-      "bab": 39,
-      "pattern": "【文型2】い-adj くて／な-adj で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), ...",
-      "meaning": "Karena ... (sifat/keadaan/sebuah peristiwa), ...",
-      "formula": "い-adjektiva: hilangkan い + くて。<br>高い → 高くて; 忙しい → 忙しくて。<br><br>な-adjektiva: bentuk dasar + で。<br>静か → 静かで; 便利 → 便利で。<br><br>Kata benda: N + で。<br>病気 → 病気で; 事故 → 事故で。<br><br>Letakkan sebab terlebih dahulu, lalu akibat/reaksi.",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Struktur ini sendiri tidak menentukan tingkat kesopanan. Ragam bahasa mengikuti bentuk predikat dan konteks penggunaannya."
     },
     {
       "id": "n4-b39-206",
@@ -7178,32 +6870,12 @@
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     },
     {
-      "id": "n4-b43-224",
-      "level": "N4",
-      "bab": 43,
-      "pattern": "い-adj／な-adj + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat ...",
-      "meaning": "Kelihatannya/sepertinya bersifat ...",
-      "formula": "<b>い-adjektiva:</b> hilangkan い terakhir + そうです。例: おいしい → おいしそうです。<br><b>な-adjektiva:</b> langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。<br><b>Pengecualian:</b> いい → よさそうです; ない → なさそうです。",
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
       "id": "n4-b43-225",
       "level": "N4",
       "bab": 43,
       "pattern": "Vて <ruby>来<rt>き</rt></ruby>ます（pergi melakukan sesuatu lalu kembali） — Pergi untuk melakukan V lalu kembali",
       "meaning": "Pergi untuk melakukan V lalu kembali",
       "formula": "Tempat/arah (opsional) + kata kerja bentuk て + 来ます。<br>Makna lengkap: pergi ke suatu tempat, melakukan V di sana, kemudian kembali ke tempat pembicara sekarang.<br><b>Lampau:</b> Vて<ruby>来<rt>き</rt></ruby>ました。<br><b>Negatif:</b> Vて<ruby>来<rt>き</rt></ruby>ません。",
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n4-b44-226",
-      "level": "N4",
-      "bab": 44,
-      "pattern": "Vます-stem／い-adj／な-adj + すぎます — Terlalu banyak/terlalu ...",
-      "meaning": "Terlalu banyak/terlalu ...",
-      "formula": "<b>Kata kerja:</b> Vます → hilangkan ます + すぎます。<br><b>い-adjektiva:</b> hilangkan い + すぎます。例: 高い → 高すぎます。<br><b>な-adjektiva:</b> tambahkan すぎます langsung pada kata sifat.例: 静か → 静かすぎます。<br><b>Pengecualian:</b> いい → よすぎます (bentuk dasar よい).",
       "register": "Sopan (丁寧体)",
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     },
@@ -7216,16 +6888,6 @@
       "formula": "Kata kerja bentuk ます → hilangkan ます + やすい／にくい。<br>例: 読みます → 読みやすい／読みます → 読みにくい。<br>Hasil gabungan berubah seperti い-adjektiva: 読みやすくない／読みやすかった／読みやすくて。",
       "register": "Sopan (丁寧体)",
       "registerNote": "Contoh bentuk pada materi menggunakan akhiran sopan です／ます atau ungkapan sopan. Ragam dapat berubah jika predikat diubah ke bentuk biasa."
-    },
-    {
-      "id": "n4-b44-228",
-      "level": "N4",
-      "bab": 44,
-      "pattern": "い-adj く／な-adj に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi ...",
-      "meaning": "Membuat atau mengubah sesuatu menjadi ...",
-      "formula": "<b>い-adjektiva:</b> hilangkan い + くします。例: 小さい → 小さくします。<br><b>な-adjektiva:</b> hilangkan な, tambahkan にします。例: 静かな → 静かにします。<br>Objek yang diubah dapat ditandai を: 音を小さくします／部屋をきれいにします。",
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     },
     {
       "id": "n4-b44-229",
@@ -7246,26 +6908,6 @@
       "formula": "Contoh/acuan + みたいに + してください。<br>Makna: “Tolong buat seperti …”. Untuk ungkapan lebih formal, gunakan Nのようにしてください。",
       "register": "Sopan (丁寧体)",
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
-    },
-    {
-      "id": "n4-b45-231",
-      "level": "N4",
-      "bab": 45,
-      "pattern": "V普通形／い-adj／な-adj／N + 場合は — Jika/dalam keadaan ...",
-      "meaning": "Jika/dalam keadaan ...",
-      "formula": "<b>Kata kerja:</b> bentuk biasa (Vる／Vない／Vた／Vなかった) + 場合は。<br><b>い-adjektiva:</b> bentuk biasa + 場合は。<br><b>な-adjektiva:</b> な + 場合は。<br><b>Kata benda:</b> の + 場合は。<br>Setelah klausa kondisi, lanjutkan dengan petunjuk, keputusan, atau tindakan yang dilakukan dalam keadaan tersebut.",
-      "register": "Campuran: bentuk biasa + bentuk sopan",
-      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
-    },
-    {
-      "id": "n4-b45-232",
-      "level": "N4",
-      "bab": 45,
-      "pattern": "V普通形／い-adj／な-adj／N + のに（pertentangan） — Padahal/meskipun ...",
-      "meaning": "Padahal/meskipun ...",
-      "formula": "<b>Kata kerja:</b> bentuk biasa + のに。<br><b>い-adjektiva:</b> bentuk biasa + のに。<br><b>な-adjektiva:</b> kata sifat + な + のに。<br><b>Kata benda:</b> kata benda + な + のに。<br>Klausa sesudah のに berisi hasil yang berlawanan dengan harapan.",
-      "register": "Campuran: bentuk biasa + bentuk sopan",
-      "registerNote": "Bagian klausa menggunakan 普通形 (bentuk biasa), sedangkan predikat atau akhir kalimat dapat tetap memakai です／ます."
     },
     {
       "id": "n4-b45-233",
@@ -7518,126 +7160,6 @@
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     },
     {
-      "id": "n3-b1-258",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk kamus + ようになる — menjadi (bisa/terbiasa) ...",
-      "meaning": "menjadi bisa / menjadi terbiasa ... (ada perubahan dari dulu ke sekarang)",
-      "formula": "[Kata Kerja bentuk kamus] + ようになる（perubahan kebiasaan/keadaan）。<br>Untuk “jadi bisa”: [bentuk potensial] + ようになる。<br>Contoh: 話す → 話せるようになる。<br>Untuk “jadi tidak bisa/tidak lagi”: perhatikan bentuk negatif yang sesuai, mis. 話せなくなる。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral, dipakai di lisan maupun tulisan."
-    },
-    {
-      "id": "n3-b1-259",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ようにする — berusaha agar ...",
-      "meaning": "berusaha agar ...; membiasakan diri untuk ...; memastikan ...",
-      "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ようにする。<br>Kebiasaan yang terus dijaga: ～ようにしている。<br>Meminta dengan halus: ～ようにしてください。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral, sangat umum di percakapan."
-    },
-    {
-      "id": "n3-b1-260",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことにする — memutuskan untuk ...",
-      "meaning": "memutuskan untuk ...; memutuskan untuk tidak ...",
-      "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことにする。<br>Aturan pribadi yang sudah ditetapkan: ～ことにしている。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral, dipakai di lisan maupun tulisan."
-    },
-    {
-      "id": "n3-b1-261",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになる — diputuskan bahwa ...",
-      "meaning": "sudah diputuskan bahwa ...; jadinya ...; (aturan) memang ditetapkan ...",
-      "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことになる。<br>Aturan atau jadwal yang berlaku: ～ことになっている。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; sangat umum untuk pengumuman dan kabar resmi."
-    },
-    {
-      "id": "n3-b1-262",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kalimat bentuk biasa + はずだ — seharusnya ...; pasti ...",
-      "meaning": "seharusnya ...; pasti ... (dugaan kuat berdasarkan alasan)",
-      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + はずだ。<br>[Kata Sifat-な] + な + はずだ。<br>[Kata Benda] + の + はずだ。<br>Kebalikannya: ～はずがない（tidak mungkin）／～ないはずだ（seharusnya tidak）。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Lisan dan tulisan, netral."
-    },
-    {
-      "id": "n3-b1-263",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja + ところだ — hendak / sedang / baru saja",
-      "meaning": "tepat pada tahap: baru mau mulai / sedang berlangsung / baru saja selesai",
-      "formula": "[Kata Kerja bentuk kamus] + ところだ → <b>hendak, baru mau</b>。<br>[Kata Kerja bentuk-ている] + ところだ → <b>sedang</b>。<br>[Kata Kerja bentuk-た] + ところだ → <b>baru saja selesai</b>。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Lisan dan tulisan, netral."
-    },
-    {
-      "id": "n3-b1-264",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk-た + ばかりだ — baru saja ...",
-      "meaning": "baru saja ...",
-      "formula": "[Kata Kerja bentuk-た] + ばかり + だ／です。<br>Menerangkan kata benda: [Kata Kerja bentuk-た] + ばかりの + [Kata Benda]。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral, sangat umum di percakapan."
-    },
-    {
-      "id": "n3-b1-265",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kalimat bentuk biasa + らしい — katanya ...; kelihatannya ...",
-      "meaning": "(1) katanya ...; kelihatannya ... (2) khas ...; pantas sebagai ...",
-      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + らしい。<br>[Kata Sifat-な／Kata Benda] (tanpa だ) + らしい。<br>Arti lain (khas/pantas): [Kata Benda] + らしい + [Kata Benda]。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Lisan dan tulisan, netral."
-    },
-    {
-      "id": "n3-b1-266",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kalimat bentuk biasa + わけではない — bukan berarti ...",
-      "meaning": "bukan berarti ...; tidak selalu ...",
-      "formula": "[Kalimat bentuk biasa] + わけではない。<br>[Kata Sifat-な] + な + わけではない。<br>[Kata Benda] + な／という + わけではない。<br>Bentuk sopan: ～わけではありません。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Lisan dan tulisan, netral."
-    },
-    {
-      "id": "n3-b1-267",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk kamus／Kata Benda の + ために — untuk ...; karena ...",
-      "meaning": "(1) untuk / demi ... (tujuan) (2) karena ... (sebab, bahasa formal)",
-      "formula": "<b>Tujuan:</b> [Kata Kerja bentuk kamus] + ために／[Kata Benda] + の + ために。<br><b>Sebab:</b> [Kalimat bentuk biasa／Kata Benda + の] + ために。",
-      "register": "Formal / tertulis",
-      "registerNote": "Tujuan: netral. Sebab: formal, tulisan atau berita."
-    },
-    {
-      "id": "n3-b1-268",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk kamus + 一方だ — terus semakin ...",
-      "meaning": "terus semakin ...; makin lama makin ... (perubahan satu arah)",
-      "formula": "[Kata Kerja bentuk kamus] + 一方だ。<br>Biasanya dipakai dengan perubahan yang terus bergerak ke satu arah: 増える一方だ、悪くなる一方だ。",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; sering muncul dalam tulisan, berita, dan penjelasan."
-    },
-    {
-      "id": "n3-b1-269",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + つつある — sedang dalam proses ...",
-      "meaning": "sedang berangsur ...; sedang dalam proses ...",
-      "formula": "[Kata Kerja bentuk-ます, tanpa ます] + つつある。<br>Contoh: 変わります → 変わり + つつある。",
-      "register": "Formal / tertulis",
-      "registerNote": "Cenderung formal atau tulisan; umum pada laporan dan berita."
-    },
-    {
       "id": "n3-b1-270",
       "level": "N3",
       "bab": 1,
@@ -7646,66 +7168,6 @@
       "formula": "[Kata Kerja bentuk-ます, tanpa ます] + かける／かけだ。<br>Menerangkan benda: [Kata Kerja bentuk-ます, tanpa ます] + かけの + [Kata Benda]。",
       "register": "Netral / bergantung konteks",
       "registerNote": "Netral; cukup umum dalam percakapan dan tulisan."
-    },
-    {
-      "id": "n3-b1-271",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk-て + くる／いく — perubahan sampai sekarang dan menuju masa depan",
-      "meaning": "mulai ... hingga sekarang; terus ... ke depan",
-      "formula": "[Kata Kerja bentuk-て] + くる。<br>[Kata Kerja bentuk-て] + いく。<br>Dengan kata sifat-い: [A-く] + なってくる／なっていく。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; sering dipakai dalam percakapan dan tulisan."
-    },
-    {
-      "id": "n3-b1-272",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kalimat bentuk biasa + に決まっている — sudah pasti ...",
-      "meaning": "sudah pasti ...; jelas ...; tentu saja ...",
-      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + に決まっている。<br>[Kata Sifat-な／Kata Benda] + に決まっている。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Umum dalam percakapan; agak tegas dan subjektif."
-    },
-    {
-      "id": "n3-b1-273",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kalimat bentuk biasa + そうだ（伝聞）— katanya ...; menurut kabar ...",
-      "meaning": "katanya ...; saya dengar bahwa ...",
-      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + そうだ。<br>[Kata Sifat-な／Kata Benda] + だそうだ。<br>Sering didahului sumber informasi: ～によると／～によれば。",
-      "register": "Sopan (丁寧体)",
-      "registerNote": "Netral; bentuk sopan dan bentuk biasa sama-sama digunakan."
-    },
-    {
-      "id": "n3-b1-274",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk-た／Kata Benda の + まま — tetap dalam keadaan ...",
-      "meaning": "tetap ...; membiarkan keadaan ...; tanpa mengubah ...",
-      "formula": "[Kata Kerja bentuk-た／bentuk-ない] + まま。<br>[Kata Sifat-い] + まま。<br>[Kata Sifat-な] + な + まま。<br>[Kata Benda] + の + まま。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; sangat umum dalam percakapan dan tulisan."
-    },
-    {
-      "id": "n3-b1-275",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk kamus + ばかりだ — semakin ... saja",
-      "meaning": "semakin ... saja; terus makin ... (biasanya perubahan satu arah)",
-      "formula": "[Kata Kerja bentuk kamus] + ばかりだ。<br>Umumnya digunakan dengan verba perubahan: 増える、減る、悪くなる、上がる。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; lazim dalam percakapan dan tulisan."
-    },
-    {
-      "id": "n3-b1-276",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + そうにない／そうもない — sepertinya tidak akan ...",
-      "meaning": "sepertinya tidak akan ...; tampaknya kecil kemungkinan ...",
-      "formula": "[Kata Kerja bentuk-ます, tanpa ます] + そうにない／そうもない。<br>Contoh: 止まります → 止まりそうにない。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; umum dalam percakapan."
     },
     {
       "id": "n3-b1-277",
@@ -7728,16 +7190,6 @@
       "registerNote": "Netral hingga formal; cukup umum pada penjelasan dan pemberitaan."
     },
     {
-      "id": "n3-b2-279",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kalimat bentuk biasa + ようだ／みたいだ — tampaknya ...; seperti ...",
-      "meaning": "(1) tampaknya ...; sepertinya ... (kesimpulan dari kesan pembicara) (2) seperti ... (perumpamaan)",
-      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + ようだ。<br>[Kata Sifat-な] + な + ようだ。<br>[Kata Benda] + の + ようだ。<br>Versi santai: ～みたいだ（Kata Sifat-な dan Kata Benda <b>tanpa</b> な／の）。<br>Arti ‘seperti’ (perumpamaan): [Kata Benda] + のようだ／みたいだ。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "ようだ: netral, lisan dan tulisan. みたいだ: santai, percakapan sehari-hari."
-    },
-    {
       "id": "n3-b2-280",
       "level": "N3",
       "bab": 2,
@@ -7758,26 +7210,6 @@
       "registerNote": "Netral; おかげさまで untuk basa-basi sopan."
     },
     {
-      "id": "n3-b2-282",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kata Kerja + ように — supaya ...; (menyuruh) agar ...",
-      "meaning": "(1) supaya ...; agar bisa ... (tujuan) (2) menyuruh/meminta agar ... (kalimat tidak langsung)",
-      "formula": "<b>Tujuan:</b> [Kata Kerja bentuk kamus／bentuk-ない／bentuk potensial] + ように + [kalimat]。<br><b>Permintaan tidak langsung:</b> [Kata Kerja bentuk kamus／bentuk-ない] + ように + 言う／頼む／注意する。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; sangat umum di percakapan dan tulisan."
-    },
-    {
-      "id": "n3-b2-283",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kata Kerja／Kata Benda + とおりに — sesuai dengan ...",
-      "meaning": "sesuai dengan ...; persis seperti ...",
-      "formula": "[Kata Kerja bentuk kamus／bentuk-た] + とおり(に)。<br>[Kata Benda] + の + とおり(に)。<br>[Kata Benda] + どおり(に) <b>(tanpa の)</b>。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral, lisan dan tulisan."
-    },
-    {
       "id": "n3-b2-284",
       "level": "N3",
       "bab": 2,
@@ -7786,16 +7218,6 @@
       "formula": "[Kata Kerja bentuk kamus／bentuk-た] + ついでに。<br>[Kata Benda] + の + ついでに。",
       "register": "Netral / bergantung konteks",
       "registerNote": "Netral, sangat umum di percakapan."
-    },
-    {
-      "id": "n3-b2-285",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kata Kerja／Kata Sifat + うちに — selagi masih ...",
-      "meaning": "(1) selagi masih ... (sebelum keadaan berubah) (2) tanpa terasa, lama-lama ...",
-      "formula": "[Kata Kerja bentuk kamus／bentuk-ている／bentuk-ない] + うちに。<br>[Kata Sifat-い] + うちに。<br>[Kata Sifat-な] + な + うちに。<br>[Kata Benda] + の + うちに。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral, lisan dan tulisan."
     },
     {
       "id": "n3-b2-286",
@@ -7828,16 +7250,6 @@
       "registerNote": "Netral, lisan dan tulisan."
     },
     {
-      "id": "n3-b2-289",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kata Kerja bentuk-ます (tanpa ます)／Kata Sifat-い (tanpa い) + そうだ（様態）— kelihatannya ...",
-      "meaning": "kelihatannya ...; tampak akan ...; terlihat ...",
-      "formula": "[Kata Kerja bentuk-ます, tanpa ます] + そうだ。<br>[Kata Sifat-い, tanpa い] + そうだ。<br>[Kata Sifat-な] + そうだ。<br>Pengecualian umum: いい → よさそうだ; ない → なさそうだ。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; sangat umum dalam percakapan."
-    },
-    {
       "id": "n3-b2-290",
       "level": "N3",
       "bab": 2,
@@ -7846,26 +7258,6 @@
       "formula": "[Kata Kerja bentuk kamus] + につれて、[perubahan lain]。<br>[Kata Benda] + につれて、[perubahan lain]。",
       "register": "Netral / bergantung konteks",
       "registerNote": "Netral hingga tulisan; umum pada penjelasan perubahan."
-    },
-    {
-      "id": "n3-b2-291",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kata Kerja bentuk kamus／Kata Benda + にしたがって — seiring ...; sesuai ...",
-      "meaning": "(1) seiring ... (perubahan bertahap) (2) sesuai dengan ...; mengikuti ...",
-      "formula": "[Kata Kerja bentuk kamus] + にしたがって、[perubahan lain]。<br>[Kata Benda] + にしたがって、[tindakan yang mengikuti]。<br>Kanji: ～に従って。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; bentuk tulisan cukup sering digunakan untuk makna “mengikuti”."
-    },
-    {
-      "id": "n3-b2-292",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kata Kerja bentuk kamus／Kata Benda + に伴って — seiring dengan ...; disertai ...",
-      "meaning": "seiring dengan ...; bersamaan dengan ...; disertai ...",
-      "formula": "[Kata Kerja bentuk kamus] + に伴って。<br>[Kata Benda] + に伴って／に伴う + [Kata Benda]。<br>Kanji: ～に伴って／～に伴う。",
-      "register": "Formal / tertulis",
-      "registerNote": "Cenderung formal, umum pada tulisan, laporan, dan berita."
     },
     {
       "id": "n3-b2-293",
@@ -7908,16 +7300,6 @@
       "registerNote": "Netral; umum dalam percakapan."
     },
     {
-      "id": "n3-b2-297",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kata Benda + に応じて — sesuai dengan ...; menurut ...",
-      "meaning": "sesuai dengan ...; berdasarkan ...; menyesuaikan dengan ...",
-      "formula": "[Kata Benda] + に応じて + [tindakan/hasil]。<br>[Kata Benda] + に応じた + [Kata Benda]。",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; sering dipakai dalam pengumuman dan tulisan."
-    },
-    {
       "id": "n3-b2-298",
       "level": "N3",
       "bab": 2,
@@ -7926,36 +7308,6 @@
       "formula": "[Kata Benda] + を通じて／を通して + [kalimat]。<br>Untuk rentang waktu, dapat berarti “sepanjang ...”; untuk sarana, berarti “melalui ...”.",
       "register": "Formal / tertulis",
       "registerNote": "Netral hingga formal; cukup sering digunakan dalam tulisan."
-    },
-    {
-      "id": "n3-b2-299",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kata Benda + に沿って — mengikuti ...; sesuai dengan ...",
-      "meaning": "mengikuti ...; sesuai dengan ...; sepanjang ...",
-      "formula": "[Kata Benda] + に沿って + [tindakan]。<br>[Kata Benda] + に沿った + [Kata Benda]。",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; umum dalam instruksi dan tulisan."
-    },
-    {
-      "id": "n3-b2-300",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kata Kerja bentuk-た／Kata Benda の + あまり — terlalu ... sehingga ...",
-      "meaning": "karena terlalu ...; akibat ... yang berlebihan",
-      "formula": "[Kata Kerja bentuk-た] + あまり。<br>[Kata Benda] + の + あまり。<br>Sering digunakan dengan keadaan/perasaan yang berlebihan seperti 驚き、心配、緊張、喜び。",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; banyak muncul dalam narasi dan tulisan."
-    },
-    {
-      "id": "n3-b2-301",
-      "level": "N3",
-      "bab": 2,
-      "pattern": "Kata Kerja bentuk-た／Kata Sifat／Kata Benda + ばかりに — gara-gara hanya ... akhirnya ...",
-      "meaning": "gara-gara hanya ...; hanya karena ... (berakhir dengan akibat buruk)",
-      "formula": "[Kata Kerja bentuk-た] + ばかりに。<br>[Kata Sifat-い bentuk biasa] + ばかりに。<br>[Kata Sifat-な／Kata Benda] + だった + ばかりに。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral hingga tulisan; umum dalam cerita dan penjelasan sebab-akibat."
     },
     {
       "id": "n3-b2-302",
@@ -7998,16 +7350,6 @@
       "registerNote": "Netral hingga formal; sangat umum pada laporan dan penjelasan."
     },
     {
-      "id": "n3-b3-306",
-      "level": "N3",
-      "bab": 3,
-      "pattern": "Kata Kerja bentuk-ない (tanpa ない) + ずに — tanpa ...",
-      "meaning": "tanpa melakukan ...; tidak ... lalu ...",
-      "formula": "[Kata Kerja bentuk-ない, tanpa ない] + ずに。<br>Contoh: <ruby>食<rt>た</rt></ruby>べない → <ruby>食<rt>た</rt></ruby>べずに、<ruby>行<rt>い</rt></ruby>かない → <ruby>行<rt>い</rt></ruby>かずに。<br>Pengecualian: する → <b>せずに</b>。<br>Pengecualian penting: する → せずに; 来る（くる）→ 来ずに（こずに）。",
-      "register": "Formal / tertulis",
-      "registerNote": "Lebih tertulis atau formal daripada ～ないで."
-    },
-    {
       "id": "n3-b3-307",
       "level": "N3",
       "bab": 3,
@@ -8016,16 +7358,6 @@
       "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ことだ。",
       "register": "Netral / bergantung konteks",
       "registerNote": "Netral cenderung tegas; hati-hati bila dipakai kepada atasan."
-    },
-    {
-      "id": "n3-b3-308",
-      "level": "N3",
-      "bab": 3,
-      "pattern": "Kata Kerja bentuk kamus + べきだ — seharusnya ...",
-      "meaning": "seharusnya ...; sudah semestinya ... (kewajiban moral atau akal sehat)",
-      "formula": "[Kata Kerja bentuk kamus] + べきだ。<br>する → するべき／すべき（keduanya boleh）。<br>Negatif: ～べきではない（seharusnya tidak）。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral cenderung tegas; sering dipakai di opini dan tulisan."
     },
     {
       "id": "n3-b3-309",
@@ -8098,16 +7430,6 @@
       "registerNote": "Percakapan santai sampai netral."
     },
     {
-      "id": "n3-b3-316",
-      "level": "N3",
-      "bab": 3,
-      "pattern": "Kata Benda + について — tentang ...; mengenai ...",
-      "meaning": "tentang ...; mengenai ...",
-      "formula": "[Kata Benda] + について + [kalimat]。<br>[Kata Benda] + についての + [Kata Benda]。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; sangat umum dalam percakapan dan tulisan."
-    },
-    {
       "id": "n3-b3-317",
       "level": "N3",
       "bab": 3,
@@ -8128,16 +7450,6 @@
       "registerNote": "Netral; umum dalam percakapan dan tulisan."
     },
     {
-      "id": "n3-b3-319",
-      "level": "N3",
-      "bab": 3,
-      "pattern": "Kata Benda + に限らず — tidak terbatas pada ...; bukan hanya ...",
-      "meaning": "tidak terbatas pada ...; bukan hanya ...; baik ... maupun ...",
-      "formula": "[Kata Benda] + に限らず + [cakupan yang lebih luas]。<br>Sering dipasangkan dengan ～も／～にも。",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; sering muncul pada penjelasan umum."
-    },
-    {
       "id": "n3-b3-320",
       "level": "N3",
       "bab": 3,
@@ -8146,26 +7458,6 @@
       "formula": "[Kata Benda] + に加えて、[tambahan]。<br>[Kata Benda] + に加え + [tambahan]。",
       "register": "Formal / tertulis",
       "registerNote": "Netral hingga formal; sering digunakan dalam tulisan dan penjelasan."
-    },
-    {
-      "id": "n3-b3-321",
-      "level": "N3",
-      "bab": 3,
-      "pattern": "Kalimat biasa／Kata Benda + のみならず — tidak hanya ... tetapi juga ...",
-      "meaning": "tidak hanya ... tetapi juga ...; bukan saja ... bahkan ...",
-      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + のみならず。<br>[Kata Sifat-な] + である + のみならず。<br>[Kata Benda] + のみならず。",
-      "register": "Formal / tertulis",
-      "registerNote": "Formal atau tulisan; lebih jarang dalam percakapan santai."
-    },
-    {
-      "id": "n3-b3-322",
-      "level": "N3",
-      "bab": 3,
-      "pattern": "Kalimat biasa + ものの — meskipun ...; walaupun ...",
-      "meaning": "meskipun ...; walaupun ...; tetapi kenyataannya ...",
-      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + ものの。<br>[Kata Sifat-な] + な + ものの。<br>[Kata Benda] + である + ものの。",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; lebih sering dalam tulisan daripada percakapan santai."
     },
     {
       "id": "n3-b3-323",
@@ -8228,16 +7520,6 @@
       "registerNote": "Netral; umum dalam percakapan dan tulisan."
     },
     {
-      "id": "n3-b3-329",
-      "level": "N3",
-      "bab": 3,
-      "pattern": "Kata Benda／Kalimat biasa + にすぎない — tidak lebih dari ...; hanya ...",
-      "meaning": "tidak lebih dari ...; hanya ...; sekadar ...",
-      "formula": "[Kata Benda] + にすぎない。<br>[Kata Kerja bentuk biasa] + にすぎない。<br>Bentuk yang menegaskan batas: ただの～にすぎない。",
-      "register": "Formal / tertulis",
-      "registerNote": "Cenderung formal atau tulisan; dapat dipakai dalam percakapan yang serius."
-    },
-    {
       "id": "n3-b3-330",
       "level": "N3",
       "bab": 3,
@@ -8288,16 +7570,6 @@
       "registerNote": "Netral hingga agak formal; umum dalam percakapan dan tulisan."
     },
     {
-      "id": "n3-b4-335",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kalimat bentuk biasa + とは限らない — belum tentu ...; tidak selalu ...",
-      "meaning": "belum tentu ...; tidak selalu ...; tidak bisa dipastikan bahwa ...",
-      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + とは限らない。<br>[Kata Sifat-な／Kata Benda] + だ + とは限らない。<br>Penekanan: 必ずしも～とは限らない。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral, cocok untuk percakapan maupun tulisan."
-    },
-    {
       "id": "n3-b4-336",
       "level": "N3",
       "bab": 4,
@@ -8328,16 +7600,6 @@
       "registerNote": "Netral hingga agak formal; banyak digunakan dalam percakapan dan tulisan."
     },
     {
-      "id": "n3-b4-339",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kata Kerja bentuk-て + 以来 — sejak ...",
-      "meaning": "sejak ...; semenjak ... (sejak titik awal tersebut hingga sekarang)",
-      "formula": "[Kata Kerja bentuk-て] + 以来。<br>[Kata Benda yang menunjukkan titik awal] + 以来。",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; lazim dalam tulisan maupun percakapan yang tertata."
-    },
-    {
       "id": "n3-b4-340",
       "level": "N3",
       "bab": 4,
@@ -8348,46 +7610,6 @@
       "registerNote": "Netral, digunakan dalam percakapan dan tulisan."
     },
     {
-      "id": "n3-b4-341",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Bentuk-ば + bentuk kamus / kata sifat + ほど — semakin ..., semakin ...",
-      "meaning": "semakin ... semakin ...; makin ... makin ...",
-      "formula": "<b>Kata Kerja:</b> [Bentuk-ば] + [Kata Kerja bentuk kamus yang sama] + ほど。<br><b>Kata Sifat-い:</b> [A-ければ] + [A bentuk biasa] + ほど。<br><b>Kata Sifat-な:</b> [A-なら] + [A-な] + ほど (mis. 静かなら静かなほど)。<br><b>Kata Benda:</b> [Nであればある] + ほど。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral, digunakan dalam percakapan dan tulisan."
-    },
-    {
-      "id": "n3-b4-342",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kata Kerja bentuk kamus + ところだった — hampir saja ...",
-      "meaning": "hampir saja ...; nyaris ... (kejadian hampir terjadi tetapi tidak terjadi)",
-      "formula": "[Kata Kerja bentuk kamus] + ところだった。<br>Sering diperkuat dengan もう少しで／危うく。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; umum dalam percakapan dan narasi."
-    },
-    {
-      "id": "n3-b4-343",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kata Kerja bentuk biasa + ところに／ところへ — tepat ketika ...",
-      "meaning": "tepat ketika ...; pada saat ... (kejadian lain muncul)",
-      "formula": "[Kata Kerja bentuk kamus／bentuk-ている／bentuk-た] + ところに／ところへ + [kejadian lain]。<br>Sering juga: ～ようとしたところに。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; sering dipakai dalam narasi dan percakapan."
-    },
-    {
-      "id": "n3-b4-344",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kata Kerja／Kata Benda + 間／間に — selama ...; ketika ...",
-      "meaning": "selama ...; ketika ...; di sela-sela waktu ...",
-      "formula": "[Kata Kerja bentuk kamus／bentuk-ている] + 間／間に。<br>[Kata Sifat-い] + 間／間に。<br>[Kata Sifat-な] + な + 間／間に。<br>[Kata Benda] + の + 間／間に。",
-      "register": "Netral / bergantung konteks",
-      "registerNote": "Netral; sangat umum dalam percakapan dan tulisan."
-    },
-    {
       "id": "n3-b4-345",
       "level": "N3",
       "bab": 4,
@@ -8396,16 +7618,6 @@
       "formula": "[Kata Kerja bentuk-ます, tanpa ます] + 次第、[tindakan berikutnya]。<br>Makna lain: [Kata Benda] + 次第で／次第だ = bergantung pada ...",
       "register": "Formal / tertulis",
       "registerNote": "Makna “segera setelah” formal; makna “bergantung pada” netral hingga formal."
-    },
-    {
-      "id": "n3-b4-346",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kata Kerja bentuk-た／Kata Benda の + 末に — setelah melalui ... akhirnya ...",
-      "meaning": "setelah melalui ... akhirnya ...; pada akhirnya setelah proses panjang ...",
-      "formula": "[Kata Kerja bentuk-た] + 末（に）。<br>[Kata Benda] + の + 末（に）。",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; umum dalam narasi dan tulisan."
     },
     {
       "id": "n3-b4-347",
@@ -8438,26 +7650,6 @@
       "registerNote": "Netral; umum dalam percakapan."
     },
     {
-      "id": "n3-b4-350",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kalimat biasa + にもかかわらず — meskipun ...; kendati ...",
-      "meaning": "meskipun ...; kendati ...; walaupun faktanya ...",
-      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + にもかかわらず。<br>[Kata Sifat-な／Kata Benda] + である + にもかかわらず。<br>[Kata Benda] + にもかかわらず juga dapat muncul dalam bentuk ringkas tertentu.",
-      "register": "Formal / tertulis",
-      "registerNote": "Formal; umum dalam tulisan, pengumuman, dan laporan."
-    },
-    {
-      "id": "n3-b4-351",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kalimat biasa／Kata Benda + ばかりか — bukan hanya ... bahkan ...",
-      "meaning": "bukan hanya ... bahkan ...; tidak saja ... tetapi juga ...",
-      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + ばかりか。<br>[Kata Sifat-な] + である + ばかりか。<br>[Kata Benda] + ばかりか。",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; sering digunakan dalam tulisan dan argumen."
-    },
-    {
       "id": "n3-b4-352",
       "level": "N3",
       "bab": 4,
@@ -8468,36 +7660,6 @@
       "registerNote": "Netral; umum dalam percakapan dan tulisan."
     },
     {
-      "id": "n3-b4-353",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kalimat biasa／Kata Benda + 以上（は）— karena sudah ...; mengingat ...",
-      "meaning": "karena sudah ...; mengingat ...; setelah ... maka ...",
-      "formula": "[Kata Kerja bentuk biasa] + 以上（は）。<br>[Kata Sifat-い bentuk biasa] + 以上（は）。<br>[Kata Sifat-な／Kata Benda] + である + 以上（は）。",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; sering muncul dalam argumentasi dan tulisan."
-    },
-    {
-      "id": "n3-b4-354",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kalimat biasa + からには — karena sudah ...; kalau sudah ... maka ...",
-      "meaning": "karena sudah ...; kalau sudah ... maka ...; mengingat ...",
-      "formula": "[Kata Kerja bentuk biasa] + からには。<br>[Kata Sifat-い bentuk biasa] + からには。<br>[Kata Sifat-な／Kata Benda] + である + からには。<br>Bentuk ～だからには juga dapat dijumpai dalam pemakaian tertentu.",
-      "register": "Formal / tertulis",
-      "registerNote": "Netral hingga formal; umum dalam tulisan dan percakapan serius."
-    },
-    {
-      "id": "n3-b4-355",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kata Benda + にわたって — selama ...; meliputi ...",
-      "meaning": "selama ...; selama rentang ...; meliputi ...; sepanjang ...",
-      "formula": "[Kata Benda (rentang waktu/area/jumlah)] + にわたって。<br>[Kata Benda] + にわたる + [Kata Benda]。",
-      "register": "Formal / tertulis",
-      "registerNote": "Formal; banyak digunakan dalam berita dan tulisan."
-    },
-    {
       "id": "n3-b4-356",
       "level": "N3",
       "bab": 4,
@@ -8506,16 +7668,6 @@
       "formula": "[Kata Benda (tempat/waktu/bidang)] + において + [kalimat]。<br>[Kata Benda] + における + [Kata Benda]。",
       "register": "Formal / tertulis",
       "registerNote": "Formal; umum dalam laporan, pengumuman, dan tulisan akademis."
-    },
-    {
-      "id": "n3-b4-357",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kata Benda + に基づいて — berdasarkan ...",
-      "meaning": "berdasarkan ...; dengan berlandaskan ...",
-      "formula": "[Kata Benda] + に基づいて + [tindakan/keputusan]。<br>[Kata Benda] + に基づく + [Kata Benda]。",
-      "register": "Formal / tertulis",
-      "registerNote": "Formal; lazim dalam tulisan, laporan, dan penjelasan resmi."
     },
     {
       "id": "n3-b5-358",
@@ -8538,16 +7690,6 @@
       "registerNote": "Netral; sering dipakai dalam percakapan maupun tulisan."
     },
     {
-      "id": "n3-b5-360",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kalimat bentuk biasa + ばかりでなく — bukan hanya ..., tetapi juga ...",
-      "meaning": "bukan hanya ... tetapi juga ...; tidak saja ..., bahkan ...",
-      "formula": "[Kata Kerja/Kata Sifat-い bentuk biasa] + ばかりでなく。<br>[Kata Benda/Kata Sifat-な] + である + ばかりでなく。<br>Bagian kedua sering diikuti も.",
-      "register": "Netral hingga formal; cukup sering muncul dalam tulisan.",
-      "registerNote": "Netral hingga formal; cukup sering muncul dalam tulisan."
-    },
-    {
       "id": "n3-b5-361",
       "level": "N3",
       "bab": 5,
@@ -8556,26 +7698,6 @@
       "formula": "[Hal utama] + はもちろん、[hal tambahan] + も ...。<br>Bagian pertama dianggap sudah sewajarnya, lalu pembicara menambahkan hal lain.",
       "register": "Netral; dapat digunakan dalam percakapan dan tulisan.",
       "registerNote": "Netral; dapat digunakan dalam percakapan dan tulisan."
-    },
-    {
-      "id": "n3-b5-362",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kalimat bentuk biasa + 上に — selain ..., ditambah lagi ...",
-      "meaning": "selain ...; ditambah lagi ...; bukan hanya ..., tetapi juga ...",
-      "formula": "[Kata Kerja/Kata Sifat-い bentuk biasa] + 上に。<br>[Kata Sifat-な] + な + 上に。<br>[Kata Benda] + である + 上に。",
-      "register": "Netral hingga formal.",
-      "registerNote": "Netral hingga formal."
-    },
-    {
-      "id": "n3-b5-363",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kata Benda + といった + Kata Benda — seperti ..., dan sejenisnya",
-      "meaning": "seperti ...; ... dan sejenisnya",
-      "formula": "[Contoh A・B・C] + といった + [kelompok/kategori umum]。<br>Sering dipakai setelah beberapa contoh untuk menyebut kategori yang lebih luas.",
-      "register": "Netral; sering ditemukan dalam tulisan dan penjelasan.",
-      "registerNote": "Netral; sering ditemukan dalam tulisan dan penjelasan."
     },
     {
       "id": "n3-b5-364",
@@ -8608,16 +7730,6 @@
       "registerNote": "Netral; dapat terasa tegas tergantung konteks."
     },
     {
-      "id": "n3-b5-367",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kata Kerja bentuk kamus + どころではない — bukan waktunya/keadaannya untuk ...",
-      "meaning": "bukan waktunya untuk ...; tidak dalam keadaan yang memungkinkan untuk ...",
-      "formula": "[Kata Kerja bentuk kamus] + どころではない。<br>[Kata Benda] + どころではない。",
-      "register": "Netral; umum dalam percakapan.",
-      "registerNote": "Netral; umum dalam percakapan."
-    },
-    {
       "id": "n3-b5-368",
       "level": "N3",
       "bab": 5,
@@ -8648,76 +7760,6 @@
       "registerNote": "Netral; sering dipakai dalam percakapan."
     },
     {
-      "id": "n3-b5-371",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kata Benda + に限って — justru pada ...; khusus ...",
-      "meaning": "justru pada saat ...; khusus untuk ...; kalau ... pasti tidak ... (bergantung konteks)",
-      "formula": "[Waktu/orang/keadaan tertentu] + に限って。<br>Dapat menyatakan kejadian yang ironisnya terjadi tepat pada waktu tertentu, atau keyakinan khusus tentang seseorang.",
-      "register": "Netral; sangat umum dalam percakapan.",
-      "registerNote": "Netral; sangat umum dalam percakapan."
-    },
-    {
-      "id": "n3-b5-372",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kata Benda + にかけては — kalau menyangkut ...; dalam hal ...",
-      "meaning": "kalau menyangkut ...; dalam hal ...; mengenai kemampuan ...",
-      "formula": "[Bidang/kemampuan tertentu] + にかけては + [penilaian/keunggulan]。<br>Biasanya digunakan ketika membicarakan kemampuan atau keahlian.",
-      "register": "Netral; sering dipakai dalam percakapan.",
-      "registerNote": "Netral; sering dipakai dalam percakapan."
-    },
-    {
-      "id": "n3-b5-373",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kata Benda + を問わず — tanpa memandang ...; terlepas dari ...",
-      "meaning": "tanpa memandang ...; terlepas dari ...; tidak membedakan ...",
-      "formula": "[Kategori/keadaan] + を<ruby>問<rt>と</rt></ruby>わず + [pernyataan yang berlaku umum]。<br>Sering digunakan bersama 年齢・性別・国籍・経験.",
-      "register": "Formal; sering muncul dalam pengumuman, formulir, dan tulisan.",
-      "registerNote": "Formal; sering muncul dalam pengumuman, formulir, dan tulisan."
-    },
-    {
-      "id": "n3-b5-374",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kata Benda/Kalimat + にかかわらず — terlepas dari ...; apakah ... atau tidak",
-      "meaning": "terlepas dari ...; tanpa memandang ...; entah ... atau tidak",
-      "formula": "[Kata Benda] + にかかわらず。<br>[Kata Kerja bentuk biasa + かどうか] + にかかわらず。<br>Sering dipakai untuk menyatakan bahwa hasil atau aturan tidak berubah.",
-      "register": "Netral hingga formal.",
-      "registerNote": "Netral hingga formal."
-    },
-    {
-      "id": "n3-b5-375",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kata Benda/Kata Kerja bentuk kamus + に際して — pada saat ...; dalam rangka ...",
-      "meaning": "pada saat ...; dalam rangka ...; ketika menghadapi suatu kesempatan penting",
-      "formula": "[Kata Benda] + に<ruby>際<rt>さい</rt></ruby>して。<br>[Kata Kerja bentuk kamus] + に<ruby>際<rt>さい</rt></ruby>して。<br>Bentuk sebelum kata benda: に際しての + [Kata Benda].",
-      "register": "Formal; lazim dalam sambutan, pengumuman, dan tulisan resmi.",
-      "registerNote": "Formal; lazim dalam sambutan, pengumuman, dan tulisan resmi."
-    },
-    {
-      "id": "n3-b5-376",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kata Benda/Kata Kerja bentuk kamus + にあたって — ketika akan ...; dalam rangka memulai ...",
-      "meaning": "ketika akan ...; dalam rangka ...; pada awal pelaksanaan ...",
-      "formula": "[Kata Benda] + にあたって。<br>[Kata Kerja bentuk kamus] + にあたって。<br>Bentuk sebelum kata benda: にあたっての + [Kata Benda].",
-      "register": "Formal hingga netral; banyak dipakai dalam sambutan dan penjelasan resmi.",
-      "registerNote": "Formal hingga netral; banyak dipakai dalam sambutan dan penjelasan resmi."
-    },
-    {
-      "id": "n3-b5-377",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kata Benda/Kata Kerja bentuk kamus + に先立って — sebelum ...; mendahului ...",
-      "meaning": "sebelum ...; mendahului ...; sebagai langkah persiapan sebelum ...",
-      "formula": "[Kata Benda] + に<ruby>先立<rt>さきだ</rt></ruby>って。<br>[Kata Kerja bentuk kamus] + に<ruby>先立<rt>さきだ</rt></ruby>って。<br>Bentuk sebelum kata benda: に先立つ + [Kata Benda].",
-      "register": "Formal; sering dipakai dalam berita, pengumuman, dan tulisan.",
-      "registerNote": "Formal; sering dipakai dalam berita, pengumuman, dan tulisan."
-    },
-    {
       "id": "n5-b11-extra-01",
       "level": "N5",
       "bab": 11,
@@ -8733,24 +7775,6 @@
       "pattern": "N／数量詞 + だけ — Hanya ...",
       "meaning": "Hanya; sebatas jumlah atau hal yang disebutkan",
       "register": "Netral / bergantung konteks",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b1-extra-01",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk-ば + いい — sebaiknya ...; bagaimana kalau ...",
-      "meaning": "sebaiknya ...; cukup ...; bagaimana kalau ...",
-      "register": "Netral; どうすればいいですか umum dalam percakapan sopan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b1-extra-02",
-      "level": "N3",
-      "bab": 1,
-      "pattern": "Kata Kerja bentuk-ば + よかった — seharusnya ...; menyesal karena tidak ...",
-      "meaning": "seharusnya ...; andai saja ...; menyesal karena tidak ...",
-      "register": "Netral; sering dipakai dalam percakapan.",
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
@@ -8799,24 +7823,6 @@
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
-      "id": "n3-b4-extra-01",
-      "level": "N3",
-      "bab": 4,
-      "pattern": "Kata Kerja bentuk-た／bentuk kamus + 上で — setelah ...; dalam melakukan ...",
-      "meaning": "setelah ...; setelah mempertimbangkan ...; dalam melakukan ...",
-      "register": "Netral hingga formal; sering digunakan dalam petunjuk, prosedur, dan tulisan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b5-extra-01",
-      "level": "N3",
-      "bab": 5,
-      "pattern": "Kata Benda + を込めて — dengan penuh ...; disertai ...",
-      "meaning": "dengan sepenuh hati; dengan menyertakan perasaan, harapan, atau niat",
-      "register": "Netral; sering dipakai dalam ucapan, surat, karya, dan kegiatan yang melibatkan perasaan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
       "id": "n3-b5-extra-02",
       "level": "N3",
       "bab": 5,
@@ -8844,84 +7850,12 @@
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
-      "id": "n3-b6-extra-03",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kata Kerja bentuk kamus／bentuk-た + つもりで／つもりだった — dengan niat ...; mengira sudah ...",
-      "meaning": "dengan niat ...; seolah-olah ...; tadinya berniat ...; mengira sudah ...",
-      "register": "Netral; umum dalam percakapan dan tulisan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-04",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kata Kerja bentuk-て + ほしい — ingin orang lain melakukan ...",
-      "meaning": "ingin seseorang melakukan sesuatu",
-      "register": "Netral; gunakan bentuk yang lebih halus saat berbicara kepada orang yang perlu dihormati.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-05",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + たがる — terlihat ingin ...",
-      "meaning": "terlihat ingin ...; menunjukkan keinginan untuk ...",
-      "register": "Netral; umum untuk membicarakan anak, teman, atau orang ketiga.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-06",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kata Kerja bentuk-たら + どうですか — bagaimana kalau ...?",
-      "meaning": "bagaimana kalau ...?; mengapa tidak ...?",
-      "register": "Netral dan cukup umum dalam percakapan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
       "id": "n3-b6-extra-07",
       "level": "N3",
       "bab": 6,
       "pattern": "Kata Kerja bentuk-て + ごらん — cobalah ...",
       "meaning": "cobalah ...; coba lakukan ...",
       "register": "Akrab dan cenderung informal.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-08",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kata Kerja bentuk-ば + よかった — seharusnya ...; menyesal tidak ...",
-      "meaning": "seharusnya ...; menyesal karena tidak melakukan ...",
-      "register": "Netral; umum dalam percakapan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-09",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kata Kerja bentuk-て + もかまわない — tidak masalah kalau ...",
-      "meaning": "boleh ...; tidak masalah jika ...",
-      "register": "Netral sampai formal, bergantung pada bentuk akhirnya.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-10",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kata Kerja bentuk-ない + なくてもかまわない — tidak perlu ...",
-      "meaning": "tidak perlu ...; boleh tidak ...",
-      "register": "Netral sampai formal.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-11",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Bentuk biasa／Kata Benda + の + 場合（は）— jika / dalam hal ...",
-      "meaning": "jika ...; dalam hal ...; apabila terjadi ...",
-      "register": "Netral sampai formal; sering muncul dalam tulisan.",
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
@@ -8940,42 +7874,6 @@
       "pattern": "Kata Benda／Kalimat bentuk biasa + にしても — sekalipun ...; bahkan jika ...",
       "meaning": "sekalipun ...; bahkan jika ...; meskipun mempertimbangkan ...",
       "register": "Netral sampai formal.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-14",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kalimat bentuk biasa + とはいえ — meskipun ...; walaupun ...",
-      "meaning": "meskipun ...; walaupun demikian ...",
-      "register": "Netral sampai formal; lebih sering dalam tulisan daripada percakapan santai.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-15",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + かねる — sulit / tidak dapat ...",
-      "meaning": "tidak dapat ...; merasa sulit untuk ... (penolakan halus)",
-      "register": "Formal; lazim dalam layanan, bisnis, dan pengumuman.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-16",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + かねない — bisa saja berisiko ...",
-      "meaning": "bisa saja ...; berpotensi menimbulkan ... (biasanya hasil buruk)",
-      "register": "Netral sampai formal, terutama dalam tulisan dan penjelasan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b6-extra-17",
-      "level": "N3",
-      "bab": 6,
-      "pattern": "Kata Kerja／Kata Benda の + おそれがある — ada risiko / dikhawatirkan ...",
-      "meaning": "ada risiko ...; dikhawatirkan ...; ada kemungkinan buruk ...",
-      "register": "Formal; sering muncul dalam pengumuman dan tulisan informatif.",
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
@@ -9078,30 +7976,12 @@
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
-      "id": "n3-b7-extra-11",
-      "level": "N3",
-      "bab": 7,
-      "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／Kata Sifat-な bentuk-で + しょうがない／しかたがない",
-      "meaning": "sangat ...; tidak tahan merasakan ...; terasa begitu ...",
-      "register": "Netral; しょうがない lebih sering dalam percakapan, しかたがない sedikit lebih formal.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
       "id": "n3-b7-extra-12",
       "level": "N3",
       "bab": 7,
       "pattern": "Kata Kerja bentuk-て + はじめて — baru setelah ... untuk pertama kalinya",
       "meaning": "baru setelah mengalami atau melakukan sesuatu, ...; untuk pertama kalinya setelah ...",
       "register": "Netral; umum dalam percakapan dan tulisan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b7-extra-13",
-      "level": "N3",
-      "bab": 7,
-      "pattern": "Kata Kerja bentuk-て／bentuk-ないで + 済む — selesai atau cukup dengan ...",
-      "meaning": "cukup dengan ...; selesai tanpa perlu ...; dapat diatasi dengan ...",
-      "register": "Netral; sering dipakai dalam percakapan dan tulisan.",
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
@@ -9168,24 +8048,6 @@
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
-      "id": "n3-b8-extra-01",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことにしている — membiasakan diri / menetapkan aturan pribadi",
-      "meaning": "menetapkan sesuatu sebagai kebiasaan atau aturan pribadi dan terus menjalaninya",
-      "register": "Netral; umum dalam percakapan dan tulisan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-02",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah menjadi aturan atau ketentuan",
-      "meaning": "sudah ditetapkan sebagai aturan, jadwal, atau ketentuan",
-      "register": "Netral sampai formal.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
       "id": "n3-b8-extra-03",
       "level": "N3",
       "bab": 8,
@@ -9195,111 +8057,12 @@
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
-      "id": "n3-b8-extra-04",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "いくら + Kalimat bentuk-て + も — sebanyak atau sekeras apa pun ..., tetap ...",
-      "meaning": "betapapun; seberapa banyak/sekeras apa pun ...",
-      "register": "Netral.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-05",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "たとえ + Kalimat bentuk-て + も — sekalipun ...; walaupun seandainya ...",
-      "meaning": "sekalipun; walaupun seandainya",
-      "register": "Netral sampai tulisan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-06",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Benda + さえ + ～ば — asalkan ...; jika hanya ...",
-      "meaning": "asalkan ...; jika hanya ... saja sudah cukup",
-      "register": "Netral.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-07",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Kerja bentuk-て + こそ — justru setelah/dengan melakukan ..., barulah ...",
-      "meaning": "justru dengan/setelah ...; hanya setelah ... barulah ...",
-      "register": "Netral sampai tulisan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-08",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／Kata Sifat-な bentuk-で + たまらない — sangat ...; tak tertahankan",
-      "meaning": "sangat ...; terasa begitu kuat sampai sulit ditahan",
-      "register": "Netral; sering digunakan dalam percakapan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-09",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Benda + ごとに — setiap ...; tiap-tiap ...",
-      "meaning": "setiap; tiap kali; pada setiap interval",
-      "register": "Netral.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-10",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Benda + 気味 — agak ...; cenderung menunjukkan gejala ...",
-      "meaning": "agak; sedikit menunjukkan kecenderungan atau gejala",
-      "register": "Netral; sering digunakan dalam laporan dan percakapan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
       "id": "n3-b8-extra-11",
       "level": "N3",
       "bab": 8,
       "pattern": "Kata Benda + だらけ — penuh dengan ...; dipenuhi ...",
       "meaning": "penuh dengan; dipenuhi oleh banyak ...",
       "register": "Netral; lazim dalam percakapan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-12",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Benda + 向き — cocok untuk ...; sesuai bagi ...",
-      "meaning": "cocok untuk; sesuai bagi karakteristik atau kebutuhan ...",
-      "register": "Netral.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-13",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Benda + 向け — ditujukan untuk ...; dibuat bagi ...",
-      "meaning": "ditujukan untuk; dirancang atau disiapkan bagi ...",
-      "register": "Netral sampai formal.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-14",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Kerja bentuk kamus／Kata Benda の + あまり（に） — terlalu ... sehingga ...",
-      "meaning": "karena terlalu ...; akibat ... yang berlebihan",
-      "register": "Netral sampai tulisan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-15",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Benda + に代わって／に代わり — menggantikan ...; mewakili ...",
-      "meaning": "sebagai pengganti; mewakili; menggantikan peran ...",
-      "register": "Netral sampai formal.",
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
@@ -9321,30 +8084,12 @@
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
-      "id": "n3-b8-extra-18",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Benda + に反して／に反する — bertentangan dengan ...",
-      "meaning": "bertentangan dengan ...; berlawanan dengan ...; tidak sesuai dengan ...",
-      "register": "Netral hingga formal; sering digunakan dalam berita dan tulisan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
       "id": "n3-b8-extra-19",
       "level": "N3",
       "bab": 8,
       "pattern": "Kalimat／Kata Benda + というのは — yang dimaksud ... adalah ...",
       "meaning": "yang dimaksud ... adalah ...; ... itu berarti ...; mengenai fakta bahwa ...",
       "register": "Netral; umum dalam percakapan penjelasan dan tulisan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
-    },
-    {
-      "id": "n3-b8-extra-20",
-      "level": "N3",
-      "bab": 8,
-      "pattern": "Kata Benda + は別として — terlepas dari ...; selain ...",
-      "meaning": "terlepas dari ...; selain ...; dengan mengesampingkan ...",
-      "register": "Netral; sering dipakai dalam percakapan dan tulisan.",
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
@@ -9366,40 +8111,972 @@
       "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
     },
     {
-      "id": "n3-b8-extra-23",
+      "id": "n5-b2-0",
+      "level": "N5",
+      "bab": 2,
+      "pattern": "これ／それ／あれ は N です — Menunjuk benda",
+      "meaning": "Ini/itu/yang di sana adalah N",
+      "formula": "[Benda dekat pembicara] + は + N + です。→ これ<br>[Benda dekat lawan bicara] + は + N + です。→ それ<br>[Benda jauh dari keduanya] + は + N + です。→ あれ",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b2-1",
+      "level": "N5",
+      "bab": 2,
+      "pattern": "N1 ですか、N2 ですか — Menanyakan pilihan",
+      "meaning": "Apakah N1 atau N2?",
+      "formula": "[Benda/topik] + は + [pilihan N1] + ですか、+ [pilihan N2] + ですか。<br>Jawaban: [pilihan yang benar] + です。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b2-2",
+      "level": "N5",
+      "bab": 2,
+      "pattern": "N1 の N2（jenis atau isi） — Menjelaskan jenis atau isi benda",
+      "meaning": "N2 tentang/berjenis N1",
+      "formula": "[Keterangan isi, bidang, atau jenis] + の + [benda yang diterangkan]。<br>Contoh: 日本語 + の + 本。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b2-3",
+      "level": "N5",
+      "bab": 2,
+      "pattern": "N1 の N2（kepemilikan） — Menyatakan kepemilikan",
+      "meaning": "N2 milik N1",
+      "formula": "[Pemilik/orang] + の + [benda milik orang tersebut]。<br>Dalam kalimat: [Benda] + は + [pemilik] + の + です。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b2-4",
+      "level": "N5",
+      "bab": 2,
+      "pattern": "N1 は N2 のです — Menyebutkan kepemilikan tanpa mengulang kata benda",
+      "meaning": "N1 adalah milik N2",
+      "formula": "[Benda/topik] + は + [pemilik] + の + です。<br>Gunakan ketika kata benda setelah の sudah jelas dari konteks dan tidak perlu diulang.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b2-5",
+      "level": "N5",
+      "bab": 2,
+      "pattern": "この／その／あの N は N2 のです — Menyebutkan pemilik benda",
+      "meaning": "N ini/itu adalah milik ...",
+      "formula": "[この／その／あの] + [kata benda] + は + [pemilik] + の + です。<br>Contoh: この + 本 + は + 私 + の + です。<br>Ingat: この／その／あの harus langsung diikuti kata benda.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b3-0",
+      "level": "N5",
+      "bab": 3,
+      "pattern": "ここは [nama tempat] です — Menyebutkan tempat",
+      "meaning": "Di sini adalah ...",
+      "formula": "ここ + は + [nama tempat/fasilitas] + です。<br>ここ menunjuk tempat dekat pembicara.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b3-1",
+      "level": "N5",
+      "bab": 3,
+      "pattern": "[Tempat/benda/orang] は ここ／そこ／あそこ です — Menyatakan lokasi",
+      "meaning": "N berada di sini/di situ/di sana; Di mana N?",
+      "formula": "[Tempat, benda, atau orang yang dicari] + は + ここ／そこ／あそこ + です。<br>Pertanyaan umum: [N] + は + どこですか。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b3-2",
+      "level": "N5",
+      "bab": 3,
+      "pattern": "[Tempat/benda/orang] は [nama tempat] です — Menyatakan lokasi",
+      "meaning": "N berada di [nama tempat]",
+      "formula": "[Benda/orang/lokasi tujuan] + は + [nama tempat atau lantai] + です。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b3-3",
+      "level": "N5",
+      "bab": 3,
+      "pattern": "[Tempat/benda/orang] は こちら／そちら／あちら です — Menyatakan lokasi secara sopan",
+      "meaning": "N berada di sebelah sini/situ/sana (sopan)",
+      "formula": "[Tempat/orang/barang yang ditunjuk] + は + こちら／そちら／あちら + です。<br>こちら = arah/tempat sisi pembicara; そちら = sisi lawan bicara; あちら = sisi jauh.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b3-4",
+      "level": "N5",
+      "bab": 3,
+      "pattern": "どこの N ですか／N は [negara atau perusahaan] です — Menanyakan dan menyebutkan asal",
+      "meaning": "N berasal dari negara/perusahaan mana?",
+      "formula": "Pertanyaan: [N] + は + どこの + N ですか。<br>Jawaban: [N] + は + [negara/perusahaan] + です。<br>どこの = dari negara/perusahaan mana.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b3-5",
+      "level": "N5",
+      "bab": 3,
+      "pattern": "N1 の N2（asal atau tempat pembuatan） — Menyebutkan asal benda",
+      "meaning": "N2 dari/dibuat di N1",
+      "formula": "[Negara/tempat asal] + の + [produk/benda]。<br>Contoh: 日本 + の + 車。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b3-6",
+      "level": "N5",
+      "bab": 3,
+      "pattern": "N は ～円です／いくらですか — Menyatakan dan menanyakan harga",
+      "meaning": "Harga N berapa?",
+      "formula": "Pertanyaan: [Barang] + は + いくら + ですか。<br>Jawaban: [Barang] + は + [angka] + 円（えん）+ です。<br>Untuk menunjuk barang: この／その／あの + N + は + いくらですか。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b14-0",
+      "level": "N5",
+      "bab": 14,
+      "pattern": "Bentuk て（て形） — Fungsi dan pembentukan",
+      "meaning": "Panduan mengubah kata kerja bentuk sopan ます menjadi bentuk sambung て.",
+      "formula": "Vます-stem + て (Kelompok I: い・ち・り→って, み・び・に→んで, き→いて (kecuali 行く→行って), ぎ→いで, し→して; Kelompok II: hilangkan ます + て; Kelompok III: します→して, 来ます→来て).",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b16-0",
+      "level": "N5",
+      "bab": 16,
+      "pattern": "[KS-i] くて／[KS-na] で／N で（menghubungkan deskripsi） — Menghubungkan dua sifat atau keterangan: ... dan ...",
+      "meaning": "Menghubungkan dua sifat atau keterangan: ... dan ...",
+      "formula": "<b>[KS-i]:</b> hilangkan い + くて (高い→高くて)。<br><b>[KS-na]:</b> hilangkan な + で (静かな→静かで)。<br><b>Kata benda:</b> N + で。<br>Setelah bentuk sambung, lanjutkan dengan sifat/identitas atau klausa berikutnya.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b19-0",
+      "level": "N5",
+      "bab": 19,
+      "pattern": "[KS-i] くなります／[KS-na]・N になります — Menjadi ... / mengalami perubahan keadaan",
+      "meaning": "Menjadi ... / mengalami perubahan keadaan",
+      "formula": "<b>[KS-i]:</b> hilangkan い + く + なります (寒い→寒くなります)。<br><b>[KS-na]:</b> kata sifat + に + なります (元気→元気になります)。<br><b>Kata benda:</b> N + に + なります (医者→医者になります)。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b20-0",
+      "level": "N5",
+      "bab": 20,
+      "pattern": "[KS-i] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa",
+      "meaning": "Menyatakan sifat dengan gaya biasa",
+      "formula": "<b>Nonlampau positif:</b> ～い (高い)。<br><b>Nonlampau negatif:</b> ～くない (高くない)。<br><b>Lampau positif:</b> ～かった (高かった)。<br><b>Lampau negatif:</b> ～くなかった (高くなかった)。<br><b>Pengecualian:</b> いい → よくない／よかった／よくなかった.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b20-1",
+      "level": "N5",
+      "bab": 20,
+      "pattern": "[KS-na] 普通形（bentuk biasa） — Menyatakan sifat dengan gaya biasa",
+      "meaning": "Menyatakan sifat dengan gaya biasa",
+      "formula": "<b>Nonlampau positif:</b> ～だ (静かだ)。<br><b>Nonlampau negatif:</b> ～じゃない (静かじゃない)。<br><b>Lampau positif:</b> ～だった (静かだった)。<br><b>Lampau negatif:</b> ～じゃなかった (静かじゃなかった)。<br>Bentuk lebih formal/tertulis untuk negatif: ～ではない／～ではなかった。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b23-0",
+      "level": "N5",
+      "bab": 23,
+      "pattern": "N のとき／[KS-na] なとき／[KS-i] とき — Ketika N / ketika berada dalam keadaan ...",
+      "meaning": "Ketika N / ketika berada dalam keadaan ...",
+      "formula": "Kata benda + のとき。<br>[KS-na] + なとき。<br>[KS-i] + とき。<br>Bentuk lampau: N／[KS-na] + だったとき; [KS-i] + かったとき.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b25-0",
+      "level": "N5",
+      "bab": 25,
+      "pattern": "[KS-i]／[KS-na]／N + たら — Kalau ... (sifat atau keadaan)",
+      "meaning": "Kalau ... (sifat atau keadaan)",
+      "formula": "[KS-i]: hilangkan い + かったら（安い → 安かったら）。<br>[KS-na]: + だったら（静か → 静かだったら）。<br>Kata benda: + だったら（雨 → 雨だったら）。<br>Bentuk negatif: くなかったら／じゃなかったら.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n5-b25-1",
+      "level": "N5",
+      "bab": 25,
+      "pattern": "[KS-i]／[KS-na]／N + ても — Walaupun ... (sifat atau keadaan)",
+      "meaning": "Walaupun ... (sifat atau keadaan)",
+      "formula": "[KS-i]: hilangkan い + くても（高い → 高くても）。<br>[KS-na]: + でも（静か → 静かでも）。<br>Kata benda: + でも（雨 → 雨でも）。<br>Negatif: くなくても／じゃなくても.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n4-b26-0",
+      "level": "N4",
+      "bab": 26,
+      "pattern": "普通形 + んです（kata kerja dan [KS-i]） — Sebenarnya ... / soalnya ... / memang ...",
+      "meaning": "Sebenarnya ... / soalnya ... / memang ...",
+      "formula": "Kata kerja bentuk biasa + んです。<br>• 行くんです／行かないんです／行ったんです／行かなかったんです。<br>[KS-i] + んです。<br>• 忙しいんです／忙しくないんです／忙しかったんです／忙しくなかったんです。<br>んです adalah bentuk percakapan dari のです; dalam tulisan/formal dapat dijumpai のです.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n4-b26-1",
+      "level": "N4",
+      "bab": 26,
+      "pattern": "[KS-na]／N + なんです — Sebenarnya ... / soalnya ... (keadaan atau identitas)",
+      "meaning": "Sebenarnya ... / soalnya ... (keadaan atau identitas)",
+      "formula": "[KS-na]: positif 便利<strong>なんです</strong>／negatif 便利<strong>じゃないんです</strong>／lampau 便利<strong>だったんです</strong>／negatif lampau 便利<strong>じゃなかったんです</strong>。<br>Kata benda: 学生<strong>なんです</strong>／学生<strong>じゃないんです</strong>／学生<strong>だったんです</strong>／学生<strong>じゃなかったんです</strong>。<br>Bentuk positif nonlampau memakai な sebelum んです; jangan memakai だんです.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n4-b35-0",
+      "level": "N4",
+      "bab": 35,
+      "pattern": "【文型3】[KS-i] ければ／[KS-na] なら／N なら — Jika ... / kalau ...",
+      "meaning": "Jika ... / kalau ...",
+      "formula": "[KS-i]: hilangkan い + ければ。<br>安い → 安ければ; いい → よければ (pengecualian).<br><br>[KS-na]: bentuk dasar + なら。<br>静か → 静かなら; 便利 → 便利なら。<br><br>Kata benda: N + なら。<br>雨 → 雨なら; 日曜日 → 日曜日なら。<br><br>Bentuk ini diikuti akibat, keputusan, atau saran yang sesuai.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n4-b39-0",
+      "level": "N4",
+      "bab": 39,
+      "pattern": "【文型2】[KS-i] くて／[KS-na] で／Nで、～（sebab atau alasan） — Karena ... (sifat/keadaan/sebuah peristiwa), ...",
+      "meaning": "Karena ... (sifat/keadaan/sebuah peristiwa), ...",
+      "formula": "[KS-i]: hilangkan い + くて。<br>高い → 高くて; 忙しい → 忙しくて。<br><br>[KS-na]: bentuk dasar + で。<br>静か → 静かで; 便利 → 便利で。<br><br>Kata benda: N + で。<br>病気 → 病気で; 事故 → 事故で。<br><br>Letakkan sebab terlebih dahulu, lalu akibat/reaksi.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n4-b43-0",
+      "level": "N4",
+      "bab": 43,
+      "pattern": "[KS-i]／[KS-na] + そうです（kesan dari penampilan） — Kelihatannya/sepertinya bersifat ...",
+      "meaning": "Kelihatannya/sepertinya bersifat ...",
+      "formula": "<b>[KS-i]:</b> hilangkan い terakhir + そうです。例: おいしい → おいしそうです。<br><b>[KS-na]:</b> langsung tambahkan そうです (tanpa な). 例: 元気 → 元気そうです。<br><b>Pengecualian:</b> いい → よさそうです; ない → なさそうです。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n4-b44-0",
+      "level": "N4",
+      "bab": 44,
+      "pattern": "Vます-stem／[KS-i]／[KS-na] + すぎます — Terlalu banyak/terlalu ...",
+      "meaning": "Terlalu banyak/terlalu ...",
+      "formula": "<b>Kata kerja:</b> Vます → hilangkan ます + すぎます。<br><b>[KS-i]:</b> hilangkan い + すぎます。例: 高い → 高すぎます。<br><b>[KS-na]:</b> tambahkan すぎます langsung pada kata sifat.例: 静か → 静かすぎます。<br><b>Pengecualian:</b> いい → よすぎます (bentuk dasar よい).",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n4-b44-1",
+      "level": "N4",
+      "bab": 44,
+      "pattern": "[KS-i] く／[KS-na] に + します（mengubah keadaan） — Membuat atau mengubah sesuatu menjadi ...",
+      "meaning": "Membuat atau mengubah sesuatu menjadi ...",
+      "formula": "<b>[KS-i]:</b> hilangkan い + くします。例: 小さい → 小さくします。<br><b>[KS-na]:</b> hilangkan な, tambahkan にします。例: 静かな → 静かにします。<br>Objek yang diubah dapat ditandai を: 音を小さくします／部屋をきれいにします。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n4-b45-0",
+      "level": "N4",
+      "bab": 45,
+      "pattern": "V普通形／[KS-i]／[KS-na]／N + 場合は — Jika/dalam keadaan ...",
+      "meaning": "Jika/dalam keadaan ...",
+      "formula": "<b>Kata kerja:</b> bentuk biasa (Vる／Vない／Vた／Vなかった) + 場合は。<br><b>[KS-i]:</b> bentuk biasa + 場合は。<br><b>[KS-na]:</b> な + 場合は。<br><b>Kata benda:</b> の + 場合は。<br>Setelah klausa kondisi, lanjutkan dengan petunjuk, keputusan, atau tindakan yang dilakukan dalam keadaan tersebut.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n4-b45-1",
+      "level": "N4",
+      "bab": 45,
+      "pattern": "V普通形／[KS-i]／[KS-na]／N + のに（pertentangan） — Padahal/meskipun ...",
+      "meaning": "Padahal/meskipun ...",
+      "formula": "<b>Kata kerja:</b> bentuk biasa + のに。<br><b>[KS-i]:</b> bentuk biasa + のに。<br><b>[KS-na]:</b> kata sifat + な + のに。<br><b>Kata benda:</b> kata benda + な + のに。<br>Klausa sesudah のに berisi hasil yang berlawanan dengan harapan.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b1-0",
+      "level": "N3",
+      "bab": 1,
+      "pattern": "Partikel akhir ～っけ — apa tadi?; ... ya? (mengingat kembali)",
+      "meaning": "apa tadi?; ... ya? (mengulang informasi yang pernah diketahui sambil mencoba mengingat atau memastikan)",
+      "formula": "<b>Kata Kerja:</b> [bentuk biasa] + っけ。<br><b>Kata Sifat-い:</b> [bentuk biasa] + っけ。<br><b>KS-な／Kata Benda:</b> [bentuk biasa + だ] + っけ。<br><b>Bentuk sopan:</b> ～でしたっけ／～ましたっけ。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b1-1",
+      "level": "N3",
+      "bab": 1,
+      "pattern": "Kalimat bentuk biasa + ことは～が — memang ..., tetapi ...",
+      "meaning": "memang ... tetapi ...; ... memang benar, hanya saja ...",
+      "formula": "<b>Kata Kerja:</b> [bentuk biasa] + ことは + [kata kerja yang sama] + が。<br><b>Kata Sifat-い:</b> [bentuk biasa] + ことは + [kata sifat yang sama] + が。<br><b>KS-な:</b> [bentuk な] + ことは + [bentuk だ] + が。<br><b>Kata Benda:</b> [である] + ことは + [bentuk である] + が。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b1-2",
+      "level": "N3",
+      "bab": 1,
+      "pattern": "Kalimat bentuk biasa／Kata Benda の + ため（に） — karena ...; akibat ... (sebab)",
+      "meaning": "karena ...; akibat ... (menjelaskan sebab dengan gaya lebih formal dan objektif)",
+      "formula": "<b>Kata Kerja／Kata Sifat-い:</b> [bentuk biasa] + ため（に）、[akibat]。<br><b>KS-な:</b> [bentuk biasa + な] + ため（に）、[akibat]。<br><b>Kata Benda:</b> [Kata Benda] + の + ため（に）、[akibat]。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b1-3",
+      "level": "N3",
+      "bab": 1,
+      "pattern": "Kata Kerja bentuk-ば／Kata Sifat-い bentuk-ければ + いいのに — seandainya ...; sayang sekali kalau ...",
+      "meaning": "seandainya ...; akan lebih baik kalau ...; mengungkapkan harapan yang tidak sesuai kenyataan",
+      "formula": "[Kata Kerja bentuk-ば] + いいのに。<br>[Kata Sifat-い bentuk-ければ] + いいのに。<br>[KS-な／Kata Benda] + なら + いいのに。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b1-4",
+      "level": "N3",
+      "bab": 1,
+      "pattern": "～ばよかった／～なければよかった — seharusnya ...; seandainya ... (penyesalan masa lalu)",
+      "meaning": "seharusnya ...; andai saja ...; seandainya dulu ...",
+      "formula": "<b>Penyesalan karena tidak melakukan sesuatu:</b> [Kata Kerja bentuk-ば] + よかった。<br>行く → 行けばよかった。<br><b>Penyesalan karena sudah melakukan sesuatu:</b> [Kata Kerja bentuk-ない, ない diganti なければ] + よかった。<br>言う → 言わなければよかった。<br><b>Bentuk sopan:</b> ～ばよかったです／～なければよかったです。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b1-5",
+      "level": "N3",
+      "bab": 1,
+      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + といい／Kata Kerja bentuk-た + らいい — semoga ...; alangkah baiknya jika ...",
+      "meaning": "semoga ...; alangkah baiknya jika ...; berharap ...",
+      "formula": "<b>Harapan:</b> [Kata Kerja bentuk kamus／bentuk-ない] + といい。<br><b>Harapan dengan たら:</b> [Kata Kerja bentuk-た] + らいい。<br><b>Bentuk halus:</b> ～といいですね／～といいのですが／～たらいいですね。<br>Contoh: 晴れるといいですね／雨がやんだらいいですね。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b2-0",
+      "level": "N3",
+      "bab": 2,
+      "pattern": "Kata Kerja／Kata Sifat + うちに／Kata Kerja bentuk-ない + うちに — selagi masih ...; sebelum ... terjadi",
+      "meaning": "(1) selagi keadaan masih berlangsung (2) tanpa terasa, selama suatu kegiatan (3) sebelum keadaan yang tidak diinginkan terjadi",
+      "formula": "[Kata Kerja bentuk kamus／bentuk-ている／bentuk-ない] + うちに。<br>[Kata Sifat-い] + うちに。<br>[KS-な] + な + うちに。<br>[Kata Benda] + の + うちに。<br><b>Nuansa khusus:</b> Vない + うちに = lakukan sesuatu sebelum V terjadi.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b2-1",
+      "level": "N3",
+      "bab": 2,
+      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことがある／こともある — kadang-kadang ...; ada kalanya ...",
+      "meaning": "kadang-kadang ...; ada kalanya ...; sesekali terjadi ...",
+      "formula": "<b>Kata Kerja bentuk kamus:</b> [V辞書形] + ことがある。<br><b>Kata Kerja bentuk-ない:</b> [Vない] + ことがある。<br><b>Variasi penekanan:</b> ～こともある。<br>Sering disertai kata keterangan seperti 時々（ときどき／kadang-kadang） atau たまに（sesekali）.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b2-2",
+      "level": "N3",
+      "bab": 2,
+      "pattern": "Jumlah + kata bantu bilangan (waktu／jarak／benda) + おきに — setiap ...; dengan interval ...; berselang ...",
+      "meaning": "setiap ...; dengan jarak/interval ...; berselang ...",
+      "formula": "[Bilangan + kata bantu bilangan] + おきに。<br>Contoh: <ruby>十分<rt>じゅっぷん</rt></ruby> + おきに = setiap sepuluh menit; <ruby>一日<rt>いちにち</rt></ruby> + おきに = berselang sehari (setiap dua hari sekali).",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b2-3",
+      "level": "N3",
+      "bab": 2,
+      "pattern": "Kata Kerja bentuk kamus (verba perubahan) + 一方だ — terus semakin ...; makin lama makin ...",
+      "meaning": "terus semakin ...; makin lama makin ...; terus bergerak ke satu arah",
+      "formula": "<b>Verba perubahan:</b> [Kata Kerja bentuk kamus] + 一方だ。<br><b>kata sifat-い:</b> [bentuk くなる] + 一方だ。<br><b>kata sifat-な／Kata Benda:</b> [になる] + 一方だ。<br>Contoh: 増える一方だ／高くなる一方だ／不便になる一方だ。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b2-4",
+      "level": "N3",
+      "bab": 2,
+      "pattern": "Kalimat bentuk biasa + のは + alasan + からだ／からです — alasan ... adalah karena ...",
+      "meaning": "alasan ... adalah karena ...; yang menyebabkan ... adalah ...",
+      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + のは、[alasan] + からだ／からです。<br>[KS-な／Kata Benda] + なのは、[alasan] + からだ／からです。<br>Contoh: 毎日勉強するのは、日本語が好きだからです。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b2-5",
+      "level": "N3",
+      "bab": 2,
+      "pattern": "Kata Kerja／Kata Benda／Kata Sifat + あまり（に） — terlalu ... sehingga ...",
+      "meaning": "karena terlalu ...; akibat keadaan atau perasaan yang berlebihan",
+      "formula": "<b>Kata Kerja:</b> [bentuk kamus／bentuk-た] + あまり（に）。<br><b>Kata Benda:</b> [Kata Benda] + の + あまり（に）。<br><b>KS-な:</b> [KS-な] + な + あまり（に）。<br><b>Kata Sifat-い:</b> [bentuk-さ] + の + あまり（に）／あまりの + [bentuk-さ] + に。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b2-6",
+      "level": "N3",
+      "bab": 2,
+      "pattern": "Kata Kerja bentuk biasa + 限りでは — sejauh yang ...; sepanjang yang diketahui／diperiksa",
+      "meaning": "sejauh yang diketahui／dilihat／didengar／diperiksa; berdasarkan informasi yang tersedia",
+      "formula": "[Kata Kerja bentuk biasa, terutama <ruby>知<rt>し</rt></ruby>る（しる／mengetahui）／<ruby>見<rt>み</rt></ruby>る（みる／melihat）／<ruby>聞<rt>き</rt></ruby>く（きく／mendengar atau bertanya）／<ruby>調<rt>しら</rt></ruby>べる（しらべる／memeriksa）] + <ruby>限<rt>かぎ</rt></ruby>りでは（かぎりでは／sejauh yang diketahui atau diperiksa）。<br>Contoh bentuk yang sering dipakai: <ruby>私<rt>わたし</rt></ruby>が<ruby>知<rt>し</rt></ruby>っている<ruby>限<rt>かぎ</rt></ruby>りでは、<ruby>調<rt>しら</rt></ruby>べた<ruby>限<rt>かぎ</rt></ruby>りでは、<ruby>見<rt>み</rt></ruby>た<ruby>限<rt>かぎ</rt></ruby>りでは。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-0",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "Kata Kerja bentuk kamus + べきだ／べきではない — seharusnya ...／seharusnya tidak ...",
+      "meaning": "seharusnya ...; seharusnya tidak ... (penilaian tentang tindakan yang dianggap benar atau patut)",
+      "formula": "[Kata Kerja bentuk kamus] + べきだ。<br>Larangan atau penilaian negatif: [Kata Kerja bentuk kamus] + べきではない。<br>する → するべき／すべき; bentuk negatif: するべきではない／すべきではない。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-1",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "Kalimat bentuk biasa／Kata Benda + という点で（というてんで） — dalam hal ...; dari segi ...; dalam aspek bahwa ...",
+      "meaning": "dalam hal ...; dari segi ...; dalam aspek bahwa ...",
+      "formula": "<b>Kata Kerja／Kata Sifat-い／KS-な:</b> [kalimat bentuk biasa] + という点で。<br><b>Kata Benda:</b> [Kata Benda] + という点で。<br>Contoh: 値段が安いという点で／安全だという点で／費用という点で。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-2",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "少しも／ちっとも + kalimat bentuk negatif — sama sekali tidak ...; tidak sedikit pun ...",
+      "meaning": "sama sekali tidak ...; tidak sedikit pun ...; benar-benar tidak ...",
+      "formula": "<b>Kata Kerja:</b> 少しも／ちっとも + [V bentuk-ない]。<br><b>Kata Sifat-い:</b> 少しも／ちっとも + [A bentuk-くない]。<br><b>KS-な／Kata Benda:</b> 少しも／ちっとも + [A／N bentuk-ではない]。<br>Contoh: 分かる → 少しも分からない／ちっとも分からない。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-3",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "どうしても + Kata Kerja bentuk-ない／bentuk-たい — bagaimanapun juga ...; benar-benar tidak bisa ...／sangat ingin ...",
+      "meaning": "bagaimanapun juga; apa pun yang dilakukan tetap ...; benar-benar ingin ...; tidak bisa ... meskipun sudah mencoba",
+      "formula": "<b>Ketidakmampuan yang sulit diatasi:</b> どうしても + [Kata Kerja bentuk-ない]。<br><b>Keinginan atau tekad kuat:</b> どうしても + [Kata Kerja bentuk-たい]。<br><b>Kewajiban kuat:</b> どうしても + [Kata Kerja bentuk-なければならない]。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-4",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "Kata Benda + など／なんか／なんて・Kalimat bentuk biasa + なんて — seperti ...; orang/barang seperti ...; sampai ... (merendahkan diri, mengecilkan, atau terkejut)",
+      "meaning": "seperti ...; orang/barang seperti ...; hal seperti itu ...; masa ...! (tergantung konteks)",
+      "formula": "<b>Memberi contoh／merendahkan diri:</b> [Kata Benda] + など／なんか／なんて。<br><b>Menyepelekan atau menunjukkan penolakan:</b> [Kata Benda] + なんか／なんて + [predikat]。<br><b>Menunjukkan keterkejutan:</b> [Kalimat bentuk biasa] + なんて + [reaksi]。<br>Contoh: 私など／私なんか, お茶など, 彼が来るなんて。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-5",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "Kalimat bentuk biasa + 一方で（いっぽうで） — di sisi lain; sementara itu",
+      "meaning": "di sisi lain ...; sementara itu ...; memiliki dua sisi atau keadaan yang berbeda",
+      "formula": "［Kata Kerja／Kata Sifat-い bentuk biasa］+ 一方で。<br>［KS-な］+ な一方で。<br>［Kata Benda］+ である一方で。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-6",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "決して（けっして）+ kalimat negatif — sama sekali tidak; tidak pernah",
+      "meaning": "sama sekali tidak ...; tidak pernah ...; bukan sekali-kali ...",
+      "formula": "決して + [Kalimat bentuk negatif]。<br>Dapat digunakan dengan kata kerja, kata sifat, maupun kata benda + ではない／じゃない.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-7",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "別に（べつに）+ kalimat negatif — tidak terlalu; tidak khusus",
+      "meaning": "tidak terlalu ...; tidak khusus ...; tidak ada hal tertentu yang ...",
+      "formula": "別に + [Kalimat bentuk negatif]。<br>Untuk kata benda atau KS-な, bentuk yang lazim adalah 別に + N／KS-な + ではない。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-8",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "まるで + ～ようだ／～かのようだ — seolah-olah; seperti benar-benar ...",
+      "meaning": "seolah-olah ...; seperti benar-benar ...",
+      "formula": "まるで + [Kata Benda] + のようだ。<br>まるで + [Kalimat bentuk biasa] + かのようだ。<br>Untuk menerangkan tindakan atau cara: まるで + [Kalimat] + かのように + Kata Kerja.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-9",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "Kata Sifat／Kata Kerja yang menyatakan reaksi + ことに — yang ..., ...; untungnya ...; sayangnya ...; mengejutkannya ...",
+      "meaning": "yang mengejutkan ..., yang menggembirakan ..., sayangnya ..., untungnya ...",
+      "formula": "<b>Kata Kerja reaksi bentuk-た:</b> [Vた] + ことに、[fakta]。<br><b>Kata Sifat-い:</b> [Aい] + ことに、[fakta]。<br><b>KS-な:</b> [Aな] + ことに、[fakta]。<br>Contoh: 驚いたことに、嬉しいことに、残念なことに。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-10",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "Kata Tanya derajat／frekuensi + kalimat bentuk biasa + ことか — betapa ...!; entah sudah berapa kali ...!",
+      "meaning": "betapa ...!; alangkah ...!; entah sudah berapa kali ...!",
+      "formula": "<b>Derajat:</b> どんなに／どれほど／どれだけ + [kalimat bentuk biasa] + ことか。<br><b>Frekuensi:</b> 何度／何回 + [kalimat bentuk biasa] + ことか。<br><b>KS-な:</b> gunakan bentuk な sebelum ことか, misalnya どんなに静かなことか。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-11",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "必ずしも（かならずしも）+ kalimat negatif — tidak selalu; belum tentu",
+      "meaning": "tidak selalu ...; belum tentu ...; tidak harus selalu ...",
+      "formula": "必ずしも + [Kalimat bentuk negatif]。<br>Dapat digunakan dengan kata kerja, kata sifat, atau kata benda + ではない／とは限らない。<br>Contoh: 必ずしも正しいとは限らない。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b3-12",
+      "level": "N3",
+      "bab": 3,
+      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ように言う／伝える／注意する／頼む — menyampaikan instruksi atau permintaan agar ...",
+      "meaning": "mengatakan／menyampaikan／memperingatkan／meminta seseorang agar melakukan atau tidak melakukan sesuatu",
+      "formula": "[Kata Kerja bentuk kamus／bentuk-ない] + ように + 言う／伝える／注意する／頼む。<br>Orang yang menerima instruksi biasanya ditandai dengan に。<br>Contoh: 早く来るように言う／忘れないように注意する。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b4-0",
+      "level": "N3",
+      "bab": 4,
+      "pattern": "Kata Kerja bentuk-て／Kata Sifat bentuk-くて／Kata Benda + でも + おかしくない／不思議ではない — tidak mengherankan jika ...; wajar saja bila ...",
+      "meaning": "tidak mengherankan jika ...; wajar saja bila ...; ada alasan kuat mengapa ... dapat terjadi",
+      "formula": "<b>Kata Kerja:</b> [Vて] + も + おかしくない／不思議ではない。<br><b>Kata Sifat-い:</b> [Aくて] + も + おかしくない。<br><b>Kata Benda／KS-な:</b> [N／Aな] + でも + おかしくない。<br>Contoh: 怒る → 怒ってもおかしくない。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b4-1",
+      "level": "N3",
+      "bab": 4,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + そうにない／そうもない — sepertinya tidak akan ...; tampaknya sulit terjadi",
+      "meaning": "sepertinya tidak akan ...; tampaknya kecil kemungkinan ...; kelihatannya sulit untuk ...",
+      "formula": "[Batang bentuk-ます] + そうにない／そうもない。<br>終わります → 終わりそうにない。<br>直ります → 直りそうもない。<br>Bentuk sopan: ～そうにありません／～そうもありません。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b4-2",
+      "level": "N3",
+      "bab": 4,
+      "pattern": "Kalimat bentuk biasa + とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない） — belum tentu ...; tidak selalu ...",
+      "meaning": "belum tentu ...; tidak selalu ...; tidak bisa dipastikan bahwa ...",
+      "formula": "[Kata Kerja／Kata Sifat-い bentuk biasa] + とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）。<br>[KS-な／Kata Benda] + だ + とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）。<br>Penekanan: 必ずしも（かならずしも／tidak selalu; belum tentu (biasanya dengan bentuk negatif)）～とは<ruby>限<rt>かぎ</rt></ruby>らない（かぎらない／belum tentu）。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b4-3",
+      "level": "N3",
+      "bab": 4,
+      "pattern": "Kata Kerja bentuk kamus／bentuk-た + 際に（さいに）／Kata Benda の + 際に — pada saat ...; ketika ... (formal)",
+      "meaning": "pada saat ...; ketika ...; pada kesempatan ... (formal)",
+      "formula": "<b>Kata Kerja:</b> [bentuk kamus／bentuk-た] + 際に。<br><b>Kata Benda:</b> [Kata Benda] + の + 際に。<br><b>Instruksi atau pemberitahuan:</b> ～際は juga sering digunakan.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b4-4",
+      "level": "N3",
+      "bab": 4,
+      "pattern": "Kata Kerja bentuk kamus + ところだった — hampir saja ...; nyaris ... (tetapi tidak terjadi)",
+      "meaning": "hampir saja ...; nyaris ... (kejadian yang hampir terjadi tetapi akhirnya tidak terjadi)",
+      "formula": "[Kata Kerja bentuk kamus] + ところだった。<br>Sering diperkuat dengan もう少しで（もうすこしで／sedikit lagi） atau 危うく（あやうく／nyaris; hampir saja）。<br><b>Bentuk sopan:</b> ～ところでした。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b4-5",
+      "level": "N3",
+      "bab": 4,
+      "pattern": "Kalimat bentuk biasa + わけではない — bukan berarti ...; tidak selalu ...",
+      "meaning": "bukan berarti ...; tidak selalu ...; bukan berarti bahwa ...",
+      "formula": "［Kata Kerja／Kata Sifat-い bentuk biasa］+ わけではない。<br>［KS-な］+ なわけではない。<br>［Kata Benda］+ なわけではない／であるわけではない。<br>Bentuk pengantar: ～というわけではない。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b5-0",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kalimat bentuk biasa／Kata Benda + だけでなく／ばかりでなく — bukan hanya ..., tetapi juga ...",
+      "meaning": "bukan hanya ... tetapi juga ...; tidak saja ..., bahkan ...",
+      "formula": "<b>Kata Kerja/Kata Sifat-い bentuk biasa:</b> [bentuk biasa] + だけでなく／ばかりでなく。<br><b>KS-な:</b> [bentuk な] + だけでなく／ばかりでなく。<br><b>Kata Benda:</b> [Kata Benda] + だけでなく／ばかりでなく。<br>Bagian kedua sering diikuti も atau まで.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b5-1",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda／Kata Kerja bentuk biasa + とか～とか — seperti ... dan ...; ... atau ... (memberi beberapa contoh)",
+      "meaning": "seperti ... dan ...; ... atau ...; hal-hal seperti ...",
+      "formula": "<b>Kata Benda:</b> [N1] + とか、[N2] + とか（を／が ...）。<br><b>Kata Kerja:</b> [V bentuk biasa] + とか、[V bentuk biasa] + とか（する）。<br>Sering digunakan untuk menyebut beberapa contoh tanpa bermaksud membuat daftar lengkap.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b5-2",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda／Kata Kerja bentuk biasa + か何か（か なにか） — ... atau sesuatu; ... atau semacamnya",
+      "meaning": "... atau sesuatu; ... atau semacamnya; mungkin ... atau hal lain yang serupa",
+      "formula": "<b>Kata Benda:</b> [N] + か何か。<br><b>Kata Kerja／klausa:</b> [bentuk biasa] + か何か。<br>Contoh: お茶か何か／ペンか何か／風邪をひいたか何か。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b5-3",
+      "level": "N3",
+      "bab": 5,
+      "pattern": "Kata Benda + のほかに — selain ...; di samping ...; tambahan selain ...",
+      "meaning": "selain ...; di samping ...; tambahan selain ...",
+      "formula": "[Kata Benda 1] + のほかに、[Kata Benda 2] + も／が ...。<br>Bentuk sebelum kata benda lain: [Kata Benda 1] + のほかの + [Kata Benda 2]。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b6-0",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-た／Kata Benda の + つもりで／つもりだった — mengira sudah ...; dengan maksud sebagai ...",
+      "meaning": "mengira sudah melakukan sesuatu (padahal kenyataannya berbeda); melakukan atau mengatakan sesuatu dengan maksud sebagai ...",
+      "formula": "<b>Mengira sudah melakukan:</b> [Kata Kerja bentuk-た] + つもりだった。<br><b>Bertindak dengan anggapan:</b> [Kata Kerja bentuk-た] + つもりで + [tindakan]。<br><b>Maksud sebagai sesuatu:</b> [Kata Benda] + の + つもりで／つもりだった。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b6-1",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kata Kerja bentuk-て + みせる — memperlihatkan dengan melakukan ...; akan ... (tekad kuat)",
+      "meaning": "memperlihatkan cara melakukan sesuatu; akan melakukan sesuatu dengan tekad kuat; akan membuktikan ...",
+      "formula": "[Kata Kerja bentuk-て] + みせる。<br><b>Makna demonstrasi:</b> 書く → 書いてみせる (memperlihatkan dengan menulis).<br><b>Makna tekad:</b> 合格する → 合格してみせる (pasti akan lulus; akan kubuktikan).<br>Bentuk lampau: ～てみせた／～てみせました。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b6-2",
+      "level": "N3",
+      "bab": 6,
+      "pattern": "Kalimat bentuk biasa／Kata Benda・KS-な + としても — sekalipun ...; bahkan seandainya ...",
+      "meaning": "sekalipun ...; bahkan seandainya ...; andaipun ...",
+      "formula": "<b>Kata Kerja／Kata Sifat-い:</b> [bentuk biasa] + としても。<br><b>Kata Benda／KS-な:</b> [bentuk だ] + としても。<br><b>Penekanan:</b> たとえ／仮に + [kalimat] + としても。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b7-0",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-て + みると — ketika dicoba/dilakukan, ternyata ...; setelah mencoba, didapati bahwa ...",
+      "meaning": "ketika dicoba/dilakukan, ternyata ...; setelah mencoba, didapati bahwa ...",
+      "formula": "[Kata Kerja bentuk-て] + みると、[hasil atau temuan]。<br>調べる → 調べてみると。<br>使う → 使ってみると。<br>行く → 行ってみると。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b7-1",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-て (～て済む)／Kata Benda + で (～で済む) — cukup diselesaikan dengan ...",
+      "meaning": "cukup dengan melakukan ...; suatu urusan dapat diselesaikan dengan ...; akibatnya hanya sebatas ...",
+      "formula": "<b>Kata Kerja:</b> [bentuk-て] + 済む（すむ／urusan selesai atau teratasi）。<br><b>Kata Benda:</b> [Kata Benda] + で + 済む（すむ／cukup dengan ...）。<br>Bentuk sopan: ～て済みます／～で済みます。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b7-2",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-て + はいられない — tidak bisa terus ...; tidak bisa berdiam diri ...",
+      "meaning": "tidak bisa terus ...; tidak bisa berdiam diri ...; tidak bisa membiarkan keadaan terus berlangsung",
+      "formula": "[Kata Kerja bentuk-て] + はいられない。<br>休む → 休んではいられない。<br>待つ → 待ってはいられない。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b7-3",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-ます (tanpa ます) + そうになる — hampir saja ...; nyaris ... (tetapi tidak terjadi)",
+      "meaning": "hampir saja ...; nyaris ... (peristiwa tersebut akhirnya tidak terjadi)",
+      "formula": "[Batang bentuk-ます] + そうになる。<br>転びます → 転びそうになる。<br>泣きます → 泣きそうになる。<br>Bentuk lampau yang sering dipakai: ～そうになった／～そうになりました。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b7-4",
+      "level": "N3",
+      "bab": 7,
+      "pattern": "Kata Kerja bentuk-て／Kata Sifat-い bentuk-くて／KS-な atau Kata Benda + で + しょうがない／しかたがない／たまらない — sangat ...; tidak tertahankan",
+      "meaning": "sangat ...; ... sekali sampai tidak tertahankan; tidak bisa menahan perasaan ...",
+      "formula": "<b>Kata Kerja bentuk-て:</b> [Vて] + しょうがない／しかたがない／たまらない。<br><b>Kata Sifat-い:</b> [Aくて] + ...。<br><b>KS-な／Kata Benda:</b> [Aで／Nで] + ...。<br>Contoh: 会いたい → 会いたくてしょうがない; 痛い → 痛くてたまらない; 心配だ → 心配でしかたがない。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-0",
       "level": "N3",
       "bab": 8,
-      "pattern": "Kata Benda／Kata Kerja bentuk kamus + 途中で — di tengah ...; sebelum selesai ...",
+      "pattern": "いくら + bentuk ても／でも — sebanyak atau sekeras apa pun ..., tetap ...",
+      "meaning": "betapapun; seberapa banyak/sekeras apa pun ...",
+      "formula": "いくら + [Kata Kerja bentuk-て] + も。<br>いくら + [Kata Sifat-い bentuk-く] + ても。<br>いくら + [KS-な／Kata Benda] + でも。<br>Contoh: <ruby>いくら忙しくても<rt>いそがしくても</rt></ruby>（sesibuk apa pun）、<ruby>毎朝<rt>まいあさ</rt></ruby>（setiap pagi）<ruby>朝ごはん<rt>あさごはん</rt></ruby>（sarapan）<ruby>を食べます<rt>たべます</rt></ruby>（makan）。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-1",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "たとえ + bentuk ても／でも — sekalipun ...; walaupun seandainya ...",
+      "meaning": "sekalipun; walaupun seandainya",
+      "formula": "たとえ + [Kata Kerja bentuk-て] + も。<br>たとえ + [Kata Sifat-い bentuk-く] + ても。<br>たとえ + [KS-な／Kata Benda] + でも。<br>Contoh: <ruby>たとえ雨<rt>あめ</rt></ruby>（hujan）<ruby>が降っても<rt>ふっても</rt></ruby>（meskipun turun）、<ruby>出かけます<rt>でかけます</rt></ruby>（pergi keluar）。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-2",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + さえ + bentuk syarat／batang bentuk-ます + さえすれば — asalkan satu syarat terpenuhi",
+      "meaning": "asalkan ...; jika hanya ... saja sudah cukup",
+      "formula": "[Kata Benda] + さえ + [predikat bentuk-ば／～なら]。<br>[Batang bentuk-ます] + さえ + すれば。<br>Contoh: <ruby>時間<rt>じかん</rt></ruby>（waktu）さえあれば、<ruby>手伝えます<rt>てつだえます</rt></ruby>（bisa membantu）。<br><ruby>毎日<rt>まいにち</rt></ruby>（setiap hari）<ruby>三十分<rt>さんじゅっぷん</rt></ruby>（tiga puluh menit）<ruby>歩き<rt>あるき</rt></ruby>（berjalan）さえすれば、<ruby>体力<rt>たいりょく</rt></ruby>（stamina）<ruby>を保てます<rt>たもてます</rt></ruby>（dapat menjaga）。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-3",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda／kata keterangan + こそ — justru ...; ...lah yang ... (penekanan)",
+      "meaning": "justru ...; ...lah yang ...; menyorot unsur sebelum こそ sebagai hal yang paling ditekankan",
+      "formula": "[Kata Benda／kata keterangan yang ingin ditekankan] + こそ。<br>Contoh: <ruby>今年<rt>ことし</rt></ruby>こそ<ruby>合格<rt>ごうかく</rt></ruby>したい。／こちらこそ、ありがとうございます。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-4",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda／jangka waktu／Kata Kerja bentuk kamus + ごとに — setiap ...; tiap kali ...",
+      "meaning": "setiap; tiap kali; pada setiap interval",
+      "formula": "[Kata Benda／jangka waktu] + ごとに。<br>[Kata Kerja bentuk kamus] + ごとに。<br>Contoh: <ruby>三時間<rt>さんじかん</rt></ruby>（tiga jam）<ruby>ごとに機械<rt>きかい</rt></ruby>（mesin）<ruby>を点検する<rt>てんけんする</rt></ruby>（memeriksa）。<br><ruby>問題<rt>もんだい</rt></ruby>（masalah）<ruby>が起こる<rt>おこる</rt></ruby>（muncul）ごとに、<ruby>原因<rt>げんいん</rt></ruby>（penyebab）<ruby>を調べます<rt>しらべます</rt></ruby>（memeriksa）。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-5",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda／batang bentuk-ます + <ruby>気味<rt>ぎみ</rt></ruby> — agak ...; sedikit menunjukkan kecenderungan/gejala ...",
+      "meaning": "agak; sedikit menunjukkan kecenderungan atau gejala",
+      "formula": "[Kata Benda／batang bentuk-ます] + <ruby>気味<rt>ぎみ</rt></ruby>（agak; sedikit menunjukkan gejala）。<br><ruby>風邪<rt>かぜ</rt></ruby>（masuk angin）<ruby>気味<rt>ぎみ</rt></ruby>（agak menunjukkan gejala）／<ruby>遅れ<rt>おくれ</rt></ruby>（keterlambatan）<ruby>気味<rt>ぎみ</rt></ruby>（agak terlambat）。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-6",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + <ruby>向き<rt>むき</rt></ruby> — cocok untuk ...; sesuai bagi ...",
+      "meaning": "cocok untuk; sesuai bagi karakteristik atau kebutuhan ...",
+      "formula": "[Sasaran／kelompok] + <ruby>向き<rt>むき</rt></ruby>（cocok untuk; sesuai bagi） + の + Kata Benda。<br><ruby>初心者<rt>しょしんしゃ</rt></ruby>（pemula）<ruby>向き<rt>むき</rt></ruby>（cocok untuk pemula）<ruby>の本<rt>ほん</rt></ruby>（buku）。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-7",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + <ruby>向け<rt>むけ</rt></ruby> — ditujukan untuk ...; dibuat bagi ...",
+      "meaning": "ditujukan untuk; dirancang atau disiapkan bagi ...",
+      "formula": "[Sasaran] + <ruby>向け<rt>むけ</rt></ruby>（ditujukan khusus untuk） + の + Kata Benda。<br><ruby>外国人<rt>がいこくじん</rt></ruby>（orang asing）<ruby>向け<rt>むけ</rt></ruby>（ditujukan khusus untuk）<ruby>の案内<rt>あんない</rt></ruby>（panduan informasi）。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-8",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + に<ruby>代わって<rt>かわって</rt></ruby>／に<ruby>代わり<rt>かわり</rt></ruby> — menggantikan ...; mewakili ...",
+      "meaning": "sebagai pengganti; mewakili; menggantikan peran ...",
+      "formula": "[Kata Benda] + <ruby>に代わって<rt>にかわって</rt></ruby>（menggantikan atau mewakili）／<ruby>に代わり<rt>にかわり</rt></ruby>（sebagai pengganti） + Kalimat。<br><ruby>部長<rt>ぶちょう</rt></ruby>（kepala bagian）に<ruby>代わって<rt>かわって</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>（saya）<ruby>が説明します<rt>せつめいします</rt></ruby>（menjelaskan）。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-9",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Benda + の／Kata Kerja bentuk kamus／bentuk-ている + <ruby>途中<rt>とちゅう</rt></ruby>で — di tengah ...; sebelum selesai ...",
       "meaning": "di tengah perjalanan/proses; ketika ... belum selesai",
-      "register": "Netral.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+      "formula": "[Kata Benda] + の + <ruby>途中で<rt>とちゅうで</rt></ruby>（di tengah ...）。<br>[Kata Kerja bentuk kamus／bentuk-ている] + <ruby>途中<rt>とちゅう</rt></ruby>で。<br><ruby>学校<rt>がっこう</rt></ruby>（sekolah）<ruby>へ行く<rt>いく</rt></ruby>（pergi）<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>友達<rt>ともだち</rt></ruby>（teman）<ruby>に会いました<rt>あいました</rt></ruby>（bertemu）。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     },
     {
-      "id": "n3-b8-extra-24",
+      "id": "n3-b8-10",
       "level": "N3",
       "bab": 8,
-      "pattern": "決して + Kalimat negatif — sama sekali tidak; tidak akan pernah",
-      "meaning": "sama sekali tidak; tidak akan pernah",
-      "register": "Netral sampai formal.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+      "pattern": "Kata Benda + によっては + Kalimat — bergantung pada ..., dalam beberapa kasus ...",
+      "meaning": "tergantung pada ...; dalam beberapa kasus／untuk sebagian ...",
+      "formula": "[Kata Benda yang menyatakan orang／tempat／waktu／keadaan] + によっては、[hasil atau keadaan yang hanya berlaku pada sebagian kasus]。<br>Sering diikuti ～こともある／<ruby>場合<rt>ばあい</rt></ruby>もある untuk menyatakan variasi pada kasus tertentu.",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     },
     {
-      "id": "n3-b8-extra-25",
+      "id": "n3-b8-11",
       "level": "N3",
       "bab": 8,
-      "pattern": "別に + Kalimat negatif — tidak terlalu ...; tidak secara khusus ...",
-      "meaning": "tidak terlalu; tidak secara khusus; tidak ada hal tertentu yang ...",
-      "register": "Percakapan; kurang cocok untuk tulisan formal.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+      "pattern": "Kata Kerja bentuk biasa + ことにしている — menjadikan ... sebagai aturan atau kebiasaan pribadi",
+      "meaning": "menetapkan suatu tindakan sebagai aturan atau kebiasaan pribadi yang terus dijalankan",
+      "formula": "[Kata Kerja bentuk kamus] + ことにしている。<br>[Kata Kerja bentuk-ない] + ことにしている。<br>Contoh: <ruby>毎朝<rt>まいあさ</rt></ruby><ruby>走る<rt>はしる</rt></ruby>ことにしている／<ruby>夜遅く<rt>よるおそく</rt></ruby>まで<ruby>働かない<rt>はたらかない</rt></ruby>ことにしている。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     },
     {
-      "id": "n3-b8-extra-26",
+      "id": "n3-b8-12",
       "level": "N3",
       "bab": 8,
-      "pattern": "とても + Kalimat negatif — sama sekali tidak mungkin ...; tidak sanggup ...",
-      "meaning": "sama sekali tidak mungkin ...; tidak sanggup ...; benar-benar tidak bisa ...",
-      "register": "Netral; umum dalam percakapan.",
-      "registerNote": "Gunakan bentuk ini sesuai hubungan pembicara, lawan bicara, dan situasi komunikasi."
+      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ことになっている — sudah ditetapkan sebagai aturan atau jadwal",
+      "meaning": "sudah ditetapkan bahwa ...; merupakan aturan, kebiasaan, atau jadwal yang berlaku",
+      "formula": "[Kata Kerja bentuk kamus] + ことになっている。<br>[Kata Kerja bentuk-ない] + ことになっている。<br>Contoh: <ruby>制服<rt>せいふく</rt></ruby>を<ruby>着る<rt>きる</rt></ruby>ことになっている／<ruby>食べ物<rt>たべもの</rt></ruby>を<ruby>持ち込まない<rt>もちこまない</rt></ruby>ことになっている。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b8-13",
+      "level": "N3",
+      "bab": 8,
+      "pattern": "Kata Kerja bentuk kamus／bentuk-ない + ようになっている — dirancang atau diatur agar ...",
+      "meaning": "dirancang agar ...; sudah diatur supaya ...; memiliki mekanisme yang membuat ...",
+      "formula": "[Kata Kerja bentuk kamus] + ようになっている。<br>[Kata Kerja bentuk-ない] + ようになっている。<br>Contoh: <ruby>自動<rt>じどう</rt></ruby>で<ruby>開く<rt>ひらく</rt></ruby>ようになっている／<ruby>誤作動<rt>ごさどう</rt></ruby>が<ruby>起きない<rt>おきない</rt></ruby>ようになっている。",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     }
   ]
 }
