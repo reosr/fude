@@ -913,52 +913,48 @@ export default function HomeGacha() {
       <style>{GACHA_CSS}</style>
 
       <section
-        className="relative overflow-hidden rounded-3xl p-5 sm:p-7"
-        style={{
-          background: [
-            "radial-gradient(1.2px 1.2px at 12% 22%, rgba(255,255,255,.7), transparent)",
-            "radial-gradient(1px 1px at 38% 78%, rgba(200,210,255,.6), transparent)",
-            "radial-gradient(1.4px 1.4px at 71% 16%, rgba(255,235,190,.7), transparent)",
-            "radial-gradient(1px 1px at 88% 64%, rgba(255,255,255,.55), transparent)",
-            "radial-gradient(1px 1px at 55% 44%, rgba(180,190,255,.5), transparent)",
-            `radial-gradient(ellipse 55% 120% at 100% 50%, ${VIOLET}2e 0%, transparent 62%)`,
-            `linear-gradient(135deg, ${INDIGO} 0%, ${VOID} 70%)`,
-          ].join(", "),
-          boxShadow: `0 0 0 1px ${VIOLET}44, 0 24px 50px -24px rgba(0,0,0,.9)`,
-        }}
+        aria-label="Gacha Beranda"
+        className="relative overflow-hidden rounded-3xl border border-[#33312E] bg-[#1E1D1B]/85 p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] sm:p-7"
       >
-        <div className="relative flex flex-col items-center gap-6 sm:flex-row sm:gap-9">
-          <div className="relative h-40 w-40 shrink-0 sm:h-48 sm:w-48">
-            <div aria-hidden="true" className="absolute inset-4 rounded-full" style={{ background: `radial-gradient(circle, ${GOLD}33, transparent 70%)` }} />
-            <HojinMini className="absolute inset-0 h-full w-full" />
+        {/* Ornamen latar: kilau emas dan bara merah tipis, mengikuti palet tema */}
+        <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-[#B8860B]/15 blur-3xl" />
+        <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-12 h-56 w-56 rounded-full bg-[#C93438]/10 blur-3xl" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-[#B8860B]/50 to-transparent" />
+
+        <div className="relative flex flex-col items-center gap-6 sm:flex-row sm:gap-8">
+          <div className="relative h-36 w-36 shrink-0 sm:h-44 sm:w-44">
+            <div aria-hidden="true" className="absolute inset-5 rounded-full bg-[#121110]/80 shadow-[inset_0_0_26px_rgba(0,0,0,0.65)]" />
+            <div aria-hidden="true" className="absolute inset-2 rounded-full border border-[#B8860B]/20" />
+            <HojinMini className="absolute inset-0 h-full w-full text-[#D9B66D]" />
             <div
               role="img"
               aria-label={isAdmin ? "Token tak terbatas (admin)" : `Saldo ${tokens} token`}
               className="absolute inset-0 flex flex-col items-center justify-center"
             >
-              <span className="font-mincho text-4xl font-black leading-none tabular-nums text-[#FFF1C9] sm:text-5xl" style={{ textShadow: `0 0 18px ${GOLD}88` }}>
+              <span className="font-mincho text-4xl font-black leading-none tabular-nums text-[#F1EBDD] sm:text-5xl" style={{ textShadow: "0 0 18px rgba(217,182,109,0.5)" }}>
                 {isAdmin ? "∞" : tokens}
               </span>
-              <span className="mt-1 inline-flex items-center gap-1 text-[11px] font-bold text-[#B9B5E8]">
-                <Coins size={12} aria-hidden="true" /> token
+              <span className="mt-1.5 inline-flex items-center gap-1 rounded-full border border-[#B8860B]/40 bg-[#121110]/70 px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#D9B66D]">
+                <Coins size={11} aria-hidden="true" /> token
               </span>
             </div>
           </div>
 
           <div className="min-w-0 flex-1 text-center sm:text-left">
-            <h3 className="font-mincho text-2xl font-black text-[#F4F0FF] sm:text-3xl">Gacha Beranda</h3>
-            <p className="gx-desc mx-auto mt-2 max-w-md text-sm leading-relaxed text-[#9A98C4] sm:mx-0">
+            <p className="text-[10px] font-black uppercase tracking-[0.28em] text-[#B8860B]">Gacha · 招来</p>
+            <h3 className="mt-1 font-mincho text-2xl font-black text-[#EAE6DD] sm:text-3xl">Gacha Beranda</h3>
+            <p className="gx-desc mx-auto mt-2 max-w-md text-sm leading-relaxed text-[#B5B0A7] sm:mx-0">
               Panggil bingkai avatar Gelap, Cute, Cyber, atau Es, dan XP Scroll lewat lingkaran pemanggilan. Setiap roll memakai 1 token.
             </p>
 
-            <ul className="mt-3.5 flex flex-wrap justify-center gap-1.5 sm:justify-start" aria-label="Tingkat kelangkaan">
+            <ul className="mt-4 flex flex-wrap justify-center gap-1.5 sm:justify-start" aria-label="Tingkat kelangkaan">
               {RARITY_LADDER.map(([key, rfx]) => (
                 <li
                   key={key}
-                  className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-bold"
-                  style={{ color: rfx.css, borderColor: `${rfx.css}44`, background: `${rfx.css}14` }}
+                  className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em]"
+                  style={{ color: rfx.css, borderColor: `${rfx.css}3d`, background: `${rfx.css}12` }}
                 >
-                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full" style={{ background: rfx.css, boxShadow: `0 0 8px ${rfx.css}` }} />
+                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full" style={{ background: rfx.css }} />
                   {rfx.label}
                 </li>
               ))}
@@ -975,18 +971,22 @@ export default function HomeGacha() {
                     onClick={() => handleRoll(count)}
                     disabled={phase !== "idle"}
                     className={
-                      "relative inline-flex min-h-14 min-w-36 flex-col items-start justify-center rounded-xl px-6 py-2 text-left font-black leading-tight transition hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:opacity-60 " +
-                      (primary ? "text-[#1A1206]" : "text-[#F0C96A]") +
+                      "group relative inline-flex min-h-14 min-w-36 flex-col items-start justify-center rounded-2xl px-5 py-3 text-left font-black leading-tight transition hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D] disabled:pointer-events-none disabled:opacity-60 " +
+                      (primary
+                        ? "text-[#1A1206] shadow-[0_12px_30px_-14px_rgba(184,134,11,0.9)]"
+                        : "border border-[#B8860B]/50 bg-[#121110]/60 text-[#D9B66D] hover:border-[#D9B66D] hover:bg-[#B8860B]/10") +
                       (short ? " saturate-50" : "")
                     }
                     style={
                       primary
-                        ? { background: `linear-gradient(135deg, #FFE9A8, ${GOLD} 55%, #C99A3A)`, boxShadow: `0 10px 28px -10px ${GOLD}` }
-                        : { border: `1px solid ${GOLD}88`, background: `${GOLD}12` }
+                        ? { background: "linear-gradient(135deg, #FFE9A8, #E7C271 45%, #B8860B)" }
+                        : undefined
                     }
                   >
                     <span className="text-base">{phase !== "idle" ? "Memanggil…" : `Panggil ${count}x`}</span>
-                    <span className="text-xs font-bold opacity-70">{isAdmin ? "Gratis (admin)" : `${count} token`}</span>
+                    <span className={"text-[11px] font-bold " + (primary ? "text-[#1A1206]/70" : "opacity-70")}>
+                      {isAdmin ? "Gratis (admin)" : `${count} token`}
+                    </span>
                   </button>
                 );
               })}
@@ -1014,7 +1014,7 @@ export default function HomeGacha() {
         )}
 
         {/* Pengaturan */}
-        <div className="relative mt-5 flex flex-wrap items-center justify-center gap-2 border-t border-white/10 pt-4 sm:justify-between">
+        <div className="relative mt-5 flex flex-wrap items-center justify-center gap-2 border-t border-[#33312E] pt-4 sm:justify-between">
           <div className="flex flex-wrap items-center justify-center gap-2">
             <OptionSwitch
               checked={skipAll}
