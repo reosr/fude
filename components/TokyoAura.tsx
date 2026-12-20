@@ -508,7 +508,7 @@ vec3 sunRays(float r, float ang, float B, float mega, float k){
   float f = abs(fract(a) - 0.5) * 2.0;
   float wedge = 1.0 - smoothstep(0.30, 0.52, f);
   float pulse = 0.65 + 0.35 * sin(t * 1.7 + ang * 3.0);
-  return mix(c3, vec3(1.0), 0.25) * wedge * zone * k * (0.10 * pulse + 0.35 * B + 0.25 * mega * B);
+  return mix(c3, vec3(1.0), 0.25) * wedge * zone * k * (0.08 * pulse + 0.20 * B + 0.12 * mega * B);
 }
 
 // ---------- Pilar cahaya (mythic+): lima berkas naik dari skyline ----------
@@ -565,7 +565,7 @@ vec3 dragon(float r, float ang, float B, float mega, float su, float dirS, float
     float n = fbm(vec2(f * 9.0 - t * 16.0, r * 9.0));
     float cone = exp(-sq((r - R0) / spread)) * (1.0 - smoothstep(0.0, 1.0, f)) * (0.5 + n);
     vec3 fc = mix(vec3(1.0, 0.25, 0.1), mix(ca, vec3(1.0), 0.5), smoothstep(0.0, 0.5, f));
-    L += fc * cone * exp(-su * 2.2) * 2.0;
+    L += fc * cone * exp(-su * 2.2) * 1.3;
   }
   float u = da / LB;
   if (da < -0.16 || u > 1.0) return L;
@@ -583,7 +583,7 @@ vec3 dragon(float r, float ang, float B, float mega, float su, float dirS, float
   float scales = 0.55 + 0.45 * sin(da * 85.0 + sin(wph) * 2.0);
   vec3 col = mix(ca, cb, smoothstep(0.0, 0.85, uu));
   float fade = 1.0 - 0.75 * uu;
-  L += (col * (body * (0.25 + 0.4 * scales) + rim * 0.9) + mix(col, vec3(1.0), 0.8) * core * 0.9) * fade * (1.0 + 0.8 * B);
+  L += (col * (body * (0.25 + 0.4 * scales) + rim * 0.9) + mix(col, vec3(1.0), 0.8) * core * 0.9) * fade * (1.0 + 0.5 * B);
   L += col * exp(-sq(d / (w * 3.5 + 0.01))) * 0.22 * fade;
   // duri punggung di sisi luar
   float tri = 1.0 - abs(fract(da * 20.0) - 0.5) * 2.0;
@@ -601,7 +601,7 @@ vec3 dragon(float r, float ang, float B, float mega, float su, float dirS, float
   L += (mix(cb, vec3(1.0), 0.6) * horn + mix(ca, vec3(1.0), 0.4) * whisk * 0.8) * (1.0 + 0.6 * B);
   vec2 ed = vec2((da - 0.04) * r, ly - 0.012);
   float eye = exp(-dot(ed, ed) / 0.00012);
-  L += (vec3(1.0, 0.2, 0.25) * 1.5 + vec3(1.0) * 0.6) * eye * (1.0 + 2.0 * B);
+  L += (vec3(1.0, 0.2, 0.25) * 1.5 + vec3(1.0) * 0.6) * eye * (1.0 + 1.2 * B);
   return L;
 }
 
@@ -627,7 +627,7 @@ void main(){
   float cyc = floor(t / SURGE_P);
   float mega = kL * step(0.5, mod(cyc, 2.0));      // legendary: tiap siklus genap = MEGA BOOM
   float sg = 0.22 + 0.085 * T;
-  float B = min(boom * sg * (1.0 + 0.6 * mega), 1.7);
+  float B = min(boom * sg * (1.0 + (0.6 - 0.15 * kL) * mega), 1.7 - 0.5 * kL);
 
   // ---- distorsi: lensa shockwave + data-mosh pita horizontal ----
   vec2 q = q0;
@@ -685,7 +685,7 @@ void main(){
   float dR = max(length(q0 + vec2(gs, 0.0)) - 0.97, 0.0);
   float dB = max(length(q0 - vec2(gs, 0.0)) - 0.97, 0.0);
   float flickR = 0.93 + 0.07 * sin(t * 23.0) * sin(t * 5.3 + 1.0);
-  float rimK = 1.0 + 0.9 * charge * charge + 1.3 * B;
+  float rimK = 1.0 + 0.9 * charge * charge + (1.3 - 0.5 * kL) * B;
   hf += mix(c1, c2, 0.25) * vec3(exp(-dR * 18.0), exp(-d0 * 18.0), exp(-dB * 18.0)) * 0.95 * (0.75 + 0.045 * T) * flickR * rimK;
   hf += c1 * exp(-d0 * 5.0) * 0.28 * rimK;
   // dua komet mengorbit di rim
@@ -717,10 +717,10 @@ void main(){
     float wdt = 0.03 + 0.06 * su;
     float e = exp(-su * 1.7) * sg;
     vec3 ringC = vec3(exp(-sq((r0 - rw - 0.03) / wdt)), exp(-sq((r0 - rw) / wdt)), exp(-sq((r0 - rw + 0.03) / wdt)));
-    hf += mix(c1, vec3(1.0), 0.5) * ringC * e * 1.5;
+    hf += mix(c1, vec3(1.0), 0.5) * ringC * e * (1.5 - 0.4 * kL);
     float rw2 = 1.0 + max(su - 0.16, 0.0) * 2.6;
     hf += c2 * exp(-sq((r0 - rw2) / (wdt * 1.6))) * e * 0.6 * step(0.16, su);
-    hf += mix(c1, vec3(1.0), 0.7) * exp(-max(r0 - 0.97, 0.0) * 3.0) * exp(-su * 7.0) * 0.55 * sg;
+    hf += mix(c1, vec3(1.0), 0.7) * exp(-max(r0 - 0.97, 0.0) * 3.0) * exp(-su * 7.0) * (0.55 - 0.2 * kL) * sg;
     // shockwave tambahan: 1 di mythic, +2 saat MEGA
     float extra = floor(kM + 0.5) + 2.0 * mega;
     for (int i = 0; i < 3; i++) {
@@ -734,7 +734,7 @@ void main(){
     // streak anamorfik horizontal (+ vertikal saat MEGA) dan flash putih MEGA
     float stw = 0.010 + 0.03 * su;
     hf += mix(c1, vec3(1.0), 0.6) * (exp(-sq(q0.y / stw)) * exp(-abs(q0.x) * 0.8) + mega * exp(-sq(q0.x / stw)) * exp(-abs(q0.y) * 0.8)) * exp(-su * 4.5) * kM * sg * 1.2 * smoothstep(0.95, 1.1, r0);
-    hf += mix(c3, vec3(1.0), 0.6) * exp(-su * 9.0) * mega * 0.45 * smoothstep(0.95, 1.15, r0) * (1.0 - smoothstep(1.7, 2.4, r0));
+    hf += mix(c3, vec3(1.0), 0.6) * exp(-su * 9.0) * mega * 0.18 * smoothstep(0.95, 1.15, r0) * (1.0 - smoothstep(1.7, 2.4, r0));
     if (lite < 0.5) {
       hf += focusLines(r0, ang0, su, sg * ramp(T_EPIC));
       hf += bolts(r0, ang0, B, g);
@@ -977,7 +977,7 @@ export function cyberSurge(t: number, tier = TMAX): number {
   const kL = sm(T_LEG - 1, T_LEG, tier);
   const mega = kL * (Math.floor(t / SURGE_P) % 2);
   const sg = 0.22 + 0.085 * tier;
-  return Math.min(1.7, Math.exp(-su * 3.2) * sg * (1 + 0.6 * mega));
+  return Math.min(1.7 - 0.5 * kL, Math.exp(-su * 3.2) * sg * (1 + (0.6 - 0.15 * kL) * mega));
 }
 
 type Frame = { rgb: number[][]; t: number; power: number; grade: number; lite: boolean; surge: number };
@@ -991,6 +991,8 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
   if (!rig) return null;
   const { scene, bright, blur, comp } = progs;
   const { A, B, C, D, E } = rig;
+  // 0 di bawah mythic, naik ke 1 tepat di tier legendary pertama: bloom legendary dibuat lebih tenang agar detailnya terbaca.
+  const lg = Math.min(1, Math.max(0, f.grade * TMAX - (T_LEG - 1)));
 
   pass(g, scene, A, [0, 0, size, size], [atlasTex], (u) => {
     (["c1", "c2", "c3"] as const).forEach((n, i) => g.uniform3f(u[n], f.rgb[i][0], f.rgb[i][1], f.rgb[i][2]));
@@ -1004,7 +1006,7 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
   pass(g, bright, B, [0, 0, B.w, B.h], [A.tex], (u) => {
     g.uniform1i(u.tex, 0);
     g.uniform2f(u.px, 1 / size, 1 / size);
-    g.uniform1f(u.thr, 0.42);
+    g.uniform1f(u.thr, 0.42 + 0.14 * lg);
     g.uniform1f(u.knee, 0.18);
   });
   const blurPass = (from: Tgt, to: Tgt, dx: number, dy: number) =>
@@ -1024,9 +1026,9 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
     g.uniform1i(u.b2, 2);
     // BOOM: bloom menggembung dan RGB terpisah lebar
     // bloom dan aberasi dasar ikut naik bersama rank, jadi legendary selalu lebih "berpendar" dari rare
-    g.uniform1f(u.k1, 0.7 + 0.25 * f.grade + 0.3 * f.surge);
-    g.uniform1f(u.k2, 0.85 + 0.35 * f.grade + 0.5 * f.surge);
-    g.uniform1f(u.ca, 0.004 + 0.006 * f.grade + 0.02 * f.surge);
+    g.uniform1f(u.k1, (0.7 + 0.25 * f.grade + 0.3 * f.surge) * (1 - 0.34 * lg));
+    g.uniform1f(u.k2, (0.85 + 0.35 * f.grade + 0.5 * f.surge) * (1 - 0.34 * lg));
+    g.uniform1f(u.ca, (0.004 + 0.006 * f.grade + 0.02 * f.surge) * (1 - 0.4 * lg));
   });
   return out;
 }
@@ -1105,7 +1107,8 @@ export default function TokyoAura({ colors, strength, grade, speed = 1, prism = 
 
       const surge = snap ? 0 : cyberSurge(clock % 640, cur.grade * TMAX);
       // CSS dibatasi 1.3 supaya DOM tidak gosong; legendary MEGA tetap terasa paling kuat
-      if (root && (surge > 0.004 || lastSurge > 0.004)) root.style.setProperty("--cp-surge", Math.min(1.3, surge).toFixed(3));
+      const legend = Math.min(1, Math.max(0, cur.grade * TMAX - (T_LEG - 1)));
+      if (root && (surge > 0.004 || lastSurge > 0.004)) root.style.setProperty("--cp-surge", (Math.min(1.3, surge) * (1 - 0.4 * legend)).toFixed(3));
       lastSurge = surge;
 
       const size = Math.max(1, Math.round(canvas.clientWidth * getRenderScale()));
