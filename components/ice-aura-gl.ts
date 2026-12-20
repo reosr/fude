@@ -16,6 +16,13 @@
  *  4. Bloom       -> blur 1/4 dan 1/8 resolusi.
  *  5. Composite   -> dispersi prisma radial, riak lensa saat denyut, tonemap.
  *
+ * UPGRADE v2:
+ *  - Lengan spiral di-warp noise (angin bergolak, bukan sinus kaku) + sorot cahaya berputar di lengan.
+ *  - Garis angin ala anime: busur tipis meruncing, lajur dalam berputar lebih cepat.
+ *  - Tepi cincin kristalin (bergerigi halus), bukan lingkaran mulus.
+ *  - Duri embun: retakan beku merekah keluar dari cincin tiap denyut (rare+).
+ *  - Legendary: cincin rune es dengan tanda ukur dan sorot cahaya menyapu.
+ *
  * Koordinat scene: q = v * 2.6 + (0, 0.4); 1.0 = jari-jari bingkai avatar.
  */
 
@@ -123,16 +130,17 @@ float sdEll(vec2 p, vec2 r) {
 
 // Pita lengan spiral (vortex es). N = jumlah lengan, spin = kecepatan putar (rad/detik),
 // pitch = kelengkungan spiral, sharp = ketajaman inti pita.
-float spiralArm(vec2 q, float N, float spin, float pitch, float sharp, float t, float seed) {
+float spiralArm(vec2 q, float N, float spin, float pitch, float sharp, float t, float seed, float warp) {
   float r = length(q);
   float ang = atan(q.y, q.x);
-  float ph = ang - spin + log(max(r, 0.25)) * pitch;
+  float ph = ang - spin + log(max(r, 0.25)) * pitch + warp * 2.0 / N;
   float s = 0.5 + 0.5 * sin(ph * N);
   float band = pow(max(s, 0.0), 2.2);
   float core = pow(max(s, 0.0), max(sharp, 1.0));
   float radial = smoothstep(1.00, 1.12, r) * (1.0 - smoothstep(1.95, 2.50, r));
   float flow = 0.65 + 0.35 * sin(log(max(r, 0.25)) * 6.5 - t * 4.5 + seed * 6.283);
-  return (band * 0.45 + core) * radial * flow;
+  float beam = 0.72 + 0.50 * pow(0.5 + 0.5 * cos(ang - t * 0.8 - seed * 6.283), 3.0);
+  return (band * 0.45 + core) * radial * flow * beam;
 }
 
 // Komet es: kepala terang dengan ekor memanjang di belakang arah orbit.
@@ -145,6 +153,38 @@ float comet(vec2 q, float headAng, float rr, float tailLen, float dir, float wid
   float tail = exp(-behind * tailLen);
   float head = exp(-behind * behind * 1600.0) * 1.6 + exp(-behind * behind * 120.0) * 0.5;
   return radial * max(tail * 0.9 + head, 0.0);
+}
+
+float fbm2(vec2 p) {
+  return 0.65 * noise(p) + 0.35 * noise(p * 2.07 + 5.2);
+}
+
+// Garis angin ala anime: busur tipis meruncing yang melesat mengitari pusaran.
+// Lajur dalam berputar lebih cepat (seperti pusaran sungguhan).
+float windStreaks(vec2 q, float t, float rar) {
+  float r = length(q);
+  float ang = atan(q.y, q.x);
+  const float LW = 0.10;
+  float u = (r - 1.10) / LW;
+  if (u < 0.0 || u >= 9.0) return 0.0;
+  float lane = floor(u);
+  float lc = (fract(u) - 0.5) * LW;
+  float h1 = hash11(lane * 1.713 + 3.1);
+  float h2 = hash11(lane * 5.311 + 1.3);
+  float h3 = hash11(lane * 9.173 + 7.7);
+  float on = step(h2, 0.22 + 0.10 * rar);
+  float dir = h1 > 0.5 ? 1.0 : -1.0;
+  float rr = 1.10 + (lane + 0.5) * LW;
+  float head = t * dir * (1.4 + 1.8 * h3) / (0.55 + rr * 0.6) + h1 * TAU;
+  float behind = mod((head - ang) * dir, TAU);
+  float len = 0.7 + 2.0 * h3;
+  float k = clamp(1.0 - behind / len, 0.0, 1.0);
+  float taper = pow(k, 1.7);
+  float sig = max(0.012 + 0.022 * taper, PX * 0.9);
+  float line = exp(-pow(lc / sig, 2.0));
+  float tip = exp(-behind * behind * 260.0) * 0.9;
+  float fade = smoothstep(1.06, 1.20, r) * (1.0 - smoothstep(1.80, 2.10, r));
+  return line * (taper * 0.85 + tip) * on * fade;
 }
 
 // Berlian es berfaset untuk konstelasi yang mengorbit.
@@ -204,7 +244,7 @@ void main() {
   vec3 emit = vec3(0.0);
 
   // ---------- Cincin dasar (semua rarity) ----------
-  float rimX = r - 1.02;
+  float rimX = r - 1.02 + (pnoise(vec2(ang / TAU * 36.0, t * 0.35), 36.0) - 0.5) * 0.010 * (0.4 + 0.6 * w3);
   float rimCore = exp(-rimX * rimX * 900.0);
   float rimGlow = exp(-max(rimX, 0.0) * 4.5) * smoothstep(0.94, 1.02, r);
   float sweep1 = pow(max(0.0, cos(ang - t * 1.15)), 22.0) * exp(-pow((r - 1.02) / 0.028, 2.0));
@@ -230,18 +270,20 @@ void main() {
   // ================= VORTEX ES: lapisan menurut rarity =================
   float an = ang / TAU;
   float fine = clamp(uGrade, 0.0, 1.0);
+  // Medan turbulensi untuk membengkokkan lengan spiral (aliran angin organik).
+  float warp = fbm2(rot2(t * 0.10) * q * 1.5 + vec2(t * 0.25, -t * 0.18)) - 0.5;
 
   // 1) Lengan spiral utama (3 arah, berputar cepat): semua rarity.
-  float armA = spiralArm(q, 3.0, t * 1.20, 2.35 + 0.35 * fine, 9.0, t, 0.13);
+  float armA = spiralArm(q, 3.0, t * 1.20, 2.35 + 0.35 * fine, 9.0, t, 0.13, warp);
   float armAg = pow(max(armA, 0.0), 1.6);
   emit += (mix(iceBlue, p2, 0.45) * armA * 0.85 + iceWhite * armAg * 0.75) * w1 * (0.48 + 0.09 * rar);
 
   // 2) Lengan spiral balik (5 arah): uncommon ke atas.
-  float armB = spiralArm(q, 5.0, -t * 0.95, -1.95 - 0.30 * fine, 15.0, t, 0.47);
+  float armB = spiralArm(q, 5.0, -t * 0.95, -1.95 - 0.30 * fine, 15.0, t, 0.47, warp * 0.8);
   emit += (mix(p2, iceWhite, 0.35) * armB * 0.72 + p3 * pow(max(armB, 0.0), 2.4) * 0.90) * w2 * (0.34 + 0.08 * rar);
 
   // 3) Pita luar tipis (8 arah): rare ke atas.
-  float armC = spiralArm(q, 8.0, t * 0.55, 3.10, 24.0, t, 0.83);
+  float armC = spiralArm(q, 8.0, t * 0.55, 3.10, 24.0, t, 0.83, warp * 1.3);
   emit += mix(iceWhite, p3, 0.45) * armC * 0.80 * w3 * (0.42 + 0.08 * rar);
 
   // 4) Angin salju berputar dekat bingkai.
@@ -249,6 +291,10 @@ void main() {
   float gust = pnoise(vec2(an * 12.0 + t * 0.55 + r * 1.4, r * 5.0 - t * 1.2), 12.0);
   gust = pow(smoothstep(0.34, 0.92, gust), 2.0);
   emit += mix(p2, iceWhite, 0.45) * gust * gustMask * (0.50 + 0.14 * rar) * w2 * 0.72;
+
+  // 4b) Garis angin meruncing.
+  float streak = windStreaks(q, t, rar);
+  emit += mix(iceWhite, p2, 0.40) * streak * w1 * (0.55 + 0.10 * rar);
 
   // 5) Komet es mengorbit cepat dengan ekor panjang.
   float cometCount = rar + w6 * 2.0;
@@ -343,6 +389,21 @@ void main() {
       emit += mix(mix(p2, p3, 0.5), iceWhite, 0.25) * lineC * 1.10 * w6;
     }
 
+    // 3b) Cincin rune es: tanda ukur berputar pelan, sorot cahaya menyapu.
+    {
+      const float RN = 48.0;
+      float ru = (ang - t * 0.16) / TAU * RN;
+      float rid = floor(ru);
+      float rf = fract(ru);
+      float isLong = step(mod(rid, 4.0), 0.5);
+      float ext = mix(0.040, 0.095, isLong);
+      float rdx = r - 1.95;
+      float tk = (1.0 - smoothstep(0.07, 0.14, abs(rf - 0.5))) * (1.0 - smoothstep(ext - 0.012, ext, abs(rdx)));
+      float beam2 = pow(max(0.0, cos(ang - t * 1.3)), 10.0);
+      float rline = exp(-pow(rdx / max(0.010, PX * 0.7), 2.0));
+      emit += mix(iceWhite, p3, 0.30) * (tk * (0.30 + 1.9 * beam2) + rline * (0.12 + 0.55 * beam2)) * w6 * 0.9;
+    }
+
     // 4) Dua komet raksasa berekor sangat panjang, berlawanan arah.
     for (int k = 0; k < 2; k++) {
       float fk = float(k);
@@ -351,6 +412,27 @@ void main() {
       float rrB = (k == 0) ? 2.04 : 1.48;
       float cvB = comet(q, ha, rrB + 0.05 * sin(t * 2.2 + fk * 2.0), 3.2, sg, 0.056);
       emit += mix(k == 0 ? p3 : p2, iceWhite, 0.28) * cvB * 1.25 * w6;
+    }
+  }
+
+  // ---------- Duri embun: retakan beku merekah dari cincin tiap denyut (rare ke atas) ----------
+  if (w3 > 0.002 && pulse > 0.003 && r > 1.0 && r < 2.1) {
+    const float FN = 28.0;
+    float fu = ang / TAU * FN;
+    float cid = floor(fu) + FN * 0.5;
+    float lat = (fract(fu) - 0.5) * (TAU * r / FN);
+    float hs = hash11(cid * 3.17 + 1.9);
+    float hl = hash11(cid * 7.31 + 4.2);
+    float grow = 1.0 - exp(-shockPh * 11.0);
+    float flen = (0.20 + 0.50 * hl) * (0.70 + 0.30 * rar / 6.0) * grow;
+    float fs = (r - 1.03) / max(flen, 0.001);
+    if (fs > 0.0 && fs < 1.0 && hs > 0.38) {
+      float sig = max(0.008 + 0.016 * (1.0 - fs), PX * 0.8);
+      float spine = exp(-pow(lat / sig, 2.0)) * pow(1.0 - fs, 0.7);
+      float bs = clamp((fs - 0.28) / 0.48, 0.0, 1.0);
+      float bOn = step(0.28, fs) * step(fs, 0.76);
+      float branch = exp(-pow((abs(lat) - bs * 0.11) / sig, 2.0)) * (1.0 - bs) * bOn * 0.75;
+      emit += mix(iceWhite, p2, 0.30) * (spine + branch) * pow(pulse, 0.6) * 1.5 * w3 * (0.6 + 0.4 * hl);
     }
   }
 
