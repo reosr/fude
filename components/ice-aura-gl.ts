@@ -72,6 +72,8 @@ export type IceGLFrame = {
 };
 
 const SPAN = 2.6;
+/** Instance per angsa: 1 angsa + 72 manik pita + 15 partikel. Dipakai shader dan jumlah draw. */
+const ORB_PER = 88;
 
 // Orbit orb roh es. Dipakai bersama oleh scene (cahaya + jaring) dan vertex orb.
 // Semua laju sudut kelipatan bulat TAU/120 supaya mulus saat uOT melingkar tiap 120 detik.
@@ -842,8 +844,8 @@ out vec4 vRot;  // kepala: x = putar permata, y = putar cincin, z = kemiringan c
 
 #define TAU 6.28318530718
 const float SPAN = ${SPAN.toFixed(2)};
-const float TRAIL = 32.0;
-const float PERORB = 43.0; // 1 kepala + 32 manik heliks (2 untai x 16) + 10 butiran
+const float TRAIL = 72.0;
+const float PERORB = ${ORB_PER.toFixed(1)}; // 1 angsa + 72 manik pita (3 untai x 24) + 15 partikel (5 kabut, 5 bulu, 5 kilau)
 
 ${ORB_COMMON}
 
@@ -876,12 +878,15 @@ void main() {
   float u = 0.0;
   float seed = hA;
   float strand = 0.0;
+  float crest = 0.5;
   float headFace = 1.0;
   float headPitch = 0.0;
   vec4 hr = vec4(0.0);
   // Kecepatan & arah terbang di bidang layar (dipakai kepala dan awal ekor).
   vec2 vel = orbPos(orb, t).xy - orbPos(orb, t - 0.10).xy;
   float spd = max(length(vel), 0.0001);
+  // Jejak berawal dari ekor angsa, bukan dari pusatnya.
+  float age0 = clamp(0.24 / max(spd * 10.0, 0.05), 0.2, 1.2);
 
   if (k < 0.5) {
     pos = orbPos(orb, t);
@@ -896,49 +901,82 @@ void main() {
     alpha = 0.90 + 0.10 * tw;
   } else if (k <= TRAIL) {
     kind = 1.0;
-    float j = floor((k - 1.0) * 0.5);
-    strand = mod(k - 1.0, 2.0);
-    u = (j + 1.0) / 16.0;
+    // 3 untai: 0 dan 1 = untai luar berlawanan sisi, 2 = tulang punggung (inti, lebih terang).
+    float j = floor((k - 1.0) / 3.0);
+    strand = mod(k - 1.0, 3.0);
+    u = (j + 1.0) / 24.0;
     if (u > uDetail + 0.001) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
-    float tl = 2.1 + 0.3 * rar;
-    // Pita berawal dari ekor angsa, bukan dari pusatnya.
-    float age0 = clamp(0.24 / max(spd * 10.0, 0.05), 0.2, 1.2);
+    float tl = 3.0 + 0.4 * rar;
     float age = age0 + u * tl;
     pos = orbPos(orb, t - age);
     vec3 prev = orbPos(orb, t - age - 0.06);
     vec2 dv = pos.xy - prev.xy;
     vec2 dn = dv / max(length(dv), 0.0001);
     vec2 nrm = vec2(-dn.y, dn.x);
-    // Heliks ganda: dua untai berpilin, amplitudo membuka lalu menutup di ujung ekor.
-    float phH = age * 4.5 + strand * 3.14159265 + hC * TAU;
-    float amp = 0.050 * sin(3.14159265 * min(u * 1.15, 1.0)) + 0.008;
-    pos.xy += nrm * sin(phH) * amp;
-    pos.z += cos(phH) * 0.12;
     seed = oh(k * 5.1 + orb * 2.9);
-    float sz = headR * mix(0.30, 0.07, pow(u, 0.7)) * (1.0 + 0.5 * uPulse * (1.0 - u)) * (1.0 + 0.30 * cos(phH));
-    halfSz = sz * 2.5;
-    float flick = 0.75 + 0.25 * sin(k * 2.1 + orb * 3.0 + oW(18.0) * t);
-    alpha = pow(1.0 - u, 1.1) * 0.95 * flick;
+    // Pita merekam kepakan: fase sayap SAAT titik ini ditinggalkan, jadi tiap kepakan
+    // menjadi gelombang yang merambat ke belakang. Pita membuka seperti turbulensi lalu memudar.
+    float flapAt = oW(110.0 + floor(hB * 30.0)) * (t - age) + hC * TAU;
+    float wave = sin(flapAt);
+    float side = strand < 0.5 ? 1.0 : (strand < 1.5 ? -1.0 : 0.0);
+    float spread = 0.020 + 0.115 * pow(u, 0.65) * (1.0 - 0.35 * u);
+    float lat = side * spread * (0.55 + 0.45 * wave) + wave * 0.11 * sqrt(u) * (strand > 1.5 ? 1.0 : 0.45);
+    lat += 0.035 * sin(age * 2.6 + seed * TAU + strand * 2.0) * u;
+    pos.xy += nrm * lat;
+    pos.z += wave * 0.10 + side * 0.05;
+    // Puncak gelombang lebih terang & besar; fase tiap untai bergeser 120 derajat supaya berkilau berputar.
+    crest = 0.5 + 0.5 * sin(flapAt + strand * 2.094);
+    float bsz = 0.038 * (1.0 - 0.72 * pow(u, 0.8)) * (0.75 + 0.55 * crest) * (1.0 + 0.5 * uPulse * (1.0 - u));
+    halfSz = bsz * 2.6 * (strand > 1.5 ? 1.25 : 1.0);
+    float flick = 0.70 + 0.30 * sin(k * 2.1 + orb * 3.0 + oW(18.0 + floor(seed * 10.0)) * t);
+    alpha = pow(1.0 - u, 0.65) * 0.80 * flick * (0.55 + 0.65 * crest);
   } else {
-    kind = 2.0;
     float j = k - TRAIL - 1.0;
-    if (j >= 10.0 * uDetail) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
+    if (j >= 15.0 * uDetail) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
     float g1 = oh(j * 2.9 + orb * 11.3 + 1.0);
     float g2 = oh(j * 4.3 + orb * 6.1 + 2.0);
     float g3 = oh(j * 7.1 + orb * 3.7 + 3.0);
     float g4 = oh(j * 1.9 + orb * 5.3 + 4.0);
-    float m = 46.0 + floor(g1 * 16.0);
-    float ph = fract(t * m / 120.0 + g2);
-    float age = ph * (120.0 / m);
-    pos = orbPos(orb, t - age);
     float a = g3 * TAU;
-    pos.xy += vec2(cos(a), sin(a)) * (0.05 + 0.14 * g4) * age + vec2(0.0, -0.22) * age * age;
-    u = ph;
-    seed = g4;
-    float sz = (0.020 + 0.030 * g4) * (1.0 - 0.5 * ph);
-    halfSz = sz * 2.6 * (g4 < 0.5 ? 1.8 : 1.0);
-    float tws = 0.5 + 0.5 * sin(oW(20.0 + floor(g1 * 20.0)) * t + g3 * TAU);
-    alpha = smoothstep(0.0, 0.08, ph) * pow(1.0 - ph, 1.2) * (0.35 + 0.65 * tws * tws) * 1.3;
+    if (j < 5.0) {
+      // KABUT BEKU: gumpalan lembut yang mengembang dan melayang menjauh dari lintasan.
+      kind = 3.0;
+      float m = 38.0 + floor(g1 * 10.0);
+      float ph = fract(t * m / 120.0 + g2);
+      float age = ph * (120.0 / m);
+      pos = orbPos(orb, t - age0 - age);
+      pos.xy += vec2(cos(a), sin(a)) * (0.10 + 0.20 * g4) * age + vec2(0.0, 0.08) * age;
+      u = ph;
+      seed = g4;
+      halfSz = (0.12 + 0.14 * g4) * (0.6 + 0.8 * ph);
+      alpha = smoothstep(0.0, 0.15, ph) * pow(1.0 - ph, 1.5) * 0.30;
+    } else if (j < 10.0) {
+      // BULU ES: jatuh sambil berayun.
+      kind = 2.0;
+      float m = 46.0 + floor(g1 * 16.0);
+      float ph = fract(t * m / 120.0 + g2);
+      float age = ph * (120.0 / m);
+      pos = orbPos(orb, t - age0 - age);
+      pos.xy += vec2(cos(a), sin(a)) * (0.05 + 0.10 * g4) * age + vec2(0.0, -0.22) * age * age;
+      pos.x += 0.07 * sin(age * 5.0 + g2 * TAU) * min(age, 1.0);
+      u = ph;
+      seed = g4 * 0.49;
+      halfSz = (0.030 + 0.030 * g4) * (1.0 - 0.45 * ph) * 2.6 * 1.8;
+      alpha = smoothstep(0.0, 0.08, ph) * pow(1.0 - ph, 1.0) * 1.2;
+    } else {
+      // KILAU SALJU: titik berkelip kecil.
+      kind = 2.0;
+      float m = 46.0 + floor(g1 * 16.0);
+      float ph = fract(t * m / 120.0 + g2);
+      float age = ph * (120.0 / m);
+      pos = orbPos(orb, t - age0 * 0.6 - age);
+      pos.xy += vec2(cos(a), sin(a)) * (0.05 + 0.14 * g4) * age + vec2(0.0, -0.22) * age * age;
+      u = ph;
+      seed = 0.5 + g4 * 0.5;
+      halfSz = (0.020 + 0.030 * g4) * (1.0 - 0.5 * ph) * 2.6;
+      float tws = 0.5 + 0.5 * sin(oW(20.0 + floor(g1 * 20.0)) * t + g3 * TAU);
+      alpha = smoothstep(0.0, 0.08, ph) * pow(1.0 - ph, 1.2) * (0.35 + 0.65 * tws * tws) * 1.3;
+    }
   }
 
   float sFront = smoothstep(-0.14, 0.14, pos.z);
@@ -966,7 +1004,7 @@ void main() {
   vCol2 = acc;
   float dir = hA > 0.5 ? 1.0 : -1.0;
   vRot = hr;
-  if (kind > 0.5) vRot.x = strand;
+  if (kind > 0.5 && kind < 1.5) vRot = vec4(strand > 1.5 ? 0.5 : strand, strand > 1.5 ? 1.0 : 0.0, crest, 0.0);
 }`;
 
 const ORB_FS = `#version 300 es
@@ -1160,12 +1198,14 @@ void main() {
     float star = exp(-ad.x * ad.y * 45.0) * exp(-d2 * 3.0) * step(0.35, vInfo.z);
     float mist = exp(-d2 * 2.4) * 0.30;
     vec3 strandCol = mix(vCol, vCol2, vRot.x);
-    col = mix(white, strandCol, 0.30 + 0.60 * vInfo.w) * core * 0.95 + strandCol * mist + white * star * 0.7;
+    col = mix(white, strandCol, 0.30 + 0.60 * vInfo.w) * core * (0.95 + 0.6 * vRot.y) + strandCol * mist + white * star * (0.4 + 0.7 * vRot.z);
     col *= 1.0 - smoothstep(0.70, 1.0, sqrt(d2));
   } else {
     // ===== BULU ES JATUH (separuh) + KILAU SALJU (separuh) =====
     float d2 = dot(vC, vC);
-    if (vInfo.z < 0.5) {
+    if (kind > 2.5) {
+      col = mix(vCol, vCol2, 0.5 + 0.3 * vInfo.z) * exp(-d2 * 3.2) * 0.9 + white * exp(-d2 * 14.0) * 0.12;
+    } else if (vInfo.z < 0.5) {
       float fa = vInfo.z * 12.566 + vInfo.w * 4.0;
       vec2 fp = rot2(fa) * vC;
       float lf = length(fp / vec2(0.95, 0.30)) - 1.0;
@@ -1589,7 +1629,7 @@ export function renderIceAuraGL(size: number, f: IceGLFrame): HTMLCanvasElement 
     g.uniform1f(u.uBake, bake);
     g.enable(g.BLEND);
     g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA);
-    g.drawArraysInstanced(g.TRIANGLE_STRIP, 0, 4, orbCount * 43);
+    g.drawArraysInstanced(g.TRIANGLE_STRIP, 0, 4, orbCount * ORB_PER);
     g.disable(g.BLEND);
   };
 
