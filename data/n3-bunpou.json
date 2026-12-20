@@ -28624,5 +28624,342 @@
       }
     ],
     "vocabAttribution": "Materi tambahan N3 Bunpou 38 (ungkapan lanjutan) — disusun untuk melengkapi coverage N3."
+  },
+  {
+    "bab": 39,
+    "level": "N3",
+    "title": "N3 Bunpou 39: Adverbia dan Ungkapan Penegasan",
+    "tips": "<b>Bab ini melengkapi materi N3 dengan adverbia dan ungkapan penegasan yang sering muncul dalam percakapan dan tulisan.</b><br><br>Pola yang dibahas: <b>さすが</b> (seperti diduga), <b>やはり／やっぱり</b> (tetap saja), <b>なお</b> (selain itu), <b>さらに</b> (lebih lanjut), <b>せめて</b> (setidaknya), <b>せっかく</b> (dengan susah payah), <b>わざわざ</b> (sampai repot-repot), dan <b>わざと</b> (sengaja).",
+    "grammar": [
+      {
+        "level": "N3",
+        "pattern": "さすが — seperti diduga; memang pantas; sesuai harapan",
+        "formula": "さすが + [Kata Benda／Kalimat] (＋だ／です).",
+        "meaning": "seperti diduga; memang pantas; sesuai harapan; as expected",
+        "explanation": "<b>さすが</b> dipakai untuk menyatakan bahwa sesuatu sesuai dengan reputasi, kemampuan, atau harapan yang ada. Sering dengan だ/です atau に.",
+        "nuance": "Ada kesan 'memang hebat' — pengakuan bahwa hasil sesuai dengan ekspektasi.",
+        "memo": "Bandingkan: やはり (tetap saja) menyatakan kesimpulan; さすが menyatakan pengakuan terhadap kemampuan/reputasi.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "やはり",
+            "diff": "やはり = tetap saja (kesimpulan); さすが = seperti diduga (pengakuan terhadap kemampuan)."
+          },
+          {
+            "with": "まさに",
+            "diff": "まさに = tepatnya/benar-benar (penegasan); さすが = seperti diduga (pengakuan)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan さすが untuk menyatakan kesimpulan biasa; gunakan やはり.",
+          "Jangan gunakan さすが tanpa konteks reputasi/kemampuan; ia selalu merujuk pada ekspektasi."
+        ],
+        "examples": [
+          {
+            "kanji": "さすが<ruby>先生<rt>せんせい</rt></ruby>だ。",
+            "id": "Memang pantas seorang guru (seperti diduga)."
+          },
+          {
+            "kanji": "さすがに<ruby>疲<rt>つか</rt></ruby>れた。",
+            "id": "Memang benar-benar lelah (wajar saja)."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "やはり／やっぱり — tetap saja; ternyata; seperti diduga",
+        "formula": "やはり／やっぱり + [Kalimat].",
+        "meaning": "tetap saja; ternyata; seperti diduga; after all",
+        "explanation": "<b>やはり／やっぱり</b> dipakai untuk menyatakan bahwa suatu hasil atau kesimpulan sesuai dengan dugaan awal. やっぱり lebih santai.",
+        "nuance": "Ada kesan 'ternyata memang' — konfirmasi dugaan awal.",
+        "memo": "やっぱり adalah bentuk santai dari やはり. Keduanya sama makna.",
+        "register": "やはり netral/formal; やっぱり percakapan.",
+        "compare": [
+          {
+            "with": "さすが",
+            "diff": "さすが = pengakuan terhadap kemampuan; やはり = konfirmasi dugaan."
+          },
+          {
+            "with": "やっぱり",
+            "diff": "やっぱり adalah bentuk santai dari やはり."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan やはり untuk menyatakan pengakuan terhadap kemampuan; gunakan さすが.",
+          "Jangan gunakan やっぱり dalam tulisan formal; gunakan やはり."
+        ],
+        "examples": [
+          {
+            "kanji": "やはり<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った。",
+            "id": "Ternyata hujan juga."
+          },
+          {
+            "kanji": "やっぱり<ruby>彼<rt>かれ</rt></ruby>は<ruby>来<rt>こ</rt></ruby>なかった。",
+            "id": "Tetap saja dia nggak datang."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "なお — selain itu; tambahan; lebih lanjut",
+        "formula": "なお + [Kalimat].",
+        "meaning": "selain itu; tambahan; lebih lanjut; furthermore",
+        "explanation": "<b>なお</b> dipakai untuk menambahkan informasi tambahan dalam tulisan formal. Sering di awal kalimat atau paragraf.",
+        "nuance": "Ada kesan 'selain itu' — penambahan informasi yang formal.",
+        "memo": "Bandingkan: さらに (lebih lanjut) bisa dipakai dalam percakapan; なお lebih formal.",
+        "register": "Formal; umum dalam tulisan dan pengumuman.",
+        "compare": [
+          {
+            "with": "さらに",
+            "diff": "さらに = lebih lanjut (umum); なお = selain itu (formal)."
+          },
+          {
+            "with": "また",
+            "diff": "また = juga/selain itu (netral); なお = selain itu (formal)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan なお dalam percakapan santai; gunakan また/さらに.",
+          "Jangan gunakan なお untuk menyatakan 'masih' (durasi); gunakan まだ."
+        ],
+        "examples": [
+          {
+            "kanji": "なお、<ruby>詳細<rt>しょうさい</rt></ruby>は<ruby>別紙<rt>べっし</rt></ruby>をご<ruby>覧<rt>らん</rt></ruby>ください。",
+            "id": "Selain itu, lihat detail di lampiran."
+          },
+          {
+            "kanji": "なお、<ruby>締切<rt>しめきり</rt></ruby>は<ruby>金曜日<rt>きんようび</rt></ruby>です。",
+            "id": "Selain itu, batas waktunya hari Jumat."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "さらに — lebih lanjut; tambahan; semakin",
+        "formula": "さらに + [Kalimat].",
+        "meaning": "lebih lanjut; tambahan; semakin; moreover",
+        "explanation": "<b>さらに</b> dipakai untuk menambahkan informasi atau menekankan peningkatan. Bisa di awal kalimat atau sebelum kata sifat/kata kerja.",
+        "nuance": "Ada kesan 'lebih dari itu' — penambahan atau peningkatan.",
+        "memo": "Bandingkan: なお (formal, penambahan); さらに (umum, bisa peningkatan).",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "なお",
+            "diff": "なお = selain itu (formal); さらに = lebih lanjut/semakin (umum)."
+          },
+          {
+            "with": "もっと",
+            "diff": "もっと = lebih (sederhana); さらに = lebih lanjut (lebih formal)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan さらに untuk 'masih' (durasi); gunakan まだ.",
+          "Jangan gunakan さらに di akhir kalimat; ia biasanya di awal atau sebelum predikat."
+        ],
+        "examples": [
+          {
+            "kanji": "さらに<ruby>詳<rt>くわ</rt></ruby>しく<ruby>説明<rt>せつめい</rt></ruby>します。",
+            "id": "Saya akan menjelaskan lebih lanjut."
+          },
+          {
+            "kanji": "さらに<ruby>難<rt>むずか</rt></ruby>しくなった。",
+            "id": "Semakin sulit."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "せめて — setidaknya; minimal; paling tidak",
+        "formula": "せめて + [Kalimat].",
+        "meaning": "setidaknya; minimal; paling tidak; at least",
+        "explanation": "<b>せめて</b> dipakai untuk menyatakan harapan minimal — 'kalau tidak bisa lebih, setidaknya ...'.",
+        "nuance": "Ada kesan 'minimal' — harapan yang diturunkan.",
+        "memo": "Bandingkan: 少なくとも (setidaknya, lebih formal); せめて (setidaknya, lebih percakapan).",
+        "register": "Percakapan; umum dalam dialog.",
+        "compare": [
+          {
+            "with": "少なくとも",
+            "diff": "少なくとも = setidaknya (formal); せめて = setidaknya (percakapan)."
+          },
+          {
+            "with": "せめてもの",
+            "diff": "せめてもの = setidaknya (sebagai kata benda, mis. 'setidaknya itu')."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan せめて untuk 'paling' (superlatif); gunakan 一番/最も.",
+          "Jangan gunakan せめて tanpa harapan/kontras; ia selalu menyiratkan 'kalau tidak bisa lebih'."
+        ],
+        "examples": [
+          {
+            "kanji": "せめて<ruby>今日<rt>きょう</rt></ruby>だけは<ruby>休<rt>やす</rt></ruby>みたい。",
+            "id": "Setidaknya hari ini saja mau istirahat."
+          },
+          {
+            "kanji": "せめて<ruby>名前<rt>なまえ</rt></ruby>だけでも<ruby>覚<rt>おぼ</rt></ruby>えて。",
+            "id": "Setidaknya ingat namanya saja."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "せっかく — dengan susah payah; sayang sekali (jika sia-sia)",
+        "formula": "せっかく + [Kalimat].",
+        "meaning": "dengan susah payah; sayang sekali (jika sia-sia); with great effort",
+        "explanation": "<b>せっかく</b> dipakai untuk menyatakan bahwa sesuatu dilakukan dengan susah payah, dan sering diikuti dengan penyesalan jika hasilnya sia-sia. Sering dengan のに/のに.",
+        "nuance": "Ada kesan 'sayang' — penyesalan jika usaha sia-sia.",
+        "memo": "Bandingkan: わざわざ (sampai repot-repot) menekankan usaha; せっかく menekankan penyesalan jika sia-sia.",
+        "register": "Percakapan; umum dalam dialog.",
+        "compare": [
+          {
+            "with": "わざわざ",
+            "diff": "わざわざ = sampai repot-repot (usahanya); せっかく = dengan susah payah + penyesalan jika sia-sia."
+          },
+          {
+            "with": "努力して",
+            "diff": "努力して = dengan berusaha; せっかく = dengan susah payah + nuansa penyesalan."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan せっかく tanpa nuansa penyesalan/sia-sia; gunakan わざわざ.",
+          "Jangan gunakan せっかく dalam tulisan formal; gunakan せっかく (tetap bisa, tapi kurang formal)."
+        ],
+        "examples": [
+          {
+            "kanji": "せっかく<ruby>来<rt>き</rt></ruby>たのに、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った。",
+            "id": "Sudah susah payah datang, tapi hujan."
+          },
+          {
+            "kanji": "せっかくの<ruby>休日<rt>きゅうじつ</rt></ruby>が<ruby>台無<rt>だいな</rt></ruby>しになった。",
+            "id": "Hari libur yang susah payah didapat jadi sia-sia."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "わざわざ — sampai repot-repot; sengaja (dengan usaha)",
+        "formula": "わざわざ + [Kata Kerja bentuk biasa].",
+        "meaning": "sampai repot-repot; sengaja (dengan usaha); going out of one's way",
+        "explanation": "<b>わざわざ</b> dipakai untuk menyatakan bahwa seseorang melakukan sesuatu dengan usaha ekstra atau repot-repot. Sering dengan くれた/てくれた untuk menyatakan terima kasih.",
+        "nuance": "Ada kesan 'sampai repot-repot' — penghargaan terhadap usaha.",
+        "memo": "Bandingkan: わざと (sengaja, bisa negatif) vs わざわざ (repot-repot, biasanya positif).",
+        "register": "Percakapan; umum dalam dialog.",
+        "compare": [
+          {
+            "with": "わざと",
+            "diff": "わざと = sengaja (bisa negatif); わざわざ = repot-repot (biasanya positif)."
+          },
+          {
+            "with": "せっかく",
+            "diff": "せっかく = susah payah + penyesalan; わざわざ = repot-repot + penghargaan."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan わざわざ untuk tindakan negatif/sengaja jahat; gunakan わざと.",
+          "Jangan gunakan わざわざ dalam tulisan formal; gunakan わざわざ (tetap bisa, tapi kurang formal)."
+        ],
+        "examples": [
+          {
+            "kanji": "わざわざ<ruby>来<rt>き</rt></ruby>てくれてありがとう。",
+            "id": "Terima kasih sudah repot-repot datang."
+          },
+          {
+            "kanji": "わざわざ<ruby>電話<rt>でんわ</rt></ruby>してくれた。",
+            "id": "Sampai repot-repot telepon."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "わざと — sengaja; dengan maksud",
+        "formula": "わざと + [Kata Kerja bentuk biasa].",
+        "meaning": "sengaja; dengan maksud; on purpose",
+        "explanation": "<b>わざと</b> dipakai untuk menyatakan bahwa tindakan dilakukan dengan sengaja. Bisa bermakna positif atau negatif tergantung konteks.",
+        "nuance": "Ada kesan 'sengaja' — tindakan yang disengaja, sering dengan konotasi negatif.",
+        "memo": "Bandingkan: つい (tanpa sengaja) adalah kebalikan dari わざと (sengaja).",
+        "register": "Percakapan; umum dalam dialog.",
+        "compare": [
+          {
+            "with": "つい",
+            "diff": "つい = tanpa sengaja (kebalikan dari わざと)."
+          },
+          {
+            "with": "故意に",
+            "diff": "故意に = dengan sengaja (formal/hukum); わざと = sengaja (percakapan)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan わざと untuk tindakan positif yang repot-repot; gunakan わざわざ.",
+          "Jangan gunakan わざと dalam tulisan formal; gunakan 故意に."
+        ],
+        "examples": [
+          {
+            "kanji": "わざと<ruby>落<rt>お</rt></ruby>とした。",
+            "id": "Sengaja menjatuhkan."
+          },
+          {
+            "kanji": "わざと<ruby>遅<rt>おく</rt></ruby>れた。",
+            "id": "Sengaja terlambat."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "kanji": "さすが",
+        "kana": "さすが",
+        "romaji": "sasuga",
+        "meaning": "seperti diduga; memang pantas"
+      },
+      {
+        "kanji": "やはり",
+        "kana": "やはり",
+        "romaji": "yahari",
+        "meaning": "tetap saja; ternyata"
+      },
+      {
+        "kanji": "やっぱり",
+        "kana": "やっぱり",
+        "romaji": "yappari",
+        "meaning": "tetap saja (santai)"
+      },
+      {
+        "kanji": "なお",
+        "kana": "なお",
+        "romaji": "nao",
+        "meaning": "selain itu; tambahan"
+      },
+      {
+        "kanji": "さらに",
+        "kana": "さらに",
+        "romaji": "sara ni",
+        "meaning": "lebih lanjut; semakin"
+      },
+      {
+        "kanji": "せめて",
+        "kana": "せめて",
+        "romaji": "semete",
+        "meaning": "setidaknya; minimal"
+      },
+      {
+        "kanji": "せっかく",
+        "kana": "せっかく",
+        "romaji": "sekkaku",
+        "meaning": "dengan susah payah"
+      },
+      {
+        "kanji": "わざわざ",
+        "kana": "わざわざ",
+        "romaji": "wazawaza",
+        "meaning": "sampai repot-repot"
+      },
+      {
+        "kanji": "わざと",
+        "kana": "わざと",
+        "romaji": "wazato",
+        "meaning": "sengaja"
+      }
+    ],
+    "vocabAttribution": "Materi tambahan N3 Bunpou 39 (adverbia dan ungkapan penegasan)."
   }
 ]

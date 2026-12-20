@@ -9165,6 +9165,94 @@
       "recognitionMarkers": [],
       "register": "Sopan (丁寧体)",
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b39-0",
+      "level": "N3",
+      "bab": 39,
+      "pattern": "さすが — seperti diduga; memang pantas; sesuai harapan",
+      "meaning": "seperti diduga; memang pantas; sesuai harapan; as expected",
+      "formula": "さすが + [Kata Benda／Kalimat] (＋だ／です).",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b39-1",
+      "level": "N3",
+      "bab": 39,
+      "pattern": "やはり／やっぱり — tetap saja; ternyata; seperti diduga",
+      "meaning": "tetap saja; ternyata; seperti diduga; after all",
+      "formula": "やはり／やっぱり + [Kalimat].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b39-2",
+      "level": "N3",
+      "bab": 39,
+      "pattern": "なお — selain itu; tambahan; lebih lanjut",
+      "meaning": "selain itu; tambahan; lebih lanjut; furthermore",
+      "formula": "なお + [Kalimat].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b39-3",
+      "level": "N3",
+      "bab": 39,
+      "pattern": "さらに — lebih lanjut; tambahan; semakin",
+      "meaning": "lebih lanjut; tambahan; semakin; moreover",
+      "formula": "さらに + [Kalimat].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b39-4",
+      "level": "N3",
+      "bab": 39,
+      "pattern": "せめて — setidaknya; minimal; paling tidak",
+      "meaning": "setidaknya; minimal; paling tidak; at least",
+      "formula": "せめて + [Kalimat].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b39-5",
+      "level": "N3",
+      "bab": 39,
+      "pattern": "せっかく — dengan susah payah; sayang sekali (jika sia-sia)",
+      "meaning": "dengan susah payah; sayang sekali (jika sia-sia); with great effort",
+      "formula": "せっかく + [Kalimat].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b39-6",
+      "level": "N3",
+      "bab": 39,
+      "pattern": "わざわざ — sampai repot-repot; sengaja (dengan usaha)",
+      "meaning": "sampai repot-repot; sengaja (dengan usaha); going out of one's way",
+      "formula": "わざわざ + [Kata Kerja bentuk biasa].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b39-7",
+      "level": "N3",
+      "bab": 39,
+      "pattern": "わざと — sengaja; dengan maksud",
+      "meaning": "sengaja; dengan maksud; on purpose",
+      "formula": "わざと + [Kata Kerja bentuk biasa].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     }
   ]
 }

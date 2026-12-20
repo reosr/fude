@@ -11067,14 +11067,14 @@
       "kana": "わざと",
       "meaning": "dengan sengaja",
       "level": "N3",
-      "bab": 7
+      "bab": 39
     },
     {
       "word": "わざわざ",
       "kana": "わざわざ",
       "meaning": "sengaja menyempatkan diri; sampai repot-repot",
       "level": "N3",
-      "bab": 7
+      "bab": 39
     },
     {
       "word": "一応",
@@ -22352,6 +22352,48 @@
       "meaning": "tanpa sengaja; baru saja",
       "level": "N3",
       "bab": 38
+    },
+    {
+      "word": "さすが",
+      "kana": "さすが",
+      "meaning": "seperti diduga; memang pantas",
+      "level": "N3",
+      "bab": 39
+    },
+    {
+      "word": "やはり",
+      "kana": "やはり",
+      "meaning": "tetap saja; ternyata",
+      "level": "N3",
+      "bab": 39
+    },
+    {
+      "word": "やっぱり",
+      "kana": "やっぱり",
+      "meaning": "tetap saja (santai)",
+      "level": "N3",
+      "bab": 39
+    },
+    {
+      "word": "さらに",
+      "kana": "さらに",
+      "meaning": "lebih lanjut; semakin",
+      "level": "N3",
+      "bab": 39
+    },
+    {
+      "word": "せめて",
+      "kana": "せめて",
+      "meaning": "setidaknya; minimal",
+      "level": "N3",
+      "bab": 39
+    },
+    {
+      "word": "せっかく",
+      "kana": "せっかく",
+      "meaning": "dengan susah payah",
+      "level": "N3",
+      "bab": 39
     }
   ]
 }
