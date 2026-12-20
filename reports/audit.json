@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:48:45.227Z",
+  "generatedAt": "2026-12-20T22:49:39.904Z",
   "status": "FAIL",
   "metrics": {
     "generatedExercisesGrammar0": 63,
@@ -47,7 +47,7 @@
         "sourceExamples": 226,
         "vocabularyEntries": 241,
         "romajiChecked": 241,
-        "romajiMismatches": 1,
+        "romajiMismatches": 0,
         "generatedExercises": 246,
         "statements": 176,
         "questions": 54,
@@ -212,7 +212,7 @@
         "sourceExamples": 0,
         "vocabularyEntries": 142,
         "romajiChecked": 142,
-        "romajiMismatches": 1,
+        "romajiMismatches": 0,
         "generatedExercises": 0,
         "statements": 0,
         "questions": 0,
@@ -305,7 +305,7 @@
   },
   "summary": {
     "errors": 409,
-    "warnings": 832
+    "warnings": 830
   },
   "issues": [
     {
@@ -1684,18 +1684,6 @@
       }
     },
     {
-      "severity": "WARNING",
-      "code": "VOCAB_ROMAJI_READING_MISMATCH",
-      "location": "N5 Bab 12 / パーティー",
-      "message": "Romaji tidak berubah menjadi bacaan kana yang sama dengan kolom kana.",
-      "details": {
-        "romaji": "pa-thii",
-        "kana": "パーティー",
-        "converted": "ぱーてぃい",
-        "expected": "ぱあてぃい"
-      }
-    },
-    {
       "severity": "ERROR",
       "code": "KANJI_MISSING_FURIGANA",
       "location": "N5 Bab 16 / pola 1 / contoh 5",
@@ -2464,18 +2452,6 @@
       "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
       "details": {
         "kanjiOutsideRuby": "がくてしょうがないので、少しみます。"
-      }
-    },
-    {
-      "severity": "WARNING",
-      "code": "VOCAB_ROMAJI_READING_MISMATCH",
-      "location": "N3 Bab 18 / 熱中する",
-      "message": "Romaji tidak berubah menjadi bacaan kana yang sama dengan kolom kana.",
-      "details": {
-        "romaji": "netchuu suru",
-        "kana": "ねっちゅうする",
-        "converted": "ねtちゅうする",
-        "expected": "ねっちゅうする"
       }
     },
     {
