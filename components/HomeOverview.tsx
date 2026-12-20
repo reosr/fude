@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { getProgress } from "../lib/progress";
 import LevelBadge from "./LevelBadge";
 import ProfilePicture from "./ProfilePicture";
@@ -44,6 +44,12 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [photoReady, setPhotoReady] = useState(false);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
+  // Animasi naik level: bar diisi sampai penuh dulu, baru di-reset ke 0 dan mengisi progres level baru.
+  const displayedInfoRef = useRef(levelInfo);
+  const latestInfoRef = useRef<ReturnType<typeof getLevelInfo> | null>(null);
+  const levelUpTimerRef = useRef<number | null>(null);
+  const firstXpSyncRef = useRef(true);
+  const [barInstant, setBarInstant] = useState(false);
   const rankStyle = useRankStyle(levelInfo.level);
   const shownExp = useCountUp(levelInfo.currentExp, barOn);
   const heroBg = "/images/themes/japanese-folklore/Kitsune Shrine Beneath a Dragon Sky.png";
@@ -93,7 +99,45 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
       setProfileReady(true);
       void refreshPhoto();
     };
-    const refreshXp = () => setLevelInfo(getLevelInfo(getFudeXp()));
+    const applyInfo = (info: ReturnType<typeof getLevelInfo>) => {
+      displayedInfoRef.current = info;
+      setLevelInfo(info);
+    };
+    const refreshXp = () => {
+      const next = getLevelInfo(getFudeXp());
+      // Sinkronisasi pertama (saat halaman dimuat): langsung tampil tanpa animasi naik level.
+      if (firstXpSyncRef.current) {
+        firstXpSyncRef.current = false;
+        applyInfo(next);
+        return;
+      }
+      // Masih animasi naik level: simpan nilai terbaru, terapkan setelah animasi selesai.
+      if (levelUpTimerRef.current !== null) {
+        latestInfoRef.current = next;
+        return;
+      }
+      const shown = displayedInfoRef.current;
+      if (next.level > shown.level) {
+        // 1) Isi bar sampai penuh pada level lama.
+        applyInfo({ ...shown, currentExp: shown.requiredExp, progressPercent: 100 });
+        levelUpTimerRef.current = window.setTimeout(() => {
+          const final = latestInfoRef.current ?? next;
+          latestInfoRef.current = null;
+          // 2) Reset bar ke 0 tanpa animasi mundur, lalu isi ke progres level baru.
+          setBarInstant(true);
+          applyInfo({ ...final, currentExp: 0, progressPercent: 0 });
+          window.requestAnimationFrame(() => {
+            window.requestAnimationFrame(() => {
+              setBarInstant(false);
+              applyInfo(final);
+              levelUpTimerRef.current = null;
+            });
+          });
+        }, 1050);
+      } else {
+        applyInfo(next);
+      }
+    };
     const refreshAll = () => {
       refreshProfile();
       refreshXp();
@@ -113,6 +157,10 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
       window.removeEventListener(XP_UPDATED_EVENT, refreshXp);
       window.removeEventListener("storage", refreshAll);
       window.clearTimeout(photoFallback);
+      if (levelUpTimerRef.current !== null) {
+        window.clearTimeout(levelUpTimerRef.current);
+        levelUpTimerRef.current = null;
+      }
     };
   }, []);
 
@@ -217,7 +265,10 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
               aria-valuenow={Math.round(levelInfo.progressPercent)}
             >
               <div
-                className="h-full rounded-full transition-[width] duration-1000 motion-reduce:transition-none"
+                className={
+                  "h-full rounded-full motion-reduce:transition-none " +
+                  (barInstant ? "transition-none" : "transition-[width] duration-1000")
+                }
                 style={{
                   width: `${barOn ? levelInfo.progressPercent : 0}%`,
                   background: `rgb(${rankStyle.color})`,
