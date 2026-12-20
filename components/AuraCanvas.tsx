@@ -961,14 +961,16 @@ void main(){
     float rad = max(r - 0.85, 0.0);
     float ang = atan(q.y, q.x);
     float lift = smoothstep(-0.3, 1.0, q.y);
-    float fl = 0.94 + 0.06 * sin(t * 8.0 + q.x * 3.0) + 0.04 * sin(t * 15.0 + q.y * 5.0);
+    float fl = 0.92 + 0.06 * sin(t * 8.0 + q.x * 3.0) + 0.04 * sin(t * 15.0 + q.y * 5.0) + 0.05 * sin(t * 3.1 + q.x * 1.3);
     float nAcc = 0.0;
     float wSum = 0.0;
     for (int k = 0; k < 3; k++) {
       float fk = float(k);
       float wk = 1.0 - 0.25 * fk;
       // Koordinat aliran bergerak naik. Sampel di posisi lebih tinggi = jejak waktu sebelumnya.
-      vec2 fp = vec2(q.x * 1.25, (q.y + fk * 0.17) * 0.62 - t * 1.7);
+      // embusan angin: api condong ke kiri-kanan makin kuat ke atas, supaya nyalanya meliuk dan tidak tegak kaku
+      float gust = sin(t * 0.9 + q.y * 1.4 + fk * 0.6) * 0.08 * lift;
+      vec2 fp = vec2((q.x + gust) * 1.25, (q.y + fk * 0.17) * 0.62 - t * 1.9);
       float sx = noise(fp * 1.3 + 3.1) - 0.5;
       float sy = noise(fp * 1.3 - 5.7) - 0.5;
       vec2 wp = vec2(fp.x * 3.4 + sx * (1.4 + 1.4 * lift), fp.y * 0.95 + sy * 0.6);
