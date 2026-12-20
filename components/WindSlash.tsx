@@ -574,6 +574,7 @@ function wsLoop(now: number) {
   wsRaf = wsRunners.size ? requestAnimationFrame(wsLoop) : 0;
 }
 
+console.log("[WindSlash] module loaded");
 export default function WindCyclone({
   tierIndex,
   colors,
