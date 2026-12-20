@@ -887,7 +887,7 @@
             "id": "Jam itu milik Tanaka."
           },
           {
-            "kanji": "その傘はミラーさんのです。",
+            "kanji": "その<ruby>傘<rt>かさ</rt></ruby>はミラーさんのです。",
             "id": "Payung itu milik Miller."
           },
           {
@@ -1612,7 +1612,7 @@
             "id": "Jam Jepang."
           },
           {
-            "kanji": "この<ruby>車<rt>くるま</rt></ruby>はどこの車ですか。",
+            "kanji": "この<ruby>車<rt>くるま</rt></ruby>はどこの<ruby>車<rt>くるま</rt></ruby>ですか。",
             "id": "Mobil ini buatan negara mana?"
           },
           {

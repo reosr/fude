@@ -1756,7 +1756,9 @@
         "imageUrl": "https://loremflickr.com/400/300/chicken"
       },
       {
-        "kanji":"パーティー","kana":"パーティー","romaji":"paathii",
+        "kanji": "パーティー",
+        "kana": "パーティー",
+        "romaji": "paathii",
         "meaning": "pesta",
         "imageQuery": "party",
         "imageUrl": "https://loremflickr.com/400/300/party"
@@ -4166,7 +4168,7 @@
             "id": "Saya pulang ke rumah, makan malam, lalu tidur."
           },
           {
-            "kanji": "毎朝、顔を <ruby>洗<rt>あら</rt></ruby>って、朝ご飯を <ruby>食<rt>た</rt></ruby>べて、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>顔<rt>かお</rt></ruby>を <ruby>洗<rt>あら</rt></ruby>って、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>を <ruby>食<rt>た</rt></ruby>べて、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Setiap pagi saya mencuci muka, sarapan, lalu pergi ke sekolah."
           },
           {
@@ -4174,7 +4176,7 @@
             "id": "Hari Minggu saya pergi ke perpustakaan, meminjam buku, lalu membacanya di rumah."
           },
           {
-            "kanji": "<ruby>家<rt>いえ</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>って、<ruby>手<rt>て</rt></ruby>を <ruby>洗<rt>あら</rt></ruby>って、晩ご飯を <ruby>食<rt>た</rt></ruby>べました。",
+            "kanji": "<ruby>家<rt>いえ</rt></ruby>へ <ruby>帰<rt>かえ</rt></ruby>って、<ruby>手<rt>て</rt></ruby>を <ruby>洗<rt>あら</rt></ruby>って、<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>を <ruby>食<rt>た</rt></ruby>べました。",
             "id": "Saya pulang ke rumah, mencuci tangan, lalu makan malam."
           }
         ],
@@ -4232,15 +4234,15 @@
             "id": "Saya tidur setelah mandi."
           },
           {
-            "kanji": "朝ご飯を <ruby>食<rt>た</rt></ruby>べてから、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+            "kanji": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>を <ruby>食<rt>た</rt></ruby>べてから、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Saya pergi ke sekolah setelah sarapan."
           },
           {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>に <ruby>着<rt>つ</rt></ruby>いてから、友達に <ruby>電話<rt>でんわ</rt></ruby>します。",
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>に <ruby>着<rt>つ</rt></ruby>いてから、<ruby>友達<rt>ともだち</rt></ruby>に <ruby>電話<rt>でんわ</rt></ruby>します。",
             "id": "Setelah tiba di stasiun, saya menelepon teman."
           },
           {
-            "kanji": "日本語を <ruby>勉強<rt>べんきょう</rt></ruby>してから、テレビを <ruby>見<rt>み</rt></ruby>ます。",
+            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>してから、テレビを <ruby>見<rt>み</rt></ruby>ます。",
             "id": "Saya menonton televisi setelah belajar bahasa Jepang."
           }
         ],
@@ -4379,7 +4381,7 @@
             "id": "Suara orang itu keras."
           },
           {
-            "kanji": "私の <ruby>姉<rt>あね</rt></ruby>は <ruby>髪<rt>かみ</rt></ruby>が <ruby>長<rt>なが</rt></ruby>いです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>の <ruby>姉<rt>あね</rt></ruby>は <ruby>髪<rt>かみ</rt></ruby>が <ruby>長<rt>なが</rt></ruby>いです。",
             "id": "Kakak perempuan saya rambutnya panjang."
           }
         ],
@@ -4442,7 +4444,7 @@
             "id": "Saya senang setelah menerima hadiah itu."
           },
           {
-            "kanji": "大きな <ruby>音<rt>おと</rt></ruby>を <ruby>聞<rt>き</rt></ruby>いて、びっくりしました。",
+            "kanji": "<ruby>大<rt>だい</rt></ruby>きな <ruby>音<rt>おと</rt></ruby>を <ruby>聞<rt>き</rt></ruby>いて、びっくりしました。",
             "id": "Saya terkejut setelah mendengar suara keras."
           },
           {
@@ -5269,11 +5271,11 @@
             "id": "Besok saya harus pergi ke rumah sakit."
           },
           {
-            "kanji": "毎朝 <ruby>六時<rt>ろくじ</rt></ruby>に <ruby>起<rt>お</rt></ruby>きなければなりません。",
+            "kanji": "<ruby>毎朝<rt>まいあさ</rt></ruby> <ruby>六時<rt>ろくじ</rt></ruby>に <ruby>起<rt>お</rt></ruby>きなければなりません。",
             "id": "Saya harus bangun pukul enam setiap pagi."
           },
           {
-            "kanji": "今日は <ruby>部屋<rt>へや</rt></ruby>を <ruby>掃除<rt>そうじ</rt></ruby>しなければなりません。",
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>部屋<rt>へや</rt></ruby>を <ruby>掃除<rt>そうじ</rt></ruby>しなければなりません。",
             "id": "Hari ini saya harus membersihkan kamar."
           },
           {
@@ -5335,11 +5337,11 @@
             "id": "Hari ini saya tidak perlu pergi ke sekolah."
           },
           {
-            "kanji": "今日は <ruby>制服<rt>せいふく</rt></ruby>を <ruby>着<rt>き</rt></ruby>なくても いいです。",
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>制服<rt>せいふく</rt></ruby>を <ruby>着<rt>き</rt></ruby>なくても いいです。",
             "id": "Hari ini tidak perlu memakai seragam."
           },
           {
-            "kanji": "休みの日は <ruby>会社<rt>かいしゃ</rt></ruby>へ <ruby>行<rt>い</rt></ruby>かなくても いいです。",
+            "kanji": "<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>は <ruby>会社<rt>かいしゃ</rt></ruby>へ <ruby>行<rt>い</rt></ruby>かなくても いいです。",
             "id": "Pada hari libur, saya tidak perlu pergi ke kantor."
           },
           {
@@ -5401,11 +5403,11 @@
             "id": "Kalau ikan, saya makan, tetapi kalau daging, saya tidak."
           },
           {
-            "kanji": "私は コーヒーは <ruby>飲<rt>の</rt></ruby>みますが、<ruby>紅茶<rt>こうちゃ</rt></ruby>は <ruby>飲<rt>の</rt></ruby>みません。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は コーヒーは <ruby>飲<rt>の</rt></ruby>みますが、<ruby>紅茶<rt>こうちゃ</rt></ruby>は <ruby>飲<rt>の</rt></ruby>みません。",
             "id": "Kalau kopi, saya minum, tetapi kalau teh hitam, saya tidak."
           },
           {
-            "kanji": "朝ご飯は <ruby>食<rt>た</rt></ruby>べましたが、昼ご飯は まだです。",
+            "kanji": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>は <ruby>食<rt>た</rt></ruby>べましたが、<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>は まだです。",
             "id": "Sarapan sudah saya makan, tetapi makan siang belum."
           },
           {
@@ -5533,7 +5535,7 @@
             "id": "Saya keluar rumah tanpa sarapan."
           },
           {
-            "kanji": "音楽を <ruby>聞<rt>き</rt></ruby>かないで、<ruby>勉強<rt>べんきょう</rt></ruby>しました。",
+            "kanji": "<ruby>音楽<rt>おんがく</rt></ruby>を <ruby>聞<rt>き</rt></ruby>かないで、<ruby>勉強<rt>べんきょう</rt></ruby>しました。",
             "id": "Saya belajar tanpa mendengarkan musik."
           },
           {
@@ -5541,7 +5543,7 @@
             "id": "Saya berjalan kaki sampai stasiun tanpa menggunakan mobil."
           },
           {
-            "kanji": "何も <ruby>食<rt>た</rt></ruby>べないで、出かけました。",
+            "kanji": "<ruby>何<rt>なに</rt></ruby>も <ruby>食<rt>た</rt></ruby>べないで、<ruby>出<rt>で</rt></ruby>かけました。",
             "id": "Saya pergi keluar tanpa makan apa pun."
           }
         ],
@@ -5952,7 +5954,7 @@
             "id": "Saya bisa menulis kanji. (V bentuk kamus + ことができます)"
           },
           {
-            "kanji": "私は 英語を <ruby>話<rt>はな</rt></ruby>すことが できます。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>英語<rt>えいご</rt></ruby>を <ruby>話<rt>はな</rt></ruby>すことが できます。",
             "id": "Saya bisa berbicara bahasa Inggris."
           },
           {
@@ -6083,7 +6085,7 @@
             "id": "Hobi saya adalah memasak."
           },
           {
-            "kanji": "私の <ruby>趣味<rt>しゅみ</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>を することです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>の <ruby>趣味<rt>しゅみ</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>を することです。",
             "id": "Hobi saya adalah memasak."
           },
           {
@@ -6149,15 +6151,15 @@
             "id": "Saya berangkat dari rumah tiga jam yang lalu. (durasi + 前に)"
           },
           {
-            "kanji": "出かける <ruby>前<rt>まえ</rt></ruby>に、窓を <ruby>閉<rt>し</rt></ruby>めます。",
+            "kanji": "<ruby>出<rt>で</rt></ruby>かける <ruby>前<rt>まえ</rt></ruby>に、<ruby>窓<rt>まど</rt></ruby>を <ruby>閉<rt>し</rt></ruby>めます。",
             "id": "Saya menutup jendela sebelum pergi keluar."
           },
           {
-            "kanji": "<ruby>授業<rt>じゅぎょう</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>に、宿題を します。",
+            "kanji": "<ruby>授業<rt>じゅぎょう</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>に、<ruby>宿題<rt>しゅくだい</rt></ruby>を します。",
             "id": "Saya mengerjakan PR sebelum pelajaran dimulai."
           },
           {
-            "kanji": "<ruby>三十分<rt>さんじゅっぷん</rt></ruby><ruby>前<rt>まえ</rt></ruby>に、家を 出ました。",
+            "kanji": "<ruby>三十分<rt>さんじゅっぷん</rt></ruby><ruby>前<rt>まえ</rt></ruby>に、<ruby>家<rt>いえ</rt></ruby>を <ruby>出<rt>で</rt></ruby>ました。",
             "id": "Saya berangkat dari rumah tiga puluh menit yang lalu."
           }
         ],
@@ -6695,7 +6697,7 @@
             "id": "Apakah kamu pernah makan sushi?"
           },
           {
-            "kanji": "私は 一度 <ruby>富士山<rt>ふじさん</rt></ruby>に <ruby>登<rt>のぼ</rt></ruby>ったことが あります。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>一度<rt>いちど</rt></ruby> <ruby>富士山<rt>ふじさん</rt></ruby>に <ruby>登<rt>のぼ</rt></ruby>ったことが あります。",
             "id": "Saya pernah mendaki Gunung Fuji satu kali."
           },
           {
@@ -6764,15 +6766,15 @@
             "id": "Saya melakukan hal-hal seperti mendengarkan musik dan berjalan-jalan."
           },
           {
-            "kanji": "日曜日は <ruby>掃除<rt>そうじ</rt></ruby>したり、<ruby>洗濯<rt>せんたく</rt></ruby>したり します。",
+            "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>は <ruby>掃除<rt>そうじ</rt></ruby>したり、<ruby>洗濯<rt>せんたく</rt></ruby>したり します。",
             "id": "Pada hari Minggu saya melakukan hal-hal seperti bersih-bersih dan mencuci pakaian."
           },
           {
-            "kanji": "夏休みに 海で <ruby>泳<rt>およ</rt></ruby>いだり、山に <ruby>登<rt>のぼ</rt></ruby>ったり しました。",
+            "kanji": "夏休みに <ruby>海<rt>うみ</rt></ruby>で <ruby>泳<rt>およ</rt></ruby>いだり、<ruby>山<rt>やま</rt></ruby>に <ruby>登<rt>のぼ</rt></ruby>ったり しました。",
             "id": "Saat liburan musim panas, saya melakukan hal-hal seperti berenang di laut dan mendaki gunung."
           },
           {
-            "kanji": "休みの日は 本を <ruby>読<rt>よ</rt></ruby>んだり、音楽を <ruby>聞<rt>き</rt></ruby>いたり します。",
+            "kanji": "<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>は <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>んだり、<ruby>音楽<rt>おんがく</rt></ruby>を <ruby>聞<rt>き</rt></ruby>いたり します。",
             "id": "Pada hari libur saya melakukan hal-hal seperti membaca buku dan mendengarkan musik."
           }
         ],
@@ -6837,7 +6839,7 @@
             "id": "Cuaca berangsur-angsur menjadi hangat."
           },
           {
-            "kanji": "最近、日が <ruby>長<rt>なが</rt></ruby>く なりました。",
+            "kanji": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>日<rt>ひ</rt></ruby>が <ruby>長<rt>なが</rt></ruby>く なりました。",
             "id": "Akhir-akhir ini, siang hari menjadi lebih panjang."
           },
           {
@@ -7352,7 +7354,7 @@
             "id": "Kemarin saya tidak makan apa pun. (たべませんでした→たべなかった)"
           },
           {
-            "kanji": "母は 毎朝、コーヒーを <ruby>飲<rt>の</rt></ruby>む。",
+            "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>毎朝<rt>まいあさ</rt></ruby>、コーヒーを <ruby>飲<rt>の</rt></ruby>む。",
             "id": "Ibu minum kopi setiap pagi. (nonlampau positif, bentuk biasa)"
           }
         ],
@@ -7481,7 +7483,7 @@
             "id": "Kota ini ramai. (nonlampau positif)"
           },
           {
-            "kanji": "今日は <ruby>暇<rt>ひま</rt></ruby>じゃない。",
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>暇<rt>ひま</rt></ruby>じゃない。",
             "id": "Hari ini tidak senggang. (nonlampau negatif)"
           },
           {
@@ -7547,11 +7549,11 @@
             "id": "Tanaka adalah karyawan perusahaan. (nonlampau positif)"
           },
           {
-            "kanji": "明日は <ruby>休<rt>やす</rt></ruby>みじゃない。",
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みじゃない。",
             "id": "Besok bukan hari libur. (nonlampau negatif)"
           },
           {
-            "kanji": "去年、私は <ruby>学生<rt>がくせい</rt></ruby>だった。",
+            "kanji": "<ruby>去年<rt>きょねん</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は <ruby>学生<rt>がくせい</rt></ruby>だった。",
             "id": "Tahun lalu saya adalah pelajar. (lampau positif)"
           }
         ],
@@ -7609,7 +7611,7 @@
             "id": "A: Kemarin libur? B: Tidak, kemarin bekerja."
           },
           {
-            "kanji": "A：週末、何を する？<br>B：家で 本を <ruby>読<rt>よ</rt></ruby>む。",
+            "kanji": "A：<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>何<rt>なに</rt></ruby>を する？<br>B：<ruby>家<rt>いえ</rt></ruby>で <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>む。",
             "id": "A: Akhir pekan mau melakukan apa? B: Membaca buku di rumah."
           },
           {
@@ -7617,7 +7619,7 @@
             "id": "A: Film ini menarik? B: Ya, menarik."
           },
           {
-            "kanji": "A：きのう、どこへ <ruby>行<rt>い</rt></ruby>った？<br>B：友達と デパートへ <ruby>行<rt>い</rt></ruby>った。",
+            "kanji": "A：きのう、どこへ <ruby>行<rt>い</rt></ruby>った？<br>B：<ruby>友達<rt>ともだち</rt></ruby>と デパートへ <ruby>行<rt>い</rt></ruby>った。",
             "id": "A: Kemarin pergi ke mana? B: Pergi ke department store bersama teman."
           }
         ],
@@ -7981,7 +7983,9 @@
         "imageUrl": "https://loremflickr.com/400/300/no"
       },
       {
-        "kanji":"サラリーマン","kana":"サラリーマン","romaji":"sarariiman",
+        "kanji": "サラリーマン",
+        "kana": "サラリーマン",
+        "romaji": "sarariiman",
         "meaning": "karyawan kantor; pekerja bergaji",
         "imageQuery": "office worker",
         "imageUrl": "https://loremflickr.com/400/300/office"

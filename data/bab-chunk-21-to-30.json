@@ -1753,7 +1753,7 @@
             "id": "Ketika sedang bersemangat/sehat, saya sering pergi bersama teman."
           },
           {
-            "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいとき、<ruby>昼<rt>ひる</rt></ruby>ご飯を <ruby>食<rt>た</rt></ruby>べません。",
+            "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいとき、<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>を <ruby>食<rt>た</rt></ruby>べません。",
             "id": "Ketika sibuk, saya tidak makan siang."
           }
         ],
@@ -3441,11 +3441,11 @@
             "id": "Sebenarnya ada permintaan kecil; bisakah Anda membantu saya?"
           },
           {
-            "kanji": "明日の会議について 聞きたいんですが、今 お時間が ありますか。",
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>について 聞きたいんですが、<ruby>今<rt>いま</rt></ruby> お<ruby>時間<rt>じかん</rt></ruby>が ありますか。",
             "id": "Saya ingin bertanya tentang rapat besok; apakah Anda punya waktu sekarang?"
           },
           {
-            "kanji": "駅へ 行きたいんですが、道を 教えてください。",
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>へ 行きたいんですが、<ruby>道<rt>みち</rt></ruby>を 教えてください。",
             "id": "Saya ingin pergi ke stasiun; tolong tunjukkan jalannya."
           }
         ],
@@ -3503,15 +3503,15 @@
             "id": "Saya merasa agak tidak enak badan."
           },
           {
-            "kanji": "A：どうしたんですか。<br>B：財布を なくしたんです。",
+            "kanji": "A：どうしたんですか。<br>B：<ruby>財布<rt>さいふ</rt></ruby>を なくしたんです。",
             "id": "A: Ada apa? B: Saya kehilangan dompet."
           },
           {
-            "kanji": "A：顔色が 悪いですね。どうしたんですか。<br>B：ちょっと 熱が あるんです。",
+            "kanji": "A：<ruby>顔色<rt>かおいろ</rt></ruby>が 悪いですね。どうしたんですか。<br>B：ちょっと <ruby>熱<rt>ねつ</rt></ruby>が あるんです。",
             "id": "A: Wajahmu terlihat pucat. Ada apa? B: Saya agak demam."
           },
           {
-            "kanji": "A：どうしたんですか。<br>B：約束の 時間を 間違えたんです。",
+            "kanji": "A：どうしたんですか。<br>B：<ruby>約束<rt>やくそく</rt></ruby>の <ruby>時間<rt>じかん</rt></ruby>を 間違えたんです。",
             "id": "A: Ada apa? B: Saya salah mengira waktu janji."
           }
         ],
@@ -3568,15 +3568,15 @@
             "id": "Bisakah Anda menuliskan nama di sini?"
           },
           {
-            "kanji": "すみません、窓を 開けていただけませんか。",
+            "kanji": "すみません、<ruby>窓<rt>まど</rt></ruby>を 開けていただけませんか。",
             "id": "Permisi, bisakah Anda membuka jendela?"
           },
           {
-            "kanji": "もう少し ゆっくり 話していただけませんか。",
+            "kanji": "もう少し ゆっくり <ruby>話<rt>はなし</rt></ruby>していただけませんか。",
             "id": "Bisakah Anda berbicara sedikit lebih pelan?"
           },
           {
-            "kanji": "この 書類を 見ていただけませんか。",
+            "kanji": "この <ruby>書類<rt>しょるい</rt></ruby>を <ruby>見<rt>み</rt></ruby>ていただけませんか。",
             "id": "Bisakah Anda memeriksa dokumen ini?"
           }
         ],
@@ -3634,15 +3634,15 @@
             "id": "Apa yang sebaiknya saya katakan kepada guru?"
           },
           {
-            "kanji": "どの 電車に 乗ったらいいですか。",
+            "kanji": "どの <ruby>電車<rt>でんしゃ</rt></ruby>に 乗ったらいいですか。",
             "id": "Sebaiknya saya naik kereta yang mana?"
           },
           {
-            "kanji": "この 言葉は どう 読んだらいいですか。",
+            "kanji": "この <ruby>言葉<rt>ことば</rt></ruby>は どう 読んだらいいですか。",
             "id": "Bagaimana sebaiknya saya membaca kata ini?"
           },
           {
-            "kanji": "週末は 何を したらいいですか。",
+            "kanji": "<ruby>週末<rt>しゅうまつ</rt></ruby>は <ruby>何<rt>なに</rt></ruby>を したらいいですか。",
             "id": "Apa yang sebaiknya saya lakukan pada akhir pekan?"
           }
         ],
@@ -3976,7 +3976,7 @@
             "id": "Di perpustakaan ini CD dapat didengarkan. (kesempatan/kemampuan: 聞ける)"
           },
           {
-            "kanji": "山の 上から 町の 明かりが 見えます。",
+            "kanji": "<ruby>山<rt>やま</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>から <ruby>町<rt>まち</rt></ruby>の 明かりが <ruby>見<rt>み</rt></ruby>えます。",
             "id": "Dari atas gunung, lampu-lampu kota terlihat."
           }
         ],
@@ -4039,11 +4039,11 @@
             "id": "Saya bisa berbahasa Jepang. (arti berbeda: memiliki kemampuan)"
           },
           {
-            "kanji": "大学の 近くに 大きな 図書館が できました。",
+            "kanji": "<ruby>大学<rt>だいがく</rt></ruby>の 近くに <ruby>大<rt>だい</rt></ruby>きな <ruby>図書館<rt>としょかん</rt></ruby>が できました。",
             "id": "Sebuah perpustakaan besar telah dibangun di dekat universitas."
           },
           {
-            "kanji": "この 駅の 前に 新しい カフェが できます。",
+            "kanji": "この <ruby>駅<rt>えき</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>に 新しい カフェが できます。",
             "id": "Sebuah kafe baru akan dibuka di depan stasiun ini."
           }
         ],
@@ -4104,11 +4104,11 @@
             "id": "Saya hanya bisa membaca sekitar seratus kanji."
           },
           {
-            "kanji": "財布には 五百円しか ありません。",
+            "kanji": "<ruby>財布<rt>さいふ</rt></ruby>には <ruby>五百円<rt>ごひゃくえん</rt></ruby>しか ありません。",
             "id": "Di dompet hanya ada 500 yen."
           },
           {
-            "kanji": "今日は 水しか 飲みませんでした。",
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>水<rt>みず</rt></ruby>しか 飲みませんでした。",
             "id": "Hari ini saya hanya minum air."
           }
         ],
@@ -4324,11 +4324,11 @@
             "id": "Saya kuliah sambil bekerja."
           },
           {
-            "kanji": "新聞を 読みながら、朝ご飯を 食べます。",
+            "kanji": "<ruby>新聞<rt>しんぶん</rt></ruby>を 読みながら、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>を 食べます。",
             "id": "Saya sarapan sambil membaca koran."
           },
           {
-            "kanji": "音楽を 聞きながら、部屋を 掃除します。",
+            "kanji": "<ruby>音楽<rt>おんがく</rt></ruby>を 聞きながら、<ruby>部屋<rt>へや</rt></ruby>を <ruby>掃除<rt>そうじ</rt></ruby>します。",
             "id": "Saya membersihkan kamar sambil mendengarkan musik."
           }
         ],
@@ -4460,7 +4460,7 @@
             "id": "Bahasa Jepang sulit, dan kanjinya juga banyak."
           },
           {
-            "kanji": "この 町は 静かだし、駅も 近いし、住みやすいです。",
+            "kanji": "この <ruby>町<rt>まち</rt></ruby>は 静かだし、<ruby>駅<rt>えき</rt></ruby>も 近いし、住みやすいです。",
             "id": "Kota ini tenang dan stasiunnya juga dekat, jadi nyaman untuk ditinggali."
           }
         ],
@@ -4519,15 +4519,15 @@
             "id": "Padahal hari Minggu, saya harus pergi ke kantor."
           },
           {
-            "kanji": "雨が 降っているのに、子供たちは 外で 遊んでいます。",
+            "kanji": "<ruby>雨<rt>あめ</rt></ruby>が 降っているのに、<ruby>子供<rt>こども</rt></ruby>たちは <ruby>外<rt>そと</rt></ruby>で 遊んでいます。",
             "id": "Padahal hujan sedang turun, anak-anak bermain di luar."
           },
           {
-            "kanji": "薬を 飲んだのに、熱が 下がりません。",
+            "kanji": "<ruby>薬<rt>くすり</rt></ruby>を 飲んだのに、<ruby>熱<rt>ねつ</rt></ruby>が <ruby>下<rt>した</rt></ruby>がりません。",
             "id": "Padahal sudah minum obat, demamnya tidak turun."
           },
           {
-            "kanji": "彼は 若いのに、経験が 豊富です。",
+            "kanji": "<ruby>彼<rt>かれ</rt></ruby>は 若いのに、<ruby>経験<rt>けいけん</rt></ruby>が <ruby>豊富<rt>ほうふ</rt></ruby>です。",
             "id": "Padahal masih muda, pengalamannya banyak."
           }
         ],
@@ -4788,15 +4788,15 @@
             "id": "Lampunya mati. Televisinya menyala."
           },
           {
-            "kanji": "この 店は 閉まっていますが、隣の 店は 開いています。",
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は 閉まっていますが、<ruby>隣<rt>となり</rt></ruby>の <ruby>店<rt>みせ</rt></ruby>は 開いています。",
             "id": "Toko ini tutup, tetapi toko sebelah buka."
           },
           {
-            "kanji": "電車は 止まっています。バスは 動いています。",
+            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>は 止まっています。バスは 動いています。",
             "id": "Kereta sedang berhenti. Bus sedang berjalan."
           },
           {
-            "kanji": "この ドアは 閉まっています。あの 窓は 開いています。",
+            "kanji": "この ドアは 閉まっています。あの <ruby>窓<rt>まど</rt></ruby>は 開いています。",
             "id": "Pintu ini tertutup. Jendela itu terbuka."
           }
         ],
@@ -4857,11 +4857,11 @@
             "id": "Saya sudah menyelesaikan pekerjaan lebih awal."
           },
           {
-            "kanji": "レポートを 今日中に 書いてしまいます。",
+            "kanji": "レポートを <ruby>今日中<rt>きょうじゅう</rt></ruby>に 書いてしまいます。",
             "id": "Saya akan menyelesaikan laporan hari ini."
           },
           {
-            "kanji": "部屋を きれいに 掃除してしまいました。",
+            "kanji": "<ruby>部屋<rt>へや</rt></ruby>を きれいに <ruby>掃除<rt>そうじ</rt></ruby>してしまいました。",
             "id": "Saya sudah menyelesaikan bersih-bersih kamar."
           }
         ],
@@ -4992,11 +4992,11 @@
             "id": "Seseorang menutup jendela. Jendelanya tertutup. (閉める／閉まる)"
           },
           {
-            "kanji": "母が ドアを 閉めました。ドアが 閉まりました。",
+            "kanji": "<ruby>母<rt>はは</rt></ruby>が ドアを 閉めました。ドアが 閉まりました。",
             "id": "Ibu menutup pintu. Pintunya tertutup. (閉める／閉まる)"
           },
           {
-            "kanji": "だれかが 電気を つけました。電気が つきました。",
+            "kanji": "だれかが <ruby>電気<rt>でんき</rt></ruby>を つけました。<ruby>電気<rt>でんき</rt></ruby>が つきました。",
             "id": "Seseorang menyalakan lampu. Lampunya menyala. (つける／つく)"
           }
         ],
@@ -5211,11 +5211,11 @@
             "id": "Payung sudah disiapkan di pintu masuk."
           },
           {
-            "kanji": "黒板に 今日の 予定が 書いてあります。",
+            "kanji": "<ruby>黒板<rt>こくばん</rt></ruby>に <ruby>今日<rt>きょう</rt></ruby>の <ruby>予定<rt>よてい</rt></ruby>が 書いてあります。",
             "id": "Jadwal hari ini sudah tertulis di papan tulis."
           },
           {
-            "kanji": "机の 上に 会議の 資料が 置いてあります。",
+            "kanji": "<ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>資料<rt>しりょう</rt></ruby>が 置いてあります。",
             "id": "Dokumen rapat sudah diletakkan di atas meja."
           }
         ],
@@ -5273,15 +5273,15 @@
             "id": "Namanya sudah tertulis di sini."
           },
           {
-            "kanji": "部屋の 電気は 消してあります。",
+            "kanji": "<ruby>部屋<rt>へや</rt></ruby>の <ruby>電気<rt>でんき</rt></ruby>は 消してあります。",
             "id": "Lampu kamar sudah dimatikan."
           },
           {
-            "kanji": "会議の 資料は もう 印刷してあります。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の <ruby>資料<rt>しりょう</rt></ruby>は もう <ruby>印刷<rt>いんさつ</rt></ruby>してあります。",
             "id": "Dokumen rapat sudah dicetak."
           },
           {
-            "kanji": "入口に 案内が 貼ってあります。",
+            "kanji": "<ruby>入口<rt>いりぐち</rt></ruby>に <ruby>案内<rt>あんない</rt></ruby>が 貼ってあります。",
             "id": "Petunjuk sudah ditempel di pintu masuk."
           }
         ],
@@ -5412,11 +5412,11 @@
             "id": "Bolehkah lampunya dibiarkan menyala?"
           },
           {
-            "kanji": "窓は 開けておいてください。",
+            "kanji": "<ruby>窓<rt>まど</rt></ruby>は 開けておいてください。",
             "id": "Tolong biarkan jendelanya tetap terbuka."
           },
           {
-            "kanji": "この 箱は 後で 使いますから、そのままに しておいてください。",
+            "kanji": "この <ruby>箱<rt>はこ</rt></ruby>は <ruby>後<rt>のち</rt></ruby>で 使いますから、そのままに しておいてください。",
             "id": "Kotak ini akan dipakai nanti, jadi tolong biarkan seperti itu."
           }
         ],
@@ -5474,15 +5474,15 @@
             "id": "Tanaka belum datang."
           },
           {
-            "kanji": "電車は まだ 来ていません。",
+            "kanji": "<ruby>電車<rt>でんしゃ</rt></ruby>は まだ <ruby>来<rt>らい</rt></ruby>ていません。",
             "id": "Kereta belum datang."
           },
           {
-            "kanji": "今日は まだ 昼ご飯を 食べていません。",
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は まだ <ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>めし</rt></ruby>を 食べていません。",
             "id": "Hari ini saya belum makan siang."
           },
           {
-            "kanji": "仕事は まだ 終わっていません。",
+            "kanji": "<ruby>仕事<rt>しごと</rt></ruby>は まだ 終わっていません。",
             "id": "Pekerjaan masih belum selesai."
           }
         ],
