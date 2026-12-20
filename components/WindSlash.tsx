@@ -26,6 +26,12 @@ import { getRenderScale } from "@/lib/device-tier";
  *                bersilang), lengkap dengan kilatan ujung, kabut sisi belakang, dan garis angin sejajar.
  *   3) IMPACT  : tepi avatar berkilat, cincin mengembang melampaui ukuran normal, lalu gelombang kejut.
  *   Tambahan: percikan debu es terlepas dari ekor cincin; ekor cincin bergeser ke warna aksen.
+ * UPGRADE v3: sabetan, charge, dan benturan dipertahankan; sisanya diganti:
+ *   - Cincin giroskop -> pita angin yang memuntir 3D (lebar berubah, tepi terang, isi berserat mengalir).
+ *   - Garis spiral -> dua lapis (cepat/tipis dan lambat/redup) dengan ujung terang, ekor memanjang saat hembusan.
+ *   - Gelombang kejut -> muka gelombang pecah jadi busur udara + garis kecepatan radial ke dalam.
+ *   - Pecahan belah ketupat -> bulan sabit mini (selaras dengan bentuk sabetan).
+ *   - Pendar tepi -> tiga sorot angin berputar (tanpa sambungan di sudut +-pi).
  * Cahaya dijumlahkan lalu di-tone-map (1 - exp) supaya inti panas memutih mulus.
  *
  * Kanvas menutupi 260% bingkai supaya lintasan tidak terpotong. Mati untuk pengguna
@@ -112,7 +118,7 @@ float vnp(vec2 p, float per) {
   return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
 }
 
-/** Satu cincin udara: elips miring dengan kepala komet, ekor, dan tiga untai anyaman. */
+/** Satu pita udara: elips miring yang memuntir 3D, tepi terang, isi berserat, kepala komet, percikan. */
 void ring(vec2 p, float r, vec4 A, vec4 B, vec4 C, inout vec3 col) {
   float br = B.z;
   if (br <= 0.001) return;
@@ -126,39 +132,43 @@ void ring(vec2 p, float r, vec4 A, vec4 B, vec4 C, inout vec3 col) {
   float Y = dot(p, wv) / (R * c);
   float rho = max(sqrt(X * X + Y * Y), 1e-3);
   float ct = X / rho, st = Y / rho;
-  // Jarak ke elips (pendekatan orde pertama lewat gradien rho).
   float gm = sqrt(ct * ct + (st * st) / (c * c)) / R;
   float d = (rho - 1.0) / gm;
   if (abs(d) > 0.5) return;
 
   float th = atan(Y, X);
-  float fr = clamp(st * fs, -1.0, 1.0);         // > 0 = sisi depan
-  float dep = 1.0 + 0.30 * fr;                  // sisi depan lebih tebal
+  float fr = clamp(st * fs, -1.0, 1.0);
+  float dep = 1.0 + 0.30 * fr;
 
-  // Posisi relatif terhadap kepala, searah putaran.
   float dth = sg * (th - thH);
   dth = mod(dth + 3.14159265, 6.2831853) - 3.14159265;
   float bh = min(dth, 0.0);
   float ah = max(dth, 0.0);
   float trail = exp(bh / Lt) * exp(-ah / 0.07);
-  float w = w0 * dep * (1.0 + 1.4 * g2(dth / 0.18));
 
-  // Tiga untai udara yang dianyam, mengalir sepanjang cincin.
-  float n1 = vnp(vec2(th * 7.639 - sg * uTime * 3.0 + seed * 7.0, 0.7 * d / w0 + seed), 48.0);
-  float n2 = vnp(vec2(th * 10.186 - sg * uTime * 4.2 + seed * 3.0, 5.0 + seed), 64.0);
-  float n3 = vnp(vec2(th * 12.732 - sg * uTime * 3.6 + seed * 5.0, 9.0 + seed), 80.0);
-  float s0 = g2(d / w);
-  float s1 = g2((d - 1.5 * w) / (w * 0.8)) * (0.35 + 0.65 * n2);
-  float s2 = g2((d + 1.5 * w) / (w * 0.8)) * (0.35 + 0.65 * n3);
-  float halo = g2(d / (w * 4.5));
-  float prof = s0 * (0.75 + 0.5 * n1) + 0.5 * (s1 + s2) + 0.28 * halo;
+  // Puntiran pita: gelombang lebar merambat sepanjang cincin (tipis saat menyamping, lebar saat menghadap).
+  float tw = 0.5 + 0.5 * cos(th * 2.0 - sg * uTime * 1.3 + seed * 5.0);
+  float wr = w0 * dep * (1.1 + 3.0 * tw) * (0.30 + 0.70 * sqrt(trail)) * (1.0 + g2(dth / 0.2));
+  wr = max(wr, 0.012);
+  float ad = abs(d);
+
+  // Isi pita: serat udara yang mengalir memanjang.
+  float f1 = vnp(vec2(th * 11.45916 - sg * uTime * 3.4 + seed * 7.0, d / wr * 2.2 + seed), 72.0);
+  float f2 = vnp(vec2(th * 19.09859 - sg * uTime * 5.2 + seed * 3.0, d / wr * 4.5 + 5.0 + seed), 120.0);
+  float fiber = 0.25 + 0.95 * (0.6 * f1 + 0.4 * f2);
+  float fill = (1.0 - smoothstep(wr * 0.55, wr, ad)) * fiber;
+  float esig = max(w0 * 0.45, uPx * 1.1);
+  float edge = g2((ad - wr * 0.92) / esig) * (0.55 + 0.45 * tw);
+  float core = g2(d / max(w0 * 0.55, uPx * 1.1)) * 0.6;
+  float halo = g2(d / (wr * 2.5 + 0.02));
+  float prof = fill * 0.55 + edge + core * 0.5 + 0.22 * halo;
   float I = prof * (0.16 + trail);
 
-  // Kepala komet: titik panas + pendar memanjang.
-  float head = g2(dth * R * 0.8 / 0.11) * g2(d / (w * 2.4)) * 2.2
-             + g2(dth * R / 0.4) * g2(d / (w * 7.0)) * 0.5;
+  // Kepala komet.
+  float head = g2(dth * R * 0.8 / 0.11) * g2(d / (wr * 1.8)) * 2.2
+             + g2(dth * R / 0.4) * g2(d / (wr * 5.0)) * 0.5;
 
-  // Percikan debu es yang terlepas dari ekor cincin.
+  // Percikan debu es yang terlepas dari ekor.
   float tc = th / 6.2831853 * 72.0;
   float ci = floor(tc);
   float sk1 = h21(vec2(ci, seed + 2.0));
@@ -172,7 +182,6 @@ void ring(vec2 p, float r, vec4 A, vec4 B, vec4 C, inout vec3 col) {
   float spLife = sin(lt * 3.14159265);
   sp *= spLife * spLife * exp(bh / (Lt * 0.6));
 
-  // Kedalaman: sisi belakang meredup dan tersembunyi di balik foto.
   float vis = mix(0.5 * smoothstep(0.98, 1.05, r), 1.0, smoothstep(-0.2, 0.2, fr));
   float tailK = 1.0 - exp(bh / (Lt * 0.8));
   vec3 tint = mix(mix(uC1, uC3, hue), uC2, 0.15 + 0.55 * tailK);
@@ -229,24 +238,28 @@ void main() {
   float gust = uMisc.y;
   vec3 col = vec3(0.0);
 
-  // --- Garis angin spiral yang menyembur keluar dari avatar ---
-  {
-    float NB = 56.0;
-    float a2 = ang - 0.55 * log(max(r, 0.3));
+  // --- Garis angin yang menyembur keluar: dua lapis, ujung terang, ekor memanjang saat hembusan ---
+  for (int L = 0; L < 2; L++) {
+    float fL = float(L);
+    float NB = L == 0 ? 56.0 : 34.0;
+    float twL = L == 0 ? 0.55 : -0.40;
+    float a2 = ang - twL * log(max(r, 0.3));
     float af = a2 / 6.2831853 * NB;
-    float bid = floor(af);
+    float bid = floor(af) + fL * 31.0;
     float lf = fract(af) - 0.5;
     float hA = h21(vec2(bid, 1.7));
     float hB = h21(vec2(bid, 4.3));
     float hC = h21(vec2(bid, 8.1));
-    float rh = 1.15 + mod(flow * (0.8 + 1.4 * hA) + hC * 3.0, 2.2);
-    float Ls = 0.25 + 0.55 * hB;
-    float lw = max(0.010 + 0.012 * hA, uPx * 1.2);
+    float spd = L == 0 ? 0.8 + 1.4 * hA : 0.45 + 0.8 * hA;
+    float rh = 1.15 + mod(flow * spd + hC * 3.0, 2.2 + 0.6 * fL);
+    float Ls = (0.25 + 0.55 * hB) * (1.0 + 1.2 * gust) * (1.0 + 0.4 * fL);
+    float lw = max((0.010 + 0.012 * hA) * (1.0 - 0.3 * fL), uPx * 1.2);
     float perpD = (lf - (hB - 0.5) * 0.5) * (6.2831853 / NB) * r;
-    float seg = exp(-max(rh - r, 0.0) / Ls) * (1.0 - smoothstep(rh - 0.04, rh, r))
-              * smoothstep(1.08, 1.25, r) * (1.0 - smoothstep(2.0, 2.6, r));
-    float lineI = g2(perpD / lw) * seg * step(0.3, hC);
-    col += mix(uC1, vec3(1.0), 0.55) * lineI * (0.15 + 0.85 * gust) * 0.9 * uTune.z;
+    float zone = smoothstep(1.08, 1.25, r) * (1.0 - smoothstep(2.0, 2.6, r));
+    float seg = exp(-max(rh - r, 0.0) / Ls) * (1.0 - smoothstep(rh - 0.04, rh, r)) * zone;
+    float tipG = g2((r - rh + 0.02) / 0.035) * g2(perpD / (lw * 1.8)) * 1.2 * zone;
+    float lineI = (g2(perpD / lw) * seg + tipG) * step(0.3, hC);
+    col += mix(uC1, vec3(1.0), 0.55 + 0.2 * fL) * lineI * (0.15 + 0.85 * gust) * 0.9 * (L == 0 ? 1.0 : 0.6) * uTune.z;
   }
 
   // --- CHARGE: garis angin tersedot ke tepi avatar sebelum hembusan ---
@@ -271,11 +284,21 @@ void main() {
     col += mix(uC1, vec3(1.0), 0.3) * g2((r - 1.07) / 0.03) * charge * charge * 0.7 * uTune.z;
   }
 
-  // --- Aura tepi avatar: pendar yang mengalir mengitari lingkaran ---
+  // --- Aura tepi avatar: pendar + tiga sorot angin berputar ---
   {
-    float rimN = 0.6 + 0.8 * vn(vec2(ang * 9.0 - uTime * 2.0, r * 3.0));
-    col += mix(uC1, vec3(1.0), 0.4) * g2((r - 1.07) / 0.035) * (0.22 + 0.6 * gust + 2.0 * uMisc.w) * rimN * uTune.z;
+    float rimN = 0.6 + 0.8 * vnp(vec2(ang / 6.2831853 * 24.0 - uTime * 0.5, r * 3.0), 24.0);
+    float act = 0.22 + 0.6 * gust + 2.0 * uMisc.w;
+    col += mix(uC1, vec3(1.0), 0.4) * g2((r - 1.07) / 0.035) * act * rimN * uTune.z;
     col += uC1 * g2((r - 1.07) / 0.16) * (0.10 + 0.30 * gust) * uTune.z;
+    for (int k = 0; k < 3; k++) {
+      float fk = float(k);
+      float sgn = k == 1 ? -1.0 : 1.0;
+      float a0 = flow * (0.9 + 0.35 * fk) * sgn * 0.8 + fk * 2.094;
+      float behind = mod((a0 - ang) * sgn, 6.2831853);
+      float tailR = exp(-behind * 2.6) + exp(-behind * behind * 700.0) * 1.6;
+      float band = g2((r - 1.07 - 0.012 * fk) / (0.030 + 0.010 * fk));
+      col += mix(mix(uC2, vec3(1.0), 0.5), uC1, fk * 0.25) * tailR * band * (0.35 + 0.6 * gust + 0.6 * uMisc.z) * uTune.z;
+    }
   }
 
   // --- Cincin orbit ---
@@ -292,12 +315,11 @@ void main() {
     if (dot(dd, dd) > 0.25) continue;
     float cs = cos(a.z), sn = sin(a.z);
     vec2 q = vec2(cs * dd.x + sn * dd.y, -sn * dd.x + cs * dd.y);
-    float L = a.w;
-    float Wd = a.w * 0.28;
-    float sh = abs(q.x) / L + abs(q.y) / Wd - 1.0;      // belah ketupat memanjang searah gerak
-    float body = 1.0 - smoothstep(-0.05, 0.25, sh);
-    float glow = g2(sh / 1.6) * 0.5;
-    float tr = exp(-max(-q.x, 0.0) / (L * 2.2)) * g2(q.y / (Wd * 0.7)) * step(0.0, -q.x) * 0.6;
+    float L = a.w * 1.15;
+    float sd = max(length(q) - L, -(length(q + vec2(L * 0.42, 0.0)) - L * 0.90));
+    float body = 1.0 - smoothstep(-uPx, uPx * 1.5, sd);
+    float glow = exp(-max(sd, 0.0) / (L * 0.55)) * 0.45;
+    float tr = exp(-max(-q.x, 0.0) / (L * 2.6)) * g2(q.y / (L * 0.16)) * step(0.0, -q.x) * 0.6;
     vec3 sc = mix(uC1, uC3, b.y);
     col += (mix(sc, vec3(1.0), 0.75) * body * 1.4 + sc * (glow + tr)) * b.x * uTune.w;
   }
@@ -306,14 +328,21 @@ void main() {
   slashFx(p, uSlash[0], col);
   slashFx(p, uSlash[1], col);
 
-  // --- Gelombang kejut dari tepi avatar ---
+  // --- Gelombang kejut: muka gelombang pecah jadi busur udara + garis kecepatan ke dalam ---
   for (int k = 0; k < 2; k++) {
     vec4 pz = uPulse[k];
     if (pz.y <= 0.002) continue;
-    float wob = r + 0.015 * sin(ang * 5.0 + uTime * 3.0 + float(k) * 2.0);
-    float ringP = g2((wob - pz.x) / pz.z);
+    float fk = float(k);
+    float wob = r + 0.015 * sin(ang * 5.0 + uTime * 3.0 + fk * 2.0);
+    float fragN = vnp(vec2(ang / 6.2831853 * 40.0 + fk * 3.0 - uTime * 0.6, pz.x * 6.0), 40.0);
+    float arcs = 0.35 + 0.95 * smoothstep(0.30, 0.62, fragN);
+    float front = g2((wob - pz.x) / pz.z) * arcs;
+    float outer = g2((wob - pz.x - pz.z * 2.2) / (pz.z * 1.6)) * 0.25;
+    float spokeN = vnp(vec2(ang / 6.2831853 * 90.0 + fk * 7.0, r * 2.0), 90.0);
+    float spokes = smoothstep(0.62, 0.90, spokeN) * exp(-max(pz.x - r, 0.0) / 0.28) * step(r, pz.x) * smoothstep(1.0, 1.2, r);
     float tailP = exp(-max(pz.x - r, 0.0) / 0.35) * step(r, pz.x) * smoothstep(1.0, 1.2, r);
-    col += mix(uC1, vec3(1.0), 0.5) * (ringP * 1.2 + tailP * 0.35) * pz.y * uTune.z;
+    col += mix(uC1, vec3(1.0), 0.55) * (front * 1.3 + outer + tailP * 0.28) * pz.y * uTune.z;
+    col += mix(uC2, vec3(1.0), 0.35) * spokes * 0.8 * pz.y * uTune.z;
   }
 
   float edgeFade = 1.0 - smoothstep(2.30, 2.58, max(abs(p.x), abs(p.y)));
@@ -569,7 +598,7 @@ export default function WindCyclone({
           SH0[idx] = x;
           SH0[idx + 1] = y;
           SH0[idx + 2] = Math.atan2(ty, tx);
-          SH0[idx + 3] = (0.1 + 0.025 * (s % 2)) * (0.85 + 0.3 * Math.max(0, fr));
+          SH0[idx + 3] = (0.12 + 0.03 * (s % 2)) * (0.85 + 0.3 * Math.max(0, fr));
           SH1[idx] = alpha;
           SH1[idx + 1] = (rg.hue + s * 0.13) % 1;
           SH1[idx + 2] = 0;
