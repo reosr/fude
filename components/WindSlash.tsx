@@ -586,6 +586,7 @@ export default function WindCyclone({
 }) {
   const wrapRef = useRef<HTMLSpanElement>(null);
   const cvRef = useRef<HTMLCanvasElement>(null);
+  console.log("[WindSlash] render, compact=", compact);
 
   useEffect(() => {
     console.log("[WindSlash] useEffect entered, compact=", compact);
