@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:00:45.795Z",
+  "generatedAt": "2026-12-20T23:03:39.367Z",
   "status": "FAIL",
   "metrics": {
     "generatedExercisesGrammar0": 63,
@@ -304,7 +304,7 @@
     "uniqueCollisionGroups": 20
   },
   "summary": {
-    "errors": 332,
+    "errors": 331,
     "warnings": 830
   },
   "issues": [
@@ -320,12 +320,6 @@
           "N3-37"
         ]
       }
-    },
-    {
-      "severity": "ERROR",
-      "code": "MISSING_GRAMMAR_FORMULA",
-      "location": "N5 Bab 14",
-      "message": "Formula kosong untuk Bentuk て（て形） — Fungsi dan pembentukan."
     },
     {
       "severity": "ERROR",
