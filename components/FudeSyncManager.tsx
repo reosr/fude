@@ -156,7 +156,13 @@ export default function FudeSyncManager() {
               startRealtimeChannel(user.id);
             }
           } catch (error) {
-            console.error("Sinkronisasi otomatis Fude gagal:", error);
+            // Gagal jaringan (mis. ekstensi browser memblokir fetch) cukup dicatat, bukan error fatal.
+            const message = error instanceof Error ? error.message : String(error);
+            if (/failed to fetch|networkerror|load failed/i.test(message)) {
+              console.warn("Sinkronisasi otomatis Fude tertunda: koneksi ke akun gagal.", message);
+            } else {
+              console.error("Sinkronisasi otomatis Fude gagal:", error);
+            }
           }
         })();
       }, delay);
@@ -171,18 +177,23 @@ export default function FudeSyncManager() {
     }
 
     function handleAccountBound() {
-      void supabase.auth.getUser().then(({ data, error }) => {
-        if (
-          !mounted ||
-          error ||
-          !data.user ||
-          getFudeSyncAccount() !== data.user.id
-        ) {
-          return;
-        }
+      void supabase.auth
+        .getUser()
+        .then(({ data, error }) => {
+          if (
+            !mounted ||
+            error ||
+            !data.user ||
+            getFudeSyncAccount() !== data.user.id
+          ) {
+            return;
+          }
 
-        startRealtimeChannel(data.user.id);
-      });
+          startRealtimeChannel(data.user.id);
+        })
+        .catch((error) => {
+          console.warn("Gagal memeriksa akun setelah terhubung:", error);
+        });
     }
 
     function handleOnline() {

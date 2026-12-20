@@ -407,6 +407,9 @@ export default function HomeGacha() {
   const rewardsRef = useRef<GachaReward[]>([]);
   const rollIdRef = useRef("");
   const burstedRef = useRef(false);
+  // XP dari XP Scroll ditunda: baru diberikan saat daftar hadiah ditutup dan kembali ke beranda,
+  // supaya animasi naik level muncul di depan pengguna.
+  const pendingXpRef = useRef<{ id: string; xp: number }[]>([]);
 
   useModalLock(phase !== "idle");
 
@@ -557,7 +560,10 @@ export default function HomeGacha() {
       if (item.kind === "frame") {
         markGachaFrameOwned(item.side, item.tier);
       } else {
-        awardXpOnce(`gacha-xp-scroll:${item.size}:${rollIdRef.current}:${index}`, item.xp);
+        pendingXpRef.current.push({
+          id: `gacha-xp-scroll:${item.size}:${rollIdRef.current}:${index}`,
+          xp: item.xp,
+        });
       }
     });
     return true;
@@ -576,6 +582,10 @@ export default function HomeGacha() {
   }, [phase, revealIndex, grantRewards]);
 
   const resetToIdle = useCallback(() => {
+    // Berikan XP yang tertunda tepat saat gacha ditutup, jadi animasi unlock level tampil di beranda.
+    const pendingXp = pendingXpRef.current;
+    pendingXpRef.current = [];
+    pendingXp.forEach((entry) => awardXpOnce(entry.id, entry.xp));
     rewardsRef.current = [];
     setPhase("idle");
     setQueue([]);
