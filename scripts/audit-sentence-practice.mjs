@@ -918,10 +918,10 @@ async function main() {
     (key) => !expectedChapters.includes(key),
   );
   assert(
-    chapters.length === 86 && missingChapters.length === 0 && unexpectedChapters.length === 0,
+    chapters.length === 87 && missingChapters.length === 0 && unexpectedChapters.length === 0,
     "CURRICULUM_CHAPTER_COVERAGE",
     "Kurikulum",
-    "Audit mengharapkan 25 bab N5, 25 bab N4, dan 36 bab N3.",
+    "Audit mengharapkan 25 bab N5, 25 bab N4, dan 37 bab N3.",
     { actual: chapters.length, missingChapters, unexpectedChapters },
   );
 

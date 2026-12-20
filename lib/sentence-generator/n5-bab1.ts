@@ -56,6 +56,11 @@ export function inferSentenceType(value: string): Exclude<SentenceType, "transfo
   if (/[?？]\s*[。.!！?？]*$/u.test(text)) return "question";
 
   const withoutEndingPunctuation = text.replace(/[。.!！?？\s]+$/u, "");
+  // だっけ／だったっけ は疑問の確認表現だが、末尾が「け」で終わるため
+  // 通常の「か」判定では statement と誤判定される。疑問として扱う。
+  if (/っけ$/u.test(withoutEndingPunctuation)) return "question";
+  // 「どんなに…ことか」は感嘆表現であり、疑問ではない。
+  if (/ことか$/u.test(withoutEndingPunctuation)) return "statement";
   return /か$/u.test(withoutEndingPunctuation) ? "question" : "statement";
 }
 
