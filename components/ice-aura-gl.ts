@@ -23,18 +23,6 @@
  * Setiap tingkat rarity mencampur fitur lewat bobot halus (w1..w4), jadi transisi rarity
  * tidak "meletup". Denyut beku (uPulse, 1 -> 0) memicu gelombang kejut yang memuai.
  *
- * ORB ROH ES (Hyoga no Tamashii) — sistem orb instanced, bagian dari pipeline yang sama:
- *   - Orbit 3D miring (elips presesi): orb lewat BELAKANG foto (lapis "full", ikut bloom)
- *     lalu DEPAN foto (lapis "front", kanvas kedua di atas foto), mulus di titik silang.
- *   - Kepala orb: bola kaca beku (fresnel, kaustik, spekular) + inti kristal berfaset
- *     (heksagon / kepingan salju / berlian bergantian) + duri es + cincin gyro miring.
- *   - Ekor komet debu es (16 sampel) + butiran embun yang rontok jatuh pelan.
- *   - Orb menyalakan cincin & duri es saat lewat, dan dihubungkan jaring beku (konstelasi)
- *     dengan percikan yang berlari di sepanjang benang.
- *   - Denyut beku: orb membesar, menyala, melepas cincin kejut sendiri.
- *   Waktu orb (uOT) melingkar tiap 120 dtk dan semua laju sudut kelipatan bulat TAU/120,
- *   jadi dua kanvas selalu sinkron dan tidak ada loncatan saat waktu melingkar.
- *
  * Koordinat scene: q = v * 2.6 + (0, 0.4); 1.0 = jari-jari bingkai avatar.
  */
 
@@ -57,52 +45,9 @@ export type IceGLFrame = {
   particles: number;
   /** 0..1 denyut beku (lahir = 1, meluruh kubik ke 0). */
   pulse: number;
-  /** Jumlah orb roh es (0..12). */
-  orbs?: number;
-  /** Waktu orb absolut 0..120 detik (harus sama di kedua lapis). */
-  orbT?: number;
-  /** "full" = aura penuh + orb belakang; "front" = hanya orb depan, langsung ke layar. */
-  mode?: "full" | "front";
-  /** 0..1: kerapatan ekor & butiran (dock memakai ~0.5). */
-  detail?: number;
-  /** Fase denyut 0..1 (siklus 4,4 dtk) untuk napas orb yang lembut. */
-  phase?: number;
 };
 
 const SPAN = 2.6;
-
-
-// Orbit orb roh es. Dipakai bersama oleh scene (cahaya + jaring) dan vertex orb.
-// Semua laju sudut kelipatan bulat TAU/120 supaya mulus saat uOT melingkar tiap 120 detik.
-const ORB_COMMON = `
-float oh(float p) {
-  p = fract(p * 0.1031);
-  p *= p + 33.33;
-  p *= p + p;
-  return fract(p);
-}
-float oW(float k) { return k * 0.05235988; }
-// Posisi 3D orb i pada waktu tt: z > 0 = di depan foto, z <= 0 = di belakang.
-vec3 orbPos(float i, float tt) {
-  float h1 = oh(i * 1.31 + 0.7);
-  float h2 = oh(i * 2.17 + 3.1);
-  float h3 = oh(i * 3.73 + 5.9);
-  float h4 = oh(i * 4.91 + 8.3);
-  float h5 = oh(i * 6.13 + 1.9);
-  float h6 = oh(i * 7.37 + 4.4);
-  float R = 1.22 + 0.55 * fract(i * 0.618034 + 0.2 * h1) + 0.045 * sin(oW(3.0 + floor(h4 * 5.0)) * tt + h2 * TAU);
-  float dir = h3 > 0.5 ? 1.0 : -1.0;
-  float th = h2 * TAU + dir * oW(4.0 + floor(h4 * 6.0)) * tt;
-  float incl = (h5 > 0.5 ? 1.0 : -1.0) * (0.40 + 0.70 * h6);
-  float ct = cos(incl), st = sin(incl);
-  vec2 e = vec2(cos(th), sin(th)) * R;
-  vec2 xy = vec2(e.x, e.y * ct);
-  float z = e.y * st;
-  float nr = h1 * TAU + dir * oW(1.0) * tt;
-  float cn = cos(nr), sn = sin(nr);
-  return vec3(cn * xy.x - sn * xy.y, sn * xy.x + cn * xy.y, z);
-}
-`;
 
 const FULL_VS = `#version 300 es
 precision highp float;
@@ -120,7 +65,7 @@ layout(location = 0) out vec4 oCol;
 layout(location = 1) out vec4 oBright;
 
 uniform vec3 uC1, uC2, uC3;
-uniform float uTime, uPower, uGrade, uPrism, uRarity, uVariant, uPulse, uPx, uOT, uOrbCount;
+uniform float uTime, uPower, uGrade, uPrism, uRarity, uVariant, uPulse, uPx;
 
 #define PI 3.14159265359
 #define TAU 6.28318530718
@@ -247,7 +192,7 @@ vec3 crystalCol(vec3 cs, vec3 body, vec3 hi) {
 }
 
 // Duri es polar berfaset di sekeliling cincin. x = isi, y = tepi + punggung.
-vec2 frostSpikes(float r, float ang, float N, float baseLen, float varLen, float seed, float grow, float barbAmt) {
+vec2 frostSpikes(float r, float ang, float N, float baseLen, float varLen, float seed, float grow) {
   float rr = r - 1.0;
   float maxLen = (baseLen + varLen) * grow * 1.1;
   if (rr < -0.01 || rr > maxLen + 0.02) return vec2(0.0);
@@ -269,9 +214,7 @@ vec2 frostSpikes(float r, float ang, float N, float baseLen, float varLen, float
   float ridge = exp(-f * f * 160.0) * inside;
   float edge = exp(-pow((af - halfW) / (0.02 + aaF), 2.0)) * base * (1.0 - u);
   float fill = inside * facet * (0.30 + 0.70 * (1.0 - u * u));
-  // Cabang samping seperti dendrit es: pola tulang ikan di sepanjang duri.
-  float barb = exp(-pow((fract(u * 4.5 - af * 1.7) - 0.5) / 0.10, 2.0)) * step(af, 0.44 * (1.0 - u)) * step(0.10, u) * step(u, 0.94) * (1.0 - u) * base;
-  return vec2(fill, edge * 0.8 + ridge * 0.45 + barb * barbAmt * 0.65);
+  return vec2(fill, edge * 0.8 + ridge * 0.45);
 }
 
 // Es menggantung di busur bawah cincin. x = isi, y = tepi, z = kilau.
@@ -368,7 +311,7 @@ float orbitDiamonds(vec2 q, float t, float count, float R) {
 // Kilau berlian empat sudut yang berkedip bergantian.
 float glints(vec2 q, float t, float count) {
   float s = 0.0;
-  for (int i = 0; i < 12; i++) {
+  for (int i = 0; i < 8; i++) {
     float fi = float(i);
     if (fi >= count) break;
     float h1 = hash11(fi * 3.7 + 1.0);
@@ -411,21 +354,6 @@ float runeMarks(float r, float ang, float R, float n, float rotT) {
   return exp(-pow((r - R) / 0.016, 2.0)) * pow(max(0.0, c), 60.0);
 }
 
-// Bintang segi enam (dua segitiga) sebagai segel es yang berputar.
-float hexagram(vec2 p, float R, float rot, float wd) {
-  float d = 1000.0;
-  for (int i = 0; i < 6; i++) {
-    float tri = floor(float(i) / 3.0);
-    float k = mod(float(i), 3.0);
-    float a1 = rot + tri * PI / 3.0 + k * TAU / 3.0;
-    float a2 = a1 + TAU / 3.0;
-    d = min(d, segDist(p, R * vec2(cos(a1), sin(a1)), R * vec2(cos(a2), sin(a2))));
-  }
-  return exp(-pow(d / wd, 2.0));
-}
-
-${ORB_COMMON}
-
 void main() {
   PX = uPx;
   T = uTime;
@@ -438,8 +366,6 @@ void main() {
   float grade = clamp(uGrade, 0.0, 1.0);
   float pulse = clamp(uPulse, 0.0, 1.0);
   float shockPh = 1.0 - pow(max(pulse, 0.0001), 0.3333);
-  // Serangan halus: denyut naik pelan selama ~0,5 dtk, bukan loncat ke puncak.
-  pulse *= smoothstep(0.0, 0.12, shockPh);
 
   // Bobot fitur per tingkat rarity (halus saat rarity bergeser).
   float w1 = smoothstep(0.5, 1.0, rar);
@@ -479,38 +405,6 @@ void main() {
 
   vec3 emit = vec3(0.0);
 
-  // ---------- Orb roh: cahaya pada cincin/duri saat orb lewat + jaring beku antar-orb ----------
-  float orbLight = 0.0;
-  if (uOrbCount > 0.5) {
-    vec3 op[12];
-    for (int i = 0; i < 12; i++) {
-      float fi = float(i);
-      op[i] = fi < uOrbCount ? orbPos(fi, uOT) : vec3(0.0, 0.0, -99.0);
-    }
-    float web = 0.0;
-    int n = int(uOrbCount + 0.5);
-    for (int i = 0; i < 12; i++) {
-      if (i >= n) break;
-      float fi = float(i);
-      vec2 a = op[i].xy;
-      vec2 dd = q - a;
-      orbLight += exp(-dot(dd, dd) * 7.0);
-      if (n > 1) {
-        vec2 b = op[(i + 1) % n].xy;
-        vec2 ab = b - a;
-        float L = length(ab);
-        float hs = clamp(dot(q - a, ab) / max(dot(ab, ab), 0.0001), 0.0, 1.0);
-        float dl = length(q - (a + ab * hs));
-        float fade = 1.0 - smoothstep(1.3, 2.8, L);
-        float line = exp(-pow(dl / max(0.006, PX * 1.3), 2.0)) * fade;
-        float bead = exp(-pow((hs - fract(uOT * 0.2 + fi * 0.37)) / 0.06, 2.0));
-        float tw = 0.7 + 0.3 * sin(oW(10.0) * uOT + fi * 2.0 + hs * 20.0);
-        web += line * (0.22 + 1.5 * bead) * tw;
-      }
-    }
-    emit += mix(iceWhite, p2, 0.35) * web * 0.55 * smoothstep(0.99, 1.06, r);
-  }
-
   // ---------- Cincin kaca beku (semua rarity) ----------
   float crust = 0.80 + 0.20 * ringNoise(ang, 3.0, vec2(t * 0.05, 0.0));
   float rimX = r - 1.028;
@@ -526,18 +420,6 @@ void main() {
   vec3 rimCol = mix(p1, p2, 0.35 + 0.30 * sin(ang * 3.0 + t * 0.45));
   emit += rimCol * (rimCore * 0.85 + rimGlow * 0.17 * rimFlow) * (1.0 + 0.7 * pulse);
   emit += iceWhite * (rimHot * 1.0 + spec * 1.5);
-  emit += iceWhite * orbLight * (rimHot * 1.5 + rimCore * 0.6 + rimGlow * 0.35);
-  // Cincin dipotong 24 faset kaca: tepi faset menyala, tiap faset berkilau bergantian.
-  {
-    float fa24 = (ang / TAU + 0.5) * 24.0;
-    float fcell = mod(floor(fa24), 24.0);
-    float ff = fract(fa24);
-    float fh = hash21(vec2(fcell, 5.5));
-    float shim = pow(0.5 + 0.5 * sin(t * 1.3 + fh * TAU + ang * 2.0), 8.0);
-    float edgeF = exp(-pow(min(ff, 1.0 - ff) / 0.05, 2.0));
-    float band = exp(-pow((r - 1.022) / 0.026, 2.0));
-    emit += iceWhite * band * (edgeF * 0.40 + shim * 0.75 * fh) * smoothstep(0.5, 1.0, rar);
-  }
 
   // ================= RARE+ : halo embun, duri es, salju, kabut =================
   if (w1 > 0.002) {
@@ -548,10 +430,10 @@ void main() {
     float grow = 1.0 + 0.32 * pulse + 0.10 * grade;
     float sl = 0.050 + 0.028 * rar;
     float sp = t * 0.006;
-    vec2 sA = frostSpikes(r, ang + sp, 30.0, sl * 1.15, sl, 3.1, grow, smoothstep(0.5, 2.5, rar));
-    vec2 sB = frostSpikes(r, ang - sp * 1.7, 54.0, sl * 0.45, sl * 0.50, 9.7, grow, 0.0);
-    emit += mix(iceBlue, iceWhite, 0.40) * (sA.x * 0.50 + sA.y * 0.80) * w1 * (1.0 + 1.8 * orbLight);
-    emit += iceWhite * (sB.x * 0.34 + sB.y * 0.62) * w1 * (1.0 + 1.8 * orbLight);
+    vec2 sA = frostSpikes(r, ang + sp, 30.0, sl * 1.15, sl, 3.1, grow);
+    vec2 sB = frostSpikes(r, ang - sp * 1.7, 54.0, sl * 0.45, sl * 0.50, 9.7, grow);
+    emit += mix(iceBlue, iceWhite, 0.40) * (sA.x * 0.50 + sA.y * 0.80) * w1;
+    emit += iceWhite * (sB.x * 0.34 + sB.y * 0.62) * w1;
 
     // Bintang salju tipis berputar (khusus rare; epic ke atas diganti mandala).
     if (rareOnly > 0.002) {
@@ -585,19 +467,6 @@ void main() {
     float upw = 0.55 + 0.45 * smoothstep(-0.7, 0.9, sin(ang));
     emit += mix(p2, iceWhite, 0.55) * rays * reach * upw * (0.30 * w2 + 0.22 * w4);
 
-    // Tiga berkas cahaya tajam yang menyapu pelan seperti mercusuar es.
-    float shafts = 0.0;
-    for (int i = 0; i < 3; i++) {
-      float fi = float(i);
-      float a0 = t * (0.05 + 0.02 * fi) * (mod(fi, 2.0) < 0.5 ? 1.0 : -1.0) + fi * 2.1;
-      float da = wrapA(ang - a0);
-      float wid = 0.045 + 0.03 * fi;
-      shafts += exp(-da * da / (wid * wid)) * (0.65 + 0.35 * sin(t * 0.7 + fi * 2.0));
-    }
-    float shaftFade = exp(-(r - 1.0) * 1.25) * smoothstep(1.03, 1.15, r);
-    float shaftTex = 0.65 + 0.35 * ringNoise(ang, 6.0, vec2(r * 5.0 - t * 0.6, 0.0));
-    emit += mix(p2, iceWhite, 0.65) * shafts * shaftFade * shaftTex * (0.20 * w2 + 0.14 * w4);
-
     // Retakan es: lembaran kaca pecah yang tersisa di sekeliling cincin.
     if (r > 1.0 && r < 2.4) {
       vec2 cp = q * 3.4 + vec2(sin(t * 0.07), cos(t * 0.05)) * 0.3;
@@ -627,12 +496,10 @@ void main() {
     // Salju badai miring (makin deras per rarity).
     float sdens = 0.07 * w2 + 0.04 * w3 + 0.05 * w4;
     float stz = snowStreaks(q, t, sdens) * smoothstep(1.05, 1.22, r) * (1.0 - smoothstep(1.8, 2.4, r));
-    float gust = 0.65 + 0.35 * sin(t * 0.35 + 1.0);
-    float stz2 = snowStreaks(q * 1.8 + vec2(3.7, 1.3), t * 1.5, sdens * 1.3) * smoothstep(1.05, 1.22, r) * (1.0 - smoothstep(1.9, 2.5, r));
-    emit += iceWhite * (stz * 0.55 + stz2 * 0.30) * gust;
+    emit += iceWhite * stz * 0.55;
 
     // Kilau berlian: 3 (epic) sampai 7 (legendary).
-    emit += iceWhite * glints(q, t, 3.0 + 2.0 * w3 + 5.0 * w4) * (0.55 + 0.20 * w4) * outside;
+    emit += iceWhite * glints(q, t, 3.0 + 1.5 * w3 + 2.5 * w4) * (0.55 + 0.20 * w4) * outside;
   }
 
   // ================= EPIC: mandala salju + es menggantung =================
@@ -652,7 +519,7 @@ void main() {
     float au;
     float auK;
     if (w4 > 0.5) {
-      au = auroraCurtain(q, t, 0.0) + auroraCurtain(q, t * 0.85, 2.7) * 0.8 + auroraCurtain(q, t * 0.70, 5.1) * (0.35 + 0.30 * sub) + auroraCurtain(q, t * 0.58, 7.9) * (0.30 + 0.15 * sub);
+      au = auroraCurtain(q, t, 0.0) + auroraCurtain(q, t * 0.85, 2.7) * 0.8 + auroraCurtain(q, t * 0.70, 5.1) * (0.35 + 0.30 * sub);
       auK = 1.05;
     } else {
       au = auroraCurtain(q, t, 0.0);
@@ -672,12 +539,6 @@ void main() {
     // Berlian es mengorbit.
     float dcount = mix(3.0 + sub, 5.0 + sub * 2.0, w4);
     emit += iceWhite * orbitDiamonds(q, t, dcount, mix(1.45, 1.48, w4)) * mix(0.75, 0.80, w4) * smoothstep(1.0, 1.05, r) * w3;
-
-    // Segel hexagram es: mythic satu, legendary dua berlawanan arah.
-    float hw = max(0.006, PX * 1.1);
-    float seal = hexagram(q, 1.56, -t * 0.025, hw) * 0.34 * (1.0 - w4);
-    seal += (hexagram(q, 1.84, t * 0.020, hw) * 0.40 + hexagram(q, 1.50, -t * 0.030, hw) * 0.30) * w4;
-    emit += mix(iceWhite, p2, 0.30) * seal * w3 * smoothstep(1.0, 1.06, r);
   }
 
   // ================= MYTHIC: rumpun kristal es berfaset =================
@@ -752,9 +613,6 @@ void main() {
     float ringS = exp(-pow((r - rad) / wv, 2.0));
     float frag = 0.62 + 0.38 * ringNoise(ang, 6.0, vec2(0.0, 3.3));
     emit += mix(iceWhite, p2, 0.35) * ringS * frag * pow(pulse, 0.9) * (0.85 + 0.18 * rar) * smoothstep(1.0, 1.04, r) * w1;
-    // Retakan kaca menjalar di dalam gelombang kejut.
-    float crk = 1.0 - smoothstep(0.0, 0.13, voroEdge(q * 5.5 + 2.0));
-    emit += iceWhite * ringS * crk * pow(pulse, 1.1) * 0.65 * smoothstep(1.0, 1.04, r) * w2;
   }
 
   // Napas & kekuatan aura.
@@ -853,7 +711,7 @@ void main() {
 
   float tw = 0.5 + 0.5 * sin(t * (1.2 + 2.2 * a2) + a1 * 50.0);
   float kindAmp = kind > 1.5 ? 0.20 + 1.60 * tw * tw * tw : (kind < 0.5 ? 0.75 + 0.25 * sin(t * 0.9 + a1 * 30.0) : 1.0);
-  vAlpha = (0.55 + 0.45 * a4) * depth * (0.55 + 0.45 * clamp(uPower, 0.0, 2.0)) * edge * inner * (0.74 + 0.05 * rar) * kindAmp * (1.0 + 0.8 * uPulse * smoothstep(0.0, 0.12, 1.0 - pow(max(uPulse, 0.0001), 0.3333)));
+  vAlpha = (0.55 + 0.45 * a4) * depth * (0.55 + 0.45 * clamp(uPower, 0.0, 2.0)) * edge * inner * (0.74 + 0.05 * rar) * kindAmp * (1.0 + 0.8 * uPulse);
 
   vec3 col = mix(uC1, uC2, a3);
   col = mix(col, vec3(1.0), kind > 1.5 ? 0.70 : (kind > 0.5 ? 0.62 : 0.40));
@@ -922,288 +780,6 @@ void main() {
   }
   float I = shape * vAlpha * 1.15;
   oP = vec4(min(col * I, vec3(1.0)), clamp(I * 0.72, 0.0, 1.0));
-}`;
-
-const ORB_VS = `#version 300 es
-precision highp float;
-uniform vec3 uC1, uC2, uC3;
-uniform float uOT, uPower, uPrism, uRarity, uPulse, uLayer, uCount, uDetail;
-out vec2 vC;
-out vec3 vCol;
-out vec3 vCol2;
-out vec4 vInfo; // x = jenis (0 kepala, 1 ekor, 2 butiran), y = alpha, z = benih, w = umur 0..1
-out vec4 vRot;  // x = putar inti, y = putar cincin, z = kemiringan cincin, w = gaya inti
-
-#define TAU 6.28318530718
-const float SPAN = ${SPAN.toFixed(2)};
-const float TRAIL = 16.0;
-const float PERORB = 28.0; // 1 kepala + 16 ekor + 11 butiran
-
-${ORB_COMMON}
-
-vec3 hueRot(vec3 c, float a) {
-  const vec3 k = vec3(0.57735027);
-  float ca = cos(a), sa = sin(a);
-  return c * ca + cross(k, c) * sa + k * dot(k, c) * (1.0 - ca);
-}
-
-void main() {
-  float id = float(gl_InstanceID);
-  float orb = floor(id / PERORB);
-  float k = id - orb * PERORB;
-  float t = uOT;
-  float rar = clamp(uRarity, 0.0, 4.0);
-  float hA = oh(orb * 5.17 + 2.3);
-  float hB = oh(orb * 8.41 + 6.7);
-  float hC = oh(orb * 3.19 + 0.9);
-  vec2 corner = vec2(float(gl_VertexID & 1), float((gl_VertexID >> 1) & 1));
-  vC = corner * 2.0 - 1.0;
-
-  float headR = (0.078 + 0.040 * hA) * (0.92 + 0.04 * rar);
-  float flare = 1.0 + 0.22 * uPulse;
-  float tw = 0.5 + 0.5 * sin(oW(14.0 + floor(hB * 20.0)) * t + hC * TAU);
-
-  vec3 pos;
-  float halfSz;
-  float alpha;
-  float kind = 0.0;
-  float u = 0.0;
-  float seed = hA;
-
-  if (k < 0.5) {
-    pos = orbPos(orb, t);
-    float breath = 1.0 + 0.10 * sin(oW(9.0 + floor(hC * 8.0)) * t + hB * TAU);
-    halfSz = headR * breath * flare * 4.6;
-    alpha = 0.88 + 0.12 * tw;
-  } else if (k <= TRAIL) {
-    kind = 1.0;
-    u = k / TRAIL;
-    if (u > uDetail + 0.001) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
-    float tl = 1.15 + 0.30 * rar;
-    float age = u * tl;
-    pos = orbPos(orb, t - age);
-    vec3 prev = orbPos(orb, t - age - 0.06);
-    vec2 dv = pos.xy - prev.xy;
-    vec2 dn = dv / max(length(dv), 0.0001);
-    float j1 = oh(k * 3.3 + orb * 9.1) - 0.5;
-    float j2 = oh(k * 1.7 + orb * 4.1) - 0.5;
-    pos.xy += vec2(-dn.y, dn.x) * j1 * 0.09 * u + dn * j2 * 0.03;
-    seed = oh(k * 5.1 + orb * 2.9);
-    float sz = headR * mix(0.95, 0.16, pow(u, 0.7)) * (1.0 + 0.5 * uPulse * (1.0 - u));
-    halfSz = sz * 2.4;
-    float flick = 0.75 + 0.25 * sin(k * 2.1 + orb * 3.0 + oW(18.0) * t);
-    alpha = pow(1.0 - u, 1.5) * 0.80 * flick;
-  } else {
-    kind = 2.0;
-    float j = k - TRAIL - 1.0;
-    if (j >= 11.0 * uDetail) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
-    float g1 = oh(j * 2.9 + orb * 11.3 + 1.0);
-    float g2 = oh(j * 4.3 + orb * 6.1 + 2.0);
-    float g3 = oh(j * 7.1 + orb * 3.7 + 3.0);
-    float g4 = oh(j * 1.9 + orb * 5.3 + 4.0);
-    float m = 46.0 + floor(g1 * 16.0);
-    float ph = fract(t * m / 120.0 + g2);
-    float age = ph * (120.0 / m);
-    pos = orbPos(orb, t - age);
-    float a = g3 * TAU;
-    pos.xy += vec2(cos(a), sin(a)) * (0.05 + 0.14 * g4) * age + vec2(0.0, -0.22) * age * age;
-    u = ph;
-    seed = g4;
-    float sz = (0.020 + 0.030 * g4) * (1.0 - 0.5 * ph);
-    halfSz = sz * 2.6;
-    float tws = 0.5 + 0.5 * sin(oW(20.0 + floor(g1 * 20.0)) * t + g3 * TAU);
-    alpha = smoothstep(0.0, 0.08, ph) * pow(1.0 - ph, 1.2) * (0.35 + 0.65 * tws * tws) * 1.3;
-  }
-
-  // Pemilihan lapis: orb di depan foto digambar di kanvas depan, sisanya di kanvas aura.
-  // Bobot lapis halus di sekitar z = 0: orb memudar dari belakang ke depan, tanpa loncat.
-  float sFront = smoothstep(-0.14, 0.14, pos.z);
-  float layerW = uLayer > 0.5 ? sFront : 1.0 - sFront;
-  if (layerW < 0.003) { gl_Position = vec4(2.0, 2.0, 2.0, 1.0); return; }
-
-  float ps = 1.0 + 0.10 * pos.z;
-  float dep = 0.74 + 0.26 * smoothstep(-1.2, 1.2, pos.z);
-  halfSz *= ps;
-  vec2 qp = pos.xy + vC * halfSz;
-  gl_Position = vec4(qp.x / SPAN, (qp.y - 0.40) / SPAN, 0.0, 1.0);
-
-  float rq = length(vec2(pos.x, pos.y * (pos.y > 0.0 ? 0.86 : 1.12)));
-  float edge = 1.0 - smoothstep(2.16, 2.52, rq);
-  vInfo = vec4(kind, alpha * layerW * dep * edge * (0.60 + 0.40 * clamp(uPower, 0.0, 2.0)), seed, u);
-
-  vec3 body = mix(uC1, uC2, hB);
-  vec3 acc = mix(uC2, uC3, 0.45 + 0.30 * hC);
-  if (uPrism > 0.5) {
-    float ha = oW(6.0) * t + orb * 0.9;
-    body = hueRot(body, ha);
-    acc = hueRot(acc, ha + 0.5);
-  }
-  vCol = mix(body, vec3(1.0), 0.42);
-  vCol2 = acc;
-  float dir = hA > 0.5 ? 1.0 : -1.0;
-  vRot = vec4(dir * oW(7.0 + floor(hB * 6.0)) * t + hC * TAU, -oW(5.0 + floor(hA * 5.0)) * t + hB * TAU, 0.38 + 0.40 * hC, mod(orb, 3.0));
-}`;
-
-const ORB_FS = `#version 300 es
-precision highp float;
-in vec2 vC;
-in vec3 vCol;
-in vec3 vCol2;
-in vec4 vInfo;
-in vec4 vRot;
-uniform float uPulse, uBake, uPh;
-out vec4 oP;
-
-#define TAU 6.28318530718
-
-float hs(vec2 p) {
-  vec3 p3 = fract(vec3(p.xyx) * 0.1031);
-  p3 += dot(p3, p3.yzx + 33.33);
-  return fract((p3.x + p3.y) * p3.z);
-}
-mat2 rot2(float a) {
-  float c = cos(a), s = sin(a);
-  return mat2(c, -s, s, c);
-}
-float segD(vec2 p, vec2 a, vec2 b) {
-  vec2 pa = p - a, ba = b - a;
-  float h = clamp(dot(pa, ba) / max(dot(ba, ba), 0.0001), 0.0, 1.0);
-  return length(pa - ba * h);
-}
-// Kepingan salju mini (inti orb gaya 1).
-float flake(vec2 p) {
-  float r = length(p);
-  float ang = atan(p.y, p.x);
-  float fa = abs(mod(ang, TAU / 6.0) - TAU / 12.0);
-  vec2 fp = vec2(cos(fa), sin(fa)) * r;
-  float spine = (1.0 - smoothstep(0.0, 0.11, abs(fp.y))) * smoothstep(0.0, 0.10, fp.x) * (1.0 - smoothstep(0.90, 1.02, fp.x));
-  float br = 0.0;
-  for (int i = 0; i < 2; i++) {
-    float fi = float(i);
-    float rb = 0.38 + fi * 0.26;
-    float L = 0.30 - fi * 0.08;
-    br += 1.0 - smoothstep(0.0, 0.10, segD(fp, vec2(rb, 0.0), vec2(rb + L * 0.5, L * 0.866)));
-  }
-  float s = clamp(spine + br * 0.8 + (1.0 - smoothstep(0.05, 0.16, r)) * 0.8, 0.0, 1.4);
-  return s * (1.0 - smoothstep(0.96, 1.06, r));
-}
-
-void main() {
-  float kind = vInfo.x;
-  vec3 white = vec3(1.0);
-  vec3 col = vec3(0.0);
-
-  if (kind < 0.5) {
-    // ===== KEPALA ORB: bola kaca beku + inti kristal + duri es + cincin gyro =====
-    vec2 p = vC * 4.6;
-    float rho = length(p);
-    float ang = atan(p.y, p.x);
-    float pulse = uPulse;
-
-    float halo = exp(-rho * rho * 0.10) * 0.12 + exp(-rho * rho * 0.90) * 0.34 + exp(-rho * rho * 6.0) * 0.35;
-    col += vCol2 * halo * (1.0 + 0.9 * uBake + 0.8 * pulse);
-
-    // Bola kaca: fresnel, kaustik sabit di sisi gelap, dua pantulan spekular.
-    float inside = 1.0 - smoothstep(0.94, 1.02, rho);
-    float zz = sqrt(max(0.0, 1.0 - rho * rho));
-    float fres = pow(1.0 - zz, 2.4);
-    vec2 L = vec2(-0.52, 0.62);
-    float cau = exp(-pow((length(p + L * 0.55) - 0.34) / 0.17, 2.0));
-    float spec = exp(-dot(p - L, p - L) * 22.0);
-    float spec2 = exp(-dot(p + L * 0.85, p + L * 0.85) * 55.0) * 0.5;
-    vec3 glass = vCol * (0.16 + 0.42 * zz) + vCol2 * cau * 0.85 + white * (spec * 1.3 + spec2) + mix(vCol, white, 0.6) * fres * 1.25;
-    col += glass * inside;
-    col += white * exp(-pow((rho - 1.0) / 0.045, 2.0)) * 0.9;
-
-    // Inti kristal berputar; gaya bergantian per orb: heksagon berfaset, salju, berlian.
-    vec2 cp = rot2(vRot.x) * p / 0.50;
-    float cr = length(cp);
-    float cang = atan(cp.y, cp.x);
-    vec3 coreCol = vec3(0.0);
-    if (cr < 1.3) {
-      if (vRot.w < 0.5) {
-        float sec = TAU / 6.0;
-        float fa = mod(cang, sec) - sec * 0.5;
-        float apo = cr * cos(fa);
-        float insideH = 1.0 - smoothstep(0.92, 1.0, apo);
-        float idx = mod(floor(cang / sec), 6.0);
-        float shade = 0.35 + 0.65 * hs(vec2(idx, vInfo.z * 17.0));
-        float edgeL = exp(-pow((sec * 0.5 - abs(fa)) * cr / 0.07, 2.0)) * insideH;
-        float rimH = exp(-pow((apo - 0.96) / 0.06, 2.0));
-        float tbl = 1.0 - smoothstep(0.40, 0.46, apo);
-        coreCol = vCol * shade * 1.1 * insideH + white * (edgeL * 0.9 + rimH * 0.8 + tbl * 0.9);
-      } else if (vRot.w < 1.5) {
-        coreCol = mix(vCol, white, 0.55) * flake(cp) * 1.5;
-      } else {
-        float dd = abs(cp.x) / 0.62 + abs(cp.y) / 1.05;
-        float ins = 1.0 - smoothstep(0.94, 1.0, dd);
-        float side = cp.x > 0.0 ? 0.55 : 1.0;
-        float tb = cp.y > 0.0 ? 1.0 : 0.7;
-        float ridge = exp(-pow(cp.x / 0.05, 2.0)) * ins;
-        float eg = exp(-pow((dd - 0.98) / 0.07, 2.0));
-        coreCol = vCol * side * tb * 1.2 * ins + white * (ridge * 0.8 + eg * 0.9);
-      }
-    }
-    col += coreCol * (1.0 + 0.8 * pulse);
-    col += white * exp(-rho * rho * 30.0) * 0.9;
-
-    // Duri es di kulit orb: panjang-pendek berselang, memanjang saat denyut.
-    float sp = (ang + vRot.y) / TAU * 12.0;
-    float cell = mod(floor(sp), 12.0);
-    float f = fract(sp) - 0.5;
-    float lenK = 0.45 + 0.55 * hs(vec2(cell, 3.3 + vInfo.z * 9.0));
-    float u = (rho - 0.98) / (0.62 * lenK * (1.0 + 0.5 * pulse));
-    float halfW = 0.20 * max(1.0 - u, 0.0);
-    float thorn = (1.0 - smoothstep(halfW - 0.05, halfW + 0.03, abs(f))) * step(0.0, u) * step(u, 1.0) * (1.0 - smoothstep(0.85, 1.0, u));
-    col += mix(vCol, white, 0.55) * thorn * 0.85 * (1.0 + pulse * 1.2);
-    col += white * exp(-f * f * 120.0) * thorn * 0.35;
-
-    // Kilau bintang enam arah.
-    float st = pow(abs(cos(ang * 3.0 + vRot.x)), 60.0) * exp(-rho * 0.9) * smoothstep(0.7, 1.1, rho);
-    col += mix(vCol, white, 0.7) * st * (0.7 + 1.4 * pulse);
-
-    // Dua cincin gyro miring yang saling silang.
-    vec2 rp = rot2(vRot.y) * p;
-    float ell = length(vec2(rp.x, rp.y / vRot.z));
-    float ra = atan(rp.y / vRot.z, rp.x);
-    float ringL = exp(-pow((ell - 2.05) / 0.05, 2.0));
-    float dash = smoothstep(0.0, 0.12, fract((ra - vRot.x) / TAU * 18.0)) * (1.0 - smoothstep(0.55, 0.67, fract((ra - vRot.x) / TAU * 18.0)));
-    float bead = pow(max(0.0, cos(ra * 6.0 - vRot.x * 6.0)), 48.0);
-    col += mix(white, vCol2, 0.4) * ringL * (0.30 * dash + 1.1 * bead);
-    vec2 rp2 = rot2(-vRot.y * 1.3 + 1.5708) * p;
-    float ell2 = length(vec2(rp2.x, rp2.y / (vRot.z * 0.8 + 0.1)));
-    float ra2 = atan(rp2.y / (vRot.z * 0.8 + 0.1), rp2.x);
-    float ringL2 = exp(-pow((ell2 - 2.85) / 0.04, 2.0));
-    col += mix(white, vCol, 0.5) * ringL2 * (0.18 + 0.9 * pow(max(0.0, cos(ra2 * 4.0 + vRot.x * 4.0)), 40.0));
-
-    // Cincin kejut sendiri saat denyut beku.
-    float shR = 1.2 + uPh * 3.2;
-    float shA = smoothstep(0.0, 0.25, uPh) * pow(1.0 - uPh, 2.0);
-    col += mix(white, vCol2, 0.4) * exp(-pow((rho - shR) / 0.30, 2.0)) * shA * 0.55;
-
-    col *= 1.0 - smoothstep(3.6, 4.6, rho);
-  } else if (kind < 1.5) {
-    // ===== EKOR: kabut es + kristal debu berkilau =====
-    float d2 = dot(vC, vC);
-    vec2 ad = abs(vC);
-    float core = exp(-d2 * 6.0);
-    float mist = exp(-d2 * 2.2) * 0.35;
-    float spark = exp(-ad.x * ad.y * 40.0) * exp(-d2 * 3.0) * step(0.55, vInfo.z);
-    col = mix(white, vCol, 0.30 + 0.50 * vInfo.w) * core + vCol2 * mist + white * spark * 0.9;
-    col *= 1.0 - smoothstep(0.70, 1.0, sqrt(d2));
-  } else {
-    // ===== BUTIRAN EMBUN: kilau empat dan delapan arah =====
-    float d2 = dot(vC, vC);
-    vec2 ad = abs(vC);
-    vec2 r45 = vec2(vC.x - vC.y, vC.x + vC.y) * 0.7071;
-    vec2 a45 = abs(r45);
-    float star = exp(-ad.x * ad.y * 50.0) * exp(-d2 * 2.6) * 1.5 + exp(-d2 * 25.0) * 1.2 + exp(-a45.x * a45.y * 60.0) * exp(-d2 * 4.0) * 0.6;
-    col = mix(vCol, white, 0.65) * star * (1.0 - smoothstep(0.80, 1.0, sqrt(d2)));
-  }
-
-  col *= vInfo.y;
-  float mx = max(col.r, max(col.g, col.b));
-  oP = vec4(min(col, vec3(1.0)), clamp(mx, 0.0, 1.0));
 }`;
 
 const BRIGHT_FS = `#version 300 es
@@ -1304,13 +880,12 @@ void main() {
   float rq = length(qv);
   float shockPh = 1.0 - pow(max(uGlitch, 0.0001), 0.3333);
   float rad = 1.04 + shockPh * (0.90 + 0.14 * uRar);
-  float gAtk = smoothstep(0.0, 0.12, shockPh);
-  float sw = exp(-pow((rq - rad) / 0.11, 2.0)) * uGlitch * gAtk * step(0.003, uGlitch);
+  float sw = exp(-pow((rq - rad) / 0.11, 2.0)) * uGlitch * step(0.003, uGlitch);
   vec2 duv = (qv / max(rq, 0.001)) * sw * 0.0065;
   vec2 suv = uv - duv;
 
   // Aberasi kromatik sangat tipis (kilau bias kristal).
-  float ca = uCA * 0.5 + 0.0012 * uGlitch * gAtk;
+  float ca = uCA * 0.5 + 0.0012 * uGlitch;
   vec2 d = (suv - 0.5) * ca;
   vec4 sr = texture(uScene, suv - d);
   vec4 sg = texture(uScene, suv);
@@ -1362,7 +937,6 @@ type Progs = {
   down: Prog | null;
   streak: Prog | null;
   comp: Prog | null;
-  orb: Prog | null;
 };
 type Rig = { A: Tgt; P: Tgt; Q0: Tgt; Q1: Tgt; E0: Tgt; E1: Tgt; S: Tgt };
 
@@ -1411,7 +985,7 @@ function init(): WebGL2RenderingContext | null {
     failed = true;
     return null;
   }
-  const scene = makeProg(ctx, FULL_VS, SCENE_FS, ["uC1", "uC2", "uC3", "uTime", "uPower", "uGrade", "uPrism", "uRarity", "uVariant", "uPulse", "uPx", "uOT", "uOrbCount"]);
+  const scene = makeProg(ctx, FULL_VS, SCENE_FS, ["uC1", "uC2", "uC3", "uTime", "uPower", "uGrade", "uPrism", "uRarity", "uVariant", "uPulse", "uPx"]);
   if (!scene) {
     failed = true;
     return null;
@@ -1426,9 +1000,6 @@ function init(): WebGL2RenderingContext | null {
     comp: makeProg(ctx, FULL_VS, COMP_FS, [
       "uScene", "uParts", "uB1", "uB2", "uStreak",
       "uK1", "uK2", "uK3", "uCA", "uTime", "uGlitch", "uRar", "uRes", "uAccent",
-    ]),
-    orb: makeProg(ctx, ORB_VS, ORB_FS, [
-      "uC1", "uC2", "uC3", "uOT", "uPower", "uPrism", "uRarity", "uPulse", "uLayer", "uCount", "uDetail", "uBake", "uPh",
     ]),
   };
   hdrCapable = !!(ctx.getExtension("EXT_color_buffer_float") || ctx.getExtension("EXT_color_buffer_half_float"));
@@ -1580,55 +1151,11 @@ export function renderIceAuraGL(size: number, f: IceGLFrame): HTMLCanvasElement 
     g.uniform1f(u.uVariant, Math.min(13, Math.max(1, f.variant)));
     g.uniform1f(u.uPulse, Math.max(0, Math.min(1, f.pulse)));
     g.uniform1f(u.uPx, (2 * SPAN) / size);
-    g.uniform1f(u.uOT, f.orbT ?? 0);
-    g.uniform1f(u.uOrbCount, Math.min(12, Math.max(0, Math.floor(f.orbs ?? 0))));
   };
-
-  const orbCount = Math.min(12, Math.max(0, Math.floor(f.orbs ?? 0)));
-  const drawOrbs = (layer: number, bake: number) => {
-    const po = P.orb;
-    if (!po || orbCount <= 0) return;
-    g.useProgram(po.p);
-    const u = po.u;
-    g.uniform3f(u.uC1, f.rgb[0][0], f.rgb[0][1], f.rgb[0][2]);
-    g.uniform3f(u.uC2, f.rgb[1][0], f.rgb[1][1], f.rgb[1][2]);
-    g.uniform3f(u.uC3, f.rgb[2][0], f.rgb[2][1], f.rgb[2][2]);
-    g.uniform1f(u.uOT, f.orbT ?? 0);
-    g.uniform1f(u.uPower, f.power);
-    g.uniform1f(u.uPrism, f.prism ? 1 : 0);
-    g.uniform1f(u.uRarity, Math.min(4, Math.max(0, f.rarity)));
-    const ph = Math.max(0, Math.min(1, f.phase ?? 1));
-    const swell = Math.sin(Math.PI * ph);
-    g.uniform1f(u.uPulse, swell * swell);
-    g.uniform1f(u.uPh, ph);
-    g.uniform1f(u.uLayer, layer);
-    g.uniform1f(u.uCount, orbCount);
-    g.uniform1f(u.uDetail, Math.max(0.1, Math.min(1, f.detail ?? 1)));
-    g.uniform1f(u.uBake, bake);
-    g.enable(g.BLEND);
-    g.blendFunc(g.ONE, g.ONE);
-    g.drawArraysInstanced(g.TRIANGLE_STRIP, 0, 4, orbCount * 28);
-    g.disable(g.BLEND);
-  };
-
-  // Lapis depan: hanya orb yang sedang di depan foto, langsung ke layar (halo dibakar, tanpa bloom).
-  if (f.mode === "front") {
-    if (!P.orb || orbCount <= 0) return null;
-    g.bindFramebuffer(g.FRAMEBUFFER, null);
-    g.viewport(screen[0], screen[1], screen[2], screen[3]);
-    g.enable(g.SCISSOR_TEST);
-    g.scissor(screen[0], screen[1], screen[2], screen[3]);
-    g.clearColor(0, 0, 0, 0);
-    g.clear(g.COLOR_BUFFER_BIT);
-    drawOrbs(1, 1);
-    g.disable(g.SCISSOR_TEST);
-    return out;
-  }
 
   const rig = getRig(g, size);
   if (!rig) {
     drawPass(g, P.scene, null, screen, [], setScene);
-    drawOrbs(0, 1);
     return out;
   }
 
@@ -1714,12 +1241,9 @@ export function renderIceAuraGL(size: number, f: IceGLFrame): HTMLCanvasElement 
       g.uniform2f(u.uRes, size, size);
       g.uniform3f(u.uAccent, f.rgb[1][0], f.rgb[1][1], f.rgb[1][2]);
     });
-    // Orb belakang digambar langsung setelah komposit, sama persis dengan lapis depan (tanpa lonjakan bloom).
-    drawOrbs(0, 1);
     return out;
   }
 
   drawPass(g, P.scene, null, screen, [], setScene);
-  drawOrbs(0, 1);
   return out;
 }
