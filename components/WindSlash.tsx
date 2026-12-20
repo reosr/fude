@@ -520,7 +520,15 @@ function makeGlyphTexture(gl: WebGL2RenderingContext): WebGLTexture | null {
   return tex;
 }
 
-function createGL(canvas: HTMLCanvasElement): GlState | null {
+// Konteks WebGL2 tunggal yang dibagi semua instance WindSlash (mengurangi jumlah konteks).
+let sharedGLState: GlState | null = null;
+let sharedGLFailed = false;
+let sharedGLCanvas: HTMLCanvasElement | null = null;
+
+function initGL(): GlState | null {
+  if (sharedGLState) return sharedGLState;
+  if (sharedGLFailed) return null;
+  const canvas = document.createElement("canvas");
   const gl = canvas.getContext("webgl2", {
     alpha: true,
     premultipliedAlpha: true,
@@ -529,13 +537,13 @@ function createGL(canvas: HTMLCanvasElement): GlState | null {
     antialias: false,
     powerPreference: "high-performance",
   });
-  if (!gl) return null;
+  if (!gl) { sharedGLFailed = true; return null; }
   const rim = buildProgram(gl, VS_FULL, FS_RIM, "rim");
   const shard = buildProgram(gl, VS_SHARD, FS_SHARD, "shard");
   const blade = buildProgram(gl, VS_BLADE, FS_BLADE, "blade");
   const glyph = buildProgram(gl, VS_GLYPH, FS_GLYPH, "glyph");
   const slash = buildProgram(gl, VS_SLASH, FS_SLASH, "slash");
-  if (!rim || !shard || !blade || !glyph || !slash) return null;
+  if (!rim || !shard || !blade || !glyph || !slash) { sharedGLFailed = true; return null; }
   const vao = gl.createVertexArray();
   gl.bindVertexArray(vao);
   gl.disable(gl.DEPTH_TEST);
@@ -543,7 +551,27 @@ function createGL(canvas: HTMLCanvasElement): GlState | null {
   gl.enable(gl.BLEND);
   gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
   const tex = makeGlyphTexture(gl);
-  return { gl, vao, rim, shard, blade, glyph, slash, tex };
+  gl.canvas.addEventListener("webglcontextlost", (e) => {
+    e.preventDefault();
+    sharedGLState = null;
+    sharedGLCanvas = null;
+    sharedGLFailed = false;
+  });
+  sharedGLCanvas = canvas;
+  sharedGLState = { gl, vao, rim, shard, blade, glyph, slash, tex };
+  return sharedGLState;
+}
+
+// Satu loop bersama untuk semua instance WindSlash.
+const wsRunners = new Set<(seconds: number) => void>();
+let wsRaf = 0;
+let wsLast = 0;
+function wsLoop(now: number) {
+  if (now - wsLast >= 16) {
+    wsLast = now;
+    wsRunners.forEach((run) => run(now / 1000));
+  }
+  wsRaf = wsRunners.size ? requestAnimationFrame(wsLoop) : 0;
 }
 
 export default function WindCyclone({
@@ -564,9 +592,12 @@ export default function WindCyclone({
     const wrap = wrapRef.current;
     const canvas = cvRef.current;
     if (!wrap || !canvas) return;
-    const state = createGL(canvas);
-    if (!state) return;
+    const state = initGL();
+    if (!state || !sharedGLCanvas) return;
     const { gl, vao, rim, shard, blade, glyph, slash, tex } = state;
+    const sharedCanvas = sharedGLCanvas;
+    const ctx2d = canvas.getContext("2d");
+    if (!ctx2d) return;
 
     const rgb = colors.map(parseRgb);
     const dense = tierIndex >= 13;
@@ -581,8 +612,7 @@ export default function WindCyclone({
     let t = 0;
     // Waktu aliran diintegralkan (bukan t * kecepatan) supaya hembusan tidak membuat gerakan melompat.
     let flow = 0;
-    let last = performance.now();
-    let raf = 0;
+    let lastSec = performance.now() / 1000;
     let cleared = false;
 
     const resize = () => {
@@ -659,6 +689,10 @@ export default function WindCyclone({
         }
       }
 
+      if (sharedCanvas.width < size || sharedCanvas.height < size) {
+        sharedCanvas.width = Math.max(sharedCanvas.width, size);
+        sharedCanvas.height = Math.max(sharedCanvas.height, size);
+      }
       gl.viewport(0, 0, size, size);
       gl.clearColor(0, 0, 0, 0);
       gl.clear(gl.COLOR_BUFFER_BIT);
@@ -696,17 +730,17 @@ export default function WindCyclone({
           gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 2 * (SLASH_SEG + 1), SLASH_INST);
         }
       }
+      ctx2d.clearRect(0, 0, size, size);
+      ctx2d.drawImage(sharedCanvas, 0, 0, size, size, 0, 0, size, size);
     };
 
-    const tick = (now: number) => {
-      raf = requestAnimationFrame(tick);
-      const dt = Math.min(0.05, Math.max(0, (now - last) / 1000));
-      last = now;
+    const run = (seconds: number) => {
+      const dt = Math.min(0.05, Math.max(0, seconds - lastSec));
+      lastSec = seconds;
       const still = !!wrap.closest(".rf-still");
       if (still || !visible) {
         if (!cleared) {
-          gl.clearColor(0, 0, 0, 0);
-          gl.clear(gl.COLOR_BUFFER_BIT);
+          ctx2d.clearRect(0, 0, canvas.width, canvas.height);
           cleared = true;
         }
         return;
@@ -724,13 +758,15 @@ export default function WindCyclone({
     ro.observe(wrap);
     const io = new IntersectionObserver((entries) => {
       visible = entries[entries.length - 1]?.isIntersecting ?? true;
+      if (visible) draw();
     });
     io.observe(wrap);
     resize();
-    raf = requestAnimationFrame(tick);
+    wsRunners.add(run);
+    if (!wsRaf) wsRaf = requestAnimationFrame(wsLoop);
 
     return () => {
-      cancelAnimationFrame(raf);
+      wsRunners.delete(run);
       ro.disconnect();
       io.disconnect();
     };
