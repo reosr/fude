@@ -330,7 +330,6 @@ export default function GachaCardFx({
     const mouse = { x: 0, y: 0, tx: 0, ty: 0, energy: 0, target: 0 };
     let ripple = -1;
     const hover = { value: 0, target: 0, ignite: 0 };
-    let anchorEl: HTMLElement | null = null;
 
     const measure = () => {
       const rect = wrap.getBoundingClientRect();
@@ -347,7 +346,6 @@ export default function GachaCardFx({
 
       // Pusat lingkaran mengikuti elemen medali token ([data-fx-center]) di dalam kartu.
       const anchor = wrap.querySelector<HTMLElement>("[data-fx-center]");
-      anchorEl = anchor;
       if (anchor) {
         const ar = anchor.getBoundingClientRect();
         centerX = ar.left - rect.left + ar.width / 2;
@@ -443,7 +441,7 @@ export default function GachaCardFx({
         draw(0);
       }
     };
-    const anchorNode = anchorEl;
+    const anchorNode = wrap.querySelector<HTMLElement>("[data-fx-center]");
     anchorNode?.addEventListener("pointerenter", onAnchorEnter);
     anchorNode?.addEventListener("pointerleave", onAnchorLeave);
     anchorNode?.addEventListener("focusin", onAnchorEnter);
