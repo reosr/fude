@@ -28961,5 +28961,336 @@
       }
     ],
     "vocabAttribution": "Materi tambahan N3 Bunpou 39 (adverbia dan ungkapan penegasan)."
+  },
+  {
+    "bab": 40,
+    "level": "N3",
+    "title": "N3 Bunpou 40: Ungkapan Waktu dan Penegasan Lanjutan",
+    "tips": "<b>Bab ini melengkapi materi N3 dengan ungkapan waktu dan penegasan lanjutan yang sering muncul dalam percakapan dan tulisan.</b><br><br>Pola yang dibahas: <b>そもそも</b> (sejak awal), <b>いったい</b> (apa sih), <b>ほとんど</b> (hampir), <b>まったく</b> (sama sekali), <b>ひとまず</b> (untuk sementara), <b>あらかじめ</b> (sebelumnya), <b>あらためて</b> (sekali lagi), dan <b>あえて</b> (berani).",
+    "grammar": [
+      {
+        "level": "N3",
+        "pattern": "そもそも — sejak awal; pada dasarnya; dari awal",
+        "formula": "そもそも + [Kalimat].",
+        "meaning": "sejak awal; pada dasarnya; dari awal; in the first place",
+        "explanation": "<b>そもそも</b> dipakai untuk mempertanyakan atau menyatakan sesuatu dari dasarnya — 'sejak awal memang ...'. Sering di awal kalimat untuk memulai argumen.",
+        "nuance": "Ada kesan 'dari awal memang' — mempertanyakan premis dasar.",
+        "memo": "Bandingkan: 元々 (sejak awal, netral) vs そもそも (sejak awal, sering untuk mempertanyakan).",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "元々",
+            "diff": "元々 = sejak awal (netral, fakta); そもそも = sejak awal (mempertanyakan/berargumen)."
+          },
+          {
+            "with": "そもそもとして",
+            "diff": "そもそもとして = sebagai dasar (lebih formal)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan そもそも untuk menyatakan waktu 'sejak awal' tanpa argumen; gunakan 元々.",
+          "Jangan gunakan そもそも di tengah kalimat; ia biasanya di awal."
+        ],
+        "examples": [
+          {
+            "kanji": "そもそも、それは<ruby>無理<rt>むり</rt></ruby>だ。",
+            "id": "Sejak awal memang tidak mungkin."
+          },
+          {
+            "kanji": "そもそも、なぜ<ruby>行<rt>い</rt></ruby>かなければならないのか。",
+            "id": "Dari awal, kenapa harus pergi?"
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "いったい — apa sih; apa gerangan; ... sebenarnya",
+        "formula": "いったい + [Kata Tanya] + ... (＋だろう／だろうか).",
+        "meaning": "apa sih; apa gerangan; ... sebenarnya; what on earth",
+        "explanation": "<b>いったい</b> dipakai untuk menekankan pertanyaan atau keterkejutan — 'apa sih sebenarnya ...'. Menambah intensitas pertanyaan.",
+        "nuance": "Ada kesan 'apa sih' — pertanyaan yang menuntut penjelasan.",
+        "memo": "Bandingkan: 何 (apa) netral; いったい何 (apa sih) menekankan keheranan.",
+        "register": "Percakapan; umum dalam dialog.",
+        "compare": [
+          {
+            "with": "一体",
+            "diff": "一体 adalah kanji dari いったい; sama makna, 一体 lebih formal."
+          },
+          {
+            "with": "どうして",
+            "diff": "どうして = kenapa; いったい + どうして = kenapa sih (lebih kuat)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan いったい dalam pernyataan biasa; ia selalu dengan pertanyaan.",
+          "Jangan gunakan いったい dalam tulisan formal; gunakan 一体."
+        ],
+        "examples": [
+          {
+            "kanji": "いったいどうしたの？",
+            "id": "Ada apa sih?"
+          },
+          {
+            "kanji": "いったい<ruby>誰<rt>だれ</rt></ruby>がやったの？",
+            "id": "Siapa sih yang melakukan?"
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "ほとんど — hampir; hampir semua; hampir tidak",
+        "formula": "ほとんど + [Kata Benda／Kalimat].",
+        "meaning": "hampir; hampir semua; hampir tidak; almost",
+        "explanation": "<b>ほとんど</b> dipakai untuk menyatakan 'hampir' — bisa berarti 'hampir semua' (positif) atau 'hampir tidak' (negatif).",
+        "nuance": "Ada kesan 'hampir' — mendekati batas.",
+        "memo": "Bandingkan: ほぼ (hampir, lebih formal) vs ほとんど (hampir, lebih umum).",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "ほぼ",
+            "diff": "ほぼ = hampir (formal); ほとんど = hampir (umum)."
+          },
+          {
+            "with": "ほとんど～ない",
+            "diff": "ほとんど～ない = hampir tidak (negatif)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan ほとんど untuk 'semua'; gunakan すべて/全部.",
+          "Jangan gunakan ほとんど dengan kata negatif tanpa ～ない; ほとんど～ない berarti 'hampir tidak'."
+        ],
+        "examples": [
+          {
+            "kanji": "ほとんど<ruby>終<rt>お</rt></ruby>わった。",
+            "id": "Hampir selesai."
+          },
+          {
+            "kanji": "ほとんど<ruby>知<rt>し</rt></ruby>らない。",
+            "id": "Hampir tidak tahu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "まったく — sama sekali; benar-benar; totally",
+        "formula": "まったく + [Kalimat] (＋ない／だ／です).",
+        "meaning": "sama sekali; benar-benar; totally; not at all",
+        "explanation": "<b>まったく</b> dipakai untuk menekankan 'sama sekali' — sering dengan bentuk negatif (まったく～ない = sama sekali tidak). Juga bisa berarti 'benar-benar' (まったくそうだ).",
+        "nuance": "Ada kesan 'sama sekali' — penegasan negatif atau positif.",
+        "memo": "Bandingkan: 全く (kanji) sama makna; まったく lebih umum dalam percakapan.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "全然",
+            "diff": "全然 = sama sekali (lebih percakapan); まったく = sama sekali (lebih netral)."
+          },
+          {
+            "with": "全く",
+            "diff": "全く adalah kanji dari まったく; sama makna."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan まったく dengan kata positif tanpa konteks; まったく～ない = sama sekali tidak.",
+          "Jangan gunakan まったく untuk 'semua'; gunakan すべて/全部."
+        ],
+        "examples": [
+          {
+            "kanji": "まったく<ruby>分<rt>わ</rt></ruby>からない。",
+            "id": "Sama sekali tidak mengerti."
+          },
+          {
+            "kanji": "まったくその<ruby>通<rt>とお</rt></ruby>りだ。",
+            "id": "Benar-benar seperti itu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "ひとまず — untuk sementara; untuk saat ini; for now",
+        "formula": "ひとまず + [Kata Kerja bentuk biasa].",
+        "meaning": "untuk sementara; untuk saat ini; for now; for the time being",
+        "explanation": "<b>ひとまず</b> dipakai untuk menyatakan tindakan sementara — 'untuk saat ini, lakukan ini dulu'. Sering dengan ～しておく/～する.",
+        "nuance": "Ada kesan 'untuk sementara dulu' — tindakan sementara.",
+        "memo": "Bandingkan: とりあえず (untuk sementara, lebih santai) vs ひとまず (untuk sementara, lebih netral).",
+        "register": "Netral; umum dalam percakapan.",
+        "compare": [
+          {
+            "with": "とりあえず",
+            "diff": "とりあえず = untuk sementara (santai); ひとまず = untuk sementara (netral)."
+          },
+          {
+            "with": "一旦",
+            "diff": "一旦 = untuk sementara (formal); ひとまず = untuk sementara (netral)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan ひとまず untuk 'akhirnya'; gunakan ついに.",
+          "Jangan gunakan ひとまず dalam tulisan formal; gunakan 一旦."
+        ],
+        "examples": [
+          {
+            "kanji": "ひとまず<ruby>休憩<rt>きゅうけい</rt></ruby>しよう。",
+            "id": "Untuk sementara istirahat dulu."
+          },
+          {
+            "kanji": "ひとまず<ruby>報告<rt>ほうこく</rt></ruby>だけしておく。",
+            "id": "Untuk sementara laporkan saja dulu."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "あらかじめ — sebelumnya; terlebih dahulu; in advance",
+        "formula": "あらかじめ + [Kata Kerja bentuk biasa].",
+        "meaning": "sebelumnya; terlebih dahulu; in advance; beforehand",
+        "explanation": "<b>あらかじめ</b> dipakai untuk menyatakan bahwa sesuatu dilakukan sebelumnya/terlebih dahulu. Sering dengan ～しておく.",
+        "nuance": "Ada kesan 'sebelumnya' — persiapan sebelumnya.",
+        "memo": "Bandingkan: 事前に (sebelumnya, formal) vs あらかじめ (sebelumnya, umum).",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "事前に",
+            "diff": "事前に = sebelumnya (formal); あらかじめ = sebelumnya (umum)."
+          },
+          {
+            "with": "前もって",
+            "diff": "前もって = sebelumnya (sama makna, lebih percakapan)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan あらかじめ untuk 'sejak awal'; gunakan 元々/そもそも.",
+          "Jangan gunakan あらかじめ dalam tulisan sangat formal; gunakan 事前に."
+        ],
+        "examples": [
+          {
+            "kanji": "あらかじめ<ruby>連絡<rt>れんらく</rt></ruby>しておく。",
+            "id": "Hubungi terlebih dahulu."
+          },
+          {
+            "kanji": "あらかじめ<ruby>準備<rt>じゅんび</rt></ruby>しておいた。",
+            "id": "Sudah mempersiapkan sebelumnya."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "あらためて — sekali lagi; anew; once more",
+        "formula": "あらためて + [Kata Kerja bentuk biasa].",
+        "meaning": "sekali lagi; anew; once more; again",
+        "explanation": "<b>あらためて</b> dipakai untuk menyatakan tindakan yang dilakukan kembali atau sekali lagi, sering dengan nuansa 'setelah jeda' atau 'dengan kesadaran baru'.",
+        "nuance": "Ada kesan 'sekali lagi, dengan kesadaran baru' — pengulangan yang disengaja.",
+        "memo": "Bandingkan: もう一度 (sekali lagi, netral) vs あらためて (sekali lagi, dengan kesadaran baru).",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "もう一度",
+            "diff": "もう一度 = sekali lagi (netral); あらためて = sekali lagi (dengan kesadaran baru)."
+          },
+          {
+            "with": "再び",
+            "diff": "再び = sekali lagi (formal); あらためて = sekali lagi (umum)."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan あらためて untuk pengulangan biasa; gunakan もう一度.",
+          "Jangan gunakan あらためて dalam tulisan sangat formal; gunakan 再び."
+        ],
+        "examples": [
+          {
+            "kanji": "あらためて<ruby>紹介<rt>しょうかい</rt></ruby>します。",
+            "id": "Saya perkenalkan sekali lagi."
+          },
+          {
+            "kanji": "あらためて<ruby>考<rt>かんが</rt></ruby>える。",
+            "id": "Berpikir sekali lagi."
+          }
+        ]
+      },
+      {
+        "level": "N3",
+        "pattern": "あえて — berani; dengan sengaja (menantang)",
+        "formula": "あえて + [Kata Kerja bentuk biasa].",
+        "meaning": "berani; dengan sengaja (menantang); dare to",
+        "explanation": "<b>あえて</b> dipakai untuk menyatakan tindakan yang dilakukan dengan berani, sering menantang konvensi atau risiko. Bisa positif atau negatif.",
+        "nuance": "Ada kesan 'berani' — tindakan yang menantang.",
+        "memo": "Bandingkan: わざと (sengaja) netral; あえて (berani/menantang) lebih kuat.",
+        "register": "Netral; umum dalam percakapan dan tulisan.",
+        "compare": [
+          {
+            "with": "わざと",
+            "diff": "わざと = sengaja (netral); あえて = berani/menantang (lebih kuat)."
+          },
+          {
+            "with": "敢えて",
+            "diff": "敢えて adalah kanji dari あえて; sama makna."
+          }
+        ],
+        "mistakes": [
+          "Jangan gunakan あえて untuk tindakan biasa; gunakan わざと.",
+          "Jangan gunakan あえて dalam tulisan sangat formal; gunakan 敢えて."
+        ],
+        "examples": [
+          {
+            "kanji": "あえて<ruby>言<rt>い</rt></ruby>う。",
+            "id": "Berani mengatakan."
+          },
+          {
+            "kanji": "あえて<ruby>反対<rt>はんたい</rt></ruby>する。",
+            "id": "Berani menentang."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "kanji": "そもそも",
+        "kana": "そもそも",
+        "romaji": "somosomo",
+        "meaning": "sejak awal; pada dasarnya"
+      },
+      {
+        "kanji": "いったい",
+        "kana": "いったい",
+        "romaji": "ittai",
+        "meaning": "apa sih; apa gerangan"
+      },
+      {
+        "kanji": "ほとんど",
+        "kana": "ほとんど",
+        "romaji": "hotondo",
+        "meaning": "hampir; hampir semua"
+      },
+      {
+        "kanji": "まったく",
+        "kana": "まったく",
+        "romaji": "mattaku",
+        "meaning": "sama sekali; benar-benar"
+      },
+      {
+        "kanji": "ひとまず",
+        "kana": "ひとまず",
+        "romaji": "hitomazu",
+        "meaning": "untuk sementara"
+      },
+      {
+        "kanji": "あらかじめ",
+        "kana": "あらかじめ",
+        "romaji": "arakajime",
+        "meaning": "sebelumnya; terlebih dahulu"
+      },
+      {
+        "kanji": "あらためて",
+        "kana": "あらためて",
+        "romaji": "aratamete",
+        "meaning": "sekali lagi; anew"
+      },
+      {
+        "kanji": "あえて",
+        "kana": "あえて",
+        "romaji": "aete",
+        "meaning": "berani; dengan sengaja"
+      }
+    ],
+    "vocabAttribution": "Materi tambahan N3 Bunpou 40 (ungkapan waktu dan penegasan lanjutan)."
   }
 ]

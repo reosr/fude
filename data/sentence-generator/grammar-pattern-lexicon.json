@@ -9253,6 +9253,94 @@
       "recognitionMarkers": [],
       "register": "Sopan (丁寧体)",
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b40-0",
+      "level": "N3",
+      "bab": 40,
+      "pattern": "そもそも — sejak awal; pada dasarnya; dari awal",
+      "meaning": "sejak awal; pada dasarnya; dari awal; in the first place",
+      "formula": "そもそも + [Kalimat].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b40-1",
+      "level": "N3",
+      "bab": 40,
+      "pattern": "いったい — apa sih; apa gerangan; ... sebenarnya",
+      "meaning": "apa sih; apa gerangan; ... sebenarnya; what on earth",
+      "formula": "いったい + [Kata Tanya] + ... (＋だろう／だろうか).",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b40-2",
+      "level": "N3",
+      "bab": 40,
+      "pattern": "ほとんど — hampir; hampir semua; hampir tidak",
+      "meaning": "hampir; hampir semua; hampir tidak; almost",
+      "formula": "ほとんど + [Kata Benda／Kalimat].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b40-3",
+      "level": "N3",
+      "bab": 40,
+      "pattern": "まったく — sama sekali; benar-benar; totally",
+      "meaning": "sama sekali; benar-benar; totally; not at all",
+      "formula": "まったく + [Kalimat] (＋ない／だ／です).",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b40-4",
+      "level": "N3",
+      "bab": 40,
+      "pattern": "ひとまず — untuk sementara; untuk saat ini; for now",
+      "meaning": "untuk sementara; untuk saat ini; for now; for the time being",
+      "formula": "ひとまず + [Kata Kerja bentuk biasa].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b40-5",
+      "level": "N3",
+      "bab": 40,
+      "pattern": "あらかじめ — sebelumnya; terlebih dahulu; in advance",
+      "meaning": "sebelumnya; terlebih dahulu; in advance; beforehand",
+      "formula": "あらかじめ + [Kata Kerja bentuk biasa].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b40-6",
+      "level": "N3",
+      "bab": 40,
+      "pattern": "あらためて — sekali lagi; anew; once more",
+      "meaning": "sekali lagi; anew; once more; again",
+      "formula": "あらためて + [Kata Kerja bentuk biasa].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
+    },
+    {
+      "id": "n3-b40-7",
+      "level": "N3",
+      "bab": 40,
+      "pattern": "あえて — berani; dengan sengaja (menantang)",
+      "meaning": "berani; dengan sengaja (menantang); dare to",
+      "formula": "あえて + [Kata Kerja bentuk biasa].",
+      "recognitionMarkers": [],
+      "register": "Sopan (丁寧体)",
+      "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."
     }
   ]
 }
