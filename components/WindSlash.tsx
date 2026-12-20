@@ -592,6 +592,7 @@ export default function WindCyclone({
     const wrap = wrapRef.current;
     const canvas = cvRef.current;
     if (!wrap || !canvas) return;
+    console.log("[WindSlash] effect start", compact);
     const state = initGL();
     if (!state || !sharedGLCanvas) return;
     const { gl, vao, rim, shard, blade, glyph, slash, tex } = state;
