@@ -8,8 +8,10 @@ import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-phot
 import {
   DEFAULT_PROFILE,
   getFudeProfile,
+  getGachaLevelInfo,
   PROFILE_UPDATED_EVENT,
   RANKS,
+  subscribeGachaXp,
   type FudeProfile,
 } from "@/lib/gamification";
 import {
@@ -45,6 +47,9 @@ import RankFrame, {
 
 // Ukuran bingkai di tiap kotak (px). Ruang kosong di atas kotak dipakai untuk mahkota, tanduk, halo, dan api aura.
 const PREVIEW_SIZE = 88;
+
+const getGachaLevelSnapshot = () => getGachaLevelInfo().level;
+const getServerGachaLevel = () => 1;
 
 function Toggle({
   active,
@@ -140,9 +145,13 @@ export default function FrameSelector({ level }: { level: number }) {
   }, []);
 
   useSyncExternalStore(subscribeGachaFrameOwnership, getGachaFrameOwnershipSnapshot, () => "");
+  // Berlangganan supaya daftar aura Cahaya langsung terbuka saat EXP Hadiah naik.
+  useSyncExternalStore(subscribeGachaXp, getGachaLevelSnapshot, getServerGachaLevel);
   const equipped = resolveSideTier(level, choice, side);
   const lightRanks = RANKS.slice(0, RANK_TIER_COUNT);
   const maxUnlocked = getMaxUnlockedTier(level);
+  const gachaInfo = getGachaLevelInfo();
+  const nextLightRank = lightRanks.find((rank) => rank.from > gachaInfo.level) ?? null;
   const items =
     viewSide === "light"
       ? lightRanks.map((rank, index) => ({
@@ -188,7 +197,7 @@ export default function FrameSelector({ level }: { level: number }) {
               Bingkai &amp; Aura
             </h3>
             <p className="mt-1 max-w-xl text-xs text-[rgb(var(--fp-muted))]">
-              Sisi Cahaya terbuka lewat naik level. Aura Gelap, Cute, Cyber, dan Es hanya didapat lewat Gacha.
+              Sisi Cahaya terbuka lewat level EXP Hadiah dari Gacha. Aura Gelap, Cute, Cyber, dan Es hanya didapat lewat Gacha.
             </p>
           </div>
           <span className="rounded-full border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-inset)/0.2)] px-3 py-1.5 text-[10px] font-bold tracking-wider text-[rgb(var(--fp-muted))]">
@@ -272,6 +281,35 @@ export default function FrameSelector({ level }: { level: number }) {
             </div>
           </div>
 
+          {viewSide === "light" && (
+            <div className="mb-4 rounded-xl border border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-inset)/0.25)] px-3.5 py-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] font-black tracking-[0.12em] text-[rgb(var(--fp-muted))]">
+                <span>LEVEL HADIAH {gachaInfo.level}</span>
+                <span className="tabular-nums">
+                  {gachaInfo.currentExp} / {gachaInfo.requiredExp} EXP HADIAH
+                </span>
+              </div>
+              <div
+                className="mt-2 h-1.5 overflow-hidden rounded-full bg-[rgb(var(--fp-inset)/0.7)]"
+                role="progressbar"
+                aria-label="Level EXP Hadiah"
+                aria-valuemin={0}
+                aria-valuemax={gachaInfo.requiredExp}
+                aria-valuenow={gachaInfo.currentExp}
+              >
+                <div
+                  className="h-full rounded-full bg-[rgb(var(--fp-gold-bright))] transition-[width] duration-500"
+                  style={{ width: `${gachaInfo.progressPercent}%` }}
+                />
+              </div>
+              <p className="mt-1.5 text-[10px] leading-relaxed text-[rgb(var(--fp-muted))]">
+                {nextLightRank
+                  ? `Aura ${nextLightRank.name} terbuka di level hadiah ${nextLightRank.from}. Dapatkan EXP Hadiah dari XP Scroll di Gacha.`
+                  : "Semua aura Cahaya sudah terbuka."}
+              </p>
+            </div>
+          )}
+
           <div className="prof-frames__grid">
             {items.map((item) => {
               const unlocked = item.unlocked;
@@ -290,7 +328,7 @@ export default function FrameSelector({ level }: { level: number }) {
                       ? `Pasang aura ${item.name}`
                       : item.gachaOnly
                         ? `${item.name} masih terkunci, buka pratinjau; dapatkan lewat Gacha`
-                        : `${item.name} masih terkunci, buka pratinjau; butuh level ${item.from}`
+                        : `${item.name} masih terkunci, buka pratinjau; butuh level hadiah ${item.from}`
                   }
                   onClick={() => {
                     if (unlocked) {
@@ -366,7 +404,7 @@ export default function FrameSelector({ level }: { level: number }) {
           <p className="prof-frames__note">
             {viewSide === "light"
               ? viewChoice === "auto"
-                ? "Otomatis: aura mengikuti rank tertinggimu. Pilih bingkai untuk memakainya."
+                ? "Otomatis: aura mengikuti level EXP Hadiah tertinggimu. Pilih bingkai untuk memakainya."
                 : "Aura dipasang manual. Pilih Otomatis untuk kembali mengikuti rank."
               : "Aura Gelap, Cute, Cyber, dan Es hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
           </p>
@@ -449,7 +487,7 @@ export default function FrameSelector({ level }: { level: number }) {
                   ? "Pratinjau animasi penuh bingkai ini."
                   : previewItem.gachaOnly
                     ? "Pratinjau animasi penuh. Dapatkan bingkai ini lewat Gacha untuk memakainya."
-                    : `Pratinjau animasi penuh. Terbuka saat level ${previewItem.from}.`}
+                    : `Pratinjau animasi penuh. Terbuka saat level hadiah ${previewItem.from}.`}
               </p>
             </div>
           </div>,
