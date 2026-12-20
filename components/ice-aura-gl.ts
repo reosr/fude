@@ -1,30 +1,28 @@
 /**
- * Mesin aura es WebGL2 untuk sisi ES (IceFrame) — "ZERO KELVIN".
+ * Mesin aura es WebGL2 untuk sisi ES (IceFrame) — "KRISTAL ES BERTINGKAT".
  *
- * Pipeline (satu konteks WebGL2 bersama, sama seperti sebelumnya, jadi IceAura/IceFrame tidak perlu diubah):
+ * Pipeline (satu konteks WebGL2 bersama, API tidak berubah, jadi IceAura/IceFrame tidak perlu diubah):
  *  1. Scene pass  -> MRT: warna (RGBA16F bila didukung) + mask cahaya HDR.
  *  2. Partikel    -> instanced: pecahan es berputar, kepingan salju, kilau bintang, debu bokeh.
  *  3. Bright pass -> downsample + threshold ke 1/4 resolusi.
  *  4. Bloom       -> blur 1/4 dan 1/8 resolusi, plus kilau horizontal.
- *  5. Composite   -> dispersi prisma radial, riak lensa gravitasi, tonemap.
+ *  5. Composite   -> dispersi prisma radial, riak lensa, tonemap.
  *
- * Bahasa visual baru: bukan lagi "istana es yang tenang" tapi ES YANG MENGAMUK — pusaran badai kutub,
- * kaca pecah yang melayang, petir beku, mandala fraktal, dan waktu yang berhenti.
+ * Prinsip desain gacha: SETIAP TIER PUNYA SATU SILUET PAHLAWAN yang langsung terbaca dari jauh,
+ * lalu tier di atasnya menumpuk lapisan baru tanpa menutupi siluet tier di bawahnya.
+ * Dasar semua tier: cincin kaca beku (kilau menyapu) + kabut kutub gelap sebagai kontras.
  *
- *   - Pusaran kutub    : spiral logaritmik + cincin angin berputar di sekeliling bingkai (semua rarity).
- *   - Cincin kaca      : cincin padat + paku keling berlian + pembuluh embun fraktal yang TUMBUH keluar.
- *   - Pecahan kaca     : pita voronoi kaca pecah yang mengorbit, tiap keping punya normal sendiri
- *                        sehingga kilau menyapu seperti sinar menyorot kaca (1 pita epic, 2 mythic, 3 legendary).
- *   - Mandala fraktal  : lipatan kaleidoskop (KIFS) 12 simetri, berevolusi terus, tidak pernah sama dua kali.
- *   - Petir beku       : sambaran bercabang dari cincin, berkedip patah-patah (mythic+).
- *   - Korona aurora    : sinar aurora radial yang menjilat keluar seperti korona matahari (mythic+).
- *   - Waktu berhenti   : cincin jam; jarum ber-tick patah-patah dengan jejak hantu (legendary).
- *   - Denyut beku      : gelombang kejut + hexagon memindai area + pecahan terlempar + petir menyambar serempak.
+ *   RARE (1-4)       "Embun Beku"     : cincin berduri kristal (14/18/22/26 duri) + embun merambat + salju halus
+ *                                       + cincin luar dengan paku berlian.
+ *   EPIC (5-7)       "Kepingan Salju" : dendrit 6 lengan berputar pelan (tier 6+ punya ranting), sinar dingin dari atas,
+ *                                       pindai heksagon yang menyala saat denyut. Duri rare mengecil.
+ *   MYTHIC (8-10)    "Mahkota Prisma" : 12 kristal tinggi selang-seling dengan tepi pelangi, pita pembiasan spektrum,
+ *                                       sinar kaustik, korona aurora. Kepingan salju mengecil jadi latar samar.
+ *   LEGENDARY (11-13)"Nol Mutlak"     : mahkota 16 kristal lebih tinggi + 3 cincin rune berputar bergantian arah,
+ *                                       jam waktu-berhenti (60 tanda, jarum patah-patah), halo matahari beku,
+ *                                       riak waktu, dan angsa es.
  *
- *   RARE (1-4)       : pusaran + cincin kaca + pembuluh embun + angin + bintang salju + pecahan melayang
- *   EPIC (5-7)       : + mandala fraktal + 1 pita kaca pecah + pindai hexagon + sinar dingin
- *   MYTHIC (8-10)    : + 2 pita kaca pecah + petir beku + korona aurora + mahkota kristal
- *   LEGENDARY (11-13): + 3 pita kaca pecah + mandala ganda 5 lipatan + jam waktu-berhenti + petir 7 cabang
+ * Denyut beku tiap 4,4 detik: gelombang kejut + kepingan salju/mahkota menyala + heksagon memindai.
  *
  * ROH ES (Hyoga no Tamashii) = ANGSA ES (Cygnus), sistem instanced:
  *   - Orbit 3D: separuh angsa terbang di elips miring, separuh di lintasan mawar (rosette 3 kelopak).
@@ -33,7 +31,7 @@
  *     Belok = menyempit lalu berbalik. Rare = angsa polos. Epic = + kilau bintang di ujung sayap.
  *     Mythic = + tiga bulu ekor panjang & jambul kristal. Legendary = + sayap hantu & cincin cahaya.
  *   - Ekor: pita manik tipis yang berawal dari ekor angsa, plus bulu es & kilau salju yang berguguran.
- *   - Jaring beku antar-angsa jadi benang petir bergerigi untuk mythic+, dengan percikan berlari.
+ *   - Jaring beku antar-angsa jadi benang bergerigi untuk mythic+, dengan percikan berlari.
  *   Waktu orb (uOT) melingkar tiap 120 dtk dan semua laju sudut kelipatan bulat TAU/120,
  *   jadi dua kanvas selalu sinkron dan tidak ada loncatan saat waktu melingkar.
  *
@@ -133,7 +131,6 @@ uniform float uTime, uPower, uGrade, uPrism, uRarity, uVariant, uPulse, uPx, uOT
 const float SPAN = ${SPAN.toFixed(2)};
 
 float PX; // ukuran satu piksel dalam satuan scene
-float T;  // waktu global
 
 float hash21(vec2 p) {
   vec3 p3 = fract(vec3(p.xyx) * 0.1031);
@@ -158,7 +155,7 @@ float noise(vec2 p) {
 float fbm(vec2 p) {
   return 0.533 * noise(p) + 0.267 * noise(p * 2.03 + 3.1) + 0.133 * noise(p * 4.01 + 7.7) + 0.067 * noise(p * 8.05 + 1.3);
 }
-// Noise periodik di sumbu x (untuk sudut): tanpa jahitan di +-PI.
+// Noise periodik di sumbu x (sudut): tanpa jahitan di +-PI.
 float pnoise(vec2 p, float per) {
   vec2 i = floor(p), f = fract(p);
   f = f * f * (3.0 - 2.0 * f);
@@ -172,7 +169,7 @@ float pnoise(vec2 p, float per) {
 float ringNoise(float ang, float k, vec2 off) {
   return noise(vec2(cos(ang), sin(ang)) * k + off);
 }
-// Ridged fbm: urat-urat tajam seperti embun beku di kaca.
+// Ridged fbm: urat tajam seperti embun beku di kaca.
 float ridged(vec2 p) {
   float a = 0.5, s = 0.0;
   for (int i = 0; i < 4; i++) {
@@ -193,6 +190,7 @@ vec3 hueRot(vec3 c, float a) {
   float ca = cos(a), sa = sin(a);
   return c * ca + cross(k, c) * sa + k * dot(k, c) * (1.0 - ca);
 }
+vec3 spectrum(float x) { return 0.5 + 0.5 * cos(TAU * (x + vec3(0.0, 0.33, 0.67))); }
 float segDist(vec2 p, vec2 a, vec2 b) {
   vec2 pa = p - a, ba = b - a;
   float h = clamp(dot(pa, ba) / max(dot(ba, ba), 0.0001), 0.0, 1.0);
@@ -222,10 +220,55 @@ vec3 crystal(vec2 lp, float len, float w, float ph) {
 vec3 crystalCol(vec3 cs, vec3 body, vec3 hi) {
   return body * (cs.x * 1.5) + hi * (cs.y * 1.05 + cs.z * 1.3);
 }
+// Deretan N kristal mengelilingi bingkai (satu sektor per piksel, murah). Selang-seling tinggi/pendek.
+vec3 crystalRing(float r, float ang, float N, float r0, float len0, float wid, float seed, float ph) {
+  float u = ang / TAU * N + 0.5;
+  float idx = floor(u);
+  float da = (fract(u) - 0.5) * TAU / N;
+  float h = hash11(mod(idx, N) + seed);
+  float alt = mod(idx, 2.0);
+  float len = len0 * mix(0.58, 1.0, alt) * (0.80 + 0.40 * h);
+  return crystal(vec2(r - r0, da * r), len, wid, ph + h);
+}
 
-// ---------- MANDALA FRAKTAL (KIFS) ----------
-// Lipat ke 12 simetri lalu iterasi lipat-geser-putar-skala. Jarak minimum ke garis/lingkaran tiap iterasi
-// membentuk renda fraktal yang berevolusi. Hasil: jarak (satuan lokal) ke garis terdekat.
+// Kepingan salju dendrit 6 lengan. x = jarak ke tulang lengan, y = jarak ke cabang. L = panjang lengan.
+// Cabang diletakkan di bagian luar lengan (yang terlihat di luar foto); lvl 1 menambah ranting kecil.
+vec2 flakeD(vec2 p, float L, float lvl) {
+  float a = atan(p.y, p.x), r = length(p);
+  float sec = PI / 3.0;
+  a = abs(mod(a + sec * 0.5, sec) - sec * 0.5);
+  p = r * vec2(cos(a), sin(a));
+  float ds = segDist(p, vec2(0.0), vec2(L, 0.0));
+  float db = 1e3;
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float s = L * (0.56 + 0.17 * fi);
+    float bl = min(s * 0.80, L * (0.30 - 0.07 * fi));
+    vec2 a0 = vec2(s, 0.0);
+    vec2 b0 = a0 + bl * vec2(0.5, 0.8660254);
+    db = min(db, segDist(p, a0, b0));
+    if (lvl > 0.5) {
+      vec2 m = a0 + (b0 - a0) * 0.60;
+      db = min(db, segDist(p, m, m + vec2(bl * 0.40, 0.0)));
+    }
+  }
+  // Garpu di ujung lengan.
+  vec2 f0 = vec2(L * 0.84, 0.0);
+  db = min(db, segDist(p, f0, f0 + L * 0.13 * vec2(0.5, 0.8660254)));
+  return vec2(ds, db);
+}
+
+// Cincin busur putus-putus (rune): panjang busur acak per segmen, berputar.
+float runeRing(float r, float ang, float R, float N, float rot, float seed, float w) {
+  float s = ang / TAU * N + rot;
+  float id = floor(s);
+  float f = fract(s);
+  float len = 0.30 + 0.55 * hash11(mod(id, N) + seed);
+  float on = smoothstep(0.0, 0.04, f) * (1.0 - smoothstep(len - 0.04, len, f));
+  return exp(-pow((r - R) / w, 2.0)) * on;
+}
+
+// ---------- MANDALA FRAKTAL (KIFS), hanya legendary ----------
 float kflake(vec2 p, float iters, float t, float seed) {
   float a = atan(p.y, p.x);
   float r = length(p);
@@ -247,48 +290,7 @@ float kflake(vec2 p, float iters, float t, float seed) {
   return d;
 }
 
-// ---------- PITA KACA PECAH (voronoi polar) ----------
-// x = isi (terang kena sinar), y = tepi menyala, z = kilau spekular yang menyapu antar-keping.
-vec3 shardBand(float r, float ang, float t, float r0, float bw, float cols, float rows, float spin, float seed, float blast, float dens) {
-  float rr = (r - r0 - blast) / bw;
-  if (rr < -0.12 || rr > 1.12) return vec3(0.0);
-  float a = (ang + spin) / TAU * cols;
-  vec2 p = vec2(a, rr * rows);
-  vec2 n = floor(p), f = fract(p);
-  float d1 = 8.0, d2 = 8.0;
-  vec2 id1 = vec2(0.0), o1 = vec2(0.0);
-  for (int j = -1; j <= 1; j++) {
-    for (int i = -1; i <= 1; i++) {
-      vec2 g = vec2(float(i), float(j));
-      vec2 cell = n + g;
-      cell.x = mod(cell.x, cols);
-      vec2 o = vec2(hash21(cell + seed), hash21(cell + seed + 17.3));
-      vec2 dv = g + o - f;
-      float dd = dot(dv, dv);
-      if (dd < d1) { d2 = d1; d1 = dd; id1 = cell; o1 = dv; }
-      else if (dd < d2) { d2 = dd; }
-    }
-  }
-  float edge = sqrt(d2) - sqrt(d1);
-  float hh = hash21(id1 + seed * 3.1);
-  // Keping yang hilang timbul acak: kaca terus pecah dan tumbuh lagi.
-  float alive = step(dens, hash21(id1 + seed + floor(t * 0.12 + hh * 9.0) * 1.37));
-  float body = smoothstep(0.04, 0.10, edge);
-  float bandA = smoothstep(-0.12, 0.10, rr) * (1.0 - smoothstep(0.90, 1.12, rr));
-  float nx = hash21(id1 + 1.1) - 0.5;
-  float ny = hash21(id1 + 2.2) - 0.5;
-  vec3 N = normalize(vec3(nx * 1.5, ny * 1.5, 0.62));
-  float la = t * 0.42 + seed;
-  vec3 L = normalize(vec3(cos(la), sin(la), 0.85));
-  float diff = max(dot(N, L), 0.0);
-  float spec = pow(diff, 26.0);
-  float edgeL = exp(-edge * edge / 0.0030);
-  float fade = alive * bandA;
-  return vec3(body * (0.06 + 0.55 * diff) * fade, edgeL * (0.30 + 0.6 * diff) * fade, spec * body * fade);
-}
-
 // ---------- GRID HEXAGON ----------
-// xy = koordinat lokal, zw = id sel.
 vec4 hexGrid(vec2 p) {
   const vec2 s = vec2(1.0, 1.7320508);
   vec4 hC = floor(vec4(p, p - vec2(0.5, 1.0)) / s.xyxy) + 0.5;
@@ -300,23 +302,7 @@ float hexDist(vec2 p) {
   return max(dot(p, vec2(0.5, 0.8660254)), p.x);
 }
 
-// ---------- PETIR BEKU ----------
-// Sambaran dari cincin keluar sepanjang arah a0. Kedutan patah-patah (8 Hz). Mengembalikan inti + pendar.
-vec2 bolt(vec2 q, float a0, float seed, float tq, float reach) {
-  vec2 lp = rot2(a0) * q;
-  float x = lp.x - 1.0;
-  if (x < 0.0 || x > reach) return vec2(0.0);
-  float xu = x / reach;
-  float n = noise(vec2(x * 6.5, seed + tq)) + 0.5 * noise(vec2(x * 15.0, seed * 1.7 + tq * 1.3)) + 0.25 * noise(vec2(x * 33.0, seed * 2.3 - tq));
-  float lat = lp.y - (n - 0.875) * 0.34 * (xu + 0.15);
-  float w = 0.011 + PX * 0.7;
-  float core = exp(-lat * lat / (w * w));
-  float glow = exp(-lat * lat / (w * w * 42.0)) * 0.30;
-  float taper = (1.0 - xu * 0.8) * smoothstep(0.0, 0.04, x);
-  return vec2(core, glow) * taper;
-}
-
-// Cincin jam: 60 tanda, 12 tebal.
+// Cincin jam: N tanda, setiap "big" tanda lebih tebal.
 float tickRing(float r, float ang, float R, float N, float big, float lenS, float lenB) {
   float a = fract(ang / TAU * N + 0.5) - 0.5;
   float lat = a * TAU * r / N;
@@ -332,7 +318,6 @@ ${ORB_COMMON}
 
 void main() {
   PX = uPx;
-  T = uTime;
   vec2 q = v * SPAN + vec2(0.0, 0.40);
   float t = uTime;
   float r = length(q);
@@ -349,7 +334,6 @@ void main() {
   float w2 = smoothstep(1.25, 1.75, rar);
   float w3 = smoothstep(2.25, 2.75, rar);
   float w4 = smoothstep(3.25, 3.75, rar);
-  float epicOnly = w2 * (1.0 - w3);
   float sub = rar < 1.5 ? tier - 1.0 : (rar < 2.5 ? tier - 5.0 : (rar < 3.5 ? tier - 8.0 : tier - 11.0));
   sub = clamp(sub, 0.0, 3.0);
 
@@ -366,22 +350,21 @@ void main() {
   vec3 aur2 = mix(p1, vec3(0.62, 0.48, 1.0), 0.50);
   float outside = smoothstep(0.99, 1.04, r);
 
-  // ---------- Latar: pusaran badai kutub (spiral logaritmik + kabut terpilin) ----------
-  vec2 vq = rot2(1.7 / (r + 0.6) - t * 0.10) * q;
+  // ---------- Latar: kabut kutub gelap di belakang bingkai (memberi kontras pada es) ----------
+  vec2 vq = rot2(1.2 / (r + 0.6) - t * 0.06) * q;
   float cloud = fbm(vq * 1.35 + vec2(0.0, t * 0.03));
-  float arms = pow(0.5 + 0.5 * cos(3.0 * ang - 3.4 * log(r + 0.15) - t * 0.30 + cloud * 2.2), 2.0);
-  float veilR = mix(2.30, 2.50, rn);
-  float veil = (1.0 - smoothstep(1.35, veilR, r)) * smoothstep(0.94, 1.0, r);
-  float seep = exp(-(r - 1.0) * 2.6);
-  vec3 veilCol = vec3(0.006, 0.018, 0.042)
-               + p1 * (0.025 + 0.11 * cloud * arms * (0.5 + 0.8 * rn) + 0.11 * seep)
-               + p2 * (0.020 + 0.06 * (1.0 - cloud) * (1.0 - 0.5 * arms) + 0.05 * seep);
-  float veilA = veil * (0.80 + 0.06 * smoothstep(0.4, 1.6, uPower));
+  float veilR = mix(2.10, 2.50, rn);
+  float veil = (1.0 - smoothstep(1.30, veilR, r)) * smoothstep(0.94, 1.0, r);
+  float seep = exp(-(r - 1.0) * 2.8);
+  vec3 veilCol = vec3(0.005, 0.016, 0.040)
+               + p1 * (0.020 + 0.075 * cloud * (0.4 + 0.8 * rn) + 0.10 * seep)
+               + p2 * (0.015 + 0.045 * (1.0 - cloud) + 0.045 * seep);
+  float veilA = veil * (0.78 + 0.06 * smoothstep(0.4, 1.6, uPower));
 
   vec3 emit = vec3(0.0);
   vec3 auroraE = vec3(0.0);
 
-  // ---------- Orb roh: cahaya pada cincin + benang petir beku antar-orb ----------
+  // ---------- Orb roh: cahaya pada cincin + benang beku antar-angsa ----------
   float orbLight = 0.0;
   if (uOrbCount > 0.5) {
     vec3 op[12];
@@ -418,7 +401,7 @@ void main() {
     emit += mix(iceWhite, p2, 0.35) * web * 0.55 * smoothstep(0.99, 1.06, r);
   }
 
-  // ---------- Cincin kaca beku (semua rarity) ----------
+  // ================= DASAR (semua rarity): cincin kaca beku =================
   float crust = 0.80 + 0.20 * ringNoise(ang, 3.0, vec2(t * 0.05, 0.0));
   float rimX = r - 1.028;
   float rimCore = exp(-rimX * rimX * 1000.0) * crust;
@@ -428,17 +411,16 @@ void main() {
   float rimFlow = 0.68 + 0.32 * pow(0.5 + 0.5 * cos(ang * 2.0 - t * 0.85), 2.0);
   float sweep1 = pow(max(0.0, cos(ang - t * 0.55)), 30.0);
   float sweep2 = pow(max(0.0, cos(ang + PI * 0.8 - t * 0.31)), 18.0) * 0.6;
-  float sweep3 = pow(max(0.0, cos(ang - PI * 0.4 + t * 0.9)), 60.0) * 0.8 * w3;
-  float spec = (sweep1 + sweep2 + sweep3) * exp(-pow((r - 1.020) / 0.020, 2.0));
+  float spec = (sweep1 + sweep2) * exp(-pow((r - 1.020) / 0.020, 2.0));
   vec3 rimCol = mix(p1, p2, 0.35 + 0.30 * sin(ang * 3.0 + t * 0.45));
   emit += rimCol * (rimCore * 0.85 + rimGlow * 0.17 * rimFlow) * (1.0 + 0.7 * pulse);
   emit += iceWhite * (rimHot * 1.0 + spec * 1.5);
   emit += iceWhite * orbLight * (rimHot * 1.5 + rimCore * 0.6 + rimGlow * 0.35);
 
-  // ================= RARE+ : cincin ganda, paku berlian, pembuluh embun, angin kutub =================
+  // ================= RARE : "EMBUN BEKU" - cincin berduri kristal + embun merambat =================
   if (w1 > 0.002) {
-    // Cincin luar tipis + paku keling berlian (48 buah, tiap 4 lebih besar).
-    float ring2 = exp(-pow((r - 1.082) / max(0.0035, PX * 0.7), 2.0)) * 0.55;
+    // Cincin luar tipis + paku berlian.
+    float ring2 = exp(-pow((r - 1.082) / max(0.0035, PX * 0.7), 2.0)) * 0.50;
     float rv = fract(ang / TAU * 48.0 + 0.5) - 0.5;
     float ridx = floor(ang / TAU * 48.0 + 0.5);
     float big = step(mod(ridx, 4.0), 0.5);
@@ -447,57 +429,31 @@ void main() {
     float twk = 0.6 + 0.4 * sin(t * 1.7 + ridx * 2.3);
     emit += mix(iceWhite, p2, 0.3) * (ring2 + rivet * twk) * w1;
 
-    // Pembuluh embun fraktal: tumbuh dari cincin keluar; saat denyut menjalar jauh.
-    float reachV = 0.10 + 0.055 * rar + 0.55 * pulse + 0.04 * grade;
+    // Duri kristal: pahlawan tier rare. Mengecil saat naik ke epic agar tidak bertabrakan dengan kepingan salju.
+    float nT = 14.0 + 4.0 * sub;
+    vec3 th = crystalRing(r, ang, nT, 1.022, mix(0.30 + 0.025 * sub, 0.17, w2), 0.050, 3.3, t * 0.15);
+    emit += crystalCol(th, mix(p1, iceWhite, 0.40), iceWhite) * 0.70 * w1 * (1.0 + 0.25 * pulse);
+
+    // Embun merambat dari cincin; saat denyut menjalar jauh.
+    float reachV = 0.10 + 0.05 * rar + 0.55 * pulse + 0.04 * grade;
     float gate = exp(-(r - 1.0) / reachV) * smoothstep(1.03, 1.07, r);
     float rg = ridged(q * 3.3 + vec2(t * 0.025, -t * 0.02) + vec2(cos(ang * 2.0), sin(ang * 2.0)) * 0.3);
     float vein = smoothstep(0.44 - 0.12 * gate, 0.80, rg) * gate;
-    emit += mix(iceWhite, p2, 0.30) * vein * (0.55 + 0.35 * pulse) * w1;
-
-    // Angin kutub: arus melingkar berkecepatan beda tiap radius (3 lapis).
-    float wind = 0.0;
-    for (int i = 0; i < 3; i++) {
-      float fi = float(i);
-      float per = 24.0 + 12.0 * fi;
-      float rs = 11.0 + 4.0 * fi;
-      float off = t * (0.55 + 0.25 * fi) / (r + 0.35) * (mod(fi, 2.0) < 0.5 ? 1.0 : -1.0);
-      float nw = pnoise(vec2(ang / TAU * per + off * per * 0.16, r * rs + fi * 7.3), per);
-      wind += smoothstep(0.66, 0.92, nw) * (0.62 - 0.12 * fi);
-    }
-    float windMask = smoothstep(1.10, 1.28, r) * (1.0 - smoothstep(1.45, 1.95, r));
-    emit += mix(iceWhite, p2, 0.45) * wind * windMask * (0.20 + 0.04 * w2) * w1;
-
-    // Bintang salju besar tipis berputar (hanya rare; epic ke atas diganti mandala).
-    if (w2 < 0.999) {
-      float sa = ang * 6.0 + t * 0.3 + sub * 0.5;
-      float star = pow(abs(cos(sa)), 28.0) * exp(-pow((r - 1.30) / 0.10, 2.0)) * 0.7;
-      star += pow(abs(cos(sa * 0.5 + 0.6)), 40.0) * exp(-pow((r - 1.52) / 0.14, 2.0)) * 0.4 * step(1.0, sub);
-      emit += iceWhite * star * (1.0 - w2) * w1 * outside;
-    }
+    emit += mix(iceWhite, p2, 0.30) * vein * (0.38 + 0.35 * pulse) * w1;
   }
 
-  // ================= EPIC+ : mandala fraktal, pita kaca pecah, pindai hexagon =================
+  // ================= EPIC : "KEPINGAN SALJU" - dendrit 6 lengan + heksagon + sinar dingin =================
   if (w2 > 0.002) {
-    // Mandala fraktal: lipatan 12 simetri; legendary = dua lapis berlawanan arah dan 5 iterasi.
-    float it1 = 3.0 + w3;
-    vec2 mp = rot2(t * 0.035 + sub * 0.4) * q / 1.62;
-    float dm = kflake(mp, it1, t, sub * 1.7) * 1.62;
-    float lw = 0.011 + PX * 1.0;
-    float lineM = exp(-dm * dm / (lw * lw));
-    float haloM = exp(-dm * dm / (lw * lw * 40.0)) * 0.22;
-    float mMask = smoothstep(1.26, 1.40, r) * (1.0 - smoothstep(1.88, 2.00, r));
-    float sheen = 0.80 + 0.20 * sin(t * 0.9 - r * 4.0);
-    vec3 mcol = mix(iceWhite, p2, 0.30 + 0.25 * smoothstep(1.3, 1.9, r));
-    emit += mcol * (lineM * 1.15 + haloM * 1.1) * mMask * sheen * w2;
-
-    // Pita kaca pecah.
-    float blast = pulse * 0.22;
-    vec3 sb = shardBand(r, ang, t, 1.14, 0.30, 52.0, 2.0, t * 0.045, 3.1, blast, 0.24);
-    emit += (mix(iceBlue, iceWhite, 0.35) * sb.x * 0.95 + iceWhite * (sb.y * 0.70 + sb.z * 1.5)) * w2 * outside * (1.0 - 0.25 * w3);
-    if (w3 > 0.002) {
-      vec3 sb1 = shardBand(r, ang, t, 1.80, 0.28, 78.0, 2.0, -t * 0.036, 8.7, blast * 1.5, mix(0.58, 0.40, w4));
-      emit += (mix(iceBlue, p2, 0.5) * sb1.x * 0.85 + iceWhite * (sb1.y * 0.60 + sb1.z * 1.3)) * w3 * outside;
-    }
+    float L1 = mix(1.92 + 0.06 * sub, 1.58, w3);
+    vec2 fq = rot2(t * 0.045) * q;
+    vec2 fd = flakeD(fq, L1, step(0.5, sub));
+    float lw = 0.0125 + PX * 1.0;
+    float tipFade = 1.0 - smoothstep(L1 * 0.90, L1 + 0.04, r);
+    float spine = exp(-fd.x * fd.x / (lw * lw)) + exp(-fd.x * fd.x / (lw * lw * 38.0)) * 0.20;
+    float limb = exp(-fd.y * fd.y / (lw * lw * 0.55)) * 0.80 + exp(-fd.y * fd.y / (lw * lw * 24.0)) * 0.14;
+    float lit = 0.80 + 0.20 * sin(t * 0.9 - r * 5.0) + 0.7 * pulse;
+    vec3 fcol = mix(iceWhite, p2, 0.22 + 0.30 * smoothstep(1.2, 1.9, r));
+    emit += fcol * (spine + limb) * smoothstep(1.03, 1.12, r) * tipFade * lit * w2 * mix(0.95, 0.45, w3);
 
     // Sinar dingin dari atas.
     float n1 = ringNoise(ang, 2.6, vec2(t * 0.06, 1.7));
@@ -507,7 +463,7 @@ void main() {
     float upw = 0.55 + 0.45 * smoothstep(-0.7, 0.9, sin(ang));
     emit += mix(p2, iceWhite, 0.55) * rays * reach * upw * 0.20 * w2;
 
-    // Pindai hexagon: grid heksagonal menyala mengikuti gelombang kejut, plus kilat samar yang acak saat idle.
+    // Pindai heksagon mengikuti gelombang kejut.
     {
       vec2 hp = q * 4.4;
       vec4 hg = hexGrid(hp);
@@ -516,119 +472,108 @@ void main() {
       float cellR = length(hg.zw * vec2(1.0, 1.7320508)) / 4.4;
       float rad2 = 1.04 + shockPh * (1.15 + 0.2 * rar);
       float waveH = exp(-pow((cellR - rad2) / 0.20, 2.0)) * pulse;
-      float hr = hash21(hg.zw);
-      float idle = pow(0.5 + 0.5 * sin(t * (0.5 + hr) + hr * 40.0), 18.0) * 0.28;
+      float hrr = hash21(hg.zw);
+      float idle = pow(0.5 + 0.5 * sin(t * (0.5 + hrr) + hrr * 40.0), 18.0) * 0.22;
       float hMask = smoothstep(1.06, 1.2, r) * (1.0 - smoothstep(1.9, 2.5, r));
-      emit += mix(iceWhite, p2, 0.4) * (hEdge * (waveH * 1.3 + idle) + (hd > 0.07 ? waveH * 0.22 * hr : 0.0)) * hMask * w2;
+      emit += mix(iceWhite, p2, 0.4) * hEdge * (waveH * 1.3 + idle) * hMask * w2;
     }
   }
 
-  // ================= MYTHIC+ : petir beku, korona aurora, mahkota kristal =================
+  // ================= MYTHIC : "MAHKOTA PRISMA" - mahkota kristal 12 + pembiasan spektrum + aurora =================
   if (w3 > 0.002) {
-    // Petir beku: kedutan 8 Hz; saat denyut semua cabang menyambar penuh.
-    float tq = floor(t * 8.0);
-    float nBolts = 3.0 + 4.0 * w4;
-    float lite = 0.0;
-    for (int i = 0; i < 7; i++) {
-      float fi = float(i);
-      if (fi >= nBolts) break;
-      float a0 = fi * TAU / nBolts + t * (mod(fi, 2.0) < 0.5 ? 0.06 : -0.045) + 0.7 * hash11(fi + 3.0);
-      float da = wrapA(ang - a0);
-      float strike = 0.40 + 0.60 * step(0.45, hash21(vec2(fi * 7.1, floor(t * 3.0 + fi * 0.37))));
-      strike = max(strike * 0.55, pulse);
-      if (abs(da) > 0.55) continue;
-      vec2 b = bolt(q, a0, fi * 5.3, tq + fi * 3.0, 0.95 + 0.25 * w4);
-      lite += (b.x * 2.4 + b.y * 1.4) * strike;
-      // Cabang sekunder dari cincin pada offset sudut.
-      vec2 b2 = bolt(q, a0 - 0.22, fi * 9.1 + 2.0, tq * 1.3 + fi, 0.55);
-      lite += (b2.x * 1.4 + b2.y * 0.9) * strike * 0.8;
-    }
-    emit += mix(iceWhite, aur2, 0.40) * lite * 1.5 * w3 * outside;
+    // Mahkota: kristal tinggi selang-seling (12 mythic, 16 legendary).
+    float nC = w4 > 0.5 ? 16.0 : 12.0;
+    float growC = 1.0 + 0.40 * pulse;
+    vec3 cr = crystalRing(r, ang, nC, 1.000, (0.60 + 0.06 * sub + 0.14 * w4) * growC, 0.074, 7.7, t * 0.20);
+    vec3 crBody = mix(iceBlue, iceWhite, 0.30);
+    emit += crystalCol(cr, crBody, iceWhite) * 0.78 * w3 * (1.0 + 0.3 * pulse);
+    // Pantulan prisma di sisi kristal: tepi menyala warna pelangi.
+    emit += spectrum(ang / TAU * 3.0 + r * 0.9 + t * 0.05) * (cr.y * 0.45 + cr.z * 0.30) * 0.75 * w3;
 
-    // Korona aurora: sinar radial yang menjilat keluar; warna bergeser hijau-cyan -> violet sepanjang radius.
+    // Pita pembiasan: pita tipis berwarna spektrum tepat di luar cincin + sinar kaustik.
+    float fr = exp(-pow((r - 1.060) / 0.014, 2.0));
+    float fn = 0.65 + 0.35 * pnoise(vec2(ang / TAU * 24.0 + t * 0.12, 1.0), 24.0);
+    emit += spectrum(ang / TAU * 2.0 - t * 0.04) * fr * fn * 0.70 * w3;
+    float cc = pnoise(vec2(ang / TAU * 36.0 + t * 0.10, r * 2.0), 36.0);
+    float crays = smoothstep(0.58, 0.95, cc) * exp(-(r - 1.05) * 2.0) * smoothstep(1.07, 1.22, r);
+    emit += spectrum(ang / TAU * 2.0 + r * 0.7 + t * 0.03) * crays * 0.36 * w3;
+
+    // Korona aurora: sinar radial, hijau-cyan -> violet.
     float c1 = pnoise(vec2(ang / TAU * 40.0 + t * 0.20, r * 1.3 - t * 0.12), 40.0);
     float c2 = pnoise(vec2(ang / TAU * 92.0 - t * 0.33, r * 0.9 + 3.0), 92.0);
     float cray = pow(smoothstep(0.42, 0.90, c1 * 0.6 + c2 * 0.4), 2.0);
-    float cfall = exp(-(r - 1.1) * 1.6) * smoothstep(1.08, 1.26, r) * (1.0 - smoothstep(1.70 + 0.22 * w4, 2.00 + 0.28 * w4, r));
+    float cfall = exp(-(r - 1.1) * 1.6) * smoothstep(1.08, 1.26, r) * (1.0 - smoothstep(1.55 + 0.20 * w4, 1.85 + 0.25 * w4, r));
     float ctop = 0.65 + 0.35 * smoothstep(-0.8, 0.9, sin(ang));
     float cshim = 0.75 + 0.25 * sin(ang * 5.0 + t * 0.6 + r * 6.0);
     vec3 cCol = mix(aur1, aur2, smoothstep(1.1, 2.1, r));
     cCol = pow(cCol, vec3(1.6)) * 3.4;
-    auroraE += cCol * cray * cfall * ctop * cshim * (1.9 + 0.5 * w4) * w3;
-
-    // Mahkota kristal: 5 bilah (mythic) -> 9 bilah (legendary).
-    float rr = r - 1.0;
-    if (rr >= -0.02) {
-      float nBl = 5.0 + 4.0 * w4;
-      float mid = (nBl - 1.0) * 0.5;
-      float grow = 1.0 + 0.45 * pulse;
-      for (int i = 0; i < 9; i++) {
-        float fi = float(i);
-        if (fi >= nBl) break;
-        float a = PI * 0.5 + (fi - mid) * (0.40 - 0.03 * w4) + 0.04 * sin(t * 0.45 + fi);
-        float len = (0.54 - 0.065 * abs(fi - mid) * (1.0 - 0.3 * w4)) * (1.0 + 0.10 * sub) * grow;
-        vec3 cs = crystal(vec2(rr, wrapA(ang - a) * r), len, 0.072, t * 0.2 + fi * 0.3);
-        emit += crystalCol(cs, mix(iceWhite, p3, 0.22), iceWhite) * 0.62 * w3;
-      }
-    }
+    auroraE += cCol * cray * cfall * ctop * cshim * (0.55 + 0.30 * w4) * w3;
   }
 
-  // ================= LEGENDARY : waktu berhenti =================
+  // ================= LEGENDARY : "NOL MUTLAK" - cincin rune, jam waktu-berhenti, mandala, halo =================
   if (w4 > 0.002) {
-    float RC = 2.04;
-    float tk = tickRing(r, ang, RC, 60.0, 5.0, 0.040, 0.085);
-    emit += mix(iceWhite, p2, 0.30) * tk * 1.15 * w4;
-    emit += iceWhite * exp(-pow((r - (RC - 0.095)) / max(0.0035, PX * 0.7), 2.0)) * 0.45 * w4;
-    emit += iceWhite * exp(-pow((r - (RC + 0.07)) / max(0.0030, PX * 0.6), 2.0)) * 0.30 * w4;
-    // Jarum ber-tick: loncat tiap ~1,25 dtk dengan easing patah, lalu diam (waktu "terkunci").
+    // Tiga cincin rune berputar bergantian arah.
+    float rw = 0.0075 + PX * 0.7;
+    float rr1 = runeRing(r, ang, 1.46, 9.0, t * 0.12, 1.0, rw);
+    float rr2 = runeRing(r, ang, 1.70, 14.0, -t * 0.09, 5.0, rw * 0.9);
+    float rr3 = runeRing(r, ang, 1.95, 20.0, t * 0.06, 9.0, rw * 0.8);
+    emit += mix(iceWhite, aur1, 0.30) * (rr1 + rr2 * 0.85 + rr3 * 0.70) * 1.05 * w4;
+
+    // Jam waktu-berhenti: 60 tanda, jarum yang loncat patah-patah dengan jejak hantu.
+    float RC = 2.06;
+    float tk = tickRing(r, ang + t * 0.01, RC, 60.0, 5.0, 0.040, 0.085);
+    emit += mix(iceWhite, p2, 0.30) * tk * 1.05 * w4;
+    emit += iceWhite * exp(-pow((r - (RC - 0.095)) / max(0.0035, PX * 0.7), 2.0)) * 0.40 * w4;
     float sp = t * 0.8;
-    float stepIdx = floor(sp);
     float fr = fract(sp);
     float eas = 1.0 - pow(1.0 - min(fr * 6.0, 1.0), 4.0);
-    float handA = PI * 0.5 - (stepIdx + eas) * TAU / 60.0;
+    float handA = PI * 0.5 - (floor(sp) + eas) * TAU / 60.0;
     float da = wrapA(ang - handA);
     float lat = da * r;
     float handBody = exp(-lat * lat / (0.0110 * 0.0110 + PX * PX * 0.6)) * smoothstep(1.62, 1.74, r) * (1.0 - smoothstep(RC - 0.01, RC + 0.02, r));
-    float ghost = step(da, 0.0) * exp(da * 7.0) * smoothstep(1.7, 1.95, r) * (1.0 - smoothstep(RC - 0.02, RC + 0.03, r)) * 0.75;
-    float tickFlash = exp(-fr * 14.0);
-    emit += iceWhite * (handBody * 1.2 + ghost) * w4;
-    emit += iceWhite * exp(-pow((r - RC) / 0.03, 2.0)) * exp(-da * da / 0.012) * (0.6 + 2.2 * tickFlash) * w4;
+    float ghost = step(da, 0.0) * exp(da * 7.0) * smoothstep(1.7, 1.95, r) * (1.0 - smoothstep(RC - 0.02, RC + 0.03, r)) * 0.70;
+    emit += iceWhite * (handBody * 1.1 + ghost) * w4;
+    emit += iceWhite * exp(-pow((r - RC) / 0.03, 2.0)) * exp(-da * da / 0.012) * (0.5 + 2.0 * exp(-fr * 14.0)) * w4;
+
+    // Halo matahari beku: sinar cahaya lebar yang berdenyut tepat di luar cincin.
+    float sun = exp(-(r - 1.0) * 2.4) * smoothstep(1.02, 1.12, r) * (0.55 + 0.45 * pnoise(vec2(ang / TAU * 18.0 + t * 0.05, 4.0), 18.0));
+    emit += mix(iceWhite, p2, 0.45) * sun * (0.24 + 0.22 * pulse) * w4;
+
     // Riak waktu: dua cincin memuai pelan.
     for (int i = 0; i < 2; i++) {
       float fi = float(i);
       float ph = fract(t * (0.15 + 0.04 * fi) + 0.15 + fi * 0.5);
       float radw = 1.05 + pow(ph, 0.85) * 1.10;
       float wv = 0.035 + 0.050 * ph;
-      emit += mix(iceWhite, p2, 0.30) * exp(-pow((r - radw) / wv, 2.0)) * 0.30 * pow(1.0 - ph, 1.6) * smoothstep(0.0, 0.06, ph) * w4;
+      emit += mix(iceWhite, p2, 0.30) * exp(-pow((r - radw) / wv, 2.0)) * 0.28 * pow(1.0 - ph, 1.6) * smoothstep(0.0, 0.06, ph) * w4;
     }
   }
 
-  // ---------- Gelombang kejut beku (rarity apa pun; lebih besar di rarity tinggi) ----------
+  // ---------- Gelombang kejut beku ----------
   if (w1 > 0.002 && pulse > 0.003) {
     float rad = 1.04 + shockPh * (0.90 + 0.14 * rar);
     float wv = 0.022 + 0.075 * shockPh;
     float ringS = exp(-pow((r - rad) / wv, 2.0));
     float frag = 0.62 + 0.38 * ringNoise(ang, 6.0, vec2(0.0, 3.3));
     emit += mix(iceWhite, p2, 0.35) * ringS * frag * pow(pulse, 0.9) * (0.85 + 0.18 * rar) * smoothstep(1.0, 1.04, r) * w1;
-    // Gema gema kedua yang menyusul lebih lambat.
     float rad3 = 1.04 + pow(shockPh, 1.4) * (0.78 + 0.12 * rar);
     emit += iceWhite * exp(-pow((r - rad3) / (wv * 0.7), 2.0)) * pow(pulse, 1.4) * 0.40 * smoothstep(1.0, 1.04, r) * w2;
   }
 
   // Napas & kekuatan aura.
   float beat = 0.94 + 0.06 * sin(t * 1.8) + 0.025 * sin(t * 3.6 + 1.3);
-  float rarityEnv = 1.02 - 0.085 * rar;
+  float rarityEnv = 1.02 - 0.075 * rar;
   float env = (0.44 + 0.30 * clamp(uPower, 0.0, 2.0)) * beat * rarityEnv * (0.90 + 0.10 * grade);
   emit *= env * (1.0 + 0.25 * pulse);
 
-  // Gradasi warna es: putih panas di cincin -> cyan jenuh -> palet aksen di luar.
+  // Gradasi warna es ringan: pusat putih panas, tepi luar condong ke palet. Warna tiap elemen tetap terjaga.
   {
     float lum = dot(emit, vec3(0.30, 0.50, 0.20));
     vec3 d1 = p1 * p1 * 1.15;
     vec3 d2 = p2 * p2;
     vec3 tint = mix(vec3(1.0), d1, smoothstep(1.02, 1.40, r));
     tint = mix(tint, d2 * 0.85 + d1 * 0.25, smoothstep(1.45, 2.35, r) * (0.65 + 0.35 * sin(ang * 2.0 + t * 0.15)));
-    emit = mix(emit, tint * lum * 1.25, 0.78);
+    emit = mix(emit, tint * lum * 1.25, 0.32);
   }
   emit += auroraE * env * 1.7 * (1.0 + 0.15 * pulse);
 
