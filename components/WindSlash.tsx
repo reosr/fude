@@ -588,6 +588,7 @@ export default function WindCyclone({
   const cvRef = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
+    console.log("[WindSlash] useEffect entered, compact=", compact);
     if (compact) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const wrap = wrapRef.current;
