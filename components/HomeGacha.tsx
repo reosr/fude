@@ -24,16 +24,14 @@ import {
 } from "../lib/gacha-rewards";
 import {
   getFudeProfile,
-  getFudeXp,
   getFudeTokens,
   spendFudeTokensOnce,
   PROFILE_UPDATED_EVENT,
   TOKEN_UPDATED_EVENT,
-  awardXpOnce,
+  awardGachaXpOnce,
   type FudeProfile,
 } from "../lib/gamification";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
-import { withoutDailyXp } from "../lib/daily-activity";
 
 type Phase = "idle" | "charging" | "reveal" | "summary";
 
@@ -211,7 +209,7 @@ function RewardCaption({ reward }: { reward: GachaReward }) {
       </div>
       <div className="gx-rise mt-1.5 text-base font-semibold text-[#DAD8F5]" style={{ animationDelay: "1.5s", textShadow: "0 1px 4px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.8)" }}>
         {rewardSubtitle(reward)}
-        {reward.kind !== "frame" && <span className="font-bold" style={{ color: GOLD }}> +{reward.xp} XP</span>}
+        {reward.kind !== "frame" && <span className="font-bold" style={{ color: GOLD }}> +{reward.xp} EXP Hadiah</span>}
       </div>
     </div>
   );
@@ -292,6 +290,15 @@ const GACHA_CSS = `
 .gx-spin { animation: gx-spin 60s linear infinite; }
 .gx-spin-rev { animation: gx-spin 40s linear infinite reverse; }
 
+/* Aura medali token saat di-hover: cahaya berputar seperti sihir yang aktif. */
+.gx-medal-aura {
+  background:
+    radial-gradient(circle, rgba(240,201,106,0.5) 0%, rgba(155,140,255,0.28) 46%, transparent 72%),
+    conic-gradient(from 0deg, transparent 0deg, rgba(240,201,106,0.9) 70deg, rgba(155,140,255,0.85) 165deg, transparent 250deg, rgba(240,201,106,0.75) 320deg, transparent 360deg);
+  filter: blur(12px);
+  animation: gx-spin 5s linear infinite;
+}
+
 /* Latar aurora lembut untuk layar ringkasan, melanjutkan nuansa langit malam dari kanvas WebGL */
 @keyframes gx-aurora {
   0%   { transform: translate3d(-5%, -3%, 0) scale(1.05) rotate(0deg); opacity: .55; }
@@ -314,7 +321,7 @@ const GACHA_CSS = `
 
 @media (prefers-reduced-motion: reduce) {
   .gx-shake, .gx-impact, .gx-fade, .gx-appear, .gx-star, .gx-wipe, .gx-rise, .gx-pulse, .gx-float,
-  .gx-spin, .gx-spin-rev, .gx-aurora { animation: none !important; }
+  .gx-spin, .gx-spin-rev, .gx-aurora, .gx-medal-aura { animation: none !important; }
 }
 `;
 
@@ -404,6 +411,8 @@ export default function HomeGacha() {
   const [summaryPick, setSummaryPick] = useState(0);
   // Centang "Lewati animasi": roll langsung menampilkan hasil, tanpa charging dan reveal.
   const [skipAll, setSkipAll] = useState(false);
+  // Jumlah panggilan yang dipilih lewat toggle di dekat medali: 1x atau 10x.
+  const [pullCount, setPullCount] = useState<PullCount>(1);
 
   const anchorRef = useRef<HTMLDivElement>(null);
   const rewardsRef = useRef<GachaReward[]>([]);
@@ -584,15 +593,10 @@ export default function HomeGacha() {
   }, [phase, revealIndex, grantRewards]);
 
   const resetToIdle = useCallback(() => {
-    // Berikan XP yang tertunda tepat saat gacha ditutup, jadi animasi unlock level tampil di beranda.
+    // Berikan EXP Hadiah yang tertunda tepat saat gacha ditutup, jadi animasi unlock aura tampil di beranda.
     const pendingXp = pendingXpRef.current;
     pendingXpRef.current = [];
-    // XP dari XP Scroll bukan XP belajar: jangan dihitung ke target harian dan streak.
-    if (pendingXp.length > 0) {
-      withoutDailyXp(getFudeXp, () => {
-        pendingXp.forEach((entry) => awardXpOnce(entry.id, entry.xp));
-      });
-    }
+    pendingXp.forEach((entry) => awardGachaXpOnce(entry.id, entry.xp));
     rewardsRef.current = [];
     setPhase("idle");
     setQueue([]);
@@ -701,7 +705,7 @@ export default function HomeGacha() {
                 {summaryXp > 0 && (
                   <div className="self-stretch text-right">
                     <p className="text-[0.6rem] font-bold uppercase tracking-wider text-[#9A98C4]">
-                      Total XP
+                      Total EXP Hadiah
                     </p>
                     <p className="font-mincho text-xl font-black leading-tight" style={{ color: GOLD }}>
                       +{summaryXp}
@@ -743,7 +747,7 @@ export default function HomeGacha() {
                         </div>
                         <div className="mt-0.5 text-xs font-medium text-[#B4B2D8]">
                           {rewardSubtitle(pickedSummary)}
-                          {pickedSummary.kind !== "frame" && <span className="font-bold" style={{ color: GOLD }}> +{pickedSummary.xp} XP</span>}
+                          {pickedSummary.kind !== "frame" && <span className="font-bold" style={{ color: GOLD }}> +{pickedSummary.xp} EXP Hadiah</span>}
                         </div>
                       </div>
                     );
@@ -900,7 +904,7 @@ export default function HomeGacha() {
                 Gacha
               </h3>
               <p className="gx-desc mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-[#B5B0A7] lg:mx-0">
-                Panggil bingkai avatar Gelap, Cute, Cyber, atau Es, dan XP Scroll lewat lingkaran pemanggilan. Setiap roll memakai 1 token.
+                Panggil bingkai avatar Gelap, Cute, Cyber, atau Es, dan XP Scroll lewat lingkaran pemanggilan. Klik medali untuk memanggil; XP Scroll memberi EXP Hadiah untuk membuka Aura Cahaya.
               </p>
 
               <ul
@@ -932,61 +936,77 @@ export default function HomeGacha() {
                 ))}
               </ul>
 
-              <div className="mt-6 flex flex-wrap justify-center gap-3 lg:justify-start">
-              {PULL_COUNTS.map((count) => {
-                const primary = count === 10;
-                const short = !isAdmin && tokens < count;
-                return (
-                  <button
-                    key={count}
-                    type="button"
-                    onClick={() => handleRoll(count)}
-                    disabled={phase !== "idle"}
-                    className={
-                      "group relative inline-flex min-h-14 min-w-36 flex-col items-start justify-center rounded-2xl px-5 py-3 text-left font-black leading-tight transition hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D] disabled:pointer-events-none disabled:opacity-60 " +
-                      (primary
-                        ? "text-[#1A1206] shadow-[0_12px_30px_-14px_rgba(184,134,11,0.9)]"
-                        : "border border-[#B8860B]/50 bg-[#121110]/60 text-[#D9B66D] hover:border-[#D9B66D] hover:bg-[#B8860B]/10") +
-                      (short ? " saturate-50" : "")
-                    }
-                    style={
-                      primary
-                        ? { background: "linear-gradient(135deg, #FFE9A8, #E7C271 45%, #B8860B)" }
-                        : undefined
-                    }
-                  >
-                    <span className="text-base">{phase !== "idle" ? "Memanggil…" : `Panggil ${count}x`}</span>
-                    <span className={"text-[11px] font-bold " + (primary ? "text-[#1A1206]/70" : "opacity-70")}>
-                      {isAdmin ? "Gratis (admin)" : `${count} token`}
-                    </span>
-                    </button>
-                  );
-                })}
-              </div>
             </div>
 
-            {/* Medali token: lingkaran pemanggilan WebGL berpusat di elemen ini */}
+            {/* Medali token = tombol panggil. Hover/fokus menyalakan aura; toggle di bawah memilih 1x atau 10x. */}
             <div className="order-1 flex flex-col items-center gap-2.5 lg:order-2">
               <div
                 data-fx-center
-                className="relative flex h-36 w-36 items-center justify-center rounded-full sm:h-44 sm:w-44"
+                className="group/medal relative flex h-36 w-36 items-center justify-center rounded-full sm:h-44 sm:w-44"
               >
+                {/* Aura sihir yang menyala saat medali di-hover atau difokus */}
+                <span
+                  aria-hidden="true"
+                  className="gx-medal-aura pointer-events-none absolute inset-[-16%] rounded-full opacity-0 transition-opacity duration-300 group-hover/medal:opacity-100 group-focus-within/medal:opacity-100 motion-reduce:transition-none"
+                />
                 {/* Pelat gelap di tengah supaya angka token tidak tertutup garis bintang */}
-                <div
-                  role="img"
-                  aria-label={isAdmin ? "Token tak terbatas (admin)" : `Saldo ${tokens} token`}
-                  className="relative flex h-24 w-24 items-center justify-center rounded-full border border-[#B8860B]/35 bg-[#121110]/90 shadow-[inset_0_0_18px_rgba(0,0,0,0.75)] backdrop-blur-sm sm:h-28 sm:w-28"
+                <button
+                  type="button"
+                  onClick={() => handleRoll(pullCount)}
+                  disabled={phase !== "idle"}
+                  aria-label={
+                    isAdmin
+                      ? `Panggil ${pullCount}x gacha (gratis admin)`
+                      : `Panggil ${pullCount}x gacha (${pullCount} token, saldo ${tokens})`
+                  }
+                  className="relative flex h-24 w-24 items-center justify-center rounded-full border border-[#B8860B]/35 bg-[#121110]/90 shadow-[inset_0_0_18px_rgba(0,0,0,0.75)] backdrop-blur-sm transition duration-300 hover:scale-105 hover:border-[#F5D88E]/80 hover:shadow-[0_0_34px_rgba(240,201,106,0.55),inset_0_0_18px_rgba(0,0,0,0.75)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] active:scale-100 disabled:cursor-wait disabled:opacity-70 motion-reduce:transition-none sm:h-28 sm:w-28"
                 >
                   <span
-                    className="font-mincho text-3xl font-black leading-none tabular-nums text-[#F1EBDD] sm:text-4xl"
+                    className="font-mincho text-3xl font-black leading-none tabular-nums text-[#F1EBDD] transition group-hover/medal:text-[#FFF3D1] motion-reduce:transition-none sm:text-4xl"
                     style={{ textShadow: "0 0 18px rgba(217,182,109,0.5)" }}
                   >
                     {isAdmin ? "∞" : tokens}
                   </span>
-                </div>
+                </button>
               </div>
               <span className="inline-flex items-center gap-1 rounded-full border border-[#B8860B]/40 bg-[#121110]/70 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#D9B66D] backdrop-blur-sm">
                 <Coins size={11} aria-hidden="true" /> token
+              </span>
+              {/* Toggle jumlah panggilan */}
+              <div
+                role="group"
+                aria-label="Jumlah panggilan"
+                className="inline-flex items-center gap-0.5 rounded-full border border-[#B8860B]/40 bg-[#121110]/70 p-0.5 backdrop-blur-sm"
+              >
+                {PULL_COUNTS.map((count) => {
+                  const active = pullCount === count;
+                  const short = !isAdmin && tokens < count;
+                  return (
+                    <button
+                      key={count}
+                      type="button"
+                      aria-pressed={active}
+                      onClick={() => setPullCount(count)}
+                      disabled={phase !== "idle"}
+                      className={
+                        "min-w-11 rounded-full px-3 py-1 text-[11px] font-black leading-none transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D] disabled:opacity-60 motion-reduce:transition-none " +
+                        (active
+                          ? "bg-gradient-to-br from-[#FFE9A8] via-[#E7C271] to-[#B8860B] text-[#1A1206] shadow-[0_6px_18px_-8px_rgba(184,134,11,0.9)]"
+                          : "text-[#D9B66D] hover:bg-[#B8860B]/15") +
+                        (short && !active ? " opacity-60" : "")
+                      }
+                    >
+                      {count}x
+                    </button>
+                  );
+                })}
+              </div>
+              <span className="text-[10px] font-semibold text-[#B5B0A7]">
+                {phase !== "idle"
+                  ? "Memanggil…"
+                  : isAdmin
+                    ? `Panggil ${pullCount}x · Gratis (admin)`
+                    : `Panggil ${pullCount}x · ${pullCount} token`}
               </span>
               {isAdmin && (
                 <span className="rounded-full border border-[#B8860B]/40 bg-[#B8860B]/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[#D9B66D]">
