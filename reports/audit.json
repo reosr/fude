@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:53:56.758Z",
+  "generatedAt": "2026-12-20T22:55:24.104Z",
   "status": "FAIL",
   "metrics": {
     "generatedExercisesGrammar0": 63,
@@ -304,7 +304,7 @@
     "uniqueCollisionGroups": 20
   },
   "summary": {
-    "errors": 368,
+    "errors": 334,
     "warnings": 830
   },
   "issues": [
@@ -1671,313 +1671,7 @@
       "location": "N5 Bab 19 / pola 3 / contoh 6",
       "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
       "details": {
-        "kanjiOutsideRuby": "夏休みに で いだり、に ったり しました。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N5 Bab 19 / pola 4 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "子どもが きく なりました。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 26 / pola 3 / contoh 5",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "ちょっと お願いが あるんですが、手伝っていただけませんか。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 26 / pola 3 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "のについて 聞きたいんですが、 おが ありますか。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 26 / pola 3 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "へ 行きたいんですが、を 教えてください。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 26 / pola 4 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "A：が 悪いですね。どうしたんですか。B：ちょっと が あるんです。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 26 / pola 4 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "A：どうしたんですか。B：の を 間違えたんです。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 26 / pola 5 / contoh 5",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "すみません、を 開けていただけませんか。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 26 / pola 5 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "もう少し ゆっくり していただけませんか。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 26 / pola 6 / contoh 5",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "どの に 乗ったらいいですか。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 26 / pola 6 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "この は どう 読んだらいいですか。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 27 / pola 2 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "の から の 明かりが えます。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 27 / pola 3 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "の 近くに きな が できました。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 27 / pola 3 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "この の に 新しい カフェが できます。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 27 / pola 4 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "は しか 飲みませんでした。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 28 / pola 1 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "を 読みながら、ごを 食べます。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 28 / pola 1 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "を 聞きながら、を します。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 28 / pola 3 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "この は 静かだし、も 近いし、住みやすいです。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 28 / pola 4 / contoh 5",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "が 降っているのに、たちは で 遊んでいます。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 28 / pola 4 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "を 飲んだのに、が がりません。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 28 / pola 4 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "は 若いのに、が です。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 29 / pola 2 / contoh 5",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "この は 閉まっていますが、の は 開いています。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 29 / pola 2 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "は 止まっています。バスは 動いています。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 29 / pola 2 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "この ドアは 閉まっています。あの は 開いています。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 29 / pola 3 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "レポートを に 書いてしまいます。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 29 / pola 5 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "が ドアを 閉めました。ドアが 閉まりました。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 30 / pola 1 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "に の が 書いてあります。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 30 / pola 1 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "の に の が 置いてあります。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 30 / pola 2 / contoh 5",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "の は 消してあります。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 30 / pola 2 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "に が 貼ってあります。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 30 / pola 4 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "は 開けておいてください。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 30 / pola 4 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "この は で 使いますから、そのままに しておいてください。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 30 / pola 5 / contoh 6",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "は まだ ごを 食べていません。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 30 / pola 5 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "は まだ 終わっていません。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "KANJI_MISSING_FURIGANA",
-      "location": "N4 Bab 46 / pola 2 / contoh 7",
-      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
-      "details": {
-        "kanjiOutsideRuby": "ったばかりの を に 使っています。"
+        "kanjiOutsideRuby": "休みに で いだり、に ったり しました。"
       }
     },
     {
@@ -7808,7 +7502,7 @@
           "detectedAt": "N3 Bab 5",
           "examples": [
             "テーブルの <ruby>上<rt>うえ</rt></ruby>に <ruby>花<rt>はな</rt></ruby>が <ruby>置<rt>お</rt></ruby>いてあります。",
-            "<ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>資料<rt>しりょう</rt></ruby>が 置いてあります。"
+            "<ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>資料<rt>しりょう</rt></ruby>が <ruby>置<rt>お</rt></ruby>いてあります。"
           ],
           "count": 2
         },
@@ -7896,7 +7590,7 @@
           "detectedAs": "Vます-stem + やすい／にくい — Mudah/sulit untuk dilakukan; mudah/sulit digunakan",
           "detectedAt": "N4 Bab 44",
           "examples": [
-            "この <ruby>町<rt>まち</rt></ruby>は 静かだし、<ruby>駅<rt>えき</rt></ruby>も 近いし、住みやすいです。"
+            "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かだし、<ruby>駅<rt>えき</rt></ruby>も <ruby>近<rt>ちか</rt></ruby>いし、<ruby>住<rt>す</rt></ruby>みやすいです。"
           ],
           "count": 1
         },
@@ -8044,7 +7738,7 @@
       "detectedAt": "N3 Bab 5",
       "examples": [
         "テーブルの <ruby>上<rt>うえ</rt></ruby>に <ruby>花<rt>はな</rt></ruby>が <ruby>置<rt>お</rt></ruby>いてあります。",
-        "<ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>資料<rt>しりょう</rt></ruby>が 置いてあります。"
+        "<ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>会議<rt>かいぎ</rt></ruby>の <ruby>資料<rt>しりょう</rt></ruby>が <ruby>置<rt>お</rt></ruby>いてあります。"
       ],
       "count": 2
     },
@@ -8132,7 +7826,7 @@
       "detectedAs": "Vます-stem + やすい／にくい — Mudah/sulit untuk dilakukan; mudah/sulit digunakan",
       "detectedAt": "N4 Bab 44",
       "examples": [
-        "この <ruby>町<rt>まち</rt></ruby>は 静かだし、<ruby>駅<rt>えき</rt></ruby>も 近いし、住みやすいです。"
+        "この <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かだし、<ruby>駅<rt>えき</rt></ruby>も <ruby>近<rt>ちか</rt></ruby>いし、<ruby>住<rt>す</rt></ruby>みやすいです。"
       ],
       "count": 1
     },
