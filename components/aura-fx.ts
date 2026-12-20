@@ -249,7 +249,7 @@ float ellRim(vec2 p, vec2 c, vec2 rad){
 
 // 5. NAGA (Ryujin/Orochi): tubuh tebal bersisik meliuk, empat kaki bercakar, tulang punggung bergerigi, kepala naga besar bertanduk dengan moncong, gigi, dan kumis.
 vec3 dragon(float r, float ang, inout float dk){
-  float headA = t * 0.26 + 0.11 * sin(t * 0.8);
+  float headA = t * 0.24 + 0.22 * sin(t * 0.55) + 0.07 * sin(t * 1.7 + 1.0);
   float dd = wrapA(ang - headA);
   // Jarak ke belakang dari kepala sepanjang lingkaran penuh (0..2π), supaya ekor benar-benar memanjang dan mengecil.
   float s = mod(-dd, TAU);
@@ -259,8 +259,9 @@ vec3 dragon(float r, float ang, inout float dk){
   float body = clamp(1.0 - sc / 5.0, 0.0, 1.0);
   float bodyFade = 1.0 - smoothstep(4.88, 5.15, sc);
   float bodyVis = smoothstep(-0.25, 0.18, s) * bodyFade;
-  float wob = 0.16 * sin(3.0 * ang - t * 1.2) + 0.05 * sin(5.0 * ang - t * 1.8);
-  float swim = 0.13 * sin(sc * 4.6 - t * 1.9) * smoothstep(0.12, 0.9, sc) * (1.0 - 0.45 * smoothstep(4.4, 5.0, sc));
+  float wob = 0.05 * sin(sc * 2.0 - t * 1.0);
+  float amp = smoothstep(0.1, 1.2, sc) * (0.45 + 0.55 * smoothstep(0.8, 4.2, sc)) * (1.0 - 0.3 * smoothstep(4.4, 5.0, sc));
+  float swim = (0.17 * sin(sc * 3.7 - t * 2.4) + 0.045 * sin(sc * 8.0 - t * 4.0 + 1.3)) * amp;
   float R = 1.42 + wob * (0.35 + 0.65 * smoothstep(0.0, 1.2, sc)) + swim;
   float muscle = 0.84 + 0.16 * sin(sc * 8.5 - t * 1.3);
   float th = (0.025 + 0.24 * pow(body, 0.5)) * bodyVis * muscle;
@@ -307,7 +308,9 @@ vec3 dragon(float r, float ang, inout float dk){
 
   // Kepala naga besar: tengkorak, moncong, rahang, tanduk, mata, gigi, dan kumis (diperbesar 1.42x).
   vec2 hp = vec2(arc, d);
-  vec2 hq = (hp - vec2(0.035 * sin(t * 0.85), 0.035 * sin(t * 1.05 + 0.8))) / 1.42;
+  vec2 hq0 = (hp - vec2(0.035 * sin(t * 0.85), 0.035 * sin(t * 1.05 + 0.8))) / 1.42;
+  float hr = 0.22 * sin(t * 1.3) + 0.12 * sin(t * 2.7 + 1.0);
+  vec2 hq = vec2(cos(hr) * hq0.x + sin(hr) * hq0.y, -sin(hr) * hq0.x + cos(hr) * hq0.y);
   float open = 0.022 + 0.016 * (0.5 + 0.5 * sin(t * 1.3));
   vec2 cSkull = vec2(0.015, 0.02), rSkull = vec2(0.17, 0.12);
   vec2 cSnout = vec2(0.20, 0.018), rSnout = vec2(0.20, 0.075);
