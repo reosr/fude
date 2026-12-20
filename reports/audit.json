@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:28:01.646Z",
+  "generatedAt": "2026-12-20T23:28:53.245Z",
   "status": "FAIL",
   "metrics": {
     "generatedExercisesGrammar0": 63,
@@ -287,7 +287,7 @@
         "sourceExamples": 10,
         "vocabularyEntries": 5,
         "romajiChecked": 5,
-        "romajiMismatches": 1,
+        "romajiMismatches": 0,
         "generatedExercises": 10,
         "statements": 10,
         "questions": 0,
@@ -319,7 +319,7 @@
     "uniqueCollisionGroups": 20
   },
   "summary": {
-    "errors": 4,
+    "errors": 5,
     "warnings": 825
   },
   "issues": [
@@ -360,18 +360,6 @@
       "message": "Kosakata memiliki beberapa bacaan yang perlu dibedakan menurut konteks: おと, おん."
     },
     {
-      "severity": "WARNING",
-      "code": "VOCAB_ROMAJI_READING_MISMATCH",
-      "location": "N3 Bab 41 / あっという間に",
-      "message": "Romaji tidak berubah menjadi bacaan kana yang sama dengan kolom kana.",
-      "details": {
-        "romaji": "atto iu ma ni",
-        "kana": "あっという間に",
-        "converted": "あっというまに",
-        "expected": "あっという間に"
-      }
-    },
-    {
       "severity": "ERROR",
       "code": "KANJI_MISSING_FURIGANA",
       "location": "N3 Bab 41 / pola 1 / contoh 1",
@@ -388,6 +376,12 @@
       "details": {
         "kanjiOutsideRuby": "あっという間にわった。"
       }
+    },
+    {
+      "severity": "ERROR",
+      "code": "CUMULATIVE_VOCABULARY_MISSING",
+      "location": "あっという間に（あっというまに）",
+      "message": "Kosakata dari materi bab belum masuk ke vocabulary lexicon."
     },
     {
       "severity": "WARNING",
@@ -5283,6 +5277,12 @@
       "severity": "WARNING",
       "code": "CUMULATIVE_VOCABULARY_ORPHAN",
       "location": "応援（おうえん）",
+      "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
+    },
+    {
+      "severity": "WARNING",
+      "code": "CUMULATIVE_VOCABULARY_ORPHAN",
+      "location": "あっという間に（あっという間に）",
       "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
     },
     {

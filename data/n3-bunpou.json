@@ -29324,11 +29324,11 @@
         ],
         "examples": [
           {
-            "kanji": "あっという間に<ruby>時間<rt>じかん</rt></ruby>が<ruby>過<rt>す</rt></ruby>ぎた。",
+            "kanji": "あっという<ruby>間<rt>ま</rt></ruby>に<ruby>時間<rt>じかん</rt></ruby>が<ruby>過<rt>す</rt></ruby>ぎた。",
             "id": "Waktu berlalu dalam sekejap."
           },
           {
-            "kanji": "あっという間に<ruby>終<rt>お</rt></ruby>わった。",
+            "kanji": "あっという<ruby>間<rt>ま</rt></ruby>に<ruby>終<rt>お</rt></ruby>わった。",
             "id": "Selesai dalam sekejap."
           }
         ]
@@ -29473,7 +29473,7 @@
     "vocab": [
       {
         "kanji": "あっという間に",
-        "kana": "あっという間に",
+        "kana": "あっというまに",
         "romaji": "atto iu ma ni",
         "meaning": "dalam sekejap"
       },
