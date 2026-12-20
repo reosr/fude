@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:07:52.139Z",
+  "generatedAt": "2026-12-20T23:24:21.493Z",
   "status": "FAIL",
   "metrics": {
     "generatedExercisesGrammar0": 63,
@@ -266,61 +266,48 @@
       },
       {
         "from": "N3 Bab 36",
-        "to": "N3 Bab 37",
-        "chapters": 2,
-        "grammarPatterns": 0,
-        "sourceExamples": 0,
-        "vocabularyEntries": 60,
-        "romajiChecked": 60,
+        "to": "N3 Bab 38",
+        "chapters": 3,
+        "grammarPatterns": 8,
+        "sourceExamples": 17,
+        "vocabularyEntries": 70,
+        "romajiChecked": 70,
         "romajiMismatches": 0,
-        "generatedExercises": 0,
-        "statements": 0,
-        "questions": 0,
+        "generatedExercises": 17,
+        "statements": 12,
+        "questions": 5,
         "conjugations": 0,
         "duplicateVocabulary": 0
       }
     ],
-    "chapterExamplePatternsTested": 415,
-    "chapterExampleExercises": 2416,
+    "chapterExamplePatternsTested": 423,
+    "chapterExampleExercises": 2433,
     "dialogueTurnExercises": 106,
     "conjugationExercises": 16,
-    "uniqueCurriculumVocabulary": 2367,
-    "cumulativeVocabularyLexiconEntries": 3189,
+    "uniqueCurriculumVocabulary": 2375,
+    "cumulativeVocabularyLexiconEntries": 3193,
     "sharedRomajiRegressionCases": 135,
     "sharedRomajiRegressionCasesPassed": 135,
     "sentenceTypeCounts": {
-      "statement": 2375,
-      "question": 277,
+      "statement": 2387,
+      "question": 282,
       "transformation": 16
     },
-    "chapters": 87,
-    "grammarTopics": 415,
-    "vocabularyOccurrences": 2665,
-    "grammarRegistryEntries": 415,
+    "chapters": 88,
+    "grammarTopics": 423,
+    "vocabularyOccurrences": 2675,
+    "grammarRegistryEntries": 423,
     "recognitionPatterns": 338,
-    "vocabularyLexiconEntries": 3189,
+    "vocabularyLexiconEntries": 3193,
     "catalogEntries": 39,
     "potentialGrammarMarkerCollisions": 26,
     "uniqueCollisionGroups": 20
   },
   "summary": {
-    "errors": 11,
-    "warnings": 830
+    "errors": 4,
+    "warnings": 826
   },
   "issues": [
-    {
-      "severity": "ERROR",
-      "code": "CURRICULUM_CHAPTER_COVERAGE",
-      "location": "Kurikulum",
-      "message": "Audit mengharapkan 25 bab N5, 25 bab N4, dan 36 bab N3.",
-      "details": {
-        "actual": 87,
-        "missingChapters": [],
-        "unexpectedChapters": [
-          "N3-37"
-        ]
-      }
-    },
     {
       "severity": "WARNING",
       "code": "VOCAB_LEXICON_MULTIPLE_READINGS",
@@ -359,98 +346,20 @@
     },
     {
       "severity": "ERROR",
-      "code": "JAPANESE_INDONESIAN_SENTENCE_TYPE_MISMATCH",
-      "location": "chapter-n3-1-g1-e1",
-      "message": "Jenis kalimat pada contoh Jepang tidak selaras dengan terjemahan Indonesianya.",
+      "code": "KANJI_MISSING_FURIGANA",
+      "location": "N3 Bab 38 / pola 4 / contoh 2",
+      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
       "details": {
-        "japaneseType": "statement",
-        "promptType": "question",
-        "prompt": "Besok rapat mulai jam berapa, ya? (Saya sedang mencoba mengingat.)",
-        "answer": "明日の会議は何時からだっけ。"
+        "kanjiOutsideRuby": "行く？それとも？"
       }
     },
     {
       "severity": "ERROR",
-      "code": "JAPANESE_INDONESIAN_SENTENCE_TYPE_MISMATCH",
-      "location": "chapter-n3-1-g1-e2",
-      "message": "Jenis kalimat pada contoh Jepang tidak selaras dengan terjemahan Indonesianya.",
+      "code": "KANJI_MISSING_FURIGANA",
+      "location": "N3 Bab 38 / pola 6 / contoh 1",
+      "message": "Contoh mengandung kanji di luar tag ruby sehingga bacaan furigana tidak tersedia.",
       "details": {
-        "japaneseType": "statement",
-        "promptType": "question",
-        "prompt": "Kanji ini pernah kita pelajari sebelumnya, ya?",
-        "answer": "この漢字、前にも習ったっけ。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "JAPANESE_INDONESIAN_SENTENCE_TYPE_MISMATCH",
-      "location": "chapter-n3-1-g1-e3",
-      "message": "Jenis kalimat pada contoh Jepang tidak selaras dengan terjemahan Indonesianya.",
-      "details": {
-        "japaneseType": "statement",
-        "promptType": "question",
-        "prompt": "Sensei, tenggat pengumpulannya hari Jumat, ya?",
-        "answer": "先生、提出日は金曜日でしたっけ。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "JAPANESE_INDONESIAN_SENTENCE_TYPE_MISMATCH",
-      "location": "chapter-n3-1-g1-e4",
-      "message": "Jenis kalimat pada contoh Jepang tidak selaras dengan terjemahan Indonesianya.",
-      "details": {
-        "japaneseType": "statement",
-        "promptType": "question",
-        "prompt": "Nama toko itu apa tadi, ya?",
-        "answer": "あの店の名前、何だったっけ。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "JAPANESE_INDONESIAN_SENTENCE_TYPE_MISMATCH",
-      "location": "chapter-n3-3-g33-e1",
-      "message": "Jenis kalimat pada contoh Jepang tidak selaras dengan terjemahan Indonesianya.",
-      "details": {
-        "japaneseType": "question",
-        "promptType": "statement",
-        "prompt": "Betapa lamanya saya menantikan hari ini!",
-        "answer": "この日をどんなに待ったことか。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "JAPANESE_INDONESIAN_SENTENCE_TYPE_MISMATCH",
-      "location": "chapter-n3-3-g33-e2",
-      "message": "Jenis kalimat pada contoh Jepang tidak selaras dengan terjemahan Indonesianya.",
-      "details": {
-        "japaneseType": "question",
-        "promptType": "statement",
-        "prompt": "Betapa senangnya saya ketika lulus ujian!",
-        "answer": "試験に合格したとき、どんなに嬉しかったことか。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "JAPANESE_INDONESIAN_SENTENCE_TYPE_MISMATCH",
-      "location": "chapter-n3-3-g33-e3",
-      "message": "Jenis kalimat pada contoh Jepang tidak selaras dengan terjemahan Indonesianya.",
-      "details": {
-        "japaneseType": "question",
-        "promptType": "statement",
-        "prompt": "Entah sudah berapa kali saya mencemaskanmu.",
-        "answer": "あなたのことを何度心配したことか。"
-      }
-    },
-    {
-      "severity": "ERROR",
-      "code": "JAPANESE_INDONESIAN_SENTENCE_TYPE_MISMATCH",
-      "location": "chapter-n3-3-g33-e4",
-      "message": "Jenis kalimat pada contoh Jepang tidak selaras dengan terjemahan Indonesianya.",
-      "details": {
-        "japaneseType": "question",
-        "promptType": "statement",
-        "prompt": "Waktu kecil, entah sudah berapa kali saya dinasihati ibu.",
-        "answer": "子供のころ、母に何度注意されたことか。"
+        "kanjiOutsideRuby": "まさか、がるとは思わなかった。"
       }
     },
     {
@@ -967,12 +876,6 @@
       "severity": "WARNING",
       "code": "CUMULATIVE_VOCABULARY_ORPHAN",
       "location": "たまたま（たまたま）",
-      "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
-    },
-    {
-      "severity": "WARNING",
-      "code": "CUMULATIVE_VOCABULARY_ORPHAN",
-      "location": "つまり（つまり）",
       "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
     },
     {
@@ -2910,12 +2813,6 @@
     {
       "severity": "WARNING",
       "code": "CUMULATIVE_VOCABULARY_ORPHAN",
-      "location": "ところが（ところが）",
-      "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
-    },
-    {
-      "severity": "WARNING",
-      "code": "CUMULATIVE_VOCABULARY_ORPHAN",
       "location": "登山する（とざんする）",
       "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
     },
@@ -3331,12 +3228,6 @@
       "severity": "WARNING",
       "code": "CUMULATIVE_VOCABULARY_ORPHAN",
       "location": "真似する（まねする）",
-      "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
-    },
-    {
-      "severity": "WARNING",
-      "code": "CUMULATIVE_VOCABULARY_ORPHAN",
-      "location": "まるで（まるで）",
       "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
     },
     {
@@ -4027,12 +3918,6 @@
       "severity": "WARNING",
       "code": "CUMULATIVE_VOCABULARY_ORPHAN",
       "location": "直接（ちょくせつ）",
-      "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
-    },
-    {
-      "severity": "WARNING",
-      "code": "CUMULATIVE_VOCABULARY_ORPHAN",
-      "location": "ところで（ところで）",
       "message": "Entri tambahan dipertahankan sebagai kosakata pelengkap meskipun tidak ada di daftar inti bab."
     },
     {
