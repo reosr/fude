@@ -58,8 +58,8 @@ export const FX_TIERS: FxTier[] = [
   T({ P: 8, fa: [0, 0, 0, 0], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 0, sz: 0.03, stretch: 0.1, pm: [0.3, 1, 0, 0.1], spec: 0, shape: 0, specSz: 0.05, pm2: [0.3, 1, 0, 0.1], cs: [255, 255, 255] }),
   // 1 Kenshi: kunang-kunang roh
   T({ P: 8, fa: [0, 0, 0, 0.35], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 34, sz: 0.026, stretch: 0.09, pm: [0.25, 0.9, 0.4, 0.14], spec: 0.35, shape: 4, specSz: 0.05, pm2: [0.18, 0.5, 0.6, 0.2], cs: [190, 205, 255] }),
-  // 2 Bushi: angin dan daun
-  T({ P: 8, fa: [0, 0, 0.55, 0.3], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 56, sz: 0.027, stretch: 0.1, pm: [0.3, 1.0, 0.5, 0.16], spec: 0.5, shape: 7, specSz: 0.08, pm2: [0.5, 0.25, 1.6, 0.5], cs: [175, 255, 110] }),
+  // 2 Bushi: angin dan bara racun
+  T({ P: 8, fa: [0, 0, 0.55, 0.3], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 56, sz: 0.027, stretch: 0.1, pm: [0.3, 1.0, 0.5, 0.16], spec: 0.5, shape: 0, specSz: 0.05, pm2: [0.5, 0.25, 1.6, 0.5], cs: [175, 255, 110] }),
   // 3 Samurai: sabetan merah + denyut pertama
   T({ P: 8, fa: [0.5, 0, 0.95, 0], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0.6], n: 90, sz: 0.028, stretch: 0.14, pm: [0.45, 1.4, 0.2, 0.12], spec: 0.2, shape: 0, specSz: 0.05, pm2: [1.0, 0.6, 0.3, 0.1], cs: [255, 160, 120] }),
   // 4 Hatamoto: badai listrik
@@ -80,8 +80,8 @@ export const FX_TIERS: FxTier[] = [
   T({ P: 4, fa: [0.9, 0.35, 0, 0], fb: [0, 0, 1, 1], fc: [0, 0, 0, 0], n: 460, sz: 0.027, stretch: 0.12, pm: [0.45, 1.3, 0.3, 0.16], spec: 0.5, shape: 6, specSz: 0.1, pm2: [0.3, -0.7, 0.9, 0.6], cs: [245, 245, 255] }),
   // 12 Kensei: pedang hantu + sabetan + petir
   T({ P: 4, fa: [1, 0.4, 1, 0], fb: [0, 0, 0, 0], fc: [0, 0, 1, 0], n: 520, sz: 0.03, stretch: 0.2, pm: [0.9, 0.9, 0.2, 0.15], spec: 0.4, shape: 2, specSz: 0.085, pm2: [1.6, 0.4, 0.2, 0.15], cs: [232, 238, 252] }),
-  // 13 Nihonjin: gerhana + prominensa + badai sakura
-  T({ P: 4, fa: [1, 0.7, 0.35, 0], fb: [0, 0, 0, 0.55], fc: [0.3, 1, 0, 0], n: 640, sz: 0.03, stretch: 0.14, pm: [0.7, 1.0, 0.8, 0.2], spec: 0.6, shape: 1, specSz: 0.095, pm2: [1.0, 0.25, 2.8, 0.8], cs: [255, 172, 204] }),
+  // 13 Nihonjin: gerhana + prominensa + bara gerhana
+  T({ P: 4, fa: [1, 0.7, 0.35, 0], fb: [0, 0, 0, 0.55], fc: [0.3, 1, 0, 0], n: 640, sz: 0.03, stretch: 0.14, pm: [0.7, 1.0, 0.8, 0.2], spec: 0.6, shape: 0, specSz: 0.05, pm2: [1.0, 0.25, 2.8, 0.8], cs: [255, 120, 150] }),
 ];
 
 /**
