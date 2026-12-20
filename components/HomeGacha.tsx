@@ -14,6 +14,7 @@ import { useAdminAccess } from "./AdminAccessProvider";
 import RankFrame from "./RankFrame";
 import XpScrollArt from "./XpScrollArt";
 import GachaFxCanvas from "./GachaFxCanvas";
+import GachaCardFx from "./GachaCardFx";
 import {
   GACHA_REWARD_POOL,
   markGachaFrameOwned,
@@ -216,47 +217,6 @@ function RewardCaption({ reward }: { reward: GachaReward }) {
 
 /** Tangga kelangkaan, dipakai sebagai legenda di kartu beranda (urut dari paling umum). */
 const RARITY_LADDER = Object.entries(RARITY_FX).sort((a, b) => a[1].index - b[1].index);
-
-/** Lingkaran pemanggilan mini untuk banner beranda: tiga lapis berputar berlawanan arah. */
-function HojinMini({ className = "" }: { className?: string }) {
-  const ticks = Array.from({ length: 60 }, (_, i) => i);
-  const star = (rot: number) => {
-    const pts = [0, 1, 2].map((i) => {
-      const a = ((i * 120 + rot - 90) * Math.PI) / 180;
-      return `${(50 + Math.cos(a) * 33).toFixed(2)},${(50 + Math.sin(a) * 33).toFixed(2)}`;
-    });
-    return pts.join(" ");
-  };
-  return (
-    <svg viewBox="0 0 100 100" aria-hidden="true" className={className} fill="none" stroke="currentColor">
-      <circle cx="50" cy="50" r="47" strokeWidth="0.6" strokeOpacity="0.7" />
-      <g className="gx-spin" style={{ transformOrigin: "50px 50px" }}>
-        {ticks.map((i) => {
-          const a = (i / 60) * Math.PI * 2;
-          const l = i % 5 === 0 ? 3.4 : 1.8;
-          return (
-            <line
-              key={i}
-              x1={(50 + Math.cos(a) * 45).toFixed(2)}
-              y1={(50 + Math.sin(a) * 45).toFixed(2)}
-              x2={(50 + Math.cos(a) * (45 - l)).toFixed(2)}
-              y2={(50 + Math.sin(a) * (45 - l)).toFixed(2)}
-              strokeWidth={i % 5 === 0 ? 0.6 : 0.3}
-              strokeOpacity="0.8"
-            />
-          );
-        })}
-      </g>
-      <g className="gx-spin-rev" style={{ transformOrigin: "50px 50px" }}>
-        <circle cx="50" cy="50" r="36" strokeWidth="0.4" strokeDasharray="2 2.4" strokeOpacity="0.7" />
-        <polygon points={star(0)} strokeWidth="0.7" strokeOpacity="0.9" />
-        <polygon points={star(60)} strokeWidth="0.7" strokeOpacity="0.9" />
-      </g>
-      <circle cx="50" cy="50" r="14" strokeWidth="0.5" strokeOpacity="0.7" />
-      <circle cx="50" cy="50" r="3" fill="currentColor" stroke="none" className="gx-pulse" />
-    </svg>
-  );
-}
 
 /**
  * Animasi khusus gacha. Sengaja terpisah dari animasi unlock naik level (UNLOCK_CSS).
@@ -912,55 +872,34 @@ export default function HomeGacha() {
     <>
       <style>{GACHA_CSS}</style>
 
-      <section
-        aria-label="Gacha Beranda"
-        className="relative overflow-hidden rounded-3xl border border-[#33312E] bg-[#1E1D1B]/85 p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] sm:p-7"
+      <GachaCardFx
+        className="rounded-3xl border border-[#33312E] bg-[#1E1D1B]/85 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)]"
       >
-        {/* Ornamen latar: kilau emas dan bara merah tipis, mengikuti palet tema */}
-        <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-[#B8860B]/15 blur-3xl" />
-        <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-12 h-56 w-56 rounded-full bg-[#C93438]/10 blur-3xl" />
-        <div aria-hidden="true" className="pointer-events-none absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-[#B8860B]/50 to-transparent" />
+        <section aria-label="Gacha Beranda" className="p-5 sm:p-8">
+          <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-10">
+            <div className="order-2 text-center lg:order-1 lg:text-left">
+              <p className="text-[10px] font-black uppercase tracking-[0.28em] text-[#B8860B]">Gacha · 招来</p>
+              <h3 className="mt-1 font-mincho text-3xl font-black leading-tight text-[#EAE6DD] sm:text-4xl">
+                Gacha Beranda
+              </h3>
+              <p className="gx-desc mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-[#B5B0A7] lg:mx-0">
+                Panggil bingkai avatar Gelap, Cute, Cyber, atau Es, dan XP Scroll lewat lingkaran pemanggilan. Setiap roll memakai 1 token.
+              </p>
 
-        <div className="relative flex flex-col items-center gap-6 sm:flex-row sm:gap-8">
-          <div className="relative h-36 w-36 shrink-0 sm:h-44 sm:w-44">
-            <div aria-hidden="true" className="absolute inset-5 rounded-full bg-[#121110]/80 shadow-[inset_0_0_26px_rgba(0,0,0,0.65)]" />
-            <div aria-hidden="true" className="absolute inset-2 rounded-full border border-[#B8860B]/20" />
-            <HojinMini className="absolute inset-0 h-full w-full text-[#D9B66D]" />
-            <div
-              role="img"
-              aria-label={isAdmin ? "Token tak terbatas (admin)" : `Saldo ${tokens} token`}
-              className="absolute inset-0 flex flex-col items-center justify-center"
-            >
-              <span className="font-mincho text-4xl font-black leading-none tabular-nums text-[#F1EBDD] sm:text-5xl" style={{ textShadow: "0 0 18px rgba(217,182,109,0.5)" }}>
-                {isAdmin ? "∞" : tokens}
-              </span>
-              <span className="mt-1.5 inline-flex items-center gap-1 rounded-full border border-[#B8860B]/40 bg-[#121110]/70 px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#D9B66D]">
-                <Coins size={11} aria-hidden="true" /> token
-              </span>
-            </div>
-          </div>
+              <ul className="mt-4 flex flex-wrap justify-center gap-1.5 lg:justify-start" aria-label="Tingkat kelangkaan">
+                {RARITY_LADDER.map(([key, rfx]) => (
+                  <li
+                    key={key}
+                    className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] backdrop-blur-sm"
+                    style={{ color: rfx.css, borderColor: `${rfx.css}3d`, background: `${rfx.css}12` }}
+                  >
+                    <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full" style={{ background: rfx.css }} />
+                    {rfx.label}
+                  </li>
+                ))}
+              </ul>
 
-          <div className="min-w-0 flex-1 text-center sm:text-left">
-            <p className="text-[10px] font-black uppercase tracking-[0.28em] text-[#B8860B]">Gacha · 招来</p>
-            <h3 className="mt-1 font-mincho text-2xl font-black text-[#EAE6DD] sm:text-3xl">Gacha Beranda</h3>
-            <p className="gx-desc mx-auto mt-2 max-w-md text-sm leading-relaxed text-[#B5B0A7] sm:mx-0">
-              Panggil bingkai avatar Gelap, Cute, Cyber, atau Es, dan XP Scroll lewat lingkaran pemanggilan. Setiap roll memakai 1 token.
-            </p>
-
-            <ul className="mt-4 flex flex-wrap justify-center gap-1.5 sm:justify-start" aria-label="Tingkat kelangkaan">
-              {RARITY_LADDER.map(([key, rfx]) => (
-                <li
-                  key={key}
-                  className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em]"
-                  style={{ color: rfx.css, borderColor: `${rfx.css}3d`, background: `${rfx.css}12` }}
-                >
-                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full" style={{ background: rfx.css }} />
-                  {rfx.label}
-                </li>
-              ))}
-            </ul>
-
-            <div className="mt-5 flex flex-wrap justify-center gap-3 sm:justify-start">
+              <div className="mt-6 flex flex-wrap justify-center gap-3 lg:justify-start">
               {PULL_COUNTS.map((count) => {
                 const primary = count === 10;
                 const short = !isAdmin && tokens < count;
