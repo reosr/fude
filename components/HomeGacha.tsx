@@ -9,8 +9,12 @@ import {
   type ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
+<<<<<<< HEAD
 import { Coins, FastForward } from "lucide-react";
 import { useAdminAccess } from "./AdminAccessProvider";
+=======
+import { Coins, FastForward, Volume2 } from "lucide-react";
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
 import RankFrame from "./RankFrame";
 import XpScrollArt from "./XpScrollArt";
 import GachaFxCanvas from "./GachaFxCanvas";
@@ -34,6 +38,13 @@ import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-pho
 
 type Phase = "idle" | "charging" | "reveal" | "summary";
 
+<<<<<<< HEAD
+=======
+// Saklar Mode simulasi di UI hanya muncul di build development (localhost).
+// Di production, mode ini tetap bisa dinyalakan lewat ?devgacha=1.
+const SHOW_DEV_TOGGLE = process.env.NODE_ENV !== "production";
+
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
 const PULL_COUNTS = [1, 10] as const;
 type PullCount = (typeof PULL_COUNTS)[number];
 
@@ -136,7 +147,11 @@ function RewardArt({
 /** Teks keterangan hadiah: bintang, rarity, nama, dan jenis. Tanpa kartu, langsung di atas latar. */
 function rewardSubtitle(reward: GachaReward): string {
   return reward.kind === "frame"
+<<<<<<< HEAD
     ? `Bingkai ${reward.side === "dark" ? "Gelap" : reward.side === "cute" ? "Cute" : reward.side === "cyber" ? "Cyber" : "Es"}`
+=======
+    ? `Bingkai ${reward.side === "dark" ? "Gelap" : reward.side === "cute" ? "Cute" : "Cyber"}`
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
     : `XP Scroll ${reward.size === "small" ? "Kecil" : reward.size === "medium" ? "Sedang" : "Besar"}`;
 }
 
@@ -388,7 +403,11 @@ function useModalLock(active: boolean) {
   }, [active]);
 }
 
+<<<<<<< HEAD
 /** Saklar kecil untuk opsi "Lewati animasi". */
+=======
+/** Saklar kecil untuk opsi "Lewati animasi" dan "Suara". */
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
 function OptionSwitch({
   checked,
   onChange,
@@ -426,7 +445,10 @@ function OptionSwitch({
 }
 
 export default function HomeGacha() {
+<<<<<<< HEAD
   const { isAdmin } = useAdminAccess();
+=======
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   const [tokens, setTokens] = useState(0);
   const [phase, setPhase] = useState<Phase>("idle");
   // `queue` = urutan hadiah yang ditampilkan satu per satu, `revealIndex` = hadiah yang sedang tampil.
@@ -436,20 +458,51 @@ export default function HomeGacha() {
   const reward: GachaReward | null = queue[revealIndex] ?? null;
   const [rewards, setRewards] = useState<GachaReward[]>([]);
   const [ready, setReady] = useState(false);
+<<<<<<< HEAD
+=======
+  // Mode simulasi: roll gratis dan XP tidak diberikan. Aktif lewat ?devgacha=1
+  // (tersimpan di localStorage) dan dimatikan lewat ?devgacha=0.
+  const [devMode, setDevMode] = useState(false);
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   // Klik layar saat reveal: animasi item utama dilompati ke keadaan akhir.
   const [fastReveal, setFastReveal] = useState(false);
   // Kartu yang sedang dipilih di galeri ringkasan (interaktif).
   const [summaryPick, setSummaryPick] = useState(0);
   // Centang "Lewati animasi": roll langsung menampilkan hasil, tanpa charging dan reveal.
   const [skipAll, setSkipAll] = useState(false);
+<<<<<<< HEAD
+=======
+  // Suara prosedural (taiko, koto, lonceng). Default mati, pilihan disimpan.
+  const [sfxOn, setSfxOn] = useState(false);
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
 
   const anchorRef = useRef<HTMLDivElement>(null);
   const rewardsRef = useRef<GachaReward[]>([]);
   const rollIdRef = useRef("");
   const burstedRef = useRef(false);
+<<<<<<< HEAD
 
   useModalLock(phase !== "idle");
 
+=======
+  const devModeRef = useRef(false);
+
+  useModalLock(phase !== "idle");
+
+  useEffect(() => {
+    try {
+      const param = new URLSearchParams(window.location.search).get("devgacha");
+      if (param === "1") localStorage.setItem("fude_dev_gacha", "1");
+      if (param === "0") localStorage.removeItem("fude_dev_gacha");
+      const enabled = localStorage.getItem("fude_dev_gacha") === "1";
+      devModeRef.current = enabled;
+      setDevMode(enabled);
+    } catch {
+      // Penyimpanan browser tidak tersedia: tetap mode normal.
+    }
+  }, []);
+
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   // Pemberitahuan di dalam kartu (menggantikan window.alert), hilang sendiri setelah beberapa detik.
   const [notice, setNotice] = useState<{ id: number; text: string } | null>(null);
   useEffect(() => {
@@ -458,6 +511,21 @@ export default function HomeGacha() {
     return () => window.clearTimeout(timeout);
   }, [notice]);
 
+<<<<<<< HEAD
+=======
+  const toggleDevMode = (enabled: boolean) => {
+    devModeRef.current = enabled;
+    setDevMode(enabled);
+    setNotice(null);
+    try {
+      if (enabled) localStorage.setItem("fude_dev_gacha", "1");
+      else localStorage.removeItem("fude_dev_gacha");
+    } catch {
+      // Abaikan: pilihan tetap berlaku selama halaman terbuka.
+    }
+  };
+
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   // Profil pemain, dipakai untuk mengisi tengah Aura Frame dengan foto profil.
   const [profile, setProfile] = useState<FudeProfile | null>(null);
   // URL blob foto profil asli dari IndexedDB, supaya Bingkai/Aura tidak kosong.
@@ -501,8 +569,14 @@ export default function HomeGacha() {
   useEffect(() => {
     try {
       setSkipAll(localStorage.getItem("fude_gacha_skip_anim") === "1");
+<<<<<<< HEAD
     } catch {
       // Penyimpanan browser tidak tersedia: animasi tetap menyala.
+=======
+      setSfxOn(localStorage.getItem("fude_gacha_sfx") === "1");
+    } catch {
+      // Penyimpanan browser tidak tersedia: animasi tetap menyala, suara mati.
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
     }
   }, []);
 
@@ -516,6 +590,19 @@ export default function HomeGacha() {
     }
   };
 
+<<<<<<< HEAD
+=======
+  const toggleSfx = (checked: boolean) => {
+    setSfxOn(checked);
+    try {
+      if (checked) localStorage.setItem("fude_gacha_sfx", "1");
+      else localStorage.removeItem("fude_gacha_sfx");
+    } catch {
+      // Abaikan: pilihan tetap berlaku selama halaman terbuka.
+    }
+  };
+
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   useEffect(() => {
     const refreshTokens = () => setTokens(getFudeTokens());
     refreshTokens();
@@ -545,13 +632,25 @@ export default function HomeGacha() {
         ? crypto.randomUUID()
         : String(Date.now());
 
+<<<<<<< HEAD
     // Admin memakai token tak terbatas: tidak ada pengecekan atau pemotongan token.
     if (!isAdmin) {
+=======
+    if (!devMode) {
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
       if (tokens < count) {
         // Pemberitahuan tampil di dalam kartu gacha, bukan prompt bawaan browser.
         setNotice({
           id: Date.now(),
+<<<<<<< HEAD
           text: `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${tokens}). Selesaikan materi untuk mendapatkan token.`,
+=======
+          text:
+            `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${tokens}). ` +
+            (SHOW_DEV_TOGGLE
+              ? "Selesaikan materi untuk mendapatkan token, atau nyalakan Mode simulasi untuk tes."
+              : "Selesaikan materi untuk mendapatkan token."),
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
         });
         return;
       }
@@ -593,10 +692,19 @@ export default function HomeGacha() {
     if (picked.length === 0) return false;
     burstedRef.current = true;
 
+<<<<<<< HEAD
     picked.forEach((item, index) => {
       if (item.kind === "frame") {
         markGachaFrameOwned(item.side, item.tier);
       } else {
+=======
+    // Mode simulasi tidak memberi XP supaya saldo asli tidak terpengaruh.
+    // Bingkai tetap dibuka supaya hadiah bisa langsung dipakai.
+    picked.forEach((item, index) => {
+      if (item.kind === "frame") {
+        markGachaFrameOwned(item.side, item.tier);
+      } else if (!devModeRef.current) {
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
         awardXpOnce(`gacha-xp-scroll:${item.size}:${rollIdRef.current}:${index}`, item.xp);
       }
     });
@@ -724,11 +832,19 @@ export default function HomeGacha() {
                 {summaryXp > 0 && (
                   <div className="self-stretch text-right">
                     <p className="text-[0.6rem] font-bold uppercase tracking-wider text-[#9A98C4]">
+<<<<<<< HEAD
                       Total XP
+=======
+                      {devMode ? "Total XP (simulasi)" : "Total XP"}
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
                     </p>
                     <p className="font-mincho text-xl font-black leading-tight" style={{ color: GOLD }}>
                       +{summaryXp}
                     </p>
+<<<<<<< HEAD
+=======
+                    {devMode && <p className="text-[0.6rem] font-medium leading-tight text-[#9A98C4]">tidak diberikan</p>}
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
                   </div>
                 )}
 
@@ -842,7 +958,11 @@ export default function HomeGacha() {
                 chargeSeconds={chargeSecs}
                 onBurst={handleBurst}
                 revealNow={phase === "reveal"}
+<<<<<<< HEAD
                 sfx
+=======
+                sfx={sfxOn}
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
               />
 
               <div className="gx-top absolute left-1/2 z-10 -translate-x-1/2 -translate-y-1/2">
@@ -933,11 +1053,19 @@ export default function HomeGacha() {
             <HojinMini className="absolute inset-0 h-full w-full" />
             <div
               role="img"
+<<<<<<< HEAD
               aria-label={isAdmin ? "Token tak terbatas (admin)" : `Saldo ${tokens} token`}
               className="absolute inset-0 flex flex-col items-center justify-center"
             >
               <span className="font-mincho text-4xl font-black leading-none tabular-nums text-[#FFF1C9] sm:text-5xl" style={{ textShadow: `0 0 18px ${GOLD}88` }}>
                 {isAdmin ? "∞" : tokens}
+=======
+              aria-label={devMode ? "Token tak terbatas (mode simulasi)" : `Saldo ${tokens} token`}
+              className="absolute inset-0 flex flex-col items-center justify-center"
+            >
+              <span className="font-mincho text-4xl font-black leading-none tabular-nums text-[#FFF1C9] sm:text-5xl" style={{ textShadow: `0 0 18px ${GOLD}88` }}>
+                {devMode ? "∞" : tokens}
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
               </span>
               <span className="mt-1 inline-flex items-center gap-1 text-[11px] font-bold text-[#B9B5E8]">
                 <Coins size={12} aria-hidden="true" /> token
@@ -948,7 +1076,11 @@ export default function HomeGacha() {
           <div className="min-w-0 flex-1 text-center sm:text-left">
             <h3 className="font-mincho text-2xl font-black text-[#F4F0FF] sm:text-3xl">Gacha Beranda</h3>
             <p className="gx-desc mx-auto mt-2 max-w-md text-sm leading-relaxed text-[#9A98C4] sm:mx-0">
+<<<<<<< HEAD
               Panggil bingkai avatar Gelap, Cute, Cyber, atau Es, dan XP Scroll lewat lingkaran pemanggilan. Setiap roll memakai 1 token.
+=======
+              Panggil bingkai avatar Gelap, Cute, atau Cyber, dan XP Scroll lewat lingkaran pemanggilan. Setiap roll memakai 1 token.
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
             </p>
 
             <ul className="mt-3.5 flex flex-wrap justify-center gap-1.5 sm:justify-start" aria-label="Tingkat kelangkaan">
@@ -967,7 +1099,11 @@ export default function HomeGacha() {
             <div className="mt-5 flex flex-wrap justify-center gap-3 sm:justify-start">
               {PULL_COUNTS.map((count) => {
                 const primary = count === 10;
+<<<<<<< HEAD
                 const short = !isAdmin && tokens < count;
+=======
+                const short = !devMode && tokens < count;
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
                 return (
                   <button
                     key={count}
@@ -986,7 +1122,11 @@ export default function HomeGacha() {
                     }
                   >
                     <span className="text-base">{phase !== "idle" ? "Memanggil…" : `Panggil ${count}x`}</span>
+<<<<<<< HEAD
                     <span className="text-xs font-bold opacity-70">{isAdmin ? "Gratis (admin)" : `${count} token`}</span>
+=======
+                    <span className="text-xs font-bold opacity-70">{count} token</span>
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
                   </button>
                 );
               })}
@@ -1023,7 +1163,29 @@ export default function HomeGacha() {
               icon={<FastForward size={14} className={skipAll ? "fill-current" : ""} aria-hidden="true" />}
               label="Lewati animasi"
             />
+<<<<<<< HEAD
           </div>
+=======
+            <OptionSwitch checked={sfxOn} onChange={toggleSfx} disabled={phase !== "idle"} icon={<Volume2 size={14} aria-hidden="true" />} label="Suara" />
+          </div>
+
+          {(SHOW_DEV_TOGGLE || devMode) && (
+            <button
+              type="button"
+              role="switch"
+              aria-checked={devMode}
+              onClick={() => toggleDevMode(!devMode)}
+              disabled={phase !== "idle"}
+              className={
+                "inline-flex items-center gap-2 rounded-md border px-2.5 py-1.5 text-[11px] font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 disabled:opacity-60 " +
+                (devMode ? "border-amber-400/60 bg-amber-400/10 text-amber-300" : "border-white/10 bg-white/[0.04] text-[#A5A3C9] hover:border-amber-400/40")
+              }
+            >
+              <span aria-hidden="true" className={"h-2 w-2 rounded-full " + (devMode ? "bg-amber-300 shadow-[0_0_8px_#FCD34D]" : "bg-white/25")} />
+              {devMode ? "Mode simulasi aktif: roll gratis, XP tidak diberikan, bingkai tetap terbuka" : "Mode simulasi mati (tes tanpa token)"}
+            </button>
+          )}
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
         </div>
       </section>
 

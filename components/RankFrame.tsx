@@ -12,7 +12,10 @@ import { RANKS, getRankForLevel, getFudeProfile, saveFudeProfile, PROFILE_UPDATE
 import SpiritOrbs from "@/components/SpiritOrbs";
 import AuraCanvas from "@/components/AuraCanvas";
 import { CyberFrame, CYBER_LOOKS } from "@/components/CyberFrame";
+<<<<<<< HEAD
 import { IceFrame, ICE_LOOKS } from "@/components/IceFrame";
+=======
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
 import { getFxQualityScale } from "@/lib/device-tier";
 import {
   getGachaFrameOwnershipSnapshot,
@@ -1495,7 +1498,11 @@ type PreviewWindow = Window & {
 // ---------------------------------------------------------------------------
 // Pilihan sisi (cahaya / gelap), disimpan di browser dan dibagi ke semua bingkai.
 // ---------------------------------------------------------------------------
+<<<<<<< HEAD
 export type RankSide = "light" | "dark" | "cute" | "cyber" | "ice";
+=======
+export type RankSide = "light" | "dark" | "cute" | "cyber";
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
 
 const SIDE_KEY = "fude-rank-side";
 const SIDE_EVENT = "fude-rank-side-change";
@@ -1503,7 +1510,11 @@ const SIDE_EVENT = "fude-rank-side-change";
 function readSide(): RankSide {
   try {
     const raw = window.localStorage.getItem(SIDE_KEY);
+<<<<<<< HEAD
     return raw === "dark" || raw === "cute" || raw === "cyber" || raw === "ice" ? raw : "light";
+=======
+    return raw === "dark" || raw === "cute" || raw === "cyber" ? raw : "light";
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   } catch {
     return "light";
   }
@@ -1548,11 +1559,18 @@ function tierStorageKey(side: RankSide): string {
   return `fude-rank-tier-${side}`;
 }
 
+<<<<<<< HEAD
 function tierProfileField(side: RankSide): "rankTierChoiceLight" | "rankTierChoiceDark" | "rankTierChoiceCute" | "rankTierChoiceCyber" | "rankTierChoiceIce" {
   if (side === "dark") return "rankTierChoiceDark";
   if (side === "cute") return "rankTierChoiceCute";
   if (side === "cyber") return "rankTierChoiceCyber";
   if (side === "ice") return "rankTierChoiceIce";
+=======
+function tierProfileField(side: RankSide): "rankTierChoiceLight" | "rankTierChoiceDark" | "rankTierChoiceCute" | "rankTierChoiceCyber" {
+  if (side === "dark") return "rankTierChoiceDark";
+  if (side === "cute") return "rankTierChoiceCute";
+  if (side === "cyber") return "rankTierChoiceCyber";
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   return "rankTierChoiceLight";
 }
 
@@ -1752,9 +1770,15 @@ function registerPreviewHelper() {
   if (target.fudeRankSide) return;
 
   target.fudeRankSide = (side) => {
+<<<<<<< HEAD
     const next = side === "dark" || side === "cute" || side === "cyber" || side === "ice" ? side : "light";
     setRankSide(next);
     console.info(next === "dark" ? "Sisi gelap aktif." : next === "cute" ? "Sisi cute aktif." : next === "cyber" ? "Sisi cyberpunk aktif." : next === "ice" ? "Sisi es aktif." : "Sisi cahaya aktif.");
+=======
+    const next = side === "dark" || side === "cute" || side === "cyber" ? side : "light";
+    setRankSide(next);
+    console.info(next === "dark" ? "Sisi gelap aktif." : next === "cute" ? "Sisi cute aktif." : next === "cyber" ? "Sisi cyberpunk aktif." : "Sisi cahaya aktif.");
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   };
 
   target.fudeRankStyle = (style) => {
@@ -1784,7 +1808,11 @@ function registerPreviewHelper() {
   console.info(
     "Simulasi rank aktif. Coba: fudeRankPreview(3), (6), (10), (15), (21), (28), (36), (45), (55), (66). " +
       "fudeRankPreview() untuk reset. Ganti gaya: fudeRankStyle('aura') atau fudeRankStyle('ring'), " +
+<<<<<<< HEAD
       "fudeRankStyle() untuk reset. Ganti sisi: fudeRankSide('dark'), fudeRankSide('cute'), fudeRankSide('cyber'), fudeRankSide('ice'), atau fudeRankSide('light'). Hanya mengubah tampilan, bukan data."
+=======
+      "fudeRankStyle() untuk reset. Ganti sisi: fudeRankSide('dark'), fudeRankSide('cute'), fudeRankSide('cyber'), atau fudeRankSide('light'). Hanya mengubah tampilan, bukan data."
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   );
 }
 
@@ -3022,6 +3050,7 @@ export default function RankFrame({
     );
   }
 
+<<<<<<< HEAD
   if (activeSide === "ice") {
     return (
       <IceFrame
@@ -3037,6 +3066,8 @@ export default function RankFrame({
     );
   }
 
+=======
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   if (activeSide === "cute") {
     return (
       <CuteFrame
@@ -3271,7 +3302,11 @@ export function useRankStyle(level: number) {
   const tierChoice = useRankTierChoice();
   const tierIndex = resolveSideTier(IS_DEV && preview !== null ? preview : level, tierChoice, side);
   const color =
+<<<<<<< HEAD
     side === "dark" ? DARK_LOOKS[tierIndex].color : side === "cute" ? CUTE_LOOKS[tierIndex].colors[0] : side === "cyber" ? CYBER_LOOKS[tierIndex].colors[0] : side === "ice" ? ICE_LOOKS[tierIndex].colors[0] : TIERS[tierIndex].color;
+=======
+    side === "dark" ? DARK_LOOKS[tierIndex].color : side === "cute" ? CUTE_LOOKS[tierIndex].colors[0] : side === "cyber" ? CYBER_LOOKS[tierIndex].colors[0] : TIERS[tierIndex].color;
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   return {
     tierIndex,
     side,

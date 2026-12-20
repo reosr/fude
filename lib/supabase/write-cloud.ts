@@ -80,7 +80,10 @@ export async function writeCloudFudeData(
     rankTierChoiceDark: data.profile.rankTierChoiceDark ?? "auto",
     rankTierChoiceCute: data.profile.rankTierChoiceCute ?? "auto",
     rankTierChoiceCyber: data.profile.rankTierChoiceCyber ?? "auto",
+<<<<<<< HEAD
     rankTierChoiceIce: data.profile.rankTierChoiceIce ?? "auto",
+=======
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
     ownedGachaFrames: data.profile.ownedGachaFrames ?? [],
   };
 

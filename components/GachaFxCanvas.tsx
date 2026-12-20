@@ -1205,7 +1205,11 @@ interface Props {
   revealNow?: boolean;
   /** Getaran perangkat (Android) selama charge dan saat burst. Default: nyala. */
   haptics?: boolean;
+<<<<<<< HEAD
   /** Suara prosedural (taiko, koto, rin). Default: nyala. */
+=======
+  /** Suara prosedural (taiko, koto, rin). Default: mati. */
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   sfx?: boolean;
   className?: string;
 }
@@ -1219,7 +1223,11 @@ export default function GachaFxCanvas({
   onBurst,
   revealNow = false,
   haptics = true,
+<<<<<<< HEAD
   sfx = true,
+=======
+  sfx = false,
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   className = "",
 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);

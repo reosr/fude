@@ -116,7 +116,11 @@ export interface FudeProfile {
   activeVocabularyTrack?: FudeVocabTrack;
   activeIrodoriCourseId?: FudeIrodoriCourseId;
   // Preferensi tampilan Bingkai & Aura (tersinkron ke akun).
+<<<<<<< HEAD
   rankSide?: "light" | "dark" | "cute" | "cyber" | "ice";
+=======
+  rankSide?: "light" | "dark" | "cute" | "cyber";
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   rankVariant?: "ring" | "aura";
   rankDockDetail?: "simple" | "full";
   // Pilihan aura yang dipasang, per sisi (tema). Tetap ada rankTierChoice lama untuk kompatibilitas.
@@ -125,7 +129,10 @@ export interface FudeProfile {
   rankTierChoiceDark?: "auto" | number;
   rankTierChoiceCute?: "auto" | number;
   rankTierChoiceCyber?: "auto" | number;
+<<<<<<< HEAD
   rankTierChoiceIce?: "auto" | number;
+=======
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   // Daftar Aura Frame Gacha yang sudah dimiliki (disinkronkan ke akun).
   ownedGachaFrames?: string[];
 }
@@ -177,7 +184,10 @@ export const DEFAULT_PROFILE: FudeProfile = {
   rankTierChoiceDark: "auto",
   rankTierChoiceCute: "auto",
   rankTierChoiceCyber: "auto",
+<<<<<<< HEAD
   rankTierChoiceIce: "auto",
+=======
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   ownedGachaFrames: [],
 };
 
@@ -1730,11 +1740,19 @@ function readIrodoriCoursePreference(value: unknown): FudeIrodoriCourseId {
   }
 }
 
+<<<<<<< HEAD
 function readRankSidePreference(value: unknown): "light" | "dark" | "cute" | "cyber" | "ice" {
   if (value === "light" || value === "dark" || value === "cute" || value === "cyber" || value === "ice") return value;
   try {
     const legacy = localStorage.getItem("fude-rank-side");
     if (legacy === "dark" || legacy === "cute" || legacy === "cyber" || legacy === "ice") return legacy;
+=======
+function readRankSidePreference(value: unknown): "light" | "dark" | "cute" | "cyber" {
+  if (value === "light" || value === "dark" || value === "cute" || value === "cyber") return value;
+  try {
+    const legacy = localStorage.getItem("fude-rank-side");
+    if (legacy === "dark" || legacy === "cute" || legacy === "cyber") return legacy;
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   } catch {
     // Ignore storage errors.
   }
@@ -1769,7 +1787,11 @@ function readOwnedGachaFrames(value: unknown): string[] {
     new Set(
       value.filter(
         (id): id is string =>
+<<<<<<< HEAD
           typeof id === "string" && /^frame:(?:dark|cute|cyber|ice):[1-9]\d*$/.test(id)
+=======
+          typeof id === "string" && /^frame:(?:dark|cute|cyber):[1-9]\d*$/.test(id)
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
       )
     )
   );
@@ -1898,10 +1920,13 @@ export function getFudeProfile(): FudeProfile {
         parsed.rankTierChoiceCyber ?? parsed.rankTierChoice,
         "fude-rank-tier-cyber"
       ),
+<<<<<<< HEAD
       rankTierChoiceIce: readRankTierChoicePreference(
         parsed.rankTierChoiceIce ?? parsed.rankTierChoice,
         "fude-rank-tier-ice"
       ),
+=======
+>>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
       ownedGachaFrames: readOwnedGachaFrames(parsed.ownedGachaFrames),
     };
   } catch {
