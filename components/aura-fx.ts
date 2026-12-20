@@ -247,114 +247,340 @@ float ellRim(vec2 p, vec2 c, vec2 rad){
   return exp(-pow((d - 0.92) / 0.075, 2.0));
 }
 
-// 5. NAGA (Ryujin/Orochi): tubuh tebal bersisik meliuk, empat kaki bercakar, tulang punggung bergerigi, kepala naga besar bertanduk dengan moncong, gigi, dan kumis.
-vec3 dragon(float r, float ang, inout float dk){
-  float headA = t * 0.24 + 0.22 * sin(t * 0.55) + 0.07 * sin(t * 1.7 + 1.0);
-  float dd = wrapA(ang - headA);
-  // Jarak ke belakang dari kepala sepanjang lingkaran penuh (0..2π), supaya ekor benar-benar memanjang dan mengecil.
-  float s = mod(-dd, TAU);
-  float fwd = TAU - s;
-  if (s > 5.5 && fwd > 0.95) return vec3(0.0);
-  float sc = s;
-  float body = clamp(1.0 - sc / 5.0, 0.0, 1.0);
-  float bodyFade = 1.0 - smoothstep(4.88, 5.15, sc);
-  float bodyVis = smoothstep(-0.25, 0.18, s) * bodyFade;
-  float wob = 0.05 * sin(sc * 2.0 - t * 1.0);
-  float amp = smoothstep(0.1, 1.2, sc) * (0.45 + 0.55 * smoothstep(0.8, 4.2, sc)) * (1.0 - 0.3 * smoothstep(4.4, 5.0, sc));
-  float swim = (0.17 * sin(sc * 3.7 - t * 2.4) + 0.045 * sin(sc * 8.0 - t * 4.0 + 1.3)) * amp;
-  float R = 1.42 + wob * (0.35 + 0.65 * smoothstep(0.0, 1.2, sc)) + swim;
-  float muscle = 0.84 + 0.16 * sin(sc * 8.5 - t * 1.3);
-  float th = (0.025 + 0.24 * pow(body, 0.5)) * bodyVis * muscle;
-  float d = r - R;
-  float arc = dd * r;
-  float inner = exp(-d * d / (th * th + 0.0001)) * bodyVis;
-  float scales = 0.72 + 0.28 * cos(sc * 58.0 + d * 42.0 + t * 1.6) * cos(sc * 27.0 - d * 26.0 + 1.7);
-  float rim = exp(-pow(abs(d) - th * 0.88, 2.0) / (th * th * 0.035 + 0.00005));
-  float belly = smoothstep(-th * 0.25, th * 0.9, -d) * 0.55;
-  float bellyPlates = 0.78 + 0.22 * cos(sc * 64.0 + t * 0.7);
-  float spikeH = th * 0.95 * pow(0.5 + 0.5 * cos(sc * 19.0 + 0.8), 5.0) * (0.76 + 0.30 * (0.5 + 0.5 * sin(sc * 10.0 - t * 1.8)));
-  float spike = smoothstep(th * 0.7, th * 0.98, d) * (1.0 - smoothstep(th * 0.98 + spikeH, th * 1.08 + spikeH, d)) * smoothstep(0.12, 0.5, sc) * body;
-  vec3 bodyCol = mix(c1, c2, 0.5 + 0.5 * sin(sc * 2.2 - t));
-  // Isi tubuh lebih gelap (lewat dk) supaya siluet naga terbaca di atas aura; tepi, sisik, dan duri tetap menyala.
-  vec3 L = bodyCol * (inner * (0.06 + 0.22 * smoothstep(0.5, 0.95, scales)) * (1.0 + belly * bellyPlates * 0.4)) + mix(c1, c2, 0.65) * inner * belly * bellyPlates * 0.22 + hotcol(0.8) * rim * body * 2.2 + hotcol(0.72) * spike * 1.0;
-  float pulse = pow(0.5 + 0.5 * sin(sc * 3.0 - t * 2.5), 4.0);
-  L += hotcol(0.7) * (rim * 0.9 + inner * 0.25) * body * pulse * 1.2;
-  dk = max(dk, exp(-d * d / (th * th * 1.15 + 0.0002)) * bodyVis * (0.55 + 0.45 * body) * 0.98);
+// 5. NAGA (Ryujin/Orochi): naga timur yang mengejar mutiara api mengelilingi foto.
+// Badan ular bersisik dengan gelombang berjalan dari kepala ke ekor, punggung bergerigi miring ke belakang,
+// surai api yang mengalir, empat kaki bercakar yang melangkah, ekor berumbai api, dan kepala dengan tanduk bercabang,
+// mata menyala berpupil celah, taring, rahang yang membuka, kumis panjang berujung manik, serta semburan energi ke mutiara.
+// Denyut energi mengalir ke arah kepala, dan tiap surge mengirim gelombang cahaya dari kepala ke ekor.
 
-  // Naga timur: tubuh ular yang meliuk, tanpa kaki, jadi siluetnya mengalir.
+// Kapsul meruncing: jarak bertanda ke ruas a-b (jari-jari ra di a, rb di b).
+float tube(vec2 p, vec2 a, vec2 b, float ra, float rb){
+  vec2 pa = p - a, ba = b - a;
+  float h = clamp(dot(pa, ba) / max(dot(ba, ba), 0.0001), 0.0, 1.0);
+  return length(pa - ba * h) - mix(ra, rb, h);
+}
+float smin(float a, float b, float k){
+  float h = clamp(0.5 + 0.5 * (b - a) / k, 0.0, 1.0);
+  return mix(b, a, h) - k * h * (1.0 - h);
+}
+float fillOf(float sdf, float aa){ return 1.0 - smoothstep(-aa, aa, sdf); }
+float glowOf(float sdf, float w){ return exp(-sdf * sdf / (w * w)); }
+vec2 rot2(vec2 p, float a){
+  float cs = cos(a), sn = sin(a);
+  return vec2(cs * p.x - sn * p.y, sn * p.x + cs * p.y);
+}
 
-  // Ekor bercabang: kipas sirip bercahaya di ujung tubuh, bergoyang pelan.
-  float tailX = (sc - 4.92) * R;
-  vec2 tp = vec2(tailX, d);
-  tp.y += (0.050 + 0.065 * smoothstep(0.05, 0.4, tp.x)) * sin(t * 1.3 + tp.x * 8.0);
-  tp.y /= 0.88 + 0.20 * sin(t * 1.4 + 0.4);
-  float tAng = atan(tp.y, tp.x);
-  float tRad = length(tp);
-  float fanSector = (1.0 - smoothstep(0.7, 1.0, abs(tAng) / 0.96)) * smoothstep(0.0, 0.07, tp.x) * (1.0 - smoothstep(0.36, 0.46, tRad));
-  float finRay = 0.0;
-  for (int i = 0; i < 5; i++) {
-    float fi = (float(i) - 2.0) / 2.0;
-    float a = fi * 0.72;
-    vec2 tip = vec2(cos(a), sin(a)) * (0.46 - 0.06 * abs(fi));
-    float dr = segDist(tp, vec2(0.02, 0.0), tip);
-    finRay += 1.0 - smoothstep(0.010, 0.030, dr);
+// Taring runcing. dir = -1 menggantung ke bawah, +1 mencuat ke atas.
+float fang(vec2 p, vec2 base, float len, float wid, float dir){
+  float s = (p.y - base.y) * dir / len;
+  if (s < 0.0 || s > 1.0) return 0.0;
+  float cx = p.x - base.x + 0.035 * s * s;
+  float w = wid * (1.0 - s);
+  return 1.0 - smoothstep(w * 0.6, w, abs(cx));
+}
+
+// Tanduk bercabang (rusa naga): batang melengkung ke belakang dengan dua cabang.
+float hornSdf(vec2 p, float sw){
+  vec2 h0 = vec2(-0.02, 0.105);
+  vec2 h1 = vec2(-0.16, 0.205);
+  vec2 h2 = vec2(-0.31, 0.215 + sw * 0.6);
+  vec2 h3 = vec2(-0.47, 0.150 + sw * 1.6);
+  float d = tube(p, h0, h1, 0.034, 0.026);
+  d = min(d, tube(p, h1, h2, 0.026, 0.016));
+  d = min(d, tube(p, h2, h3, 0.016, 0.004));
+  d = min(d, tube(p, h1, vec2(-0.115, 0.365 + sw * 0.5), 0.018, 0.004));
+  d = min(d, tube(p, h2, vec2(-0.30 + sw * 0.4, 0.375 + sw), 0.013, 0.004));
+  return d;
+}
+
+// Kepala. hq: x = arah maju, y = ke luar cincin. hfill = seberapa tertutup kepala di piksel ini.
+vec3 dragonHead(vec2 hq, vec3 bc, float open, float roar, inout float dk, out float hfill){
+  vec3 L = vec3(0.0);
+  float sw = 0.025 * sin(t * 2.0 + 1.0);
+
+  // Tanduk: yang jauh lebih redup dan sedikit bergeser supaya ada kedalaman.
+  vec2 hqf = rot2(hq - vec2(0.03, -0.015), -0.16);
+  float hornF = hornSdf(hqf, -sw * 0.8);
+  float hornN = hornSdf(hq, sw);
+  float hf = fillOf(hornF, 0.005);
+  float hn = fillOf(hornN, 0.005);
+  float hk = clamp(length(hq - vec2(-0.02, 0.105)) / 0.5, 0.0, 1.0);
+  vec3 hornCol = mix(mix(c3, c1, 0.3), vec3(1.0), hk * 0.75);
+  L += hornCol * (hf * 0.08 + glowOf(hornF, 0.008) * 0.25);
+  L += hornCol * (hn * 0.15 + glowOf(hornN, 0.008) * 1.1);
+  dk = max(dk, max(hf * 0.35, hn * 0.7));
+
+  // Siluet: tengkorak, moncong, hidung, alis, pipi, rahang bawah, dagu.
+  float skull = tube(hq, vec2(-0.07, 0.03), vec2(0.13, 0.045), 0.118, 0.090);
+  float snoutU = tube(hq, vec2(0.12, 0.04), vec2(0.37, 0.020), 0.076, 0.046);
+  float nose = length((hq - vec2(0.395, 0.036)) / vec2(1.2, 1.0)) - 0.048;
+  float brow = tube(hq, vec2(0.015, 0.112), vec2(0.20, 0.098), 0.030, 0.020);
+  float cheek = tube(hq, vec2(-0.10, -0.015), vec2(0.04, -0.07), 0.075, 0.05);
+  float jaw = tube(hq, vec2(-0.03, -0.060), vec2(0.30, -0.070 - open), 0.058, 0.026);
+  float chin = length(hq - vec2(0.325, -0.072 - open)) - 0.030;
+  float sdUp = smin(smin(skull, snoutU, 0.05), smin(nose, brow, 0.02), 0.03);
+  float sdLo = smin(smin(jaw, chin, 0.03), cheek, 0.05);
+  float sdHead = min(sdUp, sdLo);
+
+  float fill = fillOf(sdHead, 0.006);
+  float rimH = glowOf(sdHead, 0.010);
+  float shade = 0.5 + 0.5 * smoothstep(-0.12, 0.12, hq.y);
+  float hs = 0.75 + 0.25 * cos(hq.x * 70.0 + hq.y * 40.0) * cos(hq.y * 60.0 - hq.x * 30.0);
+  L += bc * fill * (0.05 + 0.20 * shade * hs);
+  L += hotcol(0.8) * rimH * 1.5 * (0.6 + 0.4 * shade);
+  dk = max(dk, fill * 0.9);
+  hfill = fill;
+
+  // Isi mulut menyala saat rahang membuka.
+  float gx = smoothstep(0.03, 0.10, hq.x) * (1.0 - smoothstep(0.30, 0.40, hq.x));
+  float gap = smoothstep(0.0, 0.010, sdUp) * smoothstep(0.0, 0.010, sdLo) * (1.0 - smoothstep(0.03, 0.06, max(sdUp, sdLo))) * gx;
+  L += mix(hotcol(0.5), vec3(1.0, 0.85, 0.5), 0.5) * gap * (0.5 + 1.8 * roar);
+
+  // Sirip pipi (insang) yang bergoyang.
+  float fr = 0.0;
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    vec2 a = vec2(-0.06, -0.02 - 0.02 * fi);
+    vec2 b = a + vec2(-0.20 - 0.04 * fi, 0.05 - 0.07 * fi + 0.035 * sin(t * 3.0 + fi * 1.5));
+    fr = max(fr, 1.0 - smoothstep(0.004, 0.012, segDist(hq, a, b)));
   }
-  float fanOn = smoothstep(4.78, 4.98, sc) * (1.0 - smoothstep(5.42, 5.5, sc));
-  fanSector *= fanOn;
-  float fanEdge = fanSector * (1.0 - fanSector) * 4.0;
-  finRay *= fanOn;
-  L += bodyCol * fanSector * 0.2 + hotcol(0.6) * fanEdge * 0.7;
-  dk = max(dk, fanSector * 0.88);
+  L += mix(c2, vec3(1.0), 0.4) * fr * 1.1;
 
-  // Kepala naga besar: tengkorak, moncong, rahang, tanduk, mata, gigi, dan kumis (diperbesar 1.42x).
-  vec2 hp = vec2(arc, d);
-  vec2 hq0 = (hp - vec2(0.035 * sin(t * 0.85), 0.035 * sin(t * 1.05 + 0.8))) / 1.42;
-  float hr = 0.22 * sin(t * 1.3) + 0.12 * sin(t * 2.7 + 1.0);
-  vec2 hq = vec2(cos(hr) * hq0.x + sin(hr) * hq0.y, -sin(hr) * hq0.x + cos(hr) * hq0.y);
-  float open = 0.022 + 0.016 * (0.5 + 0.5 * sin(t * 1.3));
-  vec2 cSkull = vec2(0.015, 0.02), rSkull = vec2(0.17, 0.12);
-  vec2 cSnout = vec2(0.20, 0.018), rSnout = vec2(0.20, 0.075);
-  vec2 cJaw = vec2(0.185, -0.068 - open), rJaw = vec2(0.18, 0.044);
-  vec2 cCheek = vec2(-0.02, -0.045), rCheek = vec2(0.12, 0.085);
-  float skull = ellMask(hq, cSkull, rSkull);
-  float snout = ellMask(hq, cSnout, rSnout);
-  float jaw = ellMask(hq, cJaw, rJaw);
-  float cheek = ellMask(hq, cCheek, rCheek);
-  float headFill = max(max(skull, snout), max(jaw, cheek));
-  float headRim = max(max(ellRim(hq, cSkull, rSkull), ellRim(hq, cSnout, rSnout)), max(ellRim(hq, cJaw, rJaw), ellRim(hq, cCheek, rCheek)));
-  float brow = 1.0 - smoothstep(0.0, 0.030, segDist(hq, vec2(0.015, 0.095), vec2(0.125, 0.065)));
-  float nostril = exp(-pow(length((hq - vec2(0.345, 0.045)) / vec2(0.018, 0.012)), 2.0) * 2.2);
-  float mouthY = -0.035 - open * 0.7;
-  float mouth = exp(-pow((hq.y - mouthY) * 46.0, 2.0)) * smoothstep(0.06, 0.14, hq.x) * (1.0 - smoothstep(0.30, 0.37, hq.x));
-  float teeth = pow(0.5 + 0.5 * cos(hq.x * 150.0 + 0.6), 7.0) * smoothstep(mouthY - 0.030, mouthY - 0.006, hq.y) * (1.0 - smoothstep(mouthY + 0.004, mouthY + 0.020, hq.y)) * smoothstep(0.10, 0.16, hq.x) * (1.0 - smoothstep(0.29, 0.35, hq.x));
-  float eye = 1.0 - smoothstep(0.72, 1.0, length((hq - vec2(0.075, 0.052)) / vec2(0.042, 0.026)));
-  eye *= 0.90 + 0.10 * sin(t * 1.6);
-  float pupil = 1.0 - smoothstep(0.0, 0.9, length((hq - vec2(0.079, 0.052)) / vec2(0.010, 0.022)));
-  float horn1 = 1.0 - smoothstep(0.020, 0.044, segDist(hq, vec2(-0.02, 0.105), vec2(-0.27, 0.26)));
-  float horn2 = 1.0 - smoothstep(0.014, 0.038, segDist(hq, vec2(-0.27, 0.26), vec2(-0.44, 0.24)));
-  float horn3 = 1.0 - smoothstep(0.012, 0.030, segDist(hq, vec2(-0.16, 0.19), vec2(-0.10, 0.37)));
-  float horn4 = 1.0 - smoothstep(0.016, 0.036, segDist(hq, vec2(-0.03, 0.045), vec2(-0.28, 0.10)));
-  float horns = max(max(horn1, horn2), max(max(horn3, horn4), brow * 0.6));
-  vec2 hw = hq + vec2(0.0, 0.035 * sin(hq.x * 16.0 - t * 3.0) * smoothstep(0.3, 0.55, hq.x));
-  float wA = 1.0 - smoothstep(0.006, 0.020, segDist(hw, vec2(0.33, 0.035), vec2(0.52, 0.12)));
-  float wB = 1.0 - smoothstep(0.006, 0.020, segDist(hw, vec2(0.52, 0.12), vec2(0.46, 0.29)));
-  float wC = 1.0 - smoothstep(0.006, 0.020, segDist(hw, vec2(0.31, -0.04), vec2(0.50, -0.11)));
-  float whisk = max(max(wA, wB), wC);
-  float mane = 1.0 - smoothstep(0.011, 0.032, min(segDist(hq, vec2(-0.12, 0.07), vec2(-0.30, 0.02)), segDist(hq, vec2(-0.11, 0.11), vec2(-0.32, 0.15))));
-  L += bodyCol * headFill * 0.12 + hotcol(0.82) * headRim * 1.6;
-  L += hotcol(0.9) * (horns * 0.95 + whisk * 0.8 + mane * 0.7 + nostril * 1.5);
-  L += hotcol(0.98) * teeth * 1.0;
-  L += vec3(1.0) * eye * 2.6 + hotcol(0.55) * (1.0 - pupil) * eye * 1.3;
-  L += hotcol(0.78) * mouth * 0.35;
-  // Semburan napas naga yang berdenyut dari moncong.
-  float bx = hq.x - 0.35;
-  float by = hq.y + 0.04 + 0.030 * sin(bx * 9.0 - t * 2.0);
-  float bW = 0.045 + 0.13 * clamp(bx, 0.0, 0.5);
-  float breath = exp(-pow(by / bW, 2.0)) * smoothstep(0.0, 0.05, bx) * (1.0 - smoothstep(0.28, 0.48, bx)) * (0.22 + 0.78 * pow(0.5 + 0.5 * sin(t * 1.5), 2.0));
-  L += hotcol(0.92) * breath * 1.25;
-  dk = max(dk, ellMask(hq, vec2(0.07, 0.0), vec2(0.30, 0.16)) * 0.95);
-  dk = max(dk, mouth * 0.65);
+  // Mata: almond miring, pupil celah, berkedip sesekali.
+  float blink = 1.0 - pow(max(sin(t * 0.83 + 2.0), 0.0), 90.0);
+  vec2 ep = rot2(hq - vec2(0.088, 0.062), 0.35);
+  float eyeD = length(ep / vec2(0.050, 0.022 * (0.15 + 0.85 * blink)));
+  float eye = 1.0 - smoothstep(0.75, 1.0, eyeD);
+  float pupil = 1.0 - smoothstep(0.0, 1.0, length(ep / vec2(0.007, 0.019)));
+  vec3 eyeCol = mix(vec3(1.0, 0.92, 0.55), vec3(1.0), 0.3);
+  L += eyeCol * eye * (1.0 - 0.8 * pupil) * 2.8;
+  L += hotcol(0.7) * exp(-dot(ep, ep) * 600.0) * 0.6;
+
+  // Lubang hidung menyala mengikuti tarikan napas.
+  vec2 np = (hq - vec2(0.392, 0.050)) / vec2(0.016, 0.010);
+  L += hotcol(0.9) * exp(-dot(np, np) * 1.5) * (0.4 + 0.6 * roar);
+
+  // Taring atas dan bawah.
+  float fu = max(fang(hq, vec2(0.305, -0.026), 0.085, 0.022, -1.0), fang(hq, vec2(0.18, -0.034), 0.055, 0.017, -1.0));
+  float fl = max(fang(hq, vec2(0.265, -0.044 - open), 0.060, 0.016, 1.0), fang(hq, vec2(0.345, -0.050 - open), 0.040, 0.013, 1.0));
+  L += vec3(1.0, 0.98, 0.9) * max(fu, fl) * 1.5;
+
+  // Kumis panjang: maju lalu melengkung ke belakang, ujungnya lambat mengikuti (jeda gelombang), berujung manik.
+  float wk = 0.0;
+  float bead = 0.0;
+  if (hq.x > -0.85 && hq.x < 0.5 && abs(hq.y) < 0.42) {
+    for (int k = 0; k < 2; k++) {
+      float sg = k == 0 ? 1.0 : -1.0;
+      float ph = float(k) * 1.9;
+      vec2 prev = vec2(0.33, 0.012 * sg);
+      vec2 tip = prev;
+      float best = 9.0;
+      float bs = 0.0;
+      for (int i = 1; i <= 10; i++) {
+        float s = float(i) / 10.0;
+        float lag = s * s;
+        vec2 cur = vec2(
+          0.33 + 0.46 * s - 1.5 * s * s,
+          sg * (0.01 + 0.23 * s * (1.0 - 0.35 * s)) + 0.085 * sin(s * 5.5 - t * 3.0 + ph) * lag + 0.03 * sin(t * 1.3 + ph) * s
+        );
+        float d = segDist(hq, prev, cur);
+        if (d < best) { best = d; bs = s - 0.05; }
+        prev = cur;
+        tip = cur;
+      }
+      float w = 0.0085 * (1.0 - 0.7 * bs);
+      wk = max(wk, exp(-best * best / (w * w)) * (1.0 - 0.5 * bs));
+      vec2 bd = hq - tip;
+      bead = max(bead, exp(-dot(bd, bd) * 900.0) * (0.7 + 0.3 * sin(t * 5.0 + ph)));
+    }
+  }
+  L += mix(c2, vec3(1.0), 0.45) * wk * 1.2 + hotcol(0.85) * bead * 1.6;
   return L;
+}
+
+// Semburan energi dari moncong menuju mutiara (bidang kepala tanpa rotasi).
+vec3 dragonBeam(vec2 p, float roar){
+  float x0 = 0.43;
+  float x1 = 0.80;
+  if (p.x < x0 || p.x > x1) return vec3(0.0);
+  float k = (p.x - x0) / (x1 - x0);
+  float yc = mix(-0.015, 0.03, k) + 0.022 * sin(p.x * 22.0 - t * 11.0) * (0.3 + k) + 0.012 * sin(p.x * 41.0 - t * 19.0);
+  float w = 0.008 + 0.012 * k;
+  float dy = p.y - yc;
+  float core = exp(-dy * dy / (w * w));
+  float soft = exp(-dy * dy / (w * w * 14.0)) * 0.3;
+  float n = 0.55 + 0.45 * noise(vec2(p.x * 16.0 - t * 9.0, dy * 20.0));
+  float vis = smoothstep(0.0, 0.1, k) * (1.0 - smoothstep(0.85, 1.0, k)) * (0.35 + 0.65 * roar);
+  return mix(c2, vec3(1.0), 0.45) * (core * 1.8 + soft) * n * vis;
+}
+
+// Mutiara api yang dikejar naga: inti putih, pusaran, cincin tepi, lidah api, dan kilau bintang berputar.
+vec3 dragonPearl(vec2 p, float roar){
+  vec2 c = vec2(0.92 + 0.05 * sin(t * 1.6), 0.03 + 0.05 * sin(t * 2.1 + 1.0));
+  vec2 d = p - c;
+  float rd = length(d);
+  if (rd > 0.5) return vec3(0.0);
+  float a = atan(d.y, d.x);
+  float pcore = exp(-rd * rd / 0.0016);
+  float pdisc = 1.0 - smoothstep(0.050, 0.062, rd);
+  float swirl = 0.5 + 0.5 * sin(a * 3.0 + rd * 55.0 - t * 5.0 + 2.0 * noise(d * 14.0 + t));
+  float prim = exp(-pow((rd - 0.058) / 0.009, 2.0));
+  float flick = fbm(vec2(a * 2.0 + t * 1.2, rd * 18.0 - t * 4.0));
+  float flame = smoothstep(0.35, 0.8, flick) * smoothstep(0.30, 0.06, rd) * smoothstep(0.045, 0.07, rd);
+  float glw = exp(-rd * 11.0) * (0.5 + 0.4 * roar);
+  vec2 sp = abs(rot2(d, t * 0.5));
+  float star = exp(-sp.x * sp.y * 900.0) * exp(-rd * rd * 30.0);
+  vec3 pc = mix(c2, vec3(1.0), 0.55);
+  return pc * (pdisc * (0.35 + 0.8 * swirl) + prim * 1.6)
+       + vec3(1.0) * (pcore * 2.2 + star * 1.2)
+       + mix(c1, c2, 0.5) * (flame * 1.1 + glw * 0.45);
+}
+
+vec3 dragon(float r, float ang, inout float dk){
+  if (r < 0.9 || r > 2.5) return vec3(0.0);
+  const float LB = 4.7;   // panjang badan (radian)
+
+  // Irama: roar memuncak bersama surge, di sela itu berdenyut pelan.
+  float surgeK = exp(-mod(t, surgeP) * 1.8);
+  float roar = max(0.6 * pow(0.5 + 0.5 * sin(t * 1.5), 2.0), surgeK);
+  float open = 0.014 + 0.040 * roar;
+
+  // Kepala melaju, melambat, melesat lagi.
+  float headA = t * 0.25 + 0.30 * sin(t * 0.5) + 0.06 * sin(t * 1.9 + 1.0);
+  float dd = wrapA(ang - headA);
+  float sc = mod(-dd, TAU);       // jarak ke belakang kepala (radian)
+
+  // ---------- Kepala + mutiara ----------
+  float bob = 0.03 * sin(t * 1.05 + 0.8) + 0.012 * sin(t * 2.4);
+  float Rh = 1.42 + 0.02 * sin(t * 0.8) + bob;
+  vec2 hq0 = vec2(dd * r, r - Rh) / 1.3;
+  float hr = 0.18 * sin(t * 1.3) + 0.07 * sin(t * 2.7 + 1.0) - 0.05 + 0.10 * roar;
+  vec2 hq = rot2(hq0, hr);
+  vec3 bc0 = mix(c1, c2, 0.5 + 0.5 * sin(t));
+  vec3 Lh = vec3(0.0);
+  float hfill = 0.0;
+  if (hq0.x > -0.95 && hq0.x < 1.35 && abs(hq0.y) < 0.62) {
+    Lh += dragonHead(hq, bc0, open, roar, dk, hfill);
+    Lh += dragonBeam(hq0, roar) + dragonPearl(hq0, roar);
+  }
+
+  // ---------- Badan ----------
+  float bodyVis = 1.0 - smoothstep(LB - 0.25, LB, sc);
+  float Ab = smoothstep(0.0, 1.5, sc) * (0.45 + 0.55 * smoothstep(0.8, 3.6, sc)) * (1.0 - 0.25 * smoothstep(3.8, LB, sc));
+  float ph1 = sc * 3.3 - t * 2.3;
+  float ph2 = sc * 7.5 - t * 4.2 + 1.3;
+  float swim = Ab * (0.15 * sin(ph1) + 0.035 * sin(ph2));
+  float dsw = Ab * (0.15 * 3.3 * cos(ph1) + 0.035 * 7.5 * cos(ph2));
+  float R = 1.42 + 0.02 * sin(t * 0.8 + sc * 0.7) + swim;
+  float slope = dsw / R;
+  float dpr = (r - R) / sqrt(1.0 + slope * slope);   // jarak tegak lurus ke garis tengah
+
+  // Gelombang denyut surge: menyapu dari kepala ke ekor, badan menggembung sesaat.
+  float wv = mod(t, surgeP) * 3.2;
+  float pulse = exp(-pow((sc - wv) / 0.55, 2.0));
+  float prof = pow(clamp(1.0 - sc / (LB + 0.1), 0.0, 1.0), 0.62);
+  float th = (0.028 + 0.118 * prof) * (1.0 + 0.07 * sin(sc * 5.0 - t * 1.6) + 0.09 * pulse);
+
+  float sa = sc * 1.42;
+  float u = dpr / max(th, 0.001);               // -1 perut ... +1 punggung
+  float au = abs(u);
+  float edge = 1.0 - smoothstep(0.82, 1.0, au);
+  float rimB = exp(-pow((au - 0.93) / 0.07, 2.0));
+
+  // Sisik: baris bergeser setengah sel, tepi sisik terang, kilau kecil.
+  float row = floor(dpr * 26.0 + 100.0);
+  float cx = sa * 21.0 + 0.5 * mod(row, 2.0);
+  vec2 sf = vec2(fract(cx) - 0.5, fract(dpr * 26.0) - 0.5);
+  float sd = length(vec2(sf.x, sf.y * 1.15));
+  float scale = smoothstep(0.30, 0.50, sd);
+  float scaleHi = 1.0 - smoothstep(0.0, 0.34, length(sf - vec2(0.1, 0.12)));
+
+  vec3 bodyCol = mix(c1, c2, 0.5 + 0.5 * sin(sc * 2.2 - t));
+  float belly = smoothstep(-0.25, -0.75, u);
+  float plates = 0.7 + 0.3 * cos(sa * 48.0);
+  float flowP = pow(0.5 + 0.5 * sin(sc * 2.8 + t * 3.0), 6.0);     // denyut energi menuju kepala
+  float spec = pow(0.5 + 0.5 * sin(sc * 4.0 - t * 1.8 + u * 1.5), 10.0);
+  float ridge = exp(-pow((u - 0.55) / 0.12, 2.0));
+
+  vec3 Lb = bodyCol * edge * (0.05 + 0.16 * scale + 0.11 * scaleHi)
+          + mix(c1, c2, 0.65) * edge * belly * plates * 0.22
+          + hotcol(0.75) * rimB * 1.9
+          + hotcol(0.7) * (ridge * 0.55 + rimB * 0.6) * flowP * 1.4
+          + c2 * edge * spec * 0.45
+          + hotcol(0.8) * (edge * 0.5 + rimB) * pulse * 0.9;
+  dk = max(dk, edge * bodyVis * 0.82);
+
+  // Duri punggung: segitiga miring ke belakang, tinggi bergelombang, ujung memutih.
+  float hgt = (0.045 + 0.30 * th) * (0.75 + 0.25 * sin(sc * 9.0 - t * 2.5));
+  float yb = dpr - th * 0.92;
+  float cellp = fract(sc * 8.0 - yb * 7.0);
+  float yh = clamp(yb / hgt, 0.0, 1.0);
+  float sw2 = 0.5 * (1.0 - yh) + 0.02;
+  float spineM = (1.0 - smoothstep(sw2 * 0.65, sw2, abs(cellp - 0.5))) * step(0.0, yb) * step(yb, hgt) * smoothstep(0.1, 0.45, sc);
+  float spineIn = (1.0 - smoothstep(sw2 * 0.45, sw2 * 0.62, abs(cellp - 0.5))) * step(0.0, yb) * step(yb, hgt);
+  vec3 spineCol = mix(c2, vec3(1.0), pow(yh, 2.0) * 0.7);
+  Lb += spineCol * (spineM * 0.35 + max(spineM - spineIn * 0.7, 0.0) * 1.5);
+
+  // Surai api: untaian cahaya yang mengalir dari belakang kepala sepanjang leher.
+  float mane = 0.0;
+  if (sc < 2.2) {
+    for (int i = 0; i < 4; i++) {
+      float fi = float(i);
+      float lenS = 1.0 + 0.35 * fi;
+      float off = th * 0.85 + 0.03 + 0.05 * fi
+                + 0.045 * sin(sc * 4.5 - t * 3.2 + fi * 1.7) * smoothstep(0.0, 0.8, sc)
+                + sc * 0.035 * (0.4 + fi * 0.3);
+      float w = 0.0085 * (1.0 - 0.8 * sc / lenS);
+      float lineM = exp(-pow((dpr - off) / max(w, 0.002), 2.0)) * smoothstep(0.02, 0.2, sc) * (1.0 - smoothstep(lenS * 0.6, lenS, sc));
+      mane += lineM * (0.6 + 0.4 * sin(sc * 12.0 - t * 5.0 + fi));
+    }
+  }
+  Lb += mix(c2, vec3(1.0), 0.45) * mane * 1.3;
+
+  vec3 Ll = vec3(0.0);
+  // Kaki: dua pasang (sisi jauh lebih redup), melangkah bergantian, tiga cakar.
+  for (int j = 0; j < 4; j++) {
+    float fj = float(j);
+    float sc0 = j < 2 ? 1.2 + 0.32 * fj : 3.1 + 0.32 * (fj - 2.0);
+    float farSide = mod(fj, 2.0);
+    vec2 lp = vec2((sc - sc0) * R, dpr);
+    if (abs(lp.x) > 0.5 || lp.y > 0.0 || lp.y < -0.5) continue;
+    float thL = 0.028 + 0.118 * pow(clamp(1.0 - sc0 / (LB + 0.1), 0.0, 1.0), 0.62);
+    vec2 hip = vec2(0.0, -thL * 0.8);
+    float dirx = j < 2 ? -1.0 : 1.0;
+    float stp = t * 2.1 + fj * 1.7 + sc0;
+    vec2 knee = hip + vec2(dirx * (0.03 + 0.055 * sin(stp)), -0.085);
+    vec2 paw = knee + vec2(dirx * (0.06 + 0.07 * sin(stp - 1.2)), -0.075 + 0.025 * cos(stp - 1.2));
+    float legSd = min(tube(lp, hip, knee, 0.030, 0.019), tube(lp, knee, paw, 0.019, 0.011));
+    float clawSd = 9.0;
+    for (int k = 0; k < 3; k++) {
+      float fk = float(k) - 1.0;
+      vec2 tipC = paw + vec2(dirx * (0.045 - 0.010 * abs(fk)), fk * 0.028 - 0.018);
+      clawSd = min(clawSd, tube(lp, paw, tipC, 0.009, 0.0015));
+    }
+    float dim = farSide > 0.5 ? 0.5 : 1.0;
+    float legFill = fillOf(legSd, 0.004);
+    Ll += (bodyCol * legFill * 0.12 + hotcol(0.75) * glowOf(legSd, 0.007) * 1.4) * dim;
+    Ll += vec3(1.0, 0.97, 0.88) * fillOf(clawSd, 0.003) * 1.3 * dim;
+    dk = max(dk, legFill * 0.7 * dim);
+  }
+
+  // Ekor berumbai: lima untai api mengipas dan menggeliat dari ujung badan.
+  vec3 Lt = vec3(0.0);
+  float tx = (sc - (LB - 0.05)) * R;
+  if (tx > 0.0 && tx < 0.6) {
+    for (int i = 0; i < 5; i++) {
+      float fi = float(i) - 2.0;
+      float len = 0.50 - 0.07 * abs(fi);
+      float yi = fi * 0.11 * tx + 0.05 * sin(tx * 9.0 - t * 3.5 + fi * 1.4) * tx;
+      float wd = 0.009 * (1.0 - tx / len);
+      float lineT = exp(-pow((dpr - yi) / max(wd, 0.002), 2.0)) * (1.0 - smoothstep(len * 0.6, len, tx));
+      Lt += mix(c2, c3, abs(fi) / 2.0) * lineT * 1.4 * (0.7 + 0.3 * sin(tx * 20.0 - t * 6.0 + fi));
+    }
+  }
+
+  // Badan tertutup kepala di tempat kepala berada.
+  return (Lb * bodyVis + Ll + Lt) * (1.0 - 0.9 * hfill) + Lh;
 }
 
 // 6. TAK TERHINGGA (Mugen): lemniscate yang mengitari foto dengan dua kepala komet.
