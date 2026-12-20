@@ -311,13 +311,13 @@ const GACHA_CSS = `
 @keyframes gx-medal-wave { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(2.1); opacity: 0; } }
 .gx-medal-wave { animation: gx-medal-wave 1.5s ease-out infinite; }
 .gx-medal-wave-2 { animation-delay: .75s; }
-.group\/medal:hover .gx-medal-aura,
-.group\/medal:focus-within .gx-medal-aura {
+.gx-medal-wrap:hover .gx-medal-aura,
+.gx-medal-wrap:focus-within .gx-medal-aura {
   opacity: 1;
   scale: 1;
 }
-.group\/medal:hover .gx-medal-core,
-.group\/medal:focus-within .gx-medal-core {
+.gx-medal-wrap:hover .gx-medal-core,
+.gx-medal-wrap:focus-within .gx-medal-core {
   opacity: 1;
   scale: 1;
 }
@@ -966,7 +966,7 @@ export default function HomeGacha() {
             <div className="order-1 flex flex-col items-center gap-2.5 lg:order-2">
               <div
                 data-fx-center
-                className="group/medal relative flex h-36 w-36 items-center justify-center rounded-full sm:h-44 sm:w-44"
+                className="gx-medal-wrap group/medal relative flex h-36 w-36 items-center justify-center rounded-full sm:h-44 sm:w-44"
               >
                 {/* Aura sihir yang menyala dari tengah saat medali di-hover atau difokus */}
                 <span
