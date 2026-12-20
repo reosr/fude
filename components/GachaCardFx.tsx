@@ -66,7 +66,9 @@ uniform float uTime;
 uniform vec2 uMouse;
 uniform float uEnergy;
 uniform float uHover;
+uniform float uPress;
 uniform float uIgnite;
+uniform float uIntro;
 uniform vec2 uCenter;
 uniform float uRadius;
 uniform float uRipple;
@@ -113,6 +115,37 @@ float sdSeg(vec2 p, vec2 a, vec2 b) {
   return length(pa - ba * h);
 }
 
+float band(float x, float c, float w) {
+  float u = (x - c) / max(w, 0.0001);
+  return exp(-u * u);
+}
+
+float wrapPi(float a) {
+  return mod(a + 3.14159265, 6.2831853) - 3.14159265;
+}
+
+// Cincin aksara rune di luar lingkaran pemanggilan; hanya digambar saat lingkaran aktif.
+float runeBand(vec2 P, float r, float ang, float R, float rot) {
+  float rr = R * 1.56;
+  float bw = R * 0.075;
+  if (abs(r - rr) > bw) return 0.0;
+  float n = 28.0;
+  float cell = (ang - rot) / 6.2831853 * n;
+  float id = floor(cell);
+  float cw = 6.2831853 * rr / n;
+  vec2 p = vec2((fract(cell) - 0.5) * cw / bw, (r - rr) / bw);
+  if (abs(p.y) > 0.62 || abs(p.x) > 0.82) return 0.0;
+  float h1 = hash21(vec2(id, 3.1));
+  float h2 = hash21(vec2(id, 7.7));
+  float h3 = hash21(vec2(id, 13.3));
+  float d = 9.0;
+  d = min(d, sdSeg(p, vec2(-0.52, (h1 - 0.5) * 0.7), vec2(0.52, (h1 - 0.5) * 0.3 + (h2 - 0.5) * 0.4)));
+  d = min(d, sdSeg(p, vec2((h2 - 0.5) * 0.8, -0.45), vec2((h2 - 0.5) * 0.4, 0.45)));
+  if (h3 > 0.3) d = min(d, sdSeg(p, vec2(-0.36, (h3 - 0.5) * 0.7), vec2(0.3, -0.35)));
+  if (h1 > 0.55) d = min(d, abs(length(p - vec2(0.24, 0.18)) - 0.13));
+  return 1.0 - smoothstep(0.045, 0.12, abs(d));
+}
+
 void main() {
   vec2 P = vec2(gl_FragCoord.x, uRes.y - gl_FragCoord.y);
   vec2 uv = P / uRes;
@@ -156,69 +189,156 @@ void main() {
   float R = max(uRadius, 24.0);
   float px = max(uDpr, 1.0);
   float boost = 0.72 + 0.28 * sin(t * 1.5);
-  float spin = t * 0.2 + uEnergy * 0.75;
+
+  // Hover (mouse/keyboard) + tekan (sentuh/mouse): akt = tenang -> sihir aktif.
+  float hov = clamp(uHover, 0.0, 1.0);
+  float prs = clamp(uPress, 0.0, 1.0);
+  float act = clamp(hov + prs, 0.0, 1.0);
+  float actE = act * act * (3.0 - 2.0 * act);
+  float ign = clamp(uIgnite, 0.0, 1.0);
+  float intro = clamp(uIntro, 0.0, 1.0);
+
+  // Gerbang radial: nyala garis menjalar dari tengah keluar mengikuti gelombang energi.
+  // Gradasinya lebar dan tanpa cincin penghalang supaya animasi (bintang, rune, orb) tetap terlihat.
+  float introFront = intro * 2.15 * R;
+  float introLit = 1.0 - smoothstep(introFront - 0.45 * R, introFront, r);
+  float actFront = ign * 2.15 * R;
+  float actLit = 1.0 - smoothstep(actFront - 0.45 * R, actFront, r);
+  float actGate = 0.2 + 0.8 * actLit;
+  float lAct = actE * actGate;
+  float lPrs = prs * actGate;
+
+  // Saat aktif, cincin berputar lebih cepat; saat ditekan ada sentakan tambahan.
+  float spin = t * (0.2 + 0.95 * actE + 0.4 * prs) + uEnergy * 0.75 + ign * 1.6;
   vec3 ringCol = mix(uGold, uText, 0.28);
+  vec3 hotCol = mix(uGold, uText, 0.62);
 
   // Cincin luar putus-putus
   float segF = fract((ang + spin) * 5.72958);
   float dash = smoothstep(0.32, 0.38, segF) * (1.0 - smoothstep(0.86, 0.92, segF));
-  float dOuter = abs(r - R * 1.16);
-  float gOuter = exp(-pow(dOuter / (1.5 * px), 2.0)) * dash;
+  float gOuter = band(r, R * 1.16, (1.5 + 0.9 * lAct + 0.4 * lPrs) * px) * dash;
 
   // Cincin tipis penuh
-  float dThin = abs(r - R * 1.34);
-  float gThin = exp(-pow(dThin / (1.0 * px), 2.0)) * 0.45;
+  float gThin = band(r, R * 1.34, (1.0 + 0.7 * lAct + 0.3 * lPrs) * px) * 0.45;
 
   // Cincin dalam yang bergerak berlawanan
   float seg2 = fract((ang - spin * 0.7) * 11.45916);
   float dash2 = smoothstep(0.45, 0.5, seg2);
-  float dInner = abs(r - R * 0.98);
-  float gInner = exp(-pow(dInner / (1.1 * px), 2.0)) * dash2 * 0.5;
+  float gInner = band(r, R * 0.98, (1.1 + 0.8 * lAct + 0.3 * lPrs) * px) * dash2 * 0.5;
 
-  // Bintang segi lima (pentagram) berputar pelan
+  // Cincin tick ukur di luar (muncul saat lingkaran aktif)
+  float tickF = abs(fract((ang - spin * 0.5) / 6.2831853 * 60.0) - 0.5);
+  float tickRing = band(r, R * 1.47, (1.2 + 0.5 * lAct) * px) * (1.0 - smoothstep(0.02, 0.07, tickF)) * lAct;
+
+  // Bintang segi lima (pentagram): berputar jelas saat aktif/ditekan.
   float star = 1e9;
-  float a0 = 1.5708 - t * 0.12 - uEnergy * 0.4;
+  float packet = 0.0;
+  float a0 = 1.5708 - t * (0.14 + 0.62 * actE + 0.28 * prs) - uEnergy * 0.4;
+  float flow = t * (0.5 + 1.25 * actE + 0.55 * prs);
   for (int i = 0; i < 5; i++) {
-    float ai = a0 + float(i) * 1.256637;
-    float aj = a0 + float(i + 2) * 1.256637;
-    vec2 pa = vec2(cos(ai), sin(ai)) * R * 1.0;
-    vec2 pb = vec2(cos(aj), sin(aj)) * R * 1.0;
-    star = min(star, sdSeg(c, pa, pb));
+    float fi = float(i);
+    float ai = a0 + fi * 1.256637;
+    float aj = a0 + (fi + 2.0) * 1.256637;
+    vec2 pa = vec2(cos(ai), sin(ai)) * R;
+    vec2 pb = vec2(cos(aj), sin(aj)) * R;
+    vec2 ba = pb - pa;
+    vec2 pca = c - pa;
+    float h = clamp(dot(pca, ba) / dot(ba, ba), 0.0, 1.0);
+    float d = length(pca - ba * h);
+    star = min(star, d);
+    float ph = fract(h - flow + fi * 0.17);
+    float pk = band(ph, 0.5, 0.11);
+    float pw = (2.4 + 1.8 * actE + 0.6 * prs) * px;
+    packet += pk * (band(d, 0.0, pw) + 0.35 * exp(-d / (9.0 * px)));
   }
-  float starCore = exp(-pow(star / ((1.5 + uEnergy * 0.8) * px), 2.0));
+  float starCore = band(star, 0.0, (1.5 + 1.5 * lAct + 0.7 * lPrs) * px);
   float starHalo = exp(-star / (10.0 * px)) * 0.35;
 
   // Titik-titik kecil di ujung bintang
   float nodeGlow = 0.0;
   for (int i = 0; i < 5; i++) {
     float ai = a0 + float(i) * 1.256637;
-    vec2 pv = vec2(cos(ai), sin(ai)) * R * 1.0;
+    vec2 pv = vec2(cos(ai), sin(ai)) * R;
     float dn = length(c - pv);
-    nodeGlow += exp(-pow(dn / (2.4 * px), 2.0));
+    nodeGlow += band(dn, 0.0, (2.4 + 1.3 * lAct + 0.5 * lPrs) * px) + 0.35 * exp(-dn / (7.0 * px)) * lAct;
   }
 
-  // Hover pada medali: bintang dan cincin menyala dari tengah seperti sihir yang aktif.
-  float act = clamp(uHover, 0.0, 1.0);
-  float ignite = clamp(uIgnite, 0.0, 1.0);
-  float starCoreWide = exp(-pow(star / ((1.5 + uEnergy * 0.8 + act * 1.3) * px), 2.0));
-  col += ringCol * (gOuter * (0.55 + act * 0.7) + gThin * (1.0 + act * 0.9) + gInner * (1.0 + act * 0.8)) * (0.8 + 0.3 * boost + uEnergy * 0.5 + act * 0.9);
-  col += ringCol * (starCoreWide * (0.7 + 0.35 * boost + uEnergy * 0.5 + act * 1.25) + starHalo * (0.6 + act * 1.1));
-  col += mix(uGold, uText, 0.5) * nodeGlow * (0.55 + 0.25 * boost + act * 1.0);
+  // Busur cahaya (komet) yang menyapu cincin berlawanan arah saat aktif
+  float da1 = wrapPi(ang - t * (1.0 + 1.8 * actE + 0.6 * prs));
+  float da2 = wrapPi(ang + t * (0.8 + 1.4 * actE));
+  float arcs = band(da1, 0.0, 0.5) * band(r, R * 1.34, (2.0 + 1.3 * lAct) * px)
+             + band(da2, 0.0, 0.42) * band(r, R * 1.16, (1.8 + 1.1 * lAct) * px);
+  arcs *= actGate * (actE + 0.35 * prs);
+
+  // Cincin rune: muncul dari tengah lalu berputar pelan saat aktif
+  float runes = runeBand(c, r, ang, R, -spin * 0.85) * lAct;
+
+  // Percikan mana yang berputar masuk ke medali saat aktif
+  float sparks = 0.0;
+  if (act > 0.01) {
+    for (int i = 0; i < 6; i++) {
+      float fi = float(i);
+      float h0 = hash21(vec2(fi + 3.0, 2.4));
+      float ph = fract(t * (0.34 + 0.05 * fi) + h0 * 7.0);
+      float sa = fi * 2.399 + ph * 4.2 + t * 0.5;
+      float sr = R * (1.44 - 0.96 * ph * ph);
+      vec2 sp = vec2(cos(sa), sin(sa)) * sr;
+      float dsp = length(c - sp);
+      float tw = sin(ph * 3.14159);
+      sparks += (band(dsp, 0.0, (1.6 + 1.3 * actE) * px) + 0.3 * exp(-dsp / (8.0 * px))) * tw * tw;
+    }
+    sparks *= actE;
+  }
+
+  // Tiga orb kecil mengorbit di jalur bintang saat aktif
+  float orbs = 0.0;
+  if (act > 0.01) {
+    for (int i = 0; i < 3; i++) {
+      float fi = float(i);
+      float oa = t * (1.0 + 0.9 * actE) + fi * 2.0944;
+      float orad = R * (1.16 + 0.06 * sin(t * 1.8 + fi * 2.1));
+      vec2 od = c - vec2(cos(oa), sin(oa)) * orad;
+      float odl = length(od);
+      float ow = (1.8 + 1.4 * actE) * px;
+      orbs += band(odl, 0.0, ow) + 0.45 * exp(-odl / (8.0 * px));
+      orbs += 0.32 * (exp(-abs(od.x) / (6.0 * px) - abs(od.y) / (1.2 * px)) + exp(-abs(od.y) / (6.0 * px) - abs(od.x) / (1.2 * px)));
+    }
+    orbs *= actE;
+  }
+
+  // Sinar radial tipis di dalam lingkaran saat aktif
+  float ray = pow(0.5 + 0.5 * cos(ang * 8.0 - t * (1.1 + 1.3 * actE)), 16.0);
+  float rayMask = smoothstep(R * 0.3, R * 0.85, r) * (1.0 - smoothstep(R * 0.98, R * 1.12, r));
+  float rays = ray * rayMask * lAct;
+
+  // Lingkaran dasar (saat halaman baru dimuat, tergambar dari tengah keluar lewat introLit)
+  float baseGate = introLit * (0.25 + 0.75 * introLit);
+  col += ringCol * (gOuter * (0.55 + lAct * 0.8 + lPrs * 0.22) + gThin * (1.0 + lAct * 1.05 + lPrs * 0.25) + gInner * (1.0 + lAct * 0.9 + lPrs * 0.22)) * baseGate * (0.8 + 0.3 * boost + uEnergy * 0.5 + lAct * 0.75 + lPrs * 0.22);
+  col += ringCol * (starCore * (0.7 + 0.35 * boost + uEnergy * 0.5 + lAct * 1.1 + lPrs * 0.3) + starHalo * (0.6 + lAct * 1.1 + lPrs * 0.3)) * baseGate;
+  col += mix(uGold, uText, 0.5) * nodeGlow * (0.55 + 0.25 * boost + lAct * 1.0 + lPrs * 0.28) * baseGate;
+
+  // Elemen sihir aktif (ikut menyala mengikuti gelombang radial)
+  col += ringCol * tickRing * 0.6 * (1.1 + 0.5 * boost);
+  col += mix(uGold, uText, 0.45) * runes * (0.85 + 0.5 * boost + lPrs * 0.3);
+  col += hotCol * arcs * 1.2 * (0.9 + 0.3 * lPrs);
+  col += mix(uGold, uText, 0.6) * (packet * actGate * (actE * 1.1 + 0.45 * prs) + sparks * actGate * 1.4 + orbs * actGate * 1.3) * (0.85 + 0.35 * boost);
+  col += mix(uGold, uText, 0.35) * rays * 0.48 * (0.8 + 0.4 * boost + lPrs * 0.35);
 
   // Inti cahaya di tengah bintang
-  float coreGlow = exp(-pow(r / (R * 0.85), 2.0) * 2.6) * act;
-  col += mix(uGold, uText, 0.35) * coreGlow * 0.42;
+  float heart = 0.8 + 0.2 * sin(t * (1.6 + 2.2 * actE));
+  float coreGlow = exp(-pow(r / (R * 0.85), 2.0) * 2.6) * (lAct * 0.38 + lPrs * 0.26) * heart;
+  col += mix(uGold, uText, 0.35) * coreGlow;
 
-  // Gelombang aktivasi yang memuai dari tengah ke seluruh lingkaran saat mulai di-hover
-  float frontR = (0.12 + 0.9 * ignite) * R * 1.36;
-  float front = exp(-pow((r - frontR) / ((5.0 + 3.0 * act) * px), 2.0)) * (1.0 - smoothstep(0.6, 1.0, ignite)) * act;
-  col += mix(uGold, uText, 0.55) * front * 1.15;
+  // Kilau tekan: inti memanas saat medali ditekan / diketuk
+  col += hotCol * lPrs * 0.15 * exp(-pow(r / (R * 0.7), 2.0)) * (0.8 + 0.2 * sin(t * 11.0));
 
-  // Riak saat kartu diketuk / diklik
+  // Riak saat kartu diketuk / diklik (dua lapis)
   if (uRipple >= 0.0) {
     float rr = abs(r - (0.3 + uRipple * 1.9) * R);
     float fade = max(0.0, 1.0 - uRipple * 0.85);
-    col += mix(uGold, uText, 0.4) * exp(-pow(rr / (8.0 * px), 2.0)) * fade * 0.9;
+    col += mix(uGold, uText, 0.4) * band(rr, 0.0, (8.0 + 4.0 * prs) * px) * fade * (0.95 + 0.5 * prs);
+    float rr2 = abs(r - (0.2 + uRipple * 1.45) * R);
+    col += ringCol * band(rr2, 0.0, (5.0 + 2.0 * prs) * px) * fade * 0.55;
   }
 
   // Cahaya lembut yang mengikuti kursor
@@ -304,7 +424,9 @@ export default function GachaCardFx({
       mouse: u("uMouse"),
       energy: u("uEnergy"),
       hover: u("uHover"),
+      press: u("uPress"),
       ignite: u("uIgnite"),
+      intro: u("uIntro"),
       center: u("uCenter"),
       radius: u("uRadius"),
       ripple: u("uRipple"),
@@ -330,6 +452,11 @@ export default function GachaCardFx({
     const mouse = { x: 0, y: 0, tx: 0, ty: 0, energy: 0, target: 0 };
     let ripple = -1;
     const hover = { value: 0, target: 0, ignite: 0 };
+    const press = { value: 0, target: 0 };
+    // Gelombang pembuka: 0 -> 1 setelah kartu pertama kali terlihat, supaya garis menyala dari tengah.
+    const intro = { value: 0 };
+
+    const anchorNode = wrap.querySelector<HTMLElement>("[data-fx-center]");
 
     const measure = () => {
       const rect = wrap.getBoundingClientRect();
@@ -345,9 +472,8 @@ export default function GachaCardFx({
       gl.viewport(0, 0, w, h);
 
       // Pusat lingkaran mengikuti elemen medali token ([data-fx-center]) di dalam kartu.
-      const anchor = wrap.querySelector<HTMLElement>("[data-fx-center]");
-      if (anchor) {
-        const ar = anchor.getBoundingClientRect();
+      if (anchorNode) {
+        const ar = anchorNode.getBoundingClientRect();
         centerX = ar.left - rect.left + ar.width / 2;
         centerY = ar.top - rect.top + ar.height / 2;
         radius = Math.max(28, Math.min(ar.width, ar.height) * 0.46);
@@ -365,12 +491,16 @@ export default function GachaCardFx({
     measure();
 
     const draw = (time: number) => {
+      // Ukur ulang tiap frame supaya pusat/radius tetap pas setelah font & layout selesai dimuat (mis. abis reload).
+      measure();
       gl.uniform2f(loc.res, canvas.width, canvas.height);
       gl.uniform1f(loc.time, time);
       gl.uniform2f(loc.mouse, mouse.x * dpr, mouse.y * dpr);
       gl.uniform1f(loc.energy, mouse.energy);
       gl.uniform1f(loc.hover, hover.value);
+      gl.uniform1f(loc.press, press.value);
       gl.uniform1f(loc.ignite, hover.ignite);
+      gl.uniform1f(loc.intro, intro.value);
       gl.uniform2f(loc.center, centerX * dpr, centerY * dpr);
       gl.uniform1f(loc.radius, radius * dpr);
       gl.uniform1f(loc.ripple, ripple);
@@ -380,6 +510,7 @@ export default function GachaCardFx({
 
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced) {
+      intro.value = 1;
       draw(0);
     }
 
@@ -422,11 +553,29 @@ export default function GachaCardFx({
       mouse.ty = e.clientY - rect.top;
       mouse.target = 1;
       ripple = 0;
+      // Tekan medali (mouse maupun sentuhan di HP): lingkaran langsung aktif penuh.
+      const onAnchor = !!anchorNode && !!e.target && anchorNode.contains(e.target as Node);
+      if (onAnchor) {
+        if (hover.value < 0.05 && press.value < 0.05) hover.ignite = 0;
+        press.target = 1;
+        if (reduced) {
+          press.value = 1;
+          draw(0);
+        }
+      }
     };
-    // Hover/fokus pada medali menyalakan bintang dan lingkaran dari tengah.
-    const onAnchorEnter = () => {
+    const onUp = () => {
+      press.target = 0;
+      if (reduced) {
+        press.value = 0;
+        draw(0);
+      }
+    };
+    // Hover/fokus pada medali menyalakan bintang, rune, dan cincin dari tengah.
+    const onAnchorEnter = (e: PointerEvent | FocusEvent) => {
+      if ("pointerType" in e && e.pointerType === "touch") return;
+      if (hover.value < 0.05 && press.value < 0.05) hover.ignite = 0;
       hover.target = 1;
-      if (hover.value < 0.05) hover.ignite = 0;
       if (reduced) {
         hover.value = 1;
         hover.ignite = 1;
@@ -441,7 +590,6 @@ export default function GachaCardFx({
         draw(0);
       }
     };
-    const anchorNode = wrap.querySelector<HTMLElement>("[data-fx-center]");
     anchorNode?.addEventListener("pointerenter", onAnchorEnter);
     anchorNode?.addEventListener("pointerleave", onAnchorLeave);
     anchorNode?.addEventListener("focusin", onAnchorEnter);
@@ -449,6 +597,8 @@ export default function GachaCardFx({
     wrap.addEventListener("pointermove", onMove);
     wrap.addEventListener("pointerleave", onLeave);
     wrap.addEventListener("pointerdown", onDown);
+    window.addEventListener("pointerup", onUp);
+    window.addEventListener("pointercancel", onUp);
 
     let visible = true;
     const io = new IntersectionObserver(
@@ -468,11 +618,14 @@ export default function GachaCardFx({
       last = now;
       if (!visible || document.hidden) return;
       time += dt;
+      // Gelombang pembuka berjalan sekali saat kartu mulai terlihat di layar.
+      intro.value = Math.min(1, intro.value + dt / 1.5);
       mouse.x += (mouse.tx - mouse.x) * Math.min(1, dt * 10);
       mouse.y += (mouse.ty - mouse.y) * Math.min(1, dt * 10);
       mouse.energy += (mouse.target - mouse.energy) * Math.min(1, dt * 3.5);
       hover.value += (hover.target - hover.value) * Math.min(1, dt * 6);
-      if (hover.target > 0) hover.ignite = Math.min(1, hover.ignite + dt / 0.7);
+      press.value += (press.target - press.value) * Math.min(1, dt * (press.target > press.value ? 16 : 7));
+      if (hover.target > 0 || press.target > 0) hover.ignite = Math.min(1, hover.ignite + dt / 0.7);
       else hover.ignite = Math.max(0, hover.ignite - dt * 3);
       if (ripple >= 0) {
         ripple += dt;
@@ -490,6 +643,8 @@ export default function GachaCardFx({
       wrap.removeEventListener("pointermove", onMove);
       wrap.removeEventListener("pointerleave", onLeave);
       wrap.removeEventListener("pointerdown", onDown);
+      window.removeEventListener("pointerup", onUp);
+      window.removeEventListener("pointercancel", onUp);
       anchorNode?.removeEventListener("pointerenter", onAnchorEnter);
       anchorNode?.removeEventListener("pointerleave", onAnchorLeave);
       anchorNode?.removeEventListener("focusin", onAnchorEnter);

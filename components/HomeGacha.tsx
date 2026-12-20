@@ -900,7 +900,7 @@ export default function HomeGacha() {
               </p>
 
               <ul
-                className="mx-auto mt-5 grid w-full max-w-md grid-cols-3 gap-px overflow-hidden rounded-xl border border-[#33312E] bg-[#33312E]/70 backdrop-blur-sm lg:mx-0 sm:grid-cols-6"
+                className="mx-auto mt-5 grid w-full max-w-md grid-cols-3 gap-1.5 sm:grid-cols-6 lg:mx-0 lg:max-w-lg"
                 aria-label="Tingkat kelangkaan"
               >
                 {RARITY_LADDER.map(([key, rfx]) => (
@@ -908,20 +908,37 @@ export default function HomeGacha() {
                     key={key}
                     title={`${rfx.label} · ${rfx.stars} bintang`}
                     aria-label={`${rfx.label}: ${rfx.stars} bintang`}
-                    className="relative flex flex-col items-center gap-1 bg-[#121110]/75 px-1.5 pb-2.5 pt-3"
+                    className="group/rarity relative flex flex-col items-center gap-1 overflow-hidden rounded-xl border px-1.5 pb-2 pt-2.5 transition duration-300 hover:-translate-y-0.5 motion-reduce:transition-none"
+                    style={{
+                      borderColor: `${rfx.css}2e`,
+                      background: `linear-gradient(180deg, ${rfx.css}22 0%, rgba(18,17,16,0.82) 58%, rgba(18,17,16,0.92) 100%)`,
+                      boxShadow: `inset 0 1px 0 ${rfx.css}26, 0 8px 18px -14px ${rfx.css}`,
+                    }}
                   >
                     <span
                       aria-hidden="true"
-                      className="absolute inset-x-0 top-0 h-[2px]"
-                      style={{ background: `linear-gradient(90deg, transparent, ${rfx.css}, transparent)`, opacity: 0.9 }}
+                      className="pointer-events-none absolute inset-x-0 top-0 h-px"
+                      style={{ background: `linear-gradient(90deg, transparent, ${rfx.css}cc, transparent)` }}
                     />
-                    <span className="font-mincho text-base font-black leading-none" style={{ color: rfx.css }}>
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute -top-7 left-1/2 h-12 w-12 -translate-x-1/2 rounded-full opacity-35 blur-lg transition-opacity duration-300 group-hover/rarity:opacity-75"
+                      style={{ background: rfx.css }}
+                    />
+                    <span
+                      className="relative font-mincho text-lg font-black leading-none"
+                      style={{ color: rfx.css, textShadow: `0 0 14px ${rfx.css}66` }}
+                    >
                       {rfx.kanji}
                     </span>
-                    <span aria-hidden="true" className="text-[8px] leading-none tracking-[0.08em]" style={{ color: rfx.css }}>
+                    <span
+                      aria-hidden="true"
+                      className="relative text-[9px] leading-none tracking-[0.06em]"
+                      style={{ color: `color-mix(in srgb, ${rfx.css} 82%, white)`, textShadow: `0 0 8px ${rfx.css}88` }}
+                    >
                       {"★".repeat(rfx.stars)}
                     </span>
-                    <span className="text-[8px] font-bold uppercase leading-none tracking-[0.05em] text-[#B5B0A7]">
+                    <span className="relative text-[8.5px] font-bold uppercase leading-none tracking-[0.09em] text-[#C9C4BC] sm:text-[9px]">
                       {rfx.label}
                     </span>
                   </li>
@@ -946,47 +963,77 @@ export default function HomeGacha() {
                       ? `Panggil ${pullCount}x gacha (gratis admin)`
                       : `Panggil ${pullCount}x gacha (${pullCount} token, saldo ${tokens})`
                   }
-                  className="group/medal relative flex h-24 w-24 items-center justify-center rounded-full border border-[#B8860B]/35 bg-[#121110]/90 shadow-[inset_0_0_18px_rgba(0,0,0,0.75)] backdrop-blur-sm transition duration-300 hover:border-[#F5D88E]/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] active:scale-95 disabled:cursor-wait disabled:opacity-70 motion-reduce:transition-none sm:h-28 sm:w-28"
+                  className="group/medal relative flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border border-[#B8860B]/35 bg-[#121110]/90 shadow-[inset_0_0_18px_rgba(0,0,0,0.75)] backdrop-blur-sm transition duration-300 hover:border-[#F5D88E]/80 hover:shadow-[inset_0_0_18px_rgba(0,0,0,0.75),0_0_30px_-6px_rgba(245,216,142,0.55)] active:scale-95 active:border-[#FFE9A8] active:shadow-[inset_0_0_22px_rgba(184,134,11,0.25),0_0_36px_-4px_rgba(255,233,168,0.8)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:cursor-wait disabled:opacity-70 motion-reduce:transition-none sm:h-20 sm:w-20"
                 >
-                  <span
-                    className="font-mincho text-3xl font-black leading-none tabular-nums text-[#F1EBDD] transition group-hover/medal:text-[#FFF3D1] motion-reduce:transition-none sm:text-4xl"
-                    style={{ textShadow: "0 0 18px rgba(217,182,109,0.5)" }}
-                  >
-                    {isAdmin ? "∞" : tokens}
-                  </span>
+                  {/* Angka digambar sebagai SVG supaya selalu ikut skala medali dan tidak pernah keluar lingkaran,
+                      berapa pun panjang angkanya. */}
+                  {(() => {
+                    const label = isAdmin ? "∞" : String(tokens);
+                    return (
+                      <svg
+                        viewBox="0 0 100 48"
+                        aria-hidden="true"
+                        className="pointer-events-none h-auto w-[72%] overflow-visible"
+                      >
+                        <text
+                          x="50"
+                          y="24"
+                          textAnchor="middle"
+                          dominantBaseline="central"
+                          className="fill-[#F1EBDD] font-mincho font-black transition group-hover/medal:fill-[#FFF3D1] motion-reduce:transition-none"
+                          style={{
+                            fontSize: label.length <= 2 ? 38 : 32,
+                            filter: "drop-shadow(0 0 6px rgba(217,182,109,0.45))",
+                          }}
+                          {...(label.length > 4 ? { textLength: 96, lengthAdjust: "spacingAndGlyphs" } : {})}
+                        >
+                          {label}
+                        </text>
+                      </svg>
+                    );
+                  })()}
                 </button>
               </div>
               <span className="inline-flex items-center gap-1 rounded-full border border-[#B8860B]/40 bg-[#121110]/70 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#D9B66D] backdrop-blur-sm">
                 <Coins size={11} aria-hidden="true" /> token
               </span>
-              {/* Toggle jumlah panggilan */}
-              <div
-                role="group"
-                aria-label="Jumlah panggilan"
-                className="inline-flex items-center gap-0.5 rounded-full border border-[#B8860B]/40 bg-[#121110]/70 p-0.5 backdrop-blur-sm"
-              >
-                {PULL_COUNTS.map((count) => {
-                  const active = pullCount === count;
-                  const short = !isAdmin && tokens < count;
-                  return (
-                    <button
-                      key={count}
-                      type="button"
-                      aria-pressed={active}
-                      onClick={() => setPullCount(count)}
-                      disabled={phase !== "idle"}
-                      className={
-                        "min-w-11 rounded-full px-3 py-1 text-[11px] font-black leading-none transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D] disabled:opacity-60 motion-reduce:transition-none " +
-                        (active
-                          ? "bg-gradient-to-br from-[#FFE9A8] via-[#E7C271] to-[#B8860B] text-[#1A1206] shadow-[0_6px_18px_-8px_rgba(184,134,11,0.9)]"
-                          : "text-[#D9B66D] hover:bg-[#B8860B]/15") +
-                        (short && !active ? " opacity-60" : "")
-                      }
-                    >
-                      {count}x
-                    </button>
-                  );
-                })}
+              {/* Toggle jumlah panggilan + opsi lewati animasi, tepat di bawah medali */}
+              <div className="flex flex-wrap items-center justify-center gap-2">
+                <div
+                  role="group"
+                  aria-label="Jumlah panggilan"
+                  className="inline-flex items-center gap-0.5 rounded-full border border-[#B8860B]/40 bg-[#121110]/70 p-0.5 backdrop-blur-sm"
+                >
+                  {PULL_COUNTS.map((count) => {
+                    const active = pullCount === count;
+                    const short = !isAdmin && tokens < count;
+                    return (
+                      <button
+                        key={count}
+                        type="button"
+                        aria-pressed={active}
+                        onClick={() => setPullCount(count)}
+                        disabled={phase !== "idle"}
+                        className={
+                          "min-w-11 rounded-full px-3 py-1 text-[11px] font-black leading-none transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D] disabled:opacity-60 motion-reduce:transition-none " +
+                          (active
+                            ? "bg-gradient-to-br from-[#FFE9A8] via-[#E7C271] to-[#B8860B] text-[#1A1206] shadow-[0_6px_18px_-8px_rgba(184,134,11,0.9)]"
+                            : "text-[#D9B66D] hover:bg-[#B8860B]/15") +
+                          (short && !active ? " opacity-60" : "")
+                        }
+                      >
+                        {count}x
+                      </button>
+                    );
+                  })}
+                </div>
+                <OptionSwitch
+                  checked={skipAll}
+                  onChange={toggleSkipAll}
+                  disabled={phase !== "idle"}
+                  icon={<FastForward size={14} className={skipAll ? "fill-current" : ""} aria-hidden="true" />}
+                  label="Lewati animasi"
+                />
               </div>
               <span className="text-[10px] font-semibold text-[#B5B0A7]">
                 {phase !== "idle"
@@ -1021,19 +1068,6 @@ export default function HomeGacha() {
             </button>
           </div>
         )}
-
-        {/* Pengaturan */}
-        <div className="relative mt-5 flex flex-wrap items-center justify-center gap-2 border-t border-[#33312E] pt-4 sm:justify-between">
-          <div className="flex flex-wrap items-center justify-center gap-2">
-            <OptionSwitch
-              checked={skipAll}
-              onChange={toggleSkipAll}
-              disabled={phase !== "idle"}
-              icon={<FastForward size={14} className={skipAll ? "fill-current" : ""} aria-hidden="true" />}
-              label="Lewati animasi"
-            />
-          </div>
-        </div>
         </section>
       </GachaCardFx>
 
