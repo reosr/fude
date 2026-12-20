@@ -875,26 +875,42 @@ export default function HomeGacha() {
       <GachaCardFx
         className="rounded-3xl border border-[#33312E] bg-[#1E1D1B]/85 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)]"
       >
-        <section aria-label="Gacha Beranda" className="p-5 sm:p-8">
+        <section aria-label="Gacha" className="p-5 sm:p-8">
           <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-10">
             <div className="order-2 text-center lg:order-1 lg:text-left">
-              <p className="text-[10px] font-black uppercase tracking-[0.28em] text-[#B8860B]">Gacha · 招来</p>
+              <p className="text-[10px] font-black uppercase tracking-[0.28em] text-[#B8860B]">招来 · Panggilan</p>
               <h3 className="mt-1 font-mincho text-3xl font-black leading-tight text-[#EAE6DD] sm:text-4xl">
-                Gacha Beranda
+                Gacha
               </h3>
               <p className="gx-desc mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-[#B5B0A7] lg:mx-0">
                 Panggil bingkai avatar Gelap, Cute, Cyber, atau Es, dan XP Scroll lewat lingkaran pemanggilan. Setiap roll memakai 1 token.
               </p>
 
-              <ul className="mt-4 flex flex-wrap justify-center gap-1.5 lg:justify-start" aria-label="Tingkat kelangkaan">
+              <ul
+                className="mx-auto mt-5 grid w-full max-w-md grid-cols-3 gap-px overflow-hidden rounded-xl border border-[#33312E] bg-[#33312E]/70 backdrop-blur-sm lg:mx-0 sm:grid-cols-6"
+                aria-label="Tingkat kelangkaan"
+              >
                 {RARITY_LADDER.map(([key, rfx]) => (
                   <li
                     key={key}
-                    className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.08em] backdrop-blur-sm"
-                    style={{ color: rfx.css, borderColor: `${rfx.css}3d`, background: `${rfx.css}12` }}
+                    title={`${rfx.label} · ${rfx.stars} bintang`}
+                    aria-label={`${rfx.label}: ${rfx.stars} bintang`}
+                    className="relative flex flex-col items-center gap-1 bg-[#121110]/75 px-1.5 pb-2.5 pt-3"
                   >
-                    <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full" style={{ background: rfx.css }} />
-                    {rfx.label}
+                    <span
+                      aria-hidden="true"
+                      className="absolute inset-x-0 top-0 h-[2px]"
+                      style={{ background: `linear-gradient(90deg, transparent, ${rfx.css}, transparent)`, opacity: 0.9 }}
+                    />
+                    <span className="font-mincho text-base font-black leading-none" style={{ color: rfx.css }}>
+                      {rfx.kanji}
+                    </span>
+                    <span aria-hidden="true" className="text-[8px] leading-none tracking-[0.08em]" style={{ color: rfx.css }}>
+                      {"★".repeat(rfx.stars)}
+                    </span>
+                    <span className="text-[8px] font-bold uppercase leading-none tracking-[0.05em] text-[#B5B0A7]">
+                      {rfx.label}
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -933,23 +949,28 @@ export default function HomeGacha() {
             </div>
 
             {/* Medali token: lingkaran pemanggilan WebGL berpusat di elemen ini */}
-            <div className="order-1 flex flex-col items-center gap-2 lg:order-2">
+            <div className="order-1 flex flex-col items-center gap-2.5 lg:order-2">
               <div
                 data-fx-center
-                role="img"
-                aria-label={isAdmin ? "Token tak terbatas (admin)" : `Saldo ${tokens} token`}
-                className="relative flex h-36 w-36 flex-col items-center justify-center rounded-full sm:h-44 sm:w-44"
+                className="relative flex h-36 w-36 items-center justify-center rounded-full sm:h-44 sm:w-44"
               >
-                <span
-                  className="font-mincho text-4xl font-black leading-none tabular-nums text-[#F1EBDD] sm:text-5xl"
-                  style={{ textShadow: "0 0 22px rgba(217,182,109,0.55)" }}
+                {/* Pelat gelap di tengah supaya angka token tidak tertutup garis bintang */}
+                <div
+                  role="img"
+                  aria-label={isAdmin ? "Token tak terbatas (admin)" : `Saldo ${tokens} token`}
+                  className="relative flex h-24 w-24 items-center justify-center rounded-full border border-[#B8860B]/35 bg-[#121110]/90 shadow-[inset_0_0_18px_rgba(0,0,0,0.75)] backdrop-blur-sm sm:h-28 sm:w-28"
                 >
-                  {isAdmin ? "∞" : tokens}
-                </span>
-                <span className="mt-2 inline-flex items-center gap-1 rounded-full border border-[#B8860B]/40 bg-[#121110]/70 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#D9B66D] backdrop-blur-sm">
-                  <Coins size={11} aria-hidden="true" /> token
-                </span>
+                  <span
+                    className="font-mincho text-3xl font-black leading-none tabular-nums text-[#F1EBDD] sm:text-4xl"
+                    style={{ textShadow: "0 0 18px rgba(217,182,109,0.5)" }}
+                  >
+                    {isAdmin ? "∞" : tokens}
+                  </span>
+                </div>
               </div>
+              <span className="inline-flex items-center gap-1 rounded-full border border-[#B8860B]/40 bg-[#121110]/70 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#D9B66D] backdrop-blur-sm">
+                <Coins size={11} aria-hidden="true" /> token
+              </span>
               {isAdmin && (
                 <span className="rounded-full border border-[#B8860B]/40 bg-[#B8860B]/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[#D9B66D]">
                   Admin · token tak terbatas
