@@ -23,9 +23,9 @@ import {
   Moon,
   Palette,
   Settings2,
-  Snowflake,
   Sun,
   User,
+  Wind,
   X,
   type LucideIcon,
 } from "lucide-react";
@@ -213,7 +213,7 @@ const SIDE_OPTIONS: { id: RankSide; label: string; kanji: string; icon: LucideIc
   { id: "dark", label: "Gelap", kanji: "闇", icon: Moon },
   { id: "cute", label: "Cute", kanji: "萌", icon: Heart },
   { id: "cyber", label: "Cyber", kanji: "電脳", icon: Cpu },
-  { id: "ice", label: "Es", kanji: "氷", icon: Snowflake },
+  { id: "ice", label: "Angin", kanji: "風", icon: Wind },
 ];
 
 // Gaya hanya berlaku di sisi cahaya (sisi gelap hanya punya satu gaya).
@@ -557,8 +557,8 @@ export default function BottomNav() {
   const hideTip = () => setTip(null);
 
   const profileLabel = `${profile.name} · LV. ${levelInfo.level}`;
-  const SideIcon = side === "dark" ? Moon : side === "cute" ? Heart : side === "cyber" ? Cpu : side === "ice" ? Snowflake : Sun;
-  const sideName = side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyber" : side === "ice" ? "Es" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin";
+  const SideIcon = side === "dark" ? Moon : side === "cute" ? Heart : side === "cyber" ? Cpu : side === "ice" ? Wind : Sun;
+  const sideName = side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyber" : side === "ice" ? "Angin" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin";
   const sideLabel = `Bingkai: ${sideName}`;
   const rankTier = getRankTier(levelInfo.level);
 

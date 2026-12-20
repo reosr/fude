@@ -206,20 +206,21 @@ export const GACHA_FRAME_META: Record<GachaFrameSide, Record<number, GachaFrameM
     12: { name: "Rinkai", kanji: "臨界" },
     13: { name: "Mirai", kanji: "未来" },
   },
+  // Sisi angin (kunci internal tetap "ice" agar data lama tetap cocok).
   ice: {
-    1: { name: "Shimo", kanji: "霜" },
-    2: { name: "Koori", kanji: "氷" },
-    3: { name: "Yuki", kanji: "雪" },
-    4: { name: "Hyou", kanji: "雹" },
-    5: { name: "Tsurara", kanji: "氷柱" },
-    6: { name: "Setsuren", kanji: "雪蓮" },
-    7: { name: "Fubuki", kanji: "吹雪" },
-    8: { name: "Hyouga", kanji: "氷河" },
-    9: { name: "Hakugin", kanji: "白銀" },
-    10: { name: "Hyoukai", kanji: "氷海" },
-    11: { name: "Kyokkou", kanji: "極光" },
-    12: { name: "Hyouei", kanji: "氷帝" },
-    13: { name: "Reido", kanji: "零度" },
+    1: { name: "Kaze", kanji: "風" },
+    2: { name: "Bifuu", kanji: "微風" },
+    3: { name: "Hayate", kanji: "疾風" },
+    4: { name: "Arashi", kanji: "嵐" },
+    5: { name: "Tsumuji", kanji: "旋風" },
+    6: { name: "Oikaze", kanji: "追風" },
+    7: { name: "Reppuu", kanji: "烈風" },
+    8: { name: "Tatsumaki", kanji: "竜巻" },
+    9: { name: "Kamikaze", kanji: "神風" },
+    10: { name: "Shippuu", kanji: "颶風" },
+    11: { name: "Taifuu", kanji: "台風" },
+    12: { name: "Fuujin", kanji: "風神" },
+    13: { name: "Tenpuu", kanji: "天風" },
   },
 };
 
@@ -257,7 +258,7 @@ export function buildGachaRewardPool(): GachaReward[] {
   for (const side of ["dark", "cute", "cyber", "ice"] as const) {
     // Mulai dari tier 1: tier 0 belum punya aura, jadi tidak diikutkan dalam gacha.
     for (let tier = 1; tier < RANKS.length; tier++) {
-      const name = getGachaFrameMeta(side, tier)?.name || `Bingkai ${side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyber" : "Es"} ${tier + 1}`;
+      const name = getGachaFrameMeta(side, tier)?.name || `Bingkai ${side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyber" : "Angin"} ${tier + 1}`;
       frames.push({
         kind: "frame",
         id: `frame:${side}:${tier}`,

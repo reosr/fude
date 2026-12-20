@@ -1716,7 +1716,7 @@ export function useRankDockDetail(): RankDockDetail {
   return useSyncExternalStore(subscribeDockDetail, readDockDetail, getServerDockDetail);
 }
 
-/** Sisi Cahaya terbuka lewat level EXP Hadiah Gacha; sisi Gelap/Cute/Cyber/Es hanya didapat lewat Gacha. */
+/** Sisi Cahaya terbuka lewat level EXP Hadiah Gacha; sisi Gelap/Cute/Cyber/Angin hanya didapat lewat Gacha. */
 export const UNLOCK_ALL_FRAMES = false;
 
 /** Tingkat tertinggi sisi Cahaya yang terbuka lewat level EXP Hadiah. */

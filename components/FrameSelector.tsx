@@ -200,7 +200,7 @@ export default function FrameSelector({ level }: { level: number }) {
               Bingkai &amp; Aura
             </h3>
             <p className="mt-1 max-w-xl text-xs text-[rgb(var(--fp-muted))]">
-              Sisi Cahaya terbuka lewat level EXP Hadiah dari Gacha. Aura Gelap, Cute, Cyber, dan Es hanya didapat lewat Gacha.
+              Sisi Cahaya terbuka lewat level EXP Hadiah dari Gacha. Aura Gelap, Cute, Cyber, dan Angin hanya didapat lewat Gacha.
             </p>
           </div>
           <span className="rounded-full border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-inset)/0.2)] px-3 py-1.5 text-[10px] font-bold tracking-wider text-[rgb(var(--fp-muted))]">
@@ -232,7 +232,7 @@ export default function FrameSelector({ level }: { level: number }) {
                 CYBER 電脳
               </Toggle>
               <Toggle active={viewSide === "ice"} onClick={() => setViewSide("ice")}>
-                ES 氷
+                ANGIN 風
               </Toggle>
             </div>
           </div>
@@ -409,7 +409,7 @@ export default function FrameSelector({ level }: { level: number }) {
               ? viewChoice === "auto"
                 ? "Otomatis: aura mengikuti level EXP Hadiah tertinggimu. Pilih bingkai untuk memakainya."
                 : "Aura dipasang manual. Pilih Otomatis untuk kembali mengikuti rank."
-              : "Aura Gelap, Cute, Cyber, dan Es hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
+              : "Aura Gelap, Cute, Cyber, dan Angin hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
           </p>
         </div>
       </div>
