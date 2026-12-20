@@ -1,27 +1,31 @@
 /**
- * Mesin aura es WebGL2 untuk sisi ES (IceFrame) — "Istana Beku".
+ * Mesin aura es WebGL2 untuk sisi ES (IceFrame) — "Kristal Raymarch 3D".
  *
- * Pipeline (satu konteks WebGL2 bersama):
+ * Pipeline (satu konteks WebGL2 bersama, tidak berubah):
  *  1. Scene pass  -> MRT: warna (RGBA16F bila didukung) + mask cahaya HDR.
  *  2. Partikel    -> instanced draw (gl_InstanceID) ke target aditif terpisah.
  *  3. Bright pass -> downsample + threshold ke 1/4 resolusi.
  *  4. Bloom       -> blur horizontal/vertikal 1/4 dan 1/8 resolusi.
  *  5. Composite   -> riak refraksi gelombang beku + aberasi kromatik + tonemap.
  *
- * Bahasa visual (semua rarity memakai kosakata yang sama, makin tinggi makin lengkap):
- *   - Cincin kaca beku: pita tebal, kilau spekular yang menyapu, kerak embun yang tumbuh.
- *   - Duri es polar berfaset (dua lapis) tumbuh dari cincin; memanjang saat denyut beku.
- *   - Kabut beku, retakan es (voronoi), sinar dingin dari atas, cincin rune berputar.
- *   - Kristal berfaset (3 bidang + kilau menyapu), salju badai miring, kilau berlian.
+ * Yang baru: scene pass sekarang MERAYMARCH geometri 3D sungguhan (SDF), bukan lagi gambar 2D.
+ *   - Kristal es prisma segi enam meruncing, tumbuh melingkar dengan kemiringan 3D (ada yang
+ *     menghadap kamera, ada yang condong ke belakang avatar) dan kamera perspektif.
+ *   - Material kaca es: fresnel, refraksi berdispersi (RGB beda indeks bias), penyerapan warna
+ *     menurut ketebalan, hamburan dalam, retakan & gelembung beku, cahaya cincin yang merembes
+ *     lewat kristal, spekular menyapu, dan pantulan lingkungan prosedural (aurora + softbox).
+ *   - Cincin kaca beku (torus) di tepi bingkai.
+ *   - Latar volumetrik: kabut beku ber-fbm, sinar dingin, kabut bawah, tirai aurora.
  *
- *   RARE (1-4)       : halo embun + duri es + bintang salju + salju melayang + kabut bawah
- *   EPIC (5-7)       : mandala salju + es menggantung + retakan es + sinar + cincin rune
- *   MYTHIC (8-10)    : tirai aurora + rumpun kristal + karangan pita aurora + berlian orbit
- *   LEGENDARY (11-13): katedral es — mandala ganda, mahkota, sayap kristal, aurora tiga lapis,
- *                      karangan ganda, cincin rune berlapis, badai salju, riak beku
+ *   RARE (1-4)       : cincin kaca + deret kristal + kerak embun rapat
+ *   EPIC (5-7)       : + deret kedua yang condong ke kamera, sinar dingin lebih tegas
+ *   MYTHIC (8-10)    : + kristal besar condong ke belakang, berlian orbit, tirai aurora
+ *   LEGENDARY (11-13): + mahkota kristal, sayap kristal, aurora berlapis
  *
- * Setiap tingkat rarity mencampur fitur lewat bobot halus (w1..w4), jadi transisi rarity
- * tidak "meletup". Denyut beku (uPulse, 1 -> 0) memicu gelombang kejut yang memuai.
+ * Setiap tingkat rarity mencampur fitur lewat bobot halus (W1..W4): panjang kristal dikali bobot,
+ * jadi transisi rarity tumbuh pelan, tidak "meletup". Denyut beku (uPulse, 1 -> 0) memicu
+ * gelombang kejut yang memuai. Biaya hitung dijaga: deret yang jauh dilewati, dan kanvas kecil
+ * memakai lebih sedikit langkah raymarch.
  *
  * Koordinat scene: q = v * 2.6 + (0, 0.4); 1.0 = jari-jari bingkai avatar.
  */
@@ -70,567 +74,439 @@ uniform float uTime, uPower, uGrade, uPrism, uRarity, uVariant, uPulse, uPx;
 #define PI 3.14159265359
 #define TAU 6.28318530718
 const float SPAN = ${SPAN.toFixed(2)};
+const float CAMZ = 6.0;
 
-float PX; // ukuran satu piksel dalam satuan scene, untuk anti-alias tanpa fwidth
-float T;  // waktu global
+// ---- state global (diisi di main) ----
+float T, PXS, W1, W2, W3, W4, SUB, RAR, GRADE, PULSE;
+vec3 P1, P2, P3, ICEW, ICEB, AUR1, AUR2;
+// ---- info material dari map() ----
+float gMat, gU, gH;
 
+float hash11(float p) { p = fract(p * 0.1031); p *= p + 33.33; p *= p + p; return fract(p); }
 float hash21(vec2 p) {
   vec3 p3 = fract(vec3(p.xyx) * 0.1031);
   p3 += dot(p3, p3.yzx + 33.33);
   return fract((p3.x + p3.y) * p3.z);
 }
-float hash11(float p) {
+float hash31(vec3 p) {
   p = fract(p * 0.1031);
-  p *= p + 33.33;
-  p *= p + p;
-  return fract(p);
+  p += dot(p, p.zyx + 31.32);
+  return fract((p.x + p.y) * p.z);
 }
 float noise(vec2 p) {
   vec2 i = floor(p), f = fract(p);
   f = f * f * (3.0 - 2.0 * f);
-  float a = hash21(i);
-  float b = hash21(i + vec2(1.0, 0.0));
-  float c = hash21(i + vec2(0.0, 1.0));
-  float d = hash21(i + vec2(1.0, 1.0));
-  return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+  return mix(mix(hash21(i), hash21(i + vec2(1, 0)), f.x), mix(hash21(i + vec2(0, 1)), hash21(i + vec2(1, 1)), f.x), f.y);
+}
+float noise3(vec3 x) {
+  vec3 i = floor(x), f = fract(x);
+  f = f * f * (3.0 - 2.0 * f);
+  return mix(
+    mix(mix(hash31(i), hash31(i + vec3(1, 0, 0)), f.x), mix(hash31(i + vec3(0, 1, 0)), hash31(i + vec3(1, 1, 0)), f.x), f.y),
+    mix(mix(hash31(i + vec3(0, 0, 1)), hash31(i + vec3(1, 0, 1)), f.x), mix(hash31(i + vec3(0, 1, 1)), hash31(i + vec3(1, 1, 1)), f.x), f.y), f.z);
 }
 float fbm(vec2 p) {
   return 0.533 * noise(p) + 0.267 * noise(p * 2.03 + 3.1) + 0.133 * noise(p * 4.01 + 7.7) + 0.067 * noise(p * 8.05 + 1.3);
 }
-// Noise melingkar tanpa jahitan di sudut +-PI.
-float ringNoise(float ang, float k, vec2 off) {
-  return noise(vec2(cos(ang), sin(ang)) * k + off);
-}
-float wrapA(float a) { return mod(a + PI, TAU) - PI; }
-mat2 rot2(float a) {
-  float c = cos(a), s = sin(a);
-  return mat2(c, -s, s, c);
-}
+float ringNoise(float ang, float k, vec2 off) { return noise(vec2(cos(ang), sin(ang)) * k + off); }
+mat2 rot2(float a) { float c = cos(a), s = sin(a); return mat2(c, -s, s, c); }
 vec3 hueRot(vec3 c, float a) {
   const vec3 k = vec3(0.57735027);
   float ca = cos(a), sa = sin(a);
   return c * ca + cross(k, c) * sa + k * dot(k, c) * (1.0 - ca);
 }
-float segDist(vec2 p, vec2 a, vec2 b) {
-  vec2 pa = p - a, ba = b - a;
-  float h = clamp(dot(pa, ba) / max(dot(ba, ba), 0.0001), 0.0, 1.0);
-  return length(pa - ba * h);
+
+// =====================================================================
+//  GEOMETRI 3D
+// =====================================================================
+float sdHex(vec2 p, float r) {
+  const vec3 k = vec3(-0.866025404, 0.5, 0.577350269);
+  p = abs(p);
+  p -= 2.0 * min(dot(k.xy, p), 0.0) * k.xy;
+  p -= vec2(clamp(p.x, -k.z * r, k.z * r), r);
+  return length(p) * sign(p.y);
 }
 
-// Jarak ke tepi sel voronoi (F2 - F1): garis retakan es.
-float voroEdge(vec2 p) {
-  vec2 n = floor(p), f = fract(p);
-  float d1 = 8.0, d2 = 8.0;
-  for (int j = -1; j <= 1; j++) {
-    for (int i = -1; i <= 1; i++) {
-      vec2 g = vec2(float(i), float(j));
-      vec2 o = vec2(hash21(n + g), hash21(n + g + 17.31));
-      vec2 d = g + o - f;
-      float dd = dot(d, d);
-      if (dd < d1) { d2 = d1; d1 = dd; } else if (dd < d2) { d2 = dd; }
+// Kristal prisma segi enam yang meruncing jadi ujung tajam. Sumbu = +x, panjang L, setengah lebar w.
+float sdCrystal(vec3 p, float L, float w) {
+  float k = clamp((p.x - 0.60 * L) / (0.40 * L), 0.0, 1.0);
+  float ww = w * (1.0 - k) * (1.0 - 0.22 * clamp(p.x / L, 0.0, 1.0));
+  float d = sdHex(p.yz, max(ww, 0.0005)) * 0.78;
+  return max(max(d, -p.x), p.x - L);
+}
+
+// Satu deret kristal mengelilingi cincin (domain repetition polar, 3 sel tetangga).
+float crystalRow(vec3 p, float N, float R0, float lenB, float lenV, float wB, float tiltB, float tiltV, float rot, float seed, float grow) {
+  float ang = atan(p.y, p.x) - rot;
+  float c0 = floor(ang / TAU * N + 0.5);
+  float best = 1e9;
+  for (int k = -1; k <= 1; k++) {
+    float ci = c0 + float(k);
+    float idx = mod(ci, N);
+    float h = hash11(idx * 1.37 + seed);
+    float h2 = hash11(idx * 2.91 + seed * 3.7 + 5.0);
+    float a = ci / N * TAU + rot + (h2 - 0.5) * 0.55 * TAU / N;
+    vec2 er = vec2(cos(a), sin(a));
+    vec2 et = vec2(-er.y, er.x);
+    vec3 q = vec3(dot(p.xy, er) - R0, dot(p.xy, et), p.z);
+    float tilt = tiltB + (h - 0.5) * tiltV;
+    float c = cos(tilt), s = sin(tilt);
+    q.xz = vec2(c * q.x + s * q.z, -s * q.x + c * q.z);
+    q.yz = rot2(h2 * TAU) * q.yz;
+    float L = (lenB + lenV * h * h) * grow * (1.0 + 0.06 * sin(T * 0.8 + idx));
+    float w = wB * (0.75 + 0.55 * h2) * (0.6 + 0.4 * min(grow, 1.0));
+    float d = sdCrystal(q, L, w);
+    if (d < best) { best = d; gU = clamp(q.x / max(L, 0.001), 0.0, 1.0); gH = h; }
+  }
+  return best;
+}
+
+// Kristal tunggal dengan sudut, panjang, lebar, dan kemiringan eksplisit.
+float singleCrystal(vec3 p, float a, float R0, float L, float w, float tilt, float roll) {
+  vec2 er = vec2(cos(a), sin(a));
+  vec2 et = vec2(-er.y, er.x);
+  vec3 q = vec3(dot(p.xy, er) - R0, dot(p.xy, et), p.z);
+  float c = cos(tilt), s = sin(tilt);
+  q.xz = vec2(c * q.x + s * q.z, -s * q.x + c * q.z);
+  q.yz = rot2(roll) * q.yz;
+  float d = sdCrystal(q, L, w);
+  gU = clamp(q.x / L, 0.0, 1.0);
+  gH = fract(a * 3.7 + L * 5.0);
+  return d;
+}
+
+// Berlian es (bipiramida lonjong) yang mengorbit.
+float sdShard(vec3 p, float s) {
+  p = abs(p);
+  p.y *= 0.42;
+  return (p.x + p.y + p.z - s) * 0.577;
+}
+
+// Batas bawah jarak ke satu deret kristal (selubung silinder) supaya deret yang jauh dilewati.
+float rowBound(float rxy, float z, float R0, float Lmax) {
+  return max(max(rxy - (R0 + Lmax + 0.12), (R0 - 0.22) - rxy), abs(z) - (0.78 * Lmax + 0.12));
+}
+
+float map(vec3 p) {
+  float rxy = length(p.xy);
+  // Cincin kaca beku (torus) di tepi bingkai.
+  float d = length(vec2(rxy - 1.052, p.z)) - (0.011 + 0.003 * W2);
+  gMat = 1.0; gU = 0.0; gH = 0.0;
+
+  if (W1 > 0.002 && rowBound(rxy, p.z, 0.97, 0.45 + 0.05 * RAR) < d) {
+    float dA = crystalRow(p, 16.0 + 2.0 * SUB + 2.0 * RAR, 0.97,
+                          0.14 + 0.05 * RAR, 0.24 + 0.05 * RAR, 0.034 + 0.003 * RAR,
+                          0.05, 0.9, T * 0.012, 1.0, W1);
+    if (dA < d) { d = dA; gMat = 0.0; }
+  }
+  if (W1 > 0.002 && rowBound(rxy, p.z, 1.0, 0.13) < d) {
+    float dF = crystalRow(p, 64.0, 1.0, 0.03, 0.08, 0.013, 0.85, 1.3, -T * 0.008, 21.0, W1);
+    if (dF < d) { d = dF; gMat = 0.0; }
+  }
+  if (W2 > 0.002 && rowBound(rxy, p.z, 1.0, 0.30) < d) {
+    float dB = crystalRow(p, 26.0 + 3.0 * SUB, 1.00, 0.10, 0.20, 0.030,
+                          0.62, 0.7, -T * 0.02 + 0.2, 7.0, W2);
+    if (dB < d) { d = dB; gMat = 0.0; }
+  }
+  if (W3 > 0.002) {
+    if (rowBound(rxy, p.z, 0.98, 0.95) < d) {
+      float dC = crystalRow(p, 7.0 + SUB, 0.98, 0.46, 0.46, 0.085,
+                            -0.38, 0.55, T * 0.025 + 0.4, 13.0, W3);
+      if (dC < d) { d = dC; gMat = 0.0; }
+    }
+    // Berlian orbit.
+    for (int i = 0; i < 6; i++) {
+      float fi = float(i);
+      if (fi > 3.0 + SUB) break;
+      float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
+      float a = fi * TAU / 6.0 + T * 0.28 * dir + fi * 0.4;
+      vec3 c = vec3(cos(a) * 1.62, sin(a) * 1.50, sin(a * 2.0 + T * 0.5 + fi) * 0.45);
+      if (length(p - c) - 0.22 < d) {
+        vec3 lp = p - c;
+        lp.xy = rot2(T * 0.7 * dir + fi) * lp.xy;
+        lp.xz = rot2(T * 0.5 + fi * 2.0) * lp.xz;
+        float dS = sdShard(lp, 0.115 + 0.020 * mod(fi, 3.0));
+        if (dS < d) { d = dS; gMat = 2.0; gU = 0.3; gH = fi / 6.0; }
+      }
     }
   }
-  return sqrt(d2) - sqrt(d1);
-}
-
-// Kepingan salju bertualang: lengan utama, tiga pasang cabang, cincin, dan inti.
-float snowflake(vec2 p, float size, float rot, float arms) {
-  float cr = cos(rot), sr = sin(rot);
-  vec2 lp = vec2(cr * p.x + sr * p.y, -sr * p.x + cr * p.y);
-  float r = length(lp);
-  if (r > size * 1.12) return 0.0;
-  float ang = atan(lp.y, lp.x);
-  float sector = TAU / arms;
-  float fa = mod(ang, sector);
-  fa = abs(fa - sector * 0.5);
-  vec2 fp = vec2(cos(fa), sin(fa)) * (r / size);
-  float aa = 0.044 + PX / size * 0.9;
-  float spine = 1.0 - smoothstep(0.0, aa, abs(fp.y));
-  spine *= smoothstep(0.04, 0.14, fp.x) * (1.0 - smoothstep(0.94, 1.02, fp.x));
-  float br = 0.0;
-  for (int i = 0; i < 3; i++) {
-    float fi = float(i);
-    float rb = 0.33 + fi * 0.21;
-    float L = 0.27 - fi * 0.05;
-    vec2 a = vec2(rb, 0.0);
-    vec2 b = vec2(rb + L * 0.5, L * 0.866);
-    float d = segDist(fp, a, b);
-    br += (1.0 - fi * 0.15) * (1.0 - smoothstep(0.0, aa * 0.85, d));
-    vec2 m = mix(a, b, 0.62);
-    vec2 e2 = m + vec2(L * 0.25, L * 0.30);
-    br += 0.5 * (1.0 - smoothstep(0.0, aa * 0.7, segDist(fp, m, e2)));
+  if (W4 > 0.002) {
+    // Mahkota kristal di puncak.
+    if (p.y > 0.35 && abs(p.x) < 1.3) {
+      for (int i = 0; i < 5; i++) {
+        float fi = float(i);
+        float m = abs(fi - 2.0);
+        float L = (m < 0.5 ? 1.18 : 0.92 - 0.14 * m) * W4;
+        float dK = singleCrystal(p, PI * 0.5 + (fi - 2.0) * 0.36, 0.98, L, 0.095 - 0.012 * m, 0.10 + 0.14 * m, fi * 1.3);
+        if (dK < d) { d = dK; gMat = 0.0; }
+      }
+    }
+    // Sayap kristal di kiri-kanan, mengarah ke belakang supaya terasa 3D.
+    if (abs(p.y) < 1.7) {
+      vec3 pm = vec3(abs(p.x), p.y, p.z);
+      for (int i = 0; i < 4; i++) {
+        float fi = float(i);
+        float L = (1.08 - 0.15 * fi) * W4 * (0.85 + 0.05 * SUB);
+        float dW = singleCrystal(pm, 0.40 - fi * 0.24 + 0.03 * sin(T * 0.6 + fi), 0.98, L, 0.066 - 0.006 * fi, -0.42 + 0.1 * fi, fi * 0.9);
+        if (dW < d) { d = dW; gMat = 0.0; }
+      }
+    }
   }
-  float center = 1.0 - smoothstep(0.06, 0.13, r / size);
-  float ring = exp(-pow((r / size - 0.20) / 0.035, 2.0));
-  float tipGlow = exp(-pow((fp.x - 0.98) / 0.05, 2.0)) * exp(-fp.y * fp.y * 90.0) * 0.8;
-  return clamp(spine + br * 0.8 + ring * 0.45 + center * 0.7 + tipGlow, 0.0, 1.5);
+  return d;
 }
 
-// Kristal es berfaset (prisma segi enam yang meruncing). lp.x = sumbu keluar, lp.y = menyamping.
-// x = isi 3 bidang, y = tepi tajam, z = kilau yang menyapu sepanjang kristal.
-vec3 crystal(vec2 lp, float len, float w, float ph) {
-  float u = lp.x / len;
-  float aa = PX * 1.2;
-  float prof = u < 0.28 ? mix(0.82, 1.0, smoothstep(0.0, 0.28, u)) : pow(clamp(1.0 - (u - 0.28) / 0.72, 0.0, 1.0), 0.80);
-  float hw = max(w * prof, 0.0016);
-  float inside = (1.0 - smoothstep(hw - aa, hw + aa, abs(lp.y))) * smoothstep(-aa, aa, lp.x) * (1.0 - smoothstep(len - aa, len + aa, lp.x));
-  float s = lp.y / hw;
-  float k = 0.10;
-  // Tiga bidang: kiri terang, tengah sedang, kanan gelap.
-  float face = mix(mix(1.0, 0.62, smoothstep(-0.34 - k, -0.34 + k, s)), 0.30, smoothstep(0.34 - k, 0.34 + k, s));
-  float body = 0.34 + 0.40 * (1.0 - u * 0.55);
-  float ew = max(0.0055, PX * 0.8);
-  float fill = inside * face * body * 0.50;
-  float seam = exp(-pow((abs(s) - 0.34) / 0.06, 2.0)) * inside * 0.35;
-  float edge = exp(-pow((abs(lp.y) - hw) / ew, 2.0)) * smoothstep(-0.002, 0.004, lp.x) * (1.0 - smoothstep(len - 0.004, len + 0.004, lp.x));
-  float tip = exp(-pow((len - lp.x) / 0.022, 2.0)) * exp(-lp.y * lp.y / (hw * hw * 3.0 + 0.0004)) * 0.7;
-  float spec = exp(-pow((u - fract(ph)) / 0.07, 2.0)) * inside * (0.55 + 0.45 * (1.0 - smoothstep(0.0, 0.7, abs(s))));
-  return vec3(fill + seam * 0.4, edge + tip, spec);
-}
-vec3 crystalCol(vec3 cs, vec3 body, vec3 hi) {
-  return body * (cs.x * 1.5) + hi * (cs.y * 1.05 + cs.z * 1.3);
+vec3 calcNormal(vec3 p, float e) {
+  const vec2 k = vec2(1.0, -1.0);
+  return normalize(k.xyy * map(p + k.xyy * e) + k.yyx * map(p + k.yyx * e) + k.yxy * map(p + k.yxy * e) + k.xxx * map(p + k.xxx * e));
 }
 
-// Duri es polar berfaset di sekeliling cincin. x = isi, y = tepi + punggung.
-vec2 frostSpikes(float r, float ang, float N, float baseLen, float varLen, float seed, float grow) {
-  float rr = r - 1.0;
-  float maxLen = (baseLen + varLen) * grow * 1.1;
-  if (rr < -0.01 || rr > maxLen + 0.02) return vec2(0.0);
-  float a = (ang / TAU + 0.5) * N;
-  float cell = mod(floor(a), N);
-  float f = fract(a) - 0.5;
-  float h = hash21(vec2(cell, seed));
-  float h2 = hash21(vec2(cell + 11.3, seed + 4.7));
-  f -= (h2 - 0.5) * 0.30;
-  float len = (baseLen + varLen * h * h) * grow * (1.0 + 0.07 * sin(T * 0.9 + cell * 2.3));
-  float u = clamp(rr / len, 0.0, 1.0);
-  float halfW = 0.30 * pow(1.0 - u, 0.9);
-  float cellW = TAU * r / N;
-  float aaF = PX / cellW * 1.2 + 0.004;
-  float af = abs(f);
-  float base = smoothstep(-0.01, 0.01, rr);
-  float inside = (1.0 - smoothstep(halfW - aaF, halfW + aaF, af)) * base * (1.0 - step(1.0, rr / len));
-  float facet = mix(1.0, 0.18, smoothstep(-0.03, 0.03, f));
-  float ridge = exp(-f * f * 160.0) * inside;
-  float edge = exp(-pow((af - halfW) / (0.02 + aaF), 2.0)) * base * (1.0 - u);
-  float fill = inside * facet * (0.30 + 0.70 * (1.0 - u * u));
-  return vec2(fill, edge * 0.8 + ridge * 0.45);
-}
-
-// Es menggantung di busur bawah cincin. x = isi, y = tepi, z = kilau.
-vec3 icicles(vec2 q, float t, float count, float seeding) {
-  float r = length(q);
-  float ang = atan(q.y, q.x);
-  float rr = r - 1.0;
-  if (rr < -0.02) return vec3(0.0);
-  vec3 acc = vec3(0.0);
-  for (int i = 0; i < 9; i++) {
-    float fi = float(i);
-    if (fi > count) continue;
-    float h = hash21(vec2(fi * 1.9 + seeding, 4.3));
-    float mid = (count - 1.0) * 0.5;
-    float ac = -PI * 0.5 + (fi - mid) * 0.32 + 0.05 * sin(t * 0.45 + fi * 1.4);
-    float lat = wrapA(ang - ac) * r;
-    float len = (0.22 + 0.20 * h) * (1.0 - 0.30 * abs(fi - mid) / max(count * 0.5, 1.0));
-    float w = 0.044 + 0.020 * h;
-    acc += crystal(vec2(rr, lat), len, w, t * 0.18 + fi * 0.37) * (0.62 + 0.38 * h);
+float thickness(vec3 p, vec3 dir) {
+  float t = 0.015;
+  for (int i = 0; i < 6; i++) {
+    float d = -map(p + dir * t);
+    if (d < 0.004) break;
+    t += d * 0.95;
   }
-  return acc;
+  return t;
 }
 
-// Tirai aurora lembut: pita vertikal dengan garis cahaya halus dan tepi bawah yang menyala.
+// =====================================================================
+//  LINGKUNGAN (dipakai untuk pantulan & refraksi)
+// =====================================================================
+vec3 env(vec3 d) {
+  float y = d.y;
+  vec3 deep = vec3(0.012, 0.035, 0.085);
+  vec3 col = mix(deep, ICEB * 0.30 + vec3(0.02, 0.05, 0.10), smoothstep(-0.9, 0.7, y));
+  // Pita aurora di langit.
+  float band = sin(d.x * 4.2 + sin(d.z * 3.0 + T * 0.35) * 1.6 + T * 0.22) * 0.5 + 0.5;
+  float hgt = exp(-pow((y - 0.35) / 0.28, 2.0));
+  col += mix(AUR1, AUR2, 0.5 + 0.5 * sin(d.x * 2.0 + T * 0.2)) * band * hgt * (0.55 + 0.65 * W3);
+  // Softbox terang: kunci kiri-atas, pengisi kanan-bawah, lampu cincin dari belakang.
+  vec3 k1 = normalize(vec3(-0.55, 0.78, 0.55));
+  vec3 k2 = normalize(vec3(0.75, -0.35, 0.50));
+  vec3 k3 = normalize(vec3(0.15, 0.25, -0.95));
+  col += ICEW * pow(max(dot(d, k1), 0.0), 18.0) * 2.4;
+  col += ICEB * 1.6 * pow(max(dot(d, k2), 0.0), 14.0);
+  col += mix(ICEW, P2, 0.4) * pow(max(dot(d, k3), 0.0), 8.0) * 1.5;
+  col += ICEW * pow(max(dot(d, vec3(0.0, 1.0, 0.0)), 0.0), 40.0) * 0.8;
+  return col;
+}
+
+vec3 shadeIce(vec3 P, vec3 N, vec3 rd) {
+  float u = gU, h = gH, mat = gMat;
+  float ndv = clamp(dot(N, -rd), 0.0, 1.0);
+  float fres = 0.04 + 0.96 * pow(1.0 - ndv, 4.5);
+  vec3 R = reflect(rd, N);
+
+  vec3 rr = refract(rd, N, 1.0 / 1.305);
+  vec3 rg = refract(rd, N, 1.0 / 1.325);
+  vec3 rb = refract(rd, N, 1.0 / 1.350);
+  vec3 body = vec3(env(rr).r, env(rg).g, env(rb).b);
+  float th = thickness(P, rg);
+  vec3 absorb = exp(-th * vec3(7.0, 2.4, 0.9));
+  body *= absorb;
+
+  // Warna dasar es: biru dalam, bukan putih. Es tebal makin pekat.
+  vec3 deep = mix(P1 * P1, P1, 0.45);
+  float sss = 1.0 - exp(-th * 5.0);
+  body += deep * (0.16 + 0.55 * sss) * (0.45 + 0.55 * ndv);
+
+  // Cahaya cincin merembes lewat kristal: terang di pangkal, memudar ke ujung.
+  float conduit = exp(-u * 3.0) * (mat < 0.5 ? 1.0 : 0.25);
+  body += mix(P1, P2, 0.35) * conduit * (0.50 + 0.80 * (1.0 - ndv));
+
+  // Diffuse lembut dari dua lampu supaya bentuk terbaca.
+  vec3 Lk = normalize(vec3(-0.5, 0.8, 0.6));
+  vec3 Lb = normalize(vec3(0.6, -0.4, 0.5));
+  float dif = max(dot(N, Lk), 0.0) * 0.55 + max(dot(N, Lb), 0.0) * 0.35;
+  body += mix(P1, P2, 0.5) * dif * 0.38;
+
+  // Retakan dan gelembung beku di dalam es.
+  float cr = noise3(P * 11.0 + h * 17.0);
+  float crack = pow(1.0 - abs(cr * 2.0 - 1.0), 16.0) * (0.25 + sss);
+  body += ICEW * crack * 0.40;
+  float bub = smoothstep(0.80, 0.86, noise3(P * 22.0 + h * 5.0)) * sss;
+  body += ICEW * bub * 0.45;
+
+  // Faset: tiap bidang berbeda terangnya.
+  float fac = 0.70 + 0.60 * hash31(floor(N * 2.5 + 7.0 + h * 11.0));
+  body *= fac;
+
+  vec3 col = mix(body, env(R), fres);
+
+  // Kilau spekular menyapu, kedip di ujung.
+  vec3 L2 = normalize(vec3(cos(T * 0.5) * 0.8, -0.3, 0.6));
+  float spec = pow(max(dot(R, Lk), 0.0), 120.0) * 2.6 + pow(max(dot(R, L2), 0.0), 80.0) * 1.6;
+  col += ICEW * spec;
+  float tipGlow = smoothstep(0.82, 1.0, u) * (0.35 + 0.65 * pow(0.5 + 0.5 * sin(T * 1.7 + h * 40.0), 6.0));
+  col += mix(ICEW, P2, 0.3) * tipGlow * 0.9;
+
+  // Tepi bidang bersinar tipis.
+  col += mix(P2, ICEW, 0.4) * pow(1.0 - ndv, 3.0) * 0.55;
+
+  if (mat > 1.5) col = col * 1.1 + mix(P2, ICEW, 0.4) * 0.25;
+  if (mat > 0.5 && mat < 1.5) {
+    float a = atan(P.y, P.x);
+    col = col * 0.5 + mix(P1, P2, 0.5) * 0.55;
+    col += ICEW * (pow(max(0.0, cos(a - T * 0.55)), 28.0) * 1.8 + pow(max(0.0, cos(a + 2.5 - T * 0.31)), 16.0) * 0.8);
+  }
+  return col;
+}
+
+// =====================================================================
+//  LATAR VOLUMETRIK
+// =====================================================================
 float auroraCurtain(vec2 q, float t, float seed) {
   float x = q.x + seed;
-  float y0 = 0.46 + 0.16 * sin(x * 2.1 + t * 0.26 + seed * 2.0) + 0.07 * sin(x * 4.7 - t * 0.38);
+  float y0 = 0.50 + 0.18 * sin(x * 2.1 + t * 0.26 + seed * 2.0) + 0.08 * sin(x * 4.7 - t * 0.38);
   float up = q.y - y0;
-  float vert = up > 0.0 ? exp(-up * 1.10) : exp(up * up * -110.0);
+  float vert = up > 0.0 ? exp(-up * 1.05) : exp(up * up * -110.0);
   float hem = exp(-up * up * 650.0);
-  float xwin = exp(-x * x * 0.50);
+  float xwin = exp(-x * x * 0.45);
   float streak = 0.55 + 0.45 * sin(x * 15.0 + sin(x * 3.1 + t * 0.45 + seed) * 3.0 + t * 0.7);
   float fine = 0.72 + 0.28 * sin(x * 39.0 + sin(x * 7.0 + t * 0.6) * 2.0 + seed);
-  float rays = pow(max(streak, 0.0), 2.1) * fine;
   float shimmer = 0.72 + 0.28 * sin(x * 2.6 - t * 0.55 + seed * 3.0);
-  return (vert * rays + hem * 0.75) * xwin * shimmer;
-}
-
-// Pita aurora yang melingkari avatar seperti karangan cahaya.
-float ribbon(float r, float ang, float t, float R0, float amp, float k, float spd, float w, float seed) {
-  float R = R0 + amp * sin(ang * k + t * spd + seed) + 0.5 * amp * sin(ang * (k + 2.0) - t * spd * 0.7 + seed * 2.0);
-  float d = r - R;
-  float band = exp(-d * d / (w * w));
-  float streak = 0.5 + 0.5 * sin(ang * 21.0 + t * 0.8 + sin(ang * 5.0 + seed) * 2.0);
-  return band * (0.45 + 0.55 * streak);
-}
-
-// Kepingan salju besar yang melayang turun (maks 12).
-float snowflakeField(vec2 q, float t, float count, float speedScale, float sizeScale) {
-  float s = 0.0;
-  for (int i = 0; i < 12; i++) {
-    float fi = float(i);
-    if (fi > count) continue;
-    float h1 = hash21(vec2(fi * 1.7, 2.3));
-    float h2 = hash21(vec2(fi * 3.1, 7.9));
-    float h3 = hash21(vec2(fi * 5.3, 1.1));
-    float speed = (0.05 + 0.05 * h3) * speedScale;
-    float x = (h1 * 2.0 - 1.0) * 1.9 + 0.14 * sin(t * (0.25 + 0.25 * h2) + fi * 1.7);
-    float y = 1.36 - mod(t * speed + h2 * 3.4, 3.8);
-    vec2 p = q - vec2(x, y);
-    float size = (0.058 + 0.065 * h3) * sizeScale;
-    float d2 = dot(p, p);
-    if (d2 > size * size * 1.3) continue;
-    float rot = t * (0.10 + 0.20 * h1) * (h2 > 0.5 ? 1.0 : -1.0) + fi * 1.3;
-    float shape = snowflake(p, size, rot, 6.0) + exp(-d2 / (size * size) * 3.0) * 0.20;
-    float tw = 0.70 + 0.30 * sin(t * (0.8 + h1) + fi * 2.0);
-    s += shape * tw;
-  }
-  return s;
-}
-
-// Berlian es yang mengorbit.
-float orbitDiamonds(vec2 q, float t, float count, float R) {
-  float e = 0.0;
-  for (int i = 0; i < 8; i++) {
-    float fi = float(i);
-    float on = smoothstep(fi - 0.4, fi + 0.4, count);
-    if (on < 0.002) continue;
-    float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
-    float a = fi * TAU / 8.0 + t * 0.30 * dir + fi * 0.37;
-    float rr = R * (0.92 + 0.10 * mod(fi, 3.0)) * (1.0 + 0.04 * sin(t * 0.7 + fi));
-    vec2 p = vec2(cos(a), sin(a)) * rr;
-    vec2 d = q - p;
-    float c = cos(a), s = sin(a);
-    vec2 lp = vec2(c * d.x + s * d.y, -s * d.x + c * d.y);
-    float diamond = exp(-(abs(lp.x) / 0.030 + abs(lp.y) / 0.058) * 1.5);
-    float core = exp(-dot(d, d) * 150.0);
-    float glow = exp(-dot(d, d) * 24.0) * 0.35;
-    e += on * (diamond * 0.9 + core * 0.9 + glow);
-  }
-  return e;
-}
-
-// Kilau berlian empat sudut yang berkedip bergantian.
-float glints(vec2 q, float t, float count) {
-  float s = 0.0;
-  for (int i = 0; i < 8; i++) {
-    float fi = float(i);
-    if (fi >= count) break;
-    float h1 = hash11(fi * 3.7 + 1.0);
-    float h2 = hash11(fi * 5.9 + 2.0);
-    float a = h1 * TAU + 0.05 * sin(t * 0.3 + fi);
-    float rad = 1.10 + 0.60 * h2;
-    vec2 p = vec2(cos(a), sin(a)) * rad;
-    vec2 d = q - p;
-    float tw = pow(max(0.0, sin(t * (0.7 + 0.5 * h2) + fi * 2.1)), 10.0);
-    vec2 ad = abs(d);
-    float star = exp(-ad.x * ad.y * 2800.0) * exp(-dot(d, d) * 40.0) * 2.4 + exp(-dot(d, d) * 600.0) * 1.4;
-    s += star * tw;
-  }
-  return s;
-}
-
-// Salju badai: goresan miring tipis yang jatuh tertiup angin.
-float snowStreaks(vec2 q, float t, float density) {
-  vec2 w = rot2(0.42) * q;
-  vec2 g = vec2(w.x * 7.0, w.y * 2.2 + t * 1.25);
-  vec2 cell = floor(g);
-  float h = hash21(cell);
-  if (h > density) return 0.0;
-  vec2 f = fract(g);
-  float x = f.x - 0.5 + (hash21(cell + 3.1) - 0.5) * 0.5;
-  float lat = exp(-x * x * 700.0);
-  float c = 0.35 + 0.30 * hash21(cell + 7.7);
-  float along = smoothstep(c - 0.32, c, f.y) * (1.0 - smoothstep(c, c + 0.32, f.y));
-  return lat * along * (0.45 + 0.55 * hash21(cell + 1.9)) * 2.2;
-}
-
-// Cincin rune: busur putus-putus yang berputar.
-float runeRing(float r, float ang, float R, float n, float rotT, float width, float duty) {
-  float a = fract((ang / TAU) * n + rotT);
-  float dash = smoothstep(0.0, 0.07, a) * (1.0 - smoothstep(duty, duty + 0.07, a));
-  return exp(-pow((r - R) / width, 2.0)) * dash;
-}
-float runeMarks(float r, float ang, float R, float n, float rotT) {
-  float c = cos(ang * n - rotT * TAU * n);
-  return exp(-pow((r - R) / 0.016, 2.0)) * pow(max(0.0, c), 60.0);
+  return (vert * pow(max(streak, 0.0), 2.1) * fine + hem * 0.75) * xwin * shimmer;
 }
 
 void main() {
-  PX = uPx;
   T = uTime;
+  PXS = uPx;
+  RAR = clamp(uRarity, 0.0, 4.0);
+  GRADE = clamp(uGrade, 0.0, 1.0);
+  PULSE = clamp(uPulse, 0.0, 1.0);
+  float tier = clamp(uVariant, 1.0, 13.0);
+  W1 = smoothstep(0.5, 1.0, RAR);
+  W2 = smoothstep(1.25, 1.75, RAR);
+  W3 = smoothstep(2.25, 2.75, RAR);
+  W4 = smoothstep(3.25, 3.75, RAR);
+  float sub = RAR < 1.5 ? tier - 1.0 : (RAR < 2.5 ? tier - 5.0 : (RAR < 3.5 ? tier - 8.0 : tier - 11.0));
+  SUB = clamp(sub, 0.0, 3.0);
+
+  P1 = uC1; P2 = uC2; P3 = uC3;
   vec2 q = v * SPAN + vec2(0.0, 0.40);
-  float t = uTime;
   float r = length(q);
   float ang = atan(q.y, q.x);
-  float rar = clamp(uRarity, 0.0, 4.0);
-  float tier = clamp(uVariant, 1.0, 13.0);
-  float grade = clamp(uGrade, 0.0, 1.0);
-  float pulse = clamp(uPulse, 0.0, 1.0);
-  float shockPh = 1.0 - pow(max(pulse, 0.0001), 0.3333);
-
-  // Bobot fitur per tingkat rarity (halus saat rarity bergeser).
-  float w1 = smoothstep(0.5, 1.0, rar);
-  float w2 = smoothstep(1.25, 1.75, rar);
-  float w3 = smoothstep(2.25, 2.75, rar);
-  float w4 = smoothstep(3.25, 3.75, rar);
-  float epicOnly = w2 * (1.0 - w3);
-  float mythOnly = w3 * (1.0 - w4);
-  float rareOnly = w1 * (1.0 - w2);
-  float sub = rar < 1.5 ? tier - 1.0 : (rar < 2.5 ? tier - 5.0 : (rar < 3.5 ? tier - 8.0 : tier - 11.0));
-  sub = clamp(sub, 0.0, 3.0);
-
-  vec3 p1 = uC1, p2 = uC2, p3 = uC3;
   if (uPrism > 0.5) {
-    float ph = t * 0.18 + r * 0.14 + ang * 0.04;
-    p1 = hueRot(uC1, ph);
-    p2 = hueRot(uC2, ph + 0.45);
-    p3 = mix(uC3, hueRot(uC3, ph + 0.22), 0.35);
+    float ph = 0.60 * sin(T * 0.17 + r * 0.30 + ang * 0.15);
+    P1 = hueRot(uC1, ph); P2 = hueRot(uC2, -ph * 0.8); P3 = mix(uC3, hueRot(uC3, ph * 0.5), 0.35);
   }
-  vec3 iceWhite = mix(p3, vec3(1.0), 0.80);
-  vec3 iceBlue = mix(p1, p2, 0.55);
-  vec3 frost = mix(iceWhite, p2, 0.30);
-  vec3 aur1 = mix(p2, vec3(0.42, 1.0, 0.78), 0.55);
-  vec3 aur2 = mix(p1, vec3(0.62, 0.48, 1.0), 0.50);
-  float outside = smoothstep(0.99, 1.04, r);
+  ICEW = mix(P3, vec3(1.0), 0.80);
+  ICEB = mix(P1, P2, 0.55);
+  AUR1 = mix(P2, vec3(0.42, 1.0, 0.82), 0.50);
+  AUR2 = mix(P1, vec3(0.62, 0.48, 1.0), 0.50);
 
-  // ---------- Latar dingin: gradasi biru gelap + kabut pelan + cahaya cincin yang merembes ----------
-  float veil = (1.0 - smoothstep(1.35, 2.55, r)) * smoothstep(0.94, 1.0, r);
-  vec2 pp = vec2(q.x, q.y * 0.85 + 0.05);
-  float cloud = fbm(pp * 1.25 + vec2(t * 0.02, -t * 0.03));
-  float wisps = smoothstep(0.40, 0.85, cloud);
-  float seep = exp(-(r - 1.0) * 2.6);
-  vec3 veilCol = vec3(0.008, 0.022, 0.046)
-               + p1 * (0.030 + 0.080 * wisps + 0.11 * seep)
-               + p2 * (0.020 + 0.055 * (1.0 - wisps) + 0.05 * seep);
-  float veilA = veil * (0.80 + 0.06 * smoothstep(0.4, 1.6, uPower));
-
+  // ---------------- latar: kabut beku, sinar, aurora ----------------
   vec3 emit = vec3(0.0);
+  float outside = smoothstep(0.98, 1.06, r);
+  float veil = (1.0 - smoothstep(1.2, 2.5, r)) * smoothstep(0.96, 1.02, r);
+  vec2 pp = vec2(q.x, q.y * 0.85 + 0.05);
+  float cloud = fbm(pp * 1.4 + vec2(T * 0.025, -T * 0.035) + fbm(pp * 0.9 - T * 0.02) * 1.2);
+  float wisps = smoothstep(0.38, 0.85, cloud);
+  float seep = exp(-(r - 1.0) * 2.4);
+  vec3 veilCol = vec3(0.004, 0.012, 0.034) + P1 * (0.020 + 0.080 * wisps + 0.12 * seep) + P2 * (0.012 + 0.050 * (1.0 - wisps) + 0.06 * seep);
+  float veilA = veil * (0.50 + 0.08 * smoothstep(0.4, 1.6, uPower));
 
-  // ---------- Cincin kaca beku (semua rarity) ----------
-  float crust = 0.80 + 0.20 * ringNoise(ang, 3.0, vec2(t * 0.05, 0.0));
-  float rimX = r - 1.028;
-  float rimCore = exp(-rimX * rimX * 1000.0) * crust;
-  float hwid = max(0.0065, PX * 0.9);
-  float rimHot = exp(-pow((r - 1.020) / hwid, 2.0));
-  float rimGlow = exp(-max(rimX, -0.02) * 5.0) * smoothstep(0.94, 1.01, r);
-  float rimFlow = 0.68 + 0.32 * pow(0.5 + 0.5 * cos(ang * 2.0 - t * 0.85), 2.0);
-  // Dua kilau spekular yang menyapu cincin seperti cahaya di permukaan kaca.
-  float sweep1 = pow(max(0.0, cos(ang - t * 0.55)), 30.0);
-  float sweep2 = pow(max(0.0, cos(ang + PI * 0.8 - t * 0.31)), 18.0) * 0.6;
-  float spec = (sweep1 + sweep2) * exp(-pow((r - 1.020) / 0.020, 2.0));
-  vec3 rimCol = mix(p1, p2, 0.35 + 0.30 * sin(ang * 3.0 + t * 0.45));
-  emit += rimCol * (rimCore * 0.85 + rimGlow * 0.17 * rimFlow) * (1.0 + 0.7 * pulse);
-  emit += iceWhite * (rimHot * 1.0 + spec * 1.5);
-
-  // ================= RARE+ : halo embun, duri es, salju, kabut =================
-  if (w1 > 0.002) {
-    float halo = exp(-pow((r - 1.085) / 0.055, 2.0));
-    emit += mix(iceWhite, p2, 0.40) * halo * 0.30 * w1;
-
-    // Duri es berfaset, dua lapis: belakang panjang/redup, depan pendek/terang.
-    float grow = 1.0 + 0.32 * pulse + 0.10 * grade;
-    float sl = 0.050 + 0.028 * rar;
-    float sp = t * 0.006;
-    vec2 sA = frostSpikes(r, ang + sp, 30.0, sl * 1.15, sl, 3.1, grow);
-    vec2 sB = frostSpikes(r, ang - sp * 1.7, 54.0, sl * 0.45, sl * 0.50, 9.7, grow);
-    emit += mix(iceBlue, iceWhite, 0.40) * (sA.x * 0.50 + sA.y * 0.80) * w1;
-    emit += iceWhite * (sB.x * 0.34 + sB.y * 0.62) * w1;
-
-    // Bintang salju tipis berputar (khusus rare; epic ke atas diganti mandala).
-    if (rareOnly > 0.002) {
-      float star = snowflake(q, 1.24, -t * 0.06 + sub * 0.45, 6.0) * 0.60;
-      if (sub >= 1.0) star += snowflake(q, 1.46, t * 0.04 + sub * 0.3, 6.0) * 0.34;
-      if (sub >= 2.5) star += snowflake(q, 1.68, -t * 0.03, 6.0) * 0.22;
-      emit += iceWhite * star * 0.72 * rareOnly * outside;
-    }
-
-    // Kepingan salju melayang turun; jumlahnya naik per rarity.
-    float fcount = 2.0 + sub * 0.8;
-    fcount = mix(fcount, 3.0 + sub * 1.2, w2);
-    fcount = mix(fcount, 4.0 + sub * 1.2, w3);
-    fcount = mix(fcount, 8.0 + sub * 1.5, w4);
-    float fspeed = 0.8 + 0.1 * rar;
-    emit += iceWhite * snowflakeField(q, t, fcount, fspeed, 1.0 + 0.05 * sub) * 0.90 * smoothstep(1.0, 1.06, r) * w1;
-
-    // Kolam kabut beku yang bergulung di bawah (mulai tier 2 rare, selalu di epic+).
-    float mistW = max(step(1.0, sub), w2) * w1;
-    float mist = exp(-pow((q.y + 0.98) / 0.40, 2.0)) * (0.55 + 0.45 * fbm(vec2(q.x * 1.5 + t * 0.06, q.y * 2.2 - t * 0.03))) * exp(-q.x * q.x * 0.42) * outside;
-    emit += mix(p2, iceWhite, 0.5) * mist * (0.20 + 0.10 * w3 + 0.10 * w4) * mistW;
+  if (W1 > 0.002) {
+    float crust = 0.75 + 0.25 * ringNoise(ang, 3.0, vec2(T * 0.05, 0.0));
+    float halo = exp(-pow((r - 1.09) / 0.06, 2.0)) * crust;
+    float seepR = exp(-max(r - 1.0, 0.0) * 4.2) * smoothstep(0.98, 1.04, r);
+    emit += mix(P1, P2, 0.35) * (halo * 0.45 + seepR * 0.40) * W1;
   }
-
-  // ================= EPIC+ : sinar dingin, retakan es, cincin rune, salju badai =================
-  if (w2 > 0.002) {
-    // Sinar dingin dari atas yang menembus kabut.
-    float n1 = ringNoise(ang, 2.6, vec2(t * 0.06, 1.7));
-    float n2 = ringNoise(ang, 5.5, vec2(-t * 0.05, 9.1));
-    float rays = pow(smoothstep(0.40, 0.88, n1 * 0.6 + n2 * 0.4), 1.6);
-    float reach = exp(-(r - 1.0) * (1.9 - 0.5 * w4)) * smoothstep(1.02, 1.12, r);
-    float upw = 0.55 + 0.45 * smoothstep(-0.7, 0.9, sin(ang));
-    emit += mix(p2, iceWhite, 0.55) * rays * reach * upw * (0.30 * w2 + 0.22 * w4);
-
-    // Retakan es: lembaran kaca pecah yang tersisa di sekeliling cincin.
-    if (r > 1.0 && r < 2.4) {
-      vec2 cp = q * 3.4 + vec2(sin(t * 0.07), cos(t * 0.05)) * 0.3;
-      float e = voroEdge(cp);
-      float lines = 1.0 - smoothstep(0.0, 0.05 + PX * 3.4, e);
-      float fadeR = exp(-(r - 1.0) * 2.2) * smoothstep(1.03, 1.12, r) * (1.0 - smoothstep(1.7, 2.3, r));
-      float twk = 0.45 + 0.55 * noise(cp * 0.7 + t * 0.25);
-      emit += mix(p2, iceWhite, 0.5) * lines * fadeR * twk * (0.34 * w2 + 0.10 * w3 + 0.08 * w4);
-    }
-
-    // Cincin rune beku: busur dan berlian kecil yang berputar berlawanan.
-    float rn = runeRing(r, ang, 1.190, 36.0, t * 0.015, max(0.0045, PX * 0.8), 0.55) * 0.55
-             + exp(-pow((r - 1.215) / max(0.003, PX * 0.6), 2.0)) * 0.26
-             + runeMarks(r, ang, 1.215, 12.0, t * 0.012) * 0.9;
-    emit += mix(iceWhite, p2, 0.35) * rn * w2 * outside;
-    if (w3 > 0.002) {
-      float rn2 = runeRing(r, ang, 1.62, 24.0, -t * 0.011, max(0.004, PX * 0.8), 0.45) * 0.38
-                + runeMarks(r, ang, 1.62, 8.0, -t * 0.009) * 0.7;
-      emit += mix(iceWhite, p2, 0.45) * rn2 * w3 * outside;
-    }
-    if (w4 > 0.002) {
-      float rn3 = runeRing(r, ang, 1.90, 60.0, t * 0.008, max(0.0035, PX * 0.7), 0.35) * 0.30
-                + exp(-pow((r - 1.90) / max(0.003, PX * 0.6), 2.0)) * 0.16;
-      emit += iceWhite * rn3 * w4 * outside;
-    }
-
-    // Salju badai miring (makin deras per rarity).
-    float sdens = 0.07 * w2 + 0.04 * w3 + 0.05 * w4;
-    float stz = snowStreaks(q, t, sdens) * smoothstep(1.05, 1.22, r) * (1.0 - smoothstep(1.8, 2.4, r));
-    emit += iceWhite * stz * 0.55;
-
-    // Kilau berlian: 3 (epic) sampai 7 (legendary).
-    emit += iceWhite * glints(q, t, 3.0 + 1.5 * w3 + 2.5 * w4) * (0.55 + 0.20 * w4) * outside;
+  // Sinar dingin dari atas (RARE+ lemah, makin tegas tiap rarity).
+  if (W1 > 0.002) {
+    float n1 = ringNoise(ang, 2.8, vec2(T * 0.05, 1.7));
+    float n2 = ringNoise(ang, 6.0, vec2(-T * 0.04, 9.1));
+    float rays = pow(smoothstep(0.38, 0.9, n1 * 0.6 + n2 * 0.4), 1.7);
+    float reach = exp(-(r - 1.0) * 1.7) * smoothstep(1.02, 1.15, r);
+    float upw = 0.45 + 0.55 * smoothstep(-0.6, 0.9, sin(ang));
+    emit += mix(P2, ICEW, 0.5) * rays * reach * upw * (0.12 + 0.12 * W2 + 0.08 * W4);
+    // Kabut tebal di bawah.
+    float mist = exp(-pow((q.y + 0.95) / 0.42, 2.0)) * (0.55 + 0.45 * fbm(vec2(q.x * 1.5 + T * 0.06, q.y * 2.2 - T * 0.03))) * exp(-q.x * q.x * 0.40) * outside;
+    emit += mix(P2, ICEW, 0.5) * mist * (0.10 + 0.10 * W2 + 0.08 * W4) * W1;
   }
-
-  // ================= EPIC: mandala salju + es menggantung =================
-  if (epicOnly > 0.002) {
-    float arms = sub > 1.5 ? 8.0 : 6.0;
-    float m1 = snowflake(q, 1.56, -t * 0.05 + sub * 0.3, arms) * 0.95;
-    if (sub >= 1.0) m1 += snowflake(q, 1.96, t * 0.035 + sub * 0.4, arms) * 0.42;
-    float sheen = 0.88 + 0.12 * sin(t * 0.9 - r * 3.0);
-    emit += mix(iceWhite, p2, 0.28) * m1 * 0.70 * sheen * epicOnly * outside;
-    vec3 ic = icicles(q, t, 5.0 + sub, sub * 2.7);
-    emit += crystalCol(ic, iceBlue, iceWhite) * 0.80 * epicOnly;
-  }
-
-  // ================= MYTHIC+ : aurora, karangan pita, berlian orbit =================
-  if (w3 > 0.002) {
+  if (W3 > 0.002) {
     float up = q.y - 0.40;
-    float au;
-    float auK;
-    if (w4 > 0.5) {
-      au = auroraCurtain(q, t, 0.0) + auroraCurtain(q, t * 0.85, 2.7) * 0.8 + auroraCurtain(q, t * 0.70, 5.1) * (0.35 + 0.30 * sub);
-      auK = 1.05;
-    } else {
-      au = auroraCurtain(q, t, 0.0);
-      if (sub >= 0.5) au += auroraCurtain(q, t * 0.85, 2.7) * 0.7;
-      if (sub >= 1.5) au += auroraCurtain(q, t * 0.70, 5.1) * 0.6;
-      auK = 1.15;
-    }
-    vec3 auCol = mix(aur1, aur2, smoothstep(0.0, 0.85, up));
-    emit += auCol * au * auK * w3 * outside;
-
-    // Karangan: pita aurora yang membelit avatar dan bergelombang pelan.
-    vec3 wrCol = mix(aur1, aur2, 0.5 + 0.5 * sin(ang * 2.0 + t * 0.20));
-    float wr = ribbon(r, ang, t, 1.40, 0.07, 3.0, 0.50, 0.060, 0.0) * 0.55;
-    wr += ribbon(r, ang, t, 1.66, 0.09, 4.0, -0.40, 0.050, 2.3) * (0.30 + 0.25 * w4 + 0.10 * sub * (1.0 - w4));
-    emit += mix(wrCol, iceWhite, 0.25) * wr * w3 * outside;
-
-    // Berlian es mengorbit.
-    float dcount = mix(3.0 + sub, 5.0 + sub * 2.0, w4);
-    emit += iceWhite * orbitDiamonds(q, t, dcount, mix(1.45, 1.48, w4)) * mix(0.75, 0.80, w4) * smoothstep(1.0, 1.05, r) * w3;
+    float au = auroraCurtain(q, T, 0.0) + auroraCurtain(q, T * 0.85, 2.7) * (0.55 + 0.25 * W4) + auroraCurtain(q, T * 0.7, 5.1) * (0.2 + 0.4 * W4 + 0.1 * SUB);
+    vec3 auCol = mix(AUR1, AUR2, smoothstep(0.0, 0.9, up));
+    emit += auCol * au * 1.7 * W3 * outside;
   }
 
-  // ================= MYTHIC: rumpun kristal es berfaset =================
-  if (mythOnly > 0.002) {
-    float nC = 4.0 + sub;
-    float rr = r - 1.0;
-    if (rr >= -0.02) {
-      float rt = t * 0.035 + sub * 0.22;
-      for (int i = 0; i < 6; i++) {
-        float fi = float(i);
-        if (fi >= nC) continue;
-        float h = hash21(vec2(fi * 1.9 + sub * 5.3, 3.1));
-        float a = (fi + (sub > 0.5 ? 1.0 : 0.0)) * TAU / nC + rt + 0.5;
-        float len = 0.40 + 0.26 * h;
-        float w = 0.080 + 0.035 * hash21(vec2(fi * 2.7, 8.4));
-        vec3 cs = crystal(vec2(rr, wrapA(ang - a) * r), len, w, t * 0.16 + fi * 0.41);
-        emit += crystalCol(cs, mix(iceWhite, iceBlue, 0.45), iceWhite) * (0.72 + 0.08 * sub) * mythOnly;
-      }
-    }
-  }
+  // ---------------- raymarch kristal ----------------
+  vec3 ro = vec3(0.0, 0.0, CAMZ);
+  vec3 rd = normalize(vec3(q, 0.0) - ro);
+  vec3 crystalCol = vec3(0.0);
+  float cover = 0.0;
+  float frontness = 0.0;
 
-  // ================= LEGENDARY: katedral es =================
-  if (w4 > 0.002) {
-    // Mandala ganda (12 lengan + 6 lengan), lapis luar mulai tier 12.
-    float m1 = snowflake(q, 1.62, -t * 0.04, 12.0) * 0.88;
-    float m2 = snowflake(q, 2.06, t * 0.03, 6.0) * (0.48 + 0.14 * sub);
-    if (sub >= 0.5) m2 += snowflake(q, 2.30, -t * 0.025, 12.0) * 0.34;
-    float sheen = 0.88 + 0.12 * sin(t * 0.9 - r * 3.0);
-    emit += mix(iceWhite, p2, 0.25) * (m1 * 0.75 + m2) * 0.52 * sheen * w4 * outside;
-    float rr = r - 1.0;
-    if (rr >= -0.02) {
-      // Mahkota kristal di puncak (5 bilah).
-      for (int i = 0; i < 5; i++) {
-        float fi = float(i);
-        float a = PI * 0.5 + (fi - 2.0) * 0.40 + 0.04 * sin(t * 0.45 + fi);
-        float len = (fi == 2.0 ? 0.52 : 0.40 - 0.06 * abs(fi - 2.0)) * (1.0 + 0.10 * sub);
-        vec3 cs = crystal(vec2(rr, wrapA(ang - a) * r), len, 0.075, t * 0.2 + fi * 0.3);
-        emit += crystalCol(cs, mix(iceWhite, p3, 0.22), iceWhite) * 0.85 * w4;
-      }
-      // Sayap kristal di sisi kiri-kanan (mulai tier 12).
-      if (sub >= 0.5) {
-        for (int i = 0; i < 8; i++) {
-          float fi = float(i);
-          float side = fi < 4.0 ? 1.0 : -1.0;
-          float k = mod(fi, 4.0);
-          float spread = 0.28 + k * 0.26 + 0.03 * sin(t * 0.6 + k + side);
-          float a = side > 0.0 ? spread : (PI - spread);
-          float len = (0.62 - k * 0.10) * (0.85 + 0.15 * sub);
-          float w = 0.060 + 0.010 * k;
-          vec3 cs = crystal(vec2(rr, wrapA(ang - a) * r), len, w, t * 0.15 + fi * 0.27);
-          emit += crystalCol(cs, mix(iceWhite, iceBlue, 0.45), iceWhite) * 0.80 * w4;
-        }
-      }
-      // Es menggantung di busur bawah.
-      vec3 ic = icicles(q, t, 7.0, 1.0 + sub * 2.3);
-      emit += crystalCol(ic, iceBlue, iceWhite) * 0.85 * w4;
+  if (W1 > 0.002 && r < 2.45) {
+    float t = CAMZ - 2.3;
+    float tEnd = CAMZ + 2.3;
+    float dmin = 1e9, tmin = t;
+    bool hit = false;
+    float stepCap = mix(56.0, 32.0, smoothstep(0.012, 0.045, PXS));
+    for (int i = 0; i < 56; i++) {
+      if (float(i) > stepCap) break;
+      vec3 p = ro + rd * t;
+      float d = map(p);
+      if (d < dmin) { dmin = d; tmin = t; }
+      float eps = 0.0012 + PXS * 0.35;
+      if (d < eps) { hit = true; break; }
+      t += d * 0.82;
+      if (t > tEnd) break;
     }
-    // Riak beku memuai.
-    for (int i = 0; i < 2; i++) {
-      float fi = float(i);
-      float ph = fract(t * (0.15 + 0.04 * fi) + 0.15 + fi * 0.5);
-      float rad = 1.05 + pow(ph, 0.85) * 1.10;
-      float wv = 0.035 + 0.050 * ph;
-      emit += mix(iceWhite, p2, 0.30) * exp(-pow((r - rad) / wv, 2.0)) * 0.34 * pow(1.0 - ph, 1.6) * smoothstep(0.0, 0.06, ph) * w4;
+    float pxw = PXS * (CAMZ / SPAN) * 0.5 + 0.0008; // lebar piksel pada jarak scene
+    float edgeK = 1.0 - smoothstep(0.0, pxw * 1.6, dmin);
+    if (hit || edgeK > 0.01) {
+      float tt = hit ? t : tmin;
+      vec3 P = ro + rd * tt;
+      map(P);
+      vec3 N = calcNormal(P, 0.0016 + PXS * 0.5);
+      map(P);
+      vec3 sc = shadeIce(P, N, rd);
+      crystalCol = sc;
+      cover = hit ? 1.0 : edgeK;
     }
   }
 
-  // ---------- Gelombang kejut beku: lahir bersama denyut, memuai dan memudar ----------
-  if (w1 > 0.002 && pulse > 0.003) {
-    float rad = 1.04 + shockPh * (0.90 + 0.14 * rar);
+  // Avatar menutupi r < ~1: jangan gambar apa pun di sana.
+  float hole = smoothstep(0.93, 0.99, r);
+  cover *= hole;
+  crystalCol *= hole;
+
+  // ---------------- gelombang kejut beku ----------------
+  float shockPh = 1.0 - pow(max(PULSE, 0.0001), 0.3333);
+  if (W1 > 0.002 && PULSE > 0.003) {
+    float rad = 1.06 + shockPh * (0.90 + 0.14 * RAR);
     float wv = 0.022 + 0.075 * shockPh;
     float ringS = exp(-pow((r - rad) / wv, 2.0));
     float frag = 0.62 + 0.38 * ringNoise(ang, 6.0, vec2(0.0, 3.3));
-    emit += mix(iceWhite, p2, 0.35) * ringS * frag * pow(pulse, 0.9) * (0.85 + 0.18 * rar) * smoothstep(1.0, 1.04, r) * w1;
+    emit += mix(ICEW, P2, 0.35) * ringS * frag * pow(PULSE, 0.9) * (0.85 + 0.18 * RAR) * smoothstep(1.0, 1.06, r) * W1;
   }
 
   // Napas & kekuatan aura.
-  float beat = 0.94 + 0.06 * sin(t * 1.8) + 0.025 * sin(t * 3.6 + 1.3);
-  float rarityEnv = 0.86 + 0.05 * rar;
-  float env = (0.44 + 0.30 * clamp(uPower, 0.0, 2.0)) * beat * rarityEnv * (0.90 + 0.10 * grade);
-  emit *= env * (1.0 + 0.22 * pulse);
+  float beat = 0.94 + 0.06 * sin(T * 1.8) + 0.025 * sin(T * 3.6 + 1.3);
+  float env2 = (0.50 + 0.28 * clamp(uPower, 0.0, 2.0)) * beat * (0.92 + 0.08 * GRADE);
+  emit *= env2 * (1.0 + 0.20 * PULSE);
+  crystalCol *= (0.78 + 0.22 * clamp(uPower, 0.0, 2.0)) * (1.0 + 0.25 * PULSE);
 
-  // Mask: pudar melingkar + pudar tepi kanvas.
+  // Mask pudar melingkar + tepi kanvas.
   float mq = length(vec2(q.x, q.y * (q.y > 0.0 ? 0.86 : 1.12)));
-  float mask = (1.0 - smoothstep(2.2, 2.56, mq)) * (1.0 - smoothstep(0.90, 0.995, max(abs(v.x), abs(v.y))));
+  float mask = (1.0 - smoothstep(2.15, 2.56, mq)) * (1.0 - smoothstep(0.90, 0.995, max(abs(v.x), abs(v.y))));
+
   vec3 emitT = 1.0 - exp(-emit);
-  vec3 pre = min(veilCol * veilA + emitT, vec3(1.0));
-  float a = max(veilA, max(emitT.r, max(emitT.g, emitT.b)));
+  vec3 bg = min(veilCol * veilA + emitT, vec3(1.0));
+  float bgA = max(veilA, max(emitT.r, max(emitT.g, emitT.b)));
+  bg = min(bg, vec3(bgA));
+
+  vec3 cT = 1.0 - exp(-crystalCol * 1.05);
+  float cA = cover * 0.97;
+  vec3 pre = cT * cover + bg * (1.0 - cA);
+  float a = cA + bgA * (1.0 - cA);
   pre = min(pre, vec3(a));
 
   oCol = vec4(pre * mask, a * mask);
-  oBright = vec4(emit * mask * 1.12, 1.0);
+  oBright = vec4((emit + crystalCol * cover * 0.85) * mask, 1.0);
 }`;
 
 const PART_VS = `#version 300 es
