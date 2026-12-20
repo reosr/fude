@@ -1720,9 +1720,9 @@ export function useRankDockDetail(): RankDockDetail {
 export const UNLOCK_ALL_FRAMES = false;
 
 /** Tingkat tertinggi sisi Cahaya yang terbuka lewat level EXP Hadiah. */
-export function getMaxUnlockedTier(level: number): number {
+export function getMaxUnlockedTier(level: number, gachaLevel = getGachaLevelInfo().level): number {
   void level;
-  return UNLOCK_ALL_FRAMES ? TIERS.length - 1 : getRankTier(getGachaLevelInfo().level);
+  return UNLOCK_ALL_FRAMES ? TIERS.length - 1 : getRankTier(gachaLevel);
 }
 
 const getServerOwnership = () => "";
@@ -1730,10 +1730,15 @@ const getGachaLevelSnapshot = () => getGachaLevelInfo().level;
 const getServerGachaLevel = () => 1;
 
 /** Tingkat yang benar-benar dipakai untuk sisi aktif. */
-export function resolveSideTier(level: number, choice: RankTierChoice, side: RankSide): number {
+export function resolveSideTier(
+  level: number,
+  choice: RankTierChoice,
+  side: RankSide,
+  gachaLevel = getGachaLevelInfo().level
+): number {
   if (side === "light") {
-    const actual = getRankTier(getGachaLevelInfo().level);
-    return choice === "auto" ? actual : Math.min(choice, getMaxUnlockedTier(level));
+    const actual = getRankTier(gachaLevel);
+    return choice === "auto" ? actual : Math.min(choice, getMaxUnlockedTier(level, gachaLevel));
   }
   const owned = getOwnedGachaFrameTiers(side);
   if (choice !== "auto" && owned.includes(choice)) return choice;
@@ -2986,7 +2991,7 @@ export default function RankFrame({
   const tierIndex =
     forcedTier !== undefined
       ? Math.min(Math.max(Math.floor(forcedTier), 0), TIERS.length - 1)
-      : resolveSideTier(effectiveLevel, tierChoice, activeSide);
+      : resolveSideTier(effectiveLevel, tierChoice, activeSide, gachaLevel);
   const tier = TIERS[tierIndex];
   // Bintang hanya tampil bila aura yang dipasang adalah rank tertinggi miliknya (sisi Cahaya).
   const stars = forcedTier === undefined && activeSide === "light" && tierIndex === actualTier ? getBeyondStars(gachaLevel) : 0;
@@ -3272,8 +3277,9 @@ export function useRankStyle(level: number) {
   const preview = useSyncExternalStore(subscribePreview, getPreview, getServerPreview);
   const side = useRankSide();
   useSyncExternalStore(subscribeGachaFrameOwnership, getGachaFrameOwnershipSnapshot, getServerOwnership);
+  const gachaLevel = useSyncExternalStore(subscribeGachaXp, getGachaLevelSnapshot, getServerGachaLevel);
   const tierChoice = useRankTierChoice();
-  const tierIndex = resolveSideTier(IS_DEV && preview !== null ? preview : level, tierChoice, side);
+  const tierIndex = resolveSideTier(IS_DEV && preview !== null ? preview : level, tierChoice, side, gachaLevel);
   const color =
     side === "dark" ? DARK_LOOKS[tierIndex].color : side === "cute" ? CUTE_LOOKS[tierIndex].colors[0] : side === "cyber" ? CYBER_LOOKS[tierIndex].colors[0] : side === "ice" ? ICE_LOOKS[tierIndex].colors[0] : TIERS[tierIndex].color;
   return {

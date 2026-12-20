@@ -8,7 +8,8 @@ import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-phot
 import {
   DEFAULT_PROFILE,
   getFudeProfile,
-  getGachaLevelInfo,
+  getGachaXp,
+  getLevelInfo,
   PROFILE_UPDATED_EVENT,
   RANKS,
   subscribeGachaXp,
@@ -48,8 +49,8 @@ import RankFrame, {
 // Ukuran bingkai di tiap kotak (px). Ruang kosong di atas kotak dipakai untuk mahkota, tanduk, halo, dan api aura.
 const PREVIEW_SIZE = 88;
 
-const getGachaLevelSnapshot = () => getGachaLevelInfo().level;
-const getServerGachaLevel = () => 1;
+const getGachaXpSnapshot = () => getGachaXp();
+const getServerGachaXp = () => 0;
 
 function Toggle({
   active,
@@ -146,12 +147,14 @@ export default function FrameSelector({ level }: { level: number }) {
 
   useSyncExternalStore(subscribeGachaFrameOwnership, getGachaFrameOwnershipSnapshot, () => "");
   // Berlangganan supaya daftar aura Cahaya langsung terbuka saat EXP Hadiah naik.
-  useSyncExternalStore(subscribeGachaXp, getGachaLevelSnapshot, getServerGachaLevel);
-  const equipped = resolveSideTier(level, choice, side);
+  // Nilai awal memakai snapshot server (0) agar hasil render klien sama dengan HTML server.
+  const gachaXp = useSyncExternalStore(subscribeGachaXp, getGachaXpSnapshot, getServerGachaXp);
+  const gachaInfo = getLevelInfo(gachaXp);
+  const gachaLevel = gachaInfo.level;
+  const equipped = resolveSideTier(level, choice, side, gachaLevel);
   const lightRanks = RANKS.slice(0, RANK_TIER_COUNT);
-  const maxUnlocked = getMaxUnlockedTier(level);
-  const gachaInfo = getGachaLevelInfo();
-  const nextLightRank = lightRanks.find((rank) => rank.from > gachaInfo.level) ?? null;
+  const maxUnlocked = getMaxUnlockedTier(level, gachaLevel);
+  const nextLightRank = lightRanks.find((rank) => rank.from > gachaLevel) ?? null;
   const items =
     viewSide === "light"
       ? lightRanks.map((rank, index) => ({
