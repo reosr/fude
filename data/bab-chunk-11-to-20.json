@@ -2528,7 +2528,7 @@
     "grammar": [
       {
         "pattern": "Bentuk て（て形） — Fungsi dan pembentukan",
-        "formula": "",
+        "formula": "Vます-stem + て (Kelompok I: い・ち・り→って, み・び・に→んで, き→いて (kecuali 行く→行って), ぎ→いで, し→して; Kelompok II: hilangkan ます + て; Kelompok III: します→して, 来ます→来て).",
         "meaning": "Panduan mengubah kata kerja bentuk sopan ます menjadi bentuk sambung て.",
         "displayPattern": "Membentuk kata kerja bentuk て — Kelompok I, II, dan III",
         "mistakes": [
