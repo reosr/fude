@@ -639,6 +639,7 @@ export default function WindCyclone({
 
     const draw = () => {
       if (!size) return;
+      console.log("[WindSlash] draw", size, "visible", visible, "still", !!wrap.closest(".rf-still"));
       const gust = gustAt(t);
       const g = t % GUST_CYCLE;
       const cyc = Math.floor(t / GUST_CYCLE);
