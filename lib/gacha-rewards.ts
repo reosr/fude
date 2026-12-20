@@ -155,11 +155,7 @@ const FRAME_FLOOR = 0.15;
 /** Makin besar, makin curam kelangkaan antar tier. */
 const FRAME_STEEPNESS = 2.4;
 
-<<<<<<< HEAD
 export type GachaFrameSide = "dark" | "cute" | "cyber" | "ice";
-=======
-export type GachaFrameSide = "dark" | "cute" | "cyber";
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
 export type GachaFrameMeta = { name: string; kanji: string };
 
 // Nama pendek berbahasa Jepang untuk Aura Frame gacha, dipisah dari nama rank level-up.
@@ -210,7 +206,6 @@ export const GACHA_FRAME_META: Record<GachaFrameSide, Record<number, GachaFrameM
     12: { name: "Rinkai", kanji: "臨界" },
     13: { name: "Mirai", kanji: "未来" },
   },
-<<<<<<< HEAD
   ice: {
     1: { name: "Shimo", kanji: "霜" },
     2: { name: "Koori", kanji: "氷" },
@@ -226,8 +221,6 @@ export const GACHA_FRAME_META: Record<GachaFrameSide, Record<number, GachaFrameM
     12: { name: "Hyouei", kanji: "氷帝" },
     13: { name: "Reido", kanji: "零度" },
   },
-=======
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
 };
 
 export function getGachaFrameMeta(side: GachaFrameSide, tier: number): GachaFrameMeta | null {
@@ -261,17 +254,10 @@ export function buildGachaRewardPool(): GachaReward[] {
   const pool: GachaReward[] = [];
 
   const frames: FrameReward[] = [];
-<<<<<<< HEAD
   for (const side of ["dark", "cute", "cyber", "ice"] as const) {
     // Mulai dari tier 1: tier 0 belum punya aura, jadi tidak diikutkan dalam gacha.
     for (let tier = 1; tier < RANKS.length; tier++) {
       const name = getGachaFrameMeta(side, tier)?.name || `Bingkai ${side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyber" : "Es"} ${tier + 1}`;
-=======
-  for (const side of ["dark", "cute", "cyber"] as const) {
-    // Mulai dari tier 1: tier 0 belum punya aura, jadi tidak diikutkan dalam gacha.
-    for (let tier = 1; tier < RANKS.length; tier++) {
-      const name = getGachaFrameMeta(side, tier)?.name || `Bingkai ${side === "dark" ? "Gelap" : side === "cute" ? "Cute" : "Cyber"} ${tier + 1}`;
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
       frames.push({
         kind: "frame",
         id: `frame:${side}:${tier}`,

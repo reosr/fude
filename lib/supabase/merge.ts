@@ -41,11 +41,7 @@ function normalizeOwnedGachaFrames(...values: unknown[]): string[] {
     if (!Array.isArray(value)) continue;
     for (const raw of value) {
       if (typeof raw !== "string") continue;
-<<<<<<< HEAD
       const match = /^frame:(?:dark|cute|cyber|ice):(\d+)$/.exec(raw);
-=======
-      const match = /^frame:(?:dark|cute|cyber):(\d+)$/.exec(raw);
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
       if (!match) continue;
       const tier = Number(match[1]);
       if (Number.isInteger(tier) && tier >= 1 && tier < RANKS.length) ids.add(raw);
@@ -214,14 +210,9 @@ function mergeProfile(
       cloud.rankSide === "light" ||
       cloud.rankSide === "dark" ||
       cloud.rankSide === "cute" ||
-<<<<<<< HEAD
       cloud.rankSide === "cyber" ||
       cloud.rankSide === "ice"
         ? (cloud.rankSide as "light" | "dark" | "cute" | "cyber" | "ice")
-=======
-      cloud.rankSide === "cyber"
-        ? (cloud.rankSide as "light" | "dark" | "cute" | "cyber")
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
         : (local.rankSide ?? "light"),
     rankVariant:
       cloud.rankVariant === "ring" || cloud.rankVariant === "aura"
@@ -266,7 +257,6 @@ function mergeProfile(
         cloud.rankTierChoiceCyber >= 0)
         ? (cloud.rankTierChoiceCyber as "auto" | number)
         : (local.rankTierChoiceCyber ?? local.rankTierChoice ?? "auto"),
-<<<<<<< HEAD
     rankTierChoiceIce:
       cloud.rankTierChoiceIce === "auto" ||
       (typeof cloud.rankTierChoiceIce === "number" &&
@@ -274,8 +264,6 @@ function mergeProfile(
         cloud.rankTierChoiceIce >= 0)
         ? (cloud.rankTierChoiceIce as "auto" | number)
         : (local.rankTierChoiceIce ?? local.rankTierChoice ?? "auto"),
-=======
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
     ownedGachaFrames,
   };
 
@@ -307,10 +295,7 @@ function mergeProfile(
     rankTierChoiceDark: local.rankTierChoiceDark ?? local.rankTierChoice ?? "auto",
     rankTierChoiceCute: local.rankTierChoiceCute ?? local.rankTierChoice ?? "auto",
     rankTierChoiceCyber: local.rankTierChoiceCyber ?? local.rankTierChoice ?? "auto",
-<<<<<<< HEAD
     rankTierChoiceIce: local.rankTierChoiceIce ?? local.rankTierChoice ?? "auto",
-=======
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
     ownedGachaFrames,
   };
 

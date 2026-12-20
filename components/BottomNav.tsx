@@ -213,10 +213,7 @@ const SIDE_OPTIONS: { id: RankSide; label: string; kanji: string; icon: LucideIc
   { id: "dark", label: "Gelap", kanji: "闇", icon: Moon },
   { id: "cute", label: "Cute", kanji: "萌", icon: Heart },
   { id: "cyber", label: "Cyber", kanji: "電脳", icon: Cpu },
-<<<<<<< HEAD
   { id: "ice", label: "Es", kanji: "氷", icon: Snowflake },
-=======
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
 ];
 
 // Gaya hanya berlaku di sisi cahaya (sisi gelap hanya punya satu gaya).
@@ -258,11 +255,7 @@ function ChoiceButton({
 
 const CHOICE_LABEL = "mb-1.5 px-1 text-[10px] font-bold uppercase tracking-wider text-[var(--fude-text-muted)]";
 
-<<<<<<< HEAD
 // Pilihan bingkai: sisi (cahaya / gelap / cute / cyber / es), khusus sisi cahaya gaya (cincin / aura),
-=======
-// Pilihan bingkai: sisi (cahaya / gelap / cute), khusus sisi cahaya gaya (cincin / aura),
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
 // dan detail efek di dock (simpel / penuh). Dipakai di menu HP dan panel desktop.
 function FrameChoice({
   side,
@@ -564,13 +557,8 @@ export default function BottomNav() {
   const hideTip = () => setTip(null);
 
   const profileLabel = `${profile.name} · LV. ${levelInfo.level}`;
-<<<<<<< HEAD
   const SideIcon = side === "dark" ? Moon : side === "cute" ? Heart : side === "cyber" ? Cpu : side === "ice" ? Snowflake : Sun;
   const sideName = side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyber" : side === "ice" ? "Es" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin";
-=======
-  const SideIcon = side === "dark" ? Moon : side === "cute" ? Heart : side === "cyber" ? Cpu : Sun;
-  const sideName = side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyber" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin";
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
   const sideLabel = `Bingkai: ${sideName}`;
   const rankTier = getRankTier(levelInfo.level);
 
@@ -904,11 +892,7 @@ export default function BottomNav() {
           </button>
           <button
             type="button"
-<<<<<<< HEAD
             aria-label={`Bingkai (${side === "dark" ? "gelap" : side === "cute" ? "cute" : side === "cyber" ? "cyber" : side === "ice" ? "es" : "cahaya"})`}
-=======
-            aria-label={`Bingkai (${side === "dark" ? "gelap" : side === "cute" ? "cute" : side === "cyber" ? "cyber" : "cahaya"})`}
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
             onPointerEnter={showTip(sideLabel)}
             onPointerLeave={hideTip}
             aria-expanded={panel === "side"}

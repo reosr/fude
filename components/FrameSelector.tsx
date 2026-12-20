@@ -38,11 +38,7 @@ import RankFrame, {
 } from "@/components/RankFrame";
 
 /**
-<<<<<<< HEAD
  * Pemilih bingkai di halaman profil: sisi (cahaya / gelap / cute / cyber / es), gaya sisi cahaya (cincin / aura),
-=======
- * Pemilih bingkai di halaman profil: sisi (cahaya / gelap / cute), gaya sisi cahaya (cincin / aura),
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
  * dan aura mana yang dipasang dari rank yang sudah terbuka. Setiap kotak menampilkan bingkai
  * lengkap (sayap, lingkaran sihir, tanduk, dst.) dengan fotomu sendiri. Pilihan disimpan di browser ini.
  */
@@ -192,11 +188,7 @@ export default function FrameSelector({ level }: { level: number }) {
               Bingkai &amp; Aura
             </h3>
             <p className="mt-1 max-w-xl text-xs text-[rgb(var(--fp-muted))]">
-<<<<<<< HEAD
               Sisi Cahaya terbuka lewat naik level. Aura Gelap, Cute, Cyber, dan Es hanya didapat lewat Gacha.
-=======
-              Sisi Cahaya terbuka lewat naik level. Aura Gelap, Cute, dan Cyber hanya didapat lewat Gacha.
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
             </p>
           </div>
           <span className="rounded-full border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-inset)/0.2)] px-3 py-1.5 text-[10px] font-bold tracking-wider text-[rgb(var(--fp-muted))]">
@@ -226,12 +218,9 @@ export default function FrameSelector({ level }: { level: number }) {
               </Toggle>
               <Toggle active={viewSide === "cyber"} onClick={() => setViewSide("cyber")}>
                 CYBER 電脳
-<<<<<<< HEAD
               </Toggle>
               <Toggle active={viewSide === "ice"} onClick={() => setViewSide("ice")}>
                 ES 氷
-=======
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
               </Toggle>
             </div>
           </div>
@@ -379,11 +368,7 @@ export default function FrameSelector({ level }: { level: number }) {
               ? viewChoice === "auto"
                 ? "Otomatis: aura mengikuti rank tertinggimu. Pilih bingkai untuk memakainya."
                 : "Aura dipasang manual. Pilih Otomatis untuk kembali mengikuti rank."
-<<<<<<< HEAD
               : "Aura Gelap, Cute, Cyber, dan Es hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
-=======
-              : "Aura Gelap, Cute, dan Cyber hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
->>>>>>> 059e3179b4c667da01e3d80cb530e6cdb535bdc0
           </p>
         </div>
       </div>
