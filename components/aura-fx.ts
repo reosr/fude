@@ -29,7 +29,7 @@ export type FxTier = {
   fa: [number, number, number, number];
   /** x = naga, y = tak terhingga, z = pilar cahaya, w = halo. */
   fb: [number, number, number, number];
-  /** x = galaksi, y = prominensa plasma, z = pedang hantu, w = cadangan. */
+  /** x = galaksi, y = prominensa plasma, z = pedang hantu, w = lidah api matahari. */
   fc: [number, number, number, number];
   /** Jumlah partikel (sebelum dikali fx). */
   n: number;
@@ -41,7 +41,7 @@ export type FxTier = {
   pm: [number, number, number, number];
   /** Bagian partikel yang berbentuk khusus (0..1). */
   spec: number;
-  /** 0 bara, 1 kelopak, 2 serpihan, 3 bintang, 4 orb, 5 tetes, 6 bulu, 7 daun. */
+  /** 0 bara, 1 kelopak, 2 serpihan (tajam, untuk petir/baja), 3 bintang, 4 orb, 5 tetes, 6 bulu, 7 daun, 9 lidah api cair. */
   shape: number;
   /** Ukuran partikel khusus. */
   specSz: number;
@@ -61,7 +61,7 @@ export const FX_TIERS: FxTier[] = [
   // 2 Bushi: angin dan daun
   T({ P: 8, fa: [0, 0, 0.55, 0.3], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 56, sz: 0.027, stretch: 0.1, pm: [0.3, 1.0, 0.5, 0.16], spec: 0.5, shape: 7, specSz: 0.08, pm2: [0.5, 0.25, 1.6, 0.5], cs: [175, 255, 110] }),
   // 3 Samurai: sabetan merah + denyut pertama
-  T({ P: 8, fa: [0.5, 0, 0.95, 0], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 90, sz: 0.028, stretch: 0.14, pm: [0.45, 1.4, 0.2, 0.12], spec: 0.2, shape: 2, specSz: 0.06, pm2: [1.0, 0.6, 0.3, 0.1], cs: [255, 160, 120] }),
+  T({ P: 8, fa: [0.5, 0, 0.95, 0], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 90, sz: 0.028, stretch: 0.14, pm: [0.45, 1.4, 0.2, 0.12], spec: 0.2, shape: 0, specSz: 0.05, pm2: [1.0, 0.6, 0.3, 0.1], cs: [255, 160, 120] }),
   // 4 Hatamoto: badai listrik
   T({ P: 8, fa: [0.6, 0, 0.3, 0.65], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 130, sz: 0.026, stretch: 0.2, pm: [0.9, 0.6, 0.2, 0.3], spec: 0.35, shape: 2, specSz: 0.055, pm2: [1.5, 0.2, 0.0, 0.25], cs: [245, 220, 255] }),
   // 5 Daimyo: arus air + gelembung
@@ -71,7 +71,7 @@ export const FX_TIERS: FxTier[] = [
   // 7 Tenkaichi: galaksi + bintang
   T({ P: 5, fa: [0.8, 0.2, 0, 0.3], fb: [0, 0, 0, 0], fc: [1, 0, 0, 0], n: 280, sz: 0.026, stretch: 0.12, pm: [0.5, 0.8, 1.2, 0.2], spec: 0.4, shape: 3, specSz: 0.09, pm2: [0.4, 0.5, 1.6, 0.25], cs: [255, 215, 245] }),
   // 8 Hao: ledakan serpihan
-  T({ P: 5, fa: [1, 0.65, 0.4, 0.4], fb: [0, 0, 0, 0], fc: [0, 0, 0, 0], n: 340, sz: 0.032, stretch: 0.2, pm: [1.2, 1.2, 0.15, 0.15], spec: 0.4, shape: 2, specSz: 0.075, pm2: [1.5, 0.6, 0.4, 0.2], cs: [255, 190, 90] }),
+  T({ P: 5, fa: [1, 0.65, 0.4, 0.4], fb: [0, 0, 0, 0], fc: [0, 0, 0, 1], n: 340, sz: 0.032, stretch: 0.2, pm: [1.2, 1.2, 0.15, 0.15], spec: 0.4, shape: 0, specSz: 0.05, pm2: [1.5, 0.6, 0.4, 0.2], cs: [255, 190, 90] }),
   // 9 Ryujin: naga
   T({ P: 5, fa: [0.85, 0.3, 0, 0], fb: [1, 0, 0, 0], fc: [0, 0, 0, 0], n: 380, sz: 0.028, stretch: 0.14, pm: [0.6, 1.1, 1.4, 0.2], spec: 0.3, shape: 4, specSz: 0.06, pm2: [0.6, 0.6, 1.8, 0.2], cs: [170, 255, 215] }),
   // 10 Mugen: tak terhingga
@@ -512,6 +512,44 @@ vec3 blades(float r, float ang, inout float dk){
   return mix(c2, vec3(1.0), 0.55) * I * 1.3 + c1 * glow * launch * 0.5;
 }
 
+// 11. LIDAH MATAHARI (Hao): lengkung api cair yang menyembur dari cincin lalu melengkung kembali,
+// seperti prominensa matahari. Tiap lengkung terdiri dari tiga untai yang mengalir, plus tirai api tipis di bawahnya.
+vec3 solarFlares(float r, float ang){
+  vec3 acc = vec3(0.0);
+  for (int i = 0; i < 6; i++) {
+    float fi = float(i);
+    float per = 3.0 + fi * 0.55;
+    float cyc = t / per + fi * 0.19;
+    float u = fract(cyc);
+    float id = floor(cyc) + fi * 11.0;
+    float a0 = hash(vec2(id, fi + 2.0)) * TAU - PI;
+    float span = 0.7 + 0.6 * hash(vec2(id, 4.1));
+    float x = wrapA(ang - a0) / span + 0.5;
+    float inx = step(0.0, x) * step(x, 1.0);
+    float grow = smoothstep(0.0, 0.3, u) * (1.0 - smoothstep(0.6, 1.0, u));
+    float xc = clamp(x, 0.0, 1.0);
+    float arch = pow(max(sin(PI * pow(xc, 0.85)), 0.0), 0.8);
+    float H = (0.35 + 0.45 * hash(vec2(id, 8.8))) * grow;
+    float R0 = 1.04;
+    for (int k = 0; k < 3; k++) {
+      float fk = float(k);
+      float hs = H * (1.0 - 0.17 * fk);
+      float wob = (noise(vec2(xc * 4.0 + fk * 3.0 + fi * 5.0, t * 0.8 + fk)) - 0.5) * 0.14 * arch;
+      float d = r - (R0 + hs * arch + wob);
+      float w = (0.018 + 0.04 * (1.0 - arch)) * (1.0 - 0.15 * fk);
+      float line = exp(-d * d / (w * w));
+      float flow = 0.55 + 0.45 * sin(xc * 16.0 - t * 4.5 + fk * 2.0 + fi);
+      vec3 lc = mix(mix(c1, c2, 0.5), vec3(1.0, 0.92, 0.65), 0.35 + 0.3 * (1.0 - fk * 0.4));
+      acc += lc * line * flow * grow * inx * 1.5;
+    }
+    float top = R0 + H * arch;
+    float curtain = smoothstep(R0 - 0.01, R0 + 0.02, r) * (1.0 - smoothstep(top - 0.07, top, r)) * grow * inx
+                  * (0.25 + 0.75 * noise(vec2(xc * 7.0 + fi, r * 5.0 - t * 1.6)));
+    acc += c1 * curtain * 0.5;
+  }
+  return acc;
+}
+
 void main(){
   vec2 q = v * ${S} + vec2(0.0, ${L2});
   float r = length(q);
@@ -532,6 +570,7 @@ void main(){
   if (fc.x > 0.001) h += galaxy(q, r, ang) * fc.x;
   if (fc.y > 0.001) h += prominences(r, ang) * fc.y;
   if (fc.z > 0.001) h += blades(r, ang, dk) * fc.z;
+  if (fc.w > 0.001) h += solarFlares(r, ang) * fc.w;
 
   h *= mask * power * fxk;
   vec3 tm = 1.0 - exp(-h * 1.25);
@@ -550,7 +589,7 @@ uniform float t, surgeP, burst, spec, shape, sz, specSz, stretch, fxk;
 uniform vec4 pm, pm2;
 uniform vec3 c1, c2, c3, cs;
 out vec2 vUv;
-out float vHead, vShape;
+out float vHead, vShape, vPh;
 out vec4 vCol;
 
 const float TAU = 6.2831853;
@@ -598,18 +637,20 @@ void main(){
   vec2 dv = spd > 0.0001 ? vel / spd : vec2(0.0, 1.0);
 
   float sh = isSpec > 0.5 ? shape : 0.0;
-  float stretched = (sh < 0.5 || (sh > 1.5 && sh < 2.5) || (sh > 4.5 && sh < 5.5)) ? 1.0 : 0.0;
+  float stretched = (sh < 0.5 || (sh > 1.5 && sh < 2.5) || (sh > 4.5 && sh < 5.5) || sh > 8.5) ? 1.0 : 0.0;
   float size = (isSpec > 0.5 ? specSz : sz) * mix(0.7, 1.5, h1) * (1.0 - 0.5 * uu);
   if (isBurst > 0.5) size *= 1.25;
   float L = stretched > 0.5 ? clamp(spd * stretch * (1.0 - 0.45 * uu), 0.0, 0.55) : 0.0;
   if (sh > 1.5 && sh < 2.5) L *= 1.4;
+  if (sh > 8.5) L *= 1.6;
 
   vec2 off;
   float hx;
   if (stretched > 0.5) {
     float a = mix(-(L + size), size, cn.x);
     vec2 perp = vec2(-dv.y, dv.x);
-    off = dv * a + perp * cn.y * size;
+    float wid = sh > 8.5 ? size * 1.2 : size;
+    off = dv * a + perp * cn.y * wid;
     hx = L / (L + 2.0 * size);
     vUv = vec2(mix(-1.0, 1.0, cn.x), cn.y);
   } else {
@@ -626,6 +667,7 @@ void main(){
   gl_Position = vec4(q.x / ${S}, (q.y - ${L2}) / ${S}, 0.0, 1.0);
   vHead = hx;
   vShape = sh;
+  vPh = mod(t * (3.0 + 4.0 * h1) + h2 * TAU, TAU);
 
   float heat = pow(max(1.0 - uu, 0.0), 1.5);
   vec3 base = mix(c1, c2, h1 * 0.8);
@@ -640,7 +682,7 @@ void main(){
 export const PT_FS = `#version 300 es
 precision mediump float;
 in vec2 vUv;
-in float vHead, vShape;
+in float vHead, vShape, vPh;
 in vec4 vCol;
 out vec4 fragColor;
 
@@ -648,7 +690,7 @@ void main(){
   vec2 p = vUv;
   vec3 col = vCol.rgb;
   float m = 0.0;
-  if (vShape < 0.5 || (vShape > 1.5 && vShape < 2.5) || (vShape > 4.5 && vShape < 5.5)) {
+  if (vShape < 0.5 || (vShape > 1.5 && vShape < 2.5) || (vShape > 4.5 && vShape < 5.5) || vShape > 8.5) {
     float ext = p.x > vHead ? (p.x - vHead) / max(1.0 - vHead, 0.001) : (p.x - vHead) / max(1.0 + vHead, 0.001);
     float taper = ext < 0.0 ? 0.25 + 0.75 * (1.0 + ext) : 1.0;
     float yy = p.y / taper;
@@ -661,6 +703,18 @@ void main(){
     } else if (vShape < 2.5) {
       m = 1.0 - smoothstep(0.55, 1.0, abs(p.y) * 1.1 + abs(ext) * 0.85);
       col = mix(col, vec3(1.0), exp(-p.y * p.y * 24.0) * 0.7);
+    } else if (vShape > 8.5) {
+      // lidah api: pangkal lebar dan panas (memudar halus ke belakang), sisi cekung menyempit ke ujung yang meliuk dan berkedip.
+      float ft = p.x * 0.5 + 0.5;                                   // 0 pangkal, 1 ujung
+      float fw = pow(max(1.0 - ft, 0.0), 1.5) * 0.95 + 0.04;
+      float sway = (sin(ft * 4.0 - vPh) * 0.22 + sin(ft * 9.0 - vPh * 1.7) * 0.08) * ft * ft;
+      float lick = 1.0 + 0.18 * sin(ft * 11.0 - vPh * 2.3) * ft;
+      float fd = abs(p.y - sway) / (fw * lick);
+      m = (1.0 - smoothstep(0.55, 1.0, fd)) * smoothstep(0.0, 0.3, ft + 0.12) * (1.0 - 0.55 * ft);
+      float hot = exp(-fd * fd * 2.5) * pow(max(1.0 - ft, 0.0), 1.2);
+      col = mix(col, vec3(1.0, 0.82, 0.45), hot * 0.7);
+      col *= 1.0 - 0.35 * ft;
+      m = clamp(m * 1.3, 0.0, 1.0);
     } else {
       float bulb = exp(-(ext * ext + p.y * p.y) * 3.0);
       float tail = ext < 0.0 ? (1.0 - smoothstep(0.0, 1.0, abs(p.y) / max(0.12 + 0.88 * (1.0 + ext), 0.05))) * (1.0 + ext) : 0.0;
