@@ -290,37 +290,6 @@ const GACHA_CSS = `
 .gx-spin { animation: gx-spin 60s linear infinite; }
 .gx-spin-rev { animation: gx-spin 40s linear infinite reverse; }
 
-/* Aura medali token saat di-hover: menyala dari tengah lalu memuai seperti sihir yang aktif. */
-.gx-medal-aura {
-  background:
-    radial-gradient(circle, rgba(240,201,106,0.55) 0%, rgba(155,140,255,0.3) 46%, transparent 72%),
-    conic-gradient(from 0deg, transparent 0deg, rgba(240,201,106,0.9) 70deg, rgba(155,140,255,0.85) 165deg, transparent 250deg, rgba(240,201,106,0.75) 320deg, transparent 360deg);
-  filter: blur(12px);
-  animation: gx-spin 5s linear infinite;
-  opacity: 0;
-  scale: .45;
-  transition: scale .45s cubic-bezier(.2,.9,.3,1.25), opacity .28s ease-out;
-}
-.gx-medal-core {
-  background: radial-gradient(circle, rgba(255,247,220,0.55) 0%, rgba(240,201,106,0.88) 36%, rgba(155,140,255,0.42) 56%, rgba(18,17,16,0) 74%);
-  box-shadow: 0 0 46px 12px rgba(240,201,106,0.55), inset 0 0 26px rgba(255,240,200,0.65);
-  opacity: 0;
-  scale: .3;
-  transition: scale .45s cubic-bezier(.2,.9,.3,1.35), opacity .22s ease-out;
-}
-@keyframes gx-medal-wave { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(2.1); opacity: 0; } }
-.gx-medal-wave { animation: gx-medal-wave 1.5s ease-out infinite; }
-.gx-medal-wave-2 { animation-delay: .75s; }
-.gx-medal-wrap:hover .gx-medal-aura,
-.gx-medal-wrap:focus-within .gx-medal-aura {
-  opacity: 1;
-  scale: 1;
-}
-.gx-medal-wrap:hover .gx-medal-core,
-.gx-medal-wrap:focus-within .gx-medal-core {
-  opacity: 1;
-  scale: 1;
-}
 
 /* Latar aurora lembut untuk layar ringkasan, melanjutkan nuansa langit malam dari kanvas WebGL */
 @keyframes gx-aurora {
@@ -344,8 +313,7 @@ const GACHA_CSS = `
 
 @media (prefers-reduced-motion: reduce) {
   .gx-shake, .gx-impact, .gx-fade, .gx-appear, .gx-star, .gx-wipe, .gx-rise, .gx-pulse, .gx-float,
-  .gx-spin, .gx-spin-rev, .gx-aurora, .gx-medal-aura, .gx-medal-wave { animation: none !important; }
-  .gx-medal-aura, .gx-medal-core { transition: opacity .2s ease-out !important; }
+  .gx-spin, .gx-spin-rev, .gx-aurora { animation: none !important; }
 }
 `;
 
@@ -966,13 +934,8 @@ export default function HomeGacha() {
             <div className="order-1 flex flex-col items-center gap-2.5 lg:order-2">
               <div
                 data-fx-center
-                className="gx-medal-wrap group/medal relative flex h-36 w-36 items-center justify-center rounded-full sm:h-44 sm:w-44"
+                className="relative flex h-36 w-36 items-center justify-center rounded-full sm:h-44 sm:w-44"
               >
-                {/* Aura sihir yang menyala dari tengah saat medali di-hover atau difokus */}
-                <span
-                  aria-hidden="true"
-                  className="gx-medal-aura pointer-events-none absolute inset-[-16%] rounded-full"
-                />
                 {/* Pelat gelap di tengah supaya angka token tidak tertutup garis bintang */}
                 <button
                   type="button"
@@ -983,20 +946,8 @@ export default function HomeGacha() {
                       ? `Panggil ${pullCount}x gacha (gratis admin)`
                       : `Panggil ${pullCount}x gacha (${pullCount} token, saldo ${tokens})`
                   }
-                  className="group/btn relative flex h-24 w-24 items-center justify-center rounded-full border border-[#B8860B]/35 bg-[#121110]/90 shadow-[inset_0_0_18px_rgba(0,0,0,0.75)] backdrop-blur-sm transition duration-300 hover:border-[#F5D88E]/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] active:scale-95 disabled:cursor-wait disabled:opacity-70 motion-reduce:transition-none sm:h-28 sm:w-28"
+                  className="group/medal relative flex h-24 w-24 items-center justify-center rounded-full border border-[#B8860B]/35 bg-[#121110]/90 shadow-[inset_0_0_18px_rgba(0,0,0,0.75)] backdrop-blur-sm transition duration-300 hover:border-[#F5D88E]/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] active:scale-95 disabled:cursor-wait disabled:opacity-70 motion-reduce:transition-none sm:h-28 sm:w-28"
                 >
-                  {/* Inti cahaya yang membesar dari tengah + gelombang sihir yang memuai keluar */}
-                  <span
-                    aria-hidden="true"
-                    className="gx-medal-core pointer-events-none absolute inset-0 rounded-full"
-                  />
-                  <span
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover/medal:opacity-100 group-focus-within/medal:opacity-100 motion-reduce:transition-none"
-                  >
-                    <span className="gx-medal-wave absolute inset-0 rounded-full border border-[#F5D88E]/80" />
-                    <span className="gx-medal-wave gx-medal-wave-2 absolute inset-0 rounded-full border border-[#C9B8FF]/70" />
-                  </span>
                   <span
                     className="font-mincho text-3xl font-black leading-none tabular-nums text-[#F1EBDD] transition group-hover/medal:text-[#FFF3D1] motion-reduce:transition-none sm:text-4xl"
                     style={{ textShadow: "0 0 18px rgba(217,182,109,0.5)" }}
