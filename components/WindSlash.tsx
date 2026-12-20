@@ -32,6 +32,14 @@ import { getRenderScale } from "@/lib/device-tier";
  *   - Gelombang kejut -> muka gelombang pecah jadi busur udara + garis kecepatan radial ke dalam.
  *   - Pecahan belah ketupat -> bulan sabit mini (selaras dengan bentuk sabetan).
  *   - Pendar tepi -> tiga sorot angin berputar (tanpa sambungan di sudut +-pi).
+ * UPGRADE v4 (lapisan baru di atas koreografi v3, semua tetap satu shader WebGL2):
+ *   - BADAI: lengan angin volumetrik (fbm periodik + domain warp) berputar spiral mengelilingi avatar,
+ *     menguat saat hembusan dan menyempit saat charge.
+ *   - DEBU ANGIN: dua lapis partikel berkilau yang hanyut mengikuti pusaran.
+ *   - SABETAN: tepi prisma (aberasi warna), bayangan susulan (afterimage), dan percikan api angin
+ *     yang terlepas tepat saat ujung bilah melewati titiknya.
+ *   - BENTURAN: mahkota sinar radial dari tepi avatar + gelombang kejut berpinggiran prisma.
+ *   - Tone-map: inti yang sangat panas digeser ke putih murni supaya terasa menyala.
  * Cahaya dijumlahkan lalu di-tone-map (1 - exp) supaya inti panas memutih mulus.
  *
  * Kanvas menutupi 260% bingkai supaya lintasan tidak terpotong. Mati untuk pengguna
@@ -44,6 +52,9 @@ import { getRenderScale } from "@/lib/device-tier";
  * [exposure (terang keseluruhan), gain cincin, gain aura + gelombang + garis spiral, gain pecahan]
  */
 const TUNE: [number, number, number, number] = [1.6, 1.0, 1.0, 1.0];
+
+/** Tuning lapisan v4: [gain badai, gain debu angin, gain mahkota benturan, gain percikan sabetan]. */
+const TUNE2: [number, number, number, number] = [1.0, 1.0, 1.0, 1.0];
 
 const SPAN = 2.6;
 const NR = 4; // cincin
@@ -73,6 +84,10 @@ uniform vec4 uMisc;
 uniform vec4 uSlash[2];
 // (exposure, gain cincin, gain aura/gelombang/garis, gain pecahan)
 uniform vec4 uTune;
+// (gain badai, gain debu angin, gain mahkota benturan, gain percikan)
+uniform vec4 uTune2;
+// 1 untuk tier padat (13), 0 untuk lainnya
+uniform float uDense;
 // Cincin: Rg0 = (jari-jari, skala sumbu pendek, sudut sumbu panjang, sudut kepala)
 //         Rg1 = (arah putar +-1, lebar, kecerahan, benih)
 //         Rg2 = (tanda sisi depan, panjang ekor, rona, cadangan)
@@ -116,6 +131,66 @@ float vnp(vec2 p, float per) {
   float c = h21(vec2(x0, i.y + 1.0));
   float d = h21(vec2(x1, i.y + 1.0));
   return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+}
+
+// fbm 3 oktaf yang periodik di sumbu x (periode awal per, digandakan tiap oktaf).
+float fbmp(vec2 p, float per) {
+  float s = 0.0;
+  float a = 0.55;
+  for (int i = 0; i < 3; i++) {
+    s += a * vnp(p, per);
+    p = vec2(p.x * 2.0 + 1.7, p.y * 2.05 + 9.2);
+    per *= 2.0;
+    a *= 0.5;
+  }
+  return s;
+}
+
+/**
+ * Badai: lengan angin berbentuk spiral logaritmik, dipelintir domain warp.
+ * Memanjang searah putaran (frekuensi sudut rendah, radial tinggi). Hasil: (badan lembut, tepi/serat terang).
+ */
+vec2 vortex(float r, float ang, float flow, float charge) {
+  float lr = log(max(r, 0.3));
+  float a = ang + 0.9 * lr - flow * 0.42;
+  float x = a / 6.2831853 * 7.0;
+  float y = r * 2.6 - flow * 0.55;
+  float w1 = vnp(vec2(x * 2.0 + 3.1, y * 1.3 + 7.7), 14.0);
+  float w2 = vnp(vec2(x * 2.0 + 11.4, y * 1.1 + 2.3), 14.0);
+  vec2 q = vec2(x + (w1 - 0.5) * 0.9, y + (w2 - 0.5) * 1.1);
+  float n = fbmp(q, 7.0);
+  float arms = smoothstep(0.40, 0.80, n);
+  float rim = 4.0 * arms * (1.0 - arms);
+  float zone = smoothstep(1.10, 1.34, r) * (1.0 - smoothstep(1.85 - 0.45 * charge, 2.55, r));
+  return vec2(arms, rim * 0.8 + smoothstep(0.62, 0.92, n) * 0.5) * zone;
+}
+
+/** Debu angin berkilau: dua lapis sel polar yang hanyut mengikuti pusaran (satu titik per sel). */
+float motes(float r, float ang, float flow, float gust) {
+  float acc = 0.0;
+  for (int L = 0; L < 2; L++) {
+    float fL = float(L);
+    float N = L == 0 ? 56.0 : 32.0;
+    float M = L == 0 ? 8.0 : 5.0;
+    float sgn = L == 0 ? 1.0 : -1.0;
+    float a2 = ang - sgn * 0.6 * log(max(r, 0.3)) - sgn * flow * (0.22 + 0.12 * fL);
+    float cx = a2 / 6.2831853 * N;
+    float cy = r * M - flow * (0.45 + 0.25 * fL);
+    vec2 cell = vec2(mod(floor(cx), N), floor(cy) + fL * 53.0);
+    float h1 = h21(cell + vec2(1.3, 4.1));
+    float h2 = h21(cell + vec2(7.7, 2.9));
+    float h3 = h21(cell + vec2(3.3, 9.1));
+    float h4 = h21(cell + vec2(5.9, 6.3));
+    float dx = (fract(cx) - (0.35 + 0.30 * h1)) * (6.2831853 * r / N);
+    float dy = (fract(cy) - (0.35 + 0.30 * h2)) / M;
+    float sx = max(0.011 * (1.0 + 0.9 * gust) * (0.8 + 0.5 * h3), uPx * 1.1);
+    float sy = max(0.010 + 0.005 * h3, uPx * 1.1);
+    float tw = 0.5 + 0.5 * sin(uTime * (1.5 + 3.0 * h1) + h2 * 6.2831853);
+    float vis = step(0.42, h4);
+    float mask = smoothstep(1.10, 1.30, r) * (1.0 - smoothstep(2.0, 2.5, r));
+    acc += g2(dx / sx) * g2(dy / sy) * (0.35 + 0.65 * tw * tw) * vis * mask;
+  }
+  return acc;
 }
 
 /** Satu pita udara: elips miring yang memuntir 3D, tepi terang, isi berserat, kepala komet, percikan. */
@@ -188,8 +263,11 @@ void ring(vec2 p, float r, vec4 A, vec4 B, vec4 C, inout vec3 col) {
   col += (mix(tint, vec3(1.0), 0.5) * I + vec3(1.0) * head * 0.9 + tint * head * 0.6 + mix(uC2, vec3(1.0), 0.6) * sp * 2.2) * vis * br * uTune.y;
 }
 
-/** Sabetan angin: bilah melengkung menyapu foto, dengan kilatan ujung dan garis angin sejajar. */
-void slashFx(vec2 p, vec4 S, inout vec3 col) {
+/**
+ * Sabetan angin: bilah melengkung menyapu foto, tepi prisma, kilatan ujung, garis angin sejajar,
+ * dan percikan yang terlepas saat ujung bilah lewat. amp = kekuatan, full = false untuk bayangan susulan.
+ */
+void slashFx(vec2 p, vec4 S, float amp, bool full, inout vec3 col) {
   float pr = S.x;
   if (pr < 0.0 || pr > 1.0) return;
   float ca = cos(S.y), sa = sin(S.y);
@@ -212,22 +290,59 @@ void slashFx(vec2 p, vec4 S, inout vec3 col) {
   float lit = (core * 1.7 + wake + g2(d / (sig * 5.0)) * 0.35) * reveal * taper * life;
   float hg = g2((u - head) / 0.035) * g2(d / (sig * 3.0)) * 1.8 * (1.0 - smoothstep(0.30, 0.50, pr)) * taper;
 
+  // Tepi prisma: dua pinggiran warna di kiri-kanan inti putih.
+  float ab = sig * 1.7;
+  vec3 fringe = (uC3 * g2((d - ab) / sig) + uC2 * g2((d + ab) / sig)) * pow(body, 0.35) * reveal * taper * life;
+
   float lines = 0.0;
-  float head2 = head + pr * 0.6;
-  for (int k = 0; k < 5; k++) {
-    float fk = float(k);
-    float hk = h21(vec2(fk, S.y * 7.0 + 3.0));
-    float yk = (hk - 0.5) * 1.1 + yc * 0.6;
-    float lag = 0.05 + 0.10 * hk;
-    float behind = head2 - u - lag;
-    float along = exp(-max(behind, 0.0) / (0.10 + 0.18 * hk)) * step(0.0, behind);
-    lines += g2((q.y - yk) / max(0.006 + 0.006 * hk, uPx)) * along * (0.4 + 0.6 * hk);
+  if (full) {
+    float head2 = head + pr * 0.6;
+    for (int k = 0; k < 5; k++) {
+      float fk = float(k);
+      float hk = h21(vec2(fk, S.y * 7.0 + 3.0));
+      float yk = (hk - 0.5) * 1.1 + yc * 0.6;
+      float lag = 0.05 + 0.10 * hk;
+      float behind = head2 - u - lag;
+      float along = exp(-max(behind, 0.0) / (0.10 + 0.18 * hk)) * step(0.0, behind);
+      lines += g2((q.y - yk) / max(0.006 + 0.006 * hk, uPx)) * along * (0.4 + 0.6 * hk);
+    }
+    lines *= (1.0 - smoothstep(0.85, 1.05, as)) * life * (1.0 - smoothstep(1.35, 1.80, length(p)));
   }
-  lines *= (1.0 - smoothstep(0.85, 1.05, as)) * life * (1.0 - smoothstep(1.35, 1.80, length(p)));
+
+  // Percikan: tiap percikan lahir di titik bilah saat ujung bilah melewatinya, lalu melesat menjauh.
+  float sparks = 0.0;
+  if (full && abs(d) < 1.1) {
+    for (int k = 0; k < 10; k++) {
+      float fk = float(k);
+      float h0 = h21(vec2(fk, S.y * 5.0 + 1.0));
+      float h1 = h21(vec2(fk, S.y * 5.0 + 8.0));
+      float h2 = h21(vec2(fk, S.y * 5.0 + 14.0));
+      float u0 = 0.12 + 0.80 * h0;
+      float t0 = clamp(u0 / 1.25, 0.0, 1.0);
+      float pe = 0.32 * (1.0 - pow(max(1.0 - t0, 0.0), 0.3333333));
+      float age = pr - pe;
+      if (age <= 0.0 || age > 0.5) continue;
+      float xs = (u0 * 2.0 - 1.0) * L;
+      float bs = xs / L;
+      vec2 sp0 = vec2(xs, S.z * 0.42 * max(1.0 - bs * bs, 0.0));
+      vec2 vel = vec2((h1 - 0.5) * 0.9, (h2 > 0.5 ? 1.0 : -1.0) * (0.5 + 0.9 * h1));
+      vec2 dd = q - (sp0 + vel * age * 1.6);
+      if (dot(dd, dd) > 0.09) continue;
+      float spd = length(vel);
+      vec2 vd = vel / spd;
+      float al = dot(dd, vd);
+      float pe2 = dd.x * vd.y - dd.y * vd.x;
+      float len = 0.025 + 0.06 * spd;
+      float wsp = max(0.007, uPx * 1.2);
+      float lf = exp(-age * 7.0) * smoothstep(0.0, 0.02, age);
+      sparks += g2(pe2 / wsp) * g2((al + len * 0.5) / (len * 0.5)) * lf;
+    }
+  }
 
   float edgeMix = smoothstep(0.0, 0.5, abs(d) / (sig * 6.0));
   vec3 hotc = mix(mix(uC2, vec3(1.0), 0.6), uC1, edgeMix);
-  col += (hotc * lit * 1.5 + vec3(1.0) * hg + mix(uC1, vec3(1.0), 0.5) * lines * 0.8) * S.w * uTune.z;
+  col += (hotc * lit * 1.5 + vec3(1.0) * hg + mix(uC1, vec3(1.0), 0.5) * lines * 0.8 + fringe * 0.6) * S.w * uTune.z * amp;
+  col += mix(uC2, vec3(1.0), 0.7) * sparks * 1.5 * S.w * uTune2.w;
 }
 
 void main() {
@@ -262,6 +377,15 @@ void main() {
     col += mix(uC1, vec3(1.0), 0.55 + 0.2 * fL) * lineI * (0.15 + 0.85 * gust) * 0.9 * (L == 0 ? 1.0 : 0.6) * uTune.z;
   }
 
+  // --- Badai: lengan angin volumetrik + debu angin yang hanyut mengikuti pusaran ---
+  if (r > 1.06 && r < 2.6) {
+    vec2 vt = vortex(r, ang, flow, uMisc.z);
+    vec3 vcol = mix(uC1, uC3, 0.5 + 0.5 * sin(ang * 2.0 + flow * 0.3));
+    float vgain = (0.30 + 0.85 * gust + 0.35 * uMisc.z + 0.6 * uMisc.w) * (0.85 + 0.3 * uDense) * uTune2.x;
+    col += (vcol * vt.x * 0.32 + mix(uC2, vec3(1.0), 0.45) * vt.y * 0.5) * vgain;
+    col += mix(uC2, vec3(1.0), 0.6) * motes(r, ang, flow, gust) * (0.7 + 0.9 * gust) * 1.5 * uTune2.y;
+  }
+
   // --- CHARGE: garis angin tersedot ke tepi avatar sebelum hembusan ---
   float charge = uMisc.z;
   if (charge > 0.003) {
@@ -290,6 +414,12 @@ void main() {
     float act = 0.22 + 0.6 * gust + 2.0 * uMisc.w;
     col += mix(uC1, vec3(1.0), 0.4) * g2((r - 1.07) / 0.035) * act * rimN * uTune.z;
     col += uC1 * g2((r - 1.07) / 0.16) * (0.10 + 0.30 * gust) * uTune.z;
+    // Mahkota sinar radial saat benturan.
+    float rayN = vnp(vec2(ang / 6.2831853 * 30.0 - flow * 0.15, 0.5), 30.0)
+               * vnp(vec2(ang / 6.2831853 * 47.0 + 5.0, 1.5), 47.0);
+    float rays = smoothstep(0.18, 0.50, rayN);
+    col += mix(uC2, vec3(1.0), 0.6) * rays * exp(-max(r - 1.05, 0.0) * 2.8) * smoothstep(1.03, 1.09, r)
+         * (uMisc.w + 0.12 * gust) * 1.6 * uTune2.z;
     for (int k = 0; k < 3; k++) {
       float fk = float(k);
       float sgn = k == 1 ? -1.0 : 1.0;
@@ -325,8 +455,13 @@ void main() {
   }
 
   // --- SLASH: bilah angin menyapu foto ---
-  slashFx(p, uSlash[0], col);
-  slashFx(p, uSlash[1], col);
+  for (int k = 0; k < 2; k++) {
+    vec4 S = uSlash[k];
+    slashFx(p, S, 1.0, true, col);
+    // Bayangan susulan: salinan redup yang tertinggal sedikit dan agak berputar.
+    vec4 E = vec4(S.x - 0.07, S.y + 0.05, S.z * 0.9, S.w);
+    slashFx(p, E, 0.35, false, col);
+  }
 
   // --- Gelombang kejut: muka gelombang pecah jadi busur udara + garis kecepatan ke dalam ---
   for (int k = 0; k < 2; k++) {
@@ -342,6 +477,9 @@ void main() {
     float spokes = smoothstep(0.62, 0.90, spokeN) * exp(-max(pz.x - r, 0.0) / 0.28) * step(r, pz.x) * smoothstep(1.0, 1.2, r);
     float tailP = exp(-max(pz.x - r, 0.0) / 0.35) * step(r, pz.x) * smoothstep(1.0, 1.2, r);
     col += mix(uC1, vec3(1.0), 0.55) * (front * 1.3 + outer + tailP * 0.28) * pz.y * uTune.z;
+    float frA = g2((wob - pz.x + 0.022) / pz.z) * arcs;
+    float frB = g2((wob - pz.x - 0.022) / pz.z) * arcs;
+    col += (uC3 * frA + uC2 * frB) * 0.55 * pz.y * uTune.z;
     col += mix(uC2, vec3(1.0), 0.35) * spokes * 0.8 * pz.y * uTune.z;
   }
 
@@ -350,6 +488,9 @@ void main() {
 
   // Tone mapping lembut + dither tipis supaya glow tidak berpita.
   col = 1.0 - exp(-col * uTune.x);
+  // Inti yang sangat panas digeser ke putih murni.
+  float hot = max(col.r, max(col.g, col.b));
+  col = mix(col, vec3(hot), smoothstep(0.6, 1.0, hot) * 0.4);
   float mx0 = max(col.r, max(col.g, col.b));
   col += (h21(gl_FragCoord.xy + uTime * 37.0) - 0.5) * 0.012 * smoothstep(0.0, 0.03, mx0);
   col = max(col, 0.0);
@@ -452,6 +593,8 @@ function createGL(canvas: HTMLCanvasElement): GlState | null {
     uMisc: loc("uMisc"),
     uSlash: loc("uSlash[0]"),
     uTune: loc("uTune"),
+    uTune2: loc("uTune2"),
+    uDense: loc("uDense"),
     uRg0: loc("uRg0[0]"),
     uRg1: loc("uRg1[0]"),
     uRg2: loc("uRg2[0]"),
@@ -637,6 +780,8 @@ export default function WindCyclone({
       gl.uniform4f(u.uMisc, flow, gust, charge, flash);
       gl.uniform4fv(u.uSlash, SL);
       gl.uniform4f(u.uTune, TUNE[0], TUNE[1], TUNE[2], TUNE[3]);
+      gl.uniform4f(u.uTune2, TUNE2[0], TUNE2[1], TUNE2[2], TUNE2[3]);
+      gl.uniform1f(u.uDense, dense ? 1 : 0);
       gl.uniform4fv(u.uRg0, RG0);
       gl.uniform4fv(u.uRg1, RG1);
       gl.uniform4fv(u.uRg2, RG2);
