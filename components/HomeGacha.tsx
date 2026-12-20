@@ -228,7 +228,7 @@ function HojinMini({ className = "" }: { className?: string }) {
     return pts.join(" ");
   };
   return (
-    <svg viewBox="0 0 100 100" aria-hidden="true" className={className} fill="none" stroke={GOLD}>
+    <svg viewBox="0 0 100 100" aria-hidden="true" className={className} fill="none" stroke="currentColor">
       <circle cx="50" cy="50" r="47" strokeWidth="0.6" strokeOpacity="0.7" />
       <g className="gx-spin" style={{ transformOrigin: "50px 50px" }}>
         {ticks.map((i) => {
@@ -253,7 +253,7 @@ function HojinMini({ className = "" }: { className?: string }) {
         <polygon points={star(60)} strokeWidth="0.7" strokeOpacity="0.9" />
       </g>
       <circle cx="50" cy="50" r="14" strokeWidth="0.5" strokeOpacity="0.7" />
-      <circle cx="50" cy="50" r="3" fill={GOLD} stroke="none" className="gx-pulse" />
+      <circle cx="50" cy="50" r="3" fill="currentColor" stroke="none" className="gx-pulse" />
     </svg>
   );
 }
@@ -410,15 +410,15 @@ function OptionSwitch({
       onClick={() => onChange(!checked)}
       disabled={disabled}
       className={
-        "inline-flex select-none items-center gap-2 rounded-full border py-1.5 pl-3 pr-1.5 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:opacity-60 " +
+        "inline-flex select-none items-center gap-2 rounded-full border py-1.5 pl-3 pr-1.5 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D] disabled:opacity-60 " +
         (checked
-          ? "border-[#F0C96A]/70 bg-[#F0C96A]/15 text-[#F0C96A]"
-          : "border-white/10 bg-white/[0.04] text-[#A5A3C9] hover:border-[#9B8CFF]/50")
+          ? "border-[#B8860B]/60 bg-[#B8860B]/15 text-[#D9B66D]"
+          : "border-[#33312E] bg-[#121110]/60 text-[#B5B0A7] hover:border-[#B8860B]/50")
       }
     >
       {icon}
       {label}
-      <span aria-hidden="true" className={"relative h-5 w-9 rounded-full transition-colors " + (checked ? "bg-[#F0C96A]" : "bg-white/15")}>
+      <span aria-hidden="true" className={"relative h-5 w-9 rounded-full transition-colors " + (checked ? "bg-[#D9B66D]" : "bg-[#33312E]")}>
         <span className={"absolute top-0.5 h-4 w-4 rounded-full bg-white shadow transition-all " + (checked ? "left-[18px]" : "left-0.5")} />
       </span>
     </button>
