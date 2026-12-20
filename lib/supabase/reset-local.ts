@@ -51,6 +51,7 @@ const ACCOUNT_LOCAL_KEYS = [
   "fude_sync_user_id",
   "fude_sync_pending",
   "fude_sync_gacha_baseline_v1",
+  "fude_gacha_frames_v1",
 ];
 
 let resetTask: Promise<void> | null = null;

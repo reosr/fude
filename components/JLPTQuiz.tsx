@@ -13,7 +13,7 @@ import {
 } from "../lib/gamification";
 
 import { syncNewCollectionUnlocks } from "../lib/profile-collections";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef, type CSSProperties } from "react";
 import FudeAudioPlayer from "@/components/FudeAudioPlayer";
 import JapaneseReading from "@/components/JapaneseReading";
 import jlptOptionIndexMigrations from "@/data/jlpt-option-index-migrations.json";
@@ -27,6 +27,7 @@ import {
   AlertTriangle,
   ChevronLeft,
   ChevronRight,
+  Check,
   Clock3,
   Grid3X3,
   X,
@@ -372,8 +373,9 @@ export default function JLPTQuiz({
   const isLoaded = loadedStorageKey === storageKey;
   const currentLevel = (level || getJlptLevel(testSet)).toUpperCase();
   const isTimedExam = currentLevel === "N5" || currentLevel === "N4";
-  // Saat development lokal, nonaktifkan timer dan batas perpindahan sesi agar semua soal bisa diaudit.
-  const isTimerEnabled = isTimedExam && process.env.NODE_ENV !== "development";
+  // Timer dan batas perpindahan sesi aktif untuk N5/N4 di semua lingkungan,
+  // termasuk development lokal, supaya tampilan sama dengan produksi.
+  const isTimerEnabled = isTimedExam;
   const activeExamBlock = getExamBlockId(activeSection);
   const activeExamMinutes = isTimedExam
     ? EXAM_BLOCK_CONFIG[activeExamBlock].minutes[currentLevel as "N5" | "N4"]
@@ -424,6 +426,59 @@ export default function JLPTQuiz({
       console.error("Gagal menyimpan progress ujian JLPT:", error);
     }
   };
+
+  // Simpan progres otomatis saat pengguna meninggalkan ujian via tombol kembali global.
+  // Efek ini hanya jalan saat unmount; nilai terbaru dibaca lewat ref supaya tidak memicu loop setState.
+  const progressSnapshotRef = useRef({
+    isFinished,
+    activeSection,
+    currentIndex,
+    userAnswers,
+    sectionPositions,
+    storageKey,
+    completedOnce,
+    hasMigrations: Boolean(setOptionIndexMigrations),
+  });
+  progressSnapshotRef.current = {
+    isFinished,
+    activeSection,
+    currentIndex,
+    userAnswers,
+    sectionPositions,
+    storageKey,
+    completedOnce,
+    hasMigrations: Boolean(setOptionIndexMigrations),
+  };
+  useEffect(() => {
+    return () => {
+      const snap = progressSnapshotRef.current;
+      if (snap.isFinished) return;
+      try {
+        const saved = localStorage.getItem(snap.storageKey);
+        const parsed: SavedQuizResult = saved ? JSON.parse(saved) : {};
+        const updatedPositions: Record<SectionId, number> = {
+          ...snap.sectionPositions,
+          [snap.activeSection]: snap.currentIndex,
+        };
+        localStorage.setItem(
+          snap.storageKey,
+          JSON.stringify({
+            ...parsed,
+            answers: snap.userAnswers,
+            activeSection: snap.activeSection,
+            currentIndex: snap.currentIndex,
+            sectionPositions: updatedPositions,
+            isFinished: false,
+            isPerfect: false,
+            completedOnce: snap.completedOnce,
+            answerOrderVersion: snap.hasMigrations ? JLPT_OPTION_ORDER_VERSION : parsed.answerOrderVersion,
+          })
+        );
+      } catch (error) {
+        console.error("Gagal menyimpan progress ujian JLPT:", error);
+      }
+    };
+  }, []);
 
   // ==========================================
   // LOAD HASIL SEBELUMNYA
@@ -1046,6 +1101,7 @@ export default function JLPTQuiz({
     totalScorePercent,
   } = calculateQuizScore(userAnswers, testSet.sections);
   const cannotFinish = (!isTimedExam && totalUnanswered > 0) || totalQuestions === 0;
+  const isPassed = totalQuestions > 0 && totalScorePercent >= 60;
 
   const answeredQuestions = Math.max(0, totalQuestions - totalUnanswered);
   const overallProgress = totalQuestions > 0
@@ -1059,61 +1115,85 @@ export default function JLPTQuiz({
   // ==========================================
   if (isFinished && !showReview) {
     return (
-      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-8 text-center shadow-xl mt-8 animate-in fade-in zoom-in-95">
+      <div className={`jlpt-result ${isPassed ? "jlpt-result--pass" : ""} ${isPerfect ? "jlpt-result--perfect" : ""} relative mt-8 overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-8 text-center shadow-[0_18px_50px_rgba(0,0,0,0.35)]`} style={{ backgroundImage: "linear-gradient(160deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 45%, rgb(var(--fp-card-deep)))" }}>
         <Trophy
-          className="mx-auto text-[#B8860B] mb-4"
+          className="jlpt-result__trophy mx-auto text-[rgb(var(--fp-gold))] mb-4"
           size={64}
         />
 
-        <h3 className="text-3xl font-bold text-[#EAE6DD] mb-2">
+        <h3 className="text-3xl font-bold text-[rgb(var(--fp-text))] mb-2">
           Ujian Selesai!
         </h3>
 
-        <p className="text-[#A3A099] mb-8">
+        <p className="text-[rgb(var(--fp-muted))] mb-8">
           Berikut adalah rincian skor kamu untuk {testSet.title}.
         </p>
 
-        <div className="bg-[#262523] border border-[#B8860B]/30 rounded-2xl p-6 mb-8 max-w-md mx-auto relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-24 h-24 bg-[#B8860B]/10 rounded-full blur-2xl -mr-5 -mt-5"></div>
+        <div className="bg-[rgb(var(--fp-card-raised))] border border-[rgb(var(--fp-gold)/0.3)] rounded-2xl p-6 mb-8 max-w-md mx-auto relative overflow-hidden">
+          {isPassed && (
+            <div className="pointer-events-none absolute bottom-3 right-3 z-10 rotate-[-14deg] rounded-full border-[3px] border-[rgb(var(--fp-accent)/0.75)] bg-[rgb(var(--fp-accent)/0.5)] px-3 py-2 text-center text-[rgb(var(--fp-accent)/0.85)] shadow-sm motion-reduce:rotate-0 animate-in fade-in zoom-in-95">
+              <span className="block font-mincho text-2xl font-black leading-none">
+                合格
+              </span>
+              <span className="block text-[9px] font-bold tracking-[0.2em]">
+                LULUS
+              </span>
+            </div>
+          )}
+          <div className="absolute top-0 right-0 w-24 h-24 bg-[rgb(var(--fp-gold)/0.1)] rounded-full blur-2xl -mr-5 -mt-5"></div>
 
-          <p className="text-sm font-bold text-[#B8860B] uppercase tracking-wider mb-2">
+          <p className="text-sm font-bold text-[rgb(var(--fp-gold))] uppercase tracking-wider mb-2">
             Akurasi Jawaban Latihan
           </p>
 
           <div className="flex items-end justify-center gap-1">
-            <span className="text-6xl font-black text-[#EAE6DD]">
+            <span className="text-6xl font-black text-[rgb(var(--fp-text))]">
               {totalScorePercent}
             </span>
 
-            <span className="text-2xl font-bold text-[#A3A099] mb-2">
+            <span className="text-2xl font-bold text-[rgb(var(--fp-muted))] mb-2">
               %
             </span>
           </div>
 
-          <p className="text-sm text-[#A3A099] mt-2">
+          <p className="text-sm text-[rgb(var(--fp-muted))] mt-2">
             {totalCorrect} Benar dari {totalQuestions} Soal
           </p>
-          <p className="mt-2 text-xs text-[#A3A099]">
+          <p className="mt-2 text-xs text-[rgb(var(--fp-muted))]">
             Persentase ini adalah hitungan benar Fude, bukan skor skala resmi JLPT.
           </p>
 
           {isPerfect && (
-            <div className="mt-5 inline-flex items-center gap-2 bg-[#B8860B]/15 border border-[#B8860B]/40 text-[#D9AD42] px-4 py-2 rounded-full text-sm font-bold">
+            <div className="mt-5 inline-flex items-center gap-2 bg-[rgb(var(--fp-gold)/0.15)] border border-[rgb(var(--fp-gold)/0.4)] text-[rgb(var(--fp-gold-bright))] px-4 py-2 rounded-full text-sm font-bold">
               <CheckCircle2 size={17} />
               Selesai Sempurna
             </div>
           )}
 
+          {isPassed && !isPerfect && (
+            <div className="mt-5 inline-flex items-center gap-2 bg-[rgb(var(--fp-accent)/0.1)] border border-[rgb(var(--fp-accent)/0.3)] text-[rgb(var(--fp-accent))] px-4 py-2 rounded-full text-sm font-bold">
+              <CheckCircle2 size={17} />
+              Lulus (skor {totalScorePercent}%)
+            </div>
+          )}
+
+          {!isPassed && (
+            <div className="mt-5 inline-flex items-center gap-2 bg-[rgb(var(--fp-track))] border border-[rgb(var(--fp-gold-dark))] text-[rgb(var(--fp-muted))] px-4 py-2 rounded-full text-sm font-bold">
+              <XCircle size={17} />
+              Belum lulus (minimal 60%)
+            </div>
+          )}
+
           {isPerfect && (
-            <p className="text-xs text-[#A3A099] mt-3">
+            <p className="text-xs text-[rgb(var(--fp-muted))] mt-3">
               Kamu mendapatkan 100 token. Set ini sudah terkunci
               dan tidak dapat diulang.
             </p>
           )}
         </div>
 
-        <div className="space-y-3 mb-8 text-left max-w-md mx-auto">
-          {SECTIONS.map((section) => {
+        <div className="jlpt-result__sections space-y-3 mb-8 text-left max-w-md mx-auto">
+          {SECTIONS.map((section, sectionIndex) => {
             const questions =
               testSet.sections?.[section.id] || [];
 
@@ -1137,42 +1217,51 @@ export default function JLPTQuiz({
             return (
               <div
                 key={section.id}
-                className="bg-[#1A1918] border border-[#33312E] p-4 rounded-xl flex justify-between items-center"
+                style={{ "--i": sectionIndex } as CSSProperties}
+                className="jlpt-result-section rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised)/0.6)] p-4"
               >
-                <div>
-                  <p className="font-bold text-sm text-[#EAE6DD]">
-                    {section.label}
-                  </p>
+                <div className="flex items-center justify-between gap-3">
+                  <div className="min-w-0">
+                    <p className="truncate text-sm font-bold text-[rgb(var(--fp-text))]">
+                      {section.label}
+                    </p>
 
-                  <p className="text-xs text-[#A3A099]">
-                    {questions.length} Soal
-                  </p>
+                    <p className="text-xs text-[rgb(var(--fp-muted))]">
+                      {questions.length} Soal
+                    </p>
+                  </div>
+
+                  <div className="shrink-0 text-right">
+                    <p
+                      className={`text-lg font-black tabular-nums ${
+                        scorePercent >= 60
+                          ? "text-[rgb(var(--fp-success))]"
+                          : "text-[rgb(var(--fp-accent))]"
+                      }`}
+                    >
+                      {scorePercent}%
+                    </p>
+
+                    <p className="text-xs text-[rgb(var(--fp-muted))]">
+                      {correct} Benar
+                    </p>
+                  </div>
                 </div>
-
-                <div className="text-right">
-                  <p
-                    className={`font-bold text-lg ${
-                      scorePercent >= 60
-                        ? "text-green-500"
-                        : "text-red-500"
-                    }`}
-                  >
-                    {scorePercent}%
-                  </p>
-
-                  <p className="text-xs text-[#A3A099]">
-                    {correct} Benar
-                  </p>
+                <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-[rgb(var(--fp-track))]">
+                  <div
+                    className={`jlpt-result-section__fill h-full rounded-full ${scorePercent >= 60 ? "bg-[rgb(var(--fp-success))]" : "bg-[rgb(var(--fp-accent))]"}`}
+                    style={{ width: `${scorePercent}%` }}
+                  />
                 </div>
               </div>
             );
           })}
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+        <div className="mx-auto flex max-w-md flex-col gap-3 sm:flex-row">
           <button
             onClick={() => setShowReview(true)}
-            className="flex-1 bg-[#B8860B] text-white font-bold py-3 rounded-xl hover:bg-[#9a7009] transition-colors flex items-center justify-center gap-2"
+            className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[rgb(var(--fp-gold-soft))] to-[rgb(var(--fp-gold))] py-3 font-bold text-[rgb(var(--fp-bg))] shadow-[0_8px_22px_-8px_rgb(var(--fp-gold)/0.6)] transition-all"
           >
             <BookOpen size={18} />
             Lihat Pembahasan
@@ -1181,25 +1270,19 @@ export default function JLPTQuiz({
           {!isPerfect ? (
             <button
               onClick={handleReset}
-              className="flex-1 bg-[#33312E] text-white font-bold py-3 rounded-xl hover:bg-[#444] transition-colors flex items-center justify-center gap-2"
+              className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] py-3 font-bold text-[rgb(var(--fp-text))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
             >
               <RotateCcw size={18} />
               Ulangi Ujian
             </button>
           ) : (
-            <div className="flex-1 bg-[#262523] border border-[#B8860B]/30 text-[#B8860B] font-bold py-3 rounded-xl flex items-center justify-center gap-2">
+            <div className="flex-1 bg-[rgb(var(--fp-card-raised))] border border-[rgb(var(--fp-gold)/0.3)] text-[rgb(var(--fp-gold))] font-bold py-3 rounded-xl flex items-center justify-center gap-2">
               <CheckCircle2 size={18} />
               Set Terkunci
             </div>
           )}
         </div>
 
-        <button
-          onClick={onBack}
-          className="fude-inline-back mt-4 text-sm font-bold text-[#A3A099] hover:text-[#EAE6DD]"
-        >
-          Kembali ke Daftar Set
-        </button>
       </div>
     );
   }
@@ -1209,21 +1292,21 @@ export default function JLPTQuiz({
   // ==========================================
   if (isFinished && showReview) {
     return (
-      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-6 md:p-8 shadow-xl mt-4 animate-in slide-in-from-bottom-8">
-        <div className="flex items-center gap-3 border-b border-[#33312E] pb-4 mb-6">
+      <div className="relative mt-4 overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-6 shadow-[0_18px_50px_rgba(0,0,0,0.35)] animate-in slide-in-from-bottom-8 md:p-8" style={{ backgroundImage: "linear-gradient(160deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 45%, rgb(var(--fp-card-deep)))" }}>
+        <div className="flex items-center gap-3 border-b border-[rgb(var(--fp-line)/0.10)] pb-4 mb-6">
           <button
             onClick={() => setShowReview(false)}
-            className="p-2 bg-[#262523] rounded-full hover:text-white transition-colors"
+            className="p-2 bg-[rgb(var(--fp-card-raised))] rounded-full hover:text-white transition-colors"
           >
             <ArrowLeft size={20} />
           </button>
 
           <div>
-            <h3 className="text-xl font-bold text-[#EAE6DD]">
+            <h3 className="text-xl font-bold text-[rgb(var(--fp-text))]">
               Pembahasan Jawaban
             </h3>
 
-            <p className="text-xs text-[#A3A099]">
+            <p className="text-xs text-[rgb(var(--fp-muted))]">
               {testSet.title}
             </p>
           </div>
@@ -1241,7 +1324,7 @@ export default function JLPTQuiz({
 
             return (
               <div key={section.id} className="space-y-4">
-                <h4 className="font-bold text-lg text-[#EAE6DD] border-l-4 border-[#C93438] pl-3 py-1 bg-[#C93438]/5">
+                <h4 className="rounded-r-xl border-l-4 border-[rgb(var(--fp-gold))] bg-[rgb(var(--fp-gold)/0.1)] py-2 pl-3 pr-3 text-lg font-bold text-[rgb(var(--fp-gold-bright))]">
                   {section.label}
                 </h4>
 
@@ -1264,41 +1347,43 @@ export default function JLPTQuiz({
                   return (
                     <div
                       key={index}
-                      className={`p-4 rounded-xl border ${
+                      className={`jlpt-review-card rounded-2xl border p-4 ${
+                        isCorrect ? "is-correct" : "is-wrong"
+                      } ${
                         isCorrect
-                          ? "border-green-900/50 bg-green-900/10"
-                          : "border-red-900/50 bg-red-900/10"
+                          ? "border-[rgb(var(--fp-success-border)/0.5)] bg-[rgb(var(--fp-success-card)/0.6)]"
+                          : "border-[rgb(var(--fp-accent)/0.35)] bg-[rgb(var(--fp-accent)/0.07)]"
                       }`}
                     >
                       <div className="flex items-start gap-3">
                         <div className="mt-1 shrink-0">
                           {isCorrect ? (
                             <CheckCircle2
-                              className="text-green-500"
+                              className="text-[rgb(var(--fp-success))]"
                               size={20}
                             />
                           ) : (
                             <XCircle
-                              className="text-red-500"
+                              className="text-[rgb(var(--fp-accent))]"
                               size={20}
                             />
                           )}
                         </div>
 
                         <div className="flex-1">
-                          <p className="text-xs font-bold text-[#A3A099] mb-2">
+                          <p className="text-xs font-bold text-[rgb(var(--fp-muted))] mb-2">
                             SOAL {index + 1}
                           </p>
 
                           {(question.mondai || question.instruction) && (
-                            <div className="mb-3 rounded-lg border border-[#33312E] bg-[#121110]/50 px-3 py-2">
+                            <div className="mb-3 rounded-lg border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.5)] px-3 py-2">
                               <div className="flex items-start gap-3">
                                 {question.mondai && (
                                   <JapaneseReading
                                     showKana={false}
                                     showRomaji={false}
                                     html={question.mondai}
-                                    contentClassName="shrink-0 text-[11px] font-bold text-[#D9AD42] font-mincho"
+                                    contentClassName="shrink-0 text-[11px] font-bold text-[rgb(var(--fp-gold-bright))] font-mincho"
                                   />
                                 )}
                                 {question.instruction && (
@@ -1307,7 +1392,7 @@ export default function JLPTQuiz({
                                       showKana={false}
                                       showRomaji={false}
                                       html={question.instruction}
-                                      contentClassName="text-xs leading-[1.8] text-[#CFC8BC] font-mincho"
+                                      contentClassName="text-xs leading-[1.8] text-[rgb(var(--fp-muted))] font-mincho"
                                     />
                                   </div>
                                 )}
@@ -1316,32 +1401,32 @@ export default function JLPTQuiz({
                           )}
 
                           {question.passage && (
-                            <div className="bg-[#121110]/50 border-l-4 border-[#33312E] rounded-r-lg mb-3">
+                            <div className="bg-[rgb(var(--fp-bg)/0.5)] border-l-4 border-[rgb(var(--fp-line)/0.10)] rounded-r-lg mb-3">
                               <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
                                 html={question.passage}
-                                contentClassName="p-4 max-h-[200px] overflow-y-auto text-sm text-[#EAE6DD] leading-relaxed font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B] text-left"
-                                kanaClassName="px-4 pb-2 font-mincho text-sm text-[#D6AD4F]"
-                                romajiClassName="px-4 pb-3 text-xs italic text-[#A9A398]"
+                                contentClassName="p-4 max-h-[200px] overflow-y-auto text-sm text-[rgb(var(--fp-text))] leading-relaxed font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))] text-left"
+                                kanaClassName="px-4 pb-2 font-mincho text-sm text-[rgb(var(--fp-gold-bright))]"
+                                romajiClassName="px-4 pb-3 text-xs italic text-[rgb(var(--fp-muted))]"
                               />
                             </div>
                           )}
 
                           <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
                             html={question.question}
-                            contentClassName="text-[#EAE6DD] font-mincho mb-4 text-lg [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
-                            kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
-                            romajiClassName="mt-1 text-xs italic text-[#A9A398]"
+                            contentClassName="text-[rgb(var(--fp-text))] font-mincho mb-4 text-lg [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
+                            kanaClassName="mt-1 font-mincho text-sm text-[rgb(var(--fp-gold-bright))]"
+                            romajiClassName="mt-1 text-xs italic text-[rgb(var(--fp-muted))]"
                           />
 
                           {section.id === "listening" && question.dialogue && question.dialogue.length > 0 && (
-                            <div className="mb-4 rounded-lg border border-[#33312E] bg-[#121110]/50 p-3">
-                              <p className="mb-2 text-xs font-bold text-[#B8860B">
+                            <div className="mb-4 rounded-lg border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.5)] p-3">
+                              <p className="mb-2 text-xs font-bold text-[rgb(var(--fp-gold))]">
                                 TRANSKRIP AUDIO
                               </p>
                               <div className="space-y-2">
                                 {question.dialogue.map((line, lineIndex) => (
-                                  <p key={lineIndex} className="text-sm leading-relaxed text-[#D8D2C7]">
-                                    <span className="mr-2 font-bold text-[#D9AD42]">
+                                  <p key={lineIndex} className="text-sm leading-relaxed text-[rgb(var(--fp-text))]">
+                                    <span className="mr-2 font-bold text-[rgb(var(--fp-gold-bright))]">
                                       {line.speaker === "male" || line.speaker === "man" || line.speaker === "Pria"
                                         ? "Pria:"
                                         : line.speaker === "female" || line.speaker === "woman" || line.speaker === "Wanita"
@@ -1351,28 +1436,28 @@ export default function JLPTQuiz({
                                     <JapaneseReading showKana={false} showRomaji={false}
                                       html={line.jp}
                                       allowIndexFallback
-                                      contentClassName="inline font-mincho text-sm [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
-                                      kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]"
-                                      romajiClassName="mt-1 text-[10px] italic text-[#A9A398]"
+                                      contentClassName="inline font-mincho text-sm [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
+                                      kanaClassName="mt-1 font-mincho text-xs text-[rgb(var(--fp-gold-bright))]"
+                                      romajiClassName="mt-1 text-[10px] italic text-[rgb(var(--fp-muted))]"
                                     />
                                   </p>
                                 ))}
                               </div>
                               {question.spokenOptions && (
-                                <div className="mt-3 border-t border-[#33312E] pt-3">
-                                  <p className="mb-2 text-[11px] font-bold text-[#A3A099]">
+                                <div className="mt-3 border-t border-[rgb(var(--fp-line)/0.10)] pt-3">
+                                  <p className="mb-2 text-[11px] font-bold text-[rgb(var(--fp-muted))]">
                                     PILIHAN YANG DIBACAKAN
                                   </p>
                                   <div className="space-y-1">
                                     {reviewOptions.map((option, optionIndex) => (
-                                      <p key={optionIndex} className={optionIndex === question.answer ? "text-sm leading-relaxed font-bold text-green-400" : "text-sm leading-relaxed text-[#D8D2C7]"}>
-                                        <span className="mr-2 font-bold text-[#D9AD42]">{optionIndex + 1}.</span>
+                                      <p key={optionIndex} className={optionIndex === question.answer ? "text-sm leading-relaxed font-bold text-[rgb(var(--fp-success))]" : "text-sm leading-relaxed text-[rgb(var(--fp-text))]"}>
+                                        <span className="mr-2 font-bold text-[rgb(var(--fp-gold-bright))]">{optionIndex + 1}.</span>
                                         <JapaneseReading showKana={false} showRomaji={false}
                                           html={option}
                                           allowIndexFallback
-                                          contentClassName="inline font-mincho text-sm [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
-                                          kanaClassName="mt-1 font-mincho text-xs text-[#D6AD4F]"
-                                          romajiClassName="mt-1 text-[10px] italic text-[#A9A398]"
+                                          contentClassName="inline font-mincho text-sm [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
+                                          kanaClassName="mt-1 font-mincho text-xs text-[rgb(var(--fp-gold-bright))]"
+                                          romajiClassName="mt-1 text-[10px] italic text-[rgb(var(--fp-muted))]"
                                         />
                                       </p>
                                     ))}
@@ -1382,40 +1467,40 @@ export default function JLPTQuiz({
                             </div>
                           )}
                           <div className="space-y-1 text-sm mb-4">
-                            <p className="text-[#A3A099]">
+                            <p className="text-[rgb(var(--fp-muted))]">
                               Jawaban kamu:{" "}
-                              <span className={isUnanswered ? "text-yellow-500" : isCorrect ? "text-green-500 font-bold" : "text-red-500 font-bold"}>
+                              <span className={isUnanswered ? "text-[rgb(var(--fp-gold-bright))]" : isCorrect ? "font-bold text-[rgb(var(--fp-success))]" : "font-bold text-[rgb(var(--fp-accent))]"}>
                                 {isUnanswered ? "Tidak dijawab" : question.type === "sentence-composition" ? (
                               <span className="inline-flex items-center gap-2">
-                                <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-md bg-[#B8860B]/15 px-1.5 text-xs font-bold text-[#D9AD42]">
+                                <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-md bg-[rgb(var(--fp-gold)/0.15)] px-1.5 text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
                                   {userAnswer + 1}
                                 </span>
-                                <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
+                                <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[rgb(var(--fp-gold-bright))]" romajiClassName="text-[10px] italic text-[rgb(var(--fp-muted))]" />
                               </span>
-                            ) : <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />}
+                            ) : <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[userAnswer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[rgb(var(--fp-gold-bright))]" romajiClassName="text-[10px] italic text-[rgb(var(--fp-muted))]" />}
                               </span>
                             </p>
 
                             {!isCorrect && (
-                              <p className="text-[#A3A099]">
+                              <p className="text-[rgb(var(--fp-muted))]">
                                 Jawaban benar:{" "}
                                 <span className="text-green-500 font-bold">
                                   {question.type === "sentence-composition" && (
                                     <span className="mr-2 text-xs">Nomor {question.answer + 1}:</span>
                                   )}
-                                  <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[question.answer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[#D6AD4F]" romajiClassName="text-[10px] italic text-[#A9A398]" />
+                                  <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[question.answer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[rgb(var(--fp-gold-bright))]" romajiClassName="text-[10px] italic text-[rgb(var(--fp-muted))]" />
                                 </span>
                               </p>
                             )}
                           </div>
 
-                          <div className="bg-[#121110]/50 p-3 rounded-lg border border-[#33312E]/50">
-                            <p className="text-xs font-bold text-[#B8860B] mb-1">
+                          <div className="bg-[rgb(var(--fp-bg)/0.5)] p-3 rounded-lg border border-[rgb(var(--fp-line)/0.3)]">
+                            <p className="text-xs font-bold text-[rgb(var(--fp-gold))] mb-1">
                               PENJELASAN
                             </p>
 
                             {question.type === "sentence-composition" && question.correctOrder && (
-                              <p className="mb-2 text-xs font-bold text-[#D9AD42]">
+                              <p className="mb-2 text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
                                 Urutan lengkap: {question.correctOrder.join(" → ")}
                               </p>
                             )}
@@ -1423,9 +1508,9 @@ export default function JLPTQuiz({
                             <JapaneseReading showKana={false} showRomaji={false}
                               html={question.explanation}
                               allowIndexFallback
-                              contentClassName="text-sm text-[#A3A099] leading-relaxed"
-                              kanaClassName="mt-2 font-mincho text-sm text-[#D6AD4F]"
-                              romajiClassName="mt-1 text-xs italic text-[#A9A398]"
+                              contentClassName="text-sm text-[rgb(var(--fp-muted))] leading-relaxed"
+                              kanaClassName="mt-2 font-mincho text-sm text-[rgb(var(--fp-gold-bright))]"
+                              romajiClassName="mt-1 text-xs italic text-[rgb(var(--fp-muted))]"
                             />
                           </div>
                         </div>
@@ -1438,11 +1523,11 @@ export default function JLPTQuiz({
           })}
         </div>
 
-        <div className="mt-6 pt-4 border-t border-[#33312E] flex flex-wrap justify-end gap-3">
+        <div className="mt-6 flex flex-wrap justify-end gap-3 border-t border-[rgb(var(--fp-line)/0.10)] pt-4">
           {!isPerfect && (
             <button
               onClick={handleReset}
-              className="bg-[#33312E] text-white font-bold py-2 px-6 rounded-xl hover:bg-[#444] transition-colors flex items-center gap-2"
+              className="flex items-center gap-2 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] px-6 py-2 font-bold text-[rgb(var(--fp-text))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
             >
               <RotateCcw size={16} />
               Ulangi Ujian
@@ -1451,7 +1536,7 @@ export default function JLPTQuiz({
 
           <button
             onClick={() => setShowReview(false)}
-            className="bg-[#B8860B] text-white font-bold py-2 px-6 rounded-xl hover:bg-[#9a7009] transition-colors"
+            className="rounded-xl bg-gradient-to-r from-[rgb(var(--fp-gold-soft))] to-[rgb(var(--fp-gold))] px-6 py-2 font-bold text-[rgb(var(--fp-bg))] shadow-[0_8px_22px_-8px_rgb(var(--fp-gold)/0.6)] transition-all"
           >
             Kembali ke Skor
           </button>
@@ -1500,22 +1585,6 @@ export default function JLPTQuiz({
 
   return (
     <>
-      <div className="pointer-events-none fixed left-5 top-5 z-[55] hidden md:block md:left-[18rem] md:top-6">
-        <button
-          type="button"
-          onClick={() => {
-            saveProgress(activeSection, currentIndex);
-            onBack();
-          }}
-          className="fude-back-action fude-mobile-back-link pointer-events-auto"
-          aria-label="Kembali ke daftar set"
-          title="Kembali ke daftar set"
-        >
-          <ArrowLeft size={14} className="fude-back-action-icon" />
-          Kembali
-        </button>
-      </div>
-
       {storageError && (
         <div
           role="alert"
@@ -1527,24 +1596,29 @@ export default function JLPTQuiz({
 
       {currentQ && (
         <div className="sticky top-[4.5rem] z-[54] -mx-4 mb-3 px-4 md:hidden">
-          <div className="rounded-2xl border border-[#49302D]/90 bg-[#171312]/95 px-3 py-2.5 shadow-[0_10px_28px_rgba(0,0,0,0.4)] backdrop-blur-xl">
+          <div className="rounded-2xl border border-[rgb(var(--fp-gold-dark)/0.6)] bg-[rgb(var(--fp-card)/0.94)] px-3 py-2.5 shadow-[0_10px_28px_rgba(0,0,0,0.4)] backdrop-blur-xl">
             <div className="flex items-center gap-2.5">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.12)] font-mincho text-base font-black text-[rgb(var(--fp-gold-bright))]" aria-hidden="true">
+                問
+              </div>
               <div className="min-w-0 flex-1">
-                <p className="truncate text-[9px] font-bold uppercase tracking-[0.12em] text-[#A3A099]">
+                <p className="truncate text-[9px] font-bold uppercase tracking-[0.12em] text-[rgb(var(--fp-muted))]">
                   {testSet.title}
                 </p>
-                <p className="mt-0.5 truncate text-[11px] font-semibold text-[#EAE6DD]">
+                <p className="mt-0.5 truncate text-[11px] font-semibold text-[rgb(var(--fp-text))]">
                   {SECTIONS.find((section) => section.id === activeSection)?.label ?? activeSection}
-                  <span className="px-1.5 text-[#746F65]">·</span>
+                  <span className="px-1.5 text-[rgb(var(--fp-dim))]">·</span>
                   {answeredInActiveSection}/{totalQuestionsInSection} dijawab
                 </p>
               </div>
 
               {isTimerEnabled && (
-                <div className={`inline-flex shrink-0 items-center gap-1 rounded-lg px-2 py-2 text-[11px] font-black tabular-nums ${
+                <div className={`jlpt-timer inline-flex shrink-0 items-center gap-1 rounded-lg px-2 py-2 text-[11px] font-black tabular-nums ${
                   isActiveBlockExpired
-                    ? "bg-red-500/15 text-red-300"
-                    : "bg-[#B8860B]/15 text-[#D9AD42]"
+                    ? "jlpt-timer--expired bg-red-500/15 text-red-300"
+                    : remainingSeconds !== null && remainingSeconds <= 60
+                      ? "jlpt-timer--warn"
+                      : "bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
                 }`}>
                   <Clock3 size={13} />
                   {isActiveBlockExpired
@@ -1560,7 +1634,7 @@ export default function JLPTQuiz({
                 onClick={() => setShowQuestionSheet(true)}
                 aria-label={`Buka navigasi soal, soal ${currentIndex + 1} dari ${totalQuestionsInSection}`}
                 aria-expanded={showQuestionSheet}
-                className="inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-lg border border-[#B8860B]/35 bg-[#B8860B]/10 px-2.5 text-[11px] font-bold text-[#E7D2A1] transition-colors hover:bg-[#B8860B]/20"
+                className="inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-lg border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-gold)/0.1)] px-2.5 text-[11px] font-bold text-[rgb(var(--fp-gold-pale))] transition-colors hover:bg-[rgb(var(--fp-gold)/0.2)]"
               >
                 <Grid3X3 size={14} />
                 {currentIndex + 1}/{totalQuestionsInSection}
@@ -1572,10 +1646,10 @@ export default function JLPTQuiz({
               aria-valuemin={0}
               aria-valuemax={100}
               aria-valuenow={activeSectionProgress}
-              className="mt-2 h-1 overflow-hidden rounded-full bg-[#33312E]"
+              className="mt-2 h-1 overflow-hidden rounded-full bg-[rgb(var(--fp-track))]"
             >
               <div
-                className="h-full rounded-full bg-[#B8860B] transition-all duration-300"
+                className="h-full rounded-full bg-[rgb(var(--fp-gold))] transition-all duration-300"
                 style={{ width: `${activeSectionProgress}%` }}
               />
             </div>
@@ -1595,16 +1669,16 @@ export default function JLPTQuiz({
             role="dialog"
             aria-modal="true"
             aria-labelledby="jlpt-question-sheet-title"
-            className="absolute inset-x-0 bottom-0 max-h-[68vh] overflow-y-auto rounded-t-3xl border border-[#5B4930]/70 bg-[#1A1918] px-4 pb-[calc(env(safe-area-inset-bottom)+1rem)] pt-3 shadow-[0_-18px_50px_rgba(0,0,0,0.55)]"
+            className="absolute inset-x-0 bottom-0 max-h-[68vh] overflow-y-auto rounded-t-3xl border border-[rgb(var(--fp-gold-dark)/0.7)] bg-[rgb(var(--fp-card-deep))] px-4 pb-[calc(env(safe-area-inset-bottom)+1rem)] pt-3 shadow-[0_-18px_50px_rgba(0,0,0,0.55)]"
             onClick={(event) => event.stopPropagation()}
           >
-            <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-[#625B50]" />
+            <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-[rgb(var(--fp-dim))]" />
             <div className="mb-4 flex items-center justify-between gap-3">
               <div>
-                <h3 id="jlpt-question-sheet-title" className="text-sm font-bold text-[#EAE6DD]">
+                <h3 id="jlpt-question-sheet-title" className="text-sm font-bold text-[rgb(var(--fp-text))]">
                   Navigasi nomor soal
                 </h3>
-                <p className="mt-1 text-[11px] text-[#A3A099]">
+                <p className="mt-1 text-[11px] text-[rgb(var(--fp-muted))]">
                   {answeredInActiveSection} dari {totalQuestionsInSection} soal dijawab
                 </p>
               </div>
@@ -1612,7 +1686,7 @@ export default function JLPTQuiz({
                 type="button"
                 onClick={() => setShowQuestionSheet(false)}
                 aria-label="Tutup"
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-[#33312E] bg-[#262523] text-[#C7C1B5] hover:text-white"
+                className="flex h-9 w-9 items-center justify-center rounded-full border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))] hover:text-white"
               >
                 <X size={17} />
               </button>
@@ -1640,8 +1714,8 @@ export default function JLPTQuiz({
                     aria-current={isActive ? "page" : undefined}
                     className={`shrink-0 rounded-lg border px-3 py-2 text-[10px] font-bold transition-colors ${
                       isActive
-                        ? "border-[#C93438] bg-[#C93438]/15 text-[#F0A0A2]"
-                        : "border-[#33312E] bg-[#262523] text-[#A3A099]"
+                        ? "border-[rgb(var(--fp-gold)/0.55)] bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
+                        : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))]"
                     } disabled:cursor-not-allowed disabled:opacity-40`}
                   >
                     {section.label} {sectionAnswered}/{sectionQuestions.length}
@@ -1669,10 +1743,10 @@ export default function JLPTQuiz({
                     disabled={isActiveBlockExpired}
                     className={`flex h-10 min-w-0 items-center justify-center rounded-lg border text-sm font-bold tabular-nums transition-colors ${
                       isCurrent
-                        ? "border-[#C93438] bg-[#C93438] text-white shadow-md shadow-[#C93438]/20"
+                        ? "border-[rgb(var(--fp-gold)/0.75)] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))] shadow-md shadow-[rgb(var(--fp-gold)/0.25)]"
                         : isQuestionAnswered
-                          ? "border-[#B8860B]/40 bg-[#B8860B]/10 text-[#D9AD42]"
-                          : "border-[#33312E] bg-[#262523] text-[#A3A099]"
+                          ? "border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.1)] text-[rgb(var(--fp-gold-bright))]"
+                          : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))]"
                     } disabled:cursor-not-allowed disabled:opacity-40`}
                   >
                     {index + 1}
@@ -1681,17 +1755,17 @@ export default function JLPTQuiz({
               })}
             </div>
 
-            <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 border-t border-[#33312E] pt-3 text-[10px] text-[#A3A099]">
+            <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 border-t border-[rgb(var(--fp-line)/0.10)] pt-3 text-[10px] text-[rgb(var(--fp-muted))]">
               <span className="inline-flex items-center gap-1.5">
-                <span className="h-2 w-2 rounded-sm bg-[#C93438]" />
+                <span className="h-2 w-2 rounded-sm bg-[rgb(var(--fp-accent))]" />
                 Soal aktif
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <span className="h-2 w-2 rounded-sm bg-[#B8860B]" />
+                <span className="h-2 w-2 rounded-sm bg-[rgb(var(--fp-gold))]" />
                 Sudah dijawab
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <span className="h-2 w-2 rounded-sm border border-[#777067] bg-[#262523]" />
+                <span className="h-2 w-2 rounded-sm border border-[rgb(var(--fp-dim))] bg-[rgb(var(--fp-card-raised))]" />
                 Belum dijawab
               </span>
             </div>
@@ -1699,35 +1773,43 @@ export default function JLPTQuiz({
         </div>
       )}
 
-      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-4 md:p-8 shadow-xl mt-4">
-        <div className="hidden items-center gap-3 border-b border-[#33312E] pb-4 mb-6 md:flex">
+      <div
+        className="relative mt-4 overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-4 shadow-[0_18px_50px_rgba(0,0,0,0.35)] md:p-8"
+        style={{
+          backgroundImage:
+            "linear-gradient(160deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 45%, rgb(var(--fp-card-deep)))",
+        }}
+      >
+        <div className="hidden items-center gap-3 border-b border-[rgb(var(--fp-line)/0.10)] pb-4 mb-6 md:flex">
           <div>
-            <h3 className="text-xl font-bold text-[#EAE6DD] leading-tight">
+            <h3 className="text-xl font-bold text-[rgb(var(--fp-text))] leading-tight">
               {testSet.title}
             </h3>
 
-            <p className="text-xs text-[#A3A099]">
+            <p className="text-xs text-[rgb(var(--fp-muted))]">
               Simulasi Ujian JLPT
             </p>
           </div>
         </div>
 
         {isTimerEnabled && (
-          <div className="mb-5 hidden flex-wrap items-center justify-between gap-3 rounded-xl border border-[#B8860B]/30 bg-[#B8860B]/5 p-4 md:flex">
+          <div className="mb-5 hidden flex-wrap items-center justify-between gap-3 rounded-xl border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.5)] p-4 md:flex">
             <div>
-              <p className="text-sm font-bold text-[#EAE6DD]">
+              <p className="text-sm font-bold text-[rgb(var(--fp-text))]">
                 {EXAM_BLOCK_CONFIG[activeExamBlock].label}
               </p>
-              <p className="mt-1 text-xs text-[#A3A099]">
+              <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
                 {activeExamBlock === "grammar-reading"
                   ? "Tata bahasa dan membaca memakai satu alokasi waktu gabungan."
                   : "Waktu sesi mulai berjalan saat bagian ini pertama kali dibuka."}
               </p>
             </div>
-            <span className={`rounded-lg px-3 py-2 text-sm font-black tabular-nums ${
+            <span className={`jlpt-timer rounded-lg px-3 py-2 text-sm font-black tabular-nums ${
               isActiveBlockExpired
-                ? "bg-red-500/10 text-red-300"
-                : "bg-[#B8860B]/15 text-[#D9AD42]"
+                ? "jlpt-timer--expired bg-red-500/10 text-red-300"
+                : remainingSeconds !== null && remainingSeconds <= 60
+                  ? "jlpt-timer--warn"
+                  : "bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
             }`}>
               {isActiveBlockExpired
                 ? "WAKTU HABIS"
@@ -1763,15 +1845,15 @@ export default function JLPTQuiz({
                     getExamBlockId(section.id) !== activeExamBlock)
                 }
                 aria-current={isActive ? "step" : undefined}
-                className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all ${
+                className={`flex items-center gap-2 rounded-xl border px-4 py-2 text-sm font-bold whitespace-nowrap transition-all ${
                   isActive
-                    ? "bg-[#C93438] text-white shadow-lg"
-                    : "bg-[#262523] border border-[#33312E] text-[#A3A099] hover:text-[#EAE6DD]"
+                    ? "border-[rgb(var(--fp-gold)/0.55)] bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))] shadow-[0_0_24px_rgb(var(--fp-gold)/0.12)]"
+                    : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))] hover:text-[rgb(var(--fp-text))]"
                 } disabled:cursor-not-allowed disabled:opacity-40`}
               >
                 <span>{section.label}</span>
                 <span className={`rounded-md px-1.5 py-0.5 text-[10px] leading-none ${
-                  isActive ? "bg-white/15 text-white" : "bg-[#121110] text-[#A3A099]"
+                  isActive ? "bg-[rgb(var(--fp-gold)/0.22)] text-[rgb(var(--fp-gold-pale))]" : "bg-[rgb(var(--fp-bg))] text-[rgb(var(--fp-muted))]"
                 }`}>
                   {sectionAnswered}/{sectionQuestions.length}
                 </span>
@@ -1780,10 +1862,10 @@ export default function JLPTQuiz({
           })}
         </div>
 
-        <div className="mb-6 hidden rounded-xl border border-[#33312E] bg-[#262523] p-4 md:block">
+        <div className="mb-6 hidden rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] p-4 md:block">
           <div className="mb-2 flex items-center justify-between gap-3 text-sm">
-            <span className="font-bold text-[#EAE6DD]">Progress keseluruhan</span>
-            <span className="shrink-0 font-bold tabular-nums text-[#D9AD42]">
+            <span className="font-bold text-[rgb(var(--fp-text))]">Progress keseluruhan</span>
+            <span className="shrink-0 font-bold tabular-nums text-[rgb(var(--fp-gold-bright))]">
               {answeredQuestions}/{totalQuestions} soal
             </span>
           </div>
@@ -1793,22 +1875,22 @@ export default function JLPTQuiz({
             aria-valuemin={0}
             aria-valuemax={totalQuestions}
             aria-valuenow={answeredQuestions}
-            className="h-2 overflow-hidden rounded-full bg-[#121110]"
+            className="h-2 overflow-hidden rounded-full bg-[rgb(var(--fp-bg))]"
           >
             <div
-              className="h-full rounded-full bg-[#B8860B] transition-all duration-300"
+              className="h-full rounded-full bg-[rgb(var(--fp-gold))] transition-all duration-300"
               style={{ width: `${overallProgress}%` }}
             />
           </div>
-          <p className="mt-2 text-xs text-[#A3A099]">
+          <p className="mt-2 text-xs text-[rgb(var(--fp-muted))]">
             {totalUnanswered} soal belum dijawab
           </p>
         </div>
 
-        <div className="mb-6 hidden rounded-xl border border-[#33312E] bg-[#1A1918] p-4 md:block">
+        <div className="mb-6 hidden rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-deep))] p-4 md:block">
           <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-            <span className="text-sm font-bold text-[#EAE6DD]">Navigasi nomor soal</span>
-            <span className="text-xs text-[#A3A099]">
+            <span className="text-sm font-bold text-[rgb(var(--fp-text))]">Navigasi nomor soal</span>
+            <span className="text-xs text-[rgb(var(--fp-muted))]">
               {currentQuestions.filter((_question, index) => userAnswers[activeSection]?.[index] !== undefined).length}/{totalQuestionsInSection} dijawab
             </span>
           </div>
@@ -1831,10 +1913,10 @@ export default function JLPTQuiz({
                   disabled={isActiveBlockExpired}
                   className={`flex h-10 min-w-0 items-center justify-center rounded-lg border text-sm font-bold tabular-nums transition-colors ${
                     isCurrent
-                      ? "border-[#C93438] bg-[#C93438] text-white shadow-md shadow-[#C93438]/20"
+                      ? "border-[rgb(var(--fp-gold)/0.75)] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))] shadow-md shadow-[rgb(var(--fp-gold)/0.25)]"
                       : isQuestionAnswered
-                        ? "border-[#B8860B]/40 bg-[#B8860B]/10 text-[#D9AD42] hover:bg-[#B8860B]/20"
-                        : "border-[#33312E] bg-[#262523] text-[#A3A099] hover:border-[#777067] hover:text-[#EAE6DD]"
+                        ? "border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.1)] text-[rgb(var(--fp-gold-bright))] hover:bg-[rgb(var(--fp-gold)/0.2)]"
+                        : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))] hover:border-[rgb(var(--fp-dim))] hover:text-[rgb(var(--fp-text))]"
                   } disabled:cursor-not-allowed disabled:opacity-40`}
                 >
                   {index + 1}
@@ -1842,13 +1924,13 @@ export default function JLPTQuiz({
               );
             })}
           </div>
-          <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-[#A3A099]">
+          <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-[rgb(var(--fp-muted))]">
             <span className="inline-flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-sm bg-[#B8860B]" />
+              <span className="h-2 w-2 rounded-sm bg-[rgb(var(--fp-gold))]" />
               Sudah dijawab
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-sm border border-[#777067] bg-[#262523]" />
+              <span className="h-2 w-2 rounded-sm border border-[rgb(var(--fp-dim))] bg-[rgb(var(--fp-card-raised))]" />
               Belum dijawab
             </span>
           </div>
@@ -1856,35 +1938,68 @@ export default function JLPTQuiz({
 
         {currentQ ? (
           <div className="flex-1 flex flex-col">
-            <div className="flex justify-between items-center mb-4">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs font-bold text-[#C93438] bg-[#C93438]/10 px-2 py-1 rounded-md uppercase tracking-wider">
+            <div className="mb-4 flex items-start justify-between gap-3">
+              <div className="flex min-w-0 flex-wrap items-center gap-2">
+                <span className="rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.12)] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[rgb(var(--fp-gold-bright))]">
                   {SECTIONS.find(
                     (section) => section.id === activeSection
                   )?.label}
                 </span>
                 {!isListeningExamItem && currentQ.itemType && getItemTypeLabel(currentQ.itemType) && (
-                  <span className="rounded-md border border-[#33312E] bg-[#262523] px-2 py-1 text-[11px] font-semibold text-[#D9AD42]">
+                  <span className="rounded-full border border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-card-raised))] px-2.5 py-1 text-[11px] font-semibold text-[rgb(var(--fp-muted))]">
                     {getItemTypeLabel(currentQ.itemType)}
                   </span>
                 )}
               </div>
 
-              <span className="text-xs font-bold text-[#A3A099]">
-                SOAL {currentIndex + 1} / {totalQuestionsInSection}
-              </span>
+              <div className="flex shrink-0 items-baseline gap-1">
+                <span className="font-mincho text-2xl font-black leading-none tabular-nums text-[rgb(var(--fp-gold-bright))]">
+                  {String(currentIndex + 1).padStart(2, "0")}
+                </span>
+                <span className="text-xs font-bold tabular-nums text-[rgb(var(--fp-muted))]">
+                  / {totalQuestionsInSection}
+                </span>
+              </div>
+            </div>
+
+            <div
+              role="progressbar"
+              aria-label="Progres soal bagian ini"
+              aria-valuemin={0}
+              aria-valuemax={totalQuestionsInSection}
+              aria-valuenow={currentIndex + 1}
+              className="mb-5 flex gap-1"
+            >
+              {currentQuestions.map((_question, index) => {
+                const isDone = userAnswers[activeSection]?.[index] !== undefined;
+                const isNow = index === currentIndex;
+                return (
+                  <span
+                    key={index}
+                    className={`h-1.5 flex-1 rounded-full transition-colors ${
+                      isNow
+                        ? "bg-[rgb(var(--fp-gold-bright))]"
+                        : isDone
+                          ? "bg-[rgb(var(--fp-gold)/0.7)]"
+                          : "bg-[rgb(var(--fp-track))]"
+                    }`}
+                  />
+                );
+              })}
             </div>
 
             {(currentQ.mondai || currentQ.instruction) && (
-              <div className="mb-5 rounded-xl border border-[#33312E] bg-[#191817] px-4 py-3">
-                <div className="flex items-start gap-3">
+              <div className="mb-5 rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-[rgb(var(--fp-card-raised)/0.7)] px-4 py-3">
+                <div className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:gap-3">
                   {currentQ.mondai && (
-                    <JapaneseReading
-                      showKana={false}
-                      showRomaji={false}
-                      html={currentQ.mondai}
-                      contentClassName="shrink-0 text-xs font-bold text-[#D9AD42] font-mincho"
-                    />
+                    <div className="w-fit shrink-0">
+                      <JapaneseReading
+                        showKana={false}
+                        showRomaji={false}
+                        html={currentQ.mondai}
+                        contentClassName="text-xs font-bold text-[rgb(var(--fp-gold-bright))] font-mincho"
+                      />
+                    </div>
                   )}
                   {currentQ.instruction && (
                     <div className="min-w-0 flex-1">
@@ -1892,7 +2007,7 @@ export default function JLPTQuiz({
                         showKana={false}
                         showRomaji={false}
                         html={currentQ.instruction}
-                        contentClassName="text-sm leading-[1.9] text-[#CFC8BC] font-mincho"
+                        contentClassName="block text-sm leading-[1.9] text-[rgb(var(--fp-muted))] font-mincho"
                       />
                     </div>
                   )}
@@ -1901,22 +2016,22 @@ export default function JLPTQuiz({
             )}
 
             {currentQ.passage && (
-              <div className="bg-[#1A1918] border-l-4 border-[#B8860B] rounded-r-xl mb-6 shadow-md">
+              <div className="bg-[rgb(var(--fp-card-deep))] border-l-4 border-[rgb(var(--fp-gold))] rounded-r-xl mb-6 shadow-md">
                 <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback
                   html={currentQ.passage}
-                  contentClassName="p-5 md:p-6 text-[#EAE6DD] text-base md:text-lg leading-[2] font-mincho [&_rt]:text-[0.55em] [&_rt]:text-[#B8860B] text-left"
-                  kanaClassName="px-5 md:px-6 pb-1 font-mincho text-sm md:text-base text-[#D6AD4F]"
-                  romajiClassName="px-5 md:px-6 pb-3 text-xs italic text-[#A9A398]"
+                  contentClassName="p-5 md:p-6 text-[rgb(var(--fp-text))] text-base md:text-lg leading-[2] font-mincho [&_rt]:text-[0.55em] [&_rt]:text-[rgb(var(--fp-gold))] text-left"
+                  kanaClassName="px-5 md:px-6 pb-1 font-mincho text-sm md:text-base text-[rgb(var(--fp-gold-bright))]"
+                  romajiClassName="px-5 md:px-6 pb-3 text-xs italic text-[rgb(var(--fp-muted))]"
                 />
               </div>
             )}
 
             {isListeningExamItem && (
-              <div className="mb-5 flex items-center justify-center gap-3 rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/5 px-4 py-3">
-                <span className="text-sm font-black text-[#D9AD42]">
+              <div className="mb-5 flex items-center justify-center gap-3 rounded-xl border border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.5)] px-4 py-3">
+                <span className="text-sm font-black text-[rgb(var(--fp-gold-bright))]">
                   問題{currentQ.listeningPart}
                 </span>
-                <span className="text-sm font-semibold text-[#C9C2B5]">
+                <span className="text-sm font-semibold text-[rgb(var(--fp-muted))]">
                   {currentQ.listeningPart === 1
                     ? "課題理解"
                     : currentQ.listeningPart === 2
@@ -1929,7 +2044,7 @@ export default function JLPTQuiz({
             )}
 
             {isListeningExamItem && currentQ.listeningPart === 3 && currentQ.illustration && (
-              <div className="mb-6 overflow-hidden rounded-xl border border-[#BDB8AE] bg-white p-3 shadow-inner">
+              <div className="mb-6 overflow-hidden rounded-xl border border-[rgb(var(--fp-muted))] bg-white p-3 shadow-inner">
                 <Image
                   src={currentQ.illustration.asset}
                   alt={currentQ.illustration.description}
@@ -1950,7 +2065,7 @@ export default function JLPTQuiz({
                       <p className="font-bold text-amber-200">
                         Audio belum tersedia
                       </p>
-                      <p className="mt-1 text-sm text-[#A3A099]">
+                      <p className="mt-1 text-sm text-[rgb(var(--fp-muted))]">
                         Bagian ini bisa dikerjakan setelah file audio dipublikasikan.
                       </p>
                     </div>
@@ -1975,23 +2090,39 @@ export default function JLPTQuiz({
             )}
 
             {currentQ.type === "sentence-composition" && (
-              <div className="mb-5 rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/5 p-4">
-                <p className="mb-1 text-xs font-bold tracking-wide text-[#D9AD42]">
+              <div className="mb-5 rounded-xl border border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.5)] p-4">
+                <p className="mb-1 text-xs font-bold tracking-wide text-[rgb(var(--fp-gold-bright))]">
                   文の組み立て · PENYUSUNAN KALIMAT
                 </p>
-                <p className="text-sm leading-relaxed text-[#C9C2B5]">
+                <p className="text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
                   Susun keempat potongan menjadi kalimat yang benar, lalu pilih nomor potongan yang berada di posisi ★.
                 </p>
               </div>
             )}
 
             {!isListeningExamItem && (
-              <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
-                html={currentQ.question}
-                contentClassName="text-xl md:text-2xl font-medium text-[#EAE6DD] mb-2 text-center leading-[2] font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
-                kanaClassName="mt-1 font-mincho text-sm md:text-base text-[#D6AD4F] text-center"
-                romajiClassName="mt-1 text-xs italic text-[#A9A398] text-center mb-6"
-              />
+              <div className="mb-5 rounded-2xl border border-[rgb(var(--fp-gold)/0.14)] bg-[rgb(var(--fp-bg)/0.4)] px-4 py-5 sm:py-6">
+                <p className="mb-2 text-center text-[10px] font-bold uppercase tracking-[0.22em] text-[rgb(var(--fp-muted))]">
+                  Pertanyaan
+                </p>
+                <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
+                  html={currentQ.question}
+                  contentClassName="text-xl md:text-2xl font-medium text-[rgb(var(--fp-text))] text-center leading-[2] font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
+                  kanaClassName="mt-1 font-mincho text-sm md:text-base text-[rgb(var(--fp-gold-bright))] text-center"
+                  romajiClassName="mt-1 text-xs italic text-[rgb(var(--fp-muted))] text-center"
+                />
+              </div>
+            )}
+
+            {!isListeningExamItem && currentQ.type !== "sentence-composition" && (
+              <div className="mb-2.5 flex items-center justify-between px-1 text-[11px] font-semibold text-[rgb(var(--fp-muted))]">
+                <span>Pilih satu jawaban</span>
+                {selectedAnswer !== undefined && selectedAnswer !== null && (
+                  <span className="jlpt-saved-chip inline-flex items-center gap-1 text-[rgb(var(--fp-gold-bright))]">
+                    <Check size={12} strokeWidth={3} /> Jawaban tersimpan
+                  </span>
+                )}
+              </div>
             )}
 
             {currentQ.type === "sentence-composition" ? (
@@ -2006,19 +2137,20 @@ export default function JLPTQuiz({
                       onClick={() => handleAnswer(index)}
                       disabled={audioUnavailable || isActiveBlockExpired || (isListeningAudioExamItem && !isListeningAudioReady)}
                       aria-label={`Pilih potongan nomor ${index + 1}`}
-                      className={`flex min-h-14 sm:min-h-[68px] w-full items-center gap-2 sm:gap-3 rounded-xl border px-3 py-3 sm:px-4 sm:py-4 text-left transition-all ${isSelected
-                        ? "border-[#C93438] bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20"
-                        : "border-[#33312E] bg-[#262523] text-[#EAE6DD] hover:border-[#C93438]"
+                      aria-pressed={isSelected}
+                      className={`jlpt-opt ${isSelected ? "is-selected" : ""} flex min-h-14 sm:min-h-[68px] w-full items-center gap-2 sm:gap-3 rounded-2xl border px-3 py-3 sm:px-4 sm:py-4 text-left transition-all ${isSelected
+                        ? "border-[rgb(var(--fp-gold)/0.75)] bg-[rgb(var(--fp-gold)/0.16)] text-[rgb(var(--fp-gold-pale))] shadow-[0_0_0_1px_rgb(var(--fp-gold)/0.35)]"
+                        : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised)/0.65)] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-gold)/0.5)]"
                       }`}
                     >
-                      <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-sm font-black ${isSelected ? "bg-white/15 text-white" : "bg-[#B8860B]/15 text-[#D9AD42]"}`}>
+                      <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border text-sm font-black ${isSelected ? "border-[rgb(var(--fp-gold)/0.7)] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))]" : "border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.08)] text-[rgb(var(--fp-gold-bright))]"}`}>
                         {index + 1}
                       </span>
                       <span className="min-w-0 flex-1">
                         <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
                           html={option}
-                          contentClassName="font-mincho text-base md:text-lg [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
-                          kanaClassName="mt-1 font-mincho text-sm text-[#F4DFA7]"
+                          contentClassName="font-mincho text-base md:text-lg [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
+                          kanaClassName="mt-1 font-mincho text-sm text-[rgb(var(--fp-gold-pale))]"
                           romajiClassName="mt-1 text-xs italic text-white/75"
                         />
                       </span>
@@ -2037,10 +2169,10 @@ export default function JLPTQuiz({
                       onClick={() => handleAnswer(index)}
                       disabled={audioUnavailable || isActiveBlockExpired || !isListeningAudioReady}
                       aria-label={`Pilih jawaban nomor ${index + 1}`}
-                      className={`flex min-h-16 sm:min-h-24 items-center justify-center rounded-xl border text-xl sm:text-2xl font-black transition-all ${
+                      className={`jlpt-opt ${isSelected ? "is-selected" : ""} flex min-h-16 sm:min-h-24 items-center justify-center rounded-xl border text-xl sm:text-2xl font-black transition-all ${
                         isSelected
-                          ? "border-[#C93438] bg-[#C93438] text-white shadow-lg shadow-[#C93438]/20"
-                          : "border-[#33312E] bg-[#262523] text-[#EAE6DD] hover:border-[#C93438]"
+                          ? "border-[rgb(var(--fp-accent))] bg-[rgb(var(--fp-accent))] text-white shadow-lg shadow-[rgb(var(--fp-accent)/0.2)]"
+                          : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-accent))]"
                       } disabled:cursor-not-allowed disabled:opacity-50`}
                     >
                       {index + 1}
@@ -2049,16 +2181,16 @@ export default function JLPTQuiz({
                 })}
               </div>
             ) : (
-              <div className="space-y-2 sm:space-y-3 mb-5 sm:mb-8">
+              <div className="mb-5 space-y-2.5 sm:mb-8 sm:space-y-3">
                 {currentQ.options.map((option, index) => {
                   const isSelected = selectedAnswer === index;
 
                   let buttonClass =
-                    "bg-[#262523] border-[#33312E] text-[#EAE6DD] hover:border-[#C93438]";
+                    "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised)/0.65)] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-gold)/0.5)] hover:bg-[rgb(var(--fp-card-raised))]";
 
                   if (isSelected) {
                     buttonClass =
-                      "bg-[#C93438] border-[#C93438] text-white shadow-lg shadow-[#C93438]/20";
+                      "border-[rgb(var(--fp-gold)/0.75)] bg-[rgb(var(--fp-gold)/0.16)] text-[rgb(var(--fp-gold-pale))] shadow-[0_0_0_1px_rgb(var(--fp-gold)/0.35),0_10px_30px_-10px_rgb(var(--fp-gold)/0.35)]";
                   }
 
                   return (
@@ -2066,26 +2198,43 @@ export default function JLPTQuiz({
                       key={index}
                       onClick={() => handleAnswer(index)}
                       disabled={audioUnavailable || isActiveBlockExpired || (isListeningAudioExamItem && !isListeningAudioReady)}
-                      className={`w-full min-h-12 text-left px-3 py-3 sm:px-5 sm:py-4 rounded-xl border transition-all text-base md:text-lg font-mincho [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B] ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
+                      aria-pressed={isSelected}
+                      className={`jlpt-opt ${isSelected ? "is-selected" : ""} group flex min-h-14 w-full items-center gap-3 rounded-2xl border px-3 py-3 text-left transition-all sm:px-4 sm:py-3.5 ${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
                     >
-                      <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
-                        html={option}
-                        contentClassName="font-mincho text-base md:text-lg [&_rt]:text-[0.5em] [&_rt]:text-[#B8860B]"
-                        kanaClassName="mt-1 font-mincho text-sm text-[#F4DFA7]"
-                        romajiClassName="mt-1 text-xs italic text-white/75"
-                      />
+                      <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border text-sm font-black tabular-nums transition-colors ${
+                        isSelected
+                          ? "border-[rgb(var(--fp-gold)/0.7)] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))]"
+                          : "border-[rgb(var(--fp-gold)/0.25)] bg-[rgb(var(--fp-gold)/0.08)] text-[rgb(var(--fp-gold-bright))]"
+                      }`} aria-hidden="true">
+                        {index + 1}
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
+                          html={option}
+                          contentClassName="font-mincho text-base md:text-lg [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
+                          kanaClassName="mt-1 font-mincho text-sm text-[rgb(var(--fp-gold-pale))]"
+                          romajiClassName="mt-1 text-xs italic text-[rgb(var(--fp-muted))]"
+                        />
+                      </span>
+                      <span className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border transition-colors ${
+                        isSelected
+                          ? "border-[rgb(var(--fp-gold-bright))] bg-[rgb(var(--fp-gold-bright))] text-[rgb(var(--fp-bg))]"
+                          : "border-[rgb(var(--fp-dim)/0.6)] text-transparent group-hover:border-[rgb(var(--fp-gold)/0.6)]"
+                      }`} aria-hidden="true">
+                        <Check size={12} strokeWidth={3.5} />
+                      </span>
                     </button>
                   );
                 })}
               </div>
             )}
 
-            <div className="mt-auto hidden pt-6 border-t border-[#33312E]/50 flex-col gap-3 sm:flex-row md:flex">
+            <div className="mt-auto hidden pt-6 border-t border-[rgb(var(--fp-line)/0.3)] flex-col gap-3 sm:flex-row md:flex">
               <button
                 type="button"
                 onClick={previousQuestion}
                 disabled={!hasPreviousQuestion() || isActiveBlockExpired}
-                className="flex items-center justify-center gap-2 rounded-xl border border-[#33312E] bg-[#262523] px-5 py-4 font-bold text-[#EAE6DD] transition-colors hover:border-[#777067] hover:bg-[#33312E] disabled:cursor-not-allowed disabled:opacity-40 sm:min-w-[190px]"
+                className="flex items-center justify-center gap-2 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] px-5 py-4 font-bold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-dim))] hover:bg-[rgb(var(--fp-track))] disabled:cursor-not-allowed disabled:opacity-40 sm:min-w-[190px]"
               >
                 <ChevronLeft size={18} />
                 Soal Sebelumnya
@@ -2096,8 +2245,8 @@ export default function JLPTQuiz({
                 disabled={!isActiveBlockExpired && (!isAnswered || audioUnavailable || !isListeningAudioReady)}
                 className={`flex-1 rounded-xl py-4 text-lg font-bold transition-all ${
                   isAnswered || isActiveBlockExpired
-                    ? "bg-[#B8860B] text-white hover:bg-[#9a7009] shadow-lg shadow-[#B8860B]/20"
-                    : "bg-[#33312E] text-[#A3A099] cursor-not-allowed"
+                    ? "bg-gradient-to-r from-[rgb(var(--fp-gold-soft))] to-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))] shadow-[0_8px_22px_-8px_rgb(var(--fp-gold)/0.6)]"
+                    : "cursor-not-allowed border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))]"
                 }`}
               >
                 {isActiveBlockExpired
@@ -2109,19 +2258,19 @@ export default function JLPTQuiz({
             </div>
           </div>
         ) : (
-          <div className="text-center text-[#A3A099] py-10">
+          <div className="text-center text-[rgb(var(--fp-muted))] py-10">
             Belum ada soal untuk section ini.
           </div>
         )}
       </div>
 
       {currentQ && (
-        <div className="mx-1 mt-4 mb-5 grid grid-cols-[auto,1fr] gap-2 rounded-2xl border border-[#49302D]/90 bg-[#171312]/95 p-2 md:hidden">
+        <div className="sticky bottom-3 z-[54] mx-1 mb-3 mt-4 grid grid-cols-[auto,1fr] gap-2 rounded-2xl border border-[rgb(var(--fp-gold-dark)/0.6)] bg-[rgb(var(--fp-card)/0.94)] p-2 shadow-[0_10px_30px_rgba(0,0,0,0.45)] backdrop-blur-xl md:hidden">
           <button
             type="button"
             onClick={previousQuestion}
             disabled={!hasPreviousQuestion() || isActiveBlockExpired}
-            className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl border border-[#33312E] bg-[#262523] px-3 text-xs font-bold text-[#EAE6DD] transition-colors hover:border-[#777067] disabled:cursor-not-allowed disabled:opacity-40"
+            className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] px-3 text-xs font-bold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-dim))] disabled:cursor-not-allowed disabled:opacity-40"
           >
             <ChevronLeft size={17} />
             Sebelumnya
@@ -2130,10 +2279,10 @@ export default function JLPTQuiz({
             type="button"
             onClick={handlePrimaryExamAction}
             disabled={!isActiveBlockExpired && (!isAnswered || audioUnavailable || !isListeningAudioReady)}
-            className={`inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl px-3 text-xs font-bold transition-all ${
+            className={`inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl px-3 text-sm font-bold transition-all ${
               isAnswered || isActiveBlockExpired
-                ? "bg-[#B8860B] text-white hover:bg-[#9a7009] shadow-lg shadow-[#B8860B]/20"
-                : "cursor-not-allowed bg-[#33312E] text-[#A3A099]"
+                ? "bg-gradient-to-r from-[rgb(var(--fp-gold-soft))] to-[rgb(var(--fp-gold))] text-[rgb(var(--fp-bg))] shadow-[0_8px_22px_-8px_rgb(var(--fp-gold)/0.6)]"
+                : "cursor-not-allowed border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))]"
             }`}
           >
             {isActiveBlockExpired
@@ -2150,37 +2299,37 @@ export default function JLPTQuiz({
       {showConfirm && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm animate-in fade-in duration-200">
           <div
-            className="bg-[#1A1918] border border-[#33312E] rounded-3xl w-full max-w-md shadow-2xl overflow-hidden p-6 md:p-8 animate-in zoom-in-95"
+            className="bg-[rgb(var(--fp-card-deep))] border border-[rgb(var(--fp-line)/0.10)] rounded-3xl w-full max-w-md shadow-2xl overflow-hidden p-6 md:p-8 animate-in zoom-in-95"
             onClick={(event) => event.stopPropagation()}
           >
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-[#C93438]/10 rounded-full flex items-center justify-center mx-auto mb-4 border border-[#C93438]/20">
+              <div className="w-16 h-16 bg-[rgb(var(--fp-accent)/0.1)] rounded-full flex items-center justify-center mx-auto mb-4 border border-[rgb(var(--fp-accent)/0.2)]">
                 <AlertTriangle
-                  className="text-[#C93438]"
+                  className="text-[rgb(var(--fp-accent))]"
                   size={32}
                 />
               </div>
 
-              <h3 className="text-2xl font-bold text-[#EAE6DD] mb-2">
+              <h3 className="text-2xl font-bold text-[rgb(var(--fp-text))] mb-2">
                 {isFinalTimedBlockExpired ? "Waktu Ujian Habis" : "Selesaikan Ujian?"}
               </h3>
 
               {isFinalTimedBlockExpired ? (
-                <p className="text-[#D9AD42] font-bold bg-[#B8860B]/10 p-3 rounded-lg text-sm border border-[#B8860B]/20">
+                <p className="text-[rgb(var(--fp-gold-bright))] font-bold bg-[rgb(var(--fp-gold)/0.1)] p-3 rounded-lg text-sm border border-[rgb(var(--fp-gold)/0.2)]">
                   Waktu seluruh sesi ujian sudah habis. Jawaban yang tersimpan akan dikumpulkan dan soal kosong dihitung salah.
                 </p>
               ) : totalQuestions === 0 ? (
-                <p className="text-[#C93438] font-bold bg-[#C93438]/10 p-3 rounded-lg text-sm border border-[#C93438]/20">
+                <p className="text-[rgb(var(--fp-accent))] font-bold bg-[rgb(var(--fp-accent)/0.1)] p-3 rounded-lg text-sm border border-[rgb(var(--fp-accent)/0.2)]">
                   Set ini belum memiliki soal. Ujian belum bisa diselesaikan.
                 </p>
               ) : totalUnanswered > 0 ? (
-                <p className="text-[#C93438] font-bold bg-[#C93438]/10 p-3 rounded-lg text-sm border border-[#C93438]/20">
+                <p className="text-[rgb(var(--fp-accent))] font-bold bg-[rgb(var(--fp-accent)/0.1)] p-3 rounded-lg text-sm border border-[rgb(var(--fp-accent)/0.2)]">
                   {isTimedExam
                     ? `Masih ada ${totalUnanswered} soal kosong. Jawaban kosong akan dihitung salah dalam hasil latihan.`
                     : `Perhatian: Masih ada ${totalUnanswered} soal yang belum kamu jawab!`}
                 </p>
               ) : (
-                <p className="text-[#A3A099] text-sm">
+                <p className="text-[rgb(var(--fp-muted))] text-sm">
                   Kamu sudah menjawab semua soal. Yakin ingin
                   menyelesaikan ujian dan melihat hasilnya?
                 </p>
@@ -2190,7 +2339,7 @@ export default function JLPTQuiz({
             <div className="flex gap-3">
               <button
                 onClick={() => setShowConfirm(false)}
-                className="flex-1 bg-[#33312E] text-[#EAE6DD] font-bold py-3 rounded-xl hover:bg-[#444] transition-colors"
+                className="flex-1 rounded-xl bg-[rgb(var(--fp-track))] py-3 font-bold text-[rgb(var(--fp-text))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
               >
                 Batal
               </button>

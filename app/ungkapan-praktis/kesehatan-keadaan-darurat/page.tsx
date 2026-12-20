@@ -13,8 +13,9 @@ import {
   Sparkles,
 } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
-import PracticalAudioButton from "@/components/PracticalAudioButton";
+import { Dialogue, PhraseCard } from "@/components/PracticalLessonParts";
 import practicalVocabData from "@/data/practical-vocab.json";
+import "../../profil/fude-profile-themes.css";
 
 type Phrase = {
   jp: string;
@@ -24,79 +25,9 @@ type Phrase = {
   tone?: string;
 };
 
-function PhraseCard({ phrase, audioSrc }: { phrase: Phrase; audioSrc: string }) {
-  return (
-    <div className="rounded-xl border border-[#33312E] bg-[#191817]/90 p-3 sm:p-4">
-      {phrase.tone && (
-        <p className="mb-2 text-[9px] font-bold uppercase tracking-[0.15em] text-[#B8860B]">
-          {phrase.tone}
-        </p>
-      )}
-      <div className="flex items-start gap-2">
-        <div className="min-w-0 flex-1">
-          <JapaneseReading
-            html={phrase.jp}
-            romaji={phrase.romaji}
-            translation={phrase.id}
-            contentClassName="font-mincho text-lg leading-[2.1] text-[#EAE6DD] sm:text-xl"
-            kanaClassName="mt-1 font-mincho text-sm text-[#D9B66D]"
-            romajiClassName="mt-1 text-xs italic text-[#A3A099]"
-            translationClassName="mt-2 text-sm leading-relaxed text-[#C5C0B7]"
-          />
-        </div>
-        <PracticalAudioButton src={audioSrc} label="Dengarkan" />
-      </div>
-      {phrase.note && (
-        <JapaneseReading
-          html={phrase.note}
-          showKana={false}
-          showRomaji={false}
-          showTranslation={false}
-          contentClassName="mt-3 border-t border-[#33312E] pt-2 text-xs leading-relaxed text-[#A3A099]"
-        />
-      )}
-    </div>
-  );
-}
 
 type DialogueLine = Phrase & { speaker: string };
 
-function Dialogue({ title, context, lines, audioPrefix }: { title: string; context: string; lines: DialogueLine[]; audioPrefix: string }) {
-  return (
-    <section className="rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 sm:p-5">
-      <div className="mb-4 flex items-start justify-between gap-3">
-        <div className="min-w-0">
-          <h3 className="font-bold text-[#EAE6DD]">{title}</h3>
-          <p className="mt-1 text-xs leading-relaxed text-[#A3A099]">{context}</p>
-        </div>
-        <PracticalAudioButton sources={lines.map((_, index) => `${audioPrefix}-${String(index + 1).padStart(2, "0")}.mp3`)} label="Putar semua" />
-      </div>
-      <div className="space-y-3">
-        {lines.map((line, index) => (
-          <div key={title + "-" + index} className="grid grid-cols-[74px_minmax(0,1fr)] gap-2 sm:grid-cols-[92px_minmax(0,1fr)] sm:gap-3">
-            <span className="pt-1 text-[10px] font-bold text-[#D9B66D] sm:text-xs" dangerouslySetInnerHTML={{ __html: line.speaker }} />
-            <div className="min-w-0 rounded-xl border border-[#33312E]/80 bg-[#121110]/70 p-3">
-              <div className="flex items-start gap-2">
-                <div className="min-w-0 flex-1">
-                  <JapaneseReading
-                    html={line.jp}
-                    romaji={line.romaji}
-                    translation={line.id}
-                    contentClassName="font-mincho text-base leading-[2] text-[#EAE6DD] sm:text-lg"
-                    kanaClassName="mt-1 font-mincho text-xs text-[#D9B66D]"
-                    romajiClassName="mt-1 text-[11px] italic text-[#A3A099]"
-                    translationClassName="mt-2 text-xs leading-relaxed text-[#A3A099]"
-                  />
-                </div>
-                <PracticalAudioButton src={`${audioPrefix}-${String(index + 1).padStart(2, "0")}.mp3`} label="Putar" />
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-  );
-}
 
 const phrases: { title: string; description: string; items: Phrase[] }[] = [
   {
@@ -296,31 +227,34 @@ export default function KesehatanKeadaanDaruratPage() {
   const currentSimulation = simulation[simulationStep];
 
   return (
-    <div className="mx-auto max-w-5xl space-y-7 pb-12">
-      <Link href="/ungkapan-praktis" className="inline-flex items-center gap-2 text-xs font-semibold text-[#A3A099] transition-colors hover:text-[#EAE6DD]">
+    <div className="fude-practical-page relative mx-auto max-w-5xl space-y-7 pb-12">
+      <Link href="/ungkapan-praktis" className="inline-flex items-center gap-2 text-xs font-semibold text-[rgb(var(--fp-muted))] transition-colors hover:text-[rgb(var(--fp-text))]">
         <ArrowLeft size={15} /> Kembali ke kategori
       </Link>
 
-      <header className="border-b border-[#33312E] pb-5">
-        <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#B8860B]">KATEGORI 06 · MATERI 1</p>
-        <h1 className="mt-2 text-2xl font-bold text-[#EAE6DD] sm:text-3xl">Kesehatan dan Keadaan Darurat</h1>
-        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#A3A099]">
+      <header className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7" style={{ backgroundImage: "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.16), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.09), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)" }}>
+        <span aria-hidden="true" className="pointer-events-none absolute -top-3 right-4 select-none font-serif text-[104px] leading-none text-[rgb(var(--fp-gold)/0.10)]">話</span>
+        <div className="relative">
+        <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[rgb(var(--fp-gold))]">KATEGORI 06 · MATERI 1</p>
+        <h1 className="mt-2 text-2xl font-bold text-[rgb(var(--fp-text))] sm:text-3xl">Kesehatan dan Keadaan Darurat</h1>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
           Pelajari cara mendaftar di klinik, menjelaskan keluhan, bertanya tentang obat,
           dan meminta bantuan dalam keadaan darurat di Jepang.
         </p>
         <div className="mt-4 flex flex-wrap gap-2 text-[10px] font-bold">
-          <span className="rounded-full border border-[#269B70]/30 bg-[#269B70]/10 px-3 py-1 text-[#66C49C]">Dasar · A1–A2</span>
-          <span className="rounded-full border border-[#33312E] bg-[#1E1D1B] px-3 py-1 text-[#A3A099]">3 dialog</span>
-          <span className="rounded-full border border-[#33312E] bg-[#1E1D1B] px-3 py-1 text-[#A3A099]">8 kosakata inti</span>
+          <span className="rounded-full border border-[rgb(var(--fp-success-border)/0.4)] bg-[#269B70]/10 px-3 py-1 text-[rgb(var(--fp-success))]">Dasar · A1–A2</span>
+          <span className="rounded-full border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] px-3 py-1 text-[rgb(var(--fp-muted))]">3 dialog</span>
+          <span className="rounded-full border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] px-3 py-1 text-[rgb(var(--fp-muted))]">8 kosakata inti</span>
         </div>
+              </div>
       </header>
 
-      <section className="rounded-2xl border border-[#B8860B]/25 bg-[#1E1D1B]/80 p-4 sm:p-5">
-        <div className="flex items-center gap-2 text-[#D9B66D]">
+      <section className="rounded-2xl border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
+        <div className="flex items-center gap-2 text-[rgb(var(--fp-gold-bright))]">
           <Sparkles size={17} />
           <h2 className="text-sm font-bold">Target belajar</h2>
         </div>
-        <p className="mt-2 text-sm leading-relaxed text-[#C5C0B7]">
+        <p className="mt-2 text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
           Setelah materi ini, kamu diharapkan bisa mendaftar di klinik, menjelaskan gejala sederhana,
           menyampaikan informasi alergi atau obat yang sedang digunakan, bertanya kepada apoteker,
           dan meminta bantuan darurat.
@@ -329,14 +263,14 @@ export default function KesehatanKeadaanDaruratPage() {
 
       <section className="space-y-4">
         <div>
-          <h2 className="text-xl font-bold text-[#EAE6DD]">Ungkapan penting</h2>
-          <p className="mt-1 text-xs text-[#A3A099]">Pelajari contoh kalimat dari sisi pasien, petugas medis, dan orang yang membantu.</p>
+          <h2 className="text-xl font-bold text-[rgb(var(--fp-text))]">Ungkapan penting</h2>
+          <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Pelajari contoh kalimat dari sisi pasien, petugas medis, dan orang yang membantu.</p>
         </div>
         {phrases.map((group, groupIndex) => (
           <div key={group.title} className="space-y-3">
             <div>
-              <h3 className="font-bold text-[#D9B66D]">{group.title}</h3>
-              <p className="mt-1 text-xs leading-relaxed text-[#A3A099]">{group.description}</p>
+              <h3 className="font-bold text-[rgb(var(--fp-gold-bright))]">{group.title}</h3>
+              <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">{group.description}</p>
             </div>
             <div className="grid gap-3 sm:grid-cols-2">
               {group.items.map((phrase, index) => (
@@ -349,41 +283,41 @@ export default function KesehatanKeadaanDaruratPage() {
 
       <section className="space-y-4">
         <div>
-          <h2 className="text-xl font-bold text-[#EAE6DD]">Contoh percakapan</h2>
-          <p className="mt-1 text-xs text-[#A3A099]">Tiga situasi: mendaftar di klinik, bertanya kepada apoteker, dan meminta bantuan darurat.</p>
+          <h2 className="text-xl font-bold text-[rgb(var(--fp-text))]">Contoh percakapan</h2>
+          <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Tiga situasi: mendaftar di klinik, bertanya kepada apoteker, dan meminta bantuan darurat.</p>
         </div>
         {dialogues.map((dialogue, dialogueIndex) => (
           <Dialogue key={dialogue.title} {...dialogue} audioPrefix={`/audio/praktis/${practicalCategory.id}-dialogue-${String(dialogueIndex + 1).padStart(2, "0")}`} />
         ))}
       </section>
 
-      <section className="rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 sm:p-5">
+      <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
         <div className="flex items-center gap-2">
-          <Lightbulb size={18} className="text-[#D9B66D]" />
-          <h2 className="text-lg font-bold text-[#EAE6DD]">Catatan saat mencari bantuan medis</h2>
+          <Lightbulb size={18} className="text-[rgb(var(--fp-gold-bright))]" />
+          <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Catatan saat mencari bantuan medis</h2>
         </div>
-        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[#C5C0B7] furigana-inline">
-          <li><span className="font-semibold text-[#EAE6DD]">Jelaskan keluhan dengan sederhana.</span> Sebutkan bagian tubuh yang terasa sakit, gejala yang dialami, dan sejak kapan. Jika sulit menjelaskan, tunjukkan catatan atau terjemahan tertulis.</li>
-          <li><span className="font-semibold text-[#EAE6DD]">Sampaikan informasi penting.</span> Beri tahu petugas medis tentang alergi dan obat yang sedang digunakan. Jangan menebak aturan obat; tanyakan langsung kepada dokter atau apoteker.</li>
-          <li><span className="font-semibold text-[#EAE6DD]">Pahami peran apoteker.</span> Apoteker dapat menjelaskan kegunaan dan aturan penggunaan obat yang diberikan. Tanyakan kembali jika ada bagian yang belum jelas.</li>
-          <li><span className="font-semibold text-[#EAE6DD]">Nomor darurat medis di Jepang.</span> Untuk keadaan medis darurat yang membutuhkan ambulans, hubungi 119. Saat menjelaskan keperluan, ungkapan <ruby>救急<rt>きゅうきゅう</rt></ruby>です berarti “ini keadaan darurat medis”. Nomor 119 juga digunakan untuk kebakaran. <a href="https://www.jnto.go.jp/emergency/index.html" target="_blank" rel="noreferrer" className="font-semibold text-[#D9B66D] underline underline-offset-2">Panduan resmi JNTO</a>.</li>
-          <li><span className="font-semibold text-[#EAE6DD]">Minta bantuan bahasa bila perlu.</span> Kamu dapat mengatakan <ruby>日本語<rt>にほんご</rt></ruby>があまり<ruby>話<rt>はな</rt></ruby>せません dan meminta lawan bicara berbicara lebih pelan. Ketersediaan dukungan bahasa bergantung pada fasilitas.</li>
+        <ul className="mt-3 space-y-3 text-sm leading-relaxed text-[rgb(var(--fp-muted))] furigana-inline">
+          <li><span className="font-semibold text-[rgb(var(--fp-text))]">Jelaskan keluhan dengan sederhana.</span> Sebutkan bagian tubuh yang terasa sakit, gejala yang dialami, dan sejak kapan. Jika sulit menjelaskan, tunjukkan catatan atau terjemahan tertulis.</li>
+          <li><span className="font-semibold text-[rgb(var(--fp-text))]">Sampaikan informasi penting.</span> Beri tahu petugas medis tentang alergi dan obat yang sedang digunakan. Jangan menebak aturan obat; tanyakan langsung kepada dokter atau apoteker.</li>
+          <li><span className="font-semibold text-[rgb(var(--fp-text))]">Pahami peran apoteker.</span> Apoteker dapat menjelaskan kegunaan dan aturan penggunaan obat yang diberikan. Tanyakan kembali jika ada bagian yang belum jelas.</li>
+          <li><span className="font-semibold text-[rgb(var(--fp-text))]">Nomor darurat medis di Jepang.</span> Untuk keadaan medis darurat yang membutuhkan ambulans, hubungi 119. Saat menjelaskan keperluan, ungkapan <ruby>救急<rt>きゅうきゅう</rt></ruby>です berarti “ini keadaan darurat medis”. Nomor 119 juga digunakan untuk kebakaran. <a href="https://www.jnto.go.jp/emergency/index.html" target="_blank" rel="noreferrer" className="font-semibold text-[rgb(var(--fp-gold-bright))] underline underline-offset-2">Panduan resmi JNTO</a>.</li>
+          <li><span className="font-semibold text-[rgb(var(--fp-text))]">Minta bantuan bahasa bila perlu.</span> Kamu dapat mengatakan <ruby>日本語<rt>にほんご</rt></ruby>があまり<ruby>話<rt>はな</rt></ruby>せません dan meminta lawan bicara berbicara lebih pelan. Ketersediaan dukungan bahasa bergantung pada fasilitas.</li>
         </ul>
       </section>
 
-      <section className="rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 sm:p-5">
+      <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
         <div className="flex items-center gap-2">
-          <BookOpen size={18} className="text-[#D9B66D]" />
-          <h2 className="text-lg font-bold text-[#EAE6DD]">Kosakata inti</h2>
+          <BookOpen size={18} className="text-[rgb(var(--fp-gold-bright))]" />
+          <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Kosakata inti</h2>
         </div>
         <div className="mt-4 grid gap-2 sm:grid-cols-2">
           {vocabulary.map((item) => (
-            <div key={item.word} className="flex items-center justify-between gap-3 rounded-xl border border-[#33312E] bg-[#121110]/60 p-3">
+            <div key={item.word} className="flex items-center justify-between gap-3 rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-3">
               <div className="min-w-0">
-                <p className="font-mincho text-lg text-[#EAE6DD]" dangerouslySetInnerHTML={{ __html: item.word }} />
-                <p className="mt-0.5 text-[10px] text-[#A3A099]">{item.reading} · {item.romaji}</p>
+                <p className="font-mincho text-lg text-[rgb(var(--fp-text))]" dangerouslySetInnerHTML={{ __html: item.word }} />
+                <p className="mt-0.5 text-[10px] text-[rgb(var(--fp-muted))]">{item.reading} · {item.romaji}</p>
               </div>
-              <p className="text-right text-xs text-[#C5C0B7]">{item.meaning}</p>
+              <p className="text-right text-xs text-[rgb(var(--fp-muted))]">{item.meaning}</p>
             </div>
           ))}
         </div>
@@ -391,15 +325,15 @@ export default function KesehatanKeadaanDaruratPage() {
 
       <section className="space-y-4">
         <div>
-          <h2 className="text-xl font-bold text-[#EAE6DD]">Latihan memilih ungkapan</h2>
-          <p className="mt-1 text-xs text-[#A3A099]">Pilih jawaban yang paling sesuai dengan situasi. Pembahasan muncul setelah kamu memilih.</p>
+          <h2 className="text-xl font-bold text-[rgb(var(--fp-text))]">Latihan memilih ungkapan</h2>
+          <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Pilih jawaban yang paling sesuai dengan situasi. Pembahasan muncul setelah kamu memilih.</p>
         </div>
         {quiz.map((item, questionIndex) => {
           const selected = quizAnswers[questionIndex];
           return (
-            <div key={questionIndex} className="rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 sm:p-5">
-              <div className="text-sm font-semibold leading-relaxed text-[#EAE6DD]">
-                  {questionIndex + 1}. <JapaneseReading html={item.question} showKana={false} showRomaji={false} showTranslation={false} contentClassName="text-sm font-semibold leading-relaxed text-[#EAE6DD]" />
+            <div key={questionIndex} className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
+              <div className="text-sm font-semibold leading-relaxed text-[rgb(var(--fp-text))]">
+                  {questionIndex + 1}. <JapaneseReading html={item.question} showKana={false} showRomaji={false} showTranslation={false} contentClassName="text-sm font-semibold leading-relaxed text-[rgb(var(--fp-text))]" />
                 </div>
               <div className="mt-3 grid gap-2">
                 {item.options.map((option, optionIndex) => {
@@ -412,8 +346,8 @@ export default function KesehatanKeadaanDaruratPage() {
                       onClick={() => answerQuiz(questionIndex, optionIndex)}
                       className={"rounded-xl border px-3 py-3 text-left text-sm transition-colors " + (
                         showResult && isSelected
-                          ? option.correct ? "border-[#269B70]/70 bg-[#269B70]/10 text-[#8ED8B4]" : "border-[#C93438]/70 bg-[#C93438]/10 text-[#F08B8E]"
-                          : "border-[#33312E] bg-[#121110]/60 text-[#EAE6DD] hover:border-[#B8860B]/60"
+                          ? option.correct ? "border-[rgb(var(--fp-success-border)/0.75)] bg-[#269B70]/10 text-[rgb(var(--fp-success))]" : "border-[rgb(var(--fp-accent)/0.7)] bg-[#C93438]/10 text-[rgb(var(--fp-accent))]"
+                          : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-gold)/0.6)]"
                       )}
                     >
                       <JapaneseReading
@@ -433,7 +367,7 @@ export default function KesehatanKeadaanDaruratPage() {
                   showKana={false}
                   showRomaji={false}
                   showTranslation={false}
-                  contentClassName={"mt-3 text-xs leading-relaxed " + (item.options[selected].correct ? "text-[#8ED8B4]" : "text-[#F08B8E]")}
+                  contentClassName={"mt-3 text-xs leading-relaxed " + (item.options[selected].correct ? "text-[rgb(var(--fp-success))]" : "text-[rgb(var(--fp-accent))]")}
                 />
               )}
             </div>
@@ -442,36 +376,36 @@ export default function KesehatanKeadaanDaruratPage() {
         <button
           type="button"
           onClick={() => setQuizAnswers({})}
-          className="inline-flex items-center gap-2 self-start rounded-xl border border-[#33312E] px-4 py-2 text-xs font-bold text-[#A3A099] transition-colors hover:border-[#B8860B]/50 hover:text-[#EAE6DD]"
+          className="inline-flex items-center gap-2 self-start rounded-xl border border-[rgb(var(--fp-line)/0.10)] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-muted))] transition-colors hover:border-[rgb(var(--fp-gold)/0.5)] hover:text-[rgb(var(--fp-text))]"
         >
           <RotateCcw size={14} /> Ulangi latihan
         </button>
       </section>
 
-      <section className="rounded-2xl border border-[#B8860B]/30 bg-gradient-to-br from-[#241F16] to-[#1A1918] p-4 sm:p-5">
+      <section className="rounded-2xl border border-[rgb(var(--fp-gold)/0.32)] bg-gradient-to-br from-[rgb(var(--fp-card-raised))] to-[rgb(var(--fp-card-deep))] p-4 sm:p-5">
         <div className="flex items-center gap-2">
-          <MessagesSquare size={18} className="text-[#D9B66D]" />
-          <h2 className="text-lg font-bold text-[#EAE6DD]">Simulasi percakapan</h2>
+          <MessagesSquare size={18} className="text-[rgb(var(--fp-gold-bright))]" />
+          <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Simulasi percakapan</h2>
         </div>
-        <p className="mt-1 text-xs leading-relaxed text-[#A3A099]">
+        <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
           Hadapi tiga situasi kesehatan. Pilih respons yang sesuai agar kamu dapat menyampaikan kebutuhan dengan jelas.
         </p>
 
-        <div className="mt-4 rounded-xl border border-[#49402E] bg-[#121110]/70 p-4">
-          <p className="text-[10px] font-bold uppercase tracking-wider text-[#B8860B]">LANGKAH {simulationStep + 1} DARI {simulation.length}</p>
-          <p className="mt-2 text-sm leading-relaxed text-[#EAE6DD]">{currentSimulation.prompt}</p>
-          <div className="mt-3 rounded-lg border border-[#33312E] bg-[#1E1D1B] p-3">
+        <div className="mt-4 rounded-xl border border-[rgb(var(--fp-gold-dark)/0.5)] bg-[rgb(var(--fp-bg)/0.7)] p-4">
+          <p className="text-[10px] font-bold uppercase tracking-wider text-[rgb(var(--fp-gold))]">LANGKAH {simulationStep + 1} DARI {simulation.length}</p>
+          <p className="mt-2 text-sm leading-relaxed text-[rgb(var(--fp-text))]">{currentSimulation.prompt}</p>
+          <div className="mt-3 rounded-lg border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] p-3">
             <JapaneseReading
               html={currentSimulation.japanese}
               romaji={currentSimulation.romaji}
               translation={currentSimulation.translation}
-              contentClassName="font-mincho text-base leading-[2] text-[#EAE6DD]"
-              kanaClassName="mt-1 font-mincho text-xs text-[#D9B66D]"
-              romajiClassName="mt-1 text-[11px] italic text-[#A3A099]"
-              translationClassName="mt-2 text-xs text-[#A3A099]"
+              contentClassName="font-mincho text-base leading-[2] text-[rgb(var(--fp-text))]"
+              kanaClassName="mt-1 font-mincho text-xs text-[rgb(var(--fp-gold-bright))]"
+              romajiClassName="mt-1 text-[11px] italic text-[rgb(var(--fp-muted))]"
+              translationClassName="mt-2 text-xs text-[rgb(var(--fp-muted))]"
             />
           </div>
-          <p className="mt-3 text-xs font-semibold text-[#D9B66D]">{currentSimulation.task}</p>
+          <p className="mt-3 text-xs font-semibold text-[rgb(var(--fp-gold-bright))]">{currentSimulation.task}</p>
           <div className="mt-3 grid gap-2">
             {currentSimulation.options.map((option, index) => (
               <button
@@ -482,9 +416,9 @@ export default function KesehatanKeadaanDaruratPage() {
                 className={"rounded-xl border px-3 py-3 text-left text-sm transition-colors " + (
                   simulationAnswer === index
                     ? option.correct
-                      ? "border-[#269B70]/70 bg-[#269B70]/10 text-[#8ED8B4]"
-                      : "border-[#C93438]/70 bg-[#C93438]/10 text-[#F08B8E]"
-                    : "border-[#33312E] bg-[#1E1D1B] text-[#EAE6DD] hover:border-[#B8860B]/60 disabled:opacity-60"
+                      ? "border-[rgb(var(--fp-success-border)/0.75)] bg-[#269B70]/10 text-[rgb(var(--fp-success))]"
+                      : "border-[rgb(var(--fp-accent)/0.7)] bg-[#C93438]/10 text-[rgb(var(--fp-accent))]"
+                    : "border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] text-[rgb(var(--fp-text))] hover:border-[rgb(var(--fp-gold)/0.6)] disabled:opacity-60"
                 )}
               >
                 <JapaneseReading
@@ -498,8 +432,8 @@ export default function KesehatanKeadaanDaruratPage() {
             ))}
           </div>
           {simulationAnswer !== null && (
-            <div className="mt-3 rounded-lg bg-[#1E1D1B] p-3">
-              <p className={"text-xs leading-relaxed " + (currentSimulation.options[simulationAnswer].correct ? "text-[#8ED8B4]" : "text-[#F08B8E]")}>
+            <div className="mt-3 rounded-lg bg-[rgb(var(--fp-card))] p-3">
+              <p className={"text-xs leading-relaxed " + (currentSimulation.options[simulationAnswer].correct ? "text-[rgb(var(--fp-success))]" : "text-[rgb(var(--fp-accent))]")}>
                 {currentSimulation.options[simulationAnswer].feedback}
               </p>
               <div className="mt-3 flex justify-end">
@@ -507,7 +441,7 @@ export default function KesehatanKeadaanDaruratPage() {
                   <button
                     type="button"
                     onClick={() => { setSimulationStep((step) => step + 1); setSimulationAnswer(null); }}
-                    className="inline-flex items-center gap-2 rounded-lg bg-[#B8860B] px-3 py-2 text-xs font-bold text-[#121110] hover:bg-[#D0A63B]"
+                    className="inline-flex items-center gap-2 rounded-lg bg-[rgb(var(--fp-gold))] px-3 py-2 text-xs font-bold text-[rgb(var(--fp-bg))] hover:bg-[rgb(var(--fp-gold-bright))]"
                   >
                     Lanjut <ArrowRight size={14} />
                   </button>
@@ -515,7 +449,7 @@ export default function KesehatanKeadaanDaruratPage() {
                   <button
                     type="button"
                     onClick={resetSimulation}
-                    className="inline-flex items-center gap-2 rounded-lg bg-[#B8860B] px-3 py-2 text-xs font-bold text-[#121110] hover:bg-[#D0A63B]"
+                    className="inline-flex items-center gap-2 rounded-lg bg-[rgb(var(--fp-gold))] px-3 py-2 text-xs font-bold text-[rgb(var(--fp-bg))] hover:bg-[rgb(var(--fp-gold-bright))]"
                   >
                     <RotateCcw size={14} /> Ulangi simulasi
                   </button>
@@ -526,23 +460,23 @@ export default function KesehatanKeadaanDaruratPage() {
         </div>
       </section>
 
-      <section className="rounded-2xl border border-[#B8860B]/30 bg-[#1E1D1B]/80 p-4 sm:p-5">
+      <section className="rounded-2xl border border-[rgb(var(--fp-gold)/0.32)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
         <div>
-          <h2 className="text-lg font-bold text-[#EAE6DD]">Lanjutkan latihan</h2>
-          <p className="mt-1 text-xs leading-relaxed text-[#A3A099]">
+          <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Lanjutkan latihan</h2>
+          <p className="mt-1 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
             Kosakata kategori ini juga tersedia di modul Kosakata dan Flashcard. Cerita terkait bisa dibaca kembali di Latihan Baca.
           </p>
         </div>
         <div className="mt-4 flex flex-wrap gap-2">
           <Link
             href={`/kosakata?category=${practicalCategory.id}`}
-            className="rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D] transition-colors hover:bg-[#B8860B]/20"
+            className="rounded-xl border border-[rgb(var(--fp-gold)/0.40)] bg-[rgb(var(--fp-gold)/0.12)] px-3 py-2 text-xs font-bold text-[rgb(var(--fp-gold-bright))] transition-colors hover:bg-[rgb(var(--fp-gold)/0.22)]"
           >
             Buka Kosakata
           </Link>
           <Link
             href={`/flashcard?category=${practicalCategory.id}`}
-            className="rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D] transition-colors hover:bg-[#B8860B]/20"
+            className="rounded-xl border border-[rgb(var(--fp-gold)/0.40)] bg-[rgb(var(--fp-gold)/0.12)] px-3 py-2 text-xs font-bold text-[rgb(var(--fp-gold-bright))] transition-colors hover:bg-[rgb(var(--fp-gold)/0.22)]"
           >
             Latihan Flashcard
           </Link>
@@ -551,7 +485,7 @@ export default function KesehatanKeadaanDaruratPage() {
               <Link
                 key={story.id}
                 href={`/baca?story=${story.id}`}
-                className="rounded-xl border border-[#33312E] px-3 py-2 text-xs font-semibold text-[#C5C0B7] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
+                className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] px-3 py-2 text-xs font-semibold text-[rgb(var(--fp-muted))] transition-colors hover:border-[rgb(var(--fp-gold)/0.40)] hover:text-[rgb(var(--fp-text))]"
               >
                 Baca: {story.title}
               </Link>
@@ -559,7 +493,7 @@ export default function KesehatanKeadaanDaruratPage() {
           ) : (
             <Link
               href="/baca"
-              className="rounded-xl border border-[#33312E] px-3 py-2 text-xs font-semibold text-[#C5C0B7] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
+              className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] px-3 py-2 text-xs font-semibold text-[rgb(var(--fp-muted))] transition-colors hover:border-[rgb(var(--fp-gold)/0.40)] hover:text-[rgb(var(--fp-text))]"
             >
               Buka Latihan Baca
             </Link>
@@ -567,11 +501,11 @@ export default function KesehatanKeadaanDaruratPage() {
         </div>
       </section>
 
-      <div className="flex flex-col gap-3 border-t border-[#33312E] pt-5 sm:flex-row sm:items-center sm:justify-between">
-        <Link href="/ungkapan-praktis" className="text-xs font-semibold text-[#A3A099] transition-colors hover:text-[#EAE6DD]">
+      <div className="flex flex-col gap-3 border-t border-[rgb(var(--fp-line)/0.10)] pt-5 sm:flex-row sm:items-center sm:justify-between">
+        <Link href="/ungkapan-praktis" className="text-xs font-semibold text-[rgb(var(--fp-muted))] transition-colors hover:text-[rgb(var(--fp-text))]">
           <ArrowLeft className="mr-1 inline" size={14} /> Daftar kategori
         </Link>
-        <p className="text-xs text-[#817A73]">Seluruh 10 kategori Ungkapan Praktis sudah tersedia.</p>
+        <p className="text-xs text-[rgb(var(--fp-dim))]">Seluruh 10 kategori Ungkapan Praktis sudah tersedia.</p>
       </div>
     </div>
   );

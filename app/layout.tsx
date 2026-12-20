@@ -12,8 +12,13 @@ import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
 import { AdminAccessProvider } from "@/components/AdminAccessProvider";
 import FudeThemeManager from "@/components/FudeThemeManager";
+import InlineScript from "@/components/InlineScript";
+import { FUDE_THEME_INIT_SCRIPT } from "@/lib/fude-themes";
 import ScrollbarAutoHide from "@/components/ScrollbarAutoHide";
+import AnimationOptimizer from "@/components/AnimationOptimizer";
 import PwaRegister from "@/components/PwaRegister";
+import ThemeBackdrop from "@/components/ThemeBackdrop";
+
 
 // Font untuk tulisan Jepang (kanji/kana)
 
@@ -42,6 +47,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   themeColor: "#121110",
   viewportFit: "cover",
+  interactiveWidget: "resizes-visual",
 };
 
 export default function RootLayout({
@@ -50,7 +56,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id" data-fude-theme="default">
+    // suppressHydrationWarning: skrip inline di <head> mungkin sudah menyet
+    // data-fude-theme sebelum React hydration, jadi React harus menerima DOM
+    // yang sudah benar alih-alih JSX (data-fude-theme="default").
+    <html lang="id" data-fude-theme="default" suppressHydrationWarning>
+      <head>
+        <InlineScript html={FUDE_THEME_INIT_SCRIPT} />
+      </head>
       <body
         className={`${inter.variable} font-sans bg-[#121110] text-[#EAE6DD] overflow-x-hidden antialiased`}
         style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
@@ -66,11 +78,13 @@ export default function RootLayout({
             <DisableRightClick />
             <FudeThemeManager />
             <ScrollbarAutoHide />
+            <AnimationOptimizer />
             <FudeSyncManager />
             <PwaRegister />
 
             {/* EFEK ORBS DI BACKGROUND */}
             <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
+              <ThemeBackdrop />
               <div className="fude-orb-primary absolute top-[-10%] left-[-10%] w-[60%] h-[60%] bg-[#C93438] rounded-full blur-[120px] opacity-30 animate-orb-1"></div>
               <div className="fude-orb-secondary absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-[#2E3A59] rounded-full blur-[100px] opacity-40 animate-orb-2"></div>
               <div className="fude-orb-tertiary absolute top-[40%] left-[30%] w-[40%] h-[40%] bg-[#B8860B] rounded-full blur-[110px] opacity-20 animate-orb-3"></div>
@@ -81,15 +95,16 @@ export default function RootLayout({
               {/* NOTIFIKASI +EXP */}
               <XpFeedback />
 
-              <main className="fude-main-content flex-1 pb-20 md:pb-28">
+              <main className="fude-main-content flex-1 overflow-x-clip pb-20 md:pb-28">
                 <div className="fude-main-inner max-w-6xl mx-auto px-4 pt-16 pb-4 md:p-8">{children}</div>
               </main>
 
-              {/* DOCK NAVIGASI (HP + DESKTOP) */}
-              <Suspense fallback={null}>
-                <BottomNav />
-              </Suspense>
             </div>
+
+            {/* DOCK NAVIGASI (HP + DESKTOP) */}
+            <Suspense fallback={null}>
+              <BottomNav />
+            </Suspense>
 
             {/* Overlay reward berada di luar stacking context konten utama,
                 agar bisa menutupi kontrol global seperti tombol kembali dan audio speed. */}

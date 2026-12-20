@@ -233,21 +233,21 @@ const clockExamples = [
 ];
 
 const dailyActivities = [
-  { time: "09.00", label: <><ruby>朝礼<rt>ちょうれい</rt></ruby></>, description: "Pengarahan pagi", icon: "🗣️", tone: "border-[#B8860B]/30 bg-[#B8860B]/10" },
-  { time: "09.15–12.00", label: <><ruby>午前<rt>ごぜん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby></>, description: "Pekerjaan pagi", icon: "💼", tone: "border-[#4B8B9B]/30 bg-[#4B8B9B]/10" },
-  { time: "12.00–13.00", label: <><ruby>昼休<rt>ひるやす</rt></ruby>み</>, description: "Istirahat siang", icon: "🍱", tone: "border-[#7D9C69]/30 bg-[#7D9C69]/10" },
-  { time: "13.00–15.00", label: <><ruby>午後<rt>ごご</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby></>, description: "Pekerjaan siang", icon: "🧑‍💻", tone: "border-[#4B8B9B]/30 bg-[#4B8B9B]/10" },
-  { time: "15.00–15.15", label: <><ruby>休憩時間<rt>きゅうけいじかん</rt></ruby></>, description: "Istirahat singkat", icon: "☕", tone: "border-[#7D9C69]/30 bg-[#7D9C69]/10" },
-  { time: "15.15–18.00", label: <><ruby>仕事<rt>しごと</rt></ruby></>, description: "Melanjutkan pekerjaan", icon: "🗂️", tone: "border-[#4B8B9B]/30 bg-[#4B8B9B]/10" },
-  { time: "18.00–", label: <><ruby>残業<rt>ざんぎょう</rt></ruby>（ときどき）</>, description: "Lembur (kadang-kadang)", icon: "🌙", tone: "border-[#A77FBD]/30 bg-[#A77FBD]/10" },
+  { time: "09.00", label: <><ruby>朝礼<rt>ちょうれい</rt></ruby></>, description: "Pengarahan pagi", icon: "🗣️", tone: "border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.1)]" },
+  { time: "09.15–12.00", label: <><ruby>午前<rt>ごぜん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby></>, description: "Pekerjaan pagi", icon: "💼", tone: "border-[rgb(var(--fp-info)/0.3)] bg-[rgb(var(--fp-info)/0.1)]" },
+  { time: "12.00–13.00", label: <><ruby>昼休<rt>ひるやす</rt></ruby>み</>, description: "Istirahat siang", icon: "🍱", tone: "border-[rgb(var(--fp-success)/0.3)] bg-[rgb(var(--fp-success)/0.1)]" },
+  { time: "13.00–15.00", label: <><ruby>午後<rt>ごご</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby></>, description: "Pekerjaan siang", icon: "🧑‍💻", tone: "border-[rgb(var(--fp-info)/0.3)] bg-[rgb(var(--fp-info)/0.1)]" },
+  { time: "15.00–15.15", label: <><ruby>休憩時間<rt>きゅうけいじかん</rt></ruby></>, description: "Istirahat singkat", icon: "☕", tone: "border-[rgb(var(--fp-success)/0.3)] bg-[rgb(var(--fp-success)/0.1)]" },
+  { time: "15.15–18.00", label: <><ruby>仕事<rt>しごと</rt></ruby></>, description: "Melanjutkan pekerjaan", icon: "🗂️", tone: "border-[rgb(var(--fp-info)/0.3)] bg-[rgb(var(--fp-info)/0.1)]" },
+  { time: "18.00–", label: <><ruby>残業<rt>ざんぎょう</rt></ruby>（ときどき）</>, description: "Lembur (kadang-kadang)", icon: "🌙", tone: "border-[rgb(var(--fp-gold-bright)/0.3)] bg-[rgb(var(--fp-gold-bright)/0.1)]" },
 ];
 
 const scheduleBoard = [
   { name: "Tanaka", status: "在", statusReading: "zai", note: "Di kantor", detail: "Sedang bekerja", color: "text-emerald-300" },
   { name: "Mina", status: "不在", statusReading: "fuzai", note: "外出 · 銀行", detail: "Kembali sekitar 12.00", color: "text-amber-300" },
-  { name: "Erik", status: "不在", statusReading: "fuzai", note: "休み", detail: "Libur hari ini", color: "text-[#A9A398]" },
+  { name: "Erik", status: "不在", statusReading: "fuzai", note: "休み", detail: "Libur hari ini", color: "text-[rgb(var(--fp-muted))]" },
   { name: "Kobayashi", status: "在", statusReading: "zai", note: "早退 · 16.00", detail: "Pulang lebih awal pukul 16.00", color: "text-emerald-300" },
-  { name: "Emma", status: "不在", statusReading: "fuzai", note: "休み", detail: "Libur hari ini", color: "text-[#A9A398]" },
+  { name: "Emma", status: "不在", statusReading: "fuzai", note: "休み", detail: "Libur hari ini", color: "text-[rgb(var(--fp-muted))]" },
   { name: "Sato", status: "在", statusReading: "zai", note: "会議中 · 10.30–11.30", detail: "Sedang rapat sampai 11.30", color: "text-emerald-300" },
 ];
 

@@ -1,0 +1,4395 @@
+{
+  "schema_version": 1,
+  "mode": "random_non_repeating",
+  "scope": "manifest_item",
+  "group_scope": "stories_and_irodori_by_speaker_and_role",
+  "updated_at": "2026-12-18T22:01:52+00:00",
+  "items": {
+    "jlpt-n3-vocab:openjlpt-c3b1f16454": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0cb7e80d4c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7d26b9a262": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-41df1c11e3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3c8f324542": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-15ffb31b53": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cf63ac57d2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b36b0a71b9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b32e523015": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8ff67241d3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2d5b06d1fa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6312892cc5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6bec104564": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5b9f9fdc86": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9092a33de5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-264ec34f18": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a0ea038f9b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0c74b17f50": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-66c159592d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c0dfcb262d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b22ceca000": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bd36844c24": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-57c650defa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4f1b6b6e36": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-064aac92d9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8399cefa4f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c461dcc42b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6c564bf1bd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-69209e023f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-50edc9f158": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-94e6dfb59c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-474e600ef2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-de64f6eb4a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0ca5c40581": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b7185fc1f0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-61f7afccc0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f1869f9942": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-458adfb568": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e9d213fb20": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1e8e1ca3dc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7a5bf31b8a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8f735b886b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3f1fbec85e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-52d4f9b548": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-85d0866116": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a812d7a958": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2c62d0aba0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5fef88ef1f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6e68ac9baf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-107846b167": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-140d8ab306": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9b83e5a1d0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-adfd2f59c3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8822903a55": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b5fcd0d05f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b974c316fc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c42fa0cf5f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4601135013": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9620d69897": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-97600f5aa8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5d347b309a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9a12c4f4e9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c435f396e3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0cbc5fcb97": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-04d6c4bd44": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ec2ddaa910": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cfaaf0ad82": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-634490494f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f0b3458a80": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fc1d99931b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e21a9f62b7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-78ee271a60": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9a184ecb80": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-10f3cfd7c0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b65151eaec": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-25664c20f9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ff86f2105c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3fec9b37a7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3485a5b479": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f034b79d36": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-19f535bb08": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c84ab5b83d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dc23b8e07b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fcdd7c0d87": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-207f712b62": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-15d4ea5f82": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b96dc58373": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9654422570": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-99f743f623": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-95c33dd7eb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3bbedbe5a9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-35b6339af7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-474dad1005": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0b8faff812": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-54d52e6958": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-92270be892": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-753c588c58": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c943d4f77a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ddedf2e7ba": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5514dc4a90": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1c2d4445fd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2f4c977989": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b73c4e0e07": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ae7bf4b275": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bb0ec0bbd4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fbbdf50bbb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c06233b95e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-13fe04cb12": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-60e8b7bc2b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-215cb207d4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2d11008b0c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e729fb355f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5e53fbc57d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-92871301e1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1af1b6c3ed": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5d48460042": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ed41514a67": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9ce542fed7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-881624f8c3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c1aeb94b13": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ef5af5c903": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c9a230646c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8d4e493846": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c74bb9a118": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a359eccfaf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e06f642257": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8c4965a193": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f671b4241c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-25232583e5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cb6a8a28be": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cc5a9c3372": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bea34c67cd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-33abea1364": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ec9c550d48": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9c851c43f7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5dfe972116": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6d74c09476": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e0e4e819c0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a2eee93db1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2b990c61a0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-800c70f3e1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0b5703de3f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d41f9ccc20": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4f56ad3962": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3f4f5fb76e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cc4511a68f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b4340dadc2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8cb1bad29a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e2608de7eb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e32ed7196b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5d1c14bede": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-69db85c3a9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-45aa3b4b69": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-125a8eb816": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e5d795cde2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1d8d5ad8d9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bd7e02e772": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-25a3345e54": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7a8059af14": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1a801cd8e5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c2cddd519e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-93e1217f4a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a8a06b3e15": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dbe7053c89": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ccad2b9049": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-07ced3db7b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-29010ee3b0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f72e4ff411": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b5422223ea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e931649d18": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0ba966a4cb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-34dcc65202": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-77a024455d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-43b76d54d8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7942f6b1d6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-009c03bfe9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ed0978af53": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0b4ca53eb6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cf3cbde2a8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-23538b01de": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0ce645af89": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-26e15c1ade": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d171dfcac5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1ad5c766ea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dd3e8e77f0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a80b19470d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-53e1ba680a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d630014a3f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-43db81a024": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b4863250e1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7f3020dd7b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-45f44c2449": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f25bc9cd9e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-986fdb6fe9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-08440c8ace": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4275479fa8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bb3089103b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ea99623528": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cd41ab95cf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b550808b0f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3af04ce9d1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fc5f82cc4d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-533668820b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e904c4fcb0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f6d4ab33ef": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5164cf437e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b3f81ac90b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-60e92a64ac": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-382bde5adf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a0748eb71f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-27db6f596b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c231d12e3a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-658366a1aa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bcb8af927c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cb73559c84": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-adc631a6f6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dc65b93656": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2a8f495a2f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20fbba9af9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7582c1d86e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b5afc90a96": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-04e1e7a756": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0384482e1f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ef51ee87ac": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-01be08cd64": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-222231aefb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a88999f659": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d26324d28a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f554d2951b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-44d7586ff3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d45fe050fc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c3b808e41e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d9627ee0f6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-26c040c009": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c34db201ec": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-24c7b38c0b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-74be6d8f27": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ca8605d113": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0973ea4445": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5bd15630c9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-791cdda968": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-70a5d45f7c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bef84d4151": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f7eb9ecbff": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7634c5903a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2f10aed466": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-06381dbe4c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6bf6a2e393": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-562f63004e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f55f2622af": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1e21784548": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1156b71b99": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1dfbcdd475": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-91e25df095": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5929a15e3a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2bbdd79021": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9ace958be5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fea8ab21fe": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4833b06f7b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cdbee06a30": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7460e55135": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c8ca17553a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-26061bc72e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d883d813ef": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-888b58c5e4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-884dd65596": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-56f1bac262": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f15c9822d2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-38914b5058": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c2dcadfe14": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b333744018": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-847a57a03d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4072da73db": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-556dac7db6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a380b73ffa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-51ed2ee220": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-90ae05137c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-13e4d7359c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8a5bd5d9d1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d3adca2034": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a3438025b5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-49827ea986": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e5ea476418": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6b3917013d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-180d018762": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c18796bfd9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e6a8e069db": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4209a354cb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b921696612": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-00077af4b5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5ab4faa7de": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4b4adfa7dc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-302bc4694a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9726004c78": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5900f7f854": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a4974412ed": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-01fdd309f5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7660474b4f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7456693bdd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4ab4064451": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7157da92eb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1b3b057ef9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9cd0baed59": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9f8aac6311": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-175ca187e3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-371182f1b5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1ce18444af": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8de918380d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-be0db681fa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-14a3436b7e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a7b7b6282f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8e2ffbbcc1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9b26978fc7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-036cf72d91": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-db7f32ec4c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4e69ae617b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-135ed2fc45": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f2c4210f2b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-97e6b17173": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d183c55e59": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c7f4f73ace": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-23010891c3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-094660be3e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ec6103d8e8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-edda4a4d10": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b98c5c8b36": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ebafd320d0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3a3b1e3490": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9453cb20ca": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d3ee1eb490": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d207be5049": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6285f625ab": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0791e13d7b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-db79e0b5b4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-81706342c1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2c83788ca8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-32bd2e24f7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3dcb8b1eaf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3549d49781": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2abdb504c3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dedefd0d0c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-71229cb421": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-53432207ab": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-68345f8280": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-058f981bc3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c479f65e9c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9236d54fda": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1a439a2060": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4f7398ac14": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ba23b13843": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-44bc159936": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-291125be1d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6f97791279": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-def0fe1435": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-23dbfc6d80": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-af84cff990": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0c7a901471": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-14d9875a05": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e73cc9df41": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-591715a7f5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f91ef8a089": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-39169c37b8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e67cf76c90": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-208282da05": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3fa8d2f8ed": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c6607d94a5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0a25321a53": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-94d9c6d53a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-42d188d98e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1d220e4cd9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-23556d634a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-53f7d1e6a9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ad08892426": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c2750be66b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cd86540645": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-711e829034": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1d4ec7c2db": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-823d4cdf65": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-db6bc1eecf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-628ac894ab": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-08ca0a613f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7aaf7b56d7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bc1d83a773": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-52377d2422": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a3bb21b401": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-34bee09fdb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0c1708064c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3d9a6a01ea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ecf1cc2a23": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-80d351fd10": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-aa8c18adb8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-793da2875f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b326211b65": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fff0dc0674": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7aa085a782": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-21a489e0c0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3191964869": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-077c9dde2c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2c814ebdd8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-970f95c9c4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b3310e5721": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-083108d865": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f002b6a695": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b76277df15": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3480dbdcdb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e391d26404": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-09aaedaccc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cb50e02845": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2a8c569402": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-51d709a6eb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5e67da482d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d17214b7e4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5884288fe1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-16dd291b4d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7430f801c4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1dc344813d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c9366999ee": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1e3d7c44ae": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3fd0035449": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-eef783663f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8fb4973f14": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3030916eee": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-30088243fb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e4e5715dc0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c5881c078f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-95f1defe2d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d4d82c9ff4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20d3ebafd0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9eaa6e43ae": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a99283c8e3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6a886bb014": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5df242e3b0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ffb1d0e3d2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c5b127def2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-75cd952e9c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-72529375f7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-aa8bd6f038": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f77ef3c0e5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8fa27fc74c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-83efbaf7bc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5075cd7c3a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5fd3da8fb5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2418b0bd40": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5099ac7aef": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-87062c3230": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-30498eff96": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-af7b17d479": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a7c4dfbb71": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a32b605031": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5de51daefa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-009cdbf36f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-903f33a220": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ef340011e3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a786043e89": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9adc22cc25": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-40a60f6e48": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-41ad5f20ad": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1224c14c05": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-63a1944ca4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5dbb5639ea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c1f6a386a7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9c3ddb98b7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cf7176ee78": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-76369c4c63": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4f77e1d360": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6795b8e330": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-76f3332f8f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f9c7285539": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bc21114bf3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-28a5ee1cda": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cd17a14f44": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d2f232cacf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-60b9a40caa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1fa000031d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fe42a234e2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8d527d10b8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-908ad483d6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1a796e4b69": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9ae2fdd72f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-25d3414d84": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1337b1b9ec": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b3edaebb52": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3c2e8a5848": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-28bac43acc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5b0d9b6282": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6cd948ec5d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1551075c08": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a513d2c3ad": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-02122dbf6e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4aef785a50": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a1093c8201": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-050f3bbfac": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e731b88993": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-659d86e5e4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9c146d3363": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-37bb355b59": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-690e64a697": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d9f933bfc3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ced987ab59": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a873a6e522": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-380bf1226c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0896967865": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e7facf3a10": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b5d6202e3f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9ff6bba172": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-67399eea20": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e06471a78e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-87d50bbaf1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-40b4a7cb92": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fe278816d4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dc6aa5133f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-79e1b168ba": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1994007f1d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-83aba83042": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2a04aa688d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e065923d1c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2fe9fb3327": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b2fa7ff523": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bca3bdc725": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f6255aa5c5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-26a429509f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9eb3e2a34e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b66409ed87": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7650278af2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-af53cba50b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5f052e8594": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9923ca40cb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-30cf0aaae2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-76a8947aac": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5c39a99fa2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f84a6eb064": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1fda1b853a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a7495ca386": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e4e0df7a25": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-94c462cd78": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-66c155bf9f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e79255ce69": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a663b5a2f5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9fc5f5ca7f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cc270e7f06": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9e9186ae73": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ec257ddb78": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-947efd8771": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e32542ef92": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-813ca3b6fc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ce2ba9fec2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-731e27d6bb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f4b9298167": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9ba2a9c365": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f263ebe6ea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7e7306e3ec": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7108cb5a35": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7da22b4d75": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8b180f444a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-55b369ffb6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9b941bc52f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-29899828b1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0894c700f3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2453d64002": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a39cf53f66": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-98d66e7abc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6711714ac5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f8acb92221": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d15a9f3445": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dffd722c2c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dff67195c3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fbf3bca708": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-25190a5f67": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0983432238": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b7517a4f00": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a8dbeaa8a0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-372efcc496": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-658adc9590": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7d18731cba": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-65b4a1f58b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-50e11fed01": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-758bbc40fb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1ad20880d6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6bfc102fca": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5782695fa6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-34dbafcd1c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-622adb5718": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-96bd500096": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-64d280f093": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1eb7a41a47": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7adcba85aa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-63d9f749c6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-368d767ec1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2bd8c47394": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f687c4a424": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9a8a4d8fa3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cc69ac8fc3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c91a6e26c5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f91414aac2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-519deff273": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5e5a5dfee9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e0d7c68759": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3963aabbaa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7ef7ecde78": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-99dc3e9d67": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bab0ffb17a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b341907305": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-823b048f98": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0bd00cd76e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6b76d0e68b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ba60eb30d1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-34502f33ca": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-832f591208": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fe4cf66fc4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2f1fe65bc6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3a24c44422": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-60a04003e4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8fc09cad9c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8e6b354697": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4ac6ac022d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b1905d8e82": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ff42db8965": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f427f2ab2d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7c391cdd2b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bc3d5a165c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5c2888fc48": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0bbc9772e0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1cc7aa8d65": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2272beabcd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4886c70b26": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ad063e9d9a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-21f9e28b1c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a12afe6e3d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7d156e99e7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-070d8af6f7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d312849382": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-689b83786e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fdef6c9ac9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-04ee2e546f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-46735bd09f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-28dddd721c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0ec7f868c5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-96bec84032": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-85d4d0e2b9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d22b11ab41": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-21e28bfbca": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2897f44098": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d0cc9588b9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fb2679c1c0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-042e41d200": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b465e5e854": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-12c19005ea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-59f54d8eb5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2932bfdf1f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-17c0d3a658": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-86e70a4d27": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0336d92dcd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-00598d28f9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ab8c8581e1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6b76d20f62": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-140a214a45": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bc8296f44e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-77d12d0c77": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b1baf28297": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-30e8d35fdf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c8ba548f8f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6a34d83a67": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-65319da4bb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9d02c51185": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9b7a976736": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e2dc364bee": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-47dd731c9f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8d570a517c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8c6202f62c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-50463fe8e3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2a6128bf81": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b5647f7089": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c4b2e7a3a3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-49b450eac3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d83bc64e48": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0596cdc023": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d64b87f0c2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-107fb6f26b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cfd38a2853": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-88947a7f87": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1e1cd4e481": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0ba1f1b7ae": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-aff4676eed": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-55b77976ae": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-365fe85edb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4ee42f5330": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6366942bd5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-df0df5a923": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1ad3b41d6f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bc6b84dcb4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3a6ac640fd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6847277390": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c53be2d952": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3793fa82cf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a8f91562fe": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20f712fd71": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a301b00431": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d271a61e9b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1e0d006e02": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ef1a073c8c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f805c3046f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fbaf566aaa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e7e0343eb0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5f3091a6cb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1978c546e2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-60594ade18": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-27ccf826bb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9b428ad249": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-73db783ef8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a89f303db8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-590eb476e5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9a2b28ced4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-51f103bc27": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-55c4301a2c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-22544f816e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4f0c39291a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b250983bb5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5a0d393100": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-87985bf157": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-69257fa105": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5569286656": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ea15f9f78a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ef97fe9600": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5a0ee38ab2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0cc06624f2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7b89bdd9ec": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d6b975f68f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-76b200a366": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e28c9da90d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-87de9628a1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-aa2fbac408": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4c256eea03": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1dbd5b263b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e957aa6df9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5ddec3e77f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-42d77d4da9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cde24ec2dd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-735842741b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e7e5bb3758": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6f583de9e0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9544a3940b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0d56731678": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8e592c506e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0196b60080": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e9abf9d145": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ad0f14e0b8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2bbee375a5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-99906bc37f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e3d5f33744": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-61471e9d95": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c7d468b06d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-df6d75a59e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-be926ffe0c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b79aa00dea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-81009f3e01": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ed4e8d935d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-579b318330": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-005faaf9cf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e2a52daf95": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-87333c0d40": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-766c710757": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f5a8d92a63": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-76b7811036": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0aedc1119d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-61ddee48f6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-79891aefd2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f755485505": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e394e09d00": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fe228bbe40": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-65dfe9149d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2848d83eb7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8c406cea71": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4008d80f82": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ff077d041a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d2a6a01df9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9af40a4fd4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5c723266c3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cbe69abc51": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ec83c27906": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-72f846250a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c3426903e6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fee426e7d0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c0d834ed70": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a17498ab62": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3836c2c8bd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f01cb21b79": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5b8ad938b3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8597a13b30": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e9efbc296d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6b23ed610d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-814b2c6fa4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-30381aa09c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f0070e59ed": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-98a2034477": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fb77f8ffbb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e62a18d68e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1bc27bd981": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5cf06f835b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-02ebf395f2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0d7bfd0602": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5315a22cf3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20f327da61": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8aabac557b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d8fb966498": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dd28831d22": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d90edf318b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b13a18ea0f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-84e820e672": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d234fd8e97": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-953ee41aed": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b1170de661": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9429f093fb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7adaa6336c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3fdcce9a17": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1935a3f544": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20915b1f87": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4bf6db45d0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6cb86b20fc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-40dcc96658": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ca1f1bf9f2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-48385111dd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7eb56880eb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-caac295eb2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1e518ce28e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1c0621ee0d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-38bf87fc8a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9f6e77d1fe": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5171ce1b55": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-999ca0b1df": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-486445bd56": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-59a9224bb4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-88273999d5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-52049336a2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20d012baaf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-637071aa35": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e13f41237b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-421097f58e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-771ae04338": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-010f5bf635": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f5cb9d932e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-de0215662e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20119e5c9b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a3c0999c5c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c1ec09619d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3cffc75454": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bf35e6a2e6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-585f7c3b7f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cb944daeac": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-63e2832ca0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-76cae35411": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3e80832e23": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-900eaa8fd0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ff035a2a04": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-44d064efd7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-60eed96a97": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-700d08f6e3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a10dbb12a8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-356b9404ce": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-01558111d1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-05f3c84284": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f1ff353185": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c8170be9cc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b3c2007820": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0167b18f74": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a7ca4ae607": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4087e49c73": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-07757ea0b3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-192b09d71f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5ac33a4880": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9cac7f9475": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-42fbc7ed06": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-086ada9b06": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2b5e5351b0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bce12bb5a5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a913d4b1f6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9b1f1d7515": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a733c62080": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-593919cd0f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a22c0d6a0e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-938fc7e369": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b91001d17a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-16c16727fb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c98a6b2988": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d09ecbe5b0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ce509fd4c7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e587e8c18a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c7e318382a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-28e78ea570": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20bef3d13c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a4766630c6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d74252cb1f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ed560b721e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7864a376ed": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4dc1084ef7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-79d117da8a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c6bc56d6df": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ce7946728d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7d4f4be7f4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cdb26b7f16": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-44dc289889": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f86edd9d41": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ae8e7129b1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3f98b61203": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e0d0db3ebf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4aa59e0065": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fbeac8c220": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1255ad0e6f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-06b85de79a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ee972bb89d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0f75eb5711": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-510004b9a1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ebe5867327": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-80c8c02c83": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-47dad745df": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2d7d2562d4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-842b23c9fd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bcbf5309e2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4dc252fa39": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d19e1e7cb4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3ce84453e7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2e1e017ee0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5441f9df9d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6e524d6fdc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2e1b2d5c37": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a1d4ed495c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6082d893b1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-048a8dade7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-855d156059": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f144cdb49c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2ddd05a675": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-331fc42604": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e6e567643f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7044f13335": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9edfc06f0c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d5a89e32c4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8d3ff79d95": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a6ec708ec6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c327a33164": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b30b244443": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b30544a54e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e629f70aca": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-43f9074428": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-778765a79e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-526a0047ad": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9a7106c569": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fc43373a26": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-236e0b11a0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d870dff504": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-33f0992c39": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1213823fa2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7433983c57": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c2946190ea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-56092bf6de": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-efa915fbef": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b8c0205de7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dad6329f85": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-964f36527f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-46cd2cf7a5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dfb2d21193": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bad69dcdd2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9a64047c66": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-371f1b3f39": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f1250de70c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ca16268bbb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d2dbd78eca": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-752d199c2e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-27c52f37c2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-df68a4c0c8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-639bd22c8d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3dbdf1b28b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-61bb6561cb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d7dd2c0312": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4b1cb88257": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9ed2c14da0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7eedda811b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-70e6480c13": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-feff56f582": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b18b85729e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-206cb49bde": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f0031b987d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-626076af0e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8f4da6b41b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-29d4d2cb7d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d8f0837321": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e4c028044a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6a86cad697": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8e02fa0ef4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2bf06d30d9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ab3d3e2bd7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5750d76e14": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0197af118e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-271ffb6876": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4e4e228253": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b9f82a4617": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c85827d209": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5c2b71ef11": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-17dc7366d9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b9d02a8165": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d2fd46f58a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f6da4441b7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8d8001f8cf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6763e0f981": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c1ddd6b914": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ff30b33097": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a14ba106bc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9ed2e741fa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f57860a6ca": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9424213f90": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5bd987a58a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0d9e1cfdac": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-13aa7b864c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4fa73fd5b1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-adddc0dcc8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-142b45f619": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-54e840405e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c660f5b541": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2af3aed135": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e599741fb6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5b36334b8a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-30dc28fcf5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b0fe689407": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7ea8d83553": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-37b92c0329": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5f300646e4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d07f542720": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b4d7ffd3f9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8b4138b415": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-89564cdaf0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-94cd75297e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7feb0c183f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-87d53d42f3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-42d999cbab": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bcadb9720d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e4e30dab43": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-142fcb9705": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e8e0e10e57": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-58c5df73fd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-145a15c354": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6556dc10d1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-43bc725de0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-954f0401d2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a6e18afc55": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fcdc62db50": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-15bfdc638d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d811ee3160": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8a2b4c5ed1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5564da9929": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-124f4d078f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c3a05b3d90": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-402b531dd3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a588d2a3e0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b7b23bf678": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-28631b73ea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-de314c95de": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-10b368ca88": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5efa5daa2b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9ede43e44c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-04f80af544": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6e5fe06358": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7f56822dfc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0989459c37": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2d389db4db": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-39dd361425": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-395b9a867b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b01e686ddf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d0ffc4ad62": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b115c24eac": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8906b928b2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-183905b21d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2128a2cade": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fca12641c2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5ae490b220": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-831bd5addd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9fafb3a7a8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7f4e93c10e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d40e2575e0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8af7987ba6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-04380e6c35": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20b5089feb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e7a5df28c0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4d7cbebb57": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7846a5b95f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-38191588bb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b27ee03550": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c03a75fe96": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-317aef42d7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-182db962d0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-df15c38d0a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-413bbde60b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8ae84a079b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1e1423597b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e0e16ed29e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-01d17e5891": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2cc68f1162": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-05717efa73": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-34669ba2b8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a5cf314cf9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-17409802d5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-31f735aed4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-27fcc1be98": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8d2c6575c2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-767cb5e2e6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-aeff3c4d96": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4850008747": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ad88f57a3e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d5c6b153f1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-703453c2a3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9df259e377": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2af9a4e3e2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ca4cbf878d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2add5a6bbc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f59cd43bb0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c4a32b9e77": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f33e48aa94": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-66d7ecadb1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b937b60491": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2ebc49d99b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9d6bea343d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5b445da9d8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6b741662df": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-00612a587a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-978071c13d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-30f0623cca": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-24194e1918": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-049907be5e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b3726f128a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-65a7467d0d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-74d028f694": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-242a0bb0ea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-54c6e05e14": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-847b06de33": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-05e4ce3a94": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e512ff0725": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f4fd9f8f66": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5d26933404": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b9edd7963b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7b2ac42cba": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-215a642747": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b57a219b43": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7bf9f0076e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1038a70c3e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b5b2724a2f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d9d15cf734": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cc409e931a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0024055e8e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a101c852f4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3fe84c43ef": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0caca661c5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a38cde5655": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f7a2ae495f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3d1e878581": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-676b358d1e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3e3a15d22b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cb012edb7f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-01dda94e77": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8bc52096d2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5c93fedd45": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ba9c96795d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3b88931b34": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bd0d639908": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f568334fa2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-de6ed799d8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b2dc319b19": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-34372f5e76": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f1f3f6775d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-65f02872e4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c62c71907b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-908a7a4f49": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b0073ea226": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1b93a0f3b9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-44862c8e57": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-91d73df989": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b52e17197f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b94c212dad": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0422a82e00": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-16c5e91008": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5ac7d3cf22": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-71f52e4f3e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f675c4ff49": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d7032c88c5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6997e916e3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c3d0c7fa43": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-233a387b5d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ae29f467bd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-38664919d1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e53de06680": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4ad9f1ce23": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-614bded84d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-32b3f86071": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-82a95bb809": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-05550395ae": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-18ce3e646d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-41e221bc4d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b806544195": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-360b70b61d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3146d2f2ac": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0dbafbe052": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-089623da2c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e4b01b085c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-620d3a74b1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3dd04815d8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-85e259586a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f898b4b8d2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b7bd2b9ad8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-692f5c5fae": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6ee6c57219": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-05eba33435": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d60c9a1ed3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a221781150": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a2dd9b9c3f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-070cf68b21": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2e83a59cd5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3303a98af1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-02a74abcd0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-38272461d1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7f83598742": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-08fb4b13c1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-aee461222c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-97ccdb5cad": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-68dbed6140": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-347f2ce155": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8e9d8bfa84": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8f103ca6a0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3a612acbee": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3fecda87cd": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e351a6f3de": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-133caaa87a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-29031b2ba5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-24fa33d1a4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-42ce4a629d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9cb4c24f0c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3c5ff54bea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-39b0ac16ca": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a12218e8ea": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b393ad2814": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-56e2434245": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e3be9063f5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5083117601": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5874850a67": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-91695e543a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a054bbbb20": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b459e9db8c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-44edce4345": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-eac8dadcd3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-525af6640e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-136adbc360": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b696809e2d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9dda296d47": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e7344aa7e1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b780931140": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d6ee5e0b7d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fcbac4861d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-88fc5e477e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cd34099f98": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f5a2f8eace": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9ae027f872": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-98d2fa2ac3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-00b4506e25": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b86c6df29f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e11ef6d7e3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-02dfedfddc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e8c040a956": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-33602d086e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fc2460d6aa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2d670c3944": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b1358dbe27": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bd7dce62ae": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2afa66abdb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-867e9165fc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-fa769c0e9b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-702cecd159": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1151601f8e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3f544e7ada": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20410e72ff": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8421f715e7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-440279fbf1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ea7888aea6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-97ddf0dc45": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6262822f7e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-da87fe49d1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b08a90a19e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-190905e79b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-524a699a99": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-379f6158b5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6a1d67f659": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b718c116a2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-363e985c77": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f1bbdd1149": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ec9831dc0c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2eb5b8f659": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8208cbb873": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-59b359ba79": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-19edd800f0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3efa32e22e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4f949d1f9d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b517bb8180": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b556900c26": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c3d0f24680": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-59d7b934c6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-abbd37156d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a4f0b205a3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ad70550f9b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6ebe370c91": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-604e1446f4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8e820edd3b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ace0cb1202": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-62682a6308": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-38321ff824": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0d0c754a74": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e086a9e024": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-89acdd2f72": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8fb52e4502": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c4956951f6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3b5d6e485c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1938fb6bcb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-246fc4acb8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dcdfb791b5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f3143300d0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bd67aff522": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ea28b7880a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-934da0daf8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-98c8318e58": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b8dac563a6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e866d19dae": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-be007a1109": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-060e802c68": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-53d0381de5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a6c8fd99d7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-eb85283cf4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bd59d43a89": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1be11a9bbe": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7bd7d687fa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-37126e35d7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f523e4118d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c6c155ada8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ba21b41503": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-24e21e954d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c13f4ea321": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9fbf209387": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-c40902d092": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3c5dcce6bf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-df62e316d7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7b4c98a742": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b687c34ed5": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b83a39027b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b8f720cf6d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2b9cc873fb": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-2ec7e341be": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6aa4147162": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1210c0bf0b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-20bdc60bd0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-779c980843": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0f4b2590f6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f5b7534060": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-aa6e296421": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b1ba670b85": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-725adb9c35": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bd2ba94516": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-013c3a92d2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6b8002d0f8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e810d0494c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3cda3baabf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0e7597cf73": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-eb2bf568d9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-396f83701d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-abfa120074": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-02424c2277": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5f249ce2ae": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-35b2b01bf1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b9a7186462": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-edba3a49e1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-aa391c76da": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-586d4c294b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ea7b6990d3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0f54df5fc1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1b04830825": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8f41bba826": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9c2ecc46b9": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-03c4975c1c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1192e07fed": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-95203a9427": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-568b987a90": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9a61747e5d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3fa9f114f2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-18a3f78106": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5489cdb398": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-999ee69ee6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-33f792ec39": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-952c7983d6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-50842f69c2": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b434efd06b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ae7eaba50f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-72fe9b634b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bcab821414": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-120086e720": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e96372be15": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7b812f29c4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6693cfdf82": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0910eee377": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b6f29d6b8e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-654dd204be": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-72afed9688": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bb4b5f7ee0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8c36af4c9f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-dfec3a3604": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d7dea8a506": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9054323c74": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-908b44a04b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-82611a8f51": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-19a41952db": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6f514b9fe7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-718ef13639": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6315da87bc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7e01f30eaa": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-aa98da380d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-905e143f7a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-8bdbbb4bf4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-a3e1ac6ec4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-63d195fd9d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ceb20bf4f8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-379b767ed6": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0294bdc5ab": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-733b519a1e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f998ef10bc": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d75a953f22": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-400fee0ea3": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b0fe98d49c": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-f392d9e1f8": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5c0444713b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ed6d068863": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-50c0503d3d": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-52a1844352": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-38170a2835": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7890b85fc7": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-9768eacb27": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1dbd51644b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-4caf52bf1b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-5bc774184b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-bf2843b87f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-d06ebb646b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-61c4f4686e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-67153e2a31": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-0c914e9a90": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-7e15214f9a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-cd42c9314f": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-6fcfd8b60b": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3a7b01e5d4": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3f77054caf": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-06d663e37a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b1861d938a": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-31f9300fb0": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-037c2ecb86": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-1b8be0151e": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b778777901": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b87cfb16ef": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-e7eeb8eff1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-40312166c1": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-733619e0ef": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-b440e7ed66": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-3fc07b1856": {
+      "narrator": "fude_default_female"
+    },
+    "jlpt-n3-vocab:openjlpt-ef9bb7868b": {
+      "narrator": "fude_default_female"
+    }
+  },
+  "groups": {},
+  "last_by_role": {},
+  "last_story_group_by_role": {}
+}

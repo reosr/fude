@@ -1,11 +1,13 @@
 import { notifyFudeLocalDataChanged } from "./supabase/events";
 import { getN3Progress, getProgress } from "./progress";
+import { ignoreDailyXp } from "./daily-activity";
 
 // =====================================================
 // STORAGE KEYS
 // =====================================================
 
 export const PROFILE_KEY = "fude_profile";
+
 
 export const XP_KEY = "fude_xp";
 export const XP_REWARDS_KEY = "fude_xp_rewards";
@@ -36,9 +38,8 @@ export const TOKEN_UPDATED_EVENT = "fude-token-updated";
 // ECONOMY CONFIGURATION
 // =====================================================
 
-// Token economy is paused while Fude focuses on its learning features.
-// Existing balances and ledgers remain untouched for a future RPG release.
-const TOKEN_ECONOMY_ENABLED = false;
+// Token economy diaktifkan untuk sistem Gacha dan reward game.
+const TOKEN_ECONOMY_ENABLED = true;
 
 // Level 1 membutuhkan 500 EXP.
 // Setiap level berikutnya membutuhkan tambahan 100 EXP.
@@ -72,10 +73,26 @@ export const JLPT_LEVEL_TOKEN_REWARDS: Record<string, number> = {
 // =====================================================
 
 export type FudeAudioSpeed = 0.75 | 0.85 | 0.9 | 1 | 1.15;
-export type FudeThemeId = "default" | "sakura" | "matcha" | "yoru" | "fuji" | "momiji" | "umi" | "neon-pop" | "akari" | "sumi" | "tsuki" | "kinpaku";
-const FUDE_THEME_IDS: readonly FudeThemeId[] = ["default", "sakura", "matcha", "yoru", "fuji", "momiji", "umi", "neon-pop", "akari", "sumi", "tsuki", "kinpaku"];
+export const FUDE_THEMES = [
+  { id: "default", label: "Default" },
+  { id: "sakura", label: "Sakura" },
+  { id: "matcha", label: "Matcha" },
+  { id: "yoru", label: "Yoru" },
+  { id: "fuji", label: "Fuji" },
+  { id: "momiji", label: "Momiji" },
+  { id: "umi", label: "Umi" },
+  { id: "neon-pop", label: "Neon Pop" },
+  { id: "akari", label: "Akari" },
+  { id: "sumi", label: "Sumi" },
+  { id: "tsuki", label: "Tsuki" },
+  { id: "kinpaku", label: "Kinpaku" },
+  { id: "kitsune", label: "Kitsune" },
+] as const;
+
+export type FudeThemeId = (typeof FUDE_THEMES)[number]["id"];
+
 export function isFudeThemeId(value: unknown): value is FudeThemeId {
-  return typeof value === "string" && FUDE_THEME_IDS.includes(value as FudeThemeId);
+  return typeof value === "string" && FUDE_THEMES.some((t) => t.id === value);
 }
 export type FudeVocabTrack = "minna" | "irodori" | "n3";
 export type FudeIrodoriCourseId =
@@ -98,6 +115,19 @@ export interface FudeProfile {
   audioSpeed?: FudeAudioSpeed;
   activeVocabularyTrack?: FudeVocabTrack;
   activeIrodoriCourseId?: FudeIrodoriCourseId;
+  // Preferensi tampilan Bingkai & Aura (tersinkron ke akun).
+  rankSide?: "light" | "dark" | "cute" | "cyber" | "ice";
+  rankVariant?: "ring" | "aura";
+  rankDockDetail?: "simple" | "full";
+  // Pilihan aura yang dipasang, per sisi (tema). Tetap ada rankTierChoice lama untuk kompatibilitas.
+  rankTierChoice?: "auto" | number;
+  rankTierChoiceLight?: "auto" | number;
+  rankTierChoiceDark?: "auto" | number;
+  rankTierChoiceCute?: "auto" | number;
+  rankTierChoiceCyber?: "auto" | number;
+  rankTierChoiceIce?: "auto" | number;
+  // Daftar Aura Frame Gacha yang sudah dimiliki (disinkronkan ke akun).
+  ownedGachaFrames?: string[];
 }
 
 export interface LevelInfo {
@@ -139,6 +169,16 @@ export const DEFAULT_PROFILE: FudeProfile = {
   audioSpeed: 1,
   activeVocabularyTrack: "minna",
   activeIrodoriCourseId: "starter",
+  rankSide: "light",
+  rankVariant: "ring",
+  rankDockDetail: "simple",
+  rankTierChoice: "auto",
+  rankTierChoiceLight: "auto",
+  rankTierChoiceDark: "auto",
+  rankTierChoiceCute: "auto",
+  rankTierChoiceCyber: "auto",
+  rankTierChoiceIce: "auto",
+  ownedGachaFrames: [],
 };
 
 // =====================================================
@@ -817,6 +857,7 @@ function syncCompletedActivityXp(): void {
   isSyncingCompletedXp = true;
 
   let xpAdded = 0;
+  let scaleAdjusted = 0;
 
   try {
     const oldXpRaw = localStorage.getItem(XP_KEY);
@@ -844,6 +885,7 @@ function syncCompletedActivityXp(): void {
         if (difference > 0 && !eventMap.has(adjustmentId)) {
           eventMap.set(adjustmentId, { id: adjustmentId, amount: difference });
           xpAdded += difference;
+          scaleAdjusted += difference;
         }
       } else {
         const hasLegacyClaim = [rewardId, ...legacyAliases].some((id) => rewards.has(id));
@@ -951,6 +993,7 @@ function syncCompletedActivityXp(): void {
     isSyncingCompletedXp = false;
   }
 
+  if (scaleAdjusted > 0) ignoreDailyXp(scaleAdjusted);
   if (xpAdded > 0) {
     window.dispatchEvent(new Event(XP_UPDATED_EVENT));
     notifyFudeLocalDataChanged(XP_KEY);
@@ -1687,6 +1730,76 @@ function readIrodoriCoursePreference(value: unknown): FudeIrodoriCourseId {
   }
 }
 
+function readRankSidePreference(value: unknown): "light" | "dark" | "cute" | "cyber" | "ice" {
+  if (value === "light" || value === "dark" || value === "cute" || value === "cyber" || value === "ice") return value;
+  try {
+    const legacy = localStorage.getItem("fude-rank-side");
+    if (legacy === "dark" || legacy === "cute" || legacy === "cyber" || legacy === "ice") return legacy;
+  } catch {
+    // Ignore storage errors.
+  }
+  return "light";
+}
+
+function readRankVariantPreference(value: unknown): "ring" | "aura" {
+  if (value === "ring" || value === "aura") return value;
+  try {
+    const legacy = localStorage.getItem("fude-rank-variant");
+    if (legacy === "aura") return "aura";
+  } catch {
+    // Ignore storage errors.
+  }
+  return "ring";
+}
+
+function readRankDockDetailPreference(value: unknown): "simple" | "full" {
+  if (value === "simple" || value === "full") return value;
+  try {
+    const legacy = localStorage.getItem("fude-rank-dock-detail");
+    if (legacy === "full") return "full";
+  } catch {
+    // Ignore storage errors.
+  }
+  return "simple";
+}
+
+function readOwnedGachaFrames(value: unknown): string[] {
+  if (!Array.isArray(value)) return [];
+  return Array.from(
+    new Set(
+      value.filter(
+        (id): id is string =>
+          typeof id === "string" && /^frame:(?:dark|cute|cyber|ice):[1-9]\d*$/.test(id)
+      )
+    )
+  );
+}
+
+function readRankTierChoicePreference(value: unknown, storageKey: string = "fude-rank-tier"): "auto" | number {
+  if (value === "auto") return "auto";
+  if (typeof value === "number" && Number.isInteger(value) && value >= 0) {
+    return value;
+  }
+  try {
+    const legacy = localStorage.getItem(storageKey);
+    if (legacy !== null && legacy !== "auto") {
+      const numberValue = Number(legacy);
+      if (Number.isInteger(numberValue) && numberValue >= 0) return numberValue;
+    }
+    // Fallback to global legacy key for side-specific reads.
+    if (storageKey !== "fude-rank-tier") {
+      const globalLegacy = localStorage.getItem("fude-rank-tier");
+      if (globalLegacy !== null && globalLegacy !== "auto") {
+        const numberValue = Number(globalLegacy);
+        if (Number.isInteger(numberValue) && numberValue >= 0) return numberValue;
+      }
+    }
+  } catch {
+    // Ignore storage errors.
+  }
+  return "auto";
+}
+
 export function getFudeProfile(): FudeProfile {
   if (typeof window === "undefined") {
     return DEFAULT_PROFILE;
@@ -1765,6 +1878,31 @@ export function getFudeProfile(): FudeProfile {
       audioSpeed: readAudioSpeedPreference(parsed.audioSpeed),
       activeVocabularyTrack: readVocabularyTrackPreference(parsed.activeVocabularyTrack),
       activeIrodoriCourseId: readIrodoriCoursePreference(parsed.activeIrodoriCourseId),
+      rankSide: readRankSidePreference(parsed.rankSide),
+      rankVariant: readRankVariantPreference(parsed.rankVariant),
+      rankDockDetail: readRankDockDetailPreference(parsed.rankDockDetail),
+      rankTierChoice: readRankTierChoicePreference(parsed.rankTierChoice),
+      rankTierChoiceLight: readRankTierChoicePreference(
+        parsed.rankTierChoiceLight ?? parsed.rankTierChoice,
+        "fude-rank-tier-light"
+      ),
+      rankTierChoiceDark: readRankTierChoicePreference(
+        parsed.rankTierChoiceDark ?? parsed.rankTierChoice,
+        "fude-rank-tier-dark"
+      ),
+      rankTierChoiceCute: readRankTierChoicePreference(
+        parsed.rankTierChoiceCute ?? parsed.rankTierChoice,
+        "fude-rank-tier-cute"
+      ),
+      rankTierChoiceCyber: readRankTierChoicePreference(
+        parsed.rankTierChoiceCyber ?? parsed.rankTierChoice,
+        "fude-rank-tier-cyber"
+      ),
+      rankTierChoiceIce: readRankTierChoicePreference(
+        parsed.rankTierChoiceIce ?? parsed.rankTierChoice,
+        "fude-rank-tier-ice"
+      ),
+      ownedGachaFrames: readOwnedGachaFrames(parsed.ownedGachaFrames),
     };
   } catch {
     return DEFAULT_PROFILE;

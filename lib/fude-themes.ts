@@ -30,10 +30,23 @@ export const FUDE_THEME_OPTIONS: FudeThemeOption[] = [
   { id: "akari", name: "Akari", description: "Fajar sakura · Torii · Fuji (terang)", surface: "#FFF9F3", background: "#F6EDE4", accent: "#B74F43", secondary: "#9A6B2E", text: "#342C2B", muted: "#635553" },
   { id: "sumi", name: "Sumi", description: "Arang · Perak · Cap merah", surface: "#1E1E1E", background: "#111111", accent: "#D9D4CB", secondary: "#9C968C", text: "#F5F4F4", muted: "#ACABAB" },
   { id: "tsuki", name: "Tsuki", description: "Malam bulan · Perak biru · Kuning pucat", surface: "#1B222C", background: "#0F1318", accent: "#AFC0DD", secondary: "#E8D79A", text: "#FDFBF5", muted: "#B1B1AE" },
-  { id: "kinpaku", name: "Kinpaku", description: "Hitam pekat · Emas daun", surface: "#1B1810", background: "#0C0B09", accent: "#E0B040", secondary: "#F3DFA2", text: "#FEFCF6", muted: "#B1AFAA" },
+  { id: "kitsune", name: "Kitsune", description: "Torii · Api rubah · Malam ungu", surface: "#21172E", background: "#170F22", accent: "#EB5230", secondary: "#E2AEFC", text: "#FBF6FD", muted: "#B4AAB7" },
 ];
 
 // Warna <meta name="theme-color"> = warna background tiap tema.
 export const THEME_META_COLORS = Object.fromEntries(
   FUDE_THEME_OPTIONS.map((theme) => [theme.id, theme.background])
 ) as Record<FudeThemeId, string>;
+
+// Key penyimpan profil (sama dengan PROFILE_KEY di lib/gamification.ts).
+const FUDE_PROFILE_STORAGE_KEY = "fude_profile";
+
+const THEME_IDS: string[] = FUDE_THEME_OPTIONS.map((theme) => theme.id);
+
+// Skrip inline untuk menerapkan tema tersimpan sebelum paint pertama.
+// Tanpa ini, HTML server selalu render data-fude-theme="default", jadi setiap
+// refresh mulai dari tema dasar sampai client effect (FudeThemeManager)
+// mengganti dengan tema yang tersimpan.
+// Baca dari localStorage, validasi ID tema, lalu set atribut html dan
+// perbarui <meta name="theme-color"> agar konsisten dengan FudeThemeManager.
+export const FUDE_THEME_INIT_SCRIPT = `(function(){try{var raw=localStorage.getItem(${JSON.stringify(FUDE_PROFILE_STORAGE_KEY)});if(raw){var p=JSON.parse(raw);var t=p&&p.themeId;if(${JSON.stringify(THEME_IDS)}.indexOf(t)>=0){document.documentElement.setAttribute('data-fude-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',${JSON.stringify(THEME_META_COLORS)}[t]||t);}}}}catch(e){}})()`;

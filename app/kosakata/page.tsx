@@ -1,24 +1,41 @@
 "use client";
 
 import Image from "next/image";
-
+import type { PointerEvent as ReactPointerEvent } from "react";
 import { getUnlockedVocab, getVocabSourceLabel, type VocabItem } from "../../lib/vocab";
-import { memo, useState, useEffect, useRef, useMemo, useDeferredValue } from "react";
+import {
+  memo,
+  useCallback,
+  useState,
+  useEffect,
+  useRef,
+  useMemo,
+  useDeferredValue,
+} from "react";
 import { getProgress, getN3Progress } from "../../lib/progress";
 import { getMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
-import { Search, X } from "lucide-react";
+import { ArrowUp, ArrowUpRight, Check, Search, X } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import SlidingTabs from "../../components/SlidingTabs";
 import JapaneseReading from "../../components/JapaneseReading";
 import practicalVocabData from "@/data/practical-vocab-index.json";
 import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } from "@/lib/vocab-preferences";
-import { typeBadgeClass } from "../../components/verbType";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import AudioButton from "@/components/AudioButton";
+import "../profil/fude-profile-themes.css";
+import "./kosakata.css";
+
+// Badge tipe kata kerja versi token tema.
+function vocabTypeBadgeClass(type: string): string {
+  const t = (type || "").toLowerCase();
+  if (t.includes("ichidan")) return "text-[rgb(var(--fp-success))] bg-[rgb(var(--fp-success-card))] border-[rgb(var(--fp-success-border)/0.4)]";
+  if (t.includes("godan")) return "text-[rgb(var(--fp-info))] bg-[rgb(var(--fp-info-card))] border-[rgb(var(--fp-info-border)/0.45)]";
+  return "text-[rgb(var(--fp-gold-bright))] bg-[rgb(var(--fp-gold)/0.12)] border-[rgb(var(--fp-gold)/0.35)]";
+}
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
@@ -59,6 +76,8 @@ const bgImages = [
 const VOCAB_ROW_HEIGHT = 148;
 const VOCAB_OVERSCAN_ROWS = 3;
 
+const ORBIT_KANJI = ["語", "学", "詞", "文", "読", "書"];
+
 function getVocabCardImage(kanji: string, kana: string): string {
   const key = `${kanji}-${kana}`;
   let hash = 0;
@@ -70,13 +89,76 @@ function getVocabCardImage(kanji: string, kana: string): string {
   return bgImages[hash % bgImages.length];
 }
 
+// Angka yang meloncat naik saat nilainya berubah.
+function useCountUp(target: number, duration = 650) {
+  const [display, setDisplay] = useState(0);
+  const displayRef = useRef(0);
+
+  useEffect(() => {
+    if (
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      displayRef.current = target;
+      setDisplay(target);
+      return;
+    }
+
+    const from = displayRef.current;
+    if (from === target) return;
+
+    let raf = 0;
+    const start = performance.now();
+    const tick = (now: number) => {
+      const progress = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const next = Math.round(from + (target - from) * eased);
+      displayRef.current = next;
+      setDisplay(next);
+      if (progress < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [target, duration]);
+
+  return display;
+}
+
+function HeroOrbit() {
+  return (
+    <div
+      aria-hidden="true"
+      className="fude-orbit pointer-events-none relative hidden shrink-0 md:block"
+    >
+      <span className="fude-orbit__core" />
+      <span className="fude-orbit__ring" />
+      {ORBIT_KANJI.map((char, index) => (
+        <span
+          key={char}
+          className="fude-orbit__arm"
+          style={{ transform: `rotate(${index * 60}deg)` }}
+        >
+          <span className="fude-orbit__node">
+            <span className="fude-orbit__char">{char}</span>
+          </span>
+        </span>
+      ))}
+      <span className="fude-orbit__center font-mincho">語</span>
+    </div>
+  );
+}
+
 // Kartu dibungkus memo: saat scroll hanya baris baru yang dirender,
 // kartu yang sudah tampil tidak dihitung ulang.
 const VocabCard = memo(function VocabCard({
   v,
+  index,
+  isMemorized,
   onSelect,
 }: {
   v: VocabItem;
+  index: number;
+  isMemorized: boolean;
   onSelect: (item: VocabItem) => void;
 }) {
   // Lebar kolom kiri dibuat tetap agar garis pemisah sejajar di semua card.
@@ -84,13 +166,39 @@ const VocabCard = memo(function VocabCard({
   const cardImage = getVocabCardImage(v.kanji, v.kana);
   const verbType = v.verbType;
 
+  // Spotlight + tilt 3D mengikuti kursor lewat CSS variable, tanpa re-render.
+  const handlePointerMove = (event: ReactPointerEvent<HTMLButtonElement>) => {
+    const el = event.currentTarget;
+    const rect = el.getBoundingClientRect();
+    const px = event.clientX - rect.left;
+    const py = event.clientY - rect.top;
+
+    el.style.setProperty("--mx", `${px}px`);
+    el.style.setProperty("--my", `${py}px`);
+    el.style.setProperty("--rx", `${((py / rect.height) - 0.5) * -9}deg`);
+    el.style.setProperty("--ry", `${((px / rect.width) - 0.5) * 11}deg`);
+    el.style.setProperty("--lift", "-6px");
+  };
+
+  const handlePointerLeave = (event: ReactPointerEvent<HTMLButtonElement>) => {
+    const el = event.currentTarget;
+    el.style.setProperty("--rx", "0deg");
+    el.style.setProperty("--ry", "0deg");
+    el.style.setProperty("--lift", "0px");
+  };
+
   return (
     <button
-      key={`${v.kanji}-${v.kana}`}
       type="button"
       onClick={() => onSelect(v)}
+      onPointerMove={handlePointerMove}
+      onPointerLeave={handlePointerLeave}
       aria-label={`Lihat detail kosakata ${v.kanji}, ${v.meaning}`}
-      className="fude-akari-photo-card group relative flex h-[132px] w-full overflow-hidden rounded-2xl border border-[#3A3732] bg-[#1E1D1B] text-left shadow-lg shadow-black/20 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#D6AD4F]/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C93438] focus-visible:ring-offset-2 focus-visible:ring-offset-[#171615]"
+      style={{
+        backgroundImage: "linear-gradient(140deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 55%, rgb(var(--fp-card-deep)))",
+        animationDelay: `${Math.min(index, 14) * 18}ms`,
+      }}
+      className="fude-vocab-card fude-akari-photo-card group relative flex h-[132px] w-full overflow-hidden rounded-[20px] border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] text-left shadow-[0_10px_28px_rgba(0,0,0,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--fp-gold)/0.6)] focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--fp-bg))]"
     >
       <Image
         src={cardImage}
@@ -99,34 +207,61 @@ const VocabCard = memo(function VocabCard({
         sizes="(max-width: 768px) 100vw, 33vw"
         unoptimized
         aria-hidden="true"
-        className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-30 transition-all duration-500 group-hover:scale-105 group-hover:opacity-40"
+        className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-25 transition-all duration-700 group-hover:scale-110 group-hover:opacity-40"
       />
 
-      <div className="fude-akari-photo-card__wash fude-akari-photo-card__wash--horizontal absolute inset-0 bg-gradient-to-r from-[#171615]/20 via-[#1E1D1B]/85 to-[#171615]/95" />
-      <div className="fude-akari-photo-card__edge absolute inset-y-0 left-0 w-[36%] bg-gradient-to-r from-transparent to-[#1E1D1B]/60" />
+      <div className="fude-akari-photo-card__wash fude-akari-photo-card__wash--horizontal absolute inset-0 bg-gradient-to-r from-[rgb(var(--fp-bg)/0.35)] via-[rgb(var(--fp-card)/0.88)] to-[rgb(var(--fp-bg)/0.95)]" />
+      <div className="fude-akari-photo-card__edge absolute inset-y-0 left-0 w-[36%] bg-gradient-to-r from-transparent to-[rgb(var(--fp-card)/0.6)]" />
+
+      <span aria-hidden="true" className="fude-vocab-card__spot absolute inset-0 z-[15] pointer-events-none" />
+      <span aria-hidden="true" className="fude-vocab-card__sheen absolute inset-0 z-[16] pointer-events-none" />
 
       <div className="relative z-10 flex h-full w-full min-w-0 items-stretch">
-        <div className={`fude-akari-photo-card__rail ${kanjiColWidth} relative flex shrink-0 flex-col items-center justify-center gap-2 overflow-hidden border-r border-white/10 px-3 py-3`}>
-          <span className="absolute left-3 top-3 h-1 w-6 rounded-full bg-[#D6AD4F]/80" />
-          <FitText
-            maxSize={36}
-            minSize={12}
-            className="fude-akari-photo-card__title font-mincho font-bold text-[#F2EDE3] transition-colors group-hover:text-[#F0D38A]"
-          >
-            {v.kanji}
-          </FitText>
+        <div className={`fude-akari-photo-card__rail ${kanjiColWidth} relative flex shrink-0 flex-col items-center justify-center gap-2 overflow-hidden border-r border-[rgb(var(--fp-line)/0.10)] px-3 py-3`}>
+          <span aria-hidden="true" className="fude-rail-glow pointer-events-none absolute inset-0" />
+
+          {isMemorized ? (
+            <span
+              title="Sudah hafal"
+              className="fude-mem-dot absolute left-3 top-3 z-10 flex h-5 w-5 items-center justify-center rounded-full bg-[rgb(var(--fp-success))] text-[rgb(var(--fp-bg))]"
+            >
+              <Check size={11} strokeWidth={3.2} />
+            </span>
+          ) : (
+            <span
+              aria-hidden="true"
+              className="absolute left-3 top-3 z-10 h-1 w-6 rounded-full bg-[rgb(var(--fp-gold-bright)/0.85)] transition-all duration-500 group-hover:w-8"
+            />
+          )}
+
+          <span className="relative z-10 block w-full transition-transform duration-500 group-hover:scale-[1.06]">
+            <FitText
+              maxSize={36}
+              minSize={12}
+              className="fude-akari-photo-card__title font-mincho font-bold text-[rgb(var(--fp-text))] transition-colors duration-300 group-hover:text-[rgb(var(--fp-gold-bright))]"
+            >
+              {v.kanji}
+            </FitText>
+          </span>
+
           {verbType && (
-            <span className={`fude-akari-type-badge rounded-md border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md ${typeBadgeClass(verbType)}`}>
+            <span className={`fude-akari-type-badge relative z-10 rounded-md border px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider backdrop-blur-md ${vocabTypeBadgeClass(verbType)}`}>
               {verbType}
             </span>
           )}
         </div>
 
         <div className="flex min-w-0 flex-1 flex-col justify-center gap-2 px-3 py-2.5">
-          <div className="flex min-w-0 items-center justify-end">
+          <div className="flex min-w-0 items-center justify-between gap-2">
+            <span
+              aria-hidden="true"
+              className="fude-card-arrow inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card-raised)/0.6)] text-[rgb(var(--fp-gold-bright))] opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"
+            >
+              <ArrowUpRight size={11} />
+            </span>
             <span
               title={getVocabSourceLabel(v)}
-              className="fude-akari-photo-card__label inline-flex max-w-full items-center truncate rounded-md border border-[#D6AD4F]/20 bg-[#26231F]/85 px-2 py-1 text-[9px] font-bold leading-none text-[#D8C79E] shadow-sm backdrop-blur-md"
+              className="fude-akari-photo-card__label inline-flex max-w-full items-center truncate rounded-full border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card-raised)/0.85)] px-2 py-1 text-[9px] font-bold leading-none text-[rgb(var(--fp-gold-pale))] shadow-sm backdrop-blur-md"
             >
               {getVocabSourceLabel(v)}
             </span>
@@ -138,15 +273,35 @@ const VocabCard = memo(function VocabCard({
             kana={v.kana}
             romaji={v.romaji}
             translation={v.meaning}
-            kanaClassName="fude-akari-photo-card__copy font-mincho text-[13px] leading-snug text-[#F0EDE6]"
-            romajiClassName="fude-akari-photo-card__muted mt-0.5 truncate text-[11px] italic leading-snug text-[#D9B66D]"
-            translationClassName="fude-akari-photo-card__copy mt-1 line-clamp-2 text-[13px] font-semibold leading-snug text-[#F3F0E9]"
+            kanaClassName="fude-akari-photo-card__copy font-mincho text-[13px] leading-snug text-[rgb(var(--fp-text))]"
+            romajiClassName="fude-akari-photo-card__muted mt-0.5 truncate text-[11px] italic leading-snug text-[rgb(var(--fp-gold-bright))]"
+            translationClassName="fude-akari-photo-card__copy mt-1 line-clamp-2 text-[13px] font-semibold leading-snug text-[rgb(var(--fp-text))]"
           />
         </div>
       </div>
     </button>
   );
 });
+
+function KosakataSkeleton() {
+  return (
+    <div className="space-y-6 pb-10" role="status" aria-live="polite">
+      <span className="sr-only">Memuat kosakata…</span>
+      <div aria-hidden="true" className="fude-skeleton h-[230px] rounded-[28px]" />
+      <div aria-hidden="true" className="fude-skeleton h-[52px] rounded-2xl" />
+      <div aria-hidden="true" className="flex flex-wrap gap-2">
+        <div className="fude-skeleton h-10 w-44 rounded-full" />
+        <div className="fude-skeleton h-10 w-24 rounded-full" />
+        <div className="fude-skeleton h-10 w-32 rounded-full" />
+      </div>
+      <div aria-hidden="true" className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {Array.from({ length: 6 }).map((_, index) => (
+          <div key={index} className="fude-skeleton h-[132px] rounded-[20px]" />
+        ))}
+      </div>
+    </div>
+  );
+}
 
 export default function Kosakata() {
   const { speed } = useAudioSpeed();
@@ -166,9 +321,12 @@ export default function Kosakata() {
   const [virtualRange, setVirtualRange] = useState({ startRow: 0, endRow: 12, columns: 1 });
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
+  const [showToTop, setShowToTop] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const vocabGridRef = useRef<HTMLDivElement | null>(null);
   const skipNextProfileRefreshRef = useRef(false);
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
+  const progressBarRef = useRef<HTMLDivElement | null>(null);
   const [isPlayingVocab, setIsPlayingVocab] = useState(false);
 
   useEffect(() => {
@@ -186,6 +344,51 @@ export default function Kosakata() {
 
     return () => window.cancelAnimationFrame(frame);
   }, []);
+
+  // Tombol "/" memfokuskan kolom pencarian dari mana saja.
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "/" || event.metaKey || event.ctrlKey || event.altKey) return;
+      const target = event.target as HTMLElement | null;
+      const tag = target?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || target?.isContentEditable) return;
+      event.preventDefault();
+      searchInputRef.current?.focus();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
+
+  // Scroll progress bar + tombol kembali ke atas.
+  useEffect(() => {
+    if (!isLoaded) return;
+    let raf = 0;
+
+    const update = () => {
+      raf = 0;
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - window.innerHeight;
+      const ratio = max > 0 ? Math.min(1, window.scrollY / max) : 0;
+      if (progressBarRef.current) {
+        progressBarRef.current.style.transform = `scaleX(${ratio})`;
+      }
+      const nextShow = window.scrollY > 520;
+      setShowToTop((prev) => (prev === nextShow ? prev : nextShow));
+    };
+
+    const onScroll = () => {
+      if (!raf) raf = window.requestAnimationFrame(update);
+    };
+
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      if (raf) window.cancelAnimationFrame(raf);
+    };
+  }, [isLoaded]);
 
   useEffect(() => {
     if (!trackReady) return;
@@ -257,7 +460,7 @@ export default function Kosakata() {
   const vocabPlaybackIdRef = useRef(0);
   const [vocabAudioError, setVocabAudioError] = useState(false);
 
-  const stopVocab = () => {
+  const stopVocab = useCallback(() => {
     vocabPlaybackIdRef.current += 1;
     audioRef.current?.pause();
     if (audioRef.current) {
@@ -266,7 +469,33 @@ export default function Kosakata() {
     }
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     setIsPlayingVocab(false);
+  }, []);
+
+  const closeWord = () => {
+    stopVocab();
+    setSelectedWord(null);
   };
+
+  // Esc menutup modal detail.
+  useEffect(() => {
+    if (!selectedWord) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        stopVocab();
+        setSelectedWord(null);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [selectedWord, stopVocab]);
+
+  // Kunci scroll halaman selama modal terbuka.
+  useEffect(() => {
+    if (!selectedWord) return;
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => { document.body.style.overflow = previous; };
+  }, [selectedWord]);
 
   // Item Irodori tanpa audioUrl dicari dari indeks rekaman kosakata Irodori
   // berdasarkan bacaan kanji+kana yang unik, bukan menebak file /audio/vocab.
@@ -549,7 +778,12 @@ export default function Kosakata() {
     ? remainingRows * VOCAB_ROW_HEIGHT - 16
     : 0;
 
-  if (!isLoaded) return null;
+  // Angka animasi untuk statistik hero.
+  const totalDisplay = useCountUp(sourceFilteredVocab.length);
+  const memorizedDisplay = useCountUp(memorizedCount);
+  const remainingDisplay = useCountUp(notMemorizedCount);
+
+  if (!isLoaded) return <KosakataSkeleton />;
 
   const selectedPracticalCategory = practicalVocabData.find((category) => category.id === categoryFilter);
   const minnaCount = vocabCounts.minna;
@@ -557,107 +791,174 @@ export default function Kosakata() {
   const irodoriCount = vocabCounts.irodori;
   const selectedIrodoriLabel = irodoriCourseLabel;
   const selectedVerbType = selectedWord?.verbType;
+  const memorizedPct = sourceFilteredVocab.length > 0
+    ? Math.round((memorizedCount / sourceFilteredVocab.length) * 100)
+    : 0;
 
   return (
-    <div className="space-y-6 pb-10 relative max-w-full overflow-x-clip">
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div>
-          <h2 className="text-3xl font-bold text-[#EAE6DD]">Daftar Kosakata</h2>
-          <p className="text-[#A3A099] text-sm mt-1">
-            {selectedPracticalCategory
-              ? `${sourceFilteredVocab.length} kosakata dari Ungkapan Praktis · ${selectedPracticalCategory.label}.`
-              : sourceFilter === "minna"
-                ? `${sourceFilteredVocab.length} kosakata dari Minna no Nihongo (sampai Bab ${currentBab}).`
-                : sourceFilter === "n3"
-                  ? `${sourceFilteredVocab.length} kosakata N3 (${isAdmin ? "semua bab" : `sampai Bab ${currentN3Bab}`}).`
-                  : `${sourceFilteredVocab.length} kosakata dari ${selectedIrodoriLabel}.`}
-          </p>
-          {categoryFilter && (
+    <div className="fude-kosakata-page relative isolate max-w-full space-y-6 overflow-x-clip pb-10">
+
+      <div className="fude-scroll-progress" aria-hidden="true">
+        <div ref={progressBarRef} className="fude-scroll-progress__bar" />
+      </div>
+
+      <header
+        className="fude-hero relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-8"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.16), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.09), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)",
+        }}
+      >
+        <span aria-hidden="true" className="fude-aurora fude-aurora--a" />
+        <span aria-hidden="true" className="fude-aurora fude-aurora--b" />
+
+        <div className="relative z-10 flex items-center justify-between gap-8">
+          <div className="min-w-0">
+            <p className="flex items-center gap-2 text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">
+              <span aria-hidden="true" className="fude-hero-dot inline-block h-1.5 w-1.5 rounded-full bg-[rgb(var(--fp-gold-bright))]" />
+              FUDE • ARSIP KOSAKATA
+            </p>
+            <h2 className="fude-hero-title mt-2 text-2xl font-black leading-tight md:text-4xl">
+              Daftar Kosakata
+            </h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
+              {selectedPracticalCategory
+                ? `${sourceFilteredVocab.length} kosakata dari Ungkapan Praktis · ${selectedPracticalCategory.label}.`
+                : sourceFilter === "minna"
+                  ? `${sourceFilteredVocab.length} kosakata dari Minna no Nihongo (sampai Bab ${currentBab}).`
+                  : sourceFilter === "n3"
+                    ? `${sourceFilteredVocab.length} kosakata N3 (${isAdmin ? "semua bab" : `sampai Bab ${currentN3Bab}`}).`
+                    : `${sourceFilteredVocab.length} kosakata dari ${selectedIrodoriLabel}.`}
+            </p>
+
+            <div className="mt-5 flex flex-wrap items-center gap-2">
+              <span className="fude-stat">Total <b>{totalDisplay}</b></span>
+              <span className="fude-stat fude-stat--ok">Sudah hafal <b>{memorizedDisplay}</b></span>
+              <span className="fude-stat fude-stat--warn">Belum <b>{remainingDisplay}</b></span>
+            </div>
+
+            <div className="mt-4 max-w-sm">
+              <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-[0.18em] text-[rgb(var(--fp-muted))]">
+                <span>Progres hafalan</span>
+                <span className="tabular-nums text-[rgb(var(--fp-gold-bright))]">{memorizedPct}%</span>
+              </div>
+              <div className="fude-progress mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-line)/0.14)]">
+                <div className="fude-progress__fill h-full rounded-full" style={{ width: `${memorizedPct}%` }} />
+              </div>
+            </div>
+
+            {categoryFilter && (
+              <button
+                type="button"
+                onClick={() => {
+                  setCategoryFilter(null);
+                  setSourceFilter(getActiveVocabularyTrack());
+                  window.history.replaceState(null, "", "/kosakata");
+                }}
+                className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-gold)/0.12)] px-3 py-1.5 text-xs font-semibold text-[rgb(var(--fp-gold-bright))] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[rgb(var(--fp-gold)/0.2)] hover:text-[rgb(var(--fp-gold-pale))]"
+              >
+                Tampilkan semua kosakata
+                <ArrowUpRight size={12} />
+              </button>
+            )}
+          </div>
+
+          <HeroOrbit />
+        </div>
+      </header>
+
+      <div className="fude-search group relative">
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 flex items-center pl-4">
+          <Search size={18} className="fude-search__icon text-[rgb(var(--fp-gold))]" />
+        </div>
+
+        <input
+          ref={searchInputRef}
+          type="text"
+          inputMode="search"
+          enterKeyHint="search"
+          autoComplete="off"
+          spellCheck={false}
+          placeholder="Cari kanji, kana, romaji, atau arti..."
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+          className="w-full rounded-2xl border border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-card)/0.85)] py-3.5 pl-11 pr-24 text-[rgb(var(--fp-text))] placeholder:text-[rgb(var(--fp-dim))] focus:outline-none"
+        />
+
+        <div className="absolute inset-y-0 right-3 z-10 flex items-center gap-2">
+          {search.length > 0 ? (
             <button
               type="button"
               onClick={() => {
-                setCategoryFilter(null);
-                setSourceFilter(getActiveVocabularyTrack());
-                window.history.replaceState(null, "", "/kosakata");
+                setSearch("");
+                searchInputRef.current?.focus();
               }}
-              className="mt-2 text-xs font-semibold text-[#D9B66D] hover:text-[#F0D38A]"
+              aria-label="Hapus pencarian"
+              className="flex h-7 w-7 items-center justify-center rounded-full bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))] transition-all duration-300 hover:rotate-90 hover:text-[rgb(var(--fp-text))]"
             >
-              Tampilkan semua kosakata
+              <X size={15} />
             </button>
+          ) : (
+            <kbd aria-hidden="true" className="fude-kbd hidden sm:inline-flex">/</kbd>
           )}
         </div>
       </div>
 
-      <div className="relative">
-        <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-          <Search size={18} className="text-[#A3A099]" />
-        </div>
-        
-        <input
-          type="text"
-          placeholder="Cari kanji, kana, romaji, atau arti..."
-          value={search}
-          onChange={(e) => setSearch(e.target.value)}
-          className="w-full bg-[#1E1D1B]/80 border border-[#33312E] text-[#EAE6DD] rounded-xl py-3 pl-10 pr-12 focus:outline-none focus:border-[#C93438] focus:ring-1 focus:ring-[#C93438] transition-all"
+      <div className="relative z-20 space-y-3 md:sticky md:top-3 md:rounded-2xl md:border md:border-[rgb(var(--fp-line)/0.12)] md:bg-[rgb(var(--fp-bg)/0.72)] md:p-3 md:shadow-[0_18px_50px_rgba(0,0,0,0.35)] md:backdrop-blur-xl">
+        {!categoryFilter && (
+          <SlidingTabs
+            variant="solid"
+            className="w-full max-w-xl"
+            options={[
+              { key: "minna", label: "Minna no Nihongo", count: minnaCount },
+              { key: "n3", label: "N3", count: n3Count },
+              { key: "irodori", label: selectedIrodoriLabel, count: irodoriCount },
+            ] as const}
+            value={sourceFilter}
+            onChange={(key) => {
+              if (sourceFilter === key) return;
+              setSourceFilter(key);
+              setMemFilter("all");
+              // saveFudeProfile dispatches this event synchronously.
+              skipNextProfileRefreshRef.current = true;
+              try {
+                setActiveVocabularyTrack(key);
+              } finally {
+                skipNextProfileRefreshRef.current = false;
+              }
+            }}
+          />
+        )}
+
+        {/* FILTER HAFALAN */}
+        <SlidingTabs
+          variant="tonal"
+          options={[
+            { key: "all", label: "Semua", count: sourceFilteredVocab.length },
+            { key: "belum", label: "Belum hafal", count: notMemorizedCount },
+            { key: "sudah", label: "Sudah hafal", count: memorizedCount },
+          ] as const}
+          value={memFilter}
+          onChange={setMemFilter}
         />
 
-        {search.length > 0 && (
-          <button
-            onClick={() => setSearch("")}
-            className="absolute inset-y-0 right-0 pr-3 flex items-center text-[#A3A099] hover:text-[#EAE6DD] transition-colors"
-          >
-            <X size={18} />
-          </button>
+        {(searchTerm || deferredMemFilter !== "all") && (
+          <p className="flex items-center gap-2 px-1 text-xs tabular-nums text-[rgb(var(--fp-muted))]" aria-live="polite">
+            <span
+              aria-hidden="true"
+              className={`inline-block h-1.5 w-1.5 rounded-full transition-colors duration-300 ${
+                isFilterPending ? "animate-pulse bg-[rgb(var(--fp-accent))]" : "bg-[rgb(var(--fp-gold-bright))]"
+              }`}
+            />
+            Menampilkan <b className="font-bold text-[rgb(var(--fp-text))]">{filteredVocab.length}</b> dari {sourceFilteredVocab.length} kosakata
+          </p>
         )}
       </div>
-
-      {!categoryFilter && (
-        <SlidingTabs
-          variant="solid"
-          className="w-full max-w-xl"
-          options={[
-            { key: "minna", label: "Minna no Nihongo", count: minnaCount },
-            { key: "n3", label: "N3", count: n3Count },
-            { key: "irodori", label: selectedIrodoriLabel, count: irodoriCount },
-          ] as const}
-          value={sourceFilter}
-          onChange={(key) => {
-            if (sourceFilter === key) return;
-            setSourceFilter(key);
-            setMemFilter("all");
-            // saveFudeProfile dispatches this event synchronously.
-            skipNextProfileRefreshRef.current = true;
-            try {
-              setActiveVocabularyTrack(key);
-            } finally {
-              skipNextProfileRefreshRef.current = false;
-            }
-          }}
-        />
-      )}
-
-      {/* FILTER HAFALAN */}
-      <SlidingTabs
-        variant="tonal"
-        options={[
-          { key: "all", label: "Semua", count: sourceFilteredVocab.length },
-          { key: "belum", label: "Belum hafal", count: notMemorizedCount },
-          { key: "sudah", label: "Sudah hafal", count: memorizedCount },
-        ] as const}
-        value={memFilter}
-        onChange={setMemFilter}
-      />
-
-      {(searchTerm || deferredMemFilter !== "all") && (
-        <p className="text-xs text-[#A3A099] tabular-nums" aria-live="polite">
-          Menampilkan <b className="font-bold text-[#EAE6DD]">{filteredVocab.length}</b> dari {sourceFilteredVocab.length} kosakata
-        </p>
-      )}
 
       <div
         ref={vocabGridRef}
         data-enter={enter.active ? (enter.phase % 2 ? "a" : "b") : "off"}
-        className={`fude-vocab-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 transition-opacity duration-150 ${
+        className={`fude-vocab-grid grid grid-cols-1 gap-4 transition-opacity duration-150 md:grid-cols-2 lg:grid-cols-3 ${
           isFilterPending ? "opacity-60" : "opacity-100"
         }`}
       >
@@ -668,13 +969,35 @@ export default function Kosakata() {
             style={{ height: `${topSpacerHeight}px`, gridColumn: "1 / -1" }}
           />
         )}
-        {visibleVocab.map((v) => (
-          <VocabCard key={`${v.kanji}-${v.kana}`} v={v} onSelect={setSelectedWord} />
+        {visibleVocab.map((v, index) => (
+          <VocabCard
+            key={`${v.kanji}-${v.kana}`}
+            v={v}
+            index={index}
+            isMemorized={memorizedKeySet.has(getMemorizedVocabKey(v))}
+            onSelect={setSelectedWord}
+          />
         ))}
 
         {filteredVocab.length === 0 && (
-          <div className="col-span-full text-center py-10 text-[#A3A099]">
-            Tidak ada kosakata yang cocok dengan pencarian &quot;{search}&quot;.
+          <div className="col-span-full flex flex-col items-center gap-3 rounded-3xl border border-dashed border-[rgb(var(--fp-gold-dark)/0.5)] bg-[rgb(var(--fp-card)/0.7)] px-6 py-14 text-center">
+            <span className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.1)] text-[rgb(var(--fp-gold-bright))]">
+              <Search size={20} />
+            </span>
+            <p className="text-sm text-[rgb(var(--fp-muted))]">
+              Tidak ada kosakata yang cocok dengan pencarian{" "}
+              <span className="font-semibold text-[rgb(var(--fp-text))]">&quot;{search}&quot;</span>.
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                setSearch("");
+                setMemFilter("all");
+              }}
+              className="rounded-full border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.12)] px-4 py-1.5 text-xs font-bold text-[rgb(var(--fp-gold-bright))] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[rgb(var(--fp-gold)/0.2)]"
+            >
+              Reset pencarian &amp; filter
+            </button>
           </div>
         )}
         {bottomSpacerHeight > 0 && (
@@ -686,96 +1009,123 @@ export default function Kosakata() {
         )}
       </div>
 
+      <button
+        type="button"
+        data-show={showToTop}
+        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+        aria-label="Kembali ke atas"
+        tabIndex={showToTop ? 0 : -1}
+        className="fude-to-top"
+      >
+        <ArrowUp size={18} />
+      </button>
+
       {selectedWord && (
-        <div 
-          className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200"
-          onClick={() => setSelectedWord(null)}
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Detail kosakata ${selectedWord.kanji}`}
+          className="fixed inset-0 z-[100] flex items-end justify-center sm:items-center sm:p-4"
+          onClick={closeWord}
         >
-          <div 
-            className="bg-[#1A1918] border border-[#33312E] rounded-3xl w-full max-w-xl shadow-2xl overflow-hidden animate-in zoom-in-95 duration-200 max-h-[90vh] overflow-y-auto"
+          <div aria-hidden="true" className="fude-word-modal__scrim absolute inset-0 bg-black/55 backdrop-blur-md" />
+
+          <div
+            className="fude-word-modal__panel relative flex max-h-[92vh] w-full max-w-xl flex-col overflow-hidden rounded-t-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] shadow-[0_24px_90px_rgba(0,0,0,0.55)] sm:rounded-[28px]"
             onClick={(e) => e.stopPropagation()}
           >
-            
-            <div className="flex justify-between items-center p-5 border-b border-[#33312E] sticky top-0 bg-[#1A1918]/90 backdrop-blur-md z-20">
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-bold text-[#C93438] bg-[#C93438]/10 px-2 py-1 rounded-md border border-[#C93438]/20">
+            <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[rgb(var(--fp-gold-bright)/0.7)] to-transparent" />
+
+            <div className="relative z-20 flex shrink-0 items-center justify-between gap-3 border-b border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.92)] px-5 py-4 backdrop-blur-md">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.12)] px-2.5 py-1 text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
                   {getVocabSourceLabel(selectedWord)}
                 </span>
                 {selectedVerbType && (
-                  <span className={`text-xs font-bold px-2 py-1 rounded-md border uppercase tracking-wider ${typeBadgeClass(selectedVerbType)}`}>
+                  <span className={`rounded-full border px-2.5 py-1 text-xs font-bold uppercase tracking-wider ${vocabTypeBadgeClass(selectedVerbType)}`}>
                     {selectedVerbType}
                   </span>
                 )}
               </div>
-              <button 
-                onClick={() => setSelectedWord(null)}
-                className="text-[#A3A099] hover:text-[#EAE6DD] transition-colors p-1 bg-[#262523] rounded-full"
+              <button
+                type="button"
+                onClick={closeWord}
+                aria-label="Tutup detail"
+                className="rounded-full border border-[rgb(var(--fp-line)/0.14)] bg-[rgb(var(--fp-card-raised))] p-2 text-[rgb(var(--fp-muted))] transition-all duration-300 hover:rotate-90 hover:border-[rgb(var(--fp-gold)/0.5)] hover:text-[rgb(var(--fp-text))]"
               >
-                <X size={20} />
+                <X size={18} />
               </button>
             </div>
 
-            <div className="relative p-8 pt-10 text-center min-h-[400px] flex flex-col justify-center">
-              
-              <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                <Image
-                  src={getVocabCardImage(selectedWord.kanji, selectedWord.kana)}
-                  alt=""
-                  fill
-                  sizes="100vw"
-                  unoptimized
-                  aria-hidden="true"
-                  className="w-full h-full object-cover opacity-20"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#1A1918] via-[#1A1918]/90 to-transparent"></div>
-              </div>
-
-              <div className="relative z-10 w-full">
-                <JapaneseReading allowIndexFallback
-                  kana={selectedWord.kana}
-                  romaji={selectedWord.romaji}
-                  translation={selectedWord.meaning}
-                  contentClassName="mb-1 block px-6 text-center"
-                  kanaClassName="mt-2 font-mincho text-xl leading-relaxed text-[#D6AD4F]"
-                  romajiClassName="mt-1 text-base text-[#A3A099]"
-                  translationClassName="mt-5 mb-6 block rounded-xl border border-[#33312E]/50 bg-[#262523]/80 p-5 text-xl font-bold text-[#EAE6DD] shadow-inner backdrop-blur-sm"
-                >
-                  <FitText maxSize={60} minSize={20} className="font-mincho text-[#EAE6DD]">
-                    {selectedWord.kanji}
-                  </FitText>
-                </JapaneseReading>
-
-                <KanjiStroke kanji={selectedWord.kanji} />
-                <KanaStroke kana={selectedWord.kana} />
-
-                <div className="flex gap-3 justify-center mt-6">
-                  <AudioButton
-                    variant="pill"
-                    tone="red"
-                    playing={isPlayingVocab}
-                    label="Dengar Suara"
-                    ariaLabel={`Dengarkan ${selectedWord.kana}`}
-                    onClick={() => playVocab(
-                      selectedWord.kana,
-                      sourceFilter === "irodori"
-                        ? selectedWord.audioUrl
-                        : selectedWord.minnaAudioUrl,
-                      selectedWord.kanji,
-                    )}
+            <div className="relative min-h-0 flex-1 overflow-y-auto">
+              <div className="relative flex min-h-[380px] flex-col justify-center px-6 py-9 text-center sm:px-8">
+                <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+                  <Image
+                    src={getVocabCardImage(selectedWord.kanji, selectedWord.kana)}
+                    alt=""
+                    fill
+                    sizes="(max-width: 640px) 100vw, 576px"
+                    unoptimized
+                    aria-hidden="true"
+                    className="object-cover opacity-25"
                   />
-                  {vocabAudioError && (
-                    <p role="status" className="text-center text-[11px] text-[#E7A1A1]">
-                      Audio tidak dapat diputar.
-                    </p>
-                  )}
+                  <div className="absolute inset-0 bg-gradient-to-t from-[rgb(var(--fp-card))] via-[rgb(var(--fp-card)/0.88)] to-[rgb(var(--fp-card)/0.35)]" />
+                  <span className="fude-word-glow" />
+                </div>
+
+                <div className="relative z-10 w-full">
+                  <JapaneseReading
+                    allowIndexFallback
+                    kana={selectedWord.kana}
+                    romaji={selectedWord.romaji}
+                    translation={selectedWord.meaning}
+                    contentClassName="mb-1 block px-6 text-center"
+                    kanaClassName="mt-2 font-mincho text-xl leading-relaxed text-[rgb(var(--fp-gold-bright))]"
+                    romajiClassName="mt-1 text-base text-[rgb(var(--fp-muted))]"
+                    translationClassName="mt-5 mb-6 block rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-[rgb(var(--fp-card-raised)/0.8)] p-5 text-xl font-bold text-[rgb(var(--fp-text))] shadow-inner backdrop-blur-sm"
+                  >
+                    <span className="block">
+                      <FitText maxSize={64} minSize={22} className="font-mincho text-[rgb(var(--fp-text))]">
+                        {selectedWord.kanji}
+                      </FitText>
+                    </span>
+                  </JapaneseReading>
+
+                  <KanjiStroke kanji={selectedWord.kanji} />
+                  <KanaStroke kana={selectedWord.kana} />
+
+                  <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+                    <AudioButton
+                      variant="pill"
+                      tone="red"
+                      playing={isPlayingVocab}
+                      label="Dengar Suara"
+                      ariaLabel={`Dengarkan ${selectedWord.kana}`}
+                      onClick={() => playVocab(
+                        selectedWord.kana,
+                        sourceFilter === "irodori"
+                          ? selectedWord.audioUrl
+                          : selectedWord.minnaAudioUrl,
+                        selectedWord.kanji,
+                      )}
+                    />
+                    {vocabAudioError && (
+                      <p role="status" className="text-[11px] text-[rgb(var(--fp-accent))]">
+                        Audio tidak dapat diputar.
+                      </p>
+                    )}
+                  </div>
                 </div>
               </div>
             </div>
 
+            <div className="relative z-20 flex shrink-0 items-center justify-between border-t border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.92)] px-5 py-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-[rgb(var(--fp-dim))]">
+              <span>FUDE • Kosakata</span>
+              <span className="hidden sm:inline">Esc untuk menutup</span>
+            </div>
           </div>
         </div>
       )}
-
     </div>
   );
 }

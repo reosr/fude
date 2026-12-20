@@ -5,6 +5,7 @@ import { Suspense } from "react";
 
 import IrodoriInteractiveLesson, { type IrodoriLessonContent } from "@/components/IrodoriInteractiveLesson";
 import { IRODORI_SPEAKERS } from "@/lib/irodori-speakers";
+import "../../../profil/fude-profile-themes.css";
 
 
 // Halaman dirender saat request dan tidak memerlukan instant-navigation validation.
@@ -290,7 +291,7 @@ export default function IrodoriPreIntermediateLessonTwoPage() {
     <Suspense
       fallback={
         <main className="mx-auto flex min-h-[45vh] max-w-xl items-center justify-center px-5 text-center">
-          <p className="text-sm text-[#A9A398]">Memuat pelajaran...</p>
+          <p className="text-sm text-[rgb(var(--fp-muted))]">Memuat pelajaran...</p>
         </main>
       }
     >

@@ -1,11 +1,11 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { useParams, useRouter } from "next/navigation";
+import { useState, useEffect, type CSSProperties } from "react";
+import { useParams } from "next/navigation";
+import "../../profil/fude-profile-themes.css";
 import Link from "next/link";
 import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult, JLPTSectionId } from "../../../data/jlpt-types";
 import {
-  ArrowLeft,
   PlayCircle,
   Trophy,
   CheckCircle2,
@@ -24,7 +24,6 @@ const SECTIONS: JLPTSectionId[] = ["vocab", "grammar", "reading", "listening"];
 
 export default function JLPTLevelPage() {
   const params = useParams();
-  const router = useRouter();
   const level = String(params.level ?? "").toUpperCase();
 
   const [levelData, setLevelData] = useState<JLPTLevelIndex | null>(null);
@@ -182,7 +181,7 @@ export default function JLPTLevelPage() {
 
   if (isLoading) {
     return (
-      <div className="text-center py-20 text-[#A3A099]">
+      <div className="text-center py-20 text-[rgb(var(--fp-muted))]">
         Memuat daftar ujian...
       </div>
     );
@@ -190,7 +189,7 @@ export default function JLPTLevelPage() {
 
   if (loadError) {
     return (
-      <div className="text-center py-20 text-[#A3A099]">
+      <div className="text-center py-20 text-[rgb(var(--fp-muted))]">
         Gagal memuat data JLPT. Silakan muat ulang halaman.
       </div>
     );
@@ -199,13 +198,13 @@ export default function JLPTLevelPage() {
   if (!levelData) {
     return (
       <div className="text-center py-20">
-        <h2 className="text-2xl font-bold text-[#EAE6DD] mb-4">
+        <h2 className="text-2xl font-bold text-[rgb(var(--fp-text))] mb-4">
           Level tidak ditemukan
         </h2>
 
         <Link
           href="/"
-          className="text-[#C93438] hover:underline"
+          className="text-[rgb(var(--fp-accent))] hover:underline"
         >
           Kembali ke Beranda
         </Link>
@@ -224,33 +223,38 @@ export default function JLPTLevelPage() {
   ).length;
 
   return (
-    <div className="max-w-4xl mx-auto space-y-6 pb-10">
-      {/* Tombol Back */}
-      <button
-        onClick={() => router.push("/jlpt")}
-        className="fude-inline-back flex items-center gap-2 text-sm font-bold text-[#A3A099] hover:text-[#EAE6DD] transition-colors mb-4"
-      >
-        <ArrowLeft size={16} />
-        Kembali ke Pilihan Level
-      </button>
-
+    <div className="fude-jlpt-page jlpt-page relative max-w-4xl mx-auto space-y-6 pb-10">
       {/* Header */}
-      <div className="border-b border-[#33312E] pb-6">
+      <header
+        className="jlpt-hero relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.16), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.09), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)",
+        }}
+      >
+        <span
+          aria-hidden="true"
+          className="jlpt-hero__mark pointer-events-none absolute -top-3 right-4 select-none font-serif text-[104px] leading-none text-[rgb(var(--fp-gold)/0.10)]"
+        >
+          {level}
+        </span>
+        <div className="relative">
+        <p className="text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">FUDE • SIMULASI JLPT</p>
         <div className="flex items-center gap-3 mb-2">
-          <Trophy className="text-[#B8860B]" size={28} />
+          <Trophy className="text-[rgb(var(--fp-gold-bright))]" size={28} />
 
-          <h2 className="text-3xl font-bold text-[#EAE6DD]">
+          <h2 className="text-3xl font-bold text-[rgb(var(--fp-text))]">
             Simulasi JLPT {level}
           </h2>
         </div>
 
-        <p className="text-[#A3A099] text-sm leading-relaxed">
+        <p className="mt-2 max-w-3xl text-[rgb(var(--fp-muted))] text-sm leading-relaxed">
           Pilih set ujian di bawah ini. Soal dikelompokkan menjadi Kosakata,
           Tata Bahasa, Membaca, dan Mendengar. Untuk N5 dan N4, timer mengikuti
           tiga sesi JLPT: Kosakata, Tata Bahasa + Membaca, lalu Mendengar.
         </p>
         {(level === "N5" || level === "N4") && (
-          <p className="mt-2 text-xs text-[#D9AD42]">
+          <p className="mt-2 text-xs text-[rgb(var(--fp-gold-bright))]">
             {level === "N5"
               ? "Waktu sesi: 20 menit · 40 menit · 30 menit."
               : "Waktu sesi: 25 menit · 55 menit · 35 menit."}
@@ -258,20 +262,20 @@ export default function JLPTLevelPage() {
         )}
 
         {sets.length > 0 && (
-          <div className="mt-5 bg-[#1E1D1B] border border-[#33312E] rounded-xl p-4">
+          <div className="mt-5 bg-[rgb(var(--fp-card-raised)/0.7)] border border-[rgb(var(--fp-gold)/0.2)] rounded-2xl p-4">
             <div className="flex flex-wrap justify-between gap-2 text-sm">
-              <span className="text-[#A3A099]">
+              <span className="text-[rgb(var(--fp-muted))]">
                 Set diselesaikan
               </span>
 
-              <span className="font-bold text-[#EAE6DD]">
+              <span className="font-bold text-[rgb(var(--fp-text))]">
                 {completedCount} / {sets.length}
               </span>
             </div>
 
-            <div className="h-2 bg-[#33312E] rounded-full mt-3 overflow-hidden">
+            <div className="h-2 bg-[rgb(var(--fp-track))] rounded-full mt-3 overflow-hidden">
               <div
-                className="h-full bg-[#B8860B] rounded-full transition-all"
+                className="h-full bg-[rgb(var(--fp-gold))] rounded-full transition-all"
                 style={{
                   width: `${
                     (completedCount / sets.length) * 100
@@ -280,12 +284,13 @@ export default function JLPTLevelPage() {
               />
             </div>
 
-            <p className="text-xs text-[#A3A099] mt-3">
+            <p className="text-xs text-[rgb(var(--fp-muted))] mt-3">
               Perfect Completed: {perfectCount} / {sets.length}
             </p>
           </div>
         )}
-      </div>
+        </div>
+      </header>
 
       {/* List Set Ujian */}
       <div className="space-y-4">
@@ -298,28 +303,31 @@ export default function JLPTLevelPage() {
             const isPerfect = result?.isPerfect ?? false;
             const completedOnce =
               result?.completedOnce ?? false;
+            const isPassed =
+              (isFinished || completedOnce) &&
+              (result?.score == null || result.score >= 60);
 
             let statusLabel = "BELUM DICOBA";
             let statusClass =
-              "bg-[#262523] text-[#A3A099]";
+              "bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-muted))]";
             let actionLabel = "Mulai Ujian";
 
             if (isPerfect) {
               statusLabel = "PERFECT COMPLETED";
               statusClass =
-                "bg-[#B8860B]/10 border border-[#B8860B]/30 text-[#B8860B]";
+                "bg-[rgb(var(--fp-gold)/0.1)] border border-[rgb(var(--fp-gold)/0.3)] text-[rgb(var(--fp-gold))]";
               actionLabel = "Lihat Hasil";
             } else if (isFinished || (completedOnce && !hasAnswers)) {
               statusLabel = "SUDAH DICOBA · BISA DIULANG";
               statusClass =
-                "bg-[#33312E] border border-[#55514B] text-[#C7C1B5]";
+                "bg-[rgb(var(--fp-track))] border border-[rgb(var(--fp-gold-dark))] text-[rgb(var(--fp-muted))]";
               actionLabel = isFinished
                 ? "Lihat Hasil"
                 : "Mulai Ujian";
             } else if (hasAnswers) {
               statusLabel = "SEDANG DIKERJAKAN";
               statusClass =
-                "bg-[#C93438]/10 border border-[#C93438]/30 text-[#C93438]";
+                "bg-[rgb(var(--fp-accent)/0.1)] border border-[rgb(var(--fp-accent)/0.3)] text-[rgb(var(--fp-accent))]";
               actionLabel = "Lanjutkan Ujian";
             }
 
@@ -327,28 +335,29 @@ export default function JLPTLevelPage() {
               <Link
                 key={set.id}
                 href={`/jlpt/${level}/${set.id}`}
-                className="w-full block text-left bg-[#1E1D1B] border border-[#33312E] hover:border-[#C93438] rounded-2xl p-6 transition-all group"
+                style={{ "--i": index } as CSSProperties}
+                className="jlpt-set-card w-full block text-left bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-gold)/0.28)] rounded-[24px] p-6 transition-all duration-500 group"
               >
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                   <div className="flex-1">
-                    <h3 className="text-xl font-bold text-[#EAE6DD] group-hover:text-[#C93438] transition-colors mb-2">
+                    <h3 className="text-xl font-bold text-[rgb(var(--fp-text))] group-hover:text-[rgb(var(--fp-accent))] transition-colors mb-2">
                       {set.title || `Set Ujian ${index + 1}`}
                     </h3>
 
-                    <div className="flex flex-wrap gap-2 text-xs font-bold text-[#A3A099]">
-                      <span className="bg-[#262523] px-2 py-1 rounded">
+                    <div className="flex flex-wrap gap-2 text-xs font-bold text-[rgb(var(--fp-muted))]">
+                      <span className="bg-[rgb(var(--fp-card-raised))] px-2 py-1 rounded">
                         {set.sectionCounts?.vocab || 0} Vocab
                       </span>
 
-                      <span className="bg-[#262523] px-2 py-1 rounded">
+                      <span className="bg-[rgb(var(--fp-card-raised))] px-2 py-1 rounded">
                         {set.sectionCounts?.grammar || 0} Tata Bahasa
                       </span>
 
-                      <span className="bg-[#262523] px-2 py-1 rounded">
+                      <span className="bg-[rgb(var(--fp-card-raised))] px-2 py-1 rounded">
                         {set.sectionCounts?.reading || 0} Membaca
                       </span>
 
-                      <span className="bg-[#262523] px-2 py-1 rounded">
+                      <span className="bg-[rgb(var(--fp-card-raised))] px-2 py-1 rounded">
                         {set.sectionCounts?.listening || 0} Mendengar
                       </span>
                     </div>
@@ -365,18 +374,24 @@ export default function JLPTLevelPage() {
 
                         {statusLabel}
                       </span>
+
+                      {isPassed && !isPerfect && (
+                        <span className="pointer-events-none inline-flex h-8 w-8 items-center justify-center rounded-full border-2 border-[rgb(var(--fp-accent)/0.7)] text-[9px] font-black leading-none text-[rgb(var(--fp-accent)/0.85)] rotate-[-12deg] motion-reduce:rotate-0">
+                          合格
+                        </span>
+                      )}
                     </div>
                   </div>
 
                   <div
                     className={`flex items-center gap-3 font-bold group-hover:translate-x-1 transition-transform whitespace-nowrap ${
                       isPerfect
-                        ? "text-[#B8860B]"
-                        : "text-[#C93438]"
+                        ? "text-[rgb(var(--fp-gold))]"
+                        : "text-[rgb(var(--fp-accent))]"
                     }`}
                   >
                     {(isFinished || hasAnswers) && result?.score !== null && result?.score !== undefined && (
-                      <span className="text-sm font-bold text-[#A3A099]">
+                      <span className="text-sm font-bold text-[rgb(var(--fp-muted))]">
                         Skor: {result.score}%
                       </span>
                     )}
@@ -394,8 +409,8 @@ export default function JLPTLevelPage() {
             );
           })
         ) : (
-          <div className="text-center py-16 bg-[#1E1D1B] border border-[#33312E] rounded-2xl">
-            <p className="text-[#A3A099]">
+          <div className="text-center py-16 bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-line)/0.10)] rounded-2xl">
+            <p className="text-[rgb(var(--fp-muted))]">
               Belum ada set ujian untuk level {level}.
             </p>
           </div>

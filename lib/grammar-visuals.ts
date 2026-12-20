@@ -3679,7 +3679,7 @@ function normalizeMinnaFormulaNotation(value: string): string {
   const protectedValues: string[] = [];
   const protect = (text: string) => "\uE000" + (protectedValues.push(text) - 1) + "\uE001";
 
-  let result = value
+  const result = value
     // Slot majemuk: lindungi hasilnya agar tidak terkena penggantian istilah berikutnya.
     .replace(/\b(?:orang\/topik|subjek\/topik|topik\/subjek|topik\/orang)\s*\+\s*は/giu, () => protect("[KB1 (topik)] + は"))
     .replace(/\bbenda\/orang\s*\+\s*が/giu, () => protect("[KB (benda/orang)] + が"))

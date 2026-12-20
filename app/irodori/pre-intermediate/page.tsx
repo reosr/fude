@@ -4,6 +4,7 @@ import Link from "next/link";
 import { BookOpen, CheckCircle2, Lock } from "lucide-react";
 import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progress";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import "../../profil/fude-profile-themes.css";
 
 const implementedLessons = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
 const lessons = [
@@ -38,28 +39,28 @@ export default function IrodoriPreIntermediatePage() {
 
   return (
     <main className="fude-irodori-course-list mx-auto max-w-5xl space-y-7 pb-12">
-      <header className="relative isolate overflow-hidden rounded-[28px] border border-[#80619B]/45 bg-gradient-to-br from-[#392B4D] via-[#1B1917] to-[#171615] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
-        <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[#D9C2F4]/[0.08]">彩</div>
+      <header className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-soft)/0.45)] bg-gradient-to-br from-[rgb(var(--fp-card-raised))] via-[rgb(var(--fp-bg))] to-[rgb(var(--fp-bg))] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
+        <div className="pointer-events-none absolute -right-5 -top-10 select-none font-mincho text-[180px] leading-none text-[rgb(var(--fp-gold-pale)/0.08)]">彩</div>
         <div className="relative z-10">
-          <p className="text-[9px] font-black tracking-[0.24em] text-[#C8A9EA]">IRODORI • PRA-MENENGAH</p>
+          <p className="text-[9px] font-black tracking-[0.24em] text-[rgb(var(--fp-gold-pale))]">IRODORI • PRA-MENENGAH</p>
           <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
-            <div><h1 className="font-mincho text-3xl font-bold text-[#F1EBDD] md:text-4xl">Pra-Menengah</h1><p className="mt-1 text-sm font-semibold text-[#C8A9EA]">Tingkat A2/B1 · {availableCount} dari 18 terbuka</p></div>
-            <span className="rounded-xl border border-[#B79ADE]/25 bg-[#80619B]/20 px-3 py-2 text-[10px] font-bold text-[#E3D5F6]">9 topik • {availableCount}/18 terbuka</span>
+            <div><h1 className="font-mincho text-3xl font-bold text-[rgb(var(--fp-gold-pale))] md:text-4xl">Pra-Menengah</h1><p className="mt-1 text-sm font-semibold text-[rgb(var(--fp-gold-pale))]">Tingkat A2/B1 · {availableCount} dari 18 terbuka</p></div>
+            <span className="rounded-xl border border-[rgb(var(--fp-gold-pale)/0.25)] bg-[rgb(var(--fp-gold-soft)/0.2)] px-3 py-2 text-[10px] font-bold text-[rgb(var(--fp-gold-pale))]">9 topik • {availableCount}/18 terbuka</span>
           </div>
-          <p className="mt-4 max-w-2xl text-sm leading-7 text-[#B6B0A5]">Mengembangkan kemampuan untuk memahami informasi yang lebih panjang, bertukar pendapat, menjelaskan pengalaman, membaca teks praktis, dan menyampaikan pesan dengan lebih terstruktur.</p>
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-[rgb(var(--fp-text))]">Mengembangkan kemampuan untuk memahami informasi yang lebih panjang, bertukar pendapat, menjelaskan pengalaman, membaca teks praktis, dan menyampaikan pesan dengan lebih terstruktur.</p>
           <div className="mt-5 max-w-md rounded-xl border border-white/[0.07] bg-black/20 p-3">
-            <div className="flex items-center justify-between text-[10px]"><span className="font-semibold text-[#A3A099]">Progres Irodori Pra-Menengah</span><span className="font-bold text-[#E3D5F6]">{completedCount}/18 selesai</span></div>
-            <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#302D29]"><div className="h-full rounded-full bg-gradient-to-r from-[#80619B] to-[#C8A9EA] transition-all" style={{ width: (completedCount / 18) * 100 + "%" }} /></div>
+            <div className="flex items-center justify-between text-[10px]"><span className="font-semibold text-[rgb(var(--fp-muted))]">Progres Irodori Pra-Menengah</span><span className="font-bold text-[rgb(var(--fp-gold-pale))]">{completedCount}/18 selesai</span></div>
+            <div className="mt-2 h-2 overflow-hidden rounded-full bg-[rgb(var(--fp-card))]"><div className="h-full rounded-full bg-gradient-to-r from-[rgb(var(--fp-gold-soft))] to-[rgb(var(--fp-gold-pale))] transition-all" style={{ width: (completedCount / 18) * 100 + "%" }} /></div>
             
           </div>
         </div>
       </header>
       <section className="space-y-4">
-        <div><p className="text-[9px] font-black tracking-[0.22em] text-[#C8A9EA]">MATERI PRA-MENENGAH A2/B1</p><h2 className="mt-1 text-xl font-black text-[#EAE6DD]">Daftar pelajaran</h2><p className="mt-1 text-xs leading-6 text-[#A9A398]">Sembilan topik dengan 18 pelajaran. Pelajaran dibuka bertahap sesuai progresmu; selesaikan satu pelajaran untuk membuka pelajaran berikutnya.</p></div>
+        <div><p className="text-[9px] font-black tracking-[0.22em] text-[rgb(var(--fp-gold-pale))]">MATERI PRA-MENENGAH A2/B1</p><h2 className="mt-1 text-xl font-black text-[rgb(var(--fp-gold-pale))]">Daftar pelajaran</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Sembilan topik dengan 18 pelajaran. Pelajaran dibuka bertahap sesuai progresmu; selesaikan satu pelajaran untuk membuka pelajaran berikutnya.</p></div>
         <div className="space-y-5">
           {topics.map((topic) => (
             <section key={topic} className="space-y-3">
-              <div className="flex items-center gap-3"><span className="h-px flex-1 bg-[#80619B]/35" /><h3 className="text-center text-[10px] font-black tracking-[0.14em] text-[#C8A9EA]">{topic}</h3><span className="h-px flex-1 bg-[#80619B]/35" /></div>
+              <div className="flex items-center gap-3"><span className="h-px flex-1 bg-[rgb(var(--fp-gold-soft)/0.35)]" /><h3 className="text-center text-[10px] font-black tracking-[0.14em] text-[rgb(var(--fp-gold-pale))]">{topic}</h3><span className="h-px flex-1 bg-[rgb(var(--fp-gold-soft)/0.35)]" /></div>
               <div className="grid gap-3 sm:grid-cols-2">
                 {lessons.filter((lesson) => lesson.topic === topic).map((lesson) => {
                   const lessonId = "preintermediate-" + String(lesson.number).padStart(2, "0");
@@ -67,19 +68,19 @@ export default function IrodoriPreIntermediatePage() {
                   const isCompleted = progress.completedLessons.includes(lessonId);
                   const isAvailable = isImplemented && (isAdmin || isIrodoriLessonUnlocked("pre-intermediate", lesson.number, progress.completedLessons));
                   const card = (
-                    <div className={"relative isolate h-full overflow-hidden rounded-2xl border p-4 shadow-lg shadow-black/10 transition-all " + (isAvailable ? "border-[#80619B]/35 bg-gradient-to-br from-[#392B4D]/60 to-[#191817] group-hover:-translate-y-0.5 group-hover:border-[#C8A9EA]/55" : "border-white/[0.07] bg-[#191817]/80 opacity-75")}>
-                      <div className="flex items-center justify-between gap-3"><span className="text-[9px] font-black tracking-[0.2em] text-[#C8A9EA]">PELAJARAN {String(lesson.number).padStart(2, "0")}</span><span className={"inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[9px] font-bold " + (isCompleted ? "border-emerald-500/25 bg-emerald-500/10 text-emerald-300" : isAvailable ? "border-[#B79ADE]/25 bg-[#80619B]/15 text-[#E3D5F6]" : "border-white/10 bg-white/[0.04] text-[#817A73]")}>{isCompleted ? <CheckCircle2 size={11} /> : isAvailable ? <BookOpen size={11} /> : <Lock size={11} />}{isCompleted ? "Selesai" : isAvailable ? "Bisa dipelajari" : "Terkunci"}</span></div>
-                      <h4 className="mt-3 text-sm font-bold leading-6 text-[#F1EBDD]">{lesson.title}</h4><p className="mt-2 text-[10px] leading-5 text-[#A9A398]">{lesson.description}</p>
+                    <div className={"relative isolate h-full overflow-hidden rounded-2xl border p-4 shadow-lg shadow-black/10 transition-all " + (isAvailable ? "border-[rgb(var(--fp-gold-soft)/0.35)] bg-gradient-to-br from-[rgb(var(--fp-card-raised)/0.6)] to-[rgb(var(--fp-bg))] group-hover:-translate-y-0.5 group-hover:border-[rgb(var(--fp-gold-pale)/0.55)]" : "border-white/[0.07] bg-[rgb(var(--fp-bg)/0.8)] opacity-75")}>
+                      <div className="flex items-center justify-between gap-3"><span className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-pale))]">PELAJARAN {String(lesson.number).padStart(2, "0")}</span><span className={"inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[9px] font-bold " + (isCompleted ? "border-emerald-500/25 bg-emerald-500/10 text-emerald-300" : isAvailable ? "border-[rgb(var(--fp-gold-pale)/0.25)] bg-[rgb(var(--fp-gold-soft)/0.15)] text-[rgb(var(--fp-gold-pale))]" : "border-white/10 bg-white/[0.04] text-[rgb(var(--fp-muted))]")}>{isCompleted ? <CheckCircle2 size={11} /> : isAvailable ? <BookOpen size={11} /> : <Lock size={11} />}{isCompleted ? "Selesai" : isAvailable ? "Bisa dipelajari" : "Terkunci"}</span></div>
+                      <h4 className="mt-3 text-sm font-bold leading-6 text-[rgb(var(--fp-gold-pale))]">{lesson.title}</h4><p className="mt-2 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">{lesson.description}</p>
                     </div>
                   );
-                  return isAvailable ? <Link key={lesson.number} href={"/irodori/pre-intermediate/lesson-" + lesson.number} className="group block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C8A9EA]">{card}</Link> : <div key={lesson.number}>{card}</div>;
+                  return isAvailable ? <Link key={lesson.number} href={"/irodori/pre-intermediate/lesson-" + lesson.number} className="group block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--fp-gold-pale))]">{card}</Link> : <div key={lesson.number}>{card}</div>;
                 })}
               </div>
             </section>
           ))}
         </div>
       </section>
-      <p className="rounded-2xl border border-[#80619B]/25 bg-[#2A2333]/70 p-4 text-xs leading-6 text-[#A9A398]"><span className="font-bold text-[#C8A9EA]">Catatan:</span> Pra-Menengah merupakan jalur A2/B1 tersendiri setelah materi Dasar. Tingkat bahasa pada aktivitas dapat berbeda antara A2 dan B1 sesuai target komunikasi di setiap pelajaran.</p>
+      <p className="rounded-2xl border border-[rgb(var(--fp-gold-soft)/0.25)] bg-[rgb(var(--fp-card)/0.7)] p-4 text-xs leading-6 text-[rgb(var(--fp-muted))]"><span className="font-bold text-[rgb(var(--fp-gold-pale))]">Catatan:</span> Pra-Menengah merupakan jalur A2/B1 tersendiri setelah materi Dasar. Tingkat bahasa pada aktivitas dapat berbeda antara A2 dan B1 sesuai target komunikasi di setiap pelajaran.</p>
     </main>
   );
 }

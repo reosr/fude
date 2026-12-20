@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
+import { getRenderScale } from "@/lib/device-tier";
+import { ORB_SPAN, renderOrbsGL } from "./spirit-orbs-gl";
 
 /**
  * Orb roh / cahaya yang bergerak dinamis di sekeliling avatar.
@@ -14,6 +16,7 @@ import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
  * kind "dark"  : campuran api roh (hitodama) yang berasap gelap dan orb kecil bercahaya
  *                (inti terang, halo lembut) yang meninggalkan ekor tipis.
  * kind "light" : mutiara dan bintang cahaya putih-emas dengan kilau.
+ * kind "cute"  : hati pastel, bintang imut, dan gelembung yang melintasi foto.
  *
  * Taruh komponen ini DI ANTARA lapisan cincin dan kotak avatar (sebelum <div> avatar), seperti
  * versi lama. Orb di sisi belakang digambar di kanvas yang tertutup foto, orb di sisi depan
@@ -32,8 +35,8 @@ const ORBS_CROSS_PHOTO = true;
 /** Aura gelap tipis berdenyut di belakang avatar (hanya kind "dark"). */
 const DARK_AURA = true;
 
-/** Ukuran kanvas relatif bingkai: 1.9 = 190% supaya orbit yang keluar dari tepi foto tidak terpotong. */
-const SPAN = 1.9;
+/** Ukuran kanvas relatif bingkai (lihat ORB_SPAN) supaya orbit yang keluar dari tepi foto tidak terpotong. */
+const SPAN = ORB_SPAN;
 
 const TAU = Math.PI * 2;
 const TRAIL_STEP = 0.034;
@@ -171,7 +174,7 @@ function orbState(o: OrbSpec, t: number, w: number, h: number): Pt {
 }
 
 export type OrbFrameParams = {
-  kind: "dark" | "light";
+  kind: "dark" | "light" | "cute";
   orbs: OrbSpec[];
   /** Ukuran bingkai avatar (px). */
   w: number;
@@ -180,6 +183,8 @@ export type OrbFrameParams = {
   accent: RGB;
   hot: RGB;
   compact: boolean;
+  /** Jumlah pita energi yang melilit avatar (0 = tanpa). */
+  ribbons: number;
 };
 
 function disc(c: Ctx, x: number, y: number, r: number, fill: string | CanvasGradient) {
@@ -364,6 +369,91 @@ function drawStarHead(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RG
   }
 }
 
+function drawCuteHeart(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB, rot: number) {
+  c.globalCompositeOperation = "lighter";
+  const halo = c.createRadialGradient(x, y, 0, x, y, r * 3.2);
+  halo.addColorStop(0, rgba(col, 0.42));
+  halo.addColorStop(0.5, rgba(col, 0.14));
+  halo.addColorStop(1, rgba(col, 0));
+  disc(c, x, y, r * 3.2, halo);
+
+  c.save();
+  c.translate(x, y);
+  c.rotate(rot);
+  c.beginPath();
+  c.moveTo(0, r * 0.95);
+  c.bezierCurveTo(-r * 1.35, r * 0.15, -r * 1.05, -r * 0.95, -r * 0.5, -r * 0.95);
+  c.bezierCurveTo(-r * 0.18, -r * 0.95, 0, -r * 0.62, 0, -r * 0.42);
+  c.bezierCurveTo(0, -r * 0.62, r * 0.18, -r * 0.95, r * 0.5, -r * 0.95);
+  c.bezierCurveTo(r * 1.05, -r * 0.95, r * 1.35, r * 0.15, 0, r * 0.95);
+  c.closePath();
+  c.globalCompositeOperation = "source-over";
+  const body = c.createLinearGradient(-r, -r, r, r);
+  body.addColorStop(0, rgba(hot, 1));
+  body.addColorStop(0.55, rgba(col, 1));
+  body.addColorStop(1, rgba(col, 0.9));
+  c.fillStyle = body;
+  c.fill();
+  c.lineWidth = Math.max(0.8, r * 0.16);
+  c.strokeStyle = "rgba(255,255,255,0.92)";
+  c.stroke();
+  c.beginPath();
+  c.ellipse(-r * 0.45, -r * 0.4, r * 0.26, r * 0.15, -0.6, 0, TAU);
+  c.fillStyle = "rgba(255,255,255,0.8)";
+  c.fill();
+  c.restore();
+}
+
+function drawCuteStar(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB, t: number, phase: number) {
+  c.globalCompositeOperation = "lighter";
+  const halo = c.createRadialGradient(x, y, 0, x, y, r * 3);
+  halo.addColorStop(0, rgba(col, 0.42));
+  halo.addColorStop(1, rgba(col, 0));
+  disc(c, x, y, r * 3, halo);
+
+  c.save();
+  c.translate(x, y);
+  c.rotate(t * 0.7 + phase);
+  const len = r * (1.7 + 0.25 * Math.sin(t * 4 + phase));
+  c.beginPath();
+  for (let i = 0; i < 8; i++) {
+    const ang = (i * Math.PI) / 4;
+    const rad = i % 2 === 0 ? len : len * 0.38;
+    const px = Math.cos(ang) * rad;
+    const py = Math.sin(ang) * rad;
+    if (i === 0) c.moveTo(px, py);
+    else c.lineTo(px, py);
+  }
+  c.closePath();
+  c.globalCompositeOperation = "source-over";
+  c.fillStyle = rgba(mixRgb(hot, col, 0.35), 0.95);
+  c.fill();
+  c.lineWidth = Math.max(0.6, r * 0.14);
+  c.strokeStyle = "rgba(255,255,255,0.9)";
+  c.stroke();
+  c.restore();
+}
+
+function drawCuteBubble(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB) {
+  c.globalCompositeOperation = "lighter";
+  const glow = c.createRadialGradient(x, y, r * 0.5, x, y, r * 2.6);
+  glow.addColorStop(0, rgba(col, 0.3));
+  glow.addColorStop(1, rgba(col, 0));
+  disc(c, x, y, r * 2.6, glow);
+  c.globalCompositeOperation = "source-over";
+  const g = c.createRadialGradient(x - r * 0.3, y - r * 0.35, r * 0.05, x, y, r);
+  g.addColorStop(0, "rgba(255,255,255,0.95)");
+  g.addColorStop(0.55, rgba(mixRgb(hot, col, 0.5), 0.75));
+  g.addColorStop(1, rgba(col, 0.35));
+  disc(c, x, y, r, g);
+  c.lineWidth = Math.max(0.6, r * 0.14);
+  c.strokeStyle = "rgba(255,255,255,0.85)";
+  c.beginPath();
+  c.arc(x, y, r, 0, TAU);
+  c.stroke();
+  disc(c, x - r * 0.32, y - r * 0.36, Math.max(0.5, r * 0.2), "rgba(255,255,255,0.9)");
+}
+
 function drawPearl(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB) {
   c.globalCompositeOperation = "lighter";
   const glow = c.createRadialGradient(x, y, r * 0.6, x, y, r * 2.8);
@@ -377,6 +467,108 @@ function drawPearl(c: Ctx, x: number, y: number, r: number, hot: RGB, col: RGB) 
   g.addColorStop(1, rgba(col, 0.4));
   disc(c, x, y, r, g);
   disc(c, x - r * 0.32, y - r * 0.36, Math.max(0.5, r * 0.2), "rgba(255,255,255,0.9)");
+}
+
+/**
+ * Pita energi: ribbon cahaya panjang yang melilit avatar di bidang miring, lewat belakang lalu depan foto.
+ * Lebar pita berputar (efek terpelintir), ekornya meruncing dan memudar, kepalanya berpendar.
+ */
+function drawRibbons(back: Ctx, front: Ctx, p: OrbFrameParams, t: number) {
+  const { w, kind, ribbons } = p;
+  const layerOf = (d: number): Ctx => (d <= 0 ? back : front);
+  const scale = Math.max(0.3, Math.min(1.3, w / 164));
+  const N = 70;
+  const TILTS = [-0.38, 0.52, -0.95];
+
+  for (let i = 0; i < ribbons; i++) {
+    const dir = i % 2 ? -1 : 1;
+    const Rx = w * (0.66 + 0.06 * i);
+    const Ry = Rx * (0.2 + 0.08 * i);
+    const tilt = TILTS[i % TILTS.length] + 0.12 * Math.sin(t * 0.35 + i * 2);
+    const ca = Math.cos(tilt);
+    const sa = Math.sin(tilt);
+    const speed = (0.8 + 0.2 * i) * dir;
+    const span = 3.3 + 0.4 * i;
+    const col = i % 2 ? p.accent : p.color;
+    const hot = p.hot;
+    const base = (kind === "cute" ? 8 : 10) * scale * (1 - 0.1 * i);
+
+    const pts: Pt[] = [];
+    const widths: number[] = [];
+    for (let k = 0; k <= N; k++) {
+      const u = k / N;
+      const th = t * speed + i * 2.1 - dir * u * span;
+      const breathe = 1 + 0.06 * Math.sin(3 * th + t * 1.3 + i);
+      const lx = Math.cos(th) * Rx * breathe;
+      const ly = Math.sin(th) * Ry * breathe;
+      const d = Math.sin(th);
+      const persp = 1 + 0.14 * d;
+      pts.push({ x: (lx * ca - ly * sa) * persp, y: (lx * sa + ly * ca) * persp, d });
+      const twist = 0.3 + 0.7 * Math.abs(Math.cos(th * 2.2 + t * 1.7));
+      widths.push(Math.max(0.2, base * Math.pow(1 - u, 0.75) * twist * (1 + 0.3 * d)));
+    }
+
+    const left: [number, number][] = [];
+    const right: [number, number][] = [];
+    for (let k = 0; k <= N; k++) {
+      const a = pts[Math.max(0, k - 1)];
+      const b = pts[Math.min(N, k + 1)];
+      const dx = a.x - b.x;
+      const dy = a.y - b.y;
+      const len = Math.hypot(dx, dy) || 1;
+      left.push([pts[k].x - (dy / len) * widths[k], pts[k].y + (dx / len) * widths[k]]);
+      right.push([pts[k].x + (dy / len) * widths[k], pts[k].y - (dx / len) * widths[k]]);
+    }
+
+    const head = pts[0];
+    const tail = pts[N];
+    const strength = 0.5 + 0.06 * i;
+    let a = 0;
+    while (a < N) {
+      const c = layerOf((pts[a].d + pts[a + 1].d) / 2);
+      let b = a + 1;
+      while (b < N && layerOf((pts[b].d + pts[b + 1].d) / 2) === c) b++;
+      const dim = c === back ? 0.8 : 0.55;
+      c.globalCompositeOperation = "lighter";
+      const g = c.createLinearGradient(head.x, head.y, tail.x, tail.y);
+      g.addColorStop(0, rgba(hot, strength * dim));
+      g.addColorStop(0.2, rgba(mixRgb(hot, col, 0.6), strength * 0.85 * dim));
+      g.addColorStop(0.6, rgba(col, strength * 0.38 * dim));
+      g.addColorStop(1, rgba(col, 0));
+      c.fillStyle = g;
+      c.beginPath();
+      c.moveTo(left[a][0], left[a][1]);
+      for (let k = a + 1; k <= b; k++) c.lineTo(left[k][0], left[k][1]);
+      for (let k = b; k >= a; k--) c.lineTo(right[k][0], right[k][1]);
+      c.closePath();
+      c.fill();
+
+      // Garis inti tipis yang lebih terang.
+      c.lineCap = "round";
+      c.lineJoin = "round";
+      c.lineWidth = Math.max(0.6, base * 0.2);
+      const g2 = c.createLinearGradient(head.x, head.y, tail.x, tail.y);
+      g2.addColorStop(0, rgba(hot, 0.9 * dim));
+      g2.addColorStop(0.5, rgba(hot, 0.18 * dim));
+      g2.addColorStop(1, rgba(hot, 0));
+      c.strokeStyle = g2;
+      c.beginPath();
+      c.moveTo(pts[a].x, pts[a].y);
+      for (let k = a + 1; k <= b; k++) c.lineTo(pts[k].x, pts[k].y);
+      c.stroke();
+      a = b;
+    }
+
+    // Kepala berpendar.
+    const hc = layerOf(head.d);
+    hc.globalCompositeOperation = "lighter";
+    const hr = base * (1.5 + 0.4 * head.d);
+    const g = hc.createRadialGradient(head.x, head.y, 0, head.x, head.y, hr * 3);
+    g.addColorStop(0, rgba(hot, 0.85));
+    g.addColorStop(0.3, rgba(col, 0.35));
+    g.addColorStop(1, rgba(col, 0));
+    disc(hc, head.x, head.y, hr * 3, g);
+  }
 }
 
 /**
@@ -400,8 +592,8 @@ export function renderSpiritOrbsFrame(back: Ctx, front: Ctx, p: OrbFrameParams, 
   const N = compact ? 14 : 26;
   // Semua ukuran mengikuti lebar bingkai, jadi dock dan profil terlihat sama (hanya beda skala).
   const scale = Math.max(0.3, Math.min(1.3, w / 164));
-  const headSize = 15 * scale;
-  const sparkScale = scale;
+  const headSize = (kind === "cute" ? 20 : 15) * scale;
+  const sparkScale = scale * (kind === "cute" ? 1.25 : 1);
 
   for (let i = 0; i < orbs.length; i++) {
     const o = orbs[i];
@@ -441,6 +633,36 @@ export function renderSpiritOrbsFrame(back: Ctx, front: Ctx, p: OrbFrameParams, 
         if (!compact) drawSparks(layerOf, o, t, w, h, 2, col, hot, 6, sparkScale);
         drawSmallOrb(hc, head.x, head.y, small, hot, col);
       }
+    } else if (kind === "cute") {
+      const sway = Math.sin(t * 1.6 + o.phase) * 0.35;
+      if (o.accent) {
+        drawTrail(layerOf, pts, r * 0.7, hot, col, 0.35, 0.9);
+        if (!compact) drawSparks(layerOf, o, t, w, h, 6, col, hot, -4, sparkScale);
+        drawCuteBubble(hc, head.x, head.y, r * 0.66, hot, col);
+      } else if (o.flame) {
+        drawTrail(layerOf, pts, r * 0.9, col, col, 0.3, 1.0);
+        if (!compact) drawSparks(layerOf, o, t, w, h, 8, col, hot, -5, sparkScale);
+        drawCuteHeart(hc, head.x, head.y, r * 0.95, hot, col, sway);
+      } else {
+        drawTrail(layerOf, pts, r * 0.8, hot, col, 0.32, 0.95);
+        if (!compact) drawSparks(layerOf, o, t, w, h, 7, col, hot, -4, sparkScale);
+        drawCuteStar(hc, head.x, head.y, r * 0.9 * flick, hot, col, t, o.phase);
+      }
+      // Debu kilau kecil yang berkelip di sepanjang lintasan.
+      if (!compact) {
+        for (let k = 2; k < pts.length; k += 4) {
+          const p = pts[k];
+          const tw = 0.5 + 0.5 * Math.sin(t * 7 + o.phase * 2 + k * 1.4);
+          if (tw < 0.22) continue;
+          const dc = layerOf(p.d);
+          const ox = Math.sin(k * 2.1 + o.phase) * 7 * scale;
+          const oy = Math.cos(k * 1.7 + o.phase) * 7 * scale;
+          const ds = (1.5 + (k % 3) * 0.75) * sparkScale * (0.7 + 0.45 * p.d) * tw;
+          dc.globalCompositeOperation = "lighter";
+          disc(dc, p.x + ox, p.y + oy, ds * 2.6, rgba(col, 0.26 * tw));
+          disc(dc, p.x + ox, p.y + oy, ds, rgba(mixRgb(hot, col, 0.3), 0.95 * tw));
+        }
+      }
     } else if (o.flame) {
       drawTrail(layerOf, pts, r, hot, col, 0.6, 1.3, hot);
       if (!compact) drawSparks(layerOf, o, t, w, h, 4, col, hot, -4, sparkScale);
@@ -454,8 +676,8 @@ export function renderSpiritOrbsFrame(back: Ctx, front: Ctx, p: OrbFrameParams, 
 }
 
 /** Membangun spesifikasi lintasan semua orb (deterministik: sama di server dan klien). */
-export function buildOrbs(kind: "dark" | "light", tierIndex: number, count: number): OrbSpec[] {
-  const rand = seeded(tierIndex * 733 + (kind === "dark" ? 11 : 29));
+export function buildOrbs(kind: "dark" | "light" | "cute", tierIndex: number, count: number): OrbSpec[] {
+  const rand = seeded(tierIndex * 733 + (kind === "dark" ? 11 : kind === "cute" ? 47 : 29));
   // Rank makin tinggi, gerakan makin cepat.
   const speed = Math.max(0.55, 1 - tierIndex * 0.035);
   // Bila tidak boleh melintas di foto, semua lintasan dibuat melebihi tepi foto.
@@ -525,7 +747,7 @@ const getReduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").m
 const getReducedServer = () => false;
 
 type SpiritOrbsProps = {
-  kind: "dark" | "light";
+  kind: "dark" | "light" | "cute";
   /** Indeks tingkat rank; menentukan kecepatan dan benih acak. */
   tierIndex: number;
   /** Jumlah orb. */
@@ -537,9 +759,11 @@ type SpiritOrbsProps = {
   compact: boolean;
   /** Warna berganti pelan (pelangi). */
   prism?: boolean;
+  /** Jumlah pita energi yang melilit avatar (0 = tanpa). */
+  ribbons?: number;
 };
 
-export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot, compact, prism = false }: SpiritOrbsProps) {
+export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot, compact, prism = false, ribbons = 0 }: SpiritOrbsProps) {
   const wrapRef = useRef<HTMLSpanElement>(null);
   const backRef = useRef<HTMLCanvasElement>(null);
   const frontRef = useRef<HTMLCanvasElement>(null);
@@ -575,6 +799,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
         w,
         h,
         compact,
+        ribbons,
         color: prism ? hueShift(baseColor, shift) : baseColor,
         accent: prism ? hueShift(baseAccent, shift) : baseAccent,
         hot: prism ? hueShift(baseHot, shift) : baseHot,
@@ -591,13 +816,16 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
         cx.clearRect(0, 0, cv.width, cv.height);
         cx.setTransform(dpr, 0, 0, dpr, cv.width / 2, cv.height / 2);
       }
-      renderSpiritOrbsFrame(cb, cf, params(), t);
+      const frame = params();
+      // WebGL dulu; canvas 2D hanya cadangan.
+      if (!renderOrbsGL(cb, cf, frame, t, orbState)) renderSpiritOrbsFrame(cb, cf, frame, t);
+      if (frame.ribbons > 0) drawRibbons(cb, cf, frame, t);
     };
 
     const resize = () => {
       w = wrap.clientWidth;
       h = wrap.clientHeight;
-      dpr = Math.min(2, window.devicePixelRatio || 1);
+      dpr = Math.min(2, window.devicePixelRatio || 1) * getRenderScale();
       const pw = Math.max(1, Math.round(w * SPAN * dpr));
       const ph = Math.max(1, Math.round(h * SPAN * dpr));
       if (back.width !== pw || back.height !== ph) {
@@ -631,7 +859,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
       ro.disconnect();
       io.disconnect();
     };
-  }, [reduced, kind, orbs, color, accent, hot, compact, prism]);
+  }, [reduced, kind, orbs, color, accent, hot, compact, prism, ribbons]);
 
   if (reduced) return null;
 

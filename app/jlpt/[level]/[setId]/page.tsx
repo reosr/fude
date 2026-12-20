@@ -5,6 +5,7 @@ import { useParams, useRouter } from "next/navigation";
 import JLPTQuiz from "../../../../components/JLPTQuiz";
 import jlptIndex from "../../../../data/jlpt-index.json";
 import type { JLPTLevelIndex, JLPTSetData } from "../../../../data/jlpt-types";
+import "../../../../app/profil/fude-profile-themes.css";
 
 export default function JLPTTestPage() {
   const params = useParams();
@@ -96,7 +97,7 @@ export default function JLPTTestPage() {
 
   if (isLoading) {
     return (
-      <div className="text-center py-20 text-[#A3A099]">
+      <div className="text-center py-20 text-[rgb(var(--fp-muted))]">
         Memuat soal ujian...
       </div>
     );
@@ -105,16 +106,10 @@ export default function JLPTTestPage() {
   if (loadError) {
     return (
       <div className="text-center py-20">
-        <p className="text-[#A3A099] mb-4">
+        <p className="text-[rgb(var(--fp-muted))] mb-4">
           Gagal memuat data ujian JLPT.
         </p>
 
-        <button
-          onClick={() => router.push(`/jlpt/${level}`)}
-          className="fude-inline-back text-[#C93438] hover:underline"
-        >
-          Kembali ke Daftar Set
-        </button>
       </div>
     );
   }
@@ -122,22 +117,16 @@ export default function JLPTTestPage() {
   if (!testSet) {
     return (
       <div className="text-center py-20">
-        <h2 className="text-2xl font-bold text-[#EAE6DD] mb-4">
+        <h2 className="text-2xl font-bold text-[rgb(var(--fp-text))] mb-4">
           Set Ujian tidak ditemukan
         </h2>
 
-        <button
-          onClick={() => router.push(`/jlpt/${level}`)}
-          className="fude-inline-back text-[#C93438] hover:underline"
-        >
-          Kembali ke Daftar Set
-        </button>
       </div>
     );
   }
 
   return (
-    <div className="max-w-4xl mx-auto pb-10">
+    <div className="fude-jlpt-page relative max-w-4xl mx-auto pb-10">
       <JLPTQuiz
         testSet={testSet}
         onBack={() => router.push(`/jlpt/${level}`)}

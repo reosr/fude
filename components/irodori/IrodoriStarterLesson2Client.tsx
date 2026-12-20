@@ -88,43 +88,43 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
       <div className="flex flex-wrap items-center justify-between gap-3">
         <Link
           href="/irodori/starter"
-          className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#1B1A18]/80 px-4 py-2 text-xs font-semibold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
+          className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-[rgb(var(--fp-card-deep)/0.8)] px-4 py-2 text-xs font-semibold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-gold)/0.4)] hover:text-[rgb(var(--fp-gold-pale))]"
         >
           <ArrowLeft size={15} />
           Daftar Pelajaran
         </Link>
-        <span className="rounded-full border border-[#D6AD4F]/25 bg-[#D6AD4F]/10 px-3 py-1.5 text-[10px] font-bold tracking-wider text-[#E7D2A1]">
+        <span className="rounded-full border border-[rgb(var(--fp-gold-soft)/0.25)] bg-[rgb(var(--fp-gold-soft)/0.1)] px-3 py-1.5 text-[10px] font-bold tracking-wider text-[rgb(var(--fp-gold-bright))]">
           PEMULA • A1
         </span>
       </div>
 
-      <header className="relative isolate overflow-hidden rounded-[28px] border border-[#79602F]/45 bg-gradient-to-br from-[#302319] via-[#1B1917] to-[#171615] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
-        <div className="pointer-events-none absolute -right-6 -top-10 select-none font-mincho text-[190px] leading-none text-[#D6AD4F]/[0.07]">
+      <header className="relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold)/0.45)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] via-[rgb(var(--fp-bg))] to-[rgb(var(--fp-bg))] p-6 shadow-[0_18px_60px_rgba(0,0,0,0.3)] md:p-9">
+        <div className="pointer-events-none absolute -right-6 -top-10 select-none font-mincho text-[190px] leading-none text-[rgb(var(--fp-gold-soft)/0.07)]">
           聞
         </div>
         <div className="relative z-10 max-w-2xl">
-          <p className="text-[9px] font-black tracking-[0.24em] text-[#D6AD4F]">
+          <p className="text-[9px] font-black tracking-[0.24em] text-[rgb(var(--fp-gold-soft))]">
             TOPIK 01 • MULAI BERBICARA BAHASA JEPANG
           </p>
-          <p className="mt-5 text-sm font-semibold text-[#B9A98B]">
+          <p className="mt-5 text-sm font-semibold text-[rgb(var(--fp-gold-bright))]">
             Pelajaran 2
           </p>
-          <h1 className="mt-1 font-mincho text-3xl font-bold text-[#F1EBDD] md:text-4xl">Maaf, saya kurang mengerti.</h1>
-          <p className="mt-2 font-mincho text-2xl text-[#D9B66D]">
+          <h1 className="mt-1 font-mincho text-3xl font-bold text-[rgb(var(--fp-gold-pale))] md:text-4xl">Maaf, saya kurang mengerti.</h1>
+          <p className="mt-2 font-mincho text-2xl text-[rgb(var(--fp-gold-bright))]">
             すみません、よくわかりません
           </p>
-          <p className="mt-4 max-w-xl text-sm leading-7 text-[#B6B0A5]">
+          <p className="mt-4 max-w-xl text-sm leading-7 text-[rgb(var(--fp-text))]">
             Belajar meminta pengulangan, membicarakan kemampuan bahasa, dan
             menanyakan cara menyebut sesuatu dalam bahasa Jepang.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
-            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]">
+            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]">
               3 target komunikasi
             </span>
-            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]">
+            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]">
               3 dialog orisinal
             </span>
-            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[#C9C3B8]">
+            <span className="rounded-lg border border-white/[0.08] bg-black/20 px-3 py-2 text-[10px] font-semibold text-[rgb(var(--fp-text))]">
               6 latihan situasi
             </span>
           </div>
@@ -133,10 +133,10 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
 
       <section className="space-y-3">
         <div>
-          <p className="text-[9px] font-black tracking-[0.22em] text-[#B8860B]">
+          <p className="text-[9px] font-black tracking-[0.22em] text-[rgb(var(--fp-gold))]">
             TUJUAN PEMBELAJARAN
           </p>
-          <h2 className="mt-1 text-xl font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-xl font-black text-[rgb(var(--fp-gold-pale))]">
             Setelah pelajaran ini, kamu bisa...
           </h2>
         </div>
@@ -144,12 +144,12 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
           {canDos.map((canDo, index) => (
             <div
               key={canDo.id}
-              className="flex items-start gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"
+              className="flex items-start gap-3 rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4"
             >
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#B8860B]/15 text-[10px] font-black text-[#D9B66D]">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[rgb(var(--fp-gold)/0.15)] text-[10px] font-black text-[rgb(var(--fp-gold-bright))]">
                 0{index + 1}
               </span>
-              <p className="text-xs leading-6 text-[#C7C1B5]">{canDo.text}</p>
+              <p className="text-xs leading-6 text-[rgb(var(--fp-text))]">{canDo.text}</p>
             </div>
           ))}
         </div>
@@ -157,19 +157,19 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
 
       <section className="space-y-4">
         <div className="flex items-center gap-3">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#C93438]/15 text-[#E46A6D]">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[rgb(var(--fp-accent)/0.15)] text-[rgb(var(--fp-accent))]">
             <MessageCircle size={18} />
           </span>
           <div>
-            <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
               KEGIATAN 01
             </p>
-            <h2 className="text-lg font-black text-[#EAE6DD]">
+            <h2 className="text-lg font-black text-[rgb(var(--fp-gold-pale))]">
               Meminta lawan bicara mengulangi ucapan
             </h2>
           </div>
         </div>
-        <p className="text-sm leading-7 text-[#A9A398]">
+        <p className="text-sm leading-7 text-[rgb(var(--fp-muted))]">
           Saat belum memahami ucapan seseorang, kamu tidak perlu menebak.
           Gunakan ungkapan sopan untuk meminta orang tersebut mengulanginya.
           Kamu juga bisa meminta lawan bicara berbicara lebih pelan.
@@ -180,21 +180,21 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
           utterances={repeatConversation}
         />
         <div className="grid gap-2 sm:grid-cols-2">
-          <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <p className="text-[9px] font-bold text-[#B8860B]">MINTA DIULANGI</p>
-            <p className="mt-2 font-mincho text-lg text-[#F1EBDD]">
+          <div className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+            <p className="text-[9px] font-bold text-[rgb(var(--fp-gold))]">MINTA DIULANGI</p>
+            <p className="mt-2 font-mincho text-lg text-[rgb(var(--fp-gold-pale))]">
               もういちど、お願いします。
             </p>
-            <p className="mt-1 text-xs text-[#A9A398]">
+            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
               Tolong ulangi sekali lagi.
             </p>
           </div>
-          <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <p className="text-[9px] font-bold text-[#B8860B]">MINTA LEBIH PELAN</p>
-            <p className="mt-2 font-mincho text-lg text-[#F1EBDD]">
+          <div className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+            <p className="text-[9px] font-bold text-[rgb(var(--fp-gold))]">MINTA LEBIH PELAN</p>
+            <p className="mt-2 font-mincho text-lg text-[rgb(var(--fp-gold-pale))]">
               ゆっくり、お願いします。
             </p>
-            <p className="mt-1 text-xs text-[#A9A398]">
+            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
               Tolong lebih pelan.
             </p>
           </div>
@@ -203,20 +203,20 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
 
       <section className="space-y-4">
         <div className="flex items-center gap-3">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#4D7198]/15 text-[#8CB0D8]">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[rgb(var(--fp-info)/0.15)] text-[rgb(var(--fp-info))]">
             <Languages size={18} />
           </span>
           <div>
-            <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
               KEGIATAN 02
             </p>
-            <h2 className="text-lg font-black text-[#EAE6DD]">
+            <h2 className="text-lg font-black text-[rgb(var(--fp-gold-pale))]">
               Menanyakan kemampuan berbahasa
             </h2>
           </div>
         </div>
-        <p className="text-sm leading-7 text-[#A9A398]">
-          <span className="font-mincho text-[#E7D2A1]">できますか？</span>{" "}
+        <p className="text-sm leading-7 text-[rgb(var(--fp-muted))]">
+          <span className="font-mincho text-[rgb(var(--fp-gold-bright))]">できますか？</span>{" "}
           dapat digunakan untuk menanyakan apakah seseorang bisa melakukan
           sesuatu. Dalam konteks ini, ungkapan tersebut dipakai untuk bertanya
           apakah lawan bicara bisa menggunakan suatu bahasa.
@@ -227,60 +227,60 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
           utterances={languageConversation}
         />
         <div className="grid gap-2 sm:grid-cols-3">
-          <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3">
-            <p className="text-[9px] font-bold text-[#B8860B]">BISA</p>
-            <p className="mt-2 font-mincho text-base text-[#F1EBDD]">
+          <div className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-3">
+            <p className="text-[9px] font-bold text-[rgb(var(--fp-gold))]">BISA</p>
+            <p className="mt-2 font-mincho text-base text-[rgb(var(--fp-gold-pale))]">
               はい、できます。
             </p>
-            <p className="mt-1 text-[10px] text-[#A9A398]">Ya, bisa.</p>
+            <p className="mt-1 text-[10px] text-[rgb(var(--fp-muted))]">Ya, bisa.</p>
           </div>
-          <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3">
-            <p className="text-[9px] font-bold text-[#B8860B]">BISA SEDIKIT</p>
-            <p className="mt-2 font-mincho text-base text-[#F1EBDD]">
+          <div className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-3">
+            <p className="text-[9px] font-bold text-[rgb(var(--fp-gold))]">BISA SEDIKIT</p>
+            <p className="mt-2 font-mincho text-base text-[rgb(var(--fp-gold-pale))]">
               はい、<ruby>少<rt>すこ</rt></ruby>しできます。
             </p>
-            <p className="mt-1 text-[10px] text-[#A9A398]">
+            <p className="mt-1 text-[10px] text-[rgb(var(--fp-muted))]">
               Ya, bisa sedikit.
             </p>
           </div>
-          <div className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-3">
-            <p className="text-[9px] font-bold text-[#B8860B]">TIDAK BEGITU BISA</p>
-            <p className="mt-2 font-mincho text-base text-[#F1EBDD]">
+          <div className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-3">
+            <p className="text-[9px] font-bold text-[rgb(var(--fp-gold))]">TIDAK BEGITU BISA</p>
+            <p className="mt-2 font-mincho text-base text-[rgb(var(--fp-gold-pale))]">
               いいえ、あまりできません。
             </p>
-            <p className="mt-1 text-[10px] text-[#A9A398]">
+            <p className="mt-1 text-[10px] text-[rgb(var(--fp-muted))]">
               Tidak, tidak begitu bisa.
             </p>
           </div>
         </div>
-        <p className="rounded-xl border border-[#B8860B]/15 bg-[#1B1A18] p-3 text-xs leading-6 text-[#A9A398]">
-          <span className="font-bold text-[#E7D2A1]">Perhatikan:</span>{" "}
+        <p className="rounded-xl border border-[rgb(var(--fp-gold)/0.15)] bg-[rgb(var(--fp-card-deep))] p-3 text-xs leading-6 text-[rgb(var(--fp-muted))]">
+          <span className="font-bold text-[rgb(var(--fp-gold-bright))]">Perhatikan:</span>{" "}
           あまり biasanya digunakan bersama bentuk negatif. Jadi
           あまりできません berarti tidak begitu bisa.
         </p>
-        <p className="rounded-xl border border-[#B8860B]/15 bg-[#1B1A18] p-3 text-xs leading-6 text-[#A9A398]">
-          <span className="font-bold text-[#E7D2A1]">Catatan:</span>{" "}
+        <p className="rounded-xl border border-[rgb(var(--fp-gold)/0.15)] bg-[rgb(var(--fp-card-deep))] p-3 text-xs leading-6 text-[rgb(var(--fp-muted))]">
+          <span className="font-bold text-[rgb(var(--fp-gold-bright))]">Catatan:</span>{" "}
           sebutkan nama bahasa sebelum できますか？, misalnya
-          <span className="font-mincho text-[#E7D2A1]"> <ruby>英語<rt>えいご</rt></ruby>、できますか？</span>{" "}
+          <span className="font-mincho text-[rgb(var(--fp-gold-bright))]"> <ruby>英語<rt>えいご</rt></ruby>、できますか？</span>{" "}
           untuk menanyakan bahasa Inggris.
         </p>
       </section>
 
       <section className="space-y-4">
         <div className="flex items-center gap-3">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#80619B]/15 text-[#B99AD8]">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[rgb(var(--fp-gold-soft)/0.15)] text-[rgb(var(--fp-gold-pale))]">
             <MessageCircle size={18} />
           </span>
           <div>
-            <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+            <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
               KEGIATAN 03
             </p>
-            <h2 className="text-lg font-black text-[#EAE6DD]">
+            <h2 className="text-lg font-black text-[rgb(var(--fp-gold-pale))]">
               Menanyakan cara mengatakan sesuatu
             </h2>
           </div>
         </div>
-        <p className="text-sm leading-7 text-[#A9A398]">
+        <p className="text-sm leading-7 text-[rgb(var(--fp-muted))]">
           Saat tidak tahu nama sebuah benda dalam bahasa Jepang, tunjuk bendanya
           dan tanyakan cara menyebutnya. Perhatikan jawaban, lalu ulangi kata
           yang baru kamu pelajari.
@@ -305,13 +305,13 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
             PRAKTIK SITUASI
           </p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">
             Pilih ungkapan yang sesuai
           </h2>
-          <p className="mt-1 text-xs leading-6 text-[#A9A398]">
+          <p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">
             Gunakan petunjuk situasi untuk memilih ungkapan. Jawab semua soal,
             lalu periksa hasil latihanmu.
           </p>
@@ -320,12 +320,12 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
           {situationQuestions.map((question, index) => (
             <article
               key={index}
-              className="rounded-2xl border border-white/[0.07] bg-[#1B1A18] p-4"
+              className="rounded-2xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4"
             >
-              <p className="text-[9px] font-black tracking-widest text-[#B8860B]">
+              <p className="text-[9px] font-black tracking-widest text-[rgb(var(--fp-gold))]">
                 SITUASI 0{index + 1}
               </p>
-              <p className="mt-3 min-h-12 text-xs font-semibold leading-6 text-[#EAE6DD]">
+              <p className="mt-3 min-h-12 text-xs font-semibold leading-6 text-[rgb(var(--fp-gold-pale))]">
                 <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{question.prompt}</JapaneseReading>
               </p>
               <div className="mt-3 space-y-2">
@@ -353,14 +353,14 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
                           : quizSubmitted && selected
                             ? "border-red-400/50 bg-red-400/10 text-red-200"
                             : selected
-                              ? "border-[#B8860B]/60 bg-[#B8860B]/10 text-[#F1EBDD]"
-                              : "border-white/[0.07] bg-black/15 text-[#A9A398] hover:border-white/20")
+                              ? "border-[rgb(var(--fp-gold)/0.6)] bg-[rgb(var(--fp-gold)/0.1)] text-[rgb(var(--fp-gold-pale))]"
+                              : "border-white/[0.07] bg-black/15 text-[rgb(var(--fp-muted))] hover:border-white/20")
                       }
                     >
                       <span className="mr-2 inline-block w-4 text-center">
                         {quizSubmitted && correct ? "✓" : selected ? "●" : "○"}
                       </span>
-                      <span className="font-mincho text-sm [&_rt]:text-[0.65em] [&_rt]:text-[#D6AD4F]">
+                      <span className="font-mincho text-sm [&_rt]:text-[0.65em] [&_rt]:text-[rgb(var(--fp-gold-soft))]">
                         {renderJapaneseOption(option)}
                       </span>
                     </button>
@@ -368,7 +368,7 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
                 })}
               </div>
               {quizSubmitted && (
-                <p className="mt-3 text-[10px] leading-5 text-[#A9A398]">
+                <p className="mt-3 text-[10px] leading-5 text-[rgb(var(--fp-muted))]">
                   {index === 2 ? (
                     <>
                       <ruby>少<rt>すこ</rt></ruby>し berarti “sedikit”.
@@ -398,8 +398,8 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
           ))}
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-          <p role="status" aria-live="polite" className="text-xs text-[#A9A398]">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+          <p role="status" aria-live="polite" className="text-xs text-[rgb(var(--fp-muted))]">
             {quizSubmitted
               ? "Hasil latihan: " + score + " dari " + situationQuestions.length + " benar."
               : answeredCount + " dari " + situationQuestions.length + " situasi dijawab."}
@@ -408,7 +408,7 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
             <button
               type="button"
               onClick={resetQuiz}
-              className="inline-flex items-center gap-2 rounded-lg border border-[#B8860B]/35 px-4 py-2 text-xs font-bold text-[#E7D2A1] hover:bg-[#B8860B]/10"
+              className="inline-flex items-center gap-2 rounded-lg border border-[rgb(var(--fp-gold)/0.35)] px-4 py-2 text-xs font-bold text-[rgb(var(--fp-gold-bright))] hover:bg-[rgb(var(--fp-gold)/0.1)]"
             >
               <RefreshCw size={13} />
               Ulangi latihan
@@ -428,36 +428,36 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
             KATA-KATA KATAKANA
           </p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">
             Baca kata serapan berikut
           </h2>
-          <p className="mt-1 text-xs leading-6 text-[#A9A398]">
+          <p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">
             Katakana sering digunakan untuk menulis kata yang berasal dari
             bahasa lain. Coba baca bentuk Jepang, romaji, dan artinya.
           </p>
         </div>
-        <p className="rounded-xl border border-[#B8860B]/15 bg-[#1B1A18] p-3 text-xs leading-6 text-[#C7C1B5]">
-          <span className="font-bold text-[#E7D2A1]">Tanda bunyi panjang:</span>{" "}
+        <p className="rounded-xl border border-[rgb(var(--fp-gold)/0.15)] bg-[rgb(var(--fp-card-deep))] p-3 text-xs leading-6 text-[rgb(var(--fp-text))]">
+          <span className="font-bold text-[rgb(var(--fp-gold-bright))]">Tanda bunyi panjang:</span>{" "}
           garis ー memanjangkan bunyi vokal sebelumnya, seperti pada
-          <span className="font-mincho text-[#E7D2A1]"> コーヒー</span> dan
-          <span className="font-mincho text-[#E7D2A1]"> ノート</span>.
+          <span className="font-mincho text-[rgb(var(--fp-gold-bright))]"> コーヒー</span> dan
+          <span className="font-mincho text-[rgb(var(--fp-gold-bright))]"> ノート</span>.
         </p>
         <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           {katakanaWords.map((item) => (
             <article
               key={item.word}
-              className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4"
+              className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4"
             >
 <JapaneseReading
                 allowIndexFallback
                 romaji={item.romaji}
                 translation={item.meaning}
-                contentClassName="font-mincho text-2xl font-bold leading-relaxed text-[#F1EBDD]"
-                romajiClassName="mt-1 text-sm italic text-[#B8860B]"
-                translationClassName="mt-2 text-xs leading-5 text-[#A9A398]"
+                contentClassName="font-mincho text-2xl font-bold leading-relaxed text-[rgb(var(--fp-gold-pale))]"
+                romajiClassName="mt-1 text-sm italic text-[rgb(var(--fp-gold))]"
+                translationClassName="mt-2 text-xs leading-5 text-[rgb(var(--fp-muted))]"
               >
                 {item.word}
               </JapaneseReading>
@@ -469,50 +469,50 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
 
       <section className="space-y-4">
         <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
             TIPS KEHIDUPAN DI JEPANG
           </p>
-          <h2 className="mt-1 text-lg font-black text-[#EAE6DD]">
+          <h2 className="mt-1 text-lg font-black text-[rgb(var(--fp-gold-pale))]">
             Kenali hal-hal di sekitar
           </h2>
         </div>
         <div className="grid gap-3 sm:grid-cols-2">
-          <article className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <h3 className="text-xs font-bold text-[#E7D2A1]">
+          <article className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+            <h3 className="text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
               Kartu izin tinggal
             </h3>
-            <p className="mt-2 text-xs leading-6 text-[#A9A398]">
+            <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]">
               <ruby>在留<rt>ざいりゅう</rt></ruby>カード adalah kartu yang
               memuat informasi penting mengenai status tinggal bagi orang
               asing yang memenuhi ketentuan. Kenali namanya saat membaca
               petunjuk atau dokumen resmi, dan simpan dokumen penting dengan aman.
             </p>
           </article>
-          <article className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <h3 className="text-xs font-bold text-[#E7D2A1]">
+          <article className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+            <h3 className="text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
               Makanan bernama おでん
             </h3>
-            <p className="mt-2 text-xs leading-6 text-[#A9A398]">
+            <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]">
               おでん adalah hidangan berkuah hangat yang populer, terutama saat
               cuaca dingin. Isinya dapat berupa lobak, telur, konnyaku, dan
               aneka olahan ikan.
             </p>
           </article>
-          <article className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <h3 className="text-xs font-bold text-[#E7D2A1]">
+          <article className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+            <h3 className="text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
               Singkatan sehari-hari
             </h3>
-            <p className="mt-2 text-xs leading-6 text-[#A9A398]">
+            <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]">
               コンビニ adalah singkatan dari コンビニエンスストア. スマホ
               adalah singkatan dari スマートフォン. Bentuk pendek seperti ini
               sering muncul dalam percakapan dan papan informasi.
             </p>
           </article>
-          <article className="rounded-xl border border-white/[0.07] bg-[#1B1A18] p-4">
-            <h3 className="text-xs font-bold text-[#E7D2A1]">
+          <article className="rounded-xl border border-white/[0.07] bg-[rgb(var(--fp-card-deep))] p-4">
+            <h3 className="text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
               Mengenal nyamuk
             </h3>
-            <p className="mt-2 text-xs leading-6 text-[#A9A398]">
+            <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-muted))]">
               Nyamuk disebut <ruby>蚊<rt>か</rt></ruby> (ka). Nyamuk dapat muncul
               terutama pada musim hangat. Perhatikan kasa jendela dan ikuti
               petunjuk penggunaan perlindungan dari gigitan serangga.
@@ -521,17 +521,17 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
         </div>
       </section>
 
-      <section className="rounded-2xl border border-[#B8860B]/25 bg-gradient-to-br from-[#2B2118] to-[#191817] p-5 md:p-6">
+      <section className="rounded-2xl border border-[rgb(var(--fp-gold)/0.25)] bg-gradient-to-br from-[rgb(var(--fp-card-deep))] to-[rgb(var(--fp-bg))] p-5 md:p-6">
         <div className="flex items-center gap-2">
-          <CheckCircle2 size={18} className="text-[#D9B66D]" />
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">
+          <CheckCircle2 size={18} className="text-[rgb(var(--fp-gold-bright))]" />
+          <p className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
             CEK TARGET KOMUNIKASI
           </p>
         </div>
-        <h2 className="mt-2 text-lg font-black text-[#F1EBDD]">
+        <h2 className="mt-2 text-lg font-black text-[rgb(var(--fp-gold-pale))]">
           Coba nilai kemampuanmu
         </h2>
-        <p className="mt-2 text-xs leading-6 text-[#B6B0A5]">
+        <p className="mt-2 text-xs leading-6 text-[rgb(var(--fp-text))]">
           Nilai kemampuanmu setelah mencoba dialog dan latihan. ★☆☆ berarti
           sudah bisa tetapi masih perlu latihan, ★★☆ berarti sudah bisa, dan
           ★★★ berarti bisa dengan baik. Penilaian ini membantu melihat kemampuan komunikasi yang masih perlu dilatih.
@@ -542,8 +542,8 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
               key={canDo.id}
               className="rounded-xl border border-white/[0.07] bg-black/15 p-3"
             >
-              <p className="text-xs font-semibold leading-5 text-[#EAE6DD]">
-                <span className="mr-2 text-[#D9B66D]">0{index + 1}</span>
+              <p className="text-xs font-semibold leading-5 text-[rgb(var(--fp-gold-pale))]">
+                <span className="mr-2 text-[rgb(var(--fp-gold-bright))]">0{index + 1}</span>
                 {canDo.text}
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
@@ -565,8 +565,8 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
                       className={
                         "rounded-lg border px-3 py-2 text-[10px] font-semibold transition-colors " +
                         (selected
-                          ? "border-[#D6AD4F]/60 bg-[#B8860B]/15 text-[#F0D99F]"
-                          : "border-white/[0.08] bg-[#24221F] text-[#A3A099] hover:border-white/20 hover:text-[#EAE6DD]")
+                          ? "border-[rgb(var(--fp-gold-soft)/0.6)] bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-pale))]"
+                          : "border-white/[0.08] bg-[rgb(var(--fp-card-deep))] text-[rgb(var(--fp-muted))] hover:border-white/20 hover:text-[rgb(var(--fp-gold-pale))]")
                       }
                     >
                       <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback>{option.label}</JapaneseReading>
@@ -601,21 +601,21 @@ export default function IrodoriPemulaLessonTwoClient({ data }: { data: IrodoriSt
 
           <Link
             href="/irodori/starter"
-            className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[#C7C1B5] transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD]"
+            className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-xs font-bold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-gold)/0.4)] hover:text-[rgb(var(--fp-gold-pale))]"
           >
             Daftar pelajaran
             <ArrowLeft size={15} className="rotate-180" />
           </Link>
         </div>
         {!quizSubmitted && (
-          <p className="mt-2 text-[10px] text-[#817A73]">
+          <p className="mt-2 text-[10px] text-[rgb(var(--fp-muted))]">
             Selesaikan kuis situasi dan isi ketiga penilaian target komunikasi untuk
             menyelesaikan pelajaran.
           </p>
         )}
       </section>
 
-      <p className="text-center text-[10px] leading-5 text-[#746F65]">
+      <p className="text-center text-[10px] leading-5 text-[rgb(var(--fp-dim))]">
         Materi dan dialog contoh disusun orisinal oleh Fude sebagai latihan
         komunikasi tingkat pemula.
       </p>

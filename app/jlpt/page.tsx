@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 
-import { useEffect, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useEffect, useState, type CSSProperties } from "react";
 import Link from "next/link";
-import { ArrowLeft, PlayCircle, Trophy } from "lucide-react";
+import { PlayCircle, Trophy } from "lucide-react";
 import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult } from "../../data/jlpt-types";
+import "../profil/fude-profile-themes.css";
 
 interface LevelSummary {
   level: string;
@@ -55,7 +55,6 @@ function getCompletedSetCount(sets: JLPTSetSummary[]): number {
 }
 
 export default function JLPTPage() {
-  const router = useRouter();
   const [summaries, setSummaries] = useState<LevelSummary[]>(
     LEVELS.map((level) => ({ level, totalSets: 0, completedSets: 0 }))
   );
@@ -127,39 +126,46 @@ export default function JLPTPage() {
   }, []);
 
   return (
-    <div className="mx-auto max-w-6xl space-y-6 pb-10">
-      <button
-        onClick={() => router.push("/")}
-        className="fude-inline-back mb-2 flex items-center gap-2 text-sm font-bold text-[#A3A099] transition-colors hover:text-[#EAE6DD]"
+    <div className="fude-jlpt-page jlpt-page relative mx-auto max-w-6xl space-y-6 pb-10">
+<header
+        className="jlpt-hero relative isolate overflow-hidden rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.35)] md:p-7"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 88% 12%, rgb(var(--fp-accent) / 0.16), transparent 36%), radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.09), transparent 42%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 68%)",
+        }}
       >
-        <ArrowLeft size={16} />
-        Kembali ke Beranda
-      </button>
-
-      <div className="border-b border-[#33312E] pb-6">
-        <div className="mb-2 flex items-center gap-3">
-          <Trophy className="text-[#B8860B]" size={28} />
-          <h2 className="text-3xl font-bold text-[#EAE6DD]">
+        <span
+          aria-hidden="true"
+          className="jlpt-hero__mark pointer-events-none absolute -top-3 right-4 select-none font-serif text-[104px] leading-none text-[rgb(var(--fp-gold)/0.10)]"
+        >
+          試
+        </span>
+        <div className="relative">
+        <p className="text-[10px] font-bold tracking-[0.3em] text-[rgb(var(--fp-gold))]">FUDE • LATIHAN UJIAN</p>
+        <div className="mt-1 flex items-center gap-3">
+          <Trophy className="text-[rgb(var(--fp-gold-bright))]" size={26} />
+          <h2 className="text-2xl font-black text-[rgb(var(--fp-text))] md:text-3xl">
             Latihan Soal JLPT
           </h2>
         </div>
-        <p className="text-sm leading-relaxed text-[#A3A099]">
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
           Pilih level yang ingin kamu latih. Setiap level memiliki kumpulan soal
           Kosakata, Tata Bahasa, Membaca, dan Mendengar.
         </p>
-      </div>
+        </div>
+      </header>
 
       {isLoading ? (
-        <div className="py-16 text-center text-sm text-[#A3A099]">
+        <div className="py-16 text-center text-sm text-[rgb(var(--fp-muted))]">
           Memuat level JLPT...
         </div>
       ) : loadError ? (
-        <div className="rounded-2xl border border-[#33312E] bg-[#1E1D1B] py-16 text-center text-sm text-[#A3A099]">
+        <div className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card))] py-16 text-center text-sm text-[rgb(var(--fp-muted))]">
           Gagal memuat data JLPT. Silakan muat ulang halaman.
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {summaries.map((summary) => {
+          {summaries.map((summary, summaryIndex) => {
             const details = LEVEL_DETAILS[summary.level];
             const percent = summary.totalSets > 0
               ? Math.round((summary.completedSets / summary.totalSets) * 100)
@@ -169,7 +175,8 @@ export default function JLPTPage() {
               <Link
                 key={summary.level}
                 href={`/jlpt/${summary.level}`}
-                className="group relative flex min-h-[210px] flex-col justify-between overflow-hidden rounded-2xl border border-[#33312E] bg-[#1E1D1B] p-5 transition-all hover:-translate-y-0.5 hover:border-[#B8860B]/70"
+                style={{ "--i": summaryIndex } as CSSProperties}
+                className="jlpt-level-card group relative flex min-h-[210px] flex-col justify-between overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card))] p-5 transition-all"
               >
                 <Image
                   src={details.image}
@@ -180,11 +187,11 @@ export default function JLPTPage() {
                   aria-hidden="true"
                   className="absolute inset-0 h-full w-full object-cover opacity-45 transition-all duration-500 group-hover:scale-105 group-hover:opacity-60"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/75 to-[#121110]/25" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[rgb(var(--fp-bg))] via-[rgb(var(--fp-bg)/0.75)] to-[rgb(var(--fp-bg)/0.25)]" />
 
                 <div className="relative z-10 flex items-start justify-between gap-3">
                   <div>
-                    <p className="text-4xl font-black tracking-tight text-white drop-shadow-md transition-colors group-hover:text-[#D9B66D]">
+                    <p className="text-4xl font-black tracking-tight text-white drop-shadow-md transition-colors group-hover:text-[rgb(var(--fp-gold-bright))]">
                       {summary.level}
                     </p>
                     <p className="mt-2 max-w-[240px] text-xs leading-relaxed text-white/85">
@@ -204,20 +211,20 @@ export default function JLPTPage() {
                         : "Belum ada set latihan"}
                     </span>
                     {summary.totalSets > 0 && (
-                      <span className="font-bold tabular-nums text-[#D9B66D]">
+                      <span className="font-bold tabular-nums text-[rgb(var(--fp-gold-bright))]">
                         {percent}%
                       </span>
                     )}
                   </div>
 
-                  <div className="h-1.5 overflow-hidden rounded-full bg-black/45">
+                  <div className="jlpt-level-card__bar">
                     <div
-                      className="h-full rounded-full bg-[#B8860B] transition-all duration-500"
+                      className="jlpt-level-card__fill"
                       style={{ width: `${percent}%` }}
                     />
                   </div>
 
-                  <div className="mt-4 flex items-center justify-end gap-2 text-sm font-bold text-[#D9B66D] transition-transform group-hover:translate-x-1">
+                  <div className="mt-4 flex items-center justify-end gap-2 text-sm font-bold text-[rgb(var(--fp-gold-bright))] transition-transform group-hover:translate-x-1">
                     Lihat Set
                     <PlayCircle size={20} />
                   </div>

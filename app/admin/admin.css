@@ -1,0 +1,107 @@
+/* Panel admin: gaya kaca, tab, dan animasi masuk. Warna ikut tema situs (--fp-*). */
+
+.admin-dash {
+  --admin-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Kartu: kaca, sudut lembut, muncul halus. */
+.admin-dash section {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 18px 44px -30px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgb(255 255 255 / 0.05);
+  animation: admin-rise 480ms var(--admin-ease) backwards;
+  transition: border-color 240ms ease, box-shadow 260ms ease;
+}
+.admin-dash section:hover {
+  border-color: rgb(var(--fp-gold-bright) / 0.4);
+}
+@keyframes admin-rise {
+  from { opacity: 0; transform: translateY(14px) scale(0.99); }
+}
+
+.admin-dash > header {
+  border-color: rgb(var(--fp-gold-dark) / 0.5) !important;
+  background:
+    radial-gradient(circle at 85% 15%, rgb(var(--fp-accent) / 0.2), transparent 42%),
+    radial-gradient(circle at 8% 110%, rgb(var(--fp-gold-bright) / 0.12), transparent 46%),
+    linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-hero-base)) 62%) !important;
+  box-shadow: 0 22px 60px -30px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgb(255 255 255 / 0.06) !important;
+  animation: admin-rise 560ms var(--admin-ease) backwards;
+}
+
+/* Bar tab: memendekkan halaman jadi beberapa kelompok. */
+.admin-tabs {
+  position: sticky;
+  top: 72px;
+  z-index: 40;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgb(var(--fp-line) / 0.1);
+  background: rgb(var(--fp-card-deep) / 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 4px;
+  box-shadow: 0 14px 34px -22px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgb(255 255 255 / 0.05);
+  animation: admin-rise 480ms var(--admin-ease) 80ms backwards;
+}
+.admin-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  padding: 8px 14px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: rgb(var(--fp-muted));
+  background: transparent;
+  transition: color 220ms ease, background-color 220ms ease, border-color 220ms ease, transform 200ms var(--admin-ease), box-shadow 240ms ease;
+}
+.admin-tab:hover {
+  color: rgb(var(--fp-text));
+  background: rgb(var(--fp-btn-hover) / 0.5);
+}
+.admin-tab:active {
+  transform: scale(0.97);
+}
+.admin-tab[aria-selected="true"] {
+  color: rgb(var(--fp-gold-pale));
+  border-color: rgb(var(--fp-gold-bright) / 0.55);
+  background: linear-gradient(150deg, rgb(var(--fp-gold) / 0.28), rgb(var(--fp-accent) / 0.14));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08), 0 8px 18px -12px rgb(var(--fp-gold) / 0.7);
+}
+.admin-tab:focus-visible {
+  outline: 2px solid rgb(var(--fp-gold-bright));
+  outline-offset: 2px;
+}
+.admin-tab__badge {
+  display: inline-flex;
+  min-width: 18px;
+  height: 18px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: rgb(var(--fp-accent) / 0.2);
+  padding: 0 5px;
+  font-size: 9px;
+  font-weight: 900;
+  color: rgb(var(--fp-gold-pale));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-dash section,
+  .admin-dash > header,
+  .admin-tabs {
+    animation: none !important;
+  }
+  .admin-dash section,
+  .admin-tab {
+    transition: none !important;
+  }
+}

@@ -10,6 +10,7 @@ import {
   Trophy,
 } from "lucide-react";
 import jlptData from "@/data/jlpt.json";
+import { CountUp } from "./CountUp";
 import storyIndex from "@/data/story-index.json";
 import practicalVocabData from "@/data/practical-vocab.json";
 import { getProgress } from "@/lib/progress";
@@ -260,7 +261,15 @@ export default function LearningJourneyOverview() {
                       : "fude-home-module-percent font-bold text-[#C5C0B7]"
                   }`}
                 >
-                  {pending ? "–" : notStarted ? "Belum mulai" : `${percent}%`}
+                  {pending ? (
+                    "–"
+                  ) : notStarted ? (
+                    "Belum mulai"
+                  ) : (
+                    <>
+                      <CountUp value={percent} enabled={!pending} />%
+                    </>
+                  )}
                 </span>
               </div>
 

@@ -68,42 +68,35 @@ function getBackNavigation(pathname: string | null): BackNavigation | null {
   return { href: "/", label: "Beranda", scope: "default" };
 }
 
+/**
+ * Posisi tombol kembali, SAMA di semua halaman (dipakai juga oleh BackButton):
+ * - HP: pojok kiri atas.
+ * - Tablet / laptop kecil (md sampai 2xl): pojok kiri atas, konten diberi ruang di atas (globals.css).
+ * - Layar >= 2xl: di gutter kiri, di luar kolom konten utama (max-w-6xl = 72rem, sesuai layout.tsx).
+ */
+export const BACK_BUTTON_POSITION =
+  "pointer-events-none fixed left-3 top-4 z-[55] md:left-4 md:top-6 2xl:left-auto 2xl:right-[calc(50vw_+_36rem_+_1rem)]";
+
 export default function MobileBackButton() {
   const pathname = usePathname();
   const navigation = getBackNavigation(pathname);
 
   if (!navigation) return null;
 
-  const useDesktopFixedPosition = [
-    "irodori-course",
-    "irodori-lesson",
-    "practical-category",
-  ].includes(navigation.scope);
-
-  // Halaman tingkat atas (kosakata, konjugasi, profil, dst.) juga memakai tombol ini di desktop,
-  // sejajar dengan tepi kiri konten. Halaman lain sudah punya tautan kembali sendiri di desktop.
-  const showOnDesktopAtContentEdge = navigation.scope === "default";
-
   return (
     <div
       data-mobile-back-scope={navigation.scope}
-      data-desktop-back={showOnDesktopAtContentEdge ? "true" : undefined}
-      className={`pointer-events-none fixed left-5 top-5 z-[55] ${
-        useDesktopFixedPosition
-          ? "md:left-[18rem] md:top-6"
-          : showOnDesktopAtContentEdge
-            ? "md:left-[max(2rem,calc((100vw-72rem)/2+2rem))] md:top-6"
-            : "md:hidden"
-      }`}
+      data-desktop-back="true"
+      className={BACK_BUTTON_POSITION}
     >
       <Link
         href={navigation.href}
         aria-label={navigation.label === "Beranda" ? "Kembali ke Beranda" : "Kembali"}
         title={navigation.label === "Beranda" ? "Kembali ke Beranda" : "Kembali"}
-        className="fude-back-action fude-mobile-back-link pointer-events-auto"
+        className="fude-back-action fude-mobile-back-link pointer-events-auto max-2xl:!gap-0 max-2xl:!px-3"
       >
         <ArrowLeft size={14} className="fude-back-action-icon" />
-        {navigation.label}
+        <span className="max-2xl:sr-only">{navigation.label}</span>
       </Link>
     </div>
   );

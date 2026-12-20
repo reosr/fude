@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { createPortal } from "react-dom";
 import {
   DndContext,
@@ -20,7 +20,7 @@ import {
   type DragStartEvent,
   type UniqueIdentifier,
 } from "@dnd-kit/core";
-import { SortableContext, arrayMove, rectSortingStrategy, useSortable } from "@dnd-kit/sortable";
+import { SortableContext, arrayMove, rectSwappingStrategy, useSortable } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
 import {
   ArrowRight,
@@ -36,7 +36,7 @@ import {
   X,
 } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
-import { GRAMMAR_ROLE_COLORS, type GrammarColorSegment, type GrammarRole } from "@/components/GrammarPatternDisplay";
+import type { GrammarColorSegment, GrammarRole } from "@/components/GrammarPatternDisplay";
 
 export interface ArrangeSentence {
   segments: GrammarColorSegment[];
@@ -49,8 +49,12 @@ type Tile = {
   id: number;
   text: string;
   role?: GrammarRole;
+  /** Untuk kartu partikel: peran kata yang diikutinya (warna kartu ikut kata itu). */
+  host?: GrammarRole;
   distractor?: boolean;
 };
+
+type WordPart = { text: string; role?: GrammarRole; host?: GrammarRole };
 
 type Board = { tray: number[]; answer: number[] };
 type Status = "idle" | "wrong" | "correct";
@@ -58,6 +62,40 @@ type Mark = "ok" | "bad" | undefined;
 type Zone = "answer" | "tray";
 
 const NEUTRAL = "#C8C5BC";
+
+/* Satu warna per peran, supaya topik, tempat, waktu, tujuan, dst. langsung bisa dibedakan. */
+const ROLE_TONE: Record<GrammarRole, string> = {
+  topic: "#B79CF0",
+  subject: "#5FD0B5",
+  object: "#6FA8F5",
+  complement: "#9AA6F7",
+  modifier: "#B8C4D6",
+  quantity: "#C6D86B",
+  time: "#5CC8F2",
+  location: "#F5A742",
+  destination: "#F2784B",
+  reason: "#F08BA0",
+  method: "#D58FD9",
+  predicate: "#F4D35E",
+  action: "#F4D35E",
+  polite: "#E8C547",
+  adverb: "#9FE0B0",
+  relation: "#B8B2C8",
+  question: "#FF6B6B",
+  qmark: "#FF6B6B",
+};
+
+const ROLE_TAG: Record<GrammarRole, string> = {
+  topic: "Topik", subject: "Pelaku", predicate: "Predikat", action: "Kata kerja", object: "Objek",
+  reason: "Alasan", destination: "Tujuan", location: "Tempat", method: "Cara", time: "Waktu",
+  quantity: "Jumlah", adverb: "Keterangan", relation: "Penghubung", question: "Kata tanya",
+  qmark: "Tanya", polite: "Sopan", modifier: "Penjelas", complement: "Pelengkap",
+};
+
+function toneOf(tile: Tile): string {
+  if (tile.role === "relation" && tile.host) return ROLE_TONE[tile.host];
+  return tile.role ? ROLE_TONE[tile.role] : NEUTRAL;
+}
 const OK_COLOR = "#4ADE80";
 const BAD_COLOR = "#F87171";
 
@@ -116,25 +154,25 @@ function stripRubyTags(text: string): string {
   return text.replace(/<rt\b[^>]*>[\s\S]*?<\/rt>/gi, "").replace(/<[^>]+>/g, "");
 }
 
-function splitIntoWords(part: string, role?: GrammarRole): { text: string; role?: GrammarRole }[] {
+function splitIntoWords(part: string, role?: GrammarRole): WordPart[] {
   // Kata tetap yang mengandung huruf partikel di dalamnya tidak ikut dipecah.
   const FIXED_WORDS = new Set(["ちょっと", "もっと", "たくさん", "なに", "なぜ", "どこ", "ここ", "そこ", "あそこ", "これ", "それ", "あれ", "どれ"]);
   if (FIXED_WORDS.has(part)) return [{ text: part, role }];
   const nominal = role !== undefined && NOMINAL_ROLES.has(role);
-  let tokens: { text: string; role?: GrammarRole }[] = [{ text: part, role }];
+  let tokens: WordPart[] = [{ text: part, role }];
 
   if (nominal) {
     // Partikel menjadi kartu sendiri hanya bila ada kata di depannya:
     // 田中さんの傘は -> 田中さん | の | 傘 | は, tetapi できるだけ tidak terpotong di で.
     const particles = ["から", "まで", "より", "ほど", "だけ", "ぐらい", "くらい", "しか", "の", "は", "が", "を", "に", "へ", "で", "と", "も", "や"];
-    const out: { text: string; role?: GrammarRole }[] = [];
+    const out: WordPart[] = [];
     let start = 0;
     let i = 0;
     while (i < part.length) {
       const matched = i > start ? particles.find((particle) => part.startsWith(particle, i)) : undefined;
       if (matched) {
         out.push({ text: part.slice(start, i), role });
-        out.push({ text: matched, role: "relation" });
+        out.push({ text: matched, role: "relation", host: role });
         i += matched.length;
         start = i;
       } else {
@@ -153,14 +191,14 @@ function splitIntoWords(part: string, role?: GrammarRole): { text: string; role?
     if (text.length >= 3 && text.endsWith("に")) {
       return [
         { text: text.slice(0, -1), role: token.role },
-        { text: "に", role: "relation" as GrammarRole },
+        { text: "に", role: "relation" as GrammarRole, host: token.role },
       ];
     }
     const niIndex = text.indexOf("に", 2);
     if (niIndex >= 2 && /(来|行|帰|買|見|食|飲|遊|働|勉強|仕事|投|送|持)/u.test(text.slice(niIndex + 1))) {
       return [
         { text: text.slice(0, niIndex), role: token.role },
-        { text: "に", role: "relation" as GrammarRole },
+        { text: "に", role: "relation" as GrammarRole, host: token.role },
         { text: text.slice(niIndex + 1), role: token.role },
       ];
     }
@@ -189,7 +227,7 @@ function toTiles(segments: GrammarColorSegment[]): Tile[] {
           tiles[tiles.length - 1] = { ...tiles[tiles.length - 1], text: tiles[tiles.length - 1].text + word.text };
           continue;
         }
-        tiles.push({ id: tiles.length, text: word.text, role: word.role });
+        tiles.push({ id: tiles.length, text: word.text, role: word.role, host: word.host });
       }
     }
   }
@@ -212,10 +250,28 @@ const ARRANGE_CSS = `
   40% { transform: scale(1.12); }
   100% { transform: scale(1); }
 }
+@keyframes fude-arrange-in {
+  0% { transform: scale(0.8); opacity: 0.25; }
+  60% { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(1); }
+}
+.fude-arrange-in { animation: fude-arrange-in 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 .fude-arrange-shake { animation: fude-arrange-shake 380ms ease; }
 .fude-arrange-pop { animation: fude-arrange-pop 420ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 @media (prefers-reduced-motion: reduce) {
-  .fude-arrange-shake, .fude-arrange-pop { animation: none; }
+  .fude-arrange-shake, .fude-arrange-pop, .fude-arrange-in { animation: none; }
+}
+/* Tema terang Akari: teks kartu digelapkan dan latar diberi warna lebih pekat agar kontras. */
+html[data-fude-theme="akari"] [data-tile="true"] {
+  --tile-ink: color-mix(in srgb, var(--rc) 42%, #2a211f);
+  --tile-border: color-mix(in srgb, var(--rc) 58%, #4a3a36);
+  --tile-bg: color-mix(in srgb, var(--rc) 20%, #fff9f3);
+  --tile-bg-img: linear-gradient(180deg, color-mix(in srgb, var(--rc) 34%, #fff9f3), color-mix(in srgb, var(--rc) 14%, #fff9f3));
+}
+html[data-fude-theme="akari"] [data-slot="true"] {
+  border-color: color-mix(in srgb, var(--sc, #8a7a74) 65%, #5c4a45) !important;
+  background-color: color-mix(in srgb, var(--sc, #8a7a74) 14%, #fff9f3) !important;
+  color: color-mix(in srgb, var(--sc, #8a7a74) 55%, #3a2f2c) !important;
 }
 `;
 
@@ -233,26 +289,40 @@ function TileFace({
   popDelay?: number;
   overlay?: boolean;
 }) {
-  const color = colorsOn && tile.role ? GRAMMAR_ROLE_COLORS[tile.role] : NEUTRAL;
+  const color = colorsOn ? toneOf(tile) : NEUTRAL;
+  const isParticle = tile.role === "relation" && !!tile.host;
+  const label = colorsOn && tile.role ? (isParticle ? "partikel" : ROLE_TAG[tile.role]) : undefined;
   const markColor = mark === "ok" ? OK_COLOR : mark === "bad" ? BAD_COLOR : undefined;
   const animation =
     popDelay !== undefined ? "fude-arrange-pop" : mark === "bad" ? "fude-arrange-shake" : "";
 
+  const shadows = ["inset 0 -3px 0 " + color, "0 5px 12px -6px " + color];
+  if (overlay) shadows.push("0 18px 34px -8px color-mix(in srgb, " + color + " 65%, black)");
+  if (markColor) shadows.push("0 0 0 2px " + markColor);
+
   return (
     <span
+      data-role={colorsOn && tile.role ? tile.role : undefined}
+      data-mark={mark}
+      data-tile="true"
       className={
-        "relative inline-flex min-h-[44px] items-center rounded-lg border px-3 py-1.5 font-mincho text-base font-semibold leading-relaxed transition-shadow md:text-lg " +
+        "relative inline-flex min-h-[44px] flex-col items-center justify-center rounded-xl border-[1.5px] font-mincho text-base font-semibold leading-relaxed transition-shadow md:text-lg " +
+        (isParticle ? "px-2.5 py-1 " : "px-3 py-1.5 ") +
         animation +
-        (overlay ? " scale-105 cursor-grabbing shadow-2xl shadow-black/60" : "")
+        (overlay ? " -rotate-2 scale-110 cursor-grabbing" : "")
       }
-      style={{
-        color,
-        borderColor: color + "66",
-        backgroundColor: color + "1F",
-        boxShadow:
-          "inset 0 -2.5px 0 " + color + (markColor ? ", 0 0 0 2px " + markColor : ""),
-        animationDelay: popDelay !== undefined ? popDelay + "ms" : undefined,
-      }}
+      style={
+        {
+          "--rc": color,
+          color: "var(--tile-ink, " + color + ")",
+          borderColor: "var(--tile-border, color-mix(in srgb, " + color + " 55%, transparent))",
+          backgroundColor: "var(--tile-bg, color-mix(in srgb, " + color + " 10%, transparent))",
+          backgroundImage:
+            "var(--tile-bg-img, linear-gradient(180deg, color-mix(in srgb, " + color + " 24%, transparent), color-mix(in srgb, " + color + " 6%, transparent)))",
+          boxShadow: shadows.join(", "),
+          animationDelay: popDelay !== undefined ? popDelay + "ms" : undefined,
+        } as CSSProperties
+      }
     >
       <JapaneseReading
         allowIndexFallback
@@ -263,6 +333,14 @@ function TileFace({
       >
         {tile.text}
       </JapaneseReading>
+      {label && (
+        <span
+          aria-hidden="true"
+          className="mt-0.5 text-[9px] font-bold uppercase leading-none tracking-wide opacity-80"
+        >
+          {label}
+        </span>
+      )}
       {markColor && (
         <span
           aria-hidden="true"
@@ -296,7 +374,7 @@ function TrayTile({
         {...listeners}
         onClick={onActivate}
         aria-label={"Kartu kata " + tile.text + ". Tekan Enter untuk menaruh di jawaban."}
-        className="cursor-grab touch-manipulation rounded-lg active:cursor-grabbing focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/60"
+        className="cursor-grab touch-manipulation rounded-xl transition-transform hover:-translate-y-0.5 active:scale-95 active:cursor-grabbing focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/60"
       >
         <TileFace tile={tile} colorsOn={colorsOn} />
       </button>
@@ -351,8 +429,10 @@ function AnswerTile({
         aria-label={
           "Posisi " + (index + 1) + ": " + tile.text + ". Enter untuk mengembalikan, panah kiri atau kanan untuk menggeser."
         }
-        className="cursor-grab touch-manipulation rounded-lg active:cursor-grabbing focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/60"
+        className="fude-arrange-in inline-flex cursor-grab touch-manipulation items-center gap-1 rounded-xl transition-transform hover:-translate-y-0.5 active:cursor-grabbing focus-visible:outline focus-visible:outline-2 focus-visible:outline-white/60"
+        title="Geser untuk memindah, atau panah kiri/kanan saat fokus"
       >
+        <span aria-hidden="true" className="select-none text-[11px] leading-none opacity-45">⠿</span>
         <TileFace tile={tile} colorsOn={colorsOn} mark={mark} popDelay={popDelay} />
       </button>
     </div>
@@ -374,7 +454,8 @@ function DropZone({
   return (
     <div
       ref={setNodeRef}
-      className={className + (active ? " border-white/60 bg-white/[0.07]" : "")}
+      data-over={active ? "true" : undefined}
+      className={className + (active ? " border-white/60 bg-white/[0.07] shadow-[0_0_26px_-8px_rgba(255,255,255,0.4)]" : "")}
     >
       {children}
     </div>
@@ -554,9 +635,12 @@ function ArrangeOne({
       if (over.id === "answer") {
         commit({ tray, answer: [...answer.filter((value) => value !== id), id] });
       } else if (over.id !== id) {
-        const oldIndex = answer.indexOf(id);
-        const newIndex = answer.indexOf(over.id as number);
-        commit({ tray, answer: arrayMove(answer, oldIndex, newIndex) });
+        // Tukar tempat dengan kartu yang dilewati, bukan menggeser semua kartu.
+        const fromIndex = answer.indexOf(id);
+        const toIndex = answer.indexOf(over.id as number);
+        const next = [...answer];
+        [next[fromIndex], next[toIndex]] = [next[toIndex], next[fromIndex]];
+        commit({ tray, answer: next });
       }
       return;
     }
@@ -661,12 +745,12 @@ function ArrangeOne({
         className={
           "mt-3 min-h-[72px] rounded-lg border p-2.5 transition-colors " +
           (status === "correct"
-            ? "border-[#4ADE80]/50 bg-[#4ADE80]/[0.05]"
+            ? "border-[#4ADE80]/50 bg-[#4ADE80]/[0.05] shadow-[0_0_30px_-10px_rgba(74,222,128,0.55)]"
             : "border-white/[0.12] bg-black/20")
         }
       >
         <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#8D98A7]">Kalimatmu</p>
-        <SortableContext items={answer} strategy={rectSortingStrategy}>
+        <SortableContext items={answer} strategy={rectSwappingStrategy}>
           <div className="flex flex-wrap items-center gap-2">
             {answer.map((id, index) => {
               const tile = tileById.get(id);
@@ -684,15 +768,31 @@ function ArrangeOne({
                 />
               ) : null;
             })}
-            {Array.from({ length: slotsLeft }, (_, slot) => (
-              <span
-                key={"slot-" + slot}
-                aria-hidden="true"
-                className="inline-flex min-h-[44px] min-w-[3.5rem] items-center justify-center rounded-lg border border-dashed border-white/[0.18] bg-white/[0.02] font-sans text-xs font-bold text-white/25"
-              >
-                {answer.length + slot + 1}
-              </span>
-            ))}
+            {Array.from({ length: slotsLeft }, (_, slot) => {
+              const expected = colorsOn ? baseTiles[answer.length + slot] : undefined;
+              const slotColor = expected?.role ? toneOf(expected) : undefined;
+              return (
+                <span
+                  key={"slot-" + slot}
+                  aria-hidden="true"
+                  data-slot="true"
+                  className="inline-flex min-h-[44px] min-w-[3.5rem] items-center justify-center rounded-xl border border-dashed border-white/[0.18] bg-white/[0.02] font-sans text-xs font-bold text-white/25"
+                  style={
+                    slotColor
+                      ? ({
+                          "--sc": "color-mix(in srgb, " + slotColor + " 55%, transparent)",
+                          "--sb": "color-mix(in srgb, " + slotColor + " 9%, transparent)",
+                          borderColor: "color-mix(in srgb, " + slotColor + " 55%, transparent)",
+                          backgroundColor: "color-mix(in srgb, " + slotColor + " 9%, transparent)",
+                          color: "color-mix(in srgb, " + slotColor + " 75%, transparent)",
+                        } as CSSProperties)
+                      : undefined
+                  }
+                >
+                  {answer.length + slot + 1}
+                </span>
+              );
+            })}
           </div>
         </SortableContext>
       </DropZone>

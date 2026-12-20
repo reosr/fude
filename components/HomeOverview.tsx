@@ -9,6 +9,7 @@ import LevelBadge from "./LevelBadge";
 import ProfilePicture from "./ProfilePicture";
 import RankFrame, { useRankStyle } from "./RankFrame";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
+import { useCountUp } from "./CountUp";
 import {
   DEFAULT_PROFILE,
   getFudeProfile,
@@ -41,8 +42,10 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
   const [profileReady, setProfileReady] = useState(false);
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
+  const [photoReady, setPhotoReady] = useState(false);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const rankStyle = useRankStyle(levelInfo.level);
+  const shownExp = useCountUp(levelInfo.currentExp, barOn);
   const heroBg = "/images/themes/japanese-folklore/Kitsune Shrine Beneath a Dragon Sky.png";
 
   useEffect(() => {
@@ -80,8 +83,11 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
         setPhotoSrc(photoUrl);
       } catch (error) {
         console.error("Gagal memuat foto profil:", error);
+      } finally {
+        if (active) setPhotoReady(true);
       }
     };
+    const photoFallback = window.setTimeout(() => setPhotoReady(true), 1500);
     const refreshProfile = () => {
       setProfile(getFudeProfile());
       setProfileReady(true);
@@ -106,8 +112,14 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
       window.removeEventListener(XP_UPDATED_EVENT, refreshXp);
       window.removeEventListener("storage", refreshAll);
+      window.clearTimeout(photoFallback);
     };
   }, []);
+
+  const heroReady = ready && profileReady && photoReady;
+  const fade = `transition-opacity duration-300 motion-reduce:transition-none ${
+    heroReady ? "opacity-100" : "opacity-0"
+  }`;
 
   const currentBabData = babTitles.find(
     (b) => Number(b.bab) === Number(currentBab)
@@ -131,6 +143,8 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
             fill
             sizes="100vw"
             quality={75}
+            loading="eager"
+            fetchPriority="high"
             className="fude-home-hero-image w-full h-full object-cover opacity-40"
           />
           <div className="fude-home-hero-overlay absolute inset-0 bg-gradient-to-r from-[#121110] via-[#121110]/80 to-transparent"></div>
@@ -142,7 +156,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
           <Link
             href="/profil"
             aria-label="Buka profil"
-            className="relative ml-5 block shrink-0 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EAE6DD] md:row-span-3 md:ml-4"
+            className={`relative ml-5 block shrink-0 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EAE6DD] md:row-span-3 md:ml-4 ${fade}`}
           >
             <RankFrame
               level={levelInfo.level}
@@ -184,7 +198,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
               Selamat datang kembali,{" "}
               <span
                 className={`font-semibold break-words transition-opacity duration-300 motion-reduce:transition-none ${
-                  profileReady ? "opacity-100" : "opacity-0"
+                  heroReady ? "opacity-100" : "opacity-0"
                 }`}
               >
                 {profile.name.trim() || DEFAULT_PROFILE.name}
@@ -193,7 +207,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
             </p>
           </div>
 
-          <div className="col-span-2 mt-4 flex items-center gap-3 md:col-span-1 md:col-start-2 md:mt-0 md:max-w-xs">
+          <div className={`col-span-2 mt-4 flex items-center gap-3 md:col-span-1 md:col-start-2 md:mt-0 md:max-w-xs ${fade}`}>
             <div
               className="h-1.5 flex-1 overflow-hidden rounded-full bg-[#33312E]"
               role="progressbar"
@@ -211,16 +225,16 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
               />
             </div>
             <span className="whitespace-nowrap text-[11px] tabular-nums text-[#A3A099] md:text-xs">
-              {levelInfo.currentExp} / {levelInfo.requiredExp} XP
+              {Math.round(shownExp)} / {levelInfo.requiredExp} XP
             </span>
           </div>
 
-          <div className="col-span-2 flex md:col-span-1 md:col-start-2">
+          <div className={`col-span-2 flex md:col-span-1 md:col-start-2 ${fade}`}>
             <LevelBadge currentBab={currentBab} />
           </div>
         </div>
 
-        <div className="fude-home-hero-watermark absolute right-4 md:right-12 top-1/2 -translate-y-1/2 text-[120px] md:text-[180px] font-mincho font-bold opacity-30 pointer-events-none select-none" style={{ color: `rgb(${rankStyle.color})` }}>
+        <div className={`fude-home-hero-watermark absolute right-4 md:right-12 top-1/2 -translate-y-1/2 text-[120px] md:text-[180px] font-mincho font-bold pointer-events-none select-none transition-opacity duration-300 motion-reduce:transition-none ${heroReady ? "opacity-30" : "opacity-0"}`} style={{ color: `rgb(${rankStyle.color})` }}>
           筆
         </div>
       </div>

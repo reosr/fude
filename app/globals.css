@@ -888,6 +888,37 @@ html[data-fude-theme="kinpaku"] {
 
 
 
+
+/* Padanan --fude-* untuk kitsune, hasil konversi palet --fp-* */
+html[data-fude-theme="kitsune"] {
+  --fude-page-bg:#170F22;
+  --fude-surface:#21172E;
+  --fude-surface-deep:#1C1327;
+  --fude-surface-alt:#281C38;
+  --fude-text:#FBF6FD;
+  --fude-primary:#EB5230;
+  --fude-primary-strong:#BE3E27;
+  --fude-secondary:#BC92DB;
+  --fude-gradient-start:#582C3A;
+  --fude-gradient-mid:#EB5230;
+  --fude-gradient-end:#BC92DB;
+  --fude-orb-primary:#EB5230;
+  --fude-orb-secondary:#5E4C6C;
+  --fude-orb-tertiary:#BC92DB;
+  --fude-hero-glow:rgba(235,82,48,0.20);
+  --fude-secondary-glow:rgba(188,146,219,0.10);
+  --fude-hero-start:#191126;
+
+  --fude-surface-card:#21172E;
+  --fude-surface-nav:#1C1327;
+  --fude-surface-raised:#281C38;
+  --fude-border:#6A5070;
+  --fude-text-muted:#B4AAB7;
+  --fude-text-subtle:#8A808E;
+  --fude-pattern:rgba(188,146,219,0.10);
+}
+
+
 /* Shared back-button treatment across Fude learning sections. */
 .fude-back-action {
   display: inline-flex;
@@ -934,17 +965,25 @@ html[data-fude-theme="kinpaku"] {
 }
 
 
+/* Saat tema berganti, matikan transisi sebentar supaya warna teks dan latar
+   langsung menuju nilai akhir bersama-sama, bukan saling berpapasan. */
+html[data-theme-switching] *,
+html[data-theme-switching] *::before,
+html[data-theme-switching] *::after {
+  transition: none !important;
+}
+
 /* Akari — Sakura Dawn: palette sampled from the wallpaper.
    Sakura pink, Torii vermilion, Fuji blue, pine green and sunrise gold. */
 html[data-fude-theme="akari"] {
   color-scheme: light;
   --fude-page-bg: #F6EDE4;
-  --fude-surface: #FFF9F3;
+  --fude-surface: #FCF3EA;
   --fude-surface-deep: #F0E4D9;
-  --fude-surface-alt: #F7EEE7;
-  --fude-surface-card: rgba(255,250,245,.97);
-  --fude-surface-nav: rgba(250,242,235,.98);
-  --fude-surface-raised: #EFE2D7;
+  --fude-surface-alt: #F8EFE7;
+  --fude-surface-card: rgba(255,246,236,.9);
+  --fude-surface-nav: rgba(250,240,230,.94);
+  --fude-surface-raised: #F3E5D7;
   --fude-border: rgba(102,76,65,.27);
 
   --fude-text: #342C2B;
@@ -978,6 +1017,26 @@ html[data-fude-theme="akari"] {
   --fude-secondary-glow: rgba(154,107,46,.12);
   --fude-hero-start: #F9E8DD;
   --fude-pattern: rgba(184,92,112,.09);
+
+  /* Warna peran versi tema terang: lebih pekat supaya tidak pudar di atas kertas. */
+  --g-topic: #D25BE0;
+  --g-predicate: #D9A21B;
+  --g-action: #3DBE63;
+  --g-object: #EA6E6E;
+  --g-subject: #F08399;
+  --g-reason: #C9772A;
+  --g-destination: #4BAED6;
+  --g-location: #E76BA4;
+  --g-method: #E89324;
+  --g-time: #5B9BF7;
+  --g-quantity: #7FBC2E;
+  --g-adverb: #22AFC9;
+  --g-relation: #D25BE0;
+  --g-question: #E3A23A;
+  --g-qmark: #E24B7B;
+  --g-polite: #A9B4C2;
+  --g-modifier: #D9652A;
+  --g-complement: #A47CF8;
 }
 /* Akari wallpaper stays on a fixed pseudo-layer so it covers the full
    viewport without changing the document's layout or scroll canvas. */
@@ -1046,8 +1105,41 @@ html[data-fude-theme="akari"] [class*="bg-[#242424]"],
 html[data-fude-theme="akari"] [class*="bg-[#1B293B]"] {
   background-color: var(--fude-surface-raised) !important;
 }
-html[data-fude-theme="akari"] [class*="bg-white/"] {
-  background-color: rgba(255,250,245,.86) !important;
+html[data-fude-theme="akari"] .fude-translation-practice {
+  background: transparent !important;
+  border-color: var(--fude-border) !important;
+  padding: 1.25rem 0 !important;
+}
+html[data-fude-theme] .lv2 {
+  position: relative;
+  isolation: isolate;
+}
+html[data-fude-theme] .lv2::before {
+  content: "";
+  position: absolute;
+  inset: -1rem -0.75rem;
+  z-index: -1;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--fude-surface) 40%, transparent);
+  border: 1px solid var(--fude-border);
+  border-radius: 20px;
+}
+@media (min-width: 768px) {
+  html[data-fude-theme] .lv2::before {
+    inset: -1.25rem -1.75rem;
+  }
+}
+html[data-fude-theme="akari"] .lv2 {
+  --ink: #453937;
+  --mut: #7e6a66;
+  --line: rgba(102, 76, 65, 0.22);
+  --t: #d25b7e;
+  --g: #3d9e6b;
+  --o: #4a8fd4;
+  --v: #c98a2e;
+}
+html[data-fude-theme="akari"] .lv2-ex.in .lv2-ch {
+  background-size: 100% 3px !important;
 }
 
 /* Legacy gradient overlays become a quiet ivory wash instead of grey haze. */
@@ -2284,16 +2376,24 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
   .fude-vocab-grid > button { animation: none !important; }
 }
 
-/* Desktop: tombol kembali fixed di halaman tingkat atas butuh ruang di atas konten. */
-@media (min-width: 768px) {
-  body:has([data-desktop-back="true"]) .fude-main-inner {
+/* Tombol kembali berada di pojok kiri atas (768px sampai 1535px), jadi konten butuh ruang di atasnya.
+   Di layar >= 1536px tombol ada di gutter kiri, jadi tidak perlu. */
+@media (min-width: 768px) and (max-width: 1535px) {
+  body:has([data-desktop-back="true"], [data-fude-page-back]) .fude-main-inner {
     padding-top: 4.5rem;
   }
-  /* Halaman dengan BackButton sendiri (mis. cerita di /baca) menyembunyikan tombol default. */
-  body:has([data-fude-page-back]) .fude-main-inner {
-    padding-top: 2rem;
+}
+
+/* Irodori dan Ungkapan Praktis punya tautan "Beranda" sendiri di konten.
+   Di desktop cukup tombol global, supaya tidak ada dua tombol. */
+@media (min-width: 768px) {
+  body:has([data-mobile-back-scope="irodori-home"]) main a[href="/"]:not(.fude-mobile-back-link),
+  body:has([data-mobile-back-scope="practical-home"]) main a[href="/"]:not(.fude-mobile-back-link) {
+    display: none !important;
   }
 }
+
+
 /* Tombol aksi (CTA) bergaya pill tonal, sama seperti tombol filter di Kosakata/Flashcard.
    Warna mengikuti tema lewat --fude-secondary, jadi tidak perlu override per tema. */
 .fude-btn {
@@ -2342,4 +2442,48 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
 }
 @media (prefers-reduced-motion: reduce) {
   .fude-journey-row { transition: none; }
+}
+
+/* Ikon api streak di beranda: berdenyut halus saat hari ini sudah belajar,
+   redup saat belum. Warna mengikuti variabel tema. */
+@keyframes fude-flame-pulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  50% {
+    transform: scale(1.12);
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--fude-secondary, #D9B66D) 55%, transparent));
+  }
+}
+.fude-flame-active {
+  color: var(--fude-secondary-text, var(--fude-secondary, #D9B66D));
+  transform-origin: center;
+  animation: fude-flame-pulse 2.2s ease-in-out infinite;
+}
+.fude-flame-idle {
+  color: var(--fude-text-subtle, #817A73);
+  opacity: 0.55;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fude-flame-active {
+    animation: none;
+    filter: none;
+  }
+}
+
+/* Hentikan semua animasi saat tab tidak aktif. */
+html[data-anim-paused="true"] * {
+  animation-play-state: paused !important;
+}
+
+/* Backdrop WebGL Kosakata — ukuran kanvas agar tidak menyusut ke kiri atas. */
+.fude-backdrop-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  opacity: 0.55;
 }

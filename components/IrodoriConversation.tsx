@@ -1,12 +1,11 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import type { ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { extractKanaFromReactNode } from "@/lib/japanese-text";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
-import { User } from "lucide-react";
-import AudioButton from "@/components/AudioButton";
+import { Check, Headphones, Play, Square, Volume2, X } from "lucide-react";
 
 export interface IrodoriSpeaker {
   id: string;
@@ -32,6 +31,20 @@ interface Props {
   utterances: IrodoriUtterance[];
 }
 
+// Warna aksen tiap penutur, diambil dari token tema agar cocok dengan semua tema.
+const SPEAKER_TONES = ["--fp-gold", "--fp-accent", "--fp-info", "--fp-success"];
+
+function EqBars({ className = "" }: { className?: string }) {
+  return (
+    <span className={`iro-eq ${className}`} aria-hidden="true">
+      <span />
+      <span />
+      <span />
+      <span />
+    </span>
+  );
+}
+
 export default function IrodoriConversation({
   title,
   speakers,
@@ -43,16 +56,26 @@ export default function IrodoriConversation({
   const [isPlaying, setIsPlaying] = useState(false);
   const [audioError, setAudioError] = useState("");
   const [listeningAnswer, setListeningAnswer] = useState<string | null>(null);
-  const [transcriptOpen, setTranscriptOpen] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playbackSessionRef = useRef(0);
   const pendingResolveRef = useRef<(() => void) | null>(null);
+  const turnRefs = useRef<Array<HTMLElement | null>>([]);
 
   // File audio dibuat sekaligus melalui batch VOICEVOX.
   const audioUtterances = utterances.map((utterance) => ({
     ...utterance,
     audioSrc: utterance.audioSrc ?? (utterance.audioFileName ? `/audio/irodori/${utterance.audioFileName}` : null),
   }));
+
+  // Urutan penutur yang benar-benar tampil di percakapan ini.
+  const speakerOrder: string[] = [];
+  audioUtterances.forEach((utterance) => {
+    if (!speakerOrder.includes(utterance.speakerId)) speakerOrder.push(utterance.speakerId);
+  });
+  const speakerTone = (speakerId: string) =>
+    `var(${SPEAKER_TONES[Math.max(0, speakerOrder.indexOf(speakerId)) % SPEAKER_TONES.length]})`;
+  const speakerSide = (speakerId: string) =>
+    speakerOrder.indexOf(speakerId) % 2 === 1 ? "right" : "left";
 
   const listeningChoices = audioUtterances.reduce<
     { index: number; speakerId: string; translation: string }[]
@@ -103,6 +126,18 @@ export default function IrodoriConversation({
       audio.preservesPitch = true;
     }
   }, [speed]);
+
+  // Gulir baris yang sedang diputar agar tetap terlihat (hanya saat perlu).
+  useEffect(() => {
+    if (activeIndex === null || !isPlaying) return;
+    const reduce =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    turnRefs.current[activeIndex]?.scrollIntoView({
+      block: "nearest",
+      behavior: reduce ? "auto" : "smooth",
+    });
+  }, [activeIndex, isPlaying]);
 
   const stopAudio = () => {
     playbackSessionRef.current += 1;
@@ -221,170 +256,232 @@ export default function IrodoriConversation({
   ).length;
 
   return (
-    <section className="fude-irodori-conversation overflow-hidden rounded-2xl border border-[#39342D] bg-[#1B1A18] shadow-lg shadow-black/10">
-      <div className="flex flex-col gap-3 border-b border-white/[0.06] p-4 sm:flex-row sm:items-center sm:justify-between">
-        <div>
-          <p className="text-[9px] font-black tracking-[0.2em] text-[#B8860B]">
+    <section className="fude-irodori-conversation iro-conv overflow-hidden rounded-[26px] border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card-deep)/0.82)] shadow-[0_22px_60px_-32px_rgba(0,0,0,0.65)] backdrop-blur-xl">
+      <span aria-hidden="true" className="iro-conv__line" />
+
+      <div className="iro-conv__head relative flex flex-col gap-3 border-b border-[rgb(var(--fp-line)/0.12)] p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
+        <div className="min-w-0">
+          <p className="flex items-center gap-1.5 text-[9px] font-black tracking-[0.22em] text-[rgb(var(--fp-gold))]">
+            <Headphones size={12} className="text-[rgb(var(--fp-gold-bright))]" />
             LATIHAN PERCAKAPAN
           </p>
-          <h4 className="mt-1 text-sm font-bold text-[#EAE6DD]">{title}</h4>
-          <p className="mt-1 text-[10px] text-[#817A73]">
+          <h4 className="mt-1 text-base font-black leading-snug text-[rgb(var(--fp-gold-pale))]">{title}</h4>
+          <p className="mt-1 text-[10px] text-[rgb(var(--fp-muted))]">
             {availableAudioCount > 0
-              ? `${availableAudioCount} baris dialog disiapkan untuk audio`
+              ? `${availableAudioCount} baris dialog • klik baris untuk memutar`
               : "Audio belum tersedia"}
           </p>
         </div>
 
-{availableAudioCount > 0 && (
-          <div className="flex flex-wrap items-center gap-2">
-            <AudioButton
-              onClick={() => void playAll()}
-              playing={isPlaying}
-              ariaLabel={isPlaying ? "Hentikan semua dialog" : "Putar semua dialog"}
-              variant="icon"
-            />
-            <span className="text-[10px] font-bold text-[#D9B66D]">
-              {isPlaying ? "Hentikan" : "Putar Semua"}
+        {availableAudioCount > 0 && (
+          <button
+            type="button"
+            onClick={() => void playAll()}
+            aria-label={isPlaying ? "Hentikan semua dialog" : "Putar semua dialog"}
+            aria-pressed={isPlaying}
+            className={`iro-playall group inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-[11px] font-black transition-all ${
+              isPlaying
+                ? "border-[rgb(var(--fp-accent)/0.7)] bg-[rgb(var(--fp-accent)/0.2)] text-[rgb(var(--fp-gold-pale))]"
+                : "border-[rgb(var(--fp-gold)/0.45)] bg-[rgb(var(--fp-gold)/0.12)] text-[rgb(var(--fp-gold-bright))] hover:border-[rgb(var(--fp-gold-bright)/0.8)] hover:bg-[rgb(var(--fp-gold)/0.2)]"
+            }`}
+          >
+            <span className="iro-playall__icon flex h-5 w-5 items-center justify-center">
+              {isPlaying ? <EqBars /> : <Play size={14} fill="currentColor" />}
             </span>
-          </div>
+            {isPlaying ? "Hentikan" : "Putar semua"}
+          </button>
         )}
       </div>
 
       {listeningTarget && availableAudioCount > 0 && (
-        <div className="fude-irodori-listening-panel border-b border-white/[0.06] bg-[#26211A]/60 p-4">
+        <div className="fude-irodori-listening-panel iro-listen border-b border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-card)/0.55)] p-4 sm:p-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <p className="text-[9px] font-black tracking-[0.2em] text-[#D9B66D]">LATIHAN MENYIMAK</p>
-              <p className="mt-1 text-xs leading-5 text-[#C5C0B7]">Dengarkan percakapan, lalu pilih arti ucapan {targetSpeaker}.</p>
+            <div className="min-w-0">
+              <p className="flex items-center gap-1.5 text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
+                <span className="iro-listen__dot" aria-hidden="true" />
+                LATIHAN MENYIMAK
+              </p>
+              <p className="mt-1 text-xs leading-5 text-[rgb(var(--fp-text))]">
+                Dengarkan percakapan, lalu pilih arti ucapan {targetSpeaker}.
+              </p>
             </div>
-            <div className="flex items-center gap-2">
-              <AudioButton
-                onClick={() => { setListeningAnswer(null); void playAll(); }}
-                playing={isPlaying}
-                ariaLabel={isPlaying ? "Hentikan dialog" : "Dengarkan dialog"}
-                variant="icon"
-              />
-              <span className="text-[10px] font-bold text-[#D9B66D]">
-                {isPlaying ? "Hentikan" : "Dengarkan dialog"}
-              </span>
-            </div>
+            <button
+              type="button"
+              onClick={() => { setListeningAnswer(null); void playAll(); }}
+              aria-label={isPlaying ? "Hentikan dialog" : "Dengarkan dialog"}
+              className="inline-flex shrink-0 items-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-gold)/0.1)] px-3.5 py-2 text-[10px] font-black text-[rgb(var(--fp-gold-bright))] transition-colors hover:border-[rgb(var(--fp-gold-bright)/0.75)] hover:bg-[rgb(var(--fp-gold)/0.18)]"
+            >
+              {isPlaying ? <EqBars /> : <Volume2 size={14} />}
+              {isPlaying ? "Hentikan" : "Dengarkan dialog"}
+            </button>
           </div>
-          <p className="mt-3 text-xs font-semibold text-[#EAE6DD]">Apa maksud ucapan {targetSpeaker} dalam percakapan tadi?</p>
+
+          <p className="mt-3 text-xs font-bold text-[rgb(var(--fp-gold-pale))]">
+            Apa maksud ucapan {targetSpeaker} dalam percakapan tadi?
+          </p>
           <div className="mt-2 grid gap-2 sm:grid-cols-2">
             {listeningOptions.map((option) => {
               const selected = listeningAnswer === option.translation;
               const isCorrect = option.translation === listeningTarget.translation;
+              const state = !selected
+                ? "idle"
+                : isCorrect
+                  ? "correct"
+                  : "wrong";
               return (
-                <button key={option.translation} type="button" aria-pressed={selected} onClick={() => setListeningAnswer(option.translation)}
-                  className={"rounded-lg border px-3 py-2.5 text-left text-xs leading-5 transition-colors " + (selected && isCorrect ? "border-emerald-500/50 bg-emerald-500/10 text-emerald-200" : selected ? "border-red-400/50 bg-red-400/10 text-red-200" : "border-white/[0.08] bg-black/15 text-[#D6D0C5] hover:border-[#D9B66D]/40")}>
-                  {option.translation}
+                <button
+                  key={option.translation}
+                  type="button"
+                  aria-pressed={selected}
+                  onClick={() => setListeningAnswer(option.translation)}
+                  className={`iro-listen-opt iro-listen-opt--${state} flex items-start gap-2 rounded-xl border px-3 py-2.5 text-left text-xs leading-5 transition-all ${
+                    state === "correct"
+                      ? "border-emerald-400/60 bg-emerald-500/15 text-emerald-100"
+                      : state === "wrong"
+                        ? "border-rose-400/60 bg-rose-500/15 text-rose-100"
+                        : "border-[rgb(var(--fp-line)/0.16)] bg-[rgb(var(--fp-bg)/0.35)] text-[rgb(var(--fp-text))] hover:-translate-y-0.5 hover:border-[rgb(var(--fp-gold)/0.5)] hover:bg-[rgb(var(--fp-gold)/0.08)]"
+                  }`}
+                >
+                  <span
+                    className={`mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full border text-[9px] ${
+                      state === "correct"
+                        ? "border-emerald-300 bg-emerald-400/30 text-emerald-100"
+                        : state === "wrong"
+                          ? "border-rose-300 bg-rose-400/30 text-rose-100"
+                          : "border-[rgb(var(--fp-line)/0.3)] text-transparent"
+                    }`}
+                    aria-hidden="true"
+                  >
+                    {state === "correct" ? <Check size={11} /> : state === "wrong" ? <X size={11} /> : null}
+                  </span>
+                  <span className="min-w-0">{option.translation}</span>
                 </button>
               );
             })}
           </div>
-          {listeningAnswer && <p role="status" className={"mt-2 text-[10px] " + (listeningAnswer === listeningTarget.translation ? "text-emerald-300" : "text-[#E7A1A1]")}>
-            {listeningAnswer === listeningTarget.translation ? "Benar. Kamu memahami maksud ucapan tersebut." : "Belum tepat. Dengarkan sekali lagi, lalu coba pilihan lain."}
-          </p>}
+          {listeningAnswer && (
+            <p
+              role="status"
+              className={`iro-feedback mt-2.5 flex items-center gap-1.5 text-[11px] font-semibold ${
+                listeningAnswer === listeningTarget.translation ? "text-emerald-300" : "text-rose-300"
+              }`}
+            >
+              {listeningAnswer === listeningTarget.translation
+                ? "Benar. Kamu memahami maksud ucapan tersebut."
+                : "Belum tepat. Dengarkan sekali lagi, lalu coba pilihan lain."}
+            </p>
+          )}
         </div>
       )}
 
-      <div className="flex flex-wrap gap-2 border-b border-white/[0.05] px-4 py-3">
-        {speakers.map((speaker) => (
-          <div
-            key={speaker.id}
-            className="inline-flex items-center gap-2 rounded-xl border border-white/[0.07] bg-black/15 px-3 py-2"
-          >
-            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#B8860B]/15 text-[#D9B66D]">
-              <User size={14} />
-            </span>
-            <span className="flex flex-col">
-              <span className="text-[10px] font-bold text-[#EAE6DD]">
-                {speaker.name}
+      <div className="flex flex-wrap gap-2 border-b border-[rgb(var(--fp-line)/0.1)] px-4 py-3 sm:px-5">
+        {speakers.map((speaker) => {
+          const tone = speakerTone(speaker.id);
+          return (
+            <div
+              key={speaker.id}
+              className="inline-flex items-center gap-2 rounded-full border border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-bg)/0.35)] py-1.5 pl-1.5 pr-3"
+              style={{ "--iro-tone": tone } as CSSProperties}
+            >
+              <span className="iro-avatar h-7 w-7 text-[11px]">{speaker.name.trim().charAt(0) || "?"}</span>
+              <span className="flex flex-col leading-tight">
+                <span className="text-[10px] font-black text-[rgb(var(--fp-text))]">{speaker.name}</span>
+                <span className="text-[9px] text-[rgb(var(--fp-muted))]">{speaker.voiceDescription}</span>
               </span>
-              <span className="text-[9px] text-[#A3A099]">
-                {speaker.voiceDescription}
-              </span>
-            </span>
-          </div>
-        ))}
+            </div>
+          );
+        })}
+        <span className="ml-auto hidden items-center self-center text-[10px] font-semibold text-[rgb(var(--fp-dim))] sm:inline-flex">
+          Tekan baris untuk mengulang suara
+        </span>
       </div>
 
-      <div className="border-b border-white/[0.05] px-4 py-3">
-        <button type="button" onClick={() => setTranscriptOpen((open) => !open)} aria-expanded={transcriptOpen}
-          className="text-[10px] font-bold text-[#D9B66D] transition-colors hover:text-[#F1EBDD]">
-          {transcriptOpen ? "Sembunyikan teks dialog" : "Tampilkan teks dialog"}
-        </button>
-      </div>
-      {transcriptOpen && (
-      <div className="divide-y divide-white/[0.05] p-2 sm:p-3">
+      <div className="iro-turns relative space-y-2.5 p-3 sm:p-5">
         {audioUtterances.map((utterance, index) => {
-          const speaker = speakers.find(
-            (candidate) => candidate.id === utterance.speakerId
-          );
-          const isActive = activeIndex === index;
+          const speaker = speakers.find((candidate) => candidate.id === utterance.speakerId);
+          const isActive = activeIndex === index && isPlaying;
+          const isRight = speakerSide(utterance.speakerId) === "right";
+          const tone = speakerTone(utterance.speakerId);
           // Kana dan romaji harus berasal dari teks Jepang/furigana, bukan transkripsi manual.
           const kanaReading = extractKanaFromReactNode(utterance.japanese, true)?.kana || "";
 
           return (
             <article
               key={`${utterance.audioFileName}-${index}`}
-              className={`rounded-xl px-3 py-4 transition-colors sm:px-4 ${
-                isActive ? "bg-[#C93438]/10" : "hover:bg-white/[0.025]"
-              }`}
+              ref={(node) => {
+                turnRefs.current[index] = node;
+              }}
+              onClick={() => {
+                if (!utterance.audioSrc) return;
+                if (isActive) stopAudio();
+                else void playOne(index);
+              }}
+              style={{ "--iro-tone": tone, animationDelay: `${Math.min(index, 6) * 45}ms` } as CSSProperties}
+              className={`iro-turn group flex items-start gap-2.5 rounded-2xl border px-2.5 py-3 transition-all sm:gap-3 sm:px-3.5 ${
+                isRight ? "iro-turn--right" : ""
+              } ${
+                isActive
+                  ? "iro-turn--active border-[rgb(var(--iro-tone)/0.55)] bg-[rgb(var(--iro-tone)/0.1)]"
+                  : "border-transparent hover:border-[rgb(var(--iro-tone)/0.25)] hover:bg-[rgb(var(--iro-tone)/0.05)]"
+              } ${utterance.audioSrc ? "cursor-pointer" : ""}`}
             >
-              <div className="flex items-start gap-3">
-                <AudioButton
-                  onClick={() => {
-                    if (isActive && isPlaying) stopAudio();
+              <span className={`iro-avatar mt-0.5 h-9 w-9 shrink-0 text-xs ${isRight ? "order-3" : "order-1"}`}>
+                {isActive ? <EqBars /> : (speaker?.name.trim().charAt(0) || "?")}
+              </span>
+
+              <div className={`min-w-0 flex-1 ${isRight ? "order-1 text-right" : "order-2"}`}>
+                <p className="text-[10px] font-black tracking-wide text-[rgb(var(--iro-tone))]">
+                  {speaker?.name ?? utterance.speakerId}
+                </p>
+                <JapaneseReading
+                  allowIndexFallback
+                  kana={kanaReading}
+                  romaji={utterance.romaji}
+                  translation={utterance.translation}
+                  contentClassName={`mt-1 block font-mincho text-xl leading-[1.9] text-[rgb(var(--fp-gold-pale))] sm:text-[22px] [&_rt]:text-[0.46em] [&_rt]:text-[rgb(var(--fp-gold))] ${
+                    isActive ? "text-white" : ""
+                  }`}
+                  kanaClassName="mt-1.5 font-mincho text-sm leading-relaxed text-[rgb(var(--fp-gold-bright))]"
+                  romajiClassName="mt-1 text-xs italic text-[rgb(var(--fp-gold))]"
+                  translationClassName="mt-1.5 text-xs leading-6 text-[rgb(var(--fp-text))] sm:text-[13px]"
+                >
+                  {utterance.japanese}
+                </JapaneseReading>
+                {!utterance.audioSrc && availableAudioCount > 0 && (
+                  <p className="mt-1.5 text-[9px] text-[rgb(var(--fp-dim))]">Audio belum tersedia</p>
+                )}
+              </div>
+
+              {utterance.audioSrc && (
+                <button
+                  type="button"
+                  onClick={(event) => {
+                    event.stopPropagation();
+                    if (isActive) stopAudio();
                     else void playOne(index);
                   }}
-                  playing={isActive && isPlaying}
-                  disabled={!utterance.audioSrc}
-                  ariaLabel={
-                    isActive && isPlaying
+                  aria-label={
+                    isActive
                       ? "Hentikan audio dialog"
                       : `Putar dialog ${index + 1}, ${speaker?.name ?? utterance.speakerId}`
                   }
-                  variant="icon"
-                  className="mt-1 shrink-0"
-                />
-
-                <div className="min-w-0 flex-1">
-                  <p className="text-[10px] font-bold text-[#D9B66D]">
-                    {speaker?.name ?? utterance.speakerId}
-                  </p>
-                  <JapaneseReading
-                    allowIndexFallback
-                    kana={kanaReading}
-                    romaji={utterance.romaji}
-                    translation={utterance.translation}
-                    contentClassName={`mt-1 block font-mincho text-xl leading-[2] text-[#F1EBDD] sm:text-2xl [&_rt]:text-[0.48em] [&_rt]:text-[#D6AD4F] ${
-                      isActive ? "text-white" : ""
-                    }`}
-                    kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]"
-                    romajiClassName="mt-1 text-sm italic text-[#B8860B]"
-                    translationClassName="mt-2 text-sm leading-6 text-[#A3A099]"
-                  >
-                    {utterance.japanese}
-                  </JapaneseReading>
-                  {!utterance.audioSrc && availableAudioCount > 0 && (
-                    <p className="mt-2 text-[9px] text-[#746F65]">
-                      Audio belum tersedia
-                    </p>
-                  )}
-                </div>
-                {isActive && (
-                  <span className="mt-2 h-2 w-2 shrink-0 animate-pulse rounded-full bg-[#C93438]" />
-                )}
-              </div>
+                  aria-pressed={isActive}
+                  className={`iro-turn__play mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border transition-all ${isRight ? "order-2" : "order-3"} ${
+                    isActive
+                      ? "border-[rgb(var(--iro-tone)/0.75)] bg-[rgb(var(--iro-tone)/0.25)] text-[rgb(var(--fp-gold-pale))]"
+                      : "border-[rgb(var(--fp-line)/0.16)] bg-[rgb(var(--fp-bg)/0.35)] text-[rgb(var(--iro-tone))] hover:scale-105 hover:border-[rgb(var(--iro-tone)/0.6)]"
+                  }`}
+                >
+                  {isActive ? <Square size={13} fill="currentColor" /> : <Play size={14} fill="currentColor" />}
+                </button>
+              )}
             </article>
           );
         })}
       </div>
-      )}
 
       {audioError && (
-        <p role="status" className="border-t border-red-400/15 px-4 py-3 text-xs text-red-300">
+        <p role="status" className="iro-feedback border-t border-rose-400/20 px-4 py-3 text-xs font-semibold text-rose-300">
           {audioError}
         </p>
       )}

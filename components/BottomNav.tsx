@@ -14,6 +14,8 @@ import {
   BookOpen,
   BookText,
   Check,
+  Cpu,
+  Heart,
   Home,
   Languages,
   Layers,
@@ -21,6 +23,7 @@ import {
   Moon,
   Palette,
   Settings2,
+  Snowflake,
   Sun,
   User,
   X,
@@ -43,10 +46,13 @@ import {
 import { FUDE_THEME_OPTIONS } from "@/lib/fude-themes";
 import RankFrame, {
   getRankTier,
+  setRankDockDetail,
   setRankSide,
   setRankVariant,
+  useRankDockDetail,
   useRankSide,
   useRankVariant,
+  type RankDockDetail,
   type RankFrameVariant,
   type RankSide,
 } from "@/components/RankFrame";
@@ -138,15 +144,20 @@ function DockIcon({ children }: { children: ReactNode }) {
 
 // Angka yang naik/turun halus menuju target (dipakai untuk ring XP).
 // Saat naik level (target lebih kecil dari nilai sekarang), ring mulai lagi dari 0.
-function useAnimatedValue(target: number, duration = 900) {
+// `enabled` false = tahan dulu (data belum dimuat). Nilai pertama langsung dipasang tanpa animasi,
+// jadi ring tidak mengisi dari 0 setiap halaman dimuat ulang.
+function useAnimatedValue(target: number, duration = 900, enabled = true) {
   const [value, setValue] = useState(0);
   const valueRef = useRef(0);
+  const seededRef = useRef(false);
 
   useEffect(() => {
+    if (!enabled) return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let frame = 0;
 
-    if (reduce) {
+    if (reduce || !seededRef.current) {
+      seededRef.current = true;
       frame = requestAnimationFrame(() => {
         valueRef.current = target;
         setValue(target);
@@ -168,7 +179,7 @@ function useAnimatedValue(target: number, duration = 900) {
 
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
-  }, [target, duration]);
+  }, [target, duration, enabled]);
 
   return value;
 }
@@ -185,6 +196,7 @@ const RING_GLOW_CSS = `
                 0 0 22px 3px color-mix(in srgb, var(--fude-primary) 32%, transparent);
   }
 }
+#fude-dock-nav.rf-still .rf-burst { display: block; }
 .fude-ring-glow { animation: fude-ring-glow 2.8s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
   .fude-ring-glow {
@@ -199,12 +211,20 @@ type Panel = "menu" | "translate" | "theme" | "side" | null;
 const SIDE_OPTIONS: { id: RankSide; label: string; kanji: string; icon: LucideIcon }[] = [
   { id: "light", label: "Cahaya", kanji: "光", icon: Sun },
   { id: "dark", label: "Gelap", kanji: "闇", icon: Moon },
+  { id: "cute", label: "Cute", kanji: "萌", icon: Heart },
+  { id: "cyber", label: "Cyber", kanji: "電脳", icon: Cpu },
+  { id: "ice", label: "Es", kanji: "氷", icon: Snowflake },
 ];
 
 // Gaya hanya berlaku di sisi cahaya (sisi gelap hanya punya satu gaya).
 const VARIANT_OPTIONS: { id: RankFrameVariant; label: string }[] = [
   { id: "ring", label: "Cincin" },
   { id: "aura", label: "Aura" },
+];
+
+const DOCK_DETAIL_OPTIONS: { id: RankDockDetail; label: string }[] = [
+  { id: "simple", label: "Simpel" },
+  { id: "full", label: "Penuh" },
 ];
 
 function ChoiceButton({
@@ -235,18 +255,22 @@ function ChoiceButton({
 
 const CHOICE_LABEL = "mb-1.5 px-1 text-[10px] font-bold uppercase tracking-wider text-[var(--fude-text-muted)]";
 
-// Pilihan bingkai: sisi (cahaya / gelap) dan, khusus sisi cahaya, gaya (cincin / aura).
-// Dipakai di menu HP dan panel desktop.
+// Pilihan bingkai: sisi (cahaya / gelap / cute / cyber / es), khusus sisi cahaya gaya (cincin / aura),
+// dan detail efek di dock (simpel / penuh). Dipakai di menu HP dan panel desktop.
 function FrameChoice({
   side,
   variant,
+  detail,
   onSide,
   onVariant,
+  onDetail,
 }: {
   side: RankSide;
   variant: RankFrameVariant;
+  detail: RankDockDetail;
   onSide: (next: RankSide) => void;
   onVariant: (next: RankFrameVariant) => void;
+  onDetail: (next: RankDockDetail) => void;
 }) {
   return (
     <div className="space-y-2.5">
@@ -278,6 +302,17 @@ function FrameChoice({
           </div>
         </div>
       )}
+
+      <div>
+        <p className={CHOICE_LABEL}>Aura di dock</p>
+        <div role="group" aria-label="Pilih detail aura di dock" className="grid grid-cols-2 gap-1.5">
+          {DOCK_DETAIL_OPTIONS.map((option) => (
+            <ChoiceButton key={option.id} selected={detail === option.id} onClick={() => onDetail(option.id)}>
+              {option.label}
+            </ChoiceButton>
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
@@ -295,10 +330,12 @@ export default function BottomNav() {
   const [profile, setProfile] = useState<FudeProfile>({ name: "Pelajar Fude", avatar: "筆" });
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
-  const ringPercent = useAnimatedValue(levelInfo.progressPercent);
+  const [ready, setReady] = useState(false);
+  const ringPercent = useAnimatedValue(levelInfo.progressPercent, 900, ready);
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
   const side = useRankSide();
   const variant = useRankVariant();
+  const dockDetail = useRankDockDetail();
   const [tip, setTip] = useState<{ label: string; x: number } | null>(null);
 
   const rootRef = useRef<HTMLDivElement | null>(null);
@@ -307,15 +344,60 @@ export default function BottomNav() {
   const isJlptExamRoute = /^\/jlpt\/[^/]+\/[^/]+$/.test(path);
   const open = pinned || hovered || keyboardFocus || panel !== null;
 
+  // true selama dock melebar/mengecil: efek berat dijeda supaya transisinya mulus.
+  const [moving, setMoving] = useState(false);
+  const [prevOpen, setPrevOpen] = useState(open);
+  if (prevOpen !== open) {
+    setPrevOpen(open);
+    setMoving(true);
+  }
+  useEffect(() => {
+    if (!moving) return;
+    const timer = window.setTimeout(() => setMoving(false), 320);
+    return () => window.clearTimeout(timer);
+  }, [moving, open]);
+
+  // true selama halaman sedang di-scroll. Blur latar (backdrop-filter) dimatikan sebentar: di halaman
+  // dengan banyak animasi di belakangnya (profil), blur itu dihitung ulang tiap frame dan membuat dock
+  // terlihat bergetar / tertinggal dari scroll. Dock hampir buram (95%), jadi perbedaannya tidak terlihat.
+  const [scrolling, setScrolling] = useState(false);
+  useEffect(() => {
+    let timer = 0;
+    let on = false;
+    const onScroll = () => {
+      if (!on) {
+        on = true;
+        setScrolling(true);
+      }
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        on = false;
+        setScrolling(false);
+      }, 140);
+    };
+    // capture: ikut menangkap scroll dari kontainer di dalam halaman, bukan hanya window.
+    window.addEventListener("scroll", onScroll, { passive: true, capture: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll, { capture: true } as EventListenerOptions);
+      window.clearTimeout(timer);
+    };
+  }, []);
+
   // Profil, foto, level, dan tema.
   useEffect(() => {
     let active = true;
     let photoUrl: string | null = null;
+    let photoSig: string | null = null;
 
-    const refreshPhoto = async () => {
+    // Foto hanya dibuat ulang bila isinya benar-benar berbeda (atau `force`). Sebelumnya setiap
+    // event profil/XP/storage membuat blob URL baru, sehingga <img> dimuat ulang dan berkedip.
+    const refreshPhoto = async (force = false) => {
       try {
         const blob = await getProfilePhoto();
         if (!active) return;
+        const sig = blob ? `${blob.size}:${blob.type}:${(blob as File).lastModified ?? 0}` : null;
+        if (!force && sig === photoSig) return;
+        photoSig = sig;
         if (photoUrl) URL.revokeObjectURL(photoUrl);
         photoUrl = blob ? URL.createObjectURL(blob) : null;
         setPhotoSrc(photoUrl);
@@ -326,7 +408,7 @@ export default function BottomNav() {
 
     const refreshProfile = () => {
       const next = getFudeProfile();
-      setProfile(next);
+      setProfile((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
       setCurrentTheme(isFudeThemeId(next.themeId) ? next.themeId : "default");
       void refreshPhoto();
     };
@@ -338,16 +420,23 @@ export default function BottomNav() {
       refreshXp();
     };
 
-    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
+    const onPhotoUpdated = () => void refreshPhoto(true);
+    window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, onPhotoUpdated);
     window.addEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
     window.addEventListener(XP_UPDATED_EVENT, refreshXp);
     window.addEventListener("storage", refreshAll);
     refreshAll();
 
+    // Tampilkan bulatan setelah data pertama siap (atau maksimal 600 ms), supaya tidak ada
+    // loncatan LV 1 -> LV 2 atau inisial -> foto saat refresh.
+    const readyTimer = window.setTimeout(() => active && setReady(true), 600);
+    void refreshPhoto(true).finally(() => active && setReady(true));
+
     return () => {
       active = false;
+      window.clearTimeout(readyTimer);
       if (photoUrl) URL.revokeObjectURL(photoUrl);
-      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, refreshPhoto);
+      window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, onPhotoUpdated);
       window.removeEventListener(PROFILE_UPDATED_EVENT, refreshProfile);
       window.removeEventListener(XP_UPDATED_EVENT, refreshXp);
       window.removeEventListener("storage", refreshAll);
@@ -424,6 +513,10 @@ export default function BottomNav() {
     setRankVariant(next);
     afterFramePick();
   };
+  const selectDockDetail = (next: RankDockDetail) => {
+    setRankDockDetail(next);
+    afterFramePick();
+  };
 
   // Hover hanya berlaku untuk mouse; sentuhan harus lewat tap.
   const handlePointerEnter = (event: ReactPointerEvent<HTMLDivElement>) => {
@@ -464,15 +557,16 @@ export default function BottomNav() {
   const hideTip = () => setTip(null);
 
   const profileLabel = `${profile.name} · LV. ${levelInfo.level}`;
-  const SideIcon = side === "dark" ? Moon : Sun;
-  const sideLabel = `Bingkai: ${side === "dark" ? "Gelap" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin"}`;
+  const SideIcon = side === "dark" ? Moon : side === "cute" ? Heart : side === "cyber" ? Cpu : side === "ice" ? Snowflake : Sun;
+  const sideName = side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyber" : side === "ice" ? "Es" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin";
+  const sideLabel = `Bingkai: ${sideName}`;
   const rankTier = getRankTier(levelInfo.level);
 
   const toolClass = (isOpen: boolean) =>
     ITEM + " order-last " + (open ? ITEM_ICON : ITEM_HIDDEN) + " " + (isOpen ? ITEM_ACTIVE : ITEM_IDLE);
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex justify-center px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:pb-5">
+    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-[80] flex transform-gpu justify-center px-3 pb-[max(1.5rem,env(safe-area-inset-bottom))] md:pb-5">
       <style>{RING_GLOW_CSS}</style>
       <div
         ref={rootRef}
@@ -520,7 +614,7 @@ export default function BottomNav() {
                   <p className="mb-2 px-1 text-[10px] font-bold uppercase tracking-wider text-[var(--fude-text-muted)]">
                     Bingkai
                   </p>
-                  <FrameChoice side={side} variant={variant} onSide={selectSide} onVariant={selectVariant} />
+                  <FrameChoice side={side} variant={variant} detail={dockDetail} onSide={selectSide} onVariant={selectVariant} onDetail={selectDockDetail} />
                 </div>
               </div>
             )}
@@ -617,10 +711,10 @@ export default function BottomNav() {
                 <div className="mb-2 flex items-center justify-between px-1">
                   <p className="text-xs font-bold text-[var(--fude-text)]">Bingkai</p>
                   <span className="text-[10px] text-[var(--fude-text-muted)]">
-                    {side === "dark" ? "Gelap" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin"}
+                    {sideName}
                   </span>
                 </div>
-                <FrameChoice side={side} variant={variant} onSide={selectSide} onVariant={selectVariant} />
+                <FrameChoice side={side} variant={variant} detail={dockDetail} onSide={selectSide} onVariant={selectVariant} onDetail={selectDockDetail} />
               </section>
             )}
           </div>
@@ -642,8 +736,10 @@ export default function BottomNav() {
           aria-label="Navigasi utama"
           onPointerMove={magnify}
           onPointerLeave={resetMagnify}
+          style={moving || scrolling ? { backdropFilter: "none", WebkitBackdropFilter: "none" } : undefined}
           className={
-            "flex items-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/85 p-1.5 ring-1 ring-inset ring-white/5 backdrop-blur-2xl backdrop-saturate-150 md:p-2 " +
+            (moving ? "rf-still " : "") +
+            "flex items-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-nav)]/95 p-1.5 ring-1 ring-inset ring-white/5 md:backdrop-blur-2xl md:backdrop-saturate-150 md:p-2 " +
             "transition-[opacity,box-shadow] duration-300 motion-reduce:transition-none " +
             EASE +
             (open
@@ -660,11 +756,18 @@ export default function BottomNav() {
             onClick={toggleHandle}
             onPointerEnter={showTip(profileLabel)}
             onPointerLeave={hideTip}
-            className={HANDLE + (open ? HANDLE_OPEN : HANDLE_CLOSED)}
+            className={HANDLE + (open ? HANDLE_OPEN : HANDLE_CLOSED) + (ready ? "" : " !opacity-0")}
           >
-                        <RankFrame
+                        <span
+              className={
+                "absolute left-1/2 top-1/2 block h-14 w-14 -translate-x-1/2 -translate-y-1/2 transition-transform duration-300 motion-reduce:transition-none md:h-16 md:w-16 " +
+                EASE +
+                (open ? " scale-75" : " scale-100")
+              }
+            >
+              <RankFrame
               level={levelInfo.level}
-              compact
+              compact={dockDetail !== "full"}
               className="h-full w-full"
               overlay={
                 !open ? (
@@ -690,7 +793,7 @@ export default function BottomNav() {
                   <span
                     className={
                       "flex shrink-0 origin-center transition-transform duration-300 motion-reduce:transition-none " +
-                      (open ? "md:scale-[0.72]" : "max-md:scale-[0.86]")
+                      "max-md:scale-[0.86]"
                     }
                   >
                     <ProfilePicture
@@ -704,6 +807,7 @@ export default function BottomNav() {
                 </span>
               </span>
             </RankFrame>
+            </span>
           </button>
 
           {TABS.map((tab) => {
@@ -788,7 +892,7 @@ export default function BottomNav() {
           </button>
           <button
             type="button"
-            aria-label={`Bingkai (${side === "dark" ? "gelap" : "cahaya"})`}
+            aria-label={`Bingkai (${side === "dark" ? "gelap" : side === "cute" ? "cute" : side === "cyber" ? "cyber" : side === "ice" ? "es" : "cahaya"})`}
             onPointerEnter={showTip(sideLabel)}
             onPointerLeave={hideTip}
             aria-expanded={panel === "side"}

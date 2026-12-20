@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { Check, Send } from "lucide-react";
 import { toHiragana, toKana } from "wanakana";
 import JapaneseReading from "@/components/JapaneseReading";
+import FitLine from "@/components/FitLine";
 import {
   buildN5Bab1ExercisePool,
   areEquivalentJapaneseAnswers,
@@ -1323,7 +1324,7 @@ export default function SentencePractice({
 
   if (!currentExercise) {
     return (
-      <section className="mt-5 rounded-xl border border-[#45413B] bg-[#1A1917] p-4 md:p-5">
+      <section className="fude-translation-practice mt-5 rounded-xl border border-[#45413B] bg-[#1A1917] p-4 md:p-5">
         <h4 className="font-bold text-[#EAE6DD]">Latihan menerjemahkan</h4>
         <p className="mt-2 text-sm leading-6 text-[#A3A099]">
           Contoh pada pola ini belum memiliki pasangan terjemahan dan bacaan yang cukup lengkap untuk dijadikan soal otomatis.
@@ -1335,7 +1336,7 @@ export default function SentencePractice({
   const guide = isLegacyBab1 ? PATTERN_GUIDES[grammarIndex] : undefined;
 
   return (
-    <section className="mt-5 rounded-xl border border-[#B8860B]/30 bg-[#1A1917] p-4 md:p-5">
+    <section className="fude-translation-practice mt-5 rounded-xl border border-[#B8860B]/30 bg-[#1A1917] p-4 md:p-5">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h4 className="font-bold text-[#EAE6DD]">Latihan menerjemahkan</h4>
         <div className="flex flex-wrap items-center gap-2">
@@ -1543,14 +1544,19 @@ export default function SentencePractice({
             <p className="mb-2 text-[11px] font-semibold uppercase tracking-wide text-[#D6AD4F]">
               Jawaban yang lebih tepat
             </p>
-            <JapaneseReading
-              html={feedback.exercise.answerHtml ?? feedback.exercise.answer}
-              kana={feedback.exercise.answerKana}
-              contentClassName="text-[#EAE6DD] text-lg md:text-xl font-mincho leading-[2.4] tracking-wide"
-              kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
-              romajiClassName="mt-1 text-xs italic text-[#B8860B]"
-              allowIndexFallback
-            />
+            <FitLine
+              watch={feedback.exercise.answerHtml ?? feedback.exercise.answer}
+              lineSelector=":scope > span > span:first-child"
+            >
+              <JapaneseReading
+                html={feedback.exercise.answerHtml ?? feedback.exercise.answer}
+                kana={feedback.exercise.answerKana}
+                contentClassName="text-[#EAE6DD] text-lg md:text-xl font-mincho leading-[2.4] tracking-wide"
+                kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
+                romajiClassName="mt-1 text-xs italic text-[#B8860B]"
+                allowIndexFallback
+              />
+            </FitLine>
           </div>
 
           <div>

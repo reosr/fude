@@ -1,0 +1,455 @@
+/* Isi cerita di halaman Baca: sorotan kalimat, gelembung dialog, progres, dan akhir cerita.
+   Warna memakai token tema --fp-* supaya cocok dengan semua tema. */
+
+.baca-reader {
+  --baca-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Bilah progres baca di atas layar. */
+.baca-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 70;
+  pointer-events: none;
+}
+.baca-progress__bar {
+  display: block;
+  height: 100%;
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, rgb(var(--fp-gold)), rgb(var(--fp-accent)), rgb(var(--fp-gold-bright)));
+  box-shadow: 0 0 14px rgb(var(--fp-gold-bright) / 0.55);
+  transition: transform 90ms linear;
+}
+
+/* Hero judul cerita. */
+.baca-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 32%, rgb(var(--fp-gold-bright) / 0.08) 46%, rgb(var(--fp-accent) / 0.09) 53%, transparent 68%);
+  background-size: 260% 100%;
+  animation: baca-sheen 9s ease-in-out infinite;
+}
+@keyframes baca-sheen {
+  0% { background-position: 130% 0; }
+  60%, 100% { background-position: -40% 0; }
+}
+.baca-hero__mark {
+  animation: baca-float 7s ease-in-out infinite;
+}
+@keyframes baca-float {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(-8px, 6px, 0); }
+}
+
+/* Bar kontrol lebih ringkas di layar HP. */
+@media (max-width: 639px) {
+  .baca-reader .sticky {
+    gap: 0.4rem 0.75rem;
+    padding: 0.5rem 0.65rem;
+  }
+}
+
+/* Bilah progres kalimat di bar kontrol. */
+.baca-bar__track {
+  height: 8px;
+  flex: 1 1 0%;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgb(var(--fp-track) / 0.9);
+  box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.35);
+}
+.baca-bar__fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgb(var(--fp-accent)), rgb(var(--fp-gold-bright)), rgb(var(--fp-accent)));
+  background-size: 220% 100%;
+  box-shadow: 0 0 12px rgb(var(--fp-gold-bright) / 0.45);
+  animation: baca-flow 3.4s linear infinite;
+  transition: width 500ms var(--baca-ease);
+}
+@keyframes baca-flow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: -200% 50%; }
+}
+.baca-bar__count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+  border-radius: 999px;
+  border: 1px solid rgb(var(--fp-gold) / 0.3);
+  background: rgb(var(--fp-gold) / 0.1);
+  padding: 0.2rem 0.55rem;
+  font-size: 10px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: rgb(var(--fp-gold-bright));
+}
+.baca-bar__dot {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgb(var(--fp-accent));
+  box-shadow: 0 0 8px rgb(var(--fp-accent));
+  animation: baca-pulse 1.5s ease-in-out infinite;
+}
+@keyframes baca-pulse {
+  0%, 100% { opacity: 0.45; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+/* Baris cerita. */
+.baca-row {
+  scroll-margin-top: 9rem;
+  transition: background-color 260ms ease, box-shadow 300ms ease, opacity 260ms ease, border-color 260ms ease;
+}
+.baca-row--dim {
+  opacity: 0.42;
+}
+
+/* Narasi: teks biasa tanpa gelembung. */
+.baca-row--narr {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  border-radius: 16px;
+  padding: 0.65rem 0.8rem;
+}
+.baca-row--narr::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.8rem;
+  bottom: 0.8rem;
+  width: 2px;
+  border-radius: 999px;
+  background: rgb(var(--fp-line) / 0.3);
+  transition: background-color 260ms ease, opacity 260ms ease;
+  opacity: 0.7;
+}
+.baca-row--narr:hover {
+  background: rgb(var(--fp-card-raised) / 0.4);
+}
+.baca-row--narr.baca-row--active {
+  background: linear-gradient(120deg, rgb(var(--fp-gold) / 0.14), rgb(var(--fp-gold) / 0.04) 70%);
+  box-shadow: 0 0 0 1px rgb(var(--fp-gold) / 0.32), 0 18px 38px -26px rgb(var(--fp-gold) / 0.65);
+}
+.baca-row--narr.baca-row--active::before {
+  background: linear-gradient(180deg, rgb(var(--fp-gold-bright)), rgb(var(--fp-accent)));
+  opacity: 1;
+}
+
+/* Dialog: gelembung dengan avatar penutur. */
+.baca-row--say {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 0.6rem;
+  border-radius: 18px;
+  padding: 0.35rem 0.4rem;
+}
+.baca-row--say:hover {
+  background: rgb(var(--fp-card-raised) / 0.38);
+}
+.baca-row--say.baca-row--active {
+  background: rgb(var(--fp-card-raised) / 0.55);
+  box-shadow: 0 0 0 1px rgb(var(--baca-tone, var(--fp-gold)) / 0.35), 0 18px 38px -26px rgb(var(--baca-tone, var(--fp-gold)) / 0.6);
+}
+.baca-avatar {
+  grid-column: 1;
+  grid-row: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1;
+  color: rgb(var(--baca-tone, var(--fp-gold)));
+  background: rgb(var(--baca-tone, var(--fp-gold)) / 0.16);
+  border: 1px solid rgb(var(--baca-tone, var(--fp-gold)) / 0.45);
+  transition: box-shadow 220ms ease, background-color 220ms ease;
+}
+.baca-row--active .baca-avatar {
+  background: rgb(var(--baca-tone, var(--fp-gold)) / 0.26);
+  box-shadow: 0 0 0 4px rgb(var(--baca-tone, var(--fp-gold)) / 0.14);
+}
+.baca-bubble {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  border-radius: 18px;
+  border: 1px solid rgb(var(--fp-line) / 0.1);
+  border-top-left-radius: 6px;
+  background: linear-gradient(160deg, rgb(var(--fp-card-raised) / 0.62), rgb(var(--fp-bg) / 0.6));
+  padding: 0.6rem 0.85rem;
+  transition: border-color 220ms ease;
+}
+.baca-row--active .baca-bubble {
+  border-color: rgb(var(--baca-tone, var(--fp-gold)) / 0.42);
+}
+.baca-bubble__speaker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.15rem;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: rgb(var(--baca-tone, var(--fp-gold)));
+}
+.baca-row__audio {
+  grid-column: 3;
+  grid-row: 1;
+  display: flex;
+  align-items: flex-start;
+  margin-top: 0.15rem;
+}
+
+/* Penutur kedua dan seterusnya tampil di kanan. */
+.baca-row--say[data-side="right"] {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+}
+.baca-row--say[data-side="right"] .baca-bubble {
+  grid-column: 1;
+  text-align: right;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 6px;
+}
+.baca-row--say[data-side="right"] .baca-row__audio {
+  grid-column: 2;
+}
+.baca-row--say[data-side="right"] .baca-avatar {
+  grid-column: 3;
+}
+
+/* Bar suara kecil di nama penutur saat kalimatnya diputar. */
+.baca-eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 11px;
+}
+.baca-eq span {
+  width: 2.5px;
+  height: 100%;
+  border-radius: 2px;
+  background: currentColor;
+  transform-origin: bottom;
+  animation: baca-eq 0.9s ease-in-out infinite;
+}
+.baca-eq span:nth-child(2) { animation-delay: -0.25s; animation-duration: 0.75s; }
+.baca-eq span:nth-child(3) { animation-delay: -0.45s; animation-duration: 1.05s; }
+.baca-eq span:nth-child(4) { animation-delay: -0.15s; animation-duration: 0.8s; }
+@keyframes baca-eq {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+/* Penanda akhir isi cerita. */
+.baca-end {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1.1rem;
+  padding: 0.9rem 0.75rem 0.35rem;
+}
+.baca-end__line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgb(var(--fp-gold) / 0.35), transparent);
+}
+.baca-end__mark {
+  font-family: var(--font-mincho, serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+  color: rgb(var(--fp-gold-bright));
+}
+.baca-end__text {
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgb(var(--fp-muted));
+}
+
+/* Kartu akhir cerita: tandai selesai + cerita berikutnya. */
+.baca-finish {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 28px;
+  border: 1px solid rgb(var(--fp-gold) / 0.35);
+  background: linear-gradient(150deg, rgb(var(--fp-card-raised) / 0.92), rgb(var(--fp-card-deep) / 0.95));
+  padding: 1.15rem 1.2rem;
+  transition: border-color 320ms ease, box-shadow 320ms ease;
+}
+@media (min-width: 768px) {
+  .baca-finish {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.35rem 1.5rem;
+  }
+}
+.baca-finish--done {
+  border-color: rgb(var(--fp-success-border) / 0.5);
+  box-shadow: 0 0 0 1px rgb(var(--fp-success-border) / 0.18), 0 22px 48px -30px rgb(var(--fp-success) / 0.5);
+}
+.baca-finish__glow {
+  position: absolute;
+  left: -3rem;
+  top: -4rem;
+  z-index: -1;
+  width: 12rem;
+  height: 12rem;
+  border-radius: 999px;
+  background: rgb(var(--fp-gold) / 0.1);
+  filter: blur(48px);
+  pointer-events: none;
+}
+.baca-finish--done .baca-finish__glow {
+  background: rgb(var(--fp-success) / 0.16);
+}
+.baca-finish__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  min-width: 0;
+}
+.baca-finish__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 15px;
+  border: 1px solid rgb(var(--fp-gold) / 0.35);
+  background: linear-gradient(145deg, rgb(var(--fp-gold) / 0.22), rgb(var(--fp-accent) / 0.14));
+  color: rgb(var(--fp-gold-bright));
+  transition: transform 320ms var(--baca-ease), background-color 300ms ease, color 300ms ease;
+}
+.baca-finish--done .baca-finish__icon {
+  border-color: rgb(var(--fp-success-border) / 0.5);
+  background: rgb(var(--fp-success) / 0.16);
+  color: rgb(var(--fp-success));
+  transform: scale(1.04);
+}
+.baca-finish__title {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: rgb(var(--fp-text));
+}
+.baca-finish__desc {
+  margin-top: 0.2rem;
+  font-size: 11px;
+  line-height: 1.65;
+  color: rgb(var(--fp-muted));
+}
+.baca-finish__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+.baca-finish__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  padding: 0.65rem 0.95rem;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 240ms var(--baca-ease), border-color 240ms ease, background-color 240ms ease, box-shadow 260ms ease;
+}
+.baca-finish__btn:focus-visible {
+  outline: 2px solid rgb(var(--fp-gold-bright));
+  outline-offset: 2px;
+}
+.baca-finish__btn--done {
+  border-color: rgb(var(--fp-gold) / 0.5);
+  background: rgb(var(--fp-gold) / 0.14);
+  color: rgb(var(--fp-gold-bright));
+}
+.baca-finish__btn--done:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: rgb(var(--fp-gold) / 0.24);
+  box-shadow: 0 14px 28px -18px rgb(var(--fp-gold) / 0.7);
+}
+.baca-finish__btn--done.is-done {
+  cursor: default;
+  border-color: rgb(var(--fp-success-border) / 0.45);
+  background: rgb(var(--fp-success-card) / 0.9);
+  color: rgb(var(--fp-success));
+}
+.baca-finish__btn--next {
+  border-color: rgb(var(--fp-accent) / 0.55);
+  background: linear-gradient(140deg, rgb(var(--fp-accent) / 0.24), rgb(var(--fp-gold) / 0.12));
+  color: rgb(var(--fp-gold-pale));
+  text-align: left;
+}
+.baca-finish__btn--next:hover {
+  transform: translateY(-2px);
+  border-color: rgb(var(--fp-gold-bright) / 0.7);
+  box-shadow: 0 16px 32px -20px rgb(var(--fp-accent) / 0.7);
+}
+.baca-finish__btn-label {
+  display: block;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgb(var(--fp-gold-bright));
+}
+.baca-finish__btn-title {
+  display: block;
+  margin-top: 0.1rem;
+  max-width: 15rem;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 11px;
+  font-weight: 800;
+  color: rgb(var(--fp-text));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .baca-progress__bar,
+  .baca-bar__fill,
+  .baca-row,
+  .baca-avatar,
+  .baca-bubble,
+  .baca-finish,
+  .baca-finish__icon,
+  .baca-finish__btn {
+    transition: none !important;
+  }
+  .baca-hero::after,
+  .baca-hero__mark,
+  .baca-bar__fill,
+  .baca-bar__dot,
+  .baca-eq span {
+    animation: none !important;
+  }
+  .baca-finish__btn:hover {
+    transform: none !important;
+  }
+}

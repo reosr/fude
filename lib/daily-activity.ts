@@ -12,6 +12,31 @@ export const DAILY_ACTIVITY_EVENT = "fude-daily-activity-updated";
 /** Target XP per hari. */
 export const DAILY_XP_GOAL = 500;
 
+export const DAILY_GOAL_BONUS_XP = 50;
+export const STREAK_MILESTONES = [
+  { days: 3, xp: 100 },
+  { days: 7, xp: 250 },
+  { days: 14, xp: 500 },
+  { days: 30, xp: 1000 },
+];
+
+/** Saat true, kenaikan XP tidak dihitung sebagai XP belajar hari ini. */
+let suppress = false;
+
+/** Jalankan fn (pemberian bonus) tanpa bonusnya ikut dihitung sebagai XP harian. */
+export function withoutDailyXp<T>(readTotal: () => number, fn: () => T): T {
+  syncDailyActivity(readTotal()); // catat dulu XP belajar asli yang belum tersinkron
+  suppress = true;
+  try {
+    return fn();
+  } finally {
+    suppress = false;
+    const data = read();
+    data.lastXp = readTotal();
+    write(data);
+  }
+}
+
 type Stored = {
   /** Total XP saat sinkron terakhir; null = belum pernah (dasar hitungan, bukan hitungan hari ini). */
   lastXp: number | null;
@@ -30,7 +55,7 @@ function pad(n: number) {
   return String(n).padStart(2, "0");
 }
 
-function dateKey(date: Date) {
+export function dateKey(date: Date) {
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
 }
 
@@ -61,6 +86,15 @@ function read(): Stored {
   }
 }
 
+/** Abaikan kenaikan XP yang bukan hasil belajar (misal migrasi tarif reward). */
+export function ignoreDailyXp(amount: number) {
+  if (typeof window === "undefined" || !Number.isFinite(amount) || amount <= 0) return;
+  const data = read();
+  if (data.lastXp === null) return; // baseline belum ada, nanti otomatis ikut total
+  data.lastXp += Math.floor(amount);
+  write(data);
+}
+
 function write(data: Stored) {
   try {
     window.localStorage.setItem(KEY, JSON.stringify(data));
@@ -76,6 +110,10 @@ export function syncDailyActivity(totalXp: number, now: Date = new Date()) {
   const data = read();
   if (data.lastXp === null) {
     data.lastXp = totalXp;
+      if (suppress) {
+        write(data);
+        return;
+      }
     write(data);
     return;
   }

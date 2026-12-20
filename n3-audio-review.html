@@ -1,0 +1,1751 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fude - Audit Audio JLPT N3</title>
+<style>
+body{font-family:Arial,sans-serif;margin:24px;background:#f5f5f5;color:#222}
+main{max-width:1100px;margin:auto}
+h1{font-size:24px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+input,select,button{padding:9px;border:1px solid #ccc;border-radius:6px}
+#search{flex:1;min-width:200px}
+button{cursor:pointer;background:#222;color:white}
+table{width:100%;border-collapse:collapse;background:white}
+th,td{padding:12px;text-align:left;border-bottom:1px solid #ddd}
+th{background:#eee;position:sticky;top:0}
+small{color:#666;display:block;margin-top:5px}
+audio{width:230px;max-width:100%}
+.note{width:140px}
+@media(max-width:700px){
+ body{margin:10px}
+ table{font-size:13px}
+ th,td{padding:8px}
+ audio{width:160px}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Audit Audio Kosakata JLPT N3</h1>
+<p>128 file unik. Dengarkan dan tandai status setiap audio.</p>
+<div class="tools">
+<input id="search" placeholder="Cari file, kanji, atau kana...">
+<button id="export">Ekspor hasil pemeriksaan CSV</button>
+</div>
+<p id="progress">Sudah diperiksa: 0 / 128</p>
+<table>
+<thead><tr><th>File dan kosakata</th><th>Pemutar audio</th><th>Status</th><th>Catatan</th></tr></thead>
+<tbody><tr data-key="あいさつ.mp3" data-search="あいさつ.mp3 挨拶 (あいさつ)">
+<td><strong>あいさつ.mp3</strong><br><small>挨拶 (あいさつ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%82%E3%81%84%E3%81%95%E3%81%A4.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="あいて.mp3" data-search="あいて.mp3 相手 (あいて)">
+<td><strong>あいて.mp3</strong><br><small>相手 (あいて)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%82%E3%81%84%E3%81%A6.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="あき.mp3" data-search="あき.mp3 空き (あき)">
+<td><strong>あき.mp3</strong><br><small>空き (あき)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%82%E3%81%8D.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="あける.mp3" data-search="あける.mp3 明ける (あける)">
+<td><strong>あける.mp3</strong><br><small>明ける (あける)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%82%E3%81%91%E3%82%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="あせ.mp3" data-search="あせ.mp3 汗 (あせ)">
+<td><strong>あせ.mp3</strong><br><small>汗 (あせ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%82%E3%81%9B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="あと.mp3" data-search="あと.mp3 あと (あと)">
+<td><strong>あと.mp3</strong><br><small>あと (あと)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%82%E3%81%A8.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="アルバム.mp3" data-search="アルバム.mp3 アルバム (アルバム)">
+<td><strong>アルバム.mp3</strong><br><small>アルバム (アルバム)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="い.mp3" data-search="い.mp3 胃 (い)">
+<td><strong>い.mp3</strong><br><small>胃 (い)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%84.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="いえ.mp3" data-search="いえ.mp3 いえ (いえ)">
+<td><strong>いえ.mp3</strong><br><small>いえ (いえ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%84%E3%81%88.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="いし.mp3" data-search="いし.mp3 意志 (いし) / 意思 (いし) / 医師 (いし)">
+<td><strong>いし.mp3</strong><br><small>意志 (いし) / 意思 (いし) / 医師 (いし)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%84%E3%81%97.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="いちば.mp3" data-search="いちば.mp3 市場 (いちば)">
+<td><strong>いちば.mp3</strong><br><small>市場 (いちば)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%84%E3%81%A1%E3%81%B0.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="いつでも.mp3" data-search="いつでも.mp3 いつでも (いつでも)">
+<td><strong>いつでも.mp3</strong><br><small>いつでも (いつでも)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%84%E3%81%A4%E3%81%A7%E3%82%82.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="いま.mp3" data-search="いま.mp3 居間 (いま)">
+<td><strong>いま.mp3</strong><br><small>居間 (いま)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%84%E3%81%BE.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="いまにも.mp3" data-search="いまにも.mp3 今にも (いまにも)">
+<td><strong>いまにも.mp3</strong><br><small>今にも (いまにも)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%84%E3%81%BE%E3%81%AB%E3%82%82.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="うめ.mp3" data-search="うめ.mp3 梅 (うめ)">
+<td><strong>うめ.mp3</strong><br><small>梅 (うめ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%86%E3%82%81.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="うん.mp3" data-search="うん.mp3 運 (うん)">
+<td><strong>うん.mp3</strong><br><small>運 (うん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%86%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="え.mp3" data-search="え.mp3 柄 (え)">
+<td><strong>え.mp3</strong><br><small>柄 (え)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%88.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="えいぎょう.mp3" data-search="えいぎょう.mp3 営業 (えいぎょう)">
+<td><strong>えいぎょう.mp3</strong><br><small>営業 (えいぎょう)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%88%E3%81%84%E3%81%8E%E3%82%87%E3%81%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="えさ.mp3" data-search="えさ.mp3 餌 (えさ)">
+<td><strong>えさ.mp3</strong><br><small>餌 (えさ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%88%E3%81%95.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="おろす.mp3" data-search="おろす.mp3 降ろす (おろす)">
+<td><strong>おろす.mp3</strong><br><small>降ろす (おろす)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8A%E3%82%8D%E3%81%99.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="おんど.mp3" data-search="おんど.mp3 温度 (おんど)">
+<td><strong>おんど.mp3</strong><br><small>温度 (おんど)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8A%E3%82%93%E3%81%A9.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かいいん.mp3" data-search="かいいん.mp3 会員 (かいいん)">
+<td><strong>かいいん.mp3</strong><br><small>会員 (かいいん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%84%E3%81%84%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かえる.mp3" data-search="かえる.mp3 換える (かえる) / 替える (かえる)">
+<td><strong>かえる.mp3</strong><br><small>換える (かえる) / 替える (かえる)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%88%E3%82%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かがく.mp3" data-search="かがく.mp3 化学 (かがく)">
+<td><strong>かがく.mp3</strong><br><small>化学 (かがく)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%8C%E3%81%8F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かかり.mp3" data-search="かかり.mp3 係 (かかり)">
+<td><strong>かかり.mp3</strong><br><small>係 (かかり)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%8B%E3%82%8A.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かぐ.mp3" data-search="かぐ.mp3 家具 (かぐ)">
+<td><strong>かぐ.mp3</strong><br><small>家具 (かぐ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%90.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かし.mp3" data-search="かし.mp3 貸し (かし)">
+<td><strong>かし.mp3</strong><br><small>貸し (かし)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%97.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かじ.mp3" data-search="かじ.mp3 家事 (かじ)">
+<td><strong>かじ.mp3</strong><br><small>家事 (かじ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%98.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かた.mp3" data-search="かた.mp3 型 (かた) / 肩 (かた)">
+<td><strong>かた.mp3</strong><br><small>型 (かた) / 肩 (かた)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%9F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かたい.mp3" data-search="かたい.mp3 硬い (かたい)">
+<td><strong>かたい.mp3</strong><br><small>硬い (かたい)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%9F%E3%81%84.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かなり.mp3" data-search="かなり.mp3 かなり (かなり)">
+<td><strong>かなり.mp3</strong><br><small>かなり (かなり)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%AA%E3%82%8A.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かぶる.mp3" data-search="かぶる.mp3 被る (かぶる)">
+<td><strong>かぶる.mp3</strong><br><small>被る (かぶる)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%B6%E3%82%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かみ.mp3" data-search="かみ.mp3 神 (かみ)">
+<td><strong>かみ.mp3</strong><br><small>神 (かみ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%81%BF.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="から.mp3" data-search="から.mp3 空 (から)">
+<td><strong>から.mp3</strong><br><small>空 (から)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%82%89.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かわ.mp3" data-search="かわ.mp3 河 (かわ) / 革 (かわ) / 皮 (かわ)">
+<td><strong>かわ.mp3</strong><br><small>河 (かわ) / 革 (かわ) / 皮 (かわ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%82%8F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かん.mp3" data-search="かん.mp3 勘 (かん) / 缶 (かん)">
+<td><strong>かん.mp3</strong><br><small>勘 (かん) / 缶 (かん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="かんせい.mp3" data-search="かんせい.mp3 完成 (かんせい)">
+<td><strong>かんせい.mp3</strong><br><small>完成 (かんせい)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8B%E3%82%93%E3%81%9B%E3%81%84.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="きげん.mp3" data-search="きげん.mp3 機嫌 (きげん)">
+<td><strong>きげん.mp3</strong><br><small>機嫌 (きげん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8D%E3%81%92%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="きず.mp3" data-search="きず.mp3 傷 (きず)">
+<td><strong>きず.mp3</strong><br><small>傷 (きず)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8D%E3%81%9A.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="きちんと.mp3" data-search="きちんと.mp3 きちんと (きちんと)">
+<td><strong>きちんと.mp3</strong><br><small>きちんと (きちんと)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8D%E3%81%A1%E3%82%93%E3%81%A8.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="きみ.mp3" data-search="きみ.mp3 気味 (きみ)">
+<td><strong>きみ.mp3</strong><br><small>気味 (きみ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8D%E3%81%BF.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="キャンプ.mp3" data-search="キャンプ.mp3 キャンプ (キャンプ)">
+<td><strong>キャンプ.mp3</strong><br><small>キャンプ (キャンプ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="きゅうに.mp3" data-search="きゅうに.mp3 急に (きゅうに)">
+<td><strong>きゅうに.mp3</strong><br><small>急に (きゅうに)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8D%E3%82%85%E3%81%86%E3%81%AB.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="きゅうりょう.mp3" data-search="きゅうりょう.mp3 給料 (きゅうりょう)">
+<td><strong>きゅうりょう.mp3</strong><br><small>給料 (きゅうりょう)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8D%E3%82%85%E3%81%86%E3%82%8A%E3%82%87%E3%81%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="きょうりょく.mp3" data-search="きょうりょく.mp3 協力 (きょうりょく) / 強力 (きょうりょく)">
+<td><strong>きょうりょく.mp3</strong><br><small>協力 (きょうりょく) / 強力 (きょうりょく)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8D%E3%82%87%E3%81%86%E3%82%8A%E3%82%87%E3%81%8F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="きょか.mp3" data-search="きょか.mp3 許可 (きょか)">
+<td><strong>きょか.mp3</strong><br><small>許可 (きょか)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8D%E3%82%87%E3%81%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="きょく.mp3" data-search="きょく.mp3 局 (きょく)">
+<td><strong>きょく.mp3</strong><br><small>局 (きょく)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8D%E3%82%87%E3%81%8F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="くらい.mp3" data-search="くらい.mp3 位 (くらい)">
+<td><strong>くらい.mp3</strong><br><small>位 (くらい)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8F%E3%82%89%E3%81%84.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="くわしい.mp3" data-search="くわしい.mp3 詳しい (くわしい)">
+<td><strong>くわしい.mp3</strong><br><small>詳しい (くわしい)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%8F%E3%82%8F%E3%81%97%E3%81%84.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="こい.mp3" data-search="こい.mp3 濃い (こい) / 恋 (こい)">
+<td><strong>こい.mp3</strong><br><small>濃い (こい) / 恋 (こい)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%93%E3%81%84.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="こいびと.mp3" data-search="こいびと.mp3 恋人 (こいびと)">
+<td><strong>こいびと.mp3</strong><br><small>恋人 (こいびと)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%93%E3%81%84%E3%81%B3%E3%81%A8.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="こうえん.mp3" data-search="こうえん.mp3 講演 (こうえん)">
+<td><strong>こうえん.mp3</strong><br><small>講演 (こうえん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%93%E3%81%86%E3%81%88%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ころ.mp3" data-search="ころ.mp3 頃 (ころ)">
+<td><strong>ころ.mp3</strong><br><small>頃 (ころ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%93%E3%82%8D.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ざいりょう.mp3" data-search="ざいりょう.mp3 材料 (ざいりょう)">
+<td><strong>ざいりょう.mp3</strong><br><small>材料 (ざいりょう)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%96%E3%81%84%E3%82%8A%E3%82%87%E3%81%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="さつ.mp3" data-search="さつ.mp3 札 (さつ)">
+<td><strong>さつ.mp3</strong><br><small>札 (さつ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%95%E3%81%A4.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="さる.mp3" data-search="さる.mp3 猿 (さる) / 去る (さる)">
+<td><strong>さる.mp3</strong><br><small>猿 (さる) / 去る (さる)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%95%E3%82%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="さんせい.mp3" data-search="さんせい.mp3 賛成 (さんせい)">
+<td><strong>さんせい.mp3</strong><br><small>賛成 (さんせい)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%95%E3%82%93%E3%81%9B%E3%81%84.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="しき.mp3" data-search="しき.mp3 式 (しき)">
+<td><strong>しき.mp3</strong><br><small>式 (しき)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%97%E3%81%8D.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="じしん.mp3" data-search="じしん.mp3 自身 (じしん)">
+<td><strong>じしん.mp3</strong><br><small>自身 (じしん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%98%E3%81%97%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="しぜん.mp3" data-search="しぜん.mp3 自然 (しぜん)">
+<td><strong>しぜん.mp3</strong><br><small>自然 (しぜん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%97%E3%81%9C%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="した.mp3" data-search="した.mp3 舌 (した)">
+<td><strong>した.mp3</strong><br><small>舌 (した)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%97%E3%81%9F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="じっけん.mp3" data-search="じっけん.mp3 実験 (じっけん)">
+<td><strong>じっけん.mp3</strong><br><small>実験 (じっけん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%98%E3%81%A3%E3%81%91%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="してん.mp3" data-search="してん.mp3 支店 (してん)">
+<td><strong>してん.mp3</strong><br><small>支店 (してん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%97%E3%81%A6%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="しめる.mp3" data-search="しめる.mp3 占める (しめる)">
+<td><strong>しめる.mp3</strong><br><small>占める (しめる)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%97%E3%82%81%E3%82%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="しゅうしょく.mp3" data-search="しゅうしょく.mp3 就職 (しゅうしょく)">
+<td><strong>しゅうしょく.mp3</strong><br><small>就職 (しゅうしょく)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%97%E3%82%85%E3%81%86%E3%81%97%E3%82%87%E3%81%8F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="しゅうにゅう.mp3" data-search="しゅうにゅう.mp3 収入 (しゅうにゅう)">
+<td><strong>しゅうにゅう.mp3</strong><br><small>収入 (しゅうにゅう)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%97%E3%82%85%E3%81%86%E3%81%AB%E3%82%85%E3%81%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="じゅんばん.mp3" data-search="じゅんばん.mp3 順番 (じゅんばん)">
+<td><strong>じゅんばん.mp3</strong><br><small>順番 (じゅんばん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%98%E3%82%85%E3%82%93%E3%81%B0%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="しょくよく.mp3" data-search="しょくよく.mp3 食欲 (しょくよく)">
+<td><strong>しょくよく.mp3</strong><br><small>食欲 (しょくよく)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%97%E3%82%87%E3%81%8F%E3%82%88%E3%81%8F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="しろ.mp3" data-search="しろ.mp3 城 (しろ)">
+<td><strong>しろ.mp3</strong><br><small>城 (しろ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%97%E3%82%8D.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="じんこう.mp3" data-search="じんこう.mp3 人工 (じんこう)">
+<td><strong>じんこう.mp3</strong><br><small>人工 (じんこう)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%98%E3%82%93%E3%81%93%E3%81%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ず.mp3" data-search="ず.mp3 図 (ず)">
+<td><strong>ず.mp3</strong><br><small>図 (ず)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9A.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="スピーチ.mp3" data-search="スピーチ.mp3 スピーチ (スピーチ)">
+<td><strong>スピーチ.mp3</strong><br><small>スピーチ (スピーチ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%82%B9%E3%83%94%E3%83%BC%E3%83%81.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="せいせき.mp3" data-search="せいせき.mp3 成績 (せいせき)">
+<td><strong>せいせき.mp3</strong><br><small>成績 (せいせき)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9B%E3%81%84%E3%81%9B%E3%81%8D.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="せきゆ.mp3" data-search="せきゆ.mp3 石油 (せきゆ)">
+<td><strong>せきゆ.mp3</strong><br><small>石油 (せきゆ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9B%E3%81%8D%E3%82%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="セット.mp3" data-search="セット.mp3 セット (セット)">
+<td><strong>セット.mp3</strong><br><small>セット (セット)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%82%BB%E3%83%83%E3%83%88.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="せつび.mp3" data-search="せつび.mp3 設備 (せつび)">
+<td><strong>せつび.mp3</strong><br><small>設備 (せつび)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9B%E3%81%A4%E3%81%B3.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="せんじつ.mp3" data-search="せんじつ.mp3 先日 (せんじつ)">
+<td><strong>せんじつ.mp3</strong><br><small>先日 (せんじつ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9B%E3%82%93%E3%81%98%E3%81%A4.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="そうさ.mp3" data-search="そうさ.mp3 操作 (そうさ)">
+<td><strong>そうさ.mp3</strong><br><small>操作 (そうさ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9D%E3%81%86%E3%81%95.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="そこ.mp3" data-search="そこ.mp3 底 (そこ)">
+<td><strong>そこ.mp3</strong><br><small>底 (そこ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9D%E3%81%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="そのまま.mp3" data-search="そのまま.mp3 そのまま (そのまま)">
+<td><strong>そのまま.mp3</strong><br><small>そのまま (そのまま)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9D%E3%81%AE%E3%81%BE%E3%81%BE.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="たいかい.mp3" data-search="たいかい.mp3 大会 (たいかい)">
+<td><strong>たいかい.mp3</strong><br><small>大会 (たいかい)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9F%E3%81%84%E3%81%8B%E3%81%84.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="だいとうりょう.mp3" data-search="だいとうりょう.mp3 大統領 (だいとうりょう)">
+<td><strong>だいとうりょう.mp3</strong><br><small>大統領 (だいとうりょう)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%A0%E3%81%84%E3%81%A8%E3%81%86%E3%82%8A%E3%82%87%E3%81%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="たいよう.mp3" data-search="たいよう.mp3 太陽 (たいよう)">
+<td><strong>たいよう.mp3</strong><br><small>太陽 (たいよう)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9F%E3%81%84%E3%82%88%E3%81%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="タオル.mp3" data-search="タオル.mp3 タオル (タオル)">
+<td><strong>タオル.mp3</strong><br><small>タオル (タオル)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%82%BF%E3%82%AA%E3%83%AB.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="たつ.mp3" data-search="たつ.mp3 経つ (たつ)">
+<td><strong>たつ.mp3</strong><br><small>経つ (たつ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%9F%E3%81%A4.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="だれか.mp3" data-search="だれか.mp3 誰か (だれか)">
+<td><strong>だれか.mp3</strong><br><small>誰か (だれか)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%A0%E3%82%8C%E3%81%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ちゃんと.mp3" data-search="ちゃんと.mp3 ちゃんと (ちゃんと)">
+<td><strong>ちゃんと.mp3</strong><br><small>ちゃんと (ちゃんと)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ちゅうしゃ.mp3" data-search="ちゅうしゃ.mp3 駐車 (ちゅうしゃ)">
+<td><strong>ちゅうしゃ.mp3</strong><br><small>駐車 (ちゅうしゃ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%A1%E3%82%85%E3%81%86%E3%81%97%E3%82%83.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ちょくせつ.mp3" data-search="ちょくせつ.mp3 直接 (ちょくせつ)">
+<td><strong>ちょくせつ.mp3</strong><br><small>直接 (ちょくせつ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%A1%E3%82%87%E3%81%8F%E3%81%9B%E3%81%A4.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="つける.mp3" data-search="つける.mp3 付ける (つける)">
+<td><strong>つける.mp3</strong><br><small>付ける (つける)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%A4%E3%81%91%E3%82%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="つり.mp3" data-search="つり.mp3 釣 (つり)">
+<td><strong>つり.mp3</strong><br><small>釣 (つり)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%A4%E3%82%8A.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ところで.mp3" data-search="ところで.mp3 ところで (ところで)">
+<td><strong>ところで.mp3</strong><br><small>ところで (ところで)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%A8%E3%81%93%E3%82%8D%E3%81%A7.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="とめる.mp3" data-search="とめる.mp3 留める (とめる)">
+<td><strong>とめる.mp3</strong><br><small>留める (とめる)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%A8%E3%82%81%E3%82%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="なか.mp3" data-search="なか.mp3 仲 (なか)">
+<td><strong>なか.mp3</strong><br><small>仲 (なか)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AA%E3%81%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="なみ.mp3" data-search="なみ.mp3 波 (なみ)">
+<td><strong>なみ.mp3</strong><br><small>波 (なみ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AA%E3%81%BF.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="なみだ.mp3" data-search="なみだ.mp3 涙 (なみだ)">
+<td><strong>なみだ.mp3</strong><br><small>涙 (なみだ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AA%E3%81%BF%E3%81%A0.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="なんでも.mp3" data-search="なんでも.mp3 何でも (なんでも)">
+<td><strong>なんでも.mp3</strong><br><small>何でも (なんでも)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AA%E3%82%93%E3%81%A7%E3%82%82.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="にんき.mp3" data-search="にんき.mp3 人気 (にんき)">
+<td><strong>にんき.mp3</strong><br><small>人気 (にんき)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AB%E3%82%93%E3%81%8D.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ねんれい.mp3" data-search="ねんれい.mp3 年齢 (ねんれい)">
+<td><strong>ねんれい.mp3</strong><br><small>年齢 (ねんれい)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AD%E3%82%93%E3%82%8C%E3%81%84.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="はあ.mp3" data-search="はあ.mp3 はあ (はあ)">
+<td><strong>はあ.mp3</strong><br><small>はあ (はあ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AF%E3%81%82.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="はい.mp3" data-search="はい.mp3 灰 (はい)">
+<td><strong>はい.mp3</strong><br><small>灰 (はい)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AF%E3%81%84.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ハイキング.mp3" data-search="ハイキング.mp3 ハイキング (ハイキング)">
+<td><strong>ハイキング.mp3</strong><br><small>ハイキング (ハイキング)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%83%8F%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="はく.mp3" data-search="はく.mp3 吐く (はく)">
+<td><strong>はく.mp3</strong><br><small>吐く (はく)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AF%E3%81%8F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="はし.mp3" data-search="はし.mp3 端 (はし)">
+<td><strong>はし.mp3</strong><br><small>端 (はし)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AF%E3%81%97.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="バッグ.mp3" data-search="バッグ.mp3 バッグ (バッグ)">
+<td><strong>バッグ.mp3</strong><br><small>バッグ (バッグ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%83%90%E3%83%83%E3%82%B0.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="はっぴょう.mp3" data-search="はっぴょう.mp3 発表 (はっぴょう)">
+<td><strong>はっぴょう.mp3</strong><br><small>発表 (はっぴょう)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AF%E3%81%A3%E3%81%B4%E3%82%87%E3%81%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="はなす.mp3" data-search="はなす.mp3 放す (はなす) / 離す (はなす)">
+<td><strong>はなす.mp3</strong><br><small>放す (はなす) / 離す (はなす)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AF%E3%81%AA%E3%81%99.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="はる.mp3" data-search="はる.mp3 張る (はる)">
+<td><strong>はる.mp3</strong><br><small>張る (はる)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%AF%E3%82%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ばん.mp3" data-search="ばん.mp3 番 (ばん)">
+<td><strong>ばん.mp3</strong><br><small>番 (ばん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%B0%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ひく.mp3" data-search="ひく.mp3 轢く (ひく)">
+<td><strong>ひく.mp3</strong><br><small>轢く (ひく)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%B2%E3%81%8F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ぴったり.mp3" data-search="ぴったり.mp3 ぴったり (ぴったり)">
+<td><strong>ぴったり.mp3</strong><br><small>ぴったり (ぴったり)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%B4%E3%81%A3%E3%81%9F%E3%82%8A.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ひとこと.mp3" data-search="ひとこと.mp3 一言 (ひとこと)">
+<td><strong>ひとこと.mp3</strong><br><small>一言 (ひとこと)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%B2%E3%81%A8%E3%81%93%E3%81%A8.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ひとり.mp3" data-search="ひとり.mp3 独り (ひとり)">
+<td><strong>ひとり.mp3</strong><br><small>独り (ひとり)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%B2%E3%81%A8%E3%82%8A.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ひも.mp3" data-search="ひも.mp3 紐 (ひも)">
+<td><strong>ひも.mp3</strong><br><small>紐 (ひも)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%B2%E3%82%82.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ふくろ.mp3" data-search="ふくろ.mp3 袋 (ふくろ)">
+<td><strong>ふくろ.mp3</strong><br><small>袋 (ふくろ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%B5%E3%81%8F%E3%82%8D.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ふる.mp3" data-search="ふる.mp3 振る (ふる)">
+<td><strong>ふる.mp3</strong><br><small>振る (ふる)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%B5%E3%82%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="へいわ.mp3" data-search="へいわ.mp3 平和 (へいわ)">
+<td><strong>へいわ.mp3</strong><br><small>平和 (へいわ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%B8%E3%81%84%E3%82%8F.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ボール.mp3" data-search="ボール.mp3 ボール (ボール)">
+<td><strong>ボール.mp3</strong><br><small>ボール (ボール)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%83%9C%E3%83%BC%E3%83%AB.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="まご.mp3" data-search="まご.mp3 孫 (まご)">
+<td><strong>まご.mp3</strong><br><small>孫 (まご)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%BE%E3%81%94.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="まち.mp3" data-search="まち.mp3 街 (まち)">
+<td><strong>まち.mp3</strong><br><small>街 (まち)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%BE%E3%81%A1.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="まつ.mp3" data-search="まつ.mp3 松 (まつ)">
+<td><strong>まつ.mp3</strong><br><small>松 (まつ)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%BE%E3%81%A4.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="まつり.mp3" data-search="まつり.mp3 祭 (まつり)">
+<td><strong>まつり.mp3</strong><br><small>祭 (まつり)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%BE%E3%81%A4%E3%82%8A.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="まる.mp3" data-search="まる.mp3 丸 (まる)">
+<td><strong>まる.mp3</strong><br><small>丸 (まる)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%81%BE%E3%82%8B.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="むりょう.mp3" data-search="むりょう.mp3 無料 (むりょう)">
+<td><strong>むりょう.mp3</strong><br><small>無料 (むりょう)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%82%80%E3%82%8A%E3%82%87%E3%81%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="め.mp3" data-search="め.mp3 芽 (め)">
+<td><strong>め.mp3</strong><br><small>芽 (め)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%82%81.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="もの.mp3" data-search="もの.mp3 者 (もの)">
+<td><strong>もの.mp3</strong><br><small>者 (もの)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%82%82%E3%81%AE.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="りょう.mp3" data-search="りょう.mp3 量 (りょう)">
+<td><strong>りょう.mp3</strong><br><small>量 (りょう)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%82%8A%E3%82%87%E3%81%86.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr>
+<tr data-key="ろんぶん.mp3" data-search="ろんぶん.mp3 論文 (ろんぶん)">
+<td><strong>ろんぶん.mp3</strong><br><small>論文 (ろんぶん)</small></td>
+<td><audio controls preload="none"><source src="public/audio/vocab/%E3%82%8D%E3%82%93%E3%81%B6%E3%82%93.mp3" type="audio/mpeg"></audio></td>
+<td>
+<select class="status">
+<option value="Belum diperiksa">Belum diperiksa</option>
+<option value="Layak dipakai">Layak dipakai</option>
+<option value="Perlu cek aksen">Perlu cek aksen</option>
+<option value="Perlu dibuat ulang">Perlu dibuat ulang</option>
+</select>
+</td>
+<td><input class="note" placeholder="Catatan (opsional)"></td>
+</tr></tbody>
+</table>
+</main>
+<script>
+const tableRows = [...document.querySelectorAll('tbody tr')];
+const search = document.getElementById('search');
+
+search.addEventListener('input', () => {
+ const q = search.value.toLowerCase();
+ tableRows.forEach(r => {
+  r.hidden = !r.dataset.search.toLowerCase().includes(q);
+ });
+});
+
+function updateProgress(){
+ const done = tableRows.filter(r =>
+  r.querySelector('.status').value !== 'Belum diperiksa'
+ ).length;
+ document.getElementById('progress').textContent =
+  'Sudah diperiksa: ' + done + ' / ' + tableRows.length;
+}
+
+tableRows.forEach(r =>
+ r.querySelector('.status').addEventListener('change', updateProgress)
+);
+
+document.getElementById('export').addEventListener('click', () => {
+ const quote = v => '"' + String(v).replace(/"/g,'""') + '"';
+ const data = [
+  ['AudioFile','Kosakata','Status','Catatan'],
+  ...tableRows.map(r => [
+   r.dataset.key,
+   r.cells[0].innerText.replace(r.dataset.key,'').trim(),
+   r.querySelector('.status').value,
+   r.querySelector('.note').value
+  ])
+ ];
+ const csv = '\uFEFF' + data.map(row => row.map(quote).join(',')).join('\r\n');
+ const url = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+ const a = document.createElement('a');
+ a.href = url;
+ a.download = 'n3-audio-review-results.csv';
+ a.click();
+ URL.revokeObjectURL(url);
+});
+</script>
+</body>
+</html>
+

@@ -17,6 +17,7 @@ import { getActiveVocabularyTrack, setActiveVocabularyTrack, type VocabTrack } f
 import { typeBadgeClass } from "../../components/verbType";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
+import BackButton from "@/components/BackButton";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
@@ -199,6 +200,9 @@ function SlidingTabs<T extends string>({
   );
 }
 
+// Sama dengan duration-300 pada penanda SlidingTabs.
+const TAB_ANIMATION_MS = 300;
+
 export default function Flashcard() {
   const { isAdmin } = useAdminAccess();
   const { speed } = useAudioSpeed();
@@ -211,6 +215,13 @@ export default function Flashcard() {
   const [memorized, setMemorized] = useState<string[]>([]);
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
+  const hasLoadedOnceRef = useRef(false);
+  // Jalur/kategori yang SEDANG dipakai `deck`. Dipisah dari sourceFilter supaya saat filter
+  // diganti, kartu lama tetap tampil sampai data baru siap (UI tidak sempat kosong/unmount).
+  const [deckKey, setDeckKey] = useState<{ source: VocabTrack | "n3" | "practical"; category: string | null }>({
+    source: "minna",
+    category: null,
+  });
   const [wordTypeFilter, setWordTypeFilter] = useState<"all" | "verbs" | "general">("all");
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
@@ -222,6 +233,15 @@ export default function Flashcard() {
   const [swipeDir, setSwipeDir] = useState<"left" | "right">("left"); 
   
   const [imageMap, setImageMap] = useState<Record<string, string>>({});
+
+  // Muat semua gambar latar lebih awal supaya pergantian kartu/filter tidak
+  // menampilkan kotak kosong sebentar ("kedip").
+  useEffect(() => {
+    bgImages.forEach((src) => {
+      const img = new window.Image();
+      img.src = src;
+    });
+  }, []);
   const [undoKey, setUndoKey] = useState<string | null>(null);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const speakTokenRef = useRef(0);
@@ -251,6 +271,12 @@ useEffect(() => {
   const loadData = async () => {
     // Keep Flashcard mounted so SlidingTabs can animate between tracks.
     try {
+      // Ganti jalur: beri waktu penanda tab bergeser dulu sebelum memuat 1.700+ kartu
+      // (pemuatan awal tidak ditunda).
+      if (hasLoadedOnceRef.current) {
+        await new Promise<void>((resolve) => window.setTimeout(resolve, TAB_ANIMATION_MS + 50));
+        if (!active) return;
+      }
       const result = await getUnlockedVocab(isAdmin ? 50 : getProgress(), {
         track: sourceFilter,
         practicalCategoryId: categoryFilter,
@@ -260,26 +286,32 @@ useEffect(() => {
       setMemorized(await getMemorizedVocabKeys(result.items));
 
       const stableOrder = [...result.items].sort((a, b) => a.kanji.localeCompare(b.kanji));
-      let currentPool = [...bgImages].sort(() => Math.random() - 0.5);
-      let poolIndex = 0;
+      // Pilih gambar secara deterministik dari kata, supaya foto tidak berganti
+      // (dan berkedip) setiap kali filter berubah atau halaman dimuat ulang.
+      const imageFor = (key: string) => {
+        let hash = 0;
+        for (let i = 0; i < key.length; i += 1) hash = (hash * 31 + key.charCodeAt(i)) >>> 0;
+        return bgImages[hash % bgImages.length];
+      };
       const newMap: Record<string, string> = {};
       stableOrder.forEach((v) => {
-        if (poolIndex >= currentPool.length) {
-          currentPool = [...bgImages].sort(() => Math.random() - 0.5);
-          poolIndex = 0;
-        }
-        newMap[`${v.kanji}-${v.kana}`] = currentPool[poolIndex++];
+        const key = `${v.kanji}-${v.kana}`;
+        newMap[key] = imageFor(key);
       });
       setImageMap(newMap);
 
       const shuffled = [...result.items]
         .sort(() => Math.random() - 0.5)
-        .map((v, i) => ({ ...v, uid: `vocab-${i}` }));
+        .map((v) => ({ ...v, uid: `${v.kanji}-${v.kana}` }));
       setDeck(shuffled);
+      setDeckKey({ source: sourceFilter, category: categoryFilter });
     } catch (error) {
       console.error("Gagal memuat Flashcard:", error);
     } finally {
-      if (active) setIsLoaded(true);
+      if (active) {
+        hasLoadedOnceRef.current = true;
+        setIsLoaded(true);
+      }
     }
   };
   void loadData();
@@ -410,13 +442,13 @@ useEffect(() => {
 
   const selectedPracticalCategory = practicalVocabData.find((category) => category.id === categoryFilter);
   const sourceDeck = deck.filter((card) =>
-    sourceFilter === "minna"
+    deckKey.source === "minna"
       ? card.sources?.some((source) => source.type === "minna")
-      : sourceFilter === "n3"
+      : deckKey.source === "n3"
         ? card.sources?.some((source) => source.type === "n3")
-        : sourceFilter === "irodori"
+        : deckKey.source === "irodori"
           ? card.sources?.some((source) => source.type === "irodori")
-          : card.sources?.some((source) => source.type === "practical" && (!categoryFilter || source.categoryId === categoryFilter))
+          : card.sources?.some((source) => source.type === "practical" && (!deckKey.category || source.categoryId === deckKey.category))
   );
   const isVerbCard = (card: VocabItem) => card.verbType !== undefined;
   const verbDeck = sourceDeck.filter(isVerbCard);
@@ -497,34 +529,10 @@ useEffect(() => {
     window.history.replaceState(null, "", "/flashcard");
   };
 
-  const mobileBackControl = (
-    <div
-      data-desktop-back={categoryFilter ? undefined : "true"}
-      className={`pointer-events-none fixed left-3 top-3 z-[55] ${
-        categoryFilter ? "md:hidden" : "md:left-[max(2rem,calc((100vw-72rem)/2+2rem))] md:top-6"
-      }`}
-    >
-      {categoryFilter ? (
-        <button
-          type="button"
-          onClick={handleBackToAllCards}
-          aria-label="Kembali"
-          className="fude-mobile-back-link pointer-events-auto inline-flex h-9 items-center gap-1.5 rounded-full border border-[#B8860B]/30 bg-[#1E1D1B]/95 px-3 text-[11px] font-semibold text-[#EAE6DD] shadow-lg shadow-black/25 backdrop-blur-md transition-colors hover:border-[#D9B66D]/60 hover:bg-[#29251E]"
-        >
-          <ArrowLeft size={14} className="text-[#D9B66D]" />
-          Kembali
-        </button>
-      ) : (
-        <Link
-          href="/"
-          aria-label="Kembali ke Beranda"
-          className="fude-mobile-back-link pointer-events-auto inline-flex h-9 items-center gap-1.5 rounded-full border border-[#B8860B]/30 bg-[#1E1D1B]/95 px-3 text-[11px] font-semibold text-[#EAE6DD] shadow-lg shadow-black/25 backdrop-blur-md transition-colors hover:border-[#D9B66D]/60 hover:bg-[#29251E]"
-        >
-          <ArrowLeft size={14} className="text-[#D9B66D]" />
-          Beranda
-        </Link>
-      )}
-    </div>
+  const mobileBackControl = categoryFilter ? (
+    <BackButton label="Kembali" onClick={handleBackToAllCards} />
+  ) : (
+    <BackButton label="Beranda" href="/" />
   );
 
   if (filteredDeck.length === 0) return (
@@ -687,15 +695,6 @@ useEffect(() => {
               ? `Latihan kosakata: ${selectedPracticalCategory.label}.`
               : "Latihan mengingat kosakata. Klik kartu untuk melihat arti."}
           </p>
-          {categoryFilter && (
-            <button
-              type="button"
-              onClick={handleBackToAllCards}
-              className="hidden md:inline-flex mt-2 text-xs font-semibold text-[#D9B66D] hover:text-[#F0D38A]"
-            >
-              Kembali
-            </button>
-          )}
         </div>
       </div>
 
@@ -711,7 +710,9 @@ useEffect(() => {
           value={sourceFilter}
           onChange={(key) => {
             setSourceFilter(key);
-            setActiveVocabularyTrack(key);
+            // Simpan ke profil (memicu sync + event) setelah animasi tab selesai,
+            // supaya main thread tidak sibuk saat penanda bergeser.
+            window.setTimeout(() => setActiveVocabularyTrack(key), TAB_ANIMATION_MS + 50);
             setCurrentIndex(0);
             setIsFlipped(false);
             setTimeLeft(TIMER_FRONT * 20);
@@ -838,7 +839,7 @@ useEffect(() => {
                   }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-40" />
+                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized loading={isTop ? "eager" : "lazy"} aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-40" />
                     <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#1E1D1B] via-[#1E1D1B]/80 to-transparent"></div>
                     <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(30,29,27,0.75)_0%,rgba(30,29,27,0.45)_45%,transparent_75%)]"></div>
                   </div>
@@ -871,7 +872,7 @@ useEffect(() => {
                   }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-30" />
+                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized loading={isTop ? "eager" : "lazy"} aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-30" />
                     <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#1A1918] via-[#1A1918]/90 to-transparent"></div>
                     <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(26,25,24,0.75)_0%,rgba(26,25,24,0.45)_45%,transparent_75%)]"></div>
                   </div>

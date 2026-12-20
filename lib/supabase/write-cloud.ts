@@ -72,6 +72,16 @@ export async function writeCloudFudeData(
     activeVocabularyTrack: data.profile.activeVocabularyTrack ?? "minna",
     activeIrodoriCourseId:
       data.profile.activeIrodoriCourseId ?? "starter",
+    rankSide: data.profile.rankSide ?? "light",
+    rankVariant: data.profile.rankVariant ?? "ring",
+    rankDockDetail: data.profile.rankDockDetail ?? "simple",
+    rankTierChoice: data.profile.rankTierChoice ?? "auto",
+    rankTierChoiceLight: data.profile.rankTierChoiceLight ?? "auto",
+    rankTierChoiceDark: data.profile.rankTierChoiceDark ?? "auto",
+    rankTierChoiceCute: data.profile.rankTierChoiceCute ?? "auto",
+    rankTierChoiceCyber: data.profile.rankTierChoiceCyber ?? "auto",
+    rankTierChoiceIce: data.profile.rankTierChoiceIce ?? "auto",
+    ownedGachaFrames: data.profile.ownedGachaFrames ?? [],
   };
 
   if (!cloud.profile) {

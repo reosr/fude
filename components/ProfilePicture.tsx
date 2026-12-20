@@ -14,6 +14,10 @@ interface ProfilePictureProps {
   photoZoom?: number;
 }
 
+// Cache dimensi gambar per src agar remount (mis. saat ganti sisi/tema)
+// tidak mereset ukuran dan tidak membuat foto berkedip.
+const imageDimensionCache = new Map<string, { width: number; height: number }>();
+
 export default function ProfilePicture({
   photoSrc,
   size = 64,
@@ -22,25 +26,36 @@ export default function ProfilePicture({
   photoPositionY = 50,
   photoZoom = 1,
 }: ProfilePictureProps) {
+  const cached = photoSrc ? imageDimensionCache.get(photoSrc) : undefined;
   const [imageSize, setImageSize] = useState<{
     src: string | null;
     width: number;
     height: number;
   }>({
-    src: null,
-    width: 0,
-    height: 0,
+    src: photoSrc ?? null,
+    width: cached?.width ?? 0,
+    height: cached?.height ?? 0,
   });
 
+  // Jika src berubah (mis. foto baru), reset ke cache/src baru.
+  if (photoSrc && imageSize.src !== photoSrc) {
+    const nextCached = imageDimensionCache.get(photoSrc);
+    setImageSize({
+      src: photoSrc,
+      width: nextCached?.width ?? 0,
+      height: nextCached?.height ?? 0,
+    });
+  }
+
   const layout =
-  photoSrc && imageSize.src === photoSrc && imageSize.width > 0
-    ? getProfilePhotoLayout(
-        imageSize.width,
-        imageSize.height,
-        size,
-        { photoPositionX, photoPositionY, photoZoom }
-      )
-    : null;
+    photoSrc && imageSize.src === photoSrc && imageSize.width > 0
+      ? getProfilePhotoLayout(
+          imageSize.width,
+          imageSize.height,
+          size,
+          { photoPositionX, photoPositionY, photoZoom }
+        )
+      : null;
 
   return (
     <div
@@ -56,13 +71,14 @@ export default function ProfilePicture({
           width={imageSize.width || size}
           height={imageSize.height || size}
           unoptimized
+          loading="eager"
+          decoding="sync"
           draggable={false}
           onLoad={(event) => {
-            setImageSize({
-              src: photoSrc,
-              width: event.currentTarget.naturalWidth,
-              height: event.currentTarget.naturalHeight,
-            });
+            const width = event.currentTarget.naturalWidth;
+            const height = event.currentTarget.naturalHeight;
+            imageDimensionCache.set(photoSrc, { width, height });
+            setImageSize({ src: photoSrc, width, height });
           }}
           className="absolute max-w-none"
           style={layout ? {

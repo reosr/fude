@@ -5,12 +5,14 @@ import { useStudyProgress } from "@/lib/study-progress";
 import {
   ArrowLeft,
   ArrowRight,
+  BookMarked,
   BookOpen,
   CheckCircle2,
   BriefcaseBusiness,
   HeartPulse,
   House,
   Hotel,
+  Layers,
   MessageCircle,
   ShoppingBag,
   TrainFront,
@@ -18,6 +20,7 @@ import {
   Utensils,
   GraduationCap,
 } from "lucide-react";
+import "../profil/fude-profile-themes.css";
 
 const categories = [
   {
@@ -130,131 +133,144 @@ export default function UngkapanPraktisPage() {
   const completionPercent = Math.round((completedCount / categories.length) * 100);
 
   return (
-    <div className="mx-auto max-w-5xl space-y-7 pb-10">
+    <div className="fude-practical-page pra-index relative mx-auto max-w-5xl space-y-6 pb-10">
       <Link
         href="/"
         aria-label="Kembali ke Beranda"
-        className="inline-flex min-h-9 items-center gap-2 rounded-full border border-[#B8860B]/25 bg-[#1E1D1B]/70 px-3 text-xs font-semibold text-[#D9B66D] transition-colors hover:border-[#B8860B]/55 hover:bg-[#26231E]"
+        className="inline-flex min-h-9 items-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card)/0.7)] px-3 text-xs font-semibold text-[rgb(var(--fp-gold-bright))] transition-colors hover:border-[rgb(var(--fp-gold)/0.55)] hover:bg-[rgb(var(--fp-card-raised))]"
       >
         <ArrowLeft size={14} />
         Kembali ke Beranda
       </Link>
 
-      <div className="flex items-start gap-3">
-        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#B8860B]/30 bg-[#B8860B]/10 text-[#D9B66D]">
-          <MessageCircle size={24} />
-        </div>
-        <div>
-          <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#B8860B]">
-            KOMUNIKASI SEHARI-HARI
-          </p>
-          <h1 className="mt-1 text-2xl font-bold text-[#EAE6DD] sm:text-3xl">
-            Ungkapan &amp; Percakapan Praktis
-          </h1>
-          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#A3A099]">
+      <header className="pra-hero">
+        <span className="pra-hero__mark" aria-hidden="true">
+          話
+        </span>
+        <div className="pra-hero__inner">
+          <p className="pra-kicker">KOMUNIKASI SEHARI-HARI</p>
+          <h1 className="pra-title">Ungkapan &amp; Percakapan Praktis</h1>
+          <p className="pra-sub">
             Pelajari cara berbicara dalam situasi nyata di Jepang, memahami variasi kesopanan,
             dan memilih respons yang sesuai dengan lawan bicara.
           </p>
+          <div className="pra-hero__progress">
+            <div className="pra-hero__progress-row">
+              <span>Jalur komunikasi praktis · {categories.length} kategori</span>
+              <b>
+                {completedCount} / {categories.length} selesai
+              </b>
+            </div>
+            <div className="pra-bar" aria-hidden="true">
+              <div className="pra-bar__fill" style={{ width: `${completionPercent}%` }} />
+            </div>
+          </div>
         </div>
+      </header>
+
+      <div className="pra-quick">
+        <Link href="/kosakata" className="pra-quick__card">
+          <BookOpen size={17} className="mt-0.5 shrink-0 text-[rgb(var(--fp-gold-bright))]" />
+          <span>
+            <span className="pra-quick__title block">Kosakata gabungan</span>
+            <span className="pra-quick__desc block">Temukan kata dari Minna, Irodori, dan Ungkapan Praktis.</span>
+          </span>
+        </Link>
+        <Link href="/flashcard" className="pra-quick__card">
+          <Layers size={17} className="mt-0.5 shrink-0 text-[rgb(var(--fp-gold-bright))]" />
+          <span>
+            <span className="pra-quick__title block">Flashcard</span>
+            <span className="pra-quick__desc block">Latih ingatan kosakata dari seluruh sumber belajar.</span>
+          </span>
+        </Link>
+        <Link href="/baca" className="pra-quick__card">
+          <BookMarked size={17} className="mt-0.5 shrink-0 text-[rgb(var(--fp-gold-bright))]" />
+          <span>
+            <span className="pra-quick__title block">Latihan Baca</span>
+            <span className="pra-quick__desc block">Baca cerita dan lanjutkan ke ungkapan yang relevan.</span>
+          </span>
+        </Link>
       </div>
 
-      <div className="rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-4 sm:p-5">
-        <div className="flex items-center justify-between gap-3">
+      <section className="space-y-3">
+        <div className="pra-section-head">
           <div>
-            <p className="text-sm font-bold text-[#EAE6DD]">Jalur komunikasi praktis</p>
-            <p className="mt-1 text-xs text-[#A3A099]">10 kategori tersedia · progres penyelesaianmu</p>
+            <p className="pra-kicker">PILIH SITUASI</p>
+            <h2>Daftar kategori</h2>
+            <p className="pra-section-sub">Mulai dari situasi yang paling sering kamu hadapi.</p>
           </div>
-          <span className="rounded-full border border-[#33312E] bg-[#121110]/60 px-3 py-1 text-xs font-bold text-[#D9B66D]">
-            {completedCount} / 10 selesai
+          <span className="shrink-0 rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.1)] px-3 py-1.5 text-[10px] font-bold text-[rgb(var(--fp-gold-bright))]">
+            {completedCount} / {categories.length} selesai
           </span>
         </div>
-        <div className="mt-3 h-2 overflow-hidden rounded-full bg-[#121110]">
-          <div
-            className="h-full rounded-full bg-gradient-to-r from-[#B8860B] to-[#269B70] transition-all duration-500"
-            style={{ width: `${completionPercent}%` }}
-          />
-        </div>
-        <p className="mt-3 text-xs leading-relaxed text-[#817A73]">
-          Materi ini melengkapi halaman Baca. Cerita dan latihan membaca yang sudah ada tetap berada di sana.
-        </p>
-      </div>
 
-      <div className="grid gap-3 sm:grid-cols-3">
-        <Link href="/kosakata" className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/70 p-3 transition-colors hover:border-[#B8860B]/50">
-          <p className="text-xs font-bold text-[#EAE6DD]">Kosakata gabungan</p>
-          <p className="mt-1 text-[11px] leading-relaxed text-[#A3A099]">Temukan kata dari Minna, Irodori, dan Ungkapan Praktis.</p>
-        </Link>
-        <Link href="/flashcard" className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/70 p-3 transition-colors hover:border-[#B8860B]/50">
-          <p className="text-xs font-bold text-[#EAE6DD]">Flashcard</p>
-          <p className="mt-1 text-[11px] leading-relaxed text-[#A3A099]">Latih ingatan kosakata dari seluruh sumber belajar.</p>
-        </Link>
-        <Link href="/baca" className="rounded-xl border border-[#33312E] bg-[#1E1D1B]/70 p-3 transition-colors hover:border-[#B8860B]/50">
-          <p className="text-xs font-bold text-[#EAE6DD]">Latihan Baca</p>
-          <p className="mt-1 text-[11px] leading-relaxed text-[#A3A099]">Baca cerita dan lanjutkan ke ungkapan yang relevan.</p>
-        </Link>
-      </div>
-
-      <div className="grid gap-3 sm:grid-cols-2">
-        {categories.map((category) => {
-          const Icon = category.icon;
-          const isCompleted = progress.completedPracticalCategories.includes(category.id);
-          const content = (
-            <>
-              <div className="flex items-start justify-between gap-3">
-                <div className={"flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border " + (category.available ? "border-[#B8860B]/35 bg-[#B8860B]/10 text-[#D9B66D]" : "border-[#33312E] bg-[#262523] text-[#817A73]")}>
-                  <Icon size={21} />
-                </div>
-                <span className="text-[11px] font-bold tracking-wider text-[#817A73]">
+        <div className="pra-cats">
+          {categories.map((category, index) => {
+            const Icon = category.icon;
+            const isCompleted = progress.completedPracticalCategories.includes(category.id);
+            const content = (
+              <>
+                <span className="pra-cat__num" aria-hidden="true">
                   {category.number}
                 </span>
-              </div>
-              <div className="mt-4">
-                <h2 className={"text-base font-bold " + (category.available ? "text-[#EAE6DD] group-hover:text-[#D9B66D]" : "text-[#C5C0B7]")}>
-                  {category.title}
-                </h2>
-                <p className="mt-1.5 min-h-[42px] text-xs leading-relaxed text-[#A3A099]">
-                  {category.description}
-                </p>
-              </div>
-              <div className="mt-4 flex items-center justify-between border-t border-[#33312E]/80 pt-3">
-                <span className={"inline-flex items-center gap-1 text-[10px] font-semibold " + (isCompleted ? "text-[#66C49C]" : category.available ? "text-[#A3A099]" : "text-[#817A73]")}>
-                  {isCompleted ? <><CheckCircle2 size={12} /> Selesai dipelajari</> : category.lessons}
-                </span>
-                {category.available ? (
-                  <span className="flex items-center gap-1 text-xs font-bold text-[#D9B66D]">
-                    Buka <ArrowRight size={14} />
+                <div className="pra-cat__top">
+                  <span className="pra-cat__icon">
+                    <Icon size={21} />
                   </span>
-                ) : (
-                  <span className="text-[10px] font-semibold text-[#817A73]">Segera hadir</span>
-                )}
+                  <div className="min-w-0">
+                    <span className="pra-cat__label">KATEGORI {category.number}</span>
+                    <h3 className="pra-cat__title">{category.title}</h3>
+                  </div>
+                </div>
+                <p className="pra-cat__desc">{category.description}</p>
+                <div className="pra-cat__foot">
+                  <span className={isCompleted ? "pra-cat__status pra-cat__status--done" : "pra-cat__status"}>
+                    {isCompleted ? (
+                      <>
+                        <CheckCircle2 size={12} /> Selesai dipelajari
+                      </>
+                    ) : (
+                      category.lessons
+                    )}
+                  </span>
+                  {category.available ? (
+                    <span className="pra-cat__go">
+                      Buka <ArrowRight size={14} />
+                    </span>
+                  ) : (
+                    <span className="pra-cat__status">Segera hadir</span>
+                  )}
+                </div>
+              </>
+            );
+
+            return category.available ? (
+              <Link
+                key={category.number}
+                href={category.href}
+                className="group pra-cat"
+                style={{ "--i": index } as React.CSSProperties}
+              >
+                {content}
+              </Link>
+            ) : (
+              <div
+                key={category.number}
+                aria-disabled="true"
+                className="pra-cat pra-cat--soon"
+                style={{ "--i": index } as React.CSSProperties}
+              >
+                {content}
               </div>
-            </>
-          );
+            );
+          })}
+        </div>
+      </section>
 
-          return category.available ? (
-            <Link
-              key={category.number}
-              href={category.href}
-              className="group rounded-2xl border border-[#B8860B]/35 bg-[#1E1D1B]/90 p-4 transition-all hover:-translate-y-0.5 hover:border-[#B8860B]/70 hover:bg-[#24211B] sm:p-5"
-            >
-              {content}
-            </Link>
-          ) : (
-            <div
-              key={category.number}
-              aria-disabled="true"
-              className="rounded-2xl border border-[#33312E] bg-[#1A1918]/70 p-4 opacity-80 sm:p-5"
-            >
-              {content}
-            </div>
-          );
-        })}
-      </div>
-
-      <div className="flex items-start gap-3 rounded-2xl border border-[#33312E] bg-[#1A1918]/80 p-4">
-        <BookOpen className="mt-0.5 shrink-0 text-[#B8860B]" size={18} />
-        <p className="text-xs leading-relaxed text-[#A3A099]">
-          <span className="font-semibold text-[#EAE6DD]">Catatan:</span> materi baru berfokus pada pilihan ungkapan,
+      <div className="pra-note">
+        <BookOpen className="mt-0.5 shrink-0 text-[rgb(var(--fp-gold))]" size={18} />
+        <p>
+          <span className="font-bold text-[rgb(var(--fp-text))]">Catatan:</span> materi ini berfokus pada pilihan ungkapan,
           cara merespons, dan etika komunikasi. Untuk membaca cerita lengkap dengan audio, furigana, dan romaji,
           tetap gunakan menu Latihan Baca.
         </p>
