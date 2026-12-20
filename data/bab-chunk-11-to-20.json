@@ -1756,9 +1756,7 @@
         "imageUrl": "https://loremflickr.com/400/300/chicken"
       },
       {
-        "kanji": "パーティー",
-        "kana": "パーティー",
-        "romaji": "paatii",
+        "kanji":"パーティー","kana":"パーティー","romaji":"pa-thii",
         "meaning": "pesta",
         "imageQuery": "party",
         "imageUrl": "https://loremflickr.com/400/300/party"
@@ -7983,9 +7981,7 @@
         "imageUrl": "https://loremflickr.com/400/300/no"
       },
       {
-        "kanji": "サラリーマン",
-        "kana": "サラリーマン",
-        "romaji": "sarariman",
+        "kanji":"サラリーマン","kana":"サラリーマン","romaji":"sarariiman",
         "meaning": "karyawan kantor; pekerja bergaji",
         "imageQuery": "office worker",
         "imageUrl": "https://loremflickr.com/400/300/office"
