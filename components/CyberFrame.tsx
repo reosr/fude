@@ -8,7 +8,9 @@ import { getGachaFrameMeta } from "@/lib/gacha-rewards";
 // SISI CYBER — TOKYO MALAM.
 // Neon di tengah hujan: torii menyala, matahari terbit bergaris, skyline dengan papan kanji
 // vertikal, lampion chochin, stempel hanko, topeng kitsune hologram, kelopak sakura neon.
-// Lapisan WebGL ada di TokyoAura; di sini hanya cincin, papan, lampion, hanko, dan topeng (DOM/SVG).
+// Lapisan WebGL ada di TokyoAura (terowongan torii, skyline, cincin katakana, jejak lampu, siklus OVERDRIVE);
+// di sini hanya cincin, papan, lampion, hanko, dan topeng (DOM/SVG).
+// TokyoAura mengirim --cp-surge (0..1) ke root frame tiap BOOM, dan semua elemen ".cp-react" ikut menyala.
 // Hanya didapat dari Gacha. Tiap tier naik dari neon tipis sampai "dewa kota" penuh.
 // ---------------------------------------------------------------------------
 export type CyberLook = {
@@ -76,6 +78,7 @@ const CYBER_FRAME_CSS = `
 .cp-glow { animation: cp-glow 2.4s ease-in-out infinite; }
 .cp-hanko { animation: cp-hanko 3.4s ease-in-out infinite; }
 .cp-mask { animation: cp-mask 5s ease-in-out infinite; }
+.cp-react { filter: brightness(calc(1 + var(--cp-surge, 0) * 0.9)) saturate(calc(1 + var(--cp-surge, 0) * 0.4)); }
 @media (prefers-reduced-motion: reduce) { .rf-a-spin, [class*="cp-"] { animation: none !important; } }
 `;
 
@@ -115,7 +118,7 @@ function CyberSigns({ c1, c2, tierIndex, tag, count }: { c1: string; c2: string;
         <span
           key={s.side}
           aria-hidden="true"
-          className="cp-flicker pointer-events-none absolute select-none font-bold"
+          className="cp-flicker cp-react pointer-events-none absolute select-none font-bold"
           style={{
             [s.side]: "-17%",
             top: s.top,
@@ -143,7 +146,7 @@ function CyberSigns({ c1, c2, tierIndex, tag, count }: { c1: string; c2: string;
 /** Lampion chochin: bergoyang, menyala hangat dengan garis rusuk. */
 function CyberLantern({ c1, c2 }: { c1: string; c2: string }) {
   return (
-    <div aria-hidden="true" className="cp-sway pointer-events-none absolute" style={{ right: "-10%", top: "-14%", width: "20%", height: "30%" }}>
+    <div aria-hidden="true" className="cp-sway cp-react pointer-events-none absolute" style={{ right: "-10%", top: "-14%", width: "20%", height: "30%" }}>
       <svg viewBox="0 0 40 60" className="h-full w-full overflow-visible">
         <line x1="20" y1="0" x2="20" y2="9" stroke={`rgb(${c2})`} strokeWidth="1.2" />
         <rect x="13" y="8" width="14" height="4" rx="1" fill="#14192e" stroke={`rgb(${c1})`} strokeWidth="1" />
@@ -164,7 +167,7 @@ function CyberHanko({ text, c3 }: { text: string; c3: string }) {
   return (
     <span
       aria-hidden="true"
-      className="cp-hanko pointer-events-none absolute flex select-none items-center justify-center font-bold"
+      className="cp-hanko cp-react pointer-events-none absolute flex select-none items-center justify-center font-bold"
       style={{
         left: "-6%",
         bottom: "-6%",
@@ -189,7 +192,7 @@ function CyberHanko({ text, c3 }: { text: string; c3: string }) {
 /** Topeng kitsune hologram samar di belakang avatar (menggantikan oni lama). */
 function CyberKitsune({ c1, c2 }: { c1: string; c2: string }) {
   return (
-    <svg aria-hidden="true" viewBox="0 0 100 100" className="cp-mask pointer-events-none absolute left-1/2 top-[-34%] h-[46%] w-[46%] -translate-x-1/2 overflow-visible">
+    <svg aria-hidden="true" viewBox="0 0 100 100" className="cp-mask cp-react pointer-events-none absolute left-1/2 top-[-34%] h-[46%] w-[46%] -translate-x-1/2 overflow-visible">
       <g fill="none" stroke={`rgb(${c2})`} strokeWidth="1.3" strokeLinejoin="round" strokeLinecap="round" style={{ filter: `drop-shadow(0 0 3px rgb(${c2}))` }}>
         <path d="M18 8 L30 36 L50 30 L70 36 L82 8 L86 46 Q86 70 66 84 L50 96 L34 84 Q14 70 14 46 Z" />
         <path d="M32 50 Q40 44 46 54" stroke={`rgb(${c1})`} />
@@ -276,11 +279,11 @@ export function CyberFrame({
 
       <span
         aria-hidden="true"
-        className="rf-ring rf-a-spin pointer-events-none absolute inset-0 rounded-full"
+        className="rf-ring rf-a-spin cp-react pointer-events-none absolute inset-0 rounded-full"
         style={{
           background: ring,
           animationDuration: `${Math.max(5, 10 - tierIndex * 0.35)}s`,
-          boxShadow: `0 0 ${compact ? 4 : 7}px rgba(${c1},0.5), 0 0 ${compact ? 9 : 15}px rgba(${c2},0.18)`,
+          boxShadow: `0 0 calc(${compact ? 4 : 7}px + var(--cp-surge, 0) * ${compact ? 8 : 16}px) rgba(${c1},calc(0.5 + var(--cp-surge, 0) * 0.45)), 0 0 calc(${compact ? 9 : 15}px + var(--cp-surge, 0) * ${compact ? 14 : 30}px) rgba(${c2},calc(0.18 + var(--cp-surge, 0) * 0.35))`,
         }}
       />
 

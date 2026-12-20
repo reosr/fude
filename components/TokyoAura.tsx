@@ -5,14 +5,25 @@ import { getRenderScale } from "@/lib/device-tier";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 
 /**
- * Aura "Tokyo malam" untuk sisi CYBER.
+ * Aura "Tokyo malam" untuk sisi CYBER, versi SHIBUYA OVERDRIVE.
  *
- * Semua digambar di satu shader (satu konteks WebGL2 bersama + bloom neon):
- *  - gerbang torii neon di belakang avatar (outline tabung neon yang berkedip) + matahari terbit bergaris (hinomaru synthwave)
- *  - skyline kota malam: siluet gedung, jendela menyala, papan vertikal, lampu antena berkedip
- *  - hujan miring neon, hujan huruf bergaya kanji/kana, kelopak sakura neon yang tertiup angin
- *  - cincin HUD bersegmen, gerigi, pola gelombang seigaiha yang mengalir, sapuan scan, glitch RGB
- * Makin tinggi grade (rank), makin banyak lapisan yang menyala.
+ * Semua digambar di satu shader (satu konteks WebGL2 bersama + bloom neon + aberasi kromatik):
+ *
+ *  Lapisan dasar (selalu hidup, makin kaya seiring grade):
+ *   - terowongan torii: empat gerbang neon holografik terus melaju dari belakang avatar (warp),
+ *     bergaris scan, sesekali "robek" horizontal seperti sinyal rusak
+ *   - skyline tiga lapis paralaks, jendela menyala, papan kanban vertikal berisi kanji ASLI
+ *     (dari atlas glyph), antena merah berkedip, mobil terbang berekor lampu
+ *   - hujan miring neon, hujan katakana ASLI bergaya Matrix, kabut uap kota, kelopak sakura neon
+ *   - cincin teks katakana/kanji yang berputar di antara dua cincin HUD bersegmen
+ *   - jejak lampu ala Akira yang mengorbit di tiga lintasan miring
+ *
+ *  OVERDRIVE (siklus 6,4 detik, SURGE_P): charge -> BOOM
+ *   - shockwave RGB-split + lensa yang membengkokkan semua lapisan
+ *   - garis fokus manga (shuuchuusen) 12-14 fps ala cel + pola halftone
+ *   - kanji raksasa menghantam di belakang avatar, petir menjalar dari bingkai
+ *   - gerbang torii "menendang" maju, data-mosh merobek skyline, bloom + aberasi meledak
+ *   - variabel CSS --cp-surge (0..1) dikirim ke root frame supaya DOM ikut menyala
  */
 
 type Props = {
@@ -24,12 +35,20 @@ type Props = {
   speed?: number;
   /** Warna berganti pelan (pelangi). */
   prism?: boolean;
-  /** Dock kecil: lapisan berat (huruf, seigaiha) dimatikan. */
+  /** Dock kecil: lapisan berat (huruf, katakana, halftone) dimatikan. */
   compact?: boolean;
 };
 
 const SPAN = AURA_SPAN;
 const LIFT = AURA_LIFT;
+
+/** Periode siklus overdrive (detik). Harus pembagi 640 supaya mulus saat jam di-wrap. */
+const SURGE_P = 6.4;
+const SURGE_AT = 0.5;
+
+/** 46 katakana + 18 kanji = 64 sel (8x8). Indeks 0-45 katakana, 46-63 kanji. */
+const GLYPHS = "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン電脳夜街光魂鬼狐龍刃零神影闇雷武力新";
+const CELL = 96;
 
 const VS = `#version 300 es
 in vec2 p; out vec2 v; void main(){ v = p; gl_Position = vec4(p, 0.0, 1.0); }`;
@@ -43,31 +62,41 @@ precision mediump float;
 in vec2 v;
 out vec4 fragColor;
 uniform vec3 c1, c2, c3;
-uniform float t, power, grade, lite;
+uniform float t, power, grade, lite, pxq;
+uniform sampler2D atlas;
 
 const float PI = 3.14159265;
 const float TAU = 6.2831853;
+const float SURGE_P = ${SURGE_P.toFixed(1)};
+const float SURGE_AT = ${SURGE_AT.toFixed(1)};
 
 float hash(vec2 p){ return fract(sin(dot(mod(p, 97.0), vec2(12.9898, 78.233))) * 43758.5453); }
 float noise(vec2 p){
   vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
   return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x), mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x), f.y);
 }
-float sdBox(vec2 p, vec2 b){ vec2 d = abs(p) - b; return length(max(d, 0.0)) + min(max(d.x, d.y), 0.0); }
-float seg(vec2 p, vec2 a, vec2 b, float w){
-  vec2 pa = p - a, ba = b - a;
-  float h = clamp(dot(pa, ba) / max(dot(ba, ba), 0.0001), 0.0, 1.0);
-  return smoothstep(w, w * 0.45, length(pa - ba * h));
+float fbm(vec2 p){
+  float a = 0.5, s = 0.0;
+  for (int i = 0; i < 3; i++) { s += a * noise(p); p = p * 2.03 + 17.1; a *= 0.5; }
+  return s;
 }
+float sq(float x){ return x * x; }
+float sdBox(vec2 p, vec2 b){ vec2 d = abs(p) - b; return length(max(d, 0.0)) + min(max(d.x, d.y), 0.0); }
 // Tabung neon: inti tajam + pendar lembut.
 float tube(float d, float w){ return exp(-d * d / (w * w)) + 0.2 * exp(-abs(d) / (w * 7.0)); }
 float wrapA(float x){ return mod(x + PI, TAU) - PI; }
+float max3(vec3 c){ return max(c.r, max(c.g, c.b)); }
 
-// ---------- Torii neon ----------
-vec3 torii(vec2 q, float g, inout float dk){
-  float on = smoothstep(0.1, 0.2, g);
-  if (on < 0.001) return vec3(0.0);
-  vec2 p = q;
+// Glyph asli dari atlas 8x8. lp = koordinat lokal 0..1 (y ke atas), W = lebar glyph (satuan q) untuk memilih mip.
+float glyphAt(float idx, vec2 lp, float W){
+  if (lp.x < 0.0 || lp.x > 1.0 || lp.y < 0.0 || lp.y > 1.0) return 0.0;
+  float lod = clamp(log2(${CELL.toFixed(1)} / max(W * pxq, 1.0)), 0.0, 5.0);
+  vec2 cell = vec2(mod(idx, 8.0), floor(idx / 8.0));
+  return textureLod(atlas, (cell + vec2(lp.x, 1.0 - lp.y)) / 8.0, lod).a;
+}
+
+// ---------- Torii: SDF satu gerbang (ruang gerbang) ----------
+float toriiD(vec2 p){
   float ax = abs(p.x);
   float slant = (1.5 - p.y) * 0.012;
   float dP = sdBox(vec2(ax - 1.22 - slant, p.y - 0.02), vec2(0.07, 1.5));
@@ -75,62 +104,71 @@ vec3 torii(vec2 q, float g, inout float dk){
   float dS = sdBox(vec2(p.x, p.y - 1.47), vec2(1.55, 0.035));
   float dN = sdBox(vec2(p.x, p.y - 1.12), vec2(1.34, 0.05));
   float dG = sdBox(vec2(p.x, p.y - 1.3), vec2(0.045, 0.1));
-  float d = min(min(dP, dK), min(dS, min(dN, dG)));
-  // tabung rusak: sebentar-sebentar satu sisi mati
-  float gt = floor(t * 9.0);
-  float drop = step(0.92, hash(vec2(gt, 3.7)));
-  float side = step(0.0, p.x) * 2.0 - 1.0;
-  float dim = 1.0 - drop * 0.85 * step(0.0, side * (hash(vec2(gt, 1.1)) - 0.5));
-  float fl = (0.9 + 0.1 * sin(t * 31.0)) * dim;
-  vec3 col = mix(vec3(1.0, 0.16, 0.3), c2, 0.35);
-  float fadeY = smoothstep(-1.65, -0.95, p.y);
-  float line = tube(d, 0.014) * 1.15 + tube(d, 0.005) * 0.6;
-  vec3 L = (col * line + vec3(1.0) * tube(d, 0.004) * 0.35) * fl * fadeY;
-  L += col * (1.0 - smoothstep(-0.07, 0.0, d)) * 0.05;
-  dk = max(dk, (1.0 - smoothstep(-0.03, -0.008, d)) * 0.6 * on * fadeY);
+  return min(min(dP, dK), min(dS, min(dN, dG)));
+}
+
+// ---------- Terowongan torii: gerbang holografik melaju keluar dari belakang avatar ----------
+vec3 toriiTunnel(vec2 q, float g, float flow, float N, float B){
+  float on = smoothstep(0.04, 0.16, g);
+  if (on < 0.001) return vec3(0.0);
+  vec3 L = vec3(0.0);
+  float gtk = floor(t * 9.0);
+  float ft = floor(t * 12.0);
+  for (int i = 0; i < 4; i++) {
+    float fi = float(i);
+    if (fi >= N) break;
+    float z = fract(flow + fi / N);
+    float s = 0.5 * pow(4.0, z);
+    float fade = smoothstep(0.0, 0.12, z) * (1.0 - smoothstep(0.6, 1.0, z));
+    vec2 p = q / s;
+    // sinyal robek: pita horizontal bergeser sesaat
+    float band = floor(p.y * 9.0 + fi * 3.0);
+    float tear = step(0.95 - 0.3 * B, hash(vec2(band + fi * 13.0, ft)));
+    p.x += tear * (hash(vec2(band, ft + 7.7 + fi)) - 0.5) * 0.6;
+    float d = toriiD(p);
+    // tabung rusak: sebelah sisi mati sebentar-sebentar
+    float side = step(0.0, p.x) * 2.0 - 1.0;
+    float drop = step(0.9, hash(vec2(gtk + fi * 5.0, 3.7)));
+    float dim = 1.0 - drop * 0.85 * step(0.0, side * (hash(vec2(gtk + fi, 1.1)) - 0.5));
+    float fl = (0.9 + 0.1 * sin(t * 31.0 + fi * 2.0)) * dim;
+    vec3 col = mix(vec3(1.0, 0.16, 0.3), c2, 0.35);
+    col = mix(col, c1, 0.5 * mod(fi, 2.0));
+    float fadeY = smoothstep(-1.65, -0.95, p.y);
+    float holo = 0.8 + 0.2 * sin(p.y * 38.0 - t * 7.0 + fi);
+    float line = tube(d, 0.016) * 1.1 + tube(d, 0.005) * 0.6;
+    vec3 gate = (col * line + vec3(tube(d, 0.004) * 0.35)) * fl * fadeY * holo;
+    gate += col * (1.0 - smoothstep(-0.07, 0.0, d)) * 0.06 * fadeY;
+    L += gate * fade * (1.0 + 0.9 * B);
+  }
   return L * on;
 }
 
-// ---------- Matahari terbit bergaris (hinomaru synthwave) ----------
-vec3 sunDisc(vec2 q, float g){
-  float on = smoothstep(0.1, 0.28, g);
-  if (on < 0.001) return vec3(0.0);
-  vec2 c = vec2(0.0, 0.5);
-  float R = 1.25;
-  vec2 d = q - c;
-  float rr = length(d);
-  float ly = d.y / R;
-  float body = 1.0 - smoothstep(R - 0.012, R + 0.012, rr);
-  float band = fract(-ly * 6.5 + t * 0.05);
-  float cut = clamp((0.12 - ly) * 0.75, 0.0, 0.7);
-  float vis = ly > 0.12 ? 1.0 : smoothstep(cut - 0.02, cut + 0.02, band);
-  vec3 col = mix(c2, mix(c3, vec3(1.0), 0.4), smoothstep(-0.7, 0.9, ly));
-  float glow = exp(-max(rr - R, 0.0) * 3.2) * 0.35;
-  float edge = exp(-pow((rr - R) / 0.012, 2.0)) * 0.9;
-  float scan = 0.9 + 0.1 * sin(q.y * 90.0 - t * 6.0);
-  return col * (body * vis * 0.5 * scan + glow * 0.5 + edge * vis * 0.5) * on;
-}
-
-// ---------- Skyline kota malam ----------
+// ---------- Skyline tiga lapis paralaks + kanban kanji + mobil terbang ----------
 vec3 skyline(vec2 q, float g, out float dk){
   dk = 0.0;
   vec3 L = vec3(0.0);
-  if (q.y > -0.55 || g < 0.02) return L;
-  for (int i = 0; i < 2; i++) {
-    float fi = float(i);
-    float W = 0.2 - 0.05 * fi;
-    float x = (q.x + 2.9 + fi * 0.31) / W;
+  float on = smoothstep(0.02, 0.14, g);
+  if (q.y > -0.4 || on < 0.001) return L;
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);                    // 0 jauh, 1 tengah, 2 dekat
+    float W = 0.15 + 0.06 * fi;
+    float hs = 0.62 + 0.28 * fi;
+    float sp = 0.012 + 0.012 * fi;
+    float off = 3.1 + fi * 0.37 + t * sp;
+    float x = (q.x + off) / W;
     float id = floor(x);
     float fx = fract(x);
     float h1 = hash(vec2(id, 5.0 + fi * 7.0));
     float h2 = hash(vec2(id + 2.0, 9.0 + fi * 3.0));
-    float top = -1.8 + (0.3 + 0.65 * h1 + 0.35 * step(0.84, h2)) * (1.0 - 0.15 * fi) + 0.17 * fi;
-    float inside = step(q.y, top) * step(-2.0, q.y);
-    float wd = 1.0 - fi * 0.45;
-    dk = max(dk, inside * (0.96 - 0.3 * fi));
+    float top = -2.05 + hs * (0.3 + 0.62 * h1 + 0.4 * step(0.82, h2));
+    float inside = step(q.y, top) * step(-2.3, q.y);
+    float wd = 0.45 + 0.275 * fi;
+    // bangunan yang lebih dekat menutupi cahaya lapisan di belakangnya
+    L *= 1.0 - inside * 0.97;
+    dk = max(dk, inside * (0.7 + 0.13 * fi));
     vec3 tc = mix(c1, c2, step(0.5, h2));
-    float edgeX = exp(-pow(min(fx, 1.0 - fx) * W / 0.006, 2.0)) * inside;
-    float edgeT = exp(-pow((q.y - top) / 0.008, 2.0));
+    float edgeX = exp(-sq(min(fx, 1.0 - fx) * W / 0.006)) * inside;
+    float edgeT = exp(-sq((q.y - top) / 0.008));
     L += tc * (edgeX * 0.3 + edgeT) * wd;
     // jendela
     float wy = (top - q.y) / 0.075;
@@ -140,21 +178,49 @@ vec3 skyline(vec2 q, float g, out float dk){
     float lit = step(0.58, hw) * (0.65 + 0.35 * sin(t * (0.6 + hw * 2.0) + hw * 30.0));
     float box = step(0.22, cf.x) * step(cf.x, 0.78) * step(0.3, cf.y) * step(cf.y, 0.7);
     vec3 wc = mix(vec3(1.0, 0.72, 0.32), tc, step(0.6, hash(cell + 9.3 + id)));
-    L += wc * lit * box * inside * step(0.5, wy) * 0.55 * wd;
-    // papan neon vertikal
-    float sg = step(0.86, h1);
-    float sx = step(0.36, fx) * step(fx, 0.64);
-    float sy = step(top - 0.34, q.y) * step(q.y, top - 0.04);
-    float blocks = step(0.3, fract((top - q.y) * 14.0));
-    float flick = 0.75 + 0.25 * sin(t * 3.0 + id) * step(0.35, hash(vec2(floor(t * 4.0), id)));
-    L += mix(c2, c1, step(0.5, h2)) * sg * sx * sy * blocks * 1.1 * flick;
+    L += wc * lit * box * inside * step(0.5, wy) * 0.5 * wd;
+    // kanban vertikal berisi kanji asli (lapisan tengah dan dekat)
+    if (fi > 0.5 && h1 > 0.8) {
+      float sx0 = 0.28, sx1 = 0.72;
+      float sw = (sx1 - sx0) * W;
+      float cellH = sw * 1.05;
+      float yy = (top - 0.05 - q.y) / cellH;
+      float rows = 4.0;
+      if (fx > sx0 && fx < sx1 && yy > 0.0 && yy < rows) {
+        float row = floor(yy);
+        vec2 lp = vec2((fx - sx0) / (sx1 - sx0), 1.0 - fract(yy));
+        float gi = 46.0 + floor(hash(vec2(id, row + 3.0 + fi * 5.0)) * 18.0);
+        float gl = glyphAt(gi, lp, sw);
+        float boot = step(0.18, fract(t * 0.35 + hash(vec2(id, row)) * 3.0));
+        float fl = 0.7 + 0.3 * sin(t * 6.0 + id * 2.0 + row);
+        vec3 sc = mix(c2, c1, step(0.5, h2));
+        float bx = min(fx - sx0, sx1 - fx) * W;
+        float by = min(yy, rows - yy) * cellH;
+        float frame = exp(-sq(min(bx, by) / 0.005));
+        L += sc * (gl * boot * fl * 1.6 + frame * 0.8 + 0.1) * wd * 0.9;
+      }
+    }
     // lampu antena merah
     float blink = step(0.5, fract(t * 0.7 + h1 * 5.0));
-    vec2 ap = vec2((id + 0.5) * W - 2.9 - fi * 0.31, top + 0.06);
+    vec2 ap = vec2((id + 0.5) * W - off, top + 0.06);
     vec2 da = q - ap;
-    L += vec3(1.0, 0.2, 0.25) * step(0.84, h2) * blink * exp(-dot(da, da) / 0.0009) * 1.4;
+    L += vec3(1.0, 0.2, 0.25) * step(0.82, h2) * blink * exp(-dot(da, da) / 0.0009) * 1.4;
   }
-  return L;
+  // mobil terbang: kepala menyala + ekor lampu panjang
+  for (int k = 0; k < 2; k++) {
+    float fk = float(k);
+    float dir = fk < 0.5 ? 1.0 : -1.0;
+    float spd = 0.45 + 0.2 * fk;
+    float px = mod(t * spd * dir + fk * 2.7, 6.4) - 3.2;
+    float py = -0.78 - 0.32 * fk + 0.03 * sin(t * 2.0 + fk);
+    vec2 dd = q - vec2(px, py);
+    float along = dd.x * dir;
+    vec3 dc = fk < 0.5 ? vec3(1.0, 0.18, 0.25) : c1;
+    float body = exp(-dot(dd, dd) / 0.0006);
+    float tail = step(along, 0.0) * exp(along * 5.0) * exp(-sq(dd.y / 0.007));
+    L += (dc * tail * 0.9 + mix(dc, vec3(1.0), 0.7) * body * 1.5) * on;
+  }
+  return L * on;
 }
 
 // ---------- Hujan miring ----------
@@ -183,27 +249,17 @@ vec3 rain(vec2 q, float g){
   return acc * zone * 0.85;
 }
 
-// ---------- Hujan huruf (bergaya kanji/kana) ----------
-float glyph(vec2 p, float h1, float h2, float h3){
-  float w = 0.17, d = 0.0;
-  d += seg(p, vec2(-0.62, 0.55), vec2(0.62, 0.55), w) * step(0.25, h1);
-  d += seg(p, vec2(0.0, 0.95), vec2(0.0, -0.9), w) * step(0.35, h2);
-  d += seg(p, vec2(-0.55, -0.08), vec2(0.55, -0.08), w) * step(0.4, h3);
-  d += seg(p, vec2(-0.6, -0.85), vec2(-0.05, -0.05), w) * step(0.5, h1 * 0.5 + h2 * 0.5);
-  d += seg(p, vec2(0.05, -0.05), vec2(0.6, -0.85), w) * step(0.5, h2 * 0.5 + h3 * 0.5);
-  d += seg(p, vec2(-0.55, 0.55), vec2(-0.55, -0.6), w) * step(0.62, h3);
-  d += seg(p, vec2(0.55, 0.55), vec2(0.55, -0.6), w) * step(0.66, h1);
-  return clamp(d, 0.0, 1.0);
-}
+// ---------- Hujan katakana asli (gaya Matrix) ----------
 vec3 glyphRain(vec2 q, float g){
   float r = length(q);
-  float zone = smoothstep(0.45, 1.15, abs(q.x)) * smoothstep(1.08, 1.3, r) * (1.0 - smoothstep(2.0, 2.4, r));
+  float on0 = smoothstep(0.22, 0.38, g);
+  float zone = smoothstep(0.45, 1.15, abs(q.x)) * smoothstep(1.08, 1.3, r) * (1.0 - smoothstep(2.0, 2.4, r)) * on0;
   if (zone < 0.002) return vec3(0.0);
   vec3 acc = vec3(0.0);
   for (int i = 0; i < 2; i++) {
     float fi = float(i);
-    float W = 0.17 + 0.05 * fi;
-    float H = W * 1.25;
+    float W = 0.16 + 0.06 * fi;
+    float H = W * 1.15;
     float x = q.x / W + fi * 3.3;
     float id = floor(x);
     float fx = fract(x);
@@ -216,11 +272,9 @@ vec3 glyphRain(vec2 q, float g){
     float u = fract(s * 0.065 + hc * 7.0);
     float b = pow(1.0 - u, 3.0);
     float headW = step(u, 0.07);
-    float h1 = hash(vec2(id * 1.3 + fi, ci));
-    float h2 = hash(vec2(id + 3.7, ci * 1.7));
-    float h3 = hash(vec2(ci * 2.3, id + 9.1));
-    vec2 gp = vec2((fx - 0.5) * 2.3, (fy - 0.5) * 2.3);
-    float gl = glyph(gp, h1, h2, h3);
+    float mut = floor(t * (1.0 + 2.0 * hc));
+    float gi = floor(hash(vec2(id * 1.3 + fi, ci + mut * 0.37)) * 46.0);
+    float gl = glyphAt(gi, vec2(fx, fy), W);
     float sel = hash(vec2(id, 4.4 + fi));
     vec3 cc = mix(c1, c2, step(0.6, sel));
     cc = mix(cc, c3, step(0.9, sel));
@@ -246,115 +300,258 @@ vec3 petals(vec2 q, float g){
     vec2 d = f - pos;
     float a = t * (0.8 + h) + h3 * 6.28;
     vec2 rd = vec2(cos(a) * d.x + sin(a) * d.y, -sin(a) * d.x + cos(a) * d.y);
-    float sq = 0.55 + 0.45 * cos(t * 2.0 + h * 9.0);
-    float e = length(vec2(rd.x / 0.16, rd.y / (0.075 * sq + 0.02)));
+    float sqz = 0.55 + 0.45 * cos(t * 2.0 + h * 9.0);
+    float e = length(vec2(rd.x / 0.16, rd.y / (0.075 * sqz + 0.02)));
     float m = (1.0 - smoothstep(0.7, 1.0, e)) * step(0.72 - 0.16 * g, h);
     s += m * (0.6 + 0.4 * sin(t * 3.0 + h * 20.0));
   }
   return mix(c2, vec3(1.0), 0.4) * s * zone * 0.9 * on0;
 }
 
-// ---------- Seigaiha: pola gelombang Jepang ----------
-float seigaiha(vec2 p){
-  float best = 1.0e4;
-  float lines = 0.0;
-  float rowBase = floor(p.y * 2.0);
-  for (int i = -2; i <= 2; i++) {
-    float j = rowBase + float(i);
-    float odd = mod(j, 2.0);
-    float n = floor(p.x - 0.5 * odd + 0.5);
-    vec2 c = vec2(n + 0.5 * odd, j * 0.5);
-    float d = length(p - c);
-    if (d < 1.0 && j < best) {
-      best = j;
-      lines = 0.0;
-      for (int k = 0; k < 4; k++) {
-        float ring = 0.28 + 0.235 * float(k);
-        lines = max(lines, exp(-pow((d - ring) / 0.035, 2.0)));
-      }
-    }
-  }
-  return lines;
-}
-
-// Cincin HUD: segmen berputar, gerigi, dan cincin putus-putus luar.
+// ---------- Cincin HUD bersegmen (kurung dalam dan luar untuk cincin teks) ----------
 vec3 hud(float r, float ang, float g){
   vec3 col = vec3(0.0);
   float segA = pow(0.5 + 0.5 * cos(ang * 12.0 - t * 0.95), 9.0);
-  float ringA = exp(-pow((r - 1.12 - 0.006 * sin(ang * 5.0 - t * 1.4)) / 0.012, 2.0));
+  float ringA = exp(-sq((r - 1.12 - 0.006 * sin(ang * 5.0 - t * 1.4)) / 0.012));
   col += mix(c1, vec3(1.0), 0.3) * ringA * (0.2 + 0.9 * segA);
-  float tk = pow(0.5 + 0.5 * cos(ang * 80.0 + t * 0.3), 6.0);
-  col += mix(c1, vec3(1.0), 0.4) * exp(-pow((r - 1.065) / 0.016, 2.0)) * tk * 0.55;
   float segB = pow(0.5 + 0.5 * cos(ang * 18.0 + t * 0.7), 10.0);
-  float ringB = exp(-pow((r - 1.34) / 0.011, 2.0));
-  col += mix(c2, vec3(1.0), 0.25) * ringB * (0.12 + 0.95 * segB) * smoothstep(0.25, 0.45, g);
+  float ringB = exp(-sq((r - 1.34) / 0.011));
+  col += mix(c2, vec3(1.0), 0.25) * ringB * (0.12 + 0.95 * segB) * smoothstep(0.1, 0.3, g);
   return col;
 }
 
+// ---------- Cincin teks: katakana/kanji asli berputar mengelilingi bingkai ----------
+vec3 textRing(float r, float ang, float g, float B){
+  float on = smoothstep(0.07, 0.2, g);
+  float R0 = 1.23, Hh = 0.13;
+  float rr = (r - R0) / Hh + 0.5;
+  if (on < 0.001 || rr < -0.2 || rr > 1.2) return vec3(0.0);
+  float N = 56.0;
+  float x = -ang / TAU * N + t * 1.6;
+  float id = floor(x);
+  float idw = mod(id, N);
+  float mut = floor(t * 0.4 + hash(vec2(idw, 1.0)) * 6.0);
+  float gi = floor(hash(vec2(idw, 3.0 + mut)) * 64.0);
+  float gl = glyphAt(gi, vec2(fract(x), rr), Hh);
+  float pulse = 0.55 + 0.45 * sin(t * 2.7 + idw * 1.9);
+  float sweep = pow(0.5 + 0.5 * cos(ang - t * 1.1), 5.0);
+  vec3 col = mix(c1, c2, step(0.5, hash(vec2(idw, 9.0))));
+  vec3 L = mix(col, vec3(1.0), 0.35 + 0.4 * sweep + 0.5 * B) * gl * (0.35 + 0.5 * pulse + 1.2 * sweep) * (1.0 + 1.5 * B);
+  float e1 = exp(-sq((r - (R0 - Hh * 0.62)) / 0.0045));
+  float e2 = exp(-sq((r - (R0 + Hh * 0.62)) / 0.0045));
+  float dash = step(0.35, fract(-ang / TAU * 112.0 + t * 3.2));
+  L += mix(c1, vec3(1.0), 0.3) * (e1 * 0.5 + e2 * 0.5 * dash);
+  return L * on;
+}
+
+// ---------- Jejak lampu ala Akira: tiga lintasan miring ----------
+vec3 trails(vec2 q, float g, float B){
+  vec3 acc = vec3(0.0);
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float need = 0.12 + 0.17 * fi;
+    float on = smoothstep(need, need + 0.12, g);
+    if (on < 0.001) continue;
+    vec2 e = vec2(q.x, q.y / 0.7);
+    float re = length(e);
+    float R = 1.7 + 0.22 * fi;
+    float dr = re - R;
+    if (abs(dr) > 0.12) continue;
+    float ae = atan(e.y, e.x) / TAU;
+    float dirS = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
+    float nC = 2.0 + fi;
+    float sp = fi < 0.5 ? 0.125 : (fi < 1.5 ? 0.1875 : 0.09375);
+    float ph = fract(ae * nC - dirS * sp * t);
+    float td = dirS > 0.0 ? 1.0 - ph : ph;
+    float tail = exp(-td * (5.5 + fi));
+    float head = exp(-td * 46.0);
+    vec3 col = fi < 0.5 ? vec3(1.0, 0.12, 0.2) : (fi < 1.5 ? c1 : c2);
+    float line = exp(-sq(dr / (0.010 + 0.004 * fi)));
+    float shim = 0.85 + 0.15 * sin(t * 40.0 + ae * 90.0);
+    acc += (col * tail + mix(col, vec3(1.0), 0.7) * head * 1.8) * line * on * shim * (1.0 + 1.2 * B);
+  }
+  return acc;
+}
+
+// ---------- Garis fokus manga (shuuchuusen), jitter ala cel ----------
+vec3 focusLines(float r, float ang, float su, float sgv){
+  if (su < 0.0 || su > 0.9 || r < 1.04) return vec3(0.0);
+  float N = 84.0;
+  float fr = floor(su * 14.0);
+  float a = (ang + PI) / TAU * N;
+  float id = floor(a);
+  float fx = fract(a) - 0.5;
+  float h = hash(vec2(id, fr * 1.7 + 3.0));
+  float h2 = hash(vec2(id + 11.0, fr + 5.0));
+  float len = 0.3 + 1.2 * h * h;
+  float r0 = 1.05 + 0.3 * h2;
+  float al = (r - r0) / len;
+  if (al < 0.0 || al > 1.0) return vec3(0.0);
+  float w = 0.5 * (1.0 - al) * (0.35 + 0.65 * h2);
+  float m = 1.0 - smoothstep(w * 0.55, w, abs(fx));
+  float fade = 1.0 - smoothstep(0.3, 0.9, su);
+  return mix(c1, vec3(1.0), 0.7) * m * step(0.3, h) * fade * (1.0 - al * 0.5) * sgv * 1.05;
+}
+
+// ---------- Halftone (screentone manga) ----------
+vec3 halftone(vec2 q, float r, float g, float B){
+  float zone = smoothstep(1.05, 1.25, r) * (1.0 - smoothstep(1.6, 2.3, r));
+  float k = 0.05 * smoothstep(0.45, 0.8, g) + 0.7 * B;
+  if (zone * k < 0.002) return vec3(0.0);
+  vec2 rq = vec2(q.x + q.y, q.y - q.x) * 0.7071 * 15.0;
+  vec2 f = fract(rq) - 0.5;
+  float rad = mix(0.48, 0.05, smoothstep(1.05, 2.1, r)) * (0.8 + 0.2 * sin(t * 3.0));
+  float dots = 1.0 - smoothstep(rad - 0.07, rad, length(f));
+  return mix(c1, c2, 0.5) * dots * zone * k;
+}
+
+// ---------- Kanji raksasa menghantam saat BOOM ----------
+vec3 stamp(vec2 q, float su, float B, float g){
+  if (g < 0.5 || B < 0.03) return vec3(0.0);
+  float cyc = floor(t / SURGE_P);
+  float gi = 46.0 + floor(hash(vec2(cyc, 2.2)) * 18.0);
+  float sc = 2.5 * (1.0 + 0.12 * exp(-max(su, 0.0) * 8.0));
+  float a = glyphAt(gi, q / sc + 0.5, sc);
+  return mix(c3, vec3(1.0), 0.4) * a * B * 0.26;
+}
+
+// ---------- Petir dari bingkai ----------
+vec3 bolts(float r, float ang, float B, float g){
+  float on0 = smoothstep(0.4, 0.6, g);
+  if (on0 < 0.001 || r < 1.0) return vec3(0.0);
+  vec3 acc = vec3(0.0);
+  float fr = floor(t * 16.0);
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float seed = hash(vec2(fr, fi * 7.0 + 1.0));
+    float on = step(0.6, hash(vec2(fr, fi + 20.0))) * (0.12 + B);
+    float a0 = seed * TAU - PI;
+    float jit = (noise(vec2(r * 7.0 + fi * 3.0, fr * 0.5)) - 0.5) * 0.9 * (r - 0.98);
+    float d = abs(wrapA(ang - a0 + jit)) * r;
+    float vis = smoothstep(1.0, 1.05, r) * (1.0 - smoothstep(1.35 + 0.8 * seed, 1.9 + 0.7 * seed, r));
+    acc += mix(c1, vec3(1.0), 0.6) * tube(d, 0.006) * vis * on;
+  }
+  return acc * on0 * 1.4;
+}
+
 void main(){
-  vec2 q = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
-  float r = length(q);
-  float ang = atan(q.y, q.x);
-  float g = grade;
-  float mq = length(vec2(q.x * 0.95, q.y * (q.y > 0.0 ? 0.9 : 1.05)));
+  vec2 q0 = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
+  float r0 = length(q0);
+  float mq = length(vec2(q0.x * 0.95, q0.y * (q0.y > 0.0 ? 0.9 : 1.05)));
   float mask = (1.0 - smoothstep(2.35, 2.9, mq)) * (1.0 - smoothstep(0.86, 1.0, max(abs(v.x), abs(v.y))));
+  if (r0 < 0.8 || mask < 0.002) { fragColor = vec4(0.0); return; }
+  float ang0 = atan(q0.y, q0.x);
+  float g = grade;
   float breath = 0.94 + 0.06 * sin(t * 2.1) + 0.03 * sin(t * 5.3 + 1.7);
 
-  vec3 h = vec3(0.0);
-  float dk = 0.0;
+  // ---- jam overdrive: charge (0 .. SURGE_AT) lalu BOOM yang meluruh ----
+  float ph = mod(t, SURGE_P);
+  float su = ph - SURGE_AT;
+  float boom = su > 0.0 ? exp(-su * 3.2) : 0.0;
+  float charge = ph < SURGE_AT ? ph / SURGE_AT : 0.0;
+  float sg = 0.3 + 0.7 * smoothstep(0.05, 0.7, g);
+  float B = boom * sg;
 
-  // Rim neon dengan pemisahan RGB saat glitch
+  // ---- distorsi: lensa shockwave + data-mosh pita horizontal ----
+  vec2 q = q0;
+  if (su > 0.0 && su < 1.4) {
+    float rw = 1.0 + su * 3.2;
+    float lens = exp(-sq((r0 - rw) / 0.2));
+    q -= q0 / max(r0, 0.001) * lens * 0.10 * B;
+  }
   float gt = floor(t * 7.0);
   float burst = step(0.62, hash(vec2(gt, 9.1)));
-  float gs = (hash(vec2(gt, 7.3)) - 0.5) * 0.12 * burst;
-  float d0 = max(r - 0.97, 0.0);
-  float dR = max(length(q + vec2(gs, 0.0)) - 0.97, 0.0);
-  float dB = max(length(q - vec2(gs, 0.0)) - 0.97, 0.0);
-  float flickR = 0.93 + 0.07 * sin(t * 23.0) * sin(t * 5.3 + 1.0);
-  h += mix(c1, c2, 0.25) * vec3(exp(-dR * 18.0), exp(-d0 * 18.0), exp(-dB * 18.0)) * 0.95 * flickR;
-  h += c1 * exp(-d0 * 5.0) * 0.28;
+  float gsev = max(burst * 0.45, B);
+  float band = floor(q0.y * 11.0);
+  float ft = floor(t * 20.0);
+  float tear = step(1.0 - 0.2 * gsev, hash(vec2(band, ft)));
+  q.x += tear * (hash(vec2(band, ft + 4.4)) - 0.5) * 0.4;
+  float r = length(q);
+  float ang = atan(q.y, q.x);
 
-  h += sunDisc(q, g);
-  h += torii(q, g, dk);
-  h += hud(r, ang, g);
+  vec3 hb = vec3(0.0);   // latar: bisa tertutup gedung
+  vec3 hf = vec3(0.0);   // depan: HUD, petir, jejak lampu
 
-  // Sapuan scan horizontal
-  float sy = mix(-2.0, 2.4, fract(t * 0.12));
-  h += mix(c1, c2, 0.4) * exp(-pow((q.y - sy) / 0.045, 2.0)) * smoothstep(1.02, 1.1, r) * (1.0 - smoothstep(1.7, 2.2, r)) * 0.4;
+  // kabut uap kota
+  float ringZone = smoothstep(0.95, 1.25, r) * (1.0 - smoothstep(1.9, 2.4, r));
+  float fogn = fbm(q * 1.25 + vec2(t * 0.07, -t * 0.32));
+  hb += mix(c2, c1, smoothstep(-1.4, 1.4, q.y)) * fogn * fogn * ringZone * (0.16 + 0.5 * B + 0.12 * charge);
 
-  // Seigaiha: cincin pola gelombang di sekeliling avatar
+  // terowongan torii: tendangan maju dua gerbang tepat saat BOOM
+  float N = lite > 0.5 ? 3.0 : 4.0;
+  float flow = t * 0.3125 + smoothstep(0.0, 0.7, su) * 2.0 / N;
+  hb += toriiTunnel(q, g, flow, N, B);
+  hb += rain(q, g);
   if (lite < 0.5) {
-    float sz = smoothstep(1.03, 1.1, r) * (1.0 - smoothstep(1.3, 1.62, r)) * smoothstep(0.25, 0.42, g);
-    if (sz > 0.002) {
-      float sw = seigaiha(q * 5.0 + vec2(t * 0.25, 0.0));
-      h += mix(c1, vec3(1.0), 0.2) * sw * sz * 0.65;
-    }
-    h += glyphRain(q, g) * 0.9;
+    hb += glyphRain(q, g) * 0.9;
+    hb += halftone(q0, r0, g, B);
+    hb += stamp(q, su, B, g);
   }
-  h += rain(q, g);
-  h += petals(q, g);
 
-  // Glitch: garis horizontal terang sesaat
+  // rim neon dengan pemisahan RGB
+  float gs = (hash(vec2(gt, 7.3)) - 0.5) * (0.12 * burst + 0.2 * B);
+  float d0 = max(r0 - 0.97, 0.0);
+  float dR = max(length(q0 + vec2(gs, 0.0)) - 0.97, 0.0);
+  float dB = max(length(q0 - vec2(gs, 0.0)) - 0.97, 0.0);
+  float flickR = 0.93 + 0.07 * sin(t * 23.0) * sin(t * 5.3 + 1.0);
+  float rimK = 1.0 + 0.9 * charge * charge + 1.3 * B;
+  hf += mix(c1, c2, 0.25) * vec3(exp(-dR * 18.0), exp(-d0 * 18.0), exp(-dB * 18.0)) * 0.95 * flickR * rimK;
+  hf += c1 * exp(-d0 * 5.0) * 0.28 * rimK;
+  // dua komet mengorbit di rim
+  float tubeR = exp(-sq((r0 - 1.0) / 0.018));
+  float ca1 = pow(0.5 + 0.5 * cos(ang0 - t * 1.6), 28.0);
+  float ca2 = pow(0.5 + 0.5 * cos(ang0 + t * 1.05 + 2.0), 40.0);
+  hf += (mix(c1, vec3(1.0), 0.6) * ca1 + mix(c2, vec3(1.0), 0.6) * ca2) * tubeR * 1.6 * smoothstep(0.03, 0.15, g);
+
+  hf += hud(r0, ang0, g);
+  if (lite < 0.5) hf += textRing(r, ang, g, B);
+  hf += trails(q, g, B);
+  hf += petals(q, g);
+
+  // BOOM: shockwave RGB-split, kilatan, garis fokus, petir
+  if (su > 0.0) {
+    float rw = 1.0 + su * 3.2;
+    float wdt = 0.03 + 0.06 * su;
+    float e = exp(-su * 1.7) * sg;
+    vec3 ringC = vec3(exp(-sq((r0 - rw - 0.03) / wdt)), exp(-sq((r0 - rw) / wdt)), exp(-sq((r0 - rw + 0.03) / wdt)));
+    hf += mix(c1, vec3(1.0), 0.5) * ringC * e * 1.5;
+    float rw2 = 1.0 + max(su - 0.16, 0.0) * 2.6;
+    hf += c2 * exp(-sq((r0 - rw2) / (wdt * 1.6))) * e * 0.6 * step(0.16, su);
+    hf += mix(c1, vec3(1.0), 0.7) * exp(-max(r0 - 0.97, 0.0) * 3.0) * exp(-su * 7.0) * 0.55 * sg;
+    if (lite < 0.5) {
+      hf += focusLines(r0, ang0, su, sg * smoothstep(0.3, 0.6, g + 0.25));
+      hf += bolts(r0, ang0, B, g);
+    }
+  } else if (lite < 0.5) {
+    hf += bolts(r0, ang0, 0.0, g);
+  }
+
+  // glitch: garis horizontal terang sesaat
   float gy = mix(-1.15, 1.15, hash(vec2(gt, 3.7)));
   float gw = 0.03 + 0.07 * hash(vec2(gt, 6.3));
   float gx = mix(-0.9, 0.9, hash(vec2(gt, 1.9)));
-  float bar = (1.0 - smoothstep(0.0, gw, abs(q.y - gy))) * (1.0 - smoothstep(0.03, 0.18, abs(q.x - gx)));
-  h += mix(c1, c2, step(0.5, hash(vec2(gt, 5.5)))) * bar * burst * 0.55;
+  float bar = (1.0 - smoothstep(0.0, gw, abs(q0.y - gy))) * (1.0 - smoothstep(0.03, 0.18, abs(q0.x - gx)));
+  hf += mix(c1, c2, step(0.5, hash(vec2(gt, 5.5)))) * bar * burst * 0.55;
 
-  float skd;
-  vec3 skL = skyline(q, g, skd);
-  dk = max(dk, skd);
+  float dk;
+  vec3 skL = skyline(q, g, dk);
   dk *= mask * min(1.0, power);
 
-  h *= mask * power * breath;
-  vec3 tm = 1.0 - exp(-h * 1.15);
-  float a = max(tm.r, max(tm.g, tm.b));
+  float pm = mask * power * breath;
+  hb *= pm;
+  hf *= pm;
+  vec3 tb = 1.0 - exp(-hb * 1.15);
   float od = dk * 0.93;
-  vec3 rgb = tm * (1.0 - od) + vec3(0.010, 0.014, 0.040) * od;
-  float alpha = a * (1.0 - od) + od;
+  vec3 rgb = tb * (1.0 - od) + vec3(0.010, 0.014, 0.040) * od;
+  float alpha = max3(tb) * (1.0 - od) + od;
   vec3 tl = 1.0 - exp(-skL * mask * power * 1.2);
   rgb += tl;
-  alpha = clamp(max(alpha, max(tl.r, max(tl.g, tl.b))), 0.0, 1.0);
+  alpha = max(alpha, max3(tl));
+  vec3 tf = 1.0 - exp(-hf * 1.15);
+  rgb += tf;
+  float af = max3(tf);
+  alpha = alpha + af - alpha * af;
+  alpha = clamp(alpha, 0.0, 1.0);
   rgb = min(rgb, vec3(alpha));
   float dn = (hash(gl_FragCoord.xy) - 0.5) / 255.0 * step(0.004, alpha);
   alpha = clamp(alpha + dn, 0.0, 1.0);
@@ -416,6 +613,7 @@ type Prog = { p: WebGLProgram; u: Record<string, WebGLUniformLocation | null> };
 let gl: WebGL2RenderingContext | null = null;
 let failed = false;
 let progs: { scene: Prog; bright: Prog; blur: Prog; comp: Prog } | null = null;
+let atlasTex: WebGLTexture | null = null;
 const rigs = new Map<number, Rig>();
 
 function makeProg(ctx: WebGL2RenderingContext, vs: string, fs: string, names: string[]): Prog | null {
@@ -437,16 +635,49 @@ function makeProg(ctx: WebGL2RenderingContext, vs: string, fs: string, names: st
   return { p, u: Object.fromEntries(names.map((n) => [n, ctx.getUniformLocation(p, n)])) };
 }
 
+/** Atlas 8x8 glyph katakana + kanji, digambar sekali lewat canvas 2D memakai font Jepang sistem. */
+function makeAtlas(ctx: WebGL2RenderingContext): WebGLTexture | null {
+  const tex = ctx.createTexture();
+  if (!tex) return null;
+  const cv = document.createElement("canvas");
+  cv.width = cv.height = CELL * 8;
+  const c2d = cv.getContext("2d");
+  if (c2d) {
+    c2d.clearRect(0, 0, cv.width, cv.height);
+    c2d.fillStyle = "#fff";
+    c2d.textAlign = "center";
+    c2d.textBaseline = "middle";
+    c2d.font = `700 ${Math.round(CELL * 0.7)}px "Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Meiryo","MS Gothic","Noto Sans CJK JP",sans-serif`;
+    Array.from(GLYPHS).forEach((ch, i) => {
+      c2d.fillText(ch, ((i % 8) + 0.5) * CELL, (Math.floor(i / 8) + 0.5) * CELL + CELL * 0.03);
+    });
+  }
+  ctx.bindTexture(ctx.TEXTURE_2D, tex);
+  ctx.pixelStorei(ctx.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0);
+  ctx.pixelStorei(ctx.UNPACK_FLIP_Y_WEBGL, 0);
+  if (c2d) ctx.texImage2D(ctx.TEXTURE_2D, 0, ctx.RGBA, ctx.RGBA, ctx.UNSIGNED_BYTE, cv);
+  else ctx.texImage2D(ctx.TEXTURE_2D, 0, ctx.RGBA, 1, 1, 0, ctx.RGBA, ctx.UNSIGNED_BYTE, new Uint8Array(4));
+  ctx.generateMipmap(ctx.TEXTURE_2D);
+  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_MIN_FILTER, ctx.LINEAR_MIPMAP_LINEAR);
+  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_MAG_FILTER, ctx.LINEAR);
+  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_WRAP_S, ctx.CLAMP_TO_EDGE);
+  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_WRAP_T, ctx.CLAMP_TO_EDGE);
+  ctx.bindTexture(ctx.TEXTURE_2D, null);
+  return tex;
+}
+
 function init() {
   if (gl || failed) return gl;
   const ctx = document.createElement("canvas").getContext("webgl2", { alpha: true, premultipliedAlpha: true, depth: false, stencil: false, antialias: false });
   if (!ctx) { failed = true; return null; }
-  const scene = makeProg(ctx, VS, FS, ["c1", "c2", "c3", "t", "power", "grade", "lite"]);
+  const scene = makeProg(ctx, VS, FS, ["c1", "c2", "c3", "t", "power", "grade", "lite", "pxq", "atlas"]);
   const bright = makeProg(ctx, VS, BRIGHT_FS, ["tex", "px", "thr", "knee"]);
   const blur = makeProg(ctx, VS, BLUR_FS, ["tex", "dir"]);
   const comp = makeProg(ctx, VS, COMP_FS, ["scene", "b1", "b2", "k1", "k2", "ca"]);
   if (!scene || !bright || !blur || !comp) { failed = true; return null; }
   progs = { scene, bright, blur, comp };
+  atlasTex = makeAtlas(ctx);
+  if (!atlasTex) { failed = true; return null; }
   ctx.bindBuffer(ctx.ARRAY_BUFFER, ctx.createBuffer());
   ctx.bufferData(ctx.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), ctx.STATIC_DRAW);
   ctx.enableVertexAttribArray(0);
@@ -456,6 +687,7 @@ function init() {
     e.preventDefault();
     gl = null;
     progs = null;
+    atlasTex = null;
     rigs.clear();
   });
   gl = ctx;
@@ -517,11 +749,17 @@ function pass(ctx: WebGL2RenderingContext, prog: Prog, to: Tgt | null, vp: [numb
   ctx.drawArrays(ctx.TRIANGLES, 0, 3);
 }
 
-type Frame = { rgb: number[][]; t: number; power: number; grade: number; lite: boolean };
+/** Kekuatan BOOM 0..1 pada waktu t: sama persis dengan rumus di shader, dipakai untuk bloom, aberasi, dan variabel CSS. */
+export function cyberSurge(t: number): number {
+  const su = (t % SURGE_P) - SURGE_AT;
+  return su <= 0 ? 0 : Math.exp(-su * 3.2);
+}
+
+type Frame = { rgb: number[][]; t: number; power: number; grade: number; lite: boolean; surge: number };
 
 function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
   const g = init();
-  if (!g || g.isContextLost() || !progs) return null;
+  if (!g || g.isContextLost() || !progs || !atlasTex) return null;
   const out = g.canvas as HTMLCanvasElement;
   if (out.width < size || out.height < size) out.width = out.height = Math.max(out.width, out.height, size);
   const rig = getRig(g, size);
@@ -529,12 +767,14 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
   const { scene, bright, blur, comp } = progs;
   const { A, B, C, D, E } = rig;
 
-  pass(g, scene, A, [0, 0, size, size], [], (u) => {
+  pass(g, scene, A, [0, 0, size, size], [atlasTex], (u) => {
     (["c1", "c2", "c3"] as const).forEach((n, i) => g.uniform3f(u[n], f.rgb[i][0], f.rgb[i][1], f.rgb[i][2]));
     g.uniform1f(u.t, f.t % 640);
     g.uniform1f(u.power, f.power);
     g.uniform1f(u.grade, f.grade);
     g.uniform1f(u.lite, f.lite ? 1 : 0);
+    g.uniform1f(u.pxq, size / (2 * SPAN));
+    g.uniform1i(u.atlas, 0);
   });
   pass(g, bright, B, [0, 0, B.w, B.h], [A.tex], (u) => {
     g.uniform1i(u.tex, 0);
@@ -557,9 +797,10 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
     g.uniform1i(u.scene, 0);
     g.uniform1i(u.b1, 1);
     g.uniform1i(u.b2, 2);
-    g.uniform1f(u.k1, 0.8);
-    g.uniform1f(u.k2, 0.95);
-    g.uniform1f(u.ca, 0.005);
+    // BOOM: bloom menggembung dan RGB terpisah lebar
+    g.uniform1f(u.k1, 0.8 + 0.3 * f.surge);
+    g.uniform1f(u.k2, 0.95 + 0.5 * f.surge);
+    g.uniform1f(u.ca, 0.005 + 0.02 * f.surge);
   });
   return out;
 }
@@ -614,9 +855,12 @@ export default function TokyoAura({ colors, strength, grade, speed = 1, prism = 
     if (!canvas || !ctx) return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const cur = { rgb: goal.current.colors.map(parse), power: 0, grade: goal.current.grade };
+    // Root frame menerima --cp-surge supaya cincin, papan kanji, dan hanko di DOM ikut menyala saat BOOM.
+    const root = canvas.closest<HTMLElement>("[data-rank-side]");
     let clock = 0;
     let prev: number | null = null;
     let visible = true;
+    let lastSurge = 0;
 
     const draw = (seconds: number) => {
       const g0 = goal.current;
@@ -633,12 +877,16 @@ export default function TokyoAura({ colors, strength, grade, speed = 1, prism = 
       cur.power += (g0.strength - cur.power) * k;
       cur.grade += (g0.grade - cur.grade) * k;
 
+      const surge = snap ? 0 : cyberSurge(clock % 640) * (0.3 + 0.7 * Math.min(1, Math.max(0, (cur.grade - 0.05) / 0.65)));
+      if (root && (surge > 0.004 || lastSurge > 0.004)) root.style.setProperty("--cp-surge", surge.toFixed(3));
+      lastSurge = surge;
+
       const size = Math.max(1, Math.round(canvas.clientWidth * getRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
       const shift = g0.prism ? (clock * 40) % 360 : 0;
       const rgb = g0.prism ? cur.rgb.map((c) => hueShift(c, shift)) : cur.rgb;
-      const out = renderGL(size, { rgb, t: clock, power: cur.power, grade: cur.grade, lite: g0.compact });
+      const out = renderGL(size, { rgb, t: clock, power: cur.power, grade: cur.grade, lite: g0.compact, surge });
       if (!out) {
         const glow = ctx.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2);
         glow.addColorStop(0.2, `rgba(${g0.colors[0]},${Math.min(1, cur.power * 0.5)})`);
@@ -665,6 +913,7 @@ export default function TokyoAura({ colors, strength, grade, speed = 1, prism = 
       runners.delete(run);
       io.disconnect();
       ro.disconnect();
+      root?.style.removeProperty("--cp-surge");
     };
   }, []);
 
