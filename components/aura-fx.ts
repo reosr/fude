@@ -512,40 +512,57 @@ vec3 blades(float r, float ang, inout float dk){
   return mix(c2, vec3(1.0), 0.55) * I * 1.3 + c1 * glow * launch * 0.5;
 }
 
-// 11. LIDAH MATAHARI (Hao): lengkung api cair yang menyembur dari cincin lalu melengkung kembali,
-// seperti prominensa matahari. Tiap lengkung terdiri dari tiga untai yang mengalir, plus tirai api tipis di bawahnya.
+// 11. LIDAH MATAHARI (Hao, Samurai, Shogun): lengkung api cair yang menyembur dari cincin lalu melengkung kembali,
+// seperti prominensa matahari. Tiap lengkung punya empat untai yang bergejolak dan mengalir, tirai api tipis,
+// dan gumpalan plasma yang lepas dari puncaknya lalu naik. Semuanya berdenyut mengikuti surge.
 vec3 solarFlares(float r, float ang){
   vec3 acc = vec3(0.0);
-  for (int i = 0; i < 6; i++) {
+  float pump = 1.0 + 0.7 * exp(-mod(t, surgeP) * 2.4);
+  for (int i = 0; i < 8; i++) {
     float fi = float(i);
-    float per = 3.0 + fi * 0.55;
-    float cyc = t / per + fi * 0.19;
+    float per = 2.4 + fi * 0.45;
+    float cyc = t / per + fi * 0.17;
     float u = fract(cyc);
     float id = floor(cyc) + fi * 11.0;
     float a0 = hash(vec2(id, fi + 2.0)) * TAU - PI;
-    float span = 0.7 + 0.6 * hash(vec2(id, 4.1));
+    float span = 0.65 + 0.6 * hash(vec2(id, 4.1));
     float x = wrapA(ang - a0) / span + 0.5;
     float inx = step(0.0, x) * step(x, 1.0);
-    float grow = smoothstep(0.0, 0.3, u) * (1.0 - smoothstep(0.6, 1.0, u));
+    float grow = smoothstep(0.0, 0.22, u) * (1.0 - smoothstep(0.62, 1.0, u));
     float xc = clamp(x, 0.0, 1.0);
     float arch = pow(max(sin(PI * pow(xc, 0.85)), 0.0), 0.8);
-    float H = (0.35 + 0.45 * hash(vec2(id, 8.8))) * grow;
+    float Hm = 0.35 + 0.45 * hash(vec2(id, 8.8));
+    float H = Hm * grow * (0.9 + 0.1 * pump);
     float R0 = 1.04;
-    for (int k = 0; k < 3; k++) {
+    for (int k = 0; k < 4; k++) {
       float fk = float(k);
-      float hs = H * (1.0 - 0.17 * fk);
-      float wob = (noise(vec2(xc * 4.0 + fk * 3.0 + fi * 5.0, t * 0.8 + fk)) - 0.5) * 0.14 * arch;
+      float hs = H * (1.0 - 0.14 * fk);
+      float wob = (noise(vec2(xc * 4.0 + fk * 3.0 + fi * 5.0, t * 1.1 + fk)) - 0.5) * 0.16 * arch
+                + sin(xc * 9.0 - t * 3.0 + fk * 1.7 + fi) * 0.025 * arch;
       float d = r - (R0 + hs * arch + wob);
-      float w = (0.018 + 0.04 * (1.0 - arch)) * (1.0 - 0.15 * fk);
+      float w = (0.016 + 0.04 * (1.0 - arch)) * (1.0 - 0.13 * fk) * (0.85 + 0.3 * sin(t * 5.0 + fk * 2.0 + fi));
       float line = exp(-d * d / (w * w));
-      float flow = 0.55 + 0.45 * sin(xc * 16.0 - t * 4.5 + fk * 2.0 + fi);
-      vec3 lc = mix(mix(c1, c2, 0.5), vec3(1.0, 0.92, 0.65), 0.35 + 0.3 * (1.0 - fk * 0.4));
-      acc += lc * line * flow * grow * inx * 1.5;
+      float flow = 0.5 + 0.5 * sin(xc * 18.0 - t * 6.0 + fk * 2.0 + fi);
+      vec3 lc = mix(mix(c1, c2, 0.5), vec3(1.0, 0.92, 0.65), 0.3 + 0.35 * (1.0 - fk * 0.3));
+      acc += lc * line * (0.35 + flow) * grow * inx * 1.35 * pump;
     }
     float top = R0 + H * arch;
     float curtain = smoothstep(R0 - 0.01, R0 + 0.02, r) * (1.0 - smoothstep(top - 0.07, top, r)) * grow * inx
-                  * (0.25 + 0.75 * noise(vec2(xc * 7.0 + fi, r * 5.0 - t * 1.6)));
-    acc += c1 * curtain * 0.5;
+                  * (0.25 + 0.75 * noise(vec2(xc * 7.0 + fi, r * 5.0 - t * 2.4)));
+    acc += c1 * curtain * 0.5 * pump;
+    // gumpalan plasma lepas dari puncak lengkung lalu naik dan memudar
+    float rel = smoothstep(0.45, 0.58, u) * (1.0 - smoothstep(0.72, 1.0, u));
+    for (int j = 0; j < 3; j++) {
+      float fj = float(j);
+      float bx = 0.28 + 0.22 * fj;
+      float bArch = pow(max(sin(PI * pow(bx, 0.85)), 0.0), 0.8);
+      float ba = a0 + (bx - 0.5) * span;
+      float br = R0 + Hm * 0.55 * bArch + max(u - 0.45, 0.0) * (1.0 + 0.4 * fj);
+      float da = wrapA(ang - ba) * r;
+      float dr = r - br;
+      float blob = exp(-(da * da * 1.6 + dr * dr) / 0.0018) * rel;
+      acc += mix(c2, vec3(1.0, 0.9, 0.6), 0.5) * blob * 1.4 * pump;
+    }
   }
   return acc;
 }
