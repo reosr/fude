@@ -112,7 +112,7 @@ export default function DailyProgress() {
             {reached && <Check size={13} strokeWidth={2.6} aria-hidden="true" />}
             {ready ? (
               <>
-                <CountUp value={xpToday} enabled={ready} /> / {goal} XP
+                <CountUp value={Math.min(xpToday, goal)} enabled={ready} /> / {goal} XP
               </>
             ) : (
               "\u00A0"

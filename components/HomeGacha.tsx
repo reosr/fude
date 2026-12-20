@@ -24,6 +24,7 @@ import {
 } from "../lib/gacha-rewards";
 import {
   getFudeProfile,
+  getFudeXp,
   getFudeTokens,
   spendFudeTokensOnce,
   PROFILE_UPDATED_EVENT,
@@ -32,6 +33,7 @@ import {
   type FudeProfile,
 } from "../lib/gamification";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
+import { withoutDailyXp } from "../lib/daily-activity";
 
 type Phase = "idle" | "charging" | "reveal" | "summary";
 
@@ -585,7 +587,12 @@ export default function HomeGacha() {
     // Berikan XP yang tertunda tepat saat gacha ditutup, jadi animasi unlock level tampil di beranda.
     const pendingXp = pendingXpRef.current;
     pendingXpRef.current = [];
-    pendingXp.forEach((entry) => awardXpOnce(entry.id, entry.xp));
+    // XP dari XP Scroll bukan XP belajar: jangan dihitung ke target harian dan streak.
+    if (pendingXp.length > 0) {
+      withoutDailyXp(getFudeXp, () => {
+        pendingXp.forEach((entry) => awardXpOnce(entry.id, entry.xp));
+      });
+    }
     rewardsRef.current = [];
     setPhase("idle");
     setQueue([]);
