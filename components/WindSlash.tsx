@@ -616,6 +616,7 @@ export default function WindCyclone({
     let cleared = false;
 
     const resize = () => {
+      console.log("[WindSlash] resize", wrap.clientWidth);
       const box = Math.max(1, wrap.clientWidth || 1);
       dpr = Math.min(2, window.devicePixelRatio || 1) * getRenderScale();
       const px = Math.max(1, Math.round(box * SPAN * dpr));
@@ -736,6 +737,7 @@ export default function WindCyclone({
     };
 
     const run = (seconds: number) => {
+      console.log("[WindSlash] run", seconds, "visible", visible, "still", !!wrap.closest(".rf-still"));
       const dt = Math.min(0.05, Math.max(0, seconds - lastSec));
       lastSec = seconds;
       const still = !!wrap.closest(".rf-still");
@@ -764,6 +766,7 @@ export default function WindCyclone({
     io.observe(wrap);
     resize();
     wsRunners.add(run);
+    console.log("[WindSlash] register runner, total", wsRunners.size);
     if (!wsRaf) wsRaf = requestAnimationFrame(wsLoop);
 
     return () => {
