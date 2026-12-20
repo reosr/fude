@@ -7,7 +7,7 @@
     "vocab": [
       {
         "question": "「選択」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["せんたく", "せんたく", "せんたく", "せんたく"],
+        "options": ["せんたく", "えらたく", "せんえら", "えらえら"],
         "answer": 0,
         "explanation": "<ruby>選<rt>せん</rt></ruby><ruby>択<rt>たく</rt></ruby> dibaca せんたく, artinya pilihan atau seleksi.",
         "itemType": "kanji-reading",
@@ -16,7 +16,7 @@
       },
       {
         "question": "「説明」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["せつめい", "せつみょう", "せつめい", "せつめい"],
+        "options": ["せつめい", "せつみょう", "せちめい", "せつめ"],
         "answer": 0,
         "explanation": "<ruby>説<rt>せつ</rt></ruby><ruby>明<rt>めい</rt></ruby> dibaca せつめい, artinya penjelasan.",
         "itemType": "kanji-reading",
@@ -25,7 +25,7 @@
       },
       {
         "question": "「関係」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["かんけい", "かんけ", "かんけい", "かんけい"],
+        "options": ["かんけい", "かんけ", "かんけん", "かんげい"],
         "answer": 0,
         "explanation": "<ruby>関<rt>かん</rt></ruby><ruby>係<rt>けい</rt></ruby> dibaca かんけい, artinya hubungan atau relasi.",
         "itemType": "kanji-reading",
@@ -34,7 +34,7 @@
       },
       {
         "question": "「経験」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["けいけん", "けいげん", "けいけん", "けいけん"],
+        "options": ["けいけん", "けいげん", "けいけ", "げいけん"],
         "answer": 0,
         "explanation": "<ruby>経<rt>けい</rt></ruby><ruby>験<rt>けん</rt></ruby> dibaca けいけん, artinya pengalaman.",
         "itemType": "kanji-reading",
@@ -43,7 +43,7 @@
       },
       {
         "question": "「予定」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["よてい", "よてい", "よてい", "よてい"],
+        "options": ["よてい", "あらかじてい", "よさだ", "あらかじさだ"],
         "answer": 0,
         "explanation": "<ruby>予<rt>よ</rt></ruby><ruby>定<rt>てい</rt></ruby> dibaca よてい, artinya jadwal atau rencana yang sudah ditetapkan.",
         "itemType": "kanji-reading",
@@ -52,7 +52,7 @@
       },
       {
         "question": "「注意」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["ちゅうい", "ちゅうい", "ちゅうい", "ちゅうい"],
+        "options": ["ちゅうい", "そそぎ", "ちゅうおも", "そそい"],
         "answer": 0,
         "explanation": "<ruby>注<rt>ちゅう</rt></ruby><ruby>意<rt>い</rt></ruby> dibaca ちゅうい, artinya perhatian atau kewaspadaan.",
         "itemType": "kanji-reading",
@@ -61,7 +61,7 @@
       },
       {
         "question": "「準備」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["じゅんび", "じゅんび", "じゅんび", "じゅんび"],
+        "options": ["じゅんび", "みずかび", "じゅんそな", "みずかそな"],
         "answer": 0,
         "explanation": "<ruby>準<rt>じゅん</rt></ruby><ruby>備<rt>び</rt></ruby> dibaca じゅんび, artinya persiapan.",
         "itemType": "kanji-reading",
@@ -70,7 +70,7 @@
       },
       {
         "question": "「判断」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["はんだん", "はんだん", "はんだん", "はんだん"],
+        "options": ["はんだん", "ばんだん", "はんた", "ばんた"],
         "answer": 0,
         "explanation": "<ruby>判<rt>はん</rt></ruby><ruby>断<rt>だん</rt></ruby> dibaca はんだん, artinya penilaian atau keputusan.",
         "itemType": "kanji-reading",
@@ -79,7 +79,7 @@
       },
       {
         "question": "「状況」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["じょうきょう", "じょうきょう", "じょうきょう", "じょうきょう"],
+        "options": ["じょうきょう", "じょうけい", "あらわきょう", "あらわけい"],
         "answer": 0,
         "explanation": "<ruby>状<rt>じょう</rt></ruby><ruby>況<rt>きょう</rt></ruby> dibaca じょうきょう, artinya situasi atau kondisi.",
         "itemType": "kanji-reading",
@@ -88,7 +88,7 @@
       },
       {
         "question": "「解決」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["かいけつ", "かいけつ", "かいけつ", "かいけつ"],
+        "options": ["かいけつ", "とけつ", "かいき", "とき"],
         "answer": 0,
         "explanation": "<ruby>解<rt>かい</rt></ruby><ruby>決<rt>けつ</rt></ruby> dibaca かいけつ, artinya penyelesaian atau solusi.",
         "itemType": "kanji-reading",
@@ -133,7 +133,7 @@
       },
       {
         "question": "「けいけん」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["経験", "経験", "経験", "経験"],
+        "options": ["経験", "体験", "実験", "試験"],
         "answer": 0,
         "explanation": "けいけん ditulis <ruby>経<rt>けい</rt></ruby><ruby>験<rt>けん</rt></ruby>, artinya pengalaman.",
         "itemType": "orthography",
@@ -142,7 +142,7 @@
       },
       {
         "question": "「よてい」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["予定", "予定", "予定", "予定"],
+        "options": ["予定", "予約", "予想", "予測"],
         "answer": 0,
         "explanation": "よてい ditulis <ruby>予<rt>よ</rt></ruby><ruby>定<rt>てい</rt></ruby>, artinya jadwal atau rencana.",
         "itemType": "orthography",
@@ -151,7 +151,7 @@
       },
       {
         "question": "「かんけい」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["関係", "関係", "関係", "関係"],
+        "options": ["関係", "関連", "関心", "連絡"],
         "answer": 0,
         "explanation": "かんけい ditulis <ruby>関<rt>かん</rt></ruby><ruby>係<rt>けい</rt></ruby>, artinya hubungan.",
         "itemType": "orthography",
@@ -160,7 +160,7 @@
       },
       {
         "question": "「せつめい」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["説明", "説明", "説明", "説明"],
+        "options": ["説明", "連絡", "約束", "準備"],
         "answer": 0,
         "explanation": "せつめい ditulis <ruby>説<rt>せつ</rt></ruby><ruby>明<rt>めい</rt></ruby>, artinya penjelasan.",
         "itemType": "orthography",
@@ -169,7 +169,7 @@
       },
       {
         "question": "「せんたく」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
-        "options": ["選択", "選択", "選択", "選択"],
+        "options": ["選択", "選挙", "選抜", "連絡"],
         "answer": 0,
         "explanation": "せんたく ditulis <ruby>選<rt>せん</rt></ruby><ruby>択<rt>たく</rt></ruby>, artinya pilihan atau seleksi.",
         "itemType": "orthography",
