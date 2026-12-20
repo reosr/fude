@@ -198,9 +198,9 @@ export default function IceAura({ colors, strength, speed = 1, grade = 0.5, rari
         return;
       }
 
-      // Jumlah partikel naik per tingkat rarity: rare 8 ... legendary 36 (bokeh, salju jatuh, kilau bintang).
+      // Jumlah partikel naik per tingkat rarity: rare 10 ... legendary 52 (bokeh, salju, pecahan es berputar, kilau bintang).
       const rarityStep = Math.max(0, Math.min(4, Math.round(cur.rarity)));
-      const baseCount = [0, 8, 14, 22, 36][rarityStep];
+      const baseCount = [0, 10, 18, 30, 52][rarityStep];
       const count = Math.max(3, Math.round(baseCount * (g0.compact ? 0.45 : 1)));
       const cap = size < 110 ? 6 + rarityStep * 4 : 200;
       const particles = rarityStep === 0 ? 0 : Math.max(4, Math.min(count, cap));
