@@ -11389,7 +11389,7 @@
       "kana": "ざいさん",
       "meaning": "harta; kekayaan",
       "level": "N3",
-      "bab": 8
+      "bab": 19
     },
     {
       "word": "税金",
@@ -12187,7 +12187,7 @@
       "kana": "かち",
       "meaning": "kemenangan; keunggulan",
       "level": "N3",
-      "bab": 10
+      "bab": 24
     },
     {
       "word": "我慢する",
@@ -12306,7 +12306,7 @@
       "kana": "かんじゃ",
       "meaning": "pasien",
       "level": "N3",
-      "bab": 10
+      "bab": 31
     },
     {
       "word": "勘定する",
@@ -12362,7 +12362,7 @@
       "kana": "きおん",
       "meaning": "suhu udara",
       "level": "N3",
-      "bab": 10
+      "bab": 19
     },
     {
       "word": "機関",
@@ -12390,7 +12390,7 @@
       "kana": "きこう",
       "meaning": "iklim",
       "level": "N3",
-      "bab": 10
+      "bab": 19
     },
     {
       "word": "生地",
@@ -13307,7 +13307,7 @@
       "kana": "しつぎょう",
       "meaning": "pengangguran; kehilangan pekerjaan; keadaan tidak memiliki pekerjaan",
       "level": "N3",
-      "bab": 12
+      "bab": 19
     },
     {
       "word": "自慢する",
@@ -13356,7 +13356,7 @@
       "kana": "じむ",
       "meaning": "pekerjaan administrasi; urusan kantor",
       "level": "N3",
-      "bab": 12
+      "bab": 33
     },
     {
       "word": "じゃあ",
@@ -13454,7 +13454,7 @@
       "kana": "しょう",
       "meaning": "hadiah; penghargaan",
       "level": "N3",
-      "bab": 12
+      "bab": 24
     },
     {
       "word": "奨学金",
@@ -13468,7 +13468,7 @@
       "kana": "じょうきゃく",
       "meaning": "penumpang",
       "level": "N3",
-      "bab": 12
+      "bab": 32
     },
     {
       "word": "正直",
@@ -13503,7 +13503,7 @@
       "kana": "しょうにん",
       "meaning": "pedagang",
       "level": "N3",
-      "bab": 12
+      "bab": 19
     },
     {
       "word": "商売する",
@@ -13972,7 +13972,7 @@
       "kana": "せんしゅ",
       "meaning": "pemain; atlet",
       "level": "N3",
-      "bab": 13
+      "bab": 24
     },
     {
       "word": "センター",
@@ -14175,7 +14175,7 @@
       "kana": "だいきん",
       "meaning": "harga; uang pembayaran",
       "level": "N3",
-      "bab": 13
+      "bab": 22
     },
     {
       "word": "退屈",
@@ -14203,7 +14203,7 @@
       "kana": "だいじん",
       "meaning": "menteri",
       "level": "N3",
-      "bab": 13
+      "bab": 19
     },
     {
       "word": "対する",
@@ -14462,7 +14462,7 @@
       "kana": "つゆ",
       "meaning": "musim hujan di Jepang",
       "level": "N3",
-      "bab": 14
+      "bab": 19
     },
     {
       "word": "辛い",
@@ -15302,7 +15302,7 @@
       "kana": "ぶっしつ",
       "meaning": "materi; zat",
       "level": "N3",
-      "bab": 15
+      "bab": 19
     },
     {
       "word": "物理",
@@ -16002,7 +16002,7 @@
       "kana": "りょうきん",
       "meaning": "biaya; tarif; ongkos",
       "level": "N3",
-      "bab": 16
+      "bab": 22
     },
     {
       "word": "議会",
@@ -16674,7 +16674,7 @@
       "kana": "ちいき",
       "meaning": "wilayah; kawasan",
       "level": "N3",
-      "bab": 18
+      "bab": 19
     },
     {
       "word": "ちゃんとする",
@@ -19376,7 +19376,7 @@
       "kana": "しょうめい",
       "meaning": "pembuktian; membuktikan",
       "level": "N3",
-      "bab": 27
+      "bab": 29
     },
     {
       "word": "仮説",
@@ -19502,7 +19502,7 @@
       "kana": "おせん",
       "meaning": "pencemaran; polusi",
       "level": "N3",
-      "bab": 28
+      "bab": 19
     },
     {
       "word": "大気汚染",
@@ -20818,7 +20818,7 @@
       "kana": "しさくひん",
       "meaning": "produk purwarupa; barang hasil produksi percobaan",
       "level": "N3",
-      "bab": 34
+      "bab": 27
     },
     {
       "word": "試作する",
@@ -21567,7 +21567,7 @@
       "kana": "かいふく",
       "meaning": "pemulihan",
       "level": "N3",
-      "bab": 2
+      "bab": 31
     },
     {
       "word": "悪化",
@@ -21616,7 +21616,7 @@
       "kana": "ひはん",
       "meaning": "kritik; kecaman",
       "level": "N3",
-      "bab": 3
+      "bab": 29
     },
     {
       "word": "反論",
@@ -21707,7 +21707,7 @@
       "kana": "ほうこく",
       "meaning": "laporan; pelaporan",
       "level": "N3",
-      "bab": 5
+      "bab": 30
     },
     {
       "word": "出発",
@@ -21757,6 +21757,573 @@
       "meaning": "dukungan; memberi semangat",
       "level": "N3",
       "bab": 5
+    },
+    {
+      "word": "伝える",
+      "kana": "つたえる",
+      "meaning": "menyampaikan; memberitahukan; mengomunikasikan",
+      "level": "N3",
+      "bab": 9
+    },
+    {
+      "word": "組織",
+      "kana": "そしき",
+      "meaning": "organisasi; lembaga",
+      "level": "N3",
+      "bab": 10
+    },
+    {
+      "word": "供給",
+      "kana": "きょうきゅう",
+      "meaning": "pasokan; penyediaan",
+      "level": "N3",
+      "bab": 19
+    },
+    {
+      "word": "経営",
+      "kana": "けいえい",
+      "meaning": "pengelolaan; manajemen usaha",
+      "level": "N3",
+      "bab": 19
+    },
+    {
+      "word": "消費",
+      "kana": "しょうひ",
+      "meaning": "konsumsi; pemakaian barang atau layanan",
+      "level": "N3",
+      "bab": 19
+    },
+    {
+      "word": "販売",
+      "kana": "はんばい",
+      "meaning": "penjualan; kegiatan menjual",
+      "level": "N3",
+      "bab": 19
+    },
+    {
+      "word": "商売",
+      "kana": "しょうばい",
+      "meaning": "usaha; perdagangan",
+      "level": "N3",
+      "bab": 19
+    },
+    {
+      "word": "管理",
+      "kana": "かんり",
+      "meaning": "pengelolaan; pengendalian",
+      "level": "N3",
+      "bab": 19
+    },
+    {
+      "word": "請求",
+      "kana": "せいきゅう",
+      "meaning": "tagihan; penagihan atau permintaan pembayaran",
+      "level": "N3",
+      "bab": 22
+    },
+    {
+      "word": "記録",
+      "kana": "きろく",
+      "meaning": "catatan; rekaman; pencatatan",
+      "level": "N3",
+      "bab": 23
+    },
+    {
+      "word": "保存",
+      "kana": "ほぞん",
+      "meaning": "penyimpanan; tindakan menyimpan data",
+      "level": "N3",
+      "bab": 23
+    },
+    {
+      "word": "演奏",
+      "kana": "えんそう",
+      "meaning": "pertunjukan musik; permainan alat musik",
+      "level": "N3",
+      "bab": 24
+    },
+    {
+      "word": "演技",
+      "kana": "えんぎ",
+      "meaning": "akting; seni peran",
+      "level": "N3",
+      "bab": 24
+    },
+    {
+      "word": "優勝",
+      "kana": "ゆうしょう",
+      "meaning": "juara; kemenangan dalam kejuaraan",
+      "level": "N3",
+      "bab": 24
+    },
+    {
+      "word": "建築士",
+      "kana": "けんちくし",
+      "meaning": "arsitek berlisensi di Jepang",
+      "level": "N3",
+      "bab": 26
+    },
+    {
+      "word": "管理会社",
+      "kana": "かんりがいしゃ",
+      "meaning": "perusahaan pengelola properti atau gedung",
+      "level": "N3",
+      "bab": 26
+    },
+    {
+      "word": "水漏れ",
+      "kana": "みずもれ",
+      "meaning": "kebocoran air",
+      "level": "N3",
+      "bab": 26
+    },
+    {
+      "word": "倒壊する",
+      "kana": "とうかいする",
+      "meaning": "runtuh atau roboh (bangunan atau struktur)",
+      "level": "N3",
+      "bab": 26
+    },
+    {
+      "word": "研究費",
+      "kana": "けんきゅうひ",
+      "meaning": "dana penelitian; anggaran penelitian",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "研究機関",
+      "kana": "けんきゅうきかん",
+      "meaning": "lembaga penelitian",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "アンケート",
+      "kana": "アンケート",
+      "meaning": "kuesioner; angket",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "参考文献",
+      "kana": "さんこうぶんけん",
+      "meaning": "referensi; daftar pustaka",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "試料",
+      "kana": "しりょう",
+      "meaning": "sampel penelitian; bahan uji",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "観測",
+      "kana": "かんそく",
+      "meaning": "pengamatan atau observasi terukur",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "推移",
+      "kana": "すいい",
+      "meaning": "perubahan atau perkembangan dari waktu ke waktu",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "考察",
+      "kana": "こうさつ",
+      "meaning": "pembahasan; penafsiran hasil",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "成果",
+      "kana": "せいか",
+      "meaning": "hasil; pencapaian",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "再現性",
+      "kana": "さいげんせい",
+      "meaning": "keterulangan; kemampuan memperoleh hasil yang konsisten",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "解明する",
+      "kana": "かいめいする",
+      "meaning": "mengungkap; menjelaskan sampai jelas",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "精度",
+      "kana": "せいど",
+      "meaning": "tingkat ketelitian; akurasi",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "手法",
+      "kana": "しゅほう",
+      "meaning": "metode; pendekatan atau teknik",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "検証する",
+      "kana": "けんしょうする",
+      "meaning": "memverifikasi; menguji kebenaran berdasarkan bukti",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "要因",
+      "kana": "よういん",
+      "meaning": "faktor penyebab; unsur yang memengaruhi hasil",
+      "level": "N3",
+      "bab": 27
+    },
+    {
+      "word": "環境破壊",
+      "kana": "かんきょうはかい",
+      "meaning": "kerusakan lingkungan",
+      "level": "N3",
+      "bab": 28
+    },
+    {
+      "word": "生態系",
+      "kana": "せいたいけい",
+      "meaning": "ekosistem",
+      "level": "N3",
+      "bab": 28
+    },
+    {
+      "word": "省エネルギー",
+      "kana": "しょうエネルギー",
+      "meaning": "penghematan energi",
+      "level": "N3",
+      "bab": 28
+    },
+    {
+      "word": "土砂崩れ",
+      "kana": "どしゃくずれ",
+      "meaning": "tanah longsor",
+      "level": "N3",
+      "bab": 28
+    },
+    {
+      "word": "被災者",
+      "kana": "ひさいしゃ",
+      "meaning": "orang yang terdampak bencana; korban bencana",
+      "level": "N3",
+      "bab": 28
+    },
+    {
+      "word": "再生可能エネルギー",
+      "kana": "さいせいかのうエネルギー",
+      "meaning": "energi terbarukan",
+      "level": "N3",
+      "bab": 28
+    },
+    {
+      "word": "節水する",
+      "kana": "せっすいする",
+      "meaning": "menghemat penggunaan air",
+      "level": "N3",
+      "bab": 28
+    },
+    {
+      "word": "再資源化する",
+      "kana": "さいしげんかする",
+      "meaning": "mengolah kembali menjadi sumber daya",
+      "level": "N3",
+      "bab": 28
+    },
+    {
+      "word": "違反",
+      "kana": "いはん",
+      "meaning": "pelanggaran; tindakan yang melanggar aturan",
+      "level": "N3",
+      "bab": 29
+    },
+    {
+      "word": "犯人",
+      "kana": "はんにん",
+      "meaning": "pelaku kejahatan; orang yang melakukan tindak pidana",
+      "level": "N3",
+      "bab": 29
+    },
+    {
+      "word": "罪",
+      "kana": "つみ",
+      "meaning": "kejahatan; kesalahan; perbuatan yang melanggar aturan",
+      "level": "N3",
+      "bab": 29
+    },
+    {
+      "word": "出版",
+      "kana": "しゅっぱん",
+      "meaning": "penerbitan; publikasi",
+      "level": "N3",
+      "bab": 30
+    },
+    {
+      "word": "掲示",
+      "kana": "けいじ",
+      "meaning": "pengumuman atau pemberitahuan yang dipasang; papan pengumuman",
+      "level": "N3",
+      "bab": 30
+    },
+    {
+      "word": "渋滞",
+      "kana": "じゅうたい",
+      "meaning": "kemacetan lalu lintas",
+      "level": "N3",
+      "bab": 32
+    },
+    {
+      "word": "労働",
+      "kana": "ろうどう",
+      "meaning": "tenaga kerja; pekerjaan; kegiatan bekerja",
+      "level": "N3",
+      "bab": 35
+    },
+    {
+      "word": "観光",
+      "kana": "かんこう",
+      "meaning": "wisata; kegiatan berwisata",
+      "level": "N3",
+      "bab": 36
+    },
+    {
+      "word": "宿泊",
+      "kana": "しゅくはく",
+      "meaning": "penginapan; kegiatan bermalam",
+      "level": "N3",
+      "bab": 36
+    },
+    {
+      "word": "滞在",
+      "kana": "たいざい",
+      "meaning": "masa tinggal; tinggal sementara",
+      "level": "N3",
+      "bab": 36
+    },
+    {
+      "word": "食材",
+      "kana": "しょくざい",
+      "meaning": "bahan pangan atau bahan untuk memasak",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "調味料",
+      "kana": "ちょうみりょう",
+      "meaning": "bumbu atau bahan penyedap untuk memberi rasa",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "香辛料",
+      "kana": "こうしんりょう",
+      "meaning": "rempah atau bumbu beraroma kuat, seperti lada dan jintan",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "薬味",
+      "kana": "やくみ",
+      "meaning": "pelengkap atau bumbu tambahan yang disajikan sedikit untuk menambah aroma dan rasa",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "産地",
+      "kana": "さんち",
+      "meaning": "daerah asal atau tempat suatu bahan pangan diproduksi",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "国産",
+      "kana": "こくさん",
+      "meaning": "produk yang dihasilkan di dalam negeri; produksi lokal",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "輸入品",
+      "kana": "ゆにゅうひん",
+      "meaning": "barang impor; dalam konteks ini, produk pangan dari luar negeri",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "加工食品",
+      "kana": "かこうしょくひん",
+      "meaning": "makanan yang telah melalui proses pengolahan",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "冷凍食品",
+      "kana": "れいとうしょくひん",
+      "meaning": "makanan beku yang disimpan dalam keadaan beku",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "生鮮食品",
+      "kana": "せいせんしょくひん",
+      "meaning": "bahan pangan segar yang umumnya tidak banyak diolah",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "食品添加物",
+      "kana": "しょくひんてんかぶつ",
+      "meaning": "bahan tambahan pangan yang digunakan untuk tujuan tertentu",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "保存料",
+      "kana": "ほぞんりょう",
+      "meaning": "bahan pengawet makanan",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "賞味期限",
+      "kana": "しょうみきげん",
+      "meaning": "tanggal baik dikonsumsi; batas waktu kualitas makanan diperkirakan tetap terjaga",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "消費期限",
+      "kana": "しょうひきげん",
+      "meaning": "batas waktu konsumsi untuk makanan yang cepat mengalami penurunan kualitas",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "食品表示",
+      "kana": "しょくひんひょうじ",
+      "meaning": "informasi atau keterangan yang dicantumkan pada label makanan",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "栄養素",
+      "kana": "えいようそ",
+      "meaning": "zat gizi atau unsur nutrisi yang terkandung dalam makanan",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "炭水化物",
+      "kana": "たんすいかぶつ",
+      "meaning": "karbohidrat",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "たんぱく質",
+      "kana": "たんぱくしつ",
+      "meaning": "protein",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "脂質",
+      "kana": "ししつ",
+      "meaning": "lemak atau zat lemak dalam makanan",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "食物繊維",
+      "kana": "しょくもつせんい",
+      "meaning": "serat pangan",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "調理する",
+      "kana": "ちょうりする",
+      "meaning": "mengolah atau memasak bahan makanan",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "下ごしらえ",
+      "kana": "したごしらえ",
+      "meaning": "persiapan awal bahan makanan sebelum dimasak",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "味付けする",
+      "kana": "あじつけする",
+      "meaning": "membumbui atau memberi rasa pada makanan",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "煮込む",
+      "kana": "にこむ",
+      "meaning": "memasak perlahan dalam cairan hingga bahan matang dan bumbu meresap",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "炒める",
+      "kana": "いためる",
+      "meaning": "menumis atau menggoreng bahan dengan sedikit minyak sambil diaduk",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "蒸す",
+      "kana": "むす",
+      "meaning": "mengukus",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "揚げる",
+      "kana": "あげる",
+      "meaning": "menggoreng dengan minyak banyak",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "盛り付ける",
+      "kana": "もりつける",
+      "meaning": "menata atau menyajikan makanan di piring",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "調理器具",
+      "kana": "ちょうりきぐ",
+      "meaning": "peralatan atau perkakas memasak",
+      "level": "N3",
+      "bab": 37
+    },
+    {
+      "word": "厨房",
+      "kana": "ちゅうぼう",
+      "meaning": "dapur tempat makanan disiapkan, terutama di restoran",
+      "level": "N3",
+      "bab": 37
     }
   ]
 }
