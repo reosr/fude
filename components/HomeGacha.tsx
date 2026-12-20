@@ -9,7 +9,8 @@ import {
   type ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
-import { Coins, FastForward, Volume2 } from "lucide-react";
+import { Coins, FastForward } from "lucide-react";
+import { useAdminAccess } from "./AdminAccessProvider";
 import RankFrame from "./RankFrame";
 import XpScrollArt from "./XpScrollArt";
 import GachaFxCanvas from "./GachaFxCanvas";
@@ -32,10 +33,6 @@ import {
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
 
 type Phase = "idle" | "charging" | "reveal" | "summary";
-
-// Saklar Mode simulasi di UI hanya muncul di build development (localhost).
-// Di production, mode ini tetap bisa dinyalakan lewat ?devgacha=1.
-const SHOW_DEV_TOGGLE = process.env.NODE_ENV !== "production";
 
 const PULL_COUNTS = [1, 10] as const;
 type PullCount = (typeof PULL_COUNTS)[number];
@@ -391,7 +388,7 @@ function useModalLock(active: boolean) {
   }, [active]);
 }
 
-/** Saklar kecil untuk opsi "Lewati animasi" dan "Suara". */
+/** Saklar kecil untuk opsi "Lewati animasi". */
 function OptionSwitch({
   checked,
   onChange,
@@ -429,6 +426,7 @@ function OptionSwitch({
 }
 
 export default function HomeGacha() {
+  const { isAdmin } = useAdminAccess();
   const [tokens, setTokens] = useState(0);
   const [phase, setPhase] = useState<Phase>("idle");
   // `queue` = urutan hadiah yang ditampilkan satu per satu, `revealIndex` = hadiah yang sedang tampil.
@@ -438,38 +436,19 @@ export default function HomeGacha() {
   const reward: GachaReward | null = queue[revealIndex] ?? null;
   const [rewards, setRewards] = useState<GachaReward[]>([]);
   const [ready, setReady] = useState(false);
-  // Mode simulasi: roll gratis dan XP tidak diberikan. Aktif lewat ?devgacha=1
-  // (tersimpan di localStorage) dan dimatikan lewat ?devgacha=0.
-  const [devMode, setDevMode] = useState(false);
   // Klik layar saat reveal: animasi item utama dilompati ke keadaan akhir.
   const [fastReveal, setFastReveal] = useState(false);
   // Kartu yang sedang dipilih di galeri ringkasan (interaktif).
   const [summaryPick, setSummaryPick] = useState(0);
   // Centang "Lewati animasi": roll langsung menampilkan hasil, tanpa charging dan reveal.
   const [skipAll, setSkipAll] = useState(false);
-  // Suara prosedural (taiko, koto, lonceng). Default mati, pilihan disimpan.
-  const [sfxOn, setSfxOn] = useState(false);
 
   const anchorRef = useRef<HTMLDivElement>(null);
   const rewardsRef = useRef<GachaReward[]>([]);
   const rollIdRef = useRef("");
   const burstedRef = useRef(false);
-  const devModeRef = useRef(false);
 
   useModalLock(phase !== "idle");
-
-  useEffect(() => {
-    try {
-      const param = new URLSearchParams(window.location.search).get("devgacha");
-      if (param === "1") localStorage.setItem("fude_dev_gacha", "1");
-      if (param === "0") localStorage.removeItem("fude_dev_gacha");
-      const enabled = localStorage.getItem("fude_dev_gacha") === "1";
-      devModeRef.current = enabled;
-      setDevMode(enabled);
-    } catch {
-      // Penyimpanan browser tidak tersedia: tetap mode normal.
-    }
-  }, []);
 
   // Pemberitahuan di dalam kartu (menggantikan window.alert), hilang sendiri setelah beberapa detik.
   const [notice, setNotice] = useState<{ id: number; text: string } | null>(null);
@@ -478,18 +457,6 @@ export default function HomeGacha() {
     const timeout = window.setTimeout(() => setNotice(null), 5000);
     return () => window.clearTimeout(timeout);
   }, [notice]);
-
-  const toggleDevMode = (enabled: boolean) => {
-    devModeRef.current = enabled;
-    setDevMode(enabled);
-    setNotice(null);
-    try {
-      if (enabled) localStorage.setItem("fude_dev_gacha", "1");
-      else localStorage.removeItem("fude_dev_gacha");
-    } catch {
-      // Abaikan: pilihan tetap berlaku selama halaman terbuka.
-    }
-  };
 
   // Profil pemain, dipakai untuk mengisi tengah Aura Frame dengan foto profil.
   const [profile, setProfile] = useState<FudeProfile | null>(null);
@@ -534,9 +501,8 @@ export default function HomeGacha() {
   useEffect(() => {
     try {
       setSkipAll(localStorage.getItem("fude_gacha_skip_anim") === "1");
-      setSfxOn(localStorage.getItem("fude_gacha_sfx") === "1");
     } catch {
-      // Penyimpanan browser tidak tersedia: animasi tetap menyala, suara mati.
+      // Penyimpanan browser tidak tersedia: animasi tetap menyala.
     }
   }, []);
 
@@ -545,16 +511,6 @@ export default function HomeGacha() {
     try {
       if (checked) localStorage.setItem("fude_gacha_skip_anim", "1");
       else localStorage.removeItem("fude_gacha_skip_anim");
-    } catch {
-      // Abaikan: pilihan tetap berlaku selama halaman terbuka.
-    }
-  };
-
-  const toggleSfx = (checked: boolean) => {
-    setSfxOn(checked);
-    try {
-      if (checked) localStorage.setItem("fude_gacha_sfx", "1");
-      else localStorage.removeItem("fude_gacha_sfx");
     } catch {
       // Abaikan: pilihan tetap berlaku selama halaman terbuka.
     }
@@ -589,16 +545,13 @@ export default function HomeGacha() {
         ? crypto.randomUUID()
         : String(Date.now());
 
-    if (!devMode) {
+    // Admin memakai token tak terbatas: tidak ada pengecekan atau pemotongan token.
+    if (!isAdmin) {
       if (tokens < count) {
         // Pemberitahuan tampil di dalam kartu gacha, bukan prompt bawaan browser.
         setNotice({
           id: Date.now(),
-          text:
-            `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${tokens}). ` +
-            (SHOW_DEV_TOGGLE
-              ? "Selesaikan materi untuk mendapatkan token, atau nyalakan Mode simulasi untuk tes."
-              : "Selesaikan materi untuk mendapatkan token."),
+          text: `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${tokens}). Selesaikan materi untuk mendapatkan token.`,
         });
         return;
       }
@@ -640,12 +593,10 @@ export default function HomeGacha() {
     if (picked.length === 0) return false;
     burstedRef.current = true;
 
-    // Mode simulasi tidak memberi XP supaya saldo asli tidak terpengaruh.
-    // Bingkai tetap dibuka supaya hadiah bisa langsung dipakai.
     picked.forEach((item, index) => {
       if (item.kind === "frame") {
         markGachaFrameOwned(item.side, item.tier);
-      } else if (!devModeRef.current) {
+      } else {
         awardXpOnce(`gacha-xp-scroll:${item.size}:${rollIdRef.current}:${index}`, item.xp);
       }
     });
@@ -773,12 +724,11 @@ export default function HomeGacha() {
                 {summaryXp > 0 && (
                   <div className="self-stretch text-right">
                     <p className="text-[0.6rem] font-bold uppercase tracking-wider text-[#9A98C4]">
-                      {devMode ? "Total XP (simulasi)" : "Total XP"}
+                      Total XP
                     </p>
                     <p className="font-mincho text-xl font-black leading-tight" style={{ color: GOLD }}>
                       +{summaryXp}
                     </p>
-                    {devMode && <p className="text-[0.6rem] font-medium leading-tight text-[#9A98C4]">tidak diberikan</p>}
                   </div>
                 )}
 
@@ -892,7 +842,7 @@ export default function HomeGacha() {
                 chargeSeconds={chargeSecs}
                 onBurst={handleBurst}
                 revealNow={phase === "reveal"}
-                sfx={sfxOn}
+                sfx
               />
 
               <div className="gx-top absolute left-1/2 z-10 -translate-x-1/2 -translate-y-1/2">
@@ -983,11 +933,11 @@ export default function HomeGacha() {
             <HojinMini className="absolute inset-0 h-full w-full" />
             <div
               role="img"
-              aria-label={devMode ? "Token tak terbatas (mode simulasi)" : `Saldo ${tokens} token`}
+              aria-label={isAdmin ? "Token tak terbatas (admin)" : `Saldo ${tokens} token`}
               className="absolute inset-0 flex flex-col items-center justify-center"
             >
               <span className="font-mincho text-4xl font-black leading-none tabular-nums text-[#FFF1C9] sm:text-5xl" style={{ textShadow: `0 0 18px ${GOLD}88` }}>
-                {devMode ? "∞" : tokens}
+                {isAdmin ? "∞" : tokens}
               </span>
               <span className="mt-1 inline-flex items-center gap-1 text-[11px] font-bold text-[#B9B5E8]">
                 <Coins size={12} aria-hidden="true" /> token
@@ -1017,7 +967,7 @@ export default function HomeGacha() {
             <div className="mt-5 flex flex-wrap justify-center gap-3 sm:justify-start">
               {PULL_COUNTS.map((count) => {
                 const primary = count === 10;
-                const short = !devMode && tokens < count;
+                const short = !isAdmin && tokens < count;
                 return (
                   <button
                     key={count}
@@ -1036,7 +986,7 @@ export default function HomeGacha() {
                     }
                   >
                     <span className="text-base">{phase !== "idle" ? "Memanggil…" : `Panggil ${count}x`}</span>
-                    <span className="text-xs font-bold opacity-70">{count} token</span>
+                    <span className="text-xs font-bold opacity-70">{isAdmin ? "Gratis (admin)" : `${count} token`}</span>
                   </button>
                 );
               })}
@@ -1073,25 +1023,7 @@ export default function HomeGacha() {
               icon={<FastForward size={14} className={skipAll ? "fill-current" : ""} aria-hidden="true" />}
               label="Lewati animasi"
             />
-            <OptionSwitch checked={sfxOn} onChange={toggleSfx} disabled={phase !== "idle"} icon={<Volume2 size={14} aria-hidden="true" />} label="Suara" />
           </div>
-
-          {(SHOW_DEV_TOGGLE || devMode) && (
-            <button
-              type="button"
-              role="switch"
-              aria-checked={devMode}
-              onClick={() => toggleDevMode(!devMode)}
-              disabled={phase !== "idle"}
-              className={
-                "inline-flex items-center gap-2 rounded-md border px-2.5 py-1.5 text-[11px] font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 disabled:opacity-60 " +
-                (devMode ? "border-amber-400/60 bg-amber-400/10 text-amber-300" : "border-white/10 bg-white/[0.04] text-[#A5A3C9] hover:border-amber-400/40")
-              }
-            >
-              <span aria-hidden="true" className={"h-2 w-2 rounded-full " + (devMode ? "bg-amber-300 shadow-[0_0_8px_#FCD34D]" : "bg-white/25")} />
-              {devMode ? "Mode simulasi aktif: roll gratis, XP tidak diberikan, bingkai tetap terbuka" : "Mode simulasi mati (tes tanpa token)"}
-            </button>
-          )}
         </div>
       </section>
 
