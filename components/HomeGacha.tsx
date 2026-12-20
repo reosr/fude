@@ -302,7 +302,7 @@ const GACHA_CSS = `
   transition: scale .45s cubic-bezier(.2,.9,.3,1.25), opacity .28s ease-out;
 }
 .gx-medal-core {
-  background: radial-gradient(circle, rgba(255,247,220,0.98) 0%, rgba(240,201,106,0.8) 24%, rgba(155,140,255,0.42) 50%, rgba(18,17,16,0) 72%);
+  background: radial-gradient(circle, rgba(255,247,220,0.55) 0%, rgba(240,201,106,0.88) 36%, rgba(155,140,255,0.42) 56%, rgba(18,17,16,0) 74%);
   box-shadow: 0 0 46px 12px rgba(240,201,106,0.55), inset 0 0 26px rgba(255,240,200,0.65);
   opacity: 0;
   scale: .3;
