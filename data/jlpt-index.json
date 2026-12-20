@@ -61,7 +61,18 @@
   },
   {
     "level": "N3",
-    "sets": []
+    "sets": [
+      {
+        "id": "n3-set-1",
+        "title": "Latihan JLPT N3 – Set Latihan 1",
+        "sectionCounts": {
+          "vocab": 9,
+          "grammar": 6,
+          "reading": 2,
+          "listening": 0
+        }
+      }
+    ]
   },
   {
     "level": "N2",
