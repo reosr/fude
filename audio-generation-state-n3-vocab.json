@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T15:02:34+00:00",
+  "updated_at": "2026-12-21T15:03:46+00:00",
   "items": {
     "jlpt-n3-vocab:openjlpt-c3b1f16454": {
       "fingerprint": "81e15ed2980890c30e07eff639d6d0574cdee3f9467fc640c434c8e3d9dbc040",
@@ -21384,6 +21384,78 @@
         }
       ],
       "generated_at": "2026-12-21T15:02:34+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-n3-vocab:openjlpt-99dc3e9d67": {
+      "fingerprint": "74d78f10ba4ae804e50bfd0a8c7a9799b05191f2008235d3d5caea16608d86a9",
+      "output": "audio/jlpt-n3-vocab/openjlpt-99dc3e9d67.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.508,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "じむ",
+          "take": 1,
+          "tts_text": "じむ。",
+          "synthesis_duration_seconds": 0.33,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 0.56,
+            "output_duration_seconds": 0.508,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-21T15:03:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-n3-vocab:openjlpt-bab0ffb17a": {
+      "fingerprint": "a5abe5e88c583e095052715645f45b0df853fb2ab2acb702539280ba2c451ec2",
+      "output": "audio/jlpt-n3-vocab/openjlpt-bab0ffb17a.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.6,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "しめす",
+          "take": 1,
+          "tts_text": "しめす。",
+          "synthesis_duration_seconds": 0.44,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 0.6,
+            "output_duration_seconds": 0.6,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-21T15:03:46+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
