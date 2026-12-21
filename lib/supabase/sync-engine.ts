@@ -212,6 +212,7 @@ async function performSync(
   const local = getLocalFudeSnapshot();
 
   const merged = mergeFudeData(local, cloud, pending);
+  console.log("PERFORMSYNC local=", JSON.stringify({xp:local.totalXp,base:local.xpBase,events:local.xpEvents.length,serverActive: (typeof window!=='undefined')}), "cloud=", JSON.stringify(cloud.progress), "merged=", JSON.stringify({xp:merged.totalXp,base:merged.xpBase,events:merged.xpEvents.length}));
 
   // Terapkan hasil merge secara sinkron.
   applyMergedDataToLocal(merged);
