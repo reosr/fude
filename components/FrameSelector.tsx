@@ -230,7 +230,7 @@ export default function FrameSelector({ level }: { level: number }) {
             ["light", "光", "Cahaya"],
             ["dark", "闇", "Gelap"],
             ["cute", "萌", "Cute"],
-            ["cyber", "電脳", "Cyber"],
+            ["cyber", "∞", "Kosmik"],
             ["ice", "風", "Angin"],
           ] as [RankSide, string, string][]
         ).map(([id, kanji, label]) => (
@@ -468,7 +468,7 @@ export default function FrameSelector({ level }: { level: number }) {
           ? viewChoice === "auto"
             ? "Otomatis: aura mengikuti level EXP Hadiah tertinggimu. Pilih bingkai untuk memakainya."
             : "Aura dipasang manual. Pilih Otomatis untuk kembali mengikuti rank."
-          : "Aura Gelap, Cute, Cyber, dan Angin hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
+          : "Aura Gelap, Cute, Kosmik, dan Angin hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
       </p>
 
       {previewItem &&

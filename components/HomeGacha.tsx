@@ -146,7 +146,7 @@ function RewardArt({
 /** Teks keterangan hadiah: bintang, rarity, nama, dan jenis. Tanpa kartu, langsung di atas latar. */
 function rewardSubtitle(reward: GachaReward): string {
   return reward.kind === "frame"
-    ? `Bingkai ${reward.side === "dark" ? "Gelap" : reward.side === "cute" ? "Cute" : reward.side === "cyber" ? "Cyber" : "Angin"}`
+    ? `Bingkai ${reward.side === "dark" ? "Gelap" : reward.side === "cute" ? "Cute" : reward.side === "cyber" ? "Kosmik" : "Angin"}`
     : `XP Scroll ${reward.size === "small" ? "Kecil" : reward.size === "medium" ? "Sedang" : "Besar"}`;
 }
 
