@@ -258,7 +258,7 @@ export function buildGachaRewardPool(): GachaReward[] {
   for (const side of ["dark", "cute", "cyber", "ice"] as const) {
     // Mulai dari tier 1: tier 0 belum punya aura, jadi tidak diikutkan dalam gacha.
     for (let tier = 1; tier < RANKS.length; tier++) {
-      const name = getGachaFrameMeta(side, tier)?.name || `Bingkai ${side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Siber" : "Angin"} ${tier + 1}`;
+      const name = getGachaFrameMeta(side, tier)?.name || `Bingkai ${side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyberpunk" : "Angin"} ${tier + 1}`;
       frames.push({
         kind: "frame",
         id: `frame:${side}:${tier}`,

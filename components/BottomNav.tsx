@@ -212,7 +212,7 @@ const SIDE_OPTIONS: { id: RankSide; label: string; kanji: string; icon: LucideIc
   { id: "light", label: "Cahaya", kanji: "光", icon: Sun },
   { id: "dark", label: "Gelap", kanji: "闇", icon: Moon },
   { id: "cute", label: "Cute", kanji: "萌", icon: Heart },
-  { id: "cyber", label: "Siber", kanji: "電脳", icon: Cpu },
+  { id: "cyber", label: "Cyberpunk", kanji: "電脳", icon: Cpu },
   { id: "ice", label: "Angin", kanji: "風", icon: Wind },
 ];
 
@@ -563,7 +563,7 @@ export default function BottomNav() {
 
   const profileLabel = `${profile.name} · LV. ${levelInfo.level}`;
   const SideIcon = side === "dark" ? Moon : side === "cute" ? Heart : side === "cyber" ? Cpu : side === "ice" ? Wind : Sun;
-  const sideName = side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Siber" : side === "ice" ? "Angin" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin";
+  const sideName = side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Cyberpunk" : side === "ice" ? "Angin" : variant === "aura" ? "Cahaya · Aura" : "Cahaya · Cincin";
   const sideLabel = `Bingkai: ${sideName}`;
   const rankTier = getRankTier(levelInfo.level);
 
@@ -900,7 +900,7 @@ export default function BottomNav() {
           </button>
           <button
             type="button"
-            aria-label={`Bingkai (${side === "dark" ? "gelap" : side === "cute" ? "cute" : side === "cyber" ? "siber" : side === "ice" ? "es" : "cahaya"})`}
+            aria-label={`Bingkai (${side === "dark" ? "gelap" : side === "cute" ? "cute" : side === "cyber" ? "cyberpunk" : side === "ice" ? "es" : "cahaya"})`}
             onPointerEnter={showTip(sideLabel)}
             onPointerLeave={hideTip}
             aria-expanded={panel === "side"}
