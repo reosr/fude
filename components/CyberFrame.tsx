@@ -142,7 +142,7 @@ const CYBER_FRAME_CSS = `
 @keyframes ki-blink { 0%, 46%, 100% { opacity: 1; } 50%, 92% { opacity: 0.15; } }
 @keyframes ki-float { 0%, 100% { transform: translateY(-6%); } 50% { transform: translateY(7%); } }
 @keyframes ki-sway { 0%, 100% { transform: rotate(calc(var(--a) - 2.6deg)); } 50% { transform: rotate(calc(var(--a) + 2.6deg)); } }
-@keyframes ki-coil { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+@keyframes ki-coil { 0%, 100% { transform: rotate(-6deg) scale(0.98); } 50% { transform: rotate(6deg) scale(1.025); } }
 @keyframes ki-hue { to { filter: hue-rotate(360deg); } }
 @keyframes ki-scan { 0% { transform: translateY(-130%); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateY(420%); opacity: 0; } }
 @keyframes ki-sweep { to { transform: rotate(360deg); } }
@@ -227,7 +227,7 @@ function KiTicks({ c1, c2, count }: { c1: string; c2: string; count: number }) {
     return <line key={i} x1={x1.toFixed(2)} y1={y1.toFixed(2)} x2={x2.toFixed(2)} y2={y2.toFixed(2)} stroke={`rgb(${long ? c1 : c2})`} strokeWidth={long ? 0.95 : 0.45} opacity={long ? 0.95 : 0.62} />;
   });
   return (
-    <svg viewBox="0 0 100 100" className="ki-spin ki-rev ki-react pointer-events-none absolute inset-[-14%] h-[128%] w-[128%]" style={{ animationDuration: "88s" }} aria-hidden="true">
+    <svg viewBox="0 0 100 100" className="ki-spin ki-rev ki-react pointer-events-none absolute inset-[-14%] h-[128%] w-[128%]" style={{ animationDuration: "42s" }} aria-hidden="true">
       {lines}
     </svg>
   );
@@ -244,12 +244,12 @@ function KiIris({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; lev
   return (
     <div aria-hidden="true" className="pointer-events-none absolute inset-[-13%] h-[126%] w-[126%]">
       <svg viewBox="0 0 100 100" className="h-full w-full overflow-visible ki-react" style={{ filter: `drop-shadow(0 0 3px rgba(${c1},0.55))` }}>
-        <g className="ki-spin ki-rev" style={{ animationDuration: "34s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
+        <g className="ki-spin ki-rev" style={{ animationDuration: "20s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
           <circle cx="50" cy="50" r="48" fill="none" stroke={`rgba(${c2},0.55)`} strokeWidth="0.55" strokeDasharray="2 3.2" />
           <circle cx="50" cy="50" r="45.2" fill="none" stroke={`rgba(${c1},0.55)`} strokeWidth="0.5" strokeDasharray="14 6 2.5 6" />
           {level >= 2 && <circle cx="50" cy="50" r="50.4" fill="none" stroke={`rgba(${c3},0.65)`} strokeWidth="1.1" strokeDasharray="20 26 3 18" style={{ filter: `drop-shadow(0 0 2px rgb(${c3}))` }} />}
         </g>
-        <g className="ki-spin" style={{ animationDuration: "72s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
+        <g className="ki-spin" style={{ animationDuration: "32s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
           {blades}
           <circle cx="50" cy="50" r="43.8" fill="none" stroke={`rgba(${c3},0.48)`} strokeWidth="0.45" />
         </g>
@@ -311,8 +311,8 @@ function KiRays({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; lev
       <div
         className="ki-spin ki-react absolute inset-0"
         style={{
-          animationDuration: "48s",
-          background: `repeating-conic-gradient(from 0deg, rgba(${c3},0.2) 0deg 1.5deg, transparent 1.8deg 10deg, rgba(${c1},0.16) 11.5deg 12.8deg, transparent 13.2deg 22deg)`,
+          animationDuration: "26s",
+          background: `repeating-conic-gradient(from 0deg, rgba(${c3},0.17) 0deg 1.5deg, transparent 1.8deg 10deg, rgba(${c1},0.13) 11.5deg 12.8deg, transparent 13.2deg 22deg)`,
           WebkitMaskImage: mask,
           maskImage: mask,
           filter: "blur(0.4px)",
@@ -323,8 +323,8 @@ function KiRays({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; lev
         <div
           className="ki-spin ki-rev ki-react absolute inset-0"
           style={{
-            animationDuration: "74s",
-            background: `repeating-conic-gradient(from 8deg, rgba(${c2},0.18) 0deg 1deg, transparent 1.3deg 8deg, rgba(${c3},0.16) 9deg 10deg, transparent 10.4deg 18deg)`,
+            animationDuration: "38s",
+            background: `repeating-conic-gradient(from 8deg, rgba(${c2},0.16) 0deg 1deg, transparent 1.3deg 8deg, rgba(${c3},0.14) 9deg 10deg, transparent 10.4deg 18deg)`,
             WebkitMaskImage: mask,
             maskImage: mask,
             filter: "blur(0.5px)",
@@ -454,14 +454,14 @@ function KiDragon({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; l
   const configs =
     level === 3
       ? [
-          { start: 52, span: 172, dir: 1, rBase: 39.5, amp: 2.2, seed: 1 },
-          { start: 128, span: 172, dir: -1, rBase: 38.5, amp: 2.0, seed: 2 },
+          { start: 232, span: 168, dir: 1, rBase: 39.5, amp: 2.4, seed: 1 },
+          { start: 308, span: 168, dir: -1, rBase: 38.5, amp: 2.2, seed: 2 },
         ]
-      : [{ start: 46, span: 208, dir: 1, rBase: 39.5, amp: 2.4, seed: 1 }];
+      : [{ start: 232, span: 206, dir: 1, rBase: 39.5, amp: 2.6, seed: 1 }];
   return (
     <div aria-hidden="true" className="pointer-events-none absolute" style={{ inset: "-34%" }}>
-      <div className="ki-coil ki-react absolute inset-0" style={{ animationDuration: level === 3 ? "9s" : "12s" }}>
-        <svg viewBox="0 0 100 100" className="h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 3px rgba(${c1},0.55))` }}>
+      <div className="ki-coil ki-react absolute inset-0" style={{ animationDuration: level === 3 ? "6s" : "8.5s" }}>
+        <svg viewBox="0 0 100 100" className="h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 3px rgba(${c1},0.5))` }}>
           <defs>
             <linearGradient id={`dg-${uid}`} x1="0" x2="1" y1="0" y2="1">
               <stop offset="0" stopColor={`rgb(${c2})`} />
@@ -491,27 +491,28 @@ function KiDragon({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; l
                 const ox = (p[0] - 50) / 50;
                 const oy = (p[1] - 50) / 50;
                 const ol = Math.hypot(ox, oy) || 1;
-                const len = 2.2 + 1.4 * hsh(i + cfg.start);
-                const x1 = p[0] - ux * 1.25;
-                const y1 = p[1] - uy * 1.25;
-                const x2 = p[0] + ux * 1.25;
-                const y2 = p[1] + uy * 1.25;
+                const len = 2.6 + 1.5 * hsh(i + cfg.start);
+                const x1 = p[0] - ux * 1.3;
+                const y1 = p[1] - uy * 1.3;
+                const x2 = p[0] + ux * 1.3;
+                const y2 = p[1] + uy * 1.3;
                 const x3 = p[0] + (ox / ol) * len;
                 const y3 = p[1] + (oy / ol) * len;
-                return <polygon key={`${cfg.seed}-${i}`} points={`${x1.toFixed(2)},${y1.toFixed(2)} ${x2.toFixed(2)},${y2.toFixed(2)} ${x3.toFixed(2)},${y3.toFixed(2)}`} fill={`rgba(${c3},0.32)`} stroke={`rgb(${c3})`} strokeWidth="0.28" />;
+                return <polygon key={`${cfg.seed}-${i}`} points={`${x1.toFixed(2)},${y1.toFixed(2)} ${x2.toFixed(2)},${y2.toFixed(2)} ${x3.toFixed(2)},${y3.toFixed(2)}`} fill={`rgba(${c3},0.4)`} stroke={`rgb(${c3})`} strokeWidth="0.3" />;
               })
               .filter(Boolean);
             return (
               <g key={cfg.seed}>
                 {fins}
-                <path d={body} fill="none" stroke="#04070f" strokeWidth="5.6" strokeLinecap="round" opacity="0.88" />
-                <path d={segA} fill="none" stroke={`url(#dg-${uid})`} strokeWidth="3.2" strokeLinecap="round" />
-                <path d={segB} fill="none" stroke={`url(#dg-${uid})`} strokeWidth="2.2" strokeLinecap="round" />
-                <path d={segC} fill="none" stroke={`rgb(${c2})`} strokeWidth="1.25" strokeLinecap="round" />
-                <path d={segA} fill="none" stroke="#fff8e0" strokeWidth="0.4" opacity="0.7" strokeDasharray="1.2 2" />
-                <path d={body} fill="none" stroke={`rgb(${c3})`} strokeWidth="0.75" strokeDasharray="1.4 2.4" className="ki-dash2" />
+                <path d={body} fill="none" stroke="#04070f" strokeWidth="4.6" strokeLinecap="round" opacity="0.62" />
+                <path d={body} fill="none" stroke={`rgba(${c1},0.35)`} strokeWidth="4.2" strokeLinecap="round" strokeDasharray="0.6 3.2" className="ki-dash" />
+                <path d={segA} fill="none" stroke={`url(#dg-${uid})`} strokeWidth="3.6" strokeLinecap="round" />
+                <path d={segB} fill="none" stroke={`url(#dg-${uid})`} strokeWidth="2.5" strokeLinecap="round" />
+                <path d={segC} fill="none" stroke={`rgb(${c2})`} strokeWidth="1.4" strokeLinecap="round" />
+                <path d={segA} fill="none" stroke="#fff3cc" strokeWidth="0.5" opacity="0.72" strokeDasharray="1.1 2.1" />
+                <path d={body} fill="none" stroke={`rgb(${c3})`} strokeWidth="0.8" strokeDasharray="1.4 2.4" className="ki-dash2" />
                 {/* Kepala naga */}
-                <g transform={`translate(${head[0].toFixed(2)} ${head[1].toFixed(2)}) rotate(${headDeg.toFixed(1)})`} style={{ filter: `drop-shadow(0 0 2px rgb(${c1}))` }}>
+                <g transform={`translate(${head[0].toFixed(2)} ${head[1].toFixed(2)}) rotate(${headDeg.toFixed(1)}) scale(1.18)`} style={{ filter: `drop-shadow(0 0 2px rgb(${c1}))` }}>
                   {/* tanduk bercabang */}
                   <path d="M-2.4 -2.6 C-4.6 -5.4 -7.2 -6.2 -9.6 -7 M-5.4 -5.6 C-5.8 -7.2 -6.6 -8.2 -7.6 -9" fill="none" stroke={`rgb(${c3})`} strokeWidth="0.7" strokeLinecap="round" />
                   <path d="M-2.4 2.6 C-4.6 5.4 -7.2 6.2 -9.6 7 M-5.4 5.6 C-5.8 7.2 -6.6 8.2 -7.6 9" fill="none" stroke={`rgb(${c3})`} strokeWidth="0.7" strokeLinecap="round" />
@@ -542,7 +543,7 @@ function KiMagatama({ c1, c2, c3, count }: { c1: string; c2: string; c3: string;
   return (
     <div aria-hidden="true" className="ki-react pointer-events-none absolute inset-[-12%]">
       {Array.from({ length: count }, (_, i) => {
-        const dur = 9 + (i % 3) * 2.6 + i * 0.9;
+        const dur = 5.5 + (i % 3) * 1.7 + i * 0.55;
         const rev = i % 2 === 1;
         const col = i % 3 === 0 ? c3 : i % 3 === 1 ? c1 : c2;
         return (
@@ -722,7 +723,7 @@ function KiFinPair({ c1, c2, c3, level, lower }: { c1: string; c2: string; c3: s
             height: `${height}%`,
             transform: mirror ? "scaleX(-1)" : undefined,
             ["--a" as string]: mirror ? "1.6deg" : "-1.6deg",
-            animation: `ki-sway ${5.8 + level * 0.5}s ease-in-out infinite`,
+            animation: `ki-sway ${4.4 + level * 0.4}s ease-in-out infinite`,
           }}
         >
           {wing}
@@ -774,12 +775,12 @@ function KiArcs({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; lev
   return (
     <div aria-hidden="true" className="ki-react pointer-events-none absolute" style={{ inset: "-22%" }}>
       <svg viewBox="0 0 100 100" className="h-full w-full overflow-visible">
-        <g className="ki-spin" style={{ animationDuration: "58s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
+        <g className="ki-spin" style={{ animationDuration: "30s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
           <circle cx="50" cy="50" r="46" fill="none" stroke={`rgba(${c2},0.5)`} strokeWidth="0.7" strokeDasharray="26 12 4 12" />
           <circle cx="50" cy="50" r="42" fill="none" stroke={`rgba(${c1},0.28)`} strokeWidth="0.35" strokeDasharray="1.5 5" />
           {level >= 2 && <circle cx="50" cy="50" r="49" fill="none" stroke={`rgba(${c3},0.45)`} strokeWidth="0.45" strokeDasharray="3 7" />}
         </g>
-        <g className="ki-spin ki-rev" style={{ animationDuration: "80s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
+        <g className="ki-spin ki-rev" style={{ animationDuration: "42s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
           <circle cx="50" cy="50" r="39.5" fill="none" stroke={`rgba(${c3},0.42)`} strokeWidth="0.5" strokeDasharray="10 18 2 18" style={{ filter: `drop-shadow(0 0 2px rgb(${c3}))` }} />
           {[0, 120, 240].map((deg) => (
             <g key={deg} transform={`rotate(${deg} 50 50)`}>
@@ -904,6 +905,14 @@ export function CyberFrame({
         </div>
       )}
 
+      {/* Ledakan OVERDRIVE di atas aura WebGL, mengikuti --cp-surge */}
+      {look.aura > 0 && !compact && (
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <span className="ki-burst" />
+          <span className="ki-burst-ring" />
+        </div>
+      )}
+
       {/* Halo sinar surgawi di belakang segalanya */}
       {!compact && look.bloom > 0 && <KiRays c1={c1} c2={c2} c3={c3} level={look.bloom as 1 | 2} />}
 
@@ -922,8 +931,8 @@ export function CyberFrame({
           <KiTicks c1={c1} c2={c2} count={look.ticks} />
           {look.kanji > 0 && !compact && (
             <>
-              <KiKanjiRing c1={c1} c2={c2} c3={c3} count={Math.min(look.kanji, 12)} pad={14} seconds={64} reverse={false} gold={false} compact={compact} />
-              {look.rarity >= 3 && <KiKanjiRing c1={c2} c2={c1} c3={c3} count={16} pad={22} seconds={92} reverse gold compact={compact} />}
+              <KiKanjiRing c1={c1} c2={c2} c3={c3} count={Math.min(look.kanji, 12)} pad={14} seconds={30} reverse={false} gold={false} compact={compact} />
+              {look.rarity >= 3 && <KiKanjiRing c1={c2} c2={c1} c3={c3} count={16} pad={22} seconds={44} reverse gold compact={compact} />}
             </>
           )}
           {look.kintsugi && <KiKintsugi c3={c3} c2={c2} />}
