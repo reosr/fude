@@ -6,7 +6,7 @@ import { getLocalFudeSnapshot } from "@/lib/supabase/sync";
 
 export default function TestLogin() {
   const [status, setStatus] = useState("");
-  const [email, setEmail] = useState("test-migrate-1@example.com");
+  const [email, setEmail] = useState("test-migrate-2@example.com");
   const [password, setPassword] = useState("TestPass123!");
   async function login() {
     const supabase = createClient();
@@ -14,15 +14,14 @@ export default function TestLogin() {
     const { data, error } = await supabase.auth.signInWithPassword({ email, password });
     if (error) { setStatus("login error: " + error.message); return; }
     const uid = data.user?.id;
-    // log snapshot BEFORE sync
     const snap = getLocalFudeSnapshot();
-    console.log("SNAPSHOT before sync:", JSON.stringify({xp: snap.totalXp, base: snap.xpBase, events: snap.xpEvents, storedXp: snap.stored.xp}));
-    setStatus("logged in " + uid + " xp=" + snap.totalXp + " base=" + snap.xpBase + ", syncing...");
+    console.log("SNAPSHOT before sync:", JSON.stringify({xp: snap.totalXp, base: snap.xpBase, events: snap.xpEvents, storedXp: snap.stored.xp, progress: snap.currentBab}));
+    setStatus("logged in " + uid + " xp=" + snap.totalXp + " base=" + snap.xpBase + " prog=" + snap.currentBab + ", syncing...");
     try {
       await connectAndSyncFudeNow(uid!);
       const snap2 = getLocalFudeSnapshot();
-      console.log("SNAPSHOT after sync:", JSON.stringify({xp: snap2.totalXp, base: snap2.xpBase, events: snap2.xpEvents}));
-      setStatus("synced OK: xp=" + snap2.totalXp + " base=" + snap2.xpBase);
+      console.log("SNAPSHOT after sync:", JSON.stringify({xp: snap2.totalXp, base: snap2.xpBase, events: snap2.xpEvents, progress: snap2.currentBab}));
+      setStatus("synced OK: xp=" + snap2.totalXp + " base=" + snap2.xpBase + " prog=" + snap2.currentBab);
     } catch (e) {
       setStatus("sync error: " + (e instanceof Error ? e.message : String(e)));
     }
