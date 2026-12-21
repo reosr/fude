@@ -1,15 +1,9 @@
 {
-  "started_at": "2026-12-18T22:01:53+00:00",
-  "finished_at": "2026-12-18T23:23:35+00:00",
-  "interrupted": false,
+  "started_at": "2026-12-21T09:33:09+00:00",
+  "finished_at": "2026-12-21T09:35:14+00:00",
+  "interrupted": true,
   "requested_items": 100,
-  "completed_items": 99,
-  "failed_items": 1,
-  "failures": [
-    {
-      "id": "jlpt-n3-vocab:openjlpt-45f44c2449",
-      "output": "audio/jlpt-n3-vocab/openjlpt-45f44c2449.mp3",
-      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 256-frame safety budget. Generated audio was discarded.\"}"
-    }
-  ]
+  "completed_items": 0,
+  "failed_items": 0,
+  "failures": []
 }
