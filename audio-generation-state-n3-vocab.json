@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T12:32:49+00:00",
+  "updated_at": "2026-12-21T12:34:04+00:00",
   "items": {
     "jlpt-n3-vocab:openjlpt-c3b1f16454": {
       "fingerprint": "81e15ed2980890c30e07eff639d6d0574cdee3f9467fc640c434c8e3d9dbc040",
@@ -15408,6 +15408,114 @@
         }
       ],
       "generated_at": "2026-12-21T12:32:49+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-n3-vocab:openjlpt-6a886bb014": {
+      "fingerprint": "2b96eda1d28798e7a60a33d3017a3409a8041706c87da85cbda616d4a341b47a",
+      "output": "audio/jlpt-n3-vocab/openjlpt-6a886bb014.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.627,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "げんば",
+          "take": 1,
+          "tts_text": "げんば。",
+          "synthesis_duration_seconds": 0.42,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 0.67,
+            "output_duration_seconds": 0.627,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-21T12:33:57+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-n3-vocab:openjlpt-5df242e3b0": {
+      "fingerprint": "d6274a1455acee3f602ffe40d51f7bb45d5dc584f90bf2ae5f07cd42711b0e8e",
+      "output": "audio/jlpt-n3-vocab/openjlpt-5df242e3b0.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.794,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "けんぽう",
+          "take": 1,
+          "tts_text": "けんぽう。",
+          "synthesis_duration_seconds": 0.61,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 0.81,
+            "output_duration_seconds": 0.794,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-21T12:34:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-n3-vocab:openjlpt-ffb1d0e3d2": {
+      "fingerprint": "30abb4ba8552c738978b7a278f388ba1cdea57ca7237f7b0786aa4c2e528262e",
+      "output": "audio/jlpt-n3-vocab/openjlpt-ffb1d0e3d2.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.534,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "けんり",
+          "take": 1,
+          "tts_text": "けんり。",
+          "synthesis_duration_seconds": 0.37,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 0.55,
+            "output_duration_seconds": 0.534,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-21T12:34:04+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
