@@ -519,7 +519,7 @@ function KiKintsugi({ c3, c2 }: { c3: string; c2: string }) {
 }
 
 /** Sayap sirkuit emas (legendary): bilah PCB bercahaya yang mengepak pelan. */
-function KiFinPair({ c1, c2, c3, compact, level, lower }: { c1: string; c2: string; c3: string; compact: boolean; level: 1 | 2 | 3; lower?: boolean }) {
+function KiFinPair({ c1, c2, c3, level, lower }: { c1: string; c2: string; c3: string; level: 1 | 2 | 3; lower?: boolean }) {
   const width = lower ? 34 : level === 1 ? 38 : level === 2 ? 50 : 58;
   const height = lower ? 26 : level === 1 ? 34 : 48;
   const top = lower ? "58%" : level === 1 ? "34%" : "24%";
@@ -785,8 +785,8 @@ export function CyberFrame({
         {look.city > 0 && <KiSkyline c1={c1} c2={c2} c3={c3} level={look.city as 1 | 2} trails={look.trails} />}
         {look.fins > 0 && !compact && (
           <>
-            {look.fins === 3 && <KiFinPair c1={c1} c2={c2} c3={c3} compact={compact} level={look.fins} lower />}
-            <KiFinPair c1={c1} c2={c2} c3={c3} compact={compact} level={look.fins as 1 | 2 | 3} />
+            {look.fins === 3 && <KiFinPair c1={c1} c2={c2} c3={c3} level={look.fins} lower />}
+            <KiFinPair c1={c1} c2={c2} c3={c3} level={look.fins as 1 | 2 | 3} />
           </>
         )}
         {look.iris > 0 && <KiIris c1={c1} c2={c2} c3={c3} level={look.iris as 1 | 2} />}
