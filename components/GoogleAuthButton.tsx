@@ -569,8 +569,17 @@ export default function GoogleAuthButton({
       // dikosongkan. Jika sinkronisasi gagal, sesi tetap dipertahankan.
       await connectAndSyncFudeNow(user.id);
 
-      const { error } = await supabase.auth.signOut();
+      const { error } = await supabase.auth.signOut({ scope: "global" });
       if (error) throw error;
+
+      // Pastikan sesi benar-benar hilang sebelum reset+reload, agar
+      // sinkronisasi otomatis tidak menarik ulang data akun.
+      for (let attempt = 0; attempt < 5; attempt += 1) {
+        const { data } = await supabase.auth.getUser();
+        if (!data.user) break;
+        await supabase.auth.signOut({ scope: "global" });
+        await new Promise((resolve) => window.setTimeout(resolve, 100));
+      }
 
       await resetFudeLocalAccountData();
       // Muat ulang halaman agar semua state React dan cache komponen
