@@ -69,7 +69,7 @@ export async function POST(request: Request) {
     // Akun sudah punya ekonomi server atau tidak ada data migrasi.
     if (hasServerData || (cloudTotalXp === 0 && cloudTokenBalance === 0)) {
       return Response.json(
-        { ok: true, migrated: false, debug: { hasServerData, serverTotalXp, claims: claimRows?.length, cloudTotalXp, cloudTokenBalance, progressError: progressError?.message ?? null, progressFound: Boolean(progress) } },
+        { ok: true, migrated: false, debug: { hasServerData, serverTotalXp, claims: claimRows?.length, cloudTotalXp, cloudTokenBalance, progressError: progressError?.message ?? null, progressFound: Boolean(progress), progressRow: progress } },
         { headers: { "Cache-Control": "private, no-store" } }
       );
     }
