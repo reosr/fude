@@ -1,6 +1,13 @@
 import { notifyFudeLocalDataChanged } from "./supabase/events";
+import { getFudeSyncAccount } from "./supabase/account-guard";
 import { getN3Progress, getProgress } from "./progress";
 import { ignoreDailyXp } from "./daily-activity";
+
+// Akun yang login memakai ekonomi server. Fungsi hadiah lokal tidak boleh
+// mengubah saldo; server mengirim saldo resmi lewat lib/server-economy.ts.
+function isServerEconomyActive(): boolean {
+  return typeof window !== "undefined" && Boolean(getFudeSyncAccount());
+}
 
 // =====================================================
 // STORAGE KEYS
@@ -777,6 +784,16 @@ function readStoredJlptResults(rewards: Set<string>, events: Map<string, FudeXpE
 function initializeXp(): void {
   if (typeof window === "undefined") return;
 
+  if (isServerEconomyActive()) {
+    if (localStorage.getItem(XP_KEY) === null) {
+      localStorage.setItem(XP_KEY, "0");
+      localStorage.setItem(XP_BASE_KEY, "0");
+      localStorage.setItem(XP_EVENTS_KEY, "[]");
+      localStorage.setItem(XP_REWARDS_KEY, "[]");
+    }
+    return;
+  }
+
   if (localStorage.getItem(XP_KEY) !== null) {
     // Versi lama dapat memiliki saldo EXP tanpa ledger klaim.
     // Rekonstruksi penanda dari progres/hasil tersimpan tanpa mengubah saldo.
@@ -879,6 +896,7 @@ let isSyncingCompletedXp = false;
 
 function syncCompletedActivityXp(): void {
   if (typeof window === "undefined" || isSyncingCompletedXp) return;
+  if (isServerEconomyActive()) return;
   isSyncingCompletedXp = true;
 
   let xpAdded = 0;
@@ -1033,6 +1051,15 @@ function initializeTokenEconomy(): void {
   if (typeof window === "undefined") return;
 
   initializeXp();
+
+  if (isServerEconomyActive()) {
+    if (localStorage.getItem(TOKEN_KEY) === null) {
+      localStorage.setItem(TOKEN_KEY, "0");
+      localStorage.setItem(TOKEN_REWARDS_KEY, "[]");
+      localStorage.setItem(TOKEN_SPENDS_KEY, "[]");
+    }
+    return;
+  }
 
   if (
     localStorage.getItem(ECONOMY_VERSION_KEY) === "1"
@@ -1404,6 +1431,7 @@ function awardTokenRewardOnce(
   description: string
 ): boolean {
   if (!TOKEN_ECONOMY_ENABLED || typeof window === "undefined") return false;
+  if (isServerEconomyActive()) return false;
 
   if (
     !rewardId ||
@@ -1584,6 +1612,7 @@ export function spendFudeTokensOnce(
   description: string
 ): boolean {
   if (!TOKEN_ECONOMY_ENABLED || typeof window === "undefined") return false;
+  if (isServerEconomyActive()) return false;
 
   if (
     !actionId ||
@@ -1666,6 +1695,7 @@ export function refundFudeTokensOnce(
   description: string
 ): boolean {
   if (!TOKEN_ECONOMY_ENABLED || typeof window === "undefined" || !actionId) return false;
+  if (isServerEconomyActive()) return false;
 
   initializeTokenEconomy();
 
@@ -1696,6 +1726,7 @@ export function awardXpOnce(
   amount: number
 ): boolean {
   if (typeof window === "undefined") return false;
+  if (isServerEconomyActive()) return false;
 
   if (!rewardId || !Number.isFinite(amount) || amount <= 0) {
     return false;

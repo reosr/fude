@@ -2085,11 +2085,7 @@
             "jp": "三番。どうぞお入りください",
             "pauseAfterMs": 900
           }
-        ],
-        "illustration": {
-          "description": "Seorang teman membantu memindahkan kardus besar ke rumah baru.",
-          "asset": "/images/jlpt/n4/set2-v01.svg"
-        }
+        ]
       },
       {
         "itemType": "verbal-expressions",
@@ -2141,11 +2137,7 @@
             "jp": "三番。お会計をお願いします",
             "pauseAfterMs": 900
           }
-        ],
-        "illustration": {
-          "description": "Pelanggan menunjukkan barang yang rusak kepada pegawai toko di meja layanan.",
-          "asset": "/images/jlpt/n4/set2-v02.svg"
-        }
+        ]
       },
       {
         "itemType": "verbal-expressions",
@@ -2197,11 +2189,7 @@
             "jp": "さんばん、いただきます。",
             "pauseAfterMs": 900
           }
-        ],
-        "illustration": {
-          "description": "Seorang tamu berpamitan kepada tuan rumah di dekat pintu rumah.",
-          "asset": "/images/jlpt/n4/set2-v03.svg"
-        }
+        ]
       },
       {
         "itemType": "verbal-expressions",
@@ -2253,11 +2241,7 @@
             "jp": "三番。何時に始まりますか",
             "pauseAfterMs": 900
           }
-        ],
-        "illustration": {
-          "description": "Dalam rapat kantor, seorang peserta mengangkat tangan sebelum menyampaikan pendapat.",
-          "asset": "/images/jlpt/n4/set2-v04.svg"
-        }
+        ]
       },
       {
         "itemType": "verbal-expressions",
@@ -2309,11 +2293,7 @@
             "jp": "三番。ごちそうさまでした。",
             "pauseAfterMs": 900
           }
-        ],
-        "illustration": {
-          "description": "Seorang rekan kerja membantu membawa tumpukan dokumen di kantor.",
-          "asset": "/images/jlpt/n4/set2-v05.svg"
-        }
+        ]
       },
       {
         "itemType": "quick-response",

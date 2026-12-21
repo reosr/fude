@@ -4,6 +4,7 @@ import { useSyncExternalStore } from "react";
 import { notifyFudeLocalDataChanged } from "./supabase/events";
 import { trackFudeAnalyticsEvent } from "./analytics-events";
 import { awardXpOnce, IRODORI_LESSON_COMPLETION_XP } from "./gamification";
+import { claimServerActivity, isServerEconomyActive } from "./server-economy";
 
 export type IrodoriRating = 1 | 2 | 3;
 
@@ -159,7 +160,13 @@ export function completeIrodoriLesson(lessonId: string): void {
     completedLessons: [...current.completedLessons, lessonId],
   });
 
-  awardXpOnce(`irodori-lesson:${lessonId}`, IRODORI_LESSON_COMPLETION_XP);
+  if (isServerEconomyActive()) {
+    void claimServerActivity("irodori", lessonId).catch((error) =>
+      console.error("Gagal mengklaim hadiah Irodori ke server:", error)
+    );
+  } else {
+    awardXpOnce(`irodori-lesson:${lessonId}`, IRODORI_LESSON_COMPLETION_XP);
+  }
 
   trackFudeAnalyticsEvent({
     name: "material_completed",

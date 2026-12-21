@@ -18,7 +18,6 @@ export interface JLPTQuestionData {
   responseMode?: "printed-options" | "illustration-audio-options" | "audio-only-options";
   spokenQuestion?: string;
   spokenOptions?: string[];
-  illustration?: { id?: string; description: string; asset: string };
 }
 
 export type JLPTSections = Partial<Record<JLPTSectionId, JLPTQuestionData[]>>;

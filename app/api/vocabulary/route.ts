@@ -1,6 +1,7 @@
 import "server-only";
 
 import { NextResponse } from "next/server";
+import { enforceApiRateLimit } from "@/lib/api-security";
 import minnaVocab from "@/data/kosakata.json";
 import n3Source from "@/data/n3-bunpou.json";
 import irodoriVocab from "@/data/irodori-vocab.json";
@@ -40,6 +41,12 @@ function hasSource(item: VocabItem, track: string, categoryId: string | null): b
 }
 
 export async function GET(request: Request) {
+  const limited = await enforceApiRateLimit(request, "vocabulary-read", {
+    perMinute: 60,
+    perHour: 600,
+  });
+  if (limited) return limited;
+
   const url = new URL(request.url);
   const track = (url.searchParams.get("track") ?? "minna").toLowerCase();
   if (!VALID_TRACKS.has(track)) {

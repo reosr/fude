@@ -36,6 +36,7 @@ import {
 } from "../lib/gamification";
 
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
+import { isServerEconomyActive, rollServerGacha } from "../lib/server-economy";
 
 type Phase = "idle" | "charging" | "reveal" | "summary";
 
@@ -414,6 +415,7 @@ export default function HomeGacha() {
   const anchorRef = useRef<HTMLDivElement>(null);
   const rewardsRef = useRef<GachaReward[]>([]);
   const rollIdRef = useRef("");
+  const rollInFlightRef = useRef(false);
   const burstedRef = useRef(false);
   // XP dari XP Scroll ditunda: baru diberikan saat daftar hadiah ditutup dan kembali ke beranda,
   // supaya animasi naik level muncul di depan pengguna.
@@ -508,57 +510,88 @@ export default function HomeGacha() {
 
 
   const handleRoll = (count: PullCount) => {
-    if (phase !== "idle") return;
+    if (phase !== "idle" || rollInFlightRef.current) return;
+    rollInFlightRef.current = true;
 
-    const rollId =
-      typeof crypto !== "undefined" && "randomUUID" in crypto
-        ? crypto.randomUUID()
-        : String(Date.now());
+    void (async () => {
+      const rollId =
+        typeof crypto !== "undefined" && "randomUUID" in crypto
+          ? crypto.randomUUID()
+          : String(Date.now());
 
-    // Admin memakai token tak terbatas: tidak ada pengecekan atau pemotongan token.
-    if (!isAdmin) {
-      if (tokens < count) {
-        // Pemberitahuan tampil di dalam kartu gacha, bukan prompt bawaan browser.
-        setNotice({
-          id: Date.now(),
-          text: `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${tokens}). Selesaikan materi untuk mendapatkan token.`,
-        });
-        return;
+      let picked: GachaReward[];
+
+      if (isServerEconomyActive()) {
+        // Akun login: server memotong token, mengundi, dan menyimpan hadiah.
+        try {
+          const data = await rollServerGacha(count);
+          picked = data.rewards as GachaReward[];
+          setTokens(getFudeTokens());
+        } catch (error) {
+          const code = error instanceof Error ? error.message : "";
+          setNotice({
+            id: Date.now(),
+            text:
+              code === "INSUFFICIENT_TOKENS"
+                ? `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${getFudeTokens()}). Selesaikan materi untuk mendapatkan token.`
+                : "Gacha gagal diproses server. Coba lagi.",
+          });
+          setTokens(getFudeTokens());
+          rollInFlightRef.current = false;
+          return;
+        }
+      } else {
+        // Tamu: perilaku lokal lama (tidak resmi).
+        // Admin memakai token tak terbatas: tidak ada pengecekan atau pemotongan token.
+        if (!isAdmin) {
+          if (tokens < count) {
+            // Pemberitahuan tampil di dalam kartu gacha, bukan prompt bawaan browser.
+            setNotice({
+              id: Date.now(),
+              text: `Token tidak cukup untuk Gacha ${count}x (butuh ${count}, kamu punya ${tokens}). Selesaikan materi untuk mendapatkan token.`,
+            });
+            rollInFlightRef.current = false;
+            return;
+          }
+
+          // Satu transaksi untuk seluruh roll, jadi token tidak bisa terpotong sebagian.
+          const spent = spendFudeTokensOnce(`gacha-home:${rollId}`, count, `Gacha Beranda ${count}x`);
+          if (!spent) {
+            setTokens(getFudeTokens());
+            rollInFlightRef.current = false;
+            return;
+          }
+          setTokens(getFudeTokens());
+        }
+
+        // Hasil diundi di awal supaya fase charging bisa memakai warna & durasi rarity-nya.
+        // Bingkai yang sudah dimiliki tidak lagi masuk pool, supaya tidak duplikat.
+        const availablePool = GACHA_REWARD_POOL.filter(
+          (r) => r.kind !== "frame" || !isGachaFrameOwned(r.side, r.tier)
+        );
+        const rollPool = availablePool.length > 0 ? availablePool : GACHA_REWARD_POOL;
+        picked = Array.from({ length: count }, () => pickRandomReward(rollPool));
       }
 
-      // Satu transaksi untuk seluruh roll, jadi token tidak bisa terpotong sebagian.
-      const spent = spendFudeTokensOnce(`gacha-home:${rollId}`, count, `Gacha Beranda ${count}x`);
-      if (!spent) {
-        setTokens(getFudeTokens());
-        return;
+      rollInFlightRef.current = false;
+      rollIdRef.current = rollId;
+      rewardsRef.current = picked;
+      burstedRef.current = false;
+      setRewards(picked);
+      setQueue(buildQueue(picked));
+      setRevealIndex(0);
+      // Baca ulang profil tepat sebelum animasi, supaya foto terbaru yang dipakai.
+      setProfile(getFudeProfile());
+      setFastReveal(false);
+
+      if (skipAll) {
+        // Lewati semua animasi: hadiah langsung diberikan dan hasilnya langsung ditampilkan.
+        grantRewards();
+        setPhase("summary");
+      } else {
+        setPhase("charging");
       }
-      setTokens(getFudeTokens());
-    }
-
-    // Hasil diundi di awal supaya fase charging bisa memakai warna & durasi rarity-nya.
-    // Bingkai yang sudah dimiliki tidak lagi masuk pool, supaya tidak duplikat.
-    const availablePool = GACHA_REWARD_POOL.filter(
-      (r) => r.kind !== "frame" || !isGachaFrameOwned(r.side, r.tier)
-    );
-    const rollPool = availablePool.length > 0 ? availablePool : GACHA_REWARD_POOL;
-    const picked = Array.from({ length: count }, () => pickRandomReward(rollPool));
-    rollIdRef.current = rollId;
-    rewardsRef.current = picked;
-    burstedRef.current = false;
-    setRewards(picked);
-    setQueue(buildQueue(picked));
-    setRevealIndex(0);
-    // Baca ulang profil tepat sebelum animasi, supaya foto terbaru yang dipakai.
-    setProfile(getFudeProfile());
-    setFastReveal(false);
-
-    if (skipAll) {
-      // Lewati semua animasi: hadiah langsung diberikan dan hasilnya langsung ditampilkan.
-      grantRewards();
-      setPhase("summary");
-    } else {
-      setPhase("charging");
-    }
+    })();
   };
 
   // Memberikan hadiah roll yang sedang berjalan. Hanya yang pertama kali dipanggil yang berefek.

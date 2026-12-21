@@ -1,12 +1,17 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { NextResponse } from "next/server";
+import { enforceApiRateLimit } from "@/lib/api-security";
 
 export async function GET(
   request: Request,
   context: { params: Promise<{ level: string; setId: string }> }
 ) {
-  void request;
+  const limited = await enforceApiRateLimit(request, "jlpt-set-read", {
+    perMinute: 60,
+    perHour: 600,
+  });
+  if (limited) return limited;
 
   const { level, setId } = await context.params;
   const normalizedLevel = String(level).toUpperCase();
@@ -46,6 +51,30 @@ export async function GET(
         { error: "Set JLPT tidak ditemukan." },
         { status: 404 }
       );
+    }
+
+    // Kunci jawaban dan pembahasan tidak boleh sampai ke browser sebelum ujian dikirim.
+    if (setData.sections && typeof setData.sections === "object") {
+      const cleanSections: Record<string, unknown[]> = {};
+      for (const [sectionId, questions] of Object.entries(
+        setData.sections as Record<string, unknown>
+      )) {
+        if (!Array.isArray(questions)) continue;
+        cleanSections[sectionId] = questions.map((question) => {
+          if (!question || typeof question !== "object") return question;
+          const {
+            answer: _answer,
+            explanation: _explanation,
+            correctOrder: _correctOrder,
+            ...rest
+          } = question as Record<string, unknown>;
+          void _answer;
+          void _explanation;
+          void _correctOrder;
+          return rest;
+        });
+      }
+      setData.sections = cleanSections;
     }
 
     return NextResponse.json(setData, {

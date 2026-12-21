@@ -2,6 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { notifyFudeLocalDataChanged } from "./supabase/events";
+import { claimServerActivity, isServerEconomyActive } from "./server-economy";
 import {
   awardXpOnce,
   PRACTICAL_CATEGORY_COMPLETION_XP,
@@ -130,7 +131,13 @@ export function completePracticalCategory(categoryId: string): void {
       categoryId,
     ],
   }));
-  awardXpOnce(`practical-category:${categoryId}`, PRACTICAL_CATEGORY_COMPLETION_XP);
+  if (isServerEconomyActive()) {
+    void claimServerActivity("practical", categoryId).catch((error) =>
+      console.error("Gagal mengklaim hadiah ungkapan praktis ke server:", error)
+    );
+  } else {
+    awardXpOnce(`practical-category:${categoryId}`, PRACTICAL_CATEGORY_COMPLETION_XP);
+  }
 }
 
 export function completeReadingStory(storyId: string): void {
@@ -142,7 +149,13 @@ export function completeReadingStory(storyId: string): void {
     ...current,
     completedStories: [...current.completedStories, storyId],
   }));
-  awardXpOnce(`reading-story:${storyId}`, READING_STORY_COMPLETION_XP);
+  if (isServerEconomyActive()) {
+    void claimServerActivity("story", storyId).catch((error) =>
+      console.error("Gagal mengklaim hadiah cerita ke server:", error)
+    );
+  } else {
+    awardXpOnce(`reading-story:${storyId}`, READING_STORY_COMPLETION_XP);
+  }
 }
 
 export function getStudyProgress(): StudyProgress {

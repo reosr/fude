@@ -1,6 +1,13 @@
 import "server-only";
 
 import { NextResponse } from "next/server";
+import {
+  enforceAiRateLimit,
+  jsonError,
+  requireAuthenticatedUser,
+  MAX_AI_BODY_BYTES,
+  readJsonBody,
+} from "@/lib/api-security";
 
 const MAX_TEXT_LENGTH = 500;
 const CACHE_TTL_MS = 30 * 24 * 60 * 60 * 1000;
@@ -20,32 +27,6 @@ type GradeResult = {
 };
 
 const cache = new Map<string, { result: GradeResult; savedAt: number }>();
-
-const rateBuckets = new Map<string, { count: number; resetAt: number }>();
-function rateLimited(ip: string): boolean {
-  const now = Date.now();
-  const bucket = rateBuckets.get(ip);
-  if (!bucket || now > bucket.resetAt) {
-    rateBuckets.set(ip, { count: 1, resetAt: now + 60_000 });
-    return false;
-  }
-  if (bucket.count >= 20) return true;
-  bucket.count += 1;
-  return false;
-}
-
-function getClientIp(request: Request): string {
-  const forwarded = request.headers.get("x-forwarded-for");
-  const ip = forwarded?.split(",")[0]?.trim();
-  return ip && ip.length > 0 ? ip : "unknown";
-}
-
-function jsonError(status: number, error: string) {
-  return NextResponse.json(
-    { error },
-    { status, headers: { "Cache-Control": "private, no-store" } },
-  );
-}
 
 
 function extractJson(text: string): string {
@@ -189,12 +170,9 @@ async function callGemini(input: GradeRequest): Promise<{ result: GradeResult | 
 }
 
 export async function POST(request: Request) {
-  let body: unknown;
-  try {
-    body = await request.json();
-  } catch {
-    return jsonError(400, "INVALID_JSON");
-  }
+  const parsed = await readJsonBody(request, MAX_AI_BODY_BYTES);
+  if (!parsed.ok) return parsed.response;
+  const body = parsed.body;
 
   const input: GradeRequest = {
     prompt: typeof (body as { prompt?: unknown })?.prompt === "string"
@@ -222,10 +200,14 @@ export async function POST(request: Request) {
     return jsonError(400, "TEXT_TOO_LONG");
   }
 
-  const ip = getClientIp(request);
-  if (rateLimited(ip)) {
-    return jsonError(429, "RATE_LIMITED");
-  }
+  const authError = await requireAuthenticatedUser();
+  if (authError) return authError;
+
+  const limitResponse = await enforceAiRateLimit(request, "grade-translation", {
+    perMinute: 20,
+    perHour: 300,
+  });
+  if (limitResponse) return limitResponse;
 
   const key = cacheKey(input);
   const cached = cache.get(key);
@@ -248,11 +230,13 @@ export async function POST(request: Request) {
     result = gemini.result;
     source = "ai-gemini";
     if (!result) {
-      return jsonError(
-        503,
-        "AI_PROVIDERS_FAILED (groq:" + (groq.status ?? "err") + ":" + (groq.detail ?? "") +
-          ",gemini:" + (gemini.status ?? "err") + ":" + (gemini.detail ?? "") + ")",
-      );
+      console.error("Grade translation AI providers failed", {
+        groqStatus: groq.status ?? "error",
+        groqDetail: groq.detail ?? "",
+        geminiStatus: gemini.status ?? "error",
+        geminiDetail: gemini.detail ?? "",
+      });
+      return jsonError(503, "AI_PROVIDERS_FAILED");
     }
   }
 

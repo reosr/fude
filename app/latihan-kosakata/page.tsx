@@ -5,14 +5,8 @@ import Link from "next/link";
 import BackButton from "@/components/BackButton";
 import { getProgress, getN3Progress } from "@/lib/progress";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
-import chunk1 from "../../data/bab-chunk-1-to-10.json";
-import chunk2 from "../../data/bab-chunk-11-to-20.json";
-import chunk3 from "../../data/bab-chunk-21-to-30.json";
-import chunk4 from "../../data/bab-chunk-31-to-40.json";
-import chunk5 from "../../data/bab-chunk-41-to-50.json";
-import n3Bunpou from "../../data/n3-bunpou.json";
-import type { LearningVocabEntry } from "@/data/learning-types";
 import { awardXpOnce, VOCAB_PRACTICE_XP, XP_REWARDS_KEY, XP_UPDATED_EVENT } from "@/lib/gamification";
+import { applyServerEconomy, isServerEconomyActive } from "@/lib/server-economy";
 import {
   ArrowRight,
   BookOpen,
@@ -28,10 +22,14 @@ import "../profil/fude-profile-themes.css";
 import "./latihan-kosakata.css";
 
 type Question = {
-  vocab: LearningVocabEntry;
+  key: string;
+  vocab: { kanji: string; kana: string; romaji?: string };
   choices: string[];
-  correctIndex: number;
 };
+
+type VocabListItem = { kanji: string; kana: string };
+
+type AnswerFeedback = { correct: boolean; meaning: string; correctIndex: number };
 
 const AUDIO_INDEX = minnaVocabAudioIndexData as Record<string, string>;
 
@@ -51,7 +49,7 @@ for (const [key, url] of Object.entries(AUDIO_INDEX)) {
 
 // Urutan sumber suara: indeks persis, indeks ternormalisasi, file per kana,
 // lalu TTS server untuk kata yang belum punya rekaman.
-function getAudioCandidates(v: LearningVocabEntry): string[] {
+function getAudioCandidates(v: { kanji: string; kana: string }): string[] {
   const urls: string[] = [];
   const exact = AUDIO_INDEX[JSON.stringify([v.kanji, v.kana])];
   if (exact) urls.push(exact);
@@ -67,15 +65,6 @@ function getAudioCandidates(v: LearningVocabEntry): string[] {
     urls.push(`/api/tts?${new URLSearchParams({ lang: "ja", text: ttsText }).toString()}`);
   }
   return [...new Set(urls)];
-}
-
-function shuffle<T>(arr: T[]): T[] {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
 }
 
 function getMasteredVocabKeys(): Set<string> {
@@ -97,61 +86,29 @@ function getMasteredVocabKeys(): Set<string> {
   return keys;
 }
 
-function loadUnlockedVocab(): LearningVocabEntry[] {
-  const progress = getProgress();
-  const n3Progress = getN3Progress();
-  const babs: any[] = [];
-
-  const addChunk = (list: any[], maxBab: number) => {
-    for (const bab of list) {
-      if (Number(bab.bab) <= maxBab) babs.push(bab);
-    }
-  };
-
-  const c1 = (chunk1 as any).default ?? chunk1;
-  const c2 = (chunk2 as any).default ?? chunk2;
-  const c3 = (chunk3 as any).default ?? chunk3;
-  const c4 = (chunk4 as any).default ?? chunk4;
-  const c5 = (chunk5 as any).default ?? chunk5;
-  if (progress >= 1) addChunk(c1 as any[], Math.min(progress, 10));
-  if (progress >= 11) addChunk(c2 as any[], Math.min(progress, 20));
-  if (progress >= 21) addChunk(c3 as any[], Math.min(progress, 30));
-  if (progress >= 31) addChunk(c4 as any[], Math.min(progress, 40));
-  if (progress >= 41) addChunk(c5 as any[], Math.min(progress, 50));
-
-  if (n3Progress >= 1) {
-    const list = (n3Bunpou as any).default ?? n3Bunpou;
-    (list as any[]).slice(0, n3Progress).forEach((ch, i) => {
-      babs.push({ ...ch, bab: i + 51 });
-    });
-  }
-
-  const seen = new Set<string>();
-  const vocab: LearningVocabEntry[] = [];
-  for (const bab of babs) {
-    for (const v of bab.vocab ?? []) {
-      const key = `${v.kanji}|${v.kana}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
-      vocab.push(v as LearningVocabEntry);
-    }
-  }
-  return vocab;
-}
-
-function buildQuestions(vocab: LearningVocabEntry[], count = 20): Question[] {
-  if (vocab.length < 4) return [];
-  const meanings = vocab.map((v) => v.meaning);
-  const pool = shuffle(vocab).slice(0, Math.min(count, vocab.length));
-  return pool.map((v) => {
-    const wrong = shuffle(meanings.filter((m) => m !== v.meaning)).slice(0, 3);
-    const choices = shuffle([v.meaning, ...wrong]);
-    return {
-      vocab: v,
-      choices,
-      correctIndex: choices.indexOf(v.meaning),
-    };
+// Soal dan pilihan jawaban dibuat di server tanpa kunci jawaban.
+async function fetchVocabRound(): Promise<{
+  vocab: VocabListItem[];
+  questions: Question[];
+}> {
+  const response = await fetch("/api/quiz/vocab", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      action: "start",
+      progress: getProgress(),
+      n3Progress: getN3Progress(),
+    }),
   });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const data = (await response.json()) as {
+    vocab?: VocabListItem[];
+    questions?: Question[];
+  };
+  return {
+    vocab: Array.isArray(data.vocab) ? data.vocab : [],
+    questions: Array.isArray(data.questions) ? data.questions : [],
+  };
 }
 
 const CONFETTI_COLORS = [
@@ -219,14 +176,18 @@ function StatChip({
 }
 
 export default function LatihanKosakataPage() {
-  const [vocab, setVocab] = useState<LearningVocabEntry[]>([]);
+  const [vocab, setVocab] = useState<VocabListItem[]>([]);
   const [questions, setQuestions] = useState<Question[]>([]);
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
+  const [feedback, setFeedback] = useState<AnswerFeedback | null>(null);
+  const [checking, setChecking] = useState(false);
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
-  const [wrongAnswers, setWrongAnswers] = useState<{ vocab: LearningVocabEntry; picked: string }[]>([]);
+  const [wrongAnswers, setWrongAnswers] = useState<
+    { vocab: { kanji: string; kana: string; meaning: string }; picked: string }[]
+  >([]);
   const [loading, setLoading] = useState(true);
   const [finished, setFinished] = useState(false);
   const [playing, setPlaying] = useState(false);
@@ -239,14 +200,22 @@ export default function LatihanKosakataPage() {
   const burstTimer = useRef<number | null>(null);
 
   useEffect(() => {
-    try {
-      const v = loadUnlockedVocab();
-      setVocab(v);
-      setQuestions(buildQuestions(v));
-    } catch (e) {
-      console.error("vocab load failed", e);
-    }
-    setLoading(false);
+    let active = true;
+    (async () => {
+      try {
+        const round = await fetchVocabRound();
+        if (!active) return;
+        setVocab(round.vocab);
+        setQuestions(round.questions);
+      } catch (error) {
+        console.error("vocab load failed", error);
+      } finally {
+        if (active) setLoading(false);
+      }
+    })();
+    return () => {
+      active = false;
+    };
   }, []);
 
   useEffect(() => {
@@ -300,7 +269,7 @@ export default function LatihanKosakataPage() {
     window.speechSynthesis.speak(u);
   };
 
-  const playAudio = (v: LearningVocabEntry) => {
+  const playAudio = (v: { kanji: string; kana: string }) => {
     if (playing) {
       stopAudio();
       return;
@@ -345,27 +314,74 @@ export default function LatihanKosakataPage() {
     tryAt(0);
   };
 
-  const handleSelect = (i: number) => {
-    if (selected !== null || !current) return;
+  const handleSelect = async (i: number) => {
+    if (selected !== null || !current || checking) return;
     setSelected(i);
-    const correct = i === current.correctIndex;
-    if (correct) {
-      setScore((s) => s + 1);
-      awardXpOnce(
-        `vocab-practice:${current.vocab.kanji}:${current.vocab.kana}`,
-        VOCAB_PRACTICE_XP
-      );
-      setStreak((s) => {
-        const next = s + 1;
-        setBestStreak((b) => Math.max(b, next));
-        return next;
+    setChecking(true);
+    try {
+      const response = await fetch("/api/quiz/vocab", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "check",
+          key: current.key,
+          choice: current.choices[i],
+        }),
       });
-      setBurst((b) => b + 1);
-      if (burstTimer.current) window.clearTimeout(burstTimer.current);
-      burstTimer.current = window.setTimeout(() => setBurst(0), 1500);
-    } else {
-      setStreak(0);
-      setWrongAnswers((list) => [...list, { vocab: current.vocab, picked: current.choices[i] }]);
+      const data = (await response.json()) as {
+        correct?: boolean;
+        meaning?: string;
+        economy?: Parameters<typeof applyServerEconomy>[0];
+      };
+      if (
+        !response.ok ||
+        typeof data.correct !== "boolean" ||
+        typeof data.meaning !== "string"
+      ) {
+        throw new Error("CHECK_FAILED");
+      }
+
+      const meaning = data.meaning;
+      setFeedback({
+        correct: data.correct,
+        meaning,
+        correctIndex: Math.max(0, current.choices.indexOf(meaning)),
+      });
+      setChecking(false);
+
+      if (data.correct) {
+        setScore((s) => s + 1);
+        if (isServerEconomyActive()) {
+          applyServerEconomy(data.economy);
+        } else {
+          awardXpOnce(`vocab-practice:${current.key}`, VOCAB_PRACTICE_XP);
+        }
+        setStreak((s) => {
+          const next = s + 1;
+          setBestStreak((b) => Math.max(b, next));
+          return next;
+        });
+        setBurst((b) => b + 1);
+        if (burstTimer.current) window.clearTimeout(burstTimer.current);
+        burstTimer.current = window.setTimeout(() => setBurst(0), 1500);
+      } else {
+        setStreak(0);
+        setWrongAnswers((list) => [
+          ...list,
+          {
+            vocab: {
+              kanji: current.vocab.kanji,
+              kana: current.vocab.kana,
+              meaning,
+            },
+            picked: current.choices[i],
+          },
+        ]);
+      }
+    } catch (error) {
+      console.error("Gagal memeriksa jawaban kosakata:", error);
+      setSelected(null);
+      setChecking(false);
     }
   };
 
@@ -377,14 +393,23 @@ export default function LatihanKosakataPage() {
     }
     setIndex((i) => i + 1);
     setSelected(null);
+    setFeedback(null);
     setBurst(0);
   };
 
-  const handleRestart = () => {
+  const handleRestart = async () => {
     stopAudio();
-    setQuestions(buildQuestions(vocab));
+    try {
+      const round = await fetchVocabRound();
+      setVocab(round.vocab);
+      setQuestions(round.questions);
+    } catch (error) {
+      console.error("Gagal memuat ulang kosakata:", error);
+    }
     setIndex(0);
     setSelected(null);
+    setFeedback(null);
+    setChecking(false);
     setScore(0);
     setStreak(0);
     setBestStreak(0);
@@ -630,7 +655,7 @@ export default function LatihanKosakataPage() {
   const progressPct = ((index + (selected !== null ? 1 : 0)) / questions.length) * 100;
   const masteredCount = vocab.filter((w) => masteredKeys.has(`${w.kanji}|${w.kana}`)).length;
   const currentMastered = masteredKeys.has(`${current?.vocab.kanji}|${current?.vocab.kana}`);
-  const answeredCorrect = selected !== null && selected === current.correctIndex;
+  const answeredCorrect = selected !== null && feedback?.correct === true;
   const showReading = current.vocab.kanji && current.vocab.kanji !== current.vocab.kana;
 
   return (
@@ -750,10 +775,10 @@ export default function LatihanKosakataPage() {
 
             <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               {current.choices.map((choice, i) => {
-                const isCorrect = i === current.correctIndex;
+                const isCorrect = feedback !== null && i === feedback.correctIndex;
                 const isSelected = i === selected;
                 const answered = selected !== null;
-                const stateCls = !answered
+                const stateCls = !answered || feedback === null
                   ? ""
                   : isCorrect
                     ? "lvk-choice--correct"
@@ -764,9 +789,9 @@ export default function LatihanKosakataPage() {
                   <button
                     key={i}
                     type="button"
-                    onClick={() => handleSelect(i)}
+                    onClick={() => void handleSelect(i)}
                     onPointerMove={handleChoiceMove}
-                    disabled={answered}
+                    disabled={answered || checking}
                     className={`lvk-choice flex min-h-[58px] items-center gap-3 rounded-2xl border border-[rgb(var(--fp-gold)/0.26)] bg-[rgb(var(--fp-card-raised)/0.82)] px-4 py-3 text-left text-[15px] font-semibold text-[rgb(var(--fp-text))] disabled:cursor-default ${stateCls}`}
                     style={{ animationDelay: !answered ? `${i * 60}ms` : undefined }}
                   >
@@ -776,10 +801,10 @@ export default function LatihanKosakataPage() {
                       {String.fromCharCode(65 + i)}
                     </span>
                     <span className="relative z-10 flex-1">{choice}</span>
-                    {answered && isCorrect && (
+                    {answered && feedback !== null && isCorrect && (
                       <Check size={18} className="relative z-10 shrink-0 text-[rgb(var(--fp-success))]" />
                     )}
-                    {answered && isSelected && !isCorrect && (
+                    {answered && feedback !== null && isSelected && !isCorrect && (
                       <X size={18} className="relative z-10 shrink-0 text-rose-400" />
                     )}
                   </button>
@@ -787,7 +812,13 @@ export default function LatihanKosakataPage() {
               })}
             </div>
 
-            {selected !== null && (
+            {selected !== null && feedback === null && checking && (
+              <p className="mt-4 text-center text-sm text-[rgb(var(--fp-muted))]">
+                Memeriksa jawaban...
+              </p>
+            )}
+
+            {feedback !== null && (
               <div
                 className={`lvk-feedback mt-4 flex flex-col gap-3 rounded-2xl border px-4 py-3.5 sm:flex-row sm:items-center ${
                   answeredCorrect ? "lvk-feedback--correct" : "lvk-feedback--wrong"
@@ -811,12 +842,12 @@ export default function LatihanKosakataPage() {
                           <span className="font-mincho text-[rgb(var(--fp-gold-pale))]">
                             {current.vocab.kanji || current.vocab.kana}
                           </span>{" "}
-                          berarti {current.vocab.meaning}.
+                          berarti {feedback.meaning}.
                         </>
                       ) : (
                         <>
                           Jawaban benar:{" "}
-                          <b className="text-[rgb(var(--fp-text))]">{current.choices[current.correctIndex]}</b>.
+                          <b className="text-[rgb(var(--fp-text))]">{current.choices[feedback.correctIndex]}</b>.
                         </>
                       )}
                     </p>

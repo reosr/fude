@@ -32,345 +32,259 @@
         "kanji": "一つ",
         "kana": "ひとつ",
         "romaji": "hitotsu",
-        "meaning": "satu buah",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration hitotsu",
-        "imageUrl": ""
+        "meaning": "satu buah"
       },
       {
         "kanji": "二つ",
         "kana": "ふたつ",
         "romaji": "futatsu",
-        "meaning": "dua buah",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration futatsu",
-        "imageUrl": ""
+        "meaning": "dua buah"
       },
       {
         "kanji": "三つ",
         "kana": "みっつ",
         "romaji": "mittsu",
-        "meaning": "tiga buah",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration mittsu",
-        "imageUrl": ""
+        "meaning": "tiga buah"
       },
       {
         "kanji": "一人",
         "kana": "ひとり",
         "romaji": "hitori",
-        "meaning": "satu orang",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration hitori",
-        "imageUrl": ""
+        "meaning": "satu orang"
       },
       {
         "kanji": "二人",
         "kana": "ふたり",
         "romaji": "futari",
-        "meaning": "dua orang",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration futari",
-        "imageUrl": ""
+        "meaning": "dua orang"
       },
       {
         "kanji": "何人",
         "kana": "なんにん",
         "romaji": "nannin",
-        "meaning": "berapa orang",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration nannin",
-        "imageUrl": ""
+        "meaning": "berapa orang"
       },
       {
         "kanji": "何枚",
         "kana": "なんまい",
         "romaji": "nanmai",
-        "meaning": "berapa lembar",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration nanmai",
-        "imageUrl": ""
+        "meaning": "berapa lembar"
       },
       {
         "kanji": "何本",
         "kana": "なんぼん",
         "romaji": "nanbon",
-        "meaning": "berapa batang",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration nanbon",
-        "imageUrl": ""
+        "meaning": "berapa batang"
       },
       {
         "kanji": "何冊",
         "kana": "なんさつ",
         "romaji": "nansatsu",
-        "meaning": "berapa jilid",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration nansatsu",
-        "imageUrl": ""
+        "meaning": "berapa jilid"
       },
       {
         "kanji": "何回",
         "kana": "なんかい",
         "romaji": "nankai",
-        "meaning": "berapa kali",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration nankai",
-        "imageUrl": ""
+        "meaning": "berapa kali"
       },
       {
         "kanji": "全部",
         "kana": "ぜんぶ",
         "romaji": "zenbu",
-        "meaning": "semua",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration zenbu",
-        "imageUrl": ""
+        "meaning": "semua"
       },
       {
         "kanji": "半分",
         "kana": "はんぶん",
         "romaji": "hanbun",
-        "meaning": "setengah bagian",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration hanbun",
-        "imageUrl": ""
+        "meaning": "setengah bagian"
       },
       {
         "kanji": "毎週",
         "kana": "まいしゅう",
         "romaji": "maishuu",
-        "meaning": "setiap minggu",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration maishuu",
-        "imageUrl": ""
+        "meaning": "setiap minggu"
       },
       {
         "kanji": "毎月",
         "kana": "まいつき",
         "romaji": "maitsuki",
-        "meaning": "setiap bulan",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration maitsuki",
-        "imageUrl": ""
+        "meaning": "setiap bulan"
       },
       {
         "kanji": "一度",
         "kana": "いちど",
         "romaji": "ichido",
-        "meaning": "sekali",
-        "imageQuery": "Japanese numbers and counters vocabulary illustration ichido",
-        "imageUrl": ""
+        "meaning": "sekali"
       },
       {
         "kanji": "四つ",
         "kana": "よっつ",
         "romaji": "yottsu",
-        "meaning": "empat buah (penghitung umum)",
-        "imageQuery": "Japanese counting numbers よっつ",
-        "imageUrl": ""
+        "meaning": "empat buah (penghitung umum)"
       },
       {
         "kanji": "五つ",
         "kana": "いつつ",
         "romaji": "itsutsu",
-        "meaning": "lima buah (penghitung umum)",
-        "imageQuery": "Japanese counting numbers いつつ",
-        "imageUrl": ""
+        "meaning": "lima buah (penghitung umum)"
       },
       {
         "kanji": "六つ",
         "kana": "むっつ",
         "romaji": "muttsu",
-        "meaning": "enam buah (penghitung umum)",
-        "imageQuery": "Japanese counting numbers むっつ",
-        "imageUrl": ""
+        "meaning": "enam buah (penghitung umum)"
       },
       {
         "kanji": "七つ",
         "kana": "ななつ",
         "romaji": "nanatsu",
-        "meaning": "tujuh buah (penghitung umum)",
-        "imageQuery": "Japanese counting numbers ななつ",
-        "imageUrl": ""
+        "meaning": "tujuh buah (penghitung umum)"
       },
       {
         "kanji": "八つ",
         "kana": "やっつ",
         "romaji": "yattsu",
-        "meaning": "delapan buah (penghitung umum)",
-        "imageQuery": "Japanese counting numbers やっつ",
-        "imageUrl": ""
+        "meaning": "delapan buah (penghitung umum)"
       },
       {
         "kanji": "九つ",
         "kana": "ここのつ",
         "romaji": "kokonotsu",
-        "meaning": "sembilan buah (penghitung umum)",
-        "imageQuery": "Japanese counting numbers ここのつ",
-        "imageUrl": ""
+        "meaning": "sembilan buah (penghitung umum)"
       },
       {
         "kanji": "十",
         "kana": "とお",
         "romaji": "too",
-        "meaning": "sepuluh buah (penghitung umum)",
-        "imageQuery": "Japanese counting numbers とお",
-        "imageUrl": ""
+        "meaning": "sepuluh buah (penghitung umum)"
       },
       {
         "kanji": "一個～十個",
         "kana": "いっこ、にこ、さんこ、よんこ、ごこ、ろっこ、ななこ、はっこ、きゅうこ、じゅっこ",
         "romaji": "ikko, niko, sanko, yonko, goko, rokko, nanako, hakko, kyuuko, jukko",
-        "meaning": "Penghitung benda kecil atau benda yang dihitung satu per satu; contoh: apel dan telur.",
-        "imageQuery": "Japanese small object counter ko",
-        "imageUrl": ""
+        "meaning": "Penghitung benda kecil atau benda yang dihitung satu per satu; contoh: apel dan telur."
       },
       {
         "kanji": "一枚～十枚",
         "kana": "いちまい、にまい、さんまい、よんまい、ごまい、ろくまい、ななまい、はちまい、きゅうまい、じゅうまい",
         "romaji": "ichimai, nimai, sanmai, yonmai, gomai, rokumai, nanamai, hachimai, kyuumai, juumai",
-        "meaning": "Penghitung benda tipis dan datar; contoh: kertas, foto, atau tiket.",
-        "imageQuery": "Japanese flat object counter mai",
-        "imageUrl": ""
+        "meaning": "Penghitung benda tipis dan datar; contoh: kertas, foto, atau tiket."
       },
       {
         "kanji": "一本～十本",
         "kana": "いっぽん、にほん、さんぼん、よんほん、ごほん、ろっぽん、ななほん、はっぽん、きゅうほん、じゅっぽん",
         "romaji": "ippon, nihon, sanbon, yonhon, gohon, roppon, nanahon, happon, kyuuhon, juppon",
-        "meaning": "Penghitung benda panjang atau silindris; contoh: botol, pensil, dan payung.",
-        "imageQuery": "Japanese long cylindrical object counter hon",
-        "imageUrl": ""
+        "meaning": "Penghitung benda panjang atau silindris; contoh: botol, pensil, dan payung."
       },
       {
         "kanji": "一冊～十冊",
         "kana": "いっさつ、にさつ、さんさつ、よんさつ、ごさつ、ろくさつ、ななさつ、はっさつ、きゅうさつ、じゅっさつ",
         "romaji": "issatsu, nisatsu, sansatsu, yonsatsu, gosatsu, rokusatsu, nanasatsu, hassatsu, kyuusatsu, jussatsu",
-        "meaning": "Penghitung buku, majalah, atau benda yang dijilid.",
-        "imageQuery": "Japanese book counter satsu",
-        "imageUrl": ""
+        "meaning": "Penghitung buku, majalah, atau benda yang dijilid."
       },
       {
         "kanji": "一匹～十匹",
         "kana": "いっぴき、にひき、さんびき、よんひき、ごひき、ろっぴき、ななひき、はっぴき、きゅうひき、じゅっぴき",
         "romaji": "ippiki, nihiki, sanbiki, yonhiki, gohiki, roppiki, nanahiki, happiki, kyuuhiki, juppiki",
-        "meaning": "Penghitung hewan kecil atau hewan yang umum dihitung dengan 匹; contoh: kucing dan ikan.",
-        "imageQuery": "Japanese small animal counter hiki",
-        "imageUrl": ""
+        "meaning": "Penghitung hewan kecil atau hewan yang umum dihitung dengan 匹; contoh: kucing dan ikan."
       },
       {
         "kanji": "一台～十台",
         "kana": "いちだい、にだい、さんだい、よんだい、ごだい、ろくだい、ななだい、はちだい、きゅうだい、じゅうだい",
         "romaji": "ichidai, nidai, sandai, yondai, godai, rokudai, nanadai, hachidai, kyuudai, juudai",
-        "meaning": "Penghitung kendaraan, mesin, atau peralatan besar; contoh: mobil dan komputer.",
-        "imageQuery": "Japanese machine vehicle counter dai",
-        "imageUrl": ""
+        "meaning": "Penghitung kendaraan, mesin, atau peralatan besar; contoh: mobil dan komputer."
       },
       {
         "kanji": "一杯～十杯",
         "kana": "いっぱい、にはい、さんばい、よんはい、ごはい、ろっぱい、ななはい、はっぱい、きゅうはい、じゅっぱい",
         "romaji": "ippai, nihai, sanbai, yonhai, gohai, roppai, nanahai, happai, kyuuhai, juppai",
-        "meaning": "Penghitung gelas, cangkir, atau mangkuk berisi sesuatu; contoh: air dan kopi.",
-        "imageQuery": "Japanese cupful counter hai",
-        "imageUrl": ""
+        "meaning": "Penghitung gelas, cangkir, atau mangkuk berisi sesuatu; contoh: air dan kopi."
       },
       {
         "kanji": "一回～十回",
         "kana": "いっかい、にかい、さんかい、よんかい、ごかい、ろっかい、ななかい、はっかい、きゅうかい、じゅっかい",
         "romaji": "ikkai, nikai, sankai, yonkai, gokai, rokkai, nanakai, hakkai, kyuukai, jukkai",
-        "meaning": "Penghitung frekuensi atau jumlah kejadian: satu kali sampai sepuluh kali.",
-        "imageQuery": "Japanese frequency counter kai",
-        "imageUrl": ""
+        "meaning": "Penghitung frekuensi atau jumlah kejadian: satu kali sampai sepuluh kali."
       },
       {
         "kanji": "一階～十階",
         "kana": "いっかい、にかい、さんがい（さんかい）、よんかい、ごかい、ろっかい、ななかい、はっかい、きゅうかい、じゅっかい",
         "romaji": "ikkai, nikai, sangai (sankai), yonkai, gokai, rokkai, nanakai, hakkai, kyuukai, jukkai",
-        "meaning": "Penghitung lantai gedung; lantai 3 lazim dibaca さんがい, dan さんかい juga dijumpai.",
-        "imageQuery": "Japanese floor number counter kai",
-        "imageUrl": ""
+        "meaning": "Penghitung lantai gedung; lantai 3 lazim dibaca さんがい, dan さんかい juga dijumpai."
       },
       {
         "kanji": "一歳～十歳",
         "kana": "いっさい、にさい、さんさい、よんさい、ごさい、ろくさい、ななさい、はっさい、きゅうさい、じゅっさい",
         "romaji": "issai, nisai, sansai, yonsai, gosai, rokusai, nanasai, hassai, kyuusai, jussai",
-        "meaning": "Penghitung usia; usia 20 tahun memiliki bacaan khusus 二十歳（はたち）.",
-        "imageQuery": "Japanese age counter sai",
-        "imageUrl": ""
+        "meaning": "Penghitung usia; usia 20 tahun memiliki bacaan khusus 二十歳（はたち）."
       },
       {
         "kanji": "一足～十足",
         "kana": "いっそく、にそく、さんぞく、よんそく、ごそく、ろくそく、ななそく、はっそく、きゅうそく、じゅっそく",
         "romaji": "issoku, nisoku, sanzoku, yonsoku, gosoku, rokusoku, nanasoku, hassoku, kyuusoku, jussoku",
-        "meaning": "Penghitung pasangan alas kaki atau kaus kaki; contoh: sepasang sepatu.",
-        "imageQuery": "Japanese pair of footwear counter soku",
-        "imageUrl": ""
+        "meaning": "Penghitung pasangan alas kaki atau kaus kaki; contoh: sepasang sepatu."
       },
       {
         "kanji": "一羽～十羽",
         "kana": "いちわ、にわ、さんわ、よんわ、ごわ、ろくわ、ななわ、はちわ、きゅうわ、じゅうわ",
         "romaji": "ichiwa, niwa, sanwa, yonwa, gowa, rokuwa, nanawa, hachiwa, kyuuwa, juuwa",
-        "meaning": "Penghitung burung; dalam beberapa konteks, hewan kecil tertentu juga dapat dihitung dengan penghitung lain.",
-        "imageQuery": "Japanese bird counter wa",
-        "imageUrl": ""
+        "meaning": "Penghitung burung; dalam beberapa konteks, hewan kecil tertentu juga dapat dihitung dengan penghitung lain."
       },
       {
         "kanji": "一頭～十頭",
         "kana": "いっとう、にとう、さんとう、よんとう、ごとう、ろくとう、ななとう、はっとう、きゅうとう、じゅっとう",
         "romaji": "ittou, nitou, santou, yontou, gotou, rokutou, nanatou, hattou, kyuutou, juttou",
-        "meaning": "Penghitung hewan besar, misalnya sapi, kuda, atau gajah.",
-        "imageQuery": "Japanese large animal counter tou",
-        "imageUrl": ""
+        "meaning": "Penghitung hewan besar, misalnya sapi, kuda, atau gajah."
       },
       {
         "kanji": "三人",
         "kana": "さんにん",
         "romaji": "sannin",
-        "meaning": "tiga orang",
-        "imageQuery": "Japanese people counting counter さんにん",
-        "imageUrl": ""
+        "meaning": "tiga orang"
       },
       {
         "kanji": "四人",
         "kana": "よにん",
         "romaji": "yonin",
-        "meaning": "empat orang",
-        "imageQuery": "Japanese people counting counter よにん",
-        "imageUrl": ""
+        "meaning": "empat orang"
       },
       {
         "kanji": "五人",
         "kana": "ごにん",
         "romaji": "gonin",
-        "meaning": "lima orang",
-        "imageQuery": "Japanese people counting counter ごにん",
-        "imageUrl": ""
+        "meaning": "lima orang"
       },
       {
         "kanji": "六人",
         "kana": "ろくにん",
         "romaji": "rokunin",
-        "meaning": "enam orang",
-        "imageQuery": "Japanese people counting counter ろくにん",
-        "imageUrl": ""
+        "meaning": "enam orang"
       },
       {
         "kanji": "七人",
         "kana": "ななにん／しちにん",
         "romaji": "nananin / shichinin",
-        "meaning": "tujuh orang",
-        "imageQuery": "Japanese people counting counter ななにん／しちにん",
-        "imageUrl": ""
+        "meaning": "tujuh orang"
       },
       {
         "kanji": "八人",
         "kana": "はちにん",
         "romaji": "hachinin",
-        "meaning": "delapan orang",
-        "imageQuery": "Japanese people counting counter はちにん",
-        "imageUrl": ""
+        "meaning": "delapan orang"
       },
       {
         "kanji": "九人",
         "kana": "きゅうにん",
         "romaji": "kyuunin",
-        "meaning": "sembilan orang",
-        "imageQuery": "Japanese people counting counter きゅうにん",
-        "imageUrl": ""
+        "meaning": "sembilan orang"
       },
       {
         "kanji": "十人",
         "kana": "じゅうにん",
         "romaji": "juunin",
-        "meaning": "sepuluh orang",
-        "imageQuery": "Japanese people counting counter じゅうにん",
-        "imageUrl": ""
+        "meaning": "sepuluh orang"
       }
     ]
   },
@@ -407,121 +321,91 @@
         "kanji": "天気",
         "kana": "てんき",
         "romaji": "tenki",
-        "meaning": "cuaca",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration tenki",
-        "imageUrl": ""
+        "meaning": "cuaca"
       },
       {
         "kanji": "晴れ",
         "kana": "はれ",
         "romaji": "hare",
-        "meaning": "cerah",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration hare",
-        "imageUrl": ""
+        "meaning": "cerah"
       },
       {
         "kanji": "曇り",
         "kana": "くもり",
         "romaji": "kumori",
-        "meaning": "berawan",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration kumori",
-        "imageUrl": ""
+        "meaning": "berawan"
       },
       {
         "kanji": "雨",
         "kana": "あめ",
         "romaji": "ame",
-        "meaning": "hujan",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration ame",
-        "imageUrl": ""
+        "meaning": "hujan"
       },
       {
         "kanji": "雪",
         "kana": "ゆき",
         "romaji": "yuki",
-        "meaning": "salju",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration yuki",
-        "imageUrl": ""
+        "meaning": "salju"
       },
       {
         "kanji": "風",
         "kana": "かぜ",
         "romaji": "kaze",
-        "meaning": "angin",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration kaze",
-        "imageUrl": ""
+        "meaning": "angin"
       },
       {
         "kanji": "暖かい",
         "kana": "あたたかい",
         "romaji": "atatakai",
-        "meaning": "hangat",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration atatakai",
-        "imageUrl": ""
+        "meaning": "hangat"
       },
       {
         "kanji": "涼しい",
         "kana": "すずしい",
         "romaji": "suzushii",
-        "meaning": "sejuk",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration suzushii",
-        "imageUrl": ""
+        "meaning": "sejuk"
       },
       {
         "kanji": "暑い",
         "kana": "あつい",
         "romaji": "atsui",
-        "meaning": "panas",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration atsui",
-        "imageUrl": ""
+        "meaning": "panas"
       },
       {
         "kanji": "寒い",
         "kana": "さむい",
         "romaji": "samui",
-        "meaning": "dingin",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration samui",
-        "imageUrl": ""
+        "meaning": "dingin"
       },
       {
         "kanji": "春",
         "kana": "はる",
         "romaji": "haru",
-        "meaning": "musim semi",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration haru",
-        "imageUrl": ""
+        "meaning": "musim semi"
       },
       {
         "kanji": "夏",
         "kana": "なつ",
         "romaji": "natsu",
-        "meaning": "musim panas",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration natsu",
-        "imageUrl": ""
+        "meaning": "musim panas"
       },
       {
         "kanji": "秋",
         "kana": "あき",
         "romaji": "aki",
-        "meaning": "musim gugur",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration aki",
-        "imageUrl": ""
+        "meaning": "musim gugur"
       },
       {
         "kanji": "冬",
         "kana": "ふゆ",
         "romaji": "fuyu",
-        "meaning": "musim dingin",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration fuyu",
-        "imageUrl": ""
+        "meaning": "musim dingin"
       },
       {
         "kanji": "季節",
         "kana": "きせつ",
         "romaji": "kisetsu",
-        "meaning": "musim",
-        "imageQuery": "Japanese weather and seasons vocabulary illustration kisetsu",
-        "imageUrl": ""
+        "meaning": "musim"
       }
     ]
   },
@@ -558,121 +442,91 @@
         "kanji": "欲しい",
         "kana": "ほしい",
         "romaji": "hoshii",
-        "meaning": "ingin memiliki",
-        "imageQuery": "Japanese wants and plans vocabulary illustration hoshii",
-        "imageUrl": ""
+        "meaning": "ingin memiliki"
       },
       {
         "kanji": "買い物",
         "kana": "かいもの",
         "romaji": "kaimono",
-        "meaning": "belanja",
-        "imageQuery": "Japanese wants and plans vocabulary illustration kaimono",
-        "imageUrl": ""
+        "meaning": "belanja"
       },
       {
         "kanji": "遊ぶ",
         "kana": "あそぶ",
         "romaji": "asobu",
-        "meaning": "bermain",
-        "imageQuery": "Japanese wants and plans vocabulary illustration asobu",
-        "imageUrl": ""
+        "meaning": "bermain"
       },
       {
         "kanji": "泳ぐ",
         "kana": "およぐ",
         "romaji": "oyogu",
-        "meaning": "berenang",
-        "imageQuery": "Japanese wants and plans vocabulary illustration oyogu",
-        "imageUrl": ""
+        "meaning": "berenang"
       },
       {
         "kanji": "会う",
         "kana": "あう",
         "romaji": "au",
-        "meaning": "bertemu",
-        "imageQuery": "Japanese wants and plans vocabulary illustration au",
-        "imageUrl": ""
+        "meaning": "bertemu"
       },
       {
         "kanji": "休む",
         "kana": "やすむ",
         "romaji": "yasumu",
-        "meaning": "beristirahat/libur",
-        "imageQuery": "Japanese wants and plans vocabulary illustration yasumu",
-        "imageUrl": ""
+        "meaning": "beristirahat/libur"
       },
       {
         "kanji": "習う",
         "kana": "ならう",
         "romaji": "narau",
-        "meaning": "belajar dari seseorang",
-        "imageQuery": "Japanese wants and plans vocabulary illustration narau",
-        "imageUrl": ""
+        "meaning": "belajar dari seseorang"
       },
       {
         "kanji": "練習",
         "kana": "れんしゅう",
         "romaji": "renshuu",
-        "meaning": "latihan",
-        "imageQuery": "Japanese wants and plans vocabulary illustration renshuu",
-        "imageUrl": ""
+        "meaning": "latihan"
       },
       {
         "kanji": "迎える",
         "kana": "むかえる",
         "romaji": "mukaeru",
-        "meaning": "menjemput/menyambut",
-        "imageQuery": "Japanese wants and plans vocabulary illustration mukaeru",
-        "imageUrl": ""
+        "meaning": "menjemput/menyambut"
       },
       {
         "kanji": "散歩",
         "kana": "さんぽ",
         "romaji": "sanpo",
-        "meaning": "jalan-jalan",
-        "imageQuery": "Japanese wants and plans vocabulary illustration sanpo",
-        "imageUrl": ""
+        "meaning": "jalan-jalan"
       },
       {
         "kanji": "海",
         "kana": "うみ",
         "romaji": "umi",
-        "meaning": "laut",
-        "imageQuery": "Japanese wants and plans vocabulary illustration umi",
-        "imageUrl": ""
+        "meaning": "laut"
       },
       {
         "kanji": "山",
         "kana": "やま",
         "romaji": "yama",
-        "meaning": "gunung",
-        "imageQuery": "Japanese wants and plans vocabulary illustration yama",
-        "imageUrl": ""
+        "meaning": "gunung"
       },
       {
         "kanji": "温泉",
         "kana": "おんせん",
         "romaji": "onsen",
-        "meaning": "pemandian air panas",
-        "imageQuery": "Japanese wants and plans vocabulary illustration onsen",
-        "imageUrl": ""
+        "meaning": "pemandian air panas"
       },
       {
         "kanji": "美術館",
         "kana": "びじゅつかん",
         "romaji": "bijutsukan",
-        "meaning": "museum seni",
-        "imageQuery": "Japanese wants and plans vocabulary illustration bijutsukan",
-        "imageUrl": ""
+        "meaning": "museum seni"
       },
       {
         "kanji": "動物園",
         "kana": "どうぶつえん",
         "romaji": "doubutsuen",
-        "meaning": "kebun binatang",
-        "imageQuery": "Japanese wants and plans vocabulary illustration doubutsuen",
-        "imageUrl": ""
+        "meaning": "kebun binatang"
       }
     ]
   },
@@ -709,121 +563,91 @@
         "kanji": "書く",
         "kana": "かく",
         "romaji": "kaku",
-        "meaning": "menulis",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration kaku",
-        "imageUrl": ""
+        "meaning": "menulis"
       },
       {
         "kanji": "待つ",
         "kana": "まつ",
         "romaji": "matsu",
-        "meaning": "menunggu",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration matsu",
-        "imageUrl": ""
+        "meaning": "menunggu"
       },
       {
         "kanji": "持つ",
         "kana": "もつ",
         "romaji": "motsu",
-        "meaning": "membawa/memegang",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration motsu",
-        "imageUrl": ""
+        "meaning": "membawa/memegang"
       },
       {
         "kanji": "開ける",
         "kana": "あける",
         "romaji": "akeru",
-        "meaning": "membuka",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration akeru",
-        "imageUrl": ""
+        "meaning": "membuka"
       },
       {
         "kanji": "閉める",
         "kana": "しめる",
         "romaji": "shimeru",
-        "meaning": "menutup",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration shimeru",
-        "imageUrl": ""
+        "meaning": "menutup"
       },
       {
         "kanji": "教科書",
         "kana": "きょうかしょ",
         "romaji": "kyoukasho",
-        "meaning": "buku pelajaran",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration kyoukasho",
-        "imageUrl": ""
+        "meaning": "buku pelajaran"
       },
       {
         "kanji": "名前",
         "kana": "なまえ",
         "romaji": "namae",
-        "meaning": "nama",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration namae",
-        "imageUrl": ""
+        "meaning": "nama"
       },
       {
         "kanji": "住所",
         "kana": "じゅうしょ",
         "romaji": "juusho",
-        "meaning": "alamat",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration juusho",
-        "imageUrl": ""
+        "meaning": "alamat"
       },
       {
         "kanji": "電話番号",
         "kana": "でんわばんごう",
         "romaji": "denwabangou",
-        "meaning": "nomor telepon",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration denwabangou",
-        "imageUrl": ""
+        "meaning": "nomor telepon"
       },
       {
         "kanji": "荷物",
         "kana": "にもつ",
         "romaji": "nimotsu",
-        "meaning": "barang bawaan",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration nimotsu",
-        "imageUrl": ""
+        "meaning": "barang bawaan"
       },
       {
         "kanji": "窓",
         "kana": "まど",
         "romaji": "mado",
-        "meaning": "jendela",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration mado",
-        "imageUrl": ""
+        "meaning": "jendela"
       },
       {
         "kanji": "ドア",
         "kana": "ドア",
         "romaji": "doa",
-        "meaning": "pintu",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration doa",
-        "imageUrl": ""
+        "meaning": "pintu"
       },
       {
         "kanji": "ページ",
         "kana": "ページ",
         "romaji": "peeji",
-        "meaning": "halaman",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration peeji",
-        "imageUrl": ""
+        "meaning": "halaman"
       },
       {
         "kanji": "ゆっくり",
         "kana": "ゆっくり",
         "romaji": "yukkuri",
-        "meaning": "pelan-pelan",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration yukkuri",
-        "imageUrl": ""
+        "meaning": "pelan-pelan"
       },
       {
         "kanji": "もう一度",
         "kana": "もういちど",
         "romaji": "mouichido",
-        "meaning": "sekali lagi",
-        "imageQuery": "Japanese requests and assistance vocabulary illustration mouichido",
-        "imageUrl": ""
+        "meaning": "sekali lagi"
       }
     ]
   },
@@ -860,121 +684,91 @@
         "kanji": "写真",
         "kana": "しゃしん",
         "romaji": "shashin",
-        "meaning": "foto",
-        "imageQuery": "Japanese permission and rules vocabulary illustration shashin",
-        "imageUrl": ""
+        "meaning": "foto"
       },
       {
         "kanji": "撮る",
         "kana": "とる",
         "romaji": "toru",
-        "meaning": "mengambil foto",
-        "imageQuery": "Japanese permission and rules vocabulary illustration toru",
-        "imageUrl": ""
+        "meaning": "mengambil foto"
       },
       {
         "kanji": "使う",
         "kana": "つかう",
         "romaji": "tsukau",
-        "meaning": "menggunakan",
-        "imageQuery": "Japanese permission and rules vocabulary illustration tsukau",
-        "imageUrl": ""
+        "meaning": "menggunakan"
       },
       {
         "kanji": "入る",
         "kana": "はいる",
         "romaji": "hairu",
-        "meaning": "masuk",
-        "imageQuery": "Japanese permission and rules vocabulary illustration hairu",
-        "imageUrl": ""
+        "meaning": "masuk"
       },
       {
         "kanji": "出る",
         "kana": "でる",
         "romaji": "deru",
-        "meaning": "keluar",
-        "imageQuery": "Japanese permission and rules vocabulary illustration deru",
-        "imageUrl": ""
+        "meaning": "keluar"
       },
       {
         "kanji": "座る",
         "kana": "すわる",
         "romaji": "suwaru",
-        "meaning": "duduk",
-        "imageQuery": "Japanese permission and rules vocabulary illustration suwaru",
-        "imageUrl": ""
+        "meaning": "duduk"
       },
       {
         "kanji": "立つ",
         "kana": "たつ",
         "romaji": "tatsu",
-        "meaning": "berdiri",
-        "imageQuery": "Japanese permission and rules vocabulary illustration tatsu",
-        "imageUrl": ""
+        "meaning": "berdiri"
       },
       {
         "kanji": "走る",
         "kana": "はしる",
         "romaji": "hashiru",
-        "meaning": "berlari",
-        "imageQuery": "Japanese permission and rules vocabulary illustration hashiru",
-        "imageUrl": ""
+        "meaning": "berlari"
       },
       {
         "kanji": "働く",
         "kana": "はたらく",
         "romaji": "hataraku",
-        "meaning": "bekerja",
-        "imageQuery": "Japanese permission and rules vocabulary illustration hataraku",
-        "imageUrl": ""
+        "meaning": "bekerja"
       },
       {
         "kanji": "吸う",
         "kana": "すう",
         "romaji": "suu",
-        "meaning": "mengisap/merokok",
-        "imageQuery": "Japanese permission and rules vocabulary illustration suu",
-        "imageUrl": ""
+        "meaning": "mengisap/merokok"
       },
       {
         "kanji": "禁煙",
         "kana": "きんえん",
         "romaji": "kinen",
-        "meaning": "dilarang merokok",
-        "imageQuery": "Japanese permission and rules vocabulary illustration kinen",
-        "imageUrl": ""
+        "meaning": "dilarang merokok"
       },
       {
         "kanji": "禁止",
         "kana": "きんし",
         "romaji": "kinshi",
-        "meaning": "larangan",
-        "imageQuery": "Japanese permission and rules vocabulary illustration kinshi",
-        "imageUrl": ""
+        "meaning": "larangan"
       },
       {
         "kanji": "規則",
         "kana": "きそく",
         "romaji": "kisoku",
-        "meaning": "peraturan",
-        "imageQuery": "Japanese permission and rules vocabulary illustration kisoku",
-        "imageUrl": ""
+        "meaning": "peraturan"
       },
       {
         "kanji": "危ない",
         "kana": "あぶない",
         "romaji": "abunai",
-        "meaning": "berbahaya",
-        "imageQuery": "Japanese permission and rules vocabulary illustration abunai",
-        "imageUrl": ""
+        "meaning": "berbahaya"
       },
       {
         "kanji": "安全",
         "kana": "あんぜん",
         "romaji": "anzen",
-        "meaning": "aman",
-        "imageQuery": "Japanese permission and rules vocabulary illustration anzen",
-        "imageUrl": ""
+        "meaning": "aman"
       }
     ]
   },
@@ -1011,121 +805,91 @@
         "kanji": "起きる",
         "kana": "おきる",
         "romaji": "okiru",
-        "meaning": "bangun",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration okiru",
-        "imageUrl": ""
+        "meaning": "bangun"
       },
       {
         "kanji": "顔",
         "kana": "かお",
         "romaji": "kao",
-        "meaning": "wajah",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration kao",
-        "imageUrl": ""
+        "meaning": "wajah"
       },
       {
         "kanji": "洗う",
         "kana": "あらう",
         "romaji": "arau",
-        "meaning": "mencuci",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration arau",
-        "imageUrl": ""
+        "meaning": "mencuci"
       },
       {
         "kanji": "着替える",
         "kana": "きがえる",
         "romaji": "kigaeru",
-        "meaning": "berganti pakaian",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration kigaeru",
-        "imageUrl": ""
+        "meaning": "berganti pakaian"
       },
       {
         "kanji": "朝ご飯",
         "kana": "あさごはん",
         "romaji": "asagohan",
-        "meaning": "sarapan",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration asagohan",
-        "imageUrl": ""
+        "meaning": "sarapan"
       },
       {
         "kanji": "出発",
         "kana": "しゅっぱつ",
         "romaji": "shuppatsu",
-        "meaning": "keberangkatan",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration shuppatsu",
-        "imageUrl": ""
+        "meaning": "keberangkatan"
       },
       {
         "kanji": "到着",
         "kana": "とうちゃく",
         "romaji": "touchaku",
-        "meaning": "kedatangan",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration touchaku",
-        "imageUrl": ""
+        "meaning": "kedatangan"
       },
       {
         "kanji": "宿題",
         "kana": "しゅくだい",
         "romaji": "shukudai",
-        "meaning": "pekerjaan rumah",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration shukudai",
-        "imageUrl": ""
+        "meaning": "pekerjaan rumah"
       },
       {
         "kanji": "掃除",
         "kana": "そうじ",
         "romaji": "souji",
-        "meaning": "bersih-bersih",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration souji",
-        "imageUrl": ""
+        "meaning": "bersih-bersih"
       },
       {
         "kanji": "洗濯",
         "kana": "せんたく",
         "romaji": "sentaku",
-        "meaning": "mencuci pakaian",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration sentaku",
-        "imageUrl": ""
+        "meaning": "mencuci pakaian"
       },
       {
         "kanji": "夕飯",
         "kana": "ゆうはん",
         "romaji": "yuuhan",
-        "meaning": "makan malam",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration yuuhan",
-        "imageUrl": ""
+        "meaning": "makan malam"
       },
       {
         "kanji": "寝る",
         "kana": "ねる",
         "romaji": "neru",
-        "meaning": "tidur",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration neru",
-        "imageUrl": ""
+        "meaning": "tidur"
       },
       {
         "kanji": "それから",
         "kana": "それから",
         "romaji": "sorekara",
-        "meaning": "setelah itu",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration sorekara",
-        "imageUrl": ""
+        "meaning": "setelah itu"
       },
       {
         "kanji": "先に",
         "kana": "さきに",
         "romaji": "sakini",
-        "meaning": "lebih dahulu",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration sakini",
-        "imageUrl": ""
+        "meaning": "lebih dahulu"
       },
       {
         "kanji": "最後",
         "kana": "さいご",
         "romaji": "saigo",
-        "meaning": "terakhir",
-        "imageQuery": "Japanese sequence of actions vocabulary illustration saigo",
-        "imageUrl": ""
+        "meaning": "terakhir"
       }
     ]
   },
@@ -1162,121 +926,91 @@
         "kanji": "捨てる",
         "kana": "すてる",
         "romaji": "suteru",
-        "meaning": "membuang",
-        "imageQuery": "Japanese duties and rules vocabulary illustration suteru",
-        "imageUrl": ""
+        "meaning": "membuang"
       },
       {
         "kanji": "守る",
         "kana": "まもる",
         "romaji": "mamoru",
-        "meaning": "mematuhi/menjaga",
-        "imageQuery": "Japanese duties and rules vocabulary illustration mamoru",
-        "imageUrl": ""
+        "meaning": "mematuhi/menjaga"
       },
       {
         "kanji": "必要",
         "kana": "ひつよう",
         "romaji": "hitsuyou",
-        "meaning": "perlu",
-        "imageQuery": "Japanese duties and rules vocabulary illustration hitsuyou",
-        "imageUrl": ""
+        "meaning": "perlu"
       },
       {
         "kanji": "義務",
         "kana": "ぎむ",
         "romaji": "gimu",
-        "meaning": "kewajiban",
-        "imageQuery": "Japanese duties and rules vocabulary illustration gimu",
-        "imageUrl": ""
+        "meaning": "kewajiban"
       },
       {
         "kanji": "薬",
         "kana": "くすり",
         "romaji": "kusuri",
-        "meaning": "obat",
-        "imageQuery": "Japanese duties and rules vocabulary illustration kusuri",
-        "imageUrl": ""
+        "meaning": "obat"
       },
       {
         "kanji": "飲む",
         "kana": "のむ",
         "romaji": "nomu",
-        "meaning": "minum",
-        "imageQuery": "Japanese duties and rules vocabulary illustration nomu",
-        "imageUrl": ""
+        "meaning": "minum"
       },
       {
         "kanji": "払う",
         "kana": "はらう",
         "romaji": "harau",
-        "meaning": "membayar",
-        "imageQuery": "Japanese duties and rules vocabulary illustration harau",
-        "imageUrl": ""
+        "meaning": "membayar"
       },
       {
         "kanji": "提出",
         "kana": "ていしゅつ",
         "romaji": "teishutsu",
-        "meaning": "penyerahan",
-        "imageQuery": "Japanese duties and rules vocabulary illustration teishutsu",
-        "imageUrl": ""
+        "meaning": "penyerahan"
       },
       {
         "kanji": "書類",
         "kana": "しょるい",
         "romaji": "shorui",
-        "meaning": "dokumen",
-        "imageQuery": "Japanese duties and rules vocabulary illustration shorui",
-        "imageUrl": ""
+        "meaning": "dokumen"
       },
       {
         "kanji": "遅刻",
         "kana": "ちこく",
         "romaji": "chikoku",
-        "meaning": "terlambat",
-        "imageQuery": "Japanese duties and rules vocabulary illustration chikoku",
-        "imageUrl": ""
+        "meaning": "terlambat"
       },
       {
         "kanji": "早退",
         "kana": "そうたい",
         "romaji": "soutai",
-        "meaning": "pulang lebih awal",
-        "imageQuery": "Japanese duties and rules vocabulary illustration soutai",
-        "imageUrl": ""
+        "meaning": "pulang lebih awal"
       },
       {
         "kanji": "確認",
         "kana": "かくにん",
         "romaji": "kakunin",
-        "meaning": "pemeriksaan/konfirmasi",
-        "imageQuery": "Japanese duties and rules vocabulary illustration kakunin",
-        "imageUrl": ""
+        "meaning": "pemeriksaan/konfirmasi"
       },
       {
         "kanji": "予約",
         "kana": "よやく",
         "romaji": "yoyaku",
-        "meaning": "reservasi",
-        "imageQuery": "Japanese duties and rules vocabulary illustration yoyaku",
-        "imageUrl": ""
+        "meaning": "reservasi"
       },
       {
         "kanji": "期限",
         "kana": "きげん",
         "romaji": "kigen",
-        "meaning": "batas waktu",
-        "imageQuery": "Japanese duties and rules vocabulary illustration kigen",
-        "imageUrl": ""
+        "meaning": "batas waktu"
       },
       {
         "kanji": "忘れる",
         "kana": "わすれる",
         "romaji": "wasureru",
-        "meaning": "lupa",
-        "imageQuery": "Japanese duties and rules vocabulary illustration wasureru",
-        "imageUrl": ""
+        "meaning": "lupa"
       }
     ]
   },
@@ -1313,121 +1047,91 @@
         "kanji": "泳ぐ",
         "kana": "およぐ",
         "romaji": "oyogu",
-        "meaning": "berenang",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration oyogu",
-        "imageUrl": ""
+        "meaning": "berenang"
       },
       {
         "kanji": "弾く",
         "kana": "ひく",
         "romaji": "hiku",
-        "meaning": "memainkan alat musik",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration hiku",
-        "imageUrl": ""
+        "meaning": "memainkan alat musik"
       },
       {
         "kanji": "歌う",
         "kana": "うたう",
         "romaji": "utau",
-        "meaning": "bernyanyi",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration utau",
-        "imageUrl": ""
+        "meaning": "bernyanyi"
       },
       {
         "kanji": "踊る",
         "kana": "おどる",
         "romaji": "odoru",
-        "meaning": "menari",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration odoru",
-        "imageUrl": ""
+        "meaning": "menari"
       },
       {
         "kanji": "運転する",
         "kana": "うんてんする",
         "romaji": "untensuru",
-        "meaning": "mengemudi",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration untensuru",
-        "imageUrl": ""
+        "meaning": "mengemudi"
       },
       {
         "kanji": "料理する",
         "kana": "りょうりする",
         "romaji": "ryourisuru",
-        "meaning": "memasak",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration ryourisuru",
-        "imageUrl": ""
+        "meaning": "memasak"
       },
       {
         "kanji": "予約する",
         "kana": "よやくする",
         "romaji": "yoyakusuru",
-        "meaning": "memesan",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration yoyakusuru",
-        "imageUrl": ""
+        "meaning": "memesan"
       },
       {
         "kanji": "説明する",
         "kana": "せつめいする",
         "romaji": "setsumeisuru",
-        "meaning": "menjelaskan",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration setsumeisuru",
-        "imageUrl": ""
+        "meaning": "menjelaskan"
       },
       {
         "kanji": "掃除する",
         "kana": "そうじする",
         "romaji": "soujisuru",
-        "meaning": "membersihkan",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration soujisuru",
-        "imageUrl": ""
+        "meaning": "membersihkan"
       },
       {
         "kanji": "歯",
         "kana": "は",
         "romaji": "ha",
-        "meaning": "gigi",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration ha",
-        "imageUrl": ""
+        "meaning": "gigi"
       },
       {
         "kanji": "磨く",
         "kana": "みがく",
         "romaji": "migaku",
-        "meaning": "menyikat/menggosok",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration migaku",
-        "imageUrl": ""
+        "meaning": "menyikat/menggosok"
       },
       {
         "kanji": "寝る",
         "kana": "ねる",
         "romaji": "neru",
-        "meaning": "tidur",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration neru",
-        "imageUrl": ""
+        "meaning": "tidur"
       },
       {
         "kanji": "趣味",
         "kana": "しゅみ",
         "romaji": "shumi",
-        "meaning": "hobi",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration shumi",
-        "imageUrl": ""
+        "meaning": "hobi"
       },
       {
         "kanji": "資格",
         "kana": "しかく",
         "romaji": "shikaku",
-        "meaning": "kualifikasi",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration shikaku",
-        "imageUrl": ""
+        "meaning": "kualifikasi"
       },
       {
         "kanji": "経験",
         "kana": "けいけん",
         "romaji": "keiken",
-        "meaning": "pengalaman",
-        "imageQuery": "Japanese skills and hobbies vocabulary illustration keiken",
-        "imageUrl": ""
+        "meaning": "pengalaman"
       }
     ]
   },
@@ -1464,121 +1168,91 @@
         "kanji": "登る",
         "kana": "のぼる",
         "romaji": "noboru",
-        "meaning": "mendaki",
-        "imageQuery": "Japanese experience and change vocabulary illustration noboru",
-        "imageUrl": ""
+        "meaning": "mendaki"
       },
       {
         "kanji": "旅行する",
         "kana": "りょこうする",
         "romaji": "ryokousuru",
-        "meaning": "bepergian",
-        "imageQuery": "Japanese experience and change vocabulary illustration ryokousuru",
-        "imageUrl": ""
+        "meaning": "bepergian"
       },
       {
         "kanji": "泊まる",
         "kana": "とまる",
         "romaji": "tomaru",
-        "meaning": "menginap",
-        "imageQuery": "Japanese experience and change vocabulary illustration tomaru",
-        "imageUrl": ""
+        "meaning": "menginap"
       },
       {
         "kanji": "参加する",
         "kana": "さんかする",
         "romaji": "sankasuru",
-        "meaning": "berpartisipasi",
-        "imageQuery": "Japanese experience and change vocabulary illustration sankasuru",
-        "imageUrl": ""
+        "meaning": "berpartisipasi"
       },
       {
         "kanji": "結婚する",
         "kana": "けっこんする",
         "romaji": "kekkonsuru",
-        "meaning": "menikah",
-        "imageQuery": "Japanese experience and change vocabulary illustration kekkonsuru",
-        "imageUrl": ""
+        "meaning": "menikah"
       },
       {
         "kanji": "卒業する",
         "kana": "そつぎょうする",
         "romaji": "sotsugyousuru",
-        "meaning": "lulus",
-        "imageQuery": "Japanese experience and change vocabulary illustration sotsugyousuru",
-        "imageUrl": ""
+        "meaning": "lulus"
       },
       {
         "kanji": "成長する",
         "kana": "せいちょうする",
         "romaji": "seichousuru",
-        "meaning": "bertumbuh",
-        "imageQuery": "Japanese experience and change vocabulary illustration seichousuru",
-        "imageUrl": ""
+        "meaning": "bertumbuh"
       },
       {
         "kanji": "若い",
         "kana": "わかい",
         "romaji": "wakai",
-        "meaning": "muda",
-        "imageQuery": "Japanese experience and change vocabulary illustration wakai",
-        "imageUrl": ""
+        "meaning": "muda"
       },
       {
         "kanji": "忙しい",
         "kana": "いそがしい",
         "romaji": "isogashii",
-        "meaning": "sibuk",
-        "imageQuery": "Japanese experience and change vocabulary illustration isogashii",
-        "imageUrl": ""
+        "meaning": "sibuk"
       },
       {
         "kanji": "元気",
         "kana": "げんき",
         "romaji": "genki",
-        "meaning": "sehat/bersemangat",
-        "imageQuery": "Japanese experience and change vocabulary illustration genki",
-        "imageUrl": ""
+        "meaning": "sehat/bersemangat"
       },
       {
         "kanji": "有名",
         "kana": "ゆうめい",
         "romaji": "yuumei",
-        "meaning": "terkenal",
-        "imageQuery": "Japanese experience and change vocabulary illustration yuumei",
-        "imageUrl": ""
+        "meaning": "terkenal"
       },
       {
         "kanji": "医者",
         "kana": "いしゃ",
         "romaji": "isha",
-        "meaning": "dokter",
-        "imageQuery": "Japanese experience and change vocabulary illustration isha",
-        "imageUrl": ""
+        "meaning": "dokter"
       },
       {
         "kanji": "大人",
         "kana": "おとな",
         "romaji": "otona",
-        "meaning": "orang dewasa",
-        "imageQuery": "Japanese experience and change vocabulary illustration otona",
-        "imageUrl": ""
+        "meaning": "orang dewasa"
       },
       {
         "kanji": "子ども",
         "kana": "こども",
         "romaji": "kodomo",
-        "meaning": "anak",
-        "imageQuery": "Japanese experience and change vocabulary illustration kodomo",
-        "imageUrl": ""
+        "meaning": "anak"
       },
       {
         "kanji": "昔",
         "kana": "むかし",
         "romaji": "mukashi",
-        "meaning": "dahulu",
-        "imageQuery": "Japanese experience and change vocabulary illustration mukashi",
-        "imageUrl": ""
+        "meaning": "dahulu"
       }
     ]
   },
@@ -1615,121 +1289,91 @@
         "kanji": "普通",
         "kana": "ふつう",
         "romaji": "futsuu",
-        "meaning": "biasa/umum",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration futsuu",
-        "imageUrl": ""
+        "meaning": "biasa/umum"
       },
       {
         "kanji": "丁寧",
         "kana": "ていねい",
         "romaji": "teinei",
-        "meaning": "sopan/teliti",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration teinei",
-        "imageUrl": ""
+        "meaning": "sopan/teliti"
       },
       {
         "kanji": "会話",
         "kana": "かいわ",
         "romaji": "kaiwa",
-        "meaning": "percakapan",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration kaiwa",
-        "imageUrl": ""
+        "meaning": "percakapan"
       },
       {
         "kanji": "意見",
         "kana": "いけん",
         "romaji": "iken",
-        "meaning": "pendapat",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration iken",
-        "imageUrl": ""
+        "meaning": "pendapat"
       },
       {
         "kanji": "思う",
         "kana": "おもう",
         "romaji": "omou",
-        "meaning": "berpikir",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration omou",
-        "imageUrl": ""
+        "meaning": "berpikir"
       },
       {
         "kanji": "言う",
         "kana": "いう",
         "romaji": "iu",
-        "meaning": "mengatakan",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration iu",
-        "imageUrl": ""
+        "meaning": "mengatakan"
       },
       {
         "kanji": "考える",
         "kana": "かんがえる",
         "romaji": "kangaeru",
-        "meaning": "mempertimbangkan",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration kangaeru",
-        "imageUrl": ""
+        "meaning": "mempertimbangkan"
       },
       {
         "kanji": "賛成",
         "kana": "さんせい",
         "romaji": "sansei",
-        "meaning": "setuju",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration sansei",
-        "imageUrl": ""
+        "meaning": "setuju"
       },
       {
         "kanji": "反対",
         "kana": "はんたい",
         "romaji": "hantai",
-        "meaning": "menentang",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration hantai",
-        "imageUrl": ""
+        "meaning": "menentang"
       },
       {
         "kanji": "たぶん",
         "kana": "たぶん",
         "romaji": "tabun",
-        "meaning": "mungkin",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration tabun",
-        "imageUrl": ""
+        "meaning": "mungkin"
       },
       {
         "kanji": "本当",
         "kana": "ほんとう",
         "romaji": "hontou",
-        "meaning": "benar/sungguh",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration hontou",
-        "imageUrl": ""
+        "meaning": "benar/sungguh"
       },
       {
         "kanji": "冗談",
         "kana": "じょうだん",
         "romaji": "joudan",
-        "meaning": "lelucon",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration joudan",
-        "imageUrl": ""
+        "meaning": "lelucon"
       },
       {
         "kanji": "約束",
         "kana": "やくそく",
         "romaji": "yakusoku",
-        "meaning": "janji",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration yakusoku",
-        "imageUrl": ""
+        "meaning": "janji"
       },
       {
         "kanji": "説明",
         "kana": "せつめい",
         "romaji": "setsumei",
-        "meaning": "penjelasan",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration setsumei",
-        "imageUrl": ""
+        "meaning": "penjelasan"
       },
       {
         "kanji": "返事",
         "kana": "へんじ",
         "romaji": "henji",
-        "meaning": "jawaban/balasan",
-        "imageQuery": "Japanese casual speech and opinions vocabulary illustration henji",
-        "imageUrl": ""
+        "meaning": "jawaban/balasan"
       }
     ]
   }

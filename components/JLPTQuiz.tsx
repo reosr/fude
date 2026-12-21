@@ -1,10 +1,9 @@
 
 "use client";
 
-import Image from "next/image";
-
 import { notifyFudeLocalDataChanged } from "@/lib/supabase/events";
 import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
+import { isServerEconomyActive, submitJlptAttempt } from "@/lib/server-economy";
 import {
   awardJlptCompletionXpOnce,
   awardJlptHighScoreBonusOnce,
@@ -36,8 +35,9 @@ import {
 interface Question {
   question: string;
   options: string[];
-  answer: number;
-  explanation: string;
+  // Kunci jawaban dan pembahasan hanya ada di server, atau dikirim setelah ujian dinilai.
+  answer?: number;
+  explanation?: string;
   type?: "sentence-composition";
   correctOrder?: number[];
   starPosition?: number;
@@ -51,7 +51,6 @@ interface Question {
   responseMode?: "printed-options" | "illustration-audio-options" | "audio-only-options";
   spokenQuestion?: string;
   spokenOptions?: string[];
-  illustration?: { id?: string; description: string; asset: string };
 }
 
 type SectionId = "vocab" | "grammar" | "reading" | "listening";
@@ -84,6 +83,24 @@ interface JLPTQuizProps {
   level: string;
   levelSetIds: string[];
 }
+
+type JlptGradeSection = {
+  correct: number;
+  total: number;
+  answers: Record<string, number>;
+  explanations: Record<string, string>;
+  correctOrders: Record<string, number[]>;
+};
+
+type JlptGradeData = {
+  result: {
+    totalCorrect: number;
+    totalQuestions: number;
+    scorePercent: number;
+    perfect: boolean;
+  };
+  sections: Partial<Record<SectionId, JlptGradeSection>>;
+};
 
 interface SavedQuizResult {
   answers?: Record<string, Record<number, number>>;
@@ -222,38 +239,6 @@ function hasAllQuestionsAnswered(
   return totalQuestions > 0 && answeredQuestions === totalQuestions;
 }
 
-function calculateQuizScore(
-  answers: Record<string, Record<number, number>>,
-  sections?: JLPTSections
-) {
-  let totalCorrect = 0;
-  let totalQuestions = 0;
-
-  SECTIONS.forEach((section) => {
-    const questions = sections?.[section.id] || [];
-    totalQuestions += questions.length;
-
-    questions.forEach((question, index) => {
-      if (answers?.[section.id]?.[index] === question.answer) {
-        totalCorrect++;
-      }
-    });
-  });
-
-  const totalScorePercent =
-    totalQuestions === 0
-      ? 0
-      : Math.round((totalCorrect / totalQuestions) * 100);
-
-  return {
-    totalCorrect,
-    totalQuestions,
-    totalScorePercent,
-    isPerfect:
-      totalQuestions > 0 && totalCorrect === totalQuestions,
-  };
-}
-
 function getJlptLevel(testSet: JLPTTestSet): string {
   if (testSet?.level) {
     return String(testSet.level).toUpperCase();
@@ -350,6 +335,12 @@ export default function JLPTQuiz({
   const [examDeadlines, setExamDeadlines] = useState<Partial<Record<ExamBlockId, number>>>({});
   const [expiredExamBlocks, setExpiredExamBlocks] = useState<ExamBlockId[]>([]);
   const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
+  const [gradeData, setGradeData] = useState<JlptGradeData | null>(null);
+  const [scoreSummary, setScoreSummary] = useState<
+    JlptGradeData["result"] | null
+  >(null);
+  const [isGrading, setIsGrading] = useState(false);
+  const gradeFetchFailedRef = useRef(false);
 
   useEffect(() => {
     if (!showQuestionSheet) return;
@@ -590,15 +581,17 @@ export default function JLPTQuiz({
         setCurrentIndex(restoredIndex);
         setSectionPositions(restoredPositions);
 
-        const score = calculateQuizScore(
-          savedAnswers,
-          testSet.sections
-        );
-
         const hasAllAnswers = hasAllQuestionsAnswered(
           savedAnswers,
           testSet.sections
         );
+
+        const totalQuestionCount = SECTIONS.reduce(
+          (sum, section) => sum + (testSet.sections?.[section.id] || []).length,
+          0
+        );
+        const savedPercent =
+          typeof parsed.scorePercent === "number" ? parsed.scorePercent : 0;
 
         // Pada mode bertimer, peserta boleh menyelesaikan ujian dengan jawaban kosong.
         // Untuk level tanpa timer, semua soal tetap wajib dijawab sebelum selesai.
@@ -607,7 +600,23 @@ export default function JLPTQuiz({
           : hasAllAnswers && (parsed.isFinished === true || parsed.isPerfect === true);
 
         const wasPerfect =
-          hasAllAnswers && score.isPerfect;
+          parsed.isPerfect === true &&
+          (typeof parsed.scorePercent !== "number" || parsed.scorePercent === 100);
+
+        setScoreSummary(
+          wasFinished && totalQuestionCount > 0
+            ? {
+                totalCorrect: Math.round(
+                  (savedPercent / 100) * totalQuestionCount
+                ),
+                totalQuestions: totalQuestionCount,
+                scorePercent: savedPercent,
+                perfect: wasPerfect,
+              }
+            : null
+        );
+        setGradeData(null);
+        gradeFetchFailedRef.current = false;
 
         setIsFinished(wasFinished);
         setIsPerfect(wasPerfect);
@@ -632,7 +641,7 @@ export default function JLPTQuiz({
             isFinished: wasFinished,
             isPerfect: wasPerfect,
             completedOnce: true,
-            scorePercent: score.totalScorePercent,
+            scorePercent: savedPercent,
           };
 
           if (!persistQuizResult(storageKey, migratedResult)) {
@@ -647,11 +656,7 @@ export default function JLPTQuiz({
           awardJlptCompletionXpOnce(testSet.id);
         }
 
-        if (
-          wasFinished &&
-          score.totalQuestions > 0 &&
-          score.totalCorrect / score.totalQuestions >= 0.8
-        ) {
+        if (wasFinished && savedPercent >= 80) {
           awardJlptHighScoreBonusOnce(testSet.id);
         }
 
@@ -672,6 +677,9 @@ export default function JLPTQuiz({
       }
     } else {
       setUserAnswers(createEmptyAnswers());
+      setScoreSummary(null);
+      setGradeData(null);
+      gradeFetchFailedRef.current = false;
       setIsFinished(false);
       setIsPerfect(false);
       setCompletedOnce(false);
@@ -704,6 +712,46 @@ export default function JLPTQuiz({
       active = false;
     };
   }, [storageKey, testSet, currentLevel, levelSetIds, isTimedExam, setOptionIndexMigrations]);
+
+  // Ambil kunci jawaban & pembahasan dari server hanya setelah ujian selesai
+  // (misalnya saat hasil lama dipulihkan dari penyimpanan).
+  useEffect(() => {
+    if (!isLoaded || !isFinished || gradeData || isGrading) return;
+    if (gradeFetchFailedRef.current) return;
+
+    let active = true;
+    const loadGrade = async () => {
+      try {
+        const response = await fetch("/api/quiz/jlpt", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            level: currentLevel,
+            setId: testSet.id,
+            answers: userAnswers,
+          }),
+        });
+        const data = (await response.json()) as Partial<JlptGradeData>;
+        if (!response.ok || !data.result) {
+          throw new Error("JLPT_GRADE_FAILED");
+        }
+        if (!active) return;
+        setGradeData({
+          result: data.result,
+          sections: data.sections ?? {},
+        });
+        setScoreSummary(data.result);
+      } catch (error) {
+        console.error("Gagal memuat pembahasan JLPT:", error);
+        gradeFetchFailedRef.current = true;
+      }
+    };
+    void loadGrade();
+
+    return () => {
+      active = false;
+    };
+  }, [isLoaded, isFinished, gradeData, isGrading, currentLevel, testSet.id, userAnswers]);
 
   // Timer memakai deadline absolut agar tetap akurat setelah reload.
   // Grammar dan Reading berbagi satu deadline, sama seperti sesi resmi N5/N4.
@@ -780,10 +828,6 @@ export default function JLPTQuiz({
           ...createEmptyAnswers(),
           ...(parsed.answers || {}),
         };
-        const savedScore = calculateQuizScore(
-          savedAnswers,
-          testSet.sections
-        );
         const hasAllAnswers = hasAllQuestionsAnswered(
           savedAnswers,
           testSet.sections
@@ -793,8 +837,7 @@ export default function JLPTQuiz({
           previouslyCompleted ||
           parsed.completedOnce === true ||
           (hasAllAnswers &&
-            (parsed.isFinished === true ||
-              (parsed.isPerfect === true && savedScore.isPerfect)));
+            (parsed.isFinished === true || parsed.isPerfect === true));
       }
     } catch {
       // Abaikan data lama yang tidak valid.
@@ -843,6 +886,10 @@ export default function JLPTQuiz({
       listening: 0,
     });
     setShowConfirm(false);
+    setGradeData(null);
+    setScoreSummary(null);
+    setIsGrading(false);
+    gradeFetchFailedRef.current = false;
   };
 
   const currentQuestions: Question[] =
@@ -1098,11 +1145,13 @@ export default function JLPTQuiz({
   // ==========================================
   // HITUNG SKOR
   // ==========================================
-  const {
-    totalCorrect,
-    totalQuestions,
-    totalScorePercent,
-  } = calculateQuizScore(userAnswers, testSet.sections);
+  const totalQuestions = SECTIONS.reduce(
+    (sum, section) => sum + (testSet.sections?.[section.id] || []).length,
+    0
+  );
+  const gradeTotals = gradeData?.result ?? scoreSummary;
+  const totalCorrect = gradeTotals?.totalCorrect ?? 0;
+  const totalScorePercent = gradeTotals?.scorePercent ?? 0;
   const cannotFinish = (!isTimedExam && totalUnanswered > 0) || totalQuestions === 0;
   const isPassed = totalQuestions > 0 && totalScorePercent >= 60;
 
@@ -1202,16 +1251,7 @@ export default function JLPTQuiz({
 
             if (questions.length === 0) return null;
 
-            let correct = 0;
-
-            questions.forEach((question, index) => {
-              if (
-                userAnswers[section.id]?.[index] ===
-                question.answer
-              ) {
-                correct++;
-              }
-            });
+            const correct = gradeData?.sections?.[section.id]?.correct ?? 0;
 
             const scorePercent = Math.round(
               (correct / questions.length) * 100
@@ -1341,8 +1381,19 @@ export default function JLPTQuiz({
                     userAnswers[section.id]?.[index];
                   const reviewOptions = question.spokenOptions || question.options;
 
+                  const gradedSection = gradeData?.sections?.[section.id];
+                  const correctAnswer =
+                    gradedSection?.answers?.[String(index)] ?? question.answer;
+                  const explanation =
+                    gradedSection?.explanations?.[String(index)] ??
+                    question.explanation ??
+                    "";
+                  const correctOrder =
+                    gradedSection?.correctOrders?.[String(index)] ??
+                    question.correctOrder;
+
                   const isCorrect =
-                    userAnswer === question.answer;
+                    correctAnswer !== undefined && userAnswer === correctAnswer;
 
                   const isUnanswered =
                     userAnswer === undefined;
@@ -1453,7 +1504,7 @@ export default function JLPTQuiz({
                                   </p>
                                   <div className="space-y-1">
                                     {reviewOptions.map((option, optionIndex) => (
-                                      <p key={optionIndex} className={optionIndex === question.answer ? "text-sm leading-relaxed font-bold text-[rgb(var(--fp-success))]" : "text-sm leading-relaxed text-[rgb(var(--fp-text))]"}>
+                                      <p key={optionIndex} className={optionIndex === correctAnswer ? "text-sm leading-relaxed font-bold text-[rgb(var(--fp-success))]" : "text-sm leading-relaxed text-[rgb(var(--fp-text))]"}>
                                         <span className="mr-2 font-bold text-[rgb(var(--fp-gold-bright))]">{optionIndex + 1}.</span>
                                         <JapaneseReading showKana={false} showRomaji={false}
                                           html={option}
@@ -1484,14 +1535,14 @@ export default function JLPTQuiz({
                               </span>
                             </p>
 
-                            {!isCorrect && (
+                            {!isCorrect && correctAnswer !== undefined && (
                               <p className="text-[rgb(var(--fp-muted))]">
                                 Jawaban benar:{" "}
                                 <span className="text-green-500 font-bold">
                                   {question.type === "sentence-composition" && (
-                                    <span className="mr-2 text-xs">Nomor {question.answer + 1}:</span>
+                                    <span className="mr-2 text-xs">Nomor {correctAnswer + 1}:</span>
                                   )}
-                                  <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[question.answer]} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[rgb(var(--fp-gold-bright))]" romajiClassName="text-[10px] italic text-[rgb(var(--fp-muted))]" />
+                                  <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint} html={reviewOptions[correctAnswer] ?? ""} contentClassName="inline font-mincho" kanaClassName="text-xs font-mincho text-[rgb(var(--fp-gold-bright))]" romajiClassName="text-[10px] italic text-[rgb(var(--fp-muted))]" />
                                 </span>
                               </p>
                             )}
@@ -1502,14 +1553,14 @@ export default function JLPTQuiz({
                               PENJELASAN
                             </p>
 
-                            {question.type === "sentence-composition" && question.correctOrder && (
+                            {question.type === "sentence-composition" && correctOrder && correctOrder.length > 0 && (
                               <p className="mb-2 text-xs font-bold text-[rgb(var(--fp-gold-bright))]">
-                                Urutan lengkap: {question.correctOrder.join(" → ")}
+                                Urutan lengkap: {correctOrder.join(" → ")}
                               </p>
                             )}
 
                             <JapaneseReading showKana={false} showRomaji={false}
-                              html={question.explanation}
+                              html={explanation}
                               allowIndexFallback
                               contentClassName="text-sm text-[rgb(var(--fp-muted))] leading-relaxed"
                               kanaClassName="mt-2 font-mincho text-sm text-[rgb(var(--fp-gold-bright))]"
@@ -2071,19 +2122,6 @@ export default function JLPTQuiz({
               </div>
             )}
 
-            {isListeningExamItem && currentQ.listeningPart === 3 && currentQ.illustration && (
-              <div className="mb-6 overflow-hidden rounded-xl border border-[rgb(var(--fp-muted))] bg-white p-3 shadow-inner">
-                <Image
-                  src={currentQ.illustration.asset}
-                  alt={currentQ.illustration.description}
-                  width={720}
-                  height={400}
-                  unoptimized
-                  className="mx-auto h-auto w-full max-w-2xl"
-                />
-              </div>
-            )}
-
             {currentQ.audioUrl && (
               <div className="mb-6 flex w-full justify-center">
                 {audioUnavailable ? (
@@ -2385,77 +2423,117 @@ export default function JLPTQuiz({
               </button>
 
               <button
-                disabled={cannotFinish}
-                onClick={() => {
+                disabled={cannotFinish || isGrading}
+                onClick={async () => {
                   // Pada sesi bertimer, jawaban kosong diperbolehkan dan dinilai salah.
-                  if (cannotFinish) return;
+                  if (cannotFinish || isGrading) return;
 
-                  const score = calculateQuizScore(
-                    userAnswers,
-                    testSet.sections
-                  );
-
-                  const perfect = score.isPerfect;
-
-                  // Simpan status selesai lebih dulu agar sinkronisasi koleksi
-                  // yang dipicu oleh reward langsung membaca riwayat valid.
-                  const savedResult = {
-                    answers: userAnswers,
-                    isFinished: true,
-                    isPerfect: perfect,
-                    completedOnce: true,
-                    scorePercent: score.totalScorePercent,
-                    examDeadlines,
-                    expiredExamBlocks,
-                    activeSection,
-                    currentIndex,
-                    sectionPositions,
-                  };
-
-                  if (!persistQuizResult(storageKey, savedResult)) {
-                    setStorageError("Hasil ujian belum berhasil disimpan. Periksa penyimpanan perangkat, lalu coba lagi.");
-                    return;
-                  }
-
+                  setIsGrading(true);
                   setStorageError(null);
 
-                  // EXP penyelesaian: +50, satu kali per set.
-                  awardJlptCompletionXpOnce(testSet.id);
+                  try {
+                    let grade: JlptGradeData;
 
-                  // Bonus skor minimal 80%: +25,
-                  // bisa diperoleh pada percobaan berikutnya.
-                  if (
-                    score.totalQuestions > 0 &&
-                    score.totalCorrect / score.totalQuestions >= 0.8
-                  ) {
-                    awardJlptHighScoreBonusOnce(testSet.id);
+                    if (isServerEconomyActive()) {
+                      // Akun login: server menilai, memberi hadiah, dan
+                      // mengembalikan kunci untuk review sekaligus.
+                      const attempt = await submitJlptAttempt(
+                        currentLevel,
+                        testSet.id,
+                        userAnswers
+                      );
+                      grade = {
+                        result: attempt.result,
+                        sections: attempt.sections ?? {},
+                      };
+                    } else {
+                      const response = await fetch("/api/quiz/jlpt", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({
+                          level: currentLevel,
+                          setId: testSet.id,
+                          answers: userAnswers,
+                        }),
+                      });
+                      const data = (await response.json()) as Partial<JlptGradeData>;
+                      if (!response.ok || !data.result) {
+                        throw new Error("JLPT_GRADE_FAILED");
+                      }
+
+                      grade = {
+                        result: data.result,
+                        sections: data.sections ?? {},
+                      };
+                    }
+
+                    const perfect = grade.result.perfect;
+
+                    // Simpan status selesai lebih dulu agar sinkronisasi koleksi
+                    // yang dipicu oleh reward langsung membaca riwayat valid.
+                    const savedResult = {
+                      answers: userAnswers,
+                      isFinished: true,
+                      isPerfect: perfect,
+                      completedOnce: true,
+                      scorePercent: grade.result.scorePercent,
+                      examDeadlines,
+                      expiredExamBlocks,
+                      activeSection,
+                      currentIndex,
+                      sectionPositions,
+                    };
+
+                    if (!persistQuizResult(storageKey, savedResult)) {
+                      setStorageError("Hasil ujian belum berhasil disimpan. Periksa penyimpanan perangkat, lalu coba lagi.");
+                      setIsGrading(false);
+                      return;
+                    }
+
+                    setGradeData(grade);
+                    setScoreSummary(grade.result);
+                    setStorageError(null);
+
+                    // EXP penyelesaian: +50, satu kali per set.
+                    awardJlptCompletionXpOnce(testSet.id);
+
+                    // Bonus skor minimal 80%: +25,
+                    // bisa diperoleh pada percobaan berikutnya.
+                    if (grade.result.scorePercent >= 80) {
+                      awardJlptHighScoreBonusOnce(testSet.id);
+                    }
+
+                    // Token hanya diberikan jika semua jawaban benar.
+                    if (perfect) {
+                      awardJlptPerfectRewardOnce(testSet.id);
+                    }
+
+                    setIsPerfect(perfect);
+                    setCompletedOnce(true);
+                    setShowConfirm(false);
+                    trackFudeAnalyticsEvent({
+                      name: "quiz_completed",
+                      category: "jlpt",
+                      key: testSet.id,
+                    });
+                    setIsFinished(true);
+
+                    // Bonus level jika seluruh set pernah selesai.
+                    awardLevelCompletionIfReady(
+                      currentLevel,
+                      levelSetIds
+                    );
+                  } catch (error) {
+                    console.error("Gagal menilai ujian JLPT:", error);
+                    setStorageError("Hasil ujian gagal dinilai server. Coba lagi.");
+                  } finally {
+                    setIsGrading(false);
                   }
-
-                  // Token hanya diberikan jika semua jawaban benar.
-                  if (perfect) {
-                    awardJlptPerfectRewardOnce(testSet.id);
-                  }
-
-                  setIsPerfect(perfect);
-                  setCompletedOnce(true);
-                  setShowConfirm(false);
-                  trackFudeAnalyticsEvent({
-                    name: "quiz_completed",
-                    category: "jlpt",
-                    key: testSet.id,
-                  });
-                  setIsFinished(true);
-
-                  // Bonus level jika seluruh set pernah selesai.
-                  awardLevelCompletionIfReady(
-                    currentLevel,
-                    levelSetIds
-                  );
                 }}
-                aria-disabled={cannotFinish || undefined}
-                className={`fude-btn flex-1 py-3 font-bold ${cannotFinish ? "pointer-events-none" : ""}`}
+                aria-disabled={cannotFinish || isGrading || undefined}
+                className={`fude-btn flex-1 py-3 font-bold ${cannotFinish || isGrading ? "pointer-events-none" : ""}`}
               >
-                {isFinalTimedBlockExpired ? "Kirim Hasil" : "Ya, Selesaikan"}
+                {isGrading ? "Menilai..." : isFinalTimedBlockExpired ? "Kirim Hasil" : "Ya, Selesaikan"}
               </button>
             </div>
           </div>

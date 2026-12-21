@@ -7,6 +7,7 @@ import { readCloudFudeData } from "./read-cloud";
 import { mergeFudeData } from "./merge";
 import { applyMergedDataToLocal } from "./apply-local";
 import { writeCloudFudeData } from "./write-cloud";
+import { refreshServerEconomy } from "../server-economy";
 
 import {
   getProfilePhoto,
@@ -218,6 +219,13 @@ async function performSync(
   // Kirim hasil merge ke akun yang sama.
   await writeCloudFudeData(merged, user.id, cloud);
   await syncProfilePhoto(user.id);
+
+  // Saldo resmi berasal dari server; timpa cache lokal dengan nilai server.
+  try {
+    await refreshServerEconomy();
+  } catch (error) {
+    console.error("Gagal memuat ekonomi server:", error);
+  }
 
   // Jangan hapus penanda jika akun berubah.
   const {

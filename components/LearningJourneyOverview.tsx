@@ -9,7 +9,7 @@ import {
   MessageCircle,
   Trophy,
 } from "lucide-react";
-import jlptData from "@/data/jlpt.json";
+import jlptIndex from "@/data/jlpt-index.json";
 import { CountUp } from "./CountUp";
 import storyIndex from "@/data/story-index.json";
 import practicalVocabData from "@/data/practical-vocab.json";
@@ -35,7 +35,7 @@ const IRODORI_PREFIXES = [
   "preintermediate-",
 ];
 
-const JLPT_TOTAL_SETS = jlptData.reduce(
+const JLPT_TOTAL_SETS = jlptIndex.reduce(
   (total, level) => total + (Array.isArray(level.sets) ? level.sets.length : 0),
   0
 );

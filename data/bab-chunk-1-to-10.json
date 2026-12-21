@@ -351,257 +351,193 @@
         "kanji": "私",
         "kana": "わたし",
         "romaji": "watashi",
-        "meaning": "saya",
-        "imageQuery": "person",
-        "imageUrl": "https://loremflickr.com/400/300/person"
+        "meaning": "saya"
       },
       {
         "kanji": "あなた",
         "kana": "あなた",
         "romaji": "anata",
-        "meaning": "Anda",
-        "imageQuery": "person",
-        "imageUrl": "https://loremflickr.com/400/300/person"
+        "meaning": "Anda"
       },
       {
         "kanji": "あの人",
         "kana": "あのひと",
         "romaji": "ano hito",
-        "meaning": "orang itu",
-        "imageQuery": "person",
-        "imageUrl": "https://loremflickr.com/400/300/person"
+        "meaning": "orang itu"
       },
       {
         "kanji": "皆さん",
         "kana": "みなさん",
         "romaji": "minasan",
-        "meaning": "semua orang / hadirin",
-        "imageQuery": "people",
-        "imageUrl": "https://loremflickr.com/400/300/people"
+        "meaning": "semua orang / hadirin"
       },
       {
         "kanji": "～さん",
         "kana": "～さん",
         "romaji": "~san",
-        "meaning": "Sdr. / Ibu / Bapak (akhiran nama)",
-        "imageQuery": "person",
-        "imageUrl": "https://loremflickr.com/400/300/person"
+        "meaning": "Sdr. / Ibu / Bapak (akhiran nama)"
       },
       {
         "kanji": "～ちゃん",
         "kana": "～ちゃん",
         "romaji": "~chan",
-        "meaning": "akhiran nama untuk anak kecil",
-        "imageQuery": "child",
-        "imageUrl": "https://loremflickr.com/400/300/child"
+        "meaning": "akhiran nama untuk anak kecil"
       },
       {
         "kanji": "～君",
         "kana": "～くん",
         "romaji": "~kun",
-        "meaning": "akhiran nama untuk anak laki-laki",
-        "imageQuery": "boy",
-        "imageUrl": "https://loremflickr.com/400/300/boy"
+        "meaning": "akhiran nama untuk anak laki-laki"
       },
       {
         "kanji": "～人",
         "kana": "～じん",
         "romaji": "~jin",
-        "meaning": "orang (kebangsaan)",
-        "imageQuery": "person",
-        "imageUrl": "https://loremflickr.com/400/300/person"
+        "meaning": "orang (kebangsaan)"
       },
       {
         "kanji": "先生",
         "kana": "せんせい",
         "romaji": "sensei",
-        "meaning": "guru",
-        "imageQuery": "teacher",
-        "imageUrl": "https://loremflickr.com/400/300/teacher"
+        "meaning": "guru"
       },
       {
         "kanji": "教師",
         "kana": "きょうし",
         "romaji": "kyoushi",
-        "meaning": "guru/pengajar",
-        "imageQuery": "teacher",
-        "imageUrl": "https://loremflickr.com/400/300/teacher"
+        "meaning": "guru/pengajar"
       },
       {
         "kanji": "学生",
         "kana": "がくせい",
         "romaji": "gakusei",
-        "meaning": "pelajar",
-        "imageQuery": "student",
-        "imageUrl": "https://loremflickr.com/400/300/student"
+        "meaning": "pelajar"
       },
       {
         "kanji": "会社員",
         "kana": "かいしゃいん",
         "romaji": "kaishain",
-        "meaning": "karyawan perusahaan",
-        "imageQuery": "office worker",
-        "imageUrl": "https://loremflickr.com/400/300/office"
+        "meaning": "karyawan perusahaan"
       },
       {
         "kanji": "社員",
         "kana": "しゃいん",
         "romaji": "shain",
-        "meaning": "karyawan",
-        "imageQuery": "employee",
-        "imageUrl": "https://loremflickr.com/400/300/employee"
+        "meaning": "karyawan"
       },
       {
         "kanji": "銀行員",
         "kana": "ぎんこういん",
         "romaji": "ginkouin",
-        "meaning": "pegawai bank",
-        "imageQuery": "banker",
-        "imageUrl": "https://loremflickr.com/400/300/banker"
+        "meaning": "pegawai bank"
       },
       {
         "kanji": "医者",
         "kana": "いしゃ",
         "romaji": "isha",
-        "meaning": "dokter",
-        "imageQuery": "doctor",
-        "imageUrl": "https://loremflickr.com/400/300/doctor"
+        "meaning": "dokter"
       },
       {
         "kanji": "研究者",
         "kana": "けんきゅうしゃ",
         "romaji": "kenkyuusha",
-        "meaning": "peneliti",
-        "imageQuery": "researcher",
-        "imageUrl": "https://loremflickr.com/400/300/researcher"
+        "meaning": "peneliti"
       },
       {
         "kanji": "大学",
         "kana": "だいがく",
         "romaji": "daigaku",
-        "meaning": "universitas",
-        "imageQuery": "university",
-        "imageUrl": "https://loremflickr.com/400/300/university"
+        "meaning": "universitas"
       },
       {
         "kanji": "病院",
         "kana": "びょういん",
         "romaji": "byouin",
-        "meaning": "rumah sakit",
-        "imageQuery": "hospital",
-        "imageUrl": "https://loremflickr.com/400/300/hospital"
+        "meaning": "rumah sakit"
       },
       {
         "kanji": "誰",
         "kana": "だれ",
         "romaji": "dare",
-        "meaning": "siapa",
-        "imageQuery": "who",
-        "imageUrl": "https://loremflickr.com/400/300/who"
+        "meaning": "siapa"
       },
       {
         "kanji": "～歳",
         "kana": "～さい",
         "romaji": "~sai",
-        "meaning": "~tahun (umur)",
-        "imageQuery": "age",
-        "imageUrl": "https://loremflickr.com/400/300/age"
+        "meaning": "~tahun (umur)"
       },
       {
         "kanji": "何歳",
         "kana": "なんさい",
         "romaji": "nansai",
-        "meaning": "berapa umur",
-        "imageQuery": "age",
-        "imageUrl": "https://loremflickr.com/400/300/age"
+        "meaning": "berapa umur"
       },
       {
         "kanji": "はい",
         "kana": "はい",
         "romaji": "hai",
-        "meaning": "ya",
-        "imageQuery": "yes",
-        "imageUrl": "https://loremflickr.com/400/300/yes"
+        "meaning": "ya"
       },
       {
         "kanji": "いいえ",
         "kana": "いいえ",
         "romaji": "iie",
-        "meaning": "tidak",
-        "imageQuery": "no",
-        "imageUrl": "https://loremflickr.com/400/300/no"
+        "meaning": "tidak"
       },
       {
         "kanji": "初めまして",
         "kana": "はじめまして",
         "romaji": "hajimemashite",
-        "meaning": "senang berkenalan",
-        "imageQuery": "greeting",
-        "imageUrl": "https://loremflickr.com/400/300/greeting"
+        "meaning": "senang berkenalan"
       },
       {
         "kanji": "どうぞよろしく",
         "kana": "どうぞよろしく",
         "romaji": "douzo yoroshiku",
-        "meaning": "mohon bantuannya",
-        "imageQuery": "greeting",
-        "imageUrl": "https://loremflickr.com/400/300/greeting"
+        "meaning": "mohon bantuannya"
       },
       {
         "kanji": "おはようございます",
         "kana": "おはようございます",
         "romaji": "ohayou gozaimasu",
-        "meaning": "selamat pagi",
-        "imageQuery": "morning",
-        "imageUrl": "https://loremflickr.com/400/300/morning"
+        "meaning": "selamat pagi"
       },
       {
         "kanji": "こんにちは",
         "kana": "こんにちは",
         "romaji": "konnichiwa",
-        "meaning": "selamat siang",
-        "imageQuery": "afternoon",
-        "imageUrl": "https://loremflickr.com/400/300/afternoon"
+        "meaning": "selamat siang"
       },
       {
         "kanji": "こんばんは",
         "kana": "こんばんは",
         "romaji": "konbanwa",
-        "meaning": "selamat malam",
-        "imageQuery": "evening",
-        "imageUrl": "https://loremflickr.com/400/300/evening"
+        "meaning": "selamat malam"
       },
       {
         "kanji": "おやすみなさい",
         "kana": "おやすみなさい",
         "romaji": "oyasuminasai",
-        "meaning": "selamat tidur",
-        "imageQuery": "night",
-        "imageUrl": "https://loremflickr.com/400/300/night"
+        "meaning": "selamat tidur"
       },
       {
         "kanji": "さようなら",
         "kana": "さようなら",
         "romaji": "sayounara",
-        "meaning": "selamat tinggal",
-        "imageQuery": "goodbye",
-        "imageUrl": "https://loremflickr.com/400/300/goodbye"
+        "meaning": "selamat tinggal"
       },
       {
         "kanji": "ありがとうございます",
         "kana": "ありがとうございます",
         "romaji": "arigatou gozaimasu",
-        "meaning": "terima kasih",
-        "imageQuery": "thanks",
-        "imageUrl": "https://loremflickr.com/400/300/thanks"
+        "meaning": "terima kasih"
       },
       {
         "kanji": "すみません",
         "kana": "すみません",
         "romaji": "sumimasen",
-        "meaning": "maaf / permisi",
-        "imageQuery": "sorry",
-        "imageUrl": "https://loremflickr.com/400/300/sorry"
+        "meaning": "maaf / permisi"
       }
     ],
     "learningIntro": {
@@ -993,337 +929,253 @@
         "kanji": "これ",
         "kana": "これ",
         "romaji": "kore",
-        "meaning": "ini",
-        "imageQuery": "this",
-        "imageUrl": "https://loremflickr.com/400/300/this"
+        "meaning": "ini"
       },
       {
         "kanji": "それ",
         "kana": "それ",
         "romaji": "sore",
-        "meaning": "itu",
-        "imageQuery": "that",
-        "imageUrl": "https://loremflickr.com/400/300/that"
+        "meaning": "itu"
       },
       {
         "kanji": "あれ",
         "kana": "あれ",
         "romaji": "are",
-        "meaning": "itu (jauh)",
-        "imageQuery": "that",
-        "imageUrl": "https://loremflickr.com/400/300/that"
+        "meaning": "itu (jauh)"
       },
       {
         "kanji": "この",
         "kana": "この",
         "romaji": "kono",
-        "meaning": "ini (diikuti kata benda)",
-        "imageQuery": "this",
-        "imageUrl": "https://loremflickr.com/400/300/this"
+        "meaning": "ini (diikuti kata benda)"
       },
       {
         "kanji": "その",
         "kana": "その",
         "romaji": "sono",
-        "meaning": "itu (diikuti kata benda)",
-        "imageQuery": "that",
-        "imageUrl": "https://loremflickr.com/400/300/that"
+        "meaning": "itu (diikuti kata benda)"
       },
       {
         "kanji": "あの",
         "kana": "あの",
         "romaji": "ano",
-        "meaning": "itu (jauh, diikuti kata benda)",
-        "imageQuery": "that",
-        "imageUrl": "https://loremflickr.com/400/300/that"
+        "meaning": "itu (jauh, diikuti kata benda)"
       },
       {
         "kanji": "本",
         "kana": "ほん",
         "romaji": "hon",
-        "meaning": "buku",
-        "imageQuery": "book",
-        "imageUrl": "https://loremflickr.com/400/300/book"
+        "meaning": "buku"
       },
       {
         "kanji": "辞書",
         "kana": "じしょ",
         "romaji": "jisho",
-        "meaning": "kamus",
-        "imageQuery": "dictionary",
-        "imageUrl": "https://loremflickr.com/400/300/dictionary"
+        "meaning": "kamus"
       },
       {
         "kanji": "雑誌",
         "kana": "ざっし",
         "romaji": "zasshi",
-        "meaning": "majalah",
-        "imageQuery": "magazine",
-        "imageUrl": "https://loremflickr.com/400/300/magazine"
+        "meaning": "majalah"
       },
       {
         "kanji": "新聞",
         "kana": "しんぶん",
         "romaji": "shinbun",
-        "meaning": "koran",
-        "imageQuery": "newspaper",
-        "imageUrl": "https://loremflickr.com/400/300/newspaper"
+        "meaning": "koran"
       },
       {
         "kanji": "ノート",
         "kana": "ノート",
         "romaji": "nooto",
-        "meaning": "buku catatan",
-        "imageQuery": "notebook",
-        "imageUrl": "https://loremflickr.com/400/300/notebook"
+        "meaning": "buku catatan"
       },
       {
         "kanji": "手帳",
         "kana": "てちょう",
         "romaji": "techou",
-        "meaning": "buku agenda",
-        "imageQuery": "planner",
-        "imageUrl": "https://loremflickr.com/400/300/planner"
+        "meaning": "buku agenda"
       },
       {
         "kanji": "名刺",
         "kana": "めいし",
         "romaji": "meishi",
-        "meaning": "kartu nama",
-        "imageQuery": "business card",
-        "imageUrl": "https://loremflickr.com/400/300/card"
+        "meaning": "kartu nama"
       },
       {
         "kanji": "カード",
         "kana": "カード",
         "romaji": "kaado",
-        "meaning": "kartu",
-        "imageQuery": "card",
-        "imageUrl": "https://loremflickr.com/400/300/card"
+        "meaning": "kartu"
       },
       {
         "kanji": "鉛筆",
         "kana": "えんぴつ",
         "romaji": "enpitsu",
-        "meaning": "pensil",
-        "imageQuery": "pencil",
-        "imageUrl": "https://loremflickr.com/400/300/pencil"
+        "meaning": "pensil"
       },
       {
         "kanji": "ボールペン",
         "kana": "ボールペン",
         "romaji": "boorupen",
-        "meaning": "pulpen",
-        "imageQuery": "pen",
-        "imageUrl": "https://loremflickr.com/400/300/pen"
+        "meaning": "pulpen"
       },
       {
         "kanji": "シャープペンシル",
         "kana": "シャープペンシル",
         "romaji": "shaapupenshiru",
-        "meaning": "pensil mekanik",
-        "imageQuery": "mechanical pencil",
-        "imageUrl": "https://loremflickr.com/400/300/pencil"
+        "meaning": "pensil mekanik"
       },
       {
         "kanji": "鞄",
         "kana": "かばん",
         "romaji": "kaban",
-        "meaning": "tas",
-        "imageQuery": "bag",
-        "imageUrl": "https://loremflickr.com/400/300/bag"
+        "meaning": "tas"
       },
       {
         "kanji": "時計",
         "kana": "とけい",
         "romaji": "tokei",
-        "meaning": "jam",
-        "imageQuery": "clock",
-        "imageUrl": "https://loremflickr.com/400/300/clock"
+        "meaning": "jam"
       },
       {
         "kanji": "傘",
         "kana": "かさ",
         "romaji": "kasa",
-        "meaning": "payung",
-        "imageQuery": "umbrella",
-        "imageUrl": "https://loremflickr.com/400/300/umbrella"
+        "meaning": "payung"
       },
       {
         "kanji": "鍵",
         "kana": "かぎ",
         "romaji": "kagi",
-        "meaning": "kunci",
-        "imageQuery": "key",
-        "imageUrl": "https://loremflickr.com/400/300/key"
+        "meaning": "kunci"
       },
       {
         "kanji": "テープレコーダー",
         "kana": "テープレコーダー",
         "romaji": "teepurekoodaa",
-        "meaning": "tape recorder",
-        "imageQuery": "recorder",
-        "imageUrl": "https://loremflickr.com/400/300/recorder"
+        "meaning": "tape recorder"
       },
       {
         "kanji": "テレビ",
         "kana": "テレビ",
         "romaji": "terebi",
-        "meaning": "televisi",
-        "imageQuery": "television",
-        "imageUrl": "https://loremflickr.com/400/300/television"
+        "meaning": "televisi"
       },
       {
         "kanji": "ラジオ",
         "kana": "ラジオ",
         "romaji": "rajio",
-        "meaning": "radio",
-        "imageQuery": "radio",
-        "imageUrl": "https://loremflickr.com/400/300/radio"
+        "meaning": "radio"
       },
       {
         "kanji": "カメラ",
         "kana": "カメラ",
         "romaji": "kamera",
-        "meaning": "kamera",
-        "imageQuery": "camera",
-        "imageUrl": "https://loremflickr.com/400/300/camera"
+        "meaning": "kamera"
       },
       {
         "kanji": "コンピューター",
         "kana": "コンピューター",
         "romaji": "konpyuutaa",
-        "meaning": "komputer",
-        "imageQuery": "computer",
-        "imageUrl": "https://loremflickr.com/400/300/computer"
+        "meaning": "komputer"
       },
       {
         "kanji": "自動車",
         "kana": "じどうしゃ",
         "romaji": "jidousha",
-        "meaning": "mobil",
-        "imageQuery": "car",
-        "imageUrl": "https://loremflickr.com/400/300/car"
+        "meaning": "mobil"
       },
       {
         "kanji": "机",
         "kana": "つくえ",
         "romaji": "tsukue",
-        "meaning": "meja",
-        "imageQuery": "desk",
-        "imageUrl": "https://loremflickr.com/400/300/desk"
+        "meaning": "meja"
       },
       {
         "kanji": "椅子",
         "kana": "いす",
         "romaji": "isu",
-        "meaning": "kursi",
-        "imageQuery": "chair",
-        "imageUrl": "https://loremflickr.com/400/300/chair"
+        "meaning": "kursi"
       },
       {
         "kanji": "チョコレート",
         "kana": "チョコレート",
         "romaji": "chokoreeto",
-        "meaning": "cokelat",
-        "imageQuery": "chocolate",
-        "imageUrl": "https://loremflickr.com/400/300/chocolate"
+        "meaning": "cokelat"
       },
       {
         "kanji": "コーヒー",
         "kana": "コーヒー",
         "romaji": "koohii",
-        "meaning": "kopi",
-        "imageQuery": "coffee",
-        "imageUrl": "https://loremflickr.com/400/300/coffee"
+        "meaning": "kopi"
       },
       {
         "kanji": "お土産",
         "kana": "おみやげ",
         "romaji": "omiyage",
-        "meaning": "oleh-oleh",
-        "imageQuery": "souvenir",
-        "imageUrl": "https://loremflickr.com/400/300/souvenir"
+        "meaning": "oleh-oleh"
       },
       {
         "kanji": "英語",
         "kana": "えいご",
         "romaji": "eigo",
-        "meaning": "bahasa Inggris",
-        "imageQuery": "english",
-        "imageUrl": "https://loremflickr.com/400/300/english"
+        "meaning": "bahasa Inggris"
       },
       {
         "kanji": "日本語",
         "kana": "にほんご",
         "romaji": "nihongo",
-        "meaning": "bahasa Jepang",
-        "imageQuery": "japanese",
-        "imageUrl": "https://loremflickr.com/400/300/japanese"
+        "meaning": "bahasa Jepang"
       },
       {
         "kanji": "～語",
         "kana": "～ご",
         "romaji": "~go",
-        "meaning": "bahasa ~",
-        "imageQuery": "language",
-        "imageUrl": "https://loremflickr.com/400/300/language"
+        "meaning": "bahasa ~"
       },
       {
         "kanji": "何",
         "kana": "なん",
         "romaji": "nan",
-        "meaning": "apa",
-        "imageQuery": "what",
-        "imageUrl": "https://loremflickr.com/400/300/what"
+        "meaning": "apa"
       },
       {
         "kanji": "そう",
         "kana": "そう",
         "romaji": "sou",
-        "meaning": "begitu",
-        "imageQuery": "so",
-        "imageUrl": "https://loremflickr.com/400/300/so"
+        "meaning": "begitu"
       },
       {
         "kanji": "違う",
         "kana": "ちがう",
         "romaji": "chigau",
-        "meaning": "salah/beda",
-        "imageQuery": "wrong",
-        "imageUrl": "https://loremflickr.com/400/300/wrong"
+        "meaning": "salah/beda"
       },
       {
         "kanji": "あのう",
         "kana": "あのう",
         "romaji": "anou",
-        "meaning": "hmm / permisi",
-        "imageQuery": "excuse me",
-        "imageUrl": "https://loremflickr.com/400/300/excuse"
+        "meaning": "hmm / permisi"
       },
       {
         "kanji": "えっ",
         "kana": "えっ",
         "romaji": "e",
-        "meaning": "eh? (terkejut)",
-        "imageQuery": "surprise",
-        "imageUrl": "https://loremflickr.com/400/300/surprise"
+        "meaning": "eh? (terkejut)"
       },
       {
         "kanji": "どうぞ",
         "kana": "どうぞ",
         "romaji": "douzo",
-        "meaning": "silakan",
-        "imageQuery": "please",
-        "imageUrl": "https://loremflickr.com/400/300/please"
+        "meaning": "silakan"
       },
       {
         "kanji": "どうも",
         "kana": "どうも",
         "romaji": "doumo",
-        "meaning": "terima kasih / maaf",
-        "imageQuery": "thanks",
-        "imageUrl": "https://loremflickr.com/400/300/thanks"
+        "meaning": "terima kasih / maaf"
       }
     ],
     "learningIntro": {
@@ -1776,257 +1628,193 @@
         "kanji": "ここ",
         "kana": "ここ",
         "romaji": "koko",
-        "meaning": "di sini",
-        "imageQuery": "here",
-        "imageUrl": "https://loremflickr.com/400/300/here"
+        "meaning": "di sini"
       },
       {
         "kanji": "そこ",
         "kana": "そこ",
         "romaji": "soko",
-        "meaning": "di situ",
-        "imageQuery": "there",
-        "imageUrl": "https://loremflickr.com/400/300/there"
+        "meaning": "di situ"
       },
       {
         "kanji": "あそこ",
         "kana": "あそこ",
         "romaji": "asoko",
-        "meaning": "di sana",
-        "imageQuery": "over there",
-        "imageUrl": "https://loremflickr.com/400/300/over"
+        "meaning": "di sana"
       },
       {
         "kanji": "どこ",
         "kana": "どこ",
         "romaji": "doko",
-        "meaning": "di mana",
-        "imageQuery": "where",
-        "imageUrl": "https://loremflickr.com/400/300/where"
+        "meaning": "di mana"
       },
       {
         "kanji": "こちら",
         "kana": "こちら",
         "romaji": "kochira",
-        "meaning": "sebelah sini (sopan)",
-        "imageQuery": "here",
-        "imageUrl": "https://loremflickr.com/400/300/here"
+        "meaning": "sebelah sini (sopan)"
       },
       {
         "kanji": "そちら",
         "kana": "そちら",
         "romaji": "sochira",
-        "meaning": "sebelah situ (sopan)",
-        "imageQuery": "there",
-        "imageUrl": "https://loremflickr.com/400/300/there"
+        "meaning": "sebelah situ (sopan)"
       },
       {
         "kanji": "あちら",
         "kana": "あちら",
         "romaji": "achira",
-        "meaning": "sebelah sana (sopan)",
-        "imageQuery": "over there",
-        "imageUrl": "https://loremflickr.com/400/300/over"
+        "meaning": "sebelah sana (sopan)"
       },
       {
         "kanji": "どちら",
         "kana": "どちら",
         "romaji": "dochira",
-        "meaning": "sebelah mana (sopan)",
-        "imageQuery": "where",
-        "imageUrl": "https://loremflickr.com/400/300/where"
+        "meaning": "sebelah mana (sopan)"
       },
       {
         "kanji": "教室",
         "kana": "きょうしつ",
         "romaji": "kyoushitsu",
-        "meaning": "ruang kelas",
-        "imageQuery": "classroom",
-        "imageUrl": "https://loremflickr.com/400/300/classroom"
+        "meaning": "ruang kelas"
       },
       {
         "kanji": "食堂",
         "kana": "しょくどう",
         "romaji": "shokudou",
-        "meaning": "kantin",
-        "imageQuery": "cafeteria",
-        "imageUrl": "https://loremflickr.com/400/300/cafeteria"
+        "meaning": "kantin"
       },
       {
         "kanji": "事務所",
         "kana": "じむしょ",
         "romaji": "jimusho",
-        "meaning": "kantor",
-        "imageQuery": "office",
-        "imageUrl": "https://loremflickr.com/400/300/office"
+        "meaning": "kantor"
       },
       {
         "kanji": "会議室",
         "kana": "かいぎしつ",
         "romaji": "kaigishitsu",
-        "meaning": "ruang rapat",
-        "imageQuery": "meeting room",
-        "imageUrl": "https://loremflickr.com/400/300/meeting"
+        "meaning": "ruang rapat"
       },
       {
         "kanji": "受付",
         "kana": "うけつけ",
         "romaji": "uketsuke",
-        "meaning": "resepsionis",
-        "imageQuery": "reception",
-        "imageUrl": "https://loremflickr.com/400/300/reception"
+        "meaning": "resepsionis"
       },
       {
         "kanji": "ロビー",
         "kana": "ロビー",
         "romaji": "robii",
-        "meaning": "lobi",
-        "imageQuery": "lobby",
-        "imageUrl": "https://loremflickr.com/400/300/lobby"
+        "meaning": "lobi"
       },
       {
         "kanji": "部屋",
         "kana": "へや",
         "romaji": "heya",
-        "meaning": "kamar",
-        "imageQuery": "room",
-        "imageUrl": "https://loremflickr.com/400/300/room"
+        "meaning": "kamar"
       },
       {
         "kanji": "トイレ",
         "kana": "トイレ",
         "romaji": "toire",
-        "meaning": "toilet",
-        "imageQuery": "toilet",
-        "imageUrl": "https://loremflickr.com/400/300/toilet"
+        "meaning": "toilet"
       },
       {
         "kanji": "お手洗い",
         "kana": "おてあらい",
         "romaji": "otearai",
-        "meaning": "toilet (sopan)",
-        "imageQuery": "restroom",
-        "imageUrl": "https://loremflickr.com/400/300/restroom"
+        "meaning": "toilet (sopan)"
       },
       {
         "kanji": "階段",
         "kana": "かいだん",
         "romaji": "kaidan",
-        "meaning": "tangga",
-        "imageQuery": "stairs",
-        "imageUrl": "https://loremflickr.com/400/300/stairs"
+        "meaning": "tangga"
       },
       {
         "kanji": "エレベーター",
         "kana": "エレベーター",
         "romaji": "erebeetaa",
-        "meaning": "lift",
-        "imageQuery": "elevator",
-        "imageUrl": "https://loremflickr.com/400/300/elevator"
+        "meaning": "lift"
       },
       {
         "kanji": "エスカレーター",
         "kana": "エスカレーター",
         "romaji": "esukareetaa",
-        "meaning": "eskalator",
-        "imageQuery": "escalator",
-        "imageUrl": "https://loremflickr.com/400/300/escalator"
+        "meaning": "eskalator"
       },
       {
         "kanji": "自動販売機",
         "kana": "じどうはんばいき",
         "romaji": "jidouhanbaiki",
-        "meaning": "mesin penjual otomatis",
-        "imageQuery": "vending machine",
-        "imageUrl": "https://loremflickr.com/400/300/vending"
+        "meaning": "mesin penjual otomatis"
       },
       {
         "kanji": "売店",
         "kana": "ばいてん",
         "romaji": "baiten",
-        "meaning": "kios",
-        "imageQuery": "kiosk",
-        "imageUrl": "https://loremflickr.com/400/300/kiosk"
+        "meaning": "kios"
       },
       {
         "kanji": "電話",
         "kana": "でんわ",
         "romaji": "denwa",
-        "meaning": "telepon",
-        "imageQuery": "telephone",
-        "imageUrl": "https://loremflickr.com/400/300/telephone"
+        "meaning": "telepon"
       },
       {
         "kanji": "～階",
         "kana": "～かい",
         "romaji": "~kai",
-        "meaning": "lantai ~",
-        "imageQuery": "floor",
-        "imageUrl": "https://loremflickr.com/400/300/floor"
+        "meaning": "lantai ~"
       },
       {
         "kanji": "何階",
         "kana": "なんがい",
         "romaji": "nangai",
-        "meaning": "lantai berapa",
-        "imageQuery": "floor",
-        "imageUrl": "https://loremflickr.com/400/300/floor"
+        "meaning": "lantai berapa"
       },
       {
         "kanji": "国",
         "kana": "くに",
         "romaji": "kuni",
-        "meaning": "negara",
-        "imageQuery": "country",
-        "imageUrl": "https://loremflickr.com/400/300/country"
+        "meaning": "negara"
       },
       {
         "kanji": "会社",
         "kana": "かいしゃ",
         "romaji": "kaisha",
-        "meaning": "perusahaan",
-        "imageQuery": "company",
-        "imageUrl": "https://loremflickr.com/400/300/company"
+        "meaning": "perusahaan"
       },
       {
         "kanji": "いくら",
         "kana": "いくら",
         "romaji": "ikura",
-        "meaning": "berapa harganya",
-        "imageQuery": "how much",
-        "imageUrl": "https://loremflickr.com/400/300/price"
+        "meaning": "berapa harganya"
       },
       {
         "kanji": "～円",
         "kana": "～えん",
         "romaji": "~en",
-        "meaning": "~yen",
-        "imageQuery": "yen",
-        "imageUrl": "https://loremflickr.com/400/300/yen"
+        "meaning": "~yen"
       },
       {
         "kanji": "百",
         "kana": "ひゃく",
         "romaji": "hyaku",
-        "meaning": "seratus",
-        "imageQuery": "number",
-        "imageUrl": "https://loremflickr.com/400/300/number"
+        "meaning": "seratus"
       },
       {
         "kanji": "千",
         "kana": "せん",
         "romaji": "sen",
-        "meaning": "seribu",
-        "imageQuery": "number",
-        "imageUrl": "https://loremflickr.com/400/300/number"
+        "meaning": "seribu"
       },
       {
         "kanji": "万",
         "kana": "まん",
         "romaji": "man",
-        "meaning": "sepuluh ribu",
-        "imageQuery": "number",
-        "imageUrl": "https://loremflickr.com/400/300/number"
+        "meaning": "sepuluh ribu"
       }
     ],
     "learningIntro": {
@@ -2443,497 +2231,373 @@
         "kanji": "起きます",
         "kana": "おきます",
         "romaji": "okimasu",
-        "meaning": "bangun",
-        "imageQuery": "wake up",
-        "imageUrl": "https://loremflickr.com/400/300/wake"
+        "meaning": "bangun"
       },
       {
         "kanji": "寝ます",
         "kana": "ねます",
         "romaji": "nemasu",
-        "meaning": "tidur",
-        "imageQuery": "sleep",
-        "imageUrl": "https://loremflickr.com/400/300/sleep"
+        "meaning": "tidur"
       },
       {
         "kanji": "働きます",
         "kana": "はたらきます",
         "romaji": "hatarakimasu",
-        "meaning": "bekerja",
-        "imageQuery": "work",
-        "imageUrl": "https://loremflickr.com/400/300/work"
+        "meaning": "bekerja"
       },
       {
         "kanji": "休みます",
         "kana": "やすみます",
         "romaji": "yasumimasu",
-        "meaning": "libur/istirahat",
-        "imageQuery": "rest",
-        "imageUrl": "https://loremflickr.com/400/300/rest"
+        "meaning": "libur/istirahat"
       },
       {
         "kanji": "勉強します",
         "kana": "べんきょうします",
         "romaji": "benkyoushimasu",
-        "meaning": "belajar",
-        "imageQuery": "study",
-        "imageUrl": "https://loremflickr.com/400/300/study"
+        "meaning": "belajar"
       },
       {
         "kanji": "終わります",
         "kana": "おわります",
         "romaji": "owarimasu",
-        "meaning": "selesai",
-        "imageQuery": "finish",
-        "imageUrl": "https://loremflickr.com/400/300/finish"
+        "meaning": "selesai"
       },
       {
         "kanji": "始まります",
         "kana": "はじまります",
         "romaji": "hajimarimasu",
-        "meaning": "dimulai",
-        "imageQuery": "start",
-        "imageUrl": "https://loremflickr.com/400/300/start"
+        "meaning": "dimulai"
       },
       {
         "kanji": "行きます",
         "kana": "いきます",
         "romaji": "ikimasu",
-        "meaning": "pergi",
-        "imageQuery": "go",
-        "imageUrl": "https://loremflickr.com/400/300/go"
+        "meaning": "pergi"
       },
       {
         "kanji": "来ます",
         "kana": "きます",
         "romaji": "kimasu",
-        "meaning": "datang",
-        "imageQuery": "come",
-        "imageUrl": "https://loremflickr.com/400/300/come"
+        "meaning": "datang"
       },
       {
         "kanji": "帰ります",
         "kana": "かえります",
         "romaji": "kaerimasu",
-        "meaning": "pulang",
-        "imageQuery": "return",
-        "imageUrl": "https://loremflickr.com/400/300/return"
+        "meaning": "pulang"
       },
       {
         "kanji": "食べます",
         "kana": "たべます",
         "romaji": "tabemasu",
-        "meaning": "makan",
-        "imageQuery": "eat",
-        "imageUrl": "https://loremflickr.com/400/300/eat"
+        "meaning": "makan"
       },
       {
         "kanji": "飲みます",
         "kana": "のみます",
         "romaji": "nomimasu",
-        "meaning": "minum",
-        "imageQuery": "drink",
-        "imageUrl": "https://loremflickr.com/400/300/drink"
+        "meaning": "minum"
       },
       {
         "kanji": "読みます",
         "kana": "よみます",
         "romaji": "yomimasu",
-        "meaning": "membaca",
-        "imageQuery": "read",
-        "imageUrl": "https://loremflickr.com/400/300/read"
+        "meaning": "membaca"
       },
       {
         "kanji": "書きます",
         "kana": "かきます",
         "romaji": "kakimasu",
-        "meaning": "menulis",
-        "imageQuery": "write",
-        "imageUrl": "https://loremflickr.com/400/300/write"
+        "meaning": "menulis"
       },
       {
         "kanji": "聞きます",
         "kana": "ききます",
         "romaji": "kikimasu",
-        "meaning": "mendengar/bertanya",
-        "imageQuery": "listen",
-        "imageUrl": "https://loremflickr.com/400/300/listen"
+        "meaning": "mendengar/bertanya"
       },
       {
         "kanji": "見ます",
         "kana": "みます",
         "romaji": "mimasu",
-        "meaning": "melihat",
-        "imageQuery": "see",
-        "imageUrl": "https://loremflickr.com/400/300/see"
+        "meaning": "melihat"
       },
       {
         "kanji": "買います",
         "kana": "かいます",
         "romaji": "kaimasu",
-        "meaning": "membeli",
-        "imageQuery": "buy",
-        "imageUrl": "https://loremflickr.com/400/300/buy"
+        "meaning": "membeli"
       },
       {
         "kanji": "会います",
         "kana": "あいます",
         "romaji": "aimasu",
-        "meaning": "bertemu",
-        "imageQuery": "meet",
-        "imageUrl": "https://loremflickr.com/400/300/meet"
+        "meaning": "bertemu"
       },
       {
         "kanji": "今",
         "kana": "いま",
         "romaji": "ima",
-        "meaning": "sekarang",
-        "imageQuery": "now",
-        "imageUrl": "https://loremflickr.com/400/300/now"
+        "meaning": "sekarang"
       },
       {
         "kanji": "～時",
         "kana": "～じ",
         "romaji": "~ji",
-        "meaning": "jam ~",
-        "imageQuery": "hour",
-        "imageUrl": "https://loremflickr.com/400/300/hour"
+        "meaning": "jam ~"
       },
       {
         "kanji": "～分",
         "kana": "～ふん/ぷん",
         "romaji": "~fun/pun",
-        "meaning": "menit ~",
-        "imageQuery": "minute",
-        "imageUrl": "https://loremflickr.com/400/300/minute"
+        "meaning": "menit ~"
       },
       {
         "kanji": "半",
         "kana": "はん",
         "romaji": "han",
-        "meaning": "setengah",
-        "imageQuery": "half",
-        "imageUrl": "https://loremflickr.com/400/300/half"
+        "meaning": "setengah"
       },
       {
         "kanji": "午前",
         "kana": "ごぜん",
         "romaji": "gozen",
-        "meaning": "AM / pagi",
-        "imageQuery": "am",
-        "imageUrl": "https://loremflickr.com/400/300/morning"
+        "meaning": "AM / pagi"
       },
       {
         "kanji": "午後",
         "kana": "ごご",
         "romaji": "gogo",
-        "meaning": "PM / sore",
-        "imageQuery": "pm",
-        "imageUrl": "https://loremflickr.com/400/300/afternoon"
+        "meaning": "PM / sore"
       },
       {
         "kanji": "朝",
         "kana": "あさ",
         "romaji": "asa",
-        "meaning": "pagi",
-        "imageQuery": "morning",
-        "imageUrl": "https://loremflickr.com/400/300/morning"
+        "meaning": "pagi"
       },
       {
         "kanji": "昼",
         "kana": "ひる",
         "romaji": "hiru",
-        "meaning": "siang",
-        "imageQuery": "noon",
-        "imageUrl": "https://loremflickr.com/400/300/noon"
+        "meaning": "siang"
       },
       {
         "kanji": "夜",
         "kana": "よる",
         "romaji": "yoru",
-        "meaning": "malam",
-        "imageQuery": "night",
-        "imageUrl": "https://loremflickr.com/400/300/night"
+        "meaning": "malam"
       },
       {
         "kanji": "晩",
         "kana": "ばん",
         "romaji": "ban",
-        "meaning": "malam",
-        "imageQuery": "evening",
-        "imageUrl": "https://loremflickr.com/400/300/evening"
+        "meaning": "malam"
       },
       {
         "kanji": "毎朝",
         "kana": "まいあさ",
         "romaji": "maiasa",
-        "meaning": "setiap pagi",
-        "imageQuery": "routine",
-        "imageUrl": "https://loremflickr.com/400/300/routine"
+        "meaning": "setiap pagi"
       },
       {
         "kanji": "毎晩",
         "kana": "まいばん",
         "romaji": "maiban",
-        "meaning": "setiap malam",
-        "imageQuery": "routine",
-        "imageUrl": "https://loremflickr.com/400/300/routine"
+        "meaning": "setiap malam"
       },
       {
         "kanji": "毎日",
         "kana": "まいにち",
         "romaji": "mainichi",
-        "meaning": "setiap hari",
-        "imageQuery": "routine",
-        "imageUrl": "https://loremflickr.com/400/300/routine"
+        "meaning": "setiap hari"
       },
       {
         "kanji": "毎週",
         "kana": "まいしゅう",
         "romaji": "maishuu",
-        "meaning": "setiap minggu",
-        "imageQuery": "routine",
-        "imageUrl": "https://loremflickr.com/400/300/routine"
+        "meaning": "setiap minggu"
       },
       {
         "kanji": "毎月",
         "kana": "まいつき",
         "romaji": "maitsuki",
-        "meaning": "setiap bulan",
-        "imageQuery": "routine",
-        "imageUrl": "https://loremflickr.com/400/300/routine"
+        "meaning": "setiap bulan"
       },
       {
         "kanji": "毎年",
         "kana": "まいとし",
         "romaji": "maitoshi",
-        "meaning": "setiap tahun",
-        "imageQuery": "routine",
-        "imageUrl": "https://loremflickr.com/400/300/routine"
+        "meaning": "setiap tahun"
       },
       {
         "kanji": "月曜日",
         "kana": "げつようび",
         "romaji": "getsuyoubi",
-        "meaning": "Senin",
-        "imageQuery": "monday",
-        "imageUrl": "https://loremflickr.com/400/300/monday"
+        "meaning": "Senin"
       },
       {
         "kanji": "火曜日",
         "kana": "かようび",
         "romaji": "kayoubi",
-        "meaning": "Selasa",
-        "imageQuery": "tuesday",
-        "imageUrl": "https://loremflickr.com/400/300/tuesday"
+        "meaning": "Selasa"
       },
       {
         "kanji": "水曜日",
         "kana": "すいようび",
         "romaji": "suiyoubi",
-        "meaning": "Rabu",
-        "imageQuery": "wednesday",
-        "imageUrl": "https://loremflickr.com/400/300/wednesday"
+        "meaning": "Rabu"
       },
       {
         "kanji": "木曜日",
         "kana": "もくようび",
         "romaji": "mokuyoubi",
-        "meaning": "Kamis",
-        "imageQuery": "thursday",
-        "imageUrl": "https://loremflickr.com/400/300/thursday"
+        "meaning": "Kamis"
       },
       {
         "kanji": "金曜日",
         "kana": "きんようび",
         "romaji": "kinyoubi",
-        "meaning": "Jumat",
-        "imageQuery": "friday",
-        "imageUrl": "https://loremflickr.com/400/300/friday"
+        "meaning": "Jumat"
       },
       {
         "kanji": "土曜日",
         "kana": "どようび",
         "romaji": "doyoubi",
-        "meaning": "Sabtu",
-        "imageQuery": "saturday",
-        "imageUrl": "https://loremflickr.com/400/300/saturday"
+        "meaning": "Sabtu"
       },
       {
         "kanji": "日曜日",
         "kana": "にちようび",
         "romaji": "nichiyoubi",
-        "meaning": "Minggu",
-        "imageQuery": "sunday",
-        "imageUrl": "https://loremflickr.com/400/300/sunday"
+        "meaning": "Minggu"
       },
       {
         "kanji": "何曜日",
         "kana": "なんようび",
         "romaji": "nan'youbi",
-        "meaning": "hari apa",
-        "imageQuery": "weekday",
-        "imageUrl": "https://loremflickr.com/400/300/weekday"
+        "meaning": "hari apa"
       },
       {
         "kanji": "1日",
         "kana": "ついたち",
         "romaji": "tsuitachi",
-        "meaning": "tanggal 1",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 1"
       },
       {
         "kanji": "2日",
         "kana": "ふつか",
         "romaji": "futsuka",
-        "meaning": "tanggal 2",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 2"
       },
       {
         "kanji": "3日",
         "kana": "みっか",
         "romaji": "mikka",
-        "meaning": "tanggal 3",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 3"
       },
       {
         "kanji": "4日",
         "kana": "よっか",
         "romaji": "yokka",
-        "meaning": "tanggal 4",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 4"
       },
       {
         "kanji": "5日",
         "kana": "いつか",
         "romaji": "itsuka",
-        "meaning": "tanggal 5",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 5"
       },
       {
         "kanji": "6日",
         "kana": "むいか",
         "romaji": "muika",
-        "meaning": "tanggal 6",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 6"
       },
       {
         "kanji": "7日",
         "kana": "なのか",
         "romaji": "nanoka",
-        "meaning": "tanggal 7",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 7"
       },
       {
         "kanji": "8日",
         "kana": "ようか",
         "romaji": "youka",
-        "meaning": "tanggal 8",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 8"
       },
       {
         "kanji": "9日",
         "kana": "ここのか",
         "romaji": "kokonoka",
-        "meaning": "tanggal 9",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 9"
       },
       {
         "kanji": "10日",
         "kana": "とおか",
         "romaji": "tooka",
-        "meaning": "tanggal 10",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 10"
       },
       {
         "kanji": "14日",
         "kana": "じゅうよっか",
         "romaji": "juuyokka",
-        "meaning": "tanggal 14",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 14"
       },
       {
         "kanji": "20日",
         "kana": "はつか",
         "romaji": "hatsuka",
-        "meaning": "tanggal 20",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 20"
       },
       {
         "kanji": "24日",
         "kana": "にじゅうよっか",
         "romaji": "nijuuyokka",
-        "meaning": "tanggal 24",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal 24"
       },
       {
         "kanji": "何日",
         "kana": "なんにち",
         "romaji": "nannichi",
-        "meaning": "tanggal berapa",
-        "imageQuery": "calendar",
-        "imageUrl": "https://loremflickr.com/400/300/calendar"
+        "meaning": "tanggal berapa"
       },
       {
         "kanji": "いつ",
         "kana": "いつ",
         "romaji": "itsu",
-        "meaning": "kapan",
-        "imageQuery": "when",
-        "imageUrl": "https://loremflickr.com/400/300/when"
+        "meaning": "kapan"
       },
       {
         "kanji": "誕生日",
         "kana": "たんじょうび",
         "romaji": "tanjoubi",
-        "meaning": "ulang tahun",
-        "imageQuery": "birthday",
-        "imageUrl": "https://loremflickr.com/400/300/birthday"
+        "meaning": "ulang tahun"
       },
       {
         "kanji": "普通",
         "kana": "ふつう",
         "romaji": "futsuu",
-        "meaning": "biasa",
-        "imageQuery": "normal",
-        "imageUrl": "https://loremflickr.com/400/300/normal"
+        "meaning": "biasa"
       },
       {
         "kanji": "急行",
         "kana": "きゅうこう",
         "romaji": "kyuukou",
-        "meaning": "kereta cepat",
-        "imageQuery": "express train",
-        "imageUrl": "https://loremflickr.com/400/300/express"
+        "meaning": "kereta cepat"
       },
       {
         "kanji": "特急",
         "kana": "とっきゅう",
         "romaji": "tokkyuu",
-        "meaning": "kereta super cepat",
-        "imageQuery": "limited express",
-        "imageUrl": "https://loremflickr.com/400/300/limited"
+        "meaning": "kereta super cepat"
       },
       {
         "kanji": "次",
         "kana": "つぎ",
         "romaji": "tsugi",
-        "meaning": "berikutnya",
-        "imageQuery": "next",
-        "imageUrl": "https://loremflickr.com/400/300/next"
+        "meaning": "berikutnya"
       }
     ],
     "learningIntro": {
@@ -3439,289 +3103,217 @@
         "kanji": "行きます",
         "kana": "いきます",
         "romaji": "ikimasu",
-        "meaning": "pergi",
-        "imageQuery": "going",
-        "imageUrl": "https://loremflickr.com/400/300/going"
+        "meaning": "pergi"
       },
       {
         "kanji": "来ます",
         "kana": "きます",
         "romaji": "kimasu",
-        "meaning": "datang",
-        "imageQuery": "come",
-        "imageUrl": "https://loremflickr.com/400/300/come"
+        "meaning": "datang"
       },
       {
         "kanji": "帰ります",
         "kana": "かえります",
         "romaji": "kaerimasu",
-        "meaning": "pulang",
-        "imageQuery": "return",
-        "imageUrl": "https://loremflickr.com/400/300/return"
+        "meaning": "pulang"
       },
       {
         "kanji": "学校",
         "kana": "がっこう",
         "romaji": "gakkou",
-        "meaning": "sekolah",
-        "imageQuery": "school",
-        "imageUrl": "https://loremflickr.com/400/300/school"
+        "meaning": "sekolah"
       },
       {
         "kanji": "家",
         "kana": "いえ",
         "romaji": "ie",
-        "meaning": "rumah",
-        "imageQuery": "house",
-        "imageUrl": "https://loremflickr.com/400/300/house"
+        "meaning": "rumah"
       },
       {
         "kanji": "会社",
         "kana": "かいしゃ",
         "romaji": "kaisha",
-        "meaning": "perusahaan",
-        "imageQuery": "company",
-        "imageUrl": "https://loremflickr.com/400/300/company"
+        "meaning": "perusahaan"
       },
       {
         "kanji": "駅",
         "kana": "えき",
         "romaji": "eki",
-        "meaning": "stasiun",
-        "imageQuery": "train station",
-        "imageUrl": "https://loremflickr.com/400/300/train"
+        "meaning": "stasiun"
       },
       {
         "kanji": "電車",
         "kana": "でんしゃ",
         "romaji": "densha",
-        "meaning": "kereta listrik",
-        "imageQuery": "train",
-        "imageUrl": "https://loremflickr.com/400/300/train"
+        "meaning": "kereta listrik"
       },
       {
         "kanji": "地下鉄",
         "kana": "ちかてつ",
         "romaji": "chikatetsu",
-        "meaning": "kereta bawah tanah",
-        "imageQuery": "subway",
-        "imageUrl": "https://loremflickr.com/400/300/subway"
+        "meaning": "kereta bawah tanah"
       },
       {
         "kanji": "新幹線",
         "kana": "しんかんせん",
         "romaji": "shinkansen",
-        "meaning": "kereta cepat",
-        "imageQuery": "bullet train",
-        "imageUrl": "https://loremflickr.com/400/300/bullet"
+        "meaning": "kereta cepat"
       },
       {
         "kanji": "バス",
         "kana": "バス",
         "romaji": "basu",
-        "meaning": "bus",
-        "imageQuery": "bus",
-        "imageUrl": "https://loremflickr.com/400/300/bus"
+        "meaning": "bus"
       },
       {
         "kanji": "タクシー",
         "kana": "タクシー",
         "romaji": "takushii",
-        "meaning": "taksi",
-        "imageQuery": "taxi",
-        "imageUrl": "https://loremflickr.com/400/300/taxi"
+        "meaning": "taksi"
       },
       {
         "kanji": "自転車",
         "kana": "じてんしゃ",
         "romaji": "jitensha",
-        "meaning": "sepeda",
-        "imageQuery": "bicycle",
-        "imageUrl": "https://loremflickr.com/400/300/bicycle"
+        "meaning": "sepeda"
       },
       {
         "kanji": "飛行機",
         "kana": "ひこうき",
         "romaji": "hikouki",
-        "meaning": "pesawat",
-        "imageQuery": "airplane",
-        "imageUrl": "https://loremflickr.com/400/300/airplane"
+        "meaning": "pesawat"
       },
       {
         "kanji": "船",
         "kana": "ふね",
         "romaji": "fune",
-        "meaning": "kapal",
-        "imageQuery": "ship",
-        "imageUrl": "https://loremflickr.com/400/300/ship"
+        "meaning": "kapal"
       },
       {
         "kanji": "車",
         "kana": "くるま",
         "romaji": "kuruma",
-        "meaning": "mobil",
-        "imageQuery": "car",
-        "imageUrl": "https://loremflickr.com/400/300/car"
+        "meaning": "mobil"
       },
       {
         "kanji": "歩いて",
         "kana": "あるいて",
         "romaji": "aruite",
-        "meaning": "dengan berjalan kaki",
-        "imageQuery": "walking",
-        "imageUrl": "https://loremflickr.com/400/300/walking"
+        "meaning": "dengan berjalan kaki"
       },
       {
         "kanji": "一人で",
         "kana": "ひとりで",
         "romaji": "hitoride",
-        "meaning": "sendirian",
-        "imageQuery": "alone",
-        "imageUrl": "https://loremflickr.com/400/300/alone"
+        "meaning": "sendirian"
       },
       {
         "kanji": "旅行",
         "kana": "りょこう",
         "romaji": "ryokou",
-        "meaning": "perjalanan wisata",
-        "imageQuery": "travel",
-        "imageUrl": "https://loremflickr.com/400/300/travel"
+        "meaning": "perjalanan wisata"
       },
       {
         "kanji": "切符",
         "kana": "きっぷ",
         "romaji": "kippu",
-        "meaning": "tiket",
-        "imageQuery": "ticket",
-        "imageUrl": "https://loremflickr.com/400/300/ticket"
+        "meaning": "tiket"
       },
       {
         "kanji": "入口",
         "kana": "いりぐち",
         "romaji": "iriguchi",
-        "meaning": "pintu masuk",
-        "imageQuery": "entrance",
-        "imageUrl": "https://loremflickr.com/400/300/entrance"
+        "meaning": "pintu masuk"
       },
       {
         "kanji": "出口",
         "kana": "でぐち",
         "romaji": "deguchi",
-        "meaning": "pintu keluar",
-        "imageQuery": "exit",
-        "imageUrl": "https://loremflickr.com/400/300/exit"
+        "meaning": "pintu keluar"
       },
       {
         "kanji": "空港",
         "kana": "くうこう",
         "romaji": "kuukou",
-        "meaning": "bandara",
-        "imageQuery": "airport",
-        "imageUrl": "https://loremflickr.com/400/300/airport"
+        "meaning": "bandara"
       },
       {
         "kanji": "東京",
         "kana": "とうきょう",
         "romaji": "toukyou",
-        "meaning": "Tokyo",
-        "imageQuery": "Tokyo",
-        "imageUrl": "https://loremflickr.com/400/300/Tokyo"
+        "meaning": "Tokyo"
       },
       {
         "kanji": "京都",
         "kana": "きょうと",
         "romaji": "kyouto",
-        "meaning": "Kyoto",
-        "imageQuery": "Kyoto",
-        "imageUrl": "https://loremflickr.com/400/300/Kyoto"
+        "meaning": "Kyoto"
       },
       {
         "kanji": "大阪",
         "kana": "おおさか",
         "romaji": "oosaka",
-        "meaning": "Osaka",
-        "imageQuery": "Osaka",
-        "imageUrl": "https://loremflickr.com/400/300/Osaka"
+        "meaning": "Osaka"
       },
       {
         "kanji": "去年",
         "kana": "きょねん",
         "romaji": "kyonen",
-        "meaning": "tahun lalu",
-        "imageQuery": "last year",
-        "imageUrl": "https://loremflickr.com/400/300/last"
+        "meaning": "tahun lalu"
       },
       {
         "kanji": "来週",
         "kana": "らいしゅう",
         "romaji": "raishuu",
-        "meaning": "minggu depan",
-        "imageQuery": "next week",
-        "imageUrl": "https://loremflickr.com/400/300/next"
+        "meaning": "minggu depan"
       },
       {
         "kanji": "～月",
         "kana": "～がつ",
         "romaji": "~gatsu",
-        "meaning": "bulan ~",
-        "imageQuery": "month",
-        "imageUrl": "https://loremflickr.com/400/300/month"
+        "meaning": "bulan ~"
       },
       {
         "kanji": "何月",
         "kana": "なんがつ",
         "romaji": "nangatsu",
-        "meaning": "bulan berapa",
-        "imageQuery": "which month",
-        "imageUrl": "https://loremflickr.com/400/300/month"
+        "meaning": "bulan berapa"
       },
       {
         "kanji": "友達",
         "kana": "ともだち",
         "romaji": "tomodachi",
-        "meaning": "teman",
-        "imageQuery": "friend",
-        "imageUrl": "https://loremflickr.com/400/300/friend"
+        "meaning": "teman"
       },
       {
         "kanji": "家族",
         "kana": "かぞく",
         "romaji": "kazoku",
-        "meaning": "keluarga",
-        "imageQuery": "family",
-        "imageUrl": "https://loremflickr.com/400/300/family"
+        "meaning": "keluarga"
       },
       {
         "kanji": "映画",
         "kana": "えいが",
         "romaji": "eiga",
-        "meaning": "film",
-        "imageQuery": "movie",
-        "imageUrl": "https://loremflickr.com/400/300/movie"
+        "meaning": "film"
       },
       {
         "kanji": "見る",
         "kana": "みる",
         "romaji": "miru",
-        "meaning": "melihat/menonton",
-        "imageQuery": "watching",
-        "imageUrl": "https://loremflickr.com/400/300/watching"
+        "meaning": "melihat/menonton"
       },
       {
         "kanji": "何",
         "kana": "なに",
         "romaji": "nani",
-        "meaning": "apa",
-        "imageQuery": "what",
-        "imageUrl": "https://loremflickr.com/400/300/what"
+        "meaning": "apa"
       },
       {
         "kanji": "誰",
         "kana": "だれ",
         "romaji": "dare",
-        "meaning": "siapa",
-        "imageQuery": "who",
-        "imageUrl": "https://loremflickr.com/400/300/who"
+        "meaning": "siapa"
       }
     ],
     "learningIntro": {
@@ -4181,273 +3773,205 @@
         "kanji": "食べます",
         "kana": "たべます",
         "romaji": "tabemasu",
-        "meaning": "makan",
-        "imageQuery": "eating",
-        "imageUrl": "https://loremflickr.com/400/300/eating"
+        "meaning": "makan"
       },
       {
         "kanji": "飲みます",
         "kana": "のみます",
         "romaji": "nomimasu",
-        "meaning": "minum",
-        "imageQuery": "drinking",
-        "imageUrl": "https://loremflickr.com/400/300/drinking"
+        "meaning": "minum"
       },
       {
         "kanji": "吸います",
         "kana": "すいます",
         "romaji": "suimasu",
-        "meaning": "mengisap/merokok",
-        "imageQuery": "smoking",
-        "imageUrl": "https://loremflickr.com/400/300/smoking"
+        "meaning": "mengisap/merokok"
       },
       {
         "kanji": "見ます",
         "kana": "みます",
         "romaji": "mimasu",
-        "meaning": "melihat/menonton",
-        "imageQuery": "watching",
-        "imageUrl": "https://loremflickr.com/400/300/watching"
+        "meaning": "melihat/menonton"
       },
       {
         "kanji": "聞きます",
         "kana": "ききます",
         "romaji": "kikimasu",
-        "meaning": "mendengar/bertanya",
-        "imageQuery": "listening",
-        "imageUrl": "https://loremflickr.com/400/300/listening"
+        "meaning": "mendengar/bertanya"
       },
       {
         "kanji": "読みます",
         "kana": "よみます",
         "romaji": "yomimasu",
-        "meaning": "membaca",
-        "imageQuery": "reading",
-        "imageUrl": "https://loremflickr.com/400/300/reading"
+        "meaning": "membaca"
       },
       {
         "kanji": "書きます",
         "kana": "かきます",
         "romaji": "kakimasu",
-        "meaning": "menulis",
-        "imageQuery": "writing",
-        "imageUrl": "https://loremflickr.com/400/300/writing"
+        "meaning": "menulis"
       },
       {
         "kanji": "買います",
         "kana": "かいます",
         "romaji": "kaimasu",
-        "meaning": "membeli",
-        "imageQuery": "shopping",
-        "imageUrl": "https://loremflickr.com/400/300/shopping"
+        "meaning": "membeli"
       },
       {
         "kanji": "撮ります",
         "kana": "とります",
         "romaji": "torimasu",
-        "meaning": "memotret",
-        "imageQuery": "photography",
-        "imageUrl": "https://loremflickr.com/400/300/photography"
+        "meaning": "memotret"
       },
       {
         "kanji": "します",
         "kana": "します",
         "romaji": "shimasu",
-        "meaning": "melakukan",
-        "imageQuery": "doing",
-        "imageUrl": "https://loremflickr.com/400/300/doing"
+        "meaning": "melakukan"
       },
       {
         "kanji": "会います",
         "kana": "あいます",
         "romaji": "aimasu",
-        "meaning": "bertemu",
-        "imageQuery": "meeting",
-        "imageUrl": "https://loremflickr.com/400/300/meeting"
+        "meaning": "bertemu"
       },
       {
         "kanji": "ご飯",
         "kana": "ごはん",
         "romaji": "gohan",
-        "meaning": "nasi/makanan",
-        "imageQuery": "rice",
-        "imageUrl": "https://loremflickr.com/400/300/rice"
+        "meaning": "nasi/makanan"
       },
       {
         "kanji": "パン",
         "kana": "パン",
         "romaji": "pan",
-        "meaning": "roti",
-        "imageQuery": "bread",
-        "imageUrl": "https://loremflickr.com/400/300/bread"
+        "meaning": "roti"
       },
       {
         "kanji": "卵",
         "kana": "たまご",
         "romaji": "tamago",
-        "meaning": "telur",
-        "imageQuery": "egg",
-        "imageUrl": "https://loremflickr.com/400/300/egg"
+        "meaning": "telur"
       },
       {
         "kanji": "肉",
         "kana": "にく",
         "romaji": "niku",
-        "meaning": "daging",
-        "imageQuery": "meat",
-        "imageUrl": "https://loremflickr.com/400/300/meat"
+        "meaning": "daging"
       },
       {
         "kanji": "魚",
         "kana": "さかな",
         "romaji": "sakana",
-        "meaning": "ikan",
-        "imageQuery": "fish",
-        "imageUrl": "https://loremflickr.com/400/300/fish"
+        "meaning": "ikan"
       },
       {
         "kanji": "野菜",
         "kana": "やさい",
         "romaji": "yasai",
-        "meaning": "sayuran",
-        "imageQuery": "vegetables",
-        "imageUrl": "https://loremflickr.com/400/300/vegetable"
+        "meaning": "sayuran"
       },
       {
         "kanji": "果物",
         "kana": "くだもの",
         "romaji": "kudamono",
-        "meaning": "buah",
-        "imageQuery": "fruit",
-        "imageUrl": "https://loremflickr.com/400/300/fruit"
+        "meaning": "buah"
       },
       {
         "kanji": "水",
         "kana": "みず",
         "romaji": "mizu",
-        "meaning": "air",
-        "imageQuery": "water",
-        "imageUrl": "https://loremflickr.com/400/300/water"
+        "meaning": "air"
       },
       {
         "kanji": "お茶",
         "kana": "おちゃ",
         "romaji": "ocha",
-        "meaning": "teh",
-        "imageQuery": "tea",
-        "imageUrl": "https://loremflickr.com/400/300/tea"
+        "meaning": "teh"
       },
       {
         "kanji": "牛乳",
         "kana": "ぎゅうにゅう",
         "romaji": "gyuunyuu",
-        "meaning": "susu",
-        "imageQuery": "milk",
-        "imageUrl": "https://loremflickr.com/400/300/milk"
+        "meaning": "susu"
       },
       {
         "kanji": "ジュース",
         "kana": "ジュース",
         "romaji": "juusu",
-        "meaning": "jus",
-        "imageQuery": "juice",
-        "imageUrl": "https://loremflickr.com/400/300/juice"
+        "meaning": "jus"
       },
       {
         "kanji": "ビール",
         "kana": "ビール",
         "romaji": "biiru",
-        "meaning": "bir",
-        "imageQuery": "beer",
-        "imageUrl": "https://loremflickr.com/400/300/beer"
+        "meaning": "bir"
       },
       {
         "kanji": "お酒",
         "kana": "おさけ",
         "romaji": "osake",
-        "meaning": "minuman keras/sake",
-        "imageQuery": "sake",
-        "imageUrl": "https://loremflickr.com/400/300/sake"
+        "meaning": "minuman keras/sake"
       },
       {
         "kanji": "たばこ",
         "kana": "たばこ",
         "romaji": "tabako",
-        "meaning": "rokok",
-        "imageQuery": "cigarette",
-        "imageUrl": "https://loremflickr.com/400/300/cigarette"
+        "meaning": "rokok"
       },
       {
         "kanji": "手紙",
         "kana": "てがみ",
         "romaji": "tegami",
-        "meaning": "surat",
-        "imageQuery": "letter",
-        "imageUrl": "https://loremflickr.com/400/300/letter"
+        "meaning": "surat"
       },
       {
         "kanji": "レポート",
         "kana": "レポート",
         "romaji": "repooto",
-        "meaning": "laporan",
-        "imageQuery": "report",
-        "imageUrl": "https://loremflickr.com/400/300/report"
+        "meaning": "laporan"
       },
       {
         "kanji": "写真",
         "kana": "しゃしん",
         "romaji": "shashin",
-        "meaning": "foto",
-        "imageQuery": "photograph",
-        "imageUrl": "https://loremflickr.com/400/300/photograph"
+        "meaning": "foto"
       },
       {
         "kanji": "店",
         "kana": "みせ",
         "romaji": "mise",
-        "meaning": "toko",
-        "imageQuery": "shop",
-        "imageUrl": "https://loremflickr.com/400/300/shop"
+        "meaning": "toko"
       },
       {
         "kanji": "図書館",
         "kana": "としょかん",
         "romaji": "toshokan",
-        "meaning": "perpustakaan",
-        "imageQuery": "library",
-        "imageUrl": "https://loremflickr.com/400/300/library"
+        "meaning": "perpustakaan"
       },
       {
         "kanji": "公園",
         "kana": "こうえん",
         "romaji": "kouen",
-        "meaning": "taman",
-        "imageQuery": "park",
-        "imageUrl": "https://loremflickr.com/400/300/park"
+        "meaning": "taman"
       },
       {
         "kanji": "一緒に",
         "kana": "いっしょに",
         "romaji": "issho ni",
-        "meaning": "bersama-sama",
-        "imageQuery": "together",
-        "imageUrl": "https://loremflickr.com/400/300/together"
+        "meaning": "bersama-sama"
       },
       {
         "kanji": "それから",
         "kana": "それから",
         "romaji": "sorekara",
-        "meaning": "setelah itu",
-        "imageQuery": "afterward",
-        "imageUrl": "https://loremflickr.com/400/300/afterward"
+        "meaning": "setelah itu"
       },
       {
         "kanji": "後で",
         "kana": "あとで",
         "romaji": "atode",
-        "meaning": "nanti",
-        "imageQuery": "later",
-        "imageUrl": "https://loremflickr.com/400/300/later"
+        "meaning": "nanti"
       }
     ],
     "learningIntro": {
@@ -4874,281 +4398,211 @@
         "kanji": "切ります",
         "kana": "きります",
         "romaji": "kirimasu",
-        "meaning": "memotong",
-        "imageQuery": "cutting",
-        "imageUrl": "https://loremflickr.com/400/300/cutting"
+        "meaning": "memotong"
       },
       {
         "kanji": "送ります",
         "kana": "おくります",
         "romaji": "okurimasu",
-        "meaning": "mengirim",
-        "imageQuery": "sending",
-        "imageUrl": "https://loremflickr.com/400/300/sending"
+        "meaning": "mengirim"
       },
       {
         "kanji": "貸します",
         "kana": "かします",
         "romaji": "kashimasu",
-        "meaning": "meminjamkan",
-        "imageQuery": "lending",
-        "imageUrl": "https://loremflickr.com/400/300/lending"
+        "meaning": "meminjamkan"
       },
       {
         "kanji": "借ります",
         "kana": "かります",
         "romaji": "karimasu",
-        "meaning": "meminjam",
-        "imageQuery": "borrowing",
-        "imageUrl": "https://loremflickr.com/400/300/borrowing"
+        "meaning": "meminjam"
       },
       {
         "kanji": "教えます",
         "kana": "おしえます",
         "romaji": "oshiemasu",
-        "meaning": "mengajar/memberitahu",
-        "imageQuery": "teaching",
-        "imageUrl": "https://loremflickr.com/400/300/teaching"
+        "meaning": "mengajar/memberitahu"
       },
       {
         "kanji": "習います",
         "kana": "ならいます",
         "romaji": "naraimasu",
-        "meaning": "belajar dari seseorang",
-        "imageQuery": "learning",
-        "imageUrl": "https://loremflickr.com/400/300/learning"
+        "meaning": "belajar dari seseorang"
       },
       {
         "kanji": "あげます",
         "kana": "あげます",
         "romaji": "agemasu",
-        "meaning": "memberi",
-        "imageQuery": "giving",
-        "imageUrl": "https://loremflickr.com/400/300/giving"
+        "meaning": "memberi"
       },
       {
         "kanji": "もらいます",
         "kana": "もらいます",
         "romaji": "moraimasu",
-        "meaning": "menerima",
-        "imageQuery": "receiving",
-        "imageUrl": "https://loremflickr.com/400/300/receiving"
+        "meaning": "menerima"
       },
       {
         "kanji": "くれます",
         "kana": "くれます",
         "romaji": "kuremasu",
-        "meaning": "memberi (ke saya)",
-        "imageQuery": "giving",
-        "imageUrl": "https://loremflickr.com/400/300/giving"
+        "meaning": "memberi (ke saya)"
       },
       {
         "kanji": "かけます",
         "kana": "かけます",
         "romaji": "kakemasu",
-        "meaning": "menelepon",
-        "imageQuery": "calling",
-        "imageUrl": "https://loremflickr.com/400/300/calling"
+        "meaning": "menelepon"
       },
       {
         "kanji": "はし",
         "kana": "はし",
         "romaji": "hashi",
-        "meaning": "sumpit",
-        "imageQuery": "chopsticks",
-        "imageUrl": "https://loremflickr.com/400/300/chopsticks"
+        "meaning": "sumpit"
       },
       {
         "kanji": "スプーン",
         "kana": "スプーン",
         "romaji": "supuun",
-        "meaning": "sendok",
-        "imageQuery": "spoon",
-        "imageUrl": "https://loremflickr.com/400/300/spoon"
+        "meaning": "sendok"
       },
       {
         "kanji": "フォーク",
         "kana": "フォーク",
         "romaji": "fooku",
-        "meaning": "garpu",
-        "imageQuery": "fork",
-        "imageUrl": "https://loremflickr.com/400/300/fork"
+        "meaning": "garpu"
       },
       {
         "kanji": "ナイフ",
         "kana": "ナイフ",
         "romaji": "naifu",
-        "meaning": "pisau",
-        "imageQuery": "knife",
-        "imageUrl": "https://loremflickr.com/400/300/knife"
+        "meaning": "pisau"
       },
       {
         "kanji": "はさみ",
         "kana": "はさみ",
         "romaji": "hasami",
-        "meaning": "gunting",
-        "imageQuery": "scissors",
-        "imageUrl": "https://loremflickr.com/400/300/scissors"
+        "meaning": "gunting"
       },
       {
         "kanji": "パソコン",
         "kana": "パソコン",
         "romaji": "pasokon",
-        "meaning": "komputer",
-        "imageQuery": "computer",
-        "imageUrl": "https://loremflickr.com/400/300/computer"
+        "meaning": "komputer"
       },
       {
         "kanji": "シャワー",
         "kana": "シャワー",
         "romaji": "shawaa",
-        "meaning": "pancuran",
-        "imageQuery": "shower",
-        "imageUrl": "https://loremflickr.com/400/300/shower"
+        "meaning": "pancuran"
       },
       {
         "kanji": "お金",
         "kana": "おかね",
         "romaji": "okane",
-        "meaning": "uang",
-        "imageQuery": "money",
-        "imageUrl": "https://loremflickr.com/400/300/money"
+        "meaning": "uang"
       },
       {
         "kanji": "切符",
         "kana": "きっぷ",
         "romaji": "kippu",
-        "meaning": "tiket",
-        "imageQuery": "ticket",
-        "imageUrl": "https://loremflickr.com/400/300/ticket"
+        "meaning": "tiket"
       },
       {
         "kanji": "切手",
         "kana": "きって",
         "romaji": "kitte",
-        "meaning": "perangko",
-        "imageQuery": "stamp",
-        "imageUrl": "https://loremflickr.com/400/300/stamp"
+        "meaning": "perangko"
       },
       {
         "kanji": "葉書",
         "kana": "はがき",
         "romaji": "hagaki",
-        "meaning": "kartu pos",
-        "imageQuery": "postcard",
-        "imageUrl": "https://loremflickr.com/400/300/postcard"
+        "meaning": "kartu pos"
       },
       {
         "kanji": "封筒",
         "kana": "ふうとう",
         "romaji": "fuutou",
-        "meaning": "amplop",
-        "imageQuery": "envelope",
-        "imageUrl": "https://loremflickr.com/400/300/envelope"
+        "meaning": "amplop"
       },
       {
         "kanji": "速達",
         "kana": "そくたつ",
         "romaji": "sokutatsu",
-        "meaning": "surat kilat",
-        "imageQuery": "express mail",
-        "imageUrl": "https://loremflickr.com/400/300/express"
+        "meaning": "surat kilat"
       },
       {
         "kanji": "書留",
         "kana": "かきとめ",
         "romaji": "kakitome",
-        "meaning": "surat tercatat",
-        "imageQuery": "registered mail",
-        "imageUrl": "https://loremflickr.com/400/300/mail"
+        "meaning": "surat tercatat"
       },
       {
         "kanji": "英語",
         "kana": "えいご",
         "romaji": "eigo",
-        "meaning": "bahasa Inggris",
-        "imageQuery": "english",
-        "imageUrl": "https://loremflickr.com/400/300/english"
+        "meaning": "bahasa Inggris"
       },
       {
         "kanji": "日本語",
         "kana": "にほんご",
         "romaji": "nihongo",
-        "meaning": "bahasa Jepang",
-        "imageQuery": "japanese",
-        "imageUrl": "https://loremflickr.com/400/300/japanese"
+        "meaning": "bahasa Jepang"
       },
       {
         "kanji": "何",
         "kana": "なに",
         "romaji": "nani",
-        "meaning": "apa",
-        "imageQuery": "what",
-        "imageUrl": "https://loremflickr.com/400/300/what"
+        "meaning": "apa"
       },
       {
         "kanji": "手紙",
         "kana": "てがみ",
         "romaji": "tegami",
-        "meaning": "surat",
-        "imageQuery": "letter",
-        "imageUrl": "https://loremflickr.com/400/300/letter"
+        "meaning": "surat"
       },
       {
         "kanji": "花",
         "kana": "はな",
         "romaji": "hana",
-        "meaning": "bunga",
-        "imageQuery": "flower",
-        "imageUrl": "https://loremflickr.com/400/300/flower"
+        "meaning": "bunga"
       },
       {
         "kanji": "プレゼント",
         "kana": "プレゼント",
         "romaji": "purezento",
-        "meaning": "hadiah",
-        "imageQuery": "gift",
-        "imageUrl": "https://loremflickr.com/400/300/gift"
+        "meaning": "hadiah"
       },
       {
         "kanji": "荷物",
         "kana": "にもつ",
         "romaji": "nimotsu",
-        "meaning": "barang bawaan",
-        "imageQuery": "luggage",
-        "imageUrl": "https://loremflickr.com/400/300/luggage"
+        "meaning": "barang bawaan"
       },
       {
         "kanji": "お土産",
         "kana": "おみやげ",
         "romaji": "omiyage",
-        "meaning": "oleh-oleh",
-        "imageQuery": "souvenir",
-        "imageUrl": "https://loremflickr.com/400/300/souvenir"
+        "meaning": "oleh-oleh"
       },
       {
         "kanji": "もう",
         "kana": "もう",
         "romaji": "mou",
-        "meaning": "sudah",
-        "imageQuery": "already",
-        "imageUrl": "https://loremflickr.com/400/300/already"
+        "meaning": "sudah"
       },
       {
         "kanji": "まだ",
         "kana": "まだ",
         "romaji": "mada",
-        "meaning": "belum",
-        "imageQuery": "not yet",
-        "imageUrl": "https://loremflickr.com/400/300/notyet"
+        "meaning": "belum"
       },
       {
         "kanji": "どうぞ",
         "kana": "どうぞ",
         "romaji": "douzo",
-        "meaning": "silakan",
-        "imageQuery": "please",
-        "imageUrl": "https://loremflickr.com/400/300/please"
+        "meaning": "silakan"
       }
     ],
     "learningIntro": {
@@ -5697,249 +5151,187 @@
         "kanji": "大きい",
         "kana": "おおきい",
         "romaji": "ookii",
-        "meaning": "besar",
-        "imageQuery": "large",
-        "imageUrl": "https://loremflickr.com/400/300/large"
+        "meaning": "besar"
       },
       {
         "kanji": "小さい",
         "kana": "ちいさい",
         "romaji": "chiisai",
-        "meaning": "kecil",
-        "imageQuery": "small",
-        "imageUrl": "https://loremflickr.com/400/300/small"
+        "meaning": "kecil"
       },
       {
         "kanji": "新しい",
         "kana": "あたらしい",
         "romaji": "atarashii",
-        "meaning": "baru",
-        "imageQuery": "new",
-        "imageUrl": "https://loremflickr.com/400/300/new"
+        "meaning": "baru"
       },
       {
         "kanji": "古い",
         "kana": "ふるい",
         "romaji": "furui",
-        "meaning": "lama/tua",
-        "imageQuery": "old",
-        "imageUrl": "https://loremflickr.com/400/300/old"
+        "meaning": "lama/tua"
       },
       {
         "kanji": "いい",
         "kana": "いい",
         "romaji": "ii",
-        "meaning": "bagus",
-        "imageQuery": "good",
-        "imageUrl": "https://loremflickr.com/400/300/good"
+        "meaning": "bagus"
       },
       {
         "kanji": "悪い",
         "kana": "わるい",
         "romaji": "warui",
-        "meaning": "buruk",
-        "imageQuery": "bad",
-        "imageUrl": "https://loremflickr.com/400/300/bad"
+        "meaning": "buruk"
       },
       {
         "kanji": "暑い",
         "kana": "あつい",
         "romaji": "atsui",
-        "meaning": "panas (cuaca)",
-        "imageQuery": "hot weather",
-        "imageUrl": "https://loremflickr.com/400/300/hot"
+        "meaning": "panas (cuaca)"
       },
       {
         "kanji": "寒い",
         "kana": "さむい",
         "romaji": "samui",
-        "meaning": "dingin (cuaca)",
-        "imageQuery": "cold weather",
-        "imageUrl": "https://loremflickr.com/400/300/cold"
+        "meaning": "dingin (cuaca)"
       },
       {
         "kanji": "熱い",
         "kana": "あつい",
         "romaji": "atsui",
-        "meaning": "panas (benda)",
-        "imageQuery": "hot object",
-        "imageUrl": "https://loremflickr.com/400/300/hot"
+        "meaning": "panas (benda)"
       },
       {
         "kanji": "冷たい",
         "kana": "つめたい",
         "romaji": "tsumetai",
-        "meaning": "dingin (benda)",
-        "imageQuery": "cold object",
-        "imageUrl": "https://loremflickr.com/400/300/cold"
+        "meaning": "dingin (benda)"
       },
       {
         "kanji": "高い",
         "kana": "たかい",
         "romaji": "takai",
-        "meaning": "tinggi/mahal",
-        "imageQuery": "expensive",
-        "imageUrl": "https://loremflickr.com/400/300/expensive"
+        "meaning": "tinggi/mahal"
       },
       {
         "kanji": "安い",
         "kana": "やすい",
         "romaji": "yasui",
-        "meaning": "murah",
-        "imageQuery": "cheap",
-        "imageUrl": "https://loremflickr.com/400/300/cheap"
+        "meaning": "murah"
       },
       {
         "kanji": "低い",
         "kana": "ひくい",
         "romaji": "hikui",
-        "meaning": "rendah",
-        "imageQuery": "low",
-        "imageUrl": "https://loremflickr.com/400/300/low"
+        "meaning": "rendah"
       },
       {
         "kanji": "おもしろい",
         "kana": "おもしろい",
         "romaji": "omoshiroi",
-        "meaning": "menarik",
-        "imageQuery": "interesting",
-        "imageUrl": "https://loremflickr.com/400/300/interesting"
+        "meaning": "menarik"
       },
       {
         "kanji": "おいしい",
         "kana": "おいしい",
         "romaji": "oishii",
-        "meaning": "enak",
-        "imageQuery": "delicious",
-        "imageUrl": "https://loremflickr.com/400/300/delicious"
+        "meaning": "enak"
       },
       {
         "kanji": "忙しい",
         "kana": "いそがしい",
         "romaji": "isogashii",
-        "meaning": "sibuk",
-        "imageQuery": "busy",
-        "imageUrl": "https://loremflickr.com/400/300/busy"
+        "meaning": "sibuk"
       },
       {
         "kanji": "楽しい",
         "kana": "たのしい",
         "romaji": "tanoshii",
-        "meaning": "menyenangkan",
-        "imageQuery": "fun",
-        "imageUrl": "https://loremflickr.com/400/300/fun"
+        "meaning": "menyenangkan"
       },
       {
         "kanji": "難しい",
         "kana": "むずかしい",
         "romaji": "muzukashii",
-        "meaning": "sulit",
-        "imageQuery": "difficult",
-        "imageUrl": "https://loremflickr.com/400/300/difficult"
+        "meaning": "sulit"
       },
       {
         "kanji": "優しい",
         "kana": "やさしい",
         "romaji": "yasashii",
-        "meaning": "baik/lembut",
-        "imageQuery": "kind",
-        "imageUrl": "https://loremflickr.com/400/300/kind"
+        "meaning": "baik/lembut"
       },
       {
         "kanji": "暇",
         "kana": "ひま",
         "romaji": "hima",
-        "meaning": "senggang",
-        "imageQuery": "free time",
-        "imageUrl": "https://loremflickr.com/400/300/free"
+        "meaning": "senggang"
       },
       {
         "kanji": "きれい",
         "kana": "きれい",
         "romaji": "kirei",
-        "meaning": "cantik/bersih",
-        "imageQuery": "beautiful",
-        "imageUrl": "https://loremflickr.com/400/300/beautiful"
+        "meaning": "cantik/bersih"
       },
       {
         "kanji": "町",
         "kana": "まち",
         "romaji": "machi",
-        "meaning": "kota",
-        "imageQuery": "town",
-        "imageUrl": "https://loremflickr.com/400/300/town"
+        "meaning": "kota"
       },
       {
         "kanji": "家",
         "kana": "いえ",
         "romaji": "ie",
-        "meaning": "rumah",
-        "imageQuery": "house",
-        "imageUrl": "https://loremflickr.com/400/300/house"
+        "meaning": "rumah"
       },
       {
         "kanji": "生活",
         "kana": "せいかつ",
         "romaji": "seikatsu",
-        "meaning": "kehidupan",
-        "imageQuery": "life",
-        "imageUrl": "https://loremflickr.com/400/300/life"
+        "meaning": "kehidupan"
       },
       {
         "kanji": "部屋",
         "kana": "へや",
         "romaji": "heya",
-        "meaning": "kamar",
-        "imageQuery": "room",
-        "imageUrl": "https://loremflickr.com/400/300/room"
+        "meaning": "kamar"
       },
       {
         "kanji": "日本",
         "kana": "にほん",
         "romaji": "nihon",
-        "meaning": "Jepang",
-        "imageQuery": "Japan",
-        "imageUrl": "https://loremflickr.com/400/300/Japan"
+        "meaning": "Jepang"
       },
       {
         "kanji": "どんな",
         "kana": "どんな",
         "romaji": "donna",
-        "meaning": "bagaimana/seperti apa",
-        "imageQuery": "what kind",
-        "imageUrl": "https://loremflickr.com/400/300/kind"
+        "meaning": "bagaimana/seperti apa"
       },
       {
         "kanji": "どの",
         "kana": "どの",
         "romaji": "dono",
-        "meaning": "yang mana",
-        "imageQuery": "which",
-        "imageUrl": "https://loremflickr.com/400/300/which"
+        "meaning": "yang mana"
       },
       {
         "kanji": "とても",
         "kana": "とても",
         "romaji": "totemo",
-        "meaning": "sangat",
-        "imageQuery": "very",
-        "imageUrl": "https://loremflickr.com/400/300/very"
+        "meaning": "sangat"
       },
       {
         "kanji": "あまり",
         "kana": "あまり",
         "romaji": "amari",
-        "meaning": "tidak terlalu",
-        "imageQuery": "not much",
-        "imageUrl": "https://loremflickr.com/400/300/not"
+        "meaning": "tidak terlalu"
       },
       {
         "kanji": "そして",
         "kana": "そして",
         "romaji": "soshite",
-        "meaning": "dan",
-        "imageQuery": "and",
-        "imageUrl": "https://loremflickr.com/400/300/and"
+        "meaning": "dan"
       }
     ],
     "learningIntro": {
@@ -6281,201 +5673,151 @@
         "kanji": "わかります",
         "kana": "わかります",
         "romaji": "wakarimasu",
-        "meaning": "mengerti",
-        "imageQuery": "understanding",
-        "imageUrl": "https://loremflickr.com/400/300/understanding"
+        "meaning": "mengerti"
       },
       {
         "kanji": "あります",
         "kana": "あります",
         "romaji": "arimasu",
-        "meaning": "ada/memiliki",
-        "imageQuery": "have",
-        "imageUrl": "https://loremflickr.com/400/300/have"
+        "meaning": "ada/memiliki"
       },
       {
         "kanji": "好き",
         "kana": "すき",
         "romaji": "suki",
-        "meaning": "suka",
-        "imageQuery": "like",
-        "imageUrl": "https://loremflickr.com/400/300/like"
+        "meaning": "suka"
       },
       {
         "kanji": "嫌い",
         "kana": "きらい",
         "romaji": "kirai",
-        "meaning": "tidak suka",
-        "imageQuery": "dislike",
-        "imageUrl": "https://loremflickr.com/400/300/dislike"
+        "meaning": "tidak suka"
       },
       {
         "kanji": "上手",
         "kana": "じょうず",
         "romaji": "jouzu",
-        "meaning": "mahir",
-        "imageQuery": "skillful",
-        "imageUrl": "https://loremflickr.com/400/300/skillful"
+        "meaning": "mahir"
       },
       {
         "kanji": "下手",
         "kana": "へた",
         "romaji": "heta",
-        "meaning": "kurang mahir",
-        "imageQuery": "unskilled",
-        "imageUrl": "https://loremflickr.com/400/300/unskilled"
+        "meaning": "kurang mahir"
       },
       {
         "kanji": "音楽",
         "kana": "おんがく",
         "romaji": "ongaku",
-        "meaning": "musik",
-        "imageQuery": "music",
-        "imageUrl": "https://loremflickr.com/400/300/music"
+        "meaning": "musik"
       },
       {
         "kanji": "歌",
         "kana": "うた",
         "romaji": "uta",
-        "meaning": "lagu",
-        "imageQuery": "song",
-        "imageUrl": "https://loremflickr.com/400/300/song"
+        "meaning": "lagu"
       },
       {
         "kanji": "スポーツ",
         "kana": "スポーツ",
         "romaji": "supootsu",
-        "meaning": "olahraga",
-        "imageQuery": "sports",
-        "imageUrl": "https://loremflickr.com/400/300/sports"
+        "meaning": "olahraga"
       },
       {
         "kanji": "ダンス",
         "kana": "ダンス",
         "romaji": "dansu",
-        "meaning": "dansa",
-        "imageQuery": "dance",
-        "imageUrl": "https://loremflickr.com/400/300/dance"
+        "meaning": "dansa"
       },
       {
         "kanji": "映画",
         "kana": "えいが",
         "romaji": "eiga",
-        "meaning": "film",
-        "imageQuery": "movie",
-        "imageUrl": "https://loremflickr.com/400/300/movie"
+        "meaning": "film"
       },
       {
         "kanji": "旅行",
         "kana": "りょこう",
         "romaji": "ryokou",
-        "meaning": "perjalanan",
-        "imageQuery": "travel",
-        "imageUrl": "https://loremflickr.com/400/300/travel"
+        "meaning": "perjalanan"
       },
       {
         "kanji": "料理",
         "kana": "りょうり",
         "romaji": "ryouri",
-        "meaning": "masakan",
-        "imageQuery": "cooking",
-        "imageUrl": "https://loremflickr.com/400/300/cooking"
+        "meaning": "masakan"
       },
       {
         "kanji": "時間",
         "kana": "じかん",
         "romaji": "jikan",
-        "meaning": "waktu",
-        "imageQuery": "time",
-        "imageUrl": "https://loremflickr.com/400/300/time"
+        "meaning": "waktu"
       },
       {
         "kanji": "用事",
         "kana": "ようじ",
         "romaji": "youji",
-        "meaning": "urusan",
-        "imageQuery": "errand",
-        "imageUrl": "https://loremflickr.com/400/300/errand"
+        "meaning": "urusan"
       },
       {
         "kanji": "約束",
         "kana": "やくそく",
         "romaji": "yakusoku",
-        "meaning": "janji",
-        "imageQuery": "promise",
-        "imageUrl": "https://loremflickr.com/400/300/promise"
+        "meaning": "janji"
       },
       {
         "kanji": "趣味",
         "kana": "しゅみ",
         "romaji": "shumi",
-        "meaning": "hobi",
-        "imageQuery": "hobby",
-        "imageUrl": "https://loremflickr.com/400/300/hobby"
+        "meaning": "hobi"
       },
       {
         "kanji": "家族",
         "kana": "かぞく",
         "romaji": "kazoku",
-        "meaning": "keluarga",
-        "imageQuery": "family",
-        "imageUrl": "https://loremflickr.com/400/300/family"
+        "meaning": "keluarga"
       },
       {
         "kanji": "兄弟",
         "kana": "きょうだい",
         "romaji": "kyoudai",
-        "meaning": "saudara kandung",
-        "imageQuery": "siblings",
-        "imageUrl": "https://loremflickr.com/400/300/siblings"
+        "meaning": "saudara kandung"
       },
       {
         "kanji": "よく",
         "kana": "よく",
         "romaji": "yoku",
-        "meaning": "sering",
-        "imageQuery": "often",
-        "imageUrl": "https://loremflickr.com/400/300/often"
+        "meaning": "sering"
       },
       {
         "kanji": "大体",
         "kana": "だいたい",
         "romaji": "daitai",
-        "meaning": "kira-kira",
-        "imageQuery": "roughly",
-        "imageUrl": "https://loremflickr.com/400/300/roughly"
+        "meaning": "kira-kira"
       },
       {
         "kanji": "少し",
         "kana": "すこし",
         "romaji": "sukoshi",
-        "meaning": "sedikit",
-        "imageQuery": "a little",
-        "imageUrl": "https://loremflickr.com/400/300/little"
+        "meaning": "sedikit"
       },
       {
         "kanji": "全然",
         "kana": "ぜんぜん",
         "romaji": "zenzen",
-        "meaning": "sama sekali",
-        "imageQuery": "not at all",
-        "imageUrl": "https://loremflickr.com/400/300/not"
+        "meaning": "sama sekali"
       },
       {
         "kanji": "どうして",
         "kana": "どうして",
         "romaji": "doushite",
-        "meaning": "mengapa",
-        "imageQuery": "why",
-        "imageUrl": "https://loremflickr.com/400/300/why"
+        "meaning": "mengapa"
       },
       {
         "kanji": "から",
         "kana": "から",
         "romaji": "kara",
-        "meaning": "karena",
-        "imageQuery": "because",
-        "imageUrl": "https://loremflickr.com/400/300/because"
+        "meaning": "karena"
       }
     ],
     "learningIntro": {
@@ -6859,241 +6201,181 @@
         "kanji": "上",
         "kana": "うえ",
         "romaji": "ue",
-        "meaning": "atas",
-        "imageQuery": "above",
-        "imageUrl": "https://loremflickr.com/400/300/above"
+        "meaning": "atas"
       },
       {
         "kanji": "下",
         "kana": "した",
         "romaji": "shita",
-        "meaning": "bawah",
-        "imageQuery": "below",
-        "imageUrl": "https://loremflickr.com/400/300/below"
+        "meaning": "bawah"
       },
       {
         "kanji": "前",
         "kana": "まえ",
         "romaji": "mae",
-        "meaning": "depan",
-        "imageQuery": "front",
-        "imageUrl": "https://loremflickr.com/400/300/front"
+        "meaning": "depan"
       },
       {
         "kanji": "後ろ",
         "kana": "うしろ",
         "romaji": "ushiro",
-        "meaning": "belakang",
-        "imageQuery": "behind",
-        "imageUrl": "https://loremflickr.com/400/300/behind"
+        "meaning": "belakang"
       },
       {
         "kanji": "右",
         "kana": "みぎ",
         "romaji": "migi",
-        "meaning": "kanan",
-        "imageQuery": "right",
-        "imageUrl": "https://loremflickr.com/400/300/right"
+        "meaning": "kanan"
       },
       {
         "kanji": "左",
         "kana": "ひだり",
         "romaji": "hidari",
-        "meaning": "kiri",
-        "imageQuery": "left",
-        "imageUrl": "https://loremflickr.com/400/300/left"
+        "meaning": "kiri"
       },
       {
         "kanji": "中",
         "kana": "なか",
         "romaji": "naka",
-        "meaning": "dalam",
-        "imageQuery": "inside",
-        "imageUrl": "https://loremflickr.com/400/300/inside"
+        "meaning": "dalam"
       },
       {
         "kanji": "外",
         "kana": "そと",
         "romaji": "soto",
-        "meaning": "luar",
-        "imageQuery": "outside",
-        "imageUrl": "https://loremflickr.com/400/300/outside"
+        "meaning": "luar"
       },
       {
         "kanji": "隣",
         "kana": "となり",
         "romaji": "tonari",
-        "meaning": "sebelah",
-        "imageQuery": "beside",
-        "imageUrl": "https://loremflickr.com/400/300/beside"
+        "meaning": "sebelah"
       },
       {
         "kanji": "近く",
         "kana": "ちかく",
         "romaji": "chikaku",
-        "meaning": "dekat",
-        "imageQuery": "nearby",
-        "imageUrl": "https://loremflickr.com/400/300/nearby"
+        "meaning": "dekat"
       },
       {
         "kanji": "間",
         "kana": "あいだ",
         "romaji": "aida",
-        "meaning": "antara",
-        "imageQuery": "between",
-        "imageUrl": "https://loremflickr.com/400/300/between"
+        "meaning": "antara"
       },
       {
         "kanji": "机",
         "kana": "つくえ",
         "romaji": "tsukue",
-        "meaning": "meja",
-        "imageQuery": "desk",
-        "imageUrl": "https://loremflickr.com/400/300/desk"
+        "meaning": "meja"
       },
       {
         "kanji": "ベッド",
         "kana": "ベッド",
         "romaji": "beddo",
-        "meaning": "tempat tidur",
-        "imageQuery": "bed",
-        "imageUrl": "https://loremflickr.com/400/300/bed"
+        "meaning": "tempat tidur"
       },
       {
         "kanji": "本棚",
         "kana": "ほんだな",
         "romaji": "hondana",
-        "meaning": "rak buku",
-        "imageQuery": "bookshelf",
-        "imageUrl": "https://loremflickr.com/400/300/bookshelf"
+        "meaning": "rak buku"
       },
       {
         "kanji": "椅子",
         "kana": "いす",
         "romaji": "isu",
-        "meaning": "kursi",
-        "imageQuery": "chair",
-        "imageUrl": "https://loremflickr.com/400/300/chair"
+        "meaning": "kursi"
       },
       {
         "kanji": "車",
         "kana": "くるま",
         "romaji": "kuruma",
-        "meaning": "mobil",
-        "imageQuery": "car",
-        "imageUrl": "https://loremflickr.com/400/300/car"
+        "meaning": "mobil"
       },
       {
         "kanji": "猫",
         "kana": "ねこ",
         "romaji": "neko",
-        "meaning": "kucing",
-        "imageQuery": "cat",
-        "imageUrl": "https://loremflickr.com/400/300/cat"
+        "meaning": "kucing"
       },
       {
         "kanji": "犬",
         "kana": "いぬ",
         "romaji": "inu",
-        "meaning": "anjing",
-        "imageQuery": "dog",
-        "imageUrl": "https://loremflickr.com/400/300/dog"
+        "meaning": "anjing"
       },
       {
         "kanji": "木",
         "kana": "き",
         "romaji": "ki",
-        "meaning": "pohon",
-        "imageQuery": "tree",
-        "imageUrl": "https://loremflickr.com/400/300/tree"
+        "meaning": "pohon"
       },
       {
         "kanji": "花",
         "kana": "はな",
         "romaji": "hana",
-        "meaning": "bunga",
-        "imageQuery": "flower",
-        "imageUrl": "https://loremflickr.com/400/300/flower"
+        "meaning": "bunga"
       },
       {
         "kanji": "公園",
         "kana": "こうえん",
         "romaji": "kouen",
-        "meaning": "taman",
-        "imageQuery": "park",
-        "imageUrl": "https://loremflickr.com/400/300/park"
+        "meaning": "taman"
       },
       {
         "kanji": "病院",
         "kana": "びょういん",
         "romaji": "byouin",
-        "meaning": "rumah sakit",
-        "imageQuery": "hospital",
-        "imageUrl": "https://loremflickr.com/400/300/hospital"
+        "meaning": "rumah sakit"
       },
       {
         "kanji": "銀行",
         "kana": "ぎんこう",
         "romaji": "ginkou",
-        "meaning": "bank",
-        "imageQuery": "bank",
-        "imageUrl": "https://loremflickr.com/400/300/bank"
+        "meaning": "bank"
       },
       {
         "kanji": "郵便局",
         "kana": "ゆうびんきょく",
         "romaji": "yuubinkyoku",
-        "meaning": "kantor pos",
-        "imageQuery": "post office",
-        "imageUrl": "https://loremflickr.com/400/300/post"
+        "meaning": "kantor pos"
       },
       {
         "kanji": "学校",
         "kana": "がっこう",
         "romaji": "gakkou",
-        "meaning": "sekolah",
-        "imageQuery": "school",
-        "imageUrl": "https://loremflickr.com/400/300/school"
+        "meaning": "sekolah"
       },
       {
         "kanji": "喫茶店",
         "kana": "きっさてん",
         "romaji": "kissaten",
-        "meaning": "kedai kopi",
-        "imageQuery": "coffee shop",
-        "imageUrl": "https://loremflickr.com/400/300/coffee"
+        "meaning": "kedai kopi"
       },
       {
         "kanji": "駅",
         "kana": "えき",
         "romaji": "eki",
-        "meaning": "stasiun",
-        "imageQuery": "train station",
-        "imageUrl": "https://loremflickr.com/400/300/train"
+        "meaning": "stasiun"
       },
       {
         "kanji": "子供",
         "kana": "こども",
         "romaji": "kodomo",
-        "meaning": "anak",
-        "imageQuery": "child",
-        "imageUrl": "https://loremflickr.com/400/300/child"
+        "meaning": "anak"
       },
       {
         "kanji": "男",
         "kana": "おとこ",
         "romaji": "otoko",
-        "meaning": "laki-laki",
-        "imageQuery": "man",
-        "imageUrl": "https://loremflickr.com/400/300/man"
+        "meaning": "laki-laki"
       },
       {
         "kanji": "女",
         "kana": "おんな",
         "romaji": "onna",
-        "meaning": "perempuan",
-        "imageQuery": "woman",
-        "imageUrl": "https://loremflickr.com/400/300/woman"
+        "meaning": "perempuan"
       }
     ],
     "intro": {

@@ -1,6 +1,13 @@
 import "server-only";
 
 import { NextResponse } from "next/server";
+import {
+  enforceAiRateLimit,
+  jsonError,
+  requireAuthenticatedUser,
+  MAX_AI_BODY_BYTES,
+  readJsonBody,
+} from "@/lib/api-security";
 
 const MAX_VOCAB = 60;
 const MAX_COUNT = 6;
@@ -30,32 +37,6 @@ type RequestBody = {
 };
 
 const cache = new Map<string, { exercises: ExerciseOut[]; savedAt: number }>();
-
-const rateBuckets = new Map<string, { count: number; resetAt: number }>();
-function rateLimited(ip: string): boolean {
-  const now = Date.now();
-  const bucket = rateBuckets.get(ip);
-  if (!bucket || now > bucket.resetAt) {
-    rateBuckets.set(ip, { count: 1, resetAt: now + 60_000 });
-    return false;
-  }
-  if (bucket.count >= 20) return true;
-  bucket.count += 1;
-  return false;
-}
-
-function getClientIp(request: Request): string {
-  const forwarded = request.headers.get("x-forwarded-for");
-  const ip = forwarded?.split(",")[0]?.trim();
-  return ip && ip.length > 0 ? ip : "unknown";
-}
-
-function jsonError(status: number, error: string) {
-  return NextResponse.json(
-    { error },
-    { status, headers: { "Cache-Control": "private, no-store" } },
-  );
-}
 
 function pruneCache(): void {
   if (cache.size <= CACHE_MAX_ENTRIES) return;
@@ -204,12 +185,9 @@ async function callGemini(system: string): Promise<{ result: ExerciseOut[] | nul
 }
 
 export async function POST(request: Request) {
-  let body: unknown;
-  try {
-    body = await request.json();
-  } catch {
-    return jsonError(400, "INVALID_JSON");
-  }
+  const parsed = await readJsonBody(request, MAX_AI_BODY_BYTES);
+  if (!parsed.ok) return parsed.response;
+  const body = parsed.body;
 
   const input = body as RequestBody;
   const level = typeof input?.level === "string" ? input.level.trim() : "";
@@ -224,10 +202,14 @@ export async function POST(request: Request) {
     return jsonError(400, "INVALID_INPUT");
   }
 
-  const ip = getClientIp(request);
-  if (rateLimited(ip)) {
-    return jsonError(429, "RATE_LIMITED");
-  }
+  const authError = await requireAuthenticatedUser();
+  if (authError) return authError;
+
+  const limitResponse = await enforceAiRateLimit(request, "generate-exercises", {
+    perMinute: 20,
+    perHour: 300,
+  });
+  if (limitResponse) return limitResponse;
 
   const cacheKey = JSON.stringify({
     level,
@@ -269,8 +251,13 @@ export async function POST(request: Request) {
     exercises = gemini.result;
     source = "ai-gemini";
     if (!exercises) {
-      return jsonError(503, "AI_PROVIDERS_FAILED (groq:" + (groq.status ?? "err") + ":" + (groq.detail ?? "") +
-        ",gemini:" + (gemini.status ?? "err") + ":" + (gemini.detail ?? "") + ")");
+      console.error("Generate exercises AI providers failed", {
+        groqStatus: groq.status ?? "error",
+        groqDetail: groq.detail ?? "",
+        geminiStatus: gemini.status ?? "error",
+        geminiDetail: gemini.detail ?? "",
+      });
+      return jsonError(503, "AI_PROVIDERS_FAILED");
     }
   }
 

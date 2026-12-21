@@ -16,6 +16,7 @@ import KanaStroke from "../../components/KanaStroke";
 import Quiz from "../../components/Quiz";
 import { syncNewCollectionUnlocks } from "../../lib/profile-collections";
 import JapaneseReading from "@/components/JapaneseReading";
+import { isServerEconomyActive, submitChapterQuiz } from "@/lib/server-economy";
 import GrammarPatternDisplay, { GrammarInlineText, type GrammarColorSegment } from "@/components/GrammarPatternDisplay";
 import { getMinnaGrammarVisual } from "@/lib/grammar-visuals";
 import AudioButton from "@/components/AudioButton";
@@ -31,7 +32,6 @@ import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
 import LessonV2 from "@/components/lesson/LessonV2";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, formatGrammarNotation } from "@/lib/japanese-text";
 import type {
-  GrammarQuizGroup,
   LearningBab,
   LearningBabData,
   LearningBabMeta,
@@ -50,38 +50,19 @@ const MINNA_VOCAB_AUDIO_INDEX = minnaVocabAudioIndexData as Record<string, strin
 // Kosongkan array ini untuk kembali ke tampilan lama.
 const LESSON_V2_BABS: number[] = Array.from({ length: 91 }, (_, index) => index + 1);
 
-// PEMUAT CHUNK MATERI SESUAI NOMOR BAB
-async function loadBabChunk(babNumber: number): Promise<LearningBab[]> {
-  if (babNumber >= 51 && babNumber <= 91) {
-    const n3Chapters = (await import("../../data/n3-bunpou.json")).default as LearningBab[];
-    return n3Chapters.map((chapter, index) => ({
-      ...chapter,
-      bab: index + 51,
-      chapterNumber: index + 1,
-    }));
+// PEMUAT MATERI SESUAI NOMOR BAB (diambil dari server, tidak dibundel ke client)
+async function loadBab(babNumber: number): Promise<LearningBab> {
+  const response = await fetch(`/api/material/bab?bab=${babNumber}`, {
+    cache: "no-store",
+  });
+  if (!response.ok) {
+    throw new Error(`Bab ${babNumber} tidak tersedia.`);
   }
-
-  if (babNumber >= 1 && babNumber <= 10) {
-    return (await import("../../data/bab-chunk-1-to-10.json")).default as LearningBab[];
+  const payload = (await response.json()) as { bab?: LearningBab };
+  if (!payload?.bab) {
+    throw new Error(`Materi Bab ${babNumber} tidak ditemukan.`);
   }
-
-  if (babNumber <= 20) {
-    return (await import("../../data/bab-chunk-11-to-20.json")).default as LearningBab[];
-  }
-
-  if (babNumber <= 30) {
-    return (await import("../../data/bab-chunk-21-to-30.json")).default as LearningBab[];
-  }
-
-  if (babNumber <= 40) {
-    return (await import("../../data/bab-chunk-31-to-40.json")).default as LearningBab[];
-  }
-
-  if (babNumber <= 50) {
-    return (await import("../../data/bab-chunk-41-to-50.json")).default as LearningBab[];
-  }
-
-  throw new Error(`Bab ${babNumber} tidak tersedia.`);
+  return payload.bab;
 }
 
 
@@ -243,7 +224,6 @@ export default function Home() {
   const [showLoginPrompt, setShowLoginPrompt] = useState(false); const [showQuiz, setShowQuiz] = useState(false);
   const [activeKana, setActiveKana] = useState<LearningVocabEntry | null>(null);
   const [kanaGridFilter, setKanaGridFilter] = useState<KanaGridFilter>("basic");
-  const [grammarQuizData, setGrammarQuizData] = useState<GrammarQuizGroup[] | null>(null); 
 
   const [loadedBabData, setLoadedBabData] = useState<LearningBab | null>(null);
   const [isBabLoading, setIsBabLoading] = useState(false);
@@ -289,19 +269,10 @@ export default function Home() {
       setIsBabLoading(true);
       setBabLoadError(false);
 
-      void loadBabChunk(selectedBab)
-        .then((chunk) => {
+      void loadBab(selectedBab)
+        .then((fullBab) => {
           if (!isActive) return;
-
-          const fullBab = chunk.find(
-            (bab) => Number(bab.bab) === Number(selectedBab)
-          );
-
-          if (!fullBab) {
-            throw new Error(`Materi Bab ${selectedBab} tidak ditemukan.`);
-          }
-
-          if (isActive) setLoadedBabData(fullBab);
+          setLoadedBabData(fullBab);
         })
         .catch((error: unknown) => {
           console.error("Gagal memuat materi:", error);
@@ -332,30 +303,6 @@ export default function Home() {
     });
   }, [isLoaded, viewMode, selectedBab]);
 
-  useEffect(() => {
-  if (!showQuiz || grammarQuizData !== null) return;
-
-  let isActive = true;
-
-  Promise.all([
-    import("../../data/grammar-quiz.json"),
-    import("../../data/n3-grammar-quiz.json"),
-  ])
-    .then(([baseModule, n3Module]) => {
-      if (isActive) {
-        setGrammarQuizData([...baseModule.default, ...n3Module.default]);
-      }
-    })
-    .catch((error) => {
-      console.error("Gagal memuat soal grammar:", error);
-      if (isActive) setGrammarQuizData([]);
-    });
-
-  return () => {
-    isActive = false;
-  };
-}, [showQuiz, grammarQuizData]);
-
   const handleOpenBab = (babNumber: number) => {
     // Semua bab N3 dibuka sementara agar materi bisa diperiksa.
     // Progres N3 tetap disimpan terpisah dari progres Minna no Nihongo.
@@ -366,9 +313,17 @@ export default function Home() {
     }
   };
 
-  const handleComplete = () => {
-  // Reward tetap unik per ID internal, termasuk untuk bab N3.
-  awardChapterCompletionOnce(selectedBab, isAdmin);
+  const handleComplete = (answers: Array<{ id: string; answer: string }>) => {
+  // Akun login: server memvalidasi jawaban dan memberi hadiah.
+  // Tamu: perilaku lokal lama tetap dipakai.
+  if (isServerEconomyActive()) {
+    void submitChapterQuiz(selectedBab, answers).catch((error) =>
+      console.error("Gagal mengirim kuis bab ke server:", error)
+    );
+  } else {
+    // Reward tetap unik per ID internal, termasuk untuk bab N3.
+    awardChapterCompletionOnce(selectedBab, isAdmin);
+  }
   const isN3Group = selectedGroupId === "n3";
   if (!isN3Group && selectedBab === 1) setShowLoginPrompt(true);
 
@@ -1259,27 +1214,12 @@ const playAudio = () => {
       onClick={(e) => e.stopPropagation()}
       className="w-full max-w-2xl"
     >
-      {grammarQuizData === null ? (
-        <div className="bg-[#1E1D1B] border border-[#33312E] rounded-2xl p-8 text-center text-[#A3A099]">
-          Memuat soal latihan...
-        </div>
-      ) : grammarQuizData.length === 0 ? (
-        <div className="bg-[#1E1D1B] border border-[#33312E] rounded-2xl p-8 text-center text-[#C93438]">
-          Gagal memuat soal. Coba muat ulang halaman.
-        </div>
-      ) : (
-        <Quiz
-          key={Number(babData.bab)}
-          grammarQuestions={
-            grammarQuizData.find(
-              (item) => Number(item.bab) === Number(babData.bab)
-            )?.questions ?? []
-          }
-          babNumber={Number(babData.bab)}
-          onPass={handleComplete}
-          onClose={() => setShowQuiz(false)}
-        />
-      )}
+      <Quiz
+        key={Number(babData.bab)}
+        babNumber={Number(babData.bab)}
+        onPass={handleComplete}
+        onClose={() => setShowQuiz(false)}
+      />
     </div>
   </div>
 )}

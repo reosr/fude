@@ -1,29 +1,23 @@
 
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { RotateCcw, X } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { addRubyFromParentheticalReadings, formatGrammarNotation } from "@/lib/japanese-text";
 import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
-
-type QuizBankItem = {
-  id?: string;
-  type?: string;
-  question?: string;
-  sentence?: string;
-  answer?: string;
-  options?: string[];
-  explanation?: string;
-};
 
 type Question = {
   id?: string;
   type: "grammar" | "vocab";
   question: string;
   sentence: string;
-  correctAnswer: string;
   options: string[];
+};
+
+type AnswerFeedback = {
+  correct: boolean;
+  correctAnswer: string;
   explanation: string;
 };
 
@@ -41,53 +35,6 @@ function shuffle<T>(array: T[]): T[] {
   }
 
   return result;
-}
-
-function buildQuestionsFromBank(
-  bankQuestions: QuizBankItem[]
-): Question[] {
-  return bankQuestions.flatMap((item, index) => {
-    const sentence = item.sentence?.trim();
-    const answer = item.answer?.trim();
-
-    if (!sentence || !answer) return [];
-    if (!sentence.includes("___")) return [];
-    if (!Array.isArray(item.options)) return [];
-
-    const uniqueOptions = Array.from(
-      new Set(
-        item.options
-          .map((option) => option.trim())
-          .filter(Boolean)
-      )
-    );
-
-    if (!uniqueOptions.includes(answer)) return [];
-
-    const wrongOptions = shuffle(
-      uniqueOptions.filter((option) => option !== answer)
-    ).slice(0, 3);
-
-    const options = shuffle([
-      answer,
-      ...wrongOptions,
-    ]);
-
-    if (options.length < 2) return [];
-
-    return [{
-      id: item.id || `bab-question-${index + 1}`,
-      type: item.type === "vocab" ? "vocab" : "grammar",
-      question:
-      item.question ||
-      "Pilih jawaban yang paling tepat untuk melengkapi kalimat berikut.",
-      sentence,
-      correctAnswer: answer,
-      options,
-      explanation:
-        item.explanation || "文全体の意味を確認しましょう。",
-    }];
-  });
 }
 
 function pickQuestionsForAttempt(
@@ -187,60 +134,128 @@ return shuffle(selectedQuestions);
 // =====================================================
 
 export default function Quiz({
-  grammarQuestions,
   babNumber = 1,
   onPass,
   onClose,
 }: {
-  grammarQuestions?: QuizBankItem[];
   babNumber?: number;
-  onPass: () => void;
+  onPass: (answers: Array<{ id: string; answer: string }>) => void;
   onClose: () => void;
 }) {
-  const [questions, setQuestions] = useState<Question[]>(() => {
-    const questionPool = buildQuestionsFromBank(grammarQuestions || []);
-    return pickQuestionsForAttempt(questionPool, babNumber);
-  });
+  const [questions, setQuestions] = useState<Question[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [score, setScore] = useState(0);
+  const [answers, setAnswers] = useState<Record<string, string>>({});
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
+  const [feedback, setFeedback] = useState<AnswerFeedback | null>(null);
+  const [checking, setChecking] = useState(false);
+  const [checkError, setCheckError] = useState<string | null>(null);
   const [isAnswered, setIsAnswered] = useState(false);
   const [isFinished, setIsFinished] = useState(false);
+
+  // Soal diambil dari server tanpa kunci jawaban.
+  useEffect(() => {
+    let active = true;
+
+    const loadQuestions = async () => {
+      await Promise.resolve();
+      if (!active) return;
+      setLoading(true);
+      setLoadError(false);
+      setQuestions([]);
+
+      try {
+        const response = await fetch(`/api/quiz/chapter?bab=${babNumber}`, {
+          headers: { Accept: "application/json" },
+          cache: "no-store",
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = (await response.json()) as { questions?: Question[] };
+        const pool = Array.isArray(data.questions) ? data.questions : [];
+        if (!active) return;
+        setQuestions(pickQuestionsForAttempt(pool, babNumber));
+      } catch (error) {
+        console.error("Gagal memuat soal bab:", error);
+        if (active) setLoadError(true);
+      } finally {
+        if (active) setLoading(false);
+      }
+    };
+    void loadQuestions();
+
+    return () => {
+      active = false;
+    };
+  }, [babNumber, attempt]);
 
   // ---------------------------------------------------
   // RESET QUIZ
   // ---------------------------------------------------
 
   const resetQuiz = () => {
-  const questionPool = buildQuestionsFromBank(
-  grammarQuestions || []
-  );
-
-  const newQuestions = pickQuestionsForAttempt(
-    questionPool,
-    babNumber
-  );
-
-    setQuestions(newQuestions);
     setCurrentIndex(0);
     setScore(0);
+    setAnswers({});
     setSelectedAnswer(null);
+    setFeedback(null);
+    setChecking(false);
+    setCheckError(null);
     setIsAnswered(false);
     setIsFinished(false);
+    setAttempt((value) => value + 1);
   };
 
   // ---------------------------------------------------
   // ANSWER
   // ---------------------------------------------------
 
-  const handleAnswer = (answer: string) => {
-    if (isAnswered) return;
+  const handleAnswer = async (answer: string) => {
+    if (isAnswered || checking) return;
+
+    const currentQuestion = questions[currentIndex];
+    if (!currentQuestion?.id) return;
 
     setSelectedAnswer(answer);
-    setIsAnswered(true);
+    setChecking(true);
+    setCheckError(null);
 
-    if (answer === questions[currentIndex].correctAnswer) {
-      setScore((prev) => prev + 1);
+    try {
+      const response = await fetch("/api/quiz/chapter", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          bab: babNumber,
+          id: currentQuestion.id,
+          answer,
+        }),
+      });
+      const data = (await response.json()) as Partial<AnswerFeedback>;
+      if (!response.ok || typeof data.correct !== "boolean") {
+        throw new Error("CHECK_FAILED");
+      }
+
+      const result: AnswerFeedback = {
+        correct: data.correct,
+        correctAnswer: String(data.correctAnswer ?? ""),
+        explanation: String(data.explanation ?? ""),
+      };
+
+      setFeedback(result);
+      setAnswers((previous) => ({
+        ...previous,
+        [currentQuestion.id as string]: answer,
+      }));
+      if (result.correct) setScore((prev) => prev + 1);
+      setIsAnswered(true);
+      setChecking(false);
+    } catch (error) {
+      console.error("Gagal memeriksa jawaban:", error);
+      setSelectedAnswer(null);
+      setChecking(false);
+      setCheckError("Gagal memeriksa jawaban. Coba lagi.");
     }
   };
 
@@ -252,6 +267,8 @@ export default function Quiz({
     if (currentIndex < questions.length - 1) {
       setCurrentIndex((prev) => prev + 1);
       setSelectedAnswer(null);
+      setFeedback(null);
+      setCheckError(null);
       setIsAnswered(false);
     } else {
       trackFudeAnalyticsEvent({
@@ -266,6 +283,34 @@ export default function Quiz({
   // ---------------------------------------------------
   // EMPTY STATE
   // ---------------------------------------------------
+
+  if (loading) {
+    return (
+      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-2xl p-8 text-center text-[#A3A099]">
+        Memuat soal latihan...
+      </div>
+    );
+  }
+
+  if (loadError) {
+    return (
+      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-2xl p-8 text-center relative shadow-2xl">
+        <button
+          onClick={onClose}
+          className="absolute top-4 right-4 text-[#A3A099] hover:text-white"
+        >
+          <X size={20} />
+        </button>
+        <p className="text-[#C93438]">Gagal memuat soal. Coba muat ulang.</p>
+        <button
+          onClick={resetQuiz}
+          className="mt-4 px-4 py-2 bg-[#33312E] text-white rounded-lg"
+        >
+          Coba lagi
+        </button>
+      </div>
+    );
+  }
 
   if (questions.length === 0) {
     return (
@@ -327,7 +372,14 @@ export default function Quiz({
             </p>
 
             <button
-              onClick={onPass}
+              onClick={() =>
+                onPass(
+                  questions.map((question) => ({
+                    id: question.id || "",
+                    answer: answers[question.id || ""] ?? "",
+                  }))
+                )
+              }
               className="fude-btn w-full font-bold py-3"
             >
               Lanjut
@@ -393,8 +445,8 @@ export default function Quiz({
           let btnClass =
             "bg-[#262523] border-[#33312E] text-[#EAE6DD] hover:border-[#C93438]/50";
 
-          if (isAnswered) {
-            if (opt === currentQ.correctAnswer) {
+          if (isAnswered && feedback) {
+            if (opt === feedback.correctAnswer) {
               btnClass =
                 "bg-green-900/30 border-green-500 text-green-200";
             } else if (opt === selectedAnswer) {
@@ -404,13 +456,16 @@ export default function Quiz({
               btnClass =
                 "bg-[#1A1918] border-[#33312E] opacity-50";
             }
+          } else if (opt === selectedAnswer) {
+            btnClass =
+              "bg-[#262523] border-[#B8860B] text-[#EAE6DD]";
           }
 
           return (
             <button
               key={`${currentIndex}-${i}`}
-              onClick={() => handleAnswer(opt)}
-              disabled={isAnswered}
+              onClick={() => void handleAnswer(opt)}
+              disabled={isAnswered || checking}
               className={`w-full text-left px-4 py-3 rounded-lg border transition-all ${btnClass}`}
             >
               <JapaneseReading showRomaji={false} showKana={false} html={addRubyFromParentheticalReadings(formatGrammarNotation(opt))}
@@ -424,15 +479,25 @@ export default function Quiz({
         })}
       </div>
 
-      {isAnswered && (
+      {checking && (
+        <p className="mt-4 text-center text-sm text-[#A3A099]">
+          Memeriksa jawaban...
+        </p>
+      )}
+
+      {checkError && (
+        <p className="mt-4 text-center text-sm text-red-400">{checkError}</p>
+      )}
+
+      {isAnswered && feedback && (
         <div className="mt-6 space-y-4">
           <div className="space-y-3 text-sm">
-            {selectedAnswer === currentQ.correctAnswer ? (
+            {feedback.correct ? (
               <p className="font-bold text-emerald-300">Benar!</p>
             ) : (
               <div className="rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/[0.06] p-3">
                 <p className="mb-1 font-semibold text-[#D6AD4F]">Jawaban yang benar:</p>
-                <JapaneseReading showRomaji={false} showKana={false} html={addRubyFromParentheticalReadings(formatGrammarNotation(currentQ.correctAnswer))}
+                <JapaneseReading showRomaji={false} showKana={false} html={addRubyFromParentheticalReadings(formatGrammarNotation(feedback.correctAnswer))}
                   allowIndexFallback
                   contentClassName="font-mincho text-lg text-[#EAE6DD] leading-[2]"
                   kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
@@ -443,7 +508,7 @@ export default function Quiz({
 
             <div className="rounded-xl border border-[#33312E] bg-[#121110]/70 p-3">
               <p className="mb-1 text-xs font-bold uppercase tracking-wide text-[#A3A099]">Pembahasan</p>
-              <JapaneseReading showRomaji={false} showKana={false} html={addRubyFromParentheticalReadings(formatGrammarNotation(currentQ.explanation))}
+              <JapaneseReading showRomaji={false} showKana={false} html={addRubyFromParentheticalReadings(formatGrammarNotation(feedback.explanation))}
                 allowIndexFallback
                 contentClassName="text-base text-[#A3A099] leading-relaxed"
                 kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"

@@ -5,6 +5,11 @@ import { Check, Flame, Gift } from "lucide-react";
 import { CountUp } from "./CountUp";
 import { awardXpOnce, getFudeXp } from "../lib/gamification";
 import {
+  claimServerDailyGoal,
+  claimServerStreak,
+  isServerEconomyActive,
+} from "../lib/server-economy";
+import {
   DAILY_ACTIVITY_EVENT,
   DAILY_GOAL_BONUS_XP,
   STREAK_MILESTONES,
@@ -17,6 +22,8 @@ import {
 
 const INITIAL: DailyStatus = { streak: 0, best: 0, studiedToday: false, xpToday: 0, goal: 500 };
 
+const serverClaimsInFlight = new Set<string>();
+
 /** Klaim bonus yang sudah berhak diterima. Aman dipanggil berulang (tiap ID cuma sekali). */
 function claimBonuses(s: DailyStatus) {
   const due: [string, number][] = [];
@@ -27,6 +34,36 @@ function claimBonuses(s: DailyStatus) {
     }
   }
   if (due.length === 0) return;
+
+  if (isServerEconomyActive()) {
+    for (const [id] of due) {
+      if (serverClaimsInFlight.has(id)) continue;
+      serverClaimsInFlight.add(id);
+      const request = id.startsWith("daily-goal:")
+        ? claimServerDailyGoal(id.slice("daily-goal:".length))
+        : (() => {
+            const match = /^streak-milestone:(\d+)$/.exec(id);
+            return match
+              ? claimServerStreak(Number(match[1]))
+              : Promise.reject(new Error("INVALID_DAILY_REWARD"));
+          })();
+      void request.catch((error) => {
+        serverClaimsInFlight.delete(id);
+        const code = error instanceof Error ? error.message : "";
+        // Server memakai riwayat klaim resmi, jadi bisa lebih lambat dari
+        // streak lokal. Bukan error selama syarat server belum tercapai.
+        if (
+          code === "STREAK_NOT_REACHED" ||
+          code === "DAILY_GOAL_NOT_REACHED"
+        ) {
+          return;
+        }
+        console.error("Gagal mengklaim bonus harian ke server:", error);
+      });
+    }
+    return;
+  }
+
   withoutDailyXp(getFudeXp, () => {
     for (const [id, xp] of due) awardXpOnce(id, xp);
   });

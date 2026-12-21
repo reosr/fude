@@ -22,6 +22,7 @@ const TRANSLATION_CACHE_KEY = "fude_translation_cache_v1";
 const TRANSLATION_CACHE_TTL = 30 * 24 * 60 * 60 * 1000;
 const TRANSLATION_CACHE_LIMIT = 120;
 const TRANSLATION_ERROR = "Terjemahan belum tersedia. Coba lagi.";
+const TRANSLATION_LOGIN_REQUIRED = "Masuk dulu untuk memakai terjemahan AI.";
 const DRAFT_KEY = "fude_translator_draft";
 
 function readDraft(): string {
@@ -107,8 +108,8 @@ function saveCachedTranslation(
 }
 
 /**
- * Utamakan bacaan lokal Fude; gunakan transliterasi kalimat penuh
- * jika masih ada kanji yang belum tercakup di indeks lokal.
+ * Utamakan bacaan lokal Fude. Tidak ada fetch ke Google dari browser,
+ * supaya tidak melanggar CSP dan tidak bocor saat pengguna belum masuk.
  */
 async function getJapaneseRomaji(text: string): Promise<string> {
   if (!hasJapanese(text)) return "";
@@ -119,65 +120,11 @@ async function getJapaneseRomaji(text: string): Promise<string> {
       const localRomaji = toRomaji(reading.kana).trim();
       if (localRomaji) return localRomaji;
     } catch {
-      // Continue to full-text fallback.
+      // Abaikan; romaji opsional.
     }
   }
 
-  try {
-    const params = new URLSearchParams();
-    params.append("client", "gtx");
-    params.append("sl", "ja");
-    params.append("tl", "en");
-    params.append("dt", "t");
-    params.append("dt", "rm");
-    params.append("q", text);
-    const response = await fetch(
-      "https://translate.googleapis.com/translate_a/single?" + params.toString(),
-      { referrerPolicy: "no-referrer" }
-    );
-    if (!response.ok) return "";
-
-    const data: unknown = await response.json();
-    const segments = Array.isArray(data) && Array.isArray(data[0]) ? data[0] : [];
-
-    // Google Translate's response shape is:
-    // [translations..., [field0, field1, translit_target, translit_source]]
-    // For Japanese input, field 3 is the romaji of the original source text.
-    const transliteration = [...segments].reverse().find((segment: unknown) =>
-      Array.isArray(segment) &&
-      segment.length >= 4 &&
-      typeof segment[3] === "string" &&
-      segment[3].trim().length > 0
-    );
-
-    if (Array.isArray(transliteration)) {
-      const romanizedSource = String(transliteration[3]).trim();
-      if (
-        romanizedSource &&
-        /[A-Za-z]/.test(romanizedSource) &&
-        !hasJapanese(romanizedSource)
-      ) {
-        return romanizedSource;
-      }
-    }
-  } catch (error) {
-    console.warn("Romaji kalimat belum tersedia:", error);
-  }
   return "";
-}
-
-function readTranslatedText(data: unknown): string {
-  if (!Array.isArray(data) || !Array.isArray(data[0])) return "";
-
-  return data[0]
-    .map((segment: unknown) => {
-      if (Array.isArray(segment) && typeof segment[0] === "string") {
-        return segment[0];
-      }
-      return "";
-    })
-    .join("")
-    .trim();
 }
 
 function joinUnique(values: string[]): string {
@@ -295,30 +242,9 @@ function splitSpeechText(text: string, maxLength = 170): string[] {
 }
 
 function buildSpeechUrls(text: string, language: "ja" | "id"): string[] {
-  const locale = language === "ja" ? "ja-JP" : "id-ID";
-  const primaryParams = new URLSearchParams({
-    client: "gtx",
-    ie: "UTF-8",
-    tl: language,
-    q: text,
-  });
-  const fallbackParams = new URLSearchParams({
-    client: "tw-ob",
-    ie: "UTF-8",
-    tl: locale,
-    q: text,
-  });
-
-  // Google exposes these as undocumented endpoints. Try the gtx endpoint
-  // first, then the legacy Translate TTS endpoint if the first one is blocked.
+  // Hanya lewat server sendiri; suara browser dipakai sebagai cadangan.
   return [
-    // Endpoint milik sendiri (lihat route.ts): server yang mengambil audio dari Google,
-    // jadi bebas dari masalah referrer/CSP/pemblokiran di browser.
     "/api/tts?" + new URLSearchParams({ lang: language, text }).toString(),
-    "https://translate.google.com/translate_tts?" + fallbackParams.toString(),
-    "https://translate.googleapis.com/translate_tts?" + primaryParams.toString(),
-    "https://translate.googleapis.com/translate_tts?" +
-      new URLSearchParams({ client: "tw-ob", ie: "UTF-8", tl: language, q: text }).toString(),
   ];
 }
 
@@ -453,14 +379,16 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
 
         let aiTranslatedText = "";
         let aiRomaji = "";
-        let aiSource: TranslationSource = "";
+        let aiLoginRequired = false;
         try {
           const aiResponse = await fetch("/api/translate", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ text: normalizedInput, direction }),
           });
-          if (aiResponse.ok) {
+          if (aiResponse.status === 401) {
+            aiLoginRequired = true;
+          } else if (aiResponse.ok) {
             const aiData = (await aiResponse.json()) as {
               translation?: string;
               romaji?: string;
@@ -469,11 +397,20 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
             if (typeof aiData.translation === "string" && aiData.translation.trim()) {
               aiTranslatedText = aiData.translation.trim();
               aiRomaji = typeof aiData.romaji === "string" ? aiData.romaji.trim() : "";
-              aiSource = "cache"; // reuse cache styling as "tersimpan"
             }
           }
         } catch (aiError) {
           console.warn("AI translate belum tersedia, fallback ke Google:", aiError);
+        }
+
+        if (aiLoginRequired && !aiTranslatedText) {
+          if (!active) return;
+          setResult(TRANSLATION_LOGIN_REQUIRED);
+          setInputRomaji("");
+          setResultRomaji("");
+          setDictionaryMatches([]);
+          setResultSource("");
+          return;
         }
 
         if (aiTranslatedText) {
@@ -498,52 +435,8 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
           return;
         }
 
-        // 4. Fallback: Google Translate jika AI tidak tersedia.
-        const targetLang = isJapaneseInput ? "id" : "ja";
-        const params = new URLSearchParams({
-          client: "gtx",
-          sl: "auto",
-          tl: targetLang,
-          dt: "t",
-          q: normalizedInput,
-        });
-
-        // Do not abort this fetch during React effect cleanup. The active flag
-        // below prevents stale requests from updating the page.
-        const response = await fetch(
-          "https://translate.googleapis.com/translate_a/single?" + params.toString(),
-          { referrerPolicy: "no-referrer" }
-        );
-
-        if (!response.ok) {
-          throw new Error("Translation request failed: " + response.status);
-        }
-
-        const data: unknown = await response.json();
-        const rawTranslatedText = readTranslatedText(data);
-
-        if (!rawTranslatedText) {
-          throw new Error("Translation response was empty.");
-        }
-
-        const translatedText = isJapaneseInput
-          ? rawTranslatedText
-          : clarifyIndonesianSurfaceLocation(normalizedInput, rawTranslatedText);
-
-        if (!active) return;
-        setResult(translatedText);
-        setResultSource("google");
-
-        let romaji = "";
-        if (isJapaneseInput && inputRomajiPromise) {
-          romaji = await inputRomajiPromise;
-        } else if (!isJapaneseInput && hasJapanese(translatedText)) {
-          romaji = await getJapaneseRomaji(translatedText);
-        }
-        if (!active) return;
-        if (isJapaneseInput) setInputRomaji(romaji);
-        else if (hasJapanese(translatedText)) setResultRomaji(romaji);
-        saveCachedTranslation(cacheKey, translatedText, romaji);
+        // AI tidak tersedia dan bukan karena belum masuk.
+        throw new Error("AI translation unavailable.");
       } catch (error) {
         if (!active) return;
         console.error(error);
@@ -795,7 +688,8 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       ? dictionaryMatches.find((entry) => entry.word === result)
       : undefined;
   const trimmedInput = input.trim();
-  const isErrorResult = result === TRANSLATION_ERROR;
+  const isLoginRequired = result === TRANSLATION_LOGIN_REQUIRED;
+  const isErrorResult = result === TRANSLATION_ERROR || isLoginRequired;
   const fromLabel = !trimmedInput ? "Indonesia" : isJapaneseInput ? "日本語" : "Indonesia";
   const toLabel = !trimmedInput ? "日本語" : isJapaneseInput ? "Indonesia" : "日本語";
   const sourceLabel =
@@ -911,14 +805,24 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
             <p role="alert" className="text-sm text-[#E7A1A1]">
               {result}
             </p>
-            <button
-              type="button"
-              onClick={() => setRetryTick((tick) => tick + 1)}
-              className="inline-flex items-center gap-1.5 rounded-full bg-[var(--fude-surface-card)] px-3 py-1.5 text-xs font-bold text-[var(--fude-text)] transition-colors hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
-            >
-              <RotateCcw size={13} />
-              Coba lagi
-            </button>
+            <div className="flex flex-wrap items-center gap-2">
+              {isLoginRequired && (
+                <a
+                  href="/profil"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-[var(--fude-primary)] px-3 py-1.5 text-xs font-bold text-white transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+                >
+                  Masuk
+                </a>
+              )}
+              <button
+                type="button"
+                onClick={() => setRetryTick((tick) => tick + 1)}
+                className="inline-flex items-center gap-1.5 rounded-full bg-[var(--fude-surface-card)] px-3 py-1.5 text-xs font-bold text-[var(--fude-text)] transition-colors hover:text-[var(--fude-primary-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
+              >
+                <RotateCcw size={13} />
+                Coba lagi
+              </button>
+            </div>
           </div>
         ) : result ? (
           <div

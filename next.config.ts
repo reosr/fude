@@ -1,5 +1,26 @@
 import type { NextConfig } from "next";
 
+const isDev = process.env.NODE_ENV !== "production";
+
+// CSP enforced in all environments. Inline scripts are still allowed because
+// Next.js hydration uses inline script tags; other directives stay strict.
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  "base-uri 'self'",
+  "object-src 'none'",
+  "frame-ancestors 'none'",
+  "form-action 'self' https://pehkzhezdstqjtnhxjzn.supabase.co https://accounts.google.com",
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+  "font-src 'self' data: https://fonts.gstatic.com",
+  "img-src 'self' data: blob: https://lh3.googleusercontent.com https://images.unsplash.com",
+  "media-src 'self' data: blob:",
+  `connect-src 'self' https://pehkzhezdstqjtnhxjzn.supabase.co wss://pehkzhezdstqjtnhxjzn.supabase.co https://unpkg.com${isDev ? " ws://localhost:* ws://127.0.0.1:*" : ""}`,
+  "frame-src 'self' https://accounts.google.com",
+  "worker-src 'self' blob:",
+  "manifest-src 'self'",
+].join("; ");
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Do not publish browser source maps with production assets.
@@ -13,6 +34,36 @@ const nextConfig: NextConfig = {
       "./data/irodori-vocab.json",
       "./data/practical-vocab.json",
       "./data/kamus-kerja.json",
+    ],
+    "/api/economy/chapter": [
+      "./data/grammar-quiz.json",
+      "./data/n3-grammar-quiz.json",
+    ],
+    "/api/economy/jlpt": [
+      "./data/jlpt-sets/*.json",
+      "./data/jlpt-index.json",
+    ],
+    "/api/economy/activity": [
+      "./data/story-index.json",
+      "./data/practical-vocab.json",
+      "./data/irodori-vocab.json",
+      "./data/n3-bunpou.json",
+      "./data/bab-chunk-*.json",
+    ],
+    "/api/quiz/chapter": [
+      "./data/grammar-quiz.json",
+      "./data/n3-grammar-quiz.json",
+    ],
+    "/api/material/bab": [
+      "./data/bab-chunk-*.json",
+      "./data/n3-bunpou.json",
+    ],
+    "/api/quiz/jlpt": [
+      "./data/jlpt-sets/*.json",
+    ],
+    "/api/quiz/vocab": [
+      "./data/n3-bunpou.json",
+      "./data/bab-chunk-*.json",
     ],
   },
   /* config options here */
@@ -46,24 +97,8 @@ const nextConfig: NextConfig = {
             value: "max-age=31536000",
           },
           {
-            // Report-only first: inspect browser console before enforcing CSP.
-            key: "Content-Security-Policy-Report-Only",
-            value: [
-              "default-src 'self'",
-              "base-uri 'self'",
-              "object-src 'none'",
-              "frame-ancestors 'none'",
-              "form-action 'self' https://pehkzhezdstqjtnhxjzn.supabase.co https://accounts.google.com",
-              "script-src 'self'",
-              "script-src-attr 'none'",
-              "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-              "font-src 'self' data: https://fonts.gstatic.com",
-              "img-src 'self' data: blob: https://lh3.googleusercontent.com https://images.unsplash.com",              "media-src 'self' data: blob:",
-              "connect-src 'self' https://pehkzhezdstqjtnhxjzn.supabase.co wss://pehkzhezdstqjtnhxjzn.supabase.co",
-              "frame-src 'self' https://accounts.google.com",
-              "worker-src 'self' blob:",
-              "manifest-src 'self'",
-            ].join("; "),
+            key: "Content-Security-Policy",
+            value: contentSecurityPolicy,
           },
         ],
       },

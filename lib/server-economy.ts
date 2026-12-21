@@ -1,0 +1,238 @@
+import { getFudeSyncAccount } from "./supabase/account-guard";
+import { applyCloudData } from "./supabase/events";
+import {
+  ECONOMY_VERSION_KEY,
+  PROFILE_UPDATED_EVENT,
+  TOKEN_KEY,
+  TOKEN_REWARDS_KEY,
+  TOKEN_SPENDS_KEY,
+  TOKEN_UPDATED_EVENT,
+  XP_BASE_KEY,
+  XP_EVENTS_KEY,
+  XP_KEY,
+  XP_REWARDS_KEY,
+  XP_UPDATED_EVENT,
+  saveFudeProfile,
+} from "./gamification";
+
+export interface ServerEconomyState {
+  total_xp: number | string;
+  token_balance: number | string;
+  level?: number;
+  claims?: Array<{
+    reward_id: string;
+    xp: number | string;
+    tokens: number | string;
+  }>;
+  spends?: Array<{ action_id: string; amount: number | string }>;
+  owned_frames?: string[];
+}
+
+/**
+ * Server economy is active for devices bound to a signed-in account.
+ * Guests keep the old local-only behaviour, which is not authoritative.
+ */
+export function isServerEconomyActive(): boolean {
+  if (typeof window === "undefined") return false;
+  return Boolean(getFudeSyncAccount());
+}
+
+function toNumber(value: number | string | undefined, fallback = 0): number {
+  const parsed = Number(value);
+  return Number.isFinite(parsed) && parsed >= 0 ? Math.floor(parsed) : fallback;
+}
+
+function readStored(key: string): string | null {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Apply the authoritative economy state returned by the server to the local
+ * cache that the UI reads. No-op (and no events) when nothing changed.
+ */
+export function applyServerEconomy(state: ServerEconomyState | null | undefined): void {
+  if (typeof window === "undefined" || !state) return;
+
+  const claims = Array.isArray(state.claims) ? state.claims : [];
+  const spends = Array.isArray(state.spends) ? state.spends : [];
+
+  const xpClaimIds = claims
+    .filter((claim) => toNumber(claim.xp) > 0)
+    .map((claim) => claim.reward_id);
+  const tokenClaimIds = claims
+    .filter((claim) => toNumber(claim.tokens) > 0)
+    .map((claim) => claim.reward_id);
+
+  const writes: Array<[string, string]> = [
+    [XP_KEY, String(toNumber(state.total_xp))],
+    [XP_BASE_KEY, String(toNumber(state.total_xp))],
+    [XP_EVENTS_KEY, "[]"],
+    [XP_REWARDS_KEY, JSON.stringify(xpClaimIds)],
+    [TOKEN_KEY, String(toNumber(state.token_balance))],
+    [TOKEN_REWARDS_KEY, JSON.stringify(tokenClaimIds)],
+    [TOKEN_SPENDS_KEY, JSON.stringify(spends.map((spend) => spend.action_id))],
+    [ECONOMY_VERSION_KEY, "1"],
+  ];
+
+  const ownedFrames = Array.isArray(state.owned_frames)
+    ? [...state.owned_frames].sort()
+    : [];
+  const currentFramesRaw = readStored("fude_profile");
+  let framesChanged = false;
+  if (currentFramesRaw) {
+    try {
+      const profile = JSON.parse(currentFramesRaw) as {
+        ownedGachaFrames?: unknown;
+      };
+      const currentFrames = Array.isArray(profile.ownedGachaFrames)
+        ? [...(profile.ownedGachaFrames as string[])].sort()
+        : [];
+      framesChanged =
+        currentFrames.length !== ownedFrames.length ||
+        currentFrames.some((id, index) => id !== ownedFrames[index]);
+    } catch {
+      framesChanged = true;
+    }
+  }
+
+  let changed = false;
+  for (const [key, value] of writes) {
+    if (readStored(key) !== value) {
+      changed = true;
+      break;
+    }
+  }
+
+  if (!changed && !framesChanged) return;
+
+  applyCloudData(() => {
+    for (const [key, value] of writes) {
+      try {
+        localStorage.setItem(key, value);
+      } catch {
+        // Penyimpanan lokal tidak tersedia; UI akan memuat ulang dari server.
+      }
+    }
+    try {
+      saveFudeProfile({ ownedGachaFrames: ownedFrames });
+    } catch {
+      // Profil lokal gagal ditulis; server tetap sumber kebenaran.
+    }
+  });
+
+  if (changed) {
+    window.dispatchEvent(new Event(XP_UPDATED_EVENT));
+    window.dispatchEvent(new Event(TOKEN_UPDATED_EVENT));
+  }
+  if (changed || framesChanged) {
+    window.dispatchEvent(new Event(PROFILE_UPDATED_EVENT));
+  }
+}
+
+async function postJson<T>(url: string, body: unknown): Promise<T> {
+  const response = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
+
+  const data = (await response.json().catch(() => null)) as
+    | (T & { ok?: boolean; error?: string; economy?: ServerEconomyState })
+    | null;
+
+  if (data?.economy) applyServerEconomy(data.economy);
+
+  if (!response.ok || !data || data.ok !== true) {
+    const code = data?.error || `REQUEST_FAILED_${response.status}`;
+    throw new Error(code);
+  }
+
+  return data;
+}
+
+export async function refreshServerEconomy(): Promise<ServerEconomyState | null> {
+  if (!isServerEconomyActive()) return null;
+
+  const response = await fetch("/api/economy", { cache: "no-store" });
+  if (!response.ok) throw new Error(`ECONOMY_REFRESH_${response.status}`);
+  const data = (await response.json()) as {
+    ok?: boolean;
+    economy?: ServerEconomyState;
+  };
+  if (!data?.economy) throw new Error("ECONOMY_REFRESH_INVALID");
+  applyServerEconomy(data.economy);
+  return data.economy;
+}
+
+export async function submitChapterQuiz(
+  bab: number,
+  answers: Array<{ id: string; answer: string }>
+) {
+  return postJson<{ passed: boolean; correct: number; total: number }>(
+    "/api/economy/chapter",
+    { bab, answers }
+  );
+}
+
+export type JlptGradeSections = Partial<
+  Record<
+    string,
+    {
+      correct: number;
+      total: number;
+      answers: Record<string, number>;
+      explanations: Record<string, string>;
+      correctOrders: Record<string, number[]>;
+    }
+  >
+>;
+
+export async function submitJlptAttempt(
+  level: string,
+  setId: string,
+  answers: Record<string, Record<number, number>>
+) {
+  return postJson<{
+    finished: boolean;
+    firstFinish: boolean;
+    result: {
+      totalCorrect: number;
+      totalQuestions: number;
+      scorePercent: number;
+      perfect: boolean;
+    };
+    sections?: JlptGradeSections;
+  }>("/api/economy/jlpt", { level, setId, answers });
+}
+
+export async function claimServerActivity(
+  kind: "irodori" | "story" | "practical" | "vocab",
+  id: string
+) {
+  return postJson<{ granted: boolean }>("/api/economy/activity", {
+    kind,
+    id,
+  });
+}
+
+export async function claimServerDailyGoal(date: string) {
+  return postJson<{ granted: boolean }>("/api/economy/daily", {
+    kind: "daily-goal",
+    date,
+  });
+}
+
+export async function claimServerStreak(days: number) {
+  return postJson<{ granted: boolean }>("/api/economy/daily", {
+    kind: "streak",
+    days,
+  });
+}
+
+export async function rollServerGacha(count: 1 | 10) {
+  return postJson<{ rewards: unknown[] }>("/api/economy/gacha", { count });
+}

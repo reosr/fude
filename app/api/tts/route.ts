@@ -4,6 +4,7 @@ import { createHmac } from "node:crypto";
 import { isIP } from "node:net";
 import { createClient as createSupabaseClient } from "@supabase/supabase-js";
 import { NextRequest } from "next/server";
+import { requireAuthenticatedUser } from "@/lib/api-security";
 
 const MAX_TEXT_LENGTH = 200;
 const PER_MINUTE_LIMIT = 60;
@@ -200,6 +201,9 @@ export async function GET(request: NextRequest) {
   if (!text || text.length > MAX_TEXT_LENGTH || (lang !== "ja" && lang !== "id")) {
     return jsonError(400, "BAD_REQUEST");
   }
+
+  const authError = await requireAuthenticatedUser();
+  if (authError) return authError;
 
   const limitResponse = await enforceRateLimit(request);
   if (limitResponse) return limitResponse;
