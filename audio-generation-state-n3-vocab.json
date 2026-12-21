@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:53:28+00:00",
+  "updated_at": "2026-12-21T11:54:42+00:00",
   "items": {
     "jlpt-n3-vocab:openjlpt-c3b1f16454": {
       "fingerprint": "81e15ed2980890c30e07eff639d6d0574cdee3f9467fc640c434c8e3d9dbc040",
@@ -13356,6 +13356,78 @@
         }
       ],
       "generated_at": "2026-12-21T11:53:28+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-n3-vocab:openjlpt-c2750be66b": {
+      "fingerprint": "eab8d7a627c8d289afc3ecddf1878a2cfd436dd070645fb7e7540e043401b42c",
+      "output": "audio/jlpt-n3-vocab/openjlpt-c2750be66b.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.912,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "くりかえす",
+          "take": 1,
+          "tts_text": "くりかえす。",
+          "synthesis_duration_seconds": 0.75,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 0.98,
+            "output_duration_seconds": 0.912,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-21T11:54:37+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-n3-vocab:openjlpt-cd86540645": {
+      "fingerprint": "c9c4725ffaaacad439f82aae789cda7743622b78b4e090d2f69c4c4691ee8fbd",
+      "output": "audio/jlpt-n3-vocab/openjlpt-cd86540645.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.866,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "クリスマス",
+          "take": 1,
+          "tts_text": "クリスマス。",
+          "synthesis_duration_seconds": 0.71,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 0.93,
+            "output_duration_seconds": 0.866,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-21T11:54:42+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
