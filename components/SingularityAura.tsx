@@ -587,8 +587,104 @@ void main(){
 `;
 const FS_SCENE = FS_HEAD + FS_FUNCS_A + FS_FUNCS_B + FS_MAIN;
 
-const PART_VS = `@@PART_VS@@`;
-const PART_FS = `@@PART_FS@@`;
+const PART_VS = `#version 300 es
+precision highp float;
+in vec4 sd;
+in vec2 cn;
+uniform float t, uPower, uGrade, uBoom, uMega, uCharge, uLite, uSurge;
+uniform vec3 c1, c2, c3;
+out vec2 vUv;
+out vec4 vCol;
+out float vKind;
+
+const float TAU = 6.2831853;
+const float SPAN = ${SPAN.toFixed(2)};
+const float LIFT2 = ${(LIFT * 2).toFixed(2)};
+const float SURGE_P = ${SURGE_P.toFixed(1)};
+const float SURGE_AT = ${SURGE_AT.toFixed(1)};
+
+mat2 rot(float a){ float c = cos(a), s = sin(a); return mat2(c, -s, s, c); }
+
+void main(){
+  float g = clamp(uGrade, 0.0, 1.0);
+  float kind = sd.x;
+  vec2 pos = vec2(0.0);
+  float size = 0.02;
+  vec3 col = mix(c1, c2, sd.y);
+  float alpha = 0.0;
+  float glint = 0.0;
+
+  if (kind < 0.48) {
+    // bintang mengorbit cakram akresi: elips miring dengan kecepatan sudut berbeda
+    float dir = sd.y < 0.5 ? 1.0 : -1.0;
+    float a0 = sd.z * TAU;
+    float R = 1.10 + 0.62 * sd.w + 0.04 * sin(t * 0.8 + a0 * 3.0);
+    float omega = dir * (0.55 + 0.75 * (0.6 - abs(sd.w - 0.35)));
+    float a = a0 + t * omega;
+    float tilt = (sd.y - 0.25) * 1.15 + 0.45;
+    pos = rot(tilt) * vec2(cos(a) * R, sin(a) * R * (0.34 + 0.30 * sd.x));
+    size = (0.016 + 0.028 * sd.z) * (0.75 + 0.5 * g);
+    col = mix(c1, mix(c2, c3, 0.4), sd.w);
+    float tw = 0.65 + 0.35 * sin(t * (2.0 + 5.0 * sd.w) + a0 * 9.0);
+    alpha = tw * (0.55 + 0.6 * g + 0.7 * uBoom);
+    glint = 0.55 + 0.45 * step(0.6, sd.w);
+  } else if (kind < 0.80) {
+    // debu bintang melayang di medan luar
+    float life = 2.8 + 3.2 * sd.w;
+    float u = fract(t / life + sd.y * 4.0);
+    float a = sd.z * TAU + u * (0.6 + 0.5 * sd.x);
+    float R = 1.04 + (0.35 + 1.55 * sd.w) * (0.25 + 0.75 * u);
+    pos = rot(sd.x * 2.0) * vec2(cos(a) * R, sin(a) * R * 0.86);
+    size = (0.010 + 0.014 * sd.z) * (0.8 + 0.4 * g) * (1.0 - 0.4 * u);
+    col = mix(c1, vec3(1.0), 0.35 + 0.35 * sd.w);
+    float fade = smoothstep(0.0, 0.12, u) * (1.0 - smoothstep(0.65, 1.0, u));
+    float tw = 0.55 + 0.45 * sin(t * (3.0 + 4.0 * sd.y) + a * 5.0);
+    alpha = fade * tw * (0.5 + 0.45 * g) * (0.8 + 0.5 * uBoom);
+    glint = 0.25 * step(0.78, sd.w);
+  } else {
+    // puing nova: melesat radial saat BOOM, hanya hidup di jendela boom
+    float bu = (mod(t, SURGE_P) - SURGE_AT) / (1.3 + 0.9 * sd.w);
+    float alive = step(0.0, bu) * (1.0 - step(1.0, bu)) * uSurge;
+    float a = sd.y * TAU;
+    float R = 1.0 + (0.35 + 1.45 * sd.z) * (1.0 - exp(-max(bu, 0.0) * 3.6)) * (1.0 + 0.6 * uMega);
+    pos = vec2(cos(a), sin(a) * 0.9) * R;
+    size = (0.014 + 0.022 * sd.w) * (1.25 - 0.5 * clamp(bu, 0.0, 1.0)) * (0.8 + 0.5 * uMega);
+    col = mix(c3, vec3(1.0), 0.45);
+    float fade = pow(max(1.0 - clamp(bu, 0.0, 1.0), 0.0), 1.4) * alive;
+    alpha = fade * (0.9 + 0.8 * uMega);
+    glint = 0.9;
+  }
+
+  // charge: partikel tertarik masuk sedikit
+  pos *= 1.0 - 0.05 * uCharge * uCharge;
+  // kilat BOOM global
+  alpha *= (1.0 + 0.6 * uBoom);
+  vec2 qq = pos + cn * size * 2.6;
+  gl_Position = vec4(qq.x / SPAN, (qq.y - LIFT2) / SPAN, 0.0, 1.0);
+  vUv = cn * 2.0 - 1.0;
+  vKind = glint;
+  vCol = vec4(col, alpha * (0.75 + 0.35 * uPower) * (1.0 - 0.35 * uLite));
+}`;
+
+const PART_FS = `#version 300 es
+precision highp float;
+in vec2 vUv;
+in vec4 vCol;
+in float vKind;
+out vec4 fragColor;
+void main(){
+  vec2 p = vUv;
+  float d = dot(p, p);
+  float core = exp(-d * 11.0);
+  float halo = exp(-d * 2.4) * 0.35;
+  float ax = abs(p.x), ay = abs(p.y);
+  float cross = exp(-ax * 14.0 - ay * ay * 140.0) + exp(-ay * 14.0 - ax * ax * 140.0);
+  float m = core + halo + cross * vKind * 0.8;
+  m *= 1.0 - smoothstep(0.78, 1.0, length(p));
+  vec3 col = mix(vCol.rgb, vec3(1.0), core * 0.75);
+  float al = clamp(m, 0.0, 1.5) * vCol.a;
+  fragColor = vec4(col * al, al);
+}`;
 
 const BRIGHT_FS = `#version 300 es
 precision highp float;
@@ -598,9 +694,7 @@ uniform vec2 uTexel;
 uniform float uThr, uKnee;
 void main(){
   vec2 uv = gl_FragCoord.xy * uTexel;
-  // downsample 4 tap supaya bintang kecil tidak hilang
-  vec3 c = (texture(tex, uv + vec2(-0.5, -0.5) * uTexel).rgb + texture(tex, uv + vec2(0.5, -0.5) * uTexel).rgb
-          + texture(tex, uv + vec2(-0.5, 0.5) * uTexel).rgb + texture(tex, uv + vec2(0.5, 0.5) * uTexel).rgb) * 0.25;
+  vec3 c = texture(tex, uv).rgb;
   float lum = max(c.r, max(c.g, c.b));
   float w = smoothstep(uThr, uThr + uKnee, lum);
   fragColor = vec4(c * w, 1.0);
@@ -610,14 +704,13 @@ const BLUR_FS = `#version 300 es
 precision highp float;
 in vec2 v; out vec4 fragColor;
 uniform sampler2D tex;
-uniform vec2 uTexel;
-uniform vec2 uDir;
+uniform vec2 uUv;
+uniform vec2 uOff;
 void main(){
-  vec2 uv = gl_FragCoord.xy * uTexel;
-  vec2 o = uDir * uTexel;
+  vec2 uv = gl_FragCoord.xy * uUv;
   vec3 s = texture(tex, uv).rgb * 0.227027;
-  s += (texture(tex, uv + o * 1.3846).rgb + texture(tex, uv - o * 1.3846).rgb) * 0.316216;
-  s += (texture(tex, uv + o * 3.2308).rgb + texture(tex, uv - o * 3.2308).rgb) * 0.070270;
+  s += (texture(tex, uv + uOff * 1.3846).rgb + texture(tex, uv - uOff * 1.3846).rgb) * 0.316216;
+  s += (texture(tex, uv + uOff * 3.2308).rgb + texture(tex, uv - uOff * 3.2308).rgb) * 0.070270;
   fragColor = vec4(s, 1.0);
 }`;
 
@@ -716,4 +809,515 @@ void main(){
   fragColor = vec4(col, a);
 }`;
 
-@@ENGINE@@
+// ---------------------------------------------------------------------------
+// Mesin WebGL2
+// ---------------------------------------------------------------------------
+type Prog = { p: WebGLProgram; loc: Map<string, WebGLUniformLocation | null> };
+type Target = { tex: WebGLTexture; fbo: WebGLFramebuffer; w: number; h: number };
+type TSet = { scene: Target; hA: Target; hB: Target; wA: Target; wB: Target; sA: Target; sB: Target };
+type Engine = {
+  gl: WebGL2RenderingContext;
+  quadVAO: WebGLVertexArrayObject;
+  partVAO: WebGLVertexArrayObject;
+  scene: Prog;
+  part: Prog;
+  bright: Prog;
+  blur: Prog;
+  comp: Prog;
+  atlas: WebGLTexture;
+  hdr: boolean;
+  sets: Map<string, TSet>;
+};
+
+const MAXP = 144;
+let engine: Engine | null = null;
+let failed = false;
+
+function U(gl: WebGL2RenderingContext, p: Prog, n: string) {
+  let l = p.loc.get(n);
+  if (l === undefined) {
+    l = gl.getUniformLocation(p.p, n);
+    p.loc.set(n, l);
+  }
+  return l;
+}
+
+function buildProgram(gl: WebGL2RenderingContext, fs: string, attribs: [string, number][]): Prog | null {
+  const mk = (type: number, src: string) => {
+    const s = gl.createShader(type)!;
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
+      console.warn("[SingularityAura] shader gagal:", gl.getShaderInfoLog(s));
+      return null;
+    }
+    return s;
+  };
+  const vs = mk(gl.VERTEX_SHADER, VS);
+  const fsh = mk(gl.FRAGMENT_SHADER, fs);
+  if (!vs || !fsh) return null;
+  const p = gl.createProgram()!;
+  gl.attachShader(p, vs);
+  gl.attachShader(p, fsh);
+  for (const [name, loc] of attribs) gl.bindAttribLocation(p, loc, name);
+  gl.linkProgram(p);
+  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) {
+    console.warn("[SingularityAura] link gagal:", gl.getProgramInfoLog(p));
+    return null;
+  }
+  return { p, loc: new Map() };
+}
+
+function makeTarget(gl: WebGL2RenderingContext, w: number, h: number, hdr: boolean): Target | null {
+  const tex = gl.createTexture();
+  const fbo = gl.createFramebuffer();
+  if (!tex || !fbo) return null;
+  gl.bindTexture(gl.TEXTURE_2D, tex);
+  if (hdr) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, w, h, 0, gl.RGBA, gl.HALF_FLOAT, null);
+  else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+  gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+  if (gl.checkFramebufferStatus(gl.FRAMEBUFFER) !== gl.FRAMEBUFFER_COMPLETE) {
+    gl.deleteFramebuffer(fbo);
+    gl.deleteTexture(tex);
+    return null;
+  }
+  return { tex, fbo, w, h };
+}
+
+function buildAtlas(gl: WebGL2RenderingContext): WebGLTexture {
+  const cv = document.createElement("canvas");
+  cv.width = cv.height = 8 * CELL;
+  const c = cv.getContext("2d")!;
+  c.clearRect(0, 0, cv.width, cv.height);
+  c.font = '700 62px "Segoe UI","Segoe UI Symbol","Noto Sans","DejaVu Sans",sans-serif';
+  c.fillStyle = "#fff";
+  c.textAlign = "center";
+  c.textBaseline = "middle";
+  Array.from(GLYPHS).forEach((ch, i) => {
+    const x = (i % 8) * CELL + CELL / 2;
+    const y = Math.floor(i / 8) * CELL + CELL / 2 + 3;
+    c.fillText(ch, x, y);
+  });
+  const tex = gl.createTexture()!;
+  gl.bindTexture(gl.TEXTURE_2D, tex);
+  gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, cv);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  gl.generateMipmap(gl.TEXTURE_2D);
+  return tex;
+}
+
+function rng(seed: number) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function init(): Engine | null {
+  if (engine || failed) return engine;
+  const gl = document.createElement("canvas").getContext("webgl2", {
+    antialias: false,
+    depth: false,
+    alpha: true,
+    premultipliedAlpha: false,
+    preserveDrawingBuffer: true,
+  });
+  if (!gl) {
+    failed = true;
+    return null;
+  }
+  const scene = buildProgram(gl, FS_SCENE, [["p", 0]]);
+  const part = buildProgram(gl, PART_VS, [["p", 0], ["sd", 1], ["cn", 2]]);
+```
+Hold on: PART_VS doesn't declare `in vec2 p`; only `sd` and `cn`. I passed `["p", 0]`; binding nonexistent attribute names is harmless? bindAttribLocation with name not active is ignored. But I didn't declare a VS for particles separate from fullscreen VS. PART_VS is its own vertex shader (declares sd, cn). Good. However my `buildProgram` uses VS constant for both vs and fs! Need parameter for vs source. Fix signature `buildProgram(gl, vsSrc, fsSrc, attribs)`. Let me write properly in engine. Continue writing:
+
+```
+  const part = buildProgram(gl, PART_VS, PART_FS, [["sd", 1], ["cn", 2]]);
+  const bright = buildProgram(gl, VS, BRIGHT_FS, [["p", 0]]);
+  const blur = buildProgram(gl, VS, BLUR_FS, [["p", 0]]);
+  const comp = buildProgram(gl, VS, COMP_FS, [["p", 0]]);
+  if (!scene || !part || !bright || !blur || !comp) {
+    failed = true;
+    return null;
+  }
+  // HDR (RGBA16F) kalau GPU mendukung render target half-float; kalau tidak pakai RGBA8.
+  let hdr = false;
+  if (gl.getExtension("EXT_color_buffer_float")) {
+    const test = makeTarget(gl, 4, 4, true);
+    if (test) {
+      hdr = true;
+      gl.deleteFramebuffer(test.fbo);
+      gl.deleteTexture(test.tex);
+    }
+  }
+  // Quad layar penuh (atribut 0 = p)
+  const quadVAO = gl.createVertexArray()!;
+  gl.bindVertexArray(quadVAO);
+  const qb = gl.createBuffer()!;
+  gl.bindBuffer(gl.ARRAY_BUFFER, qb);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  // Partikel (atribut 1 = seed, atribut 2 = corner)
+  const partVAO = gl.createVertexArray()!;
+  gl.bindVertexArray(partVAO);
+  const pb = gl.createBuffer()!;
+  gl.bindBuffer(gl.ARRAY_BUFFER, pb);
+  const corners: [number, number][] = [[0, -1], [1, -1], [0, 1], [0, 1], [1, -1], [1, 1]];
+  const data = new Float32Array(MAXP * 6 * 6);
+  const rand = rng(0x51f15e);
+  let o = 0;
+  for (let i = 0; i < MAXP; i++) {
+    const s = [rand(), rand(), rand(), rand()];
+    for (const [cx, cy] of corners) {
+      data[o++] = s[0];
+      data[o++] = s[1];
+      data[o++] = s[2];
+      data[o++] = s[3];
+      data[o++] = cx;
+      data[o++] = cy;
+    }
+  }
+  gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(1);
+  gl.vertexAttribPointer(1, 4, gl.FLOAT, false, 24, 0);
+  gl.enableVertexAttribArray(2);
+  gl.vertexAttribPointer(2, 2, gl.FLOAT, false, 24, 16);
+  gl.bindVertexArray(null);
+
+  const atlas = buildAtlas(gl);
+
+  const cv = gl.canvas;
+  cv.addEventListener("webglcontextlost", (ev) => {
+    ev.preventDefault();
+    engine = null;
+  });
+
+  engine = { gl, quadVAO, partVAO, scene, part, bright, blur, comp, atlas, hdr, sets: new Map() };
+  return engine;
+}
+
+function killSet(gl: WebGL2RenderingContext, s: TSet) {
+  for (const t of [s.scene, s.hA, s.hB, s.wA, s.wB, s.sA, s.sB]) {
+    gl.deleteTexture(t.tex);
+    gl.deleteFramebuffer(t.fbo);
+  }
+}
+
+function getSet(gl: WebGL2RenderingContext, e: Engine, size: number): TSet | null {
+  const key = String(size);
+  const hit = e.sets.get(key);
+  if (hit) return hit;
+  if (e.sets.size >= 2) {
+    const oldest = e.sets.keys().next().value as string | undefined;
+    if (oldest !== undefined) {
+      const s = e.sets.get(oldest);
+      if (s) killSet(gl, s);
+      e.sets.delete(oldest);
+    }
+  }
+  const half = Math.max(2, Math.floor(size / 2));
+  const qtr = Math.max(2, Math.floor(size / 4));
+  const mk = (w: number, h: number) => makeTarget(gl, w, h, e.hdr);
+  const scene = mk(size, size);
+  const hA = mk(half, half);
+  const hB = mk(half, half);
+  const wA = mk(qtr, qtr);
+  const wB = mk(qtr, qtr);
+  const sA = mk(half, half);
+  const sB = mk(half, half);
+  const list = [scene, hA, hB, wA, wB, sA, sB];
+  if (list.some((x) => !x)) {
+    for (const t of list) {
+      if (t) {
+        gl.deleteTexture(t.tex);
+        gl.deleteFramebuffer(t.fbo);
+      }
+    }
+    return null;
+  }
+  const set: TSet = { scene: scene!, hA: hA!, hB: hB!, wA: wA!, wB: wB!, sA: sA!, sB: sB! };
+  e.sets.set(key, set);
+  return set;
+}
+
+function bindTex(gl: WebGL2RenderingContext, unit: number, tex: WebGLTexture) {
+  gl.activeTexture(gl.TEXTURE0 + unit);
+  gl.bindTexture(gl.TEXTURE_2D, tex);
+}
+
+export function cyberSurge(t: number): number {
+  const ph = ((t % SURGE_P) + SURGE_P) % SURGE_P;
+  const bt = ph - SURGE_AT;
+  return bt >= 0 ? Math.exp(-bt * 4.2) : 0;
+}
+
+function renderGL(size: number, rgb: number[][], t: number, power: number, grade: number, lite: boolean): HTMLCanvasElement | null {
+  const e = init();
+  if (!e) return null;
+  const gl = e.gl;
+  if (gl.isContextLost()) return null;
+  const out = gl.canvas as HTMLCanvasElement;
+  if (out.width !== size || out.height !== size) {
+    out.width = size;
+    out.height = size;
+  }
+  const ts = getSet(gl, e, size);
+  if (!ts) return null;
+
+  const [c1, c2, c3] = rgb;
+  const tier = grade * TMAX;
+  const ss = (a: number, b: number, x: number) => {
+    const k = Math.min(1, Math.max(0, (x - a) / (b - a)));
+    return k * k * (3 - 2 * k);
+  };
+  const surgeOn = ss(2.5, 5.0, tier);
+  const ph = ((t % SURGE_P) + SURGE_P) % SURGE_P;
+  const bt = ph - SURGE_AT;
+  const charge = bt < 0 ? Math.min(1, Math.max(0, 1 + bt / SURGE_AT)) : 0;
+  const boom = (bt >= 0 ? Math.exp(-bt * 4.2) : 0) * surgeOn;
+  const flash = (bt >= 0 ? Math.exp(-bt * 13) : 0) * surgeOn;
+  const kL = ss(T_LEG - 1, T_LEG, tier);
+  const cyc = Math.floor(t / SURGE_P);
+  const mega = kL * (cyc % 2 === 1 ? 1 : 0) * surgeOn * (bt >= 0 ? Math.exp(-bt * 1.9) : charge * charge * 0.55);
+
+  gl.disable(gl.BLEND);
+  gl.disable(gl.DEPTH_TEST);
+
+  // 1. Scene HDR
+  gl.bindFramebuffer(gl.FRAMEBUFFER, ts.scene.fbo);
+  gl.viewport(0, 0, size, size);
+  gl.useProgram(e.scene.p);
+  bindTex(gl, 0, e.atlas);
+  gl.uniform1i(U(gl, e.scene, "atlas"), 0);
+  gl.uniform3f(U(gl, e.scene, "c1"), c1[0], c1[1], c1[2]);
+  gl.uniform3f(U(gl, e.scene, "c2"), c2[0], c2[1], c2[2]);
+  gl.uniform3f(U(gl, e.scene, "c3"), c3[0], c3[1], c3[2]);
+  gl.uniform1f(U(gl, e.scene, "t"), t);
+  gl.uniform1f(U(gl, e.scene, "power"), power);
+  gl.uniform1f(U(gl, e.scene, "grade"), grade);
+  gl.uniform1f(U(gl, e.scene, "lite"), lite ? 1 : 0);
+  gl.uniform1f(U(gl, e.scene, "pxq"), size / SPAN);
+  gl.bindVertexArray(e.quadVAO);
+  gl.drawArrays(gl.TRIANGLES, 0, 6);
+
+  // 2. Partikel instanced (aditif ke scene)
+  gl.enable(gl.BLEND);
+  gl.blendFunc(gl.ONE, gl.ONE);
+  gl.useProgram(e.part.p);
+  gl.uniform1f(U(gl, e.part, "t"), t);
+  gl.uniform1f(U(gl, e.part, "uPower"), power);
+  gl.uniform1f(U(gl, e.part, "uGrade"), grade);
+  gl.uniform1f(U(gl, e.part, "uBoom"), boom);
+  gl.uniform1f(U(gl, e.part, "uMega"), mega);
+  gl.uniform1f(U(gl, e.part, "uCharge"), charge);
+  gl.uniform1f(U(gl, e.part, "uLite"), lite ? 1 : 0);
+  gl.uniform1f(U(gl, e.part, "uSurge"), surgeOn);
+  gl.uniform3f(U(gl, e.part, "c1"), c1[0], c1[1], c1[2]);
+  gl.uniform3f(U(gl, e.part, "c2"), c2[0], c2[1], c2[2]);
+  gl.uniform3f(U(gl, e.part, "c3"), c3[0], c3[1], c3[2]);
+  const count = Math.max(12, Math.min(MAXP, Math.round((lite ? 0.42 : 1) * (26 + 112 * Math.min(1, Math.max(0, grade))))));
+  gl.bindVertexArray(e.partVAO);
+  gl.drawArrays(gl.TRIANGLES, 0, count * 6);
+  gl.disable(gl.BLEND);
+
+  // 3. Bright-pass -> bloom setengah resolusi
+  gl.bindFramebuffer(gl.FRAMEBUFFER, ts.hA.fbo);
+  gl.viewport(0, 0, ts.hA.w, ts.hA.h);
+  gl.useProgram(e.bright.p);
+  bindTex(gl, 0, ts.scene.tex);
+  gl.uniform1i(U(gl, e.bright, "tex"), 0);
+  gl.uniform2f(U(gl, e.bright, "uTexel"), 1 / ts.hA.w, 1 / ts.hA.h);
+  gl.uniform1f(U(gl, e.bright, "uThr"), 0.52);
+  gl.uniform1f(U(gl, e.bright, "uKnee"), 0.72);
+  gl.bindVertexArray(e.quadVAO);
+  gl.drawArrays(gl.TRIANGLES, 0, 6);
+
+  const blurPass = (src: Target, dst: Target, dxSrc: number, dySrc: number) => {
+    gl.bindFramebuffer(gl.FRAMEBUFFER, dst.fbo);
+    gl.viewport(0, 0, dst.w, dst.h);
+    gl.useProgram(e.blur.p);
+    bindTex(gl, 0, src.tex);
+    gl.uniform1i(U(gl, e.blur, "tex"), 0);
+    gl.uniform2f(U(gl, e.blur, "uUv"), 1 / dst.w, 1 / dst.h);
+    gl.uniform2f(U(gl, e.blur, "uOff"), dxSrc / src.w, dySrc / src.h);
+    gl.drawArrays(gl.TRIANGLES, 0, 6);
+  };
+
+  // 4. Bloom dekat (half): H lalu V
+  blurPass(ts.hA, ts.hB, 1, 0);
+  blurPass(ts.hB, ts.hA, 0, 1);
+  // 5. Bloom jauh (quarter): H, V, H ekstra
+  blurPass(ts.hA, ts.wA, 2.2, 0);
+  blurPass(ts.wA, ts.wB, 0, 1.5);
+  blurPass(ts.wB, ts.wA, 1.8, 0);
+  // 6. Streak anamorfik horizontal
+  blurPass(ts.hA, ts.sA, 2.4, 0);
+  blurPass(ts.sA, ts.sB, 5.5, 0);
+
+  // 7. Composite ke layar
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  gl.viewport(0, 0, size, size);
+  gl.useProgram(e.comp.p);
+  bindTex(gl, 0, ts.scene.tex);
+  bindTex(gl, 1, ts.hA.tex);
+  bindTex(gl, 2, ts.wA.tex);
+  bindTex(gl, 3, ts.sB.tex);
+  gl.uniform1i(U(gl, e.comp, "scene"), 0);
+  gl.uniform1i(U(gl, e.comp, "bloomA"), 1);
+  gl.uniform1i(U(gl, e.comp, "bloomC"), 2);
+  gl.uniform1i(U(gl, e.comp, "streak"), 3);
+  gl.uniform1f(U(gl, e.comp, "t"), t);
+  gl.uniform1f(U(gl, e.comp, "size"), size);
+  gl.uniform1f(U(gl, e.comp, "power"), power);
+  gl.uniform1f(U(gl, e.comp, "boom"), boom);
+  gl.uniform1f(U(gl, e.comp, "flash"), flash);
+  gl.uniform1f(U(gl, e.comp, "mega"), mega);
+  gl.uniform1f(U(gl, e.comp, "charge"), charge);
+  gl.uniform1f(U(gl, e.comp, "lite"), lite ? 1 : 0);
+  gl.uniform1f(U(gl, e.comp, "surgeOn"), surgeOn);
+  gl.uniform3f(U(gl, e.comp, "c1"), c1[0], c1[1], c1[2]);
+  gl.uniform3f(U(gl, e.comp, "c2"), c2[0], c2[1], c2[2]);
+  gl.uniform3f(U(gl, e.comp, "c3"), c3[0], c3[1], c3[2]);
+  gl.drawArrays(gl.TRIANGLES, 0, 6);
+  gl.bindVertexArray(null);
+  return out;
+}
+
+// ---------------------------------------------------------------------------
+// Komponen React
+// ---------------------------------------------------------------------------
+const runners = new Set<(s: number) => void>();
+let raf = 0;
+function loop(now: number) {
+  runners.forEach((run) => run(now / 1000));
+  raf = runners.size ? requestAnimationFrame(loop) : 0;
+}
+
+function paintFallback(ctx: CanvasRenderingContext2D, size: number, g: Props, clock: number) {
+  const [a, b, c] = g.colors;
+  const cx = size / 2;
+  const cy = size / 2;
+  const R = size / 2;
+  ctx.clearRect(0, 0, size, size);
+  const gr = ctx.createRadialGradient(cx, cy, R * 0.34, cx, cy, R * 0.98);
+  gr.addColorStop(0, `rgba(${a},0)`);
+  gr.addColorStop(0.5, `rgba(${a},${(0.1 + g.aura0()).toFixed(3)})`);
+  gr.addColorStop(0.72, `rgba(${b},0.2)`);
+  gr.addColorStop(1, `rgba(${c},0)`);
+  ctx.fillStyle = gr;
+  ctx.fillRect(0, 0, size, size);
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.globalCompositeOperation = "lighter";
+  for (let i = 0; i < 3; i++) {
+    ctx.beginPath();
+    ctx.ellipse(0, 0, R * (0.58 + i * 0.09), R * (0.17 + i * 0.035), -0.32 + i * 0.52 + clock * 0.03, 0, Math.PI * 2);
+    ctx.strokeStyle = `rgba(${i % 2 ? c : b},0.42)`;
+    ctx.lineWidth = Math.max(1, R * 0.007);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+export default function SingularityAura(props: Props) {
+  const ref = useRef<HTMLCanvasElement>(null);
+  const goal = useRef(props);
+  const redraw = useRef<() => void>(() => {});
+  useEffect(() => {
+    goal.current = props;
+    redraw.current();
+  });
+
+  useEffect(() => {
+    const canvas = ref.current;
+    const ctx = canvas?.getContext("2d");
+    if (!canvas || !ctx) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const root = canvas.closest<HTMLElement>("[data-rank-side]");
+    let clock = 0;
+    let prev = 0;
+    let visible = true;
+
+    const draw = (s: number) => {
+      const g = goal.current;
+      const still = reduced || !!canvas.closest(".rf-still");
+      if (still) {
+        clock = 3.7;
+        prev = 0;
+      } else {
+        clock = (clock + Math.min(0.1, prev ? s - prev : 0) * (g.speed ?? 1) * 0.78) % 600;
+        prev = s;
+      }
+      const size = Math.min(1024, Math.max(16, Math.round(canvas.clientWidth * (getRenderScale() || 1))));
+      if (canvas.width !== size) {
+        canvas.width = size;
+        canvas.height = size;
+      }
+      let rgb = g.colors.map((c) => c.split(",").map((n) => Number(n) / 255));
+      // prisma: rotasi kanal halus antar warna
+      if (g.prism) {
+        const m = 0.5 - 0.5 * Math.cos(clock * 0.5);
+        rgb = rgb.map((c) => c.map((x, i) => x + (c[(i + 1) % 3] - x) * m));
+      }
+      const tier = Math.round(g.grade * 13);
+      const surge = still || tier < 5 ? 0 : Math.min(1.3, cyberSurge(clock)) * (tier >= 11 ? 0.78 : 1);
+      root?.style.setProperty("--cp-surge", surge.toFixed(3));
+      const img = renderGL(size, rgb, clock, g.strength, g.grade, !!g.compact);
+      ctx.clearRect(0, 0, size, size);
+      if (img) ctx.drawImage(img, 0, 0, size, size);
+      else paintFallback(ctx, size, g, clock);
+    };
+
+    redraw.current = () => draw(performance.now() / 1000);
+    const run = (s: number) => {
+      if (visible && !canvas.closest(".rf-still") && !reduced) draw(s);
+    };
+    const io = new IntersectionObserver((es) => {
+      visible = es[es.length - 1].isIntersecting;
+    });
+    const ro = new ResizeObserver(() => redraw.current());
+    io.observe(canvas);
+    ro.observe(canvas);
+    if (!reduced) {
+      runners.add(run);
+      if (!raf) raf = requestAnimationFrame(loop);
+    }
+    return () => {
+      runners.delete(run);
+      io.disconnect();
+      ro.disconnect();
+      redraw.current = () => {};
+      root?.style.removeProperty("--cp-surge");
+    };
+  }, []);
+
+  const off = -(SPAN - 1) * 50;
+  return (
+    <canvas
+      ref={ref}
+      aria-hidden
+      style={{
+        position: "absolute",
+        left: `${off}%`,
+        top: `${off - LIFT * 100}%`,
+        width: `${SPAN * 100}%`,
+        height: `${SPAN * 100}%`,
+        maxWidth: "none",
+        pointerEvents: "none",
+      }}
+    />
+  );
+}
