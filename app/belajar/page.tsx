@@ -368,7 +368,7 @@ export default function Home() {
 
   const handleComplete = () => {
   // Reward tetap unik per ID internal, termasuk untuk bab N3.
-  awardChapterCompletionOnce(selectedBab);
+  awardChapterCompletionOnce(selectedBab, isAdmin);
   const isN3Group = selectedGroupId === "n3";
   if (!isN3Group && selectedBab === 1) setShowLoginPrompt(true);
 

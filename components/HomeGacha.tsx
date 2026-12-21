@@ -17,6 +17,8 @@ import GachaFxCanvas from "./GachaFxCanvas";
 import GachaCardFx from "./GachaCardFx";
 import {
   GACHA_REWARD_POOL,
+  isGachaFrameNew,
+  isGachaFrameOwned,
   markGachaFrameOwned,
   pickRandomReward,
   RARITY_FX,
@@ -24,6 +26,7 @@ import {
 } from "../lib/gacha-rewards";
 import {
   getFudeProfile,
+  saveFudeProfile,
   getFudeTokens,
   spendFudeTokensOnce,
   PROFILE_UPDATED_EVENT,
@@ -31,6 +34,7 @@ import {
   awardGachaXpOnce,
   type FudeProfile,
 } from "../lib/gamification";
+
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
 
 type Phase = "idle" | "charging" | "reveal" | "summary";
@@ -402,6 +406,7 @@ export default function HomeGacha() {
   // Kartu yang sedang dipilih di galeri ringkasan (interaktif).
   const [summaryPick, setSummaryPick] = useState(0);
   // Centang "Lewati animasi": roll langsung menampilkan hasil, tanpa charging dan reveal.
+  // Nilai awal tetap false/1 agar SSR dan klien cocok; sinkronisasi dari profil dilakukan di useEffect.
   const [skipAll, setSkipAll] = useState(false);
   // Jumlah panggilan yang dipilih lewat toggle di dekat medali: 1x atau 10x.
   const [pullCount, setPullCount] = useState<PullCount>(1);
@@ -464,22 +469,21 @@ export default function HomeGacha() {
     };
   }, []);
 
+  // Sinkronkan preferensi dari profil akun saat profil diperbarui (mis. setelah sync).
   useEffect(() => {
-    try {
-      setSkipAll(localStorage.getItem("fude_gacha_skip_anim") === "1");
-    } catch {
-      // Penyimpanan browser tidak tersedia: animasi tetap menyala.
-    }
+    const syncPrefs = () => {
+      const profile = getFudeProfile();
+      setSkipAll(profile.gachaSkipAnim ?? false);
+      setPullCount(profile.gachaPullCount === 10 ? 10 : 1);
+    };
+    syncPrefs();
+    window.addEventListener(PROFILE_UPDATED_EVENT, syncPrefs);
+    return () => window.removeEventListener(PROFILE_UPDATED_EVENT, syncPrefs);
   }, []);
 
   const toggleSkipAll = (checked: boolean) => {
     setSkipAll(checked);
-    try {
-      if (checked) localStorage.setItem("fude_gacha_skip_anim", "1");
-      else localStorage.removeItem("fude_gacha_skip_anim");
-    } catch {
-      // Abaikan: pilihan tetap berlaku selama halaman terbuka.
-    }
+    saveFudeProfile({ gachaSkipAnim: checked });
   };
 
   useEffect(() => {
@@ -532,7 +536,12 @@ export default function HomeGacha() {
     }
 
     // Hasil diundi di awal supaya fase charging bisa memakai warna & durasi rarity-nya.
-    const picked = Array.from({ length: count }, () => pickRandomReward(GACHA_REWARD_POOL));
+    // Bingkai yang sudah dimiliki tidak lagi masuk pool, supaya tidak duplikat.
+    const availablePool = GACHA_REWARD_POOL.filter(
+      (r) => r.kind !== "frame" || !isGachaFrameOwned(r.side, r.tier)
+    );
+    const rollPool = availablePool.length > 0 ? availablePool : GACHA_REWARD_POOL;
+    const picked = Array.from({ length: count }, () => pickRandomReward(rollPool));
     rollIdRef.current = rollId;
     rewardsRef.current = picked;
     burstedRef.current = false;
@@ -773,6 +782,9 @@ export default function HomeGacha() {
                         }}
                       >
                         <RewardArt reward={item} profile={profile} photoSrc={photoSrc} compact scale={item.kind === "frame" ? 0.94 : 0.84} />
+                        {item.kind === "frame" && isGachaFrameNew(item.side, item.tier) && (
+                          <span className="absolute right-1 top-1 rounded-full bg-rose-500 px-1.5 py-0.5 text-[8px] font-black text-white">NEW</span>
+                        )}
                         {active && <span aria-hidden="true" className="absolute inset-x-2.5 bottom-1 h-[2px] rounded-full" style={{ background: ifx.css }} />}
                       </button>
                     );
@@ -1012,7 +1024,10 @@ export default function HomeGacha() {
                         key={count}
                         type="button"
                         aria-pressed={active}
-                        onClick={() => setPullCount(count)}
+                        onClick={() => {
+                          setPullCount(count);
+                          saveFudeProfile({ gachaPullCount: count });
+                        }}
                         disabled={phase !== "idle"}
                         className={
                           "min-w-11 rounded-full px-3 py-1 text-[11px] font-black leading-none transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D9B66D] disabled:opacity-60 motion-reduce:transition-none " +

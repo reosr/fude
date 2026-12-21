@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, type CSSProperties } from "react";
-import { useParams } from "next/navigation";
+import { useParams, useRouter } from "next/navigation";
 import "../../profil/fude-profile-themes.css";
 import Link from "next/link";
 import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult, JLPTSectionId } from "../../../data/jlpt-types";
@@ -24,6 +24,7 @@ const SECTIONS: JLPTSectionId[] = ["vocab", "grammar", "reading", "listening"];
 
 export default function JLPTLevelPage() {
   const params = useParams();
+  const router = useRouter();
   const level = String(params.level ?? "").toUpperCase();
 
   const [levelData, setLevelData] = useState<JLPTLevelIndex | null>(null);
@@ -120,6 +121,9 @@ export default function JLPTLevelPage() {
             setResults(newResults);
           }
         };
+
+        // Muat status awal dari localStorage agar progres langsung tampil.
+        updateResults();
 
         // Refresh status ketika kembali dari halaman ujian
         // atau ketika hasil berubah di tab browser lain.
@@ -394,6 +398,24 @@ export default function JLPTLevelPage() {
                       <span className="text-sm font-bold text-[rgb(var(--fp-muted))]">
                         Skor: {result.score}%
                       </span>
+                    )}
+
+                    {!isPerfect && (hasAnswers || isFinished || completedOnce) && (
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          e.stopPropagation();
+                          try {
+                            localStorage.removeItem(`jlpt_result_${set.id}`);
+                          } catch {}
+                          router.push(`/jlpt/${level}/${set.id}`);
+                        }}
+                        className="inline-flex items-center gap-1 rounded-lg border border-[rgb(var(--fp-gold-dark))] bg-[rgb(var(--fp-card-raised))] px-2.5 py-1.5 text-xs font-bold text-[rgb(var(--fp-text))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
+                      >
+                        <RotateCcw size={13} />
+                        Ulangi
+                      </button>
                     )}
 
                     {actionLabel}

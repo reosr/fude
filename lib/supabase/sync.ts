@@ -2,9 +2,13 @@
 import { getProgress } from "../progress";
 import {
   getFudeProfile,
+  getFudeTokens,
   getFudeXp,
   getFudeXpSyncState,
   XP_REWARDS_KEY,
+  TOKEN_KEY,
+  TOKEN_REWARDS_KEY,
+  TOKEN_SPENDS_KEY,
   type FudeProfile,
   type FudeXpEvent,
 } from "../gamification";
@@ -45,6 +49,9 @@ export interface LocalFudeSnapshot {
   xpBase: number;
   xpEvents: FudeXpEvent[];
   xpRewards: string[];
+  tokenBalance: number;
+  tokenRewards: string[];
+  tokenSpends: string[];
   memorizedKanji: string[];
   jlptResults: LocalJlptResult[];
   irodoriProgress: IrodoriProgress;
@@ -194,6 +201,9 @@ export function getLocalFudeSnapshot(): LocalFudeSnapshot {
     xpBase: xpSyncState.base,
     xpEvents: xpSyncState.events,
     xpRewards: readStringArray(XP_REWARDS_KEY),
+    tokenBalance: getFudeTokens(),
+    tokenRewards: readStringArray(TOKEN_REWARDS_KEY),
+    tokenSpends: readStringArray(TOKEN_SPENDS_KEY),
     memorizedKanji: getMemorizedSyncState(),
     jlptResults: readJlptResults(),
     irodoriProgress: getIrodoriProgress(),

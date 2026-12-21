@@ -457,15 +457,19 @@ export default function BottomNav() {
   useEffect(() => {
     if (!pinned && !panel) return;
     const onPointerDown = (event: PointerEvent) => {
-      if (event.target instanceof Node && !rootRef.current?.contains(event.target)) {
+      const inside = event.target instanceof Node && rootRef.current?.contains(event.target);
+      if (event.target instanceof Node && !inside) {
+        setHovered(false);
         setPinned(false);
         setPanel(null);
+        setKeyboardFocus(false);
       }
     };
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         setPinned(false);
         setPanel(null);
+        setKeyboardFocus(false);
       }
     };
     document.addEventListener("pointerdown", onPointerDown);
@@ -483,6 +487,7 @@ export default function BottomNav() {
   const closeDock = () => {
     setPinned(false);
     setPanel(null);
+    setKeyboardFocus(false);
   };
 
   // Bulatan hanya membuka/menutup dock, tidak pernah pindah halaman.
@@ -639,7 +644,10 @@ export default function BottomNav() {
                   </div>
                   <button
                     type="button"
-                    onClick={() => setPanel(null)}
+                    onClick={() => {
+                      setPanel(null);
+                      setKeyboardFocus(false);
+                    }}
                     aria-label="Tutup terjemahan"
                     className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[var(--fude-text-muted)] transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
                   >

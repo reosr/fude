@@ -11,6 +11,7 @@ import AudioButton from "@/components/AudioButton";
 import { loadStory } from "../../data/story-loaders";
 import type { StoryDetail } from "../../data/story-types";
 import { completeReadingStory, useStudyProgress } from "@/lib/study-progress";
+import { getFudeProfile, saveFudeProfile } from "@/lib/gamification";
 import JapaneseReading from "@/components/JapaneseReading";
 import SlidingTabs from "@/components/SlidingTabs";
 import "../profil/fude-profile-themes.css";
@@ -103,6 +104,17 @@ export default function Baca() {
   useEffect(() => {
     const timeoutId = window.setTimeout(() => {
       try {
+        const profileDisplay = getFudeProfile().readingDisplay;
+        if (profileDisplay) {
+          setDisplay({
+            furigana: typeof profileDisplay.furigana === "boolean" ? profileDisplay.furigana : DEFAULT_DISPLAY.furigana,
+            kana: typeof profileDisplay.kana === "boolean" ? profileDisplay.kana : DEFAULT_DISPLAY.kana,
+            romaji: typeof profileDisplay.romaji === "boolean" ? profileDisplay.romaji : DEFAULT_DISPLAY.romaji,
+            translation:
+              typeof profileDisplay.translation === "boolean" ? profileDisplay.translation : DEFAULT_DISPLAY.translation,
+          });
+          return;
+        }
         const raw = window.localStorage.getItem(DISPLAY_KEY);
         if (!raw) return;
         const saved = JSON.parse(raw) as Partial<DisplayPrefs>;
@@ -127,6 +139,11 @@ export default function Baca() {
       window.localStorage.setItem(DISPLAY_KEY, JSON.stringify(next));
     } catch {
       // Tidak tersimpan, tapi tampilan tetap berubah untuk sesi ini.
+    }
+    try {
+      saveFudeProfile({ readingDisplay: next });
+    } catch {
+      // Profil belum bisa disimpan; tampilan tetap tersimpan lokal.
     }
   };
 

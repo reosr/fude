@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { Lock, X } from "lucide-react";
 import ProfilePicture from "@/components/ProfilePicture";
@@ -19,9 +19,13 @@ import {
   getFrameRarity,
   getGachaFrameMeta,
   getGachaFrameOwnershipSnapshot,
+  getNewGachaFrameSnapshot,
   isGachaFrameOwned,
+  isGachaFrameNew,
+  clearGachaFrameNew,
   RARITY_FX,
   subscribeGachaFrameOwnership,
+  subscribeNewGachaFrameOwnership,
   syncGachaFrameOwnershipToProfile,
 } from "@/lib/gacha-rewards";
 import RankFrame, {
@@ -146,6 +150,25 @@ export default function FrameSelector({ level }: { level: number }) {
   }, []);
 
   useSyncExternalStore(subscribeGachaFrameOwnership, getGachaFrameOwnershipSnapshot, () => "");
+  const newFrameSnapshot = useSyncExternalStore(subscribeNewGachaFrameOwnership, getNewGachaFrameSnapshot, () => "");
+  const newFrameIds = useMemo(() => {
+    try {
+      const parsed = JSON.parse(newFrameSnapshot || "[]");
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  }, [newFrameSnapshot]);
+
+  // Tanda "NEW" hilang otomatis setelah bingkai dilihat beberapa detik (hanya yang sedang ditampilkan).
+  useEffect(() => {
+    const visibleNewIds = newFrameIds.filter((id) => id.startsWith(`frame:${viewSide}:`));
+    if (visibleNewIds.length === 0) return;
+    const timers = visibleNewIds.map((id) =>
+      window.setTimeout(() => clearGachaFrameNew(id), 4000)
+    );
+    return () => timers.forEach((t) => window.clearTimeout(t));
+  }, [newFrameIds, viewSide]);
   // Berlangganan supaya daftar aura Cahaya langsung terbuka saat EXP Hadiah naik.
   // Nilai awal memakai snapshot server (0) agar hasil render klien sama dengan HTML server.
   const gachaXp = useSyncExternalStore(subscribeGachaXp, getGachaXpSnapshot, getServerGachaXp);
@@ -339,7 +362,12 @@ export default function FrameSelector({ level }: { level: number }) {
                       setRankTierChoice(item.index, viewSide);
                     } else setPreviewTier(item.index);
                   }}
-                  onMouseEnter={() => setHovered(item.index)}
+                  onMouseEnter={() => {
+                    setHovered(item.index);
+                    if (item.gachaOnly && isGachaFrameNew(viewSide as "dark" | "cute" | "cyber" | "ice", item.index)) {
+                      clearGachaFrameNew(`frame:${viewSide}:${item.index}`);
+                    }
+                  }}
                   onMouseLeave={() => setHovered((current) => (current === item.index ? null : current))}
                   data-rarity={item.rarity}
                   style={{ "--i": item.index, "--rarity-color": RARITY_FX[item.rarity].css } as CSSProperties}
@@ -398,6 +426,9 @@ export default function FrameSelector({ level }: { level: number }) {
                       {item.gachaOnly ? "GACHA" : `LV ${item.from}`}
                     </span>
                     {active && <span className="prof-frame-card__used">DIPAKAI</span>}
+                    {item.gachaOnly && isGachaFrameNew(viewSide as "dark" | "cute" | "cyber" | "ice", item.index) && (
+                      <span className="prof-frame-card__new">NEW</span>
+                    )}
                   </div>
                 </button>
               );

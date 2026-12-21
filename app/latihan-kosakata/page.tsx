@@ -12,6 +12,7 @@ import chunk4 from "../../data/bab-chunk-31-to-40.json";
 import chunk5 from "../../data/bab-chunk-41-to-50.json";
 import n3Bunpou from "../../data/n3-bunpou.json";
 import type { LearningVocabEntry } from "@/data/learning-types";
+import { awardXpOnce, VOCAB_PRACTICE_XP, XP_REWARDS_KEY, XP_UPDATED_EVENT } from "@/lib/gamification";
 import {
   ArrowRight,
   BookOpen,
@@ -75,6 +76,25 @@ function shuffle<T>(arr: T[]): T[] {
     [a[i], a[j]] = [a[j], a[i]];
   }
   return a;
+}
+
+function getMasteredVocabKeys(): Set<string> {
+  const keys = new Set<string>();
+  if (typeof window === "undefined") return keys;
+  try {
+    const raw = window.localStorage.getItem(XP_REWARDS_KEY);
+    const rewards: string[] = raw ? JSON.parse(raw) : [];
+    for (const id of rewards) {
+      if (typeof id !== "string" || !id.startsWith("vocab-practice:")) continue;
+      const rest = id.slice("vocab-practice:".length);
+      const sep = rest.indexOf(":");
+      if (sep < 0) continue;
+      keys.add(`${rest.slice(0, sep)}|${rest.slice(sep + 1)}`);
+    }
+  } catch {
+    // Abaikan data reward yang tidak valid.
+  }
+  return keys;
 }
 
 function loadUnlockedVocab(): LearningVocabEntry[] {
@@ -213,6 +233,7 @@ export default function LatihanKosakataPage() {
   const [burst, setBurst] = useState(0);
   const [shownPct, setShownPct] = useState(0);
   const [ringOn, setRingOn] = useState(false);
+  const [masteredKeys, setMasteredKeys] = useState<Set<string>>(() => getMasteredVocabKeys());
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playId = useRef(0);
   const burstTimer = useRef<number | null>(null);
@@ -226,6 +247,12 @@ export default function LatihanKosakataPage() {
       console.error("vocab load failed", e);
     }
     setLoading(false);
+  }, []);
+
+  useEffect(() => {
+    const refresh = () => setMasteredKeys(getMasteredVocabKeys());
+    window.addEventListener(XP_UPDATED_EVENT, refresh);
+    return () => window.removeEventListener(XP_UPDATED_EVENT, refresh);
   }, []);
 
   // Bersihkan audio saat halaman ditutup.
@@ -324,6 +351,10 @@ export default function LatihanKosakataPage() {
     const correct = i === current.correctIndex;
     if (correct) {
       setScore((s) => s + 1);
+      awardXpOnce(
+        `vocab-practice:${current.vocab.kanji}:${current.vocab.kana}`,
+        VOCAB_PRACTICE_XP
+      );
       setStreak((s) => {
         const next = s + 1;
         setBestStreak((b) => Math.max(b, next));
@@ -597,6 +628,8 @@ export default function LatihanKosakataPage() {
   }
 
   const progressPct = ((index + (selected !== null ? 1 : 0)) / questions.length) * 100;
+  const masteredCount = vocab.filter((w) => masteredKeys.has(`${w.kanji}|${w.kana}`)).length;
+  const currentMastered = masteredKeys.has(`${current?.vocab.kanji}|${current?.vocab.kana}`);
   const answeredCorrect = selected !== null && selected === current.correctIndex;
   const showReading = current.vocab.kanji && current.vocab.kanji !== current.vocab.kana;
 
@@ -631,6 +664,9 @@ export default function LatihanKosakataPage() {
             <StatChip label="Streak" value={streak} icon={<Flame size={13} className={streak >= 3 ? "lvk-flame" : ""} />} color="rgb(var(--fp-accent))" />
             <StatChip label="Terbaik" value={bestStreak} icon={<Trophy size={13} />} color="rgb(var(--fp-gold-bright))" />
           </div>
+          <p className="mt-3 text-xs font-bold text-[rgb(var(--fp-muted))]">
+            Kata dikuasai: {masteredCount} / {vocab.length}
+          </p>
         </div>
       </header>
 
@@ -656,6 +692,11 @@ export default function LatihanKosakataPage() {
               <span className="text-[11px] font-bold tabular-nums text-[rgb(var(--fp-muted))]">
                 {Math.round(progressPct)}%
               </span>
+              {currentMastered && (
+                <span className="rounded-full bg-[rgb(var(--fp-success)/0.18)] px-2.5 py-0.5 text-[10px] font-black text-[rgb(var(--fp-success))]">
+                  ✓ Dikuasai
+                </span>
+              )}
             </div>
 
             <div className="mb-5 h-1.5 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-card-deep))]">

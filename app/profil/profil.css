@@ -596,6 +596,22 @@
   letter-spacing: 0.1em;
   color: rgb(var(--fp-on-accent));
 }
+.prof-frame-card__new {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  background: linear-gradient(150deg, #ff5a7a, #c7345a);
+  padding: 2px 8px;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  color: #fff;
+  animation: prof-new-pulse 1.2s ease-in-out infinite;
+}
+@keyframes prof-new-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.06); }
+}
 .prof-frames__note {
   display: flex;
   align-items: center;

@@ -394,6 +394,7 @@ export function markGachaFrameOwned(side: GachaFrameSide, tier: number): void {
   if (typeof window === "undefined" || tier < 1) return;
   const id = `frame:${side}:${tier}`;
   const ids = readOwnedFrameIds();
+  const isNewlyOwned = !ids.includes(id);
   if (!ids.includes(id)) ids.push(id);
   const sorted = Array.from(new Set(ids)).sort();
   try {
@@ -406,5 +407,77 @@ export function markGachaFrameOwned(side: GachaFrameSide, tier: number): void {
   } catch {
     // Profil gagal disimpan; cache lokal tetap menyimpan kepemilikan.
   }
+  if (isNewlyOwned) markGachaFrameNew(id);
   window.dispatchEvent(new Event(GACHA_FRAMES_UPDATED_EVENT));
+}
+
+// ----------------------------------------------------------------------------------------------
+// Bingkai yang baru saja didapat dari Gacha: ditandai "NEW" sampai pengguna melihatnya beberapa detik.
+// ----------------------------------------------------------------------------------------------
+export const GACHA_NEW_FRAMES_KEY = "fude_gacha_new_frames_v1";
+export const GACHA_NEW_FRAMES_UPDATED_EVENT = "fude-gacha-new-frames-updated";
+
+function readNewFrameIds(): string[] {
+  if (typeof window === "undefined") return [];
+  try {
+    const raw = window.localStorage.getItem(GACHA_NEW_FRAMES_KEY);
+    if (!raw) return [];
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return Array.from(new Set(parsed.filter((id): id is string => typeof id === "string")));
+  } catch {
+    return [];
+  }
+}
+
+function saveNewFrameIds(ids: string[]): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(GACHA_NEW_FRAMES_KEY, JSON.stringify(Array.from(new Set(ids))));
+  } catch {
+    // Abaikan kegagalan penyimpanan.
+  }
+  window.dispatchEvent(new Event(GACHA_NEW_FRAMES_UPDATED_EVENT));
+}
+
+export function getNewGachaFrameIds(): string[] {
+  return readNewFrameIds();
+}
+
+export function isGachaFrameNew(side: GachaFrameSide, tier: number): boolean {
+  return readNewFrameIds().includes(`frame:${side}:${tier}`);
+}
+
+export function markGachaFrameNew(id: string): void {
+  if (typeof window === "undefined" || !id) return;
+  const ids = readNewFrameIds();
+  if (ids.includes(id)) return;
+  ids.push(id);
+  saveNewFrameIds(ids);
+}
+
+export function clearGachaFrameNew(id: string): void {
+  if (typeof window === "undefined" || !id) return;
+  const ids = readNewFrameIds().filter((item) => item !== id);
+  saveNewFrameIds(ids);
+}
+
+export function clearAllGachaFrameNew(): void {
+  if (typeof window === "undefined") return;
+  saveNewFrameIds([]);
+}
+
+export function getNewGachaFrameSnapshot(): string {
+  if (typeof window === "undefined") return "";
+  return JSON.stringify(readNewFrameIds().sort());
+}
+
+export function subscribeNewGachaFrameOwnership(onChange: () => void): () => void {
+  if (typeof window === "undefined") return () => {};
+  window.addEventListener(GACHA_NEW_FRAMES_UPDATED_EVENT, onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    window.removeEventListener(GACHA_NEW_FRAMES_UPDATED_EVENT, onChange);
+    window.removeEventListener("storage", onChange);
+  };
 }

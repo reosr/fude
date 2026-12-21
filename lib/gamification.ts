@@ -59,12 +59,13 @@ export const JLPT_HIGH_SCORE_BONUS_XP = 250;
 export const IRODORI_LESSON_COMPLETION_XP = 100;
 export const READING_STORY_COMPLETION_XP = 50;
 export const PRACTICAL_CATEGORY_COMPLETION_XP = 100;
+export const VOCAB_PRACTICE_XP = 10;
 
 // Token rewards.
-export const CHAPTER_TOKEN_REWARD = 50;
+export const CHAPTER_TOKEN_REWARD = 25;
 export const CHAPTER_MILESTONE_TOKEN_BONUS = 20;
 export const LEVEL_UP_TOKEN_REWARD = 5;
-export const JLPT_PERFECT_TOKEN_REWARD = 100;
+export const JLPT_PERFECT_TOKEN_REWARD = 50;
 
 // Reward penyelesaian JLPT.
 export const JLPT_LEVEL_TOKEN_REWARDS: Record<string, number> = {
@@ -134,6 +135,16 @@ export interface FudeProfile {
   rankTierChoiceIce?: "auto" | number;
   // Daftar Aura Frame Gacha yang sudah dimiliki (disinkronkan ke akun).
   ownedGachaFrames?: string[];
+  // Preferensi Gacha (disinkronkan ke akun).
+  gachaSkipAnim?: boolean;
+  gachaPullCount?: 1 | 10;
+  // Preferensi tampilan baca (disinkronkan ke akun).
+  readingDisplay?: {
+    furigana: boolean;
+    kana: boolean;
+    romaji: boolean;
+    translation: boolean;
+  };
 }
 
 export interface LevelInfo {
@@ -185,6 +196,14 @@ export const DEFAULT_PROFILE: FudeProfile = {
   rankTierChoiceCyber: "auto",
   rankTierChoiceIce: "auto",
   ownedGachaFrames: [],
+  gachaSkipAnim: false,
+  gachaPullCount: 1,
+  readingDisplay: {
+    furigana: true,
+    kana: false,
+    romaji: true,
+    translation: true,
+  },
 };
 
 // =====================================================
@@ -1433,6 +1452,8 @@ function awardTokenRewardOnce(
     window.dispatchEvent(
       new Event(TOKEN_UPDATED_EVENT)
     );
+    notifyFudeLocalDataChanged(TOKEN_KEY);
+    notifyFudeLocalDataChanged(TOKEN_REWARDS_KEY);
 
     return true;
   } catch (error) {
@@ -1471,7 +1492,8 @@ export function awardGachaMaxedRarityCompensationOnce(
 // =====================================================
 
 export function awardChapterCompletionOnce(
-  chapter: number
+  chapter: number,
+  isAdmin: boolean = false
 ): ChapterRewardResult {
   const emptyResult: ChapterRewardResult = {
     xpAwarded: false,
@@ -1484,14 +1506,31 @@ export function awardChapterCompletionOnce(
   const bab = Math.floor(chapter);
   if (!Number.isFinite(bab) || bab < 1) return emptyResult;
 
-  // EXP tetap aktif. Reward Token Bab dan milestone dijeda bersama Gacha.
   initializeXp();
   const xpAwarded = awardXpOnce(`bab:${bab}`, BAB_COMPLETION_XP);
 
+  let chapterTokensAwarded = false;
+  let milestoneTokensAwarded = false;
+
+  if (!isAdmin && TOKEN_ECONOMY_ENABLED) {
+    chapterTokensAwarded = awardTokenRewardOnce(
+      `chapter:${bab}`,
+      CHAPTER_TOKEN_REWARD,
+      `Bab ${bab} selesai`
+    );
+    if (bab % 10 === 0) {
+      milestoneTokensAwarded = awardTokenRewardOnce(
+        `chapter-milestone:${bab}`,
+        CHAPTER_MILESTONE_TOKEN_BONUS,
+        `Milestone bab ${bab}`
+      );
+    }
+  }
+
   return {
     xpAwarded,
-    chapterTokensAwarded: false,
-    milestoneTokensAwarded: false,
+    chapterTokensAwarded,
+    milestoneTokensAwarded,
   };
 }
 
@@ -1597,6 +1636,8 @@ export function spendFudeTokensOnce(
     window.dispatchEvent(
       new Event(TOKEN_UPDATED_EVENT)
     );
+    notifyFudeLocalDataChanged(TOKEN_KEY);
+    notifyFudeLocalDataChanged(TOKEN_SPENDS_KEY);
 
     return true;
   } catch (error) {
@@ -1716,6 +1757,17 @@ export function awardXpOnce(
       );
 
       enqueueRankUnlocks(previousTotalXp, newTotalXp);
+      if (TOKEN_ECONOMY_ENABLED) {
+        const previousLevel = getLevelInfo(previousTotalXp).level;
+        const newLevel = getLevelInfo(newTotalXp).level;
+        for (let level = previousLevel + 1; level <= newLevel; level++) {
+          awardTokenRewardOnce(
+            `level-up:${level}`,
+            LEVEL_UP_TOKEN_REWARD,
+            `Naik ke level ${level}`
+          );
+        }
+      }
       window.dispatchEvent(new Event(XP_UPDATED_EVENT));
       notifyFudeLocalDataChanged(XP_KEY);
 
@@ -1927,6 +1979,11 @@ export function getFudeProfile(): FudeProfile {
         audioSpeed: readAudioSpeedPreference(undefined),
         activeVocabularyTrack: readVocabularyTrackPreference(undefined),
         activeIrodoriCourseId: readIrodoriCoursePreference(undefined),
+        gachaSkipAnim:
+          localStorage.getItem("fude_gacha_skip_anim") === "1",
+        gachaPullCount:
+          localStorage.getItem("fude_gacha_pull_count") === "10" ? 10 : 1,
+        readingDisplay: undefined,
       };
     }
 
@@ -2013,6 +2070,44 @@ export function getFudeProfile(): FudeProfile {
         "fude-rank-tier-ice"
       ),
       ownedGachaFrames: readOwnedGachaFrames(parsed.ownedGachaFrames),
+      gachaSkipAnim:
+        typeof parsed.gachaSkipAnim === "boolean"
+          ? parsed.gachaSkipAnim
+          : localStorage.getItem("fude_gacha_skip_anim") === "1",
+      gachaPullCount:
+        parsed.gachaPullCount === 10 || parsed.gachaPullCount === 1
+          ? parsed.gachaPullCount
+          : localStorage.getItem("fude_gacha_pull_count") === "10"
+            ? 10
+            : 1,
+      readingDisplay:
+        parsed.readingDisplay && typeof parsed.readingDisplay === "object"
+          ? {
+              furigana: typeof parsed.readingDisplay.furigana === "boolean" ? parsed.readingDisplay.furigana : true,
+              kana: typeof parsed.readingDisplay.kana === "boolean" ? parsed.readingDisplay.kana : false,
+              romaji: typeof parsed.readingDisplay.romaji === "boolean" ? parsed.readingDisplay.romaji : true,
+              translation: typeof parsed.readingDisplay.translation === "boolean" ? parsed.readingDisplay.translation : true,
+            }
+          : (() => {
+              try {
+                const raw = localStorage.getItem("fude-reading-display-v1");
+                if (!raw) return undefined;
+                const saved = JSON.parse(raw) as Partial<{
+                  furigana: boolean;
+                  kana: boolean;
+                  romaji: boolean;
+                  translation: boolean;
+                }>;
+                return {
+                  furigana: typeof saved.furigana === "boolean" ? saved.furigana : true,
+                  kana: typeof saved.kana === "boolean" ? saved.kana : false,
+                  romaji: typeof saved.romaji === "boolean" ? saved.romaji : true,
+                  translation: typeof saved.translation === "boolean" ? saved.translation : true,
+                };
+              } catch {
+                return undefined;
+              }
+            })(),
     };
   } catch {
     return DEFAULT_PROFILE;

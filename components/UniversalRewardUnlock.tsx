@@ -241,10 +241,17 @@ export default function UniversalRewardUnlock() {
 
 
   return (
-    <div
+          <div
       key={active.id}
-      className="ru-backdrop fixed inset-0 z-[260] flex items-center justify-center overflow-x-hidden overflow-y-auto bg-[#0D0E16]/82 px-4 py-6 backdrop-blur-lg sm:py-8"
+      className="ru-backdrop fixed inset-0 z-[260] flex cursor-pointer items-center justify-center overflow-x-hidden overflow-y-auto bg-[#0D0E16]/82 px-4 py-6 backdrop-blur-lg sm:py-8"
       role="dialog"
+      onClick={() => {
+        if (!ready) {
+          setReady(true);
+          return;
+        }
+        close();
+      }}
       aria-modal="true"
       aria-labelledby="rank-unlock-title"
       aria-describedby="rank-unlock-description"
@@ -345,14 +352,6 @@ export default function UniversalRewardUnlock() {
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={close}
-          disabled={!ready}
-          className="ru-button rounded-full border border-[#D6B66F]/65 bg-gradient-to-b from-[#9E7B3B] to-[#63491F] px-8 font-black tracking-[0.22em] text-[#FFF8E8] shadow-[0_0_28px_rgba(202,164,91,0.26)] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5D88E] disabled:cursor-wait disabled:opacity-0"
-        >
-          LANJUTKAN
-        </button>
 
         {queue.length > 1 && (
           <p className="ru-queue tracking-[0.12em] text-white/45">

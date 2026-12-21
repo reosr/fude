@@ -96,66 +96,23 @@ export type GachaOperationResult =
         | "max-evolution";
     };
 
-const BASE_RATES: Record<string, Record<GachaRarity, number>> = {
-  N5: {
-    common: 65,
-    uncommon: 25,
-    rare: 8,
-    epic: 1.7,
-    mythic: 0.28,
-    legendary: 0.02,
-  },
-  N4: {
-    common: 62,
-    uncommon: 25,
-    rare: 9.5,
-    epic: 2.8,
-    mythic: 0.65,
-    legendary: 0.05,
-  },
-  N3: {
-    common: 58,
-    uncommon: 25,
-    rare: 11,
-    epic: 4.2,
-    mythic: 1.5,
-    legendary: 0.3,
-  },
-  N2: {
-    common: 54,
-    uncommon: 24,
-    rare: 13,
-    epic: 5.8,
-    mythic: 2.5,
-    legendary: 0.7,
-  },
-  N1: {
-    common: 50,
-    uncommon: 23,
-    rare: 14,
-    epic: 7,
-    mythic: 4,
-    legendary: 2,
-  },
+const GLOBAL_RATES: Record<GachaRarity, number> = {
+  common: 57.1,
+  uncommon: 24,
+  rare: 13,
+  epic: 4,
+  mythic: 1.3,
+  legendary: 0.6,
 };
 
 export function getGachaRates(
-  level?: string
+  _level?: string
 ): Record<GachaRarity, number> {
-  const completedLevels = getCompletedJlptLevels();
-  const highestCompleted = [...completedLevels]
-    .reverse()
-    .find((item) => item === "N1" || item === "N2" || item === "N3" || item === "N4" || item === "N5");
-  const selected = level && Object.prototype.hasOwnProperty.call(BASE_RATES, level)
-    ? level
-    : highestCompleted ?? "N5";
-
-  return { ...BASE_RATES[selected] };
+  return { ...GLOBAL_RATES };
 }
 
 export function getGachaRateLevel(): string {
-  const completed = getCompletedJlptLevels();
-  return [...completed].reverse()[0] ?? "N5";
+  return "Global";
 }
 
 function canonicalBadgeId(id: string): string {

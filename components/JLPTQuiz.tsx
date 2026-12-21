@@ -140,15 +140,15 @@ const EXAM_BLOCK_ORDER: ExamBlockId[] = ["vocab", "grammar-reading", "listening"
 const EXAM_BLOCK_CONFIG = {
   vocab: {
     label: "Sesi 1 · Kosakata",
-    minutes: { N5: 20, N4: 25 },
+    minutes: { N5: 20, N4: 25, N3: 30 },
   },
   "grammar-reading": {
     label: "Sesi 2 · Tata Bahasa + Membaca",
-    minutes: { N5: 40, N4: 55 },
+    minutes: { N5: 40, N4: 55, N3: 70 },
   },
   listening: {
     label: "Sesi 3 · Mendengar",
-    minutes: { N5: 30, N4: 35 },
+    minutes: { N5: 30, N4: 35, N3: 40 },
   },
 } as const;
 
@@ -372,13 +372,13 @@ export default function JLPTQuiz({
   const setOptionIndexMigrations = jlptOptionIndexMigrationsBySet[testSet.id];
   const isLoaded = loadedStorageKey === storageKey;
   const currentLevel = (level || getJlptLevel(testSet)).toUpperCase();
-  const isTimedExam = currentLevel === "N5" || currentLevel === "N4";
+  const isTimedExam = currentLevel === "N5" || currentLevel === "N4" || currentLevel === "N3";
   // Timer dan batas perpindahan sesi aktif untuk N5/N4 di semua lingkungan,
   // termasuk development lokal, supaya tampilan sama dengan produksi.
   const isTimerEnabled = isTimedExam;
   const activeExamBlock = getExamBlockId(activeSection);
   const activeExamMinutes = isTimedExam
-    ? EXAM_BLOCK_CONFIG[activeExamBlock].minutes[currentLevel as "N5" | "N4"]
+    ? EXAM_BLOCK_CONFIG[activeExamBlock].minutes[currentLevel as "N5" | "N4" | "N3"]
     : 0;
   const isActiveBlockExpired = isTimerEnabled && expiredExamBlocks.includes(activeExamBlock);
   const activeExamBlockOrder = EXAM_BLOCK_ORDER.indexOf(activeExamBlock);
@@ -710,42 +710,18 @@ export default function JLPTQuiz({
   useEffect(() => {
     if (!isLoaded || !isTimerEnabled || isFinished || isPerfect) return;
 
-    if (expiredExamBlocks.includes(activeExamBlock)) return;
+    const deadline = examDeadlines[activeExamBlock];
 
-    let deadline = examDeadlines[activeExamBlock];
-    let needsDeadlineState = false;
-
+    // Timer baru berjalan setelah jawaban pertama pada sesi ini dikirim.
     if (!deadline) {
-      deadline = Date.now() + activeExamMinutes * 60_000;
-      const updatedDeadlines = {
-        ...examDeadlines,
-        [activeExamBlock]: deadline,
-      };
-      needsDeadlineState = true;
-
-      try {
-        const saved = localStorage.getItem(storageKey);
-        const parsed: SavedQuizResult = saved ? JSON.parse(saved) : {};
-        persistQuizResult(storageKey, {
-          ...parsed,
-          examDeadlines: updatedDeadlines,
-          expiredExamBlocks,
-        });
-      } catch (error) {
-        console.error("Gagal menyimpan waktu sesi JLPT:", error);
-      }
+      setRemainingSeconds(null);
+      return;
     }
 
-    const updateTimer = () => {
-      if (needsDeadlineState) {
-        needsDeadlineState = false;
-        setExamDeadlines({
-          ...examDeadlines,
-          [activeExamBlock]: deadline!,
-        });
-      }
+    if (expiredExamBlocks.includes(activeExamBlock)) return;
 
-      const secondsLeft = Math.max(0, Math.ceil((deadline! - Date.now()) / 1000));
+    const updateTimer = () => {
+      const secondsLeft = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
       setRemainingSeconds(secondsLeft);
 
       if (secondsLeft === 0 && !expiredExamBlocks.includes(activeExamBlock)) {
@@ -766,10 +742,10 @@ export default function JLPTQuiz({
         } catch (error) {
           console.error("Gagal menyimpan akhir waktu sesi JLPT:", error);
         }
-
       }
     };
 
+    updateTimer();
     const intervalId = window.setInterval(updateTimer, 1000);
 
     return () => window.clearInterval(intervalId);
@@ -789,7 +765,7 @@ export default function JLPTQuiz({
   // RESET / ULANGI UJIAN
   // ==========================================
   const handleReset = () => {
-    // Set sempurna tidak boleh diulang.
+    // Set sempurna tidak boleh diulang agar status Perfect tetap terjaga.
     if (isPerfect) return;
 
     let previouslyCompleted = completedOnce;
@@ -915,6 +891,33 @@ export default function JLPTQuiz({
   ]);
 
   const handleAnswer = (optIndex: number) => {
+  // Mulai timer sesi saat jawaban pertama dikirim.
+  if (
+    isTimerEnabled &&
+    !isFinished &&
+    !isPerfect &&
+    !isActiveBlockExpired &&
+    !examDeadlines[activeExamBlock]
+  ) {
+    const deadline = Date.now() + activeExamMinutes * 60_000;
+    const updatedDeadlines = {
+      ...examDeadlines,
+      [activeExamBlock]: deadline,
+    };
+    setExamDeadlines(updatedDeadlines);
+    try {
+      const saved = localStorage.getItem(storageKey);
+      const parsed: SavedQuizResult = saved ? JSON.parse(saved) : {};
+      persistQuizResult(storageKey, {
+        ...parsed,
+        examDeadlines: updatedDeadlines,
+        expiredExamBlocks,
+      });
+    } catch (error) {
+      console.error("Gagal menyimpan waktu sesi JLPT:", error);
+    }
+  }
+
   if (isFinished || isPerfect || isActiveBlockExpired) return;
   if (currentQ?.audioUrl && audioUnavailableUrl === currentQ.audioUrl) return;
   if (
@@ -1613,12 +1616,12 @@ export default function JLPTQuiz({
               </div>
 
               {isTimerEnabled && (
-                <div className={`jlpt-timer inline-flex shrink-0 items-center gap-1 rounded-lg px-2 py-2 text-[11px] font-black tabular-nums ${
+                <div className={`jlpt-timer inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-[12px] font-black tabular-nums shadow-sm ${
                   isActiveBlockExpired
                     ? "jlpt-timer--expired bg-red-500/15 text-red-300"
                     : remainingSeconds !== null && remainingSeconds <= 60
                       ? "jlpt-timer--warn"
-                      : "bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
+                      : "bg-[rgb(var(--fp-gold)/0.18)] text-[rgb(var(--fp-gold-bright))] ring-1 ring-[rgb(var(--fp-gold)/0.35)]"
                 }`}>
                   <Clock3 size={13} />
                   {isActiveBlockExpired
@@ -1627,6 +1630,19 @@ export default function JLPTQuiz({
                       ? "--:--"
                       : formatExamTime(remainingSeconds)}
                 </div>
+              )}
+
+              {!isFinished && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (window.confirm("Ulangi ujian dari awal? Progres saat ini akan dihapus.")) handleReset();
+                  }}
+                  className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[rgb(var(--fp-gold-dark))] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-text))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
+                  aria-label="Ulangi ujian dari awal"
+                >
+                  <RotateCcw size={15} />
+                </button>
               )}
 
               <button
@@ -1801,22 +1817,34 @@ export default function JLPTQuiz({
               <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
                 {activeExamBlock === "grammar-reading"
                   ? "Tata bahasa dan membaca memakai satu alokasi waktu gabungan."
-                  : "Waktu sesi mulai berjalan saat bagian ini pertama kali dibuka."}
+                  : "Waktu sesi mulai berjalan saat jawaban pertama dikirim."}
               </p>
             </div>
-            <span className={`jlpt-timer rounded-lg px-3 py-2 text-sm font-black tabular-nums ${
+            <span className={`jlpt-timer rounded-full px-4 py-2 text-sm font-black tabular-nums shadow-sm ${
               isActiveBlockExpired
-                ? "jlpt-timer--expired bg-red-500/10 text-red-300"
+                ? "jlpt-timer--expired bg-red-500/15 text-red-300 ring-1 ring-red-400/40"
                 : remainingSeconds !== null && remainingSeconds <= 60
                   ? "jlpt-timer--warn"
-                  : "bg-[rgb(var(--fp-gold)/0.15)] text-[rgb(var(--fp-gold-bright))]"
+                  : "bg-[rgb(var(--fp-gold)/0.18)] text-[rgb(var(--fp-gold-bright))] ring-1 ring-[rgb(var(--fp-gold)/0.35)]"
             }`}>
               {isActiveBlockExpired
                 ? "WAKTU HABIS"
                 : remainingSeconds === null
-                  ? "Menyiapkan timer..."
+                  ? "Timer mulai saat jawaban pertama"
                   : `Sisa waktu ${formatExamTime(remainingSeconds)}`}
             </span>
+            {!isFinished && (
+              <button
+                type="button"
+                onClick={() => {
+                  if (window.confirm("Ulangi ujian dari awal? Progres saat ini akan dihapus.")) handleReset();
+                }}
+                className="inline-flex items-center gap-1.5 rounded-full border border-[rgb(var(--fp-gold-dark))] bg-[rgb(var(--fp-card-raised))] px-3 py-2 text-xs font-bold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-accent))] hover:bg-[rgb(var(--fp-track))]"
+              >
+                <RotateCcw size={13} />
+                Ulangi
+              </button>
+            )}
           </div>
         )}
 
@@ -2230,6 +2258,18 @@ export default function JLPTQuiz({
             )}
 
             <div className="mt-auto hidden pt-6 border-t border-[rgb(var(--fp-line)/0.3)] flex-col gap-3 sm:flex-row md:flex">
+              {!isFinished && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (window.confirm("Ulangi ujian dari awal? Progres saat ini akan dihapus.")) handleReset();
+                  }}
+                  className="flex items-center justify-center gap-2 rounded-xl border border-[rgb(var(--fp-gold-dark))] bg-[rgb(var(--fp-card-raised))] px-5 py-4 font-bold text-[rgb(var(--fp-text))] transition-colors hover:border-[rgb(var(--fp-accent))] hover:bg-[rgb(var(--fp-track))] sm:min-w-[150px]"
+                >
+                  <RotateCcw size={18} />
+                  Ulangi
+                </button>
+              )}
               <button
                 type="button"
                 onClick={previousQuestion}

@@ -24,6 +24,9 @@ export interface MergedFudeData {
   xpBase: number;
   xpEvents: FudeXpEvent[];
   xpRewards: string[];
+  tokenBalance: number;
+  tokenRewards: string[];
+  tokenSpends: string[];
   memorizedKanji: string[];
   jlptResults: LocalJlptResult[];
   irodoriProgress: IrodoriProgress;
@@ -265,6 +268,26 @@ function mergeProfile(
         ? (cloud.rankTierChoiceIce as "auto" | number)
         : (local.rankTierChoiceIce ?? local.rankTierChoice ?? "auto"),
     ownedGachaFrames,
+    gachaSkipAnim:
+      typeof cloud.gachaSkipAnim === "boolean"
+        ? cloud.gachaSkipAnim
+        : (local.gachaSkipAnim ?? false),
+    gachaPullCount:
+      cloud.gachaPullCount === 10 || cloud.gachaPullCount === 1
+        ? cloud.gachaPullCount
+        : (local.gachaPullCount ?? 1),
+    readingDisplay:
+      cloud.readingDisplay && typeof cloud.readingDisplay === "object"
+        ? (() => {
+            const value = cloud.readingDisplay as Record<string, unknown>;
+            return {
+              furigana: typeof value.furigana === "boolean" ? value.furigana : true,
+              kana: typeof value.kana === "boolean" ? value.kana : false,
+              romaji: typeof value.romaji === "boolean" ? value.romaji : true,
+              translation: typeof value.translation === "boolean" ? value.translation : true,
+            };
+          })()
+        : (local.readingDisplay ?? undefined),
   };
 
   if (preferCloud) {
@@ -297,6 +320,9 @@ function mergeProfile(
     rankTierChoiceCyber: local.rankTierChoiceCyber ?? local.rankTierChoice ?? "auto",
     rankTierChoiceIce: local.rankTierChoiceIce ?? local.rankTierChoice ?? "auto",
     ownedGachaFrames,
+    gachaSkipAnim: local.gachaSkipAnim ?? false,
+    gachaPullCount: local.gachaPullCount ?? 1,
+    readingDisplay: local.readingDisplay,
   };
 
   if (sameJson(localProfile, cloudProfile)) {
@@ -533,6 +559,27 @@ export function mergeFudeData(
         cloudProgress?.xp_rewards ?? []
       );
 
+  const tokenRewards = preferCloud
+    ? [...(cloudProgress?.token_rewards ?? [])]
+    : mergeUnique(
+        local.tokenRewards,
+        cloudProgress?.token_rewards ?? []
+      );
+
+  const tokenSpends = preferCloud
+    ? [...(cloudProgress?.token_spends ?? [])]
+    : mergeUnique(
+        local.tokenSpends,
+        cloudProgress?.token_spends ?? []
+      );
+
+  const tokenBalance = preferCloud
+    ? safeNumber(cloudProgress?.token_balance, 0)
+    : Math.max(
+        local.tokenBalance,
+        safeNumber(cloudProgress?.token_balance, 0)
+      );
+
   // Penggabungan union tidak bisa menghapus: item yang baru dibuang dari
   // Daftar Hafalan masih ada di cloud, lalu ikut tergabung lagi dan terkirim
   // ulang. Jadi kalau perangkat ini punya perubahan hafalan yang belum
@@ -766,6 +813,9 @@ export function mergeFudeData(
     xpBase,
     xpEvents,
     xpRewards,
+    tokenBalance,
+    tokenRewards,
+    tokenSpends,
     memorizedKanji,
     jlptResults,
     irodoriProgress: mergeIrodoriProgress(

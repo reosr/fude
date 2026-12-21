@@ -82,6 +82,9 @@ export async function writeCloudFudeData(
     rankTierChoiceCyber: data.profile.rankTierChoiceCyber ?? "auto",
     rankTierChoiceIce: data.profile.rankTierChoiceIce ?? "auto",
     ownedGachaFrames: data.profile.ownedGachaFrames ?? [],
+    gachaSkipAnim: data.profile.gachaSkipAnim ?? false,
+    gachaPullCount: data.profile.gachaPullCount ?? 1,
+    readingDisplay: data.profile.readingDisplay ?? null,
   };
 
   if (!cloud.profile) {
@@ -129,7 +132,10 @@ export async function writeCloudFudeData(
     Number(progress.xp_base) !== data.xpBase ||
     !sameJson(progress.xp_events, data.xpEvents) ||
     !sameJson(progress.xp_rewards, data.xpRewards) ||
-    !sameJson(progress.memorized_kanji, data.memorizedKanji);
+    !sameJson(progress.memorized_kanji, data.memorizedKanji) ||
+    Number(progress.token_balance) !== data.tokenBalance ||
+    !sameJson(progress.token_rewards, data.tokenRewards) ||
+    !sameJson(progress.token_spends, data.tokenSpends);
 
   if (!progress) {
     const result = await supabase
@@ -142,6 +148,9 @@ export async function writeCloudFudeData(
         xp_events: data.xpEvents,
         xp_rewards: data.xpRewards,
         memorized_kanji: data.memorizedKanji,
+        token_balance: data.tokenBalance,
+        token_rewards: data.tokenRewards,
+        token_spends: data.tokenSpends,
         updated_at: now,
       });
 
@@ -158,6 +167,9 @@ export async function writeCloudFudeData(
         xp_events: data.xpEvents,
         xp_rewards: data.xpRewards,
         memorized_kanji: data.memorizedKanji,
+        token_balance: data.tokenBalance,
+        token_rewards: data.tokenRewards,
+        token_spends: data.tokenSpends,
         updated_at: now,
       })
       .eq("user_id", user.id)

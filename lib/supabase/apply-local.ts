@@ -5,6 +5,10 @@ import {
   XP_BASE_KEY,
   XP_EVENTS_KEY,
   XP_UPDATED_EVENT,
+  TOKEN_KEY,
+  TOKEN_REWARDS_KEY,
+  TOKEN_SPENDS_KEY,
+  TOKEN_UPDATED_EVENT,
 } from "../gamification";
 
 import { applyCloudData } from "./events";
@@ -36,6 +40,9 @@ export function applyMergedDataToLocal(
 writes.set(XP_BASE_KEY, String(data.xpBase));
 writes.set(XP_EVENTS_KEY, JSON.stringify(data.xpEvents));
 writes.set(XP_REWARDS_KEY, JSON.stringify(data.xpRewards));
+  writes.set(TOKEN_KEY, String(data.tokenBalance));
+  writes.set(TOKEN_REWARDS_KEY, JSON.stringify(data.tokenRewards));
+  writes.set(TOKEN_SPENDS_KEY, JSON.stringify(data.tokenSpends));
   writes.set(MEMORIZED_KEY, JSON.stringify(data.memorizedKanji));
   writes.set(
     IRODORI_PROGRESS_STORAGE_KEY,
@@ -119,4 +126,5 @@ writes.set(XP_REWARDS_KEY, JSON.stringify(data.xpRewards));
   window.dispatchEvent(new Event(IRODORI_PROGRESS_UPDATED_EVENT));
   window.dispatchEvent(new Event(STUDY_PROGRESS_UPDATED_EVENT));
   window.dispatchEvent(new Event(GACHA_UPDATED_EVENT));
+  window.dispatchEvent(new Event(TOKEN_UPDATED_EVENT));
 }
