@@ -220,7 +220,7 @@ async function performSync(
   // Harus sebelum writeCloudFudeData, karena trigger DB menimpa field XP/token
   // dari server economy. Kirim snapshot lokal (ledger guest) sebagai sumber.
   try {
-    const migRes = await fetch("/api/economy/migrate", {
+    await fetch("/api/economy/migrate", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -230,8 +230,6 @@ async function performSync(
         tokenRewards: local.tokenRewards,
       }),
     });
-    const migData = await migRes.json().catch(() => null);
-    console.log("MIGRATE response:", migRes.status, JSON.stringify(migData));
   } catch (error) {
     console.error("Gagal memigrasikan ekonomi guest:", error);
   }

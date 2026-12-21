@@ -6,7 +6,7 @@ import { getLocalFudeSnapshot } from "@/lib/supabase/sync";
 
 export default function TestLogin() {
   const [status, setStatus] = useState("");
-  const [email, setEmail] = useState("test-migrate-13@example.com");
+  const [email, setEmail] = useState("test-migrate-14@example.com");
   const [password, setPassword] = useState("TestPass123!");
   async function login() {
     const supabase = createClient();
