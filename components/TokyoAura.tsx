@@ -4,23 +4,22 @@ import { useEffect, useRef } from "react";
 import { getRenderScale } from "@/lib/device-tier";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 
-/** TOKYO NEON: papan neon, Tokyo Tower, gedung, hujan, ticker LED, shinkansen, koi, hanabi. */
 type Props = {
   colors: [string, string, string];
   strength: number;
-  /** 0..1 (tier / 13). */
+  /** 0..1 (tier / 13). Lapisan baru terbuka di tier 5, 8, 11. */
   grade: number;
   speed?: number;
   prism?: boolean;
   compact?: boolean;
 };
 
-const PERIOD = 5;
-const CUT = 0.5;
-const SIGNS = ["ラーメン", "電脳東京", "居酒屋", "新宿"];
+const PERIOD = 6; // detik per siklus tebasan
+const CUT = 0.8; // saat tebasan dalam siklus
+const KANJI = "電脳侍刃零龍桜雷神影魂夜光鬼斬閃";
 
 const VS = `#version 300 es
-void main(){ vec2 p = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2); gl_Position = vec4(p * 2. - 1., 0., 1.); }`;
+void main(){ vec2 p = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2); gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0); }`;
 
 const SCENE = `#version 300 es
 precision highp float;
@@ -28,7 +27,7 @@ out vec4 o;
 uniform vec3 c1, c2, c3;
 uniform float t, power, tier, lite, size;
 uniform sampler2D atlas;
-#define PI 3.14159265
+float hit;
 #define TAU 6.2831853
 
 float hash(vec2 p){ vec3 q = fract(vec3(p.xyx) * .1031); q += dot(q, q.yzx + 33.33); return fract((q.x + q.y) * q.z); }
@@ -36,163 +35,135 @@ float noise(vec2 p){
   vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);
   return mix(mix(hash(i), hash(i + vec2(1, 0)), f.x), mix(hash(i + vec2(0, 1)), hash(i + 1.), f.x), f.y);
 }
-float fbm(vec2 p){ return .57 * noise(p) + .29 * noise(p * 2.1 + 5.) + .14 * noise(p * 4.3 + 9.); }
-float ln(float d, float w){ return exp(-d * d / (w * w)); }
-float box(vec2 p, vec2 b){ vec2 d = abs(p) - b; return length(max(d, 0.)) + min(max(d.x, d.y), 0.); }
+float fbm(vec2 p){ float s = 0., a = .5; for (int i = 0; i < 4; i++) { s += a * noise(p); p = p * 2.02 + 7.3; a *= .5; } return s; }
+float line(float d, float w){ return exp(-d * d / (w * w)); }
 mat2 rot(float a){ return mat2(cos(a), sin(a), -sin(a), cos(a)); }
+
+// Naga mecha 3D: rantai bola berperspektif dengan uji kedalaman, plus kepala bertanduk.
+void dragon(vec2 q, float phase, float dirS, float R, float sc, vec3 ca, vec3 cb, inout vec3 col, inout float cover, inout float zbuf){
+  float face = length(q);
+  vec2 hp = vec2(0), prevp = vec2(0); float hz = 0., hk = 1., glow = 0.;
+  for (int i = 0; i < 60; i++) {
+    float s = float(i) / 59.;
+    float th = dirS * (t * 1.15 - s * 4.4) + phase;
+    vec3 P = vec3(cos(th) * R, sin(th) * R * .46 * dirS - .22 + .13 * sin(th * 3. - t * 4.) * (.3 + s), sin(th));
+    float k = 1. / (1. - P.z * .2);
+    vec2 c = P.xy * k;
+    if (i == 0) { hp = c; hz = P.z; hk = k; }
+    if (i == 2) prevp = c;
+    float rad = mix(.135, .012, s) * k * sc;
+    vec2 d = q - c; float l = length(d);
+    bool vis = P.z > 0. || face > 1.;
+    if (!vis) continue;
+    glow += exp(-max(l - rad, 0.) * 22.) * .016 * (1. - s);
+    // sirip punggung menyala
+    float fin = line(l - rad * 1.55, .008) * step(.5, fract(float(i) * .5)) * step(0., d.y);
+    col += cb * fin * .8;
+    if (l < rad && P.z > zbuf) {
+      zbuf = P.z;
+      float nz = sqrt(1. - l * l / (rad * rad));
+      float rim = pow(1. - nz, 1.6);
+      float plate = line(fract(s * 22. - l / rad * .45) - .5, .09);
+      float pulse = pow(fract(s * 2. - t * 1.5), 6.);
+      vec3 body = vec3(.015, .02, .07) + ca * (.12 * nz) + mix(ca, cb, s) * (rim * 1.7 + plate * (.25 + 1.6 * pulse)) + vec3(1) * pow(max(dot(vec3(d / rad, nz), normalize(vec3(-.5, .7, .6))), 0.), 18.) * .7;
+      col = body * (.65 + .35 * k);
+      cover = 1.;
+    }
+  }
+  col += ca * glow;
+  if ((hz <= 0. && face <= 1.) || hz + .2 < zbuf) return;
+  vec2 f = normalize(hp - prevp), n = vec2(-f.y, f.x);
+  vec2 d = (q - hp) / (hk * sc);
+  float u = dot(d, f), w = dot(d, n), aw = abs(w);
+  // moncong dengan rahang menganga
+  float gape = .035 + .03 * sin(t * 5.) + .05 * hit;
+  float jaw = max(max(-u - .1, u - .34), max(aw - (.17 - u * .36), (u - .06) * gape * 5. - aw));
+  if (jaw < 0.) { col = vec3(.02, .02, .08) + ca * line(jaw, .014) * 1.8 + cb * step(.6, fract(u * 16. - aw * 9.)) * .22; cover = 1.; zbuf = hz; }
+  // tanduk, surai, kumis
+  float back = -u;
+  if (back > 0. && back < .42) col += mix(c3, vec3(1), .4) * line(aw - .08 - back * back * 1.1, .013 * (1. - back * 2.)) * 1.5;
+  if (back > 0. && back < .3) col += cb * line(fract(aw * 18. - back * 7. + t * 3.) - .5, .16) * step(aw, .18 - back * .3) * step(.1, aw) ;
+  if (u > -.45 && u < .24) col += mix(cb, vec3(1), .5) * line(aw - .13 - (.24 - u) * .25 - .05 * sin(u * 14. + t * 8.), .006) * .9;
+  vec2 e = vec2(u - .09, aw - .075);
+  col += vec3(1, .15, .25) * exp(-dot(e, e) * 1800.) * 3. + vec3(1) * exp(-dot(e * vec2(1, 3), e * vec2(1, 3)) * 9000.) * 2.;
+  // napas energi
+  if (u > .3) col += mix(c3, ca, u - .3) * exp(-w * w / (.003 + (u - .3) * .03)) * fbm(vec2(u * 9. - t * 14., w * 14.)) * exp(-(u - .3) * 3.) * (.5 + 3. * hit);
+}
 
 void main(){
   vec2 v = gl_FragCoord.xy / size * 2. - 1.;
   vec2 q0 = v * ${AURA_SPAN.toFixed(3)} + vec2(0., ${(AURA_LIFT * 2).toFixed(3)});
   float epic = step(4.5, tier), myth = step(7.5, tier), leg = step(10.5, tier);
-  float su = mod(t, ${PERIOD}.) - ${CUT};
-  float hit = su > 0. ? exp(-su * 4.) * epic : 0.;
-  float cyc = floor(t / ${PERIOD}.);
-  vec2 q = q0;
-  float row = floor(q.y * 12.);
-  q.x += (hash(vec2(row, floor(t * 24.))) - .5) * .55 * hit * step(.6, hash(vec2(row, cyc)));
+  float su = mod(t, 6.) - .8;
+  hit = su > 0. ? exp(-su * 3.2) : 0.;
+  float cyc = floor(t / 6.);
+
+  // Tiga tebasan beruntun yang benar-benar menggeser ruang.
+  vec2 q = q0; float blade = 0.;
+  if (epic > 0. && su > 0.) for (int i = 0; i < 3; i++) {
+    float fi = float(i), age = su - fi * .14;
+    if (age < 0.) continue;
+    float an = hash(vec2(cyc, fi)) * 3.14;
+    vec2 nr = vec2(-sin(an), cos(an));
+    float off = (hash(vec2(fi, cyc + 9.)) - .5) * 1.4;
+    float d = dot(q0, nr) - off;
+    q += vec2(cos(an), sin(an)) * sign(d) * exp(-age * 4.) * .11;
+    blade += (line(d, .006 + .025 * exp(-age * 9.)) * 2. + line(d, .09) * .4) * exp(-age * 5.);
+  }
+
   float r = length(q), a = atan(q.y, q.x);
-  float outside = smoothstep(.99, 1.04, r);
-  vec3 pink = vec3(1., .08, .55), cyan = vec3(0., .9, 1.), red = vec3(1., .1, .15), gold = vec3(1., .72, .2);
+  vec2 circ = vec2(cos(a), sin(a));
+  float outside = smoothstep(.99, 1.04, r), far = 1. - smoothstep(1.8, 2.45, r);
   vec3 col = vec3(0);
 
-  // bulan neon bergaris
-  float stripe = step(.25, fract(q.y * 8. - t * .8));
-  col += mix(pink, gold, clamp(q.y * .55 + .2, 0., 1.)) * (1. - smoothstep(1.66, 1.68, r)) * stripe * .42;
+  // Terowongan warp: panel kota neon melesat keluar (koordinat log-polar).
+  float depth = log(max(r, .2)) * 3.2 - t * (1.3 + 2.5 * hit);
+  vec2 cell = vec2(a / TAU * 24., depth * 1.6);
+  vec2 id = floor(vec2(mod(cell.x, 24.), cell.y)), fc = fract(cell) - .5;
+  float h = hash(id);
+  float box = max(abs(fc.x) - .38, abs(fc.y) - .4);
+  col += mix(c1, c2, h) * step(.62, h) * (line(box, .035) * .5 + step(box, 0.) * step(.5, fract(fc.y * 6.)) * .22);
+  col += c1 * line(fract(cell.x) - .5, .025) * pow(fract(depth * .5 + hash(vec2(id.x, 1.))), 5.) * 1.4;
+  // gerbang segi delapan (torii warp)
+  float oct = r * cos(mod(a, TAU / 8.) - TAU / 16.);
+  float gate = fract(log(max(oct, .2)) * 2.6 - t * .7);
+  col += mix(vec3(1, .1, .3), c2, .3) * (line(gate - .5, .025) + line(gate - .57, .01)) * .8;
+  col *= smoothstep(1.02, 1.5, r);
 
-  // Tokyo Tower
-  vec2 p = q - vec2(-.95, .2);
-  if (p.y > -.2 && p.y < 2.) {
-    float k = clamp((2. - p.y) / 2.2, 0., 1.);
-    float w = .02 + .42 * k * k;
-    float d = abs(p.x) - w;
-    float lattice = max(ln(fract((p.y + p.x * 1.4) * 9.) - .5, .09), ln(fract((p.y - p.x * 1.4) * 9.) - .5, .09));
-    col += mix(red, gold, step(.75, fract(p.y * 2. - t))) * (ln(d, .016) + step(d, 0.) * lattice * .7 + ln(p.y - .75, .025) * step(d, .08) + ln(p.y - 1.35, .02) * step(d, .06));
-  }
+  // Asap tinta holografik (domain warp berlapis).
+  vec2 w1 = vec2(fbm(q * 1.7 + t * .3), fbm(q * 1.7 - t * .25 + 4.));
+  float ink = fbm(q * 2.2 + w1 * 3.5 - vec2(0, t * .9));
+  vec3 holo = mix(c1, c2, smoothstep(.3, .7, w1.x)) + c3 * pow(w1.y, 4.) * 2.;
+  col += holo * (pow(ink, 3.) * 2.4 + line(fract(ink * 7.) - .5, .08) * .28) * exp(-(r - 1.) * 2.2);
+  col += mix(c1, vec3(1), .5) * line(r - 1.025, .018) * 1.3;
 
-  // gedung kota dengan jendela menyala
-  float bx = floor(q.x * 5.5);
-  float top = -1.45 + hash(vec2(bx, 4.)) * .85 + .25 * smoothstep(.6, 1.8, abs(q.x));
-  if (q.y < top && q.y > -2.2 && outside > .5) {
-    vec2 w = vec2(q.x * 27.5, q.y * 17.);
-    float lit = step(.55, hash(floor(w) + floor(t * .7 + hash(floor(w)) * 9.)));
-    float win = step(.25, fract(w.x)) * step(.4, fract(w.y));
-    col = vec3(.015, .02, .09) + mix(cyan, pink, step(.6, hash(vec2(bx, 9.)))) * win * lit * .85;
-  }
-  col += cyan * ln(q.y - top, .012) * step(abs(fract(q.x * 5.5) - .5), .46);
-
-  // hujan neon miring
-  vec2 rp = vec2((q.x + q.y * .18) * 17., q.y * 1.6 + t * 4.);
-  rp.y += hash(vec2(floor(rp.x), 1.)) * 7.;
-  col += mix(cyan, vec3(1), .3) * ln(fract(rp.x) - .5, .09) * pow(fract(rp.y), 6.) * step(.5, hash(floor(rp))) * .7;
-  col *= outside * (1. - smoothstep(2., 2.45, r));
-
-  // ticker LED melingkar
-  float band = (r - 1.09) / .22;
-  if (band > 0. && band < 1.) {
-    float u = fract(-a / TAU * 2. + t * .12);
-    float ch = textureLod(atlas, vec2(.5 + u * .5, (1. - band) * .125), 0.).a;
-    float dots = .65 + .35 * step(.25, fract(band * 14.));
-    col = vec3(.03, .0, .08) + mix(cyan, vec3(1), .25) * ch * dots * 1.4;
-  }
-  col += pink * (ln(r - 1.09, .012) + ln(r - 1.31, .012)) * 1.3;
-  col += vec3(1) * ln(r - 1.035, .014) * (.5 + pow(.5 + .5 * cos(a - t * 4.), 20.));
-
-  // papan neon vertikal
-  for (int i = 0; i < 4; i++) {
-    float fi = float(i);
-    if (i > 1 && epic < .5) break;
-    float side = mod(fi, 2.) * 2. - 1.;
-    vec2 c = i < 2 ? vec2(side * 1.72, .42) : vec2(side * 1.38, -.95);
-    c.y += .04 * sin(t * 2. + fi * 2.);
-    vec2 hs = i < 2 ? vec2(.24, .96) : vec2(.16, .64);
-    vec2 d = q - c;
-    float sd = box(d, hs);
-    vec3 sc = i == 0 ? pink : (i == 1 ? cyan : (i == 2 ? gold : red));
-    float on = .35 + .65 * step(.07, hash(vec2(floor(t * 11.), fi)));
-    if (sd < 0.) {
-      vec2 uv = d / (2. * hs) + .5;
-      float ch = textureLod(atlas, vec2((fi + uv.x) * .125, 1. - uv.y), 0.).a;
-      col = vec3(.02, .01, .07) + sc * .12 + mix(sc, vec3(1), .55) * ch * 1.6 * on;
+  // Kanji raksasa menghantam (mythic+).
+  if (myth > 0. && su > 0.) {
+    vec2 uv = q / (3.4 + .8 * exp(-su * 14.)) + .5;
+    if (uv.x > 0. && uv.x < 1. && uv.y > 0. && uv.y < 1.) {
+      float k = leg > 0. ? 5. : 13.;
+      vec2 at = (vec2(mod(k, 4.), floor(k / 4.)) + vec2(uv.x, 1. - uv.y)) / 4.;
+      col += mix(c3, vec3(1), .3) * textureLod(atlas, at, 0.).a * exp(-su * 1.6) * (.5 + .5 * step(.35, fract(uv.y * 40. - t * 6.)));
     }
-    col += sc * (ln(sd, .018) * 1.5 + exp(-max(sd, 0.) * 11.) * .25 * step(0., sd)) * on;
   }
+  col *= outside * far;
 
-  // torii neon
-  if (epic > .5) {
-    float d = box(vec2(q.x, q.y - 1.5 - .1 * q.x * q.x), vec2(1.25, .06));
-    d = min(d, box(q - vec2(0, 1.36), vec2(1.02, .035)));
-    d = min(d, box(vec2(abs(q.x) - .86, q.y - 1.12), vec2(.055, .38)));
-    d = max(d, 1.33 - r);
-    col += red * (ln(d, .016) * 1.7 + step(d, 0.) * .35 + exp(-abs(d) * 14.) * .3);
-  }
+  // Ledakan percikan saat tebasan.
+  float ray = hash(vec2(floor(a * 30.), cyc));
+  col += mix(c3, vec3(1), .5) * step(.75, ray) * line(r - 1. - su * (1. + 3. * ray), .09) * hit * epic * line(fract(a * 30.) - .5, .2) * 2.5 * outside;
+  col += c2 * line(r - 1. - su * 2.8, .03 + su * .06) * hit * 1.3 * outside;
 
-  // koi hologram berenang (mythic+)
-  if (myth > .5) for (int i = 0; i < 2; i++) {
-    float fi = float(i);
-    float th = t * .9 + fi * PI;
-    float da = mod(th - a + PI, TAU) - PI;
-    float s = da / 1.15;
-    if (s < 0. || s > 1.) continue;
-    float d = r - 1.55 - .11 * sin(s * 9. - t * 8.) * s;
-    float w = .17 * pow(sin(PI * min(s * .72 + .1, 1.)), 1.5) + .16 * smoothstep(.78, 1., s);
-    float body = 1. - smoothstep(w - .02, w, abs(d));
-    float scale = ln(fract(s * 14. + abs(d) * 8.) - .5, .18);
-    vec3 kc = i == 0 ? gold : cyan;
-    col = mix(col, kc * (.25 + .6 * scale) + vec3(1, .2, .1) * step(.55, noise(vec2(s * 7., d * 12. + fi))) * .7, body * .9);
-    col += kc * ln(abs(d) - w, .014) * 1.3 + vec3(1) * ln(length(vec2((s - .09) * 1.6, d - .06)), .025) * 2.;
-  }
+  float cover = 0., zbuf = -9.;
+  if (tier > .5) dragon(q, 0., 1., 1.45, .75 + .25 * epic + .1 * leg, c1, c2, col, cover, zbuf);
+  if (leg > 0.) dragon(q, 3.6, -1., 1.62, .85, c2, c3, col, cover, zbuf);
 
-  // lampion chochin
-  if (epic > .5) for (int i = 0; i < 2; i++) {
-    float side = float(i) * 2. - 1.;
-    vec2 d = rot(.14 * sin(t * 2.2 + side)) * (q - vec2(side * 1.45, 1.9)) + vec2(0, .34);
-    float e = length(d / vec2(.19, .25)) - 1.;
-    if (e < 0.) col = mix(red, gold, exp(-dot(d, d) * 45.)) * (.75 + .25 * step(.2, fract(d.y * 18.)));
-    col += red * exp(-max(e, 0.) * 5.) * .35 * step(0., e) + gold * ln(box(vec2(d.x, abs(d.y) - .26), vec2(.1, .025)), .012);
-  }
-
-  // shinkansen mengorbit, lewat depan foto
-  for (int i = 0; i < 2; i++) {
-    if (i == 1 && leg < .5) break;
-    float fi = float(i);
-    vec2 e = rot(i == 0 ? -.2 : .5) * (q - vec2(0, i == 0 ? -.62 : -.8));
-    vec2 s = vec2(e.x / 1.6, e.y / .48);
-    float th = atan(s.y, s.x), rad = length(s);
-    float d = (rad - 1.) * .55;
-    float front = step(s.y, 0.);
-    float vis = max(front, outside);
-    col += mix(cyan, pink, fi) * ln(d, .008) * .7 * vis;
-    float back = mod(t * (2.6 - fi * .5) * (i == 0 ? 1. : -1.) - th, TAU);
-    if (i == 1) back = mod(th + t * 2.1, TAU);
-    float len = 1.7;
-    if (back < len) {
-      float w = .085 * min(1., back * 4. + .15);
-      float body = 1. - smoothstep(w - .012, w, abs(d));
-      vec3 tc = vec3(.85, .93, 1.) * (1. - .3 * step(d, -.02));
-      tc = mix(tc, vec3(.0, .3, 1.), ln(d + .035, .014));
-      tc = mix(tc, gold, step(abs(d - .015), .022) * step(.35, fract(back * 13.)) * step(.2, back));
-      col = mix(col, tc, body * vis);
-    }
-    col += vec3(1) * exp(-back * 14.) * ln(d, .08) * vis + mix(cyan, pink, fi) * step(len, back) * exp(-(back - len) * 2.5) * ln(d, .05) * vis;
-  }
-
-  // hanabi (legendary)
-  if (leg > .5) for (int i = 0; i < 3; i++) {
-    float fi = float(i);
-    float cy = floor(t * .8 + fi / 3.), age = fract(t * .8 + fi / 3.);
-    vec2 c = vec2((hash(vec2(cy, fi)) - .5) * 3., .9 + hash(vec2(fi, cy)) * 1.1);
-    vec2 d = q - c + vec2(0, age * age * .25);
-    float ray = pow(abs(cos(atan(d.y, d.x) * 9.)), 12.);
-    col += (i == 0 ? pink : (i == 1 ? cyan : gold)) * ln(length(d) - .65 * sqrt(age), .09) * ray * (1. - age) * 2. * outside;
-  }
-
-  col += cyan * ln(r - 1.3 - su * 3., .04) * hit * 2. * outside;
-  float edge = 1. - smoothstep(.86, 1., max(abs(v.x), abs(v.y)));
-  col = min(col, vec3(1.3)) * edge * (.9 + .08 * power);
-  o = vec4(min(col, 1.), min(1., max(col.r, max(col.g, col.b))));
+  col += mix(c1, vec3(1), .75) * blade * (1. - smoothstep(1.7, 2.5, r));
+  float edge = 1. - smoothstep(.84, 1., max(abs(v.x), abs(v.y)));
+  col = (1. - exp(-col * 1.35 * (.65 + .3 * power))) * edge;
+  o = vec4(col, max(cover * edge, max(col.r, max(col.g, col.b))));
 }`;
 
+// Bloom dari mipmap + aberasi kromatik + selubung gelap supaya neon kontras.
 const POST = `#version 300 es
 precision highp float;
 out vec4 o;
@@ -200,21 +171,24 @@ uniform sampler2D tex;
 uniform float size, hit;
 void main(){
   vec2 uv = gl_FragCoord.xy / size, v = uv * 2. - 1.;
-  vec2 d = v * (.004 + .02 * hit);
-  vec3 s = vec3(texture(tex, uv - d).r, texture(tex, uv).g, texture(tex, uv + d).b);
+  vec2 d = v * (.003 + .016 * hit);
+  vec4 s = texture(tex, uv);
+  s.r = texture(tex, uv - d).r; s.b = texture(tex, uv + d).b;
   vec3 glow = vec3(0.);
   for (int l = 2; l <= 5; l++) {
     float px = exp2(float(l)) / size;
     for (int i = 0; i < 4; i++) {
       vec2 off = vec2(i < 2 ? -.6 : .6, i % 2 == 0 ? -.6 : .6) * px;
-      glow += textureLod(tex, uv + off, float(l)).rgb * .065;
+      glow += textureLod(tex, uv + off, float(l)).rgb * .075;
     }
   }
-  float fr = length(v * ${AURA_SPAN.toFixed(3)} + vec2(0., ${(AURA_LIFT * 2).toFixed(3)}));
   float edge = 1. - smoothstep(.75, .98, max(abs(v.x), abs(v.y)));
-  vec3 c = clamp((s + glow * (1. + hit) * (.2 + .8 * smoothstep(.75, 1.05, fr))) * edge, 0., 1.);
-  float veil = smoothstep(.98, 1.04, fr) * (1. - smoothstep(1.3, 2.2, fr)) * .68;
-  o = vec4(c, max(veil, max(c.r, max(c.g, c.b))));
+  float open = .25 + .75 * smoothstep(.75, 1.05, length(v * ${AURA_SPAN.toFixed(3)} + vec2(0., ${(AURA_LIFT * 2).toFixed(3)})));
+  vec3 c = clamp((s.rgb + glow * (1. + hit) * open) * edge, 0., 1.);
+  float fr = length(v * ${AURA_SPAN.toFixed(3)} + vec2(0., ${(AURA_LIFT * 2).toFixed(3)}));
+  float veil = smoothstep(.98, 1.04, fr) * (1. - smoothstep(1.4, 2.3, fr)) * .72;
+  float a = max(max(veil, s.a * edge), max(c.r, max(c.g, c.b)));
+  o = vec4(c, a);
 }`;
 
 type Core = {
@@ -250,22 +224,13 @@ function init(): Core | null {
     return null;
   }
   const cv = document.createElement("canvas");
-  cv.width = 1024;
-  cv.height = 512;
+  cv.width = cv.height = 512;
   const c = cv.getContext("2d")!;
+  c.font = '900 96px "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif';
   c.fillStyle = "#fff";
   c.textAlign = "center";
   c.textBaseline = "middle";
-  const font = (px: number) => `900 ${px}px "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif`;
-  // empat papan neon (tulisan vertikal), lalu satu baris teks berjalan
-  SIGNS.forEach((word, i) => {
-    const chars = Array.from(word);
-    const step = 480 / chars.length;
-    c.font = font(Math.min(104, step * 0.92));
-    chars.forEach((ch, j) => c.fillText(ch === "ー" ? "｜" : ch, i * 128 + 64, 16 + step * (j + 0.5)));
-  });
-  c.font = font(46);
-  c.fillText("東京サイバー ◆ 電脳都市 ◆", 768, 34, 500);
+  Array.from(KANJI).forEach((ch, i) => c.fillText(ch, (i % 4) * 128 + 64, Math.floor(i / 4) * 128 + 68));
   const atlas = gl.createTexture()!;
   gl.bindTexture(gl.TEXTURE_2D, atlas);
   gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, cv);
@@ -333,12 +298,8 @@ function render(size: number, rgb: number[][], t: number, power: number, tier: n
 
 const runners = new Set<(s: number) => void>();
 let raf = 0;
-let last = 0;
 function loop(now: number) {
-  if (now - last >= 15) {
-    last = now;
-    runners.forEach((run) => run(now / 1000));
-  }
+  runners.forEach((run) => run(now / 1000));
   raf = runners.size ? requestAnimationFrame(loop) : 0;
 }
 
@@ -366,12 +327,13 @@ export default function TokyoAura(props: Props) {
       const still = reduced || !!canvas.closest(".rf-still");
       clock = still ? 1.1 : (clock + Math.min(0.1, prev ? s - prev : 0) * (g.speed ?? 1) * 0.8) % 600;
       prev = s;
-      const size = Math.min(768, Math.max(16, Math.round(canvas.clientWidth * (getRenderScale() || 1))));
+      const size = Math.min(1024, Math.max(16, Math.round(canvas.clientWidth * (getRenderScale() || 1))));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       let rgb = g.colors.map((c) => c.split(",").map((n) => Number(n) / 255));
+      // prisma: rotasi kanal halus antar warna
       if (g.prism) {
         const m = 0.5 - 0.5 * Math.cos(clock * 0.5);
-        rgb = rgb.map((c, j) => c.map((x, i) => x + (rgb[(j + 1) % 3][i] - x) * m));
+        rgb = rgb.map((c) => c.map((x, i) => x + (c[(i + 1) % 3] - x) * m));
       }
       const tier = Math.round(g.grade * 13);
       root?.style.setProperty("--cp-surge", (still || tier < 5 ? 0 : cyberSurge(clock)).toFixed(3));
