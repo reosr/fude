@@ -6,31 +6,30 @@ import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 
 /**
  * Aura "KIRAMEKI" (煌) untuk sisi CYBER — cyberpunk Jepang modern yang megah & mewah.
+ * Tanpa kota: panggungnya adalah mandala krisan emas (kiku) dan naga holo (Ryujin)
+ * yang melingkari avatar, seperti upacara digital di kuil masa depan.
  *
  * Satu pipeline WebGL2 multi-pass HDR:
  *   scene (HDR) -> partikel instanced aditif -> bright-pass -> bloom 2 tingkat
  *   -> streak anamorfik -> composite (lensa holo, refraksi shockwave, glitch slice,
- *      aberasi kromatik radial, zoom-blur saat BOOM, kilau emas, scanline, film grain,
- *      vignette, tone map).
+ *      aberasi kromatik radial, zoom-blur saat BOOM, star flare, kilau emas, scanline,
+ *      film grain, vignette, tone map).
  *
  * Lapisan scene (makin kaya seiring grade):
- *   - langit malam kota: kabut neon fbm, bokeh lampu kota, bintang redup
- *   - skyline Tokyo futuristik dua paralaks: menara berjendela menyala, trim neon,
- *     antena berkedip, menara lattice (kiri & kanan) dengan lampu puncak
- *   - jalur cahaya shinkansen/expressway melesat horizontal di sisi luar
- *   - panggung spotlight: berkas volumetrik emas & neon yang bergoyang megah
- *   - hujan glyph katakana/kanji vertikal di kolom luar (signage holo)
- *   - cincin kanji holo berputar (12 glyph, + 16 glyph emas di mythic+)
- *   - watermark kanji holografik raksasa sesuai tier (epic+)
- *   - cincin iris/aperture 18 bilah + cincin berputar + HUD tick & busur
- *   - kintsugi ring emas retak bercahaya + pulsa data (mythic+)
- *   - lembaran emas (kinpaku) & debu emas berkilau di zona luar
- *   - petir plasma, garis fokus, shockwave emas-neon saat BOOM
- *   - partikel: debu emas, hujan neon, laju cahaya, percikan ledakan
- *   - MEGA BOOM legendary tiap siklus genap: 5 shockwave, kilau kanji, zoom ekstrem
+ *   - latar pernis malam: kabut neon + pola asanoha heksagonal bercahaya, tanpa kota
+ *   - sinar surgawi (halo) berputar yang memanjang saat charge/BOOM
+ *   - kiku mandala: 16 kelopak emas + 12 neon + 8 emas dalam, mekar & berputar
+ *   - Ryujin: naga holo sirkuit melingkar dengan sisik, sirip dorsal, tanduk, kumis,
+ *     mata menyala, rahang menganga, dan semburan napas saat BOOM (dua naga di legendary)
+ *   - kelopak sakura holo berputar + kinpaku (lembaran emas) berkilau
+ *   - cincin kanji holo 2 lapis + watermark kanji raksasa per tier
+ *   - cincin iris aperture 18 bilah, HUD arcs, ticks, kintsugi emas
+ *   - partikel: bara emas, kelopak sakura, kilau energi mengorbit, percikan & kelopak BOOM
+ *   - ledakan kanji (5-7 glyph terbang) + star flare + shockwave + garis fokus saat BOOM
+ *   - MEGA BOOM legendary tiap siklus genap: dua naga, kanji ganda, zoom ekstrem
  *
  * OVERDRIVE (siklus 8 detik, SURGE_P): charge -> BOOM; mengirim --cp-surge (0..1)
- * ke root frame supaya ornamen DOM (.ki-react) ikut menyala.
+ * ke root frame supaya ornamen DOM (.ki-react, .ki-zoom) ikut menyala & membesar.
  */
 
 type Props = {
@@ -121,171 +120,192 @@ float glyphAt(float idx, vec2 lp, float W){
 `;
 
 const FS_FUNCS_A = `
-// ---------- Langit malam + kabut neon + bokeh lampu kota ----------
-vec3 sky(vec2 q, float T, float B){
-  vec3 col = mix(c2, c1, 0.35) * 0.025;
-  col += mix(c2, c3, 0.3) * exp(-sq((q.y + 0.95) / 0.95)) * 0.1;
-  float n1 = fbm(vec2(q.x * 0.65 + t * 0.03, q.y * 1.0 - t * 0.018));
-  float n2 = fbm(vec2(q.x * 1.35 - t * 0.045 + 7.0, q.y * 1.5 + t * 0.026));
-  float band = smoothstep(0.4, 0.78, n1) * smoothstep(0.28, 0.8, n2);
-  col += mix(c1, c2, n2) * band * (0.15 + 0.12 * B) * smoothstep(0.2, 0.9, T);
-  // bokeh lampu kota jauh
-  vec2 gp = q * 3.2 + vec2(0.0, t * 0.025);
-  vec2 id = floor(gp);
-  vec2 f = fract(gp) - 0.5;
-  float h = hash(id);
-  vec2 off = (vec2(hash(id + 3.1), hash(id + 5.7)) - 0.5) * 0.5;
-  float d = length(f - off);
-  float bokeh = (1.0 - smoothstep(0.05, 0.2, d)) * step(0.84, h);
-  vec3 bc = mix(c1, mix(c2, c3, hash(id + 9.0)), step(0.5, hash(id + 2.0)));
-  col += bc * bokeh * (0.16 + 0.1 * B) * smoothstep(0.3, 1.0, T) * (0.65 + 0.35 * sin(t * 1.2 + h * 30.0));
-  return col;
-}
-
-// ---------- Bintang redup (langit kota) ----------
-vec3 stars(vec2 q, float T){
-  vec3 L = vec3(0.0);
-  for (int i = 0; i < 2; i++) {
-    float fi = float(i);
-    vec2 p = q * (2.4 + fi * 2.1) + vec2(t * (0.01 + 0.008 * fi), -t * 0.005);
-    vec2 id = floor(p);
-    vec2 f = fract(p) - 0.5;
-    float h = hash(id + fi * 7.1);
-    vec2 off = (vec2(hash(id + 1.7), hash(id + 3.3)) - 0.5) * 0.62;
-    vec2 d = f - off;
-    float tw = 0.5 + 0.5 * sin(t * (1.1 + 2.8 * h) + h * 40.0);
-    float core = exp(-dot(d, d) * (760.0 + 600.0 * h));
-    float glint = (exp(-abs(d.x) * 120.0 - d.y * d.y * 5600.0) + exp(-abs(d.y) * 120.0 - d.x * d.x * 5600.0)) * 0.35;
-    float pick = step(0.76, h);
-    vec3 col = mix(c1, vec3(1.0), 0.5 + 0.35 * h);
-    L += col * (core + glint) * pick * tw * (0.6 + 0.35 * fi);
-  }
-  return L * smoothstep(0.25, 0.9, T);
-}
-
-// ---------- Skyline Tokyo futuristik: 2 lapis gedung + jendela menyala + neon trim ----------
-vec3 cityLayer(vec2 q, float L, float T, float B, float kM){
-  float s = 1.9 + L * 0.62;
-  float ox = L * 17.3;
-  float u = (q.x + 2.75) * s + ox;
-  float id = floor(u);
-  float fx = fract(u);
-  float h = 0.34 + 0.62 * hash(vec2(id, L * 5.3 + 1.0));
-  float baseY = -1.55 + L * 0.07;
-  float top = baseY + h + L * 0.16;
-  float inX = smoothstep(0.0, 0.05, fx) * (1.0 - smoothstep(0.95, 1.0, fx));
-  float inY = smoothstep(baseY - 0.05, baseY + 0.04, q.y) * (1.0 - smoothstep(top - 0.025, top, q.y));
-  float sil = inX * inY;
-  // jendela
-  vec2 wf = vec2(fx, (q.y - baseY) / max(top - baseY, 0.001));
-  vec2 cellW = vec2(6.0, 10.0);
-  vec2 wf2 = wf * cellW;
-  vec2 wc = floor(wf2);
-  vec2 wfr = fract(wf2);
-  float winMask = smoothstep(0.16, 0.24, wfr.x) * (1.0 - smoothstep(0.76, 0.84, wfr.x))
-                * smoothstep(0.2, 0.28, wfr.y) * (1.0 - smoothstep(0.72, 0.8, wfr.y));
-  float wh = hash(vec2(id * 13.1 + wc.x * 3.7, wc.y * 7.3 + L * 2.0));
-  float lit = step(0.56 - 0.009 * T, wh) * winMask;
-  float fl = 0.72 + 0.28 * sin(t * (0.9 + wh * 2.2) + wh * 40.0 + id);
-  vec3 wcol = mix(c1, mix(c3, vec3(1.0, 0.82, 0.5), 0.55), step(0.7, wh));
-  wcol = mix(wcol, c2, step(0.9, wh));
-  vec3 col = vec3(0.022, 0.028, 0.06) * sil;
-  col += wcol * lit * fl * (0.4 + 0.38 * B + 0.12 * L) * sil;
-  // trim neon tepi gedung
-  float edge = exp(-fx * 55.0) + exp(-(1.0 - fx) * 55.0);
-  float rimTop = exp(-abs(q.y - top) * 130.0) * inX;
-  col += mix(c2, c1, L) * (edge * 0.32 + rimTop * 0.3) * step(baseY, q.y) * (1.0 - smoothstep(top, top + 0.02, q.y)) * (0.5 + 0.5 * kM);
-  // antena + lampu kedip
-  float xc = ((id + 0.5 - ox) / s) - 2.75;
-  float ax = abs(q.x - xc);
-  float tall = step(0.74, hash(vec2(id, 9.1 + L)));
-  float ah = top + 0.24 + 0.12 * L;
-  float ant = exp(-sq(ax / 0.011)) * step(top, q.y) * (1.0 - smoothstep(ah - 0.04, ah, q.y));
-  col += mix(c3, vec3(1.0), 0.4) * ant * tall * 0.45;
-  float bc = exp(-sq((q.y - ah) / 0.03)) * exp(-sq(ax / 0.035)) * step(0.5, fract(t * 0.42 + id * 0.37));
-  col += vec3(1.0, 0.24, 0.18) * bc * tall * 0.9;
-  return col;
-}
-
-// ---------- Menara lattice (ikon kota) dengan lampu puncak ----------
-vec3 latticeTower(vec2 q, float x0, float hMax, float w0, float T, float B, float kL){
-  vec2 p = q - vec2(x0, -1.55);
-  if (p.y < 0.0 || p.y > hMax + 0.1) return vec3(0.0);
-  float k = clamp(p.y / hMax, 0.0, 1.0);
-  float w = mix(w0, 0.025, pow(k, 0.72));
-  float dx = abs(p.x);
-  float sil = 1.0 - smoothstep(w, w + 0.012, dx);
-  float diag = abs(fract(p.x * 7.0 + p.y * 5.5) - 0.5) + abs(fract(p.x * 7.0 - p.y * 5.5) - 0.5);
-  float grid = 1.0 - smoothstep(0.22, 0.4, diag);
-  float decks = 1.0 - smoothstep(0.1, 0.42, abs(fract(p.y * 9.0) - 0.5));
-  vec3 base = mix(vec3(1.0, 0.32, 0.18), mix(c3, vec3(1.0, 0.85, 0.55), 0.5), 0.45);
-  float glow = (grid * 0.52 + decks * 0.38) * sil;
-  vec3 col = base * glow * (0.85 + 0.5 * B + 0.3 * kL) * (0.7 + 0.3 * sin(p.y * 4.0 - t * 1.1));
-  float topL = exp(-sq(p.y - (hMax + 0.03)) * 900.0) * exp(-sq(p.x) * 2000.0);
-  col += vec3(1.0, 0.36, 0.24) * topL * (0.65 + 0.35 * sin(t * 2.6)) * 2.2;
-  float mask = smoothstep(1.04, 1.32, length(q));
-  return col * mask * smoothstep(0.8, 2.1, T);
-}
-
-vec3 skyline(vec2 q, float T, float B, float kM, float kL){
-  float on = smoothstep(0.85, 2.2, T);
-  if (on < 0.002) return vec3(0.0);
-  vec3 col = cityLayer(q, 0.0, T, B, kM) * 0.72 + cityLayer(q, 1.0, T, B, kM);
-  col += latticeTower(q, -1.72, 1.62, 0.3, T, B, kL);
-  col += latticeTower(q * vec2(-1.0, 1.0), 1.9, 1.12, 0.22, T, B, kL) * 0.75;
-  return col * on;
-}
-
-// ---------- Jalur cahaya shinkansen / expressway melesat horizontal ----------
-vec3 lightTrails(vec2 q, float T, float B, float kL){
-  vec3 L = vec3(0.0);
+// ---------- Latar: pernis malam + kabut neon + asanoha (pola heksagonal Jepang) ----------
+vec3 backdrop(vec2 q, float T, float B){
   float r = length(q);
-  float zone = smoothstep(1.02, 1.28, r);
-  if (zone < 0.002) return L;
-  float on = smoothstep(0.9, 2.3, T);
-  for (int i = 0; i < 5; i++) {
-    float fi = float(i);
-    float dir = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
-    float speed = 0.2 + 0.15 * hash(vec2(fi, 4.0));
-    float lane = -1.18 + fi * 0.44 + 0.08 * sin(fi * 3.3);
-    float yy = q.y - (lane + 0.05 * q.x * q.x * sign(q.x + 0.001));
-    float w = 0.011 + 0.006 * hash(vec2(fi, 8.0));
-    float line = exp(-sq(yy / w)) * 0.55 + exp(-sq(yy / (w * 3.2))) * 0.1;
-    float u = fract((q.x * 0.3 + t * speed * dir + fi * 0.37) * 1.5);
-    float head = smoothstep(0.0, 0.06, u) * (1.0 - smoothstep(0.06, 0.34, u));
-    float head2 = exp(-sq((u - 0.075) / 0.016));
-    vec3 col = mix(c1, mix(c2, c3, 0.45), fract(fi * 0.37));
-    col = mix(col, vec3(1.0, 0.86, 0.55), step(0.62, hash(vec2(fi, 11.0))) * 0.75);
-    L += col * line * (head * 1.05 + head2 * 1.7) * zone * (0.58 + 0.38 * B) * on;
-  }
-  return L;
+  vec3 col = mix(c2, c1, 0.3) * 0.035;
+  col += mix(c1, c2, 0.4) * exp(-sq((r - 1.15) / 1.1)) * 0.055;
+  // kabut neon bergelombang pelan
+  float n1 = fbm(q * 0.7 + vec2(t * 0.04, -t * 0.03));
+  float n2 = fbm(q * 1.4 + vec2(-t * 0.05 + 7.0, t * 0.035));
+  float band = smoothstep(0.42, 0.8, n1) * smoothstep(0.3, 0.82, n2);
+  col += mix(c1, c2, n2) * band * (0.1 + 0.1 * B) * smoothstep(0.2, 0.9, T);
+  // asanoha: tiga set garis 0/60/120 derajat + simpul bintang
+  vec2 ap = rot(t * 0.025) * q * 5.0;
+  float l0 = abs(fract(ap.x + ap.y * 0.577) - 0.5);
+  float l1 = abs(fract(ap.x - ap.y * 0.577) - 0.5);
+  float l2 = abs(fract(ap.y * 1.155) - 0.5);
+  float lines = (1.0 - smoothstep(0.0, 0.04, l0)) + (1.0 - smoothstep(0.0, 0.04, l1)) + (1.0 - smoothstep(0.0, 0.04, l2));
+  vec2 hp = vec2(ap.x * 0.5, ap.y * 0.577);
+  vec2 hc = vec2(fract(hp.x) - 0.5, fract(hp.y) - 0.5);
+  float node = exp(-dot(hc, hc) * 120.0);
+  vec3 gridCol = mix(c1, c3, 0.35);
+  col += gridCol * (lines * 0.03 + node * 0.15) * smoothstep(1.03, 1.28, r) * (0.55 + 0.35 * B + 0.3 * smoothstep(0.3, 1.0, T));
+  return col;
 }
 
 // ---------- Kinpaku: lembaran emas berkilau yang melayang ----------
 vec3 goldLeaf(vec2 q, float T, float B, float kM, float kL){
-  float amt = smoothstep(3.0, 7.0, T) * 0.55 + smoothstep(6.0, 11.0, T) * 0.45 * (0.65 + 0.35 * kL);
+  float amt = smoothstep(2.0, 6.0, T) * 0.55 + smoothstep(5.0, 11.0, T) * 0.45 * (0.65 + 0.35 * kL);
   if (amt < 0.002) return vec3(0.0);
   float scale = 5.4;
-  vec2 p = rot(t * 0.035) * q * scale;
+  vec2 p = rot(t * 0.05) * q * scale;
   vec2 id = floor(p);
   vec2 f = fract(p) - 0.5;
   float h = hash(id + 3.7);
   float h2 = hash(id + 8.1);
   float h3 = hash(id + 1.3);
   vec2 c = (vec2(h2, h3) - 0.5) * 0.85;
-  float ang = t * (0.35 + h * 0.7) + h * TAU;
+  float ang = t * (0.45 + h * 0.85) + h * TAU;
   vec2 d = rot(ang) * (f - c);
   float flake = (1.0 - smoothstep(0.07, 0.115, abs(d.x))) * (1.0 - smoothstep(0.035, 0.06, abs(d.y)));
-  float glint = pow(max(sin(ang * 1.7 + h * 9.0), 0.0), 12.0);
+  float glint = pow(max(sin(ang * 1.7 + h * 9.0), 0.0), 10.0);
   vec3 gold = mix(vec3(1.0, 0.78, 0.35), c3, 0.35);
-  vec3 L = gold * flake * step(0.63, h) * (0.4 + glint * 1.9) * (0.55 + 0.45 * sin(t * 1.3 + h * 20.0));
+  vec3 L = gold * flake * step(0.6, h) * (0.45 + glint * 2.2) * (0.55 + 0.45 * sin(t * 1.4 + h * 20.0));
   float mask = smoothstep(1.02, 1.3, length(q));
   return L * amt * mask * (0.7 + 0.5 * B);
+}
+
+// ---------- Kiku mandala: kelopak krisan emas berlapis yang mekar & berputar ----------
+vec3 kikuRing(float r, float ang, float n, float rotA, float r0, float r1, float wid, vec3 colA, vec3 colB, float bright, float spin){
+  float sec = TAU / n;
+  float a = wrapA(ang - rotA);
+  float ci = floor((a + PI) / sec);
+  float ac = -PI + (ci + 0.5) * sec;
+  float la = a - ac;
+  float v = (r - r0) / max(r1 - r0, 0.001);
+  if (v < 0.0 || v > 1.0) return vec3(0.0);
+  float w = pow(sin(v * PI), 0.62) * (0.72 + 0.28 * (1.0 - v));
+  float halfW = (sec * 0.5) * wid * w;
+  if (halfW < 0.0008) return vec3(0.0);
+  float twist = 0.2 * (v - 0.5) * spin * sin(t * 0.6 + ci * 1.7);
+  float lx = (la - twist) / halfW;
+  if (abs(lx) > 1.15) return vec3(0.0);
+  float inside = 1.0 - smoothstep(0.78, 1.0, abs(lx));
+  float edge = exp(-sq((abs(lx) - 0.86) / 0.12));
+  float tip = exp(-sq((v - 0.97) / 0.045)) * (1.0 - smoothstep(0.5, 0.95, abs(lx)));
+  float baseGlow = exp(-sq(v / 0.12)) * inside;
+  // urat sirkuit: garis tengah + dua cabang
+  float vein = exp(-sq(lx / 0.075));
+  float branch = exp(-sq((v - (0.34 + 0.26 * abs(lx))) / 0.035)) * step(0.12, abs(lx));
+  float circuit = (vein * 0.7 + branch * 0.55) * inside;
+  // energi berjalan dari pangkal ke ujung
+  float pulse = 0.68 + 0.32 * sin(v * 7.0 - t * 3.2 + ci * 0.9);
+  float fill = inside * (0.22 + 0.42 * v) * pulse;
+  vec3 col = mix(colA, colB, smoothstep(0.15, 0.95, v));
+  vec3 L = col * fill * 0.42 + mix(colB, vec3(1.0), 0.45) * (edge * 0.85 + tip * 1.1) * (0.8 + 0.4 * pulse);
+  L += mix(colB, vec3(1.0, 0.9, 0.6), 0.5) * circuit * 0.5;
+  L += colB * baseGlow * 0.35;
+  return L * bright;
+}
+
+vec3 kikuMandala(vec2 q, float T, float B, float kE, float kM, float kL, float charge, float mega){
+  float on = smoothstep(0.6, 2.4, T);
+  if (on < 0.002) return vec3(0.0);
+  float r = length(q);
+  if (r < 1.02) return vec3(0.0);
+  float ang = atan(q.y, q.x);
+  vec3 gold = mix(c3, vec3(1.0, 0.82, 0.42), 0.5);
+  vec3 neon = mix(c1, c2, 0.45);
+  float open = 1.0 + 0.1 * B + 0.07 * mega - 0.05 * charge * charge;
+  float spinA = t * 0.07;
+  vec3 L = vec3(0.0);
+  // lapis luar: 16 kelopak emas
+  L += kikuRing(r, ang, 16.0, spinA, 1.56, (2.16 + 0.16 * mega) * open, 0.74, gold, mix(gold, neon, 0.35 + 0.25 * kM), on * (0.62 + 0.25 * kM + 0.2 * kL + 0.35 * B), 1.0);
+  // lapis tengah: 12 kelopak neon, putar balik (epic+)
+  L += kikuRing(r, ang, 12.0, -t * 0.1 + 0.26, 1.28, 1.78 * open, 0.7, neon, mix(gold, vec3(1.0), 0.3), kE * (0.55 + 0.25 * kM + 0.2 * B), -1.0);
+  // lapis dalam: 8 kelopak emas kecil (mythic+), menguncup saat charge
+  L += kikuRing(r, ang, 8.0, t * 0.16 + 0.4, 1.08, (1.48 - 0.05 * charge * charge + 0.06 * mega) * open, 0.78, mix(gold, vec3(1.0), 0.2), gold, kM * (0.7 + 0.3 * kL + 0.3 * B), 1.0);
+  // lingkaran pangkal kelopak
+  L += gold * exp(-sq((r - 1.05) / 0.008)) * 0.5 * on * (0.6 + 0.4 * B + 0.4 * kM);
+  return L;
+}
+
+// ---------- Ryujin: naga holo sirkuit melingkar & berputar mengelilingi avatar ----------
+vec3 dragon(vec2 q, float T, float kE, float kM, float kL, float B, float charge, float mega, float dir, float headA, float rBase, float thick, float len, float bright){
+  if (bright < 0.003) return vec3(0.0);
+  float r = length(q);
+  if (r < 1.03) return vec3(0.0);
+  float ang = atan(q.y, q.x);
+  float s = mod(dir * (headA - ang), TAU);
+  if (s > len + 0.1) return vec3(0.0);
+  float ss = clamp(s, 0.0, len);
+  float wav = sin(ss * 2.2 - t * 1.2 * dir);
+  float dWav = 2.2 * cos(ss * 2.2 - t * 1.2 * dir);
+  float wake = smoothstep(0.0, 0.7, ss);
+  float rp = rBase + 0.14 * wav * wake + 0.16 * exp(-ss * 1.6);
+  float drp = 0.14 * dWav * wake - 0.256 * exp(-ss * 1.6);
+  float slope = drp / max(rp, 0.6);
+  float dist = abs(r - rp) / sqrt(1.0 + slope * slope);
+  float taper = pow(max(1.0 - ss / len, 0.0), 0.72);
+  float th = thick * (0.26 + 0.74 * taper) * (1.0 + 0.55 * exp(-ss * 4.5));
+  th *= 1.0 + 0.1 * B + 0.08 * mega;
+  // badan: tepi neon + sisik sirkuit + tulang belakang emas
+  float body = exp(-sq(dist / th));
+  float edge = exp(-sq((dist - th * 0.86) / max(th * 0.17, 0.004)));
+  float sc = 0.5 + 0.5 * sin(ss * 34.0 + (r - rp) / max(th, 0.01) * 4.0 - t * 5.0 * dir);
+  float scales = pow(sc, 5.0) * body;
+  float pulse = pow(0.5 + 0.5 * sin(ss * 4.6 - t * 5.5 * dir), 5.0);
+  float spine = exp(-sq((r - rp + th * 0.15) / max(th * 0.18, 0.004))) * smoothstep(len * 0.62, 0.0, ss);
+  vec3 cNeon = mix(c1, c2, 0.35);
+  vec3 cGold = mix(c3, vec3(1.0, 0.84, 0.46), 0.5);
+  vec3 col = cNeon * body * (0.16 + 0.22 * scales) * (0.7 + 0.5 * B);
+  col += mix(cNeon, vec3(1.0), 0.45) * edge * (0.85 + 0.5 * B + 0.4 * pulse);
+  col += cGold * spine * (0.55 + 0.7 * pulse);
+  col += cGold * body * scales * 0.35 * smoothstep(0.1, 0.5, sin(ss * 17.0 + 0.6));
+  // sirip dorsal: gerigi segitiga di sisi luar
+  float fs = fract(ss * 26.0 / max(len, 1.0) * 1.6);
+  float finLen = th * (1.15 + 0.7 * kM + 0.3 * kL);
+  float finSide = r - rp - th * 0.72;
+  float finH = finLen * (1.0 - abs(fs - 0.32) * 1.9);
+  float finShape = step(0.0, finSide) * (1.0 - smoothstep(0.0, 1.0, finSide / max(finH, 0.002))) * step(0.02, finH);
+  col += cGold * finShape * 0.55 * (0.7 + 0.5 * pulse);
+  // kepala di ujung s=0
+  vec2 ph = vec2(cos(headA), sin(headA)) * rp;
+  vec2 tang = dir * vec2(-sin(headA), cos(headA));
+  vec2 nrm = vec2(cos(headA), sin(headA));
+  vec2 hp = q - ph;
+  float sx = 0.30 * thick + 0.07;
+  float sy = 0.24 * thick + 0.06;
+  float hx = dot(hp, tang) / sx;
+  float hy = dot(hp, nrm) / sy;
+  float hd = sqrt(sq((hx - 0.15) * 0.82) + sq(hy * 1.12));
+  float headFill = 1.0 - smoothstep(0.70, 1.02, hd);
+  float headEdge = exp(-sq((hd - 0.88) / 0.1));
+  col += cNeon * headFill * 0.16 + mix(cNeon, vec3(1.0), 0.5) * headEdge * (0.95 + 0.4 * B);
+  // tanduk bercabang
+  for (int i = 0; i < 2; i++) {
+    float sg = i == 0 ? 1.0 : -1.0;
+    float hd1 = min(sdSeg(vec2(hx, hy), vec2(-0.15, sg * 0.55), vec2(-0.85, sg * 1.25)),
+                    sdSeg(vec2(hx, hy), vec2(-0.85, sg * 1.25), vec2(-1.55, sg * 1.55)));
+    col += cGold * tube(hd1, 0.09 + 0.02 * kM) * (0.9 + 0.3 * B);
+  }
+  // kumis panjang melengkung
+  for (int i = 0; i < 2; i++) {
+    float sg = i == 0 ? 1.0 : -1.0;
+    float wd = min(sdSeg(vec2(hx, hy), vec2(0.78, sg * 0.28), vec2(1.65, sg * 0.95)),
+                   sdSeg(vec2(hx, hy), vec2(1.65, sg * 0.95), vec2(2.55, sg * 0.7)));
+    col += mix(cGold, vec3(1.0), 0.3) * tube(wd, 0.055) * (0.8 + 0.5 * pulse);
+  }
+  // mata menyala + rahang (menyala saat charge/BOOM)
+  vec2 ed = vec2(hx - 0.34, abs(hy) - 0.38);
+  float eye = exp(-dot(ed, ed) * 26.0);
+  col += mix(vec3(1.0, 0.92, 0.7), cGold, 0.3) * eye * (2.6 + 1.6 * B + 1.5 * charge + 2.0 * mega);
+  vec2 md = vec2(hx - 0.86, hy);
+  float mouth = exp(-dot(md, md) * 20.0);
+  col += mix(c3, vec3(1.0), 0.5) * mouth * (0.9 + 2.4 * charge * charge + 3.6 * charge + 2.5 * mega);
+  // semburan napas saat BOOM
+  if (B > 0.08) {
+    float bx = hx - 0.86;
+    float beam = step(0.0, bx) * exp(-sq(hy / (0.16 + 0.1 * bx))) * exp(-bx * 0.55) * smoothstep(0.0, 0.1, bx);
+    col += mix(cNeon, vec3(1.0), 0.55) * beam * (B * 1.6 + mega * 2.2);
+  }
+  return col * bright * smoothstep(1.03, 1.12, r);
 }
 `;
 
 const FS_FUNCS_B = `
-// ---------- Hujan glyph vertikal (signage holo katakana/kanji) ----------
+// ---------- Hujan glyph vertikal (talisman holo) ----------
 vec3 glyphRain(vec2 q, float T, float lite){
   if (lite > 0.5) return vec3(0.0);
   float on = smoothstep(T_EPIC - 1.0, T_EPIC + 1.0, T);
@@ -334,28 +354,28 @@ vec3 holoKanji(float r, float ang, float kE, float kM, float B){
   L += col1 * exp(-sq((r - R1) / 0.085)) * 0.045 * kE;
   if (kM > 0.003) {
     float R2 = 1.285 + 0.006 * sin(t * 0.6 + 1.0);
-    float g2 = glyphRingCol(r, ang, R2, 16.0, -0.075, 0.085, 13.0);
+    float g2 = glyphRingCol(r, ang, R2, 16.0, -0.11, 0.085, 13.0);
     vec3 col2 = mix(c2, c3, 0.5);
     L += col2 * g2 * kM * (0.72 + 0.42 * B) * (0.68 + 0.32 * sin(ang * 8.0 + t * 1.6));
   }
   return L;
 }
 
-// ---------- Watermark kanji holografik raksasa sesuai tier (epic+) ----------
+// ---------- Watermark kanji holografik raksasa sesuai tier ----------
 vec3 tierCrest(vec2 q, float T, float kE, float kM, float kL, float B, float mega){
   float on = kE * 0.6 + kM * 0.4;
   if (on < 0.005) return vec3(0.0);
-  vec2 p = rot(-0.1 + 0.045 * sin(t * 0.35)) * q;
+  float S = 2.0 + 0.2 * mega + 0.12 * B;
+  vec2 p = rot(-0.08 + 0.06 * sin(t * 0.4)) * q;
+  p += vec2(sin(t * 33.0), cos(t * 29.0)) * 0.025 * B;
   float idx = floor(hash(vec2(T, 4.2)) * 14.0);
-  float S = 2.05;
   vec2 lp = vec2(p.x / S + 0.5, 0.5 - p.y / S);
   float g = glyphAt(idx, lp, S);
   float r = length(q);
-  // hanya tampak di luar avatar; makin megah saat BOOM
   float zone = smoothstep(0.98, 1.22, r);
   vec3 col = mix(c3, vec3(1.0, 0.88, 0.6), 0.35);
   float pulse = 0.75 + 0.25 * sin(t * 0.7);
-  return col * g * zone * on * (0.16 + 0.14 * kM + 0.12 * kL) * pulse * (0.8 + 0.7 * B + 0.5 * mega);
+  return col * g * zone * on * (0.2 + 0.15 * kM + 0.15 * kL) * pulse * (0.9 + 0.9 * B + 0.9 * mega);
 }
 
 // ---------- Cincin utama: rim, iris aperture 18 bilah, HUD arcs, ticks ----------
@@ -366,16 +386,13 @@ float arcMask(float a, float n, float off, float duty){
 
 vec3 holoRings(float r, float ang, float T, float B, float kM, float kL, float charge, float mega){
   vec3 L = vec3(0.0);
-  // rim horizon peristiwa
   float rim = exp(-sq((r - 1.0) / 0.018));
-  L += mix(c1, vec3(1.0), 0.45) * rim * (0.72 + 0.65 * B + 0.3 * kL);
-  // halo lembut
-  L += mix(c2, c3, 0.42) * exp(-sq((r - 1.015) / 0.06)) * 0.16 * (0.7 + 0.55 * B);
-  // cincin dalam tipis di tepi avatar
+  L += mix(c1, vec3(1.0), 0.45) * rim * (0.78 + 0.7 * B + 0.35 * kL);
+  L += mix(c2, c3, 0.42) * exp(-sq((r - 1.015) / 0.06)) * 0.18 * (0.7 + 0.55 * B);
   float inner = exp(-sq((r - 0.955) / 0.007));
   L += mix(c2, vec3(1.0), 0.3) * inner * (0.24 + 0.24 * B);
   // iris aperture 18 bilah: terbuka saat charge/BOOM
-  float open = 0.028 + 0.05 * B + 0.03 * charge * charge + 0.025 * mega;
+  float open = 0.028 + 0.055 * B + 0.03 * charge * charge + 0.025 * mega;
   float aI = ang + t * 0.14 + mega * 0.3;
   float nB = 18.0;
   float seg = TAU / nB;
@@ -387,8 +404,7 @@ vec3 holoRings(float r, float ang, float T, float B, float kM, float kL, float c
   float bladeGap = 1.0 - smoothstep(0.03, 0.09, min(bf, 1.0 - bf));
   float sheen = 0.2 + 0.55 * pow(0.5 + 0.5 * sin(bf * 3.1416), 2.0) * (0.6 + 0.4 * sin(t * 0.9 + bin * 0.6));
   vec3 irisCol = mix(c1, c2, 0.42);
-  L += irisCol * band * (1.0 - bladeGap * 0.75) * sheen * (0.75 + 0.35 * B);
-  // tepi aperture (emas di mythic+)
+  L += irisCol * band * (1.0 - bladeGap * 0.75) * sheen * (0.78 + 0.35 * B);
   float edge = exp(-sq((r - rI) / 0.0065));
   L += mix(c2, mix(c3, vec3(1.0, 0.86, 0.55), 0.55), kM) * edge * (0.42 + 0.65 * kM + 0.35 * kL) * (0.8 + 0.25 * B);
   // HUD arcs berputar
@@ -413,50 +429,113 @@ vec3 kintsugi(float r, float ang, float kM, float kL, float B){
   float Rj = 1.64 + 0.045 * noise(vec2(ang * 4.0, 3.0)) + 0.022 * sin(ang * 19.0 + 2.0);
   float maskA = arcMask(ang + t * 0.025, 12.0, 0.05, 0.62);
   float crack = exp(-sq((r - Rj) / 0.009)) * maskA;
-  // pulsa data berjalan
   float pulse = 0.45 + 0.55 * pow(0.5 + 0.5 * sin(ang * 6.0 - t * 2.2), 4.0);
   vec3 gold = mix(c3, vec3(1.0, 0.82, 0.45), 0.55);
   vec3 L = gold * crack * pulse * (0.7 + 0.4 * B) * kM;
-  // cincin tipis putus-putus di luar
   float R2 = 1.78 + 0.01 * sin(ang * 23.0 - t * 0.6);
   float dash = step(0.25, fract(ang / TAU * 48.0 + t * 0.08));
   L += mix(c2, c3, 0.5) * exp(-sq((r - R2) / 0.007)) * dash * 0.5 * (0.6 + 0.4 * kL) * (0.7 + 0.3 * B);
-  // simpul emas
   float nodes = pow(max(0.0, cos(ang * 12.0)), 40.0) * exp(-sq((r - Rj) / 0.05));
   L += mix(c3, vec3(1.0), 0.6) * nodes * 0.9 * (0.7 + 0.5 * B);
   return L;
 }
 
-// ---------- Panggung spotlight megah: berkas volumetrik emas & neon ----------
-vec3 stageBeams(vec2 q, float T, float kM, float kL, float B, float mega){
-  float on = smoothstep(1.8, 4.2, T);
+// ---------- Sinar surgawi: halo matahari terbit yang berputar & memanjang saat BOOM ----------
+vec3 divineRays(vec2 q, float T, float B, float kE, float kM, float kL, float charge, float mega){
+  float on = smoothstep(0.5, 2.2, T);
   if (on < 0.002) return vec3(0.0);
+  float r = length(q);
+  if (r < 1.01) return vec3(0.0);
+  float ang = atan(q.y, q.x);
+  float a1 = ang + t * 0.085;
+  float fan1 = pow(max(0.5 + 0.5 * sin(a1 * 12.0), 0.0), 9.0);
+  float fan2 = pow(max(0.5 + 0.5 * sin(a1 * 24.0 + 1.3), 0.0), 14.0);
+  float reach = 1.0 + 0.5 * B + 0.55 * charge * charge + 0.45 * mega;
+  float rays = (fan1 + fan2 * 0.55) * smoothstep(0.15, 0.8, exp(-(r - 1.02) * 1.25 / reach));
+  vec3 col = mix(c1, c2, 0.35);
+  col = mix(col, mix(c3, vec3(1.0, 0.88, 0.55), 0.55), 0.35 + 0.3 * kL + 0.25 * B);
+  float pulses = 0.78 + 0.22 * sin(ang * 5.0 - t * 1.2);
+  return col * rays * pulses * on * (0.34 + 0.2 * kM + 0.15 * kL + 0.42 * B + 0.3 * mega) * (0.85 + 0.7 * kE);
+}
+
+// ---------- Kelopak sakura holo yang berputar mengelilingi bingkai ----------
+vec3 petals(vec2 q, float T, float B, float kM, float kL, float mega){
+  float on = smoothstep(2.0, 6.0, T);
+  if (on < 0.002) return vec3(0.0);
+  float r = length(q);
+  if (r < 1.03) return vec3(0.0);
+  float ang = atan(q.y, q.x);
   vec3 L = vec3(0.0);
-  float cnt = 2.0 + 2.0 * kM + 2.0 * kL;
-  vec2 o = vec2(0.0, 1.2);
-  vec2 d = q - o;
-  float len = length(d);
-  float a = atan(d.x, d.y);
-  for (int i = 0; i < 6; i++) {
+  for (int i = 0; i < 2; i++) {
     float fi = float(i);
-    if (fi >= cnt) break;
-    float spread = mix(-0.98, 0.98, fi / max(cnt - 1.0, 1.0));
-    float base = spread + sin(t * 0.3 + fi * 1.9) * 0.19 + sin(t * 0.13 + fi) * 0.06;
-    float width = 0.02 + 0.035 * len;
-    float beam = exp(-sq(wrapA(a - base) / width));
-    float grad = exp(-len * 0.5) * smoothstep(0.06, 0.42, len);
-    float dust = 0.68 + 0.32 * noise(vec2(a * 12.0 + fi * 3.0, len * 4.0 - t * 0.55));
-    vec3 col = mix(mix(c1, c2, fract(fi * 0.41)), vec3(1.0, 0.84, 0.5), 0.22 + 0.35 * kL);
-    L += col * beam * grad * dust * (0.26 + 0.2 * B + 0.16 * mega);
+    float N = 8.0 + fi * 4.0;
+    float spd = (i == 0 ? 0.2 : -0.13) + 0.06 * B;
+    float ca = ang / TAU * N + t * spd + fi * 0.41;
+    float cid = floor(ca);
+    float fa = fract(ca) - 0.5;
+    float h = hash(vec2(cid, fi * 7.0 + 2.0));
+    float rr = r * (1.15 + fi * 0.45) - t * (0.14 + 0.2 * h) + h * 5.0;
+    float row = floor(rr);
+    float fr = fract(rr) - 0.5;
+    float pick = step(0.46, hash(vec2(cid + 3.0, row * 3.1 + fi)));
+    float px = fa / 0.17;
+    float py = fr / 0.2;
+    float spin = t * (0.5 + 0.9 * h) + h * TAU;
+    vec2 d = rot(spin) * vec2(px, py);
+    float dd = length(d * vec2(1.0, 1.22));
+    float notch = smoothstep(0.0, 0.22, abs(d.x) * 0.9 + d.y * 0.9 + 0.15);
+    float petal = (1.0 - smoothstep(0.42, 0.86, dd)) * notch;
+    petal = max(petal, exp(-dot(d, d) * 5.0) * 0.22);
+    vec3 col = mix(mix(c1, vec3(1.0, 0.75, 0.85), 0.35), mix(c3, vec3(1.0, 0.88, 0.55), 0.5), step(0.55, h));
+    float tw = 0.65 + 0.35 * sin(t * 2.4 + h * 30.0 + row);
+    L += col * petal * pick * tw * (0.5 + 0.3 * B + 0.35 * mega) * on;
   }
-  // gerbang cahaya vertikal di puncak
-  float gate = exp(-sq(q.x / 0.045)) * smoothstep(1.02, 1.12, q.y) * (1.0 - smoothstep(2.3, 2.6, q.y)) * 0.32;
-  L += mix(c3, vec3(1.0), 0.5) * gate * (0.5 + 0.4 * B + 0.3 * mega);
-  // sapuan lampu samping
-  float sideY = 0.22 * sin(t * 0.35);
-  float sw = exp(-sq(wrapA(a - 1.25) / 0.05)) + exp(-sq(wrapA(a + 1.25) / 0.05));
-  L += mix(c2, c3, 0.4) * sw * exp(-len * 0.42) * smoothstep(0.3, 0.8, len) * 0.1 * (1.0 + 0.5 * B);
-  return L * on * smoothstep(1.02, 1.26, length(q)) * (0.85 + 0.25 * kM);
+  return L * (1.0 + 0.25 * kM + 0.2 * kL);
+}
+
+// ---------- Ledakan kanji saat BOOM ----------
+vec3 kanjiBurst(vec2 q, float T, float bt, float cyc, float kE, float kM, float kL, float mega){
+  if (bt < 0.0 || bt > 1.7 || kE < 0.003) return vec3(0.0);
+  float fade = exp(-bt * 1.9);
+  vec3 L = vec3(0.0);
+  float twin = kL * step(0.5, mod(cyc, 2.0));
+  for (int i = 0; i < 7; i++) {
+    float fi = float(i);
+    bool outer = fi > 4.5;
+    if (outer && twin < 0.5) break;
+    float idxin = outer ? fi - 5.0 : fi;
+    float seed = hash(vec2(cyc * 3.7 + idxin, fi * 2.1 + 1.0));
+    float a = outer ? (idxin * PI + cyc * 1.1 + 0.4) : (idxin / 5.0 * TAU + cyc * 0.7 + seed * 0.5);
+    float Ri = 1.16 + (outer ? 1.3 : (0.72 + 0.14 * idxin)) * (1.0 - exp(-bt * 2.6)) * (1.0 + 0.22 * mega);
+    float S = (outer ? 0.34 : 0.44 - 0.03 * idxin) * (1.0 + 0.15 * mega);
+    vec2 cp = vec2(cos(a), sin(a)) * Ri;
+    vec2 gp = q - cp;
+    float dirn = mod(fi, 2.0) < 0.5 ? 1.0 : -1.0;
+    gp = rot(a * 0.4 + bt * 0.7 * dirn) * gp;
+    vec2 lp = vec2(gp.x / S + 0.5, 0.5 - gp.y / S);
+    float gl = glyphAt(floor(hash(vec2(cyc + idxin, fi * 3.3)) * 41.0), lp, S);
+    float halo = exp(-dot(gp, gp) / max(S * S * 0.5, 0.01)) * 0.22;
+    vec3 col = mix(c3, vec3(1.0, 0.9, 0.6), step(0.5, seed));
+    col = mix(col, c1, 0.25);
+    L += col * (gl + halo * gl) * fade * (1.0 + 0.6 * mega);
+  }
+  return L * kE * 1.25;
+}
+
+// ---------- Star flare raksasa saat BOOM ----------
+vec3 starFlare(vec2 q, float bt, float flash, float mega){
+  if (bt < 0.0 || bt > 2.4) return vec3(0.0);
+  float r = length(q);
+  if (r < 1.0) return vec3(0.0);
+  float ang = atan(q.y, q.x);
+  float fade = exp(-bt * 3.0);
+  float a = ang - t * 0.4;
+  float s1 = pow(max(0.0, cos(a * 3.0 + 0.4)), 160.0);
+  float s2 = pow(max(0.0, cos(a * 3.0 + 0.4 + 1.5708)), 140.0);
+  float s3 = pow(max(0.0, cos(a * 6.0 + 1.1)), 90.0) * 0.5;
+  float len = exp(-max(r - 1.0, 0.0) * 1.0) * smoothstep(0.98, 1.05, r);
+  vec3 col = mix(c3, vec3(1.0, 0.95, 0.8), 0.6);
+  return col * (s1 + s2 * 0.7 + s3) * len * fade * (0.55 + 0.7 * flash + 0.9 * mega);
 }
 
 // ---------- Petir plasma dari bingkai ----------
@@ -478,24 +557,24 @@ vec3 neonArcs(float r, float ang, float B, float T){
     vec3 col = mix(mix(c1, c3, 0.35), vec3(1.0), 0.55);
     acc += col * tube(d, 0.006) * vis * on;
   }
-  return acc * on0 * 1.35;
+  return acc * on0 * 1.4;
 }
 
 // ---------- Shockwave emas-neon saat BOOM ----------
 vec3 shockwaves(float r, float ang, float bt, float kM, float kL, float mega){
-  if (bt < 0.0 || bt > 2.6) return vec3(0.0);
+  if (bt < 0.0 || bt > 2.8) return vec3(0.0);
   vec3 L = vec3(0.0);
-  float N = 2.0 + kM + kL + mega * 2.0;
-  for (int i = 0; i < 6; i++) {
+  float N = 3.0 + kM + kL + mega * 2.0;
+  for (int i = 0; i < 7; i++) {
     float fi = float(i);
     if (fi >= N) break;
-    float R = 1.02 + (0.72 + 0.42 * fi + 0.45 * mega) * (1.0 - exp(-bt * (2.0 - 0.22 * fi)));
-    float w = 0.016 + 0.05 * bt + 0.01 * fi;
+    float R = 1.02 + (0.72 + 0.42 * fi + 0.5 * mega) * (1.0 - exp(-bt * (2.0 - 0.2 * fi)));
+    float w = 0.016 + 0.055 * bt + 0.01 * fi;
     float ring = exp(-sq((r - R) / w));
     float jag = 0.72 + 0.28 * noise(vec2(ang * 7.0 + fi * 2.0, r * 3.0 - bt * 2.0));
-    float fade = exp(-bt * (2.4 - 0.3 * fi));
+    float fade = exp(-bt * (2.4 - 0.28 * fi));
     vec3 col = mix(mix(c1, c2, mod(fi, 2.0)), mix(c3, vec3(1.0, 0.85, 0.5), 0.4), 0.3 + 0.25 * fi / max(N, 1.0));
-    L += col * ring * jag * fade * (1.05 + 0.5 * mega);
+    L += col * ring * jag * fade * (1.1 + 0.55 * mega);
   }
   return L * smoothstep(0.92, 1.0, r);
 }
@@ -505,28 +584,28 @@ vec3 focusLines(float r, float ang, float bt, float sgv){
   if (bt < -1.0 || bt > 1.0 || r < 1.04) return vec3(0.0);
   float su = bt < 0.0 ? 1.0 + bt : 1.0 - bt;
   if (su < 0.0 || su > 0.95) return vec3(0.0);
-  float N = 88.0;
+  float N = 110.0;
   float fr = floor(su * 14.0);
   float a = (ang + PI) / TAU * N;
   float id = floor(a);
   float fx = fract(a) - 0.5;
   float h = hash(vec2(id, fr * 1.7 + 3.0));
   float h2 = hash(vec2(id + 11.0, fr + 5.0));
-  float len = 0.3 + 1.25 * h * h;
-  float r0 = 1.05 + 0.3 * h2;
+  float len = 0.35 + 1.5 * h * h;
+  float r0 = 1.05 + 0.25 * h2;
   float al = (r - r0) / len;
   if (al < 0.0 || al > 1.0) return vec3(0.0);
   float w = 0.5 * (1.0 - al) * (0.35 + 0.65 * h2);
   float m = 1.0 - smoothstep(w * 0.55, w, abs(fx));
   float fade = 1.0 - smoothstep(0.3, 0.95, su);
   vec3 col = mix(mix(c1, c3, 0.4), vec3(1.0), 0.7);
-  return col * m * step(0.3, h) * fade * (1.0 - al * 0.5) * sgv * 1.05;
+  return col * m * step(0.28, h) * fade * (1.0 - al * 0.5) * sgv * 1.15;
 }
 `;
 
 const FS_MAIN = `
 void main(){
-  vec2 q = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
+  vec2 q = v * 2.60 + vec2(0.0, 0.40);
   float r = length(q);
   float ang = atan(q.y, q.x);
   float T = grade * TMAX;
@@ -542,31 +621,34 @@ void main(){
   float flash = (bt >= 0.0 ? exp(-bt * 13.0) : 0.0) * surgeOn;
   float cyc = floor(t / SURGE_P);
   float mega = kL * step(0.5, mod(cyc, 2.0)) * surgeOn * (bt >= 0.0 ? exp(-bt * 1.9) : charge * charge * 0.55);
-  // B ditekan supaya BOOM meledak warna-warni, bukan putih total.
-  float B = min(boom + charge * charge * 0.26 * surgeOn + mega * 0.5, 0.46);
-  float kick = (bt >= 0.0 ? exp(-bt * 2.2) : 0.0) * surgeOn;
-  float sgv = boom + flash * 0.7;
+  // B dibatasi supaya BOOM mewah berwarna, bukan putih total.
+  float B = min(boom + charge * charge * 0.28 * surgeOn + mega * 0.5, 0.5);
+  float sgv = boom + flash * 0.8 + charge * charge * 0.75 * surgeOn;
 
   vec3 col = vec3(0.0);
-  col += sky(q, T, B);
-  col += stars(q, T) * (0.85 + 0.35 * boom) * smoothstep(1.0, 1.3, length(q));
-  col += skyline(q, T, B, kM, kL);
-  col += lightTrails(q, T, B, kL);
-  col += stageBeams(q, T, kM, kL, B, mega);
+  col += backdrop(q, T, B);
+  col += goldLeaf(q, T, B, kM, kL);
+  col += divineRays(q, T, B, kE, kM, kL, charge, mega);
+  col += kikuMandala(q, T, B, kE, kM, kL, charge, mega);
+  // Ryujin: satu naga (epic+), sepasang naga (legendary)
+  col += dragon(q, T, kE, kM, kL, B, charge, mega, 1.0, t * (0.42 + 0.14 * kL) + 0.6, 1.64 + 0.05 * kL, 0.105 + 0.02 * kM, 4.5, kE * (0.85 + 0.35 * kM));
+  col += dragon(q, T, kE, kM, kL, B, charge, mega, -1.0, -t * 0.46 + 2.5, 1.52, 0.085, 4.0, kL * (0.65 + 0.25 * surgeOn));
+  col += petals(q, T, B, kM, kL, mega);
   col += glyphRain(q, T, liteF);
   col += holoKanji(r, ang, kE, kM, B);
   col += tierCrest(q, T, kE, kM, kL, B, mega);
   col += holoRings(r, ang, T, B, kM, kL, charge, mega);
   col += kintsugi(r, ang, kM, kL, B);
-  col += goldLeaf(q, T, B, kM, kL);
   col += neonArcs(r, ang, B, T);
   col += focusLines(r, ang, bt, sgv) * surgeOn;
   col += shockwaves(r, ang, bt, kM, kL, mega) * surgeOn;
+  col += kanjiBurst(q, T, bt, cyc, kE, kM, kL, mega) * surgeOn;
+  col += starFlare(q, bt, flash, mega) * surgeOn;
 
   // kilau korona saat MEGA BOOM
-  col += mix(c3, vec3(1.0, 0.9, 0.65), 0.55) * exp(-sq((r - 1.0) / 0.4)) * flash * (0.35 + 0.55 * mega);
+  col += mix(c3, vec3(1.0, 0.9, 0.65), 0.55) * exp(-sq((r - 1.0) / 0.4)) * flash * (0.35 + 0.6 * mega);
   // cincin charge yang mengecil sebelum BOOM
-  col += mix(c2, c3, 0.5) * exp(-sq((r - (1.38 - 0.34 * charge)) / 0.03)) * charge * charge * 0.55 * surgeOn * kE;
+  col += mix(c2, c3, 0.5) * exp(-sq((r - (1.4 - 0.34 * charge)) / 0.03)) * charge * charge * 0.65 * surgeOn * kE;
 
   float cube = 1.0 - smoothstep(0.86, 1.0, max(abs(v.x), abs(v.y)));
   float inner = smoothstep(0.56, 0.92, r);
@@ -575,6 +657,8 @@ void main(){
 }
 `;
 const FS_SCENE = FS_HEAD + FS_FUNCS_A + FS_FUNCS_B + FS_MAIN;
+
+
 
 const PART_VS = `#version 300 es
 precision highp float;
@@ -589,10 +673,10 @@ out float vKind;
 out float vType;
 
 const float TAU = 6.2831853;
-const float SPAN = ${SPAN.toFixed(2)};
-const float LIFT2 = ${(LIFT * 2).toFixed(2)};
-const float SURGE_P = ${SURGE_P.toFixed(1)};
-const float SURGE_AT = ${SURGE_AT.toFixed(2)};
+const float SPAN = 2.60;
+const float LIFT2 = 0.40;
+const float SURGE_P = 8.0;
+const float SURGE_AT = 0.80;
 
 mat2 rot(float a){ float c = cos(a), s = sin(a); return mat2(c, -s, s, c); }
 
@@ -605,67 +689,93 @@ void main(){
   float alpha = 0.0;
   float glint = 0.0;
   float typ = 0.0;
+  vec2 off = cn * 2.0 - 1.0;
 
-  if (kind < 0.40) {
-    // debu emas / kinpaku melayang di zona luar
+  if (kind < 0.34) {
+    // bara emas melayang berputar
     float dir = mod(sd.y, 2.0) < 1.0 ? 1.0 : -1.0;
-    float a = sd.z * TAU + t * (0.05 + 0.1 * sd.y) * dir;
-    float R = 1.06 + 1.95 * pow(sd.w, 0.7);
-    pos = rot(sd.y * 1.1) * vec2(cos(a) * R, sin(a) * R * 0.84);
-    pos.y += sin(t * 0.55 + sd.z * 20.0) * 0.06;
-    float sz = 0.011 + 0.026 * sd.w;
-    size = vec2(sz * 1.5, sz);
+    float a = sd.z * TAU + t * (0.12 + 0.22 * sd.y) * dir;
+    float R = 1.07 + 1.85 * pow(sd.w, 0.7) + 0.05 * sin(t * 0.6 + sd.z * 20.0);
+    pos = vec2(cos(a) * R, sin(a) * R * 0.9);
+    pos.y += sin(t * 0.8 + sd.z * 24.0) * 0.1;
+    float sz = 0.011 + 0.028 * sd.w;
+    size = vec2(sz);
     typ = 0.0;
-    col = mix(vec3(1.0, 0.8, 0.4), c3, 0.35);
-    float tw = 0.5 + 0.5 * sin(t * (2.0 + 4.0 * sd.w) + sd.z * 50.0);
-    alpha = tw * (0.45 + 0.4 * g) * (1.0 + 0.5 * uBoom);
-    glint = 0.8;
-  } else if (kind < 0.68) {
-    // hujan neon vertikal
-    float sp = 1.5 + 2.4 * sd.w;
-    float y = 2.7 - mod(t * sp + sd.y * 5.4, 5.4);
-    float x = (sd.z - 0.5) * 5.2;
-    pos = vec2(x + 0.12 * sin(t * 0.6 + sd.y * 7.0), y);
-    size = vec2(0.006 + 0.005 * sd.y, 0.05 + 0.075 * sd.w);
-    typ = 1.0;
-    col = mix(c1, c3, 0.35);
-    alpha = 0.36 * (0.6 + 0.4 * g);
-    glint = 0.0;
-  } else if (kind < 0.88) {
-    // laju cahaya shinkansen horizontal
-    float sp = 1.3 + 1.9 * sd.w;
+    col = mix(vec3(1.0, 0.8, 0.4), c3, 0.4);
+    float tw = 0.5 + 0.5 * sin(t * (2.2 + 4.5 * sd.w) + sd.z * 50.0);
+    alpha = tw * (0.45 + 0.45 * g) * (1.0 + 0.55 * uBoom);
+    glint = 0.85;
+  } else if (kind < 0.62) {
+    // kelopak sakura holo berputar
     float dir = mod(sd.y, 2.0) < 1.0 ? 1.0 : -1.0;
-    float x = dir * (mod(t * sp + sd.z * 6.4, 6.4) - 3.2);
-    float y = -1.3 + sd.w * 2.6 + 0.05 * sin(t * 0.4 + sd.z * 9.0);
-    pos = vec2(x, y);
-    size = vec2(0.11 + 0.22 * sd.y, 0.0045 + 0.0035 * sd.z);
+    float a = sd.z * TAU + t * (0.16 + 0.2 * sd.y) * dir;
+    float R = 1.1 + 1.7 * pow(sd.w, 0.75);
+    R += 0.12 * sin(t * 0.7 + sd.y * 12.0);
+    pos = vec2(cos(a) * R, sin(a) * R * 0.92) + vec2(0.0, sin(t * 0.9 + sd.z * 30.0) * 0.08);
+    float sz = 0.03 + 0.034 * sd.w;
+    size = vec2(sz * 0.85, sz * 1.15);
+    float ra = t * (0.6 + 0.9 * sd.y) * dir + sd.z * TAU;
+    off = rot(ra) * off;
+    typ = 4.0;
+    col = mix(mix(c1, vec3(1.0, 0.78, 0.86), 0.35), mix(c3, vec3(1.0, 0.9, 0.6), 0.5), step(0.55, sd.w));
+    alpha = (0.42 + 0.34 * g) * (0.7 + 0.3 * sin(t * 2.0 + sd.z * 40.0)) * (1.0 + 0.5 * uBoom);
+    glint = 0.0;
+  } else if (kind < 0.82) {
+    // kilau energi mengorbit cepat sepanjang cincin
+    float dir = mod(sd.y, 2.0) < 1.0 ? 1.0 : -1.0;
+    float a = sd.z * TAU + t * (0.55 + 0.75 * sd.y) * dir;
+    float R = 1.16 + 1.1 * sd.w;
+    vec2 radial = vec2(cos(a), sin(a) * 0.94);
+    vec2 tangent = vec2(-sin(a), cos(a) * 0.94) * dir;
+    pos = radial * R;
+    float len = 0.12 + 0.24 * sd.y * (1.0 + 0.6 * uBoom);
+    float wid = 0.008 + 0.006 * sd.w;
+    off = tangent * off.x * len + radial * off.y * wid;
+    size = vec2(1.0);
     typ = 2.0;
-    col = mix(c2, mix(c3, vec3(1.0, 0.86, 0.55), 0.45), sd.y);
-    alpha = 0.5 * (0.55 + 0.45 * g);
-    glint = 0.15;
-  } else {
-    // percikan emas-neon saat BOOM
-    float bu = (mod(t, SURGE_P) - SURGE_AT) / (1.5 + 1.0 * sd.w);
+    col = mix(c2, mix(c3, vec3(1.0, 0.88, 0.55), 0.5), sd.w);
+    alpha = 0.42 * (0.55 + 0.45 * g) * (1.0 + 0.7 * uBoom + 0.5 * uCharge * uCharge);
+    glint = 0.2;
+  } else if (kind < 0.93) {
+    // percikan emas-neon saat BOOM (berputar keluar)
+    float bu = (mod(t, SURGE_P) - SURGE_AT) / (1.6 + 1.0 * sd.w);
     float alive = step(0.0, bu) * (1.0 - step(1.0, bu)) * uSurge;
-    float a = sd.y * TAU;
-    float R = 1.0 + (0.45 + 2.0 * sd.z) * (1.0 - exp(-max(bu, 0.0) * 3.0)) * (1.0 + 0.5 * uMega);
-    pos = vec2(cos(a), sin(a) * 0.92) * R;
-    float sz = (0.014 + 0.026 * sd.w) * (1.25 - 0.5 * clamp(bu, 0.0, 1.0)) * (0.85 + 0.4 * uMega);
+    float sw = mod(sd.z, 2.0) < 1.0 ? 1.0 : -1.0;
+    float a = sd.y * TAU + 0.7 * max(bu, 0.0) * sw;
+    float R = 1.02 + (0.5 + 2.2 * sd.z) * (1.0 - exp(-max(bu, 0.0) * 3.2)) * (1.0 + 0.55 * uMega);
+    pos = vec2(cos(a), sin(a) * 0.94) * R;
+    float sz = (0.016 + 0.03 * sd.w) * (1.3 - 0.5 * clamp(bu, 0.0, 1.0)) * (0.9 + 0.5 * uMega);
     size = vec2(sz);
     typ = 3.0;
     col = mix(c3, vec3(1.0, 0.86, 0.5), step(0.5, sd.z));
-    float fade = pow(max(1.0 - clamp(bu, 0.0, 1.0), 0.0), 1.3) * alive;
-    alpha = fade * (0.9 + 0.65 * uMega);
+    float fade = pow(max(1.0 - clamp(bu, 0.0, 1.0), 0.0), 1.2) * alive;
+    alpha = fade * (1.0 + 0.75 * uMega);
     glint = 1.0;
+  } else {
+    // kelopak besar ikut meledak berputar
+    float bu = (mod(t, SURGE_P) - SURGE_AT) / (1.8 + 0.9 * sd.w);
+    float alive = step(0.0, bu) * (1.0 - step(1.0, bu)) * uSurge * step(0.3, uGrade);
+    float sw = mod(sd.z, 2.0) < 1.0 ? 1.0 : -1.0;
+    float a = sd.y * TAU + 1.2 * max(bu, 0.0) * sw;
+    float R = 1.05 + (0.75 + 1.9 * sd.z) * (1.0 - exp(-max(bu, 0.0) * 2.6)) * (1.0 + 0.5 * uMega);
+    pos = vec2(cos(a), sin(a) * 0.94) * R;
+    float sz = (0.045 + 0.055 * sd.w) * (1.2 - 0.35 * clamp(bu, 0.0, 1.0)) * (0.9 + 0.5 * uMega);
+    size = vec2(sz * 0.8, sz * 1.15);
+    float ra = bu * (2.4 + 3.0 * sd.y) * sw + sd.z * TAU;
+    off = rot(ra) * off;
+    typ = 4.0;
+    col = mix(mix(c1, vec3(1.0, 0.8, 0.86), 0.4), mix(c3, vec3(1.0, 0.9, 0.55), 0.5), step(0.5, sd.w));
+    float fade = pow(max(1.0 - clamp(bu, 0.0, 1.0), 0.0), 1.0) * alive;
+    alpha = fade * (0.95 + 0.7 * uMega);
+    glint = 0.0;
   }
 
-  // charge: partikel tertarik masuk sedikit
-  pos *= 1.0 - 0.04 * uCharge * uCharge;
+  // charge: partikel tertarik masuk
+  pos *= 1.0 - (0.03 + 0.03 * uCharge) * uCharge;
   alpha *= (1.0 + 0.5 * uBoom);
-  vec2 off = cn * 2.0 - 1.0;
   vec2 qq = pos + off * size;
   gl_Position = vec4(qq.x / SPAN, (qq.y - LIFT2) / SPAN, 0.0, 1.0);
-  vUv = off;
+  vUv = cn * 2.0 - 1.0;
   vQ = pos;
   vKind = glint;
   vType = typ;
@@ -687,6 +797,13 @@ void main(){
     m = exp(-p.x * p.x * 4.5) * exp(-p.y * p.y * 1.4);
   } else if (vType > 1.5 && vType < 2.5) {
     m = exp(-p.x * p.x * 1.5) * exp(-p.y * p.y * 4.5);
+  } else if (vType > 3.5) {
+    // kelopak sakura: tetesan dengan lekuk di ujung
+    vec2 d = p;
+    float dd = length(d * vec2(1.0, 1.22));
+    float notch = smoothstep(0.0, 0.22, abs(d.x) * 0.95 + d.y * 0.95 + 0.05);
+    m = (1.0 - smoothstep(0.38, 0.86, dd)) * notch;
+    m = max(m, exp(-dot(d, d) * 5.0) * 0.25);
   } else {
     float d = dot(p, p);
     float core = exp(-d * 11.0);
@@ -750,46 +867,47 @@ float wrapA(float x){ return mod(x + 3.14159265, 6.2831853) - 3.14159265; }
 void main(){
   vec2 uv = gl_FragCoord.xy / size;
   vec2 p = uv * 2.0 - 1.0;
-  vec2 q = p * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
+  vec2 q = p * 2.60 + vec2(0.0, 0.40);
   float r = length(q);
+  float ang = atan(q.y, q.x);
   vec2 dir = q / max(r, 0.001);
 
   // --- Lensa holo: ruang membengkok di sekitar rim neon ---
   float lens = exp(-sq((r - 1.14) / 0.28));
-  vec2 bq = q - dir * lens * (0.038 + 0.028 * boom + 0.02 * charge * charge * surgeOn);
+  vec2 bq = q - dir * lens * (0.042 + 0.034 * boom + 0.026 * charge * charge * surgeOn);
   // --- Refraksi shockwave: cincin memuai membelokkan citra ---
-  float bt = mod(t, ${SURGE_P.toFixed(1)}) - ${SURGE_AT.toFixed(2)};
-  float waveR = 1.02 + 1.25 * (1.0 - exp(-max(bt, 0.0) * 2.4));
+  float bt = mod(t, 8.0) - 0.80;
+  float waveR = 1.02 + 1.3 * (1.0 - exp(-max(bt, 0.0) * 2.4));
   float wave = (bt >= 0.0 ? exp(-sq((r - waveR) / 0.12)) * exp(-bt * 2.0) : 0.0) * surgeOn;
-  bq -= dir * wave * 0.07 * sin(r * 68.0 - bt * 21.0);
-  vec2 guv = ((bq - vec2(0.0, ${(LIFT * 2).toFixed(2)})) / ${SPAN.toFixed(2)}) * 0.5 + 0.5;
+  bq -= dir * wave * 0.085 * sin(r * 68.0 - bt * 21.0);
+  vec2 guv = ((bq - vec2(0.0, 0.40)) / 2.60) * 0.5 + 0.5;
 
   // --- Glitch slice horizontal saat BOOM ---
-  float glAmt = clamp(boom * 0.75 + flash, 0.0, 1.3) * (1.0 - lite * 0.65);
+  float glAmt = clamp(boom * 0.85 + flash, 0.0, 1.4) * (1.0 - lite * 0.65);
   if (glAmt > 0.01) {
-    float row = floor(guv.y * 28.0);
-    float tick = floor(t * 22.0);
-    float on = step(0.72, hash(vec2(row, tick)));
-    guv.x += (hash(vec2(row, tick + 7.0)) - 0.5) * 0.08 * on * glAmt;
+    float row = floor(guv.y * 30.0);
+    float tick = floor(t * 24.0);
+    float on = step(0.7, hash(vec2(row, tick)));
+    guv.x += (hash(vec2(row, tick + 7.0)) - 0.5) * 0.11 * on * glAmt;
     float row2 = floor(guv.y * 7.0);
-    guv.x += (hash(vec2(row2, tick * 0.37 + 2.0)) - 0.5) * 0.028 * glAmt;
+    guv.x += (hash(vec2(row2, tick * 0.37 + 2.0)) - 0.5) * 0.035 * glAmt;
   }
 
   // --- Aberasi kromatik radial ---
   vec2 cc = guv - 0.5;
-  vec2 caOff = normalize(cc + 1e-5) * (0.0022 + 0.013 * flash + 0.005 * boom + 0.0035 * charge * charge * surgeOn) * (0.45 + length(cc) * 1.7);
+  vec2 caOff = normalize(cc + 1e-5) * (0.0024 + 0.016 * flash + 0.007 * boom + 0.005 * charge * charge * surgeOn) * (0.45 + length(cc) * 1.7);
 
   // --- Zoom blur radial saat BOOM / charge (lite: dimatikan) ---
-  float zoom = (flash * 0.055 + boom * 0.02 + charge * charge * 0.011 * surgeOn) * (1.0 - lite) * (1.0 + 0.7 * mega);
+  float zoom = (flash * 0.07 + boom * 0.026 + charge * charge * 0.014 * surgeOn) * (1.0 - lite) * (1.0 + 0.8 * mega);
   vec3 s;
   if (zoom > 0.0008 && lite < 0.5) {
     s = vec3(0.0);
-    for (int i = 0; i < 7; i++) {
-      float k = float(i) / 6.0;
+    for (int i = 0; i < 8; i++) {
+      float k = float(i) / 7.0;
       vec2 f = 0.5 + (guv - 0.5) * (1.0 - zoom * k);
       s += vec3(texture(scene, f + caOff).r, texture(scene, f).g, texture(scene, f - caOff).b);
     }
-    s /= 7.0;
+    s /= 8.0;
   } else {
     s = vec3(texture(scene, guv + caOff).r, texture(scene, guv).g, texture(scene, guv - caOff).b);
   }
@@ -799,27 +917,34 @@ void main(){
   vec3 b2 = texture(bloomC, guv).rgb;
   vec3 st = texture(streak, guv).rgb;
   vec3 col = s;
-  col += b1 * (0.46 + 0.2 * boom + 0.16 * charge * charge * surgeOn);
-  col += b2 * (0.68 + 0.3 * boom + 0.28 * mega);
+  col += b1 * (0.5 + 0.24 * boom + 0.18 * charge * charge * surgeOn);
+  col += b2 * (0.72 + 0.36 * boom + 0.34 * mega);
   vec3 streakTint = mix(vec3(0.74, 0.92, 1.2), vec3(1.2, 0.98, 0.72), 0.35 + 0.2 * surgeOn);
-  col += st * streakTint * (0.34 + 0.4 * boom + 0.3 * surgeOn);
+  col += st * streakTint * (0.4 + 0.55 * boom + 0.3 * surgeOn);
 
-  // --- Grid data & scanline halus ---
-  vec2 gp = q * vec2(7.0, 7.0);
+  // --- Dot matrix data & scanline halus ---
+  vec2 gp = q * 6.5;
   vec2 gf = abs(fract(gp) - 0.5);
-  float gridL = (1.0 - smoothstep(0.0, 0.035, gf.x)) + (1.0 - smoothstep(0.0, 0.035, gf.y));
+  float dots = 1.0 - smoothstep(0.05, 0.17, length(gf));
   float gridMask = smoothstep(1.06, 1.4, r) * (1.0 - smoothstep(2.1, 2.6, r));
-  col += mix(c1, c2, 0.4) * gridL * gridMask * (0.035 + 0.04 * boom + 0.03 * surgeOn) * (1.0 - lite * 0.5);
+  col += mix(c1, c2, 0.4) * dots * gridMask * (0.09 + 0.06 * boom + 0.03 * surgeOn) * (1.0 - lite * 0.5);
   col *= 1.0 - 0.045 * (1.0 - lite * 0.5) * (0.5 + 0.5 * sin(gl_FragCoord.y * 1.55));
 
+  // --- Star flare sinar-x saat BOOM (tajam di composite) ---
+  float sp1 = pow(max(0.0, cos((ang - t * 0.4) * 3.0 + 0.4)), 220.0);
+  float sp2 = pow(max(0.0, cos((ang - t * 0.4) * 3.0 + 0.4 + 1.5708)), 190.0) * 0.7;
+  float sp3 = pow(max(0.0, cos((ang - t * 0.4) * 6.0 + 1.1)), 130.0) * 0.45;
+  float flareG = (bt >= 0.0 ? exp(-bt * 2.4) : 0.0) * surgeOn * smoothstep(0.98, 1.04, r) * smoothstep(2.7, 1.2, r);
+  col += mix(c3, vec3(1.0), 0.6) * (sp1 + sp2 + sp3) * flareG * (0.7 + 0.5 * flash + 0.7 * mega) * (1.0 - lite * 0.5);
+
   // --- Kilau mewah: sapuan cahaya diagonal + kilau emas ---
-  float diag = wrapA((p.x + p.y) * 0.7 - t * 0.22 + 0.5);
-  float sweep = exp(-sq(diag / 0.09)) * smoothstep(0.9, 1.25, r) * 0.1;
-  col += mix(c3, vec3(1.0, 0.9, 0.68), 0.55) * sweep * (0.7 + 0.5 * surgeOn + 0.6 * boom);
+  float diag = wrapA((p.x + p.y) * 0.7 - t * 0.28 + 0.5);
+  float sweep = exp(-sq(diag / 0.085)) * smoothstep(0.9, 1.25, r) * 0.12;
+  col += mix(c3, vec3(1.0, 0.9, 0.68), 0.55) * sweep * (0.75 + 0.55 * surgeOn + 0.7 * boom);
 
   // --- Flash nova & korona saat MEGA BOOM ---
   col += mix(c3, vec3(1.0), 0.55) * flash * (0.2 + 0.35 * mega) * smoothstep(0.6, 1.0, r);
-  col += mix(c2, vec3(1.0), 0.35) * wave * 0.32;
+  col += mix(c2, vec3(1.0), 0.35) * wave * 0.38;
   // film grain sangat halus
   col += (hash(gl_FragCoord.xy + fract(t) * 91.0) - 0.5) * 0.016 * (1.0 - lite * 0.5);
 
@@ -829,7 +954,7 @@ void main(){
   col = 1.0 - exp(-max(col, 0.0) * (1.0 + 0.12 * power));
   col = pow(max(col, 0.0), vec3(0.95));
   float lum = max3(col);
-  float veil = smoothstep(0.98, 1.04, r) * (1.0 - smoothstep(1.42, 1.9, r)) * 0.03 * edge;
+  float veil = smoothstep(0.98, 1.04, r) * (1.0 - smoothstep(1.42, 1.9, r)) * 0.035 * edge;
   float a = clamp(max(lum * 1.06, veil) * (1.0 + 0.25 * power), 0.0, 1.0);
   fragColor = vec4(col, a);
 }`;
@@ -1239,31 +1364,42 @@ function paintFallback(ctx: CanvasRenderingContext2D, size: number, g: Props, cl
   gr.addColorStop(1, `rgba(${c},0)`);
   ctx.fillStyle = gr;
   ctx.fillRect(0, 0, size, size);
-  // siluet skyline neon sederhana
-  ctx.fillStyle = "rgba(4,7,15,0.85)";
-  for (let i = 0; i < 9; i++) {
-    const w = size * 0.06;
-    const h = R * (0.16 + ((i * 37) % 11) * 0.022);
-    const x = i * w * 1.15 - R * 0.05;
-    const y = size - h;
-    if (x > cx - R * 0.42 && x < cx + R * 0.42) continue;
-    ctx.fillRect(x, y, w, h);
-    ctx.fillStyle = `rgba(${i % 2 ? b : a},0.5)`;
-    ctx.fillRect(x, y, w, Math.max(1, size * 0.004));
-    ctx.fillStyle = "rgba(4,7,15,0.85)";
-  }
   ctx.save();
   ctx.translate(cx, cy);
   ctx.globalCompositeOperation = "lighter";
-  for (let i = 0; i < 3; i++) {
-    ctx.beginPath();
-    ctx.arc(0, 0, R * (0.5 + i * 0.035), 0, Math.PI * 2);
-    ctx.strokeStyle = `rgba(${i % 2 ? c : b},${0.45 - i * 0.1})`;
-    ctx.lineWidth = Math.max(1, R * 0.007);
-    ctx.setLineDash([R * 0.12, R * 0.06]);
-    ctx.lineDashOffset = clock * R * 0.02 * (i % 2 ? -1 : 1);
-    ctx.stroke();
+  // kelopak krisan emas berputar
+  for (let ring = 0; ring < 2; ring++) {
+    const n = ring === 0 ? 16 : 12;
+    const r0 = R * (ring === 0 ? 0.62 : 0.55);
+    const r1 = R * (ring === 0 ? 0.88 : 0.78);
+    for (let i = 0; i < n; i++) {
+      const ang = (i / n) * Math.PI * 2 + clock * (ring === 0 ? 0.08 : -0.12);
+      ctx.save();
+      ctx.rotate(ang + Math.PI / 2);
+      ctx.beginPath();
+      ctx.ellipse(0, -(r0 + r1) / 2, R * 0.075, (r1 - r0) / 2, 0, 0, Math.PI * 2);
+      ctx.strokeStyle = `rgba(${ring === 0 ? c : a},${ring === 0 ? 0.5 : 0.42})`;
+      ctx.lineWidth = Math.max(1, R * 0.01);
+      ctx.stroke();
+      ctx.restore();
+    }
   }
+  // lengkung naga holo
+  ctx.beginPath();
+  for (let i = 0; i <= 30; i++) {
+    const u = i / 30;
+    const ang = -0.6 + u * 4.3 + clock * 0.15;
+    const rr = R * (0.7 + 0.07 * Math.sin(u * 7 + clock * 0.9));
+    const x = Math.cos(ang) * rr;
+    const y = Math.sin(ang) * rr * 0.92;
+    if (i === 0) ctx.moveTo(x, y);
+    else ctx.lineTo(x, y);
+  }
+  ctx.strokeStyle = `rgba(${c},0.72)`;
+  ctx.lineWidth = Math.max(1.5, R * 0.018);
+  ctx.setLineDash([R * 0.05, R * 0.025]);
+  ctx.lineDashOffset = clock * R * 0.03;
+  ctx.stroke();
   ctx.restore();
 }
 
@@ -1293,7 +1429,7 @@ export default function KiramekiAura(props: Props) {
         clock = 3.7;
         prev = 0;
       } else {
-        clock = (clock + Math.min(0.1, prev ? s - prev : 0) * (g.speed ?? 1) * 0.78) % 600;
+        clock = (clock + Math.min(0.1, prev ? s - prev : 0) * (g.speed ?? 1) * 0.95) % 600;
         prev = s;
       }
       const size = Math.min(1024, Math.max(16, Math.round(canvas.clientWidth * (getRenderScale() || 1))));
