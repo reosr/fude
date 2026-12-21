@@ -192,19 +192,19 @@ export const GACHA_FRAME_META: Record<GachaFrameSide, Record<number, GachaFrameM
     13: { name: "Joou", kanji: "女王" },
   },
   cyber: {
-    1: { name: "Nebula", kanji: "α" },
-    2: { name: "Pulsar", kanji: "β" },
-    3: { name: "Kuasar", kanji: "γ" },
-    4: { name: "Magnetar", kanji: "δ" },
-    5: { name: "Foton", kanji: "ε" },
-    6: { name: "Plasma", kanji: "ζ" },
-    7: { name: "Wormhole", kanji: "η" },
-    8: { name: "Heliks", kanji: "θ" },
-    9: { name: "Antimateri", kanji: "λ" },
-    10: { name: "Skalar", kanji: "μ" },
-    11: { name: "Horizon", kanji: "Ω" },
-    12: { name: "Nova", kanji: "Σ" },
-    13: { name: "Singularitas", kanji: "∞" },
+    1: { name: "Akari", kanji: "灯" },
+    2: { name: "Kagerou", kanji: "陽炎" },
+    3: { name: "Mugen", kanji: "夢幻" },
+    4: { name: "Kurenai", kanji: "紅" },
+    5: { name: "Ryuusei", kanji: "流星" },
+    6: { name: "Zankou", kanji: "残光" },
+    7: { name: "Ougon", kanji: "黄金" },
+    8: { name: "Kougai", kanji: "光害" },
+    9: { name: "Gokou", kanji: "極光" },
+    10: { name: "Kouki", kanji: "光輝" },
+    11: { name: "Raikou", kanji: "雷光" },
+    12: { name: "Gokujou", kanji: "極上" },
+    13: { name: "Kirameki", kanji: "煌" },
   },
   // Sisi angin (kunci internal tetap "ice" agar data lama tetap cocok).
   ice: {
@@ -258,7 +258,7 @@ export function buildGachaRewardPool(): GachaReward[] {
   for (const side of ["dark", "cute", "cyber", "ice"] as const) {
     // Mulai dari tier 1: tier 0 belum punya aura, jadi tidak diikutkan dalam gacha.
     for (let tier = 1; tier < RANKS.length; tier++) {
-      const name = getGachaFrameMeta(side, tier)?.name || `Bingkai ${side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Kosmik" : "Angin"} ${tier + 1}`;
+      const name = getGachaFrameMeta(side, tier)?.name || `Bingkai ${side === "dark" ? "Gelap" : side === "cute" ? "Cute" : side === "cyber" ? "Siber" : "Angin"} ${tier + 1}`;
       frames.push({
         kind: "frame",
         id: `frame:${side}:${tier}`,

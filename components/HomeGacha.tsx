@@ -146,7 +146,7 @@ function RewardArt({
 /** Teks keterangan hadiah: bintang, rarity, nama, dan jenis. Tanpa kartu, langsung di atas latar. */
 function rewardSubtitle(reward: GachaReward): string {
   return reward.kind === "frame"
-    ? `Bingkai ${reward.side === "dark" ? "Gelap" : reward.side === "cute" ? "Cute" : reward.side === "cyber" ? "Kosmik" : "Angin"}`
+    ? `Bingkai ${reward.side === "dark" ? "Gelap" : reward.side === "cute" ? "Cute" : reward.side === "cyber" ? "Siber" : "Angin"}`
     : `XP Scroll ${reward.size === "small" ? "Kecil" : reward.size === "medium" ? "Sedang" : "Besar"}`;
 }
 
@@ -971,7 +971,7 @@ export default function HomeGacha() {
                 Gacha
               </h3>
               <p className="gx-desc mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-[#B5B0A7] lg:mx-0">
-                Panggil bingkai avatar Gelap, Cute, Cyber, atau Angin, dan XP Scroll lewat lingkaran pemanggilan. Klik medali untuk memanggil; XP Scroll memberi EXP Hadiah untuk membuka Aura Cahaya.
+                Panggil bingkai avatar Gelap, Cute, Siber, atau Angin, dan XP Scroll lewat lingkaran pemanggilan. Klik medali untuk memanggil; XP Scroll memberi EXP Hadiah untuk membuka Aura Cahaya.
               </p>
 
               <ul

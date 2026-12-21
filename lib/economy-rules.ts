@@ -53,7 +53,7 @@ export const GACHA_TIER_COUNT = 13; // tiers 1..13
 const GACHA_FRAME_NAMES: Record<GachaSide, string[]> = {
   dark: ["Kasumi", "Doku", "Chi", "Murasaki", "Onibi", "Jigoku", "Kokuu", "Enma", "Orochi", "Yomi", "Seiza", "Zan", "Nisshoku"],
   cute: ["Momo", "Koi", "Kiri", "Ribon", "Fuwa", "Neko", "Hoshi", "Shinju", "Sakura", "Niji", "Hime", "Sumire", "Joou"],
-  cyber: ["Nebula", "Pulsar", "Kuasar", "Magnetar", "Foton", "Plasma", "Wormhole", "Heliks", "Antimateri", "Skalar", "Horizon", "Nova", "Singularitas"],
+  cyber: ["Akari", "Kagerou", "Mugen", "Kurenai", "Ryuusei", "Zankou", "Ougon", "Kougai", "Gokou", "Kouki", "Raikou", "Gokujou", "Kirameki"],
   ice: ["Kaze", "Bifuu", "Hayate", "Arashi", "Tsumuji", "Oikaze", "Reppuu", "Tatsumaki", "Kamikaze", "Shippuu", "Taifuu", "Fuujin", "Tenpuu"],
 };
 

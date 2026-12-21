@@ -1239,14 +1239,29 @@ function paintFallback(ctx: CanvasRenderingContext2D, size: number, g: Props, cl
   gr.addColorStop(1, `rgba(${c},0)`);
   ctx.fillStyle = gr;
   ctx.fillRect(0, 0, size, size);
+  // siluet skyline neon sederhana
+  ctx.fillStyle = "rgba(4,7,15,0.85)";
+  for (let i = 0; i < 9; i++) {
+    const w = size * 0.06;
+    const h = R * (0.16 + ((i * 37) % 11) * 0.022);
+    const x = i * w * 1.15 - R * 0.05;
+    const y = size - h;
+    if (x > cx - R * 0.42 && x < cx + R * 0.42) continue;
+    ctx.fillRect(x, y, w, h);
+    ctx.fillStyle = `rgba(${i % 2 ? b : a},0.5)`;
+    ctx.fillRect(x, y, w, Math.max(1, size * 0.004));
+    ctx.fillStyle = "rgba(4,7,15,0.85)";
+  }
   ctx.save();
   ctx.translate(cx, cy);
   ctx.globalCompositeOperation = "lighter";
   for (let i = 0; i < 3; i++) {
     ctx.beginPath();
-    ctx.ellipse(0, 0, R * (0.58 + i * 0.09), R * (0.17 + i * 0.035), -0.32 + i * 0.52 + clock * 0.03, 0, Math.PI * 2);
-    ctx.strokeStyle = `rgba(${i % 2 ? c : b},0.42)`;
+    ctx.arc(0, 0, R * (0.5 + i * 0.035), 0, Math.PI * 2);
+    ctx.strokeStyle = `rgba(${i % 2 ? c : b},${0.45 - i * 0.1})`;
     ctx.lineWidth = Math.max(1, R * 0.007);
+    ctx.setLineDash([R * 0.12, R * 0.06]);
+    ctx.lineDashOffset = clock * R * 0.02 * (i % 2 ? -1 : 1);
     ctx.stroke();
   }
   ctx.restore();
