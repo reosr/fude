@@ -468,7 +468,7 @@
       },
       {
         "question": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、（　）<ruby>分<rt>わ</rt></ruby>かった。",
-        "options": ["<ruby>やっと</rt></ruby>", "<ruby>やっと</rt></ruby>", "<ruby>やっと</rt></ruby>", "<ruby>やっと</rt></ruby>"],
+        "options": ["<ruby>やっと</rt></ruby>", "<ruby>ずっと</rt></ruby>", "<ruby>もっと</rt></ruby>", "<ruby>やっと</rt></ruby>"],
         "answer": 0,
         "explanation": "Pola ～てやっと berarti akhirnya bisa. <ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いてやっと berarti setelah mendengar penjelasan baru paham.",
         "itemType": "sentential-grammar-1",
@@ -549,7 +549,7 @@
       },
       {
         "question": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、（　）<ruby>分<rt>わ</rt></ruby>かった。",
-        "options": ["<ruby>やっと</rt></ruby>", "<ruby>やっと</rt></ruby>", "<ruby>やっと</rt></ruby>", "<ruby>やっと</rt></ruby>"],
+        "options": ["<ruby>やっと</rt></ruby>", "<ruby>ずっと</rt></ruby>", "<ruby>もっと</rt></ruby>", "<ruby>やっと</rt></ruby>"],
         "answer": 0,
         "explanation": "Pola ～てやっと berarti akhirnya bisa. <ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いてやっと berarti setelah mendengar penjelasan baru paham.",
         "itemType": "sentential-grammar-1",
@@ -621,7 +621,7 @@
       },
       {
         "question": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、（　）<ruby>分<rt>わ</rt></ruby>かった。",
-        "options": ["<ruby>やっと</rt></ruby>", "<ruby>やっと</rt></ruby>", "<ruby>やっと</rt></ruby>", "<ruby>やっと</rt></ruby>"],
+        "options": ["<ruby>やっと</rt></ruby>", "<ruby>ずっと</rt></ruby>", "<ruby>もっと</rt></ruby>", "<ruby>やっと</rt></ruby>"],
         "answer": 0,
         "explanation": "Pola ～てやっと berarti akhirnya bisa. <ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いてやっと berarti setelah mendengar penjelasan baru paham.",
         "itemType": "sentential-grammar-1",
