@@ -42,6 +42,23 @@ export function createEconomyServiceClient() {
   });
 }
 
+export async function isEconomyAdmin(
+  service: ReturnType<typeof createEconomyServiceClient>,
+  userId: string
+): Promise<boolean> {
+  const { data, error } = await service
+    .from("fude_analytics_admins")
+    .select("user_id")
+    .eq("user_id", userId)
+    .maybeSingle();
+
+  if (error) {
+    throw new Error(error.message || "ADMIN_CHECK_FAILED");
+  }
+
+  return Boolean(data);
+}
+
 export async function getSessionUserId(): Promise<string | null> {
   try {
     const supabase = await createUserSupabase();

@@ -10,6 +10,7 @@ import {
 import {
   createEconomyServiceClient,
   getSessionUserId,
+  isEconomyAdmin,
   type EconomyState,
 } from "@/lib/server/economy";
 import {
@@ -22,6 +23,84 @@ type GachaRollResult = {
   reason?: string;
   [key: string]: unknown;
 };
+
+type GachaServiceClient = ReturnType<typeof createEconomyServiceClient>;
+
+async function commitAdminGacha({
+  service,
+  userId,
+  count,
+  rewards,
+  frameIds,
+  transactionId,
+}: {
+  service: GachaServiceClient;
+  userId: string;
+  count: number;
+  rewards: unknown[];
+  frameIds: string[];
+  transactionId: string;
+}): Promise<EconomyState> {
+  const { error: ensureError } = await service.from("fude_economy").upsert(
+    { user_id: userId },
+    { onConflict: "user_id", ignoreDuplicates: true }
+  );
+  if (ensureError) throw new Error("ADMIN_GACHA_ECONOMY_FAILED");
+
+  const { data: economyRow, error: readError } = await service
+    .from("fude_economy")
+    .select("gacha_xp")
+    .eq("user_id", userId)
+    .maybeSingle();
+  if (readError) throw new Error("ADMIN_GACHA_ECONOMY_FAILED");
+
+  const rollXp = rewards.reduce((sum, reward) => {
+    const item = reward as { kind?: string; xp?: number };
+    return item.kind === "xp-scroll" && typeof item.xp === "number"
+      ? sum + item.xp
+      : sum;
+  }, 0);
+  const currentGachaXp = Number(
+    (economyRow as { gacha_xp?: number | string } | null)?.gacha_xp ?? 0
+  );
+
+  const { error: updateError } = await service
+    .from("fude_economy")
+    .update({
+      gacha_xp: currentGachaXp + rollXp,
+      updated_at: new Date().toISOString(),
+    })
+    .eq("user_id", userId);
+  if (updateError) throw new Error("ADMIN_GACHA_ECONOMY_FAILED");
+
+  if (frameIds.length > 0) {
+    const { error: framesError } = await service
+      .from("fude_owned_frames")
+      .upsert(
+        frameIds.map((frameId) => ({ user_id: userId, frame_id: frameId })),
+        { onConflict: "user_id,frame_id", ignoreDuplicates: true }
+      );
+    if (framesError) throw new Error("ADMIN_GACHA_FRAMES_FAILED");
+  }
+
+  const { error: rollError } = await service.from("fude_gacha_rolls").insert({
+    user_id: userId,
+    transaction_id: transactionId,
+    cost: count,
+    rewards,
+  });
+  if (rollError) throw new Error("ADMIN_GACHA_ROLL_FAILED");
+
+  const { data: state, error: stateError } = await service.rpc(
+    "fude_economy_state",
+    { p_user_id: userId }
+  );
+  if (stateError || !state || typeof state !== "object") {
+    throw new Error("ADMIN_GACHA_STATE_FAILED");
+  }
+
+  return state as unknown as EconomyState;
+}
 
 export async function POST(request: Request) {
   const limited = await enforceApiRateLimit(request, "economy-gacha", {
@@ -75,6 +154,28 @@ export async function POST(request: Request) {
       .map((reward) => reward.id);
 
     const transactionId = `g${randomUUID().replace(/-/g, "")}`;
+
+    // Admin memakai token tak terbatas: hadiah tetap disimpan ke akun, tetapi
+    // token tidak dicek dan tidak dipotong.
+    if (await isEconomyAdmin(service, userId)) {
+      const adminEconomy = await commitAdminGacha({
+        service,
+        userId,
+        count,
+        rewards,
+        frameIds,
+        transactionId,
+      });
+
+      return Response.json(
+        {
+          ok: true,
+          rewards,
+          economy: adminEconomy,
+        },
+        { headers: { "Cache-Control": "private, no-store" } }
+      );
+    }
 
     const { data, error } = await service.rpc("fude_gacha_commit", {
       p_user_id: userId,
