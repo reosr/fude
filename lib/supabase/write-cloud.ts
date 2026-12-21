@@ -138,6 +138,7 @@ export async function writeCloudFudeData(
     !sameJson(progress.token_spends, data.tokenSpends);
 
   if (!progress) {
+    console.log("WRITECLOUD insert progress total_xp=", data.totalXp, "xp_base=", data.xpBase, "events=", data.xpEvents.length);
     const result = await supabase
       .from("fude_learning_progress")
       .insert({

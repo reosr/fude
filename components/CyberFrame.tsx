@@ -6,19 +6,20 @@ import SpiritOrbs from "@/components/SpiritOrbs";
 import { getGachaFrameMeta } from "@/lib/gacha-rewards";
 
 // ---------------------------------------------------------------------------
-// SISI CYBER — TOKYO MALAM.
-// Neon di tengah hujan: torii menyala, matahari terbit bergaris, skyline dengan papan kanji
-// vertikal, lampion chochin, stempel hanko, topeng kitsune hologram, kelopak sakura neon.
-// Lapisan WebGL ada di TokyoAura (terowongan torii, skyline, cincin katakana, jejak lampu, siklus OVERDRIVE);
-// di sini hanya cincin, papan, lampion, hanko, dan topeng (DOM/SVG).
+// SISI CYBER — NEO-TOKYO // 電脳都市.
+// Cyberpunk Jepang modern: papan kanji neon Shinjuku/Shibuya/Akihabara, mesin minuman neon,
+// holo-kitsune, kurung sudut HUD, sayap data, dan cincin HUD. Lapisan WebGL2 di TokyoAura
+// menghidupkan kota yang sama: skyline padat, Shinkansen maglev, holo-koi raksasa, torii digital,
+// naga neon, hujan data, kelopak sakura, partikel instanced, bloom HDR + streak anamorfik, dan
+// siklus OVERDRIVE dengan refraksi shockwave serta glitch slice.
 // TokyoAura mengirim --cp-surge (0..1) ke root frame tiap BOOM, dan semua elemen ".cp-react" ikut menyala.
 // Hanya didapat dari Gacha. Tiap RARITY punya identitas visual sendiri (bukan sekadar lebih terang):
-//   rare (1-4)   : neon tipis, papan 0-1, lampion
-//   epic (5-7)   : + cincin putus-putus, hanko, topeng kitsune, 2 papan
-//   mythic (8-10): + satelit kanji mengorbit, prisma pelangi, bingkai lebih tebal
-//   legend (11-13): + mahkota sinar matahari terbit, halo berdenyut, dua orbit satelit, 3-4 papan, naga WebGL,
-//                   sayap hologram bersudut (gelap, bertepi neon), cincin gyro miring, orb roh (SpiritOrbs). Cahayanya sengaja diredam
-//                   supaya siluet dan detail terbaca; kelangkaan datang dari bentuk, bukan dari silau.
+//   rare (1-4)   : neon tipis, papan 0-1, mesin minuman neon
+//   epic (5-7)   : + cincin putus-putus, kurung HUD, hanko, topeng kitsune, 2 papan, holo-koi & kereta maglev
+//   mythic (8-10): + satelit kanji mengorbit, prisma pelangi, bingkai lebih tebal, grid holografik & busur HUD
+//   legend (11-13): + mahkota sinar matahari terbit, halo HUD, dua orbit satelit, 3-4 papan, naga WebGL,
+//                   sayap data bersudut (gelap, bertepi neon), cincin gyro miring, orb roh (SpiritOrbs).
+//                   Cahayanya sengaja diredam supaya siluet dan detail terbaca; kelangkaan datang dari bentuk.
 // Indeks tier 5 / 8 / 11 sebagai awal rarity juga dipakai TokyoAura (T_EPIC / T_MYTHIC / T_LEG).
 // ---------------------------------------------------------------------------
 export type CyberLook = {
@@ -84,7 +85,8 @@ export const CYBER_LOOKS: CyberLook[] = [
   L(["0,225,255", "255,70,210", "255,215,110"], [4.5, 9.5], 1.9, 32, 4, { rarity: 4, lantern: true, hanko: true, kitsune: true, prism: true, dash: true, orbit: 8, crown: true, halo: true, wings: 3, gyro: 2, orbs: 9 }),
 ];
 
-const SIGN_TEXT = ["電脳", "夜街", "新宿", "渋谷", "電光", "魂"];
+const SIGN_TEXT = ["電脳", "新宿", "渋谷", "秋葉原", "ネオン", "カラオケ", "ラーメン", "夜行", "東京", "未来"];
+const SIGN_TAGS = ["NEO", "24H", "LIVE", "OPEN"];
 
 const CYBER_FRAME_CSS = `
 @keyframes rf-spin { to { transform: rotate(360deg); } }
@@ -138,14 +140,14 @@ function CyberTicks({ c1, c2, count }: { c1: string; c2: string; count: number }
   );
 }
 
-/** Papan neon vertikal bertulisan kanji, berkedip seperti papan toko di Shinjuku. */
+/** Papan neon vertikal bertulisan kanji, berkedip seperti papan toko di Shinjuku/Shibuya. */
 function CyberSigns({ c1, c2, tierIndex, tag, count }: { c1: string; c2: string; tierIndex: number; tag: string; count: number }) {
   if (count <= 0) return null;
-  const items = [
-    { side: "left", text: tag || SIGN_TEXT[tierIndex % SIGN_TEXT.length], color: c1, delay: "0s", top: "12%" },
-    { side: "right", text: SIGN_TEXT[(tierIndex + 2) % SIGN_TEXT.length], color: c2, delay: "1.3s", top: "44%" },
-    { side: "left", text: SIGN_TEXT[(tierIndex + 4) % SIGN_TEXT.length], color: c2, delay: "0.7s", top: "56%" },
-    { side: "right", text: SIGN_TEXT[(tierIndex + 5) % SIGN_TEXT.length], color: c1, delay: "2.1s", top: "8%" },
+  const items: { side: "left" | "right"; text: string; color: string; delay: string; top: string }[] = [
+    { side: "left", text: tag || SIGN_TEXT[tierIndex % SIGN_TEXT.length], color: c1, delay: "0s", top: "10%" },
+    { side: "right", text: SIGN_TEXT[(tierIndex + 1) % SIGN_TEXT.length], color: c2, delay: "1.3s", top: "42%" },
+    { side: "left", text: SIGN_TEXT[(tierIndex + 3) % SIGN_TEXT.length], color: c2, delay: "0.7s", top: "57%" },
+    { side: "right", text: SIGN_TEXT[(tierIndex + 5) % SIGN_TEXT.length], color: c1, delay: "2.1s", top: "5%" },
   ].slice(0, count);
   return (
     <>
@@ -153,45 +155,72 @@ function CyberSigns({ c1, c2, tierIndex, tag, count }: { c1: string; c2: string;
         <span
           key={i}
           aria-hidden="true"
-          className="cp-flicker cp-react pointer-events-none absolute select-none font-bold"
-          style={{
-            [s.side]: "-17%",
-            top: s.top,
-            writingMode: "vertical-rl",
-            fontSize: "clamp(8px, 11%, 15px)",
-            lineHeight: 1.05,
-            letterSpacing: "0.06em",
-            padding: "0.25em 0.18em",
-            color: "#fff",
-            border: `1px solid rgb(${s.color})`,
-            borderRadius: 2,
-            background: `rgba(${s.color},0.14)`,
-            textShadow: `0 0 3px rgb(${s.color}), 0 0 8px rgb(${s.color}), 0 0 14px rgba(${s.color},0.8)`,
-            boxShadow: `0 0 6px rgba(${s.color},0.7), inset 0 0 5px rgba(${s.color},0.4)`,
-            animationDelay: s.delay,
-          } as CSSProperties}
+          className="cp-flicker cp-react pointer-events-none absolute flex select-none flex-col items-center gap-[0.22em]"
+          style={{ [s.side]: "-19.5%", top: s.top, animationDelay: s.delay } as CSSProperties}
         >
-          {s.text}
+          <span
+            style={{
+              fontSize: "clamp(5px, 6%, 9px)",
+              letterSpacing: "0.14em",
+              fontWeight: 700,
+              fontFamily: "ui-monospace, monospace",
+              color: `rgb(${s.color})`,
+              textShadow: `0 0 4px rgb(${s.color})`,
+              whiteSpace: "nowrap",
+            }}
+          >
+            {SIGN_TAGS[i % SIGN_TAGS.length]}
+          </span>
+          <span
+            className="font-bold"
+            style={{
+              writingMode: "vertical-rl",
+              fontSize: "clamp(10px, 11%, 18px)",
+              lineHeight: 1,
+              letterSpacing: "0.08em",
+              padding: "0.34em 0.22em",
+              color: "#fff",
+              border: `1px solid rgb(${s.color})`,
+              borderRadius: 2,
+              background: `linear-gradient(180deg, rgba(5,9,24,0.94), rgba(${s.color},0.22))`,
+              textShadow: `0 0 3px rgb(${s.color}), 0 0 9px rgb(${s.color})`,
+              boxShadow: `0 0 0 1px rgba(0,0,0,0.55), 0 0 8px rgba(${s.color},0.7), inset 0 0 7px rgba(${s.color},0.38)`,
+            }}
+          >
+            {s.text}
+          </span>
+          <span style={{ width: "4px", height: "4px", borderRadius: 99, background: `rgb(${s.color})`, boxShadow: `0 0 6px rgb(${s.color})` }} />
         </span>
       ))}
     </>
   );
 }
 
-/** Lampion chochin: bergoyang, menyala hangat dengan garis rusuk. */
-function CyberLantern({ c1, c2 }: { c1: string; c2: string }) {
+/** Mesin minuman neon (jidosha hanbaiki) di sudut kanan atas: ikon jalanan Tokyo modern. */
+function CyberVending({ c1, c2, c3 }: { c1: string; c2: string; c3: string }) {
+  const cans = [c1, c2, c3];
   return (
-    <div aria-hidden="true" className="cp-sway cp-react pointer-events-none absolute" style={{ right: "-10%", top: "-14%", width: "20%", height: "30%" }}>
-      <svg viewBox="0 0 40 60" className="h-full w-full overflow-visible">
-        <line x1="20" y1="0" x2="20" y2="9" stroke={`rgb(${c2})`} strokeWidth="1.2" />
-        <rect x="13" y="8" width="14" height="4" rx="1" fill="#14192e" stroke={`rgb(${c1})`} strokeWidth="1" />
-        <ellipse cx="20" cy="31" rx="15" ry="19" className="cp-glow" fill={`rgba(${c2},0.28)`} stroke={`rgb(${c2})`} strokeWidth="1.4" style={{ filter: `drop-shadow(0 0 5px rgb(${c2}))` }} />
-        {[-8, -3, 3, 8].map((dy) => (
-          <path key={dy} d={`M${20 - 15 * Math.sqrt(1 - (dy / 19) ** 2) * 1} ${31 + dy} Q20 ${31 + dy + 3} ${20 + 15 * Math.sqrt(1 - (dy / 19) ** 2)} ${31 + dy}`} fill="none" stroke={`rgb(${c1})`} strokeWidth="0.8" opacity="0.9" />
+    <div aria-hidden="true" className="cp-sway cp-react pointer-events-none absolute" style={{ right: "-11%", top: "-10%", width: "22%", height: "36%" }}>
+      <svg viewBox="0 0 46 74" className="h-full w-full overflow-visible">
+        <line x1="23" y1="0" x2="23" y2="7" stroke={`rgb(${c2})`} strokeWidth="1.1" />
+        <circle cx="23" cy="7" r="1.7" fill={`rgb(${c2})`} className="cp-glow" style={{ filter: `drop-shadow(0 0 3px rgb(${c2}))` }} />
+        <rect x="5" y="10" width="36" height="60" rx="3.5" fill="#050916" fillOpacity="0.96" stroke={`rgb(${c1})`} strokeWidth="1.5" style={{ filter: `drop-shadow(0 0 5px rgba(${c1},0.8))` }} />
+        <rect x="9" y="14" width="28" height="7" rx="1.2" fill={`rgba(${c2},0.25)`} stroke={`rgb(${c2})`} strokeWidth="0.8" />
+        <text x="23" y="19.6" textAnchor="middle" fontSize="4.6" fontWeight="700" fill="#fff" letterSpacing="0.6" style={{ filter: `drop-shadow(0 0 2px rgb(${c2}))` }}>DRINK</text>
+        <rect x="9" y="24" width="28" height="27" rx="1.5" fill={`rgba(${c1},0.1)`} stroke={`rgba(${c3},0.55)`} strokeWidth="0.7" />
+        {[0, 1, 2].map((row) => (
+          <g key={row}>
+            {[0, 1, 2, 3].map((col) => {
+              const cc = cans[(row + col) % 3];
+              return <rect key={col} x={11.2 + col * 6.4} y={26.5 + row * 8.2} width="3.9" height="5.6" rx="1" fill={`rgba(${cc},0.84)`} className="cp-glow" style={{ filter: `drop-shadow(0 0 2px rgb(${cc}))`, animationDelay: `${(row + col) * 0.35}s` }} />;
+            })}
+          </g>
         ))}
-        <rect x="13" y="49" width="14" height="4" rx="1" fill="#14192e" stroke={`rgb(${c1})`} strokeWidth="1" />
-        <line x1="20" y1="53" x2="20" y2="59" stroke={`rgb(${c2})`} strokeWidth="1.2" />
-        <text x="20" y="35" textAnchor="middle" fontSize="13" fontWeight="700" fill="#fff" style={{ filter: `drop-shadow(0 0 3px rgb(${c1}))` }}>夜</text>
+        <rect x="9" y="53.5" width="28" height="6" rx="1" fill={`rgba(${c3},0.16)`} stroke={`rgba(${c3},0.7)`} strokeWidth="0.6" />
+        <text x="23" y="58" textAnchor="middle" fontSize="4" fontWeight="700" fill={`rgb(${c3})`}>100円</text>
+        <rect x="12" y="62" width="22" height="3.4" rx="1.2" fill="#02040b" stroke={`rgba(${c1},0.7)`} strokeWidth="0.6" />
+        <circle cx="30.5" cy="63.7" r="0.9" fill={`rgb(${c1})`} className="cp-glow" />
+        <line x1="5" y1="70" x2="41" y2="70" stroke={`rgba(${c2},0.7)`} strokeWidth="0.8" />
       </svg>
     </div>
   );
@@ -224,8 +253,8 @@ function CyberHanko({ text, c3 }: { text: string; c3: string }) {
   );
 }
 
-/** Topeng kitsune hologram samar di belakang avatar (menggantikan oni lama). */
-function CyberKitsune({ c1, c2 }: { c1: string; c2: string }) {
+/** Topeng kitsune hologram dengan sirkuit HUD di belakang avatar. */
+function CyberKitsune({ c1, c2, c3 }: { c1: string; c2: string; c3: string }) {
   return (
     <svg aria-hidden="true" viewBox="0 0 100 100" className="cp-mask cp-react pointer-events-none absolute left-1/2 top-[-34%] h-[46%] w-[46%] -translate-x-1/2 overflow-visible">
       <g fill="none" stroke={`rgb(${c2})`} strokeWidth="1.3" strokeLinejoin="round" strokeLinecap="round" style={{ filter: `drop-shadow(0 0 3px rgb(${c2}))` }}>
@@ -236,6 +265,19 @@ function CyberKitsune({ c1, c2 }: { c1: string; c2: string }) {
         <path d="M30 70 Q40 78 50 80 Q60 78 70 70" stroke={`rgb(${c1})`} />
         <path d="M22 60 L30 58 M22 66 L31 64 M78 60 L70 58 M78 66 L69 64" opacity="0.8" />
       </g>
+      <g fill="none" stroke={`rgba(${c1},0.72)`} strokeWidth="0.9" strokeLinecap="square">
+        <path d="M15 42 L5 36 L5 25 L9 21" />
+        <path d="M85 42 L95 36 L95 25 L91 21" />
+        <path d="M23 65 L13 71 L13 86" />
+        <path d="M77 65 L87 71 L87 86" />
+      </g>
+      <g fill={`rgb(${c3})`} style={{ filter: `drop-shadow(0 0 2px rgb(${c3}))` }}>
+        <circle cx="9" cy="21" r="1.3" />
+        <circle cx="91" cy="21" r="1.3" />
+        <circle cx="13" cy="86" r="1.3" />
+        <circle cx="87" cy="86" r="1.3" />
+      </g>
+      <text x="50" y="13.5" textAnchor="middle" fontSize="4.4" fontWeight="700" letterSpacing="1.3" fill={`rgb(${c3})`} fontFamily="ui-monospace, monospace" opacity="0.9">HOLO-04</text>
     </svg>
   );
 }
@@ -301,14 +343,69 @@ function CyberCrown({ c1, c3 }: { c1: string; c3: string }) {
   );
 }
 
-/** Halo besar berdenyut di belakang bingkai (legendary). */
-function CyberHalo({ c1, c3 }: { c1: string; c3: string }) {
+/** Halo HUD berdenyut di belakang bingkai (legendary): cincin tersegmen + penanda arah + label Tokyo. */
+function CyberHalo({ c1, c2, c3 }: { c1: string; c2: string; c3: string }) {
   return (
-    <div
-      aria-hidden="true"
-      className="cp-halo cp-react pointer-events-none absolute rounded-full"
-      style={{ inset: "-12%", border: `1px solid rgba(${c3},0.55)`, boxShadow: `0 0 8px rgba(${c3},0.45), inset 0 0 10px rgba(${c1},0.25)` }}
-    />
+    <div aria-hidden="true" className="cp-halo cp-react pointer-events-none absolute" style={{ inset: "-14%" }}>
+      <svg viewBox="0 0 120 120" className="h-full w-full overflow-visible">
+        <g fill="none" transform="rotate(-90 60 60)">
+          <circle cx="60" cy="60" r="54" stroke={`rgba(${c3},0.55)`} strokeWidth="0.8" strokeDasharray="44 8 4 8" />
+          <circle cx="60" cy="60" r="50" stroke={`rgba(${c1},0.68)`} strokeWidth="1.4" strokeDasharray="14 6" style={{ filter: `drop-shadow(0 0 3px rgb(${c1}))` }} />
+          <circle cx="60" cy="60" r="46.5" stroke={`rgba(${c2},0.48)`} strokeWidth="0.5" strokeDasharray="1.5 4" />
+        </g>
+        {[0, 90, 180, 270].map((deg) => (
+          <g key={deg} transform={`rotate(${deg} 60 60)`}>
+            <path d="M60 6 L64 11 L60 16 L56 11 Z" fill={`rgb(${c3})`} style={{ filter: `drop-shadow(0 0 3px rgb(${c3}))` }} />
+          </g>
+        ))}
+        <text x="60" y="59" textAnchor="middle" fontSize="3.4" fontWeight="700" letterSpacing="1.5" fill={`rgba(${c3},0.85)`} fontFamily="ui-monospace, monospace">NEO // TOKYO</text>
+      </svg>
+    </div>
+  );
+}
+
+/** Kurung sudut HUD + label koordinat ala overlay kamera Tokyo (epic+). */
+function CyberCorners({ c2, c3, label }: { c2: string; c3: string; label: string }) {
+  const corners: { pos: CSSProperties; edges: CSSProperties; color: string }[] = [
+    { pos: { left: "-13%", top: "-12%" }, edges: { borderLeftWidth: 2, borderTopWidth: 2 }, color: c3 },
+    { pos: { right: "-13%", top: "-12%" }, edges: { borderRightWidth: 2, borderTopWidth: 2 }, color: c2 },
+    { pos: { left: "-13%", bottom: "-10%" }, edges: { borderLeftWidth: 2, borderBottomWidth: 2 }, color: c2 },
+    { pos: { right: "-13%", bottom: "-10%" }, edges: { borderRightWidth: 2, borderBottomWidth: 2 }, color: c3 },
+  ];
+  return (
+    <div aria-hidden="true" className="cp-react pointer-events-none absolute inset-0">
+      {corners.map((c, i) => (
+        <span
+          key={i}
+          className="absolute"
+          style={{
+            width: "9%",
+            height: "9%",
+            borderStyle: "solid",
+            borderColor: `rgb(${c.color})`,
+            opacity: 0.85,
+            filter: `drop-shadow(0 0 3px rgb(${c.color}))`,
+            ...c.pos,
+            ...c.edges,
+          }}
+        />
+      ))}
+      <span
+        className="absolute select-none font-bold"
+        style={{
+          right: "-15%",
+          bottom: "-7.5%",
+          fontSize: "clamp(5px, 6%, 8px)",
+          letterSpacing: "0.12em",
+          color: `rgb(${c3})`,
+          fontFamily: "ui-monospace, monospace",
+          textShadow: `0 0 5px rgb(${c3})`,
+          whiteSpace: "nowrap",
+        }}
+      >
+        {label ? `${label} // NEO-TOKYO` : "NEO-TOKYO // 09"}
+      </span>
+    </div>
   );
 }
 
@@ -458,7 +555,7 @@ export function CyberFrame({
         style={{ inset: "-18%", background: `radial-gradient(circle, rgba(${c1},${backgroundGlow}) 0%, rgba(${c2},0.04) 44%, transparent 68%)` }}
       />
 
-      {/* Aura Tokyo malam (WebGL2): torii, matahari, skyline, hujan, huruf, sakura, HUD, glitch. */}
+      {/* Aura Neo-Tokyo (WebGL2): skyline, Shinkansen, holo-koi, torii digital, naga, partikel, bloom HDR, glitch. */}
       {look.aura > 0 && (
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <TokyoAura
@@ -475,9 +572,10 @@ export function CyberFrame({
       <div aria-hidden="true" className={"pointer-events-none absolute inset-0 " + (look.prism ? "cp-hue" : "")}>
         {look.wings > 0 && !compact && <CyberWings c1={c1} c2={c2} c3={c3} level={look.wings as 1 | 2 | 3} />}
         {look.gyro > 0 && !compact && <CyberGyro c1={c1} c2={c2} c3={c3} level={look.gyro as 1 | 2} />}
-        {look.kitsune && !compact && <CyberKitsune c1={c1} c2={c2} />}
+        {look.kitsune && !compact && <CyberKitsune c1={c1} c2={c2} c3={c3} />}
         <CyberTicks c1={c1} c2={c2} count={look.ticks} />
         {look.dash && <CyberDash c2={c2} c3={c3} strong={look.rarity >= 3} />}
+        {look.dash && !compact && <CyberCorners c2={c2} c3={c3} label={tag} />}
         {tierIndex > 0 && (
           <div
             className="rf-a-spin absolute inset-0 rounded-full"
@@ -492,7 +590,7 @@ export function CyberFrame({
         )}
       </div>
 
-      {look.halo && !compact && <CyberHalo c1={c1} c3={c3} />}
+      {look.halo && !compact && <CyberHalo c1={c1} c2={c2} c3={c3} />}
       {look.crown && !compact && <CyberCrown c1={c1} c3={c3} />}
       {look.orbit > 0 && !compact && (
         <>
@@ -502,7 +600,7 @@ export function CyberFrame({
       )}
 
       {!compact && <CyberSigns c1={c1} c2={c2} tierIndex={tierIndex} tag={tag} count={look.signs} />}
-      {look.lantern && !compact && <CyberLantern c1={c1} c2={c2} />}
+      {look.lantern && !compact && <CyberVending c1={c1} c2={c2} c3={c3} />}
       {look.hanko && !compact && tag && <CyberHanko text={tag.slice(0, 2)} c3={c3} />}
 
       <span
@@ -529,8 +627,17 @@ export function CyberFrame({
         />
       )}
 
-      <div className="absolute overflow-hidden rounded-full" style={{ inset: thickness, background: "radial-gradient(circle at 50% 35%, #16203a, #04060f 78%)" }}>
+      <div className="absolute overflow-hidden rounded-full" style={{ inset: thickness, background: "radial-gradient(circle at 50% 35%, #121c3c, #03060f 78%)" }}>
         {children}
+        <div
+          className="pointer-events-none absolute inset-0"
+          style={{
+            backgroundImage: `linear-gradient(rgba(${c1},0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(${c2},0.055) 1px, transparent 1px)`,
+            backgroundSize: "22px 22px",
+            WebkitMaskImage: "radial-gradient(circle, transparent 32%, #000 82%)",
+            maskImage: "radial-gradient(circle, transparent 32%, #000 82%)",
+          }}
+        />
         <div className="pointer-events-none absolute inset-0" style={{ background: "repeating-linear-gradient(0deg, rgba(255,255,255,0.04) 0 1px, transparent 1px 4px)" }} />
         {tierIndex > 0 && (
           <div
