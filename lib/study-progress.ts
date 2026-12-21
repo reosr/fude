@@ -158,6 +158,10 @@ export function completeReadingStory(storyId: string): void {
   }
 }
 
+export function resetStudyProgressCache(): void {
+  cachedProgress = null;
+}
+
 export function getStudyProgress(): StudyProgress {
   const current = getSnapshot();
   return {

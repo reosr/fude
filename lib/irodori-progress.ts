@@ -192,6 +192,10 @@ export function getCompletedIrodoriLessons(): string[] {
   return [...getSnapshot().completedLessons];
 }
 
+export function resetIrodoriProgressCache(): void {
+  cachedProgress = null;
+}
+
 export function useIrodoriProgress(): IrodoriProgress {
   return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 }
