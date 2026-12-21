@@ -480,10 +480,10 @@ function KiVertical({ c1, c2, c3, compact }: { c1: string; c2: string; c3: strin
   };
   return (
     <>
-      <span aria-hidden="true" className="ki-flick pointer-events-none absolute select-none" style={{ ...styleBase, left: "-18%", top: "9%", color: `rgb(${c1})`, textShadow: `0 0 7px rgb(${c1}), 0 0 2px #fff` }}>
+      <span aria-hidden="true" className="ki-flick pointer-events-none absolute select-none" style={{ ...styleBase, left: "-18%", top: "20%", color: `rgb(${c1})`, textShadow: `0 0 7px rgb(${c1}), 0 0 2px #fff` }}>
         電脳都市
       </span>
-      <span aria-hidden="true" className="ki-flick pointer-events-none absolute select-none" style={{ ...styleBase, right: "-18%", bottom: "8%", color: `rgb(${c3})`, textShadow: `0 0 7px rgb(${c3}), 0 0 2px #fff`, animationDelay: "1.3s" }}>
+      <span aria-hidden="true" className="ki-flick pointer-events-none absolute select-none" style={{ ...styleBase, right: "-18%", bottom: "19%", color: `rgb(${c3})`, textShadow: `0 0 7px rgb(${c3}), 0 0 2px #fff`, animationDelay: "1.3s" }}>
         不夜城
       </span>
       <span aria-hidden="true" className="pointer-events-none absolute select-none" style={{ ...styleBase, right: "-12.5%", top: "52%", fontSize: compact ? "4px" : "6px", color: `rgb(${c2})`, opacity: 0.75 }}>
