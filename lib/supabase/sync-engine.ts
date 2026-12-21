@@ -222,7 +222,9 @@ async function performSync(
 
   // Migrasikan ekonomi guest (EXP/token) ke akun baru bila server masih kosong.
   try {
-    await fetch("/api/economy/migrate", { method: "POST" });
+    const migRes = await fetch("/api/economy/migrate", { method: "POST" });
+    const migData = await migRes.json().catch(() => null);
+    console.log("MIGRATE response:", migRes.status, JSON.stringify(migData));
   } catch (error) {
     console.error("Gagal memigrasikan ekonomi guest:", error);
   }

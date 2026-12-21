@@ -64,10 +64,12 @@ export async function POST(request: Request) {
       ? (progress.token_rewards as string[])
       : [];
 
+    console.log("MIGRATE DEBUG userId=", userId, "hasServerData=", hasServerData, "serverTotalXp=", serverTotalXp, "claims=", claimRows?.length, "cloudTotalXp=", cloudTotalXp, "cloudToken=", cloudTokenBalance, "progressError=", progressError?.message);
+
     // Akun sudah punya ekonomi server atau tidak ada data migrasi.
     if (hasServerData || (cloudTotalXp === 0 && cloudTokenBalance === 0)) {
       return Response.json(
-        { ok: true, migrated: false },
+        { ok: true, migrated: false, debug: { hasServerData, serverTotalXp, claims: claimRows?.length, cloudTotalXp, cloudTokenBalance } },
         { headers: { "Cache-Control": "private, no-store" } }
       );
     }
