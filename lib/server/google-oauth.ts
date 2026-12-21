@@ -204,36 +204,29 @@ export async function createSupabaseSessionForGoogleUser(
     provider: "google",
   };
 
-  let link = await admin.auth.admin.generateLink({
+  // Pastikan akun ada dan emailnya terkonfirmasi sebelum membuat magic link.
+  // Jika akun belum ada, generateLink akan menghasilkan tautan signup (bukan
+  // magiclink) sehingga verifyOtp gagal untuk pengguna baru.
+  const created = await admin.auth.admin.createUser({
+    email: profile.email,
+    email_confirm: true,
+    user_metadata: userData,
+  });
+
+  const alreadyExists =
+    created.error &&
+    /already|exists|registered/i.test(created.error.message);
+
+  if (created.error && !alreadyExists) {
+    console.error("[google-oauth] createUser failed:", created.error.message);
+    return false;
+  }
+
+  const link = await admin.auth.admin.generateLink({
     type: "magiclink",
     email: profile.email,
     options: { data: userData },
   });
-
-  // Some projects disable public signups; the admin API can still create the
-  // account explicitly, then generate the magic-link token again.
-  if (link.error || !link.data?.properties?.hashed_token) {
-    const created = await admin.auth.admin.createUser({
-      email: profile.email,
-      email_confirm: true,
-      user_metadata: userData,
-    });
-
-    const alreadyExists =
-      created.error &&
-      /already|exists|registered/i.test(created.error.message);
-
-    if (created.error && !alreadyExists) {
-      console.error("[google-oauth] createUser failed:", created.error.message);
-      return false;
-    }
-
-    link = await admin.auth.admin.generateLink({
-      type: "magiclink",
-      email: profile.email,
-      options: { data: userData },
-    });
-  }
 
   const tokenHash = link.data?.properties?.hashed_token;
   if (link.error || !tokenHash) {

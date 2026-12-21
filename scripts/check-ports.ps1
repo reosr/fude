@@ -1,0 +1,1 @@
+Get-NetTCPConnection -State Listen | Where-Object { $_.OwningProcess -in @(16728,13628,24060) } | Select-Object LocalAddress,LocalPort,OwningProcess | Format-Table

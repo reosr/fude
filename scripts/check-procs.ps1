@@ -1,0 +1,1 @@
+Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*next*' } | Select-Object ProcessId,CommandLine | Format-List
