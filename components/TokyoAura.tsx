@@ -678,21 +678,24 @@ vec3 holoKoi(vec2 q, float g, float B, float lite, out float cover){
     vec2 rp = q - c;
     float lx = dot(rp, fw);
     float ly = dot(rp, vec2(-fw.y, fw.x));
-    float sc = 1.22 + 0.10 * fi;
+    float sc = 1.40 + 0.12 * fi;
     vec2 p = vec2(lx, ly) / sc;
     float wig = sin(p.x * 10.5 - t * 7.0 + fi * 2.0) * 0.05;
     p.y -= wig * smoothstep(0.10, -0.42, p.x);
-    // badan
-    float taper = mix(0.50, 1.0, smoothstep(-0.30, 0.14, p.x));
-    float e = length(vec2((p.x - 0.01) / 0.33, p.y / (0.115 * taper)));
+    // badan: lebih streamline, tebal di belakang kepala, menyempit ke pangkal ekor
+    float taper = mix(0.42, 1.0, smoothstep(-0.30, 0.06, p.x)) * mix(1.0, 0.80, smoothstep(0.20, 0.36, p.x));
+    float e = length(vec2((p.x - 0.01) / 0.35, p.y / (0.115 * taper)));
     float body = 1.0 - smoothstep(0.92, 1.0, e);
-    float rim = exp(-sq((e - 0.97) / 0.032));
-    // ekor kipas bercabang dua
-    float tx = -(p.x + 0.29);
-    float tailOn = smoothstep(-0.01, 0.06, tx) * (1.0 - smoothstep(0.33, 0.45, tx));
-    float tailW = 0.016 + tx * 0.50;
-    float tail = (1.0 - smoothstep(tailW - 0.010, tailW + 0.006, abs(p.y))) * tailOn;
-    float tailRim = exp(-sq((abs(p.y) - tailW) / 0.012)) * tailOn;
+    float rim = exp(-sq((e - 0.97) / 0.028));
+    // ekor kipas bercabang dua (berisi, dengan urat sirip)
+    float tx = -(p.x + 0.30);
+    float tailOn = smoothstep(-0.01, 0.055, tx) * (1.0 - smoothstep(0.30, 0.42, tx));
+    float tailW = 0.020 + tx * 0.44;
+    float fork = tx * 0.30 * smoothstep(0.05, 0.22, tx);
+    float ay = abs(p.y);
+    float tail = (1.0 - smoothstep(tailW - 0.008, tailW + 0.006, ay)) * smoothstep(fork - 0.008, fork + 0.008, ay) * tailOn;
+    float tailRim = (exp(-sq((ay - tailW) / 0.010)) + exp(-sq((ay - fork) / 0.010)) * step(0.03, tx) * step(tx, 0.26) * 0.7) * tailOn;
+    float tailVein = smoothstep(0.72, 0.96, sin(atan(p.y, max(tx, 1e-3)) * 26.0 + 1.2)) * tail;
     // sirip punggung dan sirip dada
     float dorsal = (1.0 - smoothstep(0.0, 0.018, abs(p.y - (0.12 + 0.03 * sin((p.x + 0.18) * 19.0))))) * step(-0.16, p.x) * step(p.x, 0.16) * step(0.0, p.y);
     float finC = p.x - 0.02;
@@ -709,8 +712,8 @@ vec3 holoKoi(vec2 q, float g, float B, float lite, out float cover){
     vec2 ep = p - vec2(0.215, 0.032);
     float eye = exp(-dot(ep, ep) / 0.0007);
     float gill = exp(-sq((p.x - 0.115 + 0.03 * sin(p.y * 16.0)) / 0.012)) * smoothstep(0.105, 0.02, abs(p.y)) * body;
-    vec3 L = col * body * (0.22 + 0.36 * scales) * scan;
-    L += mix(col, vec3(1.0), 0.5) * (rim * 1.55 + tail * 0.22 + tailRim * 1.3 + dorsal * 0.7 + fin * 0.7 + gill * 0.75) * scan;
+    vec3 L = col * (body + tail * 0.72) * (0.30 + 0.42 * scales) * scan;
+    L += mix(col, vec3(1.0), 0.5) * (rim * 1.55 + tailRim * 1.35 + tailVein * 0.55 + dorsal * 0.7 + fin * 0.7 + gill * 0.75) * scan;
     L += mix(col, vec3(1.0), 0.3) * body * scales * 0.14 * scan;
     L += (vec3(1.0, 0.9, 0.75) * 2.0 + c3 * 0.6) * eye + col * gl * 0.4;
     L += col * exp(-sq((e - 1.02) / 0.32)) * 0.28 * scan;
