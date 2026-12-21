@@ -869,7 +869,7 @@ export function CyberFrame({
       )}
 
       {/* Halo sinar surgawi di belakang segalanya */}
-      {!compact && look.bloom > 0 && <KiRays c1={c1} c2={c2} c3={c3} level={look.bloom} />}
+      {!compact && look.bloom > 0 && <KiRays c1={c1} c2={c2} c3={c3} level={look.bloom as 1 | 2} />}
 
       <div aria-hidden="true" className={"pointer-events-none absolute inset-0 " + (look.prism ? "ki-hue" : "")}>
         <div className="ki-zoom absolute inset-0">

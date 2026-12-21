@@ -17,8 +17,7 @@ export default function TestLogout() {
     try {
       localStorage.removeItem("fude_test_seeded");
       await resetFudeLocalAccountData();
-      setInfo("reset done, reloading...");
-      window.location.reload();
+      setInfo("after reset: xp=" + localStorage.getItem("fude_xp") + " progress=" + localStorage.getItem("fude_progress") + " sync=" + localStorage.getItem("fude_sync_user_id"));
     } catch (e) {
       setInfo("error: " + (e instanceof Error ? e.message : String(e)));
     }
