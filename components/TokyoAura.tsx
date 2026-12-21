@@ -1185,43 +1185,61 @@ function init() {
   const scene = makeProg(ctx, VS, FS, ["c1", "c2", "c3", "t", "power", "grade", "lite", "pxq", "atlas"]);
   const bright = makeProg(ctx, VS, BRIGHT_FS, ["tex", "px", "thr", "knee"]);
   const blur = makeProg(ctx, VS, BLUR_FS, ["tex", "dir"]);
-  const comp = makeProg(ctx, VS, COMP_FS, ["scene", "b1", "b2", "k1", "k2", "ca"]);
-  if (!scene || !bright || !blur || !comp) { failed = true; return null; }
-  progs = { scene, bright, blur, comp };
+  const comp = makeProg(ctx, VS, COMP_FS, ["scene", "b1", "b2", "streak", "c1", "c2", "k1", "k2", "ks", "ca", "uT", "uBoom", "uShock", "uLite"]);
+  const particles = makeProg(ctx, PARTICLE_VS, PARTICLE_FS, ["c1", "c2", "c3", "t", "power", "grade"]);
+  if (!scene || !bright || !blur || !comp || !particles) { failed = true; return null; }
+  progs = { scene, bright, blur, comp, particles, count: PARTICLE_COUNT };
   atlasTex = makeAtlas(ctx);
   if (!atlasTex) { failed = true; return null; }
+  // Target RGBA16F untuk bloom HDR bila GPU mengizinkan; kalau tidak, jatuh ke RGBA8.
+  hdrMode = !!ctx.getExtension("EXT_color_buffer_float");
+  vaoQuad = ctx.createVertexArray();
+  ctx.bindVertexArray(vaoQuad);
   ctx.bindBuffer(ctx.ARRAY_BUFFER, ctx.createBuffer());
   ctx.bufferData(ctx.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), ctx.STATIC_DRAW);
   ctx.enableVertexAttribArray(0);
   ctx.vertexAttribPointer(0, 2, ctx.FLOAT, false, 0, 0);
+  vaoParticle = ctx.createVertexArray();
+  ctx.bindVertexArray(null);
   ctx.disable(ctx.BLEND);
   ctx.canvas.addEventListener("webglcontextlost", (e) => {
     e.preventDefault();
     gl = null;
     progs = null;
     atlasTex = null;
+    vaoQuad = null;
+    vaoParticle = null;
+    hdrMode = false;
     rigs.clear();
   });
   gl = ctx;
   return gl;
 }
 
-function makeTarget(ctx: WebGL2RenderingContext, w: number, h: number): Tgt | null {
+function makeTarget(ctx: WebGL2RenderingContext, w: number, h: number, hdr: boolean): Tgt | null {
   const tex = ctx.createTexture();
   const fbo = ctx.createFramebuffer();
   if (!tex || !fbo) return null;
-  ctx.bindTexture(ctx.TEXTURE_2D, tex);
-  ctx.texImage2D(ctx.TEXTURE_2D, 0, ctx.RGBA, w, h, 0, ctx.RGBA, ctx.UNSIGNED_BYTE, null);
-  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_MIN_FILTER, ctx.LINEAR);
-  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_MAG_FILTER, ctx.LINEAR);
-  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_WRAP_S, ctx.CLAMP_TO_EDGE);
-  ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_WRAP_T, ctx.CLAMP_TO_EDGE);
-  ctx.bindFramebuffer(ctx.FRAMEBUFFER, fbo);
-  ctx.framebufferTexture2D(ctx.FRAMEBUFFER, ctx.COLOR_ATTACHMENT0, ctx.TEXTURE_2D, tex, 0);
-  const ok = ctx.checkFramebufferStatus(ctx.FRAMEBUFFER) === ctx.FRAMEBUFFER_COMPLETE;
-  ctx.bindFramebuffer(ctx.FRAMEBUFFER, null);
-  ctx.bindTexture(ctx.TEXTURE_2D, null);
-  return ok ? { tex, fbo, w, h } : null;
+  const setup = (internal: number, type: number) => {
+    ctx.bindTexture(ctx.TEXTURE_2D, tex);
+    ctx.texImage2D(ctx.TEXTURE_2D, 0, internal, w, h, 0, ctx.RGBA, type, null);
+    ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_MIN_FILTER, ctx.LINEAR);
+    ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_MAG_FILTER, ctx.LINEAR);
+    ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_WRAP_S, ctx.CLAMP_TO_EDGE);
+    ctx.texParameteri(ctx.TEXTURE_2D, ctx.TEXTURE_WRAP_T, ctx.CLAMP_TO_EDGE);
+    ctx.bindFramebuffer(ctx.FRAMEBUFFER, fbo);
+    ctx.framebufferTexture2D(ctx.FRAMEBUFFER, ctx.COLOR_ATTACHMENT0, ctx.TEXTURE_2D, tex, 0);
+    const ok = ctx.checkFramebufferStatus(ctx.FRAMEBUFFER) === ctx.FRAMEBUFFER_COMPLETE;
+    ctx.bindFramebuffer(ctx.FRAMEBUFFER, null);
+    ctx.bindTexture(ctx.TEXTURE_2D, null);
+    return ok;
+  };
+  let ok = hdr ? setup(ctx.RGBA16F, ctx.HALF_FLOAT) : false;
+  if (!ok) ok = setup(ctx.RGBA8, ctx.UNSIGNED_BYTE);
+  if (ok) return { tex, fbo, w, h };
+  ctx.deleteTexture(tex);
+  ctx.deleteFramebuffer(fbo);
+  return null;
 }
 
 function getRig(ctx: WebGL2RenderingContext, size: number): Rig | null {
@@ -1230,7 +1248,7 @@ function getRig(ctx: WebGL2RenderingContext, size: number): Rig | null {
   if (rigs.size >= 6) {
     const oldest = rigs.keys().next().value as number;
     const o = rigs.get(oldest)!;
-    for (const tg of [o.A, o.B, o.C, o.D, o.E]) {
+    for (const tg of [o.A, o.B, o.C, o.D, o.E, o.S1, o.S2]) {
       ctx.deleteTexture(tg.tex);
       ctx.deleteFramebuffer(tg.fbo);
     }
@@ -1238,13 +1256,15 @@ function getRig(ctx: WebGL2RenderingContext, size: number): Rig | null {
   }
   const q = Math.max(8, Math.round(size / 4));
   const e = Math.max(4, Math.round(size / 8));
-  const A = makeTarget(ctx, size, size);
-  const B = makeTarget(ctx, q, q);
-  const C = makeTarget(ctx, q, q);
-  const D = makeTarget(ctx, e, e);
-  const E = makeTarget(ctx, e, e);
-  if (!A || !B || !C || !D || !E) return null;
-  const rig = { A, B, C, D, E };
+  const A = makeTarget(ctx, size, size, hdrMode);
+  const B = makeTarget(ctx, q, q, hdrMode);
+  const C = makeTarget(ctx, q, q, hdrMode);
+  const D = makeTarget(ctx, e, e, hdrMode);
+  const E = makeTarget(ctx, e, e, hdrMode);
+  const S1 = makeTarget(ctx, q, q, hdrMode);
+  const S2 = makeTarget(ctx, q, q, hdrMode);
+  if (!A || !B || !C || !D || !E || !S1 || !S2) return null;
+  const rig = { A, B, C, D, E, S1, S2 };
   rigs.set(size, rig);
   return rig;
 }
@@ -1253,6 +1273,7 @@ function pass(ctx: WebGL2RenderingContext, prog: Prog, to: Tgt | null, vp: [numb
   ctx.bindFramebuffer(ctx.FRAMEBUFFER, to ? to.fbo : null);
   ctx.viewport(vp[0], vp[1], vp[2], vp[3]);
   ctx.useProgram(prog.p);
+  ctx.bindVertexArray(vaoQuad);
   inputs.forEach((tx, i) => {
     ctx.activeTexture(ctx.TEXTURE0 + i);
     ctx.bindTexture(ctx.TEXTURE_2D, tx);
@@ -1277,6 +1298,12 @@ export function cyberSurge(t: number, tier = TMAX): number {
 
 type Frame = { rgb: number[][]; t: number; power: number; grade: number; lite: boolean; surge: number };
 
+const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
+const smooth01 = (a: number, b: number, x: number) => {
+  const k = clamp01((x - a) / (b - a));
+  return k * k * (3 - 2 * k);
+};
+
 function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
   const g = init();
   if (!g || g.isContextLost() || !progs || !atlasTex) return null;
@@ -1284,10 +1311,17 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
   if (out.width < size || out.height < size) out.width = out.height = Math.max(out.width, out.height, size);
   const rig = getRig(g, size);
   if (!rig) return null;
-  const { scene, bright, blur, comp } = progs;
-  const { A, B, C, D, E } = rig;
+  const { scene, bright, blur, comp, particles, count } = progs;
+  const { A, B, C, D, E, S1, S2 } = rig;
   // 0 di bawah mythic, naik ke 1 tepat di tier legendary pertama: bloom legendary dibuat lebih tenang agar detailnya terbaca.
-  const lg = Math.min(1, Math.max(0, f.grade * TMAX - (T_LEG - 1)));
+  const T = f.grade * TMAX;
+  const lg = clamp01(T - (T_LEG - 1));
+  // Status BOOM yang sama dengan shader scene, dipakai untuk refraksi dan aberasi di composite.
+  const shock = (f.t % SURGE_P) - SURGE_AT;
+  const kL = smooth01(T_LEG - 1, T_LEG, T);
+  const mega = kL * (Math.floor(f.t / SURGE_P) % 2);
+  const sg = 0.22 + 0.085 * T;
+  const boom = shock > 0 ? Math.min(Math.exp(-shock * 3.2) * sg * (1 + (0.6 - 0.15 * kL) * mega), 1.7 - 0.5 * kL) : 0;
 
   pass(g, scene, A, [0, 0, size, size], [atlasTex], (u) => {
     (["c1", "c2", "c3"] as const).forEach((n, i) => g.uniform3f(u[n], f.rgb[i][0], f.rgb[i][1], f.rgb[i][2]));
@@ -1298,6 +1332,25 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
     g.uniform1f(u.pxq, size / (2 * SPAN));
     g.uniform1i(u.atlas, 0);
   });
+
+  // Partikel instanced: aditif ke target scene (HDR) sebelum bright-pass, jadi ikut mekar di bloom.
+  if (vaoParticle) {
+    g.bindFramebuffer(g.FRAMEBUFFER, A.fbo);
+    g.viewport(0, 0, size, size);
+    g.useProgram(particles.p);
+    g.bindVertexArray(vaoParticle);
+    g.enable(g.BLEND);
+    g.blendEquation(g.FUNC_ADD);
+    g.blendFunc(g.ONE, g.ONE);
+    (["c1", "c2", "c3"] as const).forEach((n, i) => g.uniform3f(particles.u[n], f.rgb[i][0], f.rgb[i][1], f.rgb[i][2]));
+    g.uniform1f(particles.u.t, f.t % 640);
+    g.uniform1f(particles.u.power, f.power);
+    g.uniform1f(particles.u.grade, f.grade);
+    g.drawArraysInstanced(g.TRIANGLES, 0, 6, count);
+    g.disable(g.BLEND);
+    g.bindVertexArray(null);
+  }
+
   pass(g, bright, B, [0, 0, B.w, B.h], [A.tex], (u) => {
     g.uniform1i(u.tex, 0);
     g.uniform2f(u.px, 1 / size, 1 / size);
@@ -1309,21 +1362,32 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
       g.uniform1i(u.tex, 0);
       g.uniform2f(u.dir, dx / from.w, dy / from.h);
     });
+  // Bloom dua tingkat: ketat di 1/4 lalu lebar di 1/8.
   blurPass(B, C, 1, 0);
   blurPass(C, B, 0, 1);
   blurPass(B, D, 1.5, 0);
   blurPass(D, E, 0, 1.5);
   blurPass(E, D, 1.5, 0);
   blurPass(D, E, 0, 1.5);
-  pass(g, comp, null, [0, out.height - size, size, size], [A.tex, B.tex, E.tex], (u) => {
+  // Streak anamorfik: bloom ketat direntangkan horizontal di beberapa lintasan.
+  blurPass(B, S1, 3, 0);
+  blurPass(S1, S2, 6, 0);
+  blurPass(S2, S1, 10, 0);
+  pass(g, comp, null, [0, out.height - size, size, size], [A.tex, B.tex, E.tex, S1.tex], (u) => {
     g.uniform1i(u.scene, 0);
     g.uniform1i(u.b1, 1);
     g.uniform1i(u.b2, 2);
-    // BOOM: bloom menggembung dan RGB terpisah lebar
-    // bloom dan aberasi dasar ikut naik bersama rank, jadi legendary selalu lebih "berpendar" dari rare
-    g.uniform1f(u.k1, (0.7 + 0.25 * f.grade + 0.3 * f.surge) * (1 - 0.34 * lg));
-    g.uniform1f(u.k2, (0.85 + 0.35 * f.grade + 0.5 * f.surge) * (1 - 0.34 * lg));
-    g.uniform1f(u.ca, (0.004 + 0.006 * f.grade + 0.02 * f.surge) * (1 - 0.4 * lg));
+    g.uniform1i(u.streak, 3);
+    (["c1", "c2"] as const).forEach((n, i) => g.uniform3f(u[n], f.rgb[i][0], f.rgb[i][1], f.rgb[i][2]));
+    // BOOM: bloom menggembung, streak memanjang, RGB terpisah lebar, shockwave membengkokkan seluruh lapisan.
+    g.uniform1f(u.k1, (0.72 + 0.25 * f.grade + 0.3 * f.surge) * (1 - 0.34 * lg));
+    g.uniform1f(u.k2, (0.88 + 0.35 * f.grade + 0.5 * f.surge) * (1 - 0.34 * lg));
+    g.uniform1f(u.ks, (0.42 + 0.3 * f.grade + 0.55 * f.surge) * (1 - 0.3 * lg));
+    g.uniform1f(u.ca, (0.003 + 0.005 * f.grade + 0.015 * f.surge) * (1 - 0.35 * lg));
+    g.uniform1f(u.uT, f.t % 640);
+    g.uniform1f(u.uBoom, boom);
+    g.uniform1f(u.uShock, shock > 0 && shock < 1.4 ? shock : -1);
+    g.uniform1f(u.uLite, f.lite ? 1 : 0);
   });
   return out;
 }
