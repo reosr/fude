@@ -545,7 +545,8 @@ void main(){
   float flash = (bt >= 0.0 ? exp(-bt * 13.0) : 0.0) * surgeOn;
   float cyc = floor(t / SURGE_P);
   float mega = kL * step(0.5, mod(cyc, 2.0)) * surgeOn * (bt >= 0.0 ? exp(-bt * 1.9) : charge * charge * 0.55);
-  float B = boom + charge * charge * 0.28 * surgeOn + mega * 0.55;
+  // B ditekan supaya BOOM tetap meledak warna-warni, bukan putih total.
+  float B = min(boom + charge * charge * 0.28 * surgeOn + mega * 0.55, 0.48);
   float kick = (bt >= 0.0 ? exp(-bt * 2.2) : 0.0) * surgeOn;
   float flow = t * 0.28 + kick * 0.32;
   float sgv = boom + flash * 0.7;
