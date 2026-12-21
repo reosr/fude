@@ -54,7 +54,7 @@ async function commitAdminGacha({
     .maybeSingle();
   if (readError) throw new Error("ADMIN_GACHA_ECONOMY_FAILED");
 
-  const rollXp = rewards.reduce((sum, reward) => {
+  const rollXp = rewards.reduce<number>((sum, reward) => {
     const item = reward as { kind?: string; xp?: number };
     return item.kind === "xp-scroll" && typeof item.xp === "number"
       ? sum + item.xp
