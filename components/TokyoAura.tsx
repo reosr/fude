@@ -625,10 +625,10 @@ vec3 gridFloor(vec2 q, float k, float B){
 vec3 shinkansen(vec2 q, float B, float on){
   if (on < 0.003) return vec3(0.0);
   float px = mod(t * 1.15, 7.6) - 4.2;
-  float py = -1.02 + 0.025 * sin(t * 1.4);
+  float py = -0.86 + 0.025 * sin(t * 1.4);
   vec2 p = q - vec2(px, py);
   float nose = clamp((p.x - 0.20) / 0.52, 0.0, 1.0);
-  float halfH = mix(0.060, 0.006, nose * nose);
+  float halfH = mix(0.072, 0.007, nose * nose);
   float inX = step(-0.68, p.x) * step(p.x, 0.72);
   float dY = abs(p.y) - halfH;
   float body = inX * (1.0 - smoothstep(-0.004, 0.004, dY));
@@ -646,18 +646,19 @@ vec3 shinkansen(vec2 q, float B, float on){
   float flick = 0.86 + 0.14 * sin(t * 24.0 + p.x * 20.0);
   vec3 col = mix(c1, c3, 0.35);
   vec3 L = vec3(0.0);
-  L += col * body * 0.14;
-  L += mix(col, vec3(1.0), 0.35) * rim * 0.95;
-  L += vec3(1.0, 0.82, 0.55) * win * 0.78;
-  L += mix(c2, vec3(1.0), 0.25) * stripe * 0.9;
-  L += vec3(1.0, 0.95, 0.85) * head * 1.5;
-  L += mix(col, vec3(1.0), 0.5) * beam * 0.55;
-  L += c2 * wake * 0.6;
+  L += col * body * 0.24;
+  L += mix(col, vec3(1.0), 0.35) * rim * 1.15;
+  L += vec3(1.0, 0.86, 0.62) * win * 0.95;
+  L += mix(c2, vec3(1.0), 0.25) * stripe * 1.05;
+  L += vec3(1.0, 0.95, 0.85) * head * 1.8;
+  L += mix(col, vec3(1.0), 0.5) * beam * 0.75;
+  L += c2 * wake * 0.8;
   return L * flick * on;
 }
 
 // ---------- Holo-koi: ikan koi hologram raksasa berenang mengelilingi avatar (epic+) ----------
-vec3 holoKoi(vec2 q, float g, float B, float lite){
+vec3 holoKoi(vec2 q, float g, float B, float lite, out float cover){
+  cover = 0.0;
   float T = g * TMAX;
   if (T < T_EPIC - 0.6 || lite > 0.5) return vec3(0.0);
   vec3 acc = vec3(0.0);
@@ -701,6 +702,8 @@ vec3 holoKoi(vec2 q, float g, float B, float lite){
     float scales = 0.5 + 0.5 * sin(p.x * 72.0 + sin(p.y * 48.0) * 2.0);
     float scan = 0.72 + 0.28 * sin(q.y * 92.0 - t * 9.0 + fi);
     float gl = step(0.9, hash(vec2(floor(p.y * 30.0 + fi * 7.0), floor(t * 9.0)))) * body * 0.35;
+    // badan koi menutup cahaya di belakangnya supaya siluet hologram terbaca di tengah keramaian kota
+    cover = max(cover, clamp(max(body, tail), 0.0, 1.0) * on);
     vec3 col = mix(c1, c2, smoothstep(-0.35, 0.28, p.x));
     col = mix(col, c3, smoothstep(0.12, 0.32, p.x) * 0.5);
     vec2 ep = p - vec2(0.215, 0.028);
@@ -841,7 +844,12 @@ void main(){
   }
   hf += trails(qs, g, B);
   hf += petals(qs, g);
-  if (lite < 0.5) hf += holoKoi(qs, g, B, lite);
+  if (lite < 0.5) {
+    float kcover = 0.0;
+    vec3 koiL = holoKoi(qs, g, B, lite, kcover);
+    hf = hf * (1.0 - 0.74 * kcover) + koiL;
+    hb *= 1.0 - 0.5 * kcover;
+  }
 
   // naga neon (legendary): tier 13 membawa dua naga yang berlawanan arah
   if (lite < 0.5 && kL > 0.003) {
