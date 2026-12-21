@@ -157,7 +157,7 @@ export async function POST(request: Request) {
 
     // Admin memakai token tak terbatas: hadiah tetap disimpan ke akun, tetapi
     // token tidak dicek dan tidak dipotong.
-    if (await isEconomyAdmin(service, userId)) {
+    if (await isEconomyAdmin(userId)) {
       const adminEconomy = await commitAdminGacha({
         service,
         userId,

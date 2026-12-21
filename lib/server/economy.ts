@@ -42,11 +42,13 @@ export function createEconomyServiceClient() {
   });
 }
 
-export async function isEconomyAdmin(
-  service: ReturnType<typeof createEconomyServiceClient>,
-  userId: string
-): Promise<boolean> {
-  const { data, error } = await service
+export async function isEconomyAdmin(userId: string): Promise<boolean> {
+  // Query dengan sesi pengguna sendiri (RPC/REST memakai cookies login),
+  // karena policy RLS hanya mengizinkan pengguna membaca barisnya sendiri.
+  // Service role tidak dipakai di sini karena belum punya izin SELECT
+  // pada tabel fude_analytics_admins.
+  const supabase = await createUserSupabase();
+  const { data, error } = await supabase
     .from("fude_analytics_admins")
     .select("user_id")
     .eq("user_id", userId)

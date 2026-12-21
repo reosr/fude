@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { getRenderScale } from "@/lib/device-tier";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 
-/** KYUBI NEON: ekor rubah plasma, torii neon, matahari garis, hujan katakana, api roh, tebasan. */
+/** RAIJIN OVERDRIVE: warp, pusaran plasma, taiko petir, tanduk oni, hantaman kanji, ledakan. */
 type Props = {
   colors: [string, string, string];
   strength: number;
@@ -15,8 +15,8 @@ type Props = {
   compact?: boolean;
 };
 
-const PERIOD = 6;
-const CUT = 0.8;
+const PERIOD = 3;
+const CUT = 0.5;
 const KANA = "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン狐火夜桜雷神影魂刃零龍電脳鬼斬閃夢";
 
 const VS = `#version 300 es
@@ -46,147 +46,113 @@ void main(){
   vec2 q0 = v * ${AURA_SPAN.toFixed(3)} + vec2(0., ${(AURA_LIFT * 2).toFixed(3)});
   float epic = step(4.5, tier), myth = step(7.5, tier), leg = step(10.5, tier);
   float su = mod(t, ${PERIOD}.) - ${CUT};
-  float hit = su > 0. ? exp(-su * 3.5) * epic : 0.;
+  float hit = su > 0. ? exp(-su * 3.) : 0.;
+  float charge = su < 0. ? 1. + su / ${CUT} : 0.;
   float cyc = floor(t / ${PERIOD}.);
+  float power2 = .55 + .15 * step(.5, tier) + .1 * epic + .1 * myth + .1 * leg;
 
-  // glitch: irisan layar tergeser saat tebasan
-  vec2 q = q0;
-  float row = floor(q.y * 11.);
-  q.x += (hash(vec2(row, floor(t * 24.))) - .5) * .5 * hit * step(.55, hash(vec2(row, cyc)));
+  // guncangan kamera + zoom hentakan + irisan glitch
+  vec2 q = q0 + (vec2(hash(vec2(floor(t * 40.), 1.)), hash(vec2(floor(t * 40.), 2.))) - .5) * .18 * hit * epic;
+  q *= 1. + .13 * hit - .05 * charge;
+  float row = floor(q.y * 9.);
+  q.x += (hash(vec2(row, floor(t * 30.))) - .5) * .9 * hit * step(.6, hash(vec2(row, cyc)));
   float r = length(q), a = atan(q.y, q.x);
   float outside = smoothstep(.99, 1.04, r);
+  vec3 hot = mix(c3, vec3(1), .5);
   vec3 col = vec3(0);
 
-  // matahari neon bergaris
-  float stripe = step(.28 + .3 * clamp(-q.y * .5 + .5, 0., 1.), fract(q.y * 7. + t * .6));
-  float sun = 1. - smoothstep(1.6, 1.63, r);
-  col += mix(c2, c3, clamp(q.y * .6 + .3, 0., 1.)) * sun * stripe * .28;
-  col += c2 * ln(r - 1.63, .014) * .6;
-
-  // hujan katakana
-  if (lite < .5) {
-    float cx = floor(q.x * 8.), sp = .7 + hash(vec2(cx, 3.)) * 1.3;
-    float y = q.y * 7. + t * sp * 5.;
-    vec2 id = vec2(cx, floor(y));
-    float g = floor(hash(id + floor(t * 3. + hash(id) * 5.)) * 64.);
-    vec2 f = vec2(fract(q.x * 8.), 1. - fract(y));
-    float ch = textureLod(atlas, (vec2(mod(g, 8.), floor(g / 8.)) + f) / 8., 0.).a;
-    float trail = fract(-floor(y) / 14. - hash(vec2(cx, 8.)));
-    col += mix(c1, vec3(1), step(.93, trail) * .8) * ch * pow(trail, 3.) * smoothstep(1.1, 1.5, abs(q.x)) * .9;
+  // terowongan warp: garis kecepatan
+  for (int i = 0; i < 2; i++) {
+    float fi = float(i), n = 46. + fi * 30.;
+    float x = (a / TAU + .5) * n, id = floor(x);
+    float h = hash(vec2(id, fi));
+    float s = fract(log(max(r, .3)) * (.8 + h) - t * (1.6 + 2. * h) - hit * 1.5 + h * 9.);
+    col += mix(c1, c2, h) * ln(fract(x) - .5, .13) * pow(s, 5.) * step(.35, h) * 1.5 * smoothstep(1.1, 1.6, r);
   }
 
-  // torii neon (epic+)
-  if (epic > .5) {
-    float x = abs(q.x);
-    float d = box(vec2(q.x, q.y - 1.38 - .085 * q.x * q.x), vec2(1.8, .075));
-    d = min(d, box(q - vec2(0, 1.06), vec2(1.55, .045)));
-    d = min(d, box(vec2(x - 1.34 - (.4 - q.y) * .05, q.y + .2), vec2(.07, 1.55)));
-    float flick = .8 + .2 * step(.08, hash(vec2(floor(t * 14.), 2.)));
-    vec3 tc = mix(vec3(1, .08, .25), c2, .25);
-    col += tc * (ln(d, .016) * 1.5 + exp(-abs(d) * 14.) * .35 + step(d, 0.) * .12) * flick;
-    col += vec3(1) * ln(d, .007) * pow(.5 + .5 * sin(q.x * 3. + q.y * 3. - t * 5.), 12.);
-  }
+  // pusaran plasma spiral
+  float sw = a * 3. + log(max(r, .4)) * 7. - t * 5.;
+  float pl = fbm(vec2(r * 3. - t * 3., a * 3. + sin(sw) * .8));
+  float arm = pow(.5 + .5 * sin(sw + pl * 5.), 4.);
+  col += mix(c1, c2, pl) * (arm * pl * 2.2 + pow(pl, 4.) * 2.5) * exp(-(r - 1.) * 1.7);
 
-  // ekor kyubi: api plasma yang meliuk
-  float n = tier > 10.5 ? 9. : max(1., min(tier, 8.));
-  float spread = min(.55, 4.6 / n);
-  for (int i = 0; i < 9; i++) {
+  // mahkota api ledakan di bingkai
+  float f = fbm(vec2(a * 6. + sin(a * 3. + t), r * 3.5 - t * 6.));
+  float reach = .18 + .75 * pow(f, 2.) + .3 * hit;
+  float flame = smoothstep(reach, 0., r - 1.) * f;
+  col += mix(c2, hot, flame) * flame * 2.4;
+
+  // taiko Raijin berputar dengan tomoe
+  float drums = 3. + 2. * epic + 2. * myth + leg;
+  float R = 1.62 + .16 * hit;
+  col += c3 * ln(r - R, .012) * .9;
+  float da = TAU / drums;
+  float spin = t * .9 + cyc * da * .5;
+  float k = floor((a - spin) / da + .5);
+  float ca = k * da + spin;
+  vec2 p = q - vec2(cos(ca), sin(ca)) * R;
+  float pr = length(p), pa = atan(p.y, p.x) + t * 6.;
+  float ds = .25 + .05 * hit;
+  if (pr < ds) {
+    float tomoe = step(0., sin(pa * 3. + pr / ds * 6.));
+    col = mix(vec3(.02, .0, .05), mix(c2, hot, tomoe), .25 + .75 * tomoe);
+  }
+  col += hot * ln(pr - ds, .018) * 1.6 + c1 * ln(pr - ds - .065, .01) + c2 * exp(-pr * 9.) * hit * 2.;
+
+  // petir liar: antar taiko dan menyambar keluar
+  float st = floor(t * 18.);
+  float j = (fbm(vec2(a * 9., st * 3.1)) - .5) * .5 + (noise(vec2(a * 34., st)) - .5) * .12;
+  float bz = ln(r - R - j, .011) + ln(r - R - j, .05) * .3;
+  col += mix(c1, vec3(1), .65) * bz * 1.6 * step(.3, hash(vec2(k, st)));
+  for (int i = 0; i < 5; i++) {
     float fi = float(i);
-    if (fi >= n) break;
-    float an = PI * .5 + (fi - (n - 1.) * .5) * spread + .14 * sin(t * 1.3 + fi * 1.9);
-    vec2 p = rot(-an) * (q - vec2(0, -.25));
-    float L = 2.15 + .2 * sin(fi * 2.4 + t * 2.);
-    float u = p.x / L;
-    if (u < 0. || u > 1.1) continue;
-    float w = p.y - sin(u * 5. - t * 3.4 + fi * 1.7) * .25 * u - (fi - (n - 1.) * .5) * .06 * u * u * 4.;
-    float fl = fbm(vec2(p.x * 3.5 - t * 4., w * 6. + fi * 7.));
-    float hw = .25 * pow(max(sin(PI * pow(clamp(u, 0., 1.), .8)), 0.), .8) * (.65 + .7 * fl);
-    float d = abs(w) - hw;
-    vec3 tc = mix(c1, c2, smoothstep(.35, .85, u + (fl - .5) * .5));
-    tc = mix(tc, c3, smoothstep(.75, 1., u));
-    float body = (1. - smoothstep(-.06, .02, d)) * (.18 + .7 * pow(fl, 2.));
-    col += (tc * (body + ln(d, .014) * .85 + exp(-max(d, 0.) * 13.) * .12) + vec3(1) * ln(w, .012) * pow(fract(u * 2. - t * 1.2 + fi * .3), 8.))
-           * smoothstep(1.0, 1.35, r) * (1. - smoothstep(.92, 1.1, u));
+    if (fi >= 1. + epic + myth + leg * 2. && hit < .2) break;
+    float a0 = hash(vec2(st, fi)) * TAU;
+    float d = (mod(a - a0 + PI, TAU) - PI + (fbm(vec2(r * 8., st + fi * 7.)) - .5) * .9) * r;
+    col += mix(c2, vec3(1), .7) * (ln(d, .012) + ln(d, .07) * .25) * outside * 1.5;
   }
 
-  // telinga rubah (mythic+)
+  // tanduk oni raksasa (mythic+)
   if (myth > .5) {
-    vec2 p = vec2(abs(q.x), q.y);
-    p = rot(.52) * (p - vec2(.52, .88));
-    p.y -= .06;
-    float d = max(abs(p.x) * 1.9 + p.y - .55, -p.y);
-    float d2 = max(abs(p.x) * 2.4 + p.y - .34, .06 - p.y);
-    if (d < 0.) col = mix(col, c1 * .12, outside * .9);
-    col += (mix(c3, vec3(1), .3) * ln(d, .018) * 1.4 + c2 * (ln(d2, .012) + step(d2, 0.) * .35)) * outside;
-  }
-
-  // mandala berputar (legendary)
-  if (leg > .5) {
-    float k = abs(fract((a + t * .18) / TAU * 24.) - .5);
-    col += c3 * step(k, .12 * (1. - smoothstep(1.7, 2.3, r))) * smoothstep(1.72, 1.78, r) * (1. - smoothstep(1.9, 2.3, r)) * .7;
-    float ph = fract(t * .5);
-    col += c1 * ln(r - 1. - ph * 1.3, .02 + ph * .04) * (1. - ph);
-  }
-
-  col *= outside * (1. - smoothstep(2.0, 2.5, r));
-
-  // bingkai: dua busur energi berkejaran
-  float wob = (fbm(vec2(a * 5., t * 3.)) - .5) * .07;
-  col += mix(c1, c2, .5 + .5 * sin(a * 2. - t * 3.)) * (ln(r - 1.035 - wob, .016) + ln(r - 1.035, .008));
-  col += vec3(1) * ln(r - 1.035, .012) * (pow(.5 + .5 * cos(a - t * 2.6), 30.) + pow(.5 + .5 * cos(a + t * 1.9), 30.));
-
-  // kelopak sakura neon berjatuhan
-  if (lite < .5) for (int l = 0; l < 2; l++) {
-    float fl = float(l);
-    vec2 p = q0 * (2.6 + fl * 1.6);
-    p.y += t * (1.1 + fl * .5); p.x += sin(p.y * .9 + t + fl * 3.) * .35;
-    vec2 id = floor(p), f = fract(p) - .5;
-    if (hash(id + fl * 31.) > .84) {
-      f = rot(t * (1. + hash(id) * 3.)) * f;
-      float d = length(f * vec2(1., 2.1)) - .17 + .07 * ln(f.y, .05) * step(0., f.x);
-      col += mix(vec3(1, .45, .75), c3, .25) * (1. - smoothstep(-.02, .03, d)) * outside * (1. - smoothstep(1.8, 2.4, r)) * .85;
+    vec2 h = vec2(abs(q.x), q.y);
+    float u = clamp((h.y - .75) / 1.45, 0., 1.);
+    float cx = .45 + .85 * u * u;
+    float d = abs(h.x - cx) - .17 * (1. - u);
+    if (h.y > .75 && h.y < 2.2 && outside > .5) {
+      if (d < 0.) col = mix(vec3(.08, 0., .03), c2, pow(fract(u * 5. - t * 3.), 3.));
+      col += hot * ln(d, .018) * 1.8;
     }
   }
 
-  // api roh mengorbit, lewat depan dan belakang foto (mythic+)
-  if (myth > .5) for (int i = 0; i < 5; i++) {
-    float fi = float(i);
-    if (fi >= (leg > .5 ? 5. : 3.)) break;
-    for (int j = 0; j < 7; j++) {
-      float fj = float(j);
-      float th = t * 1.5 + fi * TAU / (leg > .5 ? 5. : 3.) - fj * .085;
-      vec2 c = rot(.25 * sin(t * .4)) * vec2(cos(th) * 1.38, sin(th) * .55 - .25);
-      if (sin(th) > 0. && r < 1.02) continue;
-      vec2 d = q - c - vec2(0, fj * .018);
-      float s = .085 * (1. - fj / 8.);
-      float fire = exp(-dot(d, d) / (s * s) * (1. + noise(d * 20. - t * 8.)));
-      col += mix(c2, c3, fj / 7.) * fire * .55 + vec3(1) * pow(fire, 5.) * step(fj, .5);
+  // hantaman kanji
+  if (epic > .5 && su > 0.) {
+    float g = leg > .5 ? 59. : (myth > .5 ? 56. : 50.);
+    vec2 uv = q / (2.6 + 3. * exp(-su * 16.)) + .5;
+    if (uv.x > 0. && uv.x < 1. && uv.y > 0. && uv.y < 1.) {
+      float ch = textureLod(atlas, (vec2(mod(g, 8.), floor(g / 8.)) + vec2(uv.x, 1. - uv.y)) / 8., 0.).a;
+      col += mix(vec3(1, .05, .2), vec3(1), exp(-su * 9.)) * ch * exp(-su * 3.5) * 1.6 * mix(.45, 1., outside);
     }
   }
 
-  // tebasan iaido (epic+), melintas di atas foto
-  if (hit > .001) {
-    float an = .35 + hash(vec2(cyc, 4.)) * .5;
-    float d = dot(q0, vec2(-sin(an), cos(an)));
-    float along = dot(q0, vec2(cos(an), sin(an)));
-    float head = 1. - smoothstep(-.1, .1, along - (su * 22. - 2.4));
-    float taper = max(0., 1. - along * along / 5.);
-    col += (vec3(1) * ln(d, .004 + .02 * taper * exp(-su * 6.)) * 2. + c1 * ln(d, .11) * .7) * head * taper * exp(-su * 3.);
-    col += c3 * ln(r - 1. - su * 2.6, .025 + su * .08) * hit * outside;
-    float sp = hash(vec2(floor(a * 22.), cyc));
-    col += mix(c2, vec3(1), .5) * step(.6, sp) * ln(r - 1.1 - su * (1. + 3. * sp), .1) * ln(fract(a * 22.) - .5, .14) * hit * 2.;
+  // ledakan: tiga gelombang kejut + percikan
+  if (su > 0.) for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float rr = 1. + max(su - fi * .1, 0.) * 3.2;
+    col += mix(c1, c3, fi * .5) * ln(r - rr, .03 + .06 * su) * exp(-su * 2.) * 1.8 * outside;
+    float x = a / TAU * (50. + fi * 23.), h = hash(vec2(floor(x), cyc + fi));
+    col += hot * ln(r - 1. - su * (1. + 3. * h), .14) * ln(fract(x) - .5, .15) * exp(-su * 2.) * 1.8 * outside;
   }
 
-  // petir (mythic+)
-  if (myth > .5) {
-    float st = floor(t * 12.);
-    float a0 = hash(vec2(st, 1.)) * TAU;
-    float da = mod(a - a0 + PI, TAU) - PI + (fbm(vec2(r * 9., st)) - .5) * .5;
-    col += mix(c1, vec3(1), .65) * ln(da * r, .012) * outside * (1. - smoothstep(1.5, 2.1, r)) * step(.55, hash(vec2(st, 7.))) * 1.3;
-  }
+  // pengisian energi tersedot ke dalam sebelum meledak
+  float x = a / TAU * 60., h = hash(vec2(floor(x), 5.));
+  col += hot * ln(fract(r * 1.5 + charge * 3. + h) - .5, .07) * ln(fract(x) - .5, .15) * charge * 1.5 * outside;
 
-  float edge = 1. - smoothstep(.82, 1., max(abs(v.x), abs(v.y)));
-  col = (1. - exp(-col * (.95 + .3 * power))) * edge;
+  col *= mix(.0, 1., max(outside, hit * .35)) * (1. - smoothstep(2.05, 2.5, length(q0))) * power2;
+  col += hot * exp(-su * 14.) * step(0., su) * .55 * (1. - smoothstep(.5, 2.2, length(q0)));
+  col += mix(c1, vec3(1), .6) * (ln(length(q0) - 1.035, .022) * 1.4);
+
+  float edge = 1. - smoothstep(.84, 1., max(abs(v.x), abs(v.y)));
+  col = (1. - exp(-col * (1.25 + .3 * power))) * edge;
   o = vec4(col, max(col.r, max(col.g, col.b)));
 }`;
 
@@ -204,7 +170,7 @@ void main(){
     float px = exp2(float(l)) / size;
     for (int i = 0; i < 4; i++) {
       vec2 off = vec2(i < 2 ? -.6 : .6, i % 2 == 0 ? -.6 : .6) * px;
-      glow += textureLod(tex, uv + off, float(l)).rgb * .085;
+      glow += textureLod(tex, uv + off, float(l)).rgb * .12;
     }
   }
   float fr = length(v * ${AURA_SPAN.toFixed(3)} + vec2(0., ${(AURA_LIFT * 2).toFixed(3)}));
