@@ -573,9 +573,10 @@ export default function GoogleAuthButton({
       if (error) throw error;
 
       await resetFudeLocalAccountData();
-      setUser(null);
-      setIsAdmin(false);
-      setModalOpen(false);
+      // Muat ulang halaman agar semua state React dan cache komponen
+      // kembali ke kondisi tamu (data akun sudah aman di cloud).
+      window.location.reload();
+      return;
       clearNoticeTimer();
       setNotice("");
     } catch (err) {
