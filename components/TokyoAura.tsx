@@ -90,91 +90,6 @@ void dragon(vec2 q, float phase, float dirS, float R, float sc, vec3 ca, vec3 cb
   if (u > .3) col += mix(c3, ca, u - .3) * exp(-w * w / (.003 + (u - .3) * .03)) * fbm(vec2(u * 9. - t * 14., w * 14.)) * exp(-(u - .3) * 3.) * (.5 + 3. * hit);
 }
 
-#define GOLD vec3(1., .72, .24)
-
-// Segel jutsu (mythic+): heksagram berlapis dan cincin rune berputar.
-vec3 seal(vec2 q, vec3 tint){
-  float r = length(q), a = atan(q.y, q.x);
-  vec3 L = tint * (line(r - 1.93, .009) + line(r - 2.03, .004) + line(r - 1.3, .006));
-  for (int i = 0; i < 2; i++) {
-    float n = a + t * .25 * (i == 0 ? 1. : -1.) + float(i) * .5236;
-    float tri = r * cos(mod(n, TAU / 3.) - TAU / 6.);
-    L += tint * line(tri - .96, .008);
-  }
-  float x = fract(a / TAU * 64. + t * 1.2);
-  float rune = step(.45, hash(vec2(floor(a / TAU * 64. + t * 1.2), floor((r - 1.93) * 40.))));
-  L += tint * rune * step(abs(r - 1.98), .035) * step(.2, x) * step(x, .8);
-  return L * (.55 + .45 * pow(.5 + .5 * cos(a * 3. - t * 3.), 4.) + hit);
-}
-
-// Sayap cahaya (legendary): dua lapis bulu pedang yang mengepak.
-vec3 wings(vec2 q){
-  vec2 m = vec2(abs(q.x) - .72, q.y + .05);
-  float flap = sin(t * 2.2) * .12 + hit * .25;
-  vec3 L = vec3(0);
-  for (int i = 0; i < 14; i++) {
-    float fi = float(i), layer = step(8.5, fi), j = fi - 9. * layer;
-    float an = mix(1.2, -.75, j / (layer > 0. ? 4. : 8.)) + flap * (1. - j * .08);
-    vec2 p = rot(-an) * m;
-    float len = layer > 0. ? 1.05 : 1.85 - j * .09;
-    float u = p.x / len;
-    if (u < 0. || u > 1.) continue;
-    float wd = .105 * sin(3.14159 * pow(u, .7)) + .004;
-    float e = abs(p.y - .22 * u * u) - wd;
-    float fill = 1. - smoothstep(-.012, 0., e);
-    float flow = pow(fract(u * 1.5 - t * 1.1 - fi * .09), 7.);
-    vec3 fc = mix(mix(vec3(1), GOLD, smoothstep(0., .45, u)), c2, smoothstep(.5, 1., u));
-    L = L * (1. - fill * .6) + fc * (line(e, .008) * 1.1 + fill * (.16 + .9 * flow + .25 * line(p.y - .22 * u * u, .009)));
-  }
-  return L;
-}
-
-// Genderang Raijin (legendary): busur taiko bertomoe, tersambung petir.
-vec3 raijin(vec2 q){
-  vec3 L = vec3(0);
-  float r = length(q), a = atan(q.y, q.x);
-  float beat = floor(t * 4.);
-  for (int i = 0; i < 7; i++) {
-    float fi = float(i), an = -.25 + fi * .607 + .04 * sin(t + fi);
-    vec2 d = q - vec2(cos(an), sin(an)) * (1.88 + .08 * hit);
-    float l = length(d);
-    float on = step(abs(mod(beat, 7.) - fi), .5) + hit;
-    float tomoe = pow(.5 + .5 * cos(3. * atan(d.y, d.x) + l * 38. - t * 7.), 3.);
-    L += GOLD * (line(l - .19, .01) + line(l - .145, .004)) * (1. + on);
-    L += mix(GOLD, vec3(1), on * .6) * step(l, .12) * tomoe * (.55 + on);
-    L += GOLD * exp(-l * 9.) * on * .5;
-  }
-  float jag = (noise(vec2(a * 14., floor(t * 18.))) - .5) * .2 + (noise(vec2(a * 41., floor(t * 18.) + 7.)) - .5) * .07;
-  L += mix(c1, vec3(1), .7) * line(r - 1.88 - jag, .006) * smoothstep(-.4, -.2, q.y) * step(.35, noise(vec2(a * 3., t * 9.))) * 1.6;
-  return L;
-}
-
-// Katana mengorbit dalam 3D (mythic+), berbagi depth buffer dengan naga.
-void swords(vec2 q, int n, vec3 glowC, inout vec3 col, inout float cover, inout float zbuf){
-  for (int i = 0; i < 9; i++) {
-    if (i >= n) break;
-    float th = t * .65 + float(i) * TAU / float(n);
-    vec3 P = vec3(cos(th) * 1.68, sin(th) * .42 - .1 + .07 * sin(t * 2. + float(i)), sin(th));
-    float k = 1. / (1. - P.z * .2);
-    vec2 d = rot(-cos(th) * .3) * (q - P.xy * k) / k;
-    if (P.z <= 0. && length(q) <= 1.) continue;
-    float y = d.y, x = d.x - y * y * .22;
-    float inB = step(-.12, y) * step(y, .52);
-    float wd = .034 * (1. - smoothstep(.34, .52, y));
-    float e = abs(x) - wd;
-    col += glowC * exp(-abs(x) * 26.) * inB * .38 * k;
-    bool blade = e < 0. && inB > 0.;
-    bool hilt = abs(d.x) < .022 && y < -.12 && y > -.33;
-    bool guard = abs(d.x) < .09 && abs(y + .12) < .018;
-    if ((blade || hilt || guard) && P.z > zbuf) {
-      zbuf = P.z; cover = 1.;
-      col = blade ? mix(vec3(.55, .65, .85), vec3(1), line(x + wd * .5, .01)) + glowC * line(e, .009) * 2.
-          : guard ? GOLD * 1.3 : vec3(.05, .02, .08) + glowC * step(.5, fract((y + d.x) * 28.)) * .7;
-      col *= .6 + .35 * k;
-    }
-  }
-}
-
 void main(){
   vec2 v = gl_FragCoord.xy / size * 2. - 1.;
   vec2 q0 = v * ${AURA_SPAN.toFixed(3)} + vec2(0., ${(AURA_LIFT * 2).toFixed(3)});
@@ -233,15 +148,6 @@ void main(){
   }
   col *= outside * far;
 
-  vec3 tint = mix(c3, GOLD, leg);
-  if (myth > 0.) col += seal(q, tint) * outside * (.6 + .2 * (tier - 8.));
-  if (leg > 0.) {
-    // roda matahari emas di belakang kepala
-    float ray = pow(abs(cos(a * 16. + t * .8)), 24.) * .6 + pow(abs(cos(a * 7. - t * .5)), 60.);
-    col += GOLD * ray * exp(-(r - 1.) * 2.4) * (.55 + hit) * outside;
-    col += (wings(q) * .95 + raijin(q)) * outside;
-  }
-
   // Ledakan percikan saat tebasan.
   float ray = hash(vec2(floor(a * 30.), cyc));
   col += mix(c3, vec3(1), .5) * step(.75, ray) * line(r - 1. - su * (1. + 3. * ray), .09) * hit * epic * line(fract(a * 30.) - .5, .2) * 2.5 * outside;
@@ -250,18 +156,6 @@ void main(){
   float cover = 0., zbuf = -9.;
   if (tier > .5) dragon(q, 0., 1., 1.45, .75 + .25 * epic + .1 * leg, c1, c2, col, cover, zbuf);
   if (leg > 0.) dragon(q, 3.6, -1., 1.62, .85, c2, c3, col, cover, zbuf);
-
-  if (myth > 0.) swords(q, leg > 0. ? 6 + int(tier - 11.) : 3 + int(tier - 8.), mix(c1, GOLD, leg), col, cover, zbuf);
-
-  // Ultimate legendary (tiap siklus genap): pilar surgawi dan gelombang emas berlapis.
-  if (leg > 0. && mod(cyc, 2.) > .5 && su > 0.) {
-    float beam = exp(-abs(q0.x) * (3. + su * 5.)) * step(1., length(q0)) * exp(-su * 1.5);
-    col += mix(GOLD, vec3(1), .5) * beam * (.7 + fbm(vec2(q0.x * 9., q0.y * 2. - t * 9.))) * 1.6;
-    for (int i = 0; i < 4; i++) {
-      float age = su - float(i) * .18;
-      if (age > 0.) col += GOLD * line(r - 1. - age * 2.2, .018) * exp(-age * 2.) * outside;
-    }
-  }
 
   col += mix(c1, vec3(1), .75) * blade * (1. - smoothstep(1.7, 2.5, r));
   float edge = 1. - smoothstep(.84, 1., max(abs(v.x), abs(v.y)));
@@ -292,7 +186,7 @@ void main(){
   float open = .25 + .75 * smoothstep(.75, 1.05, length(v * ${AURA_SPAN.toFixed(3)} + vec2(0., ${(AURA_LIFT * 2).toFixed(3)})));
   vec3 c = clamp((s.rgb + glow * (1. + hit) * open) * edge, 0., 1.);
   float fr = length(v * ${AURA_SPAN.toFixed(3)} + vec2(0., ${(AURA_LIFT * 2).toFixed(3)}));
-  float veil = smoothstep(.98, 1.04, fr) * (1. - smoothstep(1.4, 2.3, fr)) * .74;
+  float veil = smoothstep(.98, 1.04, fr) * (1. - smoothstep(1.4, 2.3, fr)) * .72;
   float a = max(max(veil, s.a * edge), max(c.r, max(c.g, c.b)));
   o = vec4(c, a);
 }`;
