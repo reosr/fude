@@ -19,23 +19,23 @@ const LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 const LEVEL_DETAILS: Record<string, { subtitle: string; image: string }> = {
   N5: {
     subtitle: "Level dasar · Mulai dari fondasi bahasa Jepang",
-    image: "https://images.unsplash.com/photo-1517842645767-c639042777db?q=80&w=900&auto=format&fit=crop",
+    image: "/images/jlpt/jlpt-n5.webp",
   },
   N4: {
     subtitle: "Dasar lanjutan · Perluas pemahaman bahasa Jepang",
-    image: "https://images.unsplash.com/photo-1533050487297-09b450131914?q=80&w=900&auto=format&fit=crop",
+    image: "/images/jlpt/jlpt-n4.webp",
   },
   N3: {
     subtitle: "Menengah · Gunakan bahasa Jepang lebih mandiri",
-    image: "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=900&auto=format&fit=crop",
+    image: "/images/jlpt/jlpt-n3.webp",
   },
   N2: {
     subtitle: "Menengah atas · Pahami bahasa Jepang yang lebih kompleks",
-    image: "https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?q=80&w=900&auto=format&fit=crop",
+    image: "/images/jlpt/jlpt-n2.webp",
   },
   N1: {
     subtitle: "Mahir · Tantang kemampuan bahasa Jepang tingkat tinggi",
-    image: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=900&auto=format&fit=crop",
+    image: "/images/jlpt/jlpt-n1.webp",
   },
 };
 
@@ -185,9 +185,10 @@ export default function JLPTPage() {
                   sizes="(max-width: 768px) 100vw, 33vw"
                   unoptimized
                   aria-hidden="true"
-                  className="absolute inset-0 h-full w-full object-cover opacity-45 transition-all duration-500 group-hover:scale-105 group-hover:opacity-60"
+                  className="absolute inset-0 h-full w-full object-cover opacity-60 transition-all duration-500 group-hover:scale-105 group-hover:opacity-75"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[rgb(var(--fp-bg))] via-[rgb(var(--fp-bg)/0.75)] to-[rgb(var(--fp-bg)/0.25)]" />
+                <div className="absolute inset-0 bg-gradient-to-r from-[rgb(var(--fp-bg)/0.92)] via-[rgb(var(--fp-bg)/0.55)] to-[rgb(var(--fp-bg)/0.12)]" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[rgb(var(--fp-bg))] via-[rgb(var(--fp-bg)/0.72)] to-[rgb(var(--fp-bg)/0.28)]" />
 
                 <div className="relative z-10 flex items-start justify-between gap-3">
                   <div>
