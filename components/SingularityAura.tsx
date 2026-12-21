@@ -522,7 +522,7 @@ vec3 shockwaves(float r, float ang, float bt, float kM, float kL, float mega){
     float jag = 0.7 + 0.3 * noise(vec2(ang * 6.0 + fi * 3.0, r * 3.0 - bt * 2.0));
     float fade = exp(-bt * (2.5 - 0.35 * fi));
     vec3 col = mix(mix(c1, c2, mod(fi, 2.0)), c3, 0.35 + 0.25 * fi / max(N, 1.0));
-    L += col * ring * jag * fade * (1.2 + 0.6 * mega);
+    L += col * ring * jag * fade * (1.0 + 0.45 * mega);
   }
   return L * smoothstep(0.85, 1.0, r);
 }
@@ -576,7 +576,7 @@ void main(){
   // Cincin horizon peristiwa + korona
   float rim = exp(-sq((r - 1.0) / 0.022));
   col += mix(c1, vec3(1.0), 0.45) * rim * (0.65 + 0.8 * B + 0.4 * kL);
-  col += mix(c3, vec3(1.0), 0.5) * exp(-sq((r - 1.0) / 0.45)) * flash * (0.85 + 0.8 * mega);
+  col += mix(c3, vec3(1.0), 0.5) * exp(-sq((r - 1.0) / 0.42)) * flash * (0.5 + 0.55 * mega);
   col += mix(c2, c3, 0.5) * exp(-sq((r - (1.35 - 0.3 * charge)) / 0.03)) * charge * charge * 0.5 * surgeOn;
 
   float cube = 1.0 - smoothstep(0.86, 1.0, max(abs(v.x), abs(v.y)));
@@ -782,9 +782,9 @@ void main(){
   vec3 b2 = texture(bloomC, guv).rgb;
   vec3 st = texture(streak, guv).rgb;
   vec3 col = s;
-  col += b1 * (0.52 + 0.45 * boom + 0.25 * charge * charge * surgeOn);
-  col += b2 * (0.78 + 0.65 * boom + 0.45 * mega);
-  col += st * vec3(0.72, 0.9, 1.18) * (0.42 + 0.85 * boom + 0.7 * surgeOn);
+  col += b1 * (0.48 + 0.22 * boom + 0.18 * charge * charge * surgeOn);
+  col += b2 * (0.72 + 0.32 * boom + 0.3 * mega);
+  col += st * vec3(0.72, 0.9, 1.18) * (0.36 + 0.42 * boom + 0.32 * surgeOn);
 
   // --- Grid data & scanline halus ---
   vec2 gp = q * vec2(7.0, 7.0);
@@ -795,8 +795,8 @@ void main(){
   col *= 1.0 - 0.05 * (1.0 - lite * 0.5) * (0.5 + 0.5 * sin(gl_FragCoord.y * 1.55));
 
   // --- Flash nova & korona saat MEGA BOOM ---
-  col += mix(c3, vec3(1.0), 0.55) * flash * (0.35 + 0.45 * mega) * smoothstep(0.6, 1.0, r);
-  col += mix(c2, vec3(1.0), 0.35) * wave * 0.45;
+  col += mix(c3, vec3(1.0), 0.55) * flash * (0.22 + 0.4 * mega) * smoothstep(0.6, 1.0, r);
+  col += mix(c2, vec3(1.0), 0.35) * wave * 0.35;
 
   // --- Vignette persegi + tone map ---
   float edge = 1.0 - smoothstep(0.74, 0.99, max(abs(p.x), abs(p.y)));
@@ -1135,8 +1135,8 @@ function renderGL(size: number, rgb: number[][], t: number, power: number, grade
   bindTex(gl, 0, ts.scene.tex);
   gl.uniform1i(U(gl, e.bright, "tex"), 0);
   gl.uniform2f(U(gl, e.bright, "uTexel"), 1 / ts.hA.w, 1 / ts.hA.h);
-  gl.uniform1f(U(gl, e.bright, "uThr"), 0.52);
-  gl.uniform1f(U(gl, e.bright, "uKnee"), 0.72);
+  gl.uniform1f(U(gl, e.bright, "uThr"), 0.58);
+  gl.uniform1f(U(gl, e.bright, "uKnee"), 0.85);
   gl.bindVertexArray(e.quadVAO);
   gl.drawArrays(gl.TRIANGLES, 0, 6);
 
