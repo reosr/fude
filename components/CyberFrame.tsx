@@ -1,54 +1,65 @@
 "use client";
 
 import type { CSSProperties, ReactNode } from "react";
-import TokyoAura from "@/components/TokyoAura";
+import SingularityAura from "@/components/SingularityAura";
 import SpiritOrbs from "@/components/SpiritOrbs";
 import { getGachaFrameMeta } from "@/lib/gacha-rewards";
 
 // ---------------------------------------------------------------------------
-// SISI CYBER — NEO-TOKYO // 電脳都市.
-// Cyberpunk Jepang modern: papan kanji neon Shinjuku/Shibuya/Akihabara, mesin minuman neon,
-// holo-kitsune, kurung sudut HUD, sayap data, dan cincin HUD. Lapisan WebGL2 di TokyoAura
-// menghidupkan kota yang sama: skyline padat, Shinkansen maglev, holo-koi raksasa, torii digital,
-// naga neon, hujan data, kelopak sakura, partikel instanced, bloom HDR + streak anamorfik, dan
-// siklus OVERDRIVE dengan refraksi shockwave serta glitch slice.
-// TokyoAura mengirim --cp-surge (0..1) ke root frame tiap BOOM, dan semua elemen ".cp-react" ikut menyala.
-// Hanya didapat dari Gacha. Tiap RARITY punya identitas visual sendiri (bukan sekadar lebih terang):
-//   rare (1-4)   : neon tipis, papan 0-1, mesin minuman neon
-//   epic (5-7)   : + cincin putus-putus, kurung HUD, hanko, topeng kitsune, 2 papan, holo-koi & kereta maglev
-//   mythic (8-10): + satelit kanji mengorbit, prisma pelangi, bingkai lebih tebal, grid holografik & busur HUD
-//   legend (11-13): + mahkota sinar matahari terbit, halo HUD, dua orbit satelit, 3-4 papan, naga WebGL,
-//                   sayap data bersudut (gelap, bertepi neon), cincin gyro miring, orb roh (SpiritOrbs).
-//                   Cahayanya sengaja diredam supaya siluet dan detail terbaca; kelangkaan datang dari bentuk.
-// Indeks tier 5 / 8 / 11 sebagai awal rarity juga dipakai TokyoAura (T_EPIC / T_MYTHIC / T_LEG).
+// SISI CYBER — SINGULARITY // HORIZON PERISTIWA KUANTUM.
+// Tema kosmik-reaktor: avatar sebagai inti singularitas, dikelilingi cakram akresi,
+// gerbang heksagon (stargate), cincin rune Yunani/matematika, astrolabe armiler,
+// layar foton, mahkota kuasar, sigil heksagon, dan probe plasma.
+// Lapisan WebGL2 di SingularityAura menghidupkan alam semesta yang sama: nebula, bintang,
+// cakram akresi Doppler, gerbang hex warp, cincin rune, jet pulsar, web pusaran ruang-waktu,
+// sigil heksagram, heliks kuantum, kristal shard, partikel instanced, bloom HDR 2 tingkat,
+// streak anamorfik, lensa gravitasi, zoom-blur, refraksi shockwave, dan glitch slice.
+// SingularityAura mengirim --cp-surge (0..1) ke root frame tiap OVERDRIVE BOOM; semua ".sg-react" ikut menyala.
+// Hanya didapat dari Gacha. Tiap RARITY punya identitas visual sendiri:
+//   rare (1-4)   : gerbang hex tipis, telemetri, gerbang bintang, aura tenang
+//   epic (5-7)   : + cincin rune, lattice foton, probe plasma, jet pulsar, kurung HUD, sigil mini
+//   mythic (8-10): + prisma pelangi, astrolabe, sigil hex, lebih banyak rune, halo bintang, pulsar kuat
+//   legend (11-13): + mahkota kuasar, halo singularitas, layar foton (1/2/3), cincin atom (0/1/2),
+//                    kristal shard, orb roh, dua cincin rune, MEGA BOOM tiap siklus genap.
+// Indeks tier 5 / 8 / 11 sebagai awal rarity juga dipakai SingularityAura (T_EPIC / T_MYTHIC / T_LEG).
 // ---------------------------------------------------------------------------
 export type CyberLook = {
   colors: [string, string, string];
   thickness: [number, number];
   aura: number;
   prism: boolean;
+  /** Jumlah gerigi telemetri di luar bingkai. */
   ticks: number;
-  /** Jumlah papan neon vertikal di sisi frame (0-2). */
-  signs: 0 | 1 | 2 | 3 | 4;
-  lantern: boolean;
-  hanko: boolean;
-  kitsune: boolean;
   /** 0 polos, 1 rare, 2 epic, 3 mythic, 4 legendary. */
   rarity: 0 | 1 | 2 | 3 | 4;
-  /** Cincin putus-putus berputar di luar bingkai (epic+). */
-  dash: boolean;
-  /** Jumlah satelit kanji pada orbit dalam (mythic+). Legendary menambah orbit luar. */
-  orbit: number;
-  /** Mahkota 16 sinar matahari terbit (legendary). */
+  /** Jumlah satelit simbol (Yunani/matematika) pada orbit dalam. */
+  runes: number;
+  /** Kurung sudut HUD + label koordinat (epic+). */
+  telemetry: boolean;
+  /** Gerbang heksagon (stargate) di belakang frame (rare+). */
+  gate: boolean;
+  /** Lattice foton segi delapan (epic+). */
+  lattice: boolean;
+  /** Jet pulsar vertikal (epic+; lebih kuat di mythic/legendary). */
+  pulsar: boolean;
+  /** Astrolabe armiler: jumlah cincin miring (mythic+). */
+  astrolabe: number;
+  /** Mahkota kuasar 24 sinar (legendary). */
   crown: boolean;
   /** Halo besar berdenyut (legendary). */
   halo: boolean;
-  /** Sayap hologram bersudut: 0 = tanpa, 1 = kecil, 2 = besar, 3 = dua pasang (legendary, hanya tampilan penuh). */
-  wings: 0 | 1 | 2 | 3;
-  /** Jumlah cincin gyro miring yang berputar di belakang foto (legendary, hanya tampilan penuh). */
+  /** Layar foton: 0 = tanpa, 1 = kecil, 2 = besar, 3 = dua pasang (legendary, tampilan penuh). */
+  sails: 0 | 1 | 2 | 3;
+  /** Jumlah cincin atom miring di belakang foto (legendary, tampilan penuh). */
   gyro: 0 | 1 | 2;
-  /** Jumlah orb roh yang melintas depan-belakang foto (legendary; di dock dibatasi 3). */
+  /** Jumlah orb roh yang melintas (legendary; di dock dibatasi 3). */
   orbs: number;
+  /** Probe plasma yang melayang (epic+). */
+  beacon: boolean;
+  /** Sigil heksagon bersimbol (mythic+). */
+  sigil: boolean;
+  /** Jumlah kristal shard yang melayang di orbit luar (mythic/legendary). */
+  shards: number;
 };
 
 export const CYBER_RARITY_NAMES = ["polos", "rare", "epic", "mythic", "legendary"] as const;
@@ -58,322 +69,223 @@ const L = (
   thickness: [number, number],
   aura: number,
   ticks: number,
-  signs: 0 | 1 | 2 | 3 | 4,
-  extra: Partial<Pick<CyberLook, "prism" | "lantern" | "hanko" | "kitsune" | "rarity" | "dash" | "orbit" | "crown" | "halo" | "wings" | "gyro" | "orbs">> = {},
-): CyberLook => ({ colors, thickness, aura, ticks, signs, prism: false, lantern: false, hanko: false, kitsune: false, rarity: 0, dash: false, orbit: 0, crown: false, halo: false, wings: 0, gyro: 0, orbs: 0, ...extra });
+  extra: Partial<Omit<CyberLook, "colors" | "thickness" | "aura" | "ticks">> = {},
+): CyberLook => ({
+  colors,
+  thickness,
+  aura,
+  ticks,
+  prism: false,
+  rarity: 0,
+  runes: 0,
+  telemetry: false,
+  gate: false,
+  lattice: false,
+  pulsar: false,
+  astrolabe: 0,
+  crown: false,
+  halo: false,
+  sails: 0,
+  gyro: 0,
+  orbs: 0,
+  beacon: false,
+  sigil: false,
+  shards: 0,
+  ...extra,
+});
 
 export const CYBER_LOOKS: CyberLook[] = [
   // 0: polos (belum punya aura)
-  L(["120,130,160", "170,180,210", "220,230,255"], [1.5, 3], 0, 0, 0),
-  // 1-4 RARE: neon tipis, tenang. Hanya torii, skyline, hujan, satu cincin HUD.
-  L(["0,225,255", "70,120,255", "220,250,255"], [2, 4], 0.3, 6, 0, { rarity: 1 }),
-  L(["0,255,210", "0,170,255", "230,255,255"], [2, 4.5], 0.38, 8, 1, { rarity: 1, lantern: true }),
-  L(["90,140,255", "255,60,210", "235,240,255"], [2, 5], 0.48, 10, 1, { rarity: 1, lantern: true }),
-  L(["255,45,190", "0,225,255", "255,240,255"], [2.5, 5.5], 0.58, 12, 1, { rarity: 1, lantern: true }),
-  // 5-7 EPIC: cincin teks, hujan katakana, petir, hanko, kitsune, cincin putus-putus.
-  L(["0,240,200", "130,255,60", "230,255,245"], [3, 6.5], 0.88, 14, 2, { rarity: 2, lantern: true, hanko: true, dash: true }),
-  L(["255,170,30", "255,70,40", "255,245,210"], [3, 6.5], 0.98, 16, 2, { rarity: 2, lantern: true, hanko: true, kitsune: true, dash: true }),
-  L(["0,230,255", "150,80,255", "235,250,255"], [3, 7], 1.08, 18, 2, { rarity: 2, lantern: true, hanko: true, kitsune: true, dash: true }),
-  // 8-10 MYTHIC: prisma, matahari bergaris, pilar cahaya, pusaran, cincin kanji kedua, satelit kanji.
-  L(["255,60,120", "255,190,60", "255,245,235"], [3.5, 7.5], 1.2, 20, 2, { rarity: 3, lantern: true, hanko: true, kitsune: true, prism: true, dash: true, orbit: 4 }),
-  L(["250,240,80", "0,210,255", "255,255,240"], [3.5, 7.5], 1.3, 22, 2, { rarity: 3, lantern: true, hanko: true, kitsune: true, prism: true, dash: true, orbit: 5 }),
-  L(["0,240,255", "255,55,210", "255,255,255"], [3.5, 8], 1.4, 24, 2, { rarity: 3, lantern: true, hanko: true, kitsune: true, prism: true, dash: true, orbit: 6 }),
-  // 11-13 LEGENDARY: naga neon, sinar matahari terbit, aurora, lambang kanji, MEGA BOOM, mahkota + halo + dua orbit,
-  //   + sayap hologram (1 / 1 besar / 2 pasang), cincin gyro (0 / 1 / 2), orb roh (5 / 7 / 9).
-  L(["120,90,255", "0,230,255", "255,225,140"], [4, 8.5], 1.65, 24, 3, { rarity: 4, lantern: true, hanko: true, kitsune: true, prism: true, dash: true, orbit: 6, crown: true, halo: true, wings: 1, gyro: 0, orbs: 5 }),
-  L(["255,40,80", "255,150,30", "255,235,170"], [4, 9], 1.78, 28, 3, { rarity: 4, lantern: true, hanko: true, kitsune: true, prism: true, dash: true, orbit: 7, crown: true, halo: true, wings: 2, gyro: 1, orbs: 7 }),
-  L(["0,225,255", "255,70,210", "255,215,110"], [4.5, 9.5], 1.9, 32, 4, { rarity: 4, lantern: true, hanko: true, kitsune: true, prism: true, dash: true, orbit: 8, crown: true, halo: true, wings: 3, gyro: 2, orbs: 9 }),
+  L(["125,135,170", "170,180,215", "225,232,255"], [1.5, 3], 0, 0),
+  // 1-4 RARE: gerbang hex tipis, telemetri redup, aura tenang.
+  L(["0,210,255", "90,100,255", "220,245,255"], [2, 4], 0.32, 6, { rarity: 1, gate: true }),
+  L(["150,90,255", "0,180,255", "235,225,255"], [2, 4.5], 0.4, 8, { rarity: 1, gate: true, runes: 3 }),
+  L(["0,255,190", "40,140,255", "230,255,250"], [2, 5], 0.5, 10, { rarity: 1, gate: true, runes: 4 }),
+  L(["255,60,190", "90,90,255", "255,240,255"], [2.5, 5.5], 0.6, 12, { rarity: 1, gate: true, runes: 5 }),
+  // 5-7 EPIC: cincin rune, lattice foton, probe plasma, jet pulsar, kurung HUD, sigil mini.
+  L(["255,180,40", "255,80,60", "255,248,215"], [3, 6.5], 0.9, 14, { rarity: 2, gate: true, runes: 6, telemetry: true, lattice: true, pulsar: true, beacon: true }),
+  L(["0,235,220", "150,255,70", "235,255,245"], [3, 6.5], 1.0, 16, { rarity: 2, gate: true, runes: 7, telemetry: true, lattice: true, pulsar: true, beacon: true }),
+  L(["120,90,255", "255,70,200", "240,235,255"], [3, 7], 1.1, 18, { rarity: 2, gate: true, runes: 8, telemetry: true, lattice: true, pulsar: true, beacon: true }),
+  // 8-10 MYTHIC: prisma, astrolabe armiler, sigil hex, bintang mengorbit, shard kristal.
+  L(["255,70,100", "255,190,60", "255,246,235"], [3.5, 7.5], 1.22, 20, { rarity: 3, gate: true, runes: 9, telemetry: true, lattice: true, pulsar: true, beacon: true, sigil: true, astrolabe: 1, shards: 2 }),
+  L(["255,225,80", "0,210,255", "255,255,240"], [3.5, 7.5], 1.32, 22, { rarity: 3, gate: true, runes: 10, telemetry: true, lattice: true, pulsar: true, beacon: true, sigil: true, astrolabe: 1, shards: 3, prism: true }),
+  L(["0,235,255", "255,55,210", "255,255,255"], [3.5, 8], 1.42, 24, { rarity: 3, gate: true, runes: 11, telemetry: true, lattice: true, pulsar: true, beacon: true, sigil: true, astrolabe: 2, shards: 4, prism: true }),
+  // 11-13 LEGENDARY: mahkota kuasar, halo singularitas, layar foton, cincin atom, orb roh, shard, MEGA BOOM.
+  L(["120,90,255", "0,230,255", "255,225,140"], [4, 8.5], 1.65, 26, { rarity: 4, gate: true, runes: 12, telemetry: true, lattice: true, pulsar: true, beacon: true, sigil: true, astrolabe: 2, crown: true, halo: true, sails: 1, gyro: 0, orbs: 5, shards: 4, prism: true }),
+  L(["255,50,80", "255,150,30", "255,235,170"], [4, 9], 1.78, 28, { rarity: 4, gate: true, runes: 14, telemetry: true, lattice: true, pulsar: true, beacon: true, sigil: true, astrolabe: 2, crown: true, halo: true, sails: 2, gyro: 1, orbs: 7, shards: 6, prism: true }),
+  L(["0,225,255", "255,70,210", "255,215,110"], [4.5, 9.5], 1.9, 32, { rarity: 4, gate: true, runes: 16, telemetry: true, lattice: true, pulsar: true, beacon: true, sigil: true, astrolabe: 2, crown: true, halo: true, sails: 3, gyro: 2, orbs: 9, shards: 8, prism: true }),
 ];
 
-const SIGN_TEXT = ["電脳", "新宿", "渋谷", "秋葉原", "ネオン", "カラオケ", "ラーメン", "夜行", "東京", "未来"];
-const SIGN_TAGS = ["NEO", "24H", "LIVE", "OPEN"];
+const SYMBOLS = ["α", "β", "γ", "δ", "ε", "ζ", "η", "θ", "λ", "μ", "π", "Σ", "Ω", "Δ", "∞", "∑", "Φ", "Ψ", "Ξ", "∂", "∇", "√", "≈", "≠"];
 
 const CYBER_FRAME_CSS = `
 @keyframes rf-spin { to { transform: rotate(360deg); } }
 .rf-a-spin { animation-name: rf-spin; animation-timing-function: linear; animation-iteration-count: infinite; }
 .rf-a-rev { animation-direction: reverse; }
-.rf-still .rf-a-spin, .rf-still [class*="cp-"] { animation-play-state: paused !important; }
-@keyframes cp-scan { 0% { transform: translateY(0); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateY(560%); opacity: 0; } }
-@keyframes cp-hue { to { filter: hue-rotate(360deg); } }
-@keyframes cp-flicker { 0%, 100% { opacity: 1; } 41% { opacity: 1; } 42% { opacity: 0.35; } 44% { opacity: 1; } 47% { opacity: 0.5; } 49% { opacity: 1; } 83% { opacity: 0.9; } 85% { opacity: 0.3; } 87% { opacity: 1; } }
-@keyframes cp-sway { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
-@keyframes cp-glow { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
-@keyframes cp-hanko { 0%, 100% { transform: rotate(-6deg) scale(1); } 50% { transform: rotate(-6deg) scale(1.06); } }
-@keyframes cp-halo { 0%, 100% { opacity: 0.55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.035); } }
-@keyframes cp-crown { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
-@keyframes cp-wing { 0%, 100% { transform: rotate(-2.5deg) scaleY(1); } 50% { transform: rotate(3.5deg) scaleY(0.96); } }
-@keyframes cp-mask { 0%, 100% { opacity: 0.55; transform: translateY(0); } 50% { opacity: 0.9; transform: translateY(-2%); } }
-.cp-scan { animation: cp-scan 3.8s linear infinite; }
-.cp-hue { animation: cp-hue 9s linear infinite; }
-.cp-flicker { animation: cp-flicker 3.6s linear infinite; }
-.cp-sway { animation: cp-sway 4.2s ease-in-out infinite; transform-origin: 50% 0%; }
-.cp-glow { animation: cp-glow 2.4s ease-in-out infinite; }
-.cp-hanko { animation: cp-hanko 3.4s ease-in-out infinite; }
-.cp-mask { animation: cp-mask 5s ease-in-out infinite; }
-.cp-halo { animation: cp-halo 2.6s ease-in-out infinite; }
-.cp-wing { transform-origin: 100% 57%; animation: cp-wing 4.6s ease-in-out infinite; }
-.cp-crown { animation: cp-crown 1.8s ease-in-out infinite; }
-.cp-react { filter: brightness(calc(1 + var(--cp-surge, 0) * 0.9)) saturate(calc(1 + var(--cp-surge, 0) * 0.4)); }
-@media (prefers-reduced-motion: reduce) { .rf-a-spin, [class*="cp-"] { animation: none !important; } }
+.rf-still .rf-a-spin, .rf-still [class*="sg-"] { animation-play-state: paused !important; }
+@keyframes sg-spin-kf { to { transform: rotate(360deg); } }
+@keyframes sg-pulse { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+@keyframes sg-float { 0%, 100% { transform: translateY(-5%); } 50% { transform: translateY(5%); } }
+@keyframes sg-flicker { 0%, 100% { opacity: 1; } 41% { opacity: 1; } 42% { opacity: 0.35; } 44% { opacity: 1; } 46% { opacity: 0.55; } 48% { opacity: 1; } 82% { opacity: 1; } 84% { opacity: 0.4; } 86% { opacity: 1; } }
+@keyframes sg-hue { to { filter: hue-rotate(360deg); } }
+@keyframes sg-scan { 0% { transform: translateY(-30%); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateY(430%); opacity: 0; } }
+@keyframes sg-beam { 0%, 100% { opacity: 0.55; transform: scaleY(0.9); } 50% { opacity: 1; transform: scaleY(1.08); } }
+@keyframes sg-crown { 0%, 100% { opacity: 0.62; } 50% { opacity: 1; } }
+@keyframes sg-sigil { 0%, 100% { transform: rotate(-7deg) scale(1); } 50% { transform: rotate(-7deg) scale(1.07); } }
+@keyframes sg-sail { 0%, 100% { transform: rotate(-2.4deg) skewY(0deg); } 50% { transform: rotate(3deg) skewY(1.4deg); } }
+@keyframes sg-halo { 0%, 100% { opacity: 0.55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.03); } }
+@keyframes sg-twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+@keyframes sg-drift { 0%, 100% { transform: translate(0, 0) rotate(0deg); } 50% { transform: translate(8%, -10%) rotate(10deg); } }
+@keyframes sg-sweep { to { transform: rotate(360deg); } }
+.sg-spin { animation: sg-spin-kf 32s linear infinite; }
+.sg-rev { animation-direction: reverse; }
+.sg-flicker { animation: sg-flicker 4.4s linear infinite; }
+.sg-float { animation: sg-float 4.8s ease-in-out infinite; }
+.sg-pulse { animation: sg-pulse 2.6s ease-in-out infinite; }
+.sg-hue { animation: sg-hue 9s linear infinite; }
+.sg-scan { animation: sg-scan 4.2s linear infinite; }
+.sg-beam { animation: sg-beam 2.8s ease-in-out infinite; }
+.sg-crown { animation: sg-crown 2.2s ease-in-out infinite; }
+.sg-sigil { animation: sg-sigil 3.6s ease-in-out infinite; }
+.sg-sail { transform-origin: 100% 58%; animation: sg-sail 5.2s ease-in-out infinite; }
+.sg-halo { animation: sg-halo 2.8s ease-in-out infinite; }
+.sg-twinkle { animation: sg-twinkle 2.8s ease-in-out infinite; }
+.sg-drift { animation: sg-drift 9s ease-in-out infinite; }
+.sg-sweep { animation: sg-sweep 6.5s linear infinite; }
+.sg-react { filter: brightness(calc(1 + var(--cp-surge, 0) * 0.85)) saturate(calc(1 + var(--cp-surge, 0) * 0.35)); }
+@media (prefers-reduced-motion: reduce) { .rf-a-spin, [class*="sg-"] { animation: none !important; } }
 `;
 
 function polar(r: number, a: number) {
   return [50 + Math.cos(a) * r, 50 + Math.sin(a) * r] as const;
 }
 
-/** Gerigi + cincin segmen tipis di luar bingkai (nuansa HUD). */
-function CyberTicks({ c1, c2, count }: { c1: string; c2: string; count: number }) {
+function hexPoints(r: number, offset = 0) {
+  return Array.from({ length: 6 }, (_, i) => {
+    const a = offset + (i / 6) * Math.PI * 2;
+    const [x, y] = polar(r, a);
+    return `${x.toFixed(2)},${y.toFixed(2)}`;
+  }).join(" ");
+}
+
+function starPolygon(n: number, step: number, r: number) {
+  const pts: string[] = [];
+  for (let i = 0; i <= n; i++) {
+    const a = ((i * step) / n) * Math.PI * 2;
+    const [x, y] = polar(r, a);
+    pts.push(`${x.toFixed(2)},${y.toFixed(2)}`);
+  }
+  return pts.join(" ");
+}
+
+/** Gerigi telemetri di luar bingkai (nuansa instrumen observatorium). */
+function SingTicks({ c1, c2, count }: { c1: string; c2: string; count: number }) {
   if (count <= 0) return null;
   const lines = Array.from({ length: count }, (_, i) => {
     const a = (i / count) * Math.PI * 2;
-    const long = i % 4 === 0;
-    const [x1, y1] = polar(long ? 43 : 44.5, a);
+    const long = i % 5 === 0;
+    const [x1, y1] = polar(long ? 43 : 44.2, a);
     const [x2, y2] = polar(47, a);
-    return (
-      <line key={i} x1={x1.toFixed(2)} y1={y1.toFixed(2)} x2={x2.toFixed(2)} y2={y2.toFixed(2)} stroke={`rgb(${long ? c1 : c2})`} strokeWidth={long ? 0.9 : 0.5} opacity={long ? 0.95 : 0.7} />
-    );
+    return <line key={i} x1={x1.toFixed(2)} y1={y1.toFixed(2)} x2={x2.toFixed(2)} y2={y2.toFixed(2)} stroke={`rgb(${long ? c1 : c2})`} strokeWidth={long ? 0.9 : 0.45} opacity={long ? 0.95 : 0.65} />;
   });
   return (
-    <svg viewBox="0 0 100 100" className="rf-a-spin rf-a-rev pointer-events-none absolute inset-[-8%] h-[116%] w-[116%]" style={{ animationDuration: "60s" }} aria-hidden="true">
+    <svg viewBox="0 0 100 100" className="sg-spin sg-rev sg-react pointer-events-none absolute inset-[-8%] h-[116%] w-[116%]" style={{ animationDuration: "72s" }} aria-hidden="true">
       {lines}
     </svg>
   );
 }
 
-/** Papan neon vertikal bertulisan kanji, berkedip seperti papan toko di Shinjuku/Shibuya. */
-function CyberSigns({ c1, c2, tierIndex, tag, count }: { c1: string; c2: string; tierIndex: number; tag: string; count: number }) {
-  if (count <= 0) return null;
-  const items = ([
-    { side: "left", text: tag || SIGN_TEXT[tierIndex % SIGN_TEXT.length], color: c1, delay: "0s", top: "10%" },
-    { side: "right", text: SIGN_TEXT[(tierIndex + 1) % SIGN_TEXT.length], color: c2, delay: "1.3s", top: "42%" },
-    { side: "left", text: SIGN_TEXT[(tierIndex + 3) % SIGN_TEXT.length], color: c2, delay: "0.7s", top: "57%" },
-    { side: "right", text: SIGN_TEXT[(tierIndex + 5) % SIGN_TEXT.length], color: c1, delay: "2.1s", top: "5%" },
-  ] as { side: "left" | "right"; text: string; color: string; delay: string; top: string }[]).slice(0, count);
+/** Gerbang heksagon (stargate) di belakang frame: dua lapis berputar berlawanan. */
+function SingGate({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; level: number }) {
+  const g1 = { transformBox: "fill-box" as const, transformOrigin: "center" };
+  return (
+    <div aria-hidden="true" className="sg-react pointer-events-none absolute inset-[-12%]">
+      <svg viewBox="0 0 100 100" className="h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 3px rgba(${c1},0.55))` }}>
+        <g className="sg-spin" style={{ animationDuration: "58s", ...g1 }}>
+          <polygon points={hexPoints(46)} fill="none" stroke={`rgba(${c1},${0.55 + level * 0.1})`} strokeWidth="0.8" />
+          <polygon points={hexPoints(42.5, 0.3)} fill="none" stroke={`rgba(${c2},0.5)`} strokeWidth="0.5" strokeDasharray="3 2 0.8 2" />
+          {Array.from({ length: 6 }, (_, i) => {
+            const a = (i / 6) * Math.PI * 2;
+            const [x, y] = polar(46, a);
+            return <circle key={i} cx={x.toFixed(2)} cy={y.toFixed(2)} r={i % 2 === 0 ? 0.9 : 0.6} fill={`rgb(${i % 2 === 0 ? c3 : c2})`} />;
+          })}
+        </g>
+        <g className="sg-spin sg-rev" style={{ animationDuration: "84s", ...g1 }}>
+          <polygon points={hexPoints(39, Math.PI / 6)} fill="none" stroke={`rgba(${c2},${0.4 + level * 0.08})`} strokeWidth="0.6" />
+          <polygon points={hexPoints(34.5)} fill="none" stroke={`rgba(${c3},0.32)`} strokeWidth="0.4" strokeDasharray="1 3" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+/** Lattice foton segi delapan (epic+): garis bintang {8/3} berputar pelan. */
+function SingLattice({ c1, c2, c3 }: { c1: string; c2: string; c3: string }) {
+  const nodes = Array.from({ length: 8 }, (_, i) => {
+    const [x, y] = polar(45, (i / 8) * Math.PI * 2);
+    return { x, y };
+  });
+  return (
+    <div aria-hidden="true" className="sg-react pointer-events-none absolute inset-[-9%]">
+      <svg viewBox="0 0 100 100" className="h-full w-full overflow-visible">
+        <g className="sg-spin" style={{ animationDuration: "110s", transformBox: "fill-box", transformOrigin: "center" }}>
+          <polygon points={starPolygon(8, 3, 44)} fill="none" stroke={`rgba(${c1},0.42)`} strokeWidth="0.45" />
+          <polygon points={starPolygon(8, 1, 40)} fill="none" stroke={`rgba(${c3},0.3)`} strokeWidth="0.35" strokeDasharray="1.5 3" />
+          {nodes.map((n, i) => (
+            <g key={i}>
+              <circle cx={n.x.toFixed(2)} cy={n.y.toFixed(2)} r="1" fill={`rgb(${i % 2 ? c2 : c3})`} style={{ filter: `drop-shadow(0 0 2px rgb(${i % 2 ? c2 : c3}))` }} />
+              <circle cx={n.x.toFixed(2)} cy={n.y.toFixed(2)} r="2.2" fill="none" stroke={`rgba(${c1},0.5)`} strokeWidth="0.35" />
+            </g>
+          ))}
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+/** Armillary astrolabe: cincin-cincin miring berputar pelan di belakang foto. */
+function SingAstrolabe({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; level: number }) {
+  const rings = [
+    { ry: 30, color: c2, seconds: 64, reverse: false, start: -22, nodes: 3 },
+    { ry: 53, color: c1, seconds: 88, reverse: true, start: 31, nodes: 4 },
+  ].slice(0, level);
   return (
     <>
-      {items.map((s, i) => (
-        <span
-          key={i}
-          aria-hidden="true"
-          className="cp-flicker cp-react pointer-events-none absolute flex select-none flex-col items-center gap-[0.22em]"
-          style={{ [s.side]: "-19.5%", top: s.top, animationDelay: s.delay } as CSSProperties}
-        >
-          <span
-            style={{
-              fontSize: "clamp(5px, 6%, 9px)",
-              letterSpacing: "0.14em",
-              fontWeight: 700,
-              fontFamily: "ui-monospace, monospace",
-              color: `rgb(${s.color})`,
-              textShadow: `0 0 4px rgb(${s.color})`,
-              whiteSpace: "nowrap",
-            }}
-          >
-            {SIGN_TAGS[i % SIGN_TAGS.length]}
-          </span>
-          <span
-            className="font-bold"
-            style={{
-              writingMode: "vertical-rl",
-              fontSize: "clamp(10px, 11%, 18px)",
-              lineHeight: 1,
-              letterSpacing: "0.08em",
-              padding: "0.34em 0.22em",
-              color: "#fff",
-              border: `1px solid rgb(${s.color})`,
-              borderRadius: 2,
-              background: `linear-gradient(180deg, rgba(5,9,24,0.94), rgba(${s.color},0.22))`,
-              textShadow: `0 0 3px rgb(${s.color}), 0 0 9px rgb(${s.color})`,
-              boxShadow: `0 0 0 1px rgba(0,0,0,0.55), 0 0 8px rgba(${s.color},0.7), inset 0 0 7px rgba(${s.color},0.38)`,
-            }}
-          >
-            {s.text}
-          </span>
-          <span style={{ width: "4px", height: "4px", borderRadius: 99, background: `rgb(${s.color})`, boxShadow: `0 0 6px rgb(${s.color})` }} />
-        </span>
+      {rings.map((r, i) => (
+        <div key={i} aria-hidden="true" className={"sg-spin sg-react pointer-events-none absolute " + (r.reverse ? "sg-rev" : "")} style={{ inset: "-25%", animationDuration: `${r.seconds}s` }}>
+          <svg viewBox="-100 -100 200 200" className="h-full w-full overflow-visible" style={{ transform: `rotate(${r.start}deg)`, filter: `drop-shadow(0 0 2.5px rgba(${r.color},0.55))` }}>
+            <ellipse rx="96" ry={r.ry} fill="none" stroke={`rgba(${r.color},0.78)`} strokeWidth="0.85" />
+            <ellipse rx="91" ry={r.ry - 4.5} fill="none" stroke={`rgba(${c3},0.48)`} strokeWidth="0.55" strokeDasharray="1.5 4.5" />
+            <ellipse rx="78" ry={r.ry * 0.8} fill="none" stroke={`rgba(${c1},0.28)`} strokeWidth="0.4" />
+            {Array.from({ length: r.nodes }, (_, n) => {
+              const a = (n / r.nodes) * Math.PI * 2 + 0.55;
+              const x = Math.cos(a) * 96;
+              const y = Math.sin(a) * r.ry;
+              return (
+                <g key={n}>
+                  <circle cx={x.toFixed(1)} cy={y.toFixed(1)} r="4.6" fill="#040816" stroke={`rgb(${r.color})`} strokeWidth="0.8" />
+                  <circle cx={x.toFixed(1)} cy={y.toFixed(1)} r="1.6" fill={`rgb(${c3})`} />
+                </g>
+              );
+            })}
+          </svg>
+        </div>
       ))}
     </>
   );
 }
 
-/** Mesin minuman neon (jidosha hanbaiki) di sudut kanan atas: ikon jalanan Tokyo modern. */
-function CyberVending({ c1, c2, c3 }: { c1: string; c2: string; c3: string }) {
-  const cans = [c1, c2, c3];
-  return (
-    <div aria-hidden="true" className="cp-sway cp-react pointer-events-none absolute" style={{ right: "-11%", top: "-10%", width: "22%", height: "36%" }}>
-      <svg viewBox="0 0 46 74" className="h-full w-full overflow-visible">
-        <line x1="23" y1="0" x2="23" y2="7" stroke={`rgb(${c2})`} strokeWidth="1.1" />
-        <circle cx="23" cy="7" r="1.7" fill={`rgb(${c2})`} className="cp-glow" style={{ filter: `drop-shadow(0 0 3px rgb(${c2}))` }} />
-        <rect x="5" y="10" width="36" height="60" rx="3.5" fill="#050916" fillOpacity="0.96" stroke={`rgb(${c1})`} strokeWidth="1.5" style={{ filter: `drop-shadow(0 0 5px rgba(${c1},0.8))` }} />
-        <rect x="9" y="14" width="28" height="7" rx="1.2" fill={`rgba(${c2},0.25)`} stroke={`rgb(${c2})`} strokeWidth="0.8" />
-        <text x="23" y="19.6" textAnchor="middle" fontSize="4.6" fontWeight="700" fill="#fff" letterSpacing="0.6" style={{ filter: `drop-shadow(0 0 2px rgb(${c2}))` }}>DRINK</text>
-        <rect x="9" y="24" width="28" height="27" rx="1.5" fill={`rgba(${c1},0.1)`} stroke={`rgba(${c3},0.55)`} strokeWidth="0.7" />
-        {[0, 1, 2].map((row) => (
-          <g key={row}>
-            {[0, 1, 2, 3].map((col) => {
-              const cc = cans[(row + col) % 3];
-              return <rect key={col} x={11.2 + col * 6.4} y={26.5 + row * 8.2} width="3.9" height="5.6" rx="1" fill={`rgba(${cc},0.84)`} className="cp-glow" style={{ filter: `drop-shadow(0 0 2px rgb(${cc}))`, animationDelay: `${(row + col) * 0.35}s` }} />;
-            })}
-          </g>
-        ))}
-        <rect x="9" y="53.5" width="28" height="6" rx="1" fill={`rgba(${c3},0.16)`} stroke={`rgba(${c3},0.7)`} strokeWidth="0.6" />
-        <text x="23" y="58" textAnchor="middle" fontSize="4" fontWeight="700" fill={`rgb(${c3})`}>100円</text>
-        <rect x="12" y="62" width="22" height="3.4" rx="1.2" fill="#02040b" stroke={`rgba(${c1},0.7)`} strokeWidth="0.6" />
-        <circle cx="30.5" cy="63.7" r="0.9" fill={`rgb(${c1})`} className="cp-glow" />
-        <line x1="5" y1="70" x2="41" y2="70" stroke={`rgba(${c2},0.7)`} strokeWidth="0.8" />
-      </svg>
-    </div>
-  );
-}
-
-/** Stempel hanko merah dengan kanji pangkat. */
-function CyberHanko({ text, c3 }: { text: string; c3: string }) {
-  return (
-    <span
-      aria-hidden="true"
-      className="cp-hanko cp-react pointer-events-none absolute flex select-none items-center justify-center font-bold"
-      style={{
-        left: "-6%",
-        bottom: "-6%",
-        width: "26%",
-        aspectRatio: "1",
-        fontSize: "clamp(7px, 12%, 15px)",
-        color: "#fff2f0",
-        background: "linear-gradient(135deg, #ff2a4a, #c3102e)",
-        border: "1.5px solid rgba(255,235,230,0.8)",
-        borderRadius: 3,
-        boxShadow: `0 0 8px rgba(255,40,80,0.8), 0 0 14px rgba(${c3},0.35), inset 0 0 4px rgba(0,0,0,0.35)`,
-        textShadow: "0 0 3px rgba(255,255,255,0.7)",
-        writingMode: "vertical-rl",
-        lineHeight: 1,
-      }}
-    >
-      {text}
-    </span>
-  );
-}
-
-/** Topeng kitsune hologram dengan sirkuit HUD di belakang avatar. */
-function CyberKitsune({ c1, c2, c3 }: { c1: string; c2: string; c3: string }) {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 100 100" className="cp-mask cp-react pointer-events-none absolute left-1/2 top-[-34%] h-[46%] w-[46%] -translate-x-1/2 overflow-visible">
-      <g fill="none" stroke={`rgb(${c2})`} strokeWidth="1.3" strokeLinejoin="round" strokeLinecap="round" style={{ filter: `drop-shadow(0 0 3px rgb(${c2}))` }}>
-        <path d="M18 8 L30 36 L50 30 L70 36 L82 8 L86 46 Q86 70 66 84 L50 96 L34 84 Q14 70 14 46 Z" />
-        <path d="M32 50 Q40 44 46 54" stroke={`rgb(${c1})`} />
-        <path d="M68 50 Q60 44 54 54" stroke={`rgb(${c1})`} />
-        <path d="M50 58 L50 80" />
-        <path d="M30 70 Q40 78 50 80 Q60 78 70 70" stroke={`rgb(${c1})`} />
-        <path d="M22 60 L30 58 M22 66 L31 64 M78 60 L70 58 M78 66 L69 64" opacity="0.8" />
-      </g>
-      <g fill="none" stroke={`rgba(${c1},0.72)`} strokeWidth="0.9" strokeLinecap="square">
-        <path d="M15 42 L5 36 L5 25 L9 21" />
-        <path d="M85 42 L95 36 L95 25 L91 21" />
-        <path d="M23 65 L13 71 L13 86" />
-        <path d="M77 65 L87 71 L87 86" />
-      </g>
-      <g fill={`rgb(${c3})`} style={{ filter: `drop-shadow(0 0 2px rgb(${c3}))` }}>
-        <circle cx="9" cy="21" r="1.3" />
-        <circle cx="91" cy="21" r="1.3" />
-        <circle cx="13" cy="86" r="1.3" />
-        <circle cx="87" cy="86" r="1.3" />
-      </g>
-      <text x="50" y="13.5" textAnchor="middle" fontSize="4.4" fontWeight="700" letterSpacing="1.3" fill={`rgb(${c3})`} fontFamily="ui-monospace, monospace" opacity="0.9">HOLO-04</text>
-    </svg>
-  );
-}
-
-/** Cincin putus-putus berputar di luar gerigi (epic+). */
-function CyberDash({ c2, c3, strong }: { c2: string; c3: string; strong: boolean }) {
-  return (
-    <svg viewBox="0 0 100 100" className="rf-a-spin cp-react pointer-events-none absolute inset-[-14%] h-[128%] w-[128%]" style={{ animationDuration: "26s" }} aria-hidden="true">
-      <circle cx="50" cy="50" r="44" fill="none" stroke={`rgb(${c2})`} strokeWidth="0.7" strokeDasharray="6 3 1.5 3" opacity="0.85" style={{ filter: `drop-shadow(0 0 2px rgb(${c2}))` }} />
-      {strong && <circle cx="50" cy="50" r="45.6" fill="none" stroke={`rgb(${c3})`} strokeWidth="0.35" strokeDasharray="1 4" opacity="0.8" />}
-    </svg>
-  );
-}
-
-const ORBIT_GLYPHS = ["電", "脳", "夜", "街", "光", "魂", "鬼", "狐", "龍", "刃", "零", "神", "影", "闇", "雷", "武", "力", "新"];
-
-/** Satelit kanji: belah ketupat neon yang mengorbit; glyph dilawan putarannya supaya tetap tegak. */
-function CyberOrbit({ c1, c2, count, pad, seconds, reverse, seed }: { c1: string; c2: string; count: number; pad: number; seconds: number; reverse: boolean; seed: number }) {
-  if (count <= 0) return null;
-  const nodes = Array.from({ length: count }, (_, i) => {
-    const a = (i / count) * Math.PI * 2;
-    const [x, y] = polar(50, a);
-    const col = i % 2 === 0 ? c1 : c2;
-    return (
-      <svg
-        key={i}
-        viewBox="0 0 20 20"
-        className="absolute overflow-visible"
-        style={{ left: `${x}%`, top: `${y}%`, width: "13%", height: "13%", transform: "translate(-50%,-50%)" }}
-      >
-        <g className={"rf-a-spin " + (reverse ? "" : "rf-a-rev")} style={{ animationDuration: `${seconds}s`, transformBox: "fill-box", transformOrigin: "center" }}>
-          <path d="M10 1 L19 10 L10 19 L1 10 Z" fill={`rgba(${col},0.18)`} stroke={`rgb(${col})`} strokeWidth="1.1" style={{ filter: `drop-shadow(0 0 2.5px rgb(${col}))` }} />
-          <text x="10" y="14" textAnchor="middle" fontSize="10" fontWeight="700" fill="#fff" style={{ filter: `drop-shadow(0 0 2px rgb(${col}))` }}>
-            {ORBIT_GLYPHS[(i * 5 + seed) % ORBIT_GLYPHS.length]}
-          </text>
-        </g>
-      </svg>
-    );
-  });
-  return (
-    <div aria-hidden="true" className={"rf-a-spin cp-react pointer-events-none absolute " + (reverse ? "rf-a-rev" : "")} style={{ inset: `-${pad}%`, animationDuration: `${seconds}s` }}>
-      {nodes}
-    </div>
-  );
-}
-
-/** Mahkota 16 sinar matahari terbit (legendary): berputar pelan, berdenyut, menyala saat BOOM. */
-function CyberCrown({ c1, c3 }: { c1: string; c3: string }) {
-  const count = 16;
-  const rays = Array.from({ length: count }, (_, i) => {
-    const a = (i / count) * Math.PI * 2;
-    const long = i % 2 === 0;
-    const half = (Math.PI / count) * (long ? 0.42 : 0.3);
-    const [bx1, by1] = polar(38, a - half);
-    const [bx2, by2] = polar(38, a + half);
-    const [tx, ty] = polar(long ? 47 : 42, a);
-    return <polygon key={i} points={`${bx1.toFixed(2)},${by1.toFixed(2)} ${tx.toFixed(2)},${ty.toFixed(2)} ${bx2.toFixed(2)},${by2.toFixed(2)}`} fill={`rgba(${long ? c3 : c1},${long ? 0.4 : 0.28})`} stroke={`rgb(${long ? c3 : c1})`} strokeWidth="0.25" />;
-  });
-  return (
-    <svg viewBox="0 0 100 100" className="rf-a-spin cp-react pointer-events-none absolute inset-[-20%] h-[140%] w-[140%]" style={{ animationDuration: "48s" }} aria-hidden="true">
-      <g className="cp-crown" style={{ filter: `drop-shadow(0 0 3px rgb(${c3}))` }}>{rays}</g>
-    </svg>
-  );
-}
-
-/** Halo HUD berdenyut di belakang bingkai (legendary): cincin tersegmen + penanda arah + label Tokyo. */
-function CyberHalo({ c1, c2, c3 }: { c1: string; c2: string; c3: string }) {
-  return (
-    <div aria-hidden="true" className="cp-halo cp-react pointer-events-none absolute" style={{ inset: "-14%" }}>
-      <svg viewBox="0 0 120 120" className="h-full w-full overflow-visible">
-        <g fill="none" transform="rotate(-90 60 60)">
-          <circle cx="60" cy="60" r="54" stroke={`rgba(${c3},0.55)`} strokeWidth="0.8" strokeDasharray="44 8 4 8" />
-          <circle cx="60" cy="60" r="50" stroke={`rgba(${c1},0.68)`} strokeWidth="1.4" strokeDasharray="14 6" style={{ filter: `drop-shadow(0 0 3px rgb(${c1}))` }} />
-          <circle cx="60" cy="60" r="46.5" stroke={`rgba(${c2},0.48)`} strokeWidth="0.5" strokeDasharray="1.5 4" />
-        </g>
-        {[0, 90, 180, 270].map((deg) => (
-          <g key={deg} transform={`rotate(${deg} 60 60)`}>
-            <path d="M60 6 L64 11 L60 16 L56 11 Z" fill={`rgb(${c3})`} style={{ filter: `drop-shadow(0 0 3px rgb(${c3}))` }} />
-          </g>
-        ))}
-        <text x="60" y="59" textAnchor="middle" fontSize="3.4" fontWeight="700" letterSpacing="1.5" fill={`rgba(${c3},0.85)`} fontFamily="ui-monospace, monospace">NEO // TOKYO</text>
-      </svg>
-    </div>
-  );
-}
-
-/** Kurung sudut HUD + label koordinat ala overlay kamera Tokyo (epic+). */
-function CyberCorners({ c2, c3, label }: { c2: string; c3: string; label: string }) {
+/** Kurung sudut HUD + label koordinat kosmik (epic+). */
+function SingTelemetry({ c1, c2, c3, label, tierIndex }: { c1: string; c2: string; c3: string; label: string; tierIndex: number }) {
   const corners: { pos: CSSProperties; edges: CSSProperties; color: string }[] = [
     { pos: { left: "-13%", top: "-12%" }, edges: { borderLeftWidth: 2, borderTopWidth: 2 }, color: c3 },
     { pos: { right: "-13%", top: "-12%" }, edges: { borderRightWidth: 2, borderTopWidth: 2 }, color: c2 },
     { pos: { left: "-13%", bottom: "-10%" }, edges: { borderLeftWidth: 2, borderBottomWidth: 2 }, color: c2 },
     { pos: { right: "-13%", bottom: "-10%" }, edges: { borderRightWidth: 2, borderBottomWidth: 2 }, color: c3 },
   ];
+  const code = `SGL-${String(tierIndex).padStart(2, "0")}`;
   return (
-    <div aria-hidden="true" className="cp-react pointer-events-none absolute inset-0">
+    <div aria-hidden="true" className="sg-react pointer-events-none absolute inset-0">
       {corners.map((c, i) => (
         <span
           key={i}
@@ -393,6 +305,21 @@ function CyberCorners({ c2, c3, label }: { c2: string; c3: string; label: string
       <span
         className="absolute select-none font-bold"
         style={{
+          left: "-14%",
+          top: "-7.2%",
+          fontSize: "clamp(4.5px, 5.5%, 8px)",
+          letterSpacing: "0.12em",
+          color: `rgb(${c1})`,
+          fontFamily: "ui-monospace, monospace",
+          textShadow: `0 0 5px rgb(${c1})`,
+          whiteSpace: "nowrap",
+        }}
+      >
+        {`${code} // Δλ 0.0${Math.max(1, tierIndex)}`}
+      </span>
+      <span
+        className="absolute select-none font-bold"
+        style={{
           right: "-15%",
           bottom: "-7.5%",
           fontSize: "clamp(5px, 6%, 8px)",
@@ -403,28 +330,188 @@ function CyberCorners({ c2, c3, label }: { c2: string; c3: string; label: string
           whiteSpace: "nowrap",
         }}
       >
-        {label ? `${label} // NEO-TOKYO` : "NEO-TOKYO // 09"}
+        {label ? `${label} // SINGULARITY` : "EVENT HORIZON // ∞"}
       </span>
     </div>
   );
 }
 
-// Ujung bilah sayap kiri pada kotak 100x80; pangkal sayap di (100,46).
-const CYBER_WING_TIPS: [number, number][] = [[2, 6], [1, 22], [6, 38], [14, 53], [26, 66]];
+/** Satelit simbol: heksagon kecil berisi huruf Yunani/matematika mengorbit; simbol dilawan putar supaya tegak. */
+function SingRunes({ c1, c2, c3, count, pad, seconds, reverse, seed }: { c1: string; c2: string; c3: string; count: number; pad: number; seconds: number; reverse: boolean; seed: number }) {
+  if (count <= 0) return null;
+  const nodes = Array.from({ length: count }, (_, i) => {
+    const a = (i / count) * Math.PI * 2;
+    const [x, y] = polar(50, a);
+    const col = i % 2 === 0 ? c1 : c2;
+    const sym = SYMBOLS[(i * 5 + seed) % SYMBOLS.length];
+    return (
+      <svg key={i} viewBox="0 0 20 20" className="absolute overflow-visible" style={{ left: `${x}%`, top: `${y}%`, width: "12.5%", height: "12.5%", transform: "translate(-50%,-50%)" }}>
+        <g className={"sg-spin " + (reverse ? "" : "sg-rev")} style={{ animationDuration: `${seconds}s`, transformBox: "fill-box", transformOrigin: "center" }}>
+          <polygon points="10,0.8 18,5.4 18,14.6 10,19.2 2,14.6 2,5.4" fill={`rgba(${c3},0.1)`} stroke={`rgb(${col})`} strokeWidth="1" style={{ filter: `drop-shadow(0 0 2.5px rgb(${col}))` }} />
+          <circle cx="10" cy="10" r="5.4" fill={`rgba(${col},0.16)`} stroke={`rgba(${c3},0.55)`} strokeWidth="0.4" />
+          <text x="10" y="13" textAnchor="middle" fontSize="8.6" fontWeight="700" fill="#fff" fontFamily="'Segoe UI',sans-serif" style={{ filter: `drop-shadow(0 0 2px rgb(${col}))` }}>
+            {sym}
+          </text>
+        </g>
+      </svg>
+    );
+  });
+  return (
+    <div aria-hidden="true" className={"sg-spin sg-react pointer-events-none absolute " + (reverse ? "sg-rev" : "")} style={{ inset: `-${pad}%`, animationDuration: `${seconds}s` }}>
+      {nodes}
+    </div>
+  );
+}
 
-/** Sepasang sayap hologram bersudut: bilah gelap pekat bertepi neon dan urat putus-putus, mengepak pelan. */
-function CyberWingPair({ c1, c2, c3, tips, width, top, tilt }: { c1: string; c2: string; c3: string; tips: [number, number][]; width: number; top: string; tilt: number }) {
+/** Jet pulsar vertikal di atas & bawah bingkai (epic+). */
+function SingPulsar({ c1, c2, c3, strong }: { c1: string; c2: string; c3: string; strong: boolean }) {
+  const beam = (flip: boolean) => (
+    <span
+      className="sg-beam sg-react pointer-events-none absolute"
+      style={{
+        left: "50%",
+        [flip ? "top" : "bottom"]: "-38%",
+        width: strong ? "10%" : "7%",
+        height: "36%",
+        transform: `translateX(-50%)${flip ? " rotate(180deg)" : ""}`,
+        transformOrigin: flip ? "50% 0%" : "50% 100%",
+        background: `linear-gradient(to top, rgba(${c3},0.9), rgba(${c1},0.55) 35%, rgba(${c2},0) 100%)`,
+        clipPath: "polygon(38% 0%, 62% 0%, 100% 100%, 0% 100%)",
+        filter: `blur(0.4px) drop-shadow(0 0 4px rgba(${c1},0.8))`,
+        opacity: strong ? 0.9 : 0.7,
+      } as CSSProperties}
+    >
+      <span style={{ position: "absolute", inset: 0, background: `linear-gradient(to top, rgba(255,255,255,0.75), transparent 70%)`, clipPath: "polygon(46% 0%, 54% 0%, 72% 100%, 28% 100%)" }} />
+    </span>
+  );
+  return (
+    <>
+      {beam(true)}
+      {beam(false)}
+    </>
+  );
+}
+
+/** Probe plasma yang melayang di sudut kanan atas dengan berkas pemindai. */
+function SingBeacon({ c1, c2, c3 }: { c1: string; c2: string; c3: string }) {
+  return (
+    <div aria-hidden="true" className="sg-float sg-react pointer-events-none absolute" style={{ right: "-12%", top: "-13%", width: "21%", height: "34%" }}>
+      <svg viewBox="0 0 60 90" className="h-full w-full overflow-visible">
+        {/* berkas pemindai ke bawah */}
+        <polygon points="22,36 38,36 46,88 14,88" fill={`rgba(${c1},0.14)`} stroke="none" />
+        <line x1="30" y1="38" x2="30" y2="86" stroke={`rgba(${c3},0.65)`} strokeWidth="0.6" strokeDasharray="1.2 2.4" className="sg-pulse" />
+        {/* cincin orbit kecil */}
+        <ellipse cx="30" cy="28" rx="21" ry="7" fill="none" stroke={`rgba(${c2},0.65)`} strokeWidth="0.7" transform="rotate(-18 30 28)" className="sg-pulse" />
+        {/* badan probe: oktahedron / berlian hex */}
+        <g className="sg-flicker" style={{ filter: `drop-shadow(0 0 4px rgba(${c1},0.9))` }}>
+          <polygon points="30,4 42,16 42,34 30,46 18,34 18,16" fill="#040916" fillOpacity="0.94" stroke={`rgb(${c1})`} strokeWidth="1.4" />
+          <polygon points="30,10 37,18 37,31 30,39 23,31 23,18" fill={`rgba(${c2},0.14)`} stroke={`rgb(${c2})`} strokeWidth="0.6" />
+          <line x1="30" y1="4" x2="30" y2="46" stroke={`rgba(${c3},0.4)`} strokeWidth="0.5" />
+          <line x1="18" y1="16" x2="42" y2="34" stroke={`rgba(${c3},0.4)`} strokeWidth="0.5" />
+          <line x1="42" y1="16" x2="18" y2="34" stroke={`rgba(${c3},0.4)`} strokeWidth="0.5" />
+          <circle cx="30" cy="25" r="3.6" fill={`rgb(${c3})`} style={{ filter: `drop-shadow(0 0 4px rgb(${c3}))` }} />
+          <circle cx="30" cy="25" r="1.6" fill="#fff" />
+        </g>
+        <rect x="11" y="17" width="5" height="9" rx="1" fill={`rgba(${c2},0.7)`} stroke={`rgb(${c1})`} strokeWidth="0.5" />
+        <rect x="44" y="17" width="5" height="9" rx="1" fill={`rgba(${c2},0.7)`} stroke={`rgb(${c1})`} strokeWidth="0.5" />
+        <text x="30" y="54" textAnchor="middle" fontSize="4.2" fontWeight="700" letterSpacing="0.9" fill={`rgb(${c3})`} fontFamily="ui-monospace, monospace" opacity="0.9">PROBE-07</text>
+      </svg>
+    </div>
+  );
+}
+
+/** Sigil heksagon dengan simbol tier (mythic+). */
+function SingSigil({ symbol, c1, c2, c3 }: { symbol: string; c1: string; c2: string; c3: string }) {
+  const hex = (r: number, off = 0) =>
+    Array.from({ length: 6 }, (_, i) => {
+      const a = off + (i / 6) * Math.PI * 2;
+      return `${(32 + Math.cos(a) * r).toFixed(2)},${(32 + Math.sin(a) * r).toFixed(2)}`;
+    }).join(" ");
+  return (
+    <div aria-hidden="true" className="sg-sigil sg-react pointer-events-none absolute flex select-none items-center justify-center" style={{ left: "-8%", bottom: "-8%", width: "25%", aspectRatio: "1" }}>
+      <svg viewBox="0 0 64 64" className="h-full w-full overflow-visible">
+        <polygon points={hex(28)} fill="#050a1a" fillOpacity="0.95" stroke={`rgb(${c1})`} strokeWidth="2" style={{ filter: `drop-shadow(0 0 5px rgba(${c1},0.9))` }} />
+        <polygon points={hex(22.5, 0.2)} fill={`rgba(${c2},0.14)`} stroke={`rgb(${c3})`} strokeWidth="0.9" strokeDasharray="2.5 2" />
+        <circle cx="32" cy="32" r="14" fill={`rgba(${c1},0.1)`} stroke={`rgba(${c2},0.7)`} strokeWidth="0.7" />
+        <text x="32" y="39.6" textAnchor="middle" fontSize="22" fontWeight="700" fill="#fff" fontFamily="'Segoe UI',sans-serif" style={{ filter: `drop-shadow(0 0 4px rgb(${c3}))` }}>
+          {symbol || "∞"}
+        </text>
+        <circle cx="32" cy="4" r="1.4" fill={`rgb(${c3})`} />
+        <circle cx="32" cy="60" r="1.4" fill={`rgb(${c3})`} />
+        <circle cx="4" cy="32" r="1.2" fill={`rgb(${c2})`} />
+        <circle cx="60" cy="32" r="1.2" fill={`rgb(${c2})`} />
+      </svg>
+    </div>
+  );
+}
+
+/** Mahkota kuasar: 24 sinar foton bergantian panjang-pendek (legendary). */
+function SingCrown({ c1, c3 }: { c1: string; c3: string }) {
+  const count = 24;
+  const rays = Array.from({ length: count }, (_, i) => {
+    const a = (i / count) * Math.PI * 2;
+    const long = i % 3 === 0;
+    const half = (Math.PI / count) * (long ? 0.5 : 0.34);
+    const [bx1, by1] = polar(38, a - half);
+    const [bx2, by2] = polar(38, a + half);
+    const [tx, ty] = polar(long ? 48.5 : 43.5, a);
+    return <polygon key={i} points={`${bx1.toFixed(2)},${by1.toFixed(2)} ${tx.toFixed(2)},${ty.toFixed(2)} ${bx2.toFixed(2)},${by2.toFixed(2)}`} fill={`rgba(${long ? c3 : c1},${long ? 0.42 : 0.25})`} stroke={`rgb(${long ? c3 : c1})`} strokeWidth="0.22" />;
+  });
+  const diamonds = Array.from({ length: 6 }, (_, i) => {
+    const a = (i / 6) * Math.PI * 2;
+    const [x, y] = polar(49.2, a);
+    return <circle key={i} cx={x.toFixed(2)} cy={y.toFixed(2)} r="0.85" fill={`rgb(${c3})`} style={{ filter: `drop-shadow(0 0 2px rgb(${c3}))` }} />;
+  });
+  return (
+    <svg viewBox="0 0 100 100" className="sg-spin sg-react pointer-events-none absolute inset-[-20%] h-[140%] w-[140%]" style={{ animationDuration: "64s" }} aria-hidden="true">
+      <g className="sg-crown" style={{ filter: `drop-shadow(0 0 3px rgb(${c3}))` }}>{rays}</g>
+      {diamonds}
+    </svg>
+  );
+}
+
+/** Halo singularitas di belakang bingkai (legendary): cincin tersegmen + penanda + label. */
+function SingHalo({ c1, c2, c3 }: { c1: string; c2: string; c3: string }) {
+  return (
+    <div aria-hidden="true" className="sg-halo sg-react pointer-events-none absolute" style={{ inset: "-14%" }}>
+      <svg viewBox="0 0 120 120" className="h-full w-full overflow-visible">
+        <g fill="none" transform="rotate(-90 60 60)">
+          <circle cx="60" cy="60" r="55" stroke={`rgba(${c3},0.55)`} strokeWidth="0.8" strokeDasharray="46 8 4 8" />
+          <circle cx="60" cy="60" r="51" stroke={`rgba(${c1},0.68)`} strokeWidth="1.4" strokeDasharray="14 6" style={{ filter: `drop-shadow(0 0 3px rgb(${c1}))` }} />
+          <circle cx="60" cy="60" r="47" stroke={`rgba(${c2},0.48)`} strokeWidth="0.5" strokeDasharray="1.5 4" />
+        </g>
+        {[0, 90, 180, 270].map((deg) => (
+          <g key={deg} transform={`rotate(${deg} 60 60)`}>
+            <path d="M60 4.5 L64 10 L60 15.5 L56 10 Z" fill={`rgb(${c3})`} style={{ filter: `drop-shadow(0 0 3px rgb(${c3}))` }} />
+            <circle cx="60" cy="10" r="1.2" fill="#fff" />
+          </g>
+        ))}
+        <text x="60" y="59" textAnchor="middle" fontSize="3.2" fontWeight="700" letterSpacing="1.5" fill={`rgba(${c3},0.88)`} fontFamily="ui-monospace, monospace">SINGULARITY // ∞</text>
+      </svg>
+    </div>
+  );
+}
+
+// Ujung layar foton kiri pada kotak 100x80; pangkal di (100,46).
+const SAIL_TIPS: [number, number][] = [[2, 8], [1, 24], [6, 40], [15, 55], [28, 68]];
+
+/** Sepasang layar foton: bilah gelap bertepi neon dengan rusuk cahaya, mengepak pelan. */
+function SingSailPair({ c1, c2, c3, tips, width, top, tilt }: { c1: string; c2: string; c3: string; tips: [number, number][]; width: number; top: string; tilt: number }) {
   const f = (n: number) => n.toFixed(1);
-  const blade = ([tx, ty]: [number, number]) => {
+  const blade = ([tx, ty]: [number, number], i: number) => {
     const dx = tx - 100;
     const dy = ty - 46;
     const len = Math.hypot(dx, dy);
     const nx = -dy / len;
     const ny = dx / len;
-    const bx = 100 + dx * 0.42;
-    const by = 46 + dy * 0.42;
-    const w = 2.6 + len * 0.05;
-    return `M100 46 L${f(bx + nx * w)} ${f(by + ny * w)} L${f(tx)} ${f(ty)} L${f(bx - nx * w * 0.6)} ${f(by - ny * w * 0.6)} Z`;
+    const mx = 100 + dx * 0.56;
+    const my = 46 + dy * 0.56;
+    const w = 2.4 + len * 0.045;
+    return {
+      d: `M100 46 L${f(mx + nx * w)} ${f(my + ny * w)} L${f(tx)} ${f(ty)} L${f(mx - nx * w * 0.55)} ${f(my - ny * w * 0.55)} Z`,
+      rib: `M100 46 L${f(tx + dx * 0.03)} ${f(ty + dy * 0.03)}`,
+      i,
+    };
   };
   const lead = tips[0];
   return (
@@ -442,18 +529,21 @@ function CyberWingPair({ c1, c2, c3, tips, width, top, tilt }: { c1: string; c2:
           }}
         >
           <span className="absolute inset-0" style={{ transformOrigin: "100% 57%", transform: `rotate(${tilt}deg)` }}>
-            <svg viewBox="0 0 100 80" className="cp-wing absolute inset-0 h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 3px rgba(${c2},0.5))` }}>
-              {tips.map((tip, i) => (
-                <path key={i} d={blade(tip)} fill="#060a1a" fillOpacity="0.94" stroke={`rgba(${i % 2 ? c1 : c2},0.9)`} strokeWidth="0.9" strokeLinejoin="miter" />
-              ))}
-              {tips.map(([tx, ty], i) => (
-                <path key={`v${i}`} d={`M100 47 L${f(tx + 6)} ${f(ty)}`} stroke={`rgba(${c1},0.55)`} strokeWidth="0.6" strokeDasharray="2 2" strokeLinecap="round" />
-              ))}
-              {/* tulang depan sayap dengan dua sendi menyala */}
-              <path d={`M100 46 L${lead[0] + 4} ${lead[1] + 2}`} stroke={`rgb(${c3})`} strokeOpacity="0.85" strokeWidth="1" strokeLinecap="round" />
+            <svg viewBox="0 0 100 80" className="sg-sail absolute inset-0 h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 3px rgba(${c2},0.55))` }}>
+              {tips.map((tip, i) => {
+                const b = blade(tip, i);
+                return <path key={i} d={b.d} fill="#040817" fillOpacity="0.92" stroke={`rgba(${i % 2 ? c1 : c2},0.92)`} strokeWidth="0.85" strokeLinejoin="miter" />;
+              })}
+              {tips.map((tip, i) => {
+                const b = blade(tip, i);
+                return <path key={`r${i}`} d={b.rib} stroke={`rgba(${c3},0.5)`} strokeWidth="0.55" strokeDasharray="2 2.4" strokeLinecap="round" />;
+              })}
+              {/* tulang depan layar dengan sendi menyala */}
+              <path d={`M100 46 L${lead[0] + 4} ${lead[1] + 2}`} stroke={`rgb(${c3})`} strokeOpacity="0.9" strokeWidth="0.95" strokeLinecap="round" />
               {[0.35, 0.7].map((k) => (
-                <circle key={k} cx={f(100 + (lead[0] - 100) * k)} cy={f(46 + (lead[1] - 46) * k)} r="1.5" fill={`rgb(${c3})`} />
+                <circle key={k} cx={f(100 + (lead[0] - 100) * k)} cy={f(46 + (lead[1] - 46) * k)} r="1.4" fill={`rgb(${c3})`} style={{ filter: `drop-shadow(0 0 2px rgb(${c3}))` }} />
               ))}
+              <circle cx={f(100 + (lead[0] - 100) * 0.55)} cy={f(46 + (lead[1] - 46) * 0.55)} r="2.4" fill="none" stroke={`rgba(${c1},0.75)`} strokeWidth="0.5" />
             </svg>
           </span>
         </span>
@@ -462,52 +552,70 @@ function CyberWingPair({ c1, c2, c3, tips, width, top, tilt }: { c1: string; c2:
   );
 }
 
-/** Sayap hologram. level 1 kecil, 2 besar, 3 menambah sepasang sayap bawah yang lebih kecil. */
-function CyberWings({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; level: 1 | 2 | 3 }) {
+/** Layar foton. level 1 kecil, 2 besar, 3 menambah sepasang layar bawah yang lebih kecil. */
+function SingSails({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; level: 1 | 2 | 3 }) {
   return (
-    <div aria-hidden="true" className="cp-react pointer-events-none absolute inset-0">
-      {level === 3 && <CyberWingPair c1={c1} c2={c2} c3={c3} tips={CYBER_WING_TIPS.slice(1, 4)} width={34} top="30%" tilt={-28} />}
-      <CyberWingPair
-        c1={c1}
-        c2={c2}
-        c3={c3}
-        tips={level === 1 ? CYBER_WING_TIPS.slice(1, 5) : CYBER_WING_TIPS}
-        width={level === 1 ? 38 : 46}
-        top="6%"
-        tilt={0}
-      />
+    <div aria-hidden="true" className="sg-react pointer-events-none absolute inset-0">
+      {level === 3 && <SingSailPair c1={c1} c2={c2} c3={c3} tips={SAIL_TIPS.slice(1, 4)} width={34} top="30%" tilt={-28} />}
+      <SingSailPair c1={c1} c2={c2} c3={c3} tips={level === 1 ? SAIL_TIPS.slice(1, 5) : SAIL_TIPS} width={level === 1 ? 38 : 46} top="6%" tilt={0} />
     </div>
   );
 }
 
-/** Cincin gyro: elips miring yang berputar pelan di belakang foto, dua cincin saling berlawanan arah. */
-function CyberGyro({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; level: 1 | 2 }) {
+/** Cincin atom: elips miring yang berputar pelan di belakang foto, dua cincin berlawanan arah. */
+function SingGyro({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; level: 1 | 2 }) {
   const rings = [
-    { ry: 34, color: c2, seconds: 52, reverse: false, start: -24, nodes: 3 },
-    { ry: 46, color: c1, seconds: 70, reverse: true, start: 32, nodes: 4 },
+    { ry: 32, color: c2, seconds: 56, reverse: false, start: -26, nodes: 3 },
+    { ry: 47, color: c1, seconds: 74, reverse: true, start: 34, nodes: 4 },
   ].slice(0, level);
   return (
     <>
       {rings.map((r, i) => (
-        <div
-          key={i}
-          aria-hidden="true"
-          className={"rf-a-spin cp-react pointer-events-none absolute " + (r.reverse ? "rf-a-rev" : "")}
-          style={{ inset: "-24%", animationDuration: `${r.seconds}s` }}
-        >
+        <div key={i} aria-hidden="true" className={"sg-spin sg-react pointer-events-none absolute " + (r.reverse ? "sg-rev" : "")} style={{ inset: "-24%", animationDuration: `${r.seconds}s` }}>
           <svg viewBox="-100 -100 200 200" className="h-full w-full overflow-visible" style={{ transform: `rotate(${r.start}deg)`, filter: `drop-shadow(0 0 2.5px rgba(${r.color},0.55))` }}>
-            <ellipse rx="96" ry={r.ry} fill="none" stroke={`rgba(${r.color},0.8)`} strokeWidth="0.9" />
-            <ellipse rx="91" ry={r.ry - 5} fill="none" stroke={`rgba(${c3},0.5)`} strokeWidth="0.6" strokeDasharray="1.5 5" />
+            <ellipse rx="97" ry={r.ry} fill="none" stroke={`rgba(${r.color},0.82)`} strokeWidth="0.9" />
+            <ellipse rx="92" ry={r.ry - 5} fill="none" stroke={`rgba(${c3},0.52)`} strokeWidth="0.6" strokeDasharray="1.5 5" />
             {Array.from({ length: r.nodes }, (_, n) => {
               const a = (n / r.nodes) * Math.PI * 2 + 0.6;
-              const x = Math.cos(a) * 96;
+              const x = Math.cos(a) * 97;
               const y = Math.sin(a) * r.ry;
-              return <path key={n} d={`M${x.toFixed(1)} ${(y - 4.2).toFixed(1)} L${(x + 3.4).toFixed(1)} ${y.toFixed(1)} L${x.toFixed(1)} ${(y + 4.2).toFixed(1)} L${(x - 3.4).toFixed(1)} ${y.toFixed(1)} Z`} fill={`rgb(${c3})`} stroke={`rgb(${r.color})`} strokeWidth="0.7" />;
+              return (
+                <g key={n}>
+                  <circle cx={x.toFixed(1)} cy={y.toFixed(1)} r="3.4" fill="#050a1a" stroke={`rgb(${r.color})`} strokeWidth="0.8" />
+                  <circle cx={x.toFixed(1)} cy={y.toFixed(1)} r="1.2" fill={`rgb(${c3})`} />
+                </g>
+              );
             })}
           </svg>
         </div>
       ))}
     </>
+  );
+}
+
+/** Kristal shard kecil mengambang di orbit luar (mythic/legendary). */
+function SingShards({ c1, c2, c3, count, seed }: { c1: string; c2: string; c3: string; count: number; seed: number }) {
+  if (count <= 0) return null;
+  const items = Array.from({ length: count }, (_, i) => {
+    const a = (i / count) * Math.PI * 2 + seed * 0.37;
+    const [x, y] = polar(52 + (i % 3) * 2.2, a);
+    const col = i % 2 === 0 ? c1 : c2;
+    const rot = 15 + ((i * 37 + seed * 13) % 50);
+    const s = 0.72 + ((i * 19) % 5) * 0.07;
+    return (
+      <span key={i} className="sg-twinkle absolute" style={{ left: `${x}%`, top: `${y}%`, width: `${5.4 * s}%`, height: `${9.4 * s}%`, transform: `translate(-50%,-50%) rotate(${rot}deg)`, animationDelay: `${(i * 0.43) % 2.4}s` }}>
+        <svg viewBox="0 0 14 24" className="h-full w-full overflow-visible">
+          <polygon points="7,0 14,12 7,24 0,12" fill={`rgba(${col},0.22)`} stroke={`rgb(${col})`} strokeWidth="1.1" style={{ filter: `drop-shadow(0 0 2.5px rgb(${col}))` }} />
+          <line x1="7" y1="2" x2="7" y2="22" stroke={`rgba(${c3},0.85)`} strokeWidth="0.7" />
+          <line x1="2" y1="12" x2="12" y2="12" stroke={`rgba(255,255,255,0.5)`} strokeWidth="0.5" />
+        </svg>
+      </span>
+    );
+  });
+  return (
+    <div aria-hidden="true" className="sg-drift sg-react pointer-events-none absolute inset-[-10%]">
+      {items}
+    </div>
   );
 }
 
@@ -530,7 +638,6 @@ export function CyberFrame({
   const look = CYBER_LOOKS[tierIndex] ?? CYBER_LOOKS[CYBER_LOOKS.length - 1];
   const [c1, c2, c3] = look.colors;
   const thickness = compact ? look.thickness[0] : look.thickness[1];
-  // Legendary: putih murni di cincin diganti putih kebiruan yang lebih lembut supaya cincin tidak jadi titik silau.
   const hi = look.rarity >= 4 ? "#dfe8ff" : "#ffffff";
   const ring =
     tierIndex === 0
@@ -540,7 +647,7 @@ export function CyberFrame({
         : `conic-gradient(from 0deg, #ffffff, rgb(${c1}), rgb(${c2}), rgb(${c3}), rgb(${c1}), #ffffff)`;
   const tag = getGachaFrameMeta("cyber", tierIndex)?.kanji ?? "";
   const backgroundGlow = (look.rarity >= 4 ? 0.1 : 0.05 + look.aura * 0.07).toFixed(2);
-  // Kekuatan aura WebGL. Legendary sengaja di bawah mythic (dulu ~2.0, sekarang ~1.25-1.4): ubah LEGEND_POWER_BASE bila ingin lebih terang/redup.
+  // Kekuatan aura WebGL. Legendary sengaja di bawah mythic supaya siluet avatar tetap terbaca.
   const LEGEND_POWER_BASE = 1.25;
   const auraPower = look.rarity >= 4 ? LEGEND_POWER_BASE + (look.aura - 1.65) * 0.6 : 0.5 + look.aura * 0.8;
   const rootStyle = { "--rf-c": c1, "--cp-c": c1, "--cp-a": c2, "--cp-h": c3 } as CSSProperties;
@@ -555,10 +662,10 @@ export function CyberFrame({
         style={{ inset: "-18%", background: `radial-gradient(circle, rgba(${c1},${backgroundGlow}) 0%, rgba(${c2},0.04) 44%, transparent 68%)` }}
       />
 
-      {/* Aura Neo-Tokyo (WebGL2): skyline, Shinkansen, holo-koi, torii digital, naga, partikel, bloom HDR, glitch. */}
+      {/* Aura Singularity (WebGL2): nebula, cakram akresi, stargate hex, rune, pulsar, sigil, shockwave, bloom HDR. */}
       {look.aura > 0 && (
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-          <TokyoAura
+          <SingularityAura
             colors={look.colors}
             strength={auraPower * (compact ? 0.88 : 1)}
             speed={0.8 + look.aura * 0.32}
@@ -569,13 +676,15 @@ export function CyberFrame({
         </div>
       )}
 
-      <div aria-hidden="true" className={"pointer-events-none absolute inset-0 " + (look.prism ? "cp-hue" : "")}>
-        {look.wings > 0 && !compact && <CyberWings c1={c1} c2={c2} c3={c3} level={look.wings as 1 | 2 | 3} />}
-        {look.gyro > 0 && !compact && <CyberGyro c1={c1} c2={c2} c3={c3} level={look.gyro as 1 | 2} />}
-        {look.kitsune && !compact && <CyberKitsune c1={c1} c2={c2} c3={c3} />}
-        <CyberTicks c1={c1} c2={c2} count={look.ticks} />
-        {look.dash && <CyberDash c2={c2} c3={c3} strong={look.rarity >= 3} />}
-        {look.dash && !compact && <CyberCorners c2={c2} c3={c3} label={tag} />}
+      <div aria-hidden="true" className={"pointer-events-none absolute inset-0 " + (look.prism ? "sg-hue" : "")}>
+        {look.sails > 0 && !compact && <SingSails c1={c1} c2={c2} c3={c3} level={look.sails as 1 | 2 | 3} />}
+        {look.gyro > 0 && !compact && <SingGyro c1={c1} c2={c2} c3={c3} level={look.gyro as 1 | 2} />}
+        {look.astrolabe > 0 && !compact && <SingAstrolabe c1={c1} c2={c2} c3={c3} level={Math.min(2, look.astrolabe)} />}
+        {look.gate && <SingGate c1={c1} c2={c2} c3={c3} level={look.rarity} />}
+        {look.lattice && !compact && <SingLattice c1={c1} c2={c2} c3={c3} />}
+        {look.beacon && !compact && <SingBeacon c1={c1} c2={c2} c3={c3} />}
+        <SingTicks c1={c1} c2={c2} count={look.ticks} />
+        {look.telemetry && !compact && <SingTelemetry c1={c1} c2={c2} c3={c3} label={tag} tierIndex={tierIndex} />}
         {tierIndex > 0 && (
           <div
             className="rf-a-spin absolute inset-0 rounded-full"
@@ -590,22 +699,21 @@ export function CyberFrame({
         )}
       </div>
 
-      {look.halo && !compact && <CyberHalo c1={c1} c2={c2} c3={c3} />}
-      {look.crown && !compact && <CyberCrown c1={c1} c3={c3} />}
-      {look.orbit > 0 && !compact && (
+      {look.pulsar && !compact && <SingPulsar c1={c1} c2={c2} c3={c3} strong={look.rarity >= 3} />}
+      {look.halo && !compact && <SingHalo c1={c1} c2={c2} c3={c3} />}
+      {look.crown && !compact && <SingCrown c1={c1} c3={c3} />}
+      {look.runes > 0 && !compact && (
         <>
-          <CyberOrbit c1={c1} c2={c2} count={Math.min(look.orbit, 6)} pad={10} seconds={22} reverse={false} seed={tierIndex} />
-          {look.crown && <CyberOrbit c1={c3} c2={c2} count={look.orbit - 2} pad={20} seconds={34} reverse seed={tierIndex + 7} />}
+          <SingRunes c1={c1} c2={c2} c3={c3} count={Math.min(look.runes, 12)} pad={11} seconds={24} reverse={false} seed={tierIndex} />
+          {look.rarity >= 3 && <SingRunes c1={c1} c2={c3} c3={c2} count={Math.max(3, look.runes - 5)} pad={21} seconds={38} reverse seed={tierIndex + 7} />}
         </>
       )}
-
-      {!compact && <CyberSigns c1={c1} c2={c2} tierIndex={tierIndex} tag={tag} count={look.signs} />}
-      {look.lantern && !compact && <CyberVending c1={c1} c2={c2} c3={c3} />}
-      {look.hanko && !compact && tag && <CyberHanko text={tag.slice(0, 2)} c3={c3} />}
+      {look.shards > 0 && !compact && <SingShards c1={c1} c2={c2} c3={c3} count={look.shards} seed={tierIndex} />}
+      {look.sigil && !compact && tag && <SingSigil symbol={tag} c1={c1} c2={c2} c3={c3} />}
 
       <span
         aria-hidden="true"
-        className="rf-ring rf-a-spin cp-react pointer-events-none absolute inset-0 rounded-full"
+        className="rf-ring rf-a-spin sg-react pointer-events-none absolute inset-0 rounded-full"
         style={{
           background: ring,
           animationDuration: `${Math.max(5, 10 - tierIndex * 0.35)}s`,
@@ -627,22 +735,32 @@ export function CyberFrame({
         />
       )}
 
-      <div className="absolute overflow-hidden rounded-full" style={{ inset: thickness, background: "radial-gradient(circle at 50% 35%, #121c3c, #03060f 78%)" }}>
+      <div className="absolute overflow-hidden rounded-full" style={{ inset: thickness, background: "radial-gradient(circle at 50% 35%, #0b1230, #02040d 78%)" }}>
         {children}
         <div
           className="pointer-events-none absolute inset-0"
           style={{
-            backgroundImage: `linear-gradient(rgba(${c1},0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(${c2},0.055) 1px, transparent 1px)`,
-            backgroundSize: "22px 22px",
-            WebkitMaskImage: "radial-gradient(circle, transparent 32%, #000 82%)",
-            maskImage: "radial-gradient(circle, transparent 32%, #000 82%)",
+            backgroundImage: `radial-gradient(1.4px 1.4px at 22% 28%, rgba(${c3},0.75), transparent 100%), radial-gradient(1px 1px at 72% 18%, rgba(${c1},0.8), transparent 100%), radial-gradient(1px 1px at 38% 74%, rgba(${c3},0.6), transparent 100%), radial-gradient(1.2px 1.2px at 82% 66%, rgba(${c2},0.75), transparent 100%), radial-gradient(1px 1px at 14% 58%, rgba(${c2},0.6), transparent 100%), linear-gradient(rgba(${c1},0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(${c2},0.05) 1px, transparent 1px)`,
+            backgroundSize: "100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 34px 34px, 34px 34px",
+            WebkitMaskImage: "radial-gradient(circle, transparent 30%, #000 82%)",
+            maskImage: "radial-gradient(circle, transparent 30%, #000 82%)",
           }}
         />
-        <div className="pointer-events-none absolute inset-0" style={{ background: "repeating-linear-gradient(0deg, rgba(255,255,255,0.04) 0 1px, transparent 1px 4px)" }} />
         {tierIndex > 0 && (
           <div
-            className="cp-scan pointer-events-none absolute inset-x-0"
-            style={{ height: "30%", top: "-30%", background: `linear-gradient(180deg, transparent, rgba(${c1},${look.rarity >= 4 ? 0.14 : tierIndex >= 5 ? 0.26 : 0.18}), transparent)` }}
+            className="sg-sweep pointer-events-none absolute inset-[-20%]"
+            style={{
+              background: `conic-gradient(from 0deg, transparent 0 78%, rgba(${c1},${look.rarity >= 4 ? 0.1 : 0.16}) 94%, transparent 100%)`,
+              mixBlendMode: "screen",
+              opacity: 0.65,
+            }}
+          />
+        )}
+        <div className="pointer-events-none absolute inset-0" style={{ background: "repeating-linear-gradient(0deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 4px)" }} />
+        {tierIndex > 0 && (
+          <div
+            className="sg-scan pointer-events-none absolute inset-x-0"
+            style={{ height: "26%", top: "-26%", background: `linear-gradient(180deg, transparent, rgba(${c1},${look.rarity >= 4 ? 0.13 : tierIndex >= 5 ? 0.22 : 0.16}), transparent)` }}
           />
         )}
         <span className="pointer-events-none absolute inset-0 rounded-full" style={{ boxShadow: `inset 0 0 0 1px rgba(${c1},0.45)` }} />
