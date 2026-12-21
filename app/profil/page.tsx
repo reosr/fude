@@ -2,24 +2,15 @@
 
 import GoogleAuthButton from "@/components/GoogleAuthButton";
 import { useEffect, useRef, useState } from "react";
-import type { ChangeEvent, CSSProperties } from "react";
-import {
-  Pencil,
-  BookOpen,
-  Trophy,
-  Target,
-  Trash2,
-  Award,
-  MessageCircle,
-  BookText,
-  Layers,
-  Camera,
-} from "lucide-react";
+import type { ChangeEvent, CSSProperties, PointerEvent as ReactPointerEvent } from "react";
+import { createPortal } from "react-dom";
+import { Pencil, Award, Camera, X } from "lucide-react";
 import ProfileEditModal from "@/components/ProfileEditModal";
 import type { ProfilePhotoSettings } from "@/components/ProfilePhotoEditor";
 import { getProgress } from "../../lib/progress";
 import practicalVocabData from "@/data/practical-vocab.json";
 import storyIndex from "@/data/story-index.json";
+import jlptIndex from "@/data/jlpt-index.json";
 import { getMemorizedSyncState } from "../../lib/memorized";
 import { isMemorizedVocabKey } from "@/lib/vocab-identity";
 import { useIrodoriProgress } from "@/lib/irodori-progress";
@@ -51,6 +42,10 @@ import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
 import FrameSelector from "@/components/FrameSelector";
 
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
+
+const JLPT_TOTAL_SETS = (
+  jlptIndex as { sets?: { id: string }[] }[]
+).reduce((sum, level) => sum + (level.sets?.length ?? 0), 0);
 
 // Isi bar naik halus dari 0 saat halaman muncul dan setiap nilainya berubah.
 // Bila nilai turun (misal naik level), bar mulai lagi dari 0 tanpa animasi mundur.
@@ -279,6 +274,121 @@ const BAR_CSS = `
 }
 `;
 
+// Cincin progres SVG dengan animasi isi dari 0.
+function RingStat({
+  percent,
+  tone = "var(--fp-gold-bright)",
+  size = 62,
+  stroke = 5,
+  children,
+}: {
+  percent: number;
+  /** Token rgb mentah, misal "var(--fp-gold-bright)". */
+  tone?: string;
+  size?: number;
+  stroke?: number;
+  children?: React.ReactNode;
+}) {
+  const target = Math.min(100, Math.max(0, percent));
+  const { width } = useBarFill(target);
+  const radius = (size - stroke) / 2;
+  const circumference = 2 * Math.PI * radius;
+
+  return (
+    <span
+      className="prof-ring relative inline-grid shrink-0 place-items-center"
+      style={{ width: size, height: size }}
+    >
+      <svg
+        width={size}
+        height={size}
+        viewBox={`0 0 ${size} ${size}`}
+        className="-rotate-90"
+        aria-hidden="true"
+      >
+        <circle
+          cx={size / 2}
+          cy={size / 2}
+          r={radius}
+          fill="none"
+          strokeWidth={stroke}
+          className="prof-ring__track"
+        />
+        <circle
+          cx={size / 2}
+          cy={size / 2}
+          r={radius}
+          fill="none"
+          strokeWidth={stroke}
+          strokeLinecap="round"
+          strokeDasharray={circumference}
+          strokeDashoffset={circumference * (1 - width / 100)}
+          className="prof-ring__value"
+          style={{
+            stroke: `rgb(${tone})`,
+            transition: "stroke-dashoffset 1s cubic-bezier(0.22, 1, 0.36, 1)",
+          }}
+        />
+      </svg>
+      <span className="absolute inset-0 grid place-items-center text-[11px] font-black tabular-nums text-[rgb(var(--fp-text))]">
+        {children ?? `${Math.round(target)}%`}
+      </span>
+    </span>
+  );
+}
+
+const TRACK_TONES: Record<"bab" | "jlpt" | "kata", string> = {
+  bab: "var(--fp-gold-bright)",
+  jlpt: "var(--fp-accent)",
+  kata: "var(--fp-success)",
+};
+
+function arcPath(
+  cx: number,
+  cy: number,
+  r: number,
+  startDeg: number,
+  endDeg: number
+) {
+  const toXY = (deg: number) => {
+    const rad = (deg * Math.PI) / 180;
+    return { x: cx + r * Math.cos(rad), y: cy + r * Math.sin(rad) };
+  };
+  const start = toXY(startDeg);
+  const end = toXY(endDeg);
+  return `M ${start.x.toFixed(2)} ${start.y.toFixed(2)} A ${r} ${r} 0 0 1 ${end.x.toFixed(2)} ${end.y.toFixed(2)}`;
+}
+
+function P5Head({
+  index,
+  kanji,
+  kicker,
+  title,
+  hint,
+}: {
+  index: string;
+  kanji: string;
+  kicker: string;
+  title: string;
+  hint?: string;
+}) {
+  return (
+    <div className="p5-head">
+      <span aria-hidden="true" className="p5-head__no font-mincho">
+        {index}
+      </span>
+      <div className="p5-head__text">
+        <p className="p5-head__kicker">{kicker}</p>
+        <h3 className="p5-head__title">{title}</h3>
+        {hint && <p className="p5-head__hint">{hint}</p>}
+      </div>
+      <span aria-hidden="true" className="p5-head__seal font-mincho">
+        {kanji}
+      </span>
+    </div>
+  );
+}
+
 export default function Profil() {
   const irodoriProgress = useIrodoriProgress();
   const studyProgress = useStudyProgress();
@@ -294,6 +404,21 @@ export default function Profil() {
   const [isLoaded, setIsLoaded] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
   const [showFrames, setShowFrames] = useState(false);
+  const [selectedStat, setSelectedStat] = useState(0);
+  const [gaugeTrack, setGaugeTrack] = useState<"bab" | "jlpt" | "kata">("bab");
+  const [wheelRot, setWheelRot] = useState(0);
+  const [wheelDragging, setWheelDragging] = useState(false);
+  const wheelRef = useRef<HTMLDivElement>(null);
+  const wheelDragRef = useRef({ active: false, lastAngle: 0, rot: 0 });
+
+  useEffect(() => {
+    if (!showFrames) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setShowFrames(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [showFrames]);
   const [savedStamp, setSavedStamp] = useState(false);
   const [saveError, setSaveError] = useState("");
   const [photoError, setPhotoError] = useState("");
@@ -512,6 +637,192 @@ export default function Profil() {
   
   if (!isLoaded) return null;
 
+  const statRows = [
+    {
+      tone: "var(--fp-gold-bright)",
+      kanji: "学",
+      short: "Bab",
+      label: "Bab diselesaikan",
+      tag: "BAB SELESAI",
+      desc: "Selesaikan bab Minna no Nihongo satu per satu.",
+      value: completedBab,
+      max: 50,
+    },
+    {
+      tone: "var(--fp-accent)",
+      kanji: "試",
+      short: "JLPT",
+      label: "Set JLPT selesai",
+      tag: "UJIAN SELESAI",
+      desc: "Kerjakan set latihan JLPT sampai tuntas.",
+      value: completedJLPT,
+      max: JLPT_TOTAL_SETS,
+    },
+    {
+      tone: "var(--fp-gold-soft)",
+      kanji: "彩",
+      short: "Irodori",
+      label: "Pelajaran Irodori",
+      tag: "JALUR KOMUNIKASI",
+      desc: "Ikuti pelajaran Irodori untuk komunikasi sehari-hari.",
+      value: completedIrodori,
+      max: 72,
+    },
+    {
+      tone: "var(--fp-gold-bright)",
+      kanji: "話",
+      short: "Praktis",
+      label: "Kategori ungkapan",
+      tag: "KOMUNIKASI PRAKTIS",
+      desc: "Pelajari tiap kategori ungkapan praktis.",
+      value: completedPractical,
+      max: practicalVocabData.length,
+    },
+    {
+      tone: "var(--fp-info)",
+      kanji: "読",
+      short: "Cerita",
+      label: "Cerita dibaca",
+      tag: "LATIHAN BACA",
+      desc: "Baca cerita pendek untuk melatih pemahaman.",
+      value: completedStories,
+      max: storyIndex.length,
+    },
+    {
+      tone: "var(--fp-success)",
+      kanji: "覚",
+      short: "Hafal",
+      label: "Kata dihafal",
+      tag: "FLASHCARD • TARGET 50",
+      desc: "Hafalkan kosakata lewat flashcard.",
+      value: memorizedWords,
+      max: 50,
+    },
+  ];
+
+  const selectedRow = statRows[Math.min(selectedStat, statRows.length - 1)];
+  const selectedPercent =
+    selectedRow.max > 0
+      ? Math.round(Math.min(100, Math.max(0, (selectedRow.value / selectedRow.max) * 100)))
+      : 0;
+
+  const gaugeTracks: {
+    id: "bab" | "jlpt" | "kata";
+    tab: string;
+    kanji: string;
+    kicker: string;
+    value: number;
+    total: number;
+    sub: string;
+    stats: [string, string][];
+  }[] = [
+    {
+      id: "bab",
+      tab: "Bab",
+      kanji: "章",
+      kicker: "BAB • MINNA NO NIHONGO",
+      value: completedBab,
+      total: 50,
+      sub: `Bab ${unlockedBab} sedang dipelajari`,
+      stats: [
+        ["Selesai", `${completedBab} bab`],
+        ["Terbuka", `${Math.min(50, unlockedBab)} bab`],
+        ["Tersisa", `${Math.max(0, 50 - completedBab)} bab`],
+      ],
+    },
+    {
+      id: "jlpt",
+      tab: "JLPT",
+      kanji: "試",
+      kicker: "UJIAN • JLPT",
+      value: completedJLPT,
+      total: JLPT_TOTAL_SETS,
+      sub: "Latihan ujian JLPT yang sudah tuntas",
+      stats: [
+        ["Selesai", `${completedJLPT} set`],
+        ["Total", `${JLPT_TOTAL_SETS} set`],
+        ["Tersisa", `${Math.max(0, JLPT_TOTAL_SETS - completedJLPT)} set`],
+      ],
+    },
+    {
+      id: "kata",
+      tab: "Flashcard",
+      kanji: "覚",
+      kicker: "KOSAKATA • FLASHCARD",
+      value: memorizedWords,
+      total: 50,
+      sub: "Kata dihafal dari target 50 kata",
+      stats: [
+        ["Hafal", `${memorizedWords} kata`],
+        ["Target", "50 kata"],
+        ["Tersisa", `${Math.max(0, 50 - memorizedWords)} kata`],
+      ],
+    },
+  ];
+
+  const activeTrack =
+    gaugeTracks.find((track) => track.id === gaugeTrack) ?? gaugeTracks[0];
+  const trackPercent =
+    activeTrack.total > 0
+      ? Math.round(
+          Math.min(100, Math.max(0, (activeTrack.value / activeTrack.total) * 100))
+        )
+      : 0;
+  const wheelAngleAt = (clientX: number, clientY: number) => {
+    const el = wheelRef.current;
+    if (!el) return 0;
+    const rect = el.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+    return (Math.atan2(clientY - cy, clientX - cx) * 180) / Math.PI;
+  };
+
+  const spinWheelTo = (index: number) => {
+    setSelectedStat(index);
+    setWheelRot((previous) => {
+      const base = -index * 60;
+      return base + Math.round((previous - base) / 360) * 360;
+    });
+  };
+
+  const onWheelDown = (event: ReactPointerEvent<HTMLDivElement>) => {
+    if (event.pointerType === "mouse" && event.button !== 0) return;
+    try {
+      event.currentTarget.setPointerCapture?.(event.pointerId);
+    } catch {
+      // Pointer sintetis atau sudah dilepas: lanjut tanpa capture.
+    }
+    wheelDragRef.current = {
+      active: true,
+      lastAngle: wheelAngleAt(event.clientX, event.clientY),
+      rot: wheelRot,
+    };
+    setWheelDragging(true);
+  };
+
+  const onWheelMove = (event: ReactPointerEvent<HTMLDivElement>) => {
+    const drag = wheelDragRef.current;
+    if (!drag.active) return;
+    const angle = wheelAngleAt(event.clientX, event.clientY);
+    let delta = angle - drag.lastAngle;
+    delta = ((delta + 540) % 360) - 180;
+    drag.lastAngle = angle;
+    drag.rot += delta;
+    const index = ((Math.round(-drag.rot / 60) % 6) + 6) % 6;
+    setWheelRot(drag.rot);
+    setSelectedStat((previous) => (previous === index ? previous : index));
+  };
+
+  const onWheelUp = () => {
+    const drag = wheelDragRef.current;
+    if (!drag.active) return;
+    drag.active = false;
+    setWheelDragging(false);
+    const index = ((Math.round(-drag.rot / 60) % 6) + 6) % 6;
+    const base = -index * 60;
+    setWheelRot(base + Math.round((drag.rot - base) / 360) * 360);
+  };
+
   return (
     <div className="fude-profile-page relative max-w-5xl mx-auto space-y-6 pb-14">
 
@@ -529,11 +840,14 @@ export default function Profil() {
           </p>
         </div>
 
-        <div className="prof-status hidden shrink-0 sm:flex">
-          <span className="prof-status__dot" />
-          <span className="text-[10px] font-bold tracking-widest text-[rgb(var(--fp-gold-pale))]">
-            STATUS PEMAIN
-          </span>
+        <div className="flex shrink-0 items-center gap-3">
+          <div className="prof-status hidden shrink-0 sm:flex">
+            <span className="prof-status__dot" />
+            <span className="text-[10px] font-bold tracking-widest text-[rgb(var(--fp-gold-pale))]">
+              STATUS PEMAIN
+            </span>
+          </div>
+          <GoogleAuthButton variant="chip" avatarSrc={photoSrc} />
         </div>
       </header>
 
@@ -726,225 +1040,330 @@ export default function Profil() {
         </div>
       </section>
 
-      {/* PLAYER ATTRIBUTES */}
-      <section>
-        <div className="prof-sec-head">
-          <div className="prof-sec-head__bar" />
-          <div>
-            <p className="text-[9px] font-bold tracking-[0.25em] text-[rgb(var(--fp-gold))]">
-              STATUS • <span className="prof-sec-head__kanji">能力値</span>
-            </p>
-            <h3 className="text-lg font-black text-[rgb(var(--fp-text))]">
-              Atribut Pemain
-            </h3>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
-
-          <div className="prof-stat prof-reveal p-5" style={{ "--i": 0 } as CSSProperties}>
-            <div className="prof-stat__kanji">学</div>
-            <span className="prof-stat__icon mb-4">
-              <BookOpen size={21} className="text-[rgb(var(--fp-gold-soft))]" />
-            </span>
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">
-              <CountUp value={completedBab} />
-            </p>
-            <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
-              Bab diselesaikan
-            </p>
-            <p className="text-[9px] text-[rgb(var(--fp-gold))] mt-2 tracking-widest">
-              BAB SELESAI
-            </p>
-            <MiniBar value={completedBab} max={50} tone="gold" />
-          </div>
-
-          <div className="prof-stat prof-reveal p-5" style={{ "--i": 1 } as CSSProperties}>
-            <div className="prof-stat__kanji">試</div>
-            <span className="prof-stat__icon mb-4">
-              <Trophy size={21} className="text-[rgb(var(--fp-accent))]" />
-            </span>
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]">
-              <CountUp value={completedJLPT} />
-            </p>
-            <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
-              Set JLPT selesai
-            </p>
-            <p className="text-[9px] text-[rgb(var(--fp-accent))] mt-2 tracking-widest">
-              UJIAN SELESAI
-            </p>
-          </div>
-
-          <div className="prof-stat prof-reveal order-first col-span-2 p-5" style={{ "--i": 2 } as CSSProperties}>
-            <div className="prof-stat__kanji">道</div>
-            <span className="prof-stat__icon mb-4">
-              <Award size={21} className="text-[rgb(var(--fp-gold-soft))]" />
-            </span>
-            <p className="text-4xl md:text-5xl font-black text-[rgb(var(--fp-text))]">
-              LEVEL {levelInfo.level}
-            </p>
-            <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
-              {levelInfo.rank}
-            </p>
-            <p className="text-[9px] text-[rgb(var(--fp-gold))] mt-2 tracking-widest">
-              PERINGKAT PEMAIN
-            </p>
-            <RankTrack level={levelInfo.level} progressPercent={levelInfo.progressPercent} />
-          </div>
-
-          <div className="prof-stat prof-reveal p-5" style={{ "--i": 3 } as CSSProperties}>
-            <span className="prof-stat__icon mb-4">
-              <BookOpen size={21} className="text-[rgb(var(--fp-gold-soft))]" />
-            </span>
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={completedIrodori} />/72</p>
-            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Pelajaran Irodori selesai</p>
-            <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-gold))]">JALUR KOMUNIKASI</p>
-            <MiniBar value={completedIrodori} max={72} tone="gold" />
-          </div>
-
-          <div className="prof-stat prof-reveal p-5" style={{ "--i": 4 } as CSSProperties}>
-            <span className="prof-stat__icon mb-4">
-              <MessageCircle size={21} className="text-[rgb(var(--fp-gold-soft))]" />
-            </span>
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={completedPractical} />/{practicalVocabData.length}</p>
-            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Kategori ungkapan selesai</p>
-            <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-gold))]">KOMUNIKASI PRAKTIS</p>
-            <MiniBar value={completedPractical} max={practicalVocabData.length} tone="gold" />
-          </div>
-
-          <div className="prof-stat prof-stat--info prof-reveal p-5" style={{ "--i": 5 } as CSSProperties}>
-            <span className="prof-stat__icon mb-4">
-              <BookText size={21} className="text-[rgb(var(--fp-info))]" />
-            </span>
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={completedStories} />/{storyIndex.length}</p>
-            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Cerita selesai dibaca</p>
-            <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-info))]">LATIHAN BACA</p>
-            <MiniBar value={completedStories} max={storyIndex.length} tone="info" />
-          </div>
-
-          <div className="prof-stat prof-stat--success prof-reveal p-5 md:col-span-2" style={{ "--i": 6 } as CSSProperties}>
-            <div className="prof-stat__kanji">覚</div>
-            <span className="prof-stat__icon mb-4">
-              <Layers size={21} className="text-[rgb(var(--fp-success))]" />
-            </span>
-            <p className="text-3xl font-black text-[rgb(var(--fp-text))]"><CountUp value={memorizedWords} /></p>
-            <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">Kata di daftar hafalan</p>
-            <p className="mt-2 text-[9px] tracking-widest text-[rgb(var(--fp-success))]">FLASHCARD</p>
-          </div>
-        </div>
-      </section>
-
-      {/* LEARNING QUEST */}
-      <section className="prof-quest prof-reveal p-6 md:p-7">
-        <div className="absolute right-0 top-0 select-none font-serif text-[150px] leading-none text-[rgb(var(--fp-gold)/0.045)] pointer-events-none">
-          道
-        </div>
-
-        <div className="relative">
-          <div className="flex justify-between items-start gap-3 mb-6">
-            <div>
-              <p className="text-[9px] font-black tracking-[0.25em] text-[rgb(var(--fp-gold))]">
-                MISI UTAMA • 学習の旅
-              </p>
-              <h3 className="text-xl font-black text-[rgb(var(--fp-text))] mt-1">
-                Perjalanan Belajar
-              </h3>
-              <p className="text-xs text-[rgb(var(--fp-dim))] mt-1">
-                Minna no Nihongo • Bab 1–50
-              </p>
-            </div>
-
-            <div className="prof-quest__num shrink-0 px-3 py-2 text-right">
-              <p className="text-xl font-bold text-[rgb(var(--fp-text))]">
-                {progressPercent}%
-              </p>
-              <p className="text-[8px] font-semibold tracking-widest text-[rgb(var(--fp-accent))]">
-                TUNTAS
-              </p>
-            </div>
-          </div>
-
-          <GlowBar
-            percent={progressPercent}
-            ariaLabel="Progres bab Minna no Nihongo"
-            valueNow={completedBab}
-            valueMax={50}
+      <div className="p5-stack">
+        {/* COLLECTION */}
+        <section>
+          <P5Head
+            index="01"
+            kanji="宝"
+            kicker="KOLEKSI • 宝物"
+            title="Lemari Aura"
+            hint="Buka lemari untuk memasang bingkai."
           />
-
-          <div className="flex justify-between text-[10px] text-[rgb(var(--fp-muted))] mt-3">
-            <span>{completedBab} Bab selesai</span>
-            <span>{unlockedBab} / 50 Bab terbuka</span>
-          </div>
-
-          <div className="grid grid-cols-3 gap-2 mt-6">
-            <div className="prof-quest__cell text-center">
-              <p className="text-lg font-black text-[rgb(var(--fp-gold-bright))]">
-                {completedBab}
-              </p>
-              <p className="text-[9px] text-[rgb(var(--fp-dim))]">TUNTAS</p>
-            </div>
-            <div className="prof-quest__cell text-center">
-              <p className="text-lg font-black text-[rgb(var(--fp-text))]">
-                {unlockedBab}
-              </p>
-              <p className="text-[9px] text-[rgb(var(--fp-dim))]">TERBUKA</p>
-            </div>
-            <div className="prof-quest__cell text-center">
-              <p className="text-lg font-black text-[rgb(var(--fp-text))]">
-                {50 - completedBab}
-              </p>
-              <p className="text-[9px] text-[rgb(var(--fp-dim))]">TERSISA</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* COLLECTION */}
-      <section className="prof-collection prof-reveal p-5 md:p-6">
-        <div className="absolute right-5 top-1 select-none font-serif text-8xl text-[rgb(var(--fp-gold)/0.07)] pointer-events-none">
-          宝
-        </div>
-
-        <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div>
-            <p className="text-[9px] font-black tracking-[0.25em] text-[rgb(var(--fp-gold))]">
-              KOLEKSI • 宝物
-            </p>
-            <h3 className="text-lg font-black text-[rgb(var(--fp-text))] mt-1">
-              Perlengkapan & Koleksi
-            </h3>
-            <p className="text-xs text-[rgb(var(--fp-muted))] mt-1">
-              Lencana, bingkai, dan berbagai koleksi karakter.
-            </p>
-          </div>
 
           <button
             type="button"
-            onClick={() => setShowFrames((value) => !value)}
-            aria-expanded={showFrames}
-            className="inline-flex items-center justify-center rounded-xl border border-[rgb(var(--fp-gold-dark)/0.55)] bg-[rgb(var(--fp-card-raised))] px-4 py-3 text-[10px] font-semibold tracking-wider text-[rgb(var(--fp-text))] shadow-sm transition-colors hover:bg-[rgb(var(--fp-card))]"
+            onClick={() => setShowFrames(true)}
+            aria-haspopup="dialog"
+            className="p5-aura prof-reveal"
           >
-            {showFrames ? "TUTUP BINGKAI" : "LIHAT BINGKAI"}
+            <span aria-hidden="true" className="p5-aura__watermark font-mincho">
+              宝
+            </span>
+            <span aria-hidden="true" className="p5-aura__orb">
+              <span className="p5-aura__orb-ring" />
+              <span className="p5-aura__orb-core font-mincho">枠</span>
+            </span>
+            <span className="p5-aura__body">
+              <span className="p5-aura__kicker">BINGKAI &amp; AURA • 枠</span>
+              <span className="p5-aura__title">Ganti Bingkai Karakter</span>
+              <span className="p5-aura__desc">
+                Pratinjau langsung di kartu profil dan dock navigasi.
+              </span>
+            </span>
+            <span aria-hidden="true" className="p5-aura__go">
+              <span className="p5-aura__go-label">BUKA</span>
+              <span className="p5-aura__go-arrow">→</span>
+            </span>
           </button>
-        </div>
+        </section>
 
-        {showFrames && (
-          <div className="mt-5">
-            <FrameSelector level={levelInfo.level} />
+        {/* PLAYER ATTRIBUTES */}
+        <section>
+          <P5Head
+            index="02"
+            kanji="力"
+            kicker="STATUS • 能力値"
+            title="Enam Keahlian"
+            hint="Putar roda atau ketuk segel untuk memilih."
+          />
+
+          <div
+            className="p5-wheel-card prof-reveal"
+            style={{ "--tone": selectedRow.tone } as CSSProperties}
+          >
+            <div className="p5-wheel-card__top">
+              <span className="p5-wheel-card__tag font-mincho">六芸</span>
+              <span className="p5-wheel-card__cap">SERET UNTUK MEMUTAR</span>
+            </div>
+
+            <div
+              ref={wheelRef}
+              role="group"
+              aria-label="Roda enam keahlian. Seret untuk memutar."
+              className={`p5-wheel${wheelDragging ? " is-dragging" : ""}`}
+              onPointerDown={onWheelDown}
+              onPointerMove={onWheelMove}
+              onPointerUp={onWheelUp}
+              onPointerCancel={onWheelUp}
+            >
+              <span aria-hidden="true" className="p5-wheel__needle" />
+              <div
+                className="p5-wheel__disc"
+                style={{ transform: `rotate(${wheelRot}deg)` }}
+              >
+                <svg viewBox="0 0 320 320" className="p5-wheel__svg" aria-hidden="true">
+                  <circle cx="160" cy="160" r="146" className="p5-wheel__ticks" />
+                  <circle cx="160" cy="160" r="112" className="p5-wheel__groove" />
+                  {statRows.map((row, index) => {
+                    const center = -90 + index * 60;
+                    const d = arcPath(160, 160, 112, center - 26, center + 26);
+                    const percent =
+                      row.max > 0
+                        ? Math.min(100, Math.max(0, (row.value / row.max) * 100))
+                        : 0;
+                    const active = selectedStat === index;
+                    const rad = (center * Math.PI) / 180;
+                    return (
+                      <g key={row.tag}>
+                        <path
+                          d={d}
+                          className="p5-wheel__seg"
+                          style={{
+                            stroke: active ? `rgb(${row.tone} / 0.22)` : undefined,
+                          }}
+                        />
+                        <path
+                          d={d}
+                          className="p5-wheel__seg-fill"
+                          pathLength={1}
+                          strokeDasharray="1"
+                          strokeDashoffset={1 - percent / 100}
+                          style={{
+                            stroke: `rgb(${row.tone})`,
+                            opacity: active ? 1 : 0.55,
+                          }}
+                        />
+                        <circle
+                          cx={160 + 112 * Math.cos(rad)}
+                          cy={160 + 112 * Math.sin(rad)}
+                          r={active ? 5.5 : 4}
+                          className="p5-wheel__node"
+                          style={{
+                            fill: `rgb(${row.tone})`,
+                            opacity: active ? 1 : 0.6,
+                          }}
+                        />
+                      </g>
+                    );
+                  })}
+                </svg>
+              </div>
+
+              <div className="p5-wheel__hub">
+                <span
+                  className="p5-wheel__hub-kanji font-mincho"
+                  style={{ color: `rgb(${selectedRow.tone})` }}
+                >
+                  {selectedRow.kanji}
+                </span>
+                <span className="p5-wheel__hub-pct font-mincho">
+                  <CountUp value={selectedPercent} />%
+                </span>
+                <span className="p5-wheel__hub-label">
+                  {selectedRow.tag.split(" • ")[0]}
+                </span>
+              </div>
+            </div>
+
+            <div className="p5-chips" role="group" aria-label="Pilih keahlian">
+              {statRows.map((row, index) => (
+                <button
+                  key={row.tag}
+                  type="button"
+                  onClick={() => spinWheelTo(index)}
+                  aria-pressed={selectedStat === index}
+                  className={`p5-chip${selectedStat === index ? " is-active" : ""}`}
+                  style={{ "--tone": row.tone } as CSSProperties}
+                >
+                  <span aria-hidden="true" className="p5-chip__kanji font-mincho">
+                    {row.kanji}
+                  </span>
+                  <span className="p5-chip__label">{row.short}</span>
+                </button>
+              ))}
+            </div>
           </div>
-        )}
-      </section>
 
-      {/* ACCOUNT */}
-      <section className="prof-account prof-reveal p-4">
-        <div className="flex items-center gap-2 mb-3">
-          <Target size={16} className="text-[rgb(var(--fp-gold))]" />
-          <p className="text-[10px] font-bold tracking-[0.2em] text-[rgb(var(--fp-muted))]">
-            AKUN PEMAIN
-          </p>
-        </div>
-        <GoogleAuthButton />
-      </section>
+          <div
+            key={selectedRow.tag}
+            className="p5-plate prof-reveal"
+            style={{ "--tone": selectedRow.tone } as CSSProperties}
+          >
+            <span aria-hidden="true" className="p5-plate__bar" />
+            <div className="min-w-0 flex-1">
+              <p className="p5-plate__kicker">RINCIAN • {selectedRow.tag}</p>
+              <p className="p5-plate__label">{selectedRow.label}</p>
+              <p className="p5-plate__desc">{selectedRow.desc}</p>
+              <p className="p5-plate__next">
+                {selectedRow.value >= selectedRow.max
+                  ? "Sudah tuntas. Pertahankan!"
+                  : `Kurang ${selectedRow.max - selectedRow.value} lagi menuju ${selectedRow.max}.`}
+              </p>
+            </div>
+            <div className="p5-plate__score">
+              <span className="p5-plate__value font-mincho">
+                <CountUp value={selectedRow.value} />
+              </span>
+              <span className="p5-plate__max">/ {selectedRow.max}</span>
+            </div>
+          </div>
+        </section>
+
+        {/* LEARNING QUEST */}
+        <section>
+          <P5Head
+            index="03"
+            kanji="歩"
+            kicker="MISI • 学習の旅"
+            title="Jejak Langkah"
+            hint="Ketuk satu pilar untuk melihat rinciannya."
+          />
+
+          <div className="p5-pillars prof-reveal">
+            <span aria-hidden="true" className="p5-pillars__watermark font-mincho">
+              旅
+            </span>
+            <div
+              className="p5-pillars__grid"
+              role="group"
+              aria-label="Pilih jalur belajar"
+            >
+              {gaugeTracks.map((track) => {
+                const percent =
+                  track.total > 0
+                    ? Math.min(
+                        100,
+                        Math.max(0, Math.round((track.value / track.total) * 100))
+                      )
+                    : 0;
+                const active = gaugeTrack === track.id;
+                return (
+                  <button
+                    key={track.id}
+                    type="button"
+                    onClick={() => setGaugeTrack(track.id)}
+                    aria-pressed={active}
+                    className={`p5-pillar${active ? " is-active" : ""}`}
+                    style={
+                      {
+                        "--tone": TRACK_TONES[track.id],
+                        "--fill": `${Math.max(percent, 3)}%`,
+                      } as CSSProperties
+                    }
+                  >
+                    <span aria-hidden="true" className="p5-pillar__ink" />
+                    <span className="p5-pillar__top">
+                      <span
+                        aria-hidden="true"
+                        className="p5-pillar__kanji font-mincho"
+                      >
+                        {track.kanji}
+                      </span>
+                      <span className="p5-pillar__tab">{track.tab}</span>
+                    </span>
+                    <span className="p5-pillar__bottom">
+                      <span className="p5-pillar__pct font-mincho">
+                        <CountUp value={percent} />%
+                      </span>
+                      <span className="p5-pillar__frac">
+                        {track.value} / {track.total}
+                      </span>
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+
+            <div key={activeTrack.id} className="p5-pillars__read">
+              <div className="p5-pillars__head">
+                <div className="min-w-0">
+                  <p className="p5-pillars__kicker">{activeTrack.kicker}</p>
+                  <p className="p5-pillars__sub">{activeTrack.sub}</p>
+                </div>
+                <span
+                  aria-hidden="true"
+                  className="p5-pillars__badge font-mincho"
+                  style={{ color: `rgb(${TRACK_TONES[activeTrack.id]})` }}
+                >
+                  {activeTrack.kanji}
+                </span>
+              </div>
+              <dl className="p5-pillars__stats">
+                {activeTrack.stats.map(([label, value]) => (
+                  <div key={label}>
+                    <dt>{label}</dt>
+                    <dd>{value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      {/* FOOTER QUOTE */}
+      <footer className="prof-footer prof-reveal">
+        <span aria-hidden="true" className="prof-footer__line" />
+        <p className="shrink-0 text-center text-[11px]">
+          <span className="font-mincho text-[rgb(var(--fp-gold-bright))]">継続は力なり</span>
+          <span className="text-[rgb(var(--fp-dim))]"> — Ketekunan adalah kekuatan</span>
+        </p>
+        <span aria-hidden="true" className="prof-footer__line" />
+      </footer>
+
+      {/* LEMARI AURA (dialog bingkai, portal ke document.body) */}
+      {showFrames &&
+        typeof document !== "undefined" &&
+        createPortal(
+          <div
+            className="fsd-back"
+            onClick={(event) => {
+              if (event.target === event.currentTarget) setShowFrames(false);
+            }}
+          >
+            <section
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="fude-frames-title"
+              className="fsd-panel"
+            >
+              <header className="fsd-head">
+                <span aria-hidden="true" className="fsd-seal font-mincho">
+                  宝
+                </span>
+                <div className="min-w-0 flex-1">
+                  <p className="fsd-kicker">LEMARI AURA • 宝物</p>
+                  <h2 id="fude-frames-title" className="fsd-title">
+                    Pilih Bingkai &amp; Aura
+                  </h2>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setShowFrames(false)}
+                  aria-label="Tutup lemari"
+                  className="fsd-close"
+                >
+                  <X size={18} />
+                </button>
+              </header>
+              <div className="fsd-body">
+                <FrameSelector level={levelInfo.level} />
+              </div>
+            </section>
+          </div>,
+          document.body
+        )}
 
       {/* EDIT CHARACTER MODAL (dirender lewat portal ke document.body) */}
       <ProfileEditModal

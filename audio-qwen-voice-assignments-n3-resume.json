@@ -3,7 +3,7 @@
   "mode": "random_non_repeating",
   "scope": "manifest_item",
   "group_scope": "stories_and_irodori_by_speaker_and_role",
-  "updated_at": "2026-12-21T16:30:50+00:00",
+  "updated_at": "2026-12-21T19:25:37+00:00",
   "items": {
     "jlpt-n3-vocab:openjlpt-c3b1f16454": {
       "narrator": "fude_default_female"
@@ -1055,9 +1055,6 @@
     "jlpt-n3-vocab:openjlpt-44bc159936": {
       "narrator": "fude_default_female"
     },
-    "jlpt-n3-vocab:openjlpt-291125be1d": {
-      "narrator": "fude_default_female"
-    },
     "jlpt-n3-vocab:openjlpt-6f97791279": {
       "narrator": "fude_default_female"
     },
@@ -1427,9 +1424,6 @@
     "jlpt-n3-vocab:openjlpt-fe42a234e2": {
       "narrator": "fude_default_female"
     },
-    "jlpt-n3-vocab:openjlpt-8d527d10b8": {
-      "narrator": "fude_default_female"
-    },
     "jlpt-n3-vocab:openjlpt-908ad483d6": {
       "narrator": "fude_default_female"
     },
@@ -1703,9 +1697,6 @@
     "jlpt-n3-vocab:openjlpt-fbf3bca708": {
       "narrator": "fude_default_female"
     },
-    "jlpt-n3-vocab:openjlpt-25190a5f67": {
-      "narrator": "fude_default_female"
-    },
     "jlpt-n3-vocab:openjlpt-0983432238": {
       "narrator": "fude_default_female"
     },
@@ -1761,9 +1752,6 @@
       "narrator": "fude_default_female"
     },
     "jlpt-n3-vocab:openjlpt-63d9f749c6": {
-      "narrator": "fude_default_female"
-    },
-    "jlpt-n3-vocab:openjlpt-368d767ec1": {
       "narrator": "fude_default_female"
     },
     "jlpt-n3-vocab:openjlpt-2bd8c47394": {
@@ -2034,9 +2022,6 @@
       "narrator": "fude_default_female"
     },
     "jlpt-n3-vocab:openjlpt-107fb6f26b": {
-      "narrator": "fude_default_female"
-    },
-    "jlpt-n3-vocab:openjlpt-cfd38a2853": {
       "narrator": "fude_default_female"
     },
     "jlpt-n3-vocab:openjlpt-88947a7f87": {

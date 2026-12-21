@@ -12,12 +12,14 @@ import {
   XP_KEY,
   XP_REWARDS_KEY,
   XP_UPDATED_EVENT,
+  applyServerGachaXp,
   saveFudeProfile,
 } from "./gamification";
 
 export interface ServerEconomyState {
   total_xp: number | string;
   token_balance: number | string;
+  gacha_xp?: number | string;
   level?: number;
   claims?: Array<{
     reward_id: string;
@@ -50,12 +52,68 @@ function readStored(key: string): string | null {
   }
 }
 
+let gachaXpDeferralCount = 0;
+let deferredServerGachaXp: number | null = null;
+let gachaXpDeferralAccountId: string | null = null;
+
+/**
+ * Defer server gacha-XP notifications while the gacha reveal is open. The
+ * authoritative balance is applied when the modal closes, preserving the
+ * existing unlock-animation timing. Other economy fields still apply at once.
+ */
+export function deferServerGachaXpUntilGachaCloses(): () => void {
+  const accountId = getFudeSyncAccount();
+  if (gachaXpDeferralCount === 0) {
+    deferredServerGachaXp = null;
+    gachaXpDeferralAccountId = accountId;
+  }
+  gachaXpDeferralCount += 1;
+
+  let released = false;
+  return () => {
+    if (released) return;
+    released = true;
+    gachaXpDeferralCount = Math.max(0, gachaXpDeferralCount - 1);
+    if (gachaXpDeferralCount > 0) return;
+
+    const pendingXp = deferredServerGachaXp;
+    const ownerAccountId = gachaXpDeferralAccountId;
+    deferredServerGachaXp = null;
+    gachaXpDeferralAccountId = null;
+
+    if (
+      pendingXp !== null &&
+      ownerAccountId !== null &&
+      getFudeSyncAccount() === ownerAccountId
+    ) {
+      applyServerGachaXp(pendingXp);
+    }
+  };
+}
+
 /**
  * Apply the authoritative economy state returned by the server to the local
  * cache that the UI reads. No-op (and no events) when nothing changed.
  */
 export function applyServerEconomy(state: ServerEconomyState | null | undefined): void {
   if (typeof window === "undefined" || !state) return;
+
+  if (state.gacha_xp !== undefined) {
+    const nextGachaXp = toNumber(state.gacha_xp);
+    if (gachaXpDeferralCount > 0) {
+      const activeAccountId = getFudeSyncAccount();
+      if (activeAccountId && activeAccountId === gachaXpDeferralAccountId) {
+        // Gacha XP only increases; keep the newest/highest value if an older
+        // background refresh completes after the gacha transaction response.
+        deferredServerGachaXp =
+          deferredServerGachaXp === null
+            ? nextGachaXp
+            : Math.max(deferredServerGachaXp, nextGachaXp);
+      }
+    } else {
+      applyServerGachaXp(nextGachaXp);
+    }
+  }
 
   const claims = Array.isArray(state.claims) ? state.claims : [];
   const spends = Array.isArray(state.spends) ? state.spends : [];

@@ -1317,13 +1317,23 @@ function readGachaXpEvents(): FudeXpEvent[] {
 
 export function getGachaXp(): number {
   if (typeof window === "undefined") return 0;
+
   try {
-    const stored = Number(localStorage.getItem(GACHA_XP_KEY));
+    const raw = localStorage.getItem(GACHA_XP_KEY);
+    const stored = raw === null ? Number.NaN : Number(raw);
+
+    if (isServerEconomyActive()) {
+      // Signed-in accounts only read the cache populated by the server. Never
+      // fall back to the browser-owned XP event ledger for an account.
+      return Number.isFinite(stored) && stored >= 0 ? Math.floor(stored) : 0;
+    }
+
     if (Number.isFinite(stored) && stored > 0) return Math.floor(stored);
   } catch {
     // Abaikan penyimpanan yang tidak tersedia.
   }
-  // Cadangan: jumlahkan ledger kalau saldo utama hilang.
+
+  // Guest fallback: sum the local ledger if its cached total is missing.
   return readGachaXpEvents().reduce((sum, event) => sum + event.amount, 0);
 }
 
@@ -1363,9 +1373,36 @@ function enqueueGachaFrameUnlocks(previousXp: number, nextXp: number): void {
   }
 }
 
+/** Apply the authoritative gacha XP balance returned by the server. */
+export function applyServerGachaXp(totalXp: number): boolean {
+  if (typeof window === "undefined" || !Number.isFinite(totalXp) || totalXp < 0) {
+    return false;
+  }
+
+  const safeTotal = Math.floor(totalXp);
+  const previousTotal = getGachaXp();
+  const changed = previousTotal !== safeTotal;
+
+  try {
+    localStorage.setItem(GACHA_XP_KEY, String(safeTotal));
+    // Server balance is authoritative; discard any guest/local event ledger.
+    localStorage.setItem(GACHA_XP_EVENTS_KEY, "[]");
+  } catch (error) {
+    console.error("Gagal menerapkan EXP Hadiah dari server:", error);
+    return false;
+  }
+
+  if (changed) {
+    enqueueGachaFrameUnlocks(previousTotal, safeTotal);
+    window.dispatchEvent(new Event(GACHA_XP_UPDATED_EVENT));
+  }
+
+  return changed;
+}
+
 /** Satu XP Scroll hanya memberi EXP Hadiah satu kali (id unik per roll). */
 export function awardGachaXpOnce(rewardId: string, amount: number): boolean {
-  if (typeof window === "undefined") return false;
+  if (typeof window === "undefined" || isServerEconomyActive()) return false;
   if (!rewardId || !Number.isFinite(amount) || amount <= 0) return false;
 
   try {

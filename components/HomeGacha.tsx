@@ -36,7 +36,11 @@ import {
 } from "../lib/gamification";
 
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
-import { isServerEconomyActive, rollServerGacha } from "../lib/server-economy";
+import {
+  deferServerGachaXpUntilGachaCloses,
+  isServerEconomyActive,
+  rollServerGacha,
+} from "../lib/server-economy";
 
 type Phase = "idle" | "charging" | "reveal" | "summary";
 
@@ -420,6 +424,15 @@ export default function HomeGacha() {
   // XP dari XP Scroll ditunda: baru diberikan saat daftar hadiah ditutup dan kembali ke beranda,
   // supaya animasi naik level muncul di depan pengguna.
   const pendingXpRef = useRef<{ id: string; xp: number }[]>([]);
+  const serverEconomyRollRef = useRef(false);
+  const releaseServerGachaXpRef = useRef<(() => void) | null>(null);
+
+  useEffect(() => {
+    return () => {
+      releaseServerGachaXpRef.current?.();
+      releaseServerGachaXpRef.current = null;
+    };
+  }, []);
 
   useModalLock(phase !== "idle");
 
@@ -520,9 +533,14 @@ export default function HomeGacha() {
           : String(Date.now());
 
       let picked: GachaReward[];
+      const useServerEconomy = isServerEconomyActive();
+      serverEconomyRollRef.current = useServerEconomy;
 
-      if (isServerEconomyActive()) {
+      if (useServerEconomy) {
         // Akun login: server memotong token, mengundi, dan menyimpan hadiah.
+        // XP Hadiah ditahan sampai modal ditutup agar animasi unlock tetap sama.
+        releaseServerGachaXpRef.current?.();
+        releaseServerGachaXpRef.current = deferServerGachaXpUntilGachaCloses();
         try {
           const data = await rollServerGacha(count);
           picked = data.rewards as GachaReward[];
@@ -537,6 +555,10 @@ export default function HomeGacha() {
                 : "Gacha gagal diproses server. Coba lagi.",
           });
           setTokens(getFudeTokens());
+          const releaseServerGachaXp = releaseServerGachaXpRef.current;
+          releaseServerGachaXpRef.current = null;
+          releaseServerGachaXp?.();
+          serverEconomyRollRef.current = false;
           rollInFlightRef.current = false;
           return;
         }
@@ -604,7 +626,7 @@ export default function HomeGacha() {
     picked.forEach((item, index) => {
       if (item.kind === "frame") {
         markGachaFrameOwned(item.side, item.tier);
-      } else {
+      } else if (!serverEconomyRollRef.current) {
         pendingXpRef.current.push({
           id: `gacha-xp-scroll:${item.size}:${rollIdRef.current}:${index}`,
           xp: item.xp,
@@ -631,6 +653,12 @@ export default function HomeGacha() {
     const pendingXp = pendingXpRef.current;
     pendingXpRef.current = [];
     pendingXp.forEach((entry) => awardGachaXpOnce(entry.id, entry.xp));
+
+    const releaseServerGachaXp = releaseServerGachaXpRef.current;
+    releaseServerGachaXpRef.current = null;
+    releaseServerGachaXp?.();
+    serverEconomyRollRef.current = false;
+
     rewardsRef.current = [];
     setPhase("idle");
     setQueue([]);

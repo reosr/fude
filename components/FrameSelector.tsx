@@ -208,135 +208,147 @@ export default function FrameSelector({ level }: { level: number }) {
   const previewItem = previewTier !== null ? items.find((item) => item.index === previewTier) ?? null : null;
 
   return (
-    <section className="prof-frames prof-reveal p-5 md:p-7">
-      <div aria-hidden="true" className="prof-frames__kanji">
-        枠
-      </div>
-
-      <div className="relative">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <p className="text-[9px] font-black tracking-[0.25em] text-[rgb(var(--fp-gold))]">
-              BINGKAI • 枠
-            </p>
-            <h3 className="mt-1 text-xl font-black text-[rgb(var(--fp-text))]">
-              Bingkai &amp; Aura
-            </h3>
-            <p className="mt-1 max-w-xl text-xs text-[rgb(var(--fp-muted))]">
-              Sisi Cahaya terbuka lewat level EXP Hadiah dari Gacha. Aura Gelap, Cute, Cyber, dan Angin hanya didapat lewat Gacha.
-            </p>
-          </div>
-          <span className="rounded-full border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-inset)/0.2)] px-3 py-1.5 text-[10px] font-bold tracking-wider text-[rgb(var(--fp-muted))]">
-            {ownedCount} / {totalCount} AURA
-          </span>
+    <section className="fsx">
+      <div className="fsx-top">
+        <div className="min-w-0">
+          <p className="fsx-kicker">BINGKAI &amp; AURA • 枠</p>
+          <p className="fsx-count">
+            <b>{ownedCount}</b> / {totalCount} aura terbuka
+          </p>
         </div>
-
         {UNLOCK_ALL_FRAMES && (
-          <p className="prof-frames__badge">
-            <span className="h-1.5 w-1.5 rounded-full bg-[rgb(var(--fp-gold-bright))]" />
-            Mode pratinjau: semua bingkai dibuka sementara.
+          <p className="fsx-badge">
+            <span aria-hidden="true" />
+            Semua bingkai dibuka sementara
           </p>
         )}
+      </div>
 
-        <div className="prof-frames__controls">
-          <div className="prof-frames__group">
-            <p className="prof-frames__label">TEMA</p>
-            <div className="prof-frames__track">
-              <Toggle active={viewSide === "light"} onClick={() => setViewSide("light")}>
-                CAHAYA 光
-              </Toggle>
-              <Toggle active={viewSide === "dark"} onClick={() => setViewSide("dark")}>
-                GELAP 闇
-              </Toggle>
-              <Toggle active={viewSide === "cute"} onClick={() => setViewSide("cute")}>
-                CUTE 萌
-              </Toggle>
-              <Toggle active={viewSide === "cyber"} onClick={() => setViewSide("cyber")}>
-                CYBER 電脳
-              </Toggle>
-              <Toggle active={viewSide === "ice"} onClick={() => setViewSide("ice")}>
-                ANGIN 風
-              </Toggle>
-            </div>
+      <div className="fsx-sides" role="group" aria-label="Pilih tema bingkai">
+        {(
+          [
+            ["light", "光", "Cahaya"],
+            ["dark", "闇", "Gelap"],
+            ["cute", "萌", "Cute"],
+            ["cyber", "電脳", "Cyber"],
+            ["ice", "風", "Angin"],
+          ] as [RankSide, string, string][]
+        ).map(([id, kanji, label]) => (
+          <button
+            key={id}
+            type="button"
+            aria-pressed={viewSide === id}
+            onClick={() => setViewSide(id)}
+            data-side={id}
+            className={`fsx-side${viewSide === id ? " is-active" : ""}`}
+          >
+            <span aria-hidden="true" className="fsx-side__kanji font-mincho">
+              {kanji}
+            </span>
+            <span className="fsx-side__label">{label}</span>
+          </button>
+        ))}
+      </div>
+
+      <div className="fsx-tools">
+        {viewSide === "light" && (
+          <div className="fsx-seg" role="group" aria-label="Gaya bingkai cahaya">
+            <span className="fsx-seg__cap">Gaya</span>
+            <button
+              type="button"
+              aria-pressed={variant === "ring"}
+              onClick={() => setRankVariant("ring")}
+              className="fsx-seg__btn"
+            >
+              Cincin
+            </button>
+            <button
+              type="button"
+              aria-pressed={variant === "aura"}
+              onClick={() => setRankVariant("aura")}
+              className="fsx-seg__btn"
+            >
+              Aura
+            </button>
           </div>
+        )}
 
-          {viewSide === "light" && (
-            <div className="prof-frames__group">
-              <p className="prof-frames__label">GAYA</p>
-              <div className="prof-frames__track">
-                <Toggle active={variant === "ring"} onClick={() => setRankVariant("ring")}>
-                  CINCIN
-                </Toggle>
-                <Toggle active={variant === "aura"} onClick={() => setRankVariant("aura")}>
-                  AURA
-                </Toggle>
-              </div>
-            </div>
-          )}
-
-          <div className="prof-frames__group">
-            <p className="prof-frames__label">AURA DI DOCK</p>
-            <div className="prof-frames__track">
-              <Toggle active={dockDetail === "simple"} onClick={() => setRankDockDetail("simple")}>
-                SIMPEL
-              </Toggle>
-              <Toggle active={dockDetail === "full"} onClick={() => setRankDockDetail("full")}>
-                PENUH
-              </Toggle>
-            </div>
-          </div>
+        <div className="fsx-seg" role="group" aria-label="Aura di dock">
+          <span className="fsx-seg__cap">Dock</span>
+          <button
+            type="button"
+            aria-pressed={dockDetail === "simple"}
+            onClick={() => setRankDockDetail("simple")}
+            className="fsx-seg__btn"
+          >
+            Simpel
+          </button>
+          <button
+            type="button"
+            aria-pressed={dockDetail === "full"}
+            onClick={() => setRankDockDetail("full")}
+            className="fsx-seg__btn"
+          >
+            Penuh
+          </button>
         </div>
 
-        <div className="mt-6">
-          <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
-            <p className="prof-frames__label !mb-0">DAFTAR AURA</p>
-            <div className="flex flex-wrap gap-2">
-              <Toggle active={animateAll} onClick={() => setAnimateAll((value) => !value)}>
-                GERAK SEMUA
-              </Toggle>
-              <Toggle
-                active={viewChoice === "auto"}
-                onClick={() => {
-                  if (viewSide !== "light" && !hasViewUnlocked) return;
-                  setRankSide(viewSide);
-                  setRankTierChoice("auto", viewSide);
-                }}
-              >
-                OTOMATIS
-              </Toggle>
-            </div>
-          </div>
+        <div className="fsx-actions">
+          <button
+            type="button"
+            aria-pressed={animateAll}
+            onClick={() => setAnimateAll((value) => !value)}
+            className="fsx-action"
+          >
+            Gerak semua
+          </button>
+          <button
+            type="button"
+            aria-pressed={viewChoice === "auto"}
+            onClick={() => {
+              if (viewSide !== "light" && !hasViewUnlocked) return;
+              setRankSide(viewSide);
+              setRankTierChoice("auto", viewSide);
+            }}
+            className="fsx-action"
+          >
+            Otomatis
+          </button>
+        </div>
+      </div>
 
-          {viewSide === "light" && (
-            <div className="mb-4 rounded-xl border border-[rgb(var(--fp-line)/0.12)] bg-[rgb(var(--fp-inset)/0.25)] px-3.5 py-3">
-              <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] font-black tracking-[0.12em] text-[rgb(var(--fp-muted))]">
-                <span>LEVEL HADIAH {gachaInfo.level}</span>
-                <span className="tabular-nums">
-                  {gachaInfo.currentExp} / {gachaInfo.requiredExp} EXP HADIAH
-                </span>
-              </div>
-              <div
-                className="mt-2 h-1.5 overflow-hidden rounded-full bg-[rgb(var(--fp-inset)/0.7)]"
-                role="progressbar"
-                aria-label="Level EXP Hadiah"
-                aria-valuemin={0}
-                aria-valuemax={gachaInfo.requiredExp}
-                aria-valuenow={gachaInfo.currentExp}
-              >
-                <div
-                  className="h-full rounded-full bg-[rgb(var(--fp-gold-bright))] transition-[width] duration-500"
-                  style={{ width: `${gachaInfo.progressPercent}%` }}
-                />
-              </div>
-              <p className="mt-1.5 text-[10px] leading-relaxed text-[rgb(var(--fp-muted))]">
-                {nextLightRank
-                  ? `Aura ${nextLightRank.name} terbuka di level hadiah ${nextLightRank.from}. Dapatkan EXP Hadiah dari XP Scroll di Gacha.`
-                  : "Semua aura Cahaya sudah terbuka."}
+      {viewSide === "light" && (
+        <div className="fsx-level">
+          <span aria-hidden="true" className="fsx-level__lv font-mincho">
+            {gachaInfo.level}
+          </span>
+          <div className="min-w-0 flex-1">
+            <div className="fsx-level__row">
+              <p className="fsx-level__cap">LEVEL HADIAH {gachaInfo.level}</p>
+              <p className="fsx-level__exp tabular-nums">
+                {gachaInfo.currentExp} / {gachaInfo.requiredExp} EXP
               </p>
             </div>
-          )}
+            <div
+              className="fsx-level__bar"
+              role="progressbar"
+              aria-label="Level EXP Hadiah"
+              aria-valuemin={0}
+              aria-valuemax={gachaInfo.requiredExp}
+              aria-valuenow={gachaInfo.currentExp}
+            >
+              <span style={{ width: `${gachaInfo.progressPercent}%` }} />
+            </div>
+            <p className="fsx-level__hint">
+              {nextLightRank
+                ? `Aura ${nextLightRank.name} terbuka di level hadiah ${nextLightRank.from}. Dapatkan EXP Hadiah dari XP Scroll di Gacha.`
+                : "Semua aura Cahaya sudah terbuka."}
+            </p>
+          </div>
+        </div>
+      )}
 
-          <div className="prof-frames__grid">
+      <div className="fsx-grid">
             {items.map((item) => {
               const unlocked = item.unlocked;
               const active = unlocked && viewSide === side && item.index === equipped;
@@ -370,16 +382,28 @@ export default function FrameSelector({ level }: { level: number }) {
                   }}
                   onMouseLeave={() => setHovered((current) => (current === item.index ? null : current))}
                   data-rarity={item.rarity}
-                  style={{ "--i": item.index, "--rarity-color": RARITY_FX[item.rarity].css } as CSSProperties}
+                  style={
+                    {
+                      "--i": item.index,
+                      "--rarity-color": RARITY_FX[item.rarity].css,
+                    } as CSSProperties
+                  }
                   className={
-                    "prof-frame-card" +
+                    "fsx-card" +
                     (active ? " is-active" : "") +
                     (unlocked ? "" : " is-locked")
                   }
                 >
-                  <div className="prof-frame-card__stage">
-                    <div
-                      className="prof-frame-card__preview"
+                  <span aria-hidden="true" className="fsx-card__beam" />
+                  {active && (
+                    <span aria-hidden="true" className="fsx-card__stamp font-mincho">
+                      使
+                    </span>
+                  )}
+                  <span className="fsx-card__stage">
+                    <span aria-hidden="true" className="fsx-card__halo" />
+                    <span
+                      className="fsx-card__preview"
                       style={{ width: PREVIEW_SIZE, height: PREVIEW_SIZE }}
                     >
                       <RankFrame
@@ -391,7 +415,7 @@ export default function FrameSelector({ level }: { level: number }) {
                         className="h-full w-full"
                         innerBackground="rgb(var(--fp-card-deep))"
                       >
-                        <div className="flex h-full w-full items-center justify-center">
+                        <span className="flex h-full w-full items-center justify-center">
                           <ProfilePicture
                             photoSrc={photoSrc}
                             photoPositionX={profile.photoPositionX}
@@ -400,56 +424,58 @@ export default function FrameSelector({ level }: { level: number }) {
                             size={PREVIEW_SIZE}
                             className="shrink-0"
                           />
-                        </div>
+                        </span>
                       </RankFrame>
                       {!unlocked && (
-                        <div className="prof-frame-card__lock prof-frame-card__lock--overlay">
-                          <Lock size={22} />
-                        </div>
+                        <span className="fsx-card__lock">
+                          <Lock size={18} />
+                        </span>
                       )}
-                    </div>
-                  </div>
+                    </span>
+                  </span>
 
-                  <p className="prof-frame-card__name">
+                  <span className="fsx-card__name">
                     {item.name}
-                    <span className="prof-frame-card__kanji">{item.kanji}</span>
-                  </p>
-                  <div className="prof-frame-card__meta">
+                    <span className="fsx-card__kanji">{item.kanji}</span>
+                  </span>
+                  <span className="fsx-card__meta">
                     <span
-                      className="prof-frame-card__rarity"
+                      className="fsx-card__rarity"
                       style={{ color: RARITY_FX[item.rarity].css }}
                     >
                       {RARITY_FX[item.rarity].label}
                     </span>
-                    <span className="prof-frame-card__lv">
+                    <span className="fsx-card__lv">
                       {unlocked ? "" : <Lock size={9} />}
-                      {item.gachaOnly ? "GACHA" : `LV ${item.from}`}
+                      {item.gachaOnly ? "Gacha" : `Lv ${item.from}`}
                     </span>
-                    {active && <span className="prof-frame-card__used">DIPAKAI</span>}
-                    {item.gachaOnly && isGachaFrameNew(viewSide as "dark" | "cute" | "cyber" | "ice", item.index) && (
-                      <span className="prof-frame-card__new">NEW</span>
+                    {item.gachaOnly &&
+                      isGachaFrameNew(
+                        viewSide as "dark" | "cute" | "cyber" | "ice",
+                        item.index
+                      ) && <span className="fsx-card__new">BARU</span>}
+                    {active && (
+                      <span className="fsx-card__used">DIPAKAI</span>
                     )}
-                  </div>
+                  </span>
                 </button>
               );
             })}
-          </div>
-
-          <p className="prof-frames__note">
-            {viewSide === "light"
-              ? viewChoice === "auto"
-                ? "Otomatis: aura mengikuti level EXP Hadiah tertinggimu. Pilih bingkai untuk memakainya."
-                : "Aura dipasang manual. Pilih Otomatis untuk kembali mengikuti rank."
-              : "Aura Gelap, Cute, Cyber, dan Angin hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
-          </p>
-        </div>
       </div>
+
+      <p className="fsx-note">
+        {viewSide === "light"
+          ? viewChoice === "auto"
+            ? "Otomatis: aura mengikuti level EXP Hadiah tertinggimu. Pilih bingkai untuk memakainya."
+            : "Aura dipasang manual. Pilih Otomatis untuk kembali mengikuti rank."
+          : "Aura Gelap, Cute, Cyber, dan Angin hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
+      </p>
 
       {previewItem &&
         typeof document !== "undefined" &&
         createPortal(
           <div
-            className="fixed inset-0 z-[120] flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+            className="fsx-pop-back"
             role="presentation"
             onClick={() => setPreviewTier(null)}
           >
@@ -458,21 +484,19 @@ export default function FrameSelector({ level }: { level: number }) {
               aria-modal="true"
               aria-label={`Pratinjau ${previewItem.name}`}
               onClick={(event) => event.stopPropagation()}
-              className="relative flex w-full max-w-[330px] flex-col items-center rounded-3xl border border-[rgb(var(--fp-gold)/0.45)] bg-[rgb(var(--fp-card-deep))] px-5 pb-5 pt-5 text-center shadow-[0_30px_80px_-20px_rgba(0,0,0,0.9)]"
+              className="fsx-pop"
             >
               <button
                 type="button"
                 onClick={() => setPreviewTier(null)}
                 aria-label="Tutup pratinjau"
-                className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full border border-[rgb(var(--fp-line)/0.18)] text-[rgb(var(--fp-muted))] transition hover:border-[rgb(var(--fp-gold)/0.5)] hover:text-[rgb(var(--fp-text))]"
+                className="fsx-pop__close"
               >
                 <X size={16} />
               </button>
-              <p className="relative z-10 rounded-full bg-black/55 px-3 py-1 text-[9px] font-black tracking-[0.25em] text-[rgb(var(--fp-gold))] backdrop-blur-sm">
-                PRATINJAU • 枠
-              </p>
-              <div className="prof-frame-card__stage" style={{ height: 236, marginBottom: 0 }}>
-                <div className="prof-frame-card__preview" style={{ width: 160, height: 160 }}>
+              <p className="fsx-pop__kicker">PRATINJAU • 枠</p>
+              <div className="fsx-pop__stage">
+                <div className="fsx-pop__frame">
                   <RankFrame
                     level={level}
                     tier={previewItem.index}
@@ -482,7 +506,7 @@ export default function FrameSelector({ level }: { level: number }) {
                     className="h-full w-full"
                     innerBackground="rgb(var(--fp-card-deep))"
                   >
-                    <div className="flex h-full w-full items-center justify-center">
+                    <span className="flex h-full w-full items-center justify-center">
                       <ProfilePicture
                         photoSrc={photoSrc}
                         photoPositionX={profile.photoPositionX}
@@ -491,32 +515,37 @@ export default function FrameSelector({ level }: { level: number }) {
                         size={160}
                         className="shrink-0"
                       />
-                    </div>
+                    </span>
                   </RankFrame>
                 </div>
               </div>
               <p
-                className="prof-frame-card__name prof-preview-name relative z-10 text-base"
-                data-rarity={previewItem.rarity}
-                style={{ "--rarity-color": RARITY_FX[previewItem.rarity].css } as CSSProperties}
+                className="fsx-pop__name"
+                style={
+                  {
+                    "--rarity-color": RARITY_FX[previewItem.rarity].css,
+                  } as CSSProperties
+                }
               >
                 {previewItem.name}
-                <span className="prof-frame-card__kanji">{previewItem.kanji}</span>
+                <span className="fsx-pop__kanji">{previewItem.kanji}</span>
               </p>
-              <div className="prof-frame-card__meta relative z-10">
+              <div className="fsx-pop__meta">
                 <span
-                  className="prof-frame-card__rarity"
+                  className="fsx-card__rarity"
                   style={{ color: RARITY_FX[previewItem.rarity].css }}
                 >
                   {RARITY_FX[previewItem.rarity].label}
                 </span>
-                <span className="prof-frame-card__lv">
+                <span className="fsx-card__lv">
                   {previewItem.unlocked ? "" : <Lock size={9} />}
-                  {previewItem.gachaOnly ? "GACHA" : `LV ${previewItem.from}`}
+                  {previewItem.gachaOnly ? "Gacha" : `Lv ${previewItem.from}`}
                 </span>
-                {!previewItem.unlocked && <span className="prof-frame-card__used">TERKUNCI</span>}
+                {!previewItem.unlocked && (
+                  <span className="fsx-pop__locked">TERKUNCI</span>
+                )}
               </div>
-              <p className="relative z-10 mt-3 text-[11px] leading-relaxed text-[rgb(var(--fp-muted))]">
+              <p className="fsx-pop__note">
                 {previewItem.unlocked
                   ? "Pratinjau animasi penuh bingkai ini."
                   : previewItem.gachaOnly
@@ -525,7 +554,7 @@ export default function FrameSelector({ level }: { level: number }) {
               </p>
             </div>
           </div>,
-          document.body,
+          document.body
         )}
     </section>
   );

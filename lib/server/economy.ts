@@ -9,6 +9,7 @@ const UUID_PATTERN =
 export type EconomyState = {
   total_xp: number;
   token_balance: number;
+  gacha_xp: number | string;
   level: number;
   claims: Array<{
     reward_id: string;

@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-21T18:51:15+00:00",
+  "finished_at": "2026-12-21T18:51:22+00:00",
+  "interrupted": false,
+  "requested_items": 1,
+  "completed_items": 0,
+  "failed_items": 1,
+  "failures": [
+    {
+      "id": "jlpt-n3-vocab:openjlpt-3a6ac640fd",
+      "output": "audio/jlpt-n3-vocab/openjlpt-3a6ac640fd.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 500: {\"detail\":\"Qwen audio generation failed.\"}; take 2: Qwen API HTTP 500: {\"detail\":\"Qwen audio generation failed.\"}; take 3: Qwen API HTTP 500: {\"detail\":\"Qwen audio generation failed.\"}"
+    }
+  ]
+}
