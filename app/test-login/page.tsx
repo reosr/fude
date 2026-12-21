@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { connectAndSyncFudeNow } from "@/lib/supabase/sync-engine";
+import { getLocalFudeSnapshot } from "@/lib/supabase/sync";
 
 export default function TestLogin() {
   const [status, setStatus] = useState("");
@@ -13,10 +14,15 @@ export default function TestLogin() {
     const { data, error } = await supabase.auth.signInWithPassword({ email, password });
     if (error) { setStatus("login error: " + error.message); return; }
     const uid = data.user?.id;
-    setStatus("logged in " + uid + ", syncing...");
+    // log snapshot BEFORE sync
+    const snap = getLocalFudeSnapshot();
+    console.log("SNAPSHOT before sync:", JSON.stringify({xp: snap.totalXp, base: snap.xpBase, events: snap.xpEvents, storedXp: snap.stored.xp}));
+    setStatus("logged in " + uid + " xp=" + snap.totalXp + " base=" + snap.xpBase + ", syncing...");
     try {
       await connectAndSyncFudeNow(uid!);
-      setStatus("synced OK: " + uid);
+      const snap2 = getLocalFudeSnapshot();
+      console.log("SNAPSHOT after sync:", JSON.stringify({xp: snap2.totalXp, base: snap2.xpBase, events: snap2.xpEvents}));
+      setStatus("synced OK: xp=" + snap2.totalXp + " base=" + snap2.xpBase);
     } catch (e) {
       setStatus("sync error: " + (e instanceof Error ? e.message : String(e)));
     }
