@@ -669,34 +669,34 @@ vec3 holoKoi(vec2 q, float g, float B, float lite, out float cover){
     if (on < 0.01) continue;
     float sp = 0.21 + 0.035 * fi;
     float a = t * sp * (mod(fi, 2.0) < 0.5 ? 1.0 : -1.0) + fi * 2.35 + 0.7;
-    float R = 1.74 + 0.10 * fi;
-    float ry = 0.66 - 0.05 * fi;
-    vec2 c = vec2(sin(a) * R, sin(a * 2.0 + fi * 1.3) * ry + 0.10 + 0.08 * fi);
+    float R = 1.72 + 0.07 * fi;
+    float ry = 0.68 - 0.05 * fi;
+    vec2 c = vec2(sin(a) * R, sin(a * 2.0 + fi * 1.3) * ry + 0.10 + 0.07 * fi);
     float a2 = a + 0.025;
-    vec2 c2p = vec2(sin(a2) * R, sin(a2 * 2.0 + fi * 1.3) * ry + 0.10 + 0.08 * fi);
+    vec2 c2p = vec2(sin(a2) * R, sin(a2 * 2.0 + fi * 1.3) * ry + 0.10 + 0.07 * fi);
     vec2 fw = normalize(c2p - c + vec2(1e-5, 0.0));
     vec2 rp = q - c;
     float lx = dot(rp, fw);
     float ly = dot(rp, vec2(-fw.y, fw.x));
-    float sc = 1.06 + 0.10 * fi;
+    float sc = 1.22 + 0.10 * fi;
     vec2 p = vec2(lx, ly) / sc;
     float wig = sin(p.x * 10.5 - t * 7.0 + fi * 2.0) * 0.05;
     p.y -= wig * smoothstep(0.10, -0.42, p.x);
     // badan
-    float taper = mix(0.52, 1.0, smoothstep(-0.30, 0.12, p.x));
-    float e = length(vec2((p.x - 0.01) / 0.33, p.y / (0.10 * taper)));
+    float taper = mix(0.50, 1.0, smoothstep(-0.30, 0.14, p.x));
+    float e = length(vec2((p.x - 0.01) / 0.33, p.y / (0.115 * taper)));
     float body = 1.0 - smoothstep(0.92, 1.0, e);
-    float rim = exp(-sq((e - 0.97) / 0.035));
-    // ekor bercabang dua
+    float rim = exp(-sq((e - 0.97) / 0.032));
+    // ekor kipas bercabang dua
     float tx = -(p.x + 0.29);
-    float tailOn = smoothstep(-0.01, 0.06, tx) * (1.0 - smoothstep(0.25, 0.36, tx));
-    float tailW = 0.012 + tx * 0.44;
+    float tailOn = smoothstep(-0.01, 0.06, tx) * (1.0 - smoothstep(0.33, 0.45, tx));
+    float tailW = 0.016 + tx * 0.50;
     float tail = (1.0 - smoothstep(tailW - 0.010, tailW + 0.006, abs(p.y))) * tailOn;
     float tailRim = exp(-sq((abs(p.y) - tailW) / 0.012)) * tailOn;
     // sirip punggung dan sirip dada
-    float dorsal = (1.0 - smoothstep(0.0, 0.018, abs(p.y - (0.105 + 0.028 * sin((p.x + 0.18) * 19.0))))) * step(-0.16, p.x) * step(p.x, 0.16) * step(0.0, p.y);
+    float dorsal = (1.0 - smoothstep(0.0, 0.018, abs(p.y - (0.12 + 0.03 * sin((p.x + 0.18) * 19.0))))) * step(-0.16, p.x) * step(p.x, 0.16) * step(0.0, p.y);
     float finC = p.x - 0.02;
-    float finY = abs(p.y) - (0.095 + finC * 0.55);
+    float finY = abs(p.y) - (0.11 + finC * 0.55);
     float fin = (1.0 - smoothstep(0.0, 0.018, abs(finY))) * smoothstep(-0.08, 0.02, finC) * (1.0 - smoothstep(0.11, 0.18, finC));
     // sisik, scanline hologram, dan glitch pita kecil
     float scales = 0.5 + 0.5 * sin(p.x * 72.0 + sin(p.y * 48.0) * 2.0);
@@ -706,12 +706,13 @@ vec3 holoKoi(vec2 q, float g, float B, float lite, out float cover){
     cover = max(cover, clamp(max(body, tail), 0.0, 1.0) * on);
     vec3 col = mix(c1, c2, smoothstep(-0.35, 0.28, p.x));
     col = mix(col, c3, smoothstep(0.12, 0.32, p.x) * 0.5);
-    vec2 ep = p - vec2(0.215, 0.028);
-    float eye = exp(-dot(ep, ep) / 0.00055);
-    vec3 L = col * body * (0.2 + 0.34 * scales) * scan;
-    L += mix(col, vec3(1.0), 0.5) * (rim * 1.55 + tail * 0.22 + tailRim * 1.3 + dorsal * 0.7 + fin * 0.7) * scan;
+    vec2 ep = p - vec2(0.215, 0.032);
+    float eye = exp(-dot(ep, ep) / 0.0007);
+    float gill = exp(-sq((p.x - 0.115 + 0.03 * sin(p.y * 16.0)) / 0.012)) * smoothstep(0.105, 0.02, abs(p.y)) * body;
+    vec3 L = col * body * (0.22 + 0.36 * scales) * scan;
+    L += mix(col, vec3(1.0), 0.5) * (rim * 1.55 + tail * 0.22 + tailRim * 1.3 + dorsal * 0.7 + fin * 0.7 + gill * 0.75) * scan;
     L += mix(col, vec3(1.0), 0.3) * body * scales * 0.14 * scan;
-    L += (vec3(1.0, 0.9, 0.75) * 1.9 + c3 * 0.6) * eye + col * gl * 0.4;
+    L += (vec3(1.0, 0.9, 0.75) * 2.0 + c3 * 0.6) * eye + col * gl * 0.4;
     L += col * exp(-sq((e - 1.02) / 0.32)) * 0.28 * scan;
     float flick = 0.86 + 0.14 * sin(t * 29.0 + fi * 3.1);
     acc += L * on * flick * (0.85 + 0.55 * B);
@@ -844,11 +845,11 @@ void main(){
   }
   hf += trails(qs, g, B);
   hf += petals(qs, g);
+  float kcover = 0.0;
   if (lite < 0.5) {
-    float kcover = 0.0;
     vec3 koiL = holoKoi(qs, g, B, lite, kcover);
-    hf = hf * (1.0 - 0.74 * kcover) + koiL;
-    hb *= 1.0 - 0.5 * kcover;
+    hf = hf * (1.0 - 0.86 * kcover) + koiL;
+    hb *= 1.0 - 0.6 * kcover;
   }
 
   // naga neon (legendary): tier 13 membawa dua naga yang berlawanan arah
@@ -898,8 +899,8 @@ void main(){
   hf += mix(c1, c2, step(0.5, hash(vec2(gt, 5.5)))) * bar * burst * 0.55;
 
   float dk;
-  vec3 skL = skyline(q, g, dk);
-  dk *= mask * min(1.0, power);
+  vec3 skL = skyline(q, g, dk) * (1.0 - 0.72 * kcover);
+  dk *= mask * min(1.0, power) * (1.0 - 0.55 * kcover);
 
   float pm = mask * power * breath;
   hb *= pm;

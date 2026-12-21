@@ -212,7 +212,6 @@ async function performSync(
   const local = getLocalFudeSnapshot();
 
   const merged = mergeFudeData(local, cloud, pending);
-  console.log("PERFORMSYNC local=", JSON.stringify({xp:local.totalXp,base:local.xpBase,events:local.xpEvents.length,serverActive: (typeof window!=='undefined')}), "cloud=", JSON.stringify(cloud.progress), "merged=", JSON.stringify({xp:merged.totalXp,base:merged.xpBase,events:merged.xpEvents.length}));
 
   // Terapkan hasil merge secara sinkron.
   applyMergedDataToLocal(merged);
@@ -220,6 +219,13 @@ async function performSync(
   // Kirim hasil merge ke akun yang sama.
   await writeCloudFudeData(merged, user.id, cloud);
   await syncProfilePhoto(user.id);
+
+  // Migrasikan ekonomi guest (EXP/token) ke akun baru bila server masih kosong.
+  try {
+    await fetch("/api/economy/migrate", { method: "POST" });
+  } catch (error) {
+    console.error("Gagal memigrasikan ekonomi guest:", error);
+  }
 
   // Saldo resmi berasal dari server; timpa cache lokal dengan nilai server.
   try {
