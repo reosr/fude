@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Kebijakan privasi Fude: data yang dikumpulkan, cara pemakaian, dan hak pengguna.",
 };
 
-const CONTACT_EMAIL = "setiorianoreo@gmail.com";
+const CONTACT_EMAIL = "fude.jp@gmail.com";
 const UPDATED_AT = "21 Desember 2026";
 
 function Section({
