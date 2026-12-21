@@ -136,11 +136,13 @@ const AUTH_MODAL_CSS = `
   mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
 }
 .ga3-crest__core {
-  position: relative; display: grid; place-items: center; width: 70px; height: 70px;
-  border-radius: 50%; border: 1px solid rgb(var(--fp-gold) / 0.4);
-  background: radial-gradient(circle at 35% 28%, rgb(var(--fp-card-raised)), rgb(var(--fp-card-deep)));
-  font-family: ui-serif, Georgia, serif; font-size: 28px; font-weight: 900; color: rgb(var(--fp-gold-pale));
+  position: relative; display: block; width: 70px; height: 70px; overflow: hidden;
+  border-radius: 50%; border: 1px solid rgb(var(--fp-gold) / 0.55);
+  background: rgb(var(--fp-card-deep));
   box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08), 0 0 26px rgb(var(--fp-gold) / 0.18);
+}
+.ga3-crest__photo {
+  display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%;
 }
 .ga3-crest__seal {
   position: absolute; right: -2px; bottom: 2px; display: grid; place-items: center;
@@ -908,7 +910,12 @@ export default function GoogleAuthButton({
                 <div aria-hidden="true" className="ga3-crest">
                   <span className="ga3-crest__ring" />
                   <span className="ga3-crest__core">
-                    {user ? userInitial : "筆"}
+                    <img
+                      src={avatarSrc || "/images/default-profile.webp"}
+                      alt=""
+                      draggable={false}
+                      className="ga3-crest__photo"
+                    />
                   </span>
                   <span className="ga3-crest__seal">
                     {user ? "旅" : "入"}
