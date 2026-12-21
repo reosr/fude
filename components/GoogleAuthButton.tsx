@@ -270,13 +270,9 @@ export default function GoogleAuthButton() {
   }, [supabase, user]);
 
   // Login lewat halaman Google biasa (pindah halaman penuh).
+  // Google diarahkan langsung oleh aplikasi, bukan lewat domain Supabase.
   const startRedirectLogin = async () => {
-    const { error } = await supabase.auth.signInWithOAuth({
-      provider: "google",
-      options: { redirectTo: `${window.location.origin}/auth/callback` },
-    });
-
-    if (error) throw error;
+    window.location.href = new URL("/api/auth/google/start", window.location.origin).toString();
   };
 
   // Tombol cadangan di HP: langsung ke halaman Google.
@@ -306,9 +302,6 @@ export default function GoogleAuthButton() {
     setBusy(true);
     setError("");
     setNotice("");
-
-    const normalCallback =
-      `${window.location.origin}/auth/callback`;
 
     try {
       const isMobile = window.matchMedia(
@@ -341,36 +334,16 @@ export default function GoogleAuthButton() {
 
       // Buka jendela langsung dari klik pengguna agar tidak diblokir browser.
       const popup = window.open(
-        "about:blank",
+        "/api/auth/google/start?popup=1",
         "fude-google-login",
         "popup=yes,width=520,height=680"
       );
 
       // Fallback jika popup diblokir.
       if (!popup) {
-        const { error } = await supabase.auth.signInWithOAuth({
-          provider: "google",
-          options: { redirectTo: normalCallback },
-        });
-
-        if (error) throw error;
+        await startRedirectLogin();
         return;
       }
-
-      const { data, error } = await supabase.auth.signInWithOAuth({
-        provider: "google",
-        options: {
-          redirectTo: `${window.location.origin}/auth/popup-callback`,
-          skipBrowserRedirect: true,
-        },
-      });
-
-      if (error || !data.url) {
-        popup.close();
-        throw error ?? new Error("URL login Google tidak tersedia.");
-      }
-
-      popup.location.href = data.url;
 
       // Periksa apabila pengguna menutup popup sendiri.
       popupWatcherRef.current = window.setInterval(() => {
