@@ -1,8 +1,8 @@
 {
-  "started_at": "2026-12-21T09:33:09+00:00",
-  "finished_at": "2026-12-21T09:35:14+00:00",
+  "started_at": "2026-12-21T09:35:28+00:00",
+  "finished_at": "2026-12-21T09:40:30+00:00",
   "interrupted": true,
-  "requested_items": 100,
+  "requested_items": 1259,
   "completed_items": 0,
   "failed_items": 0,
   "failures": []
