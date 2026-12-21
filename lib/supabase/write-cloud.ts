@@ -153,8 +153,10 @@ export async function writeCloudFudeData(
         token_rewards: data.tokenRewards,
         token_spends: data.tokenSpends,
         updated_at: now,
-      });
+      })
+      .select();
 
+    console.log("WRITECLOUD insert result error=", result.error?.message, "data=", JSON.stringify(result.data));
     if (result.error) {
       throwWriteError("progres belajar", result.error.message);
     }

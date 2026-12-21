@@ -143,12 +143,12 @@ function CyberTicks({ c1, c2, count }: { c1: string; c2: string; count: number }
 /** Papan neon vertikal bertulisan kanji, berkedip seperti papan toko di Shinjuku/Shibuya. */
 function CyberSigns({ c1, c2, tierIndex, tag, count }: { c1: string; c2: string; tierIndex: number; tag: string; count: number }) {
   if (count <= 0) return null;
-  const items: { side: "left" | "right"; text: string; color: string; delay: string; top: string }[] = [
+  const items = ([
     { side: "left", text: tag || SIGN_TEXT[tierIndex % SIGN_TEXT.length], color: c1, delay: "0s", top: "10%" },
     { side: "right", text: SIGN_TEXT[(tierIndex + 1) % SIGN_TEXT.length], color: c2, delay: "1.3s", top: "42%" },
     { side: "left", text: SIGN_TEXT[(tierIndex + 3) % SIGN_TEXT.length], color: c2, delay: "0.7s", top: "57%" },
     { side: "right", text: SIGN_TEXT[(tierIndex + 5) % SIGN_TEXT.length], color: c1, delay: "2.1s", top: "5%" },
-  ].slice(0, count);
+  ] as { side: "left" | "right"; text: string; color: string; delay: string; top: string }[]).slice(0, count);
   return (
     <>
       {items.map((s, i) => (
