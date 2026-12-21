@@ -569,17 +569,20 @@ vec3 shockwaves(float r, float ang, float bt, float kM, float kL, float mega){
   if (bt < 0.0 || bt > 2.8) return vec3(0.0);
   vec3 L = vec3(0.0);
   float N = 3.0 + kM + kL + mega * 2.0;
-  for (int i = 0; i < 7; i++) {
+  for (int i = 0; i < 8; i++) {
     float fi = float(i);
     if (fi >= N) break;
-    float R = 1.02 + (0.72 + 0.42 * fi + 0.5 * mega) * (1.0 - exp(-bt * (2.0 - 0.2 * fi)));
-    float w = 0.016 + 0.055 * bt + 0.01 * fi;
+    float R = 1.02 + (0.72 + 0.42 * fi + 0.62 * mega) * (1.0 - exp(-bt * (2.4 - 0.2 * fi)));
+    float w = 0.018 + 0.058 * bt + 0.011 * fi;
     float ring = exp(-sq((r - R) / w));
-    float jag = 0.72 + 0.28 * noise(vec2(ang * 7.0 + fi * 2.0, r * 3.0 - bt * 2.0));
-    float fade = exp(-bt * (2.4 - 0.28 * fi));
-    vec3 col = mix(mix(c1, c2, mod(fi, 2.0)), mix(c3, vec3(1.0, 0.85, 0.5), 0.4), 0.3 + 0.25 * fi / max(N, 1.0));
-    L += col * ring * jag * fade * (1.1 + 0.55 * mega);
+    float jag = 0.68 + 0.32 * noise(vec2(ang * 7.0 + fi * 2.0, r * 3.0 - bt * 2.0));
+    float fade = exp(-bt * (2.3 - 0.25 * fi));
+    vec3 col = mix(mix(c1, c2, mod(fi, 2.0)), mix(c3, vec3(1.0, 0.85, 0.5), 0.32), 0.28 + 0.25 * fi / max(N, 1.0));
+    L += col * ring * jag * fade * (1.35 + 0.7 * mega);
   }
+  // inti gelombang kedua yang lebih tipis dan cepat
+  float Rc = 1.01 + (1.9 + 0.8 * mega) * (1.0 - exp(-bt * 3.4));
+  L += mix(c3, vec3(1.0, 0.92, 0.7), 0.4) * exp(-sq((r - Rc) / (0.012 + 0.02 * bt))) * exp(-bt * 4.2) * (0.8 + 0.6 * mega);
   return L * smoothstep(0.92, 1.0, r);
 }
 
@@ -588,7 +591,7 @@ vec3 focusLines(float r, float ang, float bt, float sgv){
   if (bt < -1.0 || bt > 1.0 || r < 1.04) return vec3(0.0);
   float su = bt < 0.0 ? 1.0 + bt : 1.0 - bt;
   if (su < 0.0 || su > 0.95) return vec3(0.0);
-  float N = 110.0;
+  float N = 140.0;
   float fr = floor(su * 14.0);
   float a = (ang + PI) / TAU * N;
   float id = floor(a);
@@ -603,7 +606,7 @@ vec3 focusLines(float r, float ang, float bt, float sgv){
   float m = 1.0 - smoothstep(w * 0.55, w, abs(fx));
   float fade = 1.0 - smoothstep(0.3, 0.95, su);
   vec3 col = mix(mix(c1, c3, 0.4), vec3(1.0), 0.7);
-  return col * m * step(0.28, h) * fade * (1.0 - al * 0.5) * sgv * 1.15;
+  return col * m * step(0.24, h) * fade * (1.0 - al * 0.5) * sgv * 1.45;
 }
 `;
 
@@ -624,10 +627,10 @@ void main(){
   float boom = (bt >= 0.0 ? exp(-bt * 4.2) : 0.0) * surgeOn;
   float flash = (bt >= 0.0 ? exp(-bt * 13.0) : 0.0) * surgeOn;
   float cyc = floor(t / SURGE_P);
-  float mega = kL * step(0.5, mod(cyc, 2.0)) * surgeOn * (bt >= 0.0 ? exp(-bt * 1.9) : charge * charge * 0.55);
+  float mega = kL * surgeOn * (bt >= 0.0 ? exp(-bt * 1.9) : charge * charge * 0.55);
   // B dibatasi supaya BOOM mewah berwarna, bukan putih total.
-  float B = min(boom + charge * charge * 0.28 * surgeOn + mega * 0.5, 0.5);
-  float sgv = boom + flash * 0.8 + charge * charge * 0.75 * surgeOn;
+  float B = min(boom + charge * charge * 0.28 * surgeOn + mega * 0.5, 0.46);
+  float sgv = boom + flash * 0.8 + charge * charge * 0.85 * surgeOn;
 
   vec3 col = vec3(0.0);
   col += backdrop(q, T, B);
@@ -635,8 +638,8 @@ void main(){
   col += divineRays(q, T, B, kE, kM, kL, charge, mega);
   col += kikuMandala(q, T, B, kE, kM, kL, charge, mega);
   // Ryujin: satu naga (epic+), sepasang naga (legendary)
-  col += dragon(q, T, kE, kM, kL, B, charge, mega, 1.0, t * (0.42 + 0.14 * kL) + 0.6, 1.64 + 0.05 * kL, 0.105 + 0.02 * kM, 4.5, kE * (0.85 + 0.35 * kM));
-  col += dragon(q, T, kE, kM, kL, B, charge, mega, -1.0, -t * 0.46 + 2.5, 1.52, 0.085, 4.0, kL * (0.65 + 0.25 * surgeOn));
+  col += dragon(q, T, kE, kM, kL, B, charge, mega, 1.0, t * (0.64 + 0.18 * kL) + 0.6, 1.64 + 0.05 * kL, 0.105 + 0.02 * kM, 4.5, kE * (0.88 + 0.35 * kM));
+  col += dragon(q, T, kE, kM, kL, B, charge, mega, -1.0, -t * 0.7 + 2.5, 1.52, 0.085, 4.0, kL * (0.68 + 0.25 * surgeOn));
   col += petals(q, T, B, kM, kL, mega);
   col += glyphRain(q, T, liteF);
   col += holoKanji(r, ang, kE, kM, B);
@@ -649,14 +652,16 @@ void main(){
   col += kanjiBurst(q, T, bt, cyc, kE, kM, kL, mega) * surgeOn;
   col += starFlare(q, bt, flash, mega) * surgeOn;
 
-  // kilau korona saat MEGA BOOM
-  col += mix(c3, vec3(1.0, 0.9, 0.65), 0.55) * exp(-sq((r - 1.0) / 0.4)) * flash * (0.35 + 0.6 * mega);
+  // kilau korona saat MEGA BOOM (hanya di luar rim agar siluet avatar tetap bersih)
+  col += mix(c3, vec3(1.0, 0.9, 0.65), 0.4) * exp(-sq((r - 1.05) / 0.3)) * smoothstep(0.94, 1.08, r) * flash * (0.45 + 0.75 * mega);
   // cincin charge yang mengecil sebelum BOOM
-  col += mix(c2, c3, 0.5) * exp(-sq((r - (1.4 - 0.34 * charge)) / 0.03)) * charge * charge * 0.65 * surgeOn * kE;
+  col += mix(c2, c3, 0.5) * exp(-sq((r - (1.4 - 0.34 * charge)) / 0.03)) * charge * charge * 0.75 * surgeOn * kE;
+  // percikan radial di tepi dalam BOOM
+  col += mix(c3, vec3(1.0, 0.92, 0.7), 0.3) * pow(max(0.0, sin(ang * 18.0 + t * 2.0)), 12.0) * exp(-sq((r - 1.2) / 0.22)) * smoothstep(0.95, 1.05, r) * B * 0.6;
 
   float cube = 1.0 - smoothstep(0.86, 1.0, max(abs(v.x), abs(v.y)));
   float inner = smoothstep(0.56, 0.92, r);
-  col *= cube * mix(0.48, 1.0, inner) * power * (1.0 + 0.2 * liteF);
+  col *= cube * mix(0.42, 1.0, inner) * power * (1.0 + 0.2 * liteF);
   fragColor = vec4(max(col, 0.0), 1.0);
 }
 `;
@@ -921,10 +926,10 @@ void main(){
   vec3 b2 = texture(bloomC, guv).rgb;
   vec3 st = texture(streak, guv).rgb;
   vec3 col = s;
-  col += b1 * (0.5 + 0.24 * boom + 0.18 * charge * charge * surgeOn);
-  col += b2 * (0.72 + 0.36 * boom + 0.34 * mega);
+  col += b1 * (0.38 + 0.22 * boom + 0.16 * charge * charge * surgeOn);
+  col += b2 * (0.56 + 0.34 * boom + 0.34 * mega);
   vec3 streakTint = mix(vec3(0.74, 0.92, 1.2), vec3(1.2, 0.98, 0.72), 0.35 + 0.2 * surgeOn);
-  col += st * streakTint * (0.4 + 0.55 * boom + 0.3 * surgeOn);
+  col += st * streakTint * (0.32 + 0.5 * boom + 0.28 * surgeOn);
 
   // --- Dot matrix data & scanline halus ---
   vec2 gp = q * 6.5;
@@ -946,9 +951,12 @@ void main(){
   float sweep = exp(-sq(diag / 0.085)) * smoothstep(0.9, 1.25, r) * 0.12;
   col += mix(c3, vec3(1.0, 0.9, 0.68), 0.55) * sweep * (0.75 + 0.55 * surgeOn + 0.7 * boom);
 
-  // --- Flash nova & korona saat MEGA BOOM ---
-  col += mix(c3, vec3(1.0), 0.55) * flash * (0.2 + 0.35 * mega) * smoothstep(0.6, 1.0, r);
-  col += mix(c2, vec3(1.0), 0.35) * wave * 0.38;
+  // --- Flash nova & korona saat MEGA BOOM (di luar rim supaya avatar tetap terbaca) ---
+  col += mix(c3, vec3(1.0), 0.4) * exp(-sq((r - 1.08) / 0.16)) * smoothstep(0.95, 1.07, r) * flash * (0.2 + 0.45 * mega);
+  col += mix(c3, vec3(1.0), 0.55) * flash * (0.14 + 0.3 * mega) * smoothstep(0.95, 1.08, r);
+  col += mix(c2, vec3(1.0), 0.3) * wave * 0.5;
+  // kilau lensa berputar lembut di luar bingkai (terus bergerak)
+  col += mix(c3, vec3(1.0, 0.94, 0.75), 0.5) * pow(max(0.0, cos((ang + t * 0.5) * 2.0)), 28.0) * exp(-sq((r - 1.45) / 0.5)) * (0.16 + 0.1 * surgeOn) * (1.0 - lite * 0.5);
   // film grain sangat halus
   col += (hash(gl_FragCoord.xy + fract(t) * 91.0) - 0.5) * 0.016 * (1.0 - lite * 0.5);
 
@@ -1239,8 +1247,7 @@ function renderGL(size: number, rgb: number[][], t: number, power: number, grade
   const boom = (bt >= 0 ? Math.exp(-bt * 4.2) : 0) * surgeOn;
   const flash = (bt >= 0 ? Math.exp(-bt * 13) : 0) * surgeOn;
   const kL = ss(T_LEG - 1, T_LEG, tier);
-  const cyc = Math.floor(t / SURGE_P);
-  const mega = kL * (cyc % 2 === 1 ? 1 : 0) * surgeOn * (bt >= 0 ? Math.exp(-bt * 1.9) : charge * charge * 0.55);
+  const mega = kL * surgeOn * (bt >= 0 ? Math.exp(-bt * 1.9) : charge * charge * 0.55);
 
   gl.disable(gl.BLEND);
   gl.disable(gl.DEPTH_TEST);
@@ -1289,8 +1296,8 @@ function renderGL(size: number, rgb: number[][], t: number, power: number, grade
   bindTex(gl, 0, ts.scene.tex);
   gl.uniform1i(U(gl, e.bright, "tex"), 0);
   gl.uniform2f(U(gl, e.bright, "uTexel"), 1 / ts.hA.w, 1 / ts.hA.h);
-  gl.uniform1f(U(gl, e.bright, "uThr"), 0.58);
-  gl.uniform1f(U(gl, e.bright, "uKnee"), 0.85);
+  gl.uniform1f(U(gl, e.bright, "uThr"), 0.7);
+  gl.uniform1f(U(gl, e.bright, "uKnee"), 0.95);
   gl.bindVertexArray(e.quadVAO);
   gl.drawArrays(gl.TRIANGLES, 0, 6);
 

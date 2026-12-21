@@ -582,9 +582,24 @@ export default function GoogleAuthButton({
       }
 
       await resetFudeLocalAccountData();
+
+      // Hapus cookie sesi Supabase secara manual agar tidak ada sisa sesi
+      // yang membuat sinkronisasi otomatis menarik ulang data akun.
+      try {
+        document.cookie.split(";").forEach((cookie) => {
+          const name = cookie.split("=")[0].trim();
+          if (name) {
+            document.cookie = `${name}=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/`;
+            document.cookie = `${name}=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=${window.location.hostname}`;
+          }
+        });
+      } catch {
+        // Abaikan kegagalan pembersihan cookie; reload tetap dilakukan.
+      }
+
       // Muat ulang halaman agar semua state React dan cache komponen
       // kembali ke kondisi tamu (data akun sudah aman di cloud).
-      window.location.reload();
+      window.location.replace("/");
       return;
       clearNoticeTimer();
       setNotice("");

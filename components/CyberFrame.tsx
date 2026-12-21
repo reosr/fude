@@ -149,7 +149,7 @@ const CYBER_FRAME_CSS = `
 @keyframes ki-dash { to { stroke-dashoffset: -240; } }
 @keyframes ki-dash2 { to { stroke-dashoffset: -60; } }
 @keyframes ki-twinkle { 0%, 100% { opacity: 0.25; transform: translate(-50%, -50%) scale(0.82); } 50% { opacity: 0.98; transform: translate(-50%, -50%) scale(1.08); } }
-@keyframes ki-breathe { 0%, 100% { transform: scale(0.965); opacity: 0.82; } 50% { transform: scale(1.04); opacity: 1; } }
+@keyframes ki-breathe { 0%, 100% { transform: scale(0.94) rotate(-1.2deg); opacity: 0.78; } 50% { transform: scale(1.065) rotate(1.2deg); opacity: 1; } }
 @keyframes ki-petal { 0%, 100% { transform: translate(-50%, -50%) translateY(-6%) rotate(var(--r)); opacity: 0.5; } 50% { transform: translate(-50%, -50%) translateY(7%) rotate(calc(var(--r) + 34deg)); opacity: 1; } }
 @keyframes ki-fall { from { background-position: 0 -170px, 0 -230px, 0 -200px; } to { background-position: 28px 170px, -22px 230px, 10px 200px; } }
 @keyframes ki-rain { from { background-position: 0 0; } to { background-position: 0 220px; } }
@@ -157,27 +157,47 @@ const CYBER_FRAME_CSS = `
 @keyframes ki-crown { 0%, 100% { opacity: 0.68; filter: brightness(0.95); } 50% { opacity: 1; filter: brightness(1.25); } }
 .ki-spin { animation: ki-spin linear infinite; }
 .ki-rev { animation-direction: reverse; }
-.ki-pulse { animation: ki-pulse 2.6s ease-in-out infinite; }
-.ki-flick { animation: ki-flick 5s linear infinite; }
-.ki-blink { animation: ki-blink 2.2s linear infinite; }
-.ki-float { animation: ki-float 5.4s ease-in-out infinite; }
-.ki-coil { animation: ki-coil 11s ease-in-out infinite; }
-.ki-hue { animation: ki-hue 10s linear infinite; }
-.ki-scan { animation: ki-scan 4.6s linear infinite; }
-.ki-sweep { animation: ki-sweep 7.5s linear infinite; }
-.ki-dash { animation: ki-dash 3.2s linear infinite; }
-.ki-dash2 { animation: ki-dash2 2.2s linear infinite; }
-.ki-twinkle { animation: ki-twinkle 2.8s ease-in-out infinite; }
-.ki-breathe { animation: ki-breathe 7.5s ease-in-out infinite; }
-.ki-petal { animation: ki-petal 6.5s ease-in-out infinite; }
-.ki-fall { animation: ki-fall 6s linear infinite; }
+.ki-pulse { animation: ki-pulse 1.9s ease-in-out infinite; }
+.ki-flick { animation: ki-flick 4.2s linear infinite; }
+.ki-blink { animation: ki-blink 1.8s linear infinite; }
+.ki-float { animation: ki-float 4.2s ease-in-out infinite; }
+.ki-coil { animation: ki-coil 7.5s ease-in-out infinite; }
+.ki-hue { animation: ki-hue 9s linear infinite; }
+.ki-scan { animation: ki-scan 3.6s linear infinite; }
+.ki-sweep { animation: ki-sweep 5.4s linear infinite; }
+.ki-dash { animation: ki-dash 2.2s linear infinite; }
+.ki-dash2 { animation: ki-dash2 1.5s linear infinite; }
+.ki-twinkle { animation: ki-twinkle 2.2s ease-in-out infinite; }
+.ki-breathe { animation: ki-breathe 4.6s ease-in-out infinite; }
+.ki-petal { animation: ki-petal 4.6s ease-in-out infinite; }
+.ki-fall { animation: ki-fall 4.4s linear infinite; }
 .ki-rain { animation: ki-rain 1.8s linear infinite; }
-.ki-sigil { animation: ki-sigil 3.8s ease-in-out infinite; }
-.ki-crown { animation: ki-crown 2.4s ease-in-out infinite; }
-.ki-sail { transform-origin: 6% 50%; animation: ki-sway 6s ease-in-out infinite; }
-.ki-react { filter: brightness(calc(1 + var(--cp-surge, 0) * 1.05)) saturate(calc(1 + var(--cp-surge, 0) * 0.45)); }
-.ki-zoom { transform: scale(calc(1 + var(--cp-surge, 0) * 0.045)); }
-@media (prefers-reduced-motion: reduce) { .rf-a-spin, [class*="ki-"] { animation: none !important; } }
+.ki-sigil { animation: ki-sigil 3.2s ease-in-out infinite; }
+.ki-crown { animation: ki-crown 1.9s ease-in-out infinite; }
+.ki-sail { transform-origin: 6% 50%; animation: ki-sway 4.8s ease-in-out infinite; }
+.ki-react { filter: brightness(calc(1 + var(--cp-surge, 0) * 1.35)) saturate(calc(1 + var(--cp-surge, 0) * 0.55)); }
+.ki-zoom { transform: scale(calc(1 + var(--cp-surge, 0) * 0.085)) rotate(calc(var(--cp-surge, 0) * 3deg)); }
+/* Ledakan OVERDRIVE: cincin, nyala conic, dan kilau yang mengikuti --cp-surge. */
+.ki-burst {
+  position: absolute; inset: -22%; border-radius: 9999px; pointer-events: none;
+  opacity: calc(var(--cp-surge, 0) * 1.25);
+  transform: scale(calc(1 + var(--cp-surge, 0) * 0.46));
+  background:
+    radial-gradient(circle, transparent 48%, rgba(255, 246, 214, 0.95) 52%, rgba(255, 210, 110, 0.35) 56%, transparent 69%),
+    conic-gradient(from 0deg, transparent 0 6%, rgba(255, 255, 255, 0.5) 7% 8.5%, transparent 9% 18%, rgba(255, 238, 190, 0.4) 19% 20.5%, transparent 21% 33%, rgba(255, 255, 255, 0.45) 34% 35.5%, transparent 36% 50%, rgba(255, 232, 170, 0.4) 51% 52.5%, transparent 53% 70%, rgba(255, 255, 255, 0.45) 71% 72.5%, transparent 73% 100%);
+  mix-blend-mode: screen;
+  filter: blur(0.3px);
+  -webkit-mask-image: radial-gradient(circle, transparent 44%, #000 52%, #000 74%, transparent 88%);
+  mask-image: radial-gradient(circle, transparent 44%, #000 52%, #000 74%, transparent 88%);
+}
+.ki-burst-ring {
+  position: absolute; inset: -28%; border-radius: 9999px; pointer-events: none;
+  opacity: calc(var(--cp-surge, 0) * 1.1);
+  transform: scale(calc(0.9 + var(--cp-surge, 0) * 0.36));
+  border: 2px solid rgba(255, 240, 200, 0.9);
+  box-shadow: 0 0 18px 4px rgba(var(--cp-h, 255, 220, 130), 0.85), inset 0 0 14px rgba(var(--cp-c, 255, 255, 255), 0.55);
+}
+@media (prefers-reduced-motion: reduce) { .rf-a-spin, [class*="ki-"] { animation: none !important; } .ki-burst, .ki-burst-ring { display: none; } }
 `;
 
 function polar(r: number, a: number) {
@@ -319,12 +339,13 @@ function KiRays({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; lev
 /** Mandala krisan emas (kiku): 3 lapis kelopak berurat sirkuit yang mekar & berputar. */
 function KiKiku({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; level: 1 | 2 }) {
   const uid = useId().replace(/:/g, "");
-  const petal = "M0 -29.5 C5.2 -34 6 -43 0 -48.5 C-6 -43 -5.2 -34 0 -29.5 Z";
-  const petalMid = "M0 -28.5 C4.4 -32 5 -40 0 -44.5 C-5 -40 -4.4 -32 0 -28.5 Z";
-  const vein = (y0: number, y1: number, col: string) => (
+  const petal = "M0 -29.5 C5.4 -34 6.3 -43 0 -48.8 C-6.3 -43 -5.4 -34 0 -29.5 Z";
+  const petalMid = "M0 -28.5 C4.6 -32 5.2 -40 0 -44.8 C-5.2 -40 -4.6 -32 0 -28.5 Z";
+  const vein = (y0: number, y1: number, col: string, sub: string) => (
     <>
-      <path d={`M0 ${y0} L0 ${y1}`} stroke={col} strokeWidth="0.45" opacity="0.85" />
-      <path d={`M0 ${(y0 + y1) / 2} L3.2 ${(y0 + y1) / 2 - 3.4} M0 ${(y0 + y1) / 2} L-3.2 ${(y0 + y1) / 2 - 3.4}`} stroke={col} strokeWidth="0.3" opacity="0.7" />
+      <path d={`M0 ${y0} L0 ${y1}`} stroke={col} strokeWidth="0.42" opacity="0.8" />
+      <path d={`M0 ${(y0 + y1) / 2} L2.9 ${(y0 + y1) / 2 - 3.2} M0 ${(y0 + y1) / 2} L-2.9 ${(y0 + y1) / 2 - 3.2}`} stroke={sub} strokeWidth="0.3" opacity="0.72" />
+      <path d={`M0 ${y1 - 2.6} L2.1 ${y1 - 5.4} M0 ${y1 - 2.6} L-2.1 ${y1 - 5.4}`} stroke={sub} strokeWidth="0.26" opacity="0.6" />
     </>
   );
   const outer = Array.from({ length: 16 }, (_, i) => i * 22.5);
@@ -332,51 +353,66 @@ function KiKiku({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; lev
   const inner = Array.from({ length: 8 }, (_, i) => i * 45 + 22.5);
   return (
     <div aria-hidden="true" className="pointer-events-none absolute" style={{ inset: "-40%" }}>
-      <div className="ki-breathe ki-react absolute inset-0" style={{ animationDuration: "7.5s" }}>
-        <svg viewBox="0 0 100 100" className="h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 3px rgba(${c3},0.5))` }}>
+      <div className="ki-breathe ki-react absolute inset-0">
+        <svg viewBox="0 0 100 100" className="h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 2.4px rgba(${c3},0.45))` }}>
           <defs>
+            {/* Emas di atas pernis gelap: ujung kelopak keemasan, pangkal tembus pandang. */}
             <linearGradient id={`kg-${uid}-a`} x1="0" y1="1" x2="0" y2="0">
-              <stop offset="0" stopColor={`rgb(${c2})`} stopOpacity="0.15" />
-              <stop offset="0.55" stopColor={`rgb(${c3})`} stopOpacity="0.55" />
-              <stop offset="1" stopColor="#fff6d8" stopOpacity="0.85" />
+              <stop offset="0" stopColor="#050812" stopOpacity="0.5" />
+              <stop offset="0.34" stopColor={`rgb(${c2})`} stopOpacity="0.22" />
+              <stop offset="0.68" stopColor={`rgb(${c3})`} stopOpacity="0.55" />
+              <stop offset="1" stopColor="#ffe7a8" stopOpacity="0.9" />
             </linearGradient>
             <linearGradient id={`kg-${uid}-b`} x1="0" y1="1" x2="0" y2="0">
-              <stop offset="0" stopColor={`rgb(${c1})`} stopOpacity="0.12" />
-              <stop offset="0.6" stopColor={`rgb(${c2})`} stopOpacity="0.5" />
-              <stop offset="1" stopColor={`rgb(${c3})`} stopOpacity="0.85" />
+              <stop offset="0" stopColor="#050812" stopOpacity="0.42" />
+              <stop offset="0.4" stopColor={`rgb(${c1})`} stopOpacity="0.2" />
+              <stop offset="0.8" stopColor={`rgb(${c2})`} stopOpacity="0.5" />
+              <stop offset="1" stopColor={`rgb(${c3})`} stopOpacity="0.82" />
             </linearGradient>
+            <radialGradient id={`kg-${uid}-c`} cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0" stopColor="#fff4d6" stopOpacity="0.9" />
+              <stop offset="0.45" stopColor={`rgb(${c3})`} stopOpacity="0.5" />
+              <stop offset="1" stopColor={`rgb(${c1})`} stopOpacity="0" />
+            </radialGradient>
           </defs>
-          {/* Lapis luar: 16 kelopak emas */}
-          <g className="ki-spin" style={{ animationDuration: "120s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
+          <circle cx="50" cy="50" r="26" fill={`url(#kg-${uid}-c)`} opacity="0.55" />
+          {/* Lapis luar: 16 kelopak emas berurat sirkuit */}
+          <g className="ki-spin" style={{ animationDuration: "46s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
             {outer.map((deg) => (
               <g key={deg} transform={`translate(50 50) rotate(${deg})`}>
-                <path d={petal} fill={`url(#kg-${uid}-a)`} stroke={`rgb(${c3})`} strokeWidth="0.5" style={{ filter: `drop-shadow(0 0 1.2px rgba(${c3},0.7))` }} />
-                <path d={petal} fill="none" stroke="#fff6da" strokeWidth="0.18" opacity="0.6" />
-                {vein(-30, -47, `rgb(${c1})`)}
+                <path d={petal} fill="#04070f" opacity="0.45" />
+                <path d={petal} fill={`url(#kg-${uid}-a)`} stroke={`rgb(${c3})`} strokeWidth="0.62" strokeLinejoin="round" style={{ filter: `drop-shadow(0 0 1.1px rgba(${c3},0.65))` }} />
+                <path d={petal} fill="none" stroke="#fff0c8" strokeWidth="0.16" opacity="0.42" />
+                {vein(-30.5, -47.8, `rgb(${c1})`, `rgb(${c3})`)}
+                <circle cx="0" cy="-47.2" r="0.8" fill="#fff2cc" opacity="0.95" />
               </g>
             ))}
-            <circle cx="50" cy="50" r="48.6" fill="none" stroke={`rgba(${c3},0.42)`} strokeWidth="0.35" strokeDasharray="1.5 3.5" />
+            <circle cx="50" cy="50" r="48.2" fill="none" stroke={`rgba(${c3},0.5)`} strokeWidth="0.35" strokeDasharray="1.4 3.2" />
+            <circle cx="50" cy="50" r="43.2" fill="none" stroke={`rgba(${c1},0.36)`} strokeWidth="0.28" strokeDasharray="6 2.4 1 2.4" />
           </g>
           {level >= 2 && (
             <>
               {/* Lapis tengah: 16 kelopak neon, putar balik */}
-              <g className="ki-spin ki-rev" style={{ animationDuration: "86s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
+              <g className="ki-spin ki-rev" style={{ animationDuration: "31s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
                 {mid.map((deg) => (
                   <g key={deg} transform={`translate(50 50) rotate(${deg})`}>
-                    <path d={petalMid} fill={`url(#kg-${uid}-b)`} stroke={`rgb(${c1})`} strokeWidth="0.45" style={{ filter: `drop-shadow(0 0 1.4px rgba(${c1},0.75))` }} />
-                    {vein(-29, -43, `rgb(${c3})`)}
+                    <path d={petalMid} fill="#04070f" opacity="0.4" />
+                    <path d={petalMid} fill={`url(#kg-${uid}-b)`} stroke={`rgb(${c1})`} strokeWidth="0.55" strokeLinejoin="round" style={{ filter: `drop-shadow(0 0 1.2px rgba(${c1},0.7))` }} />
+                    {vein(-29.5, -43.8, `rgb(${c3})`, `rgb(${c2})`)}
+                    <circle cx="0" cy="-43.4" r="0.72" fill={`rgb(${c3})`} opacity="0.9" />
                   </g>
                 ))}
-                <circle cx="50" cy="50" r="45.2" fill="none" stroke={`rgba(${c1},0.4)`} strokeWidth="0.35" />
+                <circle cx="50" cy="50" r="45.2" fill="none" stroke={`rgba(${c1},0.42)`} strokeWidth="0.35" />
               </g>
               {/* Lapis dalam: 8 kelopak emas kecil */}
-              <g className="ki-spin" style={{ animationDuration: "58s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
+              <g className="ki-spin" style={{ animationDuration: "21s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
                 {inner.map((deg) => (
                   <g key={deg} transform={`translate(50 50) rotate(${deg})`}>
-                    <path d="M0 -27.5 C4 -31 4.6 -36 0 -39.5 C-4.6 -36 -4 -31 0 -27.5 Z" fill={`url(#kg-${uid}-a)`} stroke={`rgb(${c3})`} strokeWidth="0.45" />
-                    <path d="M0 -28.5 L0 -38" stroke="#fff8e2" strokeWidth="0.35" opacity="0.8" />
+                    <path d="M0 -27.5 C4.2 -31 4.8 -36.4 0 -40 C-4.8 -36.4 -4.2 -31 0 -27.5 Z" fill={`url(#kg-${uid}-a)`} stroke={`rgb(${c3})`} strokeWidth="0.5" strokeLinejoin="round" />
+                    <path d="M0 -28.8 L0 -38.6 M0 -33 L1.8 -35.4 M0 -33 L-1.8 -35.4" fill="none" stroke="#fff8e2" strokeWidth="0.3" opacity="0.8" />
                   </g>
                 ))}
+                <circle cx="50" cy="50" r="26.8" fill="none" stroke={`rgba(${c3},0.55)`} strokeWidth="0.32" strokeDasharray="0.6 2.2" />
               </g>
             </>
           )}
