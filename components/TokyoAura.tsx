@@ -605,6 +605,141 @@ vec3 dragon(float r, float ang, float B, float mega, float su, float dirS, float
   return L;
 }
 
+// ---------- Lantai grid holografik (mythic+): jalanan digital di bawah skyline ----------
+vec3 gridFloor(vec2 q, float k, float B){
+  if (k < 0.003 || q.y > -0.38) return vec3(0.0);
+  float depth = -q.y;
+  float fade = smoothstep(0.42, 0.78, depth) * (1.0 - smoothstep(1.95, 2.45, depth));
+  if (fade < 0.003) return vec3(0.0);
+  float z = 1.0 / max(depth - 0.28, 0.08);
+  float x = q.x * z * 1.9;
+  float zz = z * 0.55 - t * 0.35;
+  float lx = 1.0 - smoothstep(0.0, 0.045, abs(fract(x + 0.5) - 0.5));
+  float lz = 1.0 - smoothstep(0.0, 0.07, abs(fract(zz + 0.5) - 0.5));
+  float pulse = 0.75 + 0.25 * sin(zz * 12.0 + t * 2.0);
+  vec3 col = mix(c1, c2, smoothstep(0.5, 1.6, depth));
+  return col * (lx * 0.22 + lz * 0.3 * pulse) * fade * k * (0.75 + 0.9 * B);
+}
+
+// ---------- Shinkansen maglev: kereta peluru holografik melintas di atas skyline (epic+) ----------
+vec3 shinkansen(vec2 q, float B, float on){
+  if (on < 0.003) return vec3(0.0);
+  float px = mod(t * 1.15, 7.6) - 4.2;
+  float py = -1.02 + 0.025 * sin(t * 1.4);
+  vec2 p = q - vec2(px, py);
+  float nose = clamp((p.x - 0.20) / 0.52, 0.0, 1.0);
+  float halfH = mix(0.060, 0.006, nose * nose);
+  float inX = step(-0.68, p.x) * step(p.x, 0.72);
+  float dY = abs(p.y) - halfH;
+  float body = inX * (1.0 - smoothstep(-0.004, 0.004, dY));
+  float rim = inX * exp(-sq(dY / 0.006));
+  float cell = (p.x + 0.58) / 0.17;
+  float wid = floor(cell);
+  float wfx = fract(cell);
+  float win = step(0.5, wid) * step(wid, 8.5) * step(0.22, wfx) * step(wfx, 0.78)
+            * (1.0 - smoothstep(halfH * 0.38, halfH * 0.6, abs(p.y + 0.012)));
+  float stripe = inX * exp(-sq((p.y + 0.008) / 0.007));
+  vec2 hp = p - vec2(0.66, 0.0);
+  float head = exp(-dot(hp, hp) / 0.004);
+  float beam = step(0.68, p.x) * exp(-sq(p.y / (0.02 + (p.x - 0.68) * 0.32))) * exp(-max(p.x - 0.68, 0.0) * 4.2);
+  float wake = step(p.x, -0.68) * exp((p.x + 0.68) * 1.7) * exp(-sq(p.y / 0.012));
+  float flick = 0.86 + 0.14 * sin(t * 24.0 + p.x * 20.0);
+  vec3 col = mix(c1, c3, 0.35);
+  vec3 L = vec3(0.0);
+  L += col * body * 0.14;
+  L += mix(col, vec3(1.0), 0.35) * rim * 0.95;
+  L += vec3(1.0, 0.82, 0.55) * win * 0.78;
+  L += mix(c2, vec3(1.0), 0.25) * stripe * 0.9;
+  L += vec3(1.0, 0.95, 0.85) * head * 1.5;
+  L += mix(col, vec3(1.0), 0.5) * beam * 0.55;
+  L += c2 * wake * 0.6;
+  return L * flick * on;
+}
+
+// ---------- Holo-koi: ikan koi hologram raksasa berenang mengelilingi avatar (epic+) ----------
+vec3 holoKoi(vec2 q, float g, float B, float lite){
+  float T = g * TMAX;
+  if (T < T_EPIC - 0.6 || lite > 0.5) return vec3(0.0);
+  vec3 acc = vec3(0.0);
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float need = fi < 0.5 ? T_EPIC - 0.6 : (fi < 1.5 ? T_MYTHIC - 0.6 : TMAX - 0.6);
+    float on = smoothstep(need, need + 1.2, T);
+    if (on < 0.01) continue;
+    float sp = 0.21 + 0.035 * fi;
+    float a = t * sp * (mod(fi, 2.0) < 0.5 ? 1.0 : -1.0) + fi * 2.35 + 0.7;
+    float R = 1.68 + 0.10 * fi;
+    float ry = 0.62 - 0.05 * fi;
+    vec2 c = vec2(sin(a) * R, sin(a * 2.0 + fi * 1.3) * ry + 0.10 + 0.08 * fi);
+    float a2 = a + 0.025;
+    vec2 c2p = vec2(sin(a2) * R, sin(a2 * 2.0 + fi * 1.3) * ry + 0.10 + 0.08 * fi);
+    vec2 fw = normalize(c2p - c + vec2(1e-5, 0.0));
+    vec2 rp = q - c;
+    float lx = dot(rp, fw);
+    float ly = dot(rp, vec2(-fw.y, fw.x));
+    float sc = 0.86 + 0.10 * fi;
+    vec2 p = vec2(lx, ly) / sc;
+    float wig = sin(p.x * 10.5 - t * 7.0 + fi * 2.0) * 0.05;
+    p.y -= wig * smoothstep(0.10, -0.42, p.x);
+    // badan
+    float taper = mix(0.52, 1.0, smoothstep(-0.30, 0.12, p.x));
+    float e = length(vec2((p.x - 0.01) / 0.33, p.y / (0.10 * taper)));
+    float body = 1.0 - smoothstep(0.92, 1.0, e);
+    float rim = exp(-sq((e - 0.97) / 0.035));
+    // ekor bercabang dua
+    float tx = -(p.x + 0.29);
+    float tailOn = smoothstep(-0.01, 0.06, tx) * (1.0 - smoothstep(0.25, 0.36, tx));
+    float tailW = 0.012 + tx * 0.44;
+    float tail = (1.0 - smoothstep(tailW - 0.010, tailW + 0.006, abs(p.y))) * tailOn;
+    float tailRim = exp(-sq((abs(p.y) - tailW) / 0.012)) * tailOn;
+    // sirip punggung dan sirip dada
+    float dorsal = (1.0 - smoothstep(0.0, 0.018, abs(p.y - (0.105 + 0.028 * sin((p.x + 0.18) * 19.0))))) * step(-0.16, p.x) * step(p.x, 0.16) * step(0.0, p.y);
+    float finC = p.x - 0.02;
+    float finY = abs(p.y) - (0.095 + finC * 0.55);
+    float fin = (1.0 - smoothstep(0.0, 0.018, abs(finY))) * smoothstep(-0.08, 0.02, finC) * (1.0 - smoothstep(0.11, 0.18, finC));
+    // sisik, scanline hologram, dan glitch pita kecil
+    float scales = 0.5 + 0.5 * sin(p.x * 72.0 + sin(p.y * 48.0) * 2.0);
+    float scan = 0.72 + 0.28 * sin(q.y * 92.0 - t * 9.0 + fi);
+    float gl = step(0.9, hash(vec2(floor(p.y * 30.0 + fi * 7.0), floor(t * 9.0)))) * body * 0.35;
+    vec3 col = mix(c1, c2, smoothstep(-0.35, 0.28, p.x));
+    col = mix(col, c3, smoothstep(0.12, 0.32, p.x) * 0.5);
+    vec2 ep = p - vec2(0.215, 0.028);
+    float eye = exp(-dot(ep, ep) / 0.00055);
+    vec3 L = col * body * (0.12 + 0.22 * scales) * scan;
+    L += mix(col, vec3(1.0), 0.4) * (rim * 1.15 + tail * 0.16 + tailRim * 0.95 + dorsal * 0.5 + fin * 0.5) * scan;
+    L += mix(col, vec3(1.0), 0.25) * body * scales * 0.10 * scan;
+    L += (vec3(1.0, 0.9, 0.75) * 1.8 + c3 * 0.6) * eye + col * gl * 0.35;
+    L += col * exp(-sq((e - 0.5) / 0.6)) * body * 0.12;
+    float flick = 0.86 + 0.14 * sin(t * 29.0 + fi * 3.1);
+    acc += L * on * flick * (0.85 + 0.55 * B);
+  }
+  return acc;
+}
+
+// ---------- Busur HUD holografik di luar cincin teks (mythic+) ----------
+vec3 holoArcs(float r, float ang, float g, float B){
+  float kM = ramp(T_MYTHIC);
+  if (kM < 0.003) return vec3(0.0);
+  vec3 L = vec3(0.0);
+  float a01 = ang / TAU + 0.5;
+  float R1 = 1.94 + 0.012 * sin(t * 0.7);
+  float lay1 = exp(-sq((r - R1) / 0.007));
+  float seg1 = smoothstep(0.08, 0.12, abs(fract(a01 * 3.0 + t * 0.045) - 0.5));
+  float sweep = 0.45 + 0.55 * pow(0.5 + 0.5 * cos(ang - t * 0.8), 3.0);
+  L += mix(c1, c2, 0.4) * lay1 * seg1 * sweep * (0.6 + 0.7 * B);
+  float tick = exp(-sq((r - (R1 + 0.045)) / 0.005)) * step(0.80, fract(a01 * 90.0 - t * 0.9));
+  L += mix(c3, c1, 0.5) * tick * 0.6 * seg1;
+  float kL = ramp(T_LEG);
+  if (kL > 0.003) {
+    float R2 = 2.10 + 0.015 * sin(t * 0.5 + 1.3);
+    float lay2 = exp(-sq((r - R2) / 0.006));
+    float seg2 = smoothstep(0.45, 0.50, abs(fract(a01 * 4.0 - t * 0.03) - 0.5));
+    float node = pow(0.5 + 0.5 * cos(ang * 8.0 + t * 0.4), 24.0);
+    L += c3 * (lay2 * seg2 * 0.55 + exp(-sq((r - R2) / 0.022)) * node * 0.45) * kL * (0.7 + 0.8 * B);
+  }
+  return L * kM;
+}
+
 void main(){
   vec2 q0 = v * ${SPAN.toFixed(2)} + vec2(0.0, ${(LIFT * 2).toFixed(2)});
   float r0 = length(q0);
@@ -666,6 +801,7 @@ void main(){
   float flow = t * 0.3125 + smoothstep(0.0, 0.7, su) * (2.0 + 2.0 * mega) / N;
   if (kM > 0.003) hb += sunDisc(q0, B, kM);
   if (kL > 0.003) hb += sunRays(r0, ang0, B, mega, kL);
+  if (kM > 0.003 && lite < 0.5) hb += gridFloor(q0, kM, B);
   hb += toriiTunnel(q, g, flow, N, B);
   hb += rain(q, g);
   if (lite < 0.5) {
@@ -697,12 +833,15 @@ void main(){
   hf += (mix(c1, vec3(1.0), 0.6) * ca1 + mix(c2, vec3(1.0), 0.6) * ca2 + mix(c3, vec3(1.0), 0.6) * ca3 * kM + mix(c3, vec3(1.0), 0.85) * ca4 * kL) * tubeR * 1.6 * smoothstep(0.3, 1.0, T);
 
   hf += hud(r0, ang0, g);
+  hf += holoArcs(r0, ang0, g, B);
   if (lite < 0.5) {
     hf += textRing(r, ang, g, B);
     if (kM > 0.003) hf += textRing2(r, ang, B) * kM;
+    hf += shinkansen(q, B, smoothstep(T_EPIC - 0.8, T_EPIC + 0.2, T)) * 0.85;
   }
   hf += trails(qs, g, B);
   hf += petals(qs, g);
+  if (lite < 0.5) hf += holoKoi(qs, g, B, lite);
 
   // naga neon (legendary): tier 13 membawa dua naga yang berlawanan arah
   if (lite < 0.5 && kL > 0.003) {
@@ -804,33 +943,189 @@ void main(){
 }`;
 
 const COMP_FS = `#version 300 es
-precision mediump float;
+precision highp float;
 in vec2 v; out vec4 fragColor;
-uniform sampler2D scene, b1, b2; uniform float k1, k2, ca;
+uniform sampler2D scene, b1, b2, streak;
+uniform vec3 c1, c2;
+uniform float k1, k2, ks, ca, uT, uBoom, uShock, uLite;
+const float SPAN = ${SPAN.toFixed(2)};
+const float LIFT2 = ${(LIFT * 2).toFixed(2)};
+float hash(vec2 p){ return fract(sin(dot(mod(p, 97.0), vec2(12.9898, 78.233))) * 43758.5453); }
+float sq(float x){ return x * x; }
 void main(){
   vec2 uv = v * 0.5 + 0.5;
-  vec2 d = (uv - 0.5) * ca;
+  vec2 q = v * SPAN + vec2(0.0, LIFT2);
+  float r = length(q);
+  // refraksi shockwave BOOM: semua lapisan membengkok di belakang cincin ledakan
+  if (uShock > 0.0 && uShock < 1.4 && uLite < 0.5) {
+    float rw = 1.0 + uShock * 3.2;
+    float lens = exp(-sq((r - rw) / 0.22));
+    vec2 dir = q / max(r, 0.001);
+    uv -= dir * lens * uBoom * 0.016;
+  }
+  // sobekan glitch horizontal di seluruh komposisi
+  float gt = floor(uT * 18.0);
+  float row = floor(q.y * 13.0);
+  float tear = step(0.955, hash(vec2(row, gt))) * (0.3 + 0.7 * clamp(uBoom, 0.0, 1.0));
+  uv.x += tear * (hash(vec2(row + 3.0, gt)) - 0.5) * 0.035;
+  vec2 d = (uv - 0.5) * (ca + 0.012 * min(uBoom, 1.2) + 0.0025 * uBoom * sin(q.y * 14.0 + uT * 20.0));
   vec4 sr = texture(scene, uv - d), sg = texture(scene, uv), sb = texture(scene, uv + d);
   vec3 s = vec3(sr.r, sg.g, sb.b);
   float a = max(sg.a, max(sr.a, sb.a));
-  vec3 b = texture(b1, uv).rgb * k1 + texture(b2, uv).rgb * k2;
-  float bl = max(b.r, max(b.g, b.b));
-  b = mix(b, vec3(bl), 0.2);
-  vec3 rgb = s + b;
-  float alpha = clamp(a + bl * 0.9, 0.0, 1.0);
+  vec3 bl = texture(b1, uv).rgb * k1 + texture(b2, uv).rgb * k2;
+  vec3 st = texture(streak, uv).rgb * ks;
+  float lum = dot(bl + st, vec3(0.299, 0.587, 0.114));
+  vec3 b = mix(bl + st, vec3(lum), 0.16);
+  // scanline tipis + grid data di zona luar bingkai
+  float scan = 0.94 + 0.06 * sin(gl_FragCoord.y * 1.6 + uT * 9.0);
+  float gx = 1.0 - smoothstep(0.0, 0.04, abs(fract(q.x * 9.0) - 0.5));
+  float gy = 1.0 - smoothstep(0.0, 0.04, abs(fract(q.y * 9.0) - 0.5));
+  float gl = max(gx, gy) * 0.05 * smoothstep(1.08, 1.35, r) * (1.0 - smoothstep(0.35, 0.8, r / 2.8));
+  vec3 rgb = s * scan + b;
+  rgb += mix(c1, c2, step(0.5, gx)) * gl * (0.55 + 0.8 * uBoom);
+  float alpha = clamp(max(a, lum * 0.35) + lum * 0.85, 0.0, 1.0);
   rgb = min(rgb, vec3(alpha));
-  float edgeFade = 1.0 - smoothstep(0.72, 0.96, max(abs(v.x), abs(v.y)));
+  float edgeFade = 1.0 - smoothstep(0.74, 0.97, max(abs(v.x), abs(v.y)));
   fragColor = vec4(rgb * edgeFade, alpha * edgeFade);
 }`;
 
+// ---------------------------------------------------------------------------
+// Partikel instanced (satu draw call untuk 64 partikel): percikan data, kelopak sakura,
+// dan serpihan ledakan yang lahir dari cincin saat BOOM. Semuanya aditif ke target HDR.
+// ---------------------------------------------------------------------------
+const PARTICLE_VS = `#version 300 es
+precision highp float;
+uniform vec3 c1, c2, c3;
+uniform float t, power, grade;
+out vec2 vc; out vec3 vcol; out float vkind; out float va;
+const float PI = 3.14159265;
+const float TAU = 6.2831853;
+const float SPAN = ${SPAN.toFixed(2)};
+const float LIFT2 = ${(LIFT * 2).toFixed(2)};
+const float SURGE_P = ${SURGE_P.toFixed(1)};
+const float SURGE_AT = ${SURGE_AT.toFixed(1)};
+const float TMAX = ${TMAX.toFixed(1)};
+const float T_EPIC = ${T_EPIC.toFixed(1)};
+float h1(float n){ return fract(sin(n * 127.1 + 311.7) * 43758.5453); }
+vec2 h2(float n){ return fract(sin(vec2(n * 12.9898, n * 78.233)) * vec2(43758.5453, 24634.6345)); }
+void main(){
+  float fi = float(gl_InstanceID);
+  vec2 corner = vec2(
+    (gl_VertexID == 1 || gl_VertexID == 3 || gl_VertexID == 4) ? 1.0 : -1.0,
+    (gl_VertexID == 2 || gl_VertexID == 4 || gl_VertexID == 5) ? 1.0 : -1.0
+  );
+  vc = corner;
+  vec2 pos = vec2(0.0);
+  vec2 off = vec2(0.0);
+  vec3 col = c1;
+  float size = 0.02;
+  float alpha = 0.0;
+  float kind = 0.0;
+  float T = grade * TMAX;
+  float vis = smoothstep(0.2, 1.0, power);
+  if (fi < 26.0) {
+    // percikan data neon yang melayang naik di sekitar bingkai
+    float s = fi + 3.0;
+    vec2 hh = h2(s);
+    float a = hh.x * TAU + t * (0.07 + 0.10 * h1(s + 9.0)) * (mod(fi, 2.0) < 0.5 ? 1.0 : -1.0);
+    float rr = 1.06 + 0.95 * hh.y + 0.06 * sin(t * 0.8 + s);
+    pos = vec2(cos(a) * rr, sin(a) * rr * 0.86 + 0.12);
+    pos.y += 0.12 * sin(t * 0.6 + s * 2.3);
+    size = (0.012 + 0.018 * h1(s + 4.0)) * (0.8 + 0.35 * sin(t * 2.0 + s));
+    col = mix(c1, c2, step(0.62, h1(s + 6.0)));
+    col = mix(col, c3, step(0.9, h1(s + 11.0)));
+    alpha = (0.45 + 0.55 * pow(0.5 + 0.5 * sin(t * (1.4 + h1(s + 1.0) * 2.0) + s * 3.0), 2.0)) * vis;
+    kind = 0.0;
+    off = corner * size;
+  } else if (fi < 42.0) {
+    // kelopak sakura neon yang jatuh miring
+    float s = fi + 50.0;
+    vec2 hh = h2(s);
+    float fallS = 0.20 + 0.18 * hh.x;
+    float y = mod(hh.y * 4.2 - t * fallS, 4.2) - 2.0;
+    float x = (hh.x * 2.0 - 1.0) * (1.7 + 0.5 * h1(s + 2.0)) + 0.18 * sin(t * 0.7 + s);
+    pos = vec2(x + (y + 2.0) * 0.18, y + 0.30);
+    size = 0.035 + 0.020 * h1(s + 7.0);
+    float ang = t * (0.6 + 0.9 * hh.x) + s * 1.7;
+    float ca = cos(ang), sa = sin(ang);
+    off = vec2(corner.x * ca - corner.y * sa, corner.x * sa + corner.y * ca) * size;
+    col = mix(c2, c1, step(0.5, hh.y));
+    col = mix(col, c3, 0.35);
+    alpha = smoothstep(0.10, 0.45, y + 2.0) * (1.0 - smoothstep(3.7, 4.2, y + 2.0)) * (0.65 + 0.35 * sin(t * 2.4 + s)) * vis * smoothstep(1.0, 4.0, T);
+    kind = 1.0;
+  } else {
+    // serpihan ledakan: lahir dari cincin saat BOOM, melesat radial lalu padam
+    float s = fi + 100.0;
+    float su = mod(t - SURGE_AT, SURGE_P);
+    float live = step(0.001, su) * (1.0 - smoothstep(1.15, 1.45, su));
+    float sg = 0.30 + 0.085 * T;
+    float burstK = smoothstep(T_EPIC - 1.0, T_EPIC + 0.5, T) * sg;
+    float a = h1(s + 2.0) * TAU;
+    vec2 dir = vec2(cos(a), sin(a));
+    float r0 = 1.03 + 0.05 * h1(s + 4.0);
+    float spd = 1.4 + 1.3 * h1(s + 7.0);
+    float drag = (1.0 - exp(-su * 1.9)) / 1.9;
+    float rr = r0 + spd * drag * 1.4;
+    vec2 lift = vec2(0.0, -0.18 * su * su * (0.5 + 0.5 * h1(s + 13.0)));
+    pos = dir * rr + lift;
+    size = (0.030 + 0.035 * h1(s + 5.0)) * (1.0 - 0.55 * smoothstep(0.0, 1.3, su));
+    vec2 perp = vec2(-dir.y, dir.x);
+    off = dir * corner.x * size * 2.6 + perp * corner.y * size * 0.55;
+    col = mix(c1, c2, step(0.5, h1(s + 8.0)));
+    col = mix(col, c3, step(0.78, h1(s + 9.0)));
+    alpha = live * exp(-su * 2.6) * burstK * vis * 1.8;
+    kind = 2.0;
+  }
+  float keep = step(1.02, length(pos * vec2(1.0, 0.95))) * (1.0 - smoothstep(2.35, 2.8, length(pos)));
+  alpha *= keep;
+  vec2 ndc = (pos + off - vec2(0.0, LIFT2)) / SPAN;
+  gl_Position = vec4(ndc, 0.0, 1.0);
+  vcol = col;
+  vkind = kind;
+  va = alpha;
+}`;
+
+const PARTICLE_FS = `#version 300 es
+precision highp float;
+in vec2 vc; in vec3 vcol; in float vkind; in float va;
+out vec4 fragColor;
+float sq(float x){ return x * x; }
+void main(){
+  vec2 p = vc;
+  float a = 0.0;
+  if (vkind < 0.5) {
+    float d = length(p);
+    a = (exp(-d * d * 6.0) + 0.35 * exp(-d * 2.2)) * (1.0 - smoothstep(0.72, 1.0, d));
+  } else if (vkind < 1.5) {
+    // kelopak: elips dengan ujung berlekuk dan urat terang
+    float e = length(vec2(p.x * 0.95, (p.y + 0.06) * 1.25));
+    float body = 1.0 - smoothstep(0.70, 0.98, e);
+    float notch = 1.0 - smoothstep(0.0, 0.22, length(vec2(p.x, p.y - 0.92)) - 0.12);
+    float vein = exp(-sq(p.x / 0.07)) * (1.0 - smoothstep(0.55, 0.9, abs(p.y)));
+    a = body * (1.0 - 0.65 * notch) * (0.62 + 0.55 * vein);
+  } else {
+    // percikan memanjang searah gerak
+    float e = length(vec2(p.x * 0.95, p.y * 3.4));
+    a = (exp(-e * e * 3.2) + 0.35 * exp(-e * 1.8)) * (1.0 - smoothstep(0.78, 1.0, length(p)));
+  }
+  a = max(a, 0.0) * va;
+  fragColor = vec4(vcol * a * 1.9, a * 0.6);
+}`;
+
 type Tgt = { tex: WebGLTexture; fbo: WebGLFramebuffer; w: number; h: number };
-type Rig = { A: Tgt; B: Tgt; C: Tgt; D: Tgt; E: Tgt };
+type Rig = { A: Tgt; B: Tgt; C: Tgt; D: Tgt; E: Tgt; S1: Tgt; S2: Tgt };
 type Prog = { p: WebGLProgram; u: Record<string, WebGLUniformLocation | null> };
+type Progs = { scene: Prog; bright: Prog; blur: Prog; comp: Prog; particles: Prog; count: number };
+
+const PARTICLE_COUNT = 64;
 
 let gl: WebGL2RenderingContext | null = null;
 let failed = false;
-let progs: { scene: Prog; bright: Prog; blur: Prog; comp: Prog } | null = null;
+let progs: Progs | null = null;
 let atlasTex: WebGLTexture | null = null;
+let vaoQuad: WebGLVertexArrayObject | null = null;
+let vaoParticle: WebGLVertexArrayObject | null = null;
+let hdrMode = false;
 const rigs = new Map<number, Rig>();
 
 function makeProg(ctx: WebGL2RenderingContext, vs: string, fs: string, names: string[]): Prog | null {
