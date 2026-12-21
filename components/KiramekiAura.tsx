@@ -175,30 +175,31 @@ vec3 kikuRing(float r, float ang, float n, float rotA, float r0, float r1, float
   float la = a - ac;
   float v = (r - r0) / max(r1 - r0, 0.001);
   if (v < 0.0 || v > 1.0) return vec3(0.0);
-  float w = pow(sin(v * PI), 0.62) * (0.72 + 0.28 * (1.0 - v));
+  float w = pow(sin(v * PI), 0.7) * (0.62 + 0.38 * (1.0 - v));
   float halfW = (sec * 0.5) * wid * w;
   if (halfW < 0.0008) return vec3(0.0);
-  float twist = 0.2 * (v - 0.5) * spin * sin(t * 0.6 + ci * 1.7);
+  float twist = 0.16 * (v - 0.5) * spin * sin(t * 0.7 + ci * 1.7);
   float lx = (la - twist) / halfW;
-  if (abs(lx) > 1.15) return vec3(0.0);
-  float inside = 1.0 - smoothstep(0.78, 1.0, abs(lx));
-  float edge = exp(-sq((abs(lx) - 0.86) / 0.12));
-  float tip = exp(-sq((v - 0.97) / 0.045)) * (1.0 - smoothstep(0.5, 0.95, abs(lx)));
-  float baseGlow = exp(-sq(v / 0.12)) * inside;
-  // urat sirkuit: garis tengah + dua cabang
-  float vein = exp(-sq(lx / 0.075));
-  float branch = exp(-sq((v - (0.34 + 0.26 * abs(lx))) / 0.035)) * step(0.12, abs(lx));
-  float circuit = (vein * 0.7 + branch * 0.55) * inside;
-  // energi berjalan dari pangkal ke ujung
-  float pulse = 0.68 + 0.32 * sin(v * 7.0 - t * 3.2 + ci * 0.9);
-  float fill = inside * (0.22 + 0.42 * v) * pulse;
-  vec3 col = mix(colA, colB, smoothstep(0.15, 0.95, v));
-  vec3 L = col * fill * 0.5 + mix(colB, vec3(1.0), 0.22) * (edge * 0.95 + tip * 1.25) * (0.8 + 0.4 * pulse);
-  L += mix(colB, vec3(1.0, 0.9, 0.6), 0.32) * circuit * 0.55;
-  L += colB * baseGlow * 0.35;
-  // kilau berjalan dari pangkal ke ujung kelopak
-  float flow = pow(max(0.0, sin(v * 9.0 - t * 4.2 + ci * 1.3)), 6.0) * inside;
-  L += mix(colB, vec3(1.0, 0.94, 0.72), 0.4) * flow * 0.22;
+  if (abs(lx) > 1.2) return vec3(0.0);
+  float inside = 1.0 - smoothstep(0.86, 1.0, abs(lx));
+  // garis tepi kelopak yang tajam (bukan isian putih tebal)
+  float edge = exp(-sq((abs(lx) - 0.9) / 0.075));
+  float rimTip = exp(-sq((v - 0.965) / 0.035)) * (1.0 - smoothstep(0.4, 0.95, abs(lx)));
+  float baseGlow = exp(-sq(v / 0.14)) * inside;
+  // urat sirkuit: garis tengah + cabang
+  float vein = exp(-sq(lx / 0.06));
+  float branch = exp(-sq((v - (0.36 + 0.24 * abs(lx))) / 0.032)) * step(0.1, abs(lx));
+  float circuit = (vein * 0.65 + branch * 0.5) * inside;
+  float pulse = 0.62 + 0.38 * sin(v * 7.5 - t * 3.6 + ci * 0.9);
+  float flow = pow(max(0.0, sin(v * 9.0 - t * 4.4 + ci * 1.3)), 6.0) * inside;
+  vec3 col = mix(colA, colB, smoothstep(0.2, 0.95, v));
+  // isi tembus pandang gelap (pernis) + outline emas/neon; minim putih agar warna tetap kaya
+  vec3 L = col * inside * (0.1 + 0.14 * v) * pulse;
+  L += mix(colB, vec3(1.0, 0.94, 0.76), 0.25) * edge * (0.95 + 0.25 * pulse);
+  L += mix(colB, vec3(1.0, 0.96, 0.82), 0.4) * rimTip;
+  L += mix(col, vec3(1.0, 0.92, 0.7), 0.22) * circuit * 0.42;
+  L += colA * baseGlow * 0.3;
+  L += mix(colB, vec3(1.0, 0.95, 0.78), 0.3) * flow * 0.28;
   return L * bright;
 }
 
@@ -208,20 +209,19 @@ vec3 kikuMandala(vec2 q, float T, float B, float kE, float kM, float kL, float c
   float r = length(q);
   if (r < 1.02) return vec3(0.0);
   float ang = atan(q.y, q.x);
-  vec3 gold = mix(c3, vec3(1.0, 0.82, 0.42), 0.5);
+  vec3 gold = mix(c3, vec3(1.0, 0.78, 0.36), 0.35);
   vec3 neon = mix(c1, c2, 0.45);
-  // mekar-bereaksi terus-menerus, meledak saat BOOM
   float breath = 0.055 * sin(t * 1.25);
-  float open = 1.0 + breath + 0.13 * B + 0.08 * mega - 0.06 * charge * charge;
+  float open = 1.0 + breath + 0.12 * B + 0.07 * mega - 0.06 * charge * charge;
   vec3 L = vec3(0.0);
-  // lapis luar: 16 kelopak emas
-  L += kikuRing(r, ang, 16.0, t * 0.22, 1.56, (2.2 + 0.16 * mega) * open, 0.74, gold, mix(gold, neon, 0.35 + 0.25 * kM), on * (0.66 + 0.25 * kM + 0.2 * kL + 0.35 * B), 1.0);
+  // lapis luar: 16 kelopak emas bergaris tegas
+  L += kikuRing(r, ang, 16.0, t * 0.22, 1.48, (1.94 + 0.12 * mega) * open, 0.72, gold, mix(gold, neon, 0.16 + 0.16 * kM), on * (0.76 + 0.25 * kM + 0.2 * kL + 0.4 * B), 1.0);
   // lapis tengah: 12 kelopak neon, putar balik (epic+)
-  L += kikuRing(r, ang, 12.0, -t * 0.32 + 0.26, 1.28, 1.8 * open, 0.7, neon, mix(gold, vec3(1.0), 0.22), kE * (0.58 + 0.25 * kM + 0.2 * B), -1.0);
+  L += kikuRing(r, ang, 12.0, -t * 0.32 + 0.26, 1.24, 1.68 * open, 0.68, neon, mix(gold, neon, 0.35), kE * (0.62 + 0.25 * kM + 0.25 * B), -1.0);
   // lapis dalam: 8 kelopak emas kecil (mythic+), menguncup saat charge
-  L += kikuRing(r, ang, 8.0, t * 0.46 + 0.4, 1.08, (1.5 - 0.06 * charge * charge + 0.06 * mega) * open, 0.78, mix(gold, vec3(1.0), 0.12), gold, kM * (0.72 + 0.3 * kL + 0.3 * B), 1.0);
+  L += kikuRing(r, ang, 8.0, t * 0.46 + 0.4, 1.08, (1.44 - 0.06 * charge * charge + 0.05 * mega) * open, 0.76, mix(gold, neon, 0.12), gold, kM * (0.78 + 0.3 * kL + 0.35 * B), 1.0);
   // lingkaran pangkal kelopak
-  L += gold * exp(-sq((r - 1.05) / 0.008)) * 0.5 * on * (0.6 + 0.4 * B + 0.4 * kM);
+  L += gold * exp(-sq((r - 1.05) / 0.008)) * 0.55 * on * (0.6 + 0.4 * B + 0.4 * kM);
   return L;
 }
 
