@@ -668,8 +668,8 @@ vec3 holoKoi(vec2 q, float g, float B, float lite){
     if (on < 0.01) continue;
     float sp = 0.21 + 0.035 * fi;
     float a = t * sp * (mod(fi, 2.0) < 0.5 ? 1.0 : -1.0) + fi * 2.35 + 0.7;
-    float R = 1.68 + 0.10 * fi;
-    float ry = 0.62 - 0.05 * fi;
+    float R = 1.74 + 0.10 * fi;
+    float ry = 0.66 - 0.05 * fi;
     vec2 c = vec2(sin(a) * R, sin(a * 2.0 + fi * 1.3) * ry + 0.10 + 0.08 * fi);
     float a2 = a + 0.025;
     vec2 c2p = vec2(sin(a2) * R, sin(a2 * 2.0 + fi * 1.3) * ry + 0.10 + 0.08 * fi);
@@ -677,7 +677,7 @@ vec3 holoKoi(vec2 q, float g, float B, float lite){
     vec2 rp = q - c;
     float lx = dot(rp, fw);
     float ly = dot(rp, vec2(-fw.y, fw.x));
-    float sc = 0.86 + 0.10 * fi;
+    float sc = 1.06 + 0.10 * fi;
     vec2 p = vec2(lx, ly) / sc;
     float wig = sin(p.x * 10.5 - t * 7.0 + fi * 2.0) * 0.05;
     p.y -= wig * smoothstep(0.10, -0.42, p.x);
@@ -705,11 +705,11 @@ vec3 holoKoi(vec2 q, float g, float B, float lite){
     col = mix(col, c3, smoothstep(0.12, 0.32, p.x) * 0.5);
     vec2 ep = p - vec2(0.215, 0.028);
     float eye = exp(-dot(ep, ep) / 0.00055);
-    vec3 L = col * body * (0.12 + 0.22 * scales) * scan;
-    L += mix(col, vec3(1.0), 0.4) * (rim * 1.15 + tail * 0.16 + tailRim * 0.95 + dorsal * 0.5 + fin * 0.5) * scan;
-    L += mix(col, vec3(1.0), 0.25) * body * scales * 0.10 * scan;
-    L += (vec3(1.0, 0.9, 0.75) * 1.8 + c3 * 0.6) * eye + col * gl * 0.35;
-    L += col * exp(-sq((e - 0.5) / 0.6)) * body * 0.12;
+    vec3 L = col * body * (0.2 + 0.34 * scales) * scan;
+    L += mix(col, vec3(1.0), 0.5) * (rim * 1.55 + tail * 0.22 + tailRim * 1.3 + dorsal * 0.7 + fin * 0.7) * scan;
+    L += mix(col, vec3(1.0), 0.3) * body * scales * 0.14 * scan;
+    L += (vec3(1.0, 0.9, 0.75) * 1.9 + c3 * 0.6) * eye + col * gl * 0.4;
+    L += col * exp(-sq((e - 1.02) / 0.32)) * 0.28 * scan;
     float flick = 0.86 + 0.14 * sin(t * 29.0 + fi * 3.1);
     acc += L * on * flick * (0.85 + 0.55 * B);
   }
@@ -821,9 +821,9 @@ void main(){
   float dR = max(length(q0 + vec2(gs, 0.0)) - 0.97, 0.0);
   float dB = max(length(q0 - vec2(gs, 0.0)) - 0.97, 0.0);
   float flickR = 0.93 + 0.07 * sin(t * 23.0) * sin(t * 5.3 + 1.0);
-  float rimK = 1.0 + 0.9 * charge * charge + (1.3 - 0.5 * kL) * B;
-  hf += mix(c1, c2, 0.25) * vec3(exp(-dR * 18.0), exp(-d0 * 18.0), exp(-dB * 18.0)) * 0.95 * (0.75 + 0.045 * T) * flickR * rimK;
-  hf += c1 * exp(-d0 * 5.0) * 0.28 * rimK;
+  float rimK = 1.0 + 0.9 * charge * charge + (1.05 - 0.45 * kL) * B;
+  hf += mix(c1, c2, 0.25) * vec3(exp(-dR * 18.0), exp(-d0 * 18.0), exp(-dB * 18.0)) * 0.86 * (0.72 + 0.04 * T) * flickR * rimK;
+  hf += c1 * exp(-d0 * 5.0) * 0.22 * rimK;
   // dua komet mengorbit di rim
   float tubeR = exp(-sq((r0 - 1.0) / 0.018));
   float ca1 = pow(0.5 + 0.5 * cos(ang0 - t * 1.6), 28.0);
@@ -1354,7 +1354,7 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
   pass(g, bright, B, [0, 0, B.w, B.h], [A.tex], (u) => {
     g.uniform1i(u.tex, 0);
     g.uniform2f(u.px, 1 / size, 1 / size);
-    g.uniform1f(u.thr, 0.42 + 0.14 * lg);
+    g.uniform1f(u.thr, 0.50 + 0.12 * lg);
     g.uniform1f(u.knee, 0.18);
   });
   const blurPass = (from: Tgt, to: Tgt, dx: number, dy: number) =>
@@ -1380,10 +1380,10 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
     g.uniform1i(u.streak, 3);
     (["c1", "c2"] as const).forEach((n, i) => g.uniform3f(u[n], f.rgb[i][0], f.rgb[i][1], f.rgb[i][2]));
     // BOOM: bloom menggembung, streak memanjang, RGB terpisah lebar, shockwave membengkokkan seluruh lapisan.
-    g.uniform1f(u.k1, (0.72 + 0.25 * f.grade + 0.3 * f.surge) * (1 - 0.34 * lg));
-    g.uniform1f(u.k2, (0.88 + 0.35 * f.grade + 0.5 * f.surge) * (1 - 0.34 * lg));
-    g.uniform1f(u.ks, (0.42 + 0.3 * f.grade + 0.55 * f.surge) * (1 - 0.3 * lg));
-    g.uniform1f(u.ca, (0.003 + 0.005 * f.grade + 0.015 * f.surge) * (1 - 0.35 * lg));
+    g.uniform1f(u.k1, (0.58 + 0.2 * f.grade + 0.26 * f.surge) * (1 - 0.34 * lg));
+    g.uniform1f(u.k2, (0.68 + 0.28 * f.grade + 0.42 * f.surge) * (1 - 0.34 * lg));
+    g.uniform1f(u.ks, (0.26 + 0.22 * f.grade + 0.4 * f.surge) * (1 - 0.3 * lg));
+    g.uniform1f(u.ca, (0.003 + 0.004 * f.grade + 0.013 * f.surge) * (1 - 0.35 * lg));
     g.uniform1f(u.uT, f.t % 640);
     g.uniform1f(u.uBoom, boom);
     g.uniform1f(u.uShock, shock > 0 && shock < 1.4 ? shock : -1);
