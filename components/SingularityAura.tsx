@@ -842,7 +842,7 @@ function U(gl: WebGL2RenderingContext, p: Prog, n: string) {
   return l;
 }
 
-function buildProgram(gl: WebGL2RenderingContext, fs: string, attribs: [string, number][]): Prog | null {
+function buildProgram(gl: WebGL2RenderingContext, vsSrc: string, fs: string, attribs: [string, number][]): Prog | null {
   const mk = (type: number, src: string) => {
     const s = gl.createShader(type)!;
     gl.shaderSource(s, src);
@@ -853,7 +853,7 @@ function buildProgram(gl: WebGL2RenderingContext, fs: string, attribs: [string, 
     }
     return s;
   };
-  const vs = mk(gl.VERTEX_SHADER, VS);
+  const vs = mk(gl.VERTEX_SHADER, vsSrc);
   const fsh = mk(gl.FRAGMENT_SHADER, fs);
   if (!vs || !fsh) return null;
   const p = gl.createProgram()!;
@@ -938,12 +938,7 @@ function init(): Engine | null {
     failed = true;
     return null;
   }
-  const scene = buildProgram(gl, FS_SCENE, [["p", 0]]);
-  const part = buildProgram(gl, PART_VS, [["p", 0], ["sd", 1], ["cn", 2]]);
-```
-Hold on: PART_VS doesn't declare `in vec2 p`; only `sd` and `cn`. I passed `["p", 0]`; binding nonexistent attribute names is harmless? bindAttribLocation with name not active is ignored. But I didn't declare a VS for particles separate from fullscreen VS. PART_VS is its own vertex shader (declares sd, cn). Good. However my `buildProgram` uses VS constant for both vs and fs! Need parameter for vs source. Fix signature `buildProgram(gl, vsSrc, fsSrc, attribs)`. Let me write properly in engine. Continue writing:
-
-```
+  const scene = buildProgram(gl, VS, FS_SCENE, [["p", 0]]);
   const part = buildProgram(gl, PART_VS, PART_FS, [["sd", 1], ["cn", 2]]);
   const bright = buildProgram(gl, VS, BRIGHT_FS, [["p", 0]]);
   const blur = buildProgram(gl, VS, BLUR_FS, [["p", 0]]);
@@ -1214,7 +1209,7 @@ function paintFallback(ctx: CanvasRenderingContext2D, size: number, g: Props, cl
   ctx.clearRect(0, 0, size, size);
   const gr = ctx.createRadialGradient(cx, cy, R * 0.34, cx, cy, R * 0.98);
   gr.addColorStop(0, `rgba(${a},0)`);
-  gr.addColorStop(0.5, `rgba(${a},${(0.1 + g.aura0()).toFixed(3)})`);
+  gr.addColorStop(0.5, `rgba(${a},${(0.08 + Math.min(0.24, g.strength * 0.12)).toFixed(3)})`);
   gr.addColorStop(0.72, `rgba(${b},0.2)`);
   gr.addColorStop(1, `rgba(${c},0)`);
   ctx.fillStyle = gr;
