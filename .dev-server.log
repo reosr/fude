@@ -1,0 +1,21 @@
+
+> fude@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.5 (Turbopack)
+- Local:         http://localhost:50984
+- Network:       http://192.168.1.7:50984
+- Environments: .env.local
+✓ Ready in 14.9s
+✓ Running next.config.ts took 313ms
+⚠ Slow filesystem detected. The benchmark took 419ms. If \\?\D:\fude\.next\dev is a network drive, consider moving it to a local folder.
+See more: https://nextjs.org/docs/app/guides/local-development
+○ Compiling proxy ...
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+[?25h
+
+D:\fude>
