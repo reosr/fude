@@ -27,6 +27,8 @@ import {
   GACHA_UPDATED_EVENT,
 } from "../gacha";
 import { PROFILE_PHOTO_UPDATED_EVENT, clearLocalProfilePhotoForLogout } from "../profile-photo";
+import { resetIrodoriProgressCache } from "../irodori-progress";
+import { resetStudyProgressCache } from "../study-progress";
 
 const ACCOUNT_LOCAL_KEYS = [
   PROFILE_KEY,
@@ -63,7 +65,12 @@ async function performReset(): Promise<void> {
 
   for (let index = 0; index < localStorage.length; index += 1) {
     const key = localStorage.key(index);
-    if (key?.startsWith("jlpt_result_")) keys.add(key);
+    if (
+      key?.startsWith("jlpt_result_") ||
+      key?.startsWith("fude_")
+    ) {
+      keys.add(key);
+    }
   }
 
   for (const key of keys) {
@@ -78,6 +85,14 @@ async function performReset(): Promise<void> {
     await clearLocalProfilePhotoForLogout();
   } catch (error) {
     console.error("Gagal mengosongkan foto profil lokal:", error);
+  }
+
+  // Bersihkan cache modul agar tidak ada data akun yang tertinggal di memori.
+  try {
+    resetIrodoriProgressCache();
+    resetStudyProgressCache();
+  } catch (error) {
+    console.error("Gagal membersihkan cache progres lokal:", error);
   }
 
   // Beri tahu komponen React agar kembali membaca nilai default.
