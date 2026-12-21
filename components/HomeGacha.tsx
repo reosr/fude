@@ -465,11 +465,13 @@ export default function HomeGacha() {
     void refreshPhoto();
     const onUpdated = () => void refreshPhoto();
     window.addEventListener(PROFILE_PHOTO_UPDATED_EVENT, onUpdated);
+    window.addEventListener(PROFILE_UPDATED_EVENT, onUpdated);
     window.addEventListener("storage", onUpdated);
     return () => {
       active = false;
       if (photoUrl) URL.revokeObjectURL(photoUrl);
       window.removeEventListener(PROFILE_PHOTO_UPDATED_EVENT, onUpdated);
+      window.removeEventListener(PROFILE_UPDATED_EVENT, onUpdated);
       window.removeEventListener("storage", onUpdated);
     };
   }, []);
