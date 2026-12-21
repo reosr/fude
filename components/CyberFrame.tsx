@@ -1,31 +1,36 @@
 "use client";
 
-import type { CSSProperties, ReactNode } from "react";
+import { useId, type CSSProperties, type ReactNode } from "react";
 import KiramekiAura from "@/components/KiramekiAura";
 import SpiritOrbs from "@/components/SpiritOrbs";
 import { getGachaFrameMeta } from "@/lib/gacha-rewards";
 
 // ---------------------------------------------------------------------------
 // SISI CYBER — KIRAMEKI // 煌: cyberpunk Jepang modern yang megah & mewah.
-// Avatar adalah pusat panggung di tengah megacity malam: skyline Tokyo futuristik
-// berjendela neon, menara lattice bercahaya, jalur cahaya shinkansen, spotlight
-// panggung bervolume, hujan glyph katakana/kanji, cincin kanji holo berputar,
-// iris aperture kamera, kintsugi emas, lembaran emas (kinpaku), drone pengintai,
-// stempel keluarga (mon), sayap sirkuit emas, mahkota antena, dan orb roh.
+// Tanpa kota: panggung digital bergaya upacara kuil masa depan —
+// mandala krisan emas (kiku) berlapis yang mekar & berputar, naga holo (Ryujin)
+// yang melingkari avatar dengan sisik sirkuit, tanduk, kumis, dan mata menyala,
+// sinar surgawi (halo) berputar, kelopak sakura holo, kinpaku (lembaran emas),
+// cincin kanji holo, iris aperture mecha, kintsugi emas, magatama mengorbit,
+// stempel keluarga (mon), sayap/kabuto sirkuit emas, mahkota antena, orb roh.
 //
-// Lapisan WebGL2 di KiramekiAura menghidupkan dunia yang sama: langit kabut neon,
-// bokeh kota, 2 lapis skyline + menara lattice, light trails, spotlight megah,
-// glyph rain, cincin kanji 2 lapis, watermark kanji raksasa per tier, iris 18 bilah,
-// HUD arcs + ticks, kintsugi ring emas, kinpaku, petir plasma, shockwave emas-neon,
-// partikel (debu emas, hujan neon, laju cahaya, percikan BOOM), bloom HDR 2 tingkat,
-// streak anamorfik, lensa holo, zoom-blur, refraksi shockwave, glitch slice, film grain.
-// KiramekiAura mengirim --cp-surge (0..1) ke root frame tiap OVERDRIVE BOOM; semua ".ki-react" ikut menyala.
+// Lapisan WebGL2 di KiramekiAura menghidupkan dunia yang sama: latar pernis
+// malam + asanoha, halo sinar, kiku mandala 3 lapis, Ryujin (2 ekor di legendary),
+// kelopak sakura + kinpaku, kanji holo, watermark kanji, iris 18 bilah, kintsugi,
+// partikel (bara emas, kelopak, kilau orbit, percikan BOOM), ledakan kanji,
+// star flare, shockwave, garis fokus, bloom HDR 2 tingkat, streak anamorfik,
+// lensa holo, zoom-blur, refraksi shockwave, glitch slice, film grain.
+// KiramekiAura mengirim --cp-surge (0..1) ke root frame tiap OVERDRIVE BOOM;
+// semua ".ki-react" menyala dan ".ki-zoom" membesar mengikuti ledakan.
 //
 // RARITY (indeks tier 0-13; T_EPIC=5 / T_MYTHIC=8 / T_LEG=11 di KiramekiAura):
-//   rare   (1-4)  : skyline 1 lapis, jalur cahaya, rim neon, ticks, cincin tipis. Elegan & tenang.
-//   epic   (5-7)  : + spotlight 2, iris aperture, cincin kanji 12, drone, telemetry, kintsugi halus, watermark kanji.
-//   mythic (8-10) : + spotlight 4, kanji 16 emas, kintsugi ring, stempel mon, teks vertikal, shard kinpaku, prism.
-//   legend (11-13): + spotlight 6, mahkota antena, sayap sirkuit emas, busur holo, orb roh, MEGA BOOM tiap siklus genap.
+//   rare   (1-4)  : halo sinar 1 lapis, kiku luar, rim neon, ticks, cincin tipis.
+//   epic   (5-7)  : + kiku penuh, naga holo (Ryujin), iris aperture, cincin kanji 12,
+//                   kelopak sakura, telemetry, kintsugi, watermark kanji.
+//   mythic (8-10) : + kanji emas 16, kintsugi ring, stempel mon, magatama mengorbit,
+//                   tategaki, kelopak lebih banyak, prism, busur holo.
+//   legend (11-13): + naga kembar (双龍), mahkota antena, sayap sirkuit emas, orb roh,
+//                   MEGA BOOM tiap siklus genap.
 // ---------------------------------------------------------------------------
 export type CyberLook = {
   colors: [string, string, string];
@@ -40,12 +45,10 @@ export type CyberLook = {
   kanji: number;
   /** Level iris aperture (0..2). */
   iris: 0 | 1 | 2;
-  /** Jumlah berkas spotlight panggung (0..6). */
-  beams: number;
-  /** Skyline kota (0..2). */
-  city: 0 | 1 | 2;
-  /** Jalur cahaya shinkansen (0..2). */
-  trails: 0 | 1 | 2;
+  /** Level halo sinar surgawi / kiku DOM (0..2). */
+  bloom: 0 | 1 | 2;
+  /** Level naga holo: 0 tidak ada, 1 satu ekor, 2 satu ekor besar, 3 naga kembar. */
+  dragon: 0 | 1 | 2 | 3;
   /** Kurung HUD + label koordinat (epic+). */
   telemetry: boolean;
   /** Teks kanji vertikal (mythic+). */
@@ -54,8 +57,8 @@ export type CyberLook = {
   kintsugi: boolean;
   /** Stempel mon oktagon dengan simbol tier (mythic+). */
   crest: boolean;
-  /** Drone pengintai melayang (epic+). */
-  drone: boolean;
+  /** Magatama holo mengorbit (mythic+). */
+  magatama: boolean;
   /** Sayap sirkuit emas: 0..3 (legendary). */
   fins: 0 | 1 | 2 | 3;
   /** Mahkota antena: 0..2 (legendary). */
@@ -64,8 +67,8 @@ export type CyberLook = {
   arcs: 0 | 1 | 2;
   /** Orb roh (legendary). */
   orbs: number;
-  /** Lembaran emas / shard yang mengorbit (mythic/legendary). */
-  shards: number;
+  /** Kelopak sakura holo yang mengorbit (epic+). */
+  petals: number;
 };
 
 export const CYBER_RARITY_NAMES = ["polos", "rare", "epic", "mythic", "legendary"] as const;
@@ -85,42 +88,41 @@ const L = (
   rarity: 0,
   kanji: 0,
   iris: 0,
-  beams: 0,
-  city: 0,
-  trails: 0,
+  bloom: 0,
+  dragon: 0,
   telemetry: false,
   vertical: false,
   kintsugi: false,
   crest: false,
-  drone: false,
+  magatama: false,
   fins: 0,
   crown: 0,
   arcs: 0,
   orbs: 0,
-  shards: 0,
+  petals: 0,
   ...extra,
 });
 
 export const CYBER_LOOKS: CyberLook[] = [
   // 0: polos (belum punya aura)
   L(["125,135,170", "170,180,215", "225,232,255"], [1.5, 3], 0, 0),
-  // 1-4 RARE: skyline tipis, jalur cahaya, rim neon, cincin tipis.
-  L(["0,225,255", "70,110,255", "220,250,255"], [2, 4], 0.32, 6, { rarity: 1, city: 1, trails: 1, iris: 0 }),
-  L(["165,80,255", "255,60,190", "240,225,255"], [2, 4.5], 0.4, 8, { rarity: 1, city: 1, trails: 1, iris: 1 }),
-  L(["0,255,205", "0,150,255", "225,255,250"], [2, 5], 0.5, 10, { rarity: 1, city: 1, trails: 1, iris: 1 }),
-  L(["255,45,110", "255,90,200", "255,235,245"], [2.5, 5.5], 0.62, 12, { rarity: 1, city: 2, trails: 2, iris: 1 }),
-  // 5-7 EPIC: spotlight, iris, cincin kanji, drone, telemetry, kintsugi halus, watermark.
-  L(["255,190,60", "255,90,40", "255,250,225"], [3, 6.5], 0.9, 14, { rarity: 2, city: 2, trails: 2, iris: 1, beams: 2, kanji: 12, telemetry: true, drone: true, kintsugi: true }),
-  L(["0,235,190", "190,255,90", "245,255,235"], [3, 6.5], 1.0, 16, { rarity: 2, city: 2, trails: 2, iris: 1, beams: 2, kanji: 12, telemetry: true, drone: true, kintsugi: true }),
-  L(["110,80,255", "0,210,255", "255,230,170"], [3, 7], 1.12, 18, { rarity: 2, city: 2, trails: 2, iris: 2, beams: 2, kanji: 12, telemetry: true, drone: true, kintsugi: true }),
-  // 8-10 MYTHIC: kanji emas, kintsugi ring, stempel mon, vertikal, shard, prism, arcs.
-  L(["255,60,90", "255,185,50", "255,245,220"], [3.5, 7.5], 1.24, 20, { rarity: 3, city: 2, trails: 2, iris: 2, beams: 4, kanji: 16, telemetry: true, vertical: true, kintsugi: true, crest: true, drone: true, shards: 2, arcs: 1 }),
-  L(["255,215,80", "0,215,255", "255,255,240"], [3.5, 7.5], 1.34, 22, { rarity: 3, city: 2, trails: 2, iris: 2, beams: 4, kanji: 16, telemetry: true, vertical: true, kintsugi: true, crest: true, drone: true, shards: 3, arcs: 1, prism: true }),
-  L(["255,50,200", "0,235,255", "255,240,200"], [3.5, 8], 1.44, 24, { rarity: 3, city: 2, trails: 2, iris: 2, beams: 4, kanji: 16, telemetry: true, vertical: true, kintsugi: true, crest: true, drone: true, shards: 4, arcs: 2, prism: true }),
-  // 11-13 LEGENDARY: spotlight 6, mahkota antena, sayap sirkuit emas, orb roh, shard, MEGA BOOM.
-  L(["140,90,255", "255,200,80", "255,245,220"], [4, 8.5], 1.68, 26, { rarity: 4, city: 2, trails: 2, iris: 2, beams: 6, kanji: 16, telemetry: true, vertical: true, kintsugi: true, crest: true, drone: true, fins: 1, crown: 1, arcs: 2, shards: 4, orbs: 5, prism: true }),
-  L(["255,50,80", "255,170,40", "255,240,190"], [4, 9], 1.8, 28, { rarity: 4, city: 2, trails: 2, iris: 2, beams: 6, kanji: 16, telemetry: true, vertical: true, kintsugi: true, crest: true, drone: true, fins: 2, crown: 1, arcs: 2, shards: 6, orbs: 7, prism: true }),
-  L(["0,235,255", "255,60,190", "255,215,100"], [4.5, 9.5], 1.92, 32, { rarity: 4, city: 2, trails: 2, iris: 2, beams: 6, kanji: 16, telemetry: true, vertical: true, kintsugi: true, crest: true, drone: true, fins: 3, crown: 2, arcs: 2, shards: 8, orbs: 9, prism: true }),
+  // 1-4 RARE: halo sinar tipis, kiku luar, rim neon, cincin tipis.
+  L(["0,225,255", "70,110,255", "220,250,255"], [2, 4], 0.32, 6, { rarity: 1, bloom: 1, petals: 0 }),
+  L(["165,80,255", "255,60,190", "240,225,255"], [2, 4.5], 0.4, 8, { rarity: 1, bloom: 1, iris: 1, petals: 0 }),
+  L(["0,255,205", "0,150,255", "225,255,250"], [2, 5], 0.5, 10, { rarity: 1, bloom: 2, iris: 1, petals: 1 }),
+  L(["255,45,110", "255,90,200", "255,235,245"], [2.5, 5.5], 0.62, 12, { rarity: 1, bloom: 2, iris: 1, petals: 1 }),
+  // 5-7 EPIC: kiku penuh, Ryujin melingkar, iris, kanji ring, sakura, telemetry, kintsugi.
+  L(["255,190,60", "255,90,40", "255,250,225"], [3, 6.5], 0.9, 14, { rarity: 2, bloom: 2, dragon: 1, iris: 1, kanji: 12, petals: 2, telemetry: true, kintsugi: true }),
+  L(["0,235,190", "190,255,90", "245,255,235"], [3, 6.5], 1.0, 16, { rarity: 2, bloom: 2, dragon: 1, iris: 1, kanji: 12, petals: 2, telemetry: true, kintsugi: true }),
+  L(["110,80,255", "0,210,255", "255,230,170"], [3, 7], 1.12, 18, { rarity: 2, bloom: 2, dragon: 1, iris: 2, kanji: 12, petals: 3, telemetry: true, kintsugi: true }),
+  // 8-10 MYTHIC: kanji emas, kintsugi ring, mon, magatama, tategaki, sakura banyak, prism, arcs.
+  L(["255,60,90", "255,185,50", "255,245,220"], [3.5, 7.5], 1.24, 20, { rarity: 3, bloom: 2, dragon: 2, iris: 2, kanji: 16, petals: 4, telemetry: true, vertical: true, kintsugi: true, crest: true, magatama: true, arcs: 1 }),
+  L(["255,215,80", "0,215,255", "255,255,240"], [3.5, 7.5], 1.34, 22, { rarity: 3, bloom: 2, dragon: 2, iris: 2, kanji: 16, petals: 5, telemetry: true, vertical: true, kintsugi: true, crest: true, magatama: true, arcs: 1, prism: true }),
+  L(["255,50,200", "0,235,255", "255,240,200"], [3.5, 8], 1.44, 24, { rarity: 3, bloom: 2, dragon: 2, iris: 2, kanji: 16, petals: 6, telemetry: true, vertical: true, kintsugi: true, crest: true, magatama: true, arcs: 2, prism: true }),
+  // 11-13 LEGENDARY: naga kembar, mahkota antena, sayap sirkuit emas, orb roh, MEGA BOOM.
+  L(["140,90,255", "255,200,80", "255,245,220"], [4, 8.5], 1.68, 26, { rarity: 4, bloom: 2, dragon: 3, iris: 2, kanji: 16, petals: 6, telemetry: true, vertical: true, kintsugi: true, crest: true, magatama: true, fins: 1, crown: 1, arcs: 2, orbs: 5, prism: true }),
+  L(["255,50,80", "255,170,40", "255,240,190"], [4, 9], 1.8, 28, { rarity: 4, bloom: 2, dragon: 3, iris: 2, kanji: 16, petals: 7, telemetry: true, vertical: true, kintsugi: true, crest: true, magatama: true, fins: 2, crown: 1, arcs: 2, orbs: 7, prism: true }),
+  L(["0,235,255", "255,60,190", "255,215,100"], [4.5, 9.5], 1.92, 32, { rarity: 4, bloom: 2, dragon: 3, iris: 2, kanji: 16, petals: 8, telemetry: true, vertical: true, kintsugi: true, crest: true, magatama: true, fins: 3, crown: 2, arcs: 2, orbs: 9, prism: true }),
 ];
 
 const KANJI_RING = ["電", "脳", "都", "市", "東", "京", "未", "来", "光", "夢", "輝", "龍", "神", "夜", "無", "限"];
@@ -135,41 +137,46 @@ const CYBER_FRAME_CSS = `
 .rf-still .rf-a-spin, .rf-still [class*="ki-"] { animation-play-state: paused !important; }
 @keyframes ki-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 @keyframes ki-revspin { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-@keyframes ki-beam { 0%, 100% { transform: rotate(calc(var(--a) - 6deg)) scaleY(0.96); } 50% { transform: rotate(calc(var(--a) + 6deg)) scaleY(1.05); } }
 @keyframes ki-pulse { 0%, 100% { opacity: 0.68; } 50% { opacity: 1; } }
 @keyframes ki-flick { 0%, 100% { opacity: 1; } 42% { opacity: 1; } 43% { opacity: 0.35; } 45% { opacity: 1; } 47% { opacity: 0.6; } 49% { opacity: 1; } 81% { opacity: 1; } 83% { opacity: 0.4; } 85% { opacity: 1; } }
 @keyframes ki-blink { 0%, 46%, 100% { opacity: 1; } 50%, 92% { opacity: 0.15; } }
 @keyframes ki-float { 0%, 100% { transform: translateY(-6%); } 50% { transform: translateY(7%); } }
 @keyframes ki-sway { 0%, 100% { transform: rotate(calc(var(--a) - 2.6deg)); } 50% { transform: rotate(calc(var(--a) + 2.6deg)); } }
+@keyframes ki-coil { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
 @keyframes ki-hue { to { filter: hue-rotate(360deg); } }
 @keyframes ki-scan { 0% { transform: translateY(-130%); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateY(420%); opacity: 0; } }
 @keyframes ki-sweep { to { transform: rotate(360deg); } }
 @keyframes ki-dash { to { stroke-dashoffset: -240; } }
+@keyframes ki-dash2 { to { stroke-dashoffset: -60; } }
 @keyframes ki-twinkle { 0%, 100% { opacity: 0.25; transform: translate(-50%, -50%) scale(0.82); } 50% { opacity: 0.98; transform: translate(-50%, -50%) scale(1.08); } }
-@keyframes ki-drift { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(7deg); } }
-@keyframes ki-crown { 0%, 100% { opacity: 0.68; filter: brightness(0.95); } 50% { opacity: 1; filter: brightness(1.25); } }
+@keyframes ki-breathe { 0%, 100% { transform: scale(0.965); opacity: 0.82; } 50% { transform: scale(1.04); opacity: 1; } }
+@keyframes ki-petal { 0%, 100% { transform: translate(-50%, -50%) translateY(-6%) rotate(var(--r)); opacity: 0.5; } 50% { transform: translate(-50%, -50%) translateY(7%) rotate(calc(var(--r) + 34deg)); opacity: 1; } }
+@keyframes ki-fall { from { background-position: 0 -170px, 0 -230px, 0 -200px; } to { background-position: 28px 170px, -22px 230px, 10px 200px; } }
+@keyframes ki-rain { from { background-position: 0 0; } to { background-position: 0 220px; } }
 @keyframes ki-sigil { 0%, 100% { transform: rotate(-6deg) scale(1); } 50% { transform: rotate(-6deg) scale(1.07); } }
-@keyframes ki-sheen { from { background-position: -160% 0; } to { background-position: 260% 0; } }
-@keyframes ki-rain { from { background-position: 0 0, 0 0; } to { background-position: 0 140px, 0 210px; } }
-@keyframes ki-iris-sway { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+@keyframes ki-crown { 0%, 100% { opacity: 0.68; filter: brightness(0.95); } 50% { opacity: 1; filter: brightness(1.25); } }
 .ki-spin { animation: ki-spin linear infinite; }
 .ki-rev { animation-direction: reverse; }
-.ki-beam { animation: ki-beam 5.2s ease-in-out infinite; transform-origin: 50% 100%; }
-.ki-pulse { animation: ki-pulse 2.8s ease-in-out infinite; }
+.ki-pulse { animation: ki-pulse 2.6s ease-in-out infinite; }
 .ki-flick { animation: ki-flick 5s linear infinite; }
 .ki-blink { animation: ki-blink 2.2s linear infinite; }
 .ki-float { animation: ki-float 5.4s ease-in-out infinite; }
+.ki-coil { animation: ki-coil 11s ease-in-out infinite; }
 .ki-hue { animation: ki-hue 10s linear infinite; }
 .ki-scan { animation: ki-scan 4.6s linear infinite; }
 .ki-sweep { animation: ki-sweep 7.5s linear infinite; }
 .ki-dash { animation: ki-dash 3.2s linear infinite; }
+.ki-dash2 { animation: ki-dash2 2.2s linear infinite; }
 .ki-twinkle { animation: ki-twinkle 2.8s ease-in-out infinite; }
-.ki-drift { animation: ki-drift 9s ease-in-out infinite; }
-.ki-crown { animation: ki-crown 2.4s ease-in-out infinite; }
-.ki-sigil { animation: ki-sigil 3.8s ease-in-out infinite; }
-.ki-sail { transform-origin: 6% 50%; animation: ki-sway 6s ease-in-out infinite; }
+.ki-breathe { animation: ki-breathe 7.5s ease-in-out infinite; }
+.ki-petal { animation: ki-petal 6.5s ease-in-out infinite; }
+.ki-fall { animation: ki-fall 6s linear infinite; }
 .ki-rain { animation: ki-rain 1.8s linear infinite; }
-.ki-react { filter: brightness(calc(1 + var(--cp-surge, 0) * 0.9)) saturate(calc(1 + var(--cp-surge, 0) * 0.38)); }
+.ki-sigil { animation: ki-sigil 3.8s ease-in-out infinite; }
+.ki-crown { animation: ki-crown 2.4s ease-in-out infinite; }
+.ki-sail { transform-origin: 6% 50%; animation: ki-sway 6s ease-in-out infinite; }
+.ki-react { filter: brightness(calc(1 + var(--cp-surge, 0) * 1.05)) saturate(calc(1 + var(--cp-surge, 0) * 0.45)); }
+.ki-zoom { transform: scale(calc(1 + var(--cp-surge, 0) * 0.045)); }
 @media (prefers-reduced-motion: reduce) { .rf-a-spin, [class*="ki-"] { animation: none !important; } }
 `;
 
@@ -212,7 +219,7 @@ function KiIris({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; lev
     const a = (i / 18) * Math.PI * 2;
     const [x1, y1] = polar(44.4, a);
     const [x2, y2] = polar(48.6, a + 0.26);
-    return <line key={i} x1={x1.toFixed(2)} y1={y1.toFixed(2)} x2={x2.toFixed(2)} y2={y2.toFixed(2)} stroke={`rgba(${i % 3 === 0 ? c3 : c1},0.62)`} strokeWidth="0.4" strokeLinecap="round" />;
+    return <line key={i} x1={x1.toFixed(2)} y1={y1.toFixed(2)} x2={x2.toFixed(2)} y2={y2.toFixed(2)} stroke={`rgba(${i % 3 === 0 ? c3 : c1},0.66)`} strokeWidth="0.42" strokeLinecap="round" />;
   });
   return (
     <div aria-hidden="true" className="pointer-events-none absolute inset-[-13%] h-[126%] w-[126%]">
@@ -275,149 +282,267 @@ function KiKanjiRing({ c1, c2, c3, count, pad, seconds, reverse, gold, compact }
   );
 }
 
-/** Skyline megacity: gedung berjendela neon, menara lattice, jalur cahaya shinkansen. */
-function KiSkyline({ c1, c2, c3, level, trails }: { c1: string; c2: string; c3: string; level: 1 | 2; trails: 0 | 1 | 2 }) {
-  const buildings = Array.from({ length: level >= 2 ? 16 : 10 }, (_, i) => {
-    const w = 4.6 + hsh(i + 1) * 3.2;
-    const x = i * 6.6 - 3 + hsh(i + 2) * 1.6;
-    const h = 8 + hsh(i + 5) * (level >= 2 ? 17 : 12);
-    const base = 40;
-    const top = base - h;
-    const cols = Math.max(2, Math.round(w / 1.6));
-    const rows = Math.max(2, Math.round(h / 2.2));
-    const wins: ReactNode[] = [];
-    for (let r = 0; r < rows; r++) {
-      for (let cc = 0; cc < cols; cc++) {
-        const hv = hsh(i * 31 + r * 7 + cc * 13);
-        if (hv < 0.42) continue;
-        const col = hv > 0.9 ? c2 : hv > 0.72 ? c3 : c1;
-        wins.push(<rect key={`${r}-${cc}`} x={(x + 0.7 + cc * ((w - 1.4) / Math.max(cols - 1, 1))).toFixed(2)} y={(top + 1.6 + r * ((h - 2.6) / rows)).toFixed(2)} width="0.62" height="0.8" fill={`rgb(${col})`} opacity={0.35 + hsh(i + r + cc) * 0.55} />);
-      }
-    }
-    return (
-      <g key={i}>
-        <rect x={x.toFixed(2)} y={top.toFixed(2)} width={w.toFixed(2)} height={h.toFixed(2)} fill="#04070f" fillOpacity="0.92" stroke={`rgba(${c2},0.32)`} strokeWidth="0.14" />
-        <rect x={x.toFixed(2)} y={top.toFixed(2)} width={w.toFixed(2)} height="0.42" fill={`rgb(${c1})`} opacity="0.7" />
-        {hsh(i + 9) > 0.55 && (
-          <>
-            <line x1={(x + w / 2).toFixed(2)} y1={top.toFixed(2)} x2={(x + w / 2).toFixed(2)} y2={(top - 3.2 - hsh(i + 3) * 3).toFixed(2)} stroke={`rgba(${c3},0.7)`} strokeWidth="0.24" />
-            <circle cx={(x + w / 2).toFixed(2)} cy={(top - 3.4 - hsh(i + 3) * 3).toFixed(2)} r="0.44" fill={`rgb(${c3})`} className="ki-blink" style={{ animationDelay: `${(hsh(i) * 2).toFixed(2)}s` }} />
-          </>
-        )}
-        <rect x={(x + w * 0.15).toFixed(2)} y={(top + h * 0.32).toFixed(2)} width={(w * 0.7).toFixed(2)} height="0.26" fill={`rgb(${c2})`} opacity="0.55" />
-        {wins}
-      </g>
-    );
-  });
-  // Menara lattice kiri (ikon kota)
-  const tx = 12;
-  const tower = (
-    <g style={{ filter: `drop-shadow(0 0 2px rgba(${c3},0.7))` }}>
-      <path d={Array.from({ length: 9 }, (_, i) => {
-        const y1 = 39 - i * 3.1;
-        const y2 = y1 - 3.1;
-        const w1 = 5.6 - i * 0.58;
-        const w2 = 5.6 - (i + 1) * 0.58;
-        return `M${tx - w1} ${y1} L${tx - w2} ${y2} L${tx + w2} ${y2} L${tx + w1} ${y1} Z M${tx - w1} ${y1} L${tx + w2} ${y2} M${tx + w1} ${y1} L${tx - w2} ${y2}`;
-      }).join(" ")} fill="none" stroke={`rgb(${c3})`} strokeWidth="0.32" opacity="0.86" />
-      <line x1={tx} y1="39" x2={tx} y2="2.6" stroke={`rgb(${c3})`} strokeWidth="0.34" opacity="0.8" />
-      <circle cx={tx} cy="2.6" r="0.62" fill={`rgb(${c3})`} className="ki-blink" />
-    </g>
-  );
-  const tx2 = 86;
-  const tower2 = (
-    <g style={{ filter: `drop-shadow(0 0 2px rgba(${c2},0.65))`, opacity: 0.85 }} transform={`translate(${tx2} 0)`}>
-      <path d={Array.from({ length: 7 }, (_, i) => {
-        const y1 = 39 - i * 3.3;
-        const y2 = y1 - 3.3;
-        const w1 = 3.8 - i * 0.5;
-        const w2 = 3.8 - (i + 1) * 0.5;
-        return `M${-w1} ${y1} L${-w2} ${y2} L${w2} ${y2} L${w1} ${y1} Z M${-w1} ${y1} L${w2} ${y2} M${w1} ${y1} L${-w2} ${y2}`;
-      }).join(" ")} fill="none" stroke={`rgb(${c2})`} strokeWidth="0.32" opacity="0.85" />
-      <line x1="0" y1="39" x2="0" y2="9" stroke={`rgb(${c2})`} strokeWidth="0.3" />
-      <circle cx="0" cy="9" r="0.55" fill={`rgb(${c3})`} className="ki-blink" style={{ animationDelay: "0.7s" }} />
-    </g>
-  );
-  const trailLines = [
-    { y: 30.5, col: c1, dur: "3.4s", dash: "14 86", delay: "0s" },
-    { y: 33.2, col: c3, dur: "4.6s", dash: "22 120", delay: "-1.3s" },
-    { y: 36.4, col: c2, dur: "3.9s", dash: "10 74", delay: "-2.2s" },
-  ].slice(0, trails === 2 ? 3 : 2);
+/** Halo sinar surgawi: berkas cahaya radial yang berputar & bernapas di belakang bingkai. */
+function KiRays({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; level: 1 | 2 }) {
+  if (level <= 0) return null;
+  const mask = "radial-gradient(circle, transparent 45%, #000 54%, rgba(0,0,0,0.65) 76%, transparent 97%)";
   return (
-    <div aria-hidden="true" className="ki-react pointer-events-none absolute" style={{ left: "-16%", right: "-16%", bottom: "-6%", height: "46%" }}>
-      <svg viewBox="0 0 100 40" preserveAspectRatio="none" className="h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 4px rgba(${c1},0.28))` }}>
-        <g opacity={level >= 2 ? 1 : 0.84}>{buildings}</g>
-        {tower}
-        {tower2}
-        {/* elevated maglev line */}
-        <path d="M0 31 Q50 26 100 31" fill="none" stroke={`rgba(${c1},0.4)`} strokeWidth="0.34" />
-        <path d="M0 32.4 Q50 27.4 100 32.4" fill="none" stroke={`rgba(${c3},0.35)`} strokeWidth="0.22" strokeDasharray="2 3" />
-        {trailLines.map((t, i) => (
-          <line key={i} x1="0" y1={t.y} x2="100" y2={t.y} stroke={`rgb(${t.col})`} strokeWidth="0.6" strokeLinecap="round" strokeDasharray={t.dash} className="ki-dash" style={{ animationDuration: t.dur, animationDelay: t.delay, filter: `drop-shadow(0 0 2px rgb(${t.col}))` }} />
-        ))}
-      </svg>
+    <div aria-hidden="true" className="pointer-events-none absolute" style={{ inset: "-42%", mixBlendMode: "screen" }}>
+      <div
+        className="ki-spin ki-react absolute inset-0"
+        style={{
+          animationDuration: "48s",
+          background: `repeating-conic-gradient(from 0deg, rgba(${c3},0.2) 0deg 1.5deg, transparent 1.8deg 10deg, rgba(${c1},0.16) 11.5deg 12.8deg, transparent 13.2deg 22deg)`,
+          WebkitMaskImage: mask,
+          maskImage: mask,
+          filter: "blur(0.4px)",
+          opacity: 0.95,
+        }}
+      />
+      {level >= 2 && (
+        <div
+          className="ki-spin ki-rev ki-react absolute inset-0"
+          style={{
+            animationDuration: "74s",
+            background: `repeating-conic-gradient(from 8deg, rgba(${c2},0.18) 0deg 1deg, transparent 1.3deg 8deg, rgba(${c3},0.16) 9deg 10deg, transparent 10.4deg 18deg)`,
+            WebkitMaskImage: mask,
+            maskImage: mask,
+            filter: "blur(0.5px)",
+            opacity: 0.85,
+          }}
+        />
+      )}
     </div>
   );
 }
 
-/** Spotlight panggung megah bervolume: kipas berkas cahaya yang bergoyang. */
-function KiBeams({ c1, c2, c3, count }: { c1: string; c2: string; c3: string; count: number }) {
-  if (count <= 0) return null;
-  const angles = count <= 2 ? [-54, 54] : count <= 4 ? [-72, -25, 25, 72] : [-80, -50, -18, 18, 50, 80];
+/** Mandala krisan emas (kiku): 3 lapis kelopak berurat sirkuit yang mekar & berputar. */
+function KiKiku({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; level: 1 | 2 }) {
+  const uid = useId().replace(/:/g, "");
+  const petal = "M0 -29.5 C5.2 -34 6 -43 0 -48.5 C-6 -43 -5.2 -34 0 -29.5 Z";
+  const petalMid = "M0 -28.5 C4.4 -32 5 -40 0 -44.5 C-5 -40 -4.4 -32 0 -28.5 Z";
+  const vein = (y0: number, y1: number, col: string) => (
+    <>
+      <path d={`M0 ${y0} L0 ${y1}`} stroke={col} strokeWidth="0.45" opacity="0.85" />
+      <path d={`M0 ${(y0 + y1) / 2} L3.2 ${(y0 + y1) / 2 - 3.4} M0 ${(y0 + y1) / 2} L-3.2 ${(y0 + y1) / 2 - 3.4}`} stroke={col} strokeWidth="0.3" opacity="0.7" />
+    </>
+  );
+  const outer = Array.from({ length: 16 }, (_, i) => i * 22.5);
+  const mid = Array.from({ length: 16 }, (_, i) => i * 22.5 + 11.25);
+  const inner = Array.from({ length: 8 }, (_, i) => i * 45 + 22.5);
   return (
-    <div aria-hidden="true" className="ki-react pointer-events-none absolute inset-0" style={{ mixBlendMode: "screen" }}>
-      {angles.map((deg, i) => {
+    <div aria-hidden="true" className="pointer-events-none absolute" style={{ inset: "-40%" }}>
+      <div className="ki-breathe ki-react absolute inset-0" style={{ animationDuration: "7.5s" }}>
+        <svg viewBox="0 0 100 100" className="h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 3px rgba(${c3},0.5))` }}>
+          <defs>
+            <linearGradient id={`kg-${uid}-a`} x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stopColor={`rgb(${c2})`} stopOpacity="0.15" />
+              <stop offset="0.55" stopColor={`rgb(${c3})`} stopOpacity="0.55" />
+              <stop offset="1" stopColor="#fff6d8" stopOpacity="0.85" />
+            </linearGradient>
+            <linearGradient id={`kg-${uid}-b`} x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stopColor={`rgb(${c1})`} stopOpacity="0.12" />
+              <stop offset="0.6" stopColor={`rgb(${c2})`} stopOpacity="0.5" />
+              <stop offset="1" stopColor={`rgb(${c3})`} stopOpacity="0.85" />
+            </linearGradient>
+          </defs>
+          {/* Lapis luar: 16 kelopak emas */}
+          <g className="ki-spin" style={{ animationDuration: "120s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
+            {outer.map((deg) => (
+              <g key={deg} transform={`translate(50 50) rotate(${deg})`}>
+                <path d={petal} fill={`url(#kg-${uid}-a)`} stroke={`rgb(${c3})`} strokeWidth="0.5" style={{ filter: `drop-shadow(0 0 1.2px rgba(${c3},0.7))` }} />
+                <path d={petal} fill="none" stroke="#fff6da" strokeWidth="0.18" opacity="0.6" />
+                {vein(-30, -47, `rgb(${c1})`)}
+              </g>
+            ))}
+            <circle cx="50" cy="50" r="48.6" fill="none" stroke={`rgba(${c3},0.42)`} strokeWidth="0.35" strokeDasharray="1.5 3.5" />
+          </g>
+          {level >= 2 && (
+            <>
+              {/* Lapis tengah: 16 kelopak neon, putar balik */}
+              <g className="ki-spin ki-rev" style={{ animationDuration: "86s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
+                {mid.map((deg) => (
+                  <g key={deg} transform={`translate(50 50) rotate(${deg})`}>
+                    <path d={petalMid} fill={`url(#kg-${uid}-b)`} stroke={`rgb(${c1})`} strokeWidth="0.45" style={{ filter: `drop-shadow(0 0 1.4px rgba(${c1},0.75))` }} />
+                    {vein(-29, -43, `rgb(${c3})`)}
+                  </g>
+                ))}
+                <circle cx="50" cy="50" r="45.2" fill="none" stroke={`rgba(${c1},0.4)`} strokeWidth="0.35" />
+              </g>
+              {/* Lapis dalam: 8 kelopak emas kecil */}
+              <g className="ki-spin" style={{ animationDuration: "58s", transformOrigin: "50px 50px", transformBox: "view-box" }}>
+                {inner.map((deg) => (
+                  <g key={deg} transform={`translate(50 50) rotate(${deg})`}>
+                    <path d="M0 -27.5 C4 -31 4.6 -36 0 -39.5 C-4.6 -36 -4 -31 0 -27.5 Z" fill={`url(#kg-${uid}-a)`} stroke={`rgb(${c3})`} strokeWidth="0.45" />
+                    <path d="M0 -28.5 L0 -38" stroke="#fff8e2" strokeWidth="0.35" opacity="0.8" />
+                  </g>
+                ))}
+              </g>
+            </>
+          )}
+        </svg>
+      </div>
+    </div>
+  );
+}
+
+function smoothPath(pts: [number, number][]) {
+  if (pts.length < 2) return "";
+  let d = `M ${pts[0][0].toFixed(2)} ${pts[0][1].toFixed(2)}`;
+  for (let i = 1; i < pts.length - 1; i++) {
+    const mx = (pts[i][0] + pts[i + 1][0]) / 2;
+    const my = (pts[i][1] + pts[i + 1][1]) / 2;
+    d += ` Q ${pts[i][0].toFixed(2)} ${pts[i][1].toFixed(2)} ${mx.toFixed(2)} ${my.toFixed(2)}`;
+  }
+  const l = pts[pts.length - 1];
+  d += ` L ${l[0].toFixed(2)} ${l[1].toFixed(2)}`;
+  return d;
+}
+
+function dragonPts(startDeg: number, spanDeg: number, dir: number, rBase: number, amp: number) {
+  const pts: [number, number][] = [];
+  const N = 30;
+  for (let i = 0; i <= N; i++) {
+    const u = i / N;
+    const a = ((startDeg + dir * spanDeg * u) * Math.PI) / 180;
+    const R = rBase + amp * Math.sin(u * Math.PI * 2.3 + 0.5) * (1 - 0.2 * u) + 2.2 * Math.exp(-u * 4);
+    pts.push([50 + Math.cos(a) * R, 50 + Math.sin(a) * R]);
+  }
+  return pts;
+}
+
+/** Ryujin (DOM): naga holo sirkuit melingkar — badan bertingkat, sirip, tanduk, kumis, mata menyala. */
+function KiDragon({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; level: 1 | 2 | 3 }) {
+  const uid = useId().replace(/:/g, "");
+  if (level <= 0) return null;
+  const configs =
+    level === 3
+      ? [
+          { start: 52, span: 172, dir: 1, rBase: 39.5, amp: 2.2, seed: 1 },
+          { start: 128, span: 172, dir: -1, rBase: 38.5, amp: 2.0, seed: 2 },
+        ]
+      : [{ start: 46, span: 208, dir: 1, rBase: 39.5, amp: 2.4, seed: 1 }];
+  return (
+    <div aria-hidden="true" className="pointer-events-none absolute" style={{ inset: "-34%" }}>
+      <div className="ki-coil ki-react absolute inset-0" style={{ animationDuration: level === 3 ? "9s" : "12s" }}>
+        <svg viewBox="0 0 100 100" className="h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 3px rgba(${c1},0.55))` }}>
+          <defs>
+            <linearGradient id={`dg-${uid}`} x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stopColor={`rgb(${c2})`} />
+              <stop offset="0.5" stopColor={`rgb(${c1})`} />
+              <stop offset="1" stopColor={`rgb(${c3})`} />
+            </linearGradient>
+          </defs>
+          {configs.map((cfg) => {
+            const pts = dragonPts(cfg.start, cfg.span, cfg.dir, cfg.rBase, cfg.amp);
+            const body = smoothPath(pts);
+            const segA = smoothPath(pts.slice(0, 12));
+            const segB = smoothPath(pts.slice(10, 22));
+            const segC = smoothPath(pts.slice(20));
+            const head = pts[0];
+            const nxt = pts[1];
+            const headDeg = (Math.atan2(head[1] - nxt[1], head[0] - nxt[0]) * 180) / Math.PI;
+            const fins = pts
+              .map((p, i) => {
+                if (i < 2 || i > pts.length - 3 || i % 2 !== 0) return null;
+                const prev = pts[i - 1];
+                const next = pts[i + 1];
+                const tx = next[0] - prev[0];
+                const ty = next[1] - prev[1];
+                const tl = Math.hypot(tx, ty) || 1;
+                const ux = tx / tl;
+                const uy = ty / tl;
+                const ox = (p[0] - 50) / 50;
+                const oy = (p[1] - 50) / 50;
+                const ol = Math.hypot(ox, oy) || 1;
+                const len = 2.2 + 1.4 * hsh(i + cfg.start);
+                const x1 = p[0] - ux * 1.25;
+                const y1 = p[1] - uy * 1.25;
+                const x2 = p[0] + ux * 1.25;
+                const y2 = p[1] + uy * 1.25;
+                const x3 = p[0] + (ox / ol) * len;
+                const y3 = p[1] + (oy / ol) * len;
+                return <polygon key={`${cfg.seed}-${i}`} points={`${x1.toFixed(2)},${y1.toFixed(2)} ${x2.toFixed(2)},${y2.toFixed(2)} ${x3.toFixed(2)},${y3.toFixed(2)}`} fill={`rgba(${c3},0.32)`} stroke={`rgb(${c3})`} strokeWidth="0.28" />;
+              })
+              .filter(Boolean);
+            return (
+              <g key={cfg.seed}>
+                {fins}
+                <path d={body} fill="none" stroke="#04070f" strokeWidth="5.6" strokeLinecap="round" opacity="0.88" />
+                <path d={segA} fill="none" stroke={`url(#dg-${uid})`} strokeWidth="3.2" strokeLinecap="round" />
+                <path d={segB} fill="none" stroke={`url(#dg-${uid})`} strokeWidth="2.2" strokeLinecap="round" />
+                <path d={segC} fill="none" stroke={`rgb(${c2})`} strokeWidth="1.25" strokeLinecap="round" />
+                <path d={segA} fill="none" stroke="#fff8e0" strokeWidth="0.4" opacity="0.7" strokeDasharray="1.2 2" />
+                <path d={body} fill="none" stroke={`rgb(${c3})`} strokeWidth="0.75" strokeDasharray="1.4 2.4" className="ki-dash2" />
+                {/* Kepala naga */}
+                <g transform={`translate(${head[0].toFixed(2)} ${head[1].toFixed(2)}) rotate(${headDeg.toFixed(1)})`} style={{ filter: `drop-shadow(0 0 2px rgb(${c1}))` }}>
+                  {/* tanduk bercabang */}
+                  <path d="M-2.4 -2.6 C-4.6 -5.4 -7.2 -6.2 -9.6 -7 M-5.4 -5.6 C-5.8 -7.2 -6.6 -8.2 -7.6 -9" fill="none" stroke={`rgb(${c3})`} strokeWidth="0.7" strokeLinecap="round" />
+                  <path d="M-2.4 2.6 C-4.6 5.4 -7.2 6.2 -9.6 7 M-5.4 5.6 C-5.8 7.2 -6.6 8.2 -7.6 9" fill="none" stroke={`rgb(${c3})`} strokeWidth="0.7" strokeLinecap="round" />
+                  {/* kumis panjang */}
+                  <path d="M5.4 -1.3 C10.4 -4 13.4 -1.4 17.8 -3.2" fill="none" stroke={`rgb(${c3})`} strokeWidth="0.55" strokeLinecap="round" className="ki-pulse" />
+                  <path d="M5.4 1.3 C10.4 4 13.4 1.4 17.8 3.2" fill="none" stroke={`rgb(${c3})`} strokeWidth="0.55" strokeLinecap="round" className="ki-pulse" />
+                  {/* kepala */}
+                  <path d="M-4.2 -3.3 C-1 -4.8 3.6 -3.9 7.4 0 C3.6 3.9 -1 4.8 -4.2 3.3 C-2.2 1.5 -2.2 -1.5 -4.2 -3.3 Z" fill="#050812" stroke={`rgb(${c2})`} strokeWidth="0.75" />
+                  <path d="M-2.8 -2.3 C0 -3.3 2.8 -2.2 5.2 -0.4" fill="none" stroke={`rgba(${c1},0.8)`} strokeWidth="0.4" />
+                  {/* mata & rahang menyala */}
+                  <circle cx="2.2" cy="-1.8" r="1.05" fill={`rgb(${c3})`} className="ki-flick" style={{ filter: `drop-shadow(0 0 1.8px rgb(${c3}))` }} />
+                  <circle cx="2.2" cy="-1.8" r="0.42" fill="#fff" />
+                  <ellipse cx="6.7" cy="0" rx="2" ry="1.35" fill={`rgb(${c3})`} className="ki-pulse" opacity="0.9" />
+                  <circle cx="4.2" cy="1.8" r="0.55" fill={`rgb(${c1})`} />
+                </g>
+              </g>
+            );
+          })}
+        </svg>
+      </div>
+    </div>
+  );
+}
+
+/** Magatama holo (permata koma) yang mengorbit bingkai. */
+function KiMagatama({ c1, c2, c3, count }: { c1: string; c2: string; c3: string; count: number }) {
+  if (count <= 0) return null;
+  return (
+    <div aria-hidden="true" className="ki-react pointer-events-none absolute inset-[-12%]">
+      {Array.from({ length: count }, (_, i) => {
+        const dur = 9 + (i % 3) * 2.6 + i * 0.9;
+        const rev = i % 2 === 1;
         const col = i % 3 === 0 ? c3 : i % 3 === 1 ? c1 : c2;
         return (
-          <span
-            key={i}
-            className="ki-beam absolute"
-            style={{
-              left: "50%",
-              bottom: "48%",
-              width: "15%",
-              height: "88%",
-              marginLeft: "-7.5%",
-              ["--a" as string]: `${deg}deg`,
-              animationDelay: `${-(i * 1.37) % 5}s`,
-              animationDuration: `${4.6 + (i % 3) * 0.9}s`,
-              background: `linear-gradient(to top, rgba(${col},0.34) 0%, rgba(${col},0.16) 38%, rgba(${col},0.04) 72%, transparent 100%)`,
-              clipPath: "polygon(40% 100%, 60% 100%, 100% 0%, 0% 0%)",
-              opacity: 0.72,
-              filter: `blur(0.6px) drop-shadow(0 0 4px rgba(${col},0.55))`,
-            }}
-          />
+          <span key={i} className={"ki-spin absolute inset-0" + (rev ? " ki-rev" : "")} style={{ animationDuration: `${dur.toFixed(1)}s`, animationDelay: `${-((i * 1.7) % dur).toFixed(2)}s` }}>
+            <svg viewBox="0 0 24 24" className="absolute" style={{ left: "50%", top: "1.5%", width: "6.2%", height: "6.2%", transform: "translate(-50%,-50%)", filter: `drop-shadow(0 0 3px rgb(${col}))` }}>
+              <path d="M16 5 C10 3 5 8 7 14 C9 19 16 18 17 13 C17.5 10.2 15.4 8.6 13.4 9.6 C14.4 12 12.4 14 10.4 12.8 C12.2 11 14.6 9.4 16 5 Z" fill={`rgba(${col},0.55)`} stroke="#fff4d6" strokeWidth="0.6" />
+              <circle cx="12" cy="12" r="3.4" fill="none" stroke={`rgba(${col},0.6)`} strokeWidth="0.6" strokeDasharray="1 1.6" />
+            </svg>
+          </span>
         );
       })}
     </div>
   );
 }
 
-/** Drone pengintai melayang dengan sorot pemindai. */
-function KiDrone({ c1, c2, c3 }: { c1: string; c2: string; c3: string }) {
+/** Kelopak sakura holo yang melayang mengorbit bingkai. */
+function KiPetals({ c1, c2, c3, count, seed }: { c1: string; c2: string; c3: string; count: number; seed: number }) {
+  if (count <= 0) return null;
+  const items = Array.from({ length: count }, (_, i) => {
+    const a = (i / count) * Math.PI * 2 + seed * 0.37;
+    const [x, y] = polar(52 + (i % 3) * 3.2, a);
+    const col = i % 3 === 0 ? c3 : i % 2 === 0 ? c1 : c2;
+    const rot = 8 + ((i * 37 + seed * 13) % 60);
+    const s = 0.72 + ((i * 19) % 5) * 0.08;
+    return (
+      <span key={i} className="ki-petal absolute" style={{ left: `${x}%`, top: `${y}%`, width: `${5.4 * s}%`, height: `${8.2 * s}%`, animationDelay: `${-((i * 0.77) % 6.5).toFixed(2)}s`, ["--r" as string]: `${rot}deg` }}>
+        <svg viewBox="0 0 16 24" className="h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 2px rgb(${col}))` }}>
+          <path d="M8 1 C2.5 6.5 1.7 14.5 4.5 21.2 L8 18.6 L11.5 21.2 C14.3 14.5 13.5 6.5 8 1 Z" fill={`rgba(${col},0.34)`} stroke={`rgb(${col})`} strokeWidth="1" />
+          <path d="M8 4 L8 17 M8 9 L5 7.2 M8 9 L11 7.2" fill="none" stroke="rgba(255,248,220,0.8)" strokeWidth="0.55" />
+        </svg>
+      </span>
+    );
+  });
   return (
-    <div aria-hidden="true" className="ki-float ki-react pointer-events-none absolute" style={{ right: "-13%", top: "-13%", width: "23%", height: "36%" }}>
-      <svg viewBox="0 0 70 100" className="h-full w-full overflow-visible">
-        <polygon points="26,44 44,44 52,92 18,92" fill={`rgba(${c1},0.16)`} />
-        <polygon points="31,46 39,46 42,90 28,90" fill={`rgba(${c3},0.1)`} />
-        <line x1="35" y1="46" x2="35" y2="90" stroke={`rgba(${c3},0.7)`} strokeWidth="0.6" strokeDasharray="1.4 2.6" className="ki-pulse" />
-        <ellipse cx="35" cy="22" rx="25" ry="8" fill="none" stroke={`rgba(${c2},0.65)`} strokeWidth="0.8" strokeDasharray="5 3" className="ki-pulse" />
-        {/* bodi drone */}
-        <g className="ki-flick" style={{ filter: `drop-shadow(0 0 4px rgba(${c1},0.9))` }}>
-          <polygon points="35,4 47,15 49,32 35,44 21,32 23,15" fill="#040812" stroke={`rgb(${c1})`} strokeWidth="1.3" />
-          <polygon points="35,10 42,18 43,30 35,37 27,30 28,18" fill={`rgba(${c2},0.14)`} stroke={`rgb(${c2})`} strokeWidth="0.6" />
-          <circle cx="35" cy="24" r="5.6" fill="#02040a" stroke={`rgb(${c3})`} strokeWidth="0.9" />
-          <circle cx="35" cy="24" r="3.2" fill={`rgb(${c1})`} opacity="0.9" />
-          <circle cx="35" cy="24" r="1.5" fill="#fff" />
-          <line x1="35" y1="4" x2="35" y2="1" stroke={`rgb(${c3})`} strokeWidth="0.8" />
-          <circle cx="35" cy="1" r="1" fill={`rgb(${c3})`} className="ki-blink" />
-          <rect x="14" y="19" width="7" height="4" rx="1" fill={`rgba(${c2},0.75)`} stroke={`rgb(${c1})`} strokeWidth="0.5" />
-          <rect x="49" y="19" width="7" height="4" rx="1" fill={`rgba(${c2},0.75)`} stroke={`rgb(${c1})`} strokeWidth="0.5" />
-          <rect x="13" y="34" width="6" height="9" rx="1.2" fill={`rgba(${c2},0.35)`} stroke={`rgb(${c1})`} strokeWidth="0.5" />
-          <rect x="51" y="34" width="6" height="9" rx="1.2" fill={`rgba(${c2},0.35)`} stroke={`rgb(${c1})`} strokeWidth="0.5" />
-        </g>
-        <text x="35" y="52" textAnchor="middle" fontSize="4" fontWeight="700" letterSpacing="0.8" fill={`rgb(${c3})`} fontFamily={MONO} opacity="0.9">KRM-07</text>
-      </svg>
+    <div aria-hidden="true" className="ki-react pointer-events-none absolute inset-[-12%]">
+      {items}
     </div>
   );
 }
@@ -442,7 +567,7 @@ function KiCrest({ symbol, c1, c2, c3 }: { symbol: string; c1: string; c2: strin
   );
 }
 
-/** Kurung sudut HUD + label koordinat Tokyo (epic+). */
+/** Kurung sudut HUD + label koordinat Ryujin (epic+). */
 function KiTelemetry({ c1, c2, c3, name, tag, tierIndex }: { c1: string; c2: string; c3: string; name: string; tag: string; tierIndex: number }) {
   const corners: { pos: CSSProperties; edges: CSSProperties; color: string }[] = [
     { pos: { left: "-14%", top: "-13%" }, edges: { borderLeftWidth: 2, borderTopWidth: 2 }, color: c3 },
@@ -457,8 +582,8 @@ function KiTelemetry({ c1, c2, c3, name, tag, tierIndex }: { c1: string; c2: str
       {corners.map((c, i) => (
         <span key={i} className="absolute" style={{ width: "9%", height: "9%", borderStyle: "solid", borderColor: `rgb(${c.color})`, opacity: 0.85, filter: `drop-shadow(0 0 3px rgb(${c.color}))`, ...c.pos, ...c.edges }} />
       ))}
-      <span className="absolute select-none font-bold" style={{ left: "-15%", top: "-8.2%", fontSize: "clamp(4.5px, 5.5%, 8px)", letterSpacing: "0.12em", color: `rgb(${c1})`, fontFamily: MONO, textShadow: `0 0 5px rgb(${c1})`, whiteSpace: "nowrap" }}>
-        {`${code} // 東京 ${clock}`}
+      <span className="absolute select-none font-bold" style={{ left: "-15%", top: "-8.2%", fontSize: "clamp(4.5px, 5.2%, 8px)", letterSpacing: "0.1em", color: `rgb(${c1})`, fontFamily: MONO, textShadow: `0 0 5px rgb(${c1})`, whiteSpace: "nowrap" }}>
+        {`${code} // 龍神 RYUJIN ${clock}`}
       </span>
       <span className="absolute select-none font-bold" style={{ right: "-16%", bottom: "-8.5%", fontSize: "clamp(5px, 6%, 8px)", letterSpacing: "0.12em", color: `rgb(${c3})`, fontFamily: MONO, textShadow: `0 0 5px rgb(${c3})`, whiteSpace: "nowrap" }}>
         {`${name.toUpperCase()} // ${tag || "煌"}`}
@@ -481,10 +606,10 @@ function KiVertical({ c1, c2, c3, compact }: { c1: string; c2: string; c3: strin
   return (
     <>
       <span aria-hidden="true" className="ki-flick pointer-events-none absolute select-none" style={{ ...styleBase, left: "-18%", top: "20%", color: `rgb(${c1})`, textShadow: `0 0 7px rgb(${c1}), 0 0 2px #fff` }}>
-        電脳都市
+        龍神降臨
       </span>
       <span aria-hidden="true" className="ki-flick pointer-events-none absolute select-none" style={{ ...styleBase, right: "-18%", bottom: "19%", color: `rgb(${c3})`, textShadow: `0 0 7px rgb(${c3}), 0 0 2px #fff`, animationDelay: "1.3s" }}>
-        不夜城
+        金碧輝煌
       </span>
       <span aria-hidden="true" className="pointer-events-none absolute select-none" style={{ ...styleBase, right: "-12.5%", top: "52%", fontSize: compact ? "4px" : "6px", color: `rgb(${c2})`, opacity: 0.75 }}>
         煌
@@ -518,27 +643,24 @@ function KiKintsugi({ c3, c2 }: { c3: string; c2: string }) {
   );
 }
 
-/** Sayap sirkuit emas (legendary): bilah PCB bercahaya yang mengepak pelan. */
+/** Sayap sirkuit emas / kabuto mecha (legendary): bilah PCB bercahaya yang mengepak pelan. */
 function KiFinPair({ c1, c2, c3, level, lower }: { c1: string; c2: string; c3: string; level: 1 | 2 | 3; lower?: boolean }) {
   const width = lower ? 34 : level === 1 ? 38 : level === 2 ? 50 : 58;
   const height = lower ? 26 : level === 1 ? 34 : 48;
   const top = lower ? "58%" : level === 1 ? "34%" : "24%";
+  const gid = `kf-${level}-${lower ? "b" : "t"}-${c1.replace(/[^0-9]/g, "")}`;
   const wing = (
     <svg viewBox="0 0 120 100" preserveAspectRatio="none" className="ki-sail ki-react absolute inset-0 h-full w-full overflow-visible" style={{ filter: `drop-shadow(0 0 3px rgba(${c1},0.5))` }}>
       <defs>
-        <linearGradient id={`kf-${level}-${lower ? "b" : "t"}-${c1.replace(/[^0-9]/g, "")}`} x1="0" x2="1" y1="0" y2="0">
+        <linearGradient id={gid} x1="0" x2="1" y1="0" y2="0">
           <stop offset="0" stopColor="#050914" stopOpacity="0.95" />
           <stop offset="0.6" stopColor="#060a18" stopOpacity="0.86" />
           <stop offset="1" stopColor={`rgb(${c2})`} stopOpacity="0.35" />
         </linearGradient>
       </defs>
-      {/* bilah utama */}
-      <polygon points="6,44 62,16 116,22 118,27 66,24 8,54" fill={`url(#kf-${level}-${lower ? "b" : "t"}-${c1.replace(/[^0-9]/g, "")})`} stroke={`rgb(${c2})`} strokeWidth="0.9" strokeLinejoin="miter" />
-      {/* bilah tengah */}
+      <polygon points="6,44 62,16 116,22 118,27 66,24 8,54" fill={`url(#${gid})`} stroke={`rgb(${c2})`} strokeWidth="0.9" strokeLinejoin="miter" />
       <polygon points="8,50 82,38 120,50 118,56 84,46 10,58" fill="#050a16" fillOpacity="0.9" stroke={`rgb(${c1})`} strokeWidth="0.75" />
-      {/* bilah bawah */}
       <polygon points="10,57 60,68 102,86 100,90 58,73 12,63" fill="#040812" fillOpacity="0.88" stroke={`rgb(${c3})`} strokeWidth="0.7" />
-      {/* jalur sirkuit emas */}
       <polyline points="8,47 36,31 56,31 61,23 98,25 104,22 114,24" fill="none" stroke={`rgb(${c3})`} strokeWidth="0.8" strokeLinecap="square" style={{ filter: `drop-shadow(0 0 2px rgb(${c3}))` }} />
       <polyline points="12,53 44,46 68,47 74,42 96,43" fill="none" stroke={`rgb(${c3})`} strokeWidth="0.55" strokeDasharray="2 1.6" />
       <polyline points="14,60 38,66 54,75 78,84" fill="none" stroke={`rgba(${c2},0.9)`} strokeWidth="0.55" />
@@ -597,7 +719,6 @@ function KiCrown({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; le
           <path d="M8 44 Q70 8 132 44" fill="none" stroke={`rgba(${c2},0.75)`} strokeWidth="0.7" strokeDasharray="4 3" />
           {level >= 2 && <path d="M2 40 Q70 -2 138 40" fill="none" stroke={`rgba(${c1},0.55)`} strokeWidth="0.55" />}
         </g>
-        {/* permata tengah */}
         <g className="ki-flick" style={{ filter: `drop-shadow(0 0 4px rgb(${c3}))` }}>
           <polygon points="70,3 75,10 70,17 65,10" fill={`rgb(${c3})`} stroke="#fff8e0" strokeWidth="0.4" />
           <circle cx="70" cy="10" r="1.4" fill="#fff" />
@@ -608,34 +729,6 @@ function KiCrown({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; le
           </g>
         ))}
       </svg>
-    </div>
-  );
-}
-
-/** Lembaran emas / shard mengorbit di zona luar (mythic+). */
-function KiShards({ c1, c2, c3, count, seed }: { c1: string; c2: string; c3: string; count: number; seed: number }) {
-  if (count <= 0) return null;
-  const items = Array.from({ length: count }, (_, i) => {
-    const a = (i / count) * Math.PI * 2 + seed * 0.37;
-    const [x, y] = polar(53 + (i % 3) * 2.6, a);
-    const col = i % 3 === 0 ? c3 : i % 2 === 0 ? c1 : c2;
-    const rot = 12 + ((i * 37 + seed * 13) % 52);
-    const s = 0.72 + ((i * 19) % 5) * 0.08;
-    return (
-      <span key={i} className="ki-twinkle absolute" style={{ left: `${x}%`, top: `${y}%`, width: `${5.2 * s}%`, height: `${9 * s}%`, transform: "translate(-50%,-50%)", animationDelay: `${(i * 0.43) % 2.6}s` }}>
-        <span style={{ display: "block", width: "100%", height: "100%", transform: `rotate(${rot}deg)` }}>
-          <svg viewBox="0 0 14 24" className="h-full w-full overflow-visible">
-            <polygon points="7,0 14,12 7,24 0,12" fill={`rgba(${col},0.24)`} stroke={`rgb(${col})`} strokeWidth="1.1" style={{ filter: `drop-shadow(0 0 2.5px rgb(${col}))` }} />
-            <line x1="7" y1="2" x2="7" y2="22" stroke={`rgba(255,248,220,0.85)`} strokeWidth="0.65" />
-            <line x1="2" y1="12" x2="12" y2="12" stroke="rgba(255,255,255,0.5)" strokeWidth="0.45" />
-          </svg>
-        </span>
-      </span>
-    );
-  });
-  return (
-    <div aria-hidden="true" className="ki-drift ki-react pointer-events-none absolute inset-[-12%]">
-      {items}
     </div>
   );
 }
@@ -663,51 +756,49 @@ function KiArcs({ c1, c2, c3, level }: { c1: string; c2: string; c3: string; lev
   );
 }
 
-/** Ornamen kota kecil di dalam lingkaran avatar (di atas foto, lembut). */
-function KiInnerCity({ c1, c2, c3, tierIndex }: { c1: string; c2: string; c3: string; tierIndex: number }) {
-  const blocks = Array.from({ length: 12 }, (_, i) => {
-    const w = 6 + hsh(i + 41) * 5;
-    const x = i * 8.4 - 2;
-    const h = 5 + hsh(i + 47) * 13;
-    const y = 40 - h;
-    return { x, y, w, h, i };
-  });
+/** Ornamen dalam lingkaran avatar: asanoha, mandala krisan tipis, kelopak jatuh, scanline (tanpa kota). */
+function KiInnerMandala({ c1, c2, c3, tierIndex }: { c1: string; c2: string; c3: string; tierIndex: number }) {
+  const tierKanji = ["零", "灯", "炎", "夢", "紅", "星", "光", "金", "害", "極", "輝", "雷", "上", "煌"][Math.max(0, Math.min(13, tierIndex))];
+  const maskC = "radial-gradient(circle, transparent 30%, #000 74%)";
   return (
     <>
-      {/* langit malam + grid perspektif + hujan */}
+      {/* asanoha heksagonal + bintang */}
       <div
         className="pointer-events-none absolute inset-0"
         style={{
-          backgroundImage: `radial-gradient(1.2px 1.2px at 22% 26%, rgba(${c3},0.72), transparent 100%), radial-gradient(1px 1px at 74% 18%, rgba(${c1},0.8), transparent 100%), radial-gradient(1px 1px at 38% 72%, rgba(${c3},0.55), transparent 100%), radial-gradient(1px 1px at 84% 64%, rgba(${c2},0.7), transparent 100%), linear-gradient(rgba(${c1},0.09) 1px, transparent 1px), linear-gradient(90deg, rgba(${c2},0.09) 1px, transparent 1px)`,
-          backgroundSize: "100% 100%, 100% 100%, 100% 100%, 100% 100%, 18px 18px, 18px 18px",
-          backgroundPosition: "0 0, 0 0, 0 0, 0 0, center 70%, center 70%",
-          WebkitMaskImage: "radial-gradient(circle, transparent 34%, #000 86%)",
-          maskImage: "radial-gradient(circle, transparent 34%, #000 86%)",
-          opacity: 0.9,
+          backgroundImage: `repeating-linear-gradient(0deg, transparent 0 14px, rgba(${c1},0.2) 14px 15px), repeating-linear-gradient(60deg, transparent 0 14px, rgba(${c2},0.18) 14px 15px), repeating-linear-gradient(-60deg, transparent 0 14px, rgba(${c3},0.16) 14px 15px)`,
+          WebkitMaskImage: maskC,
+          maskImage: maskC,
+          opacity: 0.8,
         }}
       />
-      {/* skyline mini di tepi bawah */}
-      <svg viewBox="0 0 100 40" preserveAspectRatio="none" className="pointer-events-none absolute inset-x-0 bottom-0 h-[34%] w-full" style={{ WebkitMaskImage: "linear-gradient(to top, #000 30%, transparent 100%)", maskImage: "linear-gradient(to top, #000 30%, transparent 100%)" }} aria-hidden="true">
-        <g opacity="0.92">
-          {blocks.map((b) => (
-            <g key={b.i}>
-              <rect x={b.x} y={b.y} width={b.w} height={b.h} fill="#04070f" fillOpacity="0.9" />
-              <rect x={b.x} y={b.y} width={b.w} height="0.5" fill={`rgb(${b.i % 3 === 0 ? c3 : c1})`} opacity="0.75" />
-              {Array.from({ length: 4 }, (_, r) => (hsh(b.i * 7 + r) > 0.45 ? <rect key={r} x={b.x + 0.8 + (r % 2) * (b.w * 0.45)} y={b.y + 1.6 + r * 2.1} width="1.1" height="1.1" fill={`rgb(${r % 2 ? c1 : c3})`} opacity="0.6" /> : null))}
-            </g>
-          ))}
-        </g>
-        <path d="M0 34 Q50 29 100 34" fill="none" stroke={`rgba(${c1},0.55)`} strokeWidth="0.5" />
-        <line x1="0" y1="35.4" x2="100" y2="35.4" stroke={`rgb(${c3})`} strokeWidth="0.45" strokeDasharray="8 50" className="ki-dash" style={{ animationDuration: "2.8s", filter: `drop-shadow(0 0 2px rgb(${c3}))` }} />
+      {/* mandala krisan garis tipis berputar */}
+      <svg viewBox="0 0 100 100" className="ki-spin pointer-events-none absolute inset-0 h-full w-full" style={{ animationDuration: "110s", WebkitMaskImage: maskC, maskImage: maskC, opacity: 0.55 }} aria-hidden="true">
+        {Array.from({ length: 12 }, (_, i) => (
+          <g key={i} transform={`translate(50 50) rotate(${i * 30})`}>
+            <path d="M0 -30 C5 -35 5 -43 0 -48 C-5 -43 -5 -35 0 -30 Z" fill="none" stroke={`rgb(${i % 2 ? c1 : c3})`} strokeWidth="0.42" opacity="0.75" />
+            <path d="M0 -31 L0 -46" stroke={`rgb(${c3})`} strokeWidth="0.25" opacity="0.5" />
+          </g>
+        ))}
+        <circle cx="50" cy="50" r="42" fill="none" stroke={`rgba(${c2},0.45)`} strokeWidth="0.3" strokeDasharray="2 4" />
       </svg>
       {/* kanji vertikal watermark */}
-      <span className="pointer-events-none absolute select-none" style={{ writingMode: "vertical-rl", right: "7%", top: "12%", fontFamily: JP_FONT, fontWeight: 800, fontSize: "clamp(10px, 13%, 20px)", letterSpacing: "0.16em", color: `rgb(${c3})`, opacity: 0.18, textShadow: `0 0 8px rgb(${c3})` }}>
-        東京{["零", "灯", "夢", "紅", "星", "金", "光", "神", "極", "雷", "上", "煌"][Math.max(0, tierIndex - 1) % 12]}
+      <span className="pointer-events-none absolute select-none" style={{ writingMode: "vertical-rl", right: "7%", top: "12%", fontFamily: JP_FONT, fontWeight: 800, fontSize: "clamp(10px, 13%, 20px)", letterSpacing: "0.16em", color: `rgb(${c3})`, opacity: 0.2, textShadow: `0 0 8px rgb(${c3})` }}>
+        龍神{tierKanji}
       </span>
-      {/* hujan neon tipis */}
-      <div className="ki-rain pointer-events-none absolute inset-0" style={{ backgroundImage: `repeating-linear-gradient(100deg, transparent 0 13px, rgba(${c1},0.12) 13px 13.6px, transparent 13.6px 29px), repeating-linear-gradient(100deg, transparent 0 22px, rgba(${c3},0.09) 22px 22.6px, transparent 22.6px 47px)`, backgroundSize: "100% 140px, 100% 210px", opacity: tierIndex > 0 ? 0.7 : 0.3 }} />
+      {/* kelopak jatuh */}
+      <div
+        className="ki-fall pointer-events-none absolute inset-0"
+        style={{
+          backgroundImage: `radial-gradient(3px 5px at 22% 20%, rgba(${c3},0.55), transparent 72%), radial-gradient(2px 4px at 68% 55%, rgba(${c1},0.55), transparent 72%), radial-gradient(2.5px 4.5px at 44% 85%, rgba(${c2},0.5), transparent 72%)`,
+          backgroundSize: "100% 170px, 100% 230px, 100% 200px",
+          opacity: tierIndex > 0 ? 0.75 : 0.3,
+          maskImage: "radial-gradient(circle, transparent 30%, #000 72%)",
+          WebkitMaskImage: "radial-gradient(circle, transparent 30%, #000 72%)",
+        }}
+      />
       {tierIndex > 0 && (
-        <div className="ki-sweep pointer-events-none absolute inset-[-20%]" style={{ background: `conic-gradient(from 0deg, transparent 0 77%, rgba(${c3},0.09) 90%, rgba(${c1},0.13) 96%, transparent 100%)`, mixBlendMode: "screen", opacity: 0.7 }} />
+        <div className="ki-sweep pointer-events-none absolute inset-[-20%]" style={{ background: `conic-gradient(from 0deg, transparent 0 76%, rgba(${c3},0.1) 89%, rgba(${c1},0.14) 95%, transparent 100%)`, mixBlendMode: "screen", opacity: 0.75 }} />
       )}
       <div className="pointer-events-none absolute inset-0" style={{ background: "repeating-linear-gradient(0deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 4px)" }} />
       {tierIndex > 0 && (
@@ -763,13 +854,13 @@ export function CyberFrame({
         style={{ inset: "-18%", background: `radial-gradient(circle, rgba(${c1},${backgroundGlow}) 0%, rgba(${c2},0.04) 44%, transparent 68%)` }}
       />
 
-      {/* Aura KIRAMEKI (WebGL2): megacity neon, kanji holo, spotlight, kintsugi, kinpaku, BOOM. */}
+      {/* Aura KIRAMEKI (WebGL2): kiku mandala, Ryujin, halo sinar, sakura, kanji burst, BOOM. */}
       {look.aura > 0 && (
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <KiramekiAura
             colors={look.colors}
             strength={auraPower * (compact ? 0.88 : 1)}
-            speed={0.8 + look.aura * 0.3}
+            speed={0.82 + look.aura * 0.3}
             grade={tierIndex / (CYBER_LOOKS.length - 1)}
             prism={look.prism}
             compact={compact}
@@ -777,46 +868,49 @@ export function CyberFrame({
         </div>
       )}
 
-      {/* Spotlight panggung di belakang segalanya */}
-      {!compact && <KiBeams c1={c1} c2={c2} c3={c3} count={look.beams} />}
+      {/* Halo sinar surgawi di belakang segalanya */}
+      {!compact && look.bloom > 0 && <KiRays c1={c1} c2={c2} c3={c3} level={look.bloom} />}
 
       <div aria-hidden="true" className={"pointer-events-none absolute inset-0 " + (look.prism ? "ki-hue" : "")}>
-        {look.arcs > 0 && !compact && <KiArcs c1={c1} c2={c2} c3={c3} level={look.arcs as 1 | 2} />}
-        {look.city > 0 && <KiSkyline c1={c1} c2={c2} c3={c3} level={look.city as 1 | 2} trails={look.trails} />}
-        {look.fins > 0 && !compact && (
-          <>
-            {look.fins === 3 && <KiFinPair c1={c1} c2={c2} c3={c3} level={look.fins} lower />}
-            <KiFinPair c1={c1} c2={c2} c3={c3} level={look.fins as 1 | 2 | 3} />
-          </>
-        )}
-        {look.iris > 0 && <KiIris c1={c1} c2={c2} c3={c3} level={look.iris as 1 | 2} />}
-        <KiTicks c1={c1} c2={c2} count={look.ticks} />
-        {look.kanji > 0 && !compact && (
-          <>
-            <KiKanjiRing c1={c1} c2={c2} c3={c3} count={Math.min(look.kanji, 12)} pad={14} seconds={64} reverse={false} gold={false} compact={compact} />
-            {look.rarity >= 3 && <KiKanjiRing c1={c2} c2={c1} c3={c3} count={16} pad={22} seconds={92} reverse gold compact={compact} />}
-          </>
-        )}
-        {look.kintsugi && <KiKintsugi c3={c3} c2={c2} />}
-        {look.shards > 0 && !compact && <KiShards c1={c1} c2={c2} c3={c3} count={look.shards} seed={tierIndex} />}
-        {look.crest && !compact && <KiCrest symbol={tag} c1={c1} c2={c2} c3={c3} />}
-        {look.telemetry && !compact && <KiTelemetry c1={c1} c2={c2} c3={c3} name={name} tag={tag} tierIndex={tierIndex} />}
-        {look.vertical && !compact && <KiVertical c1={c1} c2={c2} c3={c3} compact={compact} />}
-        {tierIndex > 0 && (
-          <div
-            className="rf-a-spin absolute inset-0 rounded-full"
-            style={{
-              background: `conic-gradient(from 0deg, transparent 0 10%, rgba(${c1},0.85) 22% 24%, transparent 24% 48%, rgba(${c3},0.8) 48% 50%, transparent 50% 100%)`,
-              WebkitMaskImage: "radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px))",
-              maskImage: "radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px))",
-              opacity: 0.9,
-              animationDuration: "11s",
-            }}
-          />
-        )}
+        <div className="ki-zoom absolute inset-0">
+          {look.arcs > 0 && !compact && <KiArcs c1={c1} c2={c2} c3={c3} level={look.arcs as 1 | 2} />}
+          {look.bloom > 0 && <KiKiku c1={c1} c2={c2} c3={c3} level={look.bloom as 1 | 2} />}
+          {look.dragon > 0 && !compact && <KiDragon c1={c1} c2={c2} c3={c3} level={look.dragon as 1 | 2 | 3} />}
+          {look.fins > 0 && !compact && (
+            <>
+              {look.fins === 3 && <KiFinPair c1={c1} c2={c2} c3={c3} level={look.fins} lower />}
+              <KiFinPair c1={c1} c2={c2} c3={c3} level={look.fins as 1 | 2 | 3} />
+            </>
+          )}
+          {look.iris > 0 && <KiIris c1={c1} c2={c2} c3={c3} level={look.iris as 1 | 2} />}
+          <KiTicks c1={c1} c2={c2} count={look.ticks} />
+          {look.kanji > 0 && !compact && (
+            <>
+              <KiKanjiRing c1={c1} c2={c2} c3={c3} count={Math.min(look.kanji, 12)} pad={14} seconds={64} reverse={false} gold={false} compact={compact} />
+              {look.rarity >= 3 && <KiKanjiRing c1={c2} c2={c1} c3={c3} count={16} pad={22} seconds={92} reverse gold compact={compact} />}
+            </>
+          )}
+          {look.kintsugi && <KiKintsugi c3={c3} c2={c2} />}
+          {look.petals > 0 && !compact && <KiPetals c1={c1} c2={c2} c3={c3} count={look.petals} seed={tierIndex} />}
+          {look.magatama && !compact && <KiMagatama c1={c1} c2={c2} c3={c3} count={look.rarity >= 4 ? 7 : 4} />}
+          {look.crest && !compact && <KiCrest symbol={tag} c1={c1} c2={c2} c3={c3} />}
+          {look.telemetry && !compact && <KiTelemetry c1={c1} c2={c2} c3={c3} name={name} tag={tag} tierIndex={tierIndex} />}
+          {look.vertical && !compact && <KiVertical c1={c1} c2={c2} c3={c3} compact={compact} />}
+          {tierIndex > 0 && (
+            <div
+              className="rf-a-spin absolute inset-0 rounded-full"
+              style={{
+                background: `conic-gradient(from 0deg, transparent 0 10%, rgba(${c1},0.85) 22% 24%, transparent 24% 48%, rgba(${c3},0.8) 48% 50%, transparent 50% 100%)`,
+                WebkitMaskImage: "radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px))",
+                maskImage: "radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px))",
+                opacity: 0.9,
+                animationDuration: "11s",
+              }}
+            />
+          )}
+        </div>
       </div>
 
-      {look.drone && !compact && <KiDrone c1={c1} c2={c2} c3={c3} />}
       {look.crown > 0 && !compact && <KiCrown c1={c1} c2={c2} c3={c3} level={look.crown as 1 | 2} />}
 
       <span
@@ -845,7 +939,7 @@ export function CyberFrame({
 
       <div className="absolute overflow-hidden rounded-full" style={{ inset: thickness, background: "radial-gradient(circle at 50% 35%, #0a1024, #02040c 78%)" }}>
         {children}
-        <KiInnerCity c1={c1} c2={c2} c3={c3} tierIndex={tierIndex} />
+        <KiInnerMandala c1={c1} c2={c2} c3={c3} tierIndex={tierIndex} />
       </div>
 
       {overlay}

@@ -5,13 +5,17 @@ import { resetFudeLocalAccountData } from "@/lib/supabase/reset-local";
 export default function TestLogout() {
   const [info, setInfo] = useState("");
   useEffect(() => {
-    localStorage.setItem("fude_xp", "99999");
-    localStorage.setItem("fude_progress", "42");
-    localStorage.setItem("fude_sync_user_id", "test-user");
-    setInfo("before: xp=" + localStorage.getItem("fude_xp") + " progress=" + localStorage.getItem("fude_progress"));
+    if (!localStorage.getItem("fude_test_seeded")) {
+      localStorage.setItem("fude_xp", "99999");
+      localStorage.setItem("fude_progress", "42");
+      localStorage.setItem("fude_sync_user_id", "test-user");
+      localStorage.setItem("fude_test_seeded", "1");
+    }
+    setInfo("before: xp=" + localStorage.getItem("fude_xp") + " progress=" + localStorage.getItem("fude_progress") + " sync=" + localStorage.getItem("fude_sync_user_id"));
   }, []);
   const run = async () => {
     try {
+      localStorage.removeItem("fude_test_seeded");
       await resetFudeLocalAccountData();
       setInfo("reset done, reloading...");
       window.location.reload();
