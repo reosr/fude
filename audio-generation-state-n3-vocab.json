@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T10:26:29+00:00",
+  "updated_at": "2026-12-21T10:27:44+00:00",
   "items": {
     "jlpt-n3-vocab:openjlpt-c3b1f16454": {
       "fingerprint": "81e15ed2980890c30e07eff639d6d0574cdee3f9467fc640c434c8e3d9dbc040",
@@ -9360,6 +9360,78 @@
         }
       ],
       "generated_at": "2026-12-21T10:26:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-n3-vocab:openjlpt-c8ca17553a": {
+      "fingerprint": "e5b92c07ab73ea94b97b806fd173699c316707e52776b58f5f5f3fc812ade8ee",
+      "output": "audio/jlpt-n3-vocab/openjlpt-c8ca17553a.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.702,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "かんきょう",
+          "take": 1,
+          "tts_text": "かんきょう。",
+          "synthesis_duration_seconds": 0.53,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 0.77,
+            "output_duration_seconds": 0.702,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-21T10:27:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen.py"
+    },
+    "jlpt-n3-vocab:openjlpt-26061bc72e": {
+      "fingerprint": "1f050581002642e0118f039452d995d1cd3439444d28423948cae32efd5ace5a",
+      "output": "audio/jlpt-n3-vocab/openjlpt-26061bc72e.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female"
+      },
+      "voice_ids": [
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 0.619,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "かんげい",
+          "take": 1,
+          "tts_text": "かんげい。",
+          "synthesis_duration_seconds": 0.46,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 0.64,
+            "output_duration_seconds": 0.619,
+            "filters": [
+              "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-55.0dB:start_silence=0.05:stop_periods=-1:stop_duration=0.25:stop_threshold=-40.0dB:stop_silence=0.2",
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-21T10:27:44+00:00",
       "generator": "scripts/audio/generate_audio_qwen.py"
     }
   }
