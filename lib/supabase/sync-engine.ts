@@ -216,18 +216,29 @@ async function performSync(
   // Terapkan hasil merge secara sinkron.
   applyMergedDataToLocal(merged);
 
-  // Kirim hasil merge ke akun yang sama.
-  await writeCloudFudeData(merged, user.id, cloud);
-  await syncProfilePhoto(user.id);
-
   // Migrasikan ekonomi guest (EXP/token) ke akun baru bila server masih kosong.
+  // Harus sebelum writeCloudFudeData, karena trigger DB menimpa field XP/token
+  // dari server economy. Kirim snapshot lokal (ledger guest) sebagai sumber.
   try {
-    const migRes = await fetch("/api/economy/migrate", { method: "POST" });
+    const migRes = await fetch("/api/economy/migrate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        totalXp: local.totalXp,
+        tokenBalance: local.tokenBalance,
+        xpRewards: local.xpRewards,
+        tokenRewards: local.tokenRewards,
+      }),
+    });
     const migData = await migRes.json().catch(() => null);
     console.log("MIGRATE response:", migRes.status, JSON.stringify(migData));
   } catch (error) {
     console.error("Gagal memigrasikan ekonomi guest:", error);
   }
+
+  // Kirim hasil merge ke akun yang sama.
+  await writeCloudFudeData(merged, user.id, cloud);
+  await syncProfilePhoto(user.id);
 
   // Saldo resmi berasal dari server; timpa cache lokal dengan nilai server.
   try {

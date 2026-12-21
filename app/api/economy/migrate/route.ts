@@ -1,11 +1,10 @@
 import "server-only";
 
-import { enforceApiRateLimit, jsonError } from "@/lib/api-security";
+import { enforceApiRateLimit, jsonError, readJsonBody, MAX_AI_BODY_BYTES } from "@/lib/api-security";
 import {
   createEconomyServiceClient,
   getSessionUserId,
 } from "@/lib/server/economy";
-import { createClient as createUserSupabase } from "@/lib/supabase/server";
 
 export async function POST(request: Request) {
   const limited = await enforceApiRateLimit(request, "economy-migrate", {
@@ -16,6 +15,29 @@ export async function POST(request: Request) {
 
   const userId = await getSessionUserId();
   if (!userId) return jsonError(401, "AUTH_REQUIRED");
+
+  const parsed = await readJsonBody(request, MAX_AI_BODY_BYTES);
+  const body =
+    parsed.ok ? (parsed.body as Record<string, unknown>) : {};
+
+  const clientTotalXp = Math.max(
+    0,
+    Math.floor(Number(body?.totalXp ?? 0))
+  );
+  const clientTokenBalance = Math.max(
+    0,
+    Math.floor(Number(body?.tokenBalance ?? 0))
+  );
+  const clientXpRewards = Array.isArray(body?.xpRewards)
+    ? (body.xpRewards as unknown[]).filter(
+        (item): item is string => typeof item === "string"
+      )
+    : [];
+  const clientTokenRewards = Array.isArray(body?.tokenRewards)
+    ? (body.tokenRewards as unknown[]).filter(
+        (item): item is string => typeof item === "string"
+      )
+    : [];
 
   const service = createEconomyServiceClient();
 
@@ -41,35 +63,16 @@ export async function POST(request: Request) {
     const hasServerData =
       (claimRows?.length ?? 0) > 0 || serverTotalXp > 0;
 
-    // Baca progres cloud (migrasi guest) dengan sesi pengguna sendiri (RLS).
-    const userSupabase = await createUserSupabase();
-    const { data: progress, error: progressError } = await userSupabase
-      .from("fude_learning_progress")
-      .select(
-        "total_xp, xp_base, xp_rewards, token_balance, token_rewards"
-      )
-      .eq("user_id", userId)
-      .maybeSingle();
-
-    if (progressError) {
-      return jsonError(500, "MIGRATE_PROGRESS_READ_FAILED");
+    if (hasServerData) {
+      return Response.json(
+        { ok: true, migrated: false },
+        { headers: { "Cache-Control": "private, no-store" } }
+      );
     }
 
-    const cloudTotalXp = Number(progress?.total_xp ?? 0);
-    const cloudTokenBalance = Number(progress?.token_balance ?? 0);
-    const xpRewards = Array.isArray(progress?.xp_rewards)
-      ? (progress.xp_rewards as string[])
-      : [];
-    const tokenRewards = Array.isArray(progress?.token_rewards)
-      ? (progress.token_rewards as string[])
-      : [];
-
-    console.log("MIGRATE DEBUG userId=", userId, "hasServerData=", hasServerData, "serverTotalXp=", serverTotalXp, "claims=", claimRows?.length, "cloudTotalXp=", cloudTotalXp, "cloudToken=", cloudTokenBalance, "progressError=", progressError?.message);
-
-    // Akun sudah punya ekonomi server atau tidak ada data migrasi.
-    if (hasServerData || (cloudTotalXp === 0 && cloudTokenBalance === 0)) {
+    if (clientTotalXp === 0 && clientTokenBalance === 0) {
       return Response.json(
-        { ok: true, migrated: false, debug: { hasServerData, serverTotalXp, claims: claimRows?.length, cloudTotalXp, cloudTokenBalance, progressError: progressError?.message ?? null, progressFound: Boolean(progress), progressRow: progress } },
+        { ok: true, migrated: false },
         { headers: { "Cache-Control": "private, no-store" } }
       );
     }
@@ -90,8 +93,8 @@ export async function POST(request: Request) {
     }
 
     // Hibahkan total EXP/token guest ke ekonomi server (chunk untuk batas RPC).
-    let remainingXp = Math.max(0, Math.floor(cloudTotalXp));
-    let remainingTokens = Math.max(0, Math.floor(cloudTokenBalance));
+    let remainingXp = clientTotalXp;
+    let remainingTokens = clientTokenBalance;
     let chunkIndex = 0;
     while (remainingXp > 0 || remainingTokens > 0) {
       const xpChunk = Math.min(remainingXp, 100000);
@@ -118,7 +121,7 @@ export async function POST(request: Request) {
     // Daftarkan reward ID guest sebagai sudah diklaim (0/0) agar
     // penyelesaian ulang tidak menggandakan hadiah.
     const allRewardIds = Array.from(
-      new Set([...xpRewards, ...tokenRewards])
+      new Set([...clientXpRewards, ...clientTokenRewards])
     );
     for (const rewardId of allRewardIds) {
       if (typeof rewardId !== "string" || rewardId.length === 0) continue;
