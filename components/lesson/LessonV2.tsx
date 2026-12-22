@@ -509,7 +509,6 @@ function Practice({
       return;
     }
     let active = true;
-    // eslint-disable-next-line react-hooks/set-state-in-effect
     setPracticeBank(null);
     loadPracticeBank(bab)
       .then((bank) => {
