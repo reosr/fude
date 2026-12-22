@@ -1651,7 +1651,9 @@ export default function JLPTQuiz({
     currentLevel === "N3" &&
     activeSection === "listening" &&
     currentQ?.listeningPart &&
-    currentQ.listeningPart !== 4
+    (currentQ.listeningPart !== 4 ||
+      currentQ.responseMode === "audio-only-options" ||
+      currentQ.responseMode === "illustration-audio-options")
   );
   const isListeningAudioExamItem = Boolean(
     isTimedExam &&
@@ -1663,7 +1665,8 @@ export default function JLPTQuiz({
     currentLevel === "N3" &&
     activeSection === "listening" &&
     currentQ?.listeningPart === 4 &&
-    currentQ?.itemType === "verbal"
+    currentQ?.itemType === "verbal" &&
+    currentQ?.responseMode !== "audio-only-options"
   );
   // listeningPart tetap mengatur layout/jenis tampilan soal, bukan kunci pemutaran.
   const isListeningExamItem = Boolean(
