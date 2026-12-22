@@ -28,6 +28,7 @@ import {
   subscribeNewGachaFrameOwnership,
   syncGachaFrameOwnershipToProfile,
 } from "@/lib/gacha-rewards";
+import "./frame-selector-new.css";
 import RankFrame, {
   RANK_TIER_COUNT,
   UNLOCK_ALL_FRAMES,
@@ -205,7 +206,10 @@ export default function FrameSelector({ level }: { level: number }) {
   const hasViewUnlocked = items.some((item) => item.unlocked);
   const totalCount = viewSide === "light" ? lightRanks.length : items.length;
   const ownedCount = viewSide === "light" ? Math.min(lightRanks.length, maxUnlocked + 1) : items.filter((item) => item.unlocked).length;
-  const previewItem = previewTier !== null ? items.find((item) => item.index === previewTier) ?? null : null;
+  const previewItem =
+    items.find((item) => item.index === previewTier) ??
+    items.find((item) => item.index === equipped) ??
+    items[0];
 
   return (
     <section className="fsx">
@@ -294,14 +298,7 @@ export default function FrameSelector({ level }: { level: number }) {
         </div>
 
         <div className="fsx-actions">
-          <button
-            type="button"
-            aria-pressed={animateAll}
-            onClick={() => setAnimateAll((value) => !value)}
-            className="fsx-action"
-          >
-            Gerak semua
-          </button>
+          
           <button
             type="button"
             aria-pressed={viewChoice === "auto"}
@@ -348,6 +345,23 @@ export default function FrameSelector({ level }: { level: number }) {
         </div>
       )}
 
+      {previewItem && (
+        <div className="fsn-stage" style={{ "--rarity-color": RARITY_FX[previewItem.rarity].css } as CSSProperties}>
+          <div key={`${viewSide}-${previewItem.index}`} className="fsn-stage__frame">
+            <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} still={false} className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
+              <span className="flex h-full w-full items-center justify-center">
+                <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" />
+              </span>
+            </RankFrame>
+          </div>
+          <p className="fsn-stage__name font-mincho">{previewItem.kanji} {previewItem.name}</p>
+          <p className="fsn-stage__info">
+            {RARITY_FX[previewItem.rarity].label}
+            {previewItem.unlocked ? "" : previewItem.gachaOnly ? " · Terkunci, dapatkan lewat Gacha" : ` · Terkunci sampai level hadiah ${previewItem.from}`}
+          </p>
+        </div>
+      )}
+
       <div className="fsx-grid">
             {items.map((item) => {
               const unlocked = item.unlocked;
@@ -372,6 +386,7 @@ export default function FrameSelector({ level }: { level: number }) {
                     if (unlocked) {
                       setRankSide(viewSide);
                       setRankTierChoice(item.index, viewSide);
+                      setPreviewTier(item.index);
                     } else setPreviewTier(item.index);
                   }}
                   onMouseEnter={() => {
@@ -406,38 +421,7 @@ export default function FrameSelector({ level }: { level: number }) {
                       className="fsx-card__preview"
                       style={{ width: PREVIEW_SIZE, height: PREVIEW_SIZE }}
                     >
-                      {/* Aura penuh hanya untuk kartu yang disorot atau dipakai, supaya tidak berat. */}
-                      {moving || active ? (
-                      <RankFrame
-                        level={level}
-                        tier={item.index}
-                        side={viewSide}
-                        variant={variant}
-                        still={unlocked ? !moving : true}
-                        className="h-full w-full"
-                        innerBackground="rgb(var(--fp-card-deep))"
-                      >
-                        <span className="flex h-full w-full items-center justify-center">
-                          <ProfilePicture
-                            photoSrc={photoSrc}
-                            photoPositionX={profile.photoPositionX}
-                            photoPositionY={profile.photoPositionY}
-                            photoZoom={profile.photoZoom}
-                            size={PREVIEW_SIZE}
-                            className="shrink-0"
-                          />
-                        </span>
-                      </RankFrame>
-                      ) : (
-                        <ProfilePicture
-                          photoSrc={photoSrc}
-                          photoPositionX={profile.photoPositionX}
-                          photoPositionY={profile.photoPositionY}
-                          photoZoom={profile.photoZoom}
-                          size={PREVIEW_SIZE}
-                          className="shrink-0"
-                        />
-                      )}
+                      <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={PREVIEW_SIZE} className="shrink-0" />
                       {!unlocked && (
                         <span className="fsx-card__lock">
                           <Lock size={18} />
@@ -483,91 +467,7 @@ export default function FrameSelector({ level }: { level: number }) {
           : "Aura Gelap, Cute, Cyberpunk, dan Angin hanya didapat dari Gacha. Pilih bingkai untuk memakainya; tab tema hanya melihat daftar."}
       </p>
 
-      {previewItem &&
-        typeof document !== "undefined" &&
-        createPortal(
-          <div
-            className="fsx-pop-back"
-            role="presentation"
-            onClick={() => setPreviewTier(null)}
-          >
-            <div
-              role="dialog"
-              aria-modal="true"
-              aria-label={`Pratinjau ${previewItem.name}`}
-              onClick={(event) => event.stopPropagation()}
-              className="fsx-pop"
-            >
-              <button
-                type="button"
-                onClick={() => setPreviewTier(null)}
-                aria-label="Tutup pratinjau"
-                className="fsx-pop__close"
-              >
-                <X size={16} />
-              </button>
-              <p className="fsx-pop__kicker">PRATINJAU • 枠</p>
-              <div className="fsx-pop__stage">
-                <div className="fsx-pop__frame">
-                  <RankFrame
-                    level={level}
-                    tier={previewItem.index}
-                    side={viewSide}
-                    variant={variant}
-                    still={false}
-                    className="h-full w-full"
-                    innerBackground="rgb(var(--fp-card-deep))"
-                  >
-                    <span className="flex h-full w-full items-center justify-center">
-                      <ProfilePicture
-                        photoSrc={photoSrc}
-                        photoPositionX={profile.photoPositionX}
-                        photoPositionY={profile.photoPositionY}
-                        photoZoom={profile.photoZoom}
-                        size={160}
-                        className="shrink-0"
-                      />
-                    </span>
-                  </RankFrame>
-                </div>
-              </div>
-              <p
-                className="fsx-pop__name"
-                style={
-                  {
-                    "--rarity-color": RARITY_FX[previewItem.rarity].css,
-                  } as CSSProperties
-                }
-              >
-                {previewItem.name}
-                <span className="fsx-pop__kanji">{previewItem.kanji}</span>
-              </p>
-              <div className="fsx-pop__meta">
-                <span
-                  className="fsx-card__rarity"
-                  style={{ color: RARITY_FX[previewItem.rarity].css }}
-                >
-                  {RARITY_FX[previewItem.rarity].label}
-                </span>
-                <span className="fsx-card__lv">
-                  {previewItem.unlocked ? "" : <Lock size={9} />}
-                  {previewItem.gachaOnly ? "Gacha" : `Lv ${previewItem.from}`}
-                </span>
-                {!previewItem.unlocked && (
-                  <span className="fsx-pop__locked">TERKUNCI</span>
-                )}
-              </div>
-              <p className="fsx-pop__note">
-                {previewItem.unlocked
-                  ? "Pratinjau animasi penuh bingkai ini."
-                  : previewItem.gachaOnly
-                    ? "Pratinjau animasi penuh. Dapatkan bingkai ini lewat Gacha untuk memakainya."
-                    : `Pratinjau animasi penuh. Terbuka saat level hadiah ${previewItem.from}.`}
-              </p>
-            </div>
-          </div>,
-          document.body
-        )}
+      
     </section>
   );
 }

@@ -1,0 +1,8 @@
+.fsn-stage{position:sticky;top:0;z-index:5;display:grid;justify-items:center;gap:4px;padding:12px;margin-bottom:14px;text-align:center;overflow:hidden;border-radius:24px;border:2px solid var(--rarity-color);background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--rarity-color) 35%,transparent),transparent 65%),rgb(var(--fp-card-deep));box-shadow:0 10px 30px rgb(0 0 0/.5)}
+.fsn-stage__frame{width:170px;height:170px;margin:48px 0 34px;animation:fsn-in .45s ease-out}
+.fsn-stage__name{font-size:1.5rem;font-weight:900;color:rgb(var(--fp-text))}
+.fsn-stage__info{font-size:.8rem;font-weight:800;color:var(--rarity-color)}
+.fsx .fsx-grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}
+.fsx .fsx-card[aria-pressed=true]{outline:3px solid rgb(var(--fp-gold-bright))}
+@keyframes fsn-in{from{opacity:0;transform:scale(.7)}}
+@media (max-height:700px){.fsn-stage{position:static}}
