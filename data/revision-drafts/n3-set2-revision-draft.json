@@ -1,0 +1,1831 @@
+{
+  "id": "n3-set-2",
+  "level": "N3",
+  "revision_status": "ready-to-apply",
+  "sections": {
+    "vocab": [
+      {
+        "question": "「影響」の読み方はどれですか。",
+        "options": [
+          "えいこう",
+          "えいぎょう",
+          "えいきょう",
+          "えいきょ"
+        ],
+        "answer": 2,
+        "explanation": "影響（えいきょう） berarti pengaruh atau perubahan yang ditimbulkan suatu peristiwa terhadap hal lain.",
+        "itemType": "kanji-reading",
+        "mondai": "問題1",
+        "instruction": "「＿＿＿」の読み方として、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「原因」の読み方はどれですか。",
+        "options": [
+          "げんいん",
+          "げんにん",
+          "けんいん",
+          "げんえん"
+        ],
+        "answer": 0,
+        "explanation": "原因（げんいん） berarti penyebab, yaitu hal yang menimbulkan suatu akibat.",
+        "itemType": "kanji-reading",
+        "mondai": "問題1",
+        "instruction": "「＿＿＿」の読み方として、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「改善」の読み方はどれですか。",
+        "options": [
+          "かいせん",
+          "がいぜん",
+          "かいざん",
+          "かいぜん"
+        ],
+        "answer": 3,
+        "explanation": "改善（かいぜん） berarti memperbaiki keadaan dengan menghilangkan kekurangan atau masalah.",
+        "itemType": "kanji-reading",
+        "mondai": "問題1",
+        "instruction": "「＿＿＿」の読み方として、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「責任」の読み方はどれですか。",
+        "options": [
+          "せきじん",
+          "せきにん",
+          "せつにん",
+          "せきねん"
+        ],
+        "answer": 1,
+        "explanation": "責任（せきにん） berarti tanggung jawab atas tugas atau akibat dari tindakan seseorang.",
+        "itemType": "kanji-reading",
+        "mondai": "問題1",
+        "instruction": "「＿＿＿」の読み方として、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「条件」の読み方はどれですか。",
+        "options": [
+          "しょうけん",
+          "じょうげん",
+          "じょうけん",
+          "じょうこん"
+        ],
+        "answer": 2,
+        "explanation": "条件（じょうけん） berarti syarat atau keadaan yang diperlukan agar sesuatu dapat terlaksana.",
+        "itemType": "kanji-reading",
+        "mondai": "問題1",
+        "instruction": "「＿＿＿」の読み方として、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「設備」の読み方はどれですか。",
+        "options": [
+          "せつび",
+          "せっぴ",
+          "せつひ",
+          "せび"
+        ],
+        "answer": 0,
+        "explanation": "設備（せつび） berarti perlengkapan, fasilitas, atau mesin yang disediakan untuk suatu tujuan.",
+        "itemType": "kanji-reading",
+        "mondai": "問題1",
+        "instruction": "「＿＿＿」の読み方として、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「提案」の読み方はどれですか。",
+        "options": [
+          "ていおん",
+          "でいあん",
+          "てんあん",
+          "ていあん"
+        ],
+        "answer": 3,
+        "explanation": "提案（ていあん） berarti usulan atau tindakan menyampaikan gagasan dan cara kepada orang lain.",
+        "itemType": "kanji-reading",
+        "mondai": "問題1",
+        "instruction": "「＿＿＿」の読み方として、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「期待」の読み方はどれですか。",
+        "options": [
+          "ぎたい",
+          "きたい",
+          "きだい",
+          "きとう"
+        ],
+        "answer": 1,
+        "explanation": "期待（きたい） berarti harapan atau menantikan hasil yang baik.",
+        "itemType": "kanji-reading",
+        "mondai": "問題1",
+        "instruction": "「＿＿＿」の読み方として、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「比較」の読み方はどれですか。",
+        "options": [
+          "ひがく",
+          "ひかつ",
+          "ひかく",
+          "びかく"
+        ],
+        "answer": 2,
+        "explanation": "比較（ひかく） berarti membandingkan dua hal atau lebih untuk melihat perbedaannya.",
+        "itemType": "kanji-reading",
+        "mondai": "問題1",
+        "instruction": "「＿＿＿」の読み方として、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「具体的」の読み方はどれですか。",
+        "options": [
+          "ぐたいてき",
+          "ぐたいでき",
+          "くたいてき",
+          "ぐだいてき"
+        ],
+        "answer": 0,
+        "explanation": "具体的（ぐたいてき） berarti konkret atau jelas, sehingga dapat dipahami melalui bentuk maupun contoh nyata.",
+        "itemType": "kanji-reading",
+        "mondai": "問題1",
+        "instruction": "「＿＿＿」の読み方として、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「しょうかい」を漢字で書くと、どれですか。",
+        "options": [
+          "商会",
+          "消化",
+          "正解",
+          "紹介"
+        ],
+        "answer": 3,
+        "explanation": "紹介（しょうかい） digunakan untuk memperkenalkan orang atau sesuatu kepada orang lain.",
+        "itemType": "orthography",
+        "mondai": "問題2",
+        "instruction": "下線のことばを漢字で書いたものとして、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「けいけん」を漢字で書くと、どれですか。",
+        "options": [
+          "計画",
+          "経験",
+          "経済",
+          "警官"
+        ],
+        "answer": 1,
+        "explanation": "経験（けいけん） berarti pengalaman yang diperoleh dari sesuatu yang pernah dilakukan atau dialami.",
+        "itemType": "orthography",
+        "mondai": "問題2",
+        "instruction": "下線のことばを漢字で書いたものとして、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "「じゅんび」を漢字で書くと、どれですか。",
+        "options": [
+          "順番",
+          "住所",
+          "準備",
+          "情報"
+        ],
+        "answer": 2,
+        "explanation": "準備（じゅんび） berarti persiapan, yaitu menyediakan hal-hal yang dibutuhkan sebelum memulai sesuatu.",
+        "itemType": "orthography",
+        "mondai": "問題2",
+        "instruction": "下線のことばを漢字で書いたものとして、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "彼は明るい「せいかく」です。「せいかく」を漢字で書くと、どれですか。",
+        "options": [
+          "性格",
+          "正確",
+          "生活",
+          "清潔"
+        ],
+        "answer": 0,
+        "explanation": "性格（せいかく） berarti kepribadian atau sifat seseorang. 正確 berarti tepat atau akurat.",
+        "itemType": "orthography",
+        "mondai": "問題2",
+        "instruction": "下線のことばを漢字で書いたものとして、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "この薬はよく効く。「こうか」を漢字で書くと、どれですか。",
+        "options": [
+          "高価",
+          "公開",
+          "硬貨",
+          "効果"
+        ],
+        "answer": 3,
+        "explanation": "効果（こうか） berarti efek atau hasil yang muncul setelah suatu tindakan. 高価 berarti mahal.",
+        "itemType": "orthography",
+        "mondai": "問題2",
+        "instruction": "下線のことばを漢字で書いたものとして、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "試験の「けっか」を先生に聞きました。「けっか」を漢字で書くと、どれですか。",
+        "options": [
+          "結婚",
+          "結果",
+          "結構",
+          "決定"
+        ],
+        "answer": 1,
+        "explanation": "結果（けっか） berarti hasil atau keadaan yang muncul setelah suatu hal dilakukan.",
+        "itemType": "orthography",
+        "mondai": "問題2",
+        "instruction": "下線のことばを漢字で書いたものとして、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "アンケートに「かいとう」してください。「かいとう」を漢字で書くと、どれですか。",
+        "options": [
+          "解答",
+          "怪盗",
+          "回答",
+          "会頭"
+        ],
+        "answer": 2,
+        "explanation": "回答（かいとう） digunakan untuk menjawab pertanyaan atau survei. 解答 lebih khusus untuk jawaban atas soal atau ujian.",
+        "itemType": "orthography",
+        "mondai": "問題2",
+        "instruction": "下線のことばを漢字で書いたものとして、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "友達をパーティーに「しょうたい」しました。「しょうたい」を漢字で書くと、どれですか。",
+        "options": [
+          "招待",
+          "正体",
+          "状態",
+          "商店"
+        ],
+        "answer": 0,
+        "explanation": "招待（しょうたい） berarti mengundang seseorang ke acara atau tempat.",
+        "itemType": "orthography",
+        "mondai": "問題2",
+        "instruction": "下線のことばを漢字で書いたものとして、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "調査の「ほうこく」をまとめました。「ほうこく」を漢字で書くと、どれですか。",
+        "options": [
+          "広告",
+          "放送",
+          "方法",
+          "報告"
+        ],
+        "answer": 3,
+        "explanation": "報告（ほうこく） berarti menyampaikan informasi, hasil pemeriksaan, atau perkembangan kepada orang lain.",
+        "itemType": "orthography",
+        "mondai": "問題2",
+        "instruction": "下線のことばを漢字で書いたものとして、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "駅前の工事は来月から「かいし」されます。「かいし」を漢字で書くと、どれですか。",
+        "options": [
+          "会社",
+          "開始",
+          "回収",
+          "解散"
+        ],
+        "answer": 1,
+        "explanation": "開始（かいし） berarti permulaan atau tindakan memulai sesuatu.",
+        "itemType": "orthography",
+        "mondai": "問題2",
+        "instruction": "下線のことばを漢字で書いたものとして、いちばんいいものを一つ選んでください。"
+      },
+      {
+        "question": "予定が変わったので、会議の時間を（　）しました。",
+        "options": [
+          "交換",
+          "改造",
+          "変更",
+          "移動"
+        ],
+        "answer": 2,
+        "explanation": "変更（へんこう） digunakan ketika jadwal atau isi diubah menjadi hal yang berbeda.",
+        "itemType": "contextually-defined-expressions"
+      },
+      {
+        "question": "書類を提出する前に、名前と日付をもう一度（　）してください。",
+        "options": [
+          "確認",
+          "反対",
+          "紹介",
+          "予想"
+        ],
+        "answer": 0,
+        "explanation": "確認（かくにん） berarti memeriksa kembali untuk memastikan tidak ada kesalahan.",
+        "itemType": "contextually-defined-expressions"
+      },
+      {
+        "question": "事故のあと、駅の周辺では電車の運行に大きな（　）が出ました。",
+        "options": [
+          "経験",
+          "期待",
+          "提案",
+          "影響"
+        ],
+        "answer": 3,
+        "explanation": "影響（えいきょう） berarti pengaruh. Ungkapan 「影響が出る」 berarti suatu pengaruh mulai terlihat atau terasa.",
+        "itemType": "contextually-defined-expressions"
+      },
+      {
+        "question": "同じ失敗を繰り返さないように、会社は新しい（　）を考えました。",
+        "options": [
+          "結果",
+          "対策",
+          "条件",
+          "印象"
+        ],
+        "answer": 1,
+        "explanation": "対策（たいさく） berarti langkah atau cara yang disiapkan untuk mencegah atau menangani masalah.",
+        "itemType": "contextually-defined-expressions"
+      },
+      {
+        "question": "この機械を使うときは、説明書の（　）を守ってください。",
+        "options": [
+          "順序",
+          "原因",
+          "指示",
+          "関係"
+        ],
+        "answer": 2,
+        "explanation": "指示（しじ） berarti arahan atau petunjuk tentang apa yang harus dilakukan.",
+        "itemType": "contextually-defined-expressions"
+      },
+      {
+        "question": "新しい商品を売る前に、客が何を求めているか（　）する必要があります。",
+        "options": [
+          "調査",
+          "招待",
+          "中止",
+          "比較"
+        ],
+        "answer": 0,
+        "explanation": "調査（ちょうさ） berarti menyelidiki atau mengumpulkan informasi untuk mengetahui keadaan sebenarnya.",
+        "itemType": "contextually-defined-expressions"
+      },
+      {
+        "question": "会議では、問題の原因について全員で（　）しました。",
+        "options": [
+          "参加",
+          "連続",
+          "完成",
+          "相談"
+        ],
+        "answer": 3,
+        "explanation": "相談（そうだん） berarti membicarakan masalah atau meminta pendapat untuk menemukan jalan keluar.",
+        "itemType": "contextually-defined-expressions"
+      },
+      {
+        "question": "時間があまりないので、説明は要点をまとめて（　）に話してください。",
+        "options": [
+          "複雑",
+          "簡潔",
+          "急激",
+          "正確"
+        ],
+        "answer": 1,
+        "explanation": "簡潔（かんけつ） berarti singkat, padat, dan hanya memuat hal-hal penting.",
+        "itemType": "contextually-defined-expressions"
+      },
+      {
+        "question": "この機械は操作が簡単です。",
+        "options": [
+          "値段が高くありません",
+          "音が大きくありません",
+          "使い方が難しくありません",
+          "場所を取りません"
+        ],
+        "answer": 2,
+        "explanation": "「操作が簡単」 berarti cara menggunakannya tidak sulit.",
+        "itemType": "paraphrases"
+      },
+      {
+        "question": "会議は来週に延期されました。",
+        "options": [
+          "もっと後の日に変更されました",
+          "来週に短くなりました",
+          "来週に早まりました",
+          "予定どおり行われました"
+        ],
+        "answer": 0,
+        "explanation": "延期（えんき） berarti menunda sesuatu ke waktu yang lebih kemudian.",
+        "itemType": "paraphrases"
+      },
+      {
+        "question": "彼女は仕事に熱心です。",
+        "options": [
+          "仕事をすぐに終わらせます",
+          "仕事を一人でします",
+          "仕事をあまりしません",
+          "仕事に真剣に取り組みます"
+        ],
+        "answer": 3,
+        "explanation": "熱心（ねっしん） menggambarkan sikap sungguh-sungguh dan penuh minat ketika melakukan sesuatu.",
+        "itemType": "paraphrases"
+      },
+      {
+        "question": "この商品は評判がいいです。",
+        "options": [
+          "値段がとても安いです",
+          "多くの人がよいと言っています",
+          "最近発売されました",
+          "どこでも売っています"
+        ],
+        "answer": 1,
+        "explanation": "「評判がいい」 berarti mendapat penilaian atau tanggapan yang baik dari banyak orang.",
+        "itemType": "paraphrases"
+      },
+      {
+        "question": "彼はすぐに返事をしました。",
+        "options": [
+          "何度も質問しました",
+          "時間をかけて考えました",
+          "すぐに答えました",
+          "返事をしませんでした"
+        ],
+        "answer": 2,
+        "explanation": "「返事をする」 berarti memberikan jawaban terhadap pertanyaan atau pesan.",
+        "itemType": "paraphrases"
+      },
+      {
+        "question": "この地域では一年を通して観光客が多いです。",
+        "options": [
+          "一年中",
+          "一年の初めだけ",
+          "夏の間だけ",
+          "週末だけ"
+        ],
+        "answer": 0,
+        "explanation": "「一年を通して」 berarti sepanjang tahun atau selama satu tahun penuh.",
+        "itemType": "paraphrases"
+      },
+      {
+        "question": "「影響」の使い方が正しい文はどれですか。",
+        "options": [
+          "私は友達に影響を予約しました。",
+          "この書類を影響してください。",
+          "駅で影響を買いました。",
+          "台風は交通に大きな影響を与えました。"
+        ],
+        "answer": 3,
+        "explanation": "「影響を与える」 berarti memberikan pengaruh atau menimbulkan perubahan pada hal lain.",
+        "itemType": "usage"
+      },
+      {
+        "question": "「経験」の使い方が正しい文はどれですか。",
+        "options": [
+          "昨日、経験を三つ食べました。",
+          "海外で働いた経験があります。",
+          "駅まで経験を歩きました。",
+          "この部屋を経験にしてください。"
+        ],
+        "answer": 1,
+        "explanation": "「経験がある」 berarti pernah melakukan atau mengalami sesuatu sebelumnya.",
+        "itemType": "usage"
+      },
+      {
+        "question": "「提案」の使い方が正しい文はどれですか。",
+        "options": [
+          "水を提案して飲みました。",
+          "駅で提案を乗りました。",
+          "新しい方法を提案しました。",
+          "宿題を提案に書きました。"
+        ],
+        "answer": 2,
+        "explanation": "「提案する」 berarti mengajukan atau menyampaikan suatu gagasan atau cara.",
+        "itemType": "usage"
+      },
+      {
+        "question": "「責任」の使い方が正しい文はどれですか。",
+        "options": [
+          "自分の行動に責任を持ちます。",
+          "責任を着て出かけました。",
+          "責任を飲んで休みました。",
+          "責任を駅で乗り換えました。"
+        ],
+        "answer": 0,
+        "explanation": "「責任を持つ」 berarti bersedia menjalankan tugas dan menanggung akibat dari tindakan sendiri.",
+        "itemType": "usage"
+      },
+      {
+        "question": "「条件」の使い方が正しい文はどれですか。",
+        "options": [
+          "条件を食べてから出発しました。",
+          "机の上に条件を置きました。",
+          "条件を走って駅へ行きました。",
+          "応募する前に、必要な条件を確認しました。"
+        ],
+        "answer": 3,
+        "explanation": "条件（じょうけん） berarti syarat yang harus dipenuhi untuk mengikuti atau melakukan sesuatu.",
+        "itemType": "usage"
+      },
+      {
+        "question": "「設備」の使い方が正しい文はどれですか。",
+        "options": [
+          "設備を昨日の夜に読みました。",
+          "工場に新しい設備を導入しました。",
+          "設備を友達に謝りました。",
+          "この道は設備が甘いです。"
+        ],
+        "answer": 1,
+        "explanation": "設備（せつび） berarti fasilitas atau perlengkapan yang dipasang dan digunakan untuk suatu keperluan.",
+        "itemType": "usage"
+      },
+      {
+        "question": "「期待」の使い方が正しい文はどれですか。",
+        "options": [
+          "期待を靴に入れて歩きました。",
+          "駅から期待を借りました。",
+          "明日の試合でチームが勝つことを期待しています。",
+          "この料理を期待で切りました。"
+        ],
+        "answer": 2,
+        "explanation": "「期待する」 berarti berharap atau menantikan hasil yang diinginkan.",
+        "itemType": "usage"
+      }
+    ],
+    "grammar": [
+      {
+        "question": "毎日練習を続けた（　）、試合でよい結果を出すことができました。",
+        "options": [
+          "せいで",
+          "おかげで",
+          "かわりに",
+          "ものの"
+        ],
+        "answer": 1,
+        "explanation": "「～おかげで」 menyatakan alasan yang menghasilkan sesuatu yang baik. Latihan yang terus dilakukan menjadi penyebab hasil pertandingan yang baik.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "この店は値段が高い（　）、料理の量が思ったより少ないです。",
+        "options": [
+          "あまり",
+          "ほど",
+          "わりに",
+          "につれて"
+        ],
+        "answer": 2,
+        "explanation": "「～わりに」 menyatakan perbedaan antara hasil nyata dan hal yang biasanya diperkirakan dari suatu keadaan.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "彼は何度も約束した（　）、一度も時間を守りませんでした。",
+        "options": [
+          "にもかかわらず",
+          "に対して",
+          "にとって",
+          "にしたがって"
+        ],
+        "answer": 0,
+        "explanation": "「～にもかかわらず」 menyatakan bahwa hasilnya berlawanan dengan hal yang seharusnya diperkirakan dari bagian sebelumnya.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "明日の会議に必要な資料は、今日のうちに印刷して（　）ください。",
+        "options": [
+          "しまって",
+          "みて",
+          "おいて",
+          "あって"
+        ],
+        "answer": 2,
+        "explanation": "「～ておく」 digunakan untuk menyatakan persiapan yang dilakukan lebih awal karena akan diperlukan nanti.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "大学を卒業して（　）、一度も先生に会っていません。",
+        "options": [
+          "最中に",
+          "以来",
+          "ところに",
+          "おかげで"
+        ],
+        "answer": 1,
+        "explanation": "「～以来」 menyatakan bahwa suatu keadaan berlanjut sejak waktu atau peristiwa tertentu hingga sekarang.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "健康診断の結果、医者に毎日歩く（　）言われました。",
+        "options": [
+          "ように",
+          "ことに",
+          "ために",
+          "ところに"
+        ],
+        "answer": 0,
+        "explanation": "「～ように言う」 digunakan ketika seseorang memberi arahan atau meminta orang lain melakukan suatu tindakan.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "会場を出る（　）、忘れ物がないか確認してください。",
+        "options": [
+          "際に",
+          "うちに",
+          "たびに",
+          "おかげで"
+        ],
+        "answer": 0,
+        "explanation": "「～際に」 adalah bentuk lebih formal dari 「～ときに」 dan berarti ketika atau pada saat.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "この仕事を引き受けた（　）、最後まで責任を持ってやります。",
+        "options": [
+          "としたら",
+          "ばかりに",
+          "からには",
+          "うえでは"
+        ],
+        "answer": 2,
+        "explanation": "「～からには」 menyatakan tekad atau tanggung jawab setelah seseorang memutuskan atau menerima sesuatu.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "何度も説明を聞いた（　）、まだ使い方がよく分かりません。",
+        "options": [
+          "ので",
+          "のに",
+          "ため",
+          "うえ"
+        ],
+        "answer": 1,
+        "explanation": "「～のに」 menyatakan hasil yang tidak sesuai dengan dugaan berdasarkan bagian sebelumnya.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "この町は交通が便利な（　）、家賃が高いという問題もあります。",
+        "options": [
+          "おかげで",
+          "せいで",
+          "かわりに",
+          "一方で"
+        ],
+        "answer": 3,
+        "explanation": "「一方で」 digunakan untuk menjelaskan dua sisi atau keadaan yang berbeda dari hal yang sama.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "この会社では、社員は出社したら受付で名前を記入する（　）なっています。",
+        "options": [
+          "ことに",
+          "ものに",
+          "ために",
+          "ように"
+        ],
+        "answer": 0,
+        "explanation": "「～ことになっている」 menyatakan aturan, ketentuan, atau jadwal yang sudah ditetapkan.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "日本語の新聞が読める（　）、毎日新しい言葉を覚えています。",
+        "options": [
+          "ところに",
+          "ばかりに",
+          "ように",
+          "かわりに"
+        ],
+        "answer": 2,
+        "explanation": "「～ように」 dapat menyatakan tujuan untuk mencapai suatu keadaan atau kemampuan.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "市役所に問い合わせた（　）、申請の締め切りは今月末だと分かりました。",
+        "options": [
+          "うち",
+          "ところ",
+          "たび",
+          "ばかり"
+        ],
+        "answer": 1,
+        "explanation": "「～たところ」 digunakan untuk menyampaikan hasil atau temuan setelah seseorang melakukan sesuatu.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "この曲を聞く（　）、高校時代の友達を思い出します。",
+        "options": [
+          "うちに",
+          "ところに",
+          "最中に",
+          "たびに"
+        ],
+        "answer": 3,
+        "explanation": "「～たびに」 menyatakan bahwa setiap kali suatu hal terjadi, hal lain juga terjadi.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "暗くならない（　）、駅まで戻りましょう。",
+        "options": [
+          "うちに",
+          "かわりに",
+          "ところで",
+          "ばかりに"
+        ],
+        "answer": 0,
+        "explanation": "「～ないうちに」 berarti melakukan sesuatu sebelum keadaan tertentu terjadi.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "年齢が上がる（　）、考え方も少しずつ変わってきました。",
+        "options": [
+          "に対して",
+          "にとって",
+          "にしたがって",
+          "について"
+        ],
+        "answer": 2,
+        "explanation": "「～にしたがって」 menyatakan bahwa satu perubahan berlangsung seiring dengan perubahan lainnya.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "参加者の希望（　）、説明会の時間を午後に変更します。",
+        "options": [
+          "に比べて",
+          "に応じて",
+          "を通じて",
+          "にかわって"
+        ],
+        "answer": 1,
+        "explanation": "「～に応じて」 menyatakan penyesuaian berdasarkan kebutuhan, keadaan, atau kondisi.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "薬を飲めば、必ずすぐに治るとは（　）。",
+        "options": [
+          "限りません",
+          "限ります",
+          "決めません",
+          "違いません"
+        ],
+        "answer": 0,
+        "explanation": "「～とは限らない」 menyatakan bahwa sesuatu belum tentu selalu benar atau terjadi.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "留学を（　）に、自分の将来について真剣に考えるようになりました。",
+        "options": [
+          "きっかけ",
+          "かわり",
+          "ところ",
+          "あいだ"
+        ],
+        "answer": 0,
+        "explanation": "「～をきっかけに」 menyatakan bahwa suatu peristiwa menjadi awal munculnya tindakan atau perubahan baru.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "彼は通訳（　）国際会議に参加しています。",
+        "options": [
+          "について",
+          "にとって",
+          "として",
+          "に対して"
+        ],
+        "answer": 2,
+        "explanation": "「～として」 menunjukkan peran, fungsi, atau kedudukan seseorang.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "初めて日本で生活する人（　）、ごみの分け方は少し複雑かもしれません。",
+        "options": [
+          "によって",
+          "にとって",
+          "として",
+          "に比べて"
+        ],
+        "answer": 1,
+        "explanation": "「～にとって」 menunjukkan penilaian atau sudut pandang dari pihak tertentu.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "今、地域の交通問題（　）調査を行っています。",
+        "options": [
+          "に応じて",
+          "にしたがって",
+          "のかわりに",
+          "について"
+        ],
+        "answer": 3,
+        "explanation": "「～について」 menunjukkan topik atau hal yang sedang dibicarakan atau diteliti.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "去年（　）、今年は観光客の数が大きく増えました。",
+        "options": [
+          "に比べて",
+          "を通じて",
+          "に関して",
+          "にとって"
+        ],
+        "answer": 0,
+        "explanation": "「～に比べて」 digunakan untuk membandingkan dua hal dan menjelaskan perbedaannya.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "地域のボランティア活動（　）、多くの人と知り合うことができました。",
+        "options": [
+          "に対して",
+          "にしたがって",
+          "を通じて",
+          "にかわって"
+        ],
+        "answer": 2,
+        "explanation": "「～を通じて」 menyatakan bahwa suatu kegiatan atau pengalaman menjadi sarana atau kesempatan untuk memperoleh sesuatu.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "この仕事はやりがいがある（　）、残業が多いという問題もあります。",
+        "options": [
+          "おかげで",
+          "反面",
+          "かわりに",
+          "ところで"
+        ],
+        "answer": 1,
+        "explanation": "「～反面」 digunakan untuk menunjukkan dua sisi yang berlawanan, misalnya kelebihan dan kekurangan.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "彼は休む（　）、次の仕事を始めてしまいました。",
+        "options": [
+          "ばかりか",
+          "うちに",
+          "かわりに",
+          "どころか"
+        ],
+        "answer": 3,
+        "explanation": "「～どころか」 menunjukkan bahwa kenyataannya justru berlawanan atau lebih jauh daripada yang diperkirakan.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "この店は料理（　）、店員の対応も評判がいいです。",
+        "options": [
+          "ばかりでなく",
+          "だけあって",
+          "どころか",
+          "にすぎず"
+        ],
+        "answer": 0,
+        "explanation": "「～ばかりでなく」 berarti bukan hanya satu hal, tetapi hal lain juga berlaku.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "何度誘っても、彼は旅行に参加しようと（　）。",
+        "options": [
+          "あります",
+          "なります",
+          "しません",
+          "します"
+        ],
+        "answer": 2,
+        "explanation": "「～ようとしない」 menyatakan bahwa seseorang tidak menunjukkan kemauan untuk melakukan suatu tindakan.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "駅へ行く（　）、郵便局で荷物を出してきました。",
+        "options": [
+          "最中に",
+          "ついでに",
+          "以来",
+          "おかげで"
+        ],
+        "answer": 1,
+        "explanation": "「～ついでに」 berarti melakukan hal lain sekaligus ketika sedang mengerjakan suatu keperluan.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "人口が増える（　）、この地域の交通量も多くなっています。",
+        "options": [
+          "にとって",
+          "について",
+          "のかわりに",
+          "とともに"
+        ],
+        "answer": 3,
+        "explanation": "「～とともに」 menyatakan bahwa satu perubahan terjadi bersamaan dengan perubahan lainnya.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "大雪（　）、高速道路の一部が通行止めになりました。",
+        "options": [
+          "のため",
+          "に比べて",
+          "を通じて",
+          "に応じて"
+        ],
+        "answer": 0,
+        "explanation": "「～ために」 pada kalimat ini menyatakan sebab atau alasan terjadinya suatu akibat.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "契約の内容（　）、確認したいことが二つあります。",
+        "options": [
+          "にしたがって",
+          "にとって",
+          "に関して",
+          "に比べて"
+        ],
+        "answer": 2,
+        "explanation": "「～に関して」 berarti mengenai atau berkaitan dengan suatu topik; bentuk ini cenderung lebih formal daripada 「～について」.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "この資料は、調査結果の一部をまとめた（　）、すべての結果を示すものではありません。",
+        "options": [
+          "にすぎず",
+          "に違いなく",
+          "に応じて",
+          "を通じて"
+        ],
+        "answer": 0,
+        "explanation": "「～にすぎない」 berarti hanya sebatas itu dan tidak lebih dari itu. Bentuk 「にすぎず」 menghubungkan kalimat dengan bagian berikutnya.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "私は来月から、週末に地域の日本語教室を手伝う（　）決めました。",
+        "options": [
+          "ように",
+          "ことに",
+          "ために",
+          "ところに"
+        ],
+        "answer": 1,
+        "explanation": "「～ことに決める」 menyatakan keputusan yang dibuat berdasarkan kehendak sendiri.",
+        "itemType": "sentential-grammar-1"
+      },
+      {
+        "question": "日本語で仕事ができるようになる（　）、毎日新聞を読んで新しい表現を覚えています。",
+        "options": [
+          "ために",
+          "おかげで",
+          "一方で",
+          "ばかりに"
+        ],
+        "answer": 0,
+        "explanation": "「～ために」 menyatakan tujuan. Tujuannya adalah agar kemampuan bahasa Jepang meningkat sampai dapat digunakan untuk bekerja.",
+        "itemType": "sentential-grammar-1"
+      }
+    ],
+    "reading": [
+      {
+        "passage": "市立図書館からのお知らせです。来月から、平日の閉館時間を午後七時から午後八時に変更します。午後七時以降は二階の学習室だけを利用できます。本の貸し出しや返却は、一階のカウンターで午後八時まで受け付けます。日曜日はこれまでと同じ午後五時に閉館します。",
+        "question": "来月から、平日の午後七時以降にできることは何ですか。",
+        "options": [
+          "二階の学習室で勉強する",
+          "図書館のすべての部屋を利用する",
+          "日曜日に本を借りる",
+          "午後八時以降に本を返す"
+        ],
+        "answer": 0,
+        "explanation": "午後七時以降に利用できるのは二階の学習室です。本の貸し出しと返却も午後八時まで一階で受け付けます。"
+      },
+      {
+        "passage": "山田さん、明日の打ち合わせについてですが、開始時間を午前十時から午後一時に変更します。場所は予定どおり三階の会議室です。資料は今日中にメールで送りますので、印刷しておいてください。もし午後一時に都合が悪ければ、今日の午後五時までに連絡をお願いします。",
+        "question": "山田さんは、明日の打ち合わせのために何をしておく必要がありますか。",
+        "options": [
+          "会議室を予約し直す",
+          "資料を印刷する",
+          "午前中の会議に出席する",
+          "開始時間を午前十時に戻す"
+        ],
+        "answer": 1,
+        "explanation": "メールで送られる資料を印刷しておくように書かれています。"
+      },
+      {
+        "passage": "新しい掃除機を買って一か月使ってみました。以前のものより音が静かで、軽いので階段でも使いやすいです。一方、充電に時間がかかり、強いモードで使うと二十分ほどで電池がなくなります。短い時間の掃除には便利ですが、家全体を一度に掃除したい人には少し不便かもしれません。",
+        "question": "この掃除機について、書いた人はどう考えていますか。",
+        "options": [
+          "音が大きいので使いたくない",
+          "充電が速く、長時間使える",
+          "短い時間の掃除には便利だ",
+          "以前の掃除機より重い"
+        ],
+        "answer": 2,
+        "explanation": "軽くて静かな点を評価していますが、電池が長く持たないため、短時間の掃除に向いていると述べています。"
+      },
+      {
+        "passage": "町内会では、来週土曜日に公園の清掃活動を行います。午前九時に公園の入口に集まってください。軍手とごみ袋はこちらで用意しますが、飲み物は各自で持ってきてください。雨が降った場合は翌日の日曜日に延期します。参加できる人は、金曜日までにウェブサイトから名前を登録してください。",
+        "question": "参加する人が自分で用意しなければならないものは何ですか。",
+        "options": [
+          "軍手",
+          "ごみ袋",
+          "飲み物",
+          "清掃用具"
+        ],
+        "answer": 2,
+        "explanation": "軍手とごみ袋は町内会が用意します。飲み物は各自で持参する必要があります。"
+      },
+      {
+        "passage": "外国語を勉強するとき、単語をたくさん覚えることは大切です。しかし、覚えた単語を使わなければ、すぐに忘れてしまいます。私は毎日、短い日記を書いて新しい言葉を使うようにしています。間違いがあっても、あとで辞書や先生に確認すれば、次に同じ間違いをしにくくなります。",
+        "question": "筆者が外国語の勉強で大切だと考えていることは何ですか。",
+        "options": [
+          "間違えないように、文章を書かないこと",
+          "単語を覚えたら、実際に使ってみること",
+          "毎日長い文章を暗記すること",
+          "辞書を使わずに勉強すること"
+        ],
+        "answer": 1,
+        "explanation": "筆者は、単語を覚えるだけでなく、日記などで実際に使い、間違いを確認することが大切だと述べています。"
+      },
+      {
+        "passage": "先週、駅前のレストランを利用しました。料理が出てくるまで少し時間がかかりましたが、店員は遅れている理由を説明し、待っている間に飲み物をサービスしてくれました。料理は温かく、量もちょうどよかったです。急いでいる人には向かないかもしれませんが、ゆっくり食事を楽しみたい人にはおすすめできます。",
+        "question": "筆者がこのレストランをすすめる理由は何ですか。",
+        "options": [
+          "料理がすぐに出てくるから",
+          "値段がほかの店より安いから",
+          "待ち時間がまったくないから",
+          "料理がおいしく、店員の対応もよかったから"
+        ],
+        "answer": 3,
+        "explanation": "料理の内容に加え、遅れについて店員が説明し、飲み物をサービスした点を評価しています。"
+      },
+      {
+        "passage": "会社の研修に参加する皆さんへ。研修は六月三日から五日まで、毎日午前九時に始まります。初日は受付で社員証を見せてください。ノートパソコンは会社で用意しますので、持ってくる必要はありません。ただし、事前に送った資料を読んで、質問を一つ以上考えておいてください。昼食は各自で用意してください。",
+        "question": "研修に参加する人が、前もってしておくことは何ですか。",
+        "options": [
+          "社員証を新しく作る",
+          "ノートパソコンを買う",
+          "送られた資料を読んで質問を考える",
+          "昼食を会社に注文する"
+        ],
+        "answer": 2,
+        "explanation": "事前に送られた資料を読み、質問を一つ以上考えておくように指示されています。"
+      },
+      {
+        "passage": "先月行ったアンケートでは、回答した人の六割が、駅周辺に自転車を止める場所が足りないと答えました。そのため、市は駅の東側に新しい駐輪場を作る計画を立てています。ただし、工事を始める前に、近くに住む人や店の意見も聞く予定です。場所や利用料金は、意見をまとめたあとで決めることになっています。",
+        "question": "市は、新しい駐輪場について、次に何をする予定ですか。",
+        "options": [
+          "近くの住民や店の意見を聞く",
+          "すぐに利用料金を発表する",
+          "駅の西側に駐輪場を移す",
+          "アンケートをもう一度行わないと決める"
+        ],
+        "answer": 0,
+        "explanation": "工事を始める前に、近くに住む人や店の意見を聞くと書かれています。"
+      },
+      {
+        "passage": "先日の会議で、来年度の社内イベントについて話し合いました。イベントを二日間に分けることは決まりました。土曜日は仕事に関する発表、日曜日は家族も参加できる交流会を行う予定です。ただし、会場については、会社のホールと市民センターのどちらにするか、まだ意見が分かれています。来月の会議で最終的に決めます。",
+        "question": "来年度の社内イベントについて、まだ決まっていないことは何ですか。",
+        "options": [
+          "イベントを二日間に分けること",
+          "土曜日に仕事の発表を行うこと",
+          "日曜日に交流会を行うこと",
+          "会場を会社のホールと市民センターのどちらにするか"
+        ],
+        "answer": 3,
+        "explanation": "二日間に分けることと各日の内容は決まっていますが、会場だけはまだ決まっていません。"
+      },
+      {
+        "passage": "市役所からのお知らせです。古い電池や小型の電気製品は、普通の燃えるごみとして出さないでください。電池は市役所やスーパーに設置してある回収箱に入れてください。小型の電気製品は、毎月第二水曜日に地域センターで回収します。回収できる品目は市のウェブサイトで確認できます。",
+        "question": "小型の電気製品は、いつ、どこで回収されますか。",
+        "options": [
+          "毎週水曜日にスーパーで",
+          "毎月第二水曜日に地域センターで",
+          "毎月第一日曜日に市役所で",
+          "いつでも回収箱に入れて"
+        ],
+        "answer": 1,
+        "explanation": "小型の電気製品は、毎月第二水曜日に地域センターで回収すると案内されています。"
+      }
+    ],
+    "listening": [
+      {
+        "question": "会社で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "明日の報告書、まだ半分しかできていないんです。資料も足りなくて。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "午後の会議までに必要ですよね。データは集めましたか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "売上の数字はありますが、先月との比較がまだです。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "それなら、先に先輩に確認して、どの数字を使うか決めたらどうですか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "そうですね。間違った数字を使うと困りますから、先輩に聞いてきます。"
+          }
+        ],
+        "options": [
+          "先輩に数字の使い方を確認する",
+          "報告書を印刷する",
+          "会議室を予約する",
+          "先月の資料を返す"
+        ],
+        "answer": 0,
+        "explanation": "必要な数字をまだ比較できていないため、男の人は先に先輩へ確認すると言っています。",
+        "listeningPart": 1,
+        "itemType": "task-based"
+      },
+      {
+        "question": "レストランで、男の人と女の人が話しています。女の人はこのあと、まず何をしますか。",
+        "dialogue": [
+          {
+            "speaker": "女性",
+            "jp": "土曜日の夜、予約をしていたんだけど、仕事が入ってしまったの。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "予約を取り消すの？"
+          },
+          {
+            "speaker": "女性",
+            "jp": "できれば取り消したくないな。日曜日に変えられないか聞いてみたい。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "日曜日なら、まだ時間があるかもしれないね。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "うん。今から店に電話して、予約の変更をお願いしてみる。"
+          }
+        ],
+        "options": [
+          "予約を取り消す",
+          "店に電話して予約を変更できるか聞く",
+          "別のレストランを探す",
+          "友達に日曜日の予定を聞く"
+        ],
+        "answer": 1,
+        "explanation": "女の人は予約を取り消すのではなく、日曜日に変更できるか店へ電話すると言っています。",
+        "listeningPart": 1,
+        "itemType": "task-based"
+      },
+      {
+        "question": "駅で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "電車が止まっているみたいです。約束の時間に間に合わないかもしれません。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "バスで行く方法もありますよ。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "バスだと遠回りになるので、どのくらい時間がかかるか分かりません。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "駅員さんに運行が再開する時間を聞いてみたらどうですか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "そうします。まず駅員さんに確認してから、別の方法を考えます。"
+          }
+        ],
+        "options": [
+          "タクシーを予約する",
+          "バス停まで走る",
+          "駅員に運行状況を確認する",
+          "約束をすぐに断る"
+        ],
+        "answer": 2,
+        "explanation": "男の人は、別の交通手段を決める前に駅員へ再開時間を確認すると言っています。",
+        "listeningPart": 1,
+        "itemType": "task-based"
+      },
+      {
+        "question": "会社で、女の人と男の人が話しています。女の人はこのあと、まず何をしますか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "明日の会議、開始時間が午後二時から三時に変わったそうです。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "分かりました。参加する人にはもう知らせましたか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "まだです。部長から、全員に連絡してほしいと言われました。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "では、私が参加者にメールを送ります。会議室は同じでいいんですよね。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "はい、場所は変わりません。お願いします。"
+          }
+        ],
+        "options": [
+          "会議室を予約し直す",
+          "部長に会議の内容を聞く",
+          "資料を印刷する",
+          "参加者に変更をメールで知らせる"
+        ],
+        "answer": 3,
+        "explanation": "女の人は、会議時間の変更を参加者へメールで知らせると申し出ています。",
+        "listeningPart": 1,
+        "itemType": "task-based"
+      },
+      {
+        "question": "店で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "昨日届いた商品なんですが、注文した色と違うものが入っていました。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "箱はまだ開けていませんか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "中を確認するために開けましたが、商品は使っていません。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "交換できると思います。まず注文番号を確認して、お店に連絡してください。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "分かりました。注文番号を探してから電話します。"
+          }
+        ],
+        "options": [
+          "商品を使ってみる",
+          "注文番号を確認して店に連絡する",
+          "新しい商品を別の店で買う",
+          "箱をすぐに捨てる"
+        ],
+        "answer": 1,
+        "explanation": "交換の相談をするために、注文番号を確認して店へ連絡するのが最初の行動です。",
+        "listeningPart": 1,
+        "itemType": "task-based"
+      },
+      {
+        "question": "家で、女の人と男の人が話しています。女の人はこのあと、まず何をしますか。",
+        "dialogue": [
+          {
+            "speaker": "女性",
+            "jp": "洗濯機から変な音がするようになったの。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "買ってからまだ二年だよね。新しいものを買う？"
+          },
+          {
+            "speaker": "女性",
+            "jp": "まだ使えるかもしれないから、修理できるか調べたい。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "保証書は残っている？"
+          },
+          {
+            "speaker": "女性",
+            "jp": "あるよ。まずメーカーに電話して、修理の費用を聞いてみる。"
+          }
+        ],
+        "options": [
+          "メーカーに電話して修理費を聞く",
+          "新しい洗濯機を買う",
+          "洗濯物を全部手で洗う",
+          "近所の人に洗濯機を借りる"
+        ],
+        "answer": 0,
+        "explanation": "女の人は新しい物を買う前に、メーカーへ修理について問い合わせます。",
+        "listeningPart": 1,
+        "itemType": "task-based"
+      },
+      {
+        "question": "会社で、男の人と女の人が話しています。女の人はなぜ遅れて来ましたか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "会議はもう始まっていますよ。どうしたんですか。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "すみません。家を出る前に、子どもが学校へ持っていく物を忘れたことに気づいたんです。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "それで、一度家に戻ったんですか。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "はい。駅に着いてから気づいたので、戻って取ってきました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "それは大変でしたね。"
+          }
+        ],
+        "options": [
+          "電車が遅れたから",
+          "道に迷ったから",
+          "子どもの忘れ物を取りに家へ戻ったから",
+          "会議の場所を間違えたから"
+        ],
+        "answer": 2,
+        "explanation": "女の人は子どもの忘れ物に気づき、一度家へ戻ったため遅れました。",
+        "listeningPart": 2,
+        "itemType": "point"
+      },
+      {
+        "question": "二人が旅行について話しています。女の人は何時に駅に着きましたか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "電車は九時四十分に出たんだよね。間に合った？"
+          },
+          {
+            "speaker": "女性",
+            "jp": "ううん、駅に着いたのは九時二十分だったよ。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "出発の二十分前か。余裕があってよかったね。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "そうね。切符を買って、お土産も見られたよ。"
+          }
+        ],
+        "options": [
+          "九時",
+          "九時十分",
+          "九時二十分",
+          "九時四十分"
+        ],
+        "answer": 2,
+        "explanation": "女の人は駅に九時二十分に着いたとはっきり答えています。",
+        "listeningPart": 2,
+        "itemType": "point"
+      },
+      {
+        "question": "会社で、男の人と女の人が話しています。会議が延期になった理由は何ですか。",
+        "dialogue": [
+          {
+            "speaker": "女性",
+            "jp": "明日の説明会、来週に延期になったそうですね。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "はい。発表する予定だった担当者が、急に出張することになったんです。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "会場の問題ではないんですね。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "会場は使えます。担当者が戻る日が分かったので、来週の水曜日に変更しました。"
+          }
+        ],
+        "options": [
+          "会場が予約できなかったから",
+          "参加者が少なかったから",
+          "資料の準備が終わらなかったから",
+          "発表担当者が出張することになったから"
+        ],
+        "answer": 3,
+        "explanation": "会議が延期された理由は、発表担当者が出張することになったためです。",
+        "listeningPart": 2,
+        "itemType": "point"
+      },
+      {
+        "question": "男の人と女の人が買い物について話しています。女の人は何を買いましたか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "新しいかばんを買ったんですか。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "かばんじゃなくて、仕事で使う小さな時計を買ったの。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "時計ですか。スマートフォンがあれば時間は分かりますよね。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "会議中はスマートフォンを見られないことが多いから、腕時計が必要なの。"
+          }
+        ],
+        "options": [
+          "かばん",
+          "腕時計",
+          "スマートフォン",
+          "手帳"
+        ],
+        "answer": 1,
+        "explanation": "女の人は会議中に使うため、腕時計を買ったと説明しています。",
+        "listeningPart": 2,
+        "itemType": "point"
+      },
+      {
+        "question": "男の人と女の人が話しています。男の人は何時まで仕事をしますか。",
+        "dialogue": [
+          {
+            "speaker": "女性",
+            "jp": "今日は何時ごろ帰れそうですか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "予定では六時までですが、最後に確認する書類が残っています。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "七時までかかりそうですか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "いいえ、同僚が手伝ってくれるので、六時半には終わると思います。"
+          }
+        ],
+        "options": [
+          "六時",
+          "六時半",
+          "七時",
+          "七時半"
+        ],
+        "answer": 1,
+        "explanation": "男の人は同僚の助けがあるので、六時半には仕事が終わる予定だと言っています。",
+        "listeningPart": 2,
+        "itemType": "point"
+      },
+      {
+        "question": "二人が住んでいる場所について話しています。女の人は今どこに住んでいますか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "前は京都に住んでいたんですよね。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "そうです。でも、去年仕事の都合で福岡に引っ越しました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "大阪にいるご家族の近くではないんですね。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "はい。今は会社に近い福岡市内に住んでいます。"
+          }
+        ],
+        "options": [
+          "京都",
+          "大阪",
+          "福岡",
+          "東京"
+        ],
+        "answer": 2,
+        "explanation": "女の人は去年福岡へ引っ越し、現在も福岡に住んでいると話しています。",
+        "listeningPart": 2,
+        "itemType": "point"
+      },
+      {
+        "question": "図書館で、男の人が利用案内をしています。この図書館について、正しいものはどれですか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "この図書館では、今月から夜の利用時間を一時間延ばしました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "平日は午後八時まで開いていますが、土曜日と日曜日は午後六時に閉まります。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "また、二階には静かに勉強できる部屋があり、予約をすればグループでも利用できます。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "ただし、飲み物を持ち込むことはできません。"
+          }
+        ],
+        "options": [
+          "平日は午後六時に閉まる",
+          "週末は午後八時まで利用できる",
+          "二階の学習室は予約すればグループでも使える",
+          "学習室では飲み物を自由に飲める"
+        ],
+        "answer": 2,
+        "explanation": "二階の部屋は予約すればグループでも利用できると説明しています。",
+        "listeningPart": 3,
+        "itemType": "summary"
+      },
+      {
+        "question": "女の人が地域のごみの出し方について話しています。最も伝えたいことは何ですか。",
+        "dialogue": [
+          {
+            "speaker": "女性",
+            "jp": "最近、地域のごみ置き場に、決められた日と違う日にごみを出す人が増えています。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "ごみを出す曜日は種類によって決まっています。特に電池や小さな電気製品は、普通のごみと一緒に出すことができません。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "正しく分けて出すことは、回収する人の安全にもつながります。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "一人一人が地域のルールを確認し、守るようにしてください。"
+          }
+        ],
+        "options": [
+          "ごみを出す量を減らす方法",
+          "地域のルールに従ってごみを分別すること",
+          "ごみ置き場を新しく作ること",
+          "電池を家に保管し続けること"
+        ],
+        "answer": 1,
+        "explanation": "話の中心は、ごみの種類と曜日を確認し、地域の分別ルールを守ることです。",
+        "listeningPart": 3,
+        "itemType": "summary"
+      },
+      {
+        "question": "男の人が会社の働き方について話しています。話の内容に合うものはどれですか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "私の会社では、今年から仕事の進め方を見直しています。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "会議の時間を短くし、必要な資料は前の日までに共有することにしました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "最初は不便だと感じる人もいましたが、会議で話す内容がはっきりし、残業も少し減りました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "これからも社員の意見を聞きながら、より働きやすい方法を考えていきたいと思います。"
+          }
+        ],
+        "options": [
+          "会議を増やして詳しく話すようにした",
+          "資料は会議のあとに共有する",
+          "社員の意見を聞きながら働き方を改善する",
+          "残業を増やすことを目標にしている"
+        ],
+        "answer": 2,
+        "explanation": "会議の短縮や事前共有で改善が見られ、今後も社員の意見を聞いて改善を続けると述べています。",
+        "listeningPart": 3,
+        "itemType": "summary"
+      },
+      {
+        "question": "店で、店員が商品の使い方を説明してくれました。お礼を言います。何と言いますか。",
+        "dialogue": [],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "店員が説明してくれたことへのお礼を述べる場面なので、「ありがとうございます。助かりました。」が自然です。",
+        "listeningPart": 4,
+        "itemType": "verbal",
+        "spokenQuestion": "店で、店員が商品の使い方を説明してくれました。お礼を言います。何と言いますか。",
+        "spokenOptions": [
+          "すみません、もう一度説明していただけますか。",
+          "ありがとうございます。助かりました。",
+          "使い方が分かったら、また聞きます。"
+        ],
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "会社で、部長が重そうな資料の箱を運んでいます。手伝いを申し出ます。何と言いますか。",
+        "dialogue": [],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "部長の荷物を持つことを申し出る場面です。「お持ちしましょうか」と申し出るのが自然です。",
+        "listeningPart": 4,
+        "itemType": "verbal",
+        "spokenQuestion": "会社で、部長が重そうな資料の箱を運んでいます。手伝いを申し出ます。何と言いますか。",
+        "spokenOptions": [
+          "少し荷物を持っていただけますか。",
+          "よろしければ、資料をお持ちしましょうか。",
+          "その箱は一人で運べそうですか。"
+        ],
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "会議に遅れそうです。担当者に、先に始めてもらいたいと丁寧に伝えます。何と言いますか。",
+        "dialogue": [],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "自分が遅れるため、相手に先に始めてもらうよう丁寧に依頼しています。",
+        "listeningPart": 4,
+        "itemType": "verbal",
+        "spokenQuestion": "会議に遅れそうです。担当者に、先に始めてもらいたいと丁寧に伝えます。何と言いますか。",
+        "spokenOptions": [
+          "先に始めていただいてもよろしいでしょうか。",
+          "私が着くまで待っていてください。",
+          "会議は何時に終わりますか。"
+        ],
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "図書館で隣の人の話し声が大きく、勉強に集中できません。静かにしてほしいと頼みます。何と言いますか。",
+        "dialogue": [],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "相手に声を小さくしてほしいと丁寧に頼む表現が適切です。",
+        "listeningPart": 4,
+        "itemType": "verbal",
+        "spokenQuestion": "図書館で隣の人の話し声が大きく、勉強に集中できません。静かにしてほしいと頼みます。何と言いますか。",
+        "spokenOptions": [
+          "もう少し静かにしていただけると助かるのですが。",
+          "ここで電話をしてもよろしいでしょうか。",
+          "少し席を替わっていただけませんか。"
+        ],
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "明日の会議の資料を、忘れずに持ってきてくれますか。",
+        "spokenQuestion": "明日の会議の資料を、忘れずに持ってきてくれますか。",
+        "spokenOptions": [
+          "はい、必ず持っていきます。",
+          "資料はもう受け取りました。",
+          "会議は来週の予定です。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "資料を持ってくるよう頼まれているので、引き受ける返事が自然です。",
+        "itemType": "quick-response",
+        "listeningPart": 5,
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "すみません、駅までの行き方を教えていただけませんか。",
+        "spokenQuestion": "すみません、駅までの行き方を教えていただけませんか。",
+        "spokenOptions": [
+          "すみません、私も初めて来たので分かりません。",
+          "この道をまっすぐ行って、二つ目の信号を右に曲がってください。",
+          "駅前で友達と待ち合わせをしています。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "道を尋ねられているので、行き方を説明する返事が適切です。",
+        "itemType": "quick-response",
+        "listeningPart": 5,
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "最近、毎日残業しているそうですね。大丈夫ですか。",
+        "spokenQuestion": "最近、毎日残業しているそうですね。大丈夫ですか。",
+        "spokenOptions": [
+          "はい、少し忙しいですが大丈夫です。",
+          "仕事の場所は駅の近くです。",
+          "残業の予定は来月に変わりました。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "相手の体調を気遣う質問なので、忙しさと自分の状態を答えます。",
+        "itemType": "quick-response",
+        "listeningPart": 5,
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "この席、空いていますか。",
+        "spokenQuestion": "この席、空いていますか。",
+        "spokenOptions": [
+          "はい、どうぞ。",
+          "この席は窓の近くです。",
+          "今日はとても混んでいますね。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "席を使ってよいか尋ねられているので、座ってよいと答える表現が適切です。",
+        "itemType": "quick-response",
+        "listeningPart": 5,
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "窓を開けてもいいですか。少し暑いですね。",
+        "spokenQuestion": "窓を開けてもいいですか。少し暑いですね。",
+        "spokenOptions": [
+          "ええ、どうぞ。",
+          "今日は暑くなるそうです。",
+          "窓の外に公園があります。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "許可を求められているので、開けてよいと答えます。",
+        "itemType": "quick-response",
+        "listeningPart": 5,
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "先日は仕事を手伝っていただき、本当にありがとうございました。",
+        "spokenQuestion": "先日は仕事を手伝っていただき、本当にありがとうございました。",
+        "spokenOptions": [
+          "こちらこそ、また何かあれば言ってください。",
+          "大変でしたね。",
+          "来週の会議は火曜日です。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "お礼を言われたときの自然な返事は「こちらこそ」です。",
+        "itemType": "quick-response",
+        "listeningPart": 5,
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "この書類、今日中に確認してもらえますか。",
+        "spokenQuestion": "この書類、今日中に確認してもらえますか。",
+        "spokenOptions": [
+          "はい、午後までに確認します。",
+          "明日は休みを取る予定です。",
+          "この書類は昨日届きました。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "確認を依頼されているため、今日中に対応すると答えるのが適切です。",
+        "itemType": "quick-response",
+        "listeningPart": 5,
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "電車が事故で遅れているそうですよ。",
+        "spokenQuestion": "電車が事故で遅れているそうですよ。",
+        "spokenOptions": [
+          "そうですか。少し早めに出たほうがよさそうですね。",
+          "私は自転車で通勤しています。",
+          "では、次の駅で降ります。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "電車の遅れを知らせる情報に対し、移動の予定を調整する返事が自然です。",
+        "itemType": "quick-response",
+        "listeningPart": 5,
+        "responseMode": "audio-only-options"
+      },
+      {
+        "question": "週末、何か予定がありますか。",
+        "spokenQuestion": "週末、何か予定がありますか。",
+        "spokenOptions": [
+          "週末は天気がよさそうですね。",
+          "日曜日に友達と映画を見るつもりです。",
+          "昨日映画を見ました。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "週末の予定を尋ねられているので、具体的な予定を答えます。",
+        "itemType": "quick-response",
+        "listeningPart": 5,
+        "responseMode": "audio-only-options"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-22T15:07:01+00:00",
+  "finished_at": "2026-12-22T15:08:06+00:00",
+  "interrupted": false,
+  "requested_items": 1,
+  "completed_items": 0,
+  "failed_items": 1,
+  "failures": [
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set1-q22.mp3",
+      "output": "audio/jlpt/n3/set1-q22.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Whisper did not confirm the final two kana (possible cutoff; heard='せっかく来てもらったのに何のお構えもしませんね'); take 2: Whisper did not confirm the final two kana (possible cutoff; heard='せっかく来てもらったのに何のお構えもしませんね'); take 3: Whisper did not confirm the final two kana (possible cutoff; heard='せっかく来てもらったのに何のお構えもしませんね')"
+    }
+  ]
+}

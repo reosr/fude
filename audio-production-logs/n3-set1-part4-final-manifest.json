@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "project": "Fude",
+  "description": "N3 Set 1 final listening",
+  "audio_root": "public",
+  "default_voice_role": "adult_female",
+  "items_count": 4,
+  "category_counts": {
+    "jlpt-listening": 24
+  },
+  "warnings_count": 0,
+  "warnings": [],
+  "items": [
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set1-q16.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-1.json",
+      "output": "audio/jlpt/n3/set1-q16.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十六です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "取引先の会社で、担当の人がいつ戻るか知りたいです。何と言いますか。",
+          "speaker": "adult_male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。何時ごろお戻りになる予定でしょうか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。何時ごろ戻らせていただきましょうか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。何時ごろお戻しすればよろしいですか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set1-q17.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-1.json",
+      "output": "audio/jlpt/n3/set1-q17.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十七です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "部長が重そうな荷物を持っています。何と言いますか。",
+          "speaker": "adult_male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。持っていただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。よろしければ、お持ちしましょうか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。お持ちになりますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set1-q18.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-1.json",
+      "output": "audio/jlpt/n3/set1-q18.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十八です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "会議の時間に遅れそうなので、先に始めてほしいです。何と言いますか。",
+          "speaker": "adult_male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。先に始めてもかまいませんか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。先に始めさせてもらえませんか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。先に始めていただいてもよろしいですか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set1-q19.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-1.json",
+      "output": "audio/jlpt/n3/set1-q19.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十九です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "隣の部屋の人の音楽がうるさいので、注意します。何と言いますか。",
+          "speaker": "adult_male",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。すみません、もう少し音を下げさせていただきます。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。すみません、もう少し音を下げていただけると助かるんですが。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。すみません、音を下げてさしあげましょうか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    }
+  ]
+}

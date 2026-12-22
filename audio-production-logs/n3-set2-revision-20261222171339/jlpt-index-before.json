@@ -1,0 +1,175 @@
+[
+  {
+    "level": "N5",
+    "sets": [
+      {
+        "id": "n5-set-1",
+        "title": "Latihan JLPT N5 – Set Latihan 1",
+        "sectionCounts": {
+          "vocab": 20,
+          "grammar": 46,
+          "reading": 12,
+          "listening": 24
+        }
+      },
+      {
+        "id": "n5-set-2",
+        "title": "Latihan JLPT N5 – Set Latihan 2",
+        "sectionCounts": {
+          "vocab": 20,
+          "grammar": 46,
+          "reading": 12,
+          "listening": 24
+        }
+      },
+      {
+        "id": "n5-set-3",
+        "title": "Latihan JLPT N5 – Set Latihan 3 (Format Resmi)",
+        "sectionCounts": {
+          "vocab": 35,
+          "grammar": 26,
+          "reading": 6,
+          "listening": 24
+        }
+      },
+      {
+        "id": "n5-set-4",
+        "title": "Latihan JLPT N5 – Set Latihan 4",
+        "sectionCounts": {
+          "vocab": 27,
+          "grammar": 36,
+          "reading": 11,
+          "listening": 24
+        }
+      },
+      {
+        "id": "n5-set-5",
+        "title": "Latihan JLPT N5 – Set Latihan 5",
+        "sectionCounts": {
+          "vocab": 35,
+          "grammar": 26,
+          "reading": 6,
+          "listening": 24
+        }
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "sets": [
+      {
+        "id": "n4-set-1",
+        "title": "Latihan JLPT N4 – Set Latihan 1",
+        "sectionCounts": {
+          "vocab": 35,
+          "grammar": 25,
+          "reading": 10,
+          "listening": 28
+        }
+      },
+      {
+        "id": "n4-set-2",
+        "title": "Latihan JLPT N4 – Set Latihan 2",
+        "sectionCounts": {
+          "vocab": 35,
+          "grammar": 25,
+          "reading": 10,
+          "listening": 28
+        }
+      },
+      {
+        "id": "n4-set-3",
+        "title": "Latihan JLPT N4 – Set Latihan 3",
+        "sectionCounts": {
+          "vocab": 35,
+          "grammar": 35,
+          "reading": 10,
+          "listening": 28
+        }
+      },
+      {
+        "id": "n4-set-4",
+        "title": "Latihan JLPT N4 – Set Latihan 4",
+        "sectionCounts": {
+          "vocab": 35,
+          "grammar": 25,
+          "reading": 10,
+          "listening": 28
+        }
+      },
+      {
+        "id": "n4-set-5",
+        "title": "Latihan JLPT N4 – Set Latihan 5",
+        "sectionCounts": {
+          "vocab": 35,
+          "grammar": 25,
+          "reading": 10,
+          "listening": 28
+        }
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "sets": [
+      {
+        "id": "n3-set-1",
+        "title": "Latihan JLPT N3 – Set Latihan 1",
+        "sectionCounts": {
+          "vocab": 35,
+          "grammar": 23,
+          "reading": 16,
+          "listening": 28
+        }
+      },
+      {
+        "id": "n3-set-2",
+        "title": "Latihan JLPT N3 – Set Latihan 2",
+        "sectionCounts": {
+          "vocab": 41,
+          "grammar": 35,
+          "reading": 10,
+          "listening": 28
+        }
+      },
+      {
+        "id": "n3-set-3",
+        "title": "Latihan JLPT N3 – Set Latihan 3",
+        "sectionCounts": {
+          "vocab": 39,
+          "grammar": 35,
+          "reading": 10,
+          "listening": 28
+        }
+      },
+      {
+        "id": "n3-set-4",
+        "title": "Latihan JLPT N3 – Set Latihan 4",
+        "sectionCounts": {
+          "vocab": 39,
+          "grammar": 35,
+          "reading": 10,
+          "listening": 28
+        }
+      },
+      {
+        "id": "n3-set-5",
+        "title": "Latihan JLPT N3 – Set Latihan 5",
+        "sectionCounts": {
+          "vocab": 39,
+          "grammar": 35,
+          "reading": 10,
+          "listening": 28
+        }
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "sets": []
+  },
+  {
+    "level": "N1",
+    "sets": []
+  }
+]

@@ -12,6 +12,7 @@ import {
 
 import { syncNewCollectionUnlocks } from "../lib/profile-collections";
 import { useState, useEffect, useRef, type CSSProperties } from "react";
+import Image from "next/image";
 import type { JLPTTranscript } from "@/lib/jlpt-transcripts";
 import FudeAudioPlayer from "@/components/FudeAudioPlayer";
 import JapaneseReading from "@/components/JapaneseReading";
@@ -42,6 +43,7 @@ interface Question {
   correctOrder?: number[];
   starPosition?: number;
   passage?: string;
+  image?: string;
   audioUrl?: string;
   dialogue?: { speaker: string; jp: string }[];
   itemType?: string;
@@ -60,7 +62,7 @@ type OptionIndexMigration = Partial<Record<SectionId, Record<string, number[]>>>
 const jlptOptionIndexMigrationsBySet = jlptOptionIndexMigrations as unknown as Record<string, OptionIndexMigration>;
 const JLPT_OPTION_ORDER_VERSION = 2;
 // Naikkan angka ini setiap kali soal dalam satu set diganti.
-const JLPT_SET_CONTENT_VERSIONS: Record<string, number> = { "n3-set-1": 2 };
+const JLPT_SET_CONTENT_VERSIONS: Record<string, number> = { "n3-set-1": 3 };
 
 interface JLPTTestSet {
   id: string;
@@ -1498,6 +1500,18 @@ export default function JLPTQuiz({
                             </div>
                           )}
 
+                          {question.image && (
+                            <div className="mb-4 flex w-full justify-center">
+                              <Image
+                                src={question.image}
+                                alt={`Ilustrasi soal listening nomor ${index + 1}`}
+                                width={504}
+                                height={504}
+                                sizes="(max-width: 640px) 100vw, 504px"
+                                className="h-auto max-h-[min(64vh,504px)] w-full max-w-[504px] rounded-2xl object-contain"
+                              />
+                            </div>
+                          )}
                           <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
                             html={questionText}
                             contentClassName="text-[rgb(var(--fp-text))] font-mincho mb-4 text-lg [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
@@ -1651,7 +1665,9 @@ export default function JLPTQuiz({
     currentLevel === "N3" &&
     activeSection === "listening" &&
     currentQ?.listeningPart &&
-    currentQ.listeningPart !== 4
+    (currentQ.listeningPart !== 4 ||
+      currentQ.responseMode === "illustration-audio-options" ||
+      currentQ.responseMode === "audio-only-options")
   );
   const isListeningAudioExamItem = Boolean(
     isTimedExam &&
@@ -1663,7 +1679,9 @@ export default function JLPTQuiz({
     currentLevel === "N3" &&
     activeSection === "listening" &&
     currentQ?.listeningPart === 4 &&
-    currentQ?.itemType === "verbal"
+    currentQ?.itemType === "verbal" &&
+    currentQ?.responseMode !== "illustration-audio-options" &&
+    currentQ?.responseMode !== "audio-only-options"
   );
   // listeningPart tetap mengatur layout/jenis tampilan soal, bukan kunci pemutaran.
   const isListeningExamItem = Boolean(
@@ -2161,6 +2179,20 @@ export default function JLPTQuiz({
                 <span className="text-sm font-semibold text-[rgb(var(--fp-muted))]">
                   {getListeningPartName(currentLevel, currentQ.listeningPart)}
                 </span>
+              </div>
+            )}
+
+            {currentQ.responseMode === "illustration-audio-options" && currentQ.image && (
+              <div className="mb-5 flex w-full justify-center">
+                <Image
+                  src={currentQ.image}
+                  alt={`Ilustrasi soal Part 4 nomor ${currentIndex + 1}`}
+                  width={504}
+                  height={504}
+                  sizes="(max-width: 640px) 100vw, 504px"
+                  className="h-auto max-h-[min(64vh,504px)] w-full max-w-[504px] rounded-2xl object-contain"
+                  priority
+                />
               </div>
             )}
 

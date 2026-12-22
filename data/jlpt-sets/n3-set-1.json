@@ -1618,54 +1618,86 @@
       {
         "question": "取引先の会社で、担当の人がいつ戻るか知りたいです。何と言いますか。",
         "options": [
-          "何時ごろお戻りになる予定でしょうか。",
-          "何時ごろ戻らせていただきましょうか。",
-          "何時ごろお戻しすればよろしいですか。"
+          "1",
+          "2",
+          "3"
         ],
         "answer": 0,
         "explanation": "Untuk menanyakan kapan orang lain kembali dipakai bentuk hormat お戻りになる.",
         "itemType": "verbal",
         "listeningPart": 4,
-        "responseMode": "printed-options"
+        "responseMode": "illustration-audio-options",
+        "image": "/images/jlpt/n3/set1/q16.png",
+        "spokenQuestion": "取引先の会社で、担当の人がいつ戻るか知りたいです。何と言いますか。",
+        "spokenOptions": [
+          "何時ごろお戻りになる予定でしょうか。",
+          "何時ごろ戻らせていただきましょうか。",
+          "何時ごろお戻しすればよろしいですか。"
+        ],
+        "audioUrl": "/audio/jlpt/n3/set1-q16.mp3"
       },
       {
         "question": "部長が重そうな荷物を持っています。何と言いますか。",
         "options": [
-          "持っていただけますか。",
-          "よろしければ、お持ちしましょうか。",
-          "お持ちになりますか。"
+          "1",
+          "2",
+          "3"
         ],
         "answer": 1,
         "explanation": "Menawarkan bantuan kepada atasan memakai bentuk merendah お持ちする.",
         "itemType": "verbal",
         "listeningPart": 4,
-        "responseMode": "printed-options"
+        "responseMode": "illustration-audio-options",
+        "image": "/images/jlpt/n3/set1/q17.png",
+        "spokenQuestion": "部長が重そうな荷物を持っています。何と言いますか。",
+        "spokenOptions": [
+          "持っていただけますか。",
+          "よろしければ、お持ちしましょうか。",
+          "お持ちになりますか。"
+        ],
+        "audioUrl": "/audio/jlpt/n3/set1-q17.mp3"
       },
       {
         "question": "会議の時間に遅れそうなので、先に始めてほしいです。何と言いますか。",
         "options": [
-          "先に始めてもかまいませんか。",
-          "先に始めさせてもらえませんか。",
-          "先に始めていただいてもよろしいですか。"
+          "1",
+          "2",
+          "3"
         ],
         "answer": 2,
         "explanation": "いただいてもよろしいですか meminta lawan bicara yang memulai.",
         "itemType": "verbal",
         "listeningPart": 4,
-        "responseMode": "printed-options"
+        "responseMode": "illustration-audio-options",
+        "image": "/images/jlpt/n3/set1/q18.png",
+        "spokenQuestion": "会議の時間に遅れそうなので、先に始めてほしいです。何と言いますか。",
+        "spokenOptions": [
+          "先に始めてもかまいませんか。",
+          "先に始めさせてもらえませんか。",
+          "先に始めていただいてもよろしいですか。"
+        ],
+        "audioUrl": "/audio/jlpt/n3/set1-q18.mp3"
       },
       {
         "question": "隣の部屋の人の音楽がうるさいので、注意します。何と言いますか。",
         "options": [
-          "すみません、もう少し音を下げさせていただきます。",
-          "すみません、もう少し音を下げていただけると助かるんですが。",
-          "すみません、音を下げてさしあげましょうか。"
+          "1",
+          "2",
+          "3"
         ],
         "answer": 1,
         "explanation": "～ていただけると助かる menyampaikan teguran dengan halus.",
         "itemType": "verbal",
         "listeningPart": 4,
-        "responseMode": "printed-options"
+        "responseMode": "illustration-audio-options",
+        "image": "/images/jlpt/n3/set1/q19.png",
+        "spokenQuestion": "隣の部屋の人の音楽がうるさいので、注意します。何と言いますか。",
+        "spokenOptions": [
+          "すみません、もう少し音を下げさせていただきます。",
+          "すみません、もう少し音を下げていただけると助かるんですが。",
+          "すみません、音を下げてさしあげましょうか。"
+        ],
+        "audioUrl": "/audio/jlpt/n3/set1-q19.mp3"
       },
       {
         "question": "あれ、部長、もうお帰りになったんじゃなかったの？",

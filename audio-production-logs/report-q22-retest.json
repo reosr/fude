@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-22T15:05:23+00:00",
+  "finished_at": "2026-12-22T15:05:57+00:00",
+  "interrupted": false,
+  "requested_items": 1,
+  "completed_items": 0,
+  "failed_items": 1,
+  "failures": [
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set1-q22.mp3",
+      "output": "audio/jlpt/n3/set1-q22.mp3",
+      "error": "'charmap' codec can't encode characters in position 148-170: character maps to <undefined>"
+    }
+  ]
+}

@@ -14,7 +14,12 @@ export function stripListeningSecrets(question: RawQuestion): RawQuestion {
   void _spokenQuestion;
   void _spokenOptions;
   // Pada Quick Response, field question berisi prompt audionya.
-  if (rest.responseMode === "audio-only-options") rest.question = "";
+  if (
+    rest.responseMode === "audio-only-options" ||
+    rest.responseMode === "illustration-audio-options"
+  ) {
+    rest.question = "";
+  }
   return rest;
 }
 

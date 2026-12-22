@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-22T14:52:20+00:00",
+  "finished_at": "2026-12-22T14:54:49+00:00",
+  "interrupted": false,
+  "requested_items": 1,
+  "completed_items": 0,
+  "failed_items": 1,
+  "failures": [
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set1-q05.mp3",
+      "output": "audio/jlpt/n3/set1-q05.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
+    }
+  ]
+}

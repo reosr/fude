@@ -1,0 +1,578 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-22T16:35:12+00:00",
+  "items": {
+    "jlpt-listening:audio/jlpt/n3/set1-q16.mp3": {
+      "fingerprint": "d7e7dbdc7abb2a1c566e585fc6a22f0a4080dfc5ba557dcb3d5a5611cccd5f3f",
+      "output": "audio/jlpt/n3/set1-q16.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "child_male_b",
+        "adult_female": "child_female_c"
+      },
+      "voice_ids": [
+        "child_female_c",
+        "child_male_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.58,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題十六です。質問を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題十六です。質問を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題16です 質問を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 5.22,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.58,
+            "output_duration_seconds": 5.58,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 5.55,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "取引先の会社で、担当の人がいつ戻るか知りたいです。何と言いますか。",
+          "take": 1,
+          "tts_text": "取引先の会社で、担当の人がいつ戻るか知りたいです。何と言いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "取引先の会社で担当の人が、いつ戻るか知りたいです。何と言いますか?",
+          "synthesis_duration_seconds": 5.21,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.55,
+            "output_duration_seconds": 5.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.62,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "一番。何時ごろお戻りになる予定でしょうか。",
+          "take": 1,
+          "tts_text": "一番。何時ごろお戻りになる予定でしょうか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番 何時頃お戻りになる予定でしょうか",
+          "synthesis_duration_seconds": 3.26,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.62,
+            "output_duration_seconds": 3.62,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.92,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "二番。何時ごろ戻らせていただきましょうか。",
+          "take": 1,
+          "tts_text": "二番。何時ごろ戻らせていただきましょうか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 何時頃戻らせていただきましょうか",
+          "synthesis_duration_seconds": 3.56,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.92,
+            "output_duration_seconds": 3.92,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.68,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "三番。何時ごろお戻しすればよろしいですか。",
+          "take": 1,
+          "tts_text": "三番。何時ごろお戻しすればよろしいですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.957,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 何時頃を戻しすればよろしいですか?",
+          "synthesis_duration_seconds": 3.32,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.68,
+            "output_duration_seconds": 3.68,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-22T16:30:41+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q17.mp3": {
+      "fingerprint": "23d52cf76286a51e8ba255b55f794e161e6cf2c733ea672c0c9ea2b69c966614",
+      "output": "audio/jlpt/n3/set1-q17.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_c",
+        "adult_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "elderly_male_c",
+        "fude_default_female",
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.71,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題十七です。質問を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題十七です。質問を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題17です 質問を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 5.35,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.71,
+            "output_duration_seconds": 5.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.89,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "部長が重そうな荷物を持っています。何と言いますか。",
+          "take": 1,
+          "tts_text": "部長が重そうな荷物を持っています。何と言いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "部長が重そうな荷物を持っています 何と言いますか",
+          "synthesis_duration_seconds": 3.53,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.89,
+            "output_duration_seconds": 3.89,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.44,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "一番。持っていただけますか。",
+          "take": 1,
+          "tts_text": "一番。持っていただけますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番、持っていただけますか?",
+          "synthesis_duration_seconds": 2.08,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.44,
+            "output_duration_seconds": 2.44,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.9,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "二番。よろしければ、お持ちしましょうか。",
+          "take": 1,
+          "tts_text": "二番。よろしければ、お持ちしましょうか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 よろしければお持ちしましょうか",
+          "synthesis_duration_seconds": 3.54,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.9,
+            "output_duration_seconds": 3.9,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.6,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "三番。お持ちになりますか。",
+          "take": 1,
+          "tts_text": "三番。お持ちになりますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 お持ちになりますか",
+          "synthesis_duration_seconds": 2.24,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.6,
+            "output_duration_seconds": 2.6,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-22T16:32:00+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q18.mp3": {
+      "fingerprint": "588d1d7c9d59b50cbc3115133294773f81c98143c8d877a4657908e4272fe381",
+      "output": "audio/jlpt/n3/set1-q18.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_b",
+        "adult_female": "child_female_a"
+      },
+      "voice_ids": [
+        "child_female_a",
+        "elderly_male_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.75,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題十八です。質問を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題十八です。質問を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題18です 質問を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 5.39,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.75,
+            "output_duration_seconds": 5.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 5.28,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "会議の時間に遅れそうなので、先に始めてほしいです。何と言いますか。",
+          "take": 1,
+          "tts_text": "会議の時間に遅れそうなので、先に始めてほしいです。何と言いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "会議の時間に遅れそうなので、先に初めて欲しいです。何と言いますか?",
+          "synthesis_duration_seconds": 4.92,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.28,
+            "output_duration_seconds": 5.28,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.6,
+          "sample_rate": 24000,
+          "voice_id": "child_female_a",
+          "http_status": 200,
+          "input_text": "一番。先に始めてもかまいませんか。",
+          "take": 1,
+          "tts_text": "一番。先に始めてもかまいませんか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番、先に始めても構いませんか?",
+          "synthesis_duration_seconds": 3.24,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.6,
+            "output_duration_seconds": 3.6,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.57,
+          "sample_rate": 24000,
+          "voice_id": "child_female_a",
+          "http_status": 200,
+          "input_text": "二番。先に始めさせてもらえませんか。",
+          "take": 1,
+          "tts_text": "二番。先に始めさせてもらえませんか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 先に始めさせてもらえませんか",
+          "synthesis_duration_seconds": 3.21,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.57,
+            "output_duration_seconds": 3.57,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.17,
+          "sample_rate": 24000,
+          "voice_id": "child_female_a",
+          "http_status": 200,
+          "input_text": "三番。先に始めていただいてもよろしいですか。",
+          "take": 1,
+          "tts_text": "三番。先に始めていただいてもよろしいですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 先に始めていただいてもよろしいですか",
+          "synthesis_duration_seconds": 3.81,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.17,
+            "output_duration_seconds": 4.17,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-22T16:33:27+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q19.mp3": {
+      "fingerprint": "627dc3d0338acff10dd1670afb76bdd3b54199801bd9807e6091dd1eeda87698",
+      "output": "audio/jlpt/n3/set1-q19.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "child_male_c",
+        "adult_female": "teen_female_c"
+      },
+      "voice_ids": [
+        "child_male_c",
+        "fude_default_female",
+        "teen_female_c"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.21,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題十九です。質問を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題十九です。質問を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題19です 質問を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 4.85,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.21,
+            "output_duration_seconds": 5.21,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 5.5,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "隣の部屋の人の音楽がうるさいので、注意します。何と言いますか。",
+          "take": 1,
+          "tts_text": "隣の部屋の人の音楽がうるさいので、注意します。何と言いますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "隣の部屋の人の音楽がうるさいので注意します 何と言いますか",
+          "synthesis_duration_seconds": 5.14,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.5,
+            "output_duration_seconds": 5.5,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.78,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "一番。すみません、もう少し音を下げさせていただきます。",
+          "take": 1,
+          "tts_text": "一番。すみません、もう少し音を下げさせていただきます。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "1番すみません もう少し音を下げさせていただきます",
+          "synthesis_duration_seconds": 4.42,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.78,
+            "output_duration_seconds": 4.78,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 5.62,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "二番。すみません、もう少し音を下げていただけると助かるんですが。",
+          "take": 1,
+          "tts_text": "二番。すみません、もう少し音を下げていただけると助かるんですが。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番 すみません もう少し音を下げていただけると助かるんですが",
+          "synthesis_duration_seconds": 5.26,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.62,
+            "output_duration_seconds": 5.62,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.62,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_c",
+          "http_status": 200,
+          "input_text": "三番。すみません、音を下げてさしあげましょうか。",
+          "take": 1,
+          "tts_text": "三番。すみません、音を下げてさしあげましょうか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番、すみません、音を下げて差し上げましょうか?",
+          "synthesis_duration_seconds": 4.44,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.62,
+            "output_duration_seconds": 4.62,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-22T16:35:12+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    }
+  }
+}

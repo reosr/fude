@@ -40,6 +40,7 @@ import "./fude-profile-themes.css";
 import "./profil.css";
 import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
 import FrameSelector from "@/components/FrameSelector";
+import ProfileInsights from "./ProfileInsights";
 
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
 
@@ -854,6 +855,21 @@ export default function Profil() {
             {/* CHARACTER HERO */}
       <section
         className="prof-hero"
+        onPointerMove={(event) => {
+          if (event.pointerType !== "mouse") return;
+          const el = event.currentTarget;
+          const box = el.getBoundingClientRect();
+          const x = (event.clientX - box.left) / box.width;
+          const y = (event.clientY - box.top) / box.height;
+          el.style.setProperty("--mx", `${x * 100}%`);
+          el.style.setProperty("--my", `${y * 100}%`);
+          el.style.setProperty("--px", `${(x - 0.5) * 12}px`);
+          el.style.setProperty("--py", `${(y - 0.5) * 12}px`);
+        }}
+        onPointerLeave={(event) => {
+          event.currentTarget.style.removeProperty("--px");
+          event.currentTarget.style.removeProperty("--py");
+        }}
         style={{
           backgroundImage:
             "radial-gradient(circle at 85% 20%, rgb(var(--fp-accent) / 0.22), transparent 32%), radial-gradient(circle at 10% 100%, rgb(var(--fp-gold-bright) / 0.12), transparent 40%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 65%)",
@@ -861,6 +877,7 @@ export default function Profil() {
           boxShadow: `0 18px 60px rgba(0,0,0,0.35), 0 0 42px rgba(${rankStyle.color}, 0.16)`,
         }}
       >
+        <span aria-hidden="true" className="pi-spot" />
         {/* Ornamen latar diklip di dalam kartu; aura avatar bebas keluar ke atas */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden rounded-[28px]">
           {/* Japanese ornaments */}
@@ -1100,7 +1117,14 @@ export default function Profil() {
             <div
               ref={wheelRef}
               role="group"
-              aria-label="Roda enam keahlian. Seret untuk memutar."
+              aria-label="Roda enam keahlian. Seret atau pakai tombol panah."
+              tabIndex={0}
+              onKeyDown={(event) => {
+                const step = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? 5 : 0;
+                if (!step) return;
+                event.preventDefault();
+                spinWheelTo((selectedStat + step) % 6);
+              }}
               className={`p5-wheel${wheelDragging ? " is-dragging" : ""}`}
               onPointerDown={onWheelDown}
               onPointerMove={onWheelMove}
@@ -1309,6 +1333,17 @@ export default function Profil() {
               </dl>
             </div>
           </div>
+        </section>
+
+        <section>
+          <P5Head
+            index="04"
+            kanji="道"
+            kicker="ARAH • 道しるべ"
+            title="Langkah Selanjutnya"
+            hint="Ketuk kanji untuk menyorot keahlian di roda."
+          />
+          <ProfileInsights rows={statRows} selected={selectedStat} onPick={spinWheelTo} />
         </section>
       </div>
 

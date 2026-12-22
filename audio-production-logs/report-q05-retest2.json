@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-22T14:57:27+00:00",
+  "finished_at": "2026-12-22T14:59:33+00:00",
+  "interrupted": false,
+  "requested_items": 1,
+  "completed_items": 0,
+  "failed_items": 1,
+  "failures": [
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set1-q05.mp3",
+      "output": "audio/jlpt/n3/set1-q05.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Whisper text mismatch (similarity 0.67; expected='ええ'; heard='え'; transcript='え?'); take 2: Whisper text mismatch (similarity 0.67; expected='ええ'; heard='え'; transcript='え?'); take 3: Whisper text mismatch (similarity 0.67; expected='ええ'; heard='え'; transcript='え?')"
+    }
+  ]
+}
