@@ -20,28 +20,6 @@ const KANJI_RE = /[\u4e00-\u9fff]/;
 const BAD_VOCAB_RE = /[～\s（）()・、。]/;
 
 // Kumpulan kosakata per bab dari data Minna no Nihongo (hanya kata berkanji).
-const VOCAB_WORDS: VocabWord[] = (() => {
-  const seen = new Set<string>();
-  const words: VocabWord[] = [];
-  for (const entry of vocabIndex as BabVocabJson[]) {
-    for (const raw of entry.vocab ?? []) {
-      const kanji = raw.kanji?.trim();
-      const kana = raw.kana?.trim();
-      if (!kanji || !kana || !KANJI_RE.test(kanji) || kanji === kana) continue;
-      if (BAD_VOCAB_RE.test(kanji) || BAD_VOCAB_RE.test(kana)) continue;
-      if (kanji.length > 6 || kana.length > 10) continue;
-      const key = `${kanji}|${kana}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
-      words.push({ key, kanji, kana, bab: entry.bab });
-    }
-  }
-  return words;
-})();
-
-const BAB_TITLES = babIndex as { bab: number; title?: string }[];
-const babTitle = (bab: number) => BAB_TITLES.find((b) => b.bab === bab)?.title ?? `Bab ${bab}`;
-
 const shuffle = <T,>(list: T[]): T[] => {
   const copy = [...list];
   for (let i = copy.length - 1; i > 0; i -= 1) {
@@ -161,11 +139,60 @@ export default function ProfileScreen({
 }) {
   const [sel, setSel] = useState(0);
   const [turn, setTurn] = useState(0);
+  const [oniData, setOniData] = useState<{ vocabIndex: BabVocabJson[]; babIndex: BabIndexEntry[] } | null>(null);
+  const [oniDataError, setOniDataError] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/profil/oni-data", { cache: "no-store" })
+      .then((response) => {
+        if (!response.ok) throw new Error("load failed");
+        return response.json() as Promise<{ vocabIndex: BabVocabJson[]; babIndex: BabIndexEntry[] }>;
+      })
+      .then((payload) => {
+        if (active) setOniData(payload);
+      })
+      .catch(() => {
+        if (active) setOniDataError(true);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const vocabWords = useMemo<VocabWord[]>(() => {
+    if (!oniData) return [];
+    const seen = new Set<string>();
+    const words: VocabWord[] = [];
+    for (const entry of oniData.vocabIndex) {
+      for (const raw of entry.vocab ?? []) {
+        const kanji = raw.kanji?.trim();
+        const kana = raw.kana?.trim();
+        if (!kanji || !kana || !KANJI_RE.test(kanji) || kanji === kana) continue;
+        if (BAD_VOCAB_RE.test(kanji) || BAD_VOCAB_RE.test(kana)) continue;
+        if (kanji.length > 6 || kana.length > 10) continue;
+        const key = `${kanji}|${kana}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        words.push({ key, kanji, kana, bab: entry.bab });
+      }
+    }
+    return words;
+  }, [oniData]);
+
+  const babTitles = oniData?.babIndex ?? [];
+  const babTitle = (bab: number) => babTitles.find((b) => b.bab === bab)?.title ?? `Bab ${bab}`;
+
   // Bab yang sudah terbuka: bab yang sedang dipelajari + bab sebelumnya.
   const unlockedBab = Math.min(ONI_MAX_LEVEL, Math.max(1, completed + 1));
 
   const [answered, setAnswered] = useState<Set<string>>(readAnswered);
-  const [quiz, setQuiz] = useState<DuelQuestion | null>(() => makeQuestion(readAnswered(), unlockedBab));
+  const [quiz, setQuiz] = useState<DuelQuestion | null>(null);
+
+  useEffect(() => {
+    if (!oniData || quiz || vocabWords.length === 0) return;
+    setQuiz(makeQuestion(answered, unlockedBab, vocabWords));
+  }, [oniData, quiz, vocabWords, answered, unlockedBab]);
   const [picked, setPicked] = useState<string | null>(null);
   const [run, setRun] = useState(false);
   const [oniLevel, setOniLevel] = useState(readOniLevel);
@@ -188,7 +215,7 @@ export default function ProfileScreen({
   const over = won || lost;
   const maxed = won && fightLevel >= ONI_MAX_LEVEL;
   const levelLocked = oniLevel > unlockedBab;
-  const poolEmpty = !VOCAB_WORDS.some((w) => w.bab <= unlockedBab && !answered.has(w.key));
+  const poolEmpty = vocabWords.length === 0 || !vocabWords.some((w) => w.bab <= unlockedBab && !answered.has(w.key));
   const canFight = !levelLocked && !poolEmpty;
 
   const pick = (i: number) => {
@@ -271,7 +298,7 @@ export default function ProfileScreen({
           setKenki((k) => Math.max(0, k - 25));
           setMissKey((k) => k + 1);
         } else {
-          setQuiz(makeQuestion(answered, unlockedBab));
+          setQuiz(makeQuestion(answered, unlockedBab, vocabWords));
           setPicked(null);
         }
       },
@@ -282,7 +309,8 @@ export default function ProfileScreen({
 
   const start = (lvl = oniLevel) => {
     if (lvl > unlockedBab) return;
-    const nextQuiz = makeQuestion(answered, unlockedBab);
+    if (vocabWords.length === 0) return;
+    const nextQuiz = makeQuestion(answered, unlockedBab, vocabWords);
     if (!nextQuiz) {
       setQuiz(null);
       setRun(false);
