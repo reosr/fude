@@ -562,7 +562,11 @@ export default function ProfileScreen({
         )}
         {!run ? (
           <div className="ps-verdict is-intro">
-            {poolEmpty ? (
+            {oniDataError ? (
+              <p className="ps-verdict__lead">Gagal memuat data Oni. Muat ulang halaman.</p>
+            ) : !oniData ? (
+              <p className="ps-verdict__lead">Memuat data Oni…</p>
+            ) : poolEmpty ? (
               <>
                 <p className="ps-verdict__lead">
                   <b>Kanji {unlockedBab === 1 ? "Bab 1" : `Bab 1–${unlockedBab}`}</b> sudah kamu jawab benar semua.
