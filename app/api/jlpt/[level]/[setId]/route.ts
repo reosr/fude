@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { NextResponse } from "next/server";
 import { enforceApiRateLimit } from "@/lib/api-security";
+import { stripListeningSecrets } from "@/lib/jlpt-transcripts";
 
 export async function GET(
   request: Request,
@@ -71,7 +72,10 @@ export async function GET(
           void _answer;
           void _explanation;
           void _correctOrder;
-          return rest;
+          // Sementara hanya N3, supaya pembahasan N4/N5 tidak berubah.
+          return normalizedLevel === "N3" && sectionId === "listening"
+            ? stripListeningSecrets(rest)
+            : rest;
         });
       }
       setData.sections = cleanSections;
