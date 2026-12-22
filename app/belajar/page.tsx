@@ -229,6 +229,7 @@ export default function Home() {
   const [babLoadError, setBabLoadError] = useState(false);
   const [practiceBank, setPracticeBank] = useState<Record<string, PracticeSentence[]> | null>(null);
   const [babIndex, setBabIndex] = useState<LearningBabMeta[]>([]);
+  const [isBabIndexLoading, setIsBabIndexLoading] = useState(true);
   const allBabs: LearningBabMeta[] = [...babsKanaList, ...babIndex];
 
   const selectBab = (babNumber: number) => {
@@ -284,6 +285,9 @@ export default function Home() {
       })
       .catch(() => {
         if (active) setBabIndex([]);
+      })
+      .finally(() => {
+        if (active) setIsBabIndexLoading(false);
       });
     return () => {
       active = false;
@@ -300,6 +304,11 @@ export default function Home() {
       const selectedMeta = [...babsKanaList, ...babIndex].find(
         (bab) => Number(bab.bab) === Number(selectedBab)
       );
+
+      if (isBabIndexLoading && !selectedMeta) {
+        setIsBabLoading(true);
+        return;
+      }
 
       // Bab Kana sudah tersedia di database hiragana/katakana.
       if (!selectedMeta || selectedMeta.level === "Kana") {
@@ -334,7 +343,7 @@ export default function Home() {
       isActive = false;
       window.clearTimeout(loadTimer);
     };
-  }, [viewMode, selectedBab, babIndex]);
+  }, [viewMode, selectedBab, babIndex, isBabIndexLoading]);
 
   useEffect(() => {
     if (!isLoaded || viewMode !== "detail" || selectedBab <= 0) return;
