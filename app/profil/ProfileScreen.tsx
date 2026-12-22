@@ -212,6 +212,7 @@ export default function ProfileScreen({
   // Bila level tersimpan melampaui bab yang sudah terbuka, turunkan ke level terjauh yang sah.
   useEffect(() => {
     if (run || oniLevel <= unlockedBab) return;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setOniLevel(unlockedBab);
     writeOniLevel(unlockedBab);
     setViewLevel(unlockedBab);
