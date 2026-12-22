@@ -1185,7 +1185,7 @@
           "pause_after_ms": 700
         },
         {
-          "text": "一番。はい、必ず持っていきます。",
+          "text": "一番。はい、忘れずに持ってきます。",
           "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
@@ -1467,7 +1467,7 @@
           "pause_after_ms": 700
         },
         {
-          "text": "一番。はい、午後までに確認します。",
+          "text": "一番。はい、今日中に確認します。",
           "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
@@ -2333,7 +2333,7 @@
           "pause_after_ms": 1000
         },
         {
-          "text": "図書館の新しい利用案内で、変更された点は何ですか。",
+          "text": "この図書館の開館時間について、正しいものはどれですか。",
           "speaker": "narrator",
           "voice_role": "narrator",
           "voice_role_source": "jlpt-narrator-fixed",
@@ -2368,7 +2368,7 @@
           "pause_after_ms": 560
         },
         {
-          "text": "図書館の新しい利用案内で、変更された点は何ですか。",
+          "text": "この図書館の開館時間について、正しいものはどれですか。",
           "speaker": "narrator",
           "voice_role": "narrator",
           "voice_role_source": "jlpt-narrator-fixed",
@@ -4237,7 +4237,7 @@
           "pause_after_ms": 700
         },
         {
-          "text": "一番。会議の開始を三十分遅らせます。",
+          "text": "一番。分かりました。開始を三十分遅らせます。",
           "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
