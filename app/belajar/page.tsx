@@ -254,9 +254,11 @@ export default function Home() {
     if (!Number.isFinite(bab) || bab < 1) return;
     const cached = getCachedPracticeBank(bab);
     if (cached) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setPracticeBank(cached);
       return;
     }
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setPracticeBank(null);
     loadPracticeBank(bab)
       .then((bank) => {

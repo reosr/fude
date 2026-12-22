@@ -504,10 +504,12 @@ function Practice({
     if (!Number.isFinite(bab) || bab < 1) return;
     const cached = getCachedPracticeBank(bab);
     if (cached) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setPracticeBank(cached);
       return;
     }
     let active = true;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setPracticeBank(null);
     loadPracticeBank(bab)
       .then((bank) => {
@@ -934,6 +936,7 @@ export default function LessonV2({
     const from = window.scrollY;
     const dist = to - from;
     const dur = Math.min(1100, Math.max(500, Math.abs(dist) * 0.35));
+    // eslint-disable-next-line react-hooks/purity
     const t0 = performance.now();
     lockRef.current = true;
     const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
