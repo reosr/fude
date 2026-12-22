@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
+import { useRef, useState, useSyncExternalStore, type PointerEvent as ReactPointerEvent, type CSSProperties, type ReactNode } from "react";
 import { RANKS, getRankForLevel } from "@/lib/gamification";
 import {
   GACHA_FRAME_META, RARITY_FX, getFrameRarity, getOwnedGachaFrameTiers,
@@ -24,38 +24,84 @@ export default function LayarKarakter(p: {
   const now = p.stats[pick];
   const frames = Object.entries(GACHA_FRAME_META[side]);
 
-  const node = (row: Stat, i: number) => (
-    <button key={row.short} type="button" aria-pressed={pick === i} onClick={() => setPick(i)}
-      className="lk-node" style={{ "--tone": row.tone, "--fill": `${row.max ? Math.min(100, (row.value / row.max) * 100) : 0}%` } as CSSProperties}>
-      <span className="lk-node__kanji font-mincho">{row.kanji}</span>
-      <span className="lk-node__text"><strong>{row.short}</strong><small>{row.value} / {row.max}</small></span>
-    </button>
-  );
+  const [rot, setRot] = useState(0);
+  const [dragging, setDragging] = useState(false);
+  const moved = useRef(0);
+
+  const turnTo = (i: number) => {
+    setPick(i);
+    setRot((old) => -i * 60 + Math.round((old + i * 60) / 360) * 360);
+  };
+
+  const startDrag = (e: ReactPointerEvent<HTMLDivElement>) => {
+    moved.current = 0;
+    if ((e.target as HTMLElement).closest(".lk-avatar")) return;
+    const box = e.currentTarget.getBoundingClientRect();
+    const angle = (x: number, y: number) => (Math.atan2(y - box.top - box.height / 2, x - box.left - box.width / 2) * 180) / Math.PI;
+    let last = angle(e.clientX, e.clientY), value = rot;
+    const move = (ev: PointerEvent) => {
+      const next = angle(ev.clientX, ev.clientY);
+      const delta = ((next - last + 540) % 360) - 180;
+      last = next; value += delta; moved.current += Math.abs(delta);
+      setRot(value);
+      setPick(((Math.round(-value / 60) % 6) + 6) % 6);
+    };
+    const up = () => {
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("pointerup", up);
+      window.removeEventListener("pointercancel", up);
+      setDragging(false);
+      setRot(Math.round(value / 60) * 60);
+    };
+    setDragging(true);
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", up);
+    window.addEventListener("pointercancel", up);
+  };
+
+  // Titik tiap peringkat di gunung: makin tinggi rank, makin ke atas.
+  const spot = (i: number) => {
+    const up = i / (RANKS.length - 1);
+    return { x: 50 + (i % 2 ? 1 : -1) * 26 * (1 - up), y: 95 - up * 89 };
+  };
+  const reached = RANKS.filter((r) => p.level >= r.from).length;
+  const line = (n: number) => RANKS.slice(0, n).map((_, i) => `${spot(i).x},${spot(i).y}`).join(" ");
 
   return (
     <div className="lk" style={{ "--rank": p.color } as CSSProperties}>
-      <section className="lk-screen"
-        onPointerMove={(e) => {
-          if (e.pointerType !== "mouse") return;
-          const el = e.currentTarget, r = el.getBoundingClientRect();
-          el.style.setProperty("--x", `${(e.clientX - r.left) / r.width - 0.5}`);
-          el.style.setProperty("--y", `${(e.clientY - r.top) / r.height - 0.5}`);
-        }}
-        onPointerLeave={(e) => { e.currentTarget.style.setProperty("--x", "0"); e.currentTarget.style.setProperty("--y", "0"); }}>
+      <section className="lk-screen">
         <span aria-hidden="true" className="lk-bigkanji font-mincho">{p.kanji}</span>
         <div aria-hidden="true" className="lk-rays" />
         {Array.from({ length: 24 }, (_, i) => (
           <i key={i} aria-hidden="true" className="lk-ember" style={{ left: `${(i * 37) % 100}%`, animationDelay: `${-i * 0.45}s`, animationDuration: `${5 + (i % 4)}s` }} />
         ))}
 
-        <div className="lk-col">{p.stats.slice(0, 3).map((r, i) => node(r, i))}</div>
-
+        <div className={`lk-orbit${dragging ? " is-drag" : ""}`} onPointerDown={startDrag}>
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            {p.stats.map((r, i) => {
+              const from = i * 60 - 116 + rot, len = (52 * r.value) / (r.max || 1);
+              return (
+                <g key={r.short} fill="none" strokeWidth="2.4" strokeLinecap="round">
+                  <circle cx="50" cy="50" r="41" pathLength="360" stroke={`rgb(${r.tone} / 0.22)`} strokeDasharray="52 308" transform={`rotate(${from} 50 50)`} />
+                  {r.value > 0 && <circle cx="50" cy="50" r="41" pathLength="360" stroke={`rgb(${r.tone})`} strokeDasharray={`${Math.min(52, len)} 360`} transform={`rotate(${from} 50 50)`} />}
+                </g>
+              );
+            })}
+          </svg>
+          <span aria-hidden="true" className="lk-needle">▼</span>
+          <div className="lk-avatar">{p.children}</div>
+          {p.stats.map((r, i) => {
+            const a = ((i * 60 - 90 + rot) * Math.PI) / 180;
+            return (
+              <button key={r.short} type="button" aria-pressed={pick === i} className="lk-seal" onClick={() => { if (moved.current < 5) turnTo(i); }}
+                style={{ left: `${50 + 41 * Math.cos(a)}%`, top: `${50 + 41 * Math.sin(a)}%`, "--tone": r.tone } as CSSProperties}>
+                <span className="font-mincho">{r.kanji}</span>
+                <small>{r.short}</small>
+              </button>
+            );
+          })}
+        </div>
         <div className="lk-hero">
-          <div className="lk-avatar">
-            <div aria-hidden="true" className="lk-sigil" />
-            <i key={pick} aria-hidden="true" className="lk-burst" style={{ "--tone": now.tone } as CSSProperties} />
-            {p.children}
-          </div>
           <h2 className="lk-name">{p.name}</h2>
           {p.badge}
           <div className="lk-exp">
@@ -69,22 +115,26 @@ export default function LayarKarakter(p: {
           </div>
         </div>
 
-        <div className="lk-col">{p.stats.slice(3).map((r, i) => node(r, i + 3))}</div>
-
-        <p key={pick} className="lk-info"><strong>{now.label}.</strong> {now.desc}</p>
+        <p key={pick} className="lk-info"><strong>{now.label}: {now.value} / {now.max}.</strong> {now.desc}</p>
       </section>
 
       <section>
         <h3 className="lk-title font-mincho">Jalan Peringkat</h3>
-        <ol className="lk-ranks">
-          {RANKS.map((r) => (
-            <li key={r.name} className={r.name === rank.name ? "is-now" : p.level >= r.from ? "is-done" : ""}>
-              <span className="lk-medal font-mincho">{r.kanji.slice(0, 1)}</span>
-              <strong>{r.name}</strong>
-              <small>LV {r.from}</small>
-            </li>
-          ))}
-        </ol>
+        <div className="lk-mount">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path className="lk-peak" d="M0 100 L28 45 L38 55 L50 3 L63 52 L72 42 L100 100Z" />
+            <polyline className="lk-trail" points={line(RANKS.length)} />
+            <polyline className="lk-trail lk-trail--done" points={line(reached)} />
+          </svg>
+          <ol>
+            {RANKS.map((r, i) => (
+              <li key={r.name} style={{ left: `${spot(i).x}%`, top: `${spot(i).y}%` }} className={`${r.name === rank.name ? "is-now" : p.level >= r.from ? "is-done" : ""}${i % 2 ? "" : " is-left"}`}>
+                <span className="lk-medal font-mincho">{r.kanji.slice(0, 1)}</span>
+                <span className="lk-tag"><strong>{r.name}</strong><small>{r.name === rank.name ? "Kamu di sini" : `LV ${r.from}`}</small></span>
+              </li>
+            ))}
+          </ol>
+        </div>
       </section>
 
       <section>
@@ -100,10 +150,10 @@ export default function LayarKarakter(p: {
             const has = owned.includes(Number(t));
             const fx = RARITY_FX[getFrameRarity(Number(t))];
             return (
-              <button key={`${side}${t}`} type="button" disabled={!has} onClick={p.onOpenFrames}
-                className="lk-card" style={{ "--c": fx.css } as CSSProperties}>
-                <span className="lk-card__kanji font-mincho">{has ? meta.kanji : "？"}</span>
-                <strong>{has ? meta.name : "Terkunci"}</strong>
+              <button key={`${side}${t}`} type="button" onClick={p.onOpenFrames}
+                className={`lk-card${has ? "" : " is-locked"}`} style={{ "--c": fx.css } as CSSProperties}>
+                <span aria-hidden="true" className="lk-sil"><i /><b className="font-mincho">{meta.kanji}</b></span>
+                <strong>{meta.name}</strong>
                 <small>{"★".repeat(fx.stars)}</small>
               </button>
             );
