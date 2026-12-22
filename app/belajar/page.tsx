@@ -334,7 +334,7 @@ export default function Home() {
       isActive = false;
       window.clearTimeout(loadTimer);
     };
-  }, [viewMode, selectedBab]);
+  }, [viewMode, selectedBab, babIndex]);
 
   useEffect(() => {
     if (!isLoaded || viewMode !== "detail" || selectedBab <= 0) return;
