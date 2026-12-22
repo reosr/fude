@@ -1664,8 +1664,9 @@
         "explanation": "買った本を贈り物にしたいので、店員に包装をお願いする場面です。「プレゼント用に包んでいただけますか」と丁寧に依頼する表現が適切です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
-        "dialogue": []
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set3/q16.svg"
       },
       {
         "question": "同僚に歓迎会に誘われました。喜んで参加すると伝えるには、何と言いますか。",
@@ -1684,8 +1685,9 @@
         "explanation": "歓迎会への誘いを喜んで受ける場面です。「ぜひ参加させてください」と前向きに答えるのが自然です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
-        "dialogue": []
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set3/q17.svg"
       },
       {
         "question": "駅で乗り換え方法が分からず、駅員に行き方を尋ねます。何と言いますか。",
@@ -1704,8 +1706,9 @@
         "explanation": "目的のホームへの行き方を駅員に尋ねる場面です。「どう行けばよろしいでしょうか」と尋ねる表現が適切です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
-        "dialogue": []
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set3/q18.svg"
       },
       {
         "question": "友人が試験に合格したと聞き、お祝いの言葉を伝えます。何と言いますか。",
@@ -1724,8 +1727,9 @@
         "explanation": "友人がすでに合格したと分かったので、「合格おめでとう」と祝う表現が適切です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
-        "dialogue": []
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set3/q19.svg"
       },
       {
         "question": "同僚から、明日の会議資料を忘れずに持参するよう頼まれました。どう返事をしますか。",
