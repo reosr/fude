@@ -2,13 +2,14 @@
 
 import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { awardXpOnce, VOCAB_PRACTICE_XP, type LevelInfo } from "@/lib/gamification";
 import vocabIndex from "@/data/vocab-index.json";
 import babIndex from "@/data/bab-index.json";
 import "./profil-screen.css";
-import Aura from "./Aura";
-import OniBattleFx from "@/components/OniBattleFx";
+const Aura = dynamic(() => import("./Aura"), { ssr: false });
+const OniBattleFx = dynamic(() => import("@/components/OniBattleFx"), { ssr: false });
 
 type Skill = { kanji: string; short: string; label: string; desc: string; value: number; max: number };
 

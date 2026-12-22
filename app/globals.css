@@ -2562,3 +2562,13 @@ html[data-anim-paused="true"] * {
   pointer-events: none;
   opacity: 0.55;
 }
+
+/* ===== Optimasi perangkat rendah: turunkan efek mahal tanpa mengubah layout ===== */
+html[data-fude-tier="low"] .backdrop-blur-sm { backdrop-filter: blur(2px) !important; -webkit-backdrop-filter: blur(2px) !important; }
+html[data-fude-tier="low"] .backdrop-blur-md { backdrop-filter: blur(3px) !important; -webkit-backdrop-filter: blur(3px) !important; }
+html[data-fude-tier="low"] .backdrop-blur-lg { backdrop-filter: blur(4px) !important; -webkit-backdrop-filter: blur(4px) !important; }
+html[data-fude-tier="low"] .backdrop-blur-xl { backdrop-filter: blur(4px) !important; -webkit-backdrop-filter: blur(4px) !important; }
+html[data-fude-tier="low"] .backdrop-blur-2xl { backdrop-filter: blur(5px) !important; -webkit-backdrop-filter: blur(5px) !important; }
+html[data-fude-tier="low"] .animate-orb-1,
+html[data-fude-tier="low"] .animate-orb-2,
+html[data-fude-tier="low"] .animate-orb-3 { animation: none !important; }
