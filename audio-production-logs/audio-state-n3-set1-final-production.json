@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T14:01:30+00:00",
+  "updated_at": "2026-12-22T14:04:32+00:00",
   "items": {
     "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
       "fingerprint": "7df99263859a44e998ce815fc041f662e03d6bffcf462d51ea5106c39b44a20a",
@@ -2119,6 +2119,199 @@
         }
       ],
       "generated_at": "2026-12-22T14:01:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q10.mp3": {
+      "fingerprint": "0a29bf3bd0b051e96d35949f3d8098891c0fbe8c8090c6d186b9c295a29cdba4",
+      "output": "audio/jlpt/n3/set1-q10.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_a",
+        "adult_female": "elderly_female_c"
+      },
+      "voice_ids": [
+        "elderly_female_c",
+        "elderly_male_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.64,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題十です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題十です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題10ですまず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 8.28,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.64,
+            "output_duration_seconds": 8.64,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 7.56,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "会社で男の人と女の人が話しています。女の人は今度の社員食堂の何がいいと言っていますか。",
+          "take": 1,
+          "tts_text": "会社で男の人と女の人が話しています。女の人は今度の社員食堂の何がいいと言っていますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "会社で男の人と女の人が話しています 女の人は今度の社員食堂の何がいいと言っていますか",
+          "synthesis_duration_seconds": 7.2,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 7.56,
+            "output_duration_seconds": 7.56,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 5.56,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_a",
+          "http_status": 200,
+          "input_text": "食堂、新しくなってどう？僕は種類が増えてうれしいけど。",
+          "take": 1,
+          "tts_text": "食堂、新しくなってどう？僕は種類が増えてうれしいけど。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "食堂、新しくなってどう? 僕は種類が増えて嬉しいけど",
+          "synthesis_duration_seconds": 5.2,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 5.56,
+            "output_duration_seconds": 5.56,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.94,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "迷うから、私はそんなに。",
+          "take": 1,
+          "tts_text": "迷うから、私はそんなに。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "迷うから私はそんなに",
+          "synthesis_duration_seconds": 2.58,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.94,
+            "output_duration_seconds": 2.94,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.84,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_a",
+          "http_status": 200,
+          "input_text": "席が広くなったよね。",
+          "take": 1,
+          "tts_text": "席が広くなったよね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "席が広くなったよね",
+          "synthesis_duration_seconds": 1.48,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.84,
+            "output_duration_seconds": 1.84,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 15.33,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "でも、相変わらず昼は並ぶでしょう。値段もちょっと上がったし。ただね、ご飯もおかずも、小さいのが頼めるようになったじゃない。前は残すのが悪くて、無理して食べてたから、あれは本当に助かる。",
+          "take": 1,
+          "tts_text": "でも、相変わらず昼は並ぶでしょう。値段もちょっと上がったし。ただね、ご飯もおかずも、小さいのが頼めるようになったじゃない。前は残すのが悪くて、無理して食べてたから、あれは本当に助かる。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "でも相変わらず昼は並ぶでしょう値段もちょっと上がったし ただねご飯もおかずも小さいのが頼めるようになったじゃない前は残すのが悪くて無理して食べてたからあれは本当に助かる",
+          "synthesis_duration_seconds": 14.97,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 15.33,
+            "output_duration_seconds": 15.33,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 7.56,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "会社で男の人と女の人が話しています。女の人は今度の社員食堂の何がいいと言っていますか。",
+          "take": 1,
+          "tts_text": "会社で男の人と女の人が話しています。女の人は今度の社員食堂の何がいいと言っていますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "会社で男の人と女の人が話しています 女の人は今度の社員食堂の何がいいと言っていますか",
+          "synthesis_duration_seconds": 7.2,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 7.56,
+            "output_duration_seconds": 7.56,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T14:04:32+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
