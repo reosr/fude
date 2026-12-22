@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:17:26+00:00",
+  "updated_at": "2026-12-22T13:21:24+00:00",
   "items": {
     "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
       "fingerprint": "7df99263859a44e998ce815fc041f662e03d6bffcf462d51ea5106c39b44a20a",
@@ -561,6 +561,274 @@
         }
       ],
       "generated_at": "2026-12-22T13:17:26+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q03.mp3": {
+      "fingerprint": "8d2629f76c4f13e14568ed890afadda84e24d53f7914a060c74bb0ca87455980",
+      "output": "audio/jlpt/n3/set1-q03.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "adult_male_b",
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c",
+        "adult_male_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.96,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題3ですまず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 7.6,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 7.96,
+            "output_duration_seconds": 7.96,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 6.7,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "美容院で店長と女の店員が話しています。女の店員はこのあとまず何をしますか。",
+          "take": 1,
+          "tts_text": "美容院で店長と女の店員が話しています。女の店員はこのあとまず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.96,
+          "verify_tail_ok": true,
+          "verify_heard_text": "美容院で店長と女の店員が話しています女の店員はこの後まず何をしますか?",
+          "synthesis_duration_seconds": 6.34,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 6.7,
+            "output_duration_seconds": 6.7,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.27,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "山口さんが熱を出して、今日は休むって。",
+          "take": 1,
+          "tts_text": "山口さんが熱を出して、今日は休むって。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "山口さんが熱を出して、今日は休むって!",
+          "synthesis_duration_seconds": 3.04,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.27,
+            "output_duration_seconds": 3.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.87,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "えっ、午後は予約がいっぱいですよね。",
+          "take": 1,
+          "tts_text": "えっ、午後は予約がいっぱいですよね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.97,
+          "verify_tail_ok": true,
+          "verify_heard_text": "え、午後は予約がいっぱいですよね",
+          "synthesis_duration_seconds": 2.51,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.87,
+            "output_duration_seconds": 2.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.37,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "うん。二時のお客さん二人が重なってしまうんだ。",
+          "take": 1,
+          "tts_text": "うん。二時のお客さん二人が重なってしまうんだ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、2時のお客さん、二人が重なってしまうんだ",
+          "synthesis_duration_seconds": 4.13,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.37,
+            "output_duration_seconds": 4.37,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.54,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "新しく入った人にお願いするわけには。",
+          "take": 1,
+          "tts_text": "新しく入った人にお願いするわけには。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "新しく入った人にお願いするわけには",
+          "synthesis_duration_seconds": 2.18,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.54,
+            "output_duration_seconds": 2.54,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 6.5,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "まだ一人で任せるのは早いよ。どちらかに三時にしていただけないか、電話してみてくれる？",
+          "take": 1,
+          "tts_text": "まだ一人で任せるのは早いよ。どちらかに三時にしていただけないか、電話してみてくれる？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "まだ一人で任せるのは早いよどちらかにサンジにしていただけないか電話してみてくれる",
+          "synthesis_duration_seconds": 6.27,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 6.5,
+            "output_duration_seconds": 6.5,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.96,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "はい。タオルの洗濯が途中なんですけど。",
+          "take": 1,
+          "tts_text": "はい。タオルの洗濯が途中なんですけど。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "はい、タオルの洗濯が途中なんですけど。",
+          "synthesis_duration_seconds": 2.6,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.96,
+            "output_duration_seconds": 2.96,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.09,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_b",
+          "http_status": 200,
+          "input_text": "それは僕が代わるから、お客さんが家を出る前に、急いで。",
+          "take": 1,
+          "tts_text": "それは僕が代わるから、お客さんが家を出る前に、急いで。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それは僕が変わるから、お客さんが家を出る前に急いで",
+          "synthesis_duration_seconds": 3.73,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.09,
+            "output_duration_seconds": 4.09,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 6.7,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "美容院で店長と女の店員が話しています。女の店員はこのあとまず何をしますか。",
+          "take": 1,
+          "tts_text": "美容院で店長と女の店員が話しています。女の店員はこのあとまず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.96,
+          "verify_tail_ok": true,
+          "verify_heard_text": "美容院で店長と女の店員が話しています女の店員はこの後まず何をしますか?",
+          "synthesis_duration_seconds": 6.34,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 6.7,
+            "output_duration_seconds": 6.7,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T13:21:24+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
