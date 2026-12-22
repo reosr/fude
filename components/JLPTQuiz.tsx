@@ -44,6 +44,7 @@ interface Question {
   starPosition?: number;
   passage?: string;
   image?: string;
+  imageCropPosition?: "0% 0%" | "100% 0%" | "0% 100%" | "100% 100%";
   audioUrl?: string;
   dialogue?: { speaker: string; jp: string }[];
   itemType?: string;
@@ -62,7 +63,13 @@ type OptionIndexMigration = Partial<Record<SectionId, Record<string, number[]>>>
 const jlptOptionIndexMigrationsBySet = jlptOptionIndexMigrations as unknown as Record<string, OptionIndexMigration>;
 const JLPT_OPTION_ORDER_VERSION = 2;
 // Naikkan angka ini setiap kali soal dalam satu set diganti.
-const JLPT_SET_CONTENT_VERSIONS: Record<string, number> = { "n3-set-1": 3 };
+const JLPT_SET_CONTENT_VERSIONS: Record<string, number> = {
+  "n3-set-1": 3,
+  "n3-set-2": 2,
+  "n3-set-3": 2,
+  "n3-set-4": 2,
+  "n3-set-5": 2,
+};
 
 interface JLPTTestSet {
   id: string;
@@ -2184,14 +2191,15 @@ export default function JLPTQuiz({
 
             {currentQ.responseMode === "illustration-audio-options" && currentQ.image && (
               <div className="mb-5 flex w-full justify-center">
-                <Image
-                  src={currentQ.image}
-                  alt={`Ilustrasi soal Part 4 nomor ${currentIndex + 1}`}
-                  width={504}
-                  height={504}
-                  sizes="(max-width: 640px) 100vw, 504px"
-                  className="h-auto max-h-[min(64vh,504px)] w-full max-w-[504px] rounded-2xl object-contain"
-                  priority
+                <div
+                  role="img"
+                  aria-label={`Ilustrasi soal Part 4 nomor ${currentIndex + 1}`}
+                  className="aspect-[7/4] w-full max-w-[504px] overflow-hidden rounded-2xl bg-no-repeat"
+                  style={{
+                    backgroundImage: `url("${currentQ.image}")`,
+                    backgroundSize: "200% 200%",
+                    backgroundPosition: currentQ.imageCropPosition ?? "0% 0%",
+                  }}
                 />
               </div>
             )}
