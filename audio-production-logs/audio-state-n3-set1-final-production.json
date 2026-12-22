@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T14:21:20+00:00",
+  "updated_at": "2026-12-22T14:23:43+00:00",
   "items": {
     "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
       "fingerprint": "7df99263859a44e998ce815fc041f662e03d6bffcf462d51ea5106c39b44a20a",
@@ -3357,6 +3357,149 @@
         }
       ],
       "generated_at": "2026-12-22T14:21:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q23.mp3": {
+      "fingerprint": "a69d4d03690f194a20bc1e76c3d02e9606b9cd2c5bcd96660d09a460bf72efa1",
+      "output": "audio/jlpt/n3/set1-q23.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "adult_female_c",
+        "adult_male": "child_male_a"
+      },
+      "voice_ids": [
+        "adult_female_c",
+        "child_male_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.25,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題二十三です。質問を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題二十三です。質問を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題23です 質問を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 4.89,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.25,
+            "output_duration_seconds": 5.25,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "山田さん、今日はどうも仕事どころじゃなさそうだね。",
+          "take": 1,
+          "tts_text": "山田さん、今日はどうも仕事どころじゃなさそうだね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "山田さん 今日はどうも仕事どころじゃなさそうだね",
+          "synthesis_duration_seconds": 3.39,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.75,
+            "output_duration_seconds": 3.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.22,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "一番。ええ、仕事がはかどっていますね。",
+          "take": 1,
+          "tts_text": "一番。ええ、仕事がはかどっていますね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.947,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番 えっ仕事がはかどっていますね",
+          "synthesis_duration_seconds": 3.86,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.22,
+            "output_duration_seconds": 4.22,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.24,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "二番。お子さんが熱を出したそうですよ。",
+          "take": 1,
+          "tts_text": "二番。お子さんが熱を出したそうですよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番お子さんが熱を出したそうですよ",
+          "synthesis_duration_seconds": 2.88,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.24,
+            "output_duration_seconds": 3.24,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.5,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "三番。どこで仕事をしているんでしょうね。",
+          "take": 1,
+          "tts_text": "三番。どこで仕事をしているんでしょうね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番 どこで仕事をしているんでしょうね",
+          "synthesis_duration_seconds": 3.14,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.5,
+            "output_duration_seconds": 3.5,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        }
+      ],
+      "generated_at": "2026-12-22T14:23:43+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
