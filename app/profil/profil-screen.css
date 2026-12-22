@@ -1,0 +1,27 @@
+.ps { display: grid; gap: 16px; align-items: start; }
+@media (min-width: 800px) { .ps { grid-template-columns: 320px minmax(0, 1fr); } }
+.ps-card { padding: 22px; border-radius: 20px; border: 1px solid rgb(var(--fp-gold) / .3); background: rgb(var(--fp-card-deep)); color: rgb(var(--fp-muted)); font-size: 13px; }
+.ps button { padding: 10px 14px; border-radius: 10px; border: 1px solid rgb(var(--fp-gold) / .35); color: rgb(var(--fp-text)); cursor: pointer; }
+.ps button:focus-visible { outline: 2px solid rgb(var(--fp-gold-bright)); outline-offset: 2px; }
+.ps .ps-main, .ps-tabs button[aria-pressed="true"] { background: rgb(var(--fp-gold)); color: rgb(var(--fp-card-deep)); font-weight: 800; }
+.ps-me { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+.ps-me h2 { margin-top: 8px; font-size: 26px; font-weight: 900; color: rgb(var(--fp-text)); overflow-wrap: anywhere; }
+.ps-me > button { width: 100%; }
+.ps-bar { display: block; width: 100%; height: 8px; margin-top: 6px; overflow: hidden; border-radius: 9px; background: rgb(var(--fp-track)); }
+.ps-bar i { display: block; height: 100%; background: rgb(var(--fp-accent)); transition: width .6s; }
+.ps-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.ps-skills li + li { margin-top: 8px; }
+.ps .ps-skills button { display: grid; grid-template-columns: 40px 1fr auto; align-items: center; gap: 12px; width: 100%; text-align: left; }
+.ps-skills b { font-size: 26px; color: rgb(var(--fp-gold-bright)); }
+.ps-skills em { font-style: normal; font-weight: 800; }
+.ps-skills p { padding: 8px 14px; }
+.ps-road { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; }
+.ps-road li { display: grid; place-items: center; padding: 14px 6px; border-radius: 14px; border: 1px dashed rgb(var(--fp-line) / .25); }
+.ps-road b { font-size: 24px; color: rgb(var(--fp-text)); }
+.ps-road .is-done { border: 1px solid rgb(var(--fp-success)); background: rgb(var(--fp-success) / .15); }
+.ps-road .is-now { border: 2px solid rgb(var(--fp-accent)); background: rgb(var(--fp-accent) / .18); }
+.ps-duel { text-align: center; }
+.ps-duel strong { display: block; font-size: 96px; color: rgb(var(--fp-text)); }
+.ps-duel div { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+.ps .ps-duel .is-right { background: rgb(var(--fp-success) / .35); }
+.ps .ps-duel .is-wrong { background: rgb(var(--fp-accent) / .4); }
