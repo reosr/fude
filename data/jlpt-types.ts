@@ -14,7 +14,7 @@ export interface JLPTQuestionData {
   itemType?: string;
   mondai?: string;
   instruction?: string;
-  listeningPart?: 1 | 2 | 3 | 4;
+  listeningPart?: 1 | 2 | 3 | 4 | 5;
   responseMode?: "printed-options" | "illustration-audio-options" | "audio-only-options";
   spokenQuestion?: string;
   spokenOptions?: string[];
