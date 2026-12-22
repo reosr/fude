@@ -191,6 +191,7 @@ export default function ProfileScreen({
 
   useEffect(() => {
     if (!oniData || quiz || vocabWords.length === 0) return;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setQuiz(makeQuestion(answered, unlockedBab, vocabWords));
   }, [oniData, quiz, vocabWords, answered, unlockedBab]);
   const [picked, setPicked] = useState<string | null>(null);
@@ -305,7 +306,7 @@ export default function ProfileScreen({
       picked === null ? 7000 : 1100
     );
     return () => window.clearTimeout(id);
-  }, [run, over, picked, quiz, hearts, answered, unlockedBab]);
+  }, [run, over, picked, quiz, hearts, answered, unlockedBab, vocabWords]);
 
   const start = (lvl = oniLevel) => {
     if (lvl > unlockedBab) return;
