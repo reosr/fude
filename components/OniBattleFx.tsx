@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { getDeviceTier } from "@/lib/device-tier";
 
 /**
  * Latar WebGL2 untuk duel Oni: segel 鬼, kabut tinta, bara, gelombang kejut
@@ -201,7 +202,7 @@ void main(){
   o = vec4(col, 1.);
 }`;
 
-const TARGET_FPS = 60;
+
 
 export default function OniBattleFx({
   className,
@@ -336,13 +337,16 @@ export default function OniBattleFx({
     let lastColor = -10000;
     let stopped = false;
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const deviceTier = getDeviceTier();
+    const targetFps = deviceTier === "low" ? 30 : deviceTier === "mid" ? 45 : 60;
+    const dprCap = deviceTier === "low" ? 1 : deviceTier === "mid" ? 1.25 : 1.5;
+    const edge = deviceTier === "low" ? 480 : deviceTier === "mid" ? 640 : 760;
 
     const syncSize = () => {
       const cw = canvas.clientWidth;
       const ch = canvas.clientHeight;
       if (!cw || !ch) return false;
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      const edge = 760;
+      const dpr = Math.min(window.devicePixelRatio || 1, dprCap);
       const scale = Math.min(dpr, edge / Math.max(cw, ch));
       const w = Math.max(1, Math.round(cw * scale));
       const h = Math.max(1, Math.round(ch * scale));
@@ -393,7 +397,7 @@ export default function OniBattleFx({
     const loop = (now: number) => {
       raf = 0;
       if (stopped || !visible) return;
-      if (now - last >= 1000 / TARGET_FPS - 1) {
+      if (now - last >= 1000 / targetFps - 1) {
         last = now;
         draw(now, true);
       }
