@@ -1089,21 +1089,21 @@
         },
         {
           "text": "一番。ええ、まだ帰っていらっしゃいません。",
-          "speaker": "adult_female",
+          "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "二番。それが、忘れ物をなさったらしくて。",
-          "speaker": "adult_male",
-          "voice_role": "adult_male",
+          "speaker": "response",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "三番。じゃ、お先に失礼します。",
-          "speaker": "adult_female",
+          "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
@@ -1136,21 +1136,21 @@
         },
         {
           "text": "一番。ご期待に添えず、申し訳ありません。",
-          "speaker": "adult_male",
+          "speaker": "response",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "二番。いえ、頼んでくだされば、やりましたのに。",
-          "speaker": "adult_female",
-          "voice_role": "adult_female",
+          "speaker": "response",
+          "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "三番。はい、喜んでお引き受けします。",
-          "speaker": "adult_male",
+          "speaker": "response",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
@@ -1183,21 +1183,21 @@
         },
         {
           "text": "一番。いいえ、かまいませんよ、どうぞ。",
-          "speaker": "adult_female",
+          "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "二番。ええ、また来てもらいます。",
-          "speaker": "adult_male",
-          "voice_role": "adult_male",
+          "speaker": "response",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "三番。とんでもない。すっかりごちそうになりました。",
-          "speaker": "adult_female",
+          "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
@@ -1230,21 +1230,21 @@
         },
         {
           "text": "一番。ええ、仕事がはかどっていますね。",
-          "speaker": "adult_male",
+          "speaker": "response",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "二番。お子さんが熱を出したそうですよ。",
-          "speaker": "adult_female",
-          "voice_role": "adult_female",
+          "speaker": "response",
+          "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "三番。どこで仕事をしているんでしょうね。",
-          "speaker": "adult_male",
+          "speaker": "response",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
@@ -1277,21 +1277,21 @@
         },
         {
           "text": "一番。持ってきておいて、よかったですね。",
-          "speaker": "adult_female",
+          "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "二番。ええ、持ってこなければよかったですね。",
-          "speaker": "adult_male",
-          "voice_role": "adult_male",
+          "speaker": "response",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "三番。よかったら、駅まで一緒に入っていきませんか。",
-          "speaker": "adult_female",
+          "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
@@ -1324,21 +1324,21 @@
         },
         {
           "text": "一番。いいですよ。何部ずつ要りますか。",
-          "speaker": "adult_male",
+          "speaker": "response",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "二番。じゃ、お願いしてもいいですか。",
-          "speaker": "adult_female",
-          "voice_role": "adult_female",
+          "speaker": "response",
+          "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "三番。いえ、ついでで結構です。",
-          "speaker": "adult_male",
+          "speaker": "response",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
@@ -1371,21 +1371,21 @@
         },
         {
           "text": "一番。いや、受けたかいがあったよ。",
-          "speaker": "adult_female",
+          "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "二番。そうだね。だめでもともとだし。",
-          "speaker": "adult_male",
-          "voice_role": "adult_male",
+          "speaker": "response",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "三番。うん、もう受けてみたところ。",
-          "speaker": "adult_female",
+          "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
@@ -1418,21 +1418,21 @@
         },
         {
           "text": "一番。うん、迎えに来てくれて助かった。",
-          "speaker": "adult_male",
+          "speaker": "response",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "二番。じゃ、今から連絡してくれる？",
-          "speaker": "adult_female",
-          "voice_role": "adult_female",
+          "speaker": "response",
+          "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "三番。こんな遅い時間に悪いと思って。",
-          "speaker": "adult_male",
+          "speaker": "response",
           "voice_role": "adult_male",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
@@ -1465,21 +1465,21 @@
         },
         {
           "text": "一番。でも、この耳で確かに聞いたんだ。",
-          "speaker": "adult_female",
+          "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "二番。うん、言うと思ってた。",
-          "speaker": "adult_male",
-          "voice_role": "adult_male",
+          "speaker": "response",
+          "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
         },
         {
           "text": "三番。じゃ、言わないでおくよ。",
-          "speaker": "adult_female",
+          "speaker": "response",
           "voice_role": "adult_female",
           "voice_role_source": "jlpt-character-rotation",
           "pause_after_ms": 800
