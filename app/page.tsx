@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { GraduationCap, Trophy } from "lucide-react";
+import { Brush, GraduationCap, Trophy } from "lucide-react";
 import HomeOverview from "../components/HomeOverview";
 import HomeGacha from "../components/HomeGacha";
 import DailyProgress from "../components/DailyProgress";
@@ -48,20 +48,62 @@ export default function Dashboard() {
       {/* LATIHAN KOSAKATA */}
       <Link
         href="/latihan-kosakata"
-        className="group relative block overflow-hidden rounded-3xl border border-[rgb(var(--fp-gold)/0.35)] bg-gradient-to-br from-[rgb(var(--fp-card))] via-[rgb(var(--fp-card-deep))] to-[rgb(var(--fp-card-raised))] p-6 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:border-[rgb(var(--fp-gold))] hover:shadow-2xl"
+        className="group relative block overflow-hidden rounded-3xl border border-[var(--fude-border)] bg-[linear-gradient(135deg,var(--fude-surface-card),var(--fude-surface-raised))] p-6 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:border-[var(--fude-secondary)] hover:shadow-2xl"
       >
-        <div className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-[rgb(var(--fp-gold)/0.15)] blur-3xl transition group-hover:bg-[rgb(var(--fp-gold)/0.25)]" />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full blur-3xl"
+          style={{ background: "color-mix(in srgb, var(--fude-secondary) 20%, transparent)" }}
+        />
         <div className="relative flex items-center gap-4">
-          <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[rgb(var(--fp-gold))] text-black shadow-lg transition group-hover:scale-110">
+          <div
+            className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl shadow-lg transition group-hover:scale-110"
+            style={{ background: "var(--fude-secondary)", color: "var(--fude-page-bg)" }}
+          >
             <GraduationCap size={28} />
           </div>
           <div className="flex-1">
-            <h3 className="text-xl font-black text-[rgb(var(--fp-text))]">Latihan Kosakata</h3>
-            <p className="text-sm text-[rgb(var(--fp-dim))]">
+            <h3 className="text-xl font-black text-[var(--fude-text)]">Latihan Kosakata</h3>
+            <p className="text-sm text-[var(--fude-text-muted)]">
               Uji hafalan kosakata dari bab yang sudah terbuka. Pilih arti, bangun streak, dan dengar pengucapan.
             </p>
           </div>
-          <span className="rounded-full bg-[rgb(var(--fp-gold)/0.15)] px-4 py-2 text-sm font-bold text-[rgb(var(--fp-gold))] transition group-hover:bg-[rgb(var(--fp-gold))] group-hover:text-black">
+          <span
+            className="rounded-full px-4 py-2 text-sm font-bold transition group-hover:brightness-110"
+            style={{ background: "var(--fude-secondary)", color: "var(--fude-page-bg)" }}
+          >
+            Mulai
+          </span>
+        </div>
+      </Link>
+
+      {/* LATIHAN KUAS */}
+      <Link
+        href="/latihan-kuas"
+        className="group relative block overflow-hidden rounded-3xl border border-[var(--fude-border)] bg-[linear-gradient(135deg,var(--fude-surface-card),var(--fude-surface-raised))] p-6 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:border-[var(--fude-primary)] hover:shadow-2xl"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full blur-3xl"
+          style={{ background: "color-mix(in srgb, var(--fude-primary) 18%, transparent)" }}
+        />
+        <div className="relative flex items-center gap-4">
+          <div
+            className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl shadow-lg transition group-hover:scale-110"
+            style={{ background: "var(--fude-primary)", color: "var(--fude-surface)" }}
+          >
+            <Brush size={28} />
+          </div>
+          <div className="flex-1">
+            <h3 className="text-xl font-black text-[var(--fude-text)]">Latihan Kuas</h3>
+            <p className="text-sm text-[var(--fude-text-muted)]">
+              Tulis kanji dari daftar kosakata, atau gambar kanji untuk mencari tahu arti dan cara bacanya.
+            </p>
+          </div>
+          <span
+            className="rounded-full px-4 py-2 text-sm font-bold transition group-hover:brightness-110"
+            style={{ background: "var(--fude-secondary)", color: "var(--fude-page-bg)" }}
+          >
             Mulai
           </span>
         </div>

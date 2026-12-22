@@ -347,9 +347,13 @@ function mergeProfile(
   }
 
   if (!isLocalChangeNewer(pending, "fude_profile", cloudUpdatedAt)) {
-    throw new Error(
-      "Profil lokal dan cloud berubah pada waktu yang saling bertentangan. Data profil tidak ditimpa; perlu pemeriksaan sebelum sinkronisasi."
-    );
+    // Versi cloud lebih baru (mis. perubahan lokal tercatat saat upload masih
+    // berjalan atau jam perangkat bergeser). Pakai cloud agar sinkronisasi tidak
+    // macet; perubahan lokal berikutnya akan tercatat lebih baru lagi.
+    return {
+      ...cloudProfile,
+      photoDataUrl: local.photoDataUrl ?? null,
+    };
   }
 
   return { ...local, ownedGachaFrames };

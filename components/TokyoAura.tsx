@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getRenderScale } from "@/lib/device-tier";
+import { getAuraFrameInterval, getAuraRenderScale } from "@/lib/device-tier";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 
 /**
@@ -1033,12 +1033,12 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
   return out;
 }
 
-// Satu loop bersama, dibatasi sekitar 60 fps.
+// Satu loop bersama; FPS mengikuti anggaran perangkat, resolusi tetap tinggi.
 const runners = new Set<(seconds: number) => void>();
 let raf = 0;
 let last = 0;
 function loop(now: number) {
-  if (now - last >= 16) {
+  if (now - last >= getAuraFrameInterval()) {
     last = now;
     runners.forEach((run) => run(now / 1000));
   }
@@ -1111,7 +1111,7 @@ export default function TokyoAura({ colors, strength, grade, speed = 1, prism = 
       if (root && (surge > 0.004 || lastSurge > 0.004)) root.style.setProperty("--cp-surge", (Math.min(1.3, surge) * (1 - 0.4 * legend)).toFixed(3));
       lastSurge = surge;
 
-      const size = Math.max(1, Math.round(canvas.clientWidth * getRenderScale()));
+      const size = Math.max(1, Math.round(canvas.clientWidth * getAuraRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
       const shift = g0.prism ? (clock * 40) % 360 : 0;

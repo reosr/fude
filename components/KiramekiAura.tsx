@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getRenderScale } from "@/lib/device-tier";
+import { getAuraFrameInterval, getAuraRenderScale } from "@/lib/device-tier";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 
 /**
@@ -1355,10 +1355,15 @@ function renderGL(size: number, rgb: number[][], t: number, power: number, grade
 // ---------------------------------------------------------------------------
 // Komponen React
 // ---------------------------------------------------------------------------
+// Satu loop bersama; FPS mengikuti anggaran perangkat, resolusi tetap tinggi.
 const runners = new Set<(s: number) => void>();
 let raf = 0;
+let last = 0;
 function loop(now: number) {
-  runners.forEach((run) => run(now / 1000));
+  if (now - last >= getAuraFrameInterval()) {
+    last = now;
+    runners.forEach((run) => run(now / 1000));
+  }
   raf = runners.size ? requestAnimationFrame(loop) : 0;
 }
 
@@ -1443,7 +1448,7 @@ export default function KiramekiAura(props: Props) {
         clock = (clock + Math.min(0.1, prev ? s - prev : 0) * (g.speed ?? 1) * 0.95) % 600;
         prev = s;
       }
-      const size = Math.min(1024, Math.max(16, Math.round(canvas.clientWidth * (getRenderScale() || 1))));
+      const size = Math.min(1024, Math.max(16, Math.round(canvas.clientWidth * getAuraRenderScale())));
       if (canvas.width !== size) {
         canvas.width = size;
         canvas.height = size;

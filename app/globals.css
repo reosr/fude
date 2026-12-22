@@ -1194,13 +1194,23 @@ html[data-fude-theme="akari"] [class~="text-[#F1EBDD]"],
 html[data-fude-theme="akari"] [class~="text-[#F4E9DE]"],
 html[data-fude-theme="akari"] [class~="text-[#F2EDE3]"],
 html[data-fude-theme="akari"] [class~="text-[#F0EDE6]"],
-html[data-fude-theme="akari"] [class~="text-[#F3F0E9]"] {
+html[data-fude-theme="akari"] [class~="text-[#F3F0E9]"],
+html[data-fude-theme="akari"] [class~="text-[#F7F3EA]"],
+html[data-fude-theme="akari"] [class~="text-[#E5E7EB]"],
+html[data-fude-theme="akari"] [class~="text-[#E5E1D8]"],
+html[data-fude-theme="akari"] [class~="text-[#E1DDD4]"],
+html[data-fude-theme="akari"] [class~="text-[#D5D9E0]"],
+html[data-fude-theme="akari"] [class~="text-[#D8D2C7]"],
+html[data-fude-theme="akari"] [class~="text-[#D8CEC2]"] {
   color: var(--fude-text) !important;
 }
 html[data-fude-theme="akari"] [class~="text-[#C93438]"],
 html[data-fude-theme="akari"] [class~="text-[#E0443F]"],
 html[data-fude-theme="akari"] [class~="text-[#F06A6E]"],
-html[data-fude-theme="akari"] [class~="text-[#B02A2E]"] {
+html[data-fude-theme="akari"] [class~="text-[#B02A2E]"],
+html[data-fude-theme="akari"] [class~="text-[#F0B0B0]"],
+html[data-fude-theme="akari"] [class~="text-[#D99A9A]"],
+html[data-fude-theme="akari"] [class~="text-[#FFC5C5]"] {
   color: var(--fude-primary-text) !important;
 }
 html[data-fude-theme="akari"] [class~="text-[#B8860B]"],
@@ -1212,7 +1222,20 @@ html[data-fude-theme="akari"] [class~="text-[#E7D2A1]"],
 html[data-fude-theme="akari"] [class~="text-[#D4A017]"],
 html[data-fude-theme="akari"] [class~="text-[#C9B98D]"],
 html[data-fude-theme="akari"] [class~="text-[#D8C79E]"],
-html[data-fude-theme="akari"] [class~="text-[#E7C46A]"] {
+html[data-fude-theme="akari"] [class~="text-[#E7C46A]"],
+html[data-fude-theme="akari"] [class~="text-[#F3E7C8]"],
+html[data-fude-theme="akari"] [class~="text-[#F7E5BD]"],
+html[data-fude-theme="akari"] [class~="text-[#F5DEAA]"],
+html[data-fude-theme="akari"] [class~="text-[#F0D99D]"],
+html[data-fude-theme="akari"] [class~="text-[#E7CE91]"],
+html[data-fude-theme="akari"] [class~="text-[#E7C879]"],
+html[data-fude-theme="akari"] [class~="text-[#E8C77D]"],
+html[data-fude-theme="akari"] [class~="text-[#DCC58F]"],
+html[data-fude-theme="akari"] [class~="text-[#D9BD7D]"],
+html[data-fude-theme="akari"] [class~="text-[#D8BD7B]"],
+html[data-fude-theme="akari"] [class~="text-[#D7B66D]"],
+html[data-fude-theme="akari"] [class~="text-[#D9A82B]"],
+html[data-fude-theme="akari"] [class~="text-[#FACC15]"] {
   color: var(--fude-secondary-text) !important;
 }
 
@@ -1224,12 +1247,18 @@ html[data-fude-theme="akari"] [class~="text-[#B79ADE]"],
 html[data-fude-theme="akari"] [class~="text-[#B99AD8]"],
 html[data-fude-theme="akari"] [class~="text-[#D9C2F4]"],
 html[data-fude-theme="akari"] [class~="text-[#E3D5F6]"],
-html[data-fude-theme="akari"] [class~="text-[#F5ECFF]"] {
+html[data-fude-theme="akari"] [class~="text-[#F5ECFF]"],
+html[data-fude-theme="akari"] [class~="text-[#F9A8D4]"],
+html[data-fude-theme="akari"] [class~="text-[#F0ABFC]"] {
   color: var(--fude-sakura-text) !important;
 }
 html[data-fude-theme="akari"] [class~="text-[#A9C9E8]"],
 html[data-fude-theme="akari"] [class~="text-[#D8E8F8]"],
-html[data-fude-theme="akari"] [class~="text-[#EAF3FC]"] {
+html[data-fude-theme="akari"] [class~="text-[#EAF3FC]"],
+html[data-fude-theme="akari"] [class~="text-[#7DD3FC]"],
+html[data-fude-theme="akari"] [class~="text-[#67D5E8]"],
+html[data-fude-theme="akari"] [class~="text-[#93C5FD]"],
+html[data-fude-theme="akari"] [class~="text-[#4285F4]"] {
   color: var(--fude-fuji-text) !important;
 }
 html[data-fude-theme="akari"] [class~="text-[#91B99A]"],
@@ -1238,7 +1267,12 @@ html[data-fude-theme="akari"] [class~="text-[#A9CDB0]"],
 html[data-fude-theme="akari"] [class~="text-[#CFE4D2]"],
 html[data-fude-theme="akari"] [class~="text-[#8EAE93]"],
 html[data-fude-theme="akari"] [class~="text-[#85C49A]"],
-html[data-fude-theme="akari"] [class~="text-[#B5D0B9]"] {
+html[data-fude-theme="akari"] [class~="text-[#B5D0B9]"],
+html[data-fude-theme="akari"] [class~="text-[#B9F0D0]"],
+html[data-fude-theme="akari"] [class~="text-[#A7E2C4]"],
+html[data-fude-theme="akari"] [class~="text-[#4ADE80]"],
+html[data-fude-theme="akari"] [class~="text-[#83B7A0]"],
+html[data-fude-theme="akari"] [class~="text-[#8ED8B4]"] {
   color: var(--fude-pine-text) !important;
 }
 html[data-fude-theme="akari"] [class~="text-[#A3A099]"],
@@ -1252,7 +1286,25 @@ html[data-fude-theme="akari"] [class~="text-[#C9C3B8]"],
 html[data-fude-theme="akari"] [class~="text-[#D6D0C5]"],
 html[data-fude-theme="akari"] [class~="text-[#AAA49A]"],
 html[data-fude-theme="akari"] [class~="text-[#8F8980]"],
-html[data-fude-theme="akari"] [class~="text-[#B9A98B]"] {
+html[data-fude-theme="akari"] [class~="text-[#B9A98B]"],
+html[data-fude-theme="akari"] [class~="text-[#B5B0A7]"],
+html[data-fude-theme="akari"] [class~="text-[#D0CAC0]"],
+html[data-fude-theme="akari"] [class~="text-[#CFC8BC]"],
+html[data-fude-theme="akari"] [class~="text-[#C9C5BD]"],
+html[data-fude-theme="akari"] [class~="text-[#C8C5BC]"],
+html[data-fude-theme="akari"] [class~="text-[#C9C2B5]"],
+html[data-fude-theme="akari"] [class~="text-[#C7C1B6]"],
+html[data-fude-theme="akari"] [class~="text-[#C8BEB2]"],
+html[data-fude-theme="akari"] [class~="text-[#BDB8AE]"],
+html[data-fude-theme="akari"] [class~="text-[#B8B4AA]"],
+html[data-fude-theme="akari"] [class~="text-[#B8B3AA]"],
+html[data-fude-theme="akari"] [class~="text-[#BFC5CE]"],
+html[data-fude-theme="akari"] [class~="text-[#B1BECE]"],
+html[data-fude-theme="akari"] [class~="text-[#C7CED8]"],
+html[data-fude-theme="akari"] [class~="text-[#B3BAC6]"],
+html[data-fude-theme="akari"] [class~="text-[#A9B0BC]"],
+html[data-fude-theme="akari"] [class~="text-[#AEB8C5]"],
+html[data-fude-theme="akari"] [class~="text-[#B4B2D8]"] {
   color: var(--fude-text-muted) !important;
 }
 html[data-fude-theme="akari"] [class~="text-[#817A73]"],
@@ -1261,7 +1313,13 @@ html[data-fude-theme="akari"] [class~="text-[#6B6250]"],
 html[data-fude-theme="akari"] [class~="text-[#746F65]"],
 html[data-fude-theme="akari"] [class~="text-[#777067]"],
 html[data-fude-theme="akari"] [class~="text-[#8F8B84]"],
-html[data-fude-theme="akari"] [class~="text-[#B9B3A9]"] {
+html[data-fude-theme="akari"] [class~="text-[#B9B3A9]"],
+html[data-fude-theme="akari"] [class~="text-[#8D98A7]"],
+html[data-fude-theme="akari"] [class~="text-[#94A3B8]"],
+html[data-fude-theme="akari"] [class~="text-[#8A857C]"],
+html[data-fude-theme="akari"] [class~="text-[#9D978D]"],
+html[data-fude-theme="akari"] [class~="text-[#77716A]"],
+html[data-fude-theme="akari"] [class~="text-[#68635D]"] {
   color: var(--fude-text-subtle) !important;
 }
 
@@ -1410,10 +1468,27 @@ html[data-fude-theme="akari"] .fude-home-hero-image {
   filter: saturate(1.04) contrast(1.03);
 }
 html[data-fude-theme="akari"] .fude-home-hero-overlay {
-  background: linear-gradient(90deg,rgba(255,249,243,.88) 0%,rgba(255,249,243,.66) 45%,rgba(255,249,243,.10) 100%) !important;
+  background: linear-gradient(90deg,rgba(255,249,243,.92) 0%,rgba(255,249,243,.8) 52%,rgba(255,249,243,.12) 100%) !important;
 }
 html[data-fude-theme="akari"] .fude-home-hero-title { color: #342C2B !important; text-shadow: none !important; }
-html[data-fude-theme="akari"] .fude-home-hero-subtitle { color: #635553 !important; }
+html[data-fude-theme="akari"] .fude-home-hero-subtitle,
+html[data-fude-theme="akari"] .fude-home-hero [class~="text-[#A3A099]"] { color: #55413C !important; font-weight: 600; }
+/* Kartu Gacha tetap gelap di Akari supaya efek cahaya cincin dan bintang terlihat. */
+html[data-fude-theme="akari"] .gacha-card {
+  background: #151210 !important;
+  border-color: rgba(217,182,109,.32) !important;
+  box-shadow: 0 18px 44px -28px rgba(40,22,12,.55), inset 0 1px 0 rgba(255,255,255,.05) !important;
+}
+html[data-fude-theme="akari"] .gacha-card [class~="text-[#EAE6DD]"] { color: #F2EBDD !important; }
+html[data-fude-theme="akari"] .gacha-card [class~="text-[#B5B0A7]"] { color: #C9C2B7 !important; }
+html[data-fude-theme="akari"] .gacha-card [class~="text-[#B8860B]"],
+html[data-fude-theme="akari"] .gacha-card [class~="text-[#D9B66D]"] { color: #E7C879 !important; }
+html[data-fude-theme="akari"] .gacha-card [class*="bg-[#121110]"] { background-color: rgba(18,17,16,.72) !important; }
+html[data-fude-theme="akari"] .gacha-card [class*="bg-[#B8860B]/"] { background-color: rgba(184,134,11,.16) !important; }
+html[data-fude-theme="akari"] .gacha-card [class*="border-[#33312E]"] { border-color: rgba(217,182,109,.28) !important; }
+html[data-fude-theme="akari"] .gacha-card [class*="border-[#B8860B]"] { border-color: rgba(217,182,109,.42) !important; }
+html[data-fude-theme="akari"] .gacha-card [role="switch"][aria-checked="false"] > span { background-color: #3A3632 !important; }
+html[data-fude-theme="akari"] .gacha-card [role="switch"][aria-checked="true"] > span { background-color: #D9B66D !important; }
 html[data-fude-theme="akari"] .fude-home-hero-watermark { color: var(--fude-sakura) !important; opacity: .18 !important; }
 html[data-fude-theme="akari"] .fude-home-progress {
   background: linear-gradient(135deg,#FFFAF5,#F0E4D9) !important;

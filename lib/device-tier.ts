@@ -156,6 +156,87 @@ export function getFxQualityScale(): number {
   return 1;
 }
 
+export type PerfBudget = {
+  tier: DeviceTier;
+  mobile: boolean;
+  /** Kartu Gacha (GachaCardFx): resolusi maksimum sisi terpanjang, FPS, dan shader ringan. */
+  gacha: { maxEdge: number; fps: number; lite: boolean };
+  /** Latar tematik (KosakataBackdrop): skala render, batas DPR, FPS, dan shader ringan. */
+  backdrop: { scale: number; dprCap: number; fps: number; lite: boolean };
+  /**
+   * Aura bingkai (WebGL): skala resolusi dan FPS.
+   * Kualitas gambar dijaga setinggi mungkin; penghematan diambil dari FPS karena
+   * gerak aura lambat sehingga 30-45 fps tetap terlihat mulus.
+   */
+  aura: { scale: number; fps: number };
+};
+
+// Anggaran performa otomatis: HP lemah -> low, HP kuat/desktop -> high.
+export function getPerfBudget(): PerfBudget {
+  const profile = getDeviceProfile();
+  const { tier, mobile } = profile;
+
+  if (tier === "low") {
+    return {
+      tier,
+      mobile,
+      gacha: { maxEdge: 340, fps: 18, lite: true },
+      backdrop: { scale: 0.34, dprCap: 1, fps: 15, lite: true },
+      aura: { scale: 0.85, fps: 30 },
+    };
+  }
+  if (tier === "mid") {
+    return {
+      tier,
+      mobile,
+      gacha: { maxEdge: mobile ? 460 : 540, fps: mobile ? 26 : 30, lite: true },
+      backdrop: {
+        scale: mobile ? 0.45 : 0.55,
+        dprCap: mobile ? 1 : 1.25,
+        fps: mobile ? 24 : 30,
+        lite: mobile,
+      },
+      aura: { scale: 0.95, fps: mobile ? 40 : 45 },
+    };
+  }
+  return {
+    tier,
+    mobile,
+    gacha: { maxEdge: mobile ? 560 : 760, fps: mobile ? 40 : 60, lite: false },
+    backdrop: {
+      scale: mobile ? 0.55 : 0.65,
+      dprCap: mobile ? 1 : 1.5,
+      fps: mobile ? 30 : 60,
+      lite: false,
+    },
+    aura: { scale: 1, fps: mobile ? 45 : 60 },
+  };
+}
+
+// Nilai aura di-cache supaya loop animasi tidak membuat objek budget tiap frame.
+let cachedAuraScale: number | null = null;
+let cachedAuraInterval: number | null = null;
+
+/** Skala resolusi kanvas aura bingkai. Tidak pernah 0, termasuk saat WebGL tidak tersedia (fallback 2D). */
+export function getAuraRenderScale(): number {
+  if (cachedAuraScale === null) {
+    const aura = getPerfBudget().aura;
+    // WebGL1 tetap diturunkan sedikit agar aman di perangkat lama.
+    const webglCap = detectWebGL() === "webgl1" ? 0.85 : 1;
+    cachedAuraScale = Math.min(aura.scale, webglCap);
+  }
+  return cachedAuraScale;
+}
+
+/** Jeda minimum antar-frame aura (ms) untuk menghemat GPU tanpa mengubah detail gambar. */
+export function getAuraFrameInterval(): number {
+  if (cachedAuraInterval === null) {
+    const fps = getPerfBudget().aura.fps;
+    cachedAuraInterval = Math.max(16, 1000 / fps - 2);
+  }
+  return cachedAuraInterval;
+}
+
 // Deteksi cepat dukungan WebGL (sinkron, aman di SSR).
 export function supportsWebGLRendering(): boolean {
   return detectWebGL() !== "none";

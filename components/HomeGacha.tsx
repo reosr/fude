@@ -951,7 +951,7 @@ export default function HomeGacha() {
       <style>{GACHA_CSS}</style>
 
       <GachaCardFx
-        className="rounded-3xl border border-[#33312E] bg-[#1E1D1B]/85 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)]"
+        className="gacha-card rounded-3xl border border-[#33312E] bg-[#1E1D1B]/85 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)]"
       >
         <section aria-label="Gacha" className="p-5 sm:p-8">
           <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-10">

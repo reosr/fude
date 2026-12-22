@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getRenderScale } from "@/lib/device-tier";
+import { getAuraFrameInterval, getAuraRenderScale } from "@/lib/device-tier";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 import { renderIceAuraGL } from "./ice-aura-gl";
 
@@ -98,12 +98,12 @@ function paintFallback(ctx: CanvasRenderingContext2D, size: number, rgb: number[
   ctx.restore();
 }
 
-// Satu loop bersama, dibatasi sekitar 60 fps.
+// Satu loop bersama; FPS mengikuti anggaran perangkat, resolusi tetap tinggi.
 const runners = new Set<(seconds: number) => void>();
 let raf = 0;
 let last = 0;
 function loop(now: number) {
-  if (now - last >= 16) {
+  if (now - last >= getAuraFrameInterval()) {
     last = now;
     runners.forEach((run) => run(now / 1000));
   }
@@ -161,8 +161,7 @@ export default function IceAura({ colors, strength, speed = 1, grade = 0.5, rari
       if (root && (surge > 0.004 || lastSurge > 0.004)) root.style.setProperty("--ice-surge", surge.toFixed(3));
       lastSurge = surge;
 
-      const scale = getRenderScale();
-      const size = Math.max(1, Math.round(canvas.clientWidth * (scale > 0 ? scale : 0.8)));
+      const size = Math.max(1, Math.round(canvas.clientWidth * getAuraRenderScale()));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       ctx.clearRect(0, 0, size, size);
 

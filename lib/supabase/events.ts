@@ -107,6 +107,41 @@ export function clearPendingSyncChanges(
   }
 }
 
+/**
+ * Setelah cloud ditulis dengan timestamp `cloudUpdatedAt`, perubahan lokal yang
+ * tercatat selama proses upload (masih tersisa di pending) harus dianggap lebih
+ * baru dari versi cloud itu supaya sinkronisasi berikutnya tidak menganggapnya konflik.
+ */
+export function rebasePendingSyncChangesAfterWrite(
+  cloudUpdatedAt: string
+): void {
+  if (typeof window === "undefined") return;
+
+  const writtenTime = Date.parse(cloudUpdatedAt);
+  if (!Number.isFinite(writtenTime)) return;
+
+  try {
+    const pending = readPendingChanges();
+    let changed = false;
+
+    for (const key of Object.keys(pending)) {
+      if (pending[key] <= writtenTime) {
+        pending[key] = writtenTime + 1;
+        changed = true;
+      }
+    }
+
+    if (changed) {
+      localStorage.setItem(
+        PENDING_SYNC_KEY,
+        JSON.stringify(pending)
+      );
+    }
+  } catch (error) {
+    console.error("Gagal menyelaraskan penanda sinkronisasi:", error);
+  }
+}
+
 export function applyCloudData<T>(callback: () => T): T {
   const previous = applyingCloudData;
   applyingCloudData = true;

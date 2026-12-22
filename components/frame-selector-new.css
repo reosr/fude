@@ -1,8 +1,12 @@
 .fsn-stage{position:sticky;top:0;z-index:5;display:grid;justify-items:center;gap:4px;padding:12px;margin-bottom:14px;text-align:center;overflow:hidden;border-radius:24px;border:2px solid var(--rarity-color);background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--rarity-color) 35%,transparent),transparent 65%),rgb(var(--fp-card-deep));box-shadow:0 10px 30px rgb(0 0 0/.5)}
-.fsn-stage__frame{width:170px;height:170px;margin:48px 0 34px;animation:fsn-in .45s ease-out}
+.fsn-stage__stack{display:grid;place-items:center;width:170px;height:170px;margin:48px 0 34px}
+.fsn-stage__frame{grid-area:1/1;width:170px;height:170px;animation:fsn-in .38s cubic-bezier(.22,1,.36,1) both}
+.fsn-stage__frame--leave{animation:fsn-out .34s cubic-bezier(.4,0,.2,1) both;pointer-events:none}
 .fsn-stage__name{font-size:1.5rem;font-weight:900;color:rgb(var(--fp-text))}
 .fsn-stage__info{font-size:.8rem;font-weight:800;color:var(--rarity-color)}
 .fsx .fsx-grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}
 .fsx .fsx-card[aria-pressed=true]{outline:3px solid rgb(var(--fp-gold-bright))}
-@keyframes fsn-in{from{opacity:0;transform:scale(.7)}}
+@keyframes fsn-in{from{opacity:0;transform:scale(.9);filter:blur(3px)}}
+@keyframes fsn-out{to{opacity:0;transform:scale(.88);filter:blur(4px)}}
 @media (max-height:700px){.fsn-stage{position:static}}
+@media (prefers-reduced-motion:reduce){.fsn-stage__frame{animation:none}}

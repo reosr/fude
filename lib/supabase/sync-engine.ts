@@ -30,6 +30,7 @@ import {
 import {
   getPendingSyncChanges,
   clearPendingSyncChanges,
+  rebasePendingSyncChangesAfterWrite,
 } from "./events";
 
 import {
@@ -235,7 +236,7 @@ async function performSync(
   }
 
   // Kirim hasil merge ke akun yang sama.
-  await writeCloudFudeData(merged, user.id, cloud);
+  const writtenAt = await writeCloudFudeData(merged, user.id, cloud);
   await syncProfilePhoto(user.id);
 
   // Saldo resmi berasal dari server; timpa cache lokal dengan nilai server.
@@ -263,6 +264,9 @@ async function performSync(
 
   saveGachaSyncBaseline(merged.gachaData);
   clearPendingSyncChanges(pending);
+  // Perubahan lokal yang terjadi selama upload tidak ikut snapshot `pending`;
+  // angkat waktunya agar tetap menang pada sinkronisasi berikutnya.
+  rebasePendingSyncChangesAfterWrite(writtenAt);
 
   return {
     status: "synced",

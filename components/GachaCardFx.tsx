@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
+import { getPerfBudget } from "@/lib/device-tier";
 
 /**
  * Latar WebGL2 untuk kartu Gacha di Beranda.
@@ -44,8 +45,13 @@ function parseColor(input: string, fallback: RGB): RGB {
 function readThemePalette() {
   if (typeof window === "undefined") return FALLBACK;
   const style = getComputedStyle(document.documentElement);
+  const bg = parseColor(style.getPropertyValue("--fude-surface-card"), FALLBACK.bg);
+  // Tema terang (Akari): kartu Gacha tetap memakai palet gelap supaya efek
+  // cahaya cincin dan bintang terlihat jelas, tidak tenggelam di latar terang.
+  const bgLum = 0.299 * bg[0] + 0.587 * bg[1] + 0.114 * bg[2];
+  if (bgLum > 0.5) return FALLBACK;
   return {
-    bg: parseColor(style.getPropertyValue("--fude-surface-card"), FALLBACK.bg),
+    bg,
     gold: parseColor(style.getPropertyValue("--fude-secondary"), FALLBACK.gold),
     primary: parseColor(style.getPropertyValue("--fude-primary"), FALLBACK.primary),
     text: parseColor(style.getPropertyValue("--fude-text"), FALLBACK.text),
@@ -73,6 +79,7 @@ uniform vec2 uCenter;
 uniform float uRadius;
 uniform float uRipple;
 uniform float uDpr;
+uniform float uLite;
 uniform vec3 uGold;
 uniform vec3 uPrimary;
 uniform vec3 uText;
@@ -152,9 +159,11 @@ void main() {
   float aspect = uRes.x / uRes.y;
   float t = uTime;
 
-  // Latar: bidang gelap dengan kabut pelan
+  // Latar: bidang gelap dengan kabut pelan (di perangkat lemah, lewati fbm)
   vec2 q = (P - 0.5 * uRes) / uRes.y;
-  float fog = fbm(q * 2.4 + vec2(t * 0.035, -t * 0.025));
+  float fog = 1.0;
+  if (uLite < 0.5) fog = fbm(q * 2.4 + vec2(t * 0.035, -t * 0.025));
+  // Latar gelap dengan kabut pelan; efek cahaya dijumlahkan secara aditif.
   vec3 col = mix(uBg * 0.5, uBg * 0.95, smoothstep(0.0, 1.0, uv.y));
   col *= 0.86 + 0.3 * fog;
 
@@ -270,8 +279,9 @@ void main() {
              + band(da2, 0.0, 0.42) * band(r, R * 1.16, (1.8 + 1.1 * lAct) * px);
   arcs *= actGate * (actE + 0.35 * prs);
 
-  // Cincin rune: muncul dari tengah lalu berputar pelan saat aktif
-  float runes = runeBand(c, r, ang, R, -spin * 0.85) * lAct;
+  // Cincin rune: muncul dari tengah lalu berputar pelan saat aktif (lewati saat diam)
+  float runes = 0.0;
+  if (act > 0.01) runes = runeBand(c, r, ang, R, -spin * 0.85) * lAct;
 
   // Percikan mana yang berputar masuk ke medali saat aktif
   float sparks = 0.0;
@@ -431,6 +441,7 @@ export default function GachaCardFx({
       radius: u("uRadius"),
       ripple: u("uRipple"),
       dpr: u("uDpr"),
+      lite: u("uLite"),
       gold: u("uGold"),
       primary: u("uPrimary"),
       text: u("uText"),
@@ -446,6 +457,11 @@ export default function GachaCardFx({
     let cssW = 1;
     let cssH = 1;
     let dpr = 1;
+    // Resolusi & FPS menyesuaikan spesifikasi perangkat (low / mid / high).
+    const budget = getPerfBudget();
+    const maxEdge = budget.gacha.maxEdge;
+    const targetFps = budget.gacha.fps;
+    gl.uniform1f(loc.lite, budget.gacha.lite ? 1 : 0);
     let centerX = 0.5;
     let centerY = 0.5;
     let radius = 60;
@@ -462,7 +478,8 @@ export default function GachaCardFx({
       const rect = wrap.getBoundingClientRect();
       cssW = Math.max(1, rect.width);
       cssH = Math.max(1, rect.height);
-      dpr = Math.min(window.devicePixelRatio || 1, 1.75);
+      // Batasi DPR dan sisi terpanjang supaya hemat GPU di HP (kartu bisa tinggi di layar sempit).
+      dpr = Math.min(window.devicePixelRatio || 1, 1.5, maxEdge / Math.max(cssW, cssH));
       const w = Math.max(1, Math.round(cssW * dpr));
       const h = Math.max(1, Math.round(cssH * dpr));
       if (canvas.width !== w || canvas.height !== h) {
@@ -491,8 +508,6 @@ export default function GachaCardFx({
     measure();
 
     const draw = (time: number) => {
-      // Ukur ulang tiap frame supaya pusat/radius tetap pas setelah font & layout selesai dimuat (mis. abis reload).
-      measure();
       gl.uniform2f(loc.res, canvas.width, canvas.height);
       gl.uniform1f(loc.time, time);
       gl.uniform2f(loc.mouse, mouse.x * dpr, mouse.y * dpr);
@@ -514,11 +529,24 @@ export default function GachaCardFx({
       draw(0);
     }
 
-    const ro = new ResizeObserver(() => {
+    const remeasure = () => {
       measure();
       if (reduced) draw(0);
-    });
+    };
+    const ro = new ResizeObserver(remeasure);
     ro.observe(wrap);
+    if (anchorNode) ro.observe(anchorNode);
+    window.addEventListener("resize", remeasure);
+    document.fonts?.ready.then(remeasure).catch(() => {});
+    // Beberapa layout shift setelah hydrate/gambar selesai dimuat.
+    const settleTimers = [window.setTimeout(remeasure, 350), window.setTimeout(remeasure, 1200)];
+    let lastMeasured = 0;
+    const remeasureThrottled = () => {
+      const now = performance.now();
+      if (now - lastMeasured < 300) return;
+      lastMeasured = now;
+      measure();
+    };
 
     const themeObserver = new MutationObserver(() => {
       palette = readThemePalette();
@@ -534,6 +562,7 @@ export default function GachaCardFx({
     });
 
     const onMove = (e: PointerEvent) => {
+      remeasureThrottled();
       const rect = wrap.getBoundingClientRect();
       mouse.tx = e.clientX - rect.left;
       mouse.ty = e.clientY - rect.top;
@@ -601,22 +630,18 @@ export default function GachaCardFx({
     window.addEventListener("pointercancel", onUp);
 
     let visible = true;
-    const io = new IntersectionObserver(
-      (entries) => {
-        visible = entries.some((entry) => entry.isIntersecting);
-      },
-      { threshold: 0.05 }
-    );
-    io.observe(wrap);
-
+    let stopped = false;
+    const frameMs = 1000 / targetFps;
+    let lastDraw = 0;
     let raf = 0;
     let last = performance.now();
     let time = 0;
     const tick = (now: number) => {
+      raf = 0;
+      if (stopped || !visible || document.hidden) return;
       raf = requestAnimationFrame(tick);
       const dt = Math.min(0.05, Math.max(0, (now - last) / 1000));
       last = now;
-      if (!visible || document.hidden) return;
       time += dt;
       // Gelombang pembuka berjalan sekali saat kartu mulai terlihat di layar.
       intro.value = Math.min(1, intro.value + dt / 1.5);
@@ -631,15 +656,38 @@ export default function GachaCardFx({
         ripple += dt;
         if (ripple > 1.4) ripple = -1;
       }
+      if (now - lastDraw < frameMs - 1) return;
+      lastDraw = now;
       draw(time);
     };
-    if (!reduced) raf = requestAnimationFrame(tick);
+    const kick = () => {
+      if (reduced || stopped || raf || !visible || document.hidden) return;
+      last = performance.now();
+      raf = requestAnimationFrame(tick);
+    };
+    const io = new IntersectionObserver(
+      (entries) => {
+        visible = entries.some((entry) => entry.isIntersecting);
+        if (visible) kick();
+      },
+      { threshold: 0.05 }
+    );
+    io.observe(wrap);
+    const onVisibility = () => {
+      if (!document.hidden) kick();
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    if (!reduced) kick();
 
     return () => {
+      stopped = true;
       cancelAnimationFrame(raf);
+      settleTimers.forEach((id) => window.clearTimeout(id));
       ro.disconnect();
       themeObserver.disconnect();
       io.disconnect();
+      document.removeEventListener("visibilitychange", onVisibility);
+      window.removeEventListener("resize", remeasure);
       wrap.removeEventListener("pointermove", onMove);
       wrap.removeEventListener("pointerleave", onLeave);
       wrap.removeEventListener("pointerdown", onDown);

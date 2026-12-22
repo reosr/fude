@@ -42,6 +42,7 @@ import RankFrame, {
   useRankSide,
   useRankTierChoice,
   useRankVariant,
+  type RankDockDetail,
   type RankSide,
 } from "@/components/RankFrame";
 
@@ -102,6 +103,44 @@ export default function FrameSelector({ level }: { level: number }) {
   const [animateAll, setAnimateAll] = useState(false);
   const [hovered, setHovered] = useState<number | null>(null);
   const [previewTier, setPreviewTier] = useState<number | null>(null);
+  // Crossfade halus saat mode pratinjau (simpel/penuh) berganti: bingkai lama
+  // memudar keluar sementara bingkai baru muncul perlahan di posisi yang sama.
+  const [previewMode, setPreviewMode] = useState<RankDockDetail>(dockDetail);
+  const [leavingMode, setLeavingMode] = useState<RankDockDetail | null>(null);
+
+  const changePreviewMode = (next: RankDockDetail) => {
+    if (next !== previewMode) {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        setPreviewMode(next);
+        setLeavingMode(null);
+      } else {
+        setLeavingMode(previewMode);
+        setPreviewMode(next);
+      }
+    }
+    setRankDockDetail(next);
+  };
+
+  // Ikuti perubahan mode dari luar panel (mis. dock di bottom nav atau sinkronisasi).
+  useEffect(() => {
+    if (previewMode === dockDetail) return;
+    const frame = window.requestAnimationFrame(() => {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        setPreviewMode(dockDetail);
+        setLeavingMode(null);
+      } else {
+        setLeavingMode(previewMode);
+        setPreviewMode(dockDetail);
+      }
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [dockDetail, previewMode]);
+
+  useEffect(() => {
+    if (leavingMode === null) return;
+    const timer = window.setTimeout(() => setLeavingMode(null), 360);
+    return () => window.clearTimeout(timer);
+  }, [leavingMode]);
 
   useEffect(() => {
     if (previewTier === null) return;
@@ -277,12 +316,12 @@ export default function FrameSelector({ level }: { level: number }) {
           </div>
         )}
 
-        <div className="fsx-seg" role="group" aria-label="Aura di dock">
-          <span className="fsx-seg__cap">Dock</span>
+        <div className="fsx-seg" role="group" aria-label="Tampilan aura di pratinjau dan dock">
+          <span className="fsx-seg__cap">Tampilan</span>
           <button
             type="button"
             aria-pressed={dockDetail === "simple"}
-            onClick={() => setRankDockDetail("simple")}
+            onClick={() => changePreviewMode("simple")}
             className="fsx-seg__btn"
           >
             Simpel
@@ -290,7 +329,7 @@ export default function FrameSelector({ level }: { level: number }) {
           <button
             type="button"
             aria-pressed={dockDetail === "full"}
-            onClick={() => setRankDockDetail("full")}
+            onClick={() => changePreviewMode("full")}
             className="fsx-seg__btn"
           >
             Penuh
@@ -347,12 +386,30 @@ export default function FrameSelector({ level }: { level: number }) {
 
       {previewItem && (
         <div className="fsn-stage" style={{ "--rarity-color": RARITY_FX[previewItem.rarity].css } as CSSProperties}>
-          <div key={`${viewSide}-${previewItem.index}`} className="fsn-stage__frame">
-            <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} still={false} className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
-              <span className="flex h-full w-full items-center justify-center">
-                <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" />
-              </span>
-            </RankFrame>
+          <div className="fsn-stage__stack">
+            {leavingMode && (
+              <div
+                key={`leave-${viewSide}-${previewItem.index}-${leavingMode}`}
+                className="fsn-stage__frame fsn-stage__frame--leave"
+                aria-hidden="true"
+              >
+                <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={leavingMode === "simple"} still={false} className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
+                  <span className="flex h-full w-full items-center justify-center">
+                    <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" />
+                  </span>
+                </RankFrame>
+              </div>
+            )}
+            <div
+              key={`${viewSide}-${previewItem.index}-${previewMode}`}
+              className="fsn-stage__frame"
+            >
+              <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={previewMode === "simple"} still={false} className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
+                <span className="flex h-full w-full items-center justify-center">
+                  <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" />
+                </span>
+              </RankFrame>
+            </div>
           </div>
           <p className="fsn-stage__name font-mincho">{previewItem.kanji} {previewItem.name}</p>
           <p className="fsn-stage__info">

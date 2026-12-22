@@ -11,7 +11,6 @@ import {
   ArrowUpRight,
   BarChart3,
   Check,
-  ChevronDown,
   Loader2,
   LogIn,
   LogOut,
@@ -106,11 +105,11 @@ const AUTH_MODAL_CSS = `
   border: 1px solid rgb(var(--fp-gold) / 0.3);
   border-bottom: 0;
   background: rgb(var(--fp-card-deep));
-  box-shadow: 0 -18px 70px rgba(0, 0, 0, 0.65);
+  box-shadow: 0 -18px 70px rgba(0, 0, 0, 0.45);
   outline: none;
 }
 @media (min-width: 640px) {
-  .ga3-panel { max-height: 88dvh; border-bottom: 1px solid rgb(var(--fp-gold) / 0.3); border-radius: 32px; box-shadow: 0 34px 100px rgba(0, 0, 0, 0.72), 0 0 0 1px rgb(var(--fp-gold) / 0.12); }
+  .ga3-panel { max-height: 88dvh; border-bottom: 1px solid rgb(var(--fp-gold) / 0.3); border-radius: 32px; box-shadow: 0 34px 100px rgba(0, 0, 0, 0.5), 0 0 0 1px rgb(var(--fp-gold) / 0.12); }
 }
 .ga3-glow {
   position: absolute; inset: 0; pointer-events: none;
@@ -124,8 +123,8 @@ const AUTH_MODAL_CSS = `
 .ga3-close {
   position: absolute; top: 12px; right: 12px; z-index: 3;
   display: grid; place-items: center; width: 38px; height: 38px;
-  border-radius: 12px; border: 1px solid rgb(var(--fp-line) / 0.1);
-  background: rgb(var(--fp-btn) / 0.55); color: rgb(var(--fp-muted));
+  border-radius: 12px; border: 1px solid rgb(var(--fp-line) / 0.18);
+  background: rgb(var(--fp-btn) / 0.7); color: rgb(var(--fp-muted));
   cursor: pointer; transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 .ga3-close:hover { transform: rotate(6deg); border-color: rgb(var(--fp-gold) / 0.45); background: rgb(var(--fp-gold) / 0.12); color: rgb(var(--fp-gold-bright)); }
@@ -172,24 +171,24 @@ const AUTH_MODAL_CSS = `
   border-radius: 9px; border: 1px solid rgb(var(--fp-gold) / 0.38); background: rgb(var(--fp-gold) / 0.12);
   font-family: ui-serif, Georgia, serif; font-style: normal; font-size: 13px; font-weight: 900; color: rgb(var(--fp-gold-bright));
 }
-.ga3-err { display: flex; align-items: flex-start; gap: 8px; margin-top: 11px; border-radius: 13px; border: 1px solid rgb(248 113 113 / 0.28); background: rgb(239 68 68 / 0.1); padding: 9px 11px; font-size: 11.5px; color: rgb(252 165 165); }
+.ga3-err { display: flex; align-items: flex-start; gap: 8px; margin-top: 11px; border-radius: 13px; border: 1px solid rgb(var(--fp-accent) / 0.35); background: rgb(var(--fp-accent) / 0.1); padding: 9px 11px; font-size: 11.5px; color: rgb(var(--fp-accent)); }
 .ga3-cta {
   display: flex; align-items: center; justify-content: center; gap: 11px; width: 100%; margin-top: 13px;
-  padding: 13px 18px; border-radius: 18px; border: 1px solid rgb(255 255 255 / 0.32);
-  background: linear-gradient(135deg, rgb(var(--fp-gold-bright)), rgb(var(--fp-gold)));
-  color: #1b1408; font-size: 14.5px; font-weight: 900; letter-spacing: 0.01em;
-  box-shadow: 0 14px 32px -14px rgb(var(--fp-gold) / 0.75), inset 0 1px 0 rgb(255 255 255 / 0.45);
+  padding: 13px 18px; border-radius: 18px; border: 1px solid rgb(var(--fp-on-accent) / 0.22);
+  background: linear-gradient(135deg, rgb(var(--fp-accent)), rgb(var(--fp-accent-deep)));
+  color: rgb(var(--fp-on-accent)); font-size: 14.5px; font-weight: 900; letter-spacing: 0.01em;
+  box-shadow: 0 14px 32px -14px rgb(var(--fp-accent) / 0.65), inset 0 1px 0 rgb(255 255 255 / 0.25);
   cursor: pointer; transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
 }
-.ga3-cta:hover { transform: translateY(-2px); filter: brightness(1.06); box-shadow: 0 18px 36px -14px rgb(var(--fp-gold) / 0.85), inset 0 1px 0 rgb(255 255 255 / 0.5); }
+.ga3-cta:hover { transform: translateY(-2px); filter: brightness(1.06); box-shadow: 0 18px 36px -14px rgb(var(--fp-accent) / 0.75), inset 0 1px 0 rgb(255 255 255 / 0.3); }
 .ga3-cta:active { transform: translateY(0) scale(0.99); }
 .ga3-cta:focus-visible { outline: 2px solid rgb(var(--fp-gold-bright)); outline-offset: 3px; }
 .ga3-cta:disabled { opacity: 0.62; pointer-events: none; }
 .ga3-cta__mark {
   display: grid; place-items: center; width: 26px; height: 26px; flex-shrink: 0;
-  border-radius: 8px; background: rgb(var(--fp-card-deep)); color: rgb(var(--fp-gold-bright));
+  border-radius: 8px; background: rgb(var(--fp-on-accent) / 0.14); color: rgb(var(--fp-on-accent));
   font-family: ui-serif, Georgia, serif; font-size: 15px; line-height: 1;
-  box-shadow: inset 0 0 0 1px rgb(var(--fp-gold) / 0.45);
+  box-shadow: inset 0 0 0 1px rgb(var(--fp-on-accent) / 0.3);
 }
 .ga3-cta__arrow { font-size: 17px; line-height: 1; transition: transform 0.25s ease; }
 .ga3-cta:hover .ga3-cta__arrow { transform: translateX(3px); }
@@ -198,30 +197,36 @@ const AUTH_MODAL_CSS = `
 .ga3-alt:hover { color: rgb(var(--fp-text)); }
 .ga3-id {
   position: relative; overflow: hidden; border-radius: 20px;
-  border: 1px solid rgb(var(--fp-gold) / 0.26);
-  background: radial-gradient(90% 80% at 100% 0%, rgb(var(--fp-gold) / 0.12), transparent 60%), linear-gradient(150deg, rgb(var(--fp-card-raised) / 0.9), rgb(var(--fp-card) / 0.9));
+  border: 1px solid rgb(var(--fp-gold) / 0.28);
+  background: radial-gradient(90% 80% at 100% 0%, rgb(var(--fp-gold) / 0.14), transparent 60%), linear-gradient(150deg, rgb(var(--fp-card-raised) / 0.92), rgb(var(--fp-card) / 0.92));
   padding: 14px;
+  box-shadow: 0 18px 36px -28px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgb(255 255 255 / 0.05);
 }
+.ga3-id::after { content: "帳"; position: absolute; right: -8px; bottom: -22px; font-family: ui-serif, Georgia, serif; font-size: 88px; line-height: 1; color: rgb(var(--fp-gold) / 0.06); pointer-events: none; }
+.ga3-id > * { position: relative; z-index: 1; }
 .ga3-id__top { display: flex; align-items: center; gap: 12px; }
 .ga3-id__avatar {
   display: grid; place-items: center; width: 50px; height: 50px; flex-shrink: 0;
   border-radius: 16px; border: 1px solid rgb(var(--fp-gold) / 0.5);
-  background: linear-gradient(150deg, rgb(var(--fp-gold) / 0.3), rgb(var(--fp-accent) / 0.2));
+  background: linear-gradient(150deg, rgb(var(--fp-gold) / 0.34), rgb(var(--fp-accent) / 0.22));
   font-family: ui-serif, Georgia, serif; font-size: 21px; font-weight: 900; color: rgb(var(--fp-gold-pale));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 8px 18px -10px rgb(var(--fp-gold) / 0.6);
 }
 .ga3-id__name { font-size: 14.5px; font-weight: 900; color: rgb(var(--fp-text)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ga3-id__mail { margin-top: 2px; font-size: 11px; color: rgb(var(--fp-muted)); word-break: break-all; }
-.ga3-id__rows { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; padding-top: 11px; border-top: 1px dashed rgb(var(--fp-gold) / 0.22); }
-.ga3-id__rows li { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 600; color: rgb(var(--fp-muted)); }
+.ga3-id__rows { display: flex; flex-direction: column; gap: 7px; margin-top: 12px; padding-top: 12px; border-top: 1px dashed rgb(var(--fp-gold) / 0.22); }
+.ga3-id__rows li { display: flex; align-items: center; gap: 9px; padding: 8px 10px; border-radius: 12px; border: 1px solid rgb(var(--fp-success) / 0.16); background: rgb(var(--fp-success) / 0.06); font-size: 11.5px; font-weight: 600; color: rgb(var(--fp-text)); }
+.ga3-id__rows li em { margin-left: auto; font-size: 8.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; font-style: normal; color: rgb(var(--fp-success)); }
 .ga3-id__tick { display: grid; place-items: center; width: 18px; height: 18px; flex-shrink: 0; border-radius: 50%; background: rgb(var(--fp-success) / 0.16); color: rgb(var(--fp-success)); }
 .ga3-out {
   display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; margin-top: 12px;
-  padding: 11px 16px; border-radius: 14px; border: 1px solid rgb(248 113 113 / 0.32);
-  background: rgb(239 68 68 / 0.08); color: rgb(252 165 165);
+  padding: 11px 16px; border-radius: 14px; border: 1px solid rgb(var(--fp-line) / 0.18);
+  background: rgb(var(--fp-btn) / 0.55); color: rgb(var(--fp-text));
   font-size: 12.5px; font-weight: 800; cursor: pointer;
   transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
 }
-.ga3-out:hover { transform: translateY(-1px); border-color: rgb(248 113 113 / 0.55); background: rgb(239 68 68 / 0.16); }
+.ga3-out svg { color: rgb(var(--fp-accent)); }
+.ga3-out:hover { transform: translateY(-1px); border-color: rgb(var(--fp-accent) / 0.5); background: rgb(var(--fp-accent) / 0.1); }
 .ga3-out:disabled { opacity: 0.55; pointer-events: none; }
 .ga3-note { margin-top: 12px; text-align: center; font-size: 10.5px; line-height: 1.55; color: rgb(var(--fp-dim)); }
 .ga3-foot {
@@ -231,10 +236,10 @@ const AUTH_MODAL_CSS = `
 }
 .ga3-inline {
   display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;
-  border-radius: 16px; border: 1px solid rgb(255 255 255 / 0.3);
-  background: linear-gradient(135deg, rgb(var(--fp-gold-bright)), rgb(var(--fp-gold)));
-  padding: 13px 18px; font-size: 14px; font-weight: 900; color: #1b1408;
-  box-shadow: 0 12px 28px -12px rgb(var(--fp-gold) / 0.6), inset 0 1px 0 rgb(255 255 255 / 0.4);
+  border-radius: 16px; border: 1px solid rgb(var(--fp-on-accent) / 0.22);
+  background: linear-gradient(135deg, rgb(var(--fp-accent)), rgb(var(--fp-accent-deep)));
+  padding: 13px 18px; font-size: 14px; font-weight: 900; color: rgb(var(--fp-on-accent));
+  box-shadow: 0 12px 28px -12px rgb(var(--fp-accent) / 0.55), inset 0 1px 0 rgb(255 255 255 / 0.25);
   cursor: pointer; transition: transform 0.2s ease, filter 0.2s ease;
 }
 .ga3-inline:hover { transform: translateY(-2px); filter: brightness(1.05); }
@@ -242,7 +247,7 @@ const AUTH_MODAL_CSS = `
 .ga3-inline:disabled { opacity: 0.6; pointer-events: none; }
 .ga3-inline__mark {
   display: grid; place-items: center; width: 25px; height: 25px; flex-shrink: 0;
-  border-radius: 8px; background: rgb(var(--fp-card-deep)); color: rgb(var(--fp-gold-bright));
+  border-radius: 8px; background: rgb(var(--fp-on-accent) / 0.14); color: rgb(var(--fp-on-accent));
   font-family: ui-serif, Georgia, serif; font-size: 14px; line-height: 1;
 }
 .tg-chip { display: block; width: 138px; transform-origin: 12% 0; cursor: pointer; }
@@ -252,20 +257,75 @@ const AUTH_MODAL_CSS = `
 @keyframes tg-swing { 25% { rotate: 5deg; } 60% { rotate: -3deg; } }
 .ga3-panel { overflow-y: auto; }
 .ga3-body { flex: none; overflow: visible; }
-.tg-aura { position: absolute; top: 28px; left: 0; right: 0; display: flex; justify-content: center; }
-.tg-gate { position: relative; height: 330px; margin-bottom: 14px; overflow: hidden; border-radius: 18px; background: radial-gradient(circle at 50% 40%, #6e2a22, #17100c 75%); perspective: 800px; }
-.tg-door { position: absolute; top: 0; bottom: 0; z-index: 2; width: 50%; display: grid; place-items: center; font-size: 64px; color: #d9b06c; background: repeating-linear-gradient(90deg, #3b2414 0 22px, #2b1a0e 22px 24px); pointer-events: none; animation: tg-open 1s .25s cubic-bezier(.7,0,.2,1) forwards; }
+.tg-gate {
+  position: relative; height: 330px; margin-bottom: 14px; overflow: hidden;
+  border-radius: 20px; border: 1px solid rgb(var(--fp-gold) / 0.28);
+  background: rgb(var(--fp-bg)); perspective: 800px;
+  box-shadow: 0 20px 40px -28px rgb(0 0 0 / 0.5), inset 0 1px 0 rgb(var(--fp-line) / 0.08);
+}
+.tg-sky {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(120% 85% at 50% 0%, rgb(var(--fp-hero-start)) 0%, rgb(var(--fp-card-deep)) 46%, rgb(var(--fp-bg)) 82%);
+}
+.tg-sun {
+  position: absolute; top: 30px; left: 50%; translate: -50% 0;
+  width: 220px; height: 220px; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgb(var(--fp-gold-bright) / 0.34), rgb(var(--fp-accent) / 0.16) 44%, transparent 70%);
+  filter: blur(2px);
+}
+.tg-stars {
+  position: absolute; inset: 0; pointer-events: none; opacity: 0.5;
+  background-image: radial-gradient(1.5px 1.5px at 22% 18%, rgb(var(--fp-gold-bright) / 0.7), transparent), radial-gradient(1.5px 1.5px at 74% 14%, rgb(var(--fp-gold-bright) / 0.55), transparent), radial-gradient(1px 1px at 36% 34%, rgb(var(--fp-gold-bright) / 0.5), transparent), radial-gradient(1px 1px at 86% 38%, rgb(var(--fp-gold-bright) / 0.45), transparent), radial-gradient(1.5px 1.5px at 12% 46%, rgb(var(--fp-gold-bright) / 0.4), transparent);
+}
+.tg-ridge { position: absolute; left: -6%; right: -6%; bottom: 42px; height: 104px; pointer-events: none; }
+.tg-ridge--back { background: linear-gradient(180deg, rgb(var(--fp-accent-deep) / 0.34), rgb(var(--fp-accent-deep) / 0.1)); clip-path: polygon(0 76%, 10% 52%, 22% 66%, 35% 30%, 49% 60%, 62% 42%, 76% 68%, 88% 50%, 100% 72%, 100% 100%, 0 100%); }
+.tg-ridge--front { background: linear-gradient(180deg, rgb(var(--fp-accent-deep) / 0.5), rgb(var(--fp-accent-deep) / 0.22)); clip-path: polygon(0 84%, 9% 66%, 19% 78%, 31% 54%, 44% 80%, 57% 62%, 70% 82%, 83% 66%, 93% 80%, 100% 72%, 100% 100%, 0 100%); }
+.tg-ground { position: absolute; left: 0; right: 0; bottom: 0; height: 56px; pointer-events: none; background: linear-gradient(180deg, rgb(var(--fp-card-raised)), rgb(var(--fp-bg)) 76%); border-top: 1px solid rgb(var(--fp-gold) / 0.25); }
+.tg-embers { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.tg-ember { position: absolute; bottom: 46px; width: 4px; height: 4px; border-radius: 50%; background: rgb(var(--fp-gold-bright)); box-shadow: 0 0 8px 2px rgb(var(--fp-accent) / 0.55); opacity: 0; animation: tg-ember 4.6s ease-in infinite; }
+.tg-ember:nth-child(1) { left: 14%; animation-delay: 0.1s; }
+.tg-ember:nth-child(2) { left: 28%; animation-delay: 1.5s; animation-duration: 5.2s; }
+.tg-ember:nth-child(3) { left: 68%; animation-delay: 0.7s; animation-duration: 4.2s; }
+.tg-ember:nth-child(4) { left: 82%; animation-delay: 2.3s; animation-duration: 5.6s; }
+.tg-ember:nth-child(5) { left: 52%; animation-delay: 3.1s; animation-duration: 4.8s; }
+@keyframes tg-ember {
+  0% { opacity: 0; transform: translate3d(0, 0, 0) scale(0.6); }
+  12% { opacity: 0.9; }
+  100% { opacity: 0; transform: translate3d(16px, -170px, 0) scale(0.2); }
+}
+.tg-frame { position: absolute; inset: 8px; z-index: 3; border-radius: 14px; border: 1px solid rgb(var(--fp-gold) / 0.18); pointer-events: none; }
+.tg-frame::before, .tg-frame::after { content: ""; position: absolute; width: 16px; height: 16px; border: 2px solid rgb(var(--fp-gold-bright) / 0.55); }
+.tg-frame::before { top: -1px; left: -1px; border-right: 0; border-bottom: 0; border-top-left-radius: 14px; }
+.tg-frame::after { right: -1px; bottom: -1px; border-top: 0; border-left: 0; border-bottom-right-radius: 14px; }
+.tg-door { position: absolute; top: 0; bottom: 0; z-index: 5; width: 50%; display: grid; place-items: center; font-family: ui-serif, Georgia, serif; font-size: 64px; color: rgb(var(--fp-gold-bright)); background: repeating-linear-gradient(90deg, rgb(var(--fp-card-raised)) 0 22px, rgb(var(--fp-card-deep)) 22px 24px); box-shadow: inset 0 0 0 1px rgb(var(--fp-gold) / 0.25), inset 0 0 44px rgb(var(--fp-bg) / 0.35); pointer-events: none; animation: tg-open 1s 0.25s cubic-bezier(0.7, 0, 0.2, 1) forwards; }
 .tg-door--l { left: 0; --to: -101%; }
 .tg-door--r { right: 0; --to: 101%; }
 @keyframes tg-open { to { translate: var(--to) 0; } }
-.tg-board { position: absolute; inset: 168px 0 14px; width: 180px; margin: auto; transform-style: preserve-3d; transition: transform .6s; cursor: pointer; }
+.tg-aura { position: absolute; top: 22px; left: 0; right: 0; z-index: 1; display: flex; justify-content: center; }
+.tg-aura__halo { position: absolute; top: 2px; left: 50%; translate: -50% 0; width: 172px; height: 172px; border-radius: 50%; pointer-events: none; background: radial-gradient(circle, rgb(var(--fp-gold) / 0.28), rgb(var(--fp-accent) / 0.12) 46%, transparent 70%); filter: blur(3px); }
+.tg-aura__ring { position: absolute; top: -8px; left: 50%; translate: -50% 0; width: 152px; height: 152px; border-radius: 50%; border: 1px dashed rgb(var(--fp-gold-bright) / 0.4); pointer-events: none; animation: ga3-spin 26s linear infinite; }
+.tg-board { position: absolute; inset: 158px 0 12px; z-index: 2; width: 192px; margin: auto; padding: 0; border: 0; background: transparent; transform-style: preserve-3d; transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .tg-board.is-flipped { transform: rotateY(180deg); }
-.tg-face { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; padding: 10px; border: 3px solid #6b4423; border-radius: 22px 22px 8px 8px; background: #c99a5b; color: #2a1a0e; backface-visibility: hidden; }
-.tg-face--back { transform: rotateY(180deg); }
-.tg-face strong { font-size: 18px; max-width: 100%; overflow: hidden; }
-.tg-face b { font-size: 11px; }
-.tg-face i { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: #b3342b; color: #fbe9c8; font-style: normal; font-size: 18px; rotate: -7deg; }
-@media (prefers-reduced-motion: reduce) { .tg-door { display: none; } .tg-board { transition: none; } .tg-chip:hover { animation: none; } }
+.tg-board:focus-visible { outline: 2px solid rgb(var(--fp-gold-bright)); outline-offset: 4px; border-radius: 18px; }
+.tg-face {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; padding: 18px 10px 10px;
+  border-radius: 16px 16px 10px 10px; border: 1px solid #e8bd80;
+  background: linear-gradient(180deg, rgb(255 242 210 / 0.4), transparent 26%, transparent 72%, rgb(70 30 10 / 0.32)), repeating-linear-gradient(93deg, rgb(74 42 16 / 0.14) 0 1px, transparent 1px 7px), linear-gradient(135deg, #e3b678, #c69255 52%, #a9743d);
+  color: #2a180c; text-align: center;
+  box-shadow: 0 14px 28px -16px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 245, 220, 0.65), inset 0 0 0 3px rgba(90, 50, 20, 0.25), inset 0 0 0 4px rgba(255, 230, 180, 0.2);
+  -webkit-backface-visibility: hidden; backface-visibility: hidden;
+}
+.tg-face::before { content: ""; position: absolute; top: 6px; left: 50%; translate: -50% 0; width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #6b4423, #2a160a 72%); box-shadow: 0 0 0 2px #e2b475, 0 0 0 3px rgba(90, 50, 20, 0.4); }
+.tg-face--back { transform: rotateY(180deg); gap: 6px; padding-top: 14px; }
+.tg-face--back::before { display: none; }
+.tg-face__kicker { font-size: 8.5px; font-weight: 800; letter-spacing: 0.22em; color: rgb(58 32 14 / 0.8); }
+.tg-face__name { max-width: 100%; font-family: ui-serif, Georgia, serif; font-size: 19px; font-weight: 900; line-height: 1.1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tg-face__seal { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(145deg, #c63b2c, #8d2017); color: #fbe9c8; font-family: ui-serif, Georgia, serif; font-size: 19px; font-weight: 900; font-style: normal; box-shadow: 0 5px 12px -4px rgba(120, 20, 10, 0.75), inset 0 0 0 1.5px rgba(255, 230, 190, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.2); rotate: -6deg; }
+.tg-face__hint { font-size: 8.5px; font-weight: 700; letter-spacing: 0.06em; color: rgb(58 32 14 / 0.68); }
+.tg-face--back small { font-size: 8px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(58 32 14 / 0.72); }
+.tg-face--back b { display: flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 800; line-height: 1.2; }
+.tg-face--back b svg { flex-shrink: 0; padding: 1.5px; border-radius: 50%; background: rgb(42 24 12 / 0.85); color: #f2d29c; box-sizing: content-box; }
+@media (prefers-reduced-motion: reduce) { .tg-door { display: none; } .tg-board { transition: none; } .tg-ember { display: none; } .tg-aura__ring { animation: none; } .tg-chip:hover { animation: none; } }
 @media (prefers-reduced-motion: reduce) {
   .ga3-back, .ga3-panel, .ga3-rise, .ga3-crest__ring, .ga3-dot { animation: none; }
   .ga3-close, .ga3-cta, .ga3-cta__arrow, .ga3-out, .ga3-inline, .ga3-alt { transition: none; }
@@ -705,7 +765,7 @@ export default function GoogleAuthButton({
           {notice && (
             <p
               role="status"
-              className="prof-acc__note absolute right-0 top-full z-10 mt-2 flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-emerald-400/25 bg-emerald-500/15 px-2.5 py-1.5 text-[10px] font-semibold text-emerald-300 shadow-lg backdrop-blur-md"
+              className="prof-acc__note absolute right-0 top-full z-10 mt-2 flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-[rgb(var(--fp-success)/0.35)] bg-[rgb(var(--fp-success-card)/0.92)] px-2.5 py-1.5 text-[10px] font-semibold text-[rgb(var(--fp-success))] shadow-lg backdrop-blur-md"
             >
               <Check size={12} />
               {notice}
@@ -717,7 +777,7 @@ export default function GoogleAuthButton({
           {error && !modalOpen && (
             <p
               role="alert"
-              className="mb-3 flex items-start gap-2 rounded-xl border border-red-400/25 bg-red-500/10 px-3 py-2.5 text-xs text-red-300"
+              className="mb-3 flex items-start gap-2 rounded-xl border border-[rgb(var(--fp-accent)/0.35)] bg-[rgb(var(--fp-accent)/0.1)] px-3 py-2.5 text-xs text-[rgb(var(--fp-accent))]"
             >
               <AlertCircle size={14} className="mt-0.5 shrink-0" />
               <span>{error}</span>
@@ -757,7 +817,7 @@ export default function GoogleAuthButton({
 
           {notice && (
             <p
-              className="mt-3 text-center text-xs text-emerald-400"
+              className="mt-3 text-center text-xs text-[rgb(var(--fp-success))]"
               role="status"
             >
               {notice}
@@ -840,7 +900,7 @@ export default function GoogleAuthButton({
                   setModalOpen(true);
                 }}
                 disabled={loading}
-                className="inline-flex shrink-0 items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-[rgb(var(--fp-gold))] to-[rgb(var(--fp-gold-bright))] px-5 py-3.5 text-sm font-black text-[#1a1712] shadow-[0_10px_24px_rgb(var(--fp-gold)/0.28)] transition duration-200 hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-55"
+                className="inline-flex shrink-0 items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-[rgb(var(--fp-accent))] to-[rgb(var(--fp-accent-deep))] px-5 py-3.5 text-sm font-black text-[rgb(var(--fp-on-accent))] shadow-[0_10px_24px_rgb(var(--fp-accent)/0.3)] transition duration-200 hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-55"
               >
                 {user ? <UserRound size={16} /> : <LogIn size={16} />}
                 {user ? "Kelola Akun" : "Masuk / Daftar"}
@@ -849,7 +909,7 @@ export default function GoogleAuthButton({
 
             {notice && (
               <p
-                className="relative mt-4 flex items-center gap-2 rounded-xl border border-emerald-400/25 bg-emerald-500/10 px-3 py-2.5 text-xs text-emerald-300"
+                className="relative mt-4 flex items-center gap-2 rounded-xl border border-[rgb(var(--fp-success)/0.35)] bg-[rgb(var(--fp-success)/0.1)] px-3 py-2.5 text-xs text-[rgb(var(--fp-success))]"
                 role="status"
               >
                 <Check size={14} className="shrink-0" />
@@ -859,7 +919,7 @@ export default function GoogleAuthButton({
 
             {error && !modalOpen && (
               <p
-                className="relative mt-4 flex items-start gap-2 rounded-xl border border-red-400/25 bg-red-500/10 px-3 py-2.5 text-xs text-red-300"
+                className="relative mt-4 flex items-start gap-2 rounded-xl border border-[rgb(var(--fp-accent)/0.35)] bg-[rgb(var(--fp-accent)/0.1)] px-3 py-2.5 text-xs text-[rgb(var(--fp-accent))]"
                 role="alert"
               >
                 <AlertCircle size={14} className="mt-0.5 shrink-0" />
@@ -943,9 +1003,25 @@ export default function GoogleAuthButton({
 
               <header className="ga3-head">
                 <div className="tg-gate">
+                  <span aria-hidden="true" className="tg-sky" />
+                  <span aria-hidden="true" className="tg-sun" />
+                  <span aria-hidden="true" className="tg-stars" />
+                  <span aria-hidden="true" className="tg-ridge tg-ridge--back" />
+                  <span aria-hidden="true" className="tg-ridge tg-ridge--front" />
+                  <span aria-hidden="true" className="tg-ground" />
+                  <span aria-hidden="true" className="tg-embers">
+                    <span className="tg-ember" />
+                    <span className="tg-ember" />
+                    <span className="tg-ember" />
+                    <span className="tg-ember" />
+                    <span className="tg-ember" />
+                  </span>
                   <span aria-hidden="true" className="tg-door tg-door--l">関</span>
                   <span aria-hidden="true" className="tg-door tg-door--r">所</span>
+                  <span aria-hidden="true" className="tg-frame" />
                   <div className="tg-aura">
+                    <span aria-hidden="true" className="tg-aura__halo" />
+                    <span aria-hidden="true" className="tg-aura__ring" />
                     <RankFrame level={frameLevel} className="h-[112px] w-[112px]" innerBackground="rgb(var(--fp-card-deep))">
                       <div className="flex h-full w-full items-center justify-center">
                         <ProfilePicture
@@ -963,21 +1039,23 @@ export default function GoogleAuthButton({
                     className={flipped ? "tg-board is-flipped" : "tg-board"}
                     onClick={() => setFlipped(!flipped)}
                     aria-pressed={flipped}
+                    aria-label={flipped ? "Lihat sisi depan kartu" : "Lihat rincian yang tersimpan"}
                   >
                     <span className="tg-face" aria-hidden={flipped}>
-                      <small>通行手形</small>
-                      <strong>{user ? userName.split(" ")[0] : "Pengembara"}</strong>
-                      <i>{user ? "旅" : "仮"}</i>
-                      <small>Ketuk untuk balik</small>
+                      <small className="tg-face__kicker">通行手形</small>
+                      <strong className="tg-face__name">{user ? userName.split(" ")[0] : "Pengembara"}</strong>
+                      <i className="tg-face__seal">{user ? "旅" : "仮"}</i>
+                      <small className="tg-face__hint">Ketuk untuk balik</small>
                     </span>
                     <span className="tg-face tg-face--back" aria-hidden={!flipped}>
                       <small>Yang ikut tersimpan</small>
-                      <b>Progres bab dan JLPT</b>
-                      <b>Token dan bingkai</b>
-                      <b>Foto profil</b>
+                      <b><Check size={10} strokeWidth={3.5} /> Progres bab dan JLPT</b>
+                      <b><Check size={10} strokeWidth={3.5} /> Token dan bingkai</b>
+                      <b><Check size={10} strokeWidth={3.5} /> Foto profil</b>
                     </span>
                   </button>
                 </div>
+                <p className="ga3-kicker">AKUN FUDE</p>
                 <h2 id="fude-auth-title" className="ga3-title">
                   {user ? "Izin jalanmu aktif" : "Berhenti dulu di pos"}
                 </h2>
@@ -1009,13 +1087,15 @@ export default function GoogleAuthButton({
                           <span aria-hidden="true" className="ga3-id__tick">
                             <Check size={11} strokeWidth={3.5} />
                           </span>
-                          Akun tersambung
+                          <span>Akun tersambung</span>
+                          <em>Aktif</em>
                         </li>
                         <li>
                           <span aria-hidden="true" className="ga3-id__tick">
                             <Check size={11} strokeWidth={3.5} />
                           </span>
-                          Progres tersimpan di cloud
+                          <span>Progres tersimpan di cloud</span>
+                          <em>Sinkron</em>
                         </li>
                       </ul>
                       {error && (

@@ -34,7 +34,7 @@ export async function writeCloudFudeData(
   data: MergedFudeData,
   expectedUserId: string,
   cloud: CloudFudeData
-): Promise<void> {
+): Promise<string> {
   const supabase = createClient();
 
   const {
@@ -363,4 +363,8 @@ export async function writeCloudFudeData(
       );
     }
   }
+
+  // Timestamp versi cloud yang baru saja ditulis. Dipakai sync-engine untuk
+  // memastikan perubahan lokal yang terjadi selama upload tetap dianggap lebih baru.
+  return now;
 }

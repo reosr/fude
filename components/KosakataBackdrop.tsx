@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getRenderScale } from "@/lib/device-tier";
+import { getPerfBudget } from "@/lib/device-tier";
 
 const VERTEX_SOURCE = `
 attribute vec2 a_pos;
@@ -22,6 +22,7 @@ uniform vec2 u_mouse;
 uniform float u_time;
 uniform float u_scroll;
 uniform float u_strength;
+uniform float u_lite;
 uniform vec4 u_pulse; // xy = posisi (px), z = umur (detik), w = aktif
 uniform vec3 u_gold;
 uniform vec3 u_accent;
@@ -64,12 +65,17 @@ void main() {
   vec2 q = p * 2.2;
   q.y += u_scroll * 0.0005;
 
-  vec2 warp = vec2(
-    fbm(q + vec2(0.0, t)),
-    fbm(q + vec2(5.2, 1.3 - t))
-  );
-
-  float n = fbm(q + warp * 1.6 + vec2(t * 1.4, -t));
+  float n;
+  if (u_lite > 0.5) {
+    // HP: satu fbm saja (tanpa warp ganda) supaya tetap lembut tapi jauh lebih ringan.
+    n = fbm(q + vec2(t * 1.4, -t));
+  } else {
+    vec2 warp = vec2(
+      fbm(q + vec2(0.0, t)),
+      fbm(q + vec2(5.2, 1.3 - t))
+    );
+    n = fbm(q + warp * 1.6 + vec2(t * 1.4, -t));
+  }
 
   float ink = smoothstep(0.30, 0.85, n);
 
@@ -177,6 +183,7 @@ export default function KosakataBackdrop() {
       time: gl.getUniformLocation(program, "u_time"),
       scroll: gl.getUniformLocation(program, "u_scroll"),
       strength: gl.getUniformLocation(program, "u_strength"),
+      lite: gl.getUniformLocation(program, "u_lite"),
       pulse: gl.getUniformLocation(program, "u_pulse"),
       gold: gl.getUniformLocation(program, "u_gold"),
       accent: gl.getUniformLocation(program, "u_accent"),
@@ -197,6 +204,12 @@ export default function KosakataBackdrop() {
     themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["class", "style", "data-fude-theme"] });
 
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const coarse = typeof window.matchMedia === "function" && window.matchMedia("(pointer: coarse)").matches;
+    // Resolusi, FPS, dan jalur shader menyesuaikan spesifikasi perangkat (low / mid / high).
+    const budget = getPerfBudget();
+    const backdrop = budget.backdrop;
+    const frameMs = 1000 / backdrop.fps;
+    gl.uniform1f(uniforms.lite, backdrop.lite ? 1 : 0);
 
     const state = {
       targetX: 0.5,
@@ -210,20 +223,36 @@ export default function KosakataBackdrop() {
       pulseAt: -1,
     };
 
-    const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      const scale = 0.65 * getRenderScale(); // render lebih kecil lalu di-upscale: jauh lebih ringan
-      const width = Math.max(1, Math.round(window.innerWidth * dpr * scale));
-      const height = Math.max(1, Math.round(window.innerHeight * dpr * scale));
+    let lastResizeW = 0;
+    let lastResizeH = 0;
+    const resize = (force = false) => {
+      const iw = window.innerWidth;
+      const ih = window.innerHeight;
+      // Di HP, sembunyinya address bar hanya mengubah tinggi sedikit; jangan alokasi ulang kanvas.
+      if (
+        !force &&
+        coarse &&
+        iw === lastResizeW &&
+        Math.abs(ih - lastResizeH) < 140
+      ) {
+        return;
+      }
+      lastResizeW = iw;
+      lastResizeH = ih;
+      const dpr = Math.min(window.devicePixelRatio || 1, backdrop.dprCap);
+      const scale = backdrop.scale; // render lebih kecil lalu di-upscale: jauh lebih ringan
+      const width = Math.max(1, Math.round(iw * dpr * scale));
+      const height = Math.max(1, Math.round(ih * dpr * scale));
       if (canvas.width !== width || canvas.height !== height) {
         canvas.width = width;
         canvas.height = height;
         gl.viewport(0, 0, width, height);
       }
     };
-    resize();
+    resize(true);
 
     const onPointerMove = (event: PointerEvent) => {
+      if (event.pointerType === "touch" || coarse) return;
       state.targetX = event.clientX / window.innerWidth;
       state.targetY = event.clientY / window.innerHeight;
       state.targetStrength = 1;
@@ -234,14 +263,16 @@ export default function KosakataBackdrop() {
       state.pulseY = event.clientY / window.innerHeight;
       state.pulseAt = performance.now();
     };
+    const onResize = () => resize(false);
 
     window.addEventListener("pointermove", onPointerMove, { passive: true });
     window.addEventListener("pointerdown", onPointerDown, { passive: true });
     window.addEventListener("pointerleave", onPointerLeave);
-    window.addEventListener("resize", resize);
+    window.addEventListener("resize", onResize);
 
     let raf = 0;
     let running = true;
+    let lastDraw = 0;
 
     const draw = (now: number) => {
       state.x += (state.targetX - state.x) * 0.08;
@@ -273,8 +304,10 @@ export default function KosakataBackdrop() {
 
     const loop = (now: number) => {
       if (!running) return;
-      draw(now);
       raf = requestAnimationFrame(loop);
+      if (now - lastDraw < frameMs - 1) return;
+      lastDraw = now;
+      draw(now);
     };
 
     if (reduceMotion) {
@@ -302,7 +335,7 @@ export default function KosakataBackdrop() {
       window.removeEventListener("pointermove", onPointerMove);
       window.removeEventListener("pointerdown", onPointerDown);
       window.removeEventListener("pointerleave", onPointerLeave);
-      window.removeEventListener("resize", resize);
+      window.removeEventListener("resize", onResize);
       document.removeEventListener("visibilitychange", onVisibility);
       themeObserver.disconnect();
       gl.deleteBuffer(buffer);
