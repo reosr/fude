@@ -1663,8 +1663,9 @@
         "explanation": "相手が確認した日程で問題ないと伝える場面です。「火曜日の午後で問題ありません」と答えるのが自然です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
-        "dialogue": []
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set4/q16.svg"
       },
       {
         "question": "同僚が体調を崩して休むと聞きました。無理をしないように伝えます。何と言いますか。",
@@ -1683,8 +1684,9 @@
         "explanation": "体調を崩した同僚を気遣い、無理をせず休むように伝える丁寧な表現が自然です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
-        "dialogue": []
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set4/q17.svg"
       },
       {
         "question": "予約した時間に遅れそうです。店に到着が遅れることを連絡します。何と言いますか。",
@@ -1703,8 +1705,9 @@
         "explanation": "予約した時間に遅れることを謝り、到着が遅れる見込みを伝える表現が適切です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
-        "dialogue": []
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set4/q18.svg"
       },
       {
         "question": "会議中に聞き取れなかった内容を、もう一度説明してほしいと頼みます。何と言いますか。",
@@ -1723,8 +1726,9 @@
         "explanation": "聞き取れなかった内容を相手にもう一度説明してもらうため、「ご説明いただけますか」と丁寧に依頼しています。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
-        "dialogue": []
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set4/q19.svg"
       },
       {
         "question": "会議の開始を三十分遅らせてもらえませんか。",
