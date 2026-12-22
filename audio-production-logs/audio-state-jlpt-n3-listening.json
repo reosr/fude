@@ -1,0 +1,2600 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-22T10:15:16+00:00",
+  "items": {
+    "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
+      "fingerprint": "1466d7a90bb04a3825c2dc43304dafbf5bd80df4fd070622e5474fe14fced3d7",
+      "output": "audio/jlpt/n3/set1-q01.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_b",
+        "adult_female": "adult_female_a"
+      },
+      "voice_ids": [
+        "adult_female_a",
+        "elderly_male_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.23,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題1ですまず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 7.87,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.23,
+            "output_duration_seconds": 8.23,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 6.24,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人と女の人が話しています。男の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "男の人と女の人が話しています。男の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人と女の人が話しています 男の人はこの後まず何をしますか",
+          "synthesis_duration_seconds": 5.88,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 6.24,
+            "output_duration_seconds": 6.24,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.5,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "明日のレポート、まだ書いてないんだ。",
+          "take": 1,
+          "tts_text": "明日のレポート、まだ書いてないんだ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "明日のレポート、まだ書いてないんだ。",
+          "synthesis_duration_seconds": 2.14,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.5,
+            "output_duration_seconds": 2.5,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.29,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "え、明日提出でしょ？",
+          "take": 1,
+          "tts_text": "え、明日提出でしょ？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "え?明日提出でしょ?",
+          "synthesis_duration_seconds": 2.09,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.29,
+            "output_duration_seconds": 2.29,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.98,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "そうなんだ。図書館に行って資料を集めようと思ってたんだけど。",
+          "take": 1,
+          "tts_text": "そうなんだ。図書館に行って資料を集めようと思ってたんだけど。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうなんだ。図書館に行って資料を集めようと思ってたんだけど。",
+          "synthesis_duration_seconds": 3.62,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.98,
+            "output_duration_seconds": 3.98,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.86,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "資料はもう集めたの？",
+          "take": 1,
+          "tts_text": "資料はもう集めたの？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "資料はもう集めたの?",
+          "synthesis_duration_seconds": 1.52,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.86,
+            "output_duration_seconds": 1.86,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.11,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "いや、まだ。",
+          "take": 1,
+          "tts_text": "いや、まだ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "いや、まだ!",
+          "synthesis_duration_seconds": 0.75,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.11,
+            "output_duration_seconds": 1.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.39,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "それなら、先生に聞きに行った方がいいよ。書き方のポイントを教えてもらえるし。",
+          "take": 1,
+          "tts_text": "それなら、先生に聞きに行った方がいいよ。書き方のポイントを教えてもらえるし。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それなら先生に聞きに行った方がいいよ 書き方のポイントを教えてもらえるし",
+          "synthesis_duration_seconds": 5.05,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.39,
+            "output_duration_seconds": 5.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.34,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "あ、そうだね。それなら先生に聞こう。",
+          "take": 1,
+          "tts_text": "あ、そうだね。それなら先生に聞こう。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "あ、そうだね。それなら先生に聞こう。",
+          "synthesis_duration_seconds": 2.98,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.34,
+            "output_duration_seconds": 3.34,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.74,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "うん、それがいいよ。",
+          "take": 1,
+          "tts_text": "うん、それがいいよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、それがいいよ",
+          "synthesis_duration_seconds": 1.53,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.74,
+            "output_duration_seconds": 1.74,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.84,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_b",
+          "http_status": 200,
+          "input_text": "よし、先生の研究室に行ってみる。",
+          "take": 1,
+          "tts_text": "よし、先生の研究室に行ってみる。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "よし、先生の研究室に行ってみる",
+          "synthesis_duration_seconds": 2.48,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.84,
+            "output_duration_seconds": 2.84,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 0.91,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_a",
+          "http_status": 200,
+          "input_text": "頑張ってね。",
+          "take": 1,
+          "tts_text": "頑張ってね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "頑張ってね",
+          "synthesis_duration_seconds": 0.69,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.91,
+            "output_duration_seconds": 0.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.43,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "男の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人は、この後まず何をしますか?",
+          "synthesis_duration_seconds": 3.07,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.43,
+            "output_duration_seconds": 3.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T09:17:02+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q02.mp3": {
+      "fingerprint": "fff93ed4fe91cc15b0ea36dde42f81b82917287ae1cfc955e656edb8ce0ffaa8",
+      "output": "audio/jlpt/n3/set1-q02.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "child_female_c",
+        "adult_male": "child_male_a"
+      },
+      "voice_ids": [
+        "child_female_c",
+        "child_male_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.55,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題2ですまず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 7.19,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 7.55,
+            "output_duration_seconds": 7.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 5.73,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人と女の人が話しています。女の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "男の人と女の人が話しています。女の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人と女の人が話しています 女の人はこの後まず何をしますか",
+          "synthesis_duration_seconds": 5.37,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.73,
+            "output_duration_seconds": 5.73,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.59,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "来週の土曜日、レストランの予約を取ったんだけど。",
+          "take": 1,
+          "tts_text": "来週の土曜日、レストランの予約を取ったんだけど。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "来週の土曜日、レストランの予約を取ったんだけど",
+          "synthesis_duration_seconds": 3.39,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.59,
+            "output_duration_seconds": 3.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 0.94,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "何時から？",
+          "take": 1,
+          "tts_text": "何時から？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "何時から?",
+          "synthesis_duration_seconds": 0.74,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 0.94,
+            "output_duration_seconds": 0.94,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.01,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "午後6時から。でも、急に仕事が入っちゃって。",
+          "take": 1,
+          "tts_text": "午後6時から。でも、急に仕事が入っちゃって。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "午後6時から でも急に仕事が入っちゃって",
+          "synthesis_duration_seconds": 3.65,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.01,
+            "output_duration_seconds": 4.01,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.48,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "それならキャンセルする？",
+          "take": 1,
+          "tts_text": "それならキャンセルする？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それならキャンセルする",
+          "synthesis_duration_seconds": 1.3,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.48,
+            "output_duration_seconds": 1.48,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.9,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "キャンセルはしたくないな。別の時間に変更できないかな。",
+          "take": 1,
+          "tts_text": "キャンセルはしたくないな。別の時間に変更できないかな。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "キャンセル は し たく ない な 別 の 時間 に 変更 でき ない か な",
+          "synthesis_duration_seconds": 4.54,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.9,
+            "output_duration_seconds": 4.9,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.27,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "電話してみたら？",
+          "take": 1,
+          "tts_text": "電話してみたら？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "電話してみたら",
+          "synthesis_duration_seconds": 0.91,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.27,
+            "output_duration_seconds": 1.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.08,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "うん、そうする。午後8時なら空いてるかもしれないし。",
+          "take": 1,
+          "tts_text": "うん、そうする。午後8時なら空いてるかもしれないし。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、そうする午後8時なら空いてるかもしれないし",
+          "synthesis_duration_seconds": 3.72,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.08,
+            "output_duration_seconds": 4.08,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.01,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "それなら変更してもらおう。",
+          "take": 1,
+          "tts_text": "それなら変更してもらおう。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それなら変更してもらおう",
+          "synthesis_duration_seconds": 1.65,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.01,
+            "output_duration_seconds": 2.01,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.25,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "うん、今から電話する。",
+          "take": 1,
+          "tts_text": "うん、今から電話する。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、今から電話する",
+          "synthesis_duration_seconds": 1.89,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.25,
+            "output_duration_seconds": 2.25,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.88,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "女の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "女の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "女の人はこの後まず何をしますか",
+          "synthesis_duration_seconds": 2.52,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.88,
+            "output_duration_seconds": 2.88,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T09:21:40+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q03.mp3": {
+      "fingerprint": "6aba00e563f7acd7ecbe0e6dc7435320da7935d0911d6b4850c9bca4289f6d2b",
+      "output": "audio/jlpt/n3/set1-q03.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "child_male_c",
+        "adult_female": "elderly_female_b"
+      },
+      "voice_ids": [
+        "child_male_c",
+        "elderly_female_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.96,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題3ですまず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 7.6,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 7.96,
+            "output_duration_seconds": 7.96,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 6.24,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人と女の人が話しています。男の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "男の人と女の人が話しています。男の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人と女の人が話しています 男の人はこの後まず何をしますか",
+          "synthesis_duration_seconds": 5.88,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 6.24,
+            "output_duration_seconds": 6.24,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.19,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "駅に着いたけど、電車が止まってるみたいだ。",
+          "take": 1,
+          "tts_text": "駅に着いたけど、電車が止まってるみたいだ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "駅に着いたけど、電車が止まってるみたいだ",
+          "synthesis_duration_seconds": 2.83,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.19,
+            "output_duration_seconds": 3.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.62,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "え、どうして？",
+          "take": 1,
+          "tts_text": "え、どうして？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "え?どうして?",
+          "synthesis_duration_seconds": 1.26,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.62,
+            "output_duration_seconds": 1.62,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.45,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "事故があったらしい。",
+          "take": 1,
+          "tts_text": "事故があったらしい。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "事故があったらしい",
+          "synthesis_duration_seconds": 1.09,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.45,
+            "output_duration_seconds": 1.45,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.66,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "それならバスで行く？",
+          "take": 1,
+          "tts_text": "それならバスで行く？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それならバスで行く?",
+          "synthesis_duration_seconds": 1.3,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.66,
+            "output_duration_seconds": 1.66,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.73,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "バスは時間がかかるし。",
+          "take": 1,
+          "tts_text": "バスは時間がかかるし。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "バスは時間がかかるし",
+          "synthesis_duration_seconds": 1.37,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.73,
+            "output_duration_seconds": 1.73,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.19,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "タクシーはどう？",
+          "take": 1,
+          "tts_text": "タクシーはどう？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "タクシーはどう?",
+          "synthesis_duration_seconds": 0.83,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.19,
+            "output_duration_seconds": 1.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.38,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "そうだね。タクシーの方が早い。",
+          "take": 1,
+          "tts_text": "そうだね。タクシーの方が早い。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうだね、タクシーの方が早い",
+          "synthesis_duration_seconds": 2.02,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.38,
+            "output_duration_seconds": 2.38,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.39,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "それなら呼ぼう。",
+          "take": 1,
+          "tts_text": "それなら呼ぼう。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それなら予防",
+          "synthesis_duration_seconds": 1.03,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.39,
+            "output_duration_seconds": 1.39,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.8,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "うん、アプリで呼ぶよ。",
+          "take": 1,
+          "tts_text": "うん、アプリで呼ぶよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、アプリで呼ぶよ",
+          "synthesis_duration_seconds": 1.44,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.8,
+            "output_duration_seconds": 1.8,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.15,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_b",
+          "http_status": 200,
+          "input_text": "気をつけてね。",
+          "take": 1,
+          "tts_text": "気をつけてね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "気をつけてね",
+          "synthesis_duration_seconds": 0.79,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.15,
+            "output_duration_seconds": 1.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.43,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "男の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人は、この後まず何をしますか?",
+          "synthesis_duration_seconds": 3.07,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.43,
+            "output_duration_seconds": 3.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T09:24:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q06.mp3": {
+      "fingerprint": "1f12deeea72a89b7579370eb133d06f59da7fce8e49a375edda8efc2bf6959f3",
+      "output": "audio/jlpt/n3/set1-q06.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "teen_male_a",
+        "adult_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "fude_default_female",
+        "teen_female_a",
+        "teen_male_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.83,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題六です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題六です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題6ですまず質問を聞いてください それから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 8.47,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.83,
+            "output_duration_seconds": 8.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 5.73,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人と女の人が話しています。女の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "男の人と女の人が話しています。女の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人と女の人が話しています 女の人はこの後まず何をしますか",
+          "synthesis_duration_seconds": 5.37,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.73,
+            "output_duration_seconds": 5.73,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.69,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "この傘、壊れちゃったね。",
+          "take": 1,
+          "tts_text": "この傘、壊れちゃったね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "この傘壊れちゃったね",
+          "synthesis_duration_seconds": 2.33,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.69,
+            "output_duration_seconds": 2.69,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.46,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "本当だ。骨が曲がってる。",
+          "take": 1,
+          "tts_text": "本当だ。骨が曲がってる。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "本当だ 骨が曲がってる",
+          "synthesis_duration_seconds": 2.21,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.46,
+            "output_duration_seconds": 2.46,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.04,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "新しいのを買った方がいい？",
+          "take": 1,
+          "tts_text": "新しいのを買った方がいい？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "新しいのを買った方がいい?",
+          "synthesis_duration_seconds": 1.74,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.04,
+            "output_duration_seconds": 2.04,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.26,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "まだ使えると思うよ。修理すれば直るかもしれない。",
+          "take": 1,
+          "tts_text": "まだ使えると思うよ。修理すれば直るかもしれない。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.943,
+          "verify_tail_ok": true,
+          "verify_heard_text": "まだ使えると思うよ修理すればサルかもしれない",
+          "synthesis_duration_seconds": 3.9,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.26,
+            "output_duration_seconds": 4.26,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.22,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "修理に出すの？",
+          "take": 1,
+          "tts_text": "修理に出すの？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "修理に出すの?",
+          "synthesis_duration_seconds": 1.0,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.22,
+            "output_duration_seconds": 1.22,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.42,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "うん、修理店に持って行く。",
+          "take": 1,
+          "tts_text": "うん、修理店に持って行く。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、修理店に持っていく",
+          "synthesis_duration_seconds": 2.21,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.42,
+            "output_duration_seconds": 2.42,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.32,
+          "sample_rate": 24000,
+          "voice_id": "teen_male_a",
+          "http_status": 200,
+          "input_text": "それならそうしよう。",
+          "take": 1,
+          "tts_text": "それならそうしよう。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それならそうしよう",
+          "synthesis_duration_seconds": 1.05,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.32,
+            "output_duration_seconds": 1.32,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.28,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "うん、明日持って行く。",
+          "take": 1,
+          "tts_text": "うん、明日持って行く。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.952,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うーん、明日持って行く",
+          "synthesis_duration_seconds": 2.07,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.28,
+            "output_duration_seconds": 2.28,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.88,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "女の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "女の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "女の人はこの後まず何をしますか",
+          "synthesis_duration_seconds": 2.52,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.88,
+            "output_duration_seconds": 2.88,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T09:30:20+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q09.mp3": {
+      "fingerprint": "7baa9a7fc03b4c69de3ac4209f8d4027e3d1d173d615f0d9e486184ac88ab3de",
+      "output": "audio/jlpt/n3/set1-q09.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "elderly_female_c",
+        "adult_male": "child_male_b"
+      },
+      "voice_ids": [
+        "child_male_b",
+        "elderly_female_c",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.29,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題九です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題九です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.958,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題Qです まず質問を聞いてください それから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 7.93,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.29,
+            "output_duration_seconds": 8.29,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 5.95,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人と女の人が話しています。男の人はなぜ会議を延期しましたか。",
+          "take": 1,
+          "tts_text": "男の人と女の人が話しています。男の人はなぜ会議を延期しましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人と女の人が話しています 男の人はなぜ会議を延期しましたか",
+          "synthesis_duration_seconds": 5.59,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.95,
+            "output_duration_seconds": 5.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.55,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "明日の会議、延期になったって聞いたけど。",
+          "take": 1,
+          "tts_text": "明日の会議、延期になったって聞いたけど。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "明日の会議 延期になったって聞いたけど",
+          "synthesis_duration_seconds": 3.19,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.55,
+            "output_duration_seconds": 3.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.61,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "うん、会場が使えなくなったんだ。",
+          "take": 1,
+          "tts_text": "うん、会場が使えなくなったんだ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、会場が使えなくなったんだ",
+          "synthesis_duration_seconds": 2.4,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.61,
+            "output_duration_seconds": 2.61,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.05,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "どうして？",
+          "take": 1,
+          "tts_text": "どうして？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "どうして?",
+          "synthesis_duration_seconds": 0.69,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.05,
+            "output_duration_seconds": 1.05,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.86,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "他の部署が先に予約してたみたい。",
+          "take": 1,
+          "tts_text": "他の部署が先に予約してたみたい。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "他の部署が先に予約してたみたい",
+          "synthesis_duration_seconds": 2.5,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.86,
+            "output_duration_seconds": 2.86,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.71,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "それなら仕方ないね。",
+          "take": 1,
+          "tts_text": "それなら仕方ないね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それ なら しかた ない ね",
+          "synthesis_duration_seconds": 1.35,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.71,
+            "output_duration_seconds": 1.71,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.95,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "うん、来週の月曜日に変更した。",
+          "take": 1,
+          "tts_text": "うん、来週の月曜日に変更した。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、来週の月曜日に変更した。",
+          "synthesis_duration_seconds": 2.59,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.95,
+            "output_duration_seconds": 2.95,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.91,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "参加者には連絡した？",
+          "take": 1,
+          "tts_text": "参加者には連絡した？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "参加者には連絡した?",
+          "synthesis_duration_seconds": 1.55,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.91,
+            "output_duration_seconds": 1.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.15,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "うん、メールで送った。",
+          "take": 1,
+          "tts_text": "うん、メールで送った。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、メールで送った",
+          "synthesis_duration_seconds": 1.79,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.15,
+            "output_duration_seconds": 2.15,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 0.93,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_c",
+          "http_status": 200,
+          "input_text": "よかった。",
+          "take": 1,
+          "tts_text": "よかった。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "よかった",
+          "synthesis_duration_seconds": 0.57,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.93,
+            "output_duration_seconds": 0.93,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.06,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人はなぜ会議を延期しましたか。",
+          "take": 1,
+          "tts_text": "男の人はなぜ会議を延期しましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人はなぜ会議を延期しましたか",
+          "synthesis_duration_seconds": 2.7,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.06,
+            "output_duration_seconds": 3.06,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T09:39:30+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q05.mp3": {
+      "fingerprint": "51472caa76fc24c151767efe88d44c04c8ff5b517ec3907fcbc94bc16fd0e3c1",
+      "output": "audio/jlpt/n3/set1-q05.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "adult_female_b",
+        "adult_male": "adult_male_a"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "adult_male_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.42,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題五です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題五です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題5です まず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 8.06,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.42,
+            "output_duration_seconds": 8.42,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 6.24,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人と女の人が話しています。男の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "男の人と女の人が話しています。男の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人と女の人が話しています 男の人はこの後まず何をしますか",
+          "synthesis_duration_seconds": 5.88,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 6.24,
+            "output_duration_seconds": 6.24,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.17,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "顔色が悪いけど、大丈夫？",
+          "take": 1,
+          "tts_text": "顔色が悪いけど、大丈夫？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "顔色が悪いけど大丈夫?",
+          "synthesis_duration_seconds": 1.81,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.17,
+            "output_duration_seconds": 2.17,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.36,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "ちょっと熱があるみたい。",
+          "take": 1,
+          "tts_text": "ちょっと熱があるみたい。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "ちょっと熱があるみたい",
+          "synthesis_duration_seconds": 1.0,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.36,
+            "output_duration_seconds": 1.36,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.07,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "どのくらい？",
+          "take": 1,
+          "tts_text": "どのくらい？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "どのくらい?",
+          "synthesis_duration_seconds": 0.71,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.07,
+            "output_duration_seconds": 1.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.22,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "38度。",
+          "take": 1,
+          "tts_text": "38度。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "38℃",
+          "synthesis_duration_seconds": 0.86,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.22,
+            "output_duration_seconds": 1.22,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.59,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "それなら病院に行った方がいいよ。",
+          "take": 1,
+          "tts_text": "それなら病院に行った方がいいよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それなら、病院に行った方がいいよ",
+          "synthesis_duration_seconds": 2.23,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.59,
+            "output_duration_seconds": 2.59,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.0,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "薬を飲めば治ると思うんだけど。",
+          "take": 1,
+          "tts_text": "薬を飲めば治ると思うんだけど。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "薬を飲めば治ると思うんだけど",
+          "synthesis_duration_seconds": 1.64,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.0,
+            "output_duration_seconds": 2.0,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.49,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "38度は高すぎるよ。無理しないで。",
+          "take": 1,
+          "tts_text": "38度は高すぎるよ。無理しないで。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "38度は高すぎるよ 無理しないで",
+          "synthesis_duration_seconds": 3.13,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.49,
+            "output_duration_seconds": 3.49,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 0.65,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "そうか。",
+          "take": 1,
+          "tts_text": "そうか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうか!",
+          "synthesis_duration_seconds": 0.45,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 0.65,
+            "output_duration_seconds": 0.65,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.75,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "うん、病院に行こう。",
+          "take": 1,
+          "tts_text": "うん、病院に行こう。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、病院に行こう",
+          "synthesis_duration_seconds": 1.54,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.75,
+            "output_duration_seconds": 1.75,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.19,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_a",
+          "http_status": 200,
+          "input_text": "わかった。病院に行くよ。",
+          "take": 1,
+          "tts_text": "わかった。病院に行くよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "分かった!病院に行くよ!",
+          "synthesis_duration_seconds": 1.91,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.19,
+            "output_duration_seconds": 2.19,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.43,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "男の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人は、この後まず何をしますか?",
+          "synthesis_duration_seconds": 3.07,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 3.43,
+            "output_duration_seconds": 3.43,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T09:59:54+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q08.mp3": {
+      "fingerprint": "817f3f62c9dcf9aa1131ada127670a78baeddd589f90dd5b40a84a995f39e151",
+      "output": "audio/jlpt/n3/set1-q08.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_c",
+        "adult_female": "adult_female_c"
+      },
+      "voice_ids": [
+        "adult_female_c",
+        "elderly_male_c",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.67,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題八です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題八です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題8ですまず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 8.31,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.67,
+            "output_duration_seconds": 8.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 5.66,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人と女の人が話しています。女の人は何時に着きましたか。",
+          "take": 1,
+          "tts_text": "男の人と女の人が話しています。女の人は何時に着きましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人と女の人が話しています 女の人は何時に着きましたか",
+          "synthesis_duration_seconds": 5.3,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.66,
+            "output_duration_seconds": 5.66,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 1.44,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "何時に着いたの？",
+          "take": 1,
+          "tts_text": "何時に着いたの？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "何時に着いたの?",
+          "synthesis_duration_seconds": 1.13,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.44,
+            "output_duration_seconds": 1.44,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.03,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "10時頃。",
+          "take": 1,
+          "tts_text": "10時頃。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "10時頃",
+          "synthesis_duration_seconds": 0.67,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.03,
+            "output_duration_seconds": 1.03,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.54,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "予定より少し遅かったね。",
+          "take": 1,
+          "tts_text": "予定より少し遅かったね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "予定より少し遅かったね。",
+          "synthesis_duration_seconds": 2.18,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.54,
+            "output_duration_seconds": 2.54,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.87,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "うん、バスが混んでて。",
+          "take": 1,
+          "tts_text": "うん、バスが混んでて。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、バスが混んでて",
+          "synthesis_duration_seconds": 1.51,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.87,
+            "output_duration_seconds": 1.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.78,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "9時半の予定だったよね。",
+          "take": 1,
+          "tts_text": "9時半の予定だったよね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "9時半の予定だったよね",
+          "synthesis_duration_seconds": 1.49,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.78,
+            "output_duration_seconds": 1.78,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 4.13,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "そう。でも、10分くらいの遅れで済んだからよかった。",
+          "take": 1,
+          "tts_text": "そう。でも、10分くらいの遅れで済んだからよかった。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そう、でも10分くらいの遅れで済んだからよかった。",
+          "synthesis_duration_seconds": 3.77,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 4.13,
+            "output_duration_seconds": 4.13,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.5,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "そうだね。次の予定は？",
+          "take": 1,
+          "tts_text": "そうだね。次の予定は？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうだね。次の予定は?",
+          "synthesis_duration_seconds": 2.17,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.5,
+            "output_duration_seconds": 2.5,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.41,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_c",
+          "http_status": 200,
+          "input_text": "11時から会議。",
+          "take": 1,
+          "tts_text": "11時から会議。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "11時から会議",
+          "synthesis_duration_seconds": 1.05,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.41,
+            "output_duration_seconds": 1.41,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.47,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "それなら間に合うね。",
+          "take": 1,
+          "tts_text": "それなら間に合うね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それなら間に合うね",
+          "synthesis_duration_seconds": 1.11,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.47,
+            "output_duration_seconds": 1.47,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.64,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "女の人は何時に着きましたか。",
+          "take": 1,
+          "tts_text": "女の人は何時に着きましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.941,
+          "verify_tail_ok": true,
+          "verify_heard_text": "女の人は何時に聞きましたか?",
+          "synthesis_duration_seconds": 2.28,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.64,
+            "output_duration_seconds": 2.64,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T10:02:59+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q04.mp3": {
+      "fingerprint": "e2125530a56b907d881577f726473095a300cd35947458a27cbd9c310d521a09",
+      "output": "audio/jlpt/n3/set1-q04.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "adult_male_c",
+        "adult_female": "teen_female_b"
+      },
+      "voice_ids": [
+        "adult_male_c",
+        "fude_default_female",
+        "teen_female_b"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.2,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題四です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題四です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題4ですまず質問を聞いてください それから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 7.84,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.2,
+            "output_duration_seconds": 8.2,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 5.73,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "男の人と女の人が話しています。女の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "男の人と女の人が話しています。女の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "男の人と女の人が話しています 女の人はこの後まず何をしますか",
+          "synthesis_duration_seconds": 5.37,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.73,
+            "output_duration_seconds": 5.73,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.09,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "明日の会議、資料の準備は終わった？",
+          "take": 1,
+          "tts_text": "明日の会議、資料の準備は終わった？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "明日の会議、資料の準備は終わった?",
+          "synthesis_duration_seconds": 2.73,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.09,
+            "output_duration_seconds": 3.09,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.11,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "うん、終わったよ。でも、会議の時間が変更になったみたい。",
+          "take": 1,
+          "tts_text": "うん、終わったよ。でも、会議の時間が変更になったみたい。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん終わったよ でも会議の時間が変更になったみたい",
+          "synthesis_duration_seconds": 4.75,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.11,
+            "output_duration_seconds": 5.11,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.13,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "え、何時に？",
+          "take": 1,
+          "tts_text": "え、何時に？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "え?何時に?",
+          "synthesis_duration_seconds": 1.77,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.13,
+            "output_duration_seconds": 2.13,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.82,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "午後3時から4時に。",
+          "take": 1,
+          "tts_text": "午後3時から4時に。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "午後3時から4時に",
+          "synthesis_duration_seconds": 1.46,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.82,
+            "output_duration_seconds": 1.82,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.5,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "それなら参加者に知らせないと。",
+          "take": 1,
+          "tts_text": "それなら参加者に知らせないと。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それなら、参加者に知らせないと",
+          "synthesis_duration_seconds": 2.14,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.5,
+            "output_duration_seconds": 2.5,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.82,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "そうだね。メールで送ろうか。",
+          "take": 1,
+          "tts_text": "そうだね。メールで送ろうか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "そうだね、メールで送ろうか",
+          "synthesis_duration_seconds": 2.46,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.82,
+            "output_duration_seconds": 2.82,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 1.57,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "うん、それがいい。",
+          "take": 1,
+          "tts_text": "うん、それがいい。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "うん、それがいい!",
+          "synthesis_duration_seconds": 1.21,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 1.57,
+            "output_duration_seconds": 1.57,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.14,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_b",
+          "http_status": 200,
+          "input_text": "わかった。今から送る。",
+          "take": 1,
+          "tts_text": "わかった。今から送る。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "わかった 今から送る",
+          "synthesis_duration_seconds": 1.78,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.14,
+            "output_duration_seconds": 2.14,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 0.7,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "お願い。",
+          "take": 1,
+          "tts_text": "お願い。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "お願い",
+          "synthesis_duration_seconds": 0.34,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 0.7,
+            "output_duration_seconds": 0.7,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.88,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "女の人はこの後まず何をしますか。",
+          "take": 1,
+          "tts_text": "女の人はこの後まず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "女の人はこの後まず何をしますか",
+          "synthesis_duration_seconds": 2.52,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 2.88,
+            "output_duration_seconds": 2.88,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T10:15:16+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    }
+  }
+}

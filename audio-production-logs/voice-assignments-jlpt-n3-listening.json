@@ -1,0 +1,1488 @@
+{
+  "schema_version": 2,
+  "mode": "random_cycle",
+  "scope": "conversation",
+  "line_suffix_regex": "[-_]l\\d+$",
+  "updated_at": "2026-12-22T10:12:38+00:00",
+  "groups": {
+    "audio/jlpt/n3/set1-q01": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "adult_female_a"
+    },
+    "audio/jlpt/n3/set1-q02": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c",
+      "adult_male": "child_male_a"
+    },
+    "audio/jlpt/n3/set1-q03": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "elderly_female_b"
+    },
+    "audio/jlpt/n3/set1-q04": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "teen_female_b"
+    },
+    "audio/jlpt/n3/set1-q05": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_b",
+      "adult_male": "adult_male_a"
+    },
+    "audio/jlpt/n3/set1-q06": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "teen_female_a"
+    },
+    "audio/jlpt/n3/set1-q07": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "teen_female_c"
+    },
+    "audio/jlpt/n3/set1-q08": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "adult_female_c"
+    },
+    "audio/jlpt/n3/set1-q09": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_c",
+      "adult_male": "child_male_b"
+    },
+    "audio/jlpt/n3/set1-q10": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b",
+      "adult_female": "child_female_b"
+    },
+    "audio/jlpt/n3/set1-q11": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_a",
+      "adult_male": "elderly_male_a"
+    },
+    "audio/jlpt/n3/set1-q12": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "child_female_a"
+    },
+    "audio/jlpt/n3/set1-q13": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c"
+    },
+    "audio/jlpt/n3/set1-q14": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_a"
+    },
+    "audio/jlpt/n3/set1-q15": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a"
+    },
+    "audio/jlpt/n3/set1-q16": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c"
+    },
+    "audio/jlpt/n3/set1-q17": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_a"
+    },
+    "audio/jlpt/n3/set1-q18": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b"
+    },
+    "audio/jlpt/n3/set1-q19": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_a"
+    },
+    "audio/jlpt/n3/set1-q20": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "elderly_female_c"
+    },
+    "audio/jlpt/n3/set1-q21": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "teen_female_c"
+    },
+    "audio/jlpt/n3/set1-q22": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b",
+      "adult_female": "child_female_c"
+    },
+    "audio/jlpt/n3/set1-q23": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "adult_female_b"
+    },
+    "audio/jlpt/n3/set1-q24": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "adult_female_a"
+    },
+    "audio/jlpt/n3/set1-q25": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "teen_female_b"
+    },
+    "audio/jlpt/n3/set1-q26": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "child_female_b"
+    },
+    "audio/jlpt/n3/set1-q27": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "elderly_female_b"
+    },
+    "audio/jlpt/n3/set1-q28": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "adult_female_c"
+    },
+    "audio/jlpt/n3/set2-q01": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "elderly_female_c"
+    },
+    "audio/jlpt/n3/set2-q02": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_a",
+      "adult_male": "teen_male_a"
+    },
+    "audio/jlpt/n3/set2-q03": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "child_female_b"
+    },
+    "audio/jlpt/n3/set2-q04": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "adult_female_a"
+    },
+    "audio/jlpt/n3/set2-q05": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_a",
+      "adult_male": "child_male_c"
+    },
+    "audio/jlpt/n3/set2-q06": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b",
+      "adult_female": "elderly_female_a"
+    },
+    "audio/jlpt/n3/set2-q07": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "adult_female_b"
+    },
+    "audio/jlpt/n3/set2-q08": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "teen_female_c"
+    },
+    "audio/jlpt/n3/set2-q09": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c",
+      "adult_male": "teen_male_c"
+    },
+    "audio/jlpt/n3/set2-q10": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "elderly_female_b"
+    },
+    "audio/jlpt/n3/set2-q11": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_c",
+      "adult_male": "elderly_male_c"
+    },
+    "audio/jlpt/n3/set2-q12": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "teen_female_b"
+    },
+    "audio/jlpt/n3/set2-q13": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b"
+    },
+    "audio/jlpt/n3/set2-q14": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_c"
+    },
+    "audio/jlpt/n3/set2-q15": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a"
+    },
+    "audio/jlpt/n3/set2-q16": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a"
+    },
+    "audio/jlpt/n3/set2-q17": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_a"
+    },
+    "audio/jlpt/n3/set2-q18": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c"
+    },
+    "audio/jlpt/n3/set2-q19": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c"
+    },
+    "audio/jlpt/n3/set2-q20": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "teen_female_b"
+    },
+    "audio/jlpt/n3/set2-q21": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "elderly_female_c"
+    },
+    "audio/jlpt/n3/set2-q22": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "elderly_female_a"
+    },
+    "audio/jlpt/n3/set2-q23": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "teen_female_c"
+    },
+    "audio/jlpt/n3/set2-q24": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "teen_female_a"
+    },
+    "audio/jlpt/n3/set2-q25": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "child_female_b"
+    },
+    "audio/jlpt/n3/set2-q26": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "adult_female_b"
+    },
+    "audio/jlpt/n3/set2-q27": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b",
+      "adult_female": "elderly_female_b"
+    },
+    "audio/jlpt/n3/set2-q28": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "adult_female_a"
+    },
+    "audio/jlpt/n3/set3-q01": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "teen_female_a"
+    },
+    "audio/jlpt/n3/set3-q02": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_c",
+      "adult_male": "child_male_b"
+    },
+    "audio/jlpt/n3/set3-q03": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "adult_female_a"
+    },
+    "audio/jlpt/n3/set3-q04": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "elderly_female_c"
+    },
+    "audio/jlpt/n3/set3-q05": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c",
+      "adult_male": "child_male_a"
+    },
+    "audio/jlpt/n3/set3-q06": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "teen_female_b"
+    },
+    "audio/jlpt/n3/set3-q07": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "elderly_female_b"
+    },
+    "audio/jlpt/n3/set3-q08": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "child_female_a"
+    },
+    "audio/jlpt/n3/set3-q09": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_c",
+      "adult_male": "adult_male_c"
+    },
+    "audio/jlpt/n3/set3-q10": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "child_female_b"
+    },
+    "audio/jlpt/n3/set3-q11": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_b",
+      "adult_male": "elderly_male_c"
+    },
+    "audio/jlpt/n3/set3-q12": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "elderly_female_a"
+    },
+    "audio/jlpt/n3/set3-q13": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b"
+    },
+    "audio/jlpt/n3/set3-q14": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_b"
+    },
+    "audio/jlpt/n3/set3-q15": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b"
+    },
+    "audio/jlpt/n3/set3-q16": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a"
+    },
+    "audio/jlpt/n3/set3-q17": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_b"
+    },
+    "audio/jlpt/n3/set3-q18": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b"
+    },
+    "audio/jlpt/n3/set3-q19": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c"
+    },
+    "audio/jlpt/n3/set3-q20": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "adult_female_a"
+    },
+    "audio/jlpt/n3/set3-q21": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "child_female_a"
+    },
+    "audio/jlpt/n3/set3-q22": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "child_female_b"
+    },
+    "audio/jlpt/n3/set3-q23": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "adult_female_c"
+    },
+    "audio/jlpt/n3/set3-q24": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "elderly_female_a"
+    },
+    "audio/jlpt/n3/set3-q25": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "teen_female_a"
+    },
+    "audio/jlpt/n3/set3-q26": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "teen_female_b"
+    },
+    "audio/jlpt/n3/set3-q27": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "elderly_female_c"
+    },
+    "audio/jlpt/n3/set3-q28": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "teen_female_c"
+    },
+    "audio/jlpt/n3/set4-q01": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "teen_female_a"
+    },
+    "audio/jlpt/n3/set4-q02": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_a",
+      "adult_male": "teen_male_b"
+    },
+    "audio/jlpt/n3/set4-q03": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "teen_female_c"
+    },
+    "audio/jlpt/n3/set4-q04": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "adult_female_b"
+    },
+    "audio/jlpt/n3/set4-q05": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_a",
+      "adult_male": "elderly_male_b"
+    },
+    "audio/jlpt/n3/set4-q06": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "elderly_female_c"
+    },
+    "audio/jlpt/n3/set4-q07": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "child_female_b"
+    },
+    "audio/jlpt/n3/set4-q08": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "adult_female_c"
+    },
+    "audio/jlpt/n3/set4-q09": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c",
+      "adult_male": "child_male_b"
+    },
+    "audio/jlpt/n3/set4-q10": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "child_female_a"
+    },
+    "audio/jlpt/n3/set4-q11": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_b",
+      "adult_male": "adult_male_c"
+    },
+    "audio/jlpt/n3/set4-q12": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "elderly_female_b"
+    },
+    "audio/jlpt/n3/set4-q13": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b"
+    },
+    "audio/jlpt/n3/set4-q14": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c"
+    },
+    "audio/jlpt/n3/set4-q15": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c"
+    },
+    "audio/jlpt/n3/set4-q16": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a"
+    },
+    "audio/jlpt/n3/set4-q17": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_a"
+    },
+    "audio/jlpt/n3/set4-q18": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b"
+    },
+    "audio/jlpt/n3/set4-q19": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_b"
+    },
+    "audio/jlpt/n3/set4-q20": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "child_female_b"
+    },
+    "audio/jlpt/n3/set4-q21": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "adult_female_c"
+    },
+    "audio/jlpt/n3/set4-q22": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "elderly_female_a"
+    },
+    "audio/jlpt/n3/set4-q23": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "teen_female_a"
+    },
+    "audio/jlpt/n3/set4-q24": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "teen_female_c"
+    },
+    "audio/jlpt/n3/set4-q25": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "adult_female_a"
+    },
+    "audio/jlpt/n3/set4-q26": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "teen_female_b"
+    },
+    "audio/jlpt/n3/set4-q27": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "adult_female_b"
+    },
+    "audio/jlpt/n3/set4-q28": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "elderly_female_c"
+    },
+    "audio/jlpt/n3/set5-q01": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "adult_female_c"
+    },
+    "audio/jlpt/n3/set5-q02": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_c",
+      "adult_male": "teen_male_b"
+    },
+    "audio/jlpt/n3/set5-q03": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "child_female_c"
+    },
+    "audio/jlpt/n3/set5-q04": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "elderly_female_a"
+    },
+    "audio/jlpt/n3/set5-q05": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_a",
+      "adult_male": "teen_male_c"
+    },
+    "audio/jlpt/n3/set5-q06": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "teen_female_a"
+    },
+    "audio/jlpt/n3/set5-q07": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "adult_female_b"
+    },
+    "audio/jlpt/n3/set5-q08": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "elderly_female_b"
+    },
+    "audio/jlpt/n3/set5-q09": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_a",
+      "adult_male": "teen_male_b"
+    },
+    "audio/jlpt/n3/set5-q10": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "elderly_female_c"
+    },
+    "audio/jlpt/n3/set5-q11": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_b",
+      "adult_male": "adult_male_a"
+    },
+    "audio/jlpt/n3/set5-q12": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "teen_female_b"
+    },
+    "audio/jlpt/n3/set5-q13": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a"
+    },
+    "audio/jlpt/n3/set5-q14": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_a"
+    },
+    "audio/jlpt/n3/set5-q15": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c"
+    },
+    "audio/jlpt/n3/set5-q16": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b"
+    },
+    "audio/jlpt/n3/set5-q17": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_b"
+    },
+    "audio/jlpt/n3/set5-q18": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b"
+    },
+    "audio/jlpt/n3/set5-q19": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_b"
+    },
+    "audio/jlpt/n3/set5-q20": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "elderly_female_b"
+    },
+    "audio/jlpt/n3/set5-q21": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "child_female_b"
+    },
+    "audio/jlpt/n3/set5-q22": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "adult_female_c"
+    },
+    "audio/jlpt/n3/set5-q23": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "elderly_female_c"
+    },
+    "audio/jlpt/n3/set5-q24": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "teen_female_a"
+    },
+    "audio/jlpt/n3/set5-q25": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b",
+      "adult_female": "child_female_a"
+    },
+    "audio/jlpt/n3/set5-q26": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "child_female_c"
+    },
+    "audio/jlpt/n3/set5-q27": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "elderly_female_a"
+    },
+    "audio/jlpt/n3/set5-q28": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "teen_female_c"
+    }
+  },
+  "group_by_item": {
+    "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": "audio/jlpt/n3/set1-q01",
+    "jlpt-listening:audio/jlpt/n3/set1-q02.mp3": "audio/jlpt/n3/set1-q02",
+    "jlpt-listening:audio/jlpt/n3/set1-q03.mp3": "audio/jlpt/n3/set1-q03",
+    "jlpt-listening:audio/jlpt/n3/set1-q04.mp3": "audio/jlpt/n3/set1-q04",
+    "jlpt-listening:audio/jlpt/n3/set1-q05.mp3": "audio/jlpt/n3/set1-q05",
+    "jlpt-listening:audio/jlpt/n3/set1-q06.mp3": "audio/jlpt/n3/set1-q06",
+    "jlpt-listening:audio/jlpt/n3/set1-q07.mp3": "audio/jlpt/n3/set1-q07",
+    "jlpt-listening:audio/jlpt/n3/set1-q08.mp3": "audio/jlpt/n3/set1-q08",
+    "jlpt-listening:audio/jlpt/n3/set1-q09.mp3": "audio/jlpt/n3/set1-q09",
+    "jlpt-listening:audio/jlpt/n3/set1-q10.mp3": "audio/jlpt/n3/set1-q10",
+    "jlpt-listening:audio/jlpt/n3/set1-q11.mp3": "audio/jlpt/n3/set1-q11",
+    "jlpt-listening:audio/jlpt/n3/set1-q12.mp3": "audio/jlpt/n3/set1-q12",
+    "jlpt-listening:audio/jlpt/n3/set1-q13.mp3": "audio/jlpt/n3/set1-q13",
+    "jlpt-listening:audio/jlpt/n3/set1-q14.mp3": "audio/jlpt/n3/set1-q14",
+    "jlpt-listening:audio/jlpt/n3/set1-q15.mp3": "audio/jlpt/n3/set1-q15",
+    "jlpt-listening:audio/jlpt/n3/set1-q16.mp3": "audio/jlpt/n3/set1-q16",
+    "jlpt-listening:audio/jlpt/n3/set1-q17.mp3": "audio/jlpt/n3/set1-q17",
+    "jlpt-listening:audio/jlpt/n3/set1-q18.mp3": "audio/jlpt/n3/set1-q18",
+    "jlpt-listening:audio/jlpt/n3/set1-q19.mp3": "audio/jlpt/n3/set1-q19",
+    "jlpt-listening:audio/jlpt/n3/set1-q20.mp3": "audio/jlpt/n3/set1-q20",
+    "jlpt-listening:audio/jlpt/n3/set1-q21.mp3": "audio/jlpt/n3/set1-q21",
+    "jlpt-listening:audio/jlpt/n3/set1-q22.mp3": "audio/jlpt/n3/set1-q22",
+    "jlpt-listening:audio/jlpt/n3/set1-q23.mp3": "audio/jlpt/n3/set1-q23",
+    "jlpt-listening:audio/jlpt/n3/set1-q24.mp3": "audio/jlpt/n3/set1-q24",
+    "jlpt-listening:audio/jlpt/n3/set1-q25.mp3": "audio/jlpt/n3/set1-q25",
+    "jlpt-listening:audio/jlpt/n3/set1-q26.mp3": "audio/jlpt/n3/set1-q26",
+    "jlpt-listening:audio/jlpt/n3/set1-q27.mp3": "audio/jlpt/n3/set1-q27",
+    "jlpt-listening:audio/jlpt/n3/set1-q28.mp3": "audio/jlpt/n3/set1-q28",
+    "jlpt-listening:audio/jlpt/n3/set2-q01.mp3": "audio/jlpt/n3/set2-q01",
+    "jlpt-listening:audio/jlpt/n3/set2-q02.mp3": "audio/jlpt/n3/set2-q02",
+    "jlpt-listening:audio/jlpt/n3/set2-q03.mp3": "audio/jlpt/n3/set2-q03",
+    "jlpt-listening:audio/jlpt/n3/set2-q04.mp3": "audio/jlpt/n3/set2-q04",
+    "jlpt-listening:audio/jlpt/n3/set2-q05.mp3": "audio/jlpt/n3/set2-q05",
+    "jlpt-listening:audio/jlpt/n3/set2-q06.mp3": "audio/jlpt/n3/set2-q06",
+    "jlpt-listening:audio/jlpt/n3/set2-q07.mp3": "audio/jlpt/n3/set2-q07",
+    "jlpt-listening:audio/jlpt/n3/set2-q08.mp3": "audio/jlpt/n3/set2-q08",
+    "jlpt-listening:audio/jlpt/n3/set2-q09.mp3": "audio/jlpt/n3/set2-q09",
+    "jlpt-listening:audio/jlpt/n3/set2-q10.mp3": "audio/jlpt/n3/set2-q10",
+    "jlpt-listening:audio/jlpt/n3/set2-q11.mp3": "audio/jlpt/n3/set2-q11",
+    "jlpt-listening:audio/jlpt/n3/set2-q12.mp3": "audio/jlpt/n3/set2-q12",
+    "jlpt-listening:audio/jlpt/n3/set2-q13.mp3": "audio/jlpt/n3/set2-q13",
+    "jlpt-listening:audio/jlpt/n3/set2-q14.mp3": "audio/jlpt/n3/set2-q14",
+    "jlpt-listening:audio/jlpt/n3/set2-q15.mp3": "audio/jlpt/n3/set2-q15",
+    "jlpt-listening:audio/jlpt/n3/set2-q16.mp3": "audio/jlpt/n3/set2-q16",
+    "jlpt-listening:audio/jlpt/n3/set2-q17.mp3": "audio/jlpt/n3/set2-q17",
+    "jlpt-listening:audio/jlpt/n3/set2-q18.mp3": "audio/jlpt/n3/set2-q18",
+    "jlpt-listening:audio/jlpt/n3/set2-q19.mp3": "audio/jlpt/n3/set2-q19",
+    "jlpt-listening:audio/jlpt/n3/set2-q20.mp3": "audio/jlpt/n3/set2-q20",
+    "jlpt-listening:audio/jlpt/n3/set2-q21.mp3": "audio/jlpt/n3/set2-q21",
+    "jlpt-listening:audio/jlpt/n3/set2-q22.mp3": "audio/jlpt/n3/set2-q22",
+    "jlpt-listening:audio/jlpt/n3/set2-q23.mp3": "audio/jlpt/n3/set2-q23",
+    "jlpt-listening:audio/jlpt/n3/set2-q24.mp3": "audio/jlpt/n3/set2-q24",
+    "jlpt-listening:audio/jlpt/n3/set2-q25.mp3": "audio/jlpt/n3/set2-q25",
+    "jlpt-listening:audio/jlpt/n3/set2-q26.mp3": "audio/jlpt/n3/set2-q26",
+    "jlpt-listening:audio/jlpt/n3/set2-q27.mp3": "audio/jlpt/n3/set2-q27",
+    "jlpt-listening:audio/jlpt/n3/set2-q28.mp3": "audio/jlpt/n3/set2-q28",
+    "jlpt-listening:audio/jlpt/n3/set3-q01.mp3": "audio/jlpt/n3/set3-q01",
+    "jlpt-listening:audio/jlpt/n3/set3-q02.mp3": "audio/jlpt/n3/set3-q02",
+    "jlpt-listening:audio/jlpt/n3/set3-q03.mp3": "audio/jlpt/n3/set3-q03",
+    "jlpt-listening:audio/jlpt/n3/set3-q04.mp3": "audio/jlpt/n3/set3-q04",
+    "jlpt-listening:audio/jlpt/n3/set3-q05.mp3": "audio/jlpt/n3/set3-q05",
+    "jlpt-listening:audio/jlpt/n3/set3-q06.mp3": "audio/jlpt/n3/set3-q06",
+    "jlpt-listening:audio/jlpt/n3/set3-q07.mp3": "audio/jlpt/n3/set3-q07",
+    "jlpt-listening:audio/jlpt/n3/set3-q08.mp3": "audio/jlpt/n3/set3-q08",
+    "jlpt-listening:audio/jlpt/n3/set3-q09.mp3": "audio/jlpt/n3/set3-q09",
+    "jlpt-listening:audio/jlpt/n3/set3-q10.mp3": "audio/jlpt/n3/set3-q10",
+    "jlpt-listening:audio/jlpt/n3/set3-q11.mp3": "audio/jlpt/n3/set3-q11",
+    "jlpt-listening:audio/jlpt/n3/set3-q12.mp3": "audio/jlpt/n3/set3-q12",
+    "jlpt-listening:audio/jlpt/n3/set3-q13.mp3": "audio/jlpt/n3/set3-q13",
+    "jlpt-listening:audio/jlpt/n3/set3-q14.mp3": "audio/jlpt/n3/set3-q14",
+    "jlpt-listening:audio/jlpt/n3/set3-q15.mp3": "audio/jlpt/n3/set3-q15",
+    "jlpt-listening:audio/jlpt/n3/set3-q16.mp3": "audio/jlpt/n3/set3-q16",
+    "jlpt-listening:audio/jlpt/n3/set3-q17.mp3": "audio/jlpt/n3/set3-q17",
+    "jlpt-listening:audio/jlpt/n3/set3-q18.mp3": "audio/jlpt/n3/set3-q18",
+    "jlpt-listening:audio/jlpt/n3/set3-q19.mp3": "audio/jlpt/n3/set3-q19",
+    "jlpt-listening:audio/jlpt/n3/set3-q20.mp3": "audio/jlpt/n3/set3-q20",
+    "jlpt-listening:audio/jlpt/n3/set3-q21.mp3": "audio/jlpt/n3/set3-q21",
+    "jlpt-listening:audio/jlpt/n3/set3-q22.mp3": "audio/jlpt/n3/set3-q22",
+    "jlpt-listening:audio/jlpt/n3/set3-q23.mp3": "audio/jlpt/n3/set3-q23",
+    "jlpt-listening:audio/jlpt/n3/set3-q24.mp3": "audio/jlpt/n3/set3-q24",
+    "jlpt-listening:audio/jlpt/n3/set3-q25.mp3": "audio/jlpt/n3/set3-q25",
+    "jlpt-listening:audio/jlpt/n3/set3-q26.mp3": "audio/jlpt/n3/set3-q26",
+    "jlpt-listening:audio/jlpt/n3/set3-q27.mp3": "audio/jlpt/n3/set3-q27",
+    "jlpt-listening:audio/jlpt/n3/set3-q28.mp3": "audio/jlpt/n3/set3-q28",
+    "jlpt-listening:audio/jlpt/n3/set4-q01.mp3": "audio/jlpt/n3/set4-q01",
+    "jlpt-listening:audio/jlpt/n3/set4-q02.mp3": "audio/jlpt/n3/set4-q02",
+    "jlpt-listening:audio/jlpt/n3/set4-q03.mp3": "audio/jlpt/n3/set4-q03",
+    "jlpt-listening:audio/jlpt/n3/set4-q04.mp3": "audio/jlpt/n3/set4-q04",
+    "jlpt-listening:audio/jlpt/n3/set4-q05.mp3": "audio/jlpt/n3/set4-q05",
+    "jlpt-listening:audio/jlpt/n3/set4-q06.mp3": "audio/jlpt/n3/set4-q06",
+    "jlpt-listening:audio/jlpt/n3/set4-q07.mp3": "audio/jlpt/n3/set4-q07",
+    "jlpt-listening:audio/jlpt/n3/set4-q08.mp3": "audio/jlpt/n3/set4-q08",
+    "jlpt-listening:audio/jlpt/n3/set4-q09.mp3": "audio/jlpt/n3/set4-q09",
+    "jlpt-listening:audio/jlpt/n3/set4-q10.mp3": "audio/jlpt/n3/set4-q10",
+    "jlpt-listening:audio/jlpt/n3/set4-q11.mp3": "audio/jlpt/n3/set4-q11",
+    "jlpt-listening:audio/jlpt/n3/set4-q12.mp3": "audio/jlpt/n3/set4-q12",
+    "jlpt-listening:audio/jlpt/n3/set4-q13.mp3": "audio/jlpt/n3/set4-q13",
+    "jlpt-listening:audio/jlpt/n3/set4-q14.mp3": "audio/jlpt/n3/set4-q14",
+    "jlpt-listening:audio/jlpt/n3/set4-q15.mp3": "audio/jlpt/n3/set4-q15",
+    "jlpt-listening:audio/jlpt/n3/set4-q16.mp3": "audio/jlpt/n3/set4-q16",
+    "jlpt-listening:audio/jlpt/n3/set4-q17.mp3": "audio/jlpt/n3/set4-q17",
+    "jlpt-listening:audio/jlpt/n3/set4-q18.mp3": "audio/jlpt/n3/set4-q18",
+    "jlpt-listening:audio/jlpt/n3/set4-q19.mp3": "audio/jlpt/n3/set4-q19",
+    "jlpt-listening:audio/jlpt/n3/set4-q20.mp3": "audio/jlpt/n3/set4-q20",
+    "jlpt-listening:audio/jlpt/n3/set4-q21.mp3": "audio/jlpt/n3/set4-q21",
+    "jlpt-listening:audio/jlpt/n3/set4-q22.mp3": "audio/jlpt/n3/set4-q22",
+    "jlpt-listening:audio/jlpt/n3/set4-q23.mp3": "audio/jlpt/n3/set4-q23",
+    "jlpt-listening:audio/jlpt/n3/set4-q24.mp3": "audio/jlpt/n3/set4-q24",
+    "jlpt-listening:audio/jlpt/n3/set4-q25.mp3": "audio/jlpt/n3/set4-q25",
+    "jlpt-listening:audio/jlpt/n3/set4-q26.mp3": "audio/jlpt/n3/set4-q26",
+    "jlpt-listening:audio/jlpt/n3/set4-q27.mp3": "audio/jlpt/n3/set4-q27",
+    "jlpt-listening:audio/jlpt/n3/set4-q28.mp3": "audio/jlpt/n3/set4-q28",
+    "jlpt-listening:audio/jlpt/n3/set5-q01.mp3": "audio/jlpt/n3/set5-q01",
+    "jlpt-listening:audio/jlpt/n3/set5-q02.mp3": "audio/jlpt/n3/set5-q02",
+    "jlpt-listening:audio/jlpt/n3/set5-q03.mp3": "audio/jlpt/n3/set5-q03",
+    "jlpt-listening:audio/jlpt/n3/set5-q04.mp3": "audio/jlpt/n3/set5-q04",
+    "jlpt-listening:audio/jlpt/n3/set5-q05.mp3": "audio/jlpt/n3/set5-q05",
+    "jlpt-listening:audio/jlpt/n3/set5-q06.mp3": "audio/jlpt/n3/set5-q06",
+    "jlpt-listening:audio/jlpt/n3/set5-q07.mp3": "audio/jlpt/n3/set5-q07",
+    "jlpt-listening:audio/jlpt/n3/set5-q08.mp3": "audio/jlpt/n3/set5-q08",
+    "jlpt-listening:audio/jlpt/n3/set5-q09.mp3": "audio/jlpt/n3/set5-q09",
+    "jlpt-listening:audio/jlpt/n3/set5-q10.mp3": "audio/jlpt/n3/set5-q10",
+    "jlpt-listening:audio/jlpt/n3/set5-q11.mp3": "audio/jlpt/n3/set5-q11",
+    "jlpt-listening:audio/jlpt/n3/set5-q12.mp3": "audio/jlpt/n3/set5-q12",
+    "jlpt-listening:audio/jlpt/n3/set5-q13.mp3": "audio/jlpt/n3/set5-q13",
+    "jlpt-listening:audio/jlpt/n3/set5-q14.mp3": "audio/jlpt/n3/set5-q14",
+    "jlpt-listening:audio/jlpt/n3/set5-q15.mp3": "audio/jlpt/n3/set5-q15",
+    "jlpt-listening:audio/jlpt/n3/set5-q16.mp3": "audio/jlpt/n3/set5-q16",
+    "jlpt-listening:audio/jlpt/n3/set5-q17.mp3": "audio/jlpt/n3/set5-q17",
+    "jlpt-listening:audio/jlpt/n3/set5-q18.mp3": "audio/jlpt/n3/set5-q18",
+    "jlpt-listening:audio/jlpt/n3/set5-q19.mp3": "audio/jlpt/n3/set5-q19",
+    "jlpt-listening:audio/jlpt/n3/set5-q20.mp3": "audio/jlpt/n3/set5-q20",
+    "jlpt-listening:audio/jlpt/n3/set5-q21.mp3": "audio/jlpt/n3/set5-q21",
+    "jlpt-listening:audio/jlpt/n3/set5-q22.mp3": "audio/jlpt/n3/set5-q22",
+    "jlpt-listening:audio/jlpt/n3/set5-q23.mp3": "audio/jlpt/n3/set5-q23",
+    "jlpt-listening:audio/jlpt/n3/set5-q24.mp3": "audio/jlpt/n3/set5-q24",
+    "jlpt-listening:audio/jlpt/n3/set5-q25.mp3": "audio/jlpt/n3/set5-q25",
+    "jlpt-listening:audio/jlpt/n3/set5-q26.mp3": "audio/jlpt/n3/set5-q26",
+    "jlpt-listening:audio/jlpt/n3/set5-q27.mp3": "audio/jlpt/n3/set5-q27",
+    "jlpt-listening:audio/jlpt/n3/set5-q28.mp3": "audio/jlpt/n3/set5-q28"
+  },
+  "items": {
+    "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "adult_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q02.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c",
+      "adult_male": "child_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q03.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "elderly_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q04.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "teen_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q05.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_b",
+      "adult_male": "adult_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q06.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "teen_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q07.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "teen_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q08.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "adult_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q09.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_c",
+      "adult_male": "child_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q10.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b",
+      "adult_female": "child_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q11.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_a",
+      "adult_male": "elderly_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q12.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "child_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q13.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q14.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q15.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q16.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q17.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q18.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q19.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q20.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "elderly_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q21.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "teen_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q22.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b",
+      "adult_female": "child_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q23.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "adult_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q24.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "adult_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q25.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "teen_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q26.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "child_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q27.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "elderly_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q28.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "adult_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q01.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "elderly_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q02.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_a",
+      "adult_male": "teen_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q03.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "child_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q04.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "adult_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q05.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_a",
+      "adult_male": "child_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q06.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b",
+      "adult_female": "elderly_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q07.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "adult_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q08.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "teen_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q09.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c",
+      "adult_male": "teen_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q10.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "elderly_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q11.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_c",
+      "adult_male": "elderly_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q12.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "teen_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q13.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q14.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q15.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q16.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q17.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q18.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q19.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q20.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "teen_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q21.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "elderly_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q22.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "elderly_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q23.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "teen_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q24.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "teen_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q25.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "child_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q26.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "adult_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q27.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b",
+      "adult_female": "elderly_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set2-q28.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "adult_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q01.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "teen_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q02.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_c",
+      "adult_male": "child_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q03.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "adult_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q04.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "elderly_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q05.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c",
+      "adult_male": "child_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q06.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "teen_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q07.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "elderly_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q08.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "child_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q09.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_c",
+      "adult_male": "adult_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q10.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "child_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q11.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_b",
+      "adult_male": "elderly_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q12.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "elderly_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q13.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q14.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q15.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q16.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q17.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q18.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q19.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q20.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "adult_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q21.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "child_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q22.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "child_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q23.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "adult_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q24.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "elderly_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q25.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "teen_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q26.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "teen_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q27.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "elderly_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set3-q28.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "teen_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q01.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "teen_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q02.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_a",
+      "adult_male": "teen_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q03.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "teen_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q04.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "adult_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q05.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_a",
+      "adult_male": "elderly_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q06.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "elderly_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q07.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "child_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q08.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "adult_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q09.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c",
+      "adult_male": "child_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q10.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "child_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q11.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_b",
+      "adult_male": "adult_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q12.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "elderly_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q13.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q14.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q15.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q16.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q17.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q18.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q19.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "elderly_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q20.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "child_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q21.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "adult_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q22.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "elderly_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q23.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "teen_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q24.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c",
+      "adult_female": "teen_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q25.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_a",
+      "adult_female": "adult_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q26.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "teen_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q27.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "adult_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set4-q28.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "elderly_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q01.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "adult_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q02.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_c",
+      "adult_male": "teen_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q03.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "child_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q04.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "elderly_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q05.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_a",
+      "adult_male": "teen_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q06.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a",
+      "adult_female": "teen_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q07.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "adult_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q08.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "elderly_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q09.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_a",
+      "adult_male": "teen_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q10.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_c",
+      "adult_female": "elderly_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q11.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "child_female_b",
+      "adult_male": "adult_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q12.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_c",
+      "adult_female": "teen_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q13.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q14.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q15.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q16.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q17.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "adult_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q18.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q19.mp3": {
+      "narrator": "fude_default_female",
+      "adult_female": "teen_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q20.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_c",
+      "adult_female": "elderly_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q21.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "child_female_b"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q22.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_a",
+      "adult_female": "adult_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q23.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "elderly_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q24.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "child_male_b",
+      "adult_female": "teen_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q25.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "teen_male_b",
+      "adult_female": "child_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q26.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_a",
+      "adult_female": "child_female_c"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q27.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "elderly_male_b",
+      "adult_female": "elderly_female_a"
+    },
+    "jlpt-listening:audio/jlpt/n3/set5-q28.mp3": {
+      "narrator": "fude_default_female",
+      "adult_male": "adult_male_b",
+      "adult_female": "teen_female_c"
+    }
+  },
+  "last_by_role": {
+    "narrator": "fude_default_female",
+    "adult_male": "adult_male_b",
+    "adult_female": "teen_female_c"
+  }
+}

@@ -1,4 +1,3 @@
-
 "use client";
 
 import { notifyFudeLocalDataChanged } from "@/lib/supabase/events";
@@ -13,6 +12,7 @@ import {
 
 import { syncNewCollectionUnlocks } from "../lib/profile-collections";
 import { useState, useEffect, useRef, type CSSProperties } from "react";
+import type { JLPTTranscript } from "@/lib/jlpt-transcripts";
 import FudeAudioPlayer from "@/components/FudeAudioPlayer";
 import JapaneseReading from "@/components/JapaneseReading";
 import jlptOptionIndexMigrations from "@/data/jlpt-option-index-migrations.json";
@@ -47,7 +47,7 @@ interface Question {
   itemType?: string;
   mondai?: string;
   instruction?: string;
-  listeningPart?: 1 | 2 | 3 | 4;
+  listeningPart?: 1 | 2 | 3 | 4 | 5;
   responseMode?: "printed-options" | "illustration-audio-options" | "audio-only-options";
   spokenQuestion?: string;
   spokenOptions?: string[];
@@ -59,6 +59,8 @@ type OptionIndexMigration = Partial<Record<SectionId, Record<string, number[]>>>
 
 const jlptOptionIndexMigrationsBySet = jlptOptionIndexMigrations as unknown as Record<string, OptionIndexMigration>;
 const JLPT_OPTION_ORDER_VERSION = 2;
+// Naikkan angka ini setiap kali soal dalam satu set diganti.
+const JLPT_SET_CONTENT_VERSIONS: Record<string, number> = { "n3-set-1": 2 };
 
 interface JLPTTestSet {
   id: string;
@@ -90,6 +92,7 @@ type JlptGradeSection = {
   answers: Record<string, number>;
   explanations: Record<string, string>;
   correctOrders: Record<string, number[]>;
+  transcripts?: Record<string, JLPTTranscript>;
 };
 
 type JlptGradeData = {
@@ -114,6 +117,7 @@ interface SavedQuizResult {
   examDeadlines?: Partial<Record<ExamBlockId, number>>;
   expiredExamBlocks?: ExamBlockId[];
   answerOrderVersion?: number;
+  contentVersion?: number;
 }
 
 // Jangan tampilkan bacaan otomatis pada soal yang sedang menguji bacaan
@@ -203,6 +207,15 @@ function getItemTypeLabel(itemType?: string): string | null {
   return itemType ? labels[itemType] || null : null;
 }
 
+// N3 memakai lima mondai. N5/N4 memakai empat, jadi nomor 3 dan 4 berbeda arti.
+function getListeningPartName(level: string, part?: number): string {
+  const names =
+    level === "N3"
+      ? ["課題理解", "ポイント理解", "概要理解", "発話表現", "即時応答"]
+      : ["課題理解", "ポイント理解", "発話表現", "即時応答"];
+  return part ? names[part - 1] ?? "" : "";
+}
+
 const createEmptyAnswers = () => ({
   vocab: {},
   grammar: {},
@@ -260,7 +273,10 @@ function persistQuizResult(
     const resultToSave = jlptOptionIndexMigrationsBySet[setId]
       ? { ...result, answerOrderVersion: JLPT_OPTION_ORDER_VERSION }
       : result;
-    localStorage.setItem(storageKey, JSON.stringify(resultToSave));
+    localStorage.setItem(
+      storageKey,
+      JSON.stringify({ ...resultToSave, contentVersion: JLPT_SET_CONTENT_VERSIONS[setId] })
+    );
     notifyFudeLocalDataChanged(storageKey);
     return true;
   } catch (error) {
@@ -360,7 +376,11 @@ export default function JLPTQuiz({
   }, [showQuestionSheet]);
 
   const storageKey = `jlpt_result_${testSet.id}`;
-  const setOptionIndexMigrations = jlptOptionIndexMigrationsBySet[testSet.id];
+  const contentVersion = JLPT_SET_CONTENT_VERSIONS[testSet.id];
+  // Set yang soalnya diganti tidak boleh memakai migrasi urutan opsi lama.
+  const setOptionIndexMigrations = contentVersion
+    ? undefined
+    : jlptOptionIndexMigrationsBySet[testSet.id];
   const isLoaded = loadedStorageKey === storageKey;
   const currentLevel = (level || getJlptLevel(testSet)).toUpperCase();
   const isTimedExam = currentLevel === "N5" || currentLevel === "N4" || currentLevel === "N3";
@@ -411,6 +431,7 @@ export default function JLPTQuiz({
           isPerfect: false,
           completedOnce,
           answerOrderVersion: setOptionIndexMigrations ? JLPT_OPTION_ORDER_VERSION : parsed.answerOrderVersion,
+          contentVersion,
         })
       );
     } catch (error) {
@@ -463,6 +484,7 @@ export default function JLPTQuiz({
             isPerfect: false,
             completedOnce: snap.completedOnce,
             answerOrderVersion: snap.hasMigrations ? JLPT_OPTION_ORDER_VERSION : parsed.answerOrderVersion,
+            contentVersion: JLPT_SET_CONTENT_VERSIONS[testSet.id],
           })
         );
       } catch (error) {
@@ -493,7 +515,15 @@ export default function JLPTQuiz({
 
     if (saved) {
       try {
-        const parsed: SavedQuizResult = JSON.parse(saved);
+        let parsed: SavedQuizResult = JSON.parse(saved);
+
+        // Jawaban untuk versi soal lama dibuang; riwayat pernah selesai dipertahankan.
+        if (contentVersion && parsed.contentVersion !== contentVersion) {
+          parsed = {
+            completedOnce: parsed.completedOnce === true || parsed.isFinished === true,
+          };
+          persistQuizResult(storageKey, parsed);
+        }
 
         let savedAnswers: Record<string, Record<number, number>> = {
           ...createEmptyAnswers(),
@@ -711,7 +741,7 @@ export default function JLPTQuiz({
     return () => {
       active = false;
     };
-  }, [storageKey, testSet, currentLevel, levelSetIds, isTimedExam, setOptionIndexMigrations]);
+  }, [storageKey, testSet, currentLevel, levelSetIds, isTimedExam, setOptionIndexMigrations, contentVersion]);
 
   // Ambil kunci jawaban & pembahasan dari server hanya setelah ujian selesai
   // (misalnya saat hasil lama dipulihkan dari penyimpanan).
@@ -1379,9 +1409,12 @@ export default function JLPTQuiz({
                   );
                   const userAnswer =
                     userAnswers[section.id]?.[index];
-                  const reviewOptions = question.spokenOptions || question.options;
-
                   const gradedSection = gradeData?.sections?.[section.id];
+                  const transcript = gradedSection?.transcripts?.[String(index)];
+                  const dialogue = transcript?.dialogue ?? question.dialogue;
+                  const spokenOptions = transcript?.spokenOptions ?? question.spokenOptions;
+                  const questionText = question.question || transcript?.question || "";
+                  const reviewOptions = spokenOptions || question.options;
                   const correctAnswer =
                     gradedSection?.answers?.[String(index)] ?? question.answer;
                   const explanation =
@@ -1466,19 +1499,19 @@ export default function JLPTQuiz({
                           )}
 
                           <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
-                            html={question.question}
+                            html={questionText}
                             contentClassName="text-[rgb(var(--fp-text))] font-mincho mb-4 text-lg [&_rt]:text-[0.5em] [&_rt]:text-[rgb(var(--fp-gold))]"
                             kanaClassName="mt-1 font-mincho text-sm text-[rgb(var(--fp-gold-bright))]"
                             romajiClassName="mt-1 text-xs italic text-[rgb(var(--fp-muted))]"
                           />
 
-                          {section.id === "listening" && question.dialogue && question.dialogue.length > 0 && (
+                          {section.id === "listening" && (dialogue?.length || spokenOptions) && (
                             <div className="mb-4 rounded-lg border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.5)] p-3">
                               <p className="mb-2 text-xs font-bold text-[rgb(var(--fp-gold))]">
                                 TRANSKRIP AUDIO
                               </p>
                               <div className="space-y-2">
-                                {question.dialogue.map((line, lineIndex) => (
+                                {(dialogue ?? []).map((line, lineIndex) => (
                                   <p key={lineIndex} className="text-sm leading-relaxed text-[rgb(var(--fp-text))]">
                                     <span className="mr-2 font-bold text-[rgb(var(--fp-gold-bright))]">
                                       {line.speaker === "male" || line.speaker === "man" || line.speaker === "Pria"
@@ -1497,7 +1530,7 @@ export default function JLPTQuiz({
                                   </p>
                                 ))}
                               </div>
-                              {question.spokenOptions && (
+                              {spokenOptions && (
                                 <div className="mt-3 border-t border-[rgb(var(--fp-line)/0.10)] pt-3">
                                   <p className="mb-2 text-[11px] font-bold text-[rgb(var(--fp-muted))]">
                                     PILIHAN YANG DIBACAKAN
@@ -2111,13 +2144,7 @@ export default function JLPTQuiz({
                   問題{currentQ.listeningPart}
                 </span>
                 <span className="text-sm font-semibold text-[rgb(var(--fp-muted))]">
-                  {currentQ.listeningPart === 1
-                    ? "課題理解"
-                    : currentQ.listeningPart === 2
-                      ? "ポイント理解"
-                      : currentQ.listeningPart === 3
-                        ? "発話表現"
-                        : "即時応答"}
+                  {getListeningPartName(currentLevel, currentQ.listeningPart)}
                 </span>
               </div>
             )}
@@ -2225,7 +2252,7 @@ export default function JLPTQuiz({
                 })}
               </div>
             ) : showNumberedListeningOptions ? (
-              <div className="mb-5 grid grid-cols-3 gap-2 sm:mb-8 sm:gap-3">
+              <div className={`mb-5 grid ${currentLevel === "N3" && currentQ.options.length === 4 ? "grid-cols-4" : "grid-cols-3"} gap-2 sm:mb-8 sm:gap-3`}>
                 {currentQ.options.map((option, index) => {
                   const isSelected = selectedAnswer === index;
                   return (
