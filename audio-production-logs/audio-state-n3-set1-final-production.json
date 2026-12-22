@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:40:09+00:00",
+  "updated_at": "2026-12-22T13:43:14+00:00",
   "items": {
     "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
       "fingerprint": "7df99263859a44e998ce815fc041f662e03d6bffcf462d51ea5106c39b44a20a",
@@ -828,7 +828,7 @@
           "voice_role": "narrator"
         }
       ],
-      "generated_at": "2026-12-22T13:21:24+00:00",
+      "generated_at": "2026-12-22T13:43:14+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
