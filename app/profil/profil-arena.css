@@ -2,19 +2,19 @@
 .prof-hero::after{content:"";position:absolute;inset:0;border-radius:28px;pointer-events:none;background:radial-gradient(300px circle at var(--mx,-50%) var(--my,-50%),rgb(var(--fp-gold-bright)/.16),transparent 70%)}
 .ar{display:grid;gap:40px;text-align:center;color:rgb(var(--fp-text))}
 .ar-portal{position:relative;isolation:isolate;overflow:hidden;display:grid;justify-items:center;padding:34px;border-radius:999px;border:1px solid rgb(var(--fp-gold)/.5);background:rgb(var(--fp-card-deep))}
-.ar-vortex{position:absolute;z-index:-1;width:130%;aspect-ratio:1;top:50%;left:50%;translate:-50% -50%;border-radius:50%;background:repeating-conic-gradient(transparent 0 20deg,rgb(var(--fp-accent)/.35) 40deg,rgb(var(--fp-gold)/.3) 50deg,transparent 60deg);animation:ar-turn 14s linear infinite}
+.ar-vortex{position:absolute;z-index:-1;width:130%;aspect-ratio:1;top:50%;left:50%;translate:-50% -50%;border-radius:50%;background:repeating-conic-gradient(transparent 0 20deg,rgb(var(--fp-accent)/.35) 40deg,rgb(var(--fp-gold)/.3) 50deg,transparent 60deg);animation:ar-turn 14s linear infinite;-webkit-mask-image:radial-gradient(closest-side,#000 10%,transparent 75%);mask-image:radial-gradient(closest-side,#000 10%,transparent 75%)}
 .ar-portal:hover .ar-vortex,.ar-portal:focus-visible .ar-vortex{animation-duration:3s}
 .ar-portal__kanji{font-size:56px;color:rgb(var(--fp-gold-bright));text-shadow:0 0 30px rgb(var(--fp-gold-bright))}
 .ar-title{font-size:2rem;font-weight:900;letter-spacing:.2em;color:rgb(var(--fp-gold-pale));text-shadow:0 0 24px rgb(var(--tone)/.9)}
 .ar-hint{font-size:.875rem;color:rgb(var(--fp-muted))}
-.ar-stage{--radius:clamp(125px,24vw,230px);position:relative;height:370px;perspective:900px;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none}
-.ar-ring{position:absolute;left:50%;top:80px;width:0;height:200px;transform-style:preserve-3d}
-.ar-card{position:absolute;left:-65px;width:130px;height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-radius:65px 65px 12px 12px;border:2px solid rgb(var(--c)/.6);background:linear-gradient(rgb(var(--c)/.3),rgb(var(--fp-card-deep)/.96) 65%);backface-visibility:hidden;transition:box-shadow .3s}
+.ar-stage{position:relative;isolation:isolate;height:360px;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none}
+.ar-ring{position:absolute;left:50%;top:110px;width:0;height:200px}
+.ar-card{position:absolute;left:-65px;width:130px;height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-radius:65px 65px 12px 12px;border:2px solid rgb(var(--c)/.6);background:linear-gradient(rgb(var(--c)/.3),rgb(var(--fp-card-deep)/.96) 65%);transition:box-shadow .3s}
 .ar-card__kanji{font-size:58px;color:rgb(var(--c))}
 .ar-card.is-front{box-shadow:0 0 45px rgb(var(--c)/.85),inset 0 0 30px rgb(var(--c)/.4)}
 .ar-card.is-front .ar-card__kanji{text-shadow:0 0 24px rgb(var(--c))}
-.ar-floor{position:absolute;left:50%;bottom:-200px;width:520px;height:520px;translate:-50% 0;transform:rotateX(76deg);border-radius:50%;border:3px double rgb(var(--tone));background:repeating-radial-gradient(transparent 0 38px,rgb(var(--tone)/.4) 40px,transparent 42px),repeating-conic-gradient(rgb(var(--tone)/.25) 0 2deg,transparent 2deg 15deg);animation:ar-floor 20s linear infinite}
-.ar-beam{position:absolute;left:50%;bottom:30px;width:170px;height:100%;translate:-50% 0;background:linear-gradient(transparent,rgb(var(--tone)/.3));filter:blur(18px)}
+.ar-floor{position:absolute;left:50%;bottom:-200px;width:520px;height:520px;margin-left:-260px;transform:rotateX(76deg);border-radius:50%;border:3px double rgb(var(--tone));background:repeating-radial-gradient(transparent 0 38px,rgb(var(--tone)/.4) 40px,transparent 42px),repeating-conic-gradient(rgb(var(--tone)/.25) 0 2deg,transparent 2deg 15deg);animation:ar-floor 20s linear infinite}
+.ar-beam{position:absolute;left:50%;bottom:30px;width:170px;height:100%;margin-left:-85px;background:linear-gradient(transparent,rgb(var(--tone)/.3));filter:blur(18px)}
 .ar-spark{position:absolute;bottom:0;width:4px;height:4px;border-radius:50%;background:rgb(var(--tone));box-shadow:0 0 10px 2px rgb(var(--tone));animation:ar-rise linear infinite;pointer-events:none}
 .ar-info{margin-top:10px;animation:ar-pop .4s ease-out}
 .ar-info strong{font-size:1.4rem}.ar-info p{font-size:.875rem;color:rgb(var(--fp-muted))}
