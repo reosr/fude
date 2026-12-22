@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
-import { getRenderScale } from "@/lib/device-tier";
+import { getAuraRenderScale } from "@/lib/device-tier";
+import { registerAuraRunner } from "@/lib/aura-scheduler";
 import { ORB_SPAN, renderOrbsGL } from "./spirit-orbs-gl";
 
 /**
@@ -714,28 +715,16 @@ export function buildOrbs(kind: "dark" | "light" | "cute", tierIndex: number, co
   });
 }
 
-// ---- penjadwal bersama: satu requestAnimationFrame untuk semua orb di halaman ----
+// ---- penjadwal bersama: ikut scheduler aura (FPS adaptif, resolusi tetap) ----
 type Runner = { step: (dt: number) => void };
-const runners = new Set<Runner>();
-let rafId = 0;
-let lastTs = 0;
-
-function loop(now: number) {
-  const dt = Math.min(0.05, (now - lastTs) / 1000);
-  lastTs = now;
-  runners.forEach((r) => r.step(dt));
-  rafId = runners.size ? requestAnimationFrame(loop) : 0;
-}
 
 function register(r: Runner) {
-  runners.add(r);
-  if (!rafId) {
-    lastTs = performance.now();
-    rafId = requestAnimationFrame(loop);
-  }
-  return () => {
-    runners.delete(r);
-  };
+  let lastTs = 0;
+  return registerAuraRunner((seconds) => {
+    const dt = lastTs ? Math.min(0.05, Math.max(0, seconds - lastTs)) : 0;
+    lastTs = seconds;
+    r.step(dt);
+  });
 }
 
 function subscribeReduced(cb: () => void) {
@@ -825,7 +814,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
     const resize = () => {
       w = wrap.clientWidth;
       h = wrap.clientHeight;
-      dpr = Math.min(2, window.devicePixelRatio || 1) * getRenderScale();
+      dpr = Math.min(2, window.devicePixelRatio || 1) * getAuraRenderScale();
       const pw = Math.max(1, Math.round(w * SPAN * dpr));
       const ph = Math.max(1, Math.round(h * SPAN * dpr));
       if (back.width !== pw || back.height !== ph) {
@@ -848,7 +837,7 @@ export default function SpiritOrbs({ kind, tierIndex, count, color, accent, hot,
     const unregister = register({
       step: (dt) => {
         if (!visible || !w) return;
-        if (wrap.closest(".rf-still")) return;
+        if (wrap.closest(".rf-still, .rf-paused")) return;
         t += dt;
         draw();
       },

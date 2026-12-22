@@ -29,6 +29,7 @@ import {
   syncGachaFrameOwnershipToProfile,
 } from "@/lib/gacha-rewards";
 import "./frame-selector-new.css";
+import { setAuraModalOpen } from "@/lib/use-aura-pause";
 import RankFrame, {
   RANK_TIER_COUNT,
   UNLOCK_ALL_FRAMES,
@@ -95,6 +96,12 @@ export default function FrameSelector({ level }: { level: number }) {
   // Kepemilikan lama yang masih di cache browser dipindahkan ke profil (ikut sync database).
   useEffect(() => {
     syncGachaFrameOwnershipToProfile();
+  }, []);
+
+  // Selama pemilih bingkai terbuka, aura di belakangnya (mis. dock) dijeda.
+  useEffect(() => {
+    setAuraModalOpen(true);
+    return () => setAuraModalOpen(false);
   }, []);
 
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
@@ -393,7 +400,7 @@ export default function FrameSelector({ level }: { level: number }) {
                 className="fsn-stage__frame fsn-stage__frame--leave"
                 aria-hidden="true"
               >
-                <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={leavingMode === "simple"} still={false} className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
+                <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={leavingMode === "simple"} still className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
                   <span className="flex h-full w-full items-center justify-center">
                     <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" />
                   </span>
