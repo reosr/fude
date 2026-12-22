@@ -1,0 +1,60 @@
+{
+  "api_base_url": "http://127.0.0.1:8765",
+  "default_voice_role": "adult_female",
+  "voice_by_role": {
+    "adult_female": [
+      "adult_female_a",
+      "teen_female_b",
+      "elderly_female_a",
+      "child_female_c",
+      "adult_female_b",
+      "teen_female_a",
+      "elderly_female_c",
+      "child_female_a",
+      "adult_female_c",
+      "teen_female_c",
+      "elderly_female_b",
+      "child_female_b"
+    ],
+    "adult_male": [
+      "adult_male_a",
+      "elderly_male_b",
+      "teen_male_c",
+      "child_male_a",
+      "adult_male_c",
+      "teen_male_a",
+      "elderly_male_a",
+      "child_male_c",
+      "adult_male_b",
+      "teen_male_b",
+      "elderly_male_c",
+      "child_male_b"
+    ],
+    "narrator": [
+      "fude_default_female"
+    ]
+  },
+  "rotation": {
+    "mode": "random_cycle",
+    "scope": "conversation",
+    "assignment_file": "audio-production-logs/voice-assignments-n3-set1-final.json",
+    "line_suffix_regex": "[-_]l\\d+$",
+    "reuse_policy": "after_pool_exhausted"
+  },
+  "mp3_bitrate": "128k",
+  "timeout_seconds": 600,
+  "audio_processing": {
+    "silence_cleanup": {
+      "enabled": false,
+      "start_periods": 1,
+      "start_duration": 0.05,
+      "start_threshold_db": -55,
+      "start_silence": 0.05,
+      "stop_periods": -1,
+      "stop_duration": 0.25,
+      "stop_threshold_db": -40,
+      "stop_silence": 0.2
+    },
+    "speed_by_role": {}
+  }
+}
