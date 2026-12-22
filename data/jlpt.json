@@ -26787,7 +26787,7 @@
               "question": "明日の会議の資料を、忘れずに持ってきてくれますか。",
               "spokenQuestion": "明日の会議の資料を、忘れずに持ってきてくれますか。",
               "spokenOptions": [
-                "はい、必ず持っていきます。",
+                "はい、忘れずに持ってきます。",
                 "資料はもう受け取りました。",
                 "会議は来週の予定です。"
               ],
@@ -26797,7 +26797,7 @@
                 "3"
               ],
               "answer": 0,
-              "explanation": "資料を持ってくるよう頼まれているので、引き受ける返事が自然です。",
+              "explanation": "資料を持ってくるよう頼まれているので、「忘れずに持ってきます」と答えるのが自然です。",
               "itemType": "quick-response",
               "listeningPart": 5,
               "responseMode": "audio-only-options",
@@ -26907,7 +26907,7 @@
               "question": "この書類、今日中に確認してもらえますか。",
               "spokenQuestion": "この書類、今日中に確認してもらえますか。",
               "spokenOptions": [
-                "はい、午後までに確認します。",
+                "はい、今日中に確認します。",
                 "明日は休みを取る予定です。",
                 "この書類は昨日届きました。"
               ],
@@ -26917,7 +26917,7 @@
                 "3"
               ],
               "answer": 0,
-              "explanation": "確認を依頼されているため、今日中に対応すると答えるのが適切です。",
+              "explanation": "今日中に確認してほしいという依頼なので、「今日中に確認します」と答えるのが適切です。",
               "itemType": "quick-response",
               "listeningPart": 5,
               "responseMode": "audio-only-options",
@@ -28535,7 +28535,7 @@
               "audioUrl": "/audio/jlpt/n3/set3-q12.mp3"
             },
             {
-              "question": "図書館の新しい利用案内で、変更された点は何ですか。",
+              "question": "この図書館の開館時間について、正しいものはどれですか。",
               "dialogue": [
                 {
                   "speaker": "男性",
@@ -28555,13 +28555,13 @@
                 }
               ],
               "options": [
-                "図書館の利用時間と新しいサービス",
-                "本を借りるための料金",
-                "図書館で働く人の募集",
-                "図書館の建て替え計画"
+                "平日は午後八時まで開いている",
+                "週末は午後八時まで開いている",
+                "平日は午後六時に閉まる",
+                "夜の利用時間は短くなった"
               ],
               "answer": 0,
-              "explanation": "話の中心は、開館時間の変更と学習室の利用方法です。",
+              "explanation": "平日は午後八時まで開いており、週末は午後六時に閉まると説明しています。",
               "listeningPart": 3,
               "itemType": "summary",
               "audioUrl": "/audio/jlpt/n3/set3-q13.mp3"
@@ -30665,7 +30665,7 @@
               "question": "会議の開始を三十分遅らせてもらえませんか。",
               "spokenQuestion": "会議の開始を三十分遅らせてもらえませんか。",
               "spokenOptions": [
-                "会議の開始を三十分遅らせます。",
+                "分かりました。開始を三十分遅らせます。",
                 "会議室は三階にあります。",
                 "昨日は休みでした。"
               ],
@@ -30675,7 +30675,7 @@
                 "3"
               ],
               "answer": 0,
-              "explanation": "会議の開始時刻を三十分遅らせる依頼を受けて、対応すると返事をしています。",
+              "explanation": "会議の開始時刻を三十分遅らせる依頼なので、対応すると伝える返事が自然です。",
               "listeningPart": 5,
               "itemType": "quick-response",
               "responseMode": "audio-only-options",
@@ -32214,8 +32214,8 @@
                 "本を返却ポストに入れる",
                 "図書館の職員に電話する"
               ],
-              "answer": 1,
-              "explanation": "閉館後でも返却ポストを使えるので、本をそこに入れれば返却できます。",
+              "answer": 2,
+              "explanation": "返却ポストは入口の横にあり、本をそこへ入れれば閉館後でも返却できます。",
               "listeningPart": 1,
               "itemType": "task-based",
               "audioUrl": "/audio/jlpt/n3/set5-q06.mp3"
