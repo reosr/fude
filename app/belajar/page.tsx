@@ -2,7 +2,6 @@
 
 import { useState, useEffect, useRef } from "react";
 import babsKana from "../../data/hira-kata.json";
-import babIndex from "../../data/bab-index.json"; 
 import { getProgress, setProgress, getN3Progress, setN3Progress } from "../../lib/progress";
 import {
   awardChapterCompletionOnce,
@@ -43,7 +42,7 @@ import type {
 
 
 // DATA RINGKAS UNTUK PETA BELAJAR
-const allBabs: LearningBabMeta[] = [...babsKana, ...babIndex];
+const babsKanaList: LearningBabMeta[] = [...babsKana];
 const MINNA_VOCAB_AUDIO_INDEX = minnaVocabAudioIndexData as Record<string, string>;
 
 // Bab yang memakai tampilan materi baru (LessonV2). Bab Minna 1–50 dan N3 51–91.
@@ -229,6 +228,8 @@ export default function Home() {
   const [isBabLoading, setIsBabLoading] = useState(false);
   const [babLoadError, setBabLoadError] = useState(false);
   const [practiceBank, setPracticeBank] = useState<Record<string, PracticeSentence[]> | null>(null);
+  const [babIndex, setBabIndex] = useState<LearningBabMeta[]>([]);
+  const allBabs: LearningBabMeta[] = [...babsKanaList, ...babIndex];
 
   const selectBab = (babNumber: number) => {
     setKanaGridFilter("basic");
@@ -270,6 +271,24 @@ export default function Home() {
       active = false;
     };
   }, [selectedBab]);
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/belajar/bab-index", { cache: "no-store" })
+      .then((response) => {
+        if (!response.ok) throw new Error("load failed");
+        return response.json() as Promise<{ items: LearningBabMeta[] }>;
+      })
+      .then((payload) => {
+        if (active) setBabIndex(payload.items ?? []);
+      })
+      .catch(() => {
+        if (active) setBabIndex([]);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     if (viewMode !== "detail") return;
