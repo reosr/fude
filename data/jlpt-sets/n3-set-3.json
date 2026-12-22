@@ -1666,7 +1666,8 @@
         "itemType": "verbal",
         "responseMode": "illustration-audio-options",
         "dialogue": [],
-        "image": "/images/jlpt/n3/set3/q16.svg"
+        "image": "/images/jlpt/panel-3.png",
+        "imageCropPosition": "0% 0%"
       },
       {
         "question": "同僚に歓迎会に誘われました。喜んで参加すると伝えるには、何と言いますか。",
@@ -1687,7 +1688,8 @@
         "itemType": "verbal",
         "responseMode": "illustration-audio-options",
         "dialogue": [],
-        "image": "/images/jlpt/n3/set3/q17.svg"
+        "image": "/images/jlpt/panel-3.png",
+        "imageCropPosition": "100% 0%"
       },
       {
         "question": "駅で乗り換え方法が分からず、駅員に行き方を尋ねます。何と言いますか。",
@@ -1708,7 +1710,8 @@
         "itemType": "verbal",
         "responseMode": "illustration-audio-options",
         "dialogue": [],
-        "image": "/images/jlpt/n3/set3/q18.svg"
+        "image": "/images/jlpt/panel-3.png",
+        "imageCropPosition": "0% 100%"
       },
       {
         "question": "友人が試験に合格したと聞き、お祝いの言葉を伝えます。何と言いますか。",
@@ -1729,7 +1732,8 @@
         "itemType": "verbal",
         "responseMode": "illustration-audio-options",
         "dialogue": [],
-        "image": "/images/jlpt/n3/set3/q19.svg"
+        "image": "/images/jlpt/panel-3.png",
+        "imageCropPosition": "100% 100%"
       },
       {
         "question": "同僚から、明日の会議資料を忘れずに持参するよう頼まれました。どう返事をしますか。",
