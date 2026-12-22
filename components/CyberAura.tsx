@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getAuraFrameInterval, getAuraRenderScale } from "@/lib/device-tier";
+import { getAuraRenderScale } from "@/lib/device-tier";
+import { registerAuraRunner } from "@/lib/aura-scheduler";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 import { renderCyberAuraGL } from "./cyber-aura-gl";
 
@@ -129,18 +130,6 @@ function paintFallback(ctx: CanvasRenderingContext2D, size: number, rgb: number[
   ctx.restore();
 }
 
-// Satu loop bersama; FPS mengikuti anggaran perangkat, resolusi tetap tinggi.
-const runners = new Set<(seconds: number) => void>();
-let raf = 0;
-let last = 0;
-function loop(now: number) {
-  if (now - last >= getAuraFrameInterval()) {
-    last = now;
-    runners.forEach((run) => run(now / 1000));
-  }
-  raf = runners.size ? requestAnimationFrame(loop) : 0;
-}
-
 export default function CyberAura({ colors, strength, speed = 1, grade = 0.5, rarity = 2, prism = false, compact = false }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
   // Nilai tujuan; loop menggeser nilai tampil pelan-pelan supaya ganti rank tidak "klik".
@@ -211,7 +200,7 @@ export default function CyberAura({ colors, strength, speed = 1, grade = 0.5, ra
     };
 
     const run = (seconds: number) => {
-      if (visible && !canvas.closest(".rf-still")) draw(seconds);
+      if (visible && !canvas.closest(".rf-still, .rf-paused")) draw(seconds);
     };
     const io = new IntersectionObserver((e) => {
       visible = e[e.length - 1].isIntersecting;
@@ -225,13 +214,10 @@ export default function CyberAura({ colors, strength, speed = 1, grade = 0.5, ra
     // Gambar awal (juga memastikan pratinjau diam / reduced-motion punya isi).
     draw(performance.now() / 1000);
 
-    if (!reduced) {
-      runners.add(run);
-      if (!raf) raf = requestAnimationFrame(loop);
-    }
+    const unregister = reduced ? null : registerAuraRunner(run);
     return () => {
       redraw.current = null;
-      runners.delete(run);
+      unregister?.();
       io.disconnect();
       ro.disconnect();
     };

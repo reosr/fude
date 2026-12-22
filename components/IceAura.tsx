@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getAuraFrameInterval, getAuraRenderScale } from "@/lib/device-tier";
+import { getAuraRenderScale } from "@/lib/device-tier";
+import { registerAuraRunner } from "@/lib/aura-scheduler";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 import { renderIceAuraGL } from "./ice-aura-gl";
 
@@ -98,18 +99,6 @@ function paintFallback(ctx: CanvasRenderingContext2D, size: number, rgb: number[
   ctx.restore();
 }
 
-// Satu loop bersama; FPS mengikuti anggaran perangkat, resolusi tetap tinggi.
-const runners = new Set<(seconds: number) => void>();
-let raf = 0;
-let last = 0;
-function loop(now: number) {
-  if (now - last >= getAuraFrameInterval()) {
-    last = now;
-    runners.forEach((run) => run(now / 1000));
-  }
-  raf = runners.size ? requestAnimationFrame(loop) : 0;
-}
-
 export default function IceAura({ colors, strength, speed = 1, grade = 0.5, rarity = 1, variant = 1, prism = false, compact = false }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
   const goal = useRef({ colors, strength, speed, grade, rarity, variant, prism, compact });
@@ -190,7 +179,7 @@ export default function IceAura({ colors, strength, speed = 1, grade = 0.5, rari
     };
 
     const run = (seconds: number) => {
-      if (visible && !canvas.closest(".rf-still")) draw(seconds);
+      if (visible && !canvas.closest(".rf-still, .rf-paused")) draw(seconds);
     };
     const io = new IntersectionObserver((e) => {
       visible = e[e.length - 1].isIntersecting;
@@ -203,13 +192,10 @@ export default function IceAura({ colors, strength, speed = 1, grade = 0.5, rari
     redraw.current = () => draw(performance.now() / 1000);
     draw(performance.now() / 1000);
 
-    if (!reduced) {
-      runners.add(run);
-      if (!raf) raf = requestAnimationFrame(loop);
-    }
+    const unregister = reduced ? null : registerAuraRunner(run);
     return () => {
       redraw.current = null;
-      runners.delete(run);
+      unregister?.();
       io.disconnect();
       ro.disconnect();
       root?.style.removeProperty("--ice-surge");

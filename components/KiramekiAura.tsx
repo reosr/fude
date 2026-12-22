@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getAuraFrameInterval, getAuraRenderScale } from "@/lib/device-tier";
+import { getAuraRenderScale } from "@/lib/device-tier";
+import { registerAuraRunner } from "@/lib/aura-scheduler";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 
 /**
@@ -1355,18 +1356,6 @@ function renderGL(size: number, rgb: number[][], t: number, power: number, grade
 // ---------------------------------------------------------------------------
 // Komponen React
 // ---------------------------------------------------------------------------
-// Satu loop bersama; FPS mengikuti anggaran perangkat, resolusi tetap tinggi.
-const runners = new Set<(s: number) => void>();
-let raf = 0;
-let last = 0;
-function loop(now: number) {
-  if (now - last >= getAuraFrameInterval()) {
-    last = now;
-    runners.forEach((run) => run(now / 1000));
-  }
-  raf = runners.size ? requestAnimationFrame(loop) : 0;
-}
-
 function paintFallback(ctx: CanvasRenderingContext2D, size: number, g: Props, clock: number) {
   const [a, b, c] = g.colors;
   const cx = size / 2;
@@ -1470,7 +1459,7 @@ export default function KiramekiAura(props: Props) {
 
     redraw.current = () => draw(performance.now() / 1000);
     const run = (s: number) => {
-      if (visible && !canvas.closest(".rf-still") && !reduced) draw(s);
+      if (visible && !canvas.closest(".rf-still, .rf-paused") && !reduced) draw(s);
     };
     const io = new IntersectionObserver((es) => {
       visible = es[es.length - 1].isIntersecting;
@@ -1478,12 +1467,9 @@ export default function KiramekiAura(props: Props) {
     const ro = new ResizeObserver(() => redraw.current());
     io.observe(canvas);
     ro.observe(canvas);
-    if (!reduced) {
-      runners.add(run);
-      if (!raf) raf = requestAnimationFrame(loop);
-    }
+    const unregister = reduced ? null : registerAuraRunner(run);
     return () => {
-      runners.delete(run);
+      unregister?.();
       io.disconnect();
       ro.disconnect();
       redraw.current = () => {};

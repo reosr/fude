@@ -4,6 +4,7 @@ import type { CSSProperties, ReactNode } from "react";
 import TokyoAura from "@/components/TokyoAura";
 import SpiritOrbs from "@/components/SpiritOrbs";
 import { getGachaFrameMeta } from "@/lib/gacha-rewards";
+import { useAuraPause } from "@/lib/use-aura-pause";
 
 // ---------------------------------------------------------------------------
 // SISI CYBER — TOKYO MALAM.
@@ -102,7 +103,7 @@ const CYBER_FRAME_CSS = `
 @keyframes cp-wing { 0%, 100% { transform: rotate(-2.5deg) scaleY(1); } 50% { transform: rotate(3.5deg) scaleY(0.96); } }
 @keyframes cp-mask { 0%, 100% { opacity: 0.55; transform: translateY(0); } 50% { opacity: 0.9; transform: translateY(-2%); } }
 .cp-scan { animation: cp-scan 3.8s linear infinite; }
-.cp-hue { animation: cp-hue 9s linear infinite; }
+.cp-hue { animation: cp-hue 9s steps(54, end) infinite; }
 .cp-flicker { animation: cp-flicker 3.6s linear infinite; }
 .cp-sway { animation: cp-sway 4.2s ease-in-out infinite; transform-origin: 50% 0%; }
 .cp-glow { animation: cp-glow 2.4s ease-in-out infinite; }
@@ -112,6 +113,7 @@ const CYBER_FRAME_CSS = `
 .cp-wing { transform-origin: 100% 57%; animation: cp-wing 4.6s ease-in-out infinite; }
 .cp-crown { animation: cp-crown 1.8s ease-in-out infinite; }
 .cp-react { filter: brightness(calc(1 + var(--cp-surge, 0) * 0.9)) saturate(calc(1 + var(--cp-surge, 0) * 0.4)); }
+.rf-paused, .rf-paused * { animation-play-state: paused !important; }
 @media (prefers-reduced-motion: reduce) { .rf-a-spin, [class*="cp-"] { animation: none !important; } }
 `;
 
@@ -447,9 +449,10 @@ export function CyberFrame({
   const LEGEND_POWER_BASE = 1.25;
   const auraPower = look.rarity >= 4 ? LEGEND_POWER_BASE + (look.aura - 1.65) * 0.6 : 0.5 + look.aura * 0.8;
   const rootStyle = { "--rf-c": c1, "--cp-c": c1, "--cp-a": c2, "--cp-h": c3 } as CSSProperties;
+  const rootRef = useAuraPause<HTMLDivElement>();
 
   return (
-    <div className={"relative " + className + (still ? " rf-still" : "")} style={rootStyle} data-rank-tier={tierIndex} data-rank-side="cyber" data-cyber-rarity={CYBER_RARITY_NAMES[look.rarity]}>
+    <div ref={rootRef} className={"relative " + className + (still ? " rf-still" : "")} style={rootStyle} data-rank-tier={tierIndex} data-rank-side="cyber" data-cyber-rarity={CYBER_RARITY_NAMES[look.rarity]}>
       <style>{CYBER_FRAME_CSS}</style>
 
       <div

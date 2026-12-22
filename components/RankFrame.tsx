@@ -14,6 +14,7 @@ import AuraCanvas from "@/components/AuraCanvas";
 import { CyberFrame, CYBER_LOOKS } from "@/components/CyberFrame";
 import { IceFrame, ICE_LOOKS } from "@/components/IceFrame";
 import { getFxQualityScale } from "@/lib/device-tier";
+import { useAuraPause } from "@/lib/use-aura-pause";
 import {
   getGachaFrameOwnershipSnapshot,
   getOwnedGachaFrameTiers,
@@ -227,13 +228,13 @@ const RANK_FRAME_CSS = `
 }
 .rf-a-spin { animation-name: rf-spin; animation-timing-function: linear; animation-iteration-count: infinite; }
 .rf-a-rev { animation-direction: reverse; }
-.rf-a-hue { animation: rf-hue 6s linear infinite; }
+.rf-a-hue { animation: rf-hue 6s steps(60, end) infinite; }
 /* Tingkat tertinggi sisi gelap: merah gelap, ungu gelap, biru gelap. */
 @keyframes rf-hue-deep {
   0%, 100% { filter: hue-rotate(0deg) saturate(1.05); }
   50% { filter: hue-rotate(-34deg) saturate(1.08); }
 }
-[data-rank-tier="13"][data-rank-side="dark"] .rf-a-hue { animation: rf-hue-deep 9s ease-in-out infinite; }
+[data-rank-tier="13"][data-rank-side="dark"] .rf-a-hue { animation: rf-hue-deep 9s steps(54, end) infinite; }
 .rf-pulse { animation: rf-pulse 2.8s ease-in-out infinite; }
 .rf-ripple {
   position: absolute; inset: 0; border-radius: 9999px; pointer-events: none;
@@ -309,6 +310,8 @@ const RANK_FRAME_CSS = `
 .rf-layer { will-change: transform; }
 /* Bingkai "diam": semua gerakan dijeda (dipakai di daftar pilihan supaya ringan). */
 .rf-still, .rf-still * { animation-play-state: paused !important; }
+/* Di luar layar / tertutup modal: semua animasi CSS/SVG dijeda. */
+.rf-paused, .rf-paused * { animation-play-state: paused !important; }
 .rf-still .rf-burst { display: none; }
 .rf-ember {
   position: absolute; border-radius: 9999px; pointer-events: none;
@@ -1000,9 +1003,11 @@ function DarkFrame({
     "--rf-h": hot,
     "--rf-burst": compact ? 1.7 : 2.1,
   } as CSSProperties;
+  const rootRef = useAuraPause<HTMLDivElement>();
 
   return (
     <div
+      ref={rootRef}
       className={"relative " + className + (still ? " rf-still" : "")}
       style={rootStyle}
       data-rank-tier={tierIndex}
@@ -2808,9 +2813,11 @@ function CuteFrame({
     "--rf-h": c3,
     "--rf-c-lift": compact ? "40px" : "64px",
   } as CSSProperties;
+  const rootRef = useAuraPause<HTMLDivElement>();
 
   return (
     <div
+      ref={rootRef}
       className={"relative " + className + (still ? " rf-still" : "")}
       style={rootStyle}
       data-rank-tier={tierIndex}
@@ -3017,6 +3024,7 @@ export default function RankFrame({
   children,
 }: RankFrameProps) {
   const preview = useSyncExternalStore(subscribePreview, getPreview, getServerPreview);
+  const rootRef = useAuraPause<HTMLDivElement>();
 
   useEffect(() => {
     if (IS_DEV) registerPreviewHelper();
@@ -3148,7 +3156,7 @@ export default function RankFrame({
   } as CSSProperties;
 
   return (
-    <div className={"relative " + className + (still ? " rf-still" : "")} style={rootStyle} data-rank-tier={tierIndex}>
+    <div ref={rootRef} className={"relative " + className + (still ? " rf-still" : "")} style={rootStyle} data-rank-tier={tierIndex}>
       <style>{RANK_FRAME_CSS}</style>
 
       {!compact && <LightExtras tierIndex={tierIndex} crown={tier.crown !== null} />}

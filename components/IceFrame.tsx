@@ -4,6 +4,7 @@ import type { CSSProperties, ReactNode } from "react";
 import IceAura from "@/components/IceAura";
 import WindSlash from "@/components/WindSlash";
 import { getGachaFrameMeta } from "@/lib/gacha-rewards";
+import { useAuraPause } from "@/lib/use-aura-pause";
 
 // ---------------------------------------------------------------------------
 // SISI ANGIN — PUSARAN ANGIN. (Kunci internal tetap "ice" agar data lama tetap cocok.)
@@ -67,6 +68,7 @@ const ICE_FRAME_CSS = `
 .rf-a-spin { animation-name: rf-spin; animation-timing-function: linear; animation-iteration-count: infinite; }
 .rf-a-rev { animation-direction: reverse; }
 .rf-still .rf-a-spin { animation-play-state: paused !important; }
+.rf-paused, .rf-paused * { animation-play-state: paused !important; }
 @media (prefers-reduced-motion: reduce) { .rf-a-spin { animation: none !important; } }
 `;
 
@@ -103,9 +105,11 @@ export function IceFrame({
   const glowBlur = 4 + look.aura * 4;
   const glowBlur2 = 8 + look.aura * 7;
   const rootStyle = { "--rf-c": c1, "--ice-c1": c1, "--ice-c2": c2, "--ice-c3": c3 } as CSSProperties;
+  const rootRef = useAuraPause<HTMLDivElement>();
 
   return (
     <div
+      ref={rootRef}
       className={"relative " + className + (still ? " rf-still" : "")}
       style={rootStyle}
       data-rank-tier={tierIndex}

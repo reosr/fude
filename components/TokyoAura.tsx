@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getAuraFrameInterval, getAuraRenderScale } from "@/lib/device-tier";
+import { getAuraRenderScale } from "@/lib/device-tier";
+import { registerAuraRunner } from "@/lib/aura-scheduler";
 import { AURA_LIFT, AURA_SPAN } from "./aura-fx";
 
 /**
@@ -1033,18 +1034,6 @@ function renderGL(size: number, f: Frame): HTMLCanvasElement | null {
   return out;
 }
 
-// Satu loop bersama; FPS mengikuti anggaran perangkat, resolusi tetap tinggi.
-const runners = new Set<(seconds: number) => void>();
-let raf = 0;
-let last = 0;
-function loop(now: number) {
-  if (now - last >= getAuraFrameInterval()) {
-    last = now;
-    runners.forEach((run) => run(now / 1000));
-  }
-  raf = runners.size ? requestAnimationFrame(loop) : 0;
-}
-
 const parse = (s: string) => s.split(",").map((n) => Number(n) / 255);
 
 function hueShift([r, g, b]: number[], deg: number): number[] {
@@ -1129,18 +1118,16 @@ export default function TokyoAura({ colors, strength, grade, speed = 1, prism = 
     };
 
     const run = (seconds: number) => {
-      if (visible && !canvas.closest(".rf-still")) draw(seconds);
+      if (visible && !canvas.closest(".rf-still, .rf-paused")) draw(seconds);
     };
     const io = new IntersectionObserver((e) => { visible = e[e.length - 1].isIntersecting; });
     io.observe(canvas);
     const ro = new ResizeObserver(() => draw(performance.now() / 1000));
     ro.observe(canvas);
-    if (!reduced) {
-      runners.add(run);
-      if (!raf) raf = requestAnimationFrame(loop);
-    }
+    let unregister: (() => void) | null = null;
+    if (!reduced) unregister = registerAuraRunner(run);
     return () => {
-      runners.delete(run);
+      unregister?.();
       io.disconnect();
       ro.disconnect();
       root?.style.removeProperty("--cp-surge");

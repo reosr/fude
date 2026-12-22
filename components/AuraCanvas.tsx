@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getAuraFrameInterval, getAuraRenderScale } from "@/lib/device-tier";
+import { getAuraRenderScale } from "@/lib/device-tier";
+import { registerAuraRunner } from "@/lib/aura-scheduler";
 import { AURA_LIFT, AURA_SPAN, drawFx, surgeEnv } from "./aura-fx";
 
 type Theme = "dark" | "light" | "cute" | "circle" | "cyber";
@@ -1395,18 +1396,6 @@ export function renderAuraGL(size: number, f: AuraFrame): HTMLCanvasElement | nu
   return out;
 }
 
-// Satu loop bersama; FPS mengikuti anggaran perangkat, resolusi tetap tinggi.
-const runners = new Set<(seconds: number) => void>();
-let raf = 0;
-let last = 0;
-function loop(now: number) {
-  if (now - last >= getAuraFrameInterval()) {
-    last = now;
-    runners.forEach((run) => run(now / 1000));
-  }
-  raf = runners.size ? requestAnimationFrame(loop) : 0;
-}
-
 const parse = (s: string) => s.split(",").map((n) => Number(n) / 255);
 
 export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, embers = 1, theme, grade = 0.5, tall = false, bloom = 1, signature = 0, tier = 0, fx = 1 }: Props) {
@@ -1484,18 +1473,16 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
     };
 
     const run = (seconds: number) => {
-      if (visible && !canvas.closest(".rf-still")) draw(seconds);
+      if (visible && !canvas.closest(".rf-still, .rf-paused")) draw(seconds);
     };
     const io = new IntersectionObserver((e) => { visible = e[e.length - 1].isIntersecting; });
     io.observe(canvas);
     const ro = new ResizeObserver(() => draw(performance.now() / 1000));
     ro.observe(canvas);
-    if (!reduced) {
-      runners.add(run);
-      if (!raf) raf = requestAnimationFrame(loop);
-    }
+    let unregister: (() => void) | null = null;
+    if (!reduced) unregister = registerAuraRunner(run);
     return () => {
-      runners.delete(run);
+      unregister?.();
       io.disconnect();
       ro.disconnect();
     };

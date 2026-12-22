@@ -215,6 +215,7 @@ export function getPerfBudget(): PerfBudget {
 
 // Nilai aura di-cache supaya loop animasi tidak membuat objek budget tiap frame.
 let cachedAuraScale: number | null = null;
+let cachedAuraFps: number | null = null;
 let cachedAuraInterval: number | null = null;
 
 /** Skala resolusi kanvas aura bingkai. Tidak pernah 0, termasuk saat WebGL tidak tersedia (fallback 2D). */
@@ -228,10 +229,31 @@ export function getAuraRenderScale(): number {
   return cachedAuraScale;
 }
 
+type ConnectionLike = { saveData?: boolean };
+
+function isDataSaver(): boolean {
+  if (typeof navigator === "undefined") return false;
+  const nav = navigator as Navigator & { connection?: ConnectionLike };
+  return nav.connection?.saveData === true;
+}
+
+function isBatterySaver(): boolean {
+  if (typeof document === "undefined") return false;
+  return document.documentElement.dataset.fudeBattery === "saver";
+}
+
+/** FPS maksimum aura saat ini, termasuk batas hemat data/baterai (kualitas gambar tetap). */
+export function getAuraFps(): number {
+  const base = getPerfBudget().aura.fps;
+  if (isDataSaver() || isBatterySaver()) return Math.min(base, 30);
+  return base;
+}
+
 /** Jeda minimum antar-frame aura (ms) untuk menghemat GPU tanpa mengubah detail gambar. */
 export function getAuraFrameInterval(): number {
-  if (cachedAuraInterval === null) {
-    const fps = getPerfBudget().aura.fps;
+  const fps = getAuraFps();
+  if (cachedAuraInterval === null || cachedAuraFps !== fps) {
+    cachedAuraFps = fps;
     cachedAuraInterval = Math.max(16, 1000 / fps - 2);
   }
   return cachedAuraInterval;
