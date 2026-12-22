@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T14:04:32+00:00",
+  "updated_at": "2026-12-22T14:07:28+00:00",
   "items": {
     "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
       "fingerprint": "7df99263859a44e998ce815fc041f662e03d6bffcf462d51ea5106c39b44a20a",
@@ -2312,6 +2312,174 @@
         }
       ],
       "generated_at": "2026-12-22T14:04:32+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q11.mp3": {
+      "fingerprint": "59224edc1f620cfe228848b3e4c4edde27e1e5d4ef26ecb01943c62f2066c378",
+      "output": "audio/jlpt/n3/set1-q11.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "child_male_b",
+        "adult_female": "child_female_c"
+      },
+      "voice_ids": [
+        "child_female_c",
+        "child_male_b",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 9.16,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題十一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題十一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題11です まず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 8.8,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 9.16,
+            "output_duration_seconds": 9.16,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 7.31,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "大学で先生が学生に話しています。先生は学生の発表の何が問題だったと言っていますか。",
+          "take": 1,
+          "tts_text": "大学で先生が学生に話しています。先生は学生の発表の何が問題だったと言っていますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "大学で先生が学生に話しています 先生は学生の発表の何が問題だったと言っていますか",
+          "synthesis_duration_seconds": 6.95,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 7.31,
+            "output_duration_seconds": 7.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.86,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "発表、お疲れさま。よく調べてあったね。",
+          "take": 1,
+          "tts_text": "発表、お疲れさま。よく調べてあったね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "発表、お疲れ様。よく調べてあったね。",
+          "synthesis_duration_seconds": 3.5,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.86,
+            "output_duration_seconds": 3.86,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.56,
+          "sample_rate": 24000,
+          "voice_id": "child_female_c",
+          "http_status": 200,
+          "input_text": "ありがとうございます。声が小さくなかったでしょうか。",
+          "take": 1,
+          "tts_text": "ありがとうございます。声が小さくなかったでしょうか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "ありがとうございます声が小さくなかったでしょうか?",
+          "synthesis_duration_seconds": 3.2,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.56,
+            "output_duration_seconds": 3.56,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 15.92,
+          "sample_rate": 24000,
+          "voice_id": "child_male_b",
+          "http_status": 200,
+          "input_text": "後ろまで届いていたよ。時間も少し過ぎたけど、あのくらいは構わない。気になったのは、いろいろな人の考えを紹介するだけで終わってしまったことだ。それを読んで、君はどう考えたのか。そこが聞きたかったな。",
+          "take": 1,
+          "tts_text": "後ろまで届いていたよ。時間も少し過ぎたけど、あのくらいは構わない。気になったのは、いろいろな人の考えを紹介するだけで終わってしまったことだ。それを読んで、君はどう考えたのか。そこが聞きたかったな。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "後ろまで届いていたよ 時間も少し過ぎたけどあのくらいは構わない気になったのは色々な人の考えを紹介するだけで終わってしまったことだ それを読んで君はどう考えたのかそこが聞きたかったな",
+          "synthesis_duration_seconds": 15.56,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 15.92,
+            "output_duration_seconds": 15.92,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 7.31,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "大学で先生が学生に話しています。先生は学生の発表の何が問題だったと言っていますか。",
+          "take": 1,
+          "tts_text": "大学で先生が学生に話しています。先生は学生の発表の何が問題だったと言っていますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "大学で先生が学生に話しています 先生は学生の発表の何が問題だったと言っていますか",
+          "synthesis_duration_seconds": 6.95,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 7.31,
+            "output_duration_seconds": 7.31,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T14:07:28+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
