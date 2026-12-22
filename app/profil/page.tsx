@@ -40,6 +40,7 @@ import "./fude-profile-themes.css";
 import "./profil.css";
 import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
 import FrameSelector from "@/components/FrameSelector";
+import ProfileInsights from "./ProfileInsights";
 
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
 
@@ -1040,11 +1041,22 @@ export default function Profil() {
         </div>
       </section>
 
+        <section>
+          <P5Head
+            index="01"
+            kanji="道"
+            kicker="ARAH • 道しるべ"
+            title="Arena Latihan"
+            hint="Jawab soal, kumpulkan EXP, cek posisi lo."
+          />
+          <ProfileInsights rows={statRows} selected={selectedStat} onPick={spinWheelTo} />
+        </section>
+
       <div className="p5-stack">
         {/* COLLECTION */}
         <section>
           <P5Head
-            index="01"
+            index="02"
             kanji="宝"
             kicker="KOLEKSI • 宝物"
             title="Lemari Aura"
@@ -1081,7 +1093,7 @@ export default function Profil() {
         {/* PLAYER ATTRIBUTES */}
         <section>
           <P5Head
-            index="02"
+            index="03"
             kanji="力"
             kicker="STATUS • 能力値"
             title="Enam Keahlian"
@@ -1100,7 +1112,14 @@ export default function Profil() {
             <div
               ref={wheelRef}
               role="group"
-              aria-label="Roda enam keahlian. Seret untuk memutar."
+              aria-label="Roda enam keahlian. Seret atau pakai tombol panah."
+              tabIndex={0}
+              onKeyDown={(event) => {
+                const step = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? 5 : 0;
+                if (!step) return;
+                event.preventDefault();
+                spinWheelTo((selectedStat + step) % 6);
+              }}
               className={`p5-wheel${wheelDragging ? " is-dragging" : ""}`}
               onPointerDown={onWheelDown}
               onPointerMove={onWheelMove}
@@ -1223,7 +1242,7 @@ export default function Profil() {
         {/* LEARNING QUEST */}
         <section>
           <P5Head
-            index="03"
+            index="04"
             kanji="歩"
             kicker="MISI • 学習の旅"
             title="Jejak Langkah"
@@ -1310,6 +1329,7 @@ export default function Profil() {
             </div>
           </div>
         </section>
+
       </div>
 
       {/* FOOTER QUOTE */}

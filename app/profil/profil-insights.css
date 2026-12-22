@@ -22,11 +22,6 @@
 .pi-seal:hover, .pi-seal[aria-pressed="true"] { translate: 0 -3px; }
 .pi-actions button:focus-visible, .pi-seal:focus-visible, .pi-axis:focus-visible circle, .p5-wheel:focus-visible { outline: 2px solid rgb(var(--fp-gold-bright)); outline-offset: 2px; }
 
-/* Cahaya mengikuti kursor di kartu karakter, avatar ikut bergeser */
-.pi-spot { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s; background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgb(var(--fp-gold-bright) / .14), transparent 70%); }
-.prof-hero:hover .pi-spot { opacity: 1; }
-.prof-hero__avatar { translate: var(--px, 0) var(--py, 0); transition: translate .2s ease-out; }
-
 @media (min-width: 900px) {
   .p5-stack { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; align-items: start; }
   .p5-stack > :nth-child(1) { grid-column: 1; grid-row: 1; }
@@ -36,7 +31,6 @@
   .pi-grid { grid-template-columns: 1fr 1.2fr; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .prof-hero__avatar { translate: none; }
   .pi-seal { transition: none; }
 }
 
@@ -53,3 +47,5 @@
 .pi-duel .is-wrong { background: rgb(var(--fp-accent) / .4); }
 .pi-duel .pi-next { width: 100%; margin-top: 10px; }
 .pi-grid > .pi-card { align-self: start; }
+.pi-duel { order: -2; }
+.pi-grid > .pi-card:first-child { order: -1; }

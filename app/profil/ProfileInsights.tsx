@@ -51,6 +51,7 @@ export default function ProfileInsights({
 
   return (
     <div className="pi-grid">
+      <TravelPlay completed={rows[0].value} />
       <div className="pi-card">
         <h4>Peta kemampuan</h4>
         <svg viewBox="0 0 260 240" className="pi-radar">
@@ -128,7 +129,6 @@ export default function ProfileInsights({
           </p>
         </div>
       </div>
-      <TravelPlay completed={rows[0].value} />
     </div>
   );
 }

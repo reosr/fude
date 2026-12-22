@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { awardXpOnce, VOCAB_PRACTICE_XP } from "@/lib/gamification";
 
 // [kanji, bacaan, arti]
 const WORDS = [
@@ -22,12 +23,23 @@ export default function TravelPlay({ completed }: { completed: number }) {
   const [streak, setStreak] = useState(0);
   const [best, setBest] = useState(0);
 
+  const [gain, setGain] = useState("");
+
   const choose = (meaning: string) => {
     if (picked) return;
     setPicked(meaning);
     const next = meaning === quiz.answer[2] ? streak + 1 : 0;
     setStreak(next);
     setBest(Math.max(best, next));
+
+    if (!next) {
+      setGain("Belum tepat, coba soal berikutnya.");
+      return;
+    }
+    // Tiap kanji memberi EXP sekali per hari, supaya tidak bisa diulang-ulang.
+    const day = new Date().toLocaleDateString("sv-SE");
+    const awarded = awardXpOnce(`duel:${day}:${quiz.answer[0]}`, VOCAB_PRACTICE_XP);
+    setGain(awarded ? `Benar, +${VOCAB_PRACTICE_XP} EXP.` : "Benar. Tidak ada EXP tambahan.");
   };
 
   return (
@@ -72,6 +84,7 @@ export default function TravelPlay({ completed }: { completed: number }) {
             </button>
           ))}
         </div>
+        <p aria-live="polite">{picked ? gain : `Jawab benar: +${VOCAB_PRACTICE_XP} EXP`}</p>
         {picked && (
           <button type="button" className="pi-next" onClick={() => { setQuiz(draw()); setPicked(null); }}>
             {quiz.answer[0]} dibaca {quiz.answer[1]}. Lanjut
