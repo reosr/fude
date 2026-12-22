@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:58:14+00:00",
+  "updated_at": "2026-12-22T14:01:30+00:00",
   "items": {
     "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
       "fingerprint": "7df99263859a44e998ce815fc041f662e03d6bffcf462d51ea5106c39b44a20a",
@@ -1826,6 +1826,299 @@
         }
       ],
       "generated_at": "2026-12-22T13:58:14+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q09.mp3": {
+      "fingerprint": "a721465777e4d326ba4c4175d5e50affa00ba72cef86c652aa1f4e8d9b7afbce",
+      "output": "audio/jlpt/n3/set1-q09.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "adult_female_b",
+        "adult_male": "child_male_a"
+      },
+      "voice_ids": [
+        "adult_female_b",
+        "child_male_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.29,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題九です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題九です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.958,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題Qです まず質問を聞いてください それから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 7.93,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.29,
+            "output_duration_seconds": 8.29,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 7.51,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "女の人と男の人が話しています。男の人はどうして旅行を取りやめましたか。",
+          "take": 1,
+          "tts_text": "女の人と男の人が話しています。男の人はどうして旅行を取りやめましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "女の人と男の人が話しています 男の人はどうして旅行を取りやめましたか",
+          "synthesis_duration_seconds": 7.15,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 7.51,
+            "output_duration_seconds": 7.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.83,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "あれ、今ごろ沖縄じゃなかったの？",
+          "take": 1,
+          "tts_text": "あれ、今ごろ沖縄じゃなかったの？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "あれ今頃沖縄じゃなかったの",
+          "synthesis_duration_seconds": 2.47,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.83,
+            "output_duration_seconds": 2.83,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.2,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "それが、行けなくなっちゃって。",
+          "take": 1,
+          "tts_text": "それが、行けなくなっちゃって。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それが、いけなくなっちゃって",
+          "synthesis_duration_seconds": 2.02,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.2,
+            "output_duration_seconds": 2.2,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 0.72,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "台風？",
+          "take": 1,
+          "tts_text": "台風？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "台風?",
+          "synthesis_duration_seconds": 0.53,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 0.72,
+            "output_duration_seconds": 0.72,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.67,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "台風はそれてくれて、飛行機も普通に飛んでたんだ。",
+          "take": 1,
+          "tts_text": "台風はそれてくれて、飛行機も普通に飛んでたんだ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "台風はそれてくれて、飛行機も普通に飛んでたんだ。",
+          "synthesis_duration_seconds": 3.47,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.67,
+            "output_duration_seconds": 3.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.1,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "じゃあ、また急な仕事？",
+          "take": 1,
+          "tts_text": "じゃあ、また急な仕事？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "じゃあ、また急な仕事?",
+          "synthesis_duration_seconds": 1.74,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.1,
+            "output_duration_seconds": 2.1,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 8.91,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "休みはちゃんと取れたんだけどね。出発の前の晩に、父が腰を痛めて動けなくなって。母一人じゃ世話できないから。",
+          "take": 1,
+          "tts_text": "休みはちゃんと取れたんだけどね。出発の前の晩に、父が腰を痛めて動けなくなって。母一人じゃ世話できないから。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "休みはちゃんと取れたんだけどね 出発の前の晩に父が腰を痛めて動けなくなって母一人じゃ世話できないから",
+          "synthesis_duration_seconds": 8.55,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 8.91,
+            "output_duration_seconds": 8.91,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.81,
+          "sample_rate": 24000,
+          "voice_id": "adult_female_b",
+          "http_status": 200,
+          "input_text": "それは大変だったね。",
+          "take": 1,
+          "tts_text": "それは大変だったね。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "それは大変だったね",
+          "synthesis_duration_seconds": 1.45,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.81,
+            "output_duration_seconds": 1.81,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.81,
+          "sample_rate": 24000,
+          "voice_id": "child_male_a",
+          "http_status": 200,
+          "input_text": "取り消し料はかかったけど、仕方ないよ。",
+          "take": 1,
+          "tts_text": "取り消し料はかかったけど、仕方ないよ。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "取り消し料はかかったけど、仕方ないよ",
+          "synthesis_duration_seconds": 2.45,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.81,
+            "output_duration_seconds": 2.81,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 7.51,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "女の人と男の人が話しています。男の人はどうして旅行を取りやめましたか。",
+          "take": 1,
+          "tts_text": "女の人と男の人が話しています。男の人はどうして旅行を取りやめましたか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "女の人と男の人が話しています 男の人はどうして旅行を取りやめましたか",
+          "synthesis_duration_seconds": 7.15,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 7.51,
+            "output_duration_seconds": 7.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T14:01:30+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
