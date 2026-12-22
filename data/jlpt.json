@@ -26286,7 +26286,8 @@
                 "すみません。こちらの商品を予約しておきます。"
               ],
               "responseMode": "illustration-audio-options",
-              "image": "/images/jlpt/n3/set2/q16.svg"
+              "image": "/images/jlpt/panel-2.png",
+              "imageCropPosition": "0% 0%"
             },
             {
               "question": "会議の前にスマートフォンの充電が切れそうです。同僚に充電器を借りたいです。何と言いますか。",
@@ -26307,7 +26308,8 @@
                 "すみません、充電器を使っていただけませんか。"
               ],
               "responseMode": "illustration-audio-options",
-              "image": "/images/jlpt/n3/set2/q17.svg"
+              "image": "/images/jlpt/panel-2.png",
+              "imageCropPosition": "100% 0%"
             },
             {
               "question": "急用ができたので、上司に今日は少し早く帰ってもよいか尋ねます。何と言いますか。",
@@ -26328,7 +26330,8 @@
                 "申し訳ありませんが、今日は少し早く帰ってもよろしいでしょうか。"
               ],
               "responseMode": "illustration-audio-options",
-              "image": "/images/jlpt/n3/set2/q18.svg"
+              "image": "/images/jlpt/panel-2.png",
+              "imageCropPosition": "0% 100%"
             },
             {
               "question": "旅行先で写真を撮りたいのですが、近くの人に撮影をお願いしたいです。何と言いますか。",
@@ -26349,7 +26352,8 @@
                 "すみません、写真を撮って差し上げましょうか。"
               ],
               "responseMode": "illustration-audio-options",
-              "image": "/images/jlpt/n3/set2/q19.svg"
+              "image": "/images/jlpt/panel-2.png",
+              "imageCropPosition": "100% 100%"
             },
             {
               "question": "明日の会議の資料を、忘れずに持ってきてくれますか。",
@@ -28193,7 +28197,8 @@
               "itemType": "verbal",
               "responseMode": "illustration-audio-options",
               "dialogue": [],
-              "image": "/images/jlpt/n3/set3/q16.svg"
+              "image": "/images/jlpt/panel-3.png",
+              "imageCropPosition": "0% 0%"
             },
             {
               "question": "同僚に歓迎会に誘われました。喜んで参加すると伝えるには、何と言いますか。",
@@ -28214,7 +28219,8 @@
               "itemType": "verbal",
               "responseMode": "illustration-audio-options",
               "dialogue": [],
-              "image": "/images/jlpt/n3/set3/q17.svg"
+              "image": "/images/jlpt/panel-3.png",
+              "imageCropPosition": "100% 0%"
             },
             {
               "question": "駅で乗り換え方法が分からず、駅員に行き方を尋ねます。何と言いますか。",
@@ -28235,7 +28241,8 @@
               "itemType": "verbal",
               "responseMode": "illustration-audio-options",
               "dialogue": [],
-              "image": "/images/jlpt/n3/set3/q18.svg"
+              "image": "/images/jlpt/panel-3.png",
+              "imageCropPosition": "0% 100%"
             },
             {
               "question": "友人が試験に合格したと聞き、お祝いの言葉を伝えます。何と言いますか。",
@@ -28256,7 +28263,8 @@
               "itemType": "verbal",
               "responseMode": "illustration-audio-options",
               "dialogue": [],
-              "image": "/images/jlpt/n3/set3/q19.svg"
+              "image": "/images/jlpt/panel-3.png",
+              "imageCropPosition": "100% 100%"
             },
             {
               "question": "同僚から、明日の会議資料を忘れずに持参するよう頼まれました。どう返事をしますか。",
@@ -30100,7 +30108,8 @@
               "itemType": "verbal",
               "responseMode": "illustration-audio-options",
               "dialogue": [],
-              "image": "/images/jlpt/n3/set4/q16.svg"
+              "image": "/images/jlpt/panel-4.png",
+              "imageCropPosition": "0% 0%"
             },
             {
               "question": "同僚が体調を崩して休むと聞きました。無理をしないように伝えます。何と言いますか。",
@@ -30121,7 +30130,8 @@
               "itemType": "verbal",
               "responseMode": "illustration-audio-options",
               "dialogue": [],
-              "image": "/images/jlpt/n3/set4/q17.svg"
+              "image": "/images/jlpt/panel-4.png",
+              "imageCropPosition": "100% 0%"
             },
             {
               "question": "予約した時間に遅れそうです。店に到着が遅れることを連絡します。何と言いますか。",
@@ -30142,7 +30152,8 @@
               "itemType": "verbal",
               "responseMode": "illustration-audio-options",
               "dialogue": [],
-              "image": "/images/jlpt/n3/set4/q18.svg"
+              "image": "/images/jlpt/panel-4.png",
+              "imageCropPosition": "0% 100%"
             },
             {
               "question": "会議中に聞き取れなかった内容を、もう一度説明してほしいと頼みます。何と言いますか。",
@@ -30163,7 +30174,8 @@
               "itemType": "verbal",
               "responseMode": "illustration-audio-options",
               "dialogue": [],
-              "image": "/images/jlpt/n3/set4/q19.svg"
+              "image": "/images/jlpt/panel-4.png",
+              "imageCropPosition": "100% 100%"
             },
             {
               "question": "会議の開始を三十分遅らせてもらえませんか。",
@@ -32007,7 +32019,8 @@
                 "3"
               ],
               "dialogue": [],
-              "image": "/images/jlpt/n3/set5/q16.svg"
+              "image": "/images/jlpt/panel-5.png",
+              "imageCropPosition": "0% 0%"
             },
             {
               "question": "友達が引っ越しを手伝ってくれました。感謝の気持ちを伝えます。何と言いますか。",
@@ -32028,7 +32041,8 @@
                 "3"
               ],
               "dialogue": [],
-              "image": "/images/jlpt/n3/set5/q17.svg"
+              "image": "/images/jlpt/panel-5.png",
+              "imageCropPosition": "100% 0%"
             },
             {
               "question": "レストランで友人と食事をしました。会計を別々にしたいと店員に伝えます。何と言いますか。",
@@ -32049,7 +32063,8 @@
                 "3"
               ],
               "dialogue": [],
-              "image": "/images/jlpt/n3/set5/q18.svg"
+              "image": "/images/jlpt/panel-5.png",
+              "imageCropPosition": "0% 100%"
             },
             {
               "question": "同僚から仕事を効率よく進める方法を教えてもらいました。その方法を試すと伝えます。何と言いますか。",
@@ -32070,7 +32085,8 @@
                 "3"
               ],
               "dialogue": [],
-              "image": "/images/jlpt/n3/set5/q19.svg"
+              "image": "/images/jlpt/panel-5.png",
+              "imageCropPosition": "100% 100%"
             },
             {
               "question": "この資料、明日までに確認していただけますか。",
