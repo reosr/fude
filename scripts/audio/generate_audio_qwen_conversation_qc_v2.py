@@ -297,6 +297,8 @@ def build_verifier(model_name: str):
         # Resolve the intended kotoshi reading before pykakasi conversion.
         text = re.sub(r"\u4eca\u5e74\u306f(?=[^\u3001,\u3002\uff01\uff1f!?])", "\u3053\u3068\u3057\u306f", text)
 
+        # Normalize Whisper Celsius notation to Japanese degree notation.
+        text = text.replace("\u2103", "\u5ea6")
         text = "".join(ch for ch in text if ch.isalnum() or ch == "ー")
         # Normalize Japanese answer labels and Arabic-digit transcripts.
         number_labels = {
