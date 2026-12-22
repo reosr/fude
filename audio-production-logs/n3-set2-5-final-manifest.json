@@ -1,0 +1,6168 @@
+{
+  "schema_version": 1,
+  "project": "Fude",
+  "description": "N3 Sets 2-5 final listening production (112 items)",
+  "audio_root": "public",
+  "default_voice_role": "adult_female",
+  "items_count": 112,
+  "category_counts": {
+    "jlpt-listening": 112
+  },
+  "warnings_count": 0,
+  "warnings": [],
+  "items": [
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q01.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q01.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "会社で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "明日の報告書、まだ半分しかできていないんです。資料も足りなくて。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "午後の会議までに必要ですよね。データは集めましたか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "売上の数字はありますが、先月との比較がまだです。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "それなら、先に先輩に確認して、どの数字を使うか決めたらどうですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "そうですね。間違った数字を使うと困りますから、先輩に聞いてきます。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会社で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q02.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q02.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "レストランで、男の人と女の人が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "土曜日の夜、予約をしていたんだけど、仕事が入ってしまったの。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "予約を取り消すの？",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "できれば取り消したくないな。日曜日に変えられないか聞いてみたい。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "日曜日なら、まだ時間があるかもしれないね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "うん。今から店に電話して、予約の変更をお願いしてみる。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "レストランで、男の人と女の人が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q03.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q03.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "駅で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "電車が止まっているみたいです。約束の時間に間に合わないかもしれません。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "バスで行く方法もありますよ。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "バスだと遠回りになるので、どのくらい時間がかかるか分かりません。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "駅員さんに運行が再開する時間を聞いてみたらどうですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "そうします。まず駅員さんに確認してから、別の方法を考えます。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "駅で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q04.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q04.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題四です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "会社で、女の人と男の人が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "明日の会議、開始時間が午後二時から三時に変わったそうです。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "分かりました。参加する人にはもう知らせましたか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "まだです。部長から、全員に連絡してほしいと言われました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "では、私が参加者にメールを送ります。会議室は同じでいいんですよね。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい、場所は変わりません。お願いします。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会社で、女の人と男の人が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q05.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q05.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題五です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "店で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "昨日届いた商品なんですが、注文した色と違うものが入っていました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "箱はまだ開けていませんか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "中を確認するために開けましたが、商品は使っていません。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "交換できると思います。まず注文番号を確認して、お店に連絡してください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "分かりました。注文番号を探してから電話します。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "店で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q06.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q06.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題六です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "家で、女の人と男の人が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "洗濯機から変な音がするようになったの。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "買ってからまだ二年だよね。新しいものを買う？",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "まだ使えるかもしれないから、修理できるか調べたい。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "保証書は残っている？",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "あるよ。まずメーカーに電話して、修理の費用を聞いてみる。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "家で、女の人と男の人が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q07.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q07.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題七です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "会社で、男の人と女の人が話しています。女の人はなぜ遅れて来ましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "会議はもう始まっていますよ。どうしたんですか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "すみません。家を出る前に、子どもが学校へ持っていく物を忘れたことに気づいたんです。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "それで、一度家に戻ったんですか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。駅に着いてから気づいたので、戻って取ってきました。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "それは大変でしたね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会社で、男の人と女の人が話しています。女の人はなぜ遅れて来ましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q08.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q08.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題八です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "二人が旅行について話しています。女の人は何時に駅に着きましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "電車は九時四十分に出たんだよね。間に合った？",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ううん、駅に着いたのは九時二十分だったよ。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "出発の二十分前か。余裕があってよかったね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "そうね。切符を買って、お土産も見られたよ。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "二人が旅行について話しています。女の人は何時に駅に着きましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q09.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q09.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題九です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "会社で、男の人と女の人が話しています。会議が延期になった理由は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "明日の説明会、来週に延期になったそうですね。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。発表する予定だった担当者が、急に出張することになったんです。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会場の問題ではないんですね。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会場は使えます。担当者が戻る日が分かったので、来週の水曜日に変更しました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会社で、男の人と女の人が話しています。会議が延期になった理由は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q10.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q10.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "男の人と女の人が買い物について話しています。女の人は何を買いましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "新しいかばんを買ったんですか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "かばんじゃなくて、仕事で使う小さな時計を買ったの。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "時計ですか。スマートフォンがあれば時間は分かりますよね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会議中はスマートフォンを見られないことが多いから、腕時計が必要なの。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "男の人と女の人が買い物について話しています。女の人は何を買いましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q11.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q11.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "男の人と女の人が話しています。男の人は何時まで仕事をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "今日は何時ごろ帰れそうですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "予定では六時までですが、最後に確認する書類が残っています。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "七時までかかりそうですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "いいえ、同僚が手伝ってくれるので、六時半には終わると思います。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "男の人と女の人が話しています。男の人は何時まで仕事をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q12.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q12.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "二人が住んでいる場所について話しています。女の人は今どこに住んでいますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "前は京都に住んでいたんですよね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "そうです。でも、去年仕事の都合で福岡に引っ越しました。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "大阪にいるご家族の近くではないんですね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。今は会社に近い福岡市内に住んでいます。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "二人が住んでいる場所について話しています。女の人は今どこに住んでいますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q13.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q13.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "図書館で、男の人が利用案内をしています。この図書館について、正しいものはどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "この図書館では、今月から夜の利用時間を一時間延ばしました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "平日は午後八時まで開いていますが、土曜日と日曜日は午後六時に閉まります。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "また、二階には静かに勉強できる部屋があり、予約をすればグループでも利用できます。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ただし、飲み物を持ち込むことはできません。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "図書館で、男の人が利用案内をしています。この図書館について、正しいものはどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q14.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q14.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十四です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "女の人が地域のごみの出し方について話しています。最も伝えたいことは何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "最近、地域のごみ置き場に、決められた日と違う日にごみを出す人が増えています。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ごみを出す曜日は種類によって決まっています。特に電池や小さな電気製品は、普通のごみと一緒に出すことができません。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "正しく分けて出すことは、回収する人の安全にもつながります。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "一人一人が地域のルールを確認し、守るようにしてください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "女の人が地域のごみの出し方について話しています。最も伝えたいことは何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q15.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q15.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十五です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "男の人が会社の働き方について話しています。話の内容に合うものはどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "私の会社では、今年から仕事の進め方を見直しています。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会議の時間を短くし、必要な資料は前の日までに共有することにしました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "最初は不便だと感じる人もいましたが、会議で話す内容がはっきりし、残業も少し減りました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "これからも社員の意見を聞きながら、より働きやすい方法を考えていきたいと思います。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "男の人が会社の働き方について話しています。話の内容に合うものはどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q16.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q16.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十六です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "店で買った電気ケトルが動きません。店員に交換をお願いするには、何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。すみません。こちらの商品を新しいものと交換していただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。すみません。こちらの商品を使ってもよろしいですか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。すみません。こちらの商品を予約しておきます。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q17.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q17.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十七です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "会議の前にスマートフォンの充電が切れそうです。同僚に充電器を借りたいです。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。すみません、充電器を買ってきていただけませんか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。すみません、充電器を少しお借りしてもよろしいでしょうか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。すみません、充電器を使っていただけませんか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q18.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q18.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十八です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "急用ができたので、上司に今日は少し早く帰ってもよいか尋ねます。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。今日は少し早く帰っていただけませんか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。今日は少し早く帰ってきますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。申し訳ありませんが、今日は少し早く帰ってもよろしいでしょうか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q19.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q19.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十九です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "旅行先で写真を撮りたいのですが、近くの人に撮影をお願いしたいです。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。すみません、写真を撮っていただけませんか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。すみません、写真を撮ってもよろしいですか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。すみません、写真を撮って差し上げましょうか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q20.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q20.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "明日の会議の資料を、忘れずに持ってきてくれますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。はい、必ず持っていきます。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。資料はもう受け取りました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。会議は来週の予定です。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q21.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q21.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十一です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "すみません、駅までの行き方を教えていただけませんか。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。すみません、私も初めて来たので分かりません。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。この道をまっすぐ行って、二つ目の信号を右に曲がってください。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。駅前で友達と待ち合わせをしています。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q22.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q22.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十二です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "最近、毎日残業しているそうですね。大丈夫ですか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。仕事の場所は駅の近くです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。残業の予定は来月に変わりました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。はい、少し忙しいですが大丈夫です。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q23.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q23.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十三です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "この席、空いていますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。はい、どうぞ。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。この席は窓の近くです。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。今日はとても混んでいますね。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q24.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q24.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十四です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "窓を開けてもいいですか。少し暑いですね。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。今日は暑くなるそうです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。ええ、どうぞ。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。窓の外に公園があります。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q25.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q25.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十五です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "先日は仕事を手伝っていただき、本当にありがとうございました。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。大変でしたね。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。来週の会議は火曜日です。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。こちらこそ、また何かあれば言ってください。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q26.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q26.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十六です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "この書類、今日中に確認してもらえますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。はい、午後までに確認します。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。明日は休みを取る予定です。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。この書類は昨日届きました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q27.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q27.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十七です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "電車が事故で遅れているそうですよ。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。私は自転車で通勤しています。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。そうですか。少し早めに出たほうがよさそうですね。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。では、次の駅で降ります。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set2-q28.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-2.json",
+      "output": "audio/jlpt/n3/set2-q28.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十八です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "週末、何か予定がありますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。週末は天気がよさそうですね。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。昨日映画を見ました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。日曜日に友達と映画を見るつもりです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q01.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q01.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "報告書を作成している男の人は、このあと最初に何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "明日の報告書ですが、売上の数字はまとめました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "先月との比較も必要でしたよね。もうできていますか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "まだです。経理の人に先月の資料を確認してから作ります。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "では、会議の前に一度見せてください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "報告書を作成している男の人は、このあと最初に何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q02.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q02.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "予約の日を変更したい女の人が、まず取る行動は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "土曜日の夜に予約した店ですが、仕事が入ってしまいました。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "予約を取り消しますか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "できれば日曜日に変更したいです。店に空きがあるか聞いてみます。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "分かりました。日曜日なら私も行けます。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "予約の日を変更したい女の人が、まず取る行動は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q03.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q03.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "電車が止まった駅で、男の人はまず誰に何を尋ねますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "電車が止まっていて、約束の時間に間に合わないかもしれません。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "バスなら別の道を通って行けますよ。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "そうですね。でも、何分かかるか分からないので、駅員に聞いてみます。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "それがいいですね。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "電車が止まった駅で、男の人はまず誰に何を尋ねますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q04.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q04.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題四です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "会議の開始時刻が変わったあと、女の人は次に何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "会議の開始時間が午後二時から三時に変わりました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "分かりました。参加者にはもう知らせましたか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "まだです。部長から全員に連絡してほしいと言われました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "では、すぐにメールを送ります。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会議の開始時刻が変わったあと、女の人は次に何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q05.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q05.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題五です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "届いた商品に問題があった男の人は、まず何を確認しますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "昨日届いた商品ですが、注文した色と違うものが入っていました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "申し訳ございません。注文番号を教えていただけますか。",
+          "speaker": "店員",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。メールに書いてあるので、今確認します。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ありがとうございます。確認できましたら交換の手続きをいたします。",
+          "speaker": "店員",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "届いた商品に問題があった男の人は、まず何を確認しますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q06.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q06.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題六です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "奨学金を申し込む学生は、最初にどの書類を準備しますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "奨学金の申請をしたいのですが、成績証明書が必要でしょうか。",
+          "speaker": "学生",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。ただし、今学期の成績が出るのは来週です。",
+          "speaker": "職員",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "それなら、先に申請書を書いておいてもいいですか。",
+          "speaker": "学生",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。証明書は後から提出してください。",
+          "speaker": "職員",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "奨学金を申し込む学生は、最初にどの書類を準備しますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q07.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q07.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題七です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "患者が服薬時間について医師に相談している理由は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "この薬は毎朝、食事のあとに飲んでください。",
+          "speaker": "医師",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "朝は出勤の準備で忙しく、食事を取らない日もあります。",
+          "speaker": "患者",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "空腹のまま飲むと胃に負担がかかることがあります。",
+          "speaker": "医師",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "では、朝食を取れる日だけ飲むのではなく、時間を相談したいです。",
+          "speaker": "患者",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "患者が服薬時間について医師に相談している理由は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q08.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q08.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題八です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "女の人は、電車の発車時刻に対して何時に駅へ着くつもりですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "電車は午前九時二十分に出ます。何時に駅に来られそうですか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "八時半には着くと思っていましたが、朝に用事ができました。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "九時では少し遅いですね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "そうですね。八時四十五分までには着くようにします。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "女の人は、電車の発車時刻に対して何時に駅へ着くつもりですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q09.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q09.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題九です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "予定されていた会議を来週に移すことになったのはなぜですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "今日の午後の会議は予定どおり行いますか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "発表を担当する田中さんが急に出張することになりました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "資料の準備は終わっていると聞きましたが。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。資料ではなく、担当者が出席できないので来週に延期します。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "予定されていた会議を来週に移すことになったのはなぜですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q10.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q10.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "女の人が仕事中に必要だと考えて購入したものは何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "新しいかばんを買ったんですか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "かばんではなく、仕事で使う小さな時計を買いました。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "スマートフォンで時間を確認できるのに。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会議中はスマートフォンを見られないので、腕時計が必要なんです。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "女の人が仕事中に必要だと考えて購入したものは何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q11.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q11.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "男の人は同僚の協力を得て、何時ごろ仕事を終えると言っていますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "今日は何時ごろ帰れそうですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "予定では六時までですが、確認する書類が残っています。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "七時までかかりそうですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "同僚が手伝ってくれるので、六時半には終わると思います。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "男の人は同僚の協力を得て、何時ごろ仕事を終えると言っていますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q12.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q12.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "女性は現在どの都市に住んでいますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "前は京都に住んでいたんですよね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "そうです。でも、去年仕事の都合で福岡に引っ越しました。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "大阪にいるご家族の近くではないんですね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。今は会社に近い福岡市内に住んでいます。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "女性は現在どの都市に住んでいますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q13.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q13.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "図書館の新しい利用案内で、変更された点は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "市立図書館では、今月から夜の利用時間を一時間延ばしました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "平日は午後八時まで開いていますが、週末は午後六時に閉まります。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "二階には予約すればグループでも使える学習室があります。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ただし、学習室には飲み物を持ち込めません。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "図書館の新しい利用案内で、変更された点は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q14.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q14.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十四です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "地域のごみ出しに関する話で、話し手が住民に求めていることは何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "最近、決められた日と違う日にごみを出す人が増えています。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "電池や小さな電気製品は、普通のごみと一緒に出すことができません。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "正しく分けて出すことは、回収する人の安全にもつながります。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "一人一人が地域のルールを確認し、守るようにしてください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "地域のごみ出しに関する話で、話し手が住民に求めていることは何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q15.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q15.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十五です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "男性の職場で導入された新しい会議方法について、正しい説明はどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "私の会社では、今年から仕事の進め方を見直しています。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会議を短くし、必要な資料は前の日までに共有することにしました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "最初は不便だという人もいましたが、会議で話す内容が明確になり、残業も少し減りました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "これからも社員の意見を聞きながら、働きやすい方法を考えていきたいと思います。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "男性の職場で導入された新しい会議方法について、正しい説明はどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q16.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q16.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十六です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "書店で本を買いました。プレゼント用なので、店員に包んでもらいたいです。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。プレゼントを送っていただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。プレゼントを選んでいただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。プレゼント用に包んでいただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q17.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q17.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十七です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "同僚に歓迎会に誘われました。喜んで参加すると伝えるには、何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。すみません、その日は参加できそうにありません。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。歓迎会は何時に始まりますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。ありがとうございます。ぜひ参加させてください。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q18.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q18.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十八です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "駅で乗り換え方法が分からず、駅員に行き方を尋ねます。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。すみません、三番線へはどう行けばよろしいでしょうか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。すみません、三番線へ行っていただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。すみません、三番線に着いたら連絡していただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q19.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q19.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十九です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "友人が試験に合格したと聞き、お祝いの言葉を伝えます。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。試験に合格できるように、頑張ってください。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。合格おめでとう。よく頑張ったね。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。結果が分かったら、教えてください。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q20.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q20.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "同僚から、明日の会議資料を忘れずに持参するよう頼まれました。どう返事をしますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。資料はもう受け取りました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。会議は来週の予定です。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。はい、必ず持ってきます。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q21.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q21.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十一です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "道に迷った人から駅への行き方を尋ねられました。どのように案内しますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。すみません、私も初めて来たので分かりません。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。この道をまっすぐ行って、二つ目の信号を右に曲がってください。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。駅前で友達と待ち合わせをしています。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q22.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q22.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十二です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "同僚から最近の残業について心配されました。どう答えますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。はい、少し忙しいですが大丈夫です。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。仕事の場所は駅の近くです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。残業の予定は来月に変わりました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q23.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q23.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十三です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "カフェで、隣の人からこの席が空いているか尋ねられました。どう返事をしますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。この席は窓の近くです。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。今日はとても混んでいますね。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。はい、どうぞ。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q24.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q24.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十四です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "会議室で、相手から窓を開けてもよいか尋ねられました。どう答えますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。今日は暑くなるそうです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。ええ、どうぞ。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。窓の外に公園があります。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q25.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q25.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十五です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "仕事を手伝った相手からお礼を言われました。どのように返事をしますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。こちらこそ、また何かあれば言ってください。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。大変でしたね。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。来週の会議は火曜日です。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q26.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q26.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十六です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "同僚から今日中に書類を確認してほしいと頼まれました。どう答えますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。明日は休みを取る予定です。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。この書類は昨日届きました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。はい、午後までに確認します。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q27.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q27.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十七です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "電車が事故で遅れていると聞きました。相手にどのように返事をしますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。私は自転車で通勤しています。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。そうですか。少し早めに出たほうがよさそうですね。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。では、次の駅で降ります。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set3-q28.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-3.json",
+      "output": "audio/jlpt/n3/set3-q28.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十八です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "友人から今週末の予定を尋ねられました。どのように答えますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。日曜日に友達と映画を見るつもりです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。週末は天気がよさそうですね。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。昨日映画を見ました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q01.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q01.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "ホテルのフロントで、女の人と係の人が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "予約した部屋ですが、禁煙の部屋に変更できますか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "確認しますので、お名前と予約番号を教えてください。",
+          "speaker": "係員",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "予約番号はメールに届いています。少し待ってください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ありがとうございます。空室を確認いたします。",
+          "speaker": "係員",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ホテルのフロントで、女の人と係の人が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q02.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q02.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "学校で、学生と先生が話しています。学生はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "レポートのテーマを変えたいのですが。",
+          "speaker": "学生",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "もう資料を集め始めましたか。",
+          "speaker": "先生",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。でも、最初のテーマでは十分な資料が見つかりませんでした。",
+          "speaker": "学生",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "では、別のテーマをいくつか考えて、明日相談してください。",
+          "speaker": "先生",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "学校で、学生と先生が話しています。学生はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q03.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q03.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "駅前で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "待ち合わせの店が見つからないんです。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "地図の住所をもう一度確認しましたか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "住所は合っていますが、入口が裏側にあるのかもしれません。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "店に電話して場所を聞いてみたらどうですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "駅前で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q04.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q04.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題四です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "会社で、二人が出張の準備について話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "来週の出張ですが、ホテルの予約は済みましたか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。交通の切符だけまだ取っていません。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "早い時間の列車は席が少なくなっているそうです。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "分かりました。今日中に空席を調べて予約します。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会社で、二人が出張の準備について話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q05.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q05.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題五です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "病院で、患者と受付の人が話しています。患者はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "予約した時間より早く着いたのですが、診察してもらえますか。",
+          "speaker": "患者",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "担当の医師に確認しますので、診察券を見せてください。",
+          "speaker": "受付",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい、こちらです。",
+          "speaker": "患者",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ありがとうございます。少しお待ちください。",
+          "speaker": "受付",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "病院で、患者と受付の人が話しています。患者はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q06.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q06.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題六です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "友人同士が引っ越しについて話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "来月引っ越すことになりました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "新しい部屋はもう決まりましたか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "部屋は決まりましたが、引っ越し会社はまだです。まず何社かに料金を聞いてみます。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "そのほうがいいですね。サービスの内容も比べて決めてください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "友人同士が引っ越しについて話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q07.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q07.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題七です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "二人が地域のイベントについて話しています。イベントは何時に始まりますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "祭りは午後一時からでしたよね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "今年は準備のため、三十分遅くなったそうです。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "では、一時半からですね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。受付は一時から始まるそうです。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "二人が地域のイベントについて話しています。イベントは何時に始まりますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q08.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q08.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題八です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "男の人と女の人が旅行の荷物について話しています。女の人は何を持っていくことにしましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "雨が降るかもしれないので、傘を持っていきますか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "折りたたみ傘は小さくて便利ですね。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "でも、天気予報では午後から晴れるそうです。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "それなら、傘は持たずに薄い上着だけにします。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "男の人と女の人が旅行の荷物について話しています。女の人は何を持っていくことにしましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q09.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q09.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題九です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "会社で、二人が新しい仕事の担当について話しています。田中さんは何を担当しますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "新しいプロジェクトの担当は決まりましたか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "田中さんは資料の整理を担当することになりました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "発表は誰がするんですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "発表は佐藤さんで、私は全体の進行を確認します。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会社で、二人が新しい仕事の担当について話しています。田中さんは何を担当しますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q10.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q10.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "店で、客と店員が話しています。客はなぜ商品を交換したいのですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "昨日買った靴ですが、右のほうが少しきついんです。",
+          "speaker": "客",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "サイズを交換いたしましょうか。",
+          "speaker": "店員",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。同じ色で一つ大きいサイズがあればお願いします。",
+          "speaker": "客",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "在庫を確認してまいります。",
+          "speaker": "店員",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "店で、客と店員が話しています。客はなぜ商品を交換したいのですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q11.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q11.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "友人同士が週末の予定について話しています。二人はどこで会うことにしましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "駅の前で会いますか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "駅前は人が多いので、図書館の入口はどうですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "図書館なら分かりやすいですね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "では、午後二時に入口で会いましょう。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "友人同士が週末の予定について話しています。二人はどこで会うことにしましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q12.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q12.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "女の人が仕事の研修について話しています。研修に参加する人は何をする必要がありますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "来月の研修は、仕事のあとに行います。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "参加する人は、今週中に申し込みフォームを送ってください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "当日は資料をこちらで用意しますが、筆記用具は持参してください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "場所は本社の二階です。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "女の人が仕事の研修について話しています。研修に参加する人は何をする必要がありますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q13.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q13.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "男の人が地域の自然を守る活動について話しています。話の中心は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "この川では、毎年春に地域の人が集まって清掃活動をしています。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "川の周りにごみが増えると、魚や鳥が住みにくくなります。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "今年は子どもたちも参加し、ごみの分別方法を学ぶ時間を作りました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "自然を守るために、これからも多くの人に参加してほしいと思います。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "男の人が地域の自然を守る活動について話しています。話の中心は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q14.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q14.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十四です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "女の人が図書館の利用について説明しています。正しいものはどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "図書館の本は一度に五冊まで借りられます。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "貸し出し期間は二週間で、延長したい場合は返却日前に手続きしてください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "予約した本は、準備ができるとメールで知らせます。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "雑誌の最新号は館内で読んでください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "女の人が図書館の利用について説明しています。正しいものはどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q15.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q15.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十五です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "男性が新しい働き方について話しています。今後も続けたいと考えていることは何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "私たちの部署では、週に一度、仕事の進み具合を共有する時間を設けました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "困っていることを早めに相談できるようになり、作業の遅れにも気づきやすくなりました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会議の回数は増えましたが、一回の時間は短くなりました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "この方法を続けて、部署全体で協力しやすい環境にしたいと思います。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "男性が新しい働き方について話しています。今後も続けたいと考えていることは何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q16.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q16.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十六です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "同僚から打ち合わせの日程を確認されました。火曜日の午後で問題ないと伝えます。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。火曜日の午後に変更していただけませんか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。火曜日の午後までに確認してください。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。火曜日の午後で問題ありません。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q17.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q17.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十七です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "同僚が体調を崩して休むと聞きました。無理をしないように伝えます。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。どうぞ無理なさらず、ゆっくり休んでください。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。早く来てください。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。私の仕事を全部してください。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q18.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q18.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十八です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "予約した時間に遅れそうです。店に到着が遅れることを連絡します。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。予約を取り消してください。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。申し訳ありません。到着が十五分ほど遅れそうです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。明日は何時に開いていますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q19.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q19.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十九です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "会議中に聞き取れなかった内容を、もう一度説明してほしいと頼みます。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。私が説明してあげましょうか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。説明はもう必要ありません。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。恐れ入りますが、もう一度ご説明いただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q20.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q20.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "会議の開始を三十分遅らせてもらえませんか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。会議の開始を三十分遅らせます。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。会議室は三階にあります。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。昨日は休みでした。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q21.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q21.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十一です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "この荷物、少し持っていただけますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。荷物は昨日届きました。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。駅まで歩きました。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。ええ、こちらを持ちますよ。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q22.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q22.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十二です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "この近くに郵便局はありますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。郵便局は昨日休みでした。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。あの交差点を左に曲がると、右側にあります。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。手紙はまだ書いていません。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q23.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q23.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十三です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "明日の発表、準備は進んでいますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。はい、資料はほぼできました。あとは内容を確認します。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。明日は雨が降るそうです。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。発表会場は駅の近くです。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q24.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q24.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十四です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "この資料、あとで返してもらえますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。資料はとても重いです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。会議は午後からです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。はい、読み終わったらお返しします。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q25.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q25.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十五です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "今日は手伝ってくれて助かりました。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。今日は駅まで行きました。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。どういたしまして。またいつでも声をかけてください。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。手伝いは来週の予定です。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q26.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q26.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十六です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "この機械の使い方がよく分からないんですが。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。必要でしたら、使い方をご説明します。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。機械は昨日買いました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。説明書は青い色です。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q27.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q27.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十七です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "電車が遅れているので、先に会場へ行っていてください。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。会場は来月完成します。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。電車はいつも空いています。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。分かりました。先に行って待っています。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set4-q28.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-4.json",
+      "output": "audio/jlpt/n3/set4-q28.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十八です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "来週の土曜日、一緒に美術館へ行きませんか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。美術館は昨日閉まりました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。いいですね。ぜひ一緒に行きましょう。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。土曜日は何曜日ですか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q01.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q01.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "市民センターの窓口で、女の人と係の人が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "利用カードを更新したいのですが。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "本人確認が必要なので、身分証明書を見せてください。",
+          "speaker": "係員",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。運転免許証で大丈夫ですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。こちらで確認しますので、お出しください。",
+          "speaker": "係員",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "市民センターの窓口で、女の人と係の人が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q02.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q02.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "駅の窓口で、男の人と係の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "明日の朝の切符を午後の列車に変更したいのですが。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "変更できるか確認しますので、切符を見せてください。",
+          "speaker": "係員",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。午後三時ごろの列車がいいのですが。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "分かりました。空席を調べますので、少しお待ちください。",
+          "speaker": "係員",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "駅の窓口で、男の人と係の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q03.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q03.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "店で、女の人と店員が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "友達への贈り物を宅配便で送りたいのですが。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "こちらの用紙に、送り先の住所とお名前を書いてください。",
+          "speaker": "店員",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "分かりました。品物はこの箱に入っています。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ありがとうございます。記入が終わりましたら、こちらへお持ちください。",
+          "speaker": "店員",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "店で、女の人と店員が話しています。女の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q04.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q04.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題四です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "会社で、二人が印刷機について話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "印刷機に紙を入れても、すぐ止まってしまうんです。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "画面に何か表示されていますか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "紙が中に残っているという表示が出ています。担当の人に連絡します。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "そのほうがいいですね。無理に引っ張らないでください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会社で、二人が印刷機について話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q05.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q05.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題五です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "先生に写真講座の申し込み方法を聞いた学生は、このあと何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "来月の写真講座に参加したいのですが、どうすればいいですか。",
+          "speaker": "学生",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "水曜日までに学校のウェブサイトから申し込んでください。",
+          "speaker": "先生",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "参加費はいつ払えばいいですか。",
+          "speaker": "学生",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "参加が決まった人には、来週メールで連絡します。そのあとで払ってください。",
+          "speaker": "先生",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "先生に写真講座の申し込み方法を聞いた学生は、このあと何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q06.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q06.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題六です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "図書館の前で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "借りていた本を返したいのですが、今日は閉館時間に間に合いそうにありません。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "返却ポストを使えば、閉館後でも返せますよ。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ああ、入口の横にある箱ですね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。閉館後も使えますから、本をそこに入れてください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "図書館の前で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q07.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q07.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題七です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "二人が音楽会について話しています。音楽会は何時に始まりますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "音楽会は午後六時からでしたよね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "いいえ、開演は六時半に変わったそうです。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "では、入口は何時に開きますか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "入口は六時に開くそうです。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "二人が音楽会について話しています。音楽会は何時に始まりますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q08.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q08.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題八です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "店で、客が店員にかばんを見せてもらっています。客が最後に選んだ色は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "こちらのかばんは、赤と青と黒があります。",
+          "speaker": "店員",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "赤もきれいですが、仕事にも使いたいので黒がいいですね。",
+          "speaker": "客",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "黒は少し大きいですが、書類も入ります。",
+          "speaker": "店員",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "それなら、この黒いかばんにします。",
+          "speaker": "客",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "店で、客が店員にかばんを見せてもらっています。客が最後に選んだ色は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q09.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q09.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題九です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "バス停で、男の人と女の人が話しています。バスは予定より何分遅れて来ましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "バスは三時十分に来る予定でしたよね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "そうです。でも、道路が混んでいて三時二十分に来ました。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "十分遅れたんですね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。次のバスは予定どおり来るといいですね。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "バス停で、男の人と女の人が話しています。バスは予定より何分遅れて来ましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q10.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q10.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "会社で、女の人と男の人が話しています。男の人はなぜ早く帰りますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "今日はいつもより早く帰るんですね。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。夕方、家族と病院へ行く約束があるんです。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "ご家族の具合が悪いんですか。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "いいえ、定期的な検査なので心配ありません。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会社で、女の人と男の人が話しています。男の人はなぜ早く帰りますか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q11.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q11.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "会社で、二人が会議について話しています。会議室はどこに変わりましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "明日の会議は二階の部屋でしたよね。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。でも、人数が増えたので四階の大きい部屋に変更されました。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "開始時間は変わりませんか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "午後一時のままです。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "会社で、二人が会議について話しています。会議室はどこに変わりましたか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q12.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q12.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "店で、客が店員に新しい持ち物について話しています。女の人が買ったものは何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "新しい時計を買ったんですか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "時計ではなくて、料理に使う小さな計量器を買いました。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "計量器ですか。前から欲しかったんですか。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "はい。お菓子を作るときに、材料を正確に量りたいんです。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "店で、客が店員に新しい持ち物について話しています。女の人が買ったものは何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q13.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q13.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十三です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "女の人が地域の博物館について説明しています。正しいものはどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "この博物館は、昔の町の暮らしを紹介するために作られました。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "一階には昔の道具が展示され、二階では当時の写真を見ることができます。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "毎月第一土曜日には、学芸員が展示品について説明する時間があります。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "その時間に参加したい人は、受付で名前を書いてください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "女の人が地域の博物館について説明しています。正しいものはどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q14.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q14.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十四です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "男の人が会社の休憩時間について話しています。話の中心は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "私の会社では、午後の仕事の前に短い休憩を取るようになりました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "以前は昼休みのあと、長い時間続けて作業をしていました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "今は十五分ほど休んでから仕事に戻るので、午後も集中しやすくなりました。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "短い休憩ですが、仕事を続けるうえで役に立っていると思います。",
+          "speaker": "男性",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "男の人が会社の休憩時間について話しています。話の中心は何ですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q15.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q15.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十五です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1000
+        },
+        {
+          "text": "女の人が地元の農産物を使った料理について話しています。話の内容に合うものはどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 850
+        },
+        {
+          "text": "この料理教室では、地元で作られた野菜を使っています。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "季節によって使う野菜が変わるので、毎回違う料理を学べます。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "材料は教室で用意しますが、エプロンは自分で持ってきてください。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "作った料理は、最後に参加者みんなで食べます。",
+          "speaker": "女性",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 560
+        },
+        {
+          "text": "女の人が地元の農産物を使った料理について話しています。話の内容に合うものはどれですか。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 1200
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q16.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q16.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十六です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "上司から仕事を手伝ってほしいと言われましたが、別の予定があります。丁寧に断ります。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。申し訳ありません。その時間は別の予定が入っています。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。はい、今すぐ全部終わらせます。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。その仕事は昨日終わりました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q17.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q17.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十七です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "友達が引っ越しを手伝ってくれました。感謝の気持ちを伝えます。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。荷物はまだ届いていません。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。手伝ってくれて、本当にありがとう。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。今日は何時に帰りますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q18.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q18.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十八です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "レストランで友人と食事をしました。会計を別々にしたいと店員に伝えます。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。お会計を一緒にしていただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。お会計はもう終わりましたか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。お会計を別々にしていただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q19.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q19.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題十九です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "同僚から仕事を効率よく進める方法を教えてもらいました。その方法を試すと伝えます。何と言いますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。その方法を試してみます。ありがとうございます。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。その方法を試していただけますか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。その方法はもう使わないでください。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q20.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q20.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "この資料、明日までに確認していただけますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。はい、今日中に確認します。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。資料は駅で買いました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。明日は日曜日です。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q21.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q21.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十一です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "郵便局へ行くなら、この手紙も出してもらえませんか。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。郵便局は午後五時までです。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。手紙はまだ読んでいません。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。ええ、一緒に出しておきます。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q22.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q22.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十二です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "この部屋、少し寒くないですか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。部屋は二階にあります。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。そうですね。暖房をつけましょうか。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。昨日はとても暑かったです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q23.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q23.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十三です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "週末の発表会、何時に始まるか知っていますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。午後二時からだと聞いています。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。発表会はとても楽しかったです。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。会場は駅の近くです。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q24.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q24.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十四です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "すみません、この席は予約されていますか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。予約は昨日しました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。席はとても広いです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。いいえ、空いていますよ。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q25.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q25.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十五です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "最近、運動を始めたんです。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。運動会は来月です。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。そうなんですね。どんな運動ですか。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。私は昨日、映画を見ました。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q26.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q26.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十六です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "この箱、こちらに運んでもいいですか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。はい、そちらにお願いします。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。箱は昨日届きました。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。こちらの道は広いです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q27.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q27.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十七です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "明日は朝早いので、今日は先に帰ります。",
+          "speaker": "prompt",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。朝ご飯は食べましたか。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。明日の会議は午後です。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。分かりました。気をつけて帰ってください。",
+          "speaker": "response",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    },
+    {
+      "id": "jlpt-listening:audio/jlpt/n3/set5-q28.mp3",
+      "category": "jlpt-listening",
+      "source": "data/jlpt-sets/n3-set-5.json",
+      "output": "audio/jlpt/n3/set5-q28.mp3",
+      "text": null,
+      "segments": [
+        {
+          "text": "問題二十八です。質問を聞いて、答えを一つ選んでください。",
+          "speaker": "narrator",
+          "voice_role": "narrator",
+          "voice_role_source": "jlpt-narrator-fixed",
+          "pause_after_ms": 900
+        },
+        {
+          "text": "次の休みに新しい水族館へ行きませんか。",
+          "speaker": "prompt",
+          "voice_role": "adult_male",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 700
+        },
+        {
+          "text": "一番。水族館は海の近くです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "二番。いいですね。行ってみたいです。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        },
+        {
+          "text": "三番。次の休みは昨日でした。",
+          "speaker": "response",
+          "voice_role": "adult_female",
+          "voice_role_source": "jlpt-character-rotation",
+          "pause_after_ms": 800
+        }
+      ],
+      "speaker": null,
+      "voice_role": "adult_female",
+      "language": "ja"
+    }
+  ]
+}
