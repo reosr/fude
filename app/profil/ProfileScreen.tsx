@@ -228,23 +228,14 @@ export default function ProfileScreen({
   const advanceOni = () => {
     if (fightLevel >= ONI_MAX_LEVEL) return;
     const nextLevel = fightLevel + 1;
-    // Level berikutnya = bab berikutnya; hanya terbuka bila bab itu sudah terbuka.
-    if (nextLevel > unlockedBab) return;
     setOniLevel(nextLevel);
     writeOniLevel(nextLevel);
     setViewLevel(nextLevel);
     setArc(Math.floor((nextLevel - 1) / ONI_ARC_SIZE));
   };
 
-  // Bila level tersimpan melampaui bab yang sudah terbuka, turunkan ke level terjauh yang sah.
-  useEffect(() => {
-    if (run || oniLevel <= unlockedBab) return;
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    setOniLevel(unlockedBab);
-    writeOniLevel(unlockedBab);
-    setViewLevel(unlockedBab);
-    setArc(Math.floor((unlockedBab - 1) / ONI_ARC_SIZE));
-  }, [run, oniLevel, unlockedBab]);
+  // Level disimpan apa adanya; tidak diturunkan ke jumlah bab yang sudah dipelajari.
+  // (Tidak ada penyesuaian otomatis ke unlockedBab.)
 
   const answer = (reading: string) => {
     if (!run || picked !== null || over || !quiz) return;
@@ -388,10 +379,10 @@ export default function ProfileScreen({
   const [viewKanji, viewName] = oniRank(viewLevel);
   const viewDone = viewLevel < oniLevel;
   const viewNow = viewLevel === oniLevel;
-  const viewLocked = viewLevel > unlockedBab;
+  const viewLocked = viewLevel > oniLevel;
   const fightingNow = run && !over;
   const progressLevels = arcLevels.filter((n) => n < oniLevel);
-  const nextLevelUnlocked = fightLevel < unlockedBab;
+  const nextLevelUnlocked = !poolEmpty;
   const maxBab = unlockedBab >= ONI_MAX_LEVEL;
 
   return (
@@ -732,7 +723,7 @@ export default function ProfileScreen({
           })()}
           {arcLevels.map((n) => {
             const p = arcNodePos(n);
-            const locked = n > unlockedBab;
+            const locked = n > oniLevel;
             const state = n < oniLevel ? "is-done" : n === oniLevel ? "is-now" : "";
             const bossNode = n % ONI_ARC_SIZE === 0;
             return (
