@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:06:29+00:00",
+  "updated_at": "2026-12-22T13:17:26+00:00",
   "items": {
     "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
       "fingerprint": "7df99263859a44e998ce815fc041f662e03d6bffcf462d51ea5106c39b44a20a",
@@ -293,6 +293,274 @@
         }
       ],
       "generated_at": "2026-12-22T13:06:29+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q02.mp3": {
+      "fingerprint": "b38139eae231142c6c8d2cb536356ecc3a549f30610896931f6cdf4111822616",
+      "output": "audio/jlpt/n3/set1-q02.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "elderly_male_c",
+        "adult_female": "child_female_b"
+      },
+      "voice_ids": [
+        "child_female_b",
+        "elderly_male_c",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 7.55,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題二です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題2ですまず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 7.19,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 7.55,
+            "output_duration_seconds": 7.55,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 8.62,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "大学の事務室で、男の学生と係の人が話しています。男の学生はこのあとまず何をしますか。",
+          "take": 1,
+          "tts_text": "大学の事務室で、男の学生と係の人が話しています。男の学生はこのあとまず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.964,
+          "verify_tail_ok": true,
+          "verify_heard_text": "大学の事務室で男の学生と係りの人が話しています 男の学生はこの後まず何をしますか",
+          "synthesis_duration_seconds": 8.26,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.62,
+            "output_duration_seconds": 8.62,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 2.36,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "奨学金の申し込みをしたいんですが。",
+          "take": 1,
+          "tts_text": "奨学金の申し込みをしたいんですが。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "小学金の申し込みをしたいんですが",
+          "synthesis_duration_seconds": 2.0,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.36,
+            "output_duration_seconds": 2.36,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 5.58,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "申込書と成績証明書、それから先生の推薦書が必要です。",
+          "take": 1,
+          "tts_text": "申込書と成績証明書、それから先生の推薦書が必要です。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "申込書と成績証明書、それから先生の推薦書が必要です",
+          "synthesis_duration_seconds": 5.22,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.58,
+            "output_duration_seconds": 5.58,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.46,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "推薦書は先週お願いして、今日の夕方いただけることになっています。",
+          "take": 1,
+          "tts_text": "推薦書は先週お願いして、今日の夕方いただけることになっています。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "推薦書は先週お願いして、今日の夕方いただけることになっています。",
+          "synthesis_duration_seconds": 4.1,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.46,
+            "output_duration_seconds": 4.46,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 1.87,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "口座はお持ちですか。",
+          "take": 1,
+          "tts_text": "口座はお持ちですか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "講座はお持ちですか?",
+          "synthesis_duration_seconds": 1.51,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 1.87,
+            "output_duration_seconds": 1.87,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.61,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "はい、あります。申込書も書いてきました。",
+          "take": 1,
+          "tts_text": "はい、あります。申込書も書いてきました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.905,
+          "verify_tail_ok": true,
+          "verify_heard_text": "はい、あります。申し込み書も書いてきました。",
+          "synthesis_duration_seconds": 3.28,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.61,
+            "output_duration_seconds": 3.61,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 12.76,
+          "sample_rate": 24000,
+          "voice_id": "child_female_b",
+          "http_status": 200,
+          "input_text": "あ、証明書がないと受け付けられないんですよ。一階の機械で出せますが、混むと時間がかかるので、先生のところへ行く前に済ませたほうがいいですよ。締め切りは今日の五時ですから。",
+          "take": 1,
+          "tts_text": "あ、証明書がないと受け付けられないんですよ。一階の機械で出せますが、混むと時間がかかるので、先生のところへ行く前に済ませたほうがいいですよ。締め切りは今日の五時ですから。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "あ、証明書がないと受け付けられないんですよ一回の機会で出せますがコムと時間がかかるので先生のところへ行く前に済ませた方がいいですよ締め切りは今日の5時ですから",
+          "synthesis_duration_seconds": 12.4,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 12.76,
+            "output_duration_seconds": 12.76,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 2.72,
+          "sample_rate": 24000,
+          "voice_id": "elderly_male_c",
+          "http_status": 200,
+          "input_text": "わかりました。そうします。",
+          "take": 1,
+          "tts_text": "わかりました。そうします。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "わかりました、そうします",
+          "synthesis_duration_seconds": 2.36,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 2.72,
+            "output_duration_seconds": 2.72,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 8.62,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "大学の事務室で、男の学生と係の人が話しています。男の学生はこのあとまず何をしますか。",
+          "take": 1,
+          "tts_text": "大学の事務室で、男の学生と係の人が話しています。男の学生はこのあとまず何をしますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.964,
+          "verify_tail_ok": true,
+          "verify_heard_text": "大学の事務室で男の学生と係りの人が話しています 男の学生はこの後まず何をしますか",
+          "synthesis_duration_seconds": 8.26,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.62,
+            "output_duration_seconds": 8.62,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T13:17:26+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
