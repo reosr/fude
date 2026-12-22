@@ -1,3 +1,4 @@
+import type { JLPTTranscript } from "@/lib/jlpt-transcripts";
 import { getFudeSyncAccount } from "./supabase/account-guard";
 import { applyCloudData } from "./supabase/events";
 import {
@@ -245,6 +246,7 @@ export type JlptGradeSections = Partial<
       answers: Record<string, number>;
       explanations: Record<string, string>;
       correctOrders: Record<string, number[]>;
+      transcripts?: Record<string, JLPTTranscript>;
     }
   >
 >;

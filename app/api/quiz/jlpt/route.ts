@@ -8,11 +8,17 @@ import {
   MAX_AI_BODY_BYTES,
   readJsonBody,
 } from "@/lib/api-security";
+import { buildListeningTranscripts, type JLPTTranscript } from "@/lib/jlpt-transcripts";
 
 const SECTIONS = ["vocab", "grammar", "reading", "listening"] as const;
 type SectionId = (typeof SECTIONS)[number];
 
 type SetQuestion = {
+  question?: string;
+  dialogue?: { speaker: string; jp: string }[];
+  spokenQuestion?: string;
+  spokenOptions?: string[];
+  [key: string]: unknown;
   options?: unknown[];
   answer?: number;
   explanation?: string;
@@ -87,6 +93,7 @@ export async function POST(request: Request) {
         answers: Record<string, number>;
         explanations: Record<string, string>;
         correctOrders: Record<string, number[]>;
+        transcripts?: Record<string, JLPTTranscript>;
       }
     > = {};
 
@@ -101,6 +108,10 @@ export async function POST(request: Request) {
         answers: {} as Record<string, number>,
         explanations: {} as Record<string, string>,
         correctOrders: {} as Record<string, number[]>,
+        transcripts:
+          level === "N3" && section === "listening"
+            ? buildListeningTranscripts(questions)
+            : undefined,
       };
 
       questions.forEach((question, index) => {

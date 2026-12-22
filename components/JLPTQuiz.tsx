@@ -1413,7 +1413,7 @@ export default function JLPTQuiz({
                   const transcript = gradedSection?.transcripts?.[String(index)];
                   const dialogue = transcript?.dialogue ?? question.dialogue;
                   const spokenOptions = transcript?.spokenOptions ?? question.spokenOptions;
-                  const questionText = question.question || transcript?.question || "";
+                  const questionText = question.question || transcript?.spokenQuestion || transcript?.question || "";
                   const reviewOptions = spokenOptions || question.options;
                   const correctAnswer =
                     gradedSection?.answers?.[String(index)] ?? question.answer;
@@ -1647,8 +1647,23 @@ export default function JLPTQuiz({
     : 0;
   // Semua soal Listening bertimer yang memiliki audio memakai aturan audio ujian,
   // meskipun metadata listeningPart belum tersedia pada set tersebut.
+  const requiresN3ListeningAudio = Boolean(
+    currentLevel === "N3" &&
+    activeSection === "listening" &&
+    currentQ?.listeningPart &&
+    currentQ.listeningPart !== 4
+  );
   const isListeningAudioExamItem = Boolean(
-    isTimedExam && activeSection === "listening" && currentQ?.audioUrl
+    isTimedExam &&
+    activeSection === "listening" &&
+    (currentQ?.audioUrl || requiresN3ListeningAudio)
+  );
+  const isTextBasedN3VerbalPrompt = Boolean(
+    isTimedExam &&
+    currentLevel === "N3" &&
+    activeSection === "listening" &&
+    currentQ?.listeningPart === 4 &&
+    currentQ?.itemType === "verbal"
   );
   // listeningPart tetap mengatur layout/jenis tampilan soal, bukan kunci pemutaran.
   const isListeningExamItem = Boolean(
@@ -2174,6 +2189,12 @@ export default function JLPTQuiz({
               </div>
             )}
 
+            {requiresN3ListeningAudio && !currentQ.audioUrl && (
+              <div role="status" className="mb-5 rounded-xl border border-amber-500/30 bg-amber-500/5 p-3 text-sm text-amber-200">
+                Audio untuk soal ini belum tersedia. Soal belum bisa dikerjakan sampai audio dibuat.
+              </div>
+            )}
+
             {isActiveBlockExpired && (
               <div className="mb-5 rounded-xl border border-red-500/30 bg-red-500/5 p-3 text-sm text-red-200">
                 Waktu sesi ini sudah habis dan jawaban pada sesi ini dikunci. {nextTimedSectionAfterExpiry
@@ -2193,10 +2214,10 @@ export default function JLPTQuiz({
               </div>
             )}
 
-            {!isListeningExamItem && (
+            {(!isListeningExamItem || isTextBasedN3VerbalPrompt) && (
               <div className="mb-5 rounded-2xl border border-[rgb(var(--fp-gold)/0.14)] bg-[rgb(var(--fp-bg)/0.4)] px-4 py-5 sm:py-6">
                 <p className="mb-2 text-center text-[10px] font-bold uppercase tracking-[0.22em] text-[rgb(var(--fp-muted))]">
-                  Pertanyaan
+                  {isTextBasedN3VerbalPrompt ? "Situasi" : "Pertanyaan"}
                 </p>
                 <JapaneseReading showKana={false} showRomaji={false} allowIndexFallback={showReadingHint}
                   html={currentQ.question}

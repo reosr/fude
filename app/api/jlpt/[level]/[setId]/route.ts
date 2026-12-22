@@ -81,11 +81,13 @@ export async function GET(
       setData.sections = cleanSections;
     }
 
+    const cacheControl =
+      normalizedLevel === "N3"
+        ? "private, no-store"
+        : "public, max-age=60, s-maxage=3600, stale-while-revalidate=86400";
+
     return NextResponse.json(setData, {
-      headers: {
-        "Cache-Control":
-          "public, max-age=60, s-maxage=3600, stale-while-revalidate=86400",
-      },
+      headers: { "Cache-Control": cacheControl },
     });
   } catch (error) {
     const errorCode =
