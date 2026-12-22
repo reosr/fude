@@ -34,7 +34,14 @@ export default function LayarKarakter(p: {
 
   return (
     <div className="lk" style={{ "--rank": p.color } as CSSProperties}>
-      <section className="lk-screen">
+      <section className="lk-screen"
+        onPointerMove={(e) => {
+          if (e.pointerType !== "mouse") return;
+          const el = e.currentTarget, r = el.getBoundingClientRect();
+          el.style.setProperty("--x", `${(e.clientX - r.left) / r.width - 0.5}`);
+          el.style.setProperty("--y", `${(e.clientY - r.top) / r.height - 0.5}`);
+        }}
+        onPointerLeave={(e) => { e.currentTarget.style.setProperty("--x", "0"); e.currentTarget.style.setProperty("--y", "0"); }}>
         <span aria-hidden="true" className="lk-bigkanji font-mincho">{p.kanji}</span>
         <div aria-hidden="true" className="lk-rays" />
         {Array.from({ length: 24 }, (_, i) => (
@@ -46,6 +53,7 @@ export default function LayarKarakter(p: {
         <div className="lk-hero">
           <div className="lk-avatar">
             <div aria-hidden="true" className="lk-sigil" />
+            <i key={pick} aria-hidden="true" className="lk-burst" style={{ "--tone": now.tone } as CSSProperties} />
             {p.children}
           </div>
           <h2 className="lk-name">{p.name}</h2>
