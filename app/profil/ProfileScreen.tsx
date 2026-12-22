@@ -1,12 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { awardXpOnce, VOCAB_PRACTICE_XP, type LevelInfo } from "@/lib/gamification";
-import vocabIndex from "@/data/vocab-index.json";
-import babIndex from "@/data/bab-index.json";
 import "./profil-screen.css";
 const Aura = dynamic(() => import("./Aura"), { ssr: false });
 const OniBattleFx = dynamic(() => import("@/components/OniBattleFx"), { ssr: false });
@@ -14,6 +12,7 @@ const OniBattleFx = dynamic(() => import("@/components/OniBattleFx"), { ssr: fal
 type Skill = { kanji: string; short: string; label: string; desc: string; value: number; max: number };
 
 type BabVocabJson = { bab: number; vocab?: { kanji?: string; kana?: string }[] };
+type BabIndexEntry = { bab: number; title?: string };
 type VocabWord = { key: string; kanji: string; kana: string; bab: number };
 type DuelQuestion = { options: VocabWord[]; answer: VocabWord };
 
@@ -53,8 +52,8 @@ const shuffle = <T,>(list: T[]): T[] => {
 };
 
 // Ambil soal dari kosakata bab yang sudah terbuka, tanpa mengulang yang sudah benar.
-const makeQuestion = (answered: Set<string>, unlockedBab: number): DuelQuestion | null => {
-  const unlocked = VOCAB_WORDS.filter((w) => w.bab <= unlockedBab);
+const makeQuestion = (answered: Set<string>, unlockedBab: number, words: VocabWord[]): DuelQuestion | null => {
+  const unlocked = words.filter((w) => w.bab <= unlockedBab);
   const fresh = unlocked.filter((w) => !answered.has(w.key));
   if (fresh.length === 0) return null;
   const answer = fresh[Math.floor(Math.random() * fresh.length)];
@@ -66,7 +65,7 @@ const makeQuestion = (answered: Set<string>, unlockedBab: number): DuelQuestion 
     pool.push(w);
   }
   if (pool.length < 3) {
-    for (const w of VOCAB_WORDS) {
+    for (const w of words) {
       if (seenKana.has(w.kana)) continue;
       seenKana.add(w.kana);
       pool.push(w);
