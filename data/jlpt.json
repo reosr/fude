@@ -25147,7 +25147,7 @@
               "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「しょうかい」を漢字で書くと、どれですか。",
+              "question": "新しい先生をクラスのみんなに「しょうかい」しました。「しょうかい」を漢字で書くと、どれですか。",
               "options": [
                 "商会",
                 "消化",
@@ -25315,7 +25315,7 @@
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "事故のあと、駅の周辺では電車が止まり、多くの人に（　）が起きました。",
+              "question": "事故のあと、駅の周辺では電車が止まり、多くの人が（　）しました。",
               "options": [
                 "経験",
                 "期待",
@@ -25421,7 +25421,7 @@
                 "発表"
               ],
               "answer": 2,
-              "explanation": "サービスを使う人の情報を先に申し込むことを「登録」と言います。",
+              "explanation": "サービスを利用する前に、利用者の情報や必要事項を登録しておくことを「事前の登録」と言います。",
               "itemType": "contextually-defined-expressions",
               "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
@@ -27128,7 +27128,7 @@
               "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「きょうりょく」の正しい書き方はどれですか。",
+              "question": "地域の人たちが「きょうりょく」して、祭りの準備を進めました。「きょうりょく」を漢字で書くと、どれですか。",
               "options": [
                 "強力",
                 "教力",
@@ -27142,7 +27142,7 @@
               "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「しゅうかん」の正しい書き方はどれですか。",
+              "question": "毎朝歩くことを「しゅうかん」にしています。「しゅうかん」を漢字で書くと、どれですか。",
               "options": [
                 "週間",
                 "習慣",
@@ -29053,7 +29053,7 @@
               "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「たいしょう」の正しい書き方はどれですか。",
+              "question": "この制度の「たいしょう」は高校生です。「たいしょう」を漢字で書くと、どれですか。",
               "options": [
                 "対象",
                 "対照",
@@ -29095,7 +29095,7 @@
               "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「じゅうよう」の正しい書き方はどれですか。",
+              "question": "この仕事で最も「じゅうよう」なのは、安全を守ることです。「じゅうよう」を漢字で書くと、どれですか。",
               "options": [
                 "重用",
                 "重要",
@@ -29151,7 +29151,7 @@
               "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「さいご」の正しい書き方はどれですか。",
+              "question": "会議の「さいご」に、質問を受け付けます。「さいご」を漢字で書くと、どれですか。",
               "options": [
                 "最期",
                 "最後",
