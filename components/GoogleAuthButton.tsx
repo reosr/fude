@@ -241,6 +241,24 @@ const AUTH_MODAL_CSS = `
   border-radius: 8px; background: rgb(var(--fp-card-deep)); color: rgb(var(--fp-gold-bright));
   font-family: ui-serif, Georgia, serif; font-size: 14px; line-height: 1;
 }
+.tg-chip { display: block; width: 138px; transform-origin: 12% 0; cursor: pointer; }
+.tg-chip svg { display: block; width: 100%; overflow: visible; }
+.tg-chip:hover, .tg-chip:focus-visible { animation: tg-swing .8s ease-in-out; }
+.tg-chip:active .tg-stamp { transform: translateY(3px); }
+@keyframes tg-swing { 25% { rotate: 5deg; } 60% { rotate: -3deg; } }
+.tg-gate { position: relative; height: 210px; margin-bottom: 14px; overflow: hidden; border-radius: 18px; background: radial-gradient(circle at 50% 40%, #6e2a22, #17100c 75%); perspective: 800px; }
+.tg-door { position: absolute; top: 0; bottom: 0; z-index: 2; width: 50%; display: grid; place-items: center; font-size: 64px; color: #d9b06c; background: repeating-linear-gradient(90deg, #3b2414 0 22px, #2b1a0e 22px 24px); pointer-events: none; animation: tg-open 1s .25s cubic-bezier(.7,0,.2,1) forwards; }
+.tg-door--l { left: 0; --to: -101%; }
+.tg-door--r { right: 0; --to: 101%; }
+@keyframes tg-open { to { translate: var(--to) 0; } }
+.tg-board { position: absolute; inset: 18px 0; width: 130px; margin: auto; transform-style: preserve-3d; transition: transform .6s; cursor: pointer; }
+.tg-board.is-flipped { transform: rotateY(180deg); }
+.tg-face { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; padding: 10px; border: 3px solid #6b4423; border-radius: 22px 22px 8px 8px; background: #c99a5b; color: #2a1a0e; backface-visibility: hidden; }
+.tg-face--back { transform: rotateY(180deg); }
+.tg-face strong { font-size: 18px; max-width: 100%; overflow: hidden; }
+.tg-face b { font-size: 11px; }
+.tg-face i { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 8px; background: #b3342b; color: #fbe9c8; font-style: normal; font-size: 26px; rotate: -7deg; }
+@media (prefers-reduced-motion: reduce) { .tg-door { display: none; } .tg-board { transition: none; } .tg-chip:hover { animation: none; } }
 @media (prefers-reduced-motion: reduce) {
   .ga3-back, .ga3-panel, .ga3-rise, .ga3-crest__ring, .ga3-dot { animation: none; }
   .ga3-close, .ga3-cta, .ga3-cta__arrow, .ga3-out, .ga3-inline, .ga3-alt { transition: none; }
@@ -267,6 +285,7 @@ export default function GoogleAuthButton({
   const [modalOpen, setModalOpen] = useState(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
+  const [flipped, setFlipped] = useState(false);
 
   const popupWatcherRef = useRef<number | null>(null);
   const loginCompletionStartedRef = useRef(false);
@@ -658,36 +677,18 @@ export default function GoogleAuthButton({
               setModalOpen(true);
             }}
             aria-label={user ? "Kelola akun Fude" : "Masuk atau daftar akun Fude"}
-            className={`prof-acc__btn${user ? "" : " prof-acc__btn--guest"}`}
+            className="tg-chip"
           >
-            {user ? (
-              <>
-                <span className="prof-acc__avatar">
-                  {avatarSrc ? <img src={avatarSrc} alt="" /> : userInitial}
-                </span>
-                <span className="prof-acc__text">
-                  <span className="prof-acc__name">{userName}</span>
-                  <span className="prof-acc__meta">
-                    <span className="prof-acc__dot" />
-                    Tersambung
-                  </span>
-                </span>
-                <ChevronDown size={14} className="prof-acc__chev" />
-              </>
-            ) : (
-              <>
-                <span aria-hidden="true" className="prof-acc__seal font-mincho">
-                  入
-                </span>
-                <span className="prof-acc__text">
-                  <span className="prof-acc__name">Masuk</span>
-                  <span className="prof-acc__meta">Akun Fude</span>
-                </span>
-                <span aria-hidden="true" className="prof-acc__arrow">
-                  →
-                </span>
-              </>
-            )}
+            <svg viewBox="0 0 150 56" aria-hidden="true">
+              <path d="M16 6H134L146 18V50H4V18Z" fill="#c99a5b" stroke="#6b4423" strokeWidth="3" />
+              <path d="M10 30Q60 26 140 32M12 42Q80 46 138 40" fill="none" stroke="#6b4423" opacity=".3" />
+              <circle cx="18" cy="20" r="4" fill="#2a1a0e" />
+              <path d="M18 20Q4 8 12 0" fill="none" stroke="#b3342b" strokeWidth="3" />
+              <rect className="tg-stamp" x="108" y="18" width="28" height="28" rx="4" fill="#b3342b" />
+              <text x="122" y="38" textAnchor="middle" fontSize="17" fill="#fbe9c8">{user ? "旅" : "入"}</text>
+              <text x="32" y="33" fontSize="17" fontWeight="900" fill="#2a1a0e">{user ? userName.split(" ")[0].slice(0, 7) : "Masuk"}</text>
+              <text x="32" y="46" fontSize="9" fill="#4a2f18">{user ? "Tersambung" : "通行手形"}</text>
+            </svg>
           </button>
 
           {notice && (
@@ -930,38 +931,36 @@ export default function GoogleAuthButton({
               </button>
 
               <header className="ga3-head">
-                <div aria-hidden="true" className="ga3-crest">
-                  <span className="ga3-crest__ring" />
-                  <span className="ga3-crest__core">
-                    <img
-                      src={avatarSrc || "/images/default-profile.webp"}
-                      alt=""
-                      draggable={false}
-                      className="ga3-crest__photo"
-                    />
-                  </span>
-                  <span className="ga3-crest__seal">
-                    {user ? "旅" : "入"}
-                  </span>
+                <div className="tg-gate">
+                  <span aria-hidden="true" className="tg-door tg-door--l">関</span>
+                  <span aria-hidden="true" className="tg-door tg-door--r">所</span>
+                  <button
+                    type="button"
+                    className={flipped ? "tg-board is-flipped" : "tg-board"}
+                    onClick={() => setFlipped(!flipped)}
+                    aria-pressed={flipped}
+                  >
+                    <span className="tg-face" aria-hidden={flipped}>
+                      <small>通行手形</small>
+                      <strong>{user ? userName.split(" ")[0] : "Pengembara"}</strong>
+                      <i>{user ? "旅" : "仮"}</i>
+                      <small>Ketuk untuk balik</small>
+                    </span>
+                    <span className="tg-face tg-face--back" aria-hidden={!flipped}>
+                      <small>Yang ikut tersimpan</small>
+                      <b>Progres bab dan JLPT</b>
+                      <b>Token dan bingkai</b>
+                      <b>Foto profil</b>
+                    </span>
+                  </button>
                 </div>
-                <p className="ga3-kicker">
-                  {user ? "FUDE ID • 旅人の帳" : "GERBANG FUDE • 旅の入口"}
-                </p>
                 <h2 id="fude-auth-title" className="ga3-title">
-                  {user ? (
-                    <>
-                      Selamat datang, <span>{userName.split(" ")[0]}</span>
-                    </>
-                  ) : (
-                    <>
-                      Mulai <span>Perjalananmu</span>
-                    </>
-                  )}
+                  {user ? "Izin jalanmu aktif" : "Berhenti dulu di pos"}
                 </h2>
                 <p className="ga3-sub">
                   {user
-                    ? "Akunmu tersambung. Semua progres aman di cloud."
-                    : "Satu akun Fude untuk menyimpan bab, token, dan bingkai."}
+                    ? "Akunmu tersambung dan progres tersimpan di cloud."
+                    : "Masuk supaya perjalananmu bisa dilanjutkan di perangkat lain."}
                 </p>
               </header>
 
@@ -1026,22 +1025,6 @@ export default function GoogleAuthButton({
                   </>
                 ) : (
                   <>
-                    <ol
-                      className="ga3-perks ga3-rise"
-                      style={{ "--i": 0 } as CSSProperties}
-                    >
-                      {[
-                        ["一", "Progres bab dan JLPT aman di cloud"],
-                        ["二", "Lanjut belajar dari HP atau laptop lain"],
-                        ["三", "Token, bingkai, dan foto ikut tersimpan"],
-                      ].map(([mark, text]) => (
-                        <li key={mark}>
-                          <em aria-hidden="true">{mark}</em>
-                          <span>{text}</span>
-                        </li>
-                      ))}
-                    </ol>
-
                     {error && (
                       <div role="alert" className="ga3-err">
                         <AlertCircle size={14} className="mt-0.5 shrink-0" />
@@ -1060,10 +1043,10 @@ export default function GoogleAuthButton({
                         <Loader2 size={18} className="animate-spin" />
                       ) : (
                         <span aria-hidden="true" className="ga3-cta__mark">
-                          入
+                          印
                         </span>
                       )}
-                      <span>{busy ? "Menghubungkan..." : "Masuk ke Fude"}</span>
+                      <span>{busy ? "Menghubungkan..." : "Masuk dengan Google"}</span>
                       {!busy && (
                         <span aria-hidden="true" className="ga3-cta__arrow">
                           →
