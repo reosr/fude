@@ -15,8 +15,8 @@
         "answer": 1,
         "explanation": "「印象」は「いんしょう」と読み、人や物事を見聞きしたときに心に残る感じを表します。",
         "itemType": "kanji-reading",
-        "mondai": "問題1",
-        "instruction": "＿＿＿の言葉の読み方として最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「努力」の読み方はどれですか。",
@@ -29,8 +29,8 @@
         "answer": 0,
         "explanation": "「努力」は「どりょく」と読みます。意味と一緒に読み方を覚えましょう。",
         "itemType": "kanji-reading",
-        "mondai": "問題1",
-        "instruction": "＿＿＿の言葉の読み方として最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「状況」の読み方はどれですか。",
@@ -43,8 +43,8 @@
         "answer": 3,
         "explanation": "「状況」は「じょうきょう」と読みます。意味と一緒に読み方を覚えましょう。",
         "itemType": "kanji-reading",
-        "mondai": "問題1",
-        "instruction": "＿＿＿の言葉の読み方として最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「誤解」の読み方はどれですか。",
@@ -57,8 +57,8 @@
         "answer": 2,
         "explanation": "「誤解」は「ごかい」と読みます。意味と一緒に読み方を覚えましょう。",
         "itemType": "kanji-reading",
-        "mondai": "問題1",
-        "instruction": "＿＿＿の言葉の読み方として最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「手続き」の読み方はどれですか。",
@@ -71,8 +71,8 @@
         "answer": 1,
         "explanation": "「手続き」は「てつづき」と読み、何かを行うために必要な決まった処理や順序を表します。",
         "itemType": "kanji-reading",
-        "mondai": "問題1",
-        "instruction": "＿＿＿の言葉の読み方として最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「費用」の読み方はどれですか。",
@@ -85,8 +85,8 @@
         "answer": 0,
         "explanation": "「費用」は「ひよう」と読みます。意味と一緒に読み方を覚えましょう。",
         "itemType": "kanji-reading",
-        "mondai": "問題1",
-        "instruction": "＿＿＿の言葉の読み方として最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「態度」の読み方はどれですか。",
@@ -99,8 +99,8 @@
         "answer": 3,
         "explanation": "「態度」は「たいど」と読みます。意味と一緒に読み方を覚えましょう。",
         "itemType": "kanji-reading",
-        "mondai": "問題1",
-        "instruction": "＿＿＿の言葉の読み方として最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「適切」の読み方はどれですか。",
@@ -113,8 +113,8 @@
         "answer": 2,
         "explanation": "「適切」は「てきせつ」と読みます。意味と一緒に読み方を覚えましょう。",
         "itemType": "kanji-reading",
-        "mondai": "問題1",
-        "instruction": "＿＿＿の言葉の読み方として最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「期限」の読み方はどれですか。",
@@ -127,8 +127,8 @@
         "answer": 1,
         "explanation": "「期限」は「きげん」と読みます。意味と一緒に読み方を覚えましょう。",
         "itemType": "kanji-reading",
-        "mondai": "問題1",
-        "instruction": "＿＿＿の言葉の読み方として最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「許可」の読み方はどれですか。",
@@ -141,8 +141,8 @@
         "answer": 0,
         "explanation": "「許可」は「きょか」と読みます。意味と一緒に読み方を覚えましょう。",
         "itemType": "kanji-reading",
-        "mondai": "問題1",
-        "instruction": "＿＿＿の言葉の読み方として最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「しょうたい」の正しい書き方はどれですか。",
@@ -155,8 +155,8 @@
         "answer": 3,
         "explanation": "正解は「招待」です。人を会や場所に呼ぶことです。",
         "itemType": "orthography",
-        "mondai": "問題2",
-        "instruction": "＿＿＿の言葉の正しい書き方を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「きょうりょく」の正しい書き方はどれですか。",
@@ -169,8 +169,8 @@
         "answer": 2,
         "explanation": "正解は「協力」です。同じ目的のために力を合わせることです。",
         "itemType": "orthography",
-        "mondai": "問題2",
-        "instruction": "＿＿＿の言葉の正しい書き方を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「しゅうかん」の正しい書き方はどれですか。",
@@ -183,8 +183,8 @@
         "answer": 1,
         "explanation": "正解は「習慣」です。いつも繰り返して行う行動ややり方です。",
         "itemType": "orthography",
-        "mondai": "問題2",
-        "instruction": "＿＿＿の言葉の正しい書き方を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「せいこう」の正しい書き方はどれですか。",
@@ -197,8 +197,8 @@
         "answer": 0,
         "explanation": "正解は「成功」です。目標を達成することです。",
         "itemType": "orthography",
-        "mondai": "問題2",
-        "instruction": "＿＿＿の言葉の正しい書き方を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「けっか」の正しい書き方はどれですか。",
@@ -211,8 +211,8 @@
         "answer": 3,
         "explanation": "正解は「結果」です。行動や出来事のあとに生じたものです。",
         "itemType": "orthography",
-        "mondai": "問題2",
-        "instruction": "＿＿＿の言葉の正しい書き方を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「たいせつ」の正しい書き方はどれですか。",
@@ -225,8 +225,8 @@
         "answer": 2,
         "explanation": "正解は「大切」です。重要であることを表します。",
         "itemType": "orthography",
-        "mondai": "問題2",
-        "instruction": "＿＿＿の言葉の正しい書き方を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「ちゅうもく」の正しい書き方はどれですか。",
@@ -239,8 +239,8 @@
         "answer": 1,
         "explanation": "正解は「注目」です。注意して見ることです。",
         "itemType": "orthography",
-        "mondai": "問題2",
-        "instruction": "＿＿＿の言葉の正しい書き方を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「へんこう」の正しい書き方はどれですか。",
@@ -253,8 +253,8 @@
         "answer": 0,
         "explanation": "正解は「変更」です。決まっていた内容を変えることです。",
         "itemType": "orthography",
-        "mondai": "問題2",
-        "instruction": "＿＿＿の言葉の正しい書き方を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「ほうほう」の正しい書き方はどれですか。",
@@ -267,8 +267,8 @@
         "answer": 3,
         "explanation": "正解は「方法」です。何かを行うためのやり方です。",
         "itemType": "orthography",
-        "mondai": "問題2",
-        "instruction": "＿＿＿の言葉の正しい書き方を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「けんこう」の正しい書き方はどれですか。",
@@ -281,8 +281,8 @@
         "answer": 2,
         "explanation": "正解は「健康」です。体や心の状態がよいことです。",
         "itemType": "orthography",
-        "mondai": "問題2",
-        "instruction": "＿＿＿の言葉の正しい書き方を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "電車が事故で止まったため、会社に遅れることを上司に（　）しました。",
@@ -295,8 +295,8 @@
         "answer": 1,
         "explanation": "遅れることを相手に知らせるので「連絡する」が自然です。",
         "itemType": "contextually-defined-expressions",
-        "mondai": "問題3",
-        "instruction": "（　）に入る最も適切な言葉を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "会議の開始時間が変わったので、予定表を（　）しました。",
@@ -309,8 +309,8 @@
         "answer": 0,
         "explanation": "予定表の内容を新しい時間に変えるため「変更しました」が適切です。",
         "itemType": "contextually-defined-expressions",
-        "mondai": "問題3",
-        "instruction": "（　）に入る最も適切な言葉を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この薬は食事のあとに飲むように、医者から（　）を受けました。",
@@ -323,8 +323,8 @@
         "answer": 3,
         "explanation": "医者が患者に具体的な行動を伝えることは「指示」です。",
         "itemType": "contextually-defined-expressions",
-        "mondai": "問題3",
-        "instruction": "（　）に入る最も適切な言葉を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "申し込みの（　）は今週の金曜日です。それを過ぎると受け付けてもらえません。",
@@ -337,8 +337,8 @@
         "answer": 2,
         "explanation": "申し込みができる最後の日を示すので「期限」が正解です。",
         "itemType": "contextually-defined-expressions",
-        "mondai": "問題3",
-        "instruction": "（　）に入る最も適切な言葉を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "新しい機械の使い方が分からないので、担当者に（　）しました。",
@@ -351,8 +351,8 @@
         "answer": 1,
         "explanation": "分からないことについて助言を求めるので「相談する」が適切です。",
         "itemType": "contextually-defined-expressions",
-        "mondai": "問題3",
-        "instruction": "（　）に入る最も適切な言葉を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この地域では、古い建物を残す活動に多くの住民が（　）しています。",
@@ -365,8 +365,8 @@
         "answer": 0,
         "explanation": "活動に加わることを表す「参加しています」が自然です。",
         "itemType": "contextually-defined-expressions",
-        "mondai": "問題3",
-        "instruction": "（　）に入る最も適切な言葉を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "説明を聞いても、まだ内容を十分に（　）できません。",
@@ -379,8 +379,8 @@
         "answer": 3,
         "explanation": "説明の意味を分かることは「理解する」です。",
         "itemType": "contextually-defined-expressions",
-        "mondai": "問題3",
-        "instruction": "（　）に入る最も適切な言葉を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "大切な書類なので、安全な場所に（　）ください。",
@@ -393,8 +393,8 @@
         "answer": 2,
         "explanation": "書類を安全な場所に保管する意味なので「置いてください」が適切です。",
         "itemType": "contextually-defined-expressions",
-        "mondai": "問題3",
-        "instruction": "（　）に入る最も適切な言葉を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "新しい制度を利用するには、事前に申請書を提出する（　）があります。",
@@ -407,8 +407,8 @@
         "answer": 1,
         "explanation": "制度を利用する条件として申請書の提出が求められるので「必要があります」が適切です。",
         "itemType": "contextually-defined-expressions",
-        "mondai": "問題3",
-        "instruction": "（　）に入る最も適切な言葉を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "事故の原因を調べるため、警察は目撃者から話を（　）います。",
@@ -421,8 +421,8 @@
         "answer": 0,
         "explanation": "目撃者から情報を得る意味なので「話を聞いています」が自然です。",
         "itemType": "contextually-defined-expressions",
-        "mondai": "問題3",
-        "instruction": "（　）に入る最も適切な言葉を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「なるべく早く返事をください」とほぼ同じ意味の文はどれですか。",
@@ -435,8 +435,8 @@
         "answer": 3,
         "explanation": "「なるべく」は「できるだけ」に近く、可能な範囲でそうすることを表します。",
         "itemType": "paraphrases",
-        "mondai": "問題4",
-        "instruction": "＿＿＿の文とほぼ同じ意味の文を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
+        "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「彼はめったに遅刻しない」とほぼ同じ意味の文はどれですか。",
@@ -449,8 +449,8 @@
         "answer": 2,
         "explanation": "「めったに～ない」は、そのことがほとんど起こらないという意味です。",
         "itemType": "paraphrases",
-        "mondai": "問題4",
-        "instruction": "＿＿＿の文とほぼ同じ意味の文を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
+        "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「この説明は少し複雑だ」とほぼ同じ意味の文はどれですか。",
@@ -463,8 +463,8 @@
         "answer": 1,
         "explanation": "「複雑」は理解するのに少し難しさがあることを表します。",
         "itemType": "paraphrases",
-        "mondai": "問題4",
-        "instruction": "＿＿＿の文とほぼ同じ意味の文を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
+        "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「予定をあらかじめ確認した」とほぼ同じ意味の文はどれですか。",
@@ -477,8 +477,8 @@
         "answer": 0,
         "explanation": "「あらかじめ」は「前もって」と同じ意味です。",
         "itemType": "paraphrases",
-        "mondai": "問題4",
-        "instruction": "＿＿＿の文とほぼ同じ意味の文を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
+        "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「経験」の使い方が最も適切な文はどれですか。",
@@ -491,8 +491,8 @@
         "answer": 3,
         "explanation": "「経験がある」は、実際に何かをしたことがあるという意味です。",
         "itemType": "usage",
-        "mondai": "問題5",
-        "instruction": "次の言葉の使い方が最も適切な文を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
+        "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「影響」の使い方が最も適切な文はどれですか。",
@@ -505,8 +505,8 @@
         "answer": 2,
         "explanation": "「～の影響で」は、ある原因によって別のことが起きたことを表します。",
         "itemType": "usage",
-        "mondai": "問題5",
-        "instruction": "次の言葉の使い方が最も適切な文を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
+        "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「気づく」の使い方が最も適切な文はどれですか。",
@@ -519,8 +519,8 @@
         "answer": 1,
         "explanation": "「気づく」は、それまで知らなかったことを認識する意味です。",
         "itemType": "usage",
-        "mondai": "問題5",
-        "instruction": "次の言葉の使い方が最も適切な文を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
+        "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「間に合う」の使い方が最も適切な文はどれですか。",
@@ -533,8 +533,8 @@
         "answer": 0,
         "explanation": "「時間に間に合う」は、決められた時刻に遅れないことです。",
         "itemType": "usage",
-        "mondai": "問題5",
-        "instruction": "次の言葉の使い方が最も適切な文を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
+        "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "「断る」の使い方が最も適切な文はどれですか。",
@@ -547,13 +547,13 @@
         "answer": 3,
         "explanation": "「誘いを断る」は、招待を受けないと伝えることです。",
         "itemType": "usage",
-        "mondai": "問題5",
-        "instruction": "次の言葉の使い方が最も適切な文を一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
+        "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       }
     ],
     "grammar": [
       {
-        "question": "人口が増える（　）、この地域では新しい学校が建てられました。",
+        "question": "人口が増える（　）、この地域では新しい学校が次々と建てられるようになりました。",
         "options": [
           "につれて",
           "に対して",
@@ -563,8 +563,8 @@
         "answer": 0,
         "explanation": "変化の進行に伴う変化を表す「につれて」が適切です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この薬はよく効く（　）、眠くなることがあります。",
@@ -577,8 +577,8 @@
         "answer": 3,
         "explanation": "よい面と別の面を対比する「一方で」が自然です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "何度も説明した（　）、彼はまだ使い方を理解していません。",
@@ -591,8 +591,8 @@
         "answer": 2,
         "explanation": "「ものの」は前の事実に反する結果を述べます。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "資料は明日の会議で使うので、今日中にコピーして（　）ください。",
@@ -605,8 +605,8 @@
         "answer": 1,
         "explanation": "前もって準備する「～ておく」が適切です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この町に引っ越して（　）、毎朝川の近くを散歩しています。",
@@ -619,8 +619,8 @@
         "answer": 0,
         "explanation": "「以来」はある時点から現在まで続くことを表します。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "会場に入る（　）、受付で名前を確認してください。",
@@ -633,8 +633,8 @@
         "answer": 3,
         "explanation": "「際に」は「～するとき」の改まった表現です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "一度引き受けた（　）、最後まで責任を持って取り組みます。",
@@ -647,8 +647,8 @@
         "answer": 2,
         "explanation": "「～からには」は、そう決めた以上は責任を持つ意味です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この説明書を読めば、初めての人でも機械を使える（　）なっています。",
@@ -661,8 +661,8 @@
         "answer": 1,
         "explanation": "可能な状態になるように作られている「～ようになっている」です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "忙しい（　）、毎日少しずつ日本語を勉強しています。",
@@ -675,8 +675,8 @@
         "answer": 0,
         "explanation": "「ながらも」は逆接を表します。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この問題は難しいですが、解けない（　）ありません。",
@@ -689,8 +689,8 @@
         "answer": 3,
         "explanation": "「～ないことはない」は完全に不可能ではない意味です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "彼が約束を忘れる（　）ありません。いつも時間を守る人です。",
@@ -703,8 +703,8 @@
         "answer": 2,
         "explanation": "「～はずはない」は、そうではないと強く考える表現です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この店の料理は安い（　）、量も十分あります。",
@@ -717,8 +717,8 @@
         "answer": 1,
         "explanation": "よい点を追加する「～うえに」が適切です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この地域は駅に近い（　）、家賃が高いという問題もあります。",
@@ -731,8 +731,8 @@
         "answer": 0,
         "explanation": "一つの物事の異なる面を述べる「反面」が適切です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "彼は説明を聞こうと（　）、途中で電話が鳴りました。",
@@ -745,8 +745,8 @@
         "answer": 3,
         "explanation": "「～ようとしたところ」は、しようとした時に別のことが起きる意味です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "出張の（　）、京都に住んでいる友人を訪ねました。",
@@ -759,8 +759,8 @@
         "answer": 2,
         "explanation": "「ついでに」は、ある用事の機会に別のこともする意味です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この会社では、社員は名札を付ける（　）なっています。",
@@ -773,8 +773,8 @@
         "answer": 1,
         "explanation": "規則としてそうなっている「～ことになっている」です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "来週から毎朝三十分歩く（　）しました。",
@@ -787,8 +787,8 @@
         "answer": 0,
         "explanation": "自分で決めたことを表す「～ことにした」です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この映画は子ども（　）大人にも人気があります。",
@@ -801,8 +801,8 @@
         "answer": 3,
         "explanation": "「だけでなく～も」は対象を追加します。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "彼は日本に十年住んでいるので、日本の習慣をよく知っている（　）です。",
@@ -815,8 +815,8 @@
         "answer": 2,
         "explanation": "状況から当然そうだと考えられる「はず」です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "説明を何度も聞いた（　）、まだ少し分からないところがあります。",
@@ -829,8 +829,8 @@
         "answer": 1,
         "explanation": "予想に反する結果を示す「にもかかわらず」が適切です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この問題については、先生に相談する（　）ありません。",
@@ -843,8 +843,8 @@
         "answer": 0,
         "explanation": "他に方法がない「～しかない」の形です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "彼は忙しいと言っていますが、仕事が嫌いな（　）ではありません。",
@@ -857,8 +857,8 @@
         "answer": 3,
         "explanation": "「～わけではない」は全面的な否定です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "この機械は説明書を読まなくても使える（　）簡単です。",
@@ -871,8 +871,8 @@
         "answer": 2,
         "explanation": "程度を表す「～ほど」です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "毎日練習した（　）、試合でよい結果が出ました。",
@@ -885,8 +885,8 @@
         "answer": 1,
         "explanation": "よい結果につながった理由を表す「おかげで」です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "雨が強くなってきたので、試合は中止になる（　）。",
@@ -899,8 +899,8 @@
         "answer": 0,
         "explanation": "今後の可能性を丁寧に述べるので「かもしれません」が適切です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "彼は何も言わずに帰ってしまった。何かあった（　）。",
@@ -913,8 +913,8 @@
         "answer": 3,
         "explanation": "状況から強く推測しているため「に違いありません」が自然です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "駅に着いた（　）、友人から電話がかかってきました。",
@@ -927,8 +927,8 @@
         "answer": 2,
         "explanation": "「～たとたん」は動作の直後に起きたことを表します。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "忙しいとき（　）、メールを確認するようにしています。",
@@ -941,8 +941,8 @@
         "answer": 1,
         "explanation": "「～ときでも」はその状況でも行うことです。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "健康のために、夜遅く食べない（　）しています。",
@@ -955,8 +955,8 @@
         "answer": 0,
         "explanation": "習慣として気をつける「～ようにしている」です。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
         "question": "彼は謝る（　）、自分の間違いを認めようとしませんでした。",
@@ -969,11 +969,11 @@
         "answer": 3,
         "explanation": "謝るどころか、さらに自分の間違いを認めないという反対の状況を表しています。",
         "itemType": "sentential-grammar-1",
-        "mondai": "問題1",
-        "instruction": "（　）に入る最も適切なものを一つ選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "文章1の（１）に入るものはどれですか。",
+        "question": "会議の資料共有についての文章で、（１）に入るものはどれですか。",
         "passage": "最近、会社では会議の時間を短くするために、資料を前の日までに共有するようになりました。（１）、参加者は会議の前に内容を確認しておく必要があります。会議では、決めるべきことを中心に話し合います。",
         "options": [
           "ところが",
@@ -984,11 +984,11 @@
         "answer": 2,
         "explanation": "目的を受けて、事前に確認する必要があるという結果を説明します。",
         "itemType": "text-grammar",
-        "mondai": "問題3",
-        "instruction": "文章全体の流れを考えて、（　）に入る最も適切なものを選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "<ruby>文章<rt>ぶんしょう</rt></ruby>の（１）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "文章2の（１）に入るものはどれですか。",
+        "question": "図書館の改修工事についての文章で、（１）に入るものはどれですか。",
         "passage": "この町の図書館は、建物が古くなったため、来年から改修工事を行います。（１）、工事の期間中は二階の閲覧室を利用できません。利用者は一階の仮設スペースを使うことになります。",
         "options": [
           "それにしても",
@@ -999,11 +999,11 @@
         "answer": 1,
         "explanation": "工事に伴う利用制限なので、結果を示す「したがって」が合います。",
         "itemType": "text-grammar",
-        "mondai": "問題3",
-        "instruction": "文章全体の流れを考えて、（　）に入る最も適切なものを選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "<ruby>文章<rt>ぶんしょう</rt></ruby>の（１）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "文章3の（１）に入るものはどれですか。",
+        "question": "新しい仕事に慣れる過程についての文章で、（１）に入るものはどれですか。",
         "passage": "新しい仕事を始めたころは、分からないことが多くて何度も先輩に質問しました。（１）、少しずつ仕事の流れが分かり、自分で判断できることも増えてきました。",
         "options": [
           "そのうち",
@@ -1014,11 +1014,11 @@
         "answer": 0,
         "explanation": "時間がたつにつれて変化したことを述べる「そのうち」が適切です。",
         "itemType": "text-grammar",
-        "mondai": "問題3",
-        "instruction": "文章全体の流れを考えて、（　）に入る最も適切なものを選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "<ruby>文章<rt>ぶんしょう</rt></ruby>の（１）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "文章4の（１）に入るものはどれですか。",
+        "question": "旅行の計画を立てる際の注意についての文章で、（１）に入るものはどれですか。",
         "passage": "旅行の計画を立てるとき、行きたい場所を全部予定に入れたくなります。（１）、移動に時間がかかることも考えなければなりません。余裕のある予定にしたほうが、旅行を楽しめると思います。",
         "options": [
           "つまり",
@@ -1029,11 +1029,11 @@
         "answer": 3,
         "explanation": "前の内容に対して注意点を加える逆接の「しかし」が自然です。",
         "itemType": "text-grammar",
-        "mondai": "問題3",
-        "instruction": "文章全体の流れを考えて、（　）に入る最も適切なものを選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "<ruby>文章<rt>ぶんしょう</rt></ruby>の（１）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "文章5の（１）に入るものはどれですか。",
+        "question": "外国語の練習方法についての文章で、（１）に入るものはどれですか。",
         "passage": "外国語を上達させるには、覚えた表現を実際に使うことが大切です。間違いを恐れて話さないでいると、なかなか自信がつきません。（１）、短い文でも毎日使ってみることを勧めます。",
         "options": [
           "一方",
@@ -1044,8 +1044,8 @@
         "answer": 2,
         "explanation": "前の説明を受けて勧める行動を示す「そのため」が適切です。",
         "itemType": "text-grammar",
-        "mondai": "問題3",
-        "instruction": "文章全体の流れを考えて、（　）に入る最も適切なものを選んでください。"
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "<ruby>文章<rt>ぶんしょう</rt></ruby>の（１）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       }
     ],
     "reading": [
