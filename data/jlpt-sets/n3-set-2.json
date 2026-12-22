@@ -1786,7 +1786,7 @@
         "question": "明日の会議の資料を、忘れずに持ってきてくれますか。",
         "spokenQuestion": "明日の会議の資料を、忘れずに持ってきてくれますか。",
         "spokenOptions": [
-          "はい、必ず持っていきます。",
+          "はい、忘れずに持ってきます。",
           "資料はもう受け取りました。",
           "会議は来週の予定です。"
         ],
@@ -1796,7 +1796,7 @@
           "3"
         ],
         "answer": 0,
-        "explanation": "資料を持ってくるよう頼まれているので、引き受ける返事が自然です。",
+        "explanation": "資料を持ってくるよう頼まれているので、「忘れずに持ってきます」と答えるのが自然です。",
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
@@ -1906,7 +1906,7 @@
         "question": "この書類、今日中に確認してもらえますか。",
         "spokenQuestion": "この書類、今日中に確認してもらえますか。",
         "spokenOptions": [
-          "はい、午後までに確認します。",
+          "はい、今日中に確認します。",
           "明日は休みを取る予定です。",
           "この書類は昨日届きました。"
         ],
@@ -1916,7 +1916,7 @@
           "3"
         ],
         "answer": 0,
-        "explanation": "確認を依頼されているため、今日中に対応すると答えるのが適切です。",
+        "explanation": "今日中に確認してほしいという依頼なので、「今日中に確認します」と答えるのが適切です。",
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
