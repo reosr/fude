@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
+import Link from "next/link";
 import { awardXpOnce, VOCAB_PRACTICE_XP, type LevelInfo } from "@/lib/gamification";
 import "./profil-screen.css";
 
@@ -18,6 +19,8 @@ const draw = () => {
   return { options, answer: options[Math.floor(Math.random() * 4)] };
 };
 const pct = (s: Skill) => (s.max > 0 ? Math.round(Math.min(1, s.value / s.max) * 100) : 0);
+// urutannya sama dengan daftar keahlian
+const ROUTES = ["/belajar", "/jlpt", "/irodori", "/ungkapan-praktis", "/baca", "/flashcard"];
 const at = (n: number) => {
   // jalur berkelok: 10 pos per baris, arah bolak-balik
   const row = Math.floor((n - 1) / 10);
@@ -147,6 +150,7 @@ export default function ProfileScreen({
           <strong>{pct(s)}%</strong>
           <p>{s.value} dari {s.max}</p>
           <p>{s.desc}</p>
+          <Link className="ps-link" href={ROUTES[sel]}>Lanjut belajar</Link>
         </div>
       </section>
 
@@ -202,8 +206,11 @@ export default function ProfileScreen({
           ))}
         </svg>
         <p>
-          Bab {post}: {post <= completed ? "sudah ditaklukkan." : post === here ? "posisi lo sekarang." : `${post - here} pos lagi.`}
+          Bab {post}: {post <= completed ? "sudah ditaklukkan." : post === here ? "posisi lo sekarang." : `masih terkunci, ${post - here} pos lagi.`}
         </p>
+        <Link className="ps-link" href="/belajar">
+          {post > here ? `Lanjutkan Bab ${here} dulu` : "Buka halaman belajar"}
+        </Link>
       </section>
     </div>
   );

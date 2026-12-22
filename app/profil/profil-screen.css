@@ -55,3 +55,7 @@
   .ps-orbit, .ps-arm, .ps .ps-node { transition: none; }
   .ps-info, .ps-oni.is-hit, .ps-map polyline { animation: none; }
 }
+
+.ps { padding-bottom: 90px; }
+.ps-link { display: inline-block; margin-top: 14px; padding: 12px 26px; border-radius: 12px; background: rgb(var(--g)); color: rgb(var(--fp-card-deep)); font-weight: 900; }
+.ps-link:hover { box-shadow: 0 0 24px rgb(var(--g) / .6); }
