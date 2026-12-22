@@ -23,7 +23,7 @@ import AudioButton from "@/components/AudioButton";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import SentencePractice from "@/components/SentencePractice";
 import WordArrangeExercise from "@/components/WordArrangeExercise";
-import { getPracticeSentences } from "@/lib/sentence-practice";
+import { loadPracticeBank, getCachedPracticeBank, type PracticeSentence } from "@/lib/sentence-practice";
 import KanaPractice from "@/components/KanaPractice"; 
 import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
@@ -228,6 +228,7 @@ export default function Home() {
   const [loadedBabData, setLoadedBabData] = useState<LearningBab | null>(null);
   const [isBabLoading, setIsBabLoading] = useState(false);
   const [babLoadError, setBabLoadError] = useState(false);
+  const [practiceBank, setPracticeBank] = useState<Record<string, PracticeSentence[]> | null>(null);
 
   const selectBab = (babNumber: number) => {
     setKanaGridFilter("basic");
@@ -246,6 +247,28 @@ export default function Home() {
 
     return () => window.clearTimeout(timeoutId);
   }, []);
+
+  useEffect(() => {
+    let active = true;
+    const bab = Number(selectedBab);
+    if (!Number.isFinite(bab) || bab < 1) return;
+    const cached = getCachedPracticeBank(bab);
+    if (cached) {
+      setPracticeBank(cached);
+      return;
+    }
+    setPracticeBank(null);
+    loadPracticeBank(bab)
+      .then((bank) => {
+        if (active) setPracticeBank(bank);
+      })
+      .catch(() => {
+        if (active) setPracticeBank(null);
+      });
+    return () => {
+      active = false;
+    };
+  }, [selectedBab]);
 
   useEffect(() => {
     if (viewMode !== "detail") return;
@@ -1055,7 +1078,7 @@ const playAudio = () => {
               )}
               {babData.grammar.map((g, i) => {
                 const patternVisual = getMinnaGrammarVisual(babData.bab, i, g.examples, g.pattern, g.formula);
-                const exerciseSentences = getPracticeSentences(babData.bab, i) ?? (() => {
+                const exerciseSentences = practiceBank?.[`${babData.bab}:${i}`] ?? (() => {
                   const pool = new Map<string, { segments: GrammarColorSegment[]; translation: string }>();
                   const add = (japanese: GrammarColorSegment[] | undefined, translation: string) => {
                     const segments = japanese ?? [];

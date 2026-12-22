@@ -1,4 +1,3 @@
-import bank from "@/data/sentence-practice.json";
 import {
   GRAMMAR_ROLE_COLORS,
   type GrammarColorSegment,
@@ -7,10 +6,16 @@ import {
 
 type RawPracticeItem = { jp: string; id: string; distractors?: string[] };
 
-const PRACTICE_BANK = bank as Record<string, RawPracticeItem[]>;
+export type PracticeSentence = {
+  segments: GrammarColorSegment[];
+  translation: string;
+  distractors?: string[];
+};
 
-// "topic:これは|predicate:本|predicate:です。" -> segmen berwarna.
-// Bagian tanpa peran yang dikenal dibiarkan sebagai teks biasa.
+type PracticeBank = Record<string, RawPracticeItem[]>;
+
+const bankCache = new Map<number, PracticeBank>();
+
 function parseSegments(raw: string): GrammarColorSegment[] {
   return raw
     .split("|")
@@ -25,16 +30,50 @@ function parseSegments(raw: string): GrammarColorSegment[] {
     .filter((segment) => segment.text.length > 0);
 }
 
-/** Bank soal manual per pola ("bab:indeks", sama dengan kunci MINNA_GRAMMAR_VISUALS). */
-export function getPracticeSentences(
+function parseBank(bank: PracticeBank): Record<string, PracticeSentence[]> {
+  const result: Record<string, PracticeSentence[]> = {};
+  for (const [key, items] of Object.entries(bank)) {
+    result[key] = items.map((item) => ({
+      segments: parseSegments(item.jp),
+      translation: item.id,
+      ...(item.distractors?.length ? { distractors: item.distractors } : {}),
+    }));
+  }
+  return result;
+}
+
+const parsedCache = new Map<number, Record<string, PracticeSentence[]>>();
+
+export async function loadPracticeBank(bab: number): Promise<Record<string, PracticeSentence[]>> {
+  const cached = parsedCache.get(bab);
+  if (cached) return cached;
+
+  const response = await fetch(`/api/belajar/sentence-practice?bab=${bab}`, { cache: "no-store" });
+  if (!response.ok) throw new Error("load failed");
+  const payload = (await response.json()) as { items: PracticeBank };
+  const parsed = parseBank(payload.items ?? {});
+  parsedCache.set(bab, parsed);
+  bankCache.set(bab, payload.items ?? {});
+  return parsed;
+}
+
+export function getCachedPracticeBank(bab: number): Record<string, PracticeSentence[]> | null {
+  return parsedCache.get(bab) ?? null;
+}
+
+export function getPracticeSentencesFromBank(
+  bank: Record<string, PracticeSentence[]> | null,
   bab: number,
   patternIndex: number,
-): { segments: GrammarColorSegment[]; translation: string; distractors?: string[] }[] | undefined {
-  const items = PRACTICE_BANK[`${bab}:${patternIndex}`];
-  if (!items?.length) return undefined;
-  return items.map((item) => ({
-    segments: parseSegments(item.jp),
-    translation: item.id,
-    ...(item.distractors?.length ? { distractors: item.distractors } : {}),
-  }));
+): PracticeSentence[] | undefined {
+  return bank?.[`${bab}:${patternIndex}`];
+}
+
+// Kompatibilitas lama: tetap async, memuat bank bila belum ada.
+export async function getPracticeSentences(
+  bab: number,
+  patternIndex: number,
+): Promise<PracticeSentence[] | undefined> {
+  const bank = await loadPracticeBank(bab);
+  return bank[`${bab}:${patternIndex}`];
 }

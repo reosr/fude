@@ -11,7 +11,7 @@ import {
   type GrammarRole,
 } from "@/components/GrammarPatternDisplay";
 import { getMinnaGrammarVisual } from "@/lib/grammar-visuals";
-import { getPracticeSentences } from "@/lib/sentence-practice";
+import { loadPracticeBank, getCachedPracticeBank, type PracticeSentence } from "@/lib/sentence-practice";
 import SentencePractice from "@/components/SentencePractice";
 import WordArrangeExercise from "@/components/WordArrangeExercise";
 import {
@@ -497,9 +497,33 @@ function Practice({
   index: number;
   visual?: GrammarPatternVisual;
 }) {
+  const [practiceBank, setPracticeBank] = useState<Record<string, PracticeSentence[]> | null>(null);
+
+  useEffect(() => {
+    const bab = Number(babData.bab);
+    if (!Number.isFinite(bab) || bab < 1) return;
+    const cached = getCachedPracticeBank(bab);
+    if (cached) {
+      setPracticeBank(cached);
+      return;
+    }
+    let active = true;
+    setPracticeBank(null);
+    loadPracticeBank(bab)
+      .then((bank) => {
+        if (active) setPracticeBank(bank);
+      })
+      .catch(() => {
+        if (active) setPracticeBank(null);
+      });
+    return () => {
+      active = false;
+    };
+  }, [babData.bab]);
+
   const sentences = useMemo(() => {
     return (
-      getPracticeSentences(babData.bab, index) ??
+      practiceBank?.[`${babData.bab}:${index}`] ??
       (() => {
         const pool = new Map<string, { segments: GrammarColorSegment[]; translation: string }>();
         const add = (japanese: GrammarColorSegment[] | undefined, translation: string) => {
@@ -521,7 +545,7 @@ function Practice({
         return [...pool.values()];
       })()
     );
-  }, [babData.bab, index, g.examples, visual]);
+  }, [babData.bab, index, g.examples, visual, practiceBank]);
 
   return (
     <div className="lv2-practice">
