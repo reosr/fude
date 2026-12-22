@@ -1368,8 +1368,8 @@
           "本を返却ポストに入れる",
           "図書館の職員に電話する"
         ],
-        "answer": 1,
-        "explanation": "閉館後でも返却ポストを使えるので、本をそこに入れれば返却できます。",
+        "answer": 2,
+        "explanation": "返却ポストは入口の横にあり、本をそこへ入れれば閉館後でも返却できます。",
         "listeningPart": 1,
         "itemType": "task-based",
         "audioUrl": "/audio/jlpt/n3/set5-q06.mp3"
