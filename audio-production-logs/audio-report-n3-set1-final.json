@@ -1,20 +1,20 @@
 {
-  "started_at": "2026-12-22T13:02:24+00:00",
-  "finished_at": "2026-12-22T13:10:50+00:00",
-  "interrupted": true,
+  "started_at": "2026-12-22T13:32:39+00:00",
+  "finished_at": "2026-12-22T14:30:03+00:00",
+  "interrupted": false,
   "requested_items": 24,
-  "completed_items": 1,
+  "completed_items": 22,
   "failed_items": 2,
   "failures": [
     {
-      "id": "jlpt-listening:audio/jlpt/n3/set1-q02.mp3",
-      "output": "audio/jlpt/n3/set1-q02.mp3",
-      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+      "id": "jlpt-listening:audio/jlpt/n3/set1-q05.mp3",
+      "output": "audio/jlpt/n3/set1-q05.mp3",
+      "error": "No acceptable take after 3 tries: take 1: pause in the middle; take 2: pause in the middle; take 3: pause in the middle"
     },
     {
-      "id": "jlpt-listening:audio/jlpt/n3/set1-q03.mp3",
-      "output": "audio/jlpt/n3/set1-q03.mp3",
-      "error": "No acceptable take after 3 tries: take 1: too short (cut off?); take 2: too short (cut off?); take 3: too short (cut off?)"
+      "id": "jlpt-listening:audio/jlpt/n3/set1-q22.mp3",
+      "output": "audio/jlpt/n3/set1-q22.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Whisper did not confirm the final two kana (possible cutoff; heard='せっかく来てもらったのに何のお構えもしませんね'); take 2: Whisper did not confirm the final two kana (possible cutoff; heard='せっかく来てもらったのに何のお構えもしませんね'); take 3: Whisper did not confirm the final two kana (possible cutoff; heard='せっかく来てもらったのに何のお構えもしませんね')"
     }
   ]
 }
