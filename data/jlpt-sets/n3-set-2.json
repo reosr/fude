@@ -1693,7 +1693,8 @@
           "すみません。こちらの商品を使ってもよろしいですか。",
           "すみません。こちらの商品を予約しておきます。"
         ],
-        "responseMode": "audio-only-options"
+        "responseMode": "illustration-audio-options",
+        "image": "/images/jlpt/n3/set2/q16.svg"
       },
       {
         "question": "会議の前にスマートフォンの充電が切れそうです。同僚に充電器を借りたいです。何と言いますか。",
@@ -1713,7 +1714,8 @@
           "すみません、充電器を少しお借りしてもよろしいでしょうか。",
           "すみません、充電器を使っていただけませんか。"
         ],
-        "responseMode": "audio-only-options"
+        "responseMode": "illustration-audio-options",
+        "image": "/images/jlpt/n3/set2/q17.svg"
       },
       {
         "question": "急用ができたので、上司に今日は少し早く帰ってもよいか尋ねます。何と言いますか。",
@@ -1733,7 +1735,8 @@
           "今日は少し早く帰ってきますか。",
           "申し訳ありませんが、今日は少し早く帰ってもよろしいでしょうか。"
         ],
-        "responseMode": "audio-only-options"
+        "responseMode": "illustration-audio-options",
+        "image": "/images/jlpt/n3/set2/q18.svg"
       },
       {
         "question": "旅行先で写真を撮りたいのですが、近くの人に撮影をお願いしたいです。何と言いますか。",
@@ -1753,7 +1756,8 @@
           "すみません、写真を撮ってもよろしいですか。",
           "すみません、写真を撮って差し上げましょうか。"
         ],
-        "responseMode": "audio-only-options"
+        "responseMode": "illustration-audio-options",
+        "image": "/images/jlpt/n3/set2/q19.svg"
       },
       {
         "question": "明日の会議の資料を、忘れずに持ってきてくれますか。",
