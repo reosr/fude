@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { getDeviceTier } from "@/lib/device-tier";
 
 /**
@@ -225,7 +225,7 @@ export default function OniBattleFx({
 }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const stateRef = useRef({ hp, combo, result });
-  useEffect(() => {
+  useLayoutEffect(() => {
     stateRef.current = { hp, combo, result };
   }, [hp, combo, result]);
   const hitRef = useRef(0);
