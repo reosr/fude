@@ -5,6 +5,8 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { awardXpOnce, VOCAB_PRACTICE_XP, type LevelInfo } from "@/lib/gamification";
 import "./profil-screen.css";
+import Aura from "./Aura";
+import BrushPad from "./BrushPad";
 
 type Skill = { kanji: string; short: string; label: string; desc: string; value: number; max: number };
 
@@ -108,6 +110,7 @@ export default function ProfileScreen({
   return (
     <div className="ps">
       <section className="ps-stage">
+        <Aura />
         <div className="ps-id">
           <h2>{name}</h2>
           <p>{level.rank}</p>
@@ -163,7 +166,7 @@ export default function ProfileScreen({
         </p>
         {!run || over ? (
           <>
-            {run && <p>{boss <= 0 ? "Oni tumbang!" : "Lo kalah. Coba lagi."}</p>}
+            {run && <p>{boss <= 0 ? "Oni berhasil dikalahkan!" : "Belum berhasil. Silakan coba lagi."}</p>}
             <button type="button" className="ps-go" onClick={start}>{run ? "Main lagi" : "Mulai bertarung"}</button>
           </>
         ) : (
@@ -206,12 +209,14 @@ export default function ProfileScreen({
           ))}
         </svg>
         <p>
-          Bab {post}: {post <= completed ? "sudah ditaklukkan." : post === here ? "posisi lo sekarang." : `masih terkunci, ${post - here} pos lagi.`}
+          Bab {post}: {post <= completed ? "sudah diselesaikan." : post === here ? "posisi kamu saat ini." : `masih terkunci, ${post - here} pos lagi.`}
         </p>
         <Link className="ps-link" href="/belajar">
           {post > here ? `Lanjutkan Bab ${here} dulu` : "Buka halaman belajar"}
         </Link>
       </section>
+
+      <BrushPad />
     </div>
   );
 }
