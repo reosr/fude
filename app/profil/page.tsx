@@ -38,6 +38,7 @@ import {
 
 import "./fude-profile-themes.css";
 import "./profil.css";
+import LayarKarakter from "./LayarKarakter";
 import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
 import FrameSelector from "@/components/FrameSelector";
 
@@ -851,54 +852,22 @@ export default function Profil() {
         </div>
       </header>
 
-            {/* CHARACTER HERO */}
-      <section
-        className="prof-hero"
-        style={{
-          backgroundImage:
-            "radial-gradient(circle at 85% 20%, rgb(var(--fp-accent) / 0.22), transparent 32%), radial-gradient(circle at 10% 100%, rgb(var(--fp-gold-bright) / 0.12), transparent 40%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 65%)",
-          borderColor: `rgba(${rankStyle.color}, 0.55)`,
-          boxShadow: `0 18px 60px rgba(0,0,0,0.35), 0 0 42px rgba(${rankStyle.color}, 0.16)`,
-        }}
+      <LayarKarakter
+        name={profile.name}
+        level={levelInfo.level}
+        currentExp={levelInfo.currentExp}
+        requiredExp={levelInfo.requiredExp}
+        percent={levelInfo.progressPercent}
+        stats={statRows}
+        color={rankStyle.color}
+        kanji={rankStyle.kanji}
+        onEdit={openEditor}
+        onOpenFrames={() => setShowFrames(true)}
+        badge={<LevelBadge currentBab={currentBab} />}
       >
-        {/* Ornamen latar diklip di dalam kartu; aura avatar bebas keluar ke atas */}
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden rounded-[28px]">
-          {/* Japanese ornaments */}
-          <div
-            className="absolute right-6 top-6 text-[110px] font-serif leading-none pointer-events-none select-none transition-colors duration-700"
-            style={{
-              writingMode: "vertical-rl",
-              color: `rgba(${rankStyle.color}, 0.1)`,
-            }}
-          >
-            {rankStyle.kanji}
-          </div>
-
-          <div className="absolute -right-12 -bottom-24 w-72 h-72 rounded-full border border-[rgb(var(--fp-gold)/0.15)] pointer-events-none" />
-          <div className="absolute -right-2 -bottom-16 w-56 h-56 rounded-full border border-[rgb(var(--fp-accent)/0.15)] pointer-events-none" />
-
-          <svg
-            className="absolute bottom-0 right-0 w-[55%] max-w-[420px] opacity-[0.13] pointer-events-none"
-            viewBox="0 0 420 220"
-            fill="none"
-            aria-hidden="true"
-          >
-            <circle cx="310" cy="70" r="48" style={{ fill: "rgb(var(--fp-accent))" }} />
-            <path d="M0 210 L100 125 L160 180 L245 105 L420 210Z" style={{ fill: "rgb(var(--fp-dim))" }} />
-            <path d="M210 210 V78 M345 210 V78" style={{ stroke: "rgb(var(--fp-gold-bright))" }} strokeWidth="15" />
-            <path d="M175 78 H380 M195 55 H360" style={{ stroke: "rgb(var(--fp-accent))" }} strokeWidth="13" />
-            <path d="M198 55 L180 78 M375 55 L395 78" style={{ stroke: "rgb(var(--fp-accent))" }} strokeWidth="9" />
-          </svg>
-        </div>
-
-        <div className="relative z-10 grid grid-cols-1 md:grid-cols-[190px_1fr] gap-7 p-6 md:p-9">
-
-          {/* AVATAR */}
-          <div className="flex flex-col items-center justify-center pt-12 md:pt-8">
-                        <div className="prof-hero__avatar z-10">
-              <RankFrame
+        <RankFrame
                 level={levelInfo.level}
-                className="h-[164px] w-[164px]"
+                className="h-[230px] w-[230px]"
                 innerBackground="rgb(var(--fp-card-deep))"
                 overlay={
                   <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[rgb(var(--fp-gold)/0.5)] bg-[rgb(var(--fp-card-raised))] px-4 py-1 text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-bright))]">
@@ -921,14 +890,14 @@ export default function Profil() {
                         photoPositionY={profile.photoPositionY}
                         photoZoom={profile.photoZoom}
                         photoSrc={photoSrc}
-                        size={144}
+                        size={202}
                         className="border border-[rgb(var(--fp-gold)/0.5)] transition group-hover:border-[rgb(var(--fp-gold-bright))]"
                       />
                     ) : (
                       <span
                         aria-hidden="true"
                         className="block animate-pulse rounded-full border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-card-raised))]"
-                        style={{ width: 144, height: 144 }}
+                        style={{ width: 202, height: 202 }}
                       />
                     )}
                     <span className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[rgb(var(--fp-card-deep))] bg-[rgb(var(--fp-gold))] text-[rgb(var(--fp-card-deep))] shadow-lg transition group-hover:scale-105 group-hover:bg-[rgb(var(--fp-gold-bright))]">
@@ -937,380 +906,16 @@ export default function Profil() {
                   </button>
                 </div>
               </RankFrame>
-            </div>
-
-
-
-            <input
+      </LayarKarakter>
+      <input
               ref={fileInputRef}
               type="file"
               accept="image/*"
               className="hidden"
               onChange={handlePhotoUpload}
             />
-          </div>
+      {photoError && <p className="text-xs text-red-400">{photoError}</p>}
 
-          {/* PLAYER INFORMATION */}
-          <div className="relative z-10 min-w-0 flex flex-col justify-center">
-            <div className="flex items-center gap-2 mb-2">
-              <span className="text-[10px] font-bold tracking-[0.25em] text-[rgb(var(--fp-gold))]">
-                冒険者 • PETUALANG
-              </span>
-              <span className="h-px flex-1 bg-gradient-to-r from-[rgb(var(--fp-gold)/0.4)] to-transparent" />
-            </div>
-
-            <p className="text-[10px] font-bold tracking-widest text-[rgb(var(--fp-dim))]">
-              NAMA PEMAIN
-            </p>
-
-            <h2 className="prof-hero__name mt-1 text-3xl md:text-4xl font-black text-[rgb(var(--fp-text))] break-words">
-              {profile.name}
-            </h2>
-
-            <p className="text-xs text-[rgb(var(--fp-muted))] mt-2">
-              {PROFILE_DESCRIPTION}
-            </p>
-
-            <div className="mt-4 flex flex-wrap items-center gap-3">
-              <LevelBadge currentBab={currentBab} />
-
-              <span className="inline-flex items-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-gold)/0.1)] px-3 py-1.5 text-[10px] font-bold text-[rgb(var(--fp-gold-bright))]">
-                <Award size={13} />
-                {levelInfo.rank}
-              </span>
-            </div>
-
-            {/* EXP */}
-            <div className="prof-hero__glass mt-7 p-4">
-              <div className="flex items-center justify-between mb-3">
-                <div>
-                  <p className="text-[10px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold))]">
-                    経験値 • PENGALAMAN
-                  </p>
-                  <p className="text-xs text-[rgb(var(--fp-dim))] mt-1">
-                    Progres level
-                  </p>
-                </div>
-
-                <div className="text-right">
-                  <p className="text-lg font-black text-[rgb(var(--fp-text))] tabular-nums">
-                    <CountUp value={totalXp} />
-                  </p>
-                  <p className="text-[9px] text-[rgb(var(--fp-dim))]">TOTAL EXP</p>
-                </div>
-              </div>
-
-              <div className="flex justify-between text-[10px] font-bold mb-2">
-                <span className="text-[rgb(var(--fp-muted))]">
-                  {levelInfo.currentExp} / {levelInfo.requiredExp} EXP
-                </span>
-                <span className="text-[rgb(var(--fp-gold-bright))]">
-                  {Math.round(levelInfo.progressPercent)}%
-                </span>
-              </div>
-
-              <GlowBar
-                percent={levelInfo.progressPercent}
-                ariaLabel="Experience menuju level berikutnya"
-                valueNow={levelInfo.currentExp}
-                valueMax={levelInfo.requiredExp}
-              />
-
-              <div className="mt-2 flex justify-between gap-3 text-[11px] text-[rgb(var(--fp-muted))]">
-                <span className="font-bold text-[rgb(var(--fp-text))]">LV {levelInfo.level}</span>
-                <span>
-                  {levelInfo.remainingExp} EXP menuju LV {levelInfo.level + 1}
-                </span>
-              </div>
-            </div>
-
-            <button
-              type="button"
-              onClick={openEditor}
-              className="prof-hero__edit mt-5 flex w-full items-center justify-center gap-2 rounded-xl border border-[rgb(var(--fp-gold)/0.4)] px-5 py-3 text-xs font-bold tracking-wider text-[rgb(var(--fp-gold-pale))] sm:w-fit"
-            >
-              <Pencil size={14} />
-              EDIT KARAKTER
-            </button>
-
-            {photoError && (
-              <p className="text-xs text-red-400 mt-3">{photoError}</p>
-            )}
-          </div>
-        </div>
-      </section>
-
-      <div className="p5-stack">
-        {/* COLLECTION */}
-        <section>
-          <P5Head
-            index="01"
-            kanji="宝"
-            kicker="KOLEKSI • 宝物"
-            title="Lemari Aura"
-            hint="Buka lemari untuk memasang bingkai."
-          />
-
-          <button
-            type="button"
-            onClick={() => setShowFrames(true)}
-            aria-haspopup="dialog"
-            className="p5-aura prof-reveal"
-          >
-            <span aria-hidden="true" className="p5-aura__watermark font-mincho">
-              宝
-            </span>
-            <span aria-hidden="true" className="p5-aura__orb">
-              <span className="p5-aura__orb-ring" />
-              <span className="p5-aura__orb-core font-mincho">枠</span>
-            </span>
-            <span className="p5-aura__body">
-              <span className="p5-aura__kicker">BINGKAI &amp; AURA • 枠</span>
-              <span className="p5-aura__title">Ganti Bingkai Karakter</span>
-              <span className="p5-aura__desc">
-                Pratinjau langsung di kartu profil dan dock navigasi.
-              </span>
-            </span>
-            <span aria-hidden="true" className="p5-aura__go">
-              <span className="p5-aura__go-label">BUKA</span>
-              <span className="p5-aura__go-arrow">→</span>
-            </span>
-          </button>
-        </section>
-
-        {/* PLAYER ATTRIBUTES */}
-        <section>
-          <P5Head
-            index="02"
-            kanji="力"
-            kicker="STATUS • 能力値"
-            title="Enam Keahlian"
-            hint="Putar roda atau ketuk segel untuk memilih."
-          />
-
-          <div
-            className="p5-wheel-card prof-reveal"
-            style={{ "--tone": selectedRow.tone } as CSSProperties}
-          >
-            <div className="p5-wheel-card__top">
-              <span className="p5-wheel-card__tag font-mincho">六芸</span>
-              <span className="p5-wheel-card__cap">SERET UNTUK MEMUTAR</span>
-            </div>
-
-            <div
-              ref={wheelRef}
-              role="group"
-              aria-label="Roda enam keahlian. Seret untuk memutar."
-              className={`p5-wheel${wheelDragging ? " is-dragging" : ""}`}
-              onPointerDown={onWheelDown}
-              onPointerMove={onWheelMove}
-              onPointerUp={onWheelUp}
-              onPointerCancel={onWheelUp}
-            >
-              <span aria-hidden="true" className="p5-wheel__needle" />
-              <div
-                className="p5-wheel__disc"
-                style={{ transform: `rotate(${wheelRot}deg)` }}
-              >
-                <svg viewBox="0 0 320 320" className="p5-wheel__svg" aria-hidden="true">
-                  <circle cx="160" cy="160" r="146" className="p5-wheel__ticks" />
-                  <circle cx="160" cy="160" r="112" className="p5-wheel__groove" />
-                  {statRows.map((row, index) => {
-                    const center = -90 + index * 60;
-                    const d = arcPath(160, 160, 112, center - 26, center + 26);
-                    const percent =
-                      row.max > 0
-                        ? Math.min(100, Math.max(0, (row.value / row.max) * 100))
-                        : 0;
-                    const active = selectedStat === index;
-                    const rad = (center * Math.PI) / 180;
-                    return (
-                      <g key={row.tag}>
-                        <path
-                          d={d}
-                          className="p5-wheel__seg"
-                          style={{
-                            stroke: active ? `rgb(${row.tone} / 0.22)` : undefined,
-                          }}
-                        />
-                        <path
-                          d={d}
-                          className="p5-wheel__seg-fill"
-                          pathLength={1}
-                          strokeDasharray="1"
-                          strokeDashoffset={1 - percent / 100}
-                          style={{
-                            stroke: `rgb(${row.tone})`,
-                            opacity: active ? 1 : 0.55,
-                          }}
-                        />
-                        <circle
-                          cx={160 + 112 * Math.cos(rad)}
-                          cy={160 + 112 * Math.sin(rad)}
-                          r={active ? 5.5 : 4}
-                          className="p5-wheel__node"
-                          style={{
-                            fill: `rgb(${row.tone})`,
-                            opacity: active ? 1 : 0.6,
-                          }}
-                        />
-                      </g>
-                    );
-                  })}
-                </svg>
-              </div>
-
-              <div className="p5-wheel__hub">
-                <span
-                  className="p5-wheel__hub-kanji font-mincho"
-                  style={{ color: `rgb(${selectedRow.tone})` }}
-                >
-                  {selectedRow.kanji}
-                </span>
-                <span className="p5-wheel__hub-pct font-mincho">
-                  <CountUp value={selectedPercent} />%
-                </span>
-                <span className="p5-wheel__hub-label">
-                  {selectedRow.tag.split(" • ")[0]}
-                </span>
-              </div>
-            </div>
-
-            <div className="p5-chips" role="group" aria-label="Pilih keahlian">
-              {statRows.map((row, index) => (
-                <button
-                  key={row.tag}
-                  type="button"
-                  onClick={() => spinWheelTo(index)}
-                  aria-pressed={selectedStat === index}
-                  className={`p5-chip${selectedStat === index ? " is-active" : ""}`}
-                  style={{ "--tone": row.tone } as CSSProperties}
-                >
-                  <span aria-hidden="true" className="p5-chip__kanji font-mincho">
-                    {row.kanji}
-                  </span>
-                  <span className="p5-chip__label">{row.short}</span>
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <div
-            key={selectedRow.tag}
-            className="p5-plate prof-reveal"
-            style={{ "--tone": selectedRow.tone } as CSSProperties}
-          >
-            <span aria-hidden="true" className="p5-plate__bar" />
-            <div className="min-w-0 flex-1">
-              <p className="p5-plate__kicker">RINCIAN • {selectedRow.tag}</p>
-              <p className="p5-plate__label">{selectedRow.label}</p>
-              <p className="p5-plate__desc">{selectedRow.desc}</p>
-              <p className="p5-plate__next">
-                {selectedRow.value >= selectedRow.max
-                  ? "Sudah tuntas. Pertahankan!"
-                  : `Kurang ${selectedRow.max - selectedRow.value} lagi menuju ${selectedRow.max}.`}
-              </p>
-            </div>
-            <div className="p5-plate__score">
-              <span className="p5-plate__value font-mincho">
-                <CountUp value={selectedRow.value} />
-              </span>
-              <span className="p5-plate__max">/ {selectedRow.max}</span>
-            </div>
-          </div>
-        </section>
-
-        {/* LEARNING QUEST */}
-        <section>
-          <P5Head
-            index="03"
-            kanji="歩"
-            kicker="MISI • 学習の旅"
-            title="Jejak Langkah"
-            hint="Ketuk satu pilar untuk melihat rinciannya."
-          />
-
-          <div className="p5-pillars prof-reveal">
-            <span aria-hidden="true" className="p5-pillars__watermark font-mincho">
-              旅
-            </span>
-            <div
-              className="p5-pillars__grid"
-              role="group"
-              aria-label="Pilih jalur belajar"
-            >
-              {gaugeTracks.map((track) => {
-                const percent =
-                  track.total > 0
-                    ? Math.min(
-                        100,
-                        Math.max(0, Math.round((track.value / track.total) * 100))
-                      )
-                    : 0;
-                const active = gaugeTrack === track.id;
-                return (
-                  <button
-                    key={track.id}
-                    type="button"
-                    onClick={() => setGaugeTrack(track.id)}
-                    aria-pressed={active}
-                    className={`p5-pillar${active ? " is-active" : ""}`}
-                    style={
-                      {
-                        "--tone": TRACK_TONES[track.id],
-                        "--fill": `${Math.max(percent, 3)}%`,
-                      } as CSSProperties
-                    }
-                  >
-                    <span aria-hidden="true" className="p5-pillar__ink" />
-                    <span className="p5-pillar__top">
-                      <span
-                        aria-hidden="true"
-                        className="p5-pillar__kanji font-mincho"
-                      >
-                        {track.kanji}
-                      </span>
-                      <span className="p5-pillar__tab">{track.tab}</span>
-                    </span>
-                    <span className="p5-pillar__bottom">
-                      <span className="p5-pillar__pct font-mincho">
-                        <CountUp value={percent} />%
-                      </span>
-                      <span className="p5-pillar__frac">
-                        {track.value} / {track.total}
-                      </span>
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-
-            <div key={activeTrack.id} className="p5-pillars__read">
-              <div className="p5-pillars__head">
-                <div className="min-w-0">
-                  <p className="p5-pillars__kicker">{activeTrack.kicker}</p>
-                  <p className="p5-pillars__sub">{activeTrack.sub}</p>
-                </div>
-                <span
-                  aria-hidden="true"
-                  className="p5-pillars__badge font-mincho"
-                  style={{ color: `rgb(${TRACK_TONES[activeTrack.id]})` }}
-                >
-                  {activeTrack.kanji}
-                </span>
-              </div>
-              <dl className="p5-pillars__stats">
-                {activeTrack.stats.map(([label, value]) => (
-                  <div key={label}>
-                    <dt>{label}</dt>
-                    <dd>{value}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-          </div>
-        </section>
-      </div>
 
       {/* FOOTER QUOTE */}
       <footer className="prof-footer prof-reveal">
