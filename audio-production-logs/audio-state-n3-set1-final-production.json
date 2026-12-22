@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T14:18:36+00:00",
+  "updated_at": "2026-12-22T14:19:58+00:00",
   "items": {
     "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
       "fingerprint": "7df99263859a44e998ce815fc041f662e03d6bffcf462d51ea5106c39b44a20a",
@@ -3071,6 +3071,149 @@
         }
       ],
       "generated_at": "2026-12-22T14:18:36+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q20.mp3": {
+      "fingerprint": "07e6179b06e11b8167eae2e0c4673e7ca1d91ac4172026ce6e0436dc208511a4",
+      "output": "audio/jlpt/n3/set1-q20.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_male": "adult_male_c",
+        "adult_female": "teen_female_a"
+      },
+      "voice_ids": [
+        "adult_male_c",
+        "fude_default_female",
+        "teen_female_a"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 5.51,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題二十です。質問を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題二十です。質問を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題20です 質問を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 5.15,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 5.51,
+            "output_duration_seconds": 5.51,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 3.79,
+          "sample_rate": 24000,
+          "voice_id": "adult_male_c",
+          "http_status": 200,
+          "input_text": "あれ、部長、もうお帰りになったんじゃなかったの？",
+          "take": 1,
+          "tts_text": "あれ、部長、もうお帰りになったんじゃなかったの？",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "あれ?部長、もうお帰りになったんじゃなかったの?",
+          "synthesis_duration_seconds": 3.43,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 3.79,
+            "output_duration_seconds": 3.79,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 3.69,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "一番。ええ、まだ帰っていらっしゃいません。",
+          "take": 1,
+          "tts_text": "一番。ええ、まだ帰っていらっしゃいません。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.976,
+          "verify_tail_ok": true,
+          "verify_heard_text": "一番?え、まだ帰っていらっしゃいません",
+          "synthesis_duration_seconds": 3.33,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.69,
+            "output_duration_seconds": 3.69,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.99,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "二番。それが、忘れ物をなさったらしくて。",
+          "take": 1,
+          "tts_text": "二番。それが、忘れ物をなさったらしくて。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "2番、それが忘れ物をなさったらしくて",
+          "synthesis_duration_seconds": 3.77,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.99,
+            "output_duration_seconds": 3.99,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 3.27,
+          "sample_rate": 24000,
+          "voice_id": "teen_female_a",
+          "http_status": 200,
+          "input_text": "三番。じゃ、お先に失礼します。",
+          "take": 1,
+          "tts_text": "三番。じゃ、お先に失礼します。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "3番、じゃ、お先に失礼します",
+          "synthesis_duration_seconds": 2.91,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 3.27,
+            "output_duration_seconds": 3.27,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        }
+      ],
+      "generated_at": "2026-12-22T14:19:58+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
