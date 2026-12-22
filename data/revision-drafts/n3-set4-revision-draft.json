@@ -1757,7 +1757,7 @@
         "question": "会議の開始を三十分遅らせてもらえませんか。",
         "spokenQuestion": "会議の開始を三十分遅らせてもらえませんか。",
         "spokenOptions": [
-          "会議の開始を三十分遅らせます。",
+          "分かりました。開始を三十分遅らせます。",
           "会議室は三階にあります。",
           "昨日は休みでした。"
         ],
@@ -1767,7 +1767,7 @@
           "3"
         ],
         "answer": 0,
-        "explanation": "会議の開始時刻を三十分遅らせる依頼を受けて、対応すると返事をしています。",
+        "explanation": "会議の開始時刻を三十分遅らせる依頼なので、対応すると伝える返事が自然です。",
         "listeningPart": 5,
         "itemType": "quick-response",
         "responseMode": "audio-only-options",
