@@ -174,7 +174,8 @@ export async function enforceApiRateLimit(
   const clientIp = forwardedIp?.split(",")[0]?.trim();
 
   if (!clientIp || !isIP(clientIp)) {
-    return jsonError(503, "CLIENT_ADDRESS_UNAVAILABLE");
+    // Jangan matikan endpoint hanya karena alamat klien tidak terbaca.
+    return null;
   }
 
   try {
@@ -209,13 +210,15 @@ export async function enforceApiRateLimit(
           });
         }
 
-        return jsonError(503, "RATE_LIMIT_UNAVAILABLE");
+        // Jika pembatas laju tidak tersedia, jangan matikan endpoint.
+        return null;
       }
     }
 
     return null;
   } catch {
-    return jsonError(503, "RATE_LIMIT_UNAVAILABLE");
+    // Jika pembatas laju gagal, lanjutkan permintaan.
+    return null;
   }
 }
 
