@@ -540,438 +540,331 @@
     ],
     "grammar": [
       {
-        "question": "<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>に<ruby>住<rt>す</rt></ruby>み<ruby>始<rt>はじ</rt></ruby>めてから、<ruby>少<rt>すこ</rt></ruby>し<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せる（　）なりました。",
+        "question": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らない（　）、<ruby>帰<rt>かえ</rt></ruby>りましょう。",
         "options": [
-          "ように",
-          "ために",
-          "ことに",
-          "ところに"
+          "ばかりに",
+          "あいだ",
+          "うちに",
+          "ままに"
         ],
-        "answer": 0,
-        "explanation": "Pola ～ようになる menyatakan perubahan kemampuan. <ruby>話<rt>はな</rt></ruby>せるようになりました berarti menjadi bisa berbicara.",
+        "answer": 2,
+        "explanation": "～ないうちに: sebelum sesuatu terjadi.",
         "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "<ruby>明日<rt>あした</rt></ruby>はテストですから、<ruby>今<rt>こん</rt></ruby><ruby>晩<rt>ばん</rt></ruby>よく<ruby>復<rt>ふく</rt></ruby><ruby>習<rt>しゅう</rt></ruby>して（　）ください。",
+        "question": "この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>経験<rt>けいけん</rt></ruby>がある<ruby>人<rt>ひと</rt></ruby>（　）できない。",
         "options": [
-          "みて",
-          "おいて",
-          "しまって",
-          "あって"
-        ],
-        "answer": 1,
-        "explanation": "～ておく menyatakan tindakan persiapan. <ruby>復<rt>ふく</rt></ruby><ruby>習<rt>しゅう</rt></ruby>しておいてください berarti tolong belajar ulang sebagai persiapan.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>窓<rt>まど</rt></ruby>を<ruby>閉<rt>し</rt></ruby>めない（　）、<ruby>出<rt>で</rt></ruby>かけてしまいました。",
-        "options": [
-          "まま",
-          "から",
-          "まで",
-          "で"
+          "でさえ",
+          "にまで",
+          "こそ",
+          "にしか"
         ],
         "answer": 3,
-        "explanation": "Bentuk ～ないで berarti melakukan sesuatu tanpa melakukan hal sebelumnya.",
+        "explanation": "～にしか～ない: hanya bisa oleh.",
         "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>ったことが（　）か。",
+        "question": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>毎日<rt>まいにち</rt></ruby><ruby>一駅<rt>ひとえき</rt></ruby><ruby>歩<rt>ある</rt></ruby>く（　）。",
         "options": [
-          "できます",
-          "します",
-          "あります",
-          "います"
-        ],
-        "answer": 2,
-        "explanation": "Pola Vたことがあります digunakan untuk menanyakan pengalaman.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しすぎて、<ruby>私<rt>わたし</rt></ruby>には（　）ない。",
-        "options": [
-          "<ruby>解<rt>か</rt></ruby>け",
-          "<ruby>解<rt>か</rt></ruby>ける",
-          "<ruby>解<rt>か</rt></ruby>ける",
-          "<ruby>解<rt>か</rt></ruby>けない"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～てしまう menyatakan penyesalan atau penyelesaian tuntas. <ruby>難<rt>むずか</rt></ruby>しすぎて<ruby>解<rt>か</rt></ruby>けない berarti terlalu sulit untuk dipecahkan.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>約束<rt>やくそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>らなかったので、（　）わけにはいかない。",
-        "options": [
-          "<ruby>信<rt>しん</rt></ruby>じる",
-          "<ruby>許<rt>ゆる</rt></ruby>す",
-          "<ruby>忘<rt>わす</rt></ruby>れる",
-          "<ruby>謝<rt>あやま</rt></ruby>る"
+          "ようになっている",
+          "ようにしている",
+          "ことがある",
+          "ことになっている"
         ],
         "answer": 1,
-        "explanation": "Pola ～わけにはいかない berarti tidak bisa/tidak boleh melakukan sesuatu. <ruby>許<rt>ゆる</rt></ruby>すわけにはいかない berarti tidak bisa memaafkan.",
+        "explanation": "～ようにしている: kebiasaan yang diusahakan.",
         "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、（　）に<ruby>違<rt>ちが</rt></ruby>いないと<ruby>思<rt>おも</rt></ruby>った。",
+        "question": "<ruby>説明書<rt>せつめいしょ</rt></ruby>をよく<ruby>読<rt>よ</rt></ruby>んだ（　）、<ruby>使<rt>つか</rt></ruby>ってください。",
         "options": [
-          "<ruby>本当<rt>ほんとう</rt></ruby>",
-          "<ruby>嘘<rt>うそ</rt></ruby>",
-          "<ruby>冗談<rt>じょうだん</rt></ruby>",
-          "<ruby>秘密<rt>ひみつ</rt></ruby>"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～に違いない berarti pasti/yakin bahwa. <ruby>本当<rt>ほんとう</rt></ruby>に違いない berarti pasti benar.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>行<rt>い</rt></ruby>かない（　）、<ruby>私<rt>わたし</rt></ruby>は<ruby>行<rt>い</rt></ruby>きます。",
-        "options": [
-          "から",
-          "ので",
-          "が",
-          "けれども"
+          "とたん",
+          "ものの",
+          "<ruby>上<rt>うえ</rt></ruby>で",
+          "うちに"
         ],
         "answer": 2,
-        "explanation": "Pola ～が digunakan untuk kontras atau pernyataan pendahuluan.",
+        "explanation": "～た上で: setelah melakukan sesuatu, baru.",
         "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>を（　）<ruby>ことにした</rt></ruby>。",
+        "question": "ドアを<ruby>開<rt>あ</rt></ruby>けた（　）、<ruby>猫<rt>ねこ</rt></ruby>が<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。",
         "options": [
-          "<ruby>聞<rt>き</rt></ruby>く",
-          "<ruby>聞<rt>き</rt></ruby>かない",
-          "<ruby>聞<rt>き</rt></ruby>いた",
-          "<ruby>聞<rt>き</rt></ruby>かない"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～ことにする menyatakan keputusan yang dibuat sendiri. <ruby>質問<rt>しつもん</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くことにした berarti memutuskan untuk bertanya.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>長<rt>なが</rt></ruby>くなった（　）、<ruby>疲<rt>つか</rt></ruby>れた。",
-        "options": [
-          "ので",
-          "から",
-          "ため",
-          "結果"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～ので menyatakan sebab. <ruby>長<rt>なが</rt></ruby>くなったので berarti karena menjadi panjang.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>来<rt>く</rt></ruby>る（　）、<ruby>駅<rt>えき</rt></ruby>で<ruby>待<rt>ま</rt></ruby>っています。",
-        "options": [
-          "まで",
-          "までに",
-          "まで",
-          "までに"
+          "ついでに",
+          "とたん",
+          "<ruby>上<rt>うえ</rt></ruby>で",
+          "<ruby>最中<rt>さいちゅう</rt></ruby>に"
         ],
         "answer": 1,
-        "explanation": "Pola ～までに menyatakan batas waktu. <ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>来<rt>く</rt></ruby>るまでに berarti sebelum kereta datang.",
+        "explanation": "～たとたん: begitu, langsung.",
         "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>忙<rt>いそが</rt></ruby>しい（　）、<ruby>手伝<rt>てつだ</rt></ruby>ってくれた。",
+        "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>に<ruby>十年<rt>じゅうねん</rt></ruby>も<ruby>住<rt>す</rt></ruby>んでいた（　）、<ruby>日本語<rt>にほんご</rt></ruby>がとても<ruby>自然<rt>しぜん</rt></ruby>だ。",
+        "options": [
+          "わりに",
+          "としても",
+          "だけあって",
+          "くせに"
+        ],
+        "answer": 2,
+        "explanation": "～だけあって: pantas saja, sesuai dengan.",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "<ruby>熱<rt>ねつ</rt></ruby>があるが、<ruby>今日<rt>きょう</rt></ruby>は<ruby>大事<rt>だいじ</rt></ruby>な<ruby>会議<rt>かいぎ</rt></ruby>なので<ruby>休<rt>やす</rt></ruby>む（　）。",
+        "options": [
+          "わけがない",
+          "ほかない",
+          "にすぎない",
+          "わけにはいかない"
+        ],
+        "answer": 3,
+        "explanation": "～わけにはいかない: keadaan tidak mengizinkan.",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "スマートフォンの（　）、いつでもどこでも<ruby>調<rt>しら</rt></ruby>べられるようになった。",
+        "options": [
+          "かわりに",
+          "おかげで",
+          "くせに",
+          "せいで"
+        ],
+        "answer": 1,
+        "explanation": "～のおかげで: berkat (hasil baik).",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "いつも<ruby>早<rt>はや</rt></ruby>い<ruby>田中<rt>たなか</rt></ruby>さんがまだ<ruby>来<rt>こ</rt></ruby>ないなんて、<ruby>何<rt>なに</rt></ruby>かあった（　）。",
+        "options": [
+          "わけがない",
+          "ことはない",
+          "に<ruby>違<rt>ちが</rt></ruby>いない",
+          "ものではない"
+        ],
+        "answer": 2,
+        "explanation": "～に違いない: pasti.",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "<ruby>先生<rt>せんせい</rt></ruby>がお<ruby>描<rt>か</rt></ruby>きになった<ruby>絵<rt>え</rt></ruby>を<ruby>昨日<rt>きのう</rt></ruby>（　）。",
+        "options": [
+          "ご<ruby>覧<rt>らん</rt></ruby>になりました",
+          "お<ruby>見<rt>み</rt></ruby>えになりました",
+          "お<ruby>目<rt>め</rt></ruby>にかけました",
+          "<ruby>拝見<rt>はいけん</rt></ruby>しました"
+        ],
+        "answer": 3,
+        "explanation": "拝見する adalah bentuk merendah dari 見る.",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "<ruby>熱<rt>ねつ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した<ruby>母<rt>はは</rt></ruby>の（　）、<ruby>私<rt>わたし</rt></ruby>が<ruby>夕食<rt>ゆうしょく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>った。",
+        "options": [
+          "ほどに",
+          "<ruby>代<rt>か</rt></ruby>わりに",
+          "ついでに",
+          "たびに"
+        ],
+        "answer": 1,
+        "explanation": "～の代わりに: menggantikan.",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見<rt>み</rt></ruby>る（　）、<ruby>学生時代<rt>がくせいじだい</rt></ruby>を<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>す。",
+        "options": [
+          "<ruby>最中<rt>さいちゅう</rt></ruby>に",
+          "とおりに",
+          "ついでに",
+          "たびに"
+        ],
+        "answer": 3,
+        "explanation": "～たびに: setiap kali.",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "<ruby>発音<rt>はつおん</rt></ruby>は<ruby>練習<rt>れんしゅう</rt></ruby>すれば（　）<ruby>上手<rt>じょうず</rt></ruby>になる。",
+        "options": [
+          "するだけ",
+          "するまで",
+          "するほど",
+          "したほど"
+        ],
+        "answer": 2,
+        "explanation": "～ば～ほど: makin ... makin.",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "<ruby>帰<rt>かえ</rt></ruby>り<ruby>道<rt>みち</rt></ruby>で、＿＿　＿＿　＿★＿　＿＿しまった。",
+        "options": [
+          "<ruby>頼<rt>たの</rt></ruby>まれていた",
+          "すっかり<ruby>忘<rt>わす</rt></ruby>れて",
+          "<ruby>母<rt>はは</rt></ruby>に",
+          "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>を"
+        ],
+        "answer": 3,
+        "explanation": "Urutan: <ruby>帰<rt>かえ</rt></ruby>り<ruby>道<rt>みち</rt></ruby>で、<ruby>母<rt>はは</rt></ruby>に<ruby>頼<rt>たの</rt></ruby>まれていた<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をすっかり<ruby>忘<rt>わす</rt></ruby>れてしまった。",
+        "itemType": "sentential-grammar-2",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+        "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この<ruby>町<rt>まち</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>い<ruby>温泉<rt>おんせん</rt></ruby>が＿＿　＿＿　＿★＿　＿＿<ruby>知<rt>し</rt></ruby>られている。",
+        "options": [
+          "という",
+          "で",
+          "こと",
+          "ある"
+        ],
+        "answer": 2,
+        "explanation": "Urutan: この<ruby>町<rt>まち</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>い<ruby>温泉<rt>おんせん</rt></ruby>があるということで<ruby>知<rt>し</rt></ruby>られている。",
+        "itemType": "sentential-grammar-2",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+        "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "<ruby>彼<rt>かれ</rt></ruby>は、＿＿　＿＿　＿★＿　＿＿<ruby>休<rt>やす</rt></ruby>まない。",
+        "options": [
+          "どんなに",
+          "<ruby>忙<rt>いそが</rt></ruby>しくても",
+          "<ruby>朝<rt>あさ</rt></ruby>の",
+          "<ruby>散歩<rt>さんぽ</rt></ruby>だけは"
+        ],
+        "answer": 2,
+        "explanation": "Urutan: <ruby>彼<rt>かれ</rt></ruby>は、どんなに<ruby>忙<rt>いそが</rt></ruby>しくても<ruby>朝<rt>あさ</rt></ruby>の<ruby>散歩<rt>さんぽ</rt></ruby>だけは<ruby>休<rt>やす</rt></ruby>まない。",
+        "itemType": "sentential-grammar-2",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+        "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "<ruby>留学<rt>りゅうがく</rt></ruby>する＿＿　＿＿　＿★＿　＿＿<ruby>決<rt>き</rt></ruby>めます。",
+        "options": [
+          "かどうかは",
+          "から",
+          "<ruby>両親<rt>りょうしん</rt></ruby>と",
+          "よく<ruby>相談<rt>そうだん</rt></ruby>して"
+        ],
+        "answer": 3,
+        "explanation": "Urutan: <ruby>留学<rt>りゅうがく</rt></ruby>するかどうかは<ruby>両親<rt>りょうしん</rt></ruby>とよく<ruby>相談<rt>そうだん</rt></ruby>してから<ruby>決<rt>き</rt></ruby>めます。",
+        "itemType": "sentential-grammar-2",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+        "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この<ruby>料理<rt>りょうり</rt></ruby>は、＿＿　＿＿　＿★＿　＿＿おいしい。",
+        "options": [
+          "みると",
+          "<ruby>見<rt>み</rt></ruby>た<ruby>目<rt>め</rt></ruby>は",
+          "よくないが",
+          "<ruby>食<rt>た</rt></ruby>べて"
+        ],
+        "answer": 3,
+        "explanation": "Urutan: この<ruby>料理<rt>りょうり</rt></ruby>は、<ruby>見<rt>み</rt></ruby>た<ruby>目<rt>め</rt></ruby>はよくないが<ruby>食<rt>た</rt></ruby>べてみるとおいしい。",
+        "itemType": "sentential-grammar-2",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+        "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "（1）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
         "options": [
           "のに",
           "から",
-          "ので",
-          "ため"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～のに menyatakan kontras atau ketidaksesuaian harapan. <ruby>忙<rt>いそが</rt></ruby>しいのに berarti meskipun sibuk.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っても、<ruby>試合<rt>しあい</rt></ruby>は（　）。",
-        "options": [
-          "<ruby>行<rt>おこな</rt></ruby>われます",
-          "<ruby>行<rt>おこな</rt></ruby>われない",
-          "<ruby>中止<rt>ちゅうし</rt></ruby>です",
-          "<ruby>延期<rt>えんき</rt></ruby>です"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～ても menyatakan kontras. <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っても berarti meskipun hujan.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、（　）<ruby>分<rt>わ</rt></ruby>かった。",
-        "options": [
-          "<ruby>やっと</rt></ruby>",
-          "<ruby>ずっと</rt></ruby>",
-          "<ruby>もっと</rt></ruby>",
-          "<ruby>やっと</rt></ruby>"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～てやっと berarti akhirnya bisa. <ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いてやっと berarti setelah mendengar penjelasan baru paham.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>来<rt>こ</rt></ruby>ない（　）、<ruby>私<rt>わたし</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。",
-        "options": [
-          "から",
-          "ので",
-          "が",
-          "けれども"
-        ],
-        "answer": 3,
-        "explanation": "Pola ～けれども menyatakan kontras. <ruby>来<rt>こ</rt></ruby>ないけれども berarti meskipun tidak datang.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>歌<rt>うた</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>（　）、<ruby>プロ<rt>ぷろ</rt></ruby>ではない。",
-        "options": [
-          "だ",
-          "です",
-          "である",
-          "だ"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～が berarti tetapi/namun. <ruby>上手<rt>じょうず</rt></ruby>だが berarti pandai tetapi.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>宿題<rt>しゅくだい</rt></ruby>を（　）<ruby>時間<rt>じかん</rt></ruby>がなかった。",
-        "options": [
-          "する",
-          "した",
-          "できる",
-          "した"
-        ],
-        "answer": 2,
-        "explanation": "Pola ～時間がない menyatakan tidak ada waktu. <ruby>宿題<rt>しゅくだい</rt></ruby>をする<ruby>時間<rt>じかん</rt></ruby>がなかった berarti tidak ada waktu untuk mengerjakan PR.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>約束<rt>やくそく</rt></ruby>を（　）<ruby>つもり</rt></ruby>です。",
-        "options": [
-          "<ruby>守<rt>まも</rt></ruby>る",
-          "<ruby>守<rt>まも</rt></ruby>らない",
-          "<ruby>守<rt>まも</rt></ruby>った",
-          "<ruby>守<rt>まも</rt></ruby>らない"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～つもりです menyatakan niat. <ruby>約束<rt>やくそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るつもりです berarti berniat menepati janji.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>する（　）、<ruby>毎日<rt>まいにち</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>しています。",
-        "options": [
-          "ために",
-          "ように",
-          "こと",
-          "ため"
+          "ほど",
+          "まで"
         ],
         "answer": 1,
-        "explanation": "Pola ～ように menyatakan tujuan. <ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>するように berarti agar lulus ujian.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+        "explanation": "～からです: menyatakan alasan.",
+        "itemType": "text-grammar",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+        "instruction": "（1）から（5）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+        "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>以前<rt>いぜん</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べない<ruby>生活<rt>せいかつ</rt></ruby>をしていました。<ruby>少<rt>すこ</rt></ruby>しでも<ruby>長<rt>なが</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ていたかった（1）です。ところが、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>健康診断<rt>けんこうしんだん</rt></ruby>で<ruby>注意<rt>ちゅうい</rt></ruby>されて、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる（2）。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>面倒<rt>めんどう</rt></ruby>でしたが、<ruby>続<rt>つづ</rt></ruby>ける（3）、<ruby>午前中<rt>ごぜんちゅう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>に<ruby>集中<rt>しゅうちゅう</rt></ruby>できるようになりました。（4）、<ruby>前<rt>まえ</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>るようにもなりました。<ruby>朝<rt>あさ</rt></ruby>の<ruby>小<rt>ちい</rt></ruby>さな<ruby>習慣<rt>しゅうかん</rt></ruby>が、<ruby>生活<rt>せいかつ</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>を<ruby>変<rt>か</rt></ruby>える（5）のだと<ruby>感<rt>かん</rt></ruby>じています。"
       },
       {
-        "question": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れた（　）、<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>しました。",
+        "question": "（2）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
         "options": [
-          "ので",
-          "から",
-          "ため",
-          "結果"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～ので menyatakan sebab. <ruby>遅<rt>おく</rt></ruby>れたので berarti karena terlambat.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>来<rt>こ</rt></ruby>ない（　）、<ruby>私<rt>わたし</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。",
-        "options": [
-          "から",
-          "ので",
-          "が",
-          "けれども"
+          "ままでした",
+          "ところでした",
+          "わけがありません",
+          "ことにしました"
         ],
         "answer": 3,
-        "explanation": "Pola ～けれども menyatakan kontras. <ruby>来<rt>こ</rt></ruby>ないけれども berarti meskipun tidak datang.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+        "explanation": "～ことにする: memutuskan.",
+        "itemType": "text-grammar",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+        "instruction": "（1）から（5）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+        "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>以前<rt>いぜん</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べない<ruby>生活<rt>せいかつ</rt></ruby>をしていました。<ruby>少<rt>すこ</rt></ruby>しでも<ruby>長<rt>なが</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ていたかった（1）です。ところが、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>健康診断<rt>けんこうしんだん</rt></ruby>で<ruby>注意<rt>ちゅうい</rt></ruby>されて、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる（2）。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>面倒<rt>めんどう</rt></ruby>でしたが、<ruby>続<rt>つづ</rt></ruby>ける（3）、<ruby>午前中<rt>ごぜんちゅう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>に<ruby>集中<rt>しゅうちゅう</rt></ruby>できるようになりました。（4）、<ruby>前<rt>まえ</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>るようにもなりました。<ruby>朝<rt>あさ</rt></ruby>の<ruby>小<rt>ちい</rt></ruby>さな<ruby>習慣<rt>しゅうかん</rt></ruby>が、<ruby>生活<rt>せいかつ</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>を<ruby>変<rt>か</rt></ruby>える（5）のだと<ruby>感<rt>かん</rt></ruby>じています。"
       },
       {
-        "question": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っても、<ruby>試合<rt>しあい</rt></ruby>は（　）。",
+        "question": "（3）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
         "options": [
-          "<ruby>行<rt>おこな</rt></ruby>われます",
-          "<ruby>行<rt>おこな</rt></ruby>われない",
-          "<ruby>中止<rt>ちゅうし</rt></ruby>です",
-          "<ruby>延期<rt>えんき</rt></ruby>です"
+          "うちに",
+          "<ruby>最中<rt>さいちゅう</rt></ruby>に",
+          "たびに",
+          "とおりに"
         ],
         "answer": 0,
-        "explanation": "Pola ～ても menyatakan kontras. <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っても berarti meskipun hujan.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+        "explanation": "～うちに: selama terus dilakukan, muncul perubahan.",
+        "itemType": "text-grammar",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+        "instruction": "（1）から（5）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+        "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>以前<rt>いぜん</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べない<ruby>生活<rt>せいかつ</rt></ruby>をしていました。<ruby>少<rt>すこ</rt></ruby>しでも<ruby>長<rt>なが</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ていたかった（1）です。ところが、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>健康診断<rt>けんこうしんだん</rt></ruby>で<ruby>注意<rt>ちゅうい</rt></ruby>されて、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる（2）。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>面倒<rt>めんどう</rt></ruby>でしたが、<ruby>続<rt>つづ</rt></ruby>ける（3）、<ruby>午前中<rt>ごぜんちゅう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>に<ruby>集中<rt>しゅうちゅう</rt></ruby>できるようになりました。（4）、<ruby>前<rt>まえ</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>るようにもなりました。<ruby>朝<rt>あさ</rt></ruby>の<ruby>小<rt>ちい</rt></ruby>さな<ruby>習慣<rt>しゅうかん</rt></ruby>が、<ruby>生活<rt>せいかつ</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>を<ruby>変<rt>か</rt></ruby>える（5）のだと<ruby>感<rt>かん</rt></ruby>じています。"
       },
       {
-        "question": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、（　）<ruby>分<rt>わ</rt></ruby>かった。",
+        "question": "（4）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
         "options": [
-          "<ruby>やっと</rt></ruby>",
-          "<ruby>ずっと</rt></ruby>",
-          "<ruby>もっと</rt></ruby>",
-          "<ruby>やっと</rt></ruby>"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～てやっと berarti akhirnya bisa. <ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いてやっと berarti setelah mendengar penjelasan baru paham.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>来<rt>く</rt></ruby>る（　）、<ruby>駅<rt>えき</rt></ruby>で<ruby>待<rt>ま</rt></ruby>っています。",
-        "options": [
-          "まで",
-          "までに",
-          "まで",
-          "までに"
+          "しかし",
+          "それに",
+          "ところが",
+          "それとも"
         ],
         "answer": 1,
-        "explanation": "Pola ～までに menyatakan batas waktu. <ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>来<rt>く</rt></ruby>るまでに berarti sebelum kereta datang.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+        "explanation": "それに menambahkan hasil positif lain.",
+        "itemType": "text-grammar",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+        "instruction": "（1）から（5）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+        "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>以前<rt>いぜん</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べない<ruby>生活<rt>せいかつ</rt></ruby>をしていました。<ruby>少<rt>すこ</rt></ruby>しでも<ruby>長<rt>なが</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ていたかった（1）です。ところが、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>健康診断<rt>けんこうしんだん</rt></ruby>で<ruby>注意<rt>ちゅうい</rt></ruby>されて、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる（2）。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>面倒<rt>めんどう</rt></ruby>でしたが、<ruby>続<rt>つづ</rt></ruby>ける（3）、<ruby>午前中<rt>ごぜんちゅう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>に<ruby>集中<rt>しゅうちゅう</rt></ruby>できるようになりました。（4）、<ruby>前<rt>まえ</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>るようにもなりました。<ruby>朝<rt>あさ</rt></ruby>の<ruby>小<rt>ちい</rt></ruby>さな<ruby>習慣<rt>しゅうかん</rt></ruby>が、<ruby>生活<rt>せいかつ</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>を<ruby>変<rt>か</rt></ruby>える（5）のだと<ruby>感<rt>かん</rt></ruby>じています。"
       },
       {
-        "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>忙<rt>いそが</rt></ruby>しい（　）、<ruby>手伝<rt>てつだ</rt></ruby>ってくれた。",
+        "question": "（5）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
         "options": [
-          "のに",
-          "から",
-          "ので",
-          "ため"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～のに menyatakan kontras. <ruby>忙<rt>いそが</rt></ruby>しいのに berarti meskipun sibuk.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>約束<rt>やくそく</rt></ruby>を（　）<ruby>つもり</rt></ruby>です。",
-        "options": [
-          "<ruby>守<rt>まも</rt></ruby>る",
-          "<ruby>守<rt>まも</rt></ruby>らない",
-          "<ruby>守<rt>まも</rt></ruby>った",
-          "<ruby>守<rt>まも</rt></ruby>らない"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～つもりです menyatakan niat. <ruby>約束<rt>やくそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るつもりです berarti berniat menepati janji.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>する（　）、<ruby>毎日<rt>まいにち</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>しています。",
-        "options": [
-          "ために",
-          "ように",
-          "こと",
-          "ため"
-        ],
-        "answer": 1,
-        "explanation": "Pola ～ように menyatakan tujuan. <ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>するように berarti agar lulus ujian.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れた（　）、<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>しました。",
-        "options": [
-          "ので",
-          "から",
-          "ため",
-          "結果"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～ので menyatakan sebab. <ruby>遅<rt>おく</rt></ruby>れたので berarti karena terlambat.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>来<rt>こ</rt></ruby>ない（　）、<ruby>私<rt>わたし</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。",
-        "options": [
-          "から",
-          "ので",
-          "が",
-          "けれども"
+          "わけではない",
+          "はずがない",
+          "ところだった",
+          "こともある"
         ],
         "answer": 3,
-        "explanation": "Pola ～けれども menyatakan kontras. <ruby>来<rt>こ</rt></ruby>ないけれども berarti meskipun tidak datang.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っても、<ruby>試合<rt>しあい</rt></ruby>は（　）。",
-        "options": [
-          "<ruby>行<rt>おこな</rt></ruby>われます",
-          "<ruby>行<rt>おこな</rt></ruby>われない",
-          "<ruby>中止<rt>ちゅうし</rt></ruby>です",
-          "<ruby>延期<rt>えんき</rt></ruby>です"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～ても menyatakan kontras. <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っても berarti meskipun hujan.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-      },
-      {
-        "question": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、（　）<ruby>分<rt>わ</rt></ruby>かった。",
-        "options": [
-          "<ruby>やっと</rt></ruby>",
-          "<ruby>ずっと</rt></ruby>",
-          "<ruby>もっと</rt></ruby>",
-          "<ruby>やっと</rt></ruby>"
-        ],
-        "answer": 0,
-        "explanation": "Pola ～てやっと berarti akhirnya bisa. <ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いてやっと berarti setelah mendengar penjelasan baru paham.",
-        "itemType": "sentential-grammar-1",
-        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+        "explanation": "～こともある: ada kalanya.",
+        "itemType": "text-grammar",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+        "instruction": "（1）から（5）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+        "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>以前<rt>いぜん</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べない<ruby>生活<rt>せいかつ</rt></ruby>をしていました。<ruby>少<rt>すこ</rt></ruby>しでも<ruby>長<rt>なが</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ていたかった（1）です。ところが、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>健康診断<rt>けんこうしんだん</rt></ruby>で<ruby>注意<rt>ちゅうい</rt></ruby>されて、<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる（2）。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>面倒<rt>めんどう</rt></ruby>でしたが、<ruby>続<rt>つづ</rt></ruby>ける（3）、<ruby>午前中<rt>ごぜんちゅう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>に<ruby>集中<rt>しゅうちゅう</rt></ruby>できるようになりました。（4）、<ruby>前<rt>まえ</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>るようにもなりました。<ruby>朝<rt>あさ</rt></ruby>の<ruby>小<rt>ちい</rt></ruby>さな<ruby>習慣<rt>しゅうかん</rt></ruby>が、<ruby>生活<rt>せいかつ</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>を<ruby>変<rt>か</rt></ruby>える（5）のだと<ruby>感<rt>かん</rt></ruby>じています。"
       }
     ],
     "reading": [
@@ -1099,366 +992,357 @@
     "listening": [
       {
         "audioUrl": "/audio/jlpt/n3/set1-q01.mp3",
-        "question": "男の人と女の人が話しています。男の人はこの後まず何をしますか。",
+        "question": "会社で女の人と男の人が話しています。男の人はこのあとまず何をしなければなりませんか。",
         "options": [
-          "図書館に行く",
-          "レポートを書く",
-          "先生に聞く",
-          "友達に電話する"
+          "見学者に渡す記念品を注文する",
+          "工場に時間の変更ができるか問い合わせる",
+          "案内の資料を英語に直す",
+          "バスの会社に連絡する"
         ],
-        "answer": 2,
-        "explanation": "男: 明日のレポート、まだ書いてないんだ。女の: え、明日提出でしょ？男: そうなんだ。図書館に行って資料を集めようと思ってたんだけど。女の: 資料はもう集めたの？男: いや、まだ。女の: それなら、先生に聞きに行った方がいいよ。書き方のポイントを教えてもらえるし。男: あ、そうだね。それなら先生に聞こう。女の: うん、それがいいよ。男: よし、先生の研究室に行ってみる。女の: 頑張ってね。→ 最終決定: 先生に聞く。",
+        "answer": 1,
+        "explanation": "女: 来月の工場見学の件、進んでる？ 男: はい。バスは押さえましたし、記念品もそろそろ注文しようかと。 女: それがね、先方から、到着が一時間ほど遅れそうだって連絡があったのよ。 男: えっ。じゃあ、バスの時間を変えてもらわないと。 女: うん。でも、工場のほうが午後も受け入れてくれるかどうか次第でしょう。 男: 確かに。それがはっきりしないことには、動けませんね。 女: 英語の資料は私のほうで何とかするから。 男: 助かります。では、さっそく当たってみます。",
         "itemType": "task-based"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q02.mp3",
-        "question": "男の人と女の人が話しています。女の人はこの後まず何をしますか。",
+        "question": "大学の事務室で、男の学生と係の人が話しています。男の学生はこのあとまず何をしますか。",
         "options": [
-          "予約を変更する",
-          "キャンセルする",
-          "店に行く",
-          "別の店を探す"
+          "指導の先生にサインをもらう",
+          "奨学金の申込書を提出する",
+          "銀行の口座を開く",
+          "成績の証明書を機械で発行する"
         ],
-        "answer": 0,
-        "explanation": "女の: 来週の土曜日、レストランの予約を取ったんだけど。男: 何時から？女の: 午後6時から。でも、急に仕事が入っちゃって。男: それならキャンセルする？女の: キャンセルはしたくないな。別の時間に変更できないかな。男: 電話してみたら？女の: うん、そうする。午後8時なら空いてるかもしれないし。男: それなら変更してもらおう。女の: うん、今から電話する。→ 最終決定: 予約を変更する。",
+        "answer": 3,
+        "explanation": "男: 奨学金の申し込みをしたいんですが。 女: 申込書と成績証明書、それから先生の推薦書が必要です。 男: 推薦書は先週お願いして、今日の夕方いただけることになっています。 女: 口座はお持ちですか。 男: はい、あります。申込書も書いてきました。 女: あ、証明書がないと受け付けられないんですよ。一階の機械で出せますが、混むと時間がかかるので、先生のところへ行く前に済ませたほうがいいですよ。締め切りは今日の五時ですから。 男: わかりました。そうします。",
         "itemType": "task-based"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q03.mp3",
-        "question": "男の人と女の人が話しています。男の人はこの後まず何をしますか。",
+        "question": "美容院で店長と女の店員が話しています。女の店員はこのあとまず何をしますか。",
         "options": [
-          "電車に乗る",
-          "タクシーを呼ぶ",
-          "バスを待つ",
-          "歩いて行く"
+          "予約の客に時間をずらせないか聞く",
+          "タオルを洗濯する",
+          "新しい店員に仕事を教える",
+          "足りない薬を買いに行く"
         ],
-        "answer": 1,
-        "explanation": "男: 駅に着いたけど、電車が止まってるみたいだ。女の: え、どうして？男: 事故があったらしい。女の: それならバスで行く？男: バスは時間がかかるし。女の: タクシーはどう？男: そうだね。タクシーの方が早い。女の: それなら呼ぼう。男: うん、アプリで呼ぶよ。女の: 気をつけてね。→ 最終決定: タクシーを呼ぶ。",
+        "answer": 0,
+        "explanation": "男: 山口さんが熱を出して、今日は休むって。 女: えっ、午後は予約がいっぱいですよね。 男: うん。二時のお客さん二人が重なってしまうんだ。 女: 新しく入った人にお願いするわけには。 男: まだ一人で任せるのは早いよ。どちらかに三時にしていただけないか、電話してみてくれる？ 女: はい。タオルの洗濯が途中なんですけど。 男: それは僕が代わるから、お客さんが家を出る前に、急いで。",
         "itemType": "task-based"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q04.mp3",
-        "question": "男の人と女の人が話しています。女の人はこの後まず何をしますか。",
+        "question": "電話で母親と息子が話しています。息子はこのあとまず何をしますか。",
         "options": [
-          "資料をコピーする",
-          "会議室を予約する",
-          "上司に報告する",
-          "メールを送る"
+          "米を買いに行く",
+          "風呂を掃除する",
+          "宅配の荷物を受け取る手続きをする",
+          "冷蔵庫の肉を冷凍する"
         ],
         "answer": 3,
-        "explanation": "男: 明日の会議、資料の準備は終わった？女の: うん、終わったよ。でも、会議の時間が変更になったみたい。男: え、何時に？女の: 午後3時から4時に。男: それなら参加者に知らせないと。女の: そうだね。メールで送ろうか。男: うん、それがいい。女の: わかった。今から送る。男: お願い。→ 最終決定: メールを送る。",
+        "explanation": "女: もしもし、悪いんだけど、残業になりそうなの。 男: じゃ、ご飯炊いとこうか。 女: お米、切らしてるのよ。帰りに買うからいい。それより、冷蔵庫に肉があるでしょう。今日使うつもりだったけど、明日までもたないと思うの。 男: 凍らせとけばいいの？ 女: そう。出しっぱなしにしないで、すぐやってね。 男: 宅配が来るんじゃなかった？ 女: 八時以降にしてもらったから平気。お風呂はあとでいいわ。",
         "itemType": "task-based"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q05.mp3",
-        "question": "男の人と女の人が話しています。男の人はこの後まず何をしますか。",
+        "question": "市役所で男の人が係の人と話しています。男の人はこのあとまず何をしますか。",
         "options": [
-          "薬を買う",
-          "病院に行く",
-          "家で休む",
-          "仕事を続ける"
+          "手数料を払う",
+          "写真を撮りに行く",
+          "受付の番号の紙を取る",
+          "申請書に記入する"
         ],
         "answer": 1,
-        "explanation": "女の: 顔色が悪いけど、大丈夫？男: ちょっと熱があるみたい。女の: どのくらい？男: 38度。女の: それなら病院に行った方がいいよ。男: 薬を飲めば治ると思うんだけど。女の: 38度は高すぎるよ。無理しないで。男: そうか。女の: うん、病院に行こう。男: わかった。病院に行くよ。→ 最終決定: 病院に行く。",
+        "explanation": "男: このカードを作り直したいんですが。 女: でしたら、申請書のご記入と、写真が一枚必要です。 男: 写真は持ってきました。 女: 拝見します。ああ、これは一年以上前のものではありませんか。 男: ええ、まあ。 女: 六か月以内に撮影したものに限られるんです。建物の出口の横に撮影機があります。 男: 先に書類を書いてもいいですか。 女: 四時半を過ぎると機械が使えなくなりますので、そちらを先になさったほうが。番号札はお戻りになってからで結構です。 男: じゃ、行ってきます。",
         "itemType": "task-based"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q06.mp3",
-        "question": "男の人と女の人が話しています。女の人はこの後まず何をしますか。",
+        "question": "会社で課長と女の人が話しています。女の人はこのあとまず何をしますか。",
         "options": [
-          "新しいのを買う",
-          "修理に出す",
-          "友達に借りる",
-          "何もしない"
+          "商品の値段を計算し直す",
+          "客に送る見本を包む",
+          "発表の資料に写真を入れる",
+          "部長に予定を確認する"
         ],
-        "answer": 1,
-        "explanation": "男: この傘、壊れちゃったね。女の: 本当だ。骨が曲がってる。男: 新しいのを買った方がいい？女の: まだ使えると思うよ。修理すれば直るかもしれない。男: 修理に出すの？女の: うん、修理店に持って行く。男: それならそうしよう。女の: うん、明日持って行く。→ 最終決定: 修理に出す。",
+        "answer": 2,
+        "explanation": "男: 午後の発表の資料、目を通したよ。値段の表はよくできてる。 女: ありがとうございます。 男: ただ、文字ばかりで、商品の形が伝わりにくいな。 女: 写真を加えたほうがいいでしょうか。 男: そうだね。昨日撮ったのがあるだろう。 女: はい。実は、お客様への見本も今日中に発送することになっているんですが。 男: それは夕方で間に合うよ。会議は一時からなんだから。 女: わかりました。すぐに取りかかります。",
         "itemType": "task-based"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q07.mp3",
-        "question": "男の人と女の人が話しています。女の人はなぜ遅刻しましたか。",
+        "question": "男の人と女の人が話しています。女の人が転職を決めた一番の理由は何ですか。",
         "options": [
-          "電車が遅れたから",
-          "目覚ましが鳴らなかったから",
-          "道に迷ったから",
-          "会議が長引いたから"
+          "給料に不満があったから",
+          "上司との関係が悪かったから",
+          "残業が多すぎたから",
+          "希望する仕事ができそうにないから"
         ],
-        "answer": 0,
-        "explanation": "男: どうしたの、遅かったね。女の: ごめん。電車が遅れたの。男: 事故？女の: うん、人身事故があったみたい。30分くらい待った。男: 大変だったね。女の: それで、駅から走ってきた。男: 疲れたでしょ。女の: うん、でも着いてよかった。男: 次回は早く出発した方がいいね。女の: そうだね。→ 理由: 電車が遅れたから。",
+        "answer": 3,
+        "explanation": "男: 会社、辞めるんだって？残業がきついって言ってたもんね。 女: まあ、それは前よりましになったんだけど。 男: じゃ、給料？ 女: 多いとは言えないけど、不満ってほどじゃない。 男: 上司は？ 女: むしろ、よくしてもらってた。ただ、私、商品の企画がやりたくて入ったでしょう。三年たっても回ってくるのは事務ばかりで、この先も変わりそうにないってわかったの。",
         "itemType": "point"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q08.mp3",
-        "question": "男の人と女の人が話しています。女の人は何時に着きましたか。",
+        "question": "ラジオで女の人が農家の男の人に聞いています。男の人が一番苦労したことは何だと言っていますか。",
         "options": [
-          "9時",
-          "9時半",
-          "10時",
-          "10時半"
+          "近所の人に信用してもらうこと",
+          "朝早く起きること",
+          "天気に合わせて作業すること",
+          "作物を売る相手を見つけること"
         ],
-        "answer": 2,
-        "explanation": "男: 何時に着いたの？女の: 10時頃。男: 予定より少し遅かったね。女の: うん、バスが混んでて。男: 9時半の予定だったよね。女の: そう。でも、10分くらいの遅れで済んだからよかった。男: そうだね。次の予定は？女の: 11時から会議。男: それなら間に合うね。→ 着いた時間: 10時。",
+        "answer": 3,
+        "explanation": "女: 会社を辞めて農業を始められたそうですが、大変だったことは。 男: 早起きはすぐ慣れました。天気に左右されるのも、覚悟の上でしたし。 女: 地域の方とのお付き合いは。 男: これがありがたいことに、皆さん親切で、畑のことは一から教えていただきました。困ったのはその先です。いいものができても、買ってくれるところがなければどうにもならない。何軒も店を回っては断られました。",
         "itemType": "point"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q09.mp3",
-        "question": "男の人と女の人が話しています。男の人はなぜ会議を延期しましたか。",
+        "question": "女の人と男の人が話しています。男の人はどうして旅行を取りやめましたか。",
         "options": [
-          "資料が足りなかったから",
-          "参加者が来られなかったから",
-          "会場が使えなかったから",
-          "上司が忙しかったから"
+          "飛行機が飛ばなくなったから",
+          "家族の具合が悪くなったから",
+          "仕事の予定が入ったから",
+          "費用が足りなくなったから"
         ],
-        "answer": 2,
-        "explanation": "女の: 明日の会議、延期になったって聞いたけど。男: うん、会場が使えなくなったんだ。女の: どうして？男: 他の部署が先に予約してたみたい。女の: それなら仕方ないね。男: うん、来週の月曜日に変更した。女の: 参加者には連絡した？男: うん、メールで送った。女の: よかった。→ 理由: 会場が使えなかったから。",
+        "answer": 1,
+        "explanation": "女: あれ、今ごろ沖縄じゃなかったの？ 男: それが、行けなくなっちゃって。 女: 台風？ 男: 台風はそれてくれて、飛行機も普通に飛んでたんだ。 女: じゃあ、また急な仕事？ 男: 休みはちゃんと取れたんだけどね。出発の前の晩に、父が腰を痛めて動けなくなって。母一人じゃ世話できないから。 女: それは大変だったね。 男: 取り消し料はかかったけど、仕方ないよ。",
         "itemType": "point"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q10.mp3",
-        "question": "男の人と女の人が話しています。女の人は何を買いましたか。",
+        "question": "会社で男の人と女の人が話しています。女の人は今度の社員食堂の何がいいと言っていますか。",
         "options": [
-          "本",
-          "CD",
-          "DVD",
-          "雑誌"
+          "値段が下がったこと",
+          "席が増えて待たなくなったこと",
+          "一人分の量を選べるようになったこと",
+          "料理の種類が増えたこと"
         ],
-        "answer": 1,
-        "explanation": "男: 最近何か買った？女の: CDを買ったの。男: 何のCD？女の: 好きな歌手の新しいアルバム。男: いくらだった？女の: 3000円くらい。男: いいね。私も聴いてみたい。女の: 貸してあげるよ。男: ありがとう。→ 買ったもの: CD。",
+        "answer": 2,
+        "explanation": "男: 食堂、新しくなってどう？僕は種類が増えてうれしいけど。 女: 迷うから、私はそんなに。 男: 席が広くなったよね。 女: でも、相変わらず昼は並ぶでしょう。値段もちょっと上がったし。ただね、ご飯もおかずも、小さいのが頼めるようになったじゃない。前は残すのが悪くて、無理して食べてたから、あれは本当に助かる。",
         "itemType": "point"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q11.mp3",
-        "question": "男の人と女の人が話しています。男の人は何時まで働きますか。",
+        "question": "大学で先生が学生に話しています。先生は学生の発表の何が問題だったと言っていますか。",
         "options": [
-          "5時",
-          "6時",
-          "7時",
-          "8時"
+          "調べた量が足りないこと",
+          "自分の意見がはっきりしないこと",
+          "声が小さくて聞き取りにくいこと",
+          "時間を大幅に超えたこと"
         ],
-        "answer": 2,
-        "explanation": "女の: 今日は何時まで？男: 7時まで残業。女の: 大変だね。男: うん、でも明日の会議の資料を仕上げないと。女の: 8時までじゃないの？男: いや、7時で終わる予定。女の: それならよかった。男: うん、7時過ぎには帰れると思う。→ 働く時間: 7時まで。",
+        "answer": 1,
+        "explanation": "男: 発表、お疲れさま。よく調べてあったね。 女: ありがとうございます。声が小さくなかったでしょうか。 男: 後ろまで届いていたよ。時間も少し過ぎたけど、あのくらいは構わない。気になったのは、いろいろな人の考えを紹介するだけで終わってしまったことだ。それを読んで、君はどう考えたのか。そこが聞きたかったな。",
         "itemType": "point"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q12.mp3",
-        "question": "男の人と女の人が話しています。女の人はどこに住んでいますか。",
+        "question": "電器店で店の人と女の人が話しています。女の人はどうしてこの掃除機に決めましたか。",
         "options": [
-          "東京",
-          "大阪",
-          "京都",
-          "名古屋"
+          "軽くて階段でも使いやすいから",
+          "音が静かだから",
+          "ごみを吸う力が強いから",
+          "値段が予算内だから"
         ],
         "answer": 1,
-        "explanation": "男: どこに住んでるの？女の: 大阪。男: 大阪はいいところだね。女の: うん、食べ物がおいしいし。男: どの辺？女の: 梅田の近く。男: 便利だね。女の: うん、駅から5分だから。男: いいな。→ 住んでいる場所: 大阪。",
+        "explanation": "男: こちらは吸う力が一番強い型です。 女: 力はそれほど求めていないんです。 男: では、こちらは軽いので、階段の掃除も楽ですよ。 女: うち、階段はなくて。 男: それでしたら、こちらは少々お高くなりますが、音がほとんど気になりません。 女: 帰りが遅いので、夜にかけることが多いんです。予算は超えるけど、これなら近所に気を使わずに済みそう。これにします。",
         "itemType": "point"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q13.mp3",
-        "question": "男の人が話しています。この人は何について話していますか。",
+        "question": "テレビで女の人が話しています。何について話していますか。",
         "options": [
-          "旅行の計画",
-          "仕事の報告",
-          "健康の話",
-          "家族の話"
+          "野菜を安く買う方法",
+          "食品を無駄にしないための買い物の工夫",
+          "冷蔵庫の正しい掃除の仕方",
+          "体にいい料理の作り方"
         ],
-        "answer": 2,
-        "explanation": "男: 最近、運動を始めました。毎朝30分歩いています。最初は大変でしたが、今では習慣になりました。食事にも気をつけて、野菜を多く取るようにしています。おかげで体調が良くなりました。体重も3キロ減りました。これからも続けて、健康な生活を送りたいと思います。→ 主なテーマ: 健康の話。",
+        "answer": 1,
+        "explanation": "女: 安いからといって、ついまとめて買ってしまい、結局使いきれずに捨ててしまった。そんな経験はありませんか。これでは、節約のつもりが、かえって損をしていることになります。出かける前に、冷蔵庫の中を写真に撮っておいてください。そして、三日で食べきれる分だけを買う。たったこれだけで、捨てるものはぐっと減りますよ。",
         "itemType": "summary"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q14.mp3",
-        "question": "女の人が話しています。この人は何について話していますか。",
+        "question": "講演会で男の人が話しています。何について話していますか。",
         "options": [
-          "新しい技術",
-          "環境問題",
-          "教育の重要性",
-          "医療の進歩"
+          "失敗を次に生かすための考え方",
+          "失敗しないための準備の方法",
+          "部下をしかるときの注意点",
+          "成功した会社の歴史"
         ],
-        "answer": 1,
-        "explanation": "女: 地球温暖化が深刻になっています。一人一人ができることがあります。省エネを心がけ、不要な電気を消しましょう。リサイクルにも協力してください。公共交通機関を利用することも大切です。小さなことの積み重ねが、未来の地球を守ることにつながります。→ 主なテーマ: 環境問題。",
+        "answer": 0,
+        "explanation": "男: 仕事でミスをすると、二度と起こすまいと思うあまり、新しいことを避けるようになる人がいます。しかし、それではもったいない。大事なのは、落ち込むことでも、忘れることでもありません。何が原因だったのかを、自分を責めずに書き出してみるんです。そうすれば、失敗は次の挑戦のための材料になります。",
         "itemType": "summary"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q15.mp3",
-        "question": "男の人が話しています。この人は何について話していますか。",
+        "question": "留守番電話に男の人のメッセージが入っています。男の人が一番伝えたいことは何ですか。",
         "options": [
-          "日本の文化",
-          "仕事の経験",
-          "大学生活",
-          "趣味の話"
+          "修理の日を延期してほしい",
+          "修理の料金が変わった",
+          "訪問する前に部品の番号を知らせてほしい",
+          "部品がなくて修理ができない"
         ],
-        "answer": 1,
-        "explanation": "男: 入社して3ヶ月が経ちました。新人研修では先輩から多くのことを学びました。最初は分からないことばかりで不安でしたが、少しずつ仕事に慣れてきました。失敗もしましたが、その度に先輩に助けてもらいました。これからも成長し続けたいです。→ 主なテーマ: 仕事の経験。",
+        "answer": 2,
+        "explanation": "男: 中村電器の小林です。あさっての修理の件でご連絡しました。お時間は予定どおり伺えますし、料金も先日お伝えしたとおりです。ただ、古い型ですと、部品を取り寄せる必要がある場合がございます。当日にお持ちできるよう、機械の裏にある番号を、明日の昼までにお電話でお教えいただけないでしょうか。よろしくお願いいたします。",
         "itemType": "summary"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q16.mp3",
-        "question": "男の人が話しています。男の人はこの後何と言いますか。",
+        "question": "取引先の会社で、担当の人がいつ戻るか知りたいです。何と言いますか。",
         "options": [
-          "すみません、もう一度お願いします",
-          "ありがとうございます、助かりました",
-          "それはいい考えですね",
-          "分かりました、やってみます"
+          "何時ごろお戻りになる予定でしょうか。",
+          "何時ごろ戻らせていただきましょうか。",
+          "何時ごろお戻しすればよろしいですか。"
         ],
-        "answer": 1,
-        "explanation": "状況: 友達が重い荷物を持ってくれた。男: ありがとう。本当に助かったよ。→ 自然な返答: ありがとうございます、助かりました。",
-        "itemType": "verbal"
+        "answer": 0,
+        "explanation": "取引先の会社で、担当の人がいつ戻るか知りたいです。何と言いますか。",
+        "itemType": "verbal",
+        "imagePrompt": "Tamu bertanya di meja resepsionis kantor"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q17.mp3",
-        "question": "女の人が話しています。女の人はこの後何と言いますか。",
+        "question": "部長が重そうな荷物を持っています。何と言いますか。",
         "options": [
-          "お先に失礼します",
-          "お疲れ様でした",
-          "ご苦労様です",
-          "お邪魔しました"
+          "お持ちになりますか。",
+          "よろしければ、お持ちしましょうか。",
+          "持っていただけますか。"
         ],
-        "answer": 0,
-        "explanation": "状況: 女の人が仕事が終わって先に帰る。女の: お疲れ様でした。明日もよろしくお願いします。→ 自然な発話: お先に失礼します。",
-        "itemType": "verbal"
+        "answer": 1,
+        "explanation": "部長が重そうな荷物を持っています。何と言いますか。",
+        "itemType": "verbal",
+        "imagePrompt": "Karyawan menghampiri kepala bagian yang membawa kardus"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q18.mp3",
-        "question": "男の人が話しています。男の人はこの後何と言いますか。",
+        "question": "会議の時間に遅れそうなので、先に始めてほしいです。何と言いますか。",
         "options": [
-          "どういたしまして",
-          "こちらこそ",
-          "お気をつけて",
-          "ごめんなさい"
+          "先に始めさせてもらえませんか。",
+          "先に始めてもかまいませんか。",
+          "先に始めていただいてもよろしいですか。"
         ],
-        "answer": 0,
-        "explanation": "状況: 友達が「ありがとう」と言った。男: どういたしまして。いつでも言ってね。→ 自然な返答: どういたしまして。",
-        "itemType": "verbal"
+        "answer": 2,
+        "explanation": "会議の時間に遅れそうなので、先に始めてほしいです。何と言いますか。",
+        "itemType": "verbal",
+        "imagePrompt": "Orang menelepon sambil berlari"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q19.mp3",
-        "question": "女の人が話しています。女の人はこの後何と言いますか。",
+        "question": "隣の部屋の人の音楽がうるさいので、注意します。何と言いますか。",
         "options": [
-          "よろしくお願いします",
-          "お待たせしました",
-          "失礼しました",
-          "お邪魔しました"
+          "すみません、もう少し音を下げていただけると助かるんですが。",
+          "すみません、もう少し音を下げさせていただきます。",
+          "すみません、音を下げてさしあげましょうか。"
         ],
-        "answer": 1,
-        "explanation": "状況: 女の人が約束の時間に遅れて到着した。女の: すみません、電車が遅れて。→ 自然な発話: お待たせしました。",
-        "itemType": "verbal"
+        "answer": 0,
+        "explanation": "隣の部屋の人の音楽がうるさいので、注意します。何と言いますか。",
+        "itemType": "verbal",
+        "imagePrompt": "Orang mengetuk pintu tetangga yang berisik"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q20.mp3",
-        "question": "男の人が言いました。「すみません、この電車は新宿に行きますか。」女の人は何と答えますか。",
+        "question": "あれ、部長、もうお帰りになったんじゃなかったの？",
         "options": [
-          "はい、行きます",
-          "いいえ、行きません",
-          "分かりません",
-          "次の電車です"
+          "それが、忘れ物をなさったらしくて。",
+          "ええ、まだ帰っていらっしゃいません。",
+          "じゃ、お先に失礼します。"
         ],
         "answer": 0,
-        "explanation": "男: すみません、この電車は新宿に行きますか。女: はい、行きます。新宿で降りるなら、次の駅です。男: ありがとうございます。→ 自然な返答: はい、行きます。",
+        "explanation": "女: あれ、部長、もうお帰りになったんじゃなかったの？",
         "itemType": "quick-response"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q21.mp3",
-        "question": "男の人が言いました。「明日の会議は何時からですか。」女の人は何と答えますか。",
+        "question": "この仕事、君に頼むんじゃなかったよ。",
         "options": [
-          "10時からです",
-          "10時までです",
-          "10時に終わります",
-          "10時でした"
+          "はい、喜んでお引き受けします。",
+          "ご期待に添えず、申し訳ありません。",
+          "いえ、頼んでくだされば、やりましたのに。"
         ],
-        "answer": 0,
-        "explanation": "男: 明日の会議は何時からですか。女: 10時からです。会議室は3階の301号室です。男: 分かりました。ありがとうございます。→ 自然な返答: 10時からです。",
+        "answer": 1,
+        "explanation": "男: この仕事、君に頼むんじゃなかったよ。",
         "itemType": "quick-response"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q22.mp3",
-        "question": "男の人が言いました。「この本、読んだことがありますか。」女の人は何と答えますか。",
+        "question": "せっかく来てもらったのに、何のおかまいもしませんで。",
         "options": [
-          "はい、読みました",
-          "はい、読みます",
-          "いいえ、読みません",
-          "いいえ、読みませんでした"
+          "いいえ、かまいませんよ、どうぞ。",
+          "ええ、また来てもらいます。",
+          "とんでもない。すっかりごちそうになりました。"
         ],
-        "answer": 0,
-        "explanation": "男: この本、読んだことがありますか。女: はい、読みました。とても面白い本ですよ。男: 私も読んでみます。→ 自然な返答: はい、読みました。",
+        "answer": 2,
+        "explanation": "女: せっかく来てもらったのに、何のおかまいもしませんで。",
         "itemType": "quick-response"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q23.mp3",
-        "question": "男の人が言いました。「この駅で降りますか。」女の人は何と答えますか。",
+        "question": "山田さん、今日はどうも仕事どころじゃなさそうだね。",
         "options": [
-          "はい、降ります",
-          "いいえ、降りません",
-          "はい、乗ります",
-          "いいえ、乗りません"
+          "お子さんが熱を出したそうですよ。",
+          "ええ、仕事がはかどっていますね。",
+          "どこで仕事をしているんでしょうね。"
         ],
         "answer": 0,
-        "explanation": "男: この駅で降りますか。女: はい、降ります。ここで乗り換えます。男: あ、そうですか。お気をつけて。→ 自然な返答: はい、降ります。",
+        "explanation": "男: 山田さん、今日はどうも仕事どころじゃなさそうだね。",
         "itemType": "quick-response"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q24.mp3",
-        "question": "男の人が言いました。「この資料、コピーしてもらえますか。」女の人は何と答えますか。",
+        "question": "こんなに降るなら、傘、持ってくるんだった。",
         "options": [
-          "はい、コピーします",
-          "いいえ、コピーしません",
-          "はい、読みます",
-          "いいえ、読みません"
+          "持ってきて正解でしたね。",
+          "よかったら、駅まで入っていきませんか。",
+          "じゃ、持ってこなくてもよかったんですね。"
         ],
-        "answer": 0,
-        "explanation": "男: この資料、コピーしてもらえますか。女: はい、コピーします。何部必要ですか。男: 5部お願いします。女: わかりました。→ 自然な返答: はい、コピーします。",
+        "answer": 1,
+        "explanation": "女: こんなに降るなら、傘、持ってくるんだった。",
         "itemType": "quick-response"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q25.mp3",
-        "question": "男の人が言いました。「この仕事、明日までに終わりますか。」女の人は何と答えますか。",
+        "question": "悪いけど、コピー、ついでにこれもお願いできる？",
         "options": [
-          "はい、終わります",
-          "いいえ、終わりません",
-          "はい、始めます",
-          "いいえ、始めません"
+          "いえ、ついでで結構です。",
+          "じゃ、お願いしてもいいですか。",
+          "いいですよ。何部ずつ要りますか。"
         ],
-        "answer": 0,
-        "explanation": "男: この仕事、明日までに終わりますか。女: はい、終わります。今夜中に仕上げます。男: お願いします。→ 自然な返答: はい、終わります。",
+        "answer": 2,
+        "explanation": "男: 悪いけど、コピー、ついでにこれもお願いできる？",
         "itemType": "quick-response"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q26.mp3",
-        "question": "男の人が言いました。「この映画、面白いですか。」女の人は何と答えますか。",
+        "question": "試験、受けるだけ受けてみたら？",
         "options": [
-          "はい、面白いです",
-          "いいえ、面白くないです",
-          "はい、つまらないです",
-          "いいえ、つまらなくないです"
+          "そうだね。だめでもともとだし。",
+          "うん、もう受けてみたところ。",
+          "いや、受けたかいがあったよ。"
         ],
         "answer": 0,
-        "explanation": "男: この映画、面白いですか。女: はい、面白いです。アクションシーンがすごいですよ。男: 私も観てみます。→ 自然な返答: はい、面白いです。",
+        "explanation": "女: 試験、受けるだけ受けてみたら？",
         "itemType": "quick-response"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q27.mp3",
-        "question": "男の人が言いました。「この道、右に曲がりますか。」女の人は何と答えますか。",
+        "question": "連絡してくれれば、迎えに行ったのに。",
         "options": [
-          "はい、曲がります",
-          "いいえ、曲がりません",
-          "はい、直進します",
-          "いいえ、直進しません"
+          "じゃ、今から連絡してくれる？",
+          "こんな遅い時間に悪いと思って。",
+          "うん、迎えに来てくれて助かった。"
         ],
-        "answer": 0,
-        "explanation": "男: この道、右に曲がりますか。女: はい、曲がります。次の信号を右です。男: ありがとうございます。→ 自然な返答: はい、曲がります。",
+        "answer": 1,
+        "explanation": "男: 連絡してくれれば、迎えに行ったのに。",
         "itemType": "quick-response"
       },
       {
         "audioUrl": "/audio/jlpt/n3/set1-q28.mp3",
-        "question": "男の人が言いました。「この荷物、重いですか。」女の人は何と答えますか。",
+        "question": "彼がそんなことを言うはずがないと思うけど。",
         "options": [
-          "はい、重いです",
-          "いいえ、重くないです",
-          "はい、軽いです",
-          "いいえ、軽くないです"
+          "うん、言うと思ってた。",
+          "じゃ、言わないでおくよ。",
+          "でも、この耳で確かに聞いたんだ。"
         ],
-        "answer": 0,
-        "explanation": "男: この荷物、重いですか。女: はい、重いです。中身が本なので。男: 手伝いましょうか。女: お願いします。→ 自然な返答: はい、重いです。",
+        "answer": 2,
+        "explanation": "女: 彼がそんなことを言うはずがないと思うけど。",
         "itemType": "quick-response"
       }
     ]
