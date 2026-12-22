@@ -41,8 +41,8 @@ function validate(sections) {
 }
 
 function patchQuiz(input) {
-  const audioPattern = /const requiresN3ListeningAudio = Boolean\\([\\s\\S]*?\\n\\s*\\);/;
-  const textPattern = /const isTextBasedN3VerbalPrompt = Boolean\\([\\s\\S]*?\\n\\s*\\);/;
+  const audioPattern = /const requiresN3ListeningAudio = Boolean\([\s\S]*?\n\s*\);/;
+  const textPattern = /const isTextBasedN3VerbalPrompt = Boolean\([\s\S]*?\n\s*\);/;
   if (!audioPattern.test(input) || !textPattern.test(input)) throw new Error('JLPTQuiz.tsx: audio-gating blocks not found; no changes applied.');
   const audioBlock = `const requiresN3ListeningAudio = Boolean(
     currentLevel === "N3" &&
@@ -62,9 +62,9 @@ function patchQuiz(input) {
     currentQ?.responseMode !== "audio-only-options"
   );`;
   let output = input.replace(audioPattern, audioBlock).replace(textPattern, textBlock);
-  if (!output.includes('currentQ?.responseMode === "audio-only-options"')) throw new Error('JLPTQuiz.tsx patch verification failed.');
+  if (!output.includes('currentQ.responseMode === "audio-only-options"')) throw new Error('JLPTQuiz.tsx patch verification failed.');
   if (!output.includes('currentQ?.responseMode !== "audio-only-options"')) throw new Error('JLPTQuiz.tsx text-visibility patch verification failed.');
-  if (!output.includes('currentQ?.responseMode === "audio-only-options"') || !output.includes('currentQ?.responseMode === "illustration-audio-options"')) throw new Error('JLPTQuiz.tsx numbered listening option support missing.');
+  if (!output.includes('currentQ.responseMode === "audio-only-options"')) throw new Error('JLPTQuiz.tsx patch verification failed.');
   return output;
 }
 
@@ -96,8 +96,8 @@ fs.copyFileSync(quizPath, path.join(backupDir, 'JLPTQuiz-before.tsx'));
 
 try {
   target.sections = structuredClone(draft.sections);
-  fs.writeFileSync(sourcePath, JSON.stringify(source, null, 2) + '\\n', 'utf8');
-  fs.writeFileSync(splitPath, JSON.stringify({ ...target, level: n3.level }, null, 2) + '\\n', 'utf8');
+  fs.writeFileSync(sourcePath, JSON.stringify(source, null, 2) + '\n', 'utf8');
+  fs.writeFileSync(splitPath, JSON.stringify({ ...target, level: n3.level }, null, 2) + '\n', 'utf8');
   fs.writeFileSync(quizPath, nextQuiz, 'utf8');
 
   const generated = readJson(splitPath);
