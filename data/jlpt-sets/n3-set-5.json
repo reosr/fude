@@ -1666,7 +1666,8 @@
           "3"
         ],
         "dialogue": [],
-        "image": "/images/jlpt/n3/set5/q16.svg"
+        "image": "/images/jlpt/panel-5.png",
+        "imageCropPosition": "0% 0%"
       },
       {
         "question": "友達が引っ越しを手伝ってくれました。感謝の気持ちを伝えます。何と言いますか。",
@@ -1687,7 +1688,8 @@
           "3"
         ],
         "dialogue": [],
-        "image": "/images/jlpt/n3/set5/q17.svg"
+        "image": "/images/jlpt/panel-5.png",
+        "imageCropPosition": "100% 0%"
       },
       {
         "question": "レストランで友人と食事をしました。会計を別々にしたいと店員に伝えます。何と言いますか。",
@@ -1708,7 +1710,8 @@
           "3"
         ],
         "dialogue": [],
-        "image": "/images/jlpt/n3/set5/q18.svg"
+        "image": "/images/jlpt/panel-5.png",
+        "imageCropPosition": "0% 100%"
       },
       {
         "question": "同僚から仕事を効率よく進める方法を教えてもらいました。その方法を試すと伝えます。何と言いますか。",
@@ -1729,7 +1732,8 @@
           "3"
         ],
         "dialogue": [],
-        "image": "/images/jlpt/n3/set5/q19.svg"
+        "image": "/images/jlpt/panel-5.png",
+        "imageCropPosition": "100% 100%"
       },
       {
         "question": "この資料、明日までに確認していただけますか。",
