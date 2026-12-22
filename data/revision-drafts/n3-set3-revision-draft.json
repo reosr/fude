@@ -1,0 +1,1938 @@
+{
+  "id": "n3-set-3",
+  "level": "N3",
+  "revision_status": "draft-full-revision",
+  "sections": {
+    "vocab": [
+      {
+        "question": "「印象」の読み方はどれですか。",
+        "options": [
+          "いんじょう",
+          "いんしょう",
+          "いんそう",
+          "いんしょ"
+        ],
+        "answer": 1,
+        "explanation": "「印象」は「いんしょう」と読み、人や物事を見聞きしたときに心に残る感じを表します。",
+        "itemType": "kanji-reading",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「努力」の読み方はどれですか。",
+        "options": [
+          "どりょく",
+          "とうりょく",
+          "どりき",
+          "どうりょく"
+        ],
+        "answer": 0,
+        "explanation": "「努力」は「どりょく」と読みます。意味と一緒に読み方を覚えましょう。",
+        "itemType": "kanji-reading",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「状況」の読み方はどれですか。",
+        "options": [
+          "じょうたい",
+          "じょうけん",
+          "じょうこう",
+          "じょうきょう"
+        ],
+        "answer": 3,
+        "explanation": "「状況」は「じょうきょう」と読みます。意味と一緒に読み方を覚えましょう。",
+        "itemType": "kanji-reading",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「誤解」の読み方はどれですか。",
+        "options": [
+          "ごけ",
+          "こうかい",
+          "ごかい",
+          "ごがい"
+        ],
+        "answer": 2,
+        "explanation": "「誤解」は「ごかい」と読みます。意味と一緒に読み方を覚えましょう。",
+        "itemType": "kanji-reading",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「手続き」の読み方はどれですか。",
+        "options": [
+          "てづつき",
+          "てつづき",
+          "てつずき",
+          "てづずき"
+        ],
+        "answer": 1,
+        "explanation": "「手続き」は「てつづき」と読み、何かを行うために必要な決まった処理や順序を表します。",
+        "itemType": "kanji-reading",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「費用」の読み方はどれですか。",
+        "options": [
+          "ひよう",
+          "ひゆう",
+          "びよう",
+          "ひおう"
+        ],
+        "answer": 0,
+        "explanation": "「費用」は「ひよう」と読みます。意味と一緒に読み方を覚えましょう。",
+        "itemType": "kanji-reading",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「態度」の読み方はどれですか。",
+        "options": [
+          "だいど",
+          "たいと",
+          "たいとう",
+          "たいど"
+        ],
+        "answer": 3,
+        "explanation": "「態度」は「たいど」と読みます。意味と一緒に読み方を覚えましょう。",
+        "itemType": "kanji-reading",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「適切」の読み方はどれですか。",
+        "options": [
+          "てきぜつ",
+          "できせつ",
+          "てきせつ",
+          "てっきり"
+        ],
+        "answer": 2,
+        "explanation": "「適切」は「てきせつ」と読みます。意味と一緒に読み方を覚えましょう。",
+        "itemType": "kanji-reading",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「期限」の読み方はどれですか。",
+        "options": [
+          "きかん",
+          "きげん",
+          "ぎげん",
+          "きけん"
+        ],
+        "answer": 1,
+        "explanation": "「期限」は「きげん」と読みます。意味と一緒に読み方を覚えましょう。",
+        "itemType": "kanji-reading",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「許可」の読み方はどれですか。",
+        "options": [
+          "きょか",
+          "きょうか",
+          "きょが",
+          "こか"
+        ],
+        "answer": 0,
+        "explanation": "「許可」は「きょか」と読みます。意味と一緒に読み方を覚えましょう。",
+        "itemType": "kanji-reading",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「しょうたい」の正しい書き方はどれですか。",
+        "options": [
+          "紹介",
+          "承待",
+          "招体",
+          "招待"
+        ],
+        "answer": 3,
+        "explanation": "正解は「招待」です。人を会や場所に呼ぶことです。",
+        "itemType": "orthography",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「きょうりょく」の正しい書き方はどれですか。",
+        "options": [
+          "強力",
+          "教力",
+          "協力",
+          "共同"
+        ],
+        "answer": 2,
+        "explanation": "正解は「協力」です。同じ目的のために力を合わせることです。",
+        "itemType": "orthography",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「しゅうかん」の正しい書き方はどれですか。",
+        "options": [
+          "週間",
+          "習慣",
+          "週刊",
+          "収館"
+        ],
+        "answer": 1,
+        "explanation": "正解は「習慣」です。いつも繰り返して行う行動ややり方です。",
+        "itemType": "orthography",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「せいこう」の正しい書き方はどれですか。",
+        "options": [
+          "成功",
+          "正行",
+          "成幸",
+          "製功"
+        ],
+        "answer": 0,
+        "explanation": "正解は「成功」です。目標を達成することです。",
+        "itemType": "orthography",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「けっか」の正しい書き方はどれですか。",
+        "options": [
+          "決課",
+          "結課",
+          "決果",
+          "結果"
+        ],
+        "answer": 3,
+        "explanation": "正解は「結果」です。行動や出来事のあとに生じたものです。",
+        "itemType": "orthography",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「たいせつ」の正しい書き方はどれですか。",
+        "options": [
+          "大接",
+          "対切",
+          "大切",
+          "大節"
+        ],
+        "answer": 2,
+        "explanation": "正解は「大切」です。重要であることを表します。",
+        "itemType": "orthography",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「ちゅうもく」の正しい書き方はどれですか。",
+        "options": [
+          "中目",
+          "注目",
+          "注木",
+          "仲目"
+        ],
+        "answer": 1,
+        "explanation": "正解は「注目」です。注意して見ることです。",
+        "itemType": "orthography",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「へんこう」の正しい書き方はどれですか。",
+        "options": [
+          "変更",
+          "変行",
+          "返校",
+          "変効"
+        ],
+        "answer": 0,
+        "explanation": "正解は「変更」です。決まっていた内容を変えることです。",
+        "itemType": "orthography",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「ほうほう」の正しい書き方はどれですか。",
+        "options": [
+          "方報",
+          "放法",
+          "方訪",
+          "方法"
+        ],
+        "answer": 3,
+        "explanation": "正解は「方法」です。何かを行うためのやり方です。",
+        "itemType": "orthography",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「けんこう」の正しい書き方はどれですか。",
+        "options": [
+          "健校",
+          "建康",
+          "健康",
+          "健光"
+        ],
+        "answer": 2,
+        "explanation": "正解は「健康」です。体や心の状態がよいことです。",
+        "itemType": "orthography",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "電車が事故で止まったため、会社に遅れることを上司に（　）しました。",
+        "options": [
+          "参加",
+          "連絡",
+          "招待",
+          "反対"
+        ],
+        "answer": 1,
+        "explanation": "遅れることを相手に知らせるので「連絡する」が自然です。",
+        "itemType": "contextually-defined-expressions",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "会議の開始時間が変わったので、予定表を（　）しました。",
+        "options": [
+          "変更",
+          "確認",
+          "比較",
+          "利用"
+        ],
+        "answer": 0,
+        "explanation": "予定表の内容を新しい時間に変えるため「変更しました」が適切です。",
+        "itemType": "contextually-defined-expressions",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この薬は食事のあとに飲むように、医者から（　）を受けました。",
+        "options": [
+          "注意",
+          "説明",
+          "相談",
+          "指示"
+        ],
+        "answer": 3,
+        "explanation": "医者が患者に具体的な行動を伝えることは「指示」です。",
+        "itemType": "contextually-defined-expressions",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "申し込みの（　）は今週の金曜日です。それを過ぎると受け付けてもらえません。",
+        "options": [
+          "機会",
+          "予定",
+          "期限",
+          "場合"
+        ],
+        "answer": 2,
+        "explanation": "申し込みができる最後の日を示すので「期限」が正解です。",
+        "itemType": "contextually-defined-expressions",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "新しい機械の使い方が分からないので、担当者に（　）しました。",
+        "options": [
+          "招待",
+          "相談",
+          "到着",
+          "出発"
+        ],
+        "answer": 1,
+        "explanation": "分からないことについて助言を求めるので「相談する」が適切です。",
+        "itemType": "contextually-defined-expressions",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この地域では、古い建物を残す活動に多くの住民が（　）しています。",
+        "options": [
+          "参加",
+          "到着",
+          "失敗",
+          "発見"
+        ],
+        "answer": 0,
+        "explanation": "活動に加わることを表す「参加しています」が自然です。",
+        "itemType": "contextually-defined-expressions",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "説明を聞いても、まだ内容を十分に（　）できません。",
+        "options": [
+          "用意",
+          "交換",
+          "通勤",
+          "理解"
+        ],
+        "answer": 3,
+        "explanation": "説明の意味を分かることは「理解する」です。",
+        "itemType": "contextually-defined-expressions",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "大切な書類なので、安全な場所に（　）ください。",
+        "options": [
+          "預けて",
+          "届けて",
+          "置いて",
+          "比べて"
+        ],
+        "answer": 2,
+        "explanation": "書類を安全な場所に保管する意味なので「置いてください」が適切です。",
+        "itemType": "contextually-defined-expressions",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "新しい制度を利用するには、事前に申請書を提出する（　）があります。",
+        "options": [
+          "経験",
+          "必要",
+          "関係",
+          "理由"
+        ],
+        "answer": 1,
+        "explanation": "制度を利用する条件として申請書の提出が求められるので「必要があります」が適切です。",
+        "itemType": "contextually-defined-expressions",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "事故の原因を調べるため、警察は目撃者から話を（　）います。",
+        "options": [
+          "聞いて",
+          "聞かせて",
+          "聞こえて",
+          "聞き直して"
+        ],
+        "answer": 0,
+        "explanation": "目撃者から情報を得る意味なので「話を聞いています」が自然です。",
+        "itemType": "contextually-defined-expressions",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「なるべく早く返事をください」とほぼ同じ意味の文はどれですか。",
+        "options": [
+          "必ず今日中に返事をください。",
+          "返事をしないでください。",
+          "時間があるときだけ返事をください。",
+          "できるだけ早く返事をください。"
+        ],
+        "answer": 3,
+        "explanation": "「なるべく」は「できるだけ」に近く、可能な範囲でそうすることを表します。",
+        "itemType": "paraphrases",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
+        "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「彼はめったに遅刻しない」とほぼ同じ意味の文はどれですか。",
+        "options": [
+          "彼はいつも遅刻する。",
+          "彼は毎日遅刻する。",
+          "彼はほとんど遅刻しない。",
+          "彼は遅刻したことがない。"
+        ],
+        "answer": 2,
+        "explanation": "「めったに～ない」は、そのことがほとんど起こらないという意味です。",
+        "itemType": "paraphrases",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
+        "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「この説明は少し複雑だ」とほぼ同じ意味の文はどれですか。",
+        "options": [
+          "この説明は簡単だ。",
+          "この説明はやや難しい。",
+          "この説明は分かりやすい。",
+          "この説明は必要ない。"
+        ],
+        "answer": 1,
+        "explanation": "「複雑」は理解するのに少し難しさがあることを表します。",
+        "itemType": "paraphrases",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
+        "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「予定をあらかじめ確認した」とほぼ同じ意味の文はどれですか。",
+        "options": [
+          "予定を前もって確認した。",
+          "予定をあとで変更した。",
+          "予定を急に決めた。",
+          "予定を誰にも知らせなかった。"
+        ],
+        "answer": 0,
+        "explanation": "「あらかじめ」は「前もって」と同じ意味です。",
+        "itemType": "paraphrases",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
+        "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「経験」の使い方が最も適切な文はどれですか。",
+        "options": [
+          "昨日、駅で経験を買いました。",
+          "この道は経験が広いです。",
+          "経験を三時に食べました。",
+          "海外で働いた経験があります。"
+        ],
+        "answer": 3,
+        "explanation": "「経験がある」は、実際に何かをしたことがあるという意味です。",
+        "itemType": "usage",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
+        "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「影響」の使い方が最も適切な文はどれですか。",
+        "options": [
+          "影響を駅まで歩きました。",
+          "影響を三つ注文しました。",
+          "雨の影響で試合が中止になりました。",
+          "影響がとても甘かったです。"
+        ],
+        "answer": 2,
+        "explanation": "「～の影響で」は、ある原因によって別のことが起きたことを表します。",
+        "itemType": "usage",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
+        "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「気づく」の使い方が最も適切な文はどれですか。",
+        "options": [
+          "私は昼ご飯を気づきました。",
+          "彼は間違いに気づきました。",
+          "駅で電車を気づきました。",
+          "この本を気づいてください。"
+        ],
+        "answer": 1,
+        "explanation": "「気づく」は、それまで知らなかったことを認識する意味です。",
+        "itemType": "usage",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
+        "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「間に合う」の使い方が最も適切な文はどれですか。",
+        "options": [
+          "会議の開始時間に間に合いました。",
+          "間に合うを机に置きました。",
+          "この料理は間に合って甘いです。",
+          "彼は間に合いを買いました。"
+        ],
+        "answer": 0,
+        "explanation": "「時間に間に合う」は、決められた時刻に遅れないことです。",
+        "itemType": "usage",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
+        "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "「断る」の使い方が最も適切な文はどれですか。",
+        "options": [
+          "私は駅で断るを食べました。",
+          "この部屋は断って広いです。",
+          "明日の天気を断ってください。",
+          "彼は忙しかったので、誘いを断りました。"
+        ],
+        "answer": 3,
+        "explanation": "「誘いを断る」は、招待を受けないと伝えることです。",
+        "itemType": "usage",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
+        "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      }
+    ],
+    "grammar": [
+      {
+        "question": "人口が増える（　）、この地域では新しい学校が次々と建てられるようになりました。",
+        "options": [
+          "につれて",
+          "に対して",
+          "に関して",
+          "に比べて"
+        ],
+        "answer": 0,
+        "explanation": "変化の進行に伴う変化を表す「につれて」が適切です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この薬はよく効く（　）、眠くなることがあります。",
+        "options": [
+          "おかげで",
+          "ところで",
+          "かわりに",
+          "一方で"
+        ],
+        "answer": 3,
+        "explanation": "よい面と別の面を対比する「一方で」が自然です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "何度も説明した（　）、彼はまだ使い方を理解していません。",
+        "options": [
+          "ために",
+          "おかげで",
+          "ものの",
+          "うえで"
+        ],
+        "answer": 2,
+        "explanation": "「ものの」は前の事実に反する結果を述べます。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "資料は明日の会議で使うので、今日中にコピーして（　）ください。",
+        "options": [
+          "みて",
+          "おいて",
+          "しまって",
+          "あり"
+        ],
+        "answer": 1,
+        "explanation": "前もって準備する「～ておく」が適切です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この町に引っ越して（　）、毎朝川の近くを散歩しています。",
+        "options": [
+          "以来",
+          "最中",
+          "ところ",
+          "たび"
+        ],
+        "answer": 0,
+        "explanation": "「以来」はある時点から現在まで続くことを表します。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "会場に入る（　）、受付で名前を確認してください。",
+        "options": [
+          "うちに",
+          "たびに",
+          "おかげで",
+          "際に"
+        ],
+        "answer": 3,
+        "explanation": "「際に」は「～するとき」の改まった表現です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "一度引き受けた（　）、最後まで責任を持って取り組みます。",
+        "options": [
+          "ばかりに",
+          "わりには",
+          "からには",
+          "どころか"
+        ],
+        "answer": 2,
+        "explanation": "「～からには」は、そう決めた以上は責任を持つ意味です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この説明書を読めば、初めての人でも機械を使える（　）なっています。",
+        "options": [
+          "ことに",
+          "ように",
+          "ために",
+          "ものに"
+        ],
+        "answer": 1,
+        "explanation": "可能な状態になるように作られている「～ようになっている」です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "忙しい（　）、毎日少しずつ日本語を勉強しています。",
+        "options": [
+          "ながらも",
+          "うちに",
+          "ところで",
+          "せいで"
+        ],
+        "answer": 0,
+        "explanation": "「ながらも」は逆接を表します。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この問題は難しいですが、解けない（　）ありません。",
+        "options": [
+          "わけが",
+          "ものが",
+          "はずが",
+          "ことは"
+        ],
+        "answer": 3,
+        "explanation": "「～ないことはない」は完全に不可能ではない意味です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "彼が約束を忘れる（　）ありません。いつも時間を守る人です。",
+        "options": [
+          "わけでは",
+          "ことには",
+          "はずは",
+          "ものには"
+        ],
+        "answer": 2,
+        "explanation": "「～はずはない」は、そうではないと強く考える表現です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この店の料理は安い（　）、量も十分あります。",
+        "options": [
+          "ところで",
+          "うえに",
+          "反面",
+          "かわりに"
+        ],
+        "answer": 1,
+        "explanation": "よい点を追加する「～うえに」が適切です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この地域は駅に近い（　）、家賃が高いという問題もあります。",
+        "options": [
+          "反面",
+          "おかげで",
+          "ために",
+          "ついでに"
+        ],
+        "answer": 0,
+        "explanation": "一つの物事の異なる面を述べる「反面」が適切です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "彼は説明を聞こうと（　）、途中で電話が鳴りました。",
+        "options": [
+          "するうちに",
+          "したまま",
+          "するたびに",
+          "したところ"
+        ],
+        "answer": 3,
+        "explanation": "「～ようとしたところ」は、しようとした時に別のことが起きる意味です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "出張の（　）、京都に住んでいる友人を訪ねました。",
+        "options": [
+          "最中に",
+          "おかげで",
+          "ついでに",
+          "せいで"
+        ],
+        "answer": 2,
+        "explanation": "「ついでに」は、ある用事の機会に別のこともする意味です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この会社では、社員は名札を付ける（　）なっています。",
+        "options": [
+          "ものに",
+          "ことに",
+          "ところに",
+          "ために"
+        ],
+        "answer": 1,
+        "explanation": "規則としてそうなっている「～ことになっている」です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "来週から毎朝三十分歩く（　）しました。",
+        "options": [
+          "ことに",
+          "ように",
+          "ものに",
+          "ために"
+        ],
+        "answer": 0,
+        "explanation": "自分で決めたことを表す「～ことにした」です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この映画は子ども（　）大人にも人気があります。",
+        "options": [
+          "ばかりに",
+          "どころか",
+          "にしては",
+          "だけでなく"
+        ],
+        "answer": 3,
+        "explanation": "「だけでなく～も」は対象を追加します。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "彼は日本に十年住んでいるので、日本の習慣をよく知っている（　）です。",
+        "options": [
+          "わけ",
+          "ところ",
+          "はず",
+          "もの"
+        ],
+        "answer": 2,
+        "explanation": "状況から当然そうだと考えられる「はず」です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "説明を何度も聞いた（　）、まだ少し分からないところがあります。",
+        "options": [
+          "にしたがって",
+          "にもかかわらず",
+          "にとって",
+          "にかけて"
+        ],
+        "answer": 1,
+        "explanation": "予想に反する結果を示す「にもかかわらず」が適切です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この問題については、先生に相談する（　）ありません。",
+        "options": [
+          "しか",
+          "だけ",
+          "ほど",
+          "ばかり"
+        ],
+        "answer": 0,
+        "explanation": "他に方法がない「～しかない」の形です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "彼は忙しいと言っていますが、仕事が嫌いな（　）ではありません。",
+        "options": [
+          "はず",
+          "こと",
+          "ため",
+          "わけ"
+        ],
+        "answer": 3,
+        "explanation": "「～わけではない」は全面的な否定です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "この機械は説明書を読まなくても使える（　）簡単です。",
+        "options": [
+          "しか",
+          "だけ",
+          "ほど",
+          "さえ"
+        ],
+        "answer": 2,
+        "explanation": "程度を表す「～ほど」です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "毎日練習した（　）、試合でよい結果が出ました。",
+        "options": [
+          "せいで",
+          "おかげで",
+          "ものの",
+          "かわりに"
+        ],
+        "answer": 1,
+        "explanation": "よい結果につながった理由を表す「おかげで」です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "雨が強くなってきたので、試合は中止になる（　）。",
+        "options": [
+          "かもしれません",
+          "に違いありません",
+          "ことになっています",
+          "わけではありません"
+        ],
+        "answer": 0,
+        "explanation": "今後の可能性を丁寧に述べるので「かもしれません」が適切です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "彼は何も言わずに帰ってしまった。何かあった（　）。",
+        "options": [
+          "わけではありません",
+          "ことにしました",
+          "ところでした",
+          "に違いありません"
+        ],
+        "answer": 3,
+        "explanation": "状況から強く推測しているため「に違いありません」が自然です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "駅に着いた（　）、友人から電話がかかってきました。",
+        "options": [
+          "うち",
+          "たび",
+          "とたん",
+          "最中"
+        ],
+        "answer": 2,
+        "explanation": "「～たとたん」は動作の直後に起きたことを表します。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "忙しいとき（　）、メールを確認するようにしています。",
+        "options": [
+          "しか",
+          "でも",
+          "ほど",
+          "まで"
+        ],
+        "answer": 1,
+        "explanation": "「～ときでも」はその状況でも行うことです。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "健康のために、夜遅く食べない（　）しています。",
+        "options": [
+          "ように",
+          "ことに",
+          "ために",
+          "ものに"
+        ],
+        "answer": 0,
+        "explanation": "習慣として気をつける「～ようにしている」です。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "彼は謝る（　）、自分の間違いを認めようとしませんでした。",
+        "options": [
+          "ばかりに",
+          "かわりに",
+          "うちに",
+          "どころか"
+        ],
+        "answer": 3,
+        "explanation": "謝るどころか、さらに自分の間違いを認めないという反対の状況を表しています。",
+        "itemType": "sentential-grammar-1",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+        "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "会議の資料共有についての文章で、（１）に入るものはどれですか。",
+        "passage": "最近、会社では会議の時間を短くするために、資料を前の日までに共有するようになりました。（１）、参加者は会議の前に内容を確認しておく必要があります。会議では、決めるべきことを中心に話し合います。",
+        "options": [
+          "ところが",
+          "それとも",
+          "そのため",
+          "たとえば"
+        ],
+        "answer": 2,
+        "explanation": "目的を受けて、事前に確認する必要があるという結果を説明します。",
+        "itemType": "text-grammar",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "<ruby>文章<rt>ぶんしょう</rt></ruby>の（１）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "図書館の改修工事についての文章で、（１）に入るものはどれですか。",
+        "passage": "この町の図書館は、建物が古くなったため、来年から改修工事を行います。（１）、工事の期間中は二階の閲覧室を利用できません。利用者は一階の仮設スペースを使うことになります。",
+        "options": [
+          "それにしても",
+          "したがって",
+          "ところで",
+          "たとえ"
+        ],
+        "answer": 1,
+        "explanation": "工事に伴う利用制限なので、結果を示す「したがって」が合います。",
+        "itemType": "text-grammar",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "<ruby>文章<rt>ぶんしょう</rt></ruby>の（１）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "新しい仕事に慣れる過程についての文章で、（１）に入るものはどれですか。",
+        "passage": "新しい仕事を始めたころは、分からないことが多くて何度も先輩に質問しました。（１）、少しずつ仕事の流れが分かり、自分で判断できることも増えてきました。",
+        "options": [
+          "そのうち",
+          "それなのに",
+          "それとも",
+          "そのために"
+        ],
+        "answer": 0,
+        "explanation": "時間がたつにつれて変化したことを述べる「そのうち」が適切です。",
+        "itemType": "text-grammar",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "<ruby>文章<rt>ぶんしょう</rt></ruby>の（１）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "旅行の計画を立てる際の注意についての文章で、（１）に入るものはどれですか。",
+        "passage": "旅行の計画を立てるとき、行きたい場所を全部予定に入れたくなります。（１）、移動に時間がかかることも考えなければなりません。余裕のある予定にしたほうが、旅行を楽しめると思います。",
+        "options": [
+          "つまり",
+          "それに",
+          "たとえば",
+          "しかし"
+        ],
+        "answer": 3,
+        "explanation": "前の内容に対して注意点を加える逆接の「しかし」が自然です。",
+        "itemType": "text-grammar",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "<ruby>文章<rt>ぶんしょう</rt></ruby>の（１）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      },
+      {
+        "question": "外国語の練習方法についての文章で、（１）に入るものはどれですか。",
+        "passage": "外国語を上達させるには、覚えた表現を実際に使うことが大切です。間違いを恐れて話さないでいると、なかなか自信がつきません。（１）、短い文でも毎日使ってみることを勧めます。",
+        "options": [
+          "一方",
+          "ところで",
+          "そのため",
+          "それとも"
+        ],
+        "answer": 2,
+        "explanation": "前の説明を受けて勧める行動を示す「そのため」が適切です。",
+        "itemType": "text-grammar",
+        "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
+        "instruction": "<ruby>文章<rt>ぶんしょう</rt></ruby>の（１）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+      }
+    ],
+    "reading": [
+      {
+        "question": "図書館の学習室を午後七時半に使う場合、どの条件を確認する必要がありますか。",
+        "passage": "市立図書館からのお知らせです。来月から、平日の閉館時間を午後八時に変更します。ただし、午後七時以降に利用できるのは二階の学習室だけです。一般の閲覧席は午後七時で利用できなくなります。学習室は一人でも利用できますが、グループで使う場合は前日までに予約してください。日曜日の閉館時間はこれまでどおり午後五時です。",
+        "options": [
+          "一階の閲覧席を予約すること",
+          "日曜日に利用すること",
+          "午後八時以降に入館すること",
+          "二階の学習室を利用すること"
+        ],
+        "answer": 3,
+        "explanation": "平日の午後七時以降に利用できる場所は二階の学習室だけです。",
+        "itemType": "short-passage"
+      },
+      {
+        "question": "山田さんは、明日の打ち合わせまでに何をする必要がありますか。",
+        "passage": "山田さん\n明日の打ち合わせについて連絡します。開始時間は午前十時から午後一時に変更になりました。場所は予定どおり三階の会議室です。資料は今日の夕方までにメールで送りますので、受け取ったら必要な部分を印刷しておいてください。もし午後一時に都合が悪い場合は、今日の午後五時までに私に知らせてください。\n佐藤",
+        "options": [
+          "会議室を予約し直す",
+          "打ち合わせを午前十時に戻す",
+          "資料を受け取って必要な部分を印刷する",
+          "佐藤さんに資料を郵送する"
+        ],
+        "answer": 2,
+        "explanation": "資料を受け取ったら必要な部分を印刷しておくように書かれています。",
+        "itemType": "short-passage"
+      },
+      {
+        "question": "掃除機を使った筆者の評価として最も適切なものはどれですか。",
+        "passage": "新しい掃除機を一か月使ってみました。以前のものより音が静かで、軽いため階段でも使いやすいです。一方、充電には時間がかかり、強いモードで使うと二十分ほどで電池がなくなります。短い時間の掃除には便利ですが、家全体を一度に掃除したい人には少し不便かもしれません。値段は少し高かったものの、普段の掃除には満足しています。",
+        "options": [
+          "値段が安く、長時間使えるので誰にでも勧めたい。",
+          "短時間の掃除には便利だが、長い時間使うには不便な点がある。",
+          "音が大きいが、家全体を短時間で掃除できる。",
+          "以前の掃除機より重く、階段では使いにくい。"
+        ],
+        "answer": 1,
+        "explanation": "軽くて静かな点を評価する一方、充電時間と連続使用時間に不満を述べています。",
+        "itemType": "short-passage"
+      },
+      {
+        "question": "清掃活動に参加する人が自分で用意しなければならないものは何ですか。",
+        "passage": "町内会では、来週土曜日に公園の清掃活動を行います。午前九時に公園の東側の入口に集まってください。軍手、ごみ袋、清掃用具はこちらで用意しますが、飲み物は各自で持ってきてください。活動は正午ごろに終わる予定です。雨が降った場合は翌日の日曜日に延期します。参加できる人は、金曜日の午後六時までに町内会のウェブサイトから名前を登録してください。",
+        "options": [
+          "飲み物",
+          "軍手",
+          "ごみ袋",
+          "清掃用具"
+        ],
+        "answer": 0,
+        "explanation": "飲み物だけ各自で持参するように書かれています。",
+        "itemType": "short-passage"
+      },
+      {
+        "question": "筆者が外国語を学ぶときに大切だと考えていることは何ですか。",
+        "passage": "外国語を学ぶとき、単語や文法を覚えることはもちろん大切です。しかし、覚えた知識を使わなければ、実際の会話ではなかなか出てきません。私は毎日、短い日記を書いたり、覚えた表現を使って友人にメッセージを送ったりしています。間違えることもありますが、そのたびに辞書や先生に確認すると、同じ間違いを少しずつ減らせます。完璧になるまで使わないのではなく、学んだことを早い段階から使ってみることが上達につながると思います。",
+        "options": [
+          "間違いを避けるため、覚えた表現は使わないこと",
+          "単語をできるだけ多く暗記すること",
+          "辞書や先生に頼らず、自分だけで勉強すること",
+          "学んだ知識を実際に使い、間違いを確認しながら続けること"
+        ],
+        "answer": 3,
+        "explanation": "学んだ表現を実際に使い、間違いを確認することが大切だと述べています。",
+        "itemType": "mid-size-passage"
+      },
+      {
+        "question": "会社が会議の方法を変えた主な目的は何ですか。",
+        "passage": "私の会社では、今年から会議の進め方を見直しました。以前は、会議が始まってから資料を配り、内容を最初から説明することが多かったため、予定より長くなることがよくありました。そこで、必要な資料は前日までに共有し、参加者には目を通してから来てもらうことにしました。また、会議の最初に目的と終了時刻を確認し、決める必要があることを中心に話し合います。最初は準備が増えて面倒だという意見もありましたが、現在は短い時間で結論が出るようになり、会議のあとに仕事を進める時間も確保できるようになりました。",
+        "options": [
+          "会議の回数を増やすこと",
+          "資料を会議のあとに共有すること",
+          "参加者が事前に資料を確認し、会議を効率よく進めること",
+          "会議では結論を出さず、自由に話すこと"
+        ],
+        "answer": 2,
+        "explanation": "資料を事前共有し、会議では決めるべき点に集中することで時間を効率よく使うのが目的です。",
+        "itemType": "mid-size-passage"
+      },
+      {
+        "question": "筆者が地域の祭りを続けるために必要だと考えていることは何ですか。",
+        "passage": "私の町では、毎年秋に小さな祭りが開かれます。以前は、準備のほとんどを長く住んでいる人たちが担当していました。しかし、最近は高齢化が進み、同じ人だけで準備を続けるのが難しくなってきました。そこで、町内会は若い世代にも参加してもらえるように、準備の日を週末にしたり、短い時間だけ手伝える仕事を用意したりしました。初めは参加者が少なかったのですが、祭りの様子を写真や動画で紹介したところ、町を離れて暮らす人からも連絡が来るようになりました。祭りを昔の形のまま守ることだけが大切なのではありません。地域の人が無理なく関わり、次の世代に伝えられる形を考えることが必要だと思います。",
+        "options": [
+          "昔と全く同じ方法で準備を続けること",
+          "参加しやすい方法を考え、幅広い世代に関わってもらうこと",
+          "長く住んでいる人だけで運営すること",
+          "祭りを小さくして、写真を撮らないこと"
+        ],
+        "answer": 1,
+        "explanation": "準備方法を工夫して世代を問わず参加できる形に変えることが必要だと考えています。",
+        "itemType": "mid-size-passage"
+      },
+      {
+        "question": "筆者が在宅勤務について最も伝えたいことは何ですか。",
+        "passage": "在宅勤務が広がってから、働く場所について考える機会が増えました。通勤時間がなくなるため、自分の時間を使いやすくなり、集中できる環境を整えれば仕事が進むという人もいます。一方で、同僚にすぐ相談できなかったり、仕事と生活の区切りがつきにくくなったりする問題もあります。私の職場では、週に二日は全員が出社し、それ以外の日は仕事の内容に合わせて場所を選べるようにしました。出社する日は相談や打ち合わせを中心にし、在宅の日は一人で進める作業に集中します。この方法がすべての会社に合うとは限りませんが、働く人の状況や仕事の種類に合わせて方法を選ぶことが大切だと思います。制度だけを先に決めるのではなく、実際に働く人の意見を聞きながら調整する必要があります。",
+        "options": [
+          "仕事の内容や働く人の状況に合わせて、働く場所を選ぶことが大切だ。",
+          "在宅勤務はどの会社でも毎日行うべきだ。",
+          "出社だけに戻せば、すべての問題が解決する。",
+          "在宅勤務では同僚と相談する必要がない。"
+        ],
+        "answer": 0,
+        "explanation": "在宅勤務か出社かを一律に決めず、仕事や人に合わせて調整することが主張です。",
+        "itemType": "long-passage"
+      },
+      {
+        "question": "筆者が「便利さ」だけでなく確認する必要があると述べていることは何ですか。",
+        "passage": "インターネットで買い物をする人が増え、商品を家まで届けてもらえることが当たり前になりました。店に行く時間がない人にとっては便利ですし、複数の商品を簡単に比べられるという利点もあります。しかし、画面に表示された情報だけで判断すると、実際に届いた商品が思っていたものと違う場合があります。写真では色や大きさが分かりにくいこともありますし、送料や返品の条件が別の場所に書かれていることもあります。私は買い物をするとき、値段だけで決めず、商品の説明、購入した人の感想、送料、返品できる期間を確認するようにしています。特に、安い商品を見つけたときほど、なぜ安いのかを考えることが大切です。便利なサービスを安心して使うためには、利用する側も必要な情報を自分で確かめなければなりません。",
+        "options": [
+          "商品の写真だけを見て、すぐに注文すること",
+          "値段の安さを最も重視すること",
+          "インターネットで買い物をしないこと",
+          "商品情報や送料、返品条件などを確認してから購入すること"
+        ],
+        "answer": 3,
+        "explanation": "価格だけで決めず、説明や感想、送料、返品条件を確認するよう勧めています。",
+        "itemType": "long-passage"
+      },
+      {
+        "question": "日曜日に市民センターの料理室を予約したい場合、正しい説明はどれですか。",
+        "passage": "【市民センター 施設利用案内】\\n料理室：午前九時から午後八時まで利用できます。日曜日と祝日は午後五時で終了します。利用日の二か月前から七日前までに予約してください。初めて利用する団体は、代表者が窓口で登録する必要があります。\\n会議室：平日は午前九時から午後九時まで、土日祝日は午後六時まで利用できます。予約は利用日の三か月前から前日まで受け付けます。\\n共通事項：利用料金は利用後に窓口で支払ってください。キャンセルする場合は、料理室は三日前まで、会議室は前日までに連絡してください。",
+        "options": [
+          "日曜日は午後八時まで利用できる。",
+          "利用日の六日前でも料理室を予約できる。",
+          "初めて利用する団体は、代表者の窓口登録が必要である。",
+          "料理室の予約は利用日の三か月前からできる。"
+        ],
+        "answer": 2,
+        "explanation": "初めて利用する団体は代表者が窓口で登録する必要があります。",
+        "itemType": "information-retrieval"
+      }
+    ],
+    "listening": [
+      {
+        "question": "報告書を作成している男の人は、このあと最初に何をしますか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "明日の報告書ですが、売上の数字はまとめました。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "先月との比較も必要でしたよね。もうできていますか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "まだです。経理の人に先月の資料を確認してから作ります。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "では、会議の前に一度見せてください。"
+          }
+        ],
+        "options": [
+          "経理の人に先月の資料を確認する",
+          "報告書を印刷する",
+          "会議室を予約する",
+          "部長に電話する"
+        ],
+        "answer": 0,
+        "explanation": "男の人は先月の資料を経理の人に確認してから比較を作ると言っています。",
+        "listeningPart": 1,
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q01.mp3"
+      },
+      {
+        "question": "予約の日を変更したい女の人が、まず取る行動は何ですか。",
+        "dialogue": [
+          {
+            "speaker": "女性",
+            "jp": "土曜日の夜に予約した店ですが、仕事が入ってしまいました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "予約を取り消しますか。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "できれば日曜日に変更したいです。店に空きがあるか聞いてみます。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "分かりました。日曜日なら私も行けます。"
+          }
+        ],
+        "options": [
+          "友人に断りの連絡をする",
+          "別の店を探す",
+          "土曜日の仕事を休む",
+          "店に電話して予約を変更できるか聞く"
+        ],
+        "answer": 3,
+        "explanation": "女の人は店に日曜日の空きがあるか確認すると言っています。",
+        "listeningPart": 1,
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q02.mp3"
+      },
+      {
+        "question": "電車が止まった駅で、男の人はまず誰に何を尋ねますか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "電車が止まっていて、約束の時間に間に合わないかもしれません。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "バスなら別の道を通って行けますよ。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "そうですね。でも、何分かかるか分からないので、駅員に聞いてみます。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "それがいいですね。"
+          }
+        ],
+        "options": [
+          "タクシーを呼ぶ",
+          "約束を取り消す",
+          "駅員に運行状況を確認する",
+          "バスの切符を買う"
+        ],
+        "answer": 2,
+        "explanation": "男の人は駅員に状況を確認すると言っています。",
+        "listeningPart": 1,
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q03.mp3"
+      },
+      {
+        "question": "会議の開始時刻が変わったあと、女の人は次に何をしますか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "会議の開始時間が午後二時から三時に変わりました。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "分かりました。参加者にはもう知らせましたか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "まだです。部長から全員に連絡してほしいと言われました。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "では、すぐにメールを送ります。"
+          }
+        ],
+        "options": [
+          "資料を印刷する",
+          "参加者に変更をメールで知らせる",
+          "部長に理由を聞く",
+          "会議室を掃除する"
+        ],
+        "answer": 1,
+        "explanation": "女の人は参加者に変更をメールで知らせると言っています。",
+        "listeningPart": 1,
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q04.mp3"
+      },
+      {
+        "question": "届いた商品に問題があった男の人は、まず何を確認しますか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "昨日届いた商品ですが、注文した色と違うものが入っていました。"
+          },
+          {
+            "speaker": "店員",
+            "jp": "申し訳ございません。注文番号を教えていただけますか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "はい。メールに書いてあるので、今確認します。"
+          },
+          {
+            "speaker": "店員",
+            "jp": "ありがとうございます。確認できましたら交換の手続きをいたします。"
+          }
+        ],
+        "options": [
+          "注文番号をメールで確認する",
+          "商品を使ってみる",
+          "別の商品を買う",
+          "箱を捨てる"
+        ],
+        "answer": 0,
+        "explanation": "交換手続きのため、注文番号をメールで確認すると言っています。",
+        "listeningPart": 1,
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q05.mp3"
+      },
+      {
+        "question": "奨学金を申し込む学生は、最初にどの書類を準備しますか。",
+        "dialogue": [
+          {
+            "speaker": "学生",
+            "jp": "奨学金の申請をしたいのですが、成績証明書が必要でしょうか。"
+          },
+          {
+            "speaker": "職員",
+            "jp": "はい。ただし、今学期の成績が出るのは来週です。"
+          },
+          {
+            "speaker": "学生",
+            "jp": "それなら、先に申請書を書いておいてもいいですか。"
+          },
+          {
+            "speaker": "職員",
+            "jp": "はい。証明書は後から提出してください。"
+          }
+        ],
+        "options": [
+          "来週まで何もしない",
+          "授業の担当者に相談する",
+          "奨学金の申し込みを取り消す",
+          "申請書を先に書く"
+        ],
+        "answer": 3,
+        "explanation": "学生は証明書を後から提出し、先に申請書を書くことにしています。",
+        "listeningPart": 1,
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q06.mp3"
+      },
+      {
+        "question": "患者が服薬時間について医師に相談している理由は何ですか。",
+        "dialogue": [
+          {
+            "speaker": "医師",
+            "jp": "この薬は毎朝、食事のあとに飲んでください。"
+          },
+          {
+            "speaker": "患者",
+            "jp": "朝は出勤の準備で忙しく、食事を取らない日もあります。"
+          },
+          {
+            "speaker": "医師",
+            "jp": "空腹のまま飲むと胃に負担がかかることがあります。"
+          },
+          {
+            "speaker": "患者",
+            "jp": "では、朝食を取れる日だけ飲むのではなく、時間を相談したいです。"
+          }
+        ],
+        "options": [
+          "朝は薬を飲むと眠くなるから",
+          "薬の値段が高いから",
+          "朝食を取れない日があり、空腹で飲みたくないから",
+          "昼に病院へ行けないから"
+        ],
+        "answer": 2,
+        "explanation": "患者は朝食を取らない日があり、空腹時の服用を避けたいと話しています。",
+        "listeningPart": 2,
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q07.mp3"
+      },
+      {
+        "question": "女の人は、電車の発車時刻に対して何時に駅へ着くつもりですか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "電車は午前九時二十分に出ます。何時に駅に来られそうですか。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "八時半には着くと思っていましたが、朝に用事ができました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "九時では少し遅いですね。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "そうですね。八時四十五分までには着くようにします。"
+          }
+        ],
+        "options": [
+          "午前八時半",
+          "午前八時四十五分",
+          "午前九時",
+          "午前九時二十分"
+        ],
+        "answer": 1,
+        "explanation": "女の人は八時四十五分までには駅に着くと言っています。",
+        "listeningPart": 2,
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q08.mp3"
+      },
+      {
+        "question": "予定されていた会議を来週に移すことになったのはなぜですか。",
+        "dialogue": [
+          {
+            "speaker": "女性",
+            "jp": "今日の午後の会議は予定どおり行いますか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "発表を担当する田中さんが急に出張することになりました。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "資料の準備は終わっていると聞きましたが。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "はい。資料ではなく、担当者が出席できないので来週に延期します。"
+          }
+        ],
+        "options": [
+          "発表担当者が出張することになったから",
+          "会場が予約できなかったから",
+          "資料が完成していなかったから",
+          "参加者が少なかったから"
+        ],
+        "answer": 0,
+        "explanation": "発表担当者が出張で出席できないため会議は延期されました。",
+        "listeningPart": 2,
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q09.mp3"
+      },
+      {
+        "question": "女の人が仕事中に必要だと考えて購入したものは何ですか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "新しいかばんを買ったんですか。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "かばんではなく、仕事で使う小さな時計を買いました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "スマートフォンで時間を確認できるのに。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "会議中はスマートフォンを見られないので、腕時計が必要なんです。"
+          }
+        ],
+        "options": [
+          "かばん",
+          "スマートフォン",
+          "手帳",
+          "腕時計"
+        ],
+        "answer": 3,
+        "explanation": "女の人は会議中に使う腕時計を買ったと説明しています。",
+        "listeningPart": 2,
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q10.mp3"
+      },
+      {
+        "question": "男の人は同僚の協力を得て、何時ごろ仕事を終えると言っていますか。",
+        "dialogue": [
+          {
+            "speaker": "女性",
+            "jp": "今日は何時ごろ帰れそうですか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "予定では六時までですが、確認する書類が残っています。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "七時までかかりそうですか。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "同僚が手伝ってくれるので、六時半には終わると思います。"
+          }
+        ],
+        "options": [
+          "午後六時",
+          "午後七時",
+          "午後六時半",
+          "午後七時半"
+        ],
+        "answer": 2,
+        "explanation": "同僚の助けがあるため、六時半には終わる予定です。",
+        "listeningPart": 2,
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q11.mp3"
+      },
+      {
+        "question": "女性は現在どの都市に住んでいますか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "前は京都に住んでいたんですよね。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "そうです。でも、去年仕事の都合で福岡に引っ越しました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "大阪にいるご家族の近くではないんですね。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "はい。今は会社に近い福岡市内に住んでいます。"
+          }
+        ],
+        "options": [
+          "京都",
+          "福岡",
+          "大阪",
+          "東京"
+        ],
+        "answer": 1,
+        "explanation": "女の人は去年福岡へ引っ越し、現在も福岡市内に住んでいます。",
+        "listeningPart": 2,
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q12.mp3"
+      },
+      {
+        "question": "図書館の新しい利用案内で、変更された点は何ですか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "市立図書館では、今月から夜の利用時間を一時間延ばしました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "平日は午後八時まで開いていますが、週末は午後六時に閉まります。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "二階には予約すればグループでも使える学習室があります。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "ただし、学習室には飲み物を持ち込めません。"
+          }
+        ],
+        "options": [
+          "図書館の利用時間と新しいサービス",
+          "本を借りるための料金",
+          "図書館で働く人の募集",
+          "図書館の建て替え計画"
+        ],
+        "answer": 0,
+        "explanation": "話の中心は、開館時間の変更と学習室の利用方法です。",
+        "listeningPart": 3,
+        "itemType": "summary",
+        "audioUrl": "/audio/jlpt/n3/set3-q13.mp3"
+      },
+      {
+        "question": "地域のごみ出しに関する話で、話し手が住民に求めていることは何ですか。",
+        "dialogue": [
+          {
+            "speaker": "女性",
+            "jp": "最近、決められた日と違う日にごみを出す人が増えています。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "電池や小さな電気製品は、普通のごみと一緒に出すことができません。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "正しく分けて出すことは、回収する人の安全にもつながります。"
+          },
+          {
+            "speaker": "女性",
+            "jp": "一人一人が地域のルールを確認し、守るようにしてください。"
+          }
+        ],
+        "options": [
+          "ごみを出す量を減らす方法",
+          "ごみ置き場を新しく作ること",
+          "電池を家に保管し続けること",
+          "地域のルールに従ってごみを分別すること"
+        ],
+        "answer": 3,
+        "explanation": "ごみの種類と曜日を確認し、地域の分別ルールを守ることが主題です。",
+        "listeningPart": 3,
+        "itemType": "summary",
+        "audioUrl": "/audio/jlpt/n3/set3-q14.mp3"
+      },
+      {
+        "question": "男性の職場で導入された新しい会議方法について、正しい説明はどれですか。",
+        "dialogue": [
+          {
+            "speaker": "男性",
+            "jp": "私の会社では、今年から仕事の進め方を見直しています。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "会議を短くし、必要な資料は前の日までに共有することにしました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "最初は不便だという人もいましたが、会議で話す内容が明確になり、残業も少し減りました。"
+          },
+          {
+            "speaker": "男性",
+            "jp": "これからも社員の意見を聞きながら、働きやすい方法を考えていきたいと思います。"
+          }
+        ],
+        "options": [
+          "会議を増やして詳しく話すようにした",
+          "資料は会議のあとに共有する",
+          "社員の意見を聞きながら働き方を改善する",
+          "残業を増やすことを目標にしている"
+        ],
+        "answer": 2,
+        "explanation": "会議の短縮や資料の事前共有を行い、今後も意見を聞いて改善すると述べています。",
+        "listeningPart": 3,
+        "itemType": "summary",
+        "audioUrl": "/audio/jlpt/n3/set3-q15.mp3"
+      },
+      {
+        "question": "書店で本を買いました。プレゼント用なので、店員に包んでもらいたいです。何と言いますか。",
+        "spokenQuestion": "書店で本を買いました。プレゼント用なので、店員に包んでもらいたいです。何と言いますか。",
+        "spokenOptions": [
+          "プレゼントを送っていただけますか。",
+          "プレゼントを選んでいただけますか。",
+          "プレゼント用に包んでいただけますか。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "買った本を贈り物にしたいので、店員に包装をお願いする場面です。「プレゼント用に包んでいただけますか」と丁寧に依頼する表現が適切です。",
+        "listeningPart": 4,
+        "itemType": "verbal",
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/panel-3.png",
+        "imageCropPosition": "0% 0%",
+        "audioUrl": "/audio/jlpt/n3/set3-q16.mp3"
+      },
+      {
+        "question": "同僚に歓迎会に誘われました。喜んで参加すると伝えるには、何と言いますか。",
+        "spokenQuestion": "同僚に歓迎会に誘われました。喜んで参加すると伝えるには、何と言いますか。",
+        "spokenOptions": [
+          "すみません、その日は参加できそうにありません。",
+          "歓迎会は何時に始まりますか。",
+          "ありがとうございます。ぜひ参加させてください。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "歓迎会への誘いを喜んで受ける場面です。「ぜひ参加させてください」と前向きに答えるのが自然です。",
+        "listeningPart": 4,
+        "itemType": "verbal",
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/panel-3.png",
+        "imageCropPosition": "100% 0%",
+        "audioUrl": "/audio/jlpt/n3/set3-q17.mp3"
+      },
+      {
+        "question": "駅で乗り換え方法が分からず、駅員に行き方を尋ねます。何と言いますか。",
+        "spokenQuestion": "駅で乗り換え方法が分からず、駅員に行き方を尋ねます。何と言いますか。",
+        "spokenOptions": [
+          "すみません、三番線へはどう行けばよろしいでしょうか。",
+          "すみません、三番線へ行っていただけますか。",
+          "すみません、三番線に着いたら連絡していただけますか。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "目的のホームへの行き方を駅員に尋ねる場面です。「どう行けばよろしいでしょうか」と尋ねる表現が適切です。",
+        "listeningPart": 4,
+        "itemType": "verbal",
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/panel-3.png",
+        "imageCropPosition": "0% 100%",
+        "audioUrl": "/audio/jlpt/n3/set3-q18.mp3"
+      },
+      {
+        "question": "友人が試験に合格したと聞き、お祝いの言葉を伝えます。何と言いますか。",
+        "spokenQuestion": "友人が試験に合格したと聞き、お祝いの言葉を伝えます。何と言いますか。",
+        "spokenOptions": [
+          "試験に合格できるように、頑張ってください。",
+          "合格おめでとう。よく頑張ったね。",
+          "結果が分かったら、教えてください。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "友人がすでに合格したと分かったので、「合格おめでとう」と祝う表現が適切です。",
+        "listeningPart": 4,
+        "itemType": "verbal",
+        "responseMode": "illustration-audio-options",
+        "dialogue": [],
+        "image": "/images/jlpt/panel-3.png",
+        "imageCropPosition": "100% 100%",
+        "audioUrl": "/audio/jlpt/n3/set3-q19.mp3"
+      },
+      {
+        "question": "同僚から、明日の会議資料を忘れずに持参するよう頼まれました。どう返事をしますか。",
+        "spokenQuestion": "同僚から、明日の会議資料を忘れずに持参するよう頼まれました。どう返事をしますか。",
+        "spokenOptions": [
+          "資料はもう受け取りました。",
+          "会議は来週の予定です。",
+          "はい、必ず持ってきます。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "資料をこちらへ持参する依頼なので、「持ってきます」と答えるのが自然です。",
+        "listeningPart": 5,
+        "itemType": "quick-response",
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q20.mp3"
+      },
+      {
+        "question": "道に迷った人から駅への行き方を尋ねられました。どのように案内しますか。",
+        "spokenQuestion": "道に迷った人から駅への行き方を尋ねられました。どのように案内しますか。",
+        "spokenOptions": [
+          "すみません、私も初めて来たので分かりません。",
+          "この道をまっすぐ行って、二つ目の信号を右に曲がってください。",
+          "駅前で友達と待ち合わせをしています。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "道を尋ねられているので、行き方を説明する返事が適切です。",
+        "listeningPart": 5,
+        "itemType": "quick-response",
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q21.mp3"
+      },
+      {
+        "question": "同僚から最近の残業について心配されました。どう答えますか。",
+        "spokenQuestion": "同僚から最近の残業について心配されました。どう答えますか。",
+        "spokenOptions": [
+          "はい、少し忙しいですが大丈夫です。",
+          "仕事の場所は駅の近くです。",
+          "残業の予定は来月に変わりました。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "相手が体調や状況を気遣っているので、自分の状態を答えます。",
+        "listeningPart": 5,
+        "itemType": "quick-response",
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q22.mp3"
+      },
+      {
+        "question": "カフェで、隣の人からこの席が空いているか尋ねられました。どう返事をしますか。",
+        "spokenQuestion": "カフェで、隣の人からこの席が空いているか尋ねられました。どう返事をしますか。",
+        "spokenOptions": [
+          "この席は窓の近くです。",
+          "今日はとても混んでいますね。",
+          "はい、どうぞ。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "席を使ってよいか尋ねられているので、許可する返事が自然です。",
+        "listeningPart": 5,
+        "itemType": "quick-response",
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q23.mp3"
+      },
+      {
+        "question": "会議室で、相手から窓を開けてもよいか尋ねられました。どう答えますか。",
+        "spokenQuestion": "会議室で、相手から窓を開けてもよいか尋ねられました。どう答えますか。",
+        "spokenOptions": [
+          "今日は暑くなるそうです。",
+          "ええ、どうぞ。",
+          "窓の外に公園があります。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "許可を求められているので、開けてよいと答えます。",
+        "listeningPart": 5,
+        "itemType": "quick-response",
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q24.mp3"
+      },
+      {
+        "question": "仕事を手伝った相手からお礼を言われました。どのように返事をしますか。",
+        "spokenQuestion": "仕事を手伝った相手からお礼を言われました。どのように返事をしますか。",
+        "spokenOptions": [
+          "こちらこそ、また何かあれば言ってください。",
+          "大変でしたね。",
+          "来週の会議は火曜日です。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "お礼への返事として「こちらこそ」が自然です。",
+        "listeningPart": 5,
+        "itemType": "quick-response",
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q25.mp3"
+      },
+      {
+        "question": "同僚から今日中に書類を確認してほしいと頼まれました。どう答えますか。",
+        "spokenQuestion": "同僚から今日中に書類を確認してほしいと頼まれました。どう答えますか。",
+        "spokenOptions": [
+          "明日は休みを取る予定です。",
+          "この書類は昨日届きました。",
+          "はい、午後までに確認します。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "依頼を引き受け、いつ対応するか伝えています。",
+        "listeningPart": 5,
+        "itemType": "quick-response",
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q26.mp3"
+      },
+      {
+        "question": "電車が事故で遅れていると聞きました。相手にどのように返事をしますか。",
+        "spokenQuestion": "電車が事故で遅れていると聞きました。相手にどのように返事をしますか。",
+        "spokenOptions": [
+          "私は自転車で通勤しています。",
+          "そうですか。少し早めに出たほうがよさそうですね。",
+          "では、次の駅で降ります。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "電車の遅れに対し、移動の予定を調整する返事が自然です。",
+        "listeningPart": 5,
+        "itemType": "quick-response",
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q27.mp3"
+      },
+      {
+        "question": "友人から今週末の予定を尋ねられました。どのように答えますか。",
+        "spokenQuestion": "友人から今週末の予定を尋ねられました。どのように答えますか。",
+        "spokenOptions": [
+          "日曜日に友達と映画を見るつもりです。",
+          "週末は天気がよさそうですね。",
+          "昨日映画を見ました。"
+        ],
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "週末の予定を尋ねられているので、具体的な予定を答えます。",
+        "listeningPart": 5,
+        "itemType": "quick-response",
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q28.mp3"
+      }
+    ]
+  }
+}
