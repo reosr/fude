@@ -58,6 +58,16 @@ const nextConfig: NextConfig = {
       "./data/bab-chunk-*.json",
       "./data/n3-bunpou.json",
     ],
+    "/api/profil/oni-data": [
+      "./data/vocab-index.json",
+      "./data/bab-index.json",
+    ],
+    "/api/belajar/sentence-practice": [
+      "./data/sentence-practice.json",
+    ],
+    "/api/belajar/bab-index": [
+      "./data/bab-index.json",
+    ],
     "/api/quiz/jlpt": [
       "./data/jlpt-sets/*.json",
     ],

@@ -281,7 +281,6 @@ export default function Home() {
         return response.json() as Promise<{ items: LearningBabMeta[] }>;
       })
       .then((payload) => {
-        console.log("bab-index loaded", payload.items?.length);
         if (active) setBabIndex(payload.items ?? []);
       })
       .catch(() => {
