@@ -297,7 +297,7 @@ export default function Home() {
     const loadTimer = window.setTimeout(() => {
       if (!isActive) return;
 
-      const selectedMeta = allBabs.find(
+      const selectedMeta = [...babsKanaList, ...babIndex].find(
         (bab) => Number(bab.bab) === Number(selectedBab)
       );
 
