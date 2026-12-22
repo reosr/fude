@@ -215,9 +215,9 @@ export default function ProfileScreen({
   const lost = run && boss > 0 && hearts <= 0;
   const over = won || lost;
   const maxed = won && fightLevel >= ONI_MAX_LEVEL;
-  const levelLocked = oniLevel > unlockedBab;
   const poolEmpty = vocabWords.length === 0 || !vocabWords.some((w) => w.bab <= unlockedBab && !answered.has(w.key));
-  const canFight = !levelLocked && !poolEmpty;
+  // Level Oni tidak dibatasi jumlah bab yang dipelajari; batasnya adalah kosakata yang tersedia.
+  const canFight = !poolEmpty;
 
   const pick = (i: number) => {
     setSel(i);
@@ -274,7 +274,12 @@ export default function ProfileScreen({
         ? `duel:${day}:${quiz.answer.key}`
         : `duel:${day}:${quiz.answer.key}:lv${fightLevel}`;
     awardXpOnce(rewardId, gained);
-    if (nextBoss <= 0) advanceOni();
+    if (nextBoss <= 0) {
+      const nextAnswered = new Set(answered);
+      nextAnswered.add(correctKey);
+      const hasFresh = vocabWords.some((w) => w.bab <= unlockedBab && !nextAnswered.has(w.key));
+      if (hasFresh) advanceOni();
+    }
   };
 
   // Waktu habis dihitung salah; setelah menjawab, soal berganti sendiri.
@@ -300,7 +305,7 @@ export default function ProfileScreen({
   }, [run, over, picked, quiz, hearts, answered, unlockedBab, vocabWords]);
 
   const start = (lvl = oniLevel) => {
-    if (lvl > unlockedBab) return;
+    if (lvl > oniLevel) return;
     if (vocabWords.length === 0) return;
     const nextQuiz = makeQuestion(answered, unlockedBab, vocabWords);
     if (!nextQuiz) {
@@ -617,10 +622,10 @@ export default function ProfileScreen({
             ) : (
               <>
                 <p className="ps-verdict__next">
-                  Bab {fightLevel + 1} belum terbuka. Selesaikan Bab {fightLevel} di menu Belajar untuk membuka Level {fightLevel + 1}.
+                  Kosakata yang tersedia sudah habis. Pelajari bab baru untuk mendapatkan kosakata baru.
                 </p>
                 <Link className="ps-go" href="/belajar">
-                  Lanjut belajar Bab {fightLevel} →
+                  Lanjut belajar →
                 </Link>
                 {!poolEmpty && (
                   <button type="button" className="ps-go is-ghost" onClick={() => start(fightLevel)}>
@@ -784,7 +789,7 @@ export default function ProfileScreen({
           ) : (
             <p className="ps-mapnote">
               {viewLocked
-                ? `Terkunci — selesaikan Bab ${Math.max(1, viewLevel - 1)} dulu untuk membuka Bab ${viewLevel}.`
+                ? `Terkunci — capai Level ${Math.max(1, viewLevel - 1)} dulu untuk membuka Level ${viewLevel}.`
                 : `Oni Level ${viewLevel} sudah ditaklukkan.`}
             </p>
           )}
