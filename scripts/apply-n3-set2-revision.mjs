@@ -62,7 +62,7 @@ function patchQuiz(input) {
     currentQ?.responseMode !== "audio-only-options"
   );`;
   let output = input.replace(audioPattern, audioBlock).replace(textPattern, textBlock);
-  if (!output.includes('currentQ.responseMode === "audio-only-options"')) throw new Error('JLPTQuiz.tsx patch verification failed.');
+  if (!output.includes('currentQ?.responseMode === "audio-only-options"') || !output.includes('currentQ?.responseMode === "illustration-audio-options"')) throw new Error('JLPTQuiz.tsx numbered listening option support missing.');
   if (!output.includes('currentQ?.responseMode !== "audio-only-options"')) throw new Error('JLPTQuiz.tsx text-visibility patch verification failed.');
   if (!output.includes('currentQ.responseMode === "audio-only-options"')) throw new Error('JLPTQuiz.tsx patch verification failed.');
   return output;
