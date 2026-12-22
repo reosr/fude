@@ -740,7 +740,7 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
 
     rejects: list[str] = []
     for take in range(1, takes + 1):
-        config["_seed_offset"] = take + 2
+        config["_seed_offset"] = take + 5
         try:
             wav_data, info = synthesize_take(
                 base_url, tts_text, voice_id, config, timeout, retries, max_text_length
