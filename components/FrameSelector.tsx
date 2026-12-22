@@ -406,6 +406,8 @@ export default function FrameSelector({ level }: { level: number }) {
                       className="fsx-card__preview"
                       style={{ width: PREVIEW_SIZE, height: PREVIEW_SIZE }}
                     >
+                      {/* Aura penuh hanya untuk kartu yang disorot atau dipakai, supaya tidak berat. */}
+                      {moving || active ? (
                       <RankFrame
                         level={level}
                         tier={item.index}
@@ -426,6 +428,16 @@ export default function FrameSelector({ level }: { level: number }) {
                           />
                         </span>
                       </RankFrame>
+                      ) : (
+                        <ProfilePicture
+                          photoSrc={photoSrc}
+                          photoPositionX={profile.photoPositionX}
+                          photoPositionY={profile.photoPositionY}
+                          photoZoom={profile.photoZoom}
+                          size={PREVIEW_SIZE}
+                          className="shrink-0"
+                        />
+                      )}
                       {!unlocked && (
                         <span className="fsx-card__lock">
                           <Lock size={18} />
