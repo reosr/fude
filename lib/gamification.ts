@@ -1374,7 +1374,7 @@ function enqueueGachaFrameUnlocks(previousXp: number, nextXp: number): void {
 }
 
 /** Apply the authoritative gacha XP balance returned by the server. */
-export function applyServerGachaXp(totalXp: number): boolean {
+export function applyServerGachaXp(totalXp: number, enqueueUnlocks: boolean = true): boolean {
   if (typeof window === "undefined" || !Number.isFinite(totalXp) || totalXp < 0) {
     return false;
   }
@@ -1393,7 +1393,10 @@ export function applyServerGachaXp(totalXp: number): boolean {
   }
 
   if (changed) {
-    enqueueGachaFrameUnlocks(previousTotal, safeTotal);
+    // Notifikasi unlock hanya saat kenaikan dari bermain, bukan sinkronisasi.
+    if (enqueueUnlocks && previousTotal > 0) {
+      enqueueGachaFrameUnlocks(previousTotal, safeTotal);
+    }
     window.dispatchEvent(new Event(GACHA_XP_UPDATED_EVENT));
   }
 
@@ -2047,8 +2050,7 @@ export function getFudeProfile(): FudeProfile {
         audioSpeed: readAudioSpeedPreference(undefined),
         activeVocabularyTrack: readVocabularyTrackPreference(undefined),
         activeIrodoriCourseId: readIrodoriCoursePreference(undefined),
-        gachaSkipAnim:
-          localStorage.getItem("fude_gacha_skip_anim") === "1",
+        gachaSkipAnim: false,
         gachaPullCount:
           localStorage.getItem("fude_gacha_pull_count") === "10" ? 10 : 1,
         readingDisplay: undefined,
@@ -2141,7 +2143,7 @@ export function getFudeProfile(): FudeProfile {
       gachaSkipAnim:
         typeof parsed.gachaSkipAnim === "boolean"
           ? parsed.gachaSkipAnim
-          : localStorage.getItem("fude_gacha_skip_anim") === "1",
+          : false,
       gachaPullCount:
         parsed.gachaPullCount === 10 || parsed.gachaPullCount === 1
           ? parsed.gachaPullCount

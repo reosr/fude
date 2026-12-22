@@ -601,8 +601,6 @@ export default function GoogleAuthButton({
       // kembali ke kondisi tamu (data akun sudah aman di cloud).
       window.location.replace("/");
       return;
-      clearNoticeTimer();
-      setNotice("");
     } catch (err) {
       setError(
         err instanceof Error

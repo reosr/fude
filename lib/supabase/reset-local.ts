@@ -67,6 +67,7 @@ async function performReset(): Promise<void> {
     const key = localStorage.key(index);
     if (
       key?.startsWith("jlpt_result_") ||
+      key?.startsWith("fude-") ||
       key?.startsWith("fude_")
     ) {
       keys.add(key);

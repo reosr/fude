@@ -86,7 +86,7 @@ export function deferServerGachaXpUntilGachaCloses(): () => void {
       ownerAccountId !== null &&
       getFudeSyncAccount() === ownerAccountId
     ) {
-      applyServerGachaXp(pendingXp);
+      applyServerGachaXp(pendingXp, true);
     }
   };
 }
@@ -111,7 +111,7 @@ export function applyServerEconomy(state: ServerEconomyState | null | undefined)
             : Math.max(deferredServerGachaXp, nextGachaXp);
       }
     } else {
-      applyServerGachaXp(nextGachaXp);
+      applyServerGachaXp(nextGachaXp, false);
     }
   }
 

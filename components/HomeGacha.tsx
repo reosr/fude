@@ -64,40 +64,30 @@ function buildQueue(rewards: GachaReward[]): GachaReward[] {
  */
 function ProfilePhoto({ profile, photoSrc }: { profile: FudeProfile | null; photoSrc?: string | null }) {
   // Foto asli pengguna tersimpan di IndexedDB (photoSrc); photoDataUrl lama dipakai sebagai cadangan.
-  const photo = photoSrc || profile?.photoDataUrl;
+  const photo = photoSrc || profile?.photoDataUrl || "/images/default-profile.webp";
 
-  if (photo) {
-    const x = profile?.photoPositionX ?? 50;
-    const y = profile?.photoPositionY ?? 50;
-    const zoom = profile?.photoZoom ?? 1;
-    return (
-      <div className="flex h-full w-full items-center justify-center p-[5%]">
-        <div className="h-full w-full overflow-hidden rounded-full">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={photo}
-            alt=""
-            draggable={false}
-            className="h-full w-full object-cover"
-            style={{
-              objectPosition: `${x}% ${y}%`,
-              transformOrigin: `${x}% ${y}%`,
-              transform: `scale(${zoom})`,
-            }}
-          />
-        </div>
-      </div>
-    );
-  }
-
-  const glyph = Array.from(profile?.avatar || "筆")[0];
+  // Jika pengguna belum punya foto profil, pakai foto default Fude agar
+  // bingkai Aura tidak tampil kosong.
+  const isDefault = !photoSrc && !profile?.photoDataUrl;
+  const x = isDefault ? 50 : (profile?.photoPositionX ?? 50);
+  const y = isDefault ? 50 : (profile?.photoPositionY ?? 50);
+  const zoom = isDefault ? 1 : (profile?.photoZoom ?? 1);
   return (
-    <div className="h-full w-full overflow-hidden rounded-full bg-gradient-to-b from-[#1B1D2A] to-[#0B0C14]">
-      <svg viewBox="0 0 100 100" className="h-full w-full" aria-hidden="true">
-        <text x="50" y="52" textAnchor="middle" dominantBaseline="central" fontSize="54" fill="#E9D3A1" className="font-mincho" fontWeight="700">
-          {glyph}
-        </text>
-      </svg>
+    <div className="flex h-full w-full items-center justify-center p-[5%]">
+      <div className="h-full w-full overflow-hidden rounded-full">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={photo}
+          alt=""
+          draggable={false}
+          className="h-full w-full object-cover"
+          style={{
+            objectPosition: `${x}% ${y}%`,
+            transformOrigin: `${x}% ${y}%`,
+            transform: `scale(${zoom})`,
+          }}
+        />
+      </div>
     </div>
   );
 }
