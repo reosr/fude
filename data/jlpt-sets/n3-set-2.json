@@ -146,7 +146,7 @@
         "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "「しょうかい」を漢字で書くと、どれですか。",
+        "question": "新しい先生をクラスのみんなに「しょうかい」しました。「しょうかい」を漢字で書くと、どれですか。",
         "options": [
           "商会",
           "消化",
@@ -314,7 +314,7 @@
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "事故のあと、駅の周辺では電車が止まり、多くの人に（　）が起きました。",
+        "question": "事故のあと、駅の周辺では電車が止まり、多くの人が（　）しました。",
         "options": [
           "経験",
           "期待",
@@ -420,7 +420,7 @@
           "発表"
         ],
         "answer": 2,
-        "explanation": "サービスを使う人の情報を先に申し込むことを「登録」と言います。",
+        "explanation": "サービスを利用する前に、利用者の情報や必要事項を登録しておくことを「事前の登録」と言います。",
         "itemType": "contextually-defined-expressions",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
