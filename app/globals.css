@@ -2572,3 +2572,11 @@ html[data-fude-tier="low"] .backdrop-blur-2xl { backdrop-filter: blur(5px) !impo
 html[data-fude-tier="low"] .animate-orb-1,
 html[data-fude-tier="low"] .animate-orb-2,
 html[data-fude-tier="low"] .animate-orb-3 { animation: none !important; }
+
+/* Turunkan blur dekoratif berat di perangkat rendah. */
+html[data-fude-tier="low"] .baca-finish__glow { filter: blur(16px) !important; }
+html[data-fude-tier="low"] .fude-aurora { filter: blur(20px) !important; }
+html[data-fude-tier="low"] .fude-orbit__core { filter: blur(8px) !important; }
+html[data-fude-tier="low"] .fude-word-glow { filter: blur(6px) !important; }
+html[data-fude-tier="low"] .lvk-blob { filter: blur(24px) !important; }
+html[data-fude-tier="low"] .lvk-halo { filter: blur(12px) !important; }
