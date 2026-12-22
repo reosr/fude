@@ -861,7 +861,7 @@
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "忙しくても、連絡する時間（　）あります。",
+        "question": "今日は忙しくて、昼ご飯を食べる時間（　）ありません。",
         "options": [
           "しか",
           "ほど",
@@ -869,7 +869,7 @@
           "さえ"
         ],
         "answer": 3,
-        "explanation": "最低限の条件を表す「さえ」が自然です。",
+        "explanation": "「さえ～ない」は、最低限必要なものもないことを強調する表現です。",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
@@ -917,7 +917,7 @@
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
       },
       {
-        "question": "日本に来て以来、電車の便利さに驚くことが多くなりました。",
+        "question": "日本に来（　）、電車の便利さに驚くことが多くなりました。",
         "options": [
           "たところ",
           "るたび",
@@ -925,7 +925,7 @@
           "て以来"
         ],
         "answer": 3,
-        "explanation": "来日した時点から今までの状態を表す「て以来」です。",
+        "explanation": "「て以来」は、ある出来事が起きた時点から現在まで続く状態を表します。「日本に来て以来」となります。",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
         "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
@@ -1089,7 +1089,7 @@
         "itemType": "short-passage"
       },
       {
-        "question": "説明会に参加する人が、当日持っていく必要があるものは何ですか。",
+        "question": "質問がある人は、説明会の前に何をしておくと便利ですか。",
         "passage": "市民センターでは、来週水曜日に防災についての説明会を開きます。午後七時に始まりますので、六時五十分までに会場へお越しください。資料はこちらで配りますが、質問がある人は事前にメモしておくと便利です。会場には駐車場がありませんので、できるだけ公共交通機関を利用してください。参加費は無料です。",
         "options": [
           "配布資料",
