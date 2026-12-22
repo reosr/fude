@@ -39,3 +39,17 @@
   .prof-hero__avatar { translate: none; }
   .pi-seal { transition: none; }
 }
+
+.pi-road { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; margin-bottom: 10px; }
+.pi-road button { aspect-ratio: 1; border-radius: 50%; border: 1px dashed rgb(var(--fp-line) / .25); font-size: 10px; }
+.pi-road .is-done { background: rgb(var(--fp-gold)); color: rgb(var(--fp-card-deep)); }
+.pi-road .is-now { background: rgb(var(--fp-accent)); color: #fff; }
+.pi-road [aria-pressed="true"] { outline: 2px solid rgb(var(--fp-gold-bright)); outline-offset: 1px; }
+.pi-duel { text-align: center; }
+.pi-duel strong { display: block; font-size: 64px; color: rgb(var(--fp-text)); }
+.pi-duel div:not(.pi-card) { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pi-duel button { padding: 10px; border-radius: 10px; border: 1px solid rgb(var(--fp-gold) / .35); color: rgb(var(--fp-text)); }
+.pi-duel .is-right { background: rgb(var(--fp-success) / .3); }
+.pi-duel .is-wrong { background: rgb(var(--fp-accent) / .4); }
+.pi-duel .pi-next { width: 100%; margin-top: 10px; }
+.pi-grid > .pi-card { align-self: start; }

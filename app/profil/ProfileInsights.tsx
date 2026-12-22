@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { CSSProperties } from "react";
+import TravelPlay from "./TravelPlay";
 import "./profil-insights.css";
 
 export type SkillRow = {
@@ -127,6 +128,7 @@ export default function ProfileInsights({
           </p>
         </div>
       </div>
+      <TravelPlay completed={rows[0].value} />
     </div>
   );
 }
