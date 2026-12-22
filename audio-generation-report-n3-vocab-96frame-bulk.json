@@ -1,0 +1,135 @@
+{
+  "started_at": "2026-12-21T19:25:38+00:00",
+  "finished_at": "2026-12-22T00:03:43+00:00",
+  "interrupted": false,
+  "requested_items": 759,
+  "completed_items": 734,
+  "failed_items": 25,
+  "failures": [
+    {
+      "id": "jlpt-n3-vocab:openjlpt-76b200a366",
+      "output": "audio/jlpt-n3-vocab/openjlpt-76b200a366.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: pause in the middle; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-8c406cea71",
+      "output": "audio/jlpt-n3-vocab/openjlpt-8c406cea71.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: pause in the middle"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-7adaa6336c",
+      "output": "audio/jlpt-n3-vocab/openjlpt-7adaa6336c.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-3fdcce9a17",
+      "output": "audio/jlpt-n3-vocab/openjlpt-3fdcce9a17.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-1935a3f544",
+      "output": "audio/jlpt-n3-vocab/openjlpt-1935a3f544.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-40dcc96658",
+      "output": "audio/jlpt-n3-vocab/openjlpt-40dcc96658.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: pause in the middle; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-938fc7e369",
+      "output": "audio/jlpt-n3-vocab/openjlpt-938fc7e369.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-c98a6b2988",
+      "output": "audio/jlpt-n3-vocab/openjlpt-c98a6b2988.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-a4766630c6",
+      "output": "audio/jlpt-n3-vocab/openjlpt-a4766630c6.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-fcdc62db50",
+      "output": "audio/jlpt-n3-vocab/openjlpt-fcdc62db50.mp3",
+      "error": "No acceptable take after 3 tries: take 1: too long (repeat/ramble?); take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-b115c24eac",
+      "output": "audio/jlpt-n3-vocab/openjlpt-b115c24eac.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-413bbde60b",
+      "output": "audio/jlpt-n3-vocab/openjlpt-413bbde60b.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-8ae84a079b",
+      "output": "audio/jlpt-n3-vocab/openjlpt-8ae84a079b.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-2cc68f1162",
+      "output": "audio/jlpt-n3-vocab/openjlpt-2cc68f1162.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-aeff3c4d96",
+      "output": "audio/jlpt-n3-vocab/openjlpt-aeff3c4d96.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-ca4cbf878d",
+      "output": "audio/jlpt-n3-vocab/openjlpt-ca4cbf878d.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-2add5a6bbc",
+      "output": "audio/jlpt-n3-vocab/openjlpt-2add5a6bbc.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-b5b2724a2f",
+      "output": "audio/jlpt-n3-vocab/openjlpt-b5b2724a2f.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-bd0d639908",
+      "output": "audio/jlpt-n3-vocab/openjlpt-bd0d639908.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-c62c71907b",
+      "output": "audio/jlpt-n3-vocab/openjlpt-c62c71907b.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-18ce3e646d",
+      "output": "audio/jlpt-n3-vocab/openjlpt-18ce3e646d.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: too short (cut off?); take 3: pause in the middle"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-85e259586a",
+      "output": "audio/jlpt-n3-vocab/openjlpt-85e259586a.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-f3143300d0",
+      "output": "audio/jlpt-n3-vocab/openjlpt-f3143300d0.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: pause in the middle; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-934da0daf8",
+      "output": "audio/jlpt-n3-vocab/openjlpt-934da0daf8.mp3",
+      "error": "[WinError 5] Access is denied: 'audio-generation-state-n3-vocab.json.tmp' -> 'audio-generation-state-n3-vocab.json'"
+    },
+    {
+      "id": "jlpt-n3-vocab:openjlpt-c6c155ada8",
+      "output": "audio/jlpt-n3-vocab/openjlpt-c6c155ada8.mp3",
+      "error": "No acceptable take after 3 tries: take 1: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 2: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}; take 3: Qwen API HTTP 502: {\"detail\":\"Qwen did not emit an end-of-speech token within the 96-frame safety budget. Generated audio was discarded.\"}"
+    }
+  ]
+}
