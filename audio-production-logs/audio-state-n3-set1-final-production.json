@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:55:03+00:00",
+  "updated_at": "2026-12-22T13:58:14+00:00",
   "items": {
     "jlpt-listening:audio/jlpt/n3/set1-q01.mp3": {
       "fingerprint": "7df99263859a44e998ce815fc041f662e03d6bffcf462d51ea5106c39b44a20a",
@@ -1633,6 +1633,199 @@
         }
       ],
       "generated_at": "2026-12-22T13:55:03+00:00",
+      "generator": "scripts/audio/generate_audio_qwen_conversation.py"
+    },
+    "jlpt-listening:audio/jlpt/n3/set1-q08.mp3": {
+      "fingerprint": "aeaa1c9edd684f683bc9a33ede32155acfd1c633d084c1d37e894e20ec99944d",
+      "output": "audio/jlpt/n3/set1-q08.mp3",
+      "voice_by_role": {
+        "narrator": "fude_default_female",
+        "adult_female": "elderly_female_a",
+        "adult_male": "child_male_c"
+      },
+      "voice_ids": [
+        "child_male_c",
+        "elderly_female_a",
+        "fude_default_female"
+      ],
+      "segments": [
+        {
+          "duration_seconds": 8.67,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "問題八です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "take": 1,
+          "tts_text": "問題八です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "問題8ですまず質問を聞いてくださいそれから話を聞いて答えを一つ選んでください",
+          "synthesis_duration_seconds": 8.31,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.67,
+            "output_duration_seconds": 8.67,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 8.24,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "ラジオで女の人が農家の男の人に聞いています。男の人が一番苦労したことは何だと言っていますか。",
+          "take": 1,
+          "tts_text": "ラジオで女の人が農家の男の人に聞いています。男の人が一番苦労したことは何だと言っていますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "ラジオで女の人が農家の男の人に聞いています男の人が一番苦労したことは何だと言っていますか",
+          "synthesis_duration_seconds": 7.88,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.24,
+            "output_duration_seconds": 8.24,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        },
+        {
+          "duration_seconds": 5.48,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "会社を辞めて農業を始められたそうですが、大変だったことは。",
+          "take": 1,
+          "tts_text": "会社を辞めて農業を始められたそうですが、大変だったことは。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "会社を辞めて農業を始められたそうですが大変だったことは",
+          "synthesis_duration_seconds": 5.12,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 5.48,
+            "output_duration_seconds": 5.48,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 4.88,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "早起きはすぐ慣れました。天気に左右されるのも、覚悟の上でしたし。",
+          "take": 1,
+          "tts_text": "早起きはすぐ慣れました。天気に左右されるのも、覚悟の上でしたし。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "早起きはすぐ慣れました 天気に左右されるのも覚悟の上でしたし",
+          "synthesis_duration_seconds": 4.52,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 4.88,
+            "output_duration_seconds": 4.88,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 2.21,
+          "sample_rate": 24000,
+          "voice_id": "elderly_female_a",
+          "http_status": 200,
+          "input_text": "地域の方とのお付き合いは。",
+          "take": 1,
+          "tts_text": "地域の方とのお付き合いは。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "地域の方とのお付き合いは",
+          "synthesis_duration_seconds": 1.85,
+          "audio_processing": {
+            "role": "adult_female",
+            "speed": 1.0,
+            "input_duration_seconds": 2.21,
+            "output_duration_seconds": 2.21,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_female"
+        },
+        {
+          "duration_seconds": 14.07,
+          "sample_rate": 24000,
+          "voice_id": "child_male_c",
+          "http_status": 200,
+          "input_text": "これがありがたいことに、皆さん親切で、畑のことは一から教えていただきました。困ったのはその先です。いいものができても、買ってくれるところがなければどうにもならない。何軒も店を回っては断られました。",
+          "take": 1,
+          "tts_text": "これがありがたいことに、皆さん親切で、畑のことは一から教えていただきました。困ったのはその先です。いいものができても、買ってくれるところがなければどうにもならない。何軒も店を回っては断られました。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 0.986,
+          "verify_tail_ok": true,
+          "verify_heard_text": "これがありがたいことに皆さん親切で 畑のことは市から教えていただきました困ったのはその先ですいいものができても買ってくれるところが なければどうにもならない何軒も店を回っては断られました",
+          "synthesis_duration_seconds": 13.71,
+          "audio_processing": {
+            "role": "adult_male",
+            "speed": 1.0,
+            "input_duration_seconds": 14.07,
+            "output_duration_seconds": 14.07,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "adult_male"
+        },
+        {
+          "duration_seconds": 8.24,
+          "sample_rate": 24000,
+          "voice_id": "fude_default_female",
+          "http_status": 200,
+          "input_text": "ラジオで女の人が農家の男の人に聞いています。男の人が一番苦労したことは何だと言っていますか。",
+          "take": 1,
+          "tts_text": "ラジオで女の人が農家の男の人に聞いています。男の人が一番苦労したことは何だと言っていますか。",
+          "edge_padding_seconds": 0.18,
+          "verify_similarity": 1.0,
+          "verify_tail_ok": true,
+          "verify_heard_text": "ラジオで女の人が農家の男の人に聞いています男の人が一番苦労したことは何だと言っていますか",
+          "synthesis_duration_seconds": 7.88,
+          "audio_processing": {
+            "role": "narrator",
+            "speed": 1.0,
+            "input_duration_seconds": 8.24,
+            "output_duration_seconds": 8.24,
+            "filters": [
+              "loudnorm=I=-16:TP=-1.5:LRA=11",
+              "aresample=24000"
+            ]
+          },
+          "voice_role": "narrator"
+        }
+      ],
+      "generated_at": "2026-12-22T13:58:14+00:00",
       "generator": "scripts/audio/generate_audio_qwen_conversation.py"
     }
   }
