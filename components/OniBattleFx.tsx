@@ -225,7 +225,9 @@ export default function OniBattleFx({
 }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const stateRef = useRef({ hp, combo, result });
-  stateRef.current = { hp, combo, result };
+  useEffect(() => {
+    stateRef.current = { hp, combo, result };
+  }, [hp, combo, result]);
   const hitRef = useRef(0);
   const missRef = useRef(0);
   const specialRef = useRef(0);
