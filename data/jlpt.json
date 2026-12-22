@@ -26285,7 +26285,8 @@
                 "すみません。こちらの商品を使ってもよろしいですか。",
                 "すみません。こちらの商品を予約しておきます。"
               ],
-              "responseMode": "audio-only-options"
+              "responseMode": "illustration-audio-options",
+              "image": "/images/jlpt/n3/set2/q16.svg"
             },
             {
               "question": "会議の前にスマートフォンの充電が切れそうです。同僚に充電器を借りたいです。何と言いますか。",
@@ -26305,7 +26306,8 @@
                 "すみません、充電器を少しお借りしてもよろしいでしょうか。",
                 "すみません、充電器を使っていただけませんか。"
               ],
-              "responseMode": "audio-only-options"
+              "responseMode": "illustration-audio-options",
+              "image": "/images/jlpt/n3/set2/q17.svg"
             },
             {
               "question": "急用ができたので、上司に今日は少し早く帰ってもよいか尋ねます。何と言いますか。",
@@ -26325,7 +26327,8 @@
                 "今日は少し早く帰ってきますか。",
                 "申し訳ありませんが、今日は少し早く帰ってもよろしいでしょうか。"
               ],
-              "responseMode": "audio-only-options"
+              "responseMode": "illustration-audio-options",
+              "image": "/images/jlpt/n3/set2/q18.svg"
             },
             {
               "question": "旅行先で写真を撮りたいのですが、近くの人に撮影をお願いしたいです。何と言いますか。",
@@ -26345,7 +26348,8 @@
                 "すみません、写真を撮ってもよろしいですか。",
                 "すみません、写真を撮って差し上げましょうか。"
               ],
-              "responseMode": "audio-only-options"
+              "responseMode": "illustration-audio-options",
+              "image": "/images/jlpt/n3/set2/q19.svg"
             },
             {
               "question": "明日の会議の資料を、忘れずに持ってきてくれますか。",
@@ -28187,8 +28191,9 @@
               "explanation": "買った本を贈り物にしたいので、店員に包装をお願いする場面です。「プレゼント用に包んでいただけますか」と丁寧に依頼する表現が適切です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
-              "dialogue": []
+              "responseMode": "illustration-audio-options",
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set3/q16.svg"
             },
             {
               "question": "同僚に歓迎会に誘われました。喜んで参加すると伝えるには、何と言いますか。",
@@ -28207,8 +28212,9 @@
               "explanation": "歓迎会への誘いを喜んで受ける場面です。「ぜひ参加させてください」と前向きに答えるのが自然です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
-              "dialogue": []
+              "responseMode": "illustration-audio-options",
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set3/q17.svg"
             },
             {
               "question": "駅で乗り換え方法が分からず、駅員に行き方を尋ねます。何と言いますか。",
@@ -28227,8 +28233,9 @@
               "explanation": "目的のホームへの行き方を駅員に尋ねる場面です。「どう行けばよろしいでしょうか」と尋ねる表現が適切です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
-              "dialogue": []
+              "responseMode": "illustration-audio-options",
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set3/q18.svg"
             },
             {
               "question": "友人が試験に合格したと聞き、お祝いの言葉を伝えます。何と言いますか。",
@@ -28247,8 +28254,9 @@
               "explanation": "友人がすでに合格したと分かったので、「合格おめでとう」と祝う表現が適切です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
-              "dialogue": []
+              "responseMode": "illustration-audio-options",
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set3/q19.svg"
             },
             {
               "question": "同僚から、明日の会議資料を忘れずに持参するよう頼まれました。どう返事をしますか。",
@@ -30090,8 +30098,9 @@
               "explanation": "相手が確認した日程で問題ないと伝える場面です。「火曜日の午後で問題ありません」と答えるのが自然です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
-              "dialogue": []
+              "responseMode": "illustration-audio-options",
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set4/q16.svg"
             },
             {
               "question": "同僚が体調を崩して休むと聞きました。無理をしないように伝えます。何と言いますか。",
@@ -30110,8 +30119,9 @@
               "explanation": "体調を崩した同僚を気遣い、無理をせず休むように伝える丁寧な表現が自然です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
-              "dialogue": []
+              "responseMode": "illustration-audio-options",
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set4/q17.svg"
             },
             {
               "question": "予約した時間に遅れそうです。店に到着が遅れることを連絡します。何と言いますか。",
@@ -30130,8 +30140,9 @@
               "explanation": "予約した時間に遅れることを謝り、到着が遅れる見込みを伝える表現が適切です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
-              "dialogue": []
+              "responseMode": "illustration-audio-options",
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set4/q18.svg"
             },
             {
               "question": "会議中に聞き取れなかった内容を、もう一度説明してほしいと頼みます。何と言いますか。",
@@ -30150,8 +30161,9 @@
               "explanation": "聞き取れなかった内容を相手にもう一度説明してもらうため、「ご説明いただけますか」と丁寧に依頼しています。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
-              "dialogue": []
+              "responseMode": "illustration-audio-options",
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set4/q19.svg"
             },
             {
               "question": "会議の開始を三十分遅らせてもらえませんか。",
@@ -31987,14 +31999,15 @@
               "explanation": "別の予定があるため、相手に謝りながら依頼を断る表現が適切です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
+              "responseMode": "illustration-audio-options",
               "spokenQuestion": "上司から仕事を手伝ってほしいと言われましたが、別の予定があります。丁寧に断ります。何と言いますか。",
               "options": [
                 "1",
                 "2",
                 "3"
               ],
-              "dialogue": []
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set5/q16.svg"
             },
             {
               "question": "友達が引っ越しを手伝ってくれました。感謝の気持ちを伝えます。何と言いますか。",
@@ -32007,14 +32020,15 @@
               "explanation": "引っ越しを手伝ってくれた友達に、感謝の気持ちを伝える表現が自然です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
+              "responseMode": "illustration-audio-options",
               "spokenQuestion": "友達が引っ越しを手伝ってくれました。感謝の気持ちを伝えます。何と言いますか。",
               "options": [
                 "1",
                 "2",
                 "3"
               ],
-              "dialogue": []
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set5/q17.svg"
             },
             {
               "question": "レストランで友人と食事をしました。会計を別々にしたいと店員に伝えます。何と言いますか。",
@@ -32027,14 +32041,15 @@
               "explanation": "友人と別々に支払いたい場面なので、「お会計を別々にしていただけますか」と店員に依頼する表現が適切です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
+              "responseMode": "illustration-audio-options",
               "spokenQuestion": "レストランで友人と食事をしました。会計を別々にしたいと店員に伝えます。何と言いますか。",
               "options": [
                 "1",
                 "2",
                 "3"
               ],
-              "dialogue": []
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set5/q18.svg"
             },
             {
               "question": "同僚から仕事を効率よく進める方法を教えてもらいました。その方法を試すと伝えます。何と言いますか。",
@@ -32047,14 +32062,15 @@
               "explanation": "教えてもらった方法を自分で試す意思を伝え、最後にお礼を述べる表現が自然です。",
               "listeningPart": 4,
               "itemType": "verbal",
-              "responseMode": "audio-only-options",
+              "responseMode": "illustration-audio-options",
               "spokenQuestion": "同僚から仕事を効率よく進める方法を教えてもらいました。その方法を試すと伝えます。何と言いますか。",
               "options": [
                 "1",
                 "2",
                 "3"
               ],
-              "dialogue": []
+              "dialogue": [],
+              "image": "/images/jlpt/n3/set5/q19.svg"
             },
             {
               "question": "この資料、明日までに確認していただけますか。",
