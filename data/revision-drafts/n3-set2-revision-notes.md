@@ -26,4 +26,4 @@ Run from the repository root:
 
 The script backs up `data/jlpt.json`, `data/jlpt-sets/n3-set-2.json`, `data/jlpt-index.json`, and `components/JLPTQuiz.tsx`; checks canonical/split parity and the expected question counts; changes only Set 2; updates the Part 4 audio gate for `audio-only-options`; and verifies the generated Set 2 matches the draft. It does not regenerate other split files or create/overwrite MP3s.
 
-Question count and index counts remain unchanged, so the existing JLPT index does not need a content update. After applying, run `npm run build`, then regenerate all 28 Set 2 listening MP3s using a dedicated manifest and state file.
+Penjelasan Vocabulary dan Grammar ditulis dalam Bahasa Indonesia. Question count dan index counts tetap, sehingga index JLPT tidak perlu diubah. After applying, run `npm run build`, then regenerate all 28 Set 2 listening MP3s using a dedicated manifest and state file.
