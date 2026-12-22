@@ -40,3 +40,8 @@
 @keyframes lk-pulse{50%{opacity:.6}}
 @keyframes lk-rise{from{transform:translateY(0);opacity:1}to{transform:translateY(-420px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.lk *{animation:none!important}}
+
+/* Perbaikan: halaman kembali di tengah, semua peringkat muat tanpa melebar */
+.lk{grid-template-columns:minmax(0,1fr)}
+.lk>section{min-width:0}
+.lk-ranks{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));row-gap:20px;overflow:hidden}
