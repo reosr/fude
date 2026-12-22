@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
 import { awardXpOnce, VOCAB_PRACTICE_XP, type LevelInfo } from "@/lib/gamification";
 import "./profil-screen.css";
@@ -18,7 +18,12 @@ const draw = () => {
   return { options, answer: options[Math.floor(Math.random() * 4)] };
 };
 const pct = (s: Skill) => (s.max > 0 ? Math.round(Math.min(1, s.value / s.max) * 100) : 0);
-const TABS = ["Kemampuan", "Perjalanan", "Duel kanji"];
+const at = (n: number) => {
+  // jalur berkelok: 10 pos per baris, arah bolak-balik
+  const row = Math.floor((n - 1) / 10);
+  const col = (n - 1) % 10;
+  return { x: 30 + (row % 2 ? 9 - col : col) * 60, y: 30 + row * 62 };
+};
 
 export default function ProfileScreen({
   avatar, name, level, totalXp, skills, completed, onEdit, onFrames,
@@ -32,103 +37,173 @@ export default function ProfileScreen({
   onEdit: () => void;
   onFrames: () => void;
 }) {
-  const [tab, setTab] = useState(0);
-  const [open, setOpen] = useState(0);
-  const [quiz, setQuiz] = useState(draw);
-  const [picked, setPicked] = useState("");
-  const [note, setNote] = useState("");
+  const [sel, setSel] = useState(0);
+  const [turn, setTurn] = useState(0);
   const here = Math.min(50, completed + 1);
-  const [region, setRegion] = useState(Math.floor((here - 1) / 10));
+  const [post, setPost] = useState(here);
+
+  const [quiz, setQuiz] = useState(draw);
+  const [picked, setPicked] = useState<string | null>(null);
+  const [run, setRun] = useState(false);
+  const [boss, setBoss] = useState(100);
+  const [hearts, setHearts] = useState(3);
+  const [combo, setCombo] = useState(0);
+  const [gained, setGained] = useState(0);
+  const over = boss <= 0 || hearts <= 0;
+
+  const pick = (i: number) => {
+    setSel(i);
+    // putar lewat jalan terpendek supaya pilihan naik ke puncak orbit
+    setTurn((t) => t + ((((-i * 60 - t) % 360) + 540) % 360) - 180);
+  };
 
   const answer = (meaning: string) => {
-    if (picked) return;
+    if (!run || picked !== null || over) return;
     setPicked(meaning);
-    if (meaning !== quiz.answer[2]) return setNote("Belum tepat.");
+    if (meaning !== quiz.answer[2]) {
+      setHearts((h) => h - 1);
+      setCombo(0);
+      return;
+    }
+    setBoss((hp) => Math.max(0, hp - 20 - combo * 5));
+    setCombo((c) => c + 1);
     const day = new Date().toLocaleDateString("sv-SE");
-    const ok = awardXpOnce(`duel:${day}:${quiz.answer[0]}`, VOCAB_PRACTICE_XP);
-    setNote(ok ? `Benar, +${VOCAB_PRACTICE_XP} EXP.` : "Benar.");
+    if (awardXpOnce(`duel:${day}:${quiz.answer[0]}`, VOCAB_PRACTICE_XP)) setGained((g) => g + VOCAB_PRACTICE_XP);
   };
+
+  // Waktu habis dihitung salah; setelah menjawab, soal berganti sendiri.
+  useEffect(() => {
+    if (!run || over) return;
+    const id = window.setTimeout(
+      () => {
+        if (picked === null) {
+          setPicked("");
+          setHearts((h) => h - 1);
+          setCombo(0);
+        } else {
+          setQuiz(draw());
+          setPicked(null);
+        }
+      },
+      picked === null ? 7000 : 1100
+    );
+    return () => window.clearTimeout(id);
+  }, [run, over, picked, quiz]);
+
+  const start = () => {
+    setRun(true);
+    setBoss(100);
+    setHearts(3);
+    setCombo(0);
+    setGained(0);
+    setPicked(null);
+    setQuiz(draw());
+  };
+
+  const s = skills[sel];
 
   return (
     <div className="ps">
-      <aside className="ps-card ps-me">
-        {avatar}
-        <h2>{name}</h2>
-        <p>{level.rank}, level {level.level}</p>
-        <div className="ps-bar"><i style={{ width: `${level.progressPercent}%` }} /></div>
-        <p>{level.remainingExp} EXP lagi ke level {level.level + 1}. Total {totalXp.toLocaleString("id-ID")}.</p>
-        <button type="button" className="ps-main" onClick={onEdit}>Edit karakter</button>
-        <button type="button" onClick={onFrames}>Ganti bingkai</button>
-      </aside>
-
-      <section className="ps-card">
-        <div className="ps-tabs">
-          {TABS.map((t, i) => (
-            <button key={t} type="button" aria-pressed={tab === i} onClick={() => setTab(i)}>{t}</button>
-          ))}
+      <section className="ps-stage">
+        <div className="ps-id">
+          <h2>{name}</h2>
+          <p>{level.rank}</p>
+          <strong>{level.level}</strong>
+          <p>{level.remainingExp} EXP ke level berikutnya</p>
+          <p>Total {totalXp.toLocaleString("id-ID")} EXP</p>
+          <div>
+            <button type="button" onClick={onEdit}>Edit karakter</button>
+            <button type="button" onClick={onFrames}>Bingkai</button>
+          </div>
         </div>
 
-        {tab === 0 && (
-          <ul className="ps-skills">
-            {skills.map((s, i) => (
-              <li key={s.short}>
-                <button type="button" aria-expanded={open === i} onClick={() => setOpen(open === i ? -1 : i)}>
-                  <b>{s.kanji}</b>
-                  <span>
-                    {s.label}
-                    <span className="ps-bar"><i style={{ width: `${pct(s)}%` }} /></span>
-                  </span>
-                  <em>{s.value}/{s.max}</em>
+        <div className="ps-space">
+          <svg viewBox="0 0 100 100" className="ps-xp" aria-hidden="true">
+            <circle cx="50" cy="50" r="23" />
+            <circle cx="50" cy="50" r="23" pathLength="100" strokeDasharray={`${level.progressPercent} 100`} />
+          </svg>
+          <div className="ps-core">{avatar}</div>
+          <div className="ps-orbit" style={{ rotate: `${turn}deg` }}>
+            {skills.map((k, i) => (
+              <div key={k.short} className="ps-arm" style={{ rotate: `${i * 60}deg` }}>
+                <button
+                  type="button"
+                  className="ps-node"
+                  aria-pressed={sel === i}
+                  aria-label={`${k.label}, ${pct(k)}%`}
+                  onClick={() => pick(i)}
+                  style={{ rotate: `${-i * 60 - turn}deg`, background: `conic-gradient(rgb(var(--fp-gold-bright)) ${pct(k)}%, rgb(var(--fp-track)) 0)` }}
+                >
+                  <b>{k.kanji}</b>
                 </button>
-                {open === i && <p>{s.desc} Sudah {pct(s)}%.</p>}
-              </li>
+              </div>
             ))}
-          </ul>
-        )}
-
-        {tab === 1 && (
-          <div>
-            <div className="ps-tabs">
-              {[0, 1, 2, 3, 4].map((r) => (
-                <button key={r} type="button" aria-pressed={region === r} onClick={() => setRegion(r)}>
-                  {r * 10 + 1}–{r * 10 + 10}
-                </button>
-              ))}
-            </div>
-            <ol className="ps-road">
-              {Array.from({ length: 10 }, (_, i) => region * 10 + i + 1).map((n) => (
-                <li key={n} className={n <= completed ? "is-done" : n === here ? "is-now" : ""}>
-                  <b>{n}</b>
-                  {n <= completed ? "Selesai" : n === here ? "Lo di sini" : "Belum"}
-                </li>
-              ))}
-            </ol>
           </div>
-        )}
+        </div>
 
-        {tab === 2 && (
-          <div className="ps-duel">
+        <div key={sel} className="ps-info" aria-live="polite">
+          <b>{s.kanji}</b>
+          <h3>{s.label}</h3>
+          <strong>{pct(s)}%</strong>
+          <p>{s.value} dari {s.max}</p>
+          <p>{s.desc}</p>
+        </div>
+      </section>
+
+      <section className="ps-panel ps-battle">
+        <h3>Lawan Oni Kanji</h3>
+        <div className="ps-hp"><i style={{ width: `${boss}%` }} /></div>
+        <div key={boss} className={boss < 100 ? "ps-oni is-hit" : "ps-oni"} aria-hidden="true">{boss > 0 ? "鬼" : "勝"}</div>
+        <p aria-live="polite">
+          {"♥".repeat(Math.max(0, hearts))} {combo > 1 && `Combo ${combo}x`} {gained > 0 && `+${gained} EXP`}
+        </p>
+        {!run || over ? (
+          <>
+            {run && <p>{boss <= 0 ? "Oni tumbang!" : "Lo kalah. Coba lagi."}</p>}
+            <button type="button" className="ps-go" onClick={start}>{run ? "Main lagi" : "Mulai bertarung"}</button>
+          </>
+        ) : (
+          <>
             <strong>{quiz.answer[0]}</strong>
-            <div>
+            <div className="ps-time">{picked === null && <i key={quiz.answer[0] + hearts + boss} />}</div>
+            <div className="ps-choices">
               {quiz.options.map(([kanji, , meaning]) => (
                 <button
                   key={kanji}
                   type="button"
                   onClick={() => answer(meaning)}
-                  className={!picked ? "" : meaning === quiz.answer[2] ? "is-right" : meaning === picked ? "is-wrong" : ""}
+                  className={picked === null ? "" : meaning === quiz.answer[2] ? "is-right" : meaning === picked ? "is-wrong" : ""}
                 >
                   {meaning}
                 </button>
               ))}
             </div>
-            <p aria-live="polite">{picked ? `${note} Dibaca ${quiz.answer[1]}.` : "Pilih artinya."}</p>
-            {picked && (
-              <button type="button" className="ps-main" onClick={() => { setQuiz(draw()); setPicked(""); }}>
-                Soal berikutnya
-              </button>
-            )}
-          </div>
+          </>
         )}
+      </section>
+
+      <section className="ps-panel">
+        <h3>Peta perjalanan</h3>
+        <svg viewBox="0 0 600 308" className="ps-map">
+          <polyline points={Array.from({ length: 50 }, (_, i) => `${at(i + 1).x},${at(i + 1).y}`).join(" ")} />
+          {Array.from({ length: 50 }, (_, i) => i + 1).map((n) => (
+            <g
+              key={n}
+              role="button"
+              tabIndex={0}
+              aria-label={`Bab ${n}`}
+              className={`${n <= completed ? "is-done" : n === here ? "is-now" : ""}${post === n ? " is-sel" : ""}`}
+              onClick={() => setPost(n)}
+              onKeyDown={(e) => e.key === "Enter" && setPost(n)}
+            >
+              <circle cx={at(n).x} cy={at(n).y} r={n % 10 === 0 ? 21 : 16} />
+              <text x={at(n).x} y={at(n).y + 5}>{n === here ? "旅" : n}</text>
+            </g>
+          ))}
+        </svg>
+        <p>
+          Bab {post}: {post <= completed ? "sudah ditaklukkan." : post === here ? "posisi lo sekarang." : `${post - here} pos lagi.`}
+        </p>
       </section>
     </div>
   );
