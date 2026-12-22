@@ -1658,14 +1658,15 @@
         "explanation": "別の予定があるため、相手に謝りながら依頼を断る表現が適切です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
+        "responseMode": "illustration-audio-options",
         "spokenQuestion": "上司から仕事を手伝ってほしいと言われましたが、別の予定があります。丁寧に断ります。何と言いますか。",
         "options": [
           "1",
           "2",
           "3"
         ],
-        "dialogue": []
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set5/q16.svg"
       },
       {
         "question": "友達が引っ越しを手伝ってくれました。感謝の気持ちを伝えます。何と言いますか。",
@@ -1678,14 +1679,15 @@
         "explanation": "引っ越しを手伝ってくれた友達に、感謝の気持ちを伝える表現が自然です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
+        "responseMode": "illustration-audio-options",
         "spokenQuestion": "友達が引っ越しを手伝ってくれました。感謝の気持ちを伝えます。何と言いますか。",
         "options": [
           "1",
           "2",
           "3"
         ],
-        "dialogue": []
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set5/q17.svg"
       },
       {
         "question": "レストランで友人と食事をしました。会計を別々にしたいと店員に伝えます。何と言いますか。",
@@ -1698,14 +1700,15 @@
         "explanation": "友人と別々に支払いたい場面なので、「お会計を別々にしていただけますか」と店員に依頼する表現が適切です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
+        "responseMode": "illustration-audio-options",
         "spokenQuestion": "レストランで友人と食事をしました。会計を別々にしたいと店員に伝えます。何と言いますか。",
         "options": [
           "1",
           "2",
           "3"
         ],
-        "dialogue": []
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set5/q18.svg"
       },
       {
         "question": "同僚から仕事を効率よく進める方法を教えてもらいました。その方法を試すと伝えます。何と言いますか。",
@@ -1718,14 +1721,15 @@
         "explanation": "教えてもらった方法を自分で試す意思を伝え、最後にお礼を述べる表現が自然です。",
         "listeningPart": 4,
         "itemType": "verbal",
-        "responseMode": "audio-only-options",
+        "responseMode": "illustration-audio-options",
         "spokenQuestion": "同僚から仕事を効率よく進める方法を教えてもらいました。その方法を試すと伝えます。何と言いますか。",
         "options": [
           "1",
           "2",
           "3"
         ],
-        "dialogue": []
+        "dialogue": [],
+        "image": "/images/jlpt/n3/set5/q19.svg"
       },
       {
         "question": "この資料、明日までに確認していただけますか。",
