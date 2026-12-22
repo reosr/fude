@@ -1665,7 +1665,8 @@
         "itemType": "verbal",
         "responseMode": "illustration-audio-options",
         "dialogue": [],
-        "image": "/images/jlpt/n3/set4/q16.svg"
+        "image": "/images/jlpt/panel-4.png",
+        "imageCropPosition": "0% 0%"
       },
       {
         "question": "同僚が体調を崩して休むと聞きました。無理をしないように伝えます。何と言いますか。",
@@ -1686,7 +1687,8 @@
         "itemType": "verbal",
         "responseMode": "illustration-audio-options",
         "dialogue": [],
-        "image": "/images/jlpt/n3/set4/q17.svg"
+        "image": "/images/jlpt/panel-4.png",
+        "imageCropPosition": "100% 0%"
       },
       {
         "question": "予約した時間に遅れそうです。店に到着が遅れることを連絡します。何と言いますか。",
@@ -1707,7 +1709,8 @@
         "itemType": "verbal",
         "responseMode": "illustration-audio-options",
         "dialogue": [],
-        "image": "/images/jlpt/n3/set4/q18.svg"
+        "image": "/images/jlpt/panel-4.png",
+        "imageCropPosition": "0% 100%"
       },
       {
         "question": "会議中に聞き取れなかった内容を、もう一度説明してほしいと頼みます。何と言いますか。",
@@ -1728,7 +1731,8 @@
         "itemType": "verbal",
         "responseMode": "illustration-audio-options",
         "dialogue": [],
-        "image": "/images/jlpt/n3/set4/q19.svg"
+        "image": "/images/jlpt/panel-4.png",
+        "imageCropPosition": "100% 100%"
       },
       {
         "question": "会議の開始を三十分遅らせてもらえませんか。",
