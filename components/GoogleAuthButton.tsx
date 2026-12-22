@@ -4,6 +4,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
+import RankFrame from "@/components/RankFrame";
+import ProfilePicture from "@/components/ProfilePicture";
 import {
   AlertCircle,
   ArrowUpRight,
@@ -25,6 +27,8 @@ import { signInWithGoogleOneTap } from "@/lib/supabase/google-one-tap";
 import {
   DEFAULT_PROFILE,
   getFudeProfile,
+  getFudeXp,
+  getLevelInfo,
   saveFudeProfile,
 } from "@/lib/gamification";
 
@@ -246,18 +250,21 @@ const AUTH_MODAL_CSS = `
 .tg-chip:hover, .tg-chip:focus-visible { animation: tg-swing .8s ease-in-out; }
 .tg-chip:active .tg-stamp { transform: translateY(3px); }
 @keyframes tg-swing { 25% { rotate: 5deg; } 60% { rotate: -3deg; } }
-.tg-gate { position: relative; height: 210px; margin-bottom: 14px; overflow: hidden; border-radius: 18px; background: radial-gradient(circle at 50% 40%, #6e2a22, #17100c 75%); perspective: 800px; }
+.ga3-panel { overflow-y: auto; }
+.ga3-body { flex: none; overflow: visible; }
+.tg-aura { position: absolute; top: 28px; left: 0; right: 0; display: flex; justify-content: center; }
+.tg-gate { position: relative; height: 330px; margin-bottom: 14px; overflow: hidden; border-radius: 18px; background: radial-gradient(circle at 50% 40%, #6e2a22, #17100c 75%); perspective: 800px; }
 .tg-door { position: absolute; top: 0; bottom: 0; z-index: 2; width: 50%; display: grid; place-items: center; font-size: 64px; color: #d9b06c; background: repeating-linear-gradient(90deg, #3b2414 0 22px, #2b1a0e 22px 24px); pointer-events: none; animation: tg-open 1s .25s cubic-bezier(.7,0,.2,1) forwards; }
 .tg-door--l { left: 0; --to: -101%; }
 .tg-door--r { right: 0; --to: 101%; }
 @keyframes tg-open { to { translate: var(--to) 0; } }
-.tg-board { position: absolute; inset: 18px 0; width: 130px; margin: auto; transform-style: preserve-3d; transition: transform .6s; cursor: pointer; }
+.tg-board { position: absolute; inset: 168px 0 14px; width: 180px; margin: auto; transform-style: preserve-3d; transition: transform .6s; cursor: pointer; }
 .tg-board.is-flipped { transform: rotateY(180deg); }
 .tg-face { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; padding: 10px; border: 3px solid #6b4423; border-radius: 22px 22px 8px 8px; background: #c99a5b; color: #2a1a0e; backface-visibility: hidden; }
 .tg-face--back { transform: rotateY(180deg); }
 .tg-face strong { font-size: 18px; max-width: 100%; overflow: hidden; }
 .tg-face b { font-size: 11px; }
-.tg-face i { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 8px; background: #b3342b; color: #fbe9c8; font-style: normal; font-size: 26px; rotate: -7deg; }
+.tg-face i { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: #b3342b; color: #fbe9c8; font-style: normal; font-size: 18px; rotate: -7deg; }
 @media (prefers-reduced-motion: reduce) { .tg-door { display: none; } .tg-board { transition: none; } .tg-chip:hover { animation: none; } }
 @media (prefers-reduced-motion: reduce) {
   .ga3-back, .ga3-panel, .ga3-rise, .ga3-crest__ring, .ga3-dot { animation: none; }
@@ -664,6 +671,10 @@ export default function GoogleAuthButton({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [modalOpen, busy]);
 
+  // Dibaca hanya saat modal terbuka (di browser).
+  const frameLevel = modalOpen ? getLevelInfo(getFudeXp()).level : 1;
+  const photo = modalOpen ? getFudeProfile() : DEFAULT_PROFILE;
+
   return (
     <>
       <style>{AUTH_MODAL_CSS}</style>
@@ -934,6 +945,19 @@ export default function GoogleAuthButton({
                 <div className="tg-gate">
                   <span aria-hidden="true" className="tg-door tg-door--l">関</span>
                   <span aria-hidden="true" className="tg-door tg-door--r">所</span>
+                  <div className="tg-aura">
+                    <RankFrame level={frameLevel} className="h-[112px] w-[112px]" innerBackground="rgb(var(--fp-card-deep))">
+                      <div className="flex h-full w-full items-center justify-center">
+                        <ProfilePicture
+                          photoPositionX={photo.photoPositionX}
+                          photoPositionY={photo.photoPositionY}
+                          photoZoom={photo.photoZoom}
+                          photoSrc={avatarSrc}
+                          size={96}
+                        />
+                      </div>
+                    </RankFrame>
+                  </div>
                   <button
                     type="button"
                     className={flipped ? "tg-board is-flipped" : "tg-board"}
