@@ -38,7 +38,6 @@ import {
 
 import "./fude-profile-themes.css";
 import "./profil.css";
-import ProfilArena from "./ProfilArena";
 import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
 import FrameSelector from "@/components/FrameSelector";
 
@@ -855,15 +854,6 @@ export default function Profil() {
             {/* CHARACTER HERO */}
       <section
         className="prof-hero"
-        onPointerMove={(e) => {
-          if (e.pointerType !== "mouse") return;
-          const el = e.currentTarget, r = el.getBoundingClientRect();
-          const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-          el.style.transform = `perspective(1100px) rotateX(${(0.5 - y) * 5}deg) rotateY(${(x - 0.5) * 7}deg)`;
-          el.style.setProperty("--mx", `${x * 100}%`);
-          el.style.setProperty("--my", `${y * 100}%`);
-        }}
-        onPointerLeave={(e) => { e.currentTarget.style.transform = ""; }}
         style={{
           backgroundImage:
             "radial-gradient(circle at 85% 20%, rgb(var(--fp-accent) / 0.22), transparent 32%), radial-gradient(circle at 10% 100%, rgb(var(--fp-gold-bright) / 0.12), transparent 40%), linear-gradient(135deg, rgb(var(--fp-hero-start)), rgb(var(--fp-bg)) 65%)",
@@ -1050,7 +1040,277 @@ export default function Profil() {
         </div>
       </section>
 
-      <ProfilArena stats={statRows} tracks={gaugeTracks} onOpenFrames={() => setShowFrames(true)} />
+      <div className="p5-stack">
+        {/* COLLECTION */}
+        <section>
+          <P5Head
+            index="01"
+            kanji="宝"
+            kicker="KOLEKSI • 宝物"
+            title="Lemari Aura"
+            hint="Buka lemari untuk memasang bingkai."
+          />
+
+          <button
+            type="button"
+            onClick={() => setShowFrames(true)}
+            aria-haspopup="dialog"
+            className="p5-aura prof-reveal"
+          >
+            <span aria-hidden="true" className="p5-aura__watermark font-mincho">
+              宝
+            </span>
+            <span aria-hidden="true" className="p5-aura__orb">
+              <span className="p5-aura__orb-ring" />
+              <span className="p5-aura__orb-core font-mincho">枠</span>
+            </span>
+            <span className="p5-aura__body">
+              <span className="p5-aura__kicker">BINGKAI &amp; AURA • 枠</span>
+              <span className="p5-aura__title">Ganti Bingkai Karakter</span>
+              <span className="p5-aura__desc">
+                Pratinjau langsung di kartu profil dan dock navigasi.
+              </span>
+            </span>
+            <span aria-hidden="true" className="p5-aura__go">
+              <span className="p5-aura__go-label">BUKA</span>
+              <span className="p5-aura__go-arrow">→</span>
+            </span>
+          </button>
+        </section>
+
+        {/* PLAYER ATTRIBUTES */}
+        <section>
+          <P5Head
+            index="02"
+            kanji="力"
+            kicker="STATUS • 能力値"
+            title="Enam Keahlian"
+            hint="Putar roda atau ketuk segel untuk memilih."
+          />
+
+          <div
+            className="p5-wheel-card prof-reveal"
+            style={{ "--tone": selectedRow.tone } as CSSProperties}
+          >
+            <div className="p5-wheel-card__top">
+              <span className="p5-wheel-card__tag font-mincho">六芸</span>
+              <span className="p5-wheel-card__cap">SERET UNTUK MEMUTAR</span>
+            </div>
+
+            <div
+              ref={wheelRef}
+              role="group"
+              aria-label="Roda enam keahlian. Seret untuk memutar."
+              className={`p5-wheel${wheelDragging ? " is-dragging" : ""}`}
+              onPointerDown={onWheelDown}
+              onPointerMove={onWheelMove}
+              onPointerUp={onWheelUp}
+              onPointerCancel={onWheelUp}
+            >
+              <span aria-hidden="true" className="p5-wheel__needle" />
+              <div
+                className="p5-wheel__disc"
+                style={{ transform: `rotate(${wheelRot}deg)` }}
+              >
+                <svg viewBox="0 0 320 320" className="p5-wheel__svg" aria-hidden="true">
+                  <circle cx="160" cy="160" r="146" className="p5-wheel__ticks" />
+                  <circle cx="160" cy="160" r="112" className="p5-wheel__groove" />
+                  {statRows.map((row, index) => {
+                    const center = -90 + index * 60;
+                    const d = arcPath(160, 160, 112, center - 26, center + 26);
+                    const percent =
+                      row.max > 0
+                        ? Math.min(100, Math.max(0, (row.value / row.max) * 100))
+                        : 0;
+                    const active = selectedStat === index;
+                    const rad = (center * Math.PI) / 180;
+                    return (
+                      <g key={row.tag}>
+                        <path
+                          d={d}
+                          className="p5-wheel__seg"
+                          style={{
+                            stroke: active ? `rgb(${row.tone} / 0.22)` : undefined,
+                          }}
+                        />
+                        <path
+                          d={d}
+                          className="p5-wheel__seg-fill"
+                          pathLength={1}
+                          strokeDasharray="1"
+                          strokeDashoffset={1 - percent / 100}
+                          style={{
+                            stroke: `rgb(${row.tone})`,
+                            opacity: active ? 1 : 0.55,
+                          }}
+                        />
+                        <circle
+                          cx={160 + 112 * Math.cos(rad)}
+                          cy={160 + 112 * Math.sin(rad)}
+                          r={active ? 5.5 : 4}
+                          className="p5-wheel__node"
+                          style={{
+                            fill: `rgb(${row.tone})`,
+                            opacity: active ? 1 : 0.6,
+                          }}
+                        />
+                      </g>
+                    );
+                  })}
+                </svg>
+              </div>
+
+              <div className="p5-wheel__hub">
+                <span
+                  className="p5-wheel__hub-kanji font-mincho"
+                  style={{ color: `rgb(${selectedRow.tone})` }}
+                >
+                  {selectedRow.kanji}
+                </span>
+                <span className="p5-wheel__hub-pct font-mincho">
+                  <CountUp value={selectedPercent} />%
+                </span>
+                <span className="p5-wheel__hub-label">
+                  {selectedRow.tag.split(" • ")[0]}
+                </span>
+              </div>
+            </div>
+
+            <div className="p5-chips" role="group" aria-label="Pilih keahlian">
+              {statRows.map((row, index) => (
+                <button
+                  key={row.tag}
+                  type="button"
+                  onClick={() => spinWheelTo(index)}
+                  aria-pressed={selectedStat === index}
+                  className={`p5-chip${selectedStat === index ? " is-active" : ""}`}
+                  style={{ "--tone": row.tone } as CSSProperties}
+                >
+                  <span aria-hidden="true" className="p5-chip__kanji font-mincho">
+                    {row.kanji}
+                  </span>
+                  <span className="p5-chip__label">{row.short}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div
+            key={selectedRow.tag}
+            className="p5-plate prof-reveal"
+            style={{ "--tone": selectedRow.tone } as CSSProperties}
+          >
+            <span aria-hidden="true" className="p5-plate__bar" />
+            <div className="min-w-0 flex-1">
+              <p className="p5-plate__kicker">RINCIAN • {selectedRow.tag}</p>
+              <p className="p5-plate__label">{selectedRow.label}</p>
+              <p className="p5-plate__desc">{selectedRow.desc}</p>
+              <p className="p5-plate__next">
+                {selectedRow.value >= selectedRow.max
+                  ? "Sudah tuntas. Pertahankan!"
+                  : `Kurang ${selectedRow.max - selectedRow.value} lagi menuju ${selectedRow.max}.`}
+              </p>
+            </div>
+            <div className="p5-plate__score">
+              <span className="p5-plate__value font-mincho">
+                <CountUp value={selectedRow.value} />
+              </span>
+              <span className="p5-plate__max">/ {selectedRow.max}</span>
+            </div>
+          </div>
+        </section>
+
+        {/* LEARNING QUEST */}
+        <section>
+          <P5Head
+            index="03"
+            kanji="歩"
+            kicker="MISI • 学習の旅"
+            title="Jejak Langkah"
+            hint="Ketuk satu pilar untuk melihat rinciannya."
+          />
+
+          <div className="p5-pillars prof-reveal">
+            <span aria-hidden="true" className="p5-pillars__watermark font-mincho">
+              旅
+            </span>
+            <div
+              className="p5-pillars__grid"
+              role="group"
+              aria-label="Pilih jalur belajar"
+            >
+              {gaugeTracks.map((track) => {
+                const percent =
+                  track.total > 0
+                    ? Math.min(
+                        100,
+                        Math.max(0, Math.round((track.value / track.total) * 100))
+                      )
+                    : 0;
+                const active = gaugeTrack === track.id;
+                return (
+                  <button
+                    key={track.id}
+                    type="button"
+                    onClick={() => setGaugeTrack(track.id)}
+                    aria-pressed={active}
+                    className={`p5-pillar${active ? " is-active" : ""}`}
+                    style={
+                      {
+                        "--tone": TRACK_TONES[track.id],
+                        "--fill": `${Math.max(percent, 3)}%`,
+                      } as CSSProperties
+                    }
+                  >
+                    <span aria-hidden="true" className="p5-pillar__ink" />
+                    <span className="p5-pillar__top">
+                      <span
+                        aria-hidden="true"
+                        className="p5-pillar__kanji font-mincho"
+                      >
+                        {track.kanji}
+                      </span>
+                      <span className="p5-pillar__tab">{track.tab}</span>
+                    </span>
+                    <span className="p5-pillar__bottom">
+                      <span className="p5-pillar__pct font-mincho">
+                        <CountUp value={percent} />%
+                      </span>
+                      <span className="p5-pillar__frac">
+                        {track.value} / {track.total}
+                      </span>
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+
+            <div key={activeTrack.id} className="p5-pillars__read">
+              <div className="p5-pillars__head">
+                <div className="min-w-0">
+                  <p className="p5-pillars__kicker">{activeTrack.kicker}</p>
+                  <p className="p5-pillars__sub">{activeTrack.sub}</p>
+                </div>
+                <span
+                  aria-hidden="true"
+                  className="p5-pillars__badge font-mincho"
+                  style={{ color: `rgb(${TRACK_TONES[activeTrack.id]})` }}
+                >
+                  {activeTrack.kanji}
+                </span>
+              </div>
+              <dl className="p5-pillars__stats">
+                {activeTrack.stats.map(([label, value]) => (
+                  <div key={label}>
+                    <dt>{label}</dt>
+                    <dd>{value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </div>
+        </section>
+      </div>
 
       {/* FOOTER QUOTE */}
       <footer className="prof-footer prof-reveal">
