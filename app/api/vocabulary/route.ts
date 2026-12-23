@@ -42,8 +42,8 @@ function hasSource(item: VocabItem, track: string, categoryId: string | null): b
 
 export async function GET(request: Request) {
   const limited = await enforceApiRateLimit(request, "vocabulary-read", {
-    perMinute: 60,
-    perHour: 600,
+    perMinute: 1000,
+    perHour: 10000,
   });
   if (limited) return limited;
 

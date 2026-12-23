@@ -14,8 +14,8 @@ async function readJson<T>(file: string): Promise<T> {
 
 export async function GET(request: Request) {
   const limited = await enforceApiRateLimit(request, "profil-oni-data", {
-    perMinute: 60,
-    perHour: 600,
+    perMinute: 1000,
+    perHour: 10000,
   });
   if (limited) return limited;
 
