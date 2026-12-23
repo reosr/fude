@@ -202,6 +202,126 @@ export async function getProfilePhoto(): Promise<Blob | null> {
   });
 }
 
+type AccountCachedProfilePhoto = {
+  blob: Blob;
+  cloudVersion: string;
+};
+
+function getAccountPhotoKey(userId: string): string {
+  return `account-profile-photo:${userId}`;
+}
+
+// Cache terpisah per akun. Salinan ini tetap tersimpan saat logout,
+// tetapi tidak ditampilkan sebagai foto aktif sampai akun yang sama login lagi.
+export async function getCachedProfilePhotoForAccount(
+  userId: string
+): Promise<AccountCachedProfilePhoto | null> {
+  if (!userId.trim()) return null;
+
+  const db = await openDatabase();
+
+  return new Promise((resolve, reject) => {
+    const transaction = db.transaction(STORE_NAME, "readonly");
+    const request = transaction
+      .objectStore(STORE_NAME)
+      .get(getAccountPhotoKey(userId));
+
+    request.onsuccess = () => {
+      const value = request.result as unknown;
+
+      if (
+        value &&
+        typeof value === "object" &&
+        "blob" in value &&
+        value.blob instanceof Blob &&
+        "cloudVersion" in value &&
+        typeof value.cloudVersion === "string" &&
+        value.cloudVersion.length > 0
+      ) {
+        resolve({
+          blob: value.blob,
+          cloudVersion: value.cloudVersion,
+        });
+      } else {
+        resolve(null);
+      }
+    };
+
+    request.onerror = () => {
+      reject(request.error ?? new Error("Gagal membaca cache foto akun."));
+    };
+
+    transaction.oncomplete = () => db.close();
+    transaction.onerror = () => {
+      db.close();
+      reject(transaction.error ?? new Error("Gagal membaca cache foto akun."));
+    };
+    transaction.onabort = () => {
+      db.close();
+      reject(transaction.error ?? new Error("Pembacaan cache foto dibatalkan."));
+    };
+  });
+}
+
+export async function saveCachedProfilePhotoForAccount(
+  userId: string,
+  blob: Blob,
+  cloudVersion: string
+): Promise<void> {
+  if (!userId.trim() || !cloudVersion.trim()) {
+    throw new Error("Identitas akun atau versi foto tidak valid.");
+  }
+
+  const db = await openDatabase();
+
+  return new Promise((resolve, reject) => {
+    const transaction = db.transaction(STORE_NAME, "readwrite");
+    transaction.objectStore(STORE_NAME).put(
+      { blob, cloudVersion },
+      getAccountPhotoKey(userId)
+    );
+
+    transaction.oncomplete = () => {
+      db.close();
+      resolve();
+    };
+    transaction.onerror = () => {
+      db.close();
+      reject(transaction.error ?? new Error("Gagal menyimpan cache foto akun."));
+    };
+    transaction.onabort = () => {
+      db.close();
+      reject(transaction.error ?? new Error("Penyimpanan cache foto dibatalkan."));
+    };
+  });
+}
+
+export async function deleteCachedProfilePhotoForAccount(
+  userId: string
+): Promise<void> {
+  if (!userId.trim()) return;
+
+  const db = await openDatabase();
+
+  return new Promise((resolve, reject) => {
+    const transaction = db.transaction(STORE_NAME, "readwrite");
+    transaction.objectStore(STORE_NAME).delete(getAccountPhotoKey(userId));
+
+    transaction.oncomplete = () => {
+      db.close();
+      resolve();
+    };
+    transaction.onerror = () => {
+      db.close();
+      reject(transaction.error ?? new Error("Gagal menghapus cache foto akun."));
+    };
+    transaction.onabort = () => {
+      db.close();
+      reject(transaction.error ?? new Error("Penghapusan cache foto dibatalkan."));
+    };
+  });
+}
+
 // Dipanggil ketika foto berhasil diunduh dari cloud.
 // Tidak membuat penanda upload baru.
 export async function saveProfilePhotoFromCloud(
