@@ -1,5 +1,6 @@
 import "server-only";
 
+import { createHmac } from "node:crypto";
 import { isIP } from "node:net";
 import { createClient as createSupabaseClient } from "@supabase/supabase-js";
 import { createClient as createSessionSupabase } from "@/lib/supabase/server";
@@ -125,6 +126,18 @@ export function isAllowedBrowserRequest(request: Request): boolean {
   return true;
 }
 
+function getRateLimitBucketHash(
+  secret: string,
+  namespace: string,
+  value: string
+): string {
+  return createHmac("sha256", secret)
+    .update(namespace)
+    .update(":")
+    .update(value)
+    .digest("hex");
+}
+
 // In-memory rate limiter (fallback when Supabase is unavailable).
 const rateLimitStore = new Map<string, number[]>();
 
@@ -167,8 +180,24 @@ async function trySupabaseLimit(
     });
 
     const buckets = [
-      { key: `${namespace}:ip:minute:${clientIp}`, limit: limits.perMinute, windowSeconds: 60 },
-      { key: `${namespace}:ip:hour:${clientIp}`, limit: limits.perHour, windowSeconds: 3600 },
+      {
+        key: getRateLimitBucketHash(
+          secretKey,
+          `${namespace}:ip:minute`,
+          clientIp
+        ),
+        limit: limits.perMinute,
+        windowSeconds: 60,
+      },
+      {
+        key: getRateLimitBucketHash(
+          secretKey,
+          `${namespace}:ip:hour`,
+          clientIp
+        ),
+        limit: limits.perHour,
+        windowSeconds: 3600,
+      },
     ];
 
     for (const bucket of buckets) {
