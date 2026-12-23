@@ -18,6 +18,9 @@ import {
   clearSyncedProfilePhotoVersion,
   saveProfilePhotoFromCloud,
   deleteProfilePhotoFromCloudLocal,
+  getCachedProfilePhotoForAccount,
+  saveCachedProfilePhotoForAccount,
+  deleteCachedProfilePhotoForAccount,
 } from "../profile-photo";
 
 import {
@@ -62,6 +65,33 @@ export interface FudeSyncReport {
 let activeSync: Promise<FudeSyncReport> | null = null;
 let syncAgainRequested = false;
 
+async function cacheAccountProfilePhoto(
+  expectedUserId: string,
+  photo: Blob,
+  cloudVersion: string
+): Promise<void> {
+  try {
+    await saveCachedProfilePhotoForAccount(
+      expectedUserId,
+      photo,
+      cloudVersion
+    );
+  } catch (error) {
+    // Cache hanya optimasi; kegagalannya tidak boleh menggagalkan login/sync.
+    console.warn("Gagal menyimpan cache foto profil akun:", error);
+  }
+}
+
+async function clearAccountProfilePhotoCache(
+  expectedUserId: string
+): Promise<void> {
+  try {
+    await deleteCachedProfilePhotoForAccount(expectedUserId);
+  } catch (error) {
+    console.warn("Gagal menghapus cache foto profil akun:", error);
+  }
+}
+
 async function syncProfilePhoto(
   expectedUserId: string
 ): Promise<void> {
@@ -84,6 +114,7 @@ async function syncProfilePhoto(
     }
 
     setSyncedProfilePhotoVersion(version);
+    await cacheAccountProfilePhoto(expectedUserId, photo, version);
     clearPendingProfilePhotoChange(pending.token);
     return;
   }
@@ -93,6 +124,7 @@ async function syncProfilePhoto(
     await deleteProfilePhotoFromCloud(expectedUserId);
 
     clearSyncedProfilePhotoVersion();
+    await clearAccountProfilePhotoCache(expectedUserId);
     clearPendingProfilePhotoChange(pending.token);
     return;
   }
@@ -110,6 +142,7 @@ async function syncProfilePhoto(
     // Foto sebelumnya pernah tersinkron tetapi sekarang sudah dihapus cloud.
     if (localVersion !== null) {
       await deleteProfilePhotoFromCloudLocal();
+      await clearAccountProfilePhotoCache(expectedUserId);
       return;
     }
 
@@ -128,6 +161,7 @@ async function syncProfilePhoto(
       }
 
       setSyncedProfilePhotoVersion(version);
+      await cacheAccountProfilePhoto(expectedUserId, localPhoto, version);
     }
 
     return;
@@ -142,6 +176,32 @@ async function syncProfilePhoto(
 
   // Foto sudah sama dan masih tersedia secara lokal.
   if (cloudVersion === localVersion && localPhoto) {
+    await cacheAccountProfilePhoto(expectedUserId, localPhoto, cloudVersion);
+    return;
+  }
+
+  // Pulihkan cache akun bila versi cloud belum berubah sejak terakhir disimpan.
+  // Ini menghindari download ulang foto penuh setiap kali pengguna login.
+  let cachedPhoto: Awaited<ReturnType<typeof getCachedProfilePhotoForAccount>> = null;
+  try {
+    cachedPhoto = await getCachedProfilePhotoForAccount(expectedUserId);
+  } catch (error) {
+    console.warn("Gagal membaca cache foto profil akun:", error);
+  }
+
+  if (cachedPhoto?.cloudVersion === cloudVersion) {
+    const {
+      data: { user },
+      error,
+    } = await createClient().auth.getUser();
+
+    if (error || !user || user.id !== expectedUserId) {
+      throw new Error("Akun berubah. Pemulihan cache foto dibatalkan.");
+    }
+
+    if (getPendingProfilePhotoChange()) return;
+
+    await saveProfilePhotoFromCloud(cachedPhoto.blob, cloudVersion);
     return;
   }
 
@@ -165,6 +225,7 @@ async function syncProfilePhoto(
   if (getPendingProfilePhotoChange()) return;
 
   await saveProfilePhotoFromCloud(photo, cloudVersion);
+  await cacheAccountProfilePhoto(expectedUserId, photo, cloudVersion);
 }
 
 async function performSync(
