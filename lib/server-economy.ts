@@ -217,12 +217,12 @@ export async function refreshServerEconomy(): Promise<ServerEconomyState | null>
   if (!isServerEconomyActive()) return null;
 
   const response = await fetch("/api/economy", { cache: "no-store" });
-  if (!response.ok) throw new Error(`ECONOMY_REFRESH_${response.status}`);
+  if (!response.ok) return null;
   const data = (await response.json()) as {
     ok?: boolean;
     economy?: ServerEconomyState;
   };
-  if (!data?.economy) throw new Error("ECONOMY_REFRESH_INVALID");
+  if (!data?.economy) return null;
   applyServerEconomy(data.economy);
   return data.economy;
 }

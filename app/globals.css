@@ -2580,3 +2580,17 @@ html[data-fude-tier="low"] .fude-orbit__core { filter: blur(8px) !important; }
 html[data-fude-tier="low"] .fude-word-glow { filter: blur(6px) !important; }
 html[data-fude-tier="low"] .lvk-blob { filter: blur(24px) !important; }
 html[data-fude-tier="low"] .lvk-halo { filter: blur(12px) !important; }
+
+/* Animasi orb latar mengikuti tier perangkat: low/mid diam, high tetap hidup. */
+@media (max-width: 767px), (pointer: coarse) {
+  .fude-orb-primary, .fude-orb-secondary, .fude-orb-tertiary { filter: blur(64px) !important; opacity: .2 !important; }
+}
+html[data-fude-tier="low"] .animate-orb-1,
+html[data-fude-tier="low"] .animate-orb-2,
+html[data-fude-tier="low"] .animate-orb-3,
+html[data-fude-tier="mid"] .animate-orb-1,
+html[data-fude-tier="mid"] .animate-orb-2,
+html[data-fude-tier="mid"] .animate-orb-3 { animation: none !important; }
+html[data-fude-tier="low"] .fude-orb-primary,
+html[data-fude-tier="low"] .fude-orb-secondary,
+html[data-fude-tier="low"] .fude-orb-tertiary { filter: blur(48px) !important; opacity: .16 !important; }

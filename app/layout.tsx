@@ -64,19 +64,6 @@ export default function RootLayout({
     <html lang="id" data-fude-theme="default" suppressHydrationWarning>
       <head>
         <InlineScript html={FUDE_THEME_INIT_SCRIPT} />
-        {/* Animasi orb latar mengikuti tier perangkat: low/mid diam, high tetap hidup. */}
-        <style>{`@media (max-width: 767px), (pointer: coarse) {
-          .fude-orb-primary, .fude-orb-secondary, .fude-orb-tertiary { filter: blur(64px) !important; opacity: .2 !important; }
-        }
-        html[data-fude-tier="low"] .animate-orb-1,
-        html[data-fude-tier="low"] .animate-orb-2,
-        html[data-fude-tier="low"] .animate-orb-3,
-        html[data-fude-tier="mid"] .animate-orb-1,
-        html[data-fude-tier="mid"] .animate-orb-2,
-        html[data-fude-tier="mid"] .animate-orb-3 { animation: none !important; }
-        html[data-fude-tier="low"] .fude-orb-primary,
-        html[data-fude-tier="low"] .fude-orb-secondary,
-        html[data-fude-tier="low"] .fude-orb-tertiary { filter: blur(48px) !important; opacity: .16 !important; }`}</style>
       </head>
       <body
         className={`${inter.variable} font-sans bg-[#121110] text-[#EAE6DD] overflow-x-hidden antialiased`}
