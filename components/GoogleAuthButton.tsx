@@ -613,18 +613,25 @@ export default function GoogleAuthButton({
         return;
       }
 
-      // Buka jendela langsung dari klik pengguna agar tidak diblokir browser.
+      // Buat jendela kosong langsung dari klik pengguna. Setelah itu baru
+      // arahkan ke endpoint OAuth; pola ini lebih kompatibel dengan popup blocker.
       const popup = window.open(
-        "/api/auth/google/start?popup=1",
+        "about:blank",
         "fude-google-login",
         "popup=yes,width=520,height=680"
       );
 
-      // Fallback jika popup diblokir.
+      // Fallback jika browser tetap menolak jendela baru.
       if (!popup) {
         await startRedirectLogin();
         return;
       }
+
+      popup.focus();
+      popup.location.href = new URL(
+        "/api/auth/google/start?popup=1",
+        window.location.origin
+      ).toString();
 
       // Periksa apabila pengguna menutup popup sendiri.
       popupWatcherRef.current = window.setInterval(() => {
