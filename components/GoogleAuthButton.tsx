@@ -591,7 +591,6 @@ export default function GoogleAuthButton({
 
       // HP: coba panel akun Google dari bawah layar (One Tap) dulu.
       // Kalau panel tidak bisa tampil, otomatis pakai halaman Google biasa.
-      console.log({ width: window.innerWidth, isMobile });
       if (isMobile) {
         if (!USE_ONE_TAP) {
           await startRedirectLogin();
@@ -623,7 +622,6 @@ export default function GoogleAuthButton({
       );
 
       // Fallback jika browser tetap menolak jendela baru.
-      console.log({ popup });
       if (!popup) {
         await startRedirectLogin();
         return;
