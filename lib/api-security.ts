@@ -210,14 +210,15 @@ export async function enforceApiRateLimit(
           });
         }
 
-        // Sementara tampilkan alasan agar bisa didiagnosis.
-        return jsonError(503, `RATE_LIMIT_UNAVAILABLE: ${error?.message ?? "unknown"}`);
+        // Jika pembatas laju tidak tersedia, jangan matikan endpoint.
+        return null;
       }
     }
 
     return null;
-  } catch (error) {
-    return jsonError(503, `RATE_LIMIT_UNAVAILABLE: ${error instanceof Error ? error.message : "unknown"}`);
+  } catch {
+    // Jika pembatas laju gagal, lanjutkan permintaan.
+    return null;
   }
 }
 
