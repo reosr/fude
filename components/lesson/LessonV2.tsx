@@ -30,6 +30,7 @@ import {
   ConjugationLab,
   DirectionDiagram,
   GiveReceiveDiagram,
+  MoDemo,
   PermissionCards,
   PolitenessLadder,
   useInView,
