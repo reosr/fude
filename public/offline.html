@@ -4,37 +4,254 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#121110" />
-  <title>Offline · Fude</title>
+  <meta name="color-scheme" content="dark" />
+  <title>Sedang Offline · Fude</title>
   <style>
-    :root { color-scheme: dark; }
+    :root {
+      color-scheme: dark;
+      --bg: #121110;
+      --panel: #1b1a18;
+      --panel-soft: #22201e;
+      --text: #eeeae2;
+      --muted: #aaa39a;
+      --accent: #c93438;
+      --accent-hover: #dc464a;
+      --line: rgba(238, 234, 226, 0.09);
+    }
+
     * { box-sizing: border-box; }
-    html, body { height: 100%; margin: 0; }
+
+    html, body {
+      min-height: 100%;
+      margin: 0;
+    }
+
     body {
-      display: flex; align-items: center; justify-content: center;
-      padding: max(1.5rem, env(safe-area-inset-top)) 1.5rem max(1.5rem, env(safe-area-inset-bottom));
-      background: #121110; color: #eae6dd; text-align: center;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      overflow-x: hidden;
+      padding:
+        max(1.25rem, env(safe-area-inset-top))
+        max(1.1rem, env(safe-area-inset-right))
+        max(1.25rem, env(safe-area-inset-bottom))
+        max(1.1rem, env(safe-area-inset-left));
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(201, 52, 56, 0.16), transparent 42rem),
+        radial-gradient(ellipse at 100% 100%, rgba(201, 52, 56, 0.06), transparent 30rem),
+        var(--bg);
+      color: var(--text);
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans JP", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-align: center;
     }
-    main { max-width: 22rem; }
+
+    .page {
+      width: min(100%, 28rem);
+      position: relative;
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(2rem, 7vw, 2.8rem);
+      border: 1px solid var(--line);
+      border-radius: 1.75rem;
+      background: linear-gradient(155deg, rgba(36, 34, 31, 0.98), rgba(25, 24, 22, 0.98));
+      box-shadow:
+        0 1.5rem 5rem rgba(0, 0, 0, 0.38),
+        inset 0 1px 0 rgba(255, 255, 255, 0.035);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 15%;
+      right: 15%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201, 52, 56, 0.75), transparent);
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-height: 1.8rem;
+      margin-bottom: 1.8rem;
+      padding: 0.35rem 0.75rem;
+      border: 1px solid rgba(201, 52, 56, 0.22);
+      border-radius: 999px;
+      background: rgba(201, 52, 56, 0.08);
+      color: #e6aaa9;
+      font-size: 0.68rem;
+      font-weight: 750;
+      letter-spacing: 0.13em;
+    }
+
+    .status-dot {
+      width: 0.42rem;
+      height: 0.42rem;
+      border-radius: 50%;
+      background: #d45a5d;
+      box-shadow: 0 0 0 0.2rem rgba(212, 90, 93, 0.12);
+    }
+
+    .logo-frame {
+      display: grid;
+      place-items: center;
+      width: 5.5rem;
+      height: 5.5rem;
+      margin: 0 auto 1.65rem;
+      padding: 0.75rem;
+      border: 1px solid rgba(238, 234, 226, 0.12);
+      border-radius: 1.5rem;
+      background: linear-gradient(145deg, #f1ece3, #ddd5c8);
+      box-shadow: 0 0.8rem 2rem rgba(0, 0, 0, 0.2);
+    }
+
     .offline-logo {
-      display: block; width: 4.5rem; height: 4.5rem;
-      margin: 0 auto 1.5rem; object-fit: contain;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
     }
-    h1 { margin: 0 0 0.5rem; font-size: 1.35rem; }
-    p { margin: 0 0 1.5rem; line-height: 1.6; color: #a8a29a; font-size: 0.95rem; }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.65rem, 7vw, 2rem);
+      line-height: 1.2;
+      font-weight: 760;
+      letter-spacing: -0.045em;
+    }
+
+    .description {
+      max-width: 22rem;
+      margin: 0.85rem auto 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+
+    .offline-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-top: 1.7rem;
+      padding: 0.95rem 1rem;
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      background: rgba(0, 0, 0, 0.13);
+      color: #c7c0b6;
+      font-size: 0.82rem;
+      line-height: 1.55;
+      text-align: left;
+    }
+
+    .note-mark {
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      width: 1.35rem;
+      height: 1.35rem;
+      border-radius: 50%;
+      background: rgba(201, 52, 56, 0.16);
+      color: #e2a09f;
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
     button {
-      padding: 0.7rem 1.4rem; border-radius: 0.75rem; border: 1px solid #33312e;
-      background: #1e1d1b; color: #eae6dd; font: inherit; font-weight: 700; cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      width: 100%;
+      min-height: 3.15rem;
+      margin-top: 1.5rem;
+      padding: 0.8rem 1.25rem;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 0.95rem;
+      background: var(--accent);
+      color: #fff8f2;
+      font: inherit;
+      font-size: 0.93rem;
+      font-weight: 750;
+      cursor: pointer;
+      box-shadow: 0 0.55rem 1.4rem rgba(201, 52, 56, 0.2);
+      transition: background 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+      -webkit-tap-highlight-color: transparent;
     }
-    button:active { transform: scale(0.98); }
+
+    button:hover {
+      background: var(--accent-hover);
+      box-shadow: 0 0.7rem 1.7rem rgba(201, 52, 56, 0.27);
+    }
+
+    button:active { transform: translateY(1px) scale(0.99); }
+
+    button:focus-visible {
+      outline: 3px solid rgba(238, 170, 169, 0.8);
+      outline-offset: 3px;
+    }
+
+    .button-arrow {
+      font-size: 1.1rem;
+      line-height: 1;
+    }
+
+    .footer {
+      margin: 1.15rem 0 0;
+      color: #716c65;
+      font-size: 0.72rem;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 360px) {
+      .card { padding: 1.65rem 1.25rem; border-radius: 1.4rem; }
+      .status { margin-bottom: 1.5rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <img class="offline-logo" src="/logo.webp" alt="Logo Fude" />
-    <h1>Sedang offline</h1>
-    <p>Sambungan internet belum tersedia. Periksa koneksi kamu, lalu coba lagi. Progres belajarmu aman tersimpan di perangkat ini.</p>
-    <button type="button" onclick="location.reload()">Coba lagi</button>
+  <main class="page">
+    <section class="card" aria-labelledby="offline-title">
+      <div class="status">
+        <span class="status-dot" aria-hidden="true"></span>
+        MODE OFFLINE
+      </div>
+
+      <div class="logo-frame">
+        <img class="offline-logo" src="/logo.webp" alt="Logo Fude" />
+      </div>
+
+      <h1 id="offline-title">Kamu sedang offline</h1>
+      <p class="description">
+        Sepertinya koneksi internet sedang tidak tersedia.
+        Periksa jaringanmu, lalu coba hubungkan kembali.
+      </p>
+
+      <div class="offline-note">
+        <span class="note-mark" aria-hidden="true">i</span>
+        <span>Progres yang sudah tersimpan di perangkat ini tetap tersedia. Setelah online kembali, kamu bisa melanjutkan belajar.</span>
+      </div>
+
+      <button type="button" onclick="window.location.reload()">
+        Coba lagi <span class="button-arrow" aria-hidden="true">→</span>
+      </button>
+    </section>
+
+    <p class="footer">FUDE · Belajar bahasa Jepang, selangkah demi selangkah.</p>
   </main>
 </body>
 </html>
