@@ -1,10 +1,10 @@
 // Service worker Fude.
 // - Aset statis (hash di nama file) disimpan: cache-first, aman karena tidak pernah berubah.
 // - Halaman: network-first. Bila offline, tampil /offline.html.
-// - Logo halaman offline ikut disimpan di shell cache agar tetap terlihat tanpa internet.
+// - Halaman offline dan logo Fude disimpan bersama agar keduanya tersedia tanpa internet.
 // - Audio, API, dan permintaan lintas-domain tidak disentuh sama sekali.
 // Naikkan VERSION bila ingin membuang cache lama.
-const VERSION = "v2";
+const VERSION = "v3";
 const STATIC_CACHE = `fude-static-${VERSION}`;
 const SHELL_CACHE = `fude-shell-${VERSION}`;
 const OFFLINE_URL = "/offline.html";
