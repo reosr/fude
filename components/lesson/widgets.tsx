@@ -507,36 +507,23 @@ export function ConjugationLab({ initialForm = "te" }: { initialForm?: ConjFormI
 
 export function MoDemo() {
   return (
-    <div>
-      <svg className="lv2-dg" viewBox="0 0 320 150" role="img"
-        aria-label="Saya guru. Kimura juga guru, jadi Kimura memakai partikel も.">
-        <circle cx="60" cy="55" r="34" />
-        <circle cx="260" cy="55" r="34" />
-        <text x="60" y="62" textAnchor="middle" fontSize="20">私</text>
-        <text x="260" y="62" textAnchor="middle" fontSize="20">木村</text>
-        <line className="lv2-fl" x1="102" y1="55" x2="218" y2="55" />
-
-        <text x="60" y="118" textAnchor="middle" fontSize="14">私は 先生です</text>
-        <text className="mo-kirim" x="60" y="140" textAnchor="middle" fontSize="14">先生</text>
-        <text className="mo-hasil" x="260" y="118" textAnchor="middle" fontSize="14">
-          木村さん<tspan style={{ fill: "var(--gold)", fontWeight: 700 }}>も</tspan> 先生です
-        </text>
-      </svg>
-      <p className="lv2-cap">Keterangannya sama, jadi は diganti も (juga).</p>
+    <div className="mo jp">
+      <div><span className="mo-ikon">🎓</span><p>私<b>は</b> 学生です</p></div>
+      <div>
+        <span className="mo-ikon mo-toga">🎓</span>
+        <p>ミラーさん<b className="mo-flip"><i>は</i><i>も</i></b> 学生です</p>
+      </div>
       <style>{`
-        .mo-kirim { animation: mo-kirim 4s ease-in-out infinite; }
-        .mo-hasil { animation: mo-hasil 4s ease infinite; }
-        @keyframes mo-kirim {
-          0%, 10% { transform: translateX(0); opacity: 0 }
-          20% { opacity: 1 }
-          50% { transform: translateX(200px); opacity: 1 }
-          60%, 100% { transform: translateX(200px); opacity: 0 }
-        }
-        @keyframes mo-hasil {
-          0%, 48% { opacity: 0 }
-          60%, 92% { opacity: 1 }
-          100% { opacity: 0 }
-        }
+        .mo{display:flex;flex-wrap:wrap;justify-content:center;gap:2.5rem;text-align:center;padding:1rem 0}
+        .mo b{color:var(--gold)}
+        .mo-ikon{display:block;font-size:2.5rem}
+        .mo-toga{animation:mo-jatuh 5s ease infinite}
+        .mo-flip{display:inline-grid}
+        .mo-flip i{grid-area:1/1;font-style:normal;animation:mo-ha 5s infinite}
+        .mo-flip i+i{animation-name:mo-mo}
+        @keyframes mo-jatuh{0%,15%{opacity:0;transform:translateY(-24px)}30%,95%{opacity:1;transform:none}100%{opacity:0}}
+        @keyframes mo-ha{0%,40%{opacity:1;transform:none}50%,100%{opacity:0;transform:rotateX(90deg)}}
+        @keyframes mo-mo{0%,45%{opacity:0;transform:rotateX(90deg)}55%,95%{opacity:1;transform:none}100%{opacity:0}}
       `}</style>
     </div>
   );
