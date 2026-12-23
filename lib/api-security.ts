@@ -1,6 +1,7 @@
 import "server-only";
 
 import { isIP } from "node:net";
+import { createClient as createSupabaseClient } from "@supabase/supabase-js";
 import { createClient as createSessionSupabase } from "@/lib/supabase/server";
 
 export const MAX_AI_BODY_BYTES = 16 * 1024;
@@ -124,7 +125,7 @@ export function isAllowedBrowserRequest(request: Request): boolean {
   return true;
 }
 
-// In-memory rate limiter (no external service required).
+// In-memory rate limiter (fallback when Supabase is unavailable).
 const rateLimitStore = new Map<string, number[]>();
 
 function checkInMemoryLimit(key: string, limit: number, windowSeconds: number): boolean {
@@ -138,7 +139,6 @@ function checkInMemoryLimit(key: string, limit: number, windowSeconds: number): 
     rateLimitStore.set(key, timestamps);
   }
 
-  // Remove old entries.
   while (timestamps.length > 0 && timestamps[0] <= cutoff) {
     timestamps.shift();
   }
@@ -151,8 +151,46 @@ function checkInMemoryLimit(key: string, limit: number, windowSeconds: number): 
   return true;
 }
 
+async function trySupabaseLimit(
+  clientIp: string,
+  namespace: string,
+  limits: { perMinute: number; perHour: number }
+): Promise<boolean | null> {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const secretKey = process.env.SUPABASE_SECRET_KEY;
+
+  if (!supabaseUrl || !secretKey) return null;
+
+  try {
+    const client = createSupabaseClient(supabaseUrl, secretKey, {
+      auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+    });
+
+    const buckets = [
+      { key: `${namespace}:ip:minute:${clientIp}`, limit: limits.perMinute, windowSeconds: 60 },
+      { key: `${namespace}:ip:hour:${clientIp}`, limit: limits.perHour, windowSeconds: 3600 },
+    ];
+
+    for (const bucket of buckets) {
+      const { data: allowed, error } = await client.rpc("fude_analytics_rate_limit", {
+        p_bucket_key: bucket.key,
+        p_limit: bucket.limit,
+        p_window_seconds: bucket.windowSeconds,
+      });
+
+      if (error) return null; // Fallback to in-memory.
+      if (allowed !== true) return false; // Rate limited.
+    }
+
+    return true;
+  } catch {
+    return null; // Fallback to in-memory.
+  }
+}
+
 /**
- * Same-origin check plus in-memory rate limit.
+ * Same-origin check plus rate limit.
+ * Uses Supabase when available, otherwise in-memory.
  * Fails open when client address is unavailable.
  */
 export async function enforceApiRateLimit(
@@ -171,10 +209,19 @@ export async function enforceApiRateLimit(
   const clientIp = forwardedIp?.split(",")[0]?.trim();
 
   if (!clientIp || !isIP(clientIp)) {
-    // Fail open if client address is unavailable.
     return null;
   }
 
+  // Try Supabase global limiter first.
+  const supabaseResult = await trySupabaseLimit(clientIp, namespace, limits);
+  if (supabaseResult === false) {
+    return jsonError(429, "RATE_LIMITED", { "Retry-After": "60" });
+  }
+  if (supabaseResult === true) {
+    return null;
+  }
+
+  // Fallback to in-memory.
   const minuteKey = `${namespace}:ip:minute:${clientIp}`;
   const hourKey = `${namespace}:ip:hour:${clientIp}`;
 
