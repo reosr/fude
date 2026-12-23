@@ -1,7 +1,7 @@
 import "server-only";
 
 import { NextResponse } from "next/server";
-import { enforceApiRateLimit } from "@/lib/api-security";
+import { isAllowedBrowserRequest, jsonError } from "@/lib/api-security";
 import minnaVocab from "@/data/kosakata.json";
 import n3Source from "@/data/n3-bunpou.json";
 import irodoriVocab from "@/data/irodori-vocab.json";
@@ -41,11 +41,9 @@ function hasSource(item: VocabItem, track: string, categoryId: string | null): b
 }
 
 export async function GET(request: Request) {
-  const limited = await enforceApiRateLimit(request, "vocabulary-read", {
-    perMinute: 1000,
-    perHour: 10000,
-  });
-  if (limited) return limited;
+  if (!isAllowedBrowserRequest(request)) {
+    return jsonError(403, "ORIGIN_NOT_ALLOWED");
+  }
 
   const url = new URL(request.url);
   const track = (url.searchParams.get("track") ?? "minna").toLowerCase();

@@ -2,7 +2,7 @@ import "server-only";
 
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { enforceApiRateLimit, jsonError } from "@/lib/api-security";
+import { isAllowedBrowserRequest, jsonError } from "@/lib/api-security";
 
 type LearningBab = { bab?: number };
 
@@ -20,11 +20,9 @@ async function readJson<T>(file: string): Promise<T> {
 }
 
 export async function GET(request: Request) {
-  const limited = await enforceApiRateLimit(request, "material-bab", {
-    perMinute: 1000,
-    perHour: 10000,
-  });
-  if (limited) return limited;
+  if (!isAllowedBrowserRequest(request)) {
+    return jsonError(403, "ORIGIN_NOT_ALLOWED");
+  }
 
   const url = new URL(request.url);
   const bab = Number(url.searchParams.get("bab"));
