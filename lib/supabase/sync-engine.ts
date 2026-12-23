@@ -139,10 +139,12 @@ async function syncProfilePhoto(
   if (getPendingProfilePhotoChange()) return;
 
   if (!cloudVersion) {
+    // Foto cloud sudah tidak ada; hapus cache akun agar foto lama tidak dipakai lagi.
+    await clearAccountProfilePhotoCache(expectedUserId);
+
     // Foto sebelumnya pernah tersinkron tetapi sekarang sudah dihapus cloud.
     if (localVersion !== null) {
       await deleteProfilePhotoFromCloudLocal();
-      await clearAccountProfilePhotoCache(expectedUserId);
       return;
     }
 
