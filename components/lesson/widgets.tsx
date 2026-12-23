@@ -506,24 +506,40 @@ export function ConjugationLab({ initialForm = "te" }: { initialForm?: ConjFormI
 
 
 export function MoDemo() {
+  const cap = (x: number, kelas: string) => (
+    <g className={`mo-cap ${kelas}`}>
+      <g transform={`rotate(-8 ${x} 92)`}>
+        <rect x={x - 22} y="80" width="44" height="24" rx="3"
+          style={{ fill: "rgb(var(--fp-accent, 176 58 46))" }} />
+        <text x={x} y="97" textAnchor="middle" fontSize="14" style={{ fill: "#f6e7c1" }}>学生</text>
+      </g>
+    </g>
+  );
+
   return (
-    <div className="mo jp">
-      <div><span className="mo-ikon">🎓</span><p>私<b>は</b> 学生です</p></div>
-      <div>
-        <span className="mo-ikon mo-toga">🎓</span>
-        <p>ミラーさん<b className="mo-flip"><i>は</i><i>も</i></b> 学生です</p>
-      </div>
+    <div>
+      <svg className="lv2-dg" viewBox="0 0 320 160" role="img"
+        aria-label="Saya pelajar. Miller juga pelajar, jadi memakai partikel も.">
+        <circle cx="70" cy="60" r="36" />
+        <circle cx="250" cy="60" r="36" />
+        <text x="70" y="67" textAnchor="middle" fontSize="20">私</text>
+        <text x="250" y="65" textAnchor="middle" fontSize="15">ミラー</text>
+        <line className="lv2-fl" x1="114" y1="60" x2="206" y2="60" />
+        {cap(96, "mo-a")}
+        {cap(276, "mo-b")}
+        <text className="mo-a2" x="70" y="140" textAnchor="middle" fontSize="15">私は 学生です</text>
+        <text className="mo-b2" x="250" y="140" textAnchor="middle" fontSize="15">
+          ミラーさん<tspan style={{ fill: "var(--gold)", fontWeight: 700 }}>も</tspan>
+        </text>
+      </svg>
+      <p className="lv2-cap">Capnya sama (学生), jadi orang kedua pakai も.</p>
       <style>{`
-        .mo{display:flex;flex-wrap:wrap;justify-content:center;gap:2.5rem;text-align:center;padding:1rem 0}
-        .mo b{color:var(--gold)}
-        .mo-ikon{display:block;font-size:2.5rem}
-        .mo-toga{animation:mo-jatuh 5s ease infinite}
-        .mo-flip{display:inline-grid}
-        .mo-flip i{grid-area:1/1;font-style:normal;animation:mo-ha 5s infinite}
-        .mo-flip i+i{animation-name:mo-mo}
-        @keyframes mo-jatuh{0%,15%{opacity:0;transform:translateY(-24px)}30%,95%{opacity:1;transform:none}100%{opacity:0}}
-        @keyframes mo-ha{0%,40%{opacity:1;transform:none}50%,100%{opacity:0;transform:rotateX(90deg)}}
-        @keyframes mo-mo{0%,45%{opacity:0;transform:rotateX(90deg)}55%,95%{opacity:1;transform:none}100%{opacity:0}}
+        .mo-cap{transform-box:fill-box;transform-origin:center}
+        .mo-a,.mo-a2{animation:mo-a 5s ease-out infinite}
+        .mo-b,.mo-b2{animation:mo-b 5s ease-out infinite}
+        @keyframes mo-a{0%,8%{opacity:0;transform:scale(1.8)}18%,92%{opacity:1;transform:scale(1)}100%{opacity:0}}
+        @keyframes mo-b{0%,45%{opacity:0;transform:scale(1.8)}55%,92%{opacity:1;transform:scale(1)}100%{opacity:0}}
+        @media (prefers-reduced-motion:reduce){.mo-a,.mo-a2,.mo-b,.mo-b2{animation:none}}
       `}</style>
     </div>
   );
