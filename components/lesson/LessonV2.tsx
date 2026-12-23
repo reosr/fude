@@ -954,6 +954,24 @@ export default function LessonV2({
 
   const number = babData.chapterNumber ?? babData.bab;
   const subjectNote = getSubjectOmissionNote(babData.level, Number(babData.bab));
+  const introParagraphs = babData.learningIntro?.paragraphs ?? [];
+  const goals = babData.learningIntro?.goals ?? [];
+
+  // contoh pertama dari pola pertama, ditampilkan paling atas
+  const firstGrammar = babData.grammar[0];
+  const firstRaw = firstGrammar?.examples?.[0];
+  const firstVisual = firstGrammar
+    ? getMinnaGrammarVisual(babData.bab, 0, firstGrammar.examples, firstGrammar.pattern, firstGrammar.formula)?.examples?.[0]
+    : undefined;
+  const firstExample: ExampleItem | null =
+    firstRaw || firstVisual
+      ? {
+          jp: firstVisual?.japanese,
+          id: firstVisual?.translation,
+          jpRaw: firstRaw?.kanji,
+          idRaw: firstRaw?.id ?? firstRaw?.translation ?? "",
+        }
+      : null;
 
   return (
     <article ref={rootRef} className="lv2">
@@ -975,42 +993,56 @@ export default function LessonV2({
             <path d="M2 6 C30 2, 60 9, 100 5 S140 4, 148 6" />
           </svg>
         </h1>
-        {babData.learningIntro?.paragraphs?.length ? (
-          <div className="lv2-lead">
-            {babData.learningIntro.paragraphs.map((p, i) => (
-              <p key={i} style={{ margin: i ? ".6rem 0 0" : 0 }}><GrammarInlineText value={p} className="inline" /></p>
-            ))}
-          </div>
-        ) : babData.tips ? (
-          <div className="lv2-lead"><GrammarInlineText value={babData.tips} className="block" /></div>
-        ) : (
-          <div className="lv2-lead"><p>Di bab ini kamu akan mempelajari materi “{babData.title}”.</p></div>
-        )}
-        {babData.learningIntro?.goals && babData.learningIntro.goals.length > 0 && (
+        {firstExample && <ExampleRow item={firstExample} />}
+
+        <div className="lv2-lead">
+          {introParagraphs.length > 0 ? (
+            <p style={{ margin: 0 }}><GrammarInlineText value={introParagraphs[0]} className="inline" /></p>
+          ) : babData.tips ? (
+            <GrammarInlineText value={babData.tips} className="block" />
+          ) : (
+            <p>Di bab ini kamu akan mempelajari materi “{babData.title}”.</p>
+          )}
+        </div>
+        {goals.length > 0 && (
           <ul className="lv2-goals">
-            {babData.learningIntro.goals.map((goal, i) => (
+            {goals.slice(0, 3).map((goal, i) => (
               <li key={i}><GrammarInlineText value={goal} className="inline" /></li>
             ))}
           </ul>
         )}
-        {subjectNote && (
-          <div className="lv2-note lv2-omission">
-            <p><b>Catatan: topik tidak selalu ditulis. </b><GrammarInlineText value={subjectNote} className="inline" /></p>
-          </div>
-        )}
-        {babData.level === "N3" && (
-          <p className="lv2-n3note">
-            <b>Kenapa pola ini termasuk N3? </b>
-            Fondasi bentuk kamus, bentuk -て/-た/-ない, dan partikel dasar berasal dari N5–N4. Di N3 fokusnya pada fungsi pola: nuansa, hubungan antarklausa, batasan, konsesi, dugaan, dan konteks formal.
-          </p>
-        )}
-        {babData.level !== "N3" && Number(babData.bab) === 1 && (
-          <p className="lv2-n3note">
-            <b>Cara membaca rumus. </b>
-            Bagian dalam [kurung siku] adalah tempat memasukkan kata atau frasa. Tanda + berarti disambungkan, ／ berarti pilihan bentuk, dan → menunjukkan perubahan bentuk kata.{" "}
-            <b>Cara menyusun kalimat lengkap: </b>tambahkan topik, partikel, waktu, tempat, atau objek sesuai fungsi kalimat.
-          </p>
-        )}
+
+        <details className="lv2-more">
+          <summary>Baca selengkapnya</summary>
+          {introParagraphs.slice(1).map((p, i) => (
+            <p key={i} className="lv2-note"><GrammarInlineText value={p} className="inline" /></p>
+          ))}
+          {goals.length > 3 && (
+            <ul className="lv2-goals">
+              {goals.slice(3).map((goal, i) => (
+                <li key={i}><GrammarInlineText value={goal} className="inline" /></li>
+              ))}
+            </ul>
+          )}
+          {subjectNote && (
+            <div className="lv2-note lv2-omission">
+              <p><b>Catatan: topik tidak selalu ditulis. </b><GrammarInlineText value={subjectNote} className="inline" /></p>
+            </div>
+          )}
+          {babData.level === "N3" && (
+            <p className="lv2-n3note">
+              <b>Kenapa pola ini termasuk N3? </b>
+              Fondasi bentuk kamus, bentuk -て/-た/-ない, dan partikel dasar berasal dari N5–N4. Di N3 fokusnya pada fungsi pola: nuansa, hubungan antarklausa, batasan, konsesi, dugaan, dan konteks formal.
+            </p>
+          )}
+          {babData.level !== "N3" && Number(babData.bab) === 1 && (
+            <p className="lv2-n3note">
+              <b>Cara membaca rumus. </b>
+              Bagian dalam [kurung siku] adalah tempat memasukkan kata atau frasa. Tanda + berarti disambungkan, ／ berarti pilihan bentuk, dan → menunjukkan perubahan bentuk kata.{" "}
+              <b>Cara menyusun kalimat lengkap: </b>tambahkan topik, partikel, waktu, tempat, atau objek sesuai fungsi kalimat.
+            </p>
+          )}
+        </details>
       </header>
 
       {babData.vocab.length > 0 && (
