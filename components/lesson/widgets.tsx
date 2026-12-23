@@ -505,3 +505,39 @@ export function ConjugationLab({ initialForm = "te" }: { initialForm?: ConjFormI
 }
 
 
+export function MoDemo() {
+  return (
+    <div>
+      <svg className="lv2-dg" viewBox="0 0 320 150" role="img"
+        aria-label="Saya guru. Kimura juga guru, jadi Kimura memakai partikel も.">
+        <circle cx="60" cy="55" r="34" />
+        <circle cx="260" cy="55" r="34" />
+        <text x="60" y="62" textAnchor="middle" fontSize="20">私</text>
+        <text x="260" y="62" textAnchor="middle" fontSize="20">木村</text>
+        <line className="lv2-fl" x1="102" y1="55" x2="218" y2="55" />
+
+        <text x="60" y="118" textAnchor="middle" fontSize="14">私は 先生です</text>
+        <text className="mo-kirim" x="60" y="140" textAnchor="middle" fontSize="14">先生</text>
+        <text className="mo-hasil" x="260" y="118" textAnchor="middle" fontSize="14">
+          木村さん<tspan style={{ fill: "var(--gold)", fontWeight: 700 }}>も</tspan> 先生です
+        </text>
+      </svg>
+      <p className="lv2-cap">Keterangannya sama, jadi は diganti も (juga).</p>
+      <style>{`
+        .mo-kirim { animation: mo-kirim 4s ease-in-out infinite; }
+        .mo-hasil { animation: mo-hasil 4s ease infinite; }
+        @keyframes mo-kirim {
+          0%, 10% { transform: translateX(0); opacity: 0 }
+          20% { opacity: 1 }
+          50% { transform: translateX(200px); opacity: 1 }
+          60%, 100% { transform: translateX(200px); opacity: 0 }
+        }
+        @keyframes mo-hasil {
+          0%, 48% { opacity: 0 }
+          60%, 92% { opacity: 1 }
+          100% { opacity: 0 }
+        }
+      `}</style>
+    </div>
+  );
+}
