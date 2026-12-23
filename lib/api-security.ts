@@ -1,8 +1,6 @@
 import "server-only";
 
-import { createHmac } from "node:crypto";
 import { isIP } from "node:net";
-import { createClient as createSupabaseClient } from "@supabase/supabase-js";
 import { createClient as createSessionSupabase } from "@/lib/supabase/server";
 
 export const MAX_AI_BODY_BYTES = 16 * 1024;
@@ -126,37 +124,36 @@ export function isAllowedBrowserRequest(request: Request): boolean {
   return true;
 }
 
-function getBucketKey(secret: string, namespace: string, value: string): string {
-  return createHmac("sha256", secret)
-    .update(namespace)
-    .update(":")
-    .update(value)
-    .digest("hex");
-}
+// In-memory rate limiter (no external service required).
+const rateLimitStore = new Map<string, number[]>();
 
-function createRateLimitClient() {
-  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const secretKey = process.env.SUPABASE_SECRET_KEY;
+function checkInMemoryLimit(key: string, limit: number, windowSeconds: number): boolean {
+  const now = Date.now();
+  const windowMs = windowSeconds * 1000;
+  const cutoff = now - windowMs;
 
-  if (!supabaseUrl || !secretKey) {
-    throw new Error("AI_RATE_LIMIT_CONFIG_MISSING");
+  let timestamps = rateLimitStore.get(key);
+  if (!timestamps) {
+    timestamps = [];
+    rateLimitStore.set(key, timestamps);
   }
 
-  return {
-    secretKey,
-    client: createSupabaseClient(supabaseUrl, secretKey, {
-      auth: {
-        persistSession: false,
-        autoRefreshToken: false,
-        detectSessionInUrl: false,
-      },
-    }),
-  };
+  // Remove old entries.
+  while (timestamps.length > 0 && timestamps[0] <= cutoff) {
+    timestamps.shift();
+  }
+
+  if (timestamps.length >= limit) {
+    return false;
+  }
+
+  timestamps.push(now);
+  return true;
 }
 
 /**
- * Same-origin check plus shared database rate limit.
- * Fails closed in production when the limiter or client address is unavailable.
+ * Same-origin check plus in-memory rate limit.
+ * Fails open when client address is unavailable.
  */
 export async function enforceApiRateLimit(
   request: Request,
@@ -174,55 +171,25 @@ export async function enforceApiRateLimit(
   const clientIp = forwardedIp?.split(",")[0]?.trim();
 
   if (!clientIp || !isIP(clientIp)) {
-    // Jangan matikan endpoint hanya karena alamat klien tidak terbaca.
+    // Fail open if client address is unavailable.
     return null;
   }
 
-  try {
-    const { client, secretKey } = createRateLimitClient();
-    const buckets = [
-      {
-        key: getBucketKey(secretKey, `${namespace}:ip:minute`, clientIp),
-        limit: limits.perMinute,
-        windowSeconds: 60,
-      },
-      {
-        key: getBucketKey(secretKey, `${namespace}:ip:hour`, clientIp),
-        limit: limits.perHour,
-        windowSeconds: 3600,
-      },
-    ];
+  const minuteKey = `${namespace}:ip:minute:${clientIp}`;
+  const hourKey = `${namespace}:ip:hour:${clientIp}`;
 
-    for (const bucket of buckets) {
-      const { data: allowed, error } = await client.rpc(
-        "fude_analytics_rate_limit",
-        {
-          p_bucket_key: bucket.key,
-          p_limit: bucket.limit,
-          p_window_seconds: bucket.windowSeconds,
-        }
-      );
-
-      if (error || allowed !== true) {
-        if (!error) {
-          return jsonError(429, "RATE_LIMITED", {
-            "Retry-After": String(bucket.windowSeconds),
-          });
-        }
-
-        // Jika pembatas laju tidak tersedia, jangan matikan endpoint.
-        return null;
-      }
-    }
-
-    return null;
-  } catch {
-    // Jika pembatas laju gagal, lanjutkan permintaan.
-    return null;
+  if (!checkInMemoryLimit(minuteKey, limits.perMinute, 60)) {
+    return jsonError(429, "RATE_LIMITED", { "Retry-After": "60" });
   }
+
+  if (!checkInMemoryLimit(hourKey, limits.perHour, 3600)) {
+    return jsonError(429, "RATE_LIMITED", { "Retry-After": "3600" });
+  }
+
+  return null;
 }
 
-/** Same-origin check plus shared database rate limit for AI routes. */
+/** Same-origin check plus in-memory rate limit for AI routes. */
 export async function enforceAiRateLimit(
   request: Request,
   namespace: string,
