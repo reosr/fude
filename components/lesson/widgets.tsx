@@ -505,17 +505,3 @@ export function ConjugationLab({ initialForm = "te" }: { initialForm?: ConjFormI
 }
 
 
-export function MoDemo() {
-  return (
-    <div className="flex justify-center gap-8 py-4 text-center">
-      {["私は", "木村さんも"].map((nama, i) => (
-        <div key={nama} style={{ animation: `muncul .5s ${i * 0.8}s both` }}>
-          <div className="text-4xl">🧑</div>
-          <p>{nama}</p>
-          <b>先生です</b>
-        </div>
-      ))}
-      <style>{`@keyframes muncul { from { opacity:0; transform:translateY(12px) } }`}</style>
-    </div>
-  );
-}

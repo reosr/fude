@@ -30,7 +30,6 @@ import {
   ConjugationLab,
   DirectionDiagram,
   GiveReceiveDiagram,
-  MoDemo,
   PermissionCards,
   PolitenessLadder,
   useInView,
@@ -94,7 +93,6 @@ function topicLabel(g: LearningGrammarEntry, index: number): string {
 
 /* ---------- widget interaktif per materi: tambah baris baru untuk bab lain ---------- */
 function getWidget(bab: number, index: number): ReactNode {
-  if (bab === 1 && index === 4) return <MoDemo />; // pola も
   if (bab === 5 && index === 0) return <DirectionDiagram />;
   if (bab === 12 && index === 1) return <CompareBars />;
   if (bab === 14 && index === 0) return <ConjugationLab initialForm="te" />;
