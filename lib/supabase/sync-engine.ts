@@ -231,8 +231,8 @@ async function performSync(
         tokenRewards: local.tokenRewards,
       }),
     });
-  } catch (error) {
-    console.error("Gagal memigrasikan ekonomi guest:", error);
+  } catch {
+    // Ekonomi server mungkin belum siap; abaikan agar sinkronisasi tetap jalan.
   }
 
   // Kirim hasil merge ke akun yang sama.
@@ -242,8 +242,8 @@ async function performSync(
   // Saldo resmi berasal dari server; timpa cache lokal dengan nilai server.
   try {
     await refreshServerEconomy();
-  } catch (error) {
-    console.error("Gagal memuat ekonomi server:", error);
+  } catch {
+    // Ekonomi server mungkin belum siap; abaikan agar sinkronisasi tetap jalan.
   }
 
   // Jangan hapus penanda jika akun berubah.
