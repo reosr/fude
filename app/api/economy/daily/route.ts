@@ -58,7 +58,12 @@ export async function POST(request: Request) {
       .eq("user_id", userId)
       .gt("xp", 0);
 
-    if (error) return jsonError(503, "ECONOMY_DAILY_FAILED");
+    if (error) {
+      return Response.json(
+        { ok: true, granted: false },
+        { headers: { "Cache-Control": "private, no-store" } }
+      );
+    }
 
     const rows = (claims ?? []) as Array<{ xp: number | string; created_at: string }>;
     const xpByDate = new Map<string, number>();
@@ -134,6 +139,9 @@ export async function POST(request: Request) {
     return jsonError(400, "INVALID_DAILY_KIND");
   } catch (error) {
     console.error("Gagal memproses hadiah harian:", error);
-    return jsonError(503, "ECONOMY_DAILY_FAILED");
+    return Response.json(
+      { ok: true, granted: false },
+      { headers: { "Cache-Control": "private, no-store" } }
+    );
   }
 }
