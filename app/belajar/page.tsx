@@ -6,6 +6,8 @@ import babsKana from "../../data/hira-kata.json";
 import { getProgress, setProgress, getN3Progress, setN3Progress, getKanaCompleted, markKanaCompleted } from "../../lib/progress";
 import {
   awardChapterCompletionOnce,
+  BAB_COMPLETION_XP,
+  CHAPTER_TOKEN_REWARD,
 } from "../../lib/gamification";
 import LevelBadge from "../../components/LevelBadge";
 import { ChevronLeft, ChevronRight, CheckCircle2, Lock, BookOpen, X } from "lucide-react";
@@ -221,6 +223,9 @@ export default function Home() {
   // Tamu boleh menyelesaikan Bab 1, tetapi Bab 2+ wajib login.
   const [signedIn, setSignedIn] = useState<boolean | null>(null);
   const guestLoginRequired = !isAdmin && !adminLoading && signedIn === false;
+  // Pemberitahuan singkat setelah tamu berhasil login di halaman ini.
+  const [loginToast, setLoginToast] = useState<{ id: number; text: string } | null>(null);
+  const prevSignedInRef = useRef<boolean | null>(null);
   const kanaAudioRef = useRef<HTMLAudioElement | null>(null);
   const vocabAudioRef = useRef<HTMLAudioElement | null>(null);
   const activeVocabKeyRef = useRef<string | null>(null);
@@ -258,6 +263,53 @@ export default function Home() {
       window.removeEventListener("storage", sync);
     };
   }, []);
+
+  // Transisi tamu -> login di halaman ini: tampilkan pemberitahuan bahwa
+  // progres dan hadiah Bab 1 sudah ikut tersimpan di akun.
+  useEffect(() => {
+    const previous = prevSignedInRef.current;
+    prevSignedInRef.current = signedIn;
+    if (previous !== false || signedIn !== true) return;
+
+    const timeout = window.setTimeout(() => {
+      setLoginToast({
+        id: Date.now(),
+        text:
+          currentBab >= 2
+            ? `+${BAB_COMPLETION_XP.toLocaleString("id-ID")} EXP dan +${CHAPTER_TOKEN_REWARD} token dari Bab 1 sudah masuk ke akunmu. Progresmu ikut tersimpan.`
+            : "Progres belajarmu sekarang tersimpan di akun.",
+      });
+    }, 600);
+    return () => window.clearTimeout(timeout);
+  }, [signedIn, currentBab]);
+
+  useEffect(() => {
+    if (!loginToast) return;
+    const timeout = window.setTimeout(() => setLoginToast(null), 6000);
+    return () => window.clearTimeout(timeout);
+  }, [loginToast]);
+
+  const loginToastNode = loginToast ? (
+    <div
+      role="status"
+      aria-live="polite"
+      className="pointer-events-none fixed bottom-[calc(env(safe-area-inset-bottom)+5.5rem)] left-1/2 z-[120] w-[min(92vw,420px)] -translate-x-1/2 md:bottom-6 md:left-auto md:right-6 md:translate-x-0"
+    >
+      <div className="flex items-start gap-3 rounded-2xl border border-[#B8860B]/45 bg-[#1E1D1B]/95 px-4 py-3 shadow-[0_14px_45px_rgba(0,0,0,0.5)] backdrop-blur-xl">
+        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[#B8860B]/30 bg-[#B8860B]/10 text-[#E2BC62]">
+          <CheckCircle2 size={18} aria-hidden="true" />
+        </span>
+        <div className="min-w-0">
+          <p className="text-[9px] font-bold tracking-[0.16em] text-[#B8860B]">
+            LOGIN BERHASIL
+          </p>
+          <p className="text-xs font-semibold leading-relaxed text-[#EAE6DD]">
+            {loginToast.text}
+          </p>
+        </div>
+      </div>
+    </div>
+  ) : null;
 
   // Modal kuis dirender lewat portal ke body, jadi kunci scroll halaman selama terbuka.
   useEffect(() => {
@@ -804,6 +856,7 @@ const playAudio = () => {
         </div>
       </div>
       <LoginPrompt show={showLoginPrompt} onClose={() => setShowLoginPrompt(false)} mandatory />
+      {loginToastNode}
       </>
     );
   }
@@ -1443,7 +1496,7 @@ const playAudio = () => {
           document.body
         )}
 
-      <LoginPrompt show={showLoginPrompt} onClose={() => setShowLoginPrompt(false)} mandatory /> {activeKana && (
+      <LoginPrompt show={showLoginPrompt} onClose={() => setShowLoginPrompt(false)} mandatory /> {loginToastNode} {activeKana && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 sm:p-6" onClick={() => setActiveKana(null)}>
           <div onClick={(e) => e.stopPropagation()} className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-6 sm:p-8 w-full max-w-sm shadow-2xl relative flex flex-col items-center">
             <button onClick={() => setActiveKana(null)} className="absolute top-4 right-4 text-[#A3A099] hover:text-white bg-[#262523] p-1.5 rounded-full transition-colors"><X size={20}/></button>
