@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { useState, useEffect, useRef } from "react";
 import { getProgress } from "../lib/progress";
+import GoogleAuthButton from "./GoogleAuthButton";
 import LevelBadge from "./LevelBadge";
 import ProfilePicture from "./ProfilePicture";
 import RankFrame, { useRankStyle } from "./RankFrame";
@@ -184,7 +185,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   return (
     <>
       {/* HERO SECTION */}
-      <div className="fude-home-hero relative bg-[#1E1D1B] border border-[#33312E] rounded-3xl overflow-hidden shadow-2xl min-h-[16rem] md:h-80 flex flex-col justify-center px-6 pt-12 pb-8 md:px-12 md:py-0">
+      <div className="fude-home-hero relative bg-[#1E1D1B] border border-[#33312E] rounded-3xl overflow-hidden shadow-2xl min-h-[16rem] md:h-80 flex flex-col justify-center px-6 pt-[4.75rem] pb-8 md:px-12 md:py-0">
         <div className="absolute inset-0 z-0">
           <Image
             src={heroBg}
@@ -288,6 +289,11 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
 
         <div className={`fude-home-hero-watermark absolute right-4 md:right-12 top-1/2 -translate-y-1/2 text-[120px] md:text-[180px] font-mincho font-bold pointer-events-none select-none transition-opacity duration-300 motion-reduce:transition-none ${heroReady ? "opacity-30" : "opacity-0"}`} style={{ color: `rgb(${rankStyle.color})` }}>
           筆
+        </div>
+
+        {/* Tombol akun (masuk/keluar) langsung di beranda. */}
+        <div className="absolute right-3 top-3 z-20 md:right-6 md:top-5">
+          <GoogleAuthButton variant="chip" avatarSrc={photoSrc} />
         </div>
       </div>
 
