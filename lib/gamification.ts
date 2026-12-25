@@ -3,7 +3,7 @@ import type { LessonSessionsProgress } from "./lesson-session-progress";
 import { getFudeSyncAccount } from "./supabase/account-guard";
 import { getN3Progress, getProgress } from "./progress";
 import { ignoreDailyXp } from "./daily-activity";
-import { normalizePlayerName } from "./player-name";
+import { DEFAULT_PLAYER_NAME, normalizePlayerName } from "./player-name";
 
 // Akun yang login memakai ekonomi server. Fungsi hadiah lokal tidak boleh
 // mengubah saldo; server mengirim saldo resmi lewat lib/server-economy.ts.
@@ -193,7 +193,7 @@ export interface ChapterRewardResult {
 }
 
 export const DEFAULT_PROFILE: FudeProfile = {
-  name: "Pelajar Fude",
+  name: DEFAULT_PLAYER_NAME,
   avatar: "筆",
   themeId: "default",
   photoDataUrl: null,

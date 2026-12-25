@@ -33,6 +33,7 @@ import FudeTranslator from "@/components/FudeTranslator";
 import ProfilePicture from "@/components/ProfilePicture";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
 import {
+  DEFAULT_PROFILE,
   getFudeProfile,
   getFudeXp,
   getLevelInfo,
@@ -327,7 +328,7 @@ export default function BottomNav() {
   const [keyboardFocus, setKeyboardFocus] = useState(false);
   const [panel, setPanel] = useState<Panel>(null);
 
-  const [profile, setProfile] = useState<FudeProfile>({ name: "Pelajar Fude", avatar: "筆" });
+  const [profile, setProfile] = useState<FudeProfile>({ ...DEFAULT_PROFILE });
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const [ready, setReady] = useState(false);
