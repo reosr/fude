@@ -14,7 +14,8 @@ param(
   [string]$Match = "",
   [int]$Limit = 0,
   [double]$MinDurationRatio = 0,
-  [double]$MaxInternalGap = 0
+  [double]$MaxInternalGap = 0,
+  [double]$VerifyThreshold = 0
 )
 
 $ErrorActionPreference = "Stop"
@@ -74,6 +75,7 @@ if ($Match) { $genArgs += @("--match", $Match) }
 if ($Limit -gt 0) { $genArgs += @("--limit", "$Limit") }
 if ($MinDurationRatio -gt 0) { $genArgs += @("--min-duration-ratio", "$MinDurationRatio") }
 if ($MaxInternalGap -gt 0) { $genArgs += @("--max-internal-gap", "$MaxInternalGap") }
+if ($VerifyThreshold -gt 0) { $genArgs += @("--verify-threshold", "$VerifyThreshold") }
 if ($Execute) { $genArgs += "--execute" }
 
 Write-Host ("2/4 " + ($(if ($Execute) { "Generate audio" } else { "Dry-run" })) + " (output: $staging) ...")

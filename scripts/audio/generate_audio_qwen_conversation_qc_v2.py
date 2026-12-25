@@ -293,9 +293,10 @@ def build_verifier(model_name: str):
         text = re.sub(r"\u7a93[\s?\uFF1F\u3001,\u3002]*\u5916", "\u307e\u3069\u305d\u3068", text)
         # At sentence starts, Whisper may write the temporal phrase "きょうは" as "今日は".
         # Prefer the temporal reading when the phrase continues into a clause (not a greeting).
-        text = re.sub(r"今日は(?=[^、,。！？!?])", "きょうは", text)
+        # Whisper sometimes inserts spaces between words ("今日 は"), so allow whitespace.
+        text = re.sub(r"今日\s*は(?=[^、,。！？!?])", "きょうは", text)
         # Resolve the intended kotoshi reading before pykakasi conversion.
-        text = re.sub(r"\u4eca\u5e74\u306f(?=[^\u3001,\u3002\uff01\uff1f!?])", "\u3053\u3068\u3057\u306f", text)
+        text = re.sub(r"\u4eca\u5e74\s*は(?=[^\u3001,\u3002\uff01\uff1f!?])", "\u3053\u3068\u3057\u306f", text)
 
         # Normalize Whisper Celsius notation to Japanese degree notation.
         text = text.replace("\u2103", "\u5ea6")
