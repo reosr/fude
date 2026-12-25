@@ -33,8 +33,6 @@ function stripRuby(html: string): string {
     .trim();
 }
 
-const normRomaji = (r: string) => r.toLowerCase().replace(/\s+/g, "");
-
 type VerbSurfaceForm = { kanji: string; kana: string };
 
 const GODAN_FORM_ROWS: Record<string, { a: string; i: string; e: string; o: string; te: string; ta: string }> = {
@@ -183,47 +181,88 @@ function buildVerbSurfaceForms(verb: VerbEntry): VerbSurfaceForm[] {
   return [...forms.values()];
 }
 
+// Bentuk masu baku dari kata kerja (dipakai untuk pencocokan bacaan kana).
+function getMasuKana(v: VerbEntry): string | null {
+  const kana = v.kana;
+  if (v.type === "Godan") {
+    const honorific = HONORIFIC_GODAN_FORMS[kana];
+    if (honorific?.masu) return honorific.masu;
+    const last = Array.from(kana).at(-1) ?? "";
+    const row = GODAN_FORM_ROWS[last];
+    return row ? kana.slice(0, -1) + row.i + "ます" : null;
+  }
+  if (v.type === "Ichidan" && kana.endsWith("る")) {
+    return kana.slice(0, -1) + "ます";
+  }
+  if (v.type === "Irregular" && kana.endsWith("する")) {
+    return kana.slice(0, -2) + "します";
+  }
+  if (v.type === "Irregular" && kana.endsWith("くる")) {
+    return kana.slice(0, -2) + "きます";
+  }
+  return null;
+}
+
+// Ejaan kanji varian atau bentuk sopan yang tidak ada di kamus konjugasi tetapi
+// jelas kata kerja. Ditulis eksplisit supaya tidak perlu fallback bacaan longgar
+// yang bisa menandai kata biasa sebagai kata kerja.
+const KANA_VERB_VARIANTS: Record<string, VerbType> = {
+  "下ろす-おろす": "Godan",
+  "測る-はかる": "Godan",
+  "揚げる-あげる": "Ichidan",
+  "混む-こむ": "Godan",
+  "煮る-にる": "Ichidan",
+  "延ばす-のばす": "Godan",
+  "発券する-はっけんする": "Irregular",
+  "持って来る-もってくる": "Irregular",
+  "混んでいる-こんでいる": "Godan",
+  "おります-おります": "Godan",
+};
+
 // Bikin peta pencarian tipe verb.
 // Kunci yang didaftarkan per kata kerja:
-//  - "kanji-kana" dan "kanji"  (bentuk kamus, mis. 食べる)
-//  - teks bentuk masu          (mis. 食べます)  <- ini yang dipakai kosakata.json
-//  - "romaji:" + romaji masu   (mis. romaji:tabemasu) sebagai cadangan
+//  - "kanji-kana" pasangan bentuk kamus dan turunannya (teks Minna memakai bentuk masu)
+//  - "variant:kanji-kana" untuk ejaan varian di atas
+//  - "kanaverb:" + bacaan bentuk kamus/masu, hanya bila tidak ambigu, untuk kosakata
+//    yang ditulis tanpa kanji (mis. あります).
+// Bentuk turunan seperti imperatif/volisional sengaja tidak dipakai sebagai
+// cadangan bacaan karena bisa bentrok dengan kata biasa (あれ = perintah ある, した = する).
 export function buildVerbTypeMap(data: VerbEntry[]): Map<string, string> {
   const map = new Map<string, string>();
-  const kanjiTypes = new Map<string, Set<string>>();
-  const kanaTypes = new Map<string, Set<string>>();
+  const safeKanaTypes = new Map<string, Set<string>>();
   const add = (key: string, type: string) => {
     if (key && !map.has(key)) map.set(key, type);
   };
+  const addSafeKana = (kana: string, type: string) => {
+    if (!kana) return;
+    const types = safeKanaTypes.get(kana) ?? new Set<string>();
+    types.add(type);
+    safeKanaTypes.set(kana, types);
+  };
 
   data.forEach((v) => {
-    // Daftarkan bentuk kamus dan bentuk turunannya sebagai pasangan tulisan/bacaan.
+    // Bentuk kamus dan bentuk turunannya dicocokkan sebagai pasangan tulisan + bacaan.
     buildVerbSurfaceForms(v).forEach((form) => {
       add(`${form.kanji}-${form.kana}`, v.type);
-      const knownKanaTypes = kanaTypes.get(form.kana) ?? new Set<string>();
-      knownKanaTypes.add(v.type);
-      kanaTypes.set(form.kana, knownKanaTypes);
     });
 
-    const knownTypes = kanjiTypes.get(v.kanji) ?? new Set<VerbType>();
-    knownTypes.add(v.type as VerbType);
-    kanjiTypes.set(v.kanji, knownTypes);
+    addSafeKana(v.kana, v.type);
+    const masuKana = getMasuKana(v);
+    if (masuKana) addSafeKana(masuKana, v.type);
 
     const masu = (v.forms || []).find((f) =>
       /ます形|masu/i.test(`${f.jpName || ""} ${f.name || ""}`)
     );
-    if (masu) {
-      if (masu.ruby) add(stripRuby(masu.ruby), v.type);
-      if (masu.romaji) add(`romaji:${normRomaji(masu.romaji)}`, v.type);
-    }
+    if (masu?.ruby) addSafeKana(stripRuby(masu.ruby), v.type);
   });
 
-  // Fallback tulisan/bacaan hanya dipasang bila tidak ada homofon dengan tipe berbeda.
-  kanjiTypes.forEach((types, kanji) => {
-    if (types.size === 1) add(kanji, Array.from(types)[0]);
+  // Cadangan bacaan hanya dipasang bila tidak ada homofon dengan tipe berbeda.
+  safeKanaTypes.forEach((types, kana) => {
+    if (types.size === 1) add(`kanaverb:${kana}`, Array.from(types)[0]);
   });
-  kanaTypes.forEach((types, kana) => {
-    if (types.size === 1) add(`kana:${kana}`, Array.from(types)[0]);
+
+  Object.entries(KANA_VERB_VARIANTS).forEach(([pair, type]) => {
+    add(`variant:${pair}`, type);
   });
 
   return map;
@@ -234,14 +273,22 @@ export function getVerbType(
   map: Map<string, string>,
   kanji: string,
   kana: string,
-  romaji?: string
+  _romaji?: string
 ): string | undefined {
-  return (
-    map.get(`${kanji}-${kana}`) ??
-    map.get(`kana:${kana}`) ??
-    map.get(kanji) ??
-    (romaji ? map.get(`romaji:${normRomaji(romaji)}`) : undefined)
-  );
+  const variant = map.get(`variant:${kanji}-${kana}`);
+  if (variant) return variant;
+
+  // Kosakata tanpa kanji (mis. あれ, あります): hanya cocokkan bentuk kamus/masu
+  // yang memang tidak ambigu, bukan sembarang bentuk turunan.
+  if (kanji === kana) return map.get(`kanaverb:${kana}`);
+
+  const exact = map.get(`${kanji}-${kana}`);
+  if (exact) return exact;
+
+  // Kanji varian dengan bacaan bentuk masu (mis. 診ます untuk 見る, 片づけます).
+  if (kana.endsWith("ます")) return map.get(`kanaverb:${kana}`);
+
+  return undefined;
 }
 
 // Metadata transitivitas ditelusuri dengan kombinasi kanji+kana,
