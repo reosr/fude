@@ -12,7 +12,8 @@ param(
   [switch]$Upload,
   [string]$Sets = "n3-set-2,n3-set-3,n3-set-4,n3-set-5",
   [string]$Match = "",
-  [int]$Limit = 0
+  [int]$Limit = 0,
+  [double]$MinDurationRatio = 0
 )
 
 $ErrorActionPreference = "Stop"
@@ -70,6 +71,7 @@ $genArgs = @(
 )
 if ($Match) { $genArgs += @("--match", $Match) }
 if ($Limit -gt 0) { $genArgs += @("--limit", "$Limit") }
+if ($MinDurationRatio -gt 0) { $genArgs += @("--min-duration-ratio", "$MinDurationRatio") }
 if ($Execute) { $genArgs += "--execute" }
 
 Write-Host ("2/3 " + ($(if ($Execute) { "Generate audio" } else { "Dry-run" })) + " (output: $staging) ...")
