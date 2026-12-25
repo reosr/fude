@@ -1,9 +1,11 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import { ArrowLeftRight, ArrowRight, Check, Copy, RotateCcw, Square, Volume2, X } from "lucide-react";
+import { ArrowLeftRight, ArrowRight, Check, Copy, Lock, RotateCcw, Square, Volume2, X } from "lucide-react";
 import { toRomaji } from "wanakana";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
+import GoogleAuthButton from "@/components/GoogleAuthButton";
+import { useGuestLoginRequired } from "@/components/useGuestLoginRequired";
 import { extractKanaFromRubyHtml } from "@/lib/japanese-text";
 import { assetUrl } from "@/lib/asset-url";
 import {
@@ -259,6 +261,7 @@ function getVocabAudioUrl(kana?: string): string | undefined {
 
 export default function FudeTranslator({ compact = false, onInteraction }: { compact?: boolean; onInteraction?: () => void }) {
   const { speed } = useAudioSpeed();
+  const guestLoginRequired = useGuestLoginRequired();
   const [input, setInput] = useState(() => (compact ? readDraft() : ""));
   const [result, setResult] = useState("");
   const [inputRomaji, setInputRomaji] = useState("");
@@ -291,6 +294,17 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       }, 0);
 
       return () => window.clearTimeout(clearTimeoutId);
+    }
+
+    // Tunggu status akun diketahui supaya tamu tidak sempat memanggil API AI.
+    if (guestLoginRequired === null) {
+      const pendingTimeout = window.setTimeout(() => {
+        if (active) setIsLoading(true);
+      }, 0);
+      return () => {
+        active = false;
+        window.clearTimeout(pendingTimeout);
+      };
     }
 
     const normalizedInput = input.trim();
@@ -380,28 +394,32 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
 
         let aiTranslatedText = "";
         let aiRomaji = "";
-        let aiLoginRequired = false;
-        try {
-          const aiResponse = await fetch("/api/translate", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ text: normalizedInput, direction }),
-          });
-          if (aiResponse.status === 401) {
-            aiLoginRequired = true;
-          } else if (aiResponse.ok) {
-            const aiData = (await aiResponse.json()) as {
-              translation?: string;
-              romaji?: string;
-              source?: string;
-            };
-            if (typeof aiData.translation === "string" && aiData.translation.trim()) {
-              aiTranslatedText = aiData.translation.trim();
-              aiRomaji = typeof aiData.romaji === "string" ? aiData.romaji.trim() : "";
+        // Aturan tamu: terjemahan AI (kalimat bebas) wajib login. Tamu tidak
+        // memanggil /api/translate sama sekali supaya kuota AI tetap aman.
+        let aiLoginRequired = guestLoginRequired === true;
+        if (!aiLoginRequired) {
+          try {
+            const aiResponse = await fetch("/api/translate", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ text: normalizedInput, direction }),
+            });
+            if (aiResponse.status === 401) {
+              aiLoginRequired = true;
+            } else if (aiResponse.ok) {
+              const aiData = (await aiResponse.json()) as {
+                translation?: string;
+                romaji?: string;
+                source?: string;
+              };
+              if (typeof aiData.translation === "string" && aiData.translation.trim()) {
+                aiTranslatedText = aiData.translation.trim();
+                aiRomaji = typeof aiData.romaji === "string" ? aiData.romaji.trim() : "";
+              }
             }
+          } catch (aiError) {
+            console.warn("AI translate belum tersedia:", aiError);
           }
-        } catch (aiError) {
-          console.warn("AI translate belum tersedia, fallback ke Google:", aiError);
         }
 
         if (aiLoginRequired && !aiTranslatedText) {
@@ -458,7 +476,7 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       window.clearTimeout(loadingTimeout);
       window.clearTimeout(timer);
     };
-  }, [input, retryTick]);
+  }, [input, retryTick, guestLoginRequired]);
 
 
   const stopSpeaking = () => {
@@ -720,6 +738,51 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
     "hover:bg-[var(--fude-surface-card)] hover:text-[var(--fude-text)] " +
     "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]";
 
+  // Banner untuk tamu: terjemahan AI wajib login, kamus lokal tetap boleh.
+  const guestBanner =
+    guestLoginRequired === true ? (
+      compact ? (
+        <div
+          role="note"
+          className="flex flex-col gap-2 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-3 py-2.5"
+        >
+          <p className="text-[11px] leading-relaxed text-[var(--fude-text-muted)]">
+            <span className="font-bold text-[var(--fude-text)]">
+              Terjemahan AI wajib login.
+            </span>{" "}
+            Sebagai tamu kamu tetap bisa memakai kamus Fude untuk kata yang tersedia.
+          </p>
+          <GoogleAuthButton variant="inline" inlineLabel="Masuk dengan Google" />
+        </div>
+      ) : (
+        <div
+          role="note"
+          className="flex flex-col items-start gap-3 rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-4 py-4 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <div className="flex items-start gap-2.5">
+            <Lock
+              size={16}
+              className="mt-0.5 shrink-0 text-[var(--fude-primary-text)]"
+              aria-hidden="true"
+            />
+            <div>
+              <p className="text-sm font-bold text-[var(--fude-text)]">
+                Login untuk memakai terjemahan AI
+              </p>
+              <p className="mt-0.5 text-xs leading-relaxed text-[var(--fude-text-muted)]">
+                Sebagai tamu kamu masih bisa menerjemahkan kata yang ada di
+                kamus Fude. Masuk dengan Google untuk menerjemahkan kalimat
+                bebas dengan AI.
+              </p>
+            </div>
+          </div>
+          <div className="w-full shrink-0 sm:w-auto">
+            <GoogleAuthButton variant="inline" inlineLabel="Masuk dengan Google" />
+          </div>
+        </div>
+      )
+    ) : null;
+
   return (
     <div
       className={
@@ -735,10 +798,12 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
             Ketik kata atau kalimat. Hasil terjemahan muncul otomatis.
           </p>
           <p className="mt-2 text-[10px] leading-relaxed text-[var(--fude-text-muted)]">
-            Kata yang tersedia di kamus Fude diproses langsung. Kalimat dan kata di luar kamus menggunakan Google Translate.
+            Kata yang tersedia di kamus Fude diproses langsung. Kalimat dan kata di luar kamus memakai terjemahan AI (wajib login).
           </p>
         </div>
       )}
+
+      {guestBanner}
 
       {/* Arah terjemahan (terdeteksi otomatis dari teks) */}
       <div className="flex items-center gap-2 px-0.5 text-xs font-semibold text-[var(--fude-text-muted)]">
@@ -806,14 +871,11 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
             <p role="alert" className="text-sm text-[#E7A1A1]">
               {result}
             </p>
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex w-full flex-wrap items-center gap-2">
               {isLoginRequired && (
-                <a
-                  href="/profil"
-                  className="inline-flex items-center gap-1.5 rounded-full bg-[var(--fude-primary)] px-3 py-1.5 text-xs font-bold text-white transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]"
-                >
-                  Masuk
-                </a>
+                <div className="w-full max-w-[260px]">
+                  <GoogleAuthButton variant="inline" inlineLabel="Masuk dengan Google" />
+                </div>
               )}
               <button
                 type="button"
