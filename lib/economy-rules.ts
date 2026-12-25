@@ -104,6 +104,226 @@ export function levelForXp(totalXp: number): number {
 }
 
 // ---------------------------------------------------------------------------
+// Migrasi tamu -> akun.
+// Nilai EXP/token tamu tidak boleh dipercaya mentah dari klien. Server
+// menghitung ulang dari daftar reward ID yang dikenal dan cocok dengan data
+// materi sungguhan, memakai tarif tetap yang sama dengan aturan hadiah.
+// ---------------------------------------------------------------------------
+
+export const GUEST_MIGRATION_MAX_CHAPTER = 91; // 50 Minna + 41 N3
+
+export type GuestMigrationContent = {
+  jlptSetIds: Set<string>;
+  irodoriLessonIds: Set<string>;
+  storyIds: Set<string>;
+  practicalIds: Set<string>;
+  vocabKeys: Set<string>;
+  maxOniArc: number;
+};
+
+export type GuestMigrationRewards = {
+  xp: number;
+  tokens: number;
+  /** Bab Minna berurutan (1..50) yang bukti hadiahnya lengkap. */
+  completedChapters: number[];
+  /** Reward ID yang boleh ditandai sudah diklaim setelah migrasi. */
+  rewardIds: string[];
+};
+
+function clampMigrationAmount(value: unknown, max: number): number {
+  const parsed = Number(value);
+  if (!Number.isFinite(parsed) || parsed <= 0) return 0;
+  return Math.min(Math.floor(parsed), max);
+}
+
+function collectRewardStrings(value: unknown): string[] {
+  if (!Array.isArray(value)) return [];
+  const result: string[] = [];
+  const seen = new Set<string>();
+  for (const item of value) {
+    if (typeof item !== "string" || item.length === 0 || item.length > 200) {
+      continue;
+    }
+    if (seen.has(item)) continue;
+    seen.add(item);
+    result.push(item);
+    if (result.length >= GUEST_MIGRATION_MAX_REWARD_IDS) break;
+  }
+  return result;
+}
+
+export function computeGuestMigrationRewards(params: {
+  xpRewards: unknown;
+  tokenRewards: unknown;
+  content: GuestMigrationContent;
+  clientTotalXp: unknown;
+  clientTokenBalance: unknown;
+}): GuestMigrationRewards {
+  const { content } = params;
+  const xpRewards = collectRewardStrings(params.xpRewards);
+  const tokenRewards = collectRewardStrings(params.tokenRewards);
+  const xpSet = new Set(xpRewards);
+  const tokenSet = new Set(tokenRewards);
+
+  let derivedXp = 0;
+  let derivedTokens = 0;
+  const chaptersWithXp = new Set<number>();
+  const chaptersWithToken = new Set<number>();
+
+  // --- EXP dari hadiah konten yang benar-benar ada ---
+  for (const rewardId of xpSet) {
+    const babMatch = /^bab:(\d{1,3})$/.exec(rewardId);
+    if (babMatch) {
+      const bab = Number(babMatch[1]);
+      if (bab >= 1 && bab <= GUEST_MIGRATION_MAX_CHAPTER) {
+        derivedXp += BAB_COMPLETION_XP;
+        chaptersWithXp.add(bab);
+      }
+      continue;
+    }
+
+    const irodoriMatch = /^irodori-lesson:(.+)$/.exec(rewardId);
+    if (irodoriMatch) {
+      if (content.irodoriLessonIds.has(irodoriMatch[1])) {
+        derivedXp += IRODORI_LESSON_COMPLETION_XP;
+      }
+      continue;
+    }
+
+    const storyMatch = /^reading-story:(.+)$/.exec(rewardId);
+    if (storyMatch) {
+      if (content.storyIds.has(storyMatch[1])) {
+        derivedXp += READING_STORY_COMPLETION_XP;
+      }
+      continue;
+    }
+
+    const practicalMatch = /^practical-category:(.+)$/.exec(rewardId);
+    if (practicalMatch) {
+      if (content.practicalIds.has(practicalMatch[1])) {
+        derivedXp += PRACTICAL_CATEGORY_COMPLETION_XP;
+      }
+      continue;
+    }
+
+    const vocabMatch = /^vocab-practice:(.+)$/.exec(rewardId);
+    if (vocabMatch) {
+      if (content.vocabKeys.has(vocabMatch[1])) {
+        derivedXp += VOCAB_PRACTICE_XP;
+      }
+    }
+  }
+
+  // JLPT: satu set hanya dihitung sekali walau punya ID lama + baru.
+  for (const setId of content.jlptSetIds) {
+    const hasCompletion =
+      xpSet.has(`jlpt:${setId}`) || xpSet.has(`jlpt-completion:${setId}`);
+    if (!hasCompletion) continue;
+    derivedXp += JLPT_COMPLETION_XP;
+    if (xpSet.has(`jlpt-high-score:${setId}`)) {
+      derivedXp += JLPT_HIGH_SCORE_BONUS_XP;
+    }
+  }
+
+  // --- Token dari hadiah yang dikenal ---
+  for (const rewardId of tokenSet) {
+    const chapterMatch = /^chapter:(\d{1,3})$/.exec(rewardId);
+    if (chapterMatch) {
+      const bab = Number(chapterMatch[1]);
+      if (bab >= 1 && bab <= GUEST_MIGRATION_MAX_CHAPTER) {
+        derivedTokens += CHAPTER_TOKEN_REWARD;
+        chaptersWithToken.add(bab);
+      }
+      continue;
+    }
+
+    const milestoneMatch = /^chapter-milestone:(\d{1,3})$/.exec(rewardId);
+    if (milestoneMatch) {
+      const bab = Number(milestoneMatch[1]);
+      if (
+        bab >= 10 &&
+        bab <= GUEST_MIGRATION_MAX_CHAPTER &&
+        bab % 10 === 0
+      ) {
+        derivedTokens += CHAPTER_MILESTONE_TOKEN_BONUS;
+      }
+      continue;
+    }
+
+    const perfectMatch = /^jlpt-perfect:(.+)$/.exec(rewardId);
+    if (perfectMatch) {
+      if (content.jlptSetIds.has(perfectMatch[1])) {
+        derivedTokens += JLPT_PERFECT_TOKEN_REWARD;
+      }
+      continue;
+    }
+
+    const levelMatch = /^jlpt-level:(N[1-5])$/.exec(rewardId);
+    if (levelMatch) {
+      derivedTokens += JLPT_LEVEL_TOKEN_REWARDS[levelMatch[1]] ?? 0;
+    }
+  }
+
+  // Arc Oni dihitung berurutan dari arc 1 supaya arc yang dilompati ditolak.
+  let arc = 1;
+  while (arc <= content.maxOniArc && tokenSet.has(`oni-arc:${arc}`)) {
+    derivedTokens += ONI_ARC_TOKEN_MAX;
+    arc += 1;
+  }
+
+  derivedXp = Math.min(derivedXp, GUEST_MIGRATION_MAX_XP);
+
+  // Token level-up dibatasi level yang memang bisa dicapai dari EXP di atas.
+  const maxLevel = levelForXp(derivedXp);
+  for (const rewardId of tokenSet) {
+    const levelUpMatch = /^level-up:(\d{1,5})$/.exec(rewardId);
+    if (!levelUpMatch) continue;
+    const level = Number(levelUpMatch[1]);
+    if (level >= 2 && level <= maxLevel) {
+      derivedTokens += LEVEL_UP_TOKEN_REWARD;
+    }
+  }
+
+  // Bab Minna terverifikasi: prefix berurutan yang punya bukti EXP + token.
+  const completedChapters: number[] = [];
+  for (let bab = 1; bab <= 50; bab += 1) {
+    if (chaptersWithXp.has(bab) && chaptersWithToken.has(bab)) {
+      completedChapters.push(bab);
+    } else {
+      break;
+    }
+  }
+
+  const clientXp = clampMigrationAmount(
+    params.clientTotalXp,
+    GUEST_MIGRATION_MAX_XP
+  );
+  const clientTokens = clampMigrationAmount(
+    params.clientTokenBalance,
+    GUEST_MIGRATION_MAX_TOKENS
+  );
+
+  const rewardIds = new Set<string>();
+  for (const rewardId of [...xpRewards, ...tokenRewards]) {
+    if (isServerTrackedRewardId(rewardId) && rewardIds.size < GUEST_MIGRATION_MAX_REWARD_IDS) {
+      rewardIds.add(rewardId);
+    }
+  }
+  for (const bab of completedChapters) {
+    rewardIds.add(`bab:${bab}`);
+    rewardIds.add(`chapter:${bab}`);
+    if (bab % 10 === 0) rewardIds.add(`chapter-milestone:${bab}`);
+  }
+
+  return {
+    xp: Math.min(derivedXp, clientXp),
+    tokens: Math.min(derivedTokens, clientTokens),
+    completedChapters,
+    rewardIds: Array.from(rewardIds),
+  };
+}
+
+// ---------------------------------------------------------------------------
 // Gacha pool (mirrors lib/gacha-rewards.ts). No browser APIs in this module.
 // ---------------------------------------------------------------------------
 

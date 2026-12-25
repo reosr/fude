@@ -1,4 +1,3 @@
-import { createClient } from "./client";
 import { inspectCloudFudeState } from "./cloud-state";
 import {
   getLocalFudeSnapshot,
@@ -20,56 +19,62 @@ export async function migrateLocalFudeData(): Promise<MigrationResult> {
   // Ambil salinan data lokal Fude.
   const snapshot = getLocalFudeSnapshot();
 
-  const supabase = createClient();
+  // Foto profil disimpan terpisah di Storage, bukan di dokumen profil.
+  const { photoDataUrl: _photoDataUrl, ...profileWithoutPhoto } =
+    snapshot.profile;
 
-  // Kirim data melalui fungsi migrasi yang sudah dibuat di Supabase.
-  const { data, error } = await supabase.rpc("fude_migrate_local_data_v2", {
-    p_profile: snapshot.profile,
-    p_current_bab: snapshot.currentBab,
-    p_total_xp: snapshot.totalXp,
-    p_xp_base: snapshot.xpBase,
-    p_xp_events: snapshot.xpEvents,
-    p_xp_rewards: snapshot.xpRewards,
-    p_memorized_kanji: snapshot.memorizedKanji,
-    p_jlpt_results: snapshot.jlptResults,
-    p_irodori_progress: {
-      completed_lessons: snapshot.irodoriProgress.completedLessons,
-      self_evaluations: snapshot.irodoriProgress.selfEvaluations,
-    },
-    p_study_progress: {
-      completed_practical_categories:
-        snapshot.studyProgress.completedPracticalCategories,
-      completed_stories: snapshot.studyProgress.completedStories,
-    },
-    p_gacha_data: {
-      inventory: snapshot.gachaData.inventory,
-      history: snapshot.gachaData.history,
-    },
+  // Migrasi dijalankan server (service role): RPC Supabase tidak lagi bisa
+  // dipanggil langsung oleh klien dan nilai ekonomi/progres dihitung server.
+  const response = await fetch("/api/sync/migrate", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      snapshot: {
+        profile: profileWithoutPhoto,
+        memorizedKanji: snapshot.memorizedKanji,
+        jlptResults: snapshot.jlptResults,
+        irodoriProgress: {
+          completedLessons: snapshot.irodoriProgress.completedLessons,
+          selfEvaluations: snapshot.irodoriProgress.selfEvaluations,
+        },
+        studyProgress: {
+          completedPracticalCategories:
+            snapshot.studyProgress.completedPracticalCategories,
+          completedStories: snapshot.studyProgress.completedStories,
+        },
+      },
+    }),
   });
 
-  if (error) {
-    throw new Error(`Migrasi Fude gagal: ${error.message}`);
+  const payload = (await response.json().catch(() => null)) as
+    | { ok?: boolean; status?: unknown; jlpt_sets?: unknown; error?: unknown }
+    | null;
+
+  if (!response.ok || !payload?.ok) {
+    if (response.status === 401) {
+      throw new Error("Belum login ke akun Fude.");
+    }
+    if (payload?.error === "SYNC_MIGRATE_UNAVAILABLE") {
+      throw new Error(
+        "Migrasi data lokal ke cloud belum tersedia di server. Pastikan migrasi Supabase terbaru sudah diterapkan."
+      );
+    }
+    throw new Error(
+      "Migrasi Fude gagal: " +
+        (typeof payload?.error === "string" ? payload.error : `HTTP ${response.status}`)
+    );
   }
 
-  if (!data || typeof data !== "object" || !("status" in data)) {
-    throw new Error("Respons migrasi Supabase tidak valid.");
-  }
-
-  const result = data as {
-    status?: unknown;
-    jlpt_sets?: unknown;
-  };
-
-  if (result.status === "already_has_data") {
+  if (payload.status === "already_has_data") {
     return { status: "already_has_data" };
   }
 
-  if (result.status === "migrated") {
+  if (payload.status === "migrated") {
     saveGachaSyncBaseline(snapshot.gachaData);
     return {
       status: "migrated",
       jlpt_sets:
-        typeof result.jlpt_sets === "number" ? result.jlpt_sets : 0,
+        typeof payload.jlpt_sets === "number" ? payload.jlpt_sets : 0,
     };
   }
 

@@ -9,6 +9,8 @@ import {
   readJsonBody,
 } from "@/lib/api-security";
 import { buildListeningTranscripts, type JLPTTranscript } from "@/lib/jlpt-transcripts";
+import { getJlptUnlockBab } from "@/lib/jlpt-unlock";
+import { resolveViewer } from "@/lib/server/n3-access";
 import {
   createEconomyServiceClient,
   getSessionUserId,
@@ -83,6 +85,21 @@ export async function POST(request: Request) {
     Array.isArray(body.answers)
   ) {
     return jsonError(400, "INVALID_ANSWERS");
+  }
+
+  // Level harus sudah terbuka menurut progres resmi server (admin lolos).
+  const viewer = await resolveViewer();
+  if (viewer.kind === "guest") {
+    return jsonError(401, "AUTH_REQUIRED");
+  }
+  if (viewer.kind === "unavailable") {
+    return jsonError(503, "JLPT_ACCESS_UNAVAILABLE");
+  }
+  if (viewer.kind === "user") {
+    const requiredBab = getJlptUnlockBab(level);
+    if (requiredBab === null || viewer.currentBab < requiredBab) {
+      return jsonError(403, "JLPT_LEVEL_LOCKED");
+    }
   }
 
   try {
