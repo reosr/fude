@@ -547,9 +547,11 @@ useEffect(() => {
           ? "Belum ada kosakata yang terbuka."
           : sourceDeck.length === 0
             ? "Belum ada kosakata yang terbuka untuk jalur ini. Coba pilih jalur lain atau buka materi terlebih dahulu."
-            : selectedPracticalCategory
-              ? `Semua kartu dalam kategori ${selectedPracticalCategory.label} sudah kamu hafal. Hebat!`
-              : "Semua kartu di jalur ini sudah kamu hafal! Hebat!"}
+            : typeFilteredDeck.length === 0
+              ? "Belum ada kartu untuk jenis kata ini di jalur ini."
+              : selectedPracticalCategory
+                ? `Semua kartu dalam kategori ${selectedPracticalCategory.label} sudah kamu hafal. Hebat!`
+                : "Semua kartu di jalur ini sudah kamu hafal! Hebat!"}
       </p>
       <div className="flex flex-wrap items-center justify-center gap-2">
         {wordTypeFilter !== "all" && (
@@ -790,7 +792,7 @@ useEffect(() => {
       </div>
 
       <div 
-        className="relative w-full max-w-md h-[clamp(260px,calc(100svh_-_460px),460px)] sm:h-[min(420px,52svh)] md:h-[500px] [perspective:1200px] mt-0 md:mt-4"
+        className="relative w-full max-w-md h-[clamp(260px,calc(100svh_-_460px),460px)] sm:h-[min(420px,52svh)] md:h-[clamp(280px,calc(100svh_-_500px),500px)] [perspective:1200px] mt-0 md:mt-4"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         onTouchStart={(e) => {
@@ -847,7 +849,7 @@ useEffect(() => {
                   }}
                 >
                   <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized loading={isTop ? "eager" : "lazy"} aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-40" />
+                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized loading={isTop ? "eager" : "lazy"} fetchPriority={isTop ? "high" : undefined} aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-40" />
                     <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#1E1D1B] via-[#1E1D1B]/80 to-transparent"></div>
                     <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(30,29,27,0.75)_0%,rgba(30,29,27,0.45)_45%,transparent_75%)]"></div>
                   </div>

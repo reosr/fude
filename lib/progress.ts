@@ -39,6 +39,38 @@ export function isN3Unlocked(): boolean {
   return getProgress() > MINNA_LAST_BAB;
 }
 
+// Bab kana (Hiragana = -1, Katakana = 0) tidak memakai nomor bab Minna.
+// Selesai dicatat terpisah setelah user menuntaskan satu putaran penuh latihan kana.
+const KANA_COMPLETED_KEY = "fude_progress_kana";
+
+export function getKanaCompleted(): number[] {
+  if (typeof window === "undefined") return [];
+
+  try {
+    const raw = localStorage.getItem(KANA_COMPLETED_KEY);
+    if (!raw) return [];
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter((value): value is number => typeof value === "number" && Number.isSafeInteger(value));
+  } catch {
+    return [];
+  }
+}
+
+export function markKanaCompleted(bab: number): void {
+  if (typeof window === "undefined") return;
+  if (!Number.isSafeInteger(bab)) return;
+
+  try {
+    const current = getKanaCompleted();
+    if (current.includes(bab)) return;
+    localStorage.setItem(KANA_COMPLETED_KEY, JSON.stringify([...current, bab]));
+    notifyFudeLocalDataChanged(KANA_COMPLETED_KEY);
+  } catch {
+    // Progres tetap bisa dibaca dari state halaman selama sesi berjalan.
+  }
+}
+
 const N3_PROGRESS_KEY = "fude_progress_n3";
 
 export function getN3Progress(): number {

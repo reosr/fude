@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import babsKana from "../../data/hira-kata.json";
-import { getProgress, setProgress, getN3Progress, setN3Progress } from "../../lib/progress";
+import { getProgress, setProgress, getN3Progress, setN3Progress, getKanaCompleted, markKanaCompleted } from "../../lib/progress";
 import {
   awardChapterCompletionOnce,
 } from "../../lib/gamification";
@@ -222,6 +222,7 @@ export default function Home() {
   const [playingVocabKey, setPlayingVocabKey] = useState<string | null>(null);
   const [currentBab, setCurrentBab] = useState<number>(1);
   const [n3CurrentBab, setN3CurrentBab] = useState<number>(1);
+  const [kanaCompleted, setKanaCompleted] = useState<number[]>([]);
   const [selectedBab, setSelectedBab] = useState<number>(1); 
   const [viewMode, setViewMode] = useState<"level-select" | "grid" | "detail">("level-select");
   const [selectedGroupId, setSelectedGroupId] = useState<string | null>(null);
@@ -262,6 +263,7 @@ export default function Home() {
       setCurrentBab(progress);
       setSelectedBab(progress);
       setN3CurrentBab(n3Progress);
+      setKanaCompleted(getKanaCompleted());
       // Tautan langsung ke sesi interaktif: /belajar?sesi=1
       // Sesi N3 (51+) hanya bisa dibuka setelah Minna selesai dan bab N3-nya terbuka.
       const directSession = Number(new URLSearchParams(window.location.search).get("sesi"));
@@ -617,7 +619,11 @@ const playAudio = () => {
               ? 0
               : isN3Card
                 ? Math.max(0, Math.min(totalBab, n3CurrentBab - 1))
-                : babsInGroup.filter((b) => b.bab < currentBab).length;
+                : group.id === "kana"
+                  // Bab kana (nomor -1/0) tidak ikut nomor bab Minna: hanya dihitung
+                  // selesai setelah user menuntaskan satu putaran penuh latihan kana.
+                  ? babsInGroup.filter((b) => kanaCompleted.includes(Number(b.bab))).length
+                  : babsInGroup.filter((b) => b.bab < currentBab).length;
             const progressPercent = totalBab > 0 ? Math.round((completedBab / totalBab) * 100) : 0;
             return (
               <button
@@ -661,12 +667,16 @@ const playAudio = () => {
     const currentGroup = levelGroups.find(g => g.id === selectedGroupId);
     const babsToShow = allBabs.filter((b) => currentGroup?.levels.includes(b.level));
     const isN3Group = selectedGroupId === "n3";
+    const isKanaGroup = selectedGroupId === "kana";
     const n3Locked = isN3Group && !isAdmin && !n3Unlocked;
+    const firstPendingKanaBab = babsToShow.find((b) => !kanaCompleted.includes(Number(b.bab)))?.bab;
     const completedInGroup = n3Locked
       ? 0
       : isN3Group
         ? Math.max(0, Math.min(babsToShow.length, babsToShow.filter((b) => (b.chapterNumber ?? b.bab) < n3CurrentBab).length))
-        : babsToShow.filter((b) => b.bab < currentBab).length;
+        : isKanaGroup
+          ? babsToShow.filter((b) => kanaCompleted.includes(Number(b.bab))).length
+          : babsToShow.filter((b) => b.bab < currentBab).length;
     return (
       <>
       <BackButton
@@ -698,10 +708,14 @@ const playAudio = () => {
               ? false
               : isN3Group
                 ? chapterNumber < n3CurrentBab
-                : bab.bab < currentBab;
+                : isKanaGroup
+                  ? kanaCompleted.includes(Number(bab.bab))
+                  : bab.bab < currentBab;
             const isCurrent = !isLocked && !isCompleted && (isN3Group
               ? chapterNumber === n3CurrentBab
-              : bab.bab === currentBab);
+              : isKanaGroup
+                ? bab.bab === firstPendingKanaBab
+                : bab.bab === currentBab);
             const stateClass = isLocked ? "is-locked" : isCurrent ? "is-current" : isCompleted ? "is-done" : "";
             return (
               <button
@@ -1323,6 +1337,13 @@ const playAudio = () => {
                   key={selectedBab}
                   title={babData.title}
                   characters={kanaPracticeCharacters}
+                  onRoundComplete={() => {
+                    const kanaBab = Number(selectedBab);
+                    markKanaCompleted(kanaBab);
+                    setKanaCompleted((previous) =>
+                      previous.includes(kanaBab) ? previous : [...previous, kanaBab]
+                    );
+                  }}
                 />
               </div>
             )}

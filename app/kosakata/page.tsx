@@ -207,6 +207,8 @@ const VocabCard = memo(function VocabCard({
         fill
         sizes="(max-width: 768px) 100vw, 33vw"
         unoptimized
+        loading={index < 3 ? "eager" : "lazy"}
+        fetchPriority={index === 0 ? "high" : undefined}
         aria-hidden="true"
         className="fude-akari-photo-card__image absolute inset-0 h-full w-full object-cover opacity-25 transition-all duration-700 group-hover:scale-110 group-hover:opacity-40"
       />

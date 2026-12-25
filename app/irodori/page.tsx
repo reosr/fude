@@ -212,14 +212,6 @@ export default function IrodoriPage() {
         </div>
       </section>
 
-      <div className="rounded-2xl border border-[rgb(var(--fp-gold)/0.2)] bg-[rgb(var(--fp-bg)/0.8)] p-4 md:p-5">
-        <p className="text-xs leading-6 text-[rgb(var(--fp-muted))]">
-          <span className="font-bold text-[rgb(var(--fp-gold-bright))]">Catatan:</span> halaman ini
-          adalah pemilih jalur. Pemula A1 dan Dasar 1 A2 sudah lengkap masing-masing delapan belas pelajaran.
-          Dasar 2 A2 sudah memiliki 18 pelajaran. Pra-Menengah A2/B1
-          memiliki 18 rencana pelajaran, dan seluruh 18 pelajaran sudah tersedia.
-        </p>
-      </div>
     </main>
   );
 }

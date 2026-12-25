@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import {
   CheckCircle2,
   Clock3,
@@ -96,9 +96,12 @@ const EMPTY_STATS: PracticeStats = {
 export default function KanaPractice({
   title,
   characters,
+  onRoundComplete,
 }: {
   title: string;
   characters: KanaPracticeCharacter[];
+  /** Dipanggil sekali setiap satu putaran penuh (semua karakter sudah dijawab) selesai. */
+  onRoundComplete?: () => void;
 }) {
   const [isOpen, setIsOpen] = useState(false);
   const [isRunning, setIsRunning] = useState(false);
@@ -111,6 +114,11 @@ export default function KanaPractice({
   const [feedback, setFeedback] = useState<PracticeFeedback | null>(null);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
   const [stats, setStats] = useState<PracticeStats>(EMPTY_STATS);
+  // Simpan callback di ref supaya identitasnya tidak memicu ulang timer antar-soal.
+  const onRoundCompleteRef = useRef(onRoundComplete);
+  useEffect(() => {
+    onRoundCompleteRef.current = onRoundComplete;
+  });
 
   const closePractice = useCallback(() => {
     setIsOpen(false);
@@ -158,6 +166,7 @@ export default function KanaPractice({
       setCharacterInRound((previous) => previous + 1);
     } else {
       // Start a new shuffled round only after every character has appeared.
+      onRoundCompleteRef.current?.();
       nextRemainingCharacters = shuffleItems(characters);
       if (
         previousCharacter &&

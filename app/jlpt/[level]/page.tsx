@@ -289,7 +289,7 @@ export default function JLPTLevelPage() {
             </div>
 
             <p className="text-xs text-[rgb(var(--fp-muted))] mt-3">
-              Perfect Completed: {perfectCount} / {sets.length}
+              Selesai sempurna: {perfectCount} / {sets.length}
             </p>
           </div>
         )}

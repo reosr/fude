@@ -2227,25 +2227,35 @@ function TranslationText({
   return (
     <span className={`ls-tr-parts${hasActive ? " has" : ""}`}>
       {words.map((word, index) => {
+        const isPunct = /^[?!.,]+$/u.test(word.raw);
+        // Spasi nyata antar kata supaya teks bisa disalin & terbaca pembaca layar
+        // (sebelumnya jarak hanya dari margin CSS → "Sayaadalahpelajar.").
+        const space = index > 0 && !isPunct ? " " : null;
         if (word.group == null) {
-          return <span key={`${index}-${word.raw}`}>{word.raw} </span>;
+          return (
+            <Fragment key={`${index}-${word.raw}`}>
+              {space}
+              <span>{word.raw}</span>
+            </Fragment>
+          );
         }
         const isActive = wordIsActive(word, active);
-        const isPunct = /^[?!.,]+$/u.test(word.raw);
         return (
-          <button
-            key={`${index}-${word.raw}`}
-            type="button"
-            className={`ls-trword${isPunct ? " ls-trword--punct" : ""}${isActive ? " is-active" : ""}`}
-            style={{
-              ["--c" as string]: wordColor(word.token ?? word.group),
-              ["--u" as string]: wordColor(word.group),
-            }}
-            onClick={() => onPick(word)}
-            aria-pressed={isActive}
-          >
-            {word.raw}
-          </button>
+          <Fragment key={`${index}-${word.raw}`}>
+            {space}
+            <button
+              type="button"
+              className={`ls-trword${isPunct ? " ls-trword--punct" : ""}${isActive ? " is-active" : ""}`}
+              style={{
+                ["--c" as string]: wordColor(word.token ?? word.group),
+                ["--u" as string]: wordColor(word.group),
+              }}
+              onClick={() => onPick(word)}
+              aria-pressed={isActive}
+            >
+              {word.raw}
+            </button>
+          </Fragment>
         );
       })}
     </span>

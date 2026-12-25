@@ -582,7 +582,7 @@ function transitivityLabel(verb: VerbData): string {
   if (value === "transitive") return "Transitif";
   if (value === "intransitive") return "Intransitif";
   if (value === "both") return "Keduanya";
-  return "Belum diverifikasi";
+  return "Belum dicek";
 }
 
 function transitivityClass(verb: VerbData): string {
@@ -605,12 +605,16 @@ const VerbCard = memo(function VerbCard({
   cardImage,
   query,
   onSelect,
+  eager = false,
+  highPriority = false,
 }: {
   verb: ConjugatedVerb;
   height: number;
   cardImage: string;
   query: string;
   onSelect: (verb: ConjugatedVerb) => void;
+  eager?: boolean;
+  highPriority?: boolean;
 }) {
   const matchingForm = query ? findMatchingConjugation(v, query) : undefined;
   // Di kartu sempit (HP) nama panjang menutupi badge level, jadi cukup nomor kelompoknya.
@@ -624,7 +628,7 @@ const VerbCard = memo(function VerbCard({
       aria-label={`Lihat konjugasi ${v.kanji} (${v.meaning})`}
       className="fude-akari-photo-card @container relative bg-[#1E1D1B] text-inherit border border-[#33312E] rounded-xl overflow-hidden px-3 sm:px-4 pt-10 pb-5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#C93438]/60 hover:-translate-y-0.5 transition-all min-w-0 group shadow-xl"
     >
-      <Image src={cardImage} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized aria-hidden="true" className="fude-akari-photo-card__image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500" />
+      <Image src={cardImage} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized loading={eager ? "eager" : "lazy"} fetchPriority={highPriority ? "high" : undefined} aria-hidden="true" className="fude-akari-photo-card__image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500" />
       <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/80 to-transparent"></div>
       <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(18,17,16,0.7)_0%,rgba(18,17,16,0.4)_45%,transparent_75%)]"></div>
       <span className="fude-akari-photo-card__label absolute top-3 left-2 @min-[220px]:left-3 z-10 text-[10px] font-bold px-2 py-0.5 rounded-md border border-[#B8860B]/40 bg-[#121110]/70 text-[#E7C46A] backdrop-blur-sm">
@@ -807,7 +811,7 @@ useEffect(() => {
     { id: "transitive", label: "Transitif" },
     { id: "intransitive", label: "Intransitif" },
     { id: "both", label: "Keduanya" },
-    { id: "unreviewed", label: "Belum Diverifikasi" },
+    { id: "unreviewed", label: "Belum dicek" },
   ];
 
   // Indeks pencarian dibuat sekali dari kata dasar dan seluruh bentuk konjugasinya.
@@ -1051,7 +1055,7 @@ return (
         {topSpacerHeight > 0 && (
           <div aria-hidden="true" className="pointer-events-none" style={{ height: topSpacerHeight, gridColumn: "1 / -1" }} />
         )}
-        {visibleVerbs.map((v) => (
+        {visibleVerbs.map((v, index) => (
           <VerbCard
             key={`${v.kanji}-${v.kana}`}
             verb={v}
@@ -1059,6 +1063,8 @@ return (
             cardImage={imageMap[v.kanji] || bgImages[0]}
             query={query}
             onSelect={setSelectedVerb}
+            eager={startRow === 0 && index < virtualRange.columns}
+            highPriority={startRow === 0 && index === 0}
           />
         ))}
         {filteredVerbs.length === 0 && (
@@ -1205,7 +1211,7 @@ return (
                       <JapaneseReading
                         allowIndexFallback
                         kana={selectedVerb.pairedVerb.kana}
-                        translation="Pasangan ini belum tersedia di database konjugasi."
+                        translation="Pasangan kata ini belum tersedia."
                         contentClassName="block text-xl font-mincho leading-relaxed text-[#EAE6DD]"
                         kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
                         romajiClassName="mt-1 text-xs italic text-[#A3A099]"
@@ -1215,7 +1221,7 @@ return (
                       </JapaneseReading>
                     </div>
                   ) : (
-                    <p className="text-sm text-[#A3A099]">Pasangan belum ditambahkan atau belum diverifikasi.</p>
+                    <p className="text-sm text-[#A3A099]">Pasangan kata ini belum tersedia.</p>
                   )}
                 </div>
               )}

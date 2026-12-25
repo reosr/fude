@@ -505,7 +505,7 @@ export default function LatihanKosakataPage() {
 
   if (loading) {
     return (
-      <div className="lvk-page mx-auto max-w-3xl space-y-5 pb-28 md:pb-12">
+      <div className="lvk-page mx-auto max-w-3xl space-y-5 pb-28">
         <BackButton label="Beranda" href="/" />
         <div className="h-48 animate-pulse rounded-[30px] border border-[rgb(var(--fp-gold)/0.2)] bg-[rgb(var(--fp-card)/0.65)]" />
         <div className="h-[420px] animate-pulse rounded-[30px] border border-[rgb(var(--fp-gold)/0.2)] bg-[rgb(var(--fp-card)/0.65)]" />
@@ -515,7 +515,7 @@ export default function LatihanKosakataPage() {
 
   if (vocab.length < 4) {
     return (
-      <div className="lvk-page relative mx-auto flex min-h-[60vh] max-w-3xl items-center justify-center pb-28 md:pb-12">
+      <div className="lvk-page relative mx-auto flex min-h-[60vh] max-w-3xl items-center justify-center pb-28">
         <BackButton label="Beranda" href="/" />
         <div className="lvk-rise relative w-full max-w-md overflow-hidden rounded-[30px] border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card)/0.8)] p-8 text-center shadow-2xl backdrop-blur-2xl">
           <span aria-hidden className="lvk-blob -right-16 -top-16 h-44 w-44 bg-[rgb(var(--fp-accent)/0.25)]" />
@@ -553,7 +553,7 @@ export default function LatihanKosakataPage() {
             : "Jangan menyerah!";
 
     return (
-      <div className="lvk-page relative mx-auto max-w-3xl pb-28 md:pb-12">
+      <div className="lvk-page relative mx-auto max-w-3xl pb-28">
         <BackButton label="Beranda" href="/" />
         <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
           <span className="lvk-blob -left-16 -top-16 h-64 w-64 bg-[rgb(var(--fp-gold)/0.2)]" />
@@ -660,7 +660,7 @@ export default function LatihanKosakataPage() {
   const showReading = current.vocab.kanji && current.vocab.kanji !== current.vocab.kana;
 
   return (
-    <div className="lvk-page relative mx-auto max-w-3xl pb-28 md:pb-12">
+    <div className="lvk-page relative mx-auto max-w-3xl pb-28">
       <BackButton label="Beranda" href="/" />
       <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
         <span className="lvk-blob -left-20 -top-24 h-64 w-64 bg-[rgb(var(--fp-gold)/0.18)]" />

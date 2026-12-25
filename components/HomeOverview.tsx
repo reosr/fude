@@ -32,8 +32,8 @@ interface HomeOverviewProps {
 
 const TOTAL_BAB = 50;
 
-// Tujuan tombol "Lanjut belajar". Ganti bila halaman bab punya rute sendiri,
-// misalnya fungsi yang mengembalikan `/belajar/${bab}`.
+// Tujuan tombol "Lanjut belajar": langsung membuka sesi interaktif bab aktif
+// (/belajar?sesi=<bab>); Peta Belajar tetap jadi fallback kalau sesi tak tersedia.
 const CONTINUE_HREF = "/belajar";
 
 export default function HomeOverview({ babTitles }: HomeOverviewProps) {
@@ -53,7 +53,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const [barInstant, setBarInstant] = useState(false);
   const rankStyle = useRankStyle(levelInfo.level);
   const shownExp = useCountUp(levelInfo.currentExp, barOn);
-  const heroBg = assetUrl("/images/themes/japanese-folklore/Kitsune Shrine Beneath a Dragon Sky.png");
+  const heroBg = assetUrl("/images/themes/japanese-folklore/Kitsune Shrine Beneath a Dragon Sky.webp");
 
   useEffect(() => {
     let outer = 0;
@@ -313,7 +313,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
           </div>
 
           <Link
-            href={CONTINUE_HREF}
+            href={`${CONTINUE_HREF}?sesi=${currentBab}`}
             className="fude-btn fude-home-progress-action group shrink-0 px-6 py-3 text-sm"
           >
             {allDone ? "Buka materi" : "Lanjut belajar"}

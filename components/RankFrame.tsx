@@ -1835,11 +1835,14 @@ function registerPreviewHelper() {
     );
   };
 
-  console.info(
-    "Simulasi rank aktif. Coba: fudeRankPreview(3), (6), (10), (15), (21), (28), (36), (45), (55), (66). " +
-      "fudeRankPreview() untuk reset. Ganti gaya: fudeRankStyle('aura') atau fudeRankStyle('ring'), " +
-      "fudeRankStyle() untuk reset. Ganti sisi: fudeRankSide('dark'), fudeRankSide('cute'), fudeRankSide('cyber'), fudeRankSide('ice'), atau fudeRankSide('light'). Hanya mengubah tampilan, bukan data."
-  );
+  // Petunjuk debug hanya untuk pengembangan; jangan bocor ke console pengguna produksi.
+  if (process.env.NODE_ENV !== "production") {
+    console.info(
+      "Simulasi rank aktif. Coba: fudeRankPreview(3), (6), (10), (15), (21), (28), (36), (45), (55), (66). " +
+        "fudeRankPreview() untuk reset. Ganti gaya: fudeRankStyle('aura') atau fudeRankStyle('ring'), " +
+        "fudeRankStyle() untuk reset. Ganti sisi: fudeRankSide('dark'), fudeRankSide('cute'), fudeRankSide('cyber'), fudeRankSide('ice'), atau fudeRankSide('light'). Hanya mengubah tampilan, bukan data."
+    );
+  }
 }
 
 type RankFrameProps = {

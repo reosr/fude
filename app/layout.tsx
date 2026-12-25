@@ -99,7 +99,7 @@ export default function RootLayout({
               <XpFeedback />
               <TokenFeedback />
 
-              <main className="fude-main-content flex-1 overflow-x-clip pb-20 md:pb-28">
+              <main className="fude-main-content flex-1 overflow-x-clip pb-[calc(6.5rem+env(safe-area-inset-bottom,0px))] md:pb-32">
                 <div className="fude-main-inner max-w-6xl mx-auto px-4 pt-16 pb-4 md:p-8">{children}</div>
               </main>
 
