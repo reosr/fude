@@ -48,3 +48,4 @@ next-env.d.ts
 /audio-generation-state.json
 /audio-generation-state.json.tmp
 /audio-generation-report.json
+/audio-staging-n3/
