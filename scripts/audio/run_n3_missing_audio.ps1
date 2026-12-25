@@ -74,15 +74,21 @@ if ($Limit -gt 0) { $genArgs += @("--limit", "$Limit") }
 if ($MinDurationRatio -gt 0) { $genArgs += @("--min-duration-ratio", "$MinDurationRatio") }
 if ($Execute) { $genArgs += "--execute" }
 
-Write-Host ("2/3 " + ($(if ($Execute) { "Generate audio" } else { "Dry-run" })) + " (output: $staging) ...")
+Write-Host ("2/4 " + ($(if ($Execute) { "Generate audio" } else { "Dry-run" })) + " (output: $staging) ...")
 & $python @genArgs
 if ($LASTEXITCODE -ne 0) { throw "Generator gagal." }
 
+if ($Execute) {
+  Write-Host "3/4 Memendekkan jeda hening yang terlalu panjang..."
+  node scripts/audio/compress_n3_pauses.mjs --dir $staging --sets $Sets --execute
+  if ($LASTEXITCODE -ne 0) { throw "Compress pause gagal." }
+}
+
 if ($Upload) {
   if (-not $Execute) { throw "-Upload butuh -Execute." }
-  Write-Host "3/3 Upload ke Supabase Storage + pasang audioUrl..."
+  Write-Host "4/4 Upload ke Supabase Storage + pasang audioUrl..."
   node scripts/audio/upload_n3_audio.mjs --execute --apply-data --sets $Sets --dir $staging
   if ($LASTEXITCODE -ne 0) { throw "Upload gagal." }
 } else {
-  Write-Host "3/3 Selesai generate. Untuk upload: node scripts/audio/upload_n3_audio.mjs --execute --apply-data --sets $Sets"
+  Write-Host "4/4 Selesai generate. Untuk upload: node scripts/audio/upload_n3_audio.mjs --execute --apply-data --sets $Sets"
 }
