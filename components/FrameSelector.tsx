@@ -58,6 +58,8 @@ import type { Rarity } from "@/lib/gacha-rewards";
 const PREVIEW_SIZE = 88;
 // Kartu dipasang beberapa per gelombang (saat idle) supaya dialog terbuka tanpa satu longtask besar.
 const GRID_BATCH = 2;
+// Saat pindah tab setelah dialog siap, batch pertama lebih banyak agar grid langsung terlihat penuh.
+const GRID_BATCH_READY = 6;
 
 const getGachaXpSnapshot = () => getGachaXp();
 const getServerGachaXp = () => 0;
@@ -196,6 +198,8 @@ type FrameGridProps = {
   side: RankSide;
   viewSide: RankSide;
   equipped: number;
+  /** true setelah buka pertama selesai: pindah tab langsung menampilkan semua kartu. */
+  ready: boolean;
   photoSrc: string | null;
   photoPositionX?: number;
   photoPositionY?: number;
@@ -210,6 +214,7 @@ function FrameGrid({
   side,
   viewSide,
   equipped,
+  ready,
   photoSrc,
   photoPositionX,
   photoPositionY,
@@ -220,7 +225,8 @@ function FrameGrid({
     key: viewSide,
     limit: GRID_BATCH,
   });
-  const cardLimit = gridState.key === viewSide ? gridState.limit : GRID_BATCH;
+  const fallbackLimit = ready ? Math.min(items.length, GRID_BATCH_READY) : GRID_BATCH;
+  const cardLimit = gridState.key === viewSide ? gridState.limit : fallbackLimit;
   const shownCount = Math.min(cardLimit, items.length);
 
   useEffect(() => {
@@ -235,8 +241,9 @@ function FrameGrid({
     const grow = () => {
       if (cancelled) return;
       setGridState((prev) => {
-        const base = prev.key === viewSide ? prev.limit : GRID_BATCH;
-        return { key: viewSide, limit: Math.min(items.length, base + GRID_BATCH) };
+        const base = prev.key === viewSide ? prev.limit : fallbackLimit;
+        const step = ready ? GRID_BATCH_READY : GRID_BATCH;
+        return { key: viewSide, limit: Math.min(items.length, base + step) };
       });
     };
     if (typeof idleWindow.requestIdleCallback === "function") {
@@ -251,7 +258,7 @@ function FrameGrid({
       }
       if (timer) window.clearTimeout(timer);
     };
-  }, [viewSide, cardLimit, items.length]);
+  }, [viewSide, cardLimit, items.length, fallbackLimit, ready]);
 
   return (
     <div className="fsx-grid">
@@ -302,8 +309,8 @@ export default function FrameSelector({ level }: { level: number }) {
 
   // Pratinjau live (WebGL) baru dipasang setelah dialog sempat tampil & idle,
   // supaya pembukaan pertama tidak menanggung kompilasi shader + mount bingkai berat.
-  const [stageReadySide, setStageReadySide] = useState<RankSide | null>(null);
-  const stageReady = stageReadySide === viewSide;
+  // Hanya untuk pembukaan pertama; setelah siap, pindah tab langsung memakai bingkai live.
+  const [stageReady, setStageReady] = useState(false);
   useEffect(() => {
     let cancelled = false;
     const idleWindow = window as Window & {
@@ -315,7 +322,7 @@ export default function FrameSelector({ level }: { level: number }) {
     const show = () => {
       if (cancelled) return;
       cancelled = true;
-      setStageReadySide(viewSide);
+      setStageReady(true);
     };
     const queueIdle = () => {
       if (cancelled) return;
@@ -334,7 +341,7 @@ export default function FrameSelector({ level }: { level: number }) {
       }
       if (timer) window.clearTimeout(timer);
     };
-  }, [viewSide]);
+  }, []);
 
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
@@ -686,6 +693,7 @@ export default function FrameSelector({ level }: { level: number }) {
         side={side}
         viewSide={viewSide}
         equipped={equipped}
+        ready={stageReady}
         photoSrc={photoSrc}
         photoPositionX={profile.photoPositionX}
         photoPositionY={profile.photoPositionY}
