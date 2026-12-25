@@ -4,6 +4,8 @@ import Link from "next/link";
 import { BookOpen, CheckCircle2, Lock } from "lucide-react";
 import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progress";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { useGuestLoginRequired } from "@/components/useGuestLoginRequired";
+import IrodoriLoginBanner from "@/components/IrodoriLoginBanner";
 import "../../profil/fude-profile-themes.css";
 
 const lessons = Array.from({ length: 18 }, (_, index) => index + 1);
@@ -11,11 +13,15 @@ const lessons = Array.from({ length: 18 }, (_, index) => index + 1);
 export default function IrodoriStarterPage() {
   const progress = useIrodoriProgress();
   const { isAdmin } = useAdminAccess();
+  const guestLoginRequired = useGuestLoginRequired();
+  const loginRequiredForNext = guestLoginRequired === true &&
+    isIrodoriLessonUnlocked("starter", 2, progress.completedLessons);
   const completedCount = progress.completedLessons.filter((id) =>
     id.startsWith("starter-")
   ).length;
   const availableCount = lessons.filter((lesson) =>
-    isAdmin || isIrodoriLessonUnlocked("starter", lesson, progress.completedLessons)
+    !(guestLoginRequired === true && lesson >= 2) &&
+    (isAdmin || isIrodoriLessonUnlocked("starter", lesson, progress.completedLessons))
   ).length;
 
   return (
@@ -70,11 +76,14 @@ export default function IrodoriStarterPage() {
           </h2>
         </div>
 
+        <IrodoriLoginBanner show={loginRequiredForNext} />
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {lessons.map((lesson) => {
-            const isAvailable = isAdmin || isIrodoriLessonUnlocked("starter", lesson, progress.completedLessons);
+            const unlockedByProgress = isIrodoriLessonUnlocked("starter", lesson, progress.completedLessons);
+            const loginBlocked = guestLoginRequired === true && lesson >= 2;
+            const isAvailable = !loginBlocked && (isAdmin || unlockedByProgress);
             const lessonId = `starter-${String(lesson).padStart(2, "0")}`;
-            const isCompleted = progress.completedLessons.includes(lessonId);
+            const isCompleted = !loginBlocked && progress.completedLessons.includes(lessonId);
             const lessonTitle =
               lesson === 1
                 ? "Selamat pagi!"
@@ -163,7 +172,13 @@ export default function IrodoriStarterPage() {
                   {isAvailable ? lessonTitle : `Pelajaran ${lesson}`}
                 </h3>
                 <p className="mt-1 text-xs leading-5 text-[rgb(var(--fp-muted))]">
-                  {isAvailable ? lessonDescription : "Selesaikan pelajaran sebelumnya untuk membuka materi ini."}
+                  {isAvailable
+                    ? lessonDescription
+                    : loginBlocked
+                      ? unlockedByProgress
+                        ? "Login dengan Google untuk membuka pelajaran ini."
+                        : "Login dan selesaikan pelajaran sebelumnya untuk membuka materi ini."
+                      : "Selesaikan pelajaran sebelumnya untuk membuka materi ini."}
                 </p>
                 <div className="mt-5 flex items-center justify-between gap-2">
                   <span

@@ -4,6 +4,8 @@ import Link from "next/link";
 import { BookOpen, CheckCircle2, Lock } from "lucide-react";
 import { isIrodoriLessonUnlocked, useIrodoriProgress } from "@/lib/irodori-progress";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { useGuestLoginRequired } from "@/components/useGuestLoginRequired";
+import IrodoriLoginBanner from "@/components/IrodoriLoginBanner";
 import "../../profil/fude-profile-themes.css";
 
 const implementedLessons = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
@@ -31,9 +33,13 @@ const lessons = [
 export default function IrodoriPreIntermediatePage() {
   const progress = useIrodoriProgress();
   const { isAdmin } = useAdminAccess();
+  const guestLoginRequired = useGuestLoginRequired();
+  const loginRequiredForNext = guestLoginRequired === true &&
+    isIrodoriLessonUnlocked("pre-intermediate", 2, progress.completedLessons);
   const completedCount = progress.completedLessons.filter((id) => id.startsWith("preintermediate-")).length;
   const availableCount = lessons.filter((lesson) =>
-    isAdmin || isIrodoriLessonUnlocked("pre-intermediate", lesson.number, progress.completedLessons)
+    !(guestLoginRequired === true && lesson.number >= 2) &&
+    (isAdmin || isIrodoriLessonUnlocked("pre-intermediate", lesson.number, progress.completedLessons))
   ).length;
   const topics = [...new Set(lessons.map((lesson) => lesson.topic))];
 
@@ -57,6 +63,7 @@ export default function IrodoriPreIntermediatePage() {
       </header>
       <section className="space-y-4">
         <div><p className="text-[9px] font-black tracking-[0.22em] text-[rgb(var(--fp-gold-pale))]">MATERI PRA-MENENGAH A2/B1</p><h2 className="mt-1 text-xl font-black text-[rgb(var(--fp-gold-pale))]">Daftar pelajaran</h2><p className="mt-1 text-xs leading-6 text-[rgb(var(--fp-muted))]">Sembilan topik dengan 18 pelajaran. Pelajaran dibuka bertahap sesuai progresmu; selesaikan satu pelajaran untuk membuka pelajaran berikutnya.</p></div>
+        <IrodoriLoginBanner show={loginRequiredForNext} />
         <div className="space-y-5">
           {topics.map((topic) => (
             <section key={topic} className="space-y-3">
@@ -65,8 +72,10 @@ export default function IrodoriPreIntermediatePage() {
                 {lessons.filter((lesson) => lesson.topic === topic).map((lesson) => {
                   const lessonId = "preintermediate-" + String(lesson.number).padStart(2, "0");
                   const isImplemented = implementedLessons.includes(lesson.number);
-                  const isCompleted = progress.completedLessons.includes(lessonId);
-                  const isAvailable = isImplemented && (isAdmin || isIrodoriLessonUnlocked("pre-intermediate", lesson.number, progress.completedLessons));
+                  const unlockedByProgress = isIrodoriLessonUnlocked("pre-intermediate", lesson.number, progress.completedLessons);
+                  const loginBlocked = guestLoginRequired === true && lesson.number >= 2;
+                  const isCompleted = !loginBlocked && progress.completedLessons.includes(lessonId);
+                  const isAvailable = isImplemented && !loginBlocked && (isAdmin || unlockedByProgress);
                   const card = (
                     <div className={"relative isolate h-full overflow-hidden rounded-2xl border p-4 shadow-lg shadow-black/10 transition-all " + (isAvailable ? "border-[rgb(var(--fp-gold-soft)/0.35)] bg-gradient-to-br from-[rgb(var(--fp-card-raised)/0.6)] to-[rgb(var(--fp-bg))] group-hover:-translate-y-0.5 group-hover:border-[rgb(var(--fp-gold-pale)/0.55)]" : "border-white/[0.07] bg-[rgb(var(--fp-bg)/0.8)] opacity-75")}>
                       <div className="flex items-center justify-between gap-3"><span className="text-[9px] font-black tracking-[0.2em] text-[rgb(var(--fp-gold-pale))]">PELAJARAN {String(lesson.number).padStart(2, "0")}</span><span className={"inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[9px] font-bold " + (isCompleted ? "border-emerald-500/25 bg-emerald-500/10 text-emerald-300" : isAvailable ? "border-[rgb(var(--fp-gold-pale)/0.25)] bg-[rgb(var(--fp-gold-soft)/0.15)] text-[rgb(var(--fp-gold-pale))]" : "border-white/10 bg-white/[0.04] text-[rgb(var(--fp-muted))]")}>{isCompleted ? <CheckCircle2 size={11} /> : isAvailable ? <BookOpen size={11} /> : <Lock size={11} />}{isCompleted ? "Selesai" : isAvailable ? "Bisa dipelajari" : "Terkunci"}</span></div>

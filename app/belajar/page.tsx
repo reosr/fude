@@ -806,7 +806,9 @@ const playAudio = () => {
                 </p>
               </div>
             </div>
-            <GoogleAuthButton variant="inline" inlineLabel="Masuk dengan Google" />
+            <div className="w-full shrink-0 sm:w-auto">
+              <GoogleAuthButton variant="inline" inlineLabel="Masuk dengan Google" />
+            </div>
           </div>
         )}
         <div className="bmap-babs">
