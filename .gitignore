@@ -49,4 +49,5 @@ next-env.d.ts
 /audio-generation-state.json.tmp
 /audio-generation-report.json
 /audio-staging-n3/
+/audio-staging-n4n5/
 audio-recompress-cache/

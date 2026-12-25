@@ -24,6 +24,14 @@ const DEFAULTS = {
   ffprobe: "ffprobe",
 };
 
+// Direktori relatif (di dalam staging root) per level.
+function levelRelDir(level) {
+  const normalized = String(level || "n3").toLowerCase();
+  if (normalized === "n3") return ["audio", "jlpt", "n3"];
+  if (normalized === "n4" || normalized === "n5") return ["audio", "jlpt-rebuild", normalized];
+  throw new Error(`Level tidak didukung: ${level}`);
+}
+
 function run(cmd, cmdArgs) {
   const res = spawnSync(cmd, cmdArgs, { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
   if (res.error) throw res.error;
@@ -150,6 +158,7 @@ function parseCliArgs(argv) {
   const args = {
     dir: "audio-staging-n3",
     sets: "n3-set-2,n3-set-3,n3-set-4,n3-set-5",
+    level: "n3",
     execute: false,
     minPause: DEFAULTS.minPause,
     maxPause: DEFAULTS.maxPause,
@@ -162,13 +171,14 @@ function parseCliArgs(argv) {
     if (a === "--execute") args.execute = true;
     else if (a === "--dir") args.dir = argv[++i];
     else if (a === "--sets") args.sets = argv[++i];
+    else if (a === "--level") args.level = argv[++i];
     else if (a === "--min-pause") args.minPause = Number(argv[++i]);
     else if (a === "--max-pause") args.maxPause = Number(argv[++i]);
     else if (a === "--noise") args.noise = argv[++i];
     else if (a === "--ffmpeg") args.ffmpeg = argv[++i];
     else if (a === "--ffprobe") args.ffprobe = argv[++i];
     else if (a === "--help" || a === "-h") {
-      console.log("Usage: node scripts/audio/compress_n3_pauses.mjs [--dir audio-staging-n3] [--sets n3-set-2,n3-set-3] [--min-pause 0.6] [--max-pause 0.5] [--noise -45dB] [--execute]");
+      console.log("Usage: node scripts/audio/compress_n3_pauses.mjs [--dir audio-staging-n3] [--sets n3-set-2,n3-set-3] [--level n3|n4|n5] [--min-pause 0.6] [--max-pause 0.5] [--noise -45dB] [--execute]");
       process.exit(0);
     } else throw new Error(`Unknown argument: ${a}`);
   }
@@ -193,9 +203,10 @@ function runCli() {
 
   let total = 0;
   let changed = 0;
+  const relDir = levelRelDir(args.level);
   for (const setId of SETS) {
-    const prefix = setId.replace(/^n3-/, "").replace(/-/g, "") + "-q";
-    const dir = path.join(DIR, "audio", "jlpt", "n3");
+    const prefix = setId.replace(/^n[345]-/, "").replace(/-/g, "") + "-q";
+    const dir = path.join(DIR, ...relDir);
     if (!fs.existsSync(dir)) {
       console.error(`Directory not found: ${dir}`);
       process.exitCode = 1;

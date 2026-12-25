@@ -58,23 +58,27 @@ async function main() {
   const stagingRoot = path.isAbsolute(args.dir) ? args.dir : path.join(root, args.dir);
   const filesToUpload = [];
   for (const setId of args.sets) {
-    const m = /^n3-set-(\d+)$/.exec(setId);
+    const m = /^n([345])-set-(\d+)$/.exec(setId);
     if (!m) throw new Error(`Unsupported set id: ${setId}`);
-    const setNum = m[1];
+    const rel = expectedFiles(setId, m[1], m[2]);
     const found = [];
-    for (let n = 1; n <= 28; n++) {
-      const rel = `audio/jlpt/n3/set${setNum}-q${String(n).padStart(2, "0")}.mp3`;
-      const local = path.join(stagingRoot, rel);
-      if (fs.existsSync(local)) found.push({ setId, n, rel, local });
+    for (let n = 1; n <= rel.total; n++) {
+      const relPath = rel.path(n);
+      const local = path.join(stagingRoot, relPath);
+      if (fs.existsSync(local)) found.push({ setId, n, rel: relPath, local });
     }
-    if (found.length !== 28 && !args.allowPartial) {
-      throw new Error(`${setId}: only ${found.length}/28 files in ${path.relative(root, stagingRoot)} (use --allow-partial to upload what exists)`);
+    if (found.length !== rel.total && !args.allowPartial) {
+      throw new Error(`${setId}: only ${found.length}/${rel.total} files in ${path.relative(root, stagingRoot)} (use --allow-partial to upload what exists)`);
     }
     filesToUpload.push(...found);
   }
   if (filesToUpload.length === 0) throw new Error("No MP3 files found to upload.");
 
-  console.log(`${args.execute ? "UPLOAD" : "DRY RUN"}: ${filesToUpload.length} files -> ${BUCKET}/audio/jlpt/n3/`);
+  const levelsLabel = [...new Set(args.sets.map((setId) => {
+    const m = /^n([345])-set-(\d+)$/.exec(setId);
+    return m ? `audio/jlpt${m[1] === "3" ? "" : "-rebuild"}/n${m[1]}/` : "?";
+  }))].join(", ");
+  console.log(`${args.execute ? "UPLOAD" : "DRY RUN"}: ${filesToUpload.length} files -> ${BUCKET}/${levelsLabel}`);
   if (!args.execute) {
     console.log("First:", filesToUpload[0].rel);
     console.log("Last :", filesToUpload[filesToUpload.length - 1].rel);
@@ -119,14 +123,16 @@ async function main() {
   if (args.applyData) {
     const jlptPath = path.join(root, "data/jlpt.json");
     const jlpt = JSON.parse(fs.readFileSync(jlptPath, "utf8"));
-    const n3 = jlpt.find((l) => String(l.level).toUpperCase() === "N3");
     let changed = 0;
     for (const setId of args.sets) {
-      const set = n3.sets.find((s) => s.id === setId);
+      const m = /^n([345])-set-(\d+)$/.exec(setId);
+      if (!m) throw new Error(`Unsupported set id: ${setId}`);
+      const levelData = jlpt.find((l) => String(l.level).toUpperCase() === `N${m[1]}`);
+      const set = levelData && levelData.sets.find((s) => s.id === setId);
       if (!set) throw new Error(`Set not found in data/jlpt.json: ${setId}`);
-      const setNum = setId.split("-set-")[1];
+      const rel = expectedFiles(setId, m[1], m[2]);
       set.sections.listening.forEach((q, index) => {
-        const url = `/audio/jlpt/n3/set${setNum}-q${String(index + 1).padStart(2, "0")}.mp3`;
+        const url = "/" + rel.path(index + 1);
         if (q.audioUrl !== url) {
           q.audioUrl = url;
           changed++;
@@ -137,6 +143,17 @@ async function main() {
     console.log(`Updated audioUrl on ${changed} listening items in data/jlpt.json`);
     execSync("node scripts/split-jlpt-data.mjs", { cwd: root, stdio: "inherit" });
   }
+}
+
+// N3 menyimpan audio di audio/jlpt/n3, N4/N5 di audio/jlpt-rebuild/<level>.
+function expectedFiles(setId, levelDigit, setNum) {
+  const level = `n${levelDigit}`;
+  const total = level === "n5" ? 24 : 28;
+  const base = level === "n3" ? "audio/jlpt/n3" : `audio/jlpt-rebuild/${level}`;
+  return {
+    total,
+    path: (n) => `${base}/set${setNum}-q${String(n).padStart(2, "0")}.mp3`,
+  };
 }
 
 main().catch((err) => {
