@@ -501,11 +501,11 @@
         "question": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らない（　）、<ruby>帰<rt>かえ</rt></ruby>りましょう。",
         "options": [
           "ままに",
+          "あいだ",
           "うちに",
-          "ばかりに",
-          "あいだ"
+          "ばかりに"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "～ないうちに: sebelum sesuatu terjadi.",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -514,12 +514,12 @@
       {
         "question": "この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>経験<rt>けいけん</rt></ruby>がある<ruby>人<rt>ひと</rt></ruby>（　）できない。",
         "options": [
-          "でさえ",
           "にまで",
+          "にしか",
           "こそ",
-          "にしか"
+          "でさえ"
         ],
-        "answer": 3,
+        "answer": 1,
         "explanation": "～にしか～ない: hanya bisa oleh.",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -528,12 +528,12 @@
       {
         "question": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>毎日<rt>まいにち</rt></ruby><ruby>一駅<rt>ひとえき</rt></ruby><ruby>歩<rt>ある</rt></ruby>く（　）。",
         "options": [
-          "ことになっている",
-          "ことがある",
+          "ようになっている",
           "ようにしている",
-          "ようになっている"
+          "ことになっている",
+          "ことがある"
         ],
-        "answer": 2,
+        "answer": 1,
         "explanation": "～ようにしている: kebiasaan yang diusahakan.",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -542,12 +542,12 @@
       {
         "question": "<ruby>説明書<rt>せつめいしょ</rt></ruby>をよく<ruby>読<rt>よ</rt></ruby>んだ（　）、<ruby>使<rt>つか</rt></ruby>ってください。",
         "options": [
-          "<ruby>上<rt>うえ</rt></ruby>で",
-          "とたん",
           "うちに",
+          "とたん",
+          "<ruby>上<rt>うえ</rt></ruby>で",
           "ものの"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "～た上で: setelah melakukan sesuatu, baru.",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -556,12 +556,12 @@
       {
         "question": "ドアを<ruby>開<rt>あ</rt></ruby>けた（　）、<ruby>猫<rt>ねこ</rt></ruby>が<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。",
         "options": [
-          "とたん",
-          "ついでに",
           "<ruby>上<rt>うえ</rt></ruby>で",
+          "ついでに",
+          "とたん",
           "<ruby>最中<rt>さいちゅう</rt></ruby>に"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "～たとたん: begitu, langsung.",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -570,9 +570,9 @@
       {
         "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>に<ruby>十年<rt>じゅうねん</rt></ruby>も<ruby>住<rt>す</rt></ruby>んでいた（　）、<ruby>日本語<rt>にほんご</rt></ruby>がとても<ruby>自然<rt>しぜん</rt></ruby>だ。",
         "options": [
+          "くせに",
           "としても",
           "わりに",
-          "くせに",
           "だけあって"
         ],
         "answer": 3,
@@ -584,12 +584,12 @@
       {
         "question": "<ruby>熱<rt>ねつ</rt></ruby>があるが、<ruby>今日<rt>きょう</rt></ruby>は<ruby>大事<rt>だいじ</rt></ruby>な<ruby>会議<rt>かいぎ</rt></ruby>なので<ruby>休<rt>やす</rt></ruby>む（　）。",
         "options": [
-          "ほかない",
-          "にすぎない",
           "わけにはいかない",
-          "わけがない"
+          "わけがない",
+          "ほかない",
+          "にすぎない"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation": "～わけにはいかない: keadaan tidak mengizinkan.",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -598,12 +598,12 @@
       {
         "question": "スマートフォンの（　）、いつでもどこでも<ruby>調<rt>しら</rt></ruby>べられるようになった。",
         "options": [
-          "くせに",
           "おかげで",
-          "かわりに",
-          "せいで"
+          "せいで",
+          "くせに",
+          "かわりに"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "～のおかげで: berkat (hasil baik).",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -613,8 +613,8 @@
         "question": "いつも<ruby>早<rt>はや</rt></ruby>い<ruby>田中<rt>たなか</rt></ruby>さんがまだ<ruby>来<rt>こ</rt></ruby>ないなんて、<ruby>何<rt>なに</rt></ruby>かあった（　）。",
         "options": [
           "ことはない",
-          "ものではない",
           "わけがない",
+          "ものではない",
           "に<ruby>違<rt>ちが</rt></ruby>いない"
         ],
         "answer": 3,
@@ -626,12 +626,12 @@
       {
         "question": "<ruby>先生<rt>せんせい</rt></ruby>がお<ruby>描<rt>か</rt></ruby>きになった<ruby>絵<rt>え</rt></ruby>を<ruby>昨日<rt>きのう</rt></ruby>（　）。",
         "options": [
-          "<ruby>拝見<rt>はいけん</rt></ruby>しました",
-          "お<ruby>目<rt>め</rt></ruby>にかけました",
+          "ご<ruby>覧<rt>らん</rt></ruby>になりました",
           "お<ruby>見<rt>み</rt></ruby>えになりました",
-          "ご<ruby>覧<rt>らん</rt></ruby>になりました"
+          "お<ruby>目<rt>め</rt></ruby>にかけました",
+          "<ruby>拝見<rt>はいけん</rt></ruby>しました"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation": "拝見する adalah bentuk merendah dari 見る.",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -640,12 +640,12 @@
       {
         "question": "<ruby>熱<rt>ねつ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した<ruby>母<rt>はは</rt></ruby>の（　）、<ruby>私<rt>わたし</rt></ruby>が<ruby>夕食<rt>ゆうしょく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>った。",
         "options": [
-          "たびに",
-          "ついでに",
           "<ruby>代<rt>か</rt></ruby>わりに",
+          "ついでに",
+          "たびに",
           "ほどに"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation": "～の代わりに: menggantikan.",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -654,12 +654,12 @@
       {
         "question": "この<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見<rt>み</rt></ruby>る（　）、<ruby>学生時代<rt>がくせいじだい</rt></ruby>を<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>す。",
         "options": [
-          "とおりに",
-          "たびに",
           "ついでに",
-          "<ruby>最中<rt>さいちゅう</rt></ruby>に"
+          "<ruby>最中<rt>さいちゅう</rt></ruby>に",
+          "とおりに",
+          "たびに"
         ],
-        "answer": 1,
+        "answer": 3,
         "explanation": "～たびに: setiap kali.",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -669,11 +669,11 @@
         "question": "<ruby>発音<rt>はつおん</rt></ruby>は<ruby>練習<rt>れんしゅう</rt></ruby>すれば（　）<ruby>上手<rt>じょうず</rt></ruby>になる。",
         "options": [
           "したほど",
-          "するだけ",
           "するまで",
-          "するほど"
+          "するほど",
+          "するだけ"
         ],
-        "answer": 3,
+        "answer": 2,
         "explanation": "～ば～ほど: makin ... makin.",
         "itemType": "sentential-grammar-1",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
@@ -682,9 +682,9 @@
       {
         "question": "<ruby>帰<rt>かえ</rt></ruby>り<ruby>道<rt>みち</rt></ruby>で、＿＿　＿＿　＿★＿　＿＿しまった。",
         "options": [
+          "<ruby>母<rt>はは</rt></ruby>に",
           "<ruby>頼<rt>たの</rt></ruby>まれていた",
           "すっかり<ruby>忘<rt>わす</rt></ruby>れて",
-          "<ruby>母<rt>はは</rt></ruby>に",
           "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>を"
         ],
         "answer": 3,
@@ -694,22 +694,45 @@
         "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
         "type": "sentence-composition",
         "correctOrder": [
-          3,
           1,
+          2,
           4,
-          2
-        ]
+          3
+        ],
+        "starPosition": 3
       },
       {
         "question": "この<ruby>町<rt>まち</rt></ruby>は＿＿　＿＿　＿★＿　＿＿<ruby>知<rt>し</rt></ruby>られている。",
         "options": [
+          "<ruby>温泉<rt>おんせん</rt></ruby>が",
           "ある",
-          "<ruby>古<rt>ふる</rt></ruby>い",
           "ことで",
-          "<ruby>温泉<rt>おんせん</rt></ruby>が"
+          "<ruby>古<rt>ふる</rt></ruby>い"
+        ],
+        "answer": 1,
+        "explanation": "Urutan: この<ruby>町<rt>まち</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>い<ruby>温泉<rt>おんせん</rt></ruby>があることで<ruby>知<rt>し</rt></ruby>られている。",
+        "itemType": "sentential-grammar-2",
+        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+        "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+        "type": "sentence-composition",
+        "correctOrder": [
+          4,
+          1,
+          2,
+          3
+        ],
+        "starPosition": 3
+      },
+      {
+        "question": "<ruby>彼<rt>かれ</rt></ruby>は、＿＿　＿＿　＿★＿　＿＿<ruby>休<rt>やす</rt></ruby>まない。",
+        "options": [
+          "<ruby>朝<rt>あさ</rt></ruby>の",
+          "どんなに",
+          "<ruby>散歩<rt>さんぽ</rt></ruby>だけは",
+          "<ruby>忙<rt>いそが</rt></ruby>しくても"
         ],
         "answer": 0,
-        "explanation": "Urutan: この<ruby>町<rt>まち</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>い<ruby>温泉<rt>おんせん</rt></ruby>があることで<ruby>知<rt>し</rt></ruby>られている。",
+        "explanation": "Urutan: <ruby>彼<rt>かれ</rt></ruby>は、どんなに<ruby>忙<rt>いそが</rt></ruby>しくても<ruby>朝<rt>あさ</rt></ruby>の<ruby>散歩<rt>さんぽ</rt></ruby>だけは<ruby>休<rt>やす</rt></ruby>まない。",
         "itemType": "sentential-grammar-2",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
         "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
@@ -719,78 +742,60 @@
           4,
           1,
           3
-        ]
-      },
-      {
-        "question": "<ruby>彼<rt>かれ</rt></ruby>は、＿＿　＿＿　＿★＿　＿＿<ruby>休<rt>やす</rt></ruby>まない。",
-        "options": [
-          "どんなに",
-          "<ruby>忙<rt>いそが</rt></ruby>しくても",
-          "<ruby>朝<rt>あさ</rt></ruby>の",
-          "<ruby>散歩<rt>さんぽ</rt></ruby>だけは"
         ],
-        "answer": 2,
-        "explanation": "Urutan: <ruby>彼<rt>かれ</rt></ruby>は、どんなに<ruby>忙<rt>いそが</rt></ruby>しくても<ruby>朝<rt>あさ</rt></ruby>の<ruby>散歩<rt>さんぽ</rt></ruby>だけは<ruby>休<rt>やす</rt></ruby>まない。",
-        "itemType": "sentential-grammar-2",
-        "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
-        "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
-        "type": "sentence-composition",
-        "correctOrder": [
-          1,
-          2,
-          3,
-          4
-        ]
+        "starPosition": 3
       },
       {
         "question": "<ruby>留学<rt>りゅうがく</rt></ruby>する＿＿　＿＿　＿★＿　＿＿<ruby>決<rt>き</rt></ruby>めます。",
         "options": [
-          "かどうかは",
-          "から",
+          "よく<ruby>相談<rt>そうだん</rt></ruby>して",
           "<ruby>両親<rt>りょうしん</rt></ruby>と",
-          "よく<ruby>相談<rt>そうだん</rt></ruby>して"
+          "から",
+          "かどうかは"
         ],
-        "answer": 3,
+        "answer": 0,
         "explanation": "Urutan: <ruby>留学<rt>りゅうがく</rt></ruby>するかどうかは<ruby>両親<rt>りょうしん</rt></ruby>とよく<ruby>相談<rt>そうだん</rt></ruby>してから<ruby>決<rt>き</rt></ruby>めます。",
         "itemType": "sentential-grammar-2",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
         "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
         "type": "sentence-composition",
         "correctOrder": [
-          1,
-          3,
           4,
-          2
-        ]
+          2,
+          1,
+          3
+        ],
+        "starPosition": 3
       },
       {
         "question": "この<ruby>料理<rt>りょうり</rt></ruby>は、＿＿　＿＿　＿★＿　＿＿おいしい。",
         "options": [
-          "みると",
-          "<ruby>見<rt>み</rt></ruby>た<ruby>目<rt>め</rt></ruby>は",
           "よくないが",
-          "<ruby>食<rt>た</rt></ruby>べて"
+          "<ruby>食<rt>た</rt></ruby>べて",
+          "<ruby>見<rt>み</rt></ruby>た<ruby>目<rt>め</rt></ruby>は",
+          "みると"
         ],
-        "answer": 3,
+        "answer": 1,
         "explanation": "Urutan: この<ruby>料理<rt>りょうり</rt></ruby>は、<ruby>見<rt>み</rt></ruby>た<ruby>目<rt>め</rt></ruby>はよくないが<ruby>食<rt>た</rt></ruby>べてみるとおいしい。",
         "itemType": "sentential-grammar-2",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
         "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
         "type": "sentence-composition",
         "correctOrder": [
-          2,
           3,
-          4,
-          1
-        ]
+          1,
+          2,
+          4
+        ],
+        "starPosition": 3
       },
       {
         "question": "（1）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
         "options": [
           "ほど",
           "から",
-          "のに",
-          "まで"
+          "まで",
+          "のに"
         ],
         "answer": 1,
         "explanation": "～からです: menyatakan alasan.",
@@ -802,12 +807,12 @@
       {
         "question": "（2）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
         "options": [
-          "わけがありません",
           "ところでした",
-          "ことにしました",
-          "ままでした"
+          "ままでした",
+          "わけがありません",
+          "ことにしました"
         ],
-        "answer": 2,
+        "answer": 3,
         "explanation": "～ことにする: memutuskan.",
         "itemType": "text-grammar",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
@@ -817,12 +822,12 @@
       {
         "question": "（3）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
         "options": [
-          "うちに",
-          "とおりに",
           "たびに",
+          "とおりに",
+          "うちに",
           "<ruby>最中<rt>さいちゅう</rt></ruby>に"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "～うちに: selama terus dilakukan, muncul perubahan.",
         "itemType": "text-grammar",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
@@ -833,11 +838,11 @@
         "question": "（4）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
         "options": [
           "それとも",
-          "ところが",
+          "それに",
           "しかし",
-          "それに"
+          "ところが"
         ],
-        "answer": 3,
+        "answer": 1,
         "explanation": "それに menambahkan hasil positif lain.",
         "itemType": "text-grammar",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
@@ -848,11 +853,11 @@
         "question": "（5）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
         "options": [
           "ところだった",
-          "こともある",
           "はずがない",
+          "こともある",
           "わけではない"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "～こともある: ada kalanya.",
         "itemType": "text-grammar",
         "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
@@ -1058,17 +1063,16 @@
       {
         "question": "会社で女の人と男の人が話しています。男の人はこのあとまず何をしなければなりませんか。",
         "options": [
-          "案内の資料を英語に直す",
-          "見学者に渡す記念品を注文する",
           "工場に時間の変更ができるか問い合わせる",
-          "バスの会社に連絡する"
+          "バスの会社に連絡する",
+          "案内の資料を英語に直す",
+          "見学者に渡す記念品を注文する"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation": "Kedatangan tamu mundur, jadi harus dipastikan dulu apakah pabrik masih bisa menerima di jam baru. Bus baru bisa diubah setelah itu.",
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q01.mp3",
         "dialogue": [
           {
             "speaker": "女",
@@ -1117,7 +1121,6 @@
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q02.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1152,17 +1155,16 @@
       {
         "question": "美容院で店長と女の店員が話しています。女の店員はこのあとまず何をしますか。",
         "options": [
-          "新しい店員に仕事を教える",
           "予約の客に時間をずらせないか聞く",
           "タオルを洗濯する",
-          "足りない薬を買いに行く"
+          "足りない薬を買いに行く",
+          "新しい店員に仕事を教える"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Jadwal dua tamu bertabrakan, jadi salah satunya harus ditelepon sebelum berangkat. Cucian handuk diambil alih manajer.",
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q03.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1197,17 +1199,16 @@
       {
         "question": "電話で母親と息子が話しています。息子はこのあとまず何をしますか。",
         "options": [
-          "冷蔵庫の肉を冷凍する",
+          "米を買いに行く",
           "風呂を掃除する",
-          "宅配の荷物を受け取る手続きをする",
-          "米を買いに行く"
+          "冷蔵庫の肉を冷凍する",
+          "宅配の荷物を受け取る手続きをする"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "Daging tidak akan tahan sampai besok dan ibunya minta langsung dibekukan. Beras dibeli ibu, mandi bisa nanti.",
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q04.mp3",
         "dialogue": [
           {
             "speaker": "女",
@@ -1244,15 +1245,14 @@
         "options": [
           "申請書に記入する",
           "手数料を払う",
-          "写真を撮りに行く",
-          "受付の番号の紙を取る"
+          "受付の番号の紙を取る",
+          "写真を撮りに行く"
         ],
-        "answer": 2,
+        "answer": 3,
         "explanation": "Fotonya sudah terlalu lama dan mesin foto tutup pukul setengah lima, jadi foto didahulukan.",
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q05.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1305,7 +1305,6 @@
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q06.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1344,17 +1343,16 @@
       {
         "question": "男の人と女の人が話しています。女の人が転職を決めた一番の理由は何ですか。",
         "options": [
+          "上司との関係が悪かったから",
           "希望する仕事ができそうにないから",
-          "給料に不満があったから",
           "残業が多すぎたから",
-          "上司との関係が悪かったから"
+          "給料に不満があったから"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "Lembur, gaji, dan atasan sudah disangkal. Alasannya pekerjaan perencanaan yang diinginkan tidak kunjung didapat.",
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q07.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1385,17 +1383,16 @@
       {
         "question": "ラジオで女の人が農家の男の人に聞いています。男の人が一番苦労したことは何だと言っていますか。",
         "options": [
-          "天気に合わせて作業すること",
-          "朝早く起きること",
+          "近所の人に信用してもらうこと",
           "作物を売る相手を見つけること",
-          "近所の人に信用してもらうこと"
+          "朝早く起きること",
+          "天気に合わせて作業すること"
         ],
-        "answer": 2,
+        "answer": 1,
         "explanation": "Menurutnya yang paling sulit muncul setelah panen: mencari pembeli.",
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q08.mp3",
         "dialogue": [
           {
             "speaker": "女",
@@ -1418,17 +1415,16 @@
       {
         "question": "女の人と男の人が話しています。男の人はどうして旅行を取りやめましたか。",
         "options": [
-          "仕事の予定が入ったから",
-          "費用が足りなくなったから",
           "飛行機が飛ばなくなったから",
-          "家族の具合が悪くなったから"
+          "費用が足りなくなったから",
+          "家族の具合が悪くなったから",
+          "仕事の予定が入ったから"
         ],
-        "answer": 3,
+        "answer": 2,
         "explanation": "Topan dan pekerjaan disangkal. Ayahnya sakit pinggang sehingga keluarganya perlu dibantu.",
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q09.mp3",
         "dialogue": [
           {
             "speaker": "女",
@@ -1468,16 +1464,15 @@
         "question": "会社で男の人と女の人が話しています。女の人は今度の社員食堂の何がいいと言っていますか。",
         "options": [
           "料理の種類が増えたこと",
+          "値段が下がったこと",
           "一人分の量を選べるようになったこと",
-          "席が増えて待たなくなったこと",
-          "値段が下がったこと"
+          "席が増えて待たなくなったこと"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Yang benar-benar membantu adalah bisa memesan porsi kecil.",
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q10.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1500,17 +1495,16 @@
       {
         "question": "大学で先生が学生に話しています。先生は学生の発表の何が問題だったと言っていますか。",
         "options": [
-          "声が小さくて聞き取りにくいこと",
           "自分の意見がはっきりしないこと",
+          "声が小さくて聞き取りにくいこと",
           "時間を大幅に超えたこと",
           "調べた量が足りないこと"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "Suara dan waktu tidak dipermasalahkan. Masalahnya pendapat sendiri tidak disampaikan.",
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q11.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1529,17 +1523,16 @@
       {
         "question": "電器店で店の人と女の人が話しています。女の人はどうしてこの掃除機に決めましたか。",
         "options": [
-          "音が静かだから",
-          "ごみを吸う力が強いから",
           "値段が予算内だから",
-          "軽くて階段でも使いやすいから"
+          "ごみを吸う力が強いから",
+          "軽くて階段でも使いやすいから",
+          "音が静かだから"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation": "Ia sering memakai penyedot debu di malam hari, jadi suara yang pelan penting walau melebihi anggaran.",
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q12.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1571,16 +1564,15 @@
         "question": "テレビで女の人が話しています。何について話していますか。",
         "options": [
           "冷蔵庫の正しい掃除の仕方",
+          "野菜を安く買う方法",
           "食品を無駄にしないための買い物の工夫",
-          "体にいい料理の作り方",
-          "野菜を安く買う方法"
+          "体にいい料理の作り方"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "Saran memotret isi kulkas dan membeli secukupnya bertujuan mengurangi makanan terbuang.",
         "itemType": "summary",
         "listeningPart": 3,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q13.mp3",
         "dialogue": [
           {
             "speaker": "女",
@@ -1592,16 +1584,15 @@
         "question": "講演会で男の人が話しています。何について話していますか。",
         "options": [
           "部下をしかるときの注意点",
-          "成功した会社の歴史",
+          "失敗を次に生かすための考え方",
           "失敗しないための準備の方法",
-          "失敗を次に生かすための考え方"
+          "成功した会社の歴史"
         ],
-        "answer": 3,
+        "answer": 1,
         "explanation": "Intinya menuliskan penyebab kegagalan tanpa menyalahkan diri, supaya jadi bahan untuk mencoba lagi.",
         "itemType": "summary",
         "listeningPart": 3,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q14.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1612,17 +1603,16 @@
       {
         "question": "留守番電話に男の人のメッセージが入っています。男の人が一番伝えたいことは何ですか。",
         "options": [
-          "修理の日を変えてほしい",
+          "修理の料金が高くなることを知っておいてほしい",
           "部品が届くまで修理を待ってほしい",
-          "機械の番号を前もって教えてほしい",
-          "修理の料金が高くなることを知っておいてほしい"
+          "修理の日を変えてほしい",
+          "機械の番号を前もって教えてほしい"
         ],
-        "answer": 2,
+        "answer": 3,
         "explanation": "Jadwal dan biaya tidak berubah. Permintaannya: beri tahu nomor di belakang mesin sebelum besok siang.",
         "itemType": "summary",
         "listeningPart": 3,
         "responseMode": "printed-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q15.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1726,7 +1716,6 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q20.mp3",
         "spokenQuestion": "あれ、部長、もうお帰りになったんじゃなかったの？",
         "spokenOptions": [
           "ええ、まだ帰っていらっしゃいません。",
@@ -1746,7 +1735,6 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q21.mp3",
         "spokenQuestion": "この仕事、君に頼むんじゃなかったよ。",
         "spokenOptions": [
           "ご期待に添えず、申し訳ありません。",
@@ -1766,7 +1754,6 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q22.mp3",
         "spokenQuestion": "せっかく来てもらったのに、何のおかまいもしませんで。",
         "spokenOptions": [
           "いいえ、かまいませんよ、どうぞ。",
@@ -1786,7 +1773,6 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q23.mp3",
         "spokenQuestion": "山田さん、今日はどうも仕事どころじゃなさそうだね。",
         "spokenOptions": [
           "ええ、仕事がはかどっていますね。",
@@ -1806,7 +1792,6 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q24.mp3",
         "spokenQuestion": "こんなに降るなら、傘、持ってくるんだった。",
         "spokenOptions": [
           "持ってきておいて、よかったですね。",
@@ -1826,7 +1811,6 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q25.mp3",
         "spokenQuestion": "悪いけど、コピー、ついでにこれもお願いできる？",
         "spokenOptions": [
           "いいですよ。何部ずつ要りますか。",
@@ -1846,7 +1830,6 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q26.mp3",
         "spokenQuestion": "試験、受けるだけ受けてみたら？",
         "spokenOptions": [
           "いや、受けたかいがあったよ。",
@@ -1866,7 +1849,6 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q27.mp3",
         "spokenQuestion": "連絡してくれれば、迎えに行ったのに。",
         "spokenOptions": [
           "うん、迎えに来てくれて助かった。",
@@ -1886,7 +1868,6 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
-        "audioUrl": "/audio/jlpt/n3/set1-q28.mp3",
         "spokenQuestion": "彼がそんなことを言うはずがないと思うけど。",
         "spokenOptions": [
           "でも、この耳で確かに聞いたんだ。",

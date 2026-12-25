@@ -14981,8 +14981,8 @@
       {
         "id": "b45-g4",
         "type": "grammar",
-        "question": "Pilih bentuk i-adjektiva yang tepat.",
-        "sentence": "<ruby>忙<rt>いそが</rt></ruby>しい（ ___ ）<ruby>場合は<rt>ばあいは</rt></ruby>、<ruby>明日<rt>あした</rt></ruby><ruby>来て<rt>きて</rt></ruby>もいいです。",
+        "question": "Pilih ungkapan yang tepat untuk melengkapi kalimat berikut.",
+        "sentence": "<ruby>忙<rt>いそが</rt></ruby>しい（ ___ ）、<ruby>明日<rt>あした</rt></ruby><ruby>来て<rt>きて</rt></ruby>もいいです。",
         "answer": "<ruby>場合は<rt>ばあいは</rt></ruby>",
         "options": [
           "な<ruby>場合は<rt>ばあいは</rt></ruby>",

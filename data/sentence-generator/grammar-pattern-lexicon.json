@@ -9104,9 +9104,9 @@
       "id": "n3-b38-2",
       "level": "N3",
       "bab": 38,
-      "pattern": "ところが — tetapi ternyata; namun kenyataannya",
-      "meaning": "tetapi ternyata; namun kenyataannya; padahal harapannya ...",
-      "formula": "[Kalimat 1]。ところが、[Kalimat 2]。",
+      "pattern": "もっとも — memang; walaupun begitu; namun (formal)",
+      "meaning": "memang; walaupun begitu; namun; wajar ...",
+      "formula": "[Pernyataan]。もっとも、[Catatan／Pengecualian]。<br>[Kata Benda／Kata Sifat-な] + もっともだ（wajar ...）。",
       "recognitionMarkers": [],
       "register": "Sopan (丁寧体)",
       "registerNote": "Bentuk yang dicontohkan menggunakan です／ます atau ungkapan permintaan sopan. Bentuk kasualnya dapat berbeda."

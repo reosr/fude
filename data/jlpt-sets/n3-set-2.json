@@ -542,36 +542,36 @@
       {
         "question": "毎日練習を続けた（　）、試合でよい結果を出すことができました。",
         "options": [
-          "せいで",
           "おかげで",
-          "かわりに",
-          "ものの"
+          "ものの",
+          "せいで",
+          "かわりに"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "「～おかげで」 menyatakan alasan yang menghasilkan sesuatu yang baik. Latihan yang terus dilakukan menjadi penyebab hasil pertandingan yang baik.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "この店は値段が高い（　）、料理の量が思ったより少ないです。",
         "options": [
-          "あまり",
-          "ほど",
           "わりに",
+          "ほど",
+          "あまり",
           "につれて"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation": "「～わりに」 menyatakan perbedaan antara hasil nyata dan hal yang biasanya diperkirakan dari suatu keadaan.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "彼は何度も約束した（　）、一度も時間を守りませんでした。",
         "options": [
-          "にもかかわらず",
           "に対して",
           "にとって",
+          "にもかかわらず",
           "にしたがって"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "「～にもかかわらず」 menyatakan bahwa hasilnya berlawanan dengan hal yang seharusnya diperkirakan dari bagian sebelumnya.",
         "itemType": "sentential-grammar-1"
       },
@@ -580,10 +580,10 @@
         "options": [
           "しまって",
           "みて",
-          "おいて",
-          "あって"
+          "あって",
+          "おいて"
         ],
-        "answer": 2,
+        "answer": 3,
         "explanation": "「～ておく」 digunakan untuk menyatakan persiapan yang dilakukan lebih awal karena akan diperlukan nanti.",
         "itemType": "sentential-grammar-1"
       },
@@ -591,59 +591,59 @@
         "question": "大学を卒業して（　）、一度も先生に会っていません。",
         "options": [
           "最中に",
-          "以来",
           "ところに",
+          "以来",
           "おかげで"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "「～以来」 menyatakan bahwa suatu keadaan berlanjut sejak waktu atau peristiwa tertentu hingga sekarang.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "健康診断の結果、医者に毎日歩く（　）言われました。",
         "options": [
+          "ところに",
           "ように",
-          "ことに",
           "ために",
-          "ところに"
+          "ことに"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "「～ように言う」 digunakan ketika seseorang memberi arahan atau meminta orang lain melakukan suatu tindakan.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "会場を出る（　）、忘れ物がないか確認してください。",
         "options": [
-          "際に",
+          "おかげで",
           "うちに",
           "たびに",
-          "おかげで"
+          "際に"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation": "「～際に」 adalah bentuk lebih formal dari 「～ときに」 dan berarti ketika atau pada saat.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "この仕事を引き受けた（　）、最後まで責任を持ってやります。",
         "options": [
-          "としたら",
           "ばかりに",
           "からには",
+          "としたら",
           "うえでは"
         ],
-        "answer": 2,
+        "answer": 1,
         "explanation": "「～からには」 menyatakan tekad atau tanggung jawab setelah seseorang memutuskan atau menerima sesuatu.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "何度も説明を聞いた（　）、まだ使い方がよく分かりません。",
         "options": [
+          "ため",
           "ので",
           "のに",
-          "ため",
           "うえ"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "「～のに」 menyatakan hasil yang tidak sesuai dengan dugaan berdasarkan bagian sebelumnya.",
         "itemType": "sentential-grammar-1"
       },
@@ -651,8 +651,8 @@
         "question": "この町は交通が便利な（　）、家賃が高いという問題もあります。",
         "options": [
           "おかげで",
-          "せいで",
           "かわりに",
+          "せいで",
           "一方で"
         ],
         "answer": 3,
@@ -662,12 +662,12 @@
       {
         "question": "この会社では、社員は出社したら受付で名前を記入する（　）なっています。",
         "options": [
-          "ことに",
           "ものに",
+          "ことに",
           "ために",
           "ように"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "「～ことになっている」 menyatakan aturan, ketentuan, atau jadwal yang sudah ditetapkan.",
         "itemType": "sentential-grammar-1"
       },
@@ -676,20 +676,20 @@
         "options": [
           "ところに",
           "ばかりに",
-          "ように",
-          "かわりに"
+          "かわりに",
+          "ように"
         ],
-        "answer": 2,
+        "answer": 3,
         "explanation": "「～ように」 dapat menyatakan tujuan untuk mencapai suatu keadaan atau kemampuan.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "市役所に問い合わせた（　）、申請の締め切りは今月末だと分かりました。",
         "options": [
-          "うち",
-          "ところ",
           "たび",
-          "ばかり"
+          "ところ",
+          "ばかり",
+          "うち"
         ],
         "answer": 1,
         "explanation": "「～たところ」 digunakan untuk menyampaikan hasil atau temuan setelah seseorang melakukan sesuatu.",
@@ -698,9 +698,9 @@
       {
         "question": "この曲を聞く（　）、高校時代の友達を思い出します。",
         "options": [
-          "うちに",
-          "ところに",
           "最中に",
+          "ところに",
+          "うちに",
           "たびに"
         ],
         "answer": 3,
@@ -710,12 +710,12 @@
       {
         "question": "暗くならない（　）、駅まで戻りましょう。",
         "options": [
-          "うちに",
-          "かわりに",
+          "ばかりに",
           "ところで",
-          "ばかりに"
+          "うちに",
+          "かわりに"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "「～ないうちに」 berarti melakukan sesuatu sebelum keadaan tertentu terjadi.",
         "itemType": "sentential-grammar-1"
       },
@@ -723,11 +723,11 @@
         "question": "年齢が上がる（　）、考え方も少しずつ変わってきました。",
         "options": [
           "に対して",
-          "にとって",
           "にしたがって",
-          "について"
+          "について",
+          "にとって"
         ],
-        "answer": 2,
+        "answer": 1,
         "explanation": "「～にしたがって」 menyatakan bahwa satu perubahan berlangsung seiring dengan perubahan lainnya.",
         "itemType": "sentential-grammar-1"
       },
@@ -735,119 +735,119 @@
         "question": "参加者の希望（　）、説明会の時間を午後に変更します。",
         "options": [
           "に比べて",
-          "に応じて",
           "を通じて",
+          "に応じて",
           "にかわって"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "「～に応じて」 menyatakan penyesuaian berdasarkan kebutuhan, keadaan, atau kondisi.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "薬を飲めば、必ずすぐに治るとは（　）。",
         "options": [
-          "限りません",
+          "違いません",
           "限ります",
           "決めません",
-          "違いません"
+          "限りません"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation": "「～とは限らない」 menyatakan bahwa sesuatu belum tentu selalu benar atau terjadi.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "留学を（　）に、自分の将来について真剣に考えるようになりました。",
         "options": [
-          "きっかけ",
-          "かわり",
           "ところ",
+          "かわり",
+          "きっかけ",
           "あいだ"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "「～をきっかけに」 menyatakan bahwa suatu peristiwa menjadi awal munculnya tindakan atau perubahan baru.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "彼は通訳（　）国際会議に参加しています。",
         "options": [
-          "について",
           "にとって",
-          "として",
-          "に対して"
+          "に対して",
+          "について",
+          "として"
         ],
-        "answer": 2,
+        "answer": 3,
         "explanation": "「～として」 menunjukkan peran, fungsi, atau kedudukan seseorang.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "初めて日本で生活する人（　）、ごみの分け方は少し複雑かもしれません。",
         "options": [
-          "によって",
-          "にとって",
+          "に比べて",
           "として",
-          "に比べて"
+          "によって",
+          "にとって"
         ],
-        "answer": 1,
+        "answer": 3,
         "explanation": "「～にとって」 menunjukkan penilaian atau sudut pandang dari pihak tertentu.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "今、地域の交通問題（　）調査を行っています。",
         "options": [
+          "について",
           "に応じて",
           "にしたがって",
-          "のかわりに",
-          "について"
+          "のかわりに"
         ],
-        "answer": 3,
+        "answer": 0,
         "explanation": "「～について」 menunjukkan topik atau hal yang sedang dibicarakan atau diteliti.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "去年（　）、今年は観光客の数が大きく増えました。",
         "options": [
-          "に比べて",
-          "を通じて",
           "に関して",
+          "を通じて",
+          "に比べて",
           "にとって"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "「～に比べて」 digunakan untuk membandingkan dua hal dan menjelaskan perbedaannya.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "地域のボランティア活動（　）、多くの人と知り合うことができました。",
         "options": [
-          "に対して",
-          "にしたがって",
+          "にかわって",
           "を通じて",
-          "にかわって"
+          "にしたがって",
+          "に対して"
         ],
-        "answer": 2,
+        "answer": 1,
         "explanation": "「～を通じて」 menyatakan bahwa suatu kegiatan atau pengalaman menjadi sarana atau kesempatan untuk memperoleh sesuatu.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "この仕事はやりがいがある（　）、残業が多いという問題もあります。",
         "options": [
-          "おかげで",
           "反面",
+          "ところで",
           "かわりに",
-          "ところで"
+          "おかげで"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "「～反面」 digunakan untuk menunjukkan dua sisi yang berlawanan, misalnya kelebihan dan kekurangan.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "彼は休む（　）、次の仕事を始めてしまいました。",
         "options": [
-          "ばかりか",
-          "うちに",
+          "どころか",
           "かわりに",
-          "どころか"
+          "ばかりか",
+          "うちに"
         ],
-        "answer": 3,
+        "answer": 0,
         "explanation": "「～どころか」 menunjukkan bahwa kenyataannya justru berlawanan atau lebih jauh daripada yang diperkirakan.",
         "itemType": "sentential-grammar-1"
       },
@@ -866,21 +866,21 @@
       {
         "question": "何度誘っても、彼は旅行に参加しようと（　）。",
         "options": [
-          "あります",
           "なります",
           "しません",
-          "します"
+          "します",
+          "あります"
         ],
-        "answer": 2,
+        "answer": 1,
         "explanation": "「～ようとしない」 menyatakan bahwa seseorang tidak menunjukkan kemauan untuk melakukan suatu tindakan.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "駅へ行く（　）、郵便局で荷物を出してきました。",
         "options": [
-          "最中に",
-          "ついでに",
           "以来",
+          "ついでに",
+          "最中に",
           "おかげで"
         ],
         "answer": 1,
@@ -890,12 +890,12 @@
       {
         "question": "人口が増える（　）、この地域の交通量も多くなっています。",
         "options": [
-          "にとって",
-          "について",
+          "とともに",
           "のかわりに",
-          "とともに"
+          "について",
+          "にとって"
         ],
-        "answer": 3,
+        "answer": 0,
         "explanation": "「～とともに」 menyatakan bahwa satu perubahan terjadi bersamaan dengan perubahan lainnya.",
         "itemType": "sentential-grammar-1"
       },
@@ -914,48 +914,48 @@
       {
         "question": "契約の内容（　）、確認したいことが二つあります。",
         "options": [
-          "にしたがって",
-          "にとって",
           "に関して",
+          "にとって",
+          "にしたがって",
           "に比べて"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation": "「～に関して」 berarti mengenai atau berkaitan dengan suatu topik; bentuk ini cenderung lebih formal daripada 「～について」.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "この資料は、調査結果の一部をまとめた（　）、すべての結果を示すものではありません。",
         "options": [
-          "にすぎず",
           "に違いなく",
-          "に応じて",
-          "を通じて"
+          "にすぎず",
+          "を通じて",
+          "に応じて"
         ],
-        "answer": 0,
+        "answer": 1,
         "explanation": "「～にすぎない」 berarti hanya sebatas itu dan tidak lebih dari itu. Bentuk 「にすぎず」 menghubungkan kalimat dengan bagian berikutnya.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "私は来月から、週末に地域の日本語教室を手伝う（　）決めました。",
         "options": [
-          "ように",
-          "ことに",
+          "ところに",
           "ために",
-          "ところに"
+          "ことに",
+          "ように"
         ],
-        "answer": 1,
+        "answer": 2,
         "explanation": "「～ことに決める」 menyatakan keputusan yang dibuat berdasarkan kehendak sendiri.",
         "itemType": "sentential-grammar-1"
       },
       {
         "question": "日本語で仕事ができるようになる（　）、毎日新聞を読んで新しい表現を覚えています。",
         "options": [
-          "ために",
-          "おかげで",
+          "ばかりに",
           "一方で",
-          "ばかりに"
+          "ために",
+          "おかげで"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "「～ために」 menyatakan tujuan. Tujuannya adalah agar kemampuan bahasa Jepang meningkat sampai dapat digunakan untuk bekerja.",
         "itemType": "sentential-grammar-1"
       }
@@ -1108,12 +1108,12 @@
           }
         ],
         "options": [
-          "先輩に数字の使い方を確認する",
-          "報告書を印刷する",
           "会議室を予約する",
+          "報告書を印刷する",
+          "先輩に数字の使い方を確認する",
           "先月の資料を返す"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "必要な数字をまだ比較できていないため、男の人は先に先輩へ確認すると言っています。",
         "listeningPart": 1,
         "itemType": "task-based"
@@ -1145,8 +1145,8 @@
         "options": [
           "予約を取り消す",
           "店に電話して予約を変更できるか聞く",
-          "別のレストランを探す",
-          "友達に日曜日の予定を聞く"
+          "友達に日曜日の予定を聞く",
+          "別のレストランを探す"
         ],
         "answer": 1,
         "explanation": "女の人は予約を取り消すのではなく、日曜日に変更できるか店へ電話すると言っています。",
@@ -1178,12 +1178,12 @@
           }
         ],
         "options": [
-          "タクシーを予約する",
-          "バス停まで走る",
           "駅員に運行状況を確認する",
-          "約束をすぐに断る"
+          "約束をすぐに断る",
+          "バス停まで走る",
+          "タクシーを予約する"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation": "男の人は、別の交通手段を決める前に駅員へ再開時間を確認すると言っています。",
         "listeningPart": 1,
         "itemType": "task-based"
@@ -1248,12 +1248,12 @@
           }
         ],
         "options": [
-          "商品を使ってみる",
           "注文番号を確認して店に連絡する",
           "新しい商品を別の店で買う",
+          "商品を使ってみる",
           "箱をすぐに捨てる"
         ],
-        "answer": 1,
+        "answer": 0,
         "explanation": "交換の相談をするために、注文番号を確認して店へ連絡するのが最初の行動です。",
         "listeningPart": 1,
         "itemType": "task-based"
@@ -1283,12 +1283,12 @@
           }
         ],
         "options": [
-          "メーカーに電話して修理費を聞く",
           "新しい洗濯機を買う",
-          "洗濯物を全部手で洗う",
-          "近所の人に洗濯機を借りる"
+          "近所の人に洗濯機を借りる",
+          "メーカーに電話して修理費を聞く",
+          "洗濯物を全部手で洗う"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation": "女の人は新しい物を買う前に、メーカーへ修理について問い合わせます。",
         "listeningPart": 1,
         "itemType": "task-based"
@@ -1318,10 +1318,10 @@
           }
         ],
         "options": [
+          "会議の場所を間違えたから",
           "電車が遅れたから",
-          "道に迷ったから",
           "子どもの忘れ物を取りに家へ戻ったから",
-          "会議の場所を間違えたから"
+          "道に迷ったから"
         ],
         "answer": 2,
         "explanation": "女の人は子どもの忘れ物に気づき、一度家へ戻ったため遅れました。",
@@ -1351,10 +1351,10 @@
         "options": [
           "九時",
           "九時十分",
-          "九時二十分",
-          "九時四十分"
+          "九時四十分",
+          "九時二十分"
         ],
-        "answer": 2,
+        "answer": 3,
         "explanation": "女の人は駅に九時二十分に着いたとはっきり答えています。",
         "listeningPart": 2,
         "itemType": "point"
@@ -1380,12 +1380,12 @@
           }
         ],
         "options": [
-          "会場が予約できなかったから",
-          "参加者が少なかったから",
+          "発表担当者が出張することになったから",
           "資料の準備が終わらなかったから",
-          "発表担当者が出張することになったから"
+          "参加者が少なかったから",
+          "会場が予約できなかったから"
         ],
-        "answer": 3,
+        "answer": 0,
         "explanation": "会議が延期された理由は、発表担当者が出張することになったためです。",
         "listeningPart": 2,
         "itemType": "point"
@@ -1413,8 +1413,8 @@
         "options": [
           "かばん",
           "腕時計",
-          "スマートフォン",
-          "手帳"
+          "手帳",
+          "スマートフォン"
         ],
         "answer": 1,
         "explanation": "女の人は会議中に使うため、腕時計を買ったと説明しています。",
@@ -1442,10 +1442,10 @@
           }
         ],
         "options": [
-          "六時",
-          "六時半",
           "七時",
-          "七時半"
+          "六時半",
+          "七時半",
+          "六時"
         ],
         "answer": 1,
         "explanation": "男の人は同僚の助けがあるので、六時半には仕事が終わる予定だと言っています。",
@@ -1473,12 +1473,12 @@
           }
         ],
         "options": [
-          "京都",
-          "大阪",
+          "東京",
           "福岡",
-          "東京"
+          "大阪",
+          "京都"
         ],
-        "answer": 2,
+        "answer": 1,
         "explanation": "女の人は去年福岡へ引っ越し、現在も福岡に住んでいると話しています。",
         "listeningPart": 2,
         "itemType": "point"
@@ -1504,10 +1504,10 @@
           }
         ],
         "options": [
-          "平日は午後六時に閉まる",
+          "学習室では飲み物を自由に飲める",
           "週末は午後八時まで利用できる",
           "二階の学習室は予約すればグループでも使える",
-          "学習室では飲み物を自由に飲める"
+          "平日は午後六時に閉まる"
         ],
         "answer": 2,
         "explanation": "二階の部屋は予約すればグループでも利用できると説明しています。",
@@ -1535,12 +1535,12 @@
           }
         ],
         "options": [
-          "ごみを出す量を減らす方法",
-          "地域のルールに従ってごみを分別すること",
+          "電池を家に保管し続けること",
           "ごみ置き場を新しく作ること",
-          "電池を家に保管し続けること"
+          "ごみを出す量を減らす方法",
+          "地域のルールに従ってごみを分別すること"
         ],
-        "answer": 1,
+        "answer": 3,
         "explanation": "話の中心は、ごみの種類と曜日を確認し、地域の分別ルールを守ることです。",
         "listeningPart": 3,
         "itemType": "summary"
@@ -1566,12 +1566,12 @@
           }
         ],
         "options": [
-          "会議を増やして詳しく話すようにした",
-          "資料は会議のあとに共有する",
           "社員の意見を聞きながら働き方を改善する",
-          "残業を増やすことを目標にしている"
+          "会議を増やして詳しく話すようにした",
+          "残業を増やすことを目標にしている",
+          "資料は会議のあとに共有する"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation": "会議の短縮や事前共有で改善が見られ、今後も社員の意見を聞いて改善を続けると述べています。",
         "listeningPart": 3,
         "itemType": "summary"

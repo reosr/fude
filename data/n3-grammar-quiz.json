@@ -9,9 +9,9 @@
         "sentence": "あの店の名前、何（ ___ ）？",
         "answer": "だっけ",
         "options": [
-          "だっけ",
-          "ところ",
           "かけ",
+          "ところ",
+          "だっけ",
           "ということだ"
         ],
         "explanation": "Kata benda 何 + だっけ dipakai untuk mengingat kembali nama toko yang pernah diketahui: 'nama toko itu apa tadi, ya?'"
@@ -25,8 +25,8 @@
         "options": [
           "かけ",
           "ところ",
-          "ため",
-          "ような気がする"
+          "ような気がする",
+          "ため"
         ],
         "explanation": "読みかけの本 berarti buku yang sudah mulai dibaca tetapi belum selesai."
       },
@@ -37,10 +37,10 @@
         "sentence": "田中さんは来月、東京へ転勤する（ ___ ）。",
         "answer": "ということだ",
         "options": [
-          "ということだ",
           "ような気がする",
+          "に違いない",
           "ことは～が",
-          "に違いない"
+          "ということだ"
         ],
         "explanation": "Kalimat biasa + ということだ dapat digunakan untuk menyampaikan kabar atau informasi yang diperoleh dari orang lain."
       },
@@ -52,9 +52,9 @@
         "answer": "ような気がする",
         "options": [
           "ような気がする",
-          "ということだ",
           "に違いない",
-          "とは限らない"
+          "とは限らない",
+          "ということだ"
         ],
         "explanation": "～ような気がする berarti 'rasanya seperti ...' atau 'saya merasa ...'; pembicara menyampaikan kesan, bukan fakta yang sudah dipastikan."
       },
@@ -66,9 +66,9 @@
         "answer": "増加",
         "options": [
           "増加",
-          "改善",
+          "結局",
           "発達",
-          "結局"
+          "改善"
         ],
         "explanation": "増加（ぞうか）berarti kenaikan atau peningkatan jumlah."
       },
@@ -79,8 +79,8 @@
         "sentence": "会社は仕事のやり方を（ ___ ）した。",
         "answer": "改善",
         "options": [
-          "改善",
           "発展",
+          "改善",
           "決定",
           "成長"
         ],
@@ -93,9 +93,9 @@
         "sentence": "この店の料理はおいしいことはおいしい（ ___ ）、値段が少し高い。",
         "answer": "が",
         "options": [
-          "が",
-          "けれど",
           "と",
+          "けれど",
+          "が",
           "ば"
         ],
         "explanation": "Predikat おいしい diulang untuk mengakui bahwa masakannya memang enak, lalu が memperkenalkan catatan bahwa harganya agak mahal."
@@ -107,10 +107,10 @@
         "sentence": "この店の料理は（ ___ ）、値段が少し高い。",
         "answer": "おいしいことはおいしいが",
         "options": [
-          "おいしいことはおいしいが",
-          "おいしいということだ",
+          "おいしいため",
           "おいしいような気がする",
-          "おいしいため"
+          "おいしいことはおいしいが",
+          "おいしいということだ"
         ],
         "explanation": "おいしいことはおいしいが berarti 'memang enak, tetapi ...'. Bentuk ことは～が mengakui suatu hal terlebih dahulu, lalu menambahkan batasan atau catatan."
       },
@@ -121,10 +121,10 @@
         "sentence": "大雪の（ ___ ）、電車が一時運休した。",
         "answer": "ため",
         "options": [
-          "ため",
-          "せい",
           "おかげ",
-          "ことから"
+          "ため",
+          "ことから",
+          "せい"
         ],
         "explanation": "Kata benda + の + ため（に） menyatakan sebab. 大雪のため berarti 'karena salju lebat', bukan tujuan."
       },
@@ -135,10 +135,10 @@
         "sentence": "彼も（ ___ ）、もっと楽しいのに。",
         "answer": "来ればいいのに",
         "options": [
-          "来ればいいのに",
           "来るべきだ",
+          "来かけている",
           "来るということだ",
-          "来かけている"
+          "来ればいいのに"
         ],
         "explanation": "来ればいいのに berarti 'seandainya dia juga datang' atau 'dia seharusnya datang saja', dengan nuansa harapan."
       },
@@ -149,10 +149,10 @@
         "sentence": "もう少し時間があれ（ ___ ）、全部読めるのに。",
         "answer": "ば",
         "options": [
+          "ながら",
           "ば",
           "ても",
-          "ので",
-          "ながら"
+          "ので"
         ],
         "explanation": "あれば〜のに menyatakan 'andai saja ada waktu, saya bisa membaca semuanya'."
       }
@@ -168,10 +168,10 @@
         "sentence": "何度も練習した（ ___ ）、発表がうまくできた。",
         "answer": "おかげで",
         "options": [
-          "おかげで",
-          "せいで",
+          "ものだから",
           "ため",
-          "ものだから"
+          "おかげで",
+          "せいで"
         ],
         "explanation": "～おかげで dipakai untuk menyebut sebab yang menghasilkan hal baik atau hasil yang disyukuri."
       },
@@ -182,10 +182,10 @@
         "sentence": "私が知っている（ ___ ）では、この店は日曜日も営業している。",
         "answer": "限り",
         "options": [
-          "限り",
+          "とおり",
           "ついで",
           "せい",
-          "とおり"
+          "限り"
         ],
         "explanation": "私が知っている限りでは berarti 'sejauh yang saya tahu'. Pembicara membatasi pernyataannya pada informasi yang dimiliki."
       },
@@ -196,10 +196,10 @@
         "sentence": "駅へ行く（ ___ ）に、銀行でお金をおろした。",
         "answer": "ついで",
         "options": [
-          "ついで",
           "たび",
           "うち",
-          "せい"
+          "せい",
+          "ついで"
         ],
         "explanation": "～ついでに menyatakan bahwa suatu tindakan tambahan dilakukan sekalian ketika ada keperluan utama."
       },
@@ -224,9 +224,9 @@
         "sentence": "彼は席を立とう（ ___ ）したが、電話が鳴った。",
         "answer": "と",
         "options": [
+          "で",
           "と",
           "に",
-          "で",
           "を"
         ],
         "explanation": "Bentuk kehendak + とする menyatakan hendak melakukan sesuatu atau sedang berusaha memulainya."
@@ -238,10 +238,10 @@
         "sentence": "台風の（ ___ ）で、電車が運休になった。",
         "answer": "影響",
         "options": [
-          "影響",
-          "環境",
+          "現象",
           "成功",
-          "現象"
+          "環境",
+          "影響"
         ],
         "explanation": "影響（えいきょう）berarti pengaruh atau dampak yang ditimbulkan oleh sesuatu."
       },
@@ -252,9 +252,9 @@
         "sentence": "話し合いの結果、問題を（ ___ ）できた。",
         "answer": "解決",
         "options": [
-          "解決",
           "協力",
           "結果",
+          "解決",
           "効果"
         ],
         "explanation": "解決（かいけつ）berarti menyelesaikan atau memecahkan masalah."
@@ -268,8 +268,8 @@
         "options": [
           "うち",
           "たび",
-          "ついで",
-          "せい"
+          "せい",
+          "ついで"
         ],
         "explanation": "～うちに berarti 'selagi masih ...'. Kalimat ini menyarankan mengumpulkan pengalaman selagi masih muda."
       },
@@ -280,10 +280,10 @@
         "sentence": "この写真を見る（ ___ ）、家族旅行を思い出す。",
         "answer": "たびに",
         "options": [
-          "たびに",
-          "ついでに",
           "うちに",
-          "おかげで"
+          "おかげで",
+          "たびに",
+          "ついでに"
         ],
         "explanation": "Kata kerja bentuk kamus + たびに berarti 'setiap kali'. Setiap kali melihat foto ini, pembicara teringat perjalanan keluarga."
       },
@@ -294,10 +294,10 @@
         "sentence": "疲れの（ ___ ）で、約束を忘れてしまった。",
         "answer": "せい",
         "options": [
+          "とおり",
           "せい",
           "おかげ",
-          "ついで",
-          "とおり"
+          "ついで"
         ],
         "explanation": "～せいで digunakan untuk menyebut penyebab hasil yang buruk atau tidak diinginkan. ～おかげで umumnya dipakai untuk hasil positif."
       },
@@ -308,10 +308,10 @@
         "sentence": "年齢を重ねる（ ___ ）、考え方も変わってきた。",
         "answer": "につれて",
         "options": [
+          "ことから",
           "につれて",
-          "ついでに",
           "たびに",
-          "ことから"
+          "ついでに"
         ],
         "explanation": "Kata kerja bentuk kamus + につれて menyatakan dua perubahan yang berlangsung secara bertahap dan saling berkaitan."
       },
@@ -323,9 +323,9 @@
         "answer": "がち",
         "options": [
           "がち",
-          "っぽい",
+          "向け",
           "だらけ",
-          "向け"
+          "っぽい"
         ],
         "explanation": "Batang kata kerja bentuk-ます + がち menunjukkan kecenderungan. 食事を抜きがち berarti cenderung sering melewatkan waktu makan."
       },
@@ -336,10 +336,10 @@
         "sentence": "天気予報（ ___ ）、明日は大雨になるそうです。",
         "answer": "によると",
         "options": [
-          "によると",
-          "につれて",
           "に合わせて",
-          "について"
+          "について",
+          "につれて",
+          "によると"
         ],
         "explanation": "Kata benda + によると／によれば berarti 'menurut ...' dan digunakan untuk menyebut sumber informasi."
       },
@@ -351,9 +351,9 @@
         "answer": "ても",
         "options": [
           "ても",
+          "のに",
           "たら",
-          "ば",
-          "のに"
+          "ば"
         ],
         "explanation": "忙しくても adalah bentuk kata sifat-い + ても. Artinya 'sesibuk apa pun, saya tetap menepati janji'."
       },
@@ -364,10 +364,10 @@
         "sentence": "緊張の（ ___ ）、名前を言い間違えた。",
         "answer": "あまり",
         "options": [
-          "あまり",
-          "せいで",
+          "代わりに",
           "ついでに",
-          "代わりに"
+          "あまり",
+          "せいで"
         ],
         "explanation": "Kata benda + の + あまり menyatakan bahwa keadaan yang berlebihan menjadi penyebab suatu akibat. Di sini, karena terlalu gugup, pembicara sampai salah menyebut nama."
       }
@@ -383,10 +383,10 @@
         "sentence": "朝ご飯を食べ（ ___ ）、学校へ行った。",
         "answer": "ずに",
         "options": [
-          "ずに",
-          "ながら",
           "たびに",
-          "そうに"
+          "ながら",
+          "そうに",
+          "ずに"
         ],
         "explanation": "～ずに berarti 'tanpa melakukan ...'. Untuk 食べる, bentuknya adalah 食べずに."
       },
@@ -397,10 +397,10 @@
         "sentence": "大切な約束は守る（ ___ ）です。",
         "answer": "べき",
         "options": [
-          "べき",
           "わけ",
           "はず",
-          "まま"
+          "まま",
+          "べき"
         ],
         "explanation": "Kata kerja bentuk kamus + べきだ menyatakan hal yang seharusnya dilakukan atau kewajiban dari sudut pandang pembicara."
       },
@@ -426,9 +426,9 @@
         "answer": "とって",
         "options": [
           "とって",
+          "つれて",
           "対して",
-          "よって",
-          "つれて"
+          "よって"
         ],
         "explanation": "～にとって berarti 'bagi ...' dan menunjukkan sudut pandang atau penilaian pihak yang disebutkan."
       },
@@ -439,9 +439,9 @@
         "sentence": "この建物は有名な建築家（ ___ ）設計された。",
         "answer": "によって",
         "options": [
+          "について",
           "によって",
           "にとって",
-          "について",
           "に限って"
         ],
         "explanation": "Dalam kalimat pasif, ～によって dapat menandai pelaku yang melakukan tindakan, khususnya pada karya atau hasil ciptaan."
@@ -453,9 +453,9 @@
         "sentence": "彼は自分の考えを強く（ ___ ）した。",
         "answer": "主張",
         "options": [
-          "主張",
-          "判断",
           "比較",
+          "判断",
+          "主張",
           "評価"
         ],
         "explanation": "主張（しゅちょう）berarti menyatakan atau mempertahankan pendapat dengan tegas."
@@ -467,9 +467,9 @@
         "sentence": "この案は専門家に高く（ ___ ）された。",
         "answer": "評価",
         "options": [
-          "評価",
-          "賛成",
           "希望",
+          "賛成",
+          "評価",
           "意識"
         ],
         "explanation": "評価（ひょうか）berarti penilaian atau evaluasi terhadap kualitas atau nilai sesuatu."
@@ -482,9 +482,9 @@
         "answer": "こと",
         "options": [
           "こと",
-          "もの",
+          "はず",
           "わけ",
-          "はず"
+          "もの"
         ],
         "explanation": "Kata kerja bentuk kamus + ことだ memberikan nasihat: kalau ingin meningkatkan bahasa Jepang, sebaiknya membaca dengan suara keras setiap hari."
       },
@@ -495,8 +495,8 @@
         "sentence": "一度引き受けた仕事は、最後まで責任を持つ（ ___ ）だ。",
         "answer": "べき",
         "options": [
-          "べき",
           "がち",
+          "べき",
           "っぽい",
           "かけ"
         ],
@@ -509,10 +509,10 @@
         "sentence": "私は留学生（ ___ ）日本で経済を勉強しています。",
         "answer": "として",
         "options": [
-          "として",
-          "にとって",
+          "によって",
           "に対して",
-          "によって"
+          "として",
+          "にとって"
         ],
         "explanation": "Kata benda + として berarti 'sebagai'. 留学生として menjelaskan status atau peran pembicara."
       },
@@ -523,10 +523,10 @@
         "sentence": "先生は学生（ ___ ）、いつも公平に接している。",
         "answer": "に対して",
         "options": [
+          "によって",
           "に対して",
-          "にとって",
           "について",
-          "によって"
+          "にとって"
         ],
         "explanation": "Kata benda + に対して menunjukkan pihak yang menjadi sasaran sikap atau tindakan. Di sini guru bersikap adil terhadap para siswa."
       },
@@ -537,9 +537,9 @@
         "sentence": "考え方は人（ ___ ）違うので、一つの答えだけが正しいとは限らない。",
         "answer": "によって",
         "options": [
-          "によって",
-          "にとって",
           "に対して",
+          "にとって",
+          "によって",
           "に限って"
         ],
         "explanation": "～によって berarti 'tergantung pada' dalam konteks ini. Cara berpikir berbeda-beda bergantung pada orangnya."
@@ -552,9 +552,9 @@
         "answer": "っぽい",
         "options": [
           "っぽい",
-          "がたい",
+          "だらけ",
           "がち",
-          "だらけ"
+          "がたい"
         ],
         "explanation": "Batang kata kerja bentuk-ます + っぽい dapat menunjukkan kecenderungan. 忘れっぽい berarti mudah lupa."
       },
@@ -565,10 +565,10 @@
         "sentence": "その説明は複雑すぎて、すぐには理解し（ ___ ）。",
         "answer": "がたい",
         "options": [
-          "がたい",
           "がち",
-          "っぽい",
-          "やすい"
+          "やすい",
+          "がたい",
+          "っぽい"
         ],
         "explanation": "Batang kata kerja bentuk-ます + がたい berarti sulit untuk melakukan sesuatu. 理解しがたい berarti sulit dipahami."
       },
@@ -579,10 +579,10 @@
         "sentence": "新しい制度に（ ___ ）、担当者から説明がありました。",
         "answer": "関して",
         "options": [
-          "関して",
-          "とって",
           "よって",
-          "限らず"
+          "限らず",
+          "とって",
+          "関して"
         ],
         "explanation": "Kata benda + に関して berarti 'mengenai' atau 'berkenaan dengan', dan sering dipakai dalam konteks formal."
       },
@@ -593,10 +593,10 @@
         "sentence": "今年は去年（ ___ ）寒くない。",
         "answer": "ほど",
         "options": [
-          "ほど",
-          "まで",
           "しか",
-          "だけ"
+          "まで",
+          "だけ",
+          "ほど"
         ],
         "explanation": "今年は去年ほど寒くない berarti 'tahun ini tidak sedingin tahun lalu'. Pola ほど～ない membandingkan tingkat dua hal."
       },
@@ -607,10 +607,10 @@
         "sentence": "祖父は（ ___ ）怒らない。",
         "answer": "めったに",
         "options": [
-          "めったに",
           "すでに",
-          "だんだん",
-          "たまたま"
+          "めったに",
+          "たまたま",
+          "だんだん"
         ],
         "explanation": "めったに怒らない berarti 'jarang marah'. Pola ini umumnya dipasangkan dengan kata kerja bentuk negatif."
       },
@@ -621,10 +621,10 @@
         "sentence": "この町には古い建物（ ___ ）、新しい建物もある。",
         "answer": "もあれば",
         "options": [
-          "もあれば",
-          "につれて",
+          "に対して",
           "の代わりに",
-          "に対して"
+          "につれて",
+          "もあれば"
         ],
         "explanation": "古い建物もあれば、新しい建物もある berarti ada bangunan lama dan ada pula bangunan baru."
       }
@@ -642,8 +642,8 @@
         "options": [
           "とは",
           "ので",
-          "なら",
-          "ほど"
+          "ほど",
+          "なら"
         ],
         "explanation": "～とは限らない menyatakan bahwa sesuatu tidak selalu benar atau belum tentu terjadi, meskipun ada alasan untuk mengiranya."
       },
@@ -654,10 +654,10 @@
         "sentence": "ドアを開けた（ ___ ）、猫が外へ飛び出した。",
         "answer": "とたんに",
         "options": [
-          "とたんに",
+          "に比べて",
           "最中に",
-          "次第",
-          "に比べて"
+          "とたんに",
+          "次第"
         ],
         "explanation": "～たとたん（に） menunjukkan bahwa kejadian berikutnya berlangsung seketika setelah tindakan pertama terjadi."
       },
@@ -668,9 +668,9 @@
         "sentence": "今、会議の（ ___ ）なので、後でこちらから電話します。",
         "answer": "最中",
         "options": [
-          "最中",
-          "ところ",
           "次第",
+          "ところ",
+          "最中",
           "とたん"
         ],
         "explanation": "～最中に／最中だ menyatakan bahwa suatu kegiatan sedang berlangsung pada saat itu."
@@ -682,10 +682,10 @@
         "sentence": "この書類に署名して（ ___ ）、申請を受け付けられません。",
         "answer": "からでないと",
         "options": [
-          "からでないと",
           "うちに",
-          "とたんに",
-          "にしては"
+          "からでないと",
+          "にしては",
+          "とたんに"
         ],
         "explanation": "署名してからでないと berarti 'sebelum menandatangani, ... tidak bisa'. Tindakan pertama merupakan syarat bagi tindakan berikutnya."
       },
@@ -697,8 +697,8 @@
         "answer": "に比べて",
         "options": [
           "に比べて",
-          "にしては",
           "最中に",
+          "にしては",
           "次第"
         ],
         "explanation": "去年に比べて berarti 'dibandingkan dengan tahun lalu'. Tahun lalu menjadi patokan pembanding."
@@ -710,10 +710,10 @@
         "sentence": "問題が発生した場合は、（ ___ ）担当者に知らせてください。",
         "answer": "直ちに",
         "options": [
-          "直ちに",
           "最終",
+          "最中",
           "以前",
-          "最中"
+          "直ちに"
         ],
         "explanation": "直ちに（ただちに）berarti segera atau seketika, tanpa menunda."
       },
@@ -724,10 +724,10 @@
         "sentence": "彼は以前この町に住んでいたが、（ ___ ）は海外に住んでいる。",
         "answer": "現在",
         "options": [
-          "現在",
+          "最中",
           "過去",
           "当時",
-          "最中"
+          "現在"
         ],
         "explanation": "現在（げんざい）berarti sekarang atau keadaan pada masa ini."
       },
@@ -738,10 +738,10 @@
         "sentence": "彼がそんな約束を忘れる（ ___ ）。",
         "answer": "わけがない",
         "options": [
-          "わけがない",
           "わけだ",
-          "わけにはいかない",
-          "とは限らない"
+          "とは限らない",
+          "わけがない",
+          "わけにはいかない"
         ],
         "explanation": "忘れるわけがない berarti 'tidak mungkin dia melupakan janji itu'. Pola ini menolak kemungkinan secara tegas."
       },
@@ -752,10 +752,10 @@
         "sentence": "資料が届き（ ___ ）、内容を確認して連絡します。",
         "answer": "次第",
         "options": [
-          "次第",
-          "最中",
           "わけだ",
-          "とたんに"
+          "とたんに",
+          "次第",
+          "最中"
         ],
         "explanation": "Batang kata kerja bentuk-ます + 次第 berarti 'segera setelah'. 届き次第 berarti segera setelah dokumen tiba."
       },
@@ -767,8 +767,8 @@
         "answer": "わけだ",
         "options": [
           "わけだ",
-          "わけがない",
           "わけにはいかない",
+          "わけがない",
           "とは限らない"
         ],
         "explanation": "上手なわけだ berarti 'pantas saja mahir'. Pembicara menyimpulkan sesuatu dari informasi yang baru diketahui."
@@ -780,10 +780,10 @@
         "sentence": "本人が同意しない（ ___ ）、この情報は公開できません。",
         "answer": "限り",
         "options": [
-          "限り",
           "ことはない",
-          "とたん",
-          "ところ"
+          "限り",
+          "ところ",
+          "とたん"
         ],
         "explanation": "～ない限り berarti 'selama tidak ...' atau 'kecuali jika ...'. Publikasi tidak dapat dilakukan tanpa persetujuan orang tersebut."
       },
@@ -794,10 +794,10 @@
         "sentence": "初めて作った（ ___ ）、この料理はとてもおいしい。",
         "answer": "にしては",
         "options": [
-          "にしては",
-          "に比べて",
           "において",
-          "最中に"
+          "にしては",
+          "最中に",
+          "に比べて"
         ],
         "explanation": "～にしては berarti 'untuk ukuran ...'. Hasil masakan dinilai lebih baik daripada yang diperkirakan untuk percobaan pertama."
       },
@@ -808,8 +808,8 @@
         "sentence": "今日は大事な会議があるので、仕事を休む（ ___ ）。",
         "answer": "わけにはいかない",
         "options": [
-          "わけにはいかない",
           "わけがない",
+          "わけにはいかない",
           "わけではない",
           "わけだ"
         ],
@@ -822,10 +822,10 @@
         "sentence": "式は市民会館（ ___ ）行われます。",
         "answer": "において",
         "options": [
-          "において",
+          "によって",
           "に比べて",
           "にしては",
-          "によって"
+          "において"
         ],
         "explanation": "市民会館において berarti 'di balai warga' dalam ragam formal. Untuk percakapan sehari-hari, で biasanya lebih alami."
       }
@@ -841,10 +841,10 @@
         "sentence": "今年（ ___ ）、日本語の試験に合格したい。",
         "answer": "こそ",
         "options": [
+          "だけ",
           "こそ",
           "も",
-          "しか",
-          "だけ"
+          "しか"
         ],
         "explanation": "今年こそ menegaskan tekad bahwa “tahun inilah” waktu yang benar-benar diharapkan untuk lulus."
       },
@@ -855,10 +855,10 @@
         "sentence": "何度も失敗した（ ___ ）、この方法を見つけられた。",
         "answer": "からこそ",
         "options": [
-          "からこそ",
-          "ばかりでなく",
+          "どころか",
           "ところで",
-          "どころか"
+          "ばかりでなく",
+          "からこそ"
         ],
         "explanation": "～からこそ menonjolkan sebab yang sangat penting: justru karena berkali-kali gagal, cara ini akhirnya ditemukan."
       },
@@ -869,10 +869,10 @@
         "sentence": "電車で行く（ ___ ）、歩いて行くことにした。",
         "answer": "代わりに",
         "options": [
-          "代わりに",
-          "こそ",
           "ばかりでなく",
-          "というより"
+          "というより",
+          "代わりに",
+          "こそ"
         ],
         "explanation": "Kata kerja bentuk kamus + 代わりに dapat menunjukkan pilihan atau tindakan pengganti. 電車で行く代わりに、歩いて行く berarti memilih berjalan kaki alih-alih naik kereta."
       },
@@ -883,8 +883,8 @@
         "sentence": "困ったときは、経験のある人に相談する（ ___ ）。",
         "answer": "に限る",
         "options": [
-          "に限る",
           "くらいなら",
+          "に限る",
           "を中心に",
           "はもちろん"
         ],
@@ -897,10 +897,10 @@
         "sentence": "何度も練習した（ ___ ）、本番で落ち着いて話せた。",
         "answer": "からこそ",
         "options": [
-          "からこそ",
           "代わりに",
-          "を中心に",
-          "というより"
+          "からこそ",
+          "というより",
+          "を中心に"
         ],
         "explanation": "～からこそ menegaskan hubungan sebab: justru karena berlatih berkali-kali, pembicara dapat berbicara dengan tenang saat pelaksanaan."
       },
@@ -911,10 +911,10 @@
         "sentence": "応募するときは、年齢と（ ___ ）を記入してください。",
         "answer": "国籍",
         "options": [
-          "国籍",
+          "現実",
           "中心",
           "例外",
-          "現実"
+          "国籍"
         ],
         "explanation": "国籍（こくせき）berarti kewarganegaraan."
       },
@@ -939,8 +939,8 @@
         "sentence": "この店は料理がおいしい（ ___ ）、値段も安い。",
         "answer": "ばかりでなく",
         "options": [
-          "ばかりでなく",
           "どころか",
+          "ばかりでなく",
           "代わりに",
           "はもちろん"
         ],
@@ -953,10 +953,10 @@
         "sentence": "この会社は国内で事業を行っている（ ___ ）、海外にも支店がある。",
         "answer": "ばかりでなく",
         "options": [
-          "ばかりでなく",
           "どころか",
-          "を中心に",
-          "というより"
+          "というより",
+          "ばかりでなく",
+          "を中心に"
         ],
         "explanation": "～ばかりでなく menambahkan fakta kedua. Perusahaan itu tidak hanya beroperasi di dalam negeri, tetapi juga mempunyai cabang di luar negeri."
       },
@@ -967,9 +967,9 @@
         "sentence": "この地域では、駅前（ ___ ）新しい店が増えている。",
         "answer": "を中心に",
         "options": [
-          "を中心に",
           "をきっかけに",
           "に基づいて",
+          "を中心に",
           "に関して"
         ],
         "explanation": "Kata benda + を中心に berarti 'berpusat pada' atau 'terutama di sekitar'. Dalam kalimat ini, toko baru bertambah di sekitar depan stasiun."
@@ -981,10 +981,10 @@
         "sentence": "友人の紹介（ ___ ）、新しい仕事を始めることになった。",
         "answer": "をきっかけに",
         "options": [
-          "をきっかけに",
           "を中心に",
           "代わりに",
-          "からこそ"
+          "からこそ",
+          "をきっかけに"
         ],
         "explanation": "～をきっかけに berarti 'dengan ... sebagai pemicu'. Perkenalan dari teman menjadi awal dimulainya pekerjaan baru."
       },
@@ -996,8 +996,8 @@
         "answer": "に限る",
         "options": [
           "に限る",
-          "代わりに",
           "をきっかけに",
+          "代わりに",
           "どころか"
         ],
         "explanation": "Kata kerja bentuk kamus + に限る menyatakan bahwa pilihan tersebut dianggap paling baik dalam keadaan tertentu."
@@ -1009,10 +1009,10 @@
         "sentence": "この図書館では、本（ ___ ）、雑誌も借りられます。",
         "answer": "はもちろん",
         "options": [
-          "はもちろん",
+          "こそ",
           "ばかりでなく",
-          "代わりに",
-          "こそ"
+          "はもちろん",
+          "代わりに"
         ],
         "explanation": "N はもちろん、...も menampilkan hal pertama sebagai sesuatu yang sudah sewajarnya, lalu menambahkan hal lain yang juga berlaku."
       },
@@ -1023,9 +1023,9 @@
         "sentence": "母が忙しいので、私が母の（ ___ ）、買い物に行きます。",
         "answer": "代わりに",
         "options": [
-          "代わりに",
           "を中心に",
           "をきっかけに",
+          "代わりに",
           "こそ"
         ],
         "explanation": "母の代わりに berarti 'sebagai pengganti ibu'."
@@ -1038,9 +1038,9 @@
         "answer": "を中心に",
         "options": [
           "を中心に",
-          "をきっかけに",
+          "に限る",
           "代わりに",
-          "に限る"
+          "をきっかけに"
         ],
         "explanation": "駅前を中心に berarti 'berpusat di sekitar area depan stasiun'. Pola ini menunjukkan titik utama suatu kegiatan atau perkembangan."
       },
@@ -1051,10 +1051,10 @@
         "sentence": "友人に勧められたの（ ___ ）、日本語を勉強し始めた。",
         "answer": "をきっかけに",
         "options": [
-          "をきっかけに",
-          "を中心に",
           "からこそ",
-          "というより"
+          "というより",
+          "を中心に",
+          "をきっかけに"
         ],
         "explanation": "普通形 + のをきっかけに menunjukkan bahwa suatu peristiwa menjadi titik awal yang memicu tindakan baru."
       },
@@ -1066,9 +1066,9 @@
         "answer": "代わりに",
         "options": [
           "代わりに",
+          "につれて",
           "に対して",
-          "について",
-          "につれて"
+          "について"
         ],
         "explanation": "母の代わりに berarti 'menggantikan ibu'. Untuk kata benda, pola ini menggunakan の代わりに."
       },
@@ -1079,10 +1079,10 @@
         "sentence": "彼女は英語（ ___ ）、中国語も話せる。",
         "answer": "はもちろん",
         "options": [
+          "を中心に",
           "はもちろん",
           "代わりに",
-          "をきっかけに",
-          "を中心に"
+          "をきっかけに"
         ],
         "explanation": "Kata benda + はもちろん、...も digunakan ketika hal pertama sudah dianggap pasti, lalu pembicara menambahkan hal lain yang juga berlaku."
       },
@@ -1093,10 +1093,10 @@
         "sentence": "彼は謝る（ ___ ）、私のほうを責め始めた。",
         "answer": "どころか",
         "options": [
-          "どころか",
-          "というより",
+          "ばかりでなく",
           "といっても",
-          "ばかりでなく"
+          "というより",
+          "どころか"
         ],
         "explanation": "謝るどころか berarti 'bukannya meminta maaf, malah ...'. Pola ini menegaskan kenyataan yang jauh berbeda dari yang diperkirakan."
       },
@@ -1121,9 +1121,9 @@
         "sentence": "そんな仕事を引き受ける（ ___ ）、断ったほうがいい。",
         "answer": "くらいなら",
         "options": [
+          "代わりに",
           "くらいなら",
           "に限る",
-          "代わりに",
           "どころか"
         ],
         "explanation": "Kata kerja bentuk kamus + くらいなら membandingkan dua pilihan dan menyatakan bahwa pilihan kedua lebih baik daripada melakukan hal pertama yang tidak diinginkan."
@@ -1135,9 +1135,9 @@
         "sentence": "彼は先生（ ___ ）、相談しやすい先輩のような人だ。",
         "answer": "というより",
         "options": [
-          "というより",
-          "どころか",
           "代わりに",
+          "どころか",
+          "というより",
           "くらいなら"
         ],
         "explanation": "～というより dipakai untuk memperbaiki atau memperjelas deskripsi: bukan tepat disebut guru, melainkan lebih seperti senior yang mudah diajak berkonsultasi."
@@ -1163,10 +1163,10 @@
         "sentence": "彼は謝る（ ___ ）、逆に私を責め始めた。",
         "answer": "どころか",
         "options": [
-          "どころか",
           "ばかりでなく",
+          "はもちろん",
           "といっても",
-          "はもちろん"
+          "どころか"
         ],
         "explanation": "謝るどころか berarti 'bukannya meminta maaf, malah ...'; kenyataan justru berlawanan dengan dugaan."
       }
@@ -1182,10 +1182,10 @@
         "sentence": "彼は忙しい（ ___ ）、毎日運動している。",
         "answer": "ながらも",
         "options": [
-          "ながらも",
           "どころか",
-          "ついでに",
-          "に合わせて"
+          "ながらも",
+          "に合わせて",
+          "ついでに"
         ],
         "explanation": "忙しいながらも menyatakan 'meskipun sibuk'. Pola ini menekankan bahwa tindakan kedua tetap dilakukan walaupun ada keadaan yang bertentangan."
       },
@@ -1196,10 +1196,10 @@
         "sentence": "彼は何度勧めても、旅行に行こうと（ ___ ）。",
         "answer": "しない",
         "options": [
-          "しない",
-          "している",
           "することだ",
-          "するつもりだ"
+          "している",
+          "するつもりだ",
+          "しない"
         ],
         "explanation": "行こうとしない berarti 'tidak mau／enggan pergi' meskipun sudah diajak beberapa kali."
       },
@@ -1210,10 +1210,10 @@
         "sentence": "冗談の（ ___ ）言ったが、相手は本気にしてしまった。",
         "answer": "つもりで",
         "options": [
-          "つもりで",
+          "ながらも",
           "ところで",
-          "にしても",
-          "ながらも"
+          "つもりで",
+          "にしても"
         ],
         "explanation": "冗談のつもりで言った berarti 'mengatakannya dengan maksud bercanda'."
       },
@@ -1224,10 +1224,10 @@
         "sentence": "実際に使ってみ（ ___ ）、便利かどうか分かりません。",
         "answer": "ないことには",
         "options": [
-          "ないことには",
-          "たばかりで",
+          "につれて",
           "ようになると",
-          "につれて"
+          "たばかりで",
+          "ないことには"
         ],
         "explanation": "使ってみないことには berarti 'kalau belum mencobanya sendiri'. Klausa berikutnya memakai bentuk negatif 分かりません."
       },
@@ -1252,10 +1252,10 @@
         "sentence": "彼は不安を感じ（ ___ ）、新しい仕事に挑戦した。",
         "answer": "ながらも",
         "options": [
-          "ながらも",
-          "場合は",
+          "ても",
           "にしても",
-          "ても"
+          "場合は",
+          "ながらも"
         ],
         "explanation": "Batang bentuk-ます + ながらも menyatakan konsesi: meskipun merasa cemas, dia tetap mencoba pekerjaan baru."
       },
@@ -1267,9 +1267,9 @@
         "answer": "つもり",
         "options": [
           "つもり",
+          "ばかり",
           "はず",
-          "ところ",
-          "ばかり"
+          "ところ"
         ],
         "explanation": "V bentuk-た + つもりだった menunjukkan anggapan bahwa suatu tindakan sudah dilakukan. Dalam kalimat ini, pembicara mengira semua dokumen telah diserahkan, tetapi ternyata masih kurang satu."
       },
@@ -1280,10 +1280,10 @@
         "sentence": "この料理を一度食べて（ ___ ）。",
         "answer": "ごらん",
         "options": [
-          "ごらん",
-          "ほしい",
+          "つもり",
           "たがる",
-          "つもり"
+          "ごらん",
+          "ほしい"
         ],
         "explanation": "食べてごらん berarti 'coba cicipi'. Ungkapan ini akrab dan tidak cocok untuk semua lawan bicara."
       },
@@ -1294,10 +1294,10 @@
         "sentence": "弟はゲームをして（ ___ ）、宿題をしない。",
         "answer": "ばかりいて",
         "options": [
+          "直して",
           "ばかりいて",
           "上げて",
-          "切って",
-          "直して"
+          "切って"
         ],
         "explanation": "してばかりいて menyatakan bahwa adik terus-menerus bermain gim dan tidak mengerjakan pekerjaan rumah."
       }
@@ -1313,10 +1313,10 @@
         "sentence": "二人はよく話し（ ___ ）、問題を解決した。",
         "answer": "合って",
         "options": [
-          "合って",
+          "直して",
           "切って",
-          "上げて",
-          "直して"
+          "合って",
+          "上げて"
         ],
         "explanation": "話します menjadi batang 話し, lalu ditambah 合う. 話し合う berarti berdiskusi atau saling bertukar pendapat."
       },
@@ -1327,9 +1327,9 @@
         "sentence": "一週間かけて、報告書を書き（ ___ ）。",
         "answer": "上げた",
         "options": [
-          "上げた",
           "込んだ",
           "直した",
+          "上げた",
           "合った"
         ],
         "explanation": "書き上げる berarti menyelesaikan tulisan atau karya sampai tuntas. Kalimat ini memakai bentuk lampau 書き上げた."
@@ -1341,9 +1341,9 @@
         "sentence": "この量は一人では食べ（ ___ ）。",
         "answer": "切れない",
         "options": [
-          "切れない",
-          "上げない",
           "合わない",
+          "上げない",
+          "切れない",
           "通さない"
         ],
         "explanation": "食べ切れない berarti tidak sanggup menghabiskan semuanya. Bentuk ini berasal dari batang 食べ + 切れない."
@@ -1355,10 +1355,10 @@
         "sentence": "彼は長い間、何かを考え（ ___ ）いた。",
         "answer": "込んで",
         "options": [
-          "込んで",
-          "直して",
           "抜いて",
-          "通して"
+          "通して",
+          "込んで",
+          "直して"
         ],
         "explanation": "考え込む berarti tenggelam dalam pikiran atau berpikir secara mendalam. Bentuk て-nya adalah 考え込んで."
       },
@@ -1370,8 +1370,8 @@
         "answer": "直した",
         "options": [
           "直した",
-          "通した",
           "合った",
+          "通した",
           "込んだ"
         ],
         "explanation": "書き直す berarti menulis ulang untuk memperbaiki kesalahan. Bentuk lampau-nya adalah 書き直した."
@@ -1383,9 +1383,9 @@
         "sentence": "何度も失敗したが、最後までやり（ ___ ）。",
         "answer": "抜いた",
         "options": [
+          "込んだ",
           "抜いた",
           "切れない",
-          "込んだ",
           "上げた"
         ],
         "explanation": "やり抜く berarti tetap berusaha sampai akhir meskipun mengalami kesulitan. Kalimat memakai bentuk lampau やり抜いた."
@@ -1397,8 +1397,8 @@
         "sentence": "この小説は面白くて、一日で最後まで読み（ ___ ）。",
         "answer": "通した",
         "options": [
-          "通した",
           "直した",
+          "通した",
           "合った",
           "込んだ"
         ],
@@ -1411,10 +1411,10 @@
         "sentence": "情報が少なすぎて、原因を調べ（ ___ ）。",
         "answer": "ようがない",
         "options": [
+          "ぶりに",
           "ようがない",
-          "ずにはいられない",
           "たて",
-          "ぶりに"
+          "ずにはいられない"
         ],
         "explanation": "調べようがない berarti tidak ada cara untuk menyelidiki. よう mengikuti batang bentuk-ます 調べ."
       },
@@ -1426,9 +1426,9 @@
         "answer": "ずにはいられなかった",
         "options": [
           "ずにはいられなかった",
+          "たものだ",
           "てしょうがなかった",
-          "ふりをした",
-          "たものだ"
+          "ふりをした"
         ],
         "explanation": "笑わない berubah menjadi 笑わずにはいられない, yang berarti tidak bisa menahan diri untuk tertawa."
       },
@@ -1439,9 +1439,9 @@
         "sentence": "日本に来て（ ___ ）、この習慣の意味が分かった。",
         "answer": "はじめて",
         "options": [
-          "はじめて",
-          "たて",
           "ぶりに",
+          "たて",
+          "はじめて",
           "ものだ"
         ],
         "explanation": "日本に来てはじめて berarti baru setelah datang ke Jepang, pembicara memahami arti kebiasaan tersebut."
@@ -1467,10 +1467,10 @@
         "sentence": "子どものころ、毎日この公園で遊んだ（ ___ ）。",
         "answer": "ものだ",
         "options": [
-          "ものだ",
-          "ぶりに",
           "たて",
-          "ようがない"
+          "ようがない",
+          "ぶりに",
+          "ものだ"
         ],
         "explanation": "遊んだものだ mengenang kebiasaan yang sering dilakukan pada masa lalu, bukan satu kejadian tunggal."
       },
@@ -1481,10 +1481,10 @@
         "sentence": "三年（ ___ ）に、先生に会った。",
         "answer": "ぶり",
         "options": [
-          "ぶり",
+          "ふり",
           "ものだ",
           "たて",
-          "ふり"
+          "ぶり"
         ],
         "explanation": "三年ぶりに berarti bertemu lagi setelah jeda tiga tahun. ぶり mengikuti keterangan jangka waktu."
       },
@@ -1496,8 +1496,8 @@
         "answer": "ふり",
         "options": [
           "ふり",
-          "よう",
           "上げ",
+          "よう",
           "ぶり"
         ],
         "explanation": "知らないふりをする berarti berpura-pura tidak tahu. Untuk kata kerja, bentuk biasa dapat langsung diikuti ふり."
@@ -1509,10 +1509,10 @@
         "sentence": "困ったときは、お互いに助け（ ___ ）ましょう。",
         "answer": "合い",
         "options": [
+          "通し",
           "合い",
-          "抜き",
           "切り",
-          "通し"
+          "抜き"
         ],
         "explanation": "助け合う berarti saling membantu. Kalimat memakai bentuk ajakan sopan 助け合いましょう."
       },
@@ -1523,10 +1523,10 @@
         "sentence": "機械の故障は、部品を一つ交換して（ ___ ）。",
         "answer": "済みました",
         "options": [
-          "済みました",
-          "始まりました",
           "切れました",
-          "合いました"
+          "済みました",
+          "合いました",
+          "始まりました"
         ],
         "explanation": "交換して済みました berarti kerusakan itu cukup diatasi dengan mengganti satu komponen. Pola V bentuk-て + 済む menyoroti tindakan yang cukup untuk menyelesaikan urusan."
       },
@@ -1537,10 +1537,10 @@
         "sentence": "締め切りが近いので、迷っている（ ___ ）。",
         "answer": "場合じゃない",
         "options": [
-          "場合じゃない",
-          "どころか",
+          "わけがない",
           "うちに",
-          "わけがない"
+          "どころか",
+          "場合じゃない"
         ],
         "explanation": "迷っている場合じゃない berarti 'ini bukan saatnya ragu-ragu' karena batas waktu sudah dekat."
       },
@@ -1551,10 +1551,10 @@
         "sentence": "ここで文句を言っても（ ___ ）。",
         "answer": "始まらない",
         "options": [
-          "始まらない",
+          "向ける",
           "済む",
           "上げる",
-          "向ける"
+          "始まらない"
         ],
         "explanation": "文句を言っても始まらない berarti mengeluh di sini tidak akan menyelesaikan apa pun."
       },
@@ -1584,10 +1584,10 @@
         "sentence": "<ruby>部長<rt>ぶちょう</rt></ruby>に（ ___ ）、<ruby>私<rt>わたし</rt></ruby>が<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>説明<rt>せつめい</rt></ruby>します。",
         "answer": "<ruby>代わって<rt>かわって</rt></ruby>",
         "options": [
-          "<ruby>代わって<rt>かわって</rt></ruby>",
+          "<ruby>別として<rt>べつとして</rt></ruby>",
           "<ruby>反して<rt>はんして</rt></ruby>",
           "かかわって",
-          "<ruby>別として<rt>べつとして</rt></ruby>"
+          "<ruby>代わって<rt>かわって</rt></ruby>"
         ],
         "explanation": "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>代わって<rt>かわって</rt></ruby> berarti 'mewakili／menggantikan kepala bagian'; pembicara melakukan penjelasan sebagai penggantinya."
       },
@@ -1598,10 +1598,10 @@
         "sentence": "<ruby>少し<rt>すこし</rt></ruby><ruby>難しい<rt>むずかしい</rt></ruby>ですが、<ruby>私<rt>わたし</rt></ruby>にもできないことは（ ___ ）。",
         "answer": "ありません",
         "options": [
-          "ありません",
+          "いません",
           "しません",
-          "なりません",
-          "いません"
+          "ありません",
+          "なりません"
         ],
         "explanation": "できないことはありません berarti bukan berarti tidak bisa; masih ada kemungkinan untuk melakukannya."
       },
@@ -1612,10 +1612,10 @@
         "sentence": "いくら<ruby>説明<rt>せつめい</rt></ruby>して（ ___ ）、<ruby>彼<rt>かれ</rt></ruby>は<ruby>納得<rt>なっとく</rt></ruby>しなかった。",
         "answer": "も",
         "options": [
-          "も",
+          "から",
           "ば",
-          "ので",
-          "から"
+          "も",
+          "ので"
         ],
         "explanation": "いくら～ても menyatakan bahwa hasil tidak berubah meskipun usaha atau tingkatnya ditambah."
       },
@@ -1626,10 +1626,10 @@
         "sentence": "たとえ<ruby>雨<rt>あめ</rt></ruby>が<ruby>降っ<rt>ふっ</rt></ruby>（ ___ ）、<ruby>試合<rt>しあい</rt></ruby>を<ruby>続けます<rt>つづけます</rt></ruby>。",
         "answer": "ても",
         "options": [
-          "ても",
-          "ので",
+          "から",
           "たら",
-          "から"
+          "ても",
+          "ので"
         ],
         "explanation": "たとえ～ても menyatakan bahwa keputusan atau hasil tetap berlaku sekalipun kondisi tersebut terjadi."
       },
@@ -1640,10 +1640,10 @@
         "sentence": "<ruby>時間<rt>じかん</rt></ruby>さえあれ（ ___ ）、<ruby>手伝えます<rt>てつだえます</rt></ruby>。",
         "answer": "ば",
         "options": [
-          "ば",
-          "ても",
           "ので",
-          "なら"
+          "なら",
+          "ても",
+          "ば"
         ],
         "explanation": "さえ～ば menekankan bahwa satu syarat minimum saja sudah cukup."
       },
@@ -1654,9 +1654,9 @@
         "sentence": "<ruby>今年<rt>ことし</rt></ruby>（ ___ ）JLPT N3に<ruby>合格<rt>ごうかく</rt></ruby>したいです。",
         "answer": "こそ",
         "options": [
+          "まで",
           "こそ",
           "しか",
-          "まで",
           "ほど"
         ],
         "explanation": "こそ menekankan unsur sebelumnya. <ruby>今年<rt>ことし</rt></ruby>こそ berarti 'tahun ini benar-benar ingin／harus'; partikel ini memberi penekanan pada waktu yang disebutkan."
@@ -1668,10 +1668,10 @@
         "sentence": "この<ruby>機械<rt>きかい</rt></ruby>は<ruby>四時間<rt>よじかん</rt></ruby>（ ___ ）に<ruby>点検<rt>てんけん</rt></ruby>してください。",
         "answer": "ごと",
         "options": [
-          "ごと",
           "<ruby>向き<rt>むき</rt></ruby>",
           "だらけ",
-          "<ruby>途中<rt>とちゅう</rt></ruby>"
+          "<ruby>途中<rt>とちゅう</rt></ruby>",
+          "ごと"
         ],
         "explanation": "<ruby>四時間<rt>よじかん</rt></ruby>ごとに berarti 'setiap empat jam'. ごとに menunjukkan bahwa pemeriksaan dilakukan berulang pada setiap interval waktu tersebut."
       },
@@ -1682,10 +1682,10 @@
         "sentence": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>少し<rt>すこし</rt></ruby><ruby>疲れ<rt>つかれ</rt></ruby>（ ___ ）です。",
         "answer": "<ruby>気味<rt>ぎみ</rt></ruby>",
         "options": [
-          "<ruby>気味<rt>ぎみ</rt></ruby>",
-          "だらけ",
           "<ruby>向け<rt>むけ</rt></ruby>",
-          "ごと"
+          "だらけ",
+          "ごと",
+          "<ruby>気味<rt>ぎみ</rt></ruby>"
         ],
         "explanation": "<ruby>疲れ<rt>つかれ</rt></ruby><ruby>気味<rt>ぎみ</rt></ruby> berarti agak lelah atau menunjukkan gejala kelelahan."
       },
@@ -1696,9 +1696,9 @@
         "sentence": "この<ruby>文章<rt>ぶんしょう</rt></ruby>は<ruby>間違い<rt>まちがい</rt></ruby>（ ___ ）です。",
         "answer": "だらけ",
         "options": [
+          "ごと",
           "だらけ",
           "<ruby>向き<rt>むき</rt></ruby>",
-          "ごと",
           "<ruby>気味<rt>ぎみ</rt></ruby>"
         ],
         "explanation": "<ruby>間違い<rt>まちがい</rt></ruby>だらけ berarti penuh dengan kesalahan dan biasanya bernada negatif."
@@ -1724,10 +1724,10 @@
         "sentence": "これは<ruby>観光客<rt>かんこうきゃく</rt></ruby>（ ___ ）の<ruby>案内<rt>あんない</rt></ruby>です。",
         "answer": "<ruby>向け<rt>むけ</rt></ruby>",
         "options": [
-          "<ruby>向け<rt>むけ</rt></ruby>",
-          "<ruby>向き<rt>むき</rt></ruby>",
           "ごと",
-          "<ruby>気味<rt>ぎみ</rt></ruby>"
+          "<ruby>向け<rt>むけ</rt></ruby>",
+          "<ruby>気味<rt>ぎみ</rt></ruby>",
+          "<ruby>向き<rt>むき</rt></ruby>"
         ],
         "explanation": "<ruby>観光客<rt>かんこうきゃく</rt></ruby><ruby>向け<rt>むけ</rt></ruby> berarti informasi yang disiapkan khusus untuk wisatawan."
       },
@@ -1739,9 +1739,9 @@
         "answer": "よっては",
         "options": [
           "よっては",
-          "よって",
           "<ruby>応じて<rt>おうじて</rt></ruby>",
-          "<ruby>対して<rt>たいして</rt></ruby>"
+          "<ruby>対して<rt>たいして</rt></ruby>",
+          "よって"
         ],
         "explanation": "<ruby>人<rt>ひと</rt></ruby>によっては berarti 'bagi sebagian orang'. Bentuk によっては menekankan adanya variasi pada kasus tertentu."
       },
@@ -1752,10 +1752,10 @@
         "sentence": "<ruby>夕方<rt>ゆうがた</rt></ruby>から<ruby>夜<rt>よる</rt></ruby>（ ___ ）かけて、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降る<rt>ふる</rt></ruby>でしょう。",
         "answer": "に",
         "options": [
-          "に",
-          "を",
+          "で",
           "が",
-          "で"
+          "に",
+          "を"
         ],
         "explanation": "から～にかけて menyatakan rentang waktu atau wilayah yang kira-kira dari titik awal hingga akhir."
       },
@@ -1767,9 +1767,9 @@
         "answer": "をはじめ",
         "options": [
           "をはじめ",
+          "にとって",
           "に<ruby>対して<rt>たいして</rt></ruby>",
-          "によって",
-          "にとって"
+          "によって"
         ],
         "explanation": "をはじめ memperkenalkan contoh utama sebelum menyebut banyak contoh lain."
       },
@@ -1780,10 +1780,10 @@
         "sentence": "<ruby>簡単<rt>かんたん</rt></ruby>だと<ruby>思いました<rt>おもいました</rt></ruby>。ところ（ ___ ）、とても<ruby>難しかった<rt>むずかしかった</rt></ruby>です。",
         "answer": "が",
         "options": [
-          "が",
-          "で",
+          "を",
           "に",
-          "を"
+          "が",
+          "で"
         ],
         "explanation": "ところが memperkenalkan hasil yang tidak sesuai dengan dugaan sebelumnya."
       },
@@ -1795,8 +1795,8 @@
         "answer": "から",
         "options": [
           "から",
-          "ので",
           "のに",
+          "ので",
           "まで"
         ],
         "explanation": "なぜなら biasanya diikuti alasan yang diakhiri からだ／からです."
@@ -1808,8 +1808,8 @@
         "sentence": "<ruby>駅<rt>えき</rt></ruby>へ<ruby>行く<rt>いく</rt></ruby>（ ___ ）で、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会いました<rt>あいました</rt></ruby>。",
         "answer": "<ruby>途中<rt>とちゅう</rt></ruby>",
         "options": [
-          "<ruby>途中<rt>とちゅう</rt></ruby>",
           "<ruby>結果<rt>けっか</rt></ruby>",
+          "<ruby>途中<rt>とちゅう</rt></ruby>",
           "<ruby>代わり<rt>かわり</rt></ruby>",
           "<ruby>範囲<rt>はんい</rt></ruby>"
         ],
@@ -1823,9 +1823,9 @@
         "answer": "というのは",
         "options": [
           "というのは",
-          "というより",
           "ということだ",
-          "としたら"
+          "としたら",
+          "というより"
         ],
         "explanation": "<ruby>敬語<rt>けいご</rt></ruby>というのは memperkenalkan istilah <ruby>敬語<rt>けいご</rt></ruby> untuk kemudian diberi definisi atau penjelasan."
       },
@@ -1836,10 +1836,10 @@
         "sentence": "<ruby>健康<rt>けんこう</rt></ruby>のために、<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>歩<rt>ある</rt></ruby>くことに（ ___ ）。",
         "answer": "している",
         "options": [
+          "した",
           "している",
           "なっている",
-          "する",
-          "した"
+          "する"
         ],
         "explanation": "Kata kerja bentuk kamus + ことにしている menyatakan keputusan pribadi yang terus dijalankan sebagai aturan atau kebiasaan. Karena ini keputusan pembicara sendiri, bentuk yang tepat adalah している."
       },
@@ -1852,8 +1852,8 @@
         "options": [
           "なっている",
           "している",
-          "しておく",
-          "なっていた"
+          "なっていた",
+          "しておく"
         ],
         "explanation": "～ことになっている menjelaskan ketentuan yang berlaku di suatu organisasi atau kelompok. Aturan ini bukan keputusan pribadi pembicara."
       },
@@ -1864,10 +1864,10 @@
         "sentence": "この<ruby>機械<rt>きかい</rt></ruby>は、ボタンを<ruby>押<rt>お</rt></ruby>すと<ruby>自動<rt>じどう</rt></ruby>で<ruby>止<rt>と</rt></ruby>まる（ ___ ）。",
         "answer": "ようになっている",
         "options": [
-          "ようになっている",
-          "ことにしている",
           "ことになっている",
-          "ようにしている"
+          "ことにしている",
+          "ようにしている",
+          "ようになっている"
         ],
         "explanation": "～ようになっている menyatakan bahwa mesin atau sistem dirancang agar suatu hal terjadi secara otomatis. Kalimat ini menjelaskan mekanisme mesin, bukan kebiasaan seseorang."
       }
@@ -1883,9 +1883,9 @@
         "sentence": "式のあとで、二人は（ ___ ）をした。",
         "answer": "握手",
         "options": [
-          "握手",
-          "暗記",
           "引用",
+          "暗記",
+          "握手",
           "演技"
         ],
         "explanation": "握手（あくしゅ）berarti jabat tangan atau tindakan berjabat tangan."
@@ -1897,10 +1897,10 @@
         "sentence": "作文に（ ___ ）があったので、直しました。",
         "answer": "誤り",
         "options": [
-          "誤り",
+          "祝い",
           "現れ",
-          "辺り",
-          "祝い"
+          "誤り",
+          "辺り"
         ],
         "explanation": "誤り（あやまり）berarti kesalahan atau kekeliruan."
       },
@@ -1926,9 +1926,9 @@
         "answer": "暗記",
         "options": [
           "暗記",
-          "印刷",
+          "依頼",
           "引用",
-          "依頼"
+          "印刷"
         ],
         "explanation": "暗記（あんき）berarti hafalan atau tindakan menghafal."
       },
@@ -1940,9 +1940,9 @@
         "answer": "移動",
         "options": [
           "移動",
-          "引退",
+          "横断",
           "演技",
-          "横断"
+          "引退"
         ],
         "explanation": "移動（いどう）berarti perpindahan atau pergerakan."
       },
@@ -1953,10 +1953,10 @@
         "sentence": "この行為は、法律への（ ___ ）にあたります。",
         "answer": "違反",
         "options": [
-          "違反",
           "一致",
-          "依頼",
-          "引用"
+          "違反",
+          "引用",
+          "依頼"
         ],
         "explanation": "違反（いはん）berarti pelanggaran terhadap aturan atau hukum."
       },
@@ -1967,10 +1967,10 @@
         "sentence": "この料理には、少し（ ___ ）を使います。",
         "answer": "油",
         "options": [
-          "油",
-          "板",
           "穴",
-          "泡"
+          "板",
+          "泡",
+          "油"
         ],
         "explanation": "油（あぶら）berarti minyak; dalam konteks makanan, biasanya minyak untuk memasak."
       },
@@ -1981,10 +1981,10 @@
         "sentence": "この地域では、夜間の（ ___ ）も受けられます。",
         "answer": "医療",
         "options": [
-          "医療",
+          "永遠",
           "栄養",
           "衛星",
-          "永遠"
+          "医療"
         ],
         "explanation": "医療（いりょう）berarti perawatan atau layanan medis."
       },
@@ -1995,10 +1995,10 @@
         "sentence": "この資料は明日までに（ ___ ）してください。",
         "answer": "印刷",
         "options": [
-          "印刷",
-          "演奏",
           "演説",
-          "引用"
+          "引用",
+          "印刷",
+          "演奏"
         ],
         "explanation": "印刷（いんさつ）berarti pencetakan atau proses mencetak."
       },
@@ -2009,10 +2009,10 @@
         "sentence": "レポートを書くときは、本から文章を（ ___ ）する場合があります。",
         "answer": "引用",
         "options": [
-          "引用",
           "暗記",
-          "握手",
-          "引退"
+          "引用",
+          "引退",
+          "握手"
         ],
         "explanation": "引用（いんよう）berarti kutipan atau tindakan mengutip."
       },
@@ -2023,10 +2023,10 @@
         "sentence": "秋になると、田んぼでは（ ___ ）が実ります。",
         "answer": "稲",
         "options": [
-          "稲",
+          "牛",
           "嵐",
           "泉",
-          "牛"
+          "稲"
         ],
         "explanation": "稲（いね）adalah tanaman padi yang tumbuh di sawah; setelah dipanen dan diolah, hasilnya menjadi beras."
       },
@@ -2037,10 +2037,10 @@
         "sentence": "健康のために、（ ___ ）のバランスに気をつけています。",
         "answer": "栄養",
         "options": [
-          "栄養",
           "医療",
-          "汚染",
-          "永遠"
+          "永遠",
+          "栄養",
+          "汚染"
         ],
         "explanation": "栄養（えいよう）berarti nutrisi atau gizi."
       },
@@ -2051,8 +2051,8 @@
         "sentence": "彼女はいつも明るい（ ___ ）を見せてくれます。",
         "answer": "笑顔",
         "options": [
-          "笑顔",
           "老い",
+          "笑顔",
           "痛み",
           "現れ"
         ],
@@ -2065,10 +2065,10 @@
         "sentence": "川の水の（ ___ ）を防ぐ必要があります。",
         "answer": "汚染",
         "options": [
+          "演技",
           "汚染",
           "栄養",
-          "異常",
-          "演技"
+          "異常"
         ],
         "explanation": "汚染（おせん）berarti pencemaran atau polusi."
       },
@@ -2079,10 +2079,10 @@
         "sentence": "大切なことは、相手に自分の考えを正しく（ ___ ）ことです。",
         "answer": "伝える",
         "options": [
-          "伝える",
-          "暗記する",
           "移動する",
-          "横断する"
+          "横断する",
+          "暗記する",
+          "伝える"
         ],
         "explanation": "伝える（つたえる）berarti menyampaikan informasi, perasaan, atau pendapat kepada orang lain."
       }
@@ -2098,10 +2098,10 @@
         "sentence": "この商品の（ ___ ）は、去年より少し高くなりました。",
         "answer": "価格",
         "options": [
-          "価格",
-          "外交",
           "観察",
-          "管理"
+          "外交",
+          "管理",
+          "価格"
         ],
         "explanation": "価格（かかく）berarti harga atau nilai jual suatu barang."
       },
@@ -2112,10 +2112,10 @@
         "sentence": "二つの国の（ ___ ）についてニュースで説明していました。",
         "answer": "外交",
         "options": [
+          "競技",
           "外交",
-          "家事",
           "観光",
-          "競技"
+          "家事"
         ],
         "explanation": "外交（がいこう）berarti diplomasi atau hubungan luar negeri."
       },
@@ -2126,10 +2126,10 @@
         "sentence": "その大学には、世界的に有名な（ ___ ）がいます。",
         "answer": "学者",
         "options": [
-          "学者",
-          "観客",
           "機嫌",
-          "金庫"
+          "金庫",
+          "学者",
+          "観客"
         ],
         "explanation": "学者（がくしゃ）berarti ilmuwan atau cendekiawan yang menekuni bidang ilmu tertentu."
       },
@@ -2140,10 +2140,10 @@
         "sentence": "彼は一人で留学する（ ___ ）ができています。",
         "answer": "覚悟",
         "options": [
-          "覚悟",
           "我慢",
-          "観客",
-          "勘定"
+          "勘定",
+          "覚悟",
+          "観客"
         ],
         "explanation": "覚悟（かくご）berarti tekad atau kesiapan mental untuk menghadapi sesuatu."
       },
@@ -2155,9 +2155,9 @@
         "answer": "がっかり",
         "options": [
           "がっかり",
-          "外交",
           "観客",
-          "金庫"
+          "金庫",
+          "外交"
         ],
         "explanation": "がっかりする berarti merasa kecewa ketika hasil atau keadaan tidak sesuai harapan."
       },
@@ -2168,10 +2168,10 @@
         "sentence": "父は会社の（ ___ ）について勉強しています。",
         "answer": "株",
         "options": [
-          "株",
           "金庫",
+          "金属",
           "金銭",
-          "金属"
+          "株"
         ],
         "explanation": "株（かぶ）dapat berarti saham atau bagian kepemilikan perusahaan."
       },
@@ -2182,9 +2182,9 @@
         "sentence": "もう少し（ ___ ）してください。",
         "answer": "我慢",
         "options": [
+          "感心",
           "我慢",
           "覚悟",
-          "感心",
           "供給"
         ],
         "explanation": "我慢（がまん）berarti kesabaran atau tindakan menahan diri."
@@ -2196,10 +2196,10 @@
         "sentence": "大学では好きな（ ___ ）を選ぶことができます。",
         "answer": "科目",
         "options": [
-          "科目",
           "学期",
           "学者",
-          "学問"
+          "学問",
+          "科目"
         ],
         "explanation": "科目（かもく）berarti mata pelajaran atau mata kuliah."
       },
@@ -2212,8 +2212,8 @@
         "options": [
           "観客",
           "患者",
-          "教授",
-          "技師"
+          "技師",
+          "教授"
         ],
         "explanation": "観客（かんきゃく）berarti penonton atau hadirin."
       },
@@ -2224,10 +2224,10 @@
         "sentence": "鳥の行動を毎日（ ___ ）しています。",
         "answer": "観察",
         "options": [
-          "観察",
+          "外出",
           "観光",
-          "開始",
-          "外出"
+          "観察",
+          "開始"
         ],
         "explanation": "観察（かんさつ）berarti pengamatan atau observasi."
       },
@@ -2239,8 +2239,8 @@
         "answer": "学習",
         "options": [
           "学習",
-          "観客",
           "株",
+          "観客",
           "金属"
         ],
         "explanation": "学習（がくしゅう）berarti kegiatan belajar atau mempelajari sesuatu secara teratur."
@@ -2253,8 +2253,8 @@
         "answer": "関する",
         "options": [
           "関する",
-          "感じる",
           "帰宅",
+          "感じる",
           "供給"
         ],
         "explanation": "関する（かんする）berarti berkaitan dengan atau mengenai suatu topik."
@@ -2266,10 +2266,10 @@
         "sentence": "会社の情報を正しく（ ___ ）する必要があります。",
         "answer": "管理",
         "options": [
-          "管理",
-          "観察",
           "吸収",
-          "救助"
+          "観察",
+          "救助",
+          "管理"
         ],
         "explanation": "管理（かんり）berarti pengelolaan atau manajemen."
       },
@@ -2280,10 +2280,10 @@
         "sentence": "今朝は父の（ ___ ）がよく、朝から楽しそうに話していました。",
         "answer": "機嫌",
         "options": [
+          "疑問",
           "機嫌",
-          "気候",
           "強力",
-          "疑問"
+          "気候"
         ],
         "explanation": "機嫌（きげん）berarti suasana hati atau keadaan perasaan seseorang."
       },
@@ -2294,10 +2294,10 @@
         "sentence": "この地域には新しい（ ___ ）ができました。",
         "answer": "企業",
         "options": [
+          "局",
           "企業",
-          "機関",
           "議会",
-          "局"
+          "機関"
         ],
         "explanation": "企業（きぎょう）berarti perusahaan atau badan usaha."
       }
@@ -2313,8 +2313,8 @@
         "sentence": "意味が似ている二つの言葉を正しく（ ___ ）する必要があります。",
         "answer": "区別",
         "options": [
-          "区別",
           "比較",
+          "区別",
           "計算",
           "管理"
         ],
@@ -2327,10 +2327,10 @@
         "sentence": "説明が分かりにくいので、もっと（ ___ ）的な例を挙げてください。",
         "answer": "具体",
         "options": [
-          "具体",
-          "抽象",
           "複雑",
-          "幸福"
+          "具体",
+          "幸福",
+          "抽象"
         ],
         "explanation": "具体（ぐたい） berarti konkret atau spesifik. 具体的（ぐたいてき） berarti bersifat konkret."
       },
@@ -2355,10 +2355,10 @@
         "sentence": "その経験は彼に大きな（ ___ ）を与えました。",
         "answer": "苦痛",
         "options": [
-          "苦痛",
-          "安心",
           "喜び",
-          "幸福"
+          "苦痛",
+          "幸福",
+          "安心"
         ],
         "explanation": "苦痛（くつう） berarti rasa sakit atau penderitaan, baik secara fisik maupun emosional."
       },
@@ -2369,10 +2369,10 @@
         "sentence": "このクラスは、学習内容によって三つの（ ___ ）に分かれています。",
         "answer": "組",
         "options": [
-          "組",
+          "劇場",
           "国民",
           "国家",
-          "劇場"
+          "組"
         ],
         "explanation": "組（くみ） berarti kelompok, regu, kelas, pasangan, atau satu set, bergantung pada konteks."
       },
@@ -2383,10 +2383,10 @@
         "sentence": "叔父は小さな会社を三十年間（ ___ ）しています。",
         "answer": "経営",
         "options": [
-          "経営",
-          "建設",
+          "計算",
           "建築",
-          "計算"
+          "経営",
+          "建設"
         ],
         "explanation": "経営（けいえい）する berarti mengelola atau menjalankan usaha maupun perusahaan."
       },
@@ -2397,10 +2397,10 @@
         "sentence": "合計金額を出すために、費用をもう一度（ ___ ）してください。",
         "answer": "計算",
         "options": [
+          "説明",
           "計算",
           "区別",
-          "観察",
-          "説明"
+          "観察"
         ],
         "explanation": "計算（けいさん）する berarti menghitung atau melakukan perhitungan."
       },
@@ -2412,9 +2412,9 @@
         "answer": "建設",
         "options": [
           "建設",
-          "建築",
           "修理",
-          "管理"
+          "管理",
+          "建築"
         ],
         "explanation": "建設（けんせつ）する berarti membangun atau mendirikan fasilitas dan infrastruktur, seperti jalan dan jembatan."
       },
@@ -2425,10 +2425,10 @@
         "sentence": "彼女は日本の伝統的な（ ___ ）に強い関心を持っています。",
         "answer": "芸術",
         "options": [
-          "芸術",
-          "言語",
           "憲法",
-          "産業"
+          "言語",
+          "産業",
+          "芸術"
         ],
         "explanation": "芸術（げいじゅつ） berarti seni atau kesenian dalam arti luas."
       },
@@ -2439,10 +2439,10 @@
         "sentence": "木造の家を（ ___ ）するには、専門的な技術が必要です。",
         "answer": "建築",
         "options": [
-          "建築",
           "経営",
-          "計算",
-          "区別"
+          "区別",
+          "建築",
+          "計算"
         ],
         "explanation": "建築（けんちく）する berarti membangun gedung atau bangunan. Kata ini juga berkaitan dengan bidang arsitektur."
       },
@@ -2467,10 +2467,10 @@
         "sentence": "週末に、新しい演劇を見るために（ ___ ）へ行きました。",
         "answer": "劇場",
         "options": [
-          "劇場",
+          "工場",
           "国会",
-          "学校",
-          "工場"
+          "劇場",
+          "学校"
         ],
         "explanation": "劇場（げきじょう） berarti gedung pertunjukan atau teater."
       },
@@ -2481,10 +2481,10 @@
         "sentence": "来週、大学で日本文化について（ ___ ）する予定です。",
         "answer": "講演",
         "options": [
-          "講演",
           "計算",
+          "比較",
           "建築",
-          "比較"
+          "講演"
         ],
         "explanation": "講演（こうえん）する berarti menyampaikan ceramah atau kuliah umum."
       },
@@ -2496,9 +2496,9 @@
         "answer": "煙",
         "options": [
           "煙",
-          "氷",
+          "組",
           "小麦",
-          "組"
+          "氷"
         ],
         "explanation": "煙（けむり） berarti asap yang keluar dari api, mesin, cerobong, atau sumber lainnya."
       },
@@ -2509,9 +2509,9 @@
         "sentence": "日本語やインドネシア語は、どちらも一つの（ ___ ）です。",
         "answer": "言語",
         "options": [
-          "言語",
           "芸術",
           "劇場",
+          "言語",
           "国家"
         ],
         "explanation": "言語（げんご） berarti bahasa sebagai sistem komunikasi."
@@ -2529,9 +2529,9 @@
         "answer": "支給",
         "options": [
           "支給",
+          "推薦",
           "支出",
-          "消費",
-          "推薦"
+          "消費"
         ],
         "explanation": "支給（しきゅう）する berarti memberikan atau menyalurkan sesuatu seperti tunjangan kepada penerimanya."
       },
@@ -2542,10 +2542,10 @@
         "sentence": "今月は予定外の修理があり、会社の（ ___ ）が増えた。",
         "answer": "支出",
         "options": [
-          "支出",
+          "職業",
           "需要",
-          "睡眠",
-          "職業"
+          "支出",
+          "睡眠"
         ],
         "explanation": "支出（ししゅつ） berarti uang yang dikeluarkan atau pengeluaran."
       },
@@ -2556,9 +2556,9 @@
         "sentence": "道路が凍っている。（ ___ ）、今日は電車で行くことにした。",
         "answer": "したがって",
         "options": [
+          "正直",
           "したがって",
           "しかも",
-          "正直",
           "次第"
         ],
         "explanation": "したがって memperkenalkan akibat atau kesimpulan logis dari informasi sebelumnya: 'oleh karena itu'."
@@ -2570,9 +2570,9 @@
         "sentence": "新しい先生は学生一人一人を丁寧に（ ___ ）している。",
         "answer": "指導",
         "options": [
-          "指導",
           "推薦",
           "診察",
+          "指導",
           "支給"
         ],
         "explanation": "指導（しどう）する berarti membimbing, mengajar, atau memberikan arahan."
@@ -2584,9 +2584,9 @@
         "sentence": "この地域の（ ___ ）は、駅前の開発について話し合った。",
         "answer": "住民",
         "options": [
-          "住民",
           "住宅",
           "首都",
+          "住民",
           "周囲"
         ],
         "explanation": "住民（じゅうみん） berarti orang-orang yang tinggal di suatu wilayah atau warga setempat."
@@ -2598,10 +2598,10 @@
         "sentence": "駅の近くに新しい（ ___ ）が建てられた。",
         "answer": "住宅",
         "options": [
-          "住宅",
           "住民",
+          "食品",
           "職業",
-          "食品"
+          "住宅"
         ],
         "explanation": "住宅（じゅうたく） berarti rumah tinggal atau bangunan hunian."
       },
@@ -2612,10 +2612,10 @@
         "sentence": "出張のときは、駅に近いホテルに（ ___ ）することが多い。",
         "answer": "宿泊",
         "options": [
-          "宿泊",
           "進学",
-          "消費",
-          "診察"
+          "宿泊",
+          "診察",
+          "消費"
         ],
         "explanation": "宿泊（しゅくはく）する berarti menginap atau tinggal sementara di tempat penginapan."
       },
@@ -2626,9 +2626,9 @@
         "sentence": "大学で勉強を続けるために、（ ___ ）を受けることにした。",
         "answer": "奨学金",
         "options": [
-          "奨学金",
-          "支払",
           "食料",
+          "支払",
+          "奨学金",
           "睡眠"
         ],
         "explanation": "奨学金（しょうがくきん） berarti beasiswa atau bantuan biaya pendidikan."
@@ -2641,8 +2641,8 @@
         "answer": "職業",
         "options": [
           "職業",
-          "需要",
           "周囲",
+          "需要",
           "首都"
         ],
         "explanation": "職業（しょくぎょう） berarti profesi atau pekerjaan yang ditekuni seseorang."
@@ -2656,8 +2656,8 @@
         "options": [
           "診察",
           "指導",
-          "信頼",
-          "推薦"
+          "推薦",
+          "信頼"
         ],
         "explanation": "診察（しんさつ）する berarti memeriksa pasien, biasanya dilakukan oleh dokter atau tenaga medis."
       },
@@ -2669,9 +2669,9 @@
         "answer": "睡眠",
         "options": [
           "睡眠",
+          "需要",
           "神経",
-          "酸素",
-          "需要"
+          "酸素"
         ],
         "explanation": "睡眠（すいみん） berarti tidur atau waktu yang digunakan untuk tidur."
       },
@@ -2682,10 +2682,10 @@
         "sentence": "先生は彼を研究発表の代表として（ ___ ）した。",
         "answer": "推薦",
         "options": [
-          "推薦",
+          "診察",
           "指導",
           "支給",
-          "診察"
+          "推薦"
         ],
         "explanation": "推薦（すいせん）する berarti merekomendasikan seseorang atau sesuatu untuk suatu tujuan."
       },
@@ -2696,10 +2696,10 @@
         "sentence": "この店では、地元で作られた新鮮な（ ___ ）を販売している。",
         "answer": "食品",
         "options": [
+          "奨学金",
           "食品",
-          "食料",
           "住宅",
-          "奨学金"
+          "食料"
         ],
         "explanation": "食品（しょくひん） berarti produk atau bahan makanan yang dijual atau dikonsumsi."
       },
@@ -2710,10 +2710,10 @@
         "sentence": "災害に備えて、家庭に十分な（ ___ ）を保管しておく。",
         "answer": "食料",
         "options": [
-          "食料",
           "食品",
           "支出",
-          "支払"
+          "支払",
+          "食料"
         ],
         "explanation": "食料（しょくりょう） menekankan makanan sebagai persediaan atau kebutuhan pangan."
       },
@@ -2724,10 +2724,10 @@
         "sentence": "準備ができ（ ___ ）、出発します。",
         "answer": "次第",
         "options": [
-          "次第",
           "しかも",
+          "正直",
           "したがって",
-          "正直"
+          "次第"
         ],
         "explanation": "Batang kata kerja bentuk-ます + 次第（しだい） berarti 'segera setelah ...'. 準備ができ次第 berarti 'segera setelah persiapan selesai'."
       }
@@ -2743,10 +2743,10 @@
         "sentence": "この図書館では、利用時間を（ ___ ）しています。",
         "answer": "制限",
         "options": [
-          "制限",
           "節約",
           "確認",
-          "注ぐ"
+          "注ぐ",
+          "制限"
         ],
         "explanation": "制限する（せいげんする） berarti membatasi atau menetapkan batas tertentu. Dalam kalimat ini, waktu penggunaan perpustakaan dibatasi."
       },
@@ -2757,10 +2757,10 @@
         "sentence": "この装置は自動で動きます。（ ___ ）、人が操作する必要はありません。",
         "answer": "すなわち",
         "options": [
-          "すなわち",
-          "それでも",
           "それとも",
-          "だけど"
+          "それでも",
+          "だけど",
+          "すなわち"
         ],
         "explanation": "すなわち digunakan untuk menyatakan kembali atau memperjelas informasi dengan kata lain."
       },
@@ -2771,10 +2771,10 @@
         "sentence": "彼は問題の本質を見抜く（ ___ ）観察力を持っている。",
         "answer": "鋭い",
         "options": [
-          "鋭い",
           "清潔",
           "贅沢",
-          "相当"
+          "相当",
+          "鋭い"
         ],
         "explanation": "鋭い（するどい） berarti tajam. Kata ini juga menggambarkan pengamatan, pertanyaan, atau pemikiran yang sangat peka dan tepat."
       },
@@ -2785,9 +2785,9 @@
         "sentence": "この動物は、もう（ ___ ）してしまった。",
         "answer": "絶滅",
         "options": [
+          "節約",
           "絶滅",
           "成長",
-          "節約",
           "制限"
         ],
         "explanation": "絶滅する（ぜつめつする） berarti mengalami kepunahan atau menjadi punah."
@@ -2799,8 +2799,8 @@
         "sentence": "彼女は明るい（ ___ ）で、誰とでもすぐに話せる。",
         "answer": "性格",
         "options": [
-          "性格",
           "精神",
+          "性格",
           "世間",
           "大半"
         ],
@@ -2813,10 +2813,10 @@
         "sentence": "水不足に備えて、家庭でも水を（ ___ ）する必要がある。",
         "answer": "節約",
         "options": [
-          "節約",
-          "制限",
           "注ぐ",
-          "備える"
+          "備える",
+          "節約",
+          "制限"
         ],
         "explanation": "節約する（せつやくする） berarti menghemat penggunaan uang, air, energi, atau sumber daya lainnya."
       },
@@ -2827,10 +2827,10 @@
         "sentence": "食品を扱う場所では、手や道具を（ ___ ）に保つ必要がある。",
         "answer": "清潔",
         "options": [
-          "清潔",
-          "贅沢",
           "鋭い",
-          "相当"
+          "相当",
+          "清潔",
+          "贅沢"
         ],
         "explanation": "清潔（せいけつ） berarti bersih dan higienis. Pola 清潔に保つ berarti menjaga agar tetap bersih."
       },
@@ -2841,10 +2841,10 @@
         "sentence": "困難な状況でも、強い（ ___ ）を持って努力を続けた。",
         "answer": "精神",
         "options": [
-          "精神",
-          "性格",
           "大気",
-          "速度"
+          "精神",
+          "速度",
+          "性格"
         ],
         "explanation": "精神（せいしん） berarti pikiran, jiwa, atau semangat. 強い精神 berarti semangat atau mental yang kuat."
       },
@@ -2855,10 +2855,10 @@
         "sentence": "休日には、少し（ ___ ）な食事を楽しんだ。",
         "answer": "贅沢",
         "options": [
-          "贅沢",
-          "清潔",
+          "相当",
           "鋭い",
-          "相当"
+          "贅沢",
+          "清潔"
         ],
         "explanation": "贅沢（ぜいたく） berarti kemewahan atau keadaan yang melebihi kebutuhan biasa. 贅沢な menerangkan sesuatu yang mewah."
       },
@@ -2870,9 +2870,9 @@
         "answer": "注いで",
         "options": [
           "注いで",
-          "育って",
+          "確かめて",
           "備えて",
-          "確かめて"
+          "育って"
         ],
         "explanation": "注ぐ（そそぐ） berarti menuangkan cairan. Kata ini juga dapat berarti mencurahkan perhatian atau usaha."
       },
@@ -2885,8 +2885,8 @@
         "options": [
           "備える",
           "育つ",
-          "絶滅する",
-          "注ぐ"
+          "注ぐ",
+          "絶滅する"
         ],
         "explanation": "備える（そなえる） berarti menyiapkan sesuatu untuk menghadapi keadaan tertentu atau melengkapi sesuatu dengan perlengkapan."
       },
@@ -2897,10 +2897,10 @@
         "sentence": "この（ ___ ）は、部屋の温度を自動で調整する。",
         "answer": "装置",
         "options": [
+          "生物",
           "装置",
-          "大気",
           "大陸",
-          "生物"
+          "大気"
         ],
         "explanation": "装置（そうち） berarti perangkat atau alat yang dirancang untuk menjalankan fungsi tertentu."
       },
@@ -2912,8 +2912,8 @@
         "answer": "速度",
         "options": [
           "速度",
-          "相当",
           "大半",
+          "相当",
           "全国"
         ],
         "explanation": "速度（そくど） berarti kecepatan atau laju gerak sesuatu."
@@ -2939,10 +2939,10 @@
         "sentence": "出発する前に、集合時間をもう一度（ ___ ）ください。",
         "answer": "確かめて",
         "options": [
-          "確かめて",
+          "備えて",
           "注いで",
           "育って",
-          "備えて"
+          "確かめて"
         ],
         "explanation": "確かめる（たしかめる） berarti memastikan atau memeriksa apakah sesuatu benar."
       }
@@ -2958,10 +2958,10 @@
         "sentence": "長い登山の後、私たちは山の（ ___ ）に着きました。",
         "answer": "頂上",
         "options": [
-          "頂上",
           "停留所",
-          "道路",
-          "翼"
+          "頂上",
+          "翼",
+          "道路"
         ],
         "explanation": "頂上（ちょうじょう） berarti puncak atau bagian tertinggi, terutama puncak gunung."
       },
@@ -2973,9 +2973,9 @@
         "answer": "遂に",
         "options": [
           "遂に",
+          "独特",
           "そっと",
-          "定期",
-          "独特"
+          "定期"
         ],
         "explanation": "遂に（ついに） berarti akhirnya atau pada akhirnya, sering setelah proses yang panjang."
       },
@@ -2986,10 +2986,10 @@
         "sentence": "この電車は次の駅を（ ___ ）します。",
         "answer": "通過",
         "options": [
-          "通過",
           "通学",
           "通信",
-          "通行"
+          "通行",
+          "通過"
         ],
         "explanation": "通過する（つうかする） berarti melewati suatu tempat atau titik, misalnya kereta yang melewati stasiun tanpa berhenti."
       },
@@ -3000,8 +3000,8 @@
         "sentence": "弟は毎朝、自転車で学校に（ ___ ）しています。",
         "answer": "通学",
         "options": [
-          "通学",
           "通過",
+          "通学",
           "通行",
           "通信"
         ],
@@ -3014,10 +3014,10 @@
         "sentence": "この物語の（ ___ ）を早く読みたいです。",
         "answer": "続き",
         "options": [
-          "続き",
-          "包み",
           "勤め",
-          "務め"
+          "務め",
+          "続き",
+          "包み"
         ],
         "explanation": "続き（つづき） berarti kelanjutan atau bagian yang menyusul."
       },
@@ -3028,10 +3028,10 @@
         "sentence": "机の上に小さな（ ___ ）が置いてあります。",
         "answer": "包み",
         "options": [
-          "包み",
-          "翼",
           "連れ",
-          "定期"
+          "翼",
+          "定期",
+          "包み"
         ],
         "explanation": "包み（つつみ） berarti bungkusan atau sesuatu yang telah dibungkus."
       },
@@ -3043,8 +3043,8 @@
         "answer": "勤め",
         "options": [
           "勤め",
-          "務め",
           "連れ",
+          "務め",
           "出会い"
         ],
         "explanation": "勤め（つとめ） berkaitan dengan pekerjaan atau kegiatan bekerja. Bentuk kata kerja 勤める digunakan dalam 会社に勤める, yaitu bekerja di perusahaan."
@@ -3070,9 +3070,9 @@
         "sentence": "大学を卒業してから、銀行員の職に（ ___ ）。",
         "answer": "就いた",
         "options": [
-          "就いた",
           "通した",
           "育った",
+          "就いた",
           "過ぎた"
         ],
         "explanation": "就く（つく） berarti mulai menjalani pekerjaan atau menempati suatu jabatan. Bentuk lampau 就いた digunakan pada kalimat ini."
@@ -3084,10 +3084,10 @@
         "sentence": "鳥は大きな（ ___ ）を広げて空へ飛び立ちました。",
         "answer": "翼",
         "options": [
-          "翼",
-          "頂上",
           "包み",
-          "道路"
+          "翼",
+          "道路",
+          "頂上"
         ],
         "explanation": "翼（つばさ） berarti sayap burung atau pesawat."
       },
@@ -3098,10 +3098,10 @@
         "sentence": "お店には、友人が（ ___ ）と一緒に来ました。",
         "answer": "連れ",
         "options": [
-          "連れ",
+          "務め",
           "同僚",
-          "友",
-          "務め"
+          "連れ",
+          "友"
         ],
         "explanation": "連れ（つれ） berarti orang yang menemani atau teman seperjalanan."
       },
@@ -3112,9 +3112,9 @@
         "sentence": "旅先で、忘れられない（ ___ ）がありました。",
         "answer": "出会い",
         "options": [
-          "出会い",
-          "続き",
           "勤め",
+          "続き",
+          "出会い",
           "定期"
         ],
         "explanation": "出会い（であい） berarti pertemuan atau kesempatan berjumpa dengan seseorang atau sesuatu."
@@ -3127,9 +3127,9 @@
         "answer": "停留所",
         "options": [
           "停留所",
-          "頂上",
+          "定期",
           "道路",
-          "定期"
+          "頂上"
         ],
         "explanation": "停留所（ていりゅうじょ） berarti tempat kendaraan umum, seperti bus atau trem, berhenti."
       },
@@ -3140,10 +3140,10 @@
         "sentence": "この方法は初心者に（ ___ ）います。",
         "answer": "適して",
         "options": [
-          "適して",
-          "独立して",
+          "過ぎて",
           "通して",
-          "過ぎて"
+          "独立して",
+          "適して"
         ],
         "explanation": "適する（てきする） berarti cocok atau sesuai. Dalam kalimat ini, bentuk ています menjadi 適しています."
       },
@@ -3154,10 +3154,10 @@
         "sentence": "悪い（ ___ ）のため、飛行機の出発が遅れました。",
         "answer": "天候",
         "options": [
+          "独特",
           "天候",
           "伝統",
-          "電子",
-          "独特"
+          "電子"
         ],
         "explanation": "天候（てんこう） berarti cuaca atau kondisi cuaca."
       }
@@ -3175,8 +3175,8 @@
         "options": [
           "望",
           "伸",
-          "計",
-          "引"
+          "引",
+          "計"
         ],
         "explanation": "望む（のぞむ） berarti menginginkan atau mengharapkan sesuatu. Bentuk 望んでいる menyatakan keinginan yang sedang dimiliki."
       },
@@ -3187,10 +3187,10 @@
         "sentence": "走る時間をストップウォッチで（ ___ ）った。",
         "answer": "計",
         "options": [
-          "計",
-          "伸",
+          "含",
           "省",
-          "含"
+          "計",
+          "伸"
         ],
         "explanation": "計る（はかる） berarti mengukur, terutama waktu atau durasi. Bentuk lampau pada kalimat ini adalah 計った."
       },
@@ -3201,10 +3201,10 @@
         "sentence": "新しい施設を建設するには、（ ___ ）な費用が必要だ。",
         "answer": "莫大",
         "options": [
+          "普段",
           "莫大",
-          "微妙",
           "平等",
-          "普段"
+          "微妙"
         ],
         "explanation": "莫大（ばくだい） berarti sangat besar atau luar biasa banyak. Kata ini sering menerangkan biaya, jumlah, atau skala."
       },
@@ -3215,10 +3215,10 @@
         "sentence": "この機械には、空気をきれいにする（ ___ ）がある。",
         "answer": "働き",
         "options": [
-          "働き",
-          "部分",
+          "場面",
           "幅",
-          "場面"
+          "働き",
+          "部分"
         ],
         "explanation": "働き（はたらき） berarti fungsi, cara kerja, atau kinerja."
       },
@@ -3230,9 +3230,9 @@
         "answer": "幅",
         "options": [
           "幅",
-          "表",
           "風景",
-          "服装"
+          "服装",
+          "表"
         ],
         "explanation": "幅（はば） berarti lebar atau bentang dari satu sisi ke sisi lainnya."
       },
@@ -3243,10 +3243,10 @@
         "sentence": "研究者は調査の中で新しい事実を（ ___ ）した。",
         "answer": "発見",
         "options": [
+          "平均",
           "発見",
-          "販売",
           "否定",
-          "平均"
+          "販売"
         ],
         "explanation": "発見する（はっけんする） berarti menemukan sesuatu yang sebelumnya belum diketahui."
       },
@@ -3257,10 +3257,10 @@
         "sentence": "飼育員は鳥をかごから（ ___ ）した。",
         "answer": "放",
         "options": [
-          "放",
           "離",
           "引",
-          "伸"
+          "伸",
+          "放"
         ],
         "explanation": "放す（はなす） berarti melepaskan sesuatu yang sedang ditahan atau dikurung. Bentuk lampau 放した digunakan di sini."
       },
@@ -3271,8 +3271,8 @@
         "sentence": "二つの机を少し（ ___ ）した。",
         "answer": "離",
         "options": [
-          "離",
           "放",
+          "離",
           "含",
           "伸"
         ],
@@ -3285,10 +3285,10 @@
         "sentence": "時間がないので、詳しい説明を（ ___ ）ことにした。",
         "answer": "省く",
         "options": [
-          "省く",
-          "含む",
           "望む",
-          "計る"
+          "含む",
+          "計る",
+          "省く"
         ],
         "explanation": "省く（はぶく） berarti menghilangkan atau tidak menyertakan bagian tertentu agar lebih singkat."
       },
@@ -3299,10 +3299,10 @@
         "sentence": "この会社は海外でも商品を（ ___ ）している。",
         "answer": "販売",
         "options": [
-          "販売",
+          "平均",
           "発見",
-          "否定",
-          "平均"
+          "販売",
+          "否定"
         ],
         "explanation": "販売する（はんばいする） berarti menjual atau memasarkan barang dan produk."
       },
@@ -3313,10 +3313,10 @@
         "sentence": "突然大きな音がして、みんな（ ___ ）した。",
         "answer": "びっくり",
         "options": [
-          "びっくり",
-          "のんびり",
+          "普段",
           "ふと",
-          "普段"
+          "びっくり",
+          "のんびり"
         ],
         "explanation": "びっくりする berarti terkejut karena sesuatu yang tidak diduga."
       },
@@ -3327,10 +3327,10 @@
         "sentence": "重い箱をこちらへ（ ___ ）ってください。",
         "answer": "引っ張",
         "options": [
-          "引っ張",
           "伸ば",
-          "放",
-          "離"
+          "引っ張",
+          "離",
+          "放"
         ],
         "explanation": "引っ張る（ひっぱる） berarti menarik sesuatu ke arah tertentu. Bentuk permintaannya adalah 引っ張ってください."
       },
@@ -3341,10 +3341,10 @@
         "sentence": "この報告書には、調査の結果が（ ___ ）まれている。",
         "answer": "含",
         "options": [
-          "含",
+          "伸",
           "省",
           "離",
-          "伸"
+          "含"
         ],
         "explanation": "含む（ふくむ） berarti mencakup atau mengandung. Bentuk pasif 含まれている berarti termasuk atau terkandung."
       },
@@ -3369,10 +3369,10 @@
         "sentence": "クラス全員の点数を（ ___ ）すると、八十点になった。",
         "answer": "平均",
         "options": [
-          "平均",
+          "莫大",
           "計",
           "幅",
-          "莫大"
+          "平均"
         ],
         "explanation": "平均する（へいきんする） berarti merata-ratakan atau menghitung nilai rata-rata."
       }
@@ -3389,9 +3389,9 @@
         "answer": "任せる",
         "options": [
           "任せる",
-          "命じる",
+          "守る",
           "雇う",
-          "守る"
+          "命じる"
         ],
         "explanation": "任せる（まかせる）berarti menyerahkan pekerjaan atau keputusan kepada orang lain untuk ditangani."
       },
@@ -3403,8 +3403,8 @@
         "answer": "まさか",
         "options": [
           "まさか",
-          "もしも",
           "やがて",
+          "もしも",
           "滅多に"
         ],
         "explanation": "まさか digunakan untuk menyatakan keterkejutan atau ketidakpercayaan terhadap sesuatu yang tidak diduga."
@@ -3416,9 +3416,9 @@
         "sentence": "この町は観光客が増えて、（ ___ ）にぎやかになっている。",
         "answer": "ますます",
         "options": [
-          "ますます",
           "唯一",
           "容易",
+          "ますます",
           "やがて"
         ],
         "explanation": "ますます berarti semakin atau makin lama makin, dan memperkuat perubahan keadaan."
@@ -3430,10 +3430,10 @@
         "sentence": "安全のために、学校の規則を（ ___ ）ことが大切です。",
         "answer": "守る",
         "options": [
-          "守る",
-          "向ける",
+          "回す",
           "用いる",
-          "回す"
+          "向ける",
+          "守る"
         ],
         "explanation": "守る（まもる） dapat berarti melindungi atau mematuhi, misalnya mematuhi peraturan."
       },
@@ -3444,9 +3444,9 @@
         "sentence": "（ ___ ）の場合に備えて、別の連絡方法も確認しておこう。",
         "answer": "万一",
         "options": [
-          "万一",
           "唯一",
           "まさか",
+          "万一",
           "もしも"
         ],
         "explanation": "万一（まんいち） berarti kalau-kalau terjadi sesuatu yang tidak diharapkan; sering digunakan bersama 備える."
@@ -3459,8 +3459,8 @@
         "answer": "回す",
         "options": [
           "回す",
-          "向く",
           "向ける",
+          "向く",
           "守る"
         ],
         "explanation": "回す（まわす） berarti memutar, dan dapat digunakan untuk kenop, setir, atau benda lain."
@@ -3472,10 +3472,10 @@
         "sentence": "困ったとき、友人が私の（ ___ ）になってくれた。",
         "answer": "味方",
         "options": [
-          "味方",
-          "魅力",
           "向かい",
-          "物語"
+          "物語",
+          "魅力",
+          "味方"
         ],
         "explanation": "味方（みかた） adalah pihak yang mendukung atau membantu seseorang."
       },
@@ -3486,10 +3486,10 @@
         "sentence": "この仕事は細かい作業が好きな人に（ ___ ）。",
         "answer": "向く",
         "options": [
-          "向く",
-          "向ける",
           "回す",
-          "命じる"
+          "向ける",
+          "命じる",
+          "向く"
         ],
         "explanation": "向く（むく） berarti menghadap atau cocok untuk. Pada kalimat ini, bentuk kamus 向く menyatakan bahwa pekerjaan tersebut cocok untuk orang itu."
       },
@@ -3500,10 +3500,10 @@
         "sentence": "先生は学生のほうへ顔を（ ___ ）。",
         "answer": "向ける",
         "options": [
-          "向ける",
-          "向く",
           "回す",
-          "守る"
+          "向く",
+          "守る",
+          "向ける"
         ],
         "explanation": "向ける（むける） adalah kata kerja transitif yang berarti mengarahkan atau menghadapkan sesuatu."
       },
@@ -3514,10 +3514,10 @@
         "sentence": "この町の一番の（ ___ ）は美しい自然です。",
         "answer": "魅力",
         "options": [
-          "魅力",
-          "優秀",
           "有能",
-          "有利"
+          "魅力",
+          "有利",
+          "優秀"
         ],
         "explanation": "魅力（みりょく） berarti daya tarik atau hal yang membuat seseorang maupun sesuatu menarik."
       },
@@ -3528,9 +3528,9 @@
         "sentence": "私は忙しいので、平日に映画を見ることは（ ___ ）ない。",
         "answer": "滅多に",
         "options": [
+          "やがて",
           "滅多に",
           "ますます",
-          "やがて",
           "まさか"
         ],
         "explanation": "滅多に（めったに） biasanya diikuti bentuk negatif untuk menyatakan sesuatu yang jarang terjadi."
@@ -3542,10 +3542,10 @@
         "sentence": "部長は担当者に新しい仕事を（ ___ ）ことにした。",
         "answer": "命じる",
         "options": [
-          "命じる",
-          "任せる",
           "雇う",
-          "用心する"
+          "命じる",
+          "用心する",
+          "任せる"
         ],
         "explanation": "命じる（めいじる） berarti memerintahkan atau menugaskan; orang yang menerima tugas biasanya ditandai に."
       },
@@ -3556,10 +3556,10 @@
         "sentence": "先生が学生に静かにするよう（ ___ ）ことは、時々ある。",
         "answer": "命令する",
         "options": [
-          "命令する",
           "用いる",
-          "優勝する",
-          "守る"
+          "命令する",
+          "守る",
+          "優勝する"
         ],
         "explanation": "命令する（めいれいする） berarti memberi perintah atau instruksi kepada seseorang."
       },
@@ -3570,10 +3570,10 @@
         "sentence": "夜中に部屋の外から不思議な（ ___ ）が聞こえた。",
         "answer": "物音",
         "options": [
-          "物音",
-          "物語",
           "物事",
-          "文字"
+          "文字",
+          "物音",
+          "物語"
         ],
         "explanation": "物音（ものおと） adalah bunyi yang terdengar dari benda atau aktivitas, terutama saat sumbernya belum jelas."
       },
@@ -3584,10 +3584,10 @@
         "sentence": "この作業は見た目ほど（ ___ ）ではない。",
         "answer": "容易",
         "options": [
-          "容易",
-          "有利",
+          "優秀",
           "豊か",
-          "優秀"
+          "容易",
+          "有利"
         ],
         "explanation": "容易（ようい） berarti mudah atau tidak sulit dilakukan; dalam kalimat ini digunakan sebagai predikat dengan ではない."
       }
@@ -3603,10 +3603,10 @@
         "sentence": "新しい法律案について、（ ___ ）で話し合いが行われた。",
         "answer": "議会",
         "options": [
-          "議会",
-          "州",
           "宗教",
-          "主義"
+          "議会",
+          "主義",
+          "州"
         ],
         "explanation": "議会（ぎかい） adalah lembaga tempat wakil rakyat membahas dan memutuskan kebijakan."
       },
@@ -3617,10 +3617,10 @@
         "sentence": "工場で（ ___ ）人には、安全靴が必要です。",
         "answer": "作業する",
         "options": [
-          "作業する",
+          "支配する",
           "作曲する",
           "上京する",
-          "支配する"
+          "作業する"
         ],
         "explanation": "作業する（さぎょうする） berarti melakukan rangkaian pekerjaan atau tugas."
       },
@@ -3631,10 +3631,10 @@
         "sentence": "彼は映画のために音楽を（ ___ ）ことになった。",
         "answer": "作曲する",
         "options": [
-          "作曲する",
-          "作業する",
+          "責める",
           "差別する",
-          "責める"
+          "作業する",
+          "作曲する"
         ],
         "explanation": "作曲する（さっきょくする） berarti menciptakan atau menggubah musik."
       },
@@ -3645,9 +3645,9 @@
         "sentence": "この地域では、米や野菜などの（ ___ ）が育てられている。",
         "answer": "作物",
         "options": [
+          "食糧",
           "作物",
           "食物",
-          "食糧",
           "石炭"
         ],
         "explanation": "作物（さくもつ） adalah tanaman hasil budidaya pertanian yang biasanya dipanen."
@@ -3660,8 +3660,8 @@
         "answer": "差別する",
         "options": [
           "差別する",
-          "責める",
           "支配する",
+          "責める",
           "去る"
         ],
         "explanation": "差別する（さべつする） berarti mendiskriminasi atau memperlakukan orang secara tidak adil."
@@ -3673,10 +3673,10 @@
         "sentence": "彼は何も言わずにその場を（ ___ ）ことにした。",
         "answer": "去る",
         "options": [
-          "去る",
-          "経つ",
           "達する",
-          "作業する"
+          "作業する",
+          "経つ",
+          "去る"
         ],
         "explanation": "去る（さる） berarti pergi dari atau meninggalkan suatu tempat."
       },
@@ -3687,10 +3687,10 @@
         "sentence": "その国は周辺地域を（ ___ ）力を持っていた。",
         "answer": "支配する",
         "options": [
-          "支配する",
-          "達する",
           "差別する",
-          "去る"
+          "去る",
+          "支配する",
+          "達する"
         ],
         "explanation": "支配する（しはいする） berarti menguasai atau mengendalikan wilayah, kelompok, atau sistem."
       },
@@ -3701,10 +3701,10 @@
         "sentence": "食事の（ ___ ）を守ることは、相手への礼儀でもある。",
         "answer": "作法",
         "options": [
-          "作法",
           "思想",
-          "宗教",
-          "主義"
+          "主義",
+          "作法",
+          "宗教"
         ],
         "explanation": "作法（さほう） berarti tata krama atau cara melakukan sesuatu dengan sopan."
       },
@@ -3716,8 +3716,8 @@
         "answer": "霜",
         "options": [
           "霜",
-          "石炭",
           "芝生",
+          "石炭",
           "砂漠"
         ],
         "explanation": "霜（しも） adalah embun beku atau kristal es yang terbentuk di permukaan benda."
@@ -3729,8 +3729,8 @@
         "sentence": "雨がほとんど降らない広大な（ ___ ）が広がっている。",
         "answer": "砂漠",
         "options": [
-          "砂漠",
           "州",
+          "砂漠",
           "芝生",
           "食卓"
         ],
@@ -3743,10 +3743,10 @@
         "sentence": "この国には、独自の議会を持つ（ ___ ）がいくつもある。",
         "answer": "州",
         "options": [
-          "州",
-          "議会",
+          "宗教",
           "主義",
-          "宗教"
+          "州",
+          "議会"
         ],
         "explanation": "州（しゅう） adalah satuan wilayah administratif yang digunakan di sejumlah negara."
       },
@@ -3757,9 +3757,9 @@
         "sentence": "災害に備えて、十分な（ ___ ）を倉庫に備蓄している。",
         "answer": "食糧",
         "options": [
-          "食糧",
           "食物",
           "食卓",
+          "食糧",
           "作物"
         ],
         "explanation": "食糧（しょくりょう） menekankan persediaan atau stok bahan pangan."
@@ -3772,8 +3772,8 @@
         "answer": "女優",
         "options": [
           "女優",
-          "詩人",
           "書物",
+          "詩人",
           "作曲する"
         ],
         "explanation": "女優（じょゆう） berarti aktris, yaitu perempuan yang berprofesi memainkan peran dalam film, drama, atau pertunjukan."
@@ -3785,10 +3785,10 @@
         "sentence": "この町に引っ越してから、もう十年が（ ___ ）。",
         "answer": "経つ",
         "options": [
-          "経つ",
-          "達する",
           "去る",
-          "責める"
+          "責める",
+          "達する",
+          "経つ"
         ],
         "explanation": "経つ（たつ） digunakan terutama untuk menyatakan berlalunya waktu."
       },
@@ -3799,9 +3799,9 @@
         "sentence": "（ ___ ）難しくても、最後まで自分でやってみたい。",
         "answer": "たとえ",
         "options": [
+          "さて",
           "たとえ",
           "だが",
-          "さて",
           "たっぷり"
         ],
         "explanation": "たとえ sering dipakai dalam pola たとえ〜ても untuk menyatakan 'sekalipun ...' atau 'meskipun ...'."
@@ -3819,9 +3819,9 @@
         "answer": "担当する",
         "options": [
           "担当する",
-          "頼る",
           "抵抗する",
-          "熱中する"
+          "熱中する",
+          "頼る"
         ],
         "explanation": "担当する（たんとうする） berarti menangani atau menerima tanggung jawab atas tugas tertentu."
       },
@@ -3832,9 +3832,9 @@
         "sentence": "二人は子供のころから（ ___ ）がよく、今でもよく会っている。",
         "answer": "仲",
         "options": [
-          "仲",
           "地区",
           "内容",
+          "仲",
           "願い"
         ],
         "explanation": "仲（なか） berarti hubungan atau keakraban, sering dipakai dalam ungkapan 仲がいい."
@@ -3847,9 +3847,9 @@
         "answer": "駐車する",
         "options": [
           "駐車する",
-          "担当する",
+          "熱中する",
           "抵抗する",
-          "熱中する"
+          "担当する"
         ],
         "explanation": "駐車する（ちゅうしゃする） berarti memarkir kendaraan atau menempatkannya di area parkir."
       },
@@ -3860,10 +3860,10 @@
         "sentence": "この資料の（ ___ ）をよく読んでから、申し込んでください。",
         "answer": "内容",
         "options": [
-          "内容",
-          "願い",
+          "父親",
           "地区",
-          "父親"
+          "願い",
+          "内容"
         ],
         "explanation": "内容（ないよう） berarti isi, kandungan, atau rincian dari sesuatu."
       },
@@ -3874,10 +3874,10 @@
         "sentence": "この（ ___ ）では、毎年秋に祭りが開かれる。",
         "answer": "地区",
         "options": [
+          "トンネル",
           "地区",
           "地方",
-          "地下",
-          "トンネル"
+          "地下"
         ],
         "explanation": "地区（ちく） berarti distrik atau kawasan yang dibatasi untuk tujuan tertentu."
       },
@@ -3888,10 +3888,10 @@
         "sentence": "東京だけでなく、（ ___ ）でも人口が減っている。",
         "answer": "地方",
         "options": [
-          "地方",
+          "トンネル",
           "地下",
           "地区",
-          "トンネル"
+          "地方"
         ],
         "explanation": "地方（ちほう） berarti daerah atau wilayah lokal yang lebih luas, sering dibedakan dari pusat kota."
       },
@@ -3916,10 +3916,10 @@
         "sentence": "県の新しい計画について、（ ___ ）が会見を開いた。",
         "answer": "知事",
         "options": [
-          "知事",
-          "父親",
           "内容",
-          "仲"
+          "知事",
+          "仲",
+          "父親"
         ],
         "explanation": "知事（ちじ） adalah gubernur yang memimpin pemerintahan prefektur di Jepang."
       },
@@ -3930,10 +3930,10 @@
         "sentence": "彼はこの仕事を選んだ。（ ___ ）、人の役に立ちたいからだ。",
         "answer": "なぜなら",
         "options": [
-          "なぜなら",
-          "なお",
           "どんなに",
-          "中古"
+          "中古",
+          "なお",
+          "なぜなら"
         ],
         "explanation": "なぜなら digunakan untuk memperkenalkan alasan, biasanya diikuti penjelasan yang diakhiri からだ atau ためだ."
       },
@@ -3945,9 +3945,9 @@
         "answer": "何とかする",
         "options": [
           "何とかする",
-          "担当する",
           "抵抗する",
-          "駐車する"
+          "駐車する",
+          "担当する"
         ],
         "explanation": "何とかする（なんとかする） berarti berusaha menemukan cara untuk menangani atau menyelesaikan sesuatu."
       },
@@ -3958,10 +3958,10 @@
         "sentence": "彼は質問されても、何も答えずに（ ___ ）ことにした。",
         "answer": "黙る",
         "options": [
-          "黙る",
           "掴む",
-          "怠ける",
-          "頼る"
+          "頼る",
+          "黙る",
+          "怠ける"
         ],
         "explanation": "黙る（だまる） berarti diam atau tidak berbicara."
       },
@@ -3972,9 +3972,9 @@
         "sentence": "転ばないように、手すりをしっかり（ ___ ）ようにしてください。",
         "answer": "掴む",
         "options": [
+          "黙る",
           "掴む",
           "飛び出す",
-          "黙る",
           "担当する"
         ],
         "explanation": "掴む（つかむ） berarti menggenggam, memegang erat, atau menangkap sesuatu."
@@ -3986,9 +3986,9 @@
         "sentence": "この長い（ ___ ）を抜けると、海が見えます。",
         "answer": "トンネル",
         "options": [
-          "トンネル",
-          "トラック",
           "チーム",
+          "トラック",
+          "トンネル",
           "中古"
         ],
         "explanation": "トンネル berarti terowongan, yaitu jalur yang menembus bukit, gunung, atau bawah tanah."
@@ -4000,9 +4000,9 @@
         "sentence": "新しいものではなく、状態のよい（ ___ ）の車を買った。",
         "answer": "中古",
         "options": [
-          "中古",
-          "地下",
           "地区",
+          "地下",
+          "中古",
           "トラック"
         ],
         "explanation": "中古（ちゅうこ） digunakan untuk barang yang pernah dimiliki atau dipakai sebelumnya."
@@ -4014,8 +4014,8 @@
         "sentence": "趣味に（ ___ ）人は、時間が過ぎるのを忘れることがある。",
         "answer": "熱中する",
         "options": [
-          "熱中する",
           "怠ける",
+          "熱中する",
           "抵抗する",
           "何とかする"
         ],
@@ -4033,10 +4033,10 @@
         "sentence": "会社の運営や方針を決めて事業を続けることを「（ ___ ）」という。",
         "answer": "経営",
         "options": [
-          "経営",
-          "管理",
           "商売",
-          "財産"
+          "財産",
+          "管理",
+          "経営"
         ],
         "explanation": "経営（けいえい）berarti pengelolaan atau manajemen usaha, termasuk menjalankan perusahaan dan menentukan arah kegiatannya."
       },
@@ -4047,10 +4047,10 @@
         "sentence": "会社が閉鎖され、多くの人が（ ___ ）の状態になった。",
         "answer": "失業",
         "options": [
+          "管理",
           "失業",
           "財産",
-          "商人",
-          "管理"
+          "商人"
         ],
         "explanation": "失業（しつぎょう）berarti kehilangan pekerjaan atau keadaan menganggur."
       },
@@ -4061,9 +4061,9 @@
         "sentence": "遠くで（ ___ ）が鳴り、雨が降り始めた。",
         "answer": "雷",
         "options": [
-          "雷",
-          "谷",
           "地平線",
+          "谷",
+          "雷",
           "熱帯"
         ],
         "explanation": "雷（かみなり）berarti guntur atau petir. Ungkapan yang umum adalah 雷が鳴る（かみなりがなる／guntur menggelegar）。"
@@ -4075,9 +4075,9 @@
         "sentence": "夏になると、この地域では（ ___ ）が高くなる。",
         "answer": "気温",
         "options": [
+          "梅雨",
           "気温",
           "気候",
-          "梅雨",
           "汚染"
         ],
         "explanation": "気温（きおん）berarti suhu udara pada waktu atau tempat tertentu. Berbeda dari 気候 yang berarti iklim."
@@ -4089,10 +4089,10 @@
         "sentence": "この店では、誕生日の客にデザートを（ ___ ）。",
         "answer": "サービスする",
         "options": [
-          "サービスする",
-          "苦しむ",
+          "消費する",
           "供給する",
-          "消費する"
+          "サービスする",
+          "苦しむ"
         ],
         "explanation": "サービスする dapat berarti memberikan layanan atau memberikan sesuatu sebagai bonus atau gratis kepada pelanggan, sesuai konteks."
       },
@@ -4103,10 +4103,10 @@
         "sentence": "工場から出る煙が、周辺の空気を（ ___ ）することがある。",
         "answer": "汚染",
         "options": [
-          "汚染",
           "供給",
-          "消費",
-          "管理"
+          "管理",
+          "汚染",
+          "消費"
         ],
         "explanation": "汚染（おせん）berarti pencemaran atau kontaminasi, misalnya pada udara, air, atau lingkungan."
       },
@@ -4117,10 +4117,10 @@
         "sentence": "この地域では、安全な水を安定して（ ___ ）する必要がある。",
         "answer": "供給",
         "options": [
-          "供給",
-          "販売",
           "消費",
-          "経営"
+          "供給",
+          "経営",
+          "販売"
         ],
         "explanation": "供給（きょうきゅう）berarti pasokan atau penyediaan sesuatu agar dapat digunakan atau dimanfaatkan."
       },
@@ -4131,10 +4131,10 @@
         "sentence": "山と山の間にある低い土地は（ ___ ）と呼ばれる。",
         "answer": "谷",
         "options": [
-          "谷",
-          "熱帯",
+          "雷",
           "地平線",
-          "雷"
+          "谷",
+          "熱帯"
         ],
         "explanation": "谷（たに）berarti lembah, yaitu daerah rendah di antara bukit atau gunung."
       },
@@ -4146,9 +4146,9 @@
         "answer": "苦しんで",
         "options": [
           "苦しんで",
-          "経営して",
+          "管理して",
           "販売して",
-          "管理して"
+          "経営して"
         ],
         "explanation": "苦しむ（くるしむ）berarti menderita atau mengalami kesulitan. Bentuk 苦しんで digunakan sebelum いる untuk menyatakan keadaan yang berlangsung."
       },
@@ -4159,10 +4159,10 @@
         "sentence": "市場で品物を売る人を（ ___ ）という。",
         "answer": "商人",
         "options": [
-          "商人",
+          "首相",
           "大臣",
           "刑事",
-          "首相"
+          "商人"
         ],
         "explanation": "商人（しょうにん）berarti pedagang, yaitu orang yang menjalankan kegiatan perdagangan."
       },
@@ -4173,10 +4173,10 @@
         "sentence": "野菜や肉を入れて煮るための調理器具を（ ___ ）という。",
         "answer": "鍋",
         "options": [
-          "鍋",
           "チーズ",
+          "農業",
           "物質",
-          "農業"
+          "鍋"
         ],
         "explanation": "鍋（なべ）berarti panci atau periuk. Dalam konteks makanan, 鍋料理 juga berarti hidangan hot pot."
       },
@@ -4187,10 +4187,10 @@
         "sentence": "パンに（ ___ ）をのせて、オーブンで焼いた。",
         "answer": "チーズ",
         "options": [
-          "チーズ",
           "鍋",
           "物質",
-          "販売"
+          "販売",
+          "チーズ"
         ],
         "explanation": "チーズ berarti keju, yaitu produk pangan yang dibuat dari susu."
       },
@@ -4202,8 +4202,8 @@
         "answer": "刑事",
         "options": [
           "刑事",
-          "首相",
           "大臣",
+          "首相",
           "商人"
         ],
         "explanation": "刑事（けいじ）adalah polisi yang bertugas menangani penyelidikan perkara pidana; dalam konteks tertentu dapat diterjemahkan sebagai detektif kepolisian."
@@ -4216,9 +4216,9 @@
         "answer": "デモ",
         "options": [
           "デモ",
-          "首相",
           "刑事",
-          "大臣"
+          "大臣",
+          "首相"
         ],
         "explanation": "デモ merupakan bentuk singkat dari デモンストレーション dan dalam konteks sosial-politik berarti demonstrasi atau aksi unjuk rasa."
       },
@@ -4230,8 +4230,8 @@
         "answer": "とんでもない",
         "options": [
           "とんでもない",
-          "たまらない",
           "苦しむ",
+          "たまらない",
           "梅雨"
         ],
         "explanation": "とんでもない dapat berarti tidak masuk akal, keterlaluan, atau sama sekali tidak pantas, bergantung pada konteks."
@@ -4250,8 +4250,8 @@
         "options": [
           "身体",
           "方向",
-          "床",
-          "礼儀"
+          "礼儀",
+          "床"
         ],
         "explanation": "身体（しんたい）berarti tubuh atau badan secara keseluruhan. Kata ini bernuansa lebih formal daripada 体（からだ）."
       },
@@ -4262,9 +4262,9 @@
         "sentence": "健康診断で（ ___ ）を測った。",
         "answer": "身長",
         "options": [
+          "背中",
           "身長",
           "身体",
-          "背中",
           "膝"
         ],
         "explanation": "身長（しんちょう）berarti tinggi badan seseorang, bukan tinggi suatu benda."
@@ -4277,9 +4277,9 @@
         "answer": "横切る",
         "options": [
           "横切る",
+          "労働する",
           "譲る",
-          "訪問する",
-          "労働する"
+          "訪問する"
         ],
         "explanation": "横切る（よこぎる）berarti bergerak melintasi suatu area dari satu sisi ke sisi lain, misalnya menyeberangi jalan."
       },
@@ -4290,10 +4290,10 @@
         "sentence": "長い時間歩いたので、（ ___ ）が少し痛くなった。",
         "answer": "膝",
         "options": [
-          "膝",
+          "身体",
           "肌",
-          "首",
-          "身体"
+          "膝",
+          "首"
         ],
         "explanation": "膝（ひざ）berarti lutut."
       },
@@ -4304,10 +4304,10 @@
         "sentence": "冬は空気が乾燥するので、（ ___ ）の手入れに気をつけている。",
         "answer": "肌",
         "options": [
-          "肌",
+          "身体",
           "床",
-          "背中",
-          "身体"
+          "肌",
+          "背中"
         ],
         "explanation": "肌（はだ）berarti kulit, terutama kulit tubuh dalam konteks perawatan atau kondisi kulit."
       },
@@ -4318,10 +4318,10 @@
         "sentence": "子供のころ、（ ___ ）がよく絵本を読んでくれた。",
         "answer": "母親",
         "options": [
-          "母親",
           "夫婦",
-          "本人",
-          "訪問"
+          "訪問",
+          "母親",
+          "本人"
         ],
         "explanation": "母親（ははおや）berarti ibu atau seorang ibu. Saat menyebut ibu sendiri kepada orang lain, 母（はは）sering lebih sesuai."
       },
@@ -4332,10 +4332,10 @@
         "sentence": "あの（ ___ ）は、毎週一緒に買い物をしている。",
         "answer": "夫婦",
         "options": [
-          "夫婦",
           "母親",
+          "見送り",
           "本人",
-          "見送り"
+          "夫婦"
         ],
         "explanation": "夫婦（ふうふ）berarti pasangan suami istri atau dua orang yang terikat pernikahan."
       },
@@ -4346,10 +4346,10 @@
         "sentence": "申込書の内容は、必ず（ ___ ）に確認してください。",
         "answer": "本人",
         "options": [
-          "本人",
+          "列車",
           "母親",
-          "夫婦",
-          "列車"
+          "本人",
+          "夫婦"
         ],
         "explanation": "本人（ほんにん）berarti orang yang bersangkutan atau orang itu sendiri, bukan wakilnya."
       },
@@ -4360,10 +4360,10 @@
         "sentence": "駅で次の（ ___ ）が来るのを待っている。",
         "answer": "列車",
         "options": [
-          "列車",
           "歩道",
+          "方向",
           "ベンチ",
-          "方向"
+          "列車"
         ],
         "explanation": "列車（れっしゃ）berarti kereta api secara umum. 電車（でんしゃ） secara khusus berarti kereta listrik."
       },
@@ -4375,9 +4375,9 @@
         "answer": "歩道",
         "options": [
           "歩道",
-          "塀",
+          "方向",
           "床",
-          "方向"
+          "塀"
         ],
         "explanation": "歩道（ほどう）berarti trotoar atau jalur yang disediakan untuk pejalan kaki."
       },
@@ -4388,10 +4388,10 @@
         "sentence": "地図を見て、駅へ行く（ ___ ）を確かめた。",
         "answer": "方向",
         "options": [
-          "方向",
+          "豊富",
           "見送り",
           "礼儀",
-          "豊富"
+          "方向"
         ],
         "explanation": "方向（ほうこう）berarti arah atau haluan."
       },
@@ -4402,10 +4402,10 @@
         "sentence": "隣の家との間に、高い（ ___ ）が作られている。",
         "answer": "塀",
         "options": [
+          "歩道",
           "塀",
-          "床",
           "ベンチ",
-          "歩道"
+          "床"
         ],
         "explanation": "塀（へい）berarti pagar tembok atau tembok pembatas, biasanya di luar rumah atau di sekeliling lahan."
       },
@@ -4416,10 +4416,10 @@
         "sentence": "公園の（ ___ ）に座って、友人を待った。",
         "answer": "ベンチ",
         "options": [
+          "塀",
           "ベンチ",
-          "寝室",
           "日用品",
-          "塀"
+          "寝室"
         ],
         "explanation": "ベンチ berarti bangku panjang yang biasa ditemukan di tempat umum seperti taman atau stasiun."
       },
@@ -4430,10 +4430,10 @@
         "sentence": "この地域では、多くの人が工場で（ ___ ）。",
         "answer": "労働する",
         "options": [
-          "労働する",
-          "訪問する",
           "見送る",
-          "譲る"
+          "譲る",
+          "訪問する",
+          "労働する"
         ],
         "explanation": "労働する（ろうどうする） berarti bekerja atau melakukan pekerjaan. Kata ini bernuansa lebih formal daripada 働く（はたらく）."
       },
@@ -4463,10 +4463,10 @@
         "sentence": "（ ___ ）は全身に血液を送る大切な器官です。",
         "answer": "心臓",
         "options": [
-          "心臓",
           "胸",
-          "腹",
-          "骨"
+          "骨",
+          "心臓",
+          "腹"
         ],
         "explanation": "心臓（しんぞう）berarti jantung, yaitu organ yang memompa darah ke seluruh tubuh."
       },
@@ -4477,9 +4477,9 @@
         "sentence": "医師は来週、その患者を（ ___ ）予定です。",
         "answer": "手術する",
         "options": [
-          "手術する",
           "支える",
           "論争する",
+          "手術する",
           "流行する"
         ],
         "explanation": "手術する（しゅじゅつする）berarti melakukan operasi. Dokter atau tenaga medis menjadi pihak yang melakukan tindakan."
@@ -4491,8 +4491,8 @@
         "sentence": "祖父母は小さな（ ___ ）で米や野菜を育てている。",
         "answer": "農家",
         "options": [
-          "農家",
           "農民",
+          "農家",
           "原",
           "湾"
         ],
@@ -4521,8 +4521,8 @@
         "options": [
           "湾",
           "原",
-          "農家",
-          "胸"
+          "胸",
+          "農家"
         ],
         "explanation": "湾（わん）berarti teluk, yaitu bagian laut yang menjorok ke daratan."
       },
@@ -4533,10 +4533,10 @@
         "sentence": "火が消えた後、地面に白い（ ___ ）が残っていた。",
         "answer": "灰",
         "options": [
-          "灰",
+          "羽",
           "埃",
-          "炎",
-          "羽"
+          "灰",
+          "炎"
         ],
         "explanation": "灰（はい）berarti abu. Jangan tertukar dengan 埃（ほこり）yang berarti debu."
       },
@@ -4547,10 +4547,10 @@
         "sentence": "暖炉の（ ___ ）が部屋を暖かくしている。",
         "answer": "炎",
         "options": [
-          "炎",
           "灰",
+          "骨",
           "湾",
-          "骨"
+          "炎"
         ],
         "explanation": "炎（ほのお）berarti nyala api yang terlihat."
       },
@@ -4561,10 +4561,10 @@
         "sentence": "棚にたまった（ ___ ）をきれいに拭いた。",
         "answer": "埃",
         "options": [
-          "埃",
-          "灰",
           "羽",
-          "原"
+          "原",
+          "埃",
+          "灰"
         ],
         "explanation": "埃（ほこり）berarti debu yang menempel atau berkumpul pada permukaan benda."
       },
@@ -4575,8 +4575,8 @@
         "sentence": "乾いた木はよく（ ___ ）。",
         "answer": "燃える",
         "options": [
-          "燃える",
           "残す",
+          "燃える",
           "乗せる",
           "分ける"
         ],
@@ -4589,8 +4589,8 @@
         "sentence": "食べられない分は、無理をせずに（ ___ ）ことにした。",
         "answer": "残す",
         "options": [
-          "残す",
           "割る",
+          "残す",
           "支える",
           "張る"
         ],
@@ -4605,8 +4605,8 @@
         "options": [
           "乗せる",
           "乗る",
-          "燃える",
-          "分ける"
+          "分ける",
+          "燃える"
         ],
         "explanation": "乗せる（のせる）berarti menaikkan atau membawa penumpang/barang ke kendaraan. 乗る（のる）berarti naik atau menumpang dari sudut pandang orang yang naik."
       },
@@ -4617,10 +4617,10 @@
         "sentence": "地域の人々が協力して、町の暮らしを（ ___ ）ことが大切だ。",
         "answer": "支える",
         "options": [
-          "支える",
           "破る",
           "割る",
-          "残す"
+          "残す",
+          "支える"
         ],
         "explanation": "支える（ささえる）berarti menopang atau mendukung, baik secara fisik maupun secara abstrak."
       },
@@ -4632,8 +4632,8 @@
         "answer": "張る",
         "options": [
           "張る",
-          "割る",
           "残す",
+          "割る",
           "乗せる"
         ],
         "explanation": "張る（はる）dapat berarti merentangkan atau memasang sesuatu. テントを張る berarti mendirikan tenda."
@@ -4645,10 +4645,10 @@
         "sentence": "専門家たちは、その問題について公開の場で（ ___ ）。",
         "answer": "論争する",
         "options": [
-          "論争する",
           "流行する",
+          "微笑む",
           "手術する",
-          "微笑む"
+          "論争する"
         ],
         "explanation": "論争する（ろんそうする）berarti terlibat dalam perdebatan atau sengketa pendapat."
       },
@@ -4659,10 +4659,10 @@
         "sentence": "この言葉は、若者の間で急速に（ ___ ）。",
         "answer": "流行する",
         "options": [
-          "流行する",
-          "論争する",
           "支える",
-          "乗せる"
+          "論争する",
+          "乗せる",
+          "流行する"
         ],
         "explanation": "流行する（りゅうこうする）berarti menjadi populer atau menjadi tren di masyarakat."
       }
@@ -4678,10 +4678,10 @@
         "sentence": "この施設を利用するには、少し（ ___ ）がかかります。",
         "answer": "料金",
         "options": [
+          "残高",
           "料金",
-          "手数料",
           "支出",
-          "残高"
+          "手数料"
         ],
         "explanation": "料金（りょうきん）berarti tarif atau biaya yang dibayar untuk menggunakan layanan atau fasilitas."
       },
@@ -4692,10 +4692,10 @@
         "sentence": "銀行で送金するときは、一定の（ ___ ）が必要です。",
         "answer": "手数料",
         "options": [
-          "手数料",
           "代金",
-          "残高",
-          "在庫"
+          "手数料",
+          "在庫",
+          "残高"
         ],
         "explanation": "手数料（てすうりょう）adalah biaya yang dibayar untuk layanan atau proses tertentu, misalnya administrasi atau transfer."
       },
@@ -4707,8 +4707,8 @@
         "answer": "代金",
         "options": [
           "代金",
-          "契約",
           "品質",
+          "契約",
           "残高"
         ],
         "explanation": "代金（だいきん）berarti harga barang atau uang pembayaran untuk barang atau jasa."
@@ -4720,10 +4720,10 @@
         "sentence": "毎月の（ ___ ）を記録して、家計を管理しています。",
         "answer": "支出",
         "options": [
-          "支出",
           "残高",
-          "在庫",
-          "料金"
+          "料金",
+          "支出",
+          "在庫"
         ],
         "explanation": "支出（ししゅつ）menunjukkan uang yang dikeluarkan. Kata ini sering digunakan dalam pencatatan keuangan atau anggaran."
       },
@@ -4734,10 +4734,10 @@
         "sentence": "給料は毎月、銀行の（ ___ ）に振り込まれます。",
         "answer": "口座",
         "options": [
-          "口座",
-          "残高",
+          "契約",
           "代金",
-          "契約"
+          "残高",
+          "口座"
         ],
         "explanation": "口座（こうざ）berarti rekening bank. に menandai rekening tujuan uang ditransfer."
       },
@@ -4762,10 +4762,10 @@
         "sentence": "人気の品物は、すぐに（ ___ ）がなくなることがあります。",
         "answer": "在庫",
         "options": [
-          "在庫",
           "契約",
+          "手数料",
           "代金",
-          "手数料"
+          "在庫"
         ],
         "explanation": "在庫（ざいこ）adalah persediaan barang yang masih tersedia. 在庫がなくなる berarti stok habis."
       },
@@ -4776,10 +4776,10 @@
         "sentence": "新しい（ ___ ）を結ぶ前に、内容をよく確認してください。",
         "answer": "契約",
         "options": [
+          "残高",
           "契約",
-          "取引",
           "支出",
-          "残高"
+          "取引"
         ],
         "explanation": "契約（けいやく）adalah perjanjian yang disepakati oleh pihak-pihak terkait. 契約を結ぶ berarti membuat atau mengikat kontrak."
       },
@@ -4790,10 +4790,10 @@
         "sentence": "必要な部品をオンラインで（ ___ ）予定です。",
         "answer": "購入する",
         "options": [
-          "購入する",
           "発送する",
           "返却する",
-          "解約する"
+          "解約する",
+          "購入する"
         ],
         "explanation": "購入する（こうにゅうする）berarti membeli atau melakukan pembelian. Kata ini lebih formal daripada 買う."
       },
@@ -4804,9 +4804,9 @@
         "sentence": "ご注文の品物は、明日の午後に（ ___ ）予定です。",
         "answer": "発送する",
         "options": [
-          "発送する",
-          "返金する",
           "中止する",
+          "返金する",
+          "発送する",
           "更新する"
         ],
         "explanation": "発送する（はっそうする）berarti mengirim barang atau memproses pengirimannya."
@@ -4820,8 +4820,8 @@
         "options": [
           "返品する",
           "返却する",
-          "返金する",
-          "購入する"
+          "購入する",
+          "返金する"
         ],
         "explanation": "返品する（へんぴんする）digunakan untuk mengembalikan barang yang sudah dibeli kepada penjual."
       },
@@ -4833,9 +4833,9 @@
         "answer": "返却する",
         "options": [
           "返却する",
-          "返品する",
           "購入する",
-          "発送する"
+          "発送する",
+          "返品する"
         ],
         "explanation": "返却する（へんきゃくする）berarti mengembalikan barang yang dipinjam, misalnya buku perpustakaan."
       },
@@ -4846,10 +4846,10 @@
         "sentence": "品物に問題があったため、店は代金を（ ___ ）ことにしました。",
         "answer": "返金する",
         "options": [
-          "返金する",
           "返却する",
-          "返品する",
-          "確保する"
+          "確保する",
+          "返金する",
+          "返品する"
         ],
         "explanation": "返金する（へんきんする）berarti mengembalikan uang kepada pembeli atau pelanggan."
       },
@@ -4860,10 +4860,10 @@
         "sentence": "参加費は、指定された口座に（ ___ ）必要があります。",
         "answer": "振り込む",
         "options": [
-          "振り込む",
           "引き落とす",
-          "取り消す",
-          "届け出る"
+          "届け出る",
+          "振り込む",
+          "取り消す"
         ],
         "explanation": "振り込む（ふりこむ）berarti mentransfer uang ke rekening tujuan. に menandai rekening yang menerima transfer."
       },
@@ -4874,10 +4874,10 @@
         "sentence": "家賃の支払いでは、銀行が利用者の口座から毎月自動的に（ ___ ）仕組みです。",
         "answer": "引き落とす",
         "options": [
-          "引き落とす",
-          "振り込む",
           "返金する",
-          "申請する"
+          "引き落とす",
+          "申請する",
+          "振り込む"
         ],
         "explanation": "引き落とす（ひきおとす）berarti mendebit atau menarik uang dari rekening, sering kali secara otomatis untuk membayar tagihan."
       }
@@ -4893,10 +4893,10 @@
         "sentence": "スマートフォンの（ ___ ）が切れて、連絡できなくなりました。",
         "answer": "電池",
         "options": [
+          "機能",
           "電池",
-          "電波",
           "画面",
-          "機能"
+          "電波"
         ],
         "explanation": "電池（でんち）berarti baterai, yaitu sumber energi pada perangkat."
       },
@@ -4907,10 +4907,10 @@
         "sentence": "このアプリには、便利な（ ___ ）がたくさんあります。",
         "answer": "機能",
         "options": [
-          "機能",
-          "機種",
+          "保存",
           "画質",
-          "保存"
+          "機能",
+          "機種"
         ],
         "explanation": "機能（きのう）berarti fungsi atau fitur yang dapat digunakan."
       },
@@ -4922,9 +4922,9 @@
         "answer": "電波",
         "options": [
           "電波",
-          "通信",
           "音声",
-          "映像"
+          "映像",
+          "通信"
         ],
         "explanation": "電波（でんぱ）berarti gelombang radio atau sinyal yang digunakan dalam komunikasi nirkabel."
       },
@@ -4936,9 +4936,9 @@
         "answer": "端末",
         "options": [
           "端末",
-          "機能",
           "画面",
-          "電池"
+          "電池",
+          "機能"
         ],
         "explanation": "端末（たんまつ）merujuk pada perangkat yang digunakan untuk mengakses atau mengolah informasi."
       },
@@ -4949,10 +4949,10 @@
         "sentence": "入力したデータを消さないように、ファイルに（ ___ ）してください。",
         "answer": "保存",
         "options": [
-          "保存",
-          "削除",
+          "通信",
           "検索",
-          "通信"
+          "削除",
+          "保存"
         ],
         "explanation": "保存（ほぞん）berarti menyimpan data atau file agar tetap tersedia dan dapat digunakan kembali."
       },
@@ -4963,10 +4963,10 @@
         "sentence": "入口が見えるように、壁にカメラを（ ___ ）予定です。",
         "answer": "取り付ける",
         "options": [
-          "取り付ける",
-          "取り外す",
           "停止する",
-          "受信する"
+          "取り外す",
+          "受信する",
+          "取り付ける"
         ],
         "explanation": "取り付ける（とりつける）berarti memasang sesuatu pada tempatnya."
       },
@@ -4991,10 +4991,10 @@
         "sentence": "必要な情報をインターネットで（ ___ ）つもりです。",
         "answer": "検索する",
         "options": [
-          "検索する",
-          "送信する",
           "停止する",
-          "充電する"
+          "検索する",
+          "充電する",
+          "送信する"
         ],
         "explanation": "検索する（けんさくする）berarti mencari informasi atau data."
       },
@@ -5006,8 +5006,8 @@
         "answer": "入力する",
         "options": [
           "入力する",
-          "受信する",
           "再生する",
+          "受信する",
           "修理する"
         ],
         "explanation": "入力する（にゅうりょくする）berarti memasukkan data ke dalam sistem."
@@ -5019,10 +5019,10 @@
         "sentence": "会議の資料をチーム全員と（ ___ ）予定です。",
         "answer": "共有する",
         "options": [
-          "共有する",
-          "記録する",
+          "設定する",
           "録画する",
-          "設定する"
+          "共有する",
+          "記録する"
         ],
         "explanation": "共有する（きょうゆうする）berarti berbagi atau menggunakan sesuatu secara bersama."
       },
@@ -5033,10 +5033,10 @@
         "sentence": "完成したファイルを担当者に（ ___ ）予定です。",
         "answer": "送信する",
         "options": [
-          "送信する",
           "受信する",
           "停止する",
-          "削除する"
+          "削除する",
+          "送信する"
         ],
         "explanation": "送信する（そうしんする）berarti mengirimkan pesan atau data."
       },
@@ -5047,10 +5047,10 @@
         "sentence": "サーバーから新しいデータを（ ___ ）ことができました。",
         "answer": "受信する",
         "options": [
-          "受信する",
           "送信する",
-          "録音する",
-          "起動する"
+          "受信する",
+          "起動する",
+          "録音する"
         ],
         "explanation": "受信する（じゅしんする）berarti menerima informasi atau data."
       },
@@ -5061,9 +5061,9 @@
         "sentence": "不要なファイルを（ ___ ）ことにしました。",
         "answer": "削除する",
         "options": [
-          "削除する",
           "共有する",
           "充電する",
+          "削除する",
           "録画する"
         ],
         "explanation": "削除する（さくじょする）berarti menghapus data atau berkas."
@@ -5075,9 +5075,9 @@
         "sentence": "録音した音声を（ ___ ）ことにしました。",
         "answer": "再生する",
         "options": [
+          "停止する",
           "再生する",
           "録画する",
-          "停止する",
           "入力する"
         ],
         "explanation": "再生する（さいせいする） berarti memutar kembali rekaman audio atau video."
@@ -5089,10 +5089,10 @@
         "sentence": "旅行中の様子を（ ___ ）予定です。",
         "answer": "録画する",
         "options": [
-          "録画する",
           "録音する",
+          "検索する",
           "受信する",
-          "検索する"
+          "録画する"
         ],
         "explanation": "録画する（ろくがする）berarti merekam video, berbeda dari 録音する yang merekam suara."
       }
@@ -5108,10 +5108,10 @@
         "sentence": "学校では、来週、（ ___ ）が行われます。",
         "answer": "文化祭",
         "options": [
-          "文化祭",
           "演奏",
-          "演技",
-          "賞"
+          "賞",
+          "文化祭",
+          "演技"
         ],
         "explanation": "文化祭（ぶんかさい）adalah festival budaya yang biasanya diselenggarakan oleh sekolah."
       },
@@ -5122,9 +5122,9 @@
         "sentence": "音楽家は舞台で美しい（ ___ ）を披露した。",
         "answer": "演奏",
         "options": [
-          "演奏",
           "演技",
           "賞",
+          "演奏",
           "優勝"
         ],
         "explanation": "演奏（えんそう）berarti pertunjukan musik atau tindakan memainkan alat musik."
@@ -5150,8 +5150,8 @@
         "sentence": "このイベントに入るには、（ ___ ）が必要です。",
         "answer": "入場券",
         "options": [
-          "入場券",
           "記念品",
+          "入場券",
           "会場",
           "監督"
         ],
@@ -5165,9 +5165,9 @@
         "answer": "出演する",
         "options": [
           "出演する",
+          "審査する",
           "出場する",
-          "観覧する",
-          "審査する"
+          "観覧する"
         ],
         "explanation": "出演する（しゅつえんする）berarti tampil sebagai pengisi acara, program, drama, atau pertunjukan."
       },
@@ -5179,9 +5179,9 @@
         "answer": "役者",
         "options": [
           "役者",
-          "出演者",
           "審査員",
-          "監督"
+          "監督",
+          "出演者"
         ],
         "explanation": "役者（やくしゃ）adalah aktor atau orang yang memainkan suatu peran."
       },
@@ -5192,10 +5192,10 @@
         "sentence": "兄は学校のイベントで（ ___ ）ことになりました。",
         "answer": "司会する",
         "options": [
+          "撮影する",
           "司会する",
           "出演する",
-          "表彰する",
-          "撮影する"
+          "表彰する"
         ],
         "explanation": "司会する（しかいする）berarti menjadi pembawa acara atau memandu jalannya acara."
       },
@@ -5206,10 +5206,10 @@
         "sentence": "優れた作品に（ ___ ）が贈られました。",
         "answer": "賞",
         "options": [
-          "賞",
-          "演技",
           "演奏",
-          "優勝"
+          "演技",
+          "優勝",
+          "賞"
         ],
         "explanation": "賞（しょう）berarti hadiah atau penghargaan yang diberikan berdasarkan penilaian."
       },
@@ -5221,9 +5221,9 @@
         "answer": "展示する",
         "options": [
           "展示する",
-          "鑑賞する",
+          "表彰する",
           "撮影する",
-          "表彰する"
+          "鑑賞する"
         ],
         "explanation": "展示する（てんじする）berarti memamerkan atau memajang karya dan benda."
       },
@@ -5234,10 +5234,10 @@
         "sentence": "休日に友達と会場で絵画を（ ___ ）ことにしました。",
         "answer": "鑑賞する",
         "options": [
+          "対戦する",
           "鑑賞する",
-          "観戦する",
           "展示する",
-          "対戦する"
+          "観戦する"
         ],
         "explanation": "鑑賞する（かんしょうする）menekankan kegiatan menikmati dan mengapresiasi karya seni."
       },
@@ -5248,9 +5248,9 @@
         "sentence": "週末に劇場で舞台公演を（ ___ ）予定です。",
         "answer": "観覧する",
         "options": [
-          "観覧する",
           "観戦する",
           "出演する",
+          "観覧する",
           "出場する"
         ],
         "explanation": "観覧する（かんらんする）berarti melihat atau menonton suatu pameran atau penampilan. Untuk pertandingan olahraga, gunakan 観戦する."
@@ -5262,10 +5262,10 @@
         "sentence": "この（ ___ ）は、毎日厳しい練習を続けています。",
         "answer": "選手",
         "options": [
-          "選手",
-          "競技",
           "種目",
-          "監督"
+          "競技",
+          "監督",
+          "選手"
         ],
         "explanation": "選手（せんしゅ）berarti pemain atau atlet yang mengikuti pertandingan atau kompetisi."
       },
@@ -5276,10 +5276,10 @@
         "sentence": "家族と一緒に競技場で陸上競技を（ ___ ）予定です。",
         "answer": "観戦する",
         "options": [
-          "観戦する",
           "観覧する",
+          "出演する",
           "鑑賞する",
-          "出演する"
+          "観戦する"
         ],
         "explanation": "観戦する（かんせんする）secara khusus berarti menonton pertandingan olahraga."
       },
@@ -5290,10 +5290,10 @@
         "sentence": "このチームは、今年の全国大会で（ ___ ）しました。",
         "answer": "優勝",
         "options": [
-          "優勝",
+          "対戦",
           "勝ち",
-          "出場",
-          "対戦"
+          "優勝",
+          "出場"
         ],
         "explanation": "優勝（ゆうしょう）berarti menjadi juara atau meraih posisi tertinggi dalam suatu kejuaraan."
       },
@@ -5304,8 +5304,8 @@
         "sentence": "専門家が応募作品を一つずつ（ ___ ）予定です。",
         "answer": "審査する",
         "options": [
-          "審査する",
           "表彰する",
+          "審査する",
           "撮影する",
           "展示する"
         ],
@@ -5318,10 +5318,10 @@
         "sentence": "最後まで努力して、見事な（ ___ ）を収めた。",
         "answer": "勝ち",
         "options": [
-          "勝ち",
-          "優勝",
           "賞",
-          "得点"
+          "優勝",
+          "得点",
+          "勝ち"
         ],
         "explanation": "勝ち（かち）berarti kemenangan. Ungkapan 勝ちを収める berarti meraih kemenangan."
       }
@@ -5337,10 +5337,10 @@
         "sentence": "この地域の（ ___ ）は、野菜の栽培に適しています。",
         "answer": "土壌",
         "options": [
+          "温室",
           "土壌",
-          "肥料",
           "品種",
-          "温室"
+          "肥料"
         ],
         "explanation": "土壌（どじょう）berarti tanah atau lapisan tanah yang menjadi tempat tanaman tumbuh."
       },
@@ -5351,10 +5351,10 @@
         "sentence": "作物を育てる前に、土に（ ___ ）を混ぜます。",
         "answer": "肥料",
         "options": [
-          "肥料",
           "農薬",
           "農地",
-          "農産物"
+          "農産物",
+          "肥料"
         ],
         "explanation": "肥料（ひりょう）adalah bahan yang ditambahkan ke tanah untuk membantu pertumbuhan tanaman."
       },
@@ -5365,10 +5365,10 @@
         "sentence": "（ ___ ）を使うときは、使用量を守る必要があります。",
         "answer": "農薬",
         "options": [
-          "農薬",
+          "漁業",
           "肥料",
-          "品種",
-          "漁業"
+          "農薬",
+          "品種"
         ],
         "explanation": "農薬（のうやく）digunakan untuk mengendalikan hama atau penyakit tanaman."
       },
@@ -5381,8 +5381,8 @@
         "options": [
           "品種",
           "土壌",
-          "温室",
-          "農協"
+          "農協",
+          "温室"
         ],
         "explanation": "品種（ひんしゅ）adalah jenis atau varietas tanaman."
       },
@@ -5393,10 +5393,10 @@
         "sentence": "冬でも野菜を育てられるように、（ ___ ）を利用しています。",
         "answer": "温室",
         "options": [
-          "温室",
-          "田んぼ",
           "農地",
-          "漁港"
+          "温室",
+          "漁港",
+          "田んぼ"
         ],
         "explanation": "温室（おんしつ）adalah bangunan untuk menanam dengan kondisi lingkungan yang lebih terkontrol."
       },
@@ -5407,9 +5407,9 @@
         "sentence": "春になると、（ ___ ）で種まきの準備を始めます。",
         "answer": "田んぼ",
         "options": [
-          "田んぼ",
           "温室",
           "農協",
+          "田んぼ",
           "漁港"
         ],
         "explanation": "田んぼ（たんぼ）berarti sawah."
@@ -5422,9 +5422,9 @@
         "answer": "種まき",
         "options": [
           "種まき",
+          "収穫量",
           "田植え",
-          "稲作",
-          "収穫量"
+          "稲作"
         ],
         "explanation": "種まき（たねまき）adalah kegiatan menaburkan atau menanam benih."
       },
@@ -5435,10 +5435,10 @@
         "sentence": "この地域では、毎年六月に（ ___ ）をします。",
         "answer": "田植え",
         "options": [
+          "出荷",
           "田植え",
           "種まき",
-          "稲作",
-          "出荷"
+          "稲作"
         ],
         "explanation": "田植え（たうえ）secara khusus berarti menanam bibit padi di sawah."
       },
@@ -5449,10 +5449,10 @@
         "sentence": "米を安定して（ ___ ）には、水の管理が大切です。",
         "answer": "栽培する",
         "options": [
-          "栽培する",
-          "耕す",
+          "養殖する",
           "出荷する",
-          "養殖する"
+          "耕す",
+          "栽培する"
         ],
         "explanation": "栽培する（さいばいする）berarti membudidayakan atau menanam dan merawat tanaman."
       },
@@ -5463,10 +5463,10 @@
         "sentence": "この町では、広い（ ___ ）を利用して野菜を作っています。",
         "answer": "農地",
         "options": [
-          "農地",
-          "農協",
+          "温室",
           "果樹",
-          "温室"
+          "農協",
+          "農地"
         ],
         "explanation": "農地（のうち）adalah lahan yang digunakan untuk kegiatan pertanian."
       },
@@ -5478,9 +5478,9 @@
         "answer": "稲作",
         "options": [
           "稲作",
+          "農協",
           "漁業",
-          "水産業",
-          "農協"
+          "水産業"
         ],
         "explanation": "稲作（いなさく）berarti kegiatan budidaya padi."
       },
@@ -5492,9 +5492,9 @@
         "answer": "農協",
         "options": [
           "農協",
-          "農地",
           "農薬",
-          "漁港"
+          "漁港",
+          "農地"
         ],
         "explanation": "農協（のうきょう）adalah koperasi pertanian yang mendukung para petani."
       },
@@ -5505,10 +5505,10 @@
         "sentence": "収穫した野菜は、選別してから市場へ（ ___ ）予定です。",
         "answer": "出荷する",
         "options": [
+          "養殖する",
           "出荷する",
-          "栽培する",
           "育成する",
-          "養殖する"
+          "栽培する"
         ],
         "explanation": "出荷する（しゅっかする）berarti mengirim hasil produksi ke pasar atau pembeli untuk dijual atau didistribusikan."
       },
@@ -5519,10 +5519,10 @@
         "sentence": "天候に恵まれ、今年は（ ___ ）となりました。",
         "answer": "豊作",
         "options": [
-          "豊作",
-          "不作",
+          "漁獲量",
           "凶作",
-          "漁獲量"
+          "豊作",
+          "不作"
         ],
         "explanation": "豊作（ほうさく）berarti hasil panen yang melimpah."
       },
@@ -5533,10 +5533,10 @@
         "sentence": "今年は海の状態が安定し、（ ___ ）が増えました。",
         "answer": "漁獲量",
         "options": [
-          "漁獲量",
-          "収穫量",
+          "漁船",
           "水産業",
-          "漁船"
+          "収穫量",
+          "漁獲量"
         ],
         "explanation": "漁獲量（ぎょかくりょう）adalah jumlah ikan atau hasil laut yang berhasil ditangkap."
       }
@@ -5553,8 +5553,8 @@
         "answer": "建築士",
         "options": [
           "建築士",
-          "管理会社",
           "工務店",
+          "管理会社",
           "建材"
         ],
         "explanation": "建築士（けんちくし）adalah tenaga profesional berlisensi yang menangani perancangan bangunan sesuai lingkup kualifikasinya di Jepang."
@@ -5566,10 +5566,10 @@
         "sentence": "工事を始める前に、（ ___ ）を確認してください。",
         "answer": "設計図",
         "options": [
-          "設計図",
           "敷地",
           "建築",
-          "建材"
+          "建材",
+          "設計図"
         ],
         "explanation": "設計図（せっけいず）adalah gambar yang menunjukkan rancangan teknis suatu bangunan."
       },
@@ -5580,10 +5580,10 @@
         "sentence": "天井の中には、建物を支える（ ___ ）があります。",
         "answer": "梁",
         "options": [
-          "梁",
           "柱",
-          "建材",
-          "敷金"
+          "敷金",
+          "梁",
+          "建材"
         ],
         "explanation": "梁（はり）adalah balok yang membantu menopang struktur bangunan."
       },
@@ -5594,10 +5594,10 @@
         "sentence": "この家は（ ___ ）性能が高く、冬でも室内が暖かいです。",
         "answer": "断熱",
         "options": [
-          "断熱",
           "防音",
+          "耐震",
           "防水",
-          "耐震"
+          "断熱"
         ],
         "explanation": "断熱（だんねつ）berkaitan dengan isolasi atau pengurangan perpindahan panas."
       },
@@ -5608,10 +5608,10 @@
         "sentence": "店の雰囲気を変えるために、内装を（ ___ ）ことにしました。",
         "answer": "改装する",
         "options": [
-          "改装する",
-          "改築する",
           "修繕する",
-          "施工する"
+          "施工する",
+          "改装する",
+          "改築する"
         ],
         "explanation": "改装する（かいそうする）berarti merenovasi atau memperbarui tampilan, terutama bagian interior."
       },
@@ -5622,10 +5622,10 @@
         "sentence": "雨漏りがするので、屋根を（ ___ ）必要があります。",
         "answer": "修繕する",
         "options": [
-          "修繕する",
-          "改装する",
           "増築する",
-          "建築する"
+          "建築する",
+          "改装する",
+          "修繕する"
         ],
         "explanation": "修繕する（しゅうぜんする）berarti memperbaiki bagian bangunan yang rusak."
       },
@@ -5636,10 +5636,10 @@
         "sentence": "この建物の設備については、（ ___ ）に問い合わせてください。",
         "answer": "管理会社",
         "options": [
-          "管理会社",
-          "工務店",
+          "不動産",
           "建築士",
-          "不動産"
+          "工務店",
+          "管理会社"
         ],
         "explanation": "管理会社（かんりがいしゃ）adalah perusahaan yang mengelola bangunan atau properti atas nama pemilik."
       },
@@ -5664,10 +5664,10 @@
         "sentence": "契約するときに、家賃とは別に（ ___ ）を払いました。",
         "answer": "敷金",
         "options": [
+          "建材",
           "敷金",
-          "運賃",
           "料金",
-          "建材"
+          "運賃"
         ],
         "explanation": "敷金（しききん）adalah uang jaminan yang dibayarkan saat menyewa rumah di Jepang."
       },
@@ -5678,9 +5678,9 @@
         "sentence": "来月、駅に近いアパートへ（ ___ ）予定です。",
         "answer": "引っ越す",
         "options": [
+          "増築する",
           "引っ越す",
           "建て替える",
-          "増築する",
           "施工する"
         ],
         "explanation": "引っ越す（ひっこす）berarti pindah tempat tinggal."
@@ -5693,8 +5693,8 @@
         "answer": "水漏れ",
         "options": [
           "水漏れ",
-          "配管",
           "排水",
+          "配管",
           "給湯"
         ],
         "explanation": "水漏れ（みずもれ）berarti kebocoran air dari pipa atau bagian instalasi bangunan."
@@ -5706,8 +5706,8 @@
         "sentence": "このアパートには、各部屋に（ ___ ）設備があります。",
         "answer": "給湯",
         "options": [
-          "給湯",
           "排水",
+          "給湯",
           "防水",
           "水道"
         ],
@@ -5720,10 +5720,10 @@
         "sentence": "強い地震で、古い建物が（ ___ ）危険があります。",
         "answer": "倒壊する",
         "options": [
-          "倒壊する",
-          "増築する",
           "建て替える",
-          "改装する"
+          "倒壊する",
+          "改装する",
+          "増築する"
         ],
         "explanation": "倒壊する（とうかいする）berarti bangunan atau struktur runtuh, misalnya akibat gempa atau kerusakan struktur."
       },
@@ -5735,9 +5735,9 @@
         "answer": "増築する",
         "options": [
           "増築する",
-          "改装する",
           "修繕する",
-          "建築する"
+          "建築する",
+          "改装する"
         ],
         "explanation": "増築する（ぞうちくする）berarti menambahkan bagian baru pada bangunan yang sudah ada."
       },
@@ -5748,10 +5748,10 @@
         "sentence": "古い建物は、来年（ ___ ）ことになりました。",
         "answer": "建て替える",
         "options": [
-          "建て替える",
-          "引っ越す",
           "施工する",
-          "修繕する"
+          "修繕する",
+          "建て替える",
+          "引っ越す"
         ],
         "explanation": "建て替える（たてかえる）berarti membangun kembali dengan mengganti bangunan lama."
       }
@@ -5767,10 +5767,10 @@
         "sentence": "この研究を続けるには、十分な（ ___ ）が必要です。",
         "answer": "研究費",
         "options": [
-          "研究費",
-          "研究機関",
           "参考文献",
-          "課題"
+          "課題",
+          "研究機関",
+          "研究費"
         ],
         "explanation": "研究費（けんきゅうひ）adalah dana yang digunakan untuk membiayai kegiatan penelitian."
       },
@@ -5781,10 +5781,10 @@
         "sentence": "水質を調べるために、川から（ ___ ）を採取しました。",
         "answer": "試料",
         "options": [
-          "試料",
           "仮説",
-          "理論",
-          "成果"
+          "成果",
+          "試料",
+          "理論"
         ],
         "explanation": "試料（しりょう）adalah sampel atau bahan yang diambil untuk diperiksa atau dianalisis."
       },
@@ -5795,10 +5795,10 @@
         "sentence": "実験の前に、結果について（ ___ ）を立てました。",
         "answer": "仮説",
         "options": [
-          "仮説",
+          "理論",
           "結論",
-          "資料",
-          "理論"
+          "仮説",
+          "資料"
         ],
         "explanation": "仮説（かせつ）adalah dugaan sementara yang akan diperiksa melalui penelitian atau percobaan."
       },
@@ -5811,8 +5811,8 @@
         "options": [
           "アンケート",
           "参考文献",
-          "研究費",
-          "試料"
+          "試料",
+          "研究費"
         ],
         "explanation": "アンケート adalah daftar pertanyaan yang dibagikan untuk mengumpulkan jawaban atau pendapat responden."
       },
@@ -5823,10 +5823,10 @@
         "sentence": "集めたデータの（ ___ ）を行い、全体の特徴をまとめます。",
         "answer": "分析",
         "options": [
-          "分析",
-          "観測",
           "考察",
-          "測定"
+          "観測",
+          "測定",
+          "分析"
         ],
         "explanation": "分析（ぶんせき）adalah proses menguraikan data atau informasi agar ciri dan hubungannya lebih mudah dipahami."
       },
@@ -5837,10 +5837,10 @@
         "sentence": "天文台では、望遠鏡を使って星を（ ___ ）しています。",
         "answer": "観測",
         "options": [
-          "観測",
-          "測定",
           "考察",
-          "分析"
+          "観測",
+          "分析",
+          "測定"
         ],
         "explanation": "観測（かんそく）digunakan untuk mengamati dan mencatat fenomena, misalnya bintang atau cuaca."
       },
@@ -5851,10 +5851,10 @@
         "sentence": "長さを正確に（ ___ ）ために、定規を使います。",
         "answer": "測る",
         "options": [
-          "測る",
-          "比べる",
           "調べる",
-          "まとめる"
+          "測る",
+          "まとめる",
+          "比べる"
         ],
         "explanation": "測る（はかる）berarti mengukur, misalnya panjang, waktu, atau suhu."
       },
@@ -5865,10 +5865,10 @@
         "sentence": "このグラフは、過去十年間の売上の（ ___ ）を示しています。",
         "answer": "推移",
         "options": [
-          "推移",
           "成果",
           "課題",
-          "要因"
+          "要因",
+          "推移"
         ],
         "explanation": "推移（すいい）menunjukkan bagaimana suatu keadaan atau angka berubah dari waktu ke waktu."
       },
@@ -5879,10 +5879,10 @@
         "sentence": "長年の研究によって、大きな（ ___ ）が得られました。",
         "answer": "成果",
         "options": [
+          "手法",
           "成果",
           "仮説",
-          "課題",
-          "手法"
+          "課題"
         ],
         "explanation": "成果（せいか）adalah hasil atau pencapaian yang diperoleh dari suatu kegiatan atau penelitian."
       },
@@ -5894,9 +5894,9 @@
         "answer": "手法",
         "options": [
           "手法",
-          "参考文献",
           "要因",
-          "理論"
+          "理論",
+          "参考文献"
         ],
         "explanation": "手法（しゅほう）adalah metode atau pendekatan khusus yang digunakan untuk mencapai tujuan."
       },
@@ -5907,10 +5907,10 @@
         "sentence": "レポートを書く前に、関連する（ ___ ）を確認します。",
         "answer": "参考文献",
         "options": [
-          "参考文献",
-          "課題",
           "精度",
-          "成果"
+          "成果",
+          "課題",
+          "参考文献"
         ],
         "explanation": "参考文献（さんこうぶんけん）adalah sumber bacaan yang dirujuk dalam penelitian atau penulisan laporan."
       },
@@ -5921,10 +5921,10 @@
         "sentence": "この測定器は（ ___ ）が高く、小さな変化も正確に測れます。",
         "answer": "精度",
         "options": [
-          "精度",
           "理論",
-          "仮説",
-          "影響"
+          "精度",
+          "影響",
+          "仮説"
         ],
         "explanation": "精度（せいど）menunjukkan tingkat ketelitian atau akurasi hasil pengukuran."
       },
@@ -5935,9 +5935,9 @@
         "sentence": "同じ条件で同じ結果が得られるかどうかは、研究の（ ___ ）を確認するうえで重要です。",
         "answer": "再現性",
         "options": [
-          "再現性",
-          "試作品",
           "研究費",
+          "試作品",
+          "再現性",
           "参考文献"
         ],
         "explanation": "再現性（さいげんせい）menunjukkan apakah hasil yang sama atau sangat mirip dapat diperoleh kembali ketika kondisi dan metode pengujian dibuat sama."
@@ -5949,10 +5949,10 @@
         "sentence": "この理論は、別の分野にも（ ___ ）ことができます。",
         "answer": "応用する",
         "options": [
-          "応用する",
+          "開発する",
           "導入する",
-          "改良する",
-          "開発する"
+          "応用する",
+          "改良する"
         ],
         "explanation": "応用する（おうようする）berarti menerapkan pengetahuan atau teori untuk bidang atau kebutuhan lain."
       },
@@ -5964,9 +5964,9 @@
         "answer": "改良する",
         "options": [
           "改良する",
-          "開発する",
           "導入する",
-          "実用化する"
+          "実用化する",
+          "開発する"
         ],
         "explanation": "改良する（かいりょうする）berarti memperbaiki atau menyempurnakan agar kualitas atau fungsinya meningkat."
       }
@@ -5982,10 +5982,10 @@
         "sentence": "車の利用が増えると、（ ___ ）が進むことがあります。",
         "answer": "大気汚染",
         "options": [
-          "大気汚染",
-          "水質汚染",
           "生態系",
-          "地球温暖化"
+          "水質汚染",
+          "地球温暖化",
+          "大気汚染"
         ],
         "explanation": "大気汚染（たいきおせん）adalah pencemaran udara."
       },
@@ -5996,10 +5996,10 @@
         "sentence": "工場から出る（ ___ ）は、適切に処理する必要があります。",
         "answer": "廃棄物",
         "options": [
-          "廃棄物",
-          "電力",
+          "救援",
           "太陽光",
-          "救援"
+          "廃棄物",
+          "電力"
         ],
         "explanation": "廃棄物（はいきぶつ）adalah limbah atau bahan buangan."
       },
@@ -6010,8 +6010,8 @@
         "sentence": "照明や冷暖房の使い方を工夫して、（ ___ ）に取り組んでいます。",
         "answer": "省エネルギー",
         "options": [
-          "省エネルギー",
           "再利用",
+          "省エネルギー",
           "排出量",
           "再生可能エネルギー"
         ],
@@ -6024,10 +6024,10 @@
         "sentence": "（ ___ ）の排出量を減らすことが大切です。",
         "answer": "二酸化炭素",
         "options": [
-          "二酸化炭素",
-          "廃棄物",
           "風力",
-          "太陽光"
+          "太陽光",
+          "二酸化炭素",
+          "廃棄物"
         ],
         "explanation": "二酸化炭素（にさんかたんそ）adalah karbon dioksida."
       },
@@ -6038,10 +6038,10 @@
         "sentence": "（ ___ ）によって、農作物に影響が出ています。",
         "answer": "異常気象",
         "options": [
-          "異常気象",
+          "風力",
           "地球温暖化",
           "水質汚染",
-          "風力"
+          "異常気象"
         ],
         "explanation": "異常気象（いじょうきしょう）adalah kondisi atau fenomena cuaca yang tidak normal."
       },
@@ -6053,9 +6053,9 @@
         "answer": "洪水",
         "options": [
           "洪水",
-          "土砂崩れ",
           "噴火",
-          "環境破壊"
+          "環境破壊",
+          "土砂崩れ"
         ],
         "explanation": "洪水（こうずい）berarti banjir."
       },
@@ -6066,10 +6066,10 @@
         "sentence": "長い雨の後、山の斜面で（ ___ ）が起きました。",
         "answer": "土砂崩れ",
         "options": [
-          "土砂崩れ",
-          "洪水",
+          "排出量",
           "噴火",
-          "排出量"
+          "土砂崩れ",
+          "洪水"
         ],
         "explanation": "土砂崩れ（どしゃくずれ）adalah runtuhnya tanah atau material dari lereng."
       },
@@ -6080,10 +6080,10 @@
         "sentence": "災害で家を失った（ ___ ）に、支援が届けられました。",
         "answer": "被災者",
         "options": [
-          "被災者",
           "避難所",
+          "生態系",
           "救援",
-          "生態系"
+          "被災者"
         ],
         "explanation": "被災者（ひさいしゃ）adalah orang yang mengalami dampak bencana."
       },
@@ -6095,9 +6095,9 @@
         "answer": "避難所",
         "options": [
           "避難所",
-          "発電所",
           "火山",
-          "工場"
+          "工場",
+          "発電所"
         ],
         "explanation": "避難所（ひなんじょ）adalah tempat untuk berlindung atau mengungsi sementara."
       },
@@ -6108,10 +6108,10 @@
         "sentence": "被災地に水や食料などの（ ___ ）が届きました。",
         "answer": "救援",
         "options": [
+          "噴火",
           "救援",
           "排出量",
-          "省エネルギー",
-          "噴火"
+          "省エネルギー"
         ],
         "explanation": "救援（きゅうえん）berarti bantuan atau pertolongan darurat."
       },
@@ -6122,8 +6122,8 @@
         "sentence": "災害で止まった電力供給を（ ___ ）ための作業が続いています。",
         "answer": "復旧する",
         "options": [
-          "復旧する",
           "復興する",
+          "復旧する",
           "回収する",
           "再資源化する"
         ],
@@ -6137,8 +6137,8 @@
         "answer": "節電する",
         "options": [
           "節電する",
-          "節水する",
           "分別する",
+          "節水する",
           "回収する"
         ],
         "explanation": "節電する（せつでんする）berarti menghemat penggunaan listrik."
@@ -6151,9 +6151,9 @@
         "answer": "再生可能エネルギー",
         "options": [
           "再生可能エネルギー",
+          "電力",
           "省エネルギー",
-          "二酸化炭素",
-          "電力"
+          "二酸化炭素"
         ],
         "explanation": "再生可能エネルギー（さいせいかのうエネルギー）adalah energi dari sumber yang dapat diperbarui secara alami."
       },
@@ -6164,10 +6164,10 @@
         "sentence": "森林が減ると、地域の（ ___ ）に大きな影響が出ます。",
         "answer": "生態系",
         "options": [
-          "生態系",
           "環境破壊",
-          "再利用",
-          "被災者"
+          "被災者",
+          "生態系",
+          "再利用"
         ],
         "explanation": "生態系（せいたいけい）adalah hubungan antara makhluk hidup dan lingkungan tempat mereka hidup."
       },
@@ -6178,10 +6178,10 @@
         "sentence": "家庭では、ごみを種類ごとに（ ___ ）ことが大切です。",
         "answer": "分別する",
         "options": [
-          "分別する",
-          "回収する",
           "再資源化する",
-          "節水する"
+          "分別する",
+          "節水する",
+          "回収する"
         ],
         "explanation": "分別する（ぶんべつする）berarti memilah atau memisahkan barang berdasarkan jenisnya."
       }
@@ -6197,8 +6197,8 @@
         "sentence": "交通規則に（ ___ ）した場合、決められた手続きに従って対応されます。",
         "answer": "違反",
         "options": [
-          "違反",
           "証明",
+          "違反",
           "犯罪",
           "判決"
         ],
@@ -6211,10 +6211,10 @@
         "sentence": "事件について話し合うために、（ ___ ）へ行きました。",
         "answer": "裁判所",
         "options": [
-          "裁判所",
-          "警察署",
           "政党",
-          "選挙"
+          "選挙",
+          "警察署",
+          "裁判所"
         ],
         "explanation": "裁判所（さいばんしょ）adalah lembaga atau tempat untuk memeriksa perkara."
       },
@@ -6226,9 +6226,9 @@
         "answer": "裁判官",
         "options": [
           "裁判官",
+          "候補者",
           "審判",
-          "政治家",
-          "候補者"
+          "政治家"
         ],
         "explanation": "裁判官（さいばんかん）adalah orang yang memeriksa dan memutus perkara di pengadilan."
       },
@@ -6239,10 +6239,10 @@
         "sentence": "警察は、事件に関わった（ ___ ）を探しています。",
         "answer": "犯人",
         "options": [
-          "犯人",
-          "容疑者",
           "原告",
-          "被告"
+          "被告",
+          "容疑者",
+          "犯人"
         ],
         "explanation": "犯人（はんにん）adalah orang yang benar-benar melakukan tindak kejahatan. 容疑者（ようぎしゃ）adalah orang yang masih dicurigai."
       },
@@ -6253,10 +6253,10 @@
         "sentence": "裁判のあとで、正式な（ ___ ）が出ました。",
         "answer": "判決",
         "options": [
+          "刑罰",
           "判決",
-          "証言",
           "捜査",
-          "刑罰"
+          "証言"
         ],
         "explanation": "判決（はんけつ）adalah keputusan resmi yang dikeluarkan pengadilan."
       },
@@ -6267,10 +6267,10 @@
         "sentence": "警察は、事件の（ ___ ）から話を聞きました。",
         "answer": "容疑者",
         "options": [
-          "容疑者",
+          "候補者",
           "原告",
-          "裁判官",
-          "候補者"
+          "容疑者",
+          "裁判官"
         ],
         "explanation": "容疑者（ようぎしゃ）adalah orang yang dicurigai terlibat dalam suatu perkara."
       },
@@ -6295,9 +6295,9 @@
         "sentence": "警察は、事件について（ ___ ）を続けています。",
         "answer": "捜査",
         "options": [
-          "捜査",
           "選挙",
           "裁判",
+          "捜査",
           "批判"
         ],
         "explanation": "捜査（そうさ）berarti penyelidikan terhadap suatu perkara."
@@ -6309,9 +6309,9 @@
         "sentence": "警察は容疑者を（ ___ ）しました。",
         "answer": "逮捕",
         "options": [
-          "逮捕",
-          "起訴",
           "弁護",
+          "起訴",
+          "逮捕",
           "釈放"
         ],
         "explanation": "逮捕する（たいほする）berarti menangkap seseorang secara resmi."
@@ -6323,10 +6323,10 @@
         "sentence": "自分の（ ___ ）を認めて、相手に謝りました。",
         "answer": "罪",
         "options": [
-          "罪",
-          "刑罰",
           "判決",
-          "犯罪"
+          "刑罰",
+          "犯罪",
+          "罪"
         ],
         "explanation": "罪（つみ）dapat berarti tindak kejahatan atau kesalahan yang dilakukan seseorang."
       },
@@ -6337,10 +6337,10 @@
         "sentence": "（ ___ ）は、裁判で自分の意見を述べました。",
         "answer": "被告",
         "options": [
-          "被告",
+          "候補者",
           "原告",
           "証人",
-          "候補者"
+          "被告"
         ],
         "explanation": "被告（ひこく）adalah pihak yang digugat atau didakwa dalam perkara."
       },
@@ -6351,10 +6351,10 @@
         "sentence": "（ ___ ）は、裁判所に問題を説明しました。",
         "answer": "原告",
         "options": [
-          "原告",
           "被告",
-          "容疑者",
-          "警察官"
+          "警察官",
+          "原告",
+          "容疑者"
         ],
         "explanation": "原告（げんこく）adalah pihak yang mengajukan gugatan dalam perkara perdata."
       },
@@ -6365,10 +6365,10 @@
         "sentence": "裁判の結果、その人は（ ___ ）になりました。",
         "answer": "無罪",
         "options": [
+          "刑罰",
           "無罪",
           "有罪",
-          "犯罪",
-          "刑罰"
+          "犯罪"
         ],
         "explanation": "無罪（むざい）berarti tidak bersalah atau tidak terbukti bersalah."
       },
@@ -6380,9 +6380,9 @@
         "answer": "批判",
         "options": [
           "批判",
-          "処罰",
           "逮捕",
-          "起訴"
+          "起訴",
+          "処罰"
         ],
         "explanation": "批判する（ひはんする）berarti mengkritik atau memberikan penilaian kritis terhadap suatu gagasan, kebijakan, atau tindakan."
       },
@@ -6393,10 +6393,10 @@
         "sentence": "次の（ ___ ）では、候補者の考えをよく確認しましょう。",
         "answer": "選挙",
         "options": [
-          "選挙",
-          "政党",
           "政治",
-          "裁判"
+          "選挙",
+          "裁判",
+          "政党"
         ],
         "explanation": "選挙（せんきょ）adalah proses pemilihan umum."
       }
@@ -6412,10 +6412,10 @@
         "sentence": "報道機関は、正しい情報を（ ___ ）する必要があります。",
         "answer": "報道",
         "options": [
-          "報道",
+          "配信",
           "編集",
-          "投稿",
-          "配信"
+          "報道",
+          "投稿"
         ],
         "explanation": "報道（ほうどう）berarti pemberitaan atau pelaporan berita."
       },
@@ -6426,10 +6426,10 @@
         "sentence": "父は地元の（ ___ ）で働いています。",
         "answer": "新聞社",
         "options": [
-          "新聞社",
           "出版社",
           "放送局",
-          "図書館"
+          "図書館",
+          "新聞社"
         ],
         "explanation": "新聞社（しんぶんしゃ）adalah perusahaan yang menerbitkan surat kabar."
       },
@@ -6440,9 +6440,9 @@
         "sentence": "事故についての（ ___ ）が、すぐに発表されました。",
         "answer": "速報",
         "options": [
-          "速報",
-          "連載",
           "特集",
+          "連載",
+          "速報",
           "見出し"
         ],
         "explanation": "速報（そくほう）adalah berita yang disampaikan dengan cepat."
@@ -6454,10 +6454,10 @@
         "sentence": "記者は現場で（ ___ ）を行いました。",
         "answer": "取材",
         "options": [
+          "配信",
           "取材",
-          "編集",
           "放送",
-          "配信"
+          "編集"
         ],
         "explanation": "取材（しゅざい）adalah kegiatan mengumpulkan informasi untuk berita."
       },
@@ -6468,10 +6468,10 @@
         "sentence": "記事を書く前に、（ ___ ）を確認します。",
         "answer": "情報源",
         "options": [
-          "情報源",
-          "読者",
+          "出版社",
           "筆者",
-          "出版社"
+          "読者",
+          "情報源"
         ],
         "explanation": "情報源（じょうほうげん）adalah sumber asal informasi."
       },
@@ -6482,10 +6482,10 @@
         "sentence": "完成した（ ___ ）を出版社に送りました。",
         "answer": "原稿",
         "options": [
-          "原稿",
-          "見出し",
+          "掲示",
           "書籍",
-          "掲示"
+          "見出し",
+          "原稿"
         ],
         "explanation": "原稿（げんこう）adalah naskah sebelum diterbitkan."
       },
@@ -6496,9 +6496,9 @@
         "sentence": "（ ___ ）が文章の内容を確認しています。",
         "answer": "編集者",
         "options": [
-          "編集者",
           "読者",
           "視聴者",
+          "編集者",
           "筆者"
         ],
         "explanation": "編集者（へんしゅうしゃ）adalah orang yang menyunting naskah."
@@ -6510,10 +6510,10 @@
         "sentence": "図書館で日本の歴史に関する（ ___ ）を借りました。",
         "answer": "書籍",
         "options": [
+          "原稿",
           "書籍",
-          "速報",
           "週刊誌",
-          "原稿"
+          "速報"
         ],
         "explanation": "書籍（しょせき）berarti buku atau bahan pustaka."
       },
@@ -6524,10 +6524,10 @@
         "sentence": "駅で新しい（ ___ ）を買いました。",
         "answer": "週刊誌",
         "options": [
-          "週刊誌",
-          "新聞社",
           "書籍",
-          "報道機関"
+          "週刊誌",
+          "報道機関",
+          "新聞社"
         ],
         "explanation": "週刊誌（しゅうかんし）adalah majalah yang diterbitkan setiap minggu."
       },
@@ -6538,10 +6538,10 @@
         "sentence": "記事の（ ___ ）を読んで、内容に興味を持ちました。",
         "answer": "見出し",
         "options": [
-          "見出し",
-          "原稿",
           "情報源",
-          "連載"
+          "原稿",
+          "連載",
+          "見出し"
         ],
         "explanation": "見出し（みだし）adalah judul atau kepala tulisan."
       },
@@ -6553,9 +6553,9 @@
         "answer": "特集",
         "options": [
           "特集",
+          "視聴",
           "投稿",
-          "伝達",
-          "視聴"
+          "伝達"
         ],
         "explanation": "特集（とくしゅう）adalah rubrik khusus yang membahas suatu tema."
       },
@@ -6566,9 +6566,9 @@
         "sentence": "メディアに読者の意見を（ ___ ）しました。",
         "answer": "掲載",
         "options": [
-          "掲載",
           "編集",
           "取材",
+          "掲載",
           "放送"
         ],
         "explanation": "掲載する（けいさいする）berarti memuat tulisan atau gambar di media."
@@ -6581,8 +6581,8 @@
         "answer": "読者",
         "options": [
           "読者",
-          "筆者",
           "記者",
+          "筆者",
           "視聴者"
         ],
         "explanation": "読者（どくしゃ）adalah orang yang membaca."
@@ -6594,10 +6594,10 @@
         "sentence": "読者が新聞社に意見を（ ___ ）しました。",
         "answer": "投稿",
         "options": [
-          "投稿",
-          "掲載",
+          "配信",
           "報道",
-          "配信"
+          "投稿",
+          "掲載"
         ],
         "explanation": "投稿する（とうこうする）berarti mengirim tulisan, foto, atau pendapat."
       },
@@ -6623,8 +6623,8 @@
         "answer": "報告",
         "options": [
           "報告",
-          "報道",
           "発行",
+          "報道",
           "掲示"
         ],
         "explanation": "報告（ほうこく）berarti laporan atau penyampaian hasil dan informasi kepada pihak yang berkepentingan."
@@ -6636,10 +6636,10 @@
         "sentence": "この出版社は、来年この作家の新しい本を（ ___ ）する予定です。",
         "answer": "出版",
         "options": [
+          "配信",
           "出版",
-          "掲示",
           "報告",
-          "配信"
+          "掲示"
         ],
         "explanation": "出版（しゅっぱん）berarti menerbitkan karya tulis atau buku untuk dibaca masyarakat."
       },
@@ -6651,9 +6651,9 @@
         "answer": "掲示",
         "options": [
           "掲示",
+          "報道",
           "発行",
-          "報告",
-          "報道"
+          "報告"
         ],
         "explanation": "掲示（けいじ）berarti memasang atau menampilkan pengumuman di tempat yang dapat dilihat banyak orang."
       }
@@ -6669,10 +6669,10 @@
         "sentence": "医療機関で医師の（ ___ ）を受けました。",
         "answer": "診察",
         "options": [
-          "診察",
+          "診療",
           "診断",
           "治療",
-          "診療"
+          "診察"
         ],
         "explanation": "診察（しんさつ）adalah pemeriksaan medis terhadap pasien."
       },
@@ -6684,9 +6684,9 @@
         "answer": "診断",
         "options": [
           "診断",
-          "診療",
+          "処方",
           "療法",
-          "処方"
+          "診療"
         ],
         "explanation": "診断（しんだん）adalah kesimpulan medis tentang penyakit."
       },
@@ -6698,9 +6698,9 @@
         "answer": "医療機関",
         "options": [
           "医療機関",
-          "薬剤師",
+          "回復",
           "病室",
-          "回復"
+          "薬剤師"
         ],
         "explanation": "医療機関（いりょうきかん）adalah fasilitas yang menyediakan layanan kesehatan."
       },
@@ -6711,10 +6711,10 @@
         "sentence": "（ ___ ）が患者の様子を確認しています。",
         "answer": "看護師",
         "options": [
-          "看護師",
           "医師",
+          "受付",
           "薬剤師",
-          "受付"
+          "看護師"
         ],
         "explanation": "看護師（かんごし）adalah tenaga kesehatan yang merawat pasien."
       },
@@ -6726,8 +6726,8 @@
         "answer": "病室",
         "options": [
           "病室",
-          "病棟",
           "診療所",
+          "病棟",
           "薬局"
         ],
         "explanation": "病室（びょうしつ）adalah kamar tempat pasien dirawat."
@@ -6739,10 +6739,10 @@
         "sentence": "検査のために、二日間（ ___ ）ことになりました。",
         "answer": "入院する",
         "options": [
-          "入院する",
+          "診断する",
           "退院する",
-          "通院する",
-          "診断する"
+          "入院する",
+          "通院する"
         ],
         "explanation": "入院する（にゅういんする）berarti masuk rumah sakit untuk rawat inap."
       },
@@ -6753,10 +6753,10 @@
         "sentence": "体調がよくなったので、明日（ ___ ）予定です。",
         "answer": "退院する",
         "options": [
-          "退院する",
           "入院する",
-          "通院する",
-          "感染する"
+          "感染する",
+          "退院する",
+          "通院する"
         ],
         "explanation": "退院する（たいいんする）berarti keluar dari rumah sakit setelah dirawat."
       },
@@ -6768,8 +6768,8 @@
         "answer": "通院して",
         "options": [
           "通院して",
-          "入院して",
           "退院して",
+          "入院して",
           "感染して"
         ],
         "explanation": "通院する（つういんする）berarti datang ke rumah sakit atau klinik secara berkala."
@@ -6781,9 +6781,9 @@
         "sentence": "医師から受け取った（ ___ ）を薬局に持って行きました。",
         "answer": "処方箋",
         "options": [
+          "健康診断",
           "処方箋",
           "血圧",
-          "健康診断",
           "応急処置"
         ],
         "explanation": "処方箋（しょほうせん）adalah dokumen resep dari dokter."
@@ -6795,10 +6795,10 @@
         "sentence": "薬の説明は、（ ___ ）に聞いてください。",
         "answer": "薬剤師",
         "options": [
+          "筆者",
           "薬剤師",
-          "看護師",
           "患者",
-          "筆者"
+          "看護師"
         ],
         "explanation": "薬剤師（やくざいし）adalah tenaga profesional yang menangani obat."
       },
@@ -6809,10 +6809,10 @@
         "sentence": "薬は説明書に書いてある方法で（ ___ ）ください。",
         "answer": "服用して",
         "options": [
-          "服用して",
-          "診断して",
           "処方して",
-          "感染して"
+          "感染して",
+          "服用して",
+          "診断して"
         ],
         "explanation": "服用する（ふくようする）berarti mengonsumsi obat."
       },
@@ -6823,10 +6823,10 @@
         "sentence": "朝から（ ___ ）が続いているので、医療機関へ行きます。",
         "answer": "発熱",
         "options": [
-          "発熱",
-          "吐き気",
+          "感染症",
           "血圧",
-          "感染症"
+          "吐き気",
+          "発熱"
         ],
         "explanation": "発熱（はつねつ）berarti demam atau peningkatan suhu tubuh."
       },
@@ -6837,10 +6837,10 @@
         "sentence": "健康診断で（ ___ ）を測りました。",
         "answer": "血圧",
         "options": [
-          "血圧",
           "血液検査",
-          "処方箋",
-          "病棟"
+          "病棟",
+          "血圧",
+          "処方箋"
         ],
         "explanation": "血圧（けつあつ）adalah tekanan darah."
       },
@@ -6851,10 +6851,10 @@
         "sentence": "適切な治療を受けて、患者は少しずつ（ ___ ）しました。",
         "answer": "回復",
         "options": [
-          "回復",
           "発熱",
           "吐き気",
-          "感染症"
+          "感染症",
+          "回復"
         ],
         "explanation": "回復（かいふく）berarti pemulihan atau keadaan yang kembali membaik setelah sakit atau cedera."
       },
@@ -6865,9 +6865,9 @@
         "sentence": "医療機関へ運ばれる前に、現場で（ ___ ）を受けました。",
         "answer": "応急処置",
         "options": [
+          "健康診断",
           "応急処置",
           "血液検査",
-          "健康診断",
           "診断"
         ],
         "explanation": "応急処置（おうきゅうしょち）adalah pertolongan pertama sebelum perawatan lebih lanjut."
@@ -6879,9 +6879,9 @@
         "sentence": "医師は（ ___ ）の状態を確認してから、治療方法を決めました。",
         "answer": "患者",
         "options": [
+          "薬剤師",
           "患者",
           "看護師",
-          "薬剤師",
           "医療機関"
         ],
         "explanation": "患者（かんじゃ）adalah orang yang menerima pemeriksaan atau perawatan medis."
@@ -6898,10 +6898,10 @@
         "sentence": "電車やバスなどの（ ___ ）が発達している町は、移動しやすいです。",
         "answer": "交通機関",
         "options": [
-          "交通機関",
-          "交通手段",
+          "交通整理",
           "交通費",
-          "交通整理"
+          "交通手段",
+          "交通機関"
         ],
         "explanation": "交通機関（こうつうきかん）berarti sarana atau jaringan transportasi, seperti kereta, bus, dan pesawat."
       },
@@ -6926,10 +6926,10 @@
         "sentence": "会社に通うための（ ___ ）は、毎月自分で払っています。",
         "answer": "交通費",
         "options": [
+          "定期券",
           "交通費",
-          "交通整理",
           "交通規則",
-          "定期券"
+          "交通整理"
         ],
         "explanation": "交通費（こうつうひ）berarti biaya yang diperlukan untuk perjalanan atau transportasi."
       },
@@ -6940,10 +6940,10 @@
         "sentence": "大きな（ ___ ）があったため、道路がしばらく通れませんでした。",
         "answer": "交通事故",
         "options": [
-          "交通事故",
+          "乗り換え",
           "渋滞",
-          "通行止め",
-          "乗り換え"
+          "交通事故",
+          "通行止め"
         ],
         "explanation": "交通事故（こうつうじこ）berarti kecelakaan yang terjadi dalam lalu lintas."
       },
@@ -6954,10 +6954,10 @@
         "sentence": "安全のために、みんなが（ ___ ）を守らなければなりません。",
         "answer": "交通規則",
         "options": [
-          "交通規則",
-          "交通整理",
+          "交通費",
           "交通手段",
-          "交通費"
+          "交通整理",
+          "交通規則"
         ],
         "explanation": "交通規則（こうつうきそく）berarti aturan yang mengatur keselamatan dan ketertiban lalu lintas."
       },
@@ -6968,10 +6968,10 @@
         "sentence": "毎朝、電車で会社に（ ___ ）います。",
         "answer": "通勤して",
         "options": [
+          "遅延して",
           "通勤して",
-          "運行して",
           "運休して",
-          "遅延して"
+          "運行して"
         ],
         "explanation": "通勤する（つうきんする）berarti melakukan perjalanan rutin dari rumah ke tempat kerja dan sebaliknya."
       },
@@ -6984,8 +6984,8 @@
         "options": [
           "運転手",
           "車掌",
-          "乗客",
-          "添乗員"
+          "添乗員",
+          "乗客"
         ],
         "explanation": "運転手（うんてんしゅ）adalah orang yang mengemudikan kendaraan."
       },
@@ -6996,10 +6996,10 @@
         "sentence": "車を運転する前に、（ ___ ）を取る必要があります。",
         "answer": "運転免許",
         "options": [
-          "運転免許",
-          "乗車券",
           "定期券",
-          "回数券"
+          "運転免許",
+          "回数券",
+          "乗車券"
         ],
         "explanation": "運転免許（うんてんめんきょ）berarti izin resmi untuk mengemudikan kendaraan."
       },
@@ -7010,10 +7010,10 @@
         "sentence": "毎日同じ区間を利用するので、（ ___ ）を買いました。",
         "answer": "定期券",
         "options": [
-          "定期券",
-          "回数券",
           "乗車券",
-          "運転免許"
+          "回数券",
+          "運転免許",
+          "定期券"
         ],
         "explanation": "定期券（ていきけん）adalah tiket atau kartu perjalanan yang berlaku untuk periode tertentu."
       },
@@ -7038,9 +7038,9 @@
         "sentence": "帰りの切符は必要ないので、（ ___ ）だけ買いました。",
         "answer": "片道",
         "options": [
-          "片道",
-          "往復",
           "乗り換え",
+          "往復",
+          "片道",
           "始発"
         ],
         "explanation": "片道（かたみち）berarti perjalanan satu arah, bukan pulang-pergi."
@@ -7054,8 +7054,8 @@
         "options": [
           "往復",
           "片道",
-          "終電",
-          "始発"
+          "始発",
+          "終電"
         ],
         "explanation": "往復（おうふく）berarti perjalanan pergi dan kembali atau pulang-pergi."
       },
@@ -7066,10 +7066,10 @@
         "sentence": "目的地へ行くには、途中で一度（ ___ ）が必要です。",
         "answer": "乗り換え",
         "options": [
-          "乗り換え",
-          "乗り過ごし",
+          "通勤",
           "乗り遅れ",
-          "通勤"
+          "乗り換え",
+          "乗り過ごし"
         ],
         "explanation": "乗り換え（のりかえ）berarti berpindah dari satu kendaraan atau jalur ke kendaraan atau jalur lain."
       },
@@ -7080,8 +7080,8 @@
         "sentence": "本を読んでいて、降りる駅を（ ___ ）しまいました。",
         "answer": "乗り過ごして",
         "options": [
-          "乗り過ごして",
           "乗り遅れて",
+          "乗り過ごして",
           "乗り換えて",
           "通勤して"
         ],
@@ -7094,10 +7094,10 @@
         "sentence": "事故の影響で道路に長い（ ___ ）が発生しました。",
         "answer": "渋滞",
         "options": [
-          "渋滞",
-          "遅延",
           "運休",
-          "通行止め"
+          "遅延",
+          "通行止め",
+          "渋滞"
         ],
         "explanation": "渋滞（じゅうたい）berarti kemacetan, yaitu kondisi ketika kendaraan bergerak sangat lambat atau berhenti karena kepadatan."
       }
@@ -7113,10 +7113,10 @@
         "sentence": "国の仕事を行う（ ___ ）には、さまざまな種類があります。",
         "answer": "行政機関",
         "options": [
-          "行政機関",
-          "区役所",
+          "戸籍",
           "窓口",
-          "戸籍"
+          "区役所",
+          "行政機関"
         ],
         "explanation": "行政機関（ぎょうせいきかん）adalah lembaga yang menjalankan urusan pemerintahan."
       },
@@ -7127,10 +7127,10 @@
         "sentence": "彼女は会社で（ ___ ）を担当しています。",
         "answer": "事務",
         "options": [
-          "事務",
+          "委任状",
           "手続き",
-          "本人確認",
-          "委任状"
+          "事務",
+          "本人確認"
         ],
         "explanation": "事務（じむ）berarti pekerjaan administrasi atau tata usaha."
       },
@@ -7141,10 +7141,10 @@
         "sentence": "住所を変更するために、（ ___ ）へ行きました。",
         "answer": "区役所",
         "options": [
-          "区役所",
-          "行政機関",
           "警察署",
-          "観光案内所"
+          "区役所",
+          "観光案内所",
+          "行政機関"
         ],
         "explanation": "区役所（くやくしょ）adalah kantor pemerintahan yang melayani warga suatu distrik."
       },
@@ -7155,10 +7155,10 @@
         "sentence": "申込書は、受付の（ ___ ）に提出してください。",
         "answer": "窓口",
         "options": [
-          "窓口",
+          "事務",
           "戸籍",
-          "住民票",
-          "事務"
+          "窓口",
+          "住民票"
         ],
         "explanation": "窓口（まどぐち）adalah loket atau bagian pelayanan untuk mengajukan permohonan dan bertanya."
       },
@@ -7170,9 +7170,9 @@
         "answer": "手続き",
         "options": [
           "手続き",
-          "証明書",
+          "委任状",
           "印鑑",
-          "委任状"
+          "証明書"
         ],
         "explanation": "<ruby>手続き<rt>てつづき</rt></ruby> berarti prosedur atau langkah-langkah untuk menyelesaikan urusan resmi. 住所変更の手続き berarti prosedur perubahan alamat."
       },
@@ -7185,8 +7185,8 @@
         "options": [
           "証明書",
           "申込書",
-          "委任状",
-          "住民票"
+          "住民票",
+          "委任状"
         ],
         "explanation": "証明書（しょうめいしょ）adalah dokumen yang membuktikan atau menerangkan suatu keterangan."
       },
@@ -7198,9 +7198,9 @@
         "answer": "住民票",
         "options": [
           "住民票",
-          "戸籍",
           "履歴書",
-          "必要書類"
+          "必要書類",
+          "戸籍"
         ],
         "explanation": "住民票（じゅうみんひょう）adalah catatan resmi data penduduk dan tempat tinggal di Jepang."
       },
@@ -7211,9 +7211,9 @@
         "sentence": "家族関係を確認するために、役所で（ ___ ）を調べました。",
         "answer": "戸籍",
         "options": [
+          "申込書",
           "戸籍",
           "住民票",
-          "申込書",
           "身分証明書"
         ],
         "explanation": "戸籍（こせき）adalah daftar resmi yang mencatat hubungan keluarga dalam sistem administrasi Jepang."
@@ -7225,9 +7225,9 @@
         "sentence": "書類に自分の（ ___ ）を押してください。",
         "answer": "印鑑",
         "options": [
-          "印鑑",
           "証明書",
           "窓口",
+          "印鑑",
           "手続き"
         ],
         "explanation": "印鑑（いんかん）adalah stempel atau cap pribadi yang digunakan pada dokumen."
@@ -7239,9 +7239,9 @@
         "sentence": "この地域では、（ ___ ）をすると登録証明書を受け取れます。",
         "answer": "印鑑登録",
         "options": [
+          "住所変更",
           "印鑑登録",
           "本人確認",
-          "住所変更",
           "事務"
         ],
         "explanation": "印鑑登録（いんかんとうろく）adalah proses mendaftarkan cap pribadi secara resmi."
@@ -7253,10 +7253,10 @@
         "sentence": "書類を受け付ける前に、窓口で（ ___ ）を行います。",
         "answer": "本人確認",
         "options": [
-          "本人確認",
-          "住民登録",
           "印鑑登録",
-          "再発行"
+          "再発行",
+          "住民登録",
+          "本人確認"
         ],
         "explanation": "本人確認（ほんにんかくにん）adalah proses memastikan identitas orang yang mengajukan urusan."
       },
@@ -7267,9 +7267,9 @@
         "sentence": "試験会場に入るとき、（ ___ ）を見せてください。",
         "answer": "身分証明書",
         "options": [
-          "身分証明書",
           "委任状",
           "住民票",
+          "身分証明書",
           "申込書"
         ],
         "explanation": "身分証明書（みぶんしょうめいしょ）adalah dokumen yang digunakan untuk membuktikan identitas seseorang."
@@ -7281,10 +7281,10 @@
         "sentence": "申請を始める前に、必要な（ ___ ）をそろえてください。",
         "answer": "必要書類",
         "options": [
-          "必要書類",
           "申込書",
           "証明書",
-          "戸籍"
+          "戸籍",
+          "必要書類"
         ],
         "explanation": "必要書類（ひつようしょるい）berarti dokumen yang perlu disiapkan untuk suatu permohonan."
       },
@@ -7295,10 +7295,10 @@
         "sentence": "イベントに参加したい人は、この（ ___ ）に名前を書いてください。",
         "answer": "申込書",
         "options": [
-          "申込書",
+          "住民票",
           "委任状",
           "身分証明書",
-          "住民票"
+          "申込書"
         ],
         "explanation": "申込書（もうしこみしょ）adalah formulir yang digunakan untuk mendaftar atau mengajukan permohonan."
       },
@@ -7310,9 +7310,9 @@
         "answer": "委任状",
         "options": [
           "委任状",
+          "戸籍",
           "申込書",
-          "証明書",
-          "戸籍"
+          "証明書"
         ],
         "explanation": "委任状（いにんじょう）adalah surat yang memberi kuasa kepada orang lain untuk mewakili seseorang."
       }
@@ -7328,9 +7328,9 @@
         "sentence": "自動車や機械を作る（ ___ ）では、多くの部品が使われます。",
         "answer": "製造業",
         "options": [
-          "製造業",
-          "農業",
           "観光業",
+          "農業",
+          "製造業",
           "出版"
         ],
         "explanation": "製造業（せいぞうぎょう）adalah industri yang menghasilkan barang melalui proses manufaktur."
@@ -7342,10 +7342,10 @@
         "sentence": "この工場では、毎月多くの製品を（ ___ ）しています。",
         "answer": "生産",
         "options": [
-          "生産",
-          "加工",
           "検品",
-          "管理"
+          "加工",
+          "管理",
+          "生産"
         ],
         "explanation": "生産（せいさん）berarti produksi atau kegiatan menghasilkan barang."
       },
@@ -7356,10 +7356,10 @@
         "sentence": "新しい機械を導入した結果、工場の（ ___ ）が増えました。",
         "answer": "生産量",
         "options": [
-          "生産量",
+          "部品",
           "生産性",
-          "原材料",
-          "部品"
+          "生産量",
+          "原材料"
         ],
         "explanation": "生産量（せいさんりょう）adalah jumlah barang yang dihasilkan dalam proses produksi."
       },
@@ -7370,10 +7370,10 @@
         "sentence": "作業方法を改善して、工場の（ ___ ）を高めました。",
         "answer": "生産性",
         "options": [
-          "生産性",
-          "生産量",
           "製造元",
-          "原価"
+          "原価",
+          "生産量",
+          "生産性"
         ],
         "explanation": "生産性（せいさんせい）berarti produktivitas, yaitu tingkat hasil dibandingkan sumber daya atau waktu yang digunakan."
       },
@@ -7385,9 +7385,9 @@
         "answer": "原材料",
         "options": [
           "原材料",
-          "部品",
           "不良品",
-          "規格"
+          "規格",
+          "部品"
         ],
         "explanation": "原材料（げんざいりょう）adalah bahan mentah yang digunakan untuk membuat produk."
       },
@@ -7400,8 +7400,8 @@
         "options": [
           "部品",
           "原価",
-          "工程",
-          "規格品"
+          "規格品",
+          "工程"
         ],
         "explanation": "部品（ぶひん）adalah bagian atau komponen yang digunakan untuk membentuk atau memperbaiki suatu mesin atau produk."
       },
@@ -7412,10 +7412,10 @@
         "sentence": "工場では、金属を必要な形に（ ___ ）います。",
         "answer": "加工して",
         "options": [
-          "加工して",
-          "組み立てて",
           "検品して",
-          "生産して"
+          "生産して",
+          "加工して",
+          "組み立てて"
         ],
         "explanation": "加工する（かこうする）berarti mengolah atau memproses bahan menjadi bentuk atau kondisi tertentu."
       },
@@ -7426,10 +7426,10 @@
         "sentence": "作業員は、小さな部品を一つずつ（ ___ ）います。",
         "answer": "組み立てて",
         "options": [
+          "検品して",
           "組み立てて",
-          "加工して",
           "試作して",
-          "検品して"
+          "加工して"
         ],
         "explanation": "組み立てる（くみたてる）berarti merakit atau menyusun beberapa komponen menjadi satu."
       },
@@ -7440,10 +7440,10 @@
         "sentence": "製品は（ ___ ）を通って、少しずつ完成していきます。",
         "answer": "組立ライン",
         "options": [
-          "組立ライン",
           "生産量",
-          "製造元",
-          "品質保証"
+          "組立ライン",
+          "品質保証",
+          "製造元"
         ],
         "explanation": "組立ライン（くみたてライン）adalah jalur tempat komponen dirakit menjadi produk."
       },
@@ -7455,9 +7455,9 @@
         "answer": "工程",
         "options": [
           "工程",
-          "部品",
           "原材料",
-          "在庫管理"
+          "在庫管理",
+          "部品"
         ],
         "explanation": "工程（こうてい）berarti tahapan atau proses dalam suatu pekerjaan atau produksi."
       },
@@ -7468,10 +7468,10 @@
         "sentence": "製品の品質を保つために、（ ___ ）を細かく確認します。",
         "answer": "製造工程",
         "options": [
-          "製造工程",
-          "生産量",
+          "製造元",
           "組立ライン",
-          "製造元"
+          "製造工程",
+          "生産量"
         ],
         "explanation": "製造工程（せいぞうこうてい）adalah rangkaian tahapan dalam proses pembuatan produk."
       },
@@ -7482,8 +7482,8 @@
         "sentence": "工場の（ ___ ）では、多くの機械が動いています。",
         "answer": "生産ライン",
         "options": [
-          "生産ライン",
           "組立ライン",
+          "生産ライン",
           "品質保証",
           "標準化"
         ],
@@ -7496,10 +7496,10 @@
         "sentence": "注文が増えたため、この商品は（ ___ ）されることになりました。",
         "answer": "大量生産",
         "options": [
+          "標準化",
           "大量生産",
-          "試作",
           "検品",
-          "標準化"
+          "試作"
         ],
         "explanation": "大量生産（たいりょうせいさん）berarti produksi dalam jumlah besar atau massal."
       },
@@ -7511,8 +7511,8 @@
         "answer": "量産する",
         "options": [
           "量産する",
-          "試作する",
           "加工する",
+          "試作する",
           "検品する"
         ],
         "explanation": "量産する（りょうさんする）berarti memproduksi barang dalam jumlah besar."
@@ -7524,10 +7524,10 @@
         "sentence": "新しい機械を完成させる前に、まず小さなモデルを（ ___ ）。",
         "answer": "試作する",
         "options": [
-          "試作する",
-          "量産する",
+          "販売する",
           "組み立てる",
-          "販売する"
+          "量産する",
+          "試作する"
         ],
         "explanation": "試作する（しさくする）berarti membuat versi percobaan atau prototipe sebelum produksi penuh."
       }
@@ -7543,10 +7543,10 @@
         "sentence": "会社は新しい人材を（ ___ ）するために、条件を見直しました。",
         "answer": "雇用",
         "options": [
-          "雇用",
-          "採用",
           "退職",
-          "転職"
+          "採用",
+          "転職",
+          "雇用"
         ],
         "explanation": "雇用（こよう）berarti mempekerjakan seseorang atau hubungan kerja antara pemberi kerja dan pekerja."
       },
@@ -7557,10 +7557,10 @@
         "sentence": "会社は来月、新しい社員を（ ___ ）する予定です。",
         "answer": "採用",
         "options": [
-          "採用",
           "雇用",
           "就職",
-          "退職"
+          "退職",
+          "採用"
         ],
         "explanation": "採用（さいよう）berarti menerima atau merekrut seseorang untuk suatu posisi."
       },
@@ -7571,10 +7571,10 @@
         "sentence": "大学を卒業した後、東京の会社に（ ___ ）しました。",
         "answer": "就職",
         "options": [
-          "就職",
-          "転職",
           "退職",
-          "勤務"
+          "就職",
+          "勤務",
+          "転職"
         ],
         "explanation": "就職（しゅうしょく）berarti mendapatkan pekerjaan atau mulai bekerja di suatu perusahaan atau organisasi."
       },
@@ -7585,10 +7585,10 @@
         "sentence": "別の分野で働くために、来年（ ___ ）するつもりです。",
         "answer": "転職",
         "options": [
-          "転職",
           "退職",
+          "雇用",
           "採用",
-          "雇用"
+          "転職"
         ],
         "explanation": "転職（てんしょく）berarti berganti pekerjaan atau berpindah perusahaan."
       },
@@ -7599,9 +7599,9 @@
         "sentence": "長く勤めた会社を、今月末で（ ___ ）することにしました。",
         "answer": "退職",
         "options": [
-          "退職",
           "就職",
           "採用",
+          "退職",
           "残業"
         ],
         "explanation": "退職（たいしょく）berarti berhenti bekerja atau mengundurkan diri dari pekerjaan."
@@ -7613,9 +7613,9 @@
         "sentence": "父は銀行に（ ___ ）しています。",
         "answer": "勤務",
         "options": [
+          "応募",
           "勤務",
           "雇用",
-          "応募",
           "採用"
         ],
         "explanation": "勤務（きんむ）berarti bekerja atau menjalankan tugas di suatu tempat kerja."
@@ -7628,9 +7628,9 @@
         "answer": "勤務先",
         "options": [
           "勤務先",
-          "勤務時間",
+          "履歴書",
           "労働条件",
-          "履歴書"
+          "勤務時間"
         ],
         "explanation": "勤務先（きんむさき）adalah kantor atau perusahaan tempat seseorang bekerja."
       },
@@ -7641,10 +7641,10 @@
         "sentence": "この会社の（ ___ ）は、午前九時から午後五時までです。",
         "answer": "勤務時間",
         "options": [
-          "勤務時間",
-          "休日出勤",
+          "有給休暇",
           "残業",
-          "有給休暇"
+          "休日出勤",
+          "勤務時間"
         ],
         "explanation": "勤務時間（きんむじかん）berarti waktu atau jam kerja."
       },
@@ -7656,9 +7656,9 @@
         "answer": "残業",
         "options": [
           "残業",
-          "休日出勤",
           "退職",
-          "勤務"
+          "勤務",
+          "休日出勤"
         ],
         "explanation": "残業（ざんぎょう）berarti bekerja melebihi jam kerja biasa atau lembur."
       },
@@ -7669,10 +7669,10 @@
         "sentence": "忙しい時期なので、今週は（ ___ ）があります。",
         "answer": "休日出勤",
         "options": [
-          "休日出勤",
-          "有給休暇",
+          "育児休暇",
           "残業",
-          "育児休暇"
+          "休日出勤",
+          "有給休暇"
         ],
         "explanation": "休日出勤（きゅうじつしゅっきん）berarti masuk atau bekerja pada hari libur."
       },
@@ -7683,10 +7683,10 @@
         "sentence": "毎月の（ ___ ）は、銀行口座に振り込まれます。",
         "answer": "給与",
         "options": [
-          "給与",
-          "賃金",
+          "手当",
           "賞与",
-          "手当"
+          "給与",
+          "賃金"
         ],
         "explanation": "給与（きゅうよ）berarti gaji atau imbalan yang diterima pekerja dari tempat kerja."
       },
@@ -7698,9 +7698,9 @@
         "answer": "賃金",
         "options": [
           "賃金",
-          "月給",
+          "福利厚生",
           "賞与",
-          "福利厚生"
+          "月給"
         ],
         "explanation": "賃金（ちんぎん）berarti upah atau imbalan yang dibayarkan atas pekerjaan."
       },
@@ -7712,9 +7712,9 @@
         "answer": "月給",
         "options": [
           "月給",
+          "手当",
           "時給",
-          "賞与",
-          "手当"
+          "賞与"
         ],
         "explanation": "月給（げっきゅう）adalah gaji yang dihitung dan dibayarkan per bulan."
       },
@@ -7725,10 +7725,10 @@
         "sentence": "アルバイトの（ ___ ）は、地域や仕事によって違います。",
         "answer": "時給",
         "options": [
-          "時給",
-          "月給",
           "賞与",
-          "給与"
+          "時給",
+          "給与",
+          "月給"
         ],
         "explanation": "時給（じきゅう）adalah upah yang dihitung berdasarkan jumlah jam kerja."
       },
@@ -7739,9 +7739,9 @@
         "sentence": "会社の業績がよかったので、冬に（ ___ ）が支給されました。",
         "answer": "賞与",
         "options": [
-          "賞与",
-          "給与",
           "賃金",
+          "給与",
+          "賞与",
           "勤務時間"
         ],
         "explanation": "賞与（しょうよ）berarti bonus atau pembayaran tambahan, misalnya bonus musim panas atau musim dingin."
@@ -7758,9 +7758,9 @@
         "sentence": "旅行の前に、駅に近い（ ___ ）を予約しました。",
         "answer": "宿泊施設",
         "options": [
+          "観光案内所",
           "宿泊施設",
           "観光地",
-          "観光案内所",
           "旅行代理店"
         ],
         "explanation": "宿泊施設（しゅくはくしせつ）adalah tempat yang menyediakan layanan menginap, misalnya hotel atau penginapan."
@@ -7774,8 +7774,8 @@
         "options": [
           "観光",
           "宿泊",
-          "滞在",
-          "予約"
+          "予約",
+          "滞在"
         ],
         "explanation": "観光（かんこう）berarti kegiatan mengunjungi tempat menarik sebagai wisata."
       },
@@ -7786,10 +7786,10 @@
         "sentence": "旅行中は、地元の人が経営する（ ___ ）に泊まりました。",
         "answer": "民宿",
         "options": [
+          "宿泊施設",
           "民宿",
-          "客室",
           "洋室",
-          "宿泊施設"
+          "客室"
         ],
         "explanation": "民宿（みんしゅく）adalah penginapan sederhana yang biasanya dikelola keluarga atau penduduk setempat."
       },
@@ -7800,9 +7800,9 @@
         "sentence": "チェックインした後、荷物を（ ___ ）に置きました。",
         "answer": "客室",
         "options": [
-          "客室",
-          "観光地",
           "名所",
+          "観光地",
+          "客室",
           "土産店"
         ],
         "explanation": "客室（きゃくしつ）adalah kamar yang disediakan untuk tamu atau pengunjung penginapan."
@@ -7814,10 +7814,10 @@
         "sentence": "このホテルでは、二泊（ ___ ）する予定です。",
         "answer": "宿泊",
         "options": [
-          "宿泊",
+          "見学",
           "観光",
-          "滞在",
-          "見学"
+          "宿泊",
+          "滞在"
         ],
         "explanation": "宿泊（しゅくはく）berarti kegiatan menginap atau bermalam di suatu fasilitas."
       },
@@ -7828,10 +7828,10 @@
         "sentence": "ベッドがある部屋を希望したので、（ ___ ）を選びました。",
         "answer": "洋室",
         "options": [
-          "洋室",
           "客室",
-          "民宿",
-          "名所"
+          "洋室",
+          "名所",
+          "民宿"
         ],
         "explanation": "洋室（ようしつ）adalah kamar yang ditata dengan gaya Barat, biasanya menggunakan tempat tidur."
       },
@@ -7842,10 +7842,10 @@
         "sentence": "ホテルの（ ___ ）には、朝食の時間を案内します。",
         "answer": "宿泊客",
         "options": [
-          "宿泊客",
           "観光客",
+          "旅行代理店",
           "添乗員",
-          "旅行代理店"
+          "宿泊客"
         ],
         "explanation": "宿泊客（しゅくはくきゃく）adalah orang yang sedang menginap di hotel atau fasilitas penginapan."
       },
@@ -7856,10 +7856,10 @@
         "sentence": "この島は、美しい海で知られる人気の（ ___ ）です。",
         "answer": "観光地",
         "options": [
-          "観光地",
-          "宿泊施設",
           "土産店",
-          "客室"
+          "宿泊施設",
+          "客室",
+          "観光地"
         ],
         "explanation": "観光地（かんこうち）adalah daerah atau tempat yang dikunjungi wisatawan."
       },
@@ -7870,10 +7870,10 @@
         "sentence": "夏になると、この町を訪れる（ ___ ）が増えます。",
         "answer": "観光客",
         "options": [
-          "観光客",
           "宿泊客",
+          "住民",
           "添乗員",
-          "住民"
+          "観光客"
         ],
         "explanation": "観光客（かんこうきゃく）adalah orang yang mengunjungi suatu tempat untuk berwisata."
       },
@@ -7885,9 +7885,9 @@
         "answer": "観光案内所",
         "options": [
           "観光案内所",
-          "旅行代理店",
+          "宿泊施設",
           "土産店",
-          "宿泊施設"
+          "旅行代理店"
         ],
         "explanation": "観光案内所（かんこうあんないじょ）adalah tempat wisatawan memperoleh informasi, peta, dan petunjuk perjalanan."
       },
@@ -7898,10 +7898,10 @@
         "sentence": "この町の一番有名な（ ___ ）は、古いお寺です。",
         "answer": "観光名所",
         "options": [
-          "観光名所",
-          "客室",
           "滞在",
-          "宿泊"
+          "宿泊",
+          "客室",
+          "観光名所"
         ],
         "explanation": "観光名所（かんこうめいしょ）adalah tempat terkenal yang menjadi tujuan kunjungan wisatawan."
       },
@@ -7913,9 +7913,9 @@
         "answer": "名所",
         "options": [
           "名所",
-          "名物",
+          "添乗員",
           "民宿",
-          "添乗員"
+          "名物"
         ],
         "explanation": "名所（めいしょ）adalah tempat terkenal atau tempat yang memiliki nilai khusus untuk dikunjungi."
       },
@@ -7926,10 +7926,10 @@
         "sentence": "旅行に行くと、いつもその土地の（ ___ ）を買います。",
         "answer": "名物",
         "options": [
-          "名物",
-          "名所",
           "観光客",
-          "客室"
+          "客室",
+          "名物",
+          "名所"
         ],
         "explanation": "名物（めいぶつ）adalah produk, makanan, atau hal yang menjadi ciri khas suatu daerah."
       },
@@ -7940,10 +7940,10 @@
         "sentence": "駅の近くにある（ ___ ）で、家族へのお土産を買いました。",
         "answer": "土産店",
         "options": [
-          "土産店",
-          "観光案内所",
+          "宿泊施設",
           "旅行代理店",
-          "宿泊施設"
+          "土産店",
+          "観光案内所"
         ],
         "explanation": "土産店（みやげてん）adalah toko yang menjual suvenir atau oleh-oleh."
       },
@@ -7955,9 +7955,9 @@
         "answer": "旅行代理店",
         "options": [
           "旅行代理店",
+          "土産店",
           "観光案内所",
-          "宿泊施設",
-          "土産店"
+          "宿泊施設"
         ],
         "explanation": "旅行代理店（りょこうだいりてん）adalah agen yang membantu mengatur atau menjual layanan perjalanan."
       }
@@ -7973,10 +7973,10 @@
         "sentence": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>必要<rt>ひつよう</rt></ruby>な（ ___ ）を<ruby>準備<rt>じゅんび</rt></ruby>します。",
         "answer": "食材",
         "options": [
-          "食材",
-          "調味料",
           "香辛料",
-          "薬味"
+          "薬味",
+          "調味料",
+          "食材"
         ],
         "explanation": "<ruby>食材<rt>しょくざい</rt></ruby> berarti bahan pangan atau bahan yang digunakan untuk membuat masakan."
       },
@@ -7987,10 +7987,10 @@
         "sentence": "しょうゆやみそなどの（ ___ ）を<ruby>使<rt>つか</rt></ruby>って、<ruby>料理<rt>りょうり</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>えます。",
         "answer": "調味料",
         "options": [
-          "調味料",
+          "薬味",
           "食材",
-          "産地",
-          "薬味"
+          "調味料",
+          "産地"
         ],
         "explanation": "<ruby>調味料<rt>ちょうみりょう</rt></ruby> berarti bahan penyedap atau bumbu untuk memberi rasa."
       },
@@ -8002,9 +8002,9 @@
         "answer": "香辛料",
         "options": [
           "香辛料",
+          "保存料",
           "薬味",
-          "調味料",
-          "保存料"
+          "調味料"
         ],
         "explanation": "<ruby>香辛料<rt>こうしんりょう</rt></ruby> berarti rempah atau bumbu yang memberi aroma dan rasa khas."
       },
@@ -8015,10 +8015,10 @@
         "sentence": "この<ruby>店<rt>みせ</rt></ruby>では（ ___ ）の<ruby>野菜<rt>やさい</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>販売<rt>はんばい</rt></ruby>しています。",
         "answer": "国産",
         "options": [
-          "国産",
+          "生鮮食品",
           "輸入品",
-          "加工食品",
-          "生鮮食品"
+          "国産",
+          "加工食品"
         ],
         "explanation": "<ruby>国産<rt>こくさん</rt></ruby> berarti produk yang dihasilkan di dalam negeri."
       },
@@ -8029,9 +8029,9 @@
         "sentence": "<ruby>長<rt>なが</rt></ruby>く<ruby>保存<rt>ほぞん</rt></ruby>できるように<ruby>作<rt>つく</rt></ruby>られた（ ___ ）を<ruby>買<rt>か</rt></ruby>いました。",
         "answer": "加工食品",
         "options": [
+          "生鮮食品",
           "加工食品",
           "冷凍食品",
-          "生鮮食品",
           "輸入品"
         ],
         "explanation": "<ruby>加工食品<rt>かこうしょくひん</rt></ruby> berarti makanan yang telah melalui proses pengolahan."
@@ -8043,10 +8043,10 @@
         "sentence": "<ruby>簡単<rt>かんたん</rt></ruby>に<ruby>調理<rt>ちょうり</rt></ruby>できる（ ___ ）を<ruby>冷凍庫<rt>れいとうこ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れておきます。",
         "answer": "冷凍食品",
         "options": [
-          "冷凍食品",
-          "生鮮食品",
+          "国産",
           "加工食品",
-          "国産"
+          "生鮮食品",
+          "冷凍食品"
         ],
         "explanation": "<ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby> berarti makanan yang disimpan dalam keadaan beku."
       },
@@ -8057,10 +8057,10 @@
         "sentence": "お<ruby>菓子<rt>かし</rt></ruby>の（ ___ ）は、<ruby>袋<rt>ふくろ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>に<ruby>表示<rt>ひょうじ</rt></ruby>されています。",
         "answer": "賞味期限",
         "options": [
-          "賞味期限",
-          "消費期限",
+          "保存料",
           "食品表示",
-          "保存料"
+          "消費期限",
+          "賞味期限"
         ],
         "explanation": "<ruby>賞味期限<rt>しょうみきげん</rt></ruby> adalah tanggal baik dikonsumsi atau batas kualitas terbaik yang diharapkan."
       },
@@ -8071,10 +8071,10 @@
         "sentence": "お<ruby>弁当<rt>べんとう</rt></ruby>などの<ruby>食品<rt>しょくひん</rt></ruby>には、（ ___ ）が<ruby>表示<rt>ひょうじ</rt></ruby>されています。",
         "answer": "消費期限",
         "options": [
-          "消費期限",
           "賞味期限",
-          "保存料",
-          "食品添加物"
+          "消費期限",
+          "食品添加物",
+          "保存料"
         ],
         "explanation": "<ruby>消費期限<rt>しょうひきげん</rt></ruby> menunjukkan batas waktu konsumsi untuk makanan yang mudah mengalami penurunan kualitas."
       },
@@ -8087,8 +8087,8 @@
         "options": [
           "食品添加物",
           "保存料",
-          "食品表示",
-          "調味料"
+          "調味料",
+          "食品表示"
         ],
         "explanation": "<ruby>食品添加物<rt>しょくひんてんかぶつ</rt></ruby> adalah bahan yang ditambahkan untuk tujuan tertentu dalam pengolahan makanan."
       },
@@ -8099,10 +8099,10 @@
         "sentence": "<ruby>体<rt>からだ</rt></ruby>に<ruby>必要<rt>ひつよう</rt></ruby>な（ ___ ）について、<ruby>食品<rt>しょくひん</rt></ruby>の<ruby>表示<rt>ひょうじ</rt></ruby>で<ruby>調<rt>しら</rt></ruby>べました。",
         "answer": "栄養素",
         "options": [
-          "栄養素",
-          "炭水化物",
           "たんぱく質",
-          "食物繊維"
+          "食物繊維",
+          "炭水化物",
+          "栄養素"
         ],
         "explanation": "<ruby>栄養素<rt>えいようそ</rt></ruby> berarti zat gizi atau unsur nutrisi yang terkandung dalam makanan."
       },
@@ -8113,10 +8113,10 @@
         "sentence": "ご<ruby>飯<rt>はん</rt></ruby>やパンには、（ ___ ）が<ruby>多<rt>おお</rt></ruby>く<ruby>含<rt>ふく</rt></ruby>まれています。",
         "answer": "炭水化物",
         "options": [
-          "炭水化物",
           "脂質",
-          "たんぱく質",
-          "食物繊維"
+          "炭水化物",
+          "食物繊維",
+          "たんぱく質"
         ],
         "explanation": "<ruby>炭水化物<rt>たんすいかぶつ</rt></ruby> berarti karbohidrat."
       },
@@ -8127,10 +8127,10 @@
         "sentence": "<ruby>肉<rt>にく</rt></ruby>や<ruby>魚<rt>さかな</rt></ruby>、<ruby>豆類<rt>まめるい</rt></ruby>には、（ ___ ）が<ruby>含<rt>ふく</rt></ruby>まれています。",
         "answer": "たんぱく質",
         "options": [
-          "たんぱく質",
-          "脂質",
           "炭水化物",
-          "栄養素"
+          "栄養素",
+          "たんぱく質",
+          "脂質"
         ],
         "explanation": "<ruby>たんぱく質<rt>たんぱくしつ</rt></ruby> berarti protein."
       },
@@ -8141,10 +8141,10 @@
         "sentence": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>に、<ruby>野菜<rt>やさい</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>ったり<ruby>切<rt>き</rt></ruby>ったりする（ ___ ）をします。",
         "answer": "下ごしらえ",
         "options": [
-          "下ごしらえ",
+          "盛り付ける",
           "味付けする",
-          "調理する",
-          "盛り付ける"
+          "下ごしらえ",
+          "調理する"
         ],
         "explanation": "<ruby>下ごしらえ<rt>したごしらえ</rt></ruby> berarti persiapan awal, seperti mencuci atau memotong bahan sebelum dimasak."
       },
@@ -8155,10 +8155,10 @@
         "sentence": "<ruby>肉<rt>にく</rt></ruby>を<ruby>柔<rt>やわ</rt></ruby>らかくするために、<ruby>弱火<rt>よわび</rt></ruby>で<ruby>長<rt>なが</rt></ruby>く（ ___ ）。",
         "answer": "煮込む",
         "options": [
+          "揚げる",
           "煮込む",
           "炒める",
-          "蒸す",
-          "揚げる"
+          "蒸す"
         ],
         "explanation": "<ruby>煮込む<rt>にこむ</rt></ruby> berarti memasak perlahan dalam cairan selama waktu cukup lama."
       },
@@ -8170,9 +8170,9 @@
         "answer": "盛り付ける",
         "options": [
           "盛り付ける",
-          "揚げる",
+          "煮込む",
           "炒める",
-          "煮込む"
+          "揚げる"
         ],
         "explanation": "<ruby>盛り付ける<rt>もりつける</rt></ruby> berarti menata atau menyajikan makanan dengan rapi di piring."
       }
@@ -8188,9 +8188,9 @@
         "sentence": "週末は、映画（ ___ ）見に行きたいです。",
         "answer": "など",
         "options": [
-          "など",
           "しか",
           "ばかり",
+          "など",
           "ほど"
         ],
         "explanation": "Kata benda + など menyebut film sebagai salah satu contoh kegiatan yang ingin dilakukan pada akhir pekan."
@@ -8202,10 +8202,10 @@
         "sentence": "（ ___ ）、明日の会議は何時からですか。",
         "answer": "ところで",
         "options": [
-          "ところで",
           "ところが",
-          "それとも",
-          "つまり"
+          "ところで",
+          "つまり",
+          "それとも"
         ],
         "explanation": "ところで di awal kalimat berfungsi sebagai penghubung untuk berpindah ke topik baru: 'omong-omong, rapat besok mulai jam berapa?'"
       },
@@ -8218,8 +8218,8 @@
         "options": [
           "もっとも",
           "ところで",
-          "まるで",
-          "つい"
+          "つい",
+          "まるで"
         ],
         "explanation": "もっとも di awal kalimat berarti 'walaupun begitu; namun' dan menambahkan catatan atas pernyataan sebelumnya."
       },
@@ -8231,8 +8231,8 @@
         "answer": "それとも",
         "options": [
           "それとも",
-          "ところで",
           "つまり",
+          "ところで",
           "まさか"
         ],
         "explanation": "それとも menghubungkan dua pilihan dalam pertanyaan: 'pergi naik kereta atau naik bus?'"
@@ -8244,8 +8244,8 @@
         "sentence": "彼は来月会社を辞める。（ ___ ）、来月からここにはいないということだ。",
         "answer": "つまり",
         "options": [
-          "つまり",
           "ところで",
+          "つまり",
           "それとも",
           "まるで"
         ],
@@ -8258,10 +8258,10 @@
         "sentence": "（ ___ ）、あの真面目な彼が嘘をつくとは思わなかった。",
         "answer": "まさか",
         "options": [
-          "まさか",
-          "つまり",
+          "もっとも",
           "ところで",
-          "もっとも"
+          "つまり",
+          "まさか"
         ],
         "explanation": "まさか menegaskan bahwa pembicara sama sekali tidak menduga hal tersebut: 'tidak mungkin orang serius seperti dia berbohong.'"
       },
@@ -8272,10 +8272,10 @@
         "sentence": "彼の話し方は（ ___ ）子どもみたいだ。",
         "answer": "まるで",
         "options": [
-          "まるで",
+          "まさか",
           "ところで",
-          "それとも",
-          "まさか"
+          "まるで",
+          "それとも"
         ],
         "explanation": "まるで～みたいだ menyatakan perbandingan yang kuat: cara bicaranya 'seolah-olah' seperti anak kecil."
       },
@@ -8286,10 +8286,10 @@
         "sentence": "おいしそうだったので、（ ___ ）二つも買ってしまった。",
         "answer": "つい",
         "options": [
-          "つい",
           "まるで",
           "まさか",
-          "つまり"
+          "つまり",
+          "つい"
         ],
         "explanation": "つい menandakan tindakan yang terjadi tanpa sengaja atau tanpa sadar: 'karena terlihat enak, tanpa sadar saya membeli dua.'"
       }
@@ -8305,10 +8305,10 @@
         "sentence": "（ ___ ）先生だ。説明がとても分かりやすい。",
         "answer": "さすが",
         "options": [
-          "さすが",
           "せめて",
-          "わざと",
-          "さらに"
+          "さすが",
+          "さらに",
+          "わざと"
         ],
         "explanation": "さすが先生だ berarti 'memang pantas disebut guru'; pembicara membenarkan dugaan berdasarkan penjelasan yang mudah dipahami."
       },
@@ -8319,9 +8319,9 @@
         "sentence": "何度も確かめたが、（ ___ ）この計算は間違っていた。",
         "answer": "やはり",
         "options": [
-          "やはり",
           "せっかく",
           "わざわざ",
+          "やはり",
           "せめて"
         ],
         "explanation": "やはり menyatakan bahwa setelah diperiksa ulang, hasilnya tetap sesuai dugaan: hitungan itu memang salah."
@@ -8333,9 +8333,9 @@
         "sentence": "応募は今月末までです。（ ___ ）、詳しい条件は別紙をご覧ください。",
         "answer": "なお",
         "options": [
+          "まさか",
           "なお",
           "つまり",
-          "まさか",
           "まるで"
         ],
         "explanation": "なお di awal kalimat menambahkan informasi resmi: 'selain itu, untuk syarat lengkap silakan lihat lampiran.'"
@@ -8348,8 +8348,8 @@
         "answer": "さらに",
         "options": [
           "さらに",
-          "せめて",
           "わざと",
+          "せめて",
           "やはり"
         ],
         "explanation": "さらに menambahkan peningkatan pada hal yang sudah disebutkan: selain murah dan enak, pelayanan pegawainya menjadi lebih baik lagi."
@@ -8375,10 +8375,10 @@
         "sentence": "（ ___ ）日本に来たのだから、いろいろな所を見て回りたい。",
         "answer": "せっかく",
         "options": [
-          "せっかく",
           "せめて",
+          "さらに",
           "わざと",
-          "さらに"
+          "せっかく"
         ],
         "explanation": "せっかく日本に来たのだから berarti 'karena sudah bersusah payah datang ke Jepang'; kesempatan itu hendak dimanfaatkan sebaik-baiknya."
       },
@@ -8389,10 +8389,10 @@
         "sentence": "遠いところを（ ___ ）来てくれて、本当にありがとう。",
         "answer": "わざわざ",
         "options": [
-          "わざわざ",
-          "わざと",
           "せめて",
-          "やはり"
+          "わざと",
+          "やはり",
+          "わざわざ"
         ],
         "explanation": "わざわざ来てくれて menyatakan rasa terima kasih karena lawan bicara bersedia menempuh perjalanan jauh khusus untuk datang."
       },
@@ -8403,9 +8403,9 @@
         "sentence": "弟は（ ___ ）コップを落とした。",
         "answer": "わざと",
         "options": [
-          "わざと",
-          "わざわざ",
           "せっかく",
+          "わざわざ",
+          "わざと",
           "せめて"
         ],
         "explanation": "わざと落とした berarti 'sengaja menjatuhkan'; berbeda dengan わざわざ yang menunjukkan usaha khusus."
@@ -8422,10 +8422,10 @@
         "sentence": "（ ___ ）、この計画は予算が足りないのが問題だ。",
         "answer": "そもそも",
         "options": [
-          "そもそも",
-          "ほとんど",
           "あらためて",
-          "あえて"
+          "そもそも",
+          "あえて",
+          "ほとんど"
         ],
         "explanation": "そもそも menegaskan pokok masalah sejak awal: sejak awal masalah rencana ini adalah anggaran yang kurang."
       },
@@ -8436,10 +8436,10 @@
         "sentence": "（ ___ ）何が起きたのですか。みんなが騒いでいますが。",
         "answer": "いったい",
         "options": [
-          "いったい",
           "ひとまず",
-          "あらかじめ",
-          "あえて"
+          "あえて",
+          "いったい",
+          "あらかじめ"
         ],
         "explanation": "いったい memperkuat pertanyaan dan rasa heran: 'sebenarnya apa yang terjadi?'"
       },
@@ -8450,10 +8450,10 @@
         "sentence": "宿題は（ ___ ）終わったが、まだ最後の問題が残っている。",
         "answer": "ほとんど",
         "options": [
-          "ほとんど",
           "まったく",
+          "ひとまず",
           "あえて",
-          "ひとまず"
+          "ほとんど"
         ],
         "explanation": "ほとんど終わった berarti 'hampir selesai'; masih ada sedikit bagian yang tersisa."
       },
@@ -8464,9 +8464,9 @@
         "sentence": "何度説明を聞いても、（ ___ ）分からなかった。",
         "answer": "まったく",
         "options": [
-          "まったく",
           "ほとんど",
           "あらかじめ",
+          "まったく",
           "あらためて"
         ],
         "explanation": "まったく分からなかった berarti 'sama sekali tidak paham'; まったく memperkuat penyangkalan."
@@ -8480,8 +8480,8 @@
         "options": [
           "ひとまず",
           "あらかじめ",
-          "あえて",
-          "まったく"
+          "まったく",
+          "あえて"
         ],
         "explanation": "ひとまず休憩しよう berarti 'untuk sementara mari istirahat di sini' sebelum pekerjaan dilanjutkan."
       },
@@ -8492,10 +8492,10 @@
         "sentence": "会議の前に、（ ___ ）資料を読んでおいてください。",
         "answer": "あらかじめ",
         "options": [
+          "いったい",
           "あらかじめ",
-          "ひとまず",
           "ほとんど",
-          "いったい"
+          "ひとまず"
         ],
         "explanation": "あらかじめ読んでおく berarti membaca lebih dahulu sebelum rapat dimulai."
       },
@@ -8506,10 +8506,10 @@
         "sentence": "新しい担当者が決まりましたので、（ ___ ）ご紹介します。",
         "answer": "あらためて",
         "options": [
-          "あらためて",
-          "あらかじめ",
           "ひとまず",
-          "ほとんど"
+          "ほとんど",
+          "あらかじめ",
+          "あらためて"
         ],
         "explanation": "あらためてご紹介します berarti 'kami perkenalkan lagi (secara resmi)' setelah penanggung jawab baru ditetapkan."
       },
@@ -8521,9 +8521,9 @@
         "answer": "あえて",
         "options": [
           "あえて",
-          "ひとまず",
+          "まったく",
           "あらかじめ",
-          "まったく"
+          "ひとまず"
         ],
         "explanation": "あえて言う berarti berani mengatakan meskipun sudah tahu akan ditentang."
       }
@@ -8539,10 +8539,10 @@
         "sentence": "楽しい旅行は（ ___ ）終わってしまった。",
         "answer": "あっという間に",
         "options": [
-          "あっという間に",
           "あちこち",
+          "あら",
           "あくまで",
-          "あら"
+          "あっという間に"
         ],
         "explanation": "あっという間に終わってしまった berarti 'selesai dalam sekejap'; waktu terasa sangat cepat berlalu."
       },
@@ -8553,10 +8553,10 @@
         "sentence": "休みの日に町を（ ___ ）歩き回った。",
         "answer": "あちこち",
         "options": [
+          "あくまでも",
           "あちこち",
           "あっという間に",
-          "あら",
-          "あくまでも"
+          "あら"
         ],
         "explanation": "あちこち歩き回る berarti berjalan-jalan ke sana-sini di berbagai tempat."
       },
@@ -8567,10 +8567,10 @@
         "sentence": "（ ___ ）、財布を家に忘れてきたみたいだ。",
         "answer": "あら",
         "options": [
-          "あら",
+          "あっという間に",
           "あくまで",
           "あちこち",
-          "あっという間に"
+          "あら"
         ],
         "explanation": "あら di awal kalimat mengungkapkan keterkejutan atau perhatian: 'aduh, sepertinya dompet tertinggal di rumah.'"
       },
@@ -8581,9 +8581,9 @@
         "sentence": "これは（ ___ ）個人的な意見であり、会社の立場ではありません。",
         "answer": "あくまで",
         "options": [
-          "あくまで",
           "あら",
           "あちこち",
+          "あくまで",
           "あっという間に"
         ],
         "explanation": "あくまで個人的な意見だ menegaskan bahwa hal itu murni pendapat pribadi dan bukan sikap resmi perusahaan."
@@ -8596,8 +8596,8 @@
         "answer": "あくまでも",
         "options": [
           "あくまでも",
-          "あら",
           "あちこち",
+          "あら",
           "あっという間に"
         ],
         "explanation": "あくまでも menegaskan bahwa sikapnya tetap bertahan sampai akhir: dia tidak mengubah pendapatnya."
@@ -8609,9 +8609,9 @@
         "sentence": "子どもたちはケーキを（ ___ ）食べてしまった。",
         "answer": "あっという間に",
         "options": [
+          "あくまでも",
           "あっという間に",
           "あちこち",
-          "あくまでも",
           "あら"
         ],
         "explanation": "あっという間に食べてしまった berarti kue itu habis dimakan dalam sekejap."
