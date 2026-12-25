@@ -297,6 +297,9 @@ export default function KuasPad() {
   const [searched, setSearched] = useState(false);
   const [animKey, setAnimKey] = useState(0);
   const autoNextRef = useRef<number | null>(null);
+  // Hanya satu jari/pena yang boleh menggambar; sentuhan lain (mis. telapak
+  // tangan) diabaikan supaya tidak jadi goresan tambahan.
+  const activePointerRef = useRef<number | null>(null);
 
   const strokePaths = useKanjiStrokes(item.k);
 
@@ -320,7 +323,6 @@ export default function KuasPad() {
   }, []);
 
   const resetFeedback = () => {
-    cancelAutoNext();
     setGrade(null);
     setGhost(0);
     setCandidates([]);
@@ -330,6 +332,7 @@ export default function KuasPad() {
   };
 
   const clearDrawing = () => {
+    cancelAutoNext();
     setStrokes([]);
     resetFeedback();
   };
@@ -408,6 +411,8 @@ export default function KuasPad() {
 
   const down = (e: PointerEvent<SVGSVGElement>) => {
     if (e.pointerType === "mouse" && e.button !== 0) return;
+    if (activePointerRef.current !== null) return;
+    activePointerRef.current = e.pointerId;
     try {
       e.currentTarget.setPointerCapture?.(e.pointerId);
     } catch {
@@ -420,7 +425,8 @@ export default function KuasPad() {
   };
 
   const move = (e: PointerEvent<SVGSVGElement>) => {
-    if (!drawing) return;
+    if (!drawing || activePointerRef.current !== e.pointerId) return;
+    cancelAutoNext();
     const p = point(e);
     setStrokes((all) => {
       const last = all[all.length - 1];
@@ -431,13 +437,22 @@ export default function KuasPad() {
     });
   };
 
-  const endDrawing = () => {
+  const endDrawing = (e: PointerEvent<SVGSVGElement>) => {
+    if (activePointerRef.current !== e.pointerId) return;
+    activePointerRef.current = null;
     if (!drawing) return;
     setDrawing(false);
+    // Ketukan tanpa gerakan (mis. jari tersenggol) bukan goresan; buang supaya
+    // tidak ikut dihitung saat dinilai.
+    setStrokes((all) => {
+      const last = all[all.length - 1];
+      return last && last.length === 1 ? all.slice(0, -1) : all;
+    });
   };
 
   const undo = () => {
     if (!strokes.length) return;
+    cancelAutoNext();
     setStrokes(strokes.slice(0, -1));
     resetFeedback();
   };
@@ -457,12 +472,24 @@ export default function KuasPad() {
       Math.round(100 - Math.max(0, total / n - 0.05) * 320)
     );
     const wrong = errors.findIndex((e) => e > 0.2);
-    let note =
-      user.length !== target.length
-        ? `Jumlah goresan kamu ${user.length}, seharusnya ${target.length}.`
-        : wrong >= 0
-          ? `Periksa goresan ke-${wrong + 1}: letak, urutan, atau arahnya.`
-          : "Urutan dan arah goresan sudah sesuai.";
+    let note: string;
+    if (user.length !== target.length) {
+      note = `Jumlah goresan kamu ${user.length}, seharusnya ${target.length}.`;
+      if (user.length > target.length) {
+        // Goresan yang nyaris sama persis dengan goresan sebelumnya biasanya
+        // tergambar dua kali tanpa disadari.
+        const duplicate = user.findIndex(
+          (s, i) => i > 0 && dist(s, user[i - 1]) < 0.05
+        );
+        if (duplicate > 0) {
+          note += ` Goresan ke-${duplicate + 1} tampaknya sama dengan goresan ke-${duplicate} (tergambar dua kali).`;
+        }
+      }
+    } else if (wrong >= 0) {
+      note = `Periksa goresan ke-${wrong + 1}: letak, urutan, atau arahnya.`;
+    } else {
+      note = "Urutan dan arah goresan sudah sesuai.";
+    }
 
     const passed = score >= 70 && user.length === target.length && wrong < 0;
     if (passed) {
