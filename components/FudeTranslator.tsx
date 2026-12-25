@@ -296,6 +296,9 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       return () => window.clearTimeout(clearTimeoutId);
     }
 
+    // Aturan tamu: Terjemahan (termasuk kamus lokal) wajib login.
+    if (guestLoginRequired === true) return;
+
     // Tunggu status akun diketahui supaya tamu tidak sempat memanggil API AI.
     if (guestLoginRequired === null) {
       const pendingTimeout = window.setTimeout(() => {
@@ -394,10 +397,10 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
 
         let aiTranslatedText = "";
         let aiRomaji = "";
-        // Aturan tamu: terjemahan AI (kalimat bebas) wajib login. Tamu tidak
-        // memanggil /api/translate sama sekali supaya kuota AI tetap aman.
-        let aiLoginRequired = guestLoginRequired === true;
-        if (!aiLoginRequired) {
+        // Tamu sudah di-gate di atas; di sini hanya pengguna login yang
+        // memanggil /api/translate. Respons 401 tetap ditangani bila sesi habis.
+        let aiLoginRequired = false;
+        {
           try {
             const aiResponse = await fetch("/api/translate", {
               method: "POST",
@@ -738,50 +741,76 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
     "hover:bg-[var(--fude-surface-card)] hover:text-[var(--fude-text)] " +
     "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]";
 
-  // Banner untuk tamu: terjemahan AI wajib login, kamus lokal tetap boleh.
-  const guestBanner =
-    guestLoginRequired === true ? (
-      compact ? (
+  // Tunggu status akun diketahui supaya tamu tidak sempat melihat/memakai
+  // Terjemahan sebelum gate muncul.
+  if (guestLoginRequired === null) {
+    return compact ? (
+      <div className="py-6 text-center text-xs text-[var(--fude-text-muted)]">
+        Memeriksa akses terjemahan...
+      </div>
+    ) : (
+      <div className="mx-auto max-w-3xl py-16 text-center text-sm text-[var(--fude-text-muted)]">
+        Memeriksa akses terjemahan...
+      </div>
+    );
+  }
+
+  // Aturan tamu: seluruh fitur Terjemahan (termasuk kamus Fude) wajib login.
+  if (guestLoginRequired === true) {
+    if (compact) {
+      return (
         <div
           role="note"
-          className="flex flex-col gap-2 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-3 py-2.5"
+          className="flex flex-col items-center gap-3 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-4 py-5 text-center"
         >
-          <p className="text-[11px] leading-relaxed text-[var(--fude-text-muted)]">
-            <span className="font-bold text-[var(--fude-text)]">
-              Terjemahan AI wajib login.
-            </span>{" "}
-            Sebagai tamu kamu tetap bisa memakai kamus Fude untuk kata yang tersedia.
-          </p>
-          <GoogleAuthButton variant="inline" inlineLabel="Masuk dengan Google" />
-        </div>
-      ) : (
-        <div
-          role="note"
-          className="flex flex-col items-start gap-3 rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-4 py-4 sm:flex-row sm:items-center sm:justify-between"
-        >
-          <div className="flex items-start gap-2.5">
-            <Lock
-              size={16}
-              className="mt-0.5 shrink-0 text-[var(--fude-primary-text)]"
-              aria-hidden="true"
-            />
-            <div>
-              <p className="text-sm font-bold text-[var(--fude-text)]">
-                Login untuk memakai terjemahan AI
-              </p>
-              <p className="mt-0.5 text-xs leading-relaxed text-[var(--fude-text-muted)]">
-                Sebagai tamu kamu masih bisa menerjemahkan kata yang ada di
-                kamus Fude. Masuk dengan Google untuk menerjemahkan kalimat
-                bebas dengan AI.
-              </p>
-            </div>
+          <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] text-[var(--fude-primary-text)]">
+            <Lock size={20} aria-hidden="true" />
+          </span>
+          <div>
+            <p className="text-sm font-bold text-[var(--fude-text)]">
+              Login untuk memakai Terjemahan
+            </p>
+            <p className="mt-1 text-[11px] leading-relaxed text-[var(--fude-text-muted)]">
+              Terjemahan dan kamus Fude hanya tersedia untuk pengguna yang
+              sudah masuk.
+            </p>
           </div>
-          <div className="w-full shrink-0 sm:w-auto">
+          <div className="w-full max-w-[260px]">
             <GoogleAuthButton variant="inline" inlineLabel="Masuk dengan Google" />
           </div>
         </div>
-      )
-    ) : null;
+      );
+    }
+
+    return (
+      <div className="mx-auto flex max-w-3xl flex-col gap-5 pb-10">
+        <div>
+          <h2 className="text-3xl font-bold text-[var(--fude-text)]">Terjemahan</h2>
+          <p className="mt-1 text-sm text-[var(--fude-text-muted)]">
+            Ketik kata atau kalimat. Hasil terjemahan muncul otomatis.
+          </p>
+        </div>
+        <div className="flex flex-col items-center gap-4 rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] px-5 py-10 text-center">
+          <span className="flex h-14 w-14 items-center justify-center rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]">
+            <Lock size={24} aria-hidden="true" />
+          </span>
+          <div>
+            <h3 className="text-xl font-black text-[var(--fude-text)]">
+              Login untuk memakai Terjemahan
+            </h3>
+            <p className="mx-auto mt-2 max-w-md text-sm leading-6 text-[var(--fude-text-muted)]">
+              Terjemahan, termasuk kamus Fude, hanya tersedia untuk pengguna
+              yang sudah masuk. Masuk dengan Google supaya kuota terjemahan
+              tetap terjaga untuk akun.
+            </p>
+          </div>
+          <div className="w-full max-w-[260px]">
+            <GoogleAuthButton variant="inline" inlineLabel="Masuk dengan Google" />
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div
@@ -798,12 +827,10 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
             Ketik kata atau kalimat. Hasil terjemahan muncul otomatis.
           </p>
           <p className="mt-2 text-[10px] leading-relaxed text-[var(--fude-text-muted)]">
-            Kata yang tersedia di kamus Fude diproses langsung. Kalimat dan kata di luar kamus memakai terjemahan AI (wajib login).
+            Kata yang tersedia di kamus Fude diproses langsung. Kalimat dan kata di luar kamus memakai terjemahan AI.
           </p>
         </div>
       )}
-
-      {guestBanner}
 
       {/* Arah terjemahan (terdeteksi otomatis dari teks) */}
       <div className="flex items-center gap-2 px-0.5 text-xs font-semibold text-[var(--fude-text-muted)]">
