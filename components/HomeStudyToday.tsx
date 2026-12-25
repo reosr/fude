@@ -12,6 +12,7 @@ import { PROFILE_UPDATED_EVENT } from "../lib/gamification";
 import { useAdminAccess } from "./AdminAccessProvider";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../lib/memorized";
 import { getMemorizedVocabKey } from "../lib/vocab-identity";
+import { assetUrl } from "../lib/asset-url";
 
 const HAS_KANJI = /[\u4e00-\u9faf\u3400-\u4dbf]/;
 const DAY_MS = 86_400_000;
@@ -115,7 +116,7 @@ export default function HomeStudyToday() {
     audioRef.current?.pause();
     window.speechSynthesis?.cancel();
 
-    const audio = new Audio(word.minnaAudioUrl || `/audio/vocab/${encodeURIComponent(word.kana)}.mp3`);
+    const audio = new Audio(assetUrl(word.minnaAudioUrl || `/audio/vocab/${encodeURIComponent(word.kana)}.mp3`));
     audio.playbackRate = speed;
     audio.preservesPitch = true;
     audioRef.current = audio;

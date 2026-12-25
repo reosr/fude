@@ -16,6 +16,7 @@ import Image from "next/image";
 import type { JLPTTranscript } from "@/lib/jlpt-transcripts";
 import FudeAudioPlayer from "@/components/FudeAudioPlayer";
 import JapaneseReading from "@/components/JapaneseReading";
+import { assetUrl } from "@/lib/asset-url";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import jlptOptionIndexMigrations from "@/data/jlpt-option-index-migrations.json";
 import {
@@ -1514,7 +1515,7 @@ export default function JLPTQuiz({
                           {question.image && (
                             <div className="mb-4 flex w-full justify-center">
                               <Image
-                                src={question.image}
+                                src={assetUrl(question.image)}
                                 alt={`Ilustrasi soal listening nomor ${index + 1}`}
                                 width={504}
                                 height={504}
@@ -2198,7 +2199,7 @@ export default function JLPTQuiz({
             {currentQ.responseMode === "illustration-audio-options" && currentQ.image && (
               <div className="mb-5 flex w-full justify-center">
                 <Image
-                  src={currentQ.image}
+                  src={assetUrl(currentQ.image)}
                   alt={`Ilustrasi soal Part 4 nomor ${currentIndex + 1}`}
                   width={504}
                   height={504}
@@ -2226,7 +2227,7 @@ export default function JLPTQuiz({
                 ) : (
                   <FudeAudioPlayer
                     key={currentQ.audioUrl}
-                    src={currentQ.audioUrl}
+                    src={assetUrl(currentQ.audioUrl)}
                     onPlaybackComplete={() => setCompletedAudioUrl(currentQ.audioUrl ?? null)}
                     onUnavailable={() => setAudioUnavailableUrl(currentQ.audioUrl ?? null)}
                   />

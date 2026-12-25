@@ -1053,7 +1053,7 @@ html[data-fude-theme="akari"]::before {
   pointer-events: none;
   background-image:
     linear-gradient(rgba(255,246,238,.15), rgba(255,246,238,.15)),
-    url("/images/themes/akari-landscape.png");
+    var(--fude-akari-wallpaper, url("/images/themes/akari-landscape.png"));
   background-position: center top;
   background-size: cover;
   background-repeat: no-repeat;

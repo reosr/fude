@@ -26,6 +26,7 @@ import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import AudioButton from "@/components/AudioButton";
+import { assetUrl } from "@/lib/asset-url";
 import "../profil/fude-profile-themes.css";
 import "./kosakata.css";
 
@@ -595,7 +596,7 @@ export default function Kosakata() {
       }
     };
 
-    const audio = new Audio(src);
+    const audio = new Audio(assetUrl(src));
     audio.playbackRate = speed;
     audio.preservesPitch = true;
     audioRef.current = audio;

@@ -7,6 +7,7 @@ import { getProgress, getN3Progress, isN3Unlocked } from "@/lib/progress";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import { awardXpOnce, VOCAB_PRACTICE_XP, XP_REWARDS_KEY, XP_UPDATED_EVENT } from "@/lib/gamification";
 import { applyServerEconomy, isServerEconomyActive } from "@/lib/server-economy";
+import { assetUrl } from "@/lib/asset-url";
 import {
   ArrowRight,
   BookOpen,
@@ -64,7 +65,7 @@ function getAudioCandidates(v: { kanji: string; kana: string }): string[] {
   if (ttsText) {
     urls.push(`/api/tts?${new URLSearchParams({ lang: "ja", text: ttsText }).toString()}`);
   }
-  return [...new Set(urls)];
+  return [...new Set(urls.map((url) => assetUrl(url)))];
 }
 
 function getMasteredVocabKeys(): Set<string> {

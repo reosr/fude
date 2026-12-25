@@ -7,6 +7,7 @@ import audioIndexData from "@/data/irodori-vocab-audio-index.json";
 import AudioButton from "@/components/AudioButton";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { kanaToRomaji } from "@/lib/kana-romaji";
+import { assetUrl } from "@/lib/asset-url";
 
 type AudioIndex = Record<string, Record<string, string>>;
 const audioIndex = audioIndexData as AudioIndex;
@@ -272,7 +273,7 @@ export default function IrodoriVocabularyAudioButton({ word, reading }: Props) {
       return;
     }
 
-    const audio = new Audio(audioSrc);
+    const audio = new Audio(assetUrl(audioSrc));
     audio.playbackRate = speed;
     audio.preservesPitch = true;
     audioRef.current = audio;

@@ -5,6 +5,7 @@ import { ArrowLeftRight, ArrowRight, Check, Copy, RotateCcw, Square, Volume2, X 
 import { toRomaji } from "wanakana";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { extractKanaFromRubyHtml } from "@/lib/japanese-text";
+import { assetUrl } from "@/lib/asset-url";
 import {
   findFudeTranslationEntries,
   type FudeTranslationEntry,
@@ -253,7 +254,7 @@ const AUDIO_START_TIMEOUT_MS = 5000;
 // Rekaman kosakata yang sama dengan halaman Kosakata (/audio/vocab/<kana>.mp3).
 function getVocabAudioUrl(kana?: string): string | undefined {
   const trimmed = kana?.trim();
-  return trimmed ? "/audio/vocab/" + encodeURIComponent(trimmed) + ".mp3" : undefined;
+  return trimmed ? assetUrl("/audio/vocab/" + encodeURIComponent(trimmed) + ".mp3") : undefined;
 }
 
 export default function FudeTranslator({ compact = false, onInteraction }: { compact?: boolean; onInteraction?: () => void }) {

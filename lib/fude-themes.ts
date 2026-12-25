@@ -1,4 +1,5 @@
 import type { FudeThemeId } from "@/lib/gamification";
+import { assetUrl } from "@/lib/asset-url";
 
 // SATU-SATUNYA tempat daftar tema untuk UI (BottomNav, FudeThemeManager).
 // Tambah tema baru: (1) tambah ID di lib/gamification.ts, (2) tambah baris di sini,
@@ -49,4 +50,8 @@ const THEME_IDS: string[] = FUDE_THEME_OPTIONS.map((theme) => theme.id);
 // mengganti dengan tema yang tersimpan.
 // Baca dari localStorage, validasi ID tema, lalu set atribut html dan
 // perbarui <meta name="theme-color"> agar konsisten dengan FudeThemeManager.
-export const FUDE_THEME_INIT_SCRIPT = `(function(){try{var raw=localStorage.getItem(${JSON.stringify(FUDE_PROFILE_STORAGE_KEY)});if(raw){var p=JSON.parse(raw);var t=p&&p.themeId;if(${JSON.stringify(THEME_IDS)}.indexOf(t)>=0){document.documentElement.setAttribute('data-fude-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',${JSON.stringify(THEME_META_COLORS)}[t]||t);}}}}catch(e){}})()`;
+// Wallpaper tema Akari (public/images → Supabase Storage) dipasang lewat
+// variabel CSS agar URL-nya tidak di-hardcode di globals.css.
+export const AKARI_WALLPAPER_URL = assetUrl("/images/themes/akari-landscape.png");
+
+export const FUDE_THEME_INIT_SCRIPT = `(function(){try{document.documentElement.style.setProperty('--fude-akari-wallpaper','url("${AKARI_WALLPAPER_URL}")');var raw=localStorage.getItem(${JSON.stringify(FUDE_PROFILE_STORAGE_KEY)});if(raw){var p=JSON.parse(raw);var t=p&&p.themeId;if(${JSON.stringify(THEME_IDS)}.indexOf(t)>=0){document.documentElement.setAttribute('data-fude-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',${JSON.stringify(THEME_META_COLORS)}[t]||t);}}}}catch(e){}})()`;

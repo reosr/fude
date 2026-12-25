@@ -11,6 +11,7 @@ import {
 import { createPortal } from "react-dom";
 import { Coins, FastForward } from "lucide-react";
 import { useAdminAccess } from "./AdminAccessProvider";
+import { assetUrl } from "../lib/asset-url";
 import RankFrame from "./RankFrame";
 import XpScrollArt from "./XpScrollArt";
 import GachaFxCanvas from "./GachaFxCanvas";
@@ -64,7 +65,7 @@ function buildQueue(rewards: GachaReward[]): GachaReward[] {
  */
 function ProfilePhoto({ profile, photoSrc }: { profile: FudeProfile | null; photoSrc?: string | null }) {
   // Foto asli pengguna tersimpan di IndexedDB (photoSrc); photoDataUrl lama dipakai sebagai cadangan.
-  const photo = photoSrc || profile?.photoDataUrl || "/images/default-profile.webp";
+  const photo = photoSrc || profile?.photoDataUrl || assetUrl("/images/default-profile.webp");
 
   // Jika pengguna belum punya foto profil, pakai foto default Fude agar
   // bingkai Aura tidak tampil kosong.

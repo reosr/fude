@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { getProfilePhotoLayout } from "@/lib/profile-photo-layout";
+import { assetUrl } from "@/lib/asset-url";
 
 interface ProfilePictureProps {
   avatar?: string;
@@ -94,7 +95,7 @@ export default function ProfilePicture({
         />
       ) : (
         <Image
-          src="/images/default-profile.webp"
+          src={assetUrl("/images/default-profile.webp")}
           alt=""
           width={512}
           height={512}

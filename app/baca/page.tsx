@@ -295,7 +295,7 @@ export default function Baca() {
     setIsPlaying(true);
     for (let i = 0; i < story.sentences.length; i++) {
       if (!isPlayingRef.current) break;
-      const url = `/audio/${story.id}-${i + 1}.mp3`;
+      const url = assetUrl(`/audio/${story.id}-${i + 1}.mp3`);
       await playOne(url, i, speedRef.current);
     }
     if (isPlayingRef.current) {
@@ -831,4 +831,6 @@ export default function Baca() {
           </div>
         </section>
       )}
-    </div>
+    </div>
+  );
+}

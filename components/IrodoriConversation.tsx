@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import type { ReactNode } from "react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { extractKanaFromReactNode } from "@/lib/japanese-text";
+import { assetUrl } from "@/lib/asset-url";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { Check, Headphones, Play, Square, Volume2, X } from "lucide-react";
 
@@ -64,7 +65,10 @@ export default function IrodoriConversation({
   // File audio dibuat sekaligus melalui batch VOICEVOX.
   const audioUtterances = utterances.map((utterance) => ({
     ...utterance,
-    audioSrc: utterance.audioSrc ?? (utterance.audioFileName ? `/audio/irodori/${utterance.audioFileName}` : null),
+    audioSrc:
+      assetUrl(
+        utterance.audioSrc ?? (utterance.audioFileName ? `/audio/irodori/${utterance.audioFileName}` : null)
+      ) ?? null,
   }));
 
   // Urutan penutur yang benar-benar tampil di percakapan ini.

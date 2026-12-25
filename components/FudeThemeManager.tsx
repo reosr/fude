@@ -6,7 +6,7 @@ import {
   isFudeThemeId,
   PROFILE_UPDATED_EVENT,
 } from "@/lib/gamification";
-import { THEME_META_COLORS } from "@/lib/fude-themes";
+import { AKARI_WALLPAPER_URL, THEME_META_COLORS } from "@/lib/fude-themes";
 
 // StrictMode (default aktif di dev dengan app router) remount komponen sekali
 // dan mereset atribut <html> ke nilai dari JSX, menghapus nilai yang
@@ -31,6 +31,9 @@ export default function FudeThemeManager() {
       }
 
       root.dataset.fudeTheme = themeId;
+
+      // Pulihkan wallpaper Akari bila StrictMode/remount menghapus style inline.
+      root.style.setProperty("--fude-akari-wallpaper", `url("${AKARI_WALLPAPER_URL}")`);
 
       const themeMeta = document.querySelector<HTMLMetaElement>(
         'meta[name="theme-color"]'

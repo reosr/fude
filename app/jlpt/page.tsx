@@ -6,6 +6,7 @@ import { useEffect, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import { PlayCircle, Trophy } from "lucide-react";
 import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult } from "../../data/jlpt-types";
+import { assetUrl } from "@/lib/asset-url";
 import "../profil/fude-profile-themes.css";
 
 interface LevelSummary {
@@ -19,23 +20,23 @@ const LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 const LEVEL_DETAILS: Record<string, { subtitle: string; image: string }> = {
   N5: {
     subtitle: "Level dasar · Mulai dari fondasi bahasa Jepang",
-    image: "/images/jlpt/jlpt-n5.webp",
+    image: assetUrl("/images/jlpt/jlpt-n5.webp"),
   },
   N4: {
     subtitle: "Dasar lanjutan · Perluas pemahaman bahasa Jepang",
-    image: "/images/jlpt/jlpt-n4.webp",
+    image: assetUrl("/images/jlpt/jlpt-n4.webp"),
   },
   N3: {
     subtitle: "Menengah · Gunakan bahasa Jepang lebih mandiri",
-    image: "/images/jlpt/jlpt-n3.webp",
+    image: assetUrl("/images/jlpt/jlpt-n3.webp"),
   },
   N2: {
     subtitle: "Menengah atas · Pahami bahasa Jepang yang lebih kompleks",
-    image: "/images/jlpt/jlpt-n2.webp",
+    image: assetUrl("/images/jlpt/jlpt-n2.webp"),
   },
   N1: {
     subtitle: "Mahir · Tantang kemampuan bahasa Jepang tingkat tinggi",
-    image: "/images/jlpt/jlpt-n1.webp",
+    image: assetUrl("/images/jlpt/jlpt-n1.webp"),
   },
 };
 

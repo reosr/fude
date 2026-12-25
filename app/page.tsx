@@ -7,6 +7,7 @@ import HomeStudyToday from "../components/HomeStudyToday";
 import LearningJourneyOverview from "../components/LearningJourneyOverview";
 import JlptLevelCard from "../components/JlptLevelCard";
 import babIndex from "../data/bab-index.json";
+import { assetUrl } from "@/lib/asset-url";
 import type { Metadata, Viewport } from "next";
 
 export const metadata: Metadata = {
@@ -23,11 +24,11 @@ export const viewport: Viewport = {
 // di dalam <body>: <PwaRegister />
 
 const JLPT_LEVELS = [
-  { level: "N5", image: "/images/themes/japanese-folklore/03_gerbang_torii_16x9.png" },
-  { level: "N4", image: "/images/themes/japanese-folklore/02_perempuan_berpayung_16x9.png" },
-  { level: "N3", image: "/images/themes/japanese-folklore/01_kitsune_16x9.png" },
-  { level: "N2", image: "/images/themes/japanese-folklore/04_tengu_16x9.png" },
-  { level: "N1", image: "/images/themes/japanese-folklore/05_naga_16x9.png" },
+  { level: "N5", image: assetUrl("/images/themes/japanese-folklore/03_gerbang_torii_16x9.png") },
+  { level: "N4", image: assetUrl("/images/themes/japanese-folklore/02_perempuan_berpayung_16x9.png") },
+  { level: "N3", image: assetUrl("/images/themes/japanese-folklore/01_kitsune_16x9.png") },
+  { level: "N2", image: assetUrl("/images/themes/japanese-folklore/04_tengu_16x9.png") },
+  { level: "N1", image: assetUrl("/images/themes/japanese-folklore/05_naga_16x9.png") },
 ];
 
 export default function Dashboard() {

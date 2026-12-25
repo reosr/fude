@@ -9,6 +9,7 @@ import LevelBadge from "./LevelBadge";
 import ProfilePicture from "./ProfilePicture";
 import RankFrame, { useRankStyle } from "./RankFrame";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
+import { assetUrl } from "../lib/asset-url";
 import { useCountUp } from "./CountUp";
 import {
   DEFAULT_PROFILE,
@@ -52,7 +53,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const [barInstant, setBarInstant] = useState(false);
   const rankStyle = useRankStyle(levelInfo.level);
   const shownExp = useCountUp(levelInfo.currentExp, barOn);
-  const heroBg = "/images/themes/japanese-folklore/Kitsune Shrine Beneath a Dragon Sky.png";
+  const heroBg = assetUrl("/images/themes/japanese-folklore/Kitsune Shrine Beneath a Dragon Sky.png");
 
   useEffect(() => {
     let outer = 0;

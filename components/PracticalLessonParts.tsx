@@ -5,6 +5,7 @@ import { Play, Square, Volume2 } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
 import PracticalAudioButton from "@/components/PracticalAudioButton";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
+import { assetUrl } from "@/lib/asset-url";
 
 export type Phrase = {
   jp: string;
@@ -39,7 +40,7 @@ export function PhraseCard({ phrase, audioSrc }: { phrase: Phrase; audioSrc: str
     <div className="pra-phrase">
       <div className="pra-phrase__head">
         {phrase.tone ? <span className="pra-phrase__tone">{phrase.tone}</span> : <span />}
-        <PracticalAudioButton src={audioSrc} label="Dengarkan" />
+        <PracticalAudioButton src={assetUrl(audioSrc)} label="Dengarkan" />
       </div>
       <div className="pra-phrase__body">
         <JapaneseReading
@@ -88,7 +89,7 @@ export function Dialogue({
   const [audioError, setAudioError] = useState("");
 
   const sources = lines.map(
-    (_, index) => `${audioPrefix}-${String(index + 1).padStart(2, "0")}.mp3`
+    (_, index) => assetUrl(`${audioPrefix}-${String(index + 1).padStart(2, "0")}.mp3`)
   );
 
   const speakerNames = lines.map((line) => stripTags(line.speaker).trim());
