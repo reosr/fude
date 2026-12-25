@@ -13,6 +13,8 @@ import {
   Lock,
 } from "lucide-react";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { useGuestLoginRequired } from "@/components/useGuestLoginRequired";
+import JlptLoginBanner from "@/components/JlptLoginBanner";
 import { getJlptUnlockBab, useLearningProgress } from "@/lib/jlpt-access";
 
 interface SetResult {
@@ -31,6 +33,7 @@ export default function JLPTLevelPage() {
   const level = String(params.level ?? "").toUpperCase();
   const progress = useLearningProgress();
   const { isAdmin, isLoading: adminLoading } = useAdminAccess();
+  const guestLoginRequired = useGuestLoginRequired();
   const requiredBab = getJlptUnlockBab(level);
 
   const [levelData, setLevelData] = useState<JLPTLevelIndex | null>(null);
@@ -195,7 +198,7 @@ export default function JLPTLevelPage() {
   const lockedByProgress = requiredBab !== null && progress < requiredBab;
   const levelLocked = lockedByProgress && !isAdmin && !adminLoading;
 
-  if (isLoading || (lockedByProgress && adminLoading)) {
+  if (isLoading || (lockedByProgress && adminLoading) || guestLoginRequired === null) {
     return (
       <div className="text-center py-20 text-[rgb(var(--fp-muted))]">
         Memuat daftar ujian...
@@ -342,10 +345,14 @@ export default function JLPTLevelPage() {
       </header>
 
       {/* List Set Ujian */}
+      <JlptLoginBanner show={guestLoginRequired === true && sets.length > 1} />
       <div className="space-y-4">
         {sets.length > 0 ? (
           sets.map((set, index: number) => {
             const result = results[set.id];
+            // Aturan tamu: hanya Set 1 N5 yang bisa dicoba tanpa login.
+            const guestFreeSet = level === "N5" && index === 0;
+            const loginBlocked = guestLoginRequired === true && !guestFreeSet;
 
             const hasAnswers = result?.hasAnswers ?? false;
             const isFinished = result?.isFinished ?? false;
@@ -380,16 +387,18 @@ export default function JLPTLevelPage() {
               actionLabel = "Lanjutkan Ujian";
             }
 
-            return (
-              <Link
-                key={set.id}
-                href={`/jlpt/${level}/${set.id}`}
-                style={{ "--i": index } as CSSProperties}
-                className="jlpt-set-card w-full block text-left bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-gold)/0.28)] rounded-[24px] p-6 transition-all duration-500 group"
-              >
+            if (loginBlocked) {
+              statusLabel = "WAJIB LOGIN";
+              statusClass =
+                "bg-[rgb(var(--fp-card-raised))] border border-[rgb(var(--fp-gold)/0.3)] text-[rgb(var(--fp-gold))]";
+              actionLabel = "Login dulu";
+            }
+
+            const cardContent = (
+              <>
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                   <div className="flex-1">
-                    <h3 className="text-xl font-bold text-[rgb(var(--fp-text))] group-hover:text-[rgb(var(--fp-accent))] transition-colors mb-2">
+                    <h3 className="text-xl font-bold text-[rgb(var(--fp-text))] transition-colors mb-2 group-hover:text-[rgb(var(--fp-accent))]">
                       {set.title || `Set Ujian ${index + 1}`}
                     </h3>
 
@@ -415,7 +424,9 @@ export default function JLPTLevelPage() {
                       <span
                         className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-bold ${statusClass}`}
                       >
-                        {isPerfect ? (
+                        {loginBlocked ? (
+                          <Lock size={14} />
+                        ) : isPerfect ? (
                           <CheckCircle2 size={14} />
                         ) : completedOnce || isFinished ? (
                           <RotateCcw size={14} />
@@ -424,7 +435,7 @@ export default function JLPTLevelPage() {
                         {statusLabel}
                       </span>
 
-                      {isPassed && !isPerfect && (
+                      {isPassed && !isPerfect && !loginBlocked && (
                         <span className="pointer-events-none inline-flex h-8 w-8 items-center justify-center rounded-full border-2 border-[rgb(var(--fp-accent)/0.7)] text-[9px] font-black leading-none text-[rgb(var(--fp-accent)/0.85)] rotate-[-12deg] motion-reduce:rotate-0">
                           合格
                         </span>
@@ -433,19 +444,21 @@ export default function JLPTLevelPage() {
                   </div>
 
                   <div
-                    className={`flex items-center gap-3 font-bold group-hover:translate-x-1 transition-transform whitespace-nowrap ${
-                      isPerfect
+                    className={`flex items-center gap-3 font-bold transition-transform whitespace-nowrap ${
+                      loginBlocked ? "" : "group-hover:translate-x-1"
+                    } ${
+                      loginBlocked || isPerfect
                         ? "text-[rgb(var(--fp-gold))]"
                         : "text-[rgb(var(--fp-accent))]"
                     }`}
                   >
-                    {(isFinished || hasAnswers) && result?.score !== null && result?.score !== undefined && (
+                    {!loginBlocked && (isFinished || hasAnswers) && result?.score !== null && result?.score !== undefined && (
                       <span className="text-sm font-bold text-[rgb(var(--fp-muted))]">
                         Skor: {result.score}%
                       </span>
                     )}
 
-                    {!isPerfect && (hasAnswers || isFinished || completedOnce) && (
+                    {!loginBlocked && !isPerfect && (hasAnswers || isFinished || completedOnce) && (
                       <button
                         type="button"
                         onClick={(e) => {
@@ -465,13 +478,39 @@ export default function JLPTLevelPage() {
 
                     {actionLabel}
 
-                    {isPerfect ? (
+                    {loginBlocked ? (
+                      <Lock size={22} />
+                    ) : isPerfect ? (
                       <Trophy size={22} />
                     ) : (
                       <PlayCircle size={24} />
                     )}
                   </div>
                 </div>
+              </>
+            );
+
+            const cardClassName =
+              "jlpt-set-card w-full block text-left bg-[rgb(var(--fp-card))] border border-[rgb(var(--fp-gold)/0.28)] rounded-[24px] p-6 transition-all duration-500 group";
+
+            return loginBlocked ? (
+              <div
+                key={set.id}
+                aria-disabled="true"
+                aria-label={`${set.title || `Set Ujian ${index + 1}`} wajib login`}
+                style={{ "--i": index } as CSSProperties}
+                className={`${cardClassName} cursor-not-allowed opacity-80`}
+              >
+                {cardContent}
+              </div>
+            ) : (
+              <Link
+                key={set.id}
+                href={`/jlpt/${level}/${set.id}`}
+                style={{ "--i": index } as CSSProperties}
+                className={cardClassName}
+              >
+                {cardContent}
               </Link>
             );
           })

@@ -8,6 +8,7 @@ import { Lock, PlayCircle, Trophy } from "lucide-react";
 import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult } from "../../data/jlpt-types";
 import { assetUrl } from "@/lib/asset-url";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { useGuestLoginRequired } from "@/components/useGuestLoginRequired";
 import { getJlptUnlockBab, useLearningProgress } from "@/lib/jlpt-access";
 import "../profil/fude-profile-themes.css";
 
@@ -65,6 +66,7 @@ export default function JLPTPage() {
   const [loadError, setLoadError] = useState(false);
   const progress = useLearningProgress();
   const { isAdmin } = useAdminAccess();
+  const guestLoginRequired = useGuestLoginRequired();
 
   useEffect(() => {
     let active = true;
@@ -159,6 +161,12 @@ export default function JLPTPage() {
           progres belajarmu: N4 setelah mencapai Bab 26, N3 setelah semua bab
           Minna no Nihongo selesai.
         </p>
+        {guestLoginRequired === true && (
+          <p className="mt-2 text-xs text-[rgb(var(--fp-gold-bright))]">
+            Sebagai tamu kamu bisa mencoba Set 1 N5. Masuk dengan Google untuk
+            membuka set berikutnya.
+          </p>
+        )}
         </div>
       </header>
 
