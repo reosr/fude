@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { PointerEvent } from "react";
 import {
   Eraser,
@@ -12,6 +12,7 @@ import {
   X,
 } from "lucide-react";
 import { awardXpOnce, VOCAB_PRACTICE_XP } from "@/lib/gamification";
+import { getProgress } from "@/lib/progress";
 import kanjiData from "./kanji-vocab.json";
 
 type Kanji = {
@@ -35,6 +36,19 @@ const MAX_CANDIDATES = 6;
 const MAX_SUGGESTIONS = 24;
 const SHORTLIST_SIZE = 80;
 const MISS_COST = 0.5;
+// Jeda sebelum pindah otomatis ke kanji berikutnya setelah jawaban benar.
+const AUTO_NEXT_MS = 2000;
+
+// Pilih kanji acak dari bab yang sudah terbuka (progres 1–50; di atas 50 berarti
+// semua kanji sudah terbuka). Hindari kanji yang sedang dilatih bila bisa.
+function pickRandomKanji(exclude?: string): Kanji {
+  const bab = getProgress();
+  const unlocked = DATA.filter((k) => k.bab <= bab);
+  const pool = unlocked.length ? unlocked : DATA;
+  const choices =
+    exclude && pool.length > 1 ? pool.filter((k) => k.k !== exclude) : pool;
+  return choices[Math.floor(Math.random() * choices.length)] ?? pool[0] ?? DATA[0];
+}
 
 // Titik berjarak sama di sepanjang garis.
 function resample(line: Pt[]): Pt[] {
@@ -282,10 +296,31 @@ export default function KuasPad() {
   const [picked, setPicked] = useState<string | null>(null);
   const [searched, setSearched] = useState(false);
   const [animKey, setAnimKey] = useState(0);
+  const autoNextRef = useRef<number | null>(null);
 
   const strokePaths = useKanjiStrokes(item.k);
 
+  const cancelAutoNext = () => {
+    if (autoNextRef.current !== null) {
+      window.clearTimeout(autoNextRef.current);
+      autoNextRef.current = null;
+    }
+  };
+
+  // Kanji pertama dipilih acak di klien (bukan saat render awal) supaya tidak
+  // bentrok dengan hasil render server dan selalu mengikuti bab yang terbuka.
+  useEffect(() => {
+    setItem((current) => pickRandomKanji(current.k));
+    return () => {
+      if (autoNextRef.current !== null) {
+        window.clearTimeout(autoNextRef.current);
+        autoNextRef.current = null;
+      }
+    };
+  }, []);
+
   const resetFeedback = () => {
+    cancelAutoNext();
     setGrade(null);
     setGhost(0);
     setCandidates([]);
@@ -303,6 +338,11 @@ export default function KuasPad() {
     setItem(next);
     setQuery("");
     clearDrawing();
+  };
+
+  const showStrokeOrder = () => {
+    cancelAutoNext();
+    setGhost((g) => g + 1);
   };
 
   const switchMode = (next: Mode) => {
@@ -424,7 +464,8 @@ export default function KuasPad() {
           ? `Periksa goresan ke-${wrong + 1}: letak, urutan, atau arahnya.`
           : "Urutan dan arah goresan sudah sesuai.";
 
-    if (score >= 70 && user.length === target.length && wrong < 0) {
+    const passed = score >= 70 && user.length === target.length && wrong < 0;
+    if (passed) {
       const day = new Date().toLocaleDateString("sv-SE");
       if (awardXpOnce(`kuas:${day}:${item.k}`, VOCAB_PRACTICE_XP)) {
         note += ` +${VOCAB_PRACTICE_XP} EXP.`;
@@ -433,6 +474,16 @@ export default function KuasPad() {
 
     setGrade({ score, note });
     setGhost((g) => g + 1);
+
+    // Jawaban benar: beri jeda sebentar agar hasil dan EXP terlihat, lalu
+    // otomatis lanjut ke kanji acak berikutnya dari bab yang sudah terbuka.
+    if (passed) {
+      cancelAutoNext();
+      autoNextRef.current = window.setTimeout(() => {
+        autoNextRef.current = null;
+        pickItem(pickRandomKanji(item.k));
+      }, AUTO_NEXT_MS);
+    }
   };
 
   const pickedItem = useMemo(
@@ -473,7 +524,7 @@ export default function KuasPad() {
             </h2>
             <p>
               {mode === "latihan"
-                ? "Cari kanji di daftar kosakata, pilih salah satu saran, lalu tulis goresannya di kanvas. Urutan dan arah goresan ikut dinilai."
+                ? "Tulis goresannya di kanvas. Urutan dan arah goresan ikut dinilai; kalau benar, kanji berikutnya dipilih acak dari bab yang sudah terbuka. Mau pilih sendiri? Cari di daftar kosakata."
                 : "Tulis kanji yang kamu lihat di kanvas. Daftar kanji yang paling mirip akan muncul di samping, lengkap dengan arti dan cara bacanya."}
             </p>
           </div>
@@ -541,7 +592,9 @@ export default function KuasPad() {
                 )
               ) : (
                 <p className="kuas-search-hint">
-                  Ketik kanji, arti, atau bacaan untuk melihat saran.
+                  Ketik kanji, arti, atau bacaan untuk melihat saran. Tanpa
+                  memilih, kanji acak dari bab yang sudah terbuka yang
+                  ditampilkan.
                 </p>
               )}
             </>
@@ -645,7 +698,7 @@ export default function KuasPad() {
                   </button>
                   <button
                     type="button"
-                    onClick={() => setGhost((g) => g + 1)}
+                    onClick={showStrokeOrder}
                     disabled={!strokePaths}
                   >
                     <Eye size={15} aria-hidden="true" />
