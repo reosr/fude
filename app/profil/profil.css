@@ -3442,9 +3442,16 @@
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  background: rgba(7, 8, 11, 0.8);
-  backdrop-filter: blur(10px);
+  background: rgba(7, 8, 11, 0.9);
   animation: fsd-fade 220ms ease-out both;
+}
+/* Blur latar penuh hanya di layar lebar; di HP blur fullscreen berat saat dialog dibuka. */
+@media (min-width: 768px) {
+  .fsd-back {
+    background: rgba(7, 8, 11, 0.8);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
 }
 @media (min-width: 640px) {
   .fsd-back {
@@ -3860,6 +3867,9 @@
   text-align: center;
   cursor: pointer;
   transition: transform 280ms var(--prof-ease), border-color 240ms ease, box-shadow 300ms ease;
+  /* Kartu di luar layar tidak dirender sampai mendekati viewport. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 208px;
 }
 .fsx-card:hover {
   transform: translateY(-3px);

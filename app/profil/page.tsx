@@ -40,6 +40,7 @@ import "./fude-profile-themes.css";
 import "./profil.css";
 import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
 import FrameSelector from "@/components/FrameSelector";
+import { setAuraModalOpen } from "@/lib/use-aura-pause";
 import ProfileScreen from "./ProfileScreen";
 
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
@@ -859,7 +860,11 @@ export default function Profil() {
         skills={statRows}
         completed={completedBab}
         onEdit={openEditor}
-        onFrames={() => setShowFrames(true)}
+        onFrames={() => {
+          // Tandai modal lebih dulu supaya latar WebGL berhenti sebelum dialog dipasang.
+          setAuraModalOpen(true);
+          setShowFrames(true);
+        }}
         avatar={
           <RankFrame level={levelInfo.level} className="h-[164px] w-[164px]" innerBackground="rgb(var(--fp-card-deep))">
             <div className="flex h-full w-full items-center justify-center">

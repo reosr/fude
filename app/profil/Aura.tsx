@@ -111,9 +111,22 @@ export default function Aura() {
     host.addEventListener("pointerdown", onDown);
 
     let tierIndex = 0;
+    // Ukuran di-cache lewat ResizeObserver supaya loop tidak membaca clientWidth/Height tiap frame (forced layout).
+    let cwCached = canvas.clientWidth;
+    let chCached = canvas.clientHeight;
+    const sizeObserver =
+      typeof ResizeObserver !== "undefined"
+        ? new ResizeObserver((entries) => {
+            const rect = entries[0]?.contentRect;
+            if (!rect) return;
+            cwCached = rect.width;
+            chCached = rect.height;
+          })
+        : null;
+    sizeObserver?.observe(canvas);
     const syncSize = () => {
-      const cw = canvas.clientWidth;
-      const ch = canvas.clientHeight;
+      const cw = cwCached;
+      const ch = chCached;
       if (!cw || !ch) return false;
       const tier = TIERS[tierIndex];
       const scale = Math.min(
@@ -197,6 +210,13 @@ export default function Aura() {
     const loop = (now: number) => {
       frame = 0;
       if (stopped || !visible) return;
+      // Saat pemilih bingkai terbuka, latar tidak digambar agar dialog punya CPU/GPU penuh.
+      if (document.documentElement.hasAttribute("data-aura-modal")) {
+        lastTick = 0;
+        lastDraw = 0;
+        frame = requestAnimationFrame(loop);
+        return;
+      }
       // Ukur jarak antar-frame untuk mendeteksi perangkat yang kewalahan.
       if (lastTick && now - lastTick < 250) {
         sampleSum += now - lastTick;
@@ -275,6 +295,7 @@ export default function Aura() {
       document.removeEventListener("visibilitychange", onVisibility);
       canvas.removeEventListener("webglcontextlost", onContextLost);
       host.removeEventListener("pointerdown", onDown);
+      sizeObserver?.disconnect();
       gl.deleteProgram(program);
       shaders.forEach((shader) => gl.deleteShader(shader));
     };

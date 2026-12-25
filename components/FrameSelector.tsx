@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
+import { memo, useCallback, useEffect, useMemo, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { Lock, X } from "lucide-react";
 import ProfilePicture from "@/components/ProfilePicture";
@@ -46,6 +46,7 @@ import RankFrame, {
   type RankDockDetail,
   type RankSide,
 } from "@/components/RankFrame";
+import type { Rarity } from "@/lib/gacha-rewards";
 
 /**
  * Pemilih bingkai di halaman profil: sisi (cahaya / gelap / cute / cyber / es), gaya sisi cahaya (cincin / aura),
@@ -55,6 +56,8 @@ import RankFrame, {
 
 // Ukuran bingkai di tiap kotak (px). Ruang kosong di atas kotak dipakai untuk mahkota, tanduk, halo, dan api aura.
 const PREVIEW_SIZE = 88;
+// Kartu dipasang beberapa per gelombang (saat idle) supaya dialog terbuka tanpa satu longtask besar.
+const GRID_BATCH = 2;
 
 const getGachaXpSnapshot = () => getGachaXp();
 const getServerGachaXp = () => 0;
@@ -77,6 +80,199 @@ function Toggle({
     >
       {children}
     </button>
+  );
+}
+
+type FrameItem = {
+  index: number;
+  name: string;
+  kanji: string;
+  rarity: Rarity;
+  unlocked: boolean;
+  from: number;
+  gachaOnly: boolean;
+};
+
+type FrameCardProps = {
+  item: FrameItem;
+  side: RankSide;
+  active: boolean;
+  isNew: boolean;
+  photoSrc: string | null;
+  photoPositionX?: number;
+  photoPositionY?: number;
+  photoZoom?: number;
+  onSelect: (item: FrameItem) => void;
+};
+
+// Kartu individual di-memo: saat batch berikutnya masuk, kartu lama tidak ikut dirender ulang.
+const FrameCard = memo(function FrameCard({
+  item,
+  side,
+  active,
+  isNew,
+  photoSrc,
+  photoPositionX,
+  photoPositionY,
+  photoZoom,
+  onSelect,
+}: FrameCardProps) {
+  const unlocked = item.unlocked;
+  return (
+    <button
+      type="button"
+      aria-pressed={active}
+      aria-label={
+        unlocked
+          ? `Pasang aura ${item.name}`
+          : item.gachaOnly
+            ? `${item.name} masih terkunci, buka pratinjau; dapatkan lewat Gacha`
+            : `${item.name} masih terkunci, buka pratinjau; butuh level hadiah ${item.from}`
+      }
+      onClick={() => onSelect(item)}
+      onMouseEnter={() => {
+        if (isNew && side !== "light") {
+          clearGachaFrameNew(`frame:${side as "dark" | "cute" | "cyber" | "ice"}:${item.index}`);
+        }
+      }}
+      data-rarity={item.rarity}
+      style={
+        {
+          "--i": item.index,
+          "--rarity-color": RARITY_FX[item.rarity].css,
+        } as CSSProperties
+      }
+      className={
+        "fsx-card" +
+        (active ? " is-active" : "") +
+        (unlocked ? "" : " is-locked")
+      }
+    >
+      <span aria-hidden="true" className="fsx-card__beam" />
+      {active && (
+        <span aria-hidden="true" className="fsx-card__stamp font-mincho">
+          使
+        </span>
+      )}
+      <span className="fsx-card__stage">
+        <span aria-hidden="true" className="fsx-card__halo" />
+        <span
+          className="fsx-card__preview"
+          style={{ width: PREVIEW_SIZE, height: PREVIEW_SIZE }}
+        >
+          <ProfilePicture photoSrc={photoSrc} photoPositionX={photoPositionX} photoPositionY={photoPositionY} photoZoom={photoZoom} size={PREVIEW_SIZE} className="shrink-0" eager={false} />
+          {!unlocked && (
+            <span className="fsx-card__lock">
+              <Lock size={18} />
+            </span>
+          )}
+        </span>
+      </span>
+
+      <span className="fsx-card__name">
+        {item.name}
+        <span className="fsx-card__kanji">{item.kanji}</span>
+      </span>
+      <span className="fsx-card__meta">
+        <span
+          className="fsx-card__rarity"
+          style={{ color: RARITY_FX[item.rarity].css }}
+        >
+          {RARITY_FX[item.rarity].label}
+        </span>
+        <span className="fsx-card__lv">
+          {unlocked ? "" : <Lock size={9} />}
+          {item.gachaOnly ? "Gacha" : `Lv ${item.from}`}
+        </span>
+        {isNew && <span className="fsx-card__new">BARU</span>}
+        {active && <span className="fsx-card__used">DIPAKAI</span>}
+      </span>
+    </button>
+  );
+});
+
+type FrameGridProps = {
+  items: FrameItem[];
+  side: RankSide;
+  viewSide: RankSide;
+  equipped: number;
+  photoSrc: string | null;
+  photoPositionX?: number;
+  photoPositionY?: number;
+  photoZoom?: number;
+  onSelect: (item: FrameItem) => void;
+};
+
+// Grid dipasang bertahap: batch pertama langsung, sisanya menyusul saat browser idle.
+// State batch tinggal di sini supaya penambahan kartu tidak merender ulang seluruh dialog.
+function FrameGrid({
+  items,
+  side,
+  viewSide,
+  equipped,
+  photoSrc,
+  photoPositionX,
+  photoPositionY,
+  photoZoom,
+  onSelect,
+}: FrameGridProps) {
+  const [gridState, setGridState] = useState<{ key: RankSide; limit: number }>({
+    key: viewSide,
+    limit: GRID_BATCH,
+  });
+  const cardLimit = gridState.key === viewSide ? gridState.limit : GRID_BATCH;
+  const shownCount = Math.min(cardLimit, items.length);
+
+  useEffect(() => {
+    if (cardLimit >= items.length) return;
+    let cancelled = false;
+    const idleWindow = window as Window & {
+      requestIdleCallback?: (cb: () => void, options?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    let idleId = 0;
+    let timer = 0;
+    const grow = () => {
+      if (cancelled) return;
+      setGridState((prev) => {
+        const base = prev.key === viewSide ? prev.limit : GRID_BATCH;
+        return { key: viewSide, limit: Math.min(items.length, base + GRID_BATCH) };
+      });
+    };
+    if (typeof idleWindow.requestIdleCallback === "function") {
+      idleId = idleWindow.requestIdleCallback(grow, { timeout: 300 });
+    } else {
+      timer = window.setTimeout(grow, 60);
+    }
+    return () => {
+      cancelled = true;
+      if (idleId && typeof idleWindow.cancelIdleCallback === "function") {
+        idleWindow.cancelIdleCallback(idleId);
+      }
+      if (timer) window.clearTimeout(timer);
+    };
+  }, [viewSide, cardLimit, items.length]);
+
+  return (
+    <div className="fsx-grid">
+      {items.slice(0, shownCount).map((item) => (
+        <FrameCard
+          key={`${viewSide}-${item.index}`}
+          item={item}
+          side={viewSide}
+          active={item.unlocked && viewSide === side && item.index === equipped}
+          isNew={
+            item.gachaOnly &&
+            isGachaFrameNew(viewSide as "dark" | "cute" | "cyber" | "ice", item.index)
+          }
+          photoSrc={photoSrc}
+          photoPositionX={photoPositionX}
+          photoPositionY={photoPositionY}
+          photoZoom={photoZoom}
+          onSelect={onSelect}
+        />
+      ))}
+    </div>
   );
 }
 
@@ -104,11 +300,44 @@ export default function FrameSelector({ level }: { level: number }) {
     return () => setAuraModalOpen(false);
   }, []);
 
+  // Pratinjau live (WebGL) baru dipasang setelah dialog sempat tampil & idle,
+  // supaya pembukaan pertama tidak menanggung kompilasi shader + mount bingkai berat.
+  const [stageReadySide, setStageReadySide] = useState<RankSide | null>(null);
+  const stageReady = stageReadySide === viewSide;
+  useEffect(() => {
+    let cancelled = false;
+    const idleWindow = window as Window & {
+      requestIdleCallback?: (cb: () => void, options?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    let idleId = 0;
+    let timer = 0;
+    const show = () => {
+      if (cancelled) return;
+      cancelled = true;
+      setStageReadySide(viewSide);
+    };
+    const queueIdle = () => {
+      if (cancelled) return;
+      if (typeof idleWindow.requestIdleCallback === "function") {
+        idleId = idleWindow.requestIdleCallback(show, { timeout: 300 });
+      } else {
+        timer = window.setTimeout(show, 60);
+      }
+    };
+    // Beri waktu animasi buka dialog selesai dulu, baru pasang bingkai live.
+    timer = window.setTimeout(queueIdle, 450);
+    return () => {
+      cancelled = true;
+      if (idleId && typeof idleWindow.cancelIdleCallback === "function") {
+        idleWindow.cancelIdleCallback(idleId);
+      }
+      if (timer) window.clearTimeout(timer);
+    };
+  }, [viewSide]);
+
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
-  // Gerakan hanya jalan di kotak yang dipasang atau di-hover (supaya ringan); "Gerak semua" menyalakan semuanya.
-  const [animateAll, setAnimateAll] = useState(false);
-  const [hovered, setHovered] = useState<number | null>(null);
   const [previewTier, setPreviewTier] = useState<number | null>(null);
   // Crossfade halus saat mode pratinjau (simpel/penuh) berganti: bingkai lama
   // memudar keluar sementara bingkai baru muncul perlahan di posisi yang sama.
@@ -257,6 +486,17 @@ export default function FrameSelector({ level }: { level: number }) {
     items.find((item) => item.index === equipped) ??
     items[0];
 
+  const handleSelect = useCallback(
+    (item: FrameItem) => {
+      if (item.unlocked) {
+        setRankSide(viewSide);
+        setRankTierChoice(item.index, viewSide);
+        setPreviewTier(item.index);
+      } else setPreviewTier(item.index);
+    },
+    [viewSide]
+  );
+
   return (
     <section className="fsx">
       <div className="fsx-top">
@@ -394,29 +634,44 @@ export default function FrameSelector({ level }: { level: number }) {
       {previewItem && (
         <div className="fsn-stage" style={{ "--rarity-color": RARITY_FX[previewItem.rarity].css } as CSSProperties}>
           <div className="fsn-stage__stack">
-            {leavingMode && (
+            {stageReady ? (
+              <>
+                {leavingMode && (
+                  <div
+                    key={`leave-${viewSide}-${previewItem.index}-${leavingMode}`}
+                    className="fsn-stage__frame fsn-stage__frame--leave"
+                    aria-hidden="true"
+                  >
+                    <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={leavingMode === "simple"} still className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
+                      <span className="flex h-full w-full items-center justify-center">
+                        <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" eager={false} />
+                      </span>
+                    </RankFrame>
+                  </div>
+                )}
+                <div
+                  key={`${viewSide}-${previewItem.index}-${previewMode}`}
+                  className="fsn-stage__frame"
+                >
+                  <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={previewMode === "simple"} still={false} className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
+                    <span className="flex h-full w-full items-center justify-center">
+                      <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" eager={false} />
+                    </span>
+                  </RankFrame>
+                </div>
+              </>
+            ) : (
+              // Placeholder ringan dulu: dialog langsung terlihat, bingkai WebGL menyusul saat idle.
               <div
-                key={`leave-${viewSide}-${previewItem.index}-${leavingMode}`}
-                className="fsn-stage__frame fsn-stage__frame--leave"
+                key={`placeholder-${viewSide}-${previewItem.index}`}
+                className="fsn-stage__frame fsn-stage__frame--fallback"
                 aria-hidden="true"
               >
-                <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={leavingMode === "simple"} still className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
-                  <span className="flex h-full w-full items-center justify-center">
-                    <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" />
-                  </span>
-                </RankFrame>
+                <span className="fsn-fallback">
+                  <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" eager={false} />
+                </span>
               </div>
             )}
-            <div
-              key={`${viewSide}-${previewItem.index}-${previewMode}`}
-              className="fsn-stage__frame"
-            >
-              <RankFrame level={level} tier={previewItem.index} side={viewSide} variant={variant} compact={previewMode === "simple"} still={false} className="h-full w-full" innerBackground="rgb(var(--fp-card-deep))">
-                <span className="flex h-full w-full items-center justify-center">
-                  <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={150} className="shrink-0" />
-                </span>
-              </RankFrame>
-            </div>
           </div>
           <p className="fsn-stage__name font-mincho">{previewItem.kanji} {previewItem.name}</p>
           <p className="fsn-stage__info">
@@ -426,102 +681,17 @@ export default function FrameSelector({ level }: { level: number }) {
         </div>
       )}
 
-      <div className="fsx-grid">
-            {items.map((item) => {
-              const unlocked = item.unlocked;
-              const active = unlocked && viewSide === side && item.index === equipped;
-              // Jangan animasikan otomatis frame yang sedang dipilih: animasi ledakan
-              // saat status aktif berubah membuat foto berkedip saat ganti tema.
-              const moving = animateAll || hovered === item.index;
-
-              return (
-                <button
-                  key={`${viewSide}-${item.index}`}
-                  type="button"
-                  aria-pressed={active}
-                  aria-label={
-                    unlocked
-                      ? `Pasang aura ${item.name}`
-                      : item.gachaOnly
-                        ? `${item.name} masih terkunci, buka pratinjau; dapatkan lewat Gacha`
-                        : `${item.name} masih terkunci, buka pratinjau; butuh level hadiah ${item.from}`
-                  }
-                  onClick={() => {
-                    if (unlocked) {
-                      setRankSide(viewSide);
-                      setRankTierChoice(item.index, viewSide);
-                      setPreviewTier(item.index);
-                    } else setPreviewTier(item.index);
-                  }}
-                  onMouseEnter={() => {
-                    setHovered(item.index);
-                    if (item.gachaOnly && isGachaFrameNew(viewSide as "dark" | "cute" | "cyber" | "ice", item.index)) {
-                      clearGachaFrameNew(`frame:${viewSide}:${item.index}`);
-                    }
-                  }}
-                  onMouseLeave={() => setHovered((current) => (current === item.index ? null : current))}
-                  data-rarity={item.rarity}
-                  style={
-                    {
-                      "--i": item.index,
-                      "--rarity-color": RARITY_FX[item.rarity].css,
-                    } as CSSProperties
-                  }
-                  className={
-                    "fsx-card" +
-                    (active ? " is-active" : "") +
-                    (unlocked ? "" : " is-locked")
-                  }
-                >
-                  <span aria-hidden="true" className="fsx-card__beam" />
-                  {active && (
-                    <span aria-hidden="true" className="fsx-card__stamp font-mincho">
-                      使
-                    </span>
-                  )}
-                  <span className="fsx-card__stage">
-                    <span aria-hidden="true" className="fsx-card__halo" />
-                    <span
-                      className="fsx-card__preview"
-                      style={{ width: PREVIEW_SIZE, height: PREVIEW_SIZE }}
-                    >
-                      <ProfilePicture photoSrc={photoSrc} photoPositionX={profile.photoPositionX} photoPositionY={profile.photoPositionY} photoZoom={profile.photoZoom} size={PREVIEW_SIZE} className="shrink-0" />
-                      {!unlocked && (
-                        <span className="fsx-card__lock">
-                          <Lock size={18} />
-                        </span>
-                      )}
-                    </span>
-                  </span>
-
-                  <span className="fsx-card__name">
-                    {item.name}
-                    <span className="fsx-card__kanji">{item.kanji}</span>
-                  </span>
-                  <span className="fsx-card__meta">
-                    <span
-                      className="fsx-card__rarity"
-                      style={{ color: RARITY_FX[item.rarity].css }}
-                    >
-                      {RARITY_FX[item.rarity].label}
-                    </span>
-                    <span className="fsx-card__lv">
-                      {unlocked ? "" : <Lock size={9} />}
-                      {item.gachaOnly ? "Gacha" : `Lv ${item.from}`}
-                    </span>
-                    {item.gachaOnly &&
-                      isGachaFrameNew(
-                        viewSide as "dark" | "cute" | "cyber" | "ice",
-                        item.index
-                      ) && <span className="fsx-card__new">BARU</span>}
-                    {active && (
-                      <span className="fsx-card__used">DIPAKAI</span>
-                    )}
-                  </span>
-                </button>
-              );
-            })}
-      </div>
+      <FrameGrid
+        items={items}
+        side={side}
+        viewSide={viewSide}
+        equipped={equipped}
+        photoSrc={photoSrc}
+        photoPositionX={profile.photoPositionX}
+        photoPositionY={profile.photoPositionY}
+        photoZoom={profile.photoZoom}
+        onSelect={handleSelect}
+      />
 
       <p className="fsx-note">
         {viewSide === "light"

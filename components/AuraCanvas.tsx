@@ -1475,13 +1475,28 @@ export default function AuraCanvas({ colors, strength, speed = 1, smoke = 0, emb
     const run = (seconds: number) => {
       if (visible && !canvas.closest(".rf-still, .rf-paused")) draw(seconds);
     };
-    const io = new IntersectionObserver((e) => { visible = e[e.length - 1].isIntersecting; });
+    // Gambar awal & perubahan ukuran dijadwalkan lewat rAF agar tidak memaksa
+    // layout/kompilasi shader secara sinkron saat React baru saja memasang elemen.
+    let raf = 0;
+    const scheduleDraw = () => {
+      if (raf) return;
+      raf = window.requestAnimationFrame(() => {
+        raf = 0;
+        draw(performance.now() / 1000);
+      });
+    };
+    const io = new IntersectionObserver((e) => {
+      visible = e[e.length - 1].isIntersecting;
+      if (visible) scheduleDraw();
+    });
     io.observe(canvas);
-    const ro = new ResizeObserver(() => draw(performance.now() / 1000));
+    const ro = new ResizeObserver(scheduleDraw);
     ro.observe(canvas);
     let unregister: (() => void) | null = null;
     if (!reduced) unregister = registerAuraRunner(run);
+    else scheduleDraw();
     return () => {
+      if (raf) window.cancelAnimationFrame(raf);
       unregister?.();
       io.disconnect();
       ro.disconnect();

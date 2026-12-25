@@ -13,6 +13,8 @@ interface ProfilePictureProps {
   photoPositionX?: number;
   photoPositionY?: number;
   photoZoom?: number;
+  /** false = muat & decode foto belakangan (untuk daftar kartu yang panjang). */
+  eager?: boolean;
 }
 
 // Cache dimensi gambar per src agar remount (mis. saat ganti sisi/tema)
@@ -26,6 +28,7 @@ export default function ProfilePicture({
   photoPositionX = 50,
   photoPositionY = 50,
   photoZoom = 1,
+  eager = true,
 }: ProfilePictureProps) {
   const cached = photoSrc ? imageDimensionCache.get(photoSrc) : undefined;
   const [imageSize, setImageSize] = useState<{
@@ -72,8 +75,8 @@ export default function ProfilePicture({
           width={imageSize.width || size}
           height={imageSize.height || size}
           unoptimized
-          loading="eager"
-          decoding="sync"
+          loading={eager ? "eager" : "lazy"}
+          decoding={eager ? "sync" : "async"}
           draggable={false}
           onLoad={(event) => {
             const width = event.currentTarget.naturalWidth;
@@ -100,7 +103,8 @@ export default function ProfilePicture({
           width={512}
           height={512}
           unoptimized
-          loading="eager"
+          loading={eager ? "eager" : "lazy"}
+          decoding={eager ? "sync" : "async"}
           draggable={false}
           className="h-full w-full select-none object-cover"
         />
