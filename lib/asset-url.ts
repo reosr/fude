@@ -1,6 +1,11 @@
 // Pemetaan aset publik (/audio/..., /images/...) ke Supabase Storage.
 // File di public/ diunggah ke bucket publik "fude-assets" dengan struktur path
 // yang sama, jadi app cukup memanggil assetUrl("/audio/...") di titik konsumsi.
+//
+// Catatan: Supabase Storage menolak object key non-ASCII (InvalidKey), jadi
+// nama file/segmen non-ASCII dipetakan ke nama ASCII deterministik:
+// "__u_" + percent-encoding dengan "%" diganti "_". Skrip upload memakai
+// pemetaan yang sama persis.
 
 const ASSET_BUCKET = "fude-assets";
 
@@ -8,21 +13,27 @@ const SUPABASE_URL = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").replace(/\/+$/
 
 const ASSET_PATH_PATTERN = /^(\/(?:audio|images)\/)([^?#]*)(.*)$/;
 
-// Data lama mencampur path mentah (huruf Jepang) dan path yang sudah
-// percent-encoded. Decode dulu tiap segmen lalu encode ulang supaya keduanya
-// menghasilkan URL yang sama dan tidak terjadi double-encode.
-function encodeAssetPath(pathname: string): string {
+// Karakter yang diterima Storage sebagai object key (selain "/" pemisah path).
+const SAFE_KEY_SEGMENT = /^[A-Za-z0-9_\-.*~!'() ]+$/;
+
+function decodeSegment(segment: string): string {
+  try {
+    return decodeURIComponent(segment);
+  } catch {
+    // Nama file dengan "%" literal: pakai apa adanya.
+    return segment;
+  }
+}
+
+function toKeySegment(decoded: string): string {
+  if (SAFE_KEY_SEGMENT.test(decoded)) return decoded;
+  return "__u_" + encodeURIComponent(decoded).replace(/%/g, "_");
+}
+
+export function assetKeyForPath(pathname: string): string {
   return pathname
     .split("/")
-    .map((segment) => {
-      let decoded = segment;
-      try {
-        decoded = decodeURIComponent(segment);
-      } catch {
-        // Nama file dengan "%" literal: biarkan apa adanya lalu di-encode.
-      }
-      return encodeURIComponent(decoded);
-    })
+    .map((segment) => encodeURIComponent(toKeySegment(decodeSegment(segment))))
     .join("/");
 }
 
@@ -34,6 +45,6 @@ export function assetUrl(src: string | null | undefined): string | undefined {
   const match = ASSET_PATH_PATTERN.exec(src);
   if (!match || !SUPABASE_URL) return src;
   const [, prefix, pathname, suffix] = match;
-  const encoded = encodeAssetPath(prefix.slice(1) + pathname);
-  return `${SUPABASE_URL}/storage/v1/object/public/${ASSET_BUCKET}/${encoded}${suffix}`;
+  const key = assetKeyForPath(prefix.slice(1) + pathname);
+  return `${SUPABASE_URL}/storage/v1/object/public/${ASSET_BUCKET}/${key}${suffix}`;
 }
