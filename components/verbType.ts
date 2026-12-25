@@ -219,6 +219,144 @@ const KANA_VERB_VARIANTS: Record<string, VerbType> = {
   "おります-おります": "Godan",
 };
 
+// Kata yang ejaannya kebetulan sama dengan bentuk turunan kata kerja (mis. 向こう
+// = "seberang", kebetulan sama dengan bentuk volisional 向く). Jangan pernah
+// diberi badge kata kerja.
+const NON_VERB_PAIRS = new Set<string>([
+  "向こう-むこう",
+]);
+
+// Kata kerja yang belum tercakup kamus konjugasi (bentuk ます, gabungan kata
+// kerja, 〜する, dll). Semua entri sudah dicek keberadaannya di data kosakata.
+const EXTRA_VERB_TYPES: Record<string, VerbType> = {
+  "のどが渇きます-のどがかわきます": "Godan",
+  "片づきます-かたづきます": "Godan",
+  "破れます-やぶれます": "Ichidan",
+  "外れます-はずれます": "Ichidan",
+  "まとめます-まとめます": "Ichidan",
+  "そのままにします-そのままにします": "Irregular",
+  "冷やします-ひやします": "Godan",
+  "出席します-しゅっせきします": "Irregular",
+  "リサイクルします-リサイクルします": "Irregular",
+  "組み立てます-くみたてます": "Ichidan",
+  "気がつきます-きがつきます": "Godan",
+  "お茶をたてます-おちゃをたてます": "Ichidan",
+  "入力します-にゅうりょくします": "Irregular",
+  "していらっしゃいます-していらっしゃいます": "Godan",
+  "輸出します-ゆしゅつします": "Irregular",
+  "輸入します-ゆにゅうします": "Irregular",
+  "嘘をつきます-うそをつきます": "Godan",
+  "早退します-そうたいします": "Irregular",
+  "〜てみます-〜てみます": "Ichidan",
+  "出発します-しゅっぱつします": "Irregular",
+  "うまくいきます-うまくいきます": "Godan",
+  "親切にします-しんせつにします": "Irregular",
+  "預かります-あずかります": "Godan",
+  "助かります-たすかります": "Godan",
+  "混ぜます-まぜます": "Ichidan",
+  "てきます-てきます": "Irregular",
+  "～と言います-～といいます": "Godan",
+  "くします-くします": "Irregular",
+  "にします-にします": "Irregular",
+  "調節します-ちょうせつします": "Irregular",
+  "キャンセルします-キャンセルします": "Irregular",
+  "帰って来ます-かえってきます": "Irregular",
+  "がします-がします": "Irregular",
+  "長生きします-ながいきします": "Irregular",
+  "音がします-おとがします": "Irregular",
+  "声がします-こえがします": "Irregular",
+  "味がします-あじがします": "Irregular",
+  "匂いがします-においがします": "Irregular",
+  "知り合います-しりあいます": "Godan",
+  "世話をします-せわをします": "Irregular",
+  "叶います-かないます": "Godan",
+  "住んでいます-すんでいます": "Godan",
+  "気をつける-きをつける": "Ichidan",
+  "眼鏡をかける-めがねをかける": "Ichidan",
+  "連れて行く-つれていく": "Godan",
+  "連れて来る-つれてくる": "Irregular",
+  "年を取る-としをとる": "Godan",
+  "楽しみにしています。-たのしみに しています。": "Irregular",
+  "受け付ける-うけつける": "Ichidan",
+  "届け出る-とどけでる": "Ichidan",
+  "取り消す-とりけす": "Godan",
+  "振り込む-ふりこむ": "Godan",
+  "引き落とす-ひきおとす": "Godan",
+  "取り付ける-とりつける": "Ichidan",
+  "取り外す-とりはずす": "Godan",
+  "耕す-たがやす": "Godan",
+  "植え付ける-うえつける": "Ichidan",
+  "実る-みのる": "Godan",
+  "建て替える-たてかえる": "Ichidan",
+  "まとめる-まとめる": "Ichidan",
+  "乗り過ごす-のりすごす": "Godan",
+  "乗り遅れる-のりおくれる": "Ichidan",
+  "組み立てる-くみたてる": "Ichidan",
+  "煮込む-にこむ": "Godan",
+  "炒める-いためる": "Ichidan",
+  "蒸す-むす": "Godan",
+  "盛り付ける-もりつける": "Ichidan",
+  "学校に通う-がっこうにかよう": "Godan",
+  "映画を見る-えいがをみる": "Ichidan",
+  "服を買う-ふくをかう": "Godan",
+  "友だちに会う-ともだちにあう": "Godan",
+  "温泉に入る-おんせんにはいる": "Godan",
+  "雪を見る-ゆきをみる": "Ichidan",
+  "富士山に登る-ふじさんにのぼる": "Godan",
+  "写真を撮る-しゃしんをとる": "Godan",
+  "景色を見る-けしきをみる": "Ichidan",
+  "家で休む-いえでやすむ": "Godan",
+  "近づく-ちかづく": "Godan",
+  "道に迷う-みちにまよう": "Godan",
+  "食べてみる-たべてみる": "Ichidan",
+  "取り出す-とりだす": "Godan",
+  "混ぜる-まぜる": "Ichidan",
+  "くじく-くじく": "Godan",
+  "ぶつける-ぶつける": "Ichidan",
+  "巻く-まく": "Godan",
+  "呼び出す-よびだす": "Godan",
+  "はさむ-はさむ": "Godan",
+  "かぶせる-かぶせる": "Ichidan",
+  "油を差す-あぶらをさす": "Godan",
+  "聞き取る-ききとる": "Godan",
+  "上手になる-じょうずになる": "Godan",
+  "うまくいく-うまくいく": "Godan",
+  "広げる-ひろげる": "Ichidan",
+  "知り合う-しりあう": "Godan",
+  "世話になる-せわになる": "Godan",
+  "ことになる-ことになる": "Godan",
+  "仲良くなる-なかよくなる": "Godan",
+  "話しかける-はなしかける": "Ichidan",
+  "活かす-いかす": "Godan",
+  "見分ける-みわける": "Ichidan",
+  "問い合わせる-といあわせる": "Ichidan",
+  "迷う-まよう": "Godan",
+  "痛がる-いたがる": "Godan",
+  "放っておく-ほうっておく": "Godan",
+  "訪れる-おとずれる": "Ichidan",
+  "預かる-あずかる": "Godan",
+  "待たされる-またされる": "Godan",
+  "整える-ととのえる": "Ichidan",
+  "原作を読む-げんさくをよむ": "Godan",
+  "詰まる-つまる": "Godan",
+  "丸める-まるめる": "Ichidan",
+  "固める-かためる": "Ichidan",
+  "つぶす-つぶす": "Godan",
+  "行きたい-いきたい": "Godan",
+  "食べられない-たべられない": "Ichidan",
+  "見に行く-みにいく": "Godan",
+  "食べに行く-たべにいく": "Godan",
+  "水族館に行く-すいぞくかんにいく": "Godan",
+  "コンサートに行く-コンサートにいく": "Godan",
+  "新幹線に乗る-しんかんせんにのる": "Godan",
+  "京都へ行く-きょうとへいく": "Godan",
+  "船に乗る-ふねにのる": "Godan",
+  "お菓子を食べる-おかしをたべる": "Ichidan",
+  "教わる-おそわる": "Godan",
+  "通い始める-かよいはじめる": "Ichidan",
+  "頼りになる-たよりになる": "Godan",
+};
+
 // Bikin peta pencarian tipe verb.
 // Kunci yang didaftarkan per kata kerja:
 //  - "kanji-kana" pasangan bentuk kamus dan turunannya (teks Minna memakai bentuk masu)
@@ -265,6 +403,10 @@ export function buildVerbTypeMap(data: VerbEntry[]): Map<string, string> {
     add(`variant:${pair}`, type);
   });
 
+  Object.entries(EXTRA_VERB_TYPES).forEach(([pair, type]) => {
+    add(`variant:${pair}`, type);
+  });
+
   return map;
 }
 
@@ -275,15 +417,30 @@ export function getVerbType(
   kana: string,
   _romaji?: string
 ): string | undefined {
-  const variant = map.get(`variant:${kanji}-${kana}`);
+  const pair = `${kanji}-${kana}`;
+
+  // Pengecualian eksplisit selalu menang atas semua pencocokan.
+  if (NON_VERB_PAIRS.has(pair)) return undefined;
+
+  const variant = map.get(`variant:${pair}`);
   if (variant) return variant;
 
   // Kosakata tanpa kanji (mis. あれ, あります): hanya cocokkan bentuk kamus/masu
   // yang memang tidak ambigu, bukan sembarang bentuk turunan.
-  if (kanji === kana) return map.get(`kanaverb:${kana}`);
+  // Pengecualian: kata kerja 〜する yang ditulis tanpa kanji (mis. ねぼうする).
+  if (kanji === kana) {
+    const kanaVerb = map.get(`kanaverb:${kana}`);
+    if (kanaVerb) return kanaVerb;
+    if (kana.endsWith("する")) return "Irregular";
+    return undefined;
+  }
 
-  const exact = map.get(`${kanji}-${kana}`);
+  const exact = map.get(pair);
   if (exact) return exact;
+
+  // Semua 〜する adalah kata kerja golongan III (tidak beraturan), termasuk yang
+  // belum ada di kamus konjugasi.
+  if (kana.endsWith("する")) return "Irregular";
 
   // Kanji varian dengan bacaan bentuk masu (mis. 診ます untuk 見る, 片づけます).
   if (kana.endsWith("ます")) return map.get(`kanaverb:${kana}`);
