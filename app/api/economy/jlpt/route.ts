@@ -145,7 +145,7 @@ export async function POST(request: Request) {
         explanations: {} as Record<string, string>,
         correctOrders: {} as Record<string, number[]>,
         transcripts:
-          level === "N3" && section === "listening"
+          ["N3", "N4", "N5"].includes(level) && section === "listening"
             ? buildListeningTranscripts(questions)
             : undefined,
       };

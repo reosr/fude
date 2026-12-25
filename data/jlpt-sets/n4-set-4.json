@@ -1045,46 +1045,41 @@
     ],
     "listening": [
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q01.mp3",
+        "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、このあとまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "授業のあと、駅の近くで昼ごはんを食べませんか。"
+            "jp": "会議の資料、印刷しておきましたよ。"
           },
           {
             "speaker": "Pria",
-            "jp": "いいですね。でも、先に先生にレポートを出さなければならないんです。"
+            "jp": "ありがとうございます。じゃあ、それを会議室に運びます。"
           },
           {
             "speaker": "Wanita",
-            "jp": "レポートはもうできたんですか。"
+            "jp": "すみません、その前に部長に確認してもらってください。中身に間違いがないか見てもらう必要があります。"
           },
           {
             "speaker": "Pria",
-            "jp": "はい、昨日書き終わりました。今朝印刷しました。先生は今日の授業のあと、研究室にいるそうです。"
+            "jp": "分かりました。部長は今どこにいますか。"
           },
           {
             "speaker": "Wanita",
-            "jp": "そうですか。じゃあ、出し終わったら連絡してください。駅の前で待っています。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "分かりました。"
+            "jp": "さっき自分の部屋に戻りましたよ。"
           }
         ],
-        "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>授業<rt>じゅぎょう</rt></ruby>のあと、まずどこへ<ruby>行<rt>い</rt></ruby>きますか。",
         "options": [
-          "<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>店<rt>みせ</rt></ruby>",
-          "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>事務室<rt>じむしつ</rt></ruby>",
-          "<ruby>図書館<rt>としょかん</rt></ruby>",
-          "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>研究室<rt>けんきゅうしつ</rt></ruby>"
+          "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>してもらいます。",
+          "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>印刷<rt>いんさつ</rt></ruby>します。",
+          "<ruby>会議室<rt>かいぎしつ</rt></ruby>に<ruby>資料<rt>しりょう</rt></ruby>を<ruby>運びます<rt>はこびます</rt></ruby>。",
+          "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>をします。"
         ],
-        "answer": 3,
-        "explanation": "Pria ingin makan siang bersama temannya, tetapi ia harus menyerahkan laporan kepada dosen terlebih dahulu. Dosen berada di ruang kerjanya setelah kelas, jadi ia akan pergi ke sana sebelum makan siang.",
+        "answer": 0,
+        "explanation": "Wanita meminta pria meminta konfirmasi kepada manajer sebelum membawa materi ke ruang rapat. Jadi tindakan pertama pria adalah meminta manajer memeriksa materi tersebut.",
         "itemType": "task-based-comprehension",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "spokenQuestion": "男の人は、授業のあと、まずどこへ行きますか。",
+        "spokenQuestion": "男の人は、このあとまず何をしますか。",
         "audioScript": [
           {
             "speaker": "narrator",
@@ -1093,42 +1088,185 @@
           },
           {
             "speaker": "narrator",
-            "jp": "大学で、男の学生と女の学生が話しています。男の学生は、授業のあと、まずどこへ行きますか。",
+            "jp": "会社で、女の人と男の人が会議の準備について話しています。男の人は、このあとまず何をしますか。",
             "pauseAfterMs": 850
           },
           {
             "speaker": "female",
-            "jp": "授業のあと、駅の近くで昼ごはんを食べませんか。",
+            "jp": "会議の資料、印刷しておきましたよ。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "いいですね。でも、先に先生にレポートを出さなければならないんです。",
+            "jp": "ありがとうございます。じゃあ、それを会議室に運びます。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "レポートはもうできたんですか。",
+            "jp": "すみません、その前に部長に確認してもらってください。中身に間違いがないか見てもらう必要があります。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "はい、昨日書き終わりました。",
-            "pauseAfterMs": 350
-          },
-          {
-            "speaker": "male",
-            "jp": "今朝印刷しました。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "先生は今日の授業のあと、研究室にいるそうです。",
+            "jp": "分かりました。部長は今どこにいますか。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "そうですか。じゃあ、出し終わったら連絡してください。駅の前で待っています。",
+            "jp": "さっき自分の部屋に戻りましたよ。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "narrator",
+            "jp": "男の人は、このあとまず何をしますか。",
+            "pauseAfterMs": 1200
+          }
+        ]
+      },
+      {
+        "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>何色<rt>なにいろ</rt></ruby>のシャツを買いますか。",
+        "dialogue": [
+          {
+            "speaker": "Wanita",
+            "jp": "すみません、このシャツの白いのはありますか。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "申し訳ありません、白は売り切れました。青と黒はございます。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "そうですか。青はちょっと…。じゃあ、黒をください。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "ありがとうございます。サイズはMでよろしいですか。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "はい、Mでお願いします。"
+          }
+        ],
+        "options": [
+          "<ruby>白<rt>しろ</rt></ruby>",
+          "<ruby>黒<rt>くろ</rt></ruby>",
+          "<ruby>青<rt>あお</rt></ruby>",
+          "<ruby>茶色<rt>ちゃいろ</rt></ruby>"
+        ],
+        "answer": 1,
+        "explanation": "Kemeja putih sudah habis, dan wanita tidak terlalu suka warna biru. Ia akhirnya memilih kemeja hitam ukuran M.",
+        "itemType": "task-based-comprehension",
+        "listeningPart": 1,
+        "responseMode": "printed-options",
+        "spokenQuestion": "女の人は、何色のシャツを買いますか。",
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "店で、女の人が店員と話しています。女の人は、何色のシャツを買いますか。",
+            "pauseAfterMs": 850
+          },
+          {
+            "speaker": "female",
+            "jp": "すみません、このシャツの白いのはありますか。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "申し訳ありません、白は売り切れました。青と黒はございます。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "そうですか。青はちょっと…。じゃあ、黒をください。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "ありがとうございます。サイズはMでよろしいですか。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "はい、Mでお願いします。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "narrator",
+            "jp": "女の人は、何色のシャツを買いますか。",
+            "pauseAfterMs": 1200
+          }
+        ]
+      },
+      {
+        "question": "<ruby>女の学生<rt>おんなのがくせい</rt></ruby>は、これからどこへ<ruby>行きます<rt>いきます</rt></ruby>か。",
+        "dialogue": [
+          {
+            "speaker": "Pria",
+            "jp": "明日の試験、緊張しますね。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "そうですね。あ、私は図書館へノートを返しに行かなければなりません。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "そのあと、一緒に食堂で昼ごはんを食べませんか。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "いいですね。じゃあ、図書館の前で待っていてください。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "分かりました。"
+          }
+        ],
+        "options": [
+          "<ruby>食堂<rt>しょくどう</rt></ruby>",
+          "<ruby>教室<rt>きょうしつ</rt></ruby>",
+          "<ruby>図書館<rt>としょかん</rt></ruby>",
+          "<ruby>体育館<rt>たいいくかん</rt></ruby>"
+        ],
+        "answer": 2,
+        "explanation": "Wanita harus pergi ke perpustakaan dulu untuk mengembalikan buku catatan. Setelah itu baru ia bertemu temannya di depan perpustakaan untuk makan siang bersama.",
+        "itemType": "task-based-comprehension",
+        "listeningPart": 1,
+        "responseMode": "printed-options",
+        "spokenQuestion": "女の学生は、これからどこへ行きますか。",
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "学校で、男の学生と女の学生が話しています。女の学生は、これからどこへ行きますか。",
+            "pauseAfterMs": 850
+          },
+          {
+            "speaker": "male",
+            "jp": "明日の試験、緊張しますね。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "そうですね。あ、私は図書館へノートを返しに行かなければなりません。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "そのあと、一緒に食堂で昼ごはんを食べませんか。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "いいですね。じゃあ、図書館の前で待っていてください。",
             "pauseAfterMs": 560
           },
           {
@@ -1138,645 +1276,451 @@
           },
           {
             "speaker": "narrator",
-            "jp": "男の学生は、授業のあと、まずどこへ行きますか。",
+            "jp": "女の学生は、これからどこへ行きますか。",
             "pauseAfterMs": 1200
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q02.mp3",
+        "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>何時<rt>なんじ</rt></ruby>に<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>出ます<rt>でます</rt></ruby>か。",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "旅行の荷物はもう決めた？"
+            "jp": "今日の会議は五時に終わりましたね。お疲れさまでした。"
           },
           {
             "speaker": "Pria",
-            "jp": "タオルも持って行ったほうがいいかな。"
+            "jp": "ありがとうございました。これから取引先にメールを送ります。"
           },
           {
             "speaker": "Wanita",
-            "jp": "旅館にあるから、持って行かなくてもいいよ。歯ブラシも用意してくれるって。"
+            "jp": "何時までに送りますか。"
           },
           {
             "speaker": "Pria",
-            "jp": "そうか。じゃあ、着替えだけでいいね。"
+            "jp": "六時までに送ってから帰ります。"
           },
           {
             "speaker": "Wanita",
-            "jp": "日曜日は雨が降るみたいだから、傘もあったほうがいいよ。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "それなら、小さい折りたたみ傘を持って行くよ。"
+            "jp": "そうですか。じゃあ、また明日。"
           }
         ],
-        "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>何<rt>なに</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>くことにしましたか。",
         "options": [
-          "<ruby>着替<rt>きが</rt></ruby>えと<ruby>傘<rt>かさ</rt></ruby>",
-          "タオルと<ruby>上着<rt>うわぎ</rt></ruby>",
-          "<ruby>歯<rt>は</rt></ruby>ブラシと<ruby>傘<rt>かさ</rt></ruby>",
-          "<ruby>着替<rt>きが</rt></ruby>えとタオル"
+          "<ruby>五時<rt>ごじ</rt></ruby>",
+          "<ruby>五時半<rt>ごじはん</rt></ruby>",
+          "<ruby>七時<rt>しちじ</rt></ruby>",
+          "<ruby>六時<rt>ろくじ</rt></ruby>"
         ],
-        "answer": 0,
-        "explanation": "Penginapan menyediakan handuk dan sikat gigi. Pria memutuskan membawa pakaian ganti serta payung lipat kecil karena ada kemungkinan hujan pada hari Minggu.",
+        "answer": 3,
+        "explanation": "Rapat selesai pukul lima, tetapi pria masih harus mengirim surel kepada rekan bisnis. Ia berencana mengirimnya sebelum pukul enam, lalu baru pulang.",
         "itemType": "task-based-comprehension",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "spokenQuestion": "男の人は、旅行に何を持って行くことにしましたか。",
+        "spokenQuestion": "男の人は、何時に会社を出ますか。",
         "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "旅行に行く男の人と女の人が、持って行く物について話しています。男の人は、旅行に何を持って行くことにしましたか。",
+            "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "会社で、男の人と女の人が話しています。男の人は、何時に会社を出ますか。",
             "pauseAfterMs": 850
           },
           {
             "speaker": "female",
-            "jp": "旅行の荷物はもう決めた？",
+            "jp": "今日の会議は五時に終わりましたね。お疲れさまでした。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "タオルも持って行ったほうがいいかな。",
+            "jp": "ありがとうございました。これから取引先にメールを送ります。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "旅館にあるから、持って行かなくてもいいよ。歯ブラシも用意してくれるって。",
+            "jp": "何時までに送りますか。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "そうか。じゃあ、着替えだけでいいね。",
+            "jp": "六時までに送ってから帰ります。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "日曜日は雨が降るみたいだから、傘もあったほうがいいよ。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "それなら、小さい折りたたみ傘を持って行くよ。",
+            "jp": "そうですか。じゃあ、また明日。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "narrator",
-            "jp": "男の人は、旅行に何を持って行くことにしましたか。",
+            "jp": "男の人は、何時に会社を出ますか。",
             "pauseAfterMs": 1200
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q03.mp3",
+        "question": "<ruby>二人<rt>ふたり</rt></ruby>は、<ruby>何を<rt>なにを</rt></ruby>買いに行きますか。",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "バスで行こうと思っていたんですが、なかなか来ませんね。"
+            "jp": "今夜の夕食、何にしようか。"
           },
           {
             "speaker": "Pria",
-            "jp": "今日は道路工事をしているので、バスが遅れているそうですよ。"
+            "jp": "肉と野菜を買って、カレーを作ろうか。"
           },
           {
             "speaker": "Wanita",
-            "jp": "タクシーを呼びましょうか。"
+            "jp": "カレーのルーがなかったね。"
           },
           {
             "speaker": "Pria",
-            "jp": "駅までなら歩いて十分ぐらいですよ。雨もやみましたし。"
+            "jp": "そうだった。じゃあ、肉と野菜とルーを買いに行こう。"
           },
           {
             "speaker": "Wanita",
-            "jp": "それなら歩きましょう。急いでいませんから。"
+            "jp": "野菜は家にあるよ。肉とルーだけ買えばいいね。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "うん、そうしよう。"
           }
         ],
-        "question": "<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>までどうやって<ruby>行<rt>い</rt></ruby>くことにしましたか。",
         "options": [
-          "<ruby>バス<rt>ばす</rt></ruby>で",
-          "<ruby>電車<rt>でんしゃ</rt></ruby>で",
-          "<ruby>歩<rt>ある</rt></ruby>いて",
-          "<ruby>タクシー<rt>たくしー</rt></ruby>で"
-        ],
-        "answer": 2,
-        "explanation": "Bus terlambat karena ada pekerjaan jalan. Pria mengatakan stasiun dapat dicapai dengan berjalan kaki sekitar sepuluh menit, sehingga wanita memilih berjalan.",
-        "itemType": "task-based-comprehension",
-        "listeningPart": 1,
-        "responseMode": "printed-options",
-        "spokenQuestion": "女の人は、駅までどうやって行くことにしましたか。",
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "駅へ向かっている女の人と男の人が話しています。女の人は、駅までどうやって行くことにしましたか。",
-            "pauseAfterMs": 850
-          },
-          {
-            "speaker": "female",
-            "jp": "バスで行こうと思っていたんですが、なかなか来ませんね。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "今日は道路工事をしているので、バスが遅れているそうですよ。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "タクシーを呼びましょうか。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "駅までなら歩いて十分ぐらいですよ。雨もやみましたし。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "それなら歩きましょう。急いでいませんから。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "narrator",
-            "jp": "女の人は、駅までどうやって行くことにしましたか。",
-            "pauseAfterMs": 1200
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q04.mp3",
-        "dialogue": [
-          {
-            "speaker": "Wanita",
-            "jp": "会議の資料は、もう印刷しても大丈夫ですか。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "まだです。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "売上の数字が先月のままなので、新しい数字に直さなければなりません。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "数字を直したら、部長にも見てもらいますか。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "はい。メールで送って、確認してもらいます。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "では、返事が来てから印刷しましょう。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "分かりました。まず数字を直します。"
-          }
-        ],
-        "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にまず<ruby>何<rt>なに</rt></ruby>をしなければなりませんか。",
-        "options": [
-          "<ruby>会議室<rt>かいぎしつ</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>します。",
-          "<ruby>売上<rt>うりあげ</rt></ruby>の<ruby>数字<rt>すうじ</rt></ruby>を<ruby>直<rt>なお</rt></ruby>します。",
-          "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>します。",
-          "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>印刷<rt>いんさつ</rt></ruby>します。"
+          "<ruby>肉<rt>にく</rt></ruby>と<ruby>野菜<rt>やさい</rt></ruby>",
+          "<ruby>肉<rt>にく</rt></ruby>とカレーのルー",
+          "<ruby>野菜<rt>やさい</rt></ruby>とカレーのルー",
+          "<ruby>肉<rt>にく</rt></ruby>と<ruby>野菜<rt>やさい</rt></ruby>とルー"
         ],
         "answer": 1,
-        "explanation": "Angka penjualan dalam dokumen masih menggunakan data bulan lalu. Pria harus memperbaruinya terlebih dahulu, lalu meminta kepala bagian memeriksa dokumen sebelum dicetak.",
+        "explanation": "Sayuran masih ada di rumah, tetapi kari roux sudah habis. Jadi mereka hanya perlu membeli daging dan kari roux.",
         "itemType": "task-based-comprehension",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "spokenQuestion": "男の人は、会議の前にまず何をしなければなりませんか。",
+        "spokenQuestion": "二人は、何を買いに行きますか。",
         "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "会社で、男の人と女の人が会議の資料について話しています。男の人は、会議の前にまず何をしなければなりませんか。",
+            "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "家で、女の人と男の人が今夜の夕食について話しています。二人は、何を買いに行きますか。",
             "pauseAfterMs": 850
           },
           {
             "speaker": "female",
-            "jp": "会議の資料は、もう印刷しても大丈夫ですか。",
+            "jp": "今夜の夕食、何にしようか。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "まだです。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "売上の数字が先月のままなので、新しい数字に直さなければなりません。",
+            "jp": "肉と野菜を買って、カレーを作ろうか。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "数字を直したら、部長にも見てもらいますか。",
+            "jp": "カレーのルーがなかったね。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "はい。メールで送って、確認してもらいます。",
+            "jp": "そうだった。じゃあ、肉と野菜とルーを買いに行こう。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "では、返事が来てから印刷しましょう。",
+            "jp": "野菜は家にあるよ。肉とルーだけ買えばいいね。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "分かりました。まず数字を直します。",
+            "jp": "うん、そうしよう。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "narrator",
-            "jp": "男の人は、会議の前にまず何をしなければなりませんか。",
+            "jp": "二人は、何を買いに行きますか。",
             "pauseAfterMs": 1200
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q05.mp3",
+        "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、これからまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "今週末、新しい美術館へ行きませんか。"
+            "jp": "新幹線のホームはどこですか。"
           },
           {
             "speaker": "Pria",
-            "jp": "いいですね。土曜日はどうですか。"
+            "jp": "東口の階段を上って、右です。"
           },
           {
             "speaker": "Wanita",
-            "jp": "土曜日は午前中、日本語の授業があるんです。午後なら大丈夫です。"
+            "jp": "ありがとうございます。あ、お土産を買いたいんですけど、どこで買えますか。"
           },
           {
             "speaker": "Pria",
-            "jp": "でも、土曜日はアルバイトがあるんです。日曜日の午前中は歯医者に行く予定です。"
+            "jp": "ホームの前の店で買えますよ。電車は八時二十分ですから、まだ大丈夫です。"
           },
           {
             "speaker": "Wanita",
-            "jp": "じゃあ、日曜日の午後にしましょう。美術館は五時まで開いていますよ。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "いいですね。二時半に入口で会いましょう。"
+            "jp": "じゃあ、急いで買ってきます。"
           }
         ],
-        "question": "<ruby>二人<rt>ふたり</rt></ruby>は、いつ<ruby>美術館<rt>びじゅつかん</rt></ruby>で<ruby>会<rt>あ</rt></ruby>うことにしましたか。",
         "options": [
-          "<ruby>日曜日<rt>にちようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>",
-          "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>",
-          "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>",
-          "<ruby>日曜日<rt>にちようび</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>"
+          "お<ruby>土産<rt>みやげ</rt></ruby>を<ruby>買います<rt>かいます</rt></ruby>。",
+          "<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗ります<rt>のります</rt></ruby>。",
+          "<ruby>改札<rt>かいさつ</rt></ruby>を<ruby>出ます<rt>でます</rt></ruby>。",
+          "<ruby>男の人<rt>おとこのひと</rt></ruby>と<ruby>食事<rt>しょくじ</rt></ruby>します。"
         ],
         "answer": 0,
-        "explanation": "Sabtu wanita ada kelas dan pria bekerja paruh waktu. Minggu pagi pria memiliki janji dokter gigi, jadi mereka sepakat bertemu Minggu sore pukul 14.30.",
+        "explanation": "Sebelum naik kereta pukul 8.20, wanita ingin membeli oleh-oleh di toko depan peron. Jadi hal pertama yang ia lakukan adalah membeli oleh-oleh.",
         "itemType": "task-based-comprehension",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "spokenQuestion": "二人は、いつ美術館で会うことにしましたか。",
+        "spokenQuestion": "女の人は、これからまず何をしますか。",
         "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "男の人と女の人が、美術館へ行く日を相談しています。二人は、いつ美術館で会うことにしましたか。",
+            "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "駅で、女の人と男の人が話しています。女の人は、これからまず何をしますか。",
             "pauseAfterMs": 850
           },
           {
             "speaker": "female",
-            "jp": "今週末、新しい美術館へ行きませんか。",
+            "jp": "新幹線のホームはどこですか。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "いいですね。土曜日はどうですか。",
+            "jp": "東口の階段を上って、右です。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "土曜日は午前中、日本語の授業があるんです。午後なら大丈夫です。",
+            "jp": "ありがとうございます。あ、お土産を買いたいんですけど、どこで買えますか。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "でも、土曜日はアルバイトがあるんです。日曜日の午前中は歯医者に行く予定です。",
+            "jp": "ホームの前の店で買えますよ。電車は八時二十分ですから、まだ大丈夫です。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "じゃあ、日曜日の午後にしましょう。美術館は五時まで開いていますよ。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "いいですね。二時半にいりぐちで会いましょう。",
+            "jp": "じゃあ、急いで買ってきます。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "narrator",
-            "jp": "二人は、いつ美術館で会うことにしましたか。",
+            "jp": "女の人は、これからまず何をしますか。",
             "pauseAfterMs": 1200
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q06.mp3",
+        "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、いつまた<ruby>病院<rt>びょういん</rt></ruby>に<ruby>来ます<rt>きます</rt></ruby>か。",
         "dialogue": [
           {
             "speaker": "Pria",
-            "jp": "かばんが見つからないんです。駅に着いたときには持っていたと思うんですが。"
+            "jp": "今日の検査の結果は、来週の水曜日までに分かります。"
           },
           {
             "speaker": "Wanita",
-            "jp": "電車の中に忘れたんじゃありませんか。駅員さんに聞いてみましたか。"
+            "jp": "分かりました。結果を聞くために、またここへ来なければなりませんか。"
           },
           {
             "speaker": "Pria",
-            "jp": "はい。駅員さんによると、ホームで見つかったそうです。落とし物センターに届いていると教えてくれました。"
+            "jp": "いいえ、電話でお知らせします。ただ、薬が一週間分ありますから、来週の金曜日に来てください。"
           },
           {
             "speaker": "Wanita",
-            "jp": "それならよかったですね。改札の近くにありますよ。"
+            "jp": "金曜日ですね。何時ごろ来ればいいですか。"
           },
           {
             "speaker": "Pria",
-            "jp": "ありがとうございます。すぐ取りに行ってきます。"
+            "jp": "午前中に来てください。"
           }
         ],
-        "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、このあとどこへ<ruby>行<rt>い</rt></ruby>きますか。",
         "options": [
-          "<ruby>交番<rt>こうばん</rt></ruby>",
-          "<ruby>駅<rt>えき</rt></ruby>のバス<ruby>乗<rt>の</rt></ruby>り<ruby>場<rt>ば</rt></ruby>",
-          "<ruby>駅<rt>えき</rt></ruby>の<ruby>落<rt>お</rt></ruby>とし<ruby>物<rt>もの</rt></ruby>センター",
-          "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>受付<rt>うけつけ</rt></ruby>"
+          "<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>水曜日<rt>すいようび</rt></ruby>",
+          "<ruby>今日<rt>きょう</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>",
+          "<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>金曜日<rt>きんようび</rt></ruby>",
+          "<ruby>明日<rt>あした</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>"
         ],
         "answer": 2,
-        "explanation": "Tas pria ditemukan di peron dan sudah diserahkan ke pusat barang hilang di stasiun. Karena itu, ia akan pergi ke sana untuk mengambilnya.",
+        "explanation": "Hasil pemeriksaan akan diberitahukan lewat telepon, jadi wanita tidak perlu datang untuk itu. Namun obatnya cukup untuk sepekan, sehingga ia diminta datang lagi Jumat depan pagi.",
         "itemType": "task-based-comprehension",
         "listeningPart": 1,
         "responseMode": "printed-options",
-        "spokenQuestion": "男の人は、このあとどこへ行きますか。",
+        "spokenQuestion": "女の人は、いつまた病院に来ますか。",
         "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "駅で、男の人と女の人が話しています。男の人は、このあとどこへ行きますか。",
+            "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "病院で、女の人と男の人が話しています。女の人は、いつまた病院に来ますか。",
             "pauseAfterMs": 850
           },
           {
             "speaker": "male",
-            "jp": "かばんが見つからないんです。駅に着いたときには持っていたと思うんですが。",
+            "jp": "今日の検査の結果は、来週の水曜日までに分かります。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "電車の中に忘れたんじゃありませんか。駅員さんに聞いてみましたか。",
+            "jp": "分かりました。結果を聞くために、またここへ来なければなりませんか。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "はい。駅員さんによると、ホームで見つかったそうです。",
-            "pauseAfterMs": 450
-          },
-          {
-            "speaker": "male",
-            "jp": "落とし物センターに届いていると教えてくれました。",
+            "jp": "いいえ、電話でお知らせします。ただ、薬が一週間分ありますから、来週の金曜日に来てください。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "それならよかったですね。改札の近くにありますよ。",
+            "jp": "金曜日ですね。何時ごろ来ればいいですか。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "ありがとうございます。すぐ取りに行ってきます。",
+            "jp": "午前中に来てください。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "narrator",
-            "jp": "男の人は、このあとどこへ行きますか。",
+            "jp": "女の人は、いつまた病院に来ますか。",
             "pauseAfterMs": 1200
           }
         ]
       },
       {
-        "itemType": "task-based-comprehension",
-        "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>資料<rt>しりょう</rt></ruby>を<ruby>印刷<rt>いんさつ</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に<ruby>何<rt>なに</rt></ruby>をしますか。",
+        "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>誰<rt>だれ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>しますか。",
         "dialogue": [
           {
-            "speaker": "Wanita",
-            "jp": "交流会の資料は、もう印刷できますか。"
-          },
-          {
             "speaker": "Pria",
-            "jp": "内容は部長に見てもらいました。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "ただ、参加する人の名前が一人足りないんです。"
+            "jp": "さっき、取引先の山田さんから電話がありましたよ。"
           },
           {
             "speaker": "Wanita",
-            "jp": "ほかのところは大丈夫ですか。"
+            "jp": "そうですか。何の用事でしたか。"
           },
           {
             "speaker": "Pria",
-            "jp": "はい。日時も確認しました。あとは名前だけです。"
+            "jp": "来週の打ち合わせの時間を変えたいそうです。"
           },
           {
             "speaker": "Wanita",
-            "jp": "では、参加者のリストを直してから印刷してください。"
+            "jp": "分かりました。じゃあ、こちらから電話します。山田さんの電話番号を教えてください。"
           },
           {
             "speaker": "Pria",
-            "jp": "分かりました。名前を入れて、印刷します。"
+            "jp": "はい、これです。"
           }
         ],
         "options": [
-          "<ruby>参加者<rt>さんかしゃ</rt></ruby>のリストを<ruby>直<rt>なお</rt></ruby>します。",
-          "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>内容<rt>ないよう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してもらいます。",
-          "<ruby>会議室<rt>かいぎしつ</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>します。",
-          "<ruby>資料<rt>しりょう</rt></ruby>をメールで<ruby>送<rt>おく</rt></ruby>ります。"
-        ],
-        "answer": 0,
-        "explanation": "Isi dan tanggal materi sudah diperiksa, tetapi ada satu nama peserta yang belum dimasukkan. Daftar peserta harus diperbaiki sebelum dokumen dicetak.",
-        "spokenQuestion": "男の人は、資料を印刷する前に何をしますか。",
-        "listeningPart": 1,
-        "responseMode": "printed-options",
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "会社で、男の人と女の人が会議の資料について話しています。男の人は、資料を印刷する前に何をしますか。",
-            "pauseAfterMs": 850
-          },
-          {
-            "speaker": "female",
-            "jp": "交流会の資料は、もう印刷できますか。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "内容は部長に見てもらいました。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "ただ、参加する人の名前が一人足りないんです。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "ほかのところは大丈夫ですか。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "はい。日時も確認しました。あとは名前だけです。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "では、参加者のリストを直してから印刷してください。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "分かりました。名前を入れて、印刷します。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "narrator",
-            "jp": "男の人は、資料を印刷する前に何をしますか。",
-            "pauseAfterMs": 1200
-          }
-        ],
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q07.mp3"
-      },
-      {
-        "itemType": "task-based-comprehension",
-        "question": "<ruby>二人<rt>ふたり</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたあと、まず<ruby>何<rt>なに</rt></ruby>をすることにしましたか。",
-        "dialogue": [
-          {
-            "speaker": "Wanita",
-            "jp": "駅に着いたら、先にホテルへ行きたいな。荷物が重いから。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "でも、チェックインは三時からだよ。僕たちは十一時半に着く予定だけど。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "部屋に入れなくても、荷物だけ預かってもらえるかな。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "フロントに聞いてみよう。昼ごはんの予約は十二時だから、先に行っても大丈夫だと思うよ。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "そうだね。じゃあ、駅に着いたらまずホテルへ行こう。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "うん。荷物を預けてから店へ行こう。"
-          }
-        ],
-        "options": [
-          "<ruby>切符<rt>きっぷ</rt></ruby>を<ruby>買<rt>か</rt></ruby>います。",
-          "<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べます。",
-          "<ruby>ホテル<rt>ほてる</rt></ruby>に<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>預<rt>あず</rt></ruby>けます。",
-          "<ruby>ホテル<rt>ほてる</rt></ruby>にチェックインします。"
-        ],
-        "answer": 2,
-        "explanation": "Waktu check-in masih lama, tetapi mereka akan meminta hotel menitipkan koper lebih awal. Jadi, setelah tiba di stasiun, mereka pergi ke hotel untuk menitipkan barang sebelum makan siang.",
-        "spokenQuestion": "二人は、駅に着いたあと、まず何をすることにしましたか。",
-        "listeningPart": 1,
-        "responseMode": "printed-options",
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "旅行に出かける男の人と女の人が、駅に着いたあとの予定を話しています。二人は、駅に着いたあと、まず何をすることにしましたか。",
-            "pauseAfterMs": 850
-          },
-          {
-            "speaker": "female",
-            "jp": "駅に着いたら、先にホテルへ行きたいな。荷物が重いから。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "でも、チェックインは三時からだよ。僕たちは十一時半に着く予定だけど。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "部屋に入れなくても、荷物だけ預かってもらえるかな。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "フロントに聞いてみよう。昼ごはんの予約は十二時だから、先に行っても大丈夫だと思うよ。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "そうだね。じゃあ、駅に着いたらまずホテルへ行こう。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "うん。荷物を預けてから店へ行こう。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "narrator",
-            "jp": "二人は、駅に着いたあと、まず何をすることにしましたか。",
-            "pauseAfterMs": 1200
-          }
-        ],
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q08.mp3"
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q09.mp3",
-        "dialogue": [
-          {
-            "speaker": "Wanita",
-            "jp": "明日の発表の資料、できましたか。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "写真は入れました。でも、最後のページの説明がまだなんです。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "そこを書いたら、三時までに私に送ってください。内容を確認します。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "印刷は今日中にしたほうがいいですか。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "いいえ、確認してからにしましょう。まず送ってください。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "分かりました。説明を書いてから送ります。"
-          }
-        ],
-        "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>資料<rt>しりょう</rt></ruby>を<ruby>送<rt>おく</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>何<rt>なに</rt></ruby>をしますか。",
-        "options": [
-          "<ruby>発表<rt>はっぴょう</rt></ruby>の<ruby>練習<rt>れんしゅう</rt></ruby>をします。",
-          "<ruby>最後<rt>さいご</rt></ruby>のページの<ruby>説明<rt>せつめい</rt></ruby>を<ruby>書<rt>か</rt></ruby>きます。",
-          "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>入<rt>い</rt></ruby>れます。",
-          "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>印刷<rt>いんさつ</rt></ruby>します。"
+          "<ruby>山田<rt>やまだ</rt></ruby>さんの<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>受付<rt>うけつけ</rt></ruby>",
+          "<ruby>山田<rt>やまだ</rt></ruby>さん",
+          "<ruby>部長<rt>ぶちょう</rt></ruby>",
+          "<ruby>男の人<rt>おとこのひと</rt></ruby>"
         ],
         "answer": 1,
-        "explanation": "Foto sudah dimasukkan, tetapi penjelasan di halaman terakhir belum selesai. Pria harus menulis bagian itu sebelum mengirim materi untuk diperiksa.",
+        "explanation": "Wanita akan menelepon pihak lawan bicara, yaitu Yamada-san, untuk membicarakan perubahan waktu pertemuan pekan depan. Pria tadi hanya menyampaikan pesan dan memberikan nomor telepon Yamada.",
+        "itemType": "task-based-comprehension",
+        "listeningPart": 1,
+        "responseMode": "printed-options",
+        "spokenQuestion": "女の人は、誰に電話しますか。",
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題一です。まず、質問を聞いてください。それから話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "会社で、男の人と女の人が話しています。女の人は、誰に電話しますか。",
+            "pauseAfterMs": 850
+          },
+          {
+            "speaker": "male",
+            "jp": "さっき、取引先の山田さんから電話がありましたよ。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "そうですか。何の用事でしたか。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "来週の打ち合わせの時間を変えたいそうです。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "分かりました。じゃあ、こちらから電話します。山田さんの電話番号を教えてください。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "はい、これです。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "narrator",
+            "jp": "女の人は、誰に電話しますか。",
+            "pauseAfterMs": 1200
+          }
+        ]
+      },
+      {
+        "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、なぜ<ruby>遅刻<rt>ちこく</rt></ruby>しましたか。",
+        "dialogue": [
+          {
+            "speaker": "Wanita",
+            "jp": "田中さん、今日は少し遅かったですね。何かありましたか。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "すみません。家を出るのがいつもより十分遅くなってしまって。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "電車が遅れたんですか。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "いいえ、電車は時間どおりでした。朝、弟の子供を学校まで送っていくことになっていて、その時間がかかったんです。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "そうでしたか。大変でしたね。"
+          }
+        ],
+        "options": [
+          "<ruby>弟<rt>おとうと</rt></ruby>の<ruby>子供<rt>こども</rt></ruby>を<ruby>学校<rt>がっこう</rt></ruby>まで<ruby>送った<rt>おくった</rt></ruby>から",
+          "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅れた<rt>おくれた</rt></ruby>から",
+          "<ruby>道<rt>みち</rt></ruby>が<ruby>込んで<rt>こんで</rt></ruby>いたから",
+          "<ruby>朝寝坊<rt>あさねぼう</rt></ruby>したから"
+        ],
+        "answer": 0,
+        "explanation": "Kereta tidak terlambat; pria berangkat lebih lambat karena pagi itu ia mengantar anak saudaranya ke sekolah sehingga memakan waktu.",
         "itemType": "key-point-comprehension",
         "listeningPart": 2,
         "responseMode": "printed-options",
-        "spokenQuestion": "男の人は、資料を送る前に何をしますか。",
+        "spokenQuestion": "男の人は、なぜ遅刻しましたか。",
         "audioScript": [
           {
             "speaker": "narrator",
@@ -1785,575 +1729,528 @@
           },
           {
             "speaker": "narrator",
-            "jp": "会社で、男の人と女の人が明日の発表の資料について話しています。男の人は、資料を送る前に何をしますか。",
+            "jp": "会社で、女の人と男の人が話しています。男の人は、なぜ遅刻しましたか。",
             "pauseAfterMs": 850
           },
           {
             "speaker": "female",
-            "jp": "明日の発表の資料、できましたか。",
+            "jp": "田中さん、今日は少し遅かったですね。何かありましたか。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "写真は入れました。でも、最後のページの説明がまだなんです。",
+            "jp": "すみません。家を出るのがいつもより十分遅くなってしまって。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "そこを書いたら、三時までに私に送ってください。内容を確認します。",
+            "jp": "電車が遅れたんですか。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "印刷はきょうじゅうにしたほうがいいですか。",
+            "jp": "いいえ、電車は時間どおりでした。朝、弟の子供を学校まで送っていくことになっていて、その時間がかかったんです。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "いいえ、確認してからにしましょう。まず送ってください。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "分かりました。説明を書いてから送ります。",
+            "jp": "そうでしたか。大変でしたね。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "narrator",
-            "jp": "男の人は、資料を送る前に何をしますか。",
+            "jp": "男の人は、なぜ遅刻しましたか。",
             "pauseAfterMs": 1200
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q10.mp3",
-        "dialogue": [
-          {
-            "speaker": "Pria",
-            "jp": "すみません。料理を注文してから、もう十五分ぐらいたちました。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "お待たせして申し訳ありません。少々お待ちください。すぐに確認してまいります。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "あとどのくらいかかりそうですか。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "あと十分ほどでお持ちできます。お飲み物を先にお持ちしましょうか。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "ありがとうございます。お願いします。"
-          }
-        ],
-        "question": "<ruby>料理<rt>りょうり</rt></ruby>が<ruby>来<rt>く</rt></ruby>るまで、<ruby>注文<rt>ちゅうもん</rt></ruby>してから<ruby>全部<rt>ぜんぶ</rt></ruby>で<ruby>何分<rt>なんぷん</rt></ruby>かかりますか。",
-        "options": [
-          "<ruby>三十分<rt>さんじゅっぷん</rt></ruby>",
-          "<ruby>二十分<rt>にじゅっぷん</rt></ruby>",
-          "<ruby>十五分<rt>じゅうごふん</rt></ruby>",
-          "<ruby>二十五分<rt>にじゅうごふん</rt></ruby>"
-        ],
-        "answer": 3,
-        "explanation": "Pria sudah menunggu sekitar 15 menit. Pelayan mengatakan makanan akan siap sekitar 10 menit lagi, jadi total waktu sejak memesan sekitar 25 menit.",
-        "itemType": "key-point-comprehension",
-        "listeningPart": 2,
-        "responseMode": "printed-options",
-        "spokenQuestion": "料理が来るまで、注文してから全部で何分かかりますか。",
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "レストランで、客と店員が話しています。料理が来るまで、注文してから全部で何分ぐらいかかりますか。",
-            "pauseAfterMs": 850
-          },
-          {
-            "speaker": "male",
-            "jp": "すみません。料理を注文してから、もう十五分ぐらいたちました。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "お待たせして申し訳ありません。",
-            "pauseAfterMs": 450
-          },
-          {
-            "speaker": "female",
-            "jp": "少々お待ちください。",
-            "pauseAfterMs": 450
-          },
-          {
-            "speaker": "female",
-            "jp": "すぐに確認してまいります。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "あとどのくらいかかりそうですか。",
-            "pauseAfterMs": 520
-          },
-          {
-            "speaker": "female",
-            "jp": "あと十分ほどでお持ちできます。",
-            "pauseAfterMs": 450
-          },
-          {
-            "speaker": "female",
-            "jp": "お飲み物を先にお持ちしましょうか。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "ありがとうございます。お願いします。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "narrator",
-            "jp": "料理が来るまで、注文してから全部で何分ぐらいかかりますか。",
-            "pauseAfterMs": 1200
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q11.mp3",
+        "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、どうしてパンを<ruby>買いました<rt>かいました</rt></ruby>か。",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "来月からの日本語クラスは、火曜日と木曜日だったよね。"
+            "jp": "いらっしゃいませ。"
           },
           {
             "speaker": "Pria",
-            "jp": "うん。でも、先生の都合で火曜日は水曜日に変わったんだ。"
+            "jp": "このパン、いくつか買いたいんですが。"
           },
           {
             "speaker": "Wanita",
-            "jp": "木曜日のクラスは、そのまま？"
+            "jp": "はい。今日は朝作ったパンがまだありますよ。"
           },
           {
             "speaker": "Pria",
-            "jp": "いや、木曜日は教室が使えなくなったから、金曜日に変わったよ。"
+            "jp": "じゃあ、あんぱんを三個ください。明日の朝、家族と食べるんです。"
           },
           {
             "speaker": "Wanita",
-            "jp": "時間は変わらない？"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "うん。どちらも午後六時半からだよ。"
+            "jp": "ありがとうございます。あんぱんは三つで三百円です。"
           }
         ],
-        "question": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>日本語<rt>にほんご</rt></ruby>クラスは、<ruby>何曜日<rt>なんようび</rt></ruby>と<ruby>何曜日<rt>なんようび</rt></ruby>にありますか。",
         "options": [
-          "<ruby>水曜日<rt>すいようび</rt></ruby>と<ruby>木曜日<rt>もくようび</rt></ruby>",
-          "<ruby>水曜日<rt>すいようび</rt></ruby>と<ruby>金曜日<rt>きんようび</rt></ruby>",
-          "<ruby>火曜日<rt>かようび</rt></ruby>と<ruby>木曜日<rt>もくようび</rt></ruby>",
-          "<ruby>火曜日<rt>かようび</rt></ruby>と<ruby>金曜日<rt>きんようび</rt></ruby>"
-        ],
-        "answer": 1,
-        "explanation": "Jadwal awal Selasa dan Kamis berubah. Kelas Selasa dipindahkan ke Rabu, sedangkan kelas Kamis dipindahkan ke Jumat. Jadi jadwal akhirnya Rabu dan Jumat.",
-        "itemType": "key-point-comprehension",
-        "listeningPart": 2,
-        "responseMode": "printed-options",
-        "spokenQuestion": "新しい日本語クラスは、何曜日と何曜日にありますか。",
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "日本語学校で、男の人と女の人がクラスの時間について話しています。新しい日本語クラスは、何曜日と何曜日にありますか。",
-            "pauseAfterMs": 850
-          },
-          {
-            "speaker": "female",
-            "jp": "来月からの日本語クラスは、火曜日と木曜日だったよね。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "うん。でも、先生の都合で火曜日は水曜日に変わったんだ。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "木曜日のクラスは、そのまま？",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "いや、木曜日は教室が使えなくなったから、金曜日に変わったよ。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "時間は変わらない？",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "うん。どちらも午後六時半からだよ。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "narrator",
-            "jp": "新しい日本語クラスは、何曜日と何曜日にありますか。",
-            "pauseAfterMs": 1200
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q12.mp3",
-        "dialogue": [
-          {
-            "speaker": "Wanita",
-            "jp": "この電車で空港まで行けますか。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "はい。でも、普通電車なので、このままだと一時間ぐらいかかります。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "次の駅で急行に乗り換えたら、どのくらいかかりますか。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "そこから三十五分です。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "そんなに早いんですね。乗り換えはすぐできますか。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "はい。同じホームに来ますから、あまり待たなくていいですよ。"
-          }
-        ],
-        "question": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>で<ruby>急行<rt>きゅうこう</rt></ruby>に<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えた<ruby>場合<rt>ばあい</rt></ruby>、<ruby>空港<rt>くうこう</rt></ruby>まであと<ruby>何分<rt>なんぷん</rt></ruby>かかりますか。",
-        "options": [
-          "<ruby>六十分<rt>ろくじゅっぷん</rt></ruby>",
-          "<ruby>三十分<rt>さんじゅっぷん</rt></ruby>",
-          "<ruby>二十五分<rt>にじゅうごふん</rt></ruby>",
-          "<ruby>三十五分<rt>さんじゅうごふん</rt></ruby>"
-        ],
-        "answer": 3,
-        "explanation": "Kereta biasa memerlukan sekitar satu jam lagi, sedangkan kereta ekspres dari stasiun berikutnya hanya memerlukan 35 menit. Pertanyaan menanyakan waktu setelah pindah ke kereta ekspres.",
-        "itemType": "key-point-comprehension",
-        "listeningPart": 2,
-        "responseMode": "printed-options",
-        "spokenQuestion": "次の駅で急行に乗り換えた場合、空港まであと何分かかりますか。",
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "電車の中で、女の人が男の人に空港までの行き方を聞いています。次の駅で急行に乗り換えた場合、空港まであと何分かかりますか。",
-            "pauseAfterMs": 850
-          },
-          {
-            "speaker": "female",
-            "jp": "この電車で空港まで行けますか。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "はい。でも、普通電車なので、このままだと一時間ぐらいかかります。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "次の駅で急行に乗り換えたら、どのくらいかかりますか。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "そこから三十五分です。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "そんなに早いんですね。乗り換えはすぐできますか。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "はい。同じホームに来ますから、あまり待たなくていいですよ。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "narrator",
-            "jp": "次の駅で急行に乗り換えた場合、空港まであと何分かかりますか。",
-            "pauseAfterMs": 1200
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q13.mp3",
-        "dialogue": [
-          {
-            "speaker": "Wanita",
-            "jp": "旅行はどうでしたか。山にも登りましたか。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "二日目の午後は雨になって、山には行けなかったんです。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "そうですか。残念でしたね。ほかには何をしましたか。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "ホテルの近くに海があったので、毎朝泳ぎました。町へ買い物に行ったのは、帰る日の午後だけです。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "毎朝、海へ行ったんですね。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "はい。朝はいつも天気がよかったんですよ。"
-          }
-        ],
-        "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>旅行中<rt>りょこうちゅう</rt></ruby>、<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>何<rt>なに</rt></ruby>をしていましたか。",
-        "options": [
-          "<ruby>町<rt>まち</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いていました。",
-          "<ruby>海<rt>うみ</rt></ruby>で<ruby>泳<rt>およ</rt></ruby>いでいました。",
-          "<ruby>山<rt>やま</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>っていました。",
-          "<ruby>美術館<rt>びじゅつかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>っていました。"
-        ],
-        "answer": 1,
-        "explanation": "Pria mengatakan bahwa ia berenang di laut setiap pagi. Hujan turun pada sore hari kedua sehingga ia tidak jadi pergi ke gunung. Ia hanya berjalan-jalan di kota pada sore hari terakhir.",
-        "itemType": "key-point-comprehension",
-        "listeningPart": 2,
-        "responseMode": "printed-options",
-        "spokenQuestion": "男の人は、旅行中、毎朝何をしていましたか。",
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "旅行から帰った男の人に、女の人が話を聞いています。男の人は、旅行中、毎朝何をしていましたか。",
-            "pauseAfterMs": 850
-          },
-          {
-            "speaker": "female",
-            "jp": "旅行はどうでしたか。山にも登りましたか。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "二日目の午後は雨になって、山には行けなかったんです。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "そうですか。残念でしたね。ほかには何をしましたか。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "ホテルの近くに海があったので、毎朝泳ぎました。",
-            "pauseAfterMs": 450
-          },
-          {
-            "speaker": "male",
-            "jp": "町へ買い物に行ったのは、帰る日の午後だけです。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "毎朝、海へ行ったんですね。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "はい。朝はいつも天気がよかったんですよ。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "narrator",
-            "jp": "男の人は、旅行中、毎朝何をしていましたか。",
-            "pauseAfterMs": 1200
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q14.mp3",
-        "dialogue": [
-          {
-            "speaker": "Pria",
-            "jp": "この書類は、金曜日までに出せばいいんですよね。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "はい。ただ、受付は金曜日の午後五時に閉まります。五時を過ぎると受け取れません。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "金曜日は仕事が終わるのが遅いので、間に合わないかもしれません。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "木曜日でも大丈夫ですよ。受付は午後五時まで開いています。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "それなら、木曜日の授業が終わってから、四時ごろに出しに行きます。"
-          }
-        ],
-        "question": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、いつ<ruby>書類<rt>しょるい</rt></ruby>を<ruby>出<rt>だ</rt></ruby>すことにしましたか。",
-        "options": [
-          "<ruby>木曜日<rt>もくようび</rt></ruby>の<ruby>午後四時<rt>ごごよじ</rt></ruby>",
-          "<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午後五時半<rt>ごごごじはん</rt></ruby>",
-          "<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午後四時<rt>ごごよじ</rt></ruby>",
-          "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>"
-        ],
-        "answer": 0,
-        "explanation": "Batas pengumpulan adalah Jumat pukul 17.00. Pria tidak bisa datang pada hari Jumat, jadi ia memilih menyerahkan dokumen pada Kamis sekitar pukul 16.00.",
-        "itemType": "key-point-comprehension",
-        "listeningPart": 2,
-        "responseMode": "printed-options",
-        "spokenQuestion": "男の人は、いつ書類を出すことにしましたか。",
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "日本語学校で、男の人と女の人が書類を出す日について話しています。男の人は、いつ書類を出すことにしましたか。",
-            "pauseAfterMs": 850
-          },
-          {
-            "speaker": "male",
-            "jp": "この書類は、金曜日までに出せばいいんですよね。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "はい。ただ、受付は金曜日の午後五時に閉まります。五時を過ぎると受け取れません。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "金曜日は仕事が終わるのが遅いので、間に合わないかもしれません。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "female",
-            "jp": "木曜日でも大丈夫ですよ。受付は午後五時まで開いています。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "それなら、木曜日の授業が終わってから、四時ごろに出しに行きます。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "narrator",
-            "jp": "男の人は、いつ書類を出すことにしましたか。",
-            "pauseAfterMs": 1200
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q15.mp3",
-        "dialogue": [
-          {
-            "speaker": "Wanita",
-            "jp": "駅の近くに新しいレストランができたそうですよ。昼の定食がおいしいそうです。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "魚の定食はいくらですか。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "千円です。飲み物は別で、二百円かかります。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "夜のメニューより安いんですね。"
-          },
-          {
-            "speaker": "Wanita",
-            "jp": "そうですね。夜は同じ魚の料理でも、千五百円ぐらいするそうです。"
-          },
-          {
-            "speaker": "Pria",
-            "jp": "じゃあ、今度は昼に行ってみます。"
-          }
-        ],
-        "question": "<ruby>昼<rt>ひる</rt></ruby>の<ruby>定食<rt>ていしょく</rt></ruby>に<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>をつけると、いくらになりますか。",
-        "options": [
-          "<ruby>千百円<rt>せんひゃくえん</rt></ruby>",
-          "<ruby>千五百円<rt>せんごひゃくえん</rt></ruby>",
-          "<ruby>千二百円<rt>せんにひゃくえん</rt></ruby>",
-          "<ruby>千円<rt>せんえん</rt></ruby>"
+          "<ruby>今日<rt>きょう</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>に<ruby>食<rt>た</rt></ruby>べるから",
+          "<ruby>友達<rt>ともだち</rt></ruby>にあげるから",
+          "<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby><ruby>家族<rt>かぞく</rt></ruby>と<ruby>食<rt>た</rt></ruby>べるから",
+          "<ruby>店<rt>みせ</rt></ruby>で<ruby>働く<rt>はたらく</rt></ruby>から"
         ],
         "answer": 2,
-        "explanation": "Makan siang ikan seharga 1.000 yen dan minuman tambahan 200 yen, jadi totalnya 1.200 yen. Harga menu malam tidak dihitung.",
+        "explanation": "Pria membeli tiga roti anpan karena berencana memakannya bersama keluarga besok pagi.",
         "itemType": "key-point-comprehension",
         "listeningPart": 2,
         "responseMode": "printed-options",
-        "spokenQuestion": "昼の定食に飲み物をつけると、いくらになりますか。",
+        "spokenQuestion": "男の人は、どうしてパンを買いましたか。",
         "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "男の人と女の人が、新しいレストランのメニューについて話しています。昼の定食に飲み物をつけると、いくらになりますか。",
+            "jp": "問題二です。まず、質問を聞いてください。話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "店で、女の人と男の人が話しています。男の人は、どうしてパンを買いましたか。",
             "pauseAfterMs": 850
           },
           {
             "speaker": "female",
-            "jp": "駅の近くに新しいレストランができたそうですよ。昼の定食がおいしいそうです。",
+            "jp": "いらっしゃいませ。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "魚の定食はいくらですか。",
+            "jp": "このパン、いくつか買いたいんですが。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "千円です。飲み物は別で、二百円かかります。",
+            "jp": "はい。今日は朝作ったパンがまだありますよ。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "male",
-            "jp": "夜のメニューより安いんですね。",
+            "jp": "じゃあ、あんぱんを三個ください。明日の朝、家族と食べるんです。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "female",
-            "jp": "そうですね。夜は同じ魚の料理でも、千五百円ぐらいするそうです。",
-            "pauseAfterMs": 560
-          },
-          {
-            "speaker": "male",
-            "jp": "じゃあ、今度は昼に行ってみます。",
+            "jp": "ありがとうございます。あんぱんは三つで三百円です。",
             "pauseAfterMs": 560
           },
           {
             "speaker": "narrator",
-            "jp": "昼の定食に飲み物をつけると、いくらになりますか。",
+            "jp": "男の人は、どうしてパンを買いましたか。",
             "pauseAfterMs": 1200
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q16.mp3",
+        "question": "<ruby>女の学生<rt>おんなのがくせい</rt></ruby>は、<ruby>何の<rt>なんの</rt></ruby>ためのお<ruby>金<rt>かね</rt></ruby>を<ruby>集めて<rt>あつめて</rt></ruby>いますか。",
+        "dialogue": [
+          {
+            "speaker": "Pria",
+            "jp": "田中さん、何か集めているんですか。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "ええ、来月のクラス会のためのお金を集めています。一人二千円です。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "クラス会ですか。どこでやるんですか。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "駅の近くのレストランです。みんなで写真を撮ったり、食事をしたりします。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "楽しそうですね。私もお金を払います。"
+          }
+        ],
+        "options": [
+          "<ruby>旅行<rt>りょこう</rt></ruby>のため",
+          "<ruby>誕生日<rt>たんじょうび</rt></ruby>パーティーのため",
+          "クラス<ruby>会<rt>かい</rt></ruby>のため",
+          "<ruby>写真<rt>しゃしん</rt></ruby>のため"
+        ],
+        "answer": 2,
+        "explanation": "Wanita mengumpulkan uang 2.000 yen per orang untuk acara reuni kelas bulan depan di restoran dekat stasiun.",
+        "itemType": "key-point-comprehension",
+        "listeningPart": 2,
+        "responseMode": "printed-options",
+        "spokenQuestion": "女の学生は、何のためのお金を集めていますか。",
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題二です。まず、質問を聞いてください。話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "学校で、男の学生と女の学生が話しています。女の学生は、何のためのお金を集めていますか。",
+            "pauseAfterMs": 850
+          },
+          {
+            "speaker": "male",
+            "jp": "田中さん、何か集めているんですか。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "ええ、来月のクラス会のためのお金を集めています。一人二千円です。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "クラス会ですか。どこでやるんですか。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "駅の近くのレストランです。みんなで写真を撮ったり、食事をしたりします。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "楽しそうですね。私もお金を払います。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "narrator",
+            "jp": "女の学生は、何のためのお金を集めていますか。",
+            "pauseAfterMs": 1200
+          }
+        ]
+      },
+      {
+        "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、コピーを<ruby>何部<rt>なんぶ</rt></ruby><ruby>作ります<rt>つくります</rt></ruby>か。",
+        "dialogue": [
+          {
+            "speaker": "Pria",
+            "jp": "すみません、この資料、会議のためにコピーをお願いできますか。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "はい。何人分必要ですか。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "会議には十人来ます。あと、予備を二部お願いします。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "分かりました。十二部ですね。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "ありがとうございます。"
+          }
+        ],
+        "options": [
+          "<ruby>十部<rt>じゅうぶ</rt></ruby>",
+          "<ruby>八部<rt>はちぶ</rt></ruby>",
+          "<ruby>二部<rt>にぶ</rt></ruby>",
+          "<ruby>十二部<rt>じゅうにぶ</rt></ruby>"
+        ],
+        "answer": 3,
+        "explanation": "Ada sepuluh peserta rapat, ditambah dua salinan cadangan. Jadi total yang perlu difotokopi adalah dua belas salinan.",
+        "itemType": "key-point-comprehension",
+        "listeningPart": 2,
+        "responseMode": "printed-options",
+        "spokenQuestion": "女の人は、コピーを何部作りますか。",
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題二です。まず、質問を聞いてください。話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "会社で、男の人と女の人が話しています。女の人は、コピーを何部作りますか。",
+            "pauseAfterMs": 850
+          },
+          {
+            "speaker": "male",
+            "jp": "すみません、この資料、会議のためにコピーをお願いできますか。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "はい。何人分必要ですか。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "会議には十人来ます。あと、予備を二部お願いします。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "分かりました。十二部ですね。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "ありがとうございます。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "narrator",
+            "jp": "女の人は、コピーを何部作りますか。",
+            "pauseAfterMs": 1200
+          }
+        ]
+      },
+      {
+        "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、どこで<ruby>降ります<rt>おります</rt></ruby>か。",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "友達の家に初めて招待されました。玄関で友達のお母さんが「どうぞ」と言っています。何と言いますか。"
+            "jp": "すみません、この電車は市役所の前を通りますか。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "いいえ、この電車は通らないですよ。市役所へ行くなら、次の駅で乗り換えたほうがいいです。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "そうですか。じゃあ、次の駅で降ります。ありがとうございます。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "いえいえ。"
           }
         ],
-        "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか。",
         "options": [
-          "1",
-          "3",
-          "2"
+          "<ruby>市役所<rt>しやくしょ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>",
+          "今の<ruby>駅<rt>えき</rt></ruby>",
+          "<ruby>終点<rt>しゅうてん</rt></ruby>",
+          "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>"
+        ],
+        "answer": 3,
+        "explanation": "Kereta ini tidak melewati kantor balai kota. Wanita diminta turun di stasiun berikutnya untuk pindah kereta.",
+        "itemType": "key-point-comprehension",
+        "listeningPart": 2,
+        "responseMode": "printed-options",
+        "spokenQuestion": "女の人は、どこで降りますか。",
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題二です。まず、質問を聞いてください。話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "電車の中で、女の人と男の人が話しています。女の人は、どこで降りますか。",
+            "pauseAfterMs": 850
+          },
+          {
+            "speaker": "female",
+            "jp": "すみません、この電車は市役所の前を通りますか。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "いいえ、この電車は通らないですよ。市役所へ行くなら、次の駅で乗り換えたほうがいいです。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "そうですか。じゃあ、次の駅で降ります。ありがとうございます。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "いえいえ。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "narrator",
+            "jp": "女の人は、どこで降りますか。",
+            "pauseAfterMs": 1200
+          }
+        ]
+      },
+      {
+        "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、このあと<ruby>何を<rt>なにを</rt></ruby>しますか。",
+        "dialogue": [
+          {
+            "speaker": "Pria",
+            "jp": "明日の旅行の準備、もうできた？"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "服は入れたけど、まだカメラを入れていない。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "カメラはここにあるよ。あ、電池が少ないね。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "じゃあ、電池を買ってから荷物に入れるね。あなたは何かしてくれる？"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "僕はホテルの電話番号を確認しておくよ。"
+          }
+        ],
+        "options": [
+          "<ruby>電池<rt>でんち</rt></ruby>を<ruby>買い<rt>かい</rt></ruby>に<ruby>行きます<rt>いきます</rt></ruby>。",
+          "<ruby>服<rt>ふく</rt></ruby>を<ruby>洗います<rt>あらいます</rt></ruby>。",
+          "ホテルに<ruby>電話<rt>でんわ</rt></ruby>します。",
+          "カメラを<ruby>探します<rt>さがします</rt></ruby>。"
         ],
         "answer": 0,
-        "explanation": "Saat pertama kali masuk ke rumah teman sebagai tamu, ungkapan yang tepat adalah おじゃまします. お帰りなさい digunakan untuk menyambut orang yang pulang, sedangkan 失礼しました tidak sesuai saat baru masuk.",
+        "explanation": "Baterai kameranya tinggal sedikit, jadi wanita akan membeli baterai lalu memasukkannya ke barang bawaan. Pria yang akan mengecek nomor telepon hotel.",
+        "itemType": "key-point-comprehension",
+        "listeningPart": 2,
+        "responseMode": "printed-options",
+        "spokenQuestion": "女の人は、このあと何をしますか。",
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題二です。まず、質問を聞いてください。話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "家で、男の人と女の人が明日の旅行の準備について話しています。女の人は、このあと何をしますか。",
+            "pauseAfterMs": 850
+          },
+          {
+            "speaker": "male",
+            "jp": "明日の旅行の準備、もうできた？",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "服は入れたけど、まだカメラを入れていない。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "カメラはここにあるよ。あ、電池が少ないね。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "じゃあ、電池を買ってから荷物に入れるね。あなたは何かしてくれる？",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "僕はホテルの電話番号を確認しておくよ。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "narrator",
+            "jp": "女の人は、このあと何をしますか。",
+            "pauseAfterMs": 1200
+          }
+        ]
+      },
+      {
+        "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>明日<rt>あした</rt></ruby>どうやって<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>来ます<rt>きます</rt></ruby>か。",
+        "dialogue": [
+          {
+            "speaker": "Wanita",
+            "jp": "明日の朝、取引先との会議がありますね。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "ええ、九時からですね。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "明日は電車が止まるそうですよ。"
+          },
+          {
+            "speaker": "Pria",
+            "jp": "本当ですか。じゃあ、自転車で来ます。家から会社まで二十分ぐらいですから。"
+          },
+          {
+            "speaker": "Wanita",
+            "jp": "気をつけてくださいね。"
+          }
+        ],
+        "options": [
+          "<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>来ます<rt>きます</rt></ruby>。",
+          "<ruby>自転車<rt>じてんしゃ</rt></ruby>で<ruby>来ます<rt>きます</rt></ruby>。",
+          "バスで<ruby>来ます<rt>きます</rt></ruby>。",
+          "<ruby>車<rt>くるま</rt></ruby>で<ruby>来ます<rt>きます</rt></ruby>。"
+        ],
+        "answer": 1,
+        "explanation": "Karena besok kereta berhenti beroperasi, pria memilih berangkat dengan sepeda. Rumahnya hanya sekitar 20 menit dari kantor.",
+        "itemType": "key-point-comprehension",
+        "listeningPart": 2,
+        "responseMode": "printed-options",
+        "spokenQuestion": "男の人は、明日どうやって会社に来ますか。",
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題二です。まず、質問を聞いてください。話を聞いて、答えを一つ選んでください。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "会社で、女の人と男の人が話しています。男の人は、明日どうやって会社に来ますか。",
+            "pauseAfterMs": 850
+          },
+          {
+            "speaker": "female",
+            "jp": "明日の朝、取引先との会議がありますね。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "ええ、九時からですね。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "明日は電車が止まるそうですよ。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "male",
+            "jp": "本当ですか。じゃあ、自転車で来ます。家から会社まで二十分ぐらいですから。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "female",
+            "jp": "気をつけてくださいね。",
+            "pauseAfterMs": 560
+          },
+          {
+            "speaker": "narrator",
+            "jp": "男の人は、明日どうやって会社に来ますか。",
+            "pauseAfterMs": 1200
+          }
+        ]
+      },
+      {
+        "dialogue": [
+          {
+            "speaker": "Wanita",
+            "jp": "図書館で本を探しています。欲しい本がどこにあるか分かりません。図書館の人に何と言いますか。"
+          }
+        ],
+        "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言いますか<rt>いいますか</rt></ruby>。",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "Situasinya mencari buku yang tidak diketahui letaknya. Ungkapan yang tepat adalah すみません、この本はどこにありますか。 Kalimat 借りてもいいですか dipakai saat ingin meminjam, dan 返してもいいですか saat ingin mengembalikan buku.",
         "itemType": "verbal-expressions",
         "listeningPart": 3,
         "responseMode": "illustration-audio-options",
         "spokenOptions": [
-          "おじゃまします。",
-          "失礼しました。",
-          "お帰りなさい。"
+          "本を返してもいいですか。",
+          "この本を借りてもいいですか。",
+          "すみません、この本はどこにありますか。"
         ],
         "audioScript": [
           {
@@ -2363,237 +2260,277 @@
           },
           {
             "speaker": "narrator",
-            "jp": "友達の家に初めて招待されました。玄関で友達のお母さんが「どうぞ」と言っています。何と言いますか。",
+            "jp": "図書館で本を探しています。欲しい本がどこにあるか分かりません。図書館の人に何と言いますか。",
             "pauseAfterMs": 750
           },
-          {
-            "speaker": "female",
-            "jp": "一番、おじゃまします。",
-            "pauseAfterMs": 950
-          },
-          {
-            "speaker": "female",
-            "jp": "二番、お帰りなさい。",
-            "pauseAfterMs": 950
-          },
-          {
-            "speaker": "female",
-            "jp": "三番、失礼しました。",
-            "pauseAfterMs": 950
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q17.mp3",
-        "dialogue": [
-          {
-            "speaker": "Pria",
-            "jp": "レストランで、店員が水を持ってきてくれました。受け取ったとき、何と言いますか。"
-          }
-        ],
-        "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか。",
-        "options": [
-          "3",
-          "1",
-          "2"
-        ],
-        "answer": 2,
-        "explanation": "Pelayan baru saja membawakan air, jadi ucapan terima kasih adalah respons yang sesuai. Meminta segelas lagi berarti meminta tambahan, sedangkan ごちそうさまでした biasanya diucapkan setelah makan.",
-        "itemType": "verbal-expressions",
-        "listeningPart": 3,
-        "responseMode": "illustration-audio-options",
-        "spokenOptions": [
-          "ごちそうさまでした。",
-          "お水をもう一杯お願いします。",
-          "ありがとうございます。"
-        ],
-        "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "レストランで、店員が水を持ってきてくれました。受け取ったとき、何と言いますか。",
-            "pauseAfterMs": 750
+            "jp": "この人は何と言いますか。",
+            "pauseAfterMs": 700
           },
           {
-            "speaker": "male",
-            "jp": "一番。お水をもう一杯お願いします。",
+            "speaker": "female",
+            "jp": "一番、本を返してもいいですか。",
             "pauseAfterMs": 950
           },
           {
-            "speaker": "male",
-            "jp": "二番。ありがとうございます。",
+            "speaker": "female",
+            "jp": "二番、この本を借りてもいいですか。",
             "pauseAfterMs": 950
           },
           {
-            "speaker": "male",
-            "jp": "三番。ごちそうさまでした。",
+            "speaker": "female",
+            "jp": "三番、すみません、この本はどこにありますか。",
             "pauseAfterMs": 950
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q18.mp3",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "友達が新しい服を着ています。よく似合っているので、ほめたいです。何と言いますか。"
+            "jp": "友達の家に電話をかけました。でも、友達は今いません。友達のお母さんに、伝言をお願いするとき何と言いますか。"
           }
         ],
-        "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか。",
+        "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言いますか<rt>いいますか</rt></ruby>。",
         "options": [
-          "2",
           "1",
+          "2",
           "3"
         ],
-        "answer": 0,
-        "explanation": "Situasinya meminta peserta menyampaikan pujian bahwa pakaian temannya terlihat cocok. Menanyakan tempat membeli atau harga pakaian tidak menyampaikan pujian tersebut.",
+        "answer": 1,
+        "explanation": "Untuk meminta orang menyampaikan pesan, gunakan すみません、伝えていただけますか。 もう一度お願いします dipakai saat tidak mendengar dengan jelas.",
         "itemType": "verbal-expressions",
         "listeningPart": 3,
         "responseMode": "illustration-audio-options",
         "spokenOptions": [
-          "よく似合っていますね。",
-          "どこで買ったんですか。",
-          "その服はいくらでしたか。"
+          "すみません、電話をかけてください。",
+          "すみません、伝えていただけますか。",
+          "すみません、もう一度お願いします。"
         ],
         "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "友達が新しい服を着ています。よく似合っているので、ほめたいです。何と言いますか。",
+            "jp": "問題三です。場面を聞いて、最もよい言い方を一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "友達の家に電話をかけました。でも、友達は今いません。友達のお母さんに、伝言をお願いするとき何と言いますか。",
             "pauseAfterMs": 750
           },
           {
+            "speaker": "narrator",
+            "jp": "この人は何と言いますか。",
+            "pauseAfterMs": 700
+          },
+          {
             "speaker": "female",
-            "jp": "一番。どこで買ったんですか。",
+            "jp": "一番、すみません、電話をかけてください。",
             "pauseAfterMs": 950
           },
           {
             "speaker": "female",
-            "jp": "二番。よく似合っていますね。",
+            "jp": "二番、すみません、伝えていただけますか。",
             "pauseAfterMs": 950
           },
           {
             "speaker": "female",
-            "jp": "三番。その服はいくらでしたか。",
+            "jp": "三番、すみません、もう一度お願いします。",
             "pauseAfterMs": 950
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q19.mp3",
         "dialogue": [
           {
-            "speaker": "Pria",
-            "jp": "友達が駅まで車で送ってくれました。車を降りるとき、お礼を言いたいです。何と言いますか。"
+            "speaker": "Wanita",
+            "jp": "会社で、同僚が荷物をたくさん持っています。手伝おうと思って、何と言いますか。"
           }
         ],
-        "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか。",
+        "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言いますか<rt>いいますか</rt></ruby>。",
         "options": [
-          "3",
           "1",
-          "2"
+          "2",
+          "3"
         ],
-        "answer": 1,
-        "explanation": "Teman sudah mengantarkan orang tersebut ke stasiun. Ungkapan 送ってくれてありがとう secara langsung dan alami menyampaikan terima kasih atas tumpangannya.",
+        "answer": 0,
+        "explanation": "Untuk menawarkan bantuan membawa barang, ungkapan yang tepat adalah 持ちましょうか。 持ちましたか berarti menanyakan apakah sudah membawa, sedangkan 持ってもいいですか menanyakan izin.",
+        "itemType": "verbal-expressions",
+        "listeningPart": 3,
+        "responseMode": "illustration-audio-options",
+        "spokenOptions": [
+          "持ちましょうか。",
+          "持ちましたか。",
+          "持ってもいいですか。"
+        ],
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題三です。場面を聞いて、最もよい言い方を一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "会社で、同僚が荷物をたくさん持っています。手伝おうと思って、何と言いますか。",
+            "pauseAfterMs": 750
+          },
+          {
+            "speaker": "narrator",
+            "jp": "この人は何と言いますか。",
+            "pauseAfterMs": 700
+          },
+          {
+            "speaker": "female",
+            "jp": "一番、持ちましょうか。",
+            "pauseAfterMs": 950
+          },
+          {
+            "speaker": "female",
+            "jp": "二番、持ちましたか。",
+            "pauseAfterMs": 950
+          },
+          {
+            "speaker": "female",
+            "jp": "三番、持ってもいいですか。",
+            "pauseAfterMs": 950
+          }
+        ]
+      },
+      {
+        "dialogue": [
+          {
+            "speaker": "Wanita",
+            "jp": "レストランで、注文した料理がまだ来ていません。店員さんに何と言いますか。"
+          }
+        ],
+        "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言いますか<rt>いいますか</rt></ruby>。",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "Karena pesanan belum datang, kita menanyakannya dengan すみません、注文した料理はまだですか。 メニューをください dipakai sebelum memesan.",
+        "itemType": "verbal-expressions",
+        "listeningPart": 3,
+        "responseMode": "illustration-audio-options",
+        "spokenOptions": [
+          "すみません、注文した料理はまだですか。",
+          "すみません、料理はおいしいですか。",
+          "すみません、メニューをください。"
+        ],
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題三です。場面を聞いて、最もよい言い方を一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "レストランで、注文した料理がまだ来ていません。店員さんに何と言いますか。",
+            "pauseAfterMs": 750
+          },
+          {
+            "speaker": "narrator",
+            "jp": "この人は何と言いますか。",
+            "pauseAfterMs": 700
+          },
+          {
+            "speaker": "female",
+            "jp": "一番、すみません、注文した料理はまだですか。",
+            "pauseAfterMs": 950
+          },
+          {
+            "speaker": "female",
+            "jp": "二番、すみません、料理はおいしいですか。",
+            "pauseAfterMs": 950
+          },
+          {
+            "speaker": "female",
+            "jp": "三番、すみません、メニューをください。",
+            "pauseAfterMs": 950
+          }
+        ]
+      },
+      {
+        "dialogue": [
+          {
+            "speaker": "Wanita",
+            "jp": "会社を出るとき、まだ仕事をしている同僚に何と言いますか。"
+          }
+        ],
+        "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何と<rt>なんと</rt></ruby><ruby>言いますか<rt>いいますか</rt></ruby>。",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "Saat pulang lebih dulu daripada rekan kerja, ucapkan お先に失礼します。 いってきます diucapkan saat keluar rumah, dan おかえりなさい saat menyambut orang yang pulang.",
         "itemType": "verbal-expressions",
         "listeningPart": 3,
         "responseMode": "illustration-audio-options",
         "spokenOptions": [
           "お先に失礼します。",
-          "送ってくれてありがとう。",
-          "ここで少し待っていてください。"
+          "いってきます。",
+          "おかえりなさい。"
         ],
         "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "友達が駅まで車で送ってくれました。車を降りるとき、お礼を言いたいです。何と言いますか。",
+            "jp": "問題三です。場面を聞いて、最もよい言い方を一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "会社を出るとき、まだ仕事をしている同僚に何と言いますか。",
             "pauseAfterMs": 750
           },
           {
-            "speaker": "male",
-            "jp": "一番。送ってくれてありがとう。",
+            "speaker": "narrator",
+            "jp": "この人は何と言いますか。",
+            "pauseAfterMs": 700
+          },
+          {
+            "speaker": "female",
+            "jp": "一番、お先に失礼します。",
             "pauseAfterMs": 950
           },
           {
-            "speaker": "male",
-            "jp": "二番。ここで少し待っていてください。",
+            "speaker": "female",
+            "jp": "二番、いってきます。",
             "pauseAfterMs": 950
           },
           {
-            "speaker": "male",
-            "jp": "三番。お先に失礼します。",
+            "speaker": "female",
+            "jp": "三番、おかえりなさい。",
             "pauseAfterMs": 950
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q20.mp3",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "今日、別の支店から来た人を初めて紹介されました。最初に何と言いますか。"
+            "jp": "この傘、誰のですか。"
           }
         ],
-        "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか。",
+        "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
         "options": [
           "1",
-          "3",
-          "2"
-        ],
-        "answer": 0,
-        "explanation": "Karena ini pertama kalinya mereka bertemu, はじめまして adalah salam perkenalan yang tepat. お久しぶりです digunakan saat bertemu kembali setelah lama tidak bertemu.",
-        "itemType": "verbal-expressions",
-        "listeningPart": 3,
-        "responseMode": "illustration-audio-options",
-        "spokenOptions": [
-          "はじめまして。",
-          "いつもありがとうございます。",
-          "お久しぶりです。"
-        ],
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "今日、別の支店から来た人を初めて紹介されました。最初に何と言いますか。",
-            "pauseAfterMs": 750
-          },
-          {
-            "speaker": "female",
-            "jp": "一番。はじめまして。",
-            "pauseAfterMs": 950
-          },
-          {
-            "speaker": "female",
-            "jp": "二番。お久しぶりです。",
-            "pauseAfterMs": 950
-          },
-          {
-            "speaker": "female",
-            "jp": "三番。いつもありがとうございます。",
-            "pauseAfterMs": 950
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q21.mp3",
-        "dialogue": [
-          {
-            "speaker": "Pria",
-            "jp": "駅まで行きたいんですが、どのバスに乗ればいいですか。"
-          }
-        ],
-        "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
-        "options": [
           "2",
-          "1",
           "3"
         ],
-        "answer": 1,
-        "explanation": "Pertanyaan menanyakan bus yang harus dinaiki untuk menuju stasiun. Pilihan pertama menyebutkan bus tujuan stasiun dan tempat keberangkatannya.",
+        "answer": 2,
+        "explanation": "Pertanyaan menanyakan pemilik payung. Respons yang tepat adalah menyebutkan pemiliknya: 私のです。ありがとうございます。",
         "itemType": "quick-response",
         "listeningPart": 4,
         "responseMode": "audio-only-options",
         "spokenOptions": [
-          "駅までなら、歩いて十分ぐらいですよ。",
-          "駅行きのバスは、二番乗り場から出ますよ。",
-          "二番乗り場には、空港行きのバスが来ますよ。"
+          "雨が降っていますね。",
+          "はい、傘です。",
+          "私のです。ありがとうございます。"
         ],
         "audioScript": [
           {
@@ -2603,351 +2540,379 @@
           },
           {
             "speaker": "narrator",
-            "jp": "駅まで行きたいんですが、どのバスに乗ればいいですか。",
+            "jp": "この傘、誰のですか。",
             "pauseAfterMs": 650
           },
           {
             "speaker": "female",
-            "jp": "一番。駅行きのバスは、二番乗り場から出ますよ。",
+            "jp": "一番。雨が降っていますね。",
             "pauseAfterMs": 1000
           },
           {
             "speaker": "female",
-            "jp": "二番。駅までなら、歩いて十分ぐらいですよ。",
+            "jp": "二番。はい、傘です。",
             "pauseAfterMs": 1000
           },
           {
             "speaker": "female",
-            "jp": "三番。二番乗り場には、空港行きのバスが来ますよ。",
+            "jp": "三番。私のです。ありがとうございます。",
             "pauseAfterMs": 1000
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q22.mp3",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "明日の会議は、何時からでしたか。"
+            "jp": "昨日の試験はどうでしたか。"
           }
         ],
-        "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+        "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
         "options": [
+          "1",
           "2",
-          "3",
-          "1"
-        ],
-        "answer": 2,
-        "explanation": "Pertanyaan menanyakan jam mulai rapat besok. Jawaban yang tepat adalah pukul 14.00; informasi ruang rapat dan jumlah peserta tidak menjawab pertanyaan waktu.",
-        "itemType": "quick-response",
-        "listeningPart": 4,
-        "responseMode": "audio-only-options",
-        "spokenOptions": [
-          "会議室は三階に変わりました。",
-          "参加者は十人ぐらいです。",
-          "午後二時からですよ。"
-        ],
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "明日の会議は、何時からでしたか。",
-            "pauseAfterMs": 650
-          },
-          {
-            "speaker": "male",
-            "jp": "一番。午後二時からですよ。",
-            "pauseAfterMs": 1000
-          },
-          {
-            "speaker": "male",
-            "jp": "二番。会議室は三階に変わりました。",
-            "pauseAfterMs": 1000
-          },
-          {
-            "speaker": "male",
-            "jp": "三番。参加者は十人ぐらいです。",
-            "pauseAfterMs": 1000
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q23.mp3",
-        "dialogue": [
-          {
-            "speaker": "Pria",
-            "jp": "明日の会議に出られなくなりました。田中さんに伝えていただけませんか。"
-          }
-        ],
-        "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
-        "options": [
-          "1",
-          "3",
-          "2"
-        ],
-        "answer": 0,
-        "explanation": "Pembicara meminta agar pesan disampaikan kepada Tanaka. Respons pertama menerima permintaan dan mengatakan akan menyampaikannya sebelum rapat.",
-        "itemType": "quick-response",
-        "listeningPart": 4,
-        "responseMode": "audio-only-options",
-        "spokenOptions": [
-          "分かりました。会議の前に田中さんに伝えておきます。",
-          "田中さんは、今、電話中ですよ。",
-          "会議は午後三時からですよ。"
-        ],
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "明日の会議に出られなくなりました。田中さんに伝えていただけませんか。",
-            "pauseAfterMs": 650
-          },
-          {
-            "speaker": "female",
-            "jp": "一番。分かりました。会議の前に田中さんに伝えておきます。",
-            "pauseAfterMs": 1000
-          },
-          {
-            "speaker": "female",
-            "jp": "二番。会議は午後三時からですよ。",
-            "pauseAfterMs": 1000
-          },
-          {
-            "speaker": "female",
-            "jp": "三番。田中さんは、今、電話中ですよ。",
-            "pauseAfterMs": 1000
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q24.mp3",
-        "dialogue": [
-          {
-            "speaker": "Wanita",
-            "jp": "このシャツ、少し大きいんですが、ほかのサイズはありますか。"
-          }
-        ],
-        "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
-        "options": [
-          "3",
-          "1",
-          "2"
-        ],
-        "answer": 2,
-        "explanation": "Pelanggan meminta ukuran lain karena kemeja terlalu besar. Pilihan kedua menawarkan ukuran yang lebih kecil untuk dicoba.",
-        "itemType": "quick-response",
-        "listeningPart": 4,
-        "responseMode": "audio-only-options",
-        "spokenOptions": [
-          "試着室はあちらにあります。",
-          "この色は今とても人気があります。",
-          "こちらの小さいサイズを試してみてください。"
-        ],
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "このシャツ、少し大きいんですが、ほかのサイズはありますか。",
-            "pauseAfterMs": 650
-          },
-          {
-            "speaker": "male",
-            "jp": "一番。この色は今とても人気があります。",
-            "pauseAfterMs": 1000
-          },
-          {
-            "speaker": "male",
-            "jp": "二番。こちらの小さいサイズを試してみてください。",
-            "pauseAfterMs": 1000
-          },
-          {
-            "speaker": "male",
-            "jp": "三番。試着室はあちらにあります。",
-            "pauseAfterMs": 1000
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q25.mp3",
-        "dialogue": [
-          {
-            "speaker": "Pria",
-            "jp": "すみません。この近くの駐車場はどこですか。"
-          }
-        ],
-        "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
-        "options": [
-          "3",
-          "1",
-          "2"
+          "3"
         ],
         "answer": 1,
-        "explanation": "Pembicara menanyakan lokasi tempat parkir. Pilihan pertama memberikan petunjuk arah; pilihan lain membahas harga atau aturan parkir tanpa menyebutkan lokasinya.",
+        "explanation": "Pertanyaan menanyakan kesan terhadap ujian yang sudah kemarin. Respons yang sesuai adalah 思ったより難しかったです。",
         "itemType": "quick-response",
         "listeningPart": 4,
         "responseMode": "audio-only-options",
         "spokenOptions": [
-          "ここには車を止めないでください。",
-          "この先の角を右に曲がったところにあります。",
-          "一時間二百円で利用できます。"
+          "明日受けます。",
+          "思ったより難しかったです。",
+          "試験は九時からです。"
         ],
         "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "すみません。この近くの駐車場はどこですか。",
+            "jp": "問題四です。これから短い話を聞きます。それに対する返事として、最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "昨日の試験はどうでしたか。",
             "pauseAfterMs": 650
           },
           {
             "speaker": "female",
-            "jp": "一番。この先の角を右に曲がったところにあります。",
+            "jp": "一番。明日受けます。",
             "pauseAfterMs": 1000
           },
           {
             "speaker": "female",
-            "jp": "二番。一時間二百円で利用できます。",
+            "jp": "二番。思ったより難しかったです。",
             "pauseAfterMs": 1000
           },
           {
             "speaker": "female",
-            "jp": "三番。ここには車を止めないでください。",
+            "jp": "三番。試験は九時からです。",
             "pauseAfterMs": 1000
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q26.mp3",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "映画のチケット、何時からの回を買ったの？"
+            "jp": "すみません、この漢字の読み方を教えてください。"
           }
         ],
-        "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+        "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
         "options": [
-          "2",
           "1",
+          "2",
           "3"
         ],
         "answer": 2,
-        "explanation": "Pertanyaan menanyakan jam tayang yang dibeli, bukan lokasi bioskop atau jumlah tiket. Pilihan ketiga memberikan waktu mulai film.",
+        "explanation": "Permintaannya adalah memberitahukan cara membaca kanji. Respons yang tepat adalah menyebutkan bacaannya: 「けん」と読みますよ。",
         "itemType": "quick-response",
         "listeningPart": 4,
         "responseMode": "audio-only-options",
         "spokenOptions": [
-          "二枚買ったよ。",
-          "駅の近くの映画館だよ。",
-          "六時からの回だよ。"
+          "日本語の本です。",
+          "漢字を書きました。",
+          "「けん」と読みますよ。"
         ],
         "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "映画のチケット、何時からの回を買ったの？",
+            "jp": "問題四です。これから短い話を聞きます。それに対する返事として、最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "すみません、この漢字の読み方を教えてください。",
             "pauseAfterMs": 650
           },
           {
-            "speaker": "male",
-            "jp": "一番、駅の近くの映画館だよ。",
+            "speaker": "female",
+            "jp": "一番。日本語の本です。",
             "pauseAfterMs": 1000
           },
           {
-            "speaker": "male",
-            "jp": "二番、二枚買ったよ。",
+            "speaker": "female",
+            "jp": "二番。漢字を書きました。",
             "pauseAfterMs": 1000
           },
           {
-            "speaker": "male",
-            "jp": "三番、六時からの回だよ。",
+            "speaker": "female",
+            "jp": "三番。「けん」と読みますよ。",
             "pauseAfterMs": 1000
           }
         ]
       },
       {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q27.mp3",
-        "dialogue": [
-          {
-            "speaker": "Pria",
-            "jp": "すみません。この「駅」という漢字は、何と読みますか。"
-          }
-        ],
-        "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
-        "options": [
-          "3",
-          "2",
-          "1"
-        ],
-        "answer": 1,
-        "explanation": "Pembicara menanyakan cara membaca kanji 駅. Pilihan kedua memberikan bacaan yang benar, yaitu えき.",
-        "itemType": "quick-response",
-        "listeningPart": 4,
-        "responseMode": "audio-only-options",
-        "spokenOptions": [
-          "駅まで歩いて行きました。",
-          "「駅」は「えき」と読みます。",
-          "駅の近くにあります。"
-        ],
-        "audioScript": [
-          {
-            "speaker": "narrator",
-            "jp": "すみません。この「駅」という漢字は、何と読みますか。",
-            "pauseAfterMs": 650
-          },
-          {
-            "speaker": "female",
-            "jp": "一番。駅の近くにあります。",
-            "pauseAfterMs": 1000
-          },
-          {
-            "speaker": "female",
-            "jp": "二番。「駅」は「えき」と読みます。",
-            "pauseAfterMs": 1000
-          },
-          {
-            "speaker": "female",
-            "jp": "三番。駅まで歩いて行きました。",
-            "pauseAfterMs": 1000
-          }
-        ]
-      },
-      {
-        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q28.mp3",
         "dialogue": [
           {
             "speaker": "Wanita",
-            "jp": "部長にこの書類を渡しておいてくれませんか。"
+            "jp": "もう少しゆっくり話してください。"
           }
         ],
-        "question": "いちばんいい<ruby>答<rt>こた</rt></ruby>えを<ruby>選<rt>えら</rt></ruby>んでください。",
+        "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
         "options": [
           "1",
-          "3",
-          "2"
+          "2",
+          "3"
         ],
-        "answer": 0,
-        "explanation": "Pembicara meminta agar dokumen disampaikan kepada kepala bagian. Respons pertama menerima tugas dan menyebutkan kapan dokumen akan diberikan.",
+        "answer": 2,
+        "explanation": "Pembicara meminta lawan bicara berbicara lebih lambat. Respons yang tepat adalah mengulang dengan lebih jelas: すみません、もう一度言います。",
         "itemType": "quick-response",
         "listeningPart": 4,
         "responseMode": "audio-only-options",
         "spokenOptions": [
-          "はい。午後お会いしたときに渡しておきます。",
-          "この書類は昨日受け取りました。",
-          "部長は今、会議室にいますよ。"
+          "早く話してください。",
+          "はい、よく聞こえます。",
+          "すみません、もう一度言います。"
         ],
         "audioScript": [
           {
             "speaker": "narrator",
-            "jp": "部長にこの書類を渡しておいてくれませんか。",
+            "jp": "問題四です。これから短い話を聞きます。それに対する返事として、最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "もう少しゆっくり話してください。",
             "pauseAfterMs": 650
           },
           {
-            "speaker": "male",
-            "jp": "一番。はい。午後お会いしたときに渡しておきます。",
+            "speaker": "female",
+            "jp": "一番。早く話してください。",
             "pauseAfterMs": 1000
           },
           {
-            "speaker": "male",
-            "jp": "二番。部長は今、会議室にいますよ。",
+            "speaker": "female",
+            "jp": "二番。はい、よく聞こえます。",
             "pauseAfterMs": 1000
           },
           {
-            "speaker": "male",
-            "jp": "三番。この書類は昨日受け取りました。",
+            "speaker": "female",
+            "jp": "三番。すみません、もう一度言います。",
+            "pauseAfterMs": 1000
+          }
+        ]
+      },
+      {
+        "dialogue": [
+          {
+            "speaker": "Wanita",
+            "jp": "会議は三時からでしたよね。"
+          }
+        ],
+        "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "Pembicara memastikan rapat dimulai pukul tiga. Karena ingin mengoreksi, respons yang tepat adalah いいえ、二時からですよ。",
+        "itemType": "quick-response",
+        "listeningPart": 4,
+        "responseMode": "audio-only-options",
+        "spokenOptions": [
+          "はい、三時に行きます。",
+          "いいえ、二時からですよ。",
+          "会議室はどこですか。"
+        ],
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題四です。これから短い話を聞きます。それに対する返事として、最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "会議は三時からでしたよね。",
+            "pauseAfterMs": 650
+          },
+          {
+            "speaker": "female",
+            "jp": "一番。はい、三時に行きます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "female",
+            "jp": "二番。いいえ、二時からですよ。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "female",
+            "jp": "三番。会議室はどこですか。",
+            "pauseAfterMs": 1000
+          }
+        ]
+      },
+      {
+        "dialogue": [
+          {
+            "speaker": "Wanita",
+            "jp": "この店、いつも人が多いですね。"
+          }
+        ],
+        "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "Pembicara menyatakan bahwa toko itu selalu ramai. Respons yang setuju dan wajar adalah ええ、人気があるからですね。",
+        "itemType": "quick-response",
+        "listeningPart": 4,
+        "responseMode": "audio-only-options",
+        "spokenOptions": [
+          "ええ、人気があるからですね。",
+          "いいえ、いつも少ないです。",
+          "今日は休みですよ。"
+        ],
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題四です。これから短い話を聞きます。それに対する返事として、最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "この店、いつも人が多いですね。",
+            "pauseAfterMs": 650
+          },
+          {
+            "speaker": "female",
+            "jp": "一番。ええ、人気があるからですね。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "female",
+            "jp": "二番。いいえ、いつも少ないです。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "female",
+            "jp": "三番。今日は休みですよ。",
+            "pauseAfterMs": 1000
+          }
+        ]
+      },
+      {
+        "dialogue": [
+          {
+            "speaker": "Wanita",
+            "jp": "レポート、もう書きましたか。"
+          }
+        ],
+        "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "Pertanyaan menanyakan apakah laporan sudah ditulis. Jawaban いいえ、これから書きます berarti belum dan akan ditulis sekarang.",
+        "itemType": "quick-response",
+        "listeningPart": 4,
+        "responseMode": "audio-only-options",
+        "spokenOptions": [
+          "はい、もう読みました。",
+          "いいえ、これから書きます。",
+          "ええ、とても上手です。"
+        ],
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題四です。これから短い話を聞きます。それに対する返事として、最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "レポート、もう書きましたか。",
+            "pauseAfterMs": 650
+          },
+          {
+            "speaker": "female",
+            "jp": "一番。はい、もう読みました。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "female",
+            "jp": "二番。いいえ、これから書きます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "female",
+            "jp": "三番。ええ、とても上手です。",
+            "pauseAfterMs": 1000
+          }
+        ]
+      },
+      {
+        "dialogue": [
+          {
+            "speaker": "Wanita",
+            "jp": "田中さんは明日来ますか。"
+          }
+        ],
+        "question": "いちばんいい<ruby>答え<rt>こたえ</rt></ruby>を<ruby>選んで<rt>えらんで</rt></ruby>ください。",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "Pertanyaan menanyakan apakah Tanaka akan datang besok. Respons いいえ、来ないそうですよ sesuai karena menyatakan informasi bahwa Tanaka tidak akan datang.",
+        "itemType": "quick-response",
+        "listeningPart": 4,
+        "responseMode": "audio-only-options",
+        "spokenOptions": [
+          "いいえ、来ないそうですよ。",
+          "はい、昨日来ました。",
+          "明日は休みですから来ます。"
+        ],
+        "audioScript": [
+          {
+            "speaker": "narrator",
+            "jp": "問題四です。これから短い話を聞きます。それに対する返事として、最もよいものを一つ選んでください。選択肢は一回だけ読みます。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "narrator",
+            "jp": "田中さんは明日来ますか。",
+            "pauseAfterMs": 650
+          },
+          {
+            "speaker": "female",
+            "jp": "一番。いいえ、来ないそうですよ。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "female",
+            "jp": "二番。はい、昨日来ました。",
+            "pauseAfterMs": 1000
+          },
+          {
+            "speaker": "female",
+            "jp": "三番。明日は休みですから来ます。",
             "pauseAfterMs": 1000
           }
         ]

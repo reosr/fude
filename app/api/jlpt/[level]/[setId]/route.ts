@@ -72,8 +72,9 @@ export async function GET(
           void _answer;
           void _explanation;
           void _correctOrder;
-          // Sementara hanya N3, supaya pembahasan N4/N5 tidak berubah.
-          return normalizedLevel === "N3" && sectionId === "listening"
+          // Naskah audio (N3/N4/N5) hanya boleh dikirim setelah ujian dinilai.
+          return ["N3", "N4", "N5"].includes(normalizedLevel) &&
+            sectionId === "listening"
             ? stripListeningSecrets(rest)
             : rest;
         });

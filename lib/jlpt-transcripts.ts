@@ -9,10 +9,17 @@ export interface JLPTTranscript {
 
 // Dipakai route set: buang naskah audio sebelum dikirim ke browser.
 export function stripListeningSecrets(question: RawQuestion): RawQuestion {
-  const { dialogue: _dialogue, spokenQuestion: _spokenQuestion, spokenOptions: _spokenOptions, ...rest } = question;
+  const {
+    dialogue: _dialogue,
+    spokenQuestion: _spokenQuestion,
+    spokenOptions: _spokenOptions,
+    audioScript: _audioScript,
+    ...rest
+  } = question;
   void _dialogue;
   void _spokenQuestion;
   void _spokenOptions;
+  void _audioScript;
   // Pada Quick Response, field question berisi prompt audionya.
   if (
     rest.responseMode === "audio-only-options" ||
