@@ -107,10 +107,16 @@ export function levelForXp(totalXp: number): number {
 // Migrasi tamu -> akun.
 // Nilai EXP/token tamu tidak boleh dipercaya mentah dari klien. Server
 // menghitung ulang dari daftar reward ID yang dikenal dan cocok dengan data
-// materi sungguhan, memakai tarif tetap yang sama dengan aturan hadiah.
+// materi yang memang bisa diakses tamu, memakai tarif tetap yang sama dengan
+// aturan hadiah.
+//
+// Tamu gratis hanya bisa mengakses: Bab 1 Minna, JLPT N5 Set 1, Irodori
+// Pelajaran 1 tiap jalur, cerita (/baca), Ungkapan Praktis, dan kosakata
+// Bab 1. Konten lain (Bab 2+, N3, JLPT Set 2+, Irodori Pelajaran 2+, Oni,
+// gacha) wajib login sehingga tidak ikut dimigrasikan.
 // ---------------------------------------------------------------------------
 
-export const GUEST_MIGRATION_MAX_CHAPTER = 91; // 50 Minna + 41 N3
+export const GUEST_MIGRATION_MAX_CHAPTER = 1; // hanya Bab 1 Minna
 
 export type GuestMigrationContent = {
   jlptSetIds: Set<string>;
@@ -118,13 +124,12 @@ export type GuestMigrationContent = {
   storyIds: Set<string>;
   practicalIds: Set<string>;
   vocabKeys: Set<string>;
-  maxOniArc: number;
 };
 
 export type GuestMigrationRewards = {
   xp: number;
   tokens: number;
-  /** Bab Minna berurutan (1..50) yang bukti hadiahnya lengkap. */
+  /** Bab Minna berurutan yang bukti hadiahnya lengkap (tamu: hanya bab 1). */
   completedChapters: number[];
   /** Reward ID yang boleh ditandai sudah diklaim setelah migrasi. */
   rewardIds: string[];
@@ -169,8 +174,12 @@ export function computeGuestMigrationRewards(params: {
   let derivedTokens = 0;
   const chaptersWithXp = new Set<number>();
   const chaptersWithToken = new Set<number>();
+  const rewardIds = new Set<string>();
+  const track = (rewardId: string) => {
+    if (rewardIds.size < GUEST_MIGRATION_MAX_REWARD_IDS) rewardIds.add(rewardId);
+  };
 
-  // --- EXP dari hadiah konten yang benar-benar ada ---
+  // --- EXP dari hadiah konten yang bisa diakses tamu ---
   for (const rewardId of xpSet) {
     const babMatch = /^bab:(\d{1,3})$/.exec(rewardId);
     if (babMatch) {
@@ -178,6 +187,7 @@ export function computeGuestMigrationRewards(params: {
       if (bab >= 1 && bab <= GUEST_MIGRATION_MAX_CHAPTER) {
         derivedXp += BAB_COMPLETION_XP;
         chaptersWithXp.add(bab);
+        track(rewardId);
       }
       continue;
     }
@@ -186,6 +196,7 @@ export function computeGuestMigrationRewards(params: {
     if (irodoriMatch) {
       if (content.irodoriLessonIds.has(irodoriMatch[1])) {
         derivedXp += IRODORI_LESSON_COMPLETION_XP;
+        track(rewardId);
       }
       continue;
     }
@@ -194,6 +205,7 @@ export function computeGuestMigrationRewards(params: {
     if (storyMatch) {
       if (content.storyIds.has(storyMatch[1])) {
         derivedXp += READING_STORY_COMPLETION_XP;
+        track(rewardId);
       }
       continue;
     }
@@ -202,6 +214,7 @@ export function computeGuestMigrationRewards(params: {
     if (practicalMatch) {
       if (content.practicalIds.has(practicalMatch[1])) {
         derivedXp += PRACTICAL_CATEGORY_COMPLETION_XP;
+        track(rewardId);
       }
       continue;
     }
@@ -210,6 +223,7 @@ export function computeGuestMigrationRewards(params: {
     if (vocabMatch) {
       if (content.vocabKeys.has(vocabMatch[1])) {
         derivedXp += VOCAB_PRACTICE_XP;
+        track(rewardId);
       }
     }
   }
@@ -220,12 +234,15 @@ export function computeGuestMigrationRewards(params: {
       xpSet.has(`jlpt:${setId}`) || xpSet.has(`jlpt-completion:${setId}`);
     if (!hasCompletion) continue;
     derivedXp += JLPT_COMPLETION_XP;
+    if (xpSet.has(`jlpt:${setId}`)) track(`jlpt:${setId}`);
+    if (xpSet.has(`jlpt-completion:${setId}`)) track(`jlpt-completion:${setId}`);
     if (xpSet.has(`jlpt-high-score:${setId}`)) {
       derivedXp += JLPT_HIGH_SCORE_BONUS_XP;
+      track(`jlpt-high-score:${setId}`);
     }
   }
 
-  // --- Token dari hadiah yang dikenal ---
+  // --- Token dari hadiah yang bisa diakses tamu ---
   for (const rewardId of tokenSet) {
     const chapterMatch = /^chapter:(\d{1,3})$/.exec(rewardId);
     if (chapterMatch) {
@@ -233,19 +250,7 @@ export function computeGuestMigrationRewards(params: {
       if (bab >= 1 && bab <= GUEST_MIGRATION_MAX_CHAPTER) {
         derivedTokens += CHAPTER_TOKEN_REWARD;
         chaptersWithToken.add(bab);
-      }
-      continue;
-    }
-
-    const milestoneMatch = /^chapter-milestone:(\d{1,3})$/.exec(rewardId);
-    if (milestoneMatch) {
-      const bab = Number(milestoneMatch[1]);
-      if (
-        bab >= 10 &&
-        bab <= GUEST_MIGRATION_MAX_CHAPTER &&
-        bab % 10 === 0
-      ) {
-        derivedTokens += CHAPTER_MILESTONE_TOKEN_BONUS;
+        track(rewardId);
       }
       continue;
     }
@@ -254,34 +259,25 @@ export function computeGuestMigrationRewards(params: {
     if (perfectMatch) {
       if (content.jlptSetIds.has(perfectMatch[1])) {
         derivedTokens += JLPT_PERFECT_TOKEN_REWARD;
+        track(rewardId);
       }
       continue;
     }
-
-    const levelMatch = /^jlpt-level:(N[1-5])$/.exec(rewardId);
-    if (levelMatch) {
-      derivedTokens += JLPT_LEVEL_TOKEN_REWARDS[levelMatch[1]] ?? 0;
-    }
   }
 
-  // Arc Oni dihitung berurutan dari arc 1 supaya arc yang dilompati ditolak.
-  let arc = 1;
-  while (arc <= content.maxOniArc && tokenSet.has(`oni-arc:${arc}`)) {
-    derivedTokens += ONI_ARC_TOKEN_MAX;
-    arc += 1;
-  }
-
+  // Hadiah di luar konten gratis tamu tidak dihitung:
+  // - milestone bab butuh Bab 10, level JLPT butuh N4+, Oni & gacha wajib login;
+  // - token level-up sudah diberikan otomatis oleh fude_economy_grant saat EXP
+  //   migrasi dikreditkan (5 token per level), jadi tidak dihitung dari klaim.
   derivedXp = Math.min(derivedXp, GUEST_MIGRATION_MAX_XP);
-
-  // Token level-up tidak dihitung dari klaim tamu: fude_economy_grant sudah
-  // memberikannya otomatis saat EXP migrasi dikreditkan (5 token per level),
-  // jadi menghitungnya lagi di sini akan menggandakan hadiah.
 
   // Bab Minna terverifikasi: prefix berurutan yang punya bukti EXP + token.
   const completedChapters: number[] = [];
-  for (let bab = 1; bab <= 50; bab += 1) {
+  for (let bab = 1; bab <= GUEST_MIGRATION_MAX_CHAPTER; bab += 1) {
     if (chaptersWithXp.has(bab) && chaptersWithToken.has(bab)) {
       completedChapters.push(bab);
+      track(`bab:${bab}`);
+      track(`chapter:${bab}`);
     } else {
       break;
     }
@@ -295,18 +291,6 @@ export function computeGuestMigrationRewards(params: {
     params.clientTokenBalance,
     GUEST_MIGRATION_MAX_TOKENS
   );
-
-  const rewardIds = new Set<string>();
-  for (const rewardId of [...xpRewards, ...tokenRewards]) {
-    if (isServerTrackedRewardId(rewardId) && rewardIds.size < GUEST_MIGRATION_MAX_REWARD_IDS) {
-      rewardIds.add(rewardId);
-    }
-  }
-  for (const bab of completedChapters) {
-    rewardIds.add(`bab:${bab}`);
-    rewardIds.add(`chapter:${bab}`);
-    if (bab % 10 === 0) rewardIds.add(`chapter-milestone:${bab}`);
-  }
 
   return {
     xp: Math.min(derivedXp, clientXp),

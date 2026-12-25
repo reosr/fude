@@ -5,8 +5,6 @@ import path from "node:path";
 import { enforceApiRateLimit, jsonError, readJsonBody, MAX_AI_BODY_BYTES } from "@/lib/api-security";
 import {
   GUEST_MIGRATION_MAX_REWARD_IDS,
-  ONI_ARC_SIZE,
-  ONI_WORDS_PER_LEVEL,
   computeGuestMigrationRewards,
   type GuestMigrationContent,
 } from "@/lib/economy-rules";
@@ -19,45 +17,34 @@ import {
 const MAX_MIGRATE_BODY_BYTES = MAX_AI_BODY_BYTES * 8;
 const CLAIM_INSERT_BATCH = 500;
 
-const CHUNK_FILES = [
-  "bab-chunk-1-to-10.json",
-  "bab-chunk-11-to-20.json",
-  "bab-chunk-21-to-30.json",
-  "bab-chunk-31-to-40.json",
-  "bab-chunk-41-to-50.json",
-];
-
-const KANJI_RE = /[\u4e00-\u9fff]/;
-const BAD_VOCAB_RE = /[～\s（）()・、。]/;
-
 async function readJson<T>(file: string): Promise<T> {
   const raw = await readFile(path.join(process.cwd(), "data", file), "utf8");
   return JSON.parse(raw) as T;
 }
 
 type VocabEntry = { kanji?: string; kana?: string };
-type VocabGroup = { vocab?: VocabEntry[] };
+type VocabGroup = { bab?: number; vocab?: VocabEntry[] };
 
-// Kumpulan ID konten yang benar-benar ada di materi. Reward ID di luar daftar
-// ini tidak dihitung saat migrasi tamu -> akun.
+// Kumpulan ID konten GRATIS yang bisa diakses tamu. Reward ID di luar daftar
+// ini (Bab 2+, N3, JLPT Set 2+, Irodori Pelajaran 2+, Oni, gacha) tidak
+// dihitung saat migrasi tamu -> akun karena memang wajib login.
+// - JLPT: hanya N5 Set 1
+// - Irodori: hanya Pelajaran 1 tiap jalur (4 lesson)
+// - Kosakata: hanya Bab 1 Minna (chunk 1, grup bab 1)
+// - Cerita (/baca) & Ungkapan Praktis: semuanya gratis untuk tamu
 async function loadMigrationContent(): Promise<GuestMigrationContent> {
-  const [jlptIndex, stories, practical, irodori, vocabIndex, ...chunkLists] =
-    await Promise.all([
-      readJson<Array<{ sets?: Array<{ id?: string }> }>>("jlpt-index.json"),
-      readJson<Array<{ id?: string }>>("story-index.json"),
-      readJson<Array<{ id?: string }>>("practical-vocab.json"),
-      readJson<Array<{ lessonId?: string }>>("irodori-vocab.json"),
-      readJson<VocabGroup[]>("vocab-index.json"),
-      ...CHUNK_FILES.map((file) => readJson<VocabGroup[]>(file)),
-      readJson<VocabGroup[]>("n3-bunpou.json"),
-    ]);
+  const [jlptIndex, stories, practical, irodori, chunkFirst] = await Promise.all([
+    readJson<Array<{ level?: string; sets?: Array<{ id?: string }> }>>("jlpt-index.json"),
+    readJson<Array<{ id?: string }>>("story-index.json"),
+    readJson<Array<{ id?: string }>>("practical-vocab.json"),
+    readJson<Array<{ lessonId?: string; lessonNumber?: number }>>("irodori-vocab.json"),
+    readJson<VocabGroup[]>("bab-chunk-1-to-10.json"),
+  ]);
 
   const jlptSetIds = new Set<string>();
-  for (const level of jlptIndex) {
-    for (const set of level.sets ?? []) {
-      if (typeof set.id === "string") jlptSetIds.add(set.id);
-    }
-  }
+  const n5 = jlptIndex.find((level) => level.level === "N5");
+  const firstN5Set = n5?.sets?.[0]?.id;
+  if (typeof firstN5Set === "string") jlptSetIds.add(firstN5Set);
 
   const storyIds = new Set<string>();
   for (const story of stories) {
@@ -71,36 +58,20 @@ async function loadMigrationContent(): Promise<GuestMigrationContent> {
 
   const irodoriLessonIds = new Set<string>();
   for (const lesson of irodori) {
-    if (typeof lesson.lessonId === "string") irodoriLessonIds.add(lesson.lessonId);
+    if (lesson.lessonNumber === 1 && typeof lesson.lessonId === "string") {
+      irodoriLessonIds.add(lesson.lessonId);
+    }
   }
 
   const vocabKeys = new Set<string>();
-  for (const group of chunkLists.flat()) {
-    for (const entry of group?.vocab ?? []) {
+  for (const group of chunkFirst) {
+    if (group.bab !== 1) continue;
+    for (const entry of group.vocab ?? []) {
       if (typeof entry.kanji === "string" && typeof entry.kana === "string") {
         vocabKeys.add(`${entry.kanji}:${entry.kana}`);
       }
     }
   }
-
-  // Batas arc Oni mengikuti jumlah level sah dari data kosakata (sama seperti
-  // perhitungan di /api/economy/oni).
-  const seenKanji = new Set<string>();
-  for (const group of vocabIndex) {
-    for (const item of group.vocab ?? []) {
-      const kanji = item.kanji?.trim();
-      const kana = item.kana?.trim();
-      if (!kanji || !kana || !KANJI_RE.test(kanji) || kanji === kana) continue;
-      if (BAD_VOCAB_RE.test(kanji) || BAD_VOCAB_RE.test(kana)) continue;
-      if (kanji.length > 6 || kana.length > 10) continue;
-      seenKanji.add(`${kanji}|${kana}`);
-    }
-  }
-  const maxLevel = Math.max(
-    1,
-    Math.ceil(seenKanji.size / ONI_WORDS_PER_LEVEL)
-  );
-  const maxOniArc = Math.max(1, Math.ceil(maxLevel / ONI_ARC_SIZE));
 
   return {
     jlptSetIds,
@@ -108,7 +79,6 @@ async function loadMigrationContent(): Promise<GuestMigrationContent> {
     storyIds,
     practicalIds,
     vocabKeys,
-    maxOniArc,
   };
 }
 
