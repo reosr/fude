@@ -3477,6 +3477,9 @@
   flex-direction: column;
   width: 100%;
   max-width: 780px;
+  /* Tinggi tetap: kartu yang menyusul saat idle tidak boleh mengubah tinggi panel
+     (kalau berubah, panel yang di-center ikut loncat naik-turun). */
+  height: 92dvh;
   max-height: 92dvh;
   overflow: hidden;
   border-radius: 30px 30px 0 0;
@@ -3490,6 +3493,7 @@
 }
 @media (min-width: 640px) {
   .fsd-panel {
+    height: min(88dvh, 1020px);
     max-height: 88dvh;
     border-bottom: 1px solid rgb(var(--fp-gold) / 0.28);
     border-radius: 30px;
