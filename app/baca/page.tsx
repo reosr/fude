@@ -12,6 +12,7 @@ import { loadStory } from "../../data/story-loaders";
 import type { StoryDetail } from "../../data/story-types";
 import { completeReadingStory, useStudyProgress } from "@/lib/study-progress";
 import { getFudeProfile, saveFudeProfile } from "@/lib/gamification";
+import { assetUrl } from "@/lib/asset-url";
 import JapaneseReading from "@/components/JapaneseReading";
 import SlidingTabs from "@/components/SlidingTabs";
 import "../profil/fude-profile-themes.css";
@@ -271,7 +272,7 @@ export default function Baca() {
     stopAudio();
     isPlayingRef.current = true;
     setIsPlaying(true);
-    const url = `/audio/${storyId}-${index + 1}.mp3`;
+    const url = assetUrl(`/audio/${storyId}-${index + 1}.mp3`);
     await playOne(url, index, speedRef.current);
     if (isPlayingRef.current) {
       setIsPlaying(false);
@@ -830,6 +831,4 @@ export default function Baca() {
           </div>
         </section>
       )}
-    </div>
-  );
-}
+    </div>

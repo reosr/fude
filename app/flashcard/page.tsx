@@ -18,6 +18,7 @@ import { typeBadgeClass } from "../../components/verbType";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import BackButton from "@/components/BackButton";
+import { assetUrl } from "@/lib/asset-url";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
@@ -352,7 +353,7 @@ useEffect(() => {
       window.speechSynthesis?.cancel();
 
       const audioUrl = sourceFilter === "irodori" ? card.audioUrl : card.minnaAudioUrl;
-      const audio = new Audio(audioUrl || `/audio/vocab/${encodeURIComponent(card.kana)}.mp3`);
+      const audio = new Audio(assetUrl(audioUrl || `/audio/vocab/${encodeURIComponent(card.kana)}.mp3`));
       audio.playbackRate = speed;
       audio.preservesPitch = true;
       audioRef.current = audio;
@@ -1032,6 +1033,4 @@ useEffect(() => {
         </div>
       )}
     </div>
-    </>
-  );
-}
+    </

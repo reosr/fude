@@ -28,6 +28,7 @@ import KanaPractice from "@/components/KanaPractice";
 import LoginPrompt from "@/components/LoginPrompt";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { assetUrl } from "@/lib/asset-url";
 import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
 import LessonV2 from "@/components/lesson/LessonV2";
 import LessonSession from "@/components/lesson/LessonSession";
@@ -530,7 +531,7 @@ export default function Home() {
       window.speechSynthesis.speak(utterance);
     };
 
-    const audioUrl = MINNA_VOCAB_AUDIO_INDEX[key];
+    const audioUrl = assetUrl(MINNA_VOCAB_AUDIO_INDEX[key]);
     if (!audioUrl) {
       speakFallback();
       return;
@@ -557,7 +558,7 @@ const playAudio = () => {
 
   kanaAudioRef.current?.pause();
   const kana = activeKana.kanji;
-  const audio = new Audio(`/audio/kana/${encodeURIComponent(kana)}.mp3`);
+  const audio = new Audio(assetUrl(`/audio/kana/${encodeURIComponent(kana)}.mp3`));
   kanaAudioRef.current = audio;
   audio.playbackRate = speed;
   audio.preservesPitch = true;
@@ -1388,7 +1389,4 @@ const playAudio = () => {
           </div>
         </div>
       )}
-    </div>
-    </>
-  );
-}
+    <

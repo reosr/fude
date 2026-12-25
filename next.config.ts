@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 
 const isDev = process.env.NODE_ENV !== "production";
 
+// Supabase project host: dipakai CSP dan next/image untuk aset Storage publik
+// (bucket fude-assets berisi audio & gambar).
+const SUPABASE_HOST = "https://pehkzhezdstqjtnhxjzn.supabase.co";
+
 // CSP enforced in all environments. Inline scripts are still allowed because
 // Next.js hydration uses inline script tags; other directives stay strict.
 const contentSecurityPolicy = [
@@ -13,8 +17,8 @@ const contentSecurityPolicy = [
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' data: https://fonts.gstatic.com",
-  "img-src 'self' data: blob: https://lh3.googleusercontent.com https://images.unsplash.com",
-  "media-src 'self' data: blob:",
+  `img-src 'self' data: blob: ${SUPABASE_HOST} https://lh3.googleusercontent.com https://images.unsplash.com`,
+  `media-src 'self' data: blob: ${SUPABASE_HOST}`,
   `connect-src 'self' https://pehkzhezdstqjtnhxjzn.supabase.co wss://pehkzhezdstqjtnhxjzn.supabase.co https://unpkg.com${isDev ? " ws://localhost:* ws://127.0.0.1:*" : ""}`,
   "frame-src 'self' https://accounts.google.com",
   "worker-src 'self' blob:",
@@ -87,6 +91,15 @@ const nextConfig: NextConfig = {
     "/api/quiz/vocab": [
       "./data/n3-bunpou.json",
       "./data/bab-chunk-*.json",
+    ],
+  },
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "pehkzhezdstqjtnhxjzn.supabase.co",
+        pathname: "/storage/v1/object/public/**",
+      },
     ],
   },
   /* config options here */
