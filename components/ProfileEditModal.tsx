@@ -13,8 +13,14 @@ import ProfilePhotoEditor, {
 } from "@/components/ProfilePhotoEditor";
 import ProfilePicture from "@/components/ProfilePicture";
 import RankFrame from "@/components/RankFrame";
+import {
+  clampPlayerName,
+  countPlayerNameChars,
+  normalizePlayerName,
+  PLAYER_NAME_MAX_LENGTH,
+} from "@/lib/player-name";
 
-const MAX_NAME_LENGTH = 24;
+const MAX_NAME_LENGTH = PLAYER_NAME_MAX_LENGTH;
 
 // Ukuran asli RankFrame di kartu profil adalah 164px. Di pratinjau kartu ini
 // dipakai apa adanya lalu diperkecil dengan transform, jadi bentuk ornamen
@@ -183,7 +189,7 @@ function ModalBody({
   onChoosePhoto,
   onPickFile,
 }: Props) {
-  const [name, setName] = useState(profileName);
+  const [name, setName] = useState(() => normalizePlayerName(profileName));
   const [settings, setSettings] = useState<ProfilePhotoSettings>(profileSettings);
   const [confirmDiscard, setConfirmDiscard] = useState(false);
 
@@ -269,6 +275,7 @@ function ModalBody({
   }
 
   const trimmedName = name.trim();
+  const nameCharCount = countPlayerNameChars(name);
 
   return (
     <div
@@ -450,18 +457,17 @@ function ModalBody({
                 id="profile-name"
                 type="text"
                 value={name}
-                maxLength={MAX_NAME_LENGTH}
                 placeholder=" "
                 autoComplete="nickname"
                 aria-invalid={saveError ? true : undefined}
-                onChange={(event) => setName(event.target.value)}
+                onChange={(event) => setName(clampPlayerName(event.target.value))}
                 onKeyDown={(event) => {
                   if (event.key === "Enter" && !event.nativeEvent.isComposing) {
                     event.preventDefault();
                     handleSave();
                   }
                 }}
-                className="peer w-full rounded-2xl border border-[rgb(var(--fp-input-border)/0.8)] bg-[rgb(var(--fp-bg))] pb-2.5 pl-4 pr-14 pt-6 text-base text-[rgb(var(--fp-text))] outline-none transition-[border-color,box-shadow] duration-200 focus:border-[rgb(var(--fp-gold-bright)/0.9)] focus:shadow-[0_0_0_3px_rgb(var(--fp-accent)/0.16)]"
+                className="peer w-full rounded-2xl border border-[rgb(var(--fp-input-border)/0.8)] bg-[rgb(var(--fp-bg))] pb-2.5 pl-4 pr-24 pt-6 text-base text-[rgb(var(--fp-text))] outline-none transition-[border-color,box-shadow] duration-200 focus:border-[rgb(var(--fp-gold-bright)/0.9)] focus:shadow-[0_0_0_3px_rgb(var(--fp-accent)/0.16)]"
               />
               <label
                 htmlFor="profile-name"
@@ -469,8 +475,18 @@ function ModalBody({
               >
                 Nama pemain <span className="font-mincho">名前</span>
               </label>
-              <span className="absolute right-3 top-1/2 -translate-y-1/2">
-                <CountRing value={name.length} max={MAX_NAME_LENGTH} />
+              <span className="absolute right-3 top-1/2 flex -translate-y-1/2 items-center gap-1.5">
+                <span
+                  aria-hidden="true"
+                  className={`text-[11px] font-bold tabular-nums ${
+                    nameCharCount >= MAX_NAME_LENGTH
+                      ? "text-[rgb(var(--fp-accent))]"
+                      : "text-[rgb(var(--fp-dim))]"
+                  }`}
+                >
+                  {nameCharCount}/{MAX_NAME_LENGTH}
+                </span>
+                <CountRing value={nameCharCount} max={MAX_NAME_LENGTH} />
               </span>
             </div>
 

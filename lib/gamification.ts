@@ -3,6 +3,7 @@ import type { LessonSessionsProgress } from "./lesson-session-progress";
 import { getFudeSyncAccount } from "./supabase/account-guard";
 import { getN3Progress, getProgress } from "./progress";
 import { ignoreDailyXp } from "./daily-activity";
+import { normalizePlayerName } from "./player-name";
 
 // Akun yang login memakai ekonomi server. Fungsi hadiah lokal tidak boleh
 // mengubah saldo; server mengirim saldo resmi lewat lib/server-economy.ts.
@@ -2077,11 +2078,7 @@ export function getFudeProfile(): FudeProfile {
     const parsed = JSON.parse(raw);
 
     return {
-      name:
-        typeof parsed.name === "string" &&
-        parsed.name.trim()
-          ? parsed.name
-          : DEFAULT_PROFILE.name,
+      name: normalizePlayerName(parsed.name) || DEFAULT_PROFILE.name,
 
       avatar:
         typeof parsed.avatar === "string"
@@ -2214,9 +2211,16 @@ export function saveFudeProfile(
 
   const current = getFudeProfile();
 
+  // Nama selalu dinormalisasi ke batas karakter, termasuk dari pemanggil lain.
+  const nextName =
+    updates.name !== undefined
+      ? normalizePlayerName(updates.name) || current.name
+      : current.name;
+
   const updated: FudeProfile = {
     ...current,
     ...updates,
+    name: nextName,
   };
 
   localStorage.setItem(

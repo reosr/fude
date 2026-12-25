@@ -30,6 +30,7 @@ import {
   getLevelInfo,
   saveFudeProfile,
 } from "@/lib/gamification";
+import { normalizePlayerName } from "@/lib/player-name";
 
 function getSuggestedProfileName(user: User): string | null {
   const metadataName = [
@@ -63,7 +64,7 @@ function getSuggestedProfileName(user: User): string | null {
       .join(" ");
   }
 
-  const cleanName = candidate.replace(/\s+/g, " ").trim().slice(0, 24).trim();
+  const cleanName = normalizePlayerName(candidate);
 
   if (
     !cleanName ||

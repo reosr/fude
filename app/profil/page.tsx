@@ -41,6 +41,7 @@ import "./profil.css";
 import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
 import FrameSelector from "@/components/FrameSelector";
 import { setAuraModalOpen } from "@/lib/use-aura-pause";
+import { normalizePlayerName } from "@/lib/player-name";
 import ProfileScreen from "./ProfileScreen";
 
 const PROFILE_DESCRIPTION = "Pelajar bahasa Jepang di Fude";
@@ -562,7 +563,7 @@ export default function Profil() {
     draftName: string,
     draftPhotoSettings: ProfilePhotoSettings
   ) => {
-    const cleanName = draftName.trim().slice(0, 24);
+    const cleanName = normalizePlayerName(draftName);
 
     if (!cleanName) {
       setSaveError("Nama tidak boleh kosong.");

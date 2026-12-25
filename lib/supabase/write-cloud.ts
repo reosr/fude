@@ -1,4 +1,6 @@
 import { createClient } from "./client";
+import { DEFAULT_PROFILE } from "../gamification";
+import { normalizePlayerName } from "../player-name";
 import type { MergedFudeData } from "./merge";
 import type { CloudFudeData } from "./read-cloud";
 
@@ -59,7 +61,7 @@ export async function writeCloudFudeData(
   const now = new Date().toISOString();
 
   const profile = {
-    name: data.profile.name,
+    name: normalizePlayerName(data.profile.name) || DEFAULT_PROFILE.name,
     avatar: data.profile.avatar,
     themeId: data.profile.themeId ?? "default",
     equippedBadgeId: data.profile.equippedBadgeId ?? null,

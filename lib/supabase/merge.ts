@@ -1,4 +1,5 @@
-import { isFudeThemeId, RANKS, XP_KEY } from "../gamification";
+import { DEFAULT_PROFILE, isFudeThemeId, RANKS, XP_KEY } from "../gamification";
+import { normalizePlayerName } from "../player-name";
 import { isMemorizedVocabKey } from "../vocab-identity";
 import type {
   FudeProfile,
@@ -215,9 +216,9 @@ function mergeProfile(
 
   const cloudProfile = {
     name:
-      typeof cloud.name === "string" && cloud.name.trim()
-        ? cloud.name
-        : local.name,
+      normalizePlayerName(cloud.name) ||
+      normalizePlayerName(local.name) ||
+      DEFAULT_PROFILE.name,
     avatar:
       typeof cloud.avatar === "string"
         ? cloud.avatar
