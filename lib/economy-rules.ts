@@ -50,7 +50,7 @@ export function isServerTrackedRewardId(rewardId: unknown): rewardId is string {
   );
 }
 
-export const CHAPTER_TOKEN_REWARD = 25;
+export const CHAPTER_TOKEN_REWARD = 10;
 export const CHAPTER_MILESTONE_TOKEN_BONUS = 20;
 export const LEVEL_UP_TOKEN_REWARD = 5;
 export const JLPT_PERFECT_TOKEN_REWARD = 50;

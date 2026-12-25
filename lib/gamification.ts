@@ -71,7 +71,7 @@ export const PRACTICAL_CATEGORY_COMPLETION_XP = 100;
 export const VOCAB_PRACTICE_XP = 10;
 
 // Token rewards.
-export const CHAPTER_TOKEN_REWARD = 25;
+export const CHAPTER_TOKEN_REWARD = 10;
 export const CHAPTER_MILESTONE_TOKEN_BONUS = 20;
 export const LEVEL_UP_TOKEN_REWARD = 5;
 export const JLPT_PERFECT_TOKEN_REWARD = 50;
