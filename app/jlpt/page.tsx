@@ -4,9 +4,11 @@ import Image from "next/image";
 
 import { useEffect, useState, type CSSProperties } from "react";
 import Link from "next/link";
-import { PlayCircle, Trophy } from "lucide-react";
+import { Lock, PlayCircle, Trophy } from "lucide-react";
 import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult } from "../../data/jlpt-types";
 import { assetUrl } from "@/lib/asset-url";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { getJlptUnlockBab, useLearningProgress } from "@/lib/jlpt-access";
 import "../profil/fude-profile-themes.css";
 
 interface LevelSummary {
@@ -61,6 +63,8 @@ export default function JLPTPage() {
   );
   const [isLoading, setIsLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
+  const progress = useLearningProgress();
+  const { isAdmin } = useAdminAccess();
 
   useEffect(() => {
     let active = true;
@@ -151,7 +155,9 @@ export default function JLPTPage() {
         </div>
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
           Pilih level yang ingin kamu latih. Setiap level memiliki kumpulan soal
-          Kosakata, Tata Bahasa, Membaca, dan Mendengar.
+          Kosakata, Tata Bahasa, Membaca, dan Mendengar. Level terbuka seiring
+          progres belajarmu: N4 setelah mencapai Bab 26, N3 setelah semua bab
+          Minna no Nihongo selesai.
         </p>
         </div>
       </header>
@@ -168,17 +174,19 @@ export default function JLPTPage() {
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {summaries.map((summary, summaryIndex) => {
             const details = LEVEL_DETAILS[summary.level];
-            const percent = summary.totalSets > 0
+            const requiredBab = getJlptUnlockBab(summary.level);
+            const available = requiredBab !== null;
+            const unlocked = isAdmin || (available && progress >= requiredBab);
+            const percent = unlocked && summary.totalSets > 0
               ? Math.round((summary.completedSets / summary.totalSets) * 100)
               : 0;
 
-            return (
-              <Link
-                key={summary.level}
-                href={`/jlpt/${summary.level}`}
-                style={{ "--i": summaryIndex } as CSSProperties}
-                className="jlpt-level-card group relative flex min-h-[210px] flex-col justify-between overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card))] p-5 transition-all"
-              >
+            const cardClassName = `jlpt-level-card group relative flex min-h-[210px] flex-col justify-between overflow-hidden rounded-2xl border border-[rgb(var(--fp-gold)/0.28)] bg-[rgb(var(--fp-card))] p-5 transition-all${
+              unlocked ? "" : " opacity-80"
+            }`;
+
+            const cardContent = (
+              <>
                 <Image
                   src={details.image}
                   alt=""
@@ -186,7 +194,11 @@ export default function JLPTPage() {
                   sizes="(max-width: 768px) 100vw, 33vw"
                   unoptimized
                   aria-hidden="true"
-                  className="absolute inset-0 h-full w-full object-cover opacity-60 transition-all duration-500 group-hover:scale-105 group-hover:opacity-75"
+                  className={`absolute inset-0 h-full w-full object-cover transition-all duration-500 ${
+                    unlocked
+                      ? "opacity-60 group-hover:scale-105 group-hover:opacity-75"
+                      : "opacity-25 saturate-50"
+                  }`}
                 />
                 <div className="jlpt-level-card__wash jlpt-level-card__wash--h absolute inset-0 bg-gradient-to-r from-[rgb(var(--fp-bg)/0.92)] via-[rgb(var(--fp-bg)/0.55)] to-[rgb(var(--fp-bg)/0.12)]" />
                 <div className="jlpt-level-card__wash jlpt-level-card__wash--v absolute inset-0 bg-gradient-to-t from-[rgb(var(--fp-bg))] via-[rgb(var(--fp-bg)/0.72)] to-[rgb(var(--fp-bg)/0.28)]" />
@@ -200,19 +212,30 @@ export default function JLPTPage() {
                       {details.subtitle}
                     </p>
                   </div>
-                  <span className="jlpt-level-card__pill rounded-full border border-white/20 bg-black/30 px-2.5 py-1 text-[9px] font-bold tracking-wider text-white/85 backdrop-blur-sm">
-                    JLPT
+                  <span className="jlpt-level-card__pill inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-white/20 bg-black/30 px-2.5 py-1 text-[9px] font-bold tracking-wider text-white/85 backdrop-blur-sm">
+                    {unlocked ? (
+                      "JLPT"
+                    ) : (
+                      <>
+                        <Lock size={10} aria-hidden="true" />
+                        {available ? "Terkunci" : "Segera hadir"}
+                      </>
+                    )}
                   </span>
                 </div>
 
                 <div className="relative z-10 mt-6">
                   <div className="mb-2 flex items-center justify-between gap-2 text-xs">
                     <span className="jlpt-level-card__meta font-semibold text-white/85">
-                      {summary.totalSets > 0
-                        ? `${summary.completedSets}/${summary.totalSets} set selesai`
-                        : "Belum ada set latihan"}
+                      {!available
+                        ? "Belum ada set latihan"
+                        : !unlocked
+                          ? `Buka setelah mencapai Bab ${requiredBab}`
+                          : summary.totalSets > 0
+                            ? `${summary.completedSets}/${summary.totalSets} set selesai`
+                            : "Belum ada set latihan"}
                     </span>
-                    {summary.totalSets > 0 && (
+                    {unlocked && summary.totalSets > 0 && (
                       <span className="font-bold tabular-nums text-[rgb(var(--fp-gold-bright))]">
                         {percent}%
                       </span>
@@ -226,12 +249,44 @@ export default function JLPTPage() {
                     />
                   </div>
 
-                  <div className="mt-4 flex items-center justify-end gap-2 text-sm font-bold text-[rgb(var(--fp-gold-bright))] transition-transform group-hover:translate-x-1">
-                    Lihat Set
-                    <PlayCircle size={20} />
-                  </div>
+                  {unlocked ? (
+                    <div className="mt-4 flex items-center justify-end gap-2 text-sm font-bold text-[rgb(var(--fp-gold-bright))] transition-transform group-hover:translate-x-1">
+                      Lihat Set
+                      <PlayCircle size={20} />
+                    </div>
+                  ) : (
+                    <div className="mt-4 flex items-center justify-end gap-2 text-sm font-bold text-white/70">
+                      {available ? "Terkunci" : "Segera hadir"}
+                      <Lock size={18} />
+                    </div>
+                  )}
                 </div>
+              </>
+            );
+
+            return unlocked ? (
+              <Link
+                key={summary.level}
+                href={`/jlpt/${summary.level}`}
+                style={{ "--i": summaryIndex } as CSSProperties}
+                className={cardClassName}
+              >
+                {cardContent}
               </Link>
+            ) : (
+              <div
+                key={summary.level}
+                aria-disabled="true"
+                aria-label={`Latihan JLPT ${summary.level} ${
+                  available
+                    ? `terkunci, buka setelah mencapai Bab ${requiredBab}`
+                    : "belum tersedia"
+                }`}
+                style={{ "--i": summaryIndex } as CSSProperties}
+                className={cardClassName}
+              >
+                {cardContent}
+              </div>
             );
           })}
         </div>

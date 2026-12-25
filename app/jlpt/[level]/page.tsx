@@ -10,7 +10,10 @@ import {
   Trophy,
   CheckCircle2,
   RotateCcw,
+  Lock,
 } from "lucide-react";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { getJlptUnlockBab, useLearningProgress } from "@/lib/jlpt-access";
 
 interface SetResult {
   score: number | null;
@@ -26,6 +29,9 @@ export default function JLPTLevelPage() {
   const params = useParams();
   const router = useRouter();
   const level = String(params.level ?? "").toUpperCase();
+  const progress = useLearningProgress();
+  const { isAdmin, isLoading: adminLoading } = useAdminAccess();
+  const requiredBab = getJlptUnlockBab(level);
 
   const [levelData, setLevelData] = useState<JLPTLevelIndex | null>(null);
   const [isLoading, setIsLoading] = useState(true);
@@ -183,7 +189,13 @@ export default function JLPTLevelPage() {
     };
   }, [level]);
 
-  if (isLoading) {
+  // Level terkunci bila progres belum mencapai bab pembuka level tersebut;
+  // admin tetap bisa membuka semua level. Tunggu cek admin selesai dulu saat
+  // progres belum cukup supaya admin tidak sempat melihat layar terkunci.
+  const lockedByProgress = requiredBab !== null && progress < requiredBab;
+  const levelLocked = lockedByProgress && !isAdmin && !adminLoading;
+
+  if (isLoading || (lockedByProgress && adminLoading)) {
     return (
       <div className="text-center py-20 text-[rgb(var(--fp-muted))]">
         Memuat daftar ujian...
@@ -212,6 +224,39 @@ export default function JLPTLevelPage() {
         >
           Kembali ke Beranda
         </Link>
+      </div>
+    );
+  }
+
+  if (levelLocked && requiredBab !== null) {
+    return (
+      <div className="fude-jlpt-page jlpt-page relative max-w-4xl mx-auto space-y-6 pb-10">
+        <div className="rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-8 text-center shadow-[0_18px_60px_rgba(0,0,0,0.35)]">
+          <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-gold-bright))]">
+            <Lock size={24} aria-hidden="true" />
+          </span>
+          <h2 className="mt-4 text-2xl font-bold text-[rgb(var(--fp-text))]">
+            Latihan JLPT {level} masih terkunci
+          </h2>
+          <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
+            Selesaikan dulu Bab 1–{requiredBab - 1} supaya level {level} terbuka.
+            Progres kamu sekarang: Bab {progress}.
+          </p>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/belajar"
+              className="rounded-xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] px-4 py-2.5 text-sm font-bold text-[rgb(var(--fp-gold-bright))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
+            >
+              Lanjut belajar
+            </Link>
+            <Link
+              href="/jlpt"
+              className="rounded-xl border border-[rgb(var(--fp-line)/0.18)] px-4 py-2.5 text-sm font-semibold text-[rgb(var(--fp-muted))] transition-colors hover:text-[rgb(var(--fp-text))]"
+            >
+              Kembali ke daftar level
+            </Link>
+          </div>
+        </div>
       </div>
     );
   }

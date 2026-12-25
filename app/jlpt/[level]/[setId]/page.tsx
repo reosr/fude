@@ -2,17 +2,29 @@
 
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
+import Link from "next/link";
+import { Lock } from "lucide-react";
 import JLPTQuiz from "../../../../components/JLPTQuiz";
 import jlptIndex from "../../../../data/jlpt-index.json";
 import type { JLPTLevelIndex, JLPTSetData } from "../../../../data/jlpt-types";
+import { useAdminAccess } from "../../../../components/AdminAccessProvider";
+import {
+  getJlptUnlockBab,
+  useLearningProgress,
+} from "../../../../lib/jlpt-access";
 import "../../../../app/profil/fude-profile-themes.css";
 
 export default function JLPTTestPage() {
   const params = useParams();
   const router = useRouter();
 
-  const level = params.level as string;
+  const level = String(params.level ?? "").toUpperCase();
   const setId = params.setId as string;
+  const progress = useLearningProgress();
+  const { isAdmin, isLoading: adminLoading } = useAdminAccess();
+  const requiredBab = getJlptUnlockBab(level);
+  const lockedByProgress = requiredBab !== null && progress < requiredBab;
+  const levelLocked = lockedByProgress && !isAdmin && !adminLoading;
 
   const [testSet, setTestSet] = useState<JLPTSetData | null>(null);
   const [levelSetIds, setLevelSetIds] = useState<string[]>([]);
@@ -23,13 +35,25 @@ export default function JLPTTestPage() {
     let active = true;
 
     const loadData = async () => {
+      // Level terkunci: jangan ambil soal. Saat status admin belum diketahui
+      // dan progres belum cukup, tunggu dulu supaya admin tetap bisa masuk.
+      if (lockedByProgress && adminLoading) {
+        if (active) setIsLoading(true);
+        return;
+      }
+
       setIsLoading(true);
       setLoadError(false);
       setTestSet(null);
       setLevelSetIds([]);
 
+      if (levelLocked) {
+        if (active) setIsLoading(false);
+        return;
+      }
+
       try {
-        const normalizedLevel = String(level).toUpperCase();
+        const normalizedLevel = level;
         const levelData = (jlptIndex as JLPTLevelIndex[]).find(
           (item) => String(item.level).toUpperCase() === normalizedLevel
         );
@@ -93,12 +117,45 @@ export default function JLPTTestPage() {
     return () => {
       active = false;
     };
-  }, [level, setId]);
+  }, [level, setId, lockedByProgress, levelLocked, adminLoading]);
 
   if (isLoading) {
     return (
       <div className="text-center py-20 text-[rgb(var(--fp-muted))]">
         Memuat soal ujian...
+      </div>
+    );
+  }
+
+  if (levelLocked && requiredBab !== null) {
+    return (
+      <div className="fude-jlpt-page jlpt-page relative max-w-4xl mx-auto space-y-6 pb-10">
+        <div className="rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-8 text-center shadow-[0_18px_60px_rgba(0,0,0,0.35)]">
+          <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card-raised))] text-[rgb(var(--fp-gold-bright))]">
+            <Lock size={24} aria-hidden="true" />
+          </span>
+          <h2 className="mt-4 text-2xl font-bold text-[rgb(var(--fp-text))]">
+            Latihan JLPT {level} masih terkunci
+          </h2>
+          <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
+            Selesaikan dulu Bab 1–{requiredBab - 1} supaya level {level} terbuka.
+            Progres kamu sekarang: Bab {progress}.
+          </p>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/belajar"
+              className="rounded-xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] px-4 py-2.5 text-sm font-bold text-[rgb(var(--fp-gold-bright))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
+            >
+              Lanjut belajar
+            </Link>
+            <Link
+              href="/jlpt"
+              className="rounded-xl border border-[rgb(var(--fp-line)/0.18)] px-4 py-2.5 text-sm font-semibold text-[rgb(var(--fp-muted))] transition-colors hover:text-[rgb(var(--fp-text))]"
+            >
+              Kembali ke daftar level
+            </Link>
+          </div>
+        </div>
       </div>
     );
   }
