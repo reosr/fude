@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 
 /** True saat elemen terlihat di layar. once=true: berhenti mengamati setelah muncul pertama kali. */
 export function useInView<T extends HTMLElement>(threshold = 0.3, once = true) {
@@ -373,6 +373,192 @@ export const CONJ_SETS: Record<ConjFormId, ConjSet> = {
   passive: buildSet("passive"),
   causative: buildSet("causative"),
 };
+
+/* Bab yang materi pertamanya membahas pembentukan satu bentuk kata kerja. */
+const CONJ_BAB_FORM: Record<number, ConjFormId> = {
+  14: "te",
+  17: "nai",
+  18: "dict",
+  19: "ta",
+  27: "potential",
+  31: "volitional",
+  37: "passive",
+  48: "causative",
+};
+
+/** Bentuk konjugasi yang perlu dipelajari lebih dulu untuk pola ini, bila ada. */
+export function getConjugationForm(bab: number, patternIndex: number): ConjFormId | null {
+  if (patternIndex !== 0) return null;
+  return CONJ_BAB_FORM[bab] ?? null;
+}
+
+/* ---------- animasi perubahan kalimat (beberapa kata berubah bersamaan) ---------- */
+
+type ChangeToken =
+  | { text: string }
+  | { old: string; next: string; note: string };
+
+type SentenceChange = {
+  afterLabel: string;
+  meaning: string;
+  tokens: ChangeToken[];
+};
+
+const SENTENCE_CHANGES: Record<ConjFormId, SentenceChange> = {
+  te: {
+    afterLabel: "Bentuk て · kalimat tersambung",
+    meaning: "Makan sarapan, pergi ke sekolah, belajar bahasa Jepang, lalu pulang ke rumah.",
+    tokens: [
+      { text: "朝ごはんを " },
+      { old: "食べます。", next: "食べて、", note: "Kelompok II: buang ます, tambah て." },
+      { text: "学校へ " },
+      { old: "行きます。", next: "行って、", note: "Pengecualian 行く: 行きます → 行って." },
+      { text: "日本語を " },
+      { old: "勉強します。", next: "勉強して、", note: "Kelompok III (する): します → して." },
+      { text: "家へ 帰ります。" },
+    ],
+  },
+  nai: {
+    afterLabel: "Bentuk ない · larangan",
+    meaning: "Di sini jangan memotret, jangan merokok, dan jangan membawa masuk makanan.",
+    tokens: [
+      { text: "ここでは 写真を " },
+      { old: "撮ります。", next: "撮らないで、", note: "Kelompok I (-る): 撮ります → 撮らない." },
+      { text: "たばこも " },
+      { old: "吸います。", next: "吸わないで、", note: "Kelompok I (-う): 吸います → 吸わない." },
+      { text: "食べ物も " },
+      { old: "持ち込みます。", next: "持ち込まないで ください。", note: "Kelompok I (-む): 持ち込みます → 持ち込まない." },
+    ],
+  },
+  dict: {
+    afterLabel: "Bentuk kamus · bentuk dasar",
+    meaning: "Di hari libur: menonton film, memotret, makan makanan enak.",
+    tokens: [
+      { text: "休みの 日は 映画を " },
+      { old: "見ます。", next: "見る、", note: "Kelompok II: buang ます, tambah る." },
+      { text: "写真も " },
+      { old: "撮ります。", next: "撮る、", note: "Kelompok I (-る): 撮ります → 撮る." },
+      { text: "おいしい ものを " },
+      { old: "食べます。", next: "食べる。", note: "Kelompok II: buang ます, tambah る." },
+    ],
+  },
+  ta: {
+    afterLabel: "Bentuk た · pengalaman",
+    meaning: "Saya pernah melihat sakura di Jepang, pernah pergi ke Kyoto, dan pernah masuk onsen.",
+    tokens: [
+      { text: "私は 日本で 桜を " },
+      { old: "見ました。", next: "見た ことが あります。", note: "Kelompok II: 見ます → 見た." },
+      { text: "京都へ " },
+      { old: "行きました。", next: "行った ことも あります。", note: "Kelompok I (pengecualian 行く): 行きました → 行った." },
+      { text: "温泉にも " },
+      { old: "入りました。", next: "入った ことも あります。", note: "Kelompok I (-る): 入ります → 入った." },
+    ],
+  },
+  potential: {
+    afterLabel: "Bentuk potensial · bisa",
+    meaning: "Saya bisa membaca kanji, bisa berbicara bahasa Jepang, dan bisa makan sushi.",
+    tokens: [
+      { text: "私は " },
+      { old: "漢字を 読みます。", next: "漢字が 読めます。", note: "Kelompok I (-む): 読みます → 読めます." },
+      { old: "日本語を 話します。", next: "日本語が 話せます。", note: "Kelompok I (-す): 話します → 話せます." },
+      { old: "寿司を 食べます。", next: "寿司が 食べられます。", note: "Kelompok II: 食べます → 食べられます." },
+    ],
+  },
+  volitional: {
+    afterLabel: "Bentuk volisional · ajakan",
+    meaning: "Besok ayo bangun pagi, berolahraga, dan belajar bahasa Jepang.",
+    tokens: [
+      { text: "明日は 早く " },
+      { old: "起きます。", next: "起きよう、", note: "Kelompok II: buang ます, tambah よう." },
+      { old: "運動します。", next: "運動しよう、", note: "Kelompok III (する): します → しよう." },
+      { text: "日本語も " },
+      { old: "勉強します。", next: "勉強しよう。", note: "Kelompok III (する): します → しよう." },
+    ],
+  },
+  passive: {
+    afterLabel: "Bentuk pasif · dikenai tindakan",
+    meaning: "Saya dipanggil guru, ditanya di depan teman-teman, dan difoto.",
+    tokens: [
+      { text: "私は 先生に " },
+      { old: "呼びます。", next: "呼ばれて、", note: "Kelompok I (-ぶ): 呼びます → 呼ばれて." },
+      { text: "みんなの 前で " },
+      { old: "質問します。", next: "質問されて、", note: "Kelompok III (する): します → されて." },
+      { text: "写真も " },
+      { old: "撮ります。", next: "撮られました。", note: "Kelompok I (-る): 撮ります → 撮られました." },
+    ],
+  },
+  causative: {
+    afterLabel: "Bentuk kausatif · menyuruh",
+    meaning: "Ibu menyuruh anak makan sayur, mengerjakan PR, lalu tidur cepat.",
+    tokens: [
+      { text: "お母さんは 子どもに 野菜を " },
+      { old: "食べます。", next: "食べさせて、", note: "Kelompok II: 食べます → 食べさせて." },
+      { text: "宿題を " },
+      { old: "します。", next: "させて、", note: "Kelompok III (する): します → させて." },
+      { text: "早く " },
+      { old: "寝ます。", next: "寝させます。", note: "Kelompok II: 寝ます → 寝させます." },
+    ],
+  },
+};
+
+/** Animasi kalimat: semua kata yang berubah (bentuk ます → bentuk target) berganti bersamaan. */
+export function SentenceChangeDemo({ form }: { form: ConjFormId }) {
+  const demo = SENTENCE_CHANGES[form];
+  const beforeText = demo.tokens.map((token) => ("old" in token ? token.old : token.text)).join("");
+  const afterText = demo.tokens.map((token) => ("old" in token ? token.next : token.text)).join("");
+  const rules = demo.tokens.filter((token): token is Extract<ChangeToken, { old: string }> => "old" in token);
+  let changeNo = 0;
+  return (
+    <div
+      className="ls-sent"
+      role="img"
+      aria-label={`Dari ${beforeText} menjadi ${afterText}. ${demo.meaning}`}
+    >
+      <div className="ls-sent__head">
+        <span className="ls-sent__form">{CONJ_FORMS[form].label}</span>
+        <span className="ls-sent__sub">Semua kata yang berubah diganti bersamaan</span>
+      </div>
+      <p className="ls-sent__caption" aria-hidden="true">
+        <span className="ls-sent__cap1">1 · Bentuk ます</span>
+        <span className="ls-sent__cap2">2 · Ubah akhirannya</span>
+        <span className="ls-sent__cap3">3 · {demo.afterLabel}</span>
+      </p>
+      <p className="ls-sent__line jp" aria-hidden="true">
+        {demo.tokens.map((token, i) => {
+          if (!("old" in token)) {
+            return (
+              <span key={i} className="ls-sent__plain">
+                {token.text}
+              </span>
+            );
+          }
+          const idx = changeNo++;
+          return (
+            <span key={i} className="ls-sent__swap" style={{ "--i": idx } as CSSProperties}>
+              <span className="ls-sent__old">{token.old}</span>
+              <span className="ls-sent__new">{token.next}</span>
+            </span>
+          );
+        })}
+      </p>
+      <ul className="ls-sent__rules">
+        {rules.map((rule, i) => (
+          <li key={i} style={{ "--i": i } as CSSProperties}>
+            <b className="jp">
+              {rule.old.replace(/。$/u, "")} →{" "}
+              {rule.next
+                .replace(/[、。]$/u, "")
+                .replace(/ (ことも|ことが) あります$/u, "")
+                .replace(/ ください$/u, "")}
+            </b>
+            <small>{rule.note}</small>
+          </li>
+        ))}
+      </ul>
+      <p className="ls-sent__meaning">{demo.meaning}</p>
+    </div>
+  );
+}
 
 const STAGE_MS = 1800;
 

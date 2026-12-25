@@ -12,7 +12,7 @@
         "explanation": "<b>Fungsi 1 — ajakan akrab:</b> pembicara mengajak lawan bicara melakukan sesuatu bersama. Biasanya digunakan kepada teman, keluarga, atau orang yang sudah akrab.<br><br><b>Fungsi 2 — keputusan saat berbicara:</b> pembicara memutuskan tindakan pada saat itu, misalnya “Saya akan pulang sekarang.” Dalam fungsi ini subjek sering dihilangkan karena sudah jelas dari konteks.<br><br><b>Cara membentuknya:</b><br>1. Kenali kelompok kata kerja (I, II, atau III).<br>2. Ubah pangkal ます sesuai kelompoknya menggunakan rumus di atas.<br>3. Gunakan sebagai predikat akhir kalimat. Jangan menambahkan ます setelah bentuk volisional.<br><br><b>Nuansa:</b> ～よう／～おう lebih akrab dan langsung daripada ～ましょう. Untuk menyarankan sesuatu dengan sopan, gunakan bentuk sopan yang sudah dipelajari.",
         "examples": [
           {
-            "kanji": "いっしょに <ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べよう。",
+            "kanji": "<ruby>一緒<rt>いっしょ</rt></ruby>に <ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べよう。",
             "id": "Ayo kita makan siang bersama. (Kelompok II: 食べます → 食べよう)"
           },
           {
@@ -24,7 +24,7 @@
             "id": "Ayo kita berjalan sampai stasiun. (Kelompok I: 歩きます → 歩こう)"
           },
           {
-            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は わたしが <ruby>料理<rt>りょうり</rt></ruby>しよう。",
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>が <ruby>料理<rt>りょうり</rt></ruby>しよう。",
             "id": "Hari ini biar saya yang memasak. (Kelompok III: します → しよう)"
           },
           {
@@ -40,7 +40,7 @@
             "id": "Ayo kita buka jendelanya. (Kelompok II: 開けます → 開けよう)"
           },
           {
-            "kanji": "わたしは <ruby>先<rt>さき</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>ろう。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>先<rt>さき</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>ろう。",
             "id": "Saya akan pulang lebih dahulu. (keputusan pembicara)"
           }
         ],
@@ -1380,7 +1380,7 @@
             "id": "Saya merakit mesin sesuai petunjuk."
           },
           {
-            "kanji": "わたしが した とおりに、やってください。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が した とおりに、やってください。",
             "id": "Tolong lakukan persis seperti yang saya lakukan."
           },
           {
@@ -1438,31 +1438,31 @@
         "explanation": "<b>Fungsi:</b> mengurutkan dua kegiatan. Kegiatan setelah あとで dilakukan setelah kegiatan pertama selesai.<br><br><b>Rumus:</b> jika didahului kata kerja, gunakan bentuk た; jika didahului kata benda, gunakan の. Tindakan kedua ditempatkan setelah あとで.<br><br><b>Perbandingan dengan てから:</b> keduanya dapat menunjukkan urutan. てから sering memberi penekanan bahwa tindakan pertama dilakukan lebih dahulu sebelum tindakan kedua; あとで menyoroti bahwa tindakan kedua berlangsung setelahnya. Pilihan tidak selalu berarti jeda waktu tertentu.",
         "examples": [
           {
-            "kanji": "<ruby>仕事<rt>しごと</rt></ruby>が <ruby>終<rt>お</rt></ruby>わった あとで、<ruby>友達<rt>ともだち</rt></ruby>に <ruby>会<rt>あ</rt></ruby>います。",
+            "kanji": "<ruby>仕事<rt>しごと</rt></ruby>が <ruby>終<rt>お</rt></ruby>わった <ruby>後<rt>あと</rt></ruby>で、<ruby>友達<rt>ともだち</rt></ruby>に <ruby>会<rt>あ</rt></ruby>います。",
             "id": "Setelah pekerjaan selesai, saya bertemu teman."
           },
           {
-            "kanji": "<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べた あとで、<ruby>宿題<rt>しゅくだい</rt></ruby>を します。",
+            "kanji": "<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べた <ruby>後<rt>あと</rt></ruby>で、<ruby>宿題<rt>しゅくだい</rt></ruby>を します。",
             "id": "Setelah makan malam, saya mengerjakan PR."
           },
           {
-            "kanji": "<ruby>授業<rt>じゅぎょう</rt></ruby>の あとで、<ruby>図書館<rt>としょかん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+            "kanji": "<ruby>授業<rt>じゅぎょう</rt></ruby>の <ruby>後<rt>あと</rt></ruby>で、<ruby>図書館<rt>としょかん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
             "id": "Setelah kelas, saya pergi ke perpustakaan."
           },
           {
-            "kanji": "<ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>た あとで、<ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>し<ruby>始<rt>はじ</rt></ruby>めました。",
+            "kanji": "<ruby>日本<rt>にほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>た <ruby>後<rt>あと</rt></ruby>で、<ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>し<ruby>始<rt>はじ</rt></ruby>めました。",
             "id": "Setelah datang ke Jepang, saya mulai belajar bahasa Jepang."
           },
           {
-            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の あとで、<ruby>報告書<rt>ほうこくしょ</rt></ruby>を <ruby>作<rt>つく</rt></ruby>ります。",
+            "kanji": "<ruby>会議<rt>かいぎ</rt></ruby>の <ruby>後<rt>あと</rt></ruby>で、<ruby>報告書<rt>ほうこくしょ</rt></ruby>を <ruby>作<rt>つく</rt></ruby>ります。",
             "id": "Setelah rapat, saya membuat laporan."
           },
           {
-            "kanji": "シャワーを <ruby>浴<rt>あ</rt></ruby>びた あとで、<ruby>寝<rt>ね</rt></ruby>ます。",
+            "kanji": "シャワーを <ruby>浴<rt>あ</rt></ruby>びた <ruby>後<rt>あと</rt></ruby>で、<ruby>寝<rt>ね</rt></ruby>ます。",
             "id": "Setelah mandi, saya tidur."
           },
           {
-            "kanji": "<ruby>手<rt>て</rt></ruby>を <ruby>洗<rt>あら</rt></ruby>った あとで、<ruby>料理<rt>りょうり</rt></ruby>を <ruby>始<rt>はじ</rt></ruby>めます。",
+            "kanji": "<ruby>手<rt>て</rt></ruby>を <ruby>洗<rt>あら</rt></ruby>った <ruby>後<rt>あと</rt></ruby>で、<ruby>料理<rt>りょうり</rt></ruby>を <ruby>始<rt>はじ</rt></ruby>めます。",
             "id": "Setelah mencuci tangan, saya mulai memasak."
           }
         ],
@@ -1504,11 +1504,11 @@
         "explanation": "<b>Fungsi:</b> bentuk て menghubungkan tindakan/keadaan pertama dengan tindakan utama. Dalam pola ini V1 memberi keterangan cara atau keadaan ketika V2 dilakukan.<br><br><b>Langkah:</b><br>1. Tentukan tindakan utama (V2).<br>2. Tentukan cara/keadaan yang menyertainya (V1).<br>3. Ubah V1 menjadi bentuk て, lalu letakkan sebelum V2.<br><br>Perhatikan konteks: urutan V1 lalu V2 dapat terasa berurutan atau saling berhubungan. Dalam pelajaran ini contoh utamanya menunjukkan cara/keadaan melakukan kegiatan.",
         "examples": [
           {
-            "kanji": "はしを <ruby>使<rt>つか</rt></ruby>って、ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べます。",
+            "kanji": "<ruby>箸<rt>はし</rt></ruby>を <ruby>使<rt>つか</rt></ruby>って、ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べます。",
             "id": "Saya makan nasi dengan menggunakan sumpit."
           },
           {
-            "kanji": "めがねを かけて、<ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みます。",
+            "kanji": "<ruby>眼鏡<rt>めがね</rt></ruby>を かけて、<ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みます。",
             "id": "Saya membaca buku dengan memakai kacamata."
           },
           {
@@ -2635,7 +2635,7 @@
             "id": "Kue saya dimakan adik laki-laki. (saya terdampak oleh tindakan adik)"
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>は だれかに <ruby>財布<rt>さいふ</rt></ruby>を <ruby>盗<rt>ぬす</rt></ruby>まれました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>誰<rt>だれ</rt></ruby>かに <ruby>財布<rt>さいふ</rt></ruby>を <ruby>盗<rt>ぬす</rt></ruby>まれました。",
             "id": "Dompet saya dicuri seseorang."
           },
           {
@@ -2706,7 +2706,7 @@
             "id": "Saya terganggu karena bayi menangis, sehingga tidak bisa tidur nyenyak."
           },
           {
-            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>られて、ひとりに なりました。",
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>に <ruby>帰<rt>かえ</rt></ruby>られて、<ruby>一人<rt>ひとり</rt></ruby>に なりました。",
             "id": "Teman saya pulang, sehingga saya ditinggal sendirian."
           },
           {
@@ -3245,7 +3245,7 @@
             "id": "Tempat ayah saya lahir adalah sebuah desa kecil di Hokkaido."
           },
           {
-            "kanji": "わたしが <ruby>初<rt>はじ</rt></ruby>めて <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>したのは <ruby>高校<rt>こうこう</rt></ruby>の ときです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>初<rt>はじ</rt></ruby>めて <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>勉強<rt>べんきょう</rt></ruby>したのは <ruby>高校<rt>こうこう</rt></ruby>の ときです。",
             "id": "Saya pertama kali belajar bahasa Jepang ketika SMA."
           },
           {
@@ -3531,7 +3531,7 @@
             "id": "Karena sedang hujan, saya pulang naik taksi. (kata kerja)"
           },
           {
-            "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいので、あとで <ruby>電話<rt>でんわ</rt></ruby>します。",
+            "kanji": "<ruby>忙<rt>いそが</rt></ruby>しいので、<ruby>後<rt>あと</rt></ruby>で <ruby>電話<rt>でんわ</rt></ruby>します。",
             "id": "Karena sedang sibuk, saya akan menelepon nanti. ([KS-i])"
           },
           {
@@ -3606,7 +3606,7 @@
             "id": "Padahal hari Minggu, saya sedang bekerja."
           },
           {
-            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>便利<rt>べんり</rt></ruby>なのに、だれも <ruby>使<rt>つか</rt></ruby>いません。",
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>便利<rt>べんり</rt></ruby>なのに、<ruby>誰<rt>だれ</rt></ruby>も <ruby>使<rt>つか</rt></ruby>いません。",
             "id": "Padahal kamar ini praktis, tidak ada yang menggunakannya."
           },
           {
@@ -3808,7 +3808,7 @@
             "id": "Saya akan mencari tahu rapat dimulai pukul berapa."
           },
           {
-            "kanji": "だれが <ruby>来<rt>く</rt></ruby>るか、まだ <ruby>知<rt>し</rt></ruby>りません。",
+            "kanji": "<ruby>誰<rt>だれ</rt></ruby>が <ruby>来<rt>く</rt></ruby>るか、まだ <ruby>知<rt>し</rt></ruby>りません。",
             "id": "Saya belum tahu siapa yang akan datang."
           },
           {

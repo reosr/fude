@@ -1,6 +1,13 @@
 {
  "1:0": [
   {
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|predicate:ミラー|polite:です。",
+   "id": "Nama saya Miller.",
+   "distractors": [
+    "学生"
+   ]
+  },
+  {
    "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|predicate:<ruby>学生<rt>がくせい</rt></ruby>|polite:です。",
    "id": "Saya adalah pelajar.",
    "distractors": [
@@ -2829,7 +2836,7 @@
    ]
   },
   {
-   "jp": "topic:かぎは|relation:<ruby>机<rt>つくえ</rt></ruby>の|location:<ruby>上<rt>うえ</rt></ruby>に|action:あります|。",
+   "jp": "topic:<ruby>鍵<rt>かぎ</rt></ruby>は|relation:<ruby>机<rt>つくえ</rt></ruby>の|location:<ruby>上<rt>うえ</rt></ruby>に|action:あります|。",
    "id": "Kunci berada di atas meja.",
    "distractors": [
     "犬"
@@ -3155,7 +3162,7 @@
    ]
   },
   {
-   "jp": "time:きのう|time:<ruby>三時間<rt>さんじかん</rt></ruby>|object:<ruby>本<rt>ほん</rt></ruby>を|action:<ruby>読<rt>よ</rt></ruby>みました|。",
+   "jp": "time:<ruby>昨日<rt>きのう</rt></ruby>|time:<ruby>三時間<rt>さんじかん</rt></ruby>|object:<ruby>本<rt>ほん</rt></ruby>を|action:<ruby>読<rt>よ</rt></ruby>みました|。",
    "id": "Kemarin saya membaca buku selama tiga jam.",
    "distractors": [
     "八つ",
@@ -3495,7 +3502,7 @@
    ]
   },
   {
-   "jp": "topic:きょうは|relation:<ruby>昨日<rt>きのう</rt></ruby>ほど|predicate:<ruby>寒<rt>さむ</rt></ruby>くないです|。",
+   "jp": "topic:<ruby>今日<rt>きょう</rt></ruby>は|relation:<ruby>昨日<rt>きのう</rt></ruby>ほど|predicate:<ruby>寒<rt>さむ</rt></ruby>くないです|。",
    "id": "Hari ini tidak sedingin kemarin.",
    "distractors": [
     "雪",
@@ -3595,7 +3602,7 @@
    ]
   },
   {
-   "jp": "location:クラスで|question:だれが|relation:いちばん|predicate:<ruby>背<rt>せ</rt></ruby>が <ruby>高<rt>たか</rt></ruby>いですか|。",
+   "jp": "location:クラスで|question:<ruby>誰<rt>だれ</rt></ruby>が|relation:いちばん|predicate:<ruby>背<rt>せ</rt></ruby>が <ruby>高<rt>たか</rt></ruby>いですか|。",
    "id": "Siapa yang paling tinggi di kelas?",
    "distractors": [
     "重い",
@@ -3619,7 +3626,7 @@
    ]
   },
   {
-   "jp": "location:<ruby>家族<rt>かぞく</rt></ruby>で|question:だれが|relation:いちばん|time:<ruby>早<rt>はや</rt></ruby>く|action:<ruby>起<rt>お</rt></ruby>きますか|。—|subject:<ruby>母<rt>はは</rt></ruby>が|relation:いちばん|time:<ruby>早<rt>はや</rt></ruby>く|action:<ruby>起<rt>お</rt></ruby>きます|。",
+   "jp": "location:<ruby>家族<rt>かぞく</rt></ruby>で|question:<ruby>誰<rt>だれ</rt></ruby>が|relation:いちばん|time:<ruby>早<rt>はや</rt></ruby>く|action:<ruby>起<rt>お</rt></ruby>きますか|。—|subject:<ruby>母<rt>はは</rt></ruby>が|relation:いちばん|time:<ruby>早<rt>はや</rt></ruby>く|action:<ruby>起<rt>お</rt></ruby>きます|。",
    "id": "Di keluarga, siapa yang bangun paling awal? — Ibu bangun paling awal.",
    "distractors": [
     "天ぷら",
@@ -3627,7 +3634,7 @@
    ]
   },
   {
-   "jp": "location:<ruby>日本料理<rt>にほんりょうり</rt></ruby>で|question:<ruby>何<rt>なに</rt></ruby>が|relation:いちばん|predicate:<ruby>好<rt>す</rt></ruby>きですか|。—|subject:すしが|relation:いちばん|predicate:<ruby>好<rt>す</rt></ruby>きです|。",
+   "jp": "location:<ruby>日本料理<rt>にほんりょうり</rt></ruby>で|question:<ruby>何<rt>なに</rt></ruby>が|relation:いちばん|predicate:<ruby>好<rt>す</rt></ruby>きですか|。—|subject:<ruby>寿司<rt>すし</rt></ruby>が|relation:いちばん|predicate:<ruby>好<rt>す</rt></ruby>きです|。",
    "id": "Di antara masakan Jepang, apa yang paling kamu sukai? — Saya paling suka sushi.",
    "distractors": [
     "どちら",
@@ -3803,7 +3810,7 @@
    ]
   },
   {
-   "jp": "subject:<ruby>友達<rt>ともだち</rt></ruby>が|destination:うちへ|reason:<ruby>遊<rt>あそ</rt></ruby>びに|action:<ruby>来<rt>き</rt></ruby>ます|。",
+   "jp": "subject:<ruby>友達<rt>ともだち</rt></ruby>が|destination:<ruby>家<rt>うち</rt></ruby>へ|reason:<ruby>遊<rt>あそ</rt></ruby>びに|action:<ruby>来<rt>き</rt></ruby>ます|。",
    "id": "Teman datang ke rumah untuk bermain.",
    "distractors": [
     "美術",
@@ -3861,7 +3868,7 @@
    ]
   },
   {
-   "jp": "location:<ruby>駅<rt>えき</rt></ruby>で|object:だれかに|action:<ruby>会<rt>あ</rt></ruby>いました|。",
+   "jp": "location:<ruby>駅<rt>えき</rt></ruby>で|object:<ruby>誰<rt>だれ</rt></ruby>かに|action:<ruby>会<rt>あ</rt></ruby>いました|。",
    "id": "Saya bertemu seseorang di stasiun.",
    "distractors": [
     "広い",
@@ -3877,7 +3884,7 @@
    ]
   },
   {
-   "jp": "object:だれかに|object:<ruby>電話<rt>でんわ</rt></ruby>を|action:かけます|。",
+   "jp": "object:<ruby>誰<rt>だれ</rt></ruby>かに|object:<ruby>電話<rt>でんわ</rt></ruby>を|action:かけます|。",
    "id": "Saya akan menelepon seseorang.",
    "distractors": [
     "会う",
@@ -3901,7 +3908,7 @@
    ]
   },
   {
-   "jp": "question:だれか|action:来ます|qmark:か。",
+   "jp": "question:<ruby>誰<rt>だれ</rt></ruby>か|action:来ます|qmark:か。",
    "id": "Apakah ada seseorang yang datang?",
    "distractors": [
     "欲しい",
@@ -3911,75 +3918,67 @@
  ],
  "14:0": [
   {
-   "jp": "action:買います|relation:→|action:買って",
-   "id": "Membeli → membeli.",
+   "jp": "time:<ruby>朝<rt>あさ</rt></ruby>ごはんを|action:<ruby>食<rt>た</rt></ruby>べて|、|destination:<ruby>学校<rt>がっこう</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きます|。",
+   "id": "Makan sarapan lalu pergi ke sekolah.",
    "distractors": [
     "番号",
     "急ぐ"
    ]
   },
   {
-   "jp": "action:待ちます|relation:→|action:待って",
-   "id": "Menunggu → menunggu.",
+   "jp": "destination:<ruby>家<rt>いえ</rt></ruby>に|action:<ruby>帰<rt>かえ</rt></ruby>って|、|object:<ruby>宿題<rt>しゅくだい</rt></ruby>を|action:します|。",
+   "id": "Pulang ke rumah lalu mengerjakan PR.",
    "distractors": [
     "地図",
     "遊ぶ"
    ]
   },
   {
-   "jp": "action:帰ります|relation:→|action:帰って",
-   "id": "Pulang → pulang.",
+   "jp": "object:<ruby>手<rt>て</rt></ruby>を|action:<ruby>洗<rt>あら</rt></ruby>って|、|object:ご<ruby>飯<rt>はん</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べます|。",
+   "id": "Mencuci tangan lalu makan.",
    "distractors": [
     "閉める",
     "入る"
    ]
   },
   {
-   "jp": "action:食べます|relation:→|action:食べて",
-   "id": "Makan → makan.",
+   "jp": "object:<ruby>傘<rt>かさ</rt></ruby>を|action:<ruby>持<rt>も</rt></ruby>って|、|action:出かけます|。",
+   "id": "Membawa payung lalu pergi keluar.",
    "distractors": [
     "帰る",
     "教える"
    ]
   },
   {
-   "jp": "action:話します|relation:→|action:話して",
-   "id": "Berbicara → berbicaralah.",
+   "jp": "relation:<ruby>友達<rt>ともだち</rt></ruby>に|action:<ruby>会<rt>あ</rt></ruby>って|、|object:<ruby>映画<rt>えいが</rt></ruby>を|action:<ruby>見<rt>み</rt></ruby>ました|。",
+   "id": "Bertemu teman lalu menonton film.",
    "distractors": [
     "また",
     "書く"
    ]
   },
   {
-   "jp": "action:見ます|relation:→|action:見て",
-   "id": "Melihat → lihatlah.",
+   "jp": "method:<ruby>電車<rt>でんしゃ</rt></ruby>に|action:<ruby>乗<rt>の</rt></ruby>って|、|destination:<ruby>会社<rt>かいしゃ</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きます|。",
+   "id": "Naik kereta lalu pergi ke kantor.",
    "distractors": [
     "出る",
     "もう"
    ]
   },
   {
-   "jp": "action:起きます|relation:→|action:起きて",
-   "id": "Bangun → bangunlah.",
+   "jp": "object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>勉強<rt>べんきょう</rt></ruby>して|、|destination:<ruby>日本<rt>にほん</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きます|。",
+   "id": "Belajar bahasa Jepang lalu pergi ke Jepang.",
    "distractors": [
     "帰る",
     "手伝う"
    ]
   },
   {
-   "jp": "action:します|relation:→|action:して",
-   "id": "Melakukan → lakukanlah.",
+   "jp": "object:パンを|action:<ruby>買<rt>か</rt></ruby>って|、|location:<ruby>家<rt>いえ</rt></ruby>で|action:<ruby>食<rt>た</rt></ruby>べました|。",
+   "id": "Membeli roti lalu makan di rumah.",
    "distractors": [
     "帰る",
     "住所"
-   ]
-  },
-  {
-   "jp": "action:来ます|relation:→|action:来て",
-   "id": "Datang → datanglah.",
-   "distractors": [
-    "点ける",
-    "見せる"
    ]
   }
  ],
@@ -4861,7 +4860,7 @@
    ]
   },
   {
-   "jp": "object:友達に|reason:会えて、|quantity:とても|predicate:うれしかったです。",
+   "jp": "object:友達に|reason:会えて、|quantity:とても|predicate:<ruby>嬉<rt>うれ</rt></ruby>しかったです。",
    "id": "Saya sangat senang bisa bertemu teman.",
    "distractors": [
     "入れる",
@@ -4885,7 +4884,7 @@
    ]
   },
   {
-   "jp": "object:友達に|reason:会えて、|predicate:うれしかったです。",
+   "jp": "object:友達に|reason:会えて、|predicate:<ruby>嬉<rt>うれ</rt></ruby>しかったです。",
    "id": "Saya senang bisa bertemu teman.",
    "distractors": [
     "美術館",
@@ -5485,7 +5484,7 @@
  ],
  "19:1": [
   {
-   "jp": "topic:わたしは|object:<ruby>馬<rt>うま</rt></ruby>に|action:<ruby>乗<rt>の</rt></ruby>ったことが ありません|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|object:<ruby>馬<rt>うま</rt></ruby>に|action:<ruby>乗<rt>の</rt></ruby>ったことが ありません|。",
    "id": "Saya belum pernah menunggang kuda.",
    "distractors": [
     "洗濯する",
@@ -5841,7 +5840,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|predicate:学生|predicate:だ。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|predicate:学生|predicate:だ。",
    "id": "Saya pelajar.",
    "distractors": [
     "調べる",
@@ -5849,7 +5848,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|predicate:先生じゃ|predicate:ない。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|predicate:先生じゃ|predicate:ない。",
    "id": "Saya bukan guru.",
    "distractors": [
     "にぎやか",
@@ -6039,7 +6038,7 @@
    ]
   },
   {
-   "jp": "topic:わたしも|predicate:そう|relation:<ruby>思<rt>おも</rt></ruby>います|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>も|predicate:そう|relation:<ruby>思<rt>おも</rt></ruby>います|。",
    "id": "Saya juga berpikir begitu.",
    "distractors": [
     "台風",
@@ -6047,7 +6046,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|predicate:そうは|relation:<ruby>思<rt>おも</rt></ruby>いません|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|predicate:そうは|relation:<ruby>思<rt>おも</rt></ruby>いません|。",
    "id": "Saya tidak berpendapat demikian.",
    "distractors": [
     "たぶん",
@@ -6137,7 +6136,7 @@
    ]
   },
   {
-   "jp": "topic:<ruby>母<rt>はは</rt></ruby>は|relation:わたしに|「|time:<ruby>早<rt>はや</rt></ruby>く|action:<ruby>帰<rt>かえ</rt></ruby>ってください|」と|relation:<ruby>言<rt>い</rt></ruby>いました|。",
+   "jp": "topic:<ruby>母<rt>はは</rt></ruby>は|relation:<ruby>私<rt>わたし</rt></ruby>に|「|time:<ruby>早<rt>はや</rt></ruby>く|action:<ruby>帰<rt>かえ</rt></ruby>ってください|」と|relation:<ruby>言<rt>い</rt></ruby>いました|。",
    "id": "Ibu berkata kepada saya, “Pulanglah lebih awal.”.",
    "distractors": [
     "最近",
@@ -6263,7 +6262,7 @@
  ],
  "21:5": [
   {
-   "jp": "topic:ぞうは|subject:<ruby>鼻<rt>はな</rt></ruby>が|predicate:<ruby>長<rt>なが</rt></ruby>いです|。",
+   "jp": "topic:<ruby>象<rt>ぞう</rt></ruby>は|subject:<ruby>鼻<rt>はな</rt></ruby>が|predicate:<ruby>長<rt>なが</rt></ruby>いです|。",
    "id": "Gajah memiliki belalai yang panjang.",
    "distractors": [
     "嘘",
@@ -6321,7 +6320,7 @@
  ],
  "22:0": [
   {
-   "jp": "modifier:わたしが <ruby>住<rt>す</rt></ruby>んでいる|topic:<ruby>町<rt>まち</rt></ruby>は|predicate:<ruby>静<rt>しず</rt></ruby>かです|。",
+   "jp": "modifier:<ruby>私<rt>わたし</rt></ruby>が <ruby>住<rt>す</rt></ruby>んでいる|topic:<ruby>町<rt>まち</rt></ruby>は|predicate:<ruby>静<rt>しず</rt></ruby>かです|。",
    "id": "Kota tempat saya tinggal tenang.",
    "distractors": [
     "人形",
@@ -6337,7 +6336,7 @@
    ]
   },
   {
-   "jp": "modifier:わたしが <ruby>昨日<rt>きのう</rt></ruby> <ruby>会<rt>あ</rt></ruby>った|topic:<ruby>人<rt>ひと</rt></ruby>は|predicate:<ruby>田中<rt>たなか</rt></ruby>さん|polite:です|。",
+   "jp": "modifier:<ruby>私<rt>わたし</rt></ruby>が <ruby>昨日<rt>きのう</rt></ruby> <ruby>会<rt>あ</rt></ruby>った|topic:<ruby>人<rt>ひと</rt></ruby>は|predicate:<ruby>田中<rt>たなか</rt></ruby>さん|polite:です|。",
    "id": "Orang yang saya temui kemarin adalah Tanaka.",
    "distractors": [
     "ロボット",
@@ -6377,7 +6376,7 @@
    ]
   },
   {
-   "jp": "topic:これは|modifier:わたしが <ruby>明日<rt>あした</rt></ruby> <ruby>読<rt>よ</rt></ruby>む|predicate:<ruby>本<rt>ほん</rt></ruby>|polite:です|。",
+   "jp": "topic:これは|modifier:<ruby>私<rt>わたし</rt></ruby>が <ruby>明日<rt>あした</rt></ruby> <ruby>読<rt>よ</rt></ruby>む|predicate:<ruby>本<rt>ほん</rt></ruby>|polite:です|。",
    "id": "Ini buku yang akan saya baca besok.",
    "distractors": [
     "引っ越します",
@@ -6385,7 +6384,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|modifier:<ruby>肉<rt>にく</rt></ruby>を <ruby>食<rt>た</rt></ruby>べない|predicate:<ruby>人<rt>ひと</rt></ruby>|polite:です|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|modifier:<ruby>肉<rt>にく</rt></ruby>を <ruby>食<rt>た</rt></ruby>べない|predicate:<ruby>人<rt>ひと</rt></ruby>|polite:です|。",
    "id": "Saya orang yang tidak makan daging.",
    "distractors": [
     "生まれる",
@@ -6453,7 +6452,7 @@
  ],
  "22:2": [
   {
-   "jp": "modifier:わたしが <ruby>作<rt>つく</rt></ruby>った|object:ケーキを|action:<ruby>食<rt>た</rt></ruby>べてください|。",
+   "jp": "modifier:<ruby>私<rt>わたし</rt></ruby>が <ruby>作<rt>つく</rt></ruby>った|object:ケーキを|action:<ruby>食<rt>た</rt></ruby>べてください|。",
    "id": "Tolong makan kue yang saya buat.",
    "distractors": [
     "場所",
@@ -6511,7 +6510,7 @@
  ],
  "22:3": [
   {
-   "jp": "modifier:わたしが <ruby>住<rt>す</rt></ruby>んでいる|subject:<ruby>町<rt>まち</rt></ruby>が|predicate:<ruby>好<rt>す</rt></ruby>きです|。",
+   "jp": "modifier:<ruby>私<rt>わたし</rt></ruby>が <ruby>住<rt>す</rt></ruby>んでいる|subject:<ruby>町<rt>まち</rt></ruby>が|predicate:<ruby>好<rt>す</rt></ruby>きです|。",
    "id": "Saya suka kota tempat saya tinggal.",
    "distractors": [
     "道具",
@@ -6859,7 +6858,7 @@
  ],
  "24:0": [
   {
-   "jp": "topic:<ruby>友達<rt>ともだち</rt></ruby>は|relation:わたしに|object:<ruby>花<rt>はな</rt></ruby>を|action:くれました|。",
+   "jp": "topic:<ruby>友達<rt>ともだち</rt></ruby>は|relation:<ruby>私<rt>わたし</rt></ruby>に|object:<ruby>花<rt>はな</rt></ruby>を|action:くれました|。",
    "id": "Teman memberi saya bunga.",
    "distractors": [
     "引っ越し",
@@ -6875,7 +6874,7 @@
    ]
   },
   {
-   "jp": "topic:<ruby>父<rt>ちち</rt></ruby>は|relation:わたしに|object:<ruby>時計<rt>とけい</rt></ruby>を|action:くれました|。",
+   "jp": "topic:<ruby>父<rt>ちち</rt></ruby>は|relation:<ruby>私<rt>わたし</rt></ruby>に|object:<ruby>時計<rt>とけい</rt></ruby>を|action:くれました|。",
    "id": "Ayah memberi saya jam.",
    "distractors": [
     "直します",
@@ -6891,7 +6890,7 @@
    ]
   },
   {
-   "jp": "time:<ruby>誕生日<rt>たんじょうび</rt></ruby>に|subject:<ruby>友達<rt>ともだち</rt></ruby>が|relation:わたしに|object:プレゼントを|action:くれます|。",
+   "jp": "time:<ruby>誕生日<rt>たんじょうび</rt></ruby>に|subject:<ruby>友達<rt>ともだち</rt></ruby>が|relation:<ruby>私<rt>わたし</rt></ruby>に|object:プレゼントを|action:くれます|。",
    "id": "Saat ulang tahun, teman akan memberi saya hadiah.",
    "distractors": [
     "おじいさん",
@@ -6899,7 +6898,7 @@
    ]
   },
   {
-   "jp": "topic:<ruby>姉<rt>あね</rt></ruby>は|relation:わたしに|object:<ruby>手袋<rt>てぶくろ</rt></ruby>を|action:くれました|。",
+   "jp": "topic:<ruby>姉<rt>あね</rt></ruby>は|relation:<ruby>私<rt>わたし</rt></ruby>に|object:<ruby>手袋<rt>てぶくろ</rt></ruby>を|action:くれました|。",
    "id": "Kakak perempuan memberi saya sarung tangan.",
    "distractors": [
     "直します",
@@ -6907,7 +6906,7 @@
    ]
   },
   {
-   "jp": "topic:<ruby>友達<rt>ともだち</rt></ruby>は|relation:わたしに|object:<ruby>辞書<rt>じしょ</rt></ruby>を|action:くれました|。",
+   "jp": "topic:<ruby>友達<rt>ともだち</rt></ruby>は|relation:<ruby>私<rt>わたし</rt></ruby>に|object:<ruby>辞書<rt>じしょ</rt></ruby>を|action:くれました|。",
    "id": "Teman memberi saya kamus.",
    "distractors": [
     "弟",
@@ -6917,7 +6916,7 @@
  ],
  "24:1": [
   {
-   "jp": "topic:わたしは|relation:<ruby>先生<rt>せんせい</rt></ruby>に|object:<ruby>作文<rt>さくぶん</rt></ruby>を|action:<ruby>直<rt>なお</rt></ruby>してもらいました|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|relation:<ruby>先生<rt>せんせい</rt></ruby>に|object:<ruby>作文<rt>さくぶん</rt></ruby>を|action:<ruby>直<rt>なお</rt></ruby>してもらいました|。",
    "id": "Saya mendapat bantuan koreksi karangan dari guru.",
    "distractors": [
     "パソコン",
@@ -6933,7 +6932,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|relation:<ruby>兄<rt>あに</rt></ruby>に|object:<ruby>自転車<rt>じてんしゃ</rt></ruby>を|action:<ruby>修理<rt>しゅうり</rt></ruby>してもらいます|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|relation:<ruby>兄<rt>あに</rt></ruby>に|object:<ruby>自転車<rt>じてんしゃ</rt></ruby>を|action:<ruby>修理<rt>しゅうり</rt></ruby>してもらいます|。",
    "id": "Saya meminta kakak laki-laki memperbaiki sepeda untuk saya.",
    "distractors": [
     "おじいさん",
@@ -6949,7 +6948,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|relation:<ruby>友達<rt>ともだち</rt></ruby>から|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えてもらいました|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|relation:<ruby>友達<rt>ともだち</rt></ruby>から|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えてもらいました|。",
    "id": "Saya mendapat bantuan belajar bahasa Jepang dari teman.",
    "distractors": [
     "送ります",
@@ -6957,7 +6956,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|relation:<ruby>友達<rt>ともだち</rt></ruby>に|object:<ruby>日本語<rt>にほんご</rt></ruby>の <ruby>発音<rt>はつおん</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えてもらいました|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|relation:<ruby>友達<rt>ともだち</rt></ruby>に|object:<ruby>日本語<rt>にほんご</rt></ruby>の <ruby>発音<rt>はつおん</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えてもらいました|。",
    "id": "Saya mendapat bantuan teman untuk belajar pelafalan bahasa Jepang.",
    "distractors": [
     "案内します",
@@ -6965,7 +6964,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|relation:<ruby>父<rt>ちち</rt></ruby>に|destination:<ruby>駅<rt>えき</rt></ruby>まで|method:<ruby>車<rt>くるま</rt></ruby>で|action:<ruby>送<rt>おく</rt></ruby>ってもらいました|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|relation:<ruby>父<rt>ちち</rt></ruby>に|destination:<ruby>駅<rt>えき</rt></ruby>まで|method:<ruby>車<rt>くるま</rt></ruby>で|action:<ruby>送<rt>おく</rt></ruby>ってもらいました|。",
    "id": "Saya diantar ayah ke stasiun dengan mobil.",
    "distractors": [
     "もらいます",
@@ -6975,7 +6974,7 @@
  ],
  "24:2": [
   {
-   "jp": "subject:<ruby>友達<rt>ともだち</rt></ruby>が|relation:わたしに|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えてくれました|。",
+   "jp": "subject:<ruby>友達<rt>ともだち</rt></ruby>が|relation:<ruby>私<rt>わたし</rt></ruby>に|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えてくれました|。",
    "id": "Teman mengajari saya bahasa Jepang.",
    "distractors": [
     "連れて来る",
@@ -7033,7 +7032,7 @@
  ],
  "24:3": [
   {
-   "jp": "topic:わたしは|relation:<ruby>母<rt>はは</rt></ruby>に|object:パソコンの <ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えてあげました|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|relation:<ruby>母<rt>はは</rt></ruby>に|object:パソコンの <ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えてあげました|。",
    "id": "Saya mengajari ibu cara menggunakan komputer.",
    "distractors": [
     "菓子",
@@ -7065,7 +7064,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|relation:<ruby>友達<rt>ともだち</rt></ruby>に|object:<ruby>日本語<rt>にほんご</rt></ruby>の <ruby>本<rt>ほん</rt></ruby>を|action:<ruby>貸<rt>か</rt></ruby>してあげました|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|relation:<ruby>友達<rt>ともだち</rt></ruby>に|object:<ruby>日本語<rt>にほんご</rt></ruby>の <ruby>本<rt>ほん</rt></ruby>を|action:<ruby>貸<rt>か</rt></ruby>してあげました|。",
    "id": "Saya meminjamkan buku bahasa Jepang kepada teman.",
    "distractors": [
     "ホームステイ",
@@ -7529,7 +7528,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|predicate:学生なん|predicate:です|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|predicate:学生なん|predicate:です|。",
    "id": "Sebenarnya saya pelajar.",
    "distractors": [
     "月・水・金",
@@ -7787,7 +7786,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|object:<ruby>漢字<rt>かんじ</rt></ruby>が|action:<ruby>読<rt>よ</rt></ruby>めます|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|object:<ruby>漢字<rt>かんじ</rt></ruby>が|action:<ruby>読<rt>よ</rt></ruby>めます|。",
    "id": "Saya bisa membaca kanji.",
    "distractors": [
     "景色",
@@ -7803,7 +7802,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|object:ピアノが|action:<ruby>弾<rt>ひ</rt></ruby>けません|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|object:ピアノが|action:<ruby>弾<rt>ひ</rt></ruby>けません|。",
    "id": "Saya tidak bisa bermain piano.",
    "distractors": [
     "聞こえます",
@@ -7903,7 +7902,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|object:<ruby>日本語<rt>にほんご</rt></ruby>が|predicate:できます|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|object:<ruby>日本語<rt>にほんご</rt></ruby>が|predicate:できます|。",
    "id": "Saya bisa berbahasa Jepang.",
    "distractors": [
     "走ります",
@@ -7945,7 +7944,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|object:<ruby>日本語<rt>にほんご</rt></ruby>しか|action:<ruby>話<rt>はな</rt></ruby>せません|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|object:<ruby>日本語<rt>にほんご</rt></ruby>しか|action:<ruby>話<rt>はな</rt></ruby>せません|。",
    "id": "Saya hanya bisa berbicara bahasa Jepang.",
    "distractors": [
     "波",
@@ -8219,7 +8218,7 @@
    ]
   },
   {
-   "jp": "modifier:この|topic:いすは|action:壊れています。",
+   "jp": "modifier:この|topic:<ruby>椅子<rt>いす</rt></ruby>は|action:壊れています。",
    "id": "Kursi ini rusak.",
    "distractors": [
     "ポケット",
@@ -8251,7 +8250,7 @@
    ]
   },
   {
-   "jp": "topic:この いすは|predicate:壊れてい|predicate:ます|。",
+   "jp": "topic:この <ruby>椅子<rt>いす</rt></ruby>は|predicate:壊れてい|predicate:ます|。",
    "id": "Kursi ini rusak.",
    "distractors": [
     "壊れます",
@@ -8411,7 +8410,7 @@
  ],
  "29:4": [
   {
-   "jp": "topic:わたしが|object:ドアを|action:<ruby>開<rt>あ</rt></ruby>けました|。|subject:ドアが|action:<ruby>開<rt>あ</rt></ruby>きました|。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>が|object:ドアを|action:<ruby>開<rt>あ</rt></ruby>けました|。|subject:ドアが|action:<ruby>開<rt>あ</rt></ruby>きました|。",
    "id": "Saya membuka pintu. Pintunya terbuka.",
    "distractors": [
     "スピーチ",
@@ -8459,7 +8458,7 @@
    ]
   },
   {
-   "jp": "subject:だれかが|object:電気を|action:つけました|。|subject:電気が|action:つきました|。",
+   "jp": "subject:<ruby>誰<rt>だれ</rt></ruby>かが|object:電気を|action:つけました|。|subject:電気が|action:つきました|。",
    "id": "Seseorang menyalakan lampu. Lampunya menyala.",
    "distractors": [
     "消えます",
@@ -8735,7 +8734,7 @@
  ],
  "31:0": [
   {
-   "jp": "modifier:いっしょに|object:<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べよう。",
+   "jp": "modifier:<ruby>一緒<rt>いっしょ</rt></ruby>に|object:<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べよう。",
    "id": "Ayo kita makan siang bersama.",
    "distractors": [
     "お葬式",
@@ -8743,7 +8742,7 @@
    ]
   },
   {
-   "jp": "time:<ruby>今日<rt>きょう</rt></ruby>は|subject:わたしが|action:<ruby>料理<rt>りょうり</rt></ruby>しよう。",
+   "jp": "time:<ruby>今日<rt>きょう</rt></ruby>は|subject:<ruby>私<rt>わたし</rt></ruby>が|action:<ruby>料理<rt>りょうり</rt></ruby>しよう。",
    "id": "Hari ini biar saya yang memasak.",
    "distractors": [
     "見つけます",
@@ -8759,7 +8758,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|modifier:<ruby>先<rt>さき</rt></ruby>に|action:<ruby>帰<rt>かえ</rt></ruby>ろう。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|modifier:<ruby>先<rt>さき</rt></ruby>に|action:<ruby>帰<rt>かえ</rt></ruby>ろう。",
    "id": "Saya akan pulang lebih dahulu.",
    "distractors": [
     "月に",
@@ -9629,7 +9628,7 @@
    ]
   },
   {
-   "jp": "subject:わたしが|action:した|relation:とおりに、|action:やってください。",
+   "jp": "subject:<ruby>私<rt>わたし</rt></ruby>が|action:した|relation:とおりに、|action:やってください。",
    "id": "Tolong lakukan persis seperti yang saya lakukan.",
    "distractors": [
     "ソース",
@@ -9671,7 +9670,7 @@
  ],
  "34:1": [
   {
-   "jp": "subject:<ruby>仕事<rt>しごと</rt></ruby>が|action:<ruby>終<rt>お</rt></ruby>わった|time:あとで、|object:<ruby>友達<rt>ともだち</rt></ruby>に|action:<ruby>会<rt>あ</rt></ruby>います。",
+   "jp": "subject:<ruby>仕事<rt>しごと</rt></ruby>が|action:<ruby>終<rt>お</rt></ruby>わった|time:<ruby>後<rt>あと</rt></ruby>で、|object:<ruby>友達<rt>ともだち</rt></ruby>に|action:<ruby>会<rt>あ</rt></ruby>います。",
    "id": "Setelah pekerjaan selesai, saya bertemu teman.",
    "distractors": [
     "黒",
@@ -9679,7 +9678,7 @@
    ]
   },
   {
-   "jp": "object:<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べた|time:あとで、|object:<ruby>宿題<rt>しゅくだい</rt></ruby>を|action:します。",
+   "jp": "object:<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べた|time:<ruby>後<rt>あと</rt></ruby>で、|object:<ruby>宿題<rt>しゅくだい</rt></ruby>を|action:します。",
    "id": "Setelah makan malam, saya mengerjakan PR.",
    "distractors": [
     "載せます",
@@ -9687,7 +9686,7 @@
    ]
   },
   {
-   "jp": "subject:<ruby>授業<rt>じゅぎょう</rt></ruby>の|time:あとで、|destination:<ruby>図書館<rt>としょかん</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きます。",
+   "jp": "subject:<ruby>授業<rt>じゅぎょう</rt></ruby>の|time:<ruby>後<rt>あと</rt></ruby>で、|destination:<ruby>図書館<rt>としょかん</rt></ruby>へ|action:<ruby>行<rt>い</rt></ruby>きます。",
    "id": "Setelah kelas, saya pergi ke perpustakaan.",
    "distractors": [
     "スポーツクラブ",
@@ -9695,7 +9694,7 @@
    ]
   },
   {
-   "jp": "destination:<ruby>日本<rt>にほん</rt></ruby>へ|action:<ruby>来<rt>き</rt></ruby>た|time:あとで、|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>勉強<rt>べんきょう</rt></ruby>し<ruby>始<rt>はじ</rt></ruby>めました。",
+   "jp": "destination:<ruby>日本<rt>にほん</rt></ruby>へ|action:<ruby>来<rt>き</rt></ruby>た|time:<ruby>後<rt>あと</rt></ruby>で、|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>勉強<rt>べんきょう</rt></ruby>し<ruby>始<rt>はじ</rt></ruby>めました。",
    "id": "Setelah datang ke Jepang, saya mulai belajar bahasa Jepang.",
    "distractors": [
     "太い",
@@ -9703,7 +9702,7 @@
    ]
   },
   {
-   "jp": "subject:<ruby>会議<rt>かいぎ</rt></ruby>の|time:あとで、|object:<ruby>報告書<rt>ほうこくしょ</rt></ruby>を|action:<ruby>作<rt>つく</rt></ruby>ります。",
+   "jp": "subject:<ruby>会議<rt>かいぎ</rt></ruby>の|time:<ruby>後<rt>あと</rt></ruby>で、|object:<ruby>報告書<rt>ほうこくしょ</rt></ruby>を|action:<ruby>作<rt>つく</rt></ruby>ります。",
    "id": "Setelah rapat, saya membuat laporan.",
    "distractors": [
     "青",
@@ -9711,7 +9710,7 @@
    ]
   },
   {
-   "jp": "object:シャワーを|action:<ruby>浴<rt>あ</rt></ruby>びた|time:あとで、|action:<ruby>寝<rt>ね</rt></ruby>ます。",
+   "jp": "object:シャワーを|action:<ruby>浴<rt>あ</rt></ruby>びた|time:<ruby>後<rt>あと</rt></ruby>で、|action:<ruby>寝<rt>ね</rt></ruby>ます。",
    "id": "Setelah mandi, saya tidur.",
    "distractors": [
     "お茶をたてます",
@@ -9719,7 +9718,7 @@
    ]
   },
   {
-   "jp": "object:<ruby>手<rt>て</rt></ruby>を|action:<ruby>洗<rt>あら</rt></ruby>った|time:あとで、|object:<ruby>料理<rt>りょうり</rt></ruby>を|action:<ruby>始<rt>はじ</rt></ruby>めます。",
+   "jp": "object:<ruby>手<rt>て</rt></ruby>を|action:<ruby>洗<rt>あら</rt></ruby>った|time:<ruby>後<rt>あと</rt></ruby>で、|object:<ruby>料理<rt>りょうり</rt></ruby>を|action:<ruby>始<rt>はじ</rt></ruby>めます。",
    "id": "Setelah mencuci tangan, saya mulai memasak.",
    "distractors": [
     "お城",
@@ -9729,7 +9728,7 @@
  ],
  "34:2": [
   {
-   "jp": "method:はしを <ruby>使<rt>つか</rt></ruby>って、|object:ご<ruby>飯<rt>はん</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べます。",
+   "jp": "method:<ruby>箸<rt>はし</rt></ruby>を <ruby>使<rt>つか</rt></ruby>って、|object:ご<ruby>飯<rt>はん</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べます。",
    "id": "Saya makan nasi dengan menggunakan sumpit.",
    "distractors": [
     "先に",
@@ -9737,7 +9736,7 @@
    ]
   },
   {
-   "jp": "method:めがねを かけて、|object:<ruby>本<rt>ほん</rt></ruby>を|action:<ruby>読<rt>よ</rt></ruby>みます。",
+   "jp": "method:<ruby>眼鏡<rt>めがね</rt></ruby>を かけて、|object:<ruby>本<rt>ほん</rt></ruby>を|action:<ruby>読<rt>よ</rt></ruby>みます。",
    "id": "Saya membaca buku dengan memakai kacamata.",
    "distractors": [
     "青",
@@ -9769,7 +9768,7 @@
    ]
   },
   {
-   "jp": "object:はしを|method:使って、|object:ご飯を|action:食べます。",
+   "jp": "object:<ruby>箸<rt>はし</rt></ruby>を|method:使って、|object:ご飯を|action:食べます。",
    "id": "Saya makan nasi dengan menggunakan sumpit.",
    "distractors": [
     "紺",
@@ -10511,7 +10510,7 @@
    ]
   },
   {
-   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:だれかに|object:<ruby>財布<rt>さいふ</rt></ruby>を|action:<ruby>盗<rt>ぬす</rt></ruby>まれました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>誰<rt>だれ</rt></ruby>かに|object:<ruby>財布<rt>さいふ</rt></ruby>を|action:<ruby>盗<rt>ぬす</rt></ruby>まれました。",
    "id": "Dompet saya dicuri seseorang.",
    "distractors": [
     "壊します",
@@ -10585,7 +10584,7 @@
    ]
   },
   {
-   "jp": "subject:<ruby>友達<rt>ともだち</rt></ruby>に|action:<ruby>帰<rt>かえ</rt></ruby>られて、|predicate:ひとりに なりました。",
+   "jp": "subject:<ruby>友達<rt>ともだち</rt></ruby>に|action:<ruby>帰<rt>かえ</rt></ruby>られて、|predicate:<ruby>一人<rt>ひとり</rt></ruby>に なりました。",
    "id": "Teman saya pulang, sehingga saya ditinggal sendirian.",
    "distractors": [
     "発見します",
@@ -11040,7 +11039,7 @@
    ]
   },
   {
-   "jp": "subject:わたしが|modifier:<ruby>初<rt>はじ</rt></ruby>めて|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>勉強<rt>べんきょう</rt></ruby>した|topic:のは|modifier:<ruby>高校<rt>こうこう</rt></ruby>の|predicate:ときです。",
+   "jp": "subject:<ruby>私<rt>わたし</rt></ruby>が|modifier:<ruby>初<rt>はじ</rt></ruby>めて|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>勉強<rt>べんきょう</rt></ruby>した|topic:のは|modifier:<ruby>高校<rt>こうこう</rt></ruby>の|predicate:ときです。",
    "id": "Saya pertama kali belajar bahasa Jepang ketika SMA.",
    "distractors": [
     "という本",
@@ -11235,7 +11234,7 @@
    ]
   },
   {
-   "jp": "reason:<ruby>忙<rt>いそが</rt></ruby>しいので、|time:あとで|action:<ruby>電話<rt>でんわ</rt></ruby>します。",
+   "jp": "reason:<ruby>忙<rt>いそが</rt></ruby>しいので、|time:<ruby>後<rt>あと</rt></ruby>で|action:<ruby>電話<rt>でんわ</rt></ruby>します。",
    "id": "Karena sedang sibuk, saya akan menelepon nanti.",
    "distractors": [
     "倒れます",
@@ -11318,7 +11317,7 @@
    ]
   },
   {
-   "jp": "modifier:この|topic:<ruby>部屋<rt>へや</rt></ruby>は|reason:<ruby>便利<rt>べんり</rt></ruby>なのに、|subject:だれも|action:<ruby>使<rt>つか</rt></ruby>いません。",
+   "jp": "modifier:この|topic:<ruby>部屋<rt>へや</rt></ruby>は|reason:<ruby>便利<rt>べんり</rt></ruby>なのに、|subject:<ruby>誰<rt>だれ</rt></ruby>も|action:<ruby>使<rt>つか</rt></ruby>いません。",
    "id": "Padahal kamar ini praktis, tidak ada yang menggunakannya.",
    "distractors": [
     "操作",
@@ -11448,7 +11447,7 @@
    ]
   },
   {
-   "jp": "question:だれが <ruby>来<rt>く</rt></ruby>るか、|time:まだ|predicate:<ruby>知<rt>し</rt></ruby>りません。",
+   "jp": "question:<ruby>誰<rt>だれ</rt></ruby>が <ruby>来<rt>く</rt></ruby>るか、|time:まだ|predicate:<ruby>知<rt>し</rt></ruby>りません。",
    "id": "Saya belum tahu siapa yang akan datang.",
    "distractors": [
     "調べます",
@@ -11625,7 +11624,7 @@
  ],
  "41:0": [
   {
-   "jp": "topic:わたしは|subject:<ruby>田中<rt>たなか</rt></ruby>さんに|object:<ruby>本<rt>ほん</rt></ruby>を|action:いただきました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>田中<rt>たなか</rt></ruby>さんに|object:<ruby>本<rt>ほん</rt></ruby>を|action:いただきました。",
    "id": "Saya menerima buku dari Tanaka.",
    "distractors": [
     "親切にします",
@@ -11634,7 +11633,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|subject:<ruby>先生<rt>せんせい</rt></ruby>から|object:<ruby>辞書<rt>じしょ</rt></ruby>を|action:いただきました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>先生<rt>せんせい</rt></ruby>から|object:<ruby>辞書<rt>じしょ</rt></ruby>を|action:いただきました。",
    "id": "Saya menerima kamus dari guru.",
    "distractors": [
     "温度",
@@ -11652,7 +11651,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|subject:<ruby>部長<rt>ぶちょう</rt></ruby>に|object:お<ruby>土産<rt>みやげ</rt></ruby>を|action:いただきませんでした。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>部長<rt>ぶちょう</rt></ruby>に|object:お<ruby>土産<rt>みやげ</rt></ruby>を|action:いただきませんでした。",
    "id": "Saya tidak menerima oleh-oleh dari kepala bagian.",
    "distractors": [
     "バッグ",
@@ -11661,7 +11660,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|subject:<ruby>校長先生<rt>こうちょうせんせい</rt></ruby>から|object:<ruby>推薦状<rt>すいせんじょう</rt></ruby>を|action:いただきました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>校長先生<rt>こうちょうせんせい</rt></ruby>から|object:<ruby>推薦状<rt>すいせんじょう</rt></ruby>を|action:いただきました。",
    "id": "Saya menerima surat rekomendasi dari kepala sekolah.",
    "distractors": [
     "お祝い",
@@ -11679,7 +11678,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|subject:<ruby>お客様<rt>おきゃくさま</rt></ruby>から|object:<ruby>名刺<rt>めいし</rt></ruby>を|action:いただきました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>お客様<rt>おきゃくさま</rt></ruby>から|object:<ruby>名刺<rt>めいし</rt></ruby>を|action:いただきました。",
    "id": "Saya menerima kartu nama dari pelanggan.",
    "distractors": [
     "祖母",
@@ -11690,7 +11689,7 @@
  ],
  "41:1": [
   {
-   "jp": "subject:<ruby>先生<rt>せんせい</rt></ruby>が|destination:わたしに|object:<ruby>辞書<rt>じしょ</rt></ruby>を|action:くださいました。",
+   "jp": "subject:<ruby>先生<rt>せんせい</rt></ruby>が|destination:<ruby>私<rt>わたし</rt></ruby>に|object:<ruby>辞書<rt>じしょ</rt></ruby>を|action:くださいました。",
    "id": "Guru berkenan memberikan kamus kepada saya.",
    "distractors": [
     "名誉",
@@ -11699,7 +11698,7 @@
    ]
   },
   {
-   "jp": "topic:<ruby>社長<rt>しゃちょう</rt></ruby>は|destination:わたしに|object:<ruby>時計<rt>とけい</rt></ruby>を|action:くださいます。",
+   "jp": "topic:<ruby>社長<rt>しゃちょう</rt></ruby>は|destination:<ruby>私<rt>わたし</rt></ruby>に|object:<ruby>時計<rt>とけい</rt></ruby>を|action:くださいます。",
    "id": "Direktur memberikan jam kepada saya.",
    "distractors": [
     "ずつ",
@@ -11717,7 +11716,7 @@
    ]
   },
   {
-   "jp": "topic:<ruby>先生<rt>せんせい</rt></ruby>は|destination:わたしに|question:<ruby>何<rt>なに</rt></ruby>も|action:くださいませんでした。",
+   "jp": "topic:<ruby>先生<rt>せんせい</rt></ruby>は|destination:<ruby>私<rt>わたし</rt></ruby>に|question:<ruby>何<rt>なに</rt></ruby>も|action:くださいませんでした。",
    "id": "Guru tidak memberikan apa pun kepada saya.",
    "distractors": [
     "この間",
@@ -11726,7 +11725,7 @@
    ]
   },
   {
-   "jp": "subject:<ruby>社長<rt>しゃちょう</rt></ruby>が|destination:わたしたちに|modifier:<ruby>新<rt>あたら</rt></ruby>しい|object:<ruby>資料<rt>しりょう</rt></ruby>を|action:くださいました。",
+   "jp": "subject:<ruby>社長<rt>しゃちょう</rt></ruby>が|destination:<ruby>私<rt>わたし</rt></ruby>たちに|modifier:<ruby>新<rt>あたら</rt></ruby>しい|object:<ruby>資料<rt>しりょう</rt></ruby>を|action:くださいました。",
    "id": "Direktur berkenan memberikan bahan baru kepada kami.",
    "distractors": [
     "温度",
@@ -11744,7 +11743,7 @@
    ]
   },
   {
-   "jp": "subject:<ruby>お客様<rt>おきゃくさま</rt></ruby>が|destination:わたしに|object:お<ruby>菓子<rt>かし</rt></ruby>を|action:くださいました。",
+   "jp": "subject:<ruby>お客様<rt>おきゃくさま</rt></ruby>が|destination:<ruby>私<rt>わたし</rt></ruby>に|object:お<ruby>菓子<rt>かし</rt></ruby>を|action:くださいました。",
    "id": "Pelanggan berkenan memberikan kue kepada saya.",
    "distractors": [
     "下げます",
@@ -11755,7 +11754,7 @@
  ],
  "41:2": [
   {
-   "jp": "topic:わたしは|destination:<ruby>子<rt>こ</rt></ruby>どもに|object:<ruby>絵本<rt>えほん</rt></ruby>を|action:やりました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|destination:<ruby>子<rt>こ</rt></ruby>どもに|object:<ruby>絵本<rt>えほん</rt></ruby>を|action:やりました。",
    "id": "Saya memberikan buku bergambar kepada anak kecil.",
    "distractors": [
     "バッグ",
@@ -11764,7 +11763,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|destination:<ruby>犬<rt>いぬ</rt></ruby>に|object:<ruby>餌<rt>えさ</rt></ruby>を|action:やります。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|destination:<ruby>犬<rt>いぬ</rt></ruby>に|object:<ruby>餌<rt>えさ</rt></ruby>を|action:やります。",
    "id": "Saya memberi makan anjing.",
    "distractors": [
     "この間",
@@ -11782,7 +11781,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|destination:<ruby>息子<rt>むすこ</rt></ruby>に|object:<ruby>紙飛行機<rt>かみひこうき</rt></ruby>を|action:<ruby>作<rt>つく</rt></ruby>って やりました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|destination:<ruby>息子<rt>むすこ</rt></ruby>に|object:<ruby>紙飛行機<rt>かみひこうき</rt></ruby>を|action:<ruby>作<rt>つく</rt></ruby>って やりました。",
    "id": "Saya membuatkan pesawat kertas untuk anak laki-laki saya.",
    "distractors": [
     "靴下",
@@ -11791,7 +11790,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|destination:<ruby>友達<rt>ともだち</rt></ruby>に|object:<ruby>写真<rt>しゃしん</rt></ruby>を|action:<ruby>送<rt>おく</rt></ruby>って あげました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|destination:<ruby>友達<rt>ともだち</rt></ruby>に|object:<ruby>写真<rt>しゃしん</rt></ruby>を|action:<ruby>送<rt>おく</rt></ruby>って あげました。",
    "id": "Saya mengirimkan foto kepada teman.",
    "distractors": [
     "祖父",
@@ -11800,7 +11799,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|destination:<ruby>妹<rt>いもうと</rt></ruby>に|object:<ruby>花<rt>はな</rt></ruby>を|action:あげました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|destination:<ruby>妹<rt>いもうと</rt></ruby>に|object:<ruby>花<rt>はな</rt></ruby>を|action:あげました。",
    "id": "Saya memberikan bunga kepada adik perempuan saya.",
    "distractors": [
     "猿",
@@ -11820,7 +11819,7 @@
  ],
  "41:3": [
   {
-   "jp": "topic:わたしは|subject:<ruby>先生<rt>せんせい</rt></ruby>に|object:<ruby>作文<rt>さくぶん</rt></ruby>を|action:<ruby>直<rt>なお</rt></ruby>して|predicate:いただきました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>先生<rt>せんせい</rt></ruby>に|object:<ruby>作文<rt>さくぶん</rt></ruby>を|action:<ruby>直<rt>なお</rt></ruby>して|predicate:いただきました。",
    "id": "Saya mendapat bantuan guru untuk mengoreksi karangan saya.",
    "distractors": [
     "情報",
@@ -11829,7 +11828,7 @@
    ]
   },
   {
-   "jp": "subject:<ruby>部長<rt>ぶちょう</rt></ruby>が|destination:わたしに|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えて|predicate:くださいました。",
+   "jp": "subject:<ruby>部長<rt>ぶちょう</rt></ruby>が|destination:<ruby>私<rt>わたし</rt></ruby>に|object:<ruby>日本語<rt>にほんご</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えて|predicate:くださいました。",
    "id": "Kepala bagian berkenan mengajari saya bahasa Jepang.",
    "distractors": [
     "いただきます",
@@ -11838,7 +11837,7 @@
    ]
   },
   {
-   "jp": "subject:<ruby>先生<rt>せんせい</rt></ruby>が|modifier:わたしの|destination:<ruby>弟<rt>おとうと</rt></ruby>に|object:<ruby>漢字<rt>かんじ</rt></ruby>を|action:<ruby>説明<rt>せつめい</rt></ruby>して|predicate:くださいました。",
+   "jp": "subject:<ruby>先生<rt>せんせい</rt></ruby>が|modifier:<ruby>私<rt>わたし</rt></ruby>の|destination:<ruby>弟<rt>おとうと</rt></ruby>に|object:<ruby>漢字<rt>かんじ</rt></ruby>を|action:<ruby>説明<rt>せつめい</rt></ruby>して|predicate:くださいました。",
    "id": "Guru berkenan menjelaskan kanji kepada adik laki-laki saya.",
    "distractors": [
     "冷房",
@@ -11847,7 +11846,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|destination:<ruby>娘<rt>むすめ</rt></ruby>に|object:<ruby>自転車<rt>じてんしゃ</rt></ruby>の <ruby>乗<rt>の</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えて|predicate:やりました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|destination:<ruby>娘<rt>むすめ</rt></ruby>に|object:<ruby>自転車<rt>じてんしゃ</rt></ruby>の <ruby>乗<rt>の</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を|action:<ruby>教<rt>おし</rt></ruby>えて|predicate:やりました。",
    "id": "Saya mengajari anak perempuan saya cara mengendarai sepeda.",
    "distractors": [
     "猿",
@@ -11856,7 +11855,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|object:<ruby>犬<rt>いぬ</rt></ruby>を|destination:<ruby>散歩<rt>さんぽ</rt></ruby>に|action:<ruby>連<rt>つ</rt></ruby>れて <ruby>行<rt>い</rt></ruby>って|predicate:やりました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|object:<ruby>犬<rt>いぬ</rt></ruby>を|destination:<ruby>散歩<rt>さんぽ</rt></ruby>に|action:<ruby>連<rt>つ</rt></ruby>れて <ruby>行<rt>い</rt></ruby>って|predicate:やりました。",
    "id": "Saya mengajak anjing berjalan-jalan.",
    "distractors": [
     "先日",
@@ -11874,7 +11873,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|destination:<ruby>友達<rt>ともだち</rt></ruby>に|object:<ruby>荷物<rt>にもつ</rt></ruby>を|action:<ruby>持<rt>も</rt></ruby>って|predicate:あげました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|destination:<ruby>友達<rt>ともだち</rt></ruby>に|object:<ruby>荷物<rt>にもつ</rt></ruby>を|action:<ruby>持<rt>も</rt></ruby>って|predicate:あげました。",
    "id": "Saya membawakan barang untuk teman.",
    "distractors": [
     "かわいい",
@@ -11883,7 +11882,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|object:<ruby>子<rt>こ</rt></ruby>どもの <ruby>宿題<rt>しゅくだい</rt></ruby>を|action:<ruby>見<rt>み</rt></ruby>て|predicate:やりました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|object:<ruby>子<rt>こ</rt></ruby>どもの <ruby>宿題<rt>しゅくだい</rt></ruby>を|action:<ruby>見<rt>み</rt></ruby>て|predicate:やりました。",
    "id": "Saya membantu memeriksa PR anak.",
    "distractors": [
     "お宅",
@@ -11921,7 +11920,7 @@
    ]
   },
   {
-   "jp": "time:あしたまでに|object:この <ruby>書類<rt>しょるい</rt></ruby>を|action:<ruby>確認<rt>かくにん</rt></ruby>して|predicate:くださいませんか。",
+   "jp": "time:<ruby>明日<rt>あした</rt></ruby>までに|object:この <ruby>書類<rt>しょるい</rt></ruby>を|action:<ruby>確認<rt>かくにん</rt></ruby>して|predicate:くださいませんか。",
    "id": "Bisakah Anda memeriksa dokumen ini sebelum besok?",
    "distractors": [
     "お孫さん",
@@ -12051,7 +12050,7 @@
    ]
   },
   {
-   "jp": "action:<ruby>忘<rt>わす</rt></ruby>れ<ruby>物<rt>もの</rt></ruby>をしない|reason:ように、|time:<ruby>出<rt>で</rt></ruby>かける <ruby>前<rt>まえ</rt></ruby>に|object:かばんを|predicate:<ruby>確認<rt>かくにん</rt></ruby>します。",
+   "jp": "action:<ruby>忘<rt>わす</rt></ruby>れ<ruby>物<rt>もの</rt></ruby>をしない|reason:ように、|time:<ruby>出<rt>で</rt></ruby>かける <ruby>前<rt>まえ</rt></ruby>に|object:<ruby>鞄<rt>かばん</rt></ruby>を|predicate:<ruby>確認<rt>かくにん</rt></ruby>します。",
    "id": "Saya memeriksa tas sebelum pergi agar tidak ada barang yang tertinggal.",
    "distractors": [
     "風呂敷",
@@ -12571,7 +12570,7 @@
    ]
   },
   {
-   "jp": "きのうは <ruby>働<rt>はたら</rt></ruby>き|predicate:すぎて|、<ruby>疲<rt>つか</rt></ruby>れました。",
+   "jp": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>働<rt>はたら</rt></ruby>き|predicate:すぎて|、<ruby>疲<rt>つか</rt></ruby>れました。",
    "id": "Kemarin saya bekerja terlalu banyak sehingga kelelahan.",
    "distractors": [
     "汚い",
@@ -12589,7 +12588,7 @@
    ]
   },
   {
-   "jp": "time:ゆうべ|object:お酒を|action:飲みすぎました。",
+   "jp": "time:<ruby>昨夜<rt>ゆうべ</rt></ruby>|object:お酒を|action:飲みすぎました。",
    "id": "Tadi malam saya minum alkohol terlalu banyak.",
    "distractors": [
     "シングル",
@@ -12748,7 +12747,7 @@
  ],
  "44:3": [
   {
-   "jp": "わたしは コーヒー|action:に|action:します|。",
+   "jp": "<ruby>私<rt>わたし</rt></ruby>は コーヒー|action:に|action:します|。",
    "id": "Saya pilih kopi.",
    "distractors": [
     "シングル",
@@ -13008,7 +13007,7 @@
    ]
   },
   {
-   "jp": "<ruby>道<rt>みち</rt></ruby>が <ruby>分<rt>わ</rt></ruby>からない|reason:んですが|、だれに <ruby>聞<rt>き</rt></ruby>いたら いいですか。",
+   "jp": "<ruby>道<rt>みち</rt></ruby>が <ruby>分<rt>わ</rt></ruby>からない|reason:んですが|、<ruby>誰<rt>だれ</rt></ruby>に <ruby>聞<rt>き</rt></ruby>いたら いいですか。",
    "id": "Saya tidak tahu jalan. Kepada siapa sebaiknya saya bertanya?",
    "distractors": [
     "非常口",
@@ -13501,7 +13500,7 @@
  ],
  "47:1": [
   {
-   "jp": "<ruby>隣<rt>となり</rt></ruby>|subject:の|<ruby>部屋<rt>へや</rt></ruby>に だれか いる|relation:ようです|。",
+   "jp": "<ruby>隣<rt>となり</rt></ruby>|subject:の|<ruby>部屋<rt>へや</rt></ruby>に <ruby>誰<rt>だれ</rt></ruby>か いる|relation:ようです|。",
    "id": "Sepertinya ada seseorang di kamar sebelah.",
    "distractors": [
     "実験",
@@ -13546,7 +13545,7 @@
    ]
   },
   {
-   "jp": "modifier:隣の|location:部屋に|subject:だれか|predicate:いるようです。",
+   "jp": "modifier:隣の|location:部屋に|subject:<ruby>誰<rt>だれ</rt></ruby>か|predicate:いるようです。",
    "id": "Sepertinya ada seseorang di kamar sebelah.",
    "distractors": [
     "男性",
@@ -13584,7 +13583,7 @@
    ]
   },
   {
-   "jp": "だれかの <ruby>声<rt>こえ</rt></ruby>|predicate:が|predicate:します|。",
+   "jp": "<ruby>誰<rt>だれ</rt></ruby>かの <ruby>声<rt>こえ</rt></ruby>|predicate:が|predicate:します|。",
    "id": "Terdengar suara seseorang.",
    "distractors": [
     "データ",
@@ -13862,7 +13861,7 @@
    ]
   },
   {
-   "jp": "あした、<ruby>休<rt>やす</rt></ruby>ませ|relation:て|polite:いただけませんか|。",
+   "jp": "<ruby>明日<rt>あした</rt></ruby>、<ruby>休<rt>やす</rt></ruby>ませ|relation:て|polite:いただけませんか|。",
    "id": "Bisakah saya meminta izin untuk libur besok?",
    "distractors": [
     "待たせます",
@@ -13871,7 +13870,7 @@
    ]
   },
   {
-   "jp": "この <ruby>仕事<rt>しごと</rt></ruby>は わたしに やらせ|relation:て|polite:ください|。",
+   "jp": "この <ruby>仕事<rt>しごと</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>に やらせ|relation:て|polite:ください|。",
    "id": "Tolong izinkan saya yang mengerjakan pekerjaan ini.",
    "distractors": [
     "休ませます",
@@ -13918,7 +13917,7 @@
  ],
  "48:2": [
   {
-   "jp": "topic:わたしは|time:<ruby>子<rt>こ</rt></ruby>どもの とき、|time:<ruby>毎日<rt>まいにち</rt></ruby>|object:<ruby>野菜<rt>やさい</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べさせられました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|time:<ruby>子<rt>こ</rt></ruby>どもの とき、|time:<ruby>毎日<rt>まいにち</rt></ruby>|object:<ruby>野菜<rt>やさい</rt></ruby>を|action:<ruby>食<rt>た</rt></ruby>べさせられました。",
    "id": "Waktu kecil, saya dipaksa makan sayur setiap hari.",
    "distractors": [
     "者",
@@ -13927,7 +13926,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|subject:<ruby>上司<rt>じょうし</rt></ruby>に|time:<ruby>遅<rt>おそ</rt></ruby>くまで|action:<ruby>働<rt>はたら</rt></ruby>かされました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>上司<rt>じょうし</rt></ruby>に|time:<ruby>遅<rt>おそ</rt></ruby>くまで|action:<ruby>働<rt>はたら</rt></ruby>かされました。",
    "id": "Saya dipaksa bekerja sampai larut oleh atasan.",
    "distractors": [
     "休ませます",
@@ -13954,7 +13953,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|subject:<ruby>先生<rt>せんせい</rt></ruby>に|object:<ruby>日本語<rt>にほんご</rt></ruby>の スピーチを|action:させられました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>先生<rt>せんせい</rt></ruby>に|object:<ruby>日本語<rt>にほんご</rt></ruby>の スピーチを|action:させられました。",
    "id": "Saya dipaksa berpidato dalam bahasa Jepang oleh guru.",
    "distractors": [
     "塾",
@@ -13963,7 +13962,7 @@
    ]
   },
   {
-   "jp": "topic:わたしは|subject:<ruby>母<rt>はは</rt></ruby>に|time:<ruby>毎日<rt>まいにち</rt></ruby>|object:<ruby>部屋<rt>へや</rt></ruby>を|action:<ruby>掃除<rt>そうじ</rt></ruby>させられました。",
+   "jp": "topic:<ruby>私<rt>わたし</rt></ruby>は|subject:<ruby>母<rt>はは</rt></ruby>に|time:<ruby>毎日<rt>まいにち</rt></ruby>|object:<ruby>部屋<rt>へや</rt></ruby>を|action:<ruby>掃除<rt>そうじ</rt></ruby>させられました。",
    "id": "Saya dipaksa ibu membersihkan kamar setiap hari.",
    "distractors": [
     "塾",
@@ -14272,7 +14271,7 @@
  ],
  "50:0": [
   {
-   "jp": "subject:わたしが|object:資料を|action:お持ちします。",
+   "jp": "subject:<ruby>私<rt>わたし</rt></ruby>が|object:資料を|action:お持ちします。",
    "id": "Biar saya yang membawakan dokumennya.",
    "distractors": [
     "感謝します",
@@ -14281,7 +14280,7 @@
    ]
   },
   {
-   "jp": "time:あとで|subject:こちらから|action:ご連絡します。",
+   "jp": "time:<ruby>後<rt>あと</rt></ruby>で|subject:こちらから|action:ご連絡します。",
    "id": "Nanti kami akan menghubungi Anda dari sini.",
    "distractors": [
     "スケジュール",
@@ -14290,7 +14289,7 @@
    ]
   },
   {
-   "jp": "subject:わたしが|destination:会場まで|action:ご案内します。",
+   "jp": "subject:<ruby>私<rt>わたし</rt></ruby>が|destination:会場まで|action:ご案内します。",
    "id": "Saya akan mengantar Anda sampai tempat acara.",
    "distractors": [
     "ころ",
@@ -14299,7 +14298,7 @@
    ]
   },
   {
-   "jp": "subject:わたしが|object:社長に|action:説明いたします。",
+   "jp": "subject:<ruby>私<rt>わたし</rt></ruby>が|object:社長に|action:説明いたします。",
    "id": "Saya akan menjelaskan hal itu kepada direktur.",
    "distractors": [
     "撮ります",
@@ -14317,7 +14316,7 @@
    ]
   },
   {
-   "jp": "わたくしが 担当|action:し|action:ます|。",
+   "jp": "<ruby>私<rt>わたくし</rt></ruby>が 担当|action:し|action:ます|。",
    "id": "Saya yang akan bertanggung jawab menanganinya.",
    "distractors": [
     "丁寧語",
@@ -14326,7 +14325,7 @@
    ]
   },
   {
-   "jp": "ご不明な 点が あれば、わたくしから ご説明|action:し|action:ます|。",
+   "jp": "ご不明な 点が あれば、<ruby>私<rt>わたくし</rt></ruby>から ご説明|action:し|action:ます|。",
    "id": "Apabila ada hal yang belum jelas, saya akan menjelaskannya.",
    "distractors": [
     "感謝します",
@@ -14337,7 +14336,7 @@
  ],
  "50:1": [
   {
-   "jp": "subject:わたしが|object:お荷物を|action:お持ちします。",
+   "jp": "subject:<ruby>私<rt>わたし</rt></ruby>が|object:お荷物を|action:お持ちします。",
    "id": "Biar saya yang membawakan barang bawaan Anda.",
    "distractors": [
     "協力",
@@ -14346,7 +14345,7 @@
    ]
   },
   {
-   "jp": "time:あとで|subject:担当者から|action:ご連絡します。",
+   "jp": "time:<ruby>後<rt>あと</rt></ruby>で|subject:担当者から|action:ご連絡します。",
    "id": "Nanti petugas penanggung jawab akan menghubungi Anda.",
    "distractors": [
     "最後に",
@@ -14355,7 +14354,7 @@
    ]
   },
   {
-   "jp": "subject:わたしが|destination:受付まで|action:ご案内します。",
+   "jp": "subject:<ruby>私<rt>わたし</rt></ruby>が|destination:受付まで|action:ご案内します。",
    "id": "Saya akan mengantar Anda sampai resepsionis.",
    "distractors": [
     "感謝します",
@@ -14382,7 +14381,7 @@
    ]
   },
   {
-   "jp": "わたしから ご説明いた|polite:し|polite:ます|。",
+   "jp": "<ruby>私<rt>わたし</rt></ruby>から ご説明いた|polite:し|polite:ます|。",
    "id": "Izinkan saya menjelaskannya.",
    "distractors": [
     "淹れます",
@@ -14420,7 +14419,7 @@
    ]
   },
   {
-   "jp": "topic:わたくしは|relation:田中と|action:申します。",
+   "jp": "topic:<ruby>私<rt>わたくし</rt></ruby>は|relation:田中と|action:申します。",
    "id": "Nama saya Tanaka.",
    "distractors": [
     "お目にかかります",
@@ -14467,7 +14466,7 @@
    ]
   },
   {
-   "jp": "わたくしは <ruby>受付<rt>うけつけ</rt></ruby>の <ruby>田中<rt>たなか</rt></ruby>|polite:で|polite:ございます|。",
+   "jp": "<ruby>私<rt>わたくし</rt></ruby>は <ruby>受付<rt>うけつけ</rt></ruby>の <ruby>田中<rt>たなか</rt></ruby>|polite:で|polite:ございます|。",
    "id": "Saya Tanaka dari bagian resepsionis.",
    "distractors": [
     "撮ります",
@@ -14523,7 +14522,7 @@
    ]
   },
   {
-   "jp": "subject:わたくしから|method:詳しく|action:ご説明いたします。",
+   "jp": "subject:<ruby>私<rt>わたくし</rt></ruby>から|method:詳しく|action:ご説明いたします。",
    "id": "Izinkan saya menjelaskannya secara terperinci.",
    "distractors": [
     "参ります",
@@ -14532,7 +14531,7 @@
    ]
   },
   {
-   "jp": "topic:お荷物は|subject:わたしが|action:お送りいたします。",
+   "jp": "topic:お荷物は|subject:<ruby>私<rt>わたし</rt></ruby>が|action:お送りいたします。",
    "id": "Barang bawaan Anda akan saya kirim.",
    "distractors": [
     "叶います",

@@ -202,7 +202,13 @@ void main(){
   o = vec4(col, 1.);
 }`;
 
-
+// Versi ringan khusus perangkat tier low: presisi lebih rendah, kabut lebih
+// sedikit lapis, dan bara/percikan lebih sedikit. Efek dan warnanya sama.
+const FRAG_LOW = FRAG
+  .replace("precision highp float;", "precision mediump float;")
+  .replace("for(int i=0;i<4;i++)", "for(int i=0;i<2;i++)")
+  .replace("for(int i=0;i<22;i++)", "for(int i=0;i<10;i++)")
+  .replace("for(int i=0;i<34;i++)", "for(int i=0;i<14;i++)");
 
 export default function OniBattleFx({
   className,
@@ -225,9 +231,12 @@ export default function OniBattleFx({
 }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const stateRef = useRef({ hp, combo, result });
+  // Level dibaca lewat ref supaya naik level tidak perlu memuat ulang shader.
+  const levelRef = useRef(level);
   useLayoutEffect(() => {
     stateRef.current = { hp, combo, result };
-  }, [hp, combo, result]);
+    levelRef.current = level;
+  }, [hp, combo, result, level]);
   const hitRef = useRef(0);
   const missRef = useRef(0);
   const specialRef = useRef(0);
@@ -262,197 +271,290 @@ export default function OniBattleFx({
     const host = canvas?.parentElement;
     if (!canvas || !host) return;
 
-    const gl = canvas.getContext("webgl2", {
-      alpha: false,
-      antialias: false,
-      depth: false,
-      stencil: false,
-      powerPreference: "low-power",
-      preserveDrawingBuffer: false,
-    });
-    if (!gl) return;
-
-    const compile = (type: number, src: string) => {
-      const sh = gl.createShader(type);
-      if (!sh) return null;
-      gl.shaderSource(sh, src);
-      gl.compileShader(sh);
-      if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
-        console.warn("[OniBattleFx] shader gagal:", gl.getShaderInfoLog(sh));
-        gl.deleteShader(sh);
-        return null;
-      }
-      return sh;
-    };
-    const vs = compile(gl.VERTEX_SHADER, VERT);
-    const fs = compile(gl.FRAGMENT_SHADER, FRAG);
-    if (!vs || !fs) return;
-    const program = gl.createProgram();
-    if (!program) return;
-    gl.attachShader(program, vs);
-    gl.attachShader(program, fs);
-    gl.linkProgram(program);
-    if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
-      console.warn("[OniBattleFx] link gagal:", gl.getProgramInfoLog(program));
-      gl.deleteProgram(program);
-      gl.deleteShader(vs);
-      gl.deleteShader(fs);
-      return;
-    }
-    gl.useProgram(program);
-
-    const u = {
-      res: gl.getUniformLocation(program, "res"),
-      c1: gl.getUniformLocation(program, "c1"),
-      c2: gl.getUniformLocation(program, "c2"),
-      c3: gl.getUniformLocation(program, "c3"),
-      t: gl.getUniformLocation(program, "t"),
-      hp: gl.getUniformLocation(program, "hp"),
-      combo: gl.getUniformLocation(program, "combo"),
-      hitT: gl.getUniformLocation(program, "hitT"),
-      missT: gl.getUniformLocation(program, "missT"),
-      winT: gl.getUniformLocation(program, "winT"),
-      loseT: gl.getUniformLocation(program, "loseT"),
-      active: gl.getUniformLocation(program, "uActive"),
-      seed: gl.getUniformLocation(program, "seed"),
-      charge: gl.getUniformLocation(program, "charge"),
-      specialT: gl.getUniformLocation(program, "specialT"),
-    };
-
-    const readColor = (name: string, fallback: [number, number, number]): [number, number, number] => {
-      const raw = getComputedStyle(host).getPropertyValue(name).trim();
-      const parts = raw.split(/[\s,]+/).map(Number);
-      if (parts.length < 3 || parts.some((v) => !Number.isFinite(v))) return fallback;
-      return [parts[0] / 255, parts[1] / 255, parts[2] / 255];
-    };
-
-    let colors = {
-      c1: [0.85, 0.71, 0.43] as [number, number, number],
-      c2: [0.79, 0.2, 0.22] as [number, number, number],
-      c3: [0.4, 0.72, 0.5] as [number, number, number],
-    };
-
-    const start = performance.now();
-    let visible = true;
-    let raf = 0;
-    let last = 0;
-    let lastColor = -10000;
-    let stopped = false;
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const deviceTier = getDeviceTier();
-    const targetFps = deviceTier === "low" ? 30 : deviceTier === "mid" ? 45 : 60;
-    const dprCap = deviceTier === "low" ? 1 : deviceTier === "mid" ? 1.25 : 1.5;
-    const edge = deviceTier === "low" ? 480 : deviceTier === "mid" ? 640 : 760;
+    const isLow = deviceTier === "low";
+    const targetFps = isLow ? 30 : deviceTier === "mid" ? 45 : 60;
+    // Di perangkat lemah, saat duel hanya diam (tidak bertarung) animasi latar
+    // diperlambat karena geraknya memang pelan; efek jawaban tetap 30 fps.
+    const idleFps = 12;
+    const baseDprCap = isLow ? 1 : deviceTier === "mid" ? 1.25 : 1.5;
+    const baseEdge = isLow ? 360 : deviceTier === "mid" ? 640 : 760;
+    const fragSrc = isLow ? FRAG_LOW : FRAG;
 
-    const syncSize = () => {
-      const cw = canvas.clientWidth;
-      const ch = canvas.clientHeight;
-      if (!cw || !ch) return false;
-      const dpr = Math.min(window.devicePixelRatio || 1, dprCap);
-      const scale = Math.min(dpr, edge / Math.max(cw, ch));
-      const w = Math.max(1, Math.round(cw * scale));
-      const h = Math.max(1, Math.round(ch * scale));
-      if (canvas.width !== w || canvas.height !== h) {
-        canvas.width = w;
-        canvas.height = h;
-        gl.viewport(0, 0, w, h);
+    type Controller = { setVisible: (visible: boolean) => void; destroy: () => void };
+
+    const init = (): Controller | null => {
+      const gl = canvas.getContext("webgl2", {
+        alpha: false,
+        antialias: false,
+        depth: false,
+        stencil: false,
+        powerPreference: "low-power",
+        preserveDrawingBuffer: false,
+      });
+      if (!gl) return null;
+
+      const compile = (type: number, src: string) => {
+        const sh = gl.createShader(type);
+        if (!sh) return null;
+        gl.shaderSource(sh, src);
+        gl.compileShader(sh);
+        if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+          console.warn("[OniBattleFx] shader gagal:", gl.getShaderInfoLog(sh));
+          gl.deleteShader(sh);
+          return null;
+        }
+        return sh;
+      };
+      const vs = compile(gl.VERTEX_SHADER, VERT);
+      const fs = compile(gl.FRAGMENT_SHADER, fragSrc);
+      if (!vs || !fs) return null;
+      const program = gl.createProgram();
+      if (!program) return null;
+      gl.attachShader(program, vs);
+      gl.attachShader(program, fs);
+      gl.linkProgram(program);
+      if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+        console.warn("[OniBattleFx] link gagal:", gl.getProgramInfoLog(program));
+        gl.deleteProgram(program);
+        gl.deleteShader(vs);
+        gl.deleteShader(fs);
+        return null;
       }
-      return true;
+      gl.useProgram(program);
+
+      const u = {
+        res: gl.getUniformLocation(program, "res"),
+        c1: gl.getUniformLocation(program, "c1"),
+        c2: gl.getUniformLocation(program, "c2"),
+        c3: gl.getUniformLocation(program, "c3"),
+        t: gl.getUniformLocation(program, "t"),
+        hp: gl.getUniformLocation(program, "hp"),
+        combo: gl.getUniformLocation(program, "combo"),
+        hitT: gl.getUniformLocation(program, "hitT"),
+        missT: gl.getUniformLocation(program, "missT"),
+        winT: gl.getUniformLocation(program, "winT"),
+        loseT: gl.getUniformLocation(program, "loseT"),
+        active: gl.getUniformLocation(program, "uActive"),
+        seed: gl.getUniformLocation(program, "seed"),
+        charge: gl.getUniformLocation(program, "charge"),
+        specialT: gl.getUniformLocation(program, "specialT"),
+      };
+
+      const readColor = (name: string, fallback: [number, number, number]): [number, number, number] => {
+        const raw = getComputedStyle(host).getPropertyValue(name).trim();
+        const parts = raw.split(/[\s,]+/).map(Number);
+        if (parts.length < 3 || parts.some((v) => !Number.isFinite(v))) return fallback;
+        return [parts[0] / 255, parts[1] / 255, parts[2] / 255];
+      };
+
+      let colors = {
+        c1: [0.85, 0.71, 0.43] as [number, number, number],
+        c2: [0.79, 0.2, 0.22] as [number, number, number],
+        c3: [0.4, 0.72, 0.5] as [number, number, number],
+      };
+
+      const startAt = performance.now();
+      let visible = false;
+      let raf = 0;
+      let last = 0;
+      let lastColor = -10000;
+      let stopped = false;
+      // 0 = kualitas penuh sesuai tier, 1-2 = turun bertahap bila frame terasa berat.
+      let degrade = 0;
+      let lastSampleAt = 0;
+      let sampleSum = 0;
+      let sampleCount = 0;
+
+      const edge = () => Math.max(240, Math.round(baseEdge * Math.pow(0.78, degrade)));
+      const dprCap = () => baseDprCap * Math.pow(0.9, degrade);
+      const fpsTarget = () =>
+        degrade >= 2 ? Math.min(targetFps, 24) : degrade === 1 ? Math.min(targetFps, 30) : targetFps;
+
+      const syncSize = () => {
+        const cw = canvas.clientWidth;
+        const ch = canvas.clientHeight;
+        if (!cw || !ch) return false;
+        const dpr = Math.min(window.devicePixelRatio || 1, dprCap());
+        const scale = Math.min(dpr, edge() / Math.max(cw, ch));
+        const w = Math.max(1, Math.round(cw * scale));
+        const h = Math.max(1, Math.round(ch * scale));
+        if (canvas.width !== w || canvas.height !== h) {
+          canvas.width = w;
+          canvas.height = h;
+          gl.viewport(0, 0, w, h);
+        }
+        return true;
+      };
+
+      const activeNow = (now: number) => {
+        const st = stateRef.current;
+        const res = resultAtRef.current;
+        if (st.result === "fight") return true;
+        if (st.result === "win") return res.kind === "win" && res.at > 0 && now - res.at < 3200;
+        if (st.result === "lose") return res.kind === "lose" && res.at > 0 && now - res.at < 1800;
+        return (
+          (hitRef.current > 0 && now - hitRef.current < 1000) ||
+          (missRef.current > 0 && now - missRef.current < 1100) ||
+          (specialRef.current > 0 && now - specialRef.current < 1400)
+        );
+      };
+
+      const draw = (now: number, animate: boolean) => {
+        if (!syncSize()) return;
+        if (now - lastColor > 400) {
+          lastColor = now;
+          colors = {
+            c1: readColor("--fp-gold-bright", colors.c1),
+            c2: readColor("--fp-accent", colors.c2),
+            c3: readColor("--fp-success", colors.c3),
+          };
+          gl.uniform3f(u.c1, ...colors.c1);
+          gl.uniform3f(u.c2, ...colors.c2);
+          gl.uniform3f(u.c3, ...colors.c3);
+        }
+        const st = stateRef.current;
+        const level = levelRef.current;
+        const t = animate ? (now - startAt) / 1000 : 0;
+        const age = (at: number) => (at > 0 ? (now - at) / 1000 : -1);
+        const res = resultAtRef.current;
+        const winAge = st.result === "win" && res.kind === "win" && res.at > 0 ? Math.max(0, (now - res.at) / 1000) : -1;
+        const loseAge = st.result === "lose" && res.kind === "lose" && res.at > 0 ? Math.max(0, (now - res.at) / 1000) : -1;
+        const active = st.result === "fight" || st.result === "win" || st.result === "lose" ? 1 : 0;
+
+        gl.uniform2f(u.res, canvas.width, canvas.height);
+        gl.uniform1f(u.t, t + level * 1.37);
+        gl.uniform1f(u.hp, Math.max(0, Math.min(1, st.hp)));
+        gl.uniform1f(u.combo, st.combo);
+        gl.uniform1f(u.hitT, age(hitRef.current));
+        gl.uniform1f(u.missT, age(missRef.current));
+        gl.uniform1f(u.winT, winAge);
+        gl.uniform1f(u.loseT, loseAge);
+        gl.uniform1f(u.active, active);
+        gl.uniform1f(u.seed, level * 0.71);
+        gl.uniform1f(u.charge, Math.min(1, Math.max(0, st.combo) / 6));
+        gl.uniform1f(u.specialT, age(specialRef.current));
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+      };
+
+      const loop = (now: number) => {
+        raf = 0;
+        if (stopped || !visible || document.hidden) return;
+        const active = activeNow(now);
+        const fps = isLow && !active ? idleFps : fpsTarget();
+        if (now - last >= 1000 / fps - 1) {
+          if (active) {
+            if (lastSampleAt > 0) {
+              const gap = now - lastSampleAt;
+              if (gap < 400) {
+                sampleSum += gap;
+                sampleCount += 1;
+                if (sampleCount >= 40) {
+                  const avg = sampleSum / sampleCount;
+                  sampleSum = 0;
+                  sampleCount = 0;
+                  // Hanya turun bila frame benar-benar lambat, jadi perangkat
+                  // yang sanggup tidak pernah berubah kualitasnya.
+                  if (avg > (1000 / fpsTarget()) * 1.55 && degrade < 2) degrade += 1;
+                }
+              }
+            }
+            lastSampleAt = now;
+          } else {
+            lastSampleAt = 0;
+            sampleSum = 0;
+            sampleCount = 0;
+          }
+          last = now;
+          draw(now, true);
+        }
+        raf = requestAnimationFrame(loop);
+      };
+      const startLoop = () => {
+        if (raf || stopped || !visible || still || document.hidden) return;
+        last = 0;
+        raf = requestAnimationFrame(loop);
+      };
+      const stopLoop = () => {
+        if (raf) cancelAnimationFrame(raf);
+        raf = 0;
+      };
+
+      const onVisibility = () => {
+        if (document.hidden) stopLoop();
+        else startLoop();
+      };
+      document.addEventListener("visibilitychange", onVisibility);
+
+      const onContextLost = (event: Event) => {
+        event.preventDefault();
+        stopped = true;
+        stopLoop();
+      };
+      canvas.addEventListener("webglcontextlost", onContextLost);
+
+      const setVisible = (next: boolean) => {
+        visible = next;
+        if (visible && !document.hidden) {
+          if (still) draw(performance.now(), false);
+          else startLoop();
+        } else {
+          stopLoop();
+        }
+      };
+
+      return {
+        setVisible,
+        destroy: () => {
+          stopped = true;
+          stopLoop();
+          document.removeEventListener("visibilitychange", onVisibility);
+          canvas.removeEventListener("webglcontextlost", onContextLost);
+          gl.deleteProgram(program);
+          gl.deleteShader(vs);
+          gl.deleteShader(fs);
+          gl.getExtension("WEBGL_lose_context")?.loseContext();
+        },
+      };
     };
 
-    const draw = (now: number, animate: boolean) => {
-      if (!syncSize()) return;
-      if (now - lastColor > 400) {
-        lastColor = now;
-        colors = {
-          c1: readColor("--fp-gold-bright", colors.c1),
-          c2: readColor("--fp-accent", colors.c2),
-          c3: readColor("--fp-success", colors.c3),
-        };
-        gl.uniform3f(u.c1, ...colors.c1);
-        gl.uniform3f(u.c2, ...colors.c2);
-        gl.uniform3f(u.c3, ...colors.c3);
-      }
-      const st = stateRef.current;
-      const t = animate ? (now - start) / 1000 : 0;
-      const age = (at: number) => (at > 0 ? (now - at) / 1000 : -1);
-      const res = resultAtRef.current;
-      const winAge = st.result === "win" && res.kind === "win" && res.at > 0 ? Math.max(0, (now - res.at) / 1000) : -1;
-      const loseAge = st.result === "lose" && res.kind === "lose" && res.at > 0 ? Math.max(0, (now - res.at) / 1000) : -1;
-      const active = st.result === "fight" || st.result === "win" || st.result === "lose" ? 1 : 0;
-
-      gl.uniform2f(u.res, canvas.width, canvas.height);
-      gl.uniform1f(u.t, t + level * 1.37);
-      gl.uniform1f(u.hp, Math.max(0, Math.min(1, st.hp)));
-      gl.uniform1f(u.combo, st.combo);
-      gl.uniform1f(u.hitT, age(hitRef.current));
-      gl.uniform1f(u.missT, age(missRef.current));
-      gl.uniform1f(u.winT, winAge);
-      gl.uniform1f(u.loseT, loseAge);
-      gl.uniform1f(u.active, active);
-      gl.uniform1f(u.seed, level * 0.71);
-      gl.uniform1f(u.charge, Math.min(1, Math.max(0, st.combo) / 6));
-      gl.uniform1f(u.specialT, age(specialRef.current));
-      gl.drawArrays(gl.TRIANGLES, 0, 3);
-    };
-
-    const loop = (now: number) => {
-      raf = 0;
-      if (stopped || !visible) return;
-      if (now - last >= 1000 / targetFps - 1) {
-        last = now;
-        draw(now, true);
-      }
-      raf = requestAnimationFrame(loop);
-    };
-    const startLoop = () => {
-      if (raf || stopped || !visible || still) return;
-      raf = requestAnimationFrame(loop);
-    };
-    const stopLoop = () => {
-      if (raf) cancelAnimationFrame(raf);
-      raf = 0;
+    // Shader baru dikompilasi saat panel duel mendekat ke layar, bukan saat
+    // halaman profil pertama dibuka.
+    let attempted = false;
+    let controller: Controller | null = null;
+    const current = (): Controller | null => controller;
+    const ensure = (): Controller | null => {
+      if (attempted) return current();
+      attempted = true;
+      controller = init();
+      return current();
     };
 
     const observer =
       typeof IntersectionObserver !== "undefined"
         ? new IntersectionObserver(
             (entries) => {
-              visible = entries[0]?.isIntersecting ?? true;
-              if (visible) startLoop();
-              else stopLoop();
+              const near = entries[0]?.isIntersecting ?? true;
+              if (near) ensure()?.setVisible(true);
+              else current()?.setVisible(false);
             },
-            { threshold: 0.01 }
+            { threshold: 0.01, rootMargin: "160px" }
           )
         : null;
-    observer?.observe(canvas);
 
-    const onVisibility = () => {
-      if (document.hidden) stopLoop();
-      else startLoop();
-    };
-    document.addEventListener("visibilitychange", onVisibility);
-
-    const onContextLost = (event: Event) => {
-      event.preventDefault();
-      stopped = true;
-      stopLoop();
-    };
-    canvas.addEventListener("webglcontextlost", onContextLost);
-
-    if (still) requestAnimationFrame((now) => draw(now, false));
-    else startLoop();
+    if (observer) {
+      observer.observe(canvas);
+    } else {
+      ensure()?.setVisible(!document.hidden);
+    }
 
     return () => {
-      stopLoop();
       observer?.disconnect();
-      document.removeEventListener("visibilitychange", onVisibility);
-      canvas.removeEventListener("webglcontextlost", onContextLost);
-      gl.deleteProgram(program);
-      gl.deleteShader(vs);
-      gl.deleteShader(fs);
+      current()?.destroy();
+      controller = null;
     };
-  }, [level]);
+  }, []);
 
   return <canvas ref={canvasRef} aria-hidden="true" className={className ?? "ps-duel__fx"} />;
 }

@@ -12,11 +12,11 @@
         "explanation": "<b>Fungsi:</b> いただきます adalah bentuk rendah hati (謙譲語／けんじょうご) dari もらいます. Pembicara merendahkan posisi dirinya ketika menerima barang dari guru, atasan, pelanggan, atau orang yang dihormati.<br><br><b>Susunan:</b> orang yang menerima menjadi topik (は), pemberi ditandai に atau から, dan benda yang diterima ditandai を. Subjek/penerima sering kali adalah 私 sehingga boleh tidak disebutkan bila konteksnya jelas.<br><br><b>Pemilihan kata:</b> kepada teman atau orang yang setara, gunakan もらいます. Kepada orang yang dihormati, gunakan いただきます. Bentuk いただきました menyatakan penerimaan yang sudah terjadi.<br><br><b>Catatan:</b> いただく juga dapat berarti menerima bantuan/tindakan melalui pola Vていただきます; pola tindakan dibahas pada materi berikutnya.",
         "examples": [
           {
-            "kanji": "わたしは <ruby>田中<rt>たなか</rt></ruby>さんに <ruby>本<rt>ほん</rt></ruby>を いただきました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>田中<rt>たなか</rt></ruby>さんに <ruby>本<rt>ほん</rt></ruby>を いただきました。",
             "id": "Saya menerima buku dari Tanaka."
           },
           {
-            "kanji": "わたしは <ruby>先生<rt>せんせい</rt></ruby>から <ruby>辞書<rt>じしょ</rt></ruby>を いただきました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>から <ruby>辞書<rt>じしょ</rt></ruby>を いただきました。",
             "id": "Saya menerima kamus dari guru."
           },
           {
@@ -24,11 +24,11 @@
             "id": "Jam ini adalah barang yang saya terima dari direktur."
           },
           {
-            "kanji": "わたしは <ruby>部長<rt>ぶちょう</rt></ruby>に お<ruby>土産<rt>みやげ</rt></ruby>を いただきませんでした。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>部長<rt>ぶちょう</rt></ruby>に お<ruby>土産<rt>みやげ</rt></ruby>を いただきませんでした。",
             "id": "Saya tidak menerima oleh-oleh dari kepala bagian."
           },
           {
-            "kanji": "わたしは <ruby>校長先生<rt>こうちょうせんせい</rt></ruby>から <ruby>推薦状<rt>すいせんじょう</rt></ruby>を いただきました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>校長先生<rt>こうちょうせんせい</rt></ruby>から <ruby>推薦状<rt>すいせんじょう</rt></ruby>を いただきました。",
             "id": "Saya menerima surat rekomendasi dari kepala sekolah."
           },
           {
@@ -36,7 +36,7 @@
             "id": "Pada hari ulang tahun, saya menerima pena fountain dari guru."
           },
           {
-            "kanji": "わたしは <ruby>お客様<rt>おきゃくさま</rt></ruby>から <ruby>名刺<rt>めいし</rt></ruby>を いただきました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>お客様<rt>おきゃくさま</rt></ruby>から <ruby>名刺<rt>めいし</rt></ruby>を いただきました。",
             "id": "Saya menerima kartu nama dari pelanggan."
           }
         ],
@@ -82,11 +82,11 @@
         "explanation": "<b>Fungsi:</b> くださいます adalah bentuk hormat (尊敬語／そんけいご) dari くれます. Fokus kalimat berada pada orang yang memberi; pemberi menjadi subjek dan ditandai が atau は.<br><br><b>Perbedaan dengan いただきます:</b> keduanya dapat menceritakan peristiwa yang sama, tetapi sudut pandangnya berbeda. 「先生に本をいただきました」 menyoroti saya sebagai penerima; 「先生が本をくださいました」 menyoroti guru sebagai pemberi.<br><br><b>Pemilihan kata:</b> gunakan くれます untuk teman/keluarga/orang setara, dan くださいます untuk orang yang dihormati. Bentuk tidak beraturan lampau adalah くださいました, bukan くださりました.",
         "examples": [
           {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が わたしに <ruby>辞書<rt>じしょ</rt></ruby>を くださいました。",
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が <ruby>私<rt>わたし</rt></ruby>に <ruby>辞書<rt>じしょ</rt></ruby>を くださいました。",
             "id": "Guru berkenan memberikan kamus kepada saya."
           },
           {
-            "kanji": "<ruby>社長<rt>しゃちょう</rt></ruby>は わたしに <ruby>時計<rt>とけい</rt></ruby>を くださいます。",
+            "kanji": "<ruby>社長<rt>しゃちょう</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>に <ruby>時計<rt>とけい</rt></ruby>を くださいます。",
             "id": "Direktur memberikan jam kepada saya."
           },
           {
@@ -94,11 +94,11 @@
             "id": "Kepala bagian memberikan oleh-oleh kepada adik perempuan saya."
           },
           {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は わたしに <ruby>何<rt>なに</rt></ruby>も くださいませんでした。",
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>に <ruby>何<rt>なに</rt></ruby>も くださいませんでした。",
             "id": "Guru tidak memberikan apa pun kepada saya."
           },
           {
-            "kanji": "<ruby>社長<rt>しゃちょう</rt></ruby>が わたしたちに <ruby>新<rt>あたら</rt></ruby>しい <ruby>資料<rt>しりょう</rt></ruby>を くださいました。",
+            "kanji": "<ruby>社長<rt>しゃちょう</rt></ruby>が <ruby>私<rt>わたし</rt></ruby>たちに <ruby>新<rt>あたら</rt></ruby>しい <ruby>資料<rt>しりょう</rt></ruby>を くださいました。",
             "id": "Direktur berkenan memberikan bahan baru kepada kami."
           },
           {
@@ -106,7 +106,7 @@
             "id": "Guru berkenan memberikan buku kepada adik perempuan saya."
           },
           {
-            "kanji": "<ruby>お客様<rt>おきゃくさま</rt></ruby>が わたしに お<ruby>菓子<rt>かし</rt></ruby>を くださいました。",
+            "kanji": "<ruby>お客様<rt>おきゃくさま</rt></ruby>が <ruby>私<rt>わたし</rt></ruby>に お<ruby>菓子<rt>かし</rt></ruby>を くださいました。",
             "id": "Pelanggan berkenan memberikan kue kepada saya."
           }
         ],
@@ -153,11 +153,11 @@
         "explanation": "<b>Fungsi:</b> やります menyatakan pemberian dari pembicara kepada pihak yang posisinya lebih rendah/lebih dekat dalam relasi, misalnya anak kecil, hewan, atau tanaman. Dalam bahasa sehari-hari modern, あげます juga sering dipakai untuk hewan/tanaman, tetapi buku memperkenalkan やります sebagai pasangan dasarnya.<br><br><b>Partikel:</b> penerima ditandai に dan benda yang diberikan ditandai を. Saat yang diberikan adalah tindakan/bantuan, gunakan bentuk て + やります／あげます.<br><br><b>Hindari:</b> jangan gunakan やります untuk atasan atau pelanggan; ungkapan ini dapat terdengar merendahkan. さしあげます adalah bentuk lebih hormat untuk memberi kepada orang yang dihormati, tetapi penggunaannya perlu hati-hati dan bukan fokus utama pola やります pada pelajaran ini.",
         "examples": [
           {
-            "kanji": "わたしは <ruby>子<rt>こ</rt></ruby>どもに <ruby>絵本<rt>えほん</rt></ruby>を やりました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>子<rt>こ</rt></ruby>どもに <ruby>絵本<rt>えほん</rt></ruby>を やりました。",
             "id": "Saya memberikan buku bergambar kepada anak kecil."
           },
           {
-            "kanji": "わたしは <ruby>犬<rt>いぬ</rt></ruby>に <ruby>餌<rt>えさ</rt></ruby>を やります。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>犬<rt>いぬ</rt></ruby>に <ruby>餌<rt>えさ</rt></ruby>を やります。",
             "id": "Saya memberi makan anjing."
           },
           {
@@ -165,15 +165,15 @@
             "id": "Saya menyiram bunga."
           },
           {
-            "kanji": "わたしは <ruby>息子<rt>むすこ</rt></ruby>に <ruby>紙飛行機<rt>かみひこうき</rt></ruby>を <ruby>作<rt>つく</rt></ruby>って やりました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>息子<rt>むすこ</rt></ruby>に <ruby>紙飛行機<rt>かみひこうき</rt></ruby>を <ruby>作<rt>つく</rt></ruby>って やりました。",
             "id": "Saya membuatkan pesawat kertas untuk anak laki-laki saya."
           },
           {
-            "kanji": "わたしは <ruby>友達<rt>ともだち</rt></ruby>に <ruby>写真<rt>しゃしん</rt></ruby>を <ruby>送<rt>おく</rt></ruby>って あげました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>に <ruby>写真<rt>しゃしん</rt></ruby>を <ruby>送<rt>おく</rt></ruby>って あげました。",
             "id": "Saya mengirimkan foto kepada teman."
           },
           {
-            "kanji": "わたしは <ruby>妹<rt>いもうと</rt></ruby>に <ruby>花<rt>はな</rt></ruby>を あげました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>妹<rt>いもうと</rt></ruby>に <ruby>花<rt>はな</rt></ruby>を あげました。",
             "id": "Saya memberikan bunga kepada adik perempuan saya."
           },
           {
@@ -224,23 +224,23 @@
         "explanation": "<b>Fungsi:</b> Pola ini memperluas いただきます・くださいます・やります dari pemberian benda menjadi pemberian tindakan/bantuan.<br><br><b>1. Vていただきます:</b> pembicara menerima manfaat dari tindakan orang lain. Orang yang melakukan tindakan ditandai に. Pembicara/penerima biasanya menjadi subjek.<br><b>2. Vてくださいます:</b> orang yang dihormati melakukan tindakan untuk pembicara/kelompok pembicara. Orang yang membantu menjadi subjek (が). Penerima sering tidak disebut jika sudah jelas.<br><b>3. Vてやります:</b> pembicara melakukan tindakan untuk anak, hewan, atau tanaman. Jangan gunakan untuk atasan/pelanggan.<br><br><b>Partikel yang dapat berubah:</b> orang yang dibantu dapat ditandai に, を, atau の + benda sesuai struktur kalimat. Contoh: 先生に教えていただく; 先生が私に教えてくださる; 先生が私の弟に教えてくださる.<br><br><b>Bandingkan:</b> てもらいます／てくれます (lebih netral) dengan ていただきます／てくださいます (lebih hormat/rendah hati).",
         "examples": [
           {
-            "kanji": "わたしは <ruby>先生<rt>せんせい</rt></ruby>に <ruby>作文<rt>さくぶん</rt></ruby>を <ruby>直<rt>なお</rt></ruby>して いただきました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>に <ruby>作文<rt>さくぶん</rt></ruby>を <ruby>直<rt>なお</rt></ruby>して いただきました。",
             "id": "Saya mendapat bantuan guru untuk mengoreksi karangan saya."
           },
           {
-            "kanji": "<ruby>部長<rt>ぶちょう</rt></ruby>が わたしに <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えて くださいました。",
+            "kanji": "<ruby>部長<rt>ぶちょう</rt></ruby>が <ruby>私<rt>わたし</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えて くださいました。",
             "id": "Kepala bagian berkenan mengajari saya bahasa Jepang."
           },
           {
-            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が わたしの <ruby>弟<rt>おとうと</rt></ruby>に <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>説明<rt>せつめい</rt></ruby>してくださいました。",
+            "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が <ruby>私<rt>わたし</rt></ruby>の <ruby>弟<rt>おとうと</rt></ruby>に <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>説明<rt>せつめい</rt></ruby>してくださいました。",
             "id": "Guru berkenan menjelaskan kanji kepada adik laki-laki saya."
           },
           {
-            "kanji": "わたしは <ruby>娘<rt>むすめ</rt></ruby>に <ruby>自転車<rt>じてんしゃ</rt></ruby>の <ruby>乗<rt>の</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えて やりました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>娘<rt>むすめ</rt></ruby>に <ruby>自転車<rt>じてんしゃ</rt></ruby>の <ruby>乗<rt>の</rt></ruby>り<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えて やりました。",
             "id": "Saya mengajari anak perempuan saya cara mengendarai sepeda."
           },
           {
-            "kanji": "わたしは <ruby>犬<rt>いぬ</rt></ruby>を <ruby>散歩<rt>さんぽ</rt></ruby>に <ruby>連<rt>つ</rt></ruby>れて <ruby>行<rt>い</rt></ruby>って やりました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>犬<rt>いぬ</rt></ruby>を <ruby>散歩<rt>さんぽ</rt></ruby>に <ruby>連<rt>つ</rt></ruby>れて <ruby>行<rt>い</rt></ruby>って やりました。",
             "id": "Saya mengajak anjing berjalan-jalan."
           },
           {
@@ -248,11 +248,11 @@
             "id": "Guru berkenan menjelaskannya sekali lagi kepada saya."
           },
           {
-            "kanji": "わたしは <ruby>友達<rt>ともだち</rt></ruby>に <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>持<rt>も</rt></ruby>って あげました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>に <ruby>荷物<rt>にもつ</rt></ruby>を <ruby>持<rt>も</rt></ruby>って あげました。",
             "id": "Saya membawakan barang untuk teman."
           },
           {
-            "kanji": "わたしは <ruby>子<rt>こ</rt></ruby>どもの <ruby>宿題<rt>しゅくだい</rt></ruby>を <ruby>見<rt>み</rt></ruby>て やりました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>子<rt>こ</rt></ruby>どもの <ruby>宿題<rt>しゅくだい</rt></ruby>を <ruby>見<rt>み</rt></ruby>て やりました。",
             "id": "Saya membantu memeriksa PR anak."
           }
         ],
@@ -312,7 +312,7 @@
             "id": "Bisakah Anda membuka jendela sebentar?"
           },
           {
-            "kanji": "あしたまでに この <ruby>書類<rt>しょるい</rt></ruby>を <ruby>確認<rt>かくにん</rt></ruby>して くださいませんか。",
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>までに この <ruby>書類<rt>しょるい</rt></ruby>を <ruby>確認<rt>かくにん</rt></ruby>して くださいませんか。",
             "id": "Bisakah Anda memeriksa dokumen ini sebelum besok?"
           },
           {
@@ -544,7 +544,7 @@
             "id": "Saya berangkat dari rumah lebih awal agar tidak terlambat naik kereta."
           },
           {
-            "kanji": "<ruby>忘<rt>わす</rt></ruby>れ<ruby>物<rt>もの</rt></ruby>をしないように、<ruby>出<rt>で</rt></ruby>かける <ruby>前<rt>まえ</rt></ruby>に かばんを <ruby>確認<rt>かくにん</rt></ruby>します。",
+            "kanji": "<ruby>忘<rt>わす</rt></ruby>れ<ruby>物<rt>もの</rt></ruby>をしないように、<ruby>出<rt>で</rt></ruby>かける <ruby>前<rt>まえ</rt></ruby>に <ruby>鞄<rt>かばん</rt></ruby>を <ruby>確認<rt>かくにん</rt></ruby>します。",
             "id": "Saya memeriksa tas sebelum pergi agar tidak ada barang yang tertinggal."
           },
           {
@@ -1298,7 +1298,7 @@
         "explanation": "<b>Fungsi:</b> Menyatakan bahwa tindakan, jumlah, atau tingkat sifat melampaui batas yang dianggap wajar. Sering bernuansa berlebihan atau menimbulkan masalah, tetapi penilaian akhirnya bergantung konteks.<br><br><b>Tiga jenis perubahan:</b><br>• Kata kerja: 食べます → 食べすぎます (terlalu banyak makan).<br>• [KS-i]: 高い → 高すぎます (terlalu mahal/tinggi).<br>• [KS-na]: 静か → 静かすぎます (terlalu sepi).<br><br><b>Konjugasi:</b> すぎる adalah kata kerja kelompok II, sehingga dapat berubah menjadi すぎます, すぎました, すぎません, すぎない, dan seterusnya. Contoh: 食べすぎました (terlalu banyak makan kemarin).<br><br><b>Jangan menambahkan な sebelum すぎます:</b> 静かすぎます, bukan 静かなすぎます.",
         "examples": [
           {
-            "kanji": "ゆうべ お<ruby>酒<rt>さけ</rt></ruby>を <ruby>飲<rt>の</rt></ruby>みすぎました。",
+            "kanji": "<ruby>昨夜<rt>ゆうべ</rt></ruby> お<ruby>酒<rt>さけ</rt></ruby>を <ruby>飲<rt>の</rt></ruby>みすぎました。",
             "id": "Tadi malam saya minum alkohol terlalu banyak."
           },
           {
@@ -1310,7 +1310,7 @@
             "id": "Ruangan ini terlalu sepi sehingga agak menakutkan."
           },
           {
-            "kanji": "きのうは <ruby>働<rt>はたら</rt></ruby>きすぎて、<ruby>疲<rt>つか</rt></ruby>れました。",
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>働<rt>はたら</rt></ruby>きすぎて、<ruby>疲<rt>つか</rt></ruby>れました。",
             "id": "Kemarin saya bekerja terlalu banyak sehingga kelelahan."
           },
           {
@@ -1516,7 +1516,7 @@
         "explanation": "<b>Fungsi:</b> Menyatakan keputusan pembicara memilih satu pilihan dari beberapa kemungkinan. Umum digunakan ketika memesan makanan/minuman, memilih barang, atau menentukan rencana.<br><br><b>Partikel に:</b> menandai hasil keputusan/pilihan. Kata benda sebelum に adalah pilihan akhir.<br><br><b>Bedakan dua penggunaan します:</b><br>• Nにします = memilih N (コーヒーにします).<br>• Adjく／にします = mengubah sesuatu menjadi sifat tertentu (音を小さくします).<br><br><b>Jawaban ringkas:</b> dalam percakapan, これにします atau コーヒーにします sudah cukup jika konteksnya jelas.",
         "examples": [
           {
-            "kanji": "わたしは コーヒーに します。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は コーヒーに します。",
             "id": "Saya pilih kopi."
           },
           {
@@ -1880,7 +1880,7 @@
             "id": "Demam saya tidak turun. Apa yang sebaiknya saya lakukan?"
           },
           {
-            "kanji": "<ruby>道<rt>みち</rt></ruby>が <ruby>分<rt>わ</rt></ruby>からないんですが、だれに <ruby>聞<rt>き</rt></ruby>いたら いいですか。",
+            "kanji": "<ruby>道<rt>みち</rt></ruby>が <ruby>分<rt>わ</rt></ruby>からないんですが、<ruby>誰<rt>だれ</rt></ruby>に <ruby>聞<rt>き</rt></ruby>いたら いいですか。",
             "id": "Saya tidak tahu jalan. Kepada siapa sebaiknya saya bertanya?"
           },
           {
@@ -2587,7 +2587,7 @@
         "explanation": "<b>Fungsi:</b> Menyatakan kesimpulan atau dugaan pembicara berdasarkan bukti yang diamati, tanda-tanda, atau keadaan yang mengarah pada kesimpulan itu. Pembicara tidak selalu melihat kejadian secara langsung, tetapi mengumpulkan petunjuk.<br><br><b>Cara memilih sambungan:</b><br>• V dan [KS-i]: bentuk biasa + ようです.<br>• [KS-na]: tambahkan な sebelum ようです.<br>• Kata benda: tambahkan の sebelum ようです.<br><br><b>Contoh penalaran:</b> lampu rumah mati dan tidak ada suara → だれもいないようです (sepertinya tidak ada siapa pun). Suara batuk terdengar dari kamar → 風邪をひいたようです.<br><br><b>Perbedaan dari kabar そうです:</b> そうです kabar mengutip informasi dari pihak lain; ようです mengungkapkan kesimpulan pembicara dari bukti/keadaan. みたいです adalah bentuk lebih kasual yang mirip ようです dan diletakkan pada materi pengayaan.",
         "examples": [
           {
-            "kanji": "<ruby>隣<rt>となり</rt></ruby>の <ruby>部屋<rt>へや</rt></ruby>に だれか いるようです。",
+            "kanji": "<ruby>隣<rt>となり</rt></ruby>の <ruby>部屋<rt>へや</rt></ruby>に <ruby>誰<rt>だれ</rt></ruby>か いるようです。",
             "id": "Sepertinya ada seseorang di kamar sebelah."
           },
           {
@@ -2672,7 +2672,7 @@
             "id": "Obat ini terasa pahit."
           },
           {
-            "kanji": "だれかの <ruby>声<rt>こえ</rt></ruby>が します。",
+            "kanji": "<ruby>誰<rt>だれ</rt></ruby>かの <ruby>声<rt>こえ</rt></ruby>が します。",
             "id": "Terdengar suara seseorang."
           },
           {
@@ -3026,11 +3026,11 @@
             "id": "Maaf, bisakah Anda mengizinkan saya pulang lebih awal hari ini?"
           },
           {
-            "kanji": "あした、<ruby>休<rt>やす</rt></ruby>ませて いただけませんか。",
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>、<ruby>休<rt>やす</rt></ruby>ませて いただけませんか。",
             "id": "Bisakah saya meminta izin untuk libur besok?"
           },
           {
-            "kanji": "この <ruby>仕事<rt>しごと</rt></ruby>は わたしに やらせて ください。",
+            "kanji": "この <ruby>仕事<rt>しごと</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>に やらせて ください。",
             "id": "Tolong izinkan saya yang mengerjakan pekerjaan ini."
           },
           {
@@ -3090,11 +3090,11 @@
         "explanation": "<b>Status:</b> Pengayaan lanjutan. Bentuk kausatif-pasif bukan pola inti yang tercantum pada pelajaran 48 Minna no Nihongo, tetapi dipertahankan dari JSON asli agar materi tidak hilang. Materi ini dibahas setelah pembelajar memahami bentuk kausatif dan pasif.<br><br><b>Fungsi:</b> Menunjukkan bahwa subjek terpaksa melakukan tindakan karena orang lain menyuruh atau memaksanya. Sering membawa nuansa tidak suka, keberatan, atau tidak punya pilihan.<br><br><b>Pembentukan:</b> gabungkan ide kausatif dan pasif. Kelompok I memiliki bentuk panjang ～せられる dan bentuk pendek ～される (kecuali beberapa verba yang bentuk pendeknya perlu diwaspadai). Kelompok II menggunakan ～させられる; kelompok III memiliki bentuk khusus させられる／来させられる.<br><br><b>Partikel:</b> orang yang memaksa/menyuruh umumnya ditandai に; pelaku yang terpaksa menjadi topik は. Objek kata kerja transitif tetap memakai を.<br><br><b>Catatan pemula:</b> jangan campur dengan bentuk kausatif biasa. 書かせる = menyuruh seseorang menulis; 書かされる = dipaksa menulis.",
         "examples": [
           {
-            "kanji": "わたしは <ruby>子<rt>こ</rt></ruby>どもの とき、<ruby>毎日<rt>まいにち</rt></ruby> <ruby>野菜<rt>やさい</rt></ruby>を <ruby>食<rt>た</rt></ruby>べさせられました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>子<rt>こ</rt></ruby>どもの とき、<ruby>毎日<rt>まいにち</rt></ruby> <ruby>野菜<rt>やさい</rt></ruby>を <ruby>食<rt>た</rt></ruby>べさせられました。",
             "id": "Waktu kecil, saya dipaksa makan sayur setiap hari."
           },
           {
-            "kanji": "わたしは <ruby>上司<rt>じょうし</rt></ruby>に <ruby>遅<rt>おそ</rt></ruby>くまで <ruby>働<rt>はたら</rt></ruby>かされました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>上司<rt>じょうし</rt></ruby>に <ruby>遅<rt>おそ</rt></ruby>くまで <ruby>働<rt>はたら</rt></ruby>かされました。",
             "id": "Saya dipaksa bekerja sampai larut oleh atasan."
           },
           {
@@ -3106,11 +3106,11 @@
             "id": "Adik laki-laki dipaksa membersihkan kamar oleh ibu."
           },
           {
-            "kanji": "わたしは <ruby>先生<rt>せんせい</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>の スピーチを させられました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>の スピーチを させられました。",
             "id": "Saya dipaksa berpidato dalam bahasa Jepang oleh guru. (Kelompok III: する → させられる)"
           },
           {
-            "kanji": "わたしは <ruby>母<rt>はは</rt></ruby>に <ruby>毎日<rt>まいにち</rt></ruby> <ruby>部屋<rt>へや</rt></ruby>を <ruby>掃除<rt>そうじ</rt></ruby>させられました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>母<rt>はは</rt></ruby>に <ruby>毎日<rt>まいにち</rt></ruby> <ruby>部屋<rt>へや</rt></ruby>を <ruby>掃除<rt>そうじ</rt></ruby>させられました。",
             "id": "Saya dipaksa ibu membersihkan kamar setiap hari."
           },
           {
@@ -3622,19 +3622,19 @@
         "explanation": "<b>Konsep:</b> Kenjougo (謙譲語) merendahkan tindakan diri sendiri atau kelompok sendiri untuk menunjukkan rasa hormat kepada pihak yang menjadi lawan bicara/tujuan tindakan. Bentuk ini sering dipakai saat melayani pelanggan, berbicara kepada atasan, memperkenalkan diri dalam situasi formal, atau menjelaskan tindakan kepada pihak luar.<br><br><b>Prinsip penting:</b> bukan berarti pembicara merendahkan harga dirinya; yang direndahkan adalah tindakan kelompok sendiri agar pihak yang dihormati ditinggikan secara tidak langsung.<br><br><b>Bandingkan dengan sonkeigo:</b><br>• Sonkeigo: 先生がいらっしゃいます (guru datang/berada di sini).<br>• Kenjougo: 私が参ります (saya yang datang).<br><br><b>Subjek internal:</b> ketika berbicara kepada pelanggan, tindakan bos/atasan yang termasuk kelompok perusahaan sendiri umumnya tidak ditinggikan dengan sonkeigo; gunakan bentuk netral atau rendah hati sesuai konteks. Jangan menggunakan kenjougo untuk tindakan orang yang sedang dihormati.",
         "examples": [
           {
-            "kanji": "わたしが <ruby>資料<rt>しりょう</rt></ruby>を お<ruby>持<rt>も</rt></ruby>ちします。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>資料<rt>しりょう</rt></ruby>を お<ruby>持<rt>も</rt></ruby>ちします。",
             "id": "Biar saya yang membawakan dokumennya."
           },
           {
-            "kanji": "あとで こちらから ご<ruby>連絡<rt>れんらく</rt></ruby>します。",
+            "kanji": "<ruby>後<rt>あと</rt></ruby>で こちらから ご<ruby>連絡<rt>れんらく</rt></ruby>します。",
             "id": "Nanti kami akan menghubungi Anda dari sini."
           },
           {
-            "kanji": "わたしが <ruby>会場<rt>かいじょう</rt></ruby>まで ご<ruby>案内<rt>あんない</rt></ruby>します。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>会場<rt>かいじょう</rt></ruby>まで ご<ruby>案内<rt>あんない</rt></ruby>します。",
             "id": "Saya akan mengantar Anda sampai tempat acara."
           },
           {
-            "kanji": "わたしが <ruby>社長<rt>しゃちょう</rt></ruby>に <ruby>説明<rt>せつめい</rt></ruby>いたします。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>社長<rt>しゃちょう</rt></ruby>に <ruby>説明<rt>せつめい</rt></ruby>いたします。",
             "id": "Saya akan menjelaskan hal itu kepada direktur."
           },
           {
@@ -3642,11 +3642,11 @@
             "id": "Saya akan memeriksa dokumen ini."
           },
           {
-            "kanji": "わたくしが <ruby>担当<rt>たんとう</rt></ruby>します。",
+            "kanji": "<ruby>私<rt>わたくし</rt></ruby>が <ruby>担当<rt>たんとう</rt></ruby>します。",
             "id": "Saya yang akan bertanggung jawab menanganinya."
           },
           {
-            "kanji": "ご<ruby>不明<rt>ふめい</rt></ruby>な <ruby>点<rt>てん</rt></ruby>が あれば、わたくしから ご<ruby>説明<rt>せつめい</rt></ruby>します。",
+            "kanji": "ご<ruby>不明<rt>ふめい</rt></ruby>な <ruby>点<rt>てん</rt></ruby>が あれば、<ruby>私<rt>わたくし</rt></ruby>から ご<ruby>説明<rt>せつめい</rt></ruby>します。",
             "id": "Apabila ada hal yang belum jelas, saya akan menjelaskannya."
           }
         ],
@@ -3689,15 +3689,15 @@
         "explanation": "<b>Fungsi:</b> Pola rendah hati untuk tindakan pembicara yang ditujukan kepada atau memberi manfaat kepada pihak yang dihormati. Dalam bahasa layanan, pola ini umum untuk menawarkan bantuan atau menyampaikan apa yang akan dilakukan petugas.<br><br><b>Cara membentuk:</b><br>1. Kata kerja bentuk ます → hilangkan ます untuk memperoleh pangkal ます.<br>2. Tambahkan お di depan pangkal itu.<br>3. Tambahkan します: お持ちします／お調べします.<br>4. Untuk kata benda verbal (umumnya Nします), gunakan ご + N + します: ご案内します／ご連絡します.<br><br><b>Pengecualian:</b> tidak semua kata kerja cocok dengan pola ini. Kata kerja dengan bentuk rendah hati khusus harus memakai bentuk khusus, misalnya 行く／来る → 参ります, 見る → 拝見します, 聞く／訪問する → 伺います. Hindari bentuk berlebihan atau bentuk yang terdengar tidak lazim.<br><br><b>Posisi penerima:</b> bila menyebut orang yang dihormati, gunakan partikel yang sesuai, misalnya お客様にご案内します／先生にお知らせします.",
         "examples": [
           {
-            "kanji": "わたしが お<ruby>荷物<rt>にもつ</rt></ruby>を お<ruby>持<rt>も</rt></ruby>ちします。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が お<ruby>荷物<rt>にもつ</rt></ruby>を お<ruby>持<rt>も</rt></ruby>ちします。",
             "id": "Biar saya yang membawakan barang bawaan Anda."
           },
           {
-            "kanji": "あとで <ruby>担当者<rt>たんとうしゃ</rt></ruby>から ご<ruby>連絡<rt>れんらく</rt></ruby>します。",
+            "kanji": "<ruby>後<rt>あと</rt></ruby>で <ruby>担当者<rt>たんとうしゃ</rt></ruby>から ご<ruby>連絡<rt>れんらく</rt></ruby>します。",
             "id": "Nanti petugas penanggung jawab akan menghubungi Anda."
           },
           {
-            "kanji": "わたしが <ruby>受付<rt>うけつけ</rt></ruby>まで ご<ruby>案内<rt>あんない</rt></ruby>します。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>受付<rt>うけつけ</rt></ruby>まで ご<ruby>案内<rt>あんない</rt></ruby>します。",
             "id": "Saya akan mengantar Anda sampai resepsionis."
           },
           {
@@ -3709,7 +3709,7 @@
             "id": "Saya akan segera menyampaikannya kepada petugas penanggung jawab."
           },
           {
-            "kanji": "わたしから ご<ruby>説明<rt>せつめい</rt></ruby>いたします。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>から ご<ruby>説明<rt>せつめい</rt></ruby>いたします。",
             "id": "Izinkan saya menjelaskannya."
           },
           {
@@ -3756,7 +3756,7 @@
         "explanation": "<b>Fungsi:</b> Beberapa kata kerja memiliki pasangan kenjougo khusus. Bentuk ini perlu dihafal karena tidak dapat dibuat hanya dengan menambahkan お／ご.<br><br><b>Daftar penting:</b><br>• 行く／来る → 参る (datang/pergi dengan rendah hati).<br>• いる → おる (berada).<br>• 言う → 申す (bernama/menyebutkan) atau 申し上げる (menyampaikan dengan hormat).<br>• 見る → 拝見する (melihat).<br>• 聞く／尋ねる／訪問する → 伺う (mendengar/bertanya/berkunjung).<br>• 会う → お目にかかる (bertemu).<br>• する → いたす (melakukan).<br>• 食べる／飲む／もらう → いただく (makan/minum/menerima dengan rendah hati).<br>• 知っている → 存じている／存じております (mengetahui).<br><br><b>Perhatikan makna いただく:</b> jika menerima barang dari atasan, artinya “menerima”; jika digunakan pada makanan/minuman, artinya “makan/minum” dengan rendah hati. Makna ditentukan oleh objek dan konteks.<br><br><b>Penggunaan:</b> hanya untuk tindakan pembicara atau kelompok sendiri. Untuk tindakan pelanggan/guru/atasan, gunakan sonkeigo, bukan kenjougo.",
         "examples": [
           {
-            "kanji": "わたくしは <ruby>田中<rt>たなか</rt></ruby>と <ruby>申<rt>もう</rt></ruby>します。",
+            "kanji": "<ruby>私<rt>わたくし</rt></ruby>は <ruby>田中<rt>たなか</rt></ruby>と <ruby>申<rt>もう</rt></ruby>します。",
             "id": "Nama saya Tanaka."
           },
           {
@@ -3776,11 +3776,11 @@
             "id": "Beberapa hari lalu saya bertemu guru."
           },
           {
-            "kanji": "この <ruby>件<rt>けん</rt></ruby>は わたしが <ruby>対応<rt>たいおう</rt></ruby>いたします。",
+            "kanji": "この <ruby>件<rt>けん</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>が <ruby>対応<rt>たいおう</rt></ruby>いたします。",
             "id": "Urusan ini akan saya tangani."
           },
           {
-            "kanji": "わたくしは <ruby>日本<rt>にほん</rt></ruby>から <ruby>参<rt>まい</rt></ruby>りました。",
+            "kanji": "<ruby>私<rt>わたくし</rt></ruby>は <ruby>日本<rt>にほん</rt></ruby>から <ruby>参<rt>まい</rt></ruby>りました。",
             "id": "Saya datang dari Jepang."
           },
           {
@@ -3844,7 +3844,7 @@
             "id": "Dokumen tersedia di sini. (sangat sopan)"
           },
           {
-            "kanji": "わたくしは <ruby>受付<rt>うけつけ</rt></ruby>の <ruby>田中<rt>たなか</rt></ruby>で ございます。",
+            "kanji": "<ruby>私<rt>わたくし</rt></ruby>は <ruby>受付<rt>うけつけ</rt></ruby>の <ruby>田中<rt>たなか</rt></ruby>で ございます。",
             "id": "Saya Tanaka dari bagian resepsionis. (sangat sopan)"
           },
           {
@@ -3907,11 +3907,11 @@
             "id": "Nanti petugas penanggung jawab akan menghubungi Anda."
           },
           {
-            "kanji": "わたくしから <ruby>詳<rt>くわ</rt></ruby>しく ご<ruby>説明<rt>せつめい</rt></ruby>いたします。",
+            "kanji": "<ruby>私<rt>わたくし</rt></ruby>から <ruby>詳<rt>くわ</rt></ruby>しく ご<ruby>説明<rt>せつめい</rt></ruby>いたします。",
             "id": "Izinkan saya menjelaskannya secara terperinci."
           },
           {
-            "kanji": "お<ruby>荷物<rt>にもつ</rt></ruby>は わたしが お<ruby>送<rt>おく</rt></ruby>りいたします。",
+            "kanji": "お<ruby>荷物<rt>にもつ</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>が お<ruby>送<rt>おく</rt></ruby>りいたします。",
             "id": "Saya yang akan mengirim barang bawaan Anda."
           },
           {

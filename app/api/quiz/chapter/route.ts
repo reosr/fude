@@ -8,6 +8,7 @@ import {
   MAX_AI_BODY_BYTES,
   readJsonBody,
 } from "@/lib/api-security";
+import { isN3Locked, resolveViewer } from "@/lib/server/n3-access";
 
 type BankQuestion = {
   id?: string;
@@ -94,6 +95,19 @@ function parseBab(value: unknown): number {
   return typeof bab === "number" && Number.isInteger(bab) ? bab : NaN;
 }
 
+async function checkN3Access(bab: number): Promise<Response | null> {
+  if (bab < 51) return null;
+
+  const viewer = await resolveViewer();
+  if (viewer.kind === "unavailable") {
+    return jsonError(503, "N3_ACCESS_UNAVAILABLE");
+  }
+  if (isN3Locked(viewer)) {
+    return jsonError(403, "N3_LOCKED");
+  }
+  return null;
+}
+
 export async function GET(request: Request) {
   const limited = await enforceApiRateLimit(request, "quiz-chapter-read", {
     perMinute: 60,
@@ -103,9 +117,12 @@ export async function GET(request: Request) {
 
   const url = new URL(request.url);
   const bab = parseBab(url.searchParams.get("bab"));
-  if (!Number.isInteger(bab) || bab < 1 || bab > 87) {
+  if (!Number.isInteger(bab) || bab < 1 || bab > 91) {
     return jsonError(400, "INVALID_BAB");
   }
+
+  const n3Blocked = await checkN3Access(bab);
+  if (n3Blocked) return n3Blocked;
 
   try {
     const valid = await loadGroupQuestions(bab);
@@ -142,12 +159,15 @@ export async function POST(request: Request) {
   const body = parsed.body as { bab?: unknown; id?: unknown; answer?: unknown };
 
   const bab = parseBab(body?.bab);
-  if (!Number.isInteger(bab) || bab < 1 || bab > 87) {
+  if (!Number.isInteger(bab) || bab < 1 || bab > 91) {
     return jsonError(400, "INVALID_BAB");
   }
   if (typeof body?.id !== "string" || typeof body?.answer !== "string") {
     return jsonError(400, "INVALID_ANSWER");
   }
+
+  const n3Blocked = await checkN3Access(bab);
+  if (n3Blocked) return n3Blocked;
 
   try {
     const valid = await loadGroupQuestions(bab);

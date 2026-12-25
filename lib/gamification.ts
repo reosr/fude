@@ -1,4 +1,5 @@
 import { notifyFudeLocalDataChanged } from "./supabase/events";
+import type { LessonSessionsProgress } from "./lesson-session-progress";
 import { getFudeSyncAccount } from "./supabase/account-guard";
 import { getN3Progress, getProgress } from "./progress";
 import { ignoreDailyXp } from "./daily-activity";
@@ -73,6 +74,16 @@ export const CHAPTER_TOKEN_REWARD = 25;
 export const CHAPTER_MILESTONE_TOKEN_BONUS = 20;
 export const LEVEL_UP_TOKEN_REWARD = 5;
 export const JLPT_PERFECT_TOKEN_REWARD = 50;
+
+// Duel Oni Kanji: satu arc = 10 level. Tiap akhir arc (level 10, 20, ...)
+// dijamin dapat Token Gacha acak 3–10 + satu XP Scroll Sedang (300 EXP Hadiah).
+// Di luar akhir arc, token hanya bisa drop dengan peluang sangat kecil (1 token).
+// Hadiah hanya untuk akun yang sudah login; tamu melihat drop terkunci.
+export const ONI_ARC_SIZE = 10;
+export const ONI_ARC_TOKEN_MIN = 3;
+export const ONI_ARC_TOKEN_MAX = 10;
+export const ONI_ARC_SCROLL_XP = 300;
+export const ONI_LUCKY_TOKEN_CHANCE = 0.01;
 
 // Reward penyelesaian JLPT.
 export const JLPT_LEVEL_TOKEN_REWARDS: Record<string, number> = {
@@ -152,6 +163,8 @@ export interface FudeProfile {
     romaji: boolean;
     translation: boolean;
   };
+  // Progres sesi materi interaktif per bab (disinkronkan ke akun).
+  lessonSessions?: LessonSessionsProgress;
 }
 
 export interface LevelInfo {
@@ -1640,6 +1653,10 @@ export function awardJlptLevelCompletionOnce(
   );
 }
 
+// Hadiah menuntaskan level duel Oni Kanji (token arc, peluang token hoki, XP
+// Scroll) diberikan oleh server lewat /api/economy/oni untuk akun yang sudah
+// login. Tidak ada jalur hadiah lokal untuk tamu; drop tamu ditampilkan terkunci.
+
 // =====================================================
 // SPEND TOKEN
 // =====================================================
@@ -2178,6 +2195,10 @@ export function getFudeProfile(): FudeProfile {
                 return undefined;
               }
             })(),
+      lessonSessions:
+        parsed.lessonSessions && typeof parsed.lessonSessions === "object"
+          ? (parsed.lessonSessions as LessonSessionsProgress)
+          : undefined,
     };
   } catch {
     return DEFAULT_PROFILE;

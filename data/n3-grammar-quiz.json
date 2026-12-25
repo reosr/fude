@@ -1146,7 +1146,7 @@
         "id": "b55-g23",
         "type": "grammar",
         "question": "に限る digunakan untuk menyatakan pilihan yang paling baik atau paling cocok dalam suatu keadaan. Lengkapi kalimat berikut.",
-        "sentence": "疲れたときは、早く寝る（ ___ ）。",
+        "sentence": "本場の味を楽しむなら、やはり現地で食べる（ ___ ）。",
         "answer": "に限る",
         "options": [
           "に限る",
@@ -1154,7 +1154,7 @@
           "に関して",
           "を中心に"
         ],
-        "explanation": "Kata kerja bentuk kamus + に限る menyatakan bahwa tidak ada pilihan yang lebih baik dalam situasi tersebut: saat lelah, yang terbaik adalah tidur lebih awal."
+        "explanation": "Kata kerja bentuk kamus + に限る menyatakan bahwa pilihan itu yang paling baik: jika ingin menikmati cita rasa asli, sebaiknya makan langsung di tempat asalnya."
       },
       {
         "id": "b55-g24",
@@ -1580,7 +1580,7 @@
       {
         "id": "b58-g2",
         "type": "grammar",
-        "question": "に<ruby>代わって<rt>かわって</rt></ruby>／に<ruby>代わり<rt>かわり</rt></ruby> dapat menyatakan bahwa seseorang bertindak sebagai pengganti pihak lain. Lengkapi kalimat berikut.",
+        "question": "に代わって／に代わり dapat menyatakan bahwa seseorang bertindak sebagai pengganti pihak lain. Lengkapi kalimat berikut.",
         "sentence": "<ruby>部長<rt>ぶちょう</rt></ruby>に（ ___ ）、<ruby>私<rt>わたし</rt></ruby>が<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>説明<rt>せつめい</rt></ruby>します。",
         "answer": "<ruby>代わって<rt>かわって</rt></ruby>",
         "options": [
@@ -1665,7 +1665,7 @@
         "id": "b58-g9",
         "type": "grammar",
         "question": "Pilih kata yang menyatakan pengulangan pada setiap interval waktu.",
-        "sentence": "この<ruby>機械<rt>きかい</rt></ruby>は<ruby>四<ruby>時間<rt>じかん</rt></ruby><rt>よじかん</rt></ruby>（ ___ ）に<ruby>点検<rt>てんけん</rt></ruby>してください。",
+        "sentence": "この<ruby>機械<rt>きかい</rt></ruby>は<ruby>四時間<rt>よじかん</rt></ruby>（ ___ ）に<ruby>点検<rt>てんけん</rt></ruby>してください。",
         "answer": "ごと",
         "options": [
           "ごと",
@@ -1673,7 +1673,7 @@
           "だらけ",
           "<ruby>途中<rt>とちゅう</rt></ruby>"
         ],
-        "explanation": "<ruby>四<ruby>時間<rt>じかん</rt></ruby><rt>よじかん</rt></ruby>ごとに berarti 'setiap empat jam'. ごとに menunjukkan bahwa pemeriksaan dilakukan berulang pada setiap interval waktu tersebut."
+        "explanation": "<ruby>四時間<rt>よじかん</rt></ruby>ごとに berarti 'setiap empat jam'. ごとに menunjukkan bahwa pemeriksaan dilakukan berulang pada setiap interval waktu tersebut."
       },
       {
         "id": "b58-g10",
@@ -7165,16 +7165,16 @@
       {
         "id": "b83-v5",
         "type": "vocab",
-        "question": "Pilih kata yang berarti prosedur atau urusan administrasi.",
-        "sentence": "この手続きをするには、身分証明書が必要です。 「手続き」の意味はどれですか。",
-        "answer": "prosedur",
+        "question": "Pilih kata yang berarti prosedur atau langkah-langkah menyelesaikan urusan administrasi. Lengkapi kalimat berikut.",
+        "sentence": "<ruby>市役所<rt>しやくしょ</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>で<ruby>住所変更<rt>じゅうしょへんこう</rt></ruby>の（ ___ ）をしました。",
+        "answer": "手続き",
         "options": [
-          "prosedur",
-          "pengumuman",
-          "surat kuasa",
-          "cap pribadi"
+          "手続き",
+          "証明書",
+          "印鑑",
+          "委任状"
         ],
-        "explanation": "手続き（てつづき）berarti prosedur atau langkah-langkah untuk menyelesaikan urusan resmi."
+        "explanation": "<ruby>手続き<rt>てつづき</rt></ruby> berarti prosedur atau langkah-langkah untuk menyelesaikan urusan resmi. 住所変更の手続き berarti prosedur perubahan alamat."
       },
       {
         "id": "b83-v6",
@@ -8175,6 +8175,446 @@
           "煮込む"
         ],
         "explanation": "<ruby>盛り付ける<rt>もりつける</rt></ruby> berarti menata atau menyajikan makanan dengan rapi di piring."
+      }
+    ]
+  },
+  {
+    "bab": 88,
+    "questions": [
+      {
+        "id": "b88-g1",
+        "type": "grammar",
+        "question": "など／なんか／なんて dapat dipakai untuk menyebut sesuatu sebagai contoh atau perwakilan. Lengkapi kalimat berikut.",
+        "sentence": "週末は、映画（ ___ ）見に行きたいです。",
+        "answer": "など",
+        "options": [
+          "など",
+          "しか",
+          "ばかり",
+          "ほど"
+        ],
+        "explanation": "Kata benda + など menyebut film sebagai salah satu contoh kegiatan yang ingin dilakukan pada akhir pekan."
+      },
+      {
+        "id": "b88-g2",
+        "type": "grammar",
+        "question": "ところで dipakai untuk mengalihkan topik pembicaraan ke hal lain. Lengkapi kalimat berikut.",
+        "sentence": "（ ___ ）、明日の会議は何時からですか。",
+        "answer": "ところで",
+        "options": [
+          "ところで",
+          "ところが",
+          "それとも",
+          "つまり"
+        ],
+        "explanation": "ところで di awal kalimat berfungsi sebagai penghubung untuk berpindah ke topik baru: 'omong-omong, rapat besok mulai jam berapa?'"
+      },
+      {
+        "id": "b88-g3",
+        "type": "grammar",
+        "question": "もっとも dipakai untuk menambahkan catatan atau pengecualian yang membatasi pernyataan sebelumnya. Lengkapi kalimat berikut.",
+        "sentence": "この案に反対はしない。（ ___ ）、予算の問題は残るが。",
+        "answer": "もっとも",
+        "options": [
+          "もっとも",
+          "ところで",
+          "まるで",
+          "つい"
+        ],
+        "explanation": "もっとも di awal kalimat berarti 'walaupun begitu; namun' dan menambahkan catatan atas pernyataan sebelumnya."
+      },
+      {
+        "id": "b88-g4",
+        "type": "grammar",
+        "question": "それとも dipakai untuk menanyakan pilihan di antara dua alternatif. Lengkapi kalimat berikut.",
+        "sentence": "電車で行きますか、（ ___ ）バスで行きますか。",
+        "answer": "それとも",
+        "options": [
+          "それとも",
+          "ところで",
+          "つまり",
+          "まさか"
+        ],
+        "explanation": "それとも menghubungkan dua pilihan dalam pertanyaan: 'pergi naik kereta atau naik bus?'"
+      },
+      {
+        "id": "b88-g5",
+        "type": "grammar",
+        "question": "つまり dipakai untuk mengulang atau menyimpulkan isi pembicaraan dengan kata lain. Lengkapi kalimat berikut.",
+        "sentence": "彼は来月会社を辞める。（ ___ ）、来月からここにはいないということだ。",
+        "answer": "つまり",
+        "options": [
+          "つまり",
+          "ところで",
+          "それとも",
+          "まるで"
+        ],
+        "explanation": "つまり memperkenalkan kesimpulan atau penjelasan ulang: 'dengan kata lain, mulai bulan depan dia tidak ada di sini.'"
+      },
+      {
+        "id": "b88-g6",
+        "type": "grammar",
+        "question": "まさか dipakai untuk menyatakan rasa tidak menyangka atau tidak percaya. Lengkapi kalimat berikut.",
+        "sentence": "（ ___ ）、あの真面目な彼が嘘をつくとは思わなかった。",
+        "answer": "まさか",
+        "options": [
+          "まさか",
+          "つまり",
+          "ところで",
+          "もっとも"
+        ],
+        "explanation": "まさか menegaskan bahwa pembicara sama sekali tidak menduga hal tersebut: 'tidak mungkin orang serius seperti dia berbohong.'"
+      },
+      {
+        "id": "b88-g7",
+        "type": "grammar",
+        "question": "まるで dipakai untuk menyatakan perbandingan 'seolah-olah' atau 'seperti'. Lengkapi kalimat berikut.",
+        "sentence": "彼の話し方は（ ___ ）子どもみたいだ。",
+        "answer": "まるで",
+        "options": [
+          "まるで",
+          "ところで",
+          "それとも",
+          "まさか"
+        ],
+        "explanation": "まるで～みたいだ menyatakan perbandingan yang kuat: cara bicaranya 'seolah-olah' seperti anak kecil."
+      },
+      {
+        "id": "b88-g8",
+        "type": "grammar",
+        "question": "つい dipakai ketika melakukan sesuatu tanpa sengaja atau tanpa sadar. Lengkapi kalimat berikut.",
+        "sentence": "おいしそうだったので、（ ___ ）二つも買ってしまった。",
+        "answer": "つい",
+        "options": [
+          "つい",
+          "まるで",
+          "まさか",
+          "つまり"
+        ],
+        "explanation": "つい menandakan tindakan yang terjadi tanpa sengaja atau tanpa sadar: 'karena terlihat enak, tanpa sadar saya membeli dua.'"
+      }
+    ]
+  },
+  {
+    "bab": 89,
+    "questions": [
+      {
+        "id": "b89-g1",
+        "type": "grammar",
+        "question": "さすが dipakai untuk menyatakan kekaguman atau membenarkan dugaan bahwa sesuatu memang pantas. Lengkapi kalimat berikut.",
+        "sentence": "（ ___ ）先生だ。説明がとても分かりやすい。",
+        "answer": "さすが",
+        "options": [
+          "さすが",
+          "せめて",
+          "わざと",
+          "さらに"
+        ],
+        "explanation": "さすが先生だ berarti 'memang pantas disebut guru'; pembicara membenarkan dugaan berdasarkan penjelasan yang mudah dipahami."
+      },
+      {
+        "id": "b89-g2",
+        "type": "grammar",
+        "question": "やはり／やっぱり dipakai untuk menyatakan bahwa hasilnya sesuai dengan dugaan semula. Lengkapi kalimat berikut.",
+        "sentence": "何度も確かめたが、（ ___ ）この計算は間違っていた。",
+        "answer": "やはり",
+        "options": [
+          "やはり",
+          "せっかく",
+          "わざわざ",
+          "せめて"
+        ],
+        "explanation": "やはり menyatakan bahwa setelah diperiksa ulang, hasilnya tetap sesuai dugaan: hitungan itu memang salah."
+      },
+      {
+        "id": "b89-g3",
+        "type": "grammar",
+        "question": "なお dipakai untuk menambahkan informasi atau catatan tambahan secara formal. Lengkapi kalimat berikut.",
+        "sentence": "応募は今月末までです。（ ___ ）、詳しい条件は別紙をご覧ください。",
+        "answer": "なお",
+        "options": [
+          "なお",
+          "つまり",
+          "まさか",
+          "まるで"
+        ],
+        "explanation": "なお di awal kalimat menambahkan informasi resmi: 'selain itu, untuk syarat lengkap silakan lihat lampiran.'"
+      },
+      {
+        "id": "b89-g4",
+        "type": "grammar",
+        "question": "さらに dipakai untuk menyatakan penambahan atau peningkatan yang berlanjut. Lengkapi kalimat berikut.",
+        "sentence": "この店は安いだけでなく、味もいい。それに、店員の対応が（ ___ ）良くなった。",
+        "answer": "さらに",
+        "options": [
+          "さらに",
+          "せめて",
+          "わざと",
+          "やはり"
+        ],
+        "explanation": "さらに menambahkan peningkatan pada hal yang sudah disebutkan: selain murah dan enak, pelayanan pegawainya menjadi lebih baik lagi."
+      },
+      {
+        "id": "b89-g5",
+        "type": "grammar",
+        "question": "せめて dipakai untuk menyatakan harapan atau syarat minimal. Lengkapi kalimat berikut.",
+        "sentence": "忙しくて全部は手伝えないが、（ ___ ）これだけは手伝わせてください。",
+        "answer": "せめて",
+        "options": [
+          "せめて",
+          "わざわざ",
+          "せっかく",
+          "さすが"
+        ],
+        "explanation": "せめて menunjukkan batas minimal yang diharapkan: meskipun tidak bisa membantu semuanya, setidaknya yang ini ingin dibantu."
+      },
+      {
+        "id": "b89-g6",
+        "type": "grammar",
+        "question": "せっかく dipakai untuk menyatakan sesuatu yang dilakukan dengan susah payah atau merupakan kesempatan berharga. Lengkapi kalimat berikut.",
+        "sentence": "（ ___ ）日本に来たのだから、いろいろな所を見て回りたい。",
+        "answer": "せっかく",
+        "options": [
+          "せっかく",
+          "せめて",
+          "わざと",
+          "さらに"
+        ],
+        "explanation": "せっかく日本に来たのだから berarti 'karena sudah bersusah payah datang ke Jepang'; kesempatan itu hendak dimanfaatkan sebaik-baiknya."
+      },
+      {
+        "id": "b89-g7",
+        "type": "grammar",
+        "question": "わざわざ dipakai untuk menyatakan tindakan yang dilakukan dengan usaha atau perjalanan khusus. Lengkapi kalimat berikut.",
+        "sentence": "遠いところを（ ___ ）来てくれて、本当にありがとう。",
+        "answer": "わざわざ",
+        "options": [
+          "わざわざ",
+          "わざと",
+          "せめて",
+          "やはり"
+        ],
+        "explanation": "わざわざ来てくれて menyatakan rasa terima kasih karena lawan bicara bersedia menempuh perjalanan jauh khusus untuk datang."
+      },
+      {
+        "id": "b89-g8",
+        "type": "grammar",
+        "question": "わざと dipakai untuk menyatakan tindakan yang dilakukan dengan sengaja. Lengkapi kalimat berikut.",
+        "sentence": "弟は（ ___ ）コップを落とした。",
+        "answer": "わざと",
+        "options": [
+          "わざと",
+          "わざわざ",
+          "せっかく",
+          "せめて"
+        ],
+        "explanation": "わざと落とした berarti 'sengaja menjatuhkan'; berbeda dengan わざわざ yang menunjukkan usaha khusus."
+      }
+    ]
+  },
+  {
+    "bab": 90,
+    "questions": [
+      {
+        "id": "b90-g1",
+        "type": "grammar",
+        "question": "そもそも dipakai untuk menekankan hal mendasar atau keadaan sejak awal. Lengkapi kalimat berikut.",
+        "sentence": "（ ___ ）、この計画は予算が足りないのが問題だ。",
+        "answer": "そもそも",
+        "options": [
+          "そもそも",
+          "ほとんど",
+          "あらためて",
+          "あえて"
+        ],
+        "explanation": "そもそも menegaskan pokok masalah sejak awal: sejak awal masalah rencana ini adalah anggaran yang kurang."
+      },
+      {
+        "id": "b90-g2",
+        "type": "grammar",
+        "question": "いったい dipakai untuk memperkuat pertanyaan atau rasa penasaran. Lengkapi kalimat berikut.",
+        "sentence": "（ ___ ）何が起きたのですか。みんなが騒いでいますが。",
+        "answer": "いったい",
+        "options": [
+          "いったい",
+          "ひとまず",
+          "あらかじめ",
+          "あえて"
+        ],
+        "explanation": "いったい memperkuat pertanyaan dan rasa heran: 'sebenarnya apa yang terjadi?'"
+      },
+      {
+        "id": "b90-g3",
+        "type": "grammar",
+        "question": "ほとんど dipakai untuk menyatakan hampir seluruhnya atau hampir tidak. Lengkapi kalimat berikut.",
+        "sentence": "宿題は（ ___ ）終わったが、まだ最後の問題が残っている。",
+        "answer": "ほとんど",
+        "options": [
+          "ほとんど",
+          "まったく",
+          "あえて",
+          "ひとまず"
+        ],
+        "explanation": "ほとんど終わった berarti 'hampir selesai'; masih ada sedikit bagian yang tersisa."
+      },
+      {
+        "id": "b90-g4",
+        "type": "grammar",
+        "question": "まったく dipakai untuk menegaskan 'sama sekali', terutama dengan bentuk negatif. Lengkapi kalimat berikut.",
+        "sentence": "何度説明を聞いても、（ ___ ）分からなかった。",
+        "answer": "まったく",
+        "options": [
+          "まったく",
+          "ほとんど",
+          "あらかじめ",
+          "あらためて"
+        ],
+        "explanation": "まったく分からなかった berarti 'sama sekali tidak paham'; まったく memperkuat penyangkalan."
+      },
+      {
+        "id": "b90-g5",
+        "type": "grammar",
+        "question": "ひとまず dipakai untuk menyatakan tindakan sementara sebelum melanjutkan ke hal lain. Lengkapi kalimat berikut.",
+        "sentence": "作業はまだ終わっていないが、（ ___ ）ここで休憩しよう。",
+        "answer": "ひとまず",
+        "options": [
+          "ひとまず",
+          "あらかじめ",
+          "あえて",
+          "まったく"
+        ],
+        "explanation": "ひとまず休憩しよう berarti 'untuk sementara mari istirahat di sini' sebelum pekerjaan dilanjutkan."
+      },
+      {
+        "id": "b90-g6",
+        "type": "grammar",
+        "question": "あらかじめ dipakai untuk menyatakan tindakan yang dilakukan terlebih dahulu sebelum sesuatu terjadi. Lengkapi kalimat berikut.",
+        "sentence": "会議の前に、（ ___ ）資料を読んでおいてください。",
+        "answer": "あらかじめ",
+        "options": [
+          "あらかじめ",
+          "ひとまず",
+          "ほとんど",
+          "いったい"
+        ],
+        "explanation": "あらかじめ読んでおく berarti membaca lebih dahulu sebelum rapat dimulai."
+      },
+      {
+        "id": "b90-g7",
+        "type": "grammar",
+        "question": "あらためて dipakai untuk menyatakan melakukan sesuatu sekali lagi atau dengan cara baru. Lengkapi kalimat berikut.",
+        "sentence": "新しい担当者が決まりましたので、（ ___ ）ご紹介します。",
+        "answer": "あらためて",
+        "options": [
+          "あらためて",
+          "あらかじめ",
+          "ひとまず",
+          "ほとんど"
+        ],
+        "explanation": "あらためてご紹介します berarti 'kami perkenalkan lagi (secara resmi)' setelah penanggung jawab baru ditetapkan."
+      },
+      {
+        "id": "b90-g8",
+        "type": "grammar",
+        "question": "あえて dipakai untuk menyatakan berani melakukan sesuatu meskipun ada risiko atau pertentangan. Lengkapi kalimat berikut.",
+        "sentence": "反対されるのは分かっているが、（ ___ ）自分の意見を言いたい。",
+        "answer": "あえて",
+        "options": [
+          "あえて",
+          "ひとまず",
+          "あらかじめ",
+          "まったく"
+        ],
+        "explanation": "あえて言う berarti berani mengatakan meskipun sudah tahu akan ditentang."
+      }
+    ]
+  },
+  {
+    "bab": 91,
+    "questions": [
+      {
+        "id": "b91-g1",
+        "type": "grammar",
+        "question": "あっという間に dipakai untuk menyatakan sesuatu terjadi dalam waktu sangat singkat. Lengkapi kalimat berikut.",
+        "sentence": "楽しい旅行は（ ___ ）終わってしまった。",
+        "answer": "あっという間に",
+        "options": [
+          "あっという間に",
+          "あちこち",
+          "あくまで",
+          "あら"
+        ],
+        "explanation": "あっという間に終わってしまった berarti 'selesai dalam sekejap'; waktu terasa sangat cepat berlalu."
+      },
+      {
+        "id": "b91-g2",
+        "type": "grammar",
+        "question": "あちこち dipakai untuk menyatakan tempat yang tersebar ke berbagai arah. Lengkapi kalimat berikut.",
+        "sentence": "休みの日に町を（ ___ ）歩き回った。",
+        "answer": "あちこち",
+        "options": [
+          "あちこち",
+          "あっという間に",
+          "あら",
+          "あくまでも"
+        ],
+        "explanation": "あちこち歩き回る berarti berjalan-jalan ke sana-sini di berbagai tempat."
+      },
+      {
+        "id": "b91-g3",
+        "type": "grammar",
+        "question": "あら merupakan interjeksi untuk menyatakan rasa terkejut atau perhatian. Lengkapi kalimat berikut.",
+        "sentence": "（ ___ ）、財布を家に忘れてきたみたいだ。",
+        "answer": "あら",
+        "options": [
+          "あら",
+          "あくまで",
+          "あちこち",
+          "あっという間に"
+        ],
+        "explanation": "あら di awal kalimat mengungkapkan keterkejutan atau perhatian: 'aduh, sepertinya dompet tertinggal di rumah.'"
+      },
+      {
+        "id": "b91-g4",
+        "type": "grammar",
+        "question": "あくまで dipakai untuk menegaskan bahwa sikap atau pendirian dipegang sampai akhir. Lengkapi kalimat berikut.",
+        "sentence": "これは（ ___ ）個人的な意見であり、会社の立場ではありません。",
+        "answer": "あくまで",
+        "options": [
+          "あくまで",
+          "あら",
+          "あちこち",
+          "あっという間に"
+        ],
+        "explanation": "あくまで個人的な意見だ menegaskan bahwa hal itu murni pendapat pribadi dan bukan sikap resmi perusahaan."
+      },
+      {
+        "id": "b91-g5",
+        "type": "grammar",
+        "question": "あくまでも dipakai untuk menegaskan sikap yang tetap dipegang sampai akhir. Lengkapi kalimat berikut.",
+        "sentence": "彼は（ ___ ）自分の意見を変えなかった。",
+        "answer": "あくまでも",
+        "options": [
+          "あくまでも",
+          "あら",
+          "あちこち",
+          "あっという間に"
+        ],
+        "explanation": "あくまでも menegaskan bahwa sikapnya tetap bertahan sampai akhir: dia tidak mengubah pendapatnya."
+      },
+      {
+        "id": "b91-g6",
+        "type": "grammar",
+        "question": "あっという間に dipakai untuk menggambarkan perubahan yang terjadi sangat cepat. Lengkapi kalimat berikut.",
+        "sentence": "子どもたちはケーキを（ ___ ）食べてしまった。",
+        "answer": "あっという間に",
+        "options": [
+          "あっという間に",
+          "あちこち",
+          "あくまでも",
+          "あら"
+        ],
+        "explanation": "あっという間に食べてしまった berarti kue itu habis dimakan dalam sekejap."
       }
     ]
   }

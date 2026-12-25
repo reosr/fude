@@ -305,9 +305,10 @@ export async function POST(request: Request) {
     const serviceClient = createServiceClient();
 
     // Check administrator status using the verified Supabase session.
-    // The admin table is queried only from this server-side route.
+    // Query with the user's own session (RLS only lets a user read their own
+    // admin row); service_role has no SELECT grant on fude_analytics_admins.
     if (userId) {
-      const { data: adminRecord, error: adminError } = await serviceClient
+      const { data: adminRecord, error: adminError } = await userClient
         .from("fude_analytics_admins")
         .select("user_id")
         .eq("user_id", userId)

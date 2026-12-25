@@ -100,6 +100,148 @@ export async function grantReward(
   };
 }
 
+/**
+ * Grant XP Hadiah (gacha XP) lewat ledger klaim yang sama. Dipakai untuk
+ * XP Scroll dari drop Oni; id klaim idempoten sehingga aman diulang.
+ */
+export async function grantGachaXp(
+  userId: string,
+  rewardId: string,
+  amount: number
+): Promise<{ granted: boolean; economy: EconomyState }> {
+  const service = createEconomyServiceClient();
+  const { data, error } = await service.rpc("fude_gacha_xp_grant", {
+    p_user_id: userId,
+    p_reward_id: rewardId,
+    p_amount: amount,
+  });
+
+  if (error) {
+    const code = (error as { code?: string }).code ?? "";
+    const message = error.message ?? "";
+    // RPC fude_gacha_xp_grant belum diterapkan di database: pakai jalur
+    // cadangan yang memakai tabel yang sudah ada (service_role punya izinnya).
+    if (
+      code === "PGRST202" ||
+      code === "42883" ||
+      /fude_gacha_xp_grant|schema cache/i.test(message)
+    ) {
+      return grantGachaXpFallback(userId, rewardId, amount);
+    }
+    throw new Error(message || "GACHA_XP_GRANT_FAILED");
+  }
+
+  if (!data || typeof data !== "object") {
+    throw new Error("GACHA_XP_GRANT_FAILED");
+  }
+
+  const result = data as Record<string, unknown>;
+  return {
+    granted: result.granted === true,
+    economy: result as unknown as EconomyState,
+  };
+}
+
+/**
+ * Cadangan grantGachaXp tanpa RPC: catat klaim idempoten (xp/tokens 0) lewat
+ * fude_economy_grant, lalu tambah gacha_xp langsung. Kalau update gagal, klaim
+ * dihapus lagi supaya id hadiah bisa dicoba ulang.
+ */
+async function grantGachaXpFallback(
+  userId: string,
+  rewardId: string,
+  amount: number
+): Promise<{ granted: boolean; economy: EconomyState }> {
+  if (!Number.isInteger(amount) || amount <= 0 || amount > 10000) {
+    throw new Error("INVALID_REWARD_AMOUNT");
+  }
+
+  const claim = await grantReward(userId, rewardId, 0, 0);
+  if (!claim.granted) {
+    return { granted: false, economy: claim.economy };
+  }
+
+  const service = createEconomyServiceClient();
+  try {
+    const { data: row, error: readError } = await service
+      .from("fude_economy")
+      .select("gacha_xp")
+      .eq("user_id", userId)
+      .maybeSingle();
+    if (readError) throw new Error(readError.message || "GACHA_XP_READ_FAILED");
+
+    const current = Number(
+      (row as { gacha_xp?: number | string } | null)?.gacha_xp ?? 0
+    );
+    const { error: updateError } = await service
+      .from("fude_economy")
+      .update({
+        gacha_xp: (Number.isFinite(current) ? current : 0) + amount,
+        updated_at: new Date().toISOString(),
+      })
+      .eq("user_id", userId);
+    if (updateError) throw new Error(updateError.message || "GACHA_XP_UPDATE_FAILED");
+  } catch (error) {
+    // Gulung balik klaim supaya reward_id ini tidak dianggap sudah terpakai.
+    const { error: rollbackError } = await service
+      .from("fude_reward_claims")
+      .delete()
+      .eq("user_id", userId)
+      .eq("reward_id", rewardId);
+    if (rollbackError) {
+      console.error("Gagal menggulung balik klaim XP Hadiah:", rollbackError);
+    }
+    throw error;
+  }
+
+  const economy = await getEconomyState(userId);
+  return { granted: true, economy };
+}
+
+export async function hasVerifiedChapterCompletion(
+  userId: string,
+  chapterBab: number
+): Promise<boolean> {
+  const service = createEconomyServiceClient();
+  const { data, error } = await service
+    .from("fude_verified_completions")
+    .select("item_id")
+    .eq("user_id", userId)
+    .eq("kind", "chapter")
+    .eq("item_id", String(chapterBab))
+    .maybeSingle();
+
+  if (error) {
+    throw new Error(error.message || "COMPLETION_CHECK_FAILED");
+  }
+
+  return Boolean(data);
+}
+
+/**
+ * Progres bab resmi versi server (1..51). Mengembalikan null bila baris
+ * progres belum ada. Nilai ini sudah dihitung trigger dari riwayat
+ * penyelesaian bab yang terverifikasi.
+ */
+export async function getServerLearningBab(userId: string): Promise<number | null> {
+  const service = createEconomyServiceClient();
+  const { data, error } = await service
+    .from("fude_learning_progress")
+    .select("current_bab")
+    .eq("user_id", userId)
+    .maybeSingle();
+
+  if (error) {
+    throw new Error(error.message || "PROGRESS_READ_FAILED");
+  }
+
+  if (!data) return null;
+
+  const bab = Number((data as { current_bab?: number | string }).current_bab);
+  if (!Number.isFinite(bab)) return null;
+  return Math.max(1, Math.trunc(bab));
+}
+
 export async function recordCompletion(
   userId: string,
   kind: "chapter" | "irodori" | "story" | "practical" | "vocab",

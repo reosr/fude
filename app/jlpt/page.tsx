@@ -187,26 +187,26 @@ export default function JLPTPage() {
                   aria-hidden="true"
                   className="absolute inset-0 h-full w-full object-cover opacity-60 transition-all duration-500 group-hover:scale-105 group-hover:opacity-75"
                 />
-                <div className="absolute inset-0 bg-gradient-to-r from-[rgb(var(--fp-bg)/0.92)] via-[rgb(var(--fp-bg)/0.55)] to-[rgb(var(--fp-bg)/0.12)]" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[rgb(var(--fp-bg))] via-[rgb(var(--fp-bg)/0.72)] to-[rgb(var(--fp-bg)/0.28)]" />
+                <div className="jlpt-level-card__wash jlpt-level-card__wash--h absolute inset-0 bg-gradient-to-r from-[rgb(var(--fp-bg)/0.92)] via-[rgb(var(--fp-bg)/0.55)] to-[rgb(var(--fp-bg)/0.12)]" />
+                <div className="jlpt-level-card__wash jlpt-level-card__wash--v absolute inset-0 bg-gradient-to-t from-[rgb(var(--fp-bg))] via-[rgb(var(--fp-bg)/0.72)] to-[rgb(var(--fp-bg)/0.28)]" />
 
                 <div className="relative z-10 flex items-start justify-between gap-3">
                   <div>
-                    <p className="text-4xl font-black tracking-tight text-white drop-shadow-md transition-colors group-hover:text-[rgb(var(--fp-gold-bright))]">
+                    <p className="jlpt-level-card__level text-4xl font-black tracking-tight text-white drop-shadow-md transition-colors group-hover:text-[rgb(var(--fp-gold-bright))]">
                       {summary.level}
                     </p>
-                    <p className="mt-2 max-w-[240px] text-xs leading-relaxed text-white/85">
+                    <p className="jlpt-level-card__subtitle mt-2 max-w-[240px] text-xs leading-relaxed text-white/85">
                       {details.subtitle}
                     </p>
                   </div>
-                  <span className="rounded-full border border-white/20 bg-black/30 px-2.5 py-1 text-[9px] font-bold tracking-wider text-white/85 backdrop-blur-sm">
+                  <span className="jlpt-level-card__pill rounded-full border border-white/20 bg-black/30 px-2.5 py-1 text-[9px] font-bold tracking-wider text-white/85 backdrop-blur-sm">
                     JLPT
                   </span>
                 </div>
 
                 <div className="relative z-10 mt-6">
                   <div className="mb-2 flex items-center justify-between gap-2 text-xs">
-                    <span className="font-semibold text-white/85">
+                    <span className="jlpt-level-card__meta font-semibold text-white/85">
                       {summary.totalSets > 0
                         ? `${summary.completedSets}/${summary.totalSets} set selesai`
                         : "Belum ada set latihan"}

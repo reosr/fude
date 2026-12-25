@@ -68,6 +68,19 @@ const nextConfig: NextConfig = {
     "/api/belajar/bab-index": [
       "./data/bab-index.json",
     ],
+    "/api/kanji": [
+      "./app/latihan-kuas/kanji-strokes.json",
+      "./app/latihan-kuas/kanji-medians.json",
+      "./app/latihan-kuas/kanji-vocab.json",
+      "./data/kanji-meanings.json",
+      "./data/bab-chunk-*.json",
+      "./data/n3-bunpou.json",
+      "./data/kosakata.json",
+      "./data/irodori-vocab.json",
+      "./data/practical-vocab.json",
+      "./data/kamus-kerja.json",
+      "./data/japanese-reading-index.json",
+    ],
     "/api/quiz/jlpt": [
       "./data/jlpt-sets/*.json",
     ],

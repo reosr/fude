@@ -239,7 +239,7 @@
             "id": "Saya berjalan kaki selama tiga puluh menit setiap pagi."
           },
           {
-            "kanji": "きのう <ruby>三時間<rt>さんじかん</rt></ruby> <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みました。",
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby> <ruby>三時間<rt>さんじかん</rt></ruby> <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みました。",
             "id": "Kemarin saya membaca buku selama tiga jam."
           },
           {
@@ -1032,7 +1032,7 @@
             "id": "Hotel ini tidak sepraktis hotel itu."
           },
           {
-            "kanji": "きょうは <ruby>昨日<rt>きのう</rt></ruby>ほど <ruby>寒<rt>さむ</rt></ruby>くないです。",
+            "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>昨日<rt>きのう</rt></ruby>ほど <ruby>寒<rt>さむ</rt></ruby>くないです。",
             "id": "Hari ini tidak sedingin kemarin."
           },
           {
@@ -1158,7 +1158,7 @@
             "id": "Di antara olahraga, sepak bola paling menarik."
           },
           {
-            "kanji": "クラスで だれが いちばん <ruby>背<rt>せ</rt></ruby>が <ruby>高<rt>たか</rt></ruby>いですか。",
+            "kanji": "クラスで <ruby>誰<rt>だれ</rt></ruby>が いちばん <ruby>背<rt>せ</rt></ruby>が <ruby>高<rt>たか</rt></ruby>いですか。",
             "id": "Siapa yang paling tinggi di kelas?"
           },
           {
@@ -1170,11 +1170,11 @@
             "id": "Dalam setahun, kapan yang paling panas? — Bulan Agustus paling panas."
           },
           {
-            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>で だれが いちばん <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きますか。— <ruby>母<rt>はは</rt></ruby>が いちばん <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きます。",
+            "kanji": "<ruby>家族<rt>かぞく</rt></ruby>で <ruby>誰<rt>だれ</rt></ruby>が いちばん <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きますか。— <ruby>母<rt>はは</rt></ruby>が いちばん <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きます。",
             "id": "Di keluarga, siapa yang bangun paling awal? — Ibu bangun paling awal."
           },
           {
-            "kanji": "<ruby>日本料理<rt>にほんりょうり</rt></ruby>で <ruby>何<rt>なに</rt></ruby>が いちばん <ruby>好<rt>す</rt></ruby>きですか。— すしが いちばん <ruby>好<rt>す</rt></ruby>きです。",
+            "kanji": "<ruby>日本料理<rt>にほんりょうり</rt></ruby>で <ruby>何<rt>なに</rt></ruby>が いちばん <ruby>好<rt>す</rt></ruby>きですか。— <ruby>寿司<rt>すし</rt></ruby>が いちばん <ruby>好<rt>す</rt></ruby>きです。",
             "id": "Di antara masakan Jepang, apa yang paling kamu sukai? — Saya paling suka sushi."
           }
         ],
@@ -1803,7 +1803,7 @@
             "id": "Saya pergi ke supermarket untuk membeli susu."
           },
           {
-            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>が うちへ <ruby>遊<rt>あそ</rt></ruby>びに <ruby>来<rt>き</rt></ruby>ます。",
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>が <ruby>家<rt>うち</rt></ruby>へ <ruby>遊<rt>あそ</rt></ruby>びに <ruby>来<rt>き</rt></ruby>ます。",
             "id": "Teman datang ke rumah untuk bermain."
           },
           {
@@ -1873,11 +1873,11 @@
             "id": "Mau pergi bermain ke suatu tempat saat akhir pekan?"
           },
           {
-            "kanji": "だれか <ruby>来<rt>き</rt></ruby>ましたか。",
+            "kanji": "<ruby>誰<rt>だれ</rt></ruby>か <ruby>来<rt>き</rt></ruby>ましたか。",
             "id": "Apakah ada orang yang datang?"
           },
           {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>で だれかに <ruby>会<rt>あ</rt></ruby>いました。",
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>で <ruby>誰<rt>だれ</rt></ruby>かに <ruby>会<rt>あ</rt></ruby>いました。",
             "id": "Saya bertemu seseorang di stasiun."
           },
           {
@@ -1889,7 +1889,7 @@
             "id": "Saya ingin makan siang di suatu tempat."
           },
           {
-            "kanji": "だれかに <ruby>電話<rt>でんわ</rt></ruby>を かけます。",
+            "kanji": "<ruby>誰<rt>だれ</rt></ruby>かに <ruby>電話<rt>でんわ</rt></ruby>を かけます。",
             "id": "Saya akan menelepon seseorang."
           },
           {
@@ -3950,7 +3950,7 @@
             "id": "Saya tidak masuk sekolah karena terkena flu."
           },
           {
-            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>に <ruby>会<rt>あ</rt></ruby>えて、うれしかったです。",
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>に <ruby>会<rt>あ</rt></ruby>えて、<ruby>嬉<rt>うれ</rt></ruby>しかったです。",
             "id": "Saya senang bisa bertemu teman."
           },
           {
@@ -3958,7 +3958,7 @@
             "id": "Karena hujan turun, jalan menjadi basah."
           },
           {
-            "kanji": "プレゼントを もらって、うれしかったです。",
+            "kanji": "プレゼントを もらって、<ruby>嬉<rt>うれ</rt></ruby>しかったです。",
             "id": "Saya senang setelah menerima hadiah itu."
           },
           {
@@ -5818,7 +5818,7 @@
             "id": "Kemarin saya mengerjakan PR. (する→した, kelompok III)"
           },
           {
-            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>が うちへ <ruby>来<rt>き</rt></ruby>た。",
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>が <ruby>家<rt>うち</rt></ruby>へ <ruby>来<rt>き</rt></ruby>た。",
             "id": "Teman datang ke rumah. (来る→来た, kelompok III)"
           }
         ],
@@ -5877,7 +5877,7 @@
             "id": "Saya pernah pergi ke Jepang."
           },
           {
-            "kanji": "わたしは <ruby>馬<rt>うま</rt></ruby>に <ruby>乗<rt>の</rt></ruby>ったことが ありません。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>馬<rt>うま</rt></ruby>に <ruby>乗<rt>の</rt></ruby>ったことが ありません。",
             "id": "Saya belum pernah menunggang kuda."
           },
           {
@@ -6615,11 +6615,11 @@
         "explanation": "Kata benda memakai pola akhir yang sama dengan [KS-na]. Pada kalimat biasa, positif nonlampau menggunakan だ; negatif menggunakan じゃない; lampau positif だった; dan lampau negatif じゃなかった. Dalam gaya sopan, bentuk-bentuk itu berpadanan dengan です／じゃありません／でした／じゃありませんでした. Jangan menambahkan だ setelah kata kerja atau [KS-i].",
         "examples": [
           {
-            "kanji": "わたしは <ruby>学生<rt>がくせい</rt></ruby>だ。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>学生<rt>がくせい</rt></ruby>だ。",
             "id": "Saya pelajar. (nonlampau positif)"
           },
           {
-            "kanji": "わたしは <ruby>先生<rt>せんせい</rt></ruby>じゃない。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>じゃない。",
             "id": "Saya bukan guru. (nonlampau negatif)"
           },
           {
@@ -6705,7 +6705,7 @@
             "id": "A: Film ini menarik? B: Ya, menarik."
           },
           {
-            "kanji": "A：きのう、どこへ <ruby>行<rt>い</rt></ruby>った？<br>B：<ruby>友達<rt>ともだち</rt></ruby>と デパートへ <ruby>行<rt>い</rt></ruby>った。",
+            "kanji": "A：<ruby>昨日<rt>きのう</rt></ruby>、どこへ <ruby>行<rt>い</rt></ruby>った？<br>B：<ruby>友達<rt>ともだち</rt></ruby>と デパートへ <ruby>行<rt>い</rt></ruby>った。",
             "id": "A: Kemarin pergi ke mana? B: Pergi ke department store bersama teman."
           }
         ],

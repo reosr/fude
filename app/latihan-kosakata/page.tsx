@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import Link from "next/link";
 import BackButton from "@/components/BackButton";
-import { getProgress, getN3Progress } from "@/lib/progress";
+import { getProgress, getN3Progress, isN3Unlocked } from "@/lib/progress";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
 import { awardXpOnce, VOCAB_PRACTICE_XP, XP_REWARDS_KEY, XP_UPDATED_EVENT } from "@/lib/gamification";
 import { applyServerEconomy, isServerEconomyActive } from "@/lib/server-economy";
@@ -97,7 +97,7 @@ async function fetchVocabRound(): Promise<{
     body: JSON.stringify({
       action: "start",
       progress: getProgress(),
-      n3Progress: getN3Progress(),
+      n3Progress: isN3Unlocked() ? getN3Progress() : 0,
     }),
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);

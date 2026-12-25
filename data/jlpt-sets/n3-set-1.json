@@ -1068,6 +1068,7 @@
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q01.mp3",
         "dialogue": [
           {
             "speaker": "女",
@@ -1116,6 +1117,7 @@
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q02.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1160,6 +1162,7 @@
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q03.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1204,6 +1207,7 @@
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q04.mp3",
         "dialogue": [
           {
             "speaker": "女",
@@ -1248,6 +1252,7 @@
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q05.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1300,6 +1305,7 @@
         "itemType": "task-based",
         "listeningPart": 1,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q06.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1348,6 +1354,7 @@
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q07.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1388,6 +1395,7 @@
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q08.mp3",
         "dialogue": [
           {
             "speaker": "女",
@@ -1420,6 +1428,7 @@
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q09.mp3",
         "dialogue": [
           {
             "speaker": "女",
@@ -1468,6 +1477,7 @@
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q10.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1500,6 +1510,7 @@
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q11.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1528,6 +1539,7 @@
         "itemType": "point",
         "listeningPart": 2,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q12.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1568,6 +1580,7 @@
         "itemType": "summary",
         "listeningPart": 3,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q13.mp3",
         "dialogue": [
           {
             "speaker": "女",
@@ -1588,6 +1601,7 @@
         "itemType": "summary",
         "listeningPart": 3,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q14.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1608,6 +1622,7 @@
         "itemType": "summary",
         "listeningPart": 3,
         "responseMode": "printed-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q15.mp3",
         "dialogue": [
           {
             "speaker": "男",
@@ -1711,6 +1726,7 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q20.mp3",
         "spokenQuestion": "あれ、部長、もうお帰りになったんじゃなかったの？",
         "spokenOptions": [
           "ええ、まだ帰っていらっしゃいません。",
@@ -1730,6 +1746,7 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q21.mp3",
         "spokenQuestion": "この仕事、君に頼むんじゃなかったよ。",
         "spokenOptions": [
           "ご期待に添えず、申し訳ありません。",
@@ -1749,6 +1766,7 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q22.mp3",
         "spokenQuestion": "せっかく来てもらったのに、何のおかまいもしませんで。",
         "spokenOptions": [
           "いいえ、かまいませんよ、どうぞ。",
@@ -1768,6 +1786,7 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q23.mp3",
         "spokenQuestion": "山田さん、今日はどうも仕事どころじゃなさそうだね。",
         "spokenOptions": [
           "ええ、仕事がはかどっていますね。",
@@ -1787,6 +1806,7 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q24.mp3",
         "spokenQuestion": "こんなに降るなら、傘、持ってくるんだった。",
         "spokenOptions": [
           "持ってきておいて、よかったですね。",
@@ -1806,6 +1826,7 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q25.mp3",
         "spokenQuestion": "悪いけど、コピー、ついでにこれもお願いできる？",
         "spokenOptions": [
           "いいですよ。何部ずつ要りますか。",
@@ -1825,6 +1846,7 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q26.mp3",
         "spokenQuestion": "試験、受けるだけ受けてみたら？",
         "spokenOptions": [
           "いや、受けたかいがあったよ。",
@@ -1844,6 +1866,7 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q27.mp3",
         "spokenQuestion": "連絡してくれれば、迎えに行ったのに。",
         "spokenOptions": [
           "うん、迎えに来てくれて助かった。",
@@ -1863,6 +1886,7 @@
         "itemType": "quick-response",
         "listeningPart": 5,
         "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set1-q28.mp3",
         "spokenQuestion": "彼がそんなことを言うはずがないと思うけど。",
         "spokenOptions": [
           "でも、この耳で確かに聞いたんだ。",

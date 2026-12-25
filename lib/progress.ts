@@ -31,6 +31,14 @@ export function setProgress(bab: number): void {
   }
 }
 
+export const MINNA_LAST_BAB = 50;
+
+// N3 baru terbuka setelah seluruh bab Minna no Nihongo (1–50) selesai.
+// Menyelesaikan bab 50 menaikkan progres ke 51.
+export function isN3Unlocked(): boolean {
+  return getProgress() > MINNA_LAST_BAB;
+}
+
 const N3_PROGRESS_KEY = "fude_progress_n3";
 
 export function getN3Progress(): number {

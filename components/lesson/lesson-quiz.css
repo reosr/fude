@@ -1,0 +1,594 @@
+/* Modal kuis bab — "lembar latihan" editorial-garing, satu bahasa dengan sesi materi (.ls).
+   Tanpa kartu kaca, tanpa sudut bulat besar: kertas tema, tinta, garis tipis, aksen emas. */
+
+.ls-quiz-overlay {
+  --lq-ink: var(--fude-text, #eae6dd);
+  --lq-mut: var(--fude-text-muted, #a3a099);
+  --lq-line: var(--fude-border, #33312e);
+  --lq-surface: var(--fude-surface, #1b1917);
+  --lq-gold: var(--fude-secondary, #d6ad4f);
+  --lq-red: var(--fude-primary, #e0605f);
+  --lq-green: #86c99a;
+  /* Tinggi kartu berubah saat umpan balik muncul; karena itu kartu dikunci
+     di posisi atas (bukan tengah vertikal) supaya tidak melompat saat menjawab. */
+  --lq-pad: 20px;
+  --lq-top: clamp(20px, 7vh, 76px);
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: var(--lq-top) var(--lq-pad) var(--lq-pad);
+  overflow-y: auto;
+  background: rgba(10, 9, 8, 0.8);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  color: var(--lq-ink);
+  font: 400 1rem/1.7 "Literata", Georgia, serif;
+}
+html[data-fude-theme="akari"] .ls-quiz-overlay {
+  --lq-green: #256b4c;
+  background: rgba(52, 44, 43, 0.42);
+}
+.ls-quiz-overlay *,
+.ls-quiz-overlay *::before,
+.ls-quiz-overlay *::after { box-sizing: border-box; }
+.ls-quiz-overlay :focus-visible { outline: 2px solid var(--lq-gold); outline-offset: 2px; }
+.ls-quiz-modal { width: 100%; max-width: 40rem; }
+
+/* ---------- lembar ---------- */
+.lq-card {
+  position: relative;
+  width: 100%;
+  max-height: calc(100vh - var(--lq-top, 20px) - var(--lq-pad, 20px));
+  max-height: calc(100dvh - var(--lq-top, 20px) - var(--lq-pad, 20px));
+  overflow-y: auto;
+  padding: 24px 30px 24px;
+  border: 1px solid var(--lq-line);
+  border-radius: 3px;
+  background: var(--lq-surface);
+  color: var(--lq-ink);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--lq-surface) 100%, transparent) inset,
+    0 30px 70px -36px rgba(0, 0, 0, 0.72);
+  animation: lq-in 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes lq-in {
+  from { opacity: 0; transform: translateY(12px); }
+}
+@keyframes lq-rise {
+  from { opacity: 0; transform: translateY(7px); }
+}
+@keyframes lq-stamp-in {
+  0% { opacity: 0; transform: scale(1.7) rotate(-16deg); }
+  60% { opacity: 0.95; transform: scale(0.92) rotate(-8deg); }
+  100% { opacity: 0.9; transform: scale(1) rotate(-8deg); }
+}
+@keyframes lq-draw { to { stroke-dashoffset: 0; } }
+
+.lq-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--lq-mut);
+  cursor: pointer;
+  transition: color 0.18s, border-color 0.18s, background-color 0.18s;
+  -webkit-tap-highlight-color: transparent;
+}
+.lq-close:hover {
+  color: var(--lq-ink);
+  border-color: var(--lq-line);
+  background: color-mix(in srgb, var(--lq-ink) 5%, transparent);
+}
+
+/* ---------- kepala: nomor besar bergaris emas (seperti nomor bab di materi) ---------- */
+.lq-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-right: 38px;
+}
+.lq-head__lead {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.lq-no {
+  flex: none;
+  margin: -0.18em 0 -0.12em -0.04em;
+  font: 700 3.6rem/1 "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  letter-spacing: -0.02em;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--lq-gold);
+  opacity: 0.62;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.lq-kicker {
+  margin: 0;
+  font: 700 10px/1.3 "Literata", system-ui, sans-serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--lq-gold);
+}
+.lq-count {
+  margin: 4px 0 0;
+  font: 700 1.22rem/1.35 "Shippori Mincho", "Yu Mincho", serif;
+  color: var(--lq-ink);
+}
+.lq-count span {
+  font-weight: 600;
+  font-size: 0.82em;
+  color: var(--lq-mut);
+}
+.lq-score {
+  flex: none;
+  margin: 0;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  font: 700 10px/1.3 "Literata", system-ui, sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--lq-mut);
+  white-space: nowrap;
+}
+.lq-score b {
+  font: 700 1.35rem/1 "Shippori Mincho", "Yu Mincho", serif;
+  letter-spacing: 0;
+  color: var(--lq-gold);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* Stepper bernomor: garis atas tiap nomor = status (selesai / aktif / belum). */
+.lq-steps {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  gap: 6px;
+}
+.lq-steps li {
+  flex: 1 1 0;
+  min-width: 0;
+  padding-top: 6px;
+  border-top: 2px solid color-mix(in srgb, var(--lq-ink) 11%, transparent);
+  color: color-mix(in srgb, var(--lq-mut) 70%, transparent);
+  font: 700 10px/1.2 "Literata", system-ui, sans-serif;
+  letter-spacing: 0.12em;
+  font-variant-numeric: tabular-nums;
+  transition: color 0.25s, border-color 0.25s;
+}
+.lq-steps li.is-done {
+  border-top-color: color-mix(in srgb, var(--lq-gold) 60%, transparent);
+  color: var(--lq-gold);
+}
+.lq-steps li.is-active {
+  border-top-color: var(--lq-gold);
+  color: var(--lq-ink);
+}
+
+/* ---------- soal ---------- */
+.lq-prompt {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.lq-prompt__ask {
+  display: block;
+  font: 400 0.88rem/1.65 "Literata", Georgia, serif;
+  color: var(--lq-mut);
+}
+.lq-sentence {
+  border-left: 2px solid var(--lq-gold);
+  padding: 3px 0 3px 16px;
+}
+.lq-sentence__jp {
+  display: block;
+  font-family: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(1.35rem, 1.12rem + 1vw, 1.68rem);
+  font-weight: 600;
+  line-height: 1.95;
+  color: var(--lq-ink);
+  word-break: break-word;
+  word-break: auto-phrase;
+  overflow-wrap: anywhere;
+}
+.lq-sentence__jp rt,
+.lq-answer__jp rt,
+.lq-option__jp rt {
+  font-size: 0.55em;
+  font-weight: 500;
+  color: color-mix(in srgb, var(--lq-gold) 78%, var(--lq-ink));
+}
+
+/* Opsi = baris datar bergaris bawah (seperti opsi di sesi materi), dengan kunci A–D. */
+.lq-options {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--lq-line);
+}
+.lq-option {
+  min-height: 54px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 6px;
+  border: 0;
+  border-bottom: 1px solid var(--lq-line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--lq-ink);
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s, opacity 0.15s, border-color 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+/* Hover hanya mengubah warna latar & kunci — tanpa geser posisi teks. */
+.lq-option:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--lq-ink) 5%, transparent);
+}
+.lq-option:hover:not(:disabled) .lq-option__key { color: var(--lq-ink); }
+.lq-option:disabled { cursor: default; }
+.lq-option__key {
+  flex: none;
+  width: 22px;
+  font: 700 0.8rem/1.4 "Shippori Mincho", "Yu Mincho", serif;
+  letter-spacing: 0.06em;
+  color: var(--lq-mut);
+  transition: color 0.15s;
+}
+.lq-option__text { flex: 1 1 auto; min-width: 0; }
+.lq-option__jp {
+  display: block;
+  font-family: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(1.05rem, 1rem + 0.35vw, 1.22rem);
+  font-weight: 600;
+  line-height: 1.75;
+  color: inherit;
+}
+/* Ruang tanda jawaban selalu dicadangkan supaya teks opsi tidak bergeser saat dijawab. */
+.lq-option__mark {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  display: inline-grid;
+  place-items: center;
+  color: inherit;
+}
+.lq-option.is-picked {
+  background: color-mix(in srgb, var(--lq-gold) 8%, transparent);
+  border-bottom-color: var(--lq-gold);
+}
+.lq-option.is-picked .lq-option__key { color: var(--lq-gold); }
+.lq-option.is-correct {
+  color: color-mix(in srgb, var(--lq-green) 70%, var(--lq-ink));
+  background: color-mix(in srgb, var(--lq-green) 8%, transparent);
+  border-bottom-color: var(--lq-green);
+}
+.lq-option.is-correct .lq-option__key { color: var(--lq-green); }
+.lq-option.is-wrong {
+  color: color-mix(in srgb, var(--lq-red) 75%, var(--lq-ink));
+  background: color-mix(in srgb, var(--lq-red) 7%, transparent);
+  border-bottom-color: var(--lq-red);
+}
+.lq-option.is-wrong .lq-option__key { color: var(--lq-red); }
+.lq-option.is-dim { opacity: 0.4; }
+
+/* Stempel 正 untuk jawaban tepat — sama seperti stempel di sesi materi. */
+.lq-stamp {
+  width: 26px;
+  height: 26px;
+  border: 1.5px solid var(--lq-green);
+  border-radius: 3px;
+  color: var(--lq-green);
+  font: 700 15px/1 "Shippori Mincho", "Yu Mincho", serif;
+  transform: rotate(-8deg);
+  opacity: 0.9;
+  animation: lq-stamp-in 0.42s cubic-bezier(0.2, 1.5, 0.4, 1) both;
+}
+
+.lq-check {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.84rem;
+  font-style: italic;
+  color: var(--lq-mut);
+}
+.lq-check--bad {
+  font-style: normal;
+  color: color-mix(in srgb, var(--lq-red) 75%, var(--lq-ink));
+}
+
+/* ---------- umpan balik (terbuka, tanpa kotak) ---------- */
+.lq-feedback {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--lq-line);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: lq-rise 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.lq-verdict {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 3px 0 3px 14px;
+  border-left: 2px solid transparent;
+}
+.lq-verdict--ok { border-left-color: var(--lq-green); }
+.lq-verdict--bad { border-left-color: var(--lq-red); }
+.lq-verdict__title {
+  margin: 0;
+  font: 700 1.18rem/1.4 "Shippori Mincho", "Yu Mincho", serif;
+}
+.lq-verdict--ok .lq-verdict__title { color: color-mix(in srgb, var(--lq-green) 68%, var(--lq-ink)); }
+.lq-verdict--bad .lq-verdict__title { color: color-mix(in srgb, var(--lq-red) 75%, var(--lq-ink)); }
+.lq-verdict__sub {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--lq-mut);
+}
+.lq-answer {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 2px;
+}
+.lq-answer__label {
+  margin: 0;
+  font: 700 9.5px/1.3 "Literata", system-ui, sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--lq-mut);
+}
+.lq-answer__jp {
+  display: block;
+  font-family: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.8;
+  color: var(--lq-ink);
+}
+.lq-note {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.lq-note__label {
+  margin: 0;
+  font: 700 9.5px/1.3 "Literata", system-ui, sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--lq-gold);
+}
+.lq-note__text {
+  display: block;
+  font: 400 0.92rem/1.75 "Literata", Georgia, serif;
+  color: color-mix(in srgb, var(--lq-ink) 74%, var(--lq-mut));
+}
+.lq-note__text rt,
+.lq-prompt__ask rt {
+  font-size: 0.62em;
+  color: color-mix(in srgb, var(--lq-gold) 78%, var(--lq-ink));
+}
+
+/* ---------- tombol (sama dengan .ls-btn) ---------- */
+.lq-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.lq-btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 20px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--lq-ink);
+  font: 700 0.94rem/1.2 "Literata", Georgia, serif;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.15s, filter 0.15s, background-color 0.15s, border-color 0.15s, color 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.lq-btn:active:not(:disabled) { transform: scale(0.97); }
+.lq-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.lq-btn--primary {
+  background: var(--lq-gold);
+  border-color: var(--lq-gold);
+  color: #1a1612;
+}
+html[data-fude-theme="akari"] .lq-btn--primary { color: #fff8ef; }
+.lq-btn--primary:hover:not(:disabled) { filter: brightness(1.07); }
+.lq-btn--ghost {
+  border-color: var(--lq-line);
+  color: var(--lq-mut);
+}
+.lq-btn--ghost:hover:not(:disabled) { border-color: var(--lq-gold); color: var(--lq-ink); }
+.lq-btn--wide { width: 100%; }
+
+/* ---------- layar hasil ala lembar nilai ---------- */
+.lq-card--result {
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 30px 28px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+.lq-result__stamp {
+  position: absolute;
+  top: 58px;
+  right: 28px;
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 2px solid var(--lq-green);
+  border-radius: 4px;
+  color: var(--lq-green);
+  font: 700 23px/1 "Shippori Mincho", "Yu Mincho", serif;
+  transform: rotate(-8deg);
+  opacity: 0.85;
+  animation: lq-stamp-in 0.5s 0.22s cubic-bezier(0.2, 1.5, 0.4, 1) both;
+  pointer-events: none;
+}
+.lq-result__title {
+  margin: 4px 0 0;
+  font: 700 clamp(1.35rem, 1.15rem + 0.8vw, 1.65rem) / 1.4 "Shippori Mincho", "Yu Mincho", serif;
+  color: var(--lq-ink);
+}
+.lq-brush {
+  display: block;
+  width: 8.5rem;
+  height: 0.6rem;
+  margin: 0.4rem auto 0;
+}
+.lq-brush path {
+  stroke: var(--lq-red);
+  fill: none;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 160;
+  stroke-dashoffset: 160;
+  animation: lq-draw 1s 0.25s ease-out forwards;
+}
+.lq-result__score {
+  margin: 6px 0 2px;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  color: var(--lq-gold);
+  font-weight: 700;
+  line-height: 1;
+}
+.lq-result__score span {
+  font: 700 4rem/1 "Shippori Mincho", "Yu Mincho", serif;
+  letter-spacing: -0.02em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.lq-result__score small {
+  font: 600 0.95rem/1 "Literata", Georgia, serif;
+  color: var(--lq-mut);
+}
+.lq-meter {
+  display: flex;
+  gap: 5px;
+  width: 180px;
+  margin: 8px 0 4px;
+}
+.lq-meter span {
+  flex: 1 1 0;
+  height: 3px;
+  background: color-mix(in srgb, var(--lq-ink) 12%, transparent);
+}
+.lq-meter span.is-on { background: var(--lq-gold); }
+.lq-result__note {
+  margin: 4px 0 4px;
+  max-width: 28rem;
+  color: var(--lq-mut);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.lq-result__note--ok { color: color-mix(in srgb, var(--lq-green) 68%, var(--lq-ink)); }
+.lq-result__note--warn {
+  font-size: 0.86rem;
+  padding-top: 8px;
+  border-top: 1px solid var(--lq-line);
+  width: 100%;
+  max-width: 22rem;
+}
+.lq-card--result .lq-actions {
+  width: 100%;
+  max-width: 320px;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+/* ---------- memuat / galat / kosong ---------- */
+.lq-card--center {
+  max-width: 32rem;
+  margin: 0 auto;
+  min-height: 190px;
+  padding: 34px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+}
+.lq-loading {
+  margin: 0;
+  color: var(--lq-mut);
+  font-size: 0.92rem;
+  font-style: italic;
+}
+.lq-state {
+  margin: 0 0 6px;
+  color: var(--lq-ink);
+  font: 600 1.05rem/1.6 "Shippori Mincho", "Yu Mincho", serif;
+}
+.lq-state--bad { color: color-mix(in srgb, var(--lq-red) 75%, var(--lq-ink)); }
+
+/* ---------- layar kecil ---------- */
+@media (max-width: 600px) {
+  .ls-quiz-overlay {
+    --lq-pad: 10px;
+    --lq-top: max(10px, env(safe-area-inset-top, 0px));
+  }
+  .lq-card { padding: 18px 16px 16px; }
+  .lq-head { padding-right: 34px; gap: 10px; }
+  .lq-no { font-size: 3rem; }
+  .lq-count { font-size: 1.1rem; }
+  .lq-close { top: 8px; right: 8px; }
+  .lq-sentence { padding-left: 13px; }
+  .lq-sentence__jp { font-size: 1.24rem; line-height: 1.85; }
+  .lq-option { padding: 10px 4px; gap: 10px; }
+  .lq-option__key { width: 16px; }
+  .lq-card--result { padding: 26px 18px 20px; }
+  .lq-result__stamp { top: 52px; right: 18px; }
+  .lq-result__score span { font-size: 3.2rem; }
+  .lq-card--center { padding: 28px 18px; }
+  .lq-actions .lq-btn { flex: 1 1 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lq-card,
+  .lq-feedback,
+  .lq-stamp,
+  .lq-result__stamp { animation: none; }
+  .lq-brush path { animation: none; stroke-dashoffset: 0; }
+  .lq-steps li,
+  .lq-btn,
+  .lq-option,
+  .lq-close { transition: none; }
+  .lq-btn:active:not(:disabled) { transform: none; }
+}

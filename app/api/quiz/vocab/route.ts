@@ -16,6 +16,11 @@ import {
   type EconomyState,
 } from "@/lib/server/economy";
 import { VOCAB_PRACTICE_XP } from "@/lib/economy-rules";
+import {
+  isN3Locked,
+  resolveViewer,
+  type ViewerState,
+} from "@/lib/server/n3-access";
 
 type VocabEntry = {
   kanji?: string;
@@ -119,12 +124,22 @@ async function loadUnlockedVocab(
   return vocab;
 }
 
-async function findVocabByKey(key: string): Promise<FullVocab | null> {
+async function findVocabByKey(
+  key: string
+): Promise<{ vocab: FullVocab; isN3: boolean } | null> {
   const { babs, n3 } = await loadChunkBabs();
-  for (const bab of [...babs, ...n3]) {
-    for (const entry of bab.vocab ?? []) {
-      const full = toFullVocab(entry);
-      if (full && full.key === key) return full;
+  const banks: Array<{ entries: BabEntry[]; isN3: boolean }> = [
+    { entries: babs, isN3: false },
+    { entries: n3, isN3: true },
+  ];
+  for (const bank of banks) {
+    for (const bab of bank.entries) {
+      for (const entry of bab.vocab ?? []) {
+        const full = toFullVocab(entry);
+        if (full && full.key === key) {
+          return { vocab: full, isN3: bank.isN3 };
+        }
+      }
     }
   }
   return null;
@@ -160,15 +175,38 @@ export async function POST(request: Request) {
         return jsonError(400, "INVALID_ANSWER");
       }
 
-      const vocab = await findVocabByKey(body.key);
-      if (!vocab) return jsonError(404, "VOCAB_NOT_FOUND");
+      const found = await findVocabByKey(body.key);
+      if (!found) return jsonError(404, "VOCAB_NOT_FOUND");
+      const { vocab, isN3 } = found;
+
+      // Kosakata N3 hanya boleh dicek/diberi XP bila pengguna login sudah
+      // membuka N3 di server (admin selalu boleh). Tamu tetap lokal.
+      let viewer: ViewerState | null = null;
+      if (isN3) {
+        viewer = await resolveViewer();
+        if (viewer.kind === "unavailable") {
+          return jsonError(503, "N3_ACCESS_UNAVAILABLE");
+        }
+        if (isN3Locked(viewer)) {
+          return jsonError(403, "N3_LOCKED");
+        }
+      }
 
       const correct = body.choice.trim() === vocab.meaning.trim();
       let economy: EconomyState | null = null;
 
       if (correct) {
-        const userId = await getSessionUserId();
-        if (userId) {
+        const userId = viewer
+          ? viewer.kind === "admin" || viewer.kind === "user"
+            ? viewer.userId
+            : null
+          : await getSessionUserId();
+        const canGrantN3Xp =
+          !isN3 ||
+          viewer?.kind === "admin" ||
+          (viewer?.kind === "user" && viewer.currentBab >= 51);
+
+        if (userId && canGrantN3Xp) {
           await recordCompletion(userId, "vocab", vocab.key);
           const granted = await grantReward(
             userId,
@@ -191,8 +229,22 @@ export async function POST(request: Request) {
       );
     }
 
-    const progress = parseProgress(body?.progress);
-    const n3Progress = parseProgress(body?.n3Progress);
+    const clientProgress = parseProgress(body?.progress);
+    const clientN3Progress = parseProgress(body?.n3Progress);
+    let progress = clientProgress;
+    let n3Progress = clientN3Progress;
+
+    // Untuk akun login, progres Minna dibatasi progres resmi server dan
+    // progres N3 dinolkan sampai Minna selesai (current_bab >= 51).
+    // Tamu dan admin tetap memakai nilai klien (gating lokal / akses penuh).
+    const viewer = await resolveViewer();
+    if (viewer.kind === "user") {
+      progress = Math.min(clientProgress, Math.min(viewer.currentBab, 50));
+      if (viewer.currentBab < 51) n3Progress = 0;
+    } else if (viewer.kind === "unavailable") {
+      n3Progress = 0;
+    }
+
     const unlocked = await loadUnlockedVocab(progress, n3Progress);
 
     if (unlocked.length < 4) {

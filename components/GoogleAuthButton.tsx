@@ -337,11 +337,14 @@ type GoogleAuthButtonProps = {
   variant?: "card" | "inline" | "chip";
   /** Foto profil untuk avatar di widget akun (opsional). */
   avatarSrc?: string | null;
+  /** Teks tombol varian "inline" saat belum login (default: "Masuk ke Fude"). */
+  inlineLabel?: string;
 };
 
 export default function GoogleAuthButton({
   variant = "card",
   avatarSrc = null,
+  inlineLabel = "Masuk ke Fude",
 }: GoogleAuthButtonProps) {
   const supabase = useMemo(() => createClient(), []);
 
@@ -819,7 +822,7 @@ export default function GoogleAuthButton({
                 : "Menghubungkan..."
               : user
                 ? "Kelola Akun"
-                : "Masuk ke Fude"}
+                : inlineLabel}
           </button>
 
           {notice && (

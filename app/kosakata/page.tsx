@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import type { PointerEvent as ReactPointerEvent } from "react";
-import { getUnlockedVocab, getVocabSourceLabel, type VocabItem } from "../../lib/vocab";
+import { getUnlockedVocab, getVocabSourceLabel, resolveVocabTrack, type VocabItem } from "../../lib/vocab";
 import {
   memo,
   useCallback,
@@ -337,7 +337,7 @@ export default function Kosakata() {
         setCategoryFilter(practicalCategory.id);
         setSourceFilter("practical");
       } else {
-        setSourceFilter(getActiveVocabularyTrack());
+        setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
       }
       setTrackReady(true);
     });
@@ -433,7 +433,7 @@ export default function Kosakata() {
       ).get("category");
 
       if (!requestedCategory) {
-        setSourceFilter(getActiveVocabularyTrack());
+        setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
       }
       setReloadKey((value) => value + 1);
     };
@@ -794,6 +794,14 @@ export default function Kosakata() {
   const memorizedPct = sourceFilteredVocab.length > 0
     ? Math.round((memorizedCount / sourceFilteredVocab.length) * 100)
     : 0;
+  // Tab N3 hanya muncul setelah seluruh materi Minna selesai (atau untuk admin).
+  // Sebelum terbuka, n3Count dari server = 0.
+  const canUseN3 = isAdmin || n3Count > 0;
+  const trackTabs: { key: "minna" | "n3" | "irodori"; label: string; count: number }[] = [
+    { key: "minna", label: "Minna no Nihongo", count: minnaCount },
+    ...(canUseN3 ? [{ key: "n3" as const, label: "N3", count: n3Count }] : []),
+    { key: "irodori", label: selectedIrodoriLabel, count: irodoriCount },
+  ];
 
   return (
     <div className="fude-kosakata-page relative isolate max-w-full space-y-6 overflow-x-clip pb-10">
@@ -852,7 +860,7 @@ export default function Kosakata() {
                 type="button"
                 onClick={() => {
                   setCategoryFilter(null);
-                  setSourceFilter(getActiveVocabularyTrack());
+                  setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
                   window.history.replaceState(null, "", "/kosakata");
                 }}
                 className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-[rgb(var(--fp-gold)/0.35)] bg-[rgb(var(--fp-gold)/0.12)] px-3 py-1.5 text-xs font-semibold text-[rgb(var(--fp-gold-bright))] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[rgb(var(--fp-gold)/0.2)] hover:text-[rgb(var(--fp-gold-pale))]"
@@ -909,14 +917,11 @@ export default function Kosakata() {
           <SlidingTabs
             variant="solid"
             className="w-full max-w-xl"
-            options={[
-              { key: "minna", label: "Minna no Nihongo", count: minnaCount },
-              { key: "n3", label: "N3", count: n3Count },
-              { key: "irodori", label: selectedIrodoriLabel, count: irodoriCount },
-            ] as const}
+            options={trackTabs}
             value={sourceFilter}
             onChange={(key) => {
               if (sourceFilter === key) return;
+              if (key === "n3" && !canUseN3) return;
               setSourceFilter(key);
               setMemFilter("all");
               // saveFudeProfile dispatches this event synchronously.

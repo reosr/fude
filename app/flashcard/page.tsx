@@ -4,7 +4,7 @@ import Image from "next/image";
 
 import Link from "next/link";
 import { useState, useEffect, useRef, useLayoutEffect, useCallback, type ReactNode } from "react";
-import { getUnlockedVocab, type VocabItem } from "../../lib/vocab";
+import { getUnlockedVocab, resolveVocabTrack, type VocabItem } from "../../lib/vocab";
 import { getProgress } from "../../lib/progress";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
@@ -207,6 +207,7 @@ export default function Flashcard() {
   const { isAdmin } = useAdminAccess();
   const { speed } = useAudioSpeed();
   const [deck, setDeck] = useState<(VocabItem & { uid: string })[]>([]);
+  const [n3Count, setN3Count] = useState(0);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
@@ -260,7 +261,7 @@ useEffect(() => {
     setCategoryFilter(practicalCategory.id);
     setSourceFilter("practical");
   } else {
-    setSourceFilter(getActiveVocabularyTrack());
+    setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
   }
   setTrackReady(true);
 }, []);
@@ -283,6 +284,7 @@ useEffect(() => {
         includeLocked: isAdmin,
       });
       if (!active) return;
+      setN3Count(result.counts?.n3 ?? 0);
       setMemorized(await getMemorizedVocabKeys(result.items));
 
       const stableOrder = [...result.items].sort((a, b) => a.kanji.localeCompare(b.kanji));
@@ -651,6 +653,14 @@ useEffect(() => {
   const learnedInTrack = sourceDeck.filter((card) => memorized.includes(getMemorizedVocabKey(card))).length;
   const learnedPct = sourceDeck.length ? (learnedInTrack / sourceDeck.length) * 100 : 0;
   const fmt = (n: number) => n.toLocaleString("id-ID");
+  // Tab N3 hanya muncul setelah seluruh materi Minna selesai (atau untuk admin).
+  // Sebelum terbuka, n3Count dari server = 0.
+  const canUseN3 = isAdmin || n3Count > 0;
+  const trackTabs: { key: "minna" | "n3" | "irodori"; label: string }[] = [
+    { key: "minna", label: "Minna no Nihongo" },
+    ...(canUseN3 ? [{ key: "n3" as const, label: "N3" }] : []),
+    { key: "irodori", label: "Irodori" },
+  ];
 
   const renderSpeakButton = (card: VocabItem) => (
       <button
@@ -702,13 +712,10 @@ useEffect(() => {
         <SlidingTabs
           variant="solid"
           className="w-full max-w-md z-20"
-          options={[
-            { key: "minna", label: "Minna no Nihongo" },
-            { key: "n3", label: "N3" },
-            { key: "irodori", label: "Irodori" },
-          ] as const}
+          options={trackTabs}
           value={sourceFilter}
           onChange={(key) => {
+            if (key === "n3" && !canUseN3) return;
             setSourceFilter(key);
             // Simpan ke profil (memicu sync + event) setelah animasi tab selesai,
             // supaya main thread tidak sibuk saat penanda bergeser.

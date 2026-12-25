@@ -258,6 +258,7 @@ export async function submitJlptAttempt(
 ) {
   return postJson<{
     finished: boolean;
+    passed: boolean;
     firstFinish: boolean;
     result: {
       totalCorrect: number;
@@ -295,4 +296,20 @@ export async function claimServerStreak(days: number) {
 
 export async function rollServerGacha(count: 1 | 10) {
   return postJson<{ rewards: unknown[] }>("/api/economy/gacha", { count });
+}
+
+/**
+ * Klaim hadiah menuntaskan satu level duel Oni di server (akun login).
+ * Server yang mengundi token arc / peluang hoki dan memberi XP Scroll.
+ */
+export async function claimServerOniLevelClear(
+  level: number,
+  difficulty: "easy" | "medium" | "hard" = "medium"
+) {
+  return postJson<{
+    granted: boolean;
+    arcEnd: boolean;
+    tokens: number;
+    scrollXp: number;
+  }>("/api/economy/oni", { level, difficulty });
 }

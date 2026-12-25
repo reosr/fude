@@ -9,6 +9,7 @@ import practicalVocab from "@/data/practical-vocab.json";
 import verbDictionary from "@/data/kamus-kerja.json";
 import { buildUnlockedVocab, type VocabItem } from "@/lib/vocab-core";
 import { buildVerbTypeMap, getVerbType, type VerbEntry } from "@/components/verbType";
+import { resolveViewer } from "@/lib/server/n3-access";
 
 const verbTypeMap = buildVerbTypeMap(verbDictionary as VerbEntry[]);
 
@@ -67,13 +68,32 @@ export async function GET(request: Request) {
   }
 
   const currentBab = integerParam(url.searchParams.get("bab"), 1, 1, 50);
-  const n3Chapter = integerParam(url.searchParams.get("n3Bab"), 1, 1, 100);
+  // 0 berarti N3 belum terbuka (seluruh bab Minna belum selesai).
+  let n3Chapter = integerParam(url.searchParams.get("n3Bab"), 1, 0, 100);
   const requestedCourse = url.searchParams.get("course") ?? "starter";
   const normalizedCourse = requestedCourse.toLowerCase().replace(/[^a-z0-9]/g, "");
   const validCourse = [...VALID_COURSES].some(
     (candidate) => candidate.replace(/[^a-z0-9]/g, "") === normalizedCourse
   ) ? requestedCourse : "starter";
-  const includeLocked = url.searchParams.get("includeLocked") === "1";
+  let includeLocked = url.searchParams.get("includeLocked") === "1";
+
+  // Gating N3 di server untuk akun login: buka N3 hanya bila progres resmi
+  // server sudah mencapai bab 51. includeLocked hanya dihormati untuk admin
+  // yang diverifikasi server. Tamu tetap memakai gating lokal di klien.
+  if (track === "n3" || n3Chapter > 0 || includeLocked) {
+    const viewer = await resolveViewer();
+    if (viewer.kind === "admin") {
+      // Admin terverifikasi server: parameter dihormati.
+    } else if (viewer.kind === "guest") {
+      includeLocked = false;
+    } else if (viewer.kind === "user") {
+      includeLocked = false;
+      if (viewer.currentBab < 51) n3Chapter = 0;
+    } else {
+      includeLocked = false;
+      n3Chapter = 0;
+    }
+  }
 
   const rawCompleted = url.searchParams.get("completed") ?? "";
   const completedLessons = rawCompleted.length <= 4000

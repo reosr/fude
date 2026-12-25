@@ -8,6 +8,7 @@ import { mergeFudeData } from "./merge";
 import { applyMergedDataToLocal } from "./apply-local";
 import { writeCloudFudeData } from "./write-cloud";
 import { refreshServerEconomy } from "../server-economy";
+import { isServerTrackedRewardId } from "../economy-rules";
 
 import {
   getProfilePhoto,
@@ -290,8 +291,10 @@ async function performSync(
       body: JSON.stringify({
         totalXp: local.totalXp,
         tokenBalance: local.tokenBalance,
-        xpRewards: local.xpRewards,
-        tokenRewards: local.tokenRewards,
+        // Hanya ID yang dikenal server; ledger lokal bisa berisi ribuan ID
+        // hadiah duel harian yang tidak dipakai server dan membuat body besar.
+        xpRewards: local.xpRewards.filter(isServerTrackedRewardId),
+        tokenRewards: local.tokenRewards.filter(isServerTrackedRewardId),
       }),
     });
   } catch {

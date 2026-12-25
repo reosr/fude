@@ -2,9 +2,24 @@ import "server-only";
 
 import { enforceApiRateLimit, jsonError, readJsonBody, MAX_AI_BODY_BYTES } from "@/lib/api-security";
 import {
+  GUEST_MIGRATION_MAX_REWARD_IDS,
+  GUEST_MIGRATION_MAX_TOKENS,
+  GUEST_MIGRATION_MAX_XP,
+  isServerTrackedRewardId,
+} from "@/lib/economy-rules";
+import {
   createEconomyServiceClient,
   getSessionUserId,
 } from "@/lib/server/economy";
+
+const MAX_MIGRATE_BODY_BYTES = MAX_AI_BODY_BYTES * 8;
+const CLAIM_INSERT_BATCH = 500;
+
+function parseMigrateAmount(value: unknown, max: number): number {
+  const parsed = Number(value);
+  if (!Number.isFinite(parsed) || parsed <= 0) return 0;
+  return Math.min(Math.floor(parsed), max);
+}
 
 export async function POST(request: Request) {
   const limited = await enforceApiRateLimit(request, "economy-migrate", {
@@ -16,28 +31,32 @@ export async function POST(request: Request) {
   const userId = await getSessionUserId();
   if (!userId) return jsonError(401, "AUTH_REQUIRED");
 
-  const parsed = await readJsonBody(request, MAX_AI_BODY_BYTES);
+  const parsed = await readJsonBody(request, MAX_MIGRATE_BODY_BYTES);
+  if (!parsed.ok) return parsed.response;
   const body =
-    parsed.ok ? (parsed.body as Record<string, unknown>) : {};
+    parsed.body && typeof parsed.body === "object" && !Array.isArray(parsed.body)
+      ? (parsed.body as Record<string, unknown>)
+      : {};
 
-  const clientTotalXp = Math.max(
-    0,
-    Math.floor(Number(body?.totalXp ?? 0))
+  const clientTotalXp = parseMigrateAmount(
+    body.totalXp,
+    GUEST_MIGRATION_MAX_XP
   );
-  const clientTokenBalance = Math.max(
-    0,
-    Math.floor(Number(body?.tokenBalance ?? 0))
+  const clientTokenBalance = parseMigrateAmount(
+    body.tokenBalance,
+    GUEST_MIGRATION_MAX_TOKENS
   );
-  const clientXpRewards = Array.isArray(body?.xpRewards)
-    ? (body.xpRewards as unknown[]).filter(
-        (item): item is string => typeof item === "string"
-      )
-    : [];
-  const clientTokenRewards = Array.isArray(body?.tokenRewards)
-    ? (body.tokenRewards as unknown[]).filter(
-        (item): item is string => typeof item === "string"
-      )
-    : [];
+  const collectRewardIds = (value: unknown): string[] => {
+    if (!Array.isArray(value)) return [];
+    const ids = new Set<string>();
+    for (const item of value) {
+      if (isServerTrackedRewardId(item)) ids.add(item);
+      if (ids.size >= GUEST_MIGRATION_MAX_REWARD_IDS) break;
+    }
+    return Array.from(ids);
+  };
+  const clientXpRewards = collectRewardIds(body.xpRewards);
+  const clientTokenRewards = collectRewardIds(body.tokenRewards);
 
   const service = createEconomyServiceClient();
 
@@ -118,19 +137,39 @@ export async function POST(request: Request) {
       chunkIndex += 1;
     }
 
-    // Daftarkan reward ID guest sebagai sudah diklaim (0/0) agar
-    // penyelesaian ulang tidak menggandakan hadiah.
+    // Daftarkan reward ID guest yang dikenal server sebagai sudah diklaim
+    // (0/0) agar penyelesaian ulang tidak menggandakan hadiah.
     const allRewardIds = Array.from(
       new Set([...clientXpRewards, ...clientTokenRewards])
-    );
-    for (const rewardId of allRewardIds) {
-      if (typeof rewardId !== "string" || rewardId.length === 0) continue;
-      await service.rpc("fude_economy_grant", {
-        p_user_id: userId,
-        p_reward_id: rewardId,
-        p_xp: 0,
-        p_tokens: 0,
-      });
+    ).slice(0, GUEST_MIGRATION_MAX_REWARD_IDS);
+    for (
+      let offset = 0;
+      offset < allRewardIds.length;
+      offset += CLAIM_INSERT_BATCH
+    ) {
+      const batch = allRewardIds
+        .slice(offset, offset + CLAIM_INSERT_BATCH)
+        .map((rewardId) => ({
+          user_id: userId,
+          reward_id: rewardId,
+          xp: 0,
+          tokens: 0,
+        }));
+      const { error: claimInsertError } = await service
+        .from("fude_reward_claims")
+        .upsert(batch, {
+          onConflict: "user_id,reward_id",
+          ignoreDuplicates: true,
+        });
+      if (claimInsertError) {
+        // Saldo sudah dikreditkan; kegagalan penanda klaim cukup dicatat agar
+        // hadiah bisa dicoba ulang tanpa menggandakan migrasi utama.
+        console.error(
+          "Gagal mendaftarkan klaim hasil migrasi:",
+          claimInsertError.message
+        );
+        break;
+      }
     }
 
     // Ambil state terbaru (sudah termirror ke cloud).

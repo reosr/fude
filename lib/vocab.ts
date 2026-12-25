@@ -1,7 +1,7 @@
 "use client";
 
 import { getCompletedIrodoriLessons } from "./irodori-progress";
-import { getN3Progress } from "./progress";
+import { getN3Progress, isN3Unlocked } from "./progress";
 import { getActiveIrodoriCourseId } from "./vocab-preferences";
 import { getVocabSourceLabel, vocabKey } from "./vocab-core";
 import type { VocabItem, VocabSource } from "./vocab-core";
@@ -20,18 +20,26 @@ const MAX_CACHED_VOCAB_RESPONSES = 6;
 const vocabResponseCache = new Map<string, VocabLoadResult>();
 const pendingVocabRequests = new Map<string, Promise<VocabLoadResult>>();
 
+// Jalur N3 terkunci sampai semua materi Minna no Nihongo selesai.
+// Pilihan jalur lama yang tersimpan ("n3") jatuh kembali ke Minna.
+export function resolveVocabTrack(track: VocabTrackKey, includeLocked = false): VocabTrackKey {
+  return track === "n3" && !includeLocked && !isN3Unlocked() ? "minna" : track;
+}
+
 export async function getUnlockedVocab(
   currentBab: number,
   options: { track?: VocabTrackKey; practicalCategoryId?: string | null; includeLocked?: boolean } = {}
 ): Promise<VocabLoadResult> {
-  const track = options.track ?? "minna";
+  const includeLocked = options.includeLocked === true;
+  const track = resolveVocabTrack(options.track ?? "minna", includeLocked);
+  const n3Unlocked = includeLocked || isN3Unlocked();
   const query = new URLSearchParams({
     track,
     bab: String(currentBab),
-    n3Bab: String(options.includeLocked ? 100 : getN3Progress()),
+    n3Bab: String(includeLocked ? 100 : n3Unlocked ? getN3Progress() : 0),
     course: getActiveIrodoriCourseId(),
     completed: getCompletedIrodoriLessons().join(","),
-    includeLocked: options.includeLocked ? "1" : "0",
+    includeLocked: includeLocked ? "1" : "0",
   });
   if (options.practicalCategoryId) query.set("category", options.practicalCategoryId);
 

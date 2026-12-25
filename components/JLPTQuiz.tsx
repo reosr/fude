@@ -16,6 +16,7 @@ import Image from "next/image";
 import type { JLPTTranscript } from "@/lib/jlpt-transcripts";
 import FudeAudioPlayer from "@/components/FudeAudioPlayer";
 import JapaneseReading from "@/components/JapaneseReading";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
 import jlptOptionIndexMigrations from "@/data/jlpt-option-index-migrations.json";
 import {
   ArrowLeft,
@@ -324,6 +325,7 @@ export default function JLPTQuiz({
   level,
   levelSetIds,
 }: JLPTQuizProps) {
+  const { isAdmin } = useAdminAccess();
   const [activeSection, setActiveSection] =
     useState<SectionId>("vocab");
 
@@ -389,11 +391,15 @@ export default function JLPTQuiz({
   // Timer dan batas perpindahan sesi aktif untuk N5/N4 di semua lingkungan,
   // termasuk development lokal, supaya tampilan sama dengan produksi.
   const isTimerEnabled = isTimedExam;
+  // Admin boleh melompat antar sesi di semua level; peserta lain
+  // tetap mengikuti urutan sesi & kunci waktu.
+  const canSkipSessionOrder = isAdmin;
   const activeExamBlock = getExamBlockId(activeSection);
   const activeExamMinutes = isTimedExam
     ? EXAM_BLOCK_CONFIG[activeExamBlock].minutes[currentLevel as "N5" | "N4" | "N3"]
     : 0;
-  const isActiveBlockExpired = isTimerEnabled && expiredExamBlocks.includes(activeExamBlock);
+  const isActiveBlockExpired =
+    isTimerEnabled && !canSkipSessionOrder && expiredExamBlocks.includes(activeExamBlock);
   const activeExamBlockOrder = EXAM_BLOCK_ORDER.indexOf(activeExamBlock);
   const nextTimedSectionAfterExpiry = isActiveBlockExpired
     ? SECTIONS.find((section) => {
@@ -1052,10 +1058,15 @@ export default function JLPTQuiz({
   const goToSection = (sectionId: SectionId, allowTimedTransition = false) => {
     if (
       isTimerEnabled &&
+      !canSkipSessionOrder &&
       !allowTimedTransition &&
       getExamBlockId(sectionId) !== activeExamBlock
     ) return;
-    if (isTimerEnabled && expiredExamBlocks.includes(getExamBlockId(sectionId))) return;
+    if (
+      isTimerEnabled &&
+      !canSkipSessionOrder &&
+      expiredExamBlocks.includes(getExamBlockId(sectionId))
+    ) return;
 
     const questions = testSet.sections?.[sectionId] || [];
     if (questions.length === 0) return;
@@ -1841,6 +1852,7 @@ export default function JLPTQuiz({
                     onClick={() => goToSection(section.id)}
                     disabled={
                       isTimerEnabled &&
+                      !canSkipSessionOrder &&
                       (expiredExamBlocks.includes(getExamBlockId(section.id)) ||
                         getExamBlockId(section.id) !== activeExamBlock)
                     }
@@ -1986,6 +1998,7 @@ export default function JLPTQuiz({
                 onClick={() => goToSection(section.id)}
                 disabled={
                   isTimerEnabled &&
+                  !canSkipSessionOrder &&
                   (expiredExamBlocks.includes(getExamBlockId(section.id)) ||
                     getExamBlockId(section.id) !== activeExamBlock)
                 }

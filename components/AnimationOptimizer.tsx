@@ -9,6 +9,7 @@ const ANIMATED_SELECTOR = [
   ".animate-float-breath",
   ".fude-gacha-pulse",
   ".fude-flame-active",
+  ".ls-illus",
 ].join(", ");
 
 export default function AnimationOptimizer() {
@@ -17,6 +18,11 @@ export default function AnimationOptimizer() {
     const tracked = new Set<HTMLElement>();
 
     const setPaused = (element: HTMLElement, paused: boolean) => {
+      // Ilustrasi punya banyak animasi di elemen anak; jeda lewat class di induknya.
+      if (element.matches(".ls-illus")) {
+        element.classList.toggle("is-anim-paused", paused);
+        return;
+      }
       element.style.animationPlayState = paused ? "paused" : "";
     };
 
@@ -73,6 +79,7 @@ export default function AnimationOptimizer() {
       document.removeEventListener("visibilitychange", handleVisibility);
       tracked.forEach((element) => {
         element.style.animationPlayState = "";
+        element.classList.remove("is-anim-paused");
       });
       delete html.dataset.animPaused;
     };

@@ -85,6 +85,7 @@ export async function writeCloudFudeData(
     gachaSkipAnim: data.profile.gachaSkipAnim ?? false,
     gachaPullCount: data.profile.gachaPullCount ?? 1,
     readingDisplay: data.profile.readingDisplay ?? null,
+    lessonSessions: data.profile.lessonSessions ?? {},
   };
 
   if (!cloud.profile) {
@@ -322,47 +323,9 @@ export async function writeCloudFudeData(
     }
   }
 
-  const cloudGacha = cloud.gachaData;
-  const gachaChanged =
-    !cloudGacha ||
-    !sameJson(data.gachaData.inventory, cloudGacha.inventory) ||
-    !sameJson(data.gachaData.history, cloudGacha.history);
-
-  if (!cloudGacha) {
-    const result = await supabase
-      .from("fude_gacha_data")
-      .insert({
-        user_id: user.id,
-        inventory: data.gachaData.inventory,
-        history: data.gachaData.history,
-        updated_at: now,
-      });
-
-    if (result.error) {
-      throwWriteError("data Gacha", result.error.message);
-    }
-  } else if (gachaChanged) {
-    const result = await supabase
-      .from("fude_gacha_data")
-      .update({
-        inventory: data.gachaData.inventory,
-        history: data.gachaData.history,
-        updated_at: now,
-      })
-      .eq("user_id", user.id)
-      .eq("updated_at", cloudGacha.updated_at)
-      .select("user_id")
-      .maybeSingle();
-
-    if (result.error) {
-      throwWriteError("data Gacha", result.error.message);
-    }
-    if (!result.data) {
-      throw new Error(
-        "Data Gacha berubah di cloud saat sinkronisasi. Inventori dan riwayat tidak ditimpa; coba sinkronkan ulang."
-      );
-    }
-  }
+  // Inventori badge Gacha lama (fude_gacha_data) tidak lagi ditulis klien:
+  // tabelnya read-only di server dan seluruh hadiah Gacha aktif sudah
+  // ditentukan server (frame + XP Scroll lewat /api/economy/gacha).
 
   // Timestamp versi cloud yang baru saja ditulis. Dipakai sync-engine untuk
   // memastikan perubahan lokal yang terjadi selama upload tetap dianggap lebih baru.

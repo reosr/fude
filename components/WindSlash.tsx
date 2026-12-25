@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getRenderScale } from "@/lib/device-tier";
+import { getAuraRenderScale } from "@/lib/device-tier";
+import { registerAuraRunner } from "@/lib/aura-scheduler";
 
 /**
  * TENPUU 天風 (v4, konsep baru). Bukan lagi cincin noise layar penuh: sekarang geometri 3D sungguhan
@@ -562,18 +563,6 @@ function initGL(): GlState | null {
   return sharedGLState;
 }
 
-// Satu loop bersama untuk semua instance WindSlash.
-const wsRunners = new Set<(seconds: number) => void>();
-let wsRaf = 0;
-let wsLast = 0;
-function wsLoop(now: number) {
-  if (now - wsLast >= 16) {
-    wsLast = now;
-    wsRunners.forEach((run) => run(now / 1000));
-  }
-  wsRaf = wsRunners.size ? requestAnimationFrame(wsLoop) : 0;
-}
-
 export default function WindCyclone({
   tierIndex,
   colors,
@@ -617,7 +606,7 @@ export default function WindCyclone({
 
     const resize = () => {
       const box = Math.max(1, wrap.clientWidth || 1);
-      dpr = Math.min(2, window.devicePixelRatio || 1) * getRenderScale();
+      dpr = Math.min(2, window.devicePixelRatio || 1) * getAuraRenderScale();
       const px = Math.max(1, Math.round(box * SPAN * dpr));
       if (canvas.width !== px || canvas.height !== px) {
         canvas.width = canvas.height = px;
@@ -737,7 +726,7 @@ export default function WindCyclone({
     const run = (seconds: number) => {
       const dt = Math.min(0.05, Math.max(0, seconds - lastSec));
       lastSec = seconds;
-      const still = !!wrap.closest(".rf-still");
+      const still = !!wrap.closest(".rf-still, .rf-paused");
       if (still || !visible) {
         if (!cleared) {
           ctx2d.clearRect(0, 0, canvas.width, canvas.height);
@@ -762,11 +751,10 @@ export default function WindCyclone({
     });
     io.observe(wrap);
     resize();
-    wsRunners.add(run);
-    if (!wsRaf) wsRaf = requestAnimationFrame(wsLoop);
+    const unregister = registerAuraRunner(run);
 
     return () => {
-      wsRunners.delete(run);
+      unregister();
       ro.disconnect();
       io.disconnect();
     };

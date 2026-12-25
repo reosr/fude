@@ -6,6 +6,7 @@ import { RotateCcw, X } from "lucide-react";
 import JapaneseReading from "@/components/JapaneseReading";
 import { addRubyFromParentheticalReadings, formatGrammarNotation } from "@/lib/japanese-text";
 import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
+import "./lesson/lesson-quiz.css";
 
 type Question = {
   id?: string;
@@ -286,26 +287,22 @@ export default function Quiz({
 
   if (loading) {
     return (
-      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-2xl p-8 text-center text-[#A3A099]">
-        Memuat soal latihan...
+      <div className="lq-card lq-card--center" role="status">
+        <p className="lq-kicker">KUIS · BAB {babNumber}</p>
+        <p className="lq-loading">Menyiapkan soal…</p>
       </div>
     );
   }
 
   if (loadError) {
     return (
-      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-2xl p-8 text-center relative shadow-2xl">
-        <button
-          onClick={onClose}
-          className="absolute top-4 right-4 text-[#A3A099] hover:text-white"
-        >
-          <X size={20} />
+      <div className="lq-card lq-card--center">
+        <button type="button" onClick={onClose} className="lq-close" aria-label="Tutup kuis">
+          <X size={18} />
         </button>
-        <p className="text-[#C93438]">Gagal memuat soal. Coba muat ulang.</p>
-        <button
-          onClick={resetQuiz}
-          className="mt-4 px-4 py-2 bg-[#33312E] text-white rounded-lg"
-        >
+        <p className="lq-kicker">KUIS · BAB {babNumber}</p>
+        <p className="lq-state lq-state--bad">Gagal memuat soal. Coba muat ulang.</p>
+        <button type="button" onClick={resetQuiz} className="lq-btn lq-btn--ghost">
           Coba lagi
         </button>
       </div>
@@ -314,22 +311,13 @@ export default function Quiz({
 
   if (questions.length === 0) {
     return (
-      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-2xl p-8 text-center relative shadow-2xl">
-        <button
-          onClick={onClose}
-          className="absolute top-4 right-4 text-[#A3A099] hover:text-white"
-        >
-          <X size={20} />
+      <div className="lq-card lq-card--center">
+        <button type="button" onClick={onClose} className="lq-close" aria-label="Tutup kuis">
+          <X size={18} />
         </button>
-
-        <p className="text-[#A3A099]">
-          Belum cukup data untuk membuat soal pada bab ini.
-        </p>
-
-        <button
-          onClick={onClose}
-          className="mt-4 px-4 py-2 bg-[#33312E] text-white rounded-lg"
-        >
+        <p className="lq-kicker">KUIS · BAB {babNumber}</p>
+        <p className="lq-state">Belum cukup data untuk membuat soal pada bab ini.</p>
+        <button type="button" onClick={onClose} className="lq-btn lq-btn--ghost">
           Tutup
         </button>
       </div>
@@ -346,59 +334,71 @@ export default function Quiz({
     const isPassed = score >= passingScore;
 
     return (
-      <div className="bg-[#1E1D1B] border border-[#33312E] rounded-2xl p-8 text-center shadow-2xl relative max-h-[90vh] overflow-y-auto w-full">
-        <button
-          onClick={onClose}
-          className="absolute top-4 right-4 text-[#A3A099] hover:text-white transition-colors"
-        >
-          <X size={20} />
+      <div className="lq-card lq-card--result">
+        <button type="button" onClick={onClose} className="lq-close" aria-label="Tutup kuis">
+          <X size={18} />
         </button>
 
-        <h3 className="text-2xl font-bold text-[#EAE6DD] mb-2">
-          Kuis Selesai!
-        </h3>
-
-        <p className="text-[#A3A099] mb-6">
-          Skor kamu:{" "}
-          <span className="font-bold text-[#C93438]">
-            {score} / {questions.length}
+        {isPassed && (
+          <span className="lq-result__stamp" aria-hidden="true">
+            正
           </span>
+        )}
+        <p className="lq-kicker">KUIS SELESAI · BAB {babNumber}</p>
+        <h3 className="lq-result__title">
+          {isPassed ? "Hebat, kamu lulus." : "Yah, kamu belum lulus."}
+          <svg className="lq-brush" viewBox="0 0 150 10" aria-hidden="true">
+            <path d="M2 6 C30 2, 60 9, 100 5 S140 4, 148 6" />
+          </svg>
+        </h3>
+        <p className="lq-result__score">
+          <span>{score}</span>
+          <small>dari {questions.length} soal</small>
         </p>
+        <div className="lq-meter" aria-hidden="true">
+          {questions.map((_, i) => (
+            <span key={i} className={i < score ? "is-on" : undefined} />
+          ))}
+        </div>
 
         {isPassed ? (
-          <div className="space-y-4">
-            <p className="text-green-500 font-bold mb-4">
-              Hebat! Kamu lulus dan bisa lanjut.
+          <>
+            <p className="lq-result__note lq-result__note--ok">
+              Kamu lulus dan bisa lanjut ke materi berikutnya.
             </p>
-
-            <button
-              onClick={() =>
-                onPass(
-                  questions.map((question) => ({
-                    id: question.id || "",
-                    answer: answers[question.id || ""] ?? "",
-                  }))
-                )
-              }
-              className="fude-btn w-full font-bold py-3"
-            >
-              Lanjut
-            </button>
-          </div>
+            <div className="lq-actions">
+              <button
+                type="button"
+                onClick={() =>
+                  onPass(
+                    questions.map((question) => ({
+                      id: question.id || "",
+                      answer: answers[question.id || ""] ?? "",
+                    }))
+                  )
+                }
+                className="lq-btn lq-btn--primary lq-btn--wide"
+              >
+                Lanjut
+              </button>
+            </div>
+          </>
         ) : (
-          <div className="space-y-4">
-            <p className="text-red-500 font-bold mb-4">
-              Yah, kamu belum lulus. Minimal harus benar {passingScore} soal.
+          <>
+            <p className="lq-result__note lq-result__note--warn">
+              Minimal harus benar {passingScore} dari {questions.length} soal.
             </p>
-
-            <button
-              onClick={resetQuiz}
-              className="w-full flex items-center justify-center gap-2 bg-[#33312E] text-[#EAE6DD] font-bold py-3 rounded-xl hover:bg-[#44413D] transition-colors"
-            >
-              <RotateCcw size={18} />
-              Ulangi Kuis
-            </button>
-          </div>
+            <div className="lq-actions">
+              <button
+                type="button"
+                onClick={resetQuiz}
+                className="lq-btn lq-btn--ghost lq-btn--wide"
+              >
+                <RotateCcw size={16} />
+                Ulangi Kuis
+              </button>
+            </div>
+          </>
         )}
       </div>
     );
@@ -409,119 +409,156 @@ export default function Quiz({
   // ---------------------------------------------------
 
   const currentQ = questions[currentIndex];
+  const total = questions.length;
 
   return (
-    <div className="bg-[#1E1D1B] border border-[#33312E] rounded-2xl p-4 sm:p-6 shadow-2xl relative max-h-[90dvh] overflow-y-auto w-full">
-      <button
-        onClick={onClose}
-        className="absolute top-4 right-4 text-[#A3A099] hover:text-white transition-colors bg-[#262523] p-1.5 rounded-full"
-      >
+    <div className="lq-card">
+      <button type="button" onClick={onClose} className="lq-close" aria-label="Tutup kuis">
         <X size={18} />
       </button>
 
-      <div className="flex justify-between items-center mb-6 pr-8">
-        <span className="text-sm font-bold text-[#A3A099]">
-          SOAL {currentIndex + 1} DARI {questions.length}
-        </span>
+      <header className="lq-head">
+        <div className="lq-head__lead">
+          <span className="lq-no" aria-hidden="true">
+            {String(currentIndex + 1).padStart(2, "0")}
+          </span>
+          <div>
+            <p className="lq-kicker">KUIS · BAB {babNumber}</p>
+            <p className="lq-count">
+              Soal {currentIndex + 1} <span>dari {total}</span>
+            </p>
+          </div>
+        </div>
+        <p className="lq-score">
+          Skor <b>{score}</b>
+        </p>
+      </header>
+      <ol className="lq-steps" aria-hidden="true">
+        {questions.map((_, i) => (
+          <li
+            key={i}
+            className={
+              i === currentIndex
+                ? "is-active"
+                : i < currentIndex
+                  ? "is-done"
+                  : undefined
+            }
+          >
+            {i + 1}
+          </li>
+        ))}
+      </ol>
 
-        <span className="text-sm font-bold text-[#B8860B]">
-          Skor: {score}
-        </span>
-      </div>
-
-      <div className="text-center mb-6">
-        <JapaneseReading showRomaji={false} showKana={false} html={addRubyFromParentheticalReadings(formatGrammarNotation(currentQ.question))} allowIndexFallback contentClassName="text-base text-[#C7C1B5] mb-3 leading-relaxed" kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]" romajiClassName="mt-1 text-sm italic text-[#A9A398]" />
-
-        <JapaneseReading showRomaji={false} showKana={false} html={addRubyFromParentheticalReadings(formatGrammarNotation(currentQ.sentence))}
+      <div className="lq-prompt">
+        <JapaneseReading
+          showRomaji={false}
+          showKana={false}
+          html={addRubyFromParentheticalReadings(formatGrammarNotation(currentQ.question))}
           allowIndexFallback
-          contentClassName="text-2xl md:text-3xl font-bold text-[#EAE6DD] font-mincho leading-[2.3] [&_rt]:text-[0.55em] break-words"
-          kanaClassName="mt-2 font-mincho text-base leading-relaxed text-[#D6AD4F]"
-          romajiClassName="mt-1 text-sm italic leading-relaxed text-[#A9A398]"
+          contentClassName="lq-prompt__ask"
         />
+        <div className="lq-sentence">
+          <JapaneseReading
+            showRomaji={false}
+            showKana={false}
+            html={addRubyFromParentheticalReadings(formatGrammarNotation(currentQ.sentence))}
+            allowIndexFallback
+            contentClassName="lq-sentence__jp"
+          />
+        </div>
       </div>
 
-      <div className="space-y-3">
+      <div className="lq-options">
         {currentQ.options.map((opt, i) => {
-          let btnClass =
-            "bg-[#262523] border-[#33312E] text-[#EAE6DD] hover:border-[#C93438]/50";
+          let stateClass = "";
 
           if (isAnswered && feedback) {
             if (opt === feedback.correctAnswer) {
-              btnClass =
-                "bg-green-900/30 border-green-500 text-green-200";
+              stateClass = " is-correct";
             } else if (opt === selectedAnswer) {
-              btnClass =
-                "bg-red-900/30 border-red-500 text-red-200";
+              stateClass = " is-wrong";
             } else {
-              btnClass =
-                "bg-[#1A1918] border-[#33312E] opacity-50";
+              stateClass = " is-dim";
             }
           } else if (opt === selectedAnswer) {
-            btnClass =
-              "bg-[#262523] border-[#B8860B] text-[#EAE6DD]";
+            stateClass = " is-picked";
           }
 
           return (
             <button
               key={`${currentIndex}-${i}`}
+              type="button"
               onClick={() => void handleAnswer(opt)}
               disabled={isAnswered || checking}
-              className={`w-full text-left px-4 py-3 rounded-lg border transition-all ${btnClass}`}
+              className={`lq-option${stateClass}`}
             >
-              <JapaneseReading showRomaji={false} showKana={false} html={addRubyFromParentheticalReadings(formatGrammarNotation(opt))}
+              <span className="lq-option__key" aria-hidden="true">
+                {String.fromCharCode(65 + i)}
+              </span>
+              <span className="lq-option__text">
+                <JapaneseReading
+                  showRomaji={false}
+                  showKana={false}
+                  html={addRubyFromParentheticalReadings(formatGrammarNotation(opt))}
                   allowIndexFallback
-                 contentClassName="font-mincho text-lg md:text-xl leading-[2] [&_rt]:text-[0.6em]"
-                 kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
-                 romajiClassName="mt-1 text-xs italic text-[#A9A398]"
-               />
+                  contentClassName="lq-option__jp"
+                />
+              </span>
+              <span className="lq-option__mark" aria-hidden="true">
+                {stateClass === " is-correct" && <span className="lq-stamp">正</span>}
+                {stateClass === " is-wrong" && <X size={16} />}
+              </span>
             </button>
           );
         })}
       </div>
 
       {checking && (
-        <p className="mt-4 text-center text-sm text-[#A3A099]">
-          Memeriksa jawaban...
+        <p className="lq-check" role="status">
+          Memeriksa jawaban…
         </p>
       )}
 
       {checkError && (
-        <p className="mt-4 text-center text-sm text-red-400">{checkError}</p>
+        <p className="lq-check lq-check--bad" role="alert">
+          {checkError}
+        </p>
       )}
 
       {isAnswered && feedback && (
-        <div className="mt-6 space-y-4">
-          <div className="space-y-3 text-sm">
-            {feedback.correct ? (
-              <p className="font-bold text-emerald-300">Benar!</p>
-            ) : (
-              <div className="rounded-xl border border-[#B8860B]/25 bg-[#B8860B]/[0.06] p-3">
-                <p className="mb-1 font-semibold text-[#D6AD4F]">Jawaban yang benar:</p>
-                <JapaneseReading showRomaji={false} showKana={false} html={addRubyFromParentheticalReadings(formatGrammarNotation(feedback.correctAnswer))}
+        <div className="lq-feedback" aria-live="polite">
+          <div className={`lq-verdict ${feedback.correct ? "lq-verdict--ok" : "lq-verdict--bad"}`}>
+            <p className="lq-verdict__title">
+              {feedback.correct ? "Tepat." : "Belum tepat."}
+            </p>
+            {!feedback.correct && (
+              <div className="lq-answer">
+                <p className="lq-answer__label">Jawaban yang benar</p>
+                <JapaneseReading
+                  showRomaji={false}
+                  showKana={false}
+                  html={addRubyFromParentheticalReadings(formatGrammarNotation(feedback.correctAnswer))}
                   allowIndexFallback
-                  contentClassName="font-mincho text-lg text-[#EAE6DD] leading-[2]"
-                  kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
-                  romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]"
+                  contentClassName="lq-answer__jp"
                 />
               </div>
             )}
-
-            <div className="rounded-xl border border-[#33312E] bg-[#121110]/70 p-3">
-              <p className="mb-1 text-xs font-bold uppercase tracking-wide text-[#A3A099]">Pembahasan</p>
-              <JapaneseReading showRomaji={false} showKana={false} html={addRubyFromParentheticalReadings(formatGrammarNotation(feedback.explanation))}
-                allowIndexFallback
-                contentClassName="text-base text-[#A3A099] leading-relaxed"
-                kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
-                romajiClassName="mt-1 text-xs italic leading-relaxed text-[#A9A398]"
-              />
-            </div>
           </div>
 
-          <div className="flex justify-end">
-            <button
-              onClick={nextQuestion}
-              className="fude-btn font-bold px-6 py-2 whitespace-nowrap"
-            >
+          <div className="lq-note">
+            <p className="lq-note__label">Pembahasan</p>
+            <JapaneseReading
+              showRomaji={false}
+              showKana={false}
+              html={addRubyFromParentheticalReadings(formatGrammarNotation(feedback.explanation))}
+              allowIndexFallback
+              contentClassName="lq-note__text"
+            />
+          </div>
+
+          <div className="lq-actions">
+            <button type="button" onClick={nextQuestion} className="lq-btn lq-btn--primary">
               {currentIndex === questions.length - 1
                 ? "Lihat Hasil"
                 : "Selanjutnya"}

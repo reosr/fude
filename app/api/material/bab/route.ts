@@ -3,6 +3,7 @@ import "server-only";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { isAllowedBrowserRequest, jsonError } from "@/lib/api-security";
+import { isN3Locked, resolveViewer } from "@/lib/server/n3-access";
 
 type LearningBab = { bab?: number };
 
@@ -30,6 +31,16 @@ export async function GET(request: Request) {
     return jsonError(400, "INVALID_BAB");
   }
 
+  if (bab >= 51) {
+    const viewer = await resolveViewer();
+    if (viewer.kind === "unavailable") {
+      return jsonError(503, "N3_ACCESS_UNAVAILABLE");
+    }
+    if (isN3Locked(viewer)) {
+      return jsonError(403, "N3_LOCKED");
+    }
+  }
+
   try {
     let result: LearningBab | undefined;
 
@@ -50,7 +61,13 @@ export async function GET(request: Request) {
 
     return Response.json(
       { ok: true, bab: result },
-      { headers: { "Cache-Control": "private, max-age=300" } }
+      {
+        headers: {
+          // Materi N3 bergantung pada status login/progres, jadi tidak boleh
+          // di-cache bersama.
+          "Cache-Control": bab >= 51 ? "private, no-store" : "private, max-age=300",
+        },
+      }
     );
   } catch (error) {
     console.error("Gagal memuat materi bab:", error);

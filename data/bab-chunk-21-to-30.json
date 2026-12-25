@@ -126,11 +126,11 @@
             "id": "Saya berpendapat film ini menarik."
           },
           {
-            "kanji": "わたしも そう <ruby>思<rt>おも</rt></ruby>います。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>も そう <ruby>思<rt>おも</rt></ruby>います。",
             "id": "Saya juga berpikir begitu. (setuju)"
           },
           {
-            "kanji": "わたしは そうは <ruby>思<rt>おも</rt></ruby>いません。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は そうは <ruby>思<rt>おも</rt></ruby>いません。",
             "id": "Saya tidak berpendapat demikian. (tidak setuju)"
           },
           {
@@ -212,7 +212,7 @@
             "id": "Apa yang dikatakan Yamada?"
           },
           {
-            "kanji": "<ruby>母<rt>はは</rt></ruby>は わたしに「<ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>ってください」と <ruby>言<rt>い</rt></ruby>いました。",
+            "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>に「<ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>ってください」と <ruby>言<rt>い</rt></ruby>いました。",
             "id": "Ibu berkata kepada saya, “Pulanglah lebih awal.”"
           }
         ],
@@ -397,7 +397,7 @@
         "explanation": "Pola ini sudah diperkenalkan pada pelajaran sebelumnya dan ditampilkan di sini hanya sebagai ulasan karena ada di JSON awal. Ini bukan pola inti Bab 21. Gunakan untuk menjelaskan ciri bagian tubuh, karakteristik, atau keadaan yang dimiliki suatu topik.",
         "examples": [
           {
-            "kanji": "ぞうは <ruby>鼻<rt>はな</rt></ruby>が <ruby>長<rt>なが</rt></ruby>いです。",
+            "kanji": "<ruby>象<rt>ぞう</rt></ruby>は <ruby>鼻<rt>はな</rt></ruby>が <ruby>長<rt>なが</rt></ruby>いです。",
             "id": "Gajah memiliki belalai yang panjang."
           },
           {
@@ -778,7 +778,7 @@
         "explanation": "Pola ini memakai klausa penerang sebagai pelengkap atau identitas topik. Kata benda yang diterangkan berada tepat sesudah klausa, kemudian seluruh frasa menjadi informasi tentang topik kalimat utama. Kalimat utama tetap boleh menggunakan です／ます, tetapi klausa penerangnya tetap bentuk biasa.<br><br>Bila subjek klausa penerang adalah orang/benda yang melakukan tindakan, gunakan が di dalam klausa. は di luar klausa menandai topik keseluruhan.<br><br><b>Catatan bentuk:</b> bentuk kata kerja/kata sifat di dalam klausa mengikuti kala dan polaritas. Untuk kata benda positif nonlampau, hubungan “N yang merupakan ...” dapat memakai の (misalnya 日本人の友達). Klausa penerang tidak memakai です／ます walaupun kalimat utama sopan.",
         "examples": [
           {
-            "kanji": "わたしが <ruby>住<rt>す</rt></ruby>んでいる <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>住<rt>す</rt></ruby>んでいる <ruby>町<rt>まち</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かです。",
             "id": "Kota tempat saya tinggal tenang."
           },
           {
@@ -786,7 +786,7 @@
             "id": "Perusahaan tempat ayah bekerja besar."
           },
           {
-            "kanji": "わたしが <ruby>昨日<rt>きのう</rt></ruby> <ruby>会<rt>あ</rt></ruby>った <ruby>人<rt>ひと</rt></ruby>は <ruby>田中<rt>たなか</rt></ruby>さんです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>昨日<rt>きのう</rt></ruby> <ruby>会<rt>あ</rt></ruby>った <ruby>人<rt>ひと</rt></ruby>は <ruby>田中<rt>たなか</rt></ruby>さんです。",
             "id": "Orang yang saya temui kemarin adalah Tanaka."
           },
           {
@@ -806,11 +806,11 @@
             "id": "Guru bahasa Jepang itu datang. (kata benda + の)"
           },
           {
-            "kanji": "これは わたしが <ruby>明日<rt>あした</rt></ruby> <ruby>読<rt>よ</rt></ruby>む <ruby>本<rt>ほん</rt></ruby>です。",
+            "kanji": "これは <ruby>私<rt>わたし</rt></ruby>が <ruby>明日<rt>あした</rt></ruby> <ruby>読<rt>よ</rt></ruby>む <ruby>本<rt>ほん</rt></ruby>です。",
             "id": "Ini buku yang akan saya baca besok. (kata kerja bentuk kamus)"
           },
           {
-            "kanji": "わたしは <ruby>肉<rt>にく</rt></ruby>を <ruby>食<rt>た</rt></ruby>べない <ruby>人<rt>ひと</rt></ruby>です。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>肉<rt>にく</rt></ruby>を <ruby>食<rt>た</rt></ruby>べない <ruby>人<rt>ひと</rt></ruby>です。",
             "id": "Saya orang yang tidak makan daging. (kata kerja bentuk negatif)"
           },
           {
@@ -958,7 +958,7 @@
         "explanation": "Klausa penerang dapat membentuk objek yang lebih spesifik. Letakkan klausa di depan kata benda, lalu partikel を setelah kata benda inti. Kata kerja utama berada di akhir kalimat. Jangan meletakkan を di dalam klausa penerang kecuali memang ada objek lain di dalam klausa tersebut.",
         "examples": [
           {
-            "kanji": "わたしが <ruby>作<rt>つく</rt></ruby>った ケーキを <ruby>食<rt>た</rt></ruby>べてください。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>作<rt>つく</rt></ruby>った ケーキを <ruby>食<rt>た</rt></ruby>べてください。",
             "id": "Tolong makan kue yang saya buat."
           },
           {
@@ -1017,7 +1017,7 @@
         "explanation": "Frasa yang sudah diperluas oleh klausa penerang dapat menjadi subjek kalimat. が menandai frasa tersebut sebagai informasi yang dijelaskan atau ditemukan. kata sifat/kata kerja utama mengikuti bentuk kalimat utama.",
         "examples": [
           {
-            "kanji": "わたしが <ruby>住<rt>す</rt></ruby>んでいる <ruby>町<rt>まち</rt></ruby>が <ruby>好<rt>す</rt></ruby>きです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>住<rt>す</rt></ruby>んでいる <ruby>町<rt>まち</rt></ruby>が <ruby>好<rt>す</rt></ruby>きです。",
             "id": "Saya suka kota tempat saya tinggal."
           },
           {
@@ -1872,7 +1872,7 @@
         "explanation": "くれます dipakai ketika orang lain memberikan sesuatu kepada pembicara atau orang yang dianggap dekat dengan pembicara, misalnya anggota keluarga. Berbeda dari あげます yang melihat tindakan dari sisi pemberi, くれます menunjukkan arah pemberian menuju “saya”. Penerima biasanya ditandai に dan benda yang diberikan ditandai を.",
         "examples": [
           {
-            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>は わたしに <ruby>花<rt>はな</rt></ruby>を くれました。",
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>に <ruby>花<rt>はな</rt></ruby>を くれました。",
             "id": "Teman memberi saya bunga."
           },
           {
@@ -1880,7 +1880,7 @@
             "id": "Guru memberi adik perempuan saya buku."
           },
           {
-            "kanji": "<ruby>父<rt>ちち</rt></ruby>は わたしに <ruby>時計<rt>とけい</rt></ruby>を くれました。",
+            "kanji": "<ruby>父<rt>ちち</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>に <ruby>時計<rt>とけい</rt></ruby>を くれました。",
             "id": "Ayah memberi saya jam."
           },
           {
@@ -1888,15 +1888,15 @@
             "id": "Tetangga memberi kami sayuran."
           },
           {
-            "kanji": "<ruby>誕生日<rt>たんじょうび</rt></ruby>に <ruby>友達<rt>ともだち</rt></ruby>が わたしに プレゼントを くれます。",
+            "kanji": "<ruby>誕生日<rt>たんじょうび</rt></ruby>に <ruby>友達<rt>ともだち</rt></ruby>が <ruby>私<rt>わたし</rt></ruby>に プレゼントを くれます。",
             "id": "Saat ulang tahun, teman akan memberi saya hadiah. (nonlampau くれます)"
           },
           {
-            "kanji": "<ruby>姉<rt>あね</rt></ruby>は わたしに <ruby>手袋<rt>てぶくろ</rt></ruby>を くれました。",
+            "kanji": "<ruby>姉<rt>あね</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>に <ruby>手袋<rt>てぶくろ</rt></ruby>を くれました。",
             "id": "Kakak perempuan memberi saya sarung tangan."
           },
           {
-            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>は わたしに <ruby>辞書<rt>じしょ</rt></ruby>を くれました。",
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>は <ruby>私<rt>わたし</rt></ruby>に <ruby>辞書<rt>じしょ</rt></ruby>を くれました。",
             "id": "Teman memberi saya kamus."
           }
         ],
@@ -1931,7 +1931,7 @@
         "explanation": "て もらいます menyatakan bahwa subjek menerima manfaat karena orang lain melakukan sesuatu untuknya. Orang yang melakukan tindakan ditandai に; から juga dapat digunakan untuk menonjolkan sumber bantuan. Fokusnya adalah pengalaman atau keuntungan pihak penerima, bukan jasa pihak pemberi.",
         "examples": [
           {
-            "kanji": "わたしは <ruby>先生<rt>せんせい</rt></ruby>に <ruby>作文<rt>さくぶん</rt></ruby>を <ruby>直<rt>なお</rt></ruby>してもらいました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>先生<rt>せんせい</rt></ruby>に <ruby>作文<rt>さくぶん</rt></ruby>を <ruby>直<rt>なお</rt></ruby>してもらいました。",
             "id": "Saya mendapat bantuan koreksi karangan dari guru."
           },
           {
@@ -1939,7 +1939,7 @@
             "id": "Saya diantar teman sampai stasiun."
           },
           {
-            "kanji": "わたしは <ruby>兄<rt>あに</rt></ruby>に <ruby>自転車<rt>じてんしゃ</rt></ruby>を <ruby>修理<rt>しゅうり</rt></ruby>してもらいます。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>兄<rt>あに</rt></ruby>に <ruby>自転車<rt>じてんしゃ</rt></ruby>を <ruby>修理<rt>しゅうり</rt></ruby>してもらいます。",
             "id": "Saya meminta kakak laki-laki memperbaiki sepeda untuk saya."
           },
           {
@@ -1947,15 +1947,15 @@
             "id": "Saya diantar ibu ke rumah sakit."
           },
           {
-            "kanji": "わたしは <ruby>友達<rt>ともだち</rt></ruby>から <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてもらいました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>から <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてもらいました。",
             "id": "Saya mendapat bantuan belajar bahasa Jepang dari teman. (から menandai sumber bantuan)"
           },
           {
-            "kanji": "わたしは <ruby>友達<rt>ともだち</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>の <ruby>発音<rt>はつおん</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてもらいました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>の <ruby>発音<rt>はつおん</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてもらいました。",
             "id": "Saya mendapat bantuan teman untuk belajar pelafalan bahasa Jepang."
           },
           {
-            "kanji": "わたしは <ruby>父<rt>ちち</rt></ruby>に <ruby>駅<rt>えき</rt></ruby>まで <ruby>車<rt>くるま</rt></ruby>で <ruby>送<rt>おく</rt></ruby>ってもらいました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>父<rt>ちち</rt></ruby>に <ruby>駅<rt>えき</rt></ruby>まで <ruby>車<rt>くるま</rt></ruby>で <ruby>送<rt>おく</rt></ruby>ってもらいました。",
             "id": "Saya diantar ayah ke stasiun dengan mobil."
           }
         ],
@@ -1990,7 +1990,7 @@
         "explanation": "てくれます menyoroti bahwa orang lain melakukan tindakan yang bermanfaat bagi pembicara atau lingkaran dekatnya. Berbeda dari てもらいます yang menjadikan penerima sebagai subjek, てくれます menjadikan pelaku bantuan sebagai subjek. Makna dasarnya mirip, tetapi sudut pandang kalimat berbeda.",
         "examples": [
           {
-            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>が わたしに <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてくれました。",
+            "kanji": "<ruby>友達<rt>ともだち</rt></ruby>が <ruby>私<rt>わたし</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてくれました。",
             "id": "Teman mengajari saya bahasa Jepang."
           },
           {
@@ -2048,7 +2048,7 @@
         "explanation": "てあげます menyatakan bahwa subjek melakukan suatu tindakan sebagai kebaikan bagi orang lain. Penerima bantuan biasanya ditandai に. Ungkapan ini dapat terdengar seolah-olah pembicara menonjolkan jasanya, sehingga hati-hati menggunakannya kepada orang yang lebih tinggi statusnya; untuk konteks sopan gunakan pola yang sesuai dengan tingkat hubungan.",
         "examples": [
           {
-            "kanji": "わたしは <ruby>母<rt>はは</rt></ruby>に パソコンの <ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてあげました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>母<rt>はは</rt></ruby>に パソコンの <ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてあげました。",
             "id": "Saya mengajari ibu cara menggunakan komputer."
           },
           {
@@ -2064,7 +2064,7 @@
             "id": "Saya akan memotretkan foto untuk adik perempuan."
           },
           {
-            "kanji": "わたしは <ruby>友達<rt>ともだち</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>の <ruby>本<rt>ほん</rt></ruby>を <ruby>貸<rt>か</rt></ruby>してあげました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>友達<rt>ともだち</rt></ruby>に <ruby>日本語<rt>にほんご</rt></ruby>の <ruby>本<rt>ほん</rt></ruby>を <ruby>貸<rt>か</rt></ruby>してあげました。",
             "id": "Saya meminjamkan buku bahasa Jepang kepada teman."
           },
           {
@@ -2985,7 +2985,7 @@
             "id": "Dahulu sebenarnya tidak praktis. ([KS-na] negatif lampau)"
           },
           {
-            "kanji": "わたしは <ruby>学生<rt>がくせい</rt></ruby>なんです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>学生<rt>がくせい</rt></ruby>なんです。",
             "id": "Sebenarnya saya pelajar. (kata benda positif)"
           },
           {
@@ -3432,7 +3432,7 @@
             "id": "Saya bisa makan ikan. (Kelompok II: 食べる → 食べられる)"
           },
           {
-            "kanji": "わたしは <ruby>漢字<rt>かんじ</rt></ruby>が <ruby>読<rt>よ</rt></ruby>めます。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>漢字<rt>かんじ</rt></ruby>が <ruby>読<rt>よ</rt></ruby>めます。",
             "id": "Saya bisa membaca kanji. (Kelompok I: 読む → 読める)"
           },
           {
@@ -3444,7 +3444,7 @@
             "id": "Kartu kredit bisa digunakan di toko ini. (kemungkinan/ketersediaan)"
           },
           {
-            "kanji": "わたしは ピアノが <ruby>弾<rt>ひ</rt></ruby>けません。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は ピアノが <ruby>弾<rt>ひ</rt></ruby>けません。",
             "id": "Saya tidak bisa bermain piano. (bentuk negatif)"
           },
           {
@@ -3617,7 +3617,7 @@
             "id": "Toko baru telah dibuka di dekat stasiun."
           },
           {
-            "kanji": "わたしは <ruby>日本語<rt>にほんご</rt></ruby>が できます。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>日本語<rt>にほんご</rt></ruby>が できます。",
             "id": "Saya bisa berbahasa Jepang. (arti berbeda: memiliki kemampuan)"
           },
           {
@@ -3674,7 +3674,7 @@
             "id": "Di kelas hanya ada satu pelajar."
           },
           {
-            "kanji": "わたしは <ruby>日本語<rt>にほんご</rt></ruby>しか <ruby>話<rt>はな</rt></ruby>せません。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>日本語<rt>にほんご</rt></ruby>しか <ruby>話<rt>はな</rt></ruby>せません。",
             "id": "Saya hanya bisa berbicara bahasa Jepang."
           },
           {
@@ -4233,7 +4233,7 @@
             "id": "Lampunya padam."
           },
           {
-            "kanji": "この いすは <ruby>壊<rt>こわ</rt></ruby>れています。",
+            "kanji": "この <ruby>椅子<rt>いす</rt></ruby>は <ruby>壊<rt>こわ</rt></ruby>れています。",
             "id": "Kursi ini rusak."
           },
           {
@@ -4486,7 +4486,7 @@
         "explanation": "Kata kerja transitif menyatakan tindakan pelaku terhadap objek, sehingga objek umumnya memakai を. Kata kerja intransitif menyatakan perubahan atau keadaan pada subjek, sehingga benda yang berubah sering memakai が. Ini membantu memahami mengapa “seseorang membuka pintu” dan “pintu terbuka” memiliki struktur berbeda.<br><br>Bagian ini adalah penjelasan pendukung untuk memahami 自動詞 + ています, bukan daftar konjugasi universal. Pasangan kata kerja tidak selalu dapat ditebak dan harus dipelajari bersama.",
         "examples": [
           {
-            "kanji": "わたしが ドアを <ruby>開<rt>あ</rt></ruby>けました。ドアが <ruby>開<rt>あ</rt></ruby>きました。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が ドアを <ruby>開<rt>あ</rt></ruby>けました。ドアが <ruby>開<rt>あ</rt></ruby>きました。",
             "id": "Saya membuka pintu. Pintunya terbuka. (開ける／開く)"
           },
           {
@@ -4510,7 +4510,7 @@
             "id": "Ibu menutup pintu. Pintunya tertutup. (閉める／閉まる)"
           },
           {
-            "kanji": "だれかが <ruby>電気<rt>でんき</rt></ruby>を つけました。<ruby>電気<rt>でんき</rt></ruby>が つきました。",
+            "kanji": "<ruby>誰<rt>だれ</rt></ruby>かが <ruby>電気<rt>でんき</rt></ruby>を つけました。<ruby>電気<rt>でんき</rt></ruby>が つきました。",
             "id": "Seseorang menyalakan lampu. Lampunya menyala. (つける／つく)"
           }
         ],

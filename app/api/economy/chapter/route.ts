@@ -11,6 +11,8 @@ import {
 import {
   getSessionUserId,
   grantReward,
+  hasVerifiedChapterCompletion,
+  isEconomyAdmin,
   recordCompletion,
   type EconomyState,
 } from "@/lib/server/economy";
@@ -84,7 +86,7 @@ export async function POST(request: Request) {
     typeof body?.bab === "number" && Number.isInteger(body.bab)
       ? body.bab
       : NaN;
-  if (!Number.isInteger(bab) || bab < 1 || bab > 87) {
+  if (!Number.isInteger(bab) || bab < 1 || bab > 91) {
     return jsonError(400, "INVALID_BAB");
   }
 
@@ -105,6 +107,21 @@ export async function POST(request: Request) {
   }
 
   try {
+    // Kunci urutan bab di server: non-admin hanya boleh mengerjakan bab yang
+    // sudah terbuka (bab sebelumnya terverifikasi lulus). Bab N3 (51+) butuh
+    // bab 50 Minna terverifikasi.
+    const isAdmin = await isEconomyAdmin(userId).catch(() => false);
+    if (!isAdmin) {
+      const requiredChapter = bab >= 51 ? 50 : bab - 1;
+      if (requiredChapter >= 1) {
+        const unlocked = await hasVerifiedChapterCompletion(
+          userId,
+          requiredChapter
+        );
+        if (!unlocked) return jsonError(409, "CHAPTER_LOCKED");
+      }
+    }
+
     const groups = await loadQuizGroups(bab);
     const group = groups.find((item) => Number(item.bab) === bab);
     if (!group) return jsonError(404, "QUIZ_NOT_FOUND");

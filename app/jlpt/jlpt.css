@@ -72,6 +72,33 @@
   100% { background-position: -200% 50%; }
 }
 
+/* Akari: kartu level berlatar terang, jadi teks putih diganti tinta gelap. */
+html[data-fude-theme="akari"] .jlpt-level-card {
+  box-shadow: 0 14px 34px -26px rgba(86, 56, 38, 0.45), inset 0 1px 0 rgb(255 255 255 / 0.6);
+}
+html[data-fude-theme="akari"] .jlpt-level-card__wash--h {
+  background: linear-gradient(90deg, rgb(255 249 243 / 0.95), rgb(255 249 243 / 0.72) 55%, rgb(255 249 243 / 0.3)) !important;
+}
+html[data-fude-theme="akari"] .jlpt-level-card__wash--v {
+  background: linear-gradient(0deg, rgb(255 249 243 / 0.98), rgb(255 249 243 / 0.82) 55%, rgb(255 249 243 / 0.42)) !important;
+}
+html[data-fude-theme="akari"] .jlpt-level-card .jlpt-level-card__level {
+  color: #342C2B !important;
+  text-shadow: none !important;
+}
+html[data-fude-theme="akari"] .fude-jlpt-page a.jlpt-level-card:hover .jlpt-level-card__level {
+  color: rgb(var(--fp-gold-bright)) !important;
+}
+html[data-fude-theme="akari"] .jlpt-level-card__subtitle,
+html[data-fude-theme="akari"] .jlpt-level-card__meta {
+  color: #342C2B;
+}
+html[data-fude-theme="akari"] .jlpt-level-card__pill {
+  border-color: rgba(102, 76, 65, 0.35);
+  background: rgba(255, 249, 243, 0.85);
+  color: rgb(var(--fp-gold));
+}
+
 .jlpt-set-card {
   position: relative;
   isolation: isolate;

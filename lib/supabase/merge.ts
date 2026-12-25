@@ -5,6 +5,11 @@ import type {
   FudeXpEvent,
 } from "../gamification";
 import type { IrodoriProgress, IrodoriRating } from "../irodori-progress";
+import type {
+  LessonBabProgress,
+  LessonPatternProgress,
+  LessonSessionsProgress,
+} from "../lesson-session-progress";
 import type { StudyProgress } from "../study-progress";
 import type {
   GachaSyncData,
@@ -136,6 +141,54 @@ function mergeXpEvents(
   return Array.from(events, ([id, amount]) => ({ id, amount }));
 }
 
+function normalizeLessonSessions(value: unknown): LessonSessionsProgress {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return {};
+  const result: LessonSessionsProgress = {};
+  for (const [bab, raw] of Object.entries(value as Record<string, unknown>)) {
+    if (!raw || typeof raw !== "object" || Array.isArray(raw)) continue;
+    const record = raw as Record<string, unknown>;
+    const completed: Record<string, LessonPatternProgress> = {};
+    if (record.completed && typeof record.completed === "object" && !Array.isArray(record.completed)) {
+      for (const [pattern, rawEntry] of Object.entries(record.completed as Record<string, unknown>)) {
+        if (!rawEntry || typeof rawEntry !== "object" || Array.isArray(rawEntry)) continue;
+        const entry = rawEntry as Record<string, unknown>;
+        completed[pattern] = {
+          bestScore: Math.min(100, safeNumber(entry.bestScore, 0)),
+          attempts: safeNumber(entry.attempts, 0),
+          lastAt: safeNumber(entry.lastAt, 0),
+        };
+      }
+    }
+    result[bab] = { current: safeNumber(record.current, 0), completed };
+  }
+  return result;
+}
+
+function mergeLessonSessions(local: LessonSessionsProgress, cloud: LessonSessionsProgress): LessonSessionsProgress {
+  const result: LessonSessionsProgress = {};
+  const babs = new Set([...Object.keys(local), ...Object.keys(cloud)]);
+  for (const bab of babs) {
+    const l: LessonBabProgress = local[bab] ?? { current: 0, completed: {} };
+    const c: LessonBabProgress = cloud[bab] ?? { current: 0, completed: {} };
+    const completed: Record<string, LessonPatternProgress> = {};
+    for (const pattern of new Set([...Object.keys(l.completed), ...Object.keys(c.completed)])) {
+      const le = l.completed[pattern];
+      const ce = c.completed[pattern];
+      if (!le) completed[pattern] = ce;
+      else if (!ce) completed[pattern] = le;
+      else {
+        completed[pattern] = {
+          bestScore: Math.max(le.bestScore, ce.bestScore),
+          attempts: Math.max(le.attempts, ce.attempts),
+          lastAt: Math.max(le.lastAt, ce.lastAt),
+        };
+      }
+    }
+    result[bab] = { current: l.current || c.current, completed };
+  }
+  return result;
+}
+
 function mergeProfile(
   local: FudeProfile,
   cloud: Record<string, unknown> | null,
@@ -154,6 +207,10 @@ function mergeProfile(
   const ownedGachaFrames = normalizeOwnedGachaFrames(
     cloud.ownedGachaFrames,
     local.ownedGachaFrames
+  );
+  const mergedLessonSessions = mergeLessonSessions(
+    normalizeLessonSessions(local.lessonSessions),
+    normalizeLessonSessions(cloud.lessonSessions)
   );
 
   const cloudProfile = {
@@ -288,6 +345,7 @@ function mergeProfile(
             };
           })()
         : (local.readingDisplay ?? undefined),
+    lessonSessions: mergedLessonSessions,
   };
 
   if (preferCloud) {
@@ -323,6 +381,7 @@ function mergeProfile(
     gachaSkipAnim: local.gachaSkipAnim ?? false,
     gachaPullCount: local.gachaPullCount ?? 1,
     readingDisplay: local.readingDisplay,
+    lessonSessions: normalizeLessonSessions(local.lessonSessions),
   };
 
   if (sameJson(localProfile, cloudProfile)) {
@@ -459,12 +518,20 @@ function mergeIrodoriProgress(
   return { completedLessons, selfEvaluations };
 }
 
+const EMPTY_GACHA_DATA: GachaSyncData = {
+  inventory: {
+    version: 2,
+    badges: {},
+    newBadgeIds: [],
+    updatedAt: 0,
+  },
+  history: [],
+};
+
 function normalizeCloudGacha(
   value: CloudFudeData["gachaData"]
 ): GachaSyncData {
-  if (!value) {
-    throw new Error("Data Gacha cloud tidak tersedia untuk proses penggabungan.");
-  }
+  if (!value) return EMPTY_GACHA_DATA;
 
   const inventory = value.inventory as GachaSyncData["inventory"] | null;
   const history = value.history;
@@ -480,9 +547,7 @@ function normalizeCloudGacha(
     typeof inventory.updatedAt !== "number" ||
     !Array.isArray(history)
   ) {
-    throw new Error(
-      "Format inventori atau riwayat Gacha di cloud tidak valid. Data lokal tidak diubah."
-    );
+    return EMPTY_GACHA_DATA;
   }
 
   return {
@@ -491,47 +556,13 @@ function normalizeCloudGacha(
   };
 }
 
-function mergeGachaData(
-  local: LocalFudeSnapshot,
-  cloud: CloudFudeData,
-  preferCloud: boolean
-): GachaSyncData {
-  const localData = local.gachaData;
-  const cloudData = cloud.gachaData
+function mergeGachaData(cloud: CloudFudeData): GachaSyncData {
+  // Inventori badge lama sudah tidak dipakai UI dan tabel fude_gacha_data
+  // dikunci read-only di server. Selalu pakai data cloud (atau kosong) agar
+  // data lokal lama tidak memicu konflik/error sinkronisasi.
+  return cloud.gachaData
     ? normalizeCloudGacha(cloud.gachaData)
-    : null;
-
-  if (preferCloud) {
-    return cloudData ?? {
-      inventory: {
-        version: 2,
-        badges: {},
-        newBadgeIds: [],
-        updatedAt: 0,
-      },
-      history: [],
-    };
-  }
-  if (!cloudData) return localData;
-  if (!local.stored.gacha) return cloudData;
-  if (sameJson(localData, cloudData)) return cloudData;
-
-  const baseline = local.gachaBaseline;
-  if (!baseline) {
-    throw new Error(
-      "Inventori Gacha lokal dan cloud berbeda, tetapi perangkat belum memiliki data pembanding sinkronisasi. Data tidak ditimpa; perlu pemeriksaan sebelum melanjutkan."
-    );
-  }
-
-  const localChanged = !sameJson(localData, baseline);
-  const cloudChanged = !sameJson(cloudData, baseline);
-
-  if (localChanged && !cloudChanged) return localData;
-  if (cloudChanged && !localChanged) return cloudData;
-
-  throw new Error(
-    "Inventori Gacha berubah di perangkat ini dan di cloud sejak sinkronisasi terakhir. Untuk mencegah badge atau riwayat summon hilang/terduplikasi, sinkronisasi dihentikan dan perlu rekonsiliasi data."
-  );
+    : EMPTY_GACHA_DATA;
 }
 
 export function mergeFudeData(
@@ -829,6 +860,6 @@ export function mergeFudeData(
       preferCloud
     ),
     studyProgress,
-    gachaData: mergeGachaData(local, cloud, preferCloud),
+    gachaData: mergeGachaData(cloud),
   };
 }

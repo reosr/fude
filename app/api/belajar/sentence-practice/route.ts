@@ -1,19 +1,26 @@
 import "server-only";
 
-import { readFile } from "node:fs/promises";
+import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { enforceApiRateLimit, jsonError } from "@/lib/api-security";
 
 type RawPracticeItem = { jp: string; id: string; distractors?: string[] };
 
-let bankPromise: Promise<Record<string, RawPracticeItem[]>> | null = null;
+let bankCache: { mtimeMs: number; promise: Promise<Record<string, RawPracticeItem[]>> } | null = null;
 
 async function readBank(): Promise<Record<string, RawPracticeItem[]>> {
-  if (!bankPromise) {
-    bankPromise = readFile(path.join(process.cwd(), "data", "sentence-practice.json"), "utf8")
-      .then((raw) => JSON.parse(raw) as Record<string, RawPracticeItem[]>);
+  const file = path.join(process.cwd(), "data", "sentence-practice.json");
+  const info = await stat(file);
+  // Muat ulang bila berkas bank berubah, supaya hasil edit data langsung terpakai.
+  if (!bankCache || bankCache.mtimeMs !== info.mtimeMs) {
+    bankCache = {
+      mtimeMs: info.mtimeMs,
+      promise: readFile(file, "utf8").then(
+        (raw) => JSON.parse(raw) as Record<string, RawPracticeItem[]>,
+      ),
+    };
   }
-  return bankPromise;
+  return bankCache.promise;
 }
 
 export async function GET(request: Request) {
@@ -29,7 +36,9 @@ export async function GET(request: Request) {
     return jsonError(400, "BAB_INVALID");
   }
   const bab = Number(rawBab);
-  if (!Number.isSafeInteger(bab) || bab < 1 || bab > 50) {
+  // Bank kalimat latihan berisi bab 1–50; bab N3 (51–91) memakai bank kosong
+  // dan latihannya dibangun dari contoh materi di sisi klien.
+  if (!Number.isSafeInteger(bab) || bab < 1 || bab > 91) {
     return jsonError(400, "BAB_INVALID");
   }
 
@@ -43,7 +52,7 @@ export async function GET(request: Request) {
 
     return Response.json(
       { ok: true, bab, items },
-      { headers: { "Cache-Control": "private, max-age=300" } }
+      { headers: { "Cache-Control": "no-store" } }
     );
   } catch (error) {
     console.error("Gagal memuat sentence-practice:", error);

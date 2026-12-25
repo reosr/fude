@@ -1,0 +1,6602 @@
+{
+  "一": {
+    "word": "一つ",
+    "kana": "ひとつ",
+    "meaning": "satu (benda)"
+  },
+  "丁": {
+    "word": "丁寧形",
+    "kana": "ていねいけい",
+    "meaning": "bentuk sopan"
+  },
+  "七": {
+    "word": "七つ",
+    "kana": "ななつ",
+    "meaning": "tujuh buah"
+  },
+  "万": {
+    "word": "万",
+    "kana": "まん",
+    "meaning": "sepuluh ribu"
+  },
+  "丈": {
+    "word": "丈夫な",
+    "kana": "じょうぶな",
+    "meaning": "kuat; kokoh"
+  },
+  "三": {
+    "word": "三つ",
+    "kana": "みっつ",
+    "meaning": "tiga (benda)"
+  },
+  "上": {
+    "word": "上",
+    "kana": "うえ",
+    "meaning": "atas"
+  },
+  "下": {
+    "word": "下",
+    "kana": "した",
+    "meaning": "bawah"
+  },
+  "不": {
+    "word": "不便",
+    "kana": "ふべん",
+    "meaning": "tidak praktis; merepotkan"
+  },
+  "与": {
+    "word": "与える",
+    "kana": "あたえる",
+    "meaning": "memberikan"
+  },
+  "世": {
+    "word": "世界",
+    "kana": "せかい",
+    "meaning": "dunia"
+  },
+  "丘": {
+    "word": "砂丘",
+    "kana": "さきゅう",
+    "meaning": "Bukit pasir"
+  },
+  "両": {
+    "word": "両親",
+    "kana": "りょうしん",
+    "meaning": "orang tua"
+  },
+  "並": {
+    "word": "並べます",
+    "kana": "ならべます",
+    "meaning": "menyusun"
+  },
+  "中": {
+    "word": "中",
+    "kana": "なか",
+    "meaning": "dalam"
+  },
+  "丸": {
+    "word": "丸",
+    "kana": "まる",
+    "meaning": "lingkaran; tanda bulat"
+  },
+  "主": {
+    "word": "主張する",
+    "kana": "しゅちょうする",
+    "meaning": "menegaskan; menyatakan pendapat"
+  },
+  "丼": {
+    "word": "牛丼",
+    "kana": "ぎゅうどん",
+    "meaning": "gyudon; nasi dengan daging sapi"
+  },
+  "久": {
+    "word": "永久",
+    "kana": "えいきゅう",
+    "meaning": "selamanya; kekal"
+  },
+  "乗": {
+    "word": "乗る",
+    "kana": "のる",
+    "meaning": "naik (kendaraan)"
+  },
+  "九": {
+    "word": "九つ",
+    "kana": "ここのつ",
+    "meaning": "sembilan buah"
+  },
+  "乱": {
+    "word": "混乱する",
+    "kana": "こんらんする",
+    "meaning": "menjadi bingung; mengalami kekacauan"
+  },
+  "乳": {
+    "word": "牛乳",
+    "kana": "ぎゅうにゅう",
+    "meaning": "susu"
+  },
+  "乾": {
+    "word": "乾杯",
+    "kana": "かんぱい",
+    "meaning": "bersulang"
+  },
+  "了": {
+    "word": "完了する",
+    "kana": "かんりょうする",
+    "meaning": "menyelesaikan; selesai"
+  },
+  "予": {
+    "word": "予定",
+    "kana": "よてい",
+    "meaning": "rencana"
+  },
+  "争": {
+    "word": "戦争",
+    "kana": "せんそう",
+    "meaning": "perang"
+  },
+  "事": {
+    "word": "事",
+    "kana": "こと",
+    "meaning": "hal; perkara"
+  },
+  "二": {
+    "word": "二つ",
+    "kana": "ふたつ",
+    "meaning": "dua (benda)"
+  },
+  "互": {
+    "word": "お互い",
+    "kana": "おたがい",
+    "meaning": "satu sama lain"
+  },
+  "五": {
+    "word": "五",
+    "kana": "",
+    "meaning": "lima"
+  },
+  "井": {
+    "word": "井",
+    "kana": "",
+    "meaning": "sumur"
+  },
+  "亡": {
+    "word": "亡くなります",
+    "kana": "なくなります",
+    "meaning": "meninggal dunia"
+  },
+  "交": {
+    "word": "交通",
+    "kana": "こうつう",
+    "meaning": "lalu lintas; transportasi"
+  },
+  "京": {
+    "word": "東京",
+    "kana": "とうきょう",
+    "meaning": "Tokyo"
+  },
+  "人": {
+    "word": "人",
+    "kana": "ひと",
+    "meaning": "orang"
+  },
+  "今": {
+    "word": "今",
+    "kana": "いま",
+    "meaning": "sekarang"
+  },
+  "介": {
+    "word": "紹介します",
+    "kana": "しょうかいします",
+    "meaning": "memperkenalkan"
+  },
+  "仕": {
+    "word": "仕事",
+    "kana": "しごと",
+    "meaning": "pekerjaan"
+  },
+  "他": {
+    "word": "他に",
+    "kana": "ほかに",
+    "meaning": "selain itu; yang lain"
+  },
+  "付": {
+    "word": "受付",
+    "kana": "うけつけ",
+    "meaning": "resepsionis"
+  },
+  "代": {
+    "word": "現代",
+    "kana": "げんだい",
+    "meaning": "zaman modern; masa kini"
+  },
+  "令": {
+    "word": "命令します",
+    "kana": "めいれいします",
+    "meaning": "memerintah"
+  },
+  "以": {
+    "word": "以上です。",
+    "kana": "いじょうです。",
+    "meaning": "sekian; itu saja"
+  },
+  "仮": {
+    "word": "仮説",
+    "kana": "かせつ",
+    "meaning": "hipotesis; dugaan sementara"
+  },
+  "仲": {
+    "word": "仲",
+    "kana": "なか",
+    "meaning": "hubungan; keakraban (antarorang)"
+  },
+  "件": {
+    "word": "条件",
+    "kana": "じょうけん",
+    "meaning": "syarat"
+  },
+  "任": {
+    "word": "責任",
+    "kana": "せきにん",
+    "meaning": "tanggung jawab"
+  },
+  "企": {
+    "word": "企業",
+    "kana": "きぎょう",
+    "meaning": "perusahaan; badan usaha"
+  },
+  "休": {
+    "word": "連休",
+    "kana": "れんきゅう",
+    "meaning": "libur beberapa hari berturut-turut"
+  },
+  "会": {
+    "word": "会社",
+    "kana": "かいしゃ",
+    "meaning": "perusahaan"
+  },
+  "伝": {
+    "word": "手伝う",
+    "kana": "てつだう",
+    "meaning": "membantu"
+  },
+  "伸": {
+    "word": "伸びる",
+    "kana": "のびる",
+    "meaning": "bertambah; berkembang"
+  },
+  "伺": {
+    "word": "伺います",
+    "kana": "うかがいます",
+    "meaning": "bertanya/berkunjung (rendah hati)"
+  },
+  "似": {
+    "word": "似ます",
+    "kana": "にます",
+    "meaning": "mirip"
+  },
+  "位": {
+    "word": "位",
+    "kana": "い",
+    "meaning": "peringkat ke-~"
+  },
+  "低": {
+    "word": "低い",
+    "kana": "ひくい",
+    "meaning": "rendah"
+  },
+  "住": {
+    "word": "住所",
+    "kana": "じゅうしょ",
+    "meaning": "alamat"
+  },
+  "体": {
+    "word": "体",
+    "kana": "からだ",
+    "meaning": "tubuh"
+  },
+  "何": {
+    "word": "何",
+    "kana": "なん",
+    "meaning": "apa"
+  },
+  "作": {
+    "word": "作る",
+    "kana": "つくる",
+    "meaning": "membuat"
+  },
+  "使": {
+    "word": "使う",
+    "kana": "つかう",
+    "meaning": "menggunakan; memakai"
+  },
+  "例": {
+    "word": "例外",
+    "kana": "れいがい",
+    "meaning": "pengecualian"
+  },
+  "供": {
+    "word": "子供",
+    "kana": "こども",
+    "meaning": "anak"
+  },
+  "依": {
+    "word": "依頼する",
+    "kana": "いらいする",
+    "meaning": "meminta; memohon bantuan"
+  },
+  "価": {
+    "word": "物価",
+    "kana": "ぶっか",
+    "meaning": "harga barang; tingkat harga"
+  },
+  "便": {
+    "word": "便",
+    "kana": "びん",
+    "meaning": "penerbangan; nomor penerbangan"
+  },
+  "係": {
+    "word": "関係",
+    "kana": "かんけい",
+    "meaning": "hubungan; keterkaitan"
+  },
+  "保": {
+    "word": "保険証",
+    "kana": "ほけんしょう",
+    "meaning": "kartu asuransi kesehatan"
+  },
+  "信": {
+    "word": "信号",
+    "kana": "しんごう",
+    "meaning": "lampu lalu lintas"
+  },
+  "修": {
+    "word": "修理する",
+    "kana": "しゅうりする",
+    "meaning": "memperbaiki"
+  },
+  "俳": {
+    "word": "俳優",
+    "kana": "はいゆう",
+    "meaning": "Aktor"
+  },
+  "個": {
+    "word": "個",
+    "kana": "こ",
+    "meaning": "penghitung benda kecil"
+  },
+  "倒": {
+    "word": "倒れます",
+    "kana": "たおれます",
+    "meaning": "roboh; tumbang; jatuh ke samping atau ke tanah"
+  },
+  "候": {
+    "word": "天候",
+    "kana": "てんこう",
+    "meaning": "cuaca; kondisi cuaca"
+  },
+  "借": {
+    "word": "借ります",
+    "kana": "かります",
+    "meaning": "meminjam"
+  },
+  "値": {
+    "word": "値段",
+    "kana": "ねだん",
+    "meaning": "harga"
+  },
+  "偉": {
+    "word": "偉い",
+    "kana": "えらい",
+    "meaning": "hebat; terhormat; patut dihargai"
+  },
+  "停": {
+    "word": "バス停",
+    "kana": "バスてい",
+    "meaning": "halte bus"
+  },
+  "健": {
+    "word": "健康",
+    "kana": "けんこう",
+    "meaning": "kesehatan; kondisi tubuh yang sehat"
+  },
+  "側": {
+    "word": "側",
+    "kana": "",
+    "meaning": "sisi"
+  },
+  "偽": {
+    "word": "偽物",
+    "kana": "にせもの",
+    "meaning": "barang palsu"
+  },
+  "傘": {
+    "word": "傘",
+    "kana": "かさ",
+    "meaning": "payung"
+  },
+  "備": {
+    "word": "準備",
+    "kana": "じゅんび",
+    "meaning": "persiapan"
+  },
+  "催": {
+    "word": "開催する",
+    "kana": "かいさいする",
+    "meaning": "Menyelenggarakan acara"
+  },
+  "傷": {
+    "word": "傷",
+    "kana": "きず",
+    "meaning": "luka; goresan"
+  },
+  "傾": {
+    "word": "傾向",
+    "kana": "けいこう",
+    "meaning": "kecenderungan; tren"
+  },
+  "僅": {
+    "word": "僅か",
+    "kana": "わずか",
+    "meaning": "sedikit; hanya sejumlah kecil"
+  },
+  "働": {
+    "word": "働く",
+    "kana": "はたらく",
+    "meaning": "bekerja"
+  },
+  "像": {
+    "word": "映像",
+    "kana": "えいぞう",
+    "meaning": "gambar bergerak; video"
+  },
+  "僕": {
+    "word": "僕",
+    "kana": "ぼく",
+    "meaning": "saya (umumnya dipakai penutur laki-laki)"
+  },
+  "僚": {
+    "word": "同僚",
+    "kana": "どうりょう",
+    "meaning": "rekan kerja"
+  },
+  "儀": {
+    "word": "行儀",
+    "kana": "ぎょうぎ",
+    "meaning": "sopan santun; tata krama"
+  },
+  "億": {
+    "word": "億",
+    "kana": "おく",
+    "meaning": "seratus juta"
+  },
+  "優": {
+    "word": "優しい",
+    "kana": "やさしい",
+    "meaning": "baik/lembut"
+  },
+  "元": {
+    "word": "元気",
+    "kana": "げんき",
+    "meaning": "sehat; bersemangat (kata sifat-na)"
+  },
+  "兄": {
+    "word": "兄",
+    "kana": "あに",
+    "meaning": "kakak laki-laki (keluarga sendiri)"
+  },
+  "充": {
+    "word": "充電する",
+    "kana": "じゅうでんする",
+    "meaning": "mengisi daya baterai"
+  },
+  "先": {
+    "word": "先生",
+    "kana": "せんせい",
+    "meaning": "guru"
+  },
+  "光": {
+    "word": "観光する",
+    "kana": "かんこうする",
+    "meaning": "berwisata"
+  },
+  "免": {
+    "word": "免許",
+    "kana": "めんきょ",
+    "meaning": "SIM/izin"
+  },
+  "兎": {
+    "word": "兎",
+    "kana": "うさぎ",
+    "meaning": "kelinci"
+  },
+  "児": {
+    "word": "育児休暇",
+    "kana": "いくじきゅうか",
+    "meaning": "cuti untuk mengasuh anak"
+  },
+  "党": {
+    "word": "政党",
+    "kana": "せいとう",
+    "meaning": "partai politik"
+  },
+  "入": {
+    "word": "入口",
+    "kana": "いりぐち",
+    "meaning": "pintu masuk"
+  },
+  "全": {
+    "word": "全然",
+    "kana": "ぜんぜん",
+    "meaning": "sama sekali"
+  },
+  "八": {
+    "word": "八つ",
+    "kana": "やっつ",
+    "meaning": "delapan buah"
+  },
+  "公": {
+    "word": "公園",
+    "kana": "こうえん",
+    "meaning": "taman"
+  },
+  "六": {
+    "word": "六つ",
+    "kana": "むっつ",
+    "meaning": "enam buah"
+  },
+  "共": {
+    "word": "共通",
+    "kana": "きょうつう",
+    "meaning": "kesamaan; umum bagi beberapa pihak"
+  },
+  "具": {
+    "word": "道具",
+    "kana": "どうぐ",
+    "meaning": "alat"
+  },
+  "内": {
+    "word": "案内します",
+    "kana": "あんないします",
+    "meaning": "memandu"
+  },
+  "円": {
+    "word": "円",
+    "kana": "えん",
+    "meaning": "~yen"
+  },
+  "冊": {
+    "word": "冊",
+    "kana": "さつ",
+    "meaning": "kata penghitung untuk buku dan benda sejenis"
+  },
+  "再": {
+    "word": "再来週",
+    "kana": "さらいしゅう",
+    "meaning": "dua minggu lagi"
+  },
+  "冗": {
+    "word": "冗談",
+    "kana": "じょうだん",
+    "meaning": "lelucon; senda gurau"
+  },
+  "写": {
+    "word": "写真",
+    "kana": "しゃしん",
+    "meaning": "foto"
+  },
+  "冬": {
+    "word": "冬",
+    "kana": "ふゆ",
+    "meaning": "musim dingin"
+  },
+  "冷": {
+    "word": "冷房",
+    "kana": "れいぼう",
+    "meaning": "pendingin ruangan"
+  },
+  "凍": {
+    "word": "凍る",
+    "kana": "こおる",
+    "meaning": "membeku"
+  },
+  "処": {
+    "word": "処理する",
+    "kana": "しょりする",
+    "meaning": "mengolah; menangani"
+  },
+  "凶": {
+    "word": "凶作",
+    "kana": "きょうさく",
+    "meaning": "gagal panen berat; hasil panen sangat buruk"
+  },
+  "出": {
+    "word": "出口",
+    "kana": "でぐち",
+    "meaning": "pintu keluar"
+  },
+  "分": {
+    "word": "随分",
+    "kana": "ずいぶん",
+    "meaning": "cukup; sangat"
+  },
+  "切": {
+    "word": "切符",
+    "kana": "きっぷ",
+    "meaning": "tiket"
+  },
+  "刊": {
+    "word": "週刊誌",
+    "kana": "しゅうかんし",
+    "meaning": "majalah mingguan"
+  },
+  "刑": {
+    "word": "刑事",
+    "kana": "けいじ",
+    "meaning": "detektif kepolisian"
+  },
+  "列": {
+    "word": "列車",
+    "kana": "れっしゃ",
+    "meaning": "kereta api"
+  },
+  "初": {
+    "word": "初め",
+    "kana": "はじめ",
+    "meaning": "awal; permulaan"
+  },
+  "判": {
+    "word": "判子",
+    "kana": "はんこ",
+    "meaning": "stempel atau cap pribadi yang digunakan sebagai tanda pengesahan"
+  },
+  "別": {
+    "word": "特別な",
+    "kana": "とくべつな",
+    "meaning": "khusus; istimewa"
+  },
+  "利": {
+    "word": "利用します",
+    "kana": "りようします",
+    "meaning": "menggunakan; memanfaatkan"
+  },
+  "到": {
+    "word": "到着します",
+    "kana": "とうちゃくします",
+    "meaning": "tiba"
+  },
+  "制": {
+    "word": "制度",
+    "kana": "せいど",
+    "meaning": "sistem; institusi"
+  },
+  "刷": {
+    "word": "印刷する",
+    "kana": "いんさつする",
+    "meaning": "mencetak"
+  },
+  "券": {
+    "word": "入場券",
+    "kana": "にゅうじょうけん",
+    "meaning": "tiket masuk"
+  },
+  "刺": {
+    "word": "名刺",
+    "kana": "めいし",
+    "meaning": "kartu nama"
+  },
+  "刻": {
+    "word": "時刻表",
+    "kana": "じこくひょう",
+    "meaning": "jadwal kereta/bus"
+  },
+  "則": {
+    "word": "規則",
+    "kana": "きそく",
+    "meaning": "peraturan"
+  },
+  "削": {
+    "word": "削除",
+    "kana": "さくじょ",
+    "meaning": "penghapusan"
+  },
+  "前": {
+    "word": "前",
+    "kana": "まえ",
+    "meaning": "depan"
+  },
+  "剣": {
+    "word": "剣道",
+    "kana": "けんどう",
+    "meaning": "kendō; seni bela diri Jepang menggunakan pedang bambu"
+  },
+  "剤": {
+    "word": "薬剤師",
+    "kana": "やくざいし",
+    "meaning": "apoteker"
+  },
+  "割": {
+    "word": "割引",
+    "kana": "わりびき",
+    "meaning": "diskon; potongan harga"
+  },
+  "劇": {
+    "word": "劇",
+    "kana": "げき",
+    "meaning": "drama; pertunjukan"
+  },
+  "力": {
+    "word": "力",
+    "kana": "ちから",
+    "meaning": "tenaga; kekuatan"
+  },
+  "功": {
+    "word": "成功します",
+    "kana": "せいこうします",
+    "meaning": "berhasil; sukses"
+  },
+  "加": {
+    "word": "参加します",
+    "kana": "さんかします",
+    "meaning": "berpartisipasi"
+  },
+  "助": {
+    "word": "助かります",
+    "kana": "たすかります",
+    "meaning": "tertolong; sangat membantu"
+  },
+  "努": {
+    "word": "努力",
+    "kana": "どりょく",
+    "meaning": "usaha; upaya"
+  },
+  "労": {
+    "word": "苦労する",
+    "kana": "くろうする",
+    "meaning": "bersusah payah; mengalami kesulitan"
+  },
+  "効": {
+    "word": "効果",
+    "kana": "こうか",
+    "meaning": "efek; khasiat"
+  },
+  "勉": {
+    "word": "勉強します",
+    "kana": "べんきょうします",
+    "meaning": "belajar"
+  },
+  "動": {
+    "word": "動物",
+    "kana": "どうぶつ",
+    "meaning": "hewan"
+  },
+  "務": {
+    "word": "事務所",
+    "kana": "じむしょ",
+    "meaning": "kantor"
+  },
+  "勝": {
+    "word": "勝ちます",
+    "kana": "かちます",
+    "meaning": "menang"
+  },
+  "募": {
+    "word": "募集中",
+    "kana": "ぼしゅうちゅう",
+    "meaning": "sedang membuka pendaftaran/mencari peserta"
+  },
+  "勢": {
+    "word": "大勢",
+    "kana": "おおぜい",
+    "meaning": "banyak orang; sejumlah besar orang"
+  },
+  "勤": {
+    "word": "転勤",
+    "kana": "てんきん",
+    "meaning": "mutasi kerja"
+  },
+  "勧": {
+    "word": "勧める",
+    "kana": "すすめる",
+    "meaning": "menyarankan; merekomendasikan"
+  },
+  "匂": {
+    "word": "匂いがします",
+    "kana": "においがします",
+    "meaning": "tercium bau"
+  },
+  "包": {
+    "word": "包みます",
+    "kana": "つつみます",
+    "meaning": "membungkus"
+  },
+  "化": {
+    "word": "文化",
+    "kana": "ぶんか",
+    "meaning": "budaya"
+  },
+  "北": {
+    "word": "北",
+    "kana": "きた",
+    "meaning": "utara"
+  },
+  "匹": {
+    "word": "匹",
+    "kana": "",
+    "meaning": "satuan penghitung hewan kecil"
+  },
+  "区": {
+    "word": "区別する",
+    "kana": "くべつする",
+    "meaning": "membedakan"
+  },
+  "医": {
+    "word": "医者",
+    "kana": "いしゃ",
+    "meaning": "dokter"
+  },
+  "十": {
+    "word": "十",
+    "kana": "とお",
+    "meaning": "sepuluh (hitungan umum)"
+  },
+  "千": {
+    "word": "千",
+    "kana": "せん",
+    "meaning": "seribu"
+  },
+  "午": {
+    "word": "午前",
+    "kana": "ごぜん",
+    "meaning": "AM / pagi"
+  },
+  "半": {
+    "word": "半",
+    "kana": "はん",
+    "meaning": "setengah"
+  },
+  "卒": {
+    "word": "卒業します",
+    "kana": "そつぎょうします",
+    "meaning": "lulus dari sekolah atau universitas"
+  },
+  "卓": {
+    "word": "食卓",
+    "kana": "しょくたく",
+    "meaning": "meja makan"
+  },
+  "協": {
+    "word": "協力",
+    "kana": "きょうりょく",
+    "meaning": "kerja sama"
+  },
+  "南": {
+    "word": "南",
+    "kana": "みなみ",
+    "meaning": "selatan"
+  },
+  "単": {
+    "word": "簡単",
+    "kana": "かんたん",
+    "meaning": "mudah; sederhana"
+  },
+  "博": {
+    "word": "博物館",
+    "kana": "はくぶつかん",
+    "meaning": "Museum"
+  },
+  "占": {
+    "word": "占める",
+    "kana": "しめる",
+    "meaning": "menempati; mengambil porsi"
+  },
+  "印": {
+    "word": "矢印",
+    "kana": "やじるし",
+    "meaning": "tanda panah"
+  },
+  "危": {
+    "word": "危険",
+    "kana": "きけん",
+    "meaning": "bahaya; berbahaya (kata benda/kata sifat-na)"
+  },
+  "却": {
+    "word": "返却する",
+    "kana": "へんきゃくする",
+    "meaning": "mengembalikan barang yang dipinjam"
+  },
+  "卵": {
+    "word": "卵",
+    "kana": "たまご",
+    "meaning": "telur"
+  },
+  "厚": {
+    "word": "厚い",
+    "kana": "あつい",
+    "meaning": "tebal"
+  },
+  "原": {
+    "word": "原料",
+    "kana": "げんりょう",
+    "meaning": "bahan mentah; bahan dasar untuk membuat suatu produk"
+  },
+  "厨": {
+    "word": "厨房",
+    "kana": "ちゅうぼう",
+    "meaning": "dapur tempat makanan disiapkan, terutama di restoran"
+  },
+  "厳": {
+    "word": "厳しい",
+    "kana": "きびしい",
+    "meaning": "ketat; keras"
+  },
+  "去": {
+    "word": "去年",
+    "kana": "きょねん",
+    "meaning": "tahun lalu"
+  },
+  "参": {
+    "word": "参ります",
+    "kana": "まいります",
+    "meaning": "pergi/datang (rendah hati)"
+  },
+  "及": {
+    "word": "及ぼす",
+    "kana": "およぼす",
+    "meaning": "memberikan; menimbulkan (pengaruh)"
+  },
+  "友": {
+    "word": "友達",
+    "kana": "ともだち",
+    "meaning": "teman"
+  },
+  "反": {
+    "word": "反対",
+    "kana": "はんたい",
+    "meaning": "penolakan; menentang"
+  },
+  "収": {
+    "word": "収入",
+    "kana": "しゅうにゅう",
+    "meaning": "pendapatan"
+  },
+  "叔": {
+    "word": "叔父",
+    "kana": "おじ",
+    "meaning": "paman saya"
+  },
+  "取": {
+    "word": "取る",
+    "kana": "とる",
+    "meaning": "mengambil"
+  },
+  "受": {
+    "word": "受付",
+    "kana": "うけつけ",
+    "meaning": "resepsionis"
+  },
+  "口": {
+    "word": "口",
+    "kana": "くち",
+    "meaning": "mulut"
+  },
+  "古": {
+    "word": "古い",
+    "kana": "ふるい",
+    "meaning": "lama/tua"
+  },
+  "句": {
+    "word": "文句",
+    "kana": "もんく",
+    "meaning": "keluhan; keberatan"
+  },
+  "叫": {
+    "word": "叫ぶ",
+    "kana": "さけぶ",
+    "meaning": "berteriak"
+  },
+  "召": {
+    "word": "召し上がります",
+    "kana": "めしあがります",
+    "meaning": "makan/minum (hormat)"
+  },
+  "可": {
+    "word": "許可",
+    "kana": "きょか",
+    "meaning": "izin; persetujuan"
+  },
+  "台": {
+    "word": "一台",
+    "kana": "いちだい",
+    "meaning": "satu unit (mesin/kendaraan)"
+  },
+  "叱": {
+    "word": "叱ります",
+    "kana": "しかります",
+    "meaning": "memarahi; menegur dengan keras"
+  },
+  "史": {
+    "word": "歴史",
+    "kana": "れきし",
+    "meaning": "sejarah"
+  },
+  "右": {
+    "word": "右",
+    "kana": "みぎ",
+    "meaning": "kanan"
+  },
+  "叶": {
+    "word": "叶います",
+    "kana": "かないます",
+    "meaning": "terwujud; terkabul"
+  },
+  "号": {
+    "word": "番号",
+    "kana": "ばんごう",
+    "meaning": "nomor"
+  },
+  "司": {
+    "word": "お寿司",
+    "kana": "おすし",
+    "meaning": "sushi"
+  },
+  "各": {
+    "word": "各駅停車",
+    "kana": "かくえきていしゃ",
+    "meaning": "kereta lokal yang berhenti di setiap stasiun"
+  },
+  "合": {
+    "word": "試合",
+    "kana": "しあい",
+    "meaning": "pertandingan"
+  },
+  "同": {
+    "word": "同じ",
+    "kana": "おなじ",
+    "meaning": "sama; serupa"
+  },
+  "名": {
+    "word": "名刺",
+    "kana": "めいし",
+    "meaning": "kartu nama"
+  },
+  "吐": {
+    "word": "吐き気",
+    "kana": "はきけ",
+    "meaning": "rasa mual"
+  },
+  "向": {
+    "word": "向こう",
+    "kana": "むこう",
+    "meaning": "seberang; sisi lain; di sana"
+  },
+  "君": {
+    "word": "君",
+    "kana": "きみ",
+    "meaning": "kamu (akrab)"
+  },
+  "否": {
+    "word": "否定する",
+    "kana": "ひていする",
+    "meaning": "menyangkal; menolak"
+  },
+  "含": {
+    "word": "含む",
+    "kana": "ふくむ",
+    "meaning": "mencakup; mengandung"
+  },
+  "吸": {
+    "word": "吸います",
+    "kana": "すいます",
+    "meaning": "mengisap/merokok"
+  },
+  "吹": {
+    "word": "吹きます",
+    "kana": "ふきます",
+    "meaning": "bertiup"
+  },
+  "呂": {
+    "word": "風呂",
+    "kana": "ふろ",
+    "meaning": "bak mandi; tempat mandi"
+  },
+  "告": {
+    "word": "報告します",
+    "kana": "ほうこくします",
+    "meaning": "melaporkan"
+  },
+  "周": {
+    "word": "周囲",
+    "kana": "しゅうい",
+    "meaning": "sekitar; lingkungan sekeliling"
+  },
+  "味": {
+    "word": "味",
+    "kana": "あじ",
+    "meaning": "rasa"
+  },
+  "呼": {
+    "word": "呼ぶ",
+    "kana": "よぶ",
+    "meaning": "memanggil"
+  },
+  "命": {
+    "word": "一生懸命",
+    "kana": "いっしょうけんめい",
+    "meaning": "dengan sungguh-sungguh"
+  },
+  "和": {
+    "word": "和室",
+    "kana": "わしつ",
+    "meaning": "ruangan bergaya Jepang"
+  },
+  "咲": {
+    "word": "咲きます",
+    "kana": "さきます",
+    "meaning": "mekar; berbunga"
+  },
+  "咳": {
+    "word": "咳",
+    "kana": "せき",
+    "meaning": "batuk"
+  },
+  "品": {
+    "word": "製品",
+    "kana": "せいひん",
+    "meaning": "produk manufaktur"
+  },
+  "員": {
+    "word": "社員",
+    "kana": "しゃいん",
+    "meaning": "karyawan"
+  },
+  "唯": {
+    "word": "唯一",
+    "kana": "ゆいいつ",
+    "meaning": "satu-satunya; hanya satu"
+  },
+  "商": {
+    "word": "商品",
+    "kana": "しょうひん",
+    "meaning": "produk"
+  },
+  "問": {
+    "word": "問題",
+    "kana": "もんだい",
+    "meaning": "soal; masalah"
+  },
+  "善": {
+    "word": "改善する",
+    "kana": "かいぜんする",
+    "meaning": "memperbaiki; melakukan pembenahan"
+  },
+  "喉": {
+    "word": "喉",
+    "kana": "のど",
+    "meaning": "tenggorokan"
+  },
+  "喜": {
+    "word": "喜び",
+    "kana": "よろこび",
+    "meaning": "kegembiraan; sukacita"
+  },
+  "喧": {
+    "word": "喧嘩します",
+    "kana": "けんかします",
+    "meaning": "bertengkar; berselisih dengan orang lain"
+  },
+  "喫": {
+    "word": "喫茶店",
+    "kana": "きっさてん",
+    "meaning": "kedai kopi"
+  },
+  "営": {
+    "word": "営業",
+    "kana": "えいぎょう",
+    "meaning": "bisnis; kegiatan usaha"
+  },
+  "嘘": {
+    "word": "嘘",
+    "kana": "うそ",
+    "meaning": "kebohongan"
+  },
+  "嘩": {
+    "word": "喧嘩します",
+    "kana": "けんかします",
+    "meaning": "bertengkar; berselisih dengan orang lain"
+  },
+  "噂": {
+    "word": "噂",
+    "kana": "うわさ",
+    "meaning": "rumor/gosip"
+  },
+  "噛": {
+    "word": "噛みます",
+    "kana": "かみます",
+    "meaning": "mengunyah; menggigit"
+  },
+  "器": {
+    "word": "炊飯器",
+    "kana": "すいはんき",
+    "meaning": "penanak nasi; rice cooker"
+  },
+  "噴": {
+    "word": "噴火",
+    "kana": "ふんか",
+    "meaning": "letusan gunung berapi"
+  },
+  "四": {
+    "word": "四つ",
+    "kana": "よっつ",
+    "meaning": "empat buah"
+  },
+  "回": {
+    "word": "一回",
+    "kana": "いっかい",
+    "meaning": "satu kali"
+  },
+  "因": {
+    "word": "原因",
+    "kana": "げんいん",
+    "meaning": "penyebab"
+  },
+  "団": {
+    "word": "布団",
+    "kana": "ふとん",
+    "meaning": "futon; kasur Jepang"
+  },
+  "困": {
+    "word": "困ります",
+    "kana": "こまります",
+    "meaning": "mengalami kesulitan; berada dalam masalah"
+  },
+  "囲": {
+    "word": "範囲",
+    "kana": "はんい",
+    "meaning": "cakupan; rentang"
+  },
+  "図": {
+    "word": "図",
+    "kana": "ず",
+    "meaning": "gambar; diagram"
+  },
+  "国": {
+    "word": "国",
+    "kana": "くに",
+    "meaning": "negara"
+  },
+  "園": {
+    "word": "公園",
+    "kana": "こうえん",
+    "meaning": "taman"
+  },
+  "土": {
+    "word": "お土産",
+    "kana": "おみやげ",
+    "meaning": "oleh-oleh"
+  },
+  "圧": {
+    "word": "血圧",
+    "kana": "けつあつ",
+    "meaning": "tekanan darah"
+  },
+  "在": {
+    "word": "現在",
+    "kana": "げんざい",
+    "meaning": "saat ini; sekarang"
+  },
+  "地": {
+    "word": "地図",
+    "kana": "ちず",
+    "meaning": "peta"
+  },
+  "均": {
+    "word": "平均する",
+    "kana": "へいきんする",
+    "meaning": "merata-ratakan; menghitung rata-rata"
+  },
+  "坊": {
+    "word": "坊",
+    "kana": "",
+    "meaning": "anak laki-laki; biksu kecil"
+  },
+  "型": {
+    "word": "型",
+    "kana": "かた",
+    "meaning": "Tipe; model"
+  },
+  "埃": {
+    "word": "埃",
+    "kana": "ほこり",
+    "meaning": "debu"
+  },
+  "城": {
+    "word": "お城",
+    "kana": "おしろ",
+    "meaning": "kastel; istana"
+  },
+  "域": {
+    "word": "地域",
+    "kana": "ちいき",
+    "meaning": "wilayah; kawasan"
+  },
+  "培": {
+    "word": "栽培する",
+    "kana": "さいばいする",
+    "meaning": "membudidayakan; menanam dan merawat tanaman"
+  },
+  "基": {
+    "word": "基準",
+    "kana": "きじゅん",
+    "meaning": "standar; kriteria"
+  },
+  "堂": {
+    "word": "食堂",
+    "kana": "しょくどう",
+    "meaning": "kantin"
+  },
+  "堅": {
+    "word": "堅い",
+    "kana": "かたい",
+    "meaning": "teguh; kokoh (misalnya janji atau sikap)"
+  },
+  "報": {
+    "word": "情報",
+    "kana": "じょうほう",
+    "meaning": "informasi"
+  },
+  "場": {
+    "word": "牧場",
+    "kana": "ぼくじょう",
+    "meaning": "peternakan; padang penggembalaan"
+  },
+  "塀": {
+    "word": "塀",
+    "kana": "へい",
+    "meaning": "pagar tembok; tembok pembatas"
+  },
+  "塗": {
+    "word": "塗る",
+    "kana": "ぬる",
+    "meaning": "mengecat; mengoleskan"
+  },
+  "塩": {
+    "word": "塩",
+    "kana": "しお",
+    "meaning": "garam"
+  },
+  "塾": {
+    "word": "塾",
+    "kana": "じゅく",
+    "meaning": "lembaga les; bimbingan belajar"
+  },
+  "境": {
+    "word": "環境",
+    "kana": "かんきょう",
+    "meaning": "lingkungan"
+  },
+  "増": {
+    "word": "増えます",
+    "kana": "ふえます",
+    "meaning": "bertambah"
+  },
+  "壁": {
+    "word": "壁",
+    "kana": "かべ",
+    "meaning": "dinding"
+  },
+  "壊": {
+    "word": "壊れます",
+    "kana": "こわれます",
+    "meaning": "rusak"
+  },
+  "壌": {
+    "word": "土壌",
+    "kana": "どじょう",
+    "meaning": "tanah; lapisan tanah tempat tanaman tumbuh"
+  },
+  "士": {
+    "word": "弁護士",
+    "kana": "べんごし",
+    "meaning": "pengacara"
+  },
+  "声": {
+    "word": "声",
+    "kana": "こえ",
+    "meaning": "suara manusia"
+  },
+  "売": {
+    "word": "売店",
+    "kana": "ばいてん",
+    "meaning": "kios"
+  },
+  "変": {
+    "word": "大変",
+    "kana": "たいへん",
+    "meaning": "berat; sulit"
+  },
+  "夏": {
+    "word": "夏",
+    "kana": "なつ",
+    "meaning": "musim panas"
+  },
+  "夕": {
+    "word": "夕日",
+    "kana": "ゆうひ",
+    "meaning": "Matahari terbenam"
+  },
+  "外": {
+    "word": "外",
+    "kana": "そと",
+    "meaning": "luar"
+  },
+  "多": {
+    "word": "多い",
+    "kana": "おおい",
+    "meaning": "banyak"
+  },
+  "夜": {
+    "word": "夜",
+    "kana": "よる",
+    "meaning": "malam"
+  },
+  "夢": {
+    "word": "夢",
+    "kana": "ゆめ",
+    "meaning": "mimpi"
+  },
+  "大": {
+    "word": "大学",
+    "kana": "だいがく",
+    "meaning": "universitas"
+  },
+  "天": {
+    "word": "天気",
+    "kana": "てんき",
+    "meaning": "cuaca"
+  },
+  "太": {
+    "word": "太陽",
+    "kana": "たいよう",
+    "meaning": "matahari"
+  },
+  "夫": {
+    "word": "丈夫な",
+    "kana": "じょうぶな",
+    "meaning": "kuat; kokoh"
+  },
+  "失": {
+    "word": "失礼します",
+    "kana": "しつれいします",
+    "meaning": "permisi"
+  },
+  "奇": {
+    "word": "奇妙",
+    "kana": "きみょう",
+    "meaning": "aneh; ganjil"
+  },
+  "奈": {
+    "word": "奈",
+    "kana": "",
+    "meaning": "Nara (nama daerah)"
+  },
+  "奏": {
+    "word": "演奏",
+    "kana": "えんそう",
+    "meaning": "pertunjukan musik; permainan alat musik"
+  },
+  "契": {
+    "word": "契約する",
+    "kana": "けいやくする",
+    "meaning": "membuat perjanjian; mengontrak"
+  },
+  "奥": {
+    "word": "奥様",
+    "kana": "おくさま",
+    "meaning": "istri (sebutan hormat)"
+  },
+  "奨": {
+    "word": "奨学金",
+    "kana": "しょうがくきん",
+    "meaning": "beasiswa"
+  },
+  "女": {
+    "word": "女",
+    "kana": "おんな",
+    "meaning": "perempuan"
+  },
+  "好": {
+    "word": "好き",
+    "kana": "すき",
+    "meaning": "suka"
+  },
+  "妙": {
+    "word": "奇妙",
+    "kana": "きみょう",
+    "meaning": "aneh; ganjil"
+  },
+  "妹": {
+    "word": "妹",
+    "kana": "いもうと",
+    "meaning": "adik perempuan (keluarga sendiri)"
+  },
+  "姉": {
+    "word": "姉",
+    "kana": "あね",
+    "meaning": "kakak perempuan (keluarga sendiri)"
+  },
+  "始": {
+    "word": "始める",
+    "kana": "はじめる",
+    "meaning": "memulai"
+  },
+  "委": {
+    "word": "委員",
+    "kana": "いいん",
+    "meaning": "anggota komite"
+  },
+  "姻": {
+    "word": "婚姻届",
+    "kana": "こんいんとどけ",
+    "meaning": "formulir atau laporan resmi pencatatan pernikahan"
+  },
+  "姿": {
+    "word": "姿勢",
+    "kana": "しせい",
+    "meaning": "Posisi tubuh; sikap"
+  },
+  "娘": {
+    "word": "娘",
+    "kana": "",
+    "meaning": "anak perempuan; putri"
+  },
+  "婚": {
+    "word": "結婚式",
+    "kana": "けっこんしき",
+    "meaning": "upacara pernikahan"
+  },
+  "婦": {
+    "word": "夫婦",
+    "kana": "ふうふ",
+    "meaning": "suami istri; pasangan menikah"
+  },
+  "嫌": {
+    "word": "嫌い",
+    "kana": "きらい",
+    "meaning": "tidak suka"
+  },
+  "嬉": {
+    "word": "嬉しい",
+    "kana": "うれしい",
+    "meaning": "senang; gembira karena sesuatu yang menyenangkan terjadi"
+  },
+  "子": {
+    "word": "椅子",
+    "kana": "いす",
+    "meaning": "kursi"
+  },
+  "字": {
+    "word": "文字",
+    "kana": "もじ",
+    "meaning": "huruf; karakter tulisan"
+  },
+  "存": {
+    "word": "存じます",
+    "kana": "ぞんじます",
+    "meaning": "mengetahui (bentuk rendah hati)"
+  },
+  "季": {
+    "word": "季節",
+    "kana": "きせつ",
+    "meaning": "musim"
+  },
+  "学": {
+    "word": "学生",
+    "kana": "がくせい",
+    "meaning": "pelajar"
+  },
+  "孫": {
+    "word": "孫",
+    "kana": "まご",
+    "meaning": "cucu"
+  },
+  "宅": {
+    "word": "お宅",
+    "kana": "おたく",
+    "meaning": "rumah orang lain (sopan)"
+  },
+  "宇": {
+    "word": "宇宙",
+    "kana": "うちゅう",
+    "meaning": "luar angkasa"
+  },
+  "守": {
+    "word": "留守",
+    "kana": "るす",
+    "meaning": "sedang tidak ada di rumah"
+  },
+  "安": {
+    "word": "安い",
+    "kana": "やすい",
+    "meaning": "murah"
+  },
+  "完": {
+    "word": "完成",
+    "kana": "かんせい",
+    "meaning": "selesai"
+  },
+  "宗": {
+    "word": "宗教",
+    "kana": "しゅうきょう",
+    "meaning": "agama; kepercayaan keagamaan"
+  },
+  "官": {
+    "word": "警官",
+    "kana": "けいかん",
+    "meaning": "polisi; petugas kepolisian"
+  },
+  "宙": {
+    "word": "宇宙",
+    "kana": "うちゅう",
+    "meaning": "luar angkasa"
+  },
+  "定": {
+    "word": "定食",
+    "kana": "ていしょく",
+    "meaning": "menu paket; set makanan"
+  },
+  "宝": {
+    "word": "宝",
+    "kana": "たから",
+    "meaning": "harta karun"
+  },
+  "実": {
+    "word": "実は",
+    "kana": "じつは",
+    "meaning": "sebenarnya; sejujurnya"
+  },
+  "客": {
+    "word": "お客様",
+    "kana": "おきゃくさま",
+    "meaning": "pelanggan; tamu (sebutan sangat sopan)"
+  },
+  "宣": {
+    "word": "宣伝する",
+    "kana": "せんでんする",
+    "meaning": "mengiklankan; mempromosikan"
+  },
+  "室": {
+    "word": "教室",
+    "kana": "きょうしつ",
+    "meaning": "ruang kelas"
+  },
+  "害": {
+    "word": "被害",
+    "kana": "ひがい",
+    "meaning": "kerusakan; kerugian akibat suatu kejadian"
+  },
+  "家": {
+    "word": "家",
+    "kana": "いえ",
+    "meaning": "rumah"
+  },
+  "容": {
+    "word": "容易",
+    "kana": "ようい",
+    "meaning": "mudah; tidak sulit dilakukan"
+  },
+  "宿": {
+    "word": "宿題",
+    "kana": "しゅくだい",
+    "meaning": "pekerjaan rumah"
+  },
+  "寂": {
+    "word": "寂しい",
+    "kana": "さびしい",
+    "meaning": "sepi/kesepian"
+  },
+  "寄": {
+    "word": "お年寄り",
+    "kana": "おとしより",
+    "meaning": "orang lanjut usia"
+  },
+  "密": {
+    "word": "秘密",
+    "kana": "ひみつ",
+    "meaning": "rahasia"
+  },
+  "富": {
+    "word": "豊富",
+    "kana": "ほうふ",
+    "meaning": "melimpah; kaya akan"
+  },
+  "寒": {
+    "word": "寒い",
+    "kana": "さむい",
+    "meaning": "dingin (cuaca)"
+  },
+  "寝": {
+    "word": "寝ます",
+    "kana": "ねます",
+    "meaning": "tidur"
+  },
+  "察": {
+    "word": "警察",
+    "kana": "けいさつ",
+    "meaning": "polisi; kepolisian"
+  },
+  "寧": {
+    "word": "丁寧形",
+    "kana": "ていねいけい",
+    "meaning": "bentuk sopan"
+  },
+  "審": {
+    "word": "審査する",
+    "kana": "しんさする",
+    "meaning": "menilai; melakukan penjurian"
+  },
+  "寺": {
+    "word": "寺",
+    "kana": "てら",
+    "meaning": "kuil Buddha"
+  },
+  "対": {
+    "word": "反対",
+    "kana": "はんたい",
+    "meaning": "penolakan; menentang"
+  },
+  "寿": {
+    "word": "お寿司",
+    "kana": "おすし",
+    "meaning": "sushi"
+  },
+  "封": {
+    "word": "封筒",
+    "kana": "ふうとう",
+    "meaning": "amplop"
+  },
+  "専": {
+    "word": "専門",
+    "kana": "せんもん",
+    "meaning": "keahlian khusus; bidang spesialisasi"
+  },
+  "射": {
+    "word": "注射",
+    "kana": "ちゅうしゃ",
+    "meaning": "suntikan"
+  },
+  "将": {
+    "word": "将来",
+    "kana": "しょうらい",
+    "meaning": "masa depan"
+  },
+  "尊": {
+    "word": "尊敬語",
+    "kana": "そんけいご",
+    "meaning": "bahasa hormat"
+  },
+  "尋": {
+    "word": "尋ねる",
+    "kana": "たずねる",
+    "meaning": "bertanya; menanyakan"
+  },
+  "導": {
+    "word": "指導する",
+    "kana": "しどうする",
+    "meaning": "membimbing; mengarahkan"
+  },
+  "小": {
+    "word": "小説",
+    "kana": "しょうせつ",
+    "meaning": "novel"
+  },
+  "少": {
+    "word": "少し",
+    "kana": "すこし",
+    "meaning": "sedikit"
+  },
+  "就": {
+    "word": "就職",
+    "kana": "しゅうしょく",
+    "meaning": "mendapat pekerjaan"
+  },
+  "局": {
+    "word": "郵便局",
+    "kana": "ゆうびんきょく",
+    "meaning": "kantor pos"
+  },
+  "居": {
+    "word": "転居届",
+    "kana": "てんきょとどけ",
+    "meaning": "laporan resmi perubahan alamat dalam wilayah administrasi yang sama"
+  },
+  "届": {
+    "word": "届きます",
+    "kana": "とどきます",
+    "meaning": "sampai/terkirim"
+  },
+  "屋": {
+    "word": "部屋",
+    "kana": "へや",
+    "meaning": "kamar"
+  },
+  "展": {
+    "word": "展覧会",
+    "kana": "てんらんかい",
+    "meaning": "pameran"
+  },
+  "属": {
+    "word": "金属",
+    "kana": "きんぞく",
+    "meaning": "logam"
+  },
+  "履": {
+    "word": "履く",
+    "kana": "はく",
+    "meaning": "memakai (sepatu/celana/rok)"
+  },
+  "山": {
+    "word": "山",
+    "kana": "やま",
+    "meaning": "gunung"
+  },
+  "岩": {
+    "word": "岩",
+    "kana": "いわ",
+    "meaning": "batu (karang)"
+  },
+  "岸": {
+    "word": "海岸",
+    "kana": "かいがん",
+    "meaning": "pantai; pesisir; daerah di tepi laut"
+  },
+  "島": {
+    "word": "島",
+    "kana": "しま",
+    "meaning": "pulau"
+  },
+  "崩": {
+    "word": "土砂崩れ",
+    "kana": "どしゃくずれ",
+    "meaning": "tanah longsor"
+  },
+  "嵐": {
+    "word": "嵐",
+    "kana": "あらし",
+    "meaning": "badai; topan"
+  },
+  "川": {
+    "word": "川",
+    "kana": "かわ",
+    "meaning": "sungai"
+  },
+  "州": {
+    "word": "州",
+    "kana": "しゅう",
+    "meaning": "negara bagian; wilayah administratif bernama 州 (bergantung negara)"
+  },
+  "工": {
+    "word": "工場",
+    "kana": "こうじょう",
+    "meaning": "pabrik; tempat produksi barang"
+  },
+  "左": {
+    "word": "左",
+    "kana": "ひだり",
+    "meaning": "kiri"
+  },
+  "巨": {
+    "word": "巨大",
+    "kana": "きょだい",
+    "meaning": "raksasa; sangat besar"
+  },
+  "差": {
+    "word": "交差点",
+    "kana": "こうさてん",
+    "meaning": "persimpangan"
+  },
+  "市": {
+    "word": "市役所",
+    "kana": "しやくしょ",
+    "meaning": "balai kota"
+  },
+  "布": {
+    "word": "財布",
+    "kana": "さいふ",
+    "meaning": "dompet"
+  },
+  "希": {
+    "word": "希望する",
+    "kana": "きぼうする",
+    "meaning": "mengharapkan; mengajukan keinginan"
+  },
+  "師": {
+    "word": "教師",
+    "kana": "きょうし",
+    "meaning": "guru/pengajar"
+  },
+  "席": {
+    "word": "席",
+    "kana": "せき",
+    "meaning": "tempat duduk"
+  },
+  "帯": {
+    "word": "携帯",
+    "kana": "けいたい",
+    "meaning": "portabel; genggam ~, misalnya 携帯電話"
+  },
+  "帰": {
+    "word": "帰る",
+    "kana": "かえる",
+    "meaning": "pulang"
+  },
+  "帳": {
+    "word": "手帳",
+    "kana": "てちょう",
+    "meaning": "buku agenda"
+  },
+  "常": {
+    "word": "非常口",
+    "kana": "ひじょうぐち",
+    "meaning": "pintu darurat"
+  },
+  "帽": {
+    "word": "帽子",
+    "kana": "ぼうし",
+    "meaning": "topi"
+  },
+  "幅": {
+    "word": "幅",
+    "kana": "はば",
+    "meaning": "lebar; luas bentang"
+  },
+  "平": {
+    "word": "平和",
+    "kana": "へいわ",
+    "meaning": "perdamaian"
+  },
+  "年": {
+    "word": "年",
+    "kana": "ねん",
+    "meaning": "... tahun (durasi)"
+  },
+  "幸": {
+    "word": "幸せな",
+    "kana": "しあわせな",
+    "meaning": "bahagia"
+  },
+  "幹": {
+    "word": "新幹線",
+    "kana": "しんかんせん",
+    "meaning": "kereta cepat"
+  },
+  "幼": {
+    "word": "幼稚園",
+    "kana": "ようちえん",
+    "meaning": "taman kanak-kanak"
+  },
+  "広": {
+    "word": "広い",
+    "kana": "ひろい",
+    "meaning": "luas"
+  },
+  "床": {
+    "word": "床",
+    "kana": "ゆか",
+    "meaning": "lantai"
+  },
+  "底": {
+    "word": "徹底する",
+    "kana": "てっていする",
+    "meaning": "menjalankan secara menyeluruh"
+  },
+  "店": {
+    "word": "店",
+    "kana": "みせ",
+    "meaning": "toko"
+  },
+  "府": {
+    "word": "政府",
+    "kana": "せいふ",
+    "meaning": "pemerintah"
+  },
+  "度": {
+    "word": "一度",
+    "kana": "いちど",
+    "meaning": "sekali"
+  },
+  "座": {
+    "word": "座る",
+    "kana": "すわる",
+    "meaning": "duduk"
+  },
+  "庫": {
+    "word": "金庫",
+    "kana": "きんこ",
+    "meaning": "brankas; lemari besi"
+  },
+  "庭": {
+    "word": "庭",
+    "kana": "にわ",
+    "meaning": "Taman"
+  },
+  "康": {
+    "word": "健康",
+    "kana": "けんこう",
+    "meaning": "kesehatan; kondisi tubuh yang sehat"
+  },
+  "廃": {
+    "word": "廃棄物",
+    "kana": "はいきぶつ",
+    "meaning": "limbah; bahan buangan"
+  },
+  "廊": {
+    "word": "廊下",
+    "kana": "ろうか",
+    "meaning": "koridor"
+  },
+  "延": {
+    "word": "延期する",
+    "kana": "えんきする",
+    "meaning": "menunda; mengundurkan jadwal"
+  },
+  "建": {
+    "word": "建物",
+    "kana": "たてもの",
+    "meaning": "bangunan"
+  },
+  "弁": {
+    "word": "弁当",
+    "kana": "べんとう",
+    "meaning": "bekal kotak"
+  },
+  "式": {
+    "word": "式",
+    "kana": "しき",
+    "meaning": "upacara"
+  },
+  "引": {
+    "word": "引く",
+    "kana": "ひく",
+    "meaning": "menarik"
+  },
+  "弟": {
+    "word": "弟",
+    "kana": "おとうと",
+    "meaning": "adik laki-laki (keluarga sendiri)"
+  },
+  "弱": {
+    "word": "弱い",
+    "kana": "よわい",
+    "meaning": "lemah"
+  },
+  "張": {
+    "word": "出張",
+    "kana": "しゅっちょう",
+    "meaning": "perjalanan dinas"
+  },
+  "強": {
+    "word": "強い",
+    "kana": "つよい",
+    "meaning": "kuat"
+  },
+  "弾": {
+    "word": "弾きます",
+    "kana": "ひきます",
+    "meaning": "memainkan (alat musik)"
+  },
+  "当": {
+    "word": "本当",
+    "kana": "ほんとう",
+    "meaning": "kebenaran; sungguh"
+  },
+  "形": {
+    "word": "形",
+    "kana": "かたち",
+    "meaning": "bentuk"
+  },
+  "彰": {
+    "word": "表彰する",
+    "kana": "ひょうしょうする",
+    "meaning": "memberi penghargaan; memberikan apresiasi resmi"
+  },
+  "影": {
+    "word": "影響する",
+    "kana": "えいきょうする",
+    "meaning": "memengaruhi; berdampak pada"
+  },
+  "役": {
+    "word": "市役所",
+    "kana": "しやくしょ",
+    "meaning": "balai kota"
+  },
+  "彼": {
+    "word": "彼",
+    "kana": "",
+    "meaning": "dia (laki-laki); kekasih"
+  },
+  "往": {
+    "word": "往復",
+    "kana": "おうふく",
+    "meaning": "perjalanan pulang-pergi"
+  },
+  "待": {
+    "word": "待つ",
+    "kana": "まつ",
+    "meaning": "menunggu"
+  },
+  "律": {
+    "word": "法律",
+    "kana": "ほうりつ",
+    "meaning": "hukum"
+  },
+  "後": {
+    "word": "午後",
+    "kana": "ごご",
+    "meaning": "PM / sore"
+  },
+  "徐": {
+    "word": "徐行",
+    "kana": "じょこう",
+    "meaning": "jalan perlahan; melaju pelan"
+  },
+  "徒": {
+    "word": "生徒",
+    "kana": "せいと",
+    "meaning": "murid"
+  },
+  "従": {
+    "word": "従う",
+    "kana": "したがう",
+    "meaning": "mengikuti; mematuhi"
+  },
+  "得": {
+    "word": "納得",
+    "kana": "なっとく",
+    "meaning": "memahami/menerima"
+  },
+  "復": {
+    "word": "復習します",
+    "kana": "ふくしゅうします",
+    "meaning": "mengulang pelajaran"
+  },
+  "微": {
+    "word": "微妙",
+    "kana": "びみょう",
+    "meaning": "halus; samar; sulit dibedakan"
+  },
+  "徴": {
+    "word": "特徴",
+    "kana": "とくちょう",
+    "meaning": "ciri khas; karakteristik"
+  },
+  "徹": {
+    "word": "徹底する",
+    "kana": "てっていする",
+    "meaning": "menjalankan secara menyeluruh"
+  },
+  "心": {
+    "word": "心配",
+    "kana": "しんぱい",
+    "meaning": "khawatir; cemas (kata benda / kata sifat-na)"
+  },
+  "必": {
+    "word": "必ず",
+    "kana": "かならず",
+    "meaning": "pasti"
+  },
+  "志": {
+    "word": "意志",
+    "kana": "いし",
+    "meaning": "kehendak; tekad"
+  },
+  "忘": {
+    "word": "忘れる",
+    "kana": "わすれる",
+    "meaning": "lupa"
+  },
+  "忙": {
+    "word": "忙しい",
+    "kana": "いそがしい",
+    "meaning": "sibuk"
+  },
+  "応": {
+    "word": "応援",
+    "kana": "おうえん",
+    "meaning": "dukungan; sorakan"
+  },
+  "快": {
+    "word": "愉快",
+    "kana": "ゆかい",
+    "meaning": "menyenangkan; menggembirakan"
+  },
+  "念": {
+    "word": "残念",
+    "kana": "ざんねん",
+    "meaning": "sayang/disayangkan"
+  },
+  "怒": {
+    "word": "怒り",
+    "kana": "いかり",
+    "meaning": "kemarahan"
+  },
+  "怖": {
+    "word": "怖い",
+    "kana": "こわい",
+    "meaning": "takut"
+  },
+  "思": {
+    "word": "思い出す",
+    "kana": "おもいだす",
+    "meaning": "mengingat kembali"
+  },
+  "怠": {
+    "word": "怠ける",
+    "kana": "なまける",
+    "meaning": "bermalas-malasan; melalaikan kewajiban"
+  },
+  "急": {
+    "word": "急行",
+    "kana": "きゅうこう",
+    "meaning": "kereta cepat"
+  },
+  "性": {
+    "word": "男性",
+    "kana": "だんせい",
+    "meaning": "laki-laki; pria"
+  },
+  "怪": {
+    "word": "怪我",
+    "kana": "けが",
+    "meaning": "cedera; luka"
+  },
+  "恋": {
+    "word": "恋人",
+    "kana": "こいびと",
+    "meaning": "kekasih; pacar"
+  },
+  "恐": {
+    "word": "恐れる",
+    "kana": "おそれる",
+    "meaning": "takut; mengkhawatirkan"
+  },
+  "恥": {
+    "word": "恥ずかしい",
+    "kana": "はずかしい",
+    "meaning": "malu; merasa canggung atau segan karena suatu keadaan"
+  },
+  "息": {
+    "word": "息",
+    "kana": "いき",
+    "meaning": "napas"
+  },
+  "恵": {
+    "word": "知恵",
+    "kana": "ちえ",
+    "meaning": "kebijaksanaan; akal"
+  },
+  "悔": {
+    "word": "悔しい",
+    "kana": "くやしい",
+    "meaning": "kesal atau kecewa karena kalah/gagal"
+  },
+  "悟": {
+    "word": "覚悟する",
+    "kana": "かくごする",
+    "meaning": "bersiap secara mental; membulatkan tekad"
+  },
+  "患": {
+    "word": "患者",
+    "kana": "かんじゃ",
+    "meaning": "pasien; orang yang sedang menerima perawatan medis"
+  },
+  "悩": {
+    "word": "悩む",
+    "kana": "なやむ",
+    "meaning": "merasa khawatir; menghadapi masalah"
+  },
+  "悪": {
+    "word": "悪い",
+    "kana": "わるい",
+    "meaning": "buruk"
+  },
+  "悲": {
+    "word": "悲しい",
+    "kana": "かなしい",
+    "meaning": "sedih; merasa duka atau kehilangan"
+  },
+  "情": {
+    "word": "情報",
+    "kana": "じょうほう",
+    "meaning": "informasi"
+  },
+  "惑": {
+    "word": "迷惑",
+    "kana": "めいわく",
+    "meaning": "gangguan; kerepotan; menyusahkan"
+  },
+  "惜": {
+    "word": "惜しい",
+    "kana": "おしい",
+    "meaning": "Hampir berhasil; sedikit lagi"
+  },
+  "想": {
+    "word": "予想",
+    "kana": "よそう",
+    "meaning": "perkiraan; dugaan"
+  },
+  "愉": {
+    "word": "愉快",
+    "kana": "ゆかい",
+    "meaning": "menyenangkan; menggembirakan"
+  },
+  "意": {
+    "word": "意見",
+    "kana": "いけん",
+    "meaning": "pendapat"
+  },
+  "愛": {
+    "word": "愛情",
+    "kana": "あいじょう",
+    "meaning": "kasih sayang; afeksi"
+  },
+  "感": {
+    "word": "感謝します",
+    "kana": "かんしゃします",
+    "meaning": "berterima kasih"
+  },
+  "態": {
+    "word": "状態",
+    "kana": "じょうたい",
+    "meaning": "keadaan; kondisi"
+  },
+  "慌": {
+    "word": "慌てます",
+    "kana": "あわてます",
+    "meaning": "panik/tergesa-gesa"
+  },
+  "慎": {
+    "word": "慎重",
+    "kana": "しんちょう",
+    "meaning": "berhati-hati; cermat"
+  },
+  "慢": {
+    "word": "我慢する",
+    "kana": "がまんする",
+    "meaning": "menahan diri; menahan rasa sakit, keinginan, atau keadaan yang tidak nyaman"
+  },
+  "慣": {
+    "word": "習慣",
+    "kana": "しゅうかん",
+    "meaning": "kebiasaan"
+  },
+  "慮": {
+    "word": "遠慮なく",
+    "kana": "えんりょなく",
+    "meaning": "tanpa sungkan"
+  },
+  "憩": {
+    "word": "休憩します",
+    "kana": "きゅうけいします",
+    "meaning": "beristirahat"
+  },
+  "憲": {
+    "word": "憲法",
+    "kana": "けんぽう",
+    "meaning": "konstitusi; undang-undang dasar"
+  },
+  "憶": {
+    "word": "記憶する",
+    "kana": "きおくする",
+    "meaning": "mengingat; menyimpan dalam ingatan"
+  },
+  "懲": {
+    "word": "懲",
+    "kana": "",
+    "meaning": "menghukum; membuat jera"
+  },
+  "懸": {
+    "word": "一生懸命",
+    "kana": "いっしょうけんめい",
+    "meaning": "dengan sungguh-sungguh"
+  },
+  "成": {
+    "word": "成績",
+    "kana": "せいせき",
+    "meaning": "nilai; hasil"
+  },
+  "我": {
+    "word": "怪我",
+    "kana": "けが",
+    "meaning": "cedera; luka"
+  },
+  "戚": {
+    "word": "親戚",
+    "kana": "しんせき",
+    "meaning": "kerabat; saudara"
+  },
+  "戦": {
+    "word": "戦争",
+    "kana": "せんそう",
+    "meaning": "perang"
+  },
+  "戸": {
+    "word": "戸籍",
+    "kana": "こせき",
+    "meaning": "daftar resmi catatan keluarga di Jepang"
+  },
+  "戻": {
+    "word": "戻します",
+    "kana": "もどします",
+    "meaning": "mengembalikan ke tempat semula"
+  },
+  "房": {
+    "word": "暖房",
+    "kana": "だんぼう",
+    "meaning": "pemanas ruangan"
+  },
+  "所": {
+    "word": "住所",
+    "kana": "じゅうしょ",
+    "meaning": "alamat"
+  },
+  "手": {
+    "word": "手",
+    "kana": "て",
+    "meaning": "tangan"
+  },
+  "才": {
+    "word": "天才",
+    "kana": "てんさい",
+    "meaning": "jenius"
+  },
+  "打": {
+    "word": "打ちます",
+    "kana": "うちます",
+    "meaning": "mengetik (pada papan ketik); memukul"
+  },
+  "払": {
+    "word": "払います",
+    "kana": "はらいます",
+    "meaning": "membayar"
+  },
+  "扱": {
+    "word": "扱う",
+    "kana": "あつかう",
+    "meaning": "menangani; memperlakukan"
+  },
+  "批": {
+    "word": "批判する",
+    "kana": "ひはんする",
+    "meaning": "mengkritik"
+  },
+  "承": {
+    "word": "承認する",
+    "kana": "しょうにんする",
+    "meaning": "menyetujui; mengakui"
+  },
+  "技": {
+    "word": "演技",
+    "kana": "えんぎ",
+    "meaning": "akting; seni peran"
+  },
+  "投": {
+    "word": "投げます",
+    "kana": "なげます",
+    "meaning": "melempar"
+  },
+  "抗": {
+    "word": "抵抗する",
+    "kana": "ていこうする",
+    "meaning": "melawan; menentang; melakukan perlawanan"
+  },
+  "折": {
+    "word": "折れます",
+    "kana": "おれます",
+    "meaning": "patah (untuk benda yang memanjang)"
+  },
+  "抜": {
+    "word": "栓抜き",
+    "kana": "せんぬき",
+    "meaning": "pembuka botol"
+  },
+  "択": {
+    "word": "選択する",
+    "kana": "せんたくする",
+    "meaning": "memilih"
+  },
+  "抱": {
+    "word": "抱く",
+    "kana": "いだく",
+    "meaning": "memeluk; menyimpan perasaan atau harapan"
+  },
+  "抵": {
+    "word": "抵抗する",
+    "kana": "ていこうする",
+    "meaning": "melawan; menentang; melakukan perlawanan"
+  },
+  "押": {
+    "word": "押す",
+    "kana": "おす",
+    "meaning": "menekan; mendorong"
+  },
+  "担": {
+    "word": "担当する",
+    "kana": "たんとうする",
+    "meaning": "bertanggung jawab atas; menangani"
+  },
+  "拍": {
+    "word": "拍手する",
+    "kana": "はくしゅする",
+    "meaning": "bertepuk tangan"
+  },
+  "拘": {
+    "word": "拘禁刑",
+    "kana": "こうきんけい",
+    "meaning": "pidana kurungan di Jepang; menggantikan 懲役 dan 禁錮 sejak 1 Juni 2025"
+  },
+  "招": {
+    "word": "招待",
+    "kana": "しょうたい",
+    "meaning": "undangan"
+  },
+  "拝": {
+    "word": "拝見します",
+    "kana": "はいけんします",
+    "meaning": "melihat (rendah hati)"
+  },
+  "拠": {
+    "word": "証拠",
+    "kana": "しょうこ",
+    "meaning": "bukti"
+  },
+  "拡": {
+    "word": "拡大する",
+    "kana": "かくだいする",
+    "meaning": "memperluas; meluas"
+  },
+  "拭": {
+    "word": "拭きます",
+    "kana": "ふきます",
+    "meaning": "mengelap"
+  },
+  "拶": {
+    "word": "挨拶",
+    "kana": "あいさつ",
+    "meaning": "salam; sapaan"
+  },
+  "拾": {
+    "word": "拾います",
+    "kana": "ひろいます",
+    "meaning": "memungut; mengambil"
+  },
+  "持": {
+    "word": "持つ",
+    "kana": "もつ",
+    "meaning": "membawa; memegang"
+  },
+  "指": {
+    "word": "指輪",
+    "kana": "ゆびわ",
+    "meaning": "cincin; perhiasan yang dikenakan di jari"
+  },
+  "挑": {
+    "word": "挑戦する",
+    "kana": "ちょうせんする",
+    "meaning": "Mencoba tantangan"
+  },
+  "挙": {
+    "word": "選挙",
+    "kana": "せんきょ",
+    "meaning": "pemilihan umum; pemilu"
+  },
+  "挨": {
+    "word": "挨拶",
+    "kana": "あいさつ",
+    "meaning": "salam; sapaan"
+  },
+  "振": {
+    "word": "振り込む",
+    "kana": "ふりこむ",
+    "meaning": "mentransfer uang ke rekening"
+  },
+  "捕": {
+    "word": "捕まえます",
+    "kana": "つかまえます",
+    "meaning": "menangkap"
+  },
+  "捜": {
+    "word": "捜します",
+    "kana": "さがします",
+    "meaning": "mencari atau menelusuri"
+  },
+  "捨": {
+    "word": "捨てます",
+    "kana": "すてます",
+    "meaning": "membuang"
+  },
+  "捺": {
+    "word": "捺印する",
+    "kana": "なついんする",
+    "meaning": "membubuhkan cap atau stempel pada dokumen"
+  },
+  "掃": {
+    "word": "掃除",
+    "kana": "そうじ",
+    "meaning": "bersih-bersih; kegiatan membersihkan"
+  },
+  "授": {
+    "word": "授業",
+    "kana": "じゅぎょう",
+    "meaning": "pelajaran; kelas"
+  },
+  "掌": {
+    "word": "車掌",
+    "kana": "しゃしょう",
+    "meaning": "kondektur kereta"
+  },
+  "排": {
+    "word": "排水",
+    "kana": "はいすい",
+    "meaning": "saluran pembuangan air; drainase"
+  },
+  "掛": {
+    "word": "掛けます",
+    "kana": "かけます",
+    "meaning": "menggantung"
+  },
+  "採": {
+    "word": "採用",
+    "kana": "さいよう",
+    "meaning": "penerimaan atau perekrutan calon pekerja"
+  },
+  "探": {
+    "word": "探します",
+    "kana": "さがします",
+    "meaning": "mencari"
+  },
+  "接": {
+    "word": "直接",
+    "kana": "ちょくせつ",
+    "meaning": "secara langsung"
+  },
+  "推": {
+    "word": "推薦する",
+    "kana": "すいせんする",
+    "meaning": "merekomendasikan"
+  },
+  "掲": {
+    "word": "掲載する",
+    "kana": "けいさいする",
+    "meaning": "memuat tulisan atau gambar"
+  },
+  "掴": {
+    "word": "掴む",
+    "kana": "つかむ",
+    "meaning": "menggenggam; menangkap"
+  },
+  "描": {
+    "word": "描く",
+    "kana": "えがく",
+    "meaning": "Menggambar"
+  },
+  "提": {
+    "word": "提案する",
+    "kana": "ていあんする",
+    "meaning": "mengusulkan; mengajukan saran"
+  },
+  "揚": {
+    "word": "揚げる",
+    "kana": "あげる",
+    "meaning": "menggoreng dengan minyak banyak"
+  },
+  "換": {
+    "word": "換えます",
+    "kana": "かえます",
+    "meaning": "menukar"
+  },
+  "握": {
+    "word": "握手する",
+    "kana": "あくしゅする",
+    "meaning": "berjabat tangan"
+  },
+  "援": {
+    "word": "応援",
+    "kana": "おうえん",
+    "meaning": "dukungan; sorakan"
+  },
+  "損": {
+    "word": "損害",
+    "kana": "そんがい",
+    "meaning": "kerusakan; kerugian"
+  },
+  "携": {
+    "word": "携帯",
+    "kana": "けいたい",
+    "meaning": "portabel; genggam ~, misalnya 携帯電話"
+  },
+  "摘": {
+    "word": "摘",
+    "kana": "",
+    "meaning": "memetik; mengutip"
+  },
+  "撮": {
+    "word": "撮ります",
+    "kana": "とります",
+    "meaning": "memotret"
+  },
+  "撲": {
+    "word": "相撲",
+    "kana": "すもう",
+    "meaning": "sumo"
+  },
+  "操": {
+    "word": "操作",
+    "kana": "そうさ",
+    "meaning": "pengoperasian; tindakan mengendalikan alat atau mesin"
+  },
+  "支": {
+    "word": "支店",
+    "kana": "してん",
+    "meaning": "kantor cabang"
+  },
+  "改": {
+    "word": "改善する",
+    "kana": "かいぜんする",
+    "meaning": "memperbaiki; melakukan pembenahan"
+  },
+  "放": {
+    "word": "放送",
+    "kana": "ほうそう",
+    "meaning": "siaran"
+  },
+  "政": {
+    "word": "政治",
+    "kana": "せいじ",
+    "meaning": "politik"
+  },
+  "故": {
+    "word": "故郷",
+    "kana": "ふるさと",
+    "meaning": "kampung halaman; tanah kelahiran"
+  },
+  "救": {
+    "word": "救急車",
+    "kana": "きゅうきゅうしゃ",
+    "meaning": "ambulans"
+  },
+  "敗": {
+    "word": "失敗します",
+    "kana": "しっぱいします",
+    "meaning": "gagal; melakukan kesalahan"
+  },
+  "教": {
+    "word": "教師",
+    "kana": "きょうし",
+    "meaning": "guru/pengajar"
+  },
+  "敢": {
+    "word": "敢",
+    "kana": "",
+    "meaning": "berani"
+  },
+  "散": {
+    "word": "散歩する",
+    "kana": "さんぽする",
+    "meaning": "berjalan-jalan"
+  },
+  "敬": {
+    "word": "尊敬語",
+    "kana": "そんけいご",
+    "meaning": "bahasa hormat"
+  },
+  "数": {
+    "word": "数えます",
+    "kana": "かぞえます",
+    "meaning": "menghitung"
+  },
+  "整": {
+    "word": "整理します",
+    "kana": "せいりします",
+    "meaning": "merapikan; menata; mengatur agar tersusun"
+  },
+  "敷": {
+    "word": "風呂敷",
+    "kana": "ふろしき",
+    "meaning": "kain pembungkus serbaguna"
+  },
+  "文": {
+    "word": "作文",
+    "kana": "さくぶん",
+    "meaning": "karangan; tulisan"
+  },
+  "斎": {
+    "word": "葛飾北斎",
+    "kana": "かつしかほくさい",
+    "meaning": "Katsushika Hokusai (seniman ukiyo-e Jepang)"
+  },
+  "料": {
+    "word": "料理",
+    "kana": "りょうり",
+    "meaning": "masakan"
+  },
+  "斜": {
+    "word": "斜",
+    "kana": "",
+    "meaning": "miring"
+  },
+  "断": {
+    "word": "判断する",
+    "kana": "はんだんする",
+    "meaning": "menilai; memutuskan"
+  },
+  "新": {
+    "word": "新聞",
+    "kana": "しんぶん",
+    "meaning": "koran"
+  },
+  "方": {
+    "word": "方",
+    "kana": "かた",
+    "meaning": "orang (sebutan sopan untuk ひと)"
+  },
+  "施": {
+    "word": "実施する",
+    "kana": "じっしする",
+    "meaning": "melaksanakan; menerapkan"
+  },
+  "旅": {
+    "word": "旅行",
+    "kana": "りょこう",
+    "meaning": "perjalanan wisata"
+  },
+  "族": {
+    "word": "家族",
+    "kana": "かぞく",
+    "meaning": "keluarga"
+  },
+  "日": {
+    "word": "日",
+    "kana": "ひ",
+    "meaning": "hari; tanggal"
+  },
+  "旦": {
+    "word": "旦",
+    "kana": "",
+    "meaning": "fajar; Tahun Baru (元旦)"
+  },
+  "旧": {
+    "word": "復旧する",
+    "kana": "ふっきゅうする",
+    "meaning": "memulihkan; mengembalikan fungsi atau kondisi"
+  },
+  "早": {
+    "word": "早い",
+    "kana": "はやい",
+    "meaning": "awal/cepat (waktu)"
+  },
+  "明": {
+    "word": "明るい",
+    "kana": "あかるい",
+    "meaning": "terang; ceria"
+  },
+  "易": {
+    "word": "貿易",
+    "kana": "ぼうえき",
+    "meaning": "perdagangan"
+  },
+  "昔": {
+    "word": "昔",
+    "kana": "むかし",
+    "meaning": "dahulu"
+  },
+  "星": {
+    "word": "星",
+    "kana": "ほし",
+    "meaning": "bintang"
+  },
+  "映": {
+    "word": "映画",
+    "kana": "えいが",
+    "meaning": "film"
+  },
+  "春": {
+    "word": "春",
+    "kana": "はる",
+    "meaning": "musim semi"
+  },
+  "昨": {
+    "word": "一昨年",
+    "kana": "おととし",
+    "meaning": "dua tahun yang lalu"
+  },
+  "昼": {
+    "word": "昼",
+    "kana": "ひる",
+    "meaning": "siang"
+  },
+  "時": {
+    "word": "時計",
+    "kana": "とけい",
+    "meaning": "jam"
+  },
+  "晩": {
+    "word": "晩",
+    "kana": "ばん",
+    "meaning": "malam"
+  },
+  "普": {
+    "word": "普通",
+    "kana": "ふつう",
+    "meaning": "biasa"
+  },
+  "景": {
+    "word": "景色",
+    "kana": "けしき",
+    "meaning": "pemandangan; panorama"
+  },
+  "晴": {
+    "word": "晴れます",
+    "kana": "はれます",
+    "meaning": "menjadi cerah; cuaca cerah"
+  },
+  "暇": {
+    "word": "暇",
+    "kana": "ひま",
+    "meaning": "senggang"
+  },
+  "暑": {
+    "word": "暑い",
+    "kana": "あつい",
+    "meaning": "panas (cuaca)"
+  },
+  "暖": {
+    "word": "暖房",
+    "kana": "だんぼう",
+    "meaning": "pemanas ruangan"
+  },
+  "暗": {
+    "word": "暗い",
+    "kana": "くらい",
+    "meaning": "gelap; muram"
+  },
+  "暮": {
+    "word": "暮れ",
+    "kana": "くれ",
+    "meaning": "akhir tahun; senja"
+  },
+  "曇": {
+    "word": "曇り",
+    "kana": "くもり",
+    "meaning": "cuaca mendung"
+  },
+  "曜": {
+    "word": "月曜日",
+    "kana": "げつようび",
+    "meaning": "Senin"
+  },
+  "曲": {
+    "word": "曲",
+    "kana": "きょく",
+    "meaning": "lagu; karya musik"
+  },
+  "更": {
+    "word": "変更する",
+    "kana": "へんこうする",
+    "meaning": "mengubah; mengganti"
+  },
+  "書": {
+    "word": "辞書",
+    "kana": "じしょ",
+    "meaning": "kamus"
+  },
+  "替": {
+    "word": "取り替えます",
+    "kana": "とりかえます",
+    "meaning": "menukar; mengganti"
+  },
+  "最": {
+    "word": "最近",
+    "kana": "さいきん",
+    "meaning": "akhir-akhir ini"
+  },
+  "月": {
+    "word": "月",
+    "kana": "つき",
+    "meaning": "bulan"
+  },
+  "有": {
+    "word": "有効",
+    "kana": "ゆうこう",
+    "meaning": "berlaku; sah; efektif"
+  },
+  "服": {
+    "word": "服",
+    "kana": "ふく",
+    "meaning": "pakaian"
+  },
+  "望": {
+    "word": "希望する",
+    "kana": "きぼうする",
+    "meaning": "mengharapkan; mengajukan keinginan"
+  },
+  "朝": {
+    "word": "朝",
+    "kana": "あさ",
+    "meaning": "pagi"
+  },
+  "期": {
+    "word": "期限",
+    "kana": "きげん",
+    "meaning": "batas waktu"
+  },
+  "木": {
+    "word": "木",
+    "kana": "き",
+    "meaning": "pohon"
+  },
+  "末": {
+    "word": "週末",
+    "kana": "しゅうまつ",
+    "meaning": "akhir pekan"
+  },
+  "本": {
+    "word": "本",
+    "kana": "ほん",
+    "meaning": "buku"
+  },
+  "札": {
+    "word": "札",
+    "kana": "さつ",
+    "meaning": "lembar uang; uang kertas"
+  },
+  "机": {
+    "word": "机",
+    "kana": "つくえ",
+    "meaning": "meja"
+  },
+  "材": {
+    "word": "材料",
+    "kana": "ざいりょう",
+    "meaning": "bahan; bahan masakan"
+  },
+  "村": {
+    "word": "村",
+    "kana": "むら",
+    "meaning": "desa; kampung"
+  },
+  "束": {
+    "word": "約束",
+    "kana": "やくそく",
+    "meaning": "janji"
+  },
+  "条": {
+    "word": "条件",
+    "kana": "じょうけん",
+    "meaning": "syarat"
+  },
+  "来": {
+    "word": "来週",
+    "kana": "らいしゅう",
+    "meaning": "minggu depan"
+  },
+  "杯": {
+    "word": "乾杯",
+    "kana": "かんぱい",
+    "meaning": "bersulang"
+  },
+  "東": {
+    "word": "東",
+    "kana": "ひがし",
+    "meaning": "timur"
+  },
+  "板": {
+    "word": "板",
+    "kana": "いた",
+    "meaning": "papan; lempengan"
+  },
+  "析": {
+    "word": "分析",
+    "kana": "ぶんせき",
+    "meaning": "analisis"
+  },
+  "林": {
+    "word": "林",
+    "kana": "",
+    "meaning": "hutan (pohon-pohonan)"
+  },
+  "枚": {
+    "word": "一枚",
+    "kana": "いちまい",
+    "meaning": "satu lembar"
+  },
+  "果": {
+    "word": "果物",
+    "kana": "くだもの",
+    "meaning": "buah"
+  },
+  "柄": {
+    "word": "人柄",
+    "kana": "ひとがら",
+    "meaning": "Karakter seseorang"
+  },
+  "染": {
+    "word": "汚染する",
+    "kana": "おせんする",
+    "meaning": "mencemari; menyebabkan polusi"
+  },
+  "柔": {
+    "word": "柔道",
+    "kana": "じゅうどう",
+    "meaning": "judo; seni bela diri Jepang"
+  },
+  "柱": {
+    "word": "柱",
+    "kana": "はしら",
+    "meaning": "tiang; pilar bangunan"
+  },
+  "査": {
+    "word": "検査する",
+    "kana": "けんさする",
+    "meaning": "memeriksa; melakukan pemeriksaan"
+  },
+  "栄": {
+    "word": "栄養",
+    "kana": "えいよう",
+    "meaning": "nutrisi; gizi"
+  },
+  "栓": {
+    "word": "栓抜き",
+    "kana": "せんぬき",
+    "meaning": "pembuka botol"
+  },
+  "校": {
+    "word": "学校",
+    "kana": "がっこう",
+    "meaning": "sekolah"
+  },
+  "株": {
+    "word": "株",
+    "kana": "かぶ",
+    "meaning": "saham"
+  },
+  "根": {
+    "word": "根拠",
+    "kana": "こんきょ",
+    "meaning": "dasar; bukti pendukung"
+  },
+  "格": {
+    "word": "資格",
+    "kana": "しかく",
+    "meaning": "kualifikasi"
+  },
+  "栽": {
+    "word": "栽培する",
+    "kana": "さいばいする",
+    "meaning": "membudidayakan; menanam dan merawat tanaman"
+  },
+  "案": {
+    "word": "案内します",
+    "kana": "あんないします",
+    "meaning": "memandu"
+  },
+  "桜": {
+    "word": "桜",
+    "kana": "さくら",
+    "meaning": "Bunga sakura"
+  },
+  "梁": {
+    "word": "梁",
+    "kana": "はり",
+    "meaning": "balok penyangga horizontal pada bangunan"
+  },
+  "梅": {
+    "word": "梅",
+    "kana": "うめ",
+    "meaning": "bunga plum"
+  },
+  "械": {
+    "word": "機械",
+    "kana": "きかい",
+    "meaning": "mesin"
+  },
+  "棄": {
+    "word": "廃棄物",
+    "kana": "はいきぶつ",
+    "meaning": "limbah; bahan buangan"
+  },
+  "棒": {
+    "word": "泥棒",
+    "kana": "どろぼう",
+    "meaning": "pencuri"
+  },
+  "棚": {
+    "word": "本棚",
+    "kana": "ほんだな",
+    "meaning": "rak buku"
+  },
+  "棟": {
+    "word": "病棟",
+    "kana": "びょうとう",
+    "meaning": "bangsal rumah sakit"
+  },
+  "森": {
+    "word": "森",
+    "kana": "もり",
+    "meaning": "Hutan"
+  },
+  "椅": {
+    "word": "椅子",
+    "kana": "いす",
+    "meaning": "kursi"
+  },
+  "植": {
+    "word": "植えます",
+    "kana": "うえます",
+    "meaning": "menanam"
+  },
+  "検": {
+    "word": "検査する",
+    "kana": "けんさする",
+    "meaning": "memeriksa; melakukan pemeriksaan"
+  },
+  "業": {
+    "word": "授業",
+    "kana": "じゅぎょう",
+    "meaning": "pelajaran; kelas"
+  },
+  "極": {
+    "word": "積極的",
+    "kana": "せっきょくてき",
+    "meaning": "aktif; proaktif"
+  },
+  "楽": {
+    "word": "音楽",
+    "kana": "おんがく",
+    "meaning": "musik"
+  },
+  "構": {
+    "word": "構いません。",
+    "kana": "かまいません。",
+    "meaning": "tidak masalah; tidak keberatan"
+  },
+  "様": {
+    "word": "様子",
+    "kana": "ようす",
+    "meaning": "keadaan; kondisi; penampilan"
+  },
+  "標": {
+    "word": "目標",
+    "kana": "もくひょう",
+    "meaning": "target"
+  },
+  "権": {
+    "word": "権利",
+    "kana": "けんり",
+    "meaning": "hak"
+  },
+  "横": {
+    "word": "横",
+    "kana": "よこ",
+    "meaning": "sisi; samping"
+  },
+  "樹": {
+    "word": "果樹",
+    "kana": "かじゅ",
+    "meaning": "pohon buah; tanaman penghasil buah"
+  },
+  "橋": {
+    "word": "橋",
+    "kana": "はし",
+    "meaning": "jembatan"
+  },
+  "機": {
+    "word": "機械",
+    "kana": "きかい",
+    "meaning": "mesin"
+  },
+  "欠": {
+    "word": "欠点",
+    "kana": "けってん",
+    "meaning": "kekurangan; kelemahan"
+  },
+  "次": {
+    "word": "次",
+    "kana": "つぎ",
+    "meaning": "berikutnya"
+  },
+  "欲": {
+    "word": "食欲",
+    "kana": "しょくよく",
+    "meaning": "nafsu makan"
+  },
+  "歌": {
+    "word": "歌",
+    "kana": "うた",
+    "meaning": "lagu"
+  },
+  "歓": {
+    "word": "歓迎する",
+    "kana": "かんげいする",
+    "meaning": "menyambut"
+  },
+  "止": {
+    "word": "中止",
+    "kana": "ちゅうし",
+    "meaning": "pembatalan"
+  },
+  "正": {
+    "word": "正月",
+    "kana": "しょうがつ",
+    "meaning": "Tahun Baru"
+  },
+  "歩": {
+    "word": "歩く",
+    "kana": "あるく",
+    "meaning": "berjalan kaki"
+  },
+  "歯": {
+    "word": "歯",
+    "kana": "は",
+    "meaning": "gigi"
+  },
+  "歳": {
+    "word": "何歳",
+    "kana": "なんさい",
+    "meaning": "berapa umur"
+  },
+  "歴": {
+    "word": "歴史",
+    "kana": "れきし",
+    "meaning": "sejarah"
+  },
+  "死": {
+    "word": "死ぬ",
+    "kana": "しぬ",
+    "meaning": "mati"
+  },
+  "残": {
+    "word": "残念",
+    "kana": "ざんねん",
+    "meaning": "sayang/disayangkan"
+  },
+  "殖": {
+    "word": "養殖する",
+    "kana": "ようしょくする",
+    "meaning": "membudidayakan ikan atau hasil laut"
+  },
+  "段": {
+    "word": "階段",
+    "kana": "かいだん",
+    "meaning": "tangga"
+  },
+  "母": {
+    "word": "祖母",
+    "kana": "そぼ",
+    "meaning": "nenek saya"
+  },
+  "毎": {
+    "word": "毎朝",
+    "kana": "まいあさ",
+    "meaning": "setiap pagi"
+  },
+  "毒": {
+    "word": "気の毒",
+    "kana": "きのどく",
+    "meaning": "kasihan; disayangkan"
+  },
+  "比": {
+    "word": "比較する",
+    "kana": "ひかくする",
+    "meaning": "membandingkan"
+  },
+  "民": {
+    "word": "国民",
+    "kana": "こくみん",
+    "meaning": "rakyat; warga negara"
+  },
+  "気": {
+    "word": "天気",
+    "kana": "てんき",
+    "meaning": "cuaca"
+  },
+  "水": {
+    "word": "水",
+    "kana": "みず",
+    "meaning": "air"
+  },
+  "氷": {
+    "word": "氷",
+    "kana": "こおり",
+    "meaning": "es"
+  },
+  "永": {
+    "word": "永久",
+    "kana": "えいきゅう",
+    "meaning": "selamanya; kekal"
+  },
+  "求": {
+    "word": "請求する",
+    "kana": "せいきゅうする",
+    "meaning": "menagih; meminta pembayaran"
+  },
+  "汗": {
+    "word": "汗",
+    "kana": "あせ",
+    "meaning": "keringat"
+  },
+  "汚": {
+    "word": "汚い",
+    "kana": "きたない",
+    "meaning": "kotor; tidak bersih"
+  },
+  "池": {
+    "word": "電池",
+    "kana": "でんち",
+    "meaning": "baterai"
+  },
+  "決": {
+    "word": "決めます",
+    "kana": "きめます",
+    "meaning": "memutuskan"
+  },
+  "沈": {
+    "word": "沈む",
+    "kana": "しずむ",
+    "meaning": "tenggelam; merosot"
+  },
+  "沖": {
+    "word": "沖",
+    "kana": "おき",
+    "meaning": "laut lepas"
+  },
+  "沢": {
+    "word": "贅沢",
+    "kana": "ぜいたく",
+    "meaning": "kemewahan; bermewah-mewahan"
+  },
+  "沸": {
+    "word": "沸かします",
+    "kana": "わかします",
+    "meaning": "mendidihkan; merebus air"
+  },
+  "油": {
+    "word": "醤油",
+    "kana": "しょうゆ",
+    "meaning": "kecap asin Jepang"
+  },
+  "治": {
+    "word": "政治",
+    "kana": "せいじ",
+    "meaning": "politik"
+  },
+  "沿": {
+    "word": "沿",
+    "kana": "",
+    "meaning": "menyusuri"
+  },
+  "況": {
+    "word": "状況",
+    "kana": "じょうきょう",
+    "meaning": "situasi; keadaan"
+  },
+  "泉": {
+    "word": "温泉",
+    "kana": "おんせん",
+    "meaning": "pemandian air panas"
+  },
+  "泊": {
+    "word": "泊まります",
+    "kana": "とまります",
+    "meaning": "menginap"
+  },
+  "法": {
+    "word": "方法",
+    "kana": "ほうほう",
+    "meaning": "cara; metode; jalan untuk melakukan sesuatu"
+  },
+  "泡": {
+    "word": "泡",
+    "kana": "あわ",
+    "meaning": "gelembung; buih"
+  },
+  "波": {
+    "word": "波",
+    "kana": "なみ",
+    "meaning": "ombak; gelombang"
+  },
+  "泣": {
+    "word": "泣きます",
+    "kana": "なきます",
+    "meaning": "menangis"
+  },
+  "泥": {
+    "word": "泥棒",
+    "kana": "どろぼう",
+    "meaning": "pencuri"
+  },
+  "注": {
+    "word": "注射",
+    "kana": "ちゅうしゃ",
+    "meaning": "suntikan"
+  },
+  "泳": {
+    "word": "泳ぐ",
+    "kana": "およぐ",
+    "meaning": "berenang"
+  },
+  "洋": {
+    "word": "洋食",
+    "kana": "ようしょく",
+    "meaning": "masakan Barat"
+  },
+  "洗": {
+    "word": "洗濯物",
+    "kana": "せんたくもの",
+    "meaning": "cucian; pakaian yang dicuci"
+  },
+  "洪": {
+    "word": "洪水",
+    "kana": "こうずい",
+    "meaning": "banjir"
+  },
+  "活": {
+    "word": "生活",
+    "kana": "せいかつ",
+    "meaning": "kehidupan"
+  },
+  "派": {
+    "word": "派遣社員",
+    "kana": "はけんしゃいん",
+    "meaning": "pekerja yang ditempatkan melalui perusahaan penyalur tenaga kerja"
+  },
+  "流": {
+    "word": "流行する",
+    "kana": "りゅうこうする",
+    "meaning": "menjadi populer; menjadi tren"
+  },
+  "浅": {
+    "word": "浅",
+    "kana": "",
+    "meaning": "dangkal"
+  },
+  "浪": {
+    "word": "浪費する",
+    "kana": "ろうひする",
+    "meaning": "menghambur-hamburkan; memboroskan"
+  },
+  "浮": {
+    "word": "浮",
+    "kana": "",
+    "meaning": "terapung; melayang"
+  },
+  "浴": {
+    "word": "浴びる",
+    "kana": "あびる",
+    "meaning": "mandi; menyiram tubuh"
+  },
+  "海": {
+    "word": "海",
+    "kana": "うみ",
+    "meaning": "laut"
+  },
+  "消": {
+    "word": "消す",
+    "kana": "けす",
+    "meaning": "mematikan"
+  },
+  "涙": {
+    "word": "涙",
+    "kana": "なみだ",
+    "meaning": "air mata"
+  },
+  "液": {
+    "word": "血液検査",
+    "kana": "けつえきけんさ",
+    "meaning": "tes darah"
+  },
+  "涼": {
+    "word": "涼しい",
+    "kana": "すずしい",
+    "meaning": "sejuk"
+  },
+  "深": {
+    "word": "深み",
+    "kana": "ふかみ",
+    "meaning": "Kedalaman; makna yang lebih dalam"
+  },
+  "混": {
+    "word": "混ぜます",
+    "kana": "まぜます",
+    "meaning": "mencampur"
+  },
+  "淹": {
+    "word": "淹れます",
+    "kana": "いれます",
+    "meaning": "menyeduh (kopi atau teh)"
+  },
+  "添": {
+    "word": "添乗員",
+    "kana": "てんじょういん",
+    "meaning": "pendamping perjalanan atau petugas yang menemani rombongan wisata"
+  },
+  "清": {
+    "word": "清潔",
+    "kana": "せいけつ",
+    "meaning": "bersih; higienis"
+  },
+  "渇": {
+    "word": "のどが渇きます",
+    "kana": "のどがかわきます",
+    "meaning": "haus; tenggorokan terasa kering"
+  },
+  "済": {
+    "word": "経済",
+    "kana": "けいざい",
+    "meaning": "ekonomi"
+  },
+  "渉": {
+    "word": "渉",
+    "kana": "",
+    "meaning": "menyeberang; terlibat"
+  },
+  "渋": {
+    "word": "渋滞",
+    "kana": "じゅうたい",
+    "meaning": "kemacetan lalu lintas"
+  },
+  "減": {
+    "word": "減ります",
+    "kana": "へります",
+    "meaning": "berkurang"
+  },
+  "渡": {
+    "word": "渡ります",
+    "kana": "わたります",
+    "meaning": "menyeberang"
+  },
+  "温": {
+    "word": "温泉",
+    "kana": "おんせん",
+    "meaning": "pemandian air panas"
+  },
+  "測": {
+    "word": "予測する",
+    "kana": "よそくする",
+    "meaning": "memperkirakan; memprediksi"
+  },
+  "港": {
+    "word": "港",
+    "kana": "みなと",
+    "meaning": "pelabuhan"
+  },
+  "湯": {
+    "word": "湯",
+    "kana": "ゆ",
+    "meaning": "air panas; pemandian air panas"
+  },
+  "湾": {
+    "word": "湾",
+    "kana": "わん",
+    "meaning": "teluk"
+  },
+  "湿": {
+    "word": "湿",
+    "kana": "",
+    "meaning": "lembap; basah"
+  },
+  "満": {
+    "word": "不満",
+    "kana": "ふまん",
+    "meaning": "ketidakpuasan"
+  },
+  "源": {
+    "word": "電源",
+    "kana": "でんげん",
+    "meaning": "sumber daya listrik; tombol atau sakelar daya"
+  },
+  "準": {
+    "word": "準備",
+    "kana": "じゅんび",
+    "meaning": "persiapan"
+  },
+  "溶": {
+    "word": "溶",
+    "kana": "",
+    "meaning": "larut; meleleh"
+  },
+  "滅": {
+    "word": "絶滅する",
+    "kana": "ぜつめつする",
+    "meaning": "mengalami kepunahan; menjadi punah"
+  },
+  "滑": {
+    "word": "滑ります",
+    "kana": "すべります",
+    "meaning": "terpeleset"
+  },
+  "滞": {
+    "word": "渋滞",
+    "kana": "じゅうたい",
+    "meaning": "kemacetan lalu lintas"
+  },
+  "漁": {
+    "word": "漁業",
+    "kana": "ぎょぎょう",
+    "meaning": "perikanan; kegiatan menangkap ikan sebagai mata pencaharian"
+  },
+  "漏": {
+    "word": "水漏れ",
+    "kana": "みずもれ",
+    "meaning": "kebocoran air"
+  },
+  "演": {
+    "word": "講演する",
+    "kana": "こうえんする",
+    "meaning": "memberikan ceramah"
+  },
+  "漠": {
+    "word": "砂漠",
+    "kana": "さばく",
+    "meaning": "gurun"
+  },
+  "漢": {
+    "word": "漢字",
+    "kana": "かんじ",
+    "meaning": "Kanji"
+  },
+  "漫": {
+    "word": "漫画",
+    "kana": "まんが",
+    "meaning": "komik"
+  },
+  "潔": {
+    "word": "清潔",
+    "kana": "せいけつ",
+    "meaning": "bersih; higienis"
+  },
+  "潮": {
+    "word": "潮",
+    "kana": "",
+    "meaning": "pasang laut; gelombang"
+  },
+  "濡": {
+    "word": "濡れます",
+    "kana": "ぬれます",
+    "meaning": "menjadi basah"
+  },
+  "濯": {
+    "word": "洗濯物",
+    "kana": "せんたくもの",
+    "meaning": "cucian; pakaian yang dicuci"
+  },
+  "火": {
+    "word": "火",
+    "kana": "ひ",
+    "meaning": "api"
+  },
+  "灰": {
+    "word": "灰皿",
+    "kana": "はいざら",
+    "meaning": "asbak"
+  },
+  "災": {
+    "word": "災害",
+    "kana": "さいがい",
+    "meaning": "bencana"
+  },
+  "炉": {
+    "word": "炉",
+    "kana": "",
+    "meaning": "tungku; perapian"
+  },
+  "炊": {
+    "word": "炊飯器",
+    "kana": "すいはんき",
+    "meaning": "penanak nasi; rice cooker"
+  },
+  "炎": {
+    "word": "炎",
+    "kana": "ほのお",
+    "meaning": "nyala api"
+  },
+  "炒": {
+    "word": "炒める",
+    "kana": "いためる",
+    "meaning": "menumis atau menggoreng bahan dengan sedikit minyak sambil diaduk"
+  },
+  "炭": {
+    "word": "石炭",
+    "kana": "せきたん",
+    "meaning": "batu bara"
+  },
+  "点": {
+    "word": "点",
+    "kana": "てん",
+    "meaning": "poin; nilai"
+  },
+  "無": {
+    "word": "無理",
+    "kana": "むり",
+    "meaning": "mustahil; tidak masuk akal; memaksakan diri"
+  },
+  "然": {
+    "word": "全然",
+    "kana": "ぜんぜん",
+    "meaning": "sama sekali"
+  },
+  "焼": {
+    "word": "すき焼き",
+    "kana": "すきやき",
+    "meaning": "sukiyaki"
+  },
+  "煙": {
+    "word": "禁煙",
+    "kana": "きんえん",
+    "meaning": "dilarang merokok"
+  },
+  "照": {
+    "word": "照明",
+    "kana": "しょうめい",
+    "meaning": "Penerangan atau lampu"
+  },
+  "煮": {
+    "word": "煮込む",
+    "kana": "にこむ",
+    "meaning": "memasak perlahan dalam cairan hingga bahan matang dan bumbu meresap"
+  },
+  "熱": {
+    "word": "熱",
+    "kana": "ねつ",
+    "meaning": "demam; suhu panas"
+  },
+  "燃": {
+    "word": "燃えます",
+    "kana": "もえます",
+    "meaning": "terbakar"
+  },
+  "燥": {
+    "word": "燥",
+    "kana": "",
+    "meaning": "kering"
+  },
+  "父": {
+    "word": "祖父",
+    "kana": "そふ",
+    "meaning": "kakek saya"
+  },
+  "片": {
+    "word": "片づきます",
+    "kana": "かたづきます",
+    "meaning": "menjadi rapi; beres"
+  },
+  "版": {
+    "word": "出版する",
+    "kana": "しゅっぱんする",
+    "meaning": "menerbitkan"
+  },
+  "牛": {
+    "word": "牛乳",
+    "kana": "ぎゅうにゅう",
+    "meaning": "susu"
+  },
+  "牧": {
+    "word": "牧場",
+    "kana": "ぼくじょう",
+    "meaning": "peternakan; padang penggembalaan"
+  },
+  "物": {
+    "word": "果物",
+    "kana": "くだもの",
+    "meaning": "buah"
+  },
+  "特": {
+    "word": "特急",
+    "kana": "とっきゅう",
+    "meaning": "kereta super cepat"
+  },
+  "犬": {
+    "word": "犬",
+    "kana": "いぬ",
+    "meaning": "anjing"
+  },
+  "犯": {
+    "word": "犯人",
+    "kana": "はんにん",
+    "meaning": "pelaku kejahatan; orang yang melakukan tindak pidana"
+  },
+  "状": {
+    "word": "状況",
+    "kana": "じょうきょう",
+    "meaning": "situasi; keadaan"
+  },
+  "独": {
+    "word": "独身",
+    "kana": "どくしん",
+    "meaning": "belum menikah"
+  },
+  "狭": {
+    "word": "狭い",
+    "kana": "せまい",
+    "meaning": "sempit"
+  },
+  "猫": {
+    "word": "猫",
+    "kana": "ねこ",
+    "meaning": "kucing"
+  },
+  "献": {
+    "word": "貢献する",
+    "kana": "こうけんする",
+    "meaning": "berkontribusi; memberikan sumbangan"
+  },
+  "猿": {
+    "word": "猿",
+    "kana": "さる",
+    "meaning": "monyet"
+  },
+  "獲": {
+    "word": "漁獲量",
+    "kana": "ぎょかくりょう",
+    "meaning": "jumlah tangkapan ikan"
+  },
+  "玄": {
+    "word": "玄関",
+    "kana": "げんかん",
+    "meaning": "pintu masuk rumah; area genkan"
+  },
+  "率": {
+    "word": "率",
+    "kana": "りつ",
+    "meaning": "laju; persentase"
+  },
+  "玉": {
+    "word": "お年玉",
+    "kana": "おとしだま",
+    "meaning": "uang hadiah tahun baru"
+  },
+  "王": {
+    "word": "王",
+    "kana": "おう",
+    "meaning": "raja"
+  },
+  "珍": {
+    "word": "珍しい",
+    "kana": "めずらしい",
+    "meaning": "langka; tidak biasa"
+  },
+  "現": {
+    "word": "現金",
+    "kana": "げんきん",
+    "meaning": "uang tunai"
+  },
+  "球": {
+    "word": "地球",
+    "kana": "ちきゅう",
+    "meaning": "Bumi"
+  },
+  "理": {
+    "word": "料理",
+    "kana": "りょうり",
+    "meaning": "masakan"
+  },
+  "環": {
+    "word": "環境",
+    "kana": "かんきょう",
+    "meaning": "lingkungan"
+  },
+  "瓶": {
+    "word": "瓶",
+    "kana": "びん",
+    "meaning": "botol"
+  },
+  "甘": {
+    "word": "甘い",
+    "kana": "あまい",
+    "meaning": "manis"
+  },
+  "生": {
+    "word": "先生",
+    "kana": "せんせい",
+    "meaning": "guru"
+  },
+  "産": {
+    "word": "お土産",
+    "kana": "おみやげ",
+    "meaning": "oleh-oleh"
+  },
+  "用": {
+    "word": "用事",
+    "kana": "ようじ",
+    "meaning": "urusan"
+  },
+  "田": {
+    "word": "田舎",
+    "kana": "いなか",
+    "meaning": "desa; daerah pedesaan"
+  },
+  "由": {
+    "word": "理由",
+    "kana": "りゆう",
+    "meaning": "alasan"
+  },
+  "申": {
+    "word": "申し込み",
+    "kana": "もうしこみ",
+    "meaning": "pendaftaran; permohonan"
+  },
+  "男": {
+    "word": "男",
+    "kana": "おとこ",
+    "meaning": "laki-laki"
+  },
+  "町": {
+    "word": "町",
+    "kana": "まち",
+    "meaning": "kota"
+  },
+  "画": {
+    "word": "映画",
+    "kana": "えいが",
+    "meaning": "film"
+  },
+  "界": {
+    "word": "世界",
+    "kana": "せかい",
+    "meaning": "dunia"
+  },
+  "畑": {
+    "word": "畑",
+    "kana": "はたけ",
+    "meaning": "ladang"
+  },
+  "留": {
+    "word": "書留",
+    "kana": "かきとめ",
+    "meaning": "surat tercatat"
+  },
+  "番": {
+    "word": "一番",
+    "kana": "いちばん",
+    "meaning": "paling"
+  },
+  "異": {
+    "word": "異なる",
+    "kana": "ことなる",
+    "meaning": "berbeda"
+  },
+  "疑": {
+    "word": "疑う",
+    "kana": "うたがう",
+    "meaning": "meragukan; mencurigai"
+  },
+  "疲": {
+    "word": "疲れる",
+    "kana": "つかれる",
+    "meaning": "menjadi lelah"
+  },
+  "病": {
+    "word": "病院",
+    "kana": "びょういん",
+    "meaning": "rumah sakit"
+  },
+  "症": {
+    "word": "症状",
+    "kana": "しょうじょう",
+    "meaning": "gejala"
+  },
+  "痛": {
+    "word": "痛み",
+    "kana": "いたみ",
+    "meaning": "rasa sakit; nyeri; penderitaan"
+  },
+  "痩": {
+    "word": "痩せます",
+    "kana": "やせます",
+    "meaning": "menjadi kurus"
+  },
+  "療": {
+    "word": "医療",
+    "kana": "いりょう",
+    "meaning": "perawatan medis; layanan kesehatan"
+  },
+  "癖": {
+    "word": "癖",
+    "kana": "くせ",
+    "meaning": "kebiasaan; tabiat"
+  },
+  "発": {
+    "word": "発表",
+    "kana": "はっぴょう",
+    "meaning": "presentasi; pengumuman"
+  },
+  "登": {
+    "word": "山登り",
+    "kana": "やまのぼり",
+    "meaning": "pendakian gunung; kegiatan mendaki gunung"
+  },
+  "白": {
+    "word": "白",
+    "kana": "しろ",
+    "meaning": "putih"
+  },
+  "百": {
+    "word": "百",
+    "kana": "ひゃく",
+    "meaning": "seratus"
+  },
+  "的": {
+    "word": "目的",
+    "kana": "もくてき",
+    "meaning": "tujuan; sasaran yang ingin dicapai"
+  },
+  "皆": {
+    "word": "皆さん",
+    "kana": "みなさん",
+    "meaning": "semua orang / hadirin"
+  },
+  "皿": {
+    "word": "お皿",
+    "kana": "おさら",
+    "meaning": "piring"
+  },
+  "益": {
+    "word": "利益",
+    "kana": "りえき",
+    "meaning": "keuntungan; manfaat"
+  },
+  "盗": {
+    "word": "盗ります",
+    "kana": "とります",
+    "meaning": "mencuri; mengambil milik orang lain tanpa izin"
+  },
+  "盛": {
+    "word": "盛り付ける",
+    "kana": "もりつける",
+    "meaning": "menata atau menyajikan makanan di piring"
+  },
+  "監": {
+    "word": "監督",
+    "kana": "かんとく",
+    "meaning": "pelatih; sutradara"
+  },
+  "目": {
+    "word": "目",
+    "kana": "め",
+    "meaning": "mata"
+  },
+  "直": {
+    "word": "直す",
+    "kana": "なおす",
+    "meaning": "memperbaiki; membetulkan"
+  },
+  "相": {
+    "word": "相撲",
+    "kana": "すもう",
+    "meaning": "sumo"
+  },
+  "省": {
+    "word": "反省する",
+    "kana": "はんせいする",
+    "meaning": "introspeksi; evaluasi diri"
+  },
+  "看": {
+    "word": "看護師",
+    "kana": "かんごし",
+    "meaning": "perawat"
+  },
+  "県": {
+    "word": "県",
+    "kana": "けん",
+    "meaning": "prefektur"
+  },
+  "真": {
+    "word": "写真",
+    "kana": "しゃしん",
+    "meaning": "foto"
+  },
+  "眠": {
+    "word": "眠い",
+    "kana": "ねむい",
+    "meaning": "mengantuk"
+  },
+  "眺": {
+    "word": "眺める",
+    "kana": "ながめる",
+    "meaning": "Memandang; menikmati pemandangan"
+  },
+  "眼": {
+    "word": "眼鏡",
+    "kana": "めがね",
+    "meaning": "kacamata"
+  },
+  "着": {
+    "word": "上着",
+    "kana": "うわぎ",
+    "meaning": "jaket; pakaian luar"
+  },
+  "睡": {
+    "word": "睡眠",
+    "kana": "すいみん",
+    "meaning": "tidur; waktu tidur"
+  },
+  "督": {
+    "word": "監督",
+    "kana": "かんとく",
+    "meaning": "pelatih; sutradara"
+  },
+  "瞬": {
+    "word": "一瞬",
+    "kana": "いっしゅん",
+    "meaning": "sekejap; sesaat"
+  },
+  "矢": {
+    "word": "矢印",
+    "kana": "やじるし",
+    "meaning": "tanda panah"
+  },
+  "知": {
+    "word": "知る",
+    "kana": "しる",
+    "meaning": "mengetahui"
+  },
+  "短": {
+    "word": "短い",
+    "kana": "みじかい",
+    "meaning": "pendek; singkat"
+  },
+  "石": {
+    "word": "石",
+    "kana": "いし",
+    "meaning": "batu"
+  },
+  "砂": {
+    "word": "砂糖",
+    "kana": "さとう",
+    "meaning": "gula"
+  },
+  "研": {
+    "word": "研究者",
+    "kana": "けんきゅうしゃ",
+    "meaning": "peneliti"
+  },
+  "破": {
+    "word": "破れます",
+    "kana": "やぶれます",
+    "meaning": "robek; sobek"
+  },
+  "硬": {
+    "word": "硬い",
+    "kana": "かたい",
+    "meaning": "keras; tidak mudah ditekan atau dibengkokkan"
+  },
+  "碗": {
+    "word": "お茶碗",
+    "kana": "おちゃわん",
+    "meaning": "mangkuk nasi"
+  },
+  "確": {
+    "word": "確認",
+    "kana": "かくにん",
+    "meaning": "konfirmasi; pemeriksaan"
+  },
+  "磨": {
+    "word": "磨きます",
+    "kana": "みがきます",
+    "meaning": "menyikat (gigi)"
+  },
+  "礎": {
+    "word": "基礎",
+    "kana": "きそ",
+    "meaning": "dasar; fondasi"
+  },
+  "示": {
+    "word": "示す",
+    "kana": "しめす",
+    "meaning": "menunjukkan; memperlihatkan"
+  },
+  "礼": {
+    "word": "お礼",
+    "kana": "おれい",
+    "meaning": "ucapan terima kasih"
+  },
+  "社": {
+    "word": "社員",
+    "kana": "しゃいん",
+    "meaning": "karyawan"
+  },
+  "祈": {
+    "word": "お祈り",
+    "kana": "おいのり",
+    "meaning": "doa"
+  },
+  "祖": {
+    "word": "祖父",
+    "kana": "そふ",
+    "meaning": "kakek saya"
+  },
+  "祝": {
+    "word": "お祝い",
+    "kana": "おいわい",
+    "meaning": "ucapan selamat"
+  },
+  "神": {
+    "word": "神社",
+    "kana": "じんじゃ",
+    "meaning": "kuil Shinto"
+  },
+  "票": {
+    "word": "投票する",
+    "kana": "とうひょうする",
+    "meaning": "memberikan suara; memilih dalam pemungutan suara"
+  },
+  "祭": {
+    "word": "祭り",
+    "kana": "まつり",
+    "meaning": "festival"
+  },
+  "禁": {
+    "word": "禁煙",
+    "kana": "きんえん",
+    "meaning": "dilarang merokok"
+  },
+  "福": {
+    "word": "幸福",
+    "kana": "こうふく",
+    "meaning": "kebahagiaan"
+  },
+  "秀": {
+    "word": "優秀",
+    "kana": "ゆうしゅう",
+    "meaning": "unggul; sangat baik; berprestasi"
+  },
+  "私": {
+    "word": "私",
+    "kana": "わたし",
+    "meaning": "saya"
+  },
+  "秋": {
+    "word": "秋",
+    "kana": "あき",
+    "meaning": "musim gugur"
+  },
+  "科": {
+    "word": "科学",
+    "kana": "かがく",
+    "meaning": "ilmu pengetahuan"
+  },
+  "秒": {
+    "word": "秒",
+    "kana": "びょう",
+    "meaning": "detik"
+  },
+  "秘": {
+    "word": "秘密",
+    "kana": "ひみつ",
+    "meaning": "rahasia"
+  },
+  "移": {
+    "word": "移す",
+    "kana": "うつす",
+    "meaning": "memindahkan; mengalihkan"
+  },
+  "程": {
+    "word": "日程",
+    "kana": "にってい",
+    "meaning": "jadwal; susunan agenda"
+  },
+  "税": {
+    "word": "税込",
+    "kana": "ぜいこみ",
+    "meaning": "Sudah termasuk pajak"
+  },
+  "稚": {
+    "word": "幼稚園",
+    "kana": "ようちえん",
+    "meaning": "taman kanak-kanak"
+  },
+  "種": {
+    "word": "機種",
+    "kana": "きしゅ",
+    "meaning": "jenis atau model perangkat"
+  },
+  "稲": {
+    "word": "稲",
+    "kana": "いね",
+    "meaning": "tanaman padi"
+  },
+  "稿": {
+    "word": "原稿",
+    "kana": "げんこう",
+    "meaning": "naskah; manuskrip"
+  },
+  "穀": {
+    "word": "穀物",
+    "kana": "こくもつ",
+    "meaning": "biji-bijian"
+  },
+  "積": {
+    "word": "積極的",
+    "kana": "せっきょくてき",
+    "meaning": "aktif; proaktif"
+  },
+  "穫": {
+    "word": "収穫量",
+    "kana": "しゅうかくりょう",
+    "meaning": "jumlah hasil panen"
+  },
+  "穴": {
+    "word": "穴",
+    "kana": "あな",
+    "meaning": "lubang"
+  },
+  "究": {
+    "word": "研究者",
+    "kana": "けんきゅうしゃ",
+    "meaning": "peneliti"
+  },
+  "空": {
+    "word": "空",
+    "kana": "そら",
+    "meaning": "langit"
+  },
+  "突": {
+    "word": "衝突する",
+    "kana": "しょうとつする",
+    "meaning": "bertabrakan; mengalami bentrokan"
+  },
+  "窓": {
+    "word": "窓口",
+    "kana": "まどぐち",
+    "meaning": "loket pelayanan; bagian penerima urusan"
+  },
+  "立": {
+    "word": "立つ",
+    "kana": "たつ",
+    "meaning": "berdiri"
+  },
+  "章": {
+    "word": "文章",
+    "kana": "ぶんしょう",
+    "meaning": "Teks; tulisan; paragraf"
+  },
+  "端": {
+    "word": "途端",
+    "kana": "とたん",
+    "meaning": "tepat saat; sesaat setelah"
+  },
+  "競": {
+    "word": "競争する",
+    "kana": "きょうそうする",
+    "meaning": "bersaing; berkompetisi"
+  },
+  "笑": {
+    "word": "笑います",
+    "kana": "わらいます",
+    "meaning": "tertawa"
+  },
+  "笥": {
+    "word": "箪笥",
+    "kana": "たんす",
+    "meaning": "lemari laci"
+  },
+  "符": {
+    "word": "切符",
+    "kana": "きっぷ",
+    "meaning": "tiket"
+  },
+  "第": {
+    "word": "次第",
+    "kana": "しだい",
+    "meaning": "urutan; perkembangan/keadaan atau alasan suatu hal; bergantung pada... (N次第); segera setelah... (bentuk-ます tanpa ます + 次第)"
+  },
+  "筆": {
+    "word": "鉛筆",
+    "kana": "えんぴつ",
+    "meaning": "pensil"
+  },
+  "等": {
+    "word": "平等",
+    "kana": "びょうどう",
+    "meaning": "kesetaraan; keadilan"
+  },
+  "筋": {
+    "word": "筋肉",
+    "kana": "きんにく",
+    "meaning": "otot"
+  },
+  "筒": {
+    "word": "封筒",
+    "kana": "ふうとう",
+    "meaning": "amplop"
+  },
+  "答": {
+    "word": "答え",
+    "kana": "こたえ",
+    "meaning": "jawaban"
+  },
+  "策": {
+    "word": "対策",
+    "kana": "たいさく",
+    "meaning": "langkah penanganan; tindakan pencegahan"
+  },
+  "箋": {
+    "word": "処方箋",
+    "kana": "しょほうせん",
+    "meaning": "resep dokter"
+  },
+  "算": {
+    "word": "計算します",
+    "kana": "けいさんします",
+    "meaning": "menghitung"
+  },
+  "管": {
+    "word": "入管",
+    "kana": "にゅうかん",
+    "meaning": "kantor imigrasi"
+  },
+  "箪": {
+    "word": "箪笥",
+    "kana": "たんす",
+    "meaning": "lemari laci"
+  },
+  "箱": {
+    "word": "ごみ箱",
+    "kana": "ごみばこ",
+    "meaning": "tempat sampah"
+  },
+  "箸": {
+    "word": "箸",
+    "kana": "",
+    "meaning": "sumpit"
+  },
+  "節": {
+    "word": "季節",
+    "kana": "きせつ",
+    "meaning": "musim"
+  },
+  "範": {
+    "word": "範囲",
+    "kana": "はんい",
+    "meaning": "cakupan; rentang"
+  },
+  "築": {
+    "word": "建築する",
+    "kana": "けんちくする",
+    "meaning": "membangun gedung; mendirikan bangunan"
+  },
+  "簡": {
+    "word": "簡単",
+    "kana": "かんたん",
+    "meaning": "mudah; sederhana"
+  },
+  "籍": {
+    "word": "国籍",
+    "kana": "こくせき",
+    "meaning": "kewarganegaraan"
+  },
+  "米": {
+    "word": "米",
+    "kana": "こめ",
+    "meaning": "beras; padi yang sudah diproses menjadi beras"
+  },
+  "粉": {
+    "word": "小麦粉",
+    "kana": "こむぎこ",
+    "meaning": "Tepung terigu"
+  },
+  "精": {
+    "word": "精神",
+    "kana": "せいしん",
+    "meaning": "pikiran; semangat; jiwa"
+  },
+  "糖": {
+    "word": "砂糖",
+    "kana": "さとう",
+    "meaning": "gula"
+  },
+  "糧": {
+    "word": "食糧",
+    "kana": "しょくりょう",
+    "meaning": "persediaan pangan; bahan makanan untuk bekal atau stok"
+  },
+  "糸": {
+    "word": "糸",
+    "kana": "いと",
+    "meaning": "Benang"
+  },
+  "系": {
+    "word": "生態系",
+    "kana": "せいたいけい",
+    "meaning": "ekosistem"
+  },
+  "紀": {
+    "word": "世紀",
+    "kana": "せいき",
+    "meaning": "abad ke-~; periode seratus tahun"
+  },
+  "約": {
+    "word": "約束",
+    "kana": "やくそく",
+    "meaning": "janji"
+  },
+  "紅": {
+    "word": "紅葉",
+    "kana": "もみじ",
+    "meaning": "daun momiji; daun musim gugur"
+  },
+  "納": {
+    "word": "納得",
+    "kana": "なっとく",
+    "meaning": "memahami/menerima"
+  },
+  "純": {
+    "word": "単純",
+    "kana": "たんじゅん",
+    "meaning": "sederhana; simpel"
+  },
+  "紙": {
+    "word": "紙",
+    "kana": "かみ",
+    "meaning": "kertas"
+  },
+  "級": {
+    "word": "初級",
+    "kana": "しょきゅう",
+    "meaning": "Tingkat pemula"
+  },
+  "素": {
+    "word": "素晴らしい",
+    "kana": "すばらしい",
+    "meaning": "luar biasa; mengagumkan"
+  },
+  "索": {
+    "word": "検索する",
+    "kana": "けんさくする",
+    "meaning": "mencari informasi atau data"
+  },
+  "細": {
+    "word": "細い",
+    "kana": "ほそい",
+    "meaning": "tipis; ramping (diameter kecil)"
+  },
+  "紹": {
+    "word": "紹介します",
+    "kana": "しょうかいします",
+    "meaning": "memperkenalkan"
+  },
+  "紺": {
+    "word": "紺",
+    "kana": "こん",
+    "meaning": "biru tua; navy"
+  },
+  "終": {
+    "word": "終わり",
+    "kana": "おわり",
+    "meaning": "akhir"
+  },
+  "組": {
+    "word": "番組",
+    "kana": "ばんぐみ",
+    "meaning": "acara atau program televisi/radio"
+  },
+  "経": {
+    "word": "経済",
+    "kana": "けいざい",
+    "meaning": "ekonomi"
+  },
+  "結": {
+    "word": "結論",
+    "kana": "けつろん",
+    "meaning": "kesimpulan"
+  },
+  "絡": {
+    "word": "連絡します",
+    "kana": "れんらくします",
+    "meaning": "menghubungi"
+  },
+  "給": {
+    "word": "給料",
+    "kana": "きゅうりょう",
+    "meaning": "gaji"
+  },
+  "統": {
+    "word": "大統領",
+    "kana": "だいとうりょう",
+    "meaning": "presiden"
+  },
+  "絵": {
+    "word": "絵本",
+    "kana": "えほん",
+    "meaning": "buku bergambar"
+  },
+  "絶": {
+    "word": "絶対に",
+    "kana": "ぜったいに",
+    "meaning": "pasti; mutlak; sama sekali (dalam kalimat negatif)"
+  },
+  "継": {
+    "word": "継続する",
+    "kana": "けいぞくする",
+    "meaning": "melanjutkan; meneruskan"
+  },
+  "続": {
+    "word": "続けます",
+    "kana": "つづけます",
+    "meaning": "melanjutkan"
+  },
+  "維": {
+    "word": "維持する",
+    "kana": "いじする",
+    "meaning": "mempertahankan; menjaga"
+  },
+  "網": {
+    "word": "網棚",
+    "kana": "あみだな",
+    "meaning": "rak bagasi"
+  },
+  "綺": {
+    "word": "綺",
+    "kana": "",
+    "meaning": "indah; cantik (綺麗)"
+  },
+  "緊": {
+    "word": "緊張します",
+    "kana": "きんちょうします",
+    "meaning": "merasa gugup"
+  },
+  "緑": {
+    "word": "緑",
+    "kana": "みどり",
+    "meaning": "warna hijau"
+  },
+  "緒": {
+    "word": "一緒に",
+    "kana": "いっしょに",
+    "meaning": "bersama-sama"
+  },
+  "線": {
+    "word": "線",
+    "kana": "せん",
+    "meaning": "garis"
+  },
+  "締": {
+    "word": "締め切り",
+    "kana": "しめきり",
+    "meaning": "batas waktu; tenggat"
+  },
+  "編": {
+    "word": "編集する",
+    "kana": "へんしゅうする",
+    "meaning": "menyunting; mengedit"
+  },
+  "練": {
+    "word": "練習",
+    "kana": "れんしゅう",
+    "meaning": "latihan"
+  },
+  "績": {
+    "word": "成績",
+    "kana": "せいせき",
+    "meaning": "nilai; hasil"
+  },
+  "繊": {
+    "word": "食物繊維",
+    "kana": "しょくもつせんい",
+    "meaning": "serat pangan"
+  },
+  "織": {
+    "word": "組織する",
+    "kana": "そしきする",
+    "meaning": "membentuk; mengorganisasi"
+  },
+  "繕": {
+    "word": "修繕する",
+    "kana": "しゅうぜんする",
+    "meaning": "memperbaiki bagian bangunan yang rusak"
+  },
+  "繰": {
+    "word": "繰り返す",
+    "kana": "くりかえす",
+    "meaning": "mengulang"
+  },
+  "缶": {
+    "word": "缶",
+    "kana": "かん",
+    "meaning": "kaleng"
+  },
+  "罪": {
+    "word": "犯罪",
+    "kana": "はんざい",
+    "meaning": "kejahatan; tindak kriminal"
+  },
+  "置": {
+    "word": "置く",
+    "kana": "おく",
+    "meaning": "meletakkan"
+  },
+  "罰": {
+    "word": "罰金",
+    "kana": "ばっきん",
+    "meaning": "denda"
+  },
+  "署": {
+    "word": "警察署",
+    "kana": "けいさつしょ",
+    "meaning": "kantor polisi"
+  },
+  "羊": {
+    "word": "羊",
+    "kana": "ひつじ",
+    "meaning": "domba"
+  },
+  "美": {
+    "word": "美術",
+    "kana": "びじゅつ",
+    "meaning": "seni rupa"
+  },
+  "義": {
+    "word": "講義",
+    "kana": "こうぎ",
+    "meaning": "kuliah; ceramah"
+  },
+  "羽": {
+    "word": "羽",
+    "kana": "はね",
+    "meaning": "bulu; sayap burung"
+  },
+  "翌": {
+    "word": "翌日",
+    "kana": "よくじつ",
+    "meaning": "hari berikutnya"
+  },
+  "習": {
+    "word": "練習",
+    "kana": "れんしゅう",
+    "meaning": "latihan"
+  },
+  "翻": {
+    "word": "翻訳します",
+    "kana": "ほんやくします",
+    "meaning": "menerjemahkan tulisan atau ucapan ke bahasa lain"
+  },
+  "翼": {
+    "word": "翼",
+    "kana": "つばさ",
+    "meaning": "sayap"
+  },
+  "考": {
+    "word": "考えます",
+    "kana": "かんがえます",
+    "meaning": "memikirkan"
+  },
+  "者": {
+    "word": "者",
+    "kana": "もの",
+    "meaning": "orang"
+  },
+  "耐": {
+    "word": "耐震",
+    "kana": "たいしん",
+    "meaning": "ketahanan terhadap gempa"
+  },
+  "耕": {
+    "word": "耕す",
+    "kana": "たがやす",
+    "meaning": "membajak; mengolah tanah"
+  },
+  "耳": {
+    "word": "耳",
+    "kana": "みみ",
+    "meaning": "telinga"
+  },
+  "聞": {
+    "word": "新聞",
+    "kana": "しんぶん",
+    "meaning": "koran"
+  },
+  "聴": {
+    "word": "視聴者",
+    "kana": "しちょうしゃ",
+    "meaning": "pemirsa"
+  },
+  "職": {
+    "word": "就職",
+    "kana": "しゅうしょく",
+    "meaning": "mendapat pekerjaan"
+  },
+  "肉": {
+    "word": "肉",
+    "kana": "にく",
+    "meaning": "daging"
+  },
+  "肌": {
+    "word": "肌",
+    "kana": "はだ",
+    "meaning": "kulit"
+  },
+  "肥": {
+    "word": "肥料",
+    "kana": "ひりょう",
+    "meaning": "pupuk"
+  },
+  "育": {
+    "word": "教育",
+    "kana": "きょういく",
+    "meaning": "pendidikan"
+  },
+  "胃": {
+    "word": "胃",
+    "kana": "い",
+    "meaning": "lambung"
+  },
+  "背": {
+    "word": "背",
+    "kana": "せ",
+    "meaning": "tinggi badan; punggung"
+  },
+  "胸": {
+    "word": "胸",
+    "kana": "むね",
+    "meaning": "dada; bagian dada"
+  },
+  "能": {
+    "word": "能力",
+    "kana": "のうりょく",
+    "meaning": "kemampuan; kecakapan"
+  },
+  "脂": {
+    "word": "脂質",
+    "kana": "ししつ",
+    "meaning": "lemak atau zat lemak dalam makanan"
+  },
+  "脱": {
+    "word": "脱ぎます",
+    "kana": "ぬぎます",
+    "meaning": "melepas (pakaian/sepatu)"
+  },
+  "腐": {
+    "word": "腐ります",
+    "kana": "くさります",
+    "meaning": "membusuk; menjadi basi atau rusak (makanan)"
+  },
+  "腕": {
+    "word": "腕",
+    "kana": "うで",
+    "meaning": "Lengan"
+  },
+  "腰": {
+    "word": "腰",
+    "kana": "こし",
+    "meaning": "Pinggang; punggung bawah"
+  },
+  "腹": {
+    "word": "腹",
+    "kana": "はら",
+    "meaning": "perut; bagian abdomen"
+  },
+  "膝": {
+    "word": "膝",
+    "kana": "ひざ",
+    "meaning": "lutut"
+  },
+  "臓": {
+    "word": "心臓",
+    "kana": "しんぞう",
+    "meaning": "jantung"
+  },
+  "臣": {
+    "word": "大臣",
+    "kana": "だいじん",
+    "meaning": "menteri kabinet"
+  },
+  "自": {
+    "word": "自動",
+    "kana": "じどう",
+    "meaning": "otomatis"
+  },
+  "臭": {
+    "word": "臭い",
+    "kana": "におい",
+    "meaning": "bau; aroma"
+  },
+  "至": {
+    "word": "至る",
+    "kana": "いたる",
+    "meaning": "sampai pada; mencapai"
+  },
+  "致": {
+    "word": "致す",
+    "kana": "いたす",
+    "meaning": "melakukan (ungkapan rendah hati)"
+  },
+  "興": {
+    "word": "興味",
+    "kana": "きょうみ",
+    "meaning": "minat"
+  },
+  "舎": {
+    "word": "田舎",
+    "kana": "いなか",
+    "meaning": "desa; daerah pedesaan"
+  },
+  "舞": {
+    "word": "お見舞い",
+    "kana": "おみまい",
+    "meaning": "menjenguk"
+  },
+  "航": {
+    "word": "航空便",
+    "kana": "こうくうびん",
+    "meaning": "pos udara"
+  },
+  "船": {
+    "word": "船",
+    "kana": "ふね",
+    "meaning": "kapal"
+  },
+  "良": {
+    "word": "改良する",
+    "kana": "かいりょうする",
+    "meaning": "memperbaiki; menyempurnakan"
+  },
+  "色": {
+    "word": "色",
+    "kana": "いろ",
+    "meaning": "warna"
+  },
+  "芝": {
+    "word": "芝生",
+    "kana": "しばふ",
+    "meaning": "rumput halaman; lapangan rumput"
+  },
+  "花": {
+    "word": "花",
+    "kana": "はな",
+    "meaning": "bunga"
+  },
+  "芸": {
+    "word": "芸術",
+    "kana": "げいじゅつ",
+    "meaning": "seni; kesenian"
+  },
+  "苗": {
+    "word": "苗",
+    "kana": "",
+    "meaning": "bibit; tunas"
+  },
+  "若": {
+    "word": "若い",
+    "kana": "わかい",
+    "meaning": "muda"
+  },
+  "苦": {
+    "word": "苦い",
+    "kana": "にがい",
+    "meaning": "pahit"
+  },
+  "英": {
+    "word": "英語",
+    "kana": "えいご",
+    "meaning": "bahasa Inggris"
+  },
+  "茶": {
+    "word": "お茶",
+    "kana": "おちゃ",
+    "meaning": "teh"
+  },
+  "草": {
+    "word": "草",
+    "kana": "",
+    "meaning": "rumput"
+  },
+  "荷": {
+    "word": "荷物",
+    "kana": "にもつ",
+    "meaning": "barang bawaan"
+  },
+  "莫": {
+    "word": "莫大",
+    "kana": "ばくだい",
+    "meaning": "sangat besar; luar biasa banyak"
+  },
+  "菓": {
+    "word": "菓子",
+    "kana": "かし",
+    "meaning": "kudapan; penganan"
+  },
+  "菜": {
+    "word": "野菜",
+    "kana": "やさい",
+    "meaning": "sayuran"
+  },
+  "落": {
+    "word": "落ちます",
+    "kana": "おちます",
+    "meaning": "jatuh"
+  },
+  "葉": {
+    "word": "葉",
+    "kana": "は",
+    "meaning": "daun"
+  },
+  "葛": {
+    "word": "葛飾北斎",
+    "kana": "かつしかほくさい",
+    "meaning": "Katsushika Hokusai (seniman ukiyo-e Jepang)"
+  },
+  "葬": {
+    "word": "お葬式",
+    "kana": "おそうしき",
+    "meaning": "upacara pemakaman"
+  },
+  "蒸": {
+    "word": "蒸す",
+    "kana": "むす",
+    "meaning": "mengukus"
+  },
+  "蓄": {
+    "word": "蓄",
+    "kana": "",
+    "meaning": "menyimpan; menimbun"
+  },
+  "蓋": {
+    "word": "蓋",
+    "kana": "",
+    "meaning": "tutup"
+  },
+  "蔵": {
+    "word": "冷蔵庫",
+    "kana": "れいぞうこ",
+    "meaning": "Kulkas"
+  },
+  "薄": {
+    "word": "薄い",
+    "kana": "うすい",
+    "meaning": "tipis"
+  },
+  "薦": {
+    "word": "推薦する",
+    "kana": "すいせんする",
+    "meaning": "merekomendasikan"
+  },
+  "薬": {
+    "word": "薬",
+    "kana": "くすり",
+    "meaning": "obat"
+  },
+  "融": {
+    "word": "金融",
+    "kana": "きんゆう",
+    "meaning": "keuangan; bidang finansial"
+  },
+  "血": {
+    "word": "血圧",
+    "kana": "けつあつ",
+    "meaning": "tekanan darah"
+  },
+  "行": {
+    "word": "急行",
+    "kana": "きゅうこう",
+    "meaning": "kereta cepat"
+  },
+  "術": {
+    "word": "美術",
+    "kana": "びじゅつ",
+    "meaning": "seni rupa"
+  },
+  "衣": {
+    "word": "更衣室",
+    "kana": "こういしつ",
+    "meaning": "Ruang ganti"
+  },
+  "表": {
+    "word": "表",
+    "kana": "おもて",
+    "meaning": "bagian depan; sisi luar"
+  },
+  "袋": {
+    "word": "袋",
+    "kana": "ふくろ",
+    "meaning": "kantong; tas"
+  },
+  "被": {
+    "word": "被害",
+    "kana": "ひがい",
+    "meaning": "kerusakan; kerugian akibat suatu kejadian"
+  },
+  "裁": {
+    "word": "裁判",
+    "kana": "さいばん",
+    "meaning": "persidangan; pengadilan"
+  },
+  "装": {
+    "word": "装置",
+    "kana": "そうち",
+    "meaning": "peralatan; perangkat; alat"
+  },
+  "裏": {
+    "word": "裏",
+    "kana": "うら",
+    "meaning": "bagian belakang; sisi dalam"
+  },
+  "補": {
+    "word": "候補者",
+    "kana": "こうほしゃ",
+    "meaning": "kandidat; calon"
+  },
+  "製": {
+    "word": "製品",
+    "kana": "せいひん",
+    "meaning": "produk manufaktur"
+  },
+  "複": {
+    "word": "複雑",
+    "kana": "ふくざつ",
+    "meaning": "rumit/kompleks"
+  },
+  "褒": {
+    "word": "褒めます",
+    "kana": "ほめます",
+    "meaning": "memuji; memberikan pujian"
+  },
+  "西": {
+    "word": "西",
+    "kana": "にし",
+    "meaning": "barat"
+  },
+  "要": {
+    "word": "要る",
+    "kana": "いる",
+    "meaning": "membutuhkan; perlu"
+  },
+  "見": {
+    "word": "見る",
+    "kana": "みる",
+    "meaning": "melihat/menonton"
+  },
+  "規": {
+    "word": "規則",
+    "kana": "きそく",
+    "meaning": "peraturan"
+  },
+  "視": {
+    "word": "重視する",
+    "kana": "じゅうしする",
+    "meaning": "mengutamakan; menganggap penting"
+  },
+  "覚": {
+    "word": "覚える",
+    "kana": "おぼえる",
+    "meaning": "mengingat/menghafal"
+  },
+  "覧": {
+    "word": "回覧",
+    "kana": "かいらん",
+    "meaning": "edaran; dokumen atau informasi yang diedarkan bergiliran"
+  },
+  "親": {
+    "word": "親",
+    "kana": "おや",
+    "meaning": "orang tua"
+  },
+  "観": {
+    "word": "客観",
+    "kana": "きゃっかん",
+    "meaning": "sudut pandang objektif"
+  },
+  "角": {
+    "word": "角",
+    "kana": "かど",
+    "meaning": "sudut"
+  },
+  "解": {
+    "word": "解決する",
+    "kana": "かいけつする",
+    "meaning": "menyelesaikan; memecahkan (masalah)"
+  },
+  "触": {
+    "word": "触る",
+    "kana": "さわる",
+    "meaning": "menyentuh"
+  },
+  "言": {
+    "word": "言葉",
+    "kana": "ことば",
+    "meaning": "kata; bahasa; ungkapan"
+  },
+  "訂": {
+    "word": "訂",
+    "kana": "",
+    "meaning": "membetulkan; merevisi"
+  },
+  "計": {
+    "word": "時計",
+    "kana": "とけい",
+    "meaning": "jam"
+  },
+  "討": {
+    "word": "検討する",
+    "kana": "けんとうする",
+    "meaning": "mempertimbangkan; membahas"
+  },
+  "記": {
+    "word": "日記",
+    "kana": "にっき",
+    "meaning": "buku harian"
+  },
+  "訪": {
+    "word": "訪問する",
+    "kana": "ほうもんする",
+    "meaning": "mengunjungi"
+  },
+  "設": {
+    "word": "設備",
+    "kana": "せつび",
+    "meaning": "fasilitas; perlengkapan atau peralatan yang tersedia"
+  },
+  "許": {
+    "word": "免許",
+    "kana": "めんきょ",
+    "meaning": "SIM/izin"
+  },
+  "訳": {
+    "word": "翻訳します",
+    "kana": "ほんやくします",
+    "meaning": "menerjemahkan tulisan atau ucapan ke bahasa lain"
+  },
+  "訴": {
+    "word": "起訴する",
+    "kana": "きそする",
+    "meaning": "mengajukan tuntutan pidana"
+  },
+  "診": {
+    "word": "診ます",
+    "kana": "みます",
+    "meaning": "memeriksa kondisi pasien (oleh dokter)"
+  },
+  "証": {
+    "word": "証拠",
+    "kana": "しょうこ",
+    "meaning": "bukti"
+  },
+  "評": {
+    "word": "評価する",
+    "kana": "ひょうかする",
+    "meaning": "menilai; mengevaluasi"
+  },
+  "詞": {
+    "word": "歌詞",
+    "kana": "かし",
+    "meaning": "Lirik lagu"
+  },
+  "試": {
+    "word": "試合",
+    "kana": "しあい",
+    "meaning": "pertandingan"
+  },
+  "詩": {
+    "word": "詩人",
+    "kana": "しじん",
+    "meaning": "penyair"
+  },
+  "詰": {
+    "word": "缶詰",
+    "kana": "かんづめ",
+    "meaning": "makanan kaleng"
+  },
+  "話": {
+    "word": "話",
+    "kana": "はなし",
+    "meaning": "cerita; pembicaraan"
+  },
+  "詳": {
+    "word": "詳しい",
+    "kana": "くわしい",
+    "meaning": "mengetahui secara mendalam; terperinci"
+  },
+  "誇": {
+    "word": "誇り",
+    "kana": "ほこり",
+    "meaning": "kebanggaan"
+  },
+  "誉": {
+    "word": "名誉",
+    "kana": "めいよ",
+    "meaning": "kehormatan"
+  },
+  "誌": {
+    "word": "雑誌",
+    "kana": "ざっし",
+    "meaning": "majalah"
+  },
+  "認": {
+    "word": "確認",
+    "kana": "かくにん",
+    "meaning": "konfirmasi; pemeriksaan"
+  },
+  "誕": {
+    "word": "誕生日",
+    "kana": "たんじょうび",
+    "meaning": "ulang tahun"
+  },
+  "誘": {
+    "word": "誘います",
+    "kana": "さそいます",
+    "meaning": "mengajak seseorang untuk ikut atau melakukan sesuatu"
+  },
+  "語": {
+    "word": "英語",
+    "kana": "えいご",
+    "meaning": "bahasa Inggris"
+  },
+  "誤": {
+    "word": "誤解する",
+    "kana": "ごかいする",
+    "meaning": "salah memahami; keliru menafsirkan"
+  },
+  "説": {
+    "word": "小説",
+    "kana": "しょうせつ",
+    "meaning": "novel"
+  },
+  "読": {
+    "word": "読む",
+    "kana": "よむ",
+    "meaning": "membaca"
+  },
+  "誰": {
+    "word": "誰",
+    "kana": "だれ",
+    "meaning": "siapa"
+  },
+  "課": {
+    "word": "課長",
+    "kana": "かちょう",
+    "meaning": "kepala seksi"
+  },
+  "調": {
+    "word": "調子",
+    "kana": "ちょうし",
+    "meaning": "kondisi; keadaan"
+  },
+  "談": {
+    "word": "相談します",
+    "kana": "そうだんします",
+    "meaning": "berkonsultasi; berdiskusi"
+  },
+  "請": {
+    "word": "請求する",
+    "kana": "せいきゅうする",
+    "meaning": "menagih; meminta pembayaran"
+  },
+  "論": {
+    "word": "論文",
+    "kana": "ろんぶん",
+    "meaning": "makalah ilmiah; tesis"
+  },
+  "諦": {
+    "word": "諦めます",
+    "kana": "あきらめます",
+    "meaning": "menyerah; berhenti berusaha"
+  },
+  "諺": {
+    "word": "諺",
+    "kana": "ことわざ",
+    "meaning": "peribahasa; pepatah"
+  },
+  "謙": {
+    "word": "謙譲語",
+    "kana": "けんじょうご",
+    "meaning": "bahasa rendah hati"
+  },
+  "講": {
+    "word": "講義",
+    "kana": "こうぎ",
+    "meaning": "kuliah; ceramah"
+  },
+  "謝": {
+    "word": "謝ります",
+    "kana": "あやまります",
+    "meaning": "meminta maaf"
+  },
+  "識": {
+    "word": "知識",
+    "kana": "ちしき",
+    "meaning": "pengetahuan"
+  },
+  "警": {
+    "word": "警察",
+    "kana": "けいさつ",
+    "meaning": "polisi; kepolisian"
+  },
+  "議": {
+    "word": "会議",
+    "kana": "かいぎ",
+    "meaning": "rapat"
+  },
+  "譲": {
+    "word": "謙譲語",
+    "kana": "けんじょうご",
+    "meaning": "bahasa rendah hati"
+  },
+  "護": {
+    "word": "弁護士",
+    "kana": "べんごし",
+    "meaning": "pengacara"
+  },
+  "谷": {
+    "word": "谷",
+    "kana": "たに",
+    "meaning": "lembah"
+  },
+  "豆": {
+    "word": "納豆",
+    "kana": "なっとう",
+    "meaning": "Natto (kedelai fermentasi khas Jepang)"
+  },
+  "豊": {
+    "word": "豊か",
+    "kana": "ゆたか",
+    "meaning": "kaya; melimpah; makmur"
+  },
+  "豚": {
+    "word": "豚肉",
+    "kana": "ぶたにく",
+    "meaning": "daging babi"
+  },
+  "象": {
+    "word": "現象",
+    "kana": "げんしょう",
+    "meaning": "fenomena; gejala"
+  },
+  "負": {
+    "word": "負けます",
+    "kana": "まけます",
+    "meaning": "kalah"
+  },
+  "財": {
+    "word": "財布",
+    "kana": "さいふ",
+    "meaning": "dompet"
+  },
+  "貢": {
+    "word": "貢献する",
+    "kana": "こうけんする",
+    "meaning": "berkontribusi; memberikan sumbangan"
+  },
+  "貨": {
+    "word": "貨物",
+    "kana": "かもつ",
+    "meaning": "barang muatan; kargo"
+  },
+  "販": {
+    "word": "通信販売",
+    "kana": "つうしんはんばい",
+    "meaning": "penjualan melalui pesanan (katalog atau internet)"
+  },
+  "責": {
+    "word": "責任",
+    "kana": "せきにん",
+    "meaning": "tanggung jawab"
+  },
+  "貯": {
+    "word": "貯金します",
+    "kana": "ちょきんします",
+    "meaning": "menabung; menyimpan uang"
+  },
+  "買": {
+    "word": "買い物",
+    "kana": "かいもの",
+    "meaning": "belanja"
+  },
+  "貸": {
+    "word": "貸します",
+    "kana": "かします",
+    "meaning": "meminjamkan"
+  },
+  "費": {
+    "word": "費用",
+    "kana": "ひよう",
+    "meaning": "biaya"
+  },
+  "貼": {
+    "word": "貼ります",
+    "kana": "はります",
+    "meaning": "menempel"
+  },
+  "貿": {
+    "word": "貿易",
+    "kana": "ぼうえき",
+    "meaning": "perdagangan"
+  },
+  "賃": {
+    "word": "家賃",
+    "kana": "やちん",
+    "meaning": "uang sewa rumah"
+  },
+  "資": {
+    "word": "資料",
+    "kana": "しりょう",
+    "meaning": "bahan; data"
+  },
+  "賛": {
+    "word": "賛成",
+    "kana": "さんせい",
+    "meaning": "persetujuan; setuju"
+  },
+  "賞": {
+    "word": "賞金",
+    "kana": "しょうきん",
+    "meaning": "uang hadiah"
+  },
+  "賢": {
+    "word": "賢い",
+    "kana": "かしこい",
+    "meaning": "cerdas; bijaksana"
+  },
+  "質": {
+    "word": "質問します",
+    "kana": "しつもんします",
+    "meaning": "bertanya; mengajukan pertanyaan"
+  },
+  "購": {
+    "word": "購入する",
+    "kana": "こうにゅうする",
+    "meaning": "membeli; melakukan pembelian"
+  },
+  "贅": {
+    "word": "贅沢",
+    "kana": "ぜいたく",
+    "meaning": "kemewahan; bermewah-mewahan"
+  },
+  "贈": {
+    "word": "贈り物",
+    "kana": "おくりもの",
+    "meaning": "hadiah"
+  },
+  "赤": {
+    "word": "赤",
+    "kana": "あか",
+    "meaning": "merah"
+  },
+  "走": {
+    "word": "走ります",
+    "kana": "はしります",
+    "meaning": "berlari; melaju di jalan"
+  },
+  "起": {
+    "word": "起きます",
+    "kana": "おきます",
+    "meaning": "bangun"
+  },
+  "越": {
+    "word": "引っ越し",
+    "kana": "ひっこし",
+    "meaning": "pindah rumah"
+  },
+  "趣": {
+    "word": "趣味",
+    "kana": "しゅみ",
+    "meaning": "hobi"
+  },
+  "足": {
+    "word": "足",
+    "kana": "あし",
+    "meaning": "kaki"
+  },
+  "路": {
+    "word": "道路",
+    "kana": "どうろ",
+    "meaning": "jalan raya"
+  },
+  "踊": {
+    "word": "踊ります",
+    "kana": "おどります",
+    "meaning": "menari"
+  },
+  "踏": {
+    "word": "踏みます",
+    "kana": "ふみます",
+    "meaning": "menginjak; menapakkan kaki pada sesuatu"
+  },
+  "躍": {
+    "word": "躍",
+    "kana": "",
+    "meaning": "melompat; bergerak aktif"
+  },
+  "身": {
+    "word": "刺身",
+    "kana": "さしみ",
+    "meaning": "sashimi"
+  },
+  "車": {
+    "word": "車",
+    "kana": "くるま",
+    "meaning": "mobil"
+  },
+  "軟": {
+    "word": "軟らかい",
+    "kana": "やわらかい",
+    "meaning": "lunak; lembut; mudah ditekan atau dikunyah"
+  },
+  "転": {
+    "word": "転勤",
+    "kana": "てんきん",
+    "meaning": "mutasi kerja"
+  },
+  "軽": {
+    "word": "軽い",
+    "kana": "かるい",
+    "meaning": "ringan"
+  },
+  "較": {
+    "word": "比較する",
+    "kana": "ひかくする",
+    "meaning": "membandingkan"
+  },
+  "載": {
+    "word": "載せます",
+    "kana": "のせます",
+    "meaning": "meletakkan di atas; menaruh; memuat"
+  },
+  "輩": {
+    "word": "先輩",
+    "kana": "せんぱい",
+    "meaning": "Senior; rekan yang lebih dahulu bekerja"
+  },
+  "輪": {
+    "word": "指輪",
+    "kana": "ゆびわ",
+    "meaning": "cincin; perhiasan yang dikenakan di jari"
+  },
+  "輸": {
+    "word": "輸出します",
+    "kana": "ゆしゅつします",
+    "meaning": "mengekspor; mengirim barang ke luar negeri untuk dijual"
+  },
+  "辛": {
+    "word": "辛い",
+    "kana": "からい",
+    "meaning": "pedas"
+  },
+  "辞": {
+    "word": "辞書",
+    "kana": "じしょ",
+    "meaning": "kamus"
+  },
+  "農": {
+    "word": "農業",
+    "kana": "のうぎょう",
+    "meaning": "pertanian"
+  },
+  "辺": {
+    "word": "この辺",
+    "kana": "このへん",
+    "meaning": "Sekitar sini"
+  },
+  "込": {
+    "word": "込みます",
+    "kana": "こみます",
+    "meaning": "menjadi padat; ramai (jalan/tempat)"
+  },
+  "迎": {
+    "word": "迎える",
+    "kana": "むかえる",
+    "meaning": "menjemput"
+  },
+  "近": {
+    "word": "近く",
+    "kana": "ちかく",
+    "meaning": "dekat"
+  },
+  "返": {
+    "word": "返事",
+    "kana": "へんじ",
+    "meaning": "jawaban; balasan"
+  },
+  "述": {
+    "word": "述べる",
+    "kana": "のべる",
+    "meaning": "menyatakan; mengutarakan"
+  },
+  "迷": {
+    "word": "迷惑",
+    "kana": "めいわく",
+    "meaning": "gangguan; kerepotan; menyusahkan"
+  },
+  "追": {
+    "word": "追う",
+    "kana": "おう",
+    "meaning": "mengejar"
+  },
+  "退": {
+    "word": "退院します",
+    "kana": "たいいんします",
+    "meaning": "keluar dari rumah sakit setelah perawatan inap"
+  },
+  "送": {
+    "word": "放送",
+    "kana": "ほうそう",
+    "meaning": "siaran"
+  },
+  "逃": {
+    "word": "逃げます",
+    "kana": "にげます",
+    "meaning": "melarikan diri; kabur dari suatu tempat"
+  },
+  "逆": {
+    "word": "逆らう",
+    "kana": "さからう",
+    "meaning": "menentang; melawan"
+  },
+  "途": {
+    "word": "途中で",
+    "kana": "とちゅうで",
+    "meaning": "di tengah perjalanan; di tengah proses melakukan sesuatu"
+  },
+  "通": {
+    "word": "普通",
+    "kana": "ふつう",
+    "meaning": "biasa"
+  },
+  "速": {
+    "word": "速達",
+    "kana": "そくたつ",
+    "meaning": "surat kilat"
+  },
+  "造": {
+    "word": "荷造り",
+    "kana": "にづくり",
+    "meaning": "mengepak barang"
+  },
+  "連": {
+    "word": "連休",
+    "kana": "れんきゅう",
+    "meaning": "libur beberapa hari berturut-turut"
+  },
+  "逮": {
+    "word": "逮捕する",
+    "kana": "たいほする",
+    "meaning": "menangkap; melakukan penangkapan"
+  },
+  "週": {
+    "word": "毎週",
+    "kana": "まいしゅう",
+    "meaning": "setiap minggu"
+  },
+  "進": {
+    "word": "進歩する",
+    "kana": "しんぽする",
+    "meaning": "mengalami kemajuan"
+  },
+  "遂": {
+    "word": "遂に",
+    "kana": "ついに",
+    "meaning": "akhirnya; pada akhirnya"
+  },
+  "遅": {
+    "word": "遅い",
+    "kana": "おそい",
+    "meaning": "lambat/terlambat"
+  },
+  "遊": {
+    "word": "遊ぶ",
+    "kana": "あそぶ",
+    "meaning": "bermain"
+  },
+  "運": {
+    "word": "運転",
+    "kana": "うんてん",
+    "meaning": "mengemudi; berkendara"
+  },
+  "過": {
+    "word": "過ぎます",
+    "kana": "すぎます",
+    "meaning": "melewati; berlalu; (waktu) sudah lewat"
+  },
+  "道": {
+    "word": "道",
+    "kana": "みち",
+    "meaning": "jalan"
+  },
+  "達": {
+    "word": "友達",
+    "kana": "ともだち",
+    "meaning": "teman"
+  },
+  "違": {
+    "word": "違う",
+    "kana": "ちがう",
+    "meaning": "salah/beda"
+  },
+  "遠": {
+    "word": "遠い",
+    "kana": "とおい",
+    "meaning": "jauh"
+  },
+  "遣": {
+    "word": "派遣社員",
+    "kana": "はけんしゃいん",
+    "meaning": "pekerja yang ditempatkan melalui perusahaan penyalur tenaga kerja"
+  },
+  "適": {
+    "word": "適当な",
+    "kana": "てきとうな",
+    "meaning": "sesuai; cocok"
+  },
+  "遭": {
+    "word": "遭います",
+    "kana": "あいます",
+    "meaning": "mengalami atau tertimpa kejadian buruk, misalnya kecelakaan atau bencana"
+  },
+  "選": {
+    "word": "選びます",
+    "kana": "えらびます",
+    "meaning": "memilih"
+  },
+  "遺": {
+    "word": "世界遺産",
+    "kana": "せかいいさん",
+    "meaning": "warisan dunia; situs yang diakui memiliki nilai penting bagi dunia"
+  },
+  "避": {
+    "word": "避難",
+    "kana": "ひなん",
+    "meaning": "evakuasi"
+  },
+  "邪": {
+    "word": "風邪",
+    "kana": "かぜ",
+    "meaning": "pilek; flu ringan"
+  },
+  "郊": {
+    "word": "郊外",
+    "kana": "こうがい",
+    "meaning": "pinggiran kota"
+  },
+  "部": {
+    "word": "部屋",
+    "kana": "へや",
+    "meaning": "kamar"
+  },
+  "郵": {
+    "word": "郵便局",
+    "kana": "ゆうびんきょく",
+    "meaning": "kantor pos"
+  },
+  "郷": {
+    "word": "故郷",
+    "kana": "ふるさと",
+    "meaning": "kampung halaman; tanah kelahiran"
+  },
+  "都": {
+    "word": "京都",
+    "kana": "きょうと",
+    "meaning": "Kyoto"
+  },
+  "配": {
+    "word": "心配",
+    "kana": "しんぱい",
+    "meaning": "khawatir; cemas (kata benda / kata sifat-na)"
+  },
+  "酒": {
+    "word": "お酒",
+    "kana": "おさけ",
+    "meaning": "minuman keras/sake"
+  },
+  "酔": {
+    "word": "酔います",
+    "kana": "よいます",
+    "meaning": "mabuk"
+  },
+  "酸": {
+    "word": "酸素",
+    "kana": "さんそ",
+    "meaning": "oksigen"
+  },
+  "醤": {
+    "word": "醤油",
+    "kana": "しょうゆ",
+    "meaning": "kecap asin Jepang"
+  },
+  "釈": {
+    "word": "解釈する",
+    "kana": "かいしゃくする",
+    "meaning": "menafsirkan; menginterpretasikan"
+  },
+  "重": {
+    "word": "重い",
+    "kana": "おもい",
+    "meaning": "berat"
+  },
+  "野": {
+    "word": "野菜",
+    "kana": "やさい",
+    "meaning": "sayuran"
+  },
+  "量": {
+    "word": "量",
+    "kana": "りょう",
+    "meaning": "jumlah; takaran"
+  },
+  "金": {
+    "word": "お金",
+    "kana": "おかね",
+    "meaning": "uang"
+  },
+  "針": {
+    "word": "方針",
+    "kana": "ほうしん",
+    "meaning": "kebijakan; arah atau prinsip tindakan"
+  },
+  "釣": {
+    "word": "釣り",
+    "kana": "つり",
+    "meaning": "memancing"
+  },
+  "鈴": {
+    "word": "鈴",
+    "kana": "",
+    "meaning": "lonceng"
+  },
+  "鉄": {
+    "word": "地下鉄",
+    "kana": "ちかてつ",
+    "meaning": "kereta bawah tanah"
+  },
+  "鉛": {
+    "word": "鉛筆",
+    "kana": "えんぴつ",
+    "meaning": "pensil"
+  },
+  "銀": {
+    "word": "銀行",
+    "kana": "ぎんこう",
+    "meaning": "bank"
+  },
+  "銭": {
+    "word": "金銭",
+    "kana": "きんせん",
+    "meaning": "uang; urusan keuangan"
+  },
+  "鋏": {
+    "word": "鋏",
+    "kana": "",
+    "meaning": "gunting"
+  },
+  "鋭": {
+    "word": "鋭い",
+    "kana": "するどい",
+    "meaning": "tajam; peka"
+  },
+  "錮": {
+    "word": "錮",
+    "kana": "",
+    "meaning": "kurungan; penjara"
+  },
+  "録": {
+    "word": "録音",
+    "kana": "ろくおん",
+    "meaning": "rekaman suara"
+  },
+  "鍋": {
+    "word": "鍋",
+    "kana": "なべ",
+    "meaning": "panci; periuk"
+  },
+  "鍵": {
+    "word": "鍵",
+    "kana": "かぎ",
+    "meaning": "kunci"
+  },
+  "鏡": {
+    "word": "鏡",
+    "kana": "かがみ",
+    "meaning": "cermin"
+  },
+  "鑑": {
+    "word": "鑑賞する",
+    "kana": "かんしょうする",
+    "meaning": "menikmati dan mengapresiasi karya seni"
+  },
+  "長": {
+    "word": "社長",
+    "kana": "しゃちょう",
+    "meaning": "direktur"
+  },
+  "門": {
+    "word": "専門",
+    "kana": "せんもん",
+    "meaning": "keahlian khusus; bidang spesialisasi"
+  },
+  "閉": {
+    "word": "閉める",
+    "kana": "しめる",
+    "meaning": "menutup"
+  },
+  "開": {
+    "word": "開ける",
+    "kana": "あける",
+    "meaning": "membuka"
+  },
+  "間": {
+    "word": "間",
+    "kana": "あいだ",
+    "meaning": "antara"
+  },
+  "関": {
+    "word": "玄関",
+    "kana": "げんかん",
+    "meaning": "pintu masuk rumah; area genkan"
+  },
+  "閣": {
+    "word": "閣",
+    "kana": "",
+    "meaning": "paviliun; kabinet"
+  },
+  "阪": {
+    "word": "大阪",
+    "kana": "おおさか",
+    "meaning": "Osaka"
+  },
+  "防": {
+    "word": "予防する",
+    "kana": "よぼうする",
+    "meaning": "mencegah"
+  },
+  "降": {
+    "word": "降る",
+    "kana": "ふる",
+    "meaning": "turun (hujan)"
+  },
+  "限": {
+    "word": "期限",
+    "kana": "きげん",
+    "meaning": "batas waktu"
+  },
+  "院": {
+    "word": "病院",
+    "kana": "びょういん",
+    "meaning": "rumah sakit"
+  },
+  "除": {
+    "word": "掃除",
+    "kana": "そうじ",
+    "meaning": "bersih-bersih; kegiatan membersihkan"
+  },
+  "陥": {
+    "word": "欠陥",
+    "kana": "けっかん",
+    "meaning": "cacat; kekurangan"
+  },
+  "陸": {
+    "word": "大陸",
+    "kana": "たいりく",
+    "meaning": "benua"
+  },
+  "険": {
+    "word": "危険",
+    "kana": "きけん",
+    "meaning": "bahaya; berbahaya (kata benda/kata sifat-na)"
+  },
+  "陽": {
+    "word": "陽",
+    "kana": "ひ",
+    "meaning": "matahari; sinar matahari"
+  },
+  "隅": {
+    "word": "隅",
+    "kana": "",
+    "meaning": "sudut"
+  },
+  "階": {
+    "word": "階段",
+    "kana": "かいだん",
+    "meaning": "tangga"
+  },
+  "随": {
+    "word": "随分",
+    "kana": "ずいぶん",
+    "meaning": "cukup; sangat"
+  },
+  "隔": {
+    "word": "間隔",
+    "kana": "かんかく",
+    "meaning": "jarak; selang waktu"
+  },
+  "際": {
+    "word": "国際",
+    "kana": "こくさい",
+    "meaning": "internasional (awalan kata)"
+  },
+  "障": {
+    "word": "故障",
+    "kana": "こしょう",
+    "meaning": "kerusakan"
+  },
+  "隠": {
+    "word": "隠す",
+    "kana": "かくす",
+    "meaning": "menyembunyikan"
+  },
+  "隣": {
+    "word": "隣",
+    "kana": "となり",
+    "meaning": "sebelah"
+  },
+  "集": {
+    "word": "募集中",
+    "kana": "ぼしゅうちゅう",
+    "meaning": "sedang membuka pendaftaran/mencari peserta"
+  },
+  "雇": {
+    "word": "雇う",
+    "kana": "やとう",
+    "meaning": "mempekerjakan; merekrut"
+  },
+  "雑": {
+    "word": "雑誌",
+    "kana": "ざっし",
+    "meaning": "majalah"
+  },
+  "離": {
+    "word": "離婚します",
+    "kana": "りこんします",
+    "meaning": "bercerai; mengakhiri hubungan pernikahan secara hukum"
+  },
+  "難": {
+    "word": "避難",
+    "kana": "ひなん",
+    "meaning": "evakuasi"
+  },
+  "雨": {
+    "word": "雨",
+    "kana": "あめ",
+    "meaning": "hujan"
+  },
+  "雪": {
+    "word": "雪",
+    "kana": "ゆき",
+    "meaning": "salju"
+  },
+  "雰": {
+    "word": "雰囲気",
+    "kana": "ふんいき",
+    "meaning": "suasana; atmosfer"
+  },
+  "雲": {
+    "word": "雲",
+    "kana": "くも",
+    "meaning": "awan"
+  },
+  "雷": {
+    "word": "雷",
+    "kana": "かみなり",
+    "meaning": "petir; guntur"
+  },
+  "電": {
+    "word": "電話",
+    "kana": "でんわ",
+    "meaning": "telepon"
+  },
+  "需": {
+    "word": "需要",
+    "kana": "じゅよう",
+    "meaning": "permintaan; kebutuhan pasar"
+  },
+  "震": {
+    "word": "地震",
+    "kana": "じしん",
+    "meaning": "gempa bumi"
+  },
+  "霜": {
+    "word": "霜",
+    "kana": "しも",
+    "meaning": "embun beku; bunga es"
+  },
+  "青": {
+    "word": "青",
+    "kana": "あお",
+    "meaning": "biru"
+  },
+  "静": {
+    "word": "静か",
+    "kana": "しずか",
+    "meaning": "tenang"
+  },
+  "非": {
+    "word": "非常口",
+    "kana": "ひじょうぐち",
+    "meaning": "pintu darurat"
+  },
+  "面": {
+    "word": "面倒",
+    "kana": "めんどう",
+    "meaning": "kesulitan; merepotkan"
+  },
+  "靴": {
+    "word": "靴",
+    "kana": "くつ",
+    "meaning": "sepatu"
+  },
+  "鞄": {
+    "word": "鞄",
+    "kana": "かばん",
+    "meaning": "tas"
+  },
+  "韓": {
+    "word": "韓",
+    "kana": "",
+    "meaning": "Korea"
+  },
+  "音": {
+    "word": "音",
+    "kana": "おと",
+    "meaning": "suara; bunyi"
+  },
+  "響": {
+    "word": "影響する",
+    "kana": "えいきょうする",
+    "meaning": "memengaruhi; berdampak pada"
+  },
+  "頂": {
+    "word": "頂きます",
+    "kana": "いただきます",
+    "meaning": "menerima; makan atau minum (bentuk rendah hati)"
+  },
+  "頃": {
+    "word": "この頃",
+    "kana": "このごろ",
+    "meaning": "akhir-akhir ini; belakangan ini"
+  },
+  "順": {
+    "word": "順番",
+    "kana": "じゅんばん",
+    "meaning": "urutan"
+  },
+  "預": {
+    "word": "預かります",
+    "kana": "あずかります",
+    "meaning": "menitipkan; menerima titipan"
+  },
+  "頑": {
+    "word": "頑張る",
+    "kana": "がんばる",
+    "meaning": "berusaha sebaik mungkin"
+  },
+  "領": {
+    "word": "領収書",
+    "kana": "りょうしゅうしょ",
+    "meaning": "kuitansi"
+  },
+  "頭": {
+    "word": "頭",
+    "kana": "あたま",
+    "meaning": "kepala"
+  },
+  "頼": {
+    "word": "頼みます",
+    "kana": "たのみます",
+    "meaning": "meminta bantuan; memohon; mempercayakan sesuatu"
+  },
+  "題": {
+    "word": "問題",
+    "kana": "もんだい",
+    "meaning": "soal; masalah"
+  },
+  "額": {
+    "word": "金額",
+    "kana": "きんがく",
+    "meaning": "jumlah uang"
+  },
+  "顔": {
+    "word": "顔",
+    "kana": "かお",
+    "meaning": "wajah"
+  },
+  "願": {
+    "word": "ちょっとお願いがあるんですが。",
+    "kana": "ちょっとおねがいがあるんですが。",
+    "meaning": "sebenarnya saya punya sedikit permintaan."
+  },
+  "類": {
+    "word": "書類",
+    "kana": "しょるい",
+    "meaning": "dokumen"
+  },
+  "風": {
+    "word": "風",
+    "kana": "かぜ",
+    "meaning": "angin"
+  },
+  "飛": {
+    "word": "飛ぶ",
+    "kana": "とぶ",
+    "meaning": "terbang/melompat"
+  },
+  "食": {
+    "word": "食堂",
+    "kana": "しょくどう",
+    "meaning": "kantin"
+  },
+  "飯": {
+    "word": "ご飯",
+    "kana": "ごはん",
+    "meaning": "nasi/makanan"
+  },
+  "飲": {
+    "word": "飲む",
+    "kana": "のむ",
+    "meaning": "minum"
+  },
+  "飼": {
+    "word": "飼います",
+    "kana": "かいます",
+    "meaning": "memelihara"
+  },
+  "飽": {
+    "word": "飽きる",
+    "kana": "あきる",
+    "meaning": "bosan; kehilangan minat"
+  },
+  "飾": {
+    "word": "葛飾北斎",
+    "kana": "かつしかほくさい",
+    "meaning": "Katsushika Hokusai (seniman ukiyo-e Jepang)"
+  },
+  "養": {
+    "word": "栄養",
+    "kana": "えいよう",
+    "meaning": "nutrisi; gizi"
+  },
+  "餌": {
+    "word": "餌",
+    "kana": "えさ",
+    "meaning": "pakan; makanan hewan"
+  },
+  "館": {
+    "word": "旅館",
+    "kana": "りょかん",
+    "meaning": "penginapan bergaya Jepang"
+  },
+  "首": {
+    "word": "首都",
+    "kana": "しゅと",
+    "meaning": "ibu kota"
+  },
+  "香": {
+    "word": "香辛料",
+    "kana": "こうしんりょう",
+    "meaning": "rempah atau bumbu beraroma kuat, seperti lada dan jintan"
+  },
+  "馬": {
+    "word": "馬",
+    "kana": "うま",
+    "meaning": "kuda"
+  },
+  "駄": {
+    "word": "無駄",
+    "kana": "むだ",
+    "meaning": "sia-sia; tidak berguna"
+  },
+  "駅": {
+    "word": "駅",
+    "kana": "えき",
+    "meaning": "stasiun"
+  },
+  "駐": {
+    "word": "駐車場",
+    "kana": "ちゅうしゃじょう",
+    "meaning": "tempat parkir"
+  },
+  "騒": {
+    "word": "騒ぎます",
+    "kana": "さわぎます",
+    "meaning": "membuat keributan; gaduh"
+  },
+  "験": {
+    "word": "経験",
+    "kana": "けいけん",
+    "meaning": "pengalaman"
+  },
+  "驚": {
+    "word": "驚く",
+    "kana": "おどろく",
+    "meaning": "Terkejut"
+  },
+  "骨": {
+    "word": "骨",
+    "kana": "ほね",
+    "meaning": "tulang"
+  },
+  "高": {
+    "word": "高い",
+    "kana": "たかい",
+    "meaning": "tinggi/mahal"
+  },
+  "髪": {
+    "word": "髪",
+    "kana": "かみ",
+    "meaning": "rambut"
+  },
+  "鬼": {
+    "word": "鬼",
+    "kana": "おに",
+    "meaning": "raksasa (oni); hantu"
+  },
+  "魅": {
+    "word": "魅力",
+    "kana": "みりょく",
+    "meaning": "daya tarik; pesona"
+  },
+  "魔": {
+    "word": "邪魔な",
+    "kana": "じゃまな",
+    "meaning": "mengganggu; menghalangi; menjadi penghambat"
+  },
+  "魚": {
+    "word": "魚",
+    "kana": "さかな",
+    "meaning": "ikan"
+  },
+  "鮮": {
+    "word": "新鮮",
+    "kana": "しんせん",
+    "meaning": "segar"
+  },
+  "鳥": {
+    "word": "鳥",
+    "kana": "とり",
+    "meaning": "burung"
+  },
+  "鳴": {
+    "word": "鳴ります",
+    "kana": "なります",
+    "meaning": "berbunyi"
+  },
+  "鹸": {
+    "word": "石鹸",
+    "kana": "せっけん",
+    "meaning": "sabun; bahan untuk membersihkan tangan atau tubuh"
+  },
+  "麗": {
+    "word": "麗",
+    "kana": "",
+    "meaning": "indah; elok (綺麗)"
+  },
+  "麦": {
+    "word": "麦",
+    "kana": "むぎ",
+    "meaning": "gandum atau jelai; kelompok tanaman serealia"
+  },
+  "黄": {
+    "word": "黄色",
+    "kana": "きいろ",
+    "meaning": "kuning"
+  },
+  "黒": {
+    "word": "黒",
+    "kana": "くろ",
+    "meaning": "hitam"
+  },
+  "黙": {
+    "word": "黙る",
+    "kana": "だまる",
+    "meaning": "diam; tetap tidak berbicara"
+  },
+  "鼓": {
+    "word": "太鼓",
+    "kana": "たいこ",
+    "meaning": "Taiko (gendang Jepang)"
+  },
+  "鼻": {
+    "word": "鼻",
+    "kana": "はな",
+    "meaning": "hidung"
+  },
+  "齢": {
+    "word": "年齢",
+    "kana": "ねんれい",
+    "meaning": "usia"
+  }
+}

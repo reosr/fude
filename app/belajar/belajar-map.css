@@ -154,6 +154,46 @@
 .bmap-level:active {
   transform: translateY(-1px) scale(0.99);
 }
+/* Kartu level yang masih terkunci / materinya belum tersedia */
+.bmap-level.is-locked {
+  cursor: not-allowed;
+  opacity: 0.52;
+  border-color: rgb(var(--fp-line) / 0.14);
+  background: rgb(var(--fp-bg) / 0.55);
+}
+.bmap-level.is-locked::before {
+  display: none;
+}
+.bmap-level.is-locked:hover,
+.bmap-level.is-locked:focus-visible {
+  transform: none;
+  border-color: rgb(var(--fp-line) / 0.14);
+  box-shadow: none;
+}
+.bmap-level.is-locked:active {
+  transform: none;
+}
+.bmap-level.is-locked .bmap-level__icon,
+.bmap-level.is-locked:hover .bmap-level__icon,
+.bmap-level.is-locked:focus-visible .bmap-level__icon {
+  border-color: rgb(var(--fp-line) / 0.16);
+  background: rgb(var(--fp-line) / 0.1);
+  color: rgb(var(--fp-muted));
+  box-shadow: none;
+  transform: none;
+}
+.bmap-level.is-locked .bmap-level__title {
+  color: rgb(var(--fp-muted));
+}
+.bmap-level.is-locked .bmap-level__meta b {
+  color: rgb(var(--fp-muted));
+}
+.bmap-level.is-locked .bmap-level__cta {
+  color: rgb(var(--fp-muted));
+}
+.bmap-level.is-locked .bmap-bar__fill {
+  animation: none;
+}
 .bmap-level__icon {
   display: inline-flex;
   align-items: center;

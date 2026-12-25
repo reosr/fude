@@ -179,6 +179,9 @@ export async function POST(request: Request) {
     const finished = answeredQuestions >= minimumAnswered;
     const scorePercent = Math.round((totalCorrect / totalQuestions) * 100);
     const perfect = totalCorrect === totalQuestions;
+    // "Lulus" mengikuti ambang UI (skor >= 60%). Hadiah penyelesaian dan
+    // hitungan token level hanya untuk percobaan yang lulus.
+    const passed = finished && scorePercent >= 60;
 
     const service = createEconomyServiceClient();
     let firstFinish = false;
@@ -194,10 +197,11 @@ export async function POST(request: Request) {
       const previous = existing as
         | { score_percent?: number; is_finished?: boolean }
         | null;
+      const wasFinished = previous?.is_finished === true;
 
-      // Hadiah skor hanya dari penyelesaian resmi pertama. Percobaan ulang
+      // Hadiah skor hanya dari kelulusan resmi pertama. Percobaan ulang
       // tetap boleh untuk latihan, tetapi tidak menambah hadiah.
-      firstFinish = previous?.is_finished !== true;
+      firstFinish = passed && !wasFinished;
 
       const { error: upsertError } = await service
         .from("fude_verified_jlpt")
@@ -212,7 +216,7 @@ export async function POST(request: Request) {
             ),
             total_correct: totalCorrect,
             total_questions: totalQuestions,
-            is_finished: true,
+            is_finished: passed || wasFinished,
             updated_at: new Date().toISOString(),
           },
           { onConflict: "user_id,set_id" }
@@ -227,7 +231,7 @@ export async function POST(request: Request) {
     const rewards: unknown[] = [];
     let economy: EconomyState | null = null;
 
-    if (finished) {
+    if (passed) {
       const grants: Array<[string, number, number]> = [
         [`jlpt-completion:${setId}`, JLPT_COMPLETION_XP, 0],
       ];
@@ -291,6 +295,7 @@ export async function POST(request: Request) {
       {
         ok: true,
         finished,
+        passed,
         firstFinish,
         result: {
           totalCorrect,

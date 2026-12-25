@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import { createPortal } from "react-dom";
 import babsKana from "../../data/hira-kata.json";
 import { getProgress, setProgress, getN3Progress, setN3Progress } from "../../lib/progress";
 import {
@@ -29,6 +30,8 @@ import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { trackFudeAnalyticsEvent } from "@/lib/analytics-events";
 import LessonV2 from "@/components/lesson/LessonV2";
+import LessonSession from "@/components/lesson/LessonSession";
+import AudioSpeedControl from "@/components/AudioSpeedControl";
 import { addRubyFromParentheticalReadings, addRubyFromReadingIndex, formatGrammarNotation } from "@/lib/japanese-text";
 import type {
   LearningBab,
@@ -48,6 +51,9 @@ const MINNA_VOCAB_AUDIO_INDEX = minnaVocabAudioIndexData as Record<string, strin
 // Bab yang memakai tampilan materi baru (LessonV2). Bab Minna 1–50 dan N3 51–91.
 // Kosongkan array ini untuk kembali ke tampilan lama.
 const LESSON_V2_BABS: number[] = Array.from({ length: 91 }, (_, index) => index + 1);
+// Sesi interaktif (1 materi = 1 sesi): seluruh bab Minna 1–50 dan seluruh N3 51–91,
+// termasuk bab kosakata N3 (59–87).
+const LESSON_SESSION_BABS: number[] = Array.from({ length: 91 }, (_, index) => index + 1);
 
 // PEMUAT MATERI SESUAI NOMOR BAB (diambil dari server, tidak dibundel ke client)
 async function loadBab(babNumber: number): Promise<LearningBab> {
@@ -232,6 +238,16 @@ export default function Home() {
   const [isBabIndexLoading, setIsBabIndexLoading] = useState(true);
   const allBabs: LearningBabMeta[] = [...babsKanaList, ...babIndex];
 
+  // Modal kuis dirender lewat portal ke body, jadi kunci scroll halaman selama terbuka.
+  useEffect(() => {
+    if (!showQuiz) return;
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = previous;
+    };
+  }, [showQuiz]);
+
   const selectBab = (babNumber: number) => {
     setKanaGridFilter("basic");
     setActiveKana(null);
@@ -241,9 +257,20 @@ export default function Home() {
   useEffect(() => {
     const timeoutId = window.setTimeout(() => {
       const progress = getProgress();
+      const n3Progress = getN3Progress();
       setCurrentBab(progress);
       setSelectedBab(progress);
-      setN3CurrentBab(getN3Progress());
+      setN3CurrentBab(n3Progress);
+      // Tautan langsung ke sesi interaktif: /belajar?sesi=1
+      // Sesi N3 (51+) hanya bisa dibuka setelah Minna selesai dan bab N3-nya terbuka.
+      const directSession = Number(new URLSearchParams(window.location.search).get("sesi"));
+      const directAllowed = directSession <= 50
+        || (progress > 50 && directSession - 50 <= n3Progress);
+      if (Number.isInteger(directSession) && LESSON_SESSION_BABS.includes(directSession) && directAllowed) {
+        setSelectedBab(directSession);
+        if (directSession > 50) setSelectedGroupId("n3");
+        setViewMode("detail");
+      }
       setIsLoaded(true);
     }, 0);
 
@@ -355,10 +382,16 @@ export default function Home() {
     });
   }, [isLoaded, viewMode, selectedBab]);
 
+  // N3 terkunci sampai seluruh bab Minna no Nihongo (1–50) selesai.
+  const n3Unlocked = currentBab > 50;
+
   const handleOpenBab = (babNumber: number) => {
-    // Semua bab N3 dibuka sementara agar materi bisa diperiksa.
-    // Progres N3 tetap disimpan terpisah dari progres Minna no Nihongo.
-    if (selectedGroupId === "n3" || isAdmin || babNumber <= currentBab) {
+    // Bab Minna mengikuti progres; bab N3 mengikuti progres N3 dan baru terbuka
+    // setelah semua bab Minna selesai. Admin tetap bisa membuka semuanya.
+    const canOpen = selectedGroupId === "n3"
+      ? isAdmin || (n3Unlocked && babNumber - 50 <= n3CurrentBab)
+      : isAdmin || babNumber <= currentBab;
+    if (canOpen) {
       selectBab(babNumber);
       setViewMode("detail");
       window.scrollTo(0, 0);
@@ -574,24 +607,46 @@ const playAudio = () => {
           {levelGroups.map((group, groupIndex) => {
             const babsInGroup = allBabs.filter((b) => group.levels.includes(b.level));
             const totalBab = babsInGroup.length;
-            const completedBab = group.id === "n3"
-              ? Math.max(0, Math.min(totalBab, n3CurrentBab - 1))
-              : babsInGroup.filter((b) => b.bab < currentBab).length;
+            const isN3Card = group.id === "n3";
+            // N3 terkunci sampai Minna tamat; level yang materinya memang belum ada ikut terkunci.
+            const isLockedGroup = isN3Card
+              ? !(n3Unlocked || isAdmin)
+              : !isBabIndexLoading && totalBab === 0;
+            const completedBab = isLockedGroup
+              ? 0
+              : isN3Card
+                ? Math.max(0, Math.min(totalBab, n3CurrentBab - 1))
+                : babsInGroup.filter((b) => b.bab < currentBab).length;
             const progressPercent = totalBab > 0 ? Math.round((completedBab / totalBab) * 100) : 0;
             return (
               <button
                 key={group.id}
                 type="button"
                 style={{ "--i": groupIndex } as React.CSSProperties}
-                onClick={() => { setSelectedGroupId(group.id); setViewMode("grid"); window.scrollTo(0, 0); }}
-                className="bmap-level"
+                onClick={() => {
+                  if (isLockedGroup) return;
+                  setSelectedGroupId(group.id);
+                  setViewMode("grid");
+                  window.scrollTo(0, 0);
+                }}
+                disabled={isLockedGroup}
+                className={`bmap-level${isLockedGroup ? " is-locked" : ""}`}
               >
-                <span className="bmap-level__icon"><BookOpen size={22} /></span>
+                <span className="bmap-level__icon">{isLockedGroup ? <Lock size={22} /> : <BookOpen size={22} />}</span>
                 <span className="bmap-level__title">{group.title}</span>
                 <span className="bmap-level__sub">{group.subtitle}</span>
-                <span className="bmap-level__meta"><span>{completedBab} / {totalBab} Bab</span><b>{progressPercent}%</b></span>
+                <span className="bmap-level__meta">
+                  {isLockedGroup
+                    ? <span>{isN3Card ? "Selesaikan Minna dulu" : "Belum tersedia"}</span>
+                    : <span>{completedBab} / {totalBab} Bab</span>}
+                  <b>{progressPercent}%</b>
+                </span>
                 <span className="bmap-bar" aria-hidden="true"><span className="bmap-bar__fill" style={{ width: `${progressPercent}%` }} /></span>
-                <span className="bmap-level__cta">Buka bab <ChevronRight size={14} /></span>
+                <span className="bmap-level__cta">
+                  {isLockedGroup
+                    ? (isN3Card ? "Terkunci" : "Segera hadir")
+                    : <>Buka bab <ChevronRight size={14} /></>}
+                </span>
               </button>
             );
           })}
@@ -605,9 +660,12 @@ const playAudio = () => {
     const currentGroup = levelGroups.find(g => g.id === selectedGroupId);
     const babsToShow = allBabs.filter((b) => currentGroup?.levels.includes(b.level));
     const isN3Group = selectedGroupId === "n3";
-    const completedInGroup = isN3Group
-      ? Math.max(0, Math.min(babsToShow.length, babsToShow.filter((b) => (b.chapterNumber ?? b.bab) < n3CurrentBab).length))
-      : babsToShow.filter((b) => b.bab < currentBab).length;
+    const n3Locked = isN3Group && !isAdmin && !n3Unlocked;
+    const completedInGroup = n3Locked
+      ? 0
+      : isN3Group
+        ? Math.max(0, Math.min(babsToShow.length, babsToShow.filter((b) => (b.chapterNumber ?? b.bab) < n3CurrentBab).length))
+        : babsToShow.filter((b) => b.bab < currentBab).length;
     return (
       <>
       <BackButton
@@ -621,7 +679,9 @@ const playAudio = () => {
             <h2 className="bmap-title">{currentGroup?.title}</h2>
             <p className="bmap-sub">
               {selectedGroupId === "n3"
-                ? `${babsToShow.length} bab tersedia. Nomor bab N3 dimulai dari 1. Semua bab dibuka sementara untuk pengecekan materi; progresnya terpisah.`
+                ? n3Locked
+                  ? "Terkunci. Selesaikan semua bab Minna no Nihongo dulu untuk membuka N3."
+                  : `${babsToShow.length} bab tersedia. Selesaikan satu bab untuk membuka bab berikutnya.`
                 : currentGroup?.subtitle}
             </p>
           </div>
@@ -630,11 +690,15 @@ const playAudio = () => {
         <div className="bmap-babs">
           {babsToShow.map((bab, babIndex) => {
             const chapterNumber = bab.chapterNumber ?? bab.bab;
-            const isLocked = !isN3Group && !isAdmin && bab.bab > currentBab;
-            const isCompleted = isN3Group
-              ? chapterNumber < n3CurrentBab
-              : bab.bab < currentBab;
-            const isCurrent = !isCompleted && (isN3Group
+            const isLocked = isN3Group
+              ? !isAdmin && (n3Locked || chapterNumber > n3CurrentBab)
+              : !isAdmin && bab.bab > currentBab;
+            const isCompleted = n3Locked
+              ? false
+              : isN3Group
+                ? chapterNumber < n3CurrentBab
+                : bab.bab < currentBab;
+            const isCurrent = !isLocked && !isCompleted && (isN3Group
               ? chapterNumber === n3CurrentBab
               : bab.bab === currentBab);
             const stateClass = isLocked ? "is-locked" : isCurrent ? "is-current" : isCompleted ? "is-done" : "";
@@ -680,6 +744,7 @@ const playAudio = () => {
       : null;
 
   const useLessonV2 = !isKanaBab && !!babData && LESSON_V2_BABS.includes(Number(babData.bab));
+  const useLessonSession = useLessonV2 && !!babData && LESSON_SESSION_BABS.includes(Number(babData.bab));
   const isHiragana = babMeta?.title?.includes("Hiragana") ?? false;
   const gridLayout = isHiragana
     ? {
@@ -705,21 +770,35 @@ const playAudio = () => {
 
   return (
     <>
-    <BackButton
-      label="Kembali"
-      onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
-    />
-    <div className="max-w-5xl mx-auto space-y-8 pb-10">
-      <div className={`mx-auto flex w-full items-center justify-end gap-3 pt-3 md:pt-0 ${useLessonV2 ? "max-w-4xl mb-5 md:mb-8" : "mb-2"}`}>
-        <div className="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
-          <BookOpen size={13} className="text-[#B8860B]" />
-          <span>{isKanaBab ? (babData?.title ?? "Materi Dasar") : `Bab ${babData?.chapterNumber ?? selectedBab}`}<span className="px-1 text-[#625E58]">/</span>{babData?.level}</span>
+    {!useLessonSession && (
+      <BackButton
+        label="Kembali"
+        onClick={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
+      />
+    )}
+    <div className={`max-w-5xl mx-auto space-y-8 ${useLessonSession ? "pb-0" : "pb-10"}`}>
+      {!useLessonSession && (
+        <div className={`mx-auto flex w-full items-center justify-end gap-3 pt-3 md:pt-0 ${useLessonV2 ? "max-w-4xl mb-5 md:mb-8" : "mb-2"}`}>
+          <div className="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-3 py-2 text-[11px] font-semibold text-[#A3A099] backdrop-blur-md sm:px-3.5 sm:text-xs">
+            <BookOpen size={13} className="text-[#B8860B]" />
+            <span>{isKanaBab ? (babData?.title ?? "Materi Dasar") : `Bab ${babData?.chapterNumber ?? selectedBab}`}<span className="px-1 text-[#625E58]">/</span>{babData?.level}</span>
+          </div>
         </div>
-      </div>
+      )}
 
       {babData ? (
         <div className="space-y-8">
-          {useLessonV2 && babData ? (
+          {useLessonSession ? (
+            <LessonSession
+              babData={babData}
+              practiceBank={practiceBank}
+              onQuiz={() => setShowQuiz(true)}
+              onExit={() => { setViewMode("grid"); window.scrollTo(0, 0); }}
+              badge={`Bab ${babData.chapterNumber ?? babData.bab} / ${babData.level}`}
+              quizOpen={showQuiz}
+              onPlayVocab={playMinnaVocabAudio}
+            />
+          ) : useLessonV2 && babData ? (
             <LessonV2 babData={babData} onPlayVocab={playMinnaVocabAudio} />
           ) : (
           <>
@@ -832,8 +911,12 @@ const playAudio = () => {
               babData.level === "N3" ? (
                 <div className="space-y-4">
                   <div className="space-y-1">
-                    <h5 className="text-sm font-bold text-[#D6AD4F]">30 Kosakata Baru</h5>
-                    <p className="text-xs leading-relaxed text-[#A3A099]">Pelajari 30 kata inti pada bab ini terlebih dahulu. Kosakata lainnya tetap tersedia sebagai materi tambahan.</p>
+                    <h5 className="text-sm font-bold text-[#D6AD4F]">{Math.min(30, babData.vocab.length)} Kosakata Baru</h5>
+                    <p className="text-xs leading-relaxed text-[#A3A099]">
+                      {babData.vocab.length > 30
+                        ? "Pelajari 30 kata inti pada bab ini terlebih dahulu. Kosakata lainnya tetap tersedia sebagai materi tambahan."
+                        : `Pelajari seluruh ${babData.vocab.length} kata pada bab ini beserta contoh penggunaannya.`}
+                    </p>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                     {babData.vocab.slice(0, 30).map((v, i) => (
@@ -1223,6 +1306,7 @@ const playAudio = () => {
           </>
           )}
 
+          {!useLessonSession && (
           <div className="pt-8 border-t border-[#33312E] mt-8">
             <div className="flex items-center justify-between gap-2 sm:gap-3">
               {selectedBab >= 0 ? (
@@ -1242,6 +1326,7 @@ const playAudio = () => {
               </div>
             )}
           </div>
+          )}
         </div>
       ) : isBabLoading ? (
         <div className="flex min-h-[40vh] items-center justify-center text-sm text-[#A3A099]">
@@ -1257,24 +1342,22 @@ const playAudio = () => {
         </div>
       )}
 
-      {showQuiz && babData && (
-  <div
-    className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 sm:p-6"
-    onClick={() => setShowQuiz(false)}
-  >
-    <div
-      onClick={(e) => e.stopPropagation()}
-      className="w-full max-w-2xl"
-    >
-      <Quiz
-        key={Number(babData.bab)}
-        babNumber={Number(babData.bab)}
-        onPass={handleComplete}
-        onClose={() => setShowQuiz(false)}
-      />
-    </div>
-  </div>
-)}
+      {showQuiz &&
+        babData &&
+        typeof document !== "undefined" &&
+        createPortal(
+          <div className="ls-quiz-overlay" onClick={() => setShowQuiz(false)}>
+            <div onClick={(e) => e.stopPropagation()} className="ls-quiz-modal">
+              <Quiz
+                key={Number(babData.bab)}
+                babNumber={Number(babData.bab)}
+                onPass={handleComplete}
+                onClose={() => setShowQuiz(false)}
+              />
+            </div>
+          </div>,
+          document.body
+        )}
 
       <LoginPrompt show={showLoginPrompt} onClose={() => setShowLoginPrompt(false)} /> {activeKana && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 sm:p-6" onClick={() => setActiveKana(null)}>
@@ -1291,14 +1374,17 @@ const playAudio = () => {
                 <span className="text-sm text-[#A3A099] block">{KANA_EXAMPLES[activeKana.kanji]?.meaning}</span>
               </div>
             </div>
-            <AudioButton
-              variant="pill"
-              tone="gold"
-              playing={isPlayingKana}
-              label="Dengarkan Bunyi & Contoh"
-              ariaLabel={`Dengarkan bunyi ${activeKana.kanji}`}
-              onClick={playAudio}
-            />
+            <div className="flex items-center gap-2">
+              <AudioButton
+                variant="pill"
+                tone="gold"
+                playing={isPlayingKana}
+                label="Dengarkan Bunyi & Contoh"
+                ariaLabel={`Dengarkan bunyi ${activeKana.kanji}`}
+                onClick={playAudio}
+              />
+              <AudioSpeedControl variant="compact" />
+            </div>
           </div>
         </div>
       )}

@@ -1,0 +1,1320 @@
+/* =====================================================================
+   Pesta Lentera — desain baru dua modul dalam panel profil:
+   1) Arena "Malam Seratus Oni" (.pl-arena, .pl-*): Oni di depan torii besar
+      di puncak kuil (latar berlapis + parallax), lentera nyawa, bar HP,
+      lampion soal + ofuda pilihan.
+   2) Peta "Sungai Lentera" (.plmap): 10 lampion mengapung di tikungan air.
+   Gaya panel luar tetap dari profil-screen.css.
+   ===================================================================== */
+
+/* ============================== ARENA ============================== */
+
+.ps-duel.pl-arena {
+  border-radius: 24px;
+  border-color: rgb(255 205 130 / .34);
+  background:
+    radial-gradient(80% 70% at 52% 34%, #243266 0%, transparent 68%),
+    linear-gradient(180deg, #0a1030 0%, #0d1433 46%, #080b1e 100%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .08), 0 26px 48px -28px #000;
+}
+.ps-duel.pl-arena::after {
+  box-shadow: inset 0 0 56px 10px rgb(3 5 16 / .66), inset 0 0 0 1px rgb(255 230 190 / .06);
+}
+/* Kilat layar saat Tebas / Oni tumbang (di bawah HUD, di atas panggung) */
+.ps-duel.pl-arena::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(48% 64% at 50% 72%, rgb(255 240 196 / .95) 0%, rgb(255 190 100 / .5) 36%, rgb(255 140 70 / 0) 72%);
+}
+.ps-duel.pl-arena.is-tebas::before,
+.ps-duel.pl-arena.is-win::before { animation: pl-screen-flash .6s ease-out both; }
+@keyframes pl-screen-flash {
+  0% { opacity: 0; }
+  14% { opacity: 1; }
+  100% { opacity: 0; }
+}
+/* Arena bergetar sebentar saat ledakan besar */
+.ps-duel.pl-arena.is-tebas,
+.ps-duel.pl-arena.is-win { animation: pl-arena-shake .46s cubic-bezier(.36, .07, .19, .97) both; }
+@keyframes pl-arena-shake {
+  0%, 100% { translate: 0 0; }
+  12% { translate: -3px 2px; }
+  27% { translate: 3px -2px; }
+  43% { translate: -2px -1px; }
+  60% { translate: 2px 1px; }
+  78% { translate: -1px 0; }
+}
+.pl-arena.is-fight { border-color: rgb(255 205 130 / .55); }
+.pl-arena.is-win {
+  border-color: rgb(255 215 140 / .9);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .12), 0 0 54px -12px rgb(255 190 100 / .65), 0 26px 48px -28px #000;
+}
+.pl-arena.is-lose { border-color: rgb(232 80 58 / .8); }
+
+/* Latar panggung "Puncak Kuil": langit malam, gunung jauh, bukit kuil, torii
+   besar + lentera, tebing & pinus depan. Tiap lapisan bergeser beda kecepatan
+   lewat --pl-px/--pl-py (di-set dari pointer di TeraBackdrop). */
+.pl-scene {
+  --pl-px: 0;
+  --pl-py: 0;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.pl-sky {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(70% 46% at 70% 80%, rgb(255 140 84 / .36) 0%, transparent 70%),
+    radial-gradient(46% 34% at 28% 62%, rgb(110 130 255 / .16) 0%, transparent 70%),
+    linear-gradient(180deg, #04071c 0%, #0a1036 26%, #161a4e 46%, #2c2360 60%, #5a3466 72%, #9a4b5e 84%, #c96a58 94%, #e29258 100%);
+}
+.pl-stars {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(1.4px 1.4px at 8% 22%, rgb(255 240 210 / .8), transparent 60%),
+    radial-gradient(1.2px 1.2px at 21% 12%, rgb(255 240 210 / .65), transparent 60%),
+    radial-gradient(1.6px 1.6px at 34% 26%, rgb(255 240 210 / .7), transparent 60%),
+    radial-gradient(1.2px 1.2px at 66% 16%, rgb(255 240 210 / .7), transparent 60%),
+    radial-gradient(1.4px 1.4px at 82% 24%, rgb(255 240 210 / .75), transparent 60%),
+    radial-gradient(1.2px 1.2px at 92% 10%, rgb(255 240 210 / .55), transparent 60%),
+    radial-gradient(1.3px 1.3px at 48% 8%, rgb(255 240 210 / .55), transparent 60%);
+  opacity: .8;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 32%, transparent 56%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 32%, transparent 56%);
+}
+.pl-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+.pl-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  transform: translate3d(
+    calc(var(--pl-px) * var(--pl-k, 1) * -14px),
+    calc(var(--pl-py) * var(--pl-k, 1) * -7px),
+    0
+  );
+}
+.pl-layer > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.pl-layer--far { --pl-k: .18; z-index: 2; }
+.pl-layer--mid { --pl-k: .4; z-index: 3; }
+.pl-layer--torii { --pl-k: .72; z-index: 5; }
+.pl-layer--near { --pl-k: 1.15; z-index: 8; }
+
+/* Kabut berlapis yang bergeser pelan */
+.pl-fog {
+  position: absolute;
+  left: -18%;
+  right: -18%;
+  z-index: 4;
+  pointer-events: none;
+  animation: pl-fog-drift 28s ease-in-out infinite alternate;
+}
+.pl-fog--a {
+  top: 56%;
+  height: 30%;
+  background:
+    radial-gradient(46% 62% at 26% 62%, rgb(160 170 240 / .2) 0%, transparent 70%),
+    radial-gradient(40% 58% at 72% 56%, rgb(200 170 230 / .15) 0%, transparent 70%);
+}
+.pl-fog--b {
+  top: 68%;
+  height: 26%;
+  z-index: 6;
+  background: radial-gradient(52% 64% at 58% 60%, rgb(170 160 235 / .18) 0%, transparent 72%);
+  animation-duration: 36s;
+  animation-direction: alternate-reverse;
+}
+.pl-fog--c {
+  bottom: -6%;
+  height: 36%;
+  z-index: 9;
+  background:
+    radial-gradient(44% 70% at 20% 70%, rgb(110 130 215 / .22) 0%, transparent 72%),
+    radial-gradient(50% 72% at 80% 74%, rgb(120 120 215 / .2) 0%, transparent 72%);
+  animation-duration: 42s;
+}
+@keyframes pl-fog-drift {
+  0% { transform: translate3d(-4%, 0, 0); }
+  100% { transform: translate3d(4%, 0, 0); }
+}
+
+/* Lentera gantung bergoyang pelan */
+.pl-lantern {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: pl-lantern-sway 5.6s ease-in-out infinite;
+}
+.pl-lantern--b { animation-duration: 6.6s; animation-delay: -2.4s; }
+.pl-lantern--big { animation: pl-lantern-sway-big 7.6s ease-in-out infinite; animation-delay: -1.2s; }
+@keyframes pl-lantern-sway {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+@keyframes pl-lantern-sway-big {
+  0%, 100% { transform: rotate(-1.8deg); }
+  50% { transform: rotate(1.8deg); }
+}
+
+/* Bara kecil naik dari dasar arena */
+.pl-embers {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+}
+.pl-embers i {
+  --pl-ex: 10px;
+  position: absolute;
+  bottom: 10%;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #ffd88a;
+  box-shadow: 0 0 7px 2px rgb(255 150 70 / .7);
+  opacity: 0;
+  animation: pl-ember-rise 5.6s linear infinite;
+}
+.pl-embers i:nth-child(1) { left: 16%; bottom: 8%; animation-delay: -0.4s; }
+.pl-embers i:nth-child(2) { left: 27%; bottom: 14%; width: 2.4px; height: 2.4px; --pl-ex: -12px; animation-duration: 6.4s; animation-delay: -2.1s; }
+.pl-embers i:nth-child(3) { left: 41%; bottom: 6%; animation-duration: 5.2s; animation-delay: -3.4s; }
+.pl-embers i:nth-child(4) { left: 56%; bottom: 12%; width: 2.2px; height: 2.2px; --pl-ex: 14px; animation-duration: 6.8s; animation-delay: -1.3s; }
+.pl-embers i:nth-child(5) { left: 68%; bottom: 7%; animation-duration: 5.8s; animation-delay: -4.2s; }
+.pl-embers i:nth-child(6) { left: 78%; bottom: 13%; width: 2.4px; height: 2.4px; --pl-ex: -10px; animation-duration: 6.2s; animation-delay: -0.9s; }
+.pl-embers i:nth-child(7) { left: 88%; bottom: 9%; animation-duration: 5.4s; animation-delay: -2.8s; }
+@keyframes pl-ember-rise {
+  0% { transform: translate3d(0, 0, 0) scale(.6); opacity: 0; }
+  14% { opacity: .9; }
+  70% { opacity: .55; }
+  100% { transform: translate3d(var(--pl-ex), -96px, 0) scale(1.05); opacity: 0; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pl-layer { will-change: transform; }
+}
+
+/* HUD atas */
+.pl-hud {
+  position: absolute;
+  z-index: 3;
+  top: 10px;
+  left: 14px;
+  right: 14px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: start;
+  gap: 8px;
+  color: rgba(255, 236, 214, .74);
+  text-shadow: 0 2px 8px rgb(0 0 0 / .8);
+}
+.pl-side { display: grid; gap: 4px; justify-items: start; font-size: 9px; letter-spacing: .16em; text-transform: uppercase; }
+.pl-side.is-oni { justify-items: end; text-align: right; }
+.pl-tag { font-weight: 900; color: rgba(255, 228, 194, .74); }
+.pl-side b { font-size: 11px; font-weight: 900; letter-spacing: .04em; text-transform: none; color: #ffe6bb; }
+.pl-crest {
+  align-self: center;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgb(255 210 140 / .6);
+  background: radial-gradient(circle at 36% 30%, #ff8a52, #c22a2a 62%, #6e1118);
+  color: #ffe9b0;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1;
+  box-shadow: 0 0 16px rgb(255 120 70 / .5), inset 0 1px 0 rgb(255 255 255 / .2);
+}
+
+/* Nyawa = 3 lentera */
+.pl-lives { display: inline-flex; align-items: flex-end; gap: 6px; padding-top: 3px; }
+.pl-lives i {
+  position: relative;
+  width: 11px;
+  height: 15px;
+  border-radius: 48% 48% 44% 44% / 46% 46% 54% 54%;
+  border: 1px solid rgb(255 220 160 / .26);
+  background: rgb(255 255 255 / .1);
+  transition: background .3s, box-shadow .3s, opacity .3s;
+}
+.pl-lives i::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  translate: -50% 0;
+  width: 6px;
+  height: 2.5px;
+  border-radius: 2px;
+  background: rgb(255 220 160 / .35);
+}
+.pl-lives i.is-on {
+  background: linear-gradient(#fff3c4, #ffb14a 52%, #e0442a);
+  border-color: #ffe6bb;
+  box-shadow: 0 0 12px rgb(255 160 70 / .9);
+}
+.pl-lives i.is-on::before { background: #3a1b10; }
+
+/* Bar HP */
+.pl-gauge {
+  position: absolute;
+  z-index: 3;
+  top: 62px;
+  left: 16px;
+  right: 16px;
+}
+.pl-gauge__meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: rgba(255 236 214, .8);
+  text-shadow: 0 1px 6px rgb(0 0 0 / .85);
+}
+.pl-gauge__meta b { font-size: 12px; letter-spacing: .02em; text-transform: none; color: #fff3df; font-variant-numeric: tabular-nums; }
+.pl-gauge__meta i { font-style: normal; font-weight: 700; opacity: .6; }
+.pl-gauge__track {
+  position: relative;
+  height: 11px;
+  overflow: hidden;
+  border-radius: 999px;
+  border: 1px solid rgb(255 230 190 / .22);
+  background: rgb(6 8 22 / .7);
+  box-shadow: inset 0 2px 5px rgb(0 0 0 / .7);
+}
+.pl-gauge__track i {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ffe19a, #ffa23f 48%, #ff5a3c);
+  box-shadow: 0 0 14px rgb(255 140 70 / .7);
+  transition: width .45s cubic-bezier(.3, 1.2, .5, 1);
+}
+.pl-gauge__track i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 20%, rgb(255 255 255 / .38) 50%, transparent 80%);
+  background-size: 220% 100%;
+  animation: ps-hp-sheen 2.4s linear infinite;
+}
+
+/* Panggung Oni: menempel di bawah, badan bawah terpotong tepi arena */
+.pl-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: grid;
+  place-items: end center;
+  pointer-events: none;
+}
+.pl-oni {
+  position: relative;
+  width: clamp(190px, 55%, 232px);
+  height: auto;
+  margin-bottom: -8px;
+  overflow: visible;
+  filter:
+    drop-shadow(0 14px 18px rgb(0 0 0 / .6))
+    drop-shadow(0 0 22px rgb(150 120 255 / .4))
+    drop-shadow(0 0 16px rgb(255 140 70 / .3));
+  animation: pl-oni-float 4.6s ease-in-out infinite;
+  will-change: transform, filter;
+}
+@keyframes pl-oni-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -4px; }
+}
+
+/* Warna stop gradasi (dipakai di LanternOni.tsx) */
+.pl-oni .pl-stop-aura-a { stop-color: #b79cff; stop-opacity: .42; }
+.pl-oni .pl-stop-aura-b { stop-color: #6d4bd6; stop-opacity: .2; }
+.pl-oni .pl-stop-aura-c { stop-color: #3a2a9a; stop-opacity: 0; }
+.pl-oni .pl-stop-ring-a { stop-color: #ffd98a; }
+.pl-oni .pl-stop-ring-b { stop-color: #ff7a45; }
+.pl-oni .pl-stop-ring-c { stop-color: #9a6bff; }
+.pl-oni .pl-stop-flame-a { stop-color: #5a35d6; stop-opacity: .55; }
+.pl-oni .pl-stop-flame-b { stop-color: #c58bff; stop-opacity: .05; }
+.pl-oni .pl-stop-mane-a { stop-color: #43307e; }
+.pl-oni .pl-stop-mane-b { stop-color: #120a26; }
+.pl-oni .pl-stop-horn-a { stop-color: #fff0c8; }
+.pl-oni .pl-stop-horn-b { stop-color: #e2a456; }
+.pl-oni .pl-stop-horn-c { stop-color: #6b3a1c; }
+.pl-oni .pl-stop-body-a { stop-color: #55203f; }
+.pl-oni .pl-stop-body-b { stop-color: #150a20; }
+.pl-oni .pl-stop-skin-a { stop-color: #8a2c44; }
+.pl-oni .pl-stop-skin-b { stop-color: #5a1a38; }
+.pl-oni .pl-stop-skin-c { stop-color: #2a0c22; }
+.pl-oni .pl-stop-eye-a { stop-color: #fffbe0; }
+.pl-oni .pl-stop-eye-b { stop-color: #ffc247; }
+.pl-oni .pl-stop-eye-c { stop-color: #ff6a1f; }
+.pl-oni .pl-stop-maw-a { stop-color: #ff8a2e; }
+.pl-oni .pl-stop-maw-b { stop-color: #2a0610; }
+
+/* Aura, cincin, api */
+.pl-oni__halo { animation: pl-halo 3.6s ease-in-out infinite; }
+@keyframes pl-halo { 0%, 100% { opacity: .78; } 50% { opacity: 1; } }
+.pl-oni__ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pl-ring 22s linear infinite;
+}
+.pl-oni__ring.is-rev { animation: pl-ring 30s linear infinite reverse; }
+@keyframes pl-ring { to { rotate: 360deg; } }
+.pl-oni__flames { opacity: .82; animation: pl-flames 2.6s ease-in-out infinite; }
+@keyframes pl-flames {
+  0%, 100% { opacity: .68; scale: 1 1; }
+  50% { opacity: .92; scale: 1.02 1.03; }
+}
+.pl-oni__flames path { transform-box: fill-box; transform-origin: center bottom; }
+
+/* Surai, tanduk, telinga */
+.pl-oni__mane { stroke: #8a6ce0; stroke-opacity: .4; stroke-width: 1.4; }
+.pl-oni__mane-line { fill: none; stroke: #b79cff; stroke-opacity: .35; stroke-width: 1.6; stroke-linecap: round; }
+.pl-oni__ear { fill: #3a1740; stroke: #ff9d6b; stroke-opacity: .5; stroke-width: 1.6; stroke-linejoin: round; }
+.pl-oni__earring { fill: none; stroke: #ffd98a; stroke-width: 2; filter: drop-shadow(0 0 4px rgb(255 200 110 / .9)); }
+.pl-oni__bead { fill: #ff8a3d; filter: drop-shadow(0 0 4px rgb(255 150 70 / .9)); }
+.pl-oni__horn { stroke: #2a130c; stroke-width: 1.6; stroke-linejoin: round; }
+.pl-oni__horn-line { fill: none; stroke: #fff3d0; stroke-opacity: .45; stroke-width: 1.5; stroke-linecap: round; }
+
+/* Badan, kepala, otot */
+.pl-oni__neck { fill: #340f2a; }
+.pl-oni__body { stroke: #1a0a1e; stroke-width: 1.4; }
+.pl-oni__body-shade { fill: rgb(12 4 20 / .55); }
+.pl-oni__head { stroke: #240a1c; stroke-width: 1.4; }
+.pl-oni__head-shade { fill: rgb(20 6 28 / .34); }
+.pl-oni__tuft { fill: #2a1748; stroke: #8a6ce0; stroke-opacity: .3; stroke-width: 1; }
+.pl-oni__muscle { fill: none; stroke: #1c0818; stroke-opacity: .6; stroke-width: 2.2; stroke-linecap: round; }
+
+/* Wajah */
+.pl-oni__mark {
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  font-size: 17px;
+  font-weight: 900;
+  fill: #ffd98a;
+  opacity: .95;
+  filter: drop-shadow(0 0 4px rgb(255 170 70 / .95));
+}
+.pl-oni__brow { fill: #1a0616; }
+.pl-oni__eye { filter: drop-shadow(0 0 7px rgb(255 170 70 / .95)); }
+.pl-oni__pupil { fill: #2a0804; }
+.pl-oni__eye-spark { fill: #fffdf2; opacity: .95; }
+.pl-oni__nose { fill: #2c0a22; opacity: .85; }
+.pl-oni__nose-hi { fill: none; stroke: #ffb48a; stroke-opacity: .38; stroke-width: 1.6; stroke-linecap: round; }
+.pl-oni__mouth { stroke: #1c050e; stroke-width: 1.4; }
+.pl-oni__maw-glow { fill: #ff9a3d; opacity: .85; filter: blur(3px); }
+.pl-oni__teeth { fill: #fff4dc; stroke: #3a1c12; stroke-width: .8; stroke-linejoin: round; }
+.pl-oni__tooth { fill: #f2ddb8; stroke: #3a1c12; stroke-width: .8; stroke-linejoin: round; }
+.pl-oni__tattoo {
+  fill: none;
+  stroke: #ffb347;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 4px rgb(255 150 60 / .9));
+  opacity: .9;
+}
+.pl-oni__tattoo.is-cheek { stroke-width: 2; stroke: #ffd27a; opacity: .8; }
+.pl-oni__rim {
+  fill: none;
+  stroke: #ffb27a;
+  stroke-opacity: .6;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+}
+.pl-oni__rim.is-soft { stroke-opacity: .3; stroke-width: 2; }
+
+/* Bara melayang */
+.pl-oni__embers circle { fill: #ffd27a; filter: drop-shadow(0 0 5px rgb(255 150 60 / .95)); }
+.pl-oni__embers .e1 { animation: pl-ember 3.4s ease-in-out infinite; }
+.pl-oni__embers .e2 { animation: pl-ember 4.1s ease-in-out -1.2s infinite; }
+.pl-oni__embers .e3 { animation: pl-ember 3.8s ease-in-out -2.1s infinite; }
+.pl-oni__embers .e4 { animation: pl-ember 4.6s ease-in-out -0.6s infinite; }
+.pl-oni__embers .e5 { animation: pl-ember 3.2s ease-in-out -1.8s infinite; }
+.pl-oni__embers .e6 { animation: pl-ember 4.4s ease-in-out -2.7s infinite; }
+@keyframes pl-ember {
+  0%, 100% { translate: 0 4px; opacity: .25; }
+  50% { translate: 0 -10px; opacity: 1; }
+}
+.pl-oni.is-hit { animation: pl-hit .44s cubic-bezier(.2, 1.2, .4, 1); }
+@keyframes pl-hit {
+  0% { translate: 0 0; scale: 1; filter: brightness(1); }
+  18% { translate: 12px -8px; scale: 1.12; filter: brightness(2.2); }
+  42% { translate: -10px 5px; scale: 1.07; }
+  64% { translate: 6px -3px; scale: 1.03; }
+  100% { translate: 0 0; scale: 1; filter: brightness(1); }
+}
+.pl-oni.is-miss { animation: pl-roar .5s ease-out; }
+@keyframes pl-roar {
+  0% { scale: 1; filter: brightness(1); }
+  24% { scale: 1.18; filter: brightness(1.7) saturate(1.3); }
+  56% { scale: 1.09; translate: -7px 0; }
+  80% { scale: 1.04; translate: 5px 0; }
+  100% { scale: 1; translate: 0 0; filter: brightness(1); }
+}
+.pl-arena.is-win .pl-oni { animation: pl-oni-win .9s cubic-bezier(.2, 1.4, .4, 1) both; }
+@keyframes pl-oni-win {
+  0% { scale: 1; opacity: 1; filter: brightness(1); }
+  40% { scale: 1.12; filter: brightness(2.4) sepia(.4); }
+  100% { scale: .72; opacity: .28; translate: 0 16px; filter: brightness(1.6) sepia(.5) blur(1px); }
+}
+.pl-arena.is-lose .pl-oni { animation: pl-oni-lose .7s ease-out both; }
+@keyframes pl-oni-lose {
+  0% { scale: 1; }
+  35% { scale: 1.16; filter: brightness(1.5) drop-shadow(0 0 34px rgb(255 70 50 / .8)); }
+  100% { scale: 1.06; filter: brightness(.8) saturate(1.3) drop-shadow(0 0 38px rgb(255 70 50 / .85)); }
+}
+.pl-arena.is-ready .pl-oni:not(.is-hit):not(.is-miss):not(.pl-oni-sprite) {
+  animation: pl-oni-ready 1.1s ease-in-out infinite;
+}
+/* Oni sprite (canvas dari public/oni/*.webp): animasi ada di dalam klip,
+   jadi cukup naik-turun halus + satu bayangan tipis (tanpa filter berlapis). */
+.pl-arena .pl-oni.pl-oni-sprite,
+.pl-arena.is-win .pl-oni.pl-oni-sprite,
+.pl-arena.is-lose .pl-oni.pl-oni-sprite {
+  display: block;
+  width: clamp(170px, 48%, 204px);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  margin-bottom: -6px;
+  filter: drop-shadow(0 12px 14px rgb(0 0 0 / .5));
+  animation: pl-oni-float 4.6s ease-in-out infinite;
+  will-change: transform;
+}
+@keyframes pl-oni-ready {
+  0%, 100% {
+    filter:
+      drop-shadow(0 14px 18px rgb(0 0 0 / .6))
+      drop-shadow(0 0 18px rgb(150 120 255 / .45))
+      drop-shadow(0 0 16px rgb(255 205 110 / .6));
+  }
+  50% {
+    filter:
+      drop-shadow(0 14px 18px rgb(0 0 0 / .6))
+      drop-shadow(0 0 28px rgb(180 150 255 / .8))
+      drop-shadow(0 0 34px rgb(255 215 130 / 1));
+  }
+}
+
+/* Cap menang / kalah */
+.pl-seal {
+  position: absolute;
+  z-index: 2;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  font-size: clamp(64px, 20vw, 92px);
+  font-weight: 900;
+  line-height: 1;
+  animation: pl-seal-pop .6s cubic-bezier(.2, 1.6, .4, 1) both;
+}
+.pl-seal.is-win { color: #ffe9ad; text-shadow: 0 0 36px rgb(255 200 110 / .9), 0 0 2px #fff, 0 5px 0 rgb(110 60 14 / .6); }
+.pl-seal.is-lose { color: #ff7a63; text-shadow: 0 0 30px rgb(255 70 50 / .7), 0 4px 0 rgb(70 10 14 / .7); }
+@keyframes pl-seal-pop { from { scale: .4; opacity: 0; rotate: -8deg; } }
+
+/* Damage melayang */
+.pl-dmg {
+  position: absolute;
+  top: 36%;
+  left: 50%;
+  z-index: 3;
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: .02em;
+  color: #ffe7b0;
+  text-shadow: 0 2px 0 rgb(60 20 10 / .8), 0 0 22px rgb(255 180 80 / .85);
+  animation: ps-dmg-float .9s cubic-bezier(.2, .9, .3, 1) forwards;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.pl-dmg.is-crit { color: #fff5d6; font-size: 38px; text-shadow: 0 0 30px rgb(255 170 60 / .95), 0 3px 0 rgb(70 20 10 / .6); }
+.pl-dmg.is-special { top: 33%; font-size: 44px; color: #fff8e4; text-shadow: 0 0 34px rgb(255 190 80 / .95), 0 0 2px #fff, 0 3px 0 rgb(70 20 10 / .6); }
+
+/* Efek ledakan: inti kilat + cincin kejut + percikan terpancar.
+   Pusatnya badan Oni (tengah-bawah arena). --fx = jangkauan, --fx-dur = durasi. */
+.pl-fx {
+  --fx: 190px;
+  --fx-dur: 760ms;
+  position: absolute;
+  left: 50%;
+  bottom: clamp(78px, 24%, 98px);
+  z-index: 3;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+.pl-fx--hit { --fx: 92px; --fx-dur: 470ms; }
+.pl-fx--boom { --fx: 190px; --fx-dur: 760ms; }
+.pl-fx--hit > i:nth-child(n + 7) { display: none; }
+.pl-fx::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--fx) * -1);
+  top: calc(var(--fx) * -1);
+  width: calc(var(--fx) * 2);
+  height: calc(var(--fx) * 2);
+  border-radius: 50%;
+  background: radial-gradient(circle, #fffdf2 0%, #ffe7a8 15%, rgb(255 178 84 / .82) 33%, rgb(255 110 60 / .3) 52%, transparent 70%);
+  opacity: 0;
+  animation: pl-fx-core var(--fx-dur) cubic-bezier(.15, .85, .3, 1) both;
+}
+@keyframes pl-fx-core {
+  0% { transform: scale(.12); opacity: 0; }
+  10% { opacity: 1; }
+  36% { transform: scale(.8); opacity: .95; }
+  100% { transform: scale(1.32); opacity: 0; }
+}
+.pl-fx::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--fx) * -.5);
+  top: calc(var(--fx) * -.5);
+  width: var(--fx);
+  height: var(--fx);
+  border-radius: 50%;
+  border: 3px solid rgb(255 226 154 / .95);
+  box-shadow: 0 0 22px 4px rgb(255 160 80 / .5), inset 0 0 16px rgb(255 190 110 / .3);
+  opacity: 0;
+  animation: pl-fx-ring calc(var(--fx-dur) * .88) cubic-bezier(.1, .75, .25, 1) both;
+}
+@keyframes pl-fx-ring {
+  0% { transform: scale(.14); opacity: 0; border-width: 4px; }
+  14% { opacity: 1; }
+  100% { transform: scale(1.9); opacity: 0; border-width: 1px; }
+}
+.pl-fx > i {
+  --a: 0deg;
+  --len: 18px;
+  --dl: 0ms;
+  position: absolute;
+  left: -1.5px;
+  bottom: 0;
+  width: 3px;
+  height: var(--len);
+  border-radius: 99px;
+  background: linear-gradient(to top, rgb(255 250 220 / 0), #fff3c8 40%, #ffb34e 78%, #ff7a3c);
+  transform-origin: 50% 100%;
+  opacity: 0;
+  animation: pl-fx-spark calc(var(--fx-dur) * .9) cubic-bezier(.12, .72, .3, 1) both;
+  animation-delay: var(--dl);
+}
+@keyframes pl-fx-spark {
+  0% { transform: rotate(var(--a)) translateY(calc(var(--fx) * -.08)) scaleY(.25); opacity: 0; }
+  12% { opacity: 1; }
+  55% { opacity: .9; }
+  100% { transform: rotate(var(--a)) translateY(calc(var(--fx) * -1.02)) scaleY(1); opacity: 0; }
+}
+.pl-fx > i:nth-child(1) { --a: -96deg; --len: 24px; }
+.pl-fx > i:nth-child(2) { --a: -66deg; --len: 16px; --dl: 35ms; }
+.pl-fx > i:nth-child(3) { --a: -34deg; --len: 27px; --dl: 10ms; }
+.pl-fx > i:nth-child(4) { --a: -4deg; --len: 18px; --dl: 50ms; }
+.pl-fx > i:nth-child(5) { --a: 26deg; --len: 23px; --dl: 20ms; }
+.pl-fx > i:nth-child(6) { --a: 58deg; --len: 17px; --dl: 40ms; }
+.pl-fx > i:nth-child(7) { --a: 88deg; --len: 26px; --dl: 5ms; }
+.pl-fx > i:nth-child(8) { --a: 118deg; --len: 18px; --dl: 45ms; }
+.pl-fx > i:nth-child(9) { --a: 150deg; --len: 24px; --dl: 15ms; }
+.pl-fx > i:nth-child(10) { --a: 180deg; --len: 17px; --dl: 30ms; }
+.pl-fx > i:nth-child(11) { --a: 212deg; --len: 25px; --dl: 0ms; }
+.pl-fx > i:nth-child(12) { --a: 242deg; --len: 18px; --dl: 55ms; }
+
+/* Varian efek jawaban benar sesuai combo:
+   - biasa: 6 percikan kecil (default .pl-fx--hit)
+   - combo 2–3x (.is-combo): 10 percikan, jangkauan lebih luas, merah membara
+   - crit / combo 4x+ (.is-crit): 12 percikan penuh, paling luas, emas-putih */
+.pl-fx--hit.is-combo { --fx: 124px; --fx-dur: 560ms; }
+.pl-fx--hit.is-combo > i:nth-child(n + 7) { display: block; }
+.pl-fx--hit.is-combo > i:nth-child(n + 11) { display: none; }
+.pl-fx--hit.is-combo::before {
+  background: radial-gradient(circle, #fff7ef 0%, #ffd0a8 15%, rgb(255 104 72 / .86) 33%, rgb(214 36 60 / .34) 52%, transparent 70%);
+}
+.pl-fx--hit.is-combo::after {
+  border-color: rgb(255 128 104 / .95);
+  box-shadow: 0 0 24px 4px rgb(255 72 62 / .55), inset 0 0 16px rgb(255 130 96 / .34);
+}
+.pl-fx--hit.is-combo > i {
+  background: linear-gradient(to top, rgb(255 232 204 / 0), #ffd4ae 38%, #ff7850 74%, #e12c40);
+}
+.pl-fx--hit.is-crit { --fx: 152px; --fx-dur: 640ms; }
+.pl-fx--hit.is-crit > i:nth-child(n + 7) { display: block; }
+.pl-fx--hit.is-crit::before {
+  background: radial-gradient(circle, #ffffff 0%, #fff6cf 16%, rgb(255 214 120 / .9) 34%, rgb(255 150 70 / .34) 54%, transparent 72%);
+}
+.pl-fx--hit.is-crit::after {
+  border-color: rgb(255 246 214 / .98);
+  border-width: 3.5px;
+  box-shadow: 0 0 30px 6px rgb(255 196 110 / .68), inset 0 0 20px rgb(255 226 160 / .4);
+}
+.pl-fx--hit.is-crit > i {
+  background: linear-gradient(to top, rgb(255 250 232 / 0), #fff4d0 36%, #ffc466 72%, #ff8a4a);
+  box-shadow: 0 0 8px rgb(255 224 150 / .85);
+}
+
+/* Banner siap tebas */
+.pl-ready {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: 42px;
+  translate: -50% 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid #fff3cf;
+  background: linear-gradient(135deg, #ffe6a3, #e8b04e 55%, #ffd98a);
+  color: #2b1607;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  box-shadow: 0 0 26px rgb(255 205 110 / .85), 0 8px 18px -8px rgb(0 0 0 / .7), inset 0 1px 0 rgb(255 255 255 / .7);
+  pointer-events: none;
+  animation: pl-ready 1s ease-in-out infinite;
+}
+.pl-ready b { font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif; font-size: 14px; letter-spacing: 0; }
+@keyframes pl-ready { 0%, 100% { scale: 1; } 50% { scale: 1.06; } }
+
+/* Banner drop hadiah di arena: muncul saat Oni tumbang dan dapat drop.
+   Akhir arc = Token Gacha 3–10 + XP Scroll Sedang; level biasa = token langka. */
+.pl-drop {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: 44px;
+  translate: -50% 0;
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+  width: max-content;
+  max-width: calc(100% - 24px);
+  padding: 7px 14px 8px;
+  border-radius: 14px;
+  border: 1px solid rgb(255 216 140 / .6);
+  background: linear-gradient(180deg, rgb(36 17 14 / .9), rgb(13 8 12 / .94));
+  box-shadow: 0 12px 28px -10px #000, 0 0 26px -6px rgb(255 170 70 / .55), inset 0 1px 0 rgb(255 255 255 / .12);
+  color: #ffe9c2;
+  pointer-events: none;
+  animation: pl-drop-in .55s cubic-bezier(.2, 1.35, .4, 1) both;
+}
+.pl-drop.is-arc {
+  border-color: #ffd98a;
+  background: linear-gradient(180deg, rgb(48 22 14 / .92), rgb(16 8 12 / .95));
+  box-shadow: 0 12px 28px -10px #000, 0 0 36px -4px rgb(255 190 90 / .8), inset 0 1px 0 rgb(255 255 255 / .18);
+}
+@keyframes pl-drop-in {
+  0% { opacity: 0; translate: -50% 16px; scale: .72; }
+  60% { opacity: 1; scale: 1.06; }
+  100% { opacity: 1; translate: -50% 0; scale: 1; }
+}
+.pl-drop__kicker {
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: #ffc46e;
+  text-shadow: 0 1px 6px rgb(0 0 0 / .8);
+  white-space: nowrap;
+}
+.pl-drop.is-arc .pl-drop__kicker { color: #ffe6a8; }
+.pl-drop__items { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 7px; }
+.pl-drop__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px 3px 5px;
+  border-radius: 10px;
+  border: 1px solid rgb(255 220 160 / .28);
+  background: rgb(255 196 110 / .12);
+}
+.pl-drop__item.is-token { padding-left: 7px; }
+.pl-drop__art { flex: none; width: 32px; height: 27px; }
+.pl-drop__art svg { display: block; width: 100%; height: 100%; }
+.pl-drop__text { display: grid; gap: 1px; line-height: 1.1; }
+.pl-drop__text b { font-size: 10px; font-weight: 900; letter-spacing: .02em; color: #fff3dc; white-space: nowrap; }
+.pl-drop__text i { font-style: normal; font-size: 8px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: #ffc978; white-space: nowrap; }
+
+/* Klaim hadiah gagal: gembok, bukan hadiah */
+.pl-drop.is-failed {
+  border-style: dashed;
+  border-color: rgb(255 216 140 / .55);
+  background: linear-gradient(180deg, rgb(28 15 16 / .9), rgb(12 8 12 / .94));
+  box-shadow: 0 12px 28px -10px #000, inset 0 1px 0 rgb(255 255 255 / .08);
+}
+.pl-lock { display: flex; align-items: center; gap: 7px; max-width: 100%; text-align: left; }
+.pl-lock__icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 9px;
+  border: 1px solid rgb(255 216 140 / .45);
+  background: rgb(255 196 110 / .14);
+  color: #ffd58e;
+}
+.pl-lock__icon svg { width: 14px; height: 14px; }
+.pl-lock__text { display: grid; gap: 1px; min-width: 0; line-height: 1.2; }
+.pl-lock__text b { font-size: 10px; font-weight: 900; letter-spacing: .02em; color: #fff3dc; }
+.pl-lock__text i { font-style: normal; font-size: 8.5px; font-weight: 700; color: #d9bfa0; }
+
+/* Gate duel Oni untuk tamu: arena tetap terlihat, ditutup gembok sampai login.
+   Tak bisa ditembus klik/pointer; tombol login di dalamnya tetap aktif. */
+.pl-gate {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: grid;
+  place-items: center;
+  padding: 14px;
+  border-radius: inherit;
+  background: radial-gradient(72% 72% at 50% 50%, rgb(8 6 14 / .3), rgb(6 5 10 / .62));
+  -webkit-backdrop-filter: blur(2.5px) saturate(.85);
+  backdrop-filter: blur(2.5px) saturate(.85);
+  cursor: not-allowed;
+}
+.pl-gate__card {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  width: min(100%, 280px);
+  padding: 16px 16px 14px;
+  border-radius: 18px;
+  border: 1px solid rgb(255 216 140 / .55);
+  background: linear-gradient(170deg, rgb(38 24 22 / .9), rgb(16 10 14 / .94));
+  box-shadow: 0 18px 36px -14px #000, 0 0 28px -8px rgb(255 170 70 / .45), inset 0 1px 0 rgb(255 255 255 / .1);
+  color: #ffeed2;
+  text-align: center;
+  cursor: default;
+}
+.pl-gate__icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  border: 1px solid rgb(255 216 140 / .45);
+  background: rgb(255 196 110 / .14);
+  color: #ffd58e;
+}
+.pl-gate__icon svg { width: 20px; height: 20px; }
+.pl-gate__card b { font-size: 14px; font-weight: 900; letter-spacing: .01em; text-shadow: 0 2px 8px rgb(0 0 0 / .7); }
+.pl-gate__cta { display: block; width: 100%; max-width: 220px; margin-top: 2px; }
+.pl-gate .ga3-inline {
+  gap: 7px;
+  padding: 9px 14px;
+  border-radius: 12px;
+  font-size: 12px;
+  box-shadow: 0 10px 20px -12px rgb(0 0 0 / .8), inset 0 1px 0 rgb(255 255 255 / .25);
+}
+.pl-gate .ga3-inline__mark { width: 20px; height: 20px; border-radius: 6px; font-size: 11px; }
+@media (max-width: 420px) {
+  .pl-gate { padding: 8px; }
+  .pl-gate__card { gap: 6px; padding: 12px 12px 10px; }
+  .pl-gate__icon { width: 32px; height: 32px; }
+  .pl-gate__icon svg { width: 17px; height: 17px; }
+  .pl-gate__card b { font-size: 12.5px; }
+  .pl-gate .ga3-inline { padding: 8px 12px; font-size: 11px; }
+}
+
+/* Koin token (dipakai banner arena & panel hasil) */
+.pl-coin {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.5px solid #ffe7a0;
+  background: radial-gradient(circle at 34% 30%, #fff6c8, #ffcf5e 42%, #c98a2a 78%, #8a5a16);
+  box-shadow: 0 0 10px rgb(255 190 80 / .5), inset 0 0 0 2px rgb(140 90 20 / .45);
+}
+.pl-coin::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  border: 1.5px solid #fff0b8;
+  background: #2a140c;
+  rotate: 45deg;
+}
+
+/* Chip status di kaki arena */
+.pl-foot {
+  position: absolute;
+  z-index: 2;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-shadow: 0 2px 8px rgb(0 0 0 / .85);
+}
+.pl-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid rgb(255 220 160 / .4);
+  background: rgb(8 10 26 / .7);
+  color: rgb(255 231 189);
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  backdrop-filter: blur(6px);
+}
+.pl-chip.is-combo {
+  border-color: rgb(255 170 110 / .75);
+  background: linear-gradient(135deg, rgb(200 54 40 / .9), rgb(180 120 40 / .55));
+  color: #fff;
+  animation: ps-combo-pop .3s cubic-bezier(.2, 1.6, .4, 1);
+}
+.pl-turn {
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #ffcf8a;
+  animation: ps-turn-pulse 1.4s ease-in-out infinite;
+}
+
+/* ============================== LAMPION SOAL + OFUDA ============================== */
+
+.ps .pl-quiz { margin-top: 14px; gap: 10px; }
+.ps .pl-quiz .pl-prompt {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  justify-items: center;
+  gap: 8px;
+  width: 100%;
+}
+.ps .pl-quiz .pl-prompt__ask {
+  display: block;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: rgb(var(--fp-muted));
+  text-align: center;
+}
+.pl-lamp {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 136px;
+  height: 100px;
+  padding: 0 8px;
+  margin: 12px 0 4px;
+  border-radius: 46% 46% 42% 42% / 38% 38% 52% 52%;
+  border: 2px solid #b9542a;
+  background: radial-gradient(circle at 50% 30%, #fff6d8 0%, #ffd98a 44%, #f0a44a 78%, #c96a2e 100%);
+  box-shadow:
+    0 0 34px rgb(255 170 80 / .45),
+    inset 0 -8px 16px rgb(160 70 20 / .35),
+    inset 0 6px 12px rgb(255 255 255 / .45);
+  animation: pl-lamp-sway 4.4s ease-in-out infinite;
+}
+@keyframes pl-lamp-sway {
+  0%, 100% { rotate: -1.6deg; }
+  50% { rotate: 1.6deg; }
+}
+.pl-lamp::before,
+.pl-lamp::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+  border-radius: 4px;
+  background: linear-gradient(#3b1d12, #24120c);
+}
+.pl-lamp::before { top: -9px; width: 44px; height: 8px; }
+.pl-lamp::after { bottom: -7px; width: 30px; height: 6px; }
+.pl-lamp__ring {
+  position: absolute;
+  inset: -15px;
+  border-radius: 50%;
+  border: 1px dashed rgb(255 200 120 / .35);
+  animation: ps-spin 18s linear infinite;
+  pointer-events: none;
+}
+/* Kanji di lampion: ukuran ikut jumlah huruf supaya kata 2-6 kanji tetap muat. */
+.ps .pl-quiz .pl-prompt strong.pl-lamp__word {
+  display: block;
+  max-width: 100%;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", "Shippori Mincho", serif;
+  font-size: 56px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+  color: #2b120a;
+  text-shadow: 0 2px 0 rgb(255 255 255 / .35), 0 0 18px rgb(255 190 90 / .5);
+  animation: ps-kanji-in .28s cubic-bezier(.2, 1.4, .4, 1) both;
+}
+.ps .pl-quiz .pl-prompt strong.pl-lamp__word.is-len1 { font-size: 56px; }
+.ps .pl-quiz .pl-prompt strong.pl-lamp__word.is-len2 { font-size: 42px; }
+.ps .pl-quiz .pl-prompt strong.pl-lamp__word.is-len3 { font-size: 32px; }
+.ps .pl-quiz .pl-prompt strong.pl-lamp__word.is-len4 { font-size: 26px; }
+.ps .pl-quiz .pl-prompt strong.pl-lamp__word.is-len5 { font-size: 21px; }
+.ps .pl-quiz .pl-prompt strong.pl-lamp__word.is-len6 { font-size: 18px; }
+.pl-time {
+  width: 100%;
+  height: 5px;
+  margin: 0 0 2px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgb(var(--fp-track) / .85);
+  box-shadow: inset 0 1px 2px rgb(0 0 0 / .35);
+}
+.pl-time i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ffe6a3, #ff9a3d 60%, #ff4d3a);
+  box-shadow: 0 0 10px rgb(255 150 70 / .7);
+}
+
+/* Ofuda: empat kertas doa dengan tulisan kana */
+.ps .pl-quiz .pl-choices { width: 100%; gap: 9px; }
+.ps .pl-quiz .pl-choices button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 12px;
+  border-radius: 10px 10px 13px 13px;
+  border: 1px solid #d9b66d;
+  background: linear-gradient(180deg, #fff8ea, #f4e3c8);
+  color: #2a1622;
+  font-weight: 800;
+  letter-spacing: .03em;
+  box-shadow: 0 4px 0 -1px rgb(120 70 20 / .35), 0 8px 14px -10px rgb(0 0 0 / .6);
+  transition: translate .15s cubic-bezier(.2, 1.2, .4, 1), box-shadow .15s, border-color .15s, background .2s;
+}
+.ps .pl-quiz .pl-choices button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10px;
+  right: 10px;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: linear-gradient(90deg, transparent, rgb(200 60 40 / .75), transparent);
+  opacity: .7;
+}
+.ps .pl-quiz .pl-choices button:hover:not(:disabled) {
+  translate: 0 -2px;
+  border-color: #f0a44a;
+  box-shadow: 0 6px 0 -1px rgb(120 70 20 / .4), 0 0 20px rgb(255 170 90 / .35);
+}
+.ps .pl-quiz .pl-choices button:active:not(:disabled) { translate: 0 1px; }
+.ps .pl-quiz .pl-choices kbd {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 21px;
+  height: 21px;
+  border-radius: 7px;
+  border: 1px solid #7a1e18;
+  background: #b9382c;
+  color: #fff7e8;
+  font: inherit;
+  font-size: 9px;
+  font-weight: 900;
+  opacity: 1;
+}
+.ps .pl-quiz .pl-choices button.is-right {
+  background: linear-gradient(180deg, #e8f8ec, #c4e8cf);
+  border-color: #2e9b70;
+  color: #123a28;
+  box-shadow: 0 4px 0 -1px rgb(30 110 76 / .45), 0 0 18px rgb(60 180 130 / .35);
+}
+.ps .pl-quiz .pl-choices button.is-right kbd { background: #2e7d5c; border-color: #1f5a42; }
+.ps .pl-quiz .pl-choices button.is-wrong {
+  background: linear-gradient(180deg, #ffe3dc, #ffc4b8);
+  border-color: #d4473a;
+  color: #5a120c;
+  box-shadow: 0 4px 0 -1px rgb(130 30 20 / .45), 0 0 18px rgb(230 80 60 / .3);
+}
+.ps .pl-quiz .pl-choices button.is-wrong kbd { background: #b3261e; border-color: #7a1a14; }
+
+/* ============================== PETA: SUNGAI LENTERA ============================== */
+
+.plmap {
+  display: block;
+  width: 100%;
+  margin: 12px 0 8px;
+  border-radius: 20px;
+  border: 1px solid rgb(255 205 130 / .2);
+  background:
+    radial-gradient(70% 80% at 50% 38%, rgb(58 78 168 / .32), transparent 72%),
+    linear-gradient(180deg, #0b1230, #070b1c 78%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .06);
+}
+.plmap__moon {
+  fill: #ffe8b0;
+  opacity: .9;
+  filter: drop-shadow(0 0 12px rgb(255 220 150 / .6));
+}
+.plmap__stars circle { fill: #ffeccb; opacity: .55; }
+.plmap__bank {
+  fill: none;
+  stroke: rgb(90 126 210 / .2);
+  stroke-width: 62;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.plmap__river {
+  fill: none;
+  stroke: rgb(150 190 255 / .4);
+  stroke-width: 2;
+  stroke-dasharray: 3 8;
+  stroke-linecap: round;
+  animation: pl-flow 2.4s linear infinite;
+}
+@keyframes pl-flow { to { stroke-dashoffset: -22; } }
+.plmap__lamp { cursor: pointer; }
+.plmap__lamp:focus-visible { outline: none; }
+.plmap__halo { fill: rgb(255 180 90 / 0); transition: fill .3s; pointer-events: none; }
+.plmap__body {
+  fill: #262c55;
+  stroke: rgb(255 220 160 / .38);
+  stroke-width: 1.5;
+  transition: fill .25s, stroke .25s, filter .25s;
+}
+.plmap__cap, .plmap__base { fill: #171c3b; stroke: rgb(255 220 160 / .32); stroke-width: 1; }
+.plmap__rib { fill: none; stroke: rgb(255 255 255 / .12); stroke-width: 1; pointer-events: none; }
+.plmap__tassel { stroke: rgb(255 210 140 / .45); stroke-width: 1.5; stroke-linecap: round; }
+.plmap__num {
+  fill: #f4ead4;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0;
+  text-anchor: middle;
+  pointer-events: none;
+  font-variant-numeric: tabular-nums;
+}
+.plmap__horn { fill: #f0c07a; stroke: #8a3a22; stroke-width: 1.2; stroke-linejoin: round; }
+
+.plmap__lamp.is-done .plmap__body { fill: #d68a4a; stroke: #ffe0a8; }
+.plmap__lamp.is-done .plmap__halo { fill: rgb(255 170 90 / .16); }
+.plmap__lamp.is-done .plmap__num { fill: #2a1408; }
+.plmap__lamp.is-done .plmap__rib { stroke: rgb(60 25 10 / .28); }
+.plmap__lamp.is-done .plmap__cap,
+.plmap__lamp.is-done .plmap__base { fill: #5a2a16; stroke: rgb(255 224 170 / .5); }
+.plmap__lamp.is-done .plmap__tassel { stroke: #ffd98a; }
+
+.plmap__lamp.is-now .plmap__body {
+  fill: #e8502f;
+  stroke: #ffe3a8;
+  stroke-width: 2.2;
+  filter: drop-shadow(0 0 12px rgb(255 110 60 / .8));
+}
+.plmap__lamp.is-now .plmap__halo { fill: rgb(255 150 70 / .26); animation: pl-halo 2.4s ease-in-out infinite; }
+.plmap__lamp.is-now .plmap__num { fill: #fff7e8; }
+.plmap__lamp.is-now .plmap__rib { stroke: rgb(255 255 255 / .3); }
+.plmap__lamp.is-now .plmap__cap,
+.plmap__lamp.is-now .plmap__base { fill: #3a1a12; stroke: rgb(255 227 168 / .7); }
+.plmap__lamp.is-now .plmap__tassel { stroke: #ffd98a; }
+.plmap__boat { fill: #1c2748; stroke: rgb(255 220 160 / .5); stroke-width: 1; }
+
+.plmap__lamp.is-locked .plmap__body {
+  fill: #131a36;
+  stroke: rgb(160 172 214 / .3);
+  stroke-width: 1.4;
+  stroke-dasharray: 3 3;
+}
+.plmap__lamp.is-locked .plmap__num { fill: rgb(180 190 224 / .5); }
+.plmap__lamp.is-locked .plmap__cap,
+.plmap__lamp.is-locked .plmap__base { fill: #0e1329; stroke: rgb(160 172 214 / .22); }
+.plmap__lamp.is-locked .plmap__rib { stroke: rgb(160 172 214 / .14); }
+.plmap__lamp.is-locked .plmap__tassel { stroke: rgb(160 172 214 / .3); }
+.plmap__lamp.is-locked .plmap__horn { fill: #5c5a74; stroke: #35324a; }
+.plmap__lamp.is-locked .plmap__boat { fill: #111830; stroke: rgb(160 172 214 / .3); }
+
+.plmap__lamp.is-boss .plmap__body { stroke-width: 2.4; }
+.plmap__lamp.is-sel:not(.is-now) .plmap__body {
+  stroke: #ffe3a8;
+  stroke-width: 2.6;
+  filter: drop-shadow(0 0 8px rgb(255 205 120 / .6));
+}
+.plmap__lamp:hover .plmap__body { stroke: #ffe3a8; }
+.plmap__lamp:focus-visible .plmap__body { stroke: #ffe3a8; stroke-width: 3; }
+.plmap__tag {
+  fill: #ffd98a;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  text-anchor: middle;
+  pointer-events: none;
+  animation: ps-turn-pulse 1.6s ease-in-out infinite;
+}
+
+/* ============================== AKARI (terang) ============================== */
+
+:root[data-fude-theme="akari"] .plmap {
+  border-color: rgb(176 128 78 / .35);
+  background:
+    radial-gradient(70% 80% at 50% 38%, rgb(255 228 180 / .5), transparent 72%),
+    linear-gradient(180deg, #eaf0fb, #f7efe5 82%);
+  box-shadow: inset 0 1px 0 #fff;
+}
+:root[data-fude-theme="akari"] .plmap__moon { fill: #fff1c4; filter: none; }
+:root[data-fude-theme="akari"] .plmap__stars circle { fill: #c9a45e; opacity: .5; }
+:root[data-fude-theme="akari"] .plmap__bank { stroke: rgb(120 158 222 / .2); }
+:root[data-fude-theme="akari"] .plmap__river { stroke: rgb(90 130 200 / .4); }
+:root[data-fude-theme="akari"] .plmap__body {
+  fill: #fff4e2;
+  stroke: rgb(176 128 78 / .6);
+}
+:root[data-fude-theme="akari"] .plmap__cap,
+:root[data-fude-theme="akari"] .plmap__base { fill: #8a5430; stroke: #6a3c1e; }
+:root[data-fude-theme="akari"] .plmap__rib { stroke: rgb(150 100 60 / .3); }
+:root[data-fude-theme="akari"] .plmap__tassel { stroke: rgb(160 110 60 / .6); }
+:root[data-fude-theme="akari"] .plmap__num { fill: #3a2a24; }
+:root[data-fude-theme="akari"] .plmap__horn { fill: #b9833a; stroke: #7a4a1e; }
+:root[data-fude-theme="akari"] .plmap__lamp.is-done .plmap__body { fill: #ffd89a; stroke: #c98a3a; }
+:root[data-fude-theme="akari"] .plmap__lamp.is-done .plmap__num { fill: #4a2a12; }
+:root[data-fude-theme="akari"] .plmap__lamp.is-done .plmap__cap,
+:root[data-fude-theme="akari"] .plmap__lamp.is-done .plmap__base { fill: #a05a2a; stroke: #7a3c18; }
+:root[data-fude-theme="akari"] .plmap__lamp.is-done .plmap__tassel { stroke: #b06a2a; }
+:root[data-fude-theme="akari"] .plmap__lamp.is-now .plmap__body {
+  fill: #e8502f;
+  stroke: #b3261e;
+  filter: drop-shadow(0 4px 10px rgb(200 70 40 / .4));
+}
+:root[data-fude-theme="akari"] .plmap__lamp.is-now .plmap__num { fill: #fff7e8; }
+:root[data-fude-theme="akari"] .plmap__lamp.is-now .plmap__cap,
+:root[data-fude-theme="akari"] .plmap__lamp.is-now .plmap__base { fill: #6a2418; stroke: #4a160e; }
+:root[data-fude-theme="akari"] .plmap__lamp.is-now .plmap__tassel { stroke: #b06a2a; }
+:root[data-fude-theme="akari"] .plmap__boat { fill: #8a5430; stroke: #6a3c1e; }
+:root[data-fude-theme="akari"] .plmap__lamp.is-locked .plmap__body {
+  fill: #f0e6da;
+  stroke: rgb(154 132 110 / .55);
+}
+:root[data-fude-theme="akari"] .plmap__lamp.is-locked .plmap__num { fill: #9a8778; }
+:root[data-fude-theme="akari"] .plmap__lamp.is-locked .plmap__cap,
+:root[data-fude-theme="akari"] .plmap__lamp.is-locked .plmap__base { fill: #c9b6a2; stroke: rgb(154 132 110 / .5); }
+:root[data-fude-theme="akari"] .plmap__lamp.is-locked .plmap__horn { fill: #c4b29e; stroke: #9a8778; }
+:root[data-fude-theme="akari"] .plmap__lamp.is-locked .plmap__tassel { stroke: rgb(154 132 110 / .6); }
+:root[data-fude-theme="akari"] .plmap__boat { stroke: rgb(120 80 40 / .6); }
+:root[data-fude-theme="akari"] .plmap__tag { fill: #8a6a1f; }
+
+/* ============================== HEMAT & AKSESIBILITAS ============================== */
+
+html[data-fude-tier="low"] .pl-chip {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  background: rgb(8 10 26 / .92);
+}
+html[data-fude-tier="low"] .pl-oni { animation-name: pl-oni-float-low; will-change: auto; }
+html[data-fude-tier="low"] .pl-oni.pl-oni-sprite {
+  animation-name: pl-oni-float-low;
+  will-change: auto;
+  filter: none;
+}
+@keyframes pl-oni-float-low {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -4px; }
+}
+html[data-fude-tier="low"] .pl-layer { transform: none; will-change: auto; }
+html[data-fude-tier="low"] .pl-fog,
+html[data-fude-tier="low"] .pl-lantern { animation: none; }
+html[data-fude-tier="low"] .pl-embers { display: none; }
+html[data-fude-tier="low"] .pl-arena.is-tebas,
+html[data-fude-tier="low"] .pl-arena.is-win { animation: none; }
+html[data-fude-tier="low"] .pl-fx > i { display: none; }
+html[data-fude-tier="low"] .pl-drop { animation: none; }
+html[data-fude-tier="low"] .pl-gate {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  background: rgb(6 5 10 / .6);
+}
+html[data-fude-tier="low"] .pl-coin { box-shadow: inset 0 0 0 2px rgb(140 90 20 / .45); }
+html[data-fude-tier="low"] .pl-oni,
+html[data-fude-tier="low"] .pl-oni__halo,
+html[data-fude-tier="low"] .pl-oni__eye,
+html[data-fude-tier="low"] .pl-oni__maw-glow,
+html[data-fude-tier="low"] .pl-oni__tattoo,
+html[data-fude-tier="low"] .pl-oni__earring,
+html[data-fude-tier="low"] .pl-oni__bead,
+html[data-fude-tier="low"] .pl-oni__mark,
+html[data-fude-tier="low"] .pl-oni__embers circle,
+html[data-fude-tier="low"] .plmap__body { filter: none; }
+html[data-fude-tier="low"] .pl-oni__ring,
+html[data-fude-tier="low"] .pl-oni__flames,
+html[data-fude-tier="low"] .pl-oni__embers circle { animation: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ps-duel.pl-arena::before,
+  .ps-duel.pl-arena.is-tebas,
+  .ps-duel.pl-arena.is-win,
+  .pl-fx,
+  .pl-fx::before,
+  .pl-fx::after,
+  .pl-fx > i,
+  .pl-oni,
+  .pl-oni.is-hit,
+  .pl-oni.is-miss,
+  .pl-arena .pl-oni.pl-oni-sprite,
+  .pl-arena.is-win .pl-oni.pl-oni-sprite,
+  .pl-arena.is-lose .pl-oni.pl-oni-sprite,
+  .pl-arena.is-ready .pl-oni:not(.is-hit):not(.is-miss):not(.pl-oni-sprite),
+  .pl-oni__halo,
+  .pl-oni__ring,
+  .pl-oni__flames,
+  .pl-oni__embers circle,
+  .pl-fog,
+  .pl-lantern,
+  .pl-ready,
+  .pl-drop,
+  .pl-turn,
+  .pl-seal,
+  .pl-lamp,
+  .pl-lamp__ring,
+  .pl-lamp__word,
+  .pl-gauge__track i::after,
+  .plmap__river,
+  .plmap__lamp.is-now .plmap__halo,
+  .plmap__tag {
+    animation: none;
+  }
+  .pl-dmg { animation-duration: .01s; }
+  .pl-gauge__track i,
+  .plmap__body { transition: none; }
+  .pl-layer { transform: none; will-change: auto; }
+  .pl-embers,
+  .pl-fx { display: none; }
+}

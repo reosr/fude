@@ -14,6 +14,42 @@ export const VOCAB_PRACTICE_XP = 10;
 export const DAILY_GOAL_BONUS_XP = 50;
 export const DAILY_XP_GOAL = 500;
 
+// Batas atas migrasi ekonomi guest -> akun (satu kali per akun). Nilai riil
+// pemain jujur jauh di bawah ini; batas mencegah klien mengklaim EXP/token
+// tak terhingga lewat /api/economy/migrate.
+export const GUEST_MIGRATION_MAX_XP = 500_000;
+export const GUEST_MIGRATION_MAX_TOKENS = 5_000;
+export const GUEST_MIGRATION_MAX_REWARD_IDS = 5_000;
+
+// Hanya reward ID yang dikenal server yang boleh didaftarkan sebagai klaim
+// hasil migrasi guest. ID lain (mis. hadiah duel harian) tidak dipakai server.
+const SERVER_TRACKED_REWARD_ID_RES: RegExp[] = [
+  /^bab:\d{1,3}$/,
+  /^chapter:\d{1,3}$/,
+  /^chapter-milestone:\d{1,3}$/,
+  /^level-up:\d{1,5}$/,
+  /^jlpt:n[1-5]-set-[a-z0-9-]{1,60}$/,
+  /^jlpt-completion:n[1-5]-set-[a-z0-9-]{1,60}$/,
+  /^jlpt-high-score:n[1-5]-set-[a-z0-9-]{1,60}$/,
+  /^jlpt-perfect:n[1-5]-set-[a-z0-9-]{1,60}$/,
+  /^jlpt-level:N[1-5]$/,
+  /^irodori-lesson:[a-zA-Z0-9_-]{2,60}$/,
+  /^reading-story:[a-z0-9-]{1,100}$/i,
+  /^practical-category:[a-z0-9-]{1,80}$/i,
+  /^vocab-practice:[^:\u0000-\u001f]{1,80}:[^:\u0000-\u001f]{1,80}$/,
+  /^oni-arc:\d{1,5}$/,
+  /^oni-arc-scroll:\d{1,5}$/,
+];
+
+export function isServerTrackedRewardId(rewardId: unknown): rewardId is string {
+  return (
+    typeof rewardId === "string" &&
+    rewardId.length > 0 &&
+    rewardId.length <= 200 &&
+    SERVER_TRACKED_REWARD_ID_RES.some((pattern) => pattern.test(rewardId))
+  );
+}
+
 export const CHAPTER_TOKEN_REWARD = 25;
 export const CHAPTER_MILESTONE_TOKEN_BONUS = 20;
 export const LEVEL_UP_TOKEN_REWARD = 5;
@@ -25,6 +61,32 @@ export const JLPT_LEVEL_TOKEN_REWARDS: Record<string, number> = {
   N2: 200,
   N1: 200,
 };
+
+// Duel Oni Kanji (mirrors ONI_* di lib/gamification.ts). Satu arc = 10 level;
+// akhir arc dijamin dapat Token Gacha acak 3–10 + XP Scroll Sedang (300 EXP Hadiah).
+export const ONI_ARC_SIZE = 10;
+export const ONI_ARC_TOKEN_MIN = 3;
+export const ONI_ARC_TOKEN_MAX = 10;
+export const ONI_ARC_SCROLL_XP = 300;
+export const ONI_LUCKY_TOKEN_CHANCE = 0.01;
+export const ONI_WORDS_PER_LEVEL = 4;
+
+// Pengali hadiah duel Oni per tingkat kesulitan (EXP jawaban, token arc gulir,
+// XP Scroll, dan peluang token hoki). Mudah tetap jadi patokan ×1.
+export type OniDifficulty = "easy" | "medium" | "hard";
+export const ONI_DIFFICULTY_REWARD_SCALE: Record<OniDifficulty, number> = {
+  easy: 1,
+  medium: 1.25,
+  hard: 1.5,
+};
+export function isOniDifficulty(value: unknown): value is OniDifficulty {
+  return value === "easy" || value === "medium" || value === "hard";
+}
+export function oniRewardScale(difficulty: unknown): number {
+  return isOniDifficulty(difficulty)
+    ? ONI_DIFFICULTY_REWARD_SCALE[difficulty]
+    : ONI_DIFFICULTY_REWARD_SCALE.medium;
+}
 
 export const STREAK_MILESTONES: Array<{ days: number; xp: number }> = [
   { days: 3, xp: 100 },
