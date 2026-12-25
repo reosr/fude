@@ -9,8 +9,10 @@ import {
   type ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
-import { Coins, FastForward } from "lucide-react";
+import { Coins, FastForward, Lock } from "lucide-react";
 import { useAdminAccess } from "./AdminAccessProvider";
+import GoogleAuthButton from "./GoogleAuthButton";
+import { FUDE_SYNC_ACCOUNT_BOUND_EVENT } from "@/lib/supabase/account-guard";
 import { assetUrl } from "../lib/asset-url";
 import RankFrame from "./RankFrame";
 import XpScrollArt from "./XpScrollArt";
@@ -406,6 +408,22 @@ export default function HomeGacha() {
   const [skipAll, setSkipAll] = useState(false);
   // Jumlah panggilan yang dipilih lewat toggle di dekat medali: 1x atau 10x.
   const [pullCount, setPullCount] = useState<PullCount>(1);
+  // Status akun untuk gate login gacha: null = belum dicek (SSR), false = tamu.
+  const [signedIn, setSignedIn] = useState<boolean | null>(null);
+  const gachaNeedsLogin = !isAdmin && signedIn === false;
+
+  // Gacha hanya untuk akun login (kecuali admin). Pantau perubahan akun
+  // (login/logout di tab ini maupun tab lain) supaya gate lepas otomatis.
+  useEffect(() => {
+    const sync = () => setSignedIn(isServerEconomyActive());
+    sync();
+    window.addEventListener(FUDE_SYNC_ACCOUNT_BOUND_EVENT, sync);
+    window.addEventListener("storage", sync);
+    return () => {
+      window.removeEventListener(FUDE_SYNC_ACCOUNT_BOUND_EVENT, sync);
+      window.removeEventListener("storage", sync);
+    };
+  }, []);
 
   const anchorRef = useRef<HTMLDivElement>(null);
   const rewardsRef = useRef<GachaReward[]>([]);
@@ -517,6 +535,16 @@ export default function HomeGacha() {
 
   const handleRoll = (count: PullCount) => {
     if (phase !== "idle" || rollInFlightRef.current) return;
+
+    // Tamu tidak bisa memanggil gacha: hadiah lokal tidak resmi dan tidak
+    // tersimpan ke akun. Admin tetap bebas.
+    if (!isAdmin && !isServerEconomyActive()) {
+      setNotice({
+        id: Date.now(),
+        text: "Login dengan Google dulu untuk memanggil Gacha. Token dan hadiahmu akan tersimpan resmi di akun.",
+      });
+      return;
+    }
     rollInFlightRef.current = true;
 
     void (async () => {
@@ -962,7 +990,10 @@ export default function HomeGacha() {
                 Gacha
               </h3>
               <p className="gx-desc mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-[#B5B0A7] lg:mx-0">
-                Panggil bingkai avatar Gelap, Cute, Cyberpunk, atau Angin, dan XP Scroll lewat lingkaran pemanggilan. Klik medali untuk memanggil; XP Scroll memberi EXP Hadiah untuk membuka Aura Cahaya.
+                Panggil bingkai avatar Gelap, Cute, Cyberpunk, atau Angin, dan XP Scroll lewat lingkaran pemanggilan.{" "}
+                {gachaNeedsLogin
+                  ? "Masuk dengan Google dulu supaya bisa memanggil; XP Scroll memberi EXP Hadiah untuk membuka Aura Cahaya."
+                  : "Klik medali untuk memanggil; XP Scroll memberi EXP Hadiah untuk membuka Aura Cahaya."}
               </p>
 
               <ul
@@ -1013,6 +1044,21 @@ export default function HomeGacha() {
 
             </div>
 
+            {/* Tamu: gacha terkunci sampai login. Hadiah gacha disimpan di akun (server). */}
+            {gachaNeedsLogin ? (
+              <div className="order-1 mx-auto flex w-full max-w-[280px] flex-col items-center gap-3 rounded-2xl border border-[#B8860B]/30 bg-[#121110]/70 px-5 py-6 text-center backdrop-blur-sm lg:order-2">
+                <span className="grid h-12 w-12 place-items-center rounded-2xl border border-[#B8860B]/35 bg-[#1E1D1B] text-[#D9B66D]">
+                  <Lock size={20} aria-hidden="true" />
+                </span>
+                <p className="font-mincho text-lg font-black text-[#EAE6DD]">Login untuk Gacha</p>
+                <p className="text-[11px] leading-relaxed text-[#B5B0A7]">
+                  Panggilan Gacha hanya untuk akun yang sudah login, supaya token
+                  dan hadiahmu tersimpan resmi di akun.
+                </p>
+                <GoogleAuthButton variant="inline" inlineLabel="Masuk dengan Google" />
+              </div>
+            ) : (
+            <>
             {/* Medali token = tombol panggil. Hover/fokus menyalakan aura; toggle di bawah memilih 1x atau 10x. */}
             <div className="order-1 flex flex-col items-center gap-2.5 lg:order-2">
               <div
@@ -1117,6 +1163,8 @@ export default function HomeGacha() {
                 </span>
               )}
             </div>
+            </>
+            )}
           </div>
 
           {notice && (

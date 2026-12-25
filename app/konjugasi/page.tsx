@@ -3,10 +3,13 @@
 import Image from "next/image";
 
 import { memo, useState, useEffect, useRef, useMemo, useDeferredValue } from "react";
-import { Search, X } from "lucide-react";
+import Link from "next/link";
+import { Lock, Search, X } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import SlidingTabs from "../../components/SlidingTabs";
+import { useAdminAccess } from "@/components/AdminAccessProvider";
+import { getJlptUnlockBab, useLearningProgress } from "@/lib/jlpt-access";
 import { typeBadgeClass, typeAccentClass } from "../../components/verbType";
 import JapaneseReading from "@/components/JapaneseReading";
 import { formatGrammarNotation } from "@/lib/japanese-text";
@@ -689,6 +692,13 @@ export default function Konjugasi() {
 const [isLoadingKamus, setIsLoadingKamus] = useState(true);
 const [kamusLoadError, setKamusLoadError] = useState<string | null>(null);
 
+  // Kata kerja N3 terkunci sampai semua bab Minna no Nihongo selesai,
+  // sama seperti kunci N3 di Peta Belajar. Admin tetap bisa melihat semua.
+  const progress = useLearningProgress();
+  const { isAdmin } = useAdminAccess();
+  const n3UnlockBab = getJlptUnlockBab("N3") ?? 51;
+  const n3Locked = !isAdmin && progress < n3UnlockBab;
+
 useEffect(() => {
   let active = true;
 
@@ -804,7 +814,24 @@ useEffect(() => {
     };
   }, [selectedVerb]);
 
-  const verbTypes = Array.from(new Set(conjugationsData.map((v: ConjugatedVerb) => v.type)));
+  // Daftar yang boleh tampil: sembunyikan entri N3 selama N3 masih terkunci.
+  const availableVerbs = useMemo(
+    () =>
+      n3Locked
+        ? conjugationsData.filter((v: ConjugatedVerb) => v.jlptLevel !== "N3")
+        : conjugationsData,
+    [conjugationsData, n3Locked]
+  );
+
+  // Kalau filter sedang di N3 lalu N3 terkunci (mis. progres direset), kembali ke Semua.
+  useEffect(() => {
+    if (n3Locked && levelFilter === "N3") {
+      const timeout = window.setTimeout(() => setLevelFilter("all"), 0);
+      return () => window.clearTimeout(timeout);
+    }
+  }, [n3Locked, levelFilter]);
+
+  const verbTypes = Array.from(new Set(availableVerbs.map((v: ConjugatedVerb) => v.type)));
 
   const transitivityFilters: { id: TransitivityFilter; label: string }[] = [
     { id: "all", label: "Semua" },
@@ -817,11 +844,11 @@ useEffect(() => {
   // Indeks pencarian dibuat sekali dari kata dasar dan seluruh bentuk konjugasinya.
   // Bentuk ruby turut diindeks agar pencarian kanji seperti 食べた juga ditemukan.
   const searchableVerbs = useMemo(
-    () => conjugationsData.map((verb) => ({
+    () => availableVerbs.map((verb) => ({
       verb,
       entries: getVerbSearchEntries(verb),
     })),
-    [conjugationsData]
+    [availableVerbs]
   );
 
   // Input dan filter langsung merespons; daftar kartu menyusul di prioritas rendah.
@@ -851,13 +878,13 @@ useEffect(() => {
   const counts = useMemo(() => {
     const result: Record<string, number> = {};
     const add = (key: string) => { result[key] = (result[key] || 0) + 1; };
-    conjugationsData.forEach((v) => {
+    availableVerbs.forEach((v) => {
       add(`level:${v.jlptLevel}`);
       add(`type:${v.type}`);
       add(`trans:${getTransitivity(v)}`);
     });
     return result;
-  }, [conjugationsData]);
+  }, [availableVerbs]);
 
   const cardHeight = query ? CARD_HEIGHT_SEARCH : CARD_HEIGHT;
 
@@ -924,7 +951,7 @@ useEffect(() => {
   }, [filteredVerbs.length, cardHeight, isLoadingKamus]);
 
   // Animasi kartu masuk saat filter berganti, sama seperti halaman Kosakata.
-  const enterSignature = `${deferredLevel}|${deferredType}|${deferredTransitivity}|${conjugationsData.length}`;
+  const enterSignature = `${deferredLevel}|${deferredType}|${deferredTransitivity}|${availableVerbs.length}`;
   const [seenSignature, setSeenSignature] = useState(enterSignature);
   const [enter, setEnter] = useState({ phase: 0, active: false });
   if (seenSignature !== enterSignature) {
@@ -955,7 +982,8 @@ useEffect(() => {
       ? conjugationsData.find((v: ConjugatedVerb) => v.kanji === selectedVerb.pairedVerb?.kanji && v.kana === selectedVerb.pairedVerb?.kana)
       : undefined;
 
-  const levelFilters = ["N5", "N4", "N5/N4", "N3"];
+  // N3 hanya muncul di filter level bila sudah terbuka.
+  const levelFilters = n3Locked ? ["N5", "N4", "N5/N4"] : ["N5", "N4", "N5/N4", "N3"];
 
 if (isLoadingKamus) {
   return (
@@ -1011,17 +1039,34 @@ return (
         variant="solid"
         className="w-full max-w-xl"
         options={[
-          { key: "all", label: "Semua", count: conjugationsData.length },
+          { key: "all", label: "Semua", count: availableVerbs.length },
           ...levelFilters.map((level) => ({ key: level, label: level, count: counts[`level:${level}`] || 0 })),
         ]}
         value={levelFilter}
         onChange={setLevelFilter}
       />
 
+      {n3Locked && (
+        <p className="flex items-start gap-2 rounded-xl border border-[#B8860B]/30 bg-[#1E1D1B]/70 px-3.5 py-2.5 text-xs leading-relaxed text-[#B5B0A7]">
+          <Lock size={14} className="mt-0.5 shrink-0 text-[#D9B66D]" aria-hidden="true" />
+          <span>
+            <b className="font-bold text-[#EAE6DD]">Kata kerja N3 terkunci.</b>{" "}
+            Selesaikan semua bab Minna no Nihongo (Bab {n3UnlockBab}) dulu supaya
+            kata kerja N3 terbuka.{" "}
+            <Link
+              href="/belajar"
+              className="font-bold text-[#D9B66D] underline underline-offset-2"
+            >
+              Lanjut belajar
+            </Link>
+          </span>
+        </p>
+      )}
+
       <SlidingTabs
         variant="tonal"
         options={[
-          { key: "all", label: "Semua kelompok", count: conjugationsData.length },
+          { key: "all", label: "Semua kelompok", count: availableVerbs.length },
           ...verbTypes.map((type) => ({ key: type, label: verbTypeLabel(type), count: counts[`type:${type}`] || 0 })),
         ]}
         value={typeFilter}
@@ -1033,15 +1078,15 @@ return (
         options={transitivityFilters.map((filter) => ({
           key: filter.id,
           label: filter.id === "all" ? "Semua transitivitas" : filter.label,
-          count: filter.id === "all" ? conjugationsData.length : counts[`trans:${filter.id}`] || 0,
+          count: filter.id === "all" ? availableVerbs.length : counts[`trans:${filter.id}`] || 0,
         }))}
         value={transitivityFilter}
         onChange={setTransitivityFilter}
       />
 
-      {(query || filteredVerbs.length !== conjugationsData.length) && (
+      {(query || filteredVerbs.length !== availableVerbs.length) && (
         <p className="text-xs text-[#A3A099] tabular-nums" aria-live="polite">
-          Menampilkan <b className="font-bold text-[#EAE6DD]">{filteredVerbs.length}</b> dari {conjugationsData.length} kata kerja
+          Menampilkan <b className="font-bold text-[#EAE6DD]">{filteredVerbs.length}</b> dari {availableVerbs.length} kata kerja
         </p>
       )}
 
