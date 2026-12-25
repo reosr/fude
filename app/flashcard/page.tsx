@@ -8,7 +8,7 @@ import { getUnlockedVocab, resolveVocabTrack, type VocabItem } from "../../lib/v
 import { getProgress } from "../../lib/progress";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
-import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen, ChevronRight, Volume2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen, ChevronRight, Volume2, List, Eye } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
@@ -226,6 +226,12 @@ export default function Flashcard() {
   });
   const [wordTypeFilter, setWordTypeFilter] = useState<"all" | "verbs" | "general">("all");
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isDeckListOpen, setIsDeckListOpen] = useState(false);
+  // Admin bisa mematikan bypass materi supaya melihat deck yang sama dengan pelajar biasa.
+  const [previewAsStudent, setPreviewAsStudent] = useState(false);
+  const unlockAll = isAdmin && !previewAsStudent;
+  // Tab N3 hanya muncul setelah seluruh materi Minna selesai (atau untuk admin).
+  const canUseN3 = unlockAll || n3Count > 0;
   const [isAutoPlay, setIsAutoPlay] = useState(true);
   const [isHovered, setIsHovered] = useState(false);
   const [isWindowFocused, setIsWindowFocused] = useState(true);
@@ -279,10 +285,11 @@ useEffect(() => {
         await new Promise<void>((resolve) => window.setTimeout(resolve, TAB_ANIMATION_MS + 50));
         if (!active) return;
       }
-      const result = await getUnlockedVocab(isAdmin ? 50 : getProgress(), {
-        track: sourceFilter,
+      const resolvedSource = resolveVocabTrack(sourceFilter, unlockAll);
+      const result = await getUnlockedVocab(unlockAll ? 50 : getProgress(), {
+        track: resolvedSource,
         practicalCategoryId: categoryFilter,
-        includeLocked: isAdmin,
+        includeLocked: unlockAll,
       });
       if (!active) return;
       setN3Count(result.counts?.n3 ?? 0);
@@ -307,7 +314,7 @@ useEffect(() => {
         .sort(() => Math.random() - 0.5)
         .map((v) => ({ ...v, uid: `${v.kanji}-${v.kana}` }));
       setDeck(shuffled);
-      setDeckKey({ source: sourceFilter, category: categoryFilter });
+      setDeckKey({ source: resolvedSource, category: categoryFilter });
     } catch (error) {
       console.error("Gagal memuat Flashcard:", error);
     } finally {
@@ -319,7 +326,7 @@ useEffect(() => {
   };
   void loadData();
   return () => { active = false; };
-}, [isAdmin, sourceFilter, categoryFilter, trackReady]);
+}, [unlockAll, sourceFilter, categoryFilter, trackReady]);
 
 
 
@@ -444,6 +451,13 @@ useEffect(() => {
   }, []);
 
   const selectedPracticalCategory = practicalVocabData.find((category) => category.id === categoryFilter);
+  // Pratinjau pelajar: kalau jalur N3 terkunci untuk pelajar, kembali ke Minna.
+  useEffect(() => {
+    if (trackReady && !categoryFilter && sourceFilter === "n3" && !canUseN3) {
+      setSourceFilter("minna");
+    }
+  }, [trackReady, categoryFilter, sourceFilter, canUseN3]);
+
   const sourceDeck = deck.filter((card) =>
     deckKey.source === "minna"
       ? card.sources?.some((source) => source.type === "minna")
@@ -498,17 +512,17 @@ useEffect(() => {
   // One continuous clock runs through both sides. It never stops at zero;
   // the phase controller below immediately loads the next five-second phase.
   useEffect(() => {
-    if (!isAutoPlay || isHovered || !isWindowFocused || filteredDeck.length === 0 || isModalOpen || isAdvancing) return;
+    if (!isAutoPlay || isHovered || !isWindowFocused || filteredDeck.length === 0 || isModalOpen || isDeckListOpen || isAdvancing) return;
 
     const timer = window.setInterval(() => {
       setTimeLeft((previous) => Math.max(0, previous - 1));
     }, 50);
 
     return () => window.clearInterval(timer);
-  }, [isAutoPlay, isHovered, isWindowFocused, filteredDeck.length, isModalOpen, isAdvancing]);
+  }, [isAutoPlay, isHovered, isWindowFocused, filteredDeck.length, isModalOpen, isDeckListOpen, isAdvancing]);
 
   useEffect(() => {
-    if (timeLeft !== 0 || !isAutoPlay || isHovered || !isWindowFocused || isModalOpen || isAdvancing) return;
+    if (timeLeft !== 0 || !isAutoPlay || isHovered || !isWindowFocused || isModalOpen || isDeckListOpen || isAdvancing) return;
 
     if (!isFlipped) {
       // Flip first, then reset the clock in the same state transition.
@@ -519,7 +533,7 @@ useEffect(() => {
     }
 
     handleNext();
-  }, [timeLeft, isAutoPlay, isHovered, isWindowFocused, isModalOpen, isAdvancing, isFlipped, handleNext]);
+  }, [timeLeft, isAutoPlay, isHovered, isWindowFocused, isModalOpen, isDeckListOpen, isAdvancing, isFlipped, handleNext]);
 
   if (!isLoaded) return null;
 
@@ -656,9 +670,7 @@ useEffect(() => {
   const learnedInTrack = sourceDeck.filter((card) => memorized.includes(getMemorizedVocabKey(card))).length;
   const learnedPct = sourceDeck.length ? (learnedInTrack / sourceDeck.length) * 100 : 0;
   const fmt = (n: number) => n.toLocaleString("id-ID");
-  // Tab N3 hanya muncul setelah seluruh materi Minna selesai (atau untuk admin).
-  // Sebelum terbuka, n3Count dari server = 0.
-  const canUseN3 = isAdmin || n3Count > 0;
+  // Sebelum N3 terbuka, n3Count dari server = 0.
   const trackTabs: { key: "minna" | "n3" | "irodori"; label: string }[] = [
     { key: "minna", label: "Minna no Nihongo" },
     ...(canUseN3 ? [{ key: "n3" as const, label: "N3" }] : []),
@@ -688,12 +700,13 @@ useEffect(() => {
     setIsFlipped(nextIsFlipped);
     setTimeLeft((nextIsFlipped ? TIMER_BACK : TIMER_FRONT) * 20);
   };
+  const anyModalOpen = isModalOpen || isDeckListOpen;
   keyActionsRef.current = {
-    next: () => { if (!isModalOpen) handleNext(); },
-    prev: () => { if (!isModalOpen) handlePrev(); },
-    flip: () => { if (!isModalOpen) flipCard(); },
-    memo: () => { if (!isModalOpen) toggleMemorized(); },
-    speak: () => { if (!isModalOpen && currentCard) playCard(currentCard); },
+    next: () => { if (!anyModalOpen) handleNext(); },
+    prev: () => { if (!anyModalOpen) handlePrev(); },
+    flip: () => { if (!anyModalOpen) flipCard(); },
+    memo: () => { if (!anyModalOpen) toggleMemorized(); },
+    speak: () => { if (!anyModalOpen && currentCard) playCard(currentCard); },
   };
 
   return (
@@ -710,6 +723,45 @@ useEffect(() => {
           </p>
         </div>
       </div>
+
+      {isAdmin && (
+        <div className="w-full max-w-md z-20 flex items-center justify-between gap-3 rounded-2xl border border-[#33312E] bg-[#1E1D1B]/70 px-3.5 py-2.5">
+          <div className="min-w-0">
+            <p className="flex items-center gap-1.5 text-xs font-bold text-[#EAE6DD]">
+              <Eye size={13} className="shrink-0 text-[#D6AD4F]" />
+              Pratinjau pelajar
+            </p>
+            <p className="mt-0.5 text-[11px] leading-snug text-[#A3A099]">
+              {previewAsStudent
+                ? "Hanya materi yang sudah terbuka untuk pelajar yang masuk flashcard."
+                : "Sebagai admin, semua materi ikut masuk flashcard."}
+            </p>
+          </div>
+          <button
+            type="button"
+            role="switch"
+            aria-checked={previewAsStudent}
+            aria-label="Pratinjau sebagai pelajar biasa"
+            onClick={() => {
+              setPreviewAsStudent((previous) => !previous);
+              setCurrentIndex(0);
+              setIsFlipped(false);
+              setTimeLeft(TIMER_FRONT * 20);
+            }}
+            className={`relative h-7 w-12 shrink-0 rounded-full border transition-colors duration-200 ${
+              previewAsStudent
+                ? "border-[#D6AD4F]/60 bg-[#B8860B]/40"
+                : "border-[#33312E] bg-[#262523]"
+            }`}
+          >
+            <span
+              className={`absolute top-1/2 h-5 w-5 -translate-y-1/2 rounded-full bg-[#EAE6DD] shadow transition-all duration-200 ${
+                previewAsStudent ? "left-[26px]" : "left-1"
+              }`}
+            />
+          </button>
+        </div>
+      )}
 
       {!categoryFilter && (
         <SlidingTabs
@@ -789,6 +841,14 @@ useEffect(() => {
         <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-[var(--fude-border,#33312E)]/70" role="progressbar" aria-label="Progres hafalan" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(learnedPct)}>
           <div className="h-full rounded-full bg-emerald-400 transition-[width] duration-500" style={{ width: `${learnedPct}%` }} />
         </div>
+        <button
+          type="button"
+          onClick={() => setIsDeckListOpen(true)}
+          className="mt-2.5 inline-flex h-8 items-center gap-1.5 rounded-full border border-[#33312E] bg-[#1E1D1B]/70 px-3 text-xs font-semibold text-[#C5C0B7] touch-manipulation transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD] active:scale-95"
+        >
+          <List size={14} />
+          Lihat daftar kosakata ({fmt(filteredDeck.length)})
+        </button>
       </div>
 
       <div 
@@ -973,6 +1033,70 @@ useEffect(() => {
           <ArrowRight size={18} />
         </button>
       </div>
+
+      {isDeckListOpen && (
+        <div
+          className="fixed inset-0 z-[100] overscroll-contain flex items-end md:items-center justify-center md:p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200"
+          onClick={() => setIsDeckListOpen(false)}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="deck-list-title"
+            className="bg-[#1A1918] border border-[#33312E] rounded-t-[28px] md:rounded-[28px] w-full max-w-2xl max-h-[85svh] flex flex-col shadow-2xl animate-in slide-in-from-bottom-8 md:slide-in-from-bottom-0 md:zoom-in-95 duration-300 pb-[env(safe-area-inset-bottom)]"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="mx-auto mt-2.5 h-1 w-10 rounded-full bg-white/20 md:hidden" aria-hidden="true" />
+            <div className="flex justify-between items-center gap-3 p-5 border-b border-[#33312E]">
+              <div className="min-w-0">
+                <h3 id="deck-list-title" className="text-xl font-bold text-[#EAE6DD]">Kosakata di Flashcard Otomatis</h3>
+                <p className="text-xs text-[#A3A099] mt-1 leading-snug">
+                  {fmt(filteredDeck.length)} kartu masuk antrean putar otomatis
+                  {previewAsStudent ? " (mode pelajar)" : isAdmin ? " (mode admin, semua materi terbuka)" : ""}.
+                  {typeFilteredDeck.length > filteredDeck.length
+                    ? ` ${fmt(typeFilteredDeck.length - filteredDeck.length)} kartu yang sudah hafal tidak ikut.`
+                    : ""}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setIsDeckListOpen(false)}
+                aria-label="Tutup daftar kosakata"
+                className="text-[#A3A099] hover:text-[#EAE6DD] transition-colors p-2 bg-[#262523] rounded-full shrink-0"
+              >
+                <X size={20} />
+              </button>
+            </div>
+            <div className="p-4 overflow-y-auto overscroll-contain space-y-2">
+              {filteredDeck.map((v, i) => (
+                <div
+                  key={v.uid}
+                  className="flex items-start gap-3 rounded-xl border border-[#33312E] bg-[#1E1D1B] px-3 py-2.5"
+                >
+                  <span className="w-6 shrink-0 pt-1 text-right text-[11px] tabular-nums text-[#A3A099]">
+                    {i + 1}
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                      <span className="font-mincho text-base font-bold text-[#EAE6DD]">{v.kanji}</span>
+                      <span className="font-mincho text-xs text-[#D6AD4F]">{v.kana}</span>
+                      {v.verbType && (
+                        <span className={`text-[9px] font-bold px-1.5 py-0.5 rounded border uppercase tracking-wider ${typeBadgeClass(v.verbType)}`}>
+                          {v.verbType}
+                        </span>
+                      )}
+                    </div>
+                    <p className="mt-0.5 break-words text-xs text-[#C5C0B7]">
+                      {v.meaning}
+                      {v.romaji ? <span className="text-[#A3A099]"> · {v.romaji}</span> : null}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
 
       {isModalOpen && (
         <div 
