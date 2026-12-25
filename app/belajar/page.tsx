@@ -26,6 +26,8 @@ import WordArrangeExercise from "@/components/WordArrangeExercise";
 import { loadPracticeBank, getCachedPracticeBank, type PracticeSentence } from "@/lib/sentence-practice";
 import KanaPractice from "@/components/KanaPractice"; 
 import LoginPrompt from "@/components/LoginPrompt";
+import GoogleAuthButton from "@/components/GoogleAuthButton";
+import { FUDE_SYNC_ACCOUNT_BOUND_EVENT } from "@/lib/supabase/account-guard";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { assetUrl } from "@/lib/asset-url";
@@ -214,7 +216,11 @@ const levelGroups = [
 
 export default function Home() {
   const { speed } = useAudioSpeed();
-  const { isAdmin } = useAdminAccess();
+  const { isAdmin, isLoading: adminLoading } = useAdminAccess();
+  // Status akun: null = belum dicek (SSR), false = tamu.
+  // Tamu boleh menyelesaikan Bab 1, tetapi Bab 2+ wajib login.
+  const [signedIn, setSignedIn] = useState<boolean | null>(null);
+  const guestLoginRequired = !isAdmin && !adminLoading && signedIn === false;
   const kanaAudioRef = useRef<HTMLAudioElement | null>(null);
   const vocabAudioRef = useRef<HTMLAudioElement | null>(null);
   const activeVocabKeyRef = useRef<string | null>(null);
@@ -239,6 +245,19 @@ export default function Home() {
   const [babIndex, setBabIndex] = useState<LearningBabMeta[]>([]);
   const [isBabIndexLoading, setIsBabIndexLoading] = useState(true);
   const allBabs: LearningBabMeta[] = [...babsKanaList, ...babIndex];
+
+  // Pantau status akun (login/logout di tab ini maupun tab lain) supaya kunci
+  // Bab 2+ lepas otomatis begitu login berhasil.
+  useEffect(() => {
+    const sync = () => setSignedIn(isServerEconomyActive());
+    sync();
+    window.addEventListener(FUDE_SYNC_ACCOUNT_BOUND_EVENT, sync);
+    window.addEventListener("storage", sync);
+    return () => {
+      window.removeEventListener(FUDE_SYNC_ACCOUNT_BOUND_EVENT, sync);
+      window.removeEventListener("storage", sync);
+    };
+  }, []);
 
   // Modal kuis dirender lewat portal ke body, jadi kunci scroll halaman selama terbuka.
   useEffect(() => {
@@ -388,9 +407,26 @@ export default function Home() {
   // N3 terkunci sampai seluruh bab Minna no Nihongo (1–50) selesai.
   const n3Unlocked = currentBab > 50;
 
+  // Tamu yang sudah menyelesaikan Bab 1 tapi masih di halaman detail bab 2+
+  // (mis. lewat tautan ?sesi=2) dikembalikan ke daftar bab dan diminta login.
+  useEffect(() => {
+    if (!isLoaded || !guestLoginRequired || viewMode !== "detail") return;
+    if (Number(selectedBab) < 2) return;
+
+    const timeout = window.setTimeout(() => {
+      setShowLoginPrompt(true);
+      setSelectedGroupId((prev) => prev ?? (Number(selectedBab) > 50 ? "n3" : "n5-n4"));
+      setViewMode("grid");
+      window.scrollTo(0, 0);
+    }, 0);
+    return () => window.clearTimeout(timeout);
+  }, [isLoaded, guestLoginRequired, viewMode, selectedBab]);
+
   const handleOpenBab = (babNumber: number) => {
     // Bab Minna mengikuti progres; bab N3 mengikuti progres N3 dan baru terbuka
     // setelah semua bab Minna selesai. Admin tetap bisa membuka semuanya.
+    // Tamu hanya bisa membuka Bab 1 (bab 2+ wajib login).
+    if (guestLoginRequired && babNumber >= 2) return;
     const canOpen = selectedGroupId === "n3"
       ? isAdmin || (n3Unlocked && babNumber - 50 <= n3CurrentBab)
       : isAdmin || babNumber <= currentBab;
@@ -445,7 +481,10 @@ export default function Home() {
 
   setShowQuiz(false);
 
-  if (isLastInGroup) {
+  // Tamu yang baru menyelesaikan Bab 1 tidak dibawa ke Bab 2; ia dikembalikan
+  // ke daftar bab (Bab 2+ terkunci) dan modal login wajib sudah terbuka.
+  if (isLastInGroup || (guestLoginRequired && nextBab >= 2)) {
+    setSelectedGroupId((prev) => prev ?? (nextBab > 50 ? "n3" : "n5-n4"));
     setViewMode("grid");
   } else {
     selectBab(nextBab);
@@ -698,13 +737,35 @@ const playAudio = () => {
           </div>
           <span className="bmap-count">{completedInGroup} / {babsToShow.length} selesai</span>
         </div>
+        {guestLoginRequired && !isKanaGroup && currentBab >= 2 && (
+          <div
+            role="note"
+            className="flex flex-col items-start gap-3 rounded-2xl border border-[#B8860B]/35 bg-[#1E1D1B]/85 px-4 py-4 sm:flex-row sm:items-center sm:justify-between"
+          >
+            <div className="flex items-start gap-2.5">
+              <Lock size={16} className="mt-0.5 shrink-0 text-[#D9B66D]" aria-hidden="true" />
+              <div>
+                <p className="text-sm font-bold text-[#EAE6DD]">
+                  Login untuk lanjut ke Bab 2 dan seterusnya
+                </p>
+                <p className="mt-0.5 text-xs leading-relaxed text-[#B5B0A7]">
+                  Bab 1 bisa dicoba sebagai tamu. Masuk dengan Google supaya
+                  progresmu tersimpan dan bab berikutnya terbuka.
+                </p>
+              </div>
+            </div>
+            <GoogleAuthButton variant="inline" inlineLabel="Masuk dengan Google" />
+          </div>
+        )}
         <div className="bmap-babs">
           {babsToShow.map((bab, babIndex) => {
             const chapterNumber = bab.chapterNumber ?? bab.bab;
-            const isLocked = isN3Group
+            // Tamu tidak bisa membuka bab 2 ke atas (wajib login dulu).
+            const loginBlocked = guestLoginRequired && Number(bab.bab) >= 2;
+            const isLocked = loginBlocked || (isN3Group
               ? !isAdmin && (n3Locked || chapterNumber > n3CurrentBab)
-              : !isAdmin && bab.bab > currentBab;
-            const isCompleted = n3Locked
+              : !isAdmin && bab.bab > currentBab);
+            const isCompleted = loginBlocked || n3Locked
               ? false
               : isN3Group
                 ? chapterNumber < n3CurrentBab
@@ -742,6 +803,7 @@ const playAudio = () => {
           })}
         </div>
       </div>
+      <LoginPrompt show={showLoginPrompt} onClose={() => setShowLoginPrompt(false)} mandatory />
       </>
     );
   }
@@ -1381,7 +1443,7 @@ const playAudio = () => {
           document.body
         )}
 
-      <LoginPrompt show={showLoginPrompt} onClose={() => setShowLoginPrompt(false)} /> {activeKana && (
+      <LoginPrompt show={showLoginPrompt} onClose={() => setShowLoginPrompt(false)} mandatory /> {activeKana && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 sm:p-6" onClick={() => setActiveKana(null)}>
           <div onClick={(e) => e.stopPropagation()} className="bg-[#1E1D1B] border border-[#33312E] rounded-3xl p-6 sm:p-8 w-full max-w-sm shadow-2xl relative flex flex-col items-center">
             <button onClick={() => setActiveKana(null)} className="absolute top-4 right-4 text-[#A3A099] hover:text-white bg-[#262523] p-1.5 rounded-full transition-colors"><X size={20}/></button>

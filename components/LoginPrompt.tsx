@@ -41,10 +41,13 @@ const PROMPT_CSS = `
 type Props = {
   show: boolean;
   onClose: () => void;
+  /** Wajib login: tidak bisa ditutup dan tidak diingat sebagai "sudah dilihat". */
+  mandatory?: boolean;
 };
 
 // Ajakan login yang muncul satu kali, hanya untuk tamu (belum login).
-export default function LoginPrompt({ show, onClose }: Props) {
+// Mode `mandatory` dipakai setelah Bab 1 selesai: tamu harus login untuk lanjut.
+export default function LoginPrompt({ show, onClose, mandatory = false }: Props) {
   const supabase = useMemo(() => createClient(), []);
   const [visible, setVisible] = useState(false);
 
@@ -58,8 +61,8 @@ export default function LoginPrompt({ show, onClose }: Props) {
 
     (async () => {
       try {
-        // Sudah pernah ditampilkan: jangan ganggu lagi.
-        if (localStorage.getItem(SEEN_KEY)) {
+        // Sudah pernah ditampilkan: jangan ganggu lagi (kecuali wajib login).
+        if (!mandatory && localStorage.getItem(SEEN_KEY)) {
           onClose();
           return;
         }
@@ -73,7 +76,7 @@ export default function LoginPrompt({ show, onClose }: Props) {
           return;
         }
 
-        localStorage.setItem(SEEN_KEY, "1");
+        if (!mandatory) localStorage.setItem(SEEN_KEY, "1");
         setVisible(true);
       } catch {
         onClose();
@@ -84,7 +87,7 @@ export default function LoginPrompt({ show, onClose }: Props) {
       cancelled = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [show]);
+  }, [show, mandatory]);
 
   // Tutup ajakan otomatis begitu login berhasil.
   useEffect(() => {
@@ -113,7 +116,7 @@ export default function LoginPrompt({ show, onClose }: Props) {
   return createPortal(
     <div
       className="flp-backdrop fixed inset-0 z-[200] flex items-end justify-center bg-[#090B0E]/70 backdrop-blur-md sm:items-center sm:p-5"
-      onClick={close}
+      onClick={mandatory ? undefined : close}
     >
       <style>{PROMPT_CSS}</style>
 
@@ -176,8 +179,9 @@ export default function LoginPrompt({ show, onClose }: Props) {
             className="flp-rise mx-auto mt-2.5 max-w-[20rem] text-center text-sm leading-6 text-[rgb(var(--fp-muted))]"
             style={{ "--i": 3 } as CSSProperties}
           >
-            Progresmu sekarang baru tersimpan di perangkat ini. Hubungkan akun
-            Google supaya tidak hilang dan bisa dibuka di HP atau laptop lain.
+            {mandatory
+              ? "Bab 2 dan seterusnya khusus untuk akun yang sudah login. Masuk dengan Google supaya progresmu tersimpan dan bisa lanjut belajar di perangkat mana pun."
+              : "Progresmu sekarang baru tersimpan di perangkat ini. Hubungkan akun Google supaya tidak hilang dan bisa dibuka di HP atau laptop lain."}
           </p>
 
           <div
@@ -187,14 +191,16 @@ export default function LoginPrompt({ show, onClose }: Props) {
             <GoogleAuthButton variant="inline" />
           </div>
 
-          <button
-            type="button"
-            onClick={close}
-            className="flp-rise mt-3 w-full rounded-2xl border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-btn)/0.7)] py-3 text-sm font-bold text-[rgb(var(--fp-muted))] transition duration-200 hover:bg-[rgb(var(--fp-btn-hover))] hover:text-[rgb(var(--fp-text))] active:scale-[0.99]"
-            style={{ "--i": 5 } as CSSProperties}
-          >
-            Nanti saja
-          </button>
+          {!mandatory && (
+            <button
+              type="button"
+              onClick={close}
+              className="flp-rise mt-3 w-full rounded-2xl border border-[rgb(var(--fp-line)/0.1)] bg-[rgb(var(--fp-btn)/0.7)] py-3 text-sm font-bold text-[rgb(var(--fp-muted))] transition duration-200 hover:bg-[rgb(var(--fp-btn-hover))] hover:text-[rgb(var(--fp-text))] active:scale-[0.99]"
+              style={{ "--i": 5 } as CSSProperties}
+            >
+              Nanti saja
+            </button>
+          )}
         </div>
       </section>
     </div>,
