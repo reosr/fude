@@ -143,7 +143,8 @@ export async function POST(request: Request) {
     // Data ekonomi (EXP/token) dan progres bab tidak diambil dari snapshot:
     // keduanya milik server. Snapshot lama dipetakan oleh /api/economy/migrate
     // lewat reward ID yang tervalidasi.
-    const { data, error } = await service.rpc("fude_migrate_local_data_v2", {
+    const { data, error } = await service.rpc("fude_migrate_local_data_v2_server", {
+      p_user_id: userId,
       p_profile: profile,
       p_current_bab: 1,
       p_total_xp: 0,

@@ -273,16 +273,9 @@ export function computeGuestMigrationRewards(params: {
 
   derivedXp = Math.min(derivedXp, GUEST_MIGRATION_MAX_XP);
 
-  // Token level-up dibatasi level yang memang bisa dicapai dari EXP di atas.
-  const maxLevel = levelForXp(derivedXp);
-  for (const rewardId of tokenSet) {
-    const levelUpMatch = /^level-up:(\d{1,5})$/.exec(rewardId);
-    if (!levelUpMatch) continue;
-    const level = Number(levelUpMatch[1]);
-    if (level >= 2 && level <= maxLevel) {
-      derivedTokens += LEVEL_UP_TOKEN_REWARD;
-    }
-  }
+  // Token level-up tidak dihitung dari klaim tamu: fude_economy_grant sudah
+  // memberikannya otomatis saat EXP migrasi dikreditkan (5 token per level),
+  // jadi menghitungnya lagi di sini akan menggandakan hadiah.
 
   // Bab Minna terverifikasi: prefix berurutan yang punya bukti EXP + token.
   const completedChapters: number[] = [];
