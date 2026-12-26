@@ -121,6 +121,9 @@ export default function OniSprite({
     const root = document.documentElement;
     const lowTier = root.dataset.fudeTier === "low";
     const fps = lowTier ? Math.min(FPS, 12) : FPS;
+    // Di tier low, loop digerakkan timer ~fps (bukan rAF 60Hz) supaya main thread
+    // tidak dibangunkan 60x/detik padahal frame sprite cuma ganti 12x/detik.
+    const timerInterval = 1000 / fps;
     ctx.imageSmoothingEnabled = true;
     ctx.imageSmoothingQuality = lowTier ? "low" : "high";
 
@@ -130,6 +133,7 @@ export default function OniSprite({
       elapsed: 0,
       last: 0,
       raf: 0,
+      timer: 0,
       running: false,
       onScreen: true,
       hidden: document.hidden,
@@ -168,15 +172,28 @@ export default function OniSprite({
 
     const render = () => draw(state.active, currentFrame(state.active));
 
+    const schedule = () => {
+      if (lowTier) {
+        state.timer = window.setTimeout(() => {
+          state.timer = 0;
+          tick(performance.now());
+        }, timerInterval);
+      } else {
+        state.raf = requestAnimationFrame(tick);
+      }
+    };
+
     const stop = () => {
       state.running = false;
       if (state.raf) cancelAnimationFrame(state.raf);
       state.raf = 0;
+      if (state.timer) window.clearTimeout(state.timer);
+      state.timer = 0;
     };
 
     const tick = (now: number) => {
       if (!state.running || state.disposed) return;
-      state.raf = requestAnimationFrame(tick);
+      schedule();
       const dt = Math.min(100, Math.max(0, now - state.last));
       state.last = now;
       state.elapsed += dt;
@@ -215,7 +232,7 @@ export default function OniSprite({
       if (!sheetCache.has(state.active)) return;
       state.running = true;
       state.last = performance.now();
-      state.raf = requestAnimationFrame(tick);
+      schedule();
     };
 
     const switchTo = (next: OniClip) => {

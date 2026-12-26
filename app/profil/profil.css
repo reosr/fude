@@ -896,6 +896,15 @@
   background: linear-gradient(90deg, transparent, rgb(var(--fp-gold) / 0.35), transparent);
 }
 
+/* HP low: matikan animasi masuk header & denyut titik status. */
+html[data-fude-tier="low"] .prof-head,
+html[data-fude-tier="low"] .prof-status__dot {
+  animation: none !important;
+}
+html[data-fude-tier="low"] .prof-status {
+  backdrop-filter: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .prof-head,
   .prof-reveal,

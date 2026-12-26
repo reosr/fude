@@ -208,8 +208,8 @@ export default function KosakataBackdrop() {
     // Resolusi, FPS, dan jalur shader menyesuaikan spesifikasi perangkat (low / mid / high).
     const budget = getPerfBudget();
     const backdrop = budget.backdrop;
-    // HP low/mid: shader penuh layar cukup digambar sekali (statis) supaya GPU tidak terpakai terus.
-    const staticBackdrop = budget.mobile && budget.tier !== "high";
+    // HP low/mid dan perangkat low (desktop core sedikit): shader penuh layar cukup digambar sekali (statis) supaya GPU tidak terpakai terus.
+    const staticBackdrop = budget.tier === "low" || (budget.mobile && budget.tier !== "high");
     const still = reduceMotion || staticBackdrop;
     const frameMs = 1000 / backdrop.fps;
     gl.uniform1f(uniforms.lite, backdrop.lite ? 1 : 0);
