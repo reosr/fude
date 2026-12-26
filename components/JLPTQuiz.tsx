@@ -73,8 +73,8 @@ const JLPT_SET_CONTENT_VERSIONS: Record<string, number> = {
   "n3-set-3": 3,
   "n3-set-4": 3,
   "n3-set-5": 3,
-  "n4-set-3": 2,
-  "n5-set-4": 2,
+  "n4-set-3": 3,
+  "n5-set-4": 3,
 };
 
 interface JLPTTestSet {
