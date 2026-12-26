@@ -1121,7 +1121,8 @@
             "jp": "男の人は、このあとまず何をしますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q01.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>何色<rt>なにいろ</rt></ruby>のシャツを買いますか。",
@@ -1200,7 +1201,8 @@
             "jp": "女の人は、何色のシャツを買いますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q02.mp3"
       },
       {
         "question": "<ruby>女の学生<rt>おんなのがくせい</rt></ruby>は、これからどこへ<ruby>行きます<rt>いきます</rt></ruby>か。",
@@ -1279,7 +1281,8 @@
             "jp": "女の学生は、これからどこへ行きますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q03.mp3"
       },
       {
         "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>何時<rt>なんじ</rt></ruby>に<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>出ます<rt>でます</rt></ruby>か。",
@@ -1358,7 +1361,8 @@
             "jp": "男の人は、何時に会社を出ますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q04.mp3"
       },
       {
         "question": "<ruby>二人<rt>ふたり</rt></ruby>は、<ruby>何を<rt>なにを</rt></ruby>買いに行きますか。",
@@ -1446,7 +1450,8 @@
             "jp": "二人は、何を買いに行きますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q05.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、これからまず<ruby>何を<rt>なにを</rt></ruby>しますか。",
@@ -1525,7 +1530,8 @@
             "jp": "女の人は、これからまず何をしますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q06.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、いつまた<ruby>病院<rt>びょういん</rt></ruby>に<ruby>来ます<rt>きます</rt></ruby>か。",
@@ -1604,7 +1610,8 @@
             "jp": "女の人は、いつまた病院に来ますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q07.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>誰<rt>だれ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>しますか。",
@@ -1683,7 +1690,8 @@
             "jp": "女の人は、誰に電話しますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q08.mp3"
       },
       {
         "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、なぜ<ruby>遅刻<rt>ちこく</rt></ruby>しましたか。",
@@ -1762,7 +1770,8 @@
             "jp": "男の人は、なぜ遅刻しましたか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q09.mp3"
       },
       {
         "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、どうしてパンを<ruby>買いました<rt>かいました</rt></ruby>か。",
@@ -1841,7 +1850,8 @@
             "jp": "男の人は、どうしてパンを買いましたか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q10.mp3"
       },
       {
         "question": "<ruby>女の学生<rt>おんなのがくせい</rt></ruby>は、<ruby>何の<rt>なんの</rt></ruby>ためのお<ruby>金<rt>かね</rt></ruby>を<ruby>集めて<rt>あつめて</rt></ruby>いますか。",
@@ -1920,7 +1930,8 @@
             "jp": "女の学生は、何のためのお金を集めていますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q11.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、コピーを<ruby>何部<rt>なんぶ</rt></ruby><ruby>作ります<rt>つくります</rt></ruby>か。",
@@ -1999,7 +2010,8 @@
             "jp": "女の人は、コピーを何部作りますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q12.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、どこで<ruby>降ります<rt>おります</rt></ruby>か。",
@@ -2069,7 +2081,8 @@
             "jp": "女の人は、どこで降りますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q13.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、このあと<ruby>何を<rt>なにを</rt></ruby>しますか。",
@@ -2148,7 +2161,8 @@
             "jp": "女の人は、このあと何をしますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q14.mp3"
       },
       {
         "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>明日<rt>あした</rt></ruby>どうやって<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>来ます<rt>きます</rt></ruby>か。",
@@ -2227,7 +2241,8 @@
             "jp": "男の人は、明日どうやって会社に来ますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q15.mp3"
       },
       {
         "dialogue": [
@@ -2283,7 +2298,8 @@
             "jp": "三番、すみません、この本はどこにありますか。",
             "pauseAfterMs": 950
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q16.mp3"
       },
       {
         "dialogue": [
@@ -2339,7 +2355,8 @@
             "jp": "三番、すみません、もう一度お願いします。",
             "pauseAfterMs": 950
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q17.mp3"
       },
       {
         "dialogue": [
@@ -2395,7 +2412,8 @@
             "jp": "三番、持ってもいいですか。",
             "pauseAfterMs": 950
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q18.mp3"
       },
       {
         "dialogue": [
@@ -2451,7 +2469,8 @@
             "jp": "三番、すみません、メニューをください。",
             "pauseAfterMs": 950
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q19.mp3"
       },
       {
         "dialogue": [
@@ -2507,7 +2526,8 @@
             "jp": "三番、おかえりなさい。",
             "pauseAfterMs": 950
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q20.mp3"
       },
       {
         "dialogue": [
@@ -2558,7 +2578,8 @@
             "jp": "三番。私のです。ありがとうございます。",
             "pauseAfterMs": 1000
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q21.mp3"
       },
       {
         "dialogue": [
@@ -2609,7 +2630,8 @@
             "jp": "三番。試験は九時からです。",
             "pauseAfterMs": 1000
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q22.mp3"
       },
       {
         "dialogue": [
@@ -2660,7 +2682,8 @@
             "jp": "三番。「けん」と読みますよ。",
             "pauseAfterMs": 1000
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q23.mp3"
       },
       {
         "dialogue": [
@@ -2711,7 +2734,8 @@
             "jp": "三番。すみません、もう一度言います。",
             "pauseAfterMs": 1000
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q24.mp3"
       },
       {
         "dialogue": [
@@ -2762,7 +2786,8 @@
             "jp": "三番。会議室はどこですか。",
             "pauseAfterMs": 1000
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q25.mp3"
       },
       {
         "dialogue": [
@@ -2813,7 +2838,8 @@
             "jp": "三番。今日は休みですよ。",
             "pauseAfterMs": 1000
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q26.mp3"
       },
       {
         "dialogue": [
@@ -2864,7 +2890,8 @@
             "jp": "三番。ええ、とても上手です。",
             "pauseAfterMs": 1000
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q27.mp3"
       },
       {
         "dialogue": [
@@ -2915,7 +2942,8 @@
             "jp": "三番。明日は休みですから来ます。",
             "pauseAfterMs": 1000
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n4/set4-q28.mp3"
       }
     ]
   },

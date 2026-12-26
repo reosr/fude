@@ -312,6 +312,9 @@ def build_verifier(model_name: str):
             .replace("でしょう", "でしょ")
             .replace("ましょう", "ましょ")
         )
+        # Whisper sometimes transcribes the Japanese interjection "ええ" as a
+        # lone Latin "A" between kana (e.g. "2番 A 帰りましょう").
+        text = re.sub(r"(?<![A-Za-z])A(?![A-Za-z])", "ええ", text)
         # Normalize Japanese answer labels and Arabic-digit transcripts.
         number_labels = {
             "\u4e00\u756a": "\u3044\u3061\u3070\u3093",

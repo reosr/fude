@@ -40,8 +40,8 @@ if (-not $Level) {
     $t = $s.Trim()
     if ($t -match "^(n[345])-set-") { $levels += $Matches[1] }
   }
-  $uniqueLevels = $levels | Select-Object -Unique
-  if ($uniqueLevels.Count -eq 1) { $Level = $uniqueLevels[0] }
+  $uniqueLevels = @($levels | Select-Object -Unique)
+  if ($uniqueLevels.Count -eq 1) { $Level = [string]$uniqueLevels[0] }
   elseif ($uniqueLevels.Count -gt 1) { $Level = "" }
 }
 

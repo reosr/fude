@@ -1071,7 +1071,8 @@
             "jp": "男の人は、これからどこへ行きますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q01.mp3"
       },
       {
         "question": "<ruby>女の学生<rt>おんなのがくせい</rt></ruby>は、<ruby>何を<rt>なにを</rt></ruby>買いますか。",
@@ -1151,7 +1152,8 @@
             "jp": "女の学生は、何を買いますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q02.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>何を<rt>なにを</rt></ruby><ruby>食<rt>た</rt></ruby>べますか。",
@@ -1231,7 +1233,8 @@
             "jp": "女の人は、何を食べますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q03.mp3"
       },
       {
         "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>何時<rt>なんじ</rt></ruby>に<ruby>帰ります<rt>かえります</rt></ruby>か。",
@@ -1311,7 +1314,8 @@
             "jp": "男の人は、何時に帰りますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q04.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、みかんをいくつ<ruby>買います<rt>かいます</rt></ruby>か。",
@@ -1391,7 +1395,8 @@
             "jp": "女の人は、みかんをいくつ買いますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q05.mp3"
       },
       {
         "question": "<ruby>男の学生<rt>おとこのがくせい</rt></ruby>は、<ruby>夏休み<rt>なつやすみ</rt></ruby>にどこへ<ruby>行きます<rt>いきます</rt></ruby>か。",
@@ -1471,7 +1476,8 @@
             "jp": "男の学生は、夏休みにどこへ行きますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q06.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>今朝<rt>けさ</rt></ruby><ruby>何時<rt>なんじ</rt></ruby>に<ruby>起きました<rt>おきました</rt></ruby>か。",
@@ -1551,7 +1557,8 @@
             "jp": "女の人は、今朝何時に起きましたか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q07.mp3"
       },
       {
         "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>何曜日<rt>なんようび</rt></ruby>にテニスをしますか。",
@@ -1621,7 +1628,8 @@
             "jp": "男の人は、何曜日にテニスをしますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q08.mp3"
       },
       {
         "question": "<ruby>男の人<rt>おとこのひと</rt></ruby>は、<ruby>何を<rt>なにを</rt></ruby>買いましたか。",
@@ -1709,7 +1717,8 @@
             "jp": "男の人は、何を買いましたか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q09.mp3"
       },
       {
         "question": "<ruby>女の学生<rt>おんなのがくせい</rt></ruby>は、どの<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>か。",
@@ -1779,7 +1788,8 @@
             "jp": "女の学生は、どの教室へ行きますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q10.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、いつ<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会います<rt>あいます</rt></ruby>か。",
@@ -1849,7 +1859,8 @@
             "jp": "女の人は、いつ友達に会いますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q11.mp3"
       },
       {
         "question": "<ruby>女の人<rt>おんなのひと</rt></ruby>は、<ruby>薬<rt>くすり</rt></ruby>をいつ<ruby>飲みます<rt>のみます</rt></ruby>か。",
@@ -1919,7 +1930,8 @@
             "jp": "女の人は、薬をいつ飲みますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q12.mp3"
       },
       {
         "question": "<ruby>二人<rt>ふたり</rt></ruby>は、<ruby>何で<rt>なんで</rt></ruby><ruby>駅<rt>えき</rt></ruby>へ<ruby>行きます<rt>いきます</rt></ruby>か。",
@@ -1998,7 +2010,8 @@
             "jp": "二人は、何で駅へ行きますか。",
             "pauseAfterMs": 1200
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q13.mp3"
       },
       {
         "dialogue": [
@@ -2054,7 +2067,8 @@
             "jp": "三番、映画を見ませんか。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q14.mp3"
       },
       {
         "dialogue": [
@@ -2110,7 +2124,8 @@
             "jp": "三番、はい、お願いします。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q15.mp3"
       },
       {
         "dialogue": [
@@ -2166,7 +2181,8 @@
             "jp": "三番、一緒に帰ろう。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q16.mp3"
       },
       {
         "dialogue": [
@@ -2222,7 +2238,8 @@
             "jp": "三番、本を読みますか。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q17.mp3"
       },
       {
         "dialogue": [
@@ -2278,7 +2295,8 @@
             "jp": "三番、質問してください。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q18.mp3"
       },
       {
         "dialogue": [
@@ -2329,7 +2347,8 @@
             "jp": "三番、昨日寝ました。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q19.mp3"
       },
       {
         "dialogue": [
@@ -2380,7 +2399,8 @@
             "jp": "三番、田中さんです。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q20.mp3"
       },
       {
         "dialogue": [
@@ -2431,7 +2451,8 @@
             "jp": "三番、学校へ行きます。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q21.mp3"
       },
       {
         "dialogue": [
@@ -2482,7 +2503,8 @@
             "jp": "三番、食べます。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q22.mp3"
       },
       {
         "dialogue": [
@@ -2533,7 +2555,8 @@
             "jp": "三番、水が好きです。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q23.mp3"
       },
       {
         "dialogue": [
@@ -2584,7 +2607,8 @@
             "jp": "三番、はい、また明日。",
             "pauseAfterMs": 900
           }
-        ]
+        ],
+        "audioUrl": "/audio/jlpt-rebuild/n5/set5-q24.mp3"
       }
     ]
   },
