@@ -144,6 +144,10 @@
           {
             "kanji": "<ruby>山田<rt>やまだ</rt></ruby>さんは <ruby>学生<rt>がくせい</rt></ruby>ですか。",
             "id": "Apakah Yamada pelajar?"
+          },
+          {
+            "kanji": "お<ruby>父<rt>とう</rt></ruby>さんは <ruby>先生<rt>せんせい</rt></ruby>ですか。",
+            "id": "Apakah ayahmu seorang guru?"
           }
         ],
         "teachingSections": [
@@ -4355,6 +4359,10 @@
           {
             "kanji": "もう <ruby>宿題<rt>しゅくだい</rt></ruby>を しましたか。",
             "id": "Apakah kamu sudah mengerjakan PR?"
+          },
+          {
+            "kanji": "もう <ruby>手紙<rt>てがみ</rt></ruby>を <ruby>書<rt>か</rt></ruby>きましたか。",
+            "id": "Apakah kamu sudah menulis surat?"
           }
         ],
         "displayPattern": "もう KKましたか／まだです — Menanyakan sudah atau belum",
@@ -4664,6 +4672,22 @@
           {
             "kanji": "この <ruby>店<rt>みせ</rt></ruby>は きれいです。",
             "id": "Toko ini bersih."
+          },
+          {
+            "kanji": "この <ruby>公園<rt>こうえん</rt></ruby>は <ruby>広<rt>ひろ</rt></ruby>いです。",
+            "id": "Taman ini luas."
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>明<rt>あか</rt></ruby>るいです。",
+            "id": "Kamar ini terang."
+          },
+          {
+            "kanji": "この カメラは <ruby>新<rt>あたら</rt></ruby>しいです。",
+            "id": "Kamera ini baru."
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は きれいです。",
+            "id": "Kamar ini bersih."
           }
         ],
         "displayPattern": "KB は [KS-i]／[KS-na] です — Menyatakan sifat atau keadaan",
@@ -4721,6 +4745,22 @@
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は にぎやかじゃありません。",
             "id": "Kota ini tidak ramai."
+          },
+          {
+            "kanji": "この <ruby>映画<rt>えいが</rt></ruby>は おもしろくないです。",
+            "id": "Film ini tidak menarik."
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>明<rt>あか</rt></ruby>るくないです。",
+            "id": "Kamar ini tidak terang."
+          },
+          {
+            "kanji": "この <ruby>公園<rt>こうえん</rt></ruby>は きれいじゃありません。",
+            "id": "Taman ini tidak indah."
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>有名<rt>ゆうめい</rt></ruby>じゃありません。",
+            "id": "Toko ini tidak terkenal."
           }
         ],
         "displayPattern": "[KS-i] くないです／[KS-na] じゃありません — Menyangkal sifat",
@@ -4778,6 +4818,22 @@
           {
             "kanji": "これは <ruby>小<rt>ちい</rt></ruby>さい <ruby>部屋<rt>へや</rt></ruby>です。",
             "id": "Ini adalah kamar yang kecil."
+          },
+          {
+            "kanji": "これは <ruby>安<rt>やす</rt></ruby>い かばんです。",
+            "id": "Ini tas yang murah."
+          },
+          {
+            "kanji": "これは おいしい ケーキです。",
+            "id": "Ini kue yang enak."
+          },
+          {
+            "kanji": "これは <ruby>有名<rt>ゆうめい</rt></ruby>な レストランです。",
+            "id": "Ini restoran yang terkenal."
+          },
+          {
+            "kanji": "これは <ruby>大切<rt>たいせつ</rt></ruby>な <ruby>本<rt>ほん</rt></ruby>です。",
+            "id": "Ini buku yang penting."
           }
         ],
         "displayPattern": "[KS-i] + KB／[KS-na] + な + KB — Menerangkan kata benda",
@@ -4836,6 +4892,22 @@
           {
             "kanji": "この <ruby>映画<rt>えいが</rt></ruby>は あまり おもしろくないです。",
             "id": "Film ini tidak terlalu menarik."
+          },
+          {
+            "kanji": "この <ruby>町<rt>まち</rt></ruby>は とても <ruby>静<rt>しず</rt></ruby>かです。",
+            "id": "Kota ini sangat tenang."
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は とても <ruby>明<rt>あか</rt></ruby>るいです。",
+            "id": "Kamar ini sangat terang."
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は あまり <ruby>有名<rt>ゆうめい</rt></ruby>じゃありません。",
+            "id": "Toko ini tidak terlalu terkenal."
+          },
+          {
+            "kanji": "この <ruby>料理<rt>りょうり</rt></ruby>は あまり おいしくないです。",
+            "id": "Masakan ini tidak terlalu enak."
           }
         ],
         "displayPattern": "とても／あまり + KS — Menunjukkan tingkat sifat",
@@ -4893,6 +4965,14 @@
           {
             "kanji": "この <ruby>学校<rt>がっこう</rt></ruby>は どうですか。<ruby>静<rt>しず</rt></ruby>かで、きれいです。",
             "id": "Bagaimana sekolah ini? Tenang dan bersih."
+          },
+          {
+            "kanji": "A：この <ruby>部屋<rt>へや</rt></ruby>は どうですか。<br>B：<ruby>明<rt>あか</rt></ruby>るくて、<ruby>静<rt>しず</rt></ruby>かです。",
+            "id": "A: Bagaimana kamar ini?<br>B: Terang dan tenang."
+          },
+          {
+            "kanji": "A：あの <ruby>店<rt>みせ</rt></ruby>は どうですか。<br>B：<ruby>有名<rt>ゆうめい</rt></ruby>で、おいしいです。",
+            "id": "A: Bagaimana toko itu?<br>B: Terkenal dan enak."
           }
         ],
         "displayPattern": "KB は どうですか — Menanyakan kesan atau pendapat",
@@ -4946,6 +5026,14 @@
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は どんな <ruby>町<rt>まち</rt></ruby>ですか。にぎやかな <ruby>町<rt>まち</rt></ruby>です。",
             "id": "Kota ini seperti apa? Kota yang ramai."
+          },
+          {
+            "kanji": "A：ミラーさんは どんな <ruby>人<rt>ひと</rt></ruby>ですか。<br>B：<ruby>親切<rt>しんせつ</rt></ruby>で、おもしろい <ruby>人<rt>ひと</rt></ruby>です。",
+            "id": "A: Miller orang yang seperti apa?<br>B: Orang yang baik hati dan menarik."
+          },
+          {
+            "kanji": "A：<ruby>京都<rt>きょうと</rt></ruby>は どんな <ruby>町<rt>まち</rt></ruby>ですか。<br>B：<ruby>静<rt>しず</rt></ruby>かで、<ruby>古<rt>ふる</rt></ruby>い <ruby>町<rt>まち</rt></ruby>です。",
+            "id": "A: Kyoto kota yang seperti apa?<br>B: Kota yang tenang dan tua."
           }
         ],
         "displayPattern": "KB は どんな KB ですか — Menanyakan jenis atau karakteristik",

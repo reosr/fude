@@ -906,6 +906,14 @@
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>の <ruby>天気<rt>てんき</rt></ruby>は よくなかったです。",
             "id": "Cuaca kemarin tidak bagus. (いい→よくなかったです)"
+          },
+          {
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>元気<rt>げんき</rt></ruby>でした。",
+            "id": "Kemarin saya sehat."
+          },
+          {
+            "kanji": "<ruby>昨日<rt>きのう</rt></ruby>の <ruby>試験<rt>しけん</rt></ruby>は <ruby>簡単<rt>かんたん</rt></ruby>じゃありませんでした。",
+            "id": "Ujian kemarin tidak mudah."
           }
         ],
         "displayPattern": "[KS-i], [KS-na], dan kata benda — Bentuk lampau positif dan negatif",
@@ -978,6 +986,18 @@
           {
             "kanji": "この<ruby>部屋<rt>へや</rt></ruby>は あの<ruby>部屋<rt>へや</rt></ruby>より <ruby>静<rt>しず</rt></ruby>かです。",
             "id": "Kamar ini lebih tenang daripada kamar itu."
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は あの <ruby>店<rt>みせ</rt></ruby>より <ruby>有名<rt>ゆうめい</rt></ruby>です。",
+            "id": "Toko ini lebih terkenal daripada toko itu."
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は あの <ruby>部屋<rt>へや</rt></ruby>より きれいです。",
+            "id": "Kamar ini lebih bersih daripada kamar itu."
+          },
+          {
+            "kanji": "この <ruby>公園<rt>こうえん</rt></ruby>は あの <ruby>公園<rt>こうえん</rt></ruby>より <ruby>静<rt>しず</rt></ruby>かです。",
+            "id": "Taman ini lebih tenang daripada taman itu."
           }
         ],
         "displayPattern": "KB1 は KB2 より KS です — Membandingkan dua hal",
@@ -1046,6 +1066,14 @@
           {
             "kanji": "<ruby>今週<rt>こんしゅう</rt></ruby>は <ruby>先週<rt>せんしゅう</rt></ruby>ほど <ruby>忙<rt>いそが</rt></ruby>しくないです。",
             "id": "Minggu ini tidak sesibuk minggu lalu."
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は あの <ruby>店<rt>みせ</rt></ruby>ほど <ruby>有名<rt>ゆうめい</rt></ruby>じゃありません。",
+            "id": "Toko ini tidak seterkenal toko itu."
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は あの <ruby>部屋<rt>へや</rt></ruby>ほど きれいじゃありません。",
+            "id": "Kamar ini tidak sebersih kamar itu."
           }
         ],
         "displayPattern": "Pengayaan: ほど + bentuk negatif — Menyatakan “tidak se-...”",
@@ -1180,6 +1208,10 @@
           {
             "kanji": "<ruby>日本料理<rt>にほんりょうり</rt></ruby>で <ruby>何<rt>なに</rt></ruby>が いちばん <ruby>好<rt>す</rt></ruby>きですか。— <ruby>寿司<rt>すし</rt></ruby>が いちばん <ruby>好<rt>す</rt></ruby>きです。",
             "id": "Di antara masakan Jepang, apa yang paling kamu sukai? — Saya paling suka sushi."
+          },
+          {
+            "kanji": "<ruby>町<rt>まち</rt></ruby>の <ruby>中<rt>なか</rt></ruby>で、この <ruby>公園<rt>こうえん</rt></ruby>が いちばん <ruby>静<rt>しず</rt></ruby>かです。",
+            "id": "Di antara taman-taman di kota ini, taman ini yang paling tenang."
           }
         ],
         "displayPattern": "KB1 で KB2 が いちばん KS です — Menyatakan yang paling",
@@ -3832,6 +3864,10 @@
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>医者<rt>いしゃ</rt></ruby>で、<ruby>奥<rt>おく</rt></ruby>さんは <ruby>先生<rt>せんせい</rt></ruby>です。",
             "id": "Tanaka adalah dokter dan istrinya adalah guru. (kata benda; dua klausa)"
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>明<rt>あか</rt></ruby>るくて、<ruby>静<rt>しず</rt></ruby>かです。",
+            "id": "Kamar ini terang dan tenang."
           }
         ],
         "teachingSections": [
@@ -3909,6 +3945,22 @@
           {
             "kanji": "ミラーさんは <ruby>日本語<rt>にほんご</rt></ruby>が <ruby>上手<rt>じょうず</rt></ruby>です。",
             "id": "Miller pandai berbahasa Jepang."
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>富士山<rt>ふじさん</rt></ruby>が <ruby>見<rt>み</rt></ruby>えます。",
+            "id": "Dari kamar ini Gunung Fuji terlihat."
+          },
+          {
+            "kanji": "この <ruby>公園<rt>こうえん</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かです。",
+            "id": "Taman ini tenang."
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>が <ruby>有名<rt>ゆうめい</rt></ruby>です。",
+            "id": "Toko ini masakannya terkenal."
+          },
+          {
+            "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>交通<rt>こうつう</rt></ruby>が <ruby>便利<rt>べんり</rt></ruby>です。",
+            "id": "Kota ini transportasinya praktis."
           }
         ],
         "teachingSections": [
@@ -6049,6 +6101,14 @@
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は きれいに なりました。",
             "id": "Kota ini menjadi bersih/indah."
+          },
+          {
+            "kanji": "この <ruby>辺<rt>あた</rt></ruby>りは <ruby>静<rt>しず</rt></ruby>かに なりました。",
+            "id": "Daerah ini menjadi tenang."
+          },
+          {
+            "kanji": "<ruby>父<rt>ちち</rt></ruby>は <ruby>元気<rt>げんき</rt></ruby>に なりました。",
+            "id": "Ayah saya menjadi sehat kembali."
           }
         ],
         "teachingSections": [
@@ -6715,6 +6775,26 @@
           {
             "kanji": "A：<ruby>昨日<rt>きのう</rt></ruby>、どこへ <ruby>行<rt>い</rt></ruby>った？<br>B：<ruby>友達<rt>ともだち</rt></ruby>と デパートへ <ruby>行<rt>い</rt></ruby>った。",
             "id": "A: Kemarin pergi ke mana? B: Pergi ke department store bersama teman."
+          },
+          {
+            "kanji": "A：この <ruby>店<rt>みせ</rt></ruby>、<ruby>料理<rt>りょうり</rt></ruby>が おいしい？<br>B：うん、おいしいよ。",
+            "id": "A: Toko ini makanannya enak? B: Ya, enak."
+          },
+          {
+            "kanji": "A：<ruby>昨日<rt>きのう</rt></ruby>の <ruby>試験<rt>しけん</rt></ruby>、<ruby>難<rt>むずか</rt></ruby>しかった？<br>B：ううん、<ruby>簡単<rt>かんたん</rt></ruby>だったよ。",
+            "id": "A: Ujian kemarin sulit? B: Tidak, mudah."
+          },
+          {
+            "kanji": "A：この <ruby>部屋<rt>へや</rt></ruby>、きれい？<br>B：うん、とても きれいだよ。",
+            "id": "A: Kamar ini bersih? B: Ya, sangat bersih."
+          },
+          {
+            "kanji": "A：<ruby>隣<rt>となり</rt></ruby>の <ruby>部屋<rt>へや</rt></ruby>、<ruby>静<rt>しず</rt></ruby>か？<br>B：ううん、あまり <ruby>静<rt>しず</rt></ruby>かじゃないよ。",
+            "id": "A: Kamar sebelah tenang? B: Tidak, tidak terlalu tenang."
+          },
+          {
+            "kanji": "A：<ruby>昨日<rt>きのう</rt></ruby>の <ruby>映画<rt>えいが</rt></ruby>、<ruby>面白<rt>おもしろ</rt></ruby>かった？<br>B：うん、とても <ruby>面白<rt>おもしろ</rt></ruby>かったよ。",
+            "id": "A: Film kemarin menarik? B: Ya, sangat menarik."
           }
         ],
         "teachingSections": [

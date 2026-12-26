@@ -306,6 +306,10 @@
           {
             "kanji": "<ruby>今日<rt>きょう</rt></ruby>は <ruby>午後<rt>ごご</rt></ruby>に <ruby>面接<rt>めんせつ</rt></ruby>の <ruby>予定<rt>よてい</rt></ruby>です。",
             "id": "Hari ini jadwal saya wawancara pada sore hari."
+          },
+          {
+            "kanji": "<ruby>来週<rt>らいしゅう</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>と <ruby>会<rt>あ</rt></ruby>う <ruby>予定<rt>よてい</rt></ruby>です。",
+            "id": "Minggu depan saya dijadwalkan bertemu teman."
           }
         ],
         "teachingSections": [
@@ -714,6 +718,14 @@
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みではなかったかもしれません。",
             "id": "Kemarin mungkin bukan hari libur. (kata benda lampau negatif)"
+          },
+          {
+            "kanji": "この <ruby>公園<rt>こうえん</rt></ruby>は <ruby>広<rt>ひろ</rt></ruby>いから、<ruby>子供<rt>こども</rt></ruby>が <ruby>遊<rt>あそ</rt></ruby>ぶのに <ruby>便利<rt>べんり</rt></ruby>かもしれません。",
+            "id": "Karena taman ini luas, mungkin praktis untuk anak-anak bermain."
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かで、<ruby>勉強<rt>べんきょう</rt></ruby>が <ruby>楽<rt>たの</rt></ruby>しいかもしれません。",
+            "id": "Kamar ini tenang, mungkin belajar menjadi menyenangkan."
           }
         ],
         "teachingSections": [
@@ -1226,6 +1238,18 @@
           {
             "kanji": "<ruby>鈴木<rt>すずき</rt></ruby>さんは <ruby>来月<rt>らいげつ</rt></ruby> <ruby>結婚<rt>けっこん</rt></ruby>すると <ruby>言<rt>い</rt></ruby>っていました。",
             "id": "Suzuki mengatakan bahwa bulan depan dia akan menikah."
+          },
+          {
+            "kanji": "<ruby>部長<rt>ぶちょう</rt></ruby>は <ruby>明日<rt>あした</rt></ruby>の <ruby>会議<rt>かいぎ</rt></ruby>は <ruby>大切<rt>たいせつ</rt></ruby>だと <ruby>言<rt>い</rt></ruby>っていました。",
+            "id": "Kepala bagian mengatakan bahwa rapat besok penting."
+          },
+          {
+            "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>父<rt>ちち</rt></ruby>は <ruby>元気<rt>げんき</rt></ruby>だと <ruby>言<rt>い</rt></ruby>っていました。",
+            "id": "Ibu mengatakan bahwa ayah sehat."
+          },
+          {
+            "kanji": "<ruby>同僚<rt>どうりょう</rt></ruby>は <ruby>新<rt>あたら</rt></ruby>しい <ruby>仕事<rt>しごと</rt></ruby>は <ruby>大変<rt>たいへん</rt></ruby>だと <ruby>言<rt>い</rt></ruby>っていました。",
+            "id": "Rekan kerja mengatakan bahwa pekerjaan baru itu berat."
           }
         ],
         "teachingSections": [
@@ -1953,6 +1977,14 @@
           {
             "kanji": "A: <ruby>北海道<rt>ほっかいどう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きたいです。 B: <ruby>北海道<rt>ほっかいどう</rt></ruby>なら、<ruby>冬<rt>ふゆ</rt></ruby>が いいですよ。",
             "id": "A: Saya ingin pergi ke Hokkaido. B: Kalau Hokkaido, musim dingin bagus, lho."
+          },
+          {
+            "kanji": "<ruby>静<rt>しず</rt></ruby>かなら、<ruby>図書館<rt>としょかん</rt></ruby>で <ruby>勉強<rt>べんきょう</rt></ruby>します。",
+            "id": "Kalau tenang, saya belajar di perpustakaan."
+          },
+          {
+            "kanji": "<ruby>上手<rt>じょうず</rt></ruby>なら、みんなに <ruby>教<rt>おし</rt></ruby>えてください。",
+            "id": "Kalau pandai, tolong ajari semua orang."
           }
         ],
         "teachingSections": [
@@ -2085,6 +2117,14 @@
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>便利<rt>べんり</rt></ruby>であれば あるほど、<ruby>人気<rt>にんき</rt></ruby>が <ruby>高<rt>たか</rt></ruby>く なります。",
             "id": "Semakin praktis kota ini, semakin tinggi popularitasnya."
+          },
+          {
+            "kanji": "<ruby>静<rt>しず</rt></ruby>かなら <ruby>静<rt>しず</rt></ruby>かなほど、よく <ruby>眠<rt>ねむ</rt></ruby>れます。",
+            "id": "Semakin tenang, semakin nyenyak saya tidur."
+          },
+          {
+            "kanji": "<ruby>便利<rt>べんり</rt></ruby>なら <ruby>便利<rt>べんり</rt></ruby>なほど、<ruby>人<rt>ひと</rt></ruby>が <ruby>集<rt>あつ</rt></ruby>まります。",
+            "id": "Semakin praktis, semakin banyak orang berkumpul."
           }
         ],
         "teachingSections": [
@@ -2998,6 +3038,10 @@
           {
             "kanji": "<ruby>新<rt>あたら</rt></ruby>しい <ruby>言葉<rt>ことば</rt></ruby>を <ruby>覚<rt>おぼ</rt></ruby>えるのは <ruby>楽<rt>たの</rt></ruby>しいです。",
             "id": "Mempelajari kata baru itu menyenangkan."
+          },
+          {
+            "kanji": "この アプリを <ruby>使<rt>つか</rt></ruby>うのは <ruby>便利<rt>べんり</rt></ruby>です。",
+            "id": "Menggunakan aplikasi ini praktis."
           }
         ],
         "teachingSections": [
@@ -3201,6 +3245,18 @@
           {
             "kanji": "あの <ruby>店<rt>みせ</rt></ruby>の ケーキが おいしいのを <ruby>知<rt>し</rt></ruby>っていますか。",
             "id": "Apakah kamu tahu bahwa kue di toko itu enak?"
+          },
+          {
+            "kanji": "この <ruby>公園<rt>こうえん</rt></ruby>は <ruby>広<rt>ひろ</rt></ruby>くて きれいなのを <ruby>知<rt>し</rt></ruby>っていますか。",
+            "id": "Apakah kamu tahu bahwa taman ini luas dan indah?"
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>安<rt>やす</rt></ruby>くて、<ruby>店員<rt>てんいん</rt></ruby>が <ruby>丁寧<rt>ていねい</rt></ruby>なのを <ruby>知<rt>し</rt></ruby>っていますか。",
+            "id": "Apakah kamu tahu bahwa toko ini murah dan pegawainya ramah?"
+          },
+          {
+            "kanji": "あの <ruby>人<rt>ひと</rt></ruby>が <ruby>有名<rt>ゆうめい</rt></ruby>で、<ruby>話<rt>はなし</rt></ruby>が <ruby>面白<rt>おもしろ</rt></ruby>いのを <ruby>知<rt>し</rt></ruby>っていますか。",
+            "id": "Apakah kamu tahu bahwa orang itu terkenal dan ceritanya menarik?"
           }
         ],
         "teachingSections": [
@@ -3487,6 +3543,14 @@
           {
             "kanji": "<ruby>事故<rt>じこ</rt></ruby>で <ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅<rt>おく</rt></ruby>れています。",
             "id": "Kereta mengalami keterlambatan akibat kecelakaan. (kata benda)"
+          },
+          {
+            "kanji": "<ruby>部屋<rt>へや</rt></ruby>が <ruby>暗<rt>くら</rt></ruby>くて、<ruby>勉強<rt>べんきょう</rt></ruby>に <ruby>不便<rt>ふべん</rt></ruby>です。",
+            "id": "Karena kamar gelap, tidak praktis untuk belajar."
+          },
+          {
+            "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>が <ruby>難<rt>むずか</rt></ruby>しくて、<ruby>勉強<rt>べんきょう</rt></ruby>が <ruby>大変<rt>たいへん</rt></ruby>です。",
+            "id": "Karena bahasa Jepang sulit, belajarnya berat."
           }
         ],
         "teachingSections": [
@@ -3557,6 +3621,18 @@
           {
             "kanji": "<ruby>部屋<rt>へや</rt></ruby>が <ruby>便利<rt>べんり</rt></ruby>ではないので、<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>したいです。",
             "id": "Karena kamar ini tidak praktis, saya ingin pindah. ([KS-na] negatif)"
+          },
+          {
+            "kanji": "<ruby>明日<rt>あした</rt></ruby>は <ruby>大変<rt>たいへん</rt></ruby>で <ruby>難<rt>むずか</rt></ruby>しい <ruby>試験<rt>しけん</rt></ruby>が あるので、<ruby>今晩<rt>こんばん</rt></ruby>は <ruby>早<rt>はや</rt></ruby>く <ruby>寝<rt>ね</rt></ruby>ます。",
+            "id": "Karena besok ada ujian yang berat dan sulit, malam ini saya tidur lebih awal."
+          },
+          {
+            "kanji": "この <ruby>坂<rt>さか</rt></ruby>は <ruby>危険<rt>きけん</rt></ruby>なので、<ruby>自転車<rt>じてんしゃ</rt></ruby>では <ruby>通<rt>とお</rt></ruby>れません。",
+            "id": "Karena tanjakan ini berbahaya, sepeda tidak bisa lewat."
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>安<rt>やす</rt></ruby>いので、いつも <ruby>人<rt>ひと</rt></ruby>が <ruby>多<rt>おお</rt></ruby>いです。",
+            "id": "Karena toko ini murah, selalu banyak orang."
           }
         ],
         "teachingSections": [
@@ -3624,6 +3700,22 @@
           {
             "kanji": "<ruby>日曜日<rt>にちようび</rt></ruby>なのに、<ruby>銀行<rt>ぎんこう</rt></ruby>が <ruby>開<rt>あ</rt></ruby>いています。",
             "id": "Padahal hari Minggu, bank buka."
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>広<rt>ひろ</rt></ruby>いのに、<ruby>家賃<rt>やちん</rt></ruby>が <ruby>安<rt>やす</rt></ruby>いです。",
+            "id": "Padahal kamar ini luas, sewanya murah."
+          },
+          {
+            "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>真面目<rt>まじめ</rt></ruby>なのに、<ruby>運動<rt>うんどう</rt></ruby>は <ruby>苦手<rt>にがて</rt></ruby>です。",
+            "id": "Padahal Tanaka rajin, dia tidak pandai berolahraga."
+          },
+          {
+            "kanji": "この <ruby>部屋<rt>へや</rt></ruby>は <ruby>静<rt>しず</rt></ruby>かなのに、<ruby>家賃<rt>やちん</rt></ruby>が <ruby>高<rt>たか</rt></ruby>いです。",
+            "id": "Padahal kamar ini tenang, sewanya mahal."
+          },
+          {
+            "kanji": "この <ruby>店<rt>みせ</rt></ruby>は <ruby>有名<rt>ゆうめい</rt></ruby>なのに、<ruby>値段<rt>ねだん</rt></ruby>が <ruby>安<rt>やす</rt></ruby>いです。",
+            "id": "Padahal toko ini terkenal, harganya murah."
           }
         ],
         "teachingSections": [
@@ -3830,6 +3922,18 @@
           {
             "kanji": "どうして <ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅<rt>おく</rt></ruby>れているか、<ruby>駅員<rt>えきいん</rt></ruby>に <ruby>聞<rt>き</rt></ruby>きました。",
             "id": "Saya bertanya kepada petugas stasiun mengapa kereta terlambat."
+          },
+          {
+            "kanji": "この <ruby>仕事<rt>しごと</rt></ruby>が <ruby>大変<rt>たいへん</rt></ruby>で <ruby>難<rt>むずか</rt></ruby>しいか、<ruby>新<rt>あたら</rt></ruby>しい <ruby>人<rt>ひと</rt></ruby>に <ruby>聞<rt>き</rt></ruby>いてください。",
+            "id": "Tolong tanyakan kepada orang baru apakah pekerjaan ini berat dan sulit."
+          },
+          {
+            "kanji": "どの <ruby>部屋<rt>へや</rt></ruby>が <ruby>広<rt>ひろ</rt></ruby>くて <ruby>静<rt>しず</rt></ruby>か、<ruby>受付<rt>うけつけ</rt></ruby>で <ruby>聞<rt>き</rt></ruby>きました。",
+            "id": "Saya bertanya di resepsionis kamar mana yang luas dan tenang."
+          },
+          {
+            "kanji": "あの <ruby>人<rt>ひと</rt></ruby>が <ruby>親切<rt>しんせつ</rt></ruby>で <ruby>優<rt>やさ</rt></ruby>しいか、<ruby>同僚<rt>どうりょう</rt></ruby>に <ruby>聞<rt>き</rt></ruby>いてみます。",
+            "id": "Saya akan mencoba bertanya kepada rekan kerja apakah orang itu baik hati dan lembut."
           }
         ],
         "teachingSections": [
@@ -3901,6 +4005,18 @@
           {
             "kanji": "<ruby>昨日<rt>きのう</rt></ruby> <ruby>店<rt>みせ</rt></ruby>が <ruby>休<rt>やす</rt></ruby>みだったかどうか、<ruby>覚<rt>おぼ</rt></ruby>えていません。",
             "id": "Saya tidak ingat apakah toko itu libur kemarin atau tidak."
+          },
+          {
+            "kanji": "<ruby>北海道<rt>ほっかいどう</rt></ruby>は <ruby>冬<rt>ふゆ</rt></ruby>、とても <ruby>寒<rt>さむ</rt></ruby>いかどうか、<ruby>心配<rt>しんぱい</rt></ruby>です。",
+            "id": "Saya khawatir apakah di Hokkaido musim dinginnya sangat dingin atau tidak."
+          },
+          {
+            "kanji": "この <ruby>辺<rt>あた</rt></ruby>りが <ruby>安全<rt>あんぜん</rt></ruby>かどうか、<ruby>警察<rt>けいさつ</rt></ruby>に <ruby>聞<rt>き</rt></ruby>きました。",
+            "id": "Saya bertanya kepada polisi apakah daerah ini aman atau tidak."
+          },
+          {
+            "kanji": "この <ruby>辺<rt>あた</rt></ruby>りの <ruby>部屋<rt>へや</rt></ruby>が <ruby>静<rt>しず</rt></ruby>かどうか、<ruby>不動産屋<rt>ふどうさんや</rt></ruby>に <ruby>聞<rt>き</rt></ruby>きました。",
+            "id": "Saya bertanya kepada agen properti apakah kamar di daerah ini tenang atau tidak."
           }
         ],
         "teachingSections": [
