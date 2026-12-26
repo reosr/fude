@@ -459,6 +459,9 @@ export default function GachaCardFx({
     let dpr = 1;
     // Resolusi & FPS menyesuaikan spesifikasi perangkat (low / mid / high).
     const budget = getPerfBudget();
+    // HP low: shader berhenti setelah animasi pembuka/interaksi selesai supaya GPU tidak terus bekerja.
+    const ambientStatic = budget.mobile && budget.tier === "low";
+    let wake: () => void = () => {};
     const maxEdge = budget.gacha.maxEdge;
     const targetFps = budget.gacha.fps;
     gl.uniform1f(loc.lite, budget.gacha.lite ? 1 : 0);
@@ -532,6 +535,7 @@ export default function GachaCardFx({
     const remeasure = () => {
       measure();
       if (reduced) draw(0);
+      else if (ambientStatic) wake();
     };
     const ro = new ResizeObserver(remeasure);
     ro.observe(wrap);
@@ -555,6 +559,7 @@ export default function GachaCardFx({
       gl.uniform3f(loc.text, ...palette.text);
       gl.uniform3f(loc.bg, ...palette.bg);
       if (reduced) draw(0);
+      else if (ambientStatic) wake();
     });
     themeObserver.observe(document.documentElement, {
       attributes: true,
@@ -571,10 +576,11 @@ export default function GachaCardFx({
         mouse.x = mouse.tx;
         mouse.y = mouse.ty;
         draw(0);
-      }
+      } else wake();
     };
     const onLeave = () => {
       mouse.target = 0;
+      wake();
     };
     const onDown = (e: PointerEvent) => {
       const rect = wrap.getBoundingClientRect();
@@ -592,13 +598,14 @@ export default function GachaCardFx({
           draw(0);
         }
       }
+      wake();
     };
     const onUp = () => {
       press.target = 0;
       if (reduced) {
         press.value = 0;
         draw(0);
-      }
+      } else wake();
     };
     // Hover/fokus pada medali menyalakan bintang, rune, dan cincin dari tengah.
     const onAnchorEnter = (e: PointerEvent | FocusEvent) => {
@@ -609,7 +616,7 @@ export default function GachaCardFx({
         hover.value = 1;
         hover.ignite = 1;
         draw(0);
-      }
+      } else wake();
     };
     const onAnchorLeave = () => {
       hover.target = 0;
@@ -617,7 +624,7 @@ export default function GachaCardFx({
         hover.value = 0;
         hover.ignite = 0;
         draw(0);
-      }
+      } else wake();
     };
     anchorNode?.addEventListener("pointerenter", onAnchorEnter);
     anchorNode?.addEventListener("pointerleave", onAnchorLeave);
@@ -639,7 +646,6 @@ export default function GachaCardFx({
     const tick = (now: number) => {
       raf = 0;
       if (stopped || !visible || document.hidden) return;
-      raf = requestAnimationFrame(tick);
       const dt = Math.min(0.05, Math.max(0, (now - last) / 1000));
       last = now;
       time += dt;
@@ -656,15 +662,30 @@ export default function GachaCardFx({
         ripple += dt;
         if (ripple > 1.4) ripple = -1;
       }
-      if (now - lastDraw < frameMs - 1) return;
-      lastDraw = now;
-      draw(time);
+      // Di HP low, berhenti merender saat semua gerakan sudah tenang (bangun lagi lewat wake()).
+      const settled =
+        ambientStatic &&
+        intro.value >= 1 &&
+        Math.abs(mouse.x - mouse.tx) < 0.25 &&
+        Math.abs(mouse.y - mouse.ty) < 0.25 &&
+        Math.abs(mouse.energy - mouse.target) < 0.02 &&
+        Math.abs(hover.value - hover.target) < 0.01 &&
+        Math.abs(press.value - press.target) < 0.01 &&
+        hover.ignite <= 0 &&
+        ripple < 0;
+      const due = now - lastDraw >= frameMs - 1;
+      if (due || settled) {
+        lastDraw = now;
+        draw(time);
+      }
+      if (!settled) raf = requestAnimationFrame(tick);
     };
     const kick = () => {
       if (reduced || stopped || raf || !visible || document.hidden) return;
       last = performance.now();
       raf = requestAnimationFrame(tick);
     };
+    wake = kick;
     const io = new IntersectionObserver(
       (entries) => {
         visible = entries.some((entry) => entry.isIntersecting);

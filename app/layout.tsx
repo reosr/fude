@@ -25,6 +25,11 @@ import DeviceTierMarker from "@/components/DeviceTierMarker";
 // Font untuk tulisan Jepang (kanji/kana)
 
 
+// Pasang tier "low" lebih awal (sebelum paint) supaya efek berat tidak sempat jalan
+// selagi JS utama masih diunduh. Penilaian lengkap tetap dilakukan DeviceTierMarker.
+const FUDE_DEVICE_BOOTSTRAP_SCRIPT =
+  "(function(){try{var u=navigator.userAgent||'';if(!/Mobi|Android|iPhone|iPad|iPod|Windows Phone/i.test(u))return;var m=navigator.deviceMemory||0,c=navigator.hardwareConcurrency||0;if((m>0&&m<=4)||(c>0&&c<=2)){var d=document.documentElement;d.setAttribute('data-fude-tier','low');d.setAttribute('data-fude-mobile','true')}}catch(e){}})()";
+
 // Font untuk teks biasa
 const inter = Inter({
   subsets: ["latin"],
@@ -70,6 +75,7 @@ export default function RootLayout({
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&family=Yuji+Syuku&display=swap"
         />
+        <InlineScript html={FUDE_DEVICE_BOOTSTRAP_SCRIPT} />
         <InlineScript html={FUDE_THEME_INIT_SCRIPT} />
       </head>
       <body
