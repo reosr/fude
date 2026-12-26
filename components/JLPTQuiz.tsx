@@ -72,7 +72,7 @@ const JLPT_SET_CONTENT_VERSIONS: Record<string, number> = {
   "n4-set-5": 4,
   "n3-set-3": 4,
   "n3-set-4": 4,
-  "n3-set-5": 3,
+  "n3-set-5": 4,
   "n4-set-3": 3,
   "n5-set-4": 3,
   "n5-set-1": 1,
