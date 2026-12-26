@@ -32749,189 +32749,133 @@
         "sections": {
           "vocab": [
             {
-              "question": "「現象」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "question": "「都合」",
               "options": [
-                "げんしょ",
-                "げんしょう",
-                "げんそう",
-                "けんしょう"
+                "つご",
+                "つこう",
+                "つごう",
+                "づごう"
               ],
-              "answer": 1,
-              "explanation": "<ruby>現象<rt>げんしょう</rt></ruby> dibaca げんしょう, artinya fenomena.",
+              "answer": 2,
+              "explanation": "都合（つごう）: keadaan, kenyamanan waktu.",
               "itemType": "kanji-reading",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "「　」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「資源」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "question": "「事情」",
               "options": [
-                "しげん",
-                "しげんい",
-                "じげん",
-                "しけん"
+                "じじょう",
+                "じじょ",
+                "じじょうう",
+                "しじょう"
               ],
               "answer": 0,
-              "explanation": "<ruby>資源<rt>しげん</rt></ruby> dibaca しげん, artinya sumber daya.",
+              "explanation": "事情（じじょう）: keadaan, alasan.",
               "itemType": "kanji-reading",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "「　」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「消費」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "question": "「努力」",
               "options": [
-                "しょひ",
-                "しょうひい",
-                "しょうひ",
-                "しょうび"
-              ],
-              "answer": 2,
-              "explanation": "<ruby>消費<rt>しょうひ</rt></ruby> dibaca しょうひ, artinya konsumsi.",
-              "itemType": "kanji-reading",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「生産」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-              "options": [
-                "せんさん",
-                "せいさん",
-                "せいざん",
-                "せいさんい"
+                "どりき",
+                "どりょく",
+                "どりょくう",
+                "とりょく"
               ],
               "answer": 1,
-              "explanation": "<ruby>生産<rt>せいさん</rt></ruby> dibaca せいさん, artinya produksi.",
+              "explanation": "努力（どりょく）: usaha, upaya.",
               "itemType": "kanji-reading",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "「　」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「輸出」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "question": "「興味」",
               "options": [
-                "ゆしゅち",
-                "ゆっしゅつ",
-                "ゆしゅつ",
-                "よしゅつ"
-              ],
-              "answer": 2,
-              "explanation": "<ruby>輸出<rt>ゆしゅつ</rt></ruby> dibaca ゆしゅつ, artinya ekspor.",
-              "itemType": "kanji-reading",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「輸入」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-              "options": [
-                "ゆにゅ",
-                "よにゅう",
-                "ゆにゅう",
-                "ゆにょう"
-              ],
-              "answer": 2,
-              "explanation": "<ruby>輸入<rt>ゆにゅう</rt></ruby> dibaca ゆにゅう, artinya impor.",
-              "itemType": "kanji-reading",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「企業」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-              "options": [
-                "きぎょ",
-                "きぎょう",
-                "ぎぎょう",
-                "ききょう"
-              ],
-              "answer": 1,
-              "explanation": "<ruby>企業<rt>きぎょう</rt></ruby> dibaca きぎょう, artinya perusahaan; korporasi.",
-              "itemType": "kanji-reading",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「産業」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-              "options": [
-                "さんぎょ",
-                "さんきょう",
-                "ざんぎょう",
-                "さんぎょう"
+                "きょうみい",
+                "きょうい",
+                "きょみ",
+                "きょうみ"
               ],
               "answer": 3,
-              "explanation": "<ruby>産業<rt>さんぎょう</rt></ruby> dibaca さんぎょう, artinya industri.",
+              "explanation": "興味（きょうみ）: minat, ketertarikan.",
               "itemType": "kanji-reading",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "「　」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「投資」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "question": "「習慣」",
               "options": [
-                "どうし",
-                "とうしん",
-                "とうし",
-                "とし"
-              ],
-              "answer": 2,
-              "explanation": "<ruby>投資<rt>とうし</rt></ruby> dibaca とうし, artinya investasi.",
-              "itemType": "kanji-reading",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「経済」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>はどれですか。",
-              "options": [
-                "けいざい",
-                "げいざい",
-                "けいざ",
-                "けいさい"
-              ],
-              "answer": 0,
-              "explanation": "<ruby>経済<rt>けいざい</rt></ruby> dibaca けいざい, artinya ekonomi.",
-              "itemType": "kanji-reading",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "「＿＿＿」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「がいこう」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
-              "options": [
-                "外行",
-                "外交",
-                "外考",
-                "外効"
+                "しゅかん",
+                "しゅうかん",
+                "しゅうかんい",
+                "しゅうがん"
               ],
               "answer": 1,
-              "explanation": "がいこう ditulis <ruby>外交<rt>がいこう</rt></ruby>, artinya diplomasi; hubungan luar negeri.",
-              "itemType": "orthography",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
-              "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "explanation": "習慣（しゅうかん）: kebiasaan.",
+              "itemType": "kanji-reading",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "「　」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「ないよう」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "question": "「知識」",
+              "options": [
+                "ちしきい",
+                "ちじき",
+                "ちしき",
+                "ちしきょう"
+              ],
+              "answer": 2,
+              "explanation": "知識（ちしき）: pengetahuan.",
+              "itemType": "kanji-reading",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "「　」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "「規則」",
+              "options": [
+                "きそく",
+                "きぞく",
+                "きそっく",
+                "ぎそく"
+              ],
+              "answer": 0,
+              "explanation": "規則（きそく）: peraturan.",
+              "itemType": "kanji-reading",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "「　」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "「遠慮」",
+              "options": [
+                "えんりゅう",
+                "えんりょう",
+                "えんりょく",
+                "えんりょ"
+              ],
+              "answer": 3,
+              "explanation": "遠慮（えんりょ）: sungkan, menahan diri.",
+              "itemType": "kanji-reading",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "「　」の<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>として、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "「ないよう」",
               "options": [
                 "内用",
                 "内陽",
-                "内要",
-                "内容"
-              ],
-              "answer": 3,
-              "explanation": "ないよう ditulis <ruby>内容<rt>ないよう</rt></ruby>, artinya isi.",
-              "itemType": "orthography",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
-              "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「ぶんや」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
-              "options": [
-                "分治",
-                "分也",
-                "分野",
-                "文野"
+                "内容",
+                "内要"
               ],
               "answer": 2,
-              "explanation": "ぶんや ditulis <ruby>分野<rt>ぶんや</rt></ruby>, artinya bidang; lapangan.",
+              "explanation": "内容（ないよう）: isi.",
               "itemType": "orthography",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
-              "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "「　」を<ruby>漢字<rt>かんじ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「たいしょう」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "question": "「たいしょう」",
               "options": [
                 "対象",
                 "対証",
@@ -32939,41 +32883,13 @@
                 "対照"
               ],
               "answer": 0,
-              "explanation": "たいしょう ditulis <ruby>対象<rt>たいしょう</rt></ruby>, artinya sasaran; objek.",
+              "explanation": "対象（たいしょう）: sasaran, objek.",
               "itemType": "orthography",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
-              "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "「　」を<ruby>漢字<rt>かんじ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「しゅさい」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
-              "options": [
-                "主催",
-                "主菜",
-                "主材",
-                "主裁"
-              ],
-              "answer": 0,
-              "explanation": "しゅさい ditulis <ruby>主催<rt>しゅさい</rt></ruby>, artinya penyelenggara.",
-              "itemType": "orthography",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
-              "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「おうぼ」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
-              "options": [
-                "応募",
-                "応模",
-                "応墓",
-                "応暮"
-              ],
-              "answer": 0,
-              "explanation": "おうぼ ditulis <ruby>応募<rt>おうぼ</rt></ruby>, artinya pendaftaran; melamar.",
-              "itemType": "orthography",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
-              "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「しめきり」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "question": "「しめきり」",
               "options": [
                 "締記",
                 "締閉",
@@ -32981,365 +32897,379 @@
                 "締切"
               ],
               "answer": 3,
-              "explanation": "しめきり ditulis <ruby>締切<rt>しめきり</rt></ruby>, artinya batas waktu.",
+              "explanation": "締切（しめきり）: batas waktu.",
               "itemType": "orthography",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
-              "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "「　」を<ruby>漢字<rt>かんじ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「ていしゅつ」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "question": "「ていしゅつ」",
               "options": [
-                "提出",
                 "提山",
+                "提出",
                 "題出",
                 "提士"
               ],
-              "answer": 0,
-              "explanation": "ていしゅつ ditulis <ruby>提出<rt>ていしゅつ</rt></ruby>, artinya penyerahan; pengumpulan.",
-              "itemType": "orthography",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
-              "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「けんとう」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
-              "options": [
-                "検対",
-                "検討",
-                "験討",
-                "検付"
-              ],
               "answer": 1,
-              "explanation": "けんとう ditulis <ruby>検討<rt>けんとう</rt></ruby>, artinya pemeriksaan; pertimbangan.",
+              "explanation": "提出（ていしゅつ）: penyerahan, pengumpulan.",
               "itemType": "orthography",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
-              "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "「　」を<ruby>漢字<rt>かんじ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「はっぴょう」の<ruby>正<rt>ただ</rt></ruby>しい<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>はどれですか。",
+              "question": "「はっぴょう」",
               "options": [
-                "発面",
                 "発表",
+                "発面",
                 "発俵",
                 "発麦"
               ],
-              "answer": 1,
-              "explanation": "はっぴょう ditulis <ruby>発表<rt>はっぴょう</rt></ruby>, artinya pengumuman; presentasi.",
+              "answer": 0,
+              "explanation": "発表（はっぴょう）: pengumuman, presentasi.",
               "itemType": "orthography",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
-              "instruction": "「＿＿＿」を<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "「　」を<ruby>漢字<rt>かんじ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "手を 洗う ことで、 病気を （　） ことが できます。",
+              "question": "「けんきゅう」",
               "options": [
-                "逃げる",
-                "投げる",
-                "隠す",
-                "防ぐ"
-              ],
-              "answer": 3,
-              "explanation": "防ぐ (ふせぐ) berarti mencegah. 病気を 防ぐ = mencegah penyakit.",
-              "itemType": "contextually-defined-expressions",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "雨に ぬれない ように、 水たまりを （　） 歩きました。",
-              "options": [
-                "逃げて",
-                "隠して",
-                "防いで",
-                "避けて"
-              ],
-              "answer": 3,
-              "explanation": "避ける (さける) berarti menghindari. 水たまりを 避けて 歩く = berjalan menghindari genangan air.",
-              "itemType": "contextually-defined-expressions",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "大きな 犬を 見て、 小さな 子供が （　） しまいました。",
-              "options": [
-                "曲げて",
-                "隠して",
-                "逃げて",
-                "焼いて"
+                "研求",
+                "研久",
+                "研究",
+                "研級"
               ],
               "answer": 2,
-              "explanation": "逃げる (にげる) berarti kabur/lari. Anak kecil lari karena melihat anjing besar.",
-              "itemType": "contextually-defined-expressions",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "explanation": "研究（けんきゅう）: penelitian, riset.",
+              "itemType": "orthography",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "「　」を<ruby>漢字<rt>かんじ</rt></ruby>で<ruby>書<rt>か</rt></ruby>くとき、いちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "宝ものは たんすの 中に （　） あります。",
+              "question": "<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>うことで、<ruby>病気<rt>びょうき</rt></ruby>を（　）ことができます。",
               "options": [
-                "煮て",
-                "隠して",
-                "割って",
-                "投げて"
-              ],
-              "answer": 1,
-              "explanation": "隠す (かくす) berarti menyembunyikan. たんすの中に 隠して あります.",
-              "itemType": "contextually-defined-expressions",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "彼は ボールを 遠くまで （　）。",
-              "options": [
-                "投げました",
-                "隠しました",
-                "破りました",
-                "避けました"
-              ],
-              "answer": 0,
-              "explanation": "投げる (なげる) berarti melempar. ボールを 遠くまで 投げました.",
-              "itemType": "contextually-defined-expressions",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "つかれたので、 少し からだを （　） ください。",
-              "options": [
-                "焼いて",
-                "曲げて",
-                "逃げて",
-                "防いで"
-              ],
-              "answer": 1,
-              "explanation": "曲げる (まげる) berarti membengkokkan/menekuk. からだを 曲げる = menekuk badan.",
-              "itemType": "contextually-defined-expressions",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "コップを 落として （　） しまいました。",
-              "options": [
-                "隠して",
-                "投げて",
-                "煮て",
-                "割って"
+                "<ruby>逃<rt>に</rt></ruby>げる",
+                "<ruby>投<rt>な</rt></ruby>げる",
+                "<ruby>隠<rt>かく</rt></ruby>す",
+                "<ruby>防<rt>ふせ</rt></ruby>ぐ"
               ],
               "answer": 3,
-              "explanation": "割る (わる) berarti memecahkan. コップを 落として 割って しまいました.",
+              "explanation": "防ぐ（ふせぐ）berarti mencegah. 病気を防ぐ = mencegah penyakit.",
               "itemType": "contextually-defined-expressions",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "彼は 三年間の 約束を （　） しまいました。",
+              "question": "<ruby>雨<rt>あめ</rt></ruby>にぬれないように、<ruby>水<rt>みず</rt></ruby>たまりを（　）<ruby>歩<rt>ある</rt></ruby>きました。",
               "options": [
-                "破って",
-                "防いで",
-                "曲げて",
-                "避けて"
+                "<ruby>逃<rt>に</rt></ruby>げて",
+                "<ruby>隠<rt>かく</rt></ruby>して",
+                "<ruby>防<rt>ふせ</rt></ruby>いで",
+                "<ruby>避<rt>さ</rt></ruby>けて"
               ],
-              "answer": 0,
-              "explanation": "破る (やぶる) berarti melanggar (janji) atau merobek. 約束を 破る = melanggar janji.",
+              "answer": 3,
+              "explanation": "避ける（さける）berarti menghindari. 水たまりを避けて歩く = berjalan menghindari genangan air.",
               "itemType": "contextually-defined-expressions",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "母が 台所で 魚を （　） います。",
+              "question": "<ruby>大<rt>おお</rt></ruby>きな<ruby>犬<rt>いぬ</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>小<rt>ちい</rt></ruby>さな<ruby>子供<rt>こども</rt></ruby>が（　）しまいました。",
               "options": [
-                "焼いて",
-                "割って",
-                "隠して",
-                "逃げて"
-              ],
-              "answer": 0,
-              "explanation": "焼く (やく) berarti membakar/memanggang. 魚を 焼く = memanggang ikan.",
-              "itemType": "contextually-defined-expressions",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "スープを 弱火で ゆっくり （　） ください。",
-              "options": [
-                "避けて",
-                "煮て",
-                "投げて",
-                "破って"
-              ],
-              "answer": 1,
-              "explanation": "煮る (にる) berarti merebus/memasak dengan api kecil. スープを 煮る.",
-              "itemType": "contextually-defined-expressions",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>3",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「この 店は 思ったほど 高くなかった。」と<ruby>同<rt>おな</rt></ruby>じ<ruby>意<rt>い</rt></ruby><ruby>味<rt>み</rt></ruby>のものはどれですか。",
-              "options": [
-                "この 店は 思ったより 高かった。",
-                "この 店は 思ったほど 安くなかった。",
-                "この 店は 思って いたより 安かった。",
-                "この 店は 思って いたより 高かった。"
+                "<ruby>曲<rt>ま</rt></ruby>げて",
+                "<ruby>隠<rt>かく</rt></ruby>して",
+                "<ruby>逃<rt>に</rt></ruby>げて",
+                "<ruby>焼<rt>や</rt></ruby>いて"
               ],
               "answer": 2,
-              "explanation": "思ったほど ～ない berarti tidak se-... seperti yang dipikirkan. Karena tidak mahal, berarti lebih murah dari perkiraan.",
+              "explanation": "逃げる（にげる）berarti kabur atau lari. Anak kecil lari karena melihat anjing besar.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "<ruby>宝<rt>たから</rt></ruby>ものはたんすの<ruby>中<rt>なか</rt></ruby>に（　）あります。",
+              "options": [
+                "<ruby>煮<rt>に</rt></ruby>て",
+                "<ruby>隠<rt>かく</rt></ruby>して",
+                "<ruby>割<rt>わ</rt></ruby>って",
+                "<ruby>投<rt>な</rt></ruby>げて"
+              ],
+              "answer": 1,
+              "explanation": "隠す（かくす）berarti menyembunyikan. たんすの中に隠してあります = disimpan tersembunyi di dalam lemari.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "<ruby>彼<rt>かれ</rt></ruby>はボールを<ruby>遠<rt>とお</rt></ruby>くまで（　）。",
+              "options": [
+                "<ruby>投<rt>な</rt></ruby>げました",
+                "<ruby>隠<rt>かく</rt></ruby>しました",
+                "<ruby>破<rt>やぶ</rt></ruby>りました",
+                "<ruby>避<rt>さ</rt></ruby>けました"
+              ],
+              "answer": 0,
+              "explanation": "投げる（なげる）berarti melempar. ボールを遠くまで投げました = melempar bola jauh-jauh.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "つかれたので、<ruby>少<rt>すこ</rt></ruby>しからだを（　）ください。",
+              "options": [
+                "<ruby>焼<rt>や</rt></ruby>いて",
+                "<ruby>曲<rt>ま</rt></ruby>げて",
+                "<ruby>逃<rt>に</rt></ruby>げて",
+                "<ruby>防<rt>ふせ</rt></ruby>いで"
+              ],
+              "answer": 1,
+              "explanation": "曲げる（まげる）berarti membengkokkan atau menekuk. からだを曲げる = menekuk badan.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "コップを<ruby>落<rt>お</rt></ruby>として（　）しまいました。",
+              "options": [
+                "<ruby>割<rt>わ</rt></ruby>って",
+                "<ruby>隠<rt>かく</rt></ruby>して",
+                "<ruby>投<rt>な</rt></ruby>げて",
+                "<ruby>煮<rt>に</rt></ruby>て"
+              ],
+              "answer": 0,
+              "explanation": "割る（わる）berarti memecahkan. コップを落として割ってしまいました = menjatuhkan gelas hingga pecah.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>三年間<rt>さんねんかん</rt></ruby>の<ruby>約束<rt>やくそく</rt></ruby>を（　）しまいました。",
+              "options": [
+                "<ruby>破<rt>やぶ</rt></ruby>って",
+                "<ruby>防<rt>ふせ</rt></ruby>いで",
+                "<ruby>曲<rt>ま</rt></ruby>げて",
+                "<ruby>避<rt>さ</rt></ruby>けて"
+              ],
+              "answer": 0,
+              "explanation": "破る（やぶる）berarti melanggar janji atau merobek. 約束を破る = melanggar janji.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "<ruby>母<rt>はは</rt></ruby>が<ruby>台所<rt>だいどころ</rt></ruby>で<ruby>魚<rt>さかな</rt></ruby>を（　）います。",
+              "options": [
+                "<ruby>焼<rt>や</rt></ruby>いて",
+                "<ruby>割<rt>わ</rt></ruby>って",
+                "<ruby>隠<rt>かく</rt></ruby>して",
+                "<ruby>逃<rt>に</rt></ruby>げて"
+              ],
+              "answer": 0,
+              "explanation": "焼く（やく）berarti membakar atau memanggang. 魚を焼く = memanggang ikan.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "スープを<ruby>弱火<rt>よわび</rt></ruby>でゆっくり（　）ください。",
+              "options": [
+                "<ruby>避<rt>さ</rt></ruby>けて",
+                "<ruby>煮<rt>に</rt></ruby>て",
+                "<ruby>投<rt>な</rt></ruby>げて",
+                "<ruby>破<rt>やぶ</rt></ruby>って"
+              ],
+              "answer": 1,
+              "explanation": "煮る（にる）berarti merebus atau memasak dengan api kecil. スープを煮る = merebus sup.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "<ruby>夜中<rt>よなか</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>音<rt>おと</rt></ruby>がして、（　）しまいました。",
+              "options": [
+                "<ruby>喜<rt>よろこ</rt></ruby>んで",
+                "<ruby>驚<rt>おどろ</rt></ruby>いて",
+                "<ruby>曲<rt>ま</rt></ruby>げて",
+                "<ruby>煮<rt>に</rt></ruby>て"
+              ],
+              "answer": 1,
+              "explanation": "驚く（おどろく）berarti terkejut. 大きな音がして驚く = terkejut karena ada suara keras.",
+              "itemType": "contextually-defined-expressions",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "「この<ruby>店<rt>みせ</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったほど<ruby>高<rt>たか</rt></ruby>くなかった。」と<ruby>同<rt>おな</rt></ruby>じ<ruby>意味<rt>いみ</rt></ruby>のものはどれですか。",
+              "options": [
+                "この<ruby>店<rt>みせ</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったより<ruby>高<rt>たか</rt></ruby>かった",
+                "この<ruby>店<rt>みせ</rt></ruby>は<ruby>思<rt>おも</rt></ruby>っていたより<ruby>安<rt>やす</rt></ruby>かった",
+                "この<ruby>店<rt>みせ</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったほど<ruby>安<rt>やす</rt></ruby>くなかった",
+                "この<ruby>店<rt>みせ</rt></ruby>は<ruby>思<rt>おも</rt></ruby>っていたより<ruby>高<rt>たか</rt></ruby>かった"
+              ],
+              "answer": 1,
+              "explanation": "思ったほど～ない berarti tidak se-... seperti yang diperkirakan. Karena tidak mahal, berarti lebih murah dari perkiraan.",
               "itemType": "paraphrases",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
-              "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>4",
+              "instruction": "「　」に<ruby>意味<rt>いみ</rt></ruby>がいちばん<ruby>近<rt>ちか</rt></ruby>いものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「雨が 降りそうだから、 かさを 持って いった。」と<ruby>同<rt>おな</rt></ruby>じ<ruby>意<rt>い</rt></ruby><ruby>味<rt>み</rt></ruby>のものはどれですか。",
+              "question": "「<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りそうだから、かさを<ruby>持<rt>も</rt></ruby>っていった。」と<ruby>同<rt>おな</rt></ruby>じ<ruby>意味<rt>いみ</rt></ruby>のものはどれですか。",
               "options": [
-                "雨が 降っても、 かさを 持って いかなかった。",
-                "雨が 降らなさそうなので、 かさを 持って いった。",
-                "雨が 降りそうなので、 かさを 持って いった。",
-                "雨が 降りそうだが、 かさを 持って いった。"
+                "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っても、かさを<ruby>持<rt>も</rt></ruby>っていかなかった",
+                "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りそうだが、かさを<ruby>持<rt>も</rt></ruby>っていった",
+                "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らなさそうなので、かさを<ruby>持<rt>も</rt></ruby>っていった",
+                "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りそうなので、かさを<ruby>持<rt>も</rt></ruby>っていった"
               ],
-              "answer": 2,
+              "answer": 3,
               "explanation": "だから dan なので sama-sama menyatakan sebab. Karena sepertinya akan hujan, ia membawa payung.",
               "itemType": "paraphrases",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
-              "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>4",
+              "instruction": "「　」に<ruby>意味<rt>いみ</rt></ruby>がいちばん<ruby>近<rt>ちか</rt></ruby>いものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「彼は 風邪を ひいて、 学校を 休んだ。」と<ruby>同<rt>おな</rt></ruby>じ<ruby>意<rt>い</rt></ruby><ruby>味<rt>み</rt></ruby>のものはどれですか。",
+              "question": "「<ruby>彼<rt>かれ</rt></ruby>は<ruby>風邪<rt>かぜ</rt></ruby>をひいて、<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んだ。」と<ruby>同<rt>おな</rt></ruby>じ<ruby>意味<rt>いみ</rt></ruby>のものはどれですか。",
               "options": [
-                "彼は 風邪を ひいて、 学校へ 行った。",
-                "彼は 風邪が 治って、 学校を 休んだ。",
-                "彼は 風邪を ひいたが、 学校へ 行った。",
-                "彼は 風邪で 学校を 休んだ。"
-              ],
-              "answer": 3,
-              "explanation": "～て (sebab) dan ～で (sebab) sama-sama menyatakan alasan: karena flu, tidak masuk sekolah.",
-              "itemType": "paraphrases",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
-              "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「その 話は 本当らしい。」と<ruby>同<rt>おな</rt></ruby>じ<ruby>意<rt>い</rt></ruby><ruby>味<rt>み</rt></ruby>のものはどれですか。",
-              "options": [
-                "その 話は 本当かどうか わからない。",
-                "その 話は 本当に したい。",
-                "その 話は 本当の ようだ。",
-                "その 話は 本当では ない。"
+                "<ruby>彼<rt>かれ</rt></ruby>は<ruby>風邪<rt>かぜ</rt></ruby>をひいて、<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>った",
+                "<ruby>彼<rt>かれ</rt></ruby>は<ruby>風邪<rt>かぜ</rt></ruby>が<ruby>治<rt>なお</rt></ruby>って、<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んだ",
+                "<ruby>彼<rt>かれ</rt></ruby>は<ruby>風邪<rt>かぜ</rt></ruby>で<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んだ",
+                "<ruby>彼<rt>かれ</rt></ruby>は<ruby>風邪<rt>かぜ</rt></ruby>をひいたが、<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>った"
               ],
               "answer": 2,
-              "explanation": "～らしい (tampaknya/katanya) sama artinya dengan ～ようだ (sepertinya).",
+              "explanation": "～て (sebab) dan ～で (sebab) sama-sama menyatakan alasan: karena flu, ia tidak masuk sekolah.",
               "itemType": "paraphrases",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>4",
-              "instruction": "＿＿＿と<ruby>意味<rt>いみ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>いものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>4",
+              "instruction": "「　」に<ruby>意味<rt>いみ</rt></ruby>がいちばん<ruby>近<rt>ちか</rt></ruby>いものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「任せる」の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しい<ruby>文<rt>ぶん</rt></ruby>はどれですか。",
+              "question": "「その<ruby>話<rt>はなし</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>らしい。」と<ruby>同<rt>おな</rt></ruby>じ<ruby>意味<rt>いみ</rt></ruby>のものはどれですか。",
               "options": [
-                "この スープを 塩で 任せました。",
-                "この 仕事は 経験の ある 彼に 任せました。",
-                "毎朝 犬を 散歩に 任せます。",
-                "図書館で 本を 任せました。"
-              ],
-              "answer": 1,
-              "explanation": "任せる (まかせる) berarti mempercayakan/menyerahkan tugas kepada orang lain. 彼に 任せました = diserahkan kepadanya.",
-              "itemType": "usage",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
-              "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "「確かめる」の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しい<ruby>文<rt>ぶん</rt></ruby>はどれですか。",
-              "options": [
-                "駅で 電車を 確かめました。",
-                "ケーキを 確かめて 食べました。",
-                "先生に 宿題を 確かめました。",
-                "出かける 前に、 ドアの 鍵を 確かめました。"
+                "その<ruby>話<rt>はなし</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>かどうかわからない",
+                "その<ruby>話<rt>はなし</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>にしたい",
+                "その<ruby>話<rt>はなし</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>ではない",
+                "その<ruby>話<rt>はなし</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>のようだ"
               ],
               "answer": 3,
-              "explanation": "確かめる (たしかめる) berarti memastikan. 鍵を 確かめる = memastikan kunci.",
-              "itemType": "usage",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
-              "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "explanation": "～らしい (tampaknya atau katanya) sama artinya dengan ～ようだ (sepertinya).",
+              "itemType": "paraphrases",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>4",
+              "instruction": "「　」に<ruby>意味<rt>いみ</rt></ruby>がいちばん<ruby>近<rt>ちか</rt></ruby>いものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「落ち着く」の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しい<ruby>文<rt>ぶん</rt></ruby>はどれですか。",
+              "question": "「この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったより<ruby>簡単<rt>かんたん</rt></ruby>だった。」と<ruby>同<rt>おな</rt></ruby>じ<ruby>意味<rt>いみ</rt></ruby>のものはどれですか。",
               "options": [
-                "エアコンを 落ち着いて つけました。",
-                "彼は 駅へ 落ち着きました。",
-                "子供が 騒いで いたが、 少し 落ち着きました。",
-                "この 部屋は 落ち着くです。"
+                "この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったほど<ruby>簡単<rt>かんたん</rt></ruby>だった",
+                "この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったより<ruby>難<rt>むずか</rt></ruby>しかった",
+                "この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったほど<ruby>難<rt>むずか</rt></ruby>しくなかった",
+                "この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>思<rt>おも</rt></ruby>っていたより<ruby>難<rt>むずか</rt></ruby>しかった"
               ],
               "answer": 2,
-              "explanation": "落ち着く (おちつく) berarti menjadi tenang. Anak yang ribut akhirnya lebih tenang.",
-              "itemType": "usage",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
-              "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "explanation": "思ったより簡単だった = lebih mudah dari perkiraan, sama dengan 思ったほど難しくなかった = tidak sesulit yang diperkirakan.",
+              "itemType": "paraphrases",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>4",
+              "instruction": "「　」に<ruby>意味<rt>いみ</rt></ruby>がいちばん<ruby>近<rt>ちか</rt></ruby>いものを<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「追いつく」の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しい<ruby>文<rt>ぶん</rt></ruby>はどれですか。",
+              "question": "「<ruby>任<rt>まか</rt></ruby>せる」",
               "options": [
-                "走って、 やっと 前の 人に 追いつきました。",
-                "かさを 追いついて 買いました。",
-                "昼ごはんを 追いついて 食べました。",
-                "電話に 追いついて ください。"
+                "この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>経験<rt>けいけん</rt></ruby>のある<ruby>彼<rt>かれ</rt></ruby>に<ruby>任<rt>まか</rt></ruby>せました",
+                "このスープを<ruby>塩<rt>しお</rt></ruby>で<ruby>任<rt>まか</rt></ruby>せました",
+                "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>犬<rt>いぬ</rt></ruby>を<ruby>散歩<rt>さんぽ</rt></ruby>に<ruby>任<rt>まか</rt></ruby>せます",
+                "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>任<rt>まか</rt></ruby>せました"
               ],
               "answer": 0,
-              "explanation": "追いつく (おいつく) berarti menyusul. 前の人に 追いつく = menyusul orang di depan.",
+              "explanation": "任せる（まかせる）berarti mempercayakan atau menyerahkan tugas kepada orang lain. 彼に任せました = diserahkan kepadanya.",
               "itemType": "usage",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
-              "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "ことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "「取り替える」の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しい<ruby>文<rt>ぶん</rt></ruby>はどれですか。",
+              "question": "「<ruby>確<rt>たし</rt></ruby>かめる」",
               "options": [
-                "友だちを 取り替えて あそびました。",
-                "空を 取り替えて 写真に しました。",
-                "この 本を 取り替えて 読みました。",
-                "電球が 切れたので、 新しい ものに 取り替えました。"
+                "<ruby>駅<rt>えき</rt></ruby>で<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめました",
+                "<ruby>出<rt>で</rt></ruby>かける<ruby>前<rt>まえ</rt></ruby>に、ドアの<ruby>鍵<rt>かぎ</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめました",
+                "ケーキを<ruby>確<rt>たし</rt></ruby>かめて<ruby>食<rt>た</rt></ruby>べました",
+                "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>宿題<rt>しゅくだい</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめました"
+              ],
+              "answer": 1,
+              "explanation": "確かめる（たしかめる）berarti memastikan. 鍵を確かめる = memastikan kunci sudah terkunci.",
+              "itemType": "usage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "ことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "「<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>く」",
+              "options": [
+                "エアコンを<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いてつけました",
+                "<ruby>彼<rt>かれ</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>へ<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>きました",
+                "<ruby>子供<rt>こども</rt></ruby>が<ruby>騒<rt>さわ</rt></ruby>いでいたが、<ruby>少<rt>すこ</rt></ruby>し<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>きました",
+                "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>くです"
+              ],
+              "answer": 2,
+              "explanation": "落ち着く（おちつく）berarti menjadi tenang. Anak yang ribut akhirnya menjadi lebih tenang.",
+              "itemType": "usage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "ことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "「<ruby>追<rt>お</rt></ruby>いつく」",
+              "options": [
+                "かさを<ruby>追<rt>お</rt></ruby>いついて<ruby>買<rt>か</rt></ruby>いました",
+                "<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>追<rt>お</rt></ruby>いついて<ruby>食<rt>た</rt></ruby>べました",
+                "<ruby>電話<rt>でんわ</rt></ruby>に<ruby>追<rt>お</rt></ruby>いついてください",
+                "<ruby>走<rt>はし</rt></ruby>って、やっと<ruby>前<rt>まえ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に<ruby>追<rt>お</rt></ruby>いつきました"
               ],
               "answer": 3,
-              "explanation": "取り替える (とりかえる) berarti mengganti. 新しい ものに 取り替える = mengganti dengan yang baru.",
+              "explanation": "追いつく（おいつく）berarti menyusul. 前の人に追いつく = menyusul orang di depan.",
               "itemType": "usage",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>5",
-              "instruction": "次のことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "ことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "「<ruby>取<rt>と</rt></ruby>り<ruby>替<rt>か</rt></ruby>える」",
+              "options": [
+                "<ruby>友<rt>とも</rt></ruby>だちを<ruby>取<rt>と</rt></ruby>り<ruby>替<rt>か</rt></ruby>えてあそびました",
+                "<ruby>空<rt>そら</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>替<rt>か</rt></ruby>えて<ruby>写真<rt>しゃしん</rt></ruby>にしました",
+                "この<ruby>本<rt>ほん</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>替<rt>か</rt></ruby>えて<ruby>読<rt>よ</rt></ruby>みました",
+                "<ruby>電球<rt>でんきゅう</rt></ruby>が<ruby>切<rt>き</rt></ruby>れたので、<ruby>新<rt>あたら</rt></ruby>しいものに<ruby>取<rt>と</rt></ruby>り<ruby>替<rt>か</rt></ruby>えました"
+              ],
+              "answer": 3,
+              "explanation": "取り替える（とりかえる）berarti mengganti. 新しいものに取り替える = mengganti dengan yang baru.",
+              "itemType": "usage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "ことばの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>として、いちばんいい<ruby>文<rt>ぶん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んでください。"
             }
           ],
           "grammar": [
             {
-              "question": "この 歌を 聞く（　）、 子供の ころを 思い出します。",
+              "question": "この<ruby>歌<rt>うた</rt></ruby>を<ruby>聞<rt>き</rt></ruby>く（　）、<ruby>子供<rt>こども</rt></ruby>のころを<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>します。",
               "options": [
                 "うちに",
                 "まま",
-                "あいだ",
-                "たびに"
+                "たびに",
+                "あいだ"
               ],
-              "answer": 3,
-              "explanation": "～たびに = setiap kali. Setiap kali mendengar lagu ini, teringat masa kecil.",
+              "answer": 2,
+              "explanation": "「～たびに」 berarti setiap kali suatu hal terjadi, hal lain ikut terjadi: setiap kali mendengar lagu ini, ia teringat masa kecilnya.",
               "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "若い（　）、 いろいろな 国へ 行って みたいです。",
+              "question": "<ruby>若<rt>わか</rt></ruby>い（　）、いろいろな<ruby>国<rt>くに</rt></ruby>へ<ruby>行<rt>い</rt></ruby>ってみたいです。",
               "options": [
-                "たびに",
                 "うちに",
+                "たびに",
                 "あいだ",
                 "まま"
               ],
-              "answer": 1,
-              "explanation": "～うちに = selagi masih. 若いうちに = selagi masih muda.",
+              "answer": 0,
+              "explanation": "「～うちに」 di sini berarti selagi masih dalam keadaan tersebut: selagi masih muda, ia ingin mengunjungi berbagai negara.",
               "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "日本に いる（　）、 たくさんの 友だちが できました。",
-              "options": [
-                "たびに",
-                "ために",
-                "ように",
-                "あいだ"
-              ],
-              "answer": 3,
-              "explanation": "～あいだ = selama. Selama berada di Jepang, banyak teman yang ditemui.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "テレビを つけた（　） 寝て しまいました。",
+              "question": "テレビをつけた（　）<ruby>寝<rt>ね</rt></ruby>てしまいました。",
               "options": [
                 "たびに",
                 "そうで",
@@ -33347,13 +33277,13 @@
                 "まま"
               ],
               "answer": 3,
-              "explanation": "～たまま = dalam keadaan sudah ... (tanpa mengubah keadaan). TV menyala, tertidur.",
+              "explanation": "「～たまま」 berarti tetap dalam keadaan setelah melakukan sesuatu: TV menyala, tetapi ia tertidur.",
               "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "彼は うれし（　） 笑いました。",
+              "question": "<ruby>彼<rt>かれ</rt></ruby>はうれし（　）<ruby>笑<rt>わら</rt></ruby>いました。",
               "options": [
                 "らしく",
                 "そうに",
@@ -33361,139 +33291,97 @@
                 "ように"
               ],
               "answer": 1,
-              "explanation": "～そうに = dengan tampak. うれしそうに 笑いました = tersenyum dengan gembira.",
+              "explanation": "「～そうに」 menunjukkan keadaan yang tampak dari luar: うれしそうに笑いました = tersenyum dengan gembira.",
               "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "ニュースに よると、 あしたは 雪が 降る（　）。",
+              "question": "ニュースによると、あしたは<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る（　）。",
               "options": [
                 "ため",
-                "らしい",
                 "よう",
+                "らしい",
                 "そう"
               ],
-              "answer": 1,
-              "explanation": "～らしい = menurut informasi (kata orang/berita). Cocok dengan ニュースに よると.",
+              "answer": 2,
+              "explanation": "「～らしい」 menyatakan dugaan berdasarkan informasi yang didengar atau dibaca. Cocok dengan ニュースによると.",
               "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "あの 人が そんな 悪い ことを する（　）。",
+              "question": "あの<ruby>人<rt>ひと</rt></ruby>がそんな<ruby>悪<rt>わる</rt></ruby>いことをする（　）。",
               "options": [
+                "はずがない",
                 "べきだ",
                 "はずだ",
-                "はずがない",
                 "つもりだ"
               ],
-              "answer": 2,
-              "explanation": "～はずがない = tidak mungkin. Mustahil orang itu melakukan hal buruk seperti itu.",
+              "answer": 0,
+              "explanation": "「～はずがない」 menyatakan keyakinan bahwa sesuatu tidak mungkin terjadi: mustahil orang itu melakukan hal buruk seperti itu.",
               "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "学生は 勉強する（　） だ。",
+              "question": "<ruby>人<rt>ひと</rt></ruby>の<ruby>悪口<rt>わるぐち</rt></ruby>を<ruby>言<rt>い</rt></ruby>う（　）ではない。",
               "options": [
-                "そう",
+                "よう",
                 "べき",
-                "つもり",
-                "はず"
-              ],
-              "answer": 1,
-              "explanation": "～べきだ = seharusnya. Sebagai pelajar, seharusnya belajar.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "大切な 会議が あるので、 今日は 会社を 休む（　）。",
-              "options": [
-                "はずがない",
-                "わけではない",
-                "わけにはいかない",
-                "ことがない"
-              ],
-              "answer": 2,
-              "explanation": "～わけにはいかない = tidak bisa/tidak boleh. Karena ada rapat penting, tidak bisa tidak masuk kerja.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "高い 物が いつも いい という（　）。",
-              "options": [
-                "はずだ",
-                "べきだ",
-                "わけにはいかない",
-                "わけではない"
-              ],
-              "answer": 3,
-              "explanation": "～わけではない = bukan berarti. Barang mahal bukan berarti selalu bagus.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "そんなに 心配する（　）。 きっと うまく いきますよ。",
-              "options": [
-                "ことはない",
-                "わけにはいかない",
-                "はずがない",
-                "べきだ"
-              ],
-              "answer": 0,
-              "explanation": "～ことはない = tidak perlu. Kamu tidak perlu khawatir.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "あの 人が かばんを 持って いない ところを 見ると、 電車で 来た（　）。",
-              "options": [
-                "にちがいない",
-                "ことはない",
-                "わけがない",
-                "はずがない"
-              ],
-              "answer": 0,
-              "explanation": "～にちがいない = pasti. Dari keadaan itu, pasti dia datang naik kereta.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "彼は いつも 子供（　） 服を 着て います。",
-              "options": [
-                "そう",
-                "っぽい",
-                "らしい",
-                "ため"
-              ],
-              "answer": 1,
-              "explanation": "～っぽい = cenderung seperti/terkesan. 子供っぽい 服 = baju yang kekanak-kanakan.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "この ごろ 風邪（　）で、 頭が 痛いです。",
-              "options": [
-                "ぎみ",
-                "っぽい",
                 "そう",
                 "らしい"
               ],
-              "answer": 0,
-              "explanation": "～ぎみ = ada kecenderungan/sedikit. 風邪ぎみ = sedikit masuk angin.",
+              "answer": 1,
+              "explanation": "「～べきではない」 menyatakan hal yang tidak seharusnya dilakukan: tidak seharusnya membicarakan keburukan orang lain.",
               "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "彼は 何も 言わない（　）、 実は 知って いる ようだ。",
+              "question": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>会議<rt>かいぎ</rt></ruby>があるので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>休<rt>やす</rt></ruby>む（　）。",
+              "options": [
+                "はずがない",
+                "わけではない",
+                "ことがない",
+                "わけにはいかない"
+              ],
+              "answer": 3,
+              "explanation": "「～わけにはいかない」 menyatakan tidak bisa melakukan sesuatu karena keadaan atau tanggung jawab: karena ada rapat penting, ia tidak bisa tidak masuk kerja.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "<ruby>高<rt>たか</rt></ruby>い<ruby>物<rt>もの</rt></ruby>がいつもいいという（　）。",
+              "options": [
+                "わけではない",
+                "はずだ",
+                "べきだ",
+                "わけにはいかない"
+              ],
+              "answer": 0,
+              "explanation": "「～わけではない」 berarti bukan berarti: barang mahal bukan berarti selalu bagus.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "そんなに<ruby>心配<rt>しんぱい</rt></ruby>する（　）。きっとうまくいきますよ。",
+              "options": [
+                "わけにはいかない",
+                "はずがない",
+                "ことはない",
+                "べきだ"
+              ],
+              "answer": 2,
+              "explanation": "「～ことはない」 berarti tidak perlu: kamu tidak perlu khawatir.",
+              "itemType": "sentential-grammar-1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
+              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わない（　）、<ruby>実<rt>じつ</rt></ruby>は<ruby>知<rt>し</rt></ruby>っているようだ。",
               "options": [
                 "せいで",
                 "おかげで",
@@ -33501,69 +33389,13 @@
                 "くせに"
               ],
               "answer": 3,
-              "explanation": "～くせに = padahal. Padahal tidak berkata apa-apa, sebenarnya ia tahu.",
+              "explanation": "「～くせに」 menyatakan pertentangan yang bernada mencela: padahal tidak berkata apa-apa, sebenarnya ia tahu.",
               "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "彼が 本当に 来る（　） まだ わかりません。",
-              "options": [
-                "かどうか",
-                "とか",
-                "か",
-                "やら"
-              ],
-              "answer": 0,
-              "explanation": "～か どうか = apakah ... atau tidak. 来るか どうか まだ わかりません.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "もし 宝くじが 当たった（　）、 何を 買いますか。",
-              "options": [
-                "としたら",
-                "たびに",
-                "うちに",
-                "ながら"
-              ],
-              "answer": 0,
-              "explanation": "～としたら = jika/andaikan. 当たった としたら = kalau menang.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "この 問題は 難しすぎて、 私には とても 解け（　）。",
-              "options": [
-                "た",
-                "る",
-                "そう",
-                "ない"
-              ],
-              "answer": 3,
-              "explanation": "可能形 negatif: 解けない = tidak bisa dipecahkan.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "日本語を 話す ことが できる（　）、 漢字が 書けない 人も 多い。",
-              "options": [
-                "おかげで",
-                "ために",
-                "くせに",
-                "せいで"
-              ],
-              "answer": 2,
-              "explanation": "～くせに mengejek ketidakcocokan: padahal bisa berbicara, tetapi tidak bisa menulis kanji.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "この 料理は 冷めて いる（　）、 とても おいしかったです。",
+              "question": "この<ruby>料理<rt>りょうり</rt></ruby>は<ruby>冷<rt>さ</rt></ruby>めている（　）、とてもおいしかったです。",
               "options": [
                 "せいで",
                 "わりに",
@@ -33571,342 +33403,451 @@
                 "ばかりに"
               ],
               "answer": 1,
-              "explanation": "～わりに = meskipun/relatif. Meskipun sudah dingin, tetap enak.",
+              "explanation": "「～わりに」 menyatakan hasil yang tidak sesuai dengan perkiraan dari keadaan sebelumnya: meskipun sudah dingin, tetap enak.",
               "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "彼は 忙しい（　）、 毎日 メールを くれます。",
+              "question": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>忙<rt>いそが</rt></ruby>しい（　）、<ruby>毎日<rt>まいにち</rt></ruby>メールをくれます。",
               "options": [
+                "にもかかわらず",
                 "おかげで",
                 "せいで",
-                "にもかかわらず",
                 "ために"
               ],
-              "answer": 2,
-              "explanation": "～にもかかわらず = meskipun. Meskipun sibuk, tetap mengirim email setiap hari.",
+              "answer": 0,
+              "explanation": "「～にもかかわらず」 menyatakan pertentangan: meskipun sibuk, ia tetap mengirim email setiap hari.",
               "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>1",
               "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "雨が 降った（　）、 試合は 行われました。",
+              "question": "<ruby>母<rt>はは</rt></ruby>は＿＿　＿＿　＿★＿　＿＿。",
+              "options": [
+                "<ruby>新<rt>あたら</rt></ruby>しいかばんを",
+                "<ruby>私<rt>わたし</rt></ruby>に",
+                "<ruby>買<rt>か</rt></ruby>って",
+                "くれた"
+              ],
+              "answer": 2,
+              "explanation": "Urutan: <ruby>母<rt>はは</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しいかばんを<ruby>私<rt>わたし</rt></ruby>に<ruby>買<rt>か</rt></ruby>ってくれた。 「～てくれる」 menyatakan seseorang melakukan sesuatu untuk pembicara.",
+              "itemType": "sentential-grammar-2",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+              "type": "sentence-composition",
+              "correctOrder": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "starPosition": 3
+            },
+            {
+              "question": "この<ruby>店<rt>みせ</rt></ruby>は＿＿　＿＿　＿★＿　＿＿。",
+              "options": [
+                "<ruby>安<rt>やす</rt></ruby>い",
+                "<ruby>料理<rt>りょうり</rt></ruby>が",
+                "おいしい",
+                "のに"
+              ],
+              "answer": 3,
+              "explanation": "Urutan: この<ruby>店<rt>みせ</rt></ruby>は<ruby>料理<rt>りょうり</rt></ruby>がおいしいのに<ruby>安<rt>やす</rt></ruby>い。 「～のに」 di sini menunjukkan hasil yang berlawanan dengan dugaan: padahal makanannya enak, harganya murah.",
+              "itemType": "sentential-grammar-2",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+              "type": "sentence-composition",
+              "correctOrder": [
+                2,
+                3,
+                4,
+                1
+              ],
+              "starPosition": 3
+            },
+            {
+              "question": "<ruby>先生<rt>せんせい</rt></ruby>に＿＿　＿＿　＿★＿　＿＿。",
+              "options": [
+                "<ruby>聞<rt>き</rt></ruby>いた",
+                "すぐに",
+                "ところ",
+                "<ruby>分<rt>わ</rt></ruby>かりました"
+              ],
+              "answer": 1,
+              "explanation": "Urutan: <ruby>先生<rt>せんせい</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いたところ、すぐに<ruby>分<rt>わ</rt></ruby>かりました。 「～たところ」 digunakan untuk menyampaikan hasil setelah melakukan sesuatu: setelah bertanya kepada guru, ia langsung paham.",
+              "itemType": "sentential-grammar-2",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+              "type": "sentence-composition",
+              "correctOrder": [
+                1,
+                3,
+                2,
+                4
+              ],
+              "starPosition": 3
+            },
+            {
+              "question": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らない＿＿　＿＿　＿★＿　＿＿。",
+              "options": [
+                "<ruby>帰<rt>かえ</rt></ruby>り",
+                "うちに",
+                "<ruby>早<rt>はや</rt></ruby>く",
+                "ましょう"
+              ],
+              "answer": 0,
+              "explanation": "Urutan: <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らないうちに<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>りましょう。 「～ないうちに」 berarti melakukan sesuatu sebelum keadaan yang tidak diinginkan terjadi.",
+              "itemType": "sentential-grammar-2",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+              "type": "sentence-composition",
+              "correctOrder": [
+                2,
+                3,
+                1,
+                4
+              ],
+              "starPosition": 3
+            },
+            {
+              "question": "<ruby>彼<rt>かれ</rt></ruby>は＿＿　＿＿　＿★＿　＿＿。",
+              "options": [
+                "<ruby>三年<rt>さんねん</rt></ruby>も",
+                "<ruby>住<rt>す</rt></ruby>んで",
+                "<ruby>日本<rt>にほん</rt></ruby>に",
+                "いる"
+              ],
+              "answer": 1,
+              "explanation": "Urutan: <ruby>彼<rt>かれ</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>に<ruby>三年<rt>さんねん</rt></ruby>も<ruby>住<rt>す</rt></ruby>んでいる。 Ungkapan ～も menunjukkan penekanan pada jumlah atau lamanya waktu.",
+              "itemType": "sentential-grammar-2",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>2",
+              "instruction": "★に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+              "type": "sentence-composition",
+              "correctOrder": [
+                3,
+                1,
+                2,
+                4
+              ],
+              "starPosition": 3
+            },
+            {
+              "question": "（1）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
+              "options": [
+                "ながらも",
+                "からといって",
+                "おかげで",
+                "ばかりに"
+              ],
+              "answer": 2,
+              "explanation": "「～おかげで」 menyatakan sebab yang membawa hasil baik: berkat manajer yang dengan ramah menegurnya sambil memberi nasihat, ia perlahan-lahan menjadi bisa bekerja.",
+              "itemType": "text-grammar",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（1）から（5）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってから、<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くのパン<ruby>屋<rt>や</rt></ruby>でアルバイトを<ruby>始<rt>はじ</rt></ruby>めました。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>えるのが<ruby>大変<rt>たいへん</rt></ruby>で、<ruby>失敗<rt>しっぱい</rt></ruby>してばかりいました。しかし、<ruby>店長<rt>てんちょう</rt></ruby>が「<ruby>失敗<rt>しっぱい</rt></ruby>してもいいから、<ruby>次<rt>つぎ</rt></ruby>は<ruby>同<rt>おな</rt></ruby>じ<ruby>失敗<rt>しっぱい</rt></ruby>をしないように<ruby>考<rt>かんが</rt></ruby>えなさい」と<ruby>優<rt>やさ</rt></ruby>しく<ruby>叱<rt>しか</rt></ruby>ってくれた（1）、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>仕事<rt>しごと</rt></ruby>ができるようになりました。<ruby>今<rt>いま</rt></ruby>では、<ruby>朝<rt>あさ</rt></ruby>お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>来<rt>く</rt></ruby>る（2）、<ruby>笑顔<rt>えがお</rt></ruby>で<ruby>挨拶<rt>あいさつ</rt></ruby>できるようになりました。アルバイトを<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>は、<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>すのが<ruby>苦手<rt>にがて</rt></ruby>でした。しかし、お<ruby>客<rt>きゃく</rt></ruby>さんや<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>す（3）、コミュニケーションが<ruby>大切<rt>たいせつ</rt></ruby>だと<ruby>分<rt>わ</rt></ruby>かりました。<ruby>来月<rt>らいげつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>が<ruby>入<rt>はい</rt></ruby>る（4）、<ruby>私<rt>わたし</rt></ruby>が<ruby>仕事<rt>しごと</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えることになりました。まだ<ruby>不安<rt>ふあん</rt></ruby>ですが、<ruby>前<rt>まえ</rt></ruby>に<ruby>親切<rt>しんせつ</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてくれた<ruby>先輩<rt>せんぱい</rt></ruby>のように、<ruby>優<rt>やさ</rt></ruby>しく<ruby>教<rt>おし</rt></ruby>えたいです。これからも<ruby>続<rt>つづ</rt></ruby>ける（5）、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>成長<rt>せいちょう</rt></ruby>につながると<ruby>信<rt>しん</rt></ruby>じています。"
+            },
+            {
+              "question": "（2）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
+              "options": [
+                "たびに",
+                "ために",
+                "ばかりに",
+                "ところで"
+              ],
+              "answer": 0,
+              "explanation": "「～たびに」 berarti setiap kali: setiap kali pelanggan datang di pagi hari, ia bisa menyapa dengan senyum.",
+              "itemType": "text-grammar",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（1）から（5）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってから、<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くのパン<ruby>屋<rt>や</rt></ruby>でアルバイトを<ruby>始<rt>はじ</rt></ruby>めました。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>えるのが<ruby>大変<rt>たいへん</rt></ruby>で、<ruby>失敗<rt>しっぱい</rt></ruby>してばかりいました。しかし、<ruby>店長<rt>てんちょう</rt></ruby>が「<ruby>失敗<rt>しっぱい</rt></ruby>してもいいから、<ruby>次<rt>つぎ</rt></ruby>は<ruby>同<rt>おな</rt></ruby>じ<ruby>失敗<rt>しっぱい</rt></ruby>をしないように<ruby>考<rt>かんが</rt></ruby>えなさい」と<ruby>優<rt>やさ</rt></ruby>しく<ruby>叱<rt>しか</rt></ruby>ってくれた（1）、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>仕事<rt>しごと</rt></ruby>ができるようになりました。<ruby>今<rt>いま</rt></ruby>では、<ruby>朝<rt>あさ</rt></ruby>お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>来<rt>く</rt></ruby>る（2）、<ruby>笑顔<rt>えがお</rt></ruby>で<ruby>挨拶<rt>あいさつ</rt></ruby>できるようになりました。アルバイトを<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>は、<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>すのが<ruby>苦手<rt>にがて</rt></ruby>でした。しかし、お<ruby>客<rt>きゃく</rt></ruby>さんや<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>す（3）、コミュニケーションが<ruby>大切<rt>たいせつ</rt></ruby>だと<ruby>分<rt>わ</rt></ruby>かりました。<ruby>来月<rt>らいげつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>が<ruby>入<rt>はい</rt></ruby>る（4）、<ruby>私<rt>わたし</rt></ruby>が<ruby>仕事<rt>しごと</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えることになりました。まだ<ruby>不安<rt>ふあん</rt></ruby>ですが、<ruby>前<rt>まえ</rt></ruby>に<ruby>親切<rt>しんせつ</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてくれた<ruby>先輩<rt>せんぱい</rt></ruby>のように、<ruby>優<rt>やさ</rt></ruby>しく<ruby>教<rt>おし</rt></ruby>えたいです。これからも<ruby>続<rt>つづ</rt></ruby>ける（5）、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>成長<rt>せいちょう</rt></ruby>につながると<ruby>信<rt>しん</rt></ruby>じています。"
+            },
+            {
+              "question": "（3）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
+              "options": [
+                "わけではない",
+                "ようになりました",
+                "ことはありません",
+                "はずがありません"
+              ],
+              "answer": 1,
+              "explanation": "「～ようになりました」 menunjukkan perubahan keadaan: sekarang ia menjadi paham pentingnya komunikasi.",
+              "itemType": "text-grammar",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（1）から（5）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってから、<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くのパン<ruby>屋<rt>や</rt></ruby>でアルバイトを<ruby>始<rt>はじ</rt></ruby>めました。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>えるのが<ruby>大変<rt>たいへん</rt></ruby>で、<ruby>失敗<rt>しっぱい</rt></ruby>してばかりいました。しかし、<ruby>店長<rt>てんちょう</rt></ruby>が「<ruby>失敗<rt>しっぱい</rt></ruby>してもいいから、<ruby>次<rt>つぎ</rt></ruby>は<ruby>同<rt>おな</rt></ruby>じ<ruby>失敗<rt>しっぱい</rt></ruby>をしないように<ruby>考<rt>かんが</rt></ruby>えなさい」と<ruby>優<rt>やさ</rt></ruby>しく<ruby>叱<rt>しか</rt></ruby>ってくれた（1）、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>仕事<rt>しごと</rt></ruby>ができるようになりました。<ruby>今<rt>いま</rt></ruby>では、<ruby>朝<rt>あさ</rt></ruby>お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>来<rt>く</rt></ruby>る（2）、<ruby>笑顔<rt>えがお</rt></ruby>で<ruby>挨拶<rt>あいさつ</rt></ruby>できるようになりました。アルバイトを<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>は、<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>すのが<ruby>苦手<rt>にがて</rt></ruby>でした。しかし、お<ruby>客<rt>きゃく</rt></ruby>さんや<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>す（3）、コミュニケーションが<ruby>大切<rt>たいせつ</rt></ruby>だと<ruby>分<rt>わ</rt></ruby>かりました。<ruby>来月<rt>らいげつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>が<ruby>入<rt>はい</rt></ruby>る（4）、<ruby>私<rt>わたし</rt></ruby>が<ruby>仕事<rt>しごと</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えることになりました。まだ<ruby>不安<rt>ふあん</rt></ruby>ですが、<ruby>前<rt>まえ</rt></ruby>に<ruby>親切<rt>しんせつ</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてくれた<ruby>先輩<rt>せんぱい</rt></ruby>のように、<ruby>優<rt>やさ</rt></ruby>しく<ruby>教<rt>おし</rt></ruby>えたいです。これからも<ruby>続<rt>つづ</rt></ruby>ける（5）、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>成長<rt>せいちょう</rt></ruby>につながると<ruby>信<rt>しん</rt></ruby>じています。"
+            },
+            {
+              "question": "（4）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
               "options": [
                 "ために",
+                "せいで",
+                "ものの",
+                "ので"
+              ],
+              "answer": 3,
+              "explanation": "「～ので」 menyatakan sebab: karena bulan depan ada orang baru yang masuk, ia yang akan mengajari mereka.",
+              "itemType": "text-grammar",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（1）から（5）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってから、<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くのパン<ruby>屋<rt>や</rt></ruby>でアルバイトを<ruby>始<rt>はじ</rt></ruby>めました。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>えるのが<ruby>大変<rt>たいへん</rt></ruby>で、<ruby>失敗<rt>しっぱい</rt></ruby>してばかりいました。しかし、<ruby>店長<rt>てんちょう</rt></ruby>が「<ruby>失敗<rt>しっぱい</rt></ruby>してもいいから、<ruby>次<rt>つぎ</rt></ruby>は<ruby>同<rt>おな</rt></ruby>じ<ruby>失敗<rt>しっぱい</rt></ruby>をしないように<ruby>考<rt>かんが</rt></ruby>えなさい」と<ruby>優<rt>やさ</rt></ruby>しく<ruby>叱<rt>しか</rt></ruby>ってくれた（1）、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>仕事<rt>しごと</rt></ruby>ができるようになりました。<ruby>今<rt>いま</rt></ruby>では、<ruby>朝<rt>あさ</rt></ruby>お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>来<rt>く</rt></ruby>る（2）、<ruby>笑顔<rt>えがお</rt></ruby>で<ruby>挨拶<rt>あいさつ</rt></ruby>できるようになりました。アルバイトを<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>は、<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>すのが<ruby>苦手<rt>にがて</rt></ruby>でした。しかし、お<ruby>客<rt>きゃく</rt></ruby>さんや<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>す（3）、コミュニケーションが<ruby>大切<rt>たいせつ</rt></ruby>だと<ruby>分<rt>わ</rt></ruby>かりました。<ruby>来月<rt>らいげつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>が<ruby>入<rt>はい</rt></ruby>る（4）、<ruby>私<rt>わたし</rt></ruby>が<ruby>仕事<rt>しごと</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えることになりました。まだ<ruby>不安<rt>ふあん</rt></ruby>ですが、<ruby>前<rt>まえ</rt></ruby>に<ruby>親切<rt>しんせつ</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてくれた<ruby>先輩<rt>せんぱい</rt></ruby>のように、<ruby>優<rt>やさ</rt></ruby>しく<ruby>教<rt>おし</rt></ruby>えたいです。これからも<ruby>続<rt>つづ</rt></ruby>ける（5）、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>成長<rt>せいちょう</rt></ruby>につながると<ruby>信<rt>しん</rt></ruby>じています。"
+            },
+            {
+              "question": "（5）に<ruby>入<rt>はい</rt></ruby>るものはどれですか。",
+              "options": [
+                "せいで",
                 "おかげで",
-                "にもかかわらず",
-                "せいで"
+                "ことにしています",
+                "ばかりだ"
               ],
               "answer": 2,
-              "explanation": "～にもかかわらず = meskipun. Meskipun hujan turun, pertandingan tetap diadakan.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "次の 電車に 乗れ（　）、 会社に 遅刻しました。",
-              "options": [
-                "ぬ",
-                "なく",
-                "ない",
-                "ず"
-              ],
-              "answer": 3,
-              "explanation": "～ず(に) = tanpa melakukan. 乗れず(に) = karena tidak bisa naik, terlambat.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "彼女は 手紙を 読む（　） 泣き出しました。",
-              "options": [
-                "まま",
-                "なり",
-                "うちに",
-                "ながら"
-              ],
-              "answer": 1,
-              "explanation": "～なり = begitu ... langsung. Begitu membaca surat, menangis.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "この 本を 読み終わっ（　）、 感想を 聞かせて ください。",
-              "options": [
-                "たら",
-                "ても",
-                "たり",
-                "ながら"
-              ],
-              "answer": 0,
-              "explanation": "～たら = setelah. Setelah selesai membaca, tolong ceritakan kesanmu.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "仮に 失敗する（　）、 挑戦した ほうが いい。",
-              "options": [
-                "にしても",
-                "によって",
-                "に対して",
-                "にとって"
-              ],
-              "answer": 0,
-              "explanation": "～にしても = meskipun/andaikan. 失敗するにしても = meskipun gagal pun.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "この 薬は 子供（　） 強すぎます。",
-              "options": [
-                "とも",
-                "から",
-                "には",
-                "では"
-              ],
-              "answer": 2,
-              "explanation": "～には = bagi. 子供には 強すぎます = terlalu kuat untuk anak-anak.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "リーダー（　） 大切なのは、 責任感だ。",
-              "options": [
-                "として",
-                "によって",
-                "にとって",
-                "について"
-              ],
-              "answer": 0,
-              "explanation": "～として = sebagai. Sebagai pemimpin, yang penting adalah rasa tanggung jawab.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "彼は 医者（　） 働きながら、 小説を 書いて いる。",
-              "options": [
-                "によって",
-                "にとって",
-                "として",
-                "について"
-              ],
-              "answer": 2,
-              "explanation": "～として = sebagai. Bekerja sebagai dokter sambil menulis novel.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "この 仕事は 私（　） とても 難しいです。",
-              "options": [
-                "にとって",
-                "によって",
-                "について",
-                "として"
-              ],
-              "answer": 0,
-              "explanation": "～にとって = bagi. Bagi saya, pekerjaan ini sangat sulit.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "日本の 文化（　） レポートを 書きます。",
-              "options": [
-                "として",
-                "にとって",
-                "によって",
-                "について"
-              ],
-              "answer": 3,
-              "explanation": "～について = tentang/mengenai. 文化について レポートを 書く = menulis laporan tentang budaya.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "この 企画は 社長（　） 決められました。",
-              "options": [
-                "として",
-                "について",
-                "によって",
-                "にとって"
-              ],
-              "answer": 2,
-              "explanation": "～によって = oleh (kalimat pasif). 社長によって 決められました = diputuskan oleh direktur.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "留学（　） いろいろな 経験が できました。",
-              "options": [
-                "にとって",
-                "を通して",
-                "に対して",
-                "として"
-              ],
-              "answer": 1,
-              "explanation": "～を通して = melalui. Melalui belajar di luar negeri, banyak pengalaman diperoleh.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "彼は 私の 質問（　） すぐに 答えて くれました。",
-              "options": [
-                "にとって",
-                "として",
-                "に対して",
-                "を通して"
-              ],
-              "answer": 2,
-              "explanation": "～に対して = terhadap. Menjawab terhadap pertanyaan saya.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
-            },
-            {
-              "question": "この 部屋は 広い（　）、 日当たりも いい。",
-              "options": [
-                "くせに",
-                "うえに",
-                "ばかりに",
-                "わりに"
-              ],
-              "answer": 1,
-              "explanation": "～うえに = selain itu/tambahan lagi. 広いうえに 日当たりも いい = luas, selain itu juga terkena sinar matahari.",
-              "itemType": "sentential-grammar-1",
-              "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>1",
-              "instruction": "（　）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+              "explanation": "「～ことにしています」 menyatakan kebiasaan yang diputuskan sendiri: ia memutuskan untuk terus melanjutkan pekerjaan itu karena percaya hal itu menghubungkan dengan pertumbuhan dirinya.",
+              "itemType": "text-grammar",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>3",
+              "instruction": "（1）から（5）に<ruby>入<rt>はい</rt></ruby>るいちばんいいものを1・2・3・4から<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってから、<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くのパン<ruby>屋<rt>や</rt></ruby>でアルバイトを<ruby>始<rt>はじ</rt></ruby>めました。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>えるのが<ruby>大変<rt>たいへん</rt></ruby>で、<ruby>失敗<rt>しっぱい</rt></ruby>してばかりいました。しかし、<ruby>店長<rt>てんちょう</rt></ruby>が「<ruby>失敗<rt>しっぱい</rt></ruby>してもいいから、<ruby>次<rt>つぎ</rt></ruby>は<ruby>同<rt>おな</rt></ruby>じ<ruby>失敗<rt>しっぱい</rt></ruby>をしないように<ruby>考<rt>かんが</rt></ruby>えなさい」と<ruby>優<rt>やさ</rt></ruby>しく<ruby>叱<rt>しか</rt></ruby>ってくれた（1）、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>仕事<rt>しごと</rt></ruby>ができるようになりました。<ruby>今<rt>いま</rt></ruby>では、<ruby>朝<rt>あさ</rt></ruby>お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>来<rt>く</rt></ruby>る（2）、<ruby>笑顔<rt>えがお</rt></ruby>で<ruby>挨拶<rt>あいさつ</rt></ruby>できるようになりました。アルバイトを<ruby>始<rt>はじ</rt></ruby>める<ruby>前<rt>まえ</rt></ruby>は、<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>すのが<ruby>苦手<rt>にがて</rt></ruby>でした。しかし、お<ruby>客<rt>きゃく</rt></ruby>さんや<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>話<rt>はな</rt></ruby>す（3）、コミュニケーションが<ruby>大切<rt>たいせつ</rt></ruby>だと<ruby>分<rt>わ</rt></ruby>かりました。<ruby>来月<rt>らいげつ</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>が<ruby>入<rt>はい</rt></ruby>る（4）、<ruby>私<rt>わたし</rt></ruby>が<ruby>仕事<rt>しごと</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えることになりました。まだ<ruby>不安<rt>ふあん</rt></ruby>ですが、<ruby>前<rt>まえ</rt></ruby>に<ruby>親切<rt>しんせつ</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてくれた<ruby>先輩<rt>せんぱい</rt></ruby>のように、<ruby>優<rt>やさ</rt></ruby>しく<ruby>教<rt>おし</rt></ruby>えたいです。これからも<ruby>続<rt>つづ</rt></ruby>ける（5）、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>成長<rt>せいちょう</rt></ruby>につながると<ruby>信<rt>しん</rt></ruby>じています。"
             }
           ],
           "reading": [
             {
-              "question": "<ruby>本文<rt>ほんぶん</rt></ruby>によると、<ruby>在宅<rt>ざいたく</rt></ruby><ruby>勤務<rt>きんむ</rt></ruby>の <ruby>問題<rt>もんだい</rt></ruby><ruby>点<rt>てん</rt></ruby>は <ruby>何<rt>なに</rt></ruby>ですか。",
+              "question": "<ruby>本文<rt>ほんぶん</rt></ruby>によると、<ruby>在宅勤務<rt>ざいたくきんむ</rt></ruby>の<ruby>問題点<rt>もんだいてん</rt></ruby>は<ruby>何<rt>なに</rt></ruby>ですか。",
               "options": [
-                "<ruby>給料<rt>きゅうりょう</rt></ruby>が <ruby>下<rt>さ</rt></ruby>がる こと",
-                "<ruby>子供<rt>こども</rt></ruby>と <ruby>過<rt>す</rt></ruby>ごせない こと",
-                "<ruby>通勤<rt>つうきん</rt></ruby>に <ruby>時間<rt>じかん</rt></ruby>が かかる こと",
-                "チームの <ruby>一体<rt>いったい</rt></ruby><ruby>感<rt>かん</rt></ruby>が <ruby>弱<rt>よわ</rt></ruby>くなる こと"
+                "<ruby>給料<rt>きゅうりょう</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がること",
+                "<ruby>子供<rt>こども</rt></ruby>と<ruby>過<rt>す</rt></ruby>ごせないこと",
+                "<ruby>通勤<rt>つうきん</rt></ruby>に<ruby>時間<rt>じかん</rt></ruby>がかかること",
+                "<ruby>同僚<rt>どうりょう</rt></ruby>と<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>話<rt>はな</rt></ruby>す<ruby>機会<rt>きかい</rt></ruby>が<ruby>減<rt>へ</rt></ruby>ること"
               ],
               "answer": 3,
-              "explanation": "本文に「チームの 一体感が 弱くなる という 指摘も あります」とあります。",
-              "passage": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>会社<rt>かいしゃ</rt></ruby>で <ruby>在宅<rt>ざいたく</rt></ruby><ruby>勤務<rt>きんむ</rt></ruby>を <ruby>認<rt>みと</rt></ruby>める <ruby>企業<rt>きぎょう</rt></ruby>が <ruby>増<rt>ふ</rt></ruby>えています。<ruby>在宅<rt>ざいたく</rt></ruby><ruby>勤務<rt>きんむ</rt></ruby>には、<ruby>通勤<rt>つうきん</rt></ruby>の <ruby>時間<rt>じかん</rt></ruby>が なくなる、<ruby>子供<rt>こども</rt></ruby>と <ruby>過<rt>す</rt></ruby>ごす <ruby>時間<rt>じかん</rt></ruby>が <ruby>増<rt>ふ</rt></ruby>える という <ruby>利点<rt>りてん</rt></ruby>が あります。その <ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>同僚<rt>どうりょう</rt></ruby>と <ruby>直接<rt>ちょくせつ</rt></ruby> <ruby>話<rt>はな</rt></ruby>す <ruby>機会<rt>きかい</rt></ruby>が <ruby>減<rt>へ</rt></ruby>り、チームの <ruby>一体<rt>いったい</rt></ruby><ruby>感<rt>かん</rt></ruby>が <ruby>弱<rt>よわ</rt></ruby>くなる という <ruby>指摘<rt>してき</rt></ruby>も あります。"
+              "explanation": "Teks menyebutkan bahwa kerja di rumah mengurangi kesempatan berbicara langsung dengan rekan kerja dan melemahkan rasa kebersamaan tim.",
+              "passage": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>在宅勤務<rt>ざいたくきんむ</rt></ruby>を<ruby>認<rt>みと</rt></ruby>める<ruby>企業<rt>きぎょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。<ruby>在宅勤務<rt>ざいたくきんむ</rt></ruby>には、<ruby>通勤<rt>つうきん</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>がいらないことや、<ruby>子供<rt>こども</rt></ruby>と<ruby>過<rt>す</rt></ruby>ごす<ruby>時間<rt>じかん</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えることなどの<ruby>利点<rt>りてん</rt></ruby>があります。その<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>同僚<rt>どうりょう</rt></ruby>と<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>話<rt>はな</rt></ruby>す<ruby>機会<rt>きかい</rt></ruby>が<ruby>減<rt>へ</rt></ruby>り、チームの<ruby>一体感<rt>いったいかん</rt></ruby>が<ruby>弱<rt>よわ</rt></ruby>くなるという<ruby>指摘<rt>してき</rt></ruby>もあります。また、<ruby>家<rt>いえ</rt></ruby>と<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>区別<rt>くべつ</rt></ruby>がしにくく、<ruby>休<rt>やす</rt></ruby>む<ruby>時間<rt>じかん</rt></ruby>も<ruby>仕事<rt>しごと</rt></ruby>のことを<ruby>考<rt>かんが</rt></ruby>えてしまうという<ruby>問題<rt>もんだい</rt></ruby>もあります。<ruby>大切<rt>たいせつ</rt></ruby>なのは、<ruby>決<rt>き</rt></ruby>まった<ruby>時間<rt>じかん</rt></ruby>に<ruby>仕事<rt>しごと</rt></ruby>を<ruby>終<rt>お</rt></ruby>えて、<ruby>仕事<rt>しごと</rt></ruby>と<ruby>休<rt>やす</rt></ruby>みの<ruby>時間<rt>じかん</rt></ruby>を<ruby>分<rt>わ</rt></ruby>けることです。",
+              "itemType": "short-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>4",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "この <ruby>人<rt>ひと</rt></ruby>は なぜ <ruby>図書館<rt>としょかん</rt></ruby>に <ruby>朝<rt>あさ</rt></ruby><ruby>早<rt>はや</rt></ruby>く <ruby>行<rt>い</rt></ruby>きますか。",
+              "question": "<ruby>体験<rt>たいけん</rt></ruby>の<ruby>後<rt>あと</rt></ruby>で、この<ruby>人<rt>ひと</rt></ruby>ができるようになったことは<ruby>何<rt>なに</rt></ruby>ですか。",
               "options": [
-                "<ruby>友<rt>とも</rt></ruby>だちに <ruby>会<rt>あ</rt></ruby>う ため",
-                "アルバイトを する ため",
-                "<ruby>窓<rt>まど</rt></ruby>の <ruby>近<rt>ちか</rt></ruby>くの <ruby>席<rt>せき</rt></ruby>を <ruby>確保<rt>かくほ</rt></ruby>する ため",
-                "<ruby>本<rt>ほん</rt></ruby>を <ruby>借<rt>か</rt></ruby>りる ため"
-              ],
-              "answer": 2,
-              "explanation": "本文に「朝 早く 着いて、窓の 近くの 席を 確保する ように しています」とあります。",
-              "passage": "<ruby>私<rt>わたし</rt></ruby>の <ruby>通<rt>かよ</rt></ruby>う <ruby>大学<rt>だいがく</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>から <ruby>歩<rt>ある</rt></ruby>いて <ruby>十<rt>じゅう</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の ところに あります。キャンパスの <ruby>中<rt>なか</rt></ruby>に <ruby>大<rt>おお</rt></ruby>きな <ruby>図書館<rt>としょかん</rt></ruby>が あり、<ruby>試験<rt>しけん</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>は いつも <ruby>席<rt>せき</rt></ruby>が いっぱいに なります。<ruby>私<rt>わたし</rt></ruby>は <ruby>朝<rt>あさ</rt></ruby> <ruby>早<rt>はや</rt></ruby>く <ruby>着<rt>つ</rt></ruby>いて、<ruby>窓<rt>まど</rt></ruby>の <ruby>近<rt>ちか</rt></ruby>くの <ruby>席<rt>せき</rt></ruby>を <ruby>確保<rt>かくほ</rt></ruby>する ように しています。<ruby>図書館<rt>としょかん</rt></ruby>は <ruby>夜<rt>よる</rt></ruby>の <ruby>十<rt>じゅう</rt></ruby><ruby>時<rt>じ</rt></ruby>まで <ruby>開<rt>ひら</rt></ruby>いて いるので、ゆっくり <ruby>勉強<rt>べんきょう</rt></ruby>できます。"
-            },
-            {
-              "question": "<ruby>体験<rt>たいけん</rt></ruby>の <ruby>後<rt>あと</rt></ruby>で、この <ruby>人<rt>ひと</rt></ruby>が できる ように なった ことは <ruby>何<rt>なに</rt></ruby>ですか。",
-              "options": [
-                "<ruby>お茶<rt>おちゃ</rt></ruby>を <ruby>売<rt>う</rt></ruby>る こと",
-                "<ruby>自分<rt>じぶん</rt></ruby>で <ruby>お茶<rt>おちゃ</rt></ruby>を <ruby>点<rt>た</rt></ruby>てる こと",
-                "<ruby>茶<rt>ちゃ</rt></ruby>わんを <ruby>作<rt>つく</rt></ruby>る こと",
-                "<ruby>お茶<rt>おちゃ</rt></ruby>の <ruby>先生<rt>せんせい</rt></ruby>に なる こと"
-              ],
-              "answer": 1,
-              "explanation": "本文に「最後には 自分で お茶を 点てる ことが できました」とあります。",
-              "passage": "<ruby>先日<rt>せんじつ</rt></ruby>、<ruby>日本<rt>にっぽん</rt></ruby>の <ruby>伝統<rt>でんとう</rt></ruby><ruby>的<rt>てき</rt></ruby>な <ruby>お茶<rt>おちゃ</rt></ruby>の <ruby>体験<rt>たいけん</rt></ruby>に <ruby>参加<rt>さんか</rt></ruby>しました。<ruby>最初<rt>さいしょ</rt></ruby>は <ruby>お茶<rt>おちゃ</rt></ruby>の <ruby>飲<rt>の</rt></ruby>み<ruby>方<rt>かた</rt></ruby>や <ruby>作法<rt>さほう</rt></ruby>が <ruby>分<rt>わ</rt></ruby>からず、<ruby>緊張<rt>きんちょう</rt></ruby>しました。しかし、<ruby>先生<rt>せんせい</rt></ruby>が <ruby>一<rt>ひと</rt></ruby>つずつ <ruby>丁寧<rt>ていねい</rt></ruby>に <ruby>教<rt>おし</rt></ruby>えて くださったので、<ruby>最後<rt>さいご</rt></ruby>には <ruby>自分<rt>じぶん</rt></ruby>で <ruby>お茶<rt>おちゃ</rt></ruby>を <ruby>点<rt>た</rt></ruby>てる ことが できました。<ruby>お茶<rt>おちゃ</rt></ruby>は <ruby>少<rt>すこ</rt></ruby>し <ruby>苦<rt>にが</rt></ruby>かったですが、とても いい <ruby>香<rt>かお</rt></ruby>りでした。"
-            },
-            {
-              "question": "<ruby>本文<rt>ほんぶん</rt></ruby>で <ruby>問題<rt>もんだい</rt></ruby>に なっている ことは <ruby>何<rt>なに</rt></ruby>ですか。",
-              "options": [
-                "<ruby>桜<rt>さくら</rt></ruby>が <ruby>少<rt>すく</rt></ruby>なく なって いる こと",
-                "<ruby>花見<rt>はなみ</rt></ruby>の <ruby>後<rt>あと</rt></ruby>で ゴミを <ruby>捨<rt>す</rt></ruby>てる <ruby>人<rt>ひと</rt></ruby>が いる こと",
-                "お<ruby>酒<rt>さけ</rt></ruby>を <ruby>飲<rt>の</rt></ruby>みすぎる <ruby>人<rt>ひと</rt></ruby>ばかり いる こと",
-                "<ruby>外国<rt>がいこく</rt></ruby><ruby>人<rt>じん</rt></ruby>が <ruby>花見<rt>はなみ</rt></ruby>を しない こと"
-              ],
-              "answer": 1,
-              "explanation": "本文に「ゴミを 捨てて 帰る 人が いる ことが 問題に なっています」とあります。",
-              "passage": "<ruby>日本<rt>にっぽん</rt></ruby>では、<ruby>春<rt>はる</rt></ruby>になると <ruby>多<rt>おお</rt></ruby>くの <ruby>人<rt>ひと</rt></ruby>が <ruby>花見<rt>はなみ</rt></ruby>を <ruby>楽<rt>たの</rt></ruby>しみます。<ruby>花見<rt>はなみ</rt></ruby>は <ruby>桜<rt>さくら</rt></ruby>の <ruby>木<rt>き</rt></ruby>の <ruby>下<rt>した</rt></ruby>で、<ruby>食事<rt>しょくじ</rt></ruby>を したり お<ruby>酒<rt>さけ</rt></ruby>を <ruby>飲<rt>の</rt></ruby>んだり しながら <ruby>花<rt>はな</rt></ruby>を <ruby>見<rt>み</rt></ruby>る <ruby>習慣<rt>しゅうかん</rt></ruby>です。<ruby>最近<rt>さいきん</rt></ruby>は <ruby>外国<rt>がいこく</rt></ruby><ruby>人<rt>じん</rt></ruby><ruby>観光<rt>かんこう</rt></ruby><ruby>客<rt>きゃく</rt></ruby>の <ruby>中<rt>なか</rt></ruby>にも、<ruby>桜<rt>さくら</rt></ruby>を <ruby>見<rt>み</rt></ruby>る ために <ruby>日本<rt>にっぽん</rt></ruby>へ <ruby>来<rt>く</rt></ruby>る <ruby>人<rt>ひと</rt></ruby>が <ruby>増<rt>ふ</rt></ruby>えています。しかし、ゴミを <ruby>捨<rt>す</rt></ruby>てて <ruby>帰<rt>かえ</rt></ruby>る <ruby>人<rt>ひと</rt></ruby>が いる ことが <ruby>問題<rt>もんだい</rt></ruby>に なっています。"
-            },
-            {
-              "question": "この <ruby>人<rt>ひと</rt></ruby>が <ruby>英語<rt>えいご</rt></ruby>を <ruby>続<rt>つづ</rt></ruby>けられた のは なぜですか。",
-              "options": [
-                "<ruby>友<rt>とも</rt></ruby>だちと <ruby>競争<rt>きょうそう</rt></ruby>したかったから",
-                "<ruby>留学<rt>りゅうがく</rt></ruby>したいと <ruby>思<rt>おも</rt></ruby>ったから",
-                "<ruby>先生<rt>せんせい</rt></ruby>に <ruby>続<rt>つづ</rt></ruby>ける ように <ruby>言<rt>い</rt></ruby>われたから",
-                "<ruby>英語<rt>えいご</rt></ruby>の <ruby>映画<rt>えいが</rt></ruby>が <ruby>好<rt>す</rt></ruby>きだったから"
-              ],
-              "answer": 2,
-              "explanation": "本文に、担任の 先生が「毎日 十分だけでも いいから 続けなさい」と 言って くれたと あります。",
-              "passage": "<ruby>私<rt>わたし</rt></ruby>は <ruby>高校生<rt>こうこうせい</rt></ruby>の とき、<ruby>英語<rt>えいご</rt></ruby>が とても <ruby>苦手<rt>にがて</rt></ruby>でした。テストの <ruby>点<rt>てん</rt></ruby>が <ruby>悪<rt>わる</rt></ruby>くて、<ruby>何<rt>なん</rt></ruby><ruby>度<rt>ど</rt></ruby>も やめたいと <ruby>思<rt>おも</rt></ruby>いました。そんな とき、<ruby>担任<rt>たんにん</rt></ruby>の <ruby>先生<rt>せんせい</rt></ruby>が「<ruby>毎日<rt>まいにち</rt></ruby> <ruby>十分<rt>じゅうぶん</rt></ruby>だけでも いいから <ruby>続<rt>つづ</rt></ruby>けなさい」と <ruby>言<rt>い</rt></ruby>って くれました。それから、<ruby>私<rt>わたし</rt></ruby>は <ruby>寝<rt>ね</rt></ruby>る <ruby>前<rt>まえ</rt></ruby>に <ruby>必<rt>かなら</rt></ruby>ず <ruby>十<rt>じゅう</rt></ruby><ruby>分間<rt>ふんかん</rt></ruby> <ruby>英語<rt>えいご</rt></ruby>の <ruby>本<rt>ほん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>む ように しました。<ruby>一<rt>いち</rt></ruby><ruby>年<rt>ねん</rt></ruby><ruby>後<rt>ご</rt></ruby>、<ruby>英語<rt>えいご</rt></ruby>の テストで いい <ruby>点<rt>てん</rt></ruby>が <ruby>取<rt>と</rt></ruby>れる ように なりました。"
-            },
-            {
-              "question": "この パン<ruby>屋<rt>や</rt></ruby>の パンは どうして <ruby>人気<rt>にんき</rt></ruby>が あるのですか。",
-              "options": [
-                "<ruby>安<rt>やす</rt></ruby>いのに おいしいから",
-                "<ruby>高<rt>たか</rt></ruby>いが <ruby>珍<rt>めずら</rt></ruby>しいから",
-                "<ruby>店<rt>みせ</rt></ruby>が <ruby>駅<rt>えき</rt></ruby>の <ruby>近<rt>ちか</rt></ruby>くに あるから",
-                "<ruby>昼<rt>ひる</rt></ruby>まで たくさん <ruby>売<rt>う</rt></ruby>って いるから"
-              ],
-              "answer": 0,
-              "explanation": "本文に「値段が 安いのに、とても おいしいと 評判です」とあります。",
-              "passage": "わたしの <ruby>住<rt>す</rt></ruby>む アパートの <ruby>近<rt>ちか</rt></ruby>くに、<ruby>小<rt>ちい</rt></ruby>さな パン<ruby>屋<rt>や</rt></ruby>が あります。<ruby>朝<rt>あさ</rt></ruby> <ruby>七<rt>なな</rt></ruby><ruby>時<rt>じ</rt></ruby>に <ruby>開店<rt>かいてん</rt></ruby>し、<ruby>昼<rt>ひる</rt></ruby>ごろには ほとんど <ruby>売り切<rt>うりき</rt></ruby>れて しまいます。そこの パンは <ruby>値段<rt>ねだん</rt></ruby>が <ruby>安<rt>やす</rt></ruby>いのに、とても おいしいと <ruby>評判<rt>ひょうばん</rt></ruby>です。わたしは <ruby>週<rt>しゅう</rt></ruby>に <ruby>二<rt>に</rt></ruby><ruby>回<rt>かい</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby> <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きて <ruby>買<rt>か</rt></ruby>いに <ruby>行<rt>い</rt></ruby>きます。<ruby>焼<rt>や</rt></ruby>きたての パンの においが とても いいです。"
-            },
-            {
-              "question": "この <ruby>人<rt>ひと</rt></ruby>が <ruby>日本<rt>にっぽん</rt></ruby>で <ruby>最初<rt>さいしょ</rt></ruby>に <ruby>困<rt>こま</rt></ruby>った ことは <ruby>何<rt>なに</rt></ruby>ですか。",
-              "options": [
-                "ゴミの <ruby>出<rt>だ</rt></ruby>し<ruby>方<rt>かた</rt></ruby>",
-                "<ruby>料理<rt>りょうり</rt></ruby>の <ruby>作り方<rt>つくりかた</rt></ruby>",
-                "<ruby>日本語<rt>にほんご</rt></ruby>の <ruby>会話<rt>かいわ</rt></ruby>",
-                "<ruby>電車<rt>でんしゃ</rt></ruby>の <ruby>乗<rt>の</rt></ruby>り<ruby>方<rt>かた</rt></ruby>"
-              ],
-              "answer": 0,
-              "explanation": "本文に「日本に 来て 最初に 困った ことは、ゴミの 出し方でした」とあります。",
-              "passage": "<ruby>日本<rt>にっぽん</rt></ruby>に <ruby>来<rt>き</rt></ruby>て <ruby>最初<rt>さいしょ</rt></ruby>に <ruby>困<rt>こま</rt></ruby>った ことは、ゴミの <ruby>出<rt>だ</rt></ruby>し<ruby>方<rt>かた</rt></ruby>でした。わたしの <ruby>国<rt>くに</rt></ruby>では、<ruby>燃<rt>も</rt></ruby>えるゴミを <ruby>毎日<rt>まいにち</rt></ruby> <ruby>出<rt>だ</rt></ruby>して いましたが、<ruby>日本<rt>にっぽん</rt></ruby>では <ruby>決<rt>き</rt></ruby>まった <ruby>日<rt>ひ</rt></ruby>にだけ <ruby>出<rt>だ</rt></ruby>さなければ なりません。また、プラスチックや <ruby>紙<rt>かみ</rt></ruby>が <ruby>分<rt>わ</rt></ruby>けて ある ことにも <ruby>驚<rt>おどろ</rt></ruby>きました。<ruby>最初<rt>さいしょ</rt></ruby>は <ruby>間違<rt>まちが</rt></ruby>えて ばかり いましたが、<ruby>今<rt>いま</rt></ruby>では アパートの <ruby>人<rt>ひと</rt></ruby>に <ruby>聞<rt>き</rt></ruby>いて、<ruby>正<rt>まさ</rt></ruby>しく <ruby>出<rt>だ</rt></ruby>せる ように なりました。"
-            },
-            {
-              "question": "この イベントに <ruby>参加<rt>さんか</rt></ruby>する ために しなければ ならない ことは <ruby>何<rt>なに</rt></ruby>ですか。",
-              "options": [
-                "<ruby>体育館<rt>たいいくかん</rt></ruby>に <ruby>電話<rt>でんわ</rt></ruby>する",
-                "ホームページから <ruby>申し込<rt>もうしこ</rt></ruby>む",
-                "<ruby>運動<rt>うんどう</rt></ruby>の <ruby>服<rt>ふく</rt></ruby>を かりる",
-                "<ruby>当日<rt>とうじつ</rt></ruby> <ruby>お金<rt>おかね</rt></ruby>を <ruby>払<rt>はら</rt></ruby>う"
-              ],
-              "answer": 1,
-              "explanation": "本文に「事前に 市の ホームページから 申し込む 必要が あります」とあります。",
-              "passage": "<ruby>今度<rt>こんど</rt></ruby>の <ruby>日曜日<rt>にちようび</rt></ruby>に、<ruby>町<rt>まち</rt></ruby>の <ruby>体育館<rt>たいいくかん</rt></ruby>で <ruby>健康<rt>けんこう</rt></ruby>の ための イベントが あります。<ruby>午前<rt>ごぜん</rt></ruby> <ruby>十<rt>じゅう</rt></ruby><ruby>時<rt>じ</rt></ruby>から <ruby>午後<rt>ごご</rt></ruby> <ruby>三<rt>さん</rt></ruby><ruby>時<rt>じ</rt></ruby>までで、<ruby>血圧<rt>けつあつ</rt></ruby>を <ruby>測<rt>はか</rt></ruby>ったり、<ruby>運動<rt>うんどう</rt></ruby>の しかたを <ruby>教<rt>おし</rt></ruby>えてもらったり することが できます。<ruby>参加<rt>さんか</rt></ruby>は <ruby>無料<rt>むりょう</rt></ruby>ですが、<ruby>事前<rt>じぜん</rt></ruby>に <ruby>市<rt>し</rt></ruby>の ホームページから <ruby>申し込<rt>もうしこ</rt></ruby>む <ruby>必要<rt>ひつよう</rt></ruby>が あります。また、<ruby>動<rt>うご</rt></ruby>きやすい <ruby>服<rt>ふく</rt></ruby>と <ruby>上<rt>うえ</rt></ruby>ぐつを <ruby>持<rt>も</rt></ruby>って <ruby>来<rt>き</rt></ruby>て ください。"
-            },
-            {
-              "question": "この <ruby>人<rt>ひと</rt></ruby>は <ruby>本屋<rt>ほんや</rt></ruby>で <ruby>働<rt>はたら</rt></ruby>いて <ruby>何<rt>なに</rt></ruby>が <ruby>分<rt>わ</rt></ruby>かる ように なりましたか。",
-              "options": [
-                "<ruby>お金<rt>おかね</rt></ruby>の <ruby>借り方<rt>かりかた</rt></ruby>",
-                "<ruby>店<rt>みせ</rt></ruby>の <ruby>場所<rt>ばしょ</rt></ruby>の <ruby>選び方<rt>えらびかた</rt></ruby>",
-                "<ruby>本<rt>ほん</rt></ruby>の <ruby>書き方<rt>かきかた</rt></ruby>",
-                "<ruby>本<rt>ほん</rt></ruby>の <ruby>並べ方<rt>ならべかた</rt></ruby>や <ruby>お客<rt>おきゃく</rt></ruby>さんへの <ruby>対応<rt>たいおう</rt></ruby>"
+                "お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>売<rt>う</rt></ruby>ること",
+                "<ruby>茶<rt>ちゃ</rt></ruby>わんを<ruby>作<rt>つく</rt></ruby>ること",
+                "お<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>になること",
+                "<ruby>自分<rt>じぶん</rt></ruby>でお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>点<rt>た</rt></ruby>てること"
               ],
               "answer": 3,
-              "explanation": "本文に「本の 並べ方や お客さんへの 対応の しかたが 分かる ように なりました」とあります。",
-              "passage": "わたしは <ruby>大学生<rt>だいがくせい</rt></ruby>の とき、アルバイトで <ruby>本屋<rt>ほんや</rt></ruby>で <ruby>働<rt>はたら</rt></ruby>いて いました。<ruby>最初<rt>さいしょ</rt></ruby>は <ruby>客<rt>きゃく</rt></ruby>に <ruby>本<rt>ほん</rt></ruby>を <ruby>探<rt>さが</rt></ruby>すのを <ruby>手伝<rt>てつだ</rt></ruby>う だけで、たいへんでした。しかし、<ruby>働<rt>はたら</rt></ruby>いて いる うちに、<ruby>本<rt>ほん</rt></ruby>の <ruby>並べ方<rt>ならべかた</rt></ruby>や <ruby>お客<rt>おきゃく</rt></ruby>さんへの <ruby>対応<rt>たいおう</rt></ruby>の しかたが <ruby>分<rt>わ</rt></ruby>かる ように なりました。<ruby>今<rt>いま</rt></ruby>は <ruby>別<rt>べつ</rt></ruby>の <ruby>仕事<rt>しごと</rt></ruby>を して いますが、その ときの <ruby>経験<rt>けいけん</rt></ruby>は <ruby>役<rt>やく</rt></ruby>に <ruby>立<rt>た</rt></ruby>って いると <ruby>感<rt>かん</rt></ruby>じています。"
+              "explanation": "Penulis akhirnya bisa menyeduh matcha sendiri setelah diajari satu per satu oleh gurunya.",
+              "passage": "<ruby>先日<rt>せんじつ</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>伝統的<rt>でんとうてき</rt></ruby>なお<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>体験<rt>たいけん</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>しました。<ruby>最初<rt>さいしょ</rt></ruby>はお<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>飲<rt>の</rt></ruby>み<ruby>方<rt>かた</rt></ruby>や<ruby>作法<rt>さほう</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からず、とても<ruby>緊張<rt>きんちょう</rt></ruby>しました。しかし、<ruby>先生<rt>せんせい</rt></ruby>が<ruby>一<rt>ひと</rt></ruby>つずつ<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてくださったので、<ruby>最後<rt>さいご</rt></ruby>には<ruby>自分<rt>じぶん</rt></ruby>でお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>点<rt>た</rt></ruby>てることができました。お<ruby>茶<rt>ちゃ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>苦<rt>にが</rt></ruby>かったですが、とてもいい<ruby>香<rt>かお</rt></ruby>りでした。<ruby>先生<rt>せんせい</rt></ruby>は「お<ruby>茶<rt>ちゃ</rt></ruby>は<ruby>形<rt>かたち</rt></ruby>より、<ruby>客<rt>きゃく</rt></ruby>をもてなす<ruby>気持<rt>きも</rt></ruby>ちが<ruby>大切<rt>たいせつ</rt></ruby>だ」と<ruby>話<rt>はな</rt></ruby>していました。<ruby>私<rt>わたし</rt></ruby>はまた<ruby>別<rt>べつ</rt></ruby>の<ruby>季節<rt>きせつ</rt></ruby>にも<ruby>参加<rt>さんか</rt></ruby>してみたいと<ruby>思<rt>おも</rt></ruby>っています。",
+              "itemType": "short-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>4",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             },
             {
-              "question": "<ruby>本文<rt>ほんぶん</rt></ruby>で <ruby>言<rt>い</rt></ruby>われている スマートフォンの <ruby>動画<rt>どうが</rt></ruby>の <ruby>問題<rt>もんだい</rt></ruby>は <ruby>何<rt>なに</rt></ruby>ですか。",
+              "question": "<ruby>本文<rt>ほんぶん</rt></ruby>で<ruby>問題<rt>もんだい</rt></ruby>になっていることは<ruby>何<rt>なに</rt></ruby>ですか。",
               "options": [
-                "<ruby>見<rt>み</rt></ruby><ruby>続<rt>つづ</rt></ruby>けると <ruby>時間<rt>じかん</rt></ruby>を <ruby>忘<rt>わす</rt></ruby>れて しまう こと",
-                "<ruby>目<rt>め</rt></ruby>が よくなる こと",
-                "<ruby>動画<rt>どうが</rt></ruby>が <ruby>少<rt>すく</rt></ruby>ない こと",
-                "<ruby>お金<rt>おかね</rt></ruby>が たくさん かかる こと"
+                "<ruby>桜<rt>さくら</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なくなっていること",
+                "お<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みすぎる<ruby>人<rt>ひと</rt></ruby>ばかりいること",
+                "<ruby>花見<rt>はなみ</rt></ruby>の<ruby>後<rt>あと</rt></ruby>でゴミを<ruby>捨<rt>す</rt></ruby>てる<ruby>人<rt>ひと</rt></ruby>がいること",
+                "<ruby>外国人<rt>がいこくじん</rt></ruby>が<ruby>花見<rt>はなみ</rt></ruby>をしないこと"
+              ],
+              "answer": 2,
+              "explanation": "Teks menyebutkan bahwa ada orang yang membuang sampah lalu pulang, dan hal itu menjadi masalah.",
+              "passage": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>春<rt>はる</rt></ruby>になると<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>花見<rt>はなみ</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみます。<ruby>花見<rt>はなみ</rt></ruby>は<ruby>桜<rt>さくら</rt></ruby>の<ruby>木<rt>き</rt></ruby>の<ruby>下<rt>した</rt></ruby>で、<ruby>食事<rt>しょくじ</rt></ruby>をしたりお<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んだりしながら<ruby>花<rt>はな</rt></ruby>を<ruby>見<rt>み</rt></ruby>る<ruby>習慣<rt>しゅうかん</rt></ruby>です。<ruby>最近<rt>さいきん</rt></ruby>は<ruby>外国人観光客<rt>がいこくじんかんこうきゃく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にも、<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>るために<ruby>日本<rt>にほん</rt></ruby>へ<ruby>来<rt>く</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。しかし、ゴミを<ruby>捨<rt>す</rt></ruby>てて<ruby>帰<rt>かえ</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>がいることが<ruby>問題<rt>もんだい</rt></ruby>になっています。<ruby>地元<rt>じもと</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>にマナーを<ruby>守<rt>まも</rt></ruby>ってもらうために、ゴミ<ruby>袋<rt>ぶくろ</rt></ruby>を<ruby>配<rt>くば</rt></ruby>ったり、<ruby>英語<rt>えいご</rt></ruby>で<ruby>書<rt>か</rt></ruby>いた<ruby>案内<rt>あんない</rt></ruby>を<ruby>立<rt>た</rt></ruby>てたりしています。",
+              "itemType": "short-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>4",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "この<ruby>人<rt>ひと</rt></ruby>が<ruby>英語<rt>えいご</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けられたのはなぜですか。",
+              "options": [
+                "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>続<rt>つづ</rt></ruby>けるように<ruby>言<rt>い</rt></ruby>われたから",
+                "<ruby>友<rt>とも</rt></ruby>だちと<ruby>競争<rt>きょうそう</rt></ruby>したかったから",
+                "<ruby>留学<rt>りゅうがく</rt></ruby>したいと<ruby>思<rt>おも</rt></ruby>ったから",
+                "<ruby>英語<rt>えいご</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>が<ruby>好<rt>す</rt></ruby>きだったから"
               ],
               "answer": 0,
-              "explanation": "本文に「見続けると 時間を 忘れて しまう という 問題も あります」とあります。",
-              "passage": "<ruby>近年<rt>きんねん</rt></ruby>、<ruby>多<rt>おお</rt></ruby>くの <ruby>人<rt>ひと</rt></ruby>が スマートフォンで <ruby>動画<rt>どうが</rt></ruby>を <ruby>見<rt>み</rt></ruby>る ように なりました。<ruby>動画<rt>どうが</rt></ruby>は <ruby>短<rt>みじか</rt></ruby>い <ruby>時間<rt>じかん</rt></ruby>で <ruby>情報<rt>じょうほう</rt></ruby>が <ruby>得<rt>え</rt></ruby>られるので <ruby>便利<rt>べんり</rt></ruby>ですが、<ruby>見<rt>み</rt></ruby><ruby>続<rt>つづ</rt></ruby>けると <ruby>時間<rt>じかん</rt></ruby>を <ruby>忘<rt>わす</rt></ruby>れて しまう という <ruby>問題<rt>もんだい</rt></ruby>も あります。<ruby>特<rt>とく</rt></ruby>に <ruby>夜<rt>よる</rt></ruby>、<ruby>寝<rt>ね</rt></ruby>る <ruby>前<rt>まえ</rt></ruby>に <ruby>見<rt>み</rt></ruby>ると、<ruby>眠<rt>ねむ</rt></ruby>れなく なる ことが あります。<ruby>大切<rt>たいせつ</rt></ruby>なのは、<ruby>見<rt>み</rt></ruby>る <ruby>時間<rt>じかん</rt></ruby>を <ruby>決<rt>き</rt></ruby>める ことです。"
+              "explanation": "Guru kelasnya menasihati agar ia terus berlatih meskipun hanya sepuluh menit setiap hari.",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>高校生<rt>こうこうせい</rt></ruby>のとき、<ruby>英語<rt>えいご</rt></ruby>がとても<ruby>苦手<rt>にがて</rt></ruby>でした。テストの<ruby>点<rt>てん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くて、<ruby>何度<rt>なんど</rt></ruby>もやめたいと<ruby>思<rt>おも</rt></ruby>いました。そんなとき、<ruby>担任<rt>たんにん</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>が「<ruby>毎日<rt>まいにち</rt></ruby><ruby>十分<rt>じゅっぷん</rt></ruby>だけでもいいから<ruby>続<rt>つづ</rt></ruby>けなさい」と<ruby>言<rt>い</rt></ruby>ってくれました。それから、<ruby>私<rt>わたし</rt></ruby>は<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>必<rt>かなら</rt></ruby>ず<ruby>十分間<rt>じゅっぷんかん</rt></ruby><ruby>英語<rt>えいご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>むようにしました。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>知<rt>し</rt></ruby>らない<ruby>単語<rt>たんご</rt></ruby>ばかりで<ruby>大変<rt>たいへん</rt></ruby>でしたが、<ruby>三<rt>さん</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>たつと、<ruby>読<rt>よ</rt></ruby>める<ruby>文<rt>ぶん</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>増<rt>ふ</rt></ruby>えてきました。<ruby>一年後<rt>いちねんご</rt></ruby>、<ruby>英語<rt>えいご</rt></ruby>のテストでいい<ruby>点<rt>てん</rt></ruby>が<ruby>取<rt>と</rt></ruby>れるようになりました。",
+              "itemType": "short-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>4",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "このパン<ruby>屋<rt>や</rt></ruby>のパンはどうして<ruby>人気<rt>にんき</rt></ruby>があるのですか。",
+              "options": [
+                "<ruby>安<rt>やす</rt></ruby>いのに、おいしいから",
+                "<ruby>高<rt>たか</rt></ruby>いが<ruby>珍<rt>めずら</rt></ruby>しいから",
+                "<ruby>店<rt>みせ</rt></ruby>が<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにあるから",
+                "<ruby>昼<rt>ひる</rt></ruby>までたくさん<ruby>売<rt>う</rt></ruby>っているから"
+              ],
+              "answer": 0,
+              "explanation": "Teks menyebutkan bahwa meskipun harganya murah, rotinya terkenal sangat enak.",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>の<ruby>住<rt>す</rt></ruby>むアパートの<ruby>近<rt>ちか</rt></ruby>くに、<ruby>小<rt>ちい</rt></ruby>さなパン<ruby>屋<rt>や</rt></ruby>があります。<ruby>朝<rt>あさ</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>開店<rt>かいてん</rt></ruby>しますが、<ruby>昼<rt>ひる</rt></ruby>ごろにはほとんど<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れてしまいます。そこのパンは<ruby>値段<rt>ねだん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>いのに、とてもおいしいと<ruby>評判<rt>ひょうばん</rt></ruby>です。<ruby>店長<rt>てんちょう</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>四時<rt>よじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて、<ruby>一<rt>ひと</rt></ruby>つ<ruby>一<rt>ひと</rt></ruby>つ<ruby>手<rt>て</rt></ruby>でパンを<ruby>作<rt>つく</rt></ruby>っているそうです。<ruby>私<rt>わたし</rt></ruby>も<ruby>週<rt>しゅう</rt></ruby>に<ruby>二回<rt>にかい</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きて<ruby>買<rt>か</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きます。<ruby>焼<rt>や</rt></ruby>きたてのパンはにおいがとてもよくて、<ruby>店<rt>みせ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>るだけでもおなかがすいてきます。<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>には<ruby>店<rt>みせ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>長<rt>なが</rt></ruby>い<ruby>行列<rt>ぎょうれつ</rt></ruby>ができることもあります。<ruby>先週<rt>せんしゅう</rt></ruby>、<ruby>初<rt>はじ</rt></ruby>めて<ruby>店<rt>みせ</rt></ruby>でパン<ruby>作<rt>づく</rt></ruby>りの<ruby>体験<rt>たいけん</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>しました。<ruby>教<rt>おし</rt></ruby>えてもらったのは、パンを<ruby>丸<rt>まる</rt></ruby>い<ruby>形<rt>かたち</rt></ruby>にする<ruby>作業<rt>さぎょう</rt></ruby>でした。<ruby>思<rt>おも</rt></ruby>ったより<ruby>難<rt>むずか</rt></ruby>しかったですが、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ったパンの<ruby>味<rt>あじ</rt></ruby>は<ruby>特別<rt>とくべつ</rt></ruby>でした。<ruby>今度<rt>こんど</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>でも<ruby>作<rt>つく</rt></ruby>ってみたいと<ruby>思<rt>おも</rt></ruby>っています。",
+              "itemType": "mid-size-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "<ruby>店長<rt>てんちょう</rt></ruby>について、<ruby>正<rt>ただ</rt></ruby>しいものはどれですか。",
+              "options": [
+                "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きて<ruby>手<rt>て</rt></ruby>でパンを<ruby>作<rt>つく</rt></ruby>っている",
+                "パンは<ruby>機械<rt>きかい</rt></ruby>で<ruby>作<rt>つく</rt></ruby>っている",
+                "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に<ruby>店<rt>みせ</rt></ruby>を<ruby>開<rt>あ</rt></ruby>ける",
+                "<ruby>週<rt>しゅう</rt></ruby>に<ruby>二回<rt>にかい</rt></ruby>しか<ruby>店<rt>みせ</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けない"
+              ],
+              "answer": 0,
+              "explanation": "Menurut teks, pemilik toko bangun jam empat pagi dan membuat roti satu per satu dengan tangan.",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>の<ruby>住<rt>す</rt></ruby>むアパートの<ruby>近<rt>ちか</rt></ruby>くに、<ruby>小<rt>ちい</rt></ruby>さなパン<ruby>屋<rt>や</rt></ruby>があります。<ruby>朝<rt>あさ</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>開店<rt>かいてん</rt></ruby>しますが、<ruby>昼<rt>ひる</rt></ruby>ごろにはほとんど<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れてしまいます。そこのパンは<ruby>値段<rt>ねだん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>いのに、とてもおいしいと<ruby>評判<rt>ひょうばん</rt></ruby>です。<ruby>店長<rt>てんちょう</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>四時<rt>よじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて、<ruby>一<rt>ひと</rt></ruby>つ<ruby>一<rt>ひと</rt></ruby>つ<ruby>手<rt>て</rt></ruby>でパンを<ruby>作<rt>つく</rt></ruby>っているそうです。<ruby>私<rt>わたし</rt></ruby>も<ruby>週<rt>しゅう</rt></ruby>に<ruby>二回<rt>にかい</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きて<ruby>買<rt>か</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きます。<ruby>焼<rt>や</rt></ruby>きたてのパンはにおいがとてもよくて、<ruby>店<rt>みせ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>るだけでもおなかがすいてきます。<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>には<ruby>店<rt>みせ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>長<rt>なが</rt></ruby>い<ruby>行列<rt>ぎょうれつ</rt></ruby>ができることもあります。<ruby>先週<rt>せんしゅう</rt></ruby>、<ruby>初<rt>はじ</rt></ruby>めて<ruby>店<rt>みせ</rt></ruby>でパン<ruby>作<rt>づく</rt></ruby>りの<ruby>体験<rt>たいけん</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>しました。<ruby>教<rt>おし</rt></ruby>えてもらったのは、パンを<ruby>丸<rt>まる</rt></ruby>い<ruby>形<rt>かたち</rt></ruby>にする<ruby>作業<rt>さぎょう</rt></ruby>でした。<ruby>思<rt>おも</rt></ruby>ったより<ruby>難<rt>むずか</rt></ruby>しかったですが、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ったパンの<ruby>味<rt>あじ</rt></ruby>は<ruby>特別<rt>とくべつ</rt></ruby>でした。<ruby>今度<rt>こんど</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>でも<ruby>作<rt>つく</rt></ruby>ってみたいと<ruby>思<rt>おも</rt></ruby>っています。",
+              "itemType": "mid-size-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>先週<rt>せんしゅう</rt></ruby>、パン<ruby>屋<rt>や</rt></ruby>で<ruby>何<rt>なに</rt></ruby>をしましたか。",
+              "options": [
+                "パンを<ruby>売<rt>う</rt></ruby>るお<ruby>手伝<rt>てつだ</rt></ruby>いをした",
+                "<ruby>店<rt>みせ</rt></ruby>の<ruby>掃除<rt>そうじ</rt></ruby>を<ruby>手伝<rt>てつだ</rt></ruby>った",
+                "パン<ruby>作<rt>づく</rt></ruby>りの<ruby>体験<rt>たいけん</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>した",
+                "<ruby>新<rt>あたら</rt></ruby>しいパンを<ruby>考<rt>かんが</rt></ruby>えた"
+              ],
+              "answer": 2,
+              "explanation": "Minggu lalu penulis pertama kali mengikuti pengalaman membuat roti di toko itu.",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>の<ruby>住<rt>す</rt></ruby>むアパートの<ruby>近<rt>ちか</rt></ruby>くに、<ruby>小<rt>ちい</rt></ruby>さなパン<ruby>屋<rt>や</rt></ruby>があります。<ruby>朝<rt>あさ</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>開店<rt>かいてん</rt></ruby>しますが、<ruby>昼<rt>ひる</rt></ruby>ごろにはほとんど<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れてしまいます。そこのパンは<ruby>値段<rt>ねだん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>いのに、とてもおいしいと<ruby>評判<rt>ひょうばん</rt></ruby>です。<ruby>店長<rt>てんちょう</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>四時<rt>よじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて、<ruby>一<rt>ひと</rt></ruby>つ<ruby>一<rt>ひと</rt></ruby>つ<ruby>手<rt>て</rt></ruby>でパンを<ruby>作<rt>つく</rt></ruby>っているそうです。<ruby>私<rt>わたし</rt></ruby>も<ruby>週<rt>しゅう</rt></ruby>に<ruby>二回<rt>にかい</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きて<ruby>買<rt>か</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きます。<ruby>焼<rt>や</rt></ruby>きたてのパンはにおいがとてもよくて、<ruby>店<rt>みせ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>るだけでもおなかがすいてきます。<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>には<ruby>店<rt>みせ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>長<rt>なが</rt></ruby>い<ruby>行列<rt>ぎょうれつ</rt></ruby>ができることもあります。<ruby>先週<rt>せんしゅう</rt></ruby>、<ruby>初<rt>はじ</rt></ruby>めて<ruby>店<rt>みせ</rt></ruby>でパン<ruby>作<rt>づく</rt></ruby>りの<ruby>体験<rt>たいけん</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>しました。<ruby>教<rt>おし</rt></ruby>えてもらったのは、パンを<ruby>丸<rt>まる</rt></ruby>い<ruby>形<rt>かたち</rt></ruby>にする<ruby>作業<rt>さぎょう</rt></ruby>でした。<ruby>思<rt>おも</rt></ruby>ったより<ruby>難<rt>むずか</rt></ruby>しかったですが、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ったパンの<ruby>味<rt>あじ</rt></ruby>は<ruby>特別<rt>とくべつ</rt></ruby>でした。<ruby>今度<rt>こんど</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>でも<ruby>作<rt>つく</rt></ruby>ってみたいと<ruby>思<rt>おも</rt></ruby>っています。",
+              "itemType": "mid-size-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "この<ruby>人<rt>ひと</rt></ruby>が<ruby>日本<rt>にほん</rt></ruby>で<ruby>最初<rt>さいしょ</rt></ruby>に<ruby>困<rt>こま</rt></ruby>ったことは<ruby>何<rt>なに</rt></ruby>ですか。",
+              "options": [
+                "<ruby>料理<rt>りょうり</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>",
+                "ゴミの<ruby>出<rt>だ</rt></ruby>し<ruby>方<rt>かた</rt></ruby>",
+                "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>会話<rt>かいわ</rt></ruby>",
+                "<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>乗<rt>の</rt></ruby>り<ruby>方<rt>かた</rt></ruby>"
+              ],
+              "answer": 1,
+              "explanation": "Teks menyebutkan bahwa hal pertama yang membuatnya kesulitan di Jepang adalah cara membuang sampah.",
+              "passage": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>て<ruby>最初<rt>さいしょ</rt></ruby>に<ruby>困<rt>こま</rt></ruby>ったことは、ゴミの<ruby>出<rt>だ</rt></ruby>し<ruby>方<rt>かた</rt></ruby>でした。<ruby>私<rt>わたし</rt></ruby>の<ruby>国<rt>くに</rt></ruby>では、<ruby>燃<rt>も</rt></ruby>えるゴミを<ruby>毎日<rt>まいにち</rt></ruby><ruby>出<rt>だ</rt></ruby>していましたが、<ruby>日本<rt>にほん</rt></ruby>では<ruby>決<rt>き</rt></ruby>まった<ruby>日<rt>ひ</rt></ruby>にだけ<ruby>出<rt>だ</rt></ruby>さなければなりません。また、プラスチックや<ruby>紙<rt>かみ</rt></ruby>、びんなど、<ruby>種類<rt>しゅるい</rt></ruby>ごとに<ruby>分<rt>わ</rt></ruby>けてあることにも<ruby>驚<rt>おどろ</rt></ruby>きました。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>間違<rt>まちが</rt></ruby>えてばかりいて、アパートの<ruby>管理人<rt>かんりにん</rt></ruby>さんに<ruby>何度<rt>なんど</rt></ruby>も<ruby>注意<rt>ちゅうい</rt></ruby>されました。しかし、<ruby>管理人<rt>かんりにん</rt></ruby>さんが<ruby>写真<rt>しゃしん</rt></ruby>つきの<ruby>分<rt>わ</rt></ruby>かりやすい<ruby>表<rt>ひょう</rt></ruby>をくれたので、だんだん<ruby>分<rt>わ</rt></ruby>かるようになりました。<ruby>今<rt>いま</rt></ruby>では、アパートの<ruby>新<rt>あたら</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてあげることもできます。<ruby>先月<rt>せんげつ</rt></ruby>、<ruby>町<rt>まち</rt></ruby>の<ruby>説明会<rt>せつめいかい</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>して、ゴミを<ruby>減<rt>へ</rt></ruby>らす<ruby>工夫<rt>くふう</rt></ruby>についても<ruby>学<rt>まな</rt></ruby>びました。<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>のときは、マイバッグを<ruby>持<rt>も</rt></ruby>っていくようにしています。<ruby>面倒<rt>めんどう</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>うこともありますが、みんなで<ruby>協力<rt>きょうりょく</rt></ruby>すれば、<ruby>町<rt>まち</rt></ruby>がきれいになると<ruby>感<rt>かん</rt></ruby>じています。",
+              "itemType": "mid-size-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "この<ruby>人<rt>ひと</rt></ruby>はどうしてゴミの<ruby>出<rt>だ</rt></ruby>し<ruby>方<rt>かた</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かるようになりましたか。",
+              "options": [
+                "<ruby>国<rt>くに</rt></ruby>の<ruby>友<rt>とも</rt></ruby>だちに<ruby>聞<rt>き</rt></ruby>いたから",
+                "<ruby>管理人<rt>かんりにん</rt></ruby>さんに<ruby>写真<rt>しゃしん</rt></ruby>つきの<ruby>表<rt>ひょう</rt></ruby>をもらったから",
+                "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>学校<rt>がっこう</rt></ruby>で<ruby>習<rt>なら</rt></ruby>ったから",
+                "<ruby>自分<rt>じぶん</rt></ruby>でインターネットで<ruby>調<rt>しら</rt></ruby>べたから"
+              ],
+              "answer": 1,
+              "explanation": "Pengelola apartemen memberinya tabel bergambar yang mudah dipahami, sehingga ia perlahan-lahan mengerti.",
+              "passage": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>て<ruby>最初<rt>さいしょ</rt></ruby>に<ruby>困<rt>こま</rt></ruby>ったことは、ゴミの<ruby>出<rt>だ</rt></ruby>し<ruby>方<rt>かた</rt></ruby>でした。<ruby>私<rt>わたし</rt></ruby>の<ruby>国<rt>くに</rt></ruby>では、<ruby>燃<rt>も</rt></ruby>えるゴミを<ruby>毎日<rt>まいにち</rt></ruby><ruby>出<rt>だ</rt></ruby>していましたが、<ruby>日本<rt>にほん</rt></ruby>では<ruby>決<rt>き</rt></ruby>まった<ruby>日<rt>ひ</rt></ruby>にだけ<ruby>出<rt>だ</rt></ruby>さなければなりません。また、プラスチックや<ruby>紙<rt>かみ</rt></ruby>、びんなど、<ruby>種類<rt>しゅるい</rt></ruby>ごとに<ruby>分<rt>わ</rt></ruby>けてあることにも<ruby>驚<rt>おどろ</rt></ruby>きました。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>間違<rt>まちが</rt></ruby>えてばかりいて、アパートの<ruby>管理人<rt>かんりにん</rt></ruby>さんに<ruby>何度<rt>なんど</rt></ruby>も<ruby>注意<rt>ちゅうい</rt></ruby>されました。しかし、<ruby>管理人<rt>かんりにん</rt></ruby>さんが<ruby>写真<rt>しゃしん</rt></ruby>つきの<ruby>分<rt>わ</rt></ruby>かりやすい<ruby>表<rt>ひょう</rt></ruby>をくれたので、だんだん<ruby>分<rt>わ</rt></ruby>かるようになりました。<ruby>今<rt>いま</rt></ruby>では、アパートの<ruby>新<rt>あたら</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてあげることもできます。<ruby>先月<rt>せんげつ</rt></ruby>、<ruby>町<rt>まち</rt></ruby>の<ruby>説明会<rt>せつめいかい</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>して、ゴミを<ruby>減<rt>へ</rt></ruby>らす<ruby>工夫<rt>くふう</rt></ruby>についても<ruby>学<rt>まな</rt></ruby>びました。<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>のときは、マイバッグを<ruby>持<rt>も</rt></ruby>っていくようにしています。<ruby>面倒<rt>めんどう</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>うこともありますが、みんなで<ruby>協力<rt>きょうりょく</rt></ruby>すれば、<ruby>町<rt>まち</rt></ruby>がきれいになると<ruby>感<rt>かん</rt></ruby>じています。",
+              "itemType": "mid-size-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>のとき、どうしていますか。",
+              "options": [
+                "いつも<ruby>新<rt>あたら</rt></ruby>しいふくろを<ruby>買<rt>か</rt></ruby>う",
+                "ゴミを<ruby>家<rt>いえ</rt></ruby>に<ruby>持<rt>も</rt></ruby>って<ruby>帰<rt>かえ</rt></ruby>る",
+                "マイバッグを<ruby>持<rt>も</rt></ruby>っていく",
+                "<ruby>説明会<rt>せつめいかい</rt></ruby>に<ruby>行<rt>い</rt></ruby>かない"
+              ],
+              "answer": 2,
+              "explanation": "Sejak mengikuti penjelasan tentang mengurangi sampah, ia berusaha membawa tas belanja sendiri.",
+              "passage": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>て<ruby>最初<rt>さいしょ</rt></ruby>に<ruby>困<rt>こま</rt></ruby>ったことは、ゴミの<ruby>出<rt>だ</rt></ruby>し<ruby>方<rt>かた</rt></ruby>でした。<ruby>私<rt>わたし</rt></ruby>の<ruby>国<rt>くに</rt></ruby>では、<ruby>燃<rt>も</rt></ruby>えるゴミを<ruby>毎日<rt>まいにち</rt></ruby><ruby>出<rt>だ</rt></ruby>していましたが、<ruby>日本<rt>にほん</rt></ruby>では<ruby>決<rt>き</rt></ruby>まった<ruby>日<rt>ひ</rt></ruby>にだけ<ruby>出<rt>だ</rt></ruby>さなければなりません。また、プラスチックや<ruby>紙<rt>かみ</rt></ruby>、びんなど、<ruby>種類<rt>しゅるい</rt></ruby>ごとに<ruby>分<rt>わ</rt></ruby>けてあることにも<ruby>驚<rt>おどろ</rt></ruby>きました。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>間違<rt>まちが</rt></ruby>えてばかりいて、アパートの<ruby>管理人<rt>かんりにん</rt></ruby>さんに<ruby>何度<rt>なんど</rt></ruby>も<ruby>注意<rt>ちゅうい</rt></ruby>されました。しかし、<ruby>管理人<rt>かんりにん</rt></ruby>さんが<ruby>写真<rt>しゃしん</rt></ruby>つきの<ruby>分<rt>わ</rt></ruby>かりやすい<ruby>表<rt>ひょう</rt></ruby>をくれたので、だんだん<ruby>分<rt>わ</rt></ruby>かるようになりました。<ruby>今<rt>いま</rt></ruby>では、アパートの<ruby>新<rt>あたら</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてあげることもできます。<ruby>先月<rt>せんげつ</rt></ruby>、<ruby>町<rt>まち</rt></ruby>の<ruby>説明会<rt>せつめいかい</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>して、ゴミを<ruby>減<rt>へ</rt></ruby>らす<ruby>工夫<rt>くふう</rt></ruby>についても<ruby>学<rt>まな</rt></ruby>びました。<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>のときは、マイバッグを<ruby>持<rt>も</rt></ruby>っていくようにしています。<ruby>面倒<rt>めんどう</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>うこともありますが、みんなで<ruby>協力<rt>きょうりょく</rt></ruby>すれば、<ruby>町<rt>まち</rt></ruby>がきれいになると<ruby>感<rt>かん</rt></ruby>じています。",
+              "itemType": "mid-size-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>本屋<rt>ほんや</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いて、<ruby>何<rt>なに</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かるようになりましたか。",
+              "options": [
+                "お<ruby>金<rt>かね</rt></ruby>の<ruby>借<rt>か</rt></ruby>り<ruby>方<rt>かた</rt></ruby>",
+                "<ruby>店<rt>みせ</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>の<ruby>選<rt>えら</rt></ruby>び<ruby>方<rt>かた</rt></ruby>",
+                "<ruby>本<rt>ほん</rt></ruby>の<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>",
+                "<ruby>本<rt>ほん</rt></ruby>の<ruby>並<rt>なら</rt></ruby>べ<ruby>方<rt>かた</rt></ruby>やお<ruby>客<rt>きゃく</rt></ruby>さんへの<ruby>対応<rt>たいおう</rt></ruby>"
+              ],
+              "answer": 3,
+              "explanation": "Teks menyebutkan bahwa ia menjadi mengerti cara menata buku dan cara melayani pelanggan.",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>大学生<rt>だいがくせい</rt></ruby>のとき、アルバイトで<ruby>本屋<rt>ほんや</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いていました。<ruby>最初<rt>さいしょ</rt></ruby>はお<ruby>客<rt>きゃく</rt></ruby>さんに<ruby>本<rt>ほん</rt></ruby>を<ruby>探<rt>さが</rt></ruby>すのを<ruby>手伝<rt>てつだ</rt></ruby>うだけで<ruby>精一杯<rt>せいいっぱい</rt></ruby>で、<ruby>一日<rt>いちにち</rt></ruby>が<ruby>終<rt>お</rt></ruby>わるとへとへとになりました。しかし、<ruby>働<rt>はたら</rt></ruby>いているうちに、<ruby>本<rt>ほん</rt></ruby>の<ruby>並<rt>なら</rt></ruby>べ<ruby>方<rt>かた</rt></ruby>やお<ruby>客<rt>きゃく</rt></ruby>さんへの<ruby>対応<rt>たいおう</rt></ruby>のしかたが<ruby>分<rt>わ</rt></ruby>かるようになりました。<ruby>特<rt>とく</rt></ruby>に<ruby>勉強<rt>べんきょう</rt></ruby>になったのは、お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>何<rt>なに</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しているのかを、すぐに<ruby>聞<rt>き</rt></ruby>けるようになったことです。ある<ruby>日<rt>ひ</rt></ruby>、<ruby>一人<rt>ひとり</rt></ruby>のおばあさんが「<ruby>昔<rt>むかし</rt></ruby><ruby>読<rt>よ</rt></ruby>んだ<ruby>絵本<rt>えほん</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby><ruby>読<rt>よ</rt></ruby>みたい」と<ruby>言<rt>い</rt></ruby>って<ruby>来<rt>き</rt></ruby>ました。<ruby>私<rt>わたし</rt></ruby>はタイトルも<ruby>作家<rt>さっか</rt></ruby>も<ruby>分<rt>わ</rt></ruby>からなかったので、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>本棚<rt>ほんだな</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しました。<ruby>三十分<rt>さんじゅっぷん</rt></ruby>ほど<ruby>探<rt>さが</rt></ruby>して、やっと<ruby>見<rt>み</rt></ruby>つかったとき、おばあさんはとても<ruby>喜<rt>よろこ</rt></ruby>んでくれました。この<ruby>経験<rt>けいけん</rt></ruby>から、<ruby>本<rt>ほん</rt></ruby>を<ruby>売<rt>う</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>は、<ruby>本<rt>ほん</rt></ruby>だけでなく<ruby>人<rt>ひと</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちも<ruby>大切<rt>たいせつ</rt></ruby>にしていると<ruby>感<rt>かん</rt></ruby>じました。<ruby>今<rt>いま</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をしていますが、そのときの<ruby>経験<rt>けいけん</rt></ruby>は<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>っていると<ruby>感<rt>かん</rt></ruby>じています。",
+              "itemType": "mid-size-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "この<ruby>人<rt>ひと</rt></ruby>が<ruby>働<rt>はたら</rt></ruby>き<ruby>始<rt>はじ</rt></ruby>めたころ、どうでしたか。",
+              "options": [
+                "<ruby>仕事<rt>しごと</rt></ruby>にすぐ<ruby>慣<rt>な</rt></ruby>れて<ruby>楽<rt>らく</rt></ruby>だった",
+                "お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>手伝<rt>てつだ</rt></ruby>いだけで<ruby>精一杯<rt>せいいっぱい</rt></ruby>だった",
+                "<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む<ruby>時間<rt>じかん</rt></ruby>がたくさんあった",
+                "<ruby>店長<rt>てんちょう</rt></ruby>に<ruby>怒<rt>おこ</rt></ruby>られてばかりいた"
+              ],
+              "answer": 1,
+              "explanation": "Pada awal bekerja, ia sudah kewalahan hanya dengan membantu pelanggan mencari buku.",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>大学生<rt>だいがくせい</rt></ruby>のとき、アルバイトで<ruby>本屋<rt>ほんや</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いていました。<ruby>最初<rt>さいしょ</rt></ruby>はお<ruby>客<rt>きゃく</rt></ruby>さんに<ruby>本<rt>ほん</rt></ruby>を<ruby>探<rt>さが</rt></ruby>すのを<ruby>手伝<rt>てつだ</rt></ruby>うだけで<ruby>精一杯<rt>せいいっぱい</rt></ruby>で、<ruby>一日<rt>いちにち</rt></ruby>が<ruby>終<rt>お</rt></ruby>わるとへとへとになりました。しかし、<ruby>働<rt>はたら</rt></ruby>いているうちに、<ruby>本<rt>ほん</rt></ruby>の<ruby>並<rt>なら</rt></ruby>べ<ruby>方<rt>かた</rt></ruby>やお<ruby>客<rt>きゃく</rt></ruby>さんへの<ruby>対応<rt>たいおう</rt></ruby>のしかたが<ruby>分<rt>わ</rt></ruby>かるようになりました。<ruby>特<rt>とく</rt></ruby>に<ruby>勉強<rt>べんきょう</rt></ruby>になったのは、お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>何<rt>なに</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しているのかを、すぐに<ruby>聞<rt>き</rt></ruby>けるようになったことです。ある<ruby>日<rt>ひ</rt></ruby>、<ruby>一人<rt>ひとり</rt></ruby>のおばあさんが「<ruby>昔<rt>むかし</rt></ruby><ruby>読<rt>よ</rt></ruby>んだ<ruby>絵本<rt>えほん</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby><ruby>読<rt>よ</rt></ruby>みたい」と<ruby>言<rt>い</rt></ruby>って<ruby>来<rt>き</rt></ruby>ました。<ruby>私<rt>わたし</rt></ruby>はタイトルも<ruby>作家<rt>さっか</rt></ruby>も<ruby>分<rt>わ</rt></ruby>からなかったので、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>本棚<rt>ほんだな</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しました。<ruby>三十分<rt>さんじゅっぷん</rt></ruby>ほど<ruby>探<rt>さが</rt></ruby>して、やっと<ruby>見<rt>み</rt></ruby>つかったとき、おばあさんはとても<ruby>喜<rt>よろこ</rt></ruby>んでくれました。この<ruby>経験<rt>けいけん</rt></ruby>から、<ruby>本<rt>ほん</rt></ruby>を<ruby>売<rt>う</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>は、<ruby>本<rt>ほん</rt></ruby>だけでなく<ruby>人<rt>ひと</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちも<ruby>大切<rt>たいせつ</rt></ruby>にしていると<ruby>感<rt>かん</rt></ruby>じました。<ruby>今<rt>いま</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をしていますが、そのときの<ruby>経験<rt>けいけん</rt></ruby>は<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>っていると<ruby>感<rt>かん</rt></ruby>じています。",
+              "itemType": "mid-size-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "おばあさんは<ruby>何<rt>なに</rt></ruby>を<ruby>探<rt>さが</rt></ruby>していましたか。",
+              "options": [
+                "<ruby>昔<rt>むかし</rt></ruby><ruby>読<rt>よ</rt></ruby>んだ<ruby>絵本<rt>えほん</rt></ruby>",
+                "<ruby>新<rt>あたら</rt></ruby>しい<ruby>辞書<rt>じしょ</rt></ruby>",
+                "<ruby>旅行<rt>りょこう</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>",
+                "<ruby>子供<rt>こども</rt></ruby>の<ruby>教科書<rt>きょうかしょ</rt></ruby>"
+              ],
+              "answer": 0,
+              "explanation": "Nenek itu datang ingin membaca lagi buku gambar yang dulu pernah dibacanya.",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>大学生<rt>だいがくせい</rt></ruby>のとき、アルバイトで<ruby>本屋<rt>ほんや</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いていました。<ruby>最初<rt>さいしょ</rt></ruby>はお<ruby>客<rt>きゃく</rt></ruby>さんに<ruby>本<rt>ほん</rt></ruby>を<ruby>探<rt>さが</rt></ruby>すのを<ruby>手伝<rt>てつだ</rt></ruby>うだけで<ruby>精一杯<rt>せいいっぱい</rt></ruby>で、<ruby>一日<rt>いちにち</rt></ruby>が<ruby>終<rt>お</rt></ruby>わるとへとへとになりました。しかし、<ruby>働<rt>はたら</rt></ruby>いているうちに、<ruby>本<rt>ほん</rt></ruby>の<ruby>並<rt>なら</rt></ruby>べ<ruby>方<rt>かた</rt></ruby>やお<ruby>客<rt>きゃく</rt></ruby>さんへの<ruby>対応<rt>たいおう</rt></ruby>のしかたが<ruby>分<rt>わ</rt></ruby>かるようになりました。<ruby>特<rt>とく</rt></ruby>に<ruby>勉強<rt>べんきょう</rt></ruby>になったのは、お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>何<rt>なに</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しているのかを、すぐに<ruby>聞<rt>き</rt></ruby>けるようになったことです。ある<ruby>日<rt>ひ</rt></ruby>、<ruby>一人<rt>ひとり</rt></ruby>のおばあさんが「<ruby>昔<rt>むかし</rt></ruby><ruby>読<rt>よ</rt></ruby>んだ<ruby>絵本<rt>えほん</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby><ruby>読<rt>よ</rt></ruby>みたい」と<ruby>言<rt>い</rt></ruby>って<ruby>来<rt>き</rt></ruby>ました。<ruby>私<rt>わたし</rt></ruby>はタイトルも<ruby>作家<rt>さっか</rt></ruby>も<ruby>分<rt>わ</rt></ruby>からなかったので、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>本棚<rt>ほんだな</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しました。<ruby>三十分<rt>さんじゅっぷん</rt></ruby>ほど<ruby>探<rt>さが</rt></ruby>して、やっと<ruby>見<rt>み</rt></ruby>つかったとき、おばあさんはとても<ruby>喜<rt>よろこ</rt></ruby>んでくれました。この<ruby>経験<rt>けいけん</rt></ruby>から、<ruby>本<rt>ほん</rt></ruby>を<ruby>売<rt>う</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>は、<ruby>本<rt>ほん</rt></ruby>だけでなく<ruby>人<rt>ひと</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちも<ruby>大切<rt>たいせつ</rt></ruby>にしていると<ruby>感<rt>かん</rt></ruby>じました。<ruby>今<rt>いま</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をしていますが、そのときの<ruby>経験<rt>けいけん</rt></ruby>は<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>っていると<ruby>感<rt>かん</rt></ruby>じています。",
+              "itemType": "mid-size-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "この<ruby>経験<rt>けいけん</rt></ruby>から、この<ruby>人<rt>ひと</rt></ruby>は<ruby>何<rt>なに</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じましたか。",
+              "options": [
+                "<ruby>本<rt>ほん</rt></ruby>を<ruby>売<rt>う</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>は<ruby>楽<rt>らく</rt></ruby>ではない",
+                "<ruby>本<rt>ほん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>をもっと<ruby>安<rt>やす</rt></ruby>くするべきだ",
+                "<ruby>本<rt>ほん</rt></ruby>を<ruby>売<rt>う</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>は<ruby>人<rt>ひと</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちも<ruby>大切<rt>たいせつ</rt></ruby>にしている",
+                "<ruby>本屋<rt>ほんや</rt></ruby>はもう<ruby>必要<rt>ひつよう</rt></ruby>ない"
+              ],
+              "answer": 2,
+              "explanation": "Ia merasa pekerjaan menjual buku tidak hanya soal buku, tetapi juga memperhatikan perasaan orang lain.",
+              "passage": "<ruby>私<rt>わたし</rt></ruby>は<ruby>大学生<rt>だいがくせい</rt></ruby>のとき、アルバイトで<ruby>本屋<rt>ほんや</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いていました。<ruby>最初<rt>さいしょ</rt></ruby>はお<ruby>客<rt>きゃく</rt></ruby>さんに<ruby>本<rt>ほん</rt></ruby>を<ruby>探<rt>さが</rt></ruby>すのを<ruby>手伝<rt>てつだ</rt></ruby>うだけで<ruby>精一杯<rt>せいいっぱい</rt></ruby>で、<ruby>一日<rt>いちにち</rt></ruby>が<ruby>終<rt>お</rt></ruby>わるとへとへとになりました。しかし、<ruby>働<rt>はたら</rt></ruby>いているうちに、<ruby>本<rt>ほん</rt></ruby>の<ruby>並<rt>なら</rt></ruby>べ<ruby>方<rt>かた</rt></ruby>やお<ruby>客<rt>きゃく</rt></ruby>さんへの<ruby>対応<rt>たいおう</rt></ruby>のしかたが<ruby>分<rt>わ</rt></ruby>かるようになりました。<ruby>特<rt>とく</rt></ruby>に<ruby>勉強<rt>べんきょう</rt></ruby>になったのは、お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>何<rt>なに</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しているのかを、すぐに<ruby>聞<rt>き</rt></ruby>けるようになったことです。ある<ruby>日<rt>ひ</rt></ruby>、<ruby>一人<rt>ひとり</rt></ruby>のおばあさんが「<ruby>昔<rt>むかし</rt></ruby><ruby>読<rt>よ</rt></ruby>んだ<ruby>絵本<rt>えほん</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby><ruby>読<rt>よ</rt></ruby>みたい」と<ruby>言<rt>い</rt></ruby>って<ruby>来<rt>き</rt></ruby>ました。<ruby>私<rt>わたし</rt></ruby>はタイトルも<ruby>作家<rt>さっか</rt></ruby>も<ruby>分<rt>わ</rt></ruby>からなかったので、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>本棚<rt>ほんだな</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しました。<ruby>三十分<rt>さんじゅっぷん</rt></ruby>ほど<ruby>探<rt>さが</rt></ruby>して、やっと<ruby>見<rt>み</rt></ruby>つかったとき、おばあさんはとても<ruby>喜<rt>よろこ</rt></ruby>んでくれました。この<ruby>経験<rt>けいけん</rt></ruby>から、<ruby>本<rt>ほん</rt></ruby>を<ruby>売<rt>う</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>は、<ruby>本<rt>ほん</rt></ruby>だけでなく<ruby>人<rt>ひと</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちも<ruby>大切<rt>たいせつ</rt></ruby>にしていると<ruby>感<rt>かん</rt></ruby>じました。<ruby>今<rt>いま</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をしていますが、そのときの<ruby>経験<rt>けいけん</rt></ruby>は<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>っていると<ruby>感<rt>かん</rt></ruby>じています。",
+              "itemType": "mid-size-passage",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>5",
+              "instruction": "次の<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "このイベントに<ruby>参加<rt>さんか</rt></ruby>するためにしなければならないことは<ruby>何<rt>なに</rt></ruby>ですか。",
+              "options": [
+                "<ruby>体育館<rt>たいいくかん</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>する",
+                "ホームページから<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む",
+                "<ruby>運動<rt>うんどう</rt></ruby>の<ruby>服<rt>ふく</rt></ruby>をかりる",
+                "<ruby>当日<rt>とうじつ</rt></ruby>お<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う"
+              ],
+              "answer": 1,
+              "explanation": "Karena jumlah peserta terbatas, peserta harus mendaftar lewat situs web kota sebelum batas waktu Jumat pukul lima sore.",
+              "passage": "<ruby>今度<rt>こんど</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>に、<ruby>町<rt>まち</rt></ruby>の<ruby>体育館<rt>たいいくかん</rt></ruby>で<ruby>健康<rt>けんこう</rt></ruby>のためのイベントが<ruby>行<rt>おこな</rt></ruby>われます。<ruby>時間<rt>じかん</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby><ruby>十時<rt>じゅうじ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>までで、<ruby>血圧<rt>けつあつ</rt></ruby>を<ruby>測<rt>はか</rt></ruby>ったり、<ruby>運動<rt>うんどう</rt></ruby>のしかたを<ruby>教<rt>おし</rt></ruby>えてもらったりすることができます。また、<ruby>地元<rt>じもと</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った<ruby>料理<rt>りょうり</rt></ruby>の<ruby>試食<rt>ししょく</rt></ruby>もあり、<ruby>栄養<rt>えいよう</rt></ruby>のバランスについて<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くこともできます。<ruby>参加<rt>さんか</rt></ruby>は<ruby>無料<rt>むりょう</rt></ruby>ですが、<ruby>人数<rt>にんずう</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>りがあるため、<ruby>事前<rt>じぜん</rt></ruby>に<ruby>市<rt>し</rt></ruby>のホームページから<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む<ruby>必要<rt>ひつよう</rt></ruby>があります。<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みの<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りは<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>です。<ruby>当日<rt>とうじつ</rt></ruby>は、<ruby>動<rt>うご</rt></ruby>きやすい<ruby>服<rt>ふく</rt></ruby>と<ruby>上<rt>うわ</rt></ruby>ぐつを<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>てください。<ruby>車<rt>くるま</rt></ruby>で<ruby>来<rt>く</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は、<ruby>体育館<rt>たいいくかん</rt></ruby>の<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>が<ruby>狭<rt>せま</rt></ruby>いので、<ruby>電車<rt>でんしゃ</rt></ruby>かバスを<ruby>利用<rt>りよう</rt></ruby>したほうがいいです。",
+              "itemType": "information-retrieval",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>6",
+              "instruction": "<ruby>案内<rt>あんない</rt></ruby>やお<ruby>知<rt>し</rt></ruby>らせを<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
+            },
+            {
+              "question": "<ruby>車<rt>くるま</rt></ruby>で<ruby>来<rt>く</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>について、<ruby>正<rt>ただ</rt></ruby>しいものはどれですか。",
+              "options": [
+                "<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>は<ruby>広<rt>ひろ</rt></ruby>くて<ruby>止<rt>と</rt></ruby>めやすい",
+                "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みがいらない",
+                "<ruby>駐車場代<rt>ちゅうしゃじょうだい</rt></ruby>が<ruby>無料<rt>むりょう</rt></ruby>になる",
+                "<ruby>電車<rt>でんしゃ</rt></ruby>かバスを<ruby>利用<rt>りよう</rt></ruby>したほうがいい"
+              ],
+              "answer": 3,
+              "explanation": "Karena parkir gedung olahraga sempit, pengunjung yang membawa mobil disarankan naik kereta atau bus.",
+              "passage": "<ruby>今度<rt>こんど</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>に、<ruby>町<rt>まち</rt></ruby>の<ruby>体育館<rt>たいいくかん</rt></ruby>で<ruby>健康<rt>けんこう</rt></ruby>のためのイベントが<ruby>行<rt>おこな</rt></ruby>われます。<ruby>時間<rt>じかん</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby><ruby>十時<rt>じゅうじ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>までで、<ruby>血圧<rt>けつあつ</rt></ruby>を<ruby>測<rt>はか</rt></ruby>ったり、<ruby>運動<rt>うんどう</rt></ruby>のしかたを<ruby>教<rt>おし</rt></ruby>えてもらったりすることができます。また、<ruby>地元<rt>じもと</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った<ruby>料理<rt>りょうり</rt></ruby>の<ruby>試食<rt>ししょく</rt></ruby>もあり、<ruby>栄養<rt>えいよう</rt></ruby>のバランスについて<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くこともできます。<ruby>参加<rt>さんか</rt></ruby>は<ruby>無料<rt>むりょう</rt></ruby>ですが、<ruby>人数<rt>にんずう</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>りがあるため、<ruby>事前<rt>じぜん</rt></ruby>に<ruby>市<rt>し</rt></ruby>のホームページから<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む<ruby>必要<rt>ひつよう</rt></ruby>があります。<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みの<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りは<ruby>金曜日<rt>きんようび</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>です。<ruby>当日<rt>とうじつ</rt></ruby>は、<ruby>動<rt>うご</rt></ruby>きやすい<ruby>服<rt>ふく</rt></ruby>と<ruby>上<rt>うわ</rt></ruby>ぐつを<ruby>持<rt>も</rt></ruby>って<ruby>来<rt>き</rt></ruby>てください。<ruby>車<rt>くるま</rt></ruby>で<ruby>来<rt>く</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は、<ruby>体育館<rt>たいいくかん</rt></ruby>の<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>が<ruby>狭<rt>せま</rt></ruby>いので、<ruby>電車<rt>でんしゃ</rt></ruby>かバスを<ruby>利用<rt>りよう</rt></ruby>したほうがいいです。",
+              "itemType": "information-retrieval",
+              "mondai": "<ruby>問題<rt>もんだい</rt></ruby>6",
+              "instruction": "<ruby>案内<rt>あんない</rt></ruby>やお<ruby>知<rt>し</rt></ruby>らせを<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えてください。1・2・3・4からいちばんいいものを<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでください。"
             }
           ],
           "listening": [
