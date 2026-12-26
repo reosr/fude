@@ -714,7 +714,7 @@
           "<ruby>朝<rt>あさ</rt></ruby>ごはんを"
         ],
         "answer": 3,
-        "explanation": "Urutan benar: 3 → 1 → 2 → 4, yaitu <ruby>音<rt>おん</rt></ruby><ruby>楽<rt>がく</rt></ruby>を → <ruby>聞<rt>き</rt></ruby>きながら → <ruby>朝<rt>あさ</rt></ruby>ごはんを → <ruby>食<rt>た</rt></ruby>べます. Potongan nomor 2 (<ruby>朝<rt>あさ</rt></ruby>ごはんを) berada pada posisi ★. Pola ～ながら menghubungkan dua kegiatan yang dilakukan bersamaan.",
+        "explanation": "Urutan benar: 1 → 2 → 4 → 3, yaitu <ruby>音<rt>おん</rt></ruby><ruby>楽<rt>がく</rt></ruby>を → <ruby>聞<rt>き</rt></ruby>きながら → <ruby>朝<rt>あさ</rt></ruby>ごはんを → <ruby>食<rt>た</rt></ruby>べます. Potongan nomor 4 (<ruby>朝<rt>あさ</rt></ruby>ごはんを) berada pada posisi ★. Pola ～ながら menghubungkan dua kegiatan yang dilakukan bersamaan.",
         "type": "sentence-composition",
         "correctOrder": [
           1,
@@ -736,7 +736,7 @@
           "<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に"
         ],
         "answer": 0,
-        "explanation": "Urutan benar: 3 → 1 → 2 → 4, yaitu <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に → <ruby>借<rt>か</rt></ruby>りた → <ruby>本<rt>ほん</rt></ruby>を → <ruby>返<rt>かえ</rt></ruby>しました. Potongan nomor 2 (<ruby>本<rt>ほん</rt></ruby>を) berada pada posisi ★. Klausa <ruby>借<rt>か</rt></ruby>りた menerangkan kata benda <ruby>本<rt>ほん</rt></ruby>.",
+        "explanation": "Urutan benar: 4 → 3 → 1 → 2, yaitu <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に → <ruby>借<rt>か</rt></ruby>りた → <ruby>本<rt>ほん</rt></ruby>を → <ruby>返<rt>かえ</rt></ruby>しました. Potongan nomor 1 (<ruby>本<rt>ほん</rt></ruby>を) berada pada posisi ★. Klausa <ruby>借<rt>か</rt></ruby>りた menerangkan kata benda <ruby>本<rt>ほん</rt></ruby>.",
         "type": "sentence-composition",
         "correctOrder": [
           4,
@@ -758,7 +758,7 @@
           "<ruby>飲<rt>の</rt></ruby>まなければなりません"
         ],
         "answer": 1,
-        "explanation": "Urutan benar: 1 → 2 → 3 → 4, yaitu <ruby>食<rt>しょく</rt></ruby><ruby>事<rt>じ</rt></ruby>の<ruby>後<rt>あと</rt></ruby>で → <ruby>一<rt>いち</rt></ruby><ruby>日<rt>にち</rt></ruby>に → <ruby>三<rt>さん</rt></ruby><ruby>回<rt>かい</rt></ruby> → <ruby>飲<rt>の</rt></ruby>まなければなりません. Potongan nomor 3 (<ruby>三<rt>さん</rt></ruby><ruby>回<rt>かい</rt></ruby>) berada pada posisi ★. ～なければなりません menyatakan keharusan.",
+        "explanation": "Urutan benar: 3 → 1 → 2 → 4, yaitu <ruby>食<rt>しょく</rt></ruby><ruby>事<rt>じ</rt></ruby>の<ruby>後<rt>あと</rt></ruby>で → <ruby>一<rt>いち</rt></ruby><ruby>日<rt>にち</rt></ruby>に → <ruby>三<rt>さん</rt></ruby><ruby>回<rt>かい</rt></ruby> → <ruby>飲<rt>の</rt></ruby>まなければなりません. Potongan nomor 2 (<ruby>三<rt>さん</rt></ruby><ruby>回<rt>かい</rt></ruby>) berada pada posisi ★. ～なければなりません menyatakan keharusan.",
         "type": "sentence-composition",
         "correctOrder": [
           3,
@@ -780,7 +780,7 @@
           "そうです"
         ],
         "answer": 2,
-        "explanation": "Urutan benar: 1 → 2 → 3 → 4, yaitu <ruby>来<rt>らい</rt></ruby><ruby>月<rt>げつ</rt></ruby> → <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>へ → <ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>す → そうです. Potongan nomor 3 (<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>す) berada pada posisi ★. Bentuk biasa + そうです menyampaikan informasi yang didengar.",
+        "explanation": "Urutan benar: 2 → 1 → 3 → 4, yaitu <ruby>来<rt>らい</rt></ruby><ruby>月<rt>げつ</rt></ruby> → <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>へ → <ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>す → そうです. Potongan nomor 3 (<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>す) berada pada posisi ★. Bentuk biasa + そうです menyampaikan informasi yang didengar.",
         "type": "sentence-composition",
         "correctOrder": [
           2,
@@ -802,7 +802,7 @@
           "<ruby>子<rt>こ</rt></ruby>どもたちは"
         ],
         "answer": 1,
-        "explanation": "Urutan benar: 1 → 2 → 3 → 4, yaitu <ruby>子<rt>こ</rt></ruby>どもたちは → <ruby>外<rt>そと</rt></ruby>で → サッカーを → しています. Potongan nomor 3 (サッカーを) berada pada posisi ★. ～のに menunjukkan pertentangan dengan keadaan hujan.",
+        "explanation": "Urutan benar: 4 → 1 → 2 → 3, yaitu <ruby>子<rt>こ</rt></ruby>どもたちは → <ruby>外<rt>そと</rt></ruby>で → サッカーを → しています. Potongan nomor 2 (サッカーを) berada pada posisi ★. ～のに menunjukkan pertentangan dengan keadaan hujan.",
         "type": "sentence-composition",
         "correctOrder": [
           4,

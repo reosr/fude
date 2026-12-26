@@ -812,7 +812,7 @@
           "<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と"
         ],
         "answer": 0,
-        "explanation": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で → サッカーを → しました. Potongan nomor 3 (サッカーを) berada pada posisi ★.",
+        "explanation": "Urutan yang benar adalah 4 → 2 → 1 → 3: <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で → サッカーを → しました. Potongan nomor 1 (サッカーを) berada pada posisi ★.",
         "itemType": "sentential-grammar-2",
         "type": "sentence-composition",
         "correctOrder": [
@@ -834,7 +834,7 @@
           "に"
         ],
         "answer": 3,
-        "explanation": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> → <ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby> → に → <ruby>起<rt>お</rt></ruby>きます. Potongan nomor 3 (に) berada pada posisi ★.",
+        "explanation": "Urutan yang benar adalah 2 → 1 → 4 → 3: <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> → <ruby>六<rt>ろく</rt></ruby><ruby>時<rt>じ</rt></ruby> → に → <ruby>起<rt>お</rt></ruby>きます. Potongan nomor 4 (に) berada pada posisi ★.",
         "itemType": "sentential-grammar-2",
         "type": "sentence-composition",
         "correctOrder": [
@@ -864,7 +864,7 @@
         ],
         "starPosition": 3,
         "answer": 0,
-        "explanation": "Urutan yang benar adalah 2 → 1 → 3 → 4: あたらしい → カメラ → が → ほしい. Jadi, potongan nomor 3 (が) berada di posisi ★. Pola あたらしいカメラがほしいです berarti ingin kamera baru.",
+        "explanation": "Urutan yang benar adalah 2 → 4 → 1 → 3: あたらしい → カメラ → が → ほしい. Jadi, potongan nomor 1 (が) berada di posisi ★. Pola あたらしいカメラがほしいです berarti ingin kamera baru.",
         "itemType": "sentential-grammar-2",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
         "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
@@ -886,7 +886,7 @@
         ],
         "starPosition": 2,
         "answer": 3,
-        "explanation": "Urutan yang benar adalah 4 → 1 → 2 → 3: よく → <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>へ → <ruby>行<rt>い</rt></ruby>きます. Jadi, potongan nomor 1 (<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と) berada di posisi ★. よく menunjukkan frekuensi, yaitu sering.",
+        "explanation": "Urutan yang benar adalah 1 → 4 → 2 → 3: よく → <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>へ → <ruby>行<rt>い</rt></ruby>きます. Jadi, potongan nomor 4 (<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と) berada di posisi ★. よく menunjukkan frekuensi, yaitu sering.",
         "itemType": "sentential-grammar-2",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
         "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
@@ -908,7 +908,7 @@
         ],
         "starPosition": 3,
         "answer": 2,
-        "explanation": "Urutan yang benar adalah 3 → 4 → 1 → 2: <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → いっしょに → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で → あそびました. Jadi, potongan nomor 1 (<ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で) berada di posisi ★. Keterangan orang dan tempat diletakkan sebelum kata kerja.",
+        "explanation": "Urutan yang benar adalah 4 → 1 → 3 → 2: <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>と → いっしょに → <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で → あそびました. Jadi, potongan nomor 3 (<ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>で) berada di posisi ★. Keterangan orang dan tempat diletakkan sebelum kata kerja.",
         "itemType": "sentential-grammar-2",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
         "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
@@ -930,7 +930,7 @@
         ],
         "starPosition": 3,
         "answer": 1,
-        "explanation": "Urutan yang benar adalah 1 → 2 → 3 → 4: <ruby>七<rt>しち</rt></ruby><ruby>時<rt>じ</rt></ruby>に → <ruby>家<rt>いえ</rt></ruby>で → <ruby>朝<rt>あさ</rt></ruby>ごはんを → <ruby>食<rt>た</rt></ruby>べます. Jadi, potongan nomor 3 (<ruby>朝<rt>あさ</rt></ruby>ごはんを) berada di posisi ★. Keterangan waktu dan tempat diletakkan sebelum objek dan kata kerja.",
+        "explanation": "Urutan yang benar adalah 4 → 1 → 2 → 3: <ruby>七<rt>しち</rt></ruby><ruby>時<rt>じ</rt></ruby>に → <ruby>家<rt>いえ</rt></ruby>で → <ruby>朝<rt>あさ</rt></ruby>ごはんを → <ruby>食<rt>た</rt></ruby>べます. Jadi, potongan nomor 2 (<ruby>朝<rt>あさ</rt></ruby>ごはんを) berada di posisi ★. Keterangan waktu dan tempat diletakkan sebelum objek dan kata kerja.",
         "itemType": "sentential-grammar-2",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
         "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"
@@ -952,7 +952,7 @@
         ],
         "starPosition": 3,
         "answer": 1,
-        "explanation": "Urutan yang benar adalah 4 → 2 → 3 → 1: <ruby>大<rt>おお</rt></ruby>きい → <ruby>本<rt>ほん</rt></ruby>が → <ruby>二<rt>に</rt></ruby><ruby>冊<rt>さつ</rt></ruby> → あります. Jadi, potongan nomor 3 (<ruby>二<rt>に</rt></ruby><ruby>冊<rt>さつ</rt></ruby>) berada di posisi ★. Kata sifat menerangkan kata benda, lalu jumlah benda diletakkan sebelum あります.",
+        "explanation": "Urutan yang benar adalah 1 → 3 → 2 → 4: <ruby>大<rt>おお</rt></ruby>きい → <ruby>本<rt>ほん</rt></ruby>が → <ruby>二<rt>に</rt></ruby><ruby>冊<rt>さつ</rt></ruby> → あります. Jadi, potongan nomor 2 (<ruby>二<rt>に</rt></ruby><ruby>冊<rt>さつ</rt></ruby>) berada di posisi ★. Kata sifat menerangkan kata benda, lalu jumlah benda diletakkan sebelum あります.",
         "itemType": "sentential-grammar-2",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
         "instruction": "1・2・3・4を ならべて ぶんを つくります。★に はいる ものは どれですか。いちばん いい ものを ひとつ えらんで ください。"

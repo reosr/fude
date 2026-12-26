@@ -723,7 +723,7 @@
         ],
         "starPosition": 2,
         "answer": 0,
-        "explanation": "Urutan yang benar: <ruby>毎<rt>まい</rt></ruby><ruby>日<rt>にち</rt></ruby> → <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>を → <ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>する → ようにしています. Potongan nomor 1 berada pada posisi ★.",
+        "explanation": "Urutan yang benar: <ruby>毎<rt>まい</rt></ruby><ruby>日<rt>にち</rt></ruby> → <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>を → <ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>する → ようにしています. Potongan nomor 1 (<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>を) berada pada posisi ★.",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
         "instruction": "1・2・3・4を<ruby>並<rt>なら</rt></ruby>べて<ruby>文<rt>ぶん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るとき、★に<ruby>入<rt>はい</rt></ruby>るものを<ruby>選<rt>えら</rt></ruby>んでください。"
       },
@@ -745,7 +745,7 @@
         ],
         "starPosition": 2,
         "answer": 3,
-        "explanation": "Urutan yang benar: <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に → <ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>を → する → ことにします. Potongan nomor 2 berada pada posisi ★.",
+        "explanation": "Urutan yang benar: <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に → <ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>を → する → ことにします. Potongan nomor 4 (<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>を) berada pada posisi ★.",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
         "instruction": "1・2・3・4を<ruby>並<rt>なら</rt></ruby>べて<ruby>文<rt>ぶん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るとき、★に<ruby>入<rt>はい</rt></ruby>るものを<ruby>選<rt>えら</rt></ruby>んでください。"
       },
@@ -767,7 +767,7 @@
         ],
         "starPosition": 2,
         "answer": 0,
-        "explanation": "Urutan yang benar: <ruby>傘<rt>かさ</rt></ruby>を → <ruby>持<rt>も</rt></ruby>って → <ruby>行<rt>い</rt></ruby>く → ことにします. Potongan nomor 2 berada pada posisi ★.",
+        "explanation": "Urutan yang benar: <ruby>傘<rt>かさ</rt></ruby>を → <ruby>持<rt>も</rt></ruby>って → <ruby>行<rt>い</rt></ruby>く → ことにします. Potongan nomor 1 (<ruby>持<rt>も</rt></ruby>って) berada pada posisi ★.",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
         "instruction": "1・2・3・4を<ruby>並<rt>なら</rt></ruby>べて<ruby>文<rt>ぶん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るとき、★に<ruby>入<rt>はい</rt></ruby>るものを<ruby>選<rt>えら</rt></ruby>んでください。"
       },
@@ -789,7 +789,7 @@
         ],
         "starPosition": 3,
         "answer": 3,
-        "explanation": "Urutan yang benar: <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>で → たくさん → <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>が → できました. Potongan nomor 1 berada pada posisi ★.",
+        "explanation": "Urutan yang benar: <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>で → たくさん → <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>が → できました. Potongan nomor 4 (<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>が) berada pada posisi ★.",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
         "instruction": "1・2・3・4を<ruby>並<rt>なら</rt></ruby>べて<ruby>文<rt>ぶん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るとき、★に<ruby>入<rt>はい</rt></ruby>るものを<ruby>選<rt>えら</rt></ruby>んでください。"
       },
@@ -811,7 +811,7 @@
         ],
         "starPosition": 3,
         "answer": 2,
-        "explanation": "Urutan yang benar: <ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>が → <ruby>少<rt>すく</rt></ruby>ないので → <ruby>読<rt>よ</rt></ruby>みやすい → です. Potongan nomor 1 berada pada posisi ★.",
+        "explanation": "Urutan yang benar: <ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>が → <ruby>少<rt>すく</rt></ruby>ないので → <ruby>読<rt>よ</rt></ruby>みやすい → です. Potongan nomor 3 (<ruby>読<rt>よ</rt></ruby>みやすい) berada pada posisi ★.",
         "mondai": "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>2",
         "instruction": "1・2・3・4を<ruby>並<rt>なら</rt></ruby>べて<ruby>文<rt>ぶん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るとき、★に<ruby>入<rt>はい</rt></ruby>るものを<ruby>選<rt>えら</rt></ruby>んでください。"
       },

@@ -800,8 +800,8 @@
         "options": [
           "<ruby>駅<rt>えき</rt></ruby>が",
           "できて",
-          "とても",
-          "<ruby>便利<rt>べんり</rt></ruby>に"
+          "<ruby>便利<rt>べんり</rt></ruby>に",
+          "とても"
         ],
         "correctOrder": [
           1,
