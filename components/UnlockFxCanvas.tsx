@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { getRenderScale } from "@/lib/device-tier";
+import { getPerfBudget, getRenderScale } from "@/lib/device-tier";
 
 /**
  * Efek WebGL untuk modal hadiah/rank terbuka (UniversalRewardUnlock) dan gacha.
@@ -292,9 +292,11 @@ export default function UnlockFxCanvas({
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     // Frame diam untuk reduced-motion: charge = hampir penuh, reveal = sigil tampil.
     const stillTime = mode === "charge" ? Math.max(0.1, duration) * 0.7 : 4;
+    // HP low: gambar satu frame diam (sigil) dengan resolusi kecil, tanpa loop rAF terus-menerus.
+    const lowTier = getPerfBudget().tier === "low";
 
     const draw = (seconds: number) => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.25) * getRenderScale();
+      const dpr = Math.min(window.devicePixelRatio || 1, lowTier ? 1 : 1.25) * getRenderScale() * (lowTier ? 0.5 : 1);
       const w = Math.max(1, Math.round(canvas.clientWidth * dpr));
       const h = Math.max(1, Math.round(canvas.clientHeight * dpr));
       if (canvas.width !== w || canvas.height !== h) {
@@ -308,7 +310,7 @@ export default function UnlockFxCanvas({
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     };
 
-    if (reduced) {
+    if (reduced || lowTier) {
       draw(stillTime);
       const ro = new ResizeObserver(() => draw(stillTime));
       ro.observe(canvas);

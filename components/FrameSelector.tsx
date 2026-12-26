@@ -570,7 +570,7 @@ export default function FrameSelector({ level }: { level: number }) {
           </div>
         )}
 
-        <div className="fsx-seg" role="group" aria-label="Tampilan aura di pratinjau dan dock">
+        <div className="fsx-seg" role="group" aria-label="Tampilan aura bingkai">
           <span className="fsx-seg__cap">Tampilan</span>
           <button
             type="button"

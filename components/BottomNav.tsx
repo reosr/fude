@@ -305,8 +305,8 @@ function FrameChoice({
       )}
 
       <div>
-        <p className={CHOICE_LABEL}>Aura di dock</p>
-        <div role="group" aria-label="Pilih detail aura di dock" className="grid grid-cols-2 gap-1.5">
+        <p className={CHOICE_LABEL}>Aura bingkai</p>
+        <div role="group" aria-label="Pilih detail aura bingkai" className="grid grid-cols-2 gap-1.5">
           {DOCK_DETAIL_OPTIONS.map((option) => (
             <ChoiceButton key={option.id} selected={detail === option.id} onClick={() => onDetail(option.id)}>
               {option.label}

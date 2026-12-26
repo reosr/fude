@@ -15,6 +15,7 @@ import {
   type RewardUnlockNotice,
 } from "@/lib/gamification";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "@/lib/profile-photo";
+import { usePerfTier } from "@/lib/use-perf-tier";
 
 export const UNLOCK_CSS = `
 @keyframes ru-backdrop-in {
@@ -135,6 +136,22 @@ export const UNLOCK_CSS = `
   .ru-button { margin-top: 8px; margin-bottom: 6px; }
   .ru-profile-picture { transform: scale(.78); }
 }
+/* HP low: animasi unlock dibuat simpel: fade + skala ringan tanpa filter blur,
+   dan kilau judul dimatikan supaya tidak ada layer yang di-raster ulang tiap frame. */
+@keyframes ru-lite-in {
+  from { opacity: 0; transform: scale(.9); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes ru-lite-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+html[data-fude-tier="low"] .ru-frame-reveal { animation: ru-lite-in .4s ease-out both !important; }
+html[data-fude-tier="low"] .ru-title { animation: ru-lite-fade .3s ease-out .15s both !important; }
+html[data-fude-tier="low"] .ru-button { animation: ru-lite-fade .25s ease-out both !important; }
+html[data-fude-tier="low"] .ru-shine { display: none !important; }
+html[data-fude-tier="low"] .ru-backdrop { backdrop-filter: none !important; }
+
 @media (prefers-reduced-motion: reduce) {
   .ru-backdrop, .ru-frame-reveal, .ru-title, .ru-shine, .ru-button {
     animation: none !important;
@@ -145,6 +162,8 @@ export const UNLOCK_CSS = `
 `;
 
 export default function UniversalRewardUnlock() {
+  // HP low: pakai bingkai aura versi ringkas (kompak) di modal unlock.
+  const liteFrame = usePerfTier() === "low";
   const [queue, setQueue] = useState<RewardUnlockNotice[]>([]);
   const [ready, setReady] = useState(false);
   const [profile, setProfile] = useState(getFudeProfile);
@@ -278,6 +297,7 @@ export default function UniversalRewardUnlock() {
                 level={active.level}
                 tier={activeTier}
                 side="light"
+                compact={liteFrame}
                 className="h-full w-full"
                 innerBackground="#171719"
               >

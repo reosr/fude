@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type RefObject } from "react";
-import { getRenderScale, isLowEndDevice } from "@/lib/device-tier";
+import { getPerfBudget, getRenderScale } from "@/lib/device-tier";
 import { startChargeSfx, playBurstSfx, chargeBeatTimes } from "@/lib/gacha-sfx";
 
 /**
@@ -1119,8 +1119,7 @@ interface Target {
 
 // Jumlah instance per jenis: garis tersedot, percikan, serpihan, kelopak, kilau, kunang-kunang, komet, bokeh, debu orbit, serpihan orbit elips.
 const BASE_PARTICLE_COUNTS = [1100, 1600, 500, 160, 160, 300, 260, 70, 240, 220];
-function particleCounts(): number[] {
-  const k = isLowEndDevice() ? 0.55 : 1.2;
+function particleCounts(k: number): number[] {
   return BASE_PARTICLE_COUNTS.map((n) => Math.max(8, Math.round(n * k)));
 }
 
@@ -1264,8 +1263,32 @@ export default function GachaFxCanvas({
       const id = window.setTimeout(fire, ms);
       return () => window.clearTimeout(id);
     };
+    const startChargeHaptics = () => {
+      if (!haptics) return;
+      const pat: number[] = [];
+      let acc = 0;
+      const totalMs = chargeSeconds * 1000 - 160;
+      while (acc < totalMs) {
+        const kk = acc / Math.max(1, totalMs);
+        const on = Math.round(10 + 40 * kk * (0.6 + 0.4 * (rarityIndex / 5)));
+        const off = Math.round(150 - 115 * kk);
+        pat.push(on, off);
+        acc += on + off;
+      }
+      vibrate(pat);
+    };
 
     if (reduced) return fallback(350);
+
+    const budget = getPerfBudget();
+    if (budget.tier === "low") {
+      // HP low: lewati WebGL2 multi-pass (kompilasi shader + bloom berat bikin macet saat mulai).
+      // Cukup timer charge; HomeGacha menampilkan cincin & kilau ringan berbasis CSS.
+      startChargeHaptics();
+      if (sfx) stopCharge = startChargeSfx(rarityIndex, chargeSeconds);
+      return fallback(chargeSeconds * 1000);
+    }
+    const liteMobile = budget.mobile && budget.tier === "mid";
 
     const gl = canvas.getContext("webgl2", {
       alpha: false,
@@ -1345,7 +1368,8 @@ export default function GachaFxCanvas({
     gl.uniform1i(U(postP, "uBloom"), 1);
 
     // Partikel instanced: 8 float per instance (4 acak, jenis + 3 acak)
-    const counts = particleCounts();
+    // HP mid: kurangi jumlah partikel supaya HP kelas menengah tetap mulus.
+    const counts = particleCounts(liteMobile ? 0.7 : 1.2);
     const total = counts.reduce((a, b) => a + b, 0);
     const pdata = new Float32Array(total * 8);
     {
@@ -1376,7 +1400,8 @@ export default function GachaFxCanvas({
     gl.vertexAttribDivisor(1, 1);
     gl.bindVertexArray(null);
 
-    const LEVELS = 5;
+    // HP mid: bloom 3 tingkat (bukan 5) supaya pass fragment shader berkurang.
+    const LEVELS = liteMobile ? 3 : 5;
     let scene: Target | null = null;
     let mips: (Target | null)[] = [];
     const freeAll = () => {
@@ -1415,7 +1440,8 @@ export default function GachaFxCanvas({
 
     const draw = (seconds: number) => {
       if (lost || failed) return;
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5) * getRenderScale() * quality;
+      const dprCap = liteMobile ? 1 : 1.5;
+      const dpr = Math.min(window.devicePixelRatio || 1, dprCap) * getRenderScale() * quality;
       const w = Math.max(8, Math.round(canvas.clientWidth * dpr));
       const h = Math.max(8, Math.round(canvas.clientHeight * dpr));
       if (canvas.width !== w || canvas.height !== h || !scene) {
@@ -1531,19 +1557,7 @@ export default function GachaFxCanvas({
       tri();
     };
 
-    if (haptics) {
-      const pat: number[] = [];
-      let acc = 0;
-      const totalMs = chargeSeconds * 1000 - 160;
-      while (acc < totalMs) {
-        const kk = acc / Math.max(1, totalMs);
-        const on = Math.round(10 + 40 * kk * (0.6 + 0.4 * (rarityIndex / 5)));
-        const off = Math.round(150 - 115 * kk);
-        pat.push(on, off);
-        acc += on + off;
-      }
-      vibrate(pat);
-    }
+    startChargeHaptics();
     if (sfx) stopCharge = startChargeSfx(rarityIndex, chargeSeconds);
 
     let raf = 0;

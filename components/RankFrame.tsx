@@ -3017,7 +3017,7 @@ const RISE_POSITIONS = [14, 30, 46, 62, 78, 90, 54];
 export default function RankFrame({
   level,
   className = "",
-  compact = false,
+  compact: compactProp = false,
   variant,
   side,
   tier: forcedTier,
@@ -3027,6 +3027,10 @@ export default function RankFrame({
   children,
 }: RankFrameProps) {
   const preview = useSyncExternalStore(subscribePreview, getPreview, getServerPreview);
+  // Pilihan "Simpel" berlaku untuk semua bingkai aura (beranda, profil, gacha, unlock),
+  // bukan hanya dock di bottom nav.
+  const dockDetail = useRankDockDetail();
+  const compact = compactProp || dockDetail === "simple";
   const rootRef = useAuraPause<HTMLDivElement>();
 
   useEffect(() => {

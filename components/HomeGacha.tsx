@@ -39,6 +39,7 @@ import {
 } from "../lib/gamification";
 
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
+import { usePerfTier } from "../lib/use-perf-tier";
 import {
   deferServerGachaXpUntilGachaCloses,
   isServerEconomyActive,
@@ -147,19 +148,33 @@ function rewardSubtitle(reward: GachaReward): string {
  * Hadiah pada fase reveal: itemnya sendiri (tanpa bingkai kartu) dengan glow warna rarity yang makin tebal
  * di rarity tinggi. Efek besar ada di kanvas WebGL di belakangnya.
  */
-function RewardShowcase({ reward, profile, photoSrc }: { reward: GachaReward; profile: FudeProfile | null; photoSrc: string | null }) {
+function RewardShowcase({
+  reward,
+  profile,
+  photoSrc,
+  lite = false,
+}: {
+  reward: GachaReward;
+  profile: FudeProfile | null;
+  photoSrc: string | null;
+  lite?: boolean;
+}) {
   const fx = RARITY_FX[reward.rarity];
   const glow = 10 + fx.index * 7;
   return (
     // Dua elemen bersarang: gx-appear dan gx-float sama-sama mengatur `animation`, jadi tidak boleh di elemen yang sama.
     <div className="gx-appear h-full w-full">
       <div
-        className="gx-float flex h-full w-full items-center justify-center"
-        style={{
-          filter: `drop-shadow(0 0 ${glow}px ${fx.css}aa)${fx.index >= 4 ? ` drop-shadow(0 0 ${glow * 2.4}px ${fx.css}66)` : ""}`,
-        }}
+        className={(lite ? "" : "gx-float ") + "flex h-full w-full items-center justify-center"}
+        style={
+          lite
+            ? undefined
+            : {
+                filter: `drop-shadow(0 0 ${glow}px ${fx.css}aa)${fx.index >= 4 ? ` drop-shadow(0 0 ${glow * 2.4}px ${fx.css}66)` : ""}`,
+              }
+        }
       >
-        <RewardArt reward={reward} profile={profile} photoSrc={photoSrc} scale={reward.kind === "frame" ? 0.82 : 0.9} />
+        <RewardArt reward={reward} profile={profile} photoSrc={photoSrc} compact={lite} scale={reward.kind === "frame" ? 0.82 : 0.9} />
       </div>
     </div>
   );
@@ -307,8 +322,43 @@ const GACHA_CSS = `
 .gx-stage { --gx-s: min(64vw, 420px, 36svh); width: var(--gx-s); height: var(--gx-s); }
 @media (max-height: 640px) { .gx-desc { display: none; } }
 
+/* HP low: cincin charge ringan (hanya opacity + transform, tanpa WebGL). */
+.gx-lite-ring {
+  position: absolute;
+  inset: -30%;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(240,201,106,.28) 0%, rgba(155,140,255,.22) 38%, transparent 68%);
+  border: 2px solid rgba(240,201,106,.55);
+  box-shadow: 0 0 24px rgba(240,201,106,.35), inset 0 0 24px rgba(155,140,255,.28);
+  animation: gx-lite-pulse 1.1s ease-in-out infinite;
+}
+@keyframes gx-lite-pulse {
+  0%, 100% { transform: scale(.94); opacity: .55; }
+  50% { transform: scale(1.04); opacity: 1; }
+}
+@keyframes gx-lite-appear {
+  0% { opacity: 0; transform: scale(.6); }
+  60% { opacity: 1; transform: scale(1.04); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes gx-lite-fade { from { opacity: 0; } to { opacity: 1; } }
+
+/* HP low: matikan getaran/filter/animasi berat; reveal & sapuan pakai fade+skala ringan. */
+html[data-fude-tier="low"] .gx-shake,
+html[data-fude-tier="low"] .gx-impact,
+html[data-fude-tier="low"] .gx-float,
+html[data-fude-tier="low"] .gx-spin,
+html[data-fude-tier="low"] .gx-spin-rev,
+html[data-fude-tier="low"] .gx-aurora { animation: none !important; }
+html[data-fude-tier="low"] .gx-appear { animation: gx-lite-appear .35s ease-out both !important; }
+html[data-fude-tier="low"] .gx-wipe { animation: gx-lite-fade .3s ease-out both !important; }
 /* Klik layar saat reveal: lompat ke keadaan akhir animasi (semua penundaan dihapus). */
 .gx-instant :is(.gx-appear, .gx-star, .gx-wipe, .gx-rise) {
+  animation-delay: 0s !important;
+  animation-duration: .01s !important;
+}
+html[data-fude-tier="low"] .gx-instant :is(.gx-appear, .gx-star, .gx-wipe, .gx-rise) {
   animation-delay: 0s !important;
   animation-duration: .01s !important;
 }
@@ -390,6 +440,8 @@ function OptionSwitch({
 
 export default function HomeGacha() {
   const { isAdmin } = useAdminAccess();
+  // HP low: animasi gacha dibuat simpel (tanpa WebGL, tanpa getar/filter berat).
+  const lite = usePerfTier() === "low";
   const [tokens, setTokens] = useState(0);
   const [phase, setPhase] = useState<Phase>("idle");
   // `queue` = urutan hadiah yang ditampilkan satu per satu, `revealIndex` = hadiah yang sedang tampil.
@@ -809,9 +861,15 @@ export default function HomeGacha() {
                           />
                           <div
                             className="relative flex h-full w-full items-center justify-center"
-                            style={{ filter: `drop-shadow(0 0 ${8 + pfx.index * 5}px ${pfx.css}bb)` }}
+                            style={lite ? undefined : { filter: `drop-shadow(0 0 ${8 + pfx.index * 5}px ${pfx.css}bb)` }}
                           >
-                            <RewardArt reward={pickedSummary} profile={profile} photoSrc={photoSrc} scale={pickedSummary.kind === "frame" ? 0.86 : 0.92} />
+                            <RewardArt
+                              reward={pickedSummary}
+                              profile={profile}
+                              photoSrc={photoSrc}
+                              compact={lite}
+                              scale={pickedSummary.kind === "frame" ? 0.86 : 0.92}
+                            />
                           </div>
                         </div>
                         <div
@@ -915,7 +973,8 @@ export default function HomeGacha() {
               <div className="gx-top absolute left-1/2 z-10 -translate-x-1/2 -translate-y-1/2">
                 {/* Stage: pusat efek kanvas. Item mengisi tingginya, lingkaran pemanggilan lebih besar dari item */}
                 <div ref={anchorRef} className="gx-stage relative flex items-center justify-center" style={{ perspective: "900px" }}>
-                  {revealing && <RewardShowcase reward={reward} profile={profile} photoSrc={photoSrc} />}
+                  {lite && phase === "charging" && <div className="gx-lite-ring" aria-hidden="true" />}
+                  {revealing && <RewardShowcase reward={reward} profile={profile} photoSrc={photoSrc} lite={lite} />}
                 </div>
 
                 {/* Keterangan dan tombol di bawah item */}
