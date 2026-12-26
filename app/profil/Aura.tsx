@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { getPerfBudget } from "@/lib/device-tier";
 
 const VERT = `#version 300 es
 void main(){ vec2 p=vec2((gl_VertexID<<1)&2, gl_VertexID&2); gl_Position=vec4(p*2.-1.,0,1); }`;
@@ -39,7 +40,7 @@ const TIERS = [
   { dpr: 1.5, edge: 540 },
   { dpr: 1, edge: 360 },
 ] as const;
-const MOBILE_FPS = 30;
+const MOBILE_FPS = 24;
 const FAST_FPS = 60;
 
 type BatteryLike = {
@@ -55,6 +56,9 @@ export default function Aura() {
     const canvas = ref.current;
     const host = canvas?.parentElement;
     if (!canvas || !host) return;
+
+    // HP low: latar WebGL dilewati total supaya GPU tidak dibebani; latar CSS gradasi tetap tampil.
+    if (getPerfBudget().tier === "low") return;
 
     const gl = canvas.getContext("webgl2", {
       alpha: true,
@@ -110,7 +114,9 @@ export default function Aura() {
     };
     host.addEventListener("pointerdown", onDown);
 
-    let tierIndex = 0;
+    const isMobile = window.matchMedia("(pointer: coarse)").matches;
+    // HP sentuh langsung mulai dari kualitas menengah (DPR 1.5 / tepi 540), lalu turun otomatis bila lambat.
+    let tierIndex = isMobile ? 1 : 0;
     // Ukuran di-cache lewat ResizeObserver supaya loop tidak membaca clientWidth/Height tiap frame (forced layout).
     let cwCached = canvas.clientWidth;
     let chCached = canvas.clientHeight;
@@ -167,8 +173,7 @@ export default function Aura() {
     let visible = true;
     let stopped = false;
 
-    // 30 fps di HP saat tidak dicas; 60 fps di desktop atau saat dicas.
-    const isMobile = window.matchMedia("(pointer: coarse)").matches;
+    // 24 fps di HP saat tidak dicas; 60 fps di desktop atau saat dicas.
     let charging = false;
     let frameMs = 1000 / FAST_FPS;
     const applyRate = () => {
@@ -210,11 +215,11 @@ export default function Aura() {
     const loop = (now: number) => {
       frame = 0;
       if (stopped || !visible) return;
-      // Saat pemilih bingkai terbuka, latar tidak digambar agar dialog punya CPU/GPU penuh.
+      // Saat pemilih bingkai terbuka, loop berhenti total agar dialog punya CPU/GPU penuh.
       if (document.documentElement.hasAttribute("data-aura-modal")) {
         lastTick = 0;
         lastDraw = 0;
-        frame = requestAnimationFrame(loop);
+        stop();
         return;
       }
       // Ukur jarak antar-frame untuk mendeteksi perangkat yang kewalahan.
@@ -251,6 +256,24 @@ export default function Aura() {
       if (frame) cancelAnimationFrame(frame);
       frame = 0;
     };
+
+    // Berhenti total saat modal pemilih bingkai terbuka, lanjut lagi setelah ditutup.
+    const modalObserver =
+      typeof MutationObserver !== "undefined"
+        ? new MutationObserver(() => {
+            if (document.documentElement.hasAttribute("data-aura-modal")) {
+              lastTick = 0;
+              lastDraw = 0;
+              stop();
+            } else {
+              start();
+            }
+          })
+        : null;
+    modalObserver?.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["data-aura-modal"],
+    });
 
     // Berhenti menggambar saat kanvas di luar layar.
     const observer =
@@ -291,6 +314,7 @@ export default function Aura() {
       stop();
       alive = false;
       battery?.removeEventListener("chargingchange", onCharging);
+      modalObserver?.disconnect();
       observer?.disconnect();
       document.removeEventListener("visibilitychange", onVisibility);
       canvas.removeEventListener("webglcontextlost", onContextLost);

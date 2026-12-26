@@ -41,6 +41,7 @@ import "./profil.css";
 import RankFrame, { getRankTier, useRankStyle } from "@/components/RankFrame";
 import FrameSelector from "@/components/FrameSelector";
 import { setAuraModalOpen } from "@/lib/use-aura-pause";
+import { usePerfTier } from "@/lib/use-perf-tier";
 import { normalizePlayerName } from "@/lib/player-name";
 import ProfileScreen from "./ProfileScreen";
 
@@ -395,6 +396,8 @@ function P5Head({
 export default function Profil() {
   const irodoriProgress = useIrodoriProgress();
   const studyProgress = useStudyProgress();
+  // HP low: bingkai avatar di profil dibuat statis & kompak seperti sesi gacha.
+  const lite = usePerfTier() === "low";
   const [photoEditorFile, setPhotoEditorFile] = useState<File | null>(null);
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
@@ -867,7 +870,7 @@ export default function Profil() {
           setShowFrames(true);
         }}
         avatar={
-          <RankFrame level={levelInfo.level} className="h-[164px] w-[164px]" innerBackground="rgb(var(--fp-card-deep))">
+          <RankFrame level={levelInfo.level} className="h-[164px] w-[164px]" innerBackground="rgb(var(--fp-card-deep))" compact={lite} still={lite}>
             <div className="flex h-full w-full items-center justify-center">
               {photoReady && (
                 <ProfilePicture

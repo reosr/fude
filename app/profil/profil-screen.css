@@ -1351,3 +1351,35 @@ html[data-fude-tier="low"] .ps-duel.is-ready .ps-duel__oni:not(.is-hit):not(.is-
 @media (prefers-reduced-motion: reduce) {
   .ps-map-prog__bar i { transition: none; }
 }
+
+/* ===== HP low: matikan animasi putar/denyut, blur keyframe, dan drop-shadow di profil ===== */
+html[data-fude-tier="low"] .ps-info,
+html[data-fude-tier="low"] .ps-verdict,
+html[data-fude-tier="low"] .ps-quiz,
+html[data-fude-tier="low"] .ps-arena::before,
+html[data-fude-tier="low"] .ps-arena::after,
+html[data-fude-tier="low"] .ps-arena__ring,
+html[data-fude-tier="low"] .ps-arena .ps-oni,
+html[data-fude-tier="low"] .ps-map polyline,
+html[data-fude-tier="low"] .ps-map .ps-map__walker,
+html[data-fude-tier="low"] .ps-map .is-now circle,
+html[data-fude-tier="low"] .ps-hpbar .ps-hp i::after,
+html[data-fude-tier="low"] .ps-kenki.is-full .ps-kenki__track i,
+html[data-fude-tier="low"] .ps .ps-kenki__btn:not(:disabled),
+html[data-fude-tier="low"] .ps-quiz__prompt strong {
+  animation: none;
+}
+html[data-fude-tier="low"] .ps-map polyline,
+html[data-fude-tier="low"] .ps-map .ps-map__walker,
+html[data-fude-tier="low"] .ps-map .ps-map__walker + g circle:not(.ps-map__aura),
+html[data-fude-tier="low"] .ps-map .is-now circle,
+html[data-fude-tier="low"] .ps-map .is-now circle:not(.ps-map__aura),
+html[data-fude-tier="low"] .ps-map .is-sel:not(.is-now) circle:not(.ps-map__aura),
+html[data-fude-tier="low"] .ps-map .is-now .ps-map__node,
+html[data-fude-tier="low"] .ps-map .is-sel:not(.is-now) .ps-map__node,
+html[data-fude-tier="low"] .ps-battle.is-lost .ps-arena,
+html[data-fude-tier="low"][data-fude-theme="akari"] .ps-stage .ps-core,
+html[data-fude-tier="low"][data-fude-theme="akari"] .ps-map circle,
+html[data-fude-tier="low"][data-fude-theme="akari"] .ps-map .is-now .ps-map__node {
+  filter: none !important;
+}

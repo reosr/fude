@@ -120,6 +120,7 @@ export default function OniSprite({
 
     const root = document.documentElement;
     const lowTier = root.dataset.fudeTier === "low";
+    const fps = lowTier ? Math.min(FPS, 12) : FPS;
     ctx.imageSmoothingEnabled = true;
     ctx.imageSmoothingQuality = lowTier ? "low" : "high";
 
@@ -138,11 +139,17 @@ export default function OniSprite({
     };
     let lastTrigger: OniTrigger = triggerRef.current;
 
+    // Frame terakhir yang sudah digambar: rAF boleh jalan tiap tick, tapi kanvas
+    // hanya digambar ulang saat indeks frame sprite berubah (hemat di HP low).
+    let lastPaint = "";
     const draw = (name: OniClip, frame: number) => {
       const img = sheetCache.get(name);
       if (!img) return;
       const span = CLIPS[name].to - CLIPS[name].from;
       const index = CLIPS[name].from + Math.max(0, Math.min(span, frame));
+      const key = `${name}:${index}`;
+      if (key === lastPaint) return;
+      lastPaint = key;
       const sx = (index % COLS) * FRAME_SIZE;
       const sy = Math.floor(index / COLS) * FRAME_SIZE;
       ctx.clearRect(0, 0, CANVAS_SIZE, CANVAS_SIZE);
@@ -152,7 +159,7 @@ export default function OniSprite({
     const currentFrame = (name: OniClip) => {
       const def = CLIPS[name];
       const span = def.to - def.from;
-      const step = Math.floor((state.elapsed * FPS * def.speed) / 1000);
+      const step = Math.floor((state.elapsed * fps * def.speed) / 1000);
       if (!def.once) return pingPong(step, span);
       // Klip "sekali jalan": maju dulu; kalau masih diminta setelah selesai (mis. kalah),
       // pingPong melanjutkan dengan mundur mulus dari frame terakhir.
@@ -177,7 +184,7 @@ export default function OniSprite({
       const name = state.active;
       const def = CLIPS[name];
       const span = def.to - def.from;
-      const step = Math.floor((state.elapsed * FPS * def.speed) / 1000);
+      const step = Math.floor((state.elapsed * fps * def.speed) / 1000);
 
       if (def.once && step > span) {
         const wanted = clipRef.current;

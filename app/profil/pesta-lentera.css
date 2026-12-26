@@ -1275,7 +1275,22 @@ html[data-fude-tier="low"] .pl-oni__embers circle,
 html[data-fude-tier="low"] .plmap__body { filter: none; }
 html[data-fude-tier="low"] .pl-oni__ring,
 html[data-fude-tier="low"] .pl-oni__flames,
-html[data-fude-tier="low"] .pl-oni__embers circle { animation: none; }
+html[data-fude-tier="low"] .pl-oni__embers circle,
+html[data-fude-tier="low"] .ps-duel.pl-arena.is-win::before,
+html[data-fude-tier="low"] .pl-gauge__track i::after,
+html[data-fude-tier="low"] .pl-oni__halo,
+html[data-fude-tier="low"] .pl-ready,
+html[data-fude-tier="low"] .pl-turn,
+html[data-fude-tier="low"] .pl-lamp,
+html[data-fude-tier="low"] .pl-lamp__ring,
+html[data-fude-tier="low"] .ps .pl-quiz .pl-prompt strong.pl-lamp__word,
+html[data-fude-tier="low"] .plmap__river,
+html[data-fude-tier="low"] .plmap__lamp.is-now .plmap__halo,
+html[data-fude-tier="low"] .plmap__tag { animation: none; }
+html[data-fude-tier="low"] .plmap__lamp.is-now .plmap__body,
+html[data-fude-tier="low"] .plmap__lamp.is-sel:not(.is-now) .plmap__body,
+html[data-fude-tier="low"] .plmap__moon,
+html[data-fude-tier="low"][data-fude-theme="akari"] .plmap__lamp.is-now .plmap__body { filter: none !important; }
 
 @media (prefers-reduced-motion: reduce) {
   .ps-duel.pl-arena::before,
