@@ -301,6 +301,17 @@ def build_verifier(model_name: str):
         # Normalize Whisper Celsius notation to Japanese degree notation.
         text = text.replace("\u2103", "\u5ea6")
         text = "".join(ch for ch in text if ch.isalnum() or ch == "ー")
+        # pykakasi can pick wrong readings for a few set phrases in this corpus
+        # (especially after punctuation is stripped); canonicalize to the spoken
+        # reading before transliteration.
+        text = (
+            text.replace("ご飯", "ごはん")
+            .replace("白も", "しろも")
+            .replace("今作", "いまつく")
+            .replace("髪切", "かみき")
+            .replace("でしょう", "でしょ")
+            .replace("ましょう", "ましょ")
+        )
         # Normalize Japanese answer labels and Arabic-digit transcripts.
         number_labels = {
             "\u4e00\u756a": "\u3044\u3061\u3070\u3093",
@@ -409,9 +420,12 @@ def http_json(url: str, *, method: str = "GET", payload: dict[str, Any] | None =
     return parsed
 
 
-def request_qwen_wav(base_url: str, text: str, voice_id: str, timeout: float) -> tuple[bytes, dict[str, Any]]:
+def request_qwen_wav(base_url: str, text: str, voice_id: str, timeout: float,
+                     seed_offset: int = 0) -> tuple[bytes, dict[str, Any]]:
     """POST UTF-8 JSON to Qwen and return the raw WAV response bytes."""
-    payload = {"voice": voice_id, "input": text}
+    payload: dict[str, Any] = {"voice": voice_id, "input": text}
+    if seed_offset:
+        payload["seed_offset"] = int(seed_offset)
     body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
     request = urllib.request.Request(
         f"{base_url}/v1/audio/speech",
@@ -541,6 +555,9 @@ def load_or_create_voice_assignments(
     line_suffix_regex = str(rotation.get("line_suffix_regex") or r"[-_]l\d+$")
 
     saved_groups: dict[str, Any] = {}
+    saved_group_by_item: dict[str, Any] = {}
+    saved_items: dict[str, Any] = {}
+    saved_last_by_role: dict[str, Any] = {}
     if assignment_path.is_file():
         existing = read_json(assignment_path)
         if not isinstance(existing, dict):
@@ -549,6 +566,12 @@ def load_or_create_voice_assignments(
         # a character's voice to change between separate dialogue line files.
         if existing.get("scope") == "conversation" and isinstance(existing.get("groups"), dict):
             saved_groups = existing["groups"]
+            if isinstance(existing.get("group_by_item"), dict):
+                saved_group_by_item = existing["group_by_item"]
+            if isinstance(existing.get("items"), dict):
+                saved_items = existing["items"]
+            if isinstance(existing.get("last_by_role"), dict):
+                saved_last_by_role = existing["last_by_role"]
 
     group_order: list[str] = []
     roles_by_group: dict[str, list[str]] = {}
@@ -618,16 +641,27 @@ def load_or_create_voice_assignments(
     for item_id, group_key in item_to_group.items():
         item_assignments[item_id] = dict(group_assignments[group_key])
 
+    # Keep assignments from other manifests (for example, when a single set is
+    # regenerated) so completed items in other sets keep their stable voices and
+    # state fingerprints.
+    merged_groups = dict(saved_groups)
+    merged_groups.update(group_assignments)
+    merged_group_by_item = dict(saved_group_by_item)
+    merged_group_by_item.update(item_to_group)
+    merged_items = dict(saved_items)
+    merged_items.update(item_assignments)
+    merged_last_by_role = dict(saved_last_by_role)
+    merged_last_by_role.update(last_by_role)
     payload = {
         "schema_version": 2,
         "mode": str(rotation.get("mode") or "random_non_repeating"),
         "scope": "conversation",
         "line_suffix_regex": line_suffix_regex,
         "updated_at": utc_now(),
-        "groups": group_assignments,
-        "group_by_item": item_to_group,
-        "items": item_assignments,
-        "last_by_role": last_by_role,
+        "groups": merged_groups,
+        "group_by_item": merged_group_by_item,
+        "items": merged_items,
+        "last_by_role": merged_last_by_role,
     }
     write_json_atomic(assignment_path, payload)
     print(
@@ -775,7 +809,8 @@ def apply_override(text: str) -> str:
 
 
 def synthesize_take(base_url: str, text: str, voice_id: str, config: dict[str, Any],
-                    timeout: float, retries: int, max_text_length: int) -> tuple[bytes, dict[str, Any]]:
+                    timeout: float, retries: int, max_text_length: int,
+                    seed_offset: int = 0) -> tuple[bytes, dict[str, Any]]:
     spoken = apply_override(text.strip())
     if not spoken:
         raise ValueError("Cannot synthesize empty text")
@@ -788,7 +823,7 @@ def synthesize_take(base_url: str, text: str, voice_id: str, config: dict[str, A
     last_error: Exception | None = None
     for attempt in range(retries + 1):
         try:
-            wav_data, info = request_qwen_wav(base_url, spoken, voice_id, timeout)
+            wav_data, info = request_qwen_wav(base_url, spoken, voice_id, timeout, seed_offset)
             diagnostics = {
                 "duration_seconds": info["duration_seconds"],
                 "sample_rate": info["sample_rate"],
@@ -821,6 +856,7 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
     tts_text = spoken if (not suffix or spoken[-1] in END_PUNCT) else spoken + suffix
     verifier = quality.get("verifier")
     threshold = float(quality.get("threshold", 0.88))
+    seed_base = int(quality.get("seed_base", 0))
 
     # Punctuation at the very end is not an internal pause.
     body = spoken.lstrip("\u2026").rstrip(END_PUNCT + "\u3001,")
@@ -843,7 +879,8 @@ def synthesize_wav(base_url: str, text: str, voice_id: str, config: dict[str, An
     for take in range(1, takes + 1):
         try:
             wav_data, info = synthesize_take(
-                base_url, tts_text, voice_id, config, timeout, retries, max_text_length
+                base_url, tts_text, voice_id, config, timeout, retries, max_text_length,
+                seed_offset=seed_base + take - 1,
             )
         except Exception as exc:  # noqa: BLE001
             rejects.append(f"take {take}: {exc}")
@@ -1122,6 +1159,8 @@ def parse_args() -> argparse.Namespace:
                         help="Verify every synthesized segment with Japanese Whisper ASR (default: on; --no-verify disables)")
     parser.add_argument("--verify-threshold", type=float, default=0.88,
                         help="Minimum normalized transcript similarity when verification is enabled")
+    parser.add_argument("--seed-base", type=int, default=0,
+                        help="Starting seed offset for synthesis takes (default: 0; each take adds 1)")
     parser.add_argument("--min-duration-ratio", type=float, default=MIN_RATIO,
                         help="Minimum observed/expected speech duration ratio")
     parser.add_argument("--max-internal-gap", type=float, default=MAX_INTERNAL_GAP,
@@ -1179,12 +1218,15 @@ def main() -> int:
             raise ValueError("--max-internal-gap must be greater than 0 and at most 3 seconds")
         if not 0.5 <= args.max_duration_ratio <= 4.0:
             raise ValueError("--max-duration-ratio must be between 0.5 and 4.0")
+        if not 0 <= args.seed_base <= 99000:
+            raise ValueError("--seed-base must be between 0 and 99000")
         verifier = build_verifier(args.whisper_model) if (args.verify and args.execute) else None
         config["_quality"] = {
             "takes": args.takes,
             "short_len": args.short_len,
             "suffix": args.short_suffix,
             "threshold": args.verify_threshold,
+            "seed_base": args.seed_base,
             "min_ratio": args.min_duration_ratio,
             "max_internal_gap": args.max_internal_gap,
             "max_ratio": args.max_duration_ratio,

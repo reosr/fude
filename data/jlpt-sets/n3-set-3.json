@@ -1208,7 +1208,8 @@
         "answer": 2,
         "explanation": "発表の順番が変わったかもしれないため、男の学生はスライドを直す前に先生へ確認しに行きます。",
         "listeningPart": 1,
-        "itemType": "task-based"
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q01.mp3"
       },
       {
         "question": "居間で、女の人と男の人が話しています。女の人はこのあと、まず何をしますか。",
@@ -1251,7 +1252,8 @@
         "answer": 0,
         "explanation": "条件に合うホテルを探してもらうため、女の人はこれから旅行会社に電話すると言っています。",
         "listeningPart": 1,
-        "itemType": "task-based"
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q02.mp3"
       },
       {
         "question": "薬局で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
@@ -1290,7 +1292,8 @@
         "answer": 2,
         "explanation": "家内が熱を出しているので、男の人はまず家に帰って様子を見ると言っています。",
         "listeningPart": 1,
-        "itemType": "task-based"
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q03.mp3"
       },
       {
         "question": "アパートの廊下で、女の学生と男の人が話しています。女の学生はこのあと、まず何をしますか。",
@@ -1329,7 +1332,8 @@
         "answer": 1,
         "explanation": "男の人に「まず謝りに行ったほうがいい」と言われ、女の学生は下の住人のところへ謝りに行きます。",
         "listeningPart": 1,
-        "itemType": "task-based"
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q04.mp3"
       },
       {
         "question": "コンビニで、男の学生と女の人が話しています。男の学生はこのあと、まず何をしますか。",
@@ -1376,7 +1380,8 @@
         "answer": 2,
         "explanation": "女の人に頼まれて、男の学生は店長に木曜日の夕方から働けることを伝えに行きます。",
         "listeningPart": 1,
-        "itemType": "task-based"
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q05.mp3"
       },
       {
         "question": "公民館で、男の人と女の人が話しています。男の人はこのあと、まず何をしますか。",
@@ -1415,7 +1420,8 @@
         "answer": 2,
         "explanation": "集まる時間がまだ決まっていないため、男の人はまず会長に電話して時間を聞きます。",
         "listeningPart": 1,
-        "itemType": "task-based"
+        "itemType": "task-based",
+        "audioUrl": "/audio/jlpt/n3/set3-q06.mp3"
       },
       {
         "question": "大学で、男の学生と女の学生が話しています。男の学生はどうしてアルバイトをやめようと思っていますか。",
@@ -1450,7 +1456,8 @@
         "answer": 3,
         "explanation": "レポートやテストが増えて夜のシフトに出られなくなり、昼間の勤務も認められなかったため、アルバイトをやめようと思っています。",
         "listeningPart": 2,
-        "itemType": "point"
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q07.mp3"
       },
       {
         "question": "男の人と女の人が話しています。女の人はその靴をいくらで買いましたか。",
@@ -1481,7 +1488,8 @@
         "answer": 0,
         "explanation": "定価一万二千円の靴が半額になったので、六千円で買いました。",
         "listeningPart": 2,
-        "itemType": "point"
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q08.mp3"
       },
       {
         "question": "会社で、女の人と男の人が話しています。部長が会議に出られない理由は何ですか。",
@@ -1520,7 +1528,8 @@
         "answer": 1,
         "explanation": "お子さんの学校から呼び出しがあり、部長はそこへ行くため会議に出られないそうです。",
         "listeningPart": 2,
-        "itemType": "point"
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q09.mp3"
       },
       {
         "question": "男の人と女の人が話しています。女の人はプレゼントに何を買いましたか。",
@@ -1559,7 +1568,8 @@
         "answer": 0,
         "explanation": "食器も花も前にいらないと言われていたので、女の人はルームウェアをプレゼントに選びました。",
         "listeningPart": 2,
-        "itemType": "point"
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q10.mp3"
       },
       {
         "question": "男の人と女の人が話しています。二人はどこで待ち合わせをしますか。",
@@ -1598,7 +1608,8 @@
         "answer": 1,
         "explanation": "映画館の前は混み、カフェは休みなので、二人は駅の反対側にある本屋の前で待ち合わせることにしました。",
         "listeningPart": 2,
-        "itemType": "point"
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q11.mp3"
       },
       {
         "question": "会社で、男の人と女の人が話しています。女の人はこのあと、だれにメールを送りますか。",
@@ -1637,7 +1648,8 @@
         "answer": 0,
         "explanation": "出張中の部長に、最終の人数をメールで確認すると言っています。",
         "listeningPart": 2,
-        "itemType": "point"
+        "itemType": "point",
+        "audioUrl": "/audio/jlpt/n3/set3-q12.mp3"
       },
       {
         "question": "テレビで女の人が話しています。この女の人は何について話していますか。",
@@ -1664,7 +1676,8 @@
         "answer": 1,
         "explanation": "朝ご飯を抜くと集中できないため、少しでも食べるように勧めています。",
         "listeningPart": 3,
-        "itemType": "summary"
+        "itemType": "summary",
+        "audioUrl": "/audio/jlpt/n3/set3-q13.mp3"
       },
       {
         "question": "会社の研修で、男の人が話しています。名刺の渡し方について、正しいものはどれですか。",
@@ -1695,7 +1708,8 @@
         "answer": 3,
         "explanation": "男の人は、相手の名刺をいただいてから自分の名刺を渡すと説明しています。",
         "listeningPart": 3,
-        "itemType": "summary"
+        "itemType": "summary",
+        "audioUrl": "/audio/jlpt/n3/set3-q14.mp3"
       },
       {
         "question": "留守番電話に女の人のメッセージが入っています。女の人が一番伝えたいことは何ですか。",
@@ -1722,7 +1736,8 @@
         "answer": 3,
         "explanation": "会場の都合で開始時間が三時から四時に変更になったことを、一番伝えています。",
         "listeningPart": 3,
-        "itemType": "summary"
+        "itemType": "summary",
+        "audioUrl": "/audio/jlpt/n3/set3-q15.mp3"
       },
       {
         "question": "先生に、レポートの締め切りを一週間延ばしてもらいたいです。何と言いますか。",
@@ -1742,7 +1757,8 @@
           "先生、レポートの締め切りを一週間延ばしてさしあげましょうか。",
           "先生、レポートの締め切りを一週間延ばしていただきますか。"
         ],
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q16.mp3"
       },
       {
         "question": "財布を拾ってくれた人に、お礼を言います。何と言いますか。",
@@ -1762,7 +1778,8 @@
           "拾ってさしあげて、ありがとうございます。",
           "拾ってあげて、ありがとうございます。"
         ],
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q17.mp3"
       },
       {
         "question": "友達に映画に誘われましたが、その日は用事があります。断ります。何と言いますか。",
@@ -1782,7 +1799,8 @@
           "せっかくだけど、その日は用事があって行けないんだ。ごめんね。",
           "誘ってくれてありがとう。その日は用事があるけど、ぜひ行きたいです。"
         ],
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q18.mp3"
       },
       {
         "question": "図書館で、読みたい本が棚に見つかりません。係の人に聞きます。何と言いますか。",
@@ -1802,7 +1820,8 @@
           "すみません、この本はどこにあるか教えていただけますか。",
           "すみません、この本はどこに置いてさしあげましょうか。"
         ],
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q19.mp3"
       },
       {
         "question": "あ、財布を忘れてきた。",
@@ -1821,7 +1840,8 @@
         "explanation": "財布を忘れて困っている人に、お金を貸そうかと申し出る返事が自然です。",
         "itemType": "quick-response",
         "listeningPart": 5,
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q20.mp3"
       },
       {
         "question": "この傘、貸してあげようか。",
@@ -1840,7 +1860,8 @@
         "explanation": "傘を貸すという申し出に対して、お礼を言って借りる返事が自然です。",
         "itemType": "quick-response",
         "listeningPart": 5,
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q21.mp3"
       },
       {
         "question": "会議、三時からに変更になったらしいよ。",
@@ -1859,7 +1880,8 @@
         "explanation": "会議の開始が三時に変わったと聞いて、それに合わせて準備をしようと答えるのが自然です。",
         "itemType": "quick-response",
         "listeningPart": 5,
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q22.mp3"
       },
       {
         "question": "このレストラン、初めてなんですが、おすすめは何ですか。",
@@ -1878,7 +1900,8 @@
         "explanation": "自分も初めてで分からないと正直に答えるのが自然な返事です。",
         "itemType": "quick-response",
         "listeningPart": 5,
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q23.mp3"
       },
       {
         "question": "明日、雨が降るって聞いたけど、洗濯物どうする？",
@@ -1897,7 +1920,8 @@
         "explanation": "明日は雨なので、洗濯物を外に干さないほうがいいと答えるのが自然です。",
         "itemType": "quick-response",
         "listeningPart": 5,
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q24.mp3"
       },
       {
         "question": "先週お借りした本、とても面白かったです。",
@@ -1916,7 +1940,8 @@
         "explanation": "借りた本を面白いと言ってもらえたので、感想を聞かせてほしいと返すのが自然です。",
         "itemType": "quick-response",
         "listeningPart": 5,
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q25.mp3"
       },
       {
         "question": "すみません、ここで写真を撮ってもいいですか。",
@@ -1935,7 +1960,8 @@
         "explanation": "写真を撮ってもいいかと聞かれて、許可したうえで注意を伝える返事が自然です。",
         "itemType": "quick-response",
         "listeningPart": 5,
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q26.mp3"
       },
       {
         "question": "すみません、この近くに郵便局はありますか。",
@@ -1954,7 +1980,8 @@
         "explanation": "郵便局の場所を聞かれているので、道順を教える返事が自然です。",
         "itemType": "quick-response",
         "listeningPart": 5,
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q27.mp3"
       },
       {
         "question": "今度の日曜日、一緒にテニスをしませんか。",
@@ -1973,7 +2000,8 @@
         "explanation": "テニスに誘われて承諾し、集まる時間を尋ねる返事が自然です。",
         "itemType": "quick-response",
         "listeningPart": 5,
-        "responseMode": "audio-only-options"
+        "responseMode": "audio-only-options",
+        "audioUrl": "/audio/jlpt/n3/set3-q28.mp3"
       }
     ]
   }
