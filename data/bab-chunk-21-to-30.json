@@ -423,6 +423,10 @@
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>日本語<rt>にほんご</rt></ruby>が <ruby>少<rt>すこ</rt></ruby>し <ruby>分<rt>わ</rt></ruby>かります。",
             "id": "Saya sedikit memahami bahasa Jepang."
+          },
+          {
+            "kanji": "この <ruby>公園<rt>こうえん</rt></ruby>は <ruby>花<rt>はな</rt></ruby>が きれいです。",
+            "id": "Taman ini bunganya indah."
           }
         ],
         "teachingSections": [
@@ -3131,6 +3135,10 @@
           {
             "kanji": "A：どうしたんですか。<br>B：<ruby>約束<rt>やくそく</rt></ruby>の <ruby>時間<rt>じかん</rt></ruby>を <ruby>間違<rt>まちが</rt></ruby>えたんです。",
             "id": "A: Ada apa? B: Saya salah mengira waktu janji."
+          },
+          {
+            "kanji": "A：<ruby>元気<rt>げんき</rt></ruby>が ないですね。どうしたんですか。<br>B：<ruby>最近<rt>さいきん</rt></ruby>、<ruby>仕事<rt>しごと</rt></ruby>が <ruby>大変<rt>たいへん</rt></ruby>なんです。",
+            "id": "A: Kamu kelihatan tidak bersemangat. Ada apa? B: Akhir-akhir ini pekerjaan saya berat."
           }
         ],
         "teachingSections": [
