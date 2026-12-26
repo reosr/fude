@@ -89,6 +89,9 @@ function classify(profile: Omit<DeviceProfile, "tier">): DeviceTier {
   if (lowGpu) return "low";
   if (mem > 0 && mem <= 2) return "low";
   if (cores > 0 && cores <= 2) return "low";
+  // Android kelas menengah-bawah (mis. RAM 4-6 GB terbaca 4 GB di Chrome) lebih aman
+  // diperlakukan low: animasi orb/backdrop-filter/WebGL dimatikan atau diturunkan.
+  if (mem > 0 && mem <= 4 && !highGpu) return "low";
   if (highGpu && (cores === 0 || cores >= 6)) return "high";
   if (mem >= 8 && cores >= 8) return "high";
   if (mem >= 6 && cores >= 6) return "high";

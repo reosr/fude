@@ -63,6 +63,13 @@ export default function RootLayout({
     // yang sudah benar alih-alih JSX (data-fude-theme="default").
     <html lang="id" data-fude-theme="default" suppressHydrationWarning>
       <head>
+        {/* Font Jepang dimuat lewat <link> (bukan @import di CSS) supaya tidak memblokir render berantai. */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&family=Yuji+Syuku&display=swap"
+        />
         <InlineScript html={FUDE_THEME_INIT_SCRIPT} />
       </head>
       <body

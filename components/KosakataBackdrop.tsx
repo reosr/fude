@@ -208,6 +208,9 @@ export default function KosakataBackdrop() {
     // Resolusi, FPS, dan jalur shader menyesuaikan spesifikasi perangkat (low / mid / high).
     const budget = getPerfBudget();
     const backdrop = budget.backdrop;
+    // HP low: shader penuh layar cukup digambar sekali (statis) supaya GPU tidak terpakai terus.
+    const staticBackdrop = budget.mobile && budget.tier === "low";
+    const still = reduceMotion || staticBackdrop;
     const frameMs = 1000 / backdrop.fps;
     gl.uniform1f(uniforms.lite, backdrop.lite ? 1 : 0);
 
@@ -263,7 +266,10 @@ export default function KosakataBackdrop() {
       state.pulseY = event.clientY / window.innerHeight;
       state.pulseAt = performance.now();
     };
-    const onResize = () => resize(false);
+    const onResize = () => {
+      resize(false);
+      if (still) draw(performance.now());
+    };
 
     window.addEventListener("pointermove", onPointerMove, { passive: true });
     window.addEventListener("pointerdown", onPointerDown, { passive: true });
@@ -310,7 +316,7 @@ export default function KosakataBackdrop() {
       draw(now);
     };
 
-    if (reduceMotion) {
+    if (still) {
       draw(performance.now());
     } else {
       raf = requestAnimationFrame(loop);
@@ -318,7 +324,7 @@ export default function KosakataBackdrop() {
 
     // Hemat baterai: berhenti saat tab tidak terlihat.
     const onVisibility = () => {
-      if (reduceMotion) return;
+      if (still) return;
       if (document.hidden) {
         running = false;
         cancelAnimationFrame(raf);
