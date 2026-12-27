@@ -896,12 +896,27 @@
   background: linear-gradient(90deg, transparent, rgb(var(--fp-gold) / 0.35), transparent);
 }
 
-/* HP low: matikan animasi masuk header & denyut titik status. */
+/* HP low / mode hemat: matikan animasi masuk header & denyut box-shadow dekoratif. */
 html[data-fude-tier="low"] .prof-head,
-html[data-fude-tier="low"] .prof-status__dot {
+html[data-fude-slow="true"] .prof-head,
+html[data-fude-tier="low"] .prof-status__dot,
+html[data-fude-slow="true"] .prof-status__dot,
+html[data-fude-tier="low"] .prof-chapter.is-current,
+html[data-fude-slow="true"] .prof-chapter.is-current,
+html[data-fude-tier="low"] .prof-journey__node.is-target .prof-journey__dot,
+html[data-fude-slow="true"] .prof-journey__node.is-target .prof-journey__dot {
   animation: none !important;
 }
-html[data-fude-tier="low"] .prof-status {
+html[data-fude-tier="low"] .prof-chapter.is-current,
+html[data-fude-slow="true"] .prof-chapter.is-current {
+  box-shadow: 0 0 0 1px rgb(var(--fp-accent) / 0.45), 0 0 14px rgb(var(--fp-accent) / 0.32);
+}
+html[data-fude-tier="low"] .prof-journey__node.is-target .prof-journey__dot,
+html[data-fude-slow="true"] .prof-journey__node.is-target .prof-journey__dot {
+  box-shadow: 0 0 0 4px rgb(var(--fp-accent) / 0.15), 0 0 16px rgb(var(--fp-accent) / 0.45);
+}
+html[data-fude-tier="low"] .prof-status,
+html[data-fude-slow="true"] .prof-status {
   backdrop-filter: none;
 }
 

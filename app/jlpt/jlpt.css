@@ -183,6 +183,14 @@ html[data-fude-theme="akari"] .jlpt-level-card__pill {
   0%, 100% { box-shadow: 0 0 0 0 rgb(var(--fp-accent) / 0.5); transform: scale(1); }
   50% { box-shadow: 0 0 0 7px rgb(var(--fp-accent) / 0); transform: scale(1.045); }
 }
+html[data-fude-tier="low"] .jlpt-timer--warn,
+html[data-fude-slow="true"] .jlpt-timer--warn {
+  animation-name: jlpt-timer-pulse-low;
+}
+@keyframes jlpt-timer-pulse-low {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.045); }
+}
 .jlpt-timer--expired {
   animation: jlpt-shake 480ms ease;
 }

@@ -197,16 +197,26 @@
 }
 
 .iro-listen__dot {
+  position: relative;
   display: block;
   width: 6px;
   height: 6px;
   border-radius: 999px;
   background: rgb(var(--fp-gold-bright));
+}
+.iro-listen__dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgb(var(--fp-gold-bright) / 0.55);
+  pointer-events: none;
   animation: iro-ping 1.8s ease-out infinite;
+  will-change: transform, opacity;
 }
 @keyframes iro-ping {
-  0% { box-shadow: 0 0 0 0 rgb(var(--fp-gold-bright) / 0.55); }
-  70%, 100% { box-shadow: 0 0 0 7px rgb(var(--fp-gold-bright) / 0); }
+  0% { transform: scale(1); opacity: 0.55; }
+  70%, 100% { transform: scale(3.3); opacity: 0; }
 }
 
 .iro-listen-opt--correct {
@@ -276,7 +286,7 @@
   .irodori-learning.iro-enhanced main > header > .pointer-events-none.absolute,
   .iro-eq span,
   .iro-conv__line,
-  .iro-listen__dot,
+  .iro-listen__dot::after,
   .iro-turn,
   .iro-listen-opt--correct,
   .iro-listen-opt--wrong,

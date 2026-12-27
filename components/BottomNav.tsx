@@ -185,25 +185,42 @@ function useAnimatedValue(target: number, duration = 900, enabled = true) {
   return value;
 }
 
-// Cahaya berdenyut di sekeliling ring XP. Mati otomatis bila pengguna memilih reduced motion.
+// Cahaya berdenyut di sekeliling ring XP. Hanya opacity lapisan pseudo yang berubah,
+// jadi tidak ada repaint box-shadow tiap frame. Mati di reduced motion / perangkat low / mode hemat.
 const RING_GLOW_CSS = `
 @keyframes fude-ring-glow {
-  0%, 100% {
-    box-shadow: 0 0 6px 0 color-mix(in srgb, var(--fude-primary) 40%, transparent),
-                0 0 14px 1px color-mix(in srgb, var(--fude-primary) 18%, transparent);
-  }
-  50% {
-    box-shadow: 0 0 10px 1px color-mix(in srgb, var(--fude-primary) 65%, transparent),
-                0 0 22px 3px color-mix(in srgb, var(--fude-primary) 32%, transparent);
-  }
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
 }
 #fude-dock-nav.rf-still .rf-burst { display: block; }
-.fude-ring-glow { animation: fude-ring-glow 2.8s ease-in-out infinite; }
+.fude-ring-glow {
+  position: relative;
+  box-shadow: 0 0 6px 0 color-mix(in srgb, var(--fude-primary) 40%, transparent),
+              0 0 14px 1px color-mix(in srgb, var(--fude-primary) 18%, transparent);
+}
+.fude-ring-glow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  pointer-events: none;
+  box-shadow: 0 0 10px 1px color-mix(in srgb, var(--fude-primary) 42%, transparent),
+              0 0 22px 3px color-mix(in srgb, var(--fude-primary) 17%, transparent);
+  opacity: 0;
+  animation: fude-ring-glow 2.8s ease-in-out infinite;
+  will-change: opacity;
+}
+html[data-fude-tier="low"] .fude-ring-glow::after,
+html[data-fude-slow="true"] .fude-ring-glow::after {
+  animation: none;
+  opacity: 0;
+  will-change: auto;
+}
 @media (prefers-reduced-motion: reduce) {
   .fude-ring-glow {
-    animation: none;
     box-shadow: 0 0 10px 0 color-mix(in srgb, var(--fude-primary) 45%, transparent);
   }
+  .fude-ring-glow::after { animation: none; opacity: 0; will-change: auto; }
 }
 `;
 

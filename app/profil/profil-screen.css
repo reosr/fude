@@ -1036,6 +1036,16 @@
   0%, 100% { scale: 1; box-shadow: 0 0 20px rgb(255 205 110 / .6), 0 8px 18px -8px rgb(0 0 0 / .7), inset 0 1px 0 rgb(255 255 255 / .7); }
   50% { scale: 1.06; box-shadow: 0 0 36px rgb(255 215 130 / .95), 0 8px 18px -8px rgb(0 0 0 / .7), inset 0 1px 0 rgb(255 255 255 / .7); }
 }
+@media (prefers-reduced-motion: no-preference) {
+  html[data-fude-tier="low"] .ps-duel__ready,
+  html[data-fude-slow="true"] .ps-duel__ready {
+    animation-name: ps-ready-banner-low;
+  }
+}
+@keyframes ps-ready-banner-low {
+  0%, 100% { scale: 1; }
+  50% { scale: 1.06; }
+}
 .ps .ps-choices kbd { font-variant-numeric: tabular-nums; }
 
 /* ===== Level = Bab, kunci progres, dan tautan lanjut belajar ===== */

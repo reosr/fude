@@ -2659,7 +2659,10 @@ html[data-fude-slow="true"] .lvk-progress-fill,
 html[data-fude-slow="true"] .lvk-title,
 html[data-fude-slow="true"] .fude-hero-title,
 html[data-fude-slow="true"] .lv2-fl,
-html[data-fude-slow="true"] .lv2-cf-line {
+html[data-fude-slow="true"] .lv2-cf-line,
+html[data-fude-slow="true"] .animate-float-breath,
+html[data-fude-slow="true"] .fude-gacha-pulse,
+html[data-fude-slow="true"] .fude-flame-active {
   animation: none !important;
 }
 
