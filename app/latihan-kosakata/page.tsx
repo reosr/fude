@@ -112,6 +112,13 @@ async function fetchVocabRound(): Promise<{
   };
 }
 
+type VocabMode = "normal" | "sulit";
+const VOCAB_MODE_KEY = "fude-latihan-kosakata-mode";
+const VOCAB_MODE_OPTIONS: readonly { key: VocabMode; label: string }[] = [
+  { key: "normal", label: "Normal" },
+  { key: "sulit", label: "Sulit" },
+];
+
 const CONFETTI_COLORS = [
   "rgb(var(--fp-gold-bright))",
   "rgb(var(--fp-accent))",
@@ -196,6 +203,7 @@ export default function LatihanKosakataPage() {
   const resultPctRef = useRef<HTMLSpanElement | null>(null);
   const resultRingRef = useRef<SVGCircleElement | null>(null);
   const [masteredKeys, setMasteredKeys] = useState<Set<string>>(() => getMasteredVocabKeys());
+  const [mode, setMode] = useState<VocabMode>("normal");
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playId = useRef(0);
   const burstTimer = useRef<number | null>(null);
@@ -224,6 +232,27 @@ export default function LatihanKosakataPage() {
     window.addEventListener(XP_UPDATED_EVENT, refresh);
     return () => window.removeEventListener(XP_UPDATED_EVENT, refresh);
   }, []);
+
+  // Baca mode tersimpan setelah halaman muncul (localStorage tidak ada di server).
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      try {
+        if (window.localStorage.getItem(VOCAB_MODE_KEY) === "sulit") setMode("sulit");
+      } catch {
+        // Penyimpanan tidak tersedia: pakai mode bawaan.
+      }
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, []);
+
+  const changeMode = (next: VocabMode) => {
+    setMode(next);
+    try {
+      window.localStorage.setItem(VOCAB_MODE_KEY, next);
+    } catch {
+      // Tidak tersimpan, tapi tampilan tetap berubah untuk sesi ini.
+    }
+  };
 
   // Bersihkan audio saat halaman ditutup.
   useEffect(() => {
@@ -630,7 +659,7 @@ export default function LatihanKosakataPage() {
                       <span className="font-mincho font-bold text-[rgb(var(--fp-gold-pale))]">
                         {w.vocab.kanji || w.vocab.kana}
                       </span>
-                      {w.vocab.kanji && w.vocab.kanji !== w.vocab.kana && (
+                      {mode === "normal" && w.vocab.kanji && w.vocab.kanji !== w.vocab.kana && (
                         <span className="text-xs text-[rgb(var(--fp-dim))]">{w.vocab.kana}</span>
                       )}
                       <span className="ml-auto text-right text-xs text-[rgb(var(--fp-text))]">{w.vocab.meaning}</span>
@@ -690,6 +719,30 @@ export default function LatihanKosakataPage() {
             FUDE • LATIHAN KOSAKATA
           </p>
           <h1 className="lvk-title mt-2 text-3xl font-black leading-tight md:text-4xl">Latihan Kosakata</h1>
+          <div
+            className="mt-4 inline-flex rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card-deep)/0.6)] p-1"
+            role="group"
+            aria-label="Mode latihan"
+          >
+            {VOCAB_MODE_OPTIONS.map((option) => {
+              const active = mode === option.key;
+              return (
+                <button
+                  key={option.key}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => changeMode(option.key)}
+                  className={`min-w-[76px] rounded-full px-4 py-1.5 text-xs font-black transition-colors ${
+                    active
+                      ? "bg-[rgb(var(--fp-gold-bright))] text-[rgb(var(--fp-bg))]"
+                      : "text-[rgb(var(--fp-muted))] hover:text-[rgb(var(--fp-text))]"
+                  }`}
+                >
+                  {option.label}
+                </button>
+              );
+            })}
+          </div>
           <div className="mt-5 grid max-w-md grid-cols-3 gap-2.5">
             <StatChip label="Benar" value={score} icon={<Check size={13} />} color="rgb(var(--fp-success))" />
             <StatChip label="Streak" value={streak} icon={<Flame size={13} className={streak >= 3 ? "lvk-flame" : ""} />} color="rgb(var(--fp-accent))" />
@@ -771,7 +824,7 @@ export default function LatihanKosakataPage() {
                     )}
                   </button>
                 </div>
-                {(showReading || current.vocab.romaji) && (
+                {mode === "normal" && (showReading || current.vocab.romaji) && (
                   <p className="mt-3 text-sm text-[rgb(var(--fp-dim))]">
                     {showReading
                       ? `${current.vocab.kana}${current.vocab.romaji ? ` • ${current.vocab.romaji}` : ""}`
