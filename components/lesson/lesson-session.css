@@ -884,10 +884,38 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   position: relative;
   padding: 0 0.12em;
   border-radius: 3px;
-  animation: ls-sent-mark 10s linear infinite both;
+}
+.ls-sent__swap::before,
+.ls-sent__swap::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  animation-duration: 10s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-fill-mode: both;
   animation-delay: calc(var(--i, 0) * 110ms);
 }
+.ls-sent__swap::before {
+  inset: 0;
+  border-radius: inherit;
+  background-color: color-mix(in srgb, var(--ls-gold) 15%, transparent);
+  opacity: 0;
+  animation-name: ls-sent-mark-bg;
+}
+.ls-sent__swap::after {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  border-radius: 0 0 3px 3px;
+  background: var(--ls-gold);
+  opacity: 0;
+  animation-name: ls-sent-mark-line;
+}
 .ls-sent__swap > span {
+  position: relative;
+  z-index: 1;
   grid-area: 1 / 1;
   white-space: nowrap;
 }
@@ -900,11 +928,17 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
   animation: ls-sent-new 10s linear infinite both;
   animation-delay: calc(var(--i, 0) * 110ms);
 }
-@keyframes ls-sent-mark {
-  0%, 30% { background-color: transparent; box-shadow: inset 0 -2px 0 transparent; }
-  35%, 54% { background-color: color-mix(in srgb, var(--ls-gold) 15%, transparent); box-shadow: inset 0 -2px 0 var(--ls-gold); }
-  60%, 93% { background-color: color-mix(in srgb, var(--ls-gold) 10%, transparent); box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--ls-gold) 55%, transparent); }
-  98%, 100% { background-color: transparent; box-shadow: inset 0 -2px 0 transparent; }
+@keyframes ls-sent-mark-bg {
+  0%, 30% { opacity: 0; }
+  35%, 54% { opacity: 1; }
+  60%, 93% { opacity: 0.667; }
+  98%, 100% { opacity: 0; }
+}
+@keyframes ls-sent-mark-line {
+  0%, 30% { opacity: 0; }
+  35%, 54% { opacity: 1; }
+  60%, 93% { opacity: 0.55; }
+  98%, 100% { opacity: 0; }
 }
 @keyframes ls-sent-old {
   0%, 54% { opacity: 1; }
@@ -960,14 +994,16 @@ html[data-fude-theme="akari"] .ls .ls-btn--primary { color: #fff8ef; }
 @media (prefers-reduced-motion: reduce) {
   .ls-sent__caption > span { animation: none; opacity: 0; }
   .ls-sent__caption .ls-sent__cap3 { opacity: 1; }
-  .ls-sent__swap,
+  .ls-sent__swap::before,
+  .ls-sent__swap::after,
   .ls-sent__old,
   .ls-sent__new,
   .ls-sent__rules li { animation: none; }
-  .ls-sent__swap {
+  .ls-sent__swap::before {
+    opacity: 1;
     background-color: color-mix(in srgb, var(--ls-gold) 10%, transparent);
-    box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--ls-gold) 55%, transparent);
   }
+  .ls-sent__swap::after { opacity: 0.55; }
   .ls-sent__old { opacity: 0; }
   .ls-sent__new { opacity: 1; transform: none; }
   .ls-sent__rules li { opacity: 1; }
