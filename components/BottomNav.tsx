@@ -636,12 +636,7 @@ export default function BottomNav() {
                     <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]">
                       <Languages size={18} />
                     </span>
-                    <div className="min-w-0">
-                      <p className="truncate text-sm font-bold text-[var(--fude-text)]">Terjemahan</p>
-                      <p className="truncate text-[11px] text-[var(--fude-text-muted)]">
-                        Terjemah cepat tanpa pindah halaman
-                      </p>
-                    </div>
+                    <p className="min-w-0 truncate text-sm font-bold text-[var(--fude-text)]">Terjemahan</p>
                   </div>
                   <button
                     type="button"
