@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import type { User } from "@supabase/supabase-js";
 import { createClient } from "@/lib/supabase/client";
+import { notifyFudeAuthChanged } from "@/lib/supabase/auth-events";
 import { connectAndSyncFudeNow } from "@/lib/supabase/sync-engine";
 import { resetFudeLocalAccountData } from "@/lib/supabase/reset-local";
 import { signInWithGoogleOneTap } from "@/lib/supabase/google-one-tap";
@@ -400,6 +401,7 @@ export default function GoogleAuthButton({
       setUser(currentUser);
       setIsAdmin(false);
       setModalOpen(false);
+      notifyFudeAuthChanged();
 
       // Popup desktop tidak selalu memicu event auth pada halaman utama.
       // Pulihkan data secara eksplisit setelah session berhasil dibaca.

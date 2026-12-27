@@ -9,6 +9,7 @@ import {
   type ReactNode,
 } from "react";
 import { createClient } from "@/lib/supabase/client";
+import { FUDE_AUTH_CHANGED_EVENT } from "@/lib/supabase/auth-events";
 
 type AdminAccessContextValue = {
   isAdmin: boolean;
@@ -46,41 +47,60 @@ export function AdminAccessProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     let active = true;
 
+    const applyUserId = (userId: string | null) => {
+      if (!active) return;
+      setAuthState((current) => {
+        if (current.ready && current.userId === userId) return current;
+        return {
+          userId,
+          ready: true,
+          revision: current.revision + 1,
+        };
+      });
+    };
+
+    const resync = async () => {
+      try {
+        const { data, error } = await supabase.auth.getUser();
+        applyUserId(error ? null : data.user?.id ?? null);
+      } catch {
+        if (!active) return;
+        setAuthState((current) =>
+          current.ready ? current : { userId: null, ready: true, revision: 1 }
+        );
+      }
+    };
+
     const {
       data: { subscription },
     } = supabase.auth.onAuthStateChange((_event, session) => {
-      setAuthState((current) => ({
-        userId: session?.user?.id ?? null,
-        ready: true,
-        revision: current.revision + 1,
-      }));
+      applyUserId(session?.user?.id ?? null);
     });
 
-    void supabase.auth.getUser().then(({ data, error }) => {
-      if (!active) return;
+    void resync();
 
-      setAuthState((current) =>
-        current.revision > 0
-          ? current
-          : {
-              userId: error ? null : data.user?.id ?? null,
-              ready: true,
-              revision: 1,
-            }
-      );
-    }).catch(() => {
-      if (!active) return;
+    // Login lewat popup mengubah cookie sesi tanpa memicu event Supabase
+    // di halaman utama; cek ulang saat login selesai atau jendela aktif lagi.
+    const handleAuthChanged = () => {
+      void resync();
+    };
+    const handleFocus = () => {
+      void resync();
+    };
+    const handleVisibility = () => {
+      if (document.visibilityState === "visible") void resync();
+    };
 
-      setAuthState((current) =>
-        current.revision > 0
-          ? current
-          : { userId: null, ready: true, revision: 1 }
-      );
-    });
+    window.addEventListener(FUDE_AUTH_CHANGED_EVENT, handleAuthChanged);
+    window.addEventListener("focus", handleFocus);
+    document.addEventListener("visibilitychange", handleVisibility);
 
     return () => {
       active = false;
       subscription.unsubscribe();
+      window.removeEventListener(FUDE_AUTH_CHANGED_EVENT, handleAuthChanged);
+      window.removeEventListener("focus", handleFocus);
+      document.removeEventListener("visibilitychange", handleVisibility);
     };
   }, [supabase]);
 
