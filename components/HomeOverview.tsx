@@ -11,7 +11,7 @@ import ProfilePicture from "./ProfilePicture";
 import RankFrame, { useRankStyle } from "./RankFrame";
 import { getProfilePhoto, PROFILE_PHOTO_UPDATED_EVENT } from "../lib/profile-photo";
 import { assetUrl } from "../lib/asset-url";
-import { useCountUp } from "./CountUp";
+import { CountUp } from "./CountUp";
 import {
   DEFAULT_PROFILE,
   getFudeProfile,
@@ -53,7 +53,6 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
   const firstXpSyncRef = useRef(true);
   const [barInstant, setBarInstant] = useState(false);
   const rankStyle = useRankStyle(levelInfo.level);
-  const shownExp = useCountUp(levelInfo.currentExp, barOn);
   const heroBg = assetUrl("/images/themes/japanese-folklore/Kitsune Shrine Beneath a Dragon Sky.webp");
 
   useEffect(() => {
@@ -278,7 +277,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
               />
             </div>
             <span className="whitespace-nowrap text-[11px] tabular-nums text-[#A3A099] md:text-xs">
-              {Math.round(shownExp)} / {levelInfo.requiredExp} XP
+              <CountUp value={levelInfo.currentExp} enabled={barOn} /> / {levelInfo.requiredExp} XP
             </span>
           </div>
 

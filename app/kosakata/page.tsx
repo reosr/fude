@@ -26,6 +26,7 @@ import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import { PROFILE_UPDATED_EVENT } from "@/lib/gamification";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import AudioButton from "@/components/AudioButton";
+import { CountUp } from "@/components/CountUp";
 import { assetUrl } from "@/lib/asset-url";
 import "../profil/fude-profile-themes.css";
 import "./kosakata.css";
@@ -88,41 +89,6 @@ function getVocabCardImage(kanji: string, kana: string): string {
   }
 
   return bgImages[hash % bgImages.length];
-}
-
-// Angka yang meloncat naik saat nilainya berubah.
-function useCountUp(target: number, duration = 650) {
-  const [display, setDisplay] = useState(0);
-  const displayRef = useRef(0);
-
-  useEffect(() => {
-    if (
-      typeof window !== "undefined" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches
-    ) {
-      displayRef.current = target;
-      setDisplay(target);
-      return;
-    }
-
-    const from = displayRef.current;
-    if (from === target) return;
-
-    let raf = 0;
-    const start = performance.now();
-    const tick = (now: number) => {
-      const progress = Math.min(1, (now - start) / duration);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      const next = Math.round(from + (target - from) * eased);
-      displayRef.current = next;
-      setDisplay(next);
-      if (progress < 1) raf = requestAnimationFrame(tick);
-    };
-    raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
-  }, [target, duration]);
-
-  return display;
 }
 
 function HeroOrbit() {
@@ -781,11 +747,6 @@ export default function Kosakata() {
     ? remainingRows * VOCAB_ROW_HEIGHT - 16
     : 0;
 
-  // Angka animasi untuk statistik hero.
-  const totalDisplay = useCountUp(sourceFilteredVocab.length);
-  const memorizedDisplay = useCountUp(memorizedCount);
-  const remainingDisplay = useCountUp(notMemorizedCount);
-
   if (!isLoaded) return <KosakataSkeleton />;
 
   const selectedPracticalCategory = practicalVocabData.find((category) => category.id === categoryFilter);
@@ -845,15 +806,21 @@ export default function Kosakata() {
             <div className="fude-stat-grid mt-5">
               <span className="fude-stat-tile">
                 <span className="fude-stat-tile__label">Total</span>
-                <b className="fude-stat-tile__value">{totalDisplay}</b>
+                <b className="fude-stat-tile__value">
+                  <CountUp value={sourceFilteredVocab.length} duration={650} />
+                </b>
               </span>
               <span className="fude-stat-tile fude-stat-tile--ok">
                 <span className="fude-stat-tile__label">Sudah hafal</span>
-                <b className="fude-stat-tile__value">{memorizedDisplay}</b>
+                <b className="fude-stat-tile__value">
+                  <CountUp value={memorizedCount} duration={650} />
+                </b>
               </span>
               <span className="fude-stat-tile fude-stat-tile--warn">
                 <span className="fude-stat-tile__label">Belum</span>
-                <b className="fude-stat-tile__value">{remainingDisplay}</b>
+                <b className="fude-stat-tile__value">
+                  <CountUp value={notMemorizedCount} duration={650} />
+                </b>
               </span>
             </div>
 

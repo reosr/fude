@@ -193,8 +193,8 @@ export default function LatihanKosakataPage() {
   const [finished, setFinished] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [burst, setBurst] = useState(0);
-  const [shownPct, setShownPct] = useState(0);
-  const [ringOn, setRingOn] = useState(false);
+  const resultPctRef = useRef<HTMLSpanElement | null>(null);
+  const resultRingRef = useRef<SVGCircleElement | null>(null);
   const [masteredKeys, setMasteredKeys] = useState<Set<string>>(() => getMasteredVocabKeys());
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playId = useRef(0);
@@ -419,33 +419,40 @@ export default function LatihanKosakataPage() {
     setFinished(false);
   };
 
-  // Persen hasil dihitung naik saat layar selesai tampil.
+  // Persen hasil dihitung naik saat layar selesai tampil. Angka ditulis langsung
+  // lewat ref supaya layar hasil tidak di-render ulang tiap frame.
   useEffect(() => {
-    if (!finished || questions.length === 0) {
-      setShownPct(0);
-      setRingOn(false);
-      return;
-    }
+    if (!finished || questions.length === 0) return;
     const pct = Math.round((score / questions.length) * 100);
+    const ringLength = 2 * Math.PI * 52;
+    const paint = (value: number) => {
+      if (resultPctRef.current) resultPctRef.current.textContent = `${value}%`;
+    };
+    const fillRing = () => {
+      if (resultRingRef.current) {
+        resultRingRef.current.style.strokeDashoffset = String(ringLength * (1 - pct / 100));
+      }
+    };
     const reduce =
       typeof window !== "undefined" &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce) {
-      setShownPct(pct);
-      setRingOn(true);
+      paint(pct);
+      fillRing();
       return;
     }
+    paint(0);
     let raf = 0;
     const start = performance.now();
     const duration = 900;
     const tick = (now: number) => {
       const p = Math.min(1, (now - start) / duration);
       const eased = 1 - Math.pow(1 - p, 3);
-      setShownPct(Math.round(pct * eased));
+      paint(Math.round(pct * eased));
       if (p < 1) raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
-    const timer = window.setTimeout(() => setRingOn(true), 80);
+    const timer = window.setTimeout(fillRing, 80);
     return () => {
       cancelAnimationFrame(raf);
       window.clearTimeout(timer);
@@ -579,6 +586,7 @@ export default function LatihanKosakataPage() {
                 </defs>
                 <circle cx="60" cy="60" r="52" fill="none" stroke="rgb(var(--fp-line)/0.12)" strokeWidth="9" />
                 <circle
+                  ref={resultRingRef}
                   cx="60"
                   cy="60"
                   r="52"
@@ -587,12 +595,12 @@ export default function LatihanKosakataPage() {
                   strokeWidth="9"
                   strokeLinecap="round"
                   strokeDasharray={ringLength}
-                  strokeDashoffset={ringLength * (1 - (ringOn ? pct : 0) / 100)}
+                  strokeDashoffset={ringLength}
                   style={{ filter: "drop-shadow(0 0 10px rgb(var(--fp-gold)/0.45))" }}
                 />
               </svg>
               <div className="absolute inset-0 flex flex-col items-center justify-center">
-                <span className="text-4xl font-black tabular-nums text-[rgb(var(--fp-text))]">{shownPct}%</span>
+                <span ref={resultPctRef} className="text-4xl font-black tabular-nums text-[rgb(var(--fp-text))]">0%</span>
                 <span className="mt-1 text-[10px] font-bold uppercase tracking-[0.2em] text-[rgb(var(--fp-muted))]">Skor</span>
               </div>
             </div>
