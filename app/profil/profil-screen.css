@@ -1075,15 +1075,15 @@ html[data-fude-tier="low"] .ps-duel__oni:not(.is-hit):not(.is-miss):not(.is-win)
   will-change: auto;
 }
 html[data-fude-tier="low"] .ps-duel.is-ready .ps-duel__oni:not(.is-hit):not(.is-miss):not(.is-win) {
-  animation-name: ps-oni-ready-low;
+  animation-name: ps-oni-idle-low;
 }
 @keyframes ps-oni-float-low {
   0%, 100% { translate: 0 0; scale: 1; }
   50% { translate: 0 -5px; scale: 1.04; }
 }
-@keyframes ps-oni-ready-low {
-  0%, 100% { scale: 1; filter: brightness(1); }
-  50% { scale: 1.07; filter: brightness(1.2); }
+@keyframes ps-oni-idle-low {
+  0%, 100% { scale: 1; }
+  50% { scale: 1.06; }
 }
 
 /* ===== Tingkat kesulitan & tooltip cara bermain ===== */

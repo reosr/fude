@@ -1249,6 +1249,9 @@ html[data-fude-tier="low"] .pl-oni.pl-oni-sprite {
   0%, 100% { translate: 0 0; }
   50% { translate: 0 -4px; }
 }
+html[data-fude-tier="low"] .pl-arena.is-ready .pl-oni:not(.is-hit):not(.is-miss):not(.pl-oni-sprite) {
+  animation-name: pl-oni-float-low;
+}
 html[data-fude-tier="low"] .pl-layer { transform: none; will-change: auto; }
 html[data-fude-tier="low"] .pl-fog,
 html[data-fude-tier="low"] .pl-lantern { animation: none; }
