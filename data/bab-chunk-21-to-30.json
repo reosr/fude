@@ -437,16 +437,16 @@
             "id": "Taman ini bunganya indah."
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>朝<rt>あさ</rt></ruby>、<ruby>新聞<rt>しんぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みます。",
-            "id": "Saya pada pagi hari membaca koran."
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>朝<rt>あさ</rt></ruby>、<ruby>新聞<rt>しんぶん</rt></ruby>が <ruby>読<rt>よ</rt></ruby>めます。",
+            "id": "Saya bisa membaca koran pada pagi hari."
           },
           {
             "kanji": "<ruby>母<rt>はは</rt></ruby>は <ruby>料理<rt>りょうり</rt></ruby>が <ruby>上手<rt>じょうず</rt></ruby>です。",
             "id": "Ibu pandai memasak."
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>毎晩<rt>まいばん</rt></ruby> <ruby>音楽<rt>おんがく</rt></ruby>を <ruby>聞<rt>き</rt></ruby>きます。",
-            "id": "Saya setiap malam mendengarkan musik."
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>毎晩<rt>まいばん</rt></ruby> <ruby>音楽<rt>おんがく</rt></ruby>が <ruby>聞<rt>き</rt></ruby>こえます。",
+            "id": "Saya setiap malam bisa mendengar musik."
           },
           {
             "kanji": "この <ruby>町<rt>まち</rt></ruby>は <ruby>交通<rt>こうつう</rt></ruby>が <ruby>便利<rt>べんり</rt></ruby>です。",
@@ -1081,15 +1081,15 @@
             "id": "Sepatu yang saya beli kemarin sangat nyaman/praktis."
           },
           {
-            "kanji": "<ruby>駅<rt>えき</rt></ruby>の <ruby>近<rt>ちか</rt></ruby>くにある <ruby>店<rt>みせ</rt></ruby>は <ruby>有名<rt>ゆうめい</rt></ruby>です。",
+            "kanji": "<ruby>駅<rt>えき</rt></ruby>の <ruby>近<rt>ちか</rt></ruby>くにある <ruby>店<rt>みせ</rt></ruby>が <ruby>有名<rt>ゆうめい</rt></ruby>です。",
             "id": "Toko yang ada dekat stasiun itu terkenal."
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>買<rt>か</rt></ruby>った かばんは <ruby>高<rt>たか</rt></ruby>かったです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>買<rt>か</rt></ruby>った かばんが <ruby>高<rt>たか</rt></ruby>かったです。",
             "id": "Tas yang saya beli itu mahal."
           },
           {
-            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>作<rt>つく</rt></ruby>った <ruby>料理<rt>りょうり</rt></ruby>は おいしいです。",
+            "kanji": "<ruby>私<rt>わたし</rt></ruby>が <ruby>作<rt>つく</rt></ruby>った <ruby>料理<rt>りょうり</rt></ruby>が おいしいです。",
             "id": "Masakan yang saya buat enak."
           }
         ],
