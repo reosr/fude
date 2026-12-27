@@ -95,8 +95,8 @@
 }
 
 @keyframes fude-progress-flow {
-  from { background-position: 0% 50%; }
-  to { background-position: 200% 50%; }
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(70.5882%, 0, 0); }
 }
 
 @keyframes fude-dot-blink {
@@ -300,6 +300,25 @@
 }
 
 .fude-progress__fill {
+  position: relative;
+  box-shadow: 0 0 12px rgb(var(--fp-gold-bright) / 0.45);
+  transition: width 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.fude-progress__flow {
+  position: absolute;
+  inset: 0;
+  display: block;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.fude-progress__flow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 340%;
   background: linear-gradient(
     90deg,
     rgb(var(--fp-gold-dark)),
@@ -307,9 +326,8 @@
     rgb(var(--fp-accent)) 75%,
     rgb(var(--fp-gold-bright))
   );
-  background-size: 220% 100%;
-  box-shadow: 0 0 12px rgb(var(--fp-gold-bright) / 0.45);
-  transition: width 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+  background-size: 64.7059% 100%;
+  background-position: 16.6667% 0;
   animation: fude-progress-flow 4s linear infinite;
 }
 
@@ -558,7 +576,7 @@
   .fude-aurora,
   .fude-hero-dot,
   .fude-hero-title,
-  .fude-progress__fill,
+  .fude-progress__fill .fude-progress__flow::before,
   .fude-orbit__core,
   .fude-orbit__ring,
   .fude-orbit__node,

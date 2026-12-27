@@ -336,14 +336,16 @@
   position: absolute;
   top: 0;
   bottom: 0;
-  left: 0;
-  width: 220%;
+  left: -96%;
+  width: 364%;
   background: linear-gradient(100deg, transparent 20%, rgb(255 255 255 / .38) 50%, transparent 80%);
+  background-size: 60.4396% 100%;
+  background-position: 66.6667% 0;
   animation: ps-hp-sheen 2.4s linear infinite;
 }
 @keyframes ps-hp-sheen {
-  from { transform: translate3d(-76.3636%, 0, 0); }
-  to { transform: translate3d(43.6364%, 0, 0); }
+  from { transform: translate3d(-46.1538%, 0, 0); }
+  to { transform: translate3d(26.3736%, 0, 0); }
 }
 
 .ps-arena {
@@ -978,8 +980,27 @@
   transition: width .35s cubic-bezier(.3, 1.2, .5, 1);
 }
 .ps-kenki.is-full { border-color: rgb(var(--g) / .65); box-shadow: 0 0 24px -8px rgb(var(--g) / .55), inset 0 1px 0 rgb(var(--g) / .2); }
-.ps-kenki.is-full .ps-kenki__track i { background: linear-gradient(90deg, rgb(var(--g)), #fff7dd, rgb(var(--g))); background-size: 200% 100%; animation: ps-kenki-shine 1.1s linear infinite; }
-@keyframes ps-kenki-shine { to { background-position: -200% 0; } }
+.ps-kenki.is-full .ps-kenki__track i {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(90deg, rgb(var(--g)), #fff7dd, rgb(var(--g)));
+  background-size: 200% 100%;
+}
+.ps-kenki.is-full .ps-kenki__track i::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 300%;
+  background: linear-gradient(90deg, rgb(var(--g)), #fff7dd, rgb(var(--g)));
+  background-size: 66.6667% 100%;
+  animation: ps-kenki-shine 1.1s linear infinite;
+}
+@keyframes ps-kenki-shine {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(66.6667%, 0, 0); }
+}
 .ps .ps-kenki__btn {
   flex: none;
   padding: 6px 12px;
@@ -1075,7 +1096,7 @@
 .ps-map .is-locked text { opacity: .7; }
 
 @media (prefers-reduced-motion: reduce) {
-  .ps-duel__oni, .ps-duel.is-ready .ps-duel__oni:not(.is-hit):not(.is-miss):not(.is-win), .ps-duel__ready, .ps-duel__seal.is-player, .ps-duel__turn, .ps-quiz__prompt strong, .ps-map__walker, .ps-duel.is-fight .ps-duel__field, .ps-kenki.is-full .ps-kenki__track i, .ps .ps-kenki__btn:not(:disabled) { animation: none; }
+  .ps-duel__oni, .ps-duel.is-ready .ps-duel__oni:not(.is-hit):not(.is-miss):not(.is-win), .ps-duel__ready, .ps-duel__seal.is-player, .ps-duel__turn, .ps-quiz__prompt strong, .ps-map__walker, .ps-duel.is-fight .ps-duel__field, .ps-kenki.is-full .ps-kenki__track i::before, .ps .ps-kenki__btn:not(:disabled) { animation: none; }
   .ps-duel__dmg { animation-duration: .01s; }
   .ps-map g { transition: none; }
   .ps-kenki__track i { transition: none; }
@@ -1407,7 +1428,7 @@ html[data-fude-tier="low"] .ps-map polyline,
 html[data-fude-tier="low"] .ps-map .ps-map__walker,
 html[data-fude-tier="low"] .ps-map .is-now circle,
 html[data-fude-tier="low"] .ps-hpbar .ps-hp i::after,
-html[data-fude-tier="low"] .ps-kenki.is-full .ps-kenki__track i,
+html[data-fude-tier="low"] .ps-kenki.is-full .ps-kenki__track i::before,
 html[data-fude-tier="low"] .ps .ps-kenki__btn:not(:disabled),
 html[data-fude-tier="low"] .ps-quiz__prompt strong {
   animation: none;
@@ -1429,7 +1450,7 @@ html[data-fude-tier="low"][data-fude-theme="akari"] .ps-map .is-now .ps-map__nod
 
 /* Mode hemat: matikan sheen HP/kenki dan denyut drop-shadow node peta. */
 html[data-fude-slow="true"] .ps-hpbar .ps-hp i::after,
-html[data-fude-slow="true"] .ps-kenki.is-full .ps-kenki__track i,
+html[data-fude-slow="true"] .ps-kenki.is-full .ps-kenki__track i::before,
 html[data-fude-slow="true"] .ps-map .is-now circle {
   animation: none !important;
 }

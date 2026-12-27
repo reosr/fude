@@ -402,6 +402,25 @@ html[data-fude-slow="true"] .lvk-dot {
 }
 
 .lvk-progress-fill {
+  position: relative;
+  box-shadow: 0 0 16px rgb(var(--fp-gold-bright) / 0.45);
+  transition: width 0.6s var(--lvk-ease);
+}
+.lvk-progress-flow {
+  position: absolute;
+  inset: 0;
+  display: block;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.lvk-progress-flow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 340%;
   background: linear-gradient(
     90deg,
     rgb(var(--fp-gold-bright)),
@@ -409,10 +428,13 @@ html[data-fude-slow="true"] .lvk-dot {
     rgb(var(--fp-accent)),
     rgb(var(--fp-gold-bright))
   );
-  background-size: 220% 100%;
-  box-shadow: 0 0 16px rgb(var(--fp-gold-bright) / 0.45);
-  animation: lvk-title-flow 3.5s linear infinite;
-  transition: width 0.6s var(--lvk-ease);
+  background-size: 64.7059% 100%;
+  background-position: 16.6667% 0;
+  animation: lvk-progress-flow 3.5s linear infinite;
+}
+@keyframes lvk-progress-flow {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(70.5882%, 0, 0); }
 }
 
 .lvk-chip {
@@ -438,7 +460,7 @@ html[data-fude-slow="true"] .lvk-dot {
   .lvk-feedback,
   .lvk-flame,
   .lvk-eq span,
-  .lvk-progress-fill,
+  .lvk-progress-fill .lvk-progress-flow::before,
   .lvk-confetti {
     animation: none !important;
   }

@@ -563,7 +563,9 @@ export default function Baca() {
             aria-valuemax={totalSentences}
             aria-valuenow={Math.min(currentIndex + 1, totalSentences)}
           >
-            <div className="baca-bar__fill" style={{ width: `${progressPercent}%` }} />
+            <div className="baca-bar__fill" style={{ width: `${progressPercent}%` }}>
+              <span className="baca-bar__flow" aria-hidden="true" />
+            </div>
           </div>
           <span className="baca-bar__count">
             {isPlayingSentence && <span className="baca-bar__dot" aria-hidden="true" />}

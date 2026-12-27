@@ -723,7 +723,9 @@ export default function LatihanKosakataPage() {
             </div>
 
             <div className="mb-5 h-1.5 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-card-deep))]">
-              <div className="lvk-progress-fill h-full rounded-full" style={{ width: `${progressPct}%` }} />
+              <div className="lvk-progress-fill h-full rounded-full" style={{ width: `${progressPct}%` }}>
+                <span className="lvk-progress-flow" aria-hidden="true" />
+              </div>
             </div>
 
             <div className="lvk-prompt relative overflow-hidden rounded-3xl border border-[rgb(var(--fp-line)/0.08)] px-4 py-6 text-center md:py-8">

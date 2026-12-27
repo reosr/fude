@@ -863,7 +863,9 @@ export default function Kosakata() {
                 <span className="tabular-nums text-[rgb(var(--fp-gold-bright))]">{memorizedPct}%</span>
               </div>
               <div className="fude-progress mt-1.5 h-2 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-line)/0.14)]">
-                <div className="fude-progress__fill h-full rounded-full" style={{ width: `${memorizedPct}%` }} />
+                <div className="fude-progress__fill h-full rounded-full" style={{ width: `${memorizedPct}%` }}>
+                  <span className="fude-progress__flow" aria-hidden="true" />
+                </div>
               </div>
             </div>
 

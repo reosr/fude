@@ -11,15 +11,17 @@
   position: absolute;
   top: 0;
   bottom: 0;
-  left: 0;
-  width: 260%;
+  left: -64%;
+  width: 332%;
   pointer-events: none;
   background: linear-gradient(115deg, transparent 32%, rgb(var(--fp-gold-bright) / 0.08) 46%, rgb(var(--fp-accent) / 0.09) 53%, transparent 68%);
+  background-size: 78.3133% 100%;
+  background-position: 88.8889% 0;
   animation: jlpt-sheen 9s ease-in-out infinite;
 }
 @keyframes jlpt-sheen {
-  0% { transform: translate3d(-80%, 0, 0); }
-  60%, 100% { transform: translate3d(24.6154%, 0, 0); }
+  0% { transform: translate3d(-50.6024%, 0, 0); }
+  60%, 100% { transform: translate3d(19.2771%, 0, 0); }
 }
 .jlpt-hero__mark {
   animation: jlpt-float 7s ease-in-out infinite;
@@ -62,16 +64,27 @@
   background: rgb(var(--fp-track) / 0.8);
 }
 .jlpt-level-card__fill {
+  position: relative;
   height: 100%;
+  overflow: hidden;
   border-radius: 999px;
-  background: linear-gradient(90deg, rgb(var(--fp-accent)), rgb(var(--fp-gold-bright)), rgb(var(--fp-accent)));
-  background-size: 220% 100%;
-  animation: jlpt-flow 3.4s linear infinite;
   transition: width 600ms var(--jlpt-ease);
 }
+.jlpt-level-card__fill::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 340%;
+  background: linear-gradient(90deg, rgb(var(--fp-accent)), rgb(var(--fp-gold-bright)), rgb(var(--fp-accent)));
+  background-size: 64.7059% 100%;
+  background-position: 16.6667% 0;
+  animation: jlpt-flow 3.4s linear infinite;
+}
 @keyframes jlpt-flow {
-  0% { background-position: 0% 50%; }
-  100% { background-position: -200% 50%; }
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(70.5882%, 0, 0); }
 }
 
 /* Akari: kartu level berlatar terang, jadi teks putih diganti tinta gelap. */
@@ -253,7 +266,7 @@ html[data-fude-slow="true"] .jlpt-timer--warn {
   .jlpt-hero::after,
   .jlpt-hero__mark,
   .jlpt-level-card,
-  .jlpt-level-card__fill,
+  .jlpt-level-card__fill::before,
   .jlpt-set-card,
   .jlpt-opt.is-selected,
   .jlpt-opt.is-selected > span,
