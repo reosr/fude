@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import { Suspense } from "react";
 import "./globals.css";
+import "./profil/fude-profile-themes.css";
 import BottomNav from "@/components/BottomNav";
 import XpFeedback from "@/components/XpFeedback";
 import TokenFeedback from "@/components/TokenFeedback";
