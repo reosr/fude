@@ -4872,7 +4872,7 @@
         ]
       },
       {
-        "pattern": "Ungkapan pendukung (bukan pola inti): とても／あまり + adj — Sangat ... / Tidak terlalu ...",
+        "pattern": "Ungkapan pendukung: とても／あまり + adj — Sangat ... / Tidak terlalu ...",
         "formula": "Sangat: とても + [kata sifat positif] + です。<br>Tidak terlalu: あまり + [kata sifat negatif]。<br>Letakkan kata keterangan sebelum kata sifat.",
         "meaning": "Sangat ... / Tidak terlalu ...",
         "explanation": "とても dan あまり adalah kata keterangan. Keduanya diletakkan <b>sebelum kata sifat</b> untuk menunjukkan seberapa kuat suatu sifat atau keadaan.<br><br><b>とても = sangat.</b> Gunakan untuk memperkuat sifat. Contoh: 日本（にほん）はとても便利（べんり）です = Jepang sangat praktis/nyaman. Kata sifatnya tetap dalam bentuk biasa; とても tidak mengubah bentuk kata sifat.<br><br><b>あまり = tidak terlalu.</b> Pada pola dasar di bab ini, あまり biasanya dipasangkan dengan kata sifat bentuk negatif. Contoh: この部屋（へや）はあまり広（ひろ）くないです = kamar ini tidak terlalu luas. Jadi, jangan hanya mengingat あまり sebagai “sangat sedikit”; pahami juga bahwa bentuk negatif setelahnya membuat arti keseluruhan menjadi “tidak terlalu ...”.<br><br>Ringkasnya, とても + kata sifat positif menyatakan tingkat yang tinggi, sedangkan あまり + kata sifat negatif menyatakan tingkat yang tidak terlalu tinggi.",
@@ -5945,7 +5945,7 @@
     "bab": 10,
     "level": "N5",
     "title": "Keberadaan dan Lokasi",
-    "tips": "<b>あります:</b> benda mati/tumbuhan; <b>います:</b> manusia/hewan. <br><b>に</b> menandai lokasi keberadaan; <b>が</b> menandai hal yang ada. <br><b>Kata posisi:</b> 上, 下, 前, 後ろ, 中, 外, 右, 左, 隣, 近く, 間. <br><b>Pengayaan:</b> 横 dan そば juga dapat dipakai untuk menyatakan posisi samping/dekat. Untuk “di antara A dan B”: AとBの間. <br><b>や～など</b> menyebut beberapa contoh, bukan daftar lengkap.<br><b>Catatan urutan:</b> urutan inti Bab 10 adalah keberadaan benda → keberadaan orang/hewan → posisi → lokasi benda → lokasi orang/hewan. や～など dicatat setelah pola inti sebagai ungkapan pendukung yang muncul saat menyebut contoh benda.",
+    "tips": "<b>あります:</b> benda mati/tumbuhan; <b>います:</b> manusia/hewan. <br><b>に</b> menandai lokasi keberadaan; <b>が</b> menandai hal yang ada. <br><b>Kata posisi:</b> 上, 下, 前, 後ろ, 中, 外, 右, 左, 隣, 近く, 間. <br><b>Pengayaan:</b> 横 dan そば juga dapat dipakai untuk menyatakan posisi samping/dekat. Untuk “di antara A dan B”: AとBの間. <br><b>や～など</b> menyebut beberapa contoh, bukan daftar lengkap.",
     "grammar": [
       {
         "pattern": "Tempat に benda が あります — Di tempat ada benda/tumbuhan",
@@ -6229,7 +6229,7 @@
         ]
       },
       {
-        "pattern": "Ungkapan pendukung (bukan pola inti): N1 や N2 など — Ada N1, N2, dan sebagainya",
+        "pattern": "Ungkapan pendukung: N1 や N2 など — Ada N1, N2, dan sebagainya",
         "formula": "[Contoh benda 1] + や + [contoh benda 2] + （など）+ が + あります／います。<br>や = beberapa contoh; など = dan sebagainya.",
         "meaning": "Ada N1, N2, dan sebagainya",
         "explanation": "や digunakan untuk menyebutkan beberapa contoh dari kelompok yang lebih luas. など dapat ditambahkan untuk menegaskan arti “dan sebagainya”. Ungkapan ini merupakan pendukung ketika menjelaskan hal-hal yang ada di suatu tempat.",

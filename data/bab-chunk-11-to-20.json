@@ -2576,7 +2576,7 @@
         "pattern": "Pengayaan: Vます-stem + 方（かた） — Cara melakukan sesuatu",
         "formula": "kata kerja bentuk ます → hilangkan ます + <ruby>方<rt>かた</rt></ruby>。<br><ruby>読<rt>よ</rt></ruby>みます → <ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>; <ruby>使<rt>つか</rt></ruby>います → <ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>.",
         "meaning": "Cara melakukan sesuatu",
-        "explanation": "Pola ini membentuk kata benda yang berarti “cara melakukan ...”. Pangkal kata kerja bentuk ます diikuti 方（かた）. Ungkapan seperti 読み方 dan 使い方 berguna saat bertanya tentang cara membaca atau menggunakan sesuatu. Ini merupakan ungkapan tambahan, bukan salah satu pola inti Bab 14 dalam daftar silabus 3A Network.",
+        "explanation": "Pola ini membentuk kata benda yang berarti “cara melakukan ...”. Pangkal kata kerja bentuk ます diikuti 方（かた）. Ungkapan seperti 読み方 dan 使い方 berguna saat bertanya tentang cara membaca atau menggunakan sesuatu.",
         "examples": [
           {
             "kanji": "この <ruby>漢字<rt>かんじ</rt></ruby>の <ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>を <ruby>教<rt>おし</rt></ruby>えてください。",
@@ -2646,7 +2646,7 @@
         "pattern": "Pengayaan: Vてくださいませんか — Bisakah Anda tolong melakukan ...? (lebih halus)",
         "formula": "kata kerja bentuk て + くださいませんか。<br>Bandingkan: Vてください (permintaan langsung dan sopan) → Vてくださいませんか (permintaan lebih halus).",
         "meaning": "Bisakah Anda tolong melakukan ...? (lebih halus)",
-        "explanation": "Ini merupakan bentuk permintaan yang lebih halus daripada てください. Bentuk ini meminta kesediaan lawan bicara, bukan memerintah. Gunakan ketika meminta bantuan kepada orang yang belum akrab atau dalam situasi yang lebih sopan. Bentuk ini ditandai sebagai pengayaan, bukan pola inti pada urutan Bab 14.",
+        "explanation": "Ini merupakan bentuk permintaan yang lebih halus daripada てください. Bentuk ini meminta kesediaan lawan bicara, bukan memerintah. Gunakan ketika meminta bantuan kepada orang yang belum akrab atau dalam situasi yang lebih sopan.",
         "examples": [
           {
             "kanji": "すみません、この <ruby>漢字<rt>かんじ</rt></ruby>を <ruby>説明<rt>せつめい</rt></ruby>してくださいませんか。",
@@ -3697,7 +3697,7 @@
     "bab": 16,
     "level": "N5",
     "title": "Urutan Kegiatan dan Penghubung",
-    "tips": "<b>URUTAN MATERI INTI BAB 16</b><br>Bab ini menggabungkan bentuk て untuk menyusun urutan kegiatan, menjelaskan tindakan yang dilakukan setelah tindakan lain, dan menghubungkan deskripsi.<br><br><b>Perubahan untuk menyambungkan sifat:</b><br>[KS-i]: ～い → ～くて。<br>[KS-na]: tambahkan で (tanpa な).<br>Kata benda: tambahkan で.<br><br><b>Perbedaan:</b> Vて、Vて menyambungkan beberapa langkah; Vてから menegaskan tindakan pertama selesai dahulu sebelum tindakan kedua. Penggunaan Vて untuk menyatakan alasan merupakan pengayaan, bukan pola inti dalam daftar silabus Bab 16.",
+    "tips": "<b>URUTAN MATERI INTI BAB 16</b><br>Bab ini menggabungkan bentuk て untuk menyusun urutan kegiatan, menjelaskan tindakan yang dilakukan setelah tindakan lain, dan menghubungkan deskripsi.<br><br><b>Perubahan untuk menyambungkan sifat:</b><br>[KS-i]: ～い → ～くて。<br>[KS-na]: tambahkan で (tanpa な).<br>Kata benda: tambahkan で.<br><br><b>Perbedaan:</b> Vて、Vて menyambungkan beberapa langkah; Vてから menegaskan tindakan pertama selesai dahulu sebelum tindakan kedua.",
     "grammar": [
       {
         "pattern": "Vて、Vて、～（rangkaian kegiatan） — Melakukan V1, lalu V2, kemudian V3",
@@ -3999,7 +3999,7 @@
         "pattern": "Pengayaan: Vて、～（alasan atau pemicu reaksi） — Karena/mendengar/melihat V, lalu merasa atau mengalami ...",
         "formula": "kata kerja bentuk て + klausa yang menyatakan perasaan/reaksi/keadaan。<br>Gunakan terutama ketika klausa kedua merupakan akibat alami atau reaksi pembicara.",
         "meaning": "Karena/mendengar/melihat V, lalu merasa atau mengalami ...",
-        "explanation": "Bentuk て kadang menghubungkan suatu kejadian dengan reaksi atau keadaan yang muncul karenanya. Ini bukan salah satu pola inti dalam daftar silabus Bab 16, jadi perlakukan sebagai perluasan pemakaian bentuk て, bukan sebagai rumus utama yang harus dikuasai sebelum pola inti. Biasanya klausa kedua menyatakan perasaan atau akibat, bukan perintah atau kehendak pembicara.",
+        "explanation": "Bentuk て kadang menghubungkan suatu kejadian dengan reaksi atau keadaan yang muncul karenanya. Ini merupakan perluasan pemakaian bentuk て. Biasanya klausa kedua menyatakan perasaan atau akibat, bukan perintah atau kehendak pembicara.",
         "examples": [
           {
             "kanji": "ニュースを <ruby>聞<rt>き</rt></ruby>いて、びっくりしました。",
@@ -4944,7 +4944,7 @@
         "pattern": "Pengayaan: Vないで（tanpa melakukan V） — Melakukan tindakan utama tanpa melakukan V",
         "formula": "kata kerja bentuk ない → tambahkan で + tindakan utama。<br>Contoh: 食べない → 食べないで + 出かけます。",
         "meaning": "Melakukan tindakan utama tanpa melakukan V",
-        "explanation": "Bentuk ないで dapat menghubungkan dua tindakan dan menyatakan bahwa tindakan utama dilakukan tanpa melakukan tindakan pertama. Ini berbeda dari Vないでください: dengan ください, bentuk tersebut menjadi permintaan agar tidak melakukan sesuatu. Penggunaan “tanpa melakukan” ini dicantumkan sebagai pengayaan, bukan pola inti Bab 17 pada daftar silabus 3A Network.",
+        "explanation": "Bentuk ないで dapat menghubungkan dua tindakan dan menyatakan bahwa tindakan utama dilakukan tanpa melakukan tindakan pertama. Ini berbeda dari Vないでください: dengan ください, bentuk tersebut menjadi permintaan agar tidak melakukan sesuatu.",
         "examples": [
           {
             "kanji": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べないで、<ruby>学校<rt>がっこう</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きました。",

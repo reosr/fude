@@ -3,7 +3,7 @@
     "bab": 21,
     "level": "N5",
     "title": "Pendapat, Dugaan, dan Kutipan",
-    "tips": "<b>Urutan inti pelajaran:</b><br>1) 普通形 + と思います untuk dugaan; 2) 普通形 + と思います untuk pendapat; 3) 「kalimat」／普通形 + と言います untuk mengutip ucapan; 4) 普通形 + でしょう？ untuk meminta persetujuan.<br><br><b>Perhatikan bentuk sebelum と:</b> kata kerja dan [KS-i] memakai bentuk biasa; [KS-na] dan kata benda memakai だ sebelum と思います／と言います. Namun sebelum でしょう？, だ tidak dipakai: 便利でしょう？／休みでしょう？.<br><br><b>Catatan penempatan:</b> かもしれません bukan pola inti Bab 21; pola kemungkinan ini diperkenalkan pada Bab 32. Karena itu tidak dicampur ke urutan utama Bab 21.",
+    "tips": "<b>Pola utama:</b><br>1) 普通形 + と思います untuk dugaan; 2) 普通形 + と思います untuk pendapat; 3) 「kalimat」／普通形 + と言います untuk mengutip ucapan; 4) 普通形 + でしょう？ untuk meminta persetujuan.<br><br><b>Perhatikan bentuk sebelum と:</b> kata kerja dan [KS-i] memakai bentuk biasa; [KS-na] dan kata benda memakai だ sebelum と思います／と言います. Namun sebelum でしょう？, だ tidak dipakai: 便利でしょう？／休みでしょう？.",
     "grammar": [
       {
         "pattern": "〈普通形〉と 思います（dugaan／perkiraan） — Saya pikir/sepertinya ..., menurut perkiraan saya ...",
@@ -338,7 +338,7 @@
         "pattern": "【Ungkapan pendukung】N について — Tentang/mengenai N",
         "formula": "Topik / kata benda + について + kata kerja seperti 話します・調べます・考えます。<br>Untuk bertanya pendapat: N + について + どう 思いますか。",
         "meaning": "Tentang/mengenai N",
-        "explanation": "について menunjukkan pokok pembicaraan, penelitian, atau pemikiran. Ini membantu membentuk pertanyaan opini pada pelajaran ini, tetapi bukan pola utama tersendiri yang menggantikan empat urutan inti di atas. Setelah について biasanya langsung diikuti verba; jangan menambahkan partikel の di antara N dan について.",
+        "explanation": "について menunjukkan pokok pembicaraan, penelitian, atau pemikiran. Ini membantu membentuk pertanyaan opini pada pelajaran ini. Setelah について biasanya langsung diikuti verba; jangan menambahkan partikel の di antara N dan について.",
         "examples": [
           {
             "kanji": "<ruby>日本<rt>にほん</rt></ruby>の <ruby>文化<rt>ぶんか</rt></ruby>について <ruby>調<rt>しら</rt></ruby>べます。",
@@ -402,7 +402,7 @@
         "pattern": "【Ulasan pelajaran sebelumnya】N1 は N2 が Adj／V — Untuk N1, bagian N2 bersifat ... / Untuk N1, N2 ...",
         "formula": "Topik + は + bagian／hal yang dijelaskan + が + kata sifat／kata kerja。<br>は menandai topik keseluruhan; が menandai bagian atau hal yang diberi keterangan.",
         "meaning": "Untuk N1, bagian N2 bersifat ... / Untuk N1, N2 ...",
-        "explanation": "Pola ini sudah diperkenalkan pada pelajaran sebelumnya dan ditampilkan di sini hanya sebagai ulasan karena ada di JSON awal. Ini bukan pola inti Bab 21. Gunakan untuk menjelaskan ciri bagian tubuh, karakteristik, atau keadaan yang dimiliki suatu topik.",
+        "explanation": "Pola ini sudah diperkenalkan pada pelajaran sebelumnya dan ditampilkan di sini sebagai ulasan. Gunakan untuk menjelaskan ciri bagian tubuh, karakteristik, atau keadaan yang dimiliki suatu topik.",
         "examples": [
           {
             "kanji": "<ruby>象<rt>ぞう</rt></ruby>は <ruby>鼻<rt>はな</rt></ruby>が <ruby>長<rt>なが</rt></ruby>いです。",
@@ -487,8 +487,7 @@
         ],
         "mistakes": [
           "Jangan menganggap は dan が memiliki fungsi yang sama. は menandai topik besar, sedangkan が menandai bagian yang dijelaskan.",
-          "Jangan menukar N1 dan N2 tanpa memperhatikan bagian mana yang memiliki sifat atau keadaan.",
-          "Ingat bahwa pola ini merupakan ulasan dari bab sebelumnya, bukan pola inti baru Bab 21."
+          "Jangan menukar N1 dan N2 tanpa memperhatikan bagian mana yang memiliki sifat atau keadaan."
         ]
       }
     ],
@@ -2171,7 +2170,7 @@
         "pattern": "【Pengayaan／bentuk lebih sopan】Vて いただきます／くださいます — Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V",
         "formula": "Penerima + は + pemberi + に + Vて + いただきます。<br>Pemberi + が + Vて + くださいます。<br>いただく = menerima bantuan secara rendah hati; くださる = bentuk hormat dari くれる.",
         "meaning": "Menerima bantuan dengan rendah hati / orang yang dihormati berkenan melakukan V",
-        "explanation": "Bentuk ini menjaga sopan santun ketika menerima atau menyebut bantuan dari orang yang dihormati. Secara makna berhubungan dengan てもらいます dan てくれます, tetapi tingkat kesopanannya lebih tinggi. Dalam urutan Minna no Nihongo, bentuk hormat/rendah hati ini dipelajari lebih lanjut pada pelajaran lain; karena itu bagian ini diberi label pengayaan, bukan pola inti Bab 24.",
+        "explanation": "Bentuk ini menjaga sopan santun ketika menerima atau menyebut bantuan dari orang yang dihormati. Secara makna berhubungan dengan てもらいます dan てくれます, tetapi tingkat kesopanannya lebih tinggi.",
         "examples": [
           {
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>に <ruby>作文<rt>さくぶん</rt></ruby>を <ruby>直<rt>なお</rt></ruby>していただきました。",
@@ -2575,7 +2574,7 @@
         "pattern": "【Ungkapan pendukung】もし + たら（menekankan pengandaian） — Seandainya / kalau misalnya ...",
         "formula": "もし + [kata kerja bentuk た + ら]、+ klausa utama。<br>もし bersifat opsional; たら tetap menjadi penanda syarat.",
         "meaning": "Seandainya / kalau misalnya ...",
-        "explanation": "もし diletakkan di awal kondisi untuk menekankan bahwa pembicara sedang membayangkan suatu keadaan yang belum tentu terjadi. もし tidak mengubah aturan konjugasi: kata kerja, kata sifat, atau kata benda tetap harus dibentuk menjadi たら sesuai golongannya. Ini merupakan penekanan tambahan pada pola たら, bukan pola inti baru yang terpisah.",
+        "explanation": "もし diletakkan di awal kondisi untuk menekankan bahwa pembicara sedang membayangkan suatu keadaan yang belum tentu terjadi. もし tidak mengubah aturan konjugasi: kata kerja, kata sifat, atau kata benda tetap harus dibentuk menjadi たら sesuai golongannya. Ini merupakan penekanan tambahan pada pola たら.",
         "examples": [
           {
             "kanji": "もし <ruby>時間<rt>じかん</rt></ruby>が あったら、<ruby>旅行<rt>りょこう</rt></ruby>したいです。",
@@ -4151,10 +4150,10 @@
         ]
       },
       {
-        "pattern": "【Pengayaan／bukan pola inti Bab 28】普通形 + のに、～ — Padahal / meskipun ..., ternyata ...",
+        "pattern": "【Pengayaan】普通形 + のに、～ — Padahal / meskipun ..., ternyata ...",
         "formula": "Kata kerja／[KS-i] bentuk biasa + のに。<br>[KS-na] + な + のに。<br>Kata benda + な + のに。<br>Klausa kedua menyatakan hasil yang bertentangan dengan harapan.",
         "meaning": "Padahal / meskipun ..., ternyata ...",
-        "explanation": "Pola のに dipertahankan sebagai pengayaan dari file sumber, tetapi bukan bagian dari urutan inti Bab 28 Minna no Nihongo. Pola ini menunjukkan bahwa hasil bertentangan dengan dugaan atau harapan pembicara dan sering mengandung rasa heran, kecewa, atau penyesalan.<br><br>Sambungan untuk [KS-na] dan kata benda menggunakan な: 静かなのに／休みなのに. Ini berbeda dari し yang menyusun alasan atau ciri, bukan pertentangan hasil.",
+        "explanation": "Pola ini menunjukkan bahwa hasil bertentangan dengan dugaan atau harapan pembicara dan sering mengandung rasa heran, kecewa, atau penyesalan.<br><br>Sambungan untuk [KS-na] dan kata benda menggunakan な: 静かなのに／休みなのに. Ini berbeda dari し yang menyusun alasan atau ciri, bukan pertentangan hasil.",
         "examples": [
           {
             "kanji": "たくさん <ruby>勉強<rt>べんきょう</rt></ruby>したのに、<ruby>試験<rt>しけん</rt></ruby>に <ruby>落<rt>お</rt></ruby>ちました。",
@@ -4198,7 +4197,7 @@
             "heading": "Menyatakan hasil yang berlawanan dengan harapan",
             "paragraphs": [
               "のに digunakan ketika kenyataan pada bagian kedua bertentangan dengan dugaan, harapan, atau keadaan yang diperkirakan dari bagian pertama. Terjemahannya sering “padahal” atau “meskipun ..., ternyata ...”.",
-              "Pola ini dapat membawa nuansa heran, kecewa, atau tidak puas, bergantung pada konteks. Bagian ini adalah pengayaan, bukan pola inti Bab 28."
+              "Pola ini dapat membawa nuansa heran, kecewa, atau tidak puas, bergantung pada konteks."
             ]
           },
           {
@@ -4220,8 +4219,7 @@
         ],
         "mistakes": [
           "Jangan menggunakan のに untuk menambahkan alasan seperti し; のに menyatakan pertentangan antara harapan dan kenyataan.",
-          "Jangan lupa な sebelum のに untuk [KS-na] dan kata benda: 静かなのに／日曜日なのに.",
-          "Ingat bahwa のに pada bagian ini adalah pengayaan, bukan pola inti Bab 28."
+          "Jangan lupa な sebelum のに untuk [KS-na] dan kata benda: 静かなのに／日曜日なのに."
         ]
       }
     ],
@@ -5049,7 +5047,7 @@
         "pattern": "【Ungkapan pendukung】まだ + kalimat positif／negatif — Masih ... / belum ...",
         "formula": "まだ + predikat positif = masih ...。<br>まだ + predikat negatif = belum ...。<br>Contoh: まだ時間があります (masih ada waktu); まだ終わっていません (belum selesai).",
         "meaning": "Masih ... / belum ...",
-        "explanation": "Ungkapan ini dipertahankan dari JSON sumber sebagai catatan kosakata/penggunaan umum, bukan pola inti Bab 30. Makna まだ bergantung pada polaritas kalimat: dengan predikat positif berarti “masih”, sedangkan dengan predikat negatif berarti “belum”. Pola まだ Vていません menjadi materi tata bahasa tersendiri pada pelajaran berikutnya; di sini cukup pahami fungsi dasar まだ.",
+        "explanation": "Makna まだ bergantung pada polaritas kalimat: dengan predikat positif berarti “masih”, sedangkan dengan predikat negatif berarti “belum”. Pola まだ Vていません menjadi materi tata bahasa tersendiri pada pelajaran berikutnya; di sini cukup pahami fungsi dasar まだ.",
         "examples": [
           {
             "kanji": "まだ <ruby>時間<rt>じかん</rt></ruby>が あります。",
@@ -5099,7 +5097,7 @@
           {
             "heading": "Catatan bahwa ini ungkapan pendukung",
             "paragraphs": [
-              "Dalam data Bab 30, まだ dicantumkan sebagai ungkapan pendukung, bukan pola inti baru. Bentuk seperti まだ来ていません akan dipelajari lebih lanjut pada materi berikutnya.",
+              "Bentuk seperti まだ来ていません akan dipelajari lebih lanjut pada materi berikutnya.",
               "Untuk saat ini, cukup kenali perbedaan “masih” dan “belum” berdasarkan bentuk positif atau negatif."
             ]
           }

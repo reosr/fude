@@ -3,7 +3,7 @@
     "bab": 31,
     "level": "N4",
     "title": "Niat, Rencana, dan Ajakan",
-    "tips": "<b>Urutan materi inti pelajaran:</b><br>1) Bentuk volisional (～よう／～おう) untuk ajakan atau keputusan spontan; 2) bentuk volisional + と思っています untuk niat yang sudah dipikirkan; 3) まだ + Vていません untuk sesuatu yang belum dilakukan; 4) V kamus／Vない + つもりです untuk niat pribadi; 5) V kamus／Nの + 予定です untuk jadwal atau rencana yang telah ditetapkan.<br>Ungkapan V意向形 + か dari JSON awal dipertahankan sebagai ungkapan pendukung untuk mengajukan usul atau tawaran secara akrab.<br><br><b>Jangan tertukar:</b> つもりです lebih menonjolkan niat orang, sedangkan 予定です dapat merujuk jadwal yang sudah ditentukan oleh orang lain, organisasi, atau agenda.",
+    "tips": "<b>Urutan materi inti pelajaran:</b><br>1) Bentuk volisional (～よう／～おう) untuk ajakan atau keputusan spontan; 2) bentuk volisional + と思っています untuk niat yang sudah dipikirkan; 3) まだ + Vていません untuk sesuatu yang belum dilakukan; 4) V kamus／Vない + つもりです untuk niat pribadi; 5) V kamus／Nの + 予定です untuk jadwal atau rencana yang telah ditetapkan.<br>Ungkapan V意向形 + か dipakai untuk mengajukan usul atau tawaran secara akrab.<br><br><b>Jangan tertukar:</b> つもりです lebih menonjolkan niat orang, sedangkan 予定です dapat merujuk jadwal yang sudah ditentukan oleh orang lain, organisasi, atau agenda.",
     "grammar": [
       {
         "pattern": "【文型1】V意向形（いこうけい／bentuk volisional） — Ayo ...! / Mari ...! / Saya akan ... (keputusan spontan)",
@@ -344,10 +344,10 @@
         ]
       },
       {
-        "pattern": "【Ungkapan pendukung dari data awal】V意向形 + か — Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?",
+        "pattern": "【Ungkapan pendukung】V意向形 + か — Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?",
         "formula": "Kata kerja bentuk volisional + か。<br><br>Contoh perubahan: 帰ります → 帰ろう → 帰ろうか; 休みます → 休もう → 休もうか; 手伝います → 手伝おう → 手伝おうか。<br>Pola ini merupakan bentuk percakapan akrab untuk mengajukan usul atau menawarkan tindakan.",
         "meaning": "Bagaimana kalau ...? / Mau ...? / Perlukah saya ...?",
-        "explanation": "<b>Status:</b> ungkapan ini dipertahankan dari materi JSON awal sebagai pendukung penggunaan bentuk volisional. Daftar pola inti pelajaran menampilkan bentuk volisional untuk ajakan, sedangkan tambahan か memberi nuansa pertanyaan/usul yang lebih lembut atau membuka pilihan lawan bicara.<br><br><b>Cara pakai:</b> ubah kata kerja ke bentuk volisional, lalu tambahkan か. Dalam percakapan akrab, subjek sering dihilangkan. Konteks menentukan apakah maknanya “bagaimana kalau kita ...?” atau tawaran “perlukah saya ...?”.<br><br><b>Bandingkan:</b> 帰ろう menyampaikan ajakan/keputusan “ayo pulang”; 帰ろうか mengajak sambil meminta persetujuan atau menawarkan “bagaimana kalau kita pulang?”. Bentuk sopannya dapat memakai ～ましょうか.",
+        "explanation": "Tambahan か pada bentuk volisional memberi nuansa pertanyaan/usul yang lebih lembut atau membuka pilihan lawan bicara.<br><br><b>Cara pakai:</b> ubah kata kerja ke bentuk volisional, lalu tambahkan か. Dalam percakapan akrab, subjek sering dihilangkan. Konteks menentukan apakah maknanya “bagaimana kalau kita ...?” atau tawaran “perlukah saya ...?”.<br><br><b>Bandingkan:</b> 帰ろう menyampaikan ajakan/keputusan “ayo pulang”; 帰ろうか mengajak sambil meminta persetujuan atau menawarkan “bagaimana kalau kita pulang?”. Bentuk sopannya dapat memakai ～ましょうか.",
         "examples": [
           {
             "kanji": "そろそろ <ruby>帰<rt>かえ</rt></ruby>ろうか。",
@@ -507,7 +507,7 @@
     "bab": 32,
     "level": "N4",
     "title": "Saran dan Perkiraan",
-    "tips": "<b>Urutan pola inti:</b> Vた／Vない + ほうがいいです (saran), 普通形 + でしょう (perkiraan), dan 普通形 + かもしれません (kemungkinan).<br><br><b>Perbandingan:</b> でしょう biasanya menyampaikan perkiraan dengan keyakinan relatif lebih tinggi; かもしれません menyatakan kemungkinan tanpa memastikan. Angka persentase bukan aturan tata bahasa yang mutlak.<br>Pola 数量／期間 + で dari data awal tetap disimpan sebagai materi pendukung, bukan bagian dari tiga pola utama pada daftar isi resmi.",
+    "tips": "<b>Urutan pola inti:</b> Vた／Vない + ほうがいいです (saran), 普通形 + でしょう (perkiraan), dan 普通形 + かもしれません (kemungkinan).<br><br><b>Perbandingan:</b> でしょう biasanya menyampaikan perkiraan dengan keyakinan relatif lebih tinggi; かもしれません menyatakan kemungkinan tanpa memastikan. Angka persentase bukan aturan tata bahasa yang mutlak.<br>Pola 数量／期間 + で dipakai untuk menyatakan total, durasi, atau jumlah anggota.",
     "grammar": [
       {
         "pattern": "【文型1】Vた／Vない + ほうがいいです — Sebaiknya V / sebaiknya jangan V",
@@ -760,10 +760,10 @@
         ]
       },
       {
-        "pattern": "【Materi pendukung dari data awal】数量／期間 + で — Dengan total ... / dalam waktu ... / bersama ... orang",
+        "pattern": "【Ungkapan pendukung】数量／期間 + で — Dengan total ... / dalam waktu ... / bersama ... orang",
         "formula": "Jumlah orang/benda/uang/waktu yang menjadi batas atau total + で + hasil/kegiatan。<br>Contoh: 3時間で終わります (selesai dalam 3 jam); 5人で行きます (pergi berlima); 1万円で買いました (membeli dengan total 10.000 yen).",
         "meaning": "Dengan total ... / dalam waktu ... / bersama ... orang",
-        "explanation": "<b>Status materi:</b> pola ini dipertahankan karena ada pada JSON sumber, tetapi diperlakukan sebagai materi pendukung, bukan salah satu dari tiga pola utama yang ditampilkan pada daftar isi penerbit untuk Bab 32.<br><br>Partikel で di sini menandai batas/total atau kelompok yang melakukan kegiatan bersama. Makna tepatnya bergantung pada jenis kuantitas: durasi yang dibutuhkan, jumlah anggota, atau total harga. Jangan menyamakan 3時間で (“dalam waktu tiga jam hingga selesai”) dengan 3時間 (“selama tiga jam”).",
+        "explanation": "Partikel で di sini menandai batas/total atau kelompok yang melakukan kegiatan bersama. Makna tepatnya bergantung pada jenis kuantitas: durasi yang dibutuhkan, jumlah anggota, atau total harga. Jangan menyamakan 3時間で (“dalam waktu tiga jam hingga selesai”) dengan 3時間 (“selama tiga jam”).",
         "examples": [
           {
             "kanji": "この <ruby>仕事<rt>しごと</rt></ruby>は <ruby>三時間<rt>さんじかん</rt></ruby>で <ruby>終<rt>お</rt></ruby>わります。",
@@ -815,7 +815,7 @@
             "heading": "Jangan tertukar dengan waktu mulai",
             "paragraphs": [
               "で pada pola ini menunjukkan total atau sarana, bukan waktu mulai. Untuk waktu ketika suatu kegiatan dimulai, gunakan bentuk waktu yang sesuai tanpa menganggap setiap angka + で memiliki fungsi sama.",
-              "Bagian ini merupakan materi pendukung dari data awal; pahami fungsi partikelnya dalam contoh sebelum menghafal satu terjemahan."
+              "Pahami fungsi partikelnya dalam contoh sebelum menghafal satu terjemahan."
             ]
           }
         ],
@@ -1387,7 +1387,7 @@
     "bab": 34,
     "level": "N4",
     "title": "Cara, Urutan, dan Kondisi Tanpa Melakukan",
-    "tips": "<b>Urutan pola inti:</b> とおりに (mengikuti contoh/cara), あとで (setelah), Vて (cara/keadaan), dan Vないで (tanpa melakukan tindakan).<br><br>Pada とおりに dan あとで, materi inti memakai Vた形 atau Nの. Variasi V辞書形／Vてある + とおりに dari JSON awal tetap dibahas sebagai pengayaan. Bentuk Vないで tidak sama dengan Vなくて: Vないで berarti melakukan B tanpa melakukan A, sedangkan Vなくて sering menyatakan sebab/alasan (dibahas di Bab 39).",
+    "tips": "<b>Urutan pola inti:</b> とおりに (mengikuti contoh/cara), あとで (setelah), Vて (cara/keadaan), dan Vないで (tanpa melakukan tindakan).<br><br>Pada とおりに dan あとで, materi inti memakai Vた形 atau Nの. Variasi V辞書形／Vてある + とおりに juga dibahas sebagai pengayaan. Bentuk Vないで tidak sama dengan Vなくて: Vないで berarti melakukan B tanpa melakukan A, sedangkan Vなくて sering menyatakan sebab/alasan (dibahas di Bab 39).",
     "grammar": [
       {
         "pattern": "【文型1】Vた形／Nの + とおりに — Sesuai dengan ... / persis seperti ...",
@@ -1654,10 +1654,10 @@
         ]
       },
       {
-        "pattern": "【Pengayaan dari data awal】V辞書形／Vてある + とおりに — Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis",
+        "pattern": "【Pengayaan】V辞書形／Vてある + とおりに — Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis",
         "formula": "Kata kerja bentuk kamus + とおりに。<br>Kata kerja bentuk てある + とおりに。<br><br>Contoh: 先生が言うとおりに; 説明書に書いてあるとおりに。",
         "meaning": "Sesuai dengan apa yang dikatakan / sebagaimana yang tertulis",
-        "explanation": "<b>Status:</b> JSON awal juga memuat V辞書形 dan Vてある sebelum とおりに. Keduanya dipertahankan sebagai variasi pengayaan; pola inti pelajaran pada daftar silabus dirumuskan terutama dengan Vた形／Nの + とおりに.<br><br><b>V辞書形:</b> dipakai ketika mengacu pada apa yang seseorang katakan/lakukan secara umum atau yang akan dilakukan. Contoh: 先生が言うとおりに (sesuai apa yang guru katakan).<br><b>Vてある:</b> menekankan bahwa informasi/instruksi sudah dituliskan atau disiapkan dan hasilnya masih tersedia. Contoh: 説明書に書いてあるとおりに (sesuai yang tertulis di buku petunjuk).<br><br>Jangan menganggap tiga bentuk ini dapat saling menggantikan begitu saja: pilih bentuk sesuai waktu dan keadaan yang menjadi acuan.",
+        "explanation": "<b>V辞書形:</b> dipakai ketika mengacu pada apa yang seseorang katakan/lakukan secara umum atau yang akan dilakukan. Contoh: 先生が言うとおりに (sesuai apa yang guru katakan).<br><b>Vてある:</b> menekankan bahwa informasi/instruksi sudah dituliskan atau disiapkan dan hasilnya masih tersedia. Contoh: 説明書に書いてあるとおりに (sesuai yang tertulis di buku petunjuk).<br><br>Jangan menganggap tiga bentuk ini dapat saling menggantikan begitu saja: pilih bentuk sesuai waktu dan keadaan yang menjadi acuan.",
         "examples": [
           {
             "kanji": "<ruby>先生<rt>せんせい</rt></ruby>が <ruby>言<rt>い</rt></ruby>う とおりに、<ruby>答<rt>こた</rt></ruby>えてください。",
@@ -1707,7 +1707,7 @@
           {
             "heading": "Status sebagai pengayaan",
             "paragraphs": [
-              "Pola ini ditampilkan sebagai pengayaan dari data awal agar tidak tercampur dengan urutan utama pelajaran.",
+              "Pola ini melengkapi pola Vた形／Nの + とおりに.",
               "Perhatikan bentuk kata kerja yang menjadi acuan: jangan mengganti てある menjadi bentuk kamus jika maknanya adalah “yang sudah tertulis”."
             ]
           }
@@ -1810,7 +1810,7 @@
     "bab": 35,
     "level": "N4",
     "title": "Kondisional Ba dan Nara",
-    "tips": "<b>Materi inti:</b> bentuk syarat ば untuk kata kerja, perubahan syarat pada kata sifat, bentuk negatif ～なければ, pertanyaan ～ばいいですか, dan respons/topik ～なら.<br><br><b>Perbedaan:</b> ば menyatakan kondisi yang diperlukan; なら sering menanggapi topik yang baru disebut lawan bicara dan memberi informasi/saran. Pola ～ば～ほど dari data awal dipertahankan sebagai pengayaan, bukan pola inti Bab 35.",
+    "tips": "<b>Materi inti:</b> bentuk syarat ば untuk kata kerja, perubahan syarat pada kata sifat, bentuk negatif ～なければ, pertanyaan ～ばいいですか, dan respons/topik ～なら.<br><br><b>Perbedaan:</b> ば menyatakan kondisi yang diperlukan; なら sering menanggapi topik yang baru disebut lawan bicara dan memberi informasi/saran. Pola ～ば～ほど juga dibahas sebagai pengayaan.",
     "grammar": [
       {
         "pattern": "【文型1】V条件形（Vば）、～ — Jika V, maka ...",
@@ -2088,7 +2088,7 @@
         "pattern": "【Pengayaan】～ば～ほど（semakin ..., semakin ...） — Semakin ..., semakin ...",
         "formula": "Kata kerja: Vば + V bentuk kamus + ほど。<br>[KS-i]: Aければ + Aい + ほど。<br>[KS-na]: Aなら + Aな + ほど (variasi bentuk; gunakan sesuai konteks).<br><br>Contoh inti: 練習すればするほど、上手になります。",
         "meaning": "Semakin ..., semakin ...",
-        "explanation": "<b>Status materi:</b> pola ini ada pada JSON awal, tetapi bukan salah satu pola inti yang tercantum dalam daftar pembelajaran resmi Bab 35 yang dipakai sebagai acuan audit. Karena itu pola tetap disertakan sebagai pengayaan, bukan urutan utama Minna no Nihongo.<br><br>Pola ini menunjukkan dua hal berubah searah: semakin tinggi/sering A, semakin besar/kuat B. Bentuk pertama memakai syarat ば, lalu kata yang sama diulang sebelum ほど.",
+        "explanation": "Pola ini menunjukkan dua hal berubah searah: semakin tinggi/sering A, semakin besar/kuat B. Bentuk pertama memakai syarat ば, lalu kata yang sama diulang sebelum ほど.",
         "examples": [
           {
             "kanji": "<ruby>練習<rt>れんしゅう</rt></ruby>すれば するほど、<ruby>上手<rt>じょうず</rt></ruby>に なります。",
@@ -2735,7 +2735,7 @@
         "pattern": "【Pengayaan】Pasif tidak langsung dari kata kerja intransitif — Terkena dampak karena ... (pasif tidak langsung)",
         "formula": "Pihak yang terdampak + は + pelaku/peristiwa + に + kata kerja intransitif bentuk pasif。<br><br>Contoh: 私は雨に降られました。／赤ちゃんに泣かれました。",
         "meaning": "Terkena dampak karena ... (pasif tidak langsung)",
-        "explanation": "<b>Status materi:</b> ini merupakan perluasan yang membantu memahami pasif bahasa Jepang; tidak dipisahkan sebagai pola pokok tersendiri dalam daftar 文型 inti pelajaran yang digunakan untuk audit.<br><br>Kata kerja intransitif tidak memiliki objek langsung, tetapi peristiwanya dapat memengaruhi seseorang. Orang yang terdampak menjadi topik dengan は; peristiwa/pelaku ditandai に. Maknanya sering menunjukkan gangguan atau situasi yang tidak diharapkan.",
+        "explanation": "Kata kerja intransitif tidak memiliki objek langsung, tetapi peristiwanya dapat memengaruhi seseorang. Orang yang terdampak menjadi topik dengan は; peristiwa/pelaku ditandai に. Maknanya sering menunjukkan gangguan atau situasi yang tidak diharapkan.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>雨<rt>あめ</rt></ruby>に <ruby>降<rt>ふ</rt></ruby>られました。",
@@ -3442,7 +3442,7 @@
     "bab": 39,
     "level": "N4",
     "title": "Alasan dan Pertentangan",
-    "tips": "<b>Urutan materi inti:</b> bentuk て／なくて untuk sebab yang berkaitan dengan tindakan atau keadaan; [KS-i] くて／[KS-na] で／Nで untuk sebab; kemudian ので untuk menjelaskan alasan dengan halus.<br><br><b>Catatan audit:</b> pola のに dan ために yang ada pada JSON awal dipertahankan sebagai pengayaan dan bukan dipindahkan diam-diam menjadi grammar inti Bab 39.",
+    "tips": "<b>Urutan materi inti:</b> bentuk て／なくて untuk sebab yang berkaitan dengan tindakan atau keadaan; [KS-i] くて／[KS-na] で／Nで untuk sebab; kemudian ので untuk menjelaskan alasan dengan halus.",
     "grammar": [
       {
         "pattern": "【文型1】Vて／Vなくて、～（sebab atau alasan） — Karena V / setelah mengalami V, ...",
@@ -3671,7 +3671,7 @@
         "pattern": "【Pengayaan】普通形 + のに（pertentangan／hasil berlawanan harapan） — Padahal ... / walaupun ..., ternyata ...",
         "formula": "Kata kerja/[KS-i] bentuk biasa + のに。<br>[KS-na] + なのに。<br>Kata benda + なのに。<br><br>Contoh: 約束したのに来ませんでした／日曜日なのに働いています。",
         "meaning": "Padahal ... / walaupun ..., ternyata ...",
-        "explanation": "<b>Status materi:</b> pola ini ada pada JSON awal, tetapi bukan pola inti Bab 39 dalam daftar 文型 penerbit yang dijadikan acuan audit. Pertahankan sebagai pengayaan agar tidak disalahartikan sebagai urutan utama Bab 39.<br><br><b>Fungsi:</b> menunjukkan bahwa kenyataan pada klausa kedua berlawanan dengan harapan yang timbul dari klausa pertama. Sering mengandung rasa heran, kecewa, atau penyesalan.<br><br>Untuk [KS-na]ektiva dan kata benda, gunakan なのに; untuk kata kerja dan [KS-i], langsung tambahkan のに pada bentuk biasa.",
+        "explanation": "<b>Fungsi:</b> menunjukkan bahwa kenyataan pada klausa kedua berlawanan dengan harapan yang timbul dari klausa pertama. Sering mengandung rasa heran, kecewa, atau penyesalan.<br><br>Untuk [KS-na]ektiva dan kata benda, gunakan なのに; untuk kata kerja dan [KS-i], langsung tambahkan のに pada bentuk biasa.",
         "examples": [
           {
             "kanji": "<ruby>約束<rt>やくそく</rt></ruby>したのに、<ruby>彼<rt>かれ</rt></ruby>は <ruby>来<rt>こ</rt></ruby>ませんでした。",
@@ -3723,7 +3723,7 @@
             "heading": "Menyatakan kenyataan yang berlawanan dengan harapan",
             "paragraphs": [
               "のに menghubungkan dua bagian kalimat ketika hasil pada bagian kedua bertentangan dengan dugaan atau harapan dari bagian pertama. Maknanya “padahal” atau “meskipun ..., ternyata ...”.",
-              "Pola ini dapat menyampaikan rasa heran atau kecewa. Pada data ini, pola diberi label pengayaan karena bukan urutan inti Bab 39."
+              "Pola ini dapat menyampaikan rasa heran atau kecewa."
             ]
           },
           {
@@ -3745,15 +3745,14 @@
         ],
         "mistakes": [
           "[KS-na] dan kata benda memakai なのに, bukan だのに.",
-          "のに menunjukkan pertentangan, bukan alasan seperti ので.",
-          "Pola ini pengayaan pada Bab 39, bukan pola inti."
+          "のに menunjukkan pertentangan, bukan alasan seperti ので."
         ]
       },
       {
         "pattern": "【Pengayaan】Nのために／V辞書形 + ために（tujuan） — Demi N / untuk melakukan V",
         "formula": "Kata benda + のために。<br>Kata kerja bentuk kamus + ために。<br><br>Contoh: 家族のために働きます／日本へ留学するために貯金しています。",
         "meaning": "Demi N / untuk melakukan V",
-        "explanation": "<b>Status materi:</b> pola ini juga tercantum pada JSON awal, tetapi bukan pola inti Bab 39; materi ために dibahas pada pelajaran lain di buku. Di sini tetap ditampilkan sebagai pengayaan dengan label yang jelas.<br><br><b>Fungsi:</b> menyatakan tujuan atau kepentingan yang ingin dicapai. Nのために berarti demi/kepentingan suatu hal/orang; V辞書形 + ために menyatakan tindakan yang menjadi tujuan.<br><br>Jangan tertukar dengan ので yang menyatakan alasan/penyebab. ために menjawab “untuk tujuan apa?”, sedangkan ので menjawab “mengapa?”.",
+        "explanation": "<b>Fungsi:</b> menyatakan tujuan atau kepentingan yang ingin dicapai. Nのために berarti demi/kepentingan suatu hal/orang; V辞書形 + ために menyatakan tindakan yang menjadi tujuan.<br><br>Jangan tertukar dengan ので yang menyatakan alasan/penyebab. ために menjawab “untuk tujuan apa?”, sedangkan ので menjawab “mengapa?”.",
         "examples": [
           {
             "kanji": "<ruby>家族<rt>かぞく</rt></ruby>のために、<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby> <ruby>働<rt>はたら</rt></ruby>きます。",

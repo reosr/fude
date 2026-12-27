@@ -529,7 +529,7 @@
         "pattern": "Vる／Vない／V potensial + ように（pembanding tujuan） — Agar bisa ... / supaya tidak ...",
         "formula": "<b>Tujuan berupa kemampuan/hasil:</b> V bentuk potensial atau kata kerja yang menyatakan keadaan + ように + tindakan。<br><b>Tujuan untuk mencegah sesuatu:</b> Vない + ように + tindakan。<br>Contoh: 日本語が話せるように練習します／忘れないようにメモします。",
         "meaning": "Agar bisa ... / supaya tidak ...",
-        "explanation": "<b>Status materi:</b> Materi pembanding yang dicantumkan dalam lembar latihan resmi untuk Bab 42 ketika membedakan ために dan ように. Tetap dipisahkan dari pola inti ために agar fungsi keduanya tidak tercampur.<br><br><b>Fungsi:</b> ように menyatakan hasil/keadaan yang ingin dicapai atau dicegah. Sering digunakan dengan kata kerja potensial (話せる, 読める), kata kerja non-volisional (分かる, 聞こえる), atau bentuk negatif untuk mencegah sesuatu (忘れない, 遅れない).<br><br><b>Perbedaan ringkas:</b><br>• Vるために: tujuan tindakan yang disengaja, misalnya 日本へ行くためにお金を貯めます (menabung untuk pergi ke Jepang).<br>• V可能／Vないように: agar suatu kemampuan/keadaan terwujud atau sesuatu tidak terjadi, misalnya 日本語が話せるように練習します (berlatih agar bisa berbicara bahasa Jepang)／忘れないようにメモします (mencatat agar tidak lupa).<br><br><b>Jangan menganggap aturan ini mutlak tanpa melihat kata kerja:</b> pemilihan ために atau ように bergantung pada apakah bagian tujuan berupa tindakan sadar atau hasil/keadaan yang diinginkan.",
+        "explanation": "<b>Fungsi:</b> ように menyatakan hasil/keadaan yang ingin dicapai atau dicegah. Sering digunakan dengan kata kerja potensial (話せる, 読める), kata kerja non-volisional (分かる, 聞こえる), atau bentuk negatif untuk mencegah sesuatu (忘れない, 遅れない).<br><br><b>Perbedaan ringkas:</b><br>• Vるために: tujuan tindakan yang disengaja, misalnya 日本へ行くためにお金を貯めます (menabung untuk pergi ke Jepang).<br>• V可能／Vないように: agar suatu kemampuan/keadaan terwujud atau sesuatu tidak terjadi, misalnya 日本語が話せるように練習します (berlatih agar bisa berbicara bahasa Jepang)／忘れないようにメモします (mencatat agar tidak lupa).<br><br><b>Jangan menganggap aturan ini mutlak tanpa melihat kata kerja:</b> pemilihan ために atau ように bergantung pada apakah bagian tujuan berupa tindakan sadar atau hasil/keadaan yang diinginkan.",
         "examples": [
           {
             "kanji": "<ruby>日本語<rt>にほんご</rt></ruby>が <ruby>上手<rt>じょうず</rt></ruby>に <ruby>話<rt>はな</rt></ruby>せるように、<ruby>毎日<rt>まいにち</rt></ruby> <ruby>練習<rt>れんしゅう</rt></ruby>しています。",
@@ -1593,7 +1593,7 @@
         "pattern": "N みたいにしてください（ungkapan percakapan/pengayaan） — Tolong buat seperti N",
         "formula": "Contoh/acuan + みたいに + してください。<br>Makna: “Tolong buat seperti …”. Untuk ungkapan lebih formal, gunakan Nのようにしてください。",
         "meaning": "Tolong buat seperti N",
-        "explanation": "<b>Status materi:</b> Ungkapan ini muncul sebagai ekspresi percakapan pada pelajaran Bab 44, bukan pola inti utama di daftar 文型. Tetap dipertahankan sebagai ungkapan pendukung karena sangat berguna di salon, toko, dan saat meminta hasil yang meniru contoh.<br><br><b>Fungsi:</b> みたいに menjadikan benda/situasi sebagai contoh atau model yang ingin ditiru. してください adalah permintaan sopan kepada orang yang melakukan tindakan.<br><br><b>Perbedaan:</b> Nみたいです berarti “seperti N/kelihatannya N”; Nみたいに + V/してください berarti “dengan cara seperti N”. Bentuk のように lebih formal.",
+        "explanation": "<b>Fungsi:</b> みたいに menjadikan benda/situasi sebagai contoh atau model yang ingin ditiru. してください adalah permintaan sopan kepada orang yang melakukan tindakan.<br><br><b>Perbedaan:</b> Nみたいです berarti “seperti N/kelihatannya N”; Nみたいに + V/してください berarti “dengan cara seperti N”. Bentuk のように lebih formal.",
         "examples": [
           {
             "kanji": "この <ruby>写真<rt>しゃしん</rt></ruby>みたいに <ruby>切<rt>き</rt></ruby>って ください。",
@@ -1737,7 +1737,7 @@
     "bab": 45,
     "level": "N4",
     "title": "Keadaan Tertentu dan Pertentangan",
-    "tips": "<b>場合は</b> menyoroti “dalam kasus/keadaan tertentu” dan banyak dipakai pada aturan atau prosedur. <b>のに</b> menghubungkan keadaan dengan hasil yang bertentangan dengan harapan. Jangan tertukar dengan のに untuk kegunaan pada Bab 42. <b>Vてしまいます</b> sudah dipelajari di Bab 29, bukan pola inti baru Bab 45.",
+    "tips": "<b>場合は</b> menyoroti “dalam kasus/keadaan tertentu” dan banyak dipakai pada aturan atau prosedur. <b>のに</b> menghubungkan keadaan dengan hasil yang bertentangan dengan harapan. Jangan tertukar dengan のに untuk kegunaan pada Bab 42. <b>Vてしまいます</b> sudah dipelajari di Bab 29.",
     "grammar": [
       {
         "pattern": "V普通形／[KS-i]／[KS-na]／N + 場合は — Jika/dalam keadaan ...",
@@ -1913,7 +1913,7 @@
         "pattern": "どうしたらいいですか（ungkapan meminta saran/pengayaan） — Apa yang sebaiknya saya lakukan? / Bagaimana sebaiknya ...?",
         "formula": "Masalah/kondisi + は + どうしたらいいですか。<br>どう = bagaimana; したら = bentuk た + ら dari する; いいですか = apakah baik/sebaiknya. Pola ini juga dapat memakai kata kerja lain: 何をしたらいいですか／どこへ行ったらいいですか。",
         "meaning": "Apa yang sebaiknya saya lakukan? / Bagaimana sebaiknya ...?",
-        "explanation": "<b>Status materi:</b> Ungkapan percakapan pendukung yang muncul dalam konteks Bab 45, bukan pola utama pada daftar 文型 bab ini. Dasarnya adalah pola たら yang telah diperkenalkan di Bab 25.<br><br><b>Fungsi:</b> Meminta saran ketika pembicara menghadapi masalah atau situasi yang belum diketahui cara menanganinya. Bentuk pertanyaan berubah sesuai bagian informasi yang ingin diminta: どうしたら (bagaimana), 何をしたら (apa yang harus dilakukan), どこへ行ったら (ke mana harus pergi).<br><br><b>Jawaban umum:</b> Vたらいいです／Vないほうがいいです／Nに連絡したほうがいいです.",
+        "explanation": "Dasarnya adalah pola たら yang telah diperkenalkan di Bab 25.<br><br><b>Fungsi:</b> Meminta saran ketika pembicara menghadapi masalah atau situasi yang belum diketahui cara menanganinya. Bentuk pertanyaan berubah sesuai bagian informasi yang ingin diminta: どうしたら (bagaimana), 何をしたら (apa yang harus dilakukan), どこへ行ったら (ke mana harus pergi).<br><br><b>Jawaban umum:</b> Vたらいいです／Vないほうがいいです／Nに連絡したほうがいいです.",
         "examples": [
           {
             "kanji": "パスポートを <ruby>無<rt>な</rt></ruby>くしたんですが、どうしたら いいですか。",
@@ -1982,7 +1982,7 @@
         "pattern": "Catatan ulang: Vてしまいます (bukan grammar inti Bab 45) — Pengingat materi dari Bab 29",
         "formula": "Rumus dan pembahasan utama Vてしまいます sudah diajarkan pada Bab 29. Pada Bab 45, pola ini hanya boleh muncul sebagai pengingat silang bila diperlukan; jangan diposisikan sebagai grammar baru.",
         "meaning": "Pengingat materi dari Bab 29",
-        "explanation": "<b>Penempatan:</b> Pola Vてしまいます dalam JSON awal berada di Bab 45, padahal urutan Minna no Nihongo mengajarkannya di Bab 29. Karena itu, materi ini tidak diulang sebagai grammar inti Bab 45. Pengguna dapat membuka kembali Bab 29 untuk melihat fungsi ketuntasan dan penyesalan.<br><br><b>Pengingat singkat:</b> Vてしまう dapat menekankan bahwa sesuatu telah selesai sepenuhnya atau bahwa kejadian tak diinginkan terjadi dan disesali. Percakapan informal sering memendekkan てしまう menjadi ちゃう dan でしまう menjadi じゃう.",
+        "explanation": "Pola Vてしまいます sudah dipelajari di Bab 29.<br><br><b>Pengingat singkat:</b> Vてしまう dapat menekankan bahwa sesuatu telah selesai sepenuhnya atau bahwa kejadian tak diinginkan terjadi dan disesali. Percakapan informal sering memendekkan てしまう menjadi ちゃう dan でしまう menjadi じゃう.",
         "examples": [
           {
             "kanji": "<ruby>宿題<rt>しゅくだい</rt></ruby>を <ruby>全部<rt>ぜんぶ</rt></ruby>してしまいました。",
@@ -2426,7 +2426,7 @@
         "pattern": "普通形 + わけです／わけではありません（pengayaan） — Pantaslah ... / bukan berarti ...",
         "formula": "<b>Kesimpulan:</b> V／[KS-i] bentuk biasa + わけです; [KS-na] + なわけです; kata benda + なわけです dalam ragam percakapan tertentu. <br><b>Penyangkalan sebagian:</b> bentuk biasa + わけではありません; untuk [KS-na]/kata benda gunakan なわけではありません／というわけではありません sesuai susunan.",
         "meaning": "Pantaslah ... / bukan berarti ...",
-        "explanation": "<b>Status materi:</b> Pengayaan untuk memperluas ungkapan kesimpulan dan penyangkalan. Pola わけです bukan salah satu pola utama Bab 46 yang tercantum pada daftar pelajaran resmi; materi inti tetap ところ, ばかり, dan はず.<br><br><b>わけです:</b> dipakai saat penjelasan baru membuat suatu keadaan menjadi masuk akal, kira-kira “pantas saja/berarti begitu”.<br><b>わけではありません:</b> menyangkal kesimpulan secara keseluruhan atau memperjelas bahwa suatu hal tidak otomatis berarti hal lain. Artinya sering “bukan berarti…”, bukan “sama sekali tidak…”.<br><br><b>Nuansa:</b> gunakan setelah memberikan konteks/alasan yang membantu lawan bicara memahami kesimpulan. Hindari menyamakan わけではありません dengan ではありません karena yang pertama menyangkal hubungan/kesimpulan, bukan hanya identitas.",
+        "explanation": "Pola ini memperluas ungkapan kesimpulan dan penyangkalan.<br><br><b>わけです:</b> dipakai saat penjelasan baru membuat suatu keadaan menjadi masuk akal, kira-kira “pantas saja/berarti begitu”.<br><b>わけではありません:</b> menyangkal kesimpulan secara keseluruhan atau memperjelas bahwa suatu hal tidak otomatis berarti hal lain. Artinya sering “bukan berarti…”, bukan “sama sekali tidak…”.<br><br><b>Nuansa:</b> gunakan setelah memberikan konteks/alasan yang membantu lawan bicara memahami kesimpulan. Hindari menyamakan わけではありません dengan ではありません karena yang pertama menyangkal hubungan/kesimpulan, bukan hanya identitas.",
         "examples": [
           {
             "kanji": "<ruby>毎日<rt>まいにち</rt></ruby> <ruby>練習<rt>れんしゅう</rt></ruby>しているんですね。<ruby>上手<rt>じょうず</rt></ruby>な わけです。",
@@ -2573,7 +2573,7 @@
     "bab": 47,
     "level": "N4",
     "title": "Kabar, Dugaan, dan Kesan Pancaindra",
-    "tips": "<b>そうです (kabar)</b> = informasi dari orang lain/sumber berita. <b>ようです</b> = kesimpulan berdasarkan tanda atau keadaan. <b>音／声／におい／味がします</b> menyatakan sensasi pancaindra. <b>らしい／みたい</b> dimasukkan sebagai pengayaan, bukan pola inti daftar pelajaran.",
+    "tips": "<b>そうです (kabar)</b> = informasi dari orang lain/sumber berita. <b>ようです</b> = kesimpulan berdasarkan tanda atau keadaan. <b>音／声／におい／味がします</b> menyatakan sensasi pancaindra. <b>らしい／みたい</b> juga dibahas sebagai pengayaan.",
     "grammar": [
       {
         "pattern": "普通形 + そうです（伝聞／kabar yang didengar） — Katanya ... / menurut informasi ...",
@@ -2821,7 +2821,7 @@
         "pattern": "N／普通形 + らしいです（pengayaan） — Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui)",
         "formula": "<b>Kata benda:</b> N + らしいです。<br><b>Kata kerja/[KS-i]:</b> bentuk biasa + らしいです。<br><b>[KS-na]:</b> [KS-na] + らしいです (bentuk sambungan dapat berbeda menurut konteks; contoh umum: 元気らしいです).",
         "meaning": "Katanya/sepertinya ... (berdasarkan informasi atau ciri yang didengar/diketahui)",
-        "explanation": "<b>Status:</b> Pengayaan, bukan pola utama dalam susunan pelajaran Bab 47 edisi Minna no Nihongo II yang dipakai di sini. Pola ini dipertahankan karena ada dalam JSON asli dan berguna untuk memperluas pemahaman dugaan/kabar.<br><br><b>Fungsi:</b> らしい dapat menunjukkan kabar atau dugaan yang diperoleh dari informasi tidak langsung, serta dapat menyatakan bahwa sesuatu memiliki ciri khas yang sesuai dengan suatu kategori (子どもらしい = kekanak-kanakan/layaknya anak).<br><br><b>Perbedaan ringkas:</b> そうです (kabar) secara jelas meneruskan informasi; ようです menyimpulkan dari tanda; らしい sering memberi kesan informasi tidak langsung atau dugaan yang punya dasar. Jangan menerjemahkan ketiganya selalu sama; perhatikan sumber informasi dan nuansa kalimat.",
+        "explanation": "Pola ini berguna untuk memperluas pemahaman dugaan dan kabar.<br><br><b>Fungsi:</b> らしい dapat menunjukkan kabar atau dugaan yang diperoleh dari informasi tidak langsung, serta dapat menyatakan bahwa sesuatu memiliki ciri khas yang sesuai dengan suatu kategori (子どもらしい = kekanak-kanakan/layaknya anak).<br><br><b>Perbedaan ringkas:</b> そうです (kabar) secara jelas meneruskan informasi; ようです menyimpulkan dari tanda; らしい sering memberi kesan informasi tidak langsung atau dugaan yang punya dasar. Jangan menerjemahkan ketiganya selalu sama; perhatikan sumber informasi dan nuansa kalimat.",
         "examples": [
           {
             "kanji": "<ruby>田中<rt>たなか</rt></ruby>さんは <ruby>来月<rt>らいげつ</rt></ruby> <ruby>結婚<rt>けっこん</rt></ruby>するらしいです。",
@@ -2901,7 +2901,7 @@
         "pattern": "N／普通形 + みたいです（pengayaan/percakapan） — Seperti ... / tampaknya ... (kasual)",
         "formula": "<b>Kata benda:</b> N + みたいです。<br><b>Kata kerja/[KS-i]:</b> bentuk biasa + みたいです。<br><b>[KS-na]:</b> [KS-na] + みたいです (atau みたいだ dalam bentuk biasa).<br>Untuk kemiripan sebagai keterangan: N + みたいに + V／Adj.",
         "meaning": "Seperti ... / tampaknya ... (kasual)",
-        "explanation": "<b>Status:</b> Pengayaan percakapan. Bentuk ini tidak termasuk daftar inti 文型 Bab 47 pada buku yang digunakan, tetapi sangat berguna untuk komunikasi informal dan perbandingan.<br><br><b>Dua kegunaan:</b><br>1. <b>Kemiripan:</b> Nみたいです = seperti N (misalnya 雲が羊みたいです).<br>2. <b>Dugaan:</b> klausa biasa + みたいです = sepertinya… berdasarkan keadaan (雨が降っているみたいです).<br><br><b>Perbandingan dengan ようです:</b> maknanya sering mirip, tetapi ようです lebih formal/netral untuk tulisan atau situasi sopan, sedangkan みたいです terasa percakapan. Sebagai adverbia, Nみたいに dapat menerangkan cara: 子どもみたいに笑う (tertawa seperti anak kecil).",
+        "explanation": "Ungkapan ini sangat berguna untuk komunikasi informal dan perbandingan.<br><br><b>Dua kegunaan:</b><br>1. <b>Kemiripan:</b> Nみたいです = seperti N (misalnya 雲が羊みたいです).<br>2. <b>Dugaan:</b> klausa biasa + みたいです = sepertinya… berdasarkan keadaan (雨が降っているみたいです).<br><br><b>Perbandingan dengan ようです:</b> maknanya sering mirip, tetapi ようです lebih formal/netral untuk tulisan atau situasi sopan, sedangkan みたいです terasa percakapan. Sebagai adverbia, Nみたいに dapat menerangkan cara: 子どもみたいに笑う (tertawa seperti anak kecil).",
         "examples": [
           {
             "kanji": "この <ruby>雲<rt>くも</rt></ruby>は <ruby>羊<rt>ひつじ</rt></ruby>みたいです。",
@@ -3207,7 +3207,7 @@
         "pattern": "使役受身形（しえきうけみけい／kausatif-pasif／pengayaan lanjutan） — Dipaksa/terpaksa melakukan V oleh pihak lain",
         "formula": "<b>Kelompok I:</b> bentuk a-row + せられる; banyak kata kerja juga memiliki bentuk singkat a-row + される. Contoh: 書く→書かせられる／書かされる、読む→読ませられる／読まされる。<br><b>Kelompok II:</b> る → させられる。食べる→食べさせられる。<br><b>Kelompok III:</b> する→させられる、来る→来させられる（こさせられる）。",
         "meaning": "Dipaksa/terpaksa melakukan V oleh pihak lain",
-        "explanation": "<b>Status:</b> Pengayaan lanjutan. Bentuk kausatif-pasif bukan pola inti yang tercantum pada pelajaran 48 Minna no Nihongo, tetapi dipertahankan dari JSON asli agar materi tidak hilang. Materi ini dibahas setelah pembelajar memahami bentuk kausatif dan pasif.<br><br><b>Fungsi:</b> Menunjukkan bahwa subjek terpaksa melakukan tindakan karena orang lain menyuruh atau memaksanya. Sering membawa nuansa tidak suka, keberatan, atau tidak punya pilihan.<br><br><b>Pembentukan:</b> gabungkan ide kausatif dan pasif. Kelompok I memiliki bentuk panjang ～せられる dan bentuk pendek ～される (kecuali beberapa verba yang bentuk pendeknya perlu diwaspadai). Kelompok II menggunakan ～させられる; kelompok III memiliki bentuk khusus させられる／来させられる.<br><br><b>Partikel:</b> orang yang memaksa/menyuruh umumnya ditandai に; pelaku yang terpaksa menjadi topik は. Objek kata kerja transitif tetap memakai を.<br><br><b>Catatan pemula:</b> jangan campur dengan bentuk kausatif biasa. 書かせる = menyuruh seseorang menulis; 書かされる = dipaksa menulis.",
+        "explanation": "Materi ini sebaiknya dipelajari setelah memahami bentuk kausatif dan pasif.<br><br><b>Fungsi:</b> Menunjukkan bahwa subjek terpaksa melakukan tindakan karena orang lain menyuruh atau memaksanya. Sering membawa nuansa tidak suka, keberatan, atau tidak punya pilihan.<br><br><b>Pembentukan:</b> gabungkan ide kausatif dan pasif. Kelompok I memiliki bentuk panjang ～せられる dan bentuk pendek ～される (kecuali beberapa verba yang bentuk pendeknya perlu diwaspadai). Kelompok II menggunakan ～させられる; kelompok III memiliki bentuk khusus させられる／来させられる.<br><br><b>Partikel:</b> orang yang memaksa/menyuruh umumnya ditandai に; pelaku yang terpaksa menjadi topik は. Objek kata kerja transitif tetap memakai を.<br><br><b>Catatan pemula:</b> jangan campur dengan bentuk kausatif biasa. 書かせる = menyuruh seseorang menulis; 書かされる = dipaksa menulis.",
         "examples": [
           {
             "kanji": "<ruby>私<rt>わたし</rt></ruby>は <ruby>子<rt>こ</rt></ruby>どもの とき、<ruby>毎日<rt>まいにち</rt></ruby> <ruby>野菜<rt>やさい</rt></ruby>を <ruby>食<rt>た</rt></ruby>べさせられました。",
@@ -4020,7 +4020,7 @@
         "pattern": "お／ご + Vます-stem + いたします（variasi rendah hati yang lebih formal） — Dengan rendah hati saya/kami akan melakukan V (sangat formal)",
         "formula": "Kata kerja bentuk ます → hilangkan ます untuk memperoleh pangkal ます → tambahkan お di depan pangkal + いたします。<br>Kata benda verbal + いたす dapat membentuk ご + N + いたします bila ungkapannya lazim. Contoh: お送りします／ご説明いたします。",
         "meaning": "Dengan rendah hati saya/kami akan melakukan V (sangat formal)",
-        "explanation": "<b>Status:</b> Pengayaan dari bentuk kenjougo yang diperkenalkan pada pelajaran ini. Pola dasar buku adalah お／ご～します; いたします memberi tingkat formalitas lebih tinggi dan sering terdengar dalam bisnis/layanan pelanggan.<br><br><b>Fungsi:</b> Menyampaikan tindakan pembicara dengan rendah hati kepada pihak yang dihormati. Bentuk ini tidak boleh digunakan untuk meninggikan tindakan pihak lain.<br><br><b>Catatan pemakaian:</b> bentuk tertentu sudah menjadi ungkapan tetap (ご案内いたします, ご説明いたします, お送りいたします). Jangan menumpuk bentuk sopan secara tidak perlu; gunakan salah satu bentuk yang alami dan sesuai situasi.",
+        "explanation": "Bentuk いたします memberi tingkat formalitas lebih tinggi daripada お／ご～します dan sering terdengar dalam bisnis/layanan pelanggan.<br><br><b>Fungsi:</b> Menyampaikan tindakan pembicara dengan rendah hati kepada pihak yang dihormati. Bentuk ini tidak boleh digunakan untuk meninggikan tindakan pihak lain.<br><br><b>Catatan pemakaian:</b> bentuk tertentu sudah menjadi ungkapan tetap (ご案内いたします, ご説明いたします, お送りいたします). Jangan menumpuk bentuk sopan secara tidak perlu; gunakan salah satu bentuk yang alami dan sesuai situasi.",
         "examples": [
           {
             "kanji": "<ruby>後<rt>のち</rt></ruby>ほど <ruby>担当者<rt>たんとうしゃ</rt></ruby>から ご<ruby>連絡<rt>れんらく</rt></ruby>いたします。",
