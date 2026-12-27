@@ -125,8 +125,8 @@
 }
 
 @keyframes fude-shimmer {
-  from { background-position: -200% 0; }
-  to { background-position: 200% 0; }
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-80%, 0, 0); }
 }
 
 @keyframes fude-card-in {
@@ -528,6 +528,7 @@
 /* ---------- Skeleton ---------- */
 
 .fude-skeleton {
+  position: relative;
   overflow: hidden;
   border: 1px solid rgb(var(--fp-gold-dark) / 0.2);
   background: linear-gradient(
@@ -537,6 +538,22 @@
     rgb(var(--fp-card)) 60%
   );
   background-size: 200% 100%;
+}
+.fude-skeleton::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 500%;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    rgb(var(--fp-card)) 20%,
+    rgb(var(--fp-card-raised)) 40%,
+    rgb(var(--fp-card)) 60%
+  );
+  background-size: 40% 100%;
   animation: fude-shimmer 1.6s linear infinite;
 }
 
@@ -582,7 +599,7 @@
   .fude-orbit__node,
   .fude-orbit__char,
   .fude-mem-dot,
-  .fude-skeleton,
+  .fude-skeleton::before,
   .fude-word-glow,
   .fude-hero::after,
   .fude-vocab-grid[data-enter] > .fude-vocab-card {
