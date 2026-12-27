@@ -5,7 +5,7 @@ import Link from "next/link";
 import BackButton from "@/components/BackButton";
 import { getProgress, getN3Progress, isN3Unlocked } from "@/lib/progress";
 import minnaVocabAudioIndexData from "@/data/minna-vocab-audio-index.json";
-import { awardXpOnce, VOCAB_PRACTICE_XP, XP_REWARDS_KEY, XP_UPDATED_EVENT } from "@/lib/gamification";
+import { awardXpOnce, VOCAB_QUIZ_XP, XP_REWARDS_KEY, XP_UPDATED_EVENT } from "@/lib/gamification";
 import { applyServerEconomy, isServerEconomyActive } from "@/lib/server-economy";
 import { assetUrl } from "@/lib/asset-url";
 import {
@@ -372,7 +372,7 @@ export default function LatihanKosakataPage() {
         if (isServerEconomyActive()) {
           applyServerEconomy(data.economy);
         } else {
-          awardXpOnce(`vocab-practice:${current.key}`, VOCAB_PRACTICE_XP);
+          awardXpOnce(`vocab-practice:${current.key}`, VOCAB_QUIZ_XP);
         }
         setStreak((s) => {
           const next = s + 1;

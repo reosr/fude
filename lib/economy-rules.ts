@@ -11,6 +11,7 @@ export const IRODORI_LESSON_COMPLETION_XP = 100;
 export const READING_STORY_COMPLETION_XP = 50;
 export const PRACTICAL_CATEGORY_COMPLETION_XP = 100;
 export const VOCAB_PRACTICE_XP = 10;
+export const VOCAB_QUIZ_XP = 30;
 export const DAILY_GOAL_BONUS_XP = 50;
 export const DAILY_XP_GOAL = 500;
 
@@ -222,7 +223,7 @@ export function computeGuestMigrationRewards(params: {
     const vocabMatch = /^vocab-practice:(.+)$/.exec(rewardId);
     if (vocabMatch) {
       if (content.vocabKeys.has(vocabMatch[1])) {
-        derivedXp += VOCAB_PRACTICE_XP;
+        derivedXp += VOCAB_QUIZ_XP;
         track(rewardId);
       }
     }

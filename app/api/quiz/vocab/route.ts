@@ -14,7 +14,7 @@ import {
   recordCompletion,
   type EconomyState,
 } from "@/lib/server/economy";
-import { VOCAB_PRACTICE_XP } from "@/lib/economy-rules";
+import { VOCAB_QUIZ_XP } from "@/lib/economy-rules";
 import { isN3Locked, resolveViewer } from "@/lib/server/n3-access";
 
 type VocabEntry = {
@@ -215,7 +215,7 @@ export async function POST(request: Request) {
           const granted = await grantReward(
             userId,
             `vocab-practice:${vocab.key}`,
-            VOCAB_PRACTICE_XP,
+            VOCAB_QUIZ_XP,
             0
           );
           economy = granted.economy ?? (await getEconomyState(userId));

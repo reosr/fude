@@ -69,6 +69,8 @@ export const IRODORI_LESSON_COMPLETION_XP = 100;
 export const READING_STORY_COMPLETION_XP = 50;
 export const PRACTICAL_CATEGORY_COMPLETION_XP = 100;
 export const VOCAB_PRACTICE_XP = 10;
+// Hadiah Latihan Kosakata (per kata benar). Fitur latihan lain tetap memakai VOCAB_PRACTICE_XP.
+export const VOCAB_QUIZ_XP = 30;
 
 // Token rewards.
 export const CHAPTER_TOKEN_REWARD = 10;
