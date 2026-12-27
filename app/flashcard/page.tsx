@@ -93,7 +93,7 @@ function SlidingTabs<T extends string>({
   options: readonly { key: T; label: string; count?: number }[];
   value: string;
   onChange: (key: T) => void;
-  variant: "solid" | "tonal";
+  variant: "solid" | "list";
   className?: string;
 }) {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -129,17 +129,17 @@ function SlidingTabs<T extends string>({
   return (
     <div
       ref={containerRef}
-      className={`fude-fc-tabs ${solid ? "fude-fc-tabs--solid" : "fude-fc-tabs--tonal"} ${className}`}
+      className={`fude-fc-tabs ${solid ? "fude-fc-tabs--solid" : "fude-fc-tabs--list"} ${className}`}
     >
       {box && (
         <span
           aria-hidden="true"
           className="fude-fc-tabs__indicator"
           style={{
-            left: box.left + 6,
-            top: box.top + box.height - 3,
-            width: Math.max(0, box.width - 12),
-            height: 3,
+            left: box.left,
+            top: box.top,
+            width: Math.max(0, box.width),
+            height: Math.max(0, box.height),
           }}
         />
       )}
@@ -698,7 +698,7 @@ export default function Flashcard() {
           )}
 
           <SlidingTabs
-            variant="tonal"
+            variant="list"
             className="w-full"
             options={[
               { key: "all", label: "Semua", count: sourceDeck.length },
@@ -950,7 +950,7 @@ export default function Flashcard() {
           <div className="fude-fc-controls">
             {undoKey && (
               <div role="status" className="fude-fc-undo animate-in fade-in slide-in-from-bottom-2 duration-200">
-                <span className="flex items-center gap-2"><CheckCircle2 size={15} style={{ color: "var(--fc-success)" }} />Ditandai hafal</span>
+                <span className="flex items-center gap-2"><CheckCircle2 size={15} style={{ color: "var(--fc-gold)" }} />Ditandai hafal</span>
                 <button type="button" onClick={handleUndo} className="fude-fc-undo__btn">Urungkan</button>
               </div>
             )}
@@ -959,7 +959,7 @@ export default function Flashcard() {
               onClick={handlePrev}
               disabled={isAdvancing}
               aria-label="Kartu sebelumnya"
-              className="fude-fc-nav"
+              className="fude-fc-nav fude-fc-nav--prev"
             >
               <ChevronLeft size={22} strokeWidth={2.6} />
             </button>
@@ -978,7 +978,7 @@ export default function Flashcard() {
               onClick={handleNext}
               disabled={isAdvancing}
               aria-label="Kartu berikutnya"
-              className="fude-fc-nav"
+              className="fude-fc-nav fude-fc-nav--next"
             >
               <ChevronRight size={22} strokeWidth={2.6} />
             </button>

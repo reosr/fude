@@ -15,17 +15,42 @@
   --fc-base: var(--fude-surface, #191918);
   --fc-success: #22c55e;
   --fc-success-ink: color-mix(in srgb, var(--fc-success) 70%, var(--fc-text));
-  --fc-lip: color-mix(in srgb, var(--fc-border) 72%, var(--fc-base));
+  /* Palet tinta khusus chrome flashcard (panel, kontrol, tab) */
+  --fc-ink: #14110e;
+  --fc-ink-2: #1c1814;
+  --fc-ink-3: #28211b;
+  --fc-paper: #f2e8d5;
+  --fc-paper-deep: #e4d6bb;
+  --fc-on-ink: #f4ecdc;
+  --fc-on-ink-muted: #b6aa95;
+  --fc-ink-line: rgba(244, 236, 220, 0.15);
+  --fc-ink-line-soft: rgba(244, 236, 220, 0.08);
+  --fc-on-paper: #1a1410;
+  --fc-foot-h: 3.4rem;
+  --fc-foot-gap: 0.5rem;
 }
 
 .fude-fc {
   position: relative;
-  padding-bottom: 7rem;
-  color: var(--fc-text);
+  margin-inline: -0.75rem;
+  padding: 0.9rem 0.75rem 7rem;
+  color: var(--fc-on-ink);
   background:
-    radial-gradient(70% 420px at 10% 0%, color-mix(in srgb, var(--fc-accent) 15%, transparent), transparent 72%),
-    radial-gradient(55% 380px at 94% 2%, color-mix(in srgb, var(--fc-gold) 10%, transparent), transparent 72%);
+    radial-gradient(75% 300px at 100% 0%, color-mix(in srgb, var(--fc-accent) 16%, transparent), transparent 70%),
+    radial-gradient(65% 260px at 0% 18%, color-mix(in srgb, var(--fc-gold) 9%, transparent), transparent 72%),
+    linear-gradient(180deg, #181411, #12100e 60%);
   background-repeat: no-repeat;
+  border: 1px solid color-mix(in srgb, var(--fc-gold) 20%, #2a231c);
+  border-radius: 1.35rem;
+  box-shadow: 0 24px 52px -36px rgba(0, 0, 0, 0.85);
+}
+
+@media (min-width: 640px) {
+  .fude-fc {
+    margin-inline: 0;
+    padding: 1.25rem 1.25rem 7rem;
+    border-radius: 1.6rem;
+  }
 }
 
 .fude-fc *,
@@ -37,58 +62,68 @@
   box-sizing: border-box;
 }
 
-/* ---------- Kerangka grid ---------- */
+/* ---------- Kerangka: kartu dulu di HP, rel instrumen di kiri desktop ---------- */
 
 .fude-fc-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1rem;
+  display: flex;
+  flex-direction: column;
   width: 100%;
   max-width: 34rem;
   margin-inline: auto;
 }
 
+/* Di HP panel dibongkar agar anak-anaknya bisa disusun ulang mengelilingi kartu */
+@media (max-width: 1023px) {
+  .fude-fc-panel {
+    display: contents;
+  }
+
+  .fude-fc-head { order: 1; }
+  .fude-fc-stage { order: 2; margin-top: 0.7rem; }
+  .fude-fc-stats { order: 3; margin-top: 0.85rem; }
+  .fude-fc-progress { order: 4; margin-top: 0.4rem; }
+  .fude-fc-tabs--solid { order: 5; margin-top: 0.85rem; }
+  .fude-fc-tabs--list { order: 6; margin-top: 0.45rem; }
+  .fude-fc-deck-btn { order: 7; margin-top: 0.7rem; }
+  .fude-fc-admin { order: 8; margin-top: 0.6rem; }
+}
+
 .fude-fc-panel {
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
   min-width: 0;
-  position: relative;
-  z-index: 20;
 }
 
 .fude-fc-stage {
+  position: relative;
   min-width: 0;
 }
 
 @media (min-width: 1024px) {
   .fude-fc-layout {
-    grid-template-columns: minmax(0, 1fr) 21rem;
-    gap: 1.75rem;
-    max-width: none;
+    display: grid;
+    grid-template-columns: 17.5rem minmax(0, 1fr);
+    gap: 2rem;
+    max-width: 74rem;
     align-items: start;
   }
 
   .fude-fc-panel {
-    grid-column: 2;
+    grid-column: 1;
     grid-row: 1;
     position: sticky;
-    top: 1.5rem;
-    gap: 0.9rem;
-    padding: 1.25rem;
-    border-radius: 1.75rem;
-    border: 1px solid var(--fc-border);
-    background:
-      linear-gradient(
-        165deg,
-        color-mix(in srgb, var(--fc-raised) 62%, transparent),
-        color-mix(in srgb, var(--fc-base) 72%, transparent)
-      );
-    box-shadow: 0 30px 60px -42px rgba(0, 0, 0, 0.7);
+    top: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    padding: 1.2rem 1.15rem 1.15rem 1.3rem;
+    border: 1px solid color-mix(in srgb, var(--fc-gold) 24%, #30281f);
+    border-left: 4px solid var(--fc-accent);
+    border-radius: 0.4rem;
+    background: linear-gradient(180deg, var(--fc-ink-2), var(--fc-ink));
+    box-shadow: 0 26px 48px -34px rgba(0, 0, 0, 0.85);
   }
 
   .fude-fc-stage {
-    grid-column: 1;
+    grid-column: 2;
     grid-row: 1;
   }
 }
@@ -99,71 +134,66 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.85rem;
+  padding-inline: 0.1rem;
+}
+
+@media (min-width: 1024px) {
+  .fude-fc-head {
+    padding-inline: 0;
+  }
 }
 
 .fude-fc-title {
   margin: 0;
-  font-size: clamp(1.65rem, 2.4vw, 2.15rem);
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -0.025em;
-  color: var(--fc-text);
+  font-size: clamp(1.55rem, 2.1vw, 1.9rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--fc-on-ink);
 }
 
-.fude-fc-title::after {
+.fude-fc-title::before {
   content: "";
-  display: block;
-  width: 2.25rem;
-  height: 3px;
-  margin-top: 0.3rem;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--fc-accent), var(--fc-gold));
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-right: 0.5rem;
+  vertical-align: 0.22em;
+  background: var(--fc-accent);
 }
 
 .fude-fc-subtitle {
-  margin-top: 0.3rem;
-  font-size: 13px;
+  margin-top: 0.35rem;
+  font-size: 12px;
   line-height: 1.3;
-  color: var(--fc-muted);
+  color: var(--fc-on-ink-muted);
 }
 
-/* Tombol timer: lingkaran dengan cincin ganda, cincin progres tetap di dalamnya */
+/* Tombol timer: cincin progres polos tanpa kotak latar */
 .fude-fc-timer {
   position: relative;
   flex: none;
   display: grid;
   place-items: center;
-  width: 3.25rem;
-  height: 3.25rem;
+  width: 3.15rem;
+  height: 3.15rem;
   padding: 0;
   border: 0;
   border-radius: 999px;
-  background: radial-gradient(
-    circle at 32% 26%,
-    color-mix(in srgb, var(--fc-raised) 92%, #fff 8%),
-    color-mix(in srgb, var(--fc-raised) 76%, var(--fc-base)) 72%
-  );
-  color: var(--fc-text);
-  box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--fc-gold) 48%, var(--fc-border)),
-    0 0 0 4px color-mix(in srgb, var(--fc-gold) 10%, transparent),
-    0 10px 20px -12px rgba(0, 0, 0, 0.65),
-    inset 0 1px 0 color-mix(in srgb, #fff 12%, transparent);
+  background: transparent;
+  color: var(--fc-on-ink);
   touch-action: manipulation;
-  transition: transform 0.15s ease, box-shadow 0.2s ease;
+  transition: transform 0.15s ease, color 0.2s ease;
 }
 
 .fude-fc-timer:hover {
-  box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--fc-gold) 80%, var(--fc-border)),
-    0 0 0 4px color-mix(in srgb, var(--fc-gold) 18%, transparent),
-    0 10px 20px -12px rgba(0, 0, 0, 0.65),
-    inset 0 1px 0 color-mix(in srgb, #fff 12%, transparent);
+  color: var(--fc-gold);
+  transform: scale(1.05);
 }
 
 .fude-fc-timer:active {
-  transform: scale(0.93);
+  transform: scale(0.94);
 }
 
 .fude-fc-timer > svg:not(:first-child) {
@@ -172,29 +202,32 @@
 }
 
 .fude-fc-timer__track {
-  stroke: color-mix(in srgb, var(--fc-text) 14%, transparent);
+  stroke: var(--fc-ink-line);
 }
 
 .fude-fc-timer__bar {
-  stroke: var(--fc-accent);
+  stroke: var(--fc-gold);
 }
 
-/* ---------- Tab jalur & jenis kata: teks dengan garis geser di bawahnya ---------- */
+/* ---------- Tab jalur & jenis kata: blok sorot yang meluncur ---------- */
 
 .fude-fc-tabs {
   position: relative;
   display: flex;
-  gap: 0.2rem;
+  gap: 0.15rem;
   width: 100%;
-  border-bottom: 1px solid color-mix(in srgb, var(--fc-border) 65%, transparent);
+  padding: 0.18rem;
+  border: 1px solid var(--fc-ink-line);
+  border-radius: 0.3rem;
+  background: rgba(0, 0, 0, 0.24);
 }
 
 .fude-fc-tabs__indicator {
   position: absolute;
   pointer-events: none;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--fc-accent), var(--fc-gold));
-  box-shadow: 0 0 10px color-mix(in srgb, var(--fc-accent) 50%, transparent);
+  border-radius: 0.18rem;
+  background: linear-gradient(180deg, var(--fc-gold), color-mix(in srgb, var(--fc-gold) 80%, #000 20%));
+  box-shadow: 0 8px 16px -12px color-mix(in srgb, var(--fc-gold) 80%, transparent);
   transition:
     left 0.3s cubic-bezier(0.22, 1, 0.36, 1),
     top 0.3s cubic-bezier(0.22, 1, 0.36, 1),
@@ -211,23 +244,23 @@
   justify-content: center;
   gap: 0.3rem;
   min-width: 0;
-  padding: 0.5rem 0.25rem 0.7rem;
+  padding: 0.52rem 0.3rem;
   border: 0;
   background: none;
-  color: var(--fc-muted);
+  color: var(--fc-on-ink-muted);
   font: inherit;
   line-height: 1.2;
   cursor: pointer;
   touch-action: manipulation;
-  transition: color 0.25s ease;
+  transition: color 0.2s ease;
 }
 
 .fude-fc-tabs__btn:hover {
-  color: var(--fc-text);
+  color: var(--fc-on-ink);
 }
 
 .fude-fc-tabs__btn.is-active {
-  color: color-mix(in srgb, var(--fc-accent) 80%, var(--fc-text));
+  color: var(--fc-on-paper);
 }
 
 .fude-fc-tabs__label {
@@ -238,46 +271,68 @@
 }
 
 .fude-fc-tabs--solid .fude-fc-tabs__btn {
-  font-size: 0.77rem;
+  font-size: 0.72rem;
   font-weight: 700;
 }
 
-.fude-fc-tabs--tonal .fude-fc-tabs__btn {
-  font-size: 0.72rem;
+.fude-fc-tabs--list .fude-fc-tabs__btn {
+  font-size: 0.73rem;
   font-weight: 700;
 }
 
 .fude-fc-tabs__count {
   flex: none;
-  font-size: 0.64rem;
+  font-size: 0.63rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
-  opacity: 0.85;
-  transition: color 0.25s ease;
+  opacity: 0.75;
+  transition: color 0.2s ease;
 }
 
 .fude-fc-tabs__btn.is-active .fude-fc-tabs__count {
-  color: color-mix(in srgb, var(--fc-accent) 70%, var(--fc-text));
+  color: color-mix(in srgb, var(--fc-on-paper) 82%, transparent);
   opacity: 1;
 }
 
+@media (min-width: 1024px) {
+  .fude-fc-tabs--list {
+    flex-direction: column;
+  }
+
+  .fude-fc-tabs--list .fude-fc-tabs__btn {
+    justify-content: space-between;
+    padding: 0.58rem 0.55rem;
+  }
+
+  .fude-fc-tabs--list .fude-fc-tabs__label {
+    text-align: left;
+  }
+}
+
+/* Statistik: buku besar tipografis tanpa kotak */
 .fude-fc-stats {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.5rem;
+  border-top: 1px solid var(--fc-ink-line);
+  border-bottom: 1px solid var(--fc-ink-line);
 }
 
 .fude-fc-stat {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 0.15rem;
+  gap: 0.2rem;
   min-width: 0;
-  padding: 0.45rem 0.65rem 0.5rem;
-  border-radius: 1rem;
-  border: 1px solid var(--fc-border);
-  background: color-mix(in srgb, var(--fc-raised) 52%, transparent);
+  padding: 0.55rem 0.5rem 0.55rem 0.15rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   text-align: left;
+}
+
+.fude-fc-stat + .fude-fc-stat {
+  padding-left: 0.85rem;
+  border-left: 1px solid var(--fc-ink-line);
 }
 
 .fude-fc-stat__label {
@@ -286,10 +341,10 @@
   gap: 0.3rem;
   font-size: 9px;
   font-weight: 800;
-  letter-spacing: 0.13em;
+  letter-spacing: 0.16em;
   line-height: 1.2;
   text-transform: uppercase;
-  color: var(--fc-muted);
+  color: var(--fc-on-ink-muted);
 }
 
 .fude-fc-stat__value {
@@ -297,123 +352,116 @@
   align-items: baseline;
   gap: 0.28rem;
   min-width: 0;
-  font-size: 1.2rem;
+  font-size: 1.55rem;
   font-weight: 900;
-  line-height: 1.05;
+  line-height: 1;
   font-variant-numeric: tabular-nums;
-  color: var(--fc-text);
+  color: var(--fc-on-ink);
 }
 
 .fude-fc-stat__value small {
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0;
-  color: var(--fc-muted);
+  color: var(--fc-on-ink-muted);
   white-space: nowrap;
 }
 
-.fude-fc-stat--mem {
-  border-color: color-mix(in srgb, var(--fc-success) 32%, var(--fc-border));
-}
-
-.fude-fc-stat--mem .fude-fc-stat__label {
-  color: var(--fc-success-ink);
-}
-
+.fude-fc-stat--mem .fude-fc-stat__label,
 .fude-fc-stat--mem .fude-fc-stat__value {
-  color: var(--fc-success-ink);
+  color: var(--fc-gold);
 }
 
 .fude-fc-stat--btn {
   cursor: pointer;
   touch-action: manipulation;
-  transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
+  transition: background-color 0.2s ease;
 }
 
 .fude-fc-stat--btn:hover {
-  border-color: color-mix(in srgb, var(--fc-success) 55%, var(--fc-border));
-  background: color-mix(in srgb, var(--fc-raised) 70%, var(--fc-success) 8%);
+  background: rgba(244, 236, 220, 0.05);
 }
 
 .fude-fc-stat--btn:active {
-  transform: scale(0.97);
+  background: rgba(244, 236, 220, 0.09);
 }
 
 .fude-fc-stat__chev {
   position: absolute;
-  right: 0.55rem;
+  right: 0.35rem;
   top: 50%;
   transform: translateY(-50%);
-  color: var(--fc-success-ink);
-  opacity: 0.75;
+  color: var(--fc-gold);
+  opacity: 0.85;
 }
 
 .fude-fc-progress {
   width: 100%;
-  height: 6px;
+  height: 4px;
   overflow: hidden;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--fc-text) 10%, transparent);
+  border-radius: 0;
+  background: var(--fc-ink-line);
 }
 
 .fude-fc-progress__fill {
   height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--fc-success), color-mix(in srgb, var(--fc-gold) 80%, var(--fc-success)));
+  border-radius: 0;
+  background: linear-gradient(90deg, var(--fc-accent), var(--fc-gold));
   transition: width 0.5s ease;
 }
 
+/* Tombol daftar kosakata: strip kertas kontras dengan tinta gelap */
 .fude-fc-deck-btn {
   display: flex;
   align-items: center;
   gap: 0.55rem;
   width: 100%;
-  min-height: 2.6rem;
-  padding: 0 0.75rem 0 0.7rem;
-  border-radius: 0.35rem 0.85rem 0.85rem 0.35rem;
+  min-height: 2.65rem;
+  padding: 0 0.7rem 0 0.75rem;
   border: 0;
-  border-left: 0.22rem solid var(--fc-gold);
-  background: color-mix(in srgb, var(--fc-raised) 52%, transparent);
-  color: var(--fc-text);
+  border-radius: 0.28rem;
+  background: var(--fc-paper);
+  color: var(--fc-on-paper);
   font-size: 0.76rem;
-  font-weight: 700;
+  font-weight: 800;
   text-align: left;
+  box-shadow: 0 10px 22px -18px rgba(0, 0, 0, 0.9);
   touch-action: manipulation;
-  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.12s ease;
+  transition: background-color 0.2s ease, transform 0.12s ease;
 }
 
 .fude-fc-deck-btn:hover {
-  background: color-mix(in srgb, var(--fc-raised) 76%, transparent);
-  border-left-color: color-mix(in srgb, var(--fc-gold) 85%, #fff);
+  background: #fbf4e4;
 }
 
 .fude-fc-deck-btn:active {
-  transform: scale(0.985);
+  background: var(--fc-paper-deep);
+  transform: translateY(1px);
 }
 
 .fude-fc-deck-btn__icon {
   flex: none;
-  color: color-mix(in srgb, var(--fc-gold) 80%, var(--fc-text));
+  color: var(--fc-accent);
 }
 
 .fude-fc-deck-btn__count {
   margin-left: auto;
   font-size: 0.68rem;
-  font-weight: 800;
+  font-weight: 900;
   font-variant-numeric: tabular-nums;
-  color: color-mix(in srgb, var(--fc-gold) 78%, var(--fc-text));
+  color: var(--fc-on-paper);
 }
 
 .fude-fc-deck-btn__chev {
   flex: none;
   margin-left: -0.2rem;
-  color: var(--fc-muted);
+  color: color-mix(in srgb, var(--fc-on-paper) 65%, transparent);
   transition: transform 0.2s ease;
 }
 
 .fude-fc-deck-btn:hover .fude-fc-deck-btn__chev {
   transform: translateX(2px);
-  color: var(--fc-text);
+  color: var(--fc-on-paper);
 }
 
 /* ---------- Panel: pratinjau admin ---------- */
@@ -423,10 +471,10 @@
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding: 0.65rem 0.8rem;
-  border-radius: 1rem;
-  border: 1px solid var(--fc-border);
-  background: color-mix(in srgb, var(--fc-raised) 55%, transparent);
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.25rem;
+  border: 1px dashed var(--fc-ink-line);
+  background: rgba(0, 0, 0, 0.18);
 }
 
 .fude-fc-admin__title {
@@ -435,14 +483,14 @@
   gap: 0.35rem;
   font-size: 0.72rem;
   font-weight: 800;
-  color: var(--fc-text);
+  color: var(--fc-on-ink);
 }
 
 .fude-fc-admin__desc {
   margin-top: 0.15rem;
   font-size: 0.66rem;
   line-height: 1.35;
-  color: var(--fc-muted);
+  color: var(--fc-on-ink-muted);
 }
 
 .fude-fc-switch {
@@ -450,15 +498,15 @@
   flex: none;
   width: 2.75rem;
   height: 1.65rem;
-  border-radius: 999px;
-  border: 1px solid var(--fc-border);
-  background: color-mix(in srgb, var(--fc-text) 10%, transparent);
+  border-radius: 0.25rem;
+  border: 1px solid var(--fc-ink-line);
+  background: rgba(0, 0, 0, 0.35);
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .fude-fc-switch.is-on {
-  border-color: color-mix(in srgb, var(--fc-gold) 60%, transparent);
-  background: color-mix(in srgb, var(--fc-gold) 45%, transparent);
+  border-color: var(--fc-gold);
+  background: color-mix(in srgb, var(--fc-gold) 55%, transparent);
 }
 
 .fude-fc-switch__knob {
@@ -467,8 +515,8 @@
   left: 0.2rem;
   width: 1.15rem;
   height: 1.15rem;
-  border-radius: 999px;
-  background: var(--fc-text);
+  border-radius: 0.15rem;
+  background: var(--fc-paper);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
   transform: translateY(-50%);
   transition: left 0.2s ease;
@@ -482,24 +530,26 @@
 
 .fude-fc-stack {
   position: relative;
-  width: 100%;
-  height: clamp(270px, calc(100svh - 556px), 460px);
-  margin-top: 0.25rem;
+  z-index: 0;
+  width: auto;
+  height: clamp(250px, calc(100svh - 540px), 470px);
+  margin: 0 1rem;
   perspective: 1400px;
   touch-action: pan-y;
   -webkit-tap-highlight-color: transparent;
 }
 
-@media (min-width: 640px) {
+@media (min-width: 640px) and (max-width: 1023px) {
   .fude-fc-stack {
-    height: clamp(320px, 50svh, 460px);
+    height: clamp(300px, 52svh, 480px);
+    margin-inline: 1.5rem;
   }
 }
 
 @media (min-width: 1024px) {
   .fude-fc-stack {
     height: clamp(420px, 62vh, 560px);
-    margin-top: 0;
+    margin-inline: 1.5rem;
   }
 }
 
@@ -532,7 +582,7 @@
 }
 
 .fude-fc-face--back {
-  padding: 1rem;
+  padding: 1rem 1.9rem;
   border-color: color-mix(in srgb, var(--fc-accent) 52%, var(--fc-border));
   transform: rotateY(180deg);
 }
@@ -543,7 +593,7 @@
   }
 
   .fude-fc-face--back {
-    padding: 1.5rem;
+    padding: 1.5rem 2rem;
   }
 }
 
@@ -678,7 +728,7 @@
   flex-direction: column;
   align-items: center;
   width: 100%;
-  padding: 0 1.5rem;
+  padding: 0 1.9rem;
 }
 
 .fude-fc-kanji {
@@ -784,169 +834,154 @@
   color: color-mix(in srgb, var(--fc-accent) 72%, var(--fc-text));
 }
 
-/* ---------- Kontrol navigasi: pita gantung (tanzaku) berujung runcing ---------- */
+/* ---------- Kontrol: tombol bulat di sisi kartu + bar hafal menempel ---------- */
 
 .fude-fc-controls {
-  position: relative;
-  z-index: 20;
-  display: grid;
-  grid-template-columns: 3.4rem minmax(0, 1fr) 3.4rem;
-  gap: 0.75rem;
-  align-items: start;
-  width: 100%;
-  margin-top: 0.9rem;
+  position: static;
+  margin: 0;
 }
 
-@media (min-width: 1024px) {
-  .fude-fc-controls {
-    margin-top: 1.4rem;
-  }
-}
-
-/* Bentuk bersama: sisi atas lurus, sisi bawah meruncing ke tengah.
-   Lapisan luar = garis tepi emas, ::before = isi pita. */
-.fude-fc-nav,
-.fude-fc-memo {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 3.85rem;
-  padding: 0 0.5rem 0.9rem;
-  border: 0;
-  border-radius: 0;
-  color: var(--fc-text);
-  clip-path: polygon(0 0, 100% 0, 100% 62%, 50% 100%, 0 62%);
-  touch-action: manipulation;
-  transition: transform 0.15s ease, filter 0.2s ease;
-}
-
-.fude-fc-nav::before,
-.fude-fc-memo::before {
-  content: "";
-  position: absolute;
-  inset: 1.5px;
-  z-index: 0;
-  clip-path: polygon(0 0, 100% 0, 100% 61.5%, 50% 100%, 0 61.5%);
-  transition: background 0.2s ease;
-}
-
-.fude-fc-nav > *,
-.fude-fc-memo > * {
-  position: relative;
-  z-index: 1;
-}
-
+/* Navigasi bulat melayang di tepi kiri/kanan kartu */
 .fude-fc-nav {
-  background: linear-gradient(180deg, color-mix(in srgb, var(--fc-gold) 72%, var(--fc-border)), var(--fc-border));
-  box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.65);
+  position: absolute;
+  top: calc((100% - var(--fc-foot-h) - var(--fc-foot-gap)) / 2 - 1.45rem);
+  z-index: 25;
+  display: grid;
+  place-items: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  padding: 0;
+  border: 1.5px solid color-mix(in srgb, var(--fc-gold) 58%, transparent);
+  border-radius: 999px;
+  background: var(--fc-ink-2);
+  color: var(--fc-on-ink);
+  box-shadow: 0 12px 24px -14px rgba(0, 0, 0, 0.85);
+  touch-action: manipulation;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
 }
 
-.fude-fc-nav::before {
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--fc-raised) 94%, var(--fc-accent) 6%),
-    color-mix(in srgb, var(--fc-base) 70%, var(--fc-raised) 30%)
-  );
+.fude-fc-nav--prev {
+  left: -0.45rem;
 }
 
-.fude-fc-nav:hover::before {
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--fc-raised) 82%, var(--fc-gold) 18%),
-    color-mix(in srgb, var(--fc-raised) 74%, var(--fc-accent) 12%)
-  );
+.fude-fc-nav--next {
+  right: -0.45rem;
+}
+
+.fude-fc-nav:hover {
+  background: var(--fc-gold);
+  border-color: var(--fc-gold);
+  color: var(--fc-on-paper);
 }
 
 .fude-fc-nav:active {
-  transform: translateY(2px) scale(0.98);
+  transform: scale(0.92);
 }
 
 .fude-fc-nav:disabled {
-  opacity: 0.45;
+  opacity: 0.35;
 }
 
+/* Bar hafal: papan kertas selebar kartu, menempel tepat di bawahnya */
 .fude-fc-memo {
-  gap: 0.55rem;
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--fc-gold) 70%, #fff 30%),
-    color-mix(in srgb, var(--fc-success) 70%, #000 30%)
-  );
-  box-shadow: 0 14px 26px -14px color-mix(in srgb, var(--fc-success) 65%, transparent);
-  color: #fff;
-  font-size: 0.92rem;
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  flex: none;
+  width: calc(100% - 2rem);
+  height: var(--fc-foot-h);
+  margin: var(--fc-foot-gap) 1rem 0;
+  padding: 0 0.85rem;
+  border: 0;
+  border-radius: 0.28rem;
+  background: var(--fc-paper);
+  color: var(--fc-on-paper);
+  font-size: 0.86rem;
   font-weight: 800;
   letter-spacing: 0.01em;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+  box-shadow: 0 16px 30px -24px rgba(0, 0, 0, 0.95);
+  touch-action: manipulation;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.12s ease, box-shadow 0.2s ease;
 }
 
-.fude-fc-memo::before {
-  background:
-    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0 6px, transparent 6px 12px),
-    linear-gradient(
-      180deg,
-      color-mix(in srgb, var(--fc-success) 78%, #fff 22%),
-      color-mix(in srgb, var(--fc-success) 66%, #000 20%)
-    );
+@media (min-width: 640px) {
+  .fude-fc-memo {
+    width: calc(100% - 3rem);
+    margin-inline: 1.5rem;
+  }
 }
 
 .fude-fc-memo:hover {
-  filter: brightness(1.06);
+  background: #fbf4e4;
 }
 
 .fude-fc-memo:active {
-  transform: translateY(2px) scale(0.99);
-}
-
-.fude-fc-memo.is-memorized {
-  background: linear-gradient(180deg, var(--fc-gold), color-mix(in srgb, var(--fc-success) 60%, #000 25%));
+  transform: translateY(1px);
+  background: var(--fc-paper-deep);
 }
 
 .fude-fc-memo__icon {
   flex: none;
   display: inline-grid;
   place-items: center;
-  width: 1.85rem;
-  height: 1.85rem;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.22);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28);
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.2rem;
+  background: var(--fc-on-paper);
+  color: var(--fc-paper);
 }
 
-/* Toast urungkan: kapsul melayang di tengah */
+.fude-fc-memo.is-memorized {
+  background: linear-gradient(180deg, var(--fc-gold), color-mix(in srgb, var(--fc-gold) 78%, #000 22%));
+  color: var(--fc-on-paper);
+  box-shadow: 0 16px 30px -20px color-mix(in srgb, var(--fc-gold) 55%, transparent);
+}
 
+.fude-fc-memo.is-memorized:hover {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--fc-gold) 88%, #fff 12%), var(--fc-gold));
+}
+
+.fude-fc-memo.is-memorized .fude-fc-memo__icon {
+  background: var(--fc-on-paper);
+  color: var(--fc-gold);
+}
+
+/* Toast urungkan: tiket tinta bergaris emas, mengambang di atas bar hafal */
 .fude-fc-undo {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: calc(100% + 0.55rem);
+  bottom: calc(var(--fc-foot-h) + var(--fc-foot-gap) + 0.55rem);
   margin-inline: auto;
+  z-index: 30;
   display: flex;
   align-items: center;
   gap: 0.6rem;
   width: max-content;
   max-width: 100%;
   min-height: 2.75rem;
-  padding: 0.3rem 0.35rem 0.3rem 0.85rem;
-  border-radius: 999px;
-  border: 1px solid color-mix(in srgb, var(--fc-success) 36%, var(--fc-border));
-  background: color-mix(in srgb, var(--fc-base) 88%, var(--fc-success) 8%);
-  color: var(--fc-text);
+  padding: 0.3rem 0.3rem 0.3rem 0.8rem;
+  border: 1px solid color-mix(in srgb, var(--fc-gold) 38%, #3a3128);
+  border-left: 4px solid var(--fc-gold);
+  border-radius: 0.22rem;
+  background: var(--fc-ink-2);
+  color: var(--fc-on-ink);
   font-size: 0.75rem;
   font-weight: 700;
   white-space: nowrap;
-  box-shadow: 0 18px 34px -18px rgba(0, 0, 0, 0.72);
+  box-shadow: 0 22px 40px -20px rgba(0, 0, 0, 0.9);
 }
 
 .fude-fc-undo__btn {
   flex: none;
-  padding: 0.45rem 0.85rem;
-  border-radius: 999px;
+  padding: 0.46rem 0.85rem;
   border: 0;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--fc-success) 82%, #fff 18%), color-mix(in srgb, var(--fc-success) 74%, #000 22%));
-  color: #fff;
+  border-radius: 0.18rem;
+  background: var(--fc-gold);
+  color: var(--fc-on-paper);
   font-weight: 800;
   letter-spacing: 0.01em;
   touch-action: manipulation;
@@ -964,13 +999,19 @@
 /* ---------- Modal ---------- */
 
 .fude-fc-modal {
+  --fc-base: var(--fc-ink);
+  --fc-raised: var(--fc-ink-2);
+  --fc-surface: var(--fc-ink-2);
+  --fc-border: #3a3128;
+  --fc-text: var(--fc-on-ink);
+  --fc-muted: var(--fc-on-ink-muted);
   position: fixed;
   inset: 0;
   z-index: 100;
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  background: rgba(0, 0, 0, 0.62);
+  background: rgba(0, 0, 0, 0.68);
   overscroll-behavior: contain;
 }
 
@@ -991,16 +1032,17 @@
   max-width: 42rem;
   max-height: 85svh;
   overflow: hidden;
-  border-radius: 1.75rem 1.75rem 0 0;
-  border: 1px solid var(--fc-border);
+  border-radius: 0.75rem 0.75rem 0 0;
+  border: 1px solid color-mix(in srgb, var(--fc-gold) 24%, #30281f);
+  border-top: 3px solid var(--fc-accent);
   background: var(--fc-base);
-  box-shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.8);
+  box-shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.85);
   padding-bottom: calc(env(safe-area-inset-bottom) + 0.75rem);
 }
 
 @media (min-width: 768px) {
   .fude-fc-sheet {
-    border-radius: 1.75rem;
+    border-radius: 0.5rem;
     padding-bottom: env(safe-area-inset-bottom);
   }
 }
@@ -1095,15 +1137,17 @@
   flex-direction: column;
   gap: 0.28rem;
   min-width: 0;
-  padding: 0.5rem 0.6rem 0.6rem 0.75rem;
-  border-radius: 0 0.8rem 0.8rem 0;
-  border-left: 2px solid color-mix(in srgb, var(--fc-gold) 62%, var(--fc-border));
-  background: color-mix(in srgb, var(--fc-raised) 42%, transparent);
+  padding: 0.55rem 0.65rem 0.6rem 0.7rem;
+  border-radius: 0.22rem;
+  border-left: 3px solid var(--fc-accent);
+  background: var(--fc-paper);
+  color: var(--fc-on-paper);
+  box-shadow: 0 10px 18px -16px rgba(0, 0, 0, 0.9);
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .fude-fc-deckcard:hover {
-  background: color-mix(in srgb, var(--fc-raised) 64%, transparent);
+  background: #fbf4e4;
   border-left-color: var(--fc-gold);
 }
 
@@ -1117,7 +1161,7 @@
   font-size: 1.08rem;
   font-weight: 700;
   line-height: 1.25;
-  color: var(--fc-text);
+  color: var(--fc-on-paper);
   overflow-wrap: anywhere;
 }
 
@@ -1125,7 +1169,7 @@
   margin-top: 0.05rem;
   font-size: 0.68rem;
   line-height: 1.3;
-  color: color-mix(in srgb, var(--fc-gold) 72%, var(--fc-text));
+  color: color-mix(in srgb, var(--fc-on-paper) 55%, var(--fc-accent));
   overflow-wrap: anywhere;
 }
 
@@ -1134,7 +1178,7 @@
   font-size: 0.74rem;
   font-weight: 600;
   line-height: 1.35;
-  color: var(--fc-text);
+  color: var(--fc-on-paper);
   overflow-wrap: anywhere;
 }
 
@@ -1150,7 +1194,7 @@
 .fude-fc-deckcard__romaji {
   font-size: 0.64rem;
   line-height: 1.3;
-  color: var(--fc-muted);
+  color: color-mix(in srgb, var(--fc-on-paper) 58%, transparent);
 }
 
 .fude-fc-deckcard__type {
