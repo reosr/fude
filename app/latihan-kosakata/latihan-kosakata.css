@@ -10,12 +10,16 @@
 }
 
 @keyframes lvk-pulse-dot {
-  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgb(var(--fp-gold-bright) / 0.55); }
-  50% { opacity: 0.6; box-shadow: 0 0 0 7px rgb(var(--fp-gold-bright) / 0); }
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
 }
 @keyframes lvk-pulse-dot-low {
   0%, 100% { opacity: 1; }
   50% { opacity: 0.6; }
+}
+@keyframes lvk-pulse-dot-halo {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 0; transform: scale(3.3); }
 }
 
 @keyframes lvk-title-flow {
@@ -96,12 +100,28 @@
 }
 
 .lvk-dot {
+  position: relative;
   animation: lvk-pulse-dot 2.2s ease-in-out infinite;
+}
+/* Cincin melebar lewat pseudo-element: animasi hanya opacity + transform. */
+.lvk-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: rgb(var(--fp-gold-bright));
+  pointer-events: none;
+  animation: lvk-pulse-dot-halo 2.2s ease-in-out infinite;
 }
 html[data-fude-tier="low"] .lvk-dot,
 html[data-fude-slow="true"] .lvk-dot {
   animation-name: lvk-pulse-dot-low;
-  box-shadow: 0 0 0 2px rgb(var(--fp-gold-bright) / 0.22);
+}
+html[data-fude-tier="low"] .lvk-dot::after,
+html[data-fude-slow="true"] .lvk-dot::after {
+  animation: none;
+  opacity: 0.22;
+  transform: scale(1.67);
 }
 
 .lvk-title {
@@ -450,6 +470,7 @@ html[data-fude-slow="true"] .lvk-dot {
 @media (prefers-reduced-motion: reduce) {
   .lvk-blob,
   .lvk-dot,
+  .lvk-dot::after,
   .lvk-title,
   .lvk-halo,
   .lvk-rise,

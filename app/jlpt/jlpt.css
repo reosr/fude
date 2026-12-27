@@ -189,18 +189,39 @@ html[data-fude-theme="akari"] .jlpt-level-card__pill {
 
 /* Pil timer berdenyut saat waktu tersisa <= 60 detik. */
 .jlpt-timer--warn {
+  position: relative;
   background: rgb(var(--fp-accent) / 0.24) !important;
   color: rgb(var(--fp-gold-pale)) !important;
   box-shadow: 0 0 0 1px rgb(var(--fp-accent) / 0.55);
   animation: jlpt-timer-pulse 1s ease-in-out infinite;
 }
+/* Halo denyut lewat pseudo-element: hanya opacity + transform yang dianimasikan. */
+.jlpt-timer--warn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 0 6px rgb(var(--fp-accent) / 0.5);
+  opacity: 0.55;
+  pointer-events: none;
+  animation: jlpt-timer-halo 1s ease-in-out infinite;
+}
 @keyframes jlpt-timer-pulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgb(var(--fp-accent) / 0.5); transform: scale(1); }
-  50% { box-shadow: 0 0 0 7px rgb(var(--fp-accent) / 0); transform: scale(1.045); }
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.045); }
+}
+@keyframes jlpt-timer-halo {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 0; transform: scale(1.06); }
 }
 html[data-fude-tier="low"] .jlpt-timer--warn,
 html[data-fude-slow="true"] .jlpt-timer--warn {
   animation-name: jlpt-timer-pulse-low;
+}
+html[data-fude-tier="low"] .jlpt-timer--warn::after,
+html[data-fude-slow="true"] .jlpt-timer--warn::after {
+  animation: none;
+  opacity: 0;
 }
 @keyframes jlpt-timer-pulse-low {
   0%, 100% { transform: scale(1); }
@@ -272,6 +293,7 @@ html[data-fude-slow="true"] .jlpt-timer--warn {
   .jlpt-opt.is-selected > span,
   .jlpt-saved-chip,
   .jlpt-timer--warn,
+  .jlpt-timer--warn::after,
   .jlpt-timer--expired,
   .jlpt-result,
   .jlpt-result__trophy,
@@ -279,6 +301,9 @@ html[data-fude-slow="true"] .jlpt-timer--warn {
   .jlpt-result-section__fill,
   .jlpt-review-card {
     animation: none !important;
+  }
+  .jlpt-timer--warn::after {
+    opacity: 0 !important;
   }
   .jlpt-level-card,
   .jlpt-level-card img,
