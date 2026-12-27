@@ -716,11 +716,11 @@ useEffect(() => {
       <div className="w-full max-w-md flex flex-row justify-between items-end gap-3 relative z-20">
         <div>
           <h2 className="text-2xl md:text-[28px] font-bold tracking-tight text-[var(--fude-text,#EAE6DD)]">Flashcard</h2>
-          <p className="hidden sm:block text-[var(--fude-text-muted,#A3A099)] text-[13px] mt-0.5 leading-snug">
-            {selectedPracticalCategory
-              ? `Latihan kosakata: ${selectedPracticalCategory.label}.`
-              : "Latihan mengingat kosakata. Klik kartu untuk melihat arti."}
-          </p>
+          {selectedPracticalCategory && (
+            <p className="hidden sm:block text-[var(--fude-text-muted,#A3A099)] text-[13px] mt-0.5 leading-snug">
+              {selectedPracticalCategory.label}
+            </p>
+          )}
         </div>
       </div>
 
@@ -1111,7 +1111,6 @@ useEffect(() => {
             <div className="flex justify-between items-center p-5 border-b border-[#33312E]">
               <div>
                 <h3 className="text-xl font-bold text-[#EAE6DD]">Daftar Hafalan</h3>
-                <p className="text-xs text-[#A3A099] mt-1">Klik ikon silang jika kamu lupa dan ingin menghafalnya lagi.</p>
               </div>
               <button 
                 onClick={() => setIsModalOpen(false)}

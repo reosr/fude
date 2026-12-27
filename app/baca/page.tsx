@@ -352,9 +352,6 @@ export default function Baca() {
               <span className="font-serif leading-none">読み物</span>
               <span>Latihan Baca</span>
             </h1>
-            <p className="mt-1 text-xs tracking-wider text-[rgb(var(--fp-dim))]">
-              PILIH CERITA ATAU PERCAKAPAN SESUAI LEVELMU
-            </p>
           </div>
 
           <div className="hidden shrink-0 items-center gap-2 rounded-full border border-[rgb(var(--fp-gold)/0.3)] bg-[rgb(var(--fp-card))] px-4 py-2 sm:flex">

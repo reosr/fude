@@ -549,11 +549,6 @@ export default function KuasPad() {
                 ? "Tulis kanji yang kamu pilih"
                 : "Gambar kanji yang kamu lihat"}
             </h2>
-            <p>
-              {mode === "latihan"
-                ? "Tulis goresannya di kanvas. Urutan dan arah goresan ikut dinilai; kalau benar, kanji berikutnya dipilih acak dari bab yang sudah terbuka. Mau pilih sendiri? Cari di daftar kosakata."
-                : "Tulis kanji yang kamu lihat di kanvas. Daftar kanji yang paling mirip akan muncul di samping, lengkap dengan arti dan cara bacanya."}
-            </p>
           </div>
 
           {mode === "latihan" && (
@@ -766,10 +761,6 @@ export default function KuasPad() {
             <>
               <div className="kuas-card__head">
                 <h2>Kanji yang mirip</h2>
-                <p>
-                  Urut dari yang paling mirip. Pilih kanji untuk melihat arti
-                  dan cara bacanya.
-                </p>
               </div>
               <p className="sr-only" role="status">
                 {candidates.length} kanji mirip ditemukan.

@@ -1048,12 +1048,6 @@ export default function HomeGacha() {
               <h3 className="mt-1 font-mincho text-3xl font-black leading-tight text-[#EAE6DD] sm:text-4xl">
                 Gacha
               </h3>
-              <p className="gx-desc mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-[#B5B0A7] lg:mx-0">
-                Panggil bingkai avatar Gelap, Cute, Cyberpunk, atau Angin, dan XP Scroll lewat lingkaran pemanggilan.{" "}
-                {gachaNeedsLogin
-                  ? "Masuk dengan Google dulu supaya bisa memanggil; XP Scroll memberi EXP Hadiah untuk membuka Aura Cahaya."
-                  : "Klik medali untuk memanggil; XP Scroll memberi EXP Hadiah untuk membuka Aura Cahaya."}
-              </p>
 
               <ul
                 className="mx-auto mt-5 grid w-full max-w-md grid-cols-3 gap-1.5 sm:grid-cols-6 lg:mx-0 lg:max-w-lg"

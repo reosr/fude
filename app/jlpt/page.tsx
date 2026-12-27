@@ -155,12 +155,6 @@ export default function JLPTPage() {
             Latihan Soal JLPT
           </h2>
         </div>
-        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
-          Pilih level yang ingin kamu latih. Setiap level memiliki kumpulan soal
-          Kosakata, Tata Bahasa, Membaca, dan Mendengar. Level terbuka seiring
-          progres belajarmu: N4 setelah mencapai Bab 26, N3 setelah semua bab
-          Minna no Nihongo selesai.
-        </p>
         {guestLoginRequired === true && (
           <p className="mt-2 text-xs text-[rgb(var(--fp-gold-bright))]">
             Sebagai tamu kamu bisa mencoba Set 1 N5. Masuk dengan Google untuk

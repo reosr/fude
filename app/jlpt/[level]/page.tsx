@@ -300,11 +300,6 @@ export default function JLPTLevelPage() {
           </h2>
         </div>
 
-        <p className="mt-2 max-w-3xl text-[rgb(var(--fp-muted))] text-sm leading-relaxed">
-          Pilih set ujian di bawah ini. Soal dikelompokkan menjadi Kosakata,
-          Tata Bahasa, Membaca, dan Mendengar. Untuk N5 dan N4, timer mengikuti
-          tiga sesi JLPT: Kosakata, Tata Bahasa + Membaca, lalu Mendengar.
-        </p>
         {(level === "N5" || level === "N4") && (
           <p className="mt-2 text-xs text-[rgb(var(--fp-gold-bright))]">
             {level === "N5"

@@ -66,12 +66,7 @@ export default function BentukKata() {
 
   return (
     <div className="space-y-6 pb-10">
-      <div>
-        <h2 className="text-3xl font-bold text-[#EAE6DD]">Bentuk Kata Kerja</h2>
-        <p className="text-[#A3A099] text-sm mt-1">
-          Kamus lengkap perubahan kata kerja (Konjugasi).
-        </p>
-      </div>
+      <h2 className="text-3xl font-bold text-[#EAE6DD]">Bentuk Kata Kerja</h2>
 
       <div className="relative">
         <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">

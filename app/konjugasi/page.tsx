@@ -1013,7 +1013,6 @@ return (
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h2 className="text-3xl font-bold text-[#EAE6DD]">Kamus Konjugasi</h2>
-          <p className="text-[#A3A099] text-sm mt-1">Pelajari tiga kelompok kata kerja: Godan (kelompok I), Ichidan (kelompok II), dan kata kerja tidak beraturan (kelompok III), termasuk pola 〜ている.</p>
         </div>
       </div>
 

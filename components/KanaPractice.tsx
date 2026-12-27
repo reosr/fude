@@ -334,7 +334,6 @@ export default function KanaPractice({
             role="dialog"
             aria-modal="true"
             aria-labelledby="kana-practice-title"
-            aria-describedby="kana-practice-description"
             onClick={(event) => event.stopPropagation()}
             className="my-auto max-h-[94vh] max-h-[94dvh] w-full max-w-xl overflow-y-auto overscroll-contain rounded-3xl border border-[#60443A] bg-[linear-gradient(145deg,#241D1A,#151312)] p-4 shadow-[0_28px_100px_rgba(0,0,0,0.65)] sm:p-6"
           >
@@ -349,13 +348,6 @@ export default function KanaPractice({
                 >
                   Latihan {title}
                 </h2>
-                <p
-                  id="kana-practice-description"
-                  className="mt-1 max-w-sm text-xs leading-5 text-[#A3A099]"
-                >
-                  Tebak bacaan setiap karakter. Soal terus berlanjut sampai kamu
-                  memilih berhenti.
-                </p>
               </div>
               <button
                 type="button"

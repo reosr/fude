@@ -682,9 +682,6 @@ export default function LatihanKosakataPage() {
             FUDE • LATIHAN KOSAKATA
           </p>
           <h1 className="lvk-title mt-2 text-3xl font-black leading-tight md:text-4xl">Latihan Kosakata</h1>
-          <p className="mt-2 max-w-xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
-            Tebak arti kosakata dari bab yang sudah terbuka. Pilih jawaban, jaga streak, dan dengar pengucapannya.
-          </p>
           <div className="mt-5 grid max-w-md grid-cols-3 gap-2.5">
             <StatChip label="Benar" value={score} icon={<Check size={13} />} color="rgb(var(--fp-success))" />
             <StatChip label="Streak" value={streak} icon={<Flame size={13} className={streak >= 3 ? "lvk-flame" : ""} />} color="rgb(var(--fp-accent))" />

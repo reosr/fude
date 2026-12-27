@@ -841,9 +841,6 @@ export default function Profil() {
           <h1 className="text-2xl md:text-3xl font-black text-[rgb(var(--fp-text))] mt-1">
             旅人の記録
           </h1>
-          <p className="text-xs text-[rgb(var(--fp-dim))] mt-1 tracking-wider">
-            CATATAN PERJALANAN PEMAIN
-          </p>
         </div>
 
         <div className="flex shrink-0 items-center gap-3">

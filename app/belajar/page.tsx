@@ -693,7 +693,6 @@ const playAudio = () => {
           <div className="relative z-10">
             <p className="bmap-kicker">PETA BELAJAR</p>
             <h2 className="bmap-title">Peta Belajar 👋</h2>
-            <p className="bmap-sub">Pilih tingkat level untuk mulai belajar.</p>
           </div>
           <div className="bmap-badge-wrap"><LevelBadge currentBab={currentBab} /></div>
         </div>
