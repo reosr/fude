@@ -1,4 +1,5 @@
 import { getAuraFps } from "./device-tier";
+import { setPerfSlow } from "./perf-flag";
 
 /**
  * Satu penjadwal requestAnimationFrame untuk semua aura/efek bingkai.
@@ -27,10 +28,7 @@ function currentFps(): number {
 }
 
 function applySlowFlag() {
-  if (typeof document === "undefined") return;
-  const root = document.documentElement;
-  if (level >= 2) root.dataset.fudeSlow = "true";
-  else delete root.dataset.fudeSlow;
+  setPerfSlow("aura", level >= 2);
 }
 
 function resetGovernor() {

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { setPerfSlow } from "@/lib/perf-flag";
 
 const ANIMATED_SELECTOR = [
   ".animate-orb-1",
@@ -82,6 +83,80 @@ export default function AnimationOptimizer() {
         element.classList.remove("is-anim-paused");
       });
       delete html.dataset.animPaused;
+    };
+  }, []);
+
+  // Sampler FPS global: hanya mengukur 40 frame lalu jeda, supaya murah.
+  // Kalau rata-rata frame > 24ms (di bawah ~42fps) selama 2 sampel, aktifkan mode hemat.
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    let stopped = false;
+    let raf = 0;
+    let timer = 0;
+    let slow = false;
+    let bad = 0;
+    let good = 0;
+
+    const sample = () => {
+      if (stopped || document.hidden) return;
+      let frames = 0;
+      let last = 0;
+      let sum = 0;
+
+      const tick = (now: number) => {
+        if (stopped || document.hidden) return;
+        if (last > 0) {
+          const dt = now - last;
+          if (dt > 0 && dt < 100) {
+            sum += dt;
+            frames++;
+          }
+        }
+        last = now;
+        if (frames < 40) {
+          raf = requestAnimationFrame(tick);
+          return;
+        }
+        const avg = sum / frames;
+        if (avg > 24) {
+          bad++;
+          good = 0;
+        } else if (avg < 19) {
+          good++;
+          bad = 0;
+        }
+        if (!slow && bad >= 2) {
+          slow = true;
+          setPerfSlow("fps", true);
+        } else if (slow && good >= 3) {
+          slow = false;
+          setPerfSlow("fps", false);
+        }
+        timer = window.setTimeout(sample, 1200);
+      };
+      raf = requestAnimationFrame(tick);
+    };
+
+    const onVisibility = () => {
+      if (document.hidden) {
+        cancelAnimationFrame(raf);
+        window.clearTimeout(timer);
+      } else {
+        window.clearTimeout(timer);
+        sample();
+      }
+    };
+
+    document.addEventListener("visibilitychange", onVisibility);
+    sample();
+
+    return () => {
+      stopped = true;
+      cancelAnimationFrame(raf);
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", onVisibility);
+      setPerfSlow("fps", false);
     };
   }, []);
 
