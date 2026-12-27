@@ -14,7 +14,7 @@
 .ar-card.is-front{box-shadow:0 0 45px rgb(var(--c)/.85),inset 0 0 30px rgb(var(--c)/.4)}
 .ar-card.is-front .ar-card__kanji{text-shadow:0 0 24px rgb(var(--c))}
 .ar-floor{position:absolute;left:50%;bottom:-200px;width:520px;height:520px;translate:-50% 0;transform:rotateX(76deg);border-radius:50%;border:3px double rgb(var(--tone));background:repeating-radial-gradient(transparent 0 38px,rgb(var(--tone)/.4) 40px,transparent 42px),repeating-conic-gradient(rgb(var(--tone)/.25) 0 2deg,transparent 2deg 15deg);animation:ar-floor 20s linear infinite}
-.ar-beam{position:absolute;left:50%;bottom:30px;width:170px;height:100%;translate:-50% 0;background:linear-gradient(transparent,rgb(var(--tone)/.3));filter:blur(18px)}
+.ar-beam{position:absolute;left:50%;bottom:30px;width:170px;height:100%;translate:-50% 0;background:radial-gradient(50% 78% at 50% 100%,rgb(var(--tone)/.3),transparent 72%);pointer-events:none}
 .ar-spark{position:absolute;bottom:0;width:4px;height:4px;border-radius:50%;background:rgb(var(--tone));box-shadow:0 0 10px 2px rgb(var(--tone));animation:ar-rise linear infinite;pointer-events:none}
 .ar-info{margin-top:10px;animation:ar-pop .4s ease-out}
 .ar-info strong{font-size:1.4rem}.ar-info p{font-size:.875rem;color:rgb(var(--fp-muted))}
@@ -29,3 +29,6 @@
 @keyframes ar-rise{from{transform:translateY(0);opacity:1}to{transform:translateY(-340px);opacity:0}}
 @keyframes ar-pop{from{opacity:0;transform:translateY(12px) scale(.94)}}
 @media (prefers-reduced-motion:reduce){.ar *{animation:none!important}.prof-hero{transform:none!important}}
+html[data-fude-tier="low"] .ar-vortex,html[data-fude-tier="low"] .ar-floor,
+html[data-fude-slow="true"] .ar-vortex,html[data-fude-slow="true"] .ar-floor{animation:none}
+html[data-fude-tier="low"] .ar-spark,html[data-fude-slow="true"] .ar-spark{display:none}

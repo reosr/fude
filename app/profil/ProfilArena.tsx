@@ -9,37 +9,79 @@ type Track = { id: string; tab: string; kanji: string; sub: string; value: numbe
 export default function ProfilArena({ stats, tracks, onOpenFrames }: { stats: Stat[]; tracks: Track[]; onOpenFrames: () => void }) {
   const ring = useRef<HTMLDivElement>(null);
   const spin = useRef({ angle: 0, speed: 0, target: null as number | null, drag: false, x: 0, moved: 0 });
+  const frame = useRef(0);
+  const running = useRef(false);
+  const frontRef = useRef(0);
+  const drawnRef = useRef("");
   const [front, setFront] = useState(0);
   const [open, setOpen] = useState(0);
 
-  useEffect(() => {
+  // Loop hanya berjalan saat ada gerakan (drag, sisa momentum, atau animasi ke
+  // kartu tujuan) lalu berhenti sendiri saat diam supaya tidak memanggil rAF
+  // dan setFront tiap frame terus-menerus.
+  const startLoop = () => {
+    if (running.current) return;
+    running.current = true;
     const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let frame = 0;
     const tick = () => {
       const m = spin.current;
-      if (!m.drag) {
-        if (m.target !== null) m.angle += (m.target - m.angle) * (calm ? 1 : 0.09);
-        else {
-          m.angle += m.speed;
-          m.speed *= 0.95;
-          // berhenti berputar: tempelkan ke kartu terdekat
-          if (Math.abs(m.speed) < 0.25) m.target = Math.round(m.angle / 60) * 60;
+      let active = false;
+      if (m.drag) {
+        active = true;
+      } else if (m.target !== null) {
+        const diff = m.target - m.angle;
+        if (Math.abs(diff) < 0.05) {
+          m.angle = m.target;
+          m.target = null;
+        } else {
+          m.angle += diff * (calm ? 1 : 0.09);
+          active = true;
         }
+      } else {
+        m.angle += m.speed;
+        m.speed *= 0.95;
+        // berhenti berputar: tempelkan ke kartu terdekat
+        if (Math.abs(m.speed) < 0.25) {
+          m.speed = 0;
+          m.target = Math.round(m.angle / 60) * 60;
+        }
+        active = true;
       }
-      if (ring.current) ring.current.style.transform = `rotateY(${m.angle}deg)`;
-      setFront(((Math.round(-m.angle / 60) % 6) + 6) % 6);
-      frame = requestAnimationFrame(tick);
+      const transform = `rotateY(${m.angle}deg)`;
+      if (ring.current && drawnRef.current !== transform) {
+        ring.current.style.transform = transform;
+        drawnRef.current = transform;
+      }
+      const nextFront = ((Math.round(-m.angle / 60) % 6) + 6) % 6;
+      if (frontRef.current !== nextFront) {
+        frontRef.current = nextFront;
+        setFront(nextFront);
+      }
+      if (active) {
+        frame.current = requestAnimationFrame(tick);
+      } else {
+        running.current = false;
+        frame.current = 0;
+      }
     };
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
+    frame.current = requestAnimationFrame(tick);
+  };
+
+  useEffect(() => () => {
+    if (frame.current) cancelAnimationFrame(frame.current);
+    running.current = false;
   }, []);
 
   const goTo = (i: number) => {
     const m = spin.current;
     const base = -i * 60;
     m.target = base + Math.round((m.angle - base) / 360) * 360;
+    startLoop();
   };
-  const release = () => { spin.current.drag = false; };
+  const release = () => {
+    spin.current.drag = false;
+    startLoop();
+  };
   const now = stats[front];
 
   return (
@@ -56,7 +98,10 @@ export default function ProfilArena({ stats, tracks, onOpenFrames }: { stats: St
         <p className="ar-hint">Lempar ke samping untuk memutar</p>
         <div
           className="ar-stage"
-          onPointerDown={(e) => { Object.assign(spin.current, { drag: true, x: e.clientX, speed: 0, target: null, moved: 0 }); }}
+          onPointerDown={(e) => {
+            Object.assign(spin.current, { drag: true, x: e.clientX, speed: 0, target: null, moved: 0 });
+            startLoop();
+          }}
           onPointerMove={(e) => {
             const m = spin.current;
             if (!m.drag) return;
