@@ -1561,7 +1561,8 @@ export default function GachaFxCanvas({
     if (sfx) stopCharge = startChargeSfx(rarityIndex, chargeSeconds);
 
     let raf = 0;
-    const start = performance.now();
+    let start = performance.now();
+    let hiddenAt = 0;
     const hold = 0.08;
     let skip = 0;
     let last = start;
@@ -1595,11 +1596,28 @@ export default function GachaFxCanvas({
       }
       raf = requestAnimationFrame(loop);
     };
-    raf = requestAnimationFrame(loop);
+    const onVisibility = () => {
+      if (document.hidden) {
+        if (!hiddenAt) hiddenAt = performance.now();
+        if (raf) cancelAnimationFrame(raf);
+        raf = 0;
+      } else if (hiddenAt) {
+        // Lanjutkan dari posisi terakhir: geser start & last sebesar durasi tab tersembunyi.
+        const delta = performance.now() - hiddenAt;
+        hiddenAt = 0;
+        start += delta;
+        last += delta;
+        raf = requestAnimationFrame(loop);
+      }
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    if (!document.hidden) raf = requestAnimationFrame(loop);
+    else hiddenAt = performance.now();
     const stopFallback = fallback((chargeSeconds + 1.5) * 1000);
 
     return () => {
       cancelAnimationFrame(raf);
+      document.removeEventListener("visibilitychange", onVisibility);
       stopFallback();
       stopCharge?.();
       if (hitTimer) window.clearTimeout(hitTimer);
