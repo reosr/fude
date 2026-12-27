@@ -70,6 +70,9 @@ export async function POST(request: Request) {
       : "";
 
   const userId = await getSessionUserId();
+  if (!userId) {
+    return jsonError(401, "LOGIN_REQUIRED");
+  }
 
   let service;
   try {
@@ -78,22 +81,20 @@ export async function POST(request: Request) {
     return jsonError(503, "FEEDBACK_UNAVAILABLE");
   }
 
-  let email: string | null = null;
-  if (userId) {
-    try {
-      if (await isEconomyAdmin(userId)) {
-        return jsonError(403, "ADMIN_FORBIDDEN");
-      }
-    } catch {
-      return jsonError(503, "FEEDBACK_UNAVAILABLE");
+  try {
+    if (await isEconomyAdmin(userId)) {
+      return jsonError(403, "ADMIN_FORBIDDEN");
     }
+  } catch {
+    return jsonError(503, "FEEDBACK_UNAVAILABLE");
+  }
 
-    try {
-      const { data } = await service.auth.admin.getUserById(userId);
-      email = data.user?.email ?? null;
-    } catch {
-      email = null;
-    }
+  let email: string | null = null;
+  try {
+    const { data } = await service.auth.admin.getUserById(userId);
+    email = data.user?.email ?? null;
+  } catch {
+    email = null;
   }
 
   try {

@@ -13,6 +13,7 @@ import { createClient } from "@/lib/supabase/client";
 type AdminAccessContextValue = {
   isAdmin: boolean;
   isLoading: boolean;
+  isAuthenticated: boolean;
 };
 
 type AuthState = {
@@ -30,6 +31,7 @@ type AdminCheck = {
 const AdminAccessContext = createContext<AdminAccessContextValue>({
   isAdmin: false,
   isLoading: true,
+  isAuthenticated: false,
 });
 
 export function AdminAccessProvider({ children }: { children: ReactNode }) {
@@ -127,10 +129,11 @@ export function AdminAccessProvider({ children }: { children: ReactNode }) {
   const isAdmin = Boolean(checkMatchesCurrentUser && adminCheck?.isAdmin);
   const isLoading =
     !authState.ready || Boolean(authState.userId && !checkMatchesCurrentUser);
+  const isAuthenticated = authState.ready && authState.userId !== null;
 
   const value = useMemo(
-    () => ({ isAdmin, isLoading }),
-    [isAdmin, isLoading]
+    () => ({ isAdmin, isLoading, isAuthenticated }),
+    [isAdmin, isLoading, isAuthenticated]
   );
 
   return (

@@ -2,9 +2,11 @@
 
 import {
   useEffect,
+  useRef,
   useState,
   useSyncExternalStore,
   type FormEvent,
+  type KeyboardEvent,
 } from "react";
 import { usePathname } from "next/navigation";
 import { MessageSquarePlus, Send, X } from "lucide-react";
@@ -14,6 +16,12 @@ const MAX_MESSAGE_LENGTH = 2000;
 const JLPT_EXAM_PATTERN = /^\/jlpt\/[^/]+\/[^/]+$/;
 const subscribeNoop = () => () => {};
 
+type ChatMessage = {
+  id: number;
+  role: "user" | "system";
+  text: string;
+};
+
 function isHiddenPath(pathname: string | null): boolean {
   if (!pathname) return true;
   if (pathname === "/admin" || pathname.startsWith("/admin/")) return true;
@@ -22,7 +30,7 @@ function isHiddenPath(pathname: string | null): boolean {
 
 export default function FeedbackButton() {
   const pathname = usePathname();
-  const { isAdmin, isLoading } = useAdminAccess();
+  const { isAdmin, isLoading, isAuthenticated } = useAdminAccess();
   const hydrated = useSyncExternalStore(
     subscribeNoop,
     () => true,
@@ -30,28 +38,53 @@ export default function FeedbackButton() {
   );
   const [open, setOpen] = useState(false);
   const [message, setMessage] = useState("");
+  const [conversation, setConversation] = useState<ChatMessage[]>([]);
   const [sending, setSending] = useState(false);
-  const [sent, setSent] = useState(false);
   const [error, setError] = useState("");
+  const nextIdRef = useRef(0);
+  const formRef = useRef<HTMLFormElement | null>(null);
+  const inputRef = useRef<HTMLTextAreaElement | null>(null);
+  const endRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     if (!open) return;
 
-    const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpen(false);
+    const handleKeyDown = (event: globalThis.KeyboardEvent) => {
+      if (event.key === "Escape" && !sending) setOpen(false);
     };
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [open]);
+  }, [open, sending]);
 
-  if (!hydrated || isLoading || isAdmin || isHiddenPath(pathname)) return null;
+  useEffect(() => {
+    if (!open) return;
+    endRef.current?.scrollIntoView({ block: "end" });
+  }, [open, conversation, sending]);
+
+  if (
+    !hydrated ||
+    isLoading ||
+    isAdmin ||
+    !isAuthenticated ||
+    isHiddenPath(pathname)
+  ) {
+    return null;
+  }
+
+  const resizeComposer = () => {
+    const el = inputRef.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = Math.min(el.scrollHeight, 128) + "px";
+  };
 
   const openModal = () => {
     setMessage("");
+    setConversation([]);
     setError("");
-    setSent(false);
     setSending(false);
+    nextIdRef.current = 0;
     setOpen(true);
   };
 
@@ -62,6 +95,8 @@ export default function FeedbackButton() {
 
   const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (sending) return;
+
     const trimmed = message.trim();
     if (!trimmed) {
       setError("Tulis masukan dulu.");
@@ -93,21 +128,48 @@ export default function FeedbackButton() {
         if (code === "RATE_LIMITED") {
           setError("Terlalu banyak masukan. Coba lagi nanti.");
         } else if (code === "INVALID_FEEDBACK_MESSAGE") {
-          setError("Masukan perlu 1â€“2000 karakter.");
+          setError("Masukan perlu 1–2000 karakter.");
         } else if (code === "ADMIN_FORBIDDEN") {
           setError("Admin tidak bisa mengirim masukan.");
+        } else if (code === "LOGIN_REQUIRED") {
+          setError("Sesi berakhir. Masuk lagi dulu.");
         } else {
           setError("Masukan belum terkirim. Coba lagi.");
         }
         return;
       }
 
+      setConversation((previous) => [
+        ...previous,
+        { id: (nextIdRef.current += 1), role: "user", text: trimmed },
+        {
+          id: (nextIdRef.current += 1),
+          role: "system",
+          text: "Masukan terkirim.",
+        },
+      ]);
       setMessage("");
-      setSent(true);
+      if (inputRef.current) {
+        inputRef.current.style.height = "auto";
+        inputRef.current.focus();
+      }
     } catch {
       setError("Masukan belum terkirim. Coba lagi.");
     } finally {
       setSending(false);
+    }
+  };
+
+  const handleComposerKeyDown = (
+    event: KeyboardEvent<HTMLTextAreaElement>
+  ) => {
+    if (
+      event.key === "Enter" &&
+      !event.shiftKey &&
+      !event.nativeEvent.isComposing
+    ) {
+      event.preventDefault();
+      if (!sending && message.trim()) formRef.current?.requestSubmit();
     }
   };
 
@@ -125,7 +187,7 @@ export default function FeedbackButton() {
 
       {open && (
         <div
-          className="fixed inset-0 z-[150] flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-[150] flex items-end justify-center bg-black/60 backdrop-blur-sm sm:items-center sm:p-4"
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) closeModal();
           }}
@@ -134,69 +196,117 @@ export default function FeedbackButton() {
             role="dialog"
             aria-modal="true"
             aria-labelledby="fude-feedback-title"
-            className="w-full max-w-md rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface)] p-5 text-[var(--fude-text)] shadow-[0_24px_80px_rgba(0,0,0,0.55)]"
+            className="flex h-[min(78dvh,560px)] w-full max-w-md flex-col overflow-hidden rounded-t-2xl border border-[var(--fude-border)] bg-[var(--fude-surface)] text-[var(--fude-text)] shadow-[0_24px_80px_rgba(0,0,0,0.55)] sm:h-[560px] sm:rounded-2xl"
           >
-            <div className="flex items-center justify-between gap-3">
-              <h2 id="fude-feedback-title" className="text-base font-bold">
-                Kirim masukan
-              </h2>
+            <header className="flex items-center justify-between gap-3 border-b border-[var(--fude-border)] px-4 py-3">
+              <div className="flex items-center gap-2.5">
+                <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]">
+                  <MessageSquarePlus size={17} />
+                </span>
+                <h2 id="fude-feedback-title" className="text-sm font-bold">
+                  Masukan
+                </h2>
+              </div>
               <button
                 type="button"
                 onClick={closeModal}
                 aria-label="Tutup"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-lg text-[var(--fude-text-muted)] transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-text)]"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full text-[var(--fude-text-muted)] transition-colors hover:bg-[var(--fude-surface-raised)] hover:text-[var(--fude-text)]"
               >
                 <X size={18} />
               </button>
+            </header>
+
+            <div
+              role="log"
+              aria-live="polite"
+              aria-label="Percakapan masukan"
+              className="flex-1 space-y-3 overflow-y-auto px-4 py-4"
+            >
+              {conversation.length === 0 && !sending ? (
+                <div className="flex h-full items-center justify-center">
+                  <p className="text-xs text-[var(--fude-text-muted)]">
+                    Belum ada pesan.
+                  </p>
+                </div>
+              ) : (
+                conversation.map((item) => (
+                  <div
+                    key={item.id}
+                    className={
+                      "flex " +
+                      (item.role === "user" ? "justify-end" : "justify-start")
+                    }
+                  >
+                    <div
+                      className={
+                        "max-w-[85%] whitespace-pre-wrap break-words rounded-2xl border px-3.5 py-2.5 text-sm leading-6 " +
+                        (item.role === "user"
+                          ? "rounded-br-md border-[var(--fude-border)] bg-[var(--fude-surface-raised)] text-[var(--fude-text)]"
+                          : "rounded-bl-md border-[var(--fude-border)] bg-[var(--fude-surface-nav)] text-[var(--fude-text-muted)]")
+                      }
+                    >
+                      {item.text}
+                    </div>
+                  </div>
+                ))
+              )}
+
+              {sending && (
+                <div className="flex justify-end">
+                  <div className="max-w-[85%] rounded-2xl rounded-br-md border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-3.5 py-2.5 text-sm leading-6 text-[var(--fude-text-muted)]">
+                    Mengirim...
+                  </div>
+                </div>
+              )}
+              <div ref={endRef} />
             </div>
 
-            {sent ? (
-              <div className="mt-4 space-y-4">
-                <p role="status" className="text-sm text-[var(--fude-text)]">
-                  Masukan terkirim.
-                </p>
-                <button
-                  type="button"
-                  onClick={closeModal}
-                  className="inline-flex min-h-11 w-full items-center justify-center rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-4 text-sm font-bold text-[var(--fude-text)] transition-colors hover:bg-[var(--fude-surface-nav)]"
+            <form
+              ref={formRef}
+              onSubmit={submit}
+              className="border-t border-[var(--fude-border)] p-3"
+            >
+              {error && (
+                <p
+                  role="alert"
+                  className="mb-2 px-1 text-xs leading-5 text-red-400"
                 >
-                  Tutup
-                </button>
-              </div>
-            ) : (
-              <form onSubmit={submit} className="mt-4 space-y-3">
+                  {error}
+                </p>
+              )}
+              <div className="flex items-end gap-2">
                 <textarea
+                  ref={inputRef}
                   value={message}
+                  autoFocus
                   onChange={(event) => {
                     setMessage(event.target.value);
                     if (error) setError("");
+                    resizeComposer();
                   }}
+                  onKeyDown={handleComposerKeyDown}
                   maxLength={MAX_MESSAGE_LENGTH}
-                  rows={5}
+                  rows={1}
                   placeholder="Tulis masukan..."
-                  aria-label="Isi masukan"
-                  className="w-full resize-y rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] p-3 text-sm text-[var(--fude-text)] outline-none focus:border-[var(--fude-primary)] focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]/40"
+                  aria-label="Tulis masukan"
+                  className="max-h-32 min-h-11 flex-1 resize-none overflow-y-auto rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-3.5 py-3 text-sm leading-5 text-[var(--fude-text)] outline-none focus:border-[var(--fude-primary)] focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)]/40"
                 />
-                <div className="flex items-center justify-between gap-3">
-                  <span className="text-[11px] tabular-nums text-[var(--fude-text-muted)]">
-                    {message.length}/{MAX_MESSAGE_LENGTH}
-                  </span>
-                  {error && (
-                    <p role="alert" className="text-right text-xs text-red-400">
-                      {error}
-                    </p>
-                  )}
-                </div>
                 <button
                   type="submit"
+                  aria-label="Kirim masukan"
                   disabled={sending || !message.trim()}
-                  className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] px-4 text-sm font-bold text-[var(--fude-text)] transition-colors hover:bg-[var(--fude-surface-nav)] disabled:cursor-not-allowed disabled:opacity-50"
+                  className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] text-[var(--fude-text)] transition-colors hover:bg-[var(--fude-surface-nav)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fude-primary)] disabled:cursor-not-allowed disabled:opacity-50"
                 >
-                  <Send size={15} />
-                  {sending ? "Mengirim..." : "Kirim"}
+                  <Send size={17} />
                 </button>
-              </form>
-            )}
+              </div>
+              <div className="mt-1.5 flex items-center justify-between px-1 text-[10px] tabular-nums text-[var(--fude-text-muted)]">
+                <span>
+                  {message.length}/{MAX_MESSAGE_LENGTH}
+                </span>
+              </div>
+            </form>
           </section>
         </div>
       )}
