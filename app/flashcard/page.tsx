@@ -1,7 +1,5 @@
 "use client";
 
-import Image from "next/image";
-
 import Link from "next/link";
 import { useState, useEffect, useRef, useLayoutEffect, useCallback, type ReactNode } from "react";
 import { getUnlockedVocab, resolveVocabTrack, type VocabItem } from "../../lib/vocab";
@@ -19,43 +17,19 @@ import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useAudioSpeed } from "@/components/AudioSpeedProvider";
 import BackButton from "@/components/BackButton";
 import { assetUrl } from "@/lib/asset-url";
+import "./flashcard.css";
 
 const KanjiStroke = dynamic(() => import("../../components/KanjiStroke"), { ssr: false });
 const KanaStroke = dynamic(() => import("../../components/KanaStroke"), { ssr: false });
 
-const bgImages = [
-  "https://images.unsplash.com/photo-1528360983277-13d401cdc186?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1522383225653-ed111181a951?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1554797589-7241bb691973?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1480796927426-f609979314bd?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1578632767115-351597cf2477?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1533050487297-09b450131914?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1492571350019-22de08371fd3?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1512418490979-92798cec1380?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1493780474015-ba834fd0ce2f?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1528164344705-47542687000d?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1493857671505-72967e2e2760?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1532236204992-f5e85c024202?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1522383225653-ed111181a951?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1554797589-7241bb691973?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1480796927426-f609979314bd?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1578632767115-351597cf2477?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?q=75&w=400&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?q=75&w=400&auto=format&fit=crop"
-];
-
+// Latar kartu memakai pola CSS murni yang dipilih deterministik dari kata,
+// jadi tiap kata punya corak tetap tanpa memuat gambar dari internet.
+const FC_PATTERN_COUNT = 6;
+function fcPattern(key: string): string {
+  let hash = 0;
+  for (let i = 0; i < key.length; i += 1) hash = (hash * 31 + key.charCodeAt(i)) >>> 0;
+  return `fude-fc-pat--${hash % FC_PATTERN_COUNT}`;
+}
 
 // Mengecilkan isi (mis. kotak stroke) otomatis supaya muat di ruang yang tersedia.
 // Di ruang yang cukup (desktop) skalanya tetap 1, jadi tampilan tidak berubah.
@@ -213,7 +187,7 @@ export default function Flashcard() {
   const [isFlipped, setIsFlipped] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
   const [trackReady, setTrackReady] = useState(false);
-  
+
   const [memorized, setMemorized] = useState<string[]>([]);
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
   const [sourceFilter, setSourceFilter] = useState<VocabTrack | "n3" | "practical">("minna");
@@ -235,21 +209,11 @@ export default function Flashcard() {
   const [isAutoPlay, setIsAutoPlay] = useState(true);
   const [isHovered, setIsHovered] = useState(false);
   const [isWindowFocused, setIsWindowFocused] = useState(true);
-  
-  const [isAdvancing, setIsAdvancing] = useState(false);
-  const [isRewinding, setIsRewinding] = useState(false); 
-  const [swipeDir, setSwipeDir] = useState<"left" | "right">("left"); 
-  
-  const [imageMap, setImageMap] = useState<Record<string, string>>({});
 
-  // Muat semua gambar latar lebih awal supaya pergantian kartu/filter tidak
-  // menampilkan kotak kosong sebentar ("kedip").
-  useEffect(() => {
-    bgImages.forEach((src) => {
-      const img = new window.Image();
-      img.src = src;
-    });
-  }, []);
+  const [isAdvancing, setIsAdvancing] = useState(false);
+  const [isRewinding, setIsRewinding] = useState(false);
+  const [swipeDir, setSwipeDir] = useState<"left" | "right">("left");
+
   const [undoKey, setUndoKey] = useState<string | null>(null);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const speakTokenRef = useRef(0);
@@ -258,77 +222,59 @@ export default function Flashcard() {
 
   const TIMER_FRONT = 5;
   const TIMER_BACK = 5;
-  const [timeLeft, setTimeLeft] = useState(TIMER_FRONT * 20); 
+  const [timeLeft, setTimeLeft] = useState(TIMER_FRONT * 20);
 
-  
-useEffect(() => {
-  const requestedCategory = new URLSearchParams(window.location.search).get("category");
-  const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
-  if (practicalCategory) {
-    setCategoryFilter(practicalCategory.id);
-    setSourceFilter("practical");
-  } else {
-    setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
-  }
-  setTrackReady(true);
-}, []);
-
-useEffect(() => {
-  if (!trackReady) return;
-  let active = true;
-  const loadData = async () => {
-    // Keep Flashcard mounted so SlidingTabs can animate between tracks.
-    try {
-      // Ganti jalur: beri waktu penanda tab bergeser dulu sebelum memuat 1.700+ kartu
-      // (pemuatan awal tidak ditunda).
-      if (hasLoadedOnceRef.current) {
-        await new Promise<void>((resolve) => window.setTimeout(resolve, TAB_ANIMATION_MS + 50));
-        if (!active) return;
-      }
-      const resolvedSource = resolveVocabTrack(sourceFilter, unlockAll);
-      const result = await getUnlockedVocab(unlockAll ? 50 : getProgress(), {
-        track: resolvedSource,
-        practicalCategoryId: categoryFilter,
-        includeLocked: unlockAll,
-      });
-      if (!active) return;
-      setN3Count(result.counts?.n3 ?? 0);
-      setMemorized(await getMemorizedVocabKeys(result.items));
-
-      const stableOrder = [...result.items].sort((a, b) => a.kanji.localeCompare(b.kanji));
-      // Pilih gambar secara deterministik dari kata, supaya foto tidak berganti
-      // (dan berkedip) setiap kali filter berubah atau halaman dimuat ulang.
-      const imageFor = (key: string) => {
-        let hash = 0;
-        for (let i = 0; i < key.length; i += 1) hash = (hash * 31 + key.charCodeAt(i)) >>> 0;
-        return bgImages[hash % bgImages.length];
-      };
-      const newMap: Record<string, string> = {};
-      stableOrder.forEach((v) => {
-        const key = `${v.kanji}-${v.kana}`;
-        newMap[key] = imageFor(key);
-      });
-      setImageMap(newMap);
-
-      const shuffled = [...result.items]
-        .sort(() => Math.random() - 0.5)
-        .map((v) => ({ ...v, uid: `${v.kanji}-${v.kana}` }));
-      setDeck(shuffled);
-      setDeckKey({ source: resolvedSource, category: categoryFilter });
-    } catch (error) {
-      console.error("Gagal memuat Flashcard:", error);
-    } finally {
-      if (active) {
-        hasLoadedOnceRef.current = true;
-        setIsLoaded(true);
-      }
+  useEffect(() => {
+    const requestedCategory = new URLSearchParams(window.location.search).get("category");
+    const practicalCategory = practicalVocabData.find((category) => category.id === requestedCategory);
+    if (practicalCategory) {
+      setCategoryFilter(practicalCategory.id);
+      setSourceFilter("practical");
+    } else {
+      setSourceFilter(resolveVocabTrack(getActiveVocabularyTrack()));
     }
-  };
-  void loadData();
-  return () => { active = false; };
-}, [unlockAll, sourceFilter, categoryFilter, trackReady]);
+    setTrackReady(true);
+  }, []);
 
+  useEffect(() => {
+    if (!trackReady) return;
+    let active = true;
+    const loadData = async () => {
+      // Keep Flashcard mounted so SlidingTabs can animate between tracks.
+      try {
+        // Ganti jalur: beri waktu penanda tab bergeser dulu sebelum memuat 1.700+ kartu
+        // (pemuatan awal tidak ditunda).
+        if (hasLoadedOnceRef.current) {
+          await new Promise<void>((resolve) => window.setTimeout(resolve, TAB_ANIMATION_MS + 50));
+          if (!active) return;
+        }
+        const resolvedSource = resolveVocabTrack(sourceFilter, unlockAll);
+        const result = await getUnlockedVocab(unlockAll ? 50 : getProgress(), {
+          track: resolvedSource,
+          practicalCategoryId: categoryFilter,
+          includeLocked: unlockAll,
+        });
+        if (!active) return;
+        setN3Count(result.counts?.n3 ?? 0);
+        setMemorized(await getMemorizedVocabKeys(result.items));
 
+        const shuffled = [...result.items]
+          .sort(() => Math.random() - 0.5)
+          .map((v) => ({ ...v, uid: `${v.kanji}-${v.kana}` }));
+        setDeck(shuffled);
+        setDeckKey({ source: resolvedSource, category: categoryFilter });
+      } catch (error) {
+        console.error("Gagal memuat Flashcard:", error);
+      } finally {
+        if (active) {
+          hasLoadedOnceRef.current = true;
+          setIsLoaded(true);
+        }
+      }
+    };
+    void loadData();
+    return () => { active = false; };
+  }, [unlockAll, sourceFilter, categoryFilter, trackReady]);
 
   // Shortcut keyboard: ← → pindah kartu, Spasi balik kartu, M tandai hafal.
   useEffect(() => {
@@ -555,47 +501,48 @@ useEffect(() => {
   if (filteredDeck.length === 0) return (
     <>
     {mobileBackControl}
-    <div className="mx-auto mt-10 flex max-w-md flex-col items-center gap-4 rounded-2xl border border-[#33312E] bg-[#1E1D1B]/80 p-6 text-center">
-      <p className="text-sm leading-relaxed text-[#C5C0B7]">
-        {deck.length === 0
-          ? "Belum ada kosakata yang terbuka."
-          : sourceDeck.length === 0
-            ? "Belum ada kosakata yang terbuka untuk jalur ini. Coba pilih jalur lain atau buka materi terlebih dahulu."
-            : typeFilteredDeck.length === 0
-              ? "Belum ada kartu untuk jenis kata ini di jalur ini."
-              : selectedPracticalCategory
-                ? `Semua kartu dalam kategori ${selectedPracticalCategory.label} sudah kamu hafal. Hebat!`
-                : "Semua kartu di jalur ini sudah kamu hafal! Hebat!"}
-      </p>
-      <div className="flex flex-wrap items-center justify-center gap-2">
-        {wordTypeFilter !== "all" && (
-          <button
-            type="button"
-            onClick={() => {
-              setWordTypeFilter("all");
-              setCurrentIndex(0);
-              setIsFlipped(false);
-            }}
-            className="rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
-          >
-            Tampilkan semua jenis kata
-          </button>
-        )}
-        {categoryFilter && (
-          <button
-            type="button"
-            onClick={handleBackToAllCards}
-            className="hidden md:inline-flex rounded-xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-3 py-2 text-xs font-bold text-[#D9B66D]"
-          >
-            Kembali
-          </button>
-        )}
-        <Link
-          href="/kosakata"
-          className="rounded-xl border border-[#33312E] px-3 py-2 text-xs font-semibold text-[#C5C0B7] hover:text-[#EAE6DD]"
-        >
-          Buka Daftar Kosakata
-        </Link>
+    <div className="fude-fc">
+      <div className="fude-fc-empty fude-fc-pat--1">
+        <span className="fude-fc-emblem fude-fc-emblem--empty" aria-hidden="true" />
+        <span className="fude-fc-frame" aria-hidden="true" />
+        <p className="fude-fc-empty__text">
+          {deck.length === 0
+            ? "Belum ada kosakata yang terbuka."
+            : sourceDeck.length === 0
+              ? "Belum ada kosakata yang terbuka untuk jalur ini. Coba pilih jalur lain atau buka materi terlebih dahulu."
+              : typeFilteredDeck.length === 0
+                ? "Belum ada kartu untuk jenis kata ini di jalur ini."
+                : selectedPracticalCategory
+                  ? `Semua kartu dalam kategori ${selectedPracticalCategory.label} sudah kamu hafal. Hebat!`
+                  : "Semua kartu di jalur ini sudah kamu hafal! Hebat!"}
+        </p>
+        <div className="fude-fc-empty__actions">
+          {wordTypeFilter !== "all" && (
+            <button
+              type="button"
+              onClick={() => {
+                setWordTypeFilter("all");
+                setCurrentIndex(0);
+                setIsFlipped(false);
+              }}
+              className="fude-fc-empty__btn"
+            >
+              Tampilkan semua jenis kata
+            </button>
+          )}
+          {categoryFilter && (
+            <button
+              type="button"
+              onClick={handleBackToAllCards}
+              className="fude-fc-empty__btn hidden md:inline-flex"
+            >
+              Kembali
+            </button>
+          )}
+          <Link href="/kosakata" className="fude-fc-empty__link">
+            Buka Daftar Kosakata
+          </Link>
+        </div>
       </div>
     </div>
     </>
@@ -611,7 +558,7 @@ useEffect(() => {
     setTimeout(() => {
       setCurrentIndex((safeCurrentIndex - 1 + filteredDeck.length) % filteredDeck.length);
       setIsAdvancing(false);
-      
+
       setIsRewinding(true);
       setTimeout(() => setIsRewinding(false), 50);
     }, 400);
@@ -686,12 +633,9 @@ useEffect(() => {
           playCard(card);
         }}
         aria-label="Dengarkan pengucapan"
-        className="absolute right-3 top-3 z-20 grid h-10 w-10 place-items-center rounded-full border border-white/15 bg-black/30 text-[#EAE6DD] backdrop-blur-md touch-manipulation transition-all duration-200 hover:bg-black/45 active:scale-90"
+        className={`fude-fc-speak ${isSpeaking ? "is-speaking" : ""}`}
       >
-        <Volume2
-          size={18}
-          className={isSpeaking ? "animate-pulse text-[var(--fude-primary,#C93438)]" : ""}
-        />
+        <Volume2 size={18} />
       </button>
   );
 
@@ -712,345 +656,364 @@ useEffect(() => {
   return (
     <>
     {mobileBackControl}
-    <div className="space-y-2 md:space-y-6 pb-28 md:pb-28 flex flex-col items-center relative overflow-hidden">
-      <div className="w-full max-w-md flex flex-row justify-between items-end gap-3 relative z-20">
-        <div>
-          <h2 className="text-2xl md:text-[28px] font-bold tracking-tight text-[var(--fude-text,#EAE6DD)]">Flashcard</h2>
-          {selectedPracticalCategory && (
-            <p className="hidden sm:block text-[var(--fude-text-muted,#A3A099)] text-[13px] mt-0.5 leading-snug">
-              {selectedPracticalCategory.label}
-            </p>
-          )}
-        </div>
-      </div>
+    <div className="fude-fc">
+      <div className="fude-fc-layout">
 
-      {isAdmin && (
-        <div className="w-full max-w-md z-20 flex items-center justify-between gap-3 rounded-2xl border border-[#33312E] bg-[#1E1D1B]/70 px-3.5 py-2.5">
-          <div className="min-w-0">
-            <p className="flex items-center gap-1.5 text-xs font-bold text-[#EAE6DD]">
-              <Eye size={13} className="shrink-0 text-[#D6AD4F]" />
-              Pratinjau pelajar
-            </p>
-            <p className="mt-0.5 text-[11px] leading-snug text-[#A3A099]">
-              {previewAsStudent
-                ? "Hanya materi yang sudah terbuka untuk pelajar yang masuk flashcard."
-                : "Sebagai admin, semua materi ikut masuk flashcard."}
-            </p>
+        {/* PANEL: judul, jalur, filter, statistik */}
+        <aside className="fude-fc-panel">
+          <div className="fude-fc-head">
+            <div className="min-w-0">
+              <h2 className="fude-fc-title">Flashcard</h2>
+              {selectedPracticalCategory && (
+                <p className="fude-fc-subtitle hidden sm:block">
+                  {selectedPracticalCategory.label}
+                </p>
+              )}
+            </div>
+            <button
+              type="button"
+              onClick={() => setIsAutoPlay(!isAutoPlay)}
+              aria-label={isAutoPlay ? "Jeda otomatis" : "Putar otomatis"}
+              aria-pressed={isAutoPlay}
+              className="fude-fc-timer"
+            >
+              <svg viewBox="0 0 48 48" className="absolute inset-0 -rotate-90" aria-hidden="true">
+                <circle cx="24" cy="24" r="20" fill="none" strokeWidth="2.5" className="fude-fc-timer__track" />
+                <circle
+                  cx="24" cy="24" r="20" fill="none" strokeWidth="2.5" strokeLinecap="round"
+                  strokeDasharray={125.66}
+                  strokeDashoffset={125.66 * (1 - progressWidth / 100)}
+                  className={`fude-fc-timer__bar transition-[stroke-dashoffset,opacity] duration-100 ease-linear ${isAutoPlay ? "opacity-100" : "opacity-0"}`}
+                />
+              </svg>
+              {isAutoPlay ? <Pause size={16} /> : <Play size={16} className="translate-x-px" />}
+            </button>
           </div>
-          <button
-            type="button"
-            role="switch"
-            aria-checked={previewAsStudent}
-            aria-label="Pratinjau sebagai pelajar biasa"
-            onClick={() => {
-              setPreviewAsStudent((previous) => !previous);
+
+          {!categoryFilter && (
+            <SlidingTabs
+              variant="solid"
+              className="w-full"
+              options={trackTabs}
+              value={sourceFilter}
+              onChange={(key) => {
+                if (key === "n3" && !canUseN3) return;
+                setSourceFilter(key);
+                // Simpan ke profil (memicu sync + event) setelah animasi tab selesai,
+                // supaya main thread tidak sibuk saat penanda bergeser.
+                window.setTimeout(() => setActiveVocabularyTrack(key), TAB_ANIMATION_MS + 50);
+                setCurrentIndex(0);
+                setIsFlipped(false);
+                setTimeLeft(TIMER_FRONT * 20);
+              }}
+            />
+          )}
+
+          <SlidingTabs
+            variant="tonal"
+            className="w-full"
+            options={[
+              { key: "all", label: "Semua", count: sourceDeck.length },
+              { key: "verbs", label: "Kata kerja", count: verbDeck.length },
+              { key: "general", label: "Umum", count: generalDeck.length },
+            ] as const}
+            value={wordTypeFilter}
+            onChange={(key) => {
+              setWordTypeFilter(key);
               setCurrentIndex(0);
               setIsFlipped(false);
               setTimeLeft(TIMER_FRONT * 20);
             }}
-            className={`relative h-7 w-12 shrink-0 rounded-full border transition-colors duration-200 ${
-              previewAsStudent
-                ? "border-[#D6AD4F]/60 bg-[#B8860B]/40"
-                : "border-[#33312E] bg-[#262523]"
-            }`}
-          >
-            <span
-              className={`absolute top-1/2 h-5 w-5 -translate-y-1/2 rounded-full bg-[#EAE6DD] shadow transition-all duration-200 ${
-                previewAsStudent ? "left-[26px]" : "left-1"
-              }`}
-            />
-          </button>
-        </div>
-      )}
+          />
 
-      {!categoryFilter && (
-        <SlidingTabs
-          variant="solid"
-          className="w-full max-w-md z-20"
-          options={trackTabs}
-          value={sourceFilter}
-          onChange={(key) => {
-            if (key === "n3" && !canUseN3) return;
-            setSourceFilter(key);
-            // Simpan ke profil (memicu sync + event) setelah animasi tab selesai,
-            // supaya main thread tidak sibuk saat penanda bergeser.
-            window.setTimeout(() => setActiveVocabularyTrack(key), TAB_ANIMATION_MS + 50);
-            setCurrentIndex(0);
-            setIsFlipped(false);
-            setTimeLeft(TIMER_FRONT * 20);
-          }}
-        />
-      )}
-
-      <SlidingTabs
-        variant="tonal"
-        className="w-full max-w-md z-20"
-        options={[
-          { key: "all", label: "Semua", count: sourceDeck.length },
-          { key: "verbs", label: "Kata kerja", count: verbDeck.length },
-          { key: "general", label: "Umum", count: generalDeck.length },
-        ] as const}
-        value={wordTypeFilter}
-        onChange={(key) => {
-          setWordTypeFilter(key);
-          setCurrentIndex(0);
-          setIsFlipped(false);
-          setTimeLeft(TIMER_FRONT * 20);
-        }}
-      />
-
-      <div className="w-full max-w-md mt-1 md:mt-2 relative z-20">
-        <div className="flex items-center justify-between gap-3">
-          <div className="min-w-0 text-xs font-medium tabular-nums text-[var(--fude-text-muted,#A3A099)]">
-            <p>Kartu <b className="text-sm font-bold text-[var(--fude-text,#EAE6DD)]">{fmt(safeCurrentIndex + 1)}</b> dari {fmt(filteredDeck.length)}</p>
+          <div className="fude-fc-stats">
+            <div className="fude-fc-stat">
+              <span className="fude-fc-stat__label">Kartu</span>
+              <span className="fude-fc-stat__value">
+                {fmt(safeCurrentIndex + 1)}
+                <small>dari {fmt(filteredDeck.length)}</small>
+              </span>
+            </div>
             {memorized.length > 0 ? (
               <button
                 type="button"
                 onClick={() => setIsModalOpen(true)}
                 aria-label="Buka daftar hafalan"
-                className="mt-1 -ml-0.5 inline-flex h-8 items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 pl-2.5 pr-2 text-xs font-semibold text-emerald-300 touch-manipulation transition-all active:scale-95 hover:bg-emerald-500/20"
+                className="fude-fc-stat fude-fc-stat--mem fude-fc-stat--btn"
               >
-                <BookOpen size={14} />
-                <span>{fmt(learnedInTrack)} hafal dari {fmt(sourceDeck.length)}</span>
-                <ChevronRight size={14} className="opacity-70" />
+                <span className="fude-fc-stat__label">
+                  <BookOpen size={12} />
+                  Hafal
+                </span>
+                <span className="fude-fc-stat__value">
+                  {fmt(learnedInTrack)}
+                  <small>dari {fmt(sourceDeck.length)}</small>
+                </span>
+                <ChevronRight size={14} className="fude-fc-stat__chev" aria-hidden="true" />
               </button>
             ) : (
-              <p className="mt-0.5">0 hafal dari {fmt(sourceDeck.length)}</p>
+              <div className="fude-fc-stat fude-fc-stat--mem">
+                <span className="fude-fc-stat__label">
+                  <BookOpen size={12} />
+                  Hafal
+                </span>
+                <span className="fude-fc-stat__value">
+                  0
+                  <small>dari {fmt(sourceDeck.length)}</small>
+                </span>
+              </div>
             )}
           </div>
+
+          <div
+            className="fude-fc-progress"
+            role="progressbar"
+            aria-label="Progres hafalan"
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={Math.round(learnedPct)}
+          >
+            <div className="fude-fc-progress__fill" style={{ width: `${learnedPct}%` }} />
+          </div>
+
           <button
             type="button"
-            onClick={() => setIsAutoPlay(!isAutoPlay)}
-            aria-label={isAutoPlay ? "Jeda otomatis" : "Putar otomatis"}
-            aria-pressed={isAutoPlay}
-            className="relative grid h-11 w-11 shrink-0 place-items-center rounded-full touch-manipulation text-[var(--fude-text,#EAE6DD)] transition-transform duration-200 active:scale-90"
+            onClick={() => setIsDeckListOpen(true)}
+            className="fude-fc-deck-btn"
           >
-            <svg viewBox="0 0 40 40" className="absolute inset-0 -rotate-90" aria-hidden="true">
-              <circle cx="20" cy="20" r="17" fill="none" strokeWidth="2.5" style={{ stroke: "rgba(255,255,255,0.12)" }} />
-              <circle
-                cx="20" cy="20" r="17" fill="none" strokeWidth="2.5" strokeLinecap="round"
-                strokeDasharray={106.8}
-                strokeDashoffset={106.8 * (1 - progressWidth / 100)}
-                className={`transition-[stroke-dashoffset,opacity] duration-100 ease-linear ${isAutoPlay ? "opacity-100" : "opacity-0"}`}
-                style={{ stroke: "var(--fude-primary,#C93438)" }}
-              />
-            </svg>
-            {isAutoPlay ? <Pause size={15} /> : <Play size={15} className="translate-x-px" />}
+            <List size={15} />
+            <span>Lihat daftar kosakata</span>
+            <span className="fude-fc-deck-btn__count">{fmt(filteredDeck.length)}</span>
           </button>
-        </div>
-        <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[var(--fude-border,#33312E)]/70" role="progressbar" aria-label="Progres hafalan" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(learnedPct)}>
-          <div className="h-full rounded-full bg-emerald-400 transition-[width] duration-500" style={{ width: `${learnedPct}%` }} />
-        </div>
-        <button
-          type="button"
-          onClick={() => setIsDeckListOpen(true)}
-          className="mt-2.5 inline-flex h-8 items-center gap-1.5 rounded-full border border-[#33312E] bg-[#1E1D1B]/70 px-3 text-xs font-semibold text-[#C5C0B7] touch-manipulation transition-colors hover:border-[#B8860B]/40 hover:text-[#EAE6DD] active:scale-95"
-        >
-          <List size={14} />
-          Lihat daftar kosakata ({fmt(filteredDeck.length)})
-        </button>
-      </div>
 
-      <div 
-        className="relative w-full max-w-md h-[clamp(260px,calc(100svh_-_490px),460px)] sm:h-[min(420px,52svh)] md:h-[clamp(280px,calc(100svh_-_500px),500px)] [perspective:1200px] mt-0 md:mt-4"
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
-        onTouchStart={(e) => {
-          e.currentTarget.dataset.sx = String(e.touches[0].clientX);
-          e.currentTarget.dataset.sy = String(e.touches[0].clientY);
-        }}
-        onTouchEnd={(e) => {
-          const dx = e.changedTouches[0].clientX - Number(e.currentTarget.dataset.sx);
-          const dy = e.changedTouches[0].clientY - Number(e.currentTarget.dataset.sy);
-          if (!Number.isFinite(dx) || Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
-          if (dx < 0) handleNext();
-          else handlePrev();
-        }}
-      >
-        {stackCards.map((card, i) => {
-          const isTop = i === 0;
-          const cardImg = imageMap[`${card.kanji}-${card.kana}`] || bgImages[0];
-          const verbType = card.verbType;
-          
-          let wrapperStyle = "";
-          if (i === 0) {
-            if (isRewinding) {
-              wrapperStyle = "translate-x-[-120%] rotate-[-10deg] opacity-0 scale-100 !transition-none";
-            } else if (isAdvancing) {
-              if (swipeDir === "left") {
-                wrapperStyle = "translate-x-[-120%] rotate-[-10deg] opacity-0 scale-100"; 
-              } else {
-                wrapperStyle = "translate-y-4 scale-[0.95] brightness-[0.6]"; 
-              }
-            } else {
-              wrapperStyle = "translate-x-0 rotate-0 opacity-100 scale-100";
-            }
-          } else if (i === 1) {
-            wrapperStyle = "translate-y-4 scale-[0.95] brightness-[0.6]";
-          } else {
-            wrapperStyle = "translate-y-8 scale-[0.90] brightness-[0.3]";
-          }
-
-          return (
-            <div 
-              key={card.uid}
-              className={`absolute inset-0 w-full h-full transition-all duration-400 ease-in-out origin-bottom ${wrapperStyle}`}
-              style={{ zIndex: 10 - i }}
-            >
-              <div className={`relative w-full h-full transition-transform duration-500 [transform-style:preserve-3d] ${(isTop && isFlipped) ? '[transform:rotateY(180deg)]' : ''}`}>
-                
-                <div 
-                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] fude-akari-photo-card bg-[#1E1D1B] border border-white/15 rounded-[28px] flex flex-col items-center justify-center shadow-[0_30px_60px_-32px_var(--fude-primary)] overflow-hidden ${isTop ? "cursor-pointer hover:border-[var(--fude-primary,#C93438)]/60" : "pointer-events-none"} ${(isTop && isFlipped) ? "pointer-events-none" : ""}`}
-                  onClick={() => {
-                    if (isTop) {
-                      setIsFlipped(true);
-                      setTimeLeft(TIMER_BACK * 20);
-                    }
-                  }}
-                >
-                  <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized loading={isTop ? "eager" : "lazy"} fetchPriority={isTop ? "high" : undefined} aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-40" />
-                    <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#1E1D1B] via-[#1E1D1B]/80 to-transparent"></div>
-                    <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(30,29,27,0.75)_0%,rgba(30,29,27,0.45)_45%,transparent_75%)]"></div>
-                  </div>
-
-                  <span className="fude-akari-photo-card__label normal-case tracking-normal text-[11px] font-semibold text-[#A3A099] absolute top-4 md:top-6 bg-[#33312E]/60 backdrop-blur-md px-3 py-1 rounded-full z-10 border border-white/10">Ketuk untuk balik</span>
-                  {isTop && renderSpeakButton(card)}
-                  <h3 className="relative z-10 w-full px-6">
-                    <FitText
-                      maxSize={72}
-                      minSize={18}
-                      className="fude-akari-photo-card__title font-mincho text-[#EAE6DD] font-bold"
-                    >
-                      {card.kanji}
-                    </FitText>
-                  </h3>
-                  {verbType && (
-                    <span className={`fude-akari-type-badge relative z-10 mt-4 text-[10px] font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
-                      {verbType}
-                    </span>
-                  )}
-                </div>
-
-                <div 
-                  className={`absolute inset-0 w-full h-full [backface-visibility:hidden] [transform:rotateY(180deg)] fude-akari-photo-card bg-[#1A1918] border border-[var(--fude-primary,#C93438)]/60 rounded-[28px] flex flex-col items-center justify-center p-3 sm:p-5 md:p-6 shadow-2xl overflow-hidden ${isTop ? "cursor-pointer" : "pointer-events-none"} ${(isTop && isFlipped) ? "" : "pointer-events-none"}`}
-                  onClick={(e) => {
-                    if (isTop && !(e.target as HTMLElement).closest("[data-no-flip]")) {
-                      setIsFlipped(false);
-                      setTimeLeft(TIMER_FRONT * 20);
-                    }
-                  }}
-                >
-                  <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
-                    <Image src={cardImg} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" unoptimized loading={isTop ? "eager" : "lazy"} aria-hidden="true" className="fude-akari-photo-card__image w-full h-full object-cover opacity-30" />
-                    <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#1A1918] via-[#1A1918]/90 to-transparent"></div>
-                    <div className="fude-akari-photo-card__vignette absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(26,25,24,0.75)_0%,rgba(26,25,24,0.45)_45%,transparent_75%)]"></div>
-                  </div>
-
-                  {isTop && renderSpeakButton(card)}
-                  <div className="relative z-10 flex h-full w-full min-h-0 flex-col items-center">
-                    {/* Seluruh isi sisi belakang diukur sebagai satu kelompok agar tidak terpotong saat kontennya tinggi. */}
-                    <ScaleToFit className="flex-1 min-h-0 py-1">
-                      <div className="flex w-full flex-col items-center">
-                        <div className="text-center w-full mb-1 md:mb-4">
-                          {verbType && (
-                            <span className={`fude-akari-type-badge inline-block mb-1.5 md:mb-3 text-[10px] font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider backdrop-blur-sm ${typeBadgeClass(verbType)}`}>
-                              {verbType}
-                            </span>
-                          )}
-                          <JapaneseReading allowIndexFallback
-                            showOriginal={false}
-                            kana={card.kana}
-                            romaji={card.romaji}
-                            translation={card.meaning}
-                            kanaClassName="fude-akari-photo-card__copy mt-1 font-mincho text-xl md:text-2xl leading-relaxed text-[#EAE6DD]"
-                            romajiClassName="fude-akari-photo-card__muted mt-1 text-xs md:text-sm text-[#A3A099] break-words"
-                            translationClassName="fude-akari-photo-card__accent mt-2 text-xl sm:text-3xl font-bold text-[#C93438] leading-snug break-words"
-                          />
-                        </div>
-
-                        <div className="mb-1 md:mb-4 flex w-full flex-col items-center gap-2">
-                          {isTop && isWindowFocused ? (
-                            <>
-                              <KanjiStroke kanji={card.kanji} />
-                              <KanaStroke kana={card.kana} />
-                            </>
-                          ) : <div className="h-[76px] md:h-[120px]"></div>}
-                        </div>
-
-                        <p className="fude-akari-photo-card__label normal-case tracking-normal text-[10px] md:text-[11px] font-semibold text-[#A3A099] bg-[#33312E]/60 backdrop-blur-md px-2 md:px-3 py-1 rounded-full mt-1 md:mt-2">
-                          Ketuk di luar kanji untuk kembali
-                        </p>
-                      </div>
-                    </ScaleToFit>
-                  </div>
-                </div>
-
+          {isAdmin && (
+            <div className="fude-fc-admin">
+              <div className="min-w-0">
+                <p className="fude-fc-admin__title">
+                  <Eye size={13} className="shrink-0" style={{ color: "var(--fc-gold)" }} />
+                  Pratinjau pelajar
+                </p>
+                <p className="fude-fc-admin__desc">
+                  {previewAsStudent
+                    ? "Hanya materi yang sudah terbuka untuk pelajar yang masuk flashcard."
+                    : "Sebagai admin, semua materi ikut masuk flashcard."}
+                </p>
               </div>
+              <button
+                type="button"
+                role="switch"
+                aria-checked={previewAsStudent}
+                aria-label="Pratinjau sebagai pelajar biasa"
+                onClick={() => {
+                  setPreviewAsStudent((previous) => !previous);
+                  setCurrentIndex(0);
+                  setIsFlipped(false);
+                  setTimeLeft(TIMER_FRONT * 20);
+                }}
+                className={`fude-fc-switch ${previewAsStudent ? "is-on" : ""}`}
+              >
+                <span className="fude-fc-switch__knob" />
+              </button>
             </div>
-          );
-        })}
-      </div>
+          )}
+        </aside>
 
-      {/* KONTROL */}
-      <div className="flex items-center gap-1.5 w-full max-w-md mt-4 md:mt-10 relative z-20 shrink-0 p-1.5 rounded-[28px] bg-[var(--fude-surface-raised,#1E1D1B)]/40 backdrop-blur-xl shadow-[0_18px_40px_-24px_rgba(0,0,0,0.6)]">
-        {undoKey && (
-          <div role="status" className="absolute bottom-full left-0 right-0 mb-2 flex h-11 items-center justify-between rounded-2xl border border-emerald-400/30 bg-emerald-500/15 px-4 text-xs font-semibold text-[var(--fude-text,#EAE6DD)] backdrop-blur-xl animate-in fade-in slide-in-from-bottom-2 duration-200">
-            <span className="flex items-center gap-2"><CheckCircle2 size={15} className="text-emerald-400" />Ditandai hafal</span>
-            <button type="button" onClick={handleUndo} className="px-2 py-1 font-bold text-emerald-300 hover:text-emerald-200">Urungkan</button>
+        {/* PANGGUNG: tumpukan kartu + kontrol */}
+        <section className="fude-fc-stage">
+          <div
+            className="fude-fc-stack"
+            onMouseEnter={() => setIsHovered(true)}
+            onMouseLeave={() => setIsHovered(false)}
+            onTouchStart={(e) => {
+              e.currentTarget.dataset.sx = String(e.touches[0].clientX);
+              e.currentTarget.dataset.sy = String(e.touches[0].clientY);
+            }}
+            onTouchEnd={(e) => {
+              const dx = e.changedTouches[0].clientX - Number(e.currentTarget.dataset.sx);
+              const dy = e.changedTouches[0].clientY - Number(e.currentTarget.dataset.sy);
+              if (!Number.isFinite(dx) || Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+              if (dx < 0) handleNext();
+              else handlePrev();
+            }}
+          >
+            {stackCards.map((card, i) => {
+              const isTop = i === 0;
+              const verbType = card.verbType;
+              const pattern = fcPattern(card.uid);
+
+              let wrapperStyle = "";
+              if (i === 0) {
+                if (isRewinding) {
+                  wrapperStyle = "translate-x-[-120%] rotate-[-10deg] opacity-0 scale-100 !transition-none";
+                } else if (isAdvancing) {
+                  if (swipeDir === "left") {
+                    wrapperStyle = "translate-x-[-120%] rotate-[-10deg] opacity-0 scale-100";
+                  } else {
+                    wrapperStyle = "translate-y-4 scale-[0.95] brightness-[0.6]";
+                  }
+                } else {
+                  wrapperStyle = "translate-x-0 rotate-0 opacity-100 scale-100";
+                }
+              } else if (i === 1) {
+                wrapperStyle = "translate-y-4 scale-[0.95] brightness-[0.6]";
+              } else {
+                wrapperStyle = "translate-y-8 scale-[0.90] brightness-[0.3]";
+              }
+
+              return (
+                <div
+                  key={card.uid}
+                  className={`absolute inset-0 w-full h-full transition-all duration-400 ease-in-out origin-bottom ${wrapperStyle}`}
+                  style={{ zIndex: 10 - i }}
+                >
+                  <div className={`relative w-full h-full transition-transform duration-500 [transform-style:preserve-3d] ${(isTop && isFlipped) ? "[transform:rotateY(180deg)]" : ""}`}>
+
+                    {/* SISI DEPAN */}
+                    <div
+                      className={`fude-fc-face fude-fc-face--front ${pattern} ${isTop ? "is-top" : "pointer-events-none"} ${(isTop && isFlipped) ? "pointer-events-none" : ""}`}
+                      onClick={() => {
+                        if (isTop) {
+                          setIsFlipped(true);
+                          setTimeLeft(TIMER_BACK * 20);
+                        }
+                      }}
+                    >
+                      <span className="fude-fc-emblem" aria-hidden="true" />
+                      <span className="fude-fc-frame" aria-hidden="true" />
+                      <span className="fude-fc-hint fude-fc-hint--front">Ketuk untuk balik</span>
+                      {isTop && renderSpeakButton(card)}
+                      <div className="fude-fc-front-body">
+                        <h3 className="relative z-10 w-full">
+                          <FitText
+                            maxSize={136}
+                            minSize={20}
+                            className="fude-fc-kanji font-mincho"
+                          >
+                            {card.kanji}
+                          </FitText>
+                        </h3>
+                        {verbType && (
+                          <span className={`fude-fc-verb relative z-10 mt-4 ${typeBadgeClass(verbType)}`}>
+                            {verbType}
+                          </span>
+                        )}
+                      </div>
+                    </div>
+
+                    {/* SISI BELAKANG */}
+                    <div
+                      className={`fude-fc-face fude-fc-face--back ${pattern} ${isTop ? "cursor-pointer" : "pointer-events-none"} ${(isTop && isFlipped) ? "" : "pointer-events-none"}`}
+                      onClick={(e) => {
+                        if (isTop && !(e.target as HTMLElement).closest("[data-no-flip]")) {
+                          setIsFlipped(false);
+                          setTimeLeft(TIMER_FRONT * 20);
+                        }
+                      }}
+                    >
+                      <span className="fude-fc-emblem fude-fc-emblem--back" aria-hidden="true" />
+                      <span className="fude-fc-frame" aria-hidden="true" />
+                      {isTop && renderSpeakButton(card)}
+                      <div className="relative z-10 flex h-full w-full min-h-0 flex-col items-center">
+                        {/* Seluruh isi sisi belakang diukur sebagai satu kelompok agar tidak terpotong saat kontennya tinggi. */}
+                        <ScaleToFit className="flex-1 min-h-0 py-1">
+                          <div className="flex w-full flex-col items-center">
+                            <div className="mb-1 w-full text-center md:mb-3">
+                              {verbType && (
+                                <span className={`fude-fc-verb mb-1.5 inline-block md:mb-3 ${typeBadgeClass(verbType)}`}>
+                                  {verbType}
+                                </span>
+                              )}
+                              <JapaneseReading allowIndexFallback
+                                showOriginal={false}
+                                kana={card.kana}
+                                romaji={card.romaji}
+                                translation={card.meaning}
+                                kanaClassName="fude-fc-kana mt-1 font-mincho"
+                                romajiClassName="fude-fc-romaji mt-1 break-words"
+                                translationClassName="fude-fc-meaning mt-2 font-bold break-words"
+                              />
+                            </div>
+
+                            <div className="mb-1 flex w-full flex-col items-center gap-2 md:mb-3">
+                              {isTop && isWindowFocused ? (
+                                <>
+                                  <KanjiStroke kanji={card.kanji} />
+                                  <KanaStroke kana={card.kana} />
+                                </>
+                              ) : <div className="h-[76px] md:h-[120px]"></div>}
+                            </div>
+
+                            <p className="fude-fc-hint fude-fc-hint--back">
+                              Ketuk di luar kanji untuk kembali
+                            </p>
+                          </div>
+                        </ScaleToFit>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              );
+            })}
           </div>
-        )}
 
-        <button
-          onClick={handlePrev}
-          disabled={isAdvancing}
-          aria-label="Kartu sebelumnya"
-          className="h-12 w-12 shrink-0 rounded-[22px] border flex items-center justify-center touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 text-[var(--fude-text)] hover:bg-[var(--fude-surface-raised)] disabled:opacity-40"
-        >
-          <ArrowLeft size={18} />
-        </button>
+          {/* KONTROL */}
+          <div className="fude-fc-controls">
+            {undoKey && (
+              <div role="status" className="fude-fc-undo animate-in fade-in slide-in-from-bottom-2 duration-200">
+                <span className="flex items-center gap-2"><CheckCircle2 size={15} style={{ color: "var(--fc-success)" }} />Ditandai hafal</span>
+                <button type="button" onClick={handleUndo} className="fude-fc-undo__btn">Urungkan</button>
+              </div>
+            )}
 
-        <button
-          onClick={toggleMemorized}
-          aria-label={isMemorized ? "Batalkan hafal" : "Tandai hafal"}
-          aria-pressed={isMemorized}
-          className={`h-12 min-w-0 flex-1 rounded-[22px] border flex items-center justify-center gap-2 text-sm font-bold touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 shadow-[0_10px_24px_-14px_rgba(52,211,153,0.7)] ${
-            isMemorized
-              ? "border-emerald-400/60 bg-emerald-500/30 text-emerald-300"
-              : "border-emerald-400/35 bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25"
-          }`}
-        >
-          <CheckCircle2 size={18} />
-          <span>Sudah hafal</span>
-        </button>
+            <button
+              onClick={handlePrev}
+              disabled={isAdvancing}
+              aria-label="Kartu sebelumnya"
+              className="fude-fc-nav"
+            >
+              <ArrowLeft size={18} />
+            </button>
 
-        <button
-          onClick={handleNext}
-          disabled={isAdvancing}
-          aria-label="Kartu berikutnya"
-          className="h-12 w-12 shrink-0 rounded-[22px] border flex items-center justify-center touch-manipulation backdrop-blur-md transition-all duration-200 active:scale-95 border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/60 text-[var(--fude-text)] hover:bg-[var(--fude-surface-raised)] disabled:opacity-40"
-        >
-          <ArrowRight size={18} />
-        </button>
+            <button
+              onClick={toggleMemorized}
+              aria-label={isMemorized ? "Batalkan hafal" : "Tandai hafal"}
+              aria-pressed={isMemorized}
+              className={`fude-fc-memo ${isMemorized ? "is-memorized" : ""}`}
+            >
+              <CheckCircle2 size={18} />
+              <span>Sudah hafal</span>
+            </button>
+
+            <button
+              onClick={handleNext}
+              disabled={isAdvancing}
+              aria-label="Kartu berikutnya"
+              className="fude-fc-nav"
+            >
+              <ArrowRight size={18} />
+            </button>
+          </div>
+        </section>
       </div>
 
       {isDeckListOpen && (
         <div
-          className="fixed inset-0 z-[100] overscroll-contain flex items-end md:items-center justify-center md:p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200"
+          className="fude-fc-modal animate-in fade-in duration-200"
           onClick={() => setIsDeckListOpen(false)}
         >
           <div
             role="dialog"
             aria-modal="true"
             aria-labelledby="deck-list-title"
-            className="bg-[#1A1918] border border-[#33312E] rounded-t-[28px] md:rounded-[28px] w-full max-w-2xl max-h-[85svh] flex flex-col shadow-2xl animate-in slide-in-from-bottom-8 md:slide-in-from-bottom-0 md:zoom-in-95 duration-300 pb-[env(safe-area-inset-bottom)]"
+            className="fude-fc-sheet animate-in slide-in-from-bottom-8 md:slide-in-from-bottom-0 md:zoom-in-95 duration-300"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="mx-auto mt-2.5 h-1 w-10 rounded-full bg-white/20 md:hidden" aria-hidden="true" />
-            <div className="flex justify-between items-center gap-3 p-5 border-b border-[#33312E]">
+            <div className="fude-fc-handle" aria-hidden="true" />
+            <div className="fude-fc-sheet__head">
               <div className="min-w-0">
-                <h3 id="deck-list-title" className="text-xl font-bold text-[#EAE6DD]">Kosakata di Flashcard Otomatis</h3>
-                <p className="text-xs text-[#A3A099] mt-1 leading-snug">
+                <h3 id="deck-list-title" className="fude-fc-sheet__title">Kosakata di Flashcard Otomatis</h3>
+                <p className="fude-fc-sheet__desc">
                   {fmt(filteredDeck.length)} kartu masuk antrean putar otomatis
                   {previewAsStudent ? " (mode pelajar)" : isAdmin ? " (mode admin, semua materi terbuka)" : ""}.
                   {typeFilteredDeck.length > filteredDeck.length
@@ -1062,33 +1025,28 @@ useEffect(() => {
                 type="button"
                 onClick={() => setIsDeckListOpen(false)}
                 aria-label="Tutup daftar kosakata"
-                className="text-[#A3A099] hover:text-[#EAE6DD] transition-colors p-2 bg-[#262523] rounded-full shrink-0"
+                className="fude-fc-close"
               >
                 <X size={20} />
               </button>
             </div>
-            <div className="p-4 overflow-y-auto overscroll-contain space-y-2">
+            <div className="fude-fc-sheet__body">
               {filteredDeck.map((v, i) => (
-                <div
-                  key={v.uid}
-                  className="flex items-start gap-3 rounded-xl border border-[#33312E] bg-[#1E1D1B] px-3 py-2.5"
-                >
-                  <span className="w-6 shrink-0 pt-1 text-right text-[11px] tabular-nums text-[#A3A099]">
-                    {i + 1}
-                  </span>
+                <div key={v.uid} className="fude-fc-row">
+                  <span className="fude-fc-row__idx">{String(i + 1).padStart(2, "0")}</span>
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
-                      <span className="font-mincho text-base font-bold text-[#EAE6DD]">{v.kanji}</span>
-                      <span className="font-mincho text-xs text-[#D6AD4F]">{v.kana}</span>
+                      <span className="fude-fc-row__kanji font-mincho">{v.kanji}</span>
+                      <span className="fude-fc-row__kana font-mincho">{v.kana}</span>
                       {v.verbType && (
-                        <span className={`text-[9px] font-bold px-1.5 py-0.5 rounded border uppercase tracking-wider ${typeBadgeClass(v.verbType)}`}>
+                        <span className={`fude-fc-row__type ${typeBadgeClass(v.verbType)}`}>
                           {v.verbType}
                         </span>
                       )}
                     </div>
-                    <p className="mt-0.5 break-words text-xs text-[#C5C0B7]">
+                    <p className="fude-fc-row__meaning">
                       {v.meaning}
-                      {v.romaji ? <span className="text-[#A3A099]"> · {v.romaji}</span> : null}
+                      {v.romaji ? <span className="fude-fc-row__romaji"> · {v.romaji}</span> : null}
                     </p>
                   </div>
                 </div>
@@ -1099,60 +1057,66 @@ useEffect(() => {
       )}
 
       {isModalOpen && (
-        <div 
-          className="fixed inset-0 z-[100] overscroll-contain flex items-end md:items-center justify-center md:p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200"
+        <div
+          className="fude-fc-modal animate-in fade-in duration-200"
           onClick={() => setIsModalOpen(false)}
         >
-          <div 
-            className="bg-[#1A1918] border border-[#33312E] rounded-t-[28px] md:rounded-[28px] w-full max-w-2xl max-h-[85svh] flex flex-col shadow-2xl animate-in slide-in-from-bottom-8 md:slide-in-from-bottom-0 md:zoom-in-95 duration-300 pb-[env(safe-area-inset-bottom)]"
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="memorized-list-title"
+            className="fude-fc-sheet animate-in slide-in-from-bottom-8 md:slide-in-from-bottom-0 md:zoom-in-95 duration-300"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="mx-auto mt-2.5 h-1 w-10 rounded-full bg-white/20 md:hidden" aria-hidden="true" />
-            <div className="flex justify-between items-center p-5 border-b border-[#33312E]">
+            <div className="fude-fc-handle" aria-hidden="true" />
+            <div className="fude-fc-sheet__head">
               <div>
-                <h3 className="text-xl font-bold text-[#EAE6DD]">Daftar Hafalan</h3>
+                <h3 id="memorized-list-title" className="fude-fc-sheet__title">Daftar Hafalan</h3>
               </div>
-              <button 
+              <button
+                type="button"
                 onClick={() => setIsModalOpen(false)}
-                className="text-[#A3A099] hover:text-[#EAE6DD] transition-colors p-2 bg-[#262523] rounded-full"
+                aria-label="Tutup daftar hafalan"
+                className="fude-fc-close"
               >
                 <X size={20} />
               </button>
             </div>
 
-            <div className="p-5 overflow-y-auto overscroll-contain grid grid-cols-2 md:grid-cols-3 gap-3">
+            <div className="fude-fc-memgrid">
               {deck
                 .filter((v, i, self) => {
                   const key = getMemorizedVocabKey(v);
                   return memorized.includes(key) && self.findIndex((item) => getMemorizedVocabKey(item) === key) === i;
                 })
-                .map((v, i) => {
-                  const modalImage = imageMap[`${v.kanji}-${v.kana}`] || bgImages[0];
-                  return (
-                    <div key={i} className="relative bg-[#1E1D1B] border border-[#33312E] rounded-xl overflow-hidden p-4 flex flex-col items-center justify-center text-center shadow-lg group min-h-[120px]">
-                      <Image src={modalImage} alt="" fill sizes="(max-width: 768px) 50vw, 33vw" unoptimized aria-hidden="true" className="absolute inset-0 w-full h-full object-cover opacity-20" />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#1E1D1B] via-[#1E1D1B]/80 to-transparent"></div>
-                      <button 
-                        onClick={() => removeFromMemorized(v)}
-                        className="absolute top-2 right-2 z-20 text-white bg-black/50 hover:bg-red-500 p-1.5 rounded-full transition-colors border border-white/20"
-                      >
-                        <X size={14} />
-                      </button>
-                      <div className="relative z-10 w-full mt-2">
-                        <p className="font-bold text-2xl text-[#EAE6DD] mb-1 font-mincho">{v.kanji}</p>
-                        <JapaneseReading allowIndexFallback
-                          showOriginal={false}
-                          kana={v.kana}
-                          romaji={v.romaji}
-                          translation={v.meaning}
-                          kanaClassName="mt-1 font-mincho text-sm text-[#D6AD4F]"
-                          romajiClassName="mt-1 text-[10px] text-[#A3A099]"
-                          translationClassName="mt-2 text-xs font-semibold text-[#C93438]"
-                        />
-                      </div>
+                .map((v, i) => (
+                  <div
+                    key={i}
+                    className={`fude-fc-memcard ${fcPattern(getMemorizedVocabKey(v))}`}
+                  >
+                    <span className="fude-fc-emblem fude-fc-emblem--mini" aria-hidden="true" />
+                    <button
+                      type="button"
+                      onClick={() => removeFromMemorized(v)}
+                      aria-label={`Hapus ${v.kanji} dari daftar hafalan`}
+                      className="fude-fc-memcard__remove"
+                    >
+                      <X size={14} />
+                    </button>
+                    <div className="relative z-10 mt-2 w-full">
+                      <p className="fude-fc-memcard__kanji font-mincho">{v.kanji}</p>
+                      <JapaneseReading allowIndexFallback
+                        showOriginal={false}
+                        kana={v.kana}
+                        romaji={v.romaji}
+                        translation={v.meaning}
+                        kanaClassName="fude-fc-memcard__kana font-mincho"
+                        romajiClassName="fude-fc-memcard__romaji"
+                        translationClassName="fude-fc-memcard__meaning"
+                      />
                     </div>
-                  );
-                })}
+                  </div>
+                ))}
             </div>
           </div>
         </div>

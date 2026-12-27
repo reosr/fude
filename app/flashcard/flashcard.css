@@ -1,0 +1,1121 @@
+/* =========================================================
+   Fude Flashcard — panggung belajar dua kolom, latar CSS murni
+   Semua warna mengikuti variabel tema --fude-*.
+   ========================================================= */
+
+.fude-fc {
+  --fc-accent: var(--fude-primary, #C93438);
+  --fc-gold: var(--fude-secondary, #D9B66D);
+  --fc-surface: var(--fude-surface-card, #1E1D1B);
+  --fc-raised: var(--fude-surface-raised, #262523);
+  --fc-border: var(--fude-border, #45413A);
+  --fc-text: var(--fude-text, #EAE6DD);
+  --fc-muted: var(--fude-text-muted, #A3A099);
+  --fc-base: var(--fude-surface, #191918);
+  --fc-success: #22c55e;
+  --fc-success-ink: color-mix(in srgb, var(--fc-success) 70%, var(--fc-text));
+  position: relative;
+  padding-bottom: 7rem;
+  color: var(--fc-text);
+  background:
+    radial-gradient(70% 420px at 10% 0%, color-mix(in srgb, var(--fc-accent) 15%, transparent), transparent 72%),
+    radial-gradient(55% 380px at 94% 2%, color-mix(in srgb, var(--fc-gold) 10%, transparent), transparent 72%);
+  background-repeat: no-repeat;
+}
+
+.fude-fc *,
+.fude-fc *::before,
+.fude-fc *::after {
+  box-sizing: border-box;
+}
+
+/* ---------- Kerangka grid ---------- */
+
+.fude-fc-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  width: 100%;
+  max-width: 34rem;
+  margin-inline: auto;
+}
+
+.fude-fc-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  min-width: 0;
+  position: relative;
+  z-index: 20;
+}
+
+.fude-fc-stage {
+  min-width: 0;
+}
+
+@media (min-width: 1024px) {
+  .fude-fc-layout {
+    grid-template-columns: minmax(0, 1fr) 21rem;
+    gap: 1.75rem;
+    max-width: none;
+    align-items: start;
+  }
+
+  .fude-fc-panel {
+    grid-column: 2;
+    grid-row: 1;
+    position: sticky;
+    top: 1.5rem;
+    gap: 0.9rem;
+    padding: 1.25rem;
+    border-radius: 1.75rem;
+    border: 1px solid var(--fc-border);
+    background:
+      linear-gradient(
+        165deg,
+        color-mix(in srgb, var(--fc-raised) 62%, transparent),
+        color-mix(in srgb, var(--fc-base) 72%, transparent)
+      );
+    box-shadow: 0 30px 60px -42px rgba(0, 0, 0, 0.7);
+  }
+
+  .fude-fc-stage {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
+/* ---------- Panel: judul, timer, statistik ---------- */
+
+.fude-fc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.fude-fc-title {
+  margin: 0;
+  font-size: clamp(1.65rem, 2.4vw, 2.15rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: var(--fc-text);
+}
+
+.fude-fc-title::after {
+  content: "";
+  display: block;
+  width: 2.25rem;
+  height: 3px;
+  margin-top: 0.3rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--fc-accent), var(--fc-gold));
+}
+
+.fude-fc-subtitle {
+  margin-top: 0.3rem;
+  font-size: 13px;
+  line-height: 1.3;
+  color: var(--fc-muted);
+}
+
+.fude-fc-timer {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fc-gold) 34%, var(--fc-border));
+  background: color-mix(in srgb, var(--fc-raised) 72%, transparent);
+  color: var(--fc-text);
+  touch-action: manipulation;
+  transition: transform 0.15s ease, border-color 0.2s ease;
+}
+
+.fude-fc-timer:hover {
+  border-color: color-mix(in srgb, var(--fc-accent) 62%, var(--fc-border));
+}
+
+.fude-fc-timer:active {
+  transform: scale(0.9);
+}
+
+.fude-fc-timer__track {
+  stroke: color-mix(in srgb, var(--fc-text) 14%, transparent);
+}
+
+.fude-fc-timer__bar {
+  stroke: var(--fc-accent);
+}
+
+.fude-fc-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.fude-fc-stat {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+  padding: 0.45rem 0.65rem 0.5rem;
+  border-radius: 1rem;
+  border: 1px solid var(--fc-border);
+  background: color-mix(in srgb, var(--fc-raised) 52%, transparent);
+  text-align: left;
+}
+
+.fude-fc-stat__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--fc-muted);
+}
+
+.fude-fc-stat__value {
+  display: flex;
+  align-items: baseline;
+  gap: 0.28rem;
+  min-width: 0;
+  font-size: 1.2rem;
+  font-weight: 900;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+  color: var(--fc-text);
+}
+
+.fude-fc-stat__value small {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--fc-muted);
+  white-space: nowrap;
+}
+
+.fude-fc-stat--mem {
+  border-color: color-mix(in srgb, var(--fc-success) 32%, var(--fc-border));
+}
+
+.fude-fc-stat--mem .fude-fc-stat__label {
+  color: var(--fc-success-ink);
+}
+
+.fude-fc-stat--mem .fude-fc-stat__value {
+  color: var(--fc-success-ink);
+}
+
+.fude-fc-stat--btn {
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.fude-fc-stat--btn:hover {
+  border-color: color-mix(in srgb, var(--fc-success) 55%, var(--fc-border));
+  background: color-mix(in srgb, var(--fc-raised) 70%, var(--fc-success) 8%);
+}
+
+.fude-fc-stat--btn:active {
+  transform: scale(0.97);
+}
+
+.fude-fc-stat__chev {
+  position: absolute;
+  right: 0.55rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--fc-success-ink);
+  opacity: 0.75;
+}
+
+.fude-fc-progress {
+  width: 100%;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--fc-text) 10%, transparent);
+}
+
+.fude-fc-progress__fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--fc-success), color-mix(in srgb, var(--fc-gold) 80%, var(--fc-success)));
+  transition: width 0.5s ease;
+}
+
+.fude-fc-deck-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: 2.25rem;
+  padding: 0 0.55rem 0 0.8rem;
+  border-radius: 0.95rem;
+  border: 1px solid var(--fc-border);
+  background: transparent;
+  color: var(--fc-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: left;
+  touch-action: manipulation;
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.fude-fc-deck-btn:hover {
+  color: var(--fc-text);
+  border-color: color-mix(in srgb, var(--fc-gold) 45%, var(--fc-border));
+}
+
+.fude-fc-deck-btn:active {
+  transform: scale(0.985);
+}
+
+.fude-fc-deck-btn__count {
+  margin-left: auto;
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.7rem;
+  height: 1.5rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--fc-gold) 14%, transparent);
+  color: color-mix(in srgb, var(--fc-gold) 70%, var(--fc-text));
+  font-size: 0.68rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Panel: pratinjau admin ---------- */
+
+.fude-fc-admin {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 1rem;
+  border: 1px solid var(--fc-border);
+  background: color-mix(in srgb, var(--fc-raised) 55%, transparent);
+}
+
+.fude-fc-admin__title {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--fc-text);
+}
+
+.fude-fc-admin__desc {
+  margin-top: 0.15rem;
+  font-size: 0.66rem;
+  line-height: 1.35;
+  color: var(--fc-muted);
+}
+
+.fude-fc-switch {
+  position: relative;
+  flex: none;
+  width: 2.75rem;
+  height: 1.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--fc-border);
+  background: color-mix(in srgb, var(--fc-text) 10%, transparent);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.fude-fc-switch.is-on {
+  border-color: color-mix(in srgb, var(--fc-gold) 60%, transparent);
+  background: color-mix(in srgb, var(--fc-gold) 45%, transparent);
+}
+
+.fude-fc-switch__knob {
+  position: absolute;
+  top: 50%;
+  left: 0.2rem;
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 999px;
+  background: var(--fc-text);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transform: translateY(-50%);
+  transition: left 0.2s ease;
+}
+
+.fude-fc-switch.is-on .fude-fc-switch__knob {
+  left: calc(100% - 1.35rem);
+}
+
+/* ---------- Panggung kartu ---------- */
+
+.fude-fc-stack {
+  position: relative;
+  width: 100%;
+  height: clamp(270px, calc(100svh - 532px), 460px);
+  margin-top: 0.25rem;
+  perspective: 1400px;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (min-width: 640px) {
+  .fude-fc-stack {
+    height: clamp(320px, 50svh, 460px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .fude-fc-stack {
+    height: clamp(420px, 62vh, 560px);
+    margin-top: 0;
+  }
+}
+
+.fude-fc-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 2rem;
+  border: 1px solid color-mix(in srgb, var(--fc-gold) 30%, var(--fc-border));
+  background-color: var(--fc-surface);
+  background-repeat: no-repeat;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  box-shadow:
+    0 36px 68px -38px rgba(0, 0, 0, 0.72),
+    inset 0 1px 0 color-mix(in srgb, var(--fc-text) 9%, transparent);
+  transition: border-color 0.25s ease;
+}
+
+.fude-fc-face--front.is-top {
+  cursor: pointer;
+}
+
+.fude-fc-face--front.is-top:hover {
+  border-color: color-mix(in srgb, var(--fc-accent) 62%, var(--fc-border));
+}
+
+.fude-fc-face--back {
+  padding: 1rem;
+  border-color: color-mix(in srgb, var(--fc-accent) 52%, var(--fc-border));
+  transform: rotateY(180deg);
+}
+
+@media (min-width: 640px) {
+  .fude-fc-face {
+    border-radius: 2.25rem;
+  }
+
+  .fude-fc-face--back {
+    padding: 1.5rem;
+  }
+}
+
+/* Pola latar deterministik per kata (tanpa gambar) */
+
+.fude-fc-pat--0 {
+  background-image:
+    radial-gradient(120% 90% at 8% 0%, color-mix(in srgb, var(--fc-accent) 36%, transparent), transparent 58%),
+    radial-gradient(90% 80% at 100% 100%, color-mix(in srgb, var(--fc-gold) 24%, transparent), transparent 62%),
+    linear-gradient(160deg, color-mix(in srgb, var(--fc-surface) 88%, var(--fc-accent) 12%) 0%, var(--fc-surface) 58%);
+}
+
+.fude-fc-pat--1 {
+  background-image:
+    radial-gradient(circle at 82% 14%, color-mix(in srgb, var(--fc-gold) 32%, transparent) 0 15%, transparent 16%),
+    radial-gradient(circle at 82% 14%, transparent 0 26%, color-mix(in srgb, var(--fc-gold) 18%, transparent) 27% 28%, transparent 29%),
+    radial-gradient(circle at 12% 92%, color-mix(in srgb, var(--fc-accent) 34%, transparent), transparent 55%),
+    linear-gradient(200deg, var(--fc-surface) 10%, color-mix(in srgb, var(--fc-surface) 86%, var(--fc-gold) 14%) 100%);
+}
+
+.fude-fc-pat--2 {
+  background-image:
+    radial-gradient(color-mix(in srgb, var(--fc-gold) 36%, transparent) 1.2px, transparent 1.6px),
+    radial-gradient(90% 70% at 90% 8%, color-mix(in srgb, var(--fc-accent) 36%, transparent), transparent 60%),
+    linear-gradient(150deg, color-mix(in srgb, var(--fc-surface) 88%, var(--fc-accent) 12%), var(--fc-surface));
+  background-size: 20px 20px, auto, auto;
+}
+
+.fude-fc-pat--3 {
+  background-image:
+    repeating-linear-gradient(125deg, transparent 0 22px, color-mix(in srgb, var(--fc-gold) 8%, transparent) 22px 23px),
+    radial-gradient(80% 90% at 0% 100%, color-mix(in srgb, var(--fc-accent) 34%, transparent), transparent 60%),
+    radial-gradient(60% 60% at 100% 0%, color-mix(in srgb, var(--fc-gold) 24%, transparent), transparent 65%),
+    linear-gradient(170deg, var(--fc-surface), color-mix(in srgb, var(--fc-surface) 88%, var(--fc-gold) 12%));
+}
+
+.fude-fc-pat--4 {
+  background-image:
+    repeating-conic-gradient(
+      from 215deg at 88% 8%,
+      color-mix(in srgb, var(--fc-accent) 11%, transparent) 0deg 6deg,
+      transparent 6deg 20deg,
+      color-mix(in srgb, var(--fc-gold) 9%, transparent) 20deg 26deg,
+      transparent 26deg 40deg
+    ),
+    radial-gradient(90% 80% at 10% 100%, color-mix(in srgb, var(--fc-accent) 22%, transparent), transparent 60%),
+    radial-gradient(60% 60% at 88% 8%, color-mix(in srgb, var(--fc-gold) 16%, transparent), transparent 70%),
+    linear-gradient(160deg, var(--fc-surface), color-mix(in srgb, var(--fc-surface) 86%, var(--fc-accent) 14%));
+}
+
+.fude-fc-pat--5 {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--fc-text) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--fc-text) 5%, transparent) 1px, transparent 1px),
+    radial-gradient(85% 85% at 50% 115%, color-mix(in srgb, var(--fc-gold) 30%, transparent), transparent 62%),
+    linear-gradient(190deg, var(--fc-surface), color-mix(in srgb, var(--fc-surface) 88%, var(--fc-accent) 12%));
+  background-size: 34px 34px, 34px 34px, auto, auto;
+}
+
+/* Emblem & bingkai dekoratif */
+
+.fude-fc-emblem {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 1;
+  width: min(62%, 280px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--fc-gold) 40%, transparent);
+  background:
+    radial-gradient(circle, color-mix(in srgb, var(--fc-gold) 20%, transparent) 0 30%, transparent 31%),
+    repeating-conic-gradient(
+      from 0deg,
+      color-mix(in srgb, var(--fc-accent) 22%, transparent) 0deg 1deg,
+      transparent 1deg 12deg
+    );
+  box-shadow:
+    inset 0 0 0 8px color-mix(in srgb, var(--fc-surface) 72%, transparent),
+    inset 0 0 0 9px color-mix(in srgb, var(--fc-gold) 28%, transparent),
+    0 0 60px color-mix(in srgb, var(--fc-accent) 16%, transparent);
+  opacity: 0.9;
+  pointer-events: none;
+  transform: translate(-50%, -52%);
+}
+
+.fude-fc-emblem::before {
+  content: "";
+  position: absolute;
+  inset: 19%;
+  border-radius: 50%;
+  border: 1px dashed color-mix(in srgb, var(--fc-gold) 36%, transparent);
+}
+
+.fude-fc-emblem--back {
+  width: min(46%, 210px);
+  opacity: 0.45;
+  transform: translate(-50%, -58%);
+}
+
+.fude-fc-emblem--mini {
+  width: 78%;
+  opacity: 0.4;
+  transform: translate(-50%, -50%);
+}
+
+.fude-fc-emblem--empty {
+  width: min(70%, 260px);
+  opacity: 0.35;
+}
+
+.fude-fc-frame {
+  position: absolute;
+  inset: 0.55rem;
+  z-index: 1;
+  border-radius: 1.5rem;
+  border: 1px solid color-mix(in srgb, var(--fc-text) 7%, transparent);
+  pointer-events: none;
+}
+
+@media (min-width: 640px) {
+  .fude-fc-frame {
+    inset: 0.7rem;
+    border-radius: 1.7rem;
+  }
+}
+
+.fude-fc-front-body {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 0 1.5rem;
+}
+
+.fude-fc-kanji {
+  font-weight: 700;
+  color: var(--fc-text);
+  text-shadow: 0 8px 30px color-mix(in srgb, var(--fc-accent) 36%, transparent);
+}
+
+.fude-fc-verb {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  padding: 0.3rem 0.65rem;
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+}
+
+.fude-fc-hint {
+  position: absolute;
+  left: 50%;
+  z-index: 2;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fc-text) 12%, transparent);
+  background: color-mix(in srgb, var(--fc-surface) 70%, transparent);
+  color: var(--fc-muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.fude-fc-hint--front {
+  top: 1.05rem;
+}
+
+.fude-fc-hint--back {
+  position: relative;
+  left: auto;
+  display: inline-block;
+  margin-top: 0.35rem;
+  transform: none;
+}
+
+.fude-fc-speak {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fc-text) 18%, transparent);
+  background: color-mix(in srgb, var(--fc-surface) 70%, transparent);
+  color: var(--fc-text);
+  touch-action: manipulation;
+  transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.fude-fc-speak:hover {
+  border-color: color-mix(in srgb, var(--fc-accent) 52%, transparent);
+  background: color-mix(in srgb, var(--fc-surface) 84%, var(--fc-accent) 16%);
+}
+
+.fude-fc-speak:active {
+  transform: scale(0.9);
+}
+
+.fude-fc-speak.is-speaking svg {
+  color: var(--fc-accent);
+  animation: fude-fc-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes fude-fc-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+/* Teks sisi belakang */
+
+.fude-fc-kana {
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--fc-text);
+}
+
+.fude-fc-romaji {
+  font-size: 0.78rem;
+  line-height: 1.3;
+  color: var(--fc-muted);
+}
+
+.fude-fc-meaning {
+  font-size: clamp(1.3rem, 3vw, 2.1rem);
+  line-height: 1.2;
+  color: color-mix(in srgb, var(--fc-accent) 72%, var(--fc-text));
+}
+
+/* ---------- Kontrol navigasi ---------- */
+
+.fude-fc-controls {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--fc-border);
+  background: color-mix(in srgb, var(--fc-raised) 55%, transparent);
+  box-shadow: 0 22px 44px -28px rgba(0, 0, 0, 0.7);
+}
+
+@media (min-width: 1024px) {
+  .fude-fc-controls {
+    margin-top: 1.5rem;
+  }
+}
+
+.fude-fc-nav {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 999px;
+  border: 1px solid var(--fc-border);
+  background: color-mix(in srgb, var(--fc-raised) 85%, transparent);
+  color: var(--fc-text);
+  touch-action: manipulation;
+  transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.fude-fc-nav:hover {
+  border-color: color-mix(in srgb, var(--fc-gold) 55%, var(--fc-border));
+  background: color-mix(in srgb, var(--fc-raised) 92%, var(--fc-accent) 8%);
+}
+
+.fude-fc-nav:active {
+  transform: scale(0.94);
+}
+
+.fude-fc-nav:disabled {
+  opacity: 0.4;
+}
+
+.fude-fc-memo {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 0;
+  height: 3rem;
+  padding: 0 0.75rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fc-success) 45%, transparent);
+  background: color-mix(in srgb, var(--fc-success) 16%, transparent);
+  color: var(--fc-success-ink);
+  font-size: 0.9rem;
+  font-weight: 800;
+  box-shadow: 0 12px 26px -18px var(--fc-success);
+  touch-action: manipulation;
+  transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.fude-fc-memo:hover {
+  background: color-mix(in srgb, var(--fc-success) 24%, transparent);
+}
+
+.fude-fc-memo:active {
+  transform: scale(0.97);
+}
+
+.fude-fc-memo.is-memorized {
+  border-color: color-mix(in srgb, var(--fc-success) 72%, transparent);
+  background: color-mix(in srgb, var(--fc-success) 32%, transparent);
+}
+
+.fude-fc-undo {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(100% + 0.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border-radius: 1rem;
+  border: 1px solid color-mix(in srgb, var(--fc-success) 40%, transparent);
+  background: color-mix(in srgb, var(--fc-base) 88%, var(--fc-success) 12%);
+  color: var(--fc-text);
+  font-size: 0.75rem;
+  font-weight: 700;
+  box-shadow: 0 16px 34px -20px rgba(0, 0, 0, 0.6);
+}
+
+.fude-fc-undo__btn {
+  padding: 0.35rem 0.5rem;
+  font-weight: 800;
+  color: var(--fc-success-ink);
+}
+
+.fude-fc-undo__btn:hover {
+  filter: brightness(1.15);
+}
+
+/* ---------- Modal ---------- */
+
+.fude-fc-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.62);
+  overscroll-behavior: contain;
+}
+
+@media (min-width: 768px) {
+  .fude-fc-modal {
+    align-items: center;
+    padding: 1rem;
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+  }
+}
+
+.fude-fc-sheet {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 42rem;
+  max-height: 85svh;
+  overflow: hidden;
+  border-radius: 1.75rem 1.75rem 0 0;
+  border: 1px solid var(--fc-border);
+  background: var(--fc-base);
+  box-shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.8);
+  padding-bottom: calc(env(safe-area-inset-bottom) + 5.25rem);
+}
+
+@media (min-width: 768px) {
+  .fude-fc-sheet {
+    border-radius: 1.75rem;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+.fude-fc-handle {
+  width: 2.5rem;
+  height: 0.25rem;
+  margin: 0.6rem auto 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--fc-text) 22%, transparent);
+}
+
+@media (min-width: 768px) {
+  .fude-fc-handle {
+    display: none;
+  }
+}
+
+.fude-fc-sheet__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1.1rem 1.25rem;
+  border-bottom: 1px solid var(--fc-border);
+}
+
+.fude-fc-sheet__title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--fc-text);
+}
+
+.fude-fc-sheet__desc {
+  margin-top: 0.25rem;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--fc-muted);
+}
+
+.fude-fc-close {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  background: var(--fc-raised);
+  color: var(--fc-muted);
+  transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.fude-fc-close:hover {
+  color: var(--fc-text);
+}
+
+.fude-fc-close:active {
+  transform: scale(0.92);
+}
+
+.fude-fc-sheet__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.fude-fc-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: 1rem;
+  border: 1px solid var(--fc-border);
+  background: color-mix(in srgb, var(--fc-raised) 55%, transparent);
+}
+
+.fude-fc-row__idx {
+  flex: none;
+  width: 1.6rem;
+  padding-top: 0.15rem;
+  text-align: right;
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--fc-muted);
+}
+
+.fude-fc-row__kanji {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--fc-text);
+}
+
+.fude-fc-row__kana {
+  font-size: 0.75rem;
+  color: color-mix(in srgb, var(--fc-gold) 72%, var(--fc-text));
+}
+
+.fude-fc-row__type {
+  font-size: 9px;
+  font-weight: 800;
+  padding: 0.1rem 0.375rem;
+  border-radius: 0.25rem;
+  border: 1px solid transparent;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.fude-fc-row__meaning {
+  margin-top: 0.15rem;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--fc-muted);
+  overflow-wrap: anywhere;
+}
+
+.fude-fc-row__romaji {
+  color: var(--fc-muted);
+  opacity: 0.8;
+}
+
+/* Daftar hafalan berbentuk grid kartu */
+
+.fude-fc-memgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding: 1rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+@media (min-width: 768px) {
+  .fude-fc-memgrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.fude-fc-memcard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 132px;
+  padding: 1.1rem 0.75rem 0.95rem;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  border: 1px solid color-mix(in srgb, var(--fc-gold) 28%, var(--fc-border));
+  background-color: var(--fc-surface);
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.fude-fc-memcard__kanji {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 0.1rem;
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--fc-text);
+  overflow-wrap: anywhere;
+}
+
+.fude-fc-memcard__kana {
+  position: relative;
+  z-index: 2;
+  margin-top: 0.15rem;
+  font-size: 0.82rem;
+  color: color-mix(in srgb, var(--fc-gold) 72%, var(--fc-text));
+}
+
+.fude-fc-memcard__romaji {
+  position: relative;
+  z-index: 2;
+  margin-top: 0.15rem;
+  font-size: 0.66rem;
+  color: var(--fc-muted);
+}
+
+.fude-fc-memcard__meaning {
+  position: relative;
+  z-index: 2;
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: color-mix(in srgb, var(--fc-accent) 72%, var(--fc-text));
+  overflow-wrap: anywhere;
+}
+
+.fude-fc-memcard__remove {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  z-index: 4;
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fc-text) 16%, transparent);
+  background: color-mix(in srgb, var(--fc-base) 70%, transparent);
+  color: var(--fc-text);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.fude-fc-memcard__remove:hover {
+  border-color: #b91c1c;
+  background: #b91c1c;
+  color: #fff;
+}
+
+.fude-fc-memcard__remove:active {
+  transform: scale(0.9);
+}
+
+/* ---------- Kondisi kosong ---------- */
+
+.fude-fc-empty {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  max-width: 28rem;
+  margin: 2rem auto 0;
+  padding: 2rem 1.5rem;
+  overflow: hidden;
+  border-radius: 1.75rem;
+  border: 1px solid color-mix(in srgb, var(--fc-gold) 30%, var(--fc-border));
+  background-color: var(--fc-surface);
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.fude-fc-empty__text {
+  position: relative;
+  z-index: 2;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--fc-text);
+}
+
+.fude-fc-empty__actions {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.fude-fc-empty__btn {
+  padding: 0.55rem 0.8rem;
+  border-radius: 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--fc-gold) 45%, var(--fc-border));
+  background: color-mix(in srgb, var(--fc-gold) 12%, transparent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: color-mix(in srgb, var(--fc-gold) 68%, var(--fc-text));
+  touch-action: manipulation;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.fude-fc-empty__btn:hover {
+  background: color-mix(in srgb, var(--fc-gold) 20%, transparent);
+}
+
+.fude-fc-empty__btn:active {
+  transform: scale(0.97);
+}
+
+.fude-fc-empty__link {
+  padding: 0.55rem 0.8rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--fc-border);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--fc-muted);
+  touch-action: manipulation;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.fude-fc-empty__link:hover {
+  color: var(--fc-text);
+  border-color: color-mix(in srgb, var(--fc-gold) 45%, var(--fc-border));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fude-fc *,
+  .fude-fc *::before,
+  .fude-fc *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
