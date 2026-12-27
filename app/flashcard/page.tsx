@@ -7,7 +7,7 @@ import { getUnlockedVocab, resolveVocabTrack, type VocabItem } from "../../lib/v
 import { getProgress } from "../../lib/progress";
 import { getMemorizedVocabKeys, saveMemorizedVocabKeys } from "../../lib/memorized";
 import { getMemorizedVocabKey } from "../../lib/vocab-identity";
-import { ArrowLeft, ArrowRight, Play, Pause, CheckCircle2, X, BookOpen, ChevronRight, Volume2, List, Eye } from "lucide-react";
+import { ChevronLeft, ChevronRight, Play, Pause, CheckCircle2, X, BookOpen, Volume2, List, Eye } from "lucide-react";
 import dynamic from "next/dynamic";
 import FitText from "../../components/FitText";
 import JapaneseReading from "../../components/JapaneseReading";
@@ -32,32 +32,7 @@ function fcPattern(key: string): string {
   return `fude-fc-pat--${hash % FC_PATTERN_COUNT}`;
 }
 
-// Baris gojuon untuk mengelompokkan daftar kosakata seperti indeks kamus.
-const KANA_ROWS: [string, string][] = [
-  ["あ", "あいうえおぁぃぅぇぉ"],
-  ["か", "かきくけこがぎぐげござじずぜぞ"],
-  ["さ", "さしすせそ"],
-  ["た", "たちつてとだぢづでどっ"],
-  ["な", "なにぬねの"],
-  ["は", "はひふへほばびぶべぼぱぴぷぺぽ"],
-  ["ま", "まみむめも"],
-  ["や", "やゆよゃゅょ"],
-  ["ら", "らりるれろ"],
-  ["わ", "わをんゎゐゑ"],
-];
-const DECK_GROUP_ORDER = ["あ", "か", "さ", "た", "な", "は", "ま", "や", "ら", "わ", "他"];
-function kanaGroup(kana: string): string {
-  const chars = [...(kana || "").normalize("NFKC")];
-  const ch = chars.find((c) => /[\u3041-\u309f\u30a1-\u30fa]/.test(c));
-  if (!ch) return "他";
-  let code = ch.charCodeAt(0);
-  if (code >= 0x30a1 && code <= 0x30f6) code -= 0x60; // katakana -> hiragana
-  const hira = String.fromCharCode(code);
-  for (const [row, members] of KANA_ROWS) {
-    if (members.includes(hira)) return row;
-  }
-  return "他";
-}
+
 
 // Mengecilkan isi (mis. kotak stroke) otomatis supaya muat di ruang yang tersedia.
 // Di ruang yang cukup (desktop) skalanya tetap 1, jadi tampilan tidak berubah.
@@ -160,7 +135,12 @@ function SlidingTabs<T extends string>({
         <span
           aria-hidden="true"
           className="fude-fc-tabs__indicator"
-          style={{ left: box.left, top: box.top, width: box.width, height: box.height }}
+          style={{
+            left: box.left + 2,
+            top: box.top + 2,
+            width: Math.max(0, box.width - 4),
+            height: Math.max(0, box.height - 4),
+          }}
         />
       )}
       {options.map((option) => {
@@ -174,14 +154,8 @@ function SlidingTabs<T extends string>({
             onClick={() => onChange(option.key)}
             className={`fude-fc-tabs__btn ${active ? "is-active" : ""}`}
           >
-            {solid ? (
-              <span className="fude-fc-tabs__label">{option.label}</span>
-            ) : (
-              <>
-                {option.count !== undefined && <span className="fude-fc-tabs__count">{option.count}</span>}
-                <span className="fude-fc-tabs__label">{option.label}</span>
-              </>
-            )}
+            <span className="fude-fc-tabs__label">{option.label}</span>
+            {option.count !== undefined && <span className="fude-fc-tabs__count">{option.count}</span>}
           </button>
         );
       })}
@@ -628,23 +602,6 @@ export default function Flashcard() {
     }
   }
 
-  // Indeks kamus: kelompokkan antrean berdasarkan baris gojuon dari kana.
-  const deckGroups: { key: string; items: (VocabItem & { uid: string })[] }[] = [];
-  {
-    const byRow = new Map<string, (VocabItem & { uid: string })[]>();
-    for (const item of filteredDeck) {
-      const row = kanaGroup(item.kana);
-      let bucket = byRow.get(row);
-      if (!bucket) {
-        bucket = [];
-        byRow.set(row, bucket);
-        deckGroups.push({ key: row, items: bucket });
-      }
-      bucket.push(item);
-    }
-    deckGroups.sort((a, b) => DECK_GROUP_ORDER.indexOf(a.key) - DECK_GROUP_ORDER.indexOf(b.key));
-  }
-
   const learnedInTrack = sourceDeck.filter((card) => memorized.includes(getMemorizedVocabKey(card))).length;
   const learnedPct = sourceDeck.length ? (learnedInTrack / sourceDeck.length) * 100 : 0;
   const fmt = (n: number) => n.toLocaleString("id-ID");
@@ -812,7 +769,7 @@ export default function Flashcard() {
             onClick={() => setIsDeckListOpen(true)}
             className="fude-fc-deck-btn"
           >
-            <List size={15} />
+            <span className="fude-fc-deck-btn__icon"><List size={15} /></span>
             <span>Lihat daftar kosakata</span>
             <span className="fude-fc-deck-btn__count">{fmt(filteredDeck.length)}</span>
           </button>
@@ -1003,7 +960,7 @@ export default function Flashcard() {
               aria-label="Kartu sebelumnya"
               className="fude-fc-nav"
             >
-              <ArrowLeft size={18} />
+              <ChevronLeft size={22} strokeWidth={2.6} />
             </button>
 
             <button
@@ -1012,7 +969,7 @@ export default function Flashcard() {
               aria-pressed={isMemorized}
               className={`fude-fc-memo ${isMemorized ? "is-memorized" : ""}`}
             >
-              <CheckCircle2 size={18} />
+              <span className="fude-fc-memo__icon"><CheckCircle2 size={18} /></span>
               <span>Sudah hafal</span>
             </button>
 
@@ -1020,9 +977,9 @@ export default function Flashcard() {
               onClick={handleNext}
               disabled={isAdvancing}
               aria-label="Kartu berikutnya"
-              className="fude-fc-nav fude-fc-nav--next"
+              className="fude-fc-nav"
             >
-              <ArrowRight size={18} />
+              <ChevronRight size={22} strokeWidth={2.6} />
             </button>
           </div>
         </section>
@@ -1061,34 +1018,25 @@ export default function Flashcard() {
                 <X size={20} />
               </button>
             </div>
-            <div className="fude-fc-sheet__body fude-fc-index">
-              {deckGroups.map((group) => (
-                <section key={group.key} className="fude-fc-index__group">
-                  <h4 className="fude-fc-index__row font-mincho">
-                    <span className="fude-fc-index__row-kana">{group.key}</span>
-                    <span className="fude-fc-index__row-line" aria-hidden="true" />
-                    <span className="fude-fc-index__row-count">{group.items.length}</span>
-                  </h4>
-                  <ul className="fude-fc-index__list">
-                    {group.items.map((v) => (
-                      <li key={v.uid} className="fude-fc-index__item">
-                        <div className="fude-fc-index__word">
-                          <span className="fude-fc-index__kanji font-mincho">{v.kanji}</span>
-                          <span className="fude-fc-index__kana font-mincho">{v.kana}</span>
-                        </div>
-                        <div className="fude-fc-index__def">
-                          <span className="fude-fc-index__meaning">{v.meaning}</span>
-                          {v.romaji ? <span className="fude-fc-index__romaji">{v.romaji}</span> : null}
-                          {v.verbType && (
-                            <span className={`fude-fc-index__type ${typeBadgeClass(v.verbType)}`}>
-                              {v.verbType}
-                            </span>
-                          )}
-                        </div>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
+            <div className="fude-fc-sheet__body fude-fc-deckgrid">
+              {filteredDeck.map((v) => (
+                <div key={v.uid} className="fude-fc-deckcard">
+                  <div className="fude-fc-deckcard__head">
+                    <span className="fude-fc-deckcard__kanji font-mincho">{v.kanji}</span>
+                    <span className="fude-fc-deckcard__kana font-mincho">{v.kana}</span>
+                  </div>
+                  <p className="fude-fc-deckcard__meaning">{v.meaning}</p>
+                  {(v.romaji || v.verbType) && (
+                    <div className="fude-fc-deckcard__foot">
+                      {v.romaji && <span className="fude-fc-deckcard__romaji">{v.romaji}</span>}
+                      {v.verbType && (
+                        <span className={`fude-fc-deckcard__type ${typeBadgeClass(v.verbType)}`}>
+                          {v.verbType}
+                        </span>
+                      )}
+                    </div>
+                  )}
+                </div>
               ))}
             </div>
           </div>
