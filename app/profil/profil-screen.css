@@ -25,8 +25,8 @@
 .ps-hp, .ps-time { height: 12px; margin: 12px 0; border-radius: 9px; overflow: hidden; background: rgb(var(--fp-track)); }
 .ps-hp i, .ps-time i { display: block; height: 100%; background: linear-gradient(90deg, rgb(var(--a)), rgb(var(--fp-accent-deep))); transition: width .4s; }
 .ps-time { height: 5px; }
-.ps-time i { animation: ps-time 7s linear forwards; }
-@keyframes ps-time { from { width: 100%; } to { width: 0; } }
+.ps-time i { transition: none; transform-origin: left center; animation: ps-time 7s linear forwards; }
+@keyframes ps-time { from { transform: scaleX(1); } to { transform: scaleX(0); } }
 .ps-oni { font-size: 90px; line-height: 1.2; color: rgb(var(--a)); text-shadow: 0 0 36px rgb(var(--a)); }
 .ps-oni.is-hit { animation: ps-hit .45s; }
 @keyframes ps-hit { 20% { translate: -14px 0; scale: 1.25; color: rgb(var(--fp-text)); } 50% { translate: 12px 0; } 80% { translate: -6px 0; } }

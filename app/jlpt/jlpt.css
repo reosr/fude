@@ -223,11 +223,12 @@ html[data-fude-theme="akari"] .jlpt-level-card__pill {
   animation-delay: calc(var(--i, 0) * 90ms + 220ms);
 }
 .jlpt-result-section__fill {
+  transform-origin: left center;
   animation: jlpt-bar-grow 900ms var(--jlpt-ease) backwards;
   animation-delay: calc(var(--i, 0) * 90ms + 340ms);
 }
 @keyframes jlpt-bar-grow {
-  from { width: 0; }
+  from { transform: scaleX(0); }
 }
 
 /* ===== Pembahasan: umpan balik benar/salah ===== */
