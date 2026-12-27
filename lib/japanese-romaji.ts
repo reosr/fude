@@ -420,9 +420,16 @@ function groupRubySpansByLexicalWord(
     );
     if (reading === null) continue;
 
-    const lexicalReading = ROMAJI_FORCED_COMPOUND_SURFACES.includes(rangeSurface)
-      ? reading.replace(/\s+/gu, "")
-      : reading;
+    // 国名カタカナ + 人 selalu dibaca じん (アメリカ人 → amerikajin),
+    // bukan mengikuti bacaan umum 人 (ひと).
+    const nationalityReading = /^[ァ-ヶー]+人$/u.test(rangeSurface)
+      ? toHiragana(rangeSurface.slice(0, -1)) + "じん"
+      : null;
+
+    const lexicalReading = nationalityReading ??
+      (ROMAJI_FORCED_COMPOUND_SURFACES.includes(rangeSurface)
+        ? reading.replace(/\s+/gu, "")
+        : reading);
 
     overlaps.forEach(({ index }) => consumed.add(index));
     grouped.push({
@@ -602,8 +609,14 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         continue;
       }
 
-      // 「にし + て」は に + して。ようにしています／にしては などに対応。
-      if (surface === "にし" && ["て", "ては"].includes(raw[index + 1]?.segment ?? "")) {
+      // 「にし + て／ます／といて」は に + し。ようにしています／にしては／Mにします などに対応。
+      if (
+        surface === "にし" &&
+        [
+          "て", "ては", "ます", "ました", "ません", "ましょう", "た", "たら", "ない", "なく",
+          "とい", "といて", "とく", "といた",
+        ].includes(raw[index + 1]?.segment ?? "")
+      ) {
         pushToken("に", tokenStart, tokenStart + 1);
         pushToken("し", tokenStart + 1, tokenEnd);
         continue;
@@ -763,12 +776,41 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         continue;
       }
 
+      // Segmenter kadang menempelkan partikel は ke kata tanya berikutnya:
+      // には・はだれ → に・は・だれ. Pisahkan agar は terbaca wa.
+      const haParticleWord = /^は(だれ|どなた|どこ|どれ|どちら|いつ|なに|なん|どう|どんな|どの|いくら|どうして|なんで|だれか|なにか)$/u.exec(surface);
+      if (
+        haParticleWord &&
+        tokens.length > 0 &&
+        tokens[tokens.length - 1].end === tokenStart
+      ) {
+        pushToken("は", tokenStart, tokenStart + 1);
+        pushToken(haParticleWord[1], tokenStart + 1, tokenEnd);
+        continue;
+      }
+
+      // おいしそうです: Segmenter memecah おい + しそう.
+      if (
+        surface === "おい" &&
+        raw[index + 1] &&
+        /^し(?:そう|すぎ|さ|かった|く|い)/u.test(raw[index + 1].segment)
+      ) {
+        const next = raw[index + 1];
+        pushToken(surface + next.segment, tokenStart, start + next.index + next.segment.length);
+        index += 1;
+        continue;
+      }
+
       // はし／はしれ di awal klausa adalah kata leksikal (hashi/hashire),
-      // bukan partikel topik wa + kata berikutnya.
+      // bukan partikel topik wa + kata berikutnya. Tanda kutip/tanda kurung
+      // penutup bukan awal klausa: 「禁煙」はたばこ → wa tabako.
       const precedingToken = tokens[tokens.length - 1];
+      const precedingIsClosingMark =
+        precedingToken?.punctuation === true &&
+        /^[」』）)"”’\]]+$/u.test(precedingToken.surface);
       if (
         surface === "は" &&
-        (!precedingToken || precedingToken.punctuation) &&
+        (!precedingToken || (precedingToken.punctuation && !precedingIsClosingMark)) &&
         raw[index + 1] &&
         /^[ぁ-ゖァ-ヺー]+$/u.test(raw[index + 1].segment) &&
         tokenEnd === start + raw[index + 1].index
@@ -968,16 +1010,30 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
         continue;
       }
 
-      // ご + ざ + い + ます adalah satu kata bantu: gozaimasu.
+      // ご + ざ + い + ます／ました adalah satu kata bantu: gozaimasu.
       if (
         surface === "ご" &&
         raw[index + 1]?.segment === "ざ" &&
         raw[index + 2]?.segment === "い" &&
-        raw[index + 3]?.segment === "ます"
+        (raw[index + 3]?.segment === "ます" || raw[index + 3]?.segment === "ました")
       ) {
         const last = raw[index + 3];
+        const form = last.segment === "ました" ? "ございました" : "ございます";
         const gozaimasuEnd = start + last.index + last.segment.length;
-        pushToken("ございます", tokenStart, gozaimasuEnd);
+        pushToken(form, tokenStart, gozaimasuEnd);
+        index += 3;
+        continue;
+      }
+      // ご + ざ + いま + した → ございました (ありがとうございました).
+      if (
+        surface === "ご" &&
+        raw[index + 1]?.segment === "ざ" &&
+        raw[index + 2]?.segment === "いま" &&
+        raw[index + 3]?.segment === "した"
+      ) {
+        const last = raw[index + 3];
+        const gozaimashitaEnd = start + last.index + last.segment.length;
+        pushToken("ございました", tokenStart, gozaimashitaEnd);
         index += 3;
         continue;
       }
@@ -1905,9 +1961,10 @@ export function romanizeJapaneseSource(source: RomajiSource): string | null {
 
     // は hanya dibaca wa ketika berfungsi sebagai partikel setelah
     // unsur sebelumnya. Di awal klausa, は dapat menjadi bunyi ha dalam
-    // kata seperti はし／はしれ.
+    // kata seperti はし／はしれ. Surface tetap "は" agar partikel ini
+    // tidak ikut digabung ke fragmen kana berikutnya.
     if (token.surface === "は" && previous && !previous.punctuation) {
-      merged.push({ ...token, surface: "わ", kana: "わ" });
+      merged.push({ ...token, kana: "わ" });
       continue;
     }
 

@@ -8,6 +8,12 @@ const KANA_BASE: Record<string, string> = {
   ぁ:"a",ぃ:"i",ぅ:"u",ぇ:"e",ぉ:"o",ゎ:"wa",
 };
 const KANA_SMALL: Record<string, string> = { ゃ: "ya", ゅ: "yu", ょ: "yo" };
+const KANA_DIGRAPHS: Record<string, string> = {
+  うぃ: "wi", うぇ: "we", うぉ: "wo", いぇ: "ye",
+  くぁ: "kwa", くぃ: "kwi", くぇ: "kwe", くぉ: "kwo",
+  ぐぁ: "gwa", ぐぃ: "gwi", ぐぇ: "gwe", ぐぉ: "gwo",
+  ゔぁ: "va", ゔぃ: "vi", ゔぇ: "ve", ゔぉ: "vo",
+};
 
 
 export function toHiragana(value: string): string {
@@ -23,6 +29,18 @@ export function kanaToRomaji(value: string, readParticles = true): string {
     const c = src[i];
     if (c === "っ") { geminate = true; continue; }
     if (c === "ー") { const last = out.match(/[aiueo]$/); if (last) out += last[0]; continue; }
+    const pair = src.slice(i, i + 2);
+    const digraph = KANA_DIGRAPHS[pair];
+    if (digraph) {
+      if (geminate) {
+        out += digraph[0] + digraph;
+        geminate = false;
+      } else {
+        out += digraph;
+      }
+      i++;
+      continue;
+    }
     let syl = KANA_BASE[c];
     if (syl === undefined) { out += c; geminate = false; continue; }
     const next = src[i + 1];
@@ -38,12 +56,14 @@ export function kanaToRomaji(value: string, readParticles = true): string {
       i++;
     }
     const atEnd = i + 1 >= src.length || !/[ぁ-ゖ]/.test(src[i + 1]);
-    if (readParticles && atEnd && c === "は" && i > 0) syl = "wa";
+    // 「はは」adalah kata 母 (haha), bukan partikel wa di akhir.
+    if (readParticles && atEnd && c === "は" && i > 0 && src !== "はは") syl = "wa";
     if (readParticles && atEnd && c === "へ" && i > 0) syl = "e";
     if (readParticles && c === "は" && src.length === 1) syl = "wa";
     if (readParticles && c === "へ" && src.length === 1) syl = "e";
     if (geminate) { syl = (syl.startsWith("ch") ? "t" : syl[0]) + syl; geminate = false; }
-    if (c === "ん" && /^[aiueoyg]/.test(KANA_BASE[src[i + 1]] ?? "")) syl = "n'";
+    const nextSyl = src[i + 1] === "を" ? "o" : (KANA_BASE[src[i + 1]] ?? "");
+    if (c === "ん" && /^[aiueoy]/.test(nextSyl)) syl = "n'";
     out += syl;
   }
   // っ di akhir kata (mis. batang bentuk-て: 買っ、しまっ) terbaca "tt" sebagai

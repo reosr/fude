@@ -142,7 +142,7 @@ const content: IrodoriLessonContent = {
     {
       title: "01 · Membandingkan sesuatu dengan benda atau makanan lain",
       pattern: "N1 みたいな N2",
-      example: <>サイウアは、ソーセージみたいな料理です。<br />きりたんぽは、ご飯を使ったおもちみたいな食べ物です。</>, romaji: "Saiua wa, soosēji mitai na ryouri desu. / Kiritanpo wa, gohan o tsukatta omochi mitai na tabemono desu.",
+      example: <>サイウアは、ソーセージみたいな料理です。<br />きりたんぽは、ご飯を使ったおもちみたいな食べ物です。</>, romaji: "Saiua wa, sooseeji mitai na ryouri desu. / Kiritanpo wa, gohan o tsukatta omochi mitai na tabemono desu.",
       note: "N1 みたいな N2 berarti N2 yang mirip dengan N1. Pola ini berguna untuk menjelaskan makanan yang belum dikenal dengan membandingkannya dengan sesuatu yang lebih akrab. Karena みたいな menerangkan kata benda setelahnya, bentuk yang digunakan adalah みたいな + kata benda. Dalam situasi formal, みたいな dapat diganti dengan のような.",
     },
     {

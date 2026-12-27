@@ -346,7 +346,7 @@ const additionalReadingRegressionTests = [
   ["来られる・potensial/pasif", "来られる", "korareru"],
   ["来させる・kausatif", "来させる", "kosaseru"],
   ["来させられる・kausatif pasif", "来させられる", "kosaserareru"],
-  ["来ませんでした・negatif lampau sopan", "来ませんでした", "kimasendeshita"],
+  ["来ませんでした・negatif lampau sopan", "来ませんでした", "kimasen deshita"],
   ["五百円の数字を単位と分けて読む", "五百円", "gohyaku en"],
   ["止まっていますの正しい読み", "止まっています", "tomatte imasu"],
   ["動いていますの正しい読み", "動いています", "ugoite imasu"],
