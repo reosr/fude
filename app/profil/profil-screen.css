@@ -1420,3 +1420,10 @@ html[data-fude-tier="low"][data-fude-theme="akari"] .ps-map circle,
 html[data-fude-tier="low"][data-fude-theme="akari"] .ps-map .is-now .ps-map__node {
   filter: none !important;
 }
+
+/* Mode hemat: matikan sheen HP/kenki dan denyut drop-shadow node peta. */
+html[data-fude-slow="true"] .ps-hpbar .ps-hp i::after,
+html[data-fude-slow="true"] .ps-kenki.is-full .ps-kenki__track i,
+html[data-fude-slow="true"] .ps-map .is-now circle {
+  animation: none !important;
+}
