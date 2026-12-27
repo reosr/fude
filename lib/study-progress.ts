@@ -197,6 +197,38 @@ export function getCompletedJlptSetIds(): string[] {
   return Array.from(completed);
 }
 
+/** Id set JLPT yang sudah selesai (termasuk hasil lama ber-flag isFinished). */
+export function getFinishedJlptSetIds(): string[] {
+  if (typeof window === "undefined") return [];
+
+  const finished = new Set<string>();
+
+  try {
+    for (let index = 0; index < window.localStorage.length; index += 1) {
+      const key = window.localStorage.key(index);
+      if (!key?.startsWith("jlpt_result_")) continue;
+
+      try {
+        const raw = window.localStorage.getItem(key);
+        const result = raw ? JSON.parse(raw) : null;
+        if (
+          result?.completedOnce === true ||
+          result?.isFinished === true ||
+          result?.isPerfect === true
+        ) {
+          finished.add(key.slice("jlpt_result_".length));
+        }
+      } catch {
+        // Abaikan hasil lama atau data set yang tidak valid.
+      }
+    }
+  } catch (error) {
+    console.warn("Gagal membaca progres JLPT:", error);
+  }
+
+  return Array.from(finished);
+}
+
 export function useStudyProgress(): StudyProgress {
   return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 }

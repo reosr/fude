@@ -9,7 +9,10 @@ import {
   readJsonBody,
 } from "@/lib/api-security";
 import { buildListeningTranscripts, type JLPTTranscript } from "@/lib/jlpt-transcripts";
-import { getJlptUnlockBab } from "@/lib/jlpt-unlock";
+import {
+  getJlptPrerequisiteLevel,
+  isJlptLevelAvailable,
+} from "@/lib/jlpt-unlock";
 import { resolveViewer } from "@/lib/server/n3-access";
 import {
   createEconomyServiceClient,
@@ -87,7 +90,8 @@ export async function POST(request: Request) {
     return jsonError(400, "INVALID_ANSWERS");
   }
 
-  // Level harus sudah terbuka menurut progres resmi server (admin lolos).
+  // Level harus sudah terbuka: minimal 1 set selesai di level sebelumnya
+  // menurut hasil terverifikasi server (admin lolos).
   const viewer = await resolveViewer();
   if (viewer.kind === "guest") {
     return jsonError(401, "AUTH_REQUIRED");
@@ -96,9 +100,36 @@ export async function POST(request: Request) {
     return jsonError(503, "JLPT_ACCESS_UNAVAILABLE");
   }
   if (viewer.kind === "user") {
-    const requiredBab = getJlptUnlockBab(level);
-    if (requiredBab === null || viewer.currentBab < requiredBab) {
+    if (!isJlptLevelAvailable(level)) {
       return jsonError(403, "JLPT_LEVEL_LOCKED");
+    }
+
+    const prerequisite = getJlptPrerequisiteLevel(level);
+    if (prerequisite) {
+      try {
+        const { data: finishedSets, error: finishedError } =
+          await createEconomyServiceClient()
+            .from("fude_verified_jlpt")
+            .select("set_id")
+            .eq("user_id", viewer.userId)
+            .eq("level", prerequisite)
+            .limit(1);
+
+        if (finishedError) {
+          console.error(
+            "Gagal memeriksa hasil JLPT untuk membuka level:",
+            finishedError
+          );
+          return jsonError(503, "JLPT_ACCESS_UNAVAILABLE");
+        }
+
+        if (!finishedSets || finishedSets.length === 0) {
+          return jsonError(403, "JLPT_LEVEL_LOCKED");
+        }
+      } catch (error) {
+        console.error("Gagal memeriksa akses level JLPT:", error);
+        return jsonError(503, "JLPT_ACCESS_UNAVAILABLE");
+      }
     }
   }
 

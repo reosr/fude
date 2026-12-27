@@ -11,8 +11,10 @@ import type { JLPTLevelIndex, JLPTSetData } from "../../../../data/jlpt-types";
 import { useAdminAccess } from "../../../../components/AdminAccessProvider";
 import { useGuestLoginRequired } from "../../../../components/useGuestLoginRequired";
 import {
-  getJlptUnlockBab,
-  useLearningProgress,
+  getJlptPrerequisiteLevel,
+  isJlptLevelAvailable,
+  isJlptLevelUnlockedBySets,
+  useCompletedJlptSetIds,
 } from "../../../../lib/jlpt-access";
 import "../../../../app/profil/fude-profile-themes.css";
 
@@ -22,12 +24,15 @@ export default function JLPTTestPage() {
 
   const level = String(params.level ?? "").toUpperCase();
   const setId = params.setId as string;
-  const progress = useLearningProgress();
+  const completedSetIds = useCompletedJlptSetIds();
   const { isAdmin, isLoading: adminLoading } = useAdminAccess();
   const guestLoginRequired = useGuestLoginRequired();
-  const requiredBab = getJlptUnlockBab(level);
-  const lockedByProgress = requiredBab !== null && progress < requiredBab;
-  const levelLocked = lockedByProgress && !isAdmin && !adminLoading;
+  const available = isJlptLevelAvailable(level);
+  const prerequisite = getJlptPrerequisiteLevel(level);
+  const lockedByPrerequisite =
+    available && !isJlptLevelUnlockedBySets(level, completedSetIds);
+  const levelLocked =
+    lockedByPrerequisite && !isAdmin && !adminLoading;
   const indexedLevel = (jlptIndex as JLPTLevelIndex[]).find(
     (item) => String(item.level).toUpperCase() === level
   );
@@ -48,8 +53,8 @@ export default function JLPTTestPage() {
 
     const loadData = async () => {
       // Level terkunci: jangan ambil soal. Saat status admin belum diketahui
-      // dan progres belum cukup, tunggu dulu supaya admin tetap bisa masuk.
-      if (lockedByProgress && adminLoading) {
+      // dan prasyarat belum selesai, tunggu dulu supaya admin tetap bisa masuk.
+      if (lockedByPrerequisite && adminLoading) {
         if (active) setIsLoading(true);
         return;
       }
@@ -144,7 +149,7 @@ export default function JLPTTestPage() {
   }, [
     level,
     setId,
-    lockedByProgress,
+    lockedByPrerequisite,
     levelLocked,
     adminLoading,
     guestStatusPending,
@@ -159,7 +164,7 @@ export default function JLPTTestPage() {
     );
   }
 
-  if (levelLocked && requiredBab !== null) {
+  if (levelLocked && prerequisite) {
     return (
       <div className="fude-jlpt-page jlpt-page relative max-w-4xl mx-auto space-y-6 pb-10">
         <div className="rounded-[28px] border border-[rgb(var(--fp-gold-dark)/0.45)] bg-[rgb(var(--fp-card))] p-8 text-center shadow-[0_18px_60px_rgba(0,0,0,0.35)]">
@@ -170,15 +175,14 @@ export default function JLPTTestPage() {
             Latihan JLPT {level} masih terkunci
           </h2>
           <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-[rgb(var(--fp-muted))]">
-            Selesaikan dulu Bab 1–{requiredBab - 1} supaya level {level} terbuka.
-            Progres kamu sekarang: Bab {progress}.
+            Selesaikan 1 set JLPT {prerequisite} dulu supaya level {level} terbuka.
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
             <Link
-              href="/belajar"
+              href={`/jlpt/${prerequisite}`}
               className="rounded-xl border border-[rgb(var(--fp-gold)/0.4)] bg-[rgb(var(--fp-card-raised))] px-4 py-2.5 text-sm font-bold text-[rgb(var(--fp-gold-bright))] transition-colors hover:bg-[rgb(var(--fp-btn-hover))]"
             >
-              Lanjut belajar
+              Ke latihan JLPT {prerequisite}
             </Link>
             <Link
               href="/jlpt"

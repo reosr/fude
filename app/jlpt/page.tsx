@@ -9,7 +9,12 @@ import type { JLPTLevelIndex, JLPTSetSummary, SavedJLPTResult } from "../../data
 import { assetUrl } from "@/lib/asset-url";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 import { useGuestLoginRequired } from "@/components/useGuestLoginRequired";
-import { getJlptUnlockBab, useLearningProgress } from "@/lib/jlpt-access";
+import {
+  getJlptPrerequisiteLevel,
+  isJlptLevelAvailable,
+  isJlptLevelUnlockedBySets,
+  useCompletedJlptSetIds,
+} from "@/lib/jlpt-access";
 import "../profil/fude-profile-themes.css";
 
 interface LevelSummary {
@@ -64,7 +69,7 @@ export default function JLPTPage() {
   );
   const [isLoading, setIsLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
-  const progress = useLearningProgress();
+  const completedSetIds = useCompletedJlptSetIds();
   const { isAdmin } = useAdminAccess();
   const guestLoginRequired = useGuestLoginRequired();
 
@@ -176,9 +181,12 @@ export default function JLPTPage() {
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {summaries.map((summary, summaryIndex) => {
             const details = LEVEL_DETAILS[summary.level];
-            const requiredBab = getJlptUnlockBab(summary.level);
-            const available = requiredBab !== null;
-            const unlocked = isAdmin || (available && progress >= requiredBab);
+            const available = isJlptLevelAvailable(summary.level);
+            const prerequisite = getJlptPrerequisiteLevel(summary.level);
+            const unlocked =
+              isAdmin ||
+              (available &&
+                isJlptLevelUnlockedBySets(summary.level, completedSetIds));
             const percent = unlocked && summary.totalSets > 0
               ? Math.round((summary.completedSets / summary.totalSets) * 100)
               : 0;
@@ -232,7 +240,7 @@ export default function JLPTPage() {
                       {!available
                         ? "Belum ada set latihan"
                         : !unlocked
-                          ? `Buka setelah mencapai Bab ${requiredBab}`
+                          ? `Selesaikan 1 set ${prerequisite} dulu`
                           : summary.totalSets > 0
                             ? `${summary.completedSets}/${summary.totalSets} set selesai`
                             : "Belum ada set latihan"}
@@ -281,7 +289,7 @@ export default function JLPTPage() {
                 aria-disabled="true"
                 aria-label={`Latihan JLPT ${summary.level} ${
                   available
-                    ? `terkunci, buka setelah mencapai Bab ${requiredBab}`
+                    ? `terkunci, selesaikan 1 set ${prerequisite} untuk membuka`
                     : "belum tersedia"
                 }`}
                 style={{ "--i": summaryIndex } as CSSProperties}

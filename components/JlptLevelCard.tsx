@@ -2,11 +2,15 @@
 
 import Image from "next/image";
 import SpotlightLink from "./SpotlightLink";
-import { useSyncExternalStore } from "react";
 import { Check, Lock } from "lucide-react";
-import { getCompletedJlptSetIds } from "@/lib/study-progress";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
-import { getJlptUnlockBab, useLearningProgress } from "@/lib/jlpt-access";
+import {
+  getJlptPrerequisiteLevel,
+  isJlptLevelAvailable,
+  isJlptLevelUnlockedBySets,
+  isJlptSetOfLevel,
+  useCompletedJlptSetIds,
+} from "@/lib/jlpt-access";
 
 interface JlptLevelCardProps {
   level: string;
@@ -16,42 +20,21 @@ interface JlptLevelCardProps {
   delay?: number;
 }
 
-function subscribe(callback: () => void): () => void {
-  window.addEventListener("storage", callback);
-  window.addEventListener("focus", callback);
-
-  return () => {
-    window.removeEventListener("storage", callback);
-    window.removeEventListener("focus", callback);
-  };
-}
-
-// Snapshot berupa string supaya nilainya stabil antar pemanggilan.
-function getSnapshot(): string {
-  return getCompletedJlptSetIds().sort().join("|");
-}
-
-function getServerSnapshot(): string {
-  return "";
-}
-
 // Menghitung set yang id-nya memuat kode level (misal "n5-set-1" atau "N5_2").
-// Bila format id berbeda, hasilnya 0 dan lencana tidak tampil.
-function countForLevel(snapshot: string, level: string): number {
-  if (!snapshot) return 0;
-  const pattern = new RegExp(`(^|[^a-z])${level}(?!\\d)`, "i");
-  return snapshot.split("|").filter((id) => pattern.test(id)).length;
+function countForLevel(ids: string[], level: string): number {
+  return ids.filter((id) => isJlptSetOfLevel(id, level)).length;
 }
 
 export default function JlptLevelCard({ level, image, featured = false, delay = 0 }: JlptLevelCardProps) {
-  const snapshot = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
-  const done = countForLevel(snapshot, level);
-  const progress = useLearningProgress();
+  const completedSetIds = useCompletedJlptSetIds();
+  const done = countForLevel(completedSetIds, level);
   const { isAdmin } = useAdminAccess();
 
-  const requiredBab = getJlptUnlockBab(level);
-  const available = requiredBab !== null;
-  const unlocked = isAdmin || (available && progress >= requiredBab);
+  const available = isJlptLevelAvailable(level);
+  const prerequisite = getJlptPrerequisiteLevel(level);
+  const unlocked =
+    isAdmin ||
+    (available && isJlptLevelUnlockedBySets(level, completedSetIds));
   const locked = !unlocked;
 
   const cardClassName = `fude-home-jlpt-card fude-akari-photo-card fude-rise group relative flex h-36 flex-col items-center justify-center overflow-hidden rounded-xl border border-[#33312E] bg-[#1E1D1B] p-4 text-center transition-all ${
@@ -95,7 +78,9 @@ export default function JlptLevelCard({ level, image, featured = false, delay = 
       {locked ? (
         <span className="fude-akari-photo-card__label relative z-10 mt-2 inline-flex items-center gap-1 rounded-full border border-white/15 bg-black/55 px-2 py-0.5 text-[10px] font-bold text-white/75 backdrop-blur-sm">
           <Lock size={10} aria-hidden="true" />
-          {available ? `Terkunci · Bab ${requiredBab}` : "Segera hadir"}
+          {available && prerequisite
+            ? `Terkunci · 1 set ${prerequisite}`
+            : "Segera hadir"}
         </span>
       ) : (
         done > 0 && (
@@ -112,7 +97,11 @@ export default function JlptLevelCard({ level, image, featured = false, delay = 
     return (
       <div
         aria-disabled="true"
-        aria-label={`Latihan JLPT ${level} terkunci${available ? `, buka setelah mencapai Bab ${requiredBab}` : ", segera hadir"}`}
+        aria-label={`Latihan JLPT ${level} terkunci${
+          available && prerequisite
+            ? `, selesaikan 1 set ${prerequisite} untuk membuka`
+            : ", segera hadir"
+        }`}
         style={{ animationDelay: `${delay}ms` }}
         className={cardClassName}
       >
