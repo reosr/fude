@@ -2662,3 +2662,25 @@ html[data-fude-slow="true"] .lv2-fl,
 html[data-fude-slow="true"] .lv2-cf-line {
   animation: none !important;
 }
+
+/* HP low: animasi dekoratif sheen/flow yang me-repaint area luas dimatikan. */
+html[data-fude-mobile="true"][data-fude-tier="low"] .baca-hero::after,
+html[data-fude-mobile="true"][data-fude-tier="low"] .bmap-hero::after,
+html[data-fude-mobile="true"][data-fude-tier="low"] .fude-hero::after,
+html[data-fude-mobile="true"][data-fude-tier="low"] .jlpt-hero::after,
+html[data-fude-mobile="true"][data-fude-tier="low"] .prof-hero::before,
+html[data-fude-mobile="true"][data-fude-tier="low"] .pra-hero::after,
+html[data-fude-mobile="true"][data-fude-tier="low"] .irodori-learning main > header::after,
+html[data-fude-mobile="true"][data-fude-tier="low"] .ps-map polyline,
+html[data-fude-mobile="true"][data-fude-tier="low"] .baca-bar__fill,
+html[data-fude-mobile="true"][data-fude-tier="low"] .bmap-bar__fill,
+html[data-fude-mobile="true"][data-fude-tier="low"] .jlpt-level-card__fill,
+html[data-fude-mobile="true"][data-fude-tier="low"] .pra-bar__fill,
+html[data-fude-mobile="true"][data-fude-tier="low"] .fude-progress__fill,
+html[data-fude-mobile="true"][data-fude-tier="low"] .lvk-progress-fill,
+html[data-fude-mobile="true"][data-fude-tier="low"] .lvk-title,
+html[data-fude-mobile="true"][data-fude-tier="low"] .fude-hero-title,
+html[data-fude-mobile="true"][data-fude-tier="low"] .lv2-fl,
+html[data-fude-mobile="true"][data-fude-tier="low"] .lv2-cf-line {
+  animation: none !important;
+}
