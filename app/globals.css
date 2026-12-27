@@ -2637,3 +2637,28 @@ html[data-fude-mobile="true"][data-fude-tier="low"] .fude-gacha-pulse,
 html[data-fude-mobile="true"][data-fude-tier="low"] .fude-flame-active {
   animation: none !important;
 }
+
+/* ===== Adaptive quality: aktif otomatis hanya saat governor FPS mendeteksi perangkat berat ===== */
+html[data-fude-slow="true"] * {
+  backdrop-filter: none !important;
+}
+html[data-fude-slow="true"] .baca-hero::after,
+html[data-fude-slow="true"] .bmap-hero::after,
+html[data-fude-slow="true"] .fude-hero::after,
+html[data-fude-slow="true"] .jlpt-hero::after,
+html[data-fude-slow="true"] .prof-hero::before,
+html[data-fude-slow="true"] .pra-hero::after,
+html[data-fude-slow="true"] .irodori-learning main > header::after,
+html[data-fude-slow="true"] .ps-map polyline,
+html[data-fude-slow="true"] .baca-bar__fill,
+html[data-fude-slow="true"] .bmap-bar__fill,
+html[data-fude-slow="true"] .jlpt-level-card__fill,
+html[data-fude-slow="true"] .pra-bar__fill,
+html[data-fude-slow="true"] .fude-progress__fill,
+html[data-fude-slow="true"] .lvk-progress-fill,
+html[data-fude-slow="true"] .lvk-title,
+html[data-fude-slow="true"] .fude-hero-title,
+html[data-fude-slow="true"] .lv2-fl,
+html[data-fude-slow="true"] .lv2-cf-line {
+  animation: none !important;
+}

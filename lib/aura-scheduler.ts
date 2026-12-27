@@ -26,6 +26,13 @@ function currentFps(): number {
   return Math.max(24, Math.round(base * factor));
 }
 
+function applySlowFlag() {
+  if (typeof document === "undefined") return;
+  const root = document.documentElement;
+  if (level >= 2) root.dataset.fudeSlow = "true";
+  else delete root.dataset.fudeSlow;
+}
+
 function resetGovernor() {
   lastDraw = 0;
   lastRaf = 0;
@@ -34,6 +41,7 @@ function resetGovernor() {
   slowWindows = 0;
   fastWindows = 0;
   level = 0;
+  applySlowFlag();
 }
 
 function loop(now: number) {
@@ -47,6 +55,8 @@ function loop(now: number) {
   if (!runners.size) {
     raf = 0;
     lastRaf = 0;
+    level = 0;
+    applySlowFlag();
     return;
   }
 
@@ -59,6 +69,7 @@ function loop(now: number) {
       if (slowWindows >= 2 && level < 2) {
         level += 1;
         slowWindows = 0;
+        applySlowFlag();
       }
     } else if (ema < 18.5) {
       slowWindows = 0;
@@ -67,6 +78,7 @@ function loop(now: number) {
       if (fastWindows >= 10 && level > 0) {
         level -= 1;
         fastWindows = 0;
+        applySlowFlag();
       }
     } else {
       slowWindows = 0;

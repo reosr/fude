@@ -318,13 +318,31 @@ export default function UnlockFxCanvas({
     }
 
     let raf = 0;
-    const start = performance.now();
+    let start = performance.now();
+    let hiddenAt = 0;
     const loop = (now: number) => {
       draw((now - start) / 1000);
       raf = requestAnimationFrame(loop);
     };
-    raf = requestAnimationFrame(loop);
-    return () => cancelAnimationFrame(raf);
+    const onVisibility = () => {
+      if (document.hidden) {
+        if (!hiddenAt) hiddenAt = performance.now();
+        if (raf) cancelAnimationFrame(raf);
+        raf = 0;
+      } else if (hiddenAt) {
+        // Geser waktu mulai supaya animasi lanjut dari posisi terakhir, bukan melompat.
+        start += performance.now() - hiddenAt;
+        hiddenAt = 0;
+        raf = requestAnimationFrame(loop);
+      }
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    if (!document.hidden) raf = requestAnimationFrame(loop);
+    else hiddenAt = performance.now();
+    return () => {
+      cancelAnimationFrame(raf);
+      document.removeEventListener("visibilitychange", onVisibility);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [mode, duration, tintKey]);
 
