@@ -47,6 +47,8 @@ async function readJson<T>(file: string): Promise<T> {
   return JSON.parse(raw) as T;
 }
 
+const KANJI_PATTERN = /[\u3400-\u9fff\uf900-\ufaff]/;
+
 function shuffle<T>(items: T[]): T[] {
   const result = [...items];
   for (let i = result.length - 1; i > 0; i--) {
@@ -160,6 +162,7 @@ export async function POST(request: Request) {
   if (!parsed.ok) return parsed.response;
   const body = parsed.body as {
     action?: unknown;
+    mode?: unknown;
     progress?: unknown;
     n3Progress?: unknown;
     key?: unknown;
@@ -259,8 +262,16 @@ export async function POST(request: Request) {
       );
     }
 
-    const meanings = unlocked.map((entry) => entry.meaning);
-    const picked = shuffle(unlocked).slice(0, Math.min(20, unlocked.length));
+    // Mode Sulit hanya memakai kata yang benar-benar berkanji; bila pool
+    // berkanji kurang dari 4, kembali ke seluruh kosakata yang terbuka.
+    const kanjiPool =
+      body?.mode === "sulit"
+        ? unlocked.filter((entry) => KANJI_PATTERN.test(entry.kanji))
+        : unlocked;
+    const pool = kanjiPool.length >= 4 ? kanjiPool : unlocked;
+
+    const meanings = pool.map((entry) => entry.meaning);
+    const picked = shuffle(pool).slice(0, Math.min(20, pool.length));
 
     const questions = picked.map((entry) => {
       const wrong = Array.from(
@@ -285,7 +296,7 @@ export async function POST(request: Request) {
     return Response.json(
       {
         ok: true,
-        vocab: unlocked.map((entry) => ({
+        vocab: pool.map((entry) => ({
           kanji: entry.kanji,
           kana: entry.kana,
         })),

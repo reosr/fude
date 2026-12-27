@@ -88,7 +88,7 @@ function getMasteredVocabKeys(): Set<string> {
 }
 
 // Soal dan pilihan jawaban dibuat di server tanpa kunci jawaban.
-async function fetchVocabRound(): Promise<{
+async function fetchVocabRound(mode: VocabMode): Promise<{
   vocab: VocabListItem[];
   questions: Question[];
 }> {
@@ -97,6 +97,7 @@ async function fetchVocabRound(): Promise<{
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       action: "start",
+      mode,
       progress: getProgress(),
       n3Progress: isN3Unlocked() ? getN3Progress() : 0,
     }),
@@ -211,9 +212,17 @@ export default function LatihanKosakataPage() {
   useEffect(() => {
     let active = true;
     (async () => {
+      // Baca mode tersimpan sebelum mengambil soal (localStorage tidak ada di server).
+      let savedMode: VocabMode = "normal";
       try {
-        const round = await fetchVocabRound();
+        if (window.localStorage.getItem(VOCAB_MODE_KEY) === "sulit") savedMode = "sulit";
+      } catch {
+        // Penyimpanan tidak tersedia: pakai mode bawaan.
+      }
+      try {
+        const round = await fetchVocabRound(savedMode);
         if (!active) return;
+        setMode(savedMode);
         setVocab(round.vocab);
         setQuestions(round.questions);
       } catch (error) {
@@ -232,27 +241,6 @@ export default function LatihanKosakataPage() {
     window.addEventListener(XP_UPDATED_EVENT, refresh);
     return () => window.removeEventListener(XP_UPDATED_EVENT, refresh);
   }, []);
-
-  // Baca mode tersimpan setelah halaman muncul (localStorage tidak ada di server).
-  useEffect(() => {
-    const timer = window.setTimeout(() => {
-      try {
-        if (window.localStorage.getItem(VOCAB_MODE_KEY) === "sulit") setMode("sulit");
-      } catch {
-        // Penyimpanan tidak tersedia: pakai mode bawaan.
-      }
-    }, 0);
-    return () => window.clearTimeout(timer);
-  }, []);
-
-  const changeMode = (next: VocabMode) => {
-    setMode(next);
-    try {
-      window.localStorage.setItem(VOCAB_MODE_KEY, next);
-    } catch {
-      // Tidak tersimpan, tapi tampilan tetap berubah untuk sesi ini.
-    }
-  };
 
   // Bersihkan audio saat halaman ditutup.
   useEffect(() => {
@@ -427,14 +415,18 @@ export default function LatihanKosakataPage() {
     setBurst(0);
   };
 
-  const handleRestart = async () => {
+  const resetRound = async (targetMode: VocabMode, showSkeleton: boolean) => {
     stopAudio();
+    if (showSkeleton) setLoading(true);
+    let round: { vocab: VocabListItem[]; questions: Question[] } | null = null;
     try {
-      const round = await fetchVocabRound();
-      setVocab(round.vocab);
-      setQuestions(round.questions);
+      round = await fetchVocabRound(targetMode);
     } catch (error) {
       console.error("Gagal memuat ulang kosakata:", error);
+    }
+    if (round) {
+      setVocab(round.vocab);
+      setQuestions(round.questions);
     }
     setIndex(0);
     setSelected(null);
@@ -446,6 +438,22 @@ export default function LatihanKosakataPage() {
     setWrongAnswers([]);
     setBurst(0);
     setFinished(false);
+    if (showSkeleton) setLoading(false);
+  };
+
+  const changeMode = (next: VocabMode) => {
+    if (next === mode) return;
+    setMode(next);
+    try {
+      window.localStorage.setItem(VOCAB_MODE_KEY, next);
+    } catch {
+      // Tidak tersimpan, tapi tampilan tetap berubah untuk sesi ini.
+    }
+    void resetRound(next, true);
+  };
+
+  const handleRestart = async () => {
+    await resetRound(mode, false);
   };
 
   // Persen hasil dihitung naik saat layar selesai tampil. Angka ditulis langsung
