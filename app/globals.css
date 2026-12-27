@@ -141,18 +141,35 @@ rt {
 
 /* Animasi Melayang untuk Logo Loading */
 @keyframes floatBreath {
-  0%, 100% { 
-    transform: translateY(0) scale(1); 
-    filter: drop-shadow(0 0 20px rgba(201,52,56,0.4));
+  0%, 100% {
+    transform: translateY(0) scale(1);
   }
-  50% { 
-    transform: translateY(-15px) scale(1.05); 
-    filter: drop-shadow(0 0 40px rgba(201,52,56,0.8));
+  50% {
+    transform: translateY(-15px) scale(1.05);
+  }
+}
+
+/* Pendaran logo dipisah ke lapisan sendiri supaya animasi tidak mengubah filter tiap frame. */
+@keyframes floatBreathGlow {
+  0%, 100% {
+    opacity: 0.5;
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-15px) scale(1.05);
   }
 }
 
 .animate-float-breath {
   animation: floatBreath 3s ease-in-out infinite;
+}
+
+.animate-float-breath-glow {
+  filter: drop-shadow(0 0 40px rgba(201,52,56,0.8));
+  opacity: 0.5;
+  pointer-events: none;
+  animation: floatBreathGlow 3s ease-in-out infinite;
 }
 
 /* Matikan seleksi teks di seluruh UI agar drag tidak menyorot kata/kalimat. */
@@ -2522,17 +2539,37 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
 @keyframes fude-flame-pulse {
   0%, 100% {
     transform: scale(1);
-    filter: drop-shadow(0 0 0 transparent);
   }
   50% {
     transform: scale(1.12);
-    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--fude-secondary, #D9B66D) 55%, transparent));
+  }
+}
+/* Pendaran api dipisah ke lapisan sendiri: filter statis, animasi hanya opacity + transform. */
+@keyframes fude-flame-glow {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
   }
 }
 .fude-flame-active {
   color: var(--fude-secondary-text, var(--fude-secondary, #D9B66D));
   transform-origin: center;
   animation: fude-flame-pulse 2.2s ease-in-out infinite;
+}
+.fude-flame-glow {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  color: var(--fude-secondary-text, var(--fude-secondary, #D9B66D));
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--fude-secondary, #D9B66D) 55%, transparent));
+  opacity: 0;
+  transform-origin: center;
+  pointer-events: none;
+  animation: fude-flame-glow 2.2s ease-in-out infinite;
 }
 .fude-flame-idle {
   color: var(--fude-text-subtle, #817A73);
@@ -2542,6 +2579,9 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
   .fude-flame-active {
     animation: none;
     filter: none;
+  }
+  .fude-flame-glow {
+    display: none;
   }
 }
 
@@ -2633,8 +2673,10 @@ html[data-fude-mobile="true"][data-fude-tier="mid"] .fude-orb-tertiary {
 
 /* Animasi dekoratif yang memakai filter/box-shadow berat ikut dimatikan di HP low. */
 html[data-fude-mobile="true"][data-fude-tier="low"] .animate-float-breath,
+html[data-fude-mobile="true"][data-fude-tier="low"] .animate-float-breath-glow,
 html[data-fude-mobile="true"][data-fude-tier="low"] .fude-gacha-pulse,
-html[data-fude-mobile="true"][data-fude-tier="low"] .fude-flame-active {
+html[data-fude-mobile="true"][data-fude-tier="low"] .fude-flame-active,
+html[data-fude-mobile="true"][data-fude-tier="low"] .fude-flame-glow {
   animation: none !important;
 }
 
@@ -2663,8 +2705,10 @@ html[data-fude-slow="true"] .fude-hero-title,
 html[data-fude-slow="true"] .lv2-fl,
 html[data-fude-slow="true"] .lv2-cf-line,
 html[data-fude-slow="true"] .animate-float-breath,
+html[data-fude-slow="true"] .animate-float-breath-glow,
 html[data-fude-slow="true"] .fude-gacha-pulse,
-html[data-fude-slow="true"] .fude-flame-active {
+html[data-fude-slow="true"] .fude-flame-active,
+html[data-fude-slow="true"] .fude-flame-glow {
   animation: none !important;
 }
 

@@ -114,7 +114,10 @@ export default function DailyProgress() {
       className="fude-home-module-card flex flex-col gap-4 rounded-2xl border border-[#33312E] bg-[#1E1D1B]/85 p-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] sm:flex-row sm:items-center sm:gap-6"
     >
       <div className="flex min-w-0 items-center gap-3 sm:w-1/2">
-        <span className="fude-home-module-icon flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#33312E] bg-[#121110]/70">
+        <span className="fude-home-module-icon relative flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#33312E] bg-[#121110]/70">
+          {studiedToday && (
+            <Flame size={22} aria-hidden="true" className="fude-flame-glow" />
+          )}
           <Flame
             size={22}
             aria-hidden="true"

@@ -9,6 +9,17 @@ export default function Loading() {
         {/* Cahaya Merah di Belakang Logo */}
         <div className="absolute inset-0 bg-[#C93438] rounded-full blur-[100px] opacity-30 animate-pulse"></div>
         
+        {/* Pendaran logo: lapisan terpisah agar filter tidak dianimasikan tiap frame */}
+        <Image
+          src="/logo.webp"
+          alt=""
+          aria-hidden="true"
+          width={320}
+          height={320}
+          priority
+          className="pointer-events-none absolute inset-0 m-auto w-48 h-48 md:w-72 md:h-72 lg:w-80 lg:h-80 object-contain animate-float-breath-glow"
+        />
+
         {/* Logo Fude dengan Animasi Melayang */}
         <Image
           src="/logo.webp"
