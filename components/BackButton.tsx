@@ -2,8 +2,20 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { useEffect, useRef } from "react";
 import { ArrowLeft } from "lucide-react";
 import { BACK_BUTTON_POSITION } from "@/components/MobileBackButton";
+
+let visibleFloatingBacks = 0;
+
+function syncFloatingBackFlag() {
+  if (typeof document === "undefined") return;
+  if (visibleFloatingBacks > 0) {
+    document.body.setAttribute("data-fude-page-back-visible", "true");
+  } else {
+    document.body.removeAttribute("data-fude-page-back-visible");
+  }
+}
 
 type BackButtonProps = {
   /** Tujuan tetap. Kosongkan untuk kembali ke halaman sebelumnya (router.back). */
@@ -40,6 +52,40 @@ export default function BackButton({
   floating = true,
 }: BackButtonProps) {
   const router = useRouter();
+  const wrapperRef = useRef<HTMLDivElement | null>(null);
+
+  // Halaman lama bisa tetap ter-mount tapi disembunyikan Next setelah pindah rute.
+  // Tandai hanya tombol yang benar-benar terlihat agar tombol kembali global tidak ikut hilang.
+  useEffect(() => {
+    if (!floating) return;
+    const el = wrapperRef.current;
+    if (!el) return;
+    let counted = false;
+    const setVisible = (visible: boolean) => {
+      if (visible === counted) return;
+      counted = visible;
+      visibleFloatingBacks += visible ? 1 : -1;
+      syncFloatingBackFlag();
+    };
+    const check = () => {
+      const rect = el.getBoundingClientRect();
+      setVisible(rect.width > 0 && rect.height > 0);
+    };
+    check();
+    let observer: IntersectionObserver | null = null;
+    if (typeof IntersectionObserver !== "undefined") {
+      observer = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          setVisible(entry.isIntersecting && entry.boundingClientRect.width > 0);
+        }
+      });
+      observer.observe(el);
+    }
+    return () => {
+      observer?.disconnect();
+      setVisible(false);
+    };
+  }, [floating]);
   const classes = (
     "fude-back-action " +
     (floating ? "max-2xl:!gap-0 max-2xl:!px-3 " : "fude-inline-back ") +
@@ -71,7 +117,7 @@ export default function BackButton({
   if (!floating) return button;
 
   return (
-    <div data-fude-page-back className={BACK_BUTTON_POSITION}>
+    <div ref={wrapperRef} data-fude-page-back className={BACK_BUTTON_POSITION}>
       <div className="pointer-events-auto">{button}</div>
     </div>
   );

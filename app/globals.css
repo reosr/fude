@@ -434,8 +434,10 @@ main section > div.grid:has(> article > p.font-mincho.text-base) > article > p:n
 
 
 /* If a page renders its own floating BackButton (e.g. closing a story in /baca),
-   hide the generic fallback button so two back buttons never stack. */
-body:has([data-fude-page-back]) [data-mobile-back-scope="default"] {
+   hide the generic fallback button so two back buttons never stack.
+   Flag is set by BackButton only while its button is actually visible, not for
+   previous routes kept hidden in the DOM after client-side navigation. */
+body[data-fude-page-back-visible="true"] [data-mobile-back-scope="default"] {
   display: none;
 }
 
@@ -443,10 +445,6 @@ body:has([data-fude-page-back]) [data-mobile-back-scope="default"] {
   .fude-desktop-only-back {
     display: none !important;
   }
-}
-
-body:has([data-fude-page-back]) [data-mobile-back-scope="default"] {
-  display: none;
 }
 
 
@@ -2453,7 +2451,8 @@ html[data-fude-theme="akari"] .fude-home-jlpt-card:hover .fude-akari-photo-card_
 /* Tombol kembali berada di pojok kiri atas (768px sampai 1535px), jadi konten butuh ruang di atasnya.
    Di layar >= 1536px tombol ada di gutter kiri, jadi tidak perlu. */
 @media (min-width: 768px) and (max-width: 1535px) {
-  body:has([data-desktop-back="true"], [data-fude-page-back]) .fude-main-inner {
+  body:has([data-desktop-back="true"]) .fude-main-inner,
+  body[data-fude-page-back-visible="true"] .fude-main-inner {
     padding-top: 4.5rem;
   }
 }
