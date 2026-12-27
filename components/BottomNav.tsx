@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
+  useCallback,
   useEffect,
   useRef,
   useState,
@@ -143,17 +144,33 @@ function DockIcon({ children }: { children: ReactNode }) {
 /* Component                                                           */
 /* ------------------------------------------------------------------ */
 
-// Angka yang naik/turun halus menuju target (dipakai untuk ring XP).
+// Isi ring XP dianimasikan langsung di style elemen (tanpa setState tiap frame)
+// supaya perubahan EXP tidak me-render ulang seluruh dock 60x per detik.
 // Saat naik level (target lebih kecil dari nilai sekarang), ring mulai lagi dari 0.
 // `enabled` false = tahan dulu (data belum dimuat). Nilai pertama langsung dipasang tanpa animasi,
 // jadi ring tidak mengisi dari 0 setiap halaman dimuat ulang.
-function useAnimatedValue(target: number, duration = 900, enabled = true) {
-  const [value, setValue] = useState(0);
+const RING_BG_START = "conic-gradient(var(--fude-primary) 0%, var(--fude-border) 0)";
+
+function paintRing(el: HTMLSpanElement | null, value: number) {
+  if (el) {
+    el.style.background = `conic-gradient(var(--fude-primary) ${value}%, var(--fude-border) 0)`;
+  }
+}
+
+function useRingProgress(target: number, duration = 900, enabled = true) {
+  const elRef = useRef<HTMLSpanElement | null>(null);
   const valueRef = useRef(0);
   const seededRef = useRef(false);
+  // Callback ref: kalau elemen ring di-mount ulang (mis. bingkai/varian diganti),
+  // nilai terakhir langsung dipasang lagi tanpa menunggu XP berubah.
+  const setRef = useCallback((el: HTMLSpanElement | null) => {
+    elRef.current = el;
+    paintRing(el, valueRef.current);
+  }, []);
 
   useEffect(() => {
-    if (!enabled) return;
+    if (!elRef.current || !enabled) return;
+    const paint = (value: number) => paintRing(elRef.current, value);
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let frame = 0;
 
@@ -161,12 +178,16 @@ function useAnimatedValue(target: number, duration = 900, enabled = true) {
       seededRef.current = true;
       frame = requestAnimationFrame(() => {
         valueRef.current = target;
-        setValue(target);
+        paint(target);
       });
       return () => cancelAnimationFrame(frame);
     }
 
     const from = target < valueRef.current ? 0 : valueRef.current;
+    if (from === target) {
+      paint(target);
+      return;
+    }
     const startedAt = performance.now();
 
     const tick = (now: number) => {
@@ -174,7 +195,7 @@ function useAnimatedValue(target: number, duration = 900, enabled = true) {
       const eased = 1 - Math.pow(1 - t, 3);
       const next = from + (target - from) * eased;
       valueRef.current = next;
-      setValue(next);
+      paint(next);
       if (t < 1) frame = requestAnimationFrame(tick);
     };
 
@@ -182,7 +203,7 @@ function useAnimatedValue(target: number, duration = 900, enabled = true) {
     return () => cancelAnimationFrame(frame);
   }, [target, duration, enabled]);
 
-  return value;
+  return setRef;
 }
 
 // Cahaya berdenyut di sekeliling ring XP. Hanya opacity lapisan pseudo yang berubah,
@@ -349,7 +370,7 @@ export default function BottomNav() {
   const [photoSrc, setPhotoSrc] = useState<string | null>(null);
   const [levelInfo, setLevelInfo] = useState(() => getLevelInfo(0));
   const [ready, setReady] = useState(false);
-  const ringPercent = useAnimatedValue(levelInfo.progressPercent, 900, ready);
+  const ringRef = useRingProgress(levelInfo.progressPercent, 900, ready);
   const [currentTheme, setCurrentTheme] = useState<FudeThemeId>("default");
   const side = useRankSide();
   const variant = useRankVariant();
@@ -802,13 +823,12 @@ export default function BottomNav() {
               }
             >
               <span
+                ref={ringRef}
                 className={
                   (rankTier === 0 ? "fude-ring-glow " : "") +
                   "flex h-full w-full items-center justify-center rounded-full p-[3px]"
                 }
-                style={{
-                  background: `conic-gradient(var(--fude-primary) ${ringPercent}%, var(--fude-border) 0)`,
-                }}
+                style={{ background: RING_BG_START }}
               >
                 <span className="flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-[var(--fude-surface-nav)]">
                   <span
