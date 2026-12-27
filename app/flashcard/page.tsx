@@ -136,10 +136,10 @@ function SlidingTabs<T extends string>({
           aria-hidden="true"
           className="fude-fc-tabs__indicator"
           style={{
-            left: box.left + 2,
-            top: box.top + 2,
-            width: Math.max(0, box.width - 4),
-            height: Math.max(0, box.height - 4),
+            left: box.left + 6,
+            top: box.top + box.height - 3,
+            width: Math.max(0, box.width - 12),
+            height: 3,
           }}
         />
       )}
@@ -769,9 +769,10 @@ export default function Flashcard() {
             onClick={() => setIsDeckListOpen(true)}
             className="fude-fc-deck-btn"
           >
-            <span className="fude-fc-deck-btn__icon"><List size={15} /></span>
+            <List size={15} className="fude-fc-deck-btn__icon" />
             <span>Lihat daftar kosakata</span>
             <span className="fude-fc-deck-btn__count">{fmt(filteredDeck.length)}</span>
+            <ChevronRight size={16} className="fude-fc-deck-btn__chev" aria-hidden="true" />
           </button>
 
           {isAdmin && (

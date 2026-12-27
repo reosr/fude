@@ -128,41 +128,42 @@
   color: var(--fc-muted);
 }
 
-/* Tombol timer: keycap lembut dengan cincin progres di dalamnya */
+/* Tombol timer: lingkaran dengan cincin ganda, cincin progres tetap di dalamnya */
 .fude-fc-timer {
   position: relative;
   flex: none;
   display: grid;
   place-items: center;
-  width: 3.2rem;
-  height: 3.2rem;
+  width: 3.25rem;
+  height: 3.25rem;
   padding: 0;
-  border-radius: 1.05rem;
-  border: 1px solid color-mix(in srgb, var(--fc-gold) 42%, var(--fc-border));
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--fc-raised) 96%, #fff 4%),
-    color-mix(in srgb, var(--fc-raised) 84%, var(--fc-base))
+  border: 0;
+  border-radius: 999px;
+  background: radial-gradient(
+    circle at 32% 26%,
+    color-mix(in srgb, var(--fc-raised) 92%, #fff 8%),
+    color-mix(in srgb, var(--fc-raised) 76%, var(--fc-base)) 72%
   );
   color: var(--fc-text);
   box-shadow:
-    0 3px 0 var(--fc-lip),
-    0 10px 18px -12px rgba(0, 0, 0, 0.65),
+    0 0 0 1px color-mix(in srgb, var(--fc-gold) 48%, var(--fc-border)),
+    0 0 0 4px color-mix(in srgb, var(--fc-gold) 10%, transparent),
+    0 10px 20px -12px rgba(0, 0, 0, 0.65),
     inset 0 1px 0 color-mix(in srgb, #fff 12%, transparent);
   touch-action: manipulation;
-  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.2s ease;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
 }
 
 .fude-fc-timer:hover {
-  border-color: color-mix(in srgb, var(--fc-gold) 74%, var(--fc-border));
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--fc-gold) 80%, var(--fc-border)),
+    0 0 0 4px color-mix(in srgb, var(--fc-gold) 18%, transparent),
+    0 10px 20px -12px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 color-mix(in srgb, #fff 12%, transparent);
 }
 
 .fude-fc-timer:active {
-  transform: translateY(2px);
-  box-shadow:
-    0 1px 0 var(--fc-lip),
-    0 5px 10px -8px rgba(0, 0, 0, 0.6),
-    inset 0 1px 0 color-mix(in srgb, #fff 12%, transparent);
+  transform: scale(0.93);
 }
 
 .fude-fc-timer > svg:not(:first-child) {
@@ -178,34 +179,22 @@
   stroke: var(--fc-accent);
 }
 
-/* ---------- Tab jalur & jenis kata: rel tersembunyi + kunci geser ---------- */
+/* ---------- Tab jalur & jenis kata: teks dengan garis geser di bawahnya ---------- */
 
 .fude-fc-tabs {
   position: relative;
   display: flex;
   gap: 0.2rem;
   width: 100%;
-  padding: 0.28rem;
-  border-radius: 1.1rem;
-  border: 1px solid var(--fc-border);
-  background: color-mix(in srgb, var(--fc-base) 52%, var(--fc-raised) 48%);
-  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.26);
+  border-bottom: 1px solid color-mix(in srgb, var(--fc-border) 65%, transparent);
 }
 
 .fude-fc-tabs__indicator {
   position: absolute;
   pointer-events: none;
-  border-radius: 0.85rem;
-  border: 1px solid color-mix(in srgb, var(--fc-gold) 55%, transparent);
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--fc-accent) 88%, #fff 12%),
-    color-mix(in srgb, var(--fc-accent) 84%, #000 16%)
-  );
-  box-shadow:
-    0 3px 0 color-mix(in srgb, var(--fc-accent) 50%, #000 50%),
-    0 8px 16px -10px color-mix(in srgb, var(--fc-accent) 70%, transparent),
-    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--fc-accent), var(--fc-gold));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--fc-accent) 50%, transparent);
   transition:
     left 0.3s cubic-bezier(0.22, 1, 0.36, 1),
     top 0.3s cubic-bezier(0.22, 1, 0.36, 1),
@@ -220,14 +209,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.35rem;
+  gap: 0.3rem;
   min-width: 0;
+  padding: 0.5rem 0.25rem 0.7rem;
   border: 0;
   background: none;
   color: var(--fc-muted);
   font: inherit;
-  font-size: 0.73rem;
-  font-weight: 700;
   line-height: 1.2;
   cursor: pointer;
   touch-action: manipulation;
@@ -239,7 +227,7 @@
 }
 
 .fude-fc-tabs__btn.is-active {
-  color: #fff;
+  color: color-mix(in srgb, var(--fc-accent) 80%, var(--fc-text));
 }
 
 .fude-fc-tabs__label {
@@ -250,35 +238,27 @@
 }
 
 .fude-fc-tabs--solid .fude-fc-tabs__btn {
-  padding: 0.6rem 0.4rem;
-  font-size: 0.76rem;
+  font-size: 0.77rem;
+  font-weight: 700;
 }
 
 .fude-fc-tabs--tonal .fude-fc-tabs__btn {
-  gap: 0.3rem;
-  padding: 0.48rem 0.22rem;
-  font-size: 0.69rem;
+  font-size: 0.72rem;
+  font-weight: 700;
 }
 
 .fude-fc-tabs__count {
   flex: none;
-  display: inline-grid;
-  place-items: center;
-  min-width: 1.2rem;
-  height: 1.1rem;
-  padding: 0 0.3rem;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--fc-text) 10%, transparent);
-  color: color-mix(in srgb, var(--fc-text) 70%, transparent);
-  font-size: 0.6rem;
+  font-size: 0.64rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
-  transition: background-color 0.25s ease, color 0.25s ease;
+  opacity: 0.85;
+  transition: color 0.25s ease;
 }
 
 .fude-fc-tabs__btn.is-active .fude-fc-tabs__count {
-  background: rgba(255, 255, 255, 0.22);
-  color: #fff;
+  color: color-mix(in srgb, var(--fc-accent) 70%, var(--fc-text));
+  opacity: 1;
 }
 
 .fude-fc-stats {
@@ -388,63 +368,52 @@
   align-items: center;
   gap: 0.55rem;
   width: 100%;
-  min-height: 2.7rem;
-  padding: 0 0.6rem;
-  border-radius: 1.05rem;
-  border: 1px solid color-mix(in srgb, var(--fc-gold) 30%, var(--fc-border));
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--fc-raised) 95%, #fff 5%),
-    color-mix(in srgb, var(--fc-raised) 86%, var(--fc-base))
-  );
+  min-height: 2.6rem;
+  padding: 0 0.75rem 0 0.7rem;
+  border-radius: 0.35rem 0.85rem 0.85rem 0.35rem;
+  border: 0;
+  border-left: 0.22rem solid var(--fc-gold);
+  background: color-mix(in srgb, var(--fc-raised) 52%, transparent);
   color: var(--fc-text);
   font-size: 0.76rem;
   font-weight: 700;
   text-align: left;
-  box-shadow:
-    0 3px 0 var(--fc-lip),
-    0 10px 18px -14px rgba(0, 0, 0, 0.6),
-    inset 0 1px 0 color-mix(in srgb, #fff 10%, transparent);
   touch-action: manipulation;
-  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.12s ease;
 }
 
 .fude-fc-deck-btn:hover {
-  border-color: color-mix(in srgb, var(--fc-gold) 62%, var(--fc-border));
+  background: color-mix(in srgb, var(--fc-raised) 76%, transparent);
+  border-left-color: color-mix(in srgb, var(--fc-gold) 85%, #fff);
 }
 
 .fude-fc-deck-btn:active {
-  transform: translateY(2px);
-  box-shadow:
-    0 1px 0 var(--fc-lip),
-    0 5px 10px -9px rgba(0, 0, 0, 0.55),
-    inset 0 1px 0 color-mix(in srgb, #fff 10%, transparent);
+  transform: scale(0.985);
 }
 
 .fude-fc-deck-btn__icon {
   flex: none;
-  display: inline-grid;
-  place-items: center;
-  width: 1.9rem;
-  height: 1.9rem;
-  border-radius: 0.7rem;
-  background: color-mix(in srgb, var(--fc-gold) 14%, transparent);
-  color: color-mix(in srgb, var(--fc-gold) 78%, var(--fc-text));
+  color: color-mix(in srgb, var(--fc-gold) 80%, var(--fc-text));
 }
 
 .fude-fc-deck-btn__count {
   margin-left: auto;
-  display: inline-grid;
-  place-items: center;
-  min-width: 1.8rem;
-  height: 1.55rem;
-  padding: 0 0.45rem;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--fc-gold) 15%, transparent);
-  color: color-mix(in srgb, var(--fc-gold) 78%, var(--fc-text));
   font-size: 0.68rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
+  color: color-mix(in srgb, var(--fc-gold) 78%, var(--fc-text));
+}
+
+.fude-fc-deck-btn__chev {
+  flex: none;
+  margin-left: -0.2rem;
+  color: var(--fc-muted);
+  transition: transform 0.2s ease;
+}
+
+.fude-fc-deck-btn:hover .fude-fc-deck-btn__chev {
+  transform: translateX(2px);
+  color: var(--fc-text);
 }
 
 /* ---------- Panel: pratinjau admin ---------- */
@@ -815,58 +784,83 @@
   color: color-mix(in srgb, var(--fc-accent) 72%, var(--fc-text));
 }
 
-/* ---------- Kontrol navigasi: keycap timbul ---------- */
+/* ---------- Kontrol navigasi: pita gantung (tanzaku) berujung runcing ---------- */
 
 .fude-fc-controls {
   position: relative;
   z-index: 20;
   display: grid;
-  grid-template-columns: 3.6rem minmax(0, 1fr) 3.6rem;
-  gap: 0.6rem;
-  align-items: stretch;
+  grid-template-columns: 3.4rem minmax(0, 1fr) 3.4rem;
+  gap: 0.75rem;
+  align-items: start;
   width: 100%;
-  margin-top: 1rem;
+  margin-top: 0.9rem;
 }
 
 @media (min-width: 1024px) {
   .fude-fc-controls {
-    margin-top: 1.5rem;
+    margin-top: 1.4rem;
   }
 }
 
-.fude-fc-nav {
-  display: grid;
-  place-items: center;
+/* Bentuk bersama: sisi atas lurus, sisi bawah meruncing ke tengah.
+   Lapisan luar = garis tepi emas, ::before = isi pita. */
+.fude-fc-nav,
+.fude-fc-memo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
-  height: 3.55rem;
-  padding: 0;
-  border-radius: 1.1rem;
-  border: 1px solid color-mix(in srgb, var(--fc-gold) 40%, var(--fc-border));
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--fc-raised) 96%, #fff 4%),
-    color-mix(in srgb, var(--fc-raised) 84%, var(--fc-base))
-  );
+  height: 3.85rem;
+  padding: 0 0.5rem 0.9rem;
+  border: 0;
+  border-radius: 0;
   color: var(--fc-text);
-  box-shadow:
-    0 4px 0 var(--fc-lip),
-    0 12px 20px -12px rgba(0, 0, 0, 0.65),
-    inset 0 1px 0 color-mix(in srgb, #fff 13%, transparent);
+  clip-path: polygon(0 0, 100% 0, 100% 62%, 50% 100%, 0 62%);
   touch-action: manipulation;
-  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.2s ease, color 0.2s ease;
+  transition: transform 0.15s ease, filter 0.2s ease;
 }
 
-.fude-fc-nav:hover {
-  border-color: color-mix(in srgb, var(--fc-gold) 76%, var(--fc-border));
-  color: color-mix(in srgb, var(--fc-gold) 82%, var(--fc-text));
+.fude-fc-nav::before,
+.fude-fc-memo::before {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  z-index: 0;
+  clip-path: polygon(0 0, 100% 0, 100% 61.5%, 50% 100%, 0 61.5%);
+  transition: background 0.2s ease;
+}
+
+.fude-fc-nav > *,
+.fude-fc-memo > * {
+  position: relative;
+  z-index: 1;
+}
+
+.fude-fc-nav {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--fc-gold) 72%, var(--fc-border)), var(--fc-border));
+  box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.65);
+}
+
+.fude-fc-nav::before {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--fc-raised) 94%, var(--fc-accent) 6%),
+    color-mix(in srgb, var(--fc-base) 70%, var(--fc-raised) 30%)
+  );
+}
+
+.fude-fc-nav:hover::before {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--fc-raised) 82%, var(--fc-gold) 18%),
+    color-mix(in srgb, var(--fc-raised) 74%, var(--fc-accent) 12%)
+  );
 }
 
 .fude-fc-nav:active {
-  transform: translateY(3px);
-  box-shadow:
-    0 1px 0 var(--fc-lip),
-    0 6px 12px -8px rgba(0, 0, 0, 0.6),
-    inset 0 1px 0 color-mix(in srgb, #fff 13%, transparent);
+  transform: translateY(2px) scale(0.98);
 }
 
 .fude-fc-nav:disabled {
@@ -874,31 +868,28 @@
 }
 
 .fude-fc-memo {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  min-width: 0;
-  height: 3.55rem;
-  padding: 0 1rem;
-  border-radius: 1.1rem;
-  border: 1px solid color-mix(in srgb, #fff 22%, var(--fc-success));
+  gap: 0.55rem;
   background: linear-gradient(
     180deg,
-    color-mix(in srgb, var(--fc-success) 76%, #fff 24%),
-    color-mix(in srgb, var(--fc-success) 72%, #000 28%)
+    color-mix(in srgb, var(--fc-gold) 70%, #fff 30%),
+    color-mix(in srgb, var(--fc-success) 70%, #000 30%)
   );
+  box-shadow: 0 14px 26px -14px color-mix(in srgb, var(--fc-success) 65%, transparent);
   color: #fff;
   font-size: 0.92rem;
   font-weight: 800;
   letter-spacing: 0.01em;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
-  box-shadow:
-    0 4px 0 color-mix(in srgb, var(--fc-success) 45%, #000 55%),
-    0 14px 24px -14px color-mix(in srgb, var(--fc-success) 70%, transparent),
-    inset 0 1px 0 rgba(255, 255, 255, 0.35);
-  touch-action: manipulation;
-  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.2s ease;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+}
+
+.fude-fc-memo::before {
+  background:
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0 6px, transparent 6px 12px),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--fc-success) 78%, #fff 22%),
+      color-mix(in srgb, var(--fc-success) 66%, #000 20%)
+    );
 }
 
 .fude-fc-memo:hover {
@@ -906,76 +897,68 @@
 }
 
 .fude-fc-memo:active {
-  transform: translateY(3px);
-  box-shadow:
-    0 1px 0 color-mix(in srgb, var(--fc-success) 45%, #000 55%),
-    0 5px 12px -9px color-mix(in srgb, var(--fc-success) 65%, transparent),
-    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transform: translateY(2px) scale(0.99);
 }
 
 .fude-fc-memo.is-memorized {
-  border-color: color-mix(in srgb, var(--fc-gold) 65%, #fff);
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--fc-success) 66%, var(--fc-gold) 34%),
-    color-mix(in srgb, var(--fc-success) 62%, #000 24%)
-  );
+  background: linear-gradient(180deg, var(--fc-gold), color-mix(in srgb, var(--fc-success) 60%, #000 25%));
 }
 
 .fude-fc-memo__icon {
   flex: none;
   display: inline-grid;
   place-items: center;
-  width: 1.95rem;
-  height: 1.95rem;
+  width: 1.85rem;
+  height: 1.85rem;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.22);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28);
 }
 
-/* Toast urungkan: kartu kaca lembut dengan tombol kecil */
+/* Toast urungkan: kapsul melayang di tengah */
 
 .fude-fc-undo {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: calc(100% + 0.7rem);
+  bottom: calc(100% + 0.55rem);
+  margin-inline: auto;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  min-height: 2.9rem;
-  padding: 0.4rem 0.45rem 0.4rem 0.85rem;
-  border-radius: 1rem;
-  border: 1px solid color-mix(in srgb, var(--fc-success) 38%, var(--fc-border));
-  background: color-mix(in srgb, var(--fc-base) 84%, var(--fc-success) 10%);
+  gap: 0.6rem;
+  width: max-content;
+  max-width: 100%;
+  min-height: 2.75rem;
+  padding: 0.3rem 0.35rem 0.3rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fc-success) 36%, var(--fc-border));
+  background: color-mix(in srgb, var(--fc-base) 88%, var(--fc-success) 8%);
   color: var(--fc-text);
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   font-weight: 700;
-  box-shadow:
-    0 18px 32px -18px rgba(0, 0, 0, 0.7),
-    inset 0 1px 0 color-mix(in srgb, #fff 8%, transparent);
+  white-space: nowrap;
+  box-shadow: 0 18px 34px -18px rgba(0, 0, 0, 0.72);
 }
 
 .fude-fc-undo__btn {
   flex: none;
-  padding: 0.5rem 0.85rem;
-  border-radius: 0.72rem;
-  border: 1px solid color-mix(in srgb, var(--fc-success) 45%, transparent);
-  background: color-mix(in srgb, var(--fc-success) 18%, transparent);
-  color: var(--fc-success-ink);
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  border: 0;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--fc-success) 82%, #fff 18%), color-mix(in srgb, var(--fc-success) 74%, #000 22%));
+  color: #fff;
   font-weight: 800;
   letter-spacing: 0.01em;
   touch-action: manipulation;
-  transition: background-color 0.2s ease, transform 0.12s ease;
+  transition: filter 0.2s ease, transform 0.12s ease;
 }
 
 .fude-fc-undo__btn:hover {
-  background: color-mix(in srgb, var(--fc-success) 28%, transparent);
+  filter: brightness(1.08);
 }
 
 .fude-fc-undo__btn:active {
-  transform: scale(0.96);
+  transform: scale(0.95);
 }
 
 /* ---------- Modal ---------- */
@@ -1064,23 +1047,22 @@
   flex: none;
   display: grid;
   place-items: center;
-  width: 2.35rem;
-  height: 2.35rem;
-  border-radius: 0.85rem;
-  border: 1px solid color-mix(in srgb, var(--fc-gold) 28%, var(--fc-border));
-  background: linear-gradient(180deg, color-mix(in srgb, var(--fc-raised) 95%, #fff 5%), var(--fc-raised));
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 999px;
+  border: 1px solid var(--fc-border);
+  background: color-mix(in srgb, var(--fc-raised) 66%, transparent);
   color: var(--fc-muted);
-  box-shadow: 0 3px 0 var(--fc-lip);
-  transition: color 0.2s ease, transform 0.12s ease, box-shadow 0.12s ease;
+  transition: color 0.2s ease, background-color 0.2s ease, transform 0.12s ease;
 }
 
 .fude-fc-close:hover {
   color: var(--fc-text);
+  background: var(--fc-raised);
 }
 
 .fude-fc-close:active {
-  transform: translateY(2px);
-  box-shadow: 0 1px 0 var(--fc-lip);
+  transform: scale(0.92);
 }
 
 .fude-fc-sheet__body {
@@ -1113,15 +1095,16 @@
   flex-direction: column;
   gap: 0.28rem;
   min-width: 0;
-  padding: 0.6rem 0.65rem 0.65rem;
-  border-radius: 1rem;
-  border: 1px solid color-mix(in srgb, var(--fc-border) 85%, transparent);
-  background: linear-gradient(
-    180deg,
-    color-mix(in srgb, var(--fc-raised) 88%, transparent),
-    color-mix(in srgb, var(--fc-raised) 58%, transparent)
-  );
-  box-shadow: inset 0 1px 0 color-mix(in srgb, #fff 6%, transparent);
+  padding: 0.5rem 0.6rem 0.6rem 0.75rem;
+  border-radius: 0 0.8rem 0.8rem 0;
+  border-left: 2px solid color-mix(in srgb, var(--fc-gold) 62%, var(--fc-border));
+  background: color-mix(in srgb, var(--fc-raised) 42%, transparent);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.fude-fc-deckcard:hover {
+  background: color-mix(in srgb, var(--fc-raised) 64%, transparent);
+  border-left-color: var(--fc-gold);
 }
 
 .fude-fc-deckcard__head {
