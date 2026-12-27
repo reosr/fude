@@ -1,12 +1,18 @@
 ﻿"use client";
 
-import { useEffect, useState, type FormEvent } from "react";
+import {
+  useEffect,
+  useState,
+  useSyncExternalStore,
+  type FormEvent,
+} from "react";
 import { usePathname } from "next/navigation";
 import { MessageSquarePlus, Send, X } from "lucide-react";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
 
 const MAX_MESSAGE_LENGTH = 2000;
 const JLPT_EXAM_PATTERN = /^\/jlpt\/[^/]+\/[^/]+$/;
+const subscribeNoop = () => () => {};
 
 function isHiddenPath(pathname: string | null): boolean {
   if (!pathname) return true;
@@ -17,6 +23,11 @@ function isHiddenPath(pathname: string | null): boolean {
 export default function FeedbackButton() {
   const pathname = usePathname();
   const { isAdmin, isLoading } = useAdminAccess();
+  const hydrated = useSyncExternalStore(
+    subscribeNoop,
+    () => true,
+    () => false
+  );
   const [open, setOpen] = useState(false);
   const [message, setMessage] = useState("");
   const [sending, setSending] = useState(false);
@@ -34,7 +45,7 @@ export default function FeedbackButton() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [open]);
 
-  if (isLoading || isAdmin || isHiddenPath(pathname)) return null;
+  if (!hydrated || isLoading || isAdmin || isHiddenPath(pathname)) return null;
 
   const openModal = () => {
     setMessage("");

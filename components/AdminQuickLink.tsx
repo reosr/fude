@@ -2,14 +2,22 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useSyncExternalStore } from "react";
 import { BarChart3 } from "lucide-react";
 import { useAdminAccess } from "@/components/AdminAccessProvider";
+
+const subscribeNoop = () => () => {};
 
 export default function AdminQuickLink() {
   const pathname = usePathname();
   const { isAdmin, isLoading } = useAdminAccess();
+  const hydrated = useSyncExternalStore(
+    subscribeNoop,
+    () => true,
+    () => false
+  );
 
-  if (isLoading || !isAdmin) return null;
+  if (!hydrated || isLoading || !isAdmin) return null;
   if (pathname === "/admin" || pathname?.startsWith("/admin/")) return null;
 
   return (
