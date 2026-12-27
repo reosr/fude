@@ -308,8 +308,9 @@ html[data-fude-theme="akari"] .lv2-practice span[data-slot]{border-color:color-m
 .lv2-cflow.in .lv2-cf-node{opacity:1;transform:none}
 .lv2-cf-arrow{display:flex;flex-direction:column;align-items:center;gap:.25rem;min-width:3.2rem}
 .lv2-cf-key{font-size:1rem;font-weight:700;color:var(--red)}
-.lv2-cf-line{display:block;width:100%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 5px,transparent 5px 11px);background-size:11px 2px;animation:lv2-cf-move .8s linear infinite}
-@keyframes lv2-cf-move{to{background-position:11px 0}}
+.lv2-cf-line{position:relative;display:block;width:100%;height:2px;overflow:hidden}
+.lv2-cf-line::before{content:"";position:absolute;inset:0 -11px;background:repeating-linear-gradient(90deg,var(--gold) 0 5px,transparent 5px 11px);background-size:11px 2px;animation:lv2-cf-move .8s linear infinite}
+@keyframes lv2-cf-move{to{transform:translateX(11px)}}
 
 .lv2-perm{display:grid;gap:.6rem;margin:1rem 0 .2rem}
 .lv2-perm-card{display:flex;align-items:center;gap:.8rem;border:1px solid var(--line);border-radius:3px;padding:.75rem .9rem;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}

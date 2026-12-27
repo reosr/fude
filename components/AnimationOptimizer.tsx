@@ -9,7 +9,6 @@ const ANIMATED_SELECTOR = [
   ".animate-orb-3",
   ".animate-float-breath",
   ".animate-float-breath-glow",
-  ".fude-gacha-pulse",
   ".fude-flame-active",
   ".fude-flame-glow",
   ".ls-illus",

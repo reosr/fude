@@ -464,37 +464,6 @@
   0%, 100% { translate: 0 4px; opacity: .25; }
   50% { translate: 0 -10px; opacity: 1; }
 }
-.pl-oni.is-hit { animation: pl-hit .44s cubic-bezier(.2, 1.2, .4, 1); }
-@keyframes pl-hit {
-  0% { translate: 0 0; scale: 1; filter: brightness(1); }
-  18% { translate: 12px -8px; scale: 1.12; filter: brightness(2.2); }
-  42% { translate: -10px 5px; scale: 1.07; }
-  64% { translate: 6px -3px; scale: 1.03; }
-  100% { translate: 0 0; scale: 1; filter: brightness(1); }
-}
-.pl-oni.is-miss { animation: pl-roar .5s ease-out; }
-@keyframes pl-roar {
-  0% { scale: 1; filter: brightness(1); }
-  24% { scale: 1.18; filter: brightness(1.7) saturate(1.3); }
-  56% { scale: 1.09; translate: -7px 0; }
-  80% { scale: 1.04; translate: 5px 0; }
-  100% { scale: 1; translate: 0 0; filter: brightness(1); }
-}
-.pl-arena.is-win .pl-oni { animation: pl-oni-win .9s cubic-bezier(.2, 1.4, .4, 1) both; }
-@keyframes pl-oni-win {
-  0% { scale: 1; opacity: 1; filter: brightness(1); }
-  40% { scale: 1.12; filter: brightness(2.4) sepia(.4); }
-  100% { scale: .72; opacity: .28; translate: 0 16px; filter: brightness(1.6) sepia(.5) blur(1px); }
-}
-.pl-arena.is-lose .pl-oni { animation: pl-oni-lose .7s ease-out both; }
-@keyframes pl-oni-lose {
-  0% { scale: 1; }
-  35% { scale: 1.16; filter: brightness(1.5) drop-shadow(0 0 34px rgb(255 70 50 / .8)); }
-  100% { scale: 1.06; filter: brightness(.8) saturate(1.3) drop-shadow(0 0 38px rgb(255 70 50 / .85)); }
-}
-.pl-arena.is-ready .pl-oni:not(.is-hit):not(.is-miss):not(.pl-oni-sprite) {
-  animation: pl-oni-ready 1.1s ease-in-out infinite;
-}
 /* Oni sprite (canvas dari public/oni/*.webp): animasi ada di dalam klip,
    jadi cukup naik-turun halus + satu bayangan tipis (tanpa filter berlapis). */
 .pl-arena .pl-oni.pl-oni-sprite,
@@ -508,20 +477,6 @@
   filter: drop-shadow(0 12px 14px rgb(0 0 0 / .5));
   animation: pl-oni-float 4.6s ease-in-out infinite;
   will-change: transform;
-}
-@keyframes pl-oni-ready {
-  0%, 100% {
-    filter:
-      drop-shadow(0 14px 18px rgb(0 0 0 / .6))
-      drop-shadow(0 0 18px rgb(150 120 255 / .45))
-      drop-shadow(0 0 16px rgb(255 205 110 / .6));
-  }
-  50% {
-    filter:
-      drop-shadow(0 14px 18px rgb(0 0 0 / .6))
-      drop-shadow(0 0 28px rgb(180 150 255 / .8))
-      drop-shadow(0 0 34px rgb(255 215 130 / 1));
-  }
 }
 
 /* Cap menang / kalah */
@@ -1294,6 +1249,7 @@ html[data-fude-tier="low"] .ps .pl-quiz .pl-prompt strong.pl-lamp__word,
 html[data-fude-tier="low"] .plmap__river,
 html[data-fude-tier="low"] .plmap__lamp.is-now .plmap__halo,
 html[data-fude-tier="low"] .plmap__tag { animation: none; }
+html[data-fude-slow="true"] .plmap__river { animation: none; }
 html[data-fude-tier="low"] .plmap__lamp.is-now .plmap__body,
 html[data-fude-tier="low"] .plmap__lamp.is-sel:not(.is-now) .plmap__body,
 html[data-fude-tier="low"] .plmap__moon,
@@ -1308,12 +1264,9 @@ html[data-fude-tier="low"][data-fude-theme="akari"] .plmap__lamp.is-now .plmap__
   .pl-fx::after,
   .pl-fx > i,
   .pl-oni,
-  .pl-oni.is-hit,
-  .pl-oni.is-miss,
   .pl-arena .pl-oni.pl-oni-sprite,
   .pl-arena.is-win .pl-oni.pl-oni-sprite,
   .pl-arena.is-lose .pl-oni.pl-oni-sprite,
-  .pl-arena.is-ready .pl-oni:not(.is-hit):not(.is-miss):not(.pl-oni-sprite),
   .pl-oni__halo,
   .pl-oni__ring,
   .pl-oni__flames,
