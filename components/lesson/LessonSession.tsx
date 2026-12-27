@@ -434,19 +434,60 @@ function isKnownWordStart(text: string, pos: number): boolean {
    terpotong jadi 分 / か / り / やすく / なる. Kembalikan panjang kana terpanjang
    (2–5 huruf) yang membentuk kata kamus, supaya 来ました / 得なかった /
    出かけません tidak dipotong di tengah; akhiran kopula (です, だ, なら) tidak ikut. */
-const OKURIGANA_STOP_SUFFIX = /(です|でした|でしょう|だろう|だった|ならば|なら|だ|じゃ|では|であり|である|ませ|まし)$/u;
+const PROGRESSIVE_AUX = "(?:い(?:ませんでした|ません|ましたか|ますか|ました|ます|る|た|ない|なかった|れば))";
+const OKURIGANA_STOP_SUFFIXES = [
+  "いませんでした", "いません", "いましたか", "いますか", "いました", "います", "いない", "いなかった", "いれば", "いる", "いた",
+  "たくなかった", "たかった", "たくない", "たくて", "たいです", "たい", "たく", "たがる",
+  "ましょう", "まして", "ません", "ました", "ます",
+  "でしょう", "だろう", "でした", "です", "だった", "ならば", "なら", "だ", "じゃ", "では", "であり", "である", "ませ", "まし",
+].sort((a, b) => b.length - a.length);
+const PROGRESSIVE_AHEAD_RE = new RegExp(`^(?:て|で)?${PROGRESSIVE_AUX}(.*)$`, "u");
+const PROGRESSIVE_JOIN_RE = new RegExp(`^(?:${PROGRESSIVE_AUX}|て${PROGRESSIVE_AUX}|で${PROGRESSIVE_AUX})$`, "u");
+const PROGRESSIVE_TAIL_ONLY_RE = /^(?:です|でした|でしょう|か|ね|よ|の|ん|んです|ます|ました|ません|ませんでした)?[。、！？!?]*$/u;
+function isProgressiveAheadOnly(ahead: string): boolean {
+  const match = ahead.match(PROGRESSIVE_AHEAD_RE);
+  return Boolean(match && PROGRESSIVE_TAIL_ONLY_RE.test(match[1]));
+}
+const POLITE_JOIN_RE = /^(?:ます|ました|ません|ませんでした|ましょう|まして|ましたか|ますか)$/u;
+
+const DESIRE_TOKENS = ["たくなかった", "たくない", "たかった", "たくて", "たく", "たい", "たがる"];
+const DESIRE_AUX = `(?:${DESIRE_TOKENS.join("|")})`;
+const DESIRE_AHEAD_RE = new RegExp(`^${DESIRE_AUX}(?:です|でした|でしょう)?`, "u");
+const DESIRE_AUX_RE = new RegExp(`^${DESIRE_AUX}(?:です|でした)?$`, "u");
+function desireTokenAt(run: string, p: number): string | null {
+  for (const word of DESIRE_TOKENS) {
+    if (!run.startsWith(word, p)) continue;
+    const rest = run.slice(p + word.length);
+    if (rest && !/^(?:です|でした|でしょう|か|ね|よ|の|んです)/u.test(rest)) continue;
+    return word;
+  }
+  return null;
+}
+
+/** Buang akhiran tata bahasa di ujung kana (です, ています, たくない, …) supaya
+    batas okurigana mengikuti kata kerja, bukan potongan yang kebetulan ada di kamus. */
+function trimOkuriganaTails(kana: string): string {
+  let out = kana;
+  for (;;) {
+    const suffix = OKURIGANA_STOP_SUFFIXES.find((item) => out.endsWith(item));
+    if (!suffix) return out;
+    if (suffix.length === out.length) return "";
+    out = out.slice(0, -suffix.length);
+  }
+}
 function knownOkuriganaLength(kanji: string, ahead: string): number {
   if (kanji.length !== 1) return 0;
   const lexicon = getLessonIdKeywords();
-  let kana = "";
-  let best = 0;
+  let run = "";
   for (const ch of ahead) {
     if (!/[\u3040-\u309f]/u.test(ch)) break;
-    kana += ch;
-    if (kana.length < 2) continue;
-    if (kana.length > 5) break;
-    if (OKURIGANA_STOP_SUFFIX.test(kana)) continue;
-    if (jpDictionaryForms(kanji + kana).some((form) => lexicon.has(form))) best = kana.length;
+    run += ch;
+  }
+  const core = trimOkuriganaTails(run);
+  let best = 0;
+  for (let len = 2; len <= Math.min(core.length, 5); len++) {
+    const kana = core.slice(0, len);
+    if (jpDictionaryForms(kanji + kana).some((form) => lexicon.has(form))) best = len;
   }
   return best;
 }
@@ -503,22 +544,31 @@ function smartTokenizeRaw(raw: string): string[] {
       let okurigana = 0;
       let ahead = "";
       for (let j = i; j < atoms.length && atoms[j].type === "plain"; j++) ahead += atoms[j].text;
-      // Kana pertama bisa jadi huruf partikel/kata fungsi padahal masih okurigana
-      // (分かり, 来ました, 得なかった). Bila gabungan kanji + kana sampai 5 huruf
-      // adalah bentuk kamus yang dikenal, ikut seluruh okurigana bentuk itu.
-      if (i < atoms.length && atoms[i].type === "plain" && isKana(atoms[i].text) && isKnownWordStart(ahead, 0)) {
+      // Okurigana yang membentuk kata kamus dikenal (分かり, 来ました, 忘れない,
+      // 貯めて) ditempel utuh; akhiran sopan/progresif/keinginan tidak ikut
+      // supaya 貯めて + います dan 働き + たい tetap terpisah.
+      if (i < atoms.length && atoms[i].type === "plain" && isKana(atoms[i].text)) {
         const matched = knownOkuriganaLength(atom.text, ahead);
-        for (let n = 0; n < matched && i < atoms.length && atoms[i].type === "plain" && isKana(atoms[i].text); n++) {
-          token += atoms[i].text;
-          i++;
-          okurigana++;
+        let consume = matched;
+        if (consume === 0 && okurigana === 0) {
+          // 働き + たい, 食べ + たい: okurigana sebelum たい ikut kata kerja
+          // walau awal kana kebetulan sama dengan kata lain (きた).
+          const desire = ahead.match(new RegExp(`^([\\u3040-\\u309f]{1,2}?)${DESIRE_AUX}`, "u"));
+          if (desire && desire[1]) consume = desire[1].length;
         }
-        ahead = "";
-        for (let j = i; j < atoms.length && atoms[j].type === "plain"; j++) ahead += atoms[j].text;
+        if (consume > 0) {
+          for (let n = 0; n < consume && i < atoms.length && atoms[i].type === "plain" && isKana(atoms[i].text); n++) {
+            token += atoms[i].text;
+            i++;
+            okurigana++;
+          }
+          ahead = "";
+          for (let j = i; j < atoms.length && atoms[j].type === "plain"; j++) ahead += atoms[j].text;
+        }
       }
       // Hiragana setelah kanji adalah okurigana, berhenti sebelum partikel/kata fungsi.
       while (i < atoms.length && okurigana < 2 && atoms[i].type === "plain" && isKana(atoms[i].text)) {
-        if (isKnownWordStart(ahead, 0)) break;
+        if (isKnownWordStart(ahead, 0) || DESIRE_AHEAD_RE.test(ahead) || isProgressiveAheadOnly(ahead)) break;
         token += atoms[i].text;
         i++;
         okurigana++;
@@ -556,12 +606,39 @@ function smartTokenizeRaw(raw: string): string[] {
       run += atoms[i].text;
       i++;
     }
+    // Rangkaian kana utuh yang merupakan bentuk kata dikenal (かかります, ひかない,
+    // メモします) jangan dipecah jadi partikel + potongan kana.
+    const lexicon = getLessonIdKeywords();
+    if (run.length >= 2 && lexicon.has(run)) {
+      add(run);
+      continue;
+    }
+    if (/^[\u3040-\u30ffー]+$/u.test(run) && run.length >= 3) {
+      let core = run;
+      let trailingKa = "";
+      if (core.endsWith("か") && core.length >= 4 && !jpDictionaryForms(core).some((form) => lexicon.has(form))) {
+        const withoutKa = core.slice(0, -1);
+        if (jpDictionaryForms(withoutKa).some((form) => lexicon.has(form))) {
+          core = withoutKa;
+          trailingKa = "か";
+        }
+      }
+      const startsWithSmart = SMART_WORDS_SORTED.some((word) => word.length >= 2 && core !== word && core.startsWith(word));
+      if (!startsWithSmart && !desireTokenAt(core, 0) && jpDictionaryForms(core).some((form) => lexicon.has(form))) {
+        add(core);
+        if (trailingKa) add(trailingKa);
+        continue;
+      }
+    }
     let p = 0;
     while (p < run.length) {
-      let found: string | null = null;
+      let found: string | null = desireTokenAt(run, p);
       for (const word of SMART_WORDS_SORTED) {
+        if (found) break;
         // くださいませんか = ください + ません + か, bukan くださいませ + ん.
         if (word === "くださいませ" && run[p + word.length] === "ん") continue;
+        // のです = の + です, bukan ので + す.
+        if (word === "ので" && run[p + word.length] === "す") continue;
         if (run.startsWith(word, p)) {
           found = word;
           break;
@@ -599,6 +676,38 @@ function smartTokenizeRaw(raw: string): string[] {
       tokens.splice(k, 1);
       k--;
     }
+  }
+  // Awalan hormat お/ご yang terpisah dari kanji berikutnya (お金, お弁当) disatukan.
+  for (let k = 0; k < tokens.length - 1; k++) {
+    if ((tokens[k] === "お" || tokens[k] === "ご") && KANJI_RE.test(tokens[k + 1])) {
+      tokens[k] += tokens[k + 1];
+      tokens.splice(k + 1, 1);
+    }
+  }
+  // Kata majemuk yang terbelah okurigana + kanji (忘れ + 物 → 忘れ物) disatukan
+  // bila gabungannya kata yang dikenal kamus.
+  {
+    const lexicon = getLessonIdKeywords();
+    for (let k = 0; k < tokens.length - 1; k++) {
+      const left = splitPunct(tokens[k]).base;
+      const right = splitPunct(tokens[k + 1]).base;
+      if (!left || !right) continue;
+      if (!/[\u3040-\u309f]$/u.test(left) || !/^[\u3400-\u9fff]/u.test(right)) continue;
+      if (splitPunct(tokens[k]).punct || splitPunct(tokens[k + 1]).punct) continue;
+      const combined = left + right;
+      if (jpDictionaryForms(combined).some((form) => lexicon.has(form))) {
+        tokens[k] += tokens[k + 1];
+        tokens.splice(k + 1, 1);
+        k--;
+      }
+    }
+  }
+  // いた + だけ + ませんか → いただけ + ません + か (bentuk hormat ～ていただけませんか).
+  for (let k = 0; k < tokens.length - 2; k++) {
+    if (tokens[k] !== "いた" || tokens[k + 1] !== "だけ") continue;
+    if (!/^(?:ません|ます|ました|ませんでした|ない|なかった|る|れば|ますか|ませんか)$/u.test(splitPunct(tokens[k + 2]).base)) continue;
+    tokens[k] = "いただけ";
+    tokens.splice(k + 1, 1);
   }
   return tokens;
 }
@@ -645,10 +754,9 @@ function segmentsToTokens(segments: GrammarColorSegment[]): Token[] {
   for (const seg of segments) {
     const { plain, pairs } = parseRubyText(seg.text);
     if (!plain.trim()) continue;
-    for (const chunk of plain.trim().split(/\s+/u)) {
-      for (const piece of splitToken(chunk)) {
-        out.push(makeToken(piece, pairs, seg.role));
-      }
+    const pieces = smartTokenizeRaw(seg.text);
+    for (const piece of pieces) {
+      out.push(makeToken(piece, pairs, seg.role));
     }
   }
   return out;
@@ -1208,16 +1316,75 @@ function sentenceRomaji(tokens: Token[]): string {
   if (!tokens.length) return "";
   let surface = "";
   const rubySpans: RomajiRubySpan[] = [];
+  let prevBase = "";
   for (const token of tokens) {
     const { base, punct } = splitPunct(token.plain);
+    // 働き + たい, 食べ + たい: auxiliar keinginan menempel pada batang verba.
+    const joinAux =
+      (DESIRE_AUX_RE.test(base) || PROGRESSIVE_JOIN_RE.test(base) || POLITE_JOIN_RE.test(base)) &&
+      prevBase !== "" &&
+      !SMART_PARTICLES.has(prevBase) &&
+      !SMART_FUNCTION.has(prevBase) &&
+      !ATTACHED_WORDS.has(prevBase);
+    const joinAfterPlease = POLITE_JOIN_RE.test(base) && (prevBase.endsWith("ください") || prevBase === "くださいませ");
+    const joinAdjSuffix =
+      /^(?:やすい|にくい|やすかった|にくかった|やすく|にくく|やすくて|にくくて)$/u.test(base) ||
+      (base === "ない" && /(?:やすく|にくく|よく|わるく)$/u.test(prevBase)) ||
+      (prevBase === "つい" && base.startsWith("てい"));
+    if (surface && !joinAux && !joinAfterPlease && !joinAdjSuffix) surface += " ";
     if (token.kana && KANJI_RE.test(base)) {
-      const start = surface.length;
-      surface += base;
-      rubySpans.push({ start, end: start + base.length, reading: token.kana });
+      const parts = splitRubyParts(base, token.kana) ?? [{ text: base, reading: token.kana }];
+      for (const part of parts) {
+        const start = surface.length;
+        surface += part.text;
+        if (part.reading) rubySpans.push({ start, end: surface.length, reading: part.reading });
+      }
       surface += punct;
+    } else if (/^[\u3040-\u309f\u30a0-\u30ffー]+$/u.test(base)) {
+      const hiragana = /[\u3040-\u309f]/u.test(base);
+      const katakana = /[\u30a0-\u30ff]/u.test(base);
+      const grammarWord =
+        base.length < 3 ||
+        SMART_WORDS.includes(base) ||
+        ATTACHED_WORDS.has(base) ||
+        SMART_FUNCTION.has(base);
+      if (hiragana && katakana) {
+        // Kata campur katakana + hiragana (メモします) dipecah per jenis aksara
+        // supaya terbaca memo shimasu, bukan memoshimasu.
+        const runs: string[] = [];
+        let current = "";
+        let currentType: "h" | "k" | "" = "";
+        for (const ch of base) {
+          const type: "h" | "k" | "" = /[\u30a0-\u30ff]/u.test(ch) ? "k" : ch === "ー" ? currentType : "h";
+          if (current && type !== currentType) {
+            runs.push(current);
+            current = "";
+          }
+          current += ch;
+          currentType = type || currentType;
+        }
+        if (current) runs.push(current);
+        runs.forEach((run, index) => {
+          if (index > 0) surface += " ";
+          const start = surface.length;
+          surface += run;
+          rubySpans.push({ start, end: surface.length, reading: run });
+        });
+        surface += punct;
+      } else if (hiragana && !grammarWord) {
+        // Token hiragana utuh (ひかない, かかります) dibaca sebagai satu kata,
+        // bukan dipecah Segmenter jadi hi ka nai.
+        const start = surface.length;
+        surface += base;
+        rubySpans.push({ start, end: surface.length, reading: base });
+        surface += punct;
+      } else {
+        surface += token.plain;
+      }
     } else {
       surface += token.plain;
     }
+    prevBase = base;
   }
   try {
     const result = romanizeJapaneseSource({ surface, rubySpans });
@@ -1338,6 +1505,31 @@ function jpFormsEntry(text: string): JpFormsEntry {
     add(t);
     const irregular = JP_IRREGULAR[t];
     if (irregular) for (const form of irregular) add(form);
+    // Progresif: 書いています → 書いて → 書く, 勉強しています → 勉強して → 勉強する,
+    // 貯めています → 貯めて → 貯める.
+    for (const tail of [
+      "ていませんでした", "ていました", "ています", "ていない", "ていなかった",
+      "ていて", "ていれば", "ている", "てる",
+    ]) {
+      if (t.length > tail.length && t.endsWith(tail)) {
+        const teForm = t.slice(0, t.length - tail.length + 1);
+        add(teForm + "ます");
+        process(teForm);
+      }
+    }
+    // Bentuk keinginan: 働きたい → 働き → 働く, 食べたくない → 食べ → 食べる.
+    for (const suffix of ["たくなかった", "たかった", "たくない", "たくて", "たいです", "たい", "たく"]) {
+      if (t.length > suffix.length && t.endsWith(suffix)) {
+        const stem = t.slice(0, -suffix.length);
+        if (stem.endsWith("し")) add(stem.slice(0, -1) + "する");
+        else if (stem === "来" || stem === "き") add("来る");
+        else {
+          add(stem + "る");
+          const row = MASU_STEM_ROW[stem.slice(-1)];
+          if (row) add(stem.slice(0, -1) + row);
+        }
+      }
+    }
     // Kausatif: 読ませました → 読む, 習わせています → 習う, 出張させます → 出張する.
     const causative = t.match(CAUSATIVE_RE);
     if (causative && causative[1]) {
@@ -1581,6 +1773,9 @@ const ID_GLUE_KEYWORDS: Record<string, string[]> = {
   ではなかった: ["bukan", "tidak"],
   ません: ["tidak"],
   ませんでした: ["tidak"],
+  しない: ["tidak"],
+  しません: ["tidak"],
+  しませんでした: ["tidak"],
   ない: ["tidak"],
   なかった: ["tidak"],
   なくて: ["tidak"],
@@ -1588,7 +1783,7 @@ const ID_GLUE_KEYWORDS: Record<string, string[]> = {
   か: ["apakah"],
   ですか: ["apakah"],
   ますか: ["apakah"],
-  も: ["juga"],
+  も: ["juga", "sampai"],
   に: ["di", "ke", "pada", "jam", "pukul"],
   で: ["di", "dengan", "oleh", "memakai"],
   へ: ["ke"],
@@ -1652,7 +1847,7 @@ const ID_GLUE_KEYWORDS: Record<string, string[]> = {
   かもしれません: ["mungkin"],
   ので: ["karena"],
   からです: ["karena"],
-  のに: ["padahal", "meskipun"],
+  のに: ["padahal", "meskipun", "untuk"],
   けど: ["tapi", "tetapi"],
   けれど: ["tapi", "tetapi"],
   けれども: ["tapi", "tetapi"],
@@ -1824,8 +2019,18 @@ const ATTACHED_WORDS = new Set([
   "です", "だ", "である", "でした", "だった",
   "じゃありません", "ではありません", "じゃない", "ではない",
   "じゃありませんでした", "ではありませんでした", "じゃなかった", "ではなかった",
-  "ません", "ませんでした", "ました", "ましょう",
+  "ません", "ませんでした", "ました", "ましょう", "ます", "ますか", "ましたか",
   "かった", "くない", "くなかった", "くて", "ければ", "くありません", "くありませんでした",
+  // Kata bantu verba: progresif, sopan, する, dan bentuk keinginan.
+  "ています", "ていました", "ていた", "ていて", "ている", "ていません", "ていませんでした",
+  "ていますか", "ていましたか", "ていますね",
+  "います", "いる", "いました", "いた", "いません", "いない", "いますか", "いましたか", "いるか",
+  "して", "します", "しました", "しません", "しない", "した", "する", "すれば", "しよう", "しなかった",
+  "たい", "たいです", "たく", "たかった", "たくない", "たくなかった", "たくて", "たがる",
+  // Penanda frasa: nominalisator dan partikel majemuk.
+  "ため", "ために", "よう", "ように", "ような", "こと", "もの", "ところ", "わけ", "はず",
+  "つもり", "ほう", "とき", "時", "前", "後", "間", "あいだ", "うち", "まま", "とおり", "たび",
+  "から", "まで", "までに", "より", "だけ", "ほど", "くらい", "ぐらい", "など", "ばかり", "しか",
 ]);
 
 function groupTokenIndices(tokens: Token[]): number[][] {
@@ -1859,7 +2064,7 @@ function idVariants(word: string): Set<string> {
     if (value && value.length >= 3) out.add(value);
   };
   const suffixes = ["nya", "lah", "kah", "pun", "kan", "an", "i"];
-  const prefixes = ["di", "me", "mem", "men", "meng", "meny", "ber", "ter", "ke", "se"];
+  const prefixes = ["di", "me", "mem", "men", "meng", "meny", "ber", "ter", "ke", "se", "pe", "per"];
   for (const suffix of suffixes) {
     if (word.endsWith(suffix) && word.length - suffix.length >= 4) {
       const stem = word.slice(0, -suffix.length);
@@ -1879,7 +2084,7 @@ function idVariants(word: string): Set<string> {
     }
   }
   // Imbuhan nasal: disusun ↔ menyusun (susun), memuji ↔ dipuji (puji), menulis ↔ ditulis (tulis), mengirim (kirim).
-  const nasals: [string, string][] = [["meny", "s"], ["menge", ""], ["meng", "k"], ["mem", "p"]];
+  const nasals: [string, string][] = [["meny", "s"], ["menge", ""], ["meng", "k"], ["men", "t"], ["mem", "p"], ["pen", "t"]];
   for (const value of [...out]) {
     for (const [prefix, restored] of nasals) {
       if (!value.startsWith(prefix)) continue;
@@ -1950,6 +2155,13 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
     }
     // Kata isi dari kamus. Satu grup bisa memuat beberapa kata (mis. 静か + じゃありませんでした).
     for (const hit of scanJpKeywords(joined)) {
+      const surfaceHit = joined.slice(hit.start, hit.end);
+      if (/^[\u3040-\u309f\u30a0-\u30ffー]+$/u.test(surfaceHit)) {
+        // Kecocokan kana yang melintasi batas token (ない + ように → ないよう = 内容) palsu.
+        const startToken = tokenAt(hit.start);
+        const endToken = tokenAt(hit.end - 1);
+        if (startToken !== endToken) continue;
+      }
       const tokenIndex = tokenAt(hit.start);
       for (const keyword of hit.kws) pushMatch(keyword.split(" "), g.index, tokenIndex, false);
     }
@@ -1976,7 +2188,12 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
 
   // Urutan prioritas: frasa panjang (karyawan perusahaan) → kata tunggal → bentuk tata bahasa.
   const longPhrases = matches.filter((m) => !m.glue && m.phrase.length >= 2).sort((a, b) => b.phrase.length - a.phrase.length || a.order - b.order);
-  const singleWords = matches.filter((m) => !m.glue && m.phrase.length === 1);
+  // Kata kunci yang persis sama dengan kata terjemahan didahulukan atas cocok turunan
+  // (mis. digunakan → 使う menang atas kegunaan → guna milik のに).
+  const isExactSingle = (m: KwMatch) => m.phrase.length === 1 && norms.includes(m.phrase[0]);
+  const singleWords = matches
+    .filter((m) => !m.glue && m.phrase.length === 1)
+    .sort((a, b) => Number(isExactSingle(b)) - Number(isExactSingle(a)) || a.order - b.order);
   const glueMatches = matches.filter((m) => m.glue).sort((a, b) => b.phrase.length - a.phrase.length || a.bias - b.bias || a.order - b.order);
   // Grup yang punya kata tunggal cocok di posisi tertentu; frasa panjang tidak boleh merebut kata milik grup lain,
   // kecuali grup lain itu masih punya kata tunggalnya di posisi lain (mis. "hari ini" vs "hari" milik 祝日).
@@ -2090,11 +2307,22 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
           source = before;
         }
       } else if (before == null) {
-        // Kata pembuka tanpa anchor di kiri: kalau kata sesudahnya justru kata sambung (sedang, adalah, …),
-        // jangan ikut grup sambung itu — pakai grup pertama klausa.
+        // Kata pembuka tanpa anchor di kiri: cari anchor isi terdekat di kanan
+        // supaya "Saya" tidak menempel ke kata sambung (sedang/adalah) atau grup pertama.
         if (after != null && !glueAt.has(after) && !ID_STOP.has(norms[after])) {
           group = result[after].group;
           source = after;
+        } else {
+          for (let j = i + 1; j < words.length; j++) {
+            if (result[j].group == null || glueAt.has(j) || ID_STOP.has(norms[j])) continue;
+            group = result[j].group;
+            source = j;
+            break;
+          }
+          if (group == null && after != null) {
+            group = result[after].group;
+            source = after;
+          }
         }
       } else if (after == null) {
         group = result[before].group;
@@ -2130,6 +2358,7 @@ function alignClause(groups: GroupSpan[], words: IdWord[]): AlignedWord[] {
 }
 
 type PaintedSentence = {
+  groups: number[][];
   tokenGroup: number[];
   words: IdWord[];
 };
@@ -2143,7 +2372,7 @@ function paintSentence(tokens: Token[], translation?: string): PaintedSentence {
     });
   });
   const words = translation ? tokenizeIdWords(translation) : [];
-  if (!translation || !words.length || !groups.length) return { tokenGroup, words };
+  if (!translation || !words.length || !groups.length) return { groups, tokenGroup, words };
 
   const groupClauses: number[][] = [];
   let currentGroups: number[] = [];
@@ -2192,7 +2421,60 @@ function paintSentence(tokens: Token[], translation?: string): PaintedSentence {
       alignClause(groupSpans(groups.map((_, index) => index)), words),
     );
   }
-  return { tokenGroup, words };
+
+  // Grup Jepang tanpa pasangan kata Indonesia (mis. お金を saat terjemahan hanya
+  // "sedang menabung") digabung ke grup berpasanan terdekat supaya tidak jadi
+  // garis bawah & warna yatim.
+  const usedGroups = new Set<number>();
+  for (const word of words) if (word.group != null) usedGroups.add(word.group);
+  const mergeTo = new Map<number, number>();
+  if (usedGroups.size) {
+    groups.forEach((_, groupIndex) => {
+      if (usedGroups.has(groupIndex)) return;
+      let target: number | null = null;
+      for (let j = groupIndex + 1; j < groups.length; j++) {
+        if (usedGroups.has(j)) {
+          target = j;
+          break;
+        }
+      }
+      if (target == null) {
+        for (let j = groupIndex - 1; j >= 0; j--) {
+          if (usedGroups.has(j)) {
+            target = j;
+            break;
+          }
+        }
+      }
+      if (target != null) mergeTo.set(groupIndex, target);
+    });
+  }
+  const buckets = new Map<number, number[]>();
+  groups.forEach((indices, groupIndex) => {
+    const target = mergeTo.get(groupIndex) ?? groupIndex;
+    const list = buckets.get(target);
+    if (list) list.push(...indices);
+    else buckets.set(target, [...indices]);
+  });
+  const orderedTargets = [...buckets.keys()].sort((a, b) => a - b);
+  const mergedGroups: number[][] = [];
+  const targetToNew = new Map<number, number>();
+  orderedTargets.forEach((target) => {
+    targetToNew.set(target, mergedGroups.length);
+    mergedGroups.push(buckets.get(target) as number[]);
+  });
+  const mergedTokenGroup: number[] = tokens.map(() => 0);
+  mergedGroups.forEach((indices, groupIndex) => {
+    indices.forEach((tokenIndex) => {
+      mergedTokenGroup[tokenIndex] = groupIndex;
+    });
+  });
+  for (const word of words) {
+    if (word.group == null) continue;
+    const target = mergeTo.get(word.group) ?? word.group;
+    word.group = targetToNew.get(target) ?? word.group;
+  }
+  return { groups: mergedGroups, tokenGroup: mergedTokenGroup, words };
 }
 
 /** Warna huruf per kata (indeks token) untuk glosarium & kartu kata. */
@@ -2289,7 +2571,7 @@ function SentencePair({
   const romaji = useMemo(() => (showRomaji ? sentenceRomaji(tokens) : ""), [showRomaji, tokens]);
   const [active, setActive] = useState<ActivePair | null>(null);
   const painted = useMemo(() => paintSentence(tokens, translation), [tokens, translation]);
-  const groups = useMemo(() => groupTokenIndices(tokens), [tokens]);
+  const groups = painted.groups;
   const hasActive = active != null;
 
   const selectToken = (tokenIndex: number, groupIndex: number) => {

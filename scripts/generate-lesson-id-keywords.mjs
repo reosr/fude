@@ -115,13 +115,13 @@ const MANUAL = {
   来る: ["datang"], 来ます: ["datang"], くる: ["datang"], 帰る: ["pulang"], 帰ります: ["pulang"], かえる: ["pulang"], 見る: ["melihat", "menonton", "lihat"], 見ます: ["melihat", "menonton", "lihat"], みる: ["melihat", "menonton", "lihat"],
   聞く: ["mendengar", "mendengarkan", "bertanya", "tanya"], 聞きます: ["mendengar", "mendengarkan", "bertanya", "tanya"], 読む: ["membaca", "baca"], 読みます: ["membaca", "baca"], 書く: ["menulis", "tulis"], 書きます: ["menulis", "tulis"],
   話す: ["berbicara", "bicara"], 話します: ["berbicara", "bicara"], 言う: ["berkata", "bilang"], 言います: ["berkata", "bilang"], 買う: ["membeli", "beli"], 買います: ["membeli", "beli"],
-  撮る: ["memotret", "foto", "mengambil"], 撮ります: ["memotret", "foto", "mengambil"], 待つ: ["menunggu", "tunggu"], 待ちます: ["menunggu", "tunggu"], 作る: ["membuat", "buat"], 作ります: ["membuat", "buat"], 使う: ["menggunakan", "pakai"], 使います: ["menggunakan", "pakai"],
+  撮る: ["memotret", "foto", "mengambil"], 撮ります: ["memotret", "foto", "mengambil"], 待つ: ["menunggu", "tunggu"], 待ちます: ["menunggu", "tunggu"], 作る: ["membuat", "buat"], 作ります: ["membuat", "buat"], 使う: ["menggunakan", "pakai", "digunakan"], 使います: ["menggunakan", "pakai", "digunakan"],
   働く: ["bekerja", "kerja"], 働きます: ["bekerja", "kerja"], 休む: ["beristirahat", "istirahat", "libur"], 休みます: ["beristirahat", "istirahat", "libur"], 勉強する: ["belajar"], 勉強します: ["belajar"],
   起きる: ["bangun"], 起きます: ["bangun"], 寝る: ["tidur"], 寝ます: ["tidur"], 入る: ["masuk"], 入ります: ["masuk"], 出る: ["keluar"], 出ます: ["keluar"], 乗る: ["naik"], 乗ります: ["naik"], 降りる: ["turun"], 降ります: ["turun"],
   分かる: ["mengerti", "paham", "tahu"], わかる: ["mengerti", "paham", "tahu"], 分かります: ["mengerti", "paham", "tahu"], 知る: ["tahu"], 知っています: ["tahu", "mengetahui"], できる: ["bisa", "dapat"], できます: ["bisa", "dapat"],
   ある: ["ada"], あります: ["ada"], いる: ["ada"], います: ["ada"], ない: ["tidak ada", "tidak"], ありません: ["tidak ada", "tidak"],
   する: ["melakukan"], します: ["melakukan"], ください: ["tolong", "silakan", "mohon"],
-  好き: ["suka"], すき: ["suka"], 嫌い: ["tidak suka", "benci"], きらい: ["tidak suka", "benci"], 上手: ["mahir", "pandai", "bisa"], 下手: ["kurang mahir", "tidak pandai"],
+  好き: ["suka"], すき: ["suka"], 嫌い: ["tidak suka", "benci"], きらい: ["tidak suka", "benci"], 上手: ["mahir", "pandai", "bisa", "baik"], 下手: ["kurang mahir", "tidak pandai"],
   欲しい: ["ingin", "mau"], ほしい: ["ingin", "mau"], たい: ["ingin", "mau"],
   大きい: ["besar"], 小さい: ["kecil"], 新しい: ["baru"], 古い: ["lama", "tua"], いい: ["bagus", "baik"], よい: ["bagus", "baik"], 悪い: ["buruk", "jelek"], 暑い: ["panas"], 寒い: ["dingin"], 熱い: ["panas"], 冷たい: ["dingin"], 高い: ["tinggi", "mahal"], 安い: ["murah"], 低い: ["rendah"], おもしろい: ["menarik", "lucu"], 面白い: ["menarik", "lucu"], おいしい: ["enak"], 忙しい: ["sibuk"], 楽しい: ["menyenangkan", "senang"], 難しい: ["sulit", "susah"], 優しい: ["baik", "lembut"], 暇: ["senggang", "luang"], きれい: ["cantik", "bersih", "indah"], 静か: ["tenang", "sepi"], にぎやか: ["ramai"], 有名: ["terkenal"], 便利: ["praktis", "nyaman"], 不便: ["tidak praktis"], 元気: ["sehat", "bersemangat"], 親切: ["baik", "ramah"], 大丈夫: ["tidak apa-apa", "aman"], 簡単: ["mudah", "gampang", "sederhana"], 複雑: ["rumit", "kompleks"],
   早い: ["cepat", "awal", "pagi"], 速い: ["cepat"], 遅い: ["lambat", "terlambat"], 近い: ["dekat"], 遠い: ["jauh"], 重い: ["berat"], 軽い: ["ringan"], 明るい: ["terang", "cerah"], 暗い: ["gelap"], 長い: ["panjang"], 短い: ["pendek"], 広い: ["luas"], 狭い: ["sempit"], 強い: ["kuat"], 弱い: ["lemah"], 若い: ["muda"], 暖かい: ["hangat"], 涼しい: ["sejuk"], 甘い: ["manis"], 辛い: ["pedas"], 苦い: ["pahit"], 酸っぱい: ["asam"],
@@ -156,10 +156,11 @@ const MANUAL_EXTRA = {
   頑張る: ["berusaha", "semangat"], 着替える: ["berganti pakaian", "ganti baju"], 亡くなる: ["meninggal"], 捨てる: ["membuang", "buang"], 探す: ["mencari", "cari"], 訪ねる: ["mengunjungi", "berkunjung"], 泊まる: ["menginap"], 太る: ["gemuk"], 痩せる: ["kurus"], 汚れる: ["kotor"], 喜ぶ: ["senang", "gembira"], 沸かす: ["mendidihkan", "merebus"], 拾う: ["memungut", "mengambil"], 塗る: ["mengoles", "mengecat"], 折る: ["melipat", "mematahkan"], 折れる: ["patah"], 飾る: ["menghias", "memasang"], 競争する: ["berlomba", "bersaing"], 喧嘩する: ["bertengkar"], 見物する: ["melihat-lihat", "menonton"], 生産する: ["memproduksi", "produksi"], 退院する: ["pulang dari rumah sakit"], 注射する: ["menyuntik", "suntik"], 捕まえる: ["menangkap"], 包む: ["membungkus", "bungkus"], 釣る: ["memancing", "mancing"], 治る: ["sembuh"], 投げる: ["melempar"], 踏む: ["menginjak"], 放送する: ["menyiarkan", "siaran"], 翻訳する: ["menerjemahkan", "terjemahan"], 貿易する: ["berdagang"], 予習する: ["mempelajari dulu", "persiapan"], 復習する: ["mengulang pelajaran", "mengulang"], 花見する: ["melihat bunga sakura", "hanami"], 遠慮する: ["sungkan", "menahan diri"], 怪我する: ["terluka", "cedera"], 尋ねる: ["bertanya", "menanyakan"], 打つ: ["memukul", "mengetik"], 移る: ["pindah", "berpindah"], 勤める: ["bekerja"], 吹く: ["bertiup", "meniup"], 渡す: ["menyerahkan", "memberikan"], 渡る: ["menyeberang"], 燃える: ["terbakar", "menyala"], 伸びる: ["memanjang", "bertambah"], 祈る: ["berdoa", "mendoakan"], 致す: ["melakukan"], 乗り遅れる: ["ketinggalan", "tertinggal"], 急ぐ: ["bergegas", "cepat"], 逃げる: ["kabur", "melarikan diri"], 滑る: ["terpeleset", "licin"], 倒れる: ["jatuh", "roboh"], 落ちる: ["jatuh"], 泣く: ["menangis", "nangis"], 鳴く: ["berbunyi", "mengeong"], 咲く: ["berbunga", "mekar"], 割れる: ["pecah"], 壊れる: ["rusak"], 汚す: ["mengotori"], 直す: ["memperbaiki"], 治す: ["menyembuhkan"], 慣れる: ["terbiasa", "biasa"], 比べる: ["membandingkan", "bandingkan"], 調べる: ["memeriksa", "meneliti"], 伝える: ["menyampaikan", "memberitahukan"], 届ける: ["mengantarkan", "mengirim"], 届く: ["sampai", "tiba"], 送る: ["mengirim", "mengantar"],
   やっぱり: ["ternyata", "memang"], きっと: ["pasti"], たぶん: ["mungkin"], ぜひ: ["tolong", "sungguh"], なかなか: ["cukup", "tidak juga"], あまり: ["tidak terlalu", "tidak begitu"], 全然: ["sama sekali", "tidak sama sekali"], ぜんぜん: ["sama sekali"], ほとんど: ["hampir"], しばらく: ["sementara", "sebentar"], ずいぶん: ["lumayan", "cukup"], だいぶ: ["lumayan", "cukup"], はっきり: ["jelas", "tegas"], ゆっくり: ["pelan-pelan", "perlahan"], きちんと: ["rapi", "dengan benar"], ちゃんと: ["dengan benar", "rapi"], もちろん: ["tentu saja", "tentu"], やはり: ["ternyata", "memang"],
   取る: ["mengambil", "ambil"], 取り替える: ["mengganti"], 集める: ["mengumpulkan", "kumpulkan"], 集まる: ["berkumpul"], 始める: ["memulai", "mulai"], 始まる: ["dimulai", "mulai"], 終わる: ["selesai", "berakhir"], 終える: ["menyelesaikan", "mengakhiri"], 続ける: ["melanjutkan", "terus"], 続く: ["berlanjut", "lanjut"],
-  開ける: ["membuka", "buka"], 開く: ["terbuka", "buka"], 閉める: ["menutup", "tutup"], 閉まる: ["tertutup", "tutup"], つける: ["menyalakan", "memasang"], 消す: ["mematikan", "menghapus"], けす: ["mematikan", "menghapus"], つく: ["menyala", "terpasang"], かける: ["memasang", "menelepon", "menggantung"], かかる: ["membutuhkan", "tergantung"],
+  開ける: ["membuka", "buka"], 開く: ["terbuka", "buka"], 閉める: ["menutup", "tutup"], 閉まる: ["tertutup", "tutup"], つける: ["menyalakan", "memasang"], 消す: ["mematikan", "menghapus"], けす: ["mematikan", "menghapus"], つく: ["menyala", "terpasang"], かける: ["memasang", "menelepon", "menggantung"], かかる: ["membutuhkan", "dibutuhkan", "tergantung"],
   手伝う: ["membantu", "bantu"], 貸す: ["meminjamkan", "pinjamkan"], 借りる: ["meminjam", "pinjam"], 返す: ["mengembalikan", "kembalikan"], 返る: ["kembali"], 教える: ["mengajarkan", "memberitahu", "mengajar"], 覚える: ["mengingat", "menghafal"], 忘れる: ["lupa", "melupakan"], 思い出す: ["mengingat", "teringat"], 考える: ["berpikir", "memikirkan"], 思う: ["berpikir", "merasa", "rasa"], 感じる: ["merasa", "merasakan"],
   見せる: ["menunjukkan", "tunjukkan"], 見つける: ["menemukan"], 見つかる: ["ditemukan", "ketemu"], 聞こえる: ["terdengar", "kedengaran", "bisa mendengar"], 見える: ["terlihat", "kelihatan", "bisa melihat"], 座る: ["duduk"], 立つ: ["berdiri"], 並ぶ: ["berbaris", "antre"], 並べる: ["menyusun", "mengatur"], 運ぶ: ["mengangkut", "membawa"], 曲がる: ["berbelok", "belok"], 止まる: ["berhenti"], 止める: ["menghentikan"], 通る: ["melewati", "lewat"], 通う: ["bolak-balik", "pergi"], 進む: ["maju", "berjalan"], 進める: ["memajukan", "melanjutkan"],
   売る: ["menjual", "jual"], 払う: ["membayar", "bayar"], 貰う: ["menerima", "dapat"], もらう: ["menerima", "dapat"], あげる: ["memberi", "kasih"], くれる: ["memberi", "kasih"], やる: ["memberi", "melakukan"],
+  貯める: ["menabung"], ためる: ["menabung"],
   電話する: ["menelepon", "telepon"], 料理する: ["memasak", "masak"], 掃除する: ["membersihkan", "bersih-bersih"], 洗濯する: ["mencuci"], 散歩する: ["berjalan-jalan", "jalan-jalan"], 旅行する: ["berwisata", "bepergian"], 見学する: ["mengunjungi", "berkunjung"], 練習する: ["berlatih", "latihan"], 説明する: ["menjelaskan"], 紹介する: ["memperkenalkan"], 案内する: ["memandu", "menunjukkan jalan"], 招待する: ["mengundang"], 用意する: ["menyiapkan", "siapkan"], 準備する: ["mempersiapkan", "persiapan"], 連絡する: ["menghubungi", "memberi kabar"], 相談する: ["berkonsultasi", "berdiskusi"], 約束する: ["berjanji", "janji"], 心配する: ["khawatir", "mencemaskan"], 安心する: ["lega", "tenang"], びっくりする: ["terkejut", "kaget"], 我慢する: ["menahan", "sabar"], 後悔する: ["menyesal"], 失敗する: ["gagal", "kegagalan"], 成功する: ["berhasil", "sukses"], 卒業する: ["lulus", "tamat"], 入学する: ["masuk sekolah"], 就職する: ["bekerja", "mendapat pekerjaan"], 結婚する: ["menikah", "kawin"], 離婚する: ["bercerai"], 生まれる: ["lahir", "dilahirkan"], 引っ越す: ["pindah rumah", "pindah"], 出発する: ["berangkat", "keberangkatan"], 到着する: ["tiba", "kedatangan"], 出張する: ["dinas luar", "perjalanan dinas"], 残業する: ["lembur"], 帰国する: ["pulang ke negara asal"], 留学する: ["belajar di luar negeri"], 質問する: ["bertanya", "mengajukan pertanyaan"], 回答する: ["menjawab"], 答え: ["jawaban", "menjawab"], 予約する: ["memesan", "reservasi"], 発音する: ["melafalkan", "pengucapan"], 注意する: ["berhati-hati", "memperhatikan"], 利用する: ["menggunakan", "memanfaatkan"], 経験する: ["mengalami", "pengalaman"], 研究する: ["meneliti", "penelitian"], 計画する: ["merencanakan", "rencana"], 運動する: ["berolahraga", "olahraga"], 買い物する: ["berbelanja", "belanja"], 会話する: ["bercakap", "percakapan"], 挨拶する: ["menyapa", "salam"], 返事する: ["menjawab", "membalas"], 乾かす: ["mengeringkan"], 育てる: ["membesarkan", "merawat"], 乗り換える: ["berpindah kendaraan", "transit"], 冷える: ["dingin", "mendingin"], 降り出す: ["mulai turun"], 役に立つ: ["berguna", "bermanfaat"], 焼ける: ["terbakar", "matang"], 揺れる: ["bergoyang", "bergetar"], 予約: ["reservasi", "pesanan"], 予定: ["rencana", "jadwal"], 都合: ["kesempatan", "kondisi"], 気分: ["suasana hati", "perasaan"], 気持ち: ["perasaan", "rasa"], 興味: ["minat", "ketertarikan"], 趣味: ["hobi", "kegemaran"], 経験: ["pengalaman"], 努力: ["usaha", "kerja keras"], 我慢: ["kesabaran"],
   嬉しい: ["senang", "gembira"], 悲しい: ["sedih"], 寂しい: ["kesepian", "sepi"], 怖い: ["takut", "menakutkan"], 恥ずかしい: ["malu"], 眠い: ["ngantuk", "mengantuk"], 痛い: ["sakit", "nyeri"], かゆい: ["gatal"], つまらない: ["membosankan", "tidak menarik"], すてき: ["bagus", "indah"], 素敵: ["bagus", "indah"], まじめ: ["serius", "rajin"], 真面目: ["serius", "rajin"], 熱心: ["tekun", "bersemangat"], 残念: ["sayang", "menyesal"], 大切: ["penting", "berharga"], 大事: ["penting"], 必要: ["perlu", "perlunya"], 十分: ["cukup"], 充分: ["cukup"], 危ない: ["berbahaya"], 安全: ["aman"], 不思議: ["ajaib", "aneh"], 変: ["aneh", "berubah"], 正しい: ["benar"], 珍しい: ["langka", "jarang"], 詳しい: ["detail", "terperinci"], 優しい: ["baik", "lembut"], 厳しい: ["ketat", "keras"], 美しい: ["indah", "cantik"], うれしい: ["senang"], かなしい: ["sedih"], さびしい: ["kesepian"], こわい: ["takut"], はずかしい: ["malu"], ねむい: ["ngantuk"], いたい: ["sakit"],
   大人: ["dewasa"], 赤ちゃん: ["bayi"], おじいさん: ["kakek"], おばあさん: ["nenek"], おじさん: ["paman"], おばさん: ["bibi"], 兄弟: ["saudara"], 姉妹: ["saudara perempuan"], 夫: ["suami"], 妻: ["istri"], ご主人: ["suami"], 奥さん: ["istri"], 彼氏: ["pacar"], 自分: ["diri sendiri"], 皆: ["semua"], 皆さん: ["semua", "hadirin"], 駅員: ["petugas stasiun"], 係員: ["petugas"], 受付: ["resepsionis", "pendaftaran"], 生徒: ["murid", "siswa"],
@@ -170,6 +171,9 @@ const MANUAL_EXTRA = {
   毎月: ["setiap bulan", "bulanan"], まいつき: ["setiap bulan", "bulanan"],
   使い方: ["cara", "menggunakan", "cara pakai"], つかいかた: ["cara", "menggunakan", "cara pakai"],
   やすい: ["mudah", "murah"], 支出: ["pengeluaran"],
+  いくら: ["berapa", "berapa harganya", "berapa harga"],
+  メモする: ["mencatat", "membuat memo", "membuat catatan"],
+  しました: ["harganya", "harga"],
 };
 /* Jam & setengah jam: 九時 → pukul sembilan / jam 9, 三時半 → setengah empat / pukul 3 30. */
 const numWords = ["nol", "satu", "dua", "tiga", "empat", "lima", "enam", "tujuh", "delapan", "sembilan", "sepuluh", "sebelas", "dua belas"];
@@ -207,11 +211,46 @@ function kanjiNum(n) {
   if (n < 20) return "十" + kanjiDigits[n % 10];
   return kanjiDigits[Math.floor(n / 10)] + "十" + kanjiDigits[n % 10];
 }
-const units = { 時: "jam", 分: "menit", 日: "tanggal", 月: "bulan", 年: "tahun", 歳: "tahun", 円: "yen", 人: "orang", 枚: "lembar", 回: "kali", 階: "lantai", 個: "buah" };
+const units = { 時間: "jam", 時: "jam", 分: "menit", 日: "tanggal", 月: "bulan", 年: "tahun", 歳: "tahun", 円: "yen", 人: "orang", 枚: "lembar", 回: "kali", 階: "lantai", 個: "buah" };
+const NUM_SATUAN = ["", "satu", "dua", "tiga", "empat", "lima", "enam", "tujuh", "delapan", "sembilan"];
+function indoNumberWords(n) {
+  if (n <= 0) return "nol";
+  if (n < 10) return NUM_SATUAN[n];
+  if (n === 10) return "sepuluh";
+  if (n === 11) return "sebelas";
+  if (n < 20) return `${NUM_SATUAN[n % 10]} belas`;
+  if (n < 100) {
+    const rest = n % 10;
+    return `${NUM_SATUAN[Math.floor(n / 10)]} puluh${rest ? ` ${NUM_SATUAN[rest]}` : ""}`;
+  }
+  if (n < 1000) {
+    if (n === 100) return "seratus";
+    const rest = n % 100;
+    return `${NUM_SATUAN[Math.floor(n / 100)]} ratus${rest ? ` ${indoNumberWords(rest)}` : ""}`;
+  }
+  if (n < 1000000) {
+    const rest = n % 1000;
+    const head = n < 2000 ? "seribu" : `${indoNumberWords(Math.floor(n / 1000))} ribu`;
+    return `${head}${rest ? ` ${indoNumberWords(rest)}` : ""}`;
+  }
+  if (n < 1000000000) {
+    const rest = n % 1000000;
+    const q = Math.floor(n / 1000000);
+    const head = q === 1 ? "satu juta" : `${indoNumberWords(q)} juta`;
+    return `${head}${rest ? ` ${indoNumberWords(rest)}` : ""}`;
+  }
+  const rest = n % 1000000000;
+  const q = Math.floor(n / 1000000000);
+  const head = q === 1 ? "satu miliar" : `${indoNumberWords(q)} miliar`;
+  return `${head}${rest ? ` ${indoNumberWords(rest)}` : ""}`;
+}
 for (let n = 1; n <= 99; n++) {
   const kn = kanjiNum(n);
-  for (const [suffix, pre] of Object.entries(units)) addEntry(kn + suffix, "", `${pre}/${n}`, 6);
-  addEntry(kn, "", `${n}`, 6);
+  const words = indoNumberWords(n);
+  for (const [suffix, pre] of Object.entries(units)) {
+    addEntry(kn + suffix, "", `${pre}/${n}/${words} ${pre}`, 6);
+  }
+  addEntry(kn, "", `${n}/${words}`, 6);
 }
 
 /* Korpus kalimat yang tampil di sesi (bank latihan, contoh grammar Minna & N3,
@@ -235,6 +274,50 @@ const collectStrings = (value, out) => {
 };
 for (const text of collectStrings(segmentExamples, [])) corpus += stripTags(text);
 corpus = corpus.replace(/[a-z-]+:/gi, "");
+
+/* Angka besar + satuan yang muncul di korpus (千人, 一万円, 三千万円, …). */
+function kanjiNumberValue(text) {
+  let total = 0;
+  let section = 0;
+  let num = 0;
+  for (const ch of text) {
+    const digit = "一二三四五六七八九".indexOf(ch);
+    if (digit >= 0) {
+      num = digit + 1;
+    } else if (ch === "十") {
+      section += (num || 1) * 10;
+      num = 0;
+    } else if (ch === "百") {
+      section += (num || 1) * 100;
+      num = 0;
+    } else if (ch === "千") {
+      section += (num || 1) * 1000;
+      num = 0;
+    } else if (ch === "万") {
+      total += (section + num || 1) * 10000;
+      section = 0;
+      num = 0;
+    } else if (ch === "億") {
+      total = (total + section + num || 1) * 100000000;
+      section = 0;
+      num = 0;
+    } else {
+      return 0;
+    }
+  }
+  return total + section + num;
+}
+const LARGE_UNIT_LABELS = { 時間: "jam", 時: "jam", 分: "menit", 年: "tahun", 歳: "tahun", 円: "yen", 人: "orang", 月: "bulan", 日: "tanggal", 枚: "lembar", 回: "kali", 階: "lantai", 個: "buah" };
+const largeNumberRe = /[一二三四五六七八九十百千万億]+(?:時間|時|分|年|歳|円|人|月|日|枚|回|階|個)/gu;
+for (const match of corpus.matchAll(largeNumberRe)) {
+  const rawKey = match[0];
+  const unit = Object.keys(LARGE_UNIT_LABELS).find((suffix) => rawKey.endsWith(suffix));
+  if (!unit) continue;
+  const numberText = rawKey.slice(0, -unit.length);
+  const value = kanjiNumberValue(numberText);
+  if (value <= 99) continue;
+  addEntry(rawKey, "", `${indoNumberWords(value)} ${LARGE_UNIT_LABELS[unit]}`, 6);
+}
 
 const KANA_RE = /[\u3040-\u30ff]/u;
 function inCorpus(key) {
