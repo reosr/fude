@@ -1085,6 +1085,33 @@ html[data-fude-tier="low"] .ps-duel.is-ready .ps-duel__oni:not(.is-hit):not(.is-
   0%, 100% { scale: 1; }
   50% { scale: 1.06; }
 }
+html[data-fude-tier="low"] .ps-duel__oni.is-hit {
+  animation-name: ps-oni-struck-low;
+}
+@keyframes ps-oni-struck-low {
+  0% { translate: 0 0; scale: 1; }
+  18% { translate: 12px -8px; scale: 1.16; }
+  40% { translate: -10px 5px; scale: 1.08; }
+  62% { translate: 6px -3px; scale: 1.04; }
+  100% { translate: 0 0; scale: 1; }
+}
+html[data-fude-tier="low"] .ps-duel__oni.is-miss {
+  animation-name: ps-oni-roar-low;
+}
+@keyframes ps-oni-roar-low {
+  0% { scale: 1; }
+  25% { scale: 1.22; }
+  55% { scale: 1.12; translate: -7px 0; }
+  80% { scale: 1.05; translate: 5px 0; }
+  100% { scale: 1; translate: 0 0; }
+}
+html[data-fude-tier="low"] .ps-duel__oni.is-win,
+html[data-fude-tier="low"] .ps-duel.is-ready .ps-duel__oni.is-win {
+  animation-name: ps-win-pop-low;
+}
+@keyframes ps-win-pop-low {
+  from { scale: .35; rotate: -14deg; opacity: 0; }
+}
 
 /* ===== Tingkat kesulitan & tooltip cara bermain ===== */
 .ps-diff {
