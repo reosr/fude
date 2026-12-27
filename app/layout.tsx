@@ -10,6 +10,7 @@ import DisableRightClick from "@/components/DisableRightClick";
 import FudeSyncManager from "@/components/FudeSyncManager";
 import MobileBackButton from "@/components/MobileBackButton";
 import FeedbackButton from "@/components/FeedbackButton";
+import AdminQuickLink from "@/components/AdminQuickLink";
 import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
 import { AdminAccessProvider } from "@/components/AdminAccessProvider";
@@ -93,6 +94,9 @@ export default function RootLayout({
             </Suspense>
             <Suspense fallback={null}>
               <FeedbackButton />
+            </Suspense>
+            <Suspense fallback={null}>
+              <AdminQuickLink />
             </Suspense>
             <DisableRightClick />
             <FudeThemeManager />
