@@ -9,6 +9,7 @@ import {
   Clock3,
   Eye,
   Globe2,
+  Inbox,
   Layers,
   Monitor,
   MousePointerClick,
@@ -21,6 +22,7 @@ import {
   Zap,
 } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
+import FeedbackInbox from "@/components/admin/FeedbackInbox";
 import "@/app/profil/fude-profile-themes.css";
 import "@/app/admin/admin.css";
 
@@ -446,7 +448,8 @@ export default function AnalyticsDashboard() {
   const [lastUpdated, setLastUpdated] = useState<Date | null>(null);
   const [realtimeConnected, setRealtimeConnected] = useState(false);
   const [showResetConfirm, setShowResetConfirm] = useState(false);
-  const [activeTab, setActiveTab] = useState<"ringkasan" | "retensi" | "akuisisi" | "materi">("ringkasan");
+  const [activeTab, setActiveTab] = useState<"ringkasan" | "retensi" | "akuisisi" | "materi" | "masukan">("ringkasan");
+  const [feedbackUnread, setFeedbackUnread] = useState(0);
   const [resetting, setResetting] = useState(false);
   const [resetError, setResetError] = useState("");
   const [resetSuccess, setResetSuccess] = useState("");
@@ -791,12 +794,18 @@ export default function AnalyticsDashboard() {
               { id: "retensi", label: "RETENSI", icon: Repeat },
               { id: "akuisisi", label: "AKUISISI", icon: Globe2 },
               { id: "materi", label: "MATERI", icon: BookOpen },
+              { id: "masukan", label: "MASUKAN", icon: Inbox },
             ] as const).map((tab) => {
               const Icon = tab.icon;
               return (
                 <button key={tab.id} type="button" role="tab" aria-selected={activeTab === tab.id} className="admin-tab" onClick={() => setActiveTab(tab.id)}>
                   <Icon size={13} />
                   {tab.label}
+                  {tab.id === "masukan" && feedbackUnread > 0 && (
+                    <span className="admin-tab__badge">
+                      {feedbackUnread > 99 ? "99+" : feedbackUnread}
+                    </span>
+                  )}
                 </button>
               );
             })}
@@ -1825,6 +1834,11 @@ export default function AnalyticsDashboard() {
             </div>
           </section>
           )}
+
+          <FeedbackInbox
+            active={activeTab === "masukan"}
+            onUnreadChange={setFeedbackUnread}
+          />
 
           {activeTab === "ringkasan" && (
           <section className="grid grid-cols-1 gap-3 sm:grid-cols-3">

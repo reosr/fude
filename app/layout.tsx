@@ -9,6 +9,7 @@ import UniversalRewardUnlock from "@/components/UniversalRewardUnlock";
 import DisableRightClick from "@/components/DisableRightClick";
 import FudeSyncManager from "@/components/FudeSyncManager";
 import MobileBackButton from "@/components/MobileBackButton";
+import FeedbackButton from "@/components/FeedbackButton";
 import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { AudioSpeedProvider } from "@/components/AudioSpeedProvider";
 import { AdminAccessProvider } from "@/components/AdminAccessProvider";
@@ -89,6 +90,9 @@ export default function RootLayout({
             </Suspense>
             <Suspense fallback={null}>
               <MobileBackButton />
+            </Suspense>
+            <Suspense fallback={null}>
+              <FeedbackButton />
             </Suspense>
             <DisableRightClick />
             <FudeThemeManager />
