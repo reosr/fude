@@ -629,7 +629,7 @@ const VerbCard = memo(function VerbCard({
           onClick={() => onSelect(v)}
       style={{ height }}
       aria-label={`Lihat konjugasi ${v.kanji} (${v.meaning})`}
-      className="fude-akari-photo-card @container relative bg-[#1E1D1B] text-inherit border border-[#33312E] rounded-xl overflow-hidden px-3 sm:px-4 pt-10 pb-5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#C93438]/60 hover:-translate-y-0.5 transition-all min-w-0 group shadow-xl"
+      className="fude-akari-photo-card @container relative bg-[#1E1D1B] text-inherit border border-[#33312E] rounded-2xl overflow-hidden px-3 sm:px-4 pt-10 pb-5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-[#C93438]/60 hover:-translate-y-0.5 active:scale-[0.98] transition-all min-w-0 group shadow-xl"
     >
       <Image src={cardImage} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized loading={eager ? "eager" : "lazy"} fetchPriority={highPriority ? "high" : undefined} aria-hidden="true" className="fude-akari-photo-card__image absolute inset-0 w-full h-full object-cover opacity-30 group-hover:opacity-50 group-hover:scale-110 transition-all duration-500" />
       <div className="fude-akari-photo-card__wash absolute inset-0 bg-gradient-to-t from-[#121110] via-[#121110]/80 to-transparent"></div>
@@ -654,7 +654,7 @@ const VerbCard = memo(function VerbCard({
           contentClassName="block w-full text-center"
           kanaClassName="fude-akari-photo-card__copy mt-1 font-mincho text-sm text-[#EAE6DD] truncate"
           romajiClassName="fude-akari-photo-card__muted mt-1 text-xs text-[#A3A099] truncate"
-          translationClassName="fude-akari-photo-card__copy mt-2 text-sm font-bold text-[#EAE6DD] leading-snug line-clamp-2!"
+          translationClassName="fude-akari-photo-card__copy mt-2 min-h-[2.75em] text-sm font-bold text-[#EAE6DD] leading-snug line-clamp-2!"
         >
           <FitText maxSize={44} minSize={18} className="fude-akari-photo-card__title font-mincho text-[#EAE6DD] font-bold group-hover:text-[#C93438] transition-colors">
             {v.kanji}
@@ -1009,13 +1009,14 @@ if (kamusLoadError) {
 }
 
 return (
-    <div className="space-y-6 pb-10 relative">
+    <div className="space-y-4 md:space-y-6 pb-10 relative">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h2 className="text-3xl font-bold text-[#EAE6DD]">Kamus Konjugasi</h2>
         </div>
       </div>
 
+      <div className="space-y-3">
       <div className="relative">
         <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
           <Search size={18} className="text-[#A3A099]" />
@@ -1062,32 +1063,39 @@ return (
         </p>
       )}
 
-      <SlidingTabs
-        variant="tonal"
-        options={[
-          { key: "all", label: "Semua kelompok", count: availableVerbs.length },
-          ...verbTypes.map((type) => ({ key: type, label: verbTypeLabel(type), count: counts[`type:${type}`] || 0 })),
-        ]}
-        value={typeFilter}
-        onChange={setTypeFilter}
-      />
+        <SlidingTabs
+          variant="tonal"
+          wrap
+          options={[
+            { key: "all", label: "Semua kelompok", count: availableVerbs.length },
+            ...verbTypes.map((type) => ({
+              key: type,
+              label: type === "Godan" ? "Godan · I" : type === "Ichidan" ? "Ichidan · II" : type === "Irregular" ? "Tidak beraturan · III" : verbTypeLabel(type),
+              count: counts[`type:${type}`] || 0,
+            })),
+          ]}
+          value={typeFilter}
+          onChange={setTypeFilter}
+        />
 
-      <SlidingTabs
-        variant="tonal"
-        options={transitivityFilters.map((filter) => ({
-          key: filter.id,
-          label: filter.id === "all" ? "Semua transitivitas" : filter.label,
-          count: filter.id === "all" ? availableVerbs.length : counts[`trans:${filter.id}`] || 0,
-        }))}
-        value={transitivityFilter}
-        onChange={setTransitivityFilter}
-      />
+        <SlidingTabs
+          variant="tonal"
+          wrap
+          options={transitivityFilters.map((filter) => ({
+            key: filter.id,
+            label: filter.id === "all" ? "Semua transitivitas" : filter.label,
+            count: filter.id === "all" ? availableVerbs.length : counts[`trans:${filter.id}`] || 0,
+          }))}
+          value={transitivityFilter}
+          onChange={setTransitivityFilter}
+        />
 
-      {(query || filteredVerbs.length !== availableVerbs.length) && (
-        <p className="text-xs text-[#A3A099] tabular-nums" aria-live="polite">
-          Menampilkan <b className="font-bold text-[#EAE6DD]">{filteredVerbs.length}</b> dari {availableVerbs.length} kata kerja
-        </p>
-      )}
+        {(query || filteredVerbs.length !== availableVerbs.length) && (
+          <p className="text-xs text-[#A3A099] tabular-nums" aria-live="polite">
+            Menampilkan <b className="font-bold text-[#EAE6DD]">{filteredVerbs.length}</b> dari {availableVerbs.length} kata kerja
+          </p>
+        )}
+      </div>
 
       <div
         ref={gridRef}

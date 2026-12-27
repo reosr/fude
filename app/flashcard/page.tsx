@@ -838,7 +838,7 @@ useEffect(() => {
             {isAutoPlay ? <Pause size={15} /> : <Play size={15} className="translate-x-px" />}
           </button>
         </div>
-        <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-[var(--fude-border,#33312E)]/70" role="progressbar" aria-label="Progres hafalan" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(learnedPct)}>
+        <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[var(--fude-border,#33312E)]/70" role="progressbar" aria-label="Progres hafalan" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(learnedPct)}>
           <div className="h-full rounded-full bg-emerald-400 transition-[width] duration-500" style={{ width: `${learnedPct}%` }} />
         </div>
         <button
@@ -852,7 +852,7 @@ useEffect(() => {
       </div>
 
       <div 
-        className="relative w-full max-w-md h-[clamp(260px,calc(100svh_-_460px),460px)] sm:h-[min(420px,52svh)] md:h-[clamp(280px,calc(100svh_-_500px),500px)] [perspective:1200px] mt-0 md:mt-4"
+        className="relative w-full max-w-md h-[clamp(260px,calc(100svh_-_490px),460px)] sm:h-[min(420px,52svh)] md:h-[clamp(280px,calc(100svh_-_500px),500px)] [perspective:1200px] mt-0 md:mt-4"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         onTouchStart={(e) => {
@@ -993,7 +993,7 @@ useEffect(() => {
       </div>
 
       {/* KONTROL */}
-      <div className="flex items-center gap-1.5 w-full max-w-md mt-9 md:mt-12 relative z-20 shrink-0 p-1.5 rounded-[28px] bg-[var(--fude-surface-raised,#1E1D1B)]/40 backdrop-blur-xl shadow-[0_18px_40px_-24px_rgba(0,0,0,0.6)]">
+      <div className="flex items-center gap-1.5 w-full max-w-md mt-4 md:mt-10 relative z-20 shrink-0 p-1.5 rounded-[28px] bg-[var(--fude-surface-raised,#1E1D1B)]/40 backdrop-blur-xl shadow-[0_18px_40px_-24px_rgba(0,0,0,0.6)]">
         {undoKey && (
           <div role="status" className="absolute bottom-full left-0 right-0 mb-2 flex h-11 items-center justify-between rounded-2xl border border-emerald-400/30 bg-emerald-500/15 px-4 text-xs font-semibold text-[var(--fude-text,#EAE6DD)] backdrop-blur-xl animate-in fade-in slide-in-from-bottom-2 duration-200">
             <span className="flex items-center gap-2"><CheckCircle2 size={15} className="text-emerald-400" />Ditandai hafal</span>

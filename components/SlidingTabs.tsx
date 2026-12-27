@@ -9,12 +9,15 @@ export default function SlidingTabs<T extends string>({
   onChange,
   variant,
   className = "",
+  wrap = false,
 }: {
   options: readonly { key: T; label: string; count?: number }[];
   value: string;
   onChange: (key: T) => void;
   variant: "solid" | "tonal";
   className?: string;
+  /** Baris tonal membungkus ke baris berikutnya alih-alih digeser horizontal. */
+  wrap?: boolean;
 }) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const [box, setBox] = useState<{ left: number; top: number; width: number; height: number } | null>(null);
@@ -32,7 +35,7 @@ export default function SlidingTabs<T extends string>({
         width: active.offsetWidth,
         height: active.offsetHeight,
       };
-      if (container.scrollWidth > container.clientWidth + 1) {
+      if (!wrap && container.scrollWidth > container.clientWidth + 1) {
         container.scrollTo({
           left: Math.max(0, next.left - (container.clientWidth - next.width) / 2),
           behavior: "smooth",
@@ -48,17 +51,19 @@ export default function SlidingTabs<T extends string>({
     const observer = new ResizeObserver(update);
     observer.observe(container);
     return () => observer.disconnect();
-  }, [value, signature]);
+  }, [value, signature, wrap]);
 
   const solid = variant === "solid";
 
   return (
     <div
       ref={containerRef}
-      className={`relative flex max-w-full min-w-0 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${
+      className={`relative flex max-w-full min-w-0 ${
+        wrap ? "flex-wrap" : "overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      } ${
         solid
           ? "p-1 rounded-full border border-[var(--fude-border)] bg-[var(--fude-surface-raised)]/50 backdrop-blur-xl"
-          : "shrink-0 flex-nowrap gap-1.5 py-1 sm:gap-2"      } ${className}`}
+          : `shrink-0 ${wrap ? "flex-wrap" : "flex-nowrap"} gap-1.5 py-1 sm:gap-2`      } ${className}`}
     >
       {box && (
         <span

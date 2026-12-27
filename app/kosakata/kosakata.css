@@ -251,6 +251,50 @@
   background: rgb(var(--fp-gold) / 0.08);
 }
 
+.fude-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 27rem;
+}
+
+.fude-stat-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.9rem;
+  border: 1px solid rgb(var(--fp-gold-dark) / 0.38);
+  background: rgb(var(--fp-card-raised) / 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.fude-stat-tile__label {
+  display: flex;
+  align-items: flex-end;
+  min-height: 2.3em;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: rgb(var(--fp-muted));
+}
+
+.fude-stat-tile__value {
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  color: rgb(var(--fp-text));
+}
+
+.fude-stat-tile--ok .fude-stat-tile__value { color: rgb(var(--fp-success)); }
+.fude-stat-tile--warn .fude-stat-tile__value { color: rgb(var(--fp-gold-bright)); }
+
 .fude-progress {
   box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.4);
 }
@@ -397,6 +441,15 @@
 .fude-kosakata-page .fude-vocab-card:hover {
   border-color: rgb(var(--fp-gold) / 0.6);
   box-shadow: 0 20px 48px rgba(0, 0, 0, 0.4), 0 0 34px rgb(var(--fp-gold) / 0.16);
+}
+
+.fude-kosakata-page .fude-vocab-card--mem {
+  border-color: rgb(var(--fp-success) / 0.35);
+}
+
+.fude-kosakata-page .fude-vocab-card--mem:hover {
+  border-color: rgb(var(--fp-success) / 0.6);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.4), 0 0 30px rgb(var(--fp-success) / 0.14);
 }
 
 .fude-vocab-card__sheen {

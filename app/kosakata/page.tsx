@@ -199,7 +199,7 @@ const VocabCard = memo(function VocabCard({
         backgroundImage: "linear-gradient(140deg, rgb(var(--fp-card-a)), rgb(var(--fp-card)) 55%, rgb(var(--fp-card-deep)))",
         animationDelay: `${Math.min(index, 14) * 18}ms`,
       }}
-      className="fude-vocab-card fude-akari-photo-card group relative flex h-[132px] w-full overflow-hidden rounded-[20px] border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] text-left shadow-[0_10px_28px_rgba(0,0,0,0.25)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--fp-gold)/0.6)] focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--fp-bg))]"
+      className={`fude-vocab-card fude-akari-photo-card group relative flex h-[132px] w-full overflow-hidden rounded-[20px] border border-[rgb(var(--fp-gold-dark)/0.4)] bg-[rgb(var(--fp-card))] text-left shadow-[0_10px_28px_rgba(0,0,0,0.25)] active:scale-[0.985] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--fp-gold)/0.6)] focus-visible:ring-offset-2 focus-visible:ring-offset-[rgb(var(--fp-bg))] ${isMemorized ? "fude-vocab-card--mem" : ""}`}
     >
       <Image
         src={cardImage}
@@ -239,7 +239,7 @@ const VocabCard = memo(function VocabCard({
 
           <span className="relative z-10 block w-full transition-transform duration-500 group-hover:scale-[1.06]">
             <FitText
-              maxSize={36}
+              maxSize={38}
               minSize={12}
               className="fude-akari-photo-card__title font-mincho font-bold text-[rgb(var(--fp-text))] transition-colors duration-300 group-hover:text-[rgb(var(--fp-gold-bright))]"
             >
@@ -276,9 +276,9 @@ const VocabCard = memo(function VocabCard({
             kana={v.kana}
             romaji={v.romaji}
             translation={v.meaning}
-            kanaClassName="fude-akari-photo-card__copy font-mincho text-[13px] leading-snug text-[rgb(var(--fp-text))]"
+            kanaClassName="fude-akari-photo-card__copy font-mincho text-[14px] leading-snug text-[rgb(var(--fp-text))]"
             romajiClassName="fude-akari-photo-card__muted mt-0.5 truncate text-[11px] italic leading-snug text-[rgb(var(--fp-gold-bright))]"
-            translationClassName="fude-akari-photo-card__copy mt-1 line-clamp-2 text-[13px] font-semibold leading-snug text-[rgb(var(--fp-text))]"
+            translationClassName="fude-akari-photo-card__copy mt-1 line-clamp-2 text-[14px] font-semibold leading-snug text-[rgb(var(--fp-text))]"
           />
         </div>
       </div>
@@ -842,18 +842,27 @@ export default function Kosakata() {
                     : `${sourceFilteredVocab.length} kosakata dari ${selectedIrodoriLabel}.`}
             </p>
 
-            <div className="mt-5 flex flex-wrap items-center gap-2">
-              <span className="fude-stat">Total <b>{totalDisplay}</b></span>
-              <span className="fude-stat fude-stat--ok">Sudah hafal <b>{memorizedDisplay}</b></span>
-              <span className="fude-stat fude-stat--warn">Belum <b>{remainingDisplay}</b></span>
+            <div className="fude-stat-grid mt-5">
+              <span className="fude-stat-tile">
+                <span className="fude-stat-tile__label">Total</span>
+                <b className="fude-stat-tile__value">{totalDisplay}</b>
+              </span>
+              <span className="fude-stat-tile fude-stat-tile--ok">
+                <span className="fude-stat-tile__label">Sudah hafal</span>
+                <b className="fude-stat-tile__value">{memorizedDisplay}</b>
+              </span>
+              <span className="fude-stat-tile fude-stat-tile--warn">
+                <span className="fude-stat-tile__label">Belum</span>
+                <b className="fude-stat-tile__value">{remainingDisplay}</b>
+              </span>
             </div>
 
-            <div className="mt-4 max-w-sm">
+            <div className="mt-4 max-w-[27rem]">
               <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-[0.18em] text-[rgb(var(--fp-muted))]">
                 <span>Progres hafalan</span>
                 <span className="tabular-nums text-[rgb(var(--fp-gold-bright))]">{memorizedPct}%</span>
               </div>
-              <div className="fude-progress mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-line)/0.14)]">
+              <div className="fude-progress mt-1.5 h-2 w-full overflow-hidden rounded-full bg-[rgb(var(--fp-line)/0.14)]">
                 <div className="fude-progress__fill h-full rounded-full" style={{ width: `${memorizedPct}%` }} />
               </div>
             </div>
