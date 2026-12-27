@@ -33,15 +33,17 @@
 .bmap-hero::after {
   content: "";
   position: absolute;
-  inset: 0;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 260%;
   pointer-events: none;
   background: linear-gradient(115deg, transparent 32%, rgb(var(--fp-gold-bright) / 0.08) 46%, rgb(var(--fp-accent) / 0.1) 53%, transparent 68%);
-  background-size: 260% 100%;
   animation: bmap-sheen 9s ease-in-out infinite;
 }
 @keyframes bmap-sheen {
-  0% { background-position: 130% 0; }
-  60%, 100% { background-position: -40% 0; }
+  0% { transform: translate3d(-80%, 0, 0); }
+  60%, 100% { transform: translate3d(24.6154%, 0, 0); }
 }
 .bmap-kicker {
   display: inline-flex;

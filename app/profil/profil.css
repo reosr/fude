@@ -71,16 +71,18 @@
 .prof-hero::before {
   content: "";
   position: absolute;
-  inset: 0;
+  top: 0;
+  bottom: 0;
+  left: 0;
   z-index: 0;
+  width: 260%;
   pointer-events: none;
   background: linear-gradient(115deg, transparent 30%, rgb(var(--fp-gold-bright) / 0.07) 46%, rgb(var(--fp-accent) / 0.08) 54%, transparent 70%);
-  background-size: 260% 100%;
   animation: prof-sheen 10s ease-in-out infinite;
 }
 @keyframes prof-sheen {
-  0% { background-position: 130% 0; }
-  60%, 100% { background-position: -40% 0; }
+  0% { transform: translate3d(-80%, 0, 0); }
+  60%, 100% { transform: translate3d(24.6154%, 0, 0); }
 }
 .prof-hero__glass {
   position: relative;
