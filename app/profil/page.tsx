@@ -396,7 +396,8 @@ function P5Head({
 export default function Profil() {
   const irodoriProgress = useIrodoriProgress();
   const studyProgress = useStudyProgress();
-  // HP low: bingkai avatar di profil dibuat statis & kompak seperti sesi gacha.
+  // HP low: bingkai avatar di profil tetap beranimasi, tetapi versi ringkas
+  // (tanpa ornamen/partikel tambahan) agar tidak membebani GPU.
   const lite = usePerfTier() === "low";
   const [photoEditorFile, setPhotoEditorFile] = useState<File | null>(null);
   const [profile, setProfile] = useState<FudeProfile>(DEFAULT_PROFILE);
@@ -867,7 +868,7 @@ export default function Profil() {
           setShowFrames(true);
         }}
         avatar={
-          <RankFrame level={levelInfo.level} className="h-[164px] w-[164px]" innerBackground="rgb(var(--fp-card-deep))" compact={lite} still={lite}>
+          <RankFrame level={levelInfo.level} className="h-[164px] w-[164px]" innerBackground="rgb(var(--fp-card-deep))" compact={lite}>
             <div className="flex h-full w-full items-center justify-center">
               {photoReady && (
                 <ProfilePicture
