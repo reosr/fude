@@ -784,12 +784,7 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
 
     return (
       <div className="mx-auto flex max-w-3xl flex-col gap-5 pb-10">
-        <div>
-          <h2 className="text-3xl font-bold text-[var(--fude-text)]">Terjemahan</h2>
-          <p className="mt-1 text-sm text-[var(--fude-text-muted)]">
-            Ketik kata atau kalimat. Hasil terjemahan muncul otomatis.
-          </p>
-        </div>
+        <h2 className="text-3xl font-bold text-[var(--fude-text)]">Terjemahan</h2>
         <div className="flex flex-col items-center gap-4 rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-card)] px-5 py-10 text-center">
           <span className="flex h-14 w-14 items-center justify-center rounded-2xl border border-[var(--fude-border)] bg-[var(--fude-surface-raised)] text-[var(--fude-primary-text)]">
             <Lock size={24} aria-hidden="true" />
@@ -821,15 +816,7 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
       }
     >
       {!compact && (
-        <div>
-          <h2 className="text-3xl font-bold text-[var(--fude-text)]">Terjemahan</h2>
-          <p className="mt-1 text-sm text-[var(--fude-text-muted)]">
-            Ketik kata atau kalimat. Hasil terjemahan muncul otomatis.
-          </p>
-          <p className="mt-2 text-[10px] leading-relaxed text-[var(--fude-text-muted)]">
-            Kata yang tersedia di kamus Fude diproses langsung. Kalimat dan kata di luar kamus memakai terjemahan AI.
-          </p>
-        </div>
+        <h2 className="text-3xl font-bold text-[var(--fude-text)]">Terjemahan</h2>
       )}
 
       {/* Arah terjemahan (terdeteksi otomatis dari teks) */}
@@ -1029,11 +1016,6 @@ export default function FudeTranslator({ compact = false, onInteraction }: { com
         )}
       </div>
 
-      {!compact && (
-        <p className="text-[10px] leading-relaxed text-[var(--fude-text-muted)]">
-          Romaji memakai indeks bacaan Fude, lalu mencoba transliterasi kalimat penuh jika ada kanji yang belum tercakup. Audio memakai pemutar teks dengan fallback suara browser.
-        </p>
-      )}
     </div>
   );
 }
