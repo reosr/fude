@@ -214,7 +214,7 @@ export default function HomeOverview({ babTitles }: HomeOverviewProps) {
               overlay={
                 <span
                   aria-hidden
-                  className="pointer-events-none absolute -bottom-2 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full border bg-[#121110] px-2.5 py-0.5 text-[10px] font-black tabular-nums"
+                  className="pointer-events-none absolute bottom-1.5 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full border bg-[#121110] px-2.5 py-0.5 text-[10px] font-black tabular-nums"
                   style={{
                     borderColor: `rgb(${rankStyle.color})`,
                     color: `rgb(${rankStyle.color})`,
