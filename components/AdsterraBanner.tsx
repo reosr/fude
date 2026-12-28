@@ -1,7 +1,19 @@
 "use client";
 
-const ADSTERRA_KEY = (process.env.NEXT_PUBLIC_ADSTERRA_KEY ?? "").trim();
-const ADSTERRA_SCRIPT_SRC = (process.env.NEXT_PUBLIC_ADSTERRA_SCRIPT_SRC ?? "").trim();
+import { useSyncExternalStore } from "react";
+
+const DESKTOP_KEY = (process.env.NEXT_PUBLIC_ADSTERRA_DESKTOP_KEY ?? "").trim();
+const DESKTOP_SCRIPT_SRC = (
+  process.env.NEXT_PUBLIC_ADSTERRA_DESKTOP_SCRIPT_SRC ?? ""
+).trim();
+const MOBILE_KEY = (process.env.NEXT_PUBLIC_ADSTERRA_MOBILE_KEY ?? "").trim();
+const MOBILE_SCRIPT_SRC = (
+  process.env.NEXT_PUBLIC_ADSTERRA_MOBILE_SCRIPT_SRC ?? ""
+).trim();
+const LEGACY_KEY = (process.env.NEXT_PUBLIC_ADSTERRA_KEY ?? "").trim();
+const LEGACY_SCRIPT_SRC = (
+  process.env.NEXT_PUBLIC_ADSTERRA_SCRIPT_SRC ?? ""
+).trim();
 const DEFAULT_WIDTH = Number.parseInt(
   process.env.NEXT_PUBLIC_ADSTERRA_WIDTH ?? "300",
   10
@@ -11,13 +23,28 @@ const DEFAULT_HEIGHT = Number.parseInt(
   10
 );
 
+const DESKTOP_QUERY = "(min-width: 768px)";
+
+function subscribeDesktop(onChange: () => void): () => void {
+  const media = window.matchMedia(DESKTOP_QUERY);
+  media.addEventListener("change", onChange);
+  return () => media.removeEventListener("change", onChange);
+}
+
+function isDesktopSnapshot(): boolean {
+  return window.matchMedia(DESKTOP_QUERY).matches;
+}
+
+function serverDesktopSnapshot(): boolean {
+  return true;
+}
+
 function safeSize(value: number, fallback: number): number {
   return Number.isFinite(value) && value > 0 && value <= 2000 ? Math.round(value) : fallback;
 }
 
-function safeScriptSrc(key: string): string | null {
-  const candidate =
-    ADSTERRA_SCRIPT_SRC || `https://www.highperformanceformat.com/${key}/invoke.js`;
+function safeScriptSrc(override: string, key: string): string | null {
+  const candidate = override || `https://bauval.org/22/${key}`;
   try {
     const url = new URL(candidate);
     if (url.protocol !== "https:") return null;
@@ -28,20 +55,52 @@ function safeScriptSrc(key: string): string | null {
 }
 
 /**
- * Banner Adsterra memakai snippet iframe (atOptions + invoke.js). Dijalankan
+ * Banner Adsterra memakai snippet iframe (atOptions + script). Dijalankan
  * di dalam srcdoc agar script iklan tidak menimpa dokumen utama.
+ * Desktop (>=768px) memakai unit 728x90, HP memakai unit 320x50.
  */
 export default function AdsterraBanner({
   className = "",
-  width = DEFAULT_WIDTH,
-  height = DEFAULT_HEIGHT,
 }: {
   className?: string;
-  width?: number;
-  height?: number;
 }) {
-  if (!ADSTERRA_KEY || !/^[a-zA-Z0-9]+$/.test(ADSTERRA_KEY)) return null;
-  const scriptSrc = safeScriptSrc(ADSTERRA_KEY);
+  const isDesktop = useSyncExternalStore(
+    subscribeDesktop,
+    isDesktopSnapshot,
+    serverDesktopSnapshot
+  );
+
+  let key = "";
+  let scriptOverride = "";
+  let width = 728;
+  let height = 90;
+
+  if (isDesktop) {
+    if (DESKTOP_KEY) {
+      key = DESKTOP_KEY;
+      scriptOverride = DESKTOP_SCRIPT_SRC;
+      width = 728;
+      height = 90;
+    } else if (LEGACY_KEY) {
+      key = LEGACY_KEY;
+      scriptOverride = LEGACY_SCRIPT_SRC;
+      width = DEFAULT_WIDTH;
+      height = DEFAULT_HEIGHT;
+    }
+  } else if (MOBILE_KEY) {
+    key = MOBILE_KEY;
+    scriptOverride = MOBILE_SCRIPT_SRC;
+    width = 320;
+    height = 50;
+  } else if (LEGACY_KEY) {
+    key = LEGACY_KEY;
+    scriptOverride = LEGACY_SCRIPT_SRC;
+    width = DEFAULT_WIDTH;
+    height = DEFAULT_HEIGHT;
+  }
+
+  if (!key || !/^[a-zA-Z0-9]+$/.test(key)) return null;
+  const scriptSrc = safeScriptSrc(scriptOverride, key);
   if (!scriptSrc) return null;
 
   const w = safeSize(width, 300);
@@ -56,7 +115,7 @@ export default function AdsterraBanner({
 <body>
 <script type="text/javascript">
   atOptions = {
-    'key': '${ADSTERRA_KEY}',
+    'key': '${key}',
     'format': 'iframe',
     'height': ${h},
     'width': ${w},
