@@ -34,6 +34,8 @@ import SiteFooter from "@/components/SiteFooter";
 const FUDE_DEVICE_BOOTSTRAP_SCRIPT =
   "(function(){try{var u=navigator.userAgent||'';if(!/Mobi|Android|iPhone|iPad|iPod|Windows Phone/i.test(u))return;var m=navigator.deviceMemory||0,c=navigator.hardwareConcurrency||0;if((m>0&&m<=4)||(c>0&&c<=2)){var d=document.documentElement;d.setAttribute('data-fude-tier','low');d.setAttribute('data-fude-mobile','true')}}catch(e){}})()";
 
+const ADSENSE_CLIENT = (process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? "").trim();
+
 // Font untuk teks biasa
 const inter = Inter({
   subsets: ["latin"],
@@ -81,6 +83,13 @@ export default function RootLayout({
         />
         <InlineScript html={FUDE_DEVICE_BOOTSTRAP_SCRIPT} />
         <InlineScript html={FUDE_THEME_INIT_SCRIPT} />
+        {ADSENSE_CLIENT ? (
+          <script
+            async
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(ADSENSE_CLIENT)}`}
+            crossOrigin="anonymous"
+          />
+        ) : null}
       </head>
       <body
         className={`${inter.variable} font-sans bg-[#121110] text-[#EAE6DD] overflow-x-hidden antialiased`}

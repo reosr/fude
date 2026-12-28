@@ -5,6 +5,7 @@ import HomeGacha from "../components/HomeGacha";
 import DailyProgress from "../components/DailyProgress";
 import HomeStudyToday from "../components/HomeStudyToday";
 import LearningJourneyOverview from "../components/LearningJourneyOverview";
+import AdSlot from "../components/AdSlot";
 import JlptLevelCard from "../components/JlptLevelCard";
 import babIndex from "../data/bab-index.json";
 import { assetUrl } from "@/lib/asset-url";
@@ -79,6 +80,8 @@ export default function Dashboard() {
       </Link>
 
       <LearningJourneyOverview />
+
+      <AdSlot className="my-2" />
 
       {/* LATIHAN SOAL JLPT */}
       <div className="pt-4">
