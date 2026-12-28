@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import BackButton from "@/components/BackButton";
 import sswVocabData from "@/data/ssw-vocab.json";
+import sswMaterialsData from "@/data/ssw-materials.json";
 import { completeSswField, useStudyProgress } from "@/lib/study-progress";
 
 type SswVocab = {
@@ -31,6 +32,29 @@ type SswField = {
   phrases: SswVocab[];
 };
 
+type SswMaterial = {
+  id: string;
+  patterns: {
+    pattern: string;
+    reading: string;
+    romaji: string;
+    meaning: string;
+    explanation: string;
+    examples: SswVocab[];
+  }[];
+  dialogue: {
+    title: string;
+    context: string;
+    lines: {
+      speaker: string;
+      jp: string;
+      reading: string;
+      romaji: string;
+      meaning: string;
+    }[];
+  };
+};
+
 type Question = {
   answer: string;
   options: string[];
@@ -38,6 +62,7 @@ type Question = {
 };
 
 const FIELDS = sswVocabData as SswField[];
+const MATERIALS = sswMaterialsData as SswMaterial[];
 const QUIZ_SIZE = 10;
 
 function hashSeed(text: string): number {
@@ -95,6 +120,7 @@ function buildQuiz(field: SswField, round: number): Question[] {
 
 function SswFieldStudy({ fieldId }: { fieldId: string }) {
   const field = FIELDS.find((item) => item.id === fieldId);
+  const material = MATERIALS.find((item) => item.id === fieldId);
   const progress = useStudyProgress();
   const [round, setRound] = useState(0);
   const [quiz, setQuiz] = useState<Question[]>(() =>
@@ -186,6 +212,88 @@ function SswFieldStudy({ fieldId }: { fieldId: string }) {
           </div>
         </div>
       </header>
+
+      {material && (
+        <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
+          <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Pola kalimat</h2>
+          <div className="mt-4 grid gap-3">
+            {material.patterns.map((item) => (
+              <div
+                key={item.pattern}
+                className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-4"
+              >
+                <p
+                  className="font-mincho text-lg leading-loose text-[rgb(var(--fp-text))]"
+                  dangerouslySetInnerHTML={{ __html: item.pattern }}
+                />
+                <p className="mt-1 text-[10px] text-[rgb(var(--fp-muted))]">
+                  {item.reading} ・ {item.romaji}
+                </p>
+                <p className="mt-1 text-sm font-semibold text-[rgb(var(--fp-gold-bright))]">
+                  {item.meaning}
+                </p>
+                <p className="mt-2 text-xs leading-relaxed text-[rgb(var(--fp-muted))]">
+                  {item.explanation}
+                </p>
+                <div className="mt-3 grid gap-2">
+                  {item.examples.map((example, index) => (
+                    <div
+                      key={`${index}-${example.word}`}
+                      className="rounded-lg border border-[rgb(var(--fp-line)/0.08)] bg-[rgb(var(--fp-card)/0.6)] p-3"
+                    >
+                      <p
+                        className="font-mincho text-base leading-loose text-[rgb(var(--fp-text))]"
+                        dangerouslySetInnerHTML={{ __html: example.word }}
+                      />
+                      <p className="mt-0.5 text-[10px] text-[rgb(var(--fp-muted))]">
+                        {example.reading} ・ {example.romaji}
+                      </p>
+                      <p className="mt-0.5 text-xs text-[rgb(var(--fp-muted))]">
+                        {example.meaning}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {material && (
+        <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
+          <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Percakapan</h2>
+          <p className="mt-1 text-sm font-semibold text-[rgb(var(--fp-gold-bright))]">
+            {material.dialogue.title}
+          </p>
+          <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
+            {material.dialogue.context}
+          </p>
+          <div className="mt-4 grid gap-2">
+            {material.dialogue.lines.map((line, index) => (
+              <div
+                key={`${index}-${line.jp}`}
+                className="rounded-xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-bg)/0.65)] p-3"
+              >
+                <p
+                  className="text-[10px] font-bold uppercase tracking-[0.12em] text-[rgb(var(--fp-gold))]"
+                  dangerouslySetInnerHTML={{ __html: line.speaker }}
+                />
+                <p
+                  className="mt-1 font-mincho text-base leading-loose text-[rgb(var(--fp-text))]"
+                  dangerouslySetInnerHTML={{ __html: line.jp }}
+                />
+                <p className="mt-1 text-[10px] text-[rgb(var(--fp-muted))]">
+                  {line.reading} ・ {line.romaji}
+                </p>
+                <p className="mt-1 text-xs text-[rgb(var(--fp-muted))]">
+                  {line.meaning}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="rounded-2xl border border-[rgb(var(--fp-line)/0.10)] bg-[rgb(var(--fp-card)/0.8)] p-4 sm:p-5">
         <h2 className="text-lg font-bold text-[rgb(var(--fp-text))]">Kosakata</h2>
