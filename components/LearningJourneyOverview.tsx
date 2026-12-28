@@ -5,6 +5,7 @@ import { useCallback, useEffect, useState } from "react";
 import {
   BookOpen,
   BookText,
+  BriefcaseBusiness,
   Layers,
   MessageCircle,
   Trophy,
@@ -13,6 +14,7 @@ import jlptIndex from "@/data/jlpt-index.json";
 import { CountUp } from "./CountUp";
 import storyIndex from "@/data/story-index.json";
 import practicalVocabData from "@/data/practical-vocab.json";
+import sswVocabData from "@/data/ssw-vocab.json";
 import { getProgress } from "@/lib/progress";
 import { getUnlockedVocab } from "@/lib/vocab";
 import { getActiveVocabularyTrack } from "@/lib/vocab-preferences";
@@ -120,6 +122,11 @@ export default function LearningJourneyOverview() {
     studyProgress.completedPracticalCategories.filter((id) => validPracticalIds.has(id))
   ).size;
 
+  const validSswIds = new Set(sswVocabData.map((field) => field.id));
+  const completedSsw = new Set(
+    (studyProgress.completedSswFields ?? []).filter((id) => validSswIds.has(id))
+  ).size;
+
   const validStoryIds = new Set(storyIndex.map((story) => story.id));
   const completedStories = new Set(
     studyProgress.completedStories.filter((id) => validStoryIds.has(id))
@@ -182,6 +189,17 @@ export default function LearningJourneyOverview() {
       icon: MessageCircle,
       tone: "text-[#D9B66D]",
       bar: "bg-[#B8860B]",
+    },
+    {
+      title: "SSW (特定技能)",
+      subtitle: "Kosakata bidang kerja",
+      detail: `${completedSsw}/${sswVocabData.length} bidang selesai`,
+      current: completedSsw,
+      total: sswVocabData.length,
+      href: "/ssw",
+      icon: BriefcaseBusiness,
+      tone: "text-[#8FB8E8]",
+      bar: "bg-[#5B88BD]",
     },
     {
       title: "Latihan Baca",

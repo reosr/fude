@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Brush, GraduationCap, Trophy } from "lucide-react";
+import { BriefcaseBusiness, Brush, GraduationCap, Trophy } from "lucide-react";
 import HomeOverview from "../components/HomeOverview";
 import HomeGacha from "../components/HomeGacha";
 import DailyProgress from "../components/DailyProgress";
@@ -72,6 +72,35 @@ export default function Dashboard() {
           <span
             className="rounded-full px-4 py-2 text-sm font-bold transition group-hover:brightness-110"
             style={{ background: "var(--fude-secondary)", color: "var(--fude-page-bg)" }}
+          >
+            Mulai
+          </span>
+        </div>
+      </Link>
+
+      {/* SSW */}
+      <Link
+        href="/ssw"
+        className="group relative block overflow-hidden rounded-3xl border border-[var(--fude-border)] bg-[linear-gradient(135deg,var(--fude-surface-card),var(--fude-surface-raised))] p-6 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:border-[var(--fude-primary)] hover:shadow-2xl"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full blur-3xl"
+          style={{ background: "color-mix(in srgb, var(--fude-primary) 18%, transparent)" }}
+        />
+        <div className="relative flex items-center gap-4">
+          <div
+            className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl shadow-lg transition group-hover:scale-110"
+            style={{ background: "var(--fude-primary)", color: "var(--fude-surface)" }}
+          >
+            <BriefcaseBusiness size={28} />
+          </div>
+          <div className="flex-1">
+            <h3 className="text-xl font-black text-[var(--fude-text)]">SSW (特定技能)</h3>
+          </div>
+          <span
+            className="rounded-full px-4 py-2 text-sm font-bold transition group-hover:brightness-110"
+            style={{ background: "var(--fude-primary)", color: "var(--fude-surface)" }}
           >
             Mulai
           </span>

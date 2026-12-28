@@ -817,11 +817,13 @@ export function mergeFudeData(
     if (result) jlptResults.push({ setId, result });
   }
 
+  const localSswFields = local.studyProgress.completedSswFields ?? [];
   const studyProgress: StudyProgress = preferCloud
     ? {
         completedPracticalCategories: [
           ...(cloud.studyProgress?.completed_practical_categories ?? []),
         ],
+        completedSswFields: [...localSswFields],
         completedStories: [...(cloud.studyProgress?.completed_stories ?? [])],
       }
     : {
@@ -829,6 +831,7 @@ export function mergeFudeData(
           local.studyProgress.completedPracticalCategories,
           cloud.studyProgress?.completed_practical_categories ?? []
         ),
+        completedSswFields: [...localSswFields],
         completedStories: mergeUnique(
           local.studyProgress.completedStories,
           cloud.studyProgress?.completed_stories ?? []

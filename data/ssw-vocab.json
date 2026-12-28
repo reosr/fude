@@ -1,0 +1,770 @@
+[
+  {
+    "id": "kaigo",
+    "label": "介護",
+    "reading": "かいご",
+    "romaji": "kaigo",
+    "title": "Perawatan Lansia",
+    "href": "/ssw/kaigo",
+    "vocab": [
+      {
+        "word": "<ruby>利用者<rt>りようしゃ</rt></ruby>",
+        "reading": "りようしゃ",
+        "romaji": "riyousha",
+        "meaning": "Pengguna layanan (lansia)"
+      },
+      {
+        "word": "<ruby>介護<rt>かいご</rt></ruby>",
+        "reading": "かいご",
+        "romaji": "kaigo",
+        "meaning": "Perawatan lansia"
+      },
+      {
+        "word": "<ruby>介護福祉士<rt>かいごふくしし</rt></ruby>",
+        "reading": "かいごふくしし",
+        "romaji": "kaigo fukushishi",
+        "meaning": "Perawat lansia bersertifikat"
+      },
+      {
+        "word": "<ruby>食事介助<rt>しょくじかいじょ</rt></ruby>",
+        "reading": "しょくじかいじょ",
+        "romaji": "shokuji kaijo",
+        "meaning": "Bantuan makan"
+      },
+      {
+        "word": "<ruby>入浴介助<rt>にゅうよくかいじょ</rt></ruby>",
+        "reading": "にゅうよくかいじょ",
+        "romaji": "nyuuyoku kaijo",
+        "meaning": "Bantuan mandi"
+      },
+      {
+        "word": "<ruby>排泄介助<rt>はいせつかいじょ</rt></ruby>",
+        "reading": "はいせつかいじょ",
+        "romaji": "haisetsu kaijo",
+        "meaning": "Bantuan buang air"
+      },
+      {
+        "word": "<ruby>移動介助<rt>いどうかいじょ</rt></ruby>",
+        "reading": "いどうかいじょ",
+        "romaji": "idou kaijo",
+        "meaning": "Bantuan berpindah tempat"
+      },
+      {
+        "word": "<ruby>車椅子<rt>くるまいす</rt></ruby>",
+        "reading": "くるまいす",
+        "romaji": "kurumaisu",
+        "meaning": "Kursi roda"
+      },
+      {
+        "word": "<ruby>体位変換<rt>たいへんかん</rt></ruby>",
+        "reading": "たいへんかん",
+        "romaji": "taihenkan",
+        "meaning": "Mengubah posisi tubuh"
+      },
+      {
+        "word": "<ruby>寝<rt>ね</rt></ruby>たきり",
+        "reading": "ねたきり",
+        "romaji": "netakiri",
+        "meaning": "Berbaring terus di tempat tidur"
+      },
+      {
+        "word": "<ruby>認知症<rt>にんちしょう</rt></ruby>",
+        "reading": "にんちしょう",
+        "romaji": "ninchishou",
+        "meaning": "Demensia"
+      },
+      {
+        "word": "<ruby>徘徊<rt>はいかい</rt></ruby>",
+        "reading": "はいかい",
+        "romaji": "haikai",
+        "meaning": "Berkeliaran"
+      },
+      {
+        "word": "<ruby>転倒<rt>てんとう</rt></ruby>",
+        "reading": "てんとう",
+        "romaji": "tentou",
+        "meaning": "Terjatuh"
+      },
+      {
+        "word": "<ruby>怪我<rt>けが</rt></ruby>",
+        "reading": "けが",
+        "romaji": "kega",
+        "meaning": "Luka / cedera"
+      },
+      {
+        "word": "<ruby>声<rt>こえ</rt></ruby>かけ",
+        "reading": "こえかけ",
+        "romaji": "koekake",
+        "meaning": "Menyapa / mengajak bicara"
+      },
+      {
+        "word": "<ruby>申<rt>もう</rt></ruby>し<ruby>送<rt>おく</rt></ruby>り",
+        "reading": "もうしおくり",
+        "romaji": "moushiokuri",
+        "meaning": "Serah terima informasi antar-shift"
+      },
+      {
+        "word": "<ruby>記録<rt>きろく</rt></ruby>",
+        "reading": "きろく",
+        "romaji": "kiroku",
+        "meaning": "Catatan / dokumentasi"
+      },
+      {
+        "word": "<ruby>着替<rt>きが</rt></ruby>え",
+        "reading": "きがえ",
+        "romaji": "kigae",
+        "meaning": "Ganti pakaian"
+      }
+    ]
+  },
+  {
+    "id": "gaishoku",
+    "label": "外食",
+    "reading": "がいしょく",
+    "romaji": "gaishoku",
+    "title": "Restoran dan Makanan",
+    "href": "/ssw/gaishoku",
+    "vocab": [
+      {
+        "word": "<ruby>接客<rt>せっきゃく</rt></ruby>",
+        "reading": "せっきゃく",
+        "romaji": "sekkyaku",
+        "meaning": "Melayani pelanggan"
+      },
+      {
+        "word": "<ruby>厨房<rt>ちゅうぼう</rt></ruby>",
+        "reading": "ちゅうぼう",
+        "romaji": "chuubou",
+        "meaning": "Dapur"
+      },
+      {
+        "word": "<ruby>食器<rt>しょっき</rt></ruby>",
+        "reading": "しょっき",
+        "romaji": "shokki",
+        "meaning": "Peralatan makan"
+      },
+      {
+        "word": "<ruby>洗浄<rt>せんじょう</rt></ruby>",
+        "reading": "せんじょう",
+        "romaji": "senjou",
+        "meaning": "Pencucian"
+      },
+      {
+        "word": "<ruby>配膳<rt>はいぜん</rt></ruby>",
+        "reading": "はいぜん",
+        "romaji": "haizen",
+        "meaning": "Menyajikan makanan"
+      },
+      {
+        "word": "<ruby>下膳<rt>げぜん</rt></ruby>",
+        "reading": "げぜん",
+        "romaji": "gezen",
+        "meaning": "Mengangkat piring kotor"
+      },
+      {
+        "word": "<ruby>献立<rt>こんだて</rt></ruby>",
+        "reading": "こんだて",
+        "romaji": "kondate",
+        "meaning": "Menu hidangan"
+      },
+      {
+        "word": "<ruby>仕込<rt>しこ</rt></ruby>み",
+        "reading": "しこみ",
+        "romaji": "shikomi",
+        "meaning": "Persiapan bahan"
+      },
+      {
+        "word": "<ruby>食材<rt>しょくざい</rt></ruby>",
+        "reading": "しょくざい",
+        "romaji": "shokuzai",
+        "meaning": "Bahan makanan"
+      },
+      {
+        "word": "<ruby>賞味期限<rt>しょうみきげん</rt></ruby>",
+        "reading": "しょうみきげん",
+        "romaji": "shoumikigen",
+        "meaning": "Tanggal kedaluwarsa"
+      },
+      {
+        "word": "<ruby>衛生<rt>えいせい</rt></ruby>",
+        "reading": "えいせい",
+        "romaji": "eisei",
+        "meaning": "Kebersihan / higiene"
+      },
+      {
+        "word": "<ruby>手洗<rt>てあら</rt></ruby>い",
+        "reading": "てあらい",
+        "romaji": "tearai",
+        "meaning": "Cuci tangan"
+      },
+      {
+        "word": "<ruby>異物混入<rt>いぶつこんにゅう</rt></ruby>",
+        "reading": "いぶつこんにゅう",
+        "romaji": "ibutsu konnyuu",
+        "meaning": "Kontaminasi benda asing"
+      },
+      {
+        "word": "アレルギー",
+        "reading": "アレルギー",
+        "romaji": "arerugii",
+        "meaning": "Alergi"
+      },
+      {
+        "word": "<ruby>注文<rt>ちゅうもん</rt></ruby>",
+        "reading": "ちゅうもん",
+        "romaji": "chuumon",
+        "meaning": "Pesanan"
+      },
+      {
+        "word": "<ruby>会計<rt>かいけい</rt></ruby>",
+        "reading": "かいけい",
+        "romaji": "kaikei",
+        "meaning": "Pembayaran"
+      },
+      {
+        "word": "<ruby>清掃<rt>せいそう</rt></ruby>",
+        "reading": "せいそう",
+        "romaji": "seisou",
+        "meaning": "Pembersihan"
+      },
+      {
+        "word": "<ruby>挨拶<rt>あいさつ</rt></ruby>",
+        "reading": "あいさつ",
+        "romaji": "aisatsu",
+        "meaning": "Salam"
+      },
+      {
+        "word": "<ruby>報告<rt>ほうこく</rt></ruby>",
+        "reading": "ほうこく",
+        "romaji": "houkoku",
+        "meaning": "Laporan"
+      },
+      {
+        "word": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "Konfirmasi"
+      }
+    ]
+  },
+  {
+    "id": "nougyou",
+    "label": "農業",
+    "reading": "のうぎょう",
+    "romaji": "nougyou",
+    "title": "Pertanian",
+    "href": "/ssw/nougyou",
+    "vocab": [
+      {
+        "word": "<ruby>農作業<rt>のうさぎょう</rt></ruby>",
+        "reading": "のうさぎょう",
+        "romaji": "nousagyou",
+        "meaning": "Pekerjaan pertanian"
+      },
+      {
+        "word": "<ruby>収穫<rt>しゅうかく</rt></ruby>",
+        "reading": "しゅうかく",
+        "romaji": "shuukaku",
+        "meaning": "Panen"
+      },
+      {
+        "word": "<ruby>種<rt>たね</rt></ruby>まき",
+        "reading": "たねまき",
+        "romaji": "tanemaki",
+        "meaning": "Menabur benih"
+      },
+      {
+        "word": "<ruby>苗<rt>なえ</rt></ruby>",
+        "reading": "なえ",
+        "romaji": "nae",
+        "meaning": "Bibit tanaman"
+      },
+      {
+        "word": "<ruby>田植<rt>たう</rt></ruby>え",
+        "reading": "たうえ",
+        "romaji": "taue",
+        "meaning": "Menanam padi"
+      },
+      {
+        "word": "<ruby>稲刈<rt>いねか</rt></ruby>り",
+        "reading": "いねかり",
+        "romaji": "inekari",
+        "meaning": "Memanen padi"
+      },
+      {
+        "word": "<ruby>畑<rt>はたけ</rt></ruby>",
+        "reading": "はたけ",
+        "romaji": "hatake",
+        "meaning": "Ladang"
+      },
+      {
+        "word": "<ruby>田<rt>た</rt></ruby>んぼ",
+        "reading": "たんぼ",
+        "romaji": "tanbo",
+        "meaning": "Sawah"
+      },
+      {
+        "word": "<ruby>土<rt>つち</rt></ruby>",
+        "reading": "つち",
+        "romaji": "tsuchi",
+        "meaning": "Tanah"
+      },
+      {
+        "word": "<ruby>肥料<rt>ひりょう</rt></ruby>",
+        "reading": "ひりょう",
+        "romaji": "hiryou",
+        "meaning": "Pupuk"
+      },
+      {
+        "word": "<ruby>農薬<rt>のうやく</rt></ruby>",
+        "reading": "のうやく",
+        "romaji": "nouyaku",
+        "meaning": "Pestisida"
+      },
+      {
+        "word": "<ruby>害虫<rt>がいちゅう</rt></ruby>",
+        "reading": "がいちゅう",
+        "romaji": "gaichuu",
+        "meaning": "Hama"
+      },
+      {
+        "word": "<ruby>水<rt>みず</rt></ruby>やり",
+        "reading": "みずやり",
+        "romaji": "mizuyari",
+        "meaning": "Penyiraman"
+      },
+      {
+        "word": "トラクター",
+        "reading": "トラクター",
+        "romaji": "torakuttaa",
+        "meaning": "Traktor"
+      },
+      {
+        "word": "<ruby>運搬<rt>うんぱん</rt></ruby>",
+        "reading": "うんぱん",
+        "romaji": "unpan",
+        "meaning": "Pengangkutan"
+      },
+      {
+        "word": "<ruby>出荷<rt>しゅっか</rt></ruby>",
+        "reading": "しゅっか",
+        "romaji": "shukka",
+        "meaning": "Pengiriman"
+      },
+      {
+        "word": "<ruby>選別<rt>せんべつ</rt></ruby>",
+        "reading": "せんべつ",
+        "romaji": "senbetsu",
+        "meaning": "Pemilahan"
+      },
+      {
+        "word": "<ruby>袋詰<rt>ふくろづ</rt></ruby>め",
+        "reading": "ふくろづめ",
+        "romaji": "fukurozume",
+        "meaning": "Pengemasan"
+      },
+      {
+        "word": "<ruby>直売所<rt>ちょくばいしょ</rt></ruby>",
+        "reading": "ちょくばいしょ",
+        "romaji": "chokubaisho",
+        "meaning": "Toko penjualan langsung"
+      },
+      {
+        "word": "<ruby>休憩<rt>きゅうけい</rt></ruby>",
+        "reading": "きゅうけい",
+        "romaji": "kyuukei",
+        "meaning": "Istirahat"
+      }
+    ]
+  },
+  {
+    "id": "kensetsu",
+    "label": "建設",
+    "reading": "けんせつ",
+    "romaji": "kensetsu",
+    "title": "Konstruksi",
+    "href": "/ssw/kensetsu",
+    "vocab": [
+      {
+        "word": "<ruby>工事<rt>こうじ</rt></ruby>",
+        "reading": "こうじ",
+        "romaji": "kouji",
+        "meaning": "Pekerjaan konstruksi"
+      },
+      {
+        "word": "<ruby>現場<rt>げんば</rt></ruby>",
+        "reading": "げんば",
+        "romaji": "genba",
+        "meaning": "Lokasi proyek"
+      },
+      {
+        "word": "<ruby>安全帯<rt>あんぜんたい</rt></ruby>",
+        "reading": "あんぜんたい",
+        "romaji": "anzentai",
+        "meaning": "Sabuk pengaman"
+      },
+      {
+        "word": "ヘルメット",
+        "reading": "ヘルメット",
+        "romaji": "herumetto",
+        "meaning": "Helm"
+      },
+      {
+        "word": "<ruby>安全靴<rt>あんぜんぐつ</rt></ruby>",
+        "reading": "あんぜんぐつ",
+        "romaji": "anzengutsu",
+        "meaning": "Sepatu keselamatan"
+      },
+      {
+        "word": "<ruby>足場<rt>あしば</rt></ruby>",
+        "reading": "あしば",
+        "romaji": "ashiba",
+        "meaning": "Perancah"
+      },
+      {
+        "word": "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "reading": "どうぐ",
+        "romaji": "dougu",
+        "meaning": "Perkakas"
+      },
+      {
+        "word": "<ruby>材料<rt>ざいりょう</rt></ruby>",
+        "reading": "ざいりょう",
+        "romaji": "zairyou",
+        "meaning": "Material"
+      },
+      {
+        "word": "<ruby>図面<rt>ずめん</rt></ruby>",
+        "reading": "ずめん",
+        "romaji": "zumen",
+        "meaning": "Gambar denah"
+      },
+      {
+        "word": "<ruby>測量<rt>そくりょう</rt></ruby>",
+        "reading": "そくりょう",
+        "romaji": "sokuryou",
+        "meaning": "Pengukuran"
+      },
+      {
+        "word": "<ruby>掘削<rt>くっさく</rt></ruby>",
+        "reading": "くっさく",
+        "romaji": "kussaku",
+        "meaning": "Penggalian"
+      },
+      {
+        "word": "<ruby>鉄筋<rt>てっきん</rt></ruby>",
+        "reading": "てっきん",
+        "romaji": "tekkin",
+        "meaning": "Besi beton"
+      },
+      {
+        "word": "<ruby>型枠<rt>かたわく</rt></ruby>",
+        "reading": "かたわく",
+        "romaji": "katawaku",
+        "meaning": "Bekisting"
+      },
+      {
+        "word": "コンクリート",
+        "reading": "コンクリート",
+        "romaji": "konkuriito",
+        "meaning": "Beton"
+      },
+      {
+        "word": "<ruby>塗装<rt>とそう</rt></ruby>",
+        "reading": "とそう",
+        "romaji": "tosou",
+        "meaning": "Pengecatan"
+      },
+      {
+        "word": "<ruby>危険<rt>きけん</rt></ruby>",
+        "reading": "きけん",
+        "romaji": "kiken",
+        "meaning": "Bahaya"
+      },
+      {
+        "word": "<ruby>指示<rt>しじ</rt></ruby>",
+        "reading": "しじ",
+        "romaji": "shiji",
+        "meaning": "Instruksi"
+      },
+      {
+        "word": "<ruby>点検<rt>てんけん</rt></ruby>",
+        "reading": "てんけん",
+        "romaji": "tenken",
+        "meaning": "Pemeriksaan"
+      },
+      {
+        "word": "<ruby>作業員<rt>さぎょういん</rt></ruby>",
+        "reading": "さぎょういん",
+        "romaji": "sagyouin",
+        "meaning": "Pekerja"
+      },
+      {
+        "word": "<ruby>協力<rt>きょうりょく</rt></ruby>",
+        "reading": "きょうりょく",
+        "romaji": "kyouryoku",
+        "meaning": "Kerja sama"
+      }
+    ]
+  },
+  {
+    "id": "shukuhaku",
+    "label": "宿泊",
+    "reading": "しゅくはく",
+    "romaji": "shukuhaku",
+    "title": "Perhotelan",
+    "href": "/ssw/shukuhaku",
+    "vocab": [
+      {
+        "word": "<ruby>宿泊<rt>しゅくはく</rt></ruby>",
+        "reading": "しゅくはく",
+        "romaji": "shukuhaku",
+        "meaning": "Penginapan"
+      },
+      {
+        "word": "<ruby>予約<rt>よやく</rt></ruby>",
+        "reading": "よやく",
+        "romaji": "yoyaku",
+        "meaning": "Reservasi"
+      },
+      {
+        "word": "<ruby>受付<rt>うけつけ</rt></ruby>",
+        "reading": "うけつけ",
+        "romaji": "uketsuke",
+        "meaning": "Resepsionis"
+      },
+      {
+        "word": "<ruby>客室<rt>きゃくしつ</rt></ruby>",
+        "reading": "きゃくしつ",
+        "romaji": "kyakushitsu",
+        "meaning": "Kamar tamu"
+      },
+      {
+        "word": "<ruby>清掃<rt>せいそう</rt></ruby>",
+        "reading": "せいそう",
+        "romaji": "seisou",
+        "meaning": "Pembersihan"
+      },
+      {
+        "word": "ベッドメイク",
+        "reading": "ベッドメイク",
+        "romaji": "beddo meiku",
+        "meaning": "Merapikan tempat tidur"
+      },
+      {
+        "word": "タオル",
+        "reading": "タオル",
+        "romaji": "taoru",
+        "meaning": "Handuk"
+      },
+      {
+        "word": "シーツ",
+        "reading": "シーツ",
+        "romaji": "shiitsu",
+        "meaning": "Seprai"
+      },
+      {
+        "word": "<ruby>備品<rt>びひん</rt></ruby>",
+        "reading": "びひん",
+        "romaji": "bihin",
+        "meaning": "Perlengkapan kamar"
+      },
+      {
+        "word": "<ruby>館内<rt>かんない</rt></ruby>",
+        "reading": "かんない",
+        "romaji": "kannai",
+        "meaning": "Di dalam hotel"
+      },
+      {
+        "word": "<ruby>大浴場<rt>だいよくじょう</rt></ruby>",
+        "reading": "だいよくじょう",
+        "romaji": "daiyokujou",
+        "meaning": "Pemandian umum"
+      },
+      {
+        "word": "<ruby>朝食<rt>ちょうしょく</rt></ruby>",
+        "reading": "ちょうしょく",
+        "romaji": "choushoku",
+        "meaning": "Sarapan"
+      },
+      {
+        "word": "<ruby>観光<rt>かんこう</rt></ruby>",
+        "reading": "かんこう",
+        "romaji": "kankou",
+        "meaning": "Wisata"
+      },
+      {
+        "word": "<ruby>案内<rt>あんない</rt></ruby>",
+        "reading": "あんない",
+        "romaji": "annai",
+        "meaning": "Panduan / arahan"
+      },
+      {
+        "word": "<ruby>苦情<rt>くじょう</rt></ruby>",
+        "reading": "くじょう",
+        "romaji": "kujou",
+        "meaning": "Keluhan"
+      },
+      {
+        "word": "<ruby>忘<rt>わす</rt></ruby><ruby>れ物<rt>もの</rt></ruby>",
+        "reading": "わすれもの",
+        "romaji": "wasuremono",
+        "meaning": "Barang tertinggal"
+      },
+      {
+        "word": "<ruby>鍵<rt>かぎ</rt></ruby>",
+        "reading": "かぎ",
+        "romaji": "kagi",
+        "meaning": "Kunci"
+      },
+      {
+        "word": "チェックイン",
+        "reading": "チェックイン",
+        "romaji": "chekkuin",
+        "meaning": "Check-in"
+      },
+      {
+        "word": "チェックアウト",
+        "reading": "チェックアウト",
+        "romaji": "chekkuauto",
+        "meaning": "Check-out"
+      },
+      {
+        "word": "<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>",
+        "reading": "ちゅうしゃじょう",
+        "romaji": "chuushajou",
+        "meaning": "Tempat parkir"
+      }
+    ]
+  },
+  {
+    "id": "shokuhin",
+    "label": "食品製造",
+    "reading": "しょくひんせいぞう",
+    "romaji": "shokuhin seizou",
+    "title": "Produksi Makanan",
+    "href": "/ssw/shokuhin",
+    "vocab": [
+      {
+        "word": "<ruby>製造<rt>せいぞう</rt></ruby>",
+        "reading": "せいぞう",
+        "romaji": "seizou",
+        "meaning": "Produksi"
+      },
+      {
+        "word": "<ruby>工場<rt>こうじょう</rt></ruby>",
+        "reading": "こうじょう",
+        "romaji": "koujou",
+        "meaning": "Pabrik"
+      },
+      {
+        "word": "<ruby>食品<rt>しょくひん</rt></ruby>",
+        "reading": "しょくひん",
+        "romaji": "shokuhin",
+        "meaning": "Makanan"
+      },
+      {
+        "word": "<ruby>原料<rt>げんりょう</rt></ruby>",
+        "reading": "げんりょう",
+        "romaji": "genryou",
+        "meaning": "Bahan baku"
+      },
+      {
+        "word": "<ruby>加工<rt>かこう</rt></ruby>",
+        "reading": "かこう",
+        "romaji": "kakou",
+        "meaning": "Pengolahan"
+      },
+      {
+        "word": "<ruby>包装<rt>ほうそう</rt></ruby>",
+        "reading": "ほうそう",
+        "romaji": "housou",
+        "meaning": "Pengemasan"
+      },
+      {
+        "word": "<ruby>検品<rt>けんぴん</rt></ruby>",
+        "reading": "けんぴん",
+        "romaji": "kenpin",
+        "meaning": "Pemeriksaan produk"
+      },
+      {
+        "word": "<ruby>異物<rt>いぶつ</rt></ruby>",
+        "reading": "いぶつ",
+        "romaji": "ibutsu",
+        "meaning": "Benda asing"
+      },
+      {
+        "word": "<ruby>温度<rt>おんど</rt></ruby>",
+        "reading": "おんど",
+        "romaji": "ondo",
+        "meaning": "Suhu"
+      },
+      {
+        "word": "<ruby>冷蔵<rt>れいぞう</rt></ruby>",
+        "reading": "れいぞう",
+        "romaji": "reizou",
+        "meaning": "Pendinginan"
+      },
+      {
+        "word": "<ruby>冷凍<rt>れいとう</rt></ruby>",
+        "reading": "れいとう",
+        "romaji": "reitou",
+        "meaning": "Pembekuan"
+      },
+      {
+        "word": "<ruby>衛生<rt>えいせい</rt></ruby>",
+        "reading": "えいせい",
+        "romaji": "eisei",
+        "meaning": "Higiene"
+      },
+      {
+        "word": "<ruby>消毒<rt>しょうどく</rt></ruby>",
+        "reading": "しょうどく",
+        "romaji": "shoudoku",
+        "meaning": "Disinfeksi"
+      },
+      {
+        "word": "<ruby>手袋<rt>てぶくろ</rt></ruby>",
+        "reading": "てぶくろ",
+        "romaji": "tebukuro",
+        "meaning": "Sarung tangan"
+      },
+      {
+        "word": "<ruby>帽子<rt>ぼうし</rt></ruby>",
+        "reading": "ぼうし",
+        "romaji": "boushi",
+        "meaning": "Topi"
+      },
+      {
+        "word": "マスク",
+        "reading": "マスク",
+        "romaji": "masuku",
+        "meaning": "Masker"
+      },
+      {
+        "word": "<ruby>品質<rt>ひんしつ</rt></ruby>",
+        "reading": "ひんしつ",
+        "romaji": "hinshitsu",
+        "meaning": "Kualitas"
+      },
+      {
+        "word": "<ruby>賞味期限<rt>しょうみきげん</rt></ruby>",
+        "reading": "しょうみきげん",
+        "romaji": "shoumikigen",
+        "meaning": "Tanggal kedaluwarsa"
+      },
+      {
+        "word": "<ruby>出荷<rt>しゅっか</rt></ruby>",
+        "reading": "しゅっか",
+        "romaji": "shukka",
+        "meaning": "Pengiriman"
+      },
+      {
+        "word": "<ruby>機械<rt>きかい</rt></ruby>",
+        "reading": "きかい",
+        "romaji": "kikai",
+        "meaning": "Mesin"
+      }
+    ]
+  }
+]

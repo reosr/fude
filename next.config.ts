@@ -50,9 +50,18 @@ const nextConfig: NextConfig = {
     "/api/economy/activity": [
       "./data/story-index.json",
       "./data/practical-vocab.json",
+      "./data/ssw-vocab.json",
       "./data/irodori-vocab.json",
       "./data/n3-bunpou.json",
       "./data/bab-chunk-*.json",
+    ],
+    "/api/economy/migrate": [
+      "./data/jlpt-index.json",
+      "./data/story-index.json",
+      "./data/practical-vocab.json",
+      "./data/ssw-vocab.json",
+      "./data/irodori-vocab.json",
+      "./data/bab-chunk-1-to-10.json",
     ],
     "/api/quiz/chapter": [
       "./data/grammar-quiz.json",

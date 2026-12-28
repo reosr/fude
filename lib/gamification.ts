@@ -1026,6 +1026,14 @@ function syncCompletedActivityXp(): void {
       );
     }
 
+    for (const fieldId of readStoredIds("fude_learning_progress_v1", "completedSswFields")) {
+      ensureReward(
+        `practical-category:ssw-${fieldId}`,
+        PRACTICAL_CATEGORY_COMPLETION_XP,
+        null
+      );
+    }
+
     const nextEvents = Array.from(eventMap.values());
     const oldEventTotal = oldEvents.reduce((sum, event) => sum + event.amount, 0);
     let base = Math.max(0, currentXp - oldEventTotal);

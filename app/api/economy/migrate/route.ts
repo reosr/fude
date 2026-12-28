@@ -33,10 +33,11 @@ type VocabGroup = { bab?: number; vocab?: VocabEntry[] };
 // - Kosakata: hanya Bab 1 Minna (chunk 1, grup bab 1)
 // - Cerita (/baca) & Ungkapan Praktis: semuanya gratis untuk tamu
 async function loadMigrationContent(): Promise<GuestMigrationContent> {
-  const [jlptIndex, stories, practical, irodori, chunkFirst] = await Promise.all([
+  const [jlptIndex, stories, practical, ssw, irodori, chunkFirst] = await Promise.all([
     readJson<Array<{ level?: string; sets?: Array<{ id?: string }> }>>("jlpt-index.json"),
     readJson<Array<{ id?: string }>>("story-index.json"),
     readJson<Array<{ id?: string }>>("practical-vocab.json"),
+    readJson<Array<{ id?: string }>>("ssw-vocab.json"),
     readJson<Array<{ lessonId?: string; lessonNumber?: number }>>("irodori-vocab.json"),
     readJson<VocabGroup[]>("bab-chunk-1-to-10.json"),
   ]);
@@ -54,6 +55,9 @@ async function loadMigrationContent(): Promise<GuestMigrationContent> {
   const practicalIds = new Set<string>();
   for (const category of practical) {
     if (typeof category.id === "string") practicalIds.add(category.id);
+  }
+  for (const field of ssw) {
+    if (typeof field.id === "string") practicalIds.add(`ssw-${field.id}`);
   }
 
   const irodoriLessonIds = new Set<string>();

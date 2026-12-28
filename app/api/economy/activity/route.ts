@@ -68,6 +68,10 @@ async function loadAllowedIds(kind: ActivityKind): Promise<Set<string>> {
     for (const category of categories) {
       if (typeof category.id === "string") allowed.add(category.id);
     }
+    const sswFields = await readJson<Array<{ id?: string }>>("ssw-vocab.json");
+    for (const field of sswFields) {
+      if (typeof field.id === "string") allowed.add(`ssw-${field.id}`);
+    }
     return allowed;
   }
 

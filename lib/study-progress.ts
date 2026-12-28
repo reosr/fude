@@ -11,6 +11,7 @@ import {
 
 export interface StudyProgress {
   completedPracticalCategories: string[];
+  completedSswFields: string[];
   completedStories: string[];
 }
 
@@ -19,6 +20,7 @@ export const STUDY_PROGRESS_UPDATED_EVENT = "fude:learning-progress-updated";
 
 const EMPTY_PROGRESS: StudyProgress = {
   completedPracticalCategories: [],
+  completedSswFields: [],
   completedStories: [],
 };
 
@@ -42,6 +44,7 @@ function normalizeProgress(value: unknown): StudyProgress {
   const raw = value as Partial<StudyProgress>;
   return {
     completedPracticalCategories: uniqueStrings(raw.completedPracticalCategories),
+    completedSswFields: uniqueStrings(raw.completedSswFields),
     completedStories: uniqueStrings(raw.completedStories),
   };
 }
@@ -100,8 +103,10 @@ function updateProgress(
 
   if (
     next.completedPracticalCategories.length === current.completedPracticalCategories.length &&
+    next.completedSswFields.length === current.completedSswFields.length &&
     next.completedStories.length === current.completedStories.length &&
     next.completedPracticalCategories.every((id) => current.completedPracticalCategories.includes(id)) &&
+    next.completedSswFields.every((id) => current.completedSswFields.includes(id)) &&
     next.completedStories.every((id) => current.completedStories.includes(id))
   ) {
     return;
@@ -140,6 +145,27 @@ export function completePracticalCategory(categoryId: string): void {
   }
 }
 
+export function completeSswField(fieldId: string): void {
+  if (typeof fieldId !== "string" || !/^[a-z0-9-]{1,80}$/.test(fieldId)) return;
+
+  if (getSnapshot().completedSswFields.includes(fieldId)) return;
+
+  updateProgress((current) => ({
+    ...current,
+    completedSswFields: [...current.completedSswFields, fieldId],
+  }));
+  if (isServerEconomyActive()) {
+    void claimServerActivity("practical", `ssw-${fieldId}`).catch((error) =>
+      console.error("Gagal mengklaim hadiah SSW ke server:", error)
+    );
+  } else {
+    awardXpOnce(
+      `practical-category:ssw-${fieldId}`,
+      PRACTICAL_CATEGORY_COMPLETION_XP
+    );
+  }
+}
+
 export function completeReadingStory(storyId: string): void {
   if (typeof storyId !== "string" || !/^[a-z0-9-]{1,100}$/.test(storyId)) return;
 
@@ -166,6 +192,7 @@ export function getStudyProgress(): StudyProgress {
   const current = getSnapshot();
   return {
     completedPracticalCategories: [...current.completedPracticalCategories],
+    completedSswFields: [...current.completedSswFields],
     completedStories: [...current.completedStories],
   };
 }
